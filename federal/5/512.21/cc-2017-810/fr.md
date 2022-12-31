@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)"
 short: "OMi"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220701-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur les obligations militaires
 
 (OMi)
 
-du 22 novembre 2017 (Etat le 1<sup>er</sup> juillet 2022)
+du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu la loi du 3 février 1995 sur l’armée (LAAM)[^1],<br>vu l’art. 75, al. 1, de la loi du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)[^2],
+vu la loi du 3 février 1995 sur l’armée (LAAM)[^1],<br>vu la loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi)<sup>[^2]</sup>,[^3]
 
 arrête:
 
@@ -44,7 +44,7 @@ Le cdmt Instr accepte la demande si:
 
 - a.
   la personne désirant s’enrôler:
-  - 1.[^3] peut effectuer son recrutement jusqu’à la fin de l’année au cours de laquelle elle atteint l’âge de 24 ans, sous réserve d’un recrutement ultérieur conformément à l’art. 12, al. 2,
+  - 1.[^4] peut effectuer son recrutement jusqu’à la fin de l’année au cours de laquelle elle atteint l’âge de 24 ans, sous réserve d’un recrutement ultérieur conformément à l’art. 12, al. 2,
   - 2. prouve ses bonnes connaissances d’une langue nationale suisse,
   - 3. a transmis les documents nécessaires à son identification et le questionnaire médical, et
   - 4. n’a pas encore accompli de service militaire pour le compte d’un autre État; les dispositions dérogatoires des accords internationaux sont réservées;
@@ -78,7 +78,7 @@ Les doubles-nationaux restent astreints au service militaire en Suisse si:
 Les personnes ci-après peuvent être incorporées sur demande dans une fonction conformément au tableau d’effectif réglementaire de l’armée (attribution) ou affectées à l’armée sans occuper une place de l’effectif réglementaire (affectation):
 
 - a. les personnes qui démontrent posséder une formation ou exercer une activité qualifiée dans le domaine de l’aumônerie, de la psychopédagogie ou du service social;
-- b.[^4] les médecins qui ont obtenu le diplôme fédéral en médecine humaine conformément à loi du 23 juin 2006 sur les professions médicales[^5];
+- b.[^5] les médecins qui ont obtenu le diplôme fédéral en médecine humaine conformément à loi du 23 juin 2006 sur les professions médicales[^6];
 - c.
   les personnes mettant au profit de l’armée:
   - 1. leur expertise acquise notamment dans les domaines de la formation et du perfectionnement ainsi que du conseil, ou
@@ -86,25 +86,27 @@ Les personnes ci-après peuvent être incorporées sur demande dans une fonction
 - d.
   les personnes visées à l’art. 6, al. 1, let. c, LAAM, qui, au moment où une décision est prise concernant la demande:
   - 1. n’ont pas encore 24 ans révolus et se déclarent disposées à commencer leur instruction militaire avant la fin de l’année au cours de laquelle elles atteignent l’âge de 25 ans, et peuvent accomplir la durée totale des services d’instruction dans le cadre des limites d’âge applicables aux obligations militaires, ou
-  - 2. ont déjà suivi une instruction militaire, pour autant qu’elles puissent accomplir la durée totale des services d’instruction du dernier grade obtenu dans le cadre des limites d’âge applicables aux obligations militaires.
+  - 2. ont déjà suivi une instruction militaire, pour autant qu’elles puissent accomplir la durée totale des services d’instruction du dernier grade obtenu dans le cadre des limites d’âge applicables aux obligations militaires;
+- e.[^7] les personnes qui ont accompli un service de promotion de la paix.
 
 <sup>2</sup>
 
-Les requérants sont attribués ou affectés si:
+Les requérants sont attribués ou affectés:
 
-- a. le besoin de l’armée est prouvé;
-- b. ils disposent des connaissances techniques particulières nécessaires pour exercer la fonction prévue;
-- c. ils prouvent leurs bonnes connaissances d’une langue nationale suisse;
-- d. ils sont médicalement aptes à exercer la fonction prévue, et que
-- e. ils disposent, en cas de situation personnelle particulière, d’une autorisation visée à l’art. 33, al. 2.
+- a. si le besoin de l’armée est prouvé;
+- b. s’ils disposent des connaissances techniques particulières nécessaires pour exercer la fonction prévue;
+- c. s’ils prouvent leurs bonnes connaissances d’une langue nationale suisse;
+- d. s’ils disposent des capacités physiques et psychiques nécessaires à l’exercice de la fonction prévue;
+- e. si ils disposent, en cas de situation personnelle particulière, d’une autorisation visée à l’art. 33, al. 2, et
+- f. si l’employeur a donné son accord.[^8]
 
 <sup>3</sup> Il n’existe aucun droit à une attribution ou une affectation à l’armée.
 
 <sup>4</sup> Le Groupement Défense statue sur les demandes.
 
-<sup>5</sup> Les personnes qui servent dans le Service de la Croix-Rouge sont soumises aux dispositions de l’ordonnance du 29 septembre 2006 sur le Service de la Croix-Rouge[^6].
+<sup>5</sup> Les personnes qui servent dans le Service de la Croix-Rouge sont soumises aux dispositions de l’ordonnance du 29 septembre 2006 sur le Service de la Croix-Rouge[^9].
 
-###### Art. 5 Principes (art. 6, al. 2, LAAM)[^7]
+###### Art. 5 Principes (art. 6, al. 2, LAAM)[^10]
 
 <sup>1</sup>
 
@@ -115,15 +117,17 @@ Les personnes attribuées et affectées:
 - c. peuvent, sous réserve de l’art. 6, être convoquées à des services d’instruction à la journée;
 - d. accomplissent une instruction militaire de base minimale dans la mesure où elles n’ont encore suivi aucune instruction militaire de base équivalente;
 - e. sont promues soldats à la fin de cette instruction, si elles ne revêtent pas déjà un grade militaire suisse;
-- f.[^8] ne peuvent être ni proposées ni promues pour revêtir un grade supérieur, mais peuvent être nommées en tant qu’officiers spécialistes, conformément à l’art. 80; les officiers libérés des obligations militaires peuvent, quant à eux, être attribués à l’armée, ainsi qu’être proposés pour revêtir un grade supérieur et promus.
+- f.[^11] ne peuvent être ni proposées ni promues pour revêtir un grade supérieur, mais peuvent être nommées en tant qu’officiers spécialistes, conformément à l’art. 80; les officiers libérés des obligations militaires peuvent, quant à eux, être attribués à l’armée, ainsi qu’être proposés pour revêtir un grade supérieur et promus.
 
-<sup>2</sup> Le grade requis en vue de l’exercice d’une fonction militaire déterminée peut être conféré aux employés de la Confédération attribués ou affectés à ladite fonction en raison de leurs activités civiles pour la durée de l’attribution ou de l’affectation.[^9]
+<sup>2</sup> Le grade requis en vue de l’exercice d’une fonction militaire déterminée peut être conféré aux employés de la Confédération attribués ou affectés à ladite fonction en raison de leurs activités civiles pour la durée de l’attribution ou de l’affectation.[^12]
+
+<sup>3</sup> Les personnes qui ont accompli un service de promotion de la paix peuvent effectuer du service selon les principes définis à l’al. 1 ou une carrière de milice selon l’annexe 2.[^13]
 
 ###### Art. 6 Durée totale des services d’instruction (art. 6, al. 2, et 42 LAAM)
 
 Les personnes attribuées ou affectées accomplissent les services suivants:
 
-- a.[^10] pour les futurs officiers spécialistes de l’Aumônerie de l’armée, du Service psycho-pédagogique de l’armée ou du Service social de l’armée: un service d’instruction militaire de base minimal de 19 jours, suivi de services d’instruction conformément à l’art. 47, al. 4;
+- a.[^14] pour les futurs officiers spécialistes de l’aumônerie de l’armée, du Service psycho-pédagogique de l’armée ou du service social de l’armée: un service d’instruction militaire de base minimal de 2 jours, suivi de services d’instruction conformément à l’art. 47, al. 4;
 - b.
   pour les médecins ou les psychologues, un service d’instruction militaire de base minimal de 2 jours, puis 180 jours de service d’instruction au plus selon les modalités suivantes:
   - 1. 90 jours de service d’instruction sans interruption,
@@ -132,13 +136,21 @@ Les personnes attribuées ou affectées accomplissent les services suivants:
   pour les personnes visées à l’art. 4, al. 1, let. c:
   - 1. un service d’instruction militaire de base minimal de 2 jours, puis 126 jours de service d’instruction pour les soldats ou 240 jours pour les officiers spécialistes,
   - 2. des services d’instruction des formations de 38 jours au plus par année si elles ont accompli leurs obligations militaires;
-- d. pour les personnes visées à l’art. 4, al. 1, let. d, ch. 1, un service d’instruction de 245 jours et pour les militaires en service long, de 280 jours; ces jours comprennent le recrutement, un service d’instruction de base de 124 jours et les autres services d’instruction sans interruption ou sous forme de cours de répétition annuels.
+- d.[^15] pour les personnes visées à l’art. 4, al. 1, let. d, ch. 1: 245 jours de service d’instruction, ou 300 jours en cas de service long; le nombre de jours comprend le recrutement, un service d’instruction de base de 124 jours et les autres services d’instruction, accomplis sans interruption ou sous forme de cours de répétition annuels;
+- e.[^16]
+  pour les personnes visées à l’art. 4, al. 1, let. e:
+  - 1. qui effectuent une carrière de milice selon l’annexe 2: des services d’instruction selon l’art. 47,
+  - 2. qui n’effectuent pas une carrière de milice selon l’annexe 2: des services d’instruction selon la let. c.
 
-## Section 3 Attestation de l’accomplissement des obligations militaires (livret de service)
+## Section 3 Attestation de l’accomplissement des obligations militaires[^17]
+
+###### Art. 6a[^18] Forme (art. 6a LAAM)
+
+L’attestation de l’accomplissement des obligations militaires peut être remise électroniquement, sous la forme d’un livret de service ou sous une autre forme.
 
 ###### Art. 7 Contenu (art. 6a LAAM)
 
-L’attestation de l’accomplissement des obligations militaires (livret de service) comprend les informations suivantes:
+L’attestation de l’accomplissement des obligations militaires contient les données suivantes:[^19]
 
 - a. les données d’identité;
 - b. l’incorporation, l’attribution ou l’affectation;
@@ -151,23 +163,23 @@ L’attestation de l’accomplissement des obligations militaires (livret de ser
 - i. le domicile et l’adresse postale;
 - j. les dispositions concernant les convocations, notamment celles des membres des formations soumises à des obligations de disponibilité permanente et celles pour accomplir un service d’appui ou un service actif.
 
-###### Art. 8 Conservation et perte (art. 6a LAAM)
+###### Art. 8[^20] Conservation et perte (art. 6a LAAM)
 
-<sup>1</sup> Le livret de service est remis exclusivement à des fins de service. De même, sa consultation ou la publication de ses données est autorisée uniquement à ces fins.
+<sup>1</sup> L’attestation de l’accomplissement des obligations militaires est remise à des fins de service uniquement. La consultation de l’attestation et la communication des données qu’elle contient ne sont également autorisées qu’à ces fins.
 
-<sup>2</sup> Le livret de service est conservé par la personne astreinte jusqu’à sa libération des obligations militaires.
+<sup>2</sup> La personne astreinte au service doit conserver l’attestation jusqu’à sa libération des obligations militaires.
 
-<sup>3</sup> Les personnes tenues de s’annoncer qui sont au bénéfice d’un congé à l’étranger déposent leur livret de service auprès du commandant d’arrondissement pendant leur absence à l’étranger.
+<sup>3</sup> Les personnes tenues de s’annoncer qui sont au bénéfice d’un congé à l’étranger déposent leur attestation auprès du commandant d’arrondissement pendant leur absence à l’étranger, pour autant que ladite attestation ne soit pas remise sous forme électronique.
 
-<sup>4</sup> La perte constatée du livret de service est annoncée sans délai au commandant d’arrondissement afin que celui-ci puisse établir un duplicata.
+<sup>4</sup> La perte constatée de l’attestation est annoncée sans délai au commandant d’arrondissement afin que celui-ci puisse établir un duplicata.
 
-###### Art. 9 Force probante des inscriptions (art. 6a LAAM)
+###### Art. 9[^21] Force probante des inscriptions (art. 6a LAAM)
 
-<sup>1</sup> Les inscriptions se rapportant à des examens médico-militaires, à des décisions de l’assurance militaire, à des changements de grade et de fonction ainsi qu’à des services accomplis sont signées par l’organe d’exécution compétent.
+<sup>1</sup> Les inscriptions figurant dans l’attestation de l’accomplissement des obligations militaires qui se rapportent à des examens médico-militaires, à des décisions de l’assurance militaire, à des changements de grade et de fonction ainsi qu’à des services accomplis sont signées par l’organe d’exécution compétent.
 
-<sup>2</sup> Les inscriptions manquantes ou erronées dans le livret de service sont immédiatement annoncées au commandant d’arrondissement afin que celui-ci puisse procéder aux rectifications.
+<sup>2</sup> Les inscriptions manquantes ou erronées dans l’attestation sont immédiatement annoncées au commandant d’arrondissement afin que celui-ci puisse procéder aux rectifications.
 
-<sup>3</sup> En cas de divergence entre les inscriptions dans le livret de service et celles figurant dans les procès-verbaux de contrôle, les inscriptions visées à l’al. 1 figurant dans le livret de service sont présumées exactes et, dans tous les autres cas, les inscriptions dans les procès-verbaux de contrôle sont censées être correctes.
+<sup>3</sup> En cas de divergence entre les inscriptions dans l’attestation et celles figurant dans les procès-verbaux de contrôle, les inscriptions visées à l’al. 1 figurant dans l’attestation sont présumées exactes et, dans tous les autres cas, les inscriptions dans les procès-verbaux de contrôle font foi.
 
 ## Section 4 Conscription et recrutement
 
@@ -180,7 +192,7 @@ Dans le courant de l’année où il atteint l’âge de 17 ans, tout Suisse dom
 - c. la possibilité de servir à titre volontaire;
 - d. les possibilités d’instruction prémilitaire;
 - e. l’objet du recrutement;
-- e<sup>bis</sup>.[^11] les possibilités de participer aux activités volontaires hors du service;
+- e<sup>bis</sup>.[^22] les possibilités de participer aux activités volontaires hors du service;
 - f. les services de la Confédération et des cantons qui offrent des informations complémentaires.
 
 ###### Art. 11 Séance d’information (art. 7, al. 1, 8, al. 1 et 3, et 11, al. 2<sup>bis</sup>, LAAM)
@@ -192,19 +204,21 @@ Les conscrits sont convoqués à une séance d’information obligatoire. Les Su
 - a. atteignent l’âge de 18 ans pendant l’année en cours;
 - b. atteignent l’âge de 17 ans pendant l’année en cours et ont annoncé vouloir effectuer leur école de recrues pendant l’année de leurs 19 ans.
 
-<sup>2</sup> La convocation est envoyée annuellement jusqu’à la fin de l’année au cours de laquelle le conscrit atteint l’âge de 24 ans.[^12]
+<sup>2</sup> Les conscrits sont convoqués une fois par année jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 24 ans.[^23]
+
+<sup>2bis</sup> Les Suissesses qui ne sont pas astreintes à la conscription peuvent être invitées plusieurs fois à la séance d’information jusqu’à l’âge de 24 ans.[^24]
 
 <sup>3</sup>
 
-La séance d’information renseigne les participants notamment sur:[^13]
+La séance d’information renseigne les participants notamment sur:[^25]
 
 - a. les bases légales du service militaire, du service civil, de la protection civile et du Service Croix-Rouge;
 - b. les missions et les engagements de l’armée, du service civil, de la protection civile et du Service Croix-Rouge;
-- c.[^14] les modèles de service, les carrières de cadres, les possibilités professionnelles dans l’armée, l’instruction prémilitaire et les activités volontaires hors du service;
+- c.[^26] les modèles de service, les carrières de cadres, les possibilités professionnelles dans l’armée, l’instruction prémilitaire et les activités volontaires hors du service;
 - d. les modèles de service et les carrières de cadres au sein de la protection civile;
 - e. la taxe d’exemption de l’obligation de servir;
 - f. le déroulement du recrutement et des journées de recrutement;
-- g. les contrôles de sécurité relatifs aux personnes conformément à l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)[^15] et les conséquences lors de situation personnelle particulière conformément à l’art. 33, al. 2.
+- g. les contrôles de sécurité relatifs aux personnes conformément à l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)[^27] et les conséquences lors de situation personnelle particulière conformément à l’art. 33, al. 2.
 
 <sup>4</sup>
 
@@ -216,7 +230,7 @@ La séance d’information sert également à collecter les données personnelle
 
 <sup>5</sup> Les personnes convoquées et les invités qui se sont annoncés reçoivent une carte de légitimation pour qu’ils puissent se rendre à la séance d’information gratuitement en transports publics.
 
-###### Art. 12[^16] Moment et durée du recrutement (art. 9 et 41, al. 3, LAAM)
+###### Art. 12[^28] Moment et durée du recrutement (art. 9 et 41, al. 3, LAAM)
 
 <sup>1</sup> Les conscrits sont convoqués au recrutement au plus tard dans l’année où ils atteignent l’âge de 24 ans. Ceux qui n’ont pas été convoqués au recrutement avant la fin de l’année où ils atteignent l’âge de 21 ans reçoivent chaque année une lettre du commandant d’arrondissement concernant le début de l’école de recrues.
 
@@ -250,7 +264,7 @@ Afin de déterminer leur profil de prestations, les conscrits sont contrôlés, 
 - f. l’aptitude à exercer une certaine fonction, pour autant que cette aptitude ne ressorte pas du profil de prestations visé par les let. a à e;
 - g. le potentiel de cadre en vue d’une affectation en tant que sous-officier.
 
-<sup>2</sup> L’appréciation de l’état de santé et du psychisme est réglée par l’ordonnance du 24 novembre 2004 concernant l’appréciation médicale de l’aptitude au service militaire et de l’aptitude à faire du service militaire[^17] et par l’ordonnance du 11 novembre 2020 sur la protection civile[^18].[^19]
+<sup>2</sup> L’appréciation de l’état de santé et du psychisme est réglée par l’ordonnance du 24 novembre 2004 concernant l’appréciation médicale de l’aptitude au service militaire et de l’aptitude à faire du service militaire[^29] et par l’ordonnance du 11 novembre 2020 sur la protection civile[^30].[^31]
 
 ###### Art. 15 Aptitude à faire du service (art. 10, al. 1, let b, LAAM)
 
@@ -264,7 +278,7 @@ Afin de déterminer leur profil de prestations, les conscrits sont contrôlés, 
 
 <sup>5</sup> Est inapte au service quiconque est inapte au service militaire et inapte à servir dans la protection civile.
 
-###### Art. 16 Affectation à une fonction de recrutement dans l’armée ou dans la protection civile (art. 10, al. 1, let. d, LAAM; art. 16, al. 1, et 66a LPPCi)
+###### Art. 16 Affectation à une fonction de recrutement dans l’armée ou dans la protection civile (art. 10, al. 1, let. d, LAAM; art. 34, al. 1, et 85 LPPCi)[^32]
 
 <sup>1</sup>
 
@@ -282,8 +296,8 @@ L’affectation des conscrits aptes au service militaire ou au service dans la p
 
 Une personne apte au service militaire est provisoirement affectée à une fonction de recrutement de l’armée si elle:
 
-- a.[^20] doit encore réussir un examen d’aptitude pour la fonction de spécialiste de montagne, de grenadier, d’éclaireur parachutiste, de conducteur de chiens et de membre de la musique militaire, ou qu’elle
-- b. doit avoir passé avec succès un contrôle de sécurité relatif aux personnes, mais qu’aucune décision n’a encore été rendue conformément à l’art. 22, al. 1, let. a, OCSP[^21], ou que l’information prévue à l’art. 23, al. 3, OCSP n’a pas encore été communiquée.
+- a.[^33] doit encore réussir un examen d’aptitude pour la fonction de spécialiste de montagne, de grenadier, d’éclaireur parachutiste, de conducteur de chiens et de membre de la musique militaire, ou qu’elle
+- b. doit avoir passé avec succès un contrôle de sécurité relatif aux personnes, mais qu’aucune décision n’a encore été rendue conformément à l’art. 22, al. 1, let. a, OCSP[^34], ou que l’information prévue à l’art. 23, al. 3, OCSP n’a pas encore été communiquée.
 
 ###### Art. 17 Date de l’affectation et du début de l’instruction (art. 10, al. 1, let. d, LAAM)
 
@@ -300,7 +314,8 @@ Le service de recrutement compétent peut décider d’une nouvelle affectation:
 
 - a. en cas d’une affectation provisoire;
 - b. lorsque la situation personnelle ou professionnelle décisive pour l’affectation a fondamentalement changé;
-- c. lorsque l’on constate, pendant l’instruction de base, que la fonction de recrutement attribuée n’est pas adéquate pour la personne concernée.
+- c. lorsque l’on constate, pendant l’instruction de base, que la fonction de recrutement attribuée n’est pas adéquate pour la personne concernée;
+- d.[^35] lorsque la personne concernée a réussi la sélection pour suivre l’instruction donnée dans le stage de formation cyber.
 
 <sup>2</sup> Le service communique la nouvelle affectation ainsi que la date du début et le lieu de l’instruction.
 
@@ -312,7 +327,7 @@ Le service de recrutement compétent peut décider d’une nouvelle affectation:
 
 <sup>2</sup> Les obligations militaires pour les soldats revêtant la fonction d’aspirant médecin militaire, d’aspirant pharmacien, d’aspirant dentiste ou d’aspirant vétérinaire qui ne réussissent pas la formation des cadres pour devenir lieutenant durent jusqu’à la fin de la dixième année civile après l’achèvement de l’instruction de base.
 
-<sup>3</sup> Les obligations militaires pour les personnes recrutées libérées de l’obligation d’accomplir le service militaire conformément à l’art. 49, al. 2, LAAM durent jusqu’à la fin de la dixième année civile suivant la libération.[^22]
+<sup>3</sup> Les obligations militaires des personnes recrutées libérées de l’obligation d’accomplir le service militaire conformément à l’art. 49, al. 2, LAAM, durent jusqu’à la fin de la douzième année civile suivant leur libération.[^36]
 
 ###### Art. 20 Militaires en service long (art. 13 et 54a, al. 4, LAAM)
 
@@ -320,20 +335,20 @@ Les obligations militaires pour militaires en service long s’éteignent:
 
 - a. pour les soldats, les appointés, les sergents et les sergents-chefs, à la fin de la septième année civile suivant la promotion au grade de soldat;
 - b. pour les sergents-majors, sergents-majors chefs et fourriers, après quatre ans d’incorporation une fois la durée totale des services d’instruction accomplie et au plus tôt à la fin de l’année au cours de laquelle ils atteignent l’âge de 31 ans;
-- c.[^23] pour les officiers subalternes, après quatre ans d’incorporation une fois la durée totale des services d’instruction accomplie et au plus tôt à la fin de l’année au cours de laquelle ils atteignent l’âge de 35 ans.
+- c.[^37] pour les officiers subalternes, après quatre ans d’incorporation une fois la durée totale des services d’instruction accomplie et au plus tôt à la fin de l’année au cours de laquelle ils atteignent l’âge de 35 ans.
 
 ###### Art. 21 Prolongation des obligations militaires (art. 13, al. 2, let. c, et 44, al. 1, LAAM)
 
 <sup>1</sup>
 
-Sur demande conjointe de la personne concernée et du commandement compétent, les spécialistes, les sous-officiers supérieurs et les officiers supérieurs peuvent voir leurs obligations militaires prolongées si:
+Sur demande conjointe de la personne concernée et du commandement compétent, les officiers spécialistes, les spécialistes, les sous-officiers supérieurs et les officiers peuvent voir leurs obligations militaires prolongées si:[^38]
 
 - a. aucun autre militaire qualifié pour la fonction n’est disponible, et que
 - b.
   la personne concernée remplit les conditions suivantes:
-  - 1.[^24] elle a accompli la durée totale des services d’instruction; les officiers supérieurs font exception à cette règle,
+  - 1.[^39] elle a accompli la durée totale des services d’instruction; les capitaines et les officiers supérieurs font exception à cette règle,
   - 2. elle a passé l’examen d’aptitude médicale à la fonction,
-  - 3. une décision exécutoire a été rendue sur la base de l’OCSP[^25], si nécessaire, et l’autorité décisionnelle a délivré une autorisation,
+  - 3. une décision exécutoire a été rendue sur la base de l’OCSP[^40], si nécessaire, et l’autorité décisionnelle a délivré une autorisation,
   - 4. l’employeur a donné son accord.
 
 <sup>2</sup> Le cdmt Instr statue sur les demandes.
@@ -342,7 +357,7 @@ Sur demande conjointe de la personne concernée et du commandement compétent, l
 
 ###### Art. 22 Demande (art. 16 LAAM)
 
-<sup>1</sup> Tout militaire qui ne peut concilier le service militaire armé avec sa conscience dépose une demande de service militaire sans arme auprès du commandant d’arrondissement.
+<sup>1</sup> Toute personne astreinte au service militaire qui ne peut concilier le service militaire armé avec sa conscience dépose une demande de service militaire sans arme auprès du commandant d’arrondissement.[^41]
 
 <sup>2</sup>
 
@@ -361,7 +376,7 @@ Le requérant:
   joint à sa demande les documents suivants:
   - 1. un curriculum vitae complet,
   - 2. un extrait récent du casier judiciaire,
-  - 3. le livret de service,
+  - 3.[^42] son livret de service, pour autant qu’un tel livret ait été remis,
   - 4. des attestations émanant de représentants des autorités étatiques ou ecclésiastiques, de communautés religieuses, ou d’autres personnes connaissant personnellement le requérant et confirmant le bien-fondé de sa demande.
 
 <sup>4</sup> Le requérant qui envoie sa demande dans les délais accomplit le service militaire sans arme. Sur ordre de l’organe de contrôle, il est en outre dispensé des tirs obligatoires hors du service aussi longtemps qu’une décision exécutoire n’a pas été prise.
@@ -387,17 +402,23 @@ Une fois la demande de service militaire sans arme acceptée, le militaire:
 
 ## Section 7 Exemption de service pour personnes exerçant des activités indispensables
 
-###### Art. 25 Activité professionnelle principale (art. 18 LAAM)
+###### Art. 25[^43] Activité professionnelle principale (art. 18 LAAM)
 
-<sup>1</sup> Une activité professionnelle est jugée principale lorsque la personne astreinte au service militaire est occupée sur la base d’un contrat de travail de durée indéterminée ou de durée déterminée d’un an au minimum, et que l’activité indispensable doit être exercée en moyenne pendant 35 heures au moins par semaine.
+<sup>1</sup> Une activité professionnelle est jugée principale lorsque la personne astreinte au service militaire est occupée sur la base d’un contrat de travail de durée indéterminée ou de durée déterminée d’un an au minimum, et que l’activité indispensable correspond à un taux d’occupation moyen d’au moins 80 %.
 
-<sup>2</sup> Aucune exemption de service n’est accordée pendant la formation préparant à exercer une activité indispensable, à l’exception de l’accomplissement de l’école de recrues de police et du cours d’introduction I des gardes-frontière.
+<sup>2</sup>
+
+Aucune exemption de service n’est accordée pendant la formation préparant à exercer une activité indispensable, à l’exception de l’accomplissement:
+
+- a. de l’école de police;
+- b. de la formation d’agent de détention;
+- c. de la formation de spécialiste en douane et sécurité des frontières.
 
 ###### Art. 26 Demande et compétences (art. 18, al. 4, et 19 LAAM)
 
 <sup>1</sup> La demande d’exemption de service pour des activités indispensables est déposée auprès du cdmt Instr au moyen du formulaire officiel.
 
-<sup>1bis</sup> La demande d’exemption de service n’a pas d’effet suspensif; les convocations émises doivent être observées.[^26]
+<sup>1bis</sup> La demande d’exemption de service n’a pas d’effet suspensif; les convocations émises doivent être observées.[^44]
 
 <sup>2</sup>
 
@@ -425,7 +446,7 @@ Sont réputés ecclésiastiques:
 
 ###### Art. 28 Santé publique (art. 18, al. 1, let c, LAAM)
 
-<sup>1</sup> Sont réputées infrastructures médicales de la santé publique les institutions mentionnées dans l’art. 39, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^27] et les institutions du service de transfusion sanguine de la Croix-Rouge suisse.
+<sup>1</sup> Sont réputées infrastructures médicales de la santé publique les institutions mentionnées dans l’art. 39, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^45] et les institutions du service de transfusion sanguine de la Croix-Rouge suisse.
 
 <sup>2</sup>
 
@@ -433,32 +454,32 @@ Sont réputés personnel indispensable pour assurer l’exploitation de ces inst
 
 - a. les directeurs, les administrateurs d’hôpitaux et les chefs d’exploitation;
 - b. les médecins-chefs et les médecins adjoints (sans les chefs de clinique ni les médecins-assistants), les dentistes (pour autant qu’ils aient suivi une formation de chirurgien maxillo-facial) et les pharmaciens;
-- c.[^28] le personnel infirmier titulaire d’un certificat fédéral de capacité;
-- d. les spécialistes en soins médicaux et le personnel médico-technique titulaires d’un diplôme universitaire ou d’un diplôme professionnel délivré ou reconnu par l’autorité cantonale d’enseignement.
+- c.[^46] le personnel infirmier titulaire d’un certificat fédéral de capacité;
+- d.[^47] les spécialistes en soins médicaux et le personnel médico-technique titulaires d’un diplôme universitaire et d’un diplôme professionnel délivré ou reconnu par l’autorité cantonale d’enseignement.
 
-###### Art. 29 Services de sauvetage, services de police, corps des <br>sapeurs-pompiers et services d’intervention (art. 18, al. 1, let. d, f et i, LAAM)
+###### Art. 29 Services de sauvetage, services de police, <br>corps des sapeurs-pompiers et services d’intervention (art. 18, al. 1, let. c, LAAM)[^48]
 
 Sont réputés membres des services de sauvetage, des services de police, du corps des sapeurs-pompiers et des services d’intervention:
 
-- a. les membres des services de sauvetage qui, conformément à l’art. 56 de l’ordonnance du 27 juin 1995 sur l’assurance maladie[^29], exercent une fonction au sens de l’art. 28 en tant qu’ambulanciers titulaires d’un diplôme reconnu par la Confédération;
-- b. les membres des services de police de la Confédération, des cantons, des villes et des communes;
+- a. les membres des services de sauvetage qui, conformément à l’art. 56 de l’ordonnance du 27 juin 1995 sur l’assurance maladie[^49], exercent une fonction au sens de l’art. 28 en tant qu’ambulanciers titulaires d’un diplôme reconnu par la Confédération;
+- b.[^50] les membres des services de police de la Confédération, des cantons, des villes et des communes, qui sont indispensables pour l’accomplissement de tâches de police judiciaire, de police de sûreté et de police de la circulation et qui disposent au moins d’un brevet fédéral de policier;
 - c. les membres des corps de sapeurs-pompiers professionnels et des centres de renfort d’incendie et de secours, ainsi que les personnes exerçant la fonction de commandant des sapeurs-pompiers et de remplaçant du commandant, d’officier sapeurs-pompiers, de chef d’engins, de chef des détachements spéciaux, de porteurs d’appareil de protection respiratoire, de préposés aux appareils de protection respiratoire, de spécialistes de défense contre les produits chimiques et contre la radioactivité des corps de sapeurs-pompiers et des services d’intervention reconnus par l’État.
 
-###### Art. 30 Services postaux, entreprises de transport et administration (art. 18, al. 1, let. h, LAAM)
+###### Art. 30 Services postaux, entreprises de transport et administration (art. 18, al. 1, let. c, LAAM)[^51]
 
 <sup>1</sup>
 
 Sont réputés indispensables pour le Réseau national de sécurité dans les situations extraordinaires:
 
 - a. les employés des services postaux et de l’administration de La Poste suisse dont le travail est indispensable au bon fonctionnement du service postal en situation extraordinaire et qui ont 30 ans révolus;
-- b.[^30] les employés de toutes les entreprises de chemins de fer, de funiculaires, de trolleybus, d’autobus et de navigation concessionnaires de la Confédération et ceux des entreprises de chemins de fer qui, sur la base d’une autorisation d’accès au réseau suisse conformément à l’art. 8*c*, al. 1, de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^31], assurent régulièrement les services de transport de marchandises servant à l’approvisionnement économique du pays en biens vitaux et dont le travail est indispensable pour l’accomplissement des missions des entreprises de transport concessionnaires; le trafic d’excursion n’est pas pris en compte dans l’évaluation des prestations;
+- b.[^52] les employés de toutes les entreprises de chemins de fer, de funiculaires, de trolleybus, d’autobus et de navigation concessionnaires de la Confédération et ceux des entreprises de chemins de fer qui, sur la base d’une autorisation d’accès au réseau suisse conformément à l’art. 8*c*, al. 1, de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^53], assurent régulièrement les services de transport de marchandises servant à l’approvisionnement économique du pays en biens vitaux et dont le travail est indispensable pour l’accomplissement des missions des entreprises de transport concessionnaires; le trafic d’excursion n’est pas pris en compte dans l’évaluation des prestations;
 - c. les employés du service civil de météorologie aéronautique de l’Office fédéral de météorologie et de climatologie qui sont indispensables pour assurer l’exploitation des services de la navigation aérienne.
 
 <sup>2</sup> Le DDPS détermine les personnes visées à l’al. 1 en accord avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), le Département fédéral de l’intérieur et La Poste suisse.
 
-###### Art. 31 Service de la navigation aérienne (art. 18, al. 1, let j, LAAM)
+###### Art. 31 Service de la navigation aérienne (art. 18, al. 1, let c, LAAM)[^54]
 
-<sup>1</sup> Sont réputés services civils de la navigation aérienne les mandataires visés à l’art. 2, al. 2, de l’ordonnance du 18 décembre 1995 sur le service de la navigation aérienne[^32].
+<sup>1</sup> Sont réputés services civils de la navigation aérienne les mandataires visés à l’art. 2, al. 2, de l’ordonnance du 18 décembre 1995 sur le service de la navigation aérienne[^55].
 
 <sup>2</sup>
 
@@ -476,7 +497,7 @@ Sont réputés personnel indispensable de ces services les employés du:
 
 ## Section 8 Non-recrutement, exclusion de l’armée, dégradation, réadmission et changement de fonction
 
-###### Art. 32 Compétence et critères (art. 21 à 23 LAAM; art. 16, al. 2, LPPCi)
+###### Art. 32 Compétence et critères (art. 21 à 23 LAAM; art. 34, al. 2, LPPCi)[^56]
 
 <sup>1</sup> Le cdmt Instr est compétent pour toutes les décisions de non-recrutement, d’exclusion de l’armée, de dégradation conséquentes à une condamnation pénale et de réintégration.
 
@@ -508,8 +529,8 @@ Sont considérés comme constituant une situation personnelle particulière:
 
 Si le cdmt Instr a connaissance d’une situation personnelle particulière, il ordonne les mesures préventives requises, comme:
 
-- a. la libération des obligations militaires;
-- b. le reprise de l’arme personnelle;
+- a.[^57] le licenciement du service militaire;
+- b.[^58] le retrait de l’arme personnelle;
 - c. un changement de fonction;
 - d. un changement d’incorporation;
 - e. une interdiction de convocation.
@@ -518,23 +539,22 @@ Si le cdmt Instr a connaissance d’une situation personnelle particulière, il 
 
 <sup>1</sup>
 
-Conformément à l’art. 33, l’autorisation d’accomplir son service militaire peut être délivrée à une personne condamnée pour un crime ou un délit:
+Conformément à l’art. 33, l’autorisation d’accomplir son service militaire peut être délivrée à une personne condamnée par un jugement entré en force pour un crime ou un délit:[^59]
 
-- a. en cas de peine pécuniaire allant jusqu’à 60 jours-amende ou de travail d’intérêt général ordonné allant jusqu’à 240 heures;
+- a.[^60] en cas de peine pécuniaire allant jusqu’à 60 jours-amende;
 - b.
   cinq ans après l’exécution de la sanction ou plus tôt en fonction du comportement de la personne condamnée et de la gravité de la peine prononcée en cas de:
   - 1. peine pécuniaire ferme de plus de 60 jours-amende,
   - 2. peine pécuniaire avec sursis partiel dont la partie à exécuter comprend plus de 60 jours-amende,
   - 3. peine privative de liberté ferme ou avec sursis partiel,
-  - 4. travail d’intérêt général ferme de plus de 240 heures,
-  - 5. travail d’intérêt général avec sursis partiel de plus de 240 heures dont la partie à exécuter comprend plus de 240 heures,
+  - 4. et 5.[^61] …
   - 6. mesure entraînant une peine privative de liberté.
 
 <sup>2</sup>
 
 Dans le cas de peines et de mesures autres que celles citées à l’al. 1, l’autorisation est délivrée, conformément à l’art. 33:
 
-- a. s’il n’y a pas lieu de craindre que la situation personnelle particulière nuise à la marche du service ou à l’exercice de la fonction et si des mesures au sens de l’art. 38 semblent superflues, ou
+- a.[^62] s’il n’y a pas lieu de craindre que la situation personnelle particulière nuise à la marche du service et à l’exercice de la fonction, ou si des mesures au sens de l’art. 38 permettent d’éviter de telles nuisances, ou
 - b. après l’expiration du délai d’épreuve, ou plus tôt en fonction du comportement de la personne condamnée et de la gravité de la peine prononcée.
 
 <sup>3</sup> Une autorisation en vertu de l’art. 33 ne peut être délivrée à une personne condamnée pour un crime ou un délit conformément au droit pénal des mineurs qu’après un examen du cas d’espèce.
@@ -557,8 +577,10 @@ En délivrant ou refusant de délivrer l’autorisation d’accomplir le service
 
 Les militaires qui ne satisfont pas aux exigences de leur fonction sont affectés à une nouvelle fonction lorsque:
 
-- a. le service probatoire ordonné confirme l’incapacité, ou que
+- a.[^63] le service probatoire ordonné par le commandant supérieur confirme l’incapacité à exercer la fonction actuelle, ou que
 - b. l’intérêt de la troupe ou du militaire impose un retrait immédiat de la fonction.
+
+<sup>1bis</sup> Le service probatoire dure au maximum 26 jours et doit être effectué jusqu’à la fin de l’année suivant celle au cours de laquelle il a été ordonné, dans la fonction correspondante exercée au sein d’une autre formation. Il doit être expressément désigné comme tel à la personne concernée et au commandant de l’autre formation. Jusqu’à ce que le service probatoire ait été réussi, aucun service ne peut être effectué dans la formation d’incorporation.[^64]
 
 <sup>2</sup>
 
@@ -572,7 +594,7 @@ Sont compétents pour un changement de fonction:
 
 ###### Art. 40 Conservation en lieu sûr et maintien en bon état de l’équipement personnel (art. 25, al. 1, let. a, et 112 LAAM)
 
-L’obligation de conserver l’équipement personnel en lieu sûr et de le maintenir en bon état est régie par le règlement de service de l’armée suisse du 22 juin 1994[^33] et par l’ordonnance du 5 décembre 2003 sur l’équipement personnel des militaires[^34].
+L’obligation de conserver l’équipement personnel en lieu sûr et de le maintenir en bon état est régie par le règlement de service de l’armée suisse du 22 juin 1994[^65] et par l’ordonnance du 5 décembre 2003 sur l’équipement personnel des militaires[^66].
 
 ###### Art. 41 Obligation de s’annoncer (art. 25, al. 1, let. b, et 2, et 27, al. 1 et 1<sup>bis</sup>, LAAM)
 
@@ -594,7 +616,7 @@ L’obligation de conserver l’équipement personnel en lieu sûr et de le main
 
 <sup>1</sup> Les conscrits et les personnes astreintes au service militaire qui souhaitent séjourner pendant plus de douze mois à l’étranger sans interruption déposent une demande de congé à l’étranger auprès du commandant d’arrondissement.
 
-<sup>2</sup> Peuvent aussi déposer une demande de congé à l’étranger les conscrits et les personnes astreintes au service militaire qui sont enregistrées en Suisse conformément au droit civil, mais dont le lieu de travail effectif se trouve à l’étranger auprès d’un employeur qui n’est pas établi en Suisse et dont le contrat de travail ne prévoit pas de clause au moins équivalente à celle des art. 324*a* et 324*b* du code des obligations[^35] relative au maintien du versement du salaire si le travailleur est empêché de travailler en raison de l’accomplissement d’une obligation légale.
+<sup>2</sup> Peuvent aussi déposer une demande de congé à l’étranger les conscrits et les personnes astreintes au service militaire qui sont enregistrées en Suisse conformément au droit civil, mais dont le lieu de travail effectif se trouve à l’étranger auprès d’un employeur qui n’est pas établi en Suisse et dont le contrat de travail ne prévoit pas de clause au moins équivalente à celle des art. 324*a* et 324*b* du code des obligations[^67] relative au maintien du versement du salaire si le travailleur est empêché de travailler en raison de l’accomplissement d’une obligation légale.
 
 <sup>3</sup> La demande de congé à l’étranger est déposée par écrit auprès du commandant d’arrondissement au moins 2 mois avant la date de départ prévue ou le début du travail à l’étranger.
 
@@ -613,7 +635,7 @@ L’obligation de conserver l’équipement personnel en lieu sûr et de le main
 Il n’est pas accordé si le requérant:
 
 - a. ne souhaite pas annoncer à la commune son départ à l’étranger, sous réserve de l’art. 43, al. 2;
-- b. fait l’objet d’une enquête militaire pour infraction au devoir de servir ou qu’il n’a pas encore exécuté une peine ferme prononcée à son égard en vertu du code pénal militaire du 13 juin 1927[^36];
+- b. fait l’objet d’une enquête militaire pour infraction au devoir de servir ou qu’il n’a pas encore exécuté une peine ferme prononcée à son égard en vertu du code pénal militaire du 13 juin 1927[^68];
 - c. est frontalier;
 - d. n’a pas rendu son équipement personnel conformément aux directives du commandant d’arrondissement;
 - e. n’a pas communiqué au commandant d’arrondissement un tiers avec une adresse postale en Suisse comme destinataire de documents.
@@ -622,7 +644,18 @@ Il n’est pas accordé si le requérant:
 
 ###### Art. 45 Tir obligatoire (art. 25, al. 1, let. c, et 63 LAAM)
 
-Le tir obligatoire est régi par l’ordonnance du 5 décembre 2003 sur le tir[^37].
+Le tir obligatoire est régi par l’ordonnance du 5 décembre 2003 sur le tir[^69].
+
+###### Art. 45a[^70] Devoir de donner suite aux convocations officielles (art. 26 LAAM)
+
+<sup>1</sup>
+
+La convocation officielle est émise par:
+
+- a. le cdmt Instr pour les auditions pour conscrits et militaires soumis aux contrôles de sécurité relatifs aux personnes;
+- b. le Service médico-militaire pour les examens médicaux en vue d’une nouvelle appréciation de l’aptitude au service.
+
+<sup>2</sup> Les journées de convocations officielles ne sont ni soldées ni imputées sur la durée totale des services d’instruction.
 
 # Chapitre 3 Instruction au sein de l’armée
 
@@ -641,22 +674,22 @@ Le nombre des jours de service d’instruction à accomplir s’élève à:
 - a.
   pour les militaires de la troupe en tant que:
   - 1. soldats et appointés: 245 jours,
-  - 2. soldats et appointés grenadiers: 280 jours,
-  - 3. soldats et appointés militaires en service long: 280 jours;
+  - 2.[^71] soldats et appointés grenadiers ou exerçant une fonction relevant des forces spéciales: 280 jours,
+  - 3.[^72] soldats et appointés militaires en service long: 300 jours;
 - b.
   pour les sous-officiers en tant que:
   - 1. sergents: 440 jours,
-  - 2.[^38] sergents grenadiers: 475 jours,
-  - 2<sup>bis</sup>.[^39] sergents éclaireurs parachutistes: 865 jours,
+  - 2.[^73] sergents grenadiers ou exerçant une fonction relevant des forces spéciales: 475 jours,
+  - 2<sup>bis</sup>.[^74] sergents éclaireurs parachutistes: 865 jours,
   - 3. sergents militaires en service long: 507 jours,
   - 4. sergents-chefs: 450 jours,
-  - 5.[^40] sergents-chefs grenadiers: 485 jours,
-  - 5<sup>bis</sup>.[^41] sergents-chefs éclaireurs parachutistes: 865 jours,
+  - 5.[^75] sergents-chefs grenadiers ou exerçant une fonction relevant des forces spéciales: 485 jours,
+  - 5<sup>bis</sup>.[^76] sergents-chefs éclaireurs parachutistes: 865 jours,
   - 6. sergents-chefs en service long: 507 jours;
 - c.
   pour les sous-officiers supérieurs en tant que:
   - 1. sergents-majors: 510 jours,
-  - 2. sergents-majors grenadiers ou sergents-majors éclaireurs parachutistes: 545 jours,
+  - 2.[^77] sergents-majors grenadiers, éclaireurs parachutistes ou exerçant une fonction relevant des forces spéciales: 545 jours,
   - 3. fourriers ou sergents-majors chefs: 650 jours,
   - 4. fourriers ou sergents-majors chefs grenadiers ou fourriers ou sergents-majors chefs éclaireurs parachutistes: 685 jours,
   - 5. fourriers ou sergents-majors chefs en service long: 668 jours,
@@ -665,13 +698,13 @@ Le nombre des jours de service d’instruction à accomplir s’élève à:
   pour les officiers subalternes:
   - 1. 680 jours, en cas de proposition de perfectionnement pour revêtir le grade de capitaine: 800 jours,
   - 2. en tant que militaires en service long: 668 jours,
-  - 3.[^42] en tant que grenadier: 715 jours, en cas de proposition de perfectionnement pour revêtir le grade de capitaine: 835 jours,
-  - 3<sup>bis</sup>.[^43] en tant qu’éclaireurs parachutistes: 1105 jours,
-  - 4. en tant que médecins militaires ou pharmaciens: 456 jours,
-  - 5. en tant que dentistes: 538 jours,
-  - 6.[^44] en tant que vétérinaires: 536 jours.
+  - 3.[^78] en tant que grenadiers ou dans l’exercice d’une fonction relevant des forces spéciales: 715 jours, en cas de proposition de perfectionnement pour revêtir le grade de capitaine: 835 jours,
+  - 3<sup>bis</sup>.[^79] en tant qu’éclaireurs parachutistes: 1105 jours,
+  - 4.[^80] en tant que médecins militaires ou pharmaciens: 456 jours, à défaut de carrière réglementaire médico-militaire: 576 jours,
+  - 5.[^81] en tant que dentistes: 538 jours, à défaut de carrière réglementaire médico-militaire: 658 jours,
+  - 6.[^82] en tant que vétérinaires ou inspecteurs des denrées alimentaires de l’armée: 536 jours, à défaut de carrière réglementaire en médecine vétérinaire: 656 jours.
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^83]
 
 <sup>3</sup>
 
@@ -679,7 +712,7 @@ Les adjudants d’état-major, les adjudants-majors, les adjudants-chefs, les ca
 
 - a. aucun perfectionnement n’est prévu pour revêtir un grade plus élevé, accomplissent au maximum 240 jours de service d’instruction après leur dernière promotion; lorsque 120 jours de service ont déjà été accomplis, on peut renoncer à une convocation;
 - b. un perfectionnement en vue d’exercer une nouvelle fonction au même grade est prévu, accomplissent au maximum 240 jours de service d’instruction à compter de leur entrée en fonction; lorsque 120 jours de service ont déjà été accomplis, on peut renoncer à une convocation;
-- c.[^46]
+- c.[^84]
   un service d’instruction de pilote militaire, d’opérateur de bord ou d’opérateurs de drone est prévu accomplissent:
   - 1. en tant que capitaine: 1311 jours,
   - 2. en tant que major: 1368 jours,
@@ -712,9 +745,9 @@ Les jours de voyage sont imputés sur la durée totale des services d’instruct
 
 <sup>2</sup> Aucun jour n’est imputé au sens de l’al. 1 lorsque seul un jour de service est accompli durant le premier service d’instruction.
 
-###### Art. 51 Imputation d’un congé personnel (art. 43, al. 1, LAAM)
+###### Art. 51[^85] Imputation d’un congé individuel
 
-Lors d’un congé personnel, seuls les jours de voyage sont imputés sur la durée totale des services d’instruction.
+Lors d’un congé individuel, seuls les jours de voyage sont imputés sur la durée totale des services d’instruction.
 
 ###### Art. 52 Imputation de la détention préventive (art. 43, al. 1, LAAM)
 
@@ -726,7 +759,7 @@ Lors d’un congé personnel, seuls les jours de voyage sont imputés sur la dur
 
 <sup>1</sup>
 
-Les militaires de carrière dont le contrat de travail se termine avant qu’ils n’atteignent les limites d’âge déterminant les obligations militaires se voient imputer par le cdmt Instr, pour chaque année civile lors de laquelle ils n’ont pas accompli de service d’instruction des formations:[^47]
+Les militaires de carrière dont le contrat de travail se termine avant qu’ils n’atteignent les limites d’âge déterminant les obligations militaires se voient imputer par le cdmt Instr, pour chaque année civile lors de laquelle ils n’ont pas accompli de service d’instruction des formations:[^86]
 
 - a. pour les militaires de la troupe et les sous-officiers: un cours de répétition de 19 jours;
 - b. pour les sous-officiers supérieurs et les officiers: un cours préparatoire de cadres et un cours de répétition de 26 jours au total.
@@ -768,15 +801,26 @@ Les jours ci-après sont imputés sur la durée totale des services d’instruct
   - 1. lieutenant: 98 jours,
   - 2. capitaine: 98 jours.
 
+###### Art. 53a[^87] Service de promotion de la paix
+
+<sup>1</sup> Les personnes sans incorporation militaire préalable qui ont effectué un service de promotion de la paix et dont la demande subséquente visant à accomplir une carrière militaire selon l’annexe 2 dans le cadre d’une attribution ou d’une affectation à l’armée a été acceptée se voient imputer une école de recrues de 124 jours de service sur la durée totale des services d’instruction et obtiennent le grade de soldat.
+
+<sup>2</sup>
+
+Les militaires effectuant un service de promotion de la paix se voient imputer, pour chaque année civile où ils n’ont pas accompli de service d’instruction des formations en raison du service de promotion de la paix:
+
+- a. pour les militaires de la troupe et les sous-officiers: un cours de répétition de 19 jours;
+- b. pour les sous-officiers supérieurs et les officiers: un cours préparatoire de cadres et un cours de répétition de 26 jours au total.
+
 ## Section 3 Services volontaires
 
 ###### Art. 54 Service d’instruction des cadres volontaire (art. 44, al. 1, LAAM)
 
 <sup>1</sup>
 
-Les militaires peuvent demander auprès du cdmt Instr d’effectuer des services d’instruction des cadres volontaires pour revêtir un grade de sous-officier, de sous-officier supérieur, d’officier subalterne ou de capitaine:[^48]
+Les militaires peuvent demander auprès du cdmt Instr d’effectuer des services d’instruction des cadres volontaires pour revêtir un grade de sous-officier, de sous-officier supérieur, d’officier subalterne ou de capitaine:[^88]
 
-- a. et b.[^49] …
+- a. et b.[^89] …
 - c. s’ils ne peuvent plus effectuer quatre cours de répétition dans la nouvelle fonction en raison des jours de service d’instruction déjà accomplis, et
 - d. si leur employeur ou l’office régional de placement a donné son consentement par écrit.
 
@@ -793,8 +837,10 @@ Les militaires peuvent demander auprès du cdmt Instr d’effectuer des services
 Le besoin de l’armée en prestations volontaires lors de cours est notamment avéré:
 
 - a. lorsqu’un manque d’effectif rendrait l’organisation d’un cours de répétition sensiblement plus difficile et que ce manque ne pourrait être comblé par des mesures ordinaires;
-- b. pour participer à des concours ou des cours au sens de l’ordonnance du 29 octobre 2003 concernant le sport militaire[^50];
-- c. pour participer à des cours du Centre de compétences pour la médecine militaire et la médecine de catastrophe.
+- b. pour participer à des concours ou des cours au sens de l’ordonnance du 29 octobre 2003 concernant le sport militaire[^90];
+- c. pour participer à des cours du Centre de compétences pour la médecine militaire et la médecine de catastrophe;
+- d.[^91] lorsque la proposition requise pour accomplir des services d’instruction des cadres volontaires doit être délivrée dans un cours de répétition;
+- e.[^92] pour suivre une instruction dans le domaine de la promotion de la paix.
 
 <sup>3</sup>
 
@@ -807,11 +853,11 @@ La demande est acceptée si:
 
 ## Section 4 Instruction de base
 
-###### Art. 56[^51] Début et durée de l’école de recrues (art. 41, al. 3, et 49 LAAM)
+###### Art. 56[^93] Début et durée de l’école de recrues (art. 41, al. 3, et 49 LAAM)
 
 <sup>1</sup> L’école de recrues commence au plus tôt trois mois et au plus tard douze mois après le recrutement. Le cdmt Instr peut exceptionnellement prolonger ce délai si les besoins de l’armée l’exigent.
 
-<sup>2</sup> Les recrues recrutées conformément à l’art. 12, al. 2, commencent leur école de recrues dès que possible, mais au plus tard douze mois après le recrutement. Si elles n’ont pas achevé leur école de recrues jusqu’à la fin de l’année suivant l’année de leur recrutement, elles sont libérées de leurs obligations militaires.
+<sup>2</sup> Les recrues recrutées conformément à l’art. 12, al. 2, commencent leur école de recrues dès que possible, mais au plus tard douze mois après le recrutement. Si elles n’ont pas achevé leur école de recrues jusqu’à la fin de l’année suivant l’année de leur recrutement, elles sont libérées de l’armée.[^94]
 
 <sup>3</sup> Les soldats aspirants médecins militaires, pharmaciens, dentistes ou vétérinaires qui ne réussissent pas la formation des cadres pour devenir lieutenants accomplissent le solde de l’école de recrues s’élevant à six semaines, même après leur 25<sup>e</sup> anniversaire.
 
@@ -827,7 +873,7 @@ La demande est acceptée si:
 
 ## Section 5 Services d’instruction des formations et services particuliers des cadres
 
-###### Art. 58 Cours préparatoires de cadres et cours de répétition (art. 41, al. 2, et 51, al. 3 et 4, LAAM)
+###### Art. 58 Cours préparatoire de cadres et cours de répétition[^95] (art. 41, al. 2, et 51, al. 3 et 4, LAAM)
 
 <sup>1</sup>
 
@@ -835,18 +881,18 @@ Chaque année, les militaires ci-après accomplissent les services suivants:
 
 - a. les soldats et les appointés revêtant une fonction de cadres, les sous-officiers, les sous-officiers supérieurs et les officiers accomplissent un cours préparatoire de cadres de 7 jours maximum et un cours de répétition de 3 semaines;
 - b. les sous-officiers supérieurs et les officiers incorporés dans des états-majors des Grandes Unités et des corps de troupe accomplissent un cours préparatoire de cadres de 7 jours au maximum et un cours de répétition de 4 semaines au maximum;
-- c. les capitaines de l’Aumônerie de l’armée ainsi que les officiers spécialistes de l’Aumônerie de l’armée, du Service psycho-pédagogique de l’armée et du Service social de l’armée accomplissent un cours de répétition de 10 jours au moins;
+- c.[^96] les membres de l’aumônerie de l’armée ainsi que les officiers spécialistes du Service psycho-pédagogique de l’armée et du service social de l’armée: un cours de répétition de 10 jours au moins;
 - d. les spécialistes accomplissent, si nécessaire, les jours supplémentaires de service d’instruction conformément à l’art. 47, al. 5.
 
 <sup>2</sup>
 
-En cas de besoins particuliers de l’instruction, les militaires:[^52]
+En cas de besoins particuliers de l’instruction, les militaires:[^97]
 
 - a. peuvent accomplir le cours de répétition en plusieurs parties;
 - b. peuvent être convoqués à la journée à un cours de répétition;
-- c.[^53] peuvent accomplir tout ou partie de leurs cours de répétition, sous commandement militaire, dans des établissements civils.
+- c.[^98] peuvent accomplir tout ou partie de leurs cours de répétition, sous commandement militaire, dans des établissements civils.
 
-<sup>3</sup> Les militaires qui consacrent au moins quatre semaines d’une année civile afin de suivre une instruction pour revêtir un grade supérieur ou un perfectionnement pour assumer une nouvelle fonction avec le même grade ne peuvent être convoqués qu’avec leur accord pour des cours préparatoires de cadres et des cours de répétition durant cette même année.[^54]
+<sup>3</sup> Les militaires qui consacrent au moins quatre semaines d’une année civile afin de suivre une instruction pour revêtir un grade supérieur ou un perfectionnement pour assumer une nouvelle fonction avec le même grade ne peuvent être convoqués qu’avec leur accord pour des cours préparatoires de cadres et des cours de répétition durant cette même année.[^99]
 
 ###### Art. 59 Travaux de préparation et de libération (art. 53, al. 2, LAAM)
 
@@ -867,19 +913,18 @@ Les sous-officiers, les sous-officiers supérieurs et les officiers peuvent êtr
 - c. des préparatifs administratifs et logistiques des services d’instruction;
 - d. des travaux de libération.
 
-###### Art. 60 Services accomplis hors des formations d’incorporation (art. 54 LAAM)
+###### Art. 60[^100] Services accomplis hors des formations (art. 54 LAAM)
 
 Les militaires peuvent être convoqués hors des formations pour les services ci-après:
 
-- a.[^55] le cours de présélection pour le détachement de reconnaissance de l’armée: 6 jours;
-- a<sup>bis</sup>.[^56] le cours de sélection pour le détachement de reconnaissance de l’armée: 19 jours;
-- b. l’audition dans le cadre des contrôles de sécurité relatifs aux personnes: 1 jour;
-- c. la partie pratique du cours de reconversion pour drones: 26 jours;
-- d. l’examen d’aptitude en vue d’un engagement au sein du service de promotion de la paix: 2 jours;
-- e. les cours d’introduction, techniques et de base: au maximum 19 jours;
-- f. l’instruction axée sur l’engagement pour le service de promotion de la paix: selon le besoin;
-- g. l’examen médical en vue d’une réévaluation de l’aptitude: 1 jour;
-- h. l’examen des aptitudes médico-aéronautiques conformément à l’art. 7, al. 2, de l’ordonnance du 19 novembre 2003 sur le service de vol militaire[^57] afin que l’Institut de médecine aéronautique détermine les aptitudes physiques: 1 jour.
+- a. l’examen d’aptitude en vue de l’incorporation dans l’aumônerie de l’armée, le Service psycho-pédagogique de l’armée et le service social de l’armée: 1 jour;
+- b. l’examen d’aptitude en vue de l’incorporation en tant que plongeur de l’armée: au maximum 4 jours;
+- c. le cours de présélection pour le détachement de reconnaissance de l’armée: 6 jours;
+- d. le cours de sélection pour le détachement de reconnaissance de l’armée: 19 jours;
+- e. l’examen de l’aptitude physique par l’Institut de médecine aéronautique selon l’art. 7, al. 2, de l’ordonnance du 18 mars 2022 sur le service de vol militaire[^101]: 1 jour;
+- f. le cours de reconversion pour personnel médical: 26 jours;
+- g. la partie pratique du cours de reconversion pour drones: 26 jours;
+- h. les cours d’introduction, cours techniques et cours de base: au maximum 19 jours.
 
 ###### Art. 61 Services particuliers pour les cadres (art. 55, al. 3, let. b, LAAM)
 
@@ -899,7 +944,7 @@ Les sous-officiers, les sous-officiers supérieurs et les officiers peuvent êtr
   - 2. des cours de base du Centre de compétences pour la médecine militaire et de catastrophe de 20 jours au maximum;
 - c. une fois pour la partie théorique du cours de reconversion pour drones, 14 jours au maximum.
 
-<sup>2</sup> Les officiers spécialistes nouvellement nommés peuvent être introduits dans leur fonction lors d’un cours d’introduction ou d’un service pratique de 19 jours au maximum.[^58]
+<sup>2</sup> Les officiers spécialistes nouvellement nommés peuvent être introduits dans leur fonction lors d’un cours d’introduction ou d’un service pratique de 19 jours au maximum.[^102]
 
 <sup>3</sup> Les futurs sous-officiers de carrière et officiers de carrière peuvent être convoqués à des examens d’aptitude (sélections) pour un total de 4 jours de service d’instruction au maximum.
 
@@ -912,9 +957,9 @@ En l’espace de deux années consécutives, les militaires mentionnés ci-aprè
 - a. militaires de la troupe: 63 jours au maximum;
 - b. sous-officiers, sous-officiers supérieurs et officiers subalternes: 69 jours au maximum;
 - c. sous-officiers supérieurs et officiers subalternes des états-majors, capitaines et officiers supérieurs: 75 jours au maximum;
-- d. personnel militaire ayant dépassé les limites d’âge visées à l’art. 13 LAAM pour les grades de milice: 75 jours au maximum.[^59]
+- d. personnel militaire ayant dépassé les limites d’âge visées à l’art. 13 LAAM pour les grades de milice: 75 jours au maximum.[^103]
 
-<sup>2</sup> Les services d’instruction volontaires et les instructions axées sur l’engagement pour le service de promotion de la paix ne sont pas pris en compte dans ces plafonds fixés pour deux années consécutives.
+<sup>2</sup> Les services d’instruction volontaires ne sont pas pris en compte dans ces plafonds fixés pour deux années consécutives.[^104]
 
 ## Section 6 Instruction des militaires en service long (art. 54a LAAM)
 
@@ -929,7 +974,7 @@ En l’espace de deux années consécutives, les militaires mentionnés ci-aprè
 Les militaires en service long ne sont plus convoqués pour des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si la part de jours de service imputables à la durée totale des services d’instruction conformément à l’art. 47, al. 1, qu’il leur reste à accomplir ne dépasse pas:
 
 - a. pour les militaires de la troupe: 5 %;
-- b. pour les cadres: 10 %.[^60]
+- b. pour les cadres: 10 %.[^105]
 
 <sup>3</sup>
 
@@ -946,7 +991,7 @@ Les militaires ayant reçu une proposition pour un perfectionnement accomplissen
 
 <sup>2</sup> L’instruction des cadres est généralement accomplie dans son intégralité conformément au tableau de convocation militaire officiel. Les militaires peuvent demander de l’accomplir en plusieurs parties, si leur intérêt ou l’intérêt de leur employeur au fractionnement l’emporte sur l’intérêt public à ce qu’il soit accompli sans interruption. Le cdmt Instr statue sur les demandes.
 
-<sup>3</sup> L’instruction des cadres est considérée comme achevée pour les militaires ayant accompli au moins 75 % du service lors de la libération et dont la qualification atteint au moins le niveau «suffisant».[^61]
+<sup>3</sup> L’instruction des cadres est considérée comme achevée pour les militaires ayant accompli au moins 75 % du service lors de la libération et dont la qualification atteint au moins le niveau «suffisant».[^106]
 
 <sup>4</sup> Les militaires qui n’ont pas achevé le service d’instruction des cadres sont convoqués dans les meilleurs délais pour accomplir les jours restants conformément à l’al. 2.
 
@@ -954,12 +999,12 @@ Les militaires ayant reçu une proposition pour un perfectionnement accomplissen
 
 <sup>1</sup>
 
-Les aspirants visant l’exercice d’une fonction de sous-officier, de sous-officier supérieur ou d’officier ne doivent pas accomplir les services d’instruction des cadres conformément à l’annexe 2:[^62]
+Les aspirants visant l’exercice d’une fonction de sous-officier, de sous-officier supérieur ou d’officier ne doivent pas accomplir les services d’instruction des cadres conformément à l’annexe 2:[^107]
 
 - a. s’ils ont enseigné des blocs d’instruction dans des services d’instruction de base ou des services d’instruction des cadres ou s’ils les ont suivis dans l’exercice de leurs activités professionnelles;
 - b. s’ils ont suivi d’autres services d’instruction ou effectué une autre instruction au contenu identique ou très semblable.
 
-<sup>2</sup> En cas de promotion à un grade supérieur ou à une nouvelle fonction, ils accomplissent les services d’instruction des cadres visés à l’annexe 2 dans les cinq ans suivant l’approbation de la proposition. Les médecins militaires, pharmaciens, dentistes et vétérinaires accomplissent ces services d’instruction des cadres au plus tard trois ans après avoir obtenu leur diplôme fédéral.[^63]
+<sup>2</sup> En cas de promotion à un grade supérieur ou à une nouvelle fonction, ils accomplissent les services d’instruction des cadres visés à l’annexe 2 dans les cinq ans suivant l’approbation de la proposition. Les médecins militaires, pharmaciens, dentistes et vétérinaires accomplissent ces services d’instruction des cadres au plus tard trois ans après avoir obtenu leur diplôme fédéral.[^108]
 
 <sup>3</sup> Tant qu’une nouvelle proposition de perfectionnement n’a pas été délivrée, ils accomplissent les services d’instruction correspondant à leur grade actuel.
 
@@ -971,7 +1016,7 @@ Les aspirants visant l’exercice d’une fonction de sous-officier, de sous-off
 
 Font partie de l’administration militaire au sens de l’art. 59, al. 2, LAAM:
 
-- a. les unités administratives du Groupement Défense;
+- a.[^109] les unités administratives du Groupement Défense et de l’Office de l’auditeur en chef;
 - b. les unités administratives des cantons chargées d’appliquer le droit militaire fédéral.
 
 <sup>2</sup> Seuls les militaires astreints aux services d’instruction peuvent être convoqués pour accomplir un service dans des écoles et des cours ou dans l’administration militaire et ses exploitations.
@@ -1029,22 +1074,22 @@ Pour la tâche visée à l’art. 61, al. 3, LAAM, peuvent être mis à disposit
 - a. des militaires en service long accomplissant leur service d’instruction des formations;
 - b. du personnel militaire.
 
-## Section 10 Libération anticipée du recrutement ou des services d’instruction[^64]
+## Section 10 Libération anticipée du recrutement ou des services d’instruction[^110]
 
 ###### Art. 70
 
 <sup>1</sup>
 
-La personne responsable procède à la libération anticipée de militaires des services d’instruction lorsque des motifs impérieux d’ordre personnel ou de service l’exigent, notamment:[^65]
+La personne responsable procède à la libération anticipée de militaires des services d’instruction lorsque des motifs impérieux d’ordre personnel ou de service l’exigent, notamment:[^111]
 
 - a. lorsqu’un acte punissable relevant de la juridiction militaire ou civile est fortement soupçonné et que la présence des suspects à la troupe n’est plus tolérable;
-- b.[^66] lorsqu’une procédure d’exclusion de l’armée, de dégradation ou de changement de fonction a été entamée;
+- b.[^112] lorsqu’une procédure d’exclusion de l’armée, de dégradation ou de changement de fonction a été entamée;
 - c. lorsqu’une interdiction de convocation a été prononcée;
 - d. lorsque, conformément à l’art. 39, un changement de fonction doit avoir lieu;
 - e. lorsque la demande d’admission au service civil a été définitivement approuvée;
 - f. lorsque l’on constate que la personne en service d’instruction des cadres n’est pas apte à revêtir un grade supérieur ou à assumer la nouvelle fonction et que la proposition est retirée.
 
-<sup>2</sup> Les commandants des centres de recrutement procèdent à la libération anticipée de conscrits participant au recrutement lorsqu’une procédure de non-recrutement est entamée.[^67]
+<sup>2</sup> Les commandants des centres de recrutement procèdent à la libération anticipée de conscrits participant au recrutement lorsqu’une procédure de non-recrutement est entamée.[^113]
 
 # Chapitre 4 Grades et fonctions
 
@@ -1079,7 +1124,7 @@ Pour une incorporation dans une fonction particulière ou pour une promotion à 
   les militaires doivent:
   - 1. avoir achevé les services d’instruction obligatoires pour obtenir un grade supérieur conformément à l’annexe 2 ou 4, ou les services d’instruction obligatoires pour assumer une nouvelle fonction sans changement de grade,
   - 2. disposer des connaissances orales et écrites d’une deuxième langue officielle requises pour l’exercice de leur nouvelle fonction ou pouvoir se faire comprendre en tant que supérieur dans les langues officielles de leurs subordonnés;
-- c. une décision exécutoire nécessaire au sens de l’OCSP[^68] a été rendue et l’autorité décisionnelle a donné son autorisation.
+- c. une décision exécutoire nécessaire au sens de l’OCSP[^114] a été rendue et l’autorité décisionnelle a donné son autorisation.
 
 <sup>3</sup> Les connaissances du militaire acquises au civil et dans l’armée sont prises en compte dans la mesure du possible lors de l’incorporation dans une fonction particulière ou de la promotion à un grade supérieur.
 
@@ -1089,7 +1134,7 @@ Pour une incorporation dans une fonction particulière ou pour une promotion à 
 
 <sup>2</sup>
 
-Peuvent recevoir une qualification:
+Reçoivent une qualification:[^115]
 
 - a. les participants aux services d’instruction de base et des cadres;
 - b. les cadres dans les services d’instruction des formations;
@@ -1139,7 +1184,7 @@ Le Groupement Défense octroie, pour la durée de l’engagement, le grade milit
 
 <sup>3</sup> Il ne donne droit ni à une attribution définitive de la fonction ni à une proposition de perfectionnement ou de promotion pour exercer une fonction similaire.
 
-###### Art. 78[^69] Attribution d’une fonction de cadre par intérim (art. 103, al. 1, LAAM)
+###### Art. 78[^116] Attribution d’une fonction de cadre par intérim (art. 103, al. 1, LAAM)
 
 <sup>1</sup> Lorsqu’un militaire ne remplit pas toutes les conditions pour assumer une fonction de cadre, le cdmt Instr peut lui attribuer la fonction par intérim après consultation du service compétent pour la promotion conformément à l’annexe 3.
 
@@ -1170,10 +1215,10 @@ Des soldats, appointés, sous-officiers et sous-officiers supérieurs peuvent ê
 
 - a. sur la base de leur activité professionnelle ou de leur expérience pratique, de leur formation achevée au civil ou de leurs qualifications civiles, ils disposent des connaissances spécialisées et techniques nécessaires pour exercer la fonction d’officier prévue;
 - b. ils sont médicalement aptes à exercer cette fonction;
-- c. une décision exécutoire nécessaire au sens de l’OCSP[^70] a été rendue et l’autorité décisionnelle a donné son autorisation, et que
+- c. une décision exécutoire nécessaire au sens de l’OCSP[^117] a été rendue et l’autorité décisionnelle a donné son autorisation, et que
 - d. les militaires se déclarent prêts à accomplir les services liés à la fonction.
 
-<sup>3</sup> Les futurs officiers spécialistes de l’Aumônerie de l’armée, du Service psycho-pédagogique de l’armée et du Service social de l’armée achèvent un stage de formation technique de 19 jours avant d’être nommés.
+<sup>3</sup> Les futurs officiers spécialistes de l’aumônerie de l’armée, du Service psycho-pédagogique de l’armée et du service social de l’armée achèvent un stage de formation technique de 40 jours au maximum avant d’être nommés.[^118]
 
 <sup>4</sup> Le Groupement Défense fixe les fonctions d’officier qui peuvent être confiées à un officier spécialiste.
 
@@ -1221,13 +1266,13 @@ Les militaires sont convoqués à des services d’instruction:
 
 ###### Art. 84 Mise sur pied publique de l’armée (art. 132, let. e, et 144, al. 1, LAAM)
 
-<sup>1</sup> Le Groupement Défense établit la mise sur pied militaire au plus tard à la fin de mois de septembre de chaque année, par une publication sur Internet[^71]. L’information est en outre affichée dans toutes les communes politiques.
+<sup>1</sup> Le Groupement Défense établit la mise sur pied militaire au plus tard à la fin de mois de septembre de chaque année, par une publication sur Internet[^119]. L’information est en outre affichée dans toutes les communes politiques.
 
 <sup>2</sup> La mise sur pied comprend les dates des services d’instruction de l’année suivante. Font exception les services d’instruction qui ne sont pas publiés pour des raisons de confidentialité.
 
 <sup>3</sup> La mise sur pied peut être adaptée en cas de besoin impératif de l’armée. Les personnes concernées par ces adaptations sont informées immédiatement par voie postale ou électronique.
 
-<sup>4</sup> Le DDPS peut notamment décider, pour des mesures exceptionnelles et dans le but d’augmenter leur disponibilité, de convoquer certains détachements ou formations avant ou après la date prévue dans la mise sur pied publique de l’armée.
+<sup>4</sup> Le DDPS peut notamment décider, pour des mesures exceptionnelles et dans le but d’augmenter la disponibilité de certains détachements ou de certaines formations, de les convoquer avant ou après la date prévue dans la mise sur pied publique de l’armée ou de les licencier plus tard.[^120]
 
 ###### Art. 85 Convocation personnelle (art. 144, al. 1, LAAM)
 
@@ -1235,7 +1280,7 @@ Les militaires dont le service d’instruction ne figure pas sur la mise sur pie
 
 ###### Art. 86 Avis de service (art. 144, al. 1, LAAM)
 
-<sup>1</sup> Tous les militaires reçoivent un avis de service par voie postale ou électronique au plus tard 21 semaines avant le début d’un service de plus de deux jours.[^72]
+<sup>1</sup> Tous les militaires reçoivent un avis de service par voie postale ou électronique au plus tard 21 semaines avant le début d’un service de plus de deux jours.[^121]
 
 <sup>2</sup> Si la mise sur pied publique ou la convocation personnelle est adaptée après l’envoi de l’avis de service, les informations données sur l’adaptation font office d’avis de service.
 
@@ -1300,13 +1345,13 @@ La demande contient:
 Les demandes sont acceptées lorsque:
 
 - a. l’intérêt privé du requérant pour un déplacement du service d’instruction l’emporte à ce moment-là sur l’intérêt public relatif à l’accomplissement du service d’instruction, et que l’intérêt privé ne peut être satisfait par l’octroi d’un congé personnel, par l’interruption du service ou par l’accomplissement d’un service fractionné;
-- b.[^73] le requérant a déjà accompli des services d’instruction d’une durée de quatre semaines au moins dans une année civile ou qu’il a reçu une convocation pour effectuer un tel service.
+- b.[^122] le requérant a déjà accompli des services d’instruction d’une durée de quatre semaines au moins dans une année civile ou qu’il a reçu une convocation pour effectuer un tel service.
 
 <sup>3</sup> Les demandes déposées hors du délai visé à l’art. 90, al. 2, ne peuvent être acceptées que pour des motifs personnels postérieurs.
 
-###### Art. 92 Accomplissement du cours de répétition supplémentaire (art. 51, al. 1, et 144, al. 1, LAAM)
+###### Art. 92 Accomplissement de cours de répétition supplémentaires[^123] (art. 51, al. 1, et 144, al. 1, LAAM)
 
-<sup>1</sup> Les militaires dont la demande de déplacement d’un cours de répétition a été acceptée peuvent déposer ultérieurement une demande auprès du service responsable de la tenue du contrôle pour accomplir un cours de répétition supplémentaire.
+<sup>1</sup> Les militaires dont la demande de déplacement d’un cours de répétition a été acceptée peuvent déposer durant les années suivantes une demande auprès du service responsable de la tenue du contrôle pour accomplir un cours de répétition supplémentaire.[^124]
 
 <sup>2</sup> La demande est acceptée si le besoin de l’armée est prouvé et que les plafonds fixés à l’art. 62, al. 1, ne sont pas dépassés.
 
@@ -1316,9 +1361,11 @@ Le Groupement Défense édicte des directives sur la procédure et garantit une 
 
 # Chapitre 6 Libération de l’armée et des obligations militaires
 
-###### Art. 94 Moment, motifs de libération et traitement administratif (art. 49, al. 2, 54a, al. 4, et 122 LAAM)
+###### Art. 94 Moment, motifs de libération et traitement administratif (art. 3, al. 3, 49, al. 2, 54a, al. 4, et 122 LAAM)[^125]
 
 <sup>1</sup> La libération de l’armée ou des obligations militaires a lieu à la fin de l’année où l’événement déterminant survient.
+
+<sup>1bis</sup> Sur demande, les femmes peuvent être libérées de l’armée et des obligations militaires avant d’atteindre l’âge fixé à l’art. 13 LAAM, après avoir accompli au moins trois services de promotion de la paix d’une durée totale de 30 mois au minimum.[^126]
 
 <sup>2</sup>
 
@@ -1340,8 +1387,8 @@ Sont réputés motifs de libération pour les militaires dont les obligations mi
 
 Font exception:
 
-- a. les militaires interdits de convocation au service militaire ou exclus de l’armée conformément à la LAAM ou au code pénal militaire du 13 juin 1927[^74];
-- b. les militaires de carrière dont les rapports de travail auprès du DDPS ont été résiliés suite à une faute de l’employé en vertu de l’art. 10, al. 3 ou 4, de la loi du 24 mars 2000 sur le personnel de la Confédération[^75].
+- a. les militaires interdits de convocation au service militaire ou exclus de l’armée conformément à la LAAM ou au code pénal militaire du 13 juin 1927[^127];
+- b. les militaires de carrière dont les rapports de travail auprès du DDPS ont été résiliés suite à une faute de l’employé en vertu de l’art. 10, al. 3 ou 4, de la loi du 24 mars 2000 sur le personnel de la Confédération[^128].
 
 # Chapitre 7 Compétences de la Confédération et des cantons
 
@@ -1444,10 +1491,10 @@ Le commandant d’arrondissement est compétent pour:
   - 5. la langue maternelle,
   - 6. la profession,
   - 7. l’adresse de domicile,
-  - 8. le numéro AVS[^76];
+  - 8. le numéro AVS[^129];
 - b. la tenue des données de contrôle visées à la let. a pour les conscrits;
 - c. la tenue des données de contrôle visées à la let. a pour les personnes astreintes au service militaire, pour autant que cette compétence ne relève pas d’un autre service conformément au droit fédéral;
-- d. l’établissement et la remise, avant le recrutement, du livret de service à la personne astreinte;
+- d.[^130] l’établissement et la remise, avant le recrutement, du livret de service à la personne astreinte pour autant qu’un tel document soit remis;
 - e. l’établissement et la remise d’un duplicata en cas de perte du livret de service, moyennant un émolument de 300 francs au maximum;
 - f. la recherche des motifs de tout conscrit qui n’est pas entré au service pour le recrutement;
 - g. la recherche du domicile de tout conscrit ou de toute personne astreinte au service militaire, qui n’est pas présent à l’adresse indiquée;
@@ -1479,8 +1526,8 @@ Les commandants contrôlent, lors de chaque service de leur formation, si les do
 
 Le cdmt Instr est compétent pour:
 
-- a. l’élaboration du livret de service;
-- b. l’établissement et la remise du livret de service aux personnes qui s’annoncent volontairement pour le service militaire;
+- a.[^131] l’élaboration de l’attestation de l’accomplissement des obligations militaires;
+- b.[^132] l’établissement et la remise de l’attestation de l’accomplissement des obligations militaires aux personnes qui accomplissent du service lorsque la compétence n’échoit pas aux commandements d’arrondissement;
 - c. l’incorporation des soldats dans une formation;
 - d. la réincorporation et le transfert des militaires;
 - e. la recherche des motifs pour lesquels un militaire n’est pas entré au service auquel il a été convoqué et la décision de transmettre les résultats de la recherche à la justice militaire;
@@ -1528,27 +1575,27 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 <sup>2</sup> Dès le 1<sup>er</sup> janvier 2018, sur demande du militaire et du commandement compétent, les officiers subalternes, les capitaines et les officiers spécialistes incorporés dans une fonction d’officier subalterne ou de capitaine peuvent prolonger leurs obligations militaires jusqu’au 31 décembre 2022 au plus tard, dès lors que les conditions de prolongation visées à l’art. 21, al. 1, sont remplies.
 
-###### Art. 109 Durée totale des services d’instruction lors d’une promotion ou d’une prise de fonction avant le 1<sup>er</sup> janvier 2018 (art. 42 LAAM)[^77]
+###### Art. 109 Durée totale des services d’instruction lors d’une promotion ou d’une prise de fonction avant le 1<sup>er</sup> janvier 2018 (art. 42 LAAM)[^133]
 
 <sup>1</sup>
 
-Pour les militaires désignés ci-après qui ont été promus avant le 1<sup>er</sup> janvier 2018 à leur grade actuel, le nombre de jours de service d’instruction à accomplir s’élève à:[^78]
+Pour les militaires désignés ci-après qui ont été promus avant le 1<sup>er</sup> janvier 2018 à leur grade actuel, le nombre de jours de service d’instruction à accomplir s’élève à:[^134]
 
 - a. pour les appointés-chefs: 245 jours;
-- a<sup>bis</sup>.[^79] pour les appointés-chefs grenadiers: 280 jours;
+- a<sup>bis</sup>.[^135] pour les appointés-chefs grenadiers: 280 jours;
 - b. pour les caporaux: 260 jours;
 - c. pour les sergents: 400 jours;
-- d.[^80] pour les sergents grenadiers: 425 jours;
-- d<sup>bis</sup>.[^81] pour les sergents éclaireurs parachutistes: 865 jours;
+- d.[^136] pour les sergents grenadiers: 425 jours;
+- d<sup>bis</sup>.[^137] pour les sergents éclaireurs parachutistes: 865 jours;
 - e. pour les sergents-chefs: 430 jours;
-- e<sup>bis</sup>.[^82] pour les sergents-chefs éclaireurs parachutistes: 865 jours;
+- e<sup>bis</sup>.[^138] pour les sergents-chefs éclaireurs parachutistes: 865 jours;
 - f. pour les sergents-majors: 450 jours;
 - g. pour les sergents-majors chefs et les fourriers: 500 jours;
 - h. pour les adjudants sous-officiers: 620 jours;
 - i. pour les adjudants d’état-major: 630 jours;
 - j. pour les adjudants-majors et les adjudants-chefs: 730 jours;
 - k. pour les officiers subalternes: 600 jours;
-- k<sup>bis</sup>.[^83] pour les officiers subalternes éclaireurs parachutistes: 1105 jours.
+- k<sup>bis</sup>.[^139] pour les officiers subalternes éclaireurs parachutistes: 1105 jours.
 
 <sup>2</sup>
 
@@ -1556,7 +1603,7 @@ Pour les militaires désignés ci-après qui ont effectué leur école d’offic
 
 - a. pour les médecins militaires et les pharmaciens: 456 jours;
 - b. pour les dentistes: 538 jours;
-- c. pour les vétérinaires: 536 jours.[^84]
+- c.[^140] pour les vétérinaires et les inspecteurs des denrées alimentaires de l’armée: 536 jours.[^141]
 
 <sup>2bis</sup>
 
@@ -1564,11 +1611,11 @@ Pour les membres du service de vol militaire désignés ci-après qui ont été 
 
 - a. pour les capitaines en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1311 jours;
 - b. pour les majors en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1368 jours;
-- c. pour les lieutenants-colonels en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1380 jours.[^85]
+- c. pour les lieutenants-colonels en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1380 jours.[^142]
 
-<sup>3</sup> Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel ou incorporés dans leur fonction actuelle avant le 1<sup>er</sup> janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.[^86]
+<sup>3</sup> Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel ou incorporés dans leur fonction actuelle avant le 1<sup>er</sup> janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.[^143]
 
-###### Art. 109a[^87] Durée totale des services d’instruction pour les militaires non incorporés dans l’armée active pour des raisons d’effectifs (art. 60 LAAM)
+###### Art. 109a[^144] Durée totale des services d’instruction pour les militaires non incorporés dans l’armée active pour des raisons d’effectifs (art. 60 LAAM)
 
 Les militaires qui n’avaient pas encore accompli la durée totale des services d’instruction au 31 décembre 2017 et n’étaient pas incorporés dans l’armée active pour des raisons d’effectifs se voient imputer 19 jours sur la durée totale des services d’instruction pour chaque année civile passée dans cette situation, sous déduction des jours de service d’instruction effectivement accomplis ou déplacés pour des raisons personnelles.
 
@@ -1592,7 +1639,7 @@ Les sous-officiers, sous-officiers supérieurs et officiers subalternes qui ont 
 - b. sergents-majors, sergents-majors chefs et fourriers: 500 jours;
 - c. officiers subalternes: 600 jours.
 
-<sup>3</sup> Les militaires en service long visés aux al. 1 et 2 ne sont plus convoqués à des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si le nombre de jours de service imputables à la durée totale des services d’instruction qu’il leur reste à accomplir ne dépasse pas la part visée à l’art. 63, al. 2<sup>bis</sup>.[^88]
+<sup>3</sup> Les militaires en service long visés aux al. 1 et 2 ne sont plus convoqués à des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si le nombre de jours de service imputables à la durée totale des services d’instruction qu’il leur reste à accomplir ne dépasse pas la part visée à l’art. 63, al. 2<sup>bis</sup>.[^145]
 
 ###### Art. 112 École de sous-officiers pendant la première semaine de janvier 2018
 
@@ -1645,11 +1692,11 @@ Annexe 1
 | Services d’instruction de base | Services de perfectionnement de la troupe |  |  |
 |---|---|---|---|
 | Instruction de base | Instruction des sous-officiers, des sous-officiers supérieurs et des officiers (services d’instruction des cadres) | Services d’instruction des formations | Services particuliers pour les cadres |
-| – École de recrues<sup>1</sup>(y compris les cours techniques pour les spécialistes visés à l’art. 50 LAAM) | Instruction des cadres – Stage de formation de sous-officiers supérieurs<sup>1</sup>– École de sous-officiers chefs de cuisine<sup>1</sup>– École d’officiers<sup>1</sup>– École de sous-officiers<sup>1</sup>[tab] | Cours de répétition – Cours préparatoire de cadres<sup>2</sup>– Cours de répétition<sup>2</sup>(les sous-officiers supérieurs et les officiers incorporés dans un état-major de Grande Unité ou de corps de troupe accomplissent, en lieu et place de cours de répétition, des cours d’état-major<sup>2</sup>, des exercices-cadres d’état-major<sup>3</sup>, des exercices d’état-major<sup>3</sup>, des exercices d’ensemble des troupes<sup>3</sup> et des cours d’entraînement des Forces aériennes<sup>2</sup>) | – Cours technique<sup>2</sup>– Remise de commandement<sup>4</sup>– Cours de base du Centre de compétences pour la médecine militaire et la médecine de catastrophe<sup>2</sup>– Rapport<sup>4</sup>– Service d’arbitrage<sup>3</sup>– Cours d’entraînement<sup>2</sup>– Visite à la troupe<sup>4</sup>– Direction d’exercice<sup>3</sup> |
+| – École de recrues<sup>1</sup>(y compris les cours techniques pour les spécialistes visés à l’art 50 LAAM) | Instruction des cadres – Stage de formation de sous-officiers supérieurs<sup>1</sup>– École de sous-officiers chefs de cuisine<sup>1</sup>– École d’officiers<sup>1</sup>– École de sous-officiers<sup>1</sup> | Cours de répétition – Cours préparatoire de cadres<sup>2</sup>– Cours de répétition<sup>2</sup>(les sous-officiers supérieurs et les officiers incorporés dans un état-major de Grande Unité ou de corps de troupe accomplissent, en lieu et place de cours de répétition, des cours d’état-major<sup>2</sup>, des exercices-cadres d’état-major<sup>3</sup>, des exercices d’état-major<sup>3</sup>, des exercices d’ensemble des troupes<sup>3</sup> et des cours d’entraînement des Forces aériennes<sup>2</sup>) | – Cours technique<sup>2</sup>– Remise de commandement<sup>4</sup>– Cours de base du Centre de compétences pour la médecine militaire et la médecine de catastrophe<sup>2</sup>– Rapport<sup>4</sup>– Service d’arbitrage<sup>3</sup>– Cours d’entraînement<sup>2</sup>– Visite à la troupe<sup>4</sup>– Direction d’exercice<sup>3</sup> |
 |  |  | Travaux de préparation et de licenciement – Travaux de licenciement<sup>2</sup>– Reconnaissance<sup>2</sup>– Rapports tenus pour la préparation de services d’instruction<sup>4</sup> |  |
 |  | Services d’instruction durant une école de recrues – Cours préparatoire de cadres<sup>2</sup>– Service pratique<sup>1</sup> |  |  |
-|  |  | Services accomplis hors de la formation d’incorporation – Cours de présélection et cours de sélection pour le détachement de reconnaissance de l’armée<sup>2</sup>[tab]– Audition pour contrôle de sécurité relatif aux personnes<sup>4</sup>– Cours de reconversion sur drones (partie pratique)<sup>2</sup>– Examen d’aptitude pour l’engagement au service de promotion de la paix<sup>4</sup>– Cours d’introduction, cours technique, cours de reconversion ou cours de base<sup>2</sup>– Instruction axée sur l’engagement pour un service de promotion de la paix<sup>2</sup>– Examen médical pour apprécier l’aptitude<sup>4</sup>– Cours pour tireurs restés<sup>2</sup> |  |
-|  | Autres services d’instruction pour un grade supérieur, pour une nouvelle fonction ou pour une reconversion – Cours de reconversion sur drones (partie théorique)<sup>2</sup>– Stage de formation de commandement<sup>1</sup>– Stage de formation d’État-major général<sup>1</sup>– Cours de cadres en médecine<sup>2</sup>– Cours de cadres en service vétérinaire<sup>2</sup>– Service pratique dans les centres médicaux régionaux, dans un domaine des Affaires sanitaires ou dans un service d’instruction des formations<sup>2</sup>– Cours spécial pour grenadiers et éclaireurs parachutistes<sup>2</sup>– Stage de formation technique<sup>1</sup> |  | Légende:1 Écoles2 Cours3 Exercices4 Rapports |
+|  |  | Services accomplis hors des formations – Cours de présélection et cours de sélection pour le détachement de reconnaissance de l’armée<sup>2</sup>– Cours de reconversion sur drones (partie pratique)<sup>2</sup>– Cours d’introduction, cours technique, cours de reconversion ou cours de base<sup>2</sup>– Examen d’aptitude pour l’aumônerie de l’armée, le Service psycho-pédagogique de l’armée et le service social de l’armée<sup>4</sup>– Examen d’aptitude en tant que plongeur de l’armée<sup>4</sup>– Examen de l’aptitude physique par l’Institut de médecine aéronautique<sup>4</sup>– Cours de reconversion pour personnel médical (médecine militaire et de catastrophe)<sup>2</sup> |  |
+|  | Autres services d’instruction pour un grade supérieur, pour une nouvelle fonction ou pour une reconversion – Cours de reconversion sur drones (partie théorique)<sup>2</sup>– Stage de formation de commandement<sup>1</sup>– Stage de formation d’état-major général<sup>1</sup>– École d’officiers médecins militaires<sup>1</sup>– Cours de cadres en service vétérinaire<sup>2</sup>– Service pratique dans les centres médicaux régionaux, dans les domaines des Affaires sanitaires ou dans un service d’instruction des formations<sup>2</sup>– Cours spécial pour grenadiers et éclaireurs parachutistes<sup>2</sup>– Stage de formation technique<sup>1</sup>– Stage de formation opératif de l’armée<sup>2</sup> |  | Légende:1 Écoles2 Cours3 Exercices4 Rapports |
 |  |  | Militaires en service long – Solde des jours de service à accomplir sans interruption<sup>2</sup> |  |
 
 Annexe 2
@@ -1658,129 +1705,139 @@ Annexe 2
 
 # Durée en jours des écoles de recrues et durée maximale de l’instruction des cadres et des services d’instruction
 
-| Carrière (instruction de base et des cadres) | Grade actuel | Grade visé | Fonction |  | Instruction de base |  |  |  | Service d’instruction des cadres |  |  |
+| Carrière (instruction de base et des cadres) | Grade actuel | Grade visé | Fonction | Instruction de base |  |  |  |  | Services d’instruction des cadres |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  | Recrutement | Examen d’aptitude | École de recrues <br>(y c. les cours techniques pour spécialistes visés à l’art. 50 LAAM) |  | École de sous-officiers | École de sous-officiers chefs de cuisine | Cours préparatoire de cadres et service pratique dans une école de recrues |
+| 1.0 | Recr | Sdt | Toutes les fonctions, sauf exception | 3 |  | 124/159 | Le militaire effectue une école de recrues de 159 jours au Centre d’instruction des forces spéciales pour l’exercice des fonctions suivantes: soldat de sûreté des forces spéciales, soldat de l’échelon de conduite des forces spéciales, soldat de ravitaillement des forces spéciales, soldat des transmissions des forces spéciales, soldat lance-mines des forces spéciales, et pour l’exercice des fonctions logistiques au Centre d’instruction des forces spéciales suivantes: ordonnance de bureau, comptable de troupe, cuisinier de troupe, cuisinier de troupe militaire en service long, soldat d’exploitation. |  |  |  |
+|  |  |  | Spécialiste de montagne | 3 | 2 | 124 |  |  |  |  |
+|  |  |  | Grenadier et éclaireur parachutiste | 3 | 2 | 159 |  |  |  |  |
+|  |  |  | Soldat sanitaire aspirant médecin Soldat d’hôpital aspirant médecin | 3 |  | 82/124 | Les aspirants accomplissent une instruction de base de 82 jours. S’ils ne réussissent pas la carrière de cadres pour devenir officiers, ils sont convoqués pour effectuer le solde de leur instruction de base de 124 jours. |  |  |  |
+|  |  |  | Soldat aspirant vétérinaire |  |  | 82/124 |  |  |  |  |
+| 1.1 | Sdt | App | Toutes les fonctions | Une fois le grade de soldat obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |
+| 2.0 | Sdt App | Sgt | Chef de groupe Chef de groupe spécialiste de montagne |  |  |  |  | 27 |  | 12–131* |
+|  |  |  | Chef de groupe grenadier Chef de groupe éclaireur parachutiste Chef de groupe exerçant une fonction relevant des forces spéciales |  |  |  |  | 40 |  | 47–124* |
+|  |  |  | Chef de cuisine |  |  |  |  |  | 40 | 33–131* |
+| 2.1 | Sgt | Sgt-chef | Remplaçant du chef de section | Une fois le grade de sergent obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |
+
+| Carrière de cadres | Grade actuel | Grade visé | Fonction | Service d’instruction des cadres |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Recrutement | Examen d’aptitude | École de recrues <br>(y compris les cours techniques pour spécialistes visés à l’art. 50 LAAM) |  | École de sous-officiers | École de sous-officiers chefs de cuisine | Cours préparatoire de cadres et service pratique dans une école de recrues |  |
-| 1.0 | Recr | Sdt | Toutes les fonctions, sauf exception | 3 |  | 124/159 | Le militaire effectue une école de recrues de 159 jours au Centre d’instruction des forces spéciales pour l’exercice des fonctions suivantes: soldat de sûreté des forces spéciales, soldat de détachement de commandement des forces spéciales, soldat de ravitaillement des forces spéciales, et pour l’exercice des fonctions logistiques au Centre d’instruction des forces spéciales suivantes: ordonnance de bureau, comptable de troupe, cuisinier de troupe, cuisinier de troupe militaire en service long, soldat d’exploitation. |  |  |  |  |
-|  |  |  | Spécialiste de montagne | 3 | 2 | 124 |  |  |  |  |  |
-|  |  |  | Grenadier et éclaireur parachutiste | 3 | 2 | 159 |  |  |  |  |  |
-|  |  |  | Soldat sanitaire aspirant médecin Soldat d’hôpital aspirant médecin | 3 |  | 82/124 | L’aspirant accomplit une instruction de base de 82 jours. S’il ne réussit pas l’instruction des cadres pour devenir officier, l’ancien aspirant est convoqué pour effectuer le solde de son instruction de base (124 jours). |  |  |  |  |
-|  |  |  | Soldat aspirant vétérinaire |  |  | 82/124 |  |  |  |  |  |
-| 1.1 | Sdt | App | Toutes les fonctions | Une fois le grade de soldat obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |
-| 2.0 | Sdt App | Sgt | Chef de groupe Chef de groupe spécialiste de montagne |  |  |  |  | 27 |  | 12–131* |  |
-|  |  |  | Chef de groupe grenadier Chef de groupe éclaireur parachutiste |  |  |  |  | 40 |  | 47–124* |  |
-|  |  |  | Chef de cuisine |  |  |  |  |  | 40 | 33–131* |  |
-| 2.1 | Sgt | Sgt chef | Remplaçant du chef de section | Une fois le grade de sergent obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |
-| 2.2 | Sgt | Sgt chef | Directeur tambours | Accomplissement d’un stage de formation technique pour sof tambours de 12 jours. |  |  |  |  |  |  |  |
-| Carrière de cadres | Grade actuel | Grade visé | Fonction | Services d’instruction des cadres |  |  |  |  |  |  |  |
-|  |  |  |  | Stage de formation technique | Stage de formation de sous-officiers supérieurs | Cours préparatoire de cadres et service pratique dans une école de recrues | Stage de formation technique logistique | Stage de formation de commandement corps de troupe | Service pratique dans un service d’instruction des formations | Stage de formation technique B | Stage de formation de commandement Grande Unité |
+|  |  |  |  | Stage de formation technique | Stage de formation de sous-officiers supérieurs | CC et service pratique durant une école de recrues | Stage de formation technique logistique | Stage de formation de commandement corps de troupe | Service pratique dans un service d’instruction des formations | Stage de formation technique Grande Unité | Stage de formation de commandement Grande Unité |
 | 3.0 | Sgt Sgt chef | Sgtm |  | 5–26* |  | 0–131* |  |  |  |  |  |
-| 3.1 | Sgt Sgt chef Sgtm | Four | Fourrier |  | 40 | 0–131* |  |  |  |  |  |
+| 3.1 | Sgt Sgt chef Sgtm | Four | Fourrier |  | 52 | 0–131* |  |  |  |  |  |
 | 3.2 |  | Sgtm chef | Sergent-major d’unité |  |  |  |  |  |  |  |  |
 | 3.3 | Sgtm Four Sgtm chef | Adj sof |  |  |  |  | 26 |  | 26 |  |  |
 | 3.4 | Sgtm Four Sgtm chef Adj sof | Adj EM |  |  |  |  |  | 33 | 12 |  |  |
 | 3.5 | Adj EM | Adj maj |  |  |  |  |  |  |  | 0–21* | 12–38* |
-| 3.6 | Adj maj | Adj chef |  | Une fois le grade d’adjudant-major obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |
+| 3.6 | Adj maj | Adj chef |  |  |  |  |  |  |  |  | 0–38* |
 
 | Carrière de cadres | Grade actuel | Grade visé | Fonction | Service d’instruction des cadres |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | École d’officiers | Cours spécial pour grenadiers et éclaireurs parachutistes | Cours de cadres médecine | Cours de cadres en service vétérinaire | CC et service pratique dans une ER, un centre médical régional ou un domaine des Affaires sanitaires | Stage de formation de commandement unité | Stage de formation technique | Cours préparatoire de cadres et service pratique dans une ER | Stage de formation de commandement corps de troupe | Stage de formation technique | Service pratique dans un service d’instruction des formations | Stage de formation de commandement Grande Unité |
+|  |  |  |  | École d’officiers | Cours spécial pour grenadiers et éclaireurs parachutistes | École d’officiers médecins militaires | Cours de cadres en service vétérinaire | CC et service pratique durant une ER, un centre médical régional ou un domaine des Affaires sanitaires | Stage de formation de commandement unité | Stage de formation technique | Cours préparatoire de cadres et service pratique dans une ER | Stage de formation de commandement corps de troupe | Stage de formation technique | Service pratique dans un service d’instruction des formations | Stage de formation de commandement Grande Unité |
 | 4.0 | Sof Sof sup | Lt | Chef de section | 103 |  |  |  | 131 |  |  |  |  |  |  |  |
-|  |  |  | Chef de section grenadier Chef de section éclaireur parachutiste | 75 | 26–73** |  |  | 124 |  |  |  |  |  |  |  |
-|  |  |  | Quartier-maître | 103 |  |  |  | 131 |  |  |  |  |  |  |  |
-|  | Sdt |  | Médecin militaire Pharmacien |  |  | 54 |  | 82 |  |  |  |  |  |  |  |
+|  |  |  | Chef de section grenadier Chef de section éclaireur parachutiste Chef de section exerçant une fonction relevant des forces spéciales | 75 | 26–73** |  |  | 124 |  |  |  |  |  |  |  |
+|  | Sof Sgtm chef |  | Quartier-maître | 103 |  |  |  | 131 |  |  |  |  |  |  |  |
+|  | Four |  | Quartier-maître | 103 |  |  |  | 0-131* |  |  |  |  |  |  |  |
+|  | Sdt |  | Médecin militaire Pharmacien |  |  | 54 |  | 82 | Les soldats qui ont achevé leur ER et qui font des études de médecine humaine accomplissent une ESO méd mil d’une durée de 40 jours. |  |  |  |  |  |  |
 |  |  |  | Dentiste |  |  | 54 |  | 164 |  |  |  |  |  |  |  |
 |  |  |  | Vétérinaire | 54 |  |  | 96 | 96 |  |  |  |  |  |  |  |
-| 4.1 | Lt | Plt | Toutes les fonctions | Une fois le grade de lieutenant obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | Quartier-maître |  |  |  |  |  |  |  |  | 12 |  | 12 |  |
-| 5.0 | Lt Plt | Cap | Commandant <br>d’unité |  |  |  |  |  | 26 | 5–26* | 132 |  |  |  |  |
+| 4.1 | Sof Sof sup | Lt Plt | Officier subalterne dans des états-majors de corps de troupe, de Grandes Unités ou dans des états-majors spéciaux | 103 |  |  |  | 0–131 |  |  |  | 0–19 | 0–19 | 0–12 | 0–19 |
+| 4.2 | Lt | Plt | Toutes les fonctions | Une fois le grade de lieutenant obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |  |  |  |  |
+| 5.0 | Lt Plt | Cap | Commandant d’unité |  |  |  |  |  | 26 | 5–26* | 132 |  |  |  |  |
 |  |  |  | Opérateur de bord Pilote |  |  |  |  |  | 26 |  |  |  |  | 12 |  |
 |  |  |  | Pilote de drones Opérateur de drones |  |  |  |  |  | 26 | 19 |  |  |  | 12 |  |
-|  |  |  | Aide de commandement corps <br>de troupe |  |  |  |  |  |  |  |  | 12–31* | 0–19* | 12–16* |  |
+|  |  |  | Aide de commandement <br>unité/détachement |  |  |  |  |  | 0-26 | 0-12 |  | 0-31 | 0-19 |  |  |
+|  |  |  | Aide de commandement <br>corps de troupe |  |  |  |  |  |  |  |  | 12–33* | 0–19* | 0–16* |  |
 |  |  |  | Aide de commandement <br>Grande Unité |  |  |  |  |  |  | 0–21 |  |  |  |  | 19–38* |
 |  |  |  | Médecin de bataillon Médecin de groupe Chef Médecine |  |  |  |  |  |  |  |  | 12–33* | 5 | 12 |  |
-|  |  |  | Pharmacien Vétérinaire |  |  |  |  |  |  |  |  | 12 |  | 12 |  |
+|  |  |  | Pharmacien Vétérinaire Spécialiste de langues Chef de détachement auprès de l’Inspectorat des denrées alimentaires de l’armée |  |  |  |  |  |  |  |  | 12 |  | 12 |  |
 |  |  |  | Chef Services de la musique militaire |  |  |  |  |  |  |  |  | 12 | 12 | 26 |  |
-| 5.1 | Plt | Cap | Quartier-maître | Une fois le grade de premier-lieutenant obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Aumônier Assistant social Spécialiste du Service psycho-pédagogique de l’armée |  |  |  |  |  |  |  |  |  | 0–40 |  |  |
+| 5.1 | Plt | Cap | Quartier-maître |  |  |  |  |  |  |  |  | 12 |  | 12 |  |
 
 | Carrière de cadres | Grade actuel | Grade visé | Fonction | Service d’instruction des cadres |  |  |  |  |  |  | Remarque |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Stage de formation de commandement corps de troupe | Stage de formation technique | Service pratique dans un service d’instruction des formations | Stage de formation technique II | Service pratique dans un service d’instruction des formations | Stage de formation technique B | Stage de formation de commandement Grande Unité |  |
-| 5.2 | Cap | Cap/ maj | Commandant d’une nouvelle unité, sans changement de fonction |  | 0–26* |  |  |  |  |  | Après trois ans dans la fonction en tant que capitaine, avec l’accord du militaire concerné et de son employeur |
+|  |  |  |  | Stage de formation de commandement corps de troupe | Stage de formation technique | Service pratique dans des services d’instruction des formations | Stage de formation technique corps de troupe | Service pratique dans des services d’instruction des formations | Stage de formation technique Grande Unité | Stage de formation de commandement Grande Unité |  |
+| 5.2 | Cap | Cap/maj occu-pant un poste OCTF de cap | Avec reprise d’une seconde unité en tant que commandant |  | 0–26* |  |  |  |  |  | Après le 3<sup>e</sup> CR en tant que cdt U, avec l’accord du militaire concerné et de son employeur |
 | 5.3 |  |  | Fonction inchangée exercée dans une compagnie d’état-major ou une compagnie logistique (à l’exception des bataillons logistiques), dans une batterie de direction des feux ou une batterie logistique (à l’exception des bataillons logistiques) |  |  |  |  |  |  |  |  |
-| 5.4 |  |  | Aide de commandement dans un <br>état-major de corps de troupe, sans changement de fonction | 12–31* | 0–19* | 12–16* |  |  |  |  |  |
-| 5.5 |  |  | Aide de commandement dans un <br>état-major de Grande Unité, sans changement de fonction |  | 0–21* |  |  |  |  | 19–38* |  |
-| 5.6 |  |  | Aide de commandement dans un <br>état-major spécial, sans changement de fonction | 12–31* | 0–19* | 12–16* |  |  |  |  |  |
-| 6.0 | Cap | Maj | Aide de commandement corps de troupe (remplaçant du commandant, chef Engagement S3) | 33 |  |  | 12–19* | 16 |  |  | À partir de la fonction de commandant d’unité |
-|  |  |  | Aide de commandement corps de troupe | 12–31* | 0–19* | 12–16* |  |  |  |  | À partir de la fonction de chef de section |
-|  |  |  |  | 12–31* | 0–19* | 12–16* | 0–19* |  |  |  | À partir de la fonction de commandant d’unité |
-|  |  |  | Aide de commandement Grande Unité Quartier-maître |  |  |  |  |  | 0–21* | 19–38* |  |
+| 5.4 |  |  | En tant qu’aide de commandement dans un état-major de corps de troupe | 12–33* | 0–19* | 12–16* |  |  |  |  |  |
+| 5.5 |  |  | En tant qu’aide de commandement dans un état-major de Grande Unité |  | 0–21* |  |  |  |  | 19–38* |  |
+| 5.6 |  |  | En tant qu’aide de commandement dans un état-major spécial | 12–33* | 0–19* | 12–16* |  |  |  |  |  |
+| 6.0 | Cap | Maj | Aide de commandement corps de troupe <br>(remplaçant du commandant, chef Engagement S3) | 33 |  |  | 12–19* | 16 |  |  | À partir de la fonction de commandant d’unité |
+|  |  |  | Aide de commandement corps de troupe | 0–33* | 0–19* | 0–16* | 0–19* |  | 0–19* | 0–38* |  |
+|  |  |  | Aide de commandement <br>Grande Unité |  |  |  |  |  | 0–19* | 0–38* |  |
+|  |  |  | Conseiller en psychologie de la troupe |  | 12–40 |  |  |  |  |  |  |
 |  |  |  | Commandant d’escadrille | 33 |  | 26 |  |  |  |  | À partir de la fonction de pilote |
-|  |  |  | Chef Médecine Chef de détachement auprès de l’Inspectorat des denrées alimentaires de l’armée Vétérinaire chef Animaux de l’armée | Une fois le grade de capitaine obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |
-|  |  |  | Chef du service vétérinaire | 12 |  |  |  |  | 5 | 19 |  |
+|  |  |  | Chef Médecine Chef de détachement auprès de l’Inspectorat des denrées alimentaires de l’armée Vétérinaire chef Animaux de l’armée | Une fois le grade de capitaine obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres |  |  |  |  |  |  |  |
+|  |  |  | Chef du Service vétérinaire | 12 |  |  |  |  | 5 | 19 |  |
 | 6.1 | Maj | Lt col | Commandant de corps de troupe |  |  |  | 5–19* | 16 |  |  |  |
 |  |  |  | Commandant d’escadre |  |  |  | 12 |  |  |  |  |
-|  |  |  | Aide de commandement Grande Unité |  |  |  |  |  | 0–21* | 0–38* |  |
+|  |  |  | Aide de commandement <br>Grande Unité |  |  |  |  |  | 0–19* | 0–38* |  |
+|  |  |  | Aide de commandement <br>corps de troupe |  |  |  | 0–12 |  |  | 0–38* |  |
 |  |  |  | Médecin d’une Grande Unité Chef Pharmacie |  |  |  |  |  | 5 | 31 |  |
 |  |  |  | Chef du Service vétérinaire d’un corps de troupe | Une fois le grade de major obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |  |  |  |
+| 6.2 | Lt col | Col | Remplaçant du commandant <br>d’une Grande Unité Aide de commandement <br>Grande Unité |  |  |  |  |  | 0–19* | 0–38* |  |
+|  |  |  | Commandant d’un corps de troupe Aide de commandement <br>corps de troupe | 0–31* |  |  | 0–19* | 0–16* |  |  |  |
 
-| Carrière de cadres | Grade actuel | Grade visé | Fonction | Service d’instruction des cadres | Service d’instruction des cadres complémentaires |  |  |  |
+| Carrière de cadres | Grade actuel | Grade visé | Fonction | Service d’instruction des cadres | Service d’instruction des cadres complémentaire |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  | Examen d’aptitude et cours d’introduction | Stage de formation EMG I et II | Stage de formation EMG III/1 et III/2 | Stage de formation EMG IV et V |
-| 6.2 | Lt col | Col | Aide de commandement Grande Unité Médecin de division Chef du Service sanitaire Chef de la Pharmacie Chef de l’Inspectorat des denrées alimentaires de l’armée Chef du Service vétérinaire d’une Grande Unité | Une fois le grade de lieutenant-colonel obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres. |  |  |  |  |
 | 7.0 | Cap/maj | Maj EMG |  |  | 5 | 52 |  |  |
 | 7.1 | Maj EMG | Lt col EMG |  |  |  |  | 24 |  |
-| 7.2 | Lt col EMG / col EMG | Lt col EMG / col EMG |  |  |  |  |  | 19–38* |
+| 7.2 | Lt col EMG/col EMG | Lt col EMG/col EMG |  |  |  |  |  | 19–38* |
 
-| [tab]*Légende:** La durée du service d’instruction des cadres dépend de la fonction.** Les aspirants grenadiers et éclaireurs parachutistes qui ont reçu leur proposition durant le service de perfectionnement de la troupe effectuent un cours préparatoire de l’école de sous-officiers des grenadiers et des éclaireurs parachutistes. | Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant-majorAdj sof adjudant sous-officierApp appointéCap capitaineEMG État-major généralFour fourrierLt lieutenantLt col lieutenant-colonelMaj major | Plt premier-lieutenantRecr recrueSdt soldatSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSof sous-officierSof sup sous-officier supérieur |
+| Légende:* La durée du service d’instruction des cadres dépend de la fonction** Les aspirants grenadiers et éclaireurs parachutistes qui ont reçu leur proposition durant le service de perfectionnement de la troupe effectuent un cours spécial de l’école de sous-officiers des grenadiers et des éclaireurs parachutistes | Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant-majorAdj sof adjudant sous-officierApp appointéCap capitaineCC cours préparatoire de cadresEMG état-major généralER école de recruesFour fourrierLt lieutenantLt col lieutenant-colonelMaj major | Plt premier-lieutenantRecr recrueSdt soldatSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSof sous-officierSof sup sous-officier supérieur |
 |---|---|---|
 
 Annexe 3
 
 (art. 71, al. 2, et 78, al. 1)
 
-# Conditions temporelles en lien avec la proposition et la promotion ainsi que compétences <br>dans le domaine des promotions
+# Conditions temporelles en lien avec la proposition et la promotion ainsi que compétences dans le domaine des promotions
 
-| Carrière de cadres | Grade actuel | Grade visé | Fonction | Octroi de la proposition<sup>1</sup> |  |  | Promotion |  |  | Remarque |  |  |
+| Carrière de cadres | Grade actuel | Grade visé | Fonction | Octroi de la proposition1 |  |  |  |  |  | Promotion |  |  | Remarque |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  | Occasion |  |  |  | Nombre de services à accomplir dans le dernier grade acquis, la proposition peut être délivrée au plus tôt à la fin de ceux-ci | Âge maximum | Âge minimum | Moment | Par |  |
+|  |  |  |  | Cours de répétition (CR) | Service d’instruction de base | Service de promotion de la paix | Service d’instruction des cadres |  |  |  |  |  |  |
+| 1.0 | Recr | Sdt | Toutes les fonctions |  |  |  |  |  |  | 18 | École de recrues | Cdt U SIB |  |
+| 1.1 | Sdt | App | Toutes les fonctions | X |  |  |  | 1 CR | Au-cun | Au-cun | CR* ou SIF mil SL | Cdt U | Promotion au plus tôt:– après le 1<sup>er</sup> CR– après 20 jours SIF mil SL |
+| 2.0 | Sdt App | Sgt | Chef de groupe <br>Chef de cuisine | X | X | X |  |  | 28 | Au-cun | École de sous-officiers* | Cdt S instr cadres | SPP: pas d’âge maximum |
+| 2.1 | Sgt | Sgt chef | Remplaçant du chef de section | X |  |  |  | 2 CR | 29 | Au-cun | CR* ou SIF mil SL | Cdt U | Promotion au plus tôt:– après le 2<sup>e</sup> CR– après 50 jours SIF mil SL |
+| 3.0 | Sgt Sgt chef | Sgtm |  | X |  |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 31 | Au-cun | Stage de formation technique* | Cdt S instr cadres |  |
+| 3.1 | Sgt Sgt chef Sgtm | Four | Fourrier | X |  |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 30 | Au-cun | Stage de formation de sous-officiers supérieurs* |  |  |
+| 3.2 |  | Sgtm chef | Sergent-major d’unité | X |  |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 30 | Au-cun |  |  |  |
+| 3.3 | Sgtm Four Sgtm chef | Adj sof |  | X |  | X |  | 1 CR SPP: au plus tôt après <br>1 SPP + 1 CR | 32 | Au-cun | Stage de formation technique* |  | SPP: pas d’âge maximum |
+| 3.4 | Sgtm Four Sgtm chef Adj sof | Adj EM |  | X |  | X |  | 2 CR SPP: au plus tôt après <br>2 SPP + 2 CR | 36 | 25 | Service pratique lors du SIF** | CdA | SPP: pas d’âge maximum |
+| 3.5 | Adj EM | Adj maj |  | X |  |  |  | 4 CR | 44 | 32 | Stage de formation de commandement Grande Unité** |  |  |
+| 3.6 | Adj maj | Adj chef |  | X |  |  |  | 4 CR | 50 | 38 | ** |  |  |
+| 4.0 | Sof et sof sup | Lt | Toutes les fonctions | X |  |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR |  | Au-cun | École d’officiers ou cours spécial pour grenadiers et éclaireurs parachutistes* |  |  |
+| 4.1 | Lt | Plt | Toutes les fonctions | X |  | X |  | 3 CR |  | Au-cun | CR** ou SIF mil SL | Chef du DDPS | Promotion au plus tôt:– après le 3<sup>e</sup> CR – après 70 jours SIF mil SL ou– après 70 jours SPP (IAE comprise) Promotion <br>sans proposition:– après le 6e CR – après 140 jours SIF mil SL ou– après 2 SPP |
+|  |  |  | Quartier-maître | X |  |  |  | 1 CR |  | Au-cun | CR** | Chef du DDPS |  |
+| 5.0 | Lt Plt | Cap | Médecin de bataillon et médecin de groupe | X |  |  |  | 1 CR avec octroi simultané de la proposition de promotion au grade de plt |  | Au-cun | Service pratique lors du SIF** | Chef du DDPS |  |
+|  |  |  | Commandant d’unité | X |  |  |  | 3 CR avec octroi simultané de la proposition de promotion au grade de plt SPP: au plus tôt après <br>1 SPP + 2 CR ou<br>2 SPP |  | Au cun | Service pratique durant une école de recrues** |  |  |
+|  |  |  | Spécialiste de langues | X |  |  |  |  |  | Au cun | Service pratique lors du SIF** |  |  |
+|  |  |  | Aide de commandement unité/<br>détachement, corps de troupe ou Grande Unité | X |  | X |  |  |  | Au cun SPP: 25 | Service pratique lors du SIF** |  |  |
+| 5.1 | Plt | Cap | Quartier-maître | X |  |  |  | 2 CR |  | Au cun | CR** |  |  |
+| 6.0 | Cap | Maj | Quartier-maître | X |  |  |  |  |  | 30 | Stage de formation de commandement Grande Unité** | Chef du DDPS | Condition: avoir revêtu un grade d’officier pendant au moins huit ans |
+|  |  |  | Aide de commandement corps de troupe | X |  |  |  | 3 CR |  | 30 | ** |  |  |
+|  |  |  |  | X |  |  |  | 3 CR |  | Au-cun | Service pratique lors d’un SIF ou stage de formation de commandement** |  | À partir de la fonction de cdt U |
+|  |  |  | Aide de commandement Grande Unité | X |  | X |  | SPP: au plus tôt après 2 SPP + 2 CR |  | 30 SPP: 32 | Stage de formation de commandement Grande Unité** SPP: service pratique lors du SIF** |  | Conditions: avoir accompli au moins trois CR en qualité de cdt U, aide de commandement corps de troupe ou aide de commandement Grande Unité et avoir revêtu le grade d’officier pendant au moins huit ans |
+| 6.1 | Maj | Lt col | Commandant <br>de corps de troupe | X |  |  |  | À partir de la fonction de cdt U: au moins deux CR en qualité de remplaçant du commandant de corps de troupe ou de S3, à l’exception des officiers EMG |  | 38 | Service pratique lors du SIF** |  |  |
+|  |  |  | Aide de commandement corps de troupe | X |  |  |  |  |  | 38 | Service pratique lors du SIF ou stage de formation de commandement** |  |  |
+|  |  |  | Aide de commandement Grande Unité | X |  | X |  | SPP: au plus tôt après <br>4 SPP + 4 CR |  | 38 | Stage de formation de commandement Grande Unité** |  |  |
+| 6.2 | Lt col | Col | Remplaçant du commandant d’une Grande Unité | X |  |  |  |  |  | 42 | Stage de formation de commandement Grande Unité** | Chef du DDPS | La fonction ne peut être exercée que par un ancien commandant de corps de troupe |
+|  |  |  | Aide de commandement Grande Unité | X |  | X |  | SPP: au plus tôt après <br>5 SPP + 5 CR |  | 42 | Stage de formation de commandement Grande Unité** | Chef du DDPS |  |
+|  |  |  | Commandant de corps de troupe Aide de commandement corps de troupe | X |  |  |  |  |  | 38 | Stage de formation technique, stage de formation de commandement corps de troupe ou service pratique lors du SIF** |  |  |
+
+| Carrière de cadres | Grade actuel | Grade visé | Octroi de la proposition1 |  |  |  |  |  | Promotion |  |  | Remarque |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Occasion |  |  | Nombre minimal de CR accomplis ou d’années de service dans le grade inférieur | Âge maximum | Âge minimum | Moment | Par |  |
-|  |  |  |  | Cours de répétition | Service d’instruction <br>de base | Service d’instruction des cadres |  |  |  |  |  |  |
-| 1.0 | Recr | Sdt | Toutes les fonctions |  |  |  |  |  | 18 | École de recrues | Cdt U SIB | Âge limite pour la promotion: 25 ans |
-| 1.1 | Sdt | App | Toutes les fonctions | X |  |  | 1 CR | Aucun | Aucun | CR* | Cdt U | Promotion au plus tôt:– après le 2<sup>e</sup> CR– après 20 jours de SIF mil SL |
-| 2.0 | Sdt App | Sgt | Chef de groupe Chef de cuisine | X | X |  |  | 28 | Aucun | École de sous-officiers* | Cdt S instr cadres |  |
-| 2.1 | Sgt | Sgt chef | Remplaçant du chef de section | X |  |  | 2 CR | 29 | Aucun | CR* | Cdt U | Promotion au plus tôt:– après le 2<sup>e</sup> CR– après 50 jours de SIF mil SL |
-| 3.0 | Sgt Sgt chef | Sgtm |  | X |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 31 | Aucun | Stage de formation technique* | Cdt S instr cadres |  |
-| 3.1 | Sgt Sgt chef Sgtm | Four | Fourrier | X |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 30 | Aucun | Stage de formation de sous-officiers supérieurs* |  |  |
-| 3.2 |  | Sgtm chef | Sergent-major d’unité | X |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 30 | Aucun |  |  |  |
-| 3.3 | Sgtm Four Sgtm chef | Adj sof |  | X |  |  | 1 CR | 30 | Aucun | Stage technique* |  |  |
-| 3.4 | Sgtm Four Sgtm chef Adj sof | Adj EM |  | X |  |  | 2 CR | 36 | 25 | Service pratique lors du SIF** | CdA |  |
-| 3.5 | Adj EM | Adj maj |  | X |  |  | 4 CR | 44 | 32 | Stage de formation de commandement Grande Unité** |  |  |
-| 3.6 | Adj maj | Adj chef |  | X |  |  | 4 années de service | 50 | 38 | ** |  |  |
-| 4.0 | Sof et sof sup | Lt | Chef de section Quartier-maître | X |  | X | 2 CR en cas d’octroi de la proposition lors d’un CR | 33 | Au-cun | École d’officiers ou cours spécial pour grenadiers et éclaireurs parachutistes* |  |  |
-| 4.1 | Lt | Plt | Chef de section | X |  |  | 2 CR | 34 | Au-cun | CR** ou durant le SIF mil SL (pas de promotion trimestrielle) | Chef du DDPS | Promotion au plus tôt:– après le 3<sup>e</sup> CR ou– après 70 jours de SIF mil SL Promotion sans proposition:– après le 6<sup>e</sup> CR ou– après 140 jours de SIF mil SL |
-|  |  |  | Quartier-maître |  |  | X |  |  | Au-cun | Après le service pratique lors du SIF <br>(pas de promotion trimestrielle) |  | [tab] |
-| 5.0 | Lt Plt | Cap | Médecin de bataillon et médecin de groupe | X |  |  | 1 CR | 36 | Aucun | CR** | Chef du DDPS |  |
-|  |  |  | Commandant d’unité | X |  |  | 2 CR, la proposition peut donc être octroyée au plus tôt à la fin du 3<sup>e</sup> CR, en même temps qu’une proposition de promotion au grade de plt. | 36 | Aucun | Service pratique <br>dans une école de recrues** |  |  |
-|  |  |  | Aide de commandement corps <br>de troupe ou Grande Unité | X |  |  |  | 36 | Aucun | Service pratique lors du SIF** |  |  |
-| 5.1 | Plt | Cap | Quartier-maître | X |  |  | 3 CR | 36 | Aucun<br> | CR** |  |  |
-| 6.0 | Cap | Maj | Quartier-maître | X |  |  |  |  | 32 | Stage de formation de commandement Grande Unité** | Chef du DDPS | Condition: avoir revêtu un grade d’officier pendant au moins huit ans |
-|  |  |  | Aide de commandement corps de troupe | X |  |  | 3 CR |  | 32 | ** |  |  |
-|  |  |  |  | X |  |  | 3 CR |  | Aucun | Service pratique lors du SIF** |  | À partir de la fonction de cdt U |
-|  |  |  | Aide de commandement Grande Unité | X |  |  |  |  | 32 | Stage de formation de commandement Grande Unité** |  | Conditions: avoir travaillé au moins trois ans en qualité de cdt U ou d’aide de commandement dans un corps de troupe et avoir revêtu un grade d’officier pendant au moins huit ans |
-| 6.1 | Maj | Lt col | Commandant de corps de troupe | X |  |  | À partir de la fonction de cdt U: au moins deux CR en qualité de remplaçant du commandant de corps de troupe ou de S3, à l’exception des officiers EMG |  | 38 | ** | Chef du DDPS |  |
-|  |  |  | Aide de commandement Grande Unité | X |  |  |  |  | 38 | ** |  |  |
-| 6.2 | Lt col | Colonel | Aide de commandement Grande Unité | X |  |  | La fonction de remplaçant du commandant d’une Grande Unité ne peut être exercée que par un ancien commandant de corps de troupe. |  | 42 | ** |  |  |
+|  |  |  | Occasion |  |  | Nombre de services à accomplir dans le dernier grade acquis, la proposition peut être délivrée au plus tôt à la fin du service |  | Âge maximum | Âge minimum | Moment | Par |  |
+|  |  |  | Cours de répétition (CR) | Service d’instruction de base | Service d’instruction des cadres |  |  |  |  |  |  |  |
+| 7.0 | Cap / maj | Maj EMG | X |  |  |  |  | 30 | Stage de formation d’état-major général II* | Chef du DDPS | Avoir accompli au moins trois CR en qualité de cdt U ou avoir une expérience de commandement similaire et avoir revêtu un grade d’officier pendant huit ans |  |
+| 7.1 | Maj EMG | Lt col EMG | X |  |  |  |  | 37 | Stage de formation d’état-major général III/2** |  |  |  |
+| 7.2 | Lt col EMG | Col EMG | X |  |  |  |  | 42 | Stage de formation d’état-major général IV** et V** |  |  |  |
+| Officiers généraux (brigadier, divisionnaire, commandant de corps) | Approbation par le chef du DDPS | Nomination par le Conseil fédéral |  |  |  |  |  |  |  |  |  |  |
 
-| Carrière de cadres | Grade actuel | Grade visé | Octroi de la proposition<sup>1</sup> |  |  |  |  | Promotion |  |  | Remarque |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | Occasion |  |  | Nombre minimal de CR accomplis ou d’années de service dans le grade inférieur | Âge limite révolu | Âge minimum | Moment | Par |  |
-|  |  |  | Cours de répétition (CR) | Service d’instruction de base | Service d’instruction des cadres |  |  |  |  |  |  |
-| 7.0 | Cap/maj | Maj EMG | X |  |  |  |  | 30 | Stage de formation d’État-major général II* | Chef <br>du DDPS | Avoir travaillé au moins trois ans en qualité de cdt U et avoir revêtu un grade d’officier pendant au moins huit ans |
-| 7.1 | Maj EMG | Lt col EMG | X |  |  |  |  | 37 | Stage de formation d’État-major général III/2** |  |  |
-| 7.2 | Lt col EMG | Colonel EMG | X |  |  |  |  | 42 | Stages de formation d’État-major général IV** et V** |  |  |
-| Officiers généraux (brigadier, divisionnaire, commandant de corps) | Approbation par le chef du DDPS | Nomination par le Conseil fédéral |  |  |  |  |  |  |  |  |  |
-
-| Légende:1 Les conditions d’octroi de la proposition ne s’appliquent pas au personnel militaire.* Promotion en cours de service d’instruction, avec effet administratif au premier jour suivant ledit service d’instruction.** Promotion trimestrielle au 01.01 / 01.04 / 01.07 / 01.10 avec affectation à la fonction.[tab]Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant-majorAdj sof adjudant sous-officierApp appointéCap capitaineCC cours préparatoire de cadres | CdA chef de l’ArméeCdt U commandant d’unité sous les ordres duquel les militaires accomplissent du serviceCdt U SIB commandant d’unité pour le service d’instruction de baseCdt S instr commandant du service d’instruction cadres des cadresCR cours de répétitionEMG État-major généralFour fourrierLt lieutenantLt col lieutenant-colonelMaj majorMil SL militaire en service long | Plt premier-lieutenantRecr recrueSdt soldatSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSIF mil SL service d’instruction des formations pour militaires en service long (solde des jours de service effectués sans interruption)Sof sous-officierSof sup sous-officier supérieur |
+| Légende:1 Les conditions d’octroi de la proposition ne s’appliquent pas au personnel militaire* Promotion en cours de service d’instruction, avec effet administratif au premier jour suivant ledit service d’instruction** Promotion trimestrielle au 01.01 / 01.04 / 01.07 / 01.10 avec incorporation dans la fonction[tab]Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant-majorAdj sof adjudant sous-officierApp appointéCap capitaineCC cours préparatoire de cadres | CdA chef de l’ArméeCdt U commandant d’unité sous les ordres duquel les militaires accomplissent du serviceCdt U SIB commandant d’unité pour le service d’instruction de baseCdt S instr commandant du service d’instruction cadres des cadresCR cours de répétitionEMG état-major généralFour fourrierIAE instruction axée sur l’engagementLt lieutenantLt col lieutenant-colonelMaj majorMil SL militaire en service long | Plt premier-lieutenantRecr recrueSdt soldatSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSIF mil SL service d’instruction des formationspour militaires en service long (solde des jours de service effectués sans interruption)Sof sous-officierSof sup sous-officier supérieurSPP service de promotion de la paix |
 |---|---|---|
 
 Annexe 4
@@ -1791,9 +1848,9 @@ Annexe 4
 
 ## 1. Officiers de carrière (of carr), à l’exception des membres du service de vol militaire*
 
-| Grade visé | Fonction | Dans groupe d’engagement (E) | Services d'instruction des cadres à l'issue de la carrière | Stages de formation professionnelle complémentaires |  |  |  |  | Promotion dérogeant à l’annexe 3 |  |
+| Grade visé | Fonction | Dans groupe d’engagement (E) | Services d’instruction des cadres à l’issue de la carrière | Stage de formation professionnelle complémentaire |  |  |  |  | Promotion dérogeant à l’annexe 3 |  |
 |---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Sélection 1 (examen d'aptitude) | Sélection 2 (examen d’admission au stage de formation de base) | Stage de formation de base à l'Académie militaire | Sélection 3 | SP 1 of carr | Age révolu minimal | Remarque |
+|  |  |  |  | Sélection 1<br>(examen d’aptitude) | Sélection 2 <br>(examen d’admission au stage de formation de base) | Stage de formation de base à l’Académie militaire | Sélection 3 | SP 1 of carr | Âge révolu minimal | Remarque |
 | Plt |  | E1 | 4.1 | 1–2 | 2 | X |  |  |  |  |
 | Cap |  |  | 5.0 | 1–2 | 2 | X |  |  |  |  |
 | Maj |  |  | 6.0 | 1–2 | 2 | X |  |  |  |  |
@@ -1801,19 +1858,19 @@ Annexe 4
 | Cap |  | E2 | 5.0 |  |  |  |  |  |  | Doit avoir travaillé avec succès dans le groupe d’engagement E1 pendant 4 ans au moins (candidats ayant suivi le stage de formation de diplôme ou le stage de formation Bachelor) ou pendant 5 ans au moins (candidats issus de l’École militaire). |
 | Maj |  |  | 6.0 |  |  |  |  |  |  |  |
 | Maj EMG |  |  | 7.0 |  |  |  |  |  |  |  |
-| Lt col | Commandant de corps de troupe | E3 | 6.1 |  |  |  | X | X | 38 |  |
+| Lt col | Commandant de corps de troupe | E2/ E3 | 6.1 |  |  |  | X | X | 38 | Pour E2 sans sélection 3 ni SP 1 of carr Pour E3 avec sélection 3 et SP 1 of carr |
 |  | Aide de commandement Grande Unité |  |  |  |  |  |  |  | 40 |  |
 | Lt col EMG | Commandant de corps de troupe |  | 7.1 |  |  |  | X | X | 37 |  |
 |  | Aide de commandement Grande Unité |  |  |  |  |  |  |  | 38 |  |
 
-| Grade visé | Fonction | Dans groupe d'engagement (E) | Services d'instruction des cadres à l'issue de la carrière | Stages de formation professionnelle complémentaires |  |  | Promotion dérogeant à l’annexe 3 |  |
+| Grade visé | Fonction | Dans groupe d’engagement (E) | Services d’instruction des cadres à l’issue de la carrière | Stage de formation professionnelle complémentaire |  |  | Promotion dérogeant à l’annexe 3 |  |
 |---|---|---|---|---|---|---|---|---|
-|  |  |  |  | SP 2 of carr | Sélection 4 | SP 3 of carr | Age révolu minimal | Remarque |
+|  |  |  |  | SP 2 of carr | Sélection 4 | SP 3 of carr | Âge révolu minimal | Remarque |
 | Lt col | Commandant de corps de troupe | E3+ | 6.1 | X |  |  | 38 |  |
 |  | Aide de commandement Grande Unité |  |  |  |  |  | 40 |  |
 | Lt col EMG | Commandant de corps de troupe |  | 7.1 | X |  |  | 37 |  |
 |  | Aide de commandement Grande Unité |  |  |  |  |  | 38 |  |
-| Col |  | E3+ | 6.2 | X |  |  | 42 | Le chef de l’Armée statue sur les propositions. |
+| Col |  | E3+ | 6.2 | X |  |  | 42 | Le CdA statue sur les propositions. |
 | Col EMG |  |  | 7.2 | X |  |  |  |  |
 | Col |  | E4 | 6.2 | X |  |  | 42 |  |
 | Col EMG |  |  | 7.2 | X |  |  |  |  |
@@ -1822,15 +1879,13 @@ Annexe 4
 | Brigadier |  | – |  |  | X | X |  | Le SP 3 of carr peut être accompli après la prise de fonction et la promotion. |
 | Divisionnaire |  |  |  |  |  |  |  |  |
 | Commandant de corps |  |  |  |  |  |  |  |  |
-
-| Légende:* les dispositions de l’ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV; RS **512.271**) et de l’ordonnance du DDPS du 4 décembre 2003 sur les membres du service de vol militaire (OMSVM; RS **512.271.1**) s’appliquent aux membres du service de vol militaire. |
-|---|
+| Légende:*<sup></sup> les dispositions de l’ordonnance du 18 mars 2022 sur le service de vol militaire (OSV; RS *512.271*) et de l’ordonnance du DDPS du 21 mars 2022 sur les membres du service de vol militaire (OMSVM; RS *512.271.1*) s’appliquent aux membres du service de vol militaire. |  |  |  |  |  |  |  |  |
 
 ## 2. Sous-officiers de carrière (sof carr)
 
-| Grade visé | Dans groupe d'engagement (E) | Services d’instruction des cadres et stages de formation professionnelle | Promotion dérogeant à l’annexe 3 |  |  |  |  |  |  |  |  |  |
+| Grade visé | Dans groupe d’engagement (E) | Services d’instruction des cadres et stages de formation professionnelle |  |  |  |  |  |  |  |  | Promotion dérogeant à l’annexe 3 |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | Services d'instruction des cadres à l'issue de la carrière | Sélection 1 (examen d'aptitude) | Sélection 2 (examen d'admission au SFB ESCA) | SFB ESCA | Sélection 3 | SP 1 sof carr | Sélection 4 | SP 2 sof carr | SP 3 sof carr | Age révolu minimal | Remarques |
+|  |  | Kaderausbildungsdienste nach Kaderausbildungslaufbahn | Sélection 1<br>(examen d’aptitude) | Sélection 2<br>(examen d’admission au SFB ESCA) | SFB ESCA | Sélection 3 | SP 1 sof carr | Sélection 4 | SP 2 sof carr | SP 3 sof carr | Âge révolu minimal | Remarque |
 | Adj sof | E1 |  | 1–2 | 2 | X |  |  |  |  |  |  | Les futurs sous-officiers de carrière sont promus au grade d’adjudant sous-officier après avoir terminé avec succès le stage de formation de base. Indépendamment du stage de formation de base auprès de l’École des sous-officiers de carrière de l’armée, le militaire peut être promu au grade d’adjudant sous-officier ou d’adjudant d’état-major conformément aux dispositions de l’annexe 2. |
 | Adj EM |  | 3.4* | 1–2 | 2 | X |  |  |  |  |  | 28 |  |
 | Adj sof | E2 |  |  |  |  |  |  |  |  |  | 26 | Doit avoir travaillé avec succès dans le groupe d’engagement E1 pendant 3 ans au moins. |
@@ -1845,73 +1900,76 @@ Annexe 4
 
 ## 3. Militaires de carrière spécialistes
 
-### 3.1 Détachement de reconnaissance de l’armée (DRA)
+### 3.1 Détachement de reconnaissance de l’armée 10 (DRA 10)
 
 | Carrière de cadres | Grade visé | Instruction des cadres dérogeant à l’annexe 2 |  |  |  |  |  |  |  | Promotion dérogeant à l’annexe 3 |
 |---|---|---|---|---|---|---|---|---|---|---|
-|  |  | Cours de base DRA | CC et service pratique dans une ER | Stage de formation de commandement unité | Instruction d'expert DRA | Instruction de chef de section ou de responsable de domaine spécialisé DRA | Stage de formation d'officiers DRA | Cours de spécialistes pour le grade visé | Remarque | Remarque |
+|  |  | Cours de base DRA 10 | CC et service pratique dans une ER | Stage de formation de commandement unité | Instruction d’expert DRA 10 | Instruction de chef de section ou de responsable de domaine spécialisé DRA 10 | Stage de formation d’officiers DRA 10 | Cours de spécialistes pour le grade visé | Remarque | Remarque |
 | 2.0 | Sgt | X |  |  |  |  |  |  | Au lieu de l’école de sous-officiers (27 jours) ainsi que du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
-| 3.0 | Sgtm |  |  |  |  |  |  | X |  |  |
+| 3.0 | Sgtm |  |  |  |  |  |  | X | Au lieu du stage de formation technique logistique (26 jours) | Au moins 3 ans d’engagement avec le DRA 10 |
 | 3.2 | Sgtm chef |  | 33 |  |  |  |  |  | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) pour futurs sous-officiers de carrière |  |
-| 3.2 | Adj sof |  |  |  | X |  |  |  | Au lieu du stage de formation technique logistique (26 jours) et du service pratique durant les services d’instruction des formations (26 jours) | Au moins 2 ans d’engagement avec le DRA |
-| 3.3 | Adj EM |  |  | 26 |  | X |  |  | Au lieu du stage de formation de commandement corps de troupe (33 jours) et du service pratique durant les services d’instruction des formations (12 jours) | Au moins 2 ans d’engagement avec le DRA |
-| 4.0 | Lt |  |  |  |  |  | X |  | Au lieu de l’école d’officiers (103 jours) ainsi que du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) | Au moins 2 ans d’engagement avec le DRA |
-| 4.1 | Plt |  |  |  |  |  |  |  |  | Avoir revêtu le grade de lieutenant pendant 2 ans au moins |
-| 5.0 | Cap |  |  |  |  |  |  | 33 | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
+| 3.2 | Adj sof |  |  |  | X |  |  |  | Au lieu du stage de formation technique logistique (26 jours) et du service pratique lors de services d’instruction des formations (26 jours) | Au moins 2 ans d’expérience tirée des engagements en tant que sgtm ou sgtm chef avec le DRA 10 |
+| 3.3 | Adj EM |  |  | 26 |  | X |  |  | Au lieu du stage de formation de commandement corps de troupe (33 jours) et du service pratique lors de services d’instruction des formations (12 jours) | Au moins 2 ans d’expérience tirée des engagements en tant qu’adj sof avec le DRA 10 |
+| 4.0 | Lt |  |  |  |  |  | X |  | Au lieu de l’école d’officiers (103 jours) ainsi que du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) | Au moins 5 ans d’expérience tirée des engagements en tant que sous-officier ou sous-officier supérieur avec le DRA 10 |
+| 4.1 | Plt |  |  |  |  |  |  |  |  | Avoir revêtu le grade de lt pendant 2 ans au moins |
+| 5.0 | Cap |  |  |  |  |  |  | 33 | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) | Au moins 3 ans d’expérience tirée des engagements en tant qu’officier avec le DRA 10 |
+| 5.1 | Cap (futur of carr) |  | 33 | 26 | 5–26 |  |  |  | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) | Au moins 3 ans d’expérience tirée des engagements en tant qu’officier avec le DRA 10 |
+| 6.0 | Maj |  |  |  |  |  |  | X | Au lieu du service pratique lors du service d’instruction des formations | Au moins 3 ans d’expérience tirée des engagements en tant qu’officier avec le DRA 10 |
 
-### 3.2 Détachement spécial de la police militaire (dét spéc PM)
+### 3.2 Détachement spécial de la police militaire (dét spéc PM))
 
-| Carrière de cadres | Grade visé | Services d’instruction des cadres dérogeant à l’annexe 2 |  |  |  |  |  |  | Promotion dérogeant à l’annexe 3 |
+| Carrière de cadres | Grade visé | Instruction des cadres dérogeant à l’annexe 2 |  |  |  |  |  |  | Promotion dérogeant à l’annexe 3 |
 |---|---|---|---|---|---|---|---|---|---|
-|  |  | Cours de base dét spéc PM | CC et service pratique dans une ER | Cours pour groupes <br>d’intervention II de l’ISP | Stage de formation <br>d’officiers dét spéc PM | Cours pour groupes <br>d’intervention III de l’ISP | CC et service pratique dans le domaine d’affectation | Remarque | Remarque |
-| 3.0 | Sgtm | X |  |  |  |  |  | Au lieu de l’école de sous-officiers (27 jours), du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours), ainsi que du stage de formation technique (26 jours) |  |
-| 3.2 | Sgtm chef |  | 33 |  |  |  |  | Au lieu du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) pour futurs sous-officiers de carrière |  |
-| 3.3 | Adj sof |  |  | X |  |  |  | Au lieu du stage de formation technique logistique (26 jours) et du service pratique dans des services d’instruction des formations (26 jours) | Au moins deux ans d’engagement avec le dét spéc PM |
-| 4.0 | Lt |  |  |  | X |  |  | Au lieu de l’école d’officiers (103 jours) ainsi que du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) | Au moins deux ans d’engagement avec le dét spéc PM |
-| 4.1 | Plt |  |  |  |  |  |  |  | Avoir revêtu le grade de lieutenant pendant deux ans au moins |
-| 5.0 | Cap |  |  | X |  | X | 33 | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours), ainsi que du stage de formation technique logistique (26 jours) |  |
+|  |  | Cours de base dét spéc PM | CC et service pratique dans une ER | Cours pour groupes d’intervention II de l’ISP | Stage de formation d’officiers dét spéc PM | Cours pour groupes d’intervention III de l’ISP | CC et service pratique dans le domaine d’affectation | Remarque | Remarque |
+| 3.0 | Sgtm | X |  |  |  |  |  | Au lieu de l’école de sous-officiers (27 jours), du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours), ainsi que du stage de formation technique (26 jours) |  |
+| 3.2 | Sgtm chef |  | 33 |  |  |  |  | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) pour futurs sous-officiers de carrière |  |
+| 3.3 | Adj sof |  |  | X |  |  |  | Au lieu du stage de formation technique logistique (26 jours) et du service pratique lors de services d’instruction des formations (26 jours) | Au moins 2 ans d’expérience tirée des engagements en tant que sgtm ou sgtm chef avec le dét spéc PM |
+| 4.0 | Lt |  |  |  | X |  |  | Au lieu de l’école d’officiers (103 jours) ainsi que du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) | Au moins 5 ans d’expérience tirée des engagements en tant que sous-officier ou sous-officier supérieur avec le dét spéc PM |
+| 4.1 | Plt |  |  |  |  |  |  |  | Avoir revêtu le grade de lt pendant 2 ans au moins |
+| 5.0 | Cap |  |  | X |  | X | 33 | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) et du stage de formation technique logistique (26 jours) | Au moins 3 ans d’expérience tirée des engagements en tant qu’officier avec le dét spéc PM |
+| 6.0 | Maj |  |  |  |  |  | X | Au lieu du service pratique lors du service d’instruction des formations | Au moins 3 ans d’expérience tirée des engagements en tant qu’officier avec le dét spéc PM |
 
 ### 3.3 Commandement de la police militaire
 
-| Carrière de cadres | Grade visé | Services d’instruction des cadres dérogeant à l’annexe 2 |  |  |  |  |  |  | Promotion dérogeant à l’annexe 3 |
-|---|---|---|---|---|---|---|---|---|---|
-|  |  | Cours de base commandement de la police militaire | Stage de formation <br>de commandement corps <br>de troupe | Cours de spécialistes <br>pour le grade visé | Stage de formation d’officiers police militaire | CC et service pratique <br>dans le domaine d’affectation | Remarque | Remarque |  |
-| 2.0 | Sgt | X |  |  |  |  | Au lieu de l’école de sous-officiers (27 jours), du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) |  |  |
-| 2.1 | Sgt chef |  |  |  |  |  |  | Avoir revêtu le grade de sgt pendant deux ans au moins |  |
-| 3.0 | Sgtm<br>sof séc PM |  |  | X |  |  | Au lieu du stage de formation technique logistique (26 jours) | Avoir revêtu le grade de sgt chef pendant deux ans au moins |  |
-| 3.1 | Sgtm<br>sof PM | X |  |  |  |  | Au lieu du stage de formation technique logistique (26 jours) et du service pratique dans des services d’instruction des formations (26 jours) |  |  |
-| 3.2 | Sgtm chef |  |  | X |  |  |  |  |  |
-| 3.3 | Adj sof | X |  | X |  |  | Au lieu du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) | Avoir revêtu le grade de sgtm chef pendant deux ans au moins |  |
-| 3.4 | Adj EM | X |  |  |  |  | Au lieu du stage de formation de commandement corps de troupe (33 jours) et du service pratique dans des services d’instruction des formations (12 jours) | Avoir revêtu le grade de adj sof pendant deux ans au moins |  |
-| 4.0 | Lt |  |  |  | X |  | Au lieu de l’école d’officiers (103 jours) ainsi que du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) |  |  |
-| 4.1 | Plt |  |  |  |  |  |  | Avoir revêtu le grade de lt pendant deux ans au moins |  |
-| 5.0 | Cap |  |  | X |  | 33 | Au lieu du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) | Avoir revêtu le grade de plt pendant deux ans au moins |  |
-| 6.0 | Maj |  |  | X |  |  | Au lieu du service pratique dans le service d’instruction de la troupe |  |  |
-| 6.1 | Lt col | X | X |  |  |  | Au lieu du service pratique dans le service d’instruction de la troupe |  |  |
+| Carrière de cadres | Grade actuel | Grade visé | Services d’instruction des cadres dérogeant à l’annexe 2 |  |  |  |  | Promotion dérogeant à l’annexe 3 |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  | Cours de base commandement de la police militaire ou policier avec brevet fédéral | Instruction interne de police militaire | Stage de formation de commandement corps de troupe ou Grande Unité | CC et service pratique dans le domaine d’affectation | Remarque | Remarque |
+| 2.0 | Sdt | Sgt | X |  |  |  | Au lieu de l’école de sous-officiers (27 jours), du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
+| 2.1 | Sgt | Sgt chef |  |  |  |  |  | Avoir revêtu le grade de sgt pendant 2 ans au moins |
+| 3.0 | Sgt chef | Sgtm sof séc PM | X |  |  |  | Au lieu du stage de formation technique logistique (26 jours) | Avoir revêtu le grade de sgt chef pendant 2 ans au moins |
+| 3.1 | Sdt Sgt Sgt chef | Sgtm sof PM | X |  |  |  | Au lieu du stage de formation technique logistique (26 jours) |  |
+| 3.2 | Sgtm | Sgtm chef |  | X |  |  | Le grade de sgtm chef peut être obtenu en accomplissant une instruction interne de police militaire ou un stage de formation de sous-officiers supérieurs avec service pratique. | Les membres de la PM ayant obtenu un grade de sous-officier dans l’exercice de leur profession accomplissent un stage de formation de sous-officiers supérieurs sans limite d’âge et sans avoir effectué l’école de sous-officiers. La proposition est octroyée dans le cadre professionnel. |
+| 3.3 | Sgtm Sgtm chef | Adj sof | X | X |  |  | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) | Avoir revêtu le grade de sgtm ou de sgtm chef pendant 2 ans au moins |
+| 3.4 | Adj sof | Adj EM | X | X |  |  | Au lieu du stage de formation de commandement corps de troupe (33 jours) et du service pratique lors du service d’instruction des formations (12 jours) | Avoir revêtu le grade d’adj sof pendant 2 ans au moins |
+| 4.0 | Sgt Sgt chef Sgtm chef Adj sof | Lt |  | X |  |  | Le grade de lt peut être obtenu en accomplissant une instruction interne de police militaire ou une école d’officiers avec service pratique. | Les membres de la PM ayant obtenu un grade de sous-officier dans l’exercice de leur profession accomplissent l’école d’officiers sans limite d’âge et sans avoir effectué l’école de sous-officiers. La proposition est octroyée dans le cadre professionnel. |
+| 4.1 | Lt | Plt |  |  |  |  |  | Avoir revêtu le grade de lt pendant 2 ans au moins |
+| 5.0 | Plt | Cap |  | X | X | 33 | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) Le grade de cap peut être obtenu en accomplissant une instruction interne de police militaire ou un stage de formation de commandement. | Avoir revêtu le grade de plt pendant 2 ans au moins |
+| 6.0 | Cap | Maj |  | X | X |  | Au lieu du service pratique lors d’un service d’instruction de la troupe Le grade de maj peut être obtenu en accomplissant une instruction interne de police militaire ou un stage de formation de commandement. | Avoir revêtu le grade de cap pendant deux ans au moins |
+| 6.1 | Maj | Lt col |  | X | X |  | Au lieu du service pratique lors d’un service d’instruction de la troupe Le grade de lt col peut être obtenu en accomplissant une instruction interne de police militaire ou un stage de formation de commandement. | Avoir revêtu le grade de maj pendant 2 ans au moins |
 
-### 3.4 Détachement d’élimination de munitions non explosées et de déminage
+### 3.4 Détachement de déminage et d’élimination de munitions non explosées
 
-| Carrière de cadres | Grade visé / fonction | Services d’instruction des cadres dérogeant à l’annexe 2 |  |  |  |  |  |  | Promotion dérogeant à l’annexe 3 |
-|---|---|---|---|---|---|---|---|---|---|
-|  |  | Grade de départ | Évaluation professionnelle DEMUNEX (3 jours) | Instruction de base EMUNEX «pro» (329 jours) | Stage de formation IEDD, AEME 552 (84 jours) | Stage de formation pour experts, AEME 555 (189 jours) | Remarque | Remarque |  |
-| 2.0 | Sgt / spécialiste d’exploitation | Sdt / sgt | X |  |  |  | Instruction pour chef de groupe achevée conformément à l’annexe 2. |  |  |
-| 3.0 | Sgtm / responsable Logistique | Sgt /<br>sgt chef | X | X |  |  | Au lieu du stage de formation technique (12 à 26 jours) et du service pratique (0 à 131 jours) en tant que sgtm, le militaire accomplit l’instruction de base professionnelle EMUNEX (329 jours). | Promotion au grade de sgtm sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |  |
-| 3.2 | Sgtm chef / adj sof exerçant les fonctions de spécialiste EMUNEX, de collaborateur pour l’instruction et de responsable Logistique | Sgt /<br>sgt chef /<br>sgtm | X | X |  |  | Au lieu du service pratique (131 jours) en tant que sergent-major d’unité, le militaire accomplit l’instruction de base professionnelle EMUNEX (329 jours). | Promotion au grade de sgtm chef / adj sof sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |  |
-| 3.3 | Adj sof, <br>expert <br>EMUNEX | Sgtm chef / adj sof | X | X | X | X | Au lieu du stage de formation technique (26 jours) et du service pratique (26 jours), le militaire effectue le stage de formation IEDD, AEME 552 (84 jours) et le stage de formation pour experts, AEME 555 (189 jours). | Avoir revêtu le grade de sgtm chef pendant au moins quatre ans avant la promotion à celui d’adj sof (expert EMUNEX). Promotion au grade d’adj sof sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |  |
-| 4.0 | Officier subalterne, exerçant les fonctions de chef de détachement EMUNEX par intérim et de collaborateur spécialisé Développement, technique par intérim | Sgt /<br>sgt chef /<br>officier subalterne | X | X | X | X | Aucun service pratique en tant que chef de section. Le militaire accomplit l’évaluation professionnelle DEMUNEX (3 jours), l’instruction de base EMUNEX «pro» (329 jours), le stage de formation IEDD, AEME 552 (84 jours) et le stage de formation pour experts, AEME 555 (189 jours). Entrée en fonction par intérim en tant qu’officier subalterne issu de n’importe quelle arme. Après avoir effectué les formations professionnelles, le militaire assumera pleinement la fonction. | Accomplissement de l’école d’officiers sans limite d’âge. La proposition est octroyée dans le cadre professionnel. Promotion de lt à plt au plus tôt après trois ans d’exercice de la fonction. |  |
-| 5.0 | Cap, chef de détachement EMUNEX et collaborateur spécialisé Développement, technique | Officier subalterne | X | X | X | X | Formation pour devenir commandant d’unité: stage de formation de commandement unité (26 jours), service pratique (131 jours) | Perfectionnement et promotion au grade de capitaine sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |  |
-| 6.0 | Maj, officier EOD et chef Instruction | Cap | X | X | X |  | Stage de formation de commandement corps de troupe, 1<sup>re</sup> et 2<sup>e</sup> parties (33 jours) | Promotion au grade de major après deux ans au moins d’exercice de la fonction de chef de détachement EMUNEX ou de collaborateur spécialisé Développement, technique. Âge minimum pour la promotion au grade de major = 32 ans. Promotion sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |  |
-| 6.1 | Lt col dans les fonctions de chef Engagement / conception ou de chef EOD | Maj | X | X | X |  | Stage de formation de commandement corps de troupe, 1<sup>re</sup> et 2<sup>e</sup> parties (33 jours) | Promotion au grade de lt col après deux ans au moins d’exercice de la fonction d’officier EOD ou de chef Instruction. Promotion sans limite d’âge. La proposition est octroyée dans le cadre professionnel. |  |
+| Carrière de cadres | Grade visé | Services d’instruction des cadres dérogeant à l’annexe 2 |  |  |  |  | Promotion dérogeant à l’annexe 3 |
+|---|---|---|---|---|---|---|---|
+|  |  | Grade de départ | Évaluation professionnelle DEMUNEX (3 jours) | Instruction de base EMUNEX «pro» (329 jours) | Stage de formation IEDD (55X, 56X, 58X) ou CMD (53X, 54X, 57X) selon plan d’instruction DEMUNEX | Remarque | Remarque |
+| 2.0 | Sgt | Sdt App Sgt | X | X |  | N’accomplit que l’ESO (27 jours) en tant que militaire de milice; n’accomplit pas de service pratique en tant que chef de groupe. Les militaires engagés en tant que militaires de carrière spécialistes avec le grades de sdt, d’app et d’app chef sont incorporés comme sdt exploit dans le dét exploit de la FOAP G/sauv/NBC jusqu’à leur première incorporation après l’accomplissement de l’ESO (27 jours) / promotion. | Promotion au grade de sgt sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
+| 3.2 | Sgtm chef | Sgt Sgt chef Sgtm Sgtm chef | X | X |  | Au lieu du service pratique (131 jours) en tant que sergent-major d’unité, le militaire accomplit l’instruction de base professionnelle EMUNEX. Les militaires revêtant le grade de sgtm chef qui n’ont pas accompli l’instruction de base professionnelle EMUNEX sont incorporés par intérim. | Promotion au grade de sgtm chef sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
+| 3.3 | Adj sof | Sgtm chef Four Adj sof | X | X | X | Au lieu du stage de formation technique (26 jours) et du service pratique (26 jours), le militaire effectue le stage de formation IEDD ou CMD. Les militaires revêtant les grades d’adj sof, de sgtm chef ou de four qui n’ont pas accompli le stage de formation IEDD ou CMD sont incorporés par intérim. Stage de formation IEDD ou CMD ou des parties de l’un ou l’autre selon le plan d’instruction professionnelle DEMUNEX. | Avoir revêtu le grade de sgtm chef pendant au moins 4 ans avant la promotion à celui d’adj sof. Promotion au grade d’adj sof sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
+| 3.4 | Adj EM | Adj sof Adj EM | X | X | X | Au lieu du stage de formation de commandement corps de troupe et du service pratique, le militaire effectue le stage de formation IEDD ou CMD ou des parties de l’un ou l’autre selon le plan d’instruction professionnelle DEMUNEX. | Avoir revêtu le grade d’adj sof pendant au moins quatre ans avant la promotion à celui d’adj EM. Promotion au grade d’adj EM sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
+| 4.0 | Officier subalterne, exerçant les fonctions de chef de détachement par intérim | Sgt Of sub | X | X |  | Aucun service pratique en tant que chef de section. Le militaire accomplit l’évaluation professionnelle DEMUNEX (3 jours) et l’instruction de base EMUNEX «pro». Entrée en fonction par intérim en tant qu’officier subalterne issu de n’importe quelle arme. | Accomplissement de l’école d’officiers G/sauv/NBC 74 sans limite d’âge. La proposition est octroyée dans le cadre professionnel. Promotion de lt à plt au plus tôt après 3 ans d’exercice de la fonction professionnelle. |
+| 5.0 | Cap | Of sub Cap | X | X | X | Instruction pour devenir commandant d’unité: stage de formation de commandement d’une unité (26 jours), service pratique (132 jours), aucun stage de formation technique n’est requis. Stage de formation IEDD ou CMD ou des parties de l’un ou l’autre selon le plan d’instruction professionnelle DEMUNEX. | Perfectionnement et promotion au grade de cap sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
+| 6.0 | Maj | Cap Maj | X | X | X | Les anciens chefs de détachement (cap) ou commandants d’unité accomplissent le stage de formation de commandement corps de troupe IBG (12 jours). Aucun service pratique n’est effectué. Stage de formation IEDD ou CMD ou des parties de l’un ou l’autre selon le plan d’instruction professionnelle DEMUNEX. | Perfectionnement et promotion au grade de maj sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
+| 6.1 | Lt col | Maj Lt col | X | X | X | Anciens experts BACl, experts HMA, officiers d’engagement ou chefs de mise en œuvre, ou anciens commandants de bataillon, remplaçants du commandant de bataillon, ou chefs engagement.<br>Stage de formation IEDD ou CMD ou des parties de l’un ou l’autre selon le plan d’instruction professionnelle DEMUNEX. | Perfectionnement et promotion au grade de lt col sans limite d’âge supérieure. La proposition de perfectionnement est octroyée dans le cadre professionnel. |
 
 ### 3.5 Service de protection préventive de l’armée (SPPA)
 
-| Carrière de cadres | Grade visé | Service d’instruction des cadres dérogeant à l’annexe 2 |  |  |  | Promotion dérogeant à l’annexe 3 |
+| Carrière de cadres | Grade visé | Services d’instruction des cadres dérogeant à l’annexe 2 |  |  |  | Promotion dérogeant à l’annexe 3 |
 |---|---|---|---|---|---|---|
-|  |  | Service pratique dans des services d’instruction des formations | Stage de formation technique A pour officier du renseignement ou Stage de formation technique pour la sécurité militaire | Cours préparatoire de cadres et service pratique dans une école de recrues | Remarque | Remarque |
-| 4.0 | Lt | 33 |  |  | Au lieu du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) |  |
-| 5.0 | Cap |  | 12–16 | 33 | Au lieu du stage de formation technique (5 à 26 jours), ainsi que du cours préparatoire de cadres et du service pratique dans une école de recrues (131 jours) |  |
+|  |  | Service pratique lors de SIF | Cours de spécialistes ou stage de formation technique pour le grade visé | CC et service pratique durant une école de recrues | Remarque | Remarque |
+| 4.0 | Lt | 33 |  |  | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
+| 5.0 | Cap |  | 12–16 | 33 | Au lieu du stage de formation technique (de 5 à 26 jours), ainsi que du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
 
-| Légende:X Stages de formation professionnelle accomplis dans le cadre des rapports de travail non imputés sur la durée totale des services d’instruction.* Dans sa fonction de milice, le sous-officier de carrière ne peut pas être promu au-delà du grade directement supérieur à celui qu’il revêt dans sa fonction professionnelle.Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant majorAdj sof adjudant sous-officierAEME autorisation d’engager des munitions explosivesApp appointéCap capitaineCC cours préparatoire de cadresDEMUNEX déminage et élimination de munitions non exploséesEOD Explosive Ordnance DisposalEMG État-major généralEMUNEX élimination de munitions non exploséesFour fourrierIEDD Improvised Explosive Device Disposal | ISP Institut suisse de policeLt lieutenantLt col lieutenant-colonelMaj majorOf carr officier de carrièrePlt premier-lieutenantPM police militaireRecr recrueSdt soldatSFB ESCA stage de formation de base de l’École des sous-officiers de carrière de l’arméeSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSof carr sous-officier de carrièreSP stage de perfectionnement |
+| Légende:X Stages de formation professionnelle accomplis dans le cadre des rapports de travail non imputés sur la durée totale des services d’instruction.* Dans sa fonction de milice, le sous-officier de carrière ne peut pas être promu au-delà du grade directement supérieur à celui qu’il revêt dans sa fonction professionnelle.[tab]Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant majorAdj sof adjudant sous-officierAEME autorisation d’engager des munitions explosivesApp appointéApp chef appointé-chefBACl *Battle Area Clearance*Cap capitaineCC cours préparatoire de cadresCMD *Conventional Munitions Disposal*DEMUNEX déminage et élimination de munitions non exploséesEOD Explosive Ordnance DisposalEMG état-major généralEMUNEX élimination de munitions non exploséesFour fourrierHMA *Humanitarian Mine Action*IEDD Improvised*Explosive Device Disposal* | ISP Institut suisse de policeLt lieutenantLt col lieutenant-colonelMaj majorOf carr officier de carrièrePlt premier-lieutenantPM police militaireRecr recrueSdt soldatSFB ESCA stage de formation de base de l’École des sous-officiers de carrière de l’arméeSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSof carr sous-officier de carrièreSP stage de perfectionnement |
 |---|---|
 
 Annexe 5
@@ -1928,7 +1986,7 @@ Peuvent être nommés et incorporés militairement en tant que spécialistes les
 - 1.3 réseau AF et les systèmes qui l’ont remplacé,
 - 1.4 sites en altitude,
 - 1.5 autres systèmes qui seront utilisés à l’avenir pour parvenir aux mêmes buts;
-- 2. exercent une activité civile dans le cadre d’une fonction au sein des Forces aériennes ou de la Base logistique de l’armée et effectuent des tâches essentielles pour l’engagement indépendamment de la situation;
+- 2. exercent une activité civile dans le cadre d’une fonction au sein des Forces aériennes, du Renseignement militaire ou de la Base logistique de l’armée et effectuent des tâches essentielles pour l’engagement indépendamment de la situation;
 - 3. remplissent les conditions pour être incorporés en tant que pilotes, pilotes d’usine, opérateurs de bord, opérateurs de drone, officiers d’engagement de drone, éclaireurs parachutistes et explorateurs de l’armée;
 - 4. disposent de connaissances particulières dans les domaines d’activités suivants:
 - 4.1 maintenance et réparation d’aéronefs,
@@ -1954,7 +2012,11 @@ Peuvent être nommés et incorporés militairement en tant que spécialistes les
 - 4.21 maniement des logiciels pour le simulateur de conduite 95+,
 - 4.22 formation sportive,
 - 4.23 plongée subaquatique,
-- 4.24 animation de séances d’information.
+- 4.24 animation de séances d’information,
+- 4.25 assistance spirituelle,
+- 4.26 cybersécurité, cyberprotection, cyberdéfense et cryptologie,
+- 4.27 police,
+- 4.28 musique, avec la théorie musicale comme domaine principal;
 - 5. appartiennent à l’état-major Centrale nationale d’alarme du Conseil fédéral.
 
 Annexe 6
@@ -1965,14 +2027,15 @@ Annexe 6
 
 | Genre de service | Requérant | Destinataire de la demande | Décision |
 |---|---|---|---|
-| Recrutement | – Conscrit | Commandant d’arrondissement | Commandant d’arrondissement |
-| Service d’instruction de base | – Recrue | Commandant d’arrondissement | Commandement de l’Instruction |
-| Service d’instruction des cadres | – Soldat, appointé– Caporal, sergent, sergent-chef– Sous-officier supérieur non incorporé dans un état-major– Officier subalterne non incorporé dans un état-major et non incorporé par intérim dans une fonction de capitaine | Commandant d’arrondissement | Commandement de l’Instruction |
-|  | – Sous-officier supérieur incorporé dans un état-major– Officier subalterne incorporé dans un état-major ou incorporé par intérim dans une fonction de capitaine– Capitaine ou officier supérieur– Officier spécialiste ou spécialiste | Commandement de l’Instruction pvh | Commandement de l’Instruction |
-|  | – Officier d’État-major général | Chef de l’armée | Chef de l’armée (la Commission des carrières de la Défense décide de la participation) |
-| Services d’instruction des formations et services particuliers pour les cadres | – Soldat, appointé– Caporal, sergent, sergent-chef– Sous-officier supérieur non incorporé dans un état-major | Commandant d’arrondissement | Commandant d’arrondissement ou commandement de l’Instruction |
-|  | – Officier subalterne non incorporé par intérim dans une fonction de capitaine |  | Commandement de l’Instruction |
-|  | – Sous-officier supérieur incorporé dans un état-major– Officier subalterne incorporé par intérim dans une fonction de capitaine– Capitaine ou officier supérieur– Officier spécialiste ou spécialiste | Commandement de l’Instruction pvh | Commandement de l’Instruction |
+| Recrutement | – Conscrits | Commandant d’arrondissement | Commandant d’arrondissement |
+| Service d’instruction de base | – Recrues | Commandement de l’Instruction | Commandement de l’Instruction |
+| Service d’instruction des cadres | – Soldats, appointés– Caporaux, sergents, sergents-chefs– Sous-officiers supérieurs non incorporés dans des états-majors– Officiers subalternes non incorporés dans des états-majors et non incorporés par intérim dans des fonctions de capitaine | Commandant d’arrondissement | Commandement de l’Instruction |
+|  | – Sous-officiers supérieurs incorporés dans des états-majors– Officiers subalternes incorporés dans des états-majors et ceux incorporés par intérim dans des fonctions de capitaine– Capitaines et officiers supérieurs– Officiers spécialistes et spécialistes | Commandement de l’Instruction pvh | Commandement de l’Instruction |
+|  | – Officiers d’état-major général (SFEMG I, SFEMG IV et SFEMG V) | Chef de l’Armée | Chef de l’Armée |
+|  | – Officiers d’état-major général (SFEMG II et SFEMG III) | Commandement de l’Instruction | Commandement de l’Instruction |
+| Service d’instruction des formations et service particulier pour les cadres | – Soldats, appointés– Caporaux, sergents, sergents-chefs– Sous-officiers supérieurs non incorporés dans des états-majors | Commandant d’arrondissement | Commandant d’arrondissement ou commandement de l’Instruction |
+|  | – Officiers subalternes non incorporés par intérim dans des fonctions de capitaine |  | Commandement de l’Instruction |
+|  | – Sous-officiers supérieurs incorporés dans des états-majors– Officiers subalternes incorporés par intérim dans des fonctions de capitaine– Capitaines et officiers supérieurs– Officiers spécialistes et spécialistes | Commandement de l’Instruction pvh | Commandement de l’Instruction |
 
 Annexe 7
 
@@ -1984,111 +2047,168 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 10 avril 2002 sur le recrutement[^89];
-- 2. l’ordonnance du DDPS du 16 avril 2002 sur le recrutement[^90];
-- 3. l’ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux[^91];
-- 4. l’ordonnance du 10 décembre 2004 sur les contrôles militaires[^92];
-- 5. l’ordonnance du 19 novembre 2003 concernant les obligations militaires[^93];
-- 6. l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires[^94].
+- 1. l’ordonnance du 10 avril 2002 sur le recrutement[^146];
+- 2. l’ordonnance du DDPS du 16 avril 2002 sur le recrutement[^147];
+- 3. l’ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux[^148];
+- 4. l’ordonnance du 10 décembre 2004 sur les contrôles militaires[^149];
+- 5. l’ordonnance du 19 novembre 2003 concernant les obligations militaires[^150];
+- 6. l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires[^151].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^95]
+…[^152]
 
 [^1]: RS 510.10
-[^2]: [RO 2003 4187, 4327; 2005 2881 ch. I al. 1 let. c; 2006 2197 annexe ch. 47; 2009 6617 annexe ch. 3; 2010 6015 annexe ch. 4; 2011 5891; 2012 335; 2014 3545 art. 23; 2015 187; 2016 4277 annexe ch. 7; 2018 5343 annexe ch. 7. RO 2020 4995 annexe ch. I]. Voir actuellement la LF du 20 déc. 2019 (RS 520.1).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^2]: RS 520.1
+[^3]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^5]: RS 811.11
-[^6]: RS 513.52
-[^7]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^9]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^6]: RS 811.11
+[^7]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^9]: RS 513.52
 [^10]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^11]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^15]: RS 120.4
-[^16]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
-[^17]: RS 511.12
-[^18]: RS 520.11
-[^19]: Nouvelle teneur selon l’annexe 6 ch. II 1 de l’O du 11 nov. 2020 sur la protection civile, en vigueur depuis le 1er janv. 2021 (RO 2020 5031).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^21]: RS 120.4
-[^22]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^25]: RS 120.4
-[^26]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^27]: RS 832.10
-[^28]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^29]: RS 832.102
-[^30]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^31]: RS 742.101
-[^32]: RS 748.132.1
-[^33]: RS 510.107.0
-[^34]: [RO 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 ch. I 12, 2014 4493, 2017 7405 annexe 7 ch. II 5. RO 2018 4639 art. 37 ch. 1]. Voir actuellement l’O du 21 nov. 2018 (RS 514.10).
-[^35]: RS 220
-[^36]: RS 321.0
-[^37]: RS 512.31
-[^38]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^39]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^41]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^43]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^45]: Abrogé par le ch. I de l’O du 16 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3233).
-[^46]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^49]: Abrogées par le ch. I de l’O du 16 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3233).
-[^50]: RS 512.38
-[^51]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^12]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^13]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^16]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^18]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^22]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^24]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^27]: RS 120.4
+[^28]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
+[^29]: RS 511.12
+[^30]: RS 520.11
+[^31]: Nouvelle teneur selon l’annexe 6 ch. II 1 de l’O du 11 nov. 2020 sur la protection civile, en vigueur depuis le 1er janv. 2021 (RO 2020 5031).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^34]: RS 120.4
+[^35]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^36]: Introduit par le ch. I de l’O du 16 oct. 2019 (RO 2019 3233). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^40]: RS 120.4
+[^41]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^44]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^45]: RS 832.10
+[^46]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^49]: RS 832.102
+[^50]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^53]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^54]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^56]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^57]: RS 512.271
-[^58]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^60]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^67]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^68]: RS 120.4
-[^69]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^70]: RS 120.4
-[^71]: www.vtg.admin.ch > Mon service militaire > Dates de convocation
-[^72]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^74]: RS 321.0
-[^75]: RS 172.220.1
-[^76]: Nouvelle expression selon l’annexe ch. II 19 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^79]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^80]: Nouvelle teneur selon l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^81]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^82]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^83]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^85]: Introduit par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^53]: RS 742.101
+[^54]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^55]: RS 748.132.1
+[^56]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^61]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 820).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^64]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^65]: RS 510.107.0
+[^66]: [RO 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 ch. I 12, 2014 4493, 2017 7405 annexe 7 ch. II 5. RO 2018 4639 art. 37 ch. 1]. Voir actuellement l’O du 21 nov. 2018 (RS 514.10).
+[^67]: RS 220
+[^68]: RS 321.0
+[^69]: RS 512.31
+[^70]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^74]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^76]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^79]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^83]: Abrogé par le ch. I de l’O du 16 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3233).
+[^84]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^87]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^88]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^89]: [RO 2002 723, 2003 4599 art. 9 ch. 1 5179 art. 24, 2004 4357 art. 7 4955 annexe 3 5299 art. 44, 2005 5099 ch. III 2, 2006 4705 ch. II 35, 2007 389 ch. II, 2009 6667 annexe 36 ch. 3, 2010 5971 ch. I 6, 2011 5227 ch. I 4.5, 2017 487 ch. I 2]
-[^90]: [RO 2002 892, 2010 6099 ch. I 2]
-[^91]: [RO 2004 4357,2009 4291 app. ch. 3, 2010 5971 ch. I 8]
-[^92]: [RO 2004 5299, 2007 6751 app. 2 ch. 2, 2008 4943 ch. I 15, 2009 4291 app. ch. 4 6667 annexe 36 ch. 5, 2010 5971 ch. I 9]
-[^93]: [RO 2003 4609, 2004 5319, 2005 5099, 2007 6751 , 2008 5747 annexe ch. 9, 2009 5887, 2010 5971 ch. I 10, 2011 6183, 2012 3415 6493 annexe 2 ch. 2, 2013 2735 2761 ch. II 3037, 2014 2849, 2017 487 ch. I 3]
-[^94]: [RO 2013 3023]
-[^95]: Les mod. peuvent être consultées au RO 2017 7405.
+[^87]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^89]: Abrogées par le ch. I de l’O du 16 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3233).
+[^90]: RS 512.38
+[^91]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^92]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^98]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^99]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^101]: RS 512.271
+[^102]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^105]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^107]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^109]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^113]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^114]: RS 120.4
+[^115]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^117]: RS 120.4
+[^118]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^119]: www.vtg.admin.ch > Mon service militaire > Dates de convocation
+[^120]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^122]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^125]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^126]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^127]: RS 321.0
+[^128]: RS 172.220.1
+[^129]: Nouvelle expression selon l’annexe ch. II 19 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^130]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^131]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^133]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^135]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^136]: Nouvelle teneur selon l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^137]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^138]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^139]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^142]: Introduit par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^144]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^145]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^146]: [RO 2002 723; 2003 4599 art. 9 ch. 1, 5179 art. 24; 2004 4357 art. 7, 4955 annexe 3, 5299 art. 44; 2005 5099 ch. III 2; 2006 4705 ch. II 35; 2007 389 ch. II; 2009 6667 annexe 36 ch. 3; 2010 5971 ch. I 6; 2011 5227 ch. I 4.5; 2017 487 ch. I 2]
+[^147]: [RO 2002 892; 2010 6099 ch. I 2]
+[^148]: [RO 2004 4357;2009 4291 app. ch. 3; 2010 5971 ch. I 8]
+[^149]: [RO 2004 5299; 2007 6751 app. 2 ch. 2; 2008 4943 ch. I 15; 2009 4291 app. ch. 4, 6667 annexe 36 ch. 5; 2010 5971 ch. I 9]
+[^150]: [RO 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 annexe ch. 9; 2009 5887; 2010 5971 ch. I 10; 2011 6183; 2012 3415, 6493 annexe 2 ch. 2; 2013 2735, 2761 ch. II 3037; 2014 2849; 2017 487 ch. I 3]
+[^151]: [RO 2013 3023]
+[^152]: Les mod. peuvent être consultées au RO 2017 7405.
