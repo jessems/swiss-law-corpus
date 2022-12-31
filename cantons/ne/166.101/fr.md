@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101"
 title: "Règlement d'exécution de la loi sur le notariat"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208720/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11624"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'exécution de la loi sur le notariat (RELN)1)
 
 Etat au
-25 mai 2021
+1er janvier 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le notariat (LN), du 26 août 19962);
@@ -442,16 +442,12 @@ Section 1: Conservation
 Fournitures
 officielles
 
-Art. 27 L'Etat fournit aux notaires, à leurs frais:
+Art. 2714) L'Etat fournit aux notaires, à leurs frais:
 – le répertoire général;
-– le minutaire, avec son index alphabétique et son index des actes à terme ou
-conditionnels;
-– le répertoire des actes à cause de mort;
-– le registre des réquisitions au registre foncier et des relations;
-– le papier pour minute;
-– le papier pour expédition.
+– le minutaire;
+– le papier pour minute.
 
-Répertoire général Art. 2814)
+Répertoire général Art. 2815)
 
 1
 
@@ -470,17 +466,6 @@ d) la désignation sommaire des parties.
 Les actes mentionnés à l'article 78, alinéa 1, lettres b et d, de la loi sont
 mentionnés dans le répertoire général sans indication d'un numéro de minutaire
 ou de minute.
-
-12)
-
-Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-14) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-13)
-
-6
-
-166.101
 4
 
 S'ils sont apposés sur plusieurs exemplaires du même document, les actes
@@ -490,6 +475,18 @@ inscription, avec l'indication du nombre d'exemplaires visés.
 
 Le répertoire général ne doit contenir aucune page blanche. A l'exception de la
 date de l'acte, les nombres peuvent y figurer en chiffres.
+
+12)
+
+Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+14) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
+15) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+13)
+
+6
+
+166.101
 Minutaires
 
 Art. 29 1Les minutes des actes, ainsi que les copies mentionnées à l'article 78,
@@ -507,14 +504,13 @@ Mesures
 conservatoires
 a) papier
 
-Art. 3015) 1La minute de l'acte doit être établie sur le papier fourni à cet effet,
+Art. 3016) 1La minute de l'acte doit être établie sur le papier fourni à cet effet,
 sauf pour les actes mentionnés à l'article 78, alinéa 1, de la loi qui en sont
 exceptés.
 2
 
-Les expéditions sont dressées sur le papier fourni à cet effet, ou sur un autre
-papier dont la qualité, le grain et la couleur garantissent la lisibilité, la
-conservation et la reproduction.
+Les expéditions sont dressées sur un autre papier dont la qualité, le grain et la
+couleur garantissent la lisibilité, la conservation et la reproduction.
 3
 
 Les copies sont dressées sur du papier de bonne qualité.
@@ -560,25 +556,26 @@ Forme des
 minutes
 a) contenu
 
-Art. 3516) 1Les minutes et copies d'actes conservées dans les minutaires
+Art. 3517) 1Les minutes et copies d'actes conservées dans les minutaires
 portent en marge:
 a) le numéro du minutaire;
 b) le numéro d'ordre de la minute ou de la copie dans le minutaire;
-15)
-16)
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-
-7
-
-166.101
 c) le numéro du volume et de la page du répertoire général où l'acte est inscrit.
 2
 
 Elles mentionnent, après les signatures, la date des réquisitions d'inscription au
 registre foncier et des relations prescrites en matière fiscale, ainsi que la date
 d'établissement des expéditions et leurs destinataires.
+
+16)
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011 et A du
+21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
+17) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+
+7
+
+166.101
 3
 
 Les actes mentionnés à l'article 78, alinéa 1, lettres b et d, de la loi ne portent
@@ -592,12 +589,16 @@ c) nombre et
 signature des
 feuilles
 
-Art. 37 1Si la minute d'un acte comprend plusieurs feuilles, celles-ci sont
-numérotées.
+Art. 3718)
+
+1
+
+Abrogé.
+
 2
 
-Le notaire en atteste le nombre à la fin de l'acte, avant les signatures.
-
+Le notaire atteste le nombre de pages et de feuilles à la fin de l'acte, avant les
+signatures.
 3
 
 Les comparants et le notaire apposent leur signature au pied de chaque feuille
@@ -655,14 +656,18 @@ répertoire général.
 Elles sont certifiées conformes par la signature du notaire, ainsi que son sceau
 apposé sur chaque feuille.
 
-8
-
-166.101
 Vidimus de copies
 
 Art. 43 Lorsqu'une copie vidimée comprend plusieurs feuilles, le sceau du
 notaire doit être apposé sur chacune d'elles.
 
+18)
+
+8
+
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+
+166.101
 Modifications
 apportées au
 corps de l'acte
@@ -686,7 +691,7 @@ l'acte ne doivent pas en rendre la lecture ou la compréhension difficile à l'e
 
 Rectifications
 
-Art. 4617) 1Le notaire peut rectifier en tout temps, sous sa propre responsabilité,
+Art. 4619) 1Le notaire peut rectifier en tout temps, sous sa propre responsabilité,
 les inexactitudes qui résultent d'une inadvertance ou d'une erreur manifeste, de
 même que les erreurs d'écriture ou de calcul.
 2
@@ -696,6 +701,12 @@ signatures. Le notaire en atteste l'authenticité par sa signature.
 3
 
 Elles ne sont jamais introduites dans le corps de l'acte ou de ses expéditions.
+
+Acte
+complémentaire
+
+Art. 46a20) Les modifications d’acte n’entrant pas dans le champ d’application
+des renvois ou des rectifications nécessitent un acte complémentaire.
 
 Section 3: Réquisitions, relations et communications
 Réquisition
@@ -722,7 +733,7 @@ des impôts
 immobiliers et de
 succession
 
-Art. 4818) 1Le notaire relate dans les dix jours à l’office des impôts immobiliers
+Art. 4821) 1Le notaire relate dans les dix jours à l’office des impôts immobiliers
 et de succession:
 a) tout acte authentique pouvant donner lieu à la perception de droits de
 mutation sur les transferts immobiliers ou de droits sur les donations entre
@@ -744,22 +755,23 @@ une relation.
 
 La relation a lieu même si l'opération est exonérée des droits ou de l'impôt.
 
-17)
-18)
+19)
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Introduit par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+21) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+20)
 
 9
 
 166.101
-Art. 4919)
+Art. 4922)
 Attestation relative
 à l’hypothèque
 légale (art. 247
 LCdir)
 
-Art. 49a20) Le notaire adresse, dans les dix jours dès celui où l'inscription de
+Art. 49a23) Le notaire adresse, dans les dix jours dès celui où l'inscription de
 l'acte peut être requise, l’attestation relative à l’hypothèque légale à l’Office des
 impôts immobiliers et de succession.
 
@@ -808,20 +820,11 @@ condition
 
 Art. 54 1Le notaire mentionne au pied de la minute et des expéditions
 l'avènement du terme ou de la condition.
-
-Acte
-complémentaire
-
-Art. 55 Si la situation immobilière, telle qu'elle ressort de l'extrait du registre
-foncier, se modifie entre le moment de l'instrumentation et l'avènement de la
-condition ou du terme, ou la délivrance des consentements, autorisations ou
-sanctions nécessaires, le notaire dresse un acte complémentaire signé par les
-parties.
-
 2
 
 Les pièces justificatives y afférentes, établies après la passation de l'acte, sont
 conservées en annexe à la minute.
+Art. 5524)
 
 Section 5: Forme simplifiée
 Actes concernés
@@ -829,17 +832,19 @@ Actes concernés
 Art. 56 La forme simplifiée est autorisée pour les actes suivants, s'ils sont
 basés sur un plan de division:
 a) correction de routes et de cours d'eau;
-19)
-20)
+b) correction de limites prévue par la législation fédérale ou cantonale;
+c) correction de limites de peu d'importance.
+
+22)
+
+Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+Introduit par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+24) Abrogé par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+23)
 
 10
 
-Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-Introduit par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-
 166.101
-b) correction de limites prévue par la législation fédérale ou cantonale;
-c) correction de limites de peu d'importance.
 Modalités
 
 Art. 57 1La forme simplifiée consiste en un acte authentique sans autre
@@ -904,9 +909,6 @@ b) verbalisation
 Art. 62 Le notaire ajoute à la déclaration du comparant une attestation
 constatant que celui-ci a signé la déclaration et l'a confirmée par serment.
 
-11
-
-166.101
 CHAPITRE 4
 Archives notariales et mesures conservatoires
 Section 1: Dispositions générales
@@ -915,10 +917,12 @@ archives
 
 Art. 63 Les archives notariales sont déposées et conservées aux archives de
 l'Etat.
+11
 
+166.101
 Délai de dépôt
 
-Art. 6421) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
+Art. 6425) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
 renonce à la pratique du notariat ou revêt une fonction incompatible avec celleci, il dépose son sceau à la chancellerie.
 2
 
@@ -932,7 +936,7 @@ Mesures
 conservatoires
 a) principes
 
-Art. 6522) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
+Art. 6526) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
 de délivrance d'un acte de défaut de biens définitif, de retrait de brevet ou de
 suspension, le Tribunal civil met sous scellés les minutes, registres et pièces de
 l'étude et prend le sceau sous sa garde.
@@ -967,26 +971,27 @@ Art. 68 La minute des actes à cause de mort est conservée dans le minutaire.
 
 Répertoire
 
-Art. 6923) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
+Art. 6927) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
 et aux minutaires concernés de tous les actes à cause de mort et actes
 similaires, au sens de la loi sur le traitement des actes à cause de mort et actes
-similaires (LACDM), du 2 novembre 201024), qu'il reçoit en la forme authentique.
+similaires (LACDM), du 2 novembre 201028), qu'il reçoit en la forme authentique.
 2Ce répertoire contient le nom, le prénom, la date de naissance et le domicile du
 
 testateur ou des parties à l'acte.
-21)
+Art. 70 à 7229)
 
+25)
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-23) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-24) RSN 214.10
-22)
+27) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+28) RSN 214.10
+29) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+26)
 
 12
 
 166.101
-Art. 70 à 7225)
-
 CHAPITRE 5
 Dispositions transitoires et finales
 Dispositions
@@ -1011,8 +1016,8 @@ l'entrée en vigueur du nouveau droit.
 
 Ce délai peut être exceptionnellement prolongé par le département en cas de
 force majeure.
-Art. 7526)
-Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197327), est
+Art. 7530)
+Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197331), est
 antérieur
 abrogé.
 Entrée en vigueur
@@ -1028,12 +1033,16 @@ Le présent règlement entre en vigueur le 1er janvier 1998.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-25)
+Disposition transitoire à la modification du 1er janvier 202332)
+Le matériel actuel fourni par l’Etat aux notaires, à leurs frais, peut continuer à
+être remis et utilisé par les notaires jusqu’à épuisement du stock.
 
-Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+30)
+
 Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-27) RLN V 384
-26)
+RLN V 384
+32) FO 2022 N° 51
+31)
 
 13
 
@@ -1045,32 +1054,19 @@ Article
 
 CHAPITRE PREMIER
 Organisation
-Département compétent
-...........................................................................................................
-Conseil notarial
-.......................................................................................................
-a) règlement organique
-.......................................................................................................
-b) contrôle financier
-.......................................................................................................
-c) frais
-.......................................................................................................
-d) indemnisation
-.......................................................................................................
-Assurance-responsabilité civile
-...........................................................................................................
-Résidence notariale
-...........................................................................................................
-Etude
-...........................................................................................................
-BDP:
-...........................................................................................................
-1. Accès
-.......................................................................................................
-Etude
-.......................................................................................................
-2. Emolument
-.......................................................................................................
+Département compétent ..................................................................
+Conseil notarial ...............................................................................
+a) règlement organique ..................................................................
+b) contrôle financier ........................................................................
+c) frais ............................................................................................
+d) indemnisation .............................................................................
+Assurance-responsabilité civile .......................................................
+Résidence notariale ........................................................................
+Etude ..............................................................................................
+BDP: ...............................................................................................
+1. Accès .........................................................................................
+Etude ..........................................................................................
+2. Emolument ..................................................................................
 
 1
 2
@@ -1081,31 +1077,35 @@ Etude
 6
 7
 8
-
 8a
-
 8b
 
 CHAPITRE 2
 Admission au notariat
-Autorisation de stage
-...........................................................................................................
+Autorisation de stage ......................................................................
 a) demande
-.......................................................................................................
 b) retrait
-.......................................................................................................
 Stage dans un service public
-...........................................................................................................
 a) statut
-.......................................................................................................
 b) au registre foncier
-.......................................................................................................
 Organisation des examens
-...........................................................................................................
-a) sessions
-.......................................................................................................
-
-14
+a) sessions .....................................................................................
+b) délai pour se présenter ...............................................................
+c) formalités d'inscription ................................................................
+Forme de l'examen .........................................................................
+a) examen écrit ...............................................................................
+b) examen oral ...............................................................................
+Droit public .................................................................................
+Droit privé ...................................................................................
+Notariat ......................................................................................
+Appréciation de l'examen ................................................................
+Délibérations de la commission .......................................................
+Nouvel examen ...............................................................................
+Rapport au Conseil d'Etat ...............................................................
+Serment ..........................................................................................
+Abrogé ............................................................................................
+Sceau officiel ..................................................................................
+Signature notariale ..........................................................................
 
 9
 9
@@ -1115,41 +1115,6 @@ a) sessions
 12
 13
 13
-
-166.101
-b) délai pour se présenter
-.......................................................................................................
-c) formalités d'inscription
-.......................................................................................................
-Forme de l'examen
-...........................................................................................................
-a) examen écrit
-.......................................................................................................
-b) examen oral
-.......................................................................................................
-Droit public
-.......................................................................................................
-Droit privé
-.......................................................................................................
-Notariat
-.......................................................................................................
-Appréciation de l'examen
-...........................................................................................................
-Délibérations de la commission
-...........................................................................................................
-Nouvel examen
-...........................................................................................................
-Rapport au Conseil d'Etat
-...........................................................................................................
-Serment
-...........................................................................................................
-Abrogé
-...........................................................................................................
-Sceau officiel
-...........................................................................................................
-Signature notariale
-...........................................................................................................
-
 14
 15
 16
@@ -1170,27 +1135,23 @@ Signature notariale
 CHAPITRE 3
 Instrumentation des actes
 Section 1: Conservation
-Fournitures officielles
-...........................................................................................................
-Répertoire général
-...........................................................................................................
-Minutaires
-...........................................................................................................
-Mesures conservatoires
-...........................................................................................................
-a) papier
-.......................................................................................................
-b) écriture
-.......................................................................................................
-Pièces justificatives
-...........................................................................................................
-a) principe
-.......................................................................................................
-b) copies ou extraits
-.......................................................................................................
+Fournitures officielles ......................................................................
+Répertoire général ..........................................................................
+14
 
 27
 28
+
+166.101
+Minutaires .......................................................................................
+Mesures conservatoires ..................................................................
+a) papier .........................................................................................
+b) écriture .......................................................................................
+Pièces justificatives .........................................................................
+a) principe ......................................................................................
+b) copies ou extraits .......................................................................
+c) classement .................................................................................
+
 29
 30
 30
@@ -1198,45 +1159,24 @@ b) copies ou extraits
 32
 32
 33
-
-15
-
-166.101
-c) classement
-................................................................................................................................
-
 34
 
 Section 2: Forme des actes
 Forme des minutes
-a) contenu
-.......................................................................................................
-b) pagination
-.......................................................................................................
-c) nombre et signature des feuilles
-.......................................................................................................
-Authenticité des copies
-...........................................................................................................
-Indications particulières
-...........................................................................................................
-a) identité des personnes
-.......................................................................................................
-b) nombres et dates
-.......................................................................................................
-c) abréviations
-.......................................................................................................
-Expéditions
-...........................................................................................................
-Vidimus de copies
-...........................................................................................................
-Modifications apportées au corps de l'acte
-...........................................................................................................
-a) forme
-.......................................................................................................
-b) limites
-.......................................................................................................
-Rectifications
-...........................................................................................................
+a) contenu ......................................................................................
+b) pagination ...................................................................................
+c) nombre et signature des feuilles .................................................
+Authenticité des copies ...................................................................
+Indications particulières ...................................................................
+a) identité des personnes ...............................................................
+b) nombres et dates ........................................................................
+c) abréviations ................................................................................
+Expéditions .....................................................................................
+Vidimus de copies ...........................................................................
+Modifications apportées au corps de l'acte ......................................
+a) forme ..........................................................................................
+b) limites .........................................................................................
+Rectifications ..................................................................................
 
 35
 35
@@ -1255,20 +1195,13 @@ Rectifications
 46
 
 Section 3: Réquisitions, relations et communications
-Réquisition d'inscription dans les registres publics
-...........................................................................................................
-Relations à l'office des impôts immobiliers et de succession
-...........................................................................................................
-Abrogé
-...........................................................................................................
-Attestation relative à l'hypothèque légale (art. 247 LCdir)
-...........................................................................................................
-Communication des actes
-...........................................................................................................
-a) aux services de l'Etat
-.......................................................................................................
-b) à d'autres intéressés
-.......................................................................................................
+Réquisition d'inscription dans les registres publics ..........................
+Relations à l'office des impôts immobiliers et de succession ...........
+Abrogé ............................................................................................
+Attestation relative à l'hypothèque légale (art. 247 LCdir) ...............
+Communication des actes ...............................................................
+a) aux services de l'Etat ..................................................................
+b) à d'autres intéressés ..................................................................
 
 47
 48
@@ -1279,34 +1212,21 @@ b) à d'autres intéressés
 51
 
 Section 4: Actes à terme ou conditionnels
-Principes
-...........................................................................................................
-Liste des actes
-...........................................................................................................
-
-16
+Principes .........................................................................................
+Liste des actes ................................................................................
+Constat de l'avènement du terme ou de la condition .......................
+Abrogé ............................................................................................
 
 52
 53
-
-166.101
-Constat de l'avènement du terme ou de la condition
-...........................................................................................................
-Acte complémentaire
-...........................................................................................................
-
 54
 55
 
 Section 5: Forme simplifiée
-Actes concernés
-...........................................................................................................
-Modalités
-...........................................................................................................
-Conservation des pièces
-...........................................................................................................
-Extrait du registre foncier
-...........................................................................................................
+Actes concernés .............................................................................
+Modalités ........................................................................................
+Conservation des pièces .................................................................
+Extrait du registre foncier ................................................................
 
 56
 57
@@ -1314,14 +1234,10 @@ Extrait du registre foncier
 59
 
 Section 6: Déclarations
-Règle générale
-...........................................................................................................
-Déclaration sous serment
-...........................................................................................................
-a) prestation du serment
-.......................................................................................................
-b) verbalisation
-.......................................................................................................
+Règle générale ...............................................................................
+Déclaration sous serment ...............................................................
+a) prestation du serment .................................................................
+b) verbalisation ...............................................................................
 
 60
 61
@@ -1330,19 +1246,17 @@ b) verbalisation
 
 CHAPITRE 4
 Archives notariales et mesures conservatoires
+
+15
+
+166.101
 Section 1: Dispositions générales
-Lieu de dépôt des archives
-...........................................................................................................
-Délai de dépôt
-...........................................................................................................
-Mesures conservatoires
-...........................................................................................................
-a) principes
-.......................................................................................................
-b) inventaire
-.......................................................................................................
-c) frais
-.......................................................................................................
+Lieu de dépôt des archives .............................................................
+Délai de dépôt .................................................................................
+Mesures conservatoires ..................................................................
+a) principes .....................................................................................
+b) inventaire ....................................................................................
+c) frais ............................................................................................
 
 63
 64
@@ -1352,51 +1266,33 @@ c) frais
 67
 
 Section 2: Traitement et conservation des actes à cause de mort
-Conservation
-...........................................................................................................
-Répertoire
-...........................................................................................................
-Abrogé
-...........................................................................................................
-Abrogé
-.......................................................................................................
-.......................................................................................................
-Abrogé
-...........................................................................................................
-...........................................................................................................
+Conservation ...................................................................................
+Répertoire .......................................................................................
+Abrogé ............................................................................................
+Abrogé ............................................................................................
+Abrogé ............................................................................................
 
 68
 69
 70
 71
-
 72
 
-17
-
-166.101
 CHAPITRE 5
 Dispositions transitoires et finales
-Dispositions transitoires
-...........................................................................................................
-a) assurance responsabilité civile
-.......................................................................................................
-b) présentation à l'examen
-.......................................................................................................
-Abrogé
-...........................................................................................................
-...........................................................................................................
-Abrogation du droit antérieur
-...........................................................................................................
-Entrée en vigueur
-...........................................................................................................
+Dispositions transitoires ..................................................................
+a) assurance responsabilité civile ...................................................
+b) présentation à l'examen .............................................................
+Abrogé ............................................................................................
+........................................................................................................
+Abrogation du droit antérieur ...........................................................
+Entrée en vigueur ............................................................................
 
-18
+16
 
 73
 73
 74
 75
-
 76
 77
