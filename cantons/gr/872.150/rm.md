@@ -1,1020 +1,517 @@
 ---
 jurisdiction: "GR"
 number: "872.150"
-title: "Verordnung über den öffentlichen Verkehr"
+title: "Verordnung über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "rm"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/207363/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263425/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7844"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-872.150
+Ordinaziun davart il traffic public en il chantun Grischun (OTrP)
 
-Ordinaziun davart il traffic public * (OTrP)
-dals 23-08-1994 (versiun dals 01-06-2011)
+dals 20-12-2022 (versiun dals 01-01-2023)
 
-sa basond sin l'art. 36 da la lescha davart il traffic public en il chantun Grischun dals
-7 da mars 19931)
-relaschada da la regenza ils 23 d'avust 1994
+Sa basond sin l'art. 45 al. 1 e sin l'art. 82 al. 1 ed al. 3 da la Constituziun chantunala[^1]
 
-1. Disposiziuns generalas
-Art. 1 *
-Dumondas da contribuziun
-1
-Dumondas da contribuziun per mesiras per promover il traffic public da persunas e
-da rauba ston vegnir inoltradas al departament cumpetent.
-Art. 2 *
+relaschada da la Regenza ils 20 da december 2022
 
-…
+# 1. Cumpetenzas ed incumbensas
 
-Art. 3
-Pajament e rendaquint
-1
-Contribuziuns vegnan pajadas mo, sch'ellas èn vegnidas garantidas.
-2
-Ils rendaquints ston vegnir inoltrads al post spezialisà 2) per il traffic public. Quest
-post examinescha ils mussaments e paja las contribuziuns. *
+###### Art. 1 Regenza
 
-2. Purschida dals servetschs publics da transport sin via
-Art. 4
-Princip
-1
-L'avertura da basa e l'avertura supplementara tras ils servetschs publics da transport
-sin via en il traffic regiunal e surregiunal sa drizza tenor il dumber d'abitantas e
-d'abitants e tenor il dumber da plazzas da lavur. Ultra da quai ston vegnir
-resguardads spezialmain la structura da la populaziun, las pernottaziuns, ils
-differents basegns da mobilitad sco er las relaziuns da traffic tar ils lieus centrals.
-1)
-2)
+<sup>1</sup> La Regenza è cumpetenta per:
 
-DG 872.100
-a partir dal 1. da schaner 2008 uffizi d'energia e da traffic, cf. CR nr. 630 dals 22 da matg
-2007
+- a) dar liber sin plaun chantunal ils pass d'extensiun proponids per il Program da svilup strategic da l'infrastructura da viafier da la Confederaziun (PROSSIV);
+- b) approvar il concept chantunal dal traffic public e deliberar il concept dal transport da rauba per mauns da la Confederaziun;
+- c) empustar il traffic public sco er il transport da rauba cun la viafier per il chantun.
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Departament
 
-1
+<sup>1</sup> Il Departament d'infrastructura, energia e mobilitad (departament) è cumpetent per:
 
-872.150
-2
+- a) concluder cun terzas varts ils contracts e las cunvegnas ch'èn necessarias per exequir la Lescha davart il traffic public en il chantun Grischun[^2];
+- b) decider davart il dretg da fracziuns da vischnancas sin in'avertura;
+- c) decider en cas da dispitas tenor l'artitgel 23 da la Lescha federala davart il transport da martganzia tras las interpresas da viafier e da navigaziun[^3];
+- d) deliberar la purschida per l'onn suandant sin basa dal sboz da l'urari.
 
-Las retschertgas decisivas per l'avertura da basa e per l'avertura supplementara
-vegnan fatgas entaifer ina regiun da traffic determinada cleramain. Questas regiuns
-da traffic cumpiglian spazis ch'èn funcziunalmain coerents (zonas) e consistan per
-regla da pliras vischnancas en il territori cumpiglià d'ina lingia.
-Art. 5
-Colliaziun cun la viafier
-1
-Sche vischnancas vegnan avertas per il traffic a medem temp tras la viafier e tras
-ils servetschs publics da transport sin via, sto quai vegnir resguardà adequatamain en
-las retschertgas da l'avertura da basa e supplementara.
-Art. 6
-Fixaziun da la purschida e cunfinaziun da las regiuns
-1
-Ils criteris per calcular la purschida dals servetschs publics da transport sin via cun
-dretg d'indemnisaziun en il traffic surregiunal e regiunal sco er la cunfinaziun da las
-regiuns da traffic èn inditgads en las agiuntas 1 e 2.
+<sup>2</sup> Il departament ademplescha la funcziun sco autoritad chantunala da surveglianza tenor l'artitgel 36 da l'Ordinaziun federala davart il transport da viagiaturs[^4].
 
-3. Contribuziuns chantunalas per construir implants da parkand-ride e binaris da colliaziun
-Art. 7 *
+###### Art. 3 Uffizi
 
-…
+<sup>1</sup> L'Uffizi d'energia e da traffic (uffizi) exequescha ils relaschs en il sectur dal traffic public e dal transport da rauba cun la viafier. El prenda las mesiras e las disposiziuns necessarias, nun che questa ordinaziun u la legislaziun speziala delegheschia questas incumbensas explicitamain a la Regenza, al departament, ad auters posts da servetsch dal chantun ubain a las interpresas da transport ch'èn activas en il chantun, a las vischnancas, a las regiuns, a las corporaziuns da vischnancas u ad organisaziuns sumegliantas.
 
-Art. 8 *
-2. custs imputabels
-1
-Imputabels èn ils custs da las plazzas da parcar previsas per las utilisadras e per ils
-utilisaders dals meds da transport publics. Els cumpiglian per regla ils custs per
-l'acquist dal terren, per la projectaziun, per l'avertura e per la construcziun da las
-plazzas da parcar sco er ils custs dals indrizs per controllar il temp da parcar e per
-incassar las taxas. *
-2
-Il departament cumpetent fixescha ils custs imputabels en il cas singul.
-Art. 8a
-3. reglament da manaschi e restituziun da las contribuziuns 1)
-1
-Las proprietarias ed ils proprietaris dal manaschi relaschan ils reglaments da
-manaschi per l'utilisaziun dals implants park-and-ride. Quests reglaments ston vegnir
-communitgads al departament cumpetent. Las proprietarias ed ils proprietaris dal
-manaschi procuran en spezial che las plazzas da parcar previsas per l'utilisaziun dals
-meds da transport publics na vegnian betg duvradas da persunas nunautorisadas. *
-2
-En cas d'utilisaziuns cuntrarias a l'intent d'implants da park-and-ride sto la
-contribuziun concedida dal chantun vegnir restituida immediatamain.
+<sup>2</sup> Plinavant ha l'uffizi en spezial las suandantas incumbensas:
 
-1)
+- a) collavurar cun la regiun da planisaziun cumpetenta per elavurar e per realisar il PROSSIV;
+- b) elavurar e reveder il concept chantunal dal traffic public;
+- c) realisar la procedura d'empustaziun e d'urari;
+- d) elavurar las dumondas da contribuziun;
+- e) conceder la permissiun per transports da persunas tenor l'artitgel 36 da l'Ordinaziun federala davart il transport da viagiaturs[^5];
+- f) realisar l'exposiziun publica d'ina procedura d'approvaziun dals plans tenor ils artitgels 18 ss. da la Lescha federala davart las viafiers[^6] sco er elavurar las posiziuns chantunalas en questa procedura per mauns da la Confederaziun;
+- g) far la controlla tenor il dretg da subvenziun en il senn da l'artitgel 37 da la Lescha davart il traffic public en il chantun Grischun[^7].
 
-2
+# 2. Purschida
 
-fin uss artitgel 8bis
+## 2.1. PLANISAZIUN
 
-872.150
-Art. 9
+###### Art. 4 Pretensiuns envers il concept chantunal dal traffic public
 
-Binaris da colliaziun:
-1. cumprova da rentabilitad
-1
-Per construir u per renovar binaris da colliaziun paja il chantun per regla mo
-contribuziuns, sch'i na resulta nagina perdita finanziala per la viafier correspundenta
-cun duvrar il binari da colliaziun.
-2
-Sch'igl exista in interess public considerabel per construir u per renovar in binari da
-colliaziun, pon las contribuziuns er vegnir concedidas, sche la rentabilitad na po betg
-vegnir cumprovada.
-Art. 10
-2. custs imputabels
-1
-Imputabels èn ils custs per projectar, per preparar e per construir ils binaris da
-colliaziun sco er per tut las expensas per l'equipament fix da la tecnica da viafier.
-2
-Tar la renovaziun da binaris existents è imputabla mo la sanaziun totala d'in traject
-da binaris.
-Art. 11
-3. calculaziun da las contribuziuns
-1
-Als custs imputabels per construir e per renovar binaris da colliaziun vegnan
-pajadas las suandantas contribuziuns: *
-a)
-binaris principals
-30 pertschient
-b)
-binaris da colliaziun
-15 – 30 pertschient
-c)
-binaris per chargiar
-15 – 30 pertschient
-2
-La calculaziun da las tariffas da contribuziun per binaris da colliaziun e da chargiar
-sa drizza tenor la media da la distanza da transport da la rauba cun la viafier sin il
-territori chantunal sco er tenor las tonnaschas che vegnan transtgargiadas
-annualmain sur il binari da colliaziun u tenor las chargias che vegnan
-transtgargiadas.
-3
-…*
-Art. 12
-Disposiziuns cuminaivlas
-1
-Uschenavant che la lescha davart il traffic public u questa ordinaziun na disponan
-betg autramain, valan per las contribuziuns chantunalas ad implants park-and-ride ed
-a binaris da colliaziun las disposiziuns dal dretg federal.
-2
-Il chantun po colliar sias contribuziuns cun cundiziuns e cun pretensiuns
-supplementaras u conceder sias contribuziuns a meglras cundiziuns.
+<sup>1</sup> Il concept chantunal dal traffic public cuntegna en spezial:
 
-3
+- a) in'analisa da la situaziun actuala dal traffic public en il chantun Grischun;
+- b) ina purschida chantunala dal traffic public che duai vegnir prendida en mira a media vista;
+- c) ina planisaziun da projects a lunga vista per l'infrastructura futura;
+- d) ina priorisaziun dals meds finanzials per la purschida dal traffic public.
 
-872.150
-4. Procedura d'urari
-Art. 13
-Autoritads responsablas per l'urari
-1
-L'autoritad chantunala en il rom da la procedura d'urari è il departament cumpetent.
-El regla en spezial ils detagls per l'audienza dals circuls interessads e fixescha ils
-termins correspundents. *
-2
-Autoritads regiunalas en il rom da la procedura d'urari èn las presidentas ed ils
-presidents da las regiuns d'urari. Questas autoritads vegnan elegidas da la regenza
-per ina perioda d'uffizi da 4 onns. *
-Art. 14 *
-Regiuns d'urari
-1
-Il chantun vegn dividì en las suandantas regiuns d'urari:
-a)
-Regiun d'urari 1: citad da Cuira, circuls dals Tschintg Vitgs e da Maiavilla;
-b)
-Regiun d'urari 2: Partenz e circul da Tavau;
-c)
-Regiun d'urari 3: Scanvetg;
-d)
-Regiun d'urari 4: citad da Cuira, circul da Razén, vischnancas da Favugn e da
-Tumein;
-e)
-Regiun d'urari 5: Mantogna-Tumleastga e Valragn;
-f)
-Regiun d'urari 6: Mesolcina e Calanca;
-g)
-Regiun d'urari 7: Grischun central;
-h)
-Regiun d'urari 8: Surselva;
-i)
-Regiun d'urari 9: Engiadina, Val Müstair, Bregaglia;
-j)
-Regiun d'urari 10: Puschlav e Brusio.
-2
-Per la repartiziun da las vischnancas a las regiuns d'urari vala l'agiunta 2 da questa
-ordinaziun.
-Art. 15 *
+<sup>2</sup> El sto vegnir coordinà cun planisaziuns surordinadas sco il PROSSIV. L'empustaziun da la purschida e l'urari sa basan sin il concept chantunal dal traffic public.
 
-…
+## 2.2. AVERTURA
 
-5. Regal per il transport da persunas *
-Art. 16 *
-Autoritad chantunala da surveglianza e da permissiun
-1
-Tenor l'artitgel 36 da l'ordinaziun federala davart la concessiun per transports da
-persunas è il departament cumpetent l'autoritad chantunala da surveglianza e da
-permissiun.
-Art. 17 *
-Obligaziun da dumandar ina permissiun e permissiuns chantunalas
-1
-Per l'obligaziun da dumandar ina permissiun sco er per dar, per renovar, per
-transferir, per midar, per renunziar, per revocar e per fixar la durada da permissiuns
-chantunalas valan las disposiziuns dal dretg federal.
+###### Art. 5 Definiziun dals stgalims da purschida en il traffic public
 
-4
+<sup>1</sup> Las valurs directivas dals stgalims da purschida en il traffic public cun dretg d'indemnisaziun sin plaun chantunal resultan da l'agiunta 1.
 
-872.150
-Art. 18 *
-Taxas
-1
-Tenor ils artitgels 16 e 17 da questa ordinaziun po il departament pretender taxas
-per las funcziuns uffizialas. L'obligaziun da pajar ils custs e la fixaziun da las taxas
-sa drizzan tenor la lescha davart la giurisdicziun administrativa 1).
-Art. 19 *
+<sup>2</sup> Sche lieus èn colliads cun il traffic a medem temp tras la viafier e tras interpresas publicas da transport sin via, sto quai vegnir resguardà adequatamain per determinar l'avertura da basa e supplementara.
 
-…
+###### Art. 6 Avertura fundamentala
 
-6. Disposiziuns finalas *
-Art. 20 *
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 1995
+<sup>1</sup> Ina vischnanca ha il dretg d'ina avertura fundamentala, sch'ella ha main che 100 ed almain 50 abitantas ed abitants durant l'entir onn.
 
-1)
+###### Art. 7 Avertura supplementara
 
-DG 370.100
+<sup>1</sup> La rentabilitad d'ina lingia en il rom da l'avertura supplementara vegn calculada tenor ses grad da la cuvrida dals custs. La dumonda d'ina lingia vegn eruida tenor l'Ordinaziun federala davart l'indemnisaziun dal transport regiunal da persunas[^8]. Da la dumonda eruida vegnan deducids 20 pertschient.
 
-5
+<sup>2</sup> Las valurs minimalas per l'avertura supplementara (dumonda e rentabilitad) resultan da l'agiunta 2.
 
-872.150
+## 2.3. EMPUSTAZIUN
+
+###### Art. 8 Procedura d'empustaziun per l'avertura fundamentala e supplementara 1. incumbensas da l'empustader responsabel
+
+<sup>1</sup> En il rom da la procedura d'empustaziun ha l'empustader responsabel en spezial las suandantas incumbensas:
+
+- a) fixar la purschida;
+- b) examinar las offertas;
+- c) manar tractativas cun las interpresas da transport;
+- d) fixar e controllar la qualitad da las prestaziuns.
+
+###### Art. 9 2. realisaziun
+
+<sup>1</sup> Las offertas da las interpresas da transport concernent l'avertura fundamentala e supplementara ston vegnir inoltradas per mauns da l'uffizi, sche l'empustaziun è chaussa dal chantun.
+
+<sup>2</sup> Sch'ina offerta na cuntenta betg, po l'uffizi supplitgar l'interpresa da transport d'inoltrar ulteriuras variantas da l'offerta.
+
+<sup>3</sup> L'uffizi regla ils ulteriurs detagls per l'empustaziun da l'avertura fundamentala e supplementara en il chantun e fixescha en spezial ils termins da la procedura.
+
+# 3. Contribuziuns
+
+## 3.1. CONTRIBUZIUNS DA GESTIUN
+
+###### Art. 10 En general
+
+<sup>1</sup> Sch'i vegn constatà – cun empustar il traffic regiunal da persunas – ch'igl exista ina surpurschida che na vegn betg finanziada da la Confederaziun, vegn la surpurschida finanziada durant la perioda d'empustaziun currenta per in temp transitoric da 2 onns dal chantun sco avertura supplementara.
+
+<sup>2</sup> Sche las vischnancas na surpiglian betg lur cumpart per finanziar la surpurschida en il rom da l'avertura supplementara suenter la scadenza dal termin tenor l'alinea 1, na vegn la surpurschida betg pli finanziada dal chantun. Las vischnancas èn libras d'empustar vinavant la surpurschida sur il chantun e da la finanziar autonomamain.
+
+<sup>3</sup> Sche las valurs minimalas per l'empustaziun d'ina avertura supplementara tenor l'artitgel 7 alinea 2 na vegnan betg cuntanschidas per ina lingia, na subvenziunescha il chantun betg tala. Las vischnancas èn libras d'empustar l'avertura supplementara sur il chantun e da la finanziar autonomamain.
+
+###### Art. 11 Transport d'autos
+
+<sup>1</sup> Sco custs betg cuvrids dal transport d'autos valan ils custs totals per ina singula colliaziun minus las entradas da traffic cuntanschiblas.
+
+<sup>2</sup> In interess da la politica regiunala è avant maun, sche la cuntanschibladad d'ina regiun entaifer il chantun n'è betg garantida, perquai ch'in pass è serrà, e sch'ina purschida correspundenta è giustifitgada pervia d'ina dumonda minimala.
+
+<sup>3</sup> Per motivs economics n'èsi betg supportabel che l'interpresa da transport surpiglia ils custs betg cuvrids per il transport d'autos, sch'ina singula colliaziun na po betg vegnir messa a disposiziun en ina moda che cuvra ils custs.
+
+###### Art. 12 Purschidas transcunfinalas
+
+<sup>1</sup> Sco custs betg cuvrids da purschidas transcunfinalas en il traffic da lingia valan ils custs totals minus las entradas da traffic cuntanschiblas. La participaziun finanziala adequata da las varts interessadas ordaifer il chantun sto vegnir fixada en il cas singul.
+
+<sup>2</sup> D'in curt traject ordaifer il territori chantunal sa tracti, sche quest traject sa chatta en il perimeter tranter il cunfin naziunal ed il proxim punct central dal traffic public a l'exteriur cunfinant.
+
+## 3.2. CONTRIBUZIUNS DA PROMOZIUN E D'INVESTIZIUN
+
+### 3.2.1. Disposiziuns generalas
+
+###### Art. 13 Dumondas da contribuziun
+
+<sup>1</sup> Las dumondas da survegnir contribuziuns chantunalas ston vegnir inoltradas en scrit cun las agiuntas necessarias a l'uffizi.
+
+<sup>2</sup> I n'exista nagin dretg da survegnir contribuziuns chantunalas.
+
+###### Art. 14 Quint final e pajament
+
+<sup>1</sup> Il quint final inclusiv las agiuntas sto vegnir inoltrà a l'uffizi entaifer il termin previs. Sin dumonda po il termin da princip vegnir prolungà ina giada per 1 onn.
+
+<sup>2</sup> L'uffizi controllescha il quint final sco er las quittanzas inoltradas. Las contribuziuns chantunalas vegnan pajadas mo, sch'ellas èn vegnidas garantidas ordavant da l'autoritad cumpetenta e sche las premissas per survegnir contribuziuns chantunalas èn ademplidas.
+
+###### Art. 15 Directivas d'execuziun
+
+<sup>1</sup> Il departament relascha directivas d'execuziun (mussavias) che fixeschan ils detagls per la concessiun da contribuziuns chantunalas.
+
+###### Art. 16 Cumenzament anticipà da las lavurs da construcziun, acquisiziun respectivamain empustaziun anticipada
+
+<sup>1</sup> La cumpetenza per conceder la permissiun da cumenzar anticipadamain cun las lavurs da construcziun e per conceder in'acquisiziun anticipada respectivamain in'empustaziun anticipada sa drizza tenor la basa da l'autezza da la contribuziun e correspundentamain tenor l'Ordinaziun da finanzas dal chantun Grischun[^9].
+
+### 3.2.2. Contribuziuns da promoziun
+
+###### Art. 17 Lingias turisticas dal traffic public 1. premissas
+
+<sup>1</sup> Ina lingia turistica dal traffic public cumenza da princip en in lieu ch'è gia accessibel cun ina colliaziun existenta dal traffic public.
+
+<sup>2</sup> Ina lingia che maina sur in traject turistic u ad ina destinaziun turistica ordaifer il territori d'abitadi u a l'ur da tal, n'ha betg in caracter d'avertura direct.
+
+<sup>3</sup> In effect da midada è avant maun, sche la lingia turistica è adattada per reducir il traffic individual motorisà sin quest traject u a la destinaziun turistica.
+
+<sup>4</sup> A maun da las frequenzas e da las entradas da traffic sto vegnir cumprovà in grad da la cuvrida dals custs d'almain 20 pertschient per la purschida charrada sin la lingia turistica.
+
+###### Art. 18 2. custs betg cuvrids e calculaziun
+
+<sup>1</sup> Sco custs betg cuvrids valan ils custs da la lingia turistica respectivamain ils custs che l'interpresa da transport metta a quint minus las entradas da traffic cuntanschiblas.
+
+<sup>2</sup> Als custs betg cuvrids vegnan concedidas las suandantas contribuziuns:
+
+- a) purschidas cun bigliets dal traffic direct naziunal 50 %
+- b) tut las ulteriuras purschidas 30 %
+
+###### Art. 19 Manaschis d'emprova
+
+<sup>1</sup> In manaschi d'emprova è avant maun, sche projects dal traffic public u dal transport da rauba cun la viafier vegnan testads durant in temp limità.
+
+<sup>2</sup> In manaschi d'emprova premetta ch'i vegnian definidas per in project concret ordavant finamiras che pon vegnir mesiradas almain per part.
+
+<sup>3</sup> Sco custs betg cuvrids d'in manaschi d'emprova valan ils custs per il project inclusiv ils custs per l'eventuala infrastructura.
+
+<sup>4</sup> Als custs betg cuvrids d'in manaschi d'emprova vegn concedida ina contribuziun da 50 pertschient.
+
+###### Art. 20 Mesiras transcunfinalas
+
+<sup>1</sup> Mesiras transcunfinalas tangheschan il chantun Grischun ed in u plirs stadis vischins.
+
+<sup>2</sup> Las premissas per la participaziun adequata respectivamain per l'effect da midada resultan confurm al senn da l'artitgel 12 e da l'artitgel 17.
+
+<sup>3</sup> Sco custs betg cuvrids per mesiras transcunfinalas valan ils custs per la planisaziun, per la projectaziun e per la realisaziun da la mesira correspundenta.
+
+<sup>4</sup> Als custs betg cuvrids vegnan concedidas particularmain las suandantas contribuziuns:
+
+- a) introducziun da novas lingias u prolungaziun da lingias existentas 50 %
+- b) projects u mesiras da commerzialisaziun 30 – 50 %
+
+###### Art. 21 Novas furmas da mobilitad
+
+<sup>1</sup> Las novas furmas da mobilitad pon servir en spezial a dumagnar l'ultima miglia entaifer in lieu u a colliar lieus in cun l'auter. Las novas furmas da mobilitad pon per regla vegnir utilisadas sur plattafurmas digitalas.
+
+<sup>2</sup> In'avertura adequata ed effizienta da lieus è avant maun particularmain, sch'ils lieus pon vegnir cuntanschids meglier e pli economicamain cun ina nova furma da mobilitad che quai fiss il cas cun la purschida existenta.
+
+<sup>3</sup> La promoziun da novas furmas da mobilitad premetta ch'i vegnian definidas per in project concret ordavant finamiras che pon vegnir mesiradas almain per part.
+
+<sup>4</sup> Sco custs betg cuvrids valan ils deficits da manaschi da las novas furmas da mobilitad inclusiv eventuals custs respectivs per l'infrastructura.
+
+<sup>5</sup> Als custs betg cuvrids dal manaschi e da l'eventuala infrastructura vegn concedida ina contribuziun da 50 pertschient.
+
+###### Art. 22 Mesiras per evitar u per reducir considerablamain l'emissiun da CO₂
+
+<sup>1</sup> Mesiras per evitar u per reducir considerablamain l'emissiun da CO₂ en il traffic public èn particularmain:
+
+- a) l'acquisiziun da vehichels cun tecnicas da tracziun alternativas;
+- b) ils custs d'acquisiziun e da manaschi per l'infrastructura ch'è necessaria per in vehichel cun ina tecnica da tracziun alternativa.
+
+<sup>2</sup> Sco custs betg cuvrids valan ils custs da manaschi supplementars per l'infrastructura e per ils vehichels cun tecnicas da tracziun alternativas.
+
+<sup>3</sup> Als custs betg cuvrids vegn concedida ina contribuziun da 40 pertschient.
+
+###### Art. 23 Ulteriuras mesiras 1. premissas
+
+<sup>1</sup> Las mesiras d'infurmaziun, da commerzialisaziun e da promoziun da la vendita ston avair in niz general per tut il sistem, per exempel cun spustar la repartiziun modala a favur dal traffic public.
+
+<sup>2</sup> Ulteriuras purschidas per garantir las chadainas da transport ston esser adattadas per cuvrir ils basegns da mobilitad la damaun baud u la saira tard. Purschidas en cas d'eveniments extraordinaris ston star a disposiziun particularmain, sch'i capitan eveniments da la natira (bovas e.u.v.).
+
+<sup>3</sup> En cas d'occurrenzas vegn cuntanschida ina meglra colliaziun cun il traffic public, sche colliaziuns supplementaras ch'èn limitadas a l'occurrenza servan a reducir la cumpart dal traffic motorisà.
+
+<sup>4</sup> Facilitaziuns tariffaras ston esser adattadas per augmentar la cumpart dal traffic public cumpareglià cun il traffic total.
+
+###### Art. 24 2. custs betg cuvrids e calculaziun
+
+<sup>1</sup> Als custs betg cuvrids da las mesiras tenor l'artitgel 23 vegnan concedidas las suandantas contribuziuns:
+
+- a) mesiras d'infurmaziun, da commerzialisaziun e da promoziun da la vendita 30 %
+- b) chadainas da transport ed eveniments extraordinaris 50 %
+- c) occurrenzas 40 %
+
+<sup>2</sup> En cas da facilitaziuns tariffaras correspundan ils custs betg cuvrids a la differenza che resulta pervia da la mesira. Las perditas d'entradas vegnan indemnisadas cumplainamain a las interpresas da transport tras il chantun u tras terzas varts.
+
+###### Art. 25 Consorzis tariffars 1. premissas
+
+<sup>1</sup> En consorzis tariffars pon – supplementarmain al traffic regiunal da persunas – purschidas sin lingias dal traffic public vegnir empustadas e finanziadas dal chantun sulet u dal chantun e da las vischnancas, sche:
+
+- a) las interpresas da transport sa cunvegnan da reparter las entradas tenor la dumonda sin basa dals kilometers per persuna e sin basa dal dumber da passagieras e passagiers;
+- b) las mesiras tariffaras da questas purschidas simplifitgeschan l'utilisaziun da tut il traffic public.
+
+###### Art. 26 2. custs betg cuvrids e calculaziun
+
+<sup>1</sup> Ils custs betg cuvrids da consorzis tariffars, che na vegnan betg subvenziunads da la Confederaziun, èn ils custs d'administraziun sco er las perditas d'entradas che resultan tras il consorzi tariffar per las interpresas da transport participadas.
+
+<sup>2</sup> Sche las vischnancas participadas pretendan ina concepziun pli favuraivla da las tariffas en cumparegliaziun cun autras interpresas da transport, po la contribuziun chantunala vegnir reducida.
+
+<sup>3</sup> Las contribuziuns communalas als consorzis tariffars vegnan calculadas sin basa dal dumber d'abitantas e d'abitants, uschenavant che las vischnancas na fixeschan betg in'autra clav da repartiziun.
+
+### 3.2.3. Contribuziuns d'investiziun
+
+###### Art. 27 Infrastructuras da viafier
+
+<sup>1</sup> La noziun da las infrastructuras da viafier resulta confurm al senn da l'artitgel 62 da la Lescha federala davart las viafiers[^10].
+
+<sup>2</sup> Custs imputabels èn ils custs da projectaziun e da construcziun da projects da l'infrastructura da viafier minus las contribuziuns da terzas varts.
+
+<sup>3</sup> Als custs imputabels da projects da l'infrastructura da viafier vegnan concedidas las suandantas contribuziuns:
+
+- a) centers da traffic chantunals 50 %
+- b) centers da traffic d'impurtanza regiunala 30 %
+- c) ulteriurs centers da traffic 20 %
+
+<sup>4</sup> In interess chantunal spezial è avant maun, sche l'infrastructura da viafier previsa cuntanscha in niz chantunal u surregiunal. En cas d'infrastructuras da viafier exista in interess chantunal spezial, sch'ellas vegnan prescrittas dal chantun e sch'ellas han in niz minimal per la vischnanca respectivamain per las vischnancas da staziunament.
+
+###### Art. 28 Edifizis, stabiliments ed indrizs da traffic d'interpresas da transport dal traffic public sin via
+
+<sup>1</sup> L'utilisaziun dals edifizis, dals stabiliments e dals indrizs da traffic d'interpresas da transport dal traffic public sin via sto vegnir meglierada considerablamain tras las novas mesiras.
+
+<sup>2</sup> Imputabels èn ils custs da projectaziun e da construcziun d'edifizis, da stabiliments e d'indrizs d'interpresas da transport dal traffic public sin via.
+
+<sup>3</sup> Als custs imputabels vegnan concedidas particularmain las suandantas contribuziuns:
+
+- a) nischas da fermada per ils bus sper vias chantunalas (fermada dals bus ed ur) 30 %
+- b) fermadas dals bus che n'èn betg cumpigliadas da litera a 50 %
+- c) stabiliments accessorics (sustas per persunas, mobigliar, tualettas e chaussas sumegliantas) 10 %
+- d) access necessaris 30 %
+- e) passapes (trottuar mo en il sectur da la fermada) 30 %
+- f) indrizs relevants per la segirezza 30 %
+- g) stabiliments per la priorisaziun dals bus 30 %
+
+###### Art. 29 Stabiliments da park and ride e da bike and ride
+
+<sup>1</sup> Stabiliments da park and ride e da bike and ride èn stabiliments da parcar en staziuns u en lur conturns directs ed han l'intent da facilitar la midada dal traffic privat al traffic public.
+
+<sup>2</sup> Las proprietarias ed ils proprietaris dals stabiliments da park and ride e da bike and ride relaschan ils reglaments da manaschi per l'utilisaziun dals stabiliments e communitgeschan quests reglaments a l'uffizi. Ellas ed els procuran che las plazzas da parcar previsas per l'utilisaziun dal traffic public na vegnian betg duvradas da persunas nunautorisadas.
+
+<sup>3</sup> Imputabels èn ils custs da las plazzas da parcar previsas per las utilisadras ed ils utilisaders dal traffic public minus las contribuziuns da terzas varts. Sco custs imputabels valan ils custs per la projectaziun, per l'avertura e per la construcziun da las plazzas da parcar sco er ils custs dals indrizs per controllar il temp da parcar e per incassar las taxas.
+
+<sup>4</sup> Las contribuziuns vegnan calculadas tenor l'impurtanza da la staziun e tenor il potenzial da l'intschess:
+
+- a) centers da traffic chantunals 30 %
+- b) centers da traffic d'impurtanza regiunala 20 %
+- c) ulteriurs centers da traffic 10 %
+
+###### Art. 30 Binaris da colliaziun
+
+<sup>1</sup> En il rom da la renovaziun da binaris existents è imputabla mo la sanaziun totala d'in traject da binaris. Las contribuziuns da terzas varts ston vegnir deducidas.
+
+<sup>2</sup> Imputabels èn ils custs per la projectaziun, per la preparaziun e per la construcziun dals binaris da colliaziun sco er tut ils custs per l'equipament da viafier fix.
+
+<sup>3</sup> Als custs imputabels per construir e per renovar binaris da colliaziun vegnan concedidas las suandantas contribuziuns:
+
+- a) binaris principals 30 %
+- b) binaris da colliaziun 15 – 30 %
+- c) binaris da chargiada 15 – 30 %
+
+<sup>4</sup> Las tariffas da contribuziun per binaris da colliaziun e da chargiada vegnan calculadas tenor la media da la distanza che la rauba vegn transportada cun la viafier sin il territori chantunal sco er tenor las tonnaschas che vegnan transtgargiadas per onn sur il binari da colliaziun u tenor las chargias che vegnan transtgargiadas.
+
+###### Art. 31 Transport da rauba cumbinà cun la viafier
+
+<sup>1</sup> Als custs imputabels da mesiras sco indrizs fixs, vehichels u apparats da transtgargiada dal transport da rauba cumbinà cun la viafier vegn concedida ina contribuziun da 40 pertschient.
+
+<sup>2</sup> En cas da mesiras dal transport da rauba cumbinà cun la viafier, che na vegnan betg subvenziunadas da la Confederaziun, èn imputabels tut ils custs ch'èn necessaris directamain per l'utilisaziun dal stabiliment. Als custs imputabels da mesiras sco indrizs fixs, apparats da transtgargiada u recipients da transport vegn concedida ina contribuziun da 50 pertschient.
+
+###### Art. 32 Mantegniment e manaschi
+
+<sup>1</sup> Al mantegniment ed al manaschi da projects ch'il chantun ha subvenziunà, na vegnan concedidas naginas contribuziuns.
+
+### 3.2.4. Ulteriuras contribuziuns
+
+###### Art. 33 Patrimoni istoric e cultural
+
+<sup>1</sup> Mesiras per mantegnair e per intermediar il patrimoni istoric e cultural dal traffic public èn particularmain:
+
+- a) restaurar, restabilir, deponer e tgirar material da traffic istoric ed apparats istorics dal traffic public en il chantun Grischun;
+- b) archivar, cartar e conservar documents e maletgs istorics dal traffic public en il chantun Grischun;
+- c) render accessibel il patrimoni istoric e cultural dal traffic public en il chantun Grischun ad in grond public en furma da museums e d'exposiziuns da tut gener;
+- d) sensibilisar la publicitad;
+- e) surpigliar ils custs supplementars cumprovads per metter a disposiziun material da traffic istoric per il traffic public ordinari;
+- f) occurrenzas che valuriseschan meds da transport istorics (viadis spezials e chaussas sumegliantas).
+
+<sup>2</sup> La cunvegna da prestaziun sto esser formulada en scrit ed ha ina durada da 4 onns. Mintga 2 onns sto vegnir preschentà al chantun in rapport da gestiun che cuntegna las finamiras fixadas precedentamain ed ina cumprova da l'utilisaziun dals meds finanzials.
+
+# 4. Urari
+
+###### Art. 34 Procedura ed autoritads d'urari
+
+<sup>1</sup> L'uffizi regla ils detagls per l'audiziun dals circuls interessads e fixescha ils termins da la procedura d'urari, nun ch'els vegnian prescrits da la Confederaziun.
+
+<sup>2</sup> Autoritads regiunalas en il rom da la procedura d'urari èn las presidentas ed ils presidents da las regiuns d'urari. Las presidentas ed ils presidents d'urari vegnan elegids per ina perioda d'uffizi da 4 onns.
+
+###### Art. 35 Regiuns d'urari
+
+<sup>1</sup> Resguardond ils currents da traffic vegnan las vischnancas dal chantun divididas en las regiuns d'urari tenor l'agiunta 3.
+
+# 5. Transport da persunas
+
+###### Art. 36 Obligaziun da dumandar ina permissiun e permissiuns chantunalas
+
+<sup>1</sup> Per l'obligaziun da dumandar ina permissiun sco er per la concessiun, per la renovaziun, per il transferiment, per la midada, per la renunzia, per la revocaziun e per la durada da permissiuns chantunalas valan las disposiziuns dal dretg federal.
+
+# A1 Agiunta 1: Valurs directivas chantunalas dals stgalims da purschida cun dretg d'indemnisaziun en il traffic public (art. 5)
+
+###### Art. A1-1
+
+<sup>1</sup> Valurs directivas chantunalas dals stgalims da purschida cun dretg d'indemnisaziun en il traffic public (TRP = traffic regiunal da persunas, PC = pèrs da curs):
+
+| Stgalims da purschida | Valurs directivas | Avertura da basa TRP | Avertura da basa Avertura fundamenta la | Avertura supplement ara (dumber total max. da PC) |
+|---|---|---|---|---|
+| Purschida minimala | 6–8 PC | 4–8 PC | 4–8 PC | max. PC supplement ars: 6 (total max. 14 PC) |
+| Purschida transitorica | 10–12 PC | 8–13 PC | - | max. PC supplement ars: 9 (total max. 22 PC) |
+| Purschida standard | 14–18 PC | 14–18 PC | - | max. PC supplement ars: 12 (total max. 30 PC) |
+| Purschida spessa | 30–40 PC | 19–40 PC | - | max. PC supplement ars: 20 (total max. 60 PC) |
+| Purschida urbana | 60–72 PC | 41–72 PC | - | max. PC supplement ars: 28 (total max. 100 PC) |
+
+# A2 Agiunta 2: Valurs minimalas chantunalas concernent la dumonda e la rentabilitad da l'avertura supplementara (art. 7)
+
+###### Art. A2-1 Valurs minimalas «dumonda»
+
+<sup>1</sup> Valurs minimalas «dumonda» (TRP = traffic regiunal da persunas):
+
+| Dumonda TRP | Avertura supplementara | Dumber da pèrs da curs |
+|---|---|---|
+| 0 | 0 | 6 |
+| 32 | 26 | 6–7 |
+| 36 | 29 | 6–8 |
+| 50 | 40 | 6–9 |
+| 70 | 56 | 7–10 |
+| 95 | 76 | 8–11 |
+| 120 | 96 | 9–12 |
+| 145 | 116 | 10–13 |
+| 175 | 140 | 11–14 |
+| 210 | 168 | 12–15 |
+| 245 | 196 | 13–16 |
+| 280 | 224 | 14–18 |
+| 320 | 256 | 15–19 |
+| 365 | 292 | 16–20 |
+| 410 | 328 | 17–21 |
+| 455 | 364 | 18–23 |
+| 532 | 426 | 19–24 |
+| 594 | 475 | 20–25 |
+| 657 | 526 | 21–26 |
+| 719 | 575 | 22–28 |
+| 792 | 634 | 23–29 |
+| 875 | 700 | 24–30 |
+| 959 | 767 | 25–31 |
+| 1042 | 834 | 26–33 |
+| 1125 | 900 | 27–34 |
+| 1209 | 967 | 28–35 |
+| 1292 | 1034 | 29–36 |
+| 1375 | 1100 | 30–38 |
+| 1459 | 1167 | 31–39 |
+| 1563 | 1250 | 32–40 |
+| 1688 | 1350 | 33–41 |
+| 1813 | 1450 | 34–43 |
+| 1938 | 1550 | 35–44 |
+| 2063 | 1650 | 36–45 |
+| 2188 | 1750 | 37–46 |
+| 2313 | 1850 | 38–48 |
+| 2438 | 1950 | 39–49 |
+| 2584 | 2067 | 40–50 |
+| 2750 | 2200 | 41–51 |
+| 2917 | 2334 | 42–53 |
+| 3084 | 2467 | 43–54 |
+| 3250 | 2600 | 44–55 |
+| 3417 | 2734 | 45–56 |
+| 3584 | 2867 | 46–58 |
+| 3750 | 3000 | 47–59 |
+| 3917 | 3134 | 48–60 |
+| 4084 | 3267 | 49–61 |
+| 4250 | 3400 | 50–63 |
+| 4417 | 3534 | 51–64 |
+| 4584 | 3667 | 52–65 |
+| 4750 | 3800 | 53–66 |
+| 4917 | 3934 | 54–68 |
+| 5084 | 4067 | 55–69 |
+| 5250 | 4200 | 56–70 |
+| 5417 | 4334 | 57–71 |
+| 5584 | 4467 | 58–72 |
+| 5750 | 4600 | 59–72 |
+| 5917 | 4734 | 60–72 |
+| 6084 | 4867 | 61–72 |
+| 6250 | 5000 | 62–72 |
+| 6417 | 5134 | 63–72 |
+| 6584 | 5267 | 64–72 |
+| 6750 | 5400 | 65–72 |
+| 6917 | 5534 | 66–72 |
+| 7084 | 5667 | 67–72 |
+| 7250 | 5800 | 68–72 |
+| 7417 | 5934 | 69–72 |
+| 7584 | 6067 | 70–72 |
+| 7750 | 6200 | 71–72 |
+| 7917 | 6334 | 72–72 |
+
+<sup>2</sup> Gronds pass d'extensiun da l'avertura supplementara ston sa basar sin ina prognosa da la dumonda. In'extensiun da la purschida da l'avertura supplementara po cuntanscher maximalmain il dumber pussaivel da pèrs da curs dal stgalim da purschida respectiv.
+
+###### Art. A2-2 Valurs minimalas «rentabilitad»
+
+<sup>1</sup> Tar l'empustaziun da l'avertura supplementara correspunda il criteri da la rentabilitad a las pretensiuns minimalas da l'Uffizi federal da traffic (art. 6 da l'Ordinaziun davart l'indemnisaziun dal transport regiunal da persunas [OITRP; CS 745.16]):
+
+| Meds da traffic | Stgalim da purschida | Valur minimala «rentabilitad» (grad da la cuvrida dals custs) |
+|---|---|---|
+| Viafier | 1–5 | 20% |
+| Bus da remplazzament | 1–5 | 10% |
+| Telefericas | 1–5 | 10% |
+| Bus | 1–2 | 10% |
+| Bus | 3–5 | 20% |
+| Bus sin dumonda | 1–5 | 10% |
+| Purschidas da saira | 1–5 | 10% |
+| Purschidas da notg | 1–5 | 10% |
+| Bartgas | 1–5 | 20% |
+
+# A3 Agiunta 3: Regiuns d'urari (art. 35)
+
+###### Art. A3-1
+
+<sup>1</sup> Regiuns d'urari:
+
+| Regiun d'urari Nr. | Num | Vischnancas |
+|---|---|---|
+| 1 | Landquart | (Cuira)[^11], Jenins, Fläsch, Landquart, Maiavilla, Malans, Trimmis, Vaz Sut, Zizers |
+| 2 | Partenz / Tavau | Cunter en il Partenz, Tavau, Fideris, Furna, Grüsch, Jenaz, Claustra, Küblis, Luzein, Schiers, Seewis |
+| 3 | Plessur | Cuira[^12], Churwalden, Arosa, Tschiertschen-Praden |
+| 4 | Plaun | (Cuira)[^13], Panaduz, Domat, Favugn, Razén, Tumein |
+| 5 | Viamala | Andeer, Avras, Cazas, Tumleastga, Farera, Flearda, Farschno, Masagn, Muntogna da Schons, Valragn, Runtgaglia, Giuvaulta, Scharàns, Seglias, Sufers, Tusaun, Tschappina, Urmagn, Ziràn-Reschen |
+| 6 | Moesa | Buseno, Calanca, Cama, Castaneda, Grono, Lostallo, Mesauc, Rossa, Roveredo, San Vittore, Sta. Maria en Calanca, Soazza |
+| 7 | Alvra | Alvra, Bravuogn Filisur, Lantsch, Schmitten, Surses, Vaz |
+| 8 | Surselva | Breil, Mustér, Falera, Flem, Ilanz / Glion, Laax, Lumnezia, Medel (Lucmagn), Sursaissa Mundaun, Val Stussavgia, Sagogn, Schluein, Sumvitg, Trin, Trun, Tujetsch, Val S. Pieder |
+| 9 | Engiadina Bassa / Val Müstair | Samignun, Scuol, Val Müstair, Valsot, Zernez |
+| 10 | Bernina | Brusio, Puschlav |
+| 11 | Malögia | Bever, Bregaglia, Schlarigna, La Punt Chamues-ch, Madulain, Puntraschigna, Samedan, S-chanf, Segl, Silvaplauna, San Murezzan, Zuoz |
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-23-08-1994
-02-07-1996
-02-07-1996
-02-07-1996
-02-07-1996
-05-05-1998
-05-05-1998
-05-05-1998
-16-02-1999
-14-11-2000
-14-11-2000
-14-11-2000
-14-11-2000
-14-11-2000
-12-12-2006
-12-12-2006
-12-12-2006
-12-12-2006
-12-12-2006
-12-12-2006
-27-11-2007
-24-05-2011
 
-6
-
-Entrada en vigur
-01-01-1995
-15-07-1996
-15-07-1996
-15-07-1996
-15-07-1996
-01-06-1998
-01-06-1998
-01-06-1998
-01-03-1999
-01-06-2001
-01-06-2001
-01-06-2001
-01-06-2001
-01-06-2001
-01-01-2007
-01-01-2007
-01-01-2007
-01-01-2007
-01-01-2007
-01-01-2007
-01-01-2008
-01-06-2011
-
-Element
-relasch
-Titel 5.
-Art. 17
-Titel 6.
-Art. 20
-Art. 3 al. 2
-Art. 8
-Art. 11 al. 3
-Art. 15
-Art. 8 al. 1
-Art. 8a al. 1
-Art. 11 al. 1
-Art. 13 al. 2
-Art. 14
-titel dal relasch
-Art. 1
-Art. 13 al. 1
-Art. 16
-Art. 18
-Art. 19
-Art. 7
-Art. 2
-
-Modificaziun
-emprima versiun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-revisiun totala
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-revisiun totala
-midada
-revisiun totala
-midada
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-
-Publicaziun en la CUL
-2006, 5033
-2006, 5033
-2006, 5033
-2006, 5033
-2006, 5034
-2006, 5034
--
-
-872.150
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 20-12-2022 | 01-01-2023 | relasch | emprima versiun | 2022-049 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-titel dal relasch
-Art. 1
-Art. 2
-Art. 3 al. 2
-Art. 7
-Art. 8
-Art. 8 al. 1
-Art. 8a al. 1
-Art. 11 al. 1
-Art. 11 al. 3
-Art. 13 al. 1
-Art. 13 al. 2
-Art. 14
-Art. 15
-Titel 5.
-Art. 16
-Art. 17
-Art. 18
-Art. 19
-Titel 6.
-Art. 20
 
-Conclus
-23-08-1994
-12-12-2006
-12-12-2006
-24-05-2011
-05-05-1998
-27-11-2007
-05-05-1998
-14-11-2000
-14-11-2000
-14-11-2000
-05-05-1998
-12-12-2006
-14-11-2000
-14-11-2000
-16-02-1999
-02-07-1996
-12-12-2006
-02-07-1996
-12-12-2006
-12-12-2006
-02-07-1996
-02-07-1996
-
-Entrada en vigur
-01-01-1995
-01-01-2007
-01-01-2007
-01-06-2011
-01-06-1998
-01-01-2008
-01-06-1998
-01-06-2001
-01-06-2001
-01-06-2001
-01-06-1998
-01-01-2007
-01-06-2001
-01-06-2001
-01-03-1999
-15-07-1996
-01-01-2007
-15-07-1996
-01-01-2007
-01-01-2007
-15-07-1996
-15-07-1996
-
-Modificaziun
-emprima versiun
-midada
-revisiun totala
-aboliziun
-midada
-aboliziun
-revisiun totala
-midada
-midada
-midada
-aboliziun
-midada
-midada
-revisiun totala
-aboliziun
-integraziun
-revisiun totala
-integraziun
-revisiun totala
-aboliziun
-integraziun
-integraziun
-
-Publicaziun en la CUL
-2006, 5033
-2006, 5033
-2006, 5033
-2006, 5033
-2006, 5034
-2006, 5034
--
-
-7
-
-872.150-A1
-
-Agiunta 1: Valurs directivas per calcular la purschida cun
-dretg d'indemnisaziun dals servetschs publics da transport
-sin via en il traffic surregiunal e regiunal
-(versiun dals 01-06-2011)
-
-Furmas
-d'avertura
-cunfinaziun da la
-dumonda davart
-abitantas ed
-abitants e plazzas
-da lavur en las
-zonas
-territori pauc populà = ≤ 500 abitantas ed abitants u
-plazzas da lavur
-territori rural =
-501-2000 abitantas
-ed abitants u
-plazzas da lavur
-territori ferm populà = > 2000 abitantas ed abitants u
-plazzas da lavur
-ulteriurs criteris
-
-Avertura da basa
-
-Avertura
-supplementara
-
-Avertura
-detagliada
-
-4-5 curs dubels
-
-fin 10 curs dubels
-
-a partir dad 11
-curs dubels
-
-6-10 curs dubels
-
-fin 18 curs dubels
-
-a partir da 19 curs
-dubels
-
-11-18 curs dubels
-
-fin 36 curs dubels
-
-a partir da 37 curs
-dubels
-
-–
-
-dretg
-d'indemnisaziun
-
-gea
-
-–
-a) structura da la
-populaziun
-b) dumber da
-pernottaziuns
-c) basegns da
-mobilitad
-d) relaziuns da
-traffic tar ils
-lieus centrals
-e) colliaziun cun la
-viafier
-gea
-na
-
-1
-
-872.150-A2
-
-Agiunta 2: (art. 6 ed art. 14)
-(versiun dals 01-06-2011)
-
-Zona
-1
-
-Regiun d'urari
-1
-
-2
-
-1
-
-3
-4
-
-1
-1
-
-5
-
-2
-
-6
-
-2
-
-7
-
-2
-
-8
-9
-10
-
-2
-2
-3
-
-Vischnancas
-Cuira
-Haldenstein
-Trimmis
-Igis
-Mastrils
-Vaz sut
-Zizers
-Malans
-Fläsch
-Jenins
-Maiavilla
-Fanas
-Grüsch
-Schiers
-Seewis
-Valzeina
-Cunter en il Partenz
-Küblis
-Luzein
-Saas
-St. Antönien
-Fideris
-Furna
-Jenaz
-Claustra
-Tavau
-Calfreisen
-Castiel
-Lüen
-Maladers
-Molinis
-St. Peter-Pagig
-
-1
-
-872.150-A2
-Zona
-11
-
-Regiun d'urari
-3
-
-12
-13
-
-3
-3
-
-vesair zona 1
-14
-15
-16
-17
-
-4
-4
-4
-4
-4
-
-18
-
-5
-
-19
-
-5
-
-20
-
-5
-
-21
-
-5
-
-22
-
-5
-
-2
-
-Vischnancas
-Langwies
-Peist
-Arosa
-Tschiertschen
-Praden
-Cuira
-Domat
-Favugn
-Tumein
-Panaduz
-Razén
-Almen
-Veulden
-Farschno
-Pasqual
-Pratval
-Roten
-Giuvaulta
-Scharàns
-Sched
-Tràn
-Tumegl
-Cazas
-Purtagn
-Preaz
-Sarn
-Tartar
-Flearda
-Masagn
-Runtgaglia
-Tusaun
-Tschappina
-Urmagn
-Mut
-Seglias
-Casti-Vargistagn
-Donat
-Lon
-Maton
-Ziràn-Reschen
-
-872.150-A2
-Zona
-23
-
-Regiun d'urari
-5
-
-24
-
-5
-
-25
-
-5
-
-26
-
-6
-
-27
-
-6
-
-28
-
-6
-
-29
-30
-
-7
-7
-
-31
-
-7
-
-32
-
-7
-
-33
-
-7
-
-Vischnancas
-Andeer
-Clugén
-Pignieu
-Avras
-Farera
-Rain posteriur
-Nufenen
-Spleia
-Sur (Valragn)
-Cama
-Lostallo
-Mesauc
-Soazza
-Castaneda
-Grono
-Leggia
-Roveredo
-San Vittore
-Sta. Maria i.C.
-Verdabbio
-Arvigo
-Braggio
-Buseno
-Cauco
-Rossa
-Selma
-Malix
-Churwalden
-Lantsch
-Parpan
-Vaz
-Alvaschagn
-Mon
-Stierva
-Surava
-Casti
-Alvagni
-Brinzauls
-Schmitten
-Wiesen
-Bravuogn
-Filisur
-
-3
-
-872.150-A2
-Zona
-34
-
-Regiun d'urari
-7
-
-35
-
-7
-
-36
-37
-38
-
-8
-8
-8
-
-39
-
-8
-
-40
-
-8
-
-41
-
-8
-
-42
-
-8
-
-43
-44
-
-8
-8
-
-45
-
-8
-
-4
-
-Vischnancas
-Cunter
-Riom-Parsonz
-Salouf
-Savognin
-Tinizong-Rona
-Beiva
-Murmarera
-Mulegns
-Sour
-Trin
-Flem
-Falera
-Laax
-Sagogn
-Schluein
-Valendau
-Versomi
-Stussavgia
-Tenna
-Castrisch
-Glion
-Ladir
-Pigniu
-Pitasch
-Riein
-Rueun
-Ruschein
-Schnaus
-Sevgein
-Siat
-Duin
-S. Martin
-Suraua
-Val S. Pieder
-Cumbel
-Degen
-Morissen
-Vignogn
-Vella
-Vrin
-Lumbrein
-
-872.150-A2
-Zona
-46
-
-Regiun d'urari
-8
-
-47
-
-8
-
-48
-
-8
-
-49
-
-8
-
-50
-51
-52
-
-8
-9
-9
-
-53
-
-9
-
-54
-
-9
-
-55
-56
-
-9
-9
-
-57
-
-9
-
-58
-
-9
-
-59
-60
-61
-
-9
-9
-9
-
-Vischnancas
-Flond
-Luven
-Sursaissa
-Surcuolm
-Andiast
-Breil
-Vuorz
-Schlans
-Sumvitg
-Trun
-Mustér
-Medel (Lucmagn)
-Tujetsch
-Zernez
-Ardez
-Guarda
-Lavin
-Susch
-Ftan
-Scuol
-Sent
-Tarasp
-Ramosch
-Tschlin
-Samignun
-Fuldera
-Lü
-Müstair
-Sta. Maria V.M.
-Tschierv
-Valchava
-La Punt-Chamues-ch
-Madulain
-S-chanf
-Zuoz
-Bever
-Schlarigna
-Samedan
-San Murezzan
-Puntraschigna
-Segl
-Silvaplauna
-
-5
-
-872.150-A2
-Zona
-62
-
-Regiun d'urari
-9
-
-63
-64
-
-10
-10
-
-6
-
-Vischnancas
-Bondo
-Castasegna
-Soglio
-Stampa
-Vicosoprano
-Puschlav
-Brusio
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 20-12-2022 | 01-01-2023 | emprima versiun | 2022-049 |
+
+[^1]: DG 110.100
+[^2]: DG 872.100
+[^3]: CS 742.41
+[^4]: CS 745.11
+[^5]: CS 745.11
+[^6]: CS 742.101
+[^7]: DG 872.100
+[^8]: CS 745.16
+[^9]: DG 710.110
+[^10]: CS 742.101
+[^11]: Cuntegnì en las regiuns d'urari 1 e 4 pervia dals differents currents da traffic.
+[^12]: Cuntegnì en las regiuns d'urari 1 e 4 pervia dals differents currents da traffic.
+[^13]: Cuntegnì en las regiuns d'urari 1 e 4 pervia dals differents currents da traffic.
