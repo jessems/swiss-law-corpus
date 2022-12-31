@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2992/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Notariatsgesetz
 
 (RNG)
 
-vom 07.09.2005 (Stand 01.01.2022)
+vom 07.09.2005 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -118,6 +118,8 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Sie besteht aus einem Präsidenten und 14 Mitgliedern. \*
 
+<sup>1<sup>ter</sup></sup> Die ernannten Kommissionsmitglieder müssen während des Zeitraums, für den sie ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen bleiben vorbehalten. \*
+
 <sup>2</sup> Beide Landessprachen sind darin vertreten. Die Kommissionsmitglieder, welche die Prüfungen abnehmen und korrigieren, müssen die gleiche Landessprache wie der Kandidat sprechen. \*
 
 <sup>3</sup> Als Mitglieder dieser Kommission können nicht amten:
@@ -145,8 +147,8 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder der Prüfungskommission werden wie folgt entschädigt:
 
-- a) 300 Franken für die Vorbereitung der Themen;
-- b) 150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
+- a) \* 600 Franken für die Vorbereitung der Themen;
+- b) \* 300 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
 - c) 300 Franken pro Kandidat, für die mündlichen Prüfungen;
 - d) 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 
@@ -516,6 +518,9 @@ CSW BO/Abl. 46/2005
 | 01.12.2021 | 01.01.2022 | Art. 21 Abs. 1 | geändert | RO/AGS 2021-164 |
 | 01.12.2021 | 01.01.2022 | Titel T2 | eingefügt | RO/AGS 2021-164 |
 | 01.12.2021 | 01.01.2022 | Art. T2-1 | eingefügt | RO/AGS 2021-164 |
+| 21.12.2022 | 01.01.2023 | Art. 9 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2022-106 |
+| 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, a) | geändert | RO/AGS 2022-106 |
+| 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, b) | geändert | RO/AGS 2022-106 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -538,7 +543,10 @@ CSW BO/Abl. 46/2005
 | Art. 9 Abs. 1, a) | 13.10.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-131 |
 | Art. 9 Abs. 1, b) | 13.10.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-131 |
 | Art. 9 Abs. 1<sup>bis</sup> | 13.10.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-131 |
+| Art. 9 Abs. 1<sup>ter</sup> | 21.12.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-106 |
 | Art. 9 Abs. 2 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 12 Abs. 1, a) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-106 |
+| Art. 12 Abs. 1, b) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-106 |
 | Art. 14 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 14 Abs. 4 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
 | Art. 20 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
