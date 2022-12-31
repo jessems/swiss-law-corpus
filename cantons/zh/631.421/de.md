@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.421"
 title: "Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193162/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21981"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ h. Tarif M für Grenzgängerinnen und Grenzgänger nach dem DBA-D,
 welche die Voraussetzungen für eine Einstufung zum Tarif B erfüllen würden,
 i. Tarif N für Grenzgängerinnen und Grenzgänger nach dem DBA-D,
 welche die Voraussetzungen für eine Einstufung zum Tarif C erfüllen würden,
-1. 1. 21 - 111
+1. 4. 23 - 120
 
 1
 
@@ -97,9 +97,9 @@ Tarife für quellensteuerpflichtige Arbeitnehmer/innen
 § 4. Die Quellensteuertarife A, B, C, G und H werden im Anhang d. Veröffentdieser Verordnung durch Verweisung publiziert. Die in den Tarifen ge- lichung der
 mäss § 2 eingerechneten Pauschalen werden zusammen mit den Tarifen Quellensteuertarife
 veröffentlicht.
-§ 5. Der Tarif G wird auf der Basis des Grundtarifs nach § 35 Abs. 1 Spezialtarife
-StG berechnet. Er ist ein Pauschaltarif, bei dem pauschalisierte Abzüge a. Tarif G
-in der Höhe von Fr. 3000 einberechnet werden, aber keine Kirchensteuern enthalten sind. Für die Staatssteuern wird der massgebende
+§ 5.7 Der Tarif G wird auf der Basis des Grundtarifs nach § 35 Spezialtarife
+Abs. 1 StG3 berechnet. Er ist ein Pauschaltarif, bei dem pauschalisierte a. Tarif G
+Abzüge in der Höhe von Fr. 6000 einberechnet werden, aber keine Kirchensteuern enthalten sind. Für die Staatssteuern wird der massgebende
 Steuerfuss und für die Gemeindesteuern das gewogene Mittel der Gemeindesteuerfüsse im Kanton eingerechnet.
 § 6. Die Quellensteuer für deutsche Grenzgängerinnen und Grenz- b. Grenzgängergänger beträgt für die Tarife L, M, N, P und Q je fix 4,5% der steuer- tarif
 baren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von 0,45%, Deutschland
@@ -117,9 +117,11 @@ Inkrafttreten: 1. Januar 2021.
 4 LS 631.41.
 5 SR 822.41.
 6 SR 0.672.913.62.
+7 Fassung gemäss Vfg. vom 14. Dezember 2022 (OS 78, 79; ABl 2023-01-27). In
+Kraft seit 1. Januar 2023.
 2
 
-1. 1. 21 - 111
+1. 4. 23 - 120
 
 3
 
