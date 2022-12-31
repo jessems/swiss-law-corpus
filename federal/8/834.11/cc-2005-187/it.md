@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2005-187-20210701-it-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-187-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle indennità di perdita di guadagno
 
 (OIPG)
 
-del 24 novembre 2004 (Stato 1° luglio 2021)
+del 24 novembre 2004 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -60,13 +60,14 @@ L’indennità per lavoratori salariati è calcolata sulla base dell’ultimo sa
 - b. infortunio;
 - c. disoccupazione;
 - d. servizio ai sensi dell’articolo 1*a*LIPG;
-- e. maternità;
-- f.[^4] assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
-- g.[^5] altri motivi indipendenti dalla sua volontà.
+- e.[^4] maternità o paternità;
+- f.[^5] assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
+- g.[^6] accoglimento di un bambino di età inferiore a quattro anni in vista dell’adozione (adottando);
+- h.[^7] altri motivi non imputabili a colpa propria.
 
 <sup>2</sup> Per la persona che prova che nel corso del servizio avrebbe intrapreso un’attività lucrativa dipendente per un periodo più lungo o che avrebbe percepito un salario significativamente superiore a quello percepito prima dell’entrata in servizio, l’indennità è calcolata sulla base del salario che essa avrebbe potuto percepire. Se ha portato a termine la sua formazione subito prima dell’entrata in servizio o l’avrebbe conclusa durante il medesimo, l’indennità è calcolata sulla base del salario iniziale percepito di norma per la professione in questione nella regione in cui sarebbe stata esercitata.
 
-<sup>3</sup> Per chi collabora ad un’azienda della propria famiglia senza essere retribuito in termini monetari e presta servizio prima del 1° gennaio dell’anno successivo a quello in cui ha compiuto vent’anni, l’indennità è calcolata sulla base del salario mensile globale ai sensi dell’articolo 14 capoverso 3 dell’ordinanza del 31 ottobre 1947[^6] sull’assicurazione per la vecchiaia e per i superstiti (OAVS).
+<sup>3</sup> Per chi collabora ad un’azienda della propria famiglia senza essere retribuito in termini monetari e presta servizio prima del 1° gennaio dell’anno successivo a quello in cui ha compiuto vent’anni, l’indennità è calcolata sulla base del salario mensile globale ai sensi dell’articolo 14 capoverso 3 dell’ordinanza del 31 ottobre 1947[^8] sull’assicurazione per la vecchiaia e per i superstiti (OAVS).
 
 ###### Art. 5 Accertamento del reddito medio percepito prima del servizio per salariati con reddito regolare (art. 11 LIPG)
 
@@ -105,13 +106,13 @@ L’indennità per lavoratori indipendenti è calcolata sulla base del reddito d
 - b. infortunio;
 - c. servizio ai sensi dell’articolo 1*a*LIPG;
 - d. maternità;
-- e. assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG.[^7]
+- e. assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG.[^9]
 
-<sup>1bis</sup> Se in seguito viene stabilito un altro contributo AVS per l’anno del servizio, può essere richiesto un nuovo calcolo dell’indennità.[^8]
+<sup>1bis</sup> Se in seguito viene stabilito un altro contributo AVS per l’anno del servizio, può essere richiesto un nuovo calcolo dell’indennità.[^10]
 
 <sup>2</sup> Per la persona che prova che nel corso del servizio avrebbe intrapreso un’attività indipendente per un periodo più lungo, l’indennità è calcolata sulla base del reddito che avrebbe potuto conseguire.
 
-<sup>3</sup> Nel caso di un lavoratore indipendente che non è tenuto a pagare prima dell’entrata in servizio i contributi previsti dalla legge federale del 20 dicembre 1946[^9] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), l’indennità è calcolata sulla base del reddito conseguito durante l’anno precedente l’entrata in servizio.
+<sup>3</sup> Nel caso di un lavoratore indipendente che non è tenuto a pagare prima dell’entrata in servizio i contributi previsti dalla legge federale del 20 dicembre 1946[^11] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), l’indennità è calcolata sulla base del reddito conseguito durante l’anno precedente l’entrata in servizio.
 
 ###### Art. 8 Indennità per lavoratori contemporaneamente salariati e indipendenti (art. 11 LIPG)
 
@@ -158,7 +159,7 @@ Sono rimborsate come spese per la custodia dei figli in particolar modo:
 
 Ha diritto all’assegno per l’azienda chi svolge la sua attività lucrativa principale nell’azienda agricola di famiglia e che:
 
-- a. può essere qualificato come lavoratore salariato del settore agricolo ai sensi dell’articolo 1*a*capoverso 2 lettere a e b della legge federale del 20 giugno 1952[^10] sugli assegni familiari nell’agricoltura (LAF) oppure è sposato al capo dell’azienda;
+- a. può essere qualificato come lavoratore salariato del settore agricolo ai sensi dell’articolo 1*a*capoverso 2 lettere a e b della legge federale del 20 giugno 1952[^12] sugli assegni familiari nell’agricoltura (LAF) oppure è sposato al capo dell’azienda;
 - b. presta servizio per almeno 12 giorni consecutivi; e
 - c. per sostituire il quale è assunta, per lavorare nell’azienda, una persona retribuita per almeno dieci giorni con un salario che raggiunge, sulla base di una media giornaliera, almeno l’importo dell’assegno per l’azienda.
 
@@ -174,7 +175,7 @@ L’Ufficio federale delle assicurazioni sociali distribuisce il formulario per 
 
 - a. gli stati maggiori e le unità militari;
 - b. gli uffici della protezione civile incaricati di convocare;
-- c. l’organo federale responsabile dell’esecuzione del servizio civile[^11] e i suoi incaricati;
+- c. l’organo federale responsabile dell’esecuzione del servizio civile[^13] e i suoi incaricati;
 - d. l’Ufficio federale dello sport.
 
 <sup>3</sup> Il formulario per l’esercizio del diritto all’indennità è consegnato alla fine del servizio. Se il servizio dura più di 30 giorni, il formulario è consegnato dopo dieci giorni e in seguito alla fine di ogni mese civile.
@@ -185,13 +186,13 @@ L’Ufficio federale delle assicurazioni sociali distribuisce il formulario per 
 
 <sup>1</sup> I contabili dello stato maggiore, delle unità militari e degli uffici della protezione civile incaricati di convocare attestano il numero di giorni di servizio rimborsati.
 
-<sup>2</sup> L’organo federale responsabile dell’esecuzione del servizio civile[^12] e i suoi incaricati attestano il numero dei giorni di servizio computabili.
+<sup>2</sup> L’organo federale responsabile dell’esecuzione del servizio civile[^14] e i suoi incaricati attestano il numero dei giorni di servizio computabili.
 
 <sup>3</sup> Il responsabile per l’organizzazione della formazione federale e cantonale dei monitori di Gioventù e Sport (G+S) e dei corsi per monitori di giovani tiratori attesta i giorni di servizio che danno diritto a un’indennità.
 
 <sup>4</sup> Ogni giorno di servizio che dà diritto a un’indennità può essere attestato una volta sola.
 
-<sup>5</sup> Nel caso sia stato consegnato un formulario per l’esercizio del diritto all’indennità sbagliato o il formulario sia andato perduto, la cassa di compensazione competente rilascia un formulario sostitutivo. In tale formulario essa attesta, sulla base del libretto di servizio, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, i giorni di servizio che danno diritto a un’indennità.[^13]
+<sup>5</sup> Nel caso sia stato consegnato un formulario per l’esercizio del diritto all’indennità sbagliato o il formulario sia andato perduto, la cassa di compensazione competente rilascia un formulario sostitutivo. In tale formulario essa attesta, sulla base del libretto di servizio, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, i giorni di servizio che danno diritto a un’indennità.[^15]
 
 ###### Art. 17 Dichiarazione di salario da parte del datore di lavoro (art. 19 cpv. 3 LIPG)
 
@@ -227,7 +228,7 @@ Competente per ricevere i formulari, fissare e pagare le indennità è:
 
 ###### Art. 21 Pagamento dell’indennità (art. 19 LIPG)
 
-<sup>1</sup> Una volta ricevuto il formulario, la cassa di compensazione o il datore di lavoro paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS[^14].
+<sup>1</sup> Una volta ricevuto il formulario, la cassa di compensazione o il datore di lavoro paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS[^16].
 
 <sup>2</sup> L’articolo 19 capoverso 2 LPGA può essere applicato anche nel caso in cui il servizio abbia luogo del tutto o in parte durante il tempo libero del lavoratore salariato o il datore di lavoro sia domiciliato all’estero.
 
@@ -239,38 +240,38 @@ Competente per ricevere i formulari, fissare e pagare le indennità è:
 
 <sup>1</sup> L’indennità per persone che abitano all’estero è fissata in franchi svizzeri.
 
-<sup>2</sup> Il pagamento dell’indennità ha luogo nella valuta del Paese di domicilio. Per la conversione in valuta straniera è applicato per analogia l’articolo 20 capoverso 2 dell’ordinanza del 26 maggio 1961[^15] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità.
+<sup>2</sup> Il pagamento dell’indennità ha luogo nella valuta del Paese di domicilio. Per la conversione in valuta straniera è applicato per analogia l’articolo 20 capoverso 2 dell’ordinanza del 26 maggio 1961[^17] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità.
 
-# Capitolo 2: Indennità in caso di maternità e di paternità[^16]
+# Capitolo 2: Indennità in caso di maternità e di paternità[^18]
 
 ## Sezione 1: Inizio ed estinzione del diritto all’indennità
 
-###### Art. 23[^17] Inizio del diritto (art. 16c e 16j cpv. 2 LIPG)
+###### Art. 23[^19] Inizio del diritto (art. 16c e 16j cpv. 2 LIPG)
 
 <sup>1</sup> Il diritto all’indennità sussiste se il neonato è in grado di vivere.
 
 <sup>2</sup> La madre ha inoltre diritto all’indennità se la gravidanza è durata almeno 23 settimane.
 
-###### Art. 24[^18] Durata del versamento dell’indennità di maternità in caso di degenza ospedaliera prolungata del neonato (art. 16c cpv. 3 LIPG)
+###### Art. 24[^20] Durata del versamento dell’indennità di maternità in caso di degenza ospedaliera prolungata del neonato (art. 16c cpv. 3 LIPG)
 
 La prova che il neonato deve restare in ospedale per almeno due settimane consecutive immediatamente dopo la nascita deve essere fornita mediante un attestato medico.
 
-###### Art. 25[^19] Estinzione del diritto all’indennità di maternità (art. 16d LIPG)
+###### Art. 25[^21] Estinzione del diritto all’indennità di maternità (art. 16d LIPG)
 
 Il diritto all’indennità di maternità si estingue il giorno in cui la madre riprende l’attività lucrativa, indipendentemente dal grado di occupazione.
 
 ## Sezione 2: Durata minima del periodo d’assicurazione
 
-###### Art. 26 Computo dei periodi d’assicurazione all’estero (art. 16b cpv. 1 lett. a e 16i cpv. 1 lett. b LIPG)[^20]
+###### Art. 26 Computo dei periodi d’assicurazione all’estero (art. 16b cpv. 1 lett. a e 16i cpv. 1 lett. b LIPG)[^22]
 
-Per determinare la durata minima del periodo d’assicurazione secondo l’articolo 16*b* capoverso 1 lettera a o 16*i* capoverso 1 lettera b LIPG si tiene conto anche dei periodi di assoggettamento all’assicurazione obbligatoria della madre o del padre avente diritto in uno Stato:[^21]
+Per determinare la durata minima del periodo d’assicurazione secondo l’articolo 16*b* capoverso 1 lettera a o 16*i* capoverso 1 lettera b LIPG si tiene conto anche dei periodi di assoggettamento all’assicurazione obbligatoria della madre o del padre avente diritto in uno Stato:[^23]
 
-- a. che applica l’accordo del 21 giugno 1999[^22] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^23] nella loro versione modificata[^24];
+- a. che applica l’accordo del 21 giugno 1999[^24] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^25] nella loro versione modificata[^26];
 - b. facente parte dell’Associazione europea di libero scambio.
 
-###### Art. 27 Riduzione del periodo d’assicurazione minimo in caso di parto prematuro (art. 16b cpv. 2 LIPG)
+###### Art. 27 Riduzione del periodo d’assicurazione minimo in caso di parto prematuro (art. 16b cpv. 2 e 16i cpv. 2 LIPG)[^27]
 
-In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo 16*b* capoverso 1 lettera a LIPG è ridotto:
+In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo 16*b* capoverso 1 lettera a o all’articolo 16*i* capoverso 1 lettera b LIPG è ridotto:[^28]
 
 - a. a 8 mesi, se il parto ha luogo tra l’ottavo e il nono mese di gravidanza;
 - b. a 7 mesi, se il parto ha luogo tra il settimo e l’ottavo mese di gravidanza;
@@ -278,41 +279,41 @@ In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo
 
 ## Sezione 3: Durata minima del periodo di attività lucrativa
 
-###### Art. 28 Computo dei periodi di attività lucrativa all’estero (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)[^25]
+###### Art. 28 Computo dei periodi di attività lucrativa all’estero (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)[^29]
 
-Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG si tiene conto anche dei periodi di esercizio di un’attività lucrativa della madre o del padre avente diritto in uno Stato:[^26]
+Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG si tiene conto anche dei periodi di esercizio di un’attività lucrativa della madre o del padre avente diritto in uno Stato:[^30]
 
-- a. che applica l’accordo del 21 giugno 1999[^27] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^28] nella loro versione modificata[^29];
+- a. che applica l’accordo del 21 giugno 1999[^31] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^32] nella loro versione modificata[^33];
 - b. facente parte dell’Associazione europea di libero scambio.
 
-###### Art. 28a[^30] Computo dei periodi di servizio (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)
+###### Art. 28a[^34] Computo dei periodi di servizio (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)
 
 Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG si tiene conto anche dei periodi durante i quali la persona avente diritto ha prestato servizio ai sensi dell’articolo 1*a* LIPG.
 
-###### Art. 29 Madri e padri disoccupati (art. 16b cpv. 3 e 16i cpv. 3 LIPG)[^31]
+###### Art. 29 Madri e padri disoccupati (art. 16b cpv. 3 e 16i cpv. 3 LIPG)[^35]
 
 <sup>1</sup>
 
 La madre che, al momento del parto, è disoccupata, oppure che, a causa di un periodo di disoccupazione, non adempie le condizioni di cui all’articolo 16*b* capoverso 1 lettera b LIPG, ha diritto all’indennità se:
 
 - a. fino al parto ha beneficiato di un’indennità giornaliera dell’assicurazione contro la disoccupazione; oppure
-- b. il giorno del parto adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale del 25 giugno 1982[^32] sull’assicurazione contro la disoccupazione.
+- b. il giorno del parto adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale del 25 giugno 1982[^36] sull’assicurazione contro la disoccupazione.
 
 <sup>1bis</sup>
 
 Una madre secondo il capoverso 1 lettera a ha diritto al versamento dell’indennità di maternità di durata prolungata (art. 16*c* cpv. 3 LIPG), se:
 
 - a. non ha esaurito le indennità giornaliere dell’assicurazione contro la disoccupazione prima del parto e il termine quadro per la riscossione delle prestazioni è ancora aperto il giorno dopo la fine del congedo di maternità; e
-- b. è disponibile un attestato medico secondo l’articolo 24.[^33]
+- b. è disponibile un attestato medico secondo l’articolo 24.[^37]
 
 <sup>2</sup>
 
 Il padre che, al momento della nascita del figlio, è disoccupato, oppure che, a causa di un periodo di disoccupazione, non adempie le condizioni di cui all’articolo 16*i* capoverso 1 lettera c LIPG, ha diritto all’indennità se:
 
 - a. fino alla nascita del figlio ha beneficiato di un’indennità giornaliera dell’assicurazione contro la disoccupazione; o
-- b. il giorno della nascita del figlio presta servizio ai sensi dell’articolo 1*a* LIPG e quel giorno adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale sull’assicurazione contro la disoccupazione.[^34]
+- b. il giorno della nascita del figlio presta servizio ai sensi dell’articolo 1*a* LIPG e quel giorno adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale sull’assicurazione contro la disoccupazione.[^38]
 
-###### Art. 30[^35] Madri e padri incapaci al lavoro (art. 16b cpv. 3 e 16i cpv. 3 LIPG)
+###### Art. 30[^39] Madri e padri incapaci al lavoro (art. 16b cpv. 3 e 16i cpv. 3 LIPG)
 
 Le madri e i padri che, al momento della nascita del figlio, sono incapaci al lavoro, oppure che, a causa di un periodo di incapacità al lavoro, non adempiono le condizioni di cui all’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG, hanno diritto all’indennità se:
 
@@ -321,33 +322,36 @@ Le madri e i padri che, al momento della nascita del figlio, sono incapaci al la
 
 ## Sezione 4: Calcolo dell’indennità
 
-###### Art. 31 Indennità per lavoratrici o lavoratori salariati (art. 16e e 16l LIPG)[^36]
+###### Art. 31 Indennità per lavoratrici o lavoratori salariati (art. 16e e 16l LIPG)[^40]
 
 <sup>1</sup>
 
-L’indennità è calcolata sulla base dell’ultimo salario determinante percepito prima della nascita del figlio, convertito in salario giornaliero medio. Per la conversione non si tiene conto dei giorni in cui la madre o il padre non ha percepito o ha percepito solo parzialmente un salario a causa di:[^37]
+L’indennità è calcolata sulla base dell’ultimo salario determinante percepito prima della nascita del figlio, convertito in salario giornaliero medio. Per la conversione non si tiene conto dei giorni in cui la madre o il padre non ha percepito o ha percepito solo parzialmente un salario a causa di:[^41]
 
 - a. malattia;
 - b. infortunio;
 - c. disoccupazione;
 - d. servizio ai sensi dell’articolo 1*a*LIPG;
-- e. altri motivi indipendenti dalla sua volontà.
+- e.[^42] maternità o paternità;
+- f.[^43] assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
+- g.[^44] accoglimento di un adottando di età inferiore a quattro anni;
+- h.[^45] altri motivi non imputabili a colpa propria.
 
-<sup>2</sup> L’indennità della madre e quella del padre sono calcolate separatamente.[^38]
+<sup>2</sup> L’indennità della madre e quella del padre sono calcolate separatamente.[^46]
 
-<sup>3</sup> Gli articoli 5 e 6 si applicano per analogia.[^39]
+<sup>3</sup> Gli articoli 5 e 6 si applicano per analogia.[^47]
 
-###### Art. 32[^40] Indennità per lavoratrici e lavoratori indipendenti (art. 16e e 16l LIPG)
+###### Art. 32[^48] Indennità per lavoratrici e lavoratori indipendenti (art. 16e e 16l LIPG)
 
-Alle madri e ai padri che esercitano un’attività lucrativa indipendente si applica per analogia l’articolo 7 capoverso 1.
+Alle madri e ai padri che esercitano un’attività lucrativa indipendente si applica per analogia l’articolo 7 capoversi 1 e 1<sup>bis</sup>.
 
-###### Art. 33[^41] Indennità per madri e padri che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16e e 16l LIPG)
+###### Art. 33[^49] Indennità per madri e padri che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16e e 16l LIPG)
 
-L’indennità per madri e padri che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente è calcolata sommando i redditi da attività lucrativa dipendente e quelli da attività lucrativa indipendente, accertati in base agli articoli 7 capoverso 1 e 31.
+L’indennità per madri e padri che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente è calcolata sommando i redditi da attività lucrativa dipendente e quelli da attività lucrativa indipendente, accertati in base agli articoli 7 capoversi 1 e 1<sup>bis</sup> e 31.
 
 ## Sezione 5: Esercizio del diritto, fissazione e pagamento dell’indennità
 
-###### Art. 34[^42] Cassa di compensazione competente (art. 17–19 LIPG)
+###### Art. 34[^50] Cassa di compensazione competente (art. 17–19 LIPG)
 
 <sup>1</sup>
 
@@ -359,7 +363,7 @@ Competente per ricevere i formulari nonché fissare e pagare le indennità è:
 
 <sup>2</sup> L’articolo 19 capoversi 2 e 3 si applica per analogia.
 
-###### Art. 34a[^43] Attestati (art. 17–19 LIPG)
+###### Art. 34a[^51] Attestati (art. 17–19 LIPG)
 
 <sup>1</sup> Per le madri e i padri che al momento della nascita del figlio esercitano un’attività lucrativa dipendente, il datore di lavoro è tenuto ad attestare, mediante il formulario per l’esercizio del diritto all’indennità, il salario determinante per il calcolo della stessa, il salario versato durante il periodo di diritto all’indennità nonché la durata dell’impiego.
 
@@ -371,15 +375,15 @@ Competente per ricevere i formulari nonché fissare e pagare le indennità è:
 
 <sup>1</sup> Per la fissazione dell’indennità si applicano per analogia gli articoli 20 e 22.
 
-<sup>2</sup> L’indennità per la madre è versata mensilmente e posticipatamente. Se è inferiore a 200 franchi mensili, è versata in una sola volta alla fine del diritto.[^44]
+<sup>2</sup> L’indennità per la madre è versata mensilmente e posticipatamente. Se è inferiore a 200 franchi mensili, è versata in una sola volta alla fine del diritto.[^52]
 
-<sup>3</sup> L’indennità per il padre è versata in una sola volta posticipatamente, dopo l’estinzione del diritto secondo l’articolo 16*j* capoverso 3 LIPG.[^45]
+<sup>3</sup> L’indennità per il padre è versata in una sola volta posticipatamente, dopo l’estinzione del diritto secondo l’articolo 16*j* capoverso 3 LIPG.[^53]
 
-<sup>4</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^46].[^47]
+<sup>4</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^54].[^55]
 
-<sup>5</sup> Per il versamento dell’indennità si applica per analogia l’articolo 21 capoversi 3 e 4.[^48]
+<sup>5</sup> Per il versamento dell’indennità si applica per analogia l’articolo 21 capoversi 3 e 4.[^56]
 
-# Capitolo 2a:[^49] Indennità di assistenza a un figlio con gravi problemi di salute dovuti a malattia o infortunio
+# Capitolo 2a:[^57] Indennità di assistenza a un figlio con gravi problemi di salute dovuti a malattia o infortunio
 
 ## Sezione 1: Diritto di genitori affilianti, matrigne e patrigni nonché madri e padri disoccupati o incapaci al lavoro
 
@@ -423,21 +427,22 @@ L’indennità è calcolata sulla base dell’ultimo salario determinante percep
 - b. infortunio;
 - c. disoccupazione;
 - d. servizio ai sensi dell’articolo 1*a*LIPG;
-- e. maternità;
+- e.[^58] maternità o paternità;
 - f. assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
-- g. altri motivi indipendenti dalla sua volontà.
+- g.[^59] accoglimento di un adottando di età inferiore a quattro anni;
+- h.[^60] altri motivi non imputabili a colpa propria.
 
 <sup>2</sup> L’indennità giornaliera è ricalcolata se il salario determinante cambia durante la fruizione dei giorni di congedo.
 
 <sup>3</sup> Gli articoli 5 e 6 si applicano per analogia.
 
-###### Art. 35g Indennità per lavoratori indipendenti (art. 16r LIPG)
+###### Art. 35g[^61] Indennità per lavoratori indipendenti (art. 16r LIPG)
 
-Ai lavoratori indipendenti aventi diritto si applica per analogia l’articolo 7 capoverso 1.
+Ai lavoratori indipendenti aventi diritto si applica per analogia l’articolo 7 capoversi 1 e 1<sup>bis</sup>.
 
-###### Art. 35h Indennità per aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16r LIPG)
+###### Art. 35h[^62] Indennità per aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16r LIPG)
 
-L’indennità per gli aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente è calcolata sommando i redditi da attività lucrativa dipendente e quelli da attività lucrativa indipendente, accertati in base agli articoli 7 capoverso 1 e 35*f*.
+L’indennità per gli aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente è calcolata sommando i redditi da attività lucrativa dipendente e quelli da attività lucrativa indipendente, accertati in base agli articoli 7 capoversi 1 e 1<sup>bis</sup> e 35*f*.
 
 ## Sezione 3: Esercizio del diritto, fissazione e pagamento dell’indennità
 
@@ -457,42 +462,112 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>3</sup> Il datore di lavoro o gli organi di esecuzione dell’assicurazione contro la disoccupazione attestano alla fine di ogni mese i giorni di congedo di assistenza fruiti.
 
-###### Art. 35k Fissazione e pagamento dell’indennità (art. 17–19 LIPG)
+###### Art. 35k[^63] Pagamento dell’indennità (art. 17–19 LIPG)
 
-<sup>1</sup> Per la fissazione dell’indennità si applica per analogia l’articolo 22.
+<sup>1</sup> L’indennità è versata mensilmente e posticipatamente. È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^64].
 
-<sup>2</sup> L’indennità è versata mensilmente e posticipatamente. È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^50].
+<sup>2</sup> Le indennità sono versate su un conto bancario o postale.
 
-<sup>3</sup> Le indennità sono versate su un conto corrente bancario o postale.
+<sup>3</sup> Come ricevute valgono i giustificativi interni delle casse, le attestazioni di conteggio di Postfinance e le distinte del conto bancario.
+
+<sup>4</sup> Per la fissazione e il pagamento dell’indennità delle persone che abitano all’estero si applica per analogia l’articolo 22.
+
+# Capitolo 2b:[^65] Indennità in caso di adozione
+
+## Sezione 1: Durata minima del periodo d’assicurazione e durata minima del periodo di attività lucrativa
+
+###### Art. 35l Computo dei periodi d’assicurazione e dei periodi di attività lucrativa all’estero (art. 16t cpv. 1 lett. b LIPG)
+
+Per determinare la durata minima del periodo d’assicurazione e la durata minima del periodo di attività lucrativa secondo l’articolo 16*t* capoverso 1 lettera b LIPG si applicano per analogia gli articoli 26 e 28.
+
+###### Art. 35m Computo dei periodi di riscossione di indennità giornaliere (art. 16t cpv. 1 lett. b LIPG)
+
+Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*t* capoverso 1 lettera b LIPG si tiene conto anche dei periodi durante i quali l’avente diritto:
+
+- a. ha prestato servizio ai sensi dell’articolo 1*a*LIPG; o
+- b. ha beneficiato di indennità giornaliere dovute a malattia o infortunio versate dall’assicurazione contro la disoccupazione, dall’assicurazione invalidità oppure da un’assicurazione sociale o da un’assicurazione privata.
+
+## Sezione 2: Calcolo dell’indennità
+
+###### Art. 35n Indennità per lavoratori salariati (art. 16w LIPG)
+
+<sup>1</sup>
+
+L’indennità è calcolata sulla base dell’ultimo salario determinante percepito prima dell’accoglimento dell’adottando, convertito in salario giornaliero medio. Per la conversione non si tiene conto dei giorni in cui l’avente diritto non ha percepito o ha percepito solo parzialmente un salario a causa di:
+
+- a. malattia;
+- b. infortunio;
+- c. disoccupazione;
+- d. servizio ai sensi dell’articolo 1*a*LIPG;
+- e. maternità o paternità;
+- f. assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
+- g. accoglimento di un adottando di età inferiore a quattro anni;
+- h. altri motivi non imputabili a colpa propria.
+
+<sup>2</sup> Gli articoli 5 e 6 si applicano per analogia.
+
+###### Art. 35o Indennità per lavoratori indipendenti (art. 16w LIPG)
+
+Ai lavoratori indipendenti aventi diritto si applica per analogia l’articolo 7 capoversi 1 e 1<sup>bis</sup>.
+
+###### Art. 35p Indennità per aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16w LIPG)
+
+L’indennità per gli aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente è calcolata sommando i redditi da attività lucrativa dipendente accertati in base all’articolo 35*n* e quelli da attività lucrativa indipendente accertati in base all’articolo 7 capoversi 1 e 1<sup>bis</sup>.
+
+## Sezione 3: Esercizio del diritto, fissazione e pagamento dell’indennità
+
+###### Art. 35q Cassa di compensazione competente (art. 17–19 LIPG)
+
+<sup>1</sup> Competente per ricevere la domanda nonché fissare e pagare le indennità è la Cassa federale di compensazione (CFC).
+
+- [tab] <sup>2</sup> La domanda del lavoratore salariato deve pervenire per il tramite del suo datore di lavoro.
+
+###### Art. 35r Attestati (art. 17–19 LIPG)
+
+<sup>1</sup> Per gli aventi diritto che all’inizio del periodo di diritto all’indennità esercitano un’attività lucrativa dipendente, il datore di lavoro attesta, sul formulario per l’esercizio del diritto all’indennità, il salario determinante per il calcolo dell’indennità, il salario versato durante il periodo di diritto all’indennità nonché la durata dell’impiego.
+
+<sup>2</sup> Il datore di lavoro presso il quale l’avente diritto è impiegato durante il congedo di adozione attesta la fruizione dei giorni di congedo.
+
+<sup>3</sup> I lavoratori indipendenti inoltrano alla CFC la decisione di tassazione fiscale, non appena l’hanno ricevuta.
+
+###### Art. 35s Pagamento dell’indennità (art. 17–19 LIPG)
+
+<sup>1</sup> L’indennità è versata in una volta sola posticipatamente, dopo l’estinzione del diritto secondo l’articolo 16*u* capoverso 3 LIPG.
+
+<sup>2</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^66].
+
+<sup>3</sup> Le indennità sono versate su un conto bancario o postale.
 
 <sup>4</sup> Come ricevute valgono i giustificativi interni delle casse, le attestazioni di conteggio di Postfinance e le distinte del conto bancario.
 
+<sup>5</sup> Per la fissazione e il pagamento dell’indennità delle persone che abitano all’estero si applica per analogia l’articolo 22.
+
 # Capitolo 3: Disposizioni comuni
 
-###### Art. 36[^51] Contributi (art. 27 LIPG)
+###### Art. 36[^67] Contributi (art. 27 LIPG)
 
-<sup>1</sup> I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei limiti della tavola scalare di cui all’articolo 21 OAVS[^52], i contributi sono calcolati come segue:
+<sup>1</sup> I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei limiti della tavola scalare di cui all’articolo 21 OAVS[^68], i contributi sono calcolati come segue:
 
-| Reddito annuo dell’attività lucrativa |  | Tasso di contributo in percentuale <br>del reddito dell’attività lucrativa |
+| Reddito annuo dell’attività lucrativa |  | Tasso di contributo in percentuale del reddito dell’attività lucrativa |
 |---|---|---|
 | di almeno fr. | ma inferiore a fr. |  |
-| 9 600 | 17 400 | 0,269 |
-| 17 400 | 21 400 | 0,275 |
-| 21 400 | 23 800 | 0,281 |
-| 23 800 | 26 200 | 0,287 |
-| 26 200 | 28 600 | 0,293 |
-| 28 600 | 31 000 | 0,299 |
-| 31 000 | 33 400 | 0,312 |
-| 33 400 | 35 800 | 0,324 |
-| 35 800 | 38 200 | 0,336 |
-| 38 200 | 40 600 | 0,349 |
-| 40 600 | 43 000 | 0,361 |
-| 43 000 | 45 400 | 0,373 |
-| 45 400 | 47 800 | 0,392 |
-| 47 800 | 50 200 | 0,410 |
-| 50 200 | 52 600 | 0,429 |
-| 52 600 | 55 000 | 0,448 |
-| 55 000 | 57 400 | 0,466 |
+| 9800 | 17 500 | 0,269 |
+| 17 500 | 21 300 | 0,275 |
+| 21 300 | 23 800 | 0,281 |
+| 23 800 | 26 300 | 0,287 |
+| 26 300 | 28 800 | 0,293 |
+| 28 800 | 31 300 | 0,299 |
+| 31 300 | 33 800 | 0,312 |
+| 33 800 | 36 300 | 0,324 |
+| 36 300 | 38 800 | 0,336 |
+| 38 800 | 41 300 | 0,349 |
+| 41 300 | 43 800 | 0,361 |
+| 43 800 | 46 300 | 0,373 |
+| 46 300 | 48 800 | 0,392 |
+| 48 800 | 51 300 | 0,410 |
+| 51 300 | 53 800 | 0,429 |
+| 53 800 | 56 300 | 0,448 |
+| 56 300 | 58 800 | 0,466 .[^69] |
 
 <sup>2</sup> Le persone che non esercitano un’attività lucrativa versano un contributo da 24 a 1200 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.
 
@@ -502,13 +577,13 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>2</sup> I contributi per l’AVS, per l’assicurazione per l’invalidità, per l’indennità di perdita di guadagno e per l’assicurazione contro la disoccupazione prelevati sull’indennità possono essere rimborsati al datore di lavoro dalla cassa di compensazione o direttamente assieme al rimborso dell’indennità o attraverso un accredito *ad hoc*.
 
-<sup>3</sup> I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF[^53]. La cassa di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
+<sup>3</sup> I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF[^70]. La cassa di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 
 <sup>4</sup> La cassa di compensazione deduce dalle indennità che versa o direttamente a lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare contributi i contributi dei lavoratori salariati per l’AVS, per all’assicurazione per l’invalidità, per l’indennità di perdita di guadagno e per l’assicurazione contro la disoccupazione. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 
 <sup>5</sup> Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavoratori salariati.
 
-<sup>6</sup> L’articolo 34*d* OAVS[^54] concernente il salario di poco conto non è applicabile.[^55]
+<sup>6</sup> L’articolo 34*d* OAVS[^71] concernente il salario di poco conto non è applicabile.[^72]
 
 ###### Art. 38 Conteggio dei contributi per i lavoratori indipendenti e per le persone che non esercitano un’attività lucrativa (art. 19a LIPG)
 
@@ -516,7 +591,7 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>2</sup> Sull’assegno per spese di custodia non sono prelevati contributi.
 
-<sup>3</sup> L’articolo 19 OAVS[^56] concernente le rimunerazioni di poco momento provenienti da attività accessorie non è applicabile.
+<sup>3</sup> L’articolo 19 OAVS[^73] concernente le rimunerazioni di poco momento provenienti da attività accessorie non è applicabile.
 
 ###### Art. 39 Conteggio (art. 21 LIPG)
 
@@ -524,7 +599,7 @@ Il datore di lavoro tiene conto delle indennità da lui versate nel conteggio pe
 
 ###### Art. 40 Crediti per restituzione di rendite irrecuperabili (art. 20 LIPG)
 
-Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79<sup>bis</sup> OAVS[^57].
+Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79<sup>bis</sup> OAVS[^74].
 
 ###### Art. 41 Copertura delle spese di amministrazione (art. 22 LIPG)
 
@@ -534,7 +609,7 @@ Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 
 
 ###### Art. 42 Disposizioni applicabili
 
-Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203, 205–211, 212<sup>bis</sup> e 213 OAVS[^58].
+Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203, 205–211, 212<sup>bis</sup> e 213 OAVS[^75].
 
 # Capitolo 4: Disposizioni finali
 
@@ -542,18 +617,18 @@ Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili
 
 <sup>1</sup> Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
 
-<sup>2</sup> Può emanare disposizioni d’esecuzione concernenti gli organi di esecuzione come pure, d’accordo con il Dipartimento federale della difesa, della protezione della popolazione e dello sport e il Dipartimento federale dell’economia, della formazione e della ricerca[^59], raccomandazioni rivolte ai contabili dell’esercito e della protezione civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
+<sup>2</sup> Può emanare disposizioni d’esecuzione concernenti gli organi di esecuzione come pure, d’accordo con il Dipartimento federale della difesa, della protezione della popolazione e dello sport e il Dipartimento federale dell’economia, della formazione e della ricerca[^76], raccomandazioni rivolte ai contabili dell’esercito e della protezione civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
 
 ###### Art. 44 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 24 dicembre 1959[^60] sulle indennità per perdita di guadagno (OIPG)
-- 2. ordinanza del 31 luglio 1972[^61] sulle indennità per perdita di guadagno ai partecipanti ai corsi per monitori di «Gioventù e Sport»
+- 1. ordinanza del 24 dicembre 1959[^77] sulle indennità per perdita di guadagno (OIPG)
+- 2. ordinanza del 31 luglio 1972[^78] sulle indennità per perdita di guadagno ai partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 ###### Art. 45 Modifica del diritto vigente
 
-...[^62]
+...[^79]
 
 ###### Art. 46 Disposizione transitoria
 
@@ -566,62 +641,79 @@ La presente ordinanza entra in vigore il 1° luglio 2005.
 [^1]: RS 830.1
 [^2]: RS 834.1
 [^3]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^4]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^5]: Introdotta dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^6]: RS 831.101
-[^7]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^8]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^9]: RS 831.10
-[^10]: RS 836.1
-[^11]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^12]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^13]: Nuovo testo giusta il n. III 2 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1897).
-[^14]: RS 831.10
-[^15]: RS 831.111
-[^16]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^17]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^18]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^4]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^5]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^6]: Introdotta dal n. I dell’O del 12 mag. 2021 (RU 2021 289). Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^7]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^8]: RS 831.101
+[^9]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^10]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^11]: RS 831.10
+[^12]: RS 836.1
+[^13]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^14]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^15]: Nuovo testo giusta il n. III 2 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1897).
+[^16]: RS 831.10
+[^17]: RS 831.111
+[^18]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^19]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^20]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^20]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
 [^21]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^22]: RS 0.142.112.681
-[^23]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
-[^24]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il R (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
-[^25]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^27]: RS 0.142.112.681
-[^28]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
-[^29]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
-[^30]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^31]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^32]: RS 837.0
-[^33]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^22]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^23]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^24]: RS 0.142.112.681
+[^25]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
+[^26]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il R (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
+[^27]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^28]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^29]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^30]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^31]: RS 0.142.112.681
+[^32]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
+[^33]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
 [^34]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^35]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^36]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^37]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^38]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^39]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^36]: RS 837.0
+[^37]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^38]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^39]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^40]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^41]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^42]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^43]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^44]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^45]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^46]: RS 831.10
+[^42]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^43]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^44]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^45]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^46]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^47]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^48]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^49]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^50]: RS 831.10
-[^51]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^52]: RS 831.101
-[^53]: RS 836.1
-[^54]: RS 831.101
-[^55]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5191).
-[^56]: RS 831.101
-[^57]: RS 831.101
-[^58]: RS 831.101
-[^59]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^60]: [RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5, 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854, 2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
-[^61]: [RU 1972 1954]
-[^62]: Le mod. possono essere consultate alla RU 2005 1251.
+[^48]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^49]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^50]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^51]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^52]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^53]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^54]: RS 831.10
+[^55]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^56]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^57]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^58]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^59]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^60]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^61]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^62]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^63]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^64]: RS 831.10
+[^65]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^66]: RS 831.10
+[^67]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^68]: RS 831.101
+[^69]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 610).
+[^70]: RS 836.1
+[^71]: RS 831.101
+[^72]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5191).
+[^73]: RS 831.101
+[^74]: RS 831.101
+[^75]: RS 831.101
+[^76]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^77]: [RU 1959 2240; 1964 332; 1969 324; 1973 2056, 2153; 1976 63; 1981 1020 art. 5; 1983 919 art. 5; 1987 1397; 1992 1842; 1994 2177; 1996 2685 app. 3 n. 9; 1999 1854; 2002 723 all. 2 n. 8, 3350, 3942; 2003 5215 n. II; 2004 4377]
+[^78]: [RU 1972 1954]
+[^79]: Le mod. possono essere consultate alla RU 2005 1251.
