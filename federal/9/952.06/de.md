@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Verordnung vom 30. November 2012 über die Liquidität der Banken und Wertpapierhäuser (Liquiditätsverordnung, LiqV)"
 short: "LiqV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220701-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-883-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
 952.06
 
-Verordnung<br>über die Liquidität der Banken und Wertpapierhäuser**[^1]**
+Verordnung<br>über die Liquidität der Banken und Wertpapierhäuser[^1]
 
 (Liquiditätsverordnung, LiqV)
 
-vom 30. November 2012 (Stand am 1. Juli 2022)
+vom 30. November 2012 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -568,19 +568,19 @@ Die Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die Summe:
 - b. der Einlagen nach Buchstabe a, die nach Artikel 37*a* BankG privilegiert sind;
 - c. der Einlagen nach Buchstabe b, die nach Artikel 37*h* BankG gesichert sind.
 
-<sup>2</sup> Die FINMA berechnet gestützt auf die nach Absatz 1 Buchstabe c gemeldeten Angaben die Anteile am Maximalbetrag der Einlagensicherung nach Artikel 37*h* Absatz 3 Buchstabe b BankG und teilt diese den einzelnen Banken mit.
+<sup>2</sup> Die FINMA berechnet gestützt auf die nach Absatz 1 Buchstabe c gemeldeten Angaben die Beitragsverpflichtungen der einzelnen Banken für die Einlagensicherung nach Artikel 37*h* Absatz 3 Buchstabe b BankG und teilt diese den einzelnen Banken mit.[^66]
 
-<sup>3</sup> Bei der Berechnung der LCR berücksichtigen die Banken ihre jeweiligen Anteile am Maximalbetrag als «nicht beanspruchte, fest zugesagte Kredit- oder Liquiditätsfazilität gegenüber der schweizerischen Einlagensicherung» nach Anhang 2 Ziffer 8.1.5.
+<sup>3</sup> Bei der Berechnung der LCR berücksichtigen die Banken ihre jeweiligen Beitragsverpflichtungen als «unwiderrufliche Einzahlungsverpflichtung zur Mittelbeschaffung gegenüber dem Träger der Einlagensicherung» nach Anhang 2 Ziffer 8.1.5.[^67]
 
 <sup>4</sup> Die FINMA kann ausnahmsweise verlangen, dass einzelne Banken den nach Absatz 1 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn dies zum Schutz der nicht privilegierten Gläubigerinnen und Gläubiger als notwendig erscheint.
 
-## 4. Abschnitt:[^66] Beobachtungskennzahlen
+## 4. Abschnitt:[^68] Beobachtungskennzahlen
 
 ###### Art. 18a
 
 Die FINMA kann neben den Angaben zur LCR und zur NSFR Angaben zu weiteren Beobachtungskennzahlen auf den Stufen Finanzgruppe und Einzelinstitut unter Berücksichtigung von Grösse sowie Art, Umfang, Komplexität und Risikogehalt der Geschäftsaktivitäten einer Bank erheben, sofern sie für die Umsetzung dieser Verordnung erforderlich sind.
 
-## 5. Abschnitt:[^67] Aufgaben der Prüfgesellschaft
+## 5. Abschnitt:[^69] Aufgaben der Prüfgesellschaft
 
 ###### Art. 18b
 
@@ -597,7 +597,7 @@ Die Prüfgesellschaft prüft gemäss den Vorgaben zum Prüfwesen, ob:
 
 ## 1. Abschnitt: Allgemeines
 
-###### Art. 19[^68] Besondere Liquiditätsanforderungen
+###### Art. 19[^70] Besondere Liquiditätsanforderungen
 
 <sup>1</sup> Systemrelevante Banken müssen zusätzlich zu den Anforderungen des 3. Kapitels besondere Liquiditätsanforderungen erfüllen, um Liquiditätsrisiken abzudecken, die durch die LCR nicht oder nicht ausreichend abgedeckt sind.
 
@@ -608,7 +608,7 @@ Die besonderen Liquiditätsanforderungen umfassen:
 - a. die Grundanforderungen;
 - b. die institutsspezifischen Zusatzanforderungen der FINMA.
 
-###### Art. 20[^69] Konsolidierungskreis
+###### Art. 20[^71] Konsolidierungskreis
 
 <sup>1</sup>
 
@@ -621,7 +621,7 @@ Die besonderen Liquiditätsanforderungen sind auf Stufe Finanzgruppe, auf Stufe 
 
 <sup>2</sup> Die FINMA kann Einheiten, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen.
 
-###### Art. 20a[^70] Anrechenbare Vermögenswerte
+###### Art. 20a[^72] Anrechenbare Vermögenswerte
 
 <sup>1</sup>
 
@@ -636,7 +636,7 @@ Für die Erfüllung der besonderen Liquiditätsanforderungen anrechenbar sind HQ
 
 Eine ausdrückliche kantonale Staatsgarantie oder ein ähnlicher Mechanismus ist anrechenbar, wenn die Garantie oder der Mechanismus:
 
-- a. nach Artikel 132*a* ERV[^71] zur Erfüllung der Anforderungen an die zusätzlichen verlustabsorbierenden Mittel berücksichtigt wird; und
+- a.[^73] nach Artikel 132*b* ERV[^74] zur Erfüllung der Anforderungen an die zusätzlichen verlustabsorbierenden Mittel berücksichtigt wird; und
 - b. bei Inanspruchnahme im Krisenfall innert kurzer Frist zu einem anrechenbaren Liquiditätszufluss führt; die FINMA entscheidet im Einzelfall, ob diese Voraussetzung erfüllt ist.
 
 <sup>4</sup>
@@ -651,7 +651,7 @@ Von der Summe gemäss folgender Berechnung sind 30 Prozent als Vermögenswert an
 
 <sup>6</sup> Anrechenbare Vermögenswerte dürfen nicht gleichzeitig als Mittelzuflüsse angerechnet werden.
 
-###### Art. 20b[^72] Erfüllung der besonderen Liquiditätsanforderungen
+###### Art. 20b[^75] Erfüllung der besonderen Liquiditätsanforderungen
 
 <sup>1</sup>
 
@@ -662,7 +662,7 @@ Die Bank erfüllt die Anforderungen nach diesem Kapitel, wenn:
 
 <sup>2</sup> Die Bank muss die Anforderungen über sämtliche Währungen umgerechnet in Schweizerfranken erfüllen.
 
-## 2. Abschnitt:[^73] Grundanforderungen
+## 2. Abschnitt:[^76] Grundanforderungen
 
 ###### Art. 21 Anforderungen
 
@@ -697,9 +697,9 @@ Für die Positionen nach Absatz 1 Buchstabe a sind die Mittelabflüsse für die 
 
 Für die Erfüllung der Anforderungen nach Artikel 23 können die in Anhang 8 aufgeführten Wertpapiere zum aktuellen Marktwert, reduziert um den jeweiligen Wertabschlag, angerechnet werden, sofern sie marktgängig und frei verfügbar sind. Eine Anrechnung ist möglich bis zu einer Obergrenze von 30 Prozent der Summe der Nettomittelabflüsse nach Artikel 23 Absätze 2 und 3.
 
-## 2a. Abschnitt: Institutsspezifische Zusatzanforderungen[^74]
+## 2a. Abschnitt: Institutsspezifische Zusatzanforderungen[^77]
 
-###### Art. 25[^75] Zu- und Abschläge
+###### Art. 25[^78] Zu- und Abschläge
 
 <sup>1</sup>
 
@@ -718,7 +718,7 @@ Für Liquiditätsrisiken, die nicht oder nicht ausreichend durch das 3. Kapitel 
 
 <sup>3</sup> Die Abschläge können nicht höher als die Zuschläge sein. Sie können nicht auf Liquiditätsrisiken nach Absatz 1 Buchstabe a angewendet werden.
 
-###### Art. 25a[^76] Verfahren zur Festlegung der Zu- und Abschläge
+###### Art. 25a[^79] Verfahren zur Festlegung der Zu- und Abschläge
 
 <sup>1</sup> Die FINMA berücksichtigt bei der Festlegung der Zuschläge Schätzungen der systemrelevanten Banken zu den Liquiditätsrisiken nach Artikel 25 Absatz 1.
 
@@ -728,21 +728,21 @@ Für Liquiditätsrisiken, die nicht oder nicht ausreichend durch das 3. Kapitel 
 
 ## 3. Abschnitt: Weitere Bestimmungen
 
-###### Art. 26[^77] Unterschreitung der besonderen Liquiditätsanforderungen
+###### Art. 26[^80] Unterschreitung der besonderen Liquiditätsanforderungen
 
 <sup>1</sup> Eine Unterschreitung der besonderen Liquiditätsanforderungen ist unter ausserordentlichen Umständen zulässig. Die Banken müssen der FINMA unverzüglich Meldung erstatten, wenn eine Unterschreitung eintritt oder sich eine solche abzeichnet.
 
 <sup>2</sup> Die Bank muss bei der Unterschreitung aufzeigen, mit welchen Massnahmen und innert welcher Frist die besonderen Liquiditätsanforderungen wieder erfüllt werden. Die FINMA genehmigt die Frist. Sind die besonderen Liquiditätsanforderungen nach Ablauf der Frist nicht erfüllt, so kann die FINMA die notwendigen Massnahmen anordnen.
 
-###### Art. 27[^78]
+###### Art. 27[^81]
 
-###### Art. 28[^79] Berichterstattungspflichten
+###### Art. 28[^82] Berichterstattungspflichten
 
 <sup>1</sup> Systemrelevante Banken müssen ihre Liquiditätssituation nach diesem Kapitel monatlich ausweisen. Sie reichen dazu bei der SNB jeweils innert 15 Kalendertagen ab dem letzten Kalendertag des Monats Angaben zur Liquiditätssituation der Einheiten nach Artikel 20 ein.
 
 <sup>2</sup> Die FINMA bestimmt die Form der Berichterstattung.
 
-###### Art. 28a[^80]
+###### Art. 28a[^83]
 
 ###### Art. 29 Aufgaben der Prüfgesellschaft
 
@@ -756,15 +756,13 @@ Die FINMA zieht die SNB beim Vollzug dieser Verordnung beratend bei.
 
 # 6. Kapitel: Übergangs- und Schlussbestimmungen
 
-###### Art. 31[^81]
+###### Art. 31[^84]
 
-###### Art. 31a[^82]
+###### Art. 31a[^85]
 
-###### Art. 31b[^83] Übergangsbestimmung zur Änderung vom 11. September 2020
+###### Art. 31b[^86]
 
-Das Eidgenössische Finanzdepartement überprüft die Artikel 17*h* Absatz 3, 17*p* Absatz 2 Buchstabe b und die RSF-Faktoren nach Anhang 5 Ziffer 2 und 3.4 im Hinblick auf die Vergleichbarkeit und den Grad der Umsetzung in Rechtsordnungen von mass-geblichen ausländischen Finanzplätzen. Es erstattet dem Bundesrat, sobald es über gefestigte Kenntnisse verfügt, spätestens aber im Juni 2022, darüber Bericht und zeigt den allfälligen regulatorischen Anpassungsbedarf auf.
-
-###### Art. 31c[^84] Übergangsbestimmungen zur Änderung vom 3. Juni 2022
+###### Art. 31c[^87] Übergangsbestimmungen zur Änderung vom 3. Juni 2022
 
 <sup>1</sup> Die Anforderungen nach dem 4. Kapitel in der Fassung der Änderung vom 3. Juni 2022 sind spätestens achtzehn Monate nach dem Inkrafttreten der Änderung vom 3. Juni 2022 zu erfüllen. Bis zum Zeitpunkt, in dem diese Anforderungen erfüllt werden, sind die Liquiditätsanforderungen massgebend, die die FINMA im Rahmen der Aufsicht festgelegt hat.
 
@@ -774,7 +772,7 @@ Das Eidgenössische Finanzdepartement überprüft die Artikel 17*h* Absatz 3, 17
 
 ###### Art. 32 Änderung bisherigen Rechts
 
-…[^85]
+…[^88]
 
 ###### Art. 33 Inkrafttreten
 
@@ -827,12 +825,12 @@ Anhang 2
 
 | Abflusskategorien |  | Abflussrate<br>(in Prozent) |
 |---|---|---|
-| **1. Einlagen von Privatkundinnen und Pr****i****vatkunden** |  |  |
+| 1. Einlagen von Privatkundinnen und Privatkunden |  |  |
 | 1.1 Einlagen von Privatkundinnen und Privatkunden <br>umfassen alle Sicht- und Termineinlagen mit einer<br> Restlaufzeit oder Kündigungsfrist von bis zu 30 <br>Kalendertagen. Termineinlagen mit einer Restlaufzeit von mehr als 30 Kalendertagen sind nicht zu <br>berücksichtigen |  |  |
 | 1.1.1 Stabile Einlagen |  | 5 |
 | 1.1.2 Weniger stabile Einlagen |  | 10 |
 | 1.2 Einlagen von Privatkundinnen und Privatkunden grösser als 1.5 Mio. Schweizerfranken. Diese umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen |  | 20 |
-| **2. Unbesicherte, von Geschäfts- oder Grosskunden berei****t****gestellte Finanzmittel** |  |  |
+| 2. Unbesicherte, von Geschäfts- oder Grosskunden bereitgestellte Finanzmittel |  |  |
 | 2.1 Sicht- und Termineinlagen von Kleinunternehmen mit einer Restlaufzeit oder Kündigungsfrist von bis zu <br>30 Kalendertagen |  |  |
 | 2.1.1 Stabile Einlagen |  | 5 |
 | 2.1.2 Weniger stabile Einlagen | [tab] | 10 |
@@ -847,7 +845,7 @@ Anhang 2
 | 2.5 Sicht- und Termineinlagen von Finanzinstituten gemäss Anhang 1 einschliesslich von mit ihnen verbundener Gesellschaften, von allen anderen juristischen Personen und Geschäftskunden wie Pensionskassen mit einer Restlaufzeit oder Kündigungsfrist von bis zu <br>30 Kalendertagen |  | 100 |
 | 2.6 Unbesicherte Schuldverschreibungen |  | 100 |
 | 2.7 Zusätzliche notwendige Einlagen in Zentralbankreserven |  | 100 |
-| **3. Besicherte Transaktionen und Sicherhe****i****tenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur D****e****ckung von Short-Positionen verwendet we****r****den** |  |  |
+| 3. Besicherte Transaktionen und Sicherheitenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden |  |  |
 | 3.1 Besicherte Finanzierungsgeschäfte mit der SNB, die durch Aktiva der Kategorie 2*b* oder Aktiva, die nicht HQLA sind («Nicht-HQLA»), besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0 |
 | 3.2 Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei: |  |  |
 | – die eigene Zentralregierung oder multilaterale Entwicklungsbanken sind; oder |  |  |
@@ -857,14 +855,14 @@ Anhang 2
 | 3.5 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 respektive Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten |  | 50 |
 | 3.6 Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten |  | 85 |
 | 3.7 Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind und Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten |  | 100 |
-| **4. Sicherheitenswaps, wenn die Sicherheiten zur <br>Deckung von Short-Positionen verwendet we****r****den** |  |  |
+| 4. Sicherheitenswaps, wenn die Sicherheiten zur <br>Deckung von Short-Positionen verwendet werden |  |  |
 | 4.1 Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten |  | 0 |
 | 4.2 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 1 beinhalten |  | 15 |
 | 4.3 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten |  | 35 |
 | 4.4 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 oder Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten |  | 50 |
 | 4.5 Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten |  | 85 |
 | 4.6 Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten |  | 100 |
-| **5. Derivatgeschäfte und andere Transakt****i****onen** |  |  |
+| 5. Derivatgeschäfte und andere Transaktionen |  |  |
 | 5.1 Nettomittelabfluss aus Derivatgeschäften |  | 100 |
 | 5.2 Erhöhter Liquiditätsbedarf im Zusammenhang mit Rating-Schwellenwerten in Finanzierungs- und Derivatgeschäften und anderen Transaktionen |  | 100 |
 | 5.3 Erhöhter Liquiditätsbedarf aufgrund überschüssiger Sicherheiten, die von einer Bank im Zusammenhang mit Derivatgeschäften und anderen Transaktionen gehalten werden und die von der Gegenpartei vertraglich jederzeit zurückgerufen werden können |  | 100 |
@@ -872,12 +870,12 @@ Anhang 2
 | 5.5 Erhöhter Liquiditätsbedarf im Zusammenhang mit Derivatgeschäften und anderen Transaktionen, die eine Substitution der Sicherheiten durch die Gegenpartei mit Aktiva erlauben, die Nicht-HQLA sind |  | 100 |
 | 5.6 Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen |  | 100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz |
 | 5.7 Erhöhter Liquiditätsbedarf aufgrund von Bewertungsänderungen auf für Derivatgeschäfte und andere Transaktionen gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind |  | 20 |
-| **6. Verlust von Finanzierungsmöglichkeiten bei <br>forderungsunterlegten Wertpapieren*****(Asset-Backed Securities, ABS),*****gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstr****u****menten**(dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen <br>Vermögenswerte) |  | 100 |
-| **7. Verlust von Finanzierungsmöglichkeiten aus <br>forderungsbesicherten Geldmarktpapieren*****(Asset Backed Commercial Papers, ABCP),*****Zweckgesel****l****schaften*****(Conduits),*****Wertpapierfinanzierungs****-vehikeln*****(Securities Investment Vehicles)*****und and****e****ren <br>ähnlichen Finanzierungsfazilit****ä****ten** |  |  |
+| 6. Verlust von Finanzierungsmöglichkeiten bei <br>forderungsunterlegten Wertpapieren *(Asset-Backed Securities, ABS),* gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstrumenten (dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen <br>Vermögenswerte) |  | 100 |
+| 7. Verlust von Finanzierungsmöglichkeiten aus <br>forderungsbesicherten Geldmarktpapieren *(Asset Backed Commercial Papers, ABCP),* Zweckgesellschaften *(Conduits),* Wertpapierfinanzierungs-vehikeln *(Securities Investment Vehicles)* und anderen <br>ähnlichen Finanzierungsfazilitäten |  |  |
 | 7.1 Innert 30 Kalendertagen fällig werdende Beträge |  | 100 |
 | 7.2 Andere mögliche Verluste der Finanzierungsmöglichkeit |  | 100 |
 | 7.3 Eingebettete Optionen in Finanzierungsvereinbarungen, die die Rückgabe von Forderungen oder eine potenzielle Liquiditätsunterstützung innert 30 Tagen vorsehen |  | 100 |
-| **8. Kredit- und Liquiditätsfazilit****ä****ten** |  |  |
+| 8. Kredit- und Liquiditätsfazilitäten |  |  |
 | 8.1 Nicht beanspruchter Teil bedingt widerruflicher und unwiderruflicher Kredit- und Liquiditätsfazilitäten sowie synthetisch konstruierter, vergleichbarer Transaktionen: |  |  |
 | 8.1.1 gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen |  | 5 |
 | 8.1.2 gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften und multilateralen Entwicklungsbanken |  |  |
@@ -887,10 +885,10 @@ Anhang 2
 | 8.1.4 gegenüber allen übrigen Finanzinstituten nach Anhang 1 (einschliesslich ausländischer Banken, wenn diese keiner ausländischen LCR-Regulierung unterstehen, Wertpapierhäuser, Versicherungen, Treuhandfirmen sowie Begünstigte) |  |  |
 | 8.1.4.1 Kreditfazilitäten |  | 40 |
 | 8.1.4.2 Liquiditätsfazilitäten |  | 100 |
-| 8.1.5 gegenüber der schweizerischen Einlagensicherung |  | 50 |
+| 8.1.5 gegenüber dem Träger der Einlagensicherung in Form einer unwiderruflichen Einzahlungsverpflichtung zur Mittelbeschaffung |  | 10 |
 | 8.1.6 gegenüber allen anderen juristischen Personen und Geschäftskunden einschliesslich mit Finanzinstituten verbundener Gesellschaften |  | 100 |
 | 8.2 Verbindlichkeiten aus unbedingt widerrufbaren, nicht beanspruchten und nicht fest zugesagten Kredit- und <br>Liquiditätsfazilitäten |  | 0 |
-| **9. Sonstige Eventualverpflichtungen zur Mittelbereit****stellung wie Garantien und Akkreditive** |  |  |
+| 9. Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien und Akkreditive |  |  |
 | 9.1 Handelsfinanzierung (vergangenheitsbezogener Ansatz) |  | 100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags |
 | 9.2 Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen (vergangenheitsbezogener Ansatz) |  | 100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags |
 | 9.3 Nicht vertragliche Verpflichtungen wie: |  |  |
@@ -900,15 +898,15 @@ Anhang 2
 | 9.3.4 Strukturierte Produkte sowie synthetisch konstruierte, vergleichbare Produkte mit besonderen Liquiditätsanforderungen, insbesondere Produkte, für die die Bank zusagt, für gute Marktgängigkeit zu sorgen. Ausgeschlossen sind Produkte, die kein Funding der Bank generieren und liquiditätsneutral reduziert werden können |  | 5 Prozent des Emissionsvolumens |
 | 9.3.5 Verwaltete Geldmarktfonds, die mit dem Ziel bewirtschaftet werden, einen stabilen Wert beizubehalten, wie Constant-Net-Asset-Value-Geldmarktfonds |  | 5 Prozent des Emissionsvolumens |
 | 9.3.6 Andere nicht vertragliche Verpflichtungen |  | 0 |
-| **10. Potenzielles Ersuchen um Rückkauf von emittie****r****ten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen über verbundene Wertp****a****pierhändler oder Market Maker** |  | **0** |
-| **11. Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden, die nicht HQLA sind** |  | 50 |
-| **12. Short-Positionen der Bank gedeckt durch bes****i****cherte Fina****n****zierungsgeschäfte** |  | 0 |
-| **13. Sonstige vertragliche Mittelabflüsse innert 30 T****a****gen (wie Abflüsse zur Deckung von ungedeckten Wert****p****a****pierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinsza****h****lungen)** |  | 100 |
-| **14. Vertragliche Verpflichtungen, Kreditausleihu****n****gen zu erneuern*****(****«***Rollover***»****),*****wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflussk****a****tegorien erfasst sind:** |  |  |
+| 10. Potenzielles Ersuchen um Rückkauf von emittierten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen über verbundene Wertpapierhändler oder Market Maker |  | 0 |
+| 11. Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden, die nicht HQLA sind |  | 50 |
+| 12. Short-Positionen der Bank gedeckt durch besicherte Finanzierungsgeschäfte |  | 0 |
+| 13. Sonstige vertragliche Mittelabflüsse innert 30 Tagen (wie Abflüsse zur Deckung von ungedeckten Wertpapierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinszahlungen) |  | 100 |
+| 14. Vertragliche Verpflichtungen, Kreditausleihungen zu erneuern *(**«*Rollover*»**),*wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflusskategorien erfasst sind: |  |  |
 | [tab] |  |  |
 | 14.1 gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen und anderen juristischen Personen einschliesslich mit Finanzinstituten verbundener Gesellschaften |  | 100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist. 0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist. |
 | 14.2 gegenüber Finanzinstituten |  | 100 |
-| **15. Gruppeninterne Mittelabflüsse <br>(nur für Einzelinst****i****tut)** |  | <br>100 |
+| 15. Gruppeninterne Mittelabflüsse <br>(nur für Einzelinstitut) |  | <br>100 |
 
 Anhang 3
 
@@ -918,25 +916,25 @@ Anhang 3
 
 | Zuflusskategorien |  | Zuflussrate<br>(in Prozent) |
 |---|---|---|
-| **1****. Innert 30 Kalendertagen fällig werdende besicherte <br>Finanzierungsgeschäfte, die durch Sicherheiten nach den <br>Ziffern 1.1****−****1.6 gedeckt sind, und Sicherheitenswaps, wenn <br>deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet we****r****den** |  |  |
+| 1. Innert 30 Kalendertagen fällig werdende besicherte <br>Finanzierungsgeschäfte, die durch Sicherheiten nach den <br>Ziffern 1.1−1.6 gedeckt sind, und Sicherheitenswaps, wenn <br>deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden |  |  |
 | 1.1 Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0 |
 | 1.2 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 2b beinhalten |  | 35 |
 | 1.3 Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 1 gegen Aktiva der Kategorie 2b oder den Austausch von Aktiva der Kategorie 2b gegen Nicht-HQLA beinhalten |  | 50 |
 | 1.4 Durch Sicherheiten, die Nicht-HQLA sind, gedeckte Margenkredite |  | 50 |
 | 1.5 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Nicht-HQLA beinhalten |  | 85 |
 | 1.6 Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind, und Sicherheitenswaps, die den Austausch von Kategorie 1 Aktiva gegen Nicht-HQLA beinhalten |  | 100 |
-| **2. Innert 30 Kalendertagen fällig werdende, besicherte Fina****n****zierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet we****r****den** |  | 0 |
-| **3. Der berichtenden Bank gewährte Kredit- und Liquiditäts****faz****i****litäten** |  | 0 |
-| **4. Operative Einlagen bei anderen Finanzinstituten (einschlies****s****lich Einlagen beim Zentralinstitut eines Finanzve****r****bundes)** |  | 0 |
-| **5. Sonstige Zuflüsse nach Gegenpartei** |  |  |
+| 2. Innert 30 Kalendertagen fällig werdende, besicherte Finanzierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet werden |  | 0 |
+| 3. Der berichtenden Bank gewährte Kredit- und Liquiditätsfazilitäten |  | 0 |
+| 4. Operative Einlagen bei anderen Finanzinstituten (einschliesslich Einlagen beim Zentralinstitut eines Finanzverbundes) |  | 0 |
+| 5. Sonstige Zuflüsse nach Gegenpartei |  |  |
 | 5.1 Vertragliche Forderungen gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen |  | 50 |
 | 5.2 Vertragliche Forderungen gegenüber Nicht-Finanzinstituten und allen anderen juristischen Personen aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten |  | 50 |
 | 5.3 Vertragliche Forderungen gegenüber Finanzinstituten und Zentralbanken aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten |  | 100 |
-| **6. Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen** |  |  |
+| 6. Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen |  |  |
 | 6.1 Nettomittelzufluss aus Derivatgeschäften |  | 100 |
 | 6.2 Vertragliche Zuflüsse aus innert 30 Kalendertagen fällig werdenden Wertpapieren, die nicht HQLA sind und die an keiner anderen Stelle bereits berücksichtigt wurden |  | 100 |
 | 6.3 Vertraglich vereinbarte, unwiderrufliche und nicht bereits an anderer Stelle berücksichtigte Mittelzuflüsse innert der nächsten 30 Tage |  | 100 |
-| **7. Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut)** |  | 100 |
+| 7. Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut) |  | 100 |
 
 Anhang 4
 
@@ -946,7 +944,7 @@ Anhang 4
 
 | ASF-Kategorien | Gewichtungsfaktor (in Prozent) |
 |---|---|
-| 1.1 Gesamtsumme aus hartem und zusätzlichem Kernkapital sowie aus Ergänzungskapital entsprechend den anrechenbaren Eigenmitteln nach den Artikeln 21–30 ERV[^86], vor Anwendung der Korrekturen nach den Artikeln 31–40 ERV und ohne den Anteil derjenigen Kapitalinstrumente des Ergänzungskapitals, deren Restlaufzeit kürzer als ein Jahr ist | 100 |
+| 1.1 Gesamtsumme aus hartem und zusätzlichem Kernkapital sowie aus Ergänzungskapital entsprechend den anrechenbaren Eigenmitteln nach den Artikeln 21–30 ERV[^89], vor Anwendung der Korrekturen nach den Artikeln 31–40 ERV und ohne den Anteil derjenigen Kapitalinstrumente des Ergänzungskapitals, deren Restlaufzeit kürzer als ein Jahr ist | 100 |
 | 1.2 Eigenkapitalinstrumente, die nicht unter die ASF-Kategorie 1.1 fallen, mit einer effektiven Restlaufzeit entsprechend den Bestimmungen von Artikel 17*l*von einem Jahr oder mehr | 100 |
 | 1.3 Verbindlichkeiten inklusive Termineinlagen sowie Aufnahmen besicherter und unbesicherter Mittel mit einer effektiven Restlaufzeit von einem Jahr oder mehr | 100 |
 | 1.4 Latente Steuerverbindlichkeiten *(deferred tax liabilities)*, wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, ein Jahr oder mehr in der Zukunft liegt. | 100 |
@@ -1161,24 +1159,27 @@ Anhang 8
 [^63]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
 [^64]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
 [^65]: SR 952.02
-[^66]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
-[^67]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
-[^68]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^69]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^70]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^71]: SR 952.03
+[^66]: Fassung gemäss Anhang Ziff. 3 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^67]: Fassung gemäss Anhang Ziff. 3 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^68]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^69]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^70]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^71]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
 [^72]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^73]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^74]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^75]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^76]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^77]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^78]: Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
-[^79]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^80]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017 (AS 2017 7635). Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
+[^73]: Fassung gemäss Anhang Ziff. 3 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^74]: SR 952.03
+[^75]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^76]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^77]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^78]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^79]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^80]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
 [^81]: Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
-[^82]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2321). Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
-[^83]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
-[^84]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
-[^85]: Die Änderung kann unter AS 2012 7251 konsultiert werden.
-[^86]: SR 952.03
+[^82]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^83]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017 (AS 2017 7635). Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
+[^84]: Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
+[^85]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2321). Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 359).
+[^86]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3921). Aufgehoben durch Anhang Ziff. 3 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 804).
+[^87]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 359).
+[^88]: Die Änderung kann unter AS 2012 7251 konsultiert werden.
+[^89]: SR 952.03

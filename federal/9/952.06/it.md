@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq)"
 short: "OLiq"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220701-it-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2012-883-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sulla liquidità delle banche e delle società di intermediazione mobiliare
 
-(Ordinanza sulla liquidità, OLiq)**<sup>[^1]</sup>**
+(Ordinanza sulla liquidità, OLiq)<sup>[^1]</sup>
 
-del 30 novembre 2012 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
+del 30 novembre 2012 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -76,7 +76,7 @@ Le banche adottano misure per ridurre i loro rischi di liquidità. Esse devono s
 
 <sup>1</sup> Per quanto concerne i rischi di liquidità ciascuna banca deve riprodurre diversi scenari di stress ed eseguire stress test sul proprio stato di liquidità in base a questi scenari. A questo proposito, essa considera i flussi di pagamento da posizioni di fuori bilancio e altri impegni eventuali, compresi quelli derivanti da società veicolo di cartolarizzazione e altre società veicolo, alle quali fornisce liquidità o che deve sostenere materialmente per motivi contrattuali o di reputazione.
 
-<sup>1bis</sup> Per gli stress test le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^9] devono considerare esclusivamente lo scenario di stress di cui all’articolo 12 capoverso 1.[^10]
+<sup>1bis</sup> Per gli stress test le banche delle categorie 4 e 5 secondo l’allegato 3 dell’ordinanza del 30 aprile 2014[^9] sulle banche (OBCR) devono considerare esclusivamente lo scenario di stress di cui all’articolo 12 capoverso 1.[^10]
 
 <sup>2</sup>
 
@@ -132,7 +132,7 @@ La FINMA stabilisce:
 
 - a. in che misura le società holding con una banca quale filiale possano essere esonerate dall’adempimento del requisito LCR, qualora tale adempimento non si riveli opportuno dal profilo della normativa sulla vigilanza;
 - b. in che misura la società madre quale istituto singolo possa essere esonerata dall’adempimento del requisito LCR in caso di gruppi finanziari con struttura di holding;
-- c.[^16] in che misura per le banche delle categorie 4 e 5 secondo l’allegato 3 dell’ordinanza del 30 aprile 2014[^17] sulle banche (OBCR) si possano prevedere agevolazioni relative alla comprova dell’adempimento del requisito LCR.
+- c.[^16] in che misura per le banche delle categorie 4 e 5 secondo l’allegato 3 dell’OBCR[^17] si possano prevedere agevolazioni relative alla comprova dell’adempimento del requisito LCR.
 
 <sup>4</sup>
 
@@ -581,19 +581,19 @@ Le banche comunicano alla FINMA, nell’ambito delle procedure generali di notif
 - b. depositi ai sensi della lettera a, considerati privilegiati conformemente all’articolo 37*a* LBCR;
 - c. depositi ai sensi della lettera b, considerati garantiti conformemente all’articolo 37*h* LBCR.
 
-<sup>2</sup> Sulla base dei dati comunicati conformemente al capoverso 1 lettera c, la FINMA calcola le quote rispetto all’importo massimo della garanzia dei depositi di cui all’articolo 37*h* capoverso 3 lettera b LBCR e le comunica alle singole banche.
+<sup>2</sup> Sulla base dei dati comunicati conformemente al capoverso 1 lettera c, la FINMA calcola gli impegni contributivi delle singole banche per la garanzia dei depositi di cui all’articolo 37*h*capoverso 3 lettera b LBCR e li comunica alle singole banche.[^63]
 
-<sup>3</sup> Per il computo del requisito LCR le banche considerano le loro quote rispetto all’importo massimo quali «linee di credito e di liquidità confermate e inutilizzate nei confronti del sistema svizzero di garanzia dei depositi» di cui all’allegato 2 numero 8.1.5.
+<sup>3</sup> Per il computo del requisito LCR le banche considerano i loro impegni contributivi quali «impegno irrevocabile di versamento per la raccolta di fondi nei confronti del responsabile della garanzia dei depositi» di cui all’allegato 2 numero 8.1.5.[^64]
 
 <sup>4</sup> La FINMA può eccezionalmente esigere che singole banche pubblichino in maniera appropriata la somma da comunicare secondo il capoverso 1 lettera c, se tale misura appare necessaria per tutelare i creditori non privilegiati.
 
-## Sezione 4:[^63] Indicatori di osservazione
+## Sezione 4:[^65] Indicatori di osservazione
 
 ###### Art. 18a
 
 Oltre alle informazioni relative agli indicatori LCR e NSFR, la FINMA può raccogliere informazioni su altri indicatori di osservazione a livello di gruppo finanziario e di singolo istituto, tenendo conto delle dimensioni nonché del genere, dell’entità, della complessità e del contenuto di rischio delle attività di una banca, purché siano necessarie all’attuazione della presente ordinanza.
 
-## Sezione 5:[^64] Compiti della società di audit
+## Sezione 5:[^66] Compiti della società di audit
 
 ###### Art. 18b
 
@@ -610,7 +610,7 @@ Conformemente alle prescrizioni previste dal sistema di verifica, la società di
 
 ## Sezione 1: In generale
 
-###### Art. 19[^65] Esigenze particolari in materia di liquidità
+###### Art. 19[^67] Esigenze particolari in materia di liquidità
 
 <sup>1</sup> Oltre alle esigenze del capitolo 3 le banche di rilevanza sistemica devono soddisfare esigenze particolari in materia di liquidità per coprire i rischi di liquidità che il requisito LCR non copre o non copre a sufficienza.
 
@@ -621,7 +621,7 @@ Le esigenze particolari in materia di liquidità comprendono:
 - a. le esigenze di base;
 - b. le esigenze aggiuntive della FINMA specifiche all’istituto.
 
-###### Art. 20[^66] Perimetro di consolidamento
+###### Art. 20[^68] Perimetro di consolidamento
 
 <sup>1</sup>
 
@@ -634,7 +634,7 @@ Le esigenze particolari in materia di liquidità devono essere soddisfatte a liv
 
 <sup>2</sup> In singoli casi, la FINMA può escludere le unità la cui partecipazione diretta alle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario non supera globalmente la quota del 5 per cento o la cui importanza per il mantenimento delle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario è altrimenti esigua.
 
-###### Art. 20a[^67] Valori patrimoniali computabili
+###### Art. 20a[^69] Valori patrimoniali computabili
 
 <sup>1</sup>
 
@@ -649,7 +649,7 @@ Per soddisfare le esigenze particolari in materia di liquidità sono computabili
 
 Un’esplicita garanzia dello Stato rilasciata da un Cantone o un meccanismo analogo sono computabili, se la garanzia o il meccanismo:
 
-- a. sono considerati secondo l’articolo 132*a* OFoP[^68] per l’adempimento delle esigenze relative ai fondi supplementari in grado di assorbire le perdite; e
+- a.[^70] sono considerati secondo l’articolo 132*b* OFoP[^71] per l’adempimento delle esigenze relative ai fondi supplementari in grado di assorbire le perdite; e
 - b. qualora utilizzati in caso di crisi, conducessero in tempi brevi a un afflusso di liquidità computabile; la FINMA decide nel singolo caso se questa condizione è soddisfatta.
 
 <sup>4</sup>
@@ -664,7 +664,7 @@ Il 30 per cento dell’importo ottenuto dal seguente calcolo, se positivo, è co
 
 <sup>6</sup> I valori patrimoniali computabili non possono essere computati nello stesso tempo come afflussi di fondi.
 
-###### Art. 20b[^69] Adempimento delle esigenze particolari in materia di liquidità
+###### Art. 20b[^72] Adempimento delle esigenze particolari in materia di liquidità
 
 <sup>1</sup>
 
@@ -675,7 +675,7 @@ La banca soddisfa le esigenze conformemente al presente capitolo, se:
 
 <sup>2</sup> La banca deve soddisfare le esigenze in tutte le valute, convertite in franchi svizzeri.
 
-## Sezione 2:[^70] Esigenze di base
+## Sezione 2:[^73] Esigenze di base
 
 ###### Art. 21 Esigenze
 
@@ -710,9 +710,9 @@ Per le posizioni di cui al capoverso 1 lettera a i deflussi di fondi per i giorn
 
 Per l’adempimento delle esigenze secondo l’articolo 23 i titoli menzionati nell’allegato 8, se negoziabili e liberamente disponibili, possono essere computati al valore attuale di mercato, al netto della rispettiva riduzione del valore. Il computo è possibile fino a un limite massimo del 30 per cento della somma dei deflussi netti di fondi di cui all’articolo 23 capoversi 2 e 3.
 
-## Sezione 2a: Esigenze aggiuntive specifiche all’istituto[^71]
+## Sezione 2a: Esigenze aggiuntive specifiche all’istituto[^74]
 
-###### Art. 25[^72] Supplementi e riduzioni
+###### Art. 25[^75] Supplementi e riduzioni
 
 <sup>1</sup>
 
@@ -731,7 +731,7 @@ Per i rischi di liquidità che non sono coperti o non sono coperti a sufficienza
 
 <sup>3</sup> Le riduzioni non possono eccedere i supplementi. Non possono essere applicate ai rischi di liquidità di cui al capoverso 1 lettera a.
 
-###### Art. 25a[^73] Procedura per determinare i supplementi e le riduzioni
+###### Art. 25a[^76] Procedura per determinare i supplementi e le riduzioni
 
 <sup>1</sup> Nel determinare i supplementi la FINMA tiene conto delle stime delle banche di rilevanza sistemica sui rischi di liquidità di cui all’articolo 25 capoverso 1.
 
@@ -741,21 +741,21 @@ Per i rischi di liquidità che non sono coperti o non sono coperti a sufficienza
 
 ## Sezione 3: Ulteriori disposizioni
 
-###### Art. 26[^74] Mancato adempimento delle esigenze particolari in materia di liquidità
+###### Art. 26[^77] Mancato adempimento delle esigenze particolari in materia di liquidità
 
 <sup>1</sup> Il mancato adempimento delle esigenze particolari in materia di liquidità è ammesso in circostanze straordinarie. Le banche devono comunicare senza indugio alla FINMA se si verifica o si profila un mancato adempimento.
 
 ### <sup>2</sup> In caso di mancato adempimento la banca deve indicare con quali misure ed entro quale termine le esigenze particolari in materia di liquidità saranno di nuovo soddisfatte. La FINMA approva il termine. Se alla scadenza del termine le esigenze particolari in materia di liquidità non sono soddisfatte, la FINMA può ordinare le misure necessarie.
 
-###### Art. 27[^75]
+###### Art. 27[^78]
 
-###### Art. 28[^76] Obblighi di rendiconto
+###### Art. 28[^79] Obblighi di rendiconto
 
 <sup>1</sup> Le banche di rilevanza sistemica devono presentare mensilmente la loro situazione in merito alla liquidità secondo il presente capitolo. A tal fine inoltrano alla BNS, entro 15 giorni di calendario dall’ultimo giorno del mese, informazioni concernenti la situazione in merito alla liquidità delle unità di cui all’articolo 20.
 
 <sup>2</sup> La FINMA disciplina i particolari del rendiconto.
 
-###### Art. 28a[^77]
+###### Art. 28a[^80]
 
 ###### Art. 29 Compiti della società di audit
 
@@ -769,15 +769,13 @@ Nell’ambito dell’esecuzione della presente ordinanza, la FINMA consulta la B
 
 # Capitolo 6: Disposizioni transitorie e finali
 
-###### Art. 31[^78]
+###### Art. 31[^81]
 
-###### Art. 31a[^79]
+###### Art. 31a[^82]
 
-**Art. 31**b*[^80]* Disposizione transitoria concernente la modifica dell’11 settembre 2020
+**Art. 31**b[^83]
 
-Il Dipartimento federale delle finanze esaminerà gli articoli 17*h* capoverso 3, 17*p* capoverso 2 lettera b e i fattori RSF secondo l’allegato 5 numeri 2 e 3.4 nell’ottica della loro comparabilità e del loro grado di attuazione negli ordinamenti giuridici delle principali piazze finanziarie estere. Non appena avrà acquisito solide conoscenze in merito, ma al più tardi a giugno 2022, presenterà un rapporto al Consiglio federale e indicherà l’eventuale necessità di adeguamento normativo.
-
-###### Art. 31c[^81] Disposizioni transitorie della modifica del 3 giugno 2022
+###### Art. 31c[^84] Disposizioni transitorie della modifica del 3 giugno 2022
 
 <sup>1</sup> Le esigenze secondo il capitolo 4 nella versione della modifica del 3 giugno 2022 sono da soddisfare al più tardi entro 18 mesi dopo l’entrata in vigore della modifica del 3 giugno 2022. Fino al momento in cui queste esigenze sono soddisfatte, sono determinanti le esigenze in materia di liquidità emanate dalla FINMA nell’ambito della vigilanza.
 
@@ -787,7 +785,7 @@ Il Dipartimento federale delle finanze esaminerà gli articoli 17*h* capoverso 3
 
 ###### Art. 32 Modifica del diritto vigente
 
-...[^82]
+...[^85]
 
 ###### Art. 33 Entrata in vigore
 
@@ -840,12 +838,12 @@ Allegato 2
 
 | Categorie di deflusso | Tasso di deflusso (percentuale) |
 |---|---|
-| **1. Depositi di clienti privati** |  |
+| 1. Depositi di clienti privati |  |
 | 1.1 I depositi di clienti privati comprendono tutti i depositi a vista e a termine con una durata residua o un termine di disdetta fino a 30 giorni di calendario. Depositi a termine con una durata residua superiore a 30 giorni di calendario non sono presi in considerazione. |  |
 | 1.1.1 depositi stabili | 5 |
 | 1.1.2 depositi meno stabili | 10 |
 | 1.2 Depositi di clienti privati che ammontano a più di 1,5 milioni di franchi svizzeri. Sono compresi tutti i depositia vista e a termine con una durata residua o un termine di disdetta fino a 30 giorni di calendario. | 20 |
-| **2. Mezzi finanziari non garantiti, messi a disposizione da clienti commerciali o da grandi clienti** |  |
+| 2. Mezzi finanziari non garantiti, messi a disposizione da clienti commerciali o da grandi clienti |  |
 | 2.1 Depositi a vista e a termine di piccole imprese con una durata residua o un termine di disdetta fino a 30 giorni di calendario |  |
 | 2.1.1 depositi stabili | 5 |
 | 2.1.2 depositi meno stabili | 10 |
@@ -860,7 +858,7 @@ Allegato 2
 | 2.5 Depositi a vista e a termine di istituti finanziari ai sensi dell’allegato 1 comprese le società ad essi correlate, di tutte le altre persone giuridiche e dei clienti commerciali quali le casse pensioni, con una durata residua o un termine di disdetta fino a 30 giorni di calendario | 100 |
 | 2.6 Titoli di credito non garantiti | 100 |
 | 2.7 Ulteriori apporti necessari alle riserve delle banche centrali | 100 |
-| **3. Transazioni garantite e collateral swap che scadono entro 30 giorni di calendario e le cui garanzie non sono utilizzate per la copertura di short position** |  |
+| 3. Transazioni garantite e collateral swap che scadono entro 30 giorni di calendario e le cui garanzie non sono utilizzate per la copertura di short position |  |
 | 3.1 Operazioni di finanziamento garantite attuate con la BNS e garantite mediante attivi della categoria 2*b* o attivi non considerati HQLA («attivi non HQLA») e collateral swap che comprendono lo scambio di attivi della stessa categoria e non sono pareggiati | 0 |
 | 3.2 Operazioni di finanziamento garantite tramite attivi della categoria 2b o attivi non HQLA e la cui controparte è: |  |
 | – il proprio Governo centrale o banche multilaterali di sviluppo; o |  |
@@ -870,14 +868,14 @@ Allegato 2
 | 3.5 Collateral swap che comprendono lo scambio di attivi della categoria 2b con attivi della categoria 1 oppure di attivi non HQLA con attivi della categoria 2b | 50 |
 | 3.6 Collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 2a | 85 |
 | 3.7 Tutte le restanti operazioni di finanziamento garantite mediante attivi non HQLA e tutti i collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 1 | 100 |
-| **4.****Collateral swap, se le garanzie sono utilizzate per coprire short position** |  |
+| 4. Collateral swap, se le garanzie sono utilizzate per coprire short position |  |
 | 4.1 Collateral swap che comprendono lo scambio di attivi della stessa categoria | 0 |
 | 4.2 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi della categoria 1 | 15 |
 | 4.3 Collateral swap che comprendono lo scambio di attivi della categoria 2b con attivi della categoria 2a | 35 |
 | 4.4 Collateral swap che comprendono lo scambio di attivi della categoria 2b con attivi della categoria 1 oppure di attivi non HQLA con attivi della categoria 2b | 50 |
 | 4.5 Collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 2a | 85 |
 | 4.6 Collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 1 | 100 |
-| **5.****Derivati e altre transazioni** |  |
+| 5. Derivati e altre transazioni |  |
 | 5.1 Deflusso netto di fondi provenienti da operazioni su derivati | 100 |
 | 5.2 Maggiore fabbisogno di liquidità in relazione a valori soglia di rating inerenti a operazioni finanziarie e su derivati e altre transazioni | 100 |
 | 5.3 Maggiore fabbisogno di liquidità dovuto a garanzie eccedentarie detenute da una banca in relazione a operazioni su derivati e altre transazioni e contrattualmente revocabili in ogni momento dalla controparte | 100 |
@@ -885,12 +883,12 @@ Allegato 2
 | 5.5 Maggiore fabbisogno di liquidità in relazione a operazioni su derivati e altre transazioni che permettono alla controparte di sostituire le garanzie con attivi non HQLA | 100 |
 | 5.6 Maggiore fabbisogno dovuto a variazioni del valore di mercato di operazioni su derivati e altre transazioni | 100 % del valore più alto in termini assoluti del deflusso netto di garanzie nell’arco di 30 giorni di calendario durante gli ultimi 24 mesi o 100 % sulla base di un modello interno |
 | 5.7 Maggiore fabbisogno di liquidità dovuto a variazioni di valutazione di garanzie a copertura di operazioni su derivati e altre transazioni e che non rappresentano attivi della categoria 1 | 20 |
-| **6.****Perdita di possibilità di finanziamento in caso di titoli garantiti da attivi*****(asset-backed securities, ABS)*****, titoli di credito garantiti e altri strumenti di finanziamento strutturati**(questo vale per tutti gli importi che giungono a scadenza e i valori patrimoniali restituiti entro 30 giorni di calendario) | 100 |
-| **7****Perdita di possibilità di finanziamento derivante da titoli del mercato monetario garantiti da attivi*****(asset-backed commercial papers, ABCP)*****, società veicolo*****(conduit),*****veicoli di finanziamento su titoli*****(securities investment vehicle)*****e altre linee di finanziamento simili** |  |
+| 6. Perdita di possibilità di finanziamento in caso di titoli garantiti da attivi *(asset-backed securities, ABS)*, titoli di credito garantiti e altri strumenti di finanziamento strutturati (questo vale per tutti gli importi che giungono a scadenza e i valori patrimoniali restituiti entro 30 giorni di calendario) | 100 |
+| 7 Perdita di possibilità di finanziamento derivante da titoli del mercato monetario garantiti da attivi *(asset-backed commercial papers, ABCP)*, società veicolo *(conduit),*veicoli di finanziamento su titoli *(securities investment vehicle)* e altre linee di finanziamento simili |  |
 | 7.1 Importi che scadono entro 30 giorni | 100 |
 | 7.2 Altre possibili perdite di possibilità di finanziamento | 100 |
 | 7.3 Opzioni inserite in convenzioni di finanziamento che prevedono la restituzione di crediti o un potenziale sostegno alla liquidità entro 30 giorni | 100 |
-| **8.****Linee di credito e di liquidità** |  |
+| 8. Linee di credito e di liquidità |  |
 | 8.1 Parte inutilizzata di linee di credito e di liquidità revocabili con riserva o irrevocabili nonché transazioni con titoli sintetici equiparabili, nei confronti di: |  |
 | 8.1.1 clienti privati e piccole imprese | 5 |
 | 8.1.2 istituti non finanziari, Governi centrali, banche centrali, enti territoriali subordinati e altri enti di diritto pubblico e banche multilaterali di sviluppo |  |
@@ -900,10 +898,10 @@ Allegato 2
 | 8.1.4 tutti gli altri istituti finanziari ai sensi dell’allegato 1 (comprese banche estere che non sottostanno a una regolamentazione del requisito LCR statuita da un’autorità estera, imprese di investimento, assicurazioni, società fiduciarie nonché beneficiari) |  |
 | 8.1.4.1 linee di credito | 40 |
 | 8.1.4.2 linee di liquidità | 100 |
-| 8.1.5 il sistema svizzero di garanzia dei depositi | 50 |
+| 8.1.5 il responsabile della garanzia dei depositi sotto forma di un impegno irrevocabile di versamento per la <br>raccolta di fondi | 10 |
 | 8.1.6 tutte le altre persone giuridiche e i clienti commerciali comprese le società correlate a istituti finanziari | 100 |
 | 8.2 Obblighi derivanti da linee di credito e di liquidità revocabili senza condizioni, inutilizzate e non confermate | 0 |
-| **9.****Altri impegni eventuali volti allo stanziamento di fondi, quali garanzie e crediti documentari** |  |
+| 9. Altri impegni eventuali volti allo stanziamento di fondi, quali garanzie e crediti documentari |  |
 | 9.1 Finanziamento di operazioni commerciali (approccio retrospettivo) | 100 per cento del deflusso netto medio sull’intero portafoglio nell’arco di 30 giorni di calendario durante gli ultimi 24 mesi oppure 5 per cento del valore nominale dell’importo non ancora versato |
 | 9.2 Garanzie e crediti documentari non correlati a finanziamenti di operazioni commerciali (approccio retrospettivo) | 100 per cento del deflusso netto medio sull’intero portafoglio nell’arco di 30 giorni di calendario durante gli ultimi 24 mesi oppure 5 per cento del valore nominale dell’importo non ancora versato |
 | 9.3 Obblighi non contrattuali quali: |  |
@@ -913,14 +911,14 @@ Allegato 2
 | 9.3.4 prodotti strutturati e titoli sintetici equiparabili aventi particolari requisiti in materia di liquidità, in particolare prodotti per i quali la banca assicura una buona negoziabilità. Sono esclusi i prodotti che non generano alcun funding della banca e che possono essere ridotti senza incidere sulla liquidità | 5 per cento del volume di emissione |
 | 9.3.5 fondi del mercato monetario amministrati e gestiti allo scopo di mantenere un valore stabile, come i fondi constant-net-asset-value del mercato monetario | 5 per cento del volume di emissione |
 | 9.3.6 altri obblighi non contrattuali | 0 |
-| **10.****Potenziale richiesta di riacquisto di titoli di credito della stessa banca con durata (residua) superiore a 30 giorni tramite commercianti di valori mob****i****liari o market makers ad essa correlati** | 0 |
-| **11.****Short position di clienti, coperte da garanzie di altri clienti non considerate****HQLA** | 50 |
-| **12. Short position della banca coperte da operazioni di finanziamento garantite** | 0 |
-| **13. Altri deflussi di fondi contrattuali entro 30 giorni (ad es. deflussi a copertura di finanziamenti di titoli non assicurati, short position non coperte, dividendi o versamenti contrattuali di interessi)** | 100 |
-| **14. Obblighi contrattuali di rinnovare concessioni di credito*****(«rollover»),*****se tali obblighi non sono già stati considerati in altre categorie di deflusso:** |  |
+| 10. Potenziale richiesta di riacquisto di titoli di credito della stessa banca con durata (residua) superiore a 30 giorni tramite commercianti di valori mobiliari o market makers ad essa correlati | 0 |
+| 11. Short position di clienti, coperte da garanzie di altri clienti non considerate HQLA | 50 |
+| 12. Short position della banca coperte da operazioni di finanziamento garantite | 0 |
+| 13. Altri deflussi di fondi contrattuali entro 30 giorni (ad es. deflussi a copertura di finanziamenti di titoli non assicurati, short position non coperte, dividendi o versamenti contrattuali di interessi) | 100 |
+| 14. Obblighi contrattuali di rinnovare concessioni di credito *(«rollover»),* se tali obblighi non sono già stati considerati in altre categorie di deflusso: |  |
 | 14.1 nei confronti di clienti privati, piccole imprese, imprese non finanziarie e altre persone giuridiche comprese società collegate a istituti finanziari | 100 per cento, se la differenza tra i deflussi ai sensi del numero 14.1 e la metà degli afflussi contrattuali ai sensi dell’allegato 3, numeri 5.1 e 5.2 risulta positiva 0 per cento, se la differenza tra i deflussi ai sensi del numero 14.1 e la metà degli afflussi contrattuali ai sensi dell’allegato 3, numeri 5.1 e 5.2 risulta negativa |
 | 14.2 nei confronti di istituti finanziari | 100 |
-| **15. Deflussi di fondi interni al gruppo (solo per il sing****o****lo istituto)** | 100 |
+| 15. Deflussi di fondi interni al gruppo (solo per il singolo istituto) | 100 |
 
 Allegato 3
 
@@ -930,17 +928,17 @@ Allegato 3
 
 | Categorie di afflusso | Tasso di afflusso (percentuale) |
 |---|---|
-| **1.****Operazioni di finanziamento garantite che scadono entro 30 giorni di calendario e sono coperte dalle garanzie ele****n****cate ai numeri da 1.1 a 1.6 e collateral swap, se le loro garanzie non sono utilizzate per coprire short position** |  |
+| 1. Operazioni di finanziamento garantite che scadono entro 30 giorni di calendario e sono coperte dalle garanzie elencate ai numeri da 1.1 a 1.6 e collateral swap, se le loro garanzie non sono utilizzate per coprire short position |  |
 | 1.1 Collateral swap che comprendono lo scambio di attivi della stessa categoria e non sono pareggiati | 0 |
 | 1.2 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi della categoria 2b | 35 |
 | 1.3 Operazioni di finanziamento garantite mediante attivi della categoria 2b e collateral swap che comprendono lo scambio di attivi della categoria 1 con attivi della categoria 2b o lo scambio di attivi della categoria 2b con attivi non HQLA | 50 |
 | 1.4 Prestiti marginali coperti da garanzie considerate attivi non HQLA | 50 |
 | 1.5 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi non HQLA | 85 |
 | 1.6 Tutte le restanti operazioni di finanziamento garantite mediante attivi non HQLA, e collateral swap che comprendono lo scambio di attivi della categoria 1 con attivi non HQLA | 100 |
-| **2.****Operazioni di finanziamento, prestiti marginali e collat****e****ral swap che scadono entro 30 giorni di calendario e g****a****rantiti, se le garanzie sono utilizzate per coprire short position** | 0 |
-| **3.****Linee di credito e di liquidità concesse alla banca dichiara****n****te** | 0 |
-| **4.****Depositi operativi presso altri istituti finanziari (compresi i depositi presso l’istituto centrale di un sistema finanziario)** | 0 |
-| **5. Altri afflussi, suddivisi secondo la controparte, entro 30 giorni di calendario** |  |
+| 2. Operazioni di finanziamento, prestiti marginali e collateral swap che scadono entro 30 giorni di calendario e garantiti, se le garanzie sono utilizzate per coprire short position | 0 |
+| 3. Linee di credito e di liquidità concesse alla banca dichiarante | 0 |
+| 4. Depositi operativi presso altri istituti finanziari (compresi i depositi presso l’istituto centrale di un sistema finanziario) | 0 |
+| 5. Altri afflussi, suddivisi secondo la controparte, entro 30 giorni di calendario |  |
 | 5.1 Crediti contrattuali nei confronti di clienti privati e piccole imprese | 50 |
 | 5.2 Crediti contrattuali nei confronti di istituti non finanziari e di tutte le altre persone giuridiche derivanti da operazioni non menzionate nelle categorie di afflusso precedenti | 50 |
 | 5.3 Crediti contrattuali nei confronti di istituti finanziari e banche centrali derivanti da operazioni non menzionate nelle categorie di afflusso precedenti | 100 |
@@ -948,7 +946,7 @@ Allegato 3
 | 6.1 Afflusso netto di fondi provenienti da operazioni su derivati | 100 |
 | 6.2 Afflussi contrattuali provenienti da titoli che scadono entro 30 giorni di calendario, che non sono considerati HQLA e che non sono già stati presi in considerazione altrove | 100 |
 | 6.3 Afflussi di fondi irrevocabili conclusi contrattualmente che non sono già presi in considerazione altrove entro i 30 giorni di calendario seguenti | 100 |
-| **7. Afflussi di fondi infragruppo entro 30 giorni di calendario (solo per il singolo istituto)** | 100 |
+| 7. Afflussi di fondi infragruppo entro 30 giorni di calendario (solo per il singolo istituto) | 100 |
 
 Allegato 4
 
@@ -958,7 +956,7 @@ Allegato 4
 
 | Categorie ASF | Fattore di ponderazione<br>(percentuale) |
 |---|---|
-| 1.1 Ammontare complessivo dei fondi propri di base di qualità primaria e dei fondi propri di base supplementari nonché dei fondi propri complementari conformemente ai fondi propri computabili secondo gli articoli 21–30 OFoP[^83], prima di applicare le correzioni secondo gli articoli 31–40 OFoP e senza applicare la parte di strumenti di capitale dei fondi propri complementari con una durata residua inferiore a un anno | 100 |
+| 1.1 Ammontare complessivo dei fondi propri di base di qualità primaria e dei fondi propri di base supplementari nonché dei fondi propri complementari conformemente ai fondi propri computabili secondo gli articoli 21–30 OFoP[^86], prima di applicare le correzioni secondo gli articoli 31–40 OFoP e senza applicare la parte di strumenti di capitale dei fondi propri complementari con una durata residua inferiore a un anno | 100 |
 | 1.2 Strumenti di capitale proprio non rientranti nella categoria ASF 1.1 che, conformemente alle disposizioni dell’articolo 17*l*, hanno una durata residua effettiva pari o superiore a un anno | 100 |
 | 1.3 Impegni, compresi i depositi a termine, nonché la raccolta di fondi garantiti e non garantiti con una durata residua effettiva pari o superiore a un anno | 100 |
 | 1.4 Impegni fiscali differiti (*Deferred Tax Liabilities*), se la prima data possibile in cui un impegno simile potrebbe giungere a scadenza è almeno tra un anno | 100 |
@@ -1159,24 +1157,27 @@ Allegato 8
 [^60]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
 [^61]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
 [^62]: RS 952.02
-[^63]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^64]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^65]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^66]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^67]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^68]: RS 952.03
+[^63]: Nuovo testo giusta l’all. n. 3 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^64]: Nuovo testo giusta l’all. n. 3 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^65]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^66]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^67]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^68]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
 [^69]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^70]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^71]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^72]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^73]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^74]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^75]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
-[^76]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^77]: Introdotto dal n. I dell’O del 22 nov. 2017 (RU 2017 7635). Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^70]: Nuovo testo giusta l’all. n. 3 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^71]: RS 952.03
+[^72]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^73]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^74]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^75]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^76]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^77]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
 [^78]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
-[^79]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2321). Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
-[^80]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^81]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
-[^82]: La mod. può essere consultata alla RU 2012 7251.
-[^83]: RS 952.03
+[^79]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^80]: Introdotto dal n. I dell’O del 22 nov. 2017 (RU 2017 7635). Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^81]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^82]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2321). Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^83]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3921). Abrogato dall’all. n. 3 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 804).
+[^84]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^85]: La mod. può essere consultata alla RU 2012 7251.
+[^86]: RS 952.03
