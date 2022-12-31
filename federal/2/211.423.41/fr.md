@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/121_125_70"
 title: "Ordonnance du 23 janvier 1931 sur l'émission de lettres de gage (OLG)"
 short: "OLG"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-47-121_125_70-20150101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-47-121_125_70-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance <br>sur l’émission de lettres de gage
 
-(OLG)**[^1]**
+(OLG)[^1]
 
-du 23 janvier 1931 (Etat le 1<sup>er</sup> janvier 2015)
+du 23 janvier 1931 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -42,13 +42,13 @@ Le conseil d’administration ou le comité des centrales se compose de 15 membr
 
 <sup>1</sup> Le conseil d’administration ou le comité des centrales se compose de représentants des établissements affiliés. Demeure réservé l’art. 37 de la loi.
 
-<sup>2</sup> Les établissements représentés au conseil d’administration d’une centrale constituée en société anonyme déposent le nombre d’actions prescrit (art. 658 CO[^4]).
+<sup>2</sup> …[^4]
 
 ###### Art. 5
 
 <sup>1</sup> Les membres du conseil d’administration ou du comité des centrales représentant les débiteurs hypothécaires sont nommés par le Conseil fédéral pour une période de quatre ans.
 
-<sup>2</sup> Ils ne sont pas obligés de déposer des actions.
+<sup>2</sup> …[^5]
 
 ###### Art. 6
 
@@ -56,13 +56,13 @@ Le conseil d’administration ou le comité des centrales est chargé de fixer l
 
 # II. Formes de la lettre de gage
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 Le texte et la forme des lettres de gage sont soumis à l’approbation du Département fédéral des finances.
 
-# III. Annulation et retour anticipé de lettres de gage[^6]
+# III. Annulation et retour anticipé de lettres de gage[^7]
 
-###### Art. 8[^7]
+###### Art. 8[^8]
 
 ###### Art. 9
 
@@ -76,7 +76,7 @@ Les frais d’émission dus à la centrale par un membre qui rembourse un emprun
 
 # IV. Registre des gages et couverture des lettres de gage
 
-###### Art. 11[^8]
+###### Art. 11[^9]
 
 <sup>1</sup>
 
@@ -93,7 +93,7 @@ Le registre des gages des membres d’une centrale (art. 21 de la loi) se compos
   - 7. le lieu où est situé le gage,
   - 8. la nature du gage,
   - 9. la surface du gage immobilier,
-  - 10. la valeur d’assurance-incendie,
+  - 10.[^10] …
   - 11. la valeur d’estimation,
   - 12. la limite de charge,
   - 13. les remarques concernant des modifications du gage,
@@ -116,7 +116,9 @@ Le registre des gages des membres d’une centrale (art. 21 de la loi) se compos
 
 <sup>5</sup> Les membres d’une centrale peuvent, en sus des données stockées selon l’al. 4, tenir sur ordinateur l’inventaire au sens défini à l’al. 1, let. a. En pareil cas, les indications prévues à l’al. 1, let. a, ch. 1 à 6, seront régulièrement mises à jour et devront pouvoir être sorties en tout temps; quant aux valeurs de couverture qui auront été augmentées ou nouvellement introduites dans l’inventaire depuis la fin de l’année précédente, elles seront expressément signalées. Les indications requises à l’al. 1, let. a, ch. 7 à 13, qui doivent également être disponibles en tout temps, pourront l’être sous une autre forme.
 
-<sup>6</sup> …[^9]
+<sup>6</sup> …[^11]
+
+<sup>7</sup> Les centrales ont en tout temps le droit de consulter les données du registre des gages de leurs membres ou d’autres données qui sont nécessaires au respect de leurs obligations légales ou réglementaires, ou d’obtenir des informations à ce sujet.[^12]
 
 ###### Art. 12
 
@@ -126,55 +128,67 @@ Les succursales de membres d’une centrale qui détiennent des éléments de la
 
 Le registre des gages des centrales (art. 16 de la loi) sera établi de la même façon que celui des membres. Toutefois, les emprunts accordés à ces derniers ne figureront pas au registre, la comptabilité des centrales relative aux prêts étant considérée comme partie intégrante de ce dernier.
 
-###### Art. 14
+###### Art. 14[^13] Administration de la couverture
 
-<sup>1</sup> La couverture des lettres de gage doit être conservée séparément de tous les autres avoirs (art. 17, 22 et 25 de la loi). Elle sera désignée comme telle, répartie en couverture normale et couverture complémentaire et conservée en lieu sûr.[^10]
+<sup>1</sup> La couverture des lettres de gage et des prêts (art. 17, 22 et 25 de la loi) doit être conservée séparément de tous les autres avoirs; elle sera désignée comme telle, répartie en couverture normale et couverture complémentaire et conservée en lieu sûr en Suisse.
 
-<sup>2</sup> L’argent pouvant servir, au sens de l’art. 25 de la loi, à compléter la couverture des lettres de gage, s’entend des monnaies et billets de banque suisses.
+<sup>2</sup> En présence d’une couverture physique des lettres de gage et des prêts, la conservation avec d’autres avoirs est autorisée si les mesures nécessaires sont prises pour qu’il soit possible de séparer immédiatement et en tout temps la couverture et d’en bloquer l’accès sur ordre de la centrale, de l’organe de révision ou de l’autorité de surveillance.
 
-###### Art. 15[^11]
+<sup>3</sup> En cas de gestion fiduciaire de cédules hypothécaires de registre, l’al. 2 s’applique par analogie.
+
+<sup>4</sup> Le dépôt auprès d’un tiers ou la gestion fiduciaire ne sont autorisés que si le dépositaire ou le fiduciaire abandonne tous les droits légaux et contractuels en matière de sûreté et de rétention, y compris les droits de gage et les droits de rétention obligatoires, le droit de refuser des prestations ou les droits équivalents en relation avec la couverture des lettres de gage conservée. Sur demande, cet abandon doit être démontré à la centrale.
+
+###### Art. 14a[^14] Couverture complémentaire
+
+<sup>1</sup> Sont considérés comme argent pouvant être utilisé à titre de couverture complémentaire au sens de l’art. 25 de la loi les moyens de paiement ayant cours légal en Suisse, soit les avoirs à vue en francs suisses auprès de la Banque nationale suisse (BNS). Les avoirs à vue en francs suisses auprès de banques suisses peuvent également être pris en compte.
+
+<sup>2</sup> Les titres de créance cotés en bourse qui sont garantis ou cautionnés par la Confédération sont également admis à titre de couverture complémentaire au sens de l’art. 25 de la loi.
+
+###### Art. 15[^15]
 
 <sup>1</sup> Si une créance hypothécaire de rang préférable (art. 34 de la loi) est fournie comme couverture, la créance de rang postérieur n’entre en ligne de compte que sous déduction de 15 pour cent de la valeur de la créance antérieure.
 
 <sup>2</sup> Si, en plus de la créance donnée en gage, d’autres créances de même rang grèvent le même bien-fonds, la valeur de couverture de l’ensemble du gage doit également être réduite de 15 pour cent du montant des créances de tiers.
 
-###### Art. 16[^12]
+###### Art. 16[^16]
 
 ###### Art. 17
 
 Sous le nom de créances garanties par nantissement, au sens de l’art. 19 de la loi, il faut entendre des prêts de sommes fixes à échéances fixes ou dénonçables à trois mois au moins et garantis par gage.
 
-# V. Bilan, compte de profits et pertes et rapport de gestion
+# V. Bilan, compte de résultats et rapport de gestion[^17]
 
-###### Art. 18[^13]
+###### Art. 18[^18] Bilans intermédiaires[^19]
 
 <sup>1</sup>
 
 Les deux centrales sont tenues de dresser un bilan intermédiaire au terme de chacun des trois premiers trimestres de l’exercice et de le mettre à la disposition des intéressés. Ce bilan contiendra au moins les rubriques suivantes:
 
-- 1. Actif
+- 1. *Actif*
 - 1.1 Couverture des lettres de gage:
 - 1.1.1 Prêts aux membres
 - 1.1.2 Prêts aux établissements qui n’ont pas la qualité de membres
 - 1.1.3 Reconnaissances de dettes de la Confédération, des cantons et des communes
-- 1.1.4 Argent comptant
+- 1.1.4[^20] Argent
 - 1.1.5 Lettres de rente
 - 1.2 Actif disponible:
 - 1.2.1 Placements hypothécaires (autres lettres de rente, cédules hypothécaires et hypothèques)
-- 1.2.2 Prêts contre nantissement
-- 1.2.3 Effets escomptables à la Banque nationale (escompte)
-- 1.2.4 Valeurs qui peuvent être acceptées en nantissement par la Banque nationale (prêts lombards)
-- 1.2.5 Lettres de gage émises par la centrale
-- 1.2.6 Avoirs en banque a vue
-- 1.2.7 Avoirs en banque à terme
-- 1.2.8 Caisse, comptes de virement et comptes de chèques postaux[^14]
-- 1.2.9 Immeubles appartenant à la centrale
+- 1.2.2[^21] Titres considérés par la BNS comme pouvant être pris en pension
+- 1.2.3[^22] Lettres de gage émises par la centrale
+- 1.2.4[^23] Obligations suisses
+- 1.2.5[^24] Avoirs en banque à vue
+- 1.2.6[^25] Avoirs en banque à terme
+- 1.2.7[^26] Caisse, comptes de virement
+- 1.2.8[^27] Immeubles appartenant à la centrale
+- 1.2.9[^28] Frais d’émission à amortir
+- 1.2.10[^29] Autres actifs
+- 1.2.11[^30] …
 - 1.3 Capital social non versé
 - 1.4 Perte reportée
 - 1.5 *Total du bilan*
-- 2. Passif
+- 2. *Passif*
 - 2.1 Fonds de tiers:
-- 2.1.1 Emissions de lettres de gage
+- 2.1.1 Émissions de lettres de gage
 - 2.1.2 Engagements en banque à vue
 - 2.1.3 Engagements en banque à terme
 - 2.1.4 Autres passifs
@@ -187,17 +201,17 @@ Les deux centrales sont tenues de dresser un bilan intermédiaire au terme de ch
 
 <sup>2</sup> Font partie du capital propre au sens de l’art. 10 de la loi, outre le capital social versé, les réserves figurant au bilan et le solde actif reporté de l’exercice précédent, 75 pour cent du capital social non versé pour lequel la centrale est en possession d’un engagement écrit des sociétaires.
 
-<sup>2bis</sup> et<sup>2ter</sup> ...[^15]
+<sup>2bis</sup> et<sup>2ter</sup> ...[^31]
 
 <sup>3</sup> Chaque bilan intermédiaire devra indiquer en outre le montant des intérêts annuels versés sur les lettres de gage et le produit des intérêts annuels de leur couverture, ainsi que la proportion entre les fonds propres et la totalité des fonds de tiers.
 
-###### Art. 19[^16]
+###### Art. 19[^32]
 
 Le bilan annuel des deux centrales comprendra les mêmes rubriques que les bilans intermédiaires, plus l’indication du bénéfice ou de la perte de l’exercice.
 
-###### Art. 20[^17]
+###### Art. 20[^33] Compte de résultats[^34]
 
-Le compte de pertes et profits des deux centrales contiendra au moins les rubriques suivantes:
+Le compte de résultats des deux centrales contient au moins les rubriques suivantes:[^35]
 
 - 1. Produits
 - 1.1 Intérêts créditeurs sur
@@ -206,21 +220,21 @@ Le compte de pertes et profits des deux centrales contiendra au moins les rubriq
 - 1.1.1.2 Prêts aux établissements ne faisant pas partie de la centrale
 - 1.1.1.3 Reconnaissances de dettes de la Confédération, des cantons et des communes
 - 1.1.1.4 Lettres de rente
-- 1.1.2 Actif disponible
-- 1.1.2.1 Placements hypothécaires (autres lettres de rente, cédules hypothécaires et hypothèques)
-- 1.1.2.2 Prêts contre nantissement
-- 1.1.2.3 Effets escomptables à la Banque nationale
-- 1.1.2.4 Valeurs qui peuvent être acceptées en nantissement par la Banque nationale
-- 1.1.2.5 Lettres de gage émises par la centrale
-- 1.1.2.6 Avoirs en banque
-- 1.1.2.7 Autres actifs
+- 1.1.2[^36] Actif disponible
+- 1.1.2.1[^37] Placements hypothécaires (autres lettres de rente, cédules hypothécaires et hypothèques)
+- 1.1.2.2[^38] Titres considérés par la BNS comme pouvant être pris en pension
+- 1.1.2.3[^39] Lettres de gage émises par la centrale
+- 1.1.2.4[^40] Obligations suisses
+- 1.1.2.5[^41] Avoirs en banque
+- 1.1.2.6[^42] Autres actifs
+- 1.1.2.7[^43] …
 - 1.2 Commissions
 - 1.3 Divers
 - 1.4 Perte de l’exercice
 - 1.5 *Total*
 - 2. Charges
 - 2.1 Intérêts débiteurs sur
-- 2.1.1 Emissions de lettres de gage
+- 2.1.1 Émissions de lettres de gage
 - 2.1.2 Engagements en banque
 - 2.1.3 Autres dettes
 - 2.2 Commissions et émoluments
@@ -234,7 +248,7 @@ Le compte de pertes et profits des deux centrales contiendra au moins les rubriq
 - 2.8 Bénéfice de l’exercice
 - 2.9 *Total*
 
-###### Art. 21[^18]
+###### Art. 21[^44]
 
 <sup>1</sup> Les centrales d’émission de lettres de gage établissent pour chaque exercice un rapport de gestion. Celui-ci se compose des comptes annuels et du rapport annuel.
 
@@ -244,9 +258,17 @@ Le compte de pertes et profits des deux centrales contiendra au moins les rubriq
 
 <sup>4</sup> L’attestation de la société d’audit doit être reproduite dans le rapport de gestion.
 
-# VI. Entrée en vigueur[^19]
+# Va.[^45] Informations à fournir par le mandataire en cas de mesures de l’Autorité fédérale de surveillance des marchés financiers
 
-###### Art. 22 à 24[^20]
+###### Art. 21a
+
+<sup>1</sup> Lorsque l’Autorité fédérale de surveillance des marchés financiers (FINMA) ordonne les mesures visées aux art. 40 et 40*a* de la loi à l’encontre d’un membre d’une centrale, son mandataire peut fournir aux centrales tous les renseignements dont celles-ci ont besoin pour exécuter leurs tâches.
+
+<sup>2</sup> Le mandataire informe régulièrement les centrales de l’avancement de la procédure, dans la mesure où celles-ci sont concernées.
+
+# VI. Entrée en vigueur[^46]
+
+###### Art. 22 à 24[^47]
 
 ###### Art. 25
 
@@ -261,20 +283,47 @@ os
 [^1]: Nouvelle teneur du titre selon le ch. I de l’O du 20 oct. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1879).
 [^2]: RS 211.423.4
 [^3]: Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation des disp. du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^4]: Voir actuellement le tit. XXVI du CO, dans la teneur du 4 oct. 1991.
-[^5]: Nouvelle teneur selon l’ACF du 2 juil. 1948, en vigueur depuis le 2 juil. 1948 (RO 1948 788).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 20 oct. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1879).
-[^7]: Abrogé par le ch. I de l’O du 20 oct. 1982, avec effet au 1er janv. 1983 (RO 1982 1879).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 16 avril 1986, en vigueur depuis le 1er juil. 1986 (RO 1986 694).
-[^9]: Abrogé par le ch. 4 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363)
-[^10]: Nouvelle teneur selon l’art. 1 de l’ACF du 3 juin 1949, en vigueur depuis le 9 juin 1949 (RO 1949 I 512).
-[^11]: Nouvelle teneur selon le ch. I de l’ACF du 31 janv. 1968, en vigueur depuis le 15 fév. 1968 (RO 1968 214).
-[^12]: Abrogé par le ch. I de l’O du 16 avril 1986, avec effet au 1er juil. 1986 (RO 1986 694).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1708).
-[^14]: Suite à l’ACF du 7 juin 2013 transformant l’établissement de la Poste en une société anonyme de droit public et PostFinance en une société anonyme de droit privé dès le 26 juin 2013, le renvoi aux comptes de chèques postaux est sans objet (FF 2013 4153).
-[^15]: Introduits par le ch. I de l'O du 18 fév. 2009, en vigueur du 1er mars 2009 au 31 déc. 2014 (RO 2009 823).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1708).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1708).
-[^18]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 20 oct. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1879).
-[^20]: Abrogés par le ch. I de l’O du 20 oct. 1982 (RO 1982 1879).
+[^4]: Abrogé par l’annexe ch. 1 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^5]: Abrogé par l’annexe ch. 1 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^6]: Nouvelle teneur selon l’ACF du 2 juil. 1948, en vigueur depuis le 2 juil. 1948 (RO 1948 788).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 20 oct. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1879).
+[^8]: Abrogé par le ch. I de l’O du 20 oct. 1982, avec effet au 1er janv. 1983 (RO 1982 1879).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 16 avril 1986, en vigueur depuis le 1er juil. 1986 (RO 1986 694).
+[^10]: Abrogé par l’annexe ch. 1 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^11]: Abrogé par le ch. 4 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363)
+[^12]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^13]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^14]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^15]: Nouvelle teneur selon le ch. I de l’ACF du 31 janv. 1968, en vigueur depuis le 15 fév. 1968 (RO 1968 214).
+[^16]: Abrogé par le ch. I de l’O du 16 avril 1986, avec effet au 1er juil. 1986 (RO 1986 694).
+[^17]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1708).
+[^19]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^20]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^21]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^23]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^24]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^25]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^26]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^27]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^28]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^29]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^30]: Abrogé par l’annexe ch. 1 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^31]: Introduits par le ch. I de l’O du 18 fév. 2009, en vigueur du 1er mars 2009 au 31 déc. 2014 (RO 2009 823).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1708).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1708).
+[^34]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^35]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^36]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^37]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^38]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^39]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^40]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^41]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^42]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^43]: Abrogé par l’annexe ch. 1 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^44]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+[^45]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 20 oct. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1879).
+[^47]: Abrogés par le ch. I de l’O du 20 oct. 1982 (RO 1982 1879).
