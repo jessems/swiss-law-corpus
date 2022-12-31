@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7493/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la législation fédérale sur la circulation routière
 
 (LALCR)
 
-du 12.11.1981 (version entrée en vigueur le 01.07.2022)
+du 12.11.1981 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -85,11 +85,19 @@ Décrète:
 
 <sup>4</sup> L'organisation et la gestion de l'Office sont régies par une loi spéciale.
 
-###### Art. 5 Direction en charge des routes
+###### Art. 5 Direction en charge de la mobilité
 
-<sup>1</sup> La Direction en charge des routes[^2] édicte les mesures durables pour interdire, restreindre ou régler la circulation sur les routes et sur les aires de circulation publique appartenant à des particuliers.
+<sup>1</sup> La Direction en charge de la mobilité[^2] édicte les mesures de circulation pour interdire, restreindre ou régler la circulation sur les voies publiques.
 
-<sup>2</sup> Elle est l'autorité compétente en matière de signalisation routière.
+<sup>2</sup> Elle est l'autorité compétente en matière de signalisation routière. Elle décide, ordonne, modifie ou annule les mesures durables régulant la circulation au sens de l'article 3 al. 2 à 4 LCR.
+
+<sup>2a</sup> Elle approuve, conformément au droit fédéral, les mesures temporaires prises par la gendarmerie en application de l'article 3 al. 6 LCR.
+
+<sup>2b</sup> Lorsqu'il s'agit de signaux de prescription et de priorité sur les routes cantonales et sur les routes communales importantes et à fort trafic, la Direction recueille un préavis auprès de la police cantonale.
+
+<sup>2c</sup> Elle désigne le ou la préposé-e à la sécurité routière au sens de l'article 6a al. 4 LCR.
+
+<sup>2d</sup> Elle peut déléguer ces compétences à toute commune qui dispose d'un service technique et qui en fait la demande.
 
 <sup>3</sup> Elle exerce en outre toutes les tâches et compétences qui lui sont attribuées par les dispositions d'exécution de la présente loi.
 
@@ -99,11 +107,15 @@ Décrète:
 
 <sup>2</sup> Ils sont compétents pour accorder l'autorisation d'utiliser des haut-parleurs montés sur des véhicules automobiles. L'Office est toutefois compétent lorsque la publicité se fait en une même tournée dans plusieurs districts.
 
-###### Art. 7 Gendarmerie
+###### Art. 7 Police cantonale
 
-<sup>1</sup> La gendarmerie exerce la police de la circulation. Elle prend, à l'égard des conducteurs et des véhicules ainsi qu'en ce qui concerne l'utilisation des routes, les mesures prévues par la législation fédérale.
+<sup>1</sup> La police cantonale exerce la police de la circulation. Elle prend, à l'égard des conducteurs et conductrices et des véhicules ainsi qu'en ce qui concerne l'utilisation des routes, les mesures prévues par la législation fédérale.
 
-<sup>2</sup> Elle édicte les prescriptions temporaires pour interdire, restreindre ou régler la circulation sur les routes lorsqu'il s'agit d'exécuter des travaux routiers ou d'autres travaux touchant au domaine public des routes.
+<sup>2</sup> Elle édicte les prescriptions temporaires, au sens de l'article 3 al. 6 LCR, pour interdire, restreindre ou régler la circulation lorsqu'il s'agit d'exécuter des travaux sur la voie publique, lors de manifestations ou de tout autre événement affectant momentanément la mobilité. Elle peut déléguer ces attributions au Service en charge de la surveillance et de l'entretien des infrastructures de mobilité et à une commune. Elle peut aussi les déléguer, sous sa surveillance, à une entreprise de construction ou à une autre organisation.
+
+<sup>2a</sup> Elle favorise la prévention routière et déploie toute activité utile dans ce cadre.
+
+<sup>2b</sup> Elle assure, en collaboration avec la Direction en charge de la mobilité, l'information, conformément aux dispositions du droit fédéral.
 
 <sup>3</sup> Elle exerce en outre les tâches et les compétences qui lui sont attribuées par le droit fédéral et par les dispositions d'exécution de la présente loi.
 
@@ -118,6 +130,14 @@ Décrète:
 <sup>2</sup> …
 
 <sup>3</sup> Elle donne son avis sur des problèmes de circulation concernant les routes d'améliorations foncières et forestières, après avoir consulté le maître de l'ouvrage et les communes dont le territoire est touché par le tracé de ces routes.
+
+###### Art. 10a Contrats de publicité
+
+<sup>1</sup> Les autorités compétentes peuvent conclure avec des tiers des contrats de parrainage ou de publicité pour organiser ou financer leurs activités de promotion de la sécurité routière.
+
+###### Art. 10b Education routière
+
+<sup>1</sup> Les dispositions relatives à l'éducation routière à l'école sont fixées dans la réglementation d'exécution.
 
 # 3 Attributions des communes
 
@@ -272,6 +292,20 @@ BL/AGS 1981 f 279 / d 279
 | 06.10.2021 | Art. 24 | abrogé | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 25 | abrogé | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 26 | abrogé | 01.01.2022 | 2021_120 |
+| 05.11.2021 | Art. 5 | titre modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 al. 2 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 al. 2a | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 al. 2b | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 al. 2c | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 al. 2d | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 | titre modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 al. 2 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 al. 2a | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 al. 2b | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 10a | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 10b | introduit | 01.01.2023 | 2021_147 |
 | 24.03.2022 | Art. 2 al. 1, b) | modifié | 01.07.2022 | 2022_037 |
 | 24.03.2022 | Art. 4 al. 1 | modifié | 01.07.2022 | 2022_037 |
 | 24.03.2022 | Art. 4 al. 2a | introduit | 01.07.2022 | 2022_037 |
@@ -304,12 +338,24 @@ BL/AGS 1981 f 279 / d 279
 | Art. 4 al. 2a | introduit | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 5 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 | titre modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 al. 2 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 al. 2a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 al. 2b | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 al. 2c | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 al. 2d | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 6 | modifié | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 6 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 al. 2 | modifié | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 7 | modifié | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
 | Art. 7 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 7 | titre modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 al. 2 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 al. 2a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 al. 2b | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 8 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 8 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
@@ -317,6 +363,8 @@ BL/AGS 1981 f 279 / d 279
 | Art. 9 | abrogé | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 10b | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 11 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Section 4 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
@@ -358,5 +406,5 @@ BL/AGS 1981 f 279 / d 279
 | Art. 26 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 
 [^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
-[^2]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
+[^2]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> septembre 1982 (ACE 16.03.1982).

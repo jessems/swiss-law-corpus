@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7493/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr
 
 (AGSVG)
 
-vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2022)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -85,11 +85,19 @@ beschliesst:
 
 <sup>4</sup> Die Organisation und die Verwaltung des Amtes werden in einem Spezialgesetz geregelt.
 
-###### Art. 5 Für die Strassen zuständige Direktion
+###### Art. 5 Für die Mobilität zuständige Direktion
 
-<sup>1</sup> Die für die Strassen zuständige Direktion[^2] trifft die zeitlich unbeschränkten Massnahmen, wenn es darum geht, den Verkehr auf Strassen und auf öffentlich befahrbaren privaten Geländen zu verbieten, einzuschränken oder zu regeln.
+<sup>1</sup> Die für die Mobilität zuständige Direktion erlässt die Verkehrsmassnahmen, wenn es darum geht, den Verkehr auf öffentlichen Strassen zu verbieten, einzuschränken oder zu regeln.
 
-<sup>2</sup> Sie ist für die Strassensignalisation zuständig.
+<sup>2</sup> Sie ist für die Strassensignalisierung zuständig. Sie beschliesst die zeitlich unbeschränkten Verkehrsregelungsmassnahmen im Sinne von Artikel 3 Abs. 2‒4 SVG, ordnet sie an, ändert sie und hebt sie auf.
+
+<sup>2a</sup> Sie genehmigt gemäss Bundesrecht die vorübergehenden Massnahmen, die von der Gendarmerie in Anwendung von Artikel 3 Abs. 6 SVG getroffen wurden.
+
+<sup>2b</sup> Bei Vorschrifts- und Vortrittssignalisierungen auf Kantonsstrassen und bedeutenden und verkehrsreichen Gemeindestrassen holt die Direktion bei der Kantonspolizei eine Stellungnahme ein.
+
+<sup>2c</sup> Sie bezeichnet die oder den Verkehrssicherheitsbeauftragte/n gemäss Artikel 6a Abs. 4 SVG.
+
+<sup>2d</sup> Sie kann ihre Zuständigkeiten an Gemeinden delegieren, die über einen technischen Dienst verfügen.
 
 <sup>3</sup> Sie übt zudem alle Aufgaben und Zuständigkeiten aus, die ihr durch die Ausführungsbestimmungen zu diesem Gesetz übertragen werden.
 
@@ -99,11 +107,15 @@ beschliesst:
 
 <sup>2</sup> Sie sind zuständig, die Verwendung von Lautsprechern auf Fahrzeugen zu bewilligen. Bei Lautsprecherwerbung auf einer Fahrt durch mehrere Bezirke ist jedoch das Amt zuständig.
 
-###### Art. 7 Gendarmerie
+###### Art. 7 Kantonspolizei
 
-<sup>1</sup> Die Gendarmerie übt die Funktion der Verkehrspolizei aus. Sie trifft die in der Bundesgesetzgebung vorgesehenen Massnahmen gegenüber den Fahrzeugführern und den Fahrzeugen und diejenigen, die die Strassenbenützung betreffen.
+<sup>1</sup> Die Kantonspolizei übt die Funktion der Verkehrspolizei aus. Sie trifft die in der Bundesgesetzgebung vorgesehenen Massnahmen gegenüber den Fahrerinnen, Fahrern und Fahrzeugen und diejenigen, welche die Strassenbenützung betreffen.
 
-<sup>2</sup> Sie erlässt die zeitlich beschränkten Vorschriften über Verbot, Einschränkung oder Regelung des Strassenverkehrs bei der Ausführung von Strassenarbeiten oder anderen Arbeiten, die den öffentlichen Bereich der Strassen berühren.
+<sup>2</sup> Sie erlässt die zeitlich beschränkten Vorschriften im Sinne von Artikel 3 Abs. 6 SVG über Verbot, Einschränkung oder Regelung des Verkehrs bei der Ausführung von Arbeiten auf der öffentlichen Strasse, bei Veranstaltungen oder anderen Ereignissen, die den Verkehr momentan beeinträchtigen. Sie kann diese Befugnisse an das für die Aufsicht über die Mobilitätsinfrastruktur und deren Unterhalt zuständige Amt und eine Gemeinde delegieren. Sie kann sie unter ihrer Aufsicht auch an das für die Arbeiten zuständige Bauunternehmen oder eine andere Organisation delegieren.
+
+<sup>2a</sup> Sie fördert die Unfallverhütung und unternimmt in diesem Rahmen jedwede nützliche Aktivität.
+
+<sup>2b</sup> In Zusammenarbeit mit der für die Mobilität zuständigen Direktion stellt sie gemäss den Bestimmungen des Bundesrechts auch die Information sicher.
 
 <sup>3</sup> Sie übt zudem die Aufgaben und Zuständigkeiten aus, die ihr durch das Bundesrecht und die Ausführungsbestimmungen zu diesem Gesetz übertragen werden.
 
@@ -118,6 +130,14 @@ beschliesst:
 <sup>2</sup> …
 
 <sup>3</sup> Sie gibt ihre Stellungnahme zu Verkehrsproblemen der Bodenmeliorations- und Waldstrassen bekannt, nachdem sie den Bauherrn und die Gemeinden, deren Gebiet durch diese Strassen berührt wird, angehört hat.
+
+###### Art. 10a Werbeverträge
+
+<sup>1</sup> Die zuständigen Behörden können Sponsoring- oder Werbeverträge mit Dritten abschliessen, um ihre Aktivitäten zur Förderung der Verkehrssicherheit zu organisieren und zu finanzieren.
+
+###### Art. 10b Verkehrserziehung
+
+<sup>1</sup> Die Bestimmungen über die Verkehrserziehung in der Schule werden im Ausführungsreglement festgelegt.
 
 # 3 Befugnisse der Gemeinden
 
@@ -201,7 +221,7 @@ beschliesst:
 
 ###### Art. 28 Vollzug und Inkrafttreten
 
-<sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das Datum seines Inkrafttretens fest.[^3]
+<sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das Datum seines Inkrafttretens fest.[^2]
 
 BL/AGS 1981 f 279 / d 279
 
@@ -272,6 +292,20 @@ BL/AGS 1981 f 279 / d 279
 | 06.10.2021 | Art. 24 | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 25 | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 26 | aufgehoben | 01.01.2022 | 2021_120 |
+| 05.11.2021 | Art. 5 | Titel geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 Abs. 2a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 Abs. 2b | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 Abs. 2c | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 5 Abs. 2d | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 | Titel geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 Abs. 2a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 7 Abs. 2b | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 10a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 10b | eingefügt | 01.01.2023 | 2021_147 |
 | 24.03.2022 | Art. 2 Abs. 1, b) | geändert | 01.07.2022 | 2022_037 |
 | 24.03.2022 | Art. 4 Abs. 1 | geändert | 01.07.2022 | 2022_037 |
 | 24.03.2022 | Art. 4 Abs. 2a | eingefügt | 01.07.2022 | 2022_037 |
@@ -304,12 +338,24 @@ BL/AGS 1981 f 279 / d 279
 | Art. 4 Abs. 2a | eingefügt | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 5 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 | Titel geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 Abs. 2a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 Abs. 2b | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 Abs. 2c | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 5 Abs. 2d | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 6 | geändert | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 6 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 Abs. 2 | geändert | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 7 | geändert | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
 | Art. 7 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 7 | Titel geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 Abs. 2a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 7 Abs. 2b | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 8 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 8 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
@@ -317,6 +363,8 @@ BL/AGS 1981 f 279 / d 279
 | Art. 9 | aufgehoben | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 10b | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 11 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Abschnitt 4 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
@@ -358,5 +406,4 @@ BL/AGS 1981 f 279 / d 279
 | Art. 26 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 
 [^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
-[^2]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
-[^3]: Datum des Inkrafttretens: 1. September 1982 (StRB 16.03.1982).
+[^2]: Datum des Inkrafttretens: 1. September 1982 (StRB 16.03.1982).
