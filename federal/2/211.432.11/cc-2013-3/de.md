@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/3"
 title: "Technische Verordnung des EJPD und des VBS vom 28. Dezember 2012 über das Grundbuch (TGBV)"
 short: "TGBV"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20130201/de/xml/fedlex-data-admin-ch-eli-cc-2013-3-20130201-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-3-20230101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Technische Verordnung des EJPD <br>und des VBS über das Grundbuch
 
 (TGBV)
 
-vom 28. Dezember 2012 (Stand am 1. Februar 2013)
+vom 28. Dezember 2012 (Stand am 1. Januar 2023) (Stand am 1. Januar 2023)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) und das <br>Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS),
 
-gestützt auf Artikel 949*a* Absatz 3 des Zivilgesetzbuches[^1],<br>die Artikel 19 Absatz 4, 40 Absatz 2 und 41 Absatz 1 der Grundbuchverordnung vom 23. September 2011[^2] (GBV) <br>und Artikel 6*a* Absatz 2 der Verordnung vom 18. November 1992[^3] <br>über die amtliche Vermessung (VAV),
+gestützt auf die Artikel 949*a* Absatz 3 und 949*c* des Zivilgesetzbuches[^1], <br>die Artikel 19 Absatz 4, 23*e*, 34*b* Absatz 7, 34*c* Absatz 5, 40 Absatz 2 und 41 Absatz 1 der Grundbuchverordnung vom 23. September 2011[^2] (GBV) <br>und Artikel 6*a* Absatz 2 der Verordnung vom 18. November 1992[^3] <br>über die amtliche Vermessung (VAV*),*[^4]
 
 verordnen:
 
@@ -37,7 +37,13 @@ Diese Verordnung regelt:
 - e. die eidgenössische Grundstücksidentifikation (E-GRID);
 - f. die Datenformate von Dokumenten für den elektronischen Geschäftsverkehr mit den Grundbuchämtern;
 - g. die alternativen Übermittlungsverfahren für den elektronischen Geschäftsverkehr (Anhang 4);
-- h. die Langzeitsicherung.
+- h. die Langzeitsicherung;
+- i.[^5] die Schnittstellen zur Zentralen Ausgleichsstelle (ZAS) (Anhang 5);
+- j.[^6] das Verfahren der Übernahme und Aktualisierung von Daten im Personenidentifikationsregister;
+- k.[^7] die Protokollierung der Übernahme und Aktualisierung von Daten im Personenidentifikationsregister;
+- l.[^8] die Schnittstelle für den Zugang des Grundstücksuchdienstes zu den rechtswirksamen Daten des Hauptbuchs und zu den Daten des Personenidentifikationsregisters;
+- m.[^9] die Schnittstelle, über die der Grundstücksuchdienst die Inhalte des Suchindexes von den kantonalen Systemen erhält (Anhang 6);
+- n.[^10] die Schnittstelle für Abfragen über den Grundstücksuchdienst (Anhang 7).
 
 # 2. Abschnitt: Zuständigkeiten
 
@@ -50,7 +56,13 @@ Das EJPD definiert für das Grundbuch:
 - a. das eGRISDM und die Anforderungen an die darin zu haltenden Daten sowie den Geltungsbeginn der jeweils neuen Version;
 - b. die Datenbeschreibungssprache;
 - c. die GBDBS und den Geltungsbeginn der jeweils neuen Version sowie das Ende der Gültigkeit von vorangehenden Versionen;
-- d. den Kriterienkatalog für die Anerkennung von alternativen Plattformen für den elektronischen Geschäftsverkehr mit dem Grundbuchamt.
+- d. den Kriterienkatalog für die Anerkennung von alternativen Plattformen für den elektronischen Geschäftsverkehr mit dem Grundbuchamt;
+- e.[^11] die UPI-Schnittstellen (Unique Person Identification) zur ZAS (Anhang 5);
+- f.[^12] das Verfahren der Übernahme und Aktualisierung von Daten im Personenidentifikationsregister;
+- g.[^13] die Protokollierung der Übernahme und Aktualisierung von Daten im Personenidentifikationsregister;
+- h.[^14] die Schnittstelle für den Zugang des Grundstücksuchdienstes zu den rechtswirksamen Daten des Hauptbuchs und zu den Daten des Personenidentifikationsregisters;
+- i.[^15] die Schnittstelle, über die der Grundstücksuchdienst die Inhalte des Suchindexes von den kantonalen Systemen erhält (Anhang 6);
+- j.[^16] die Schnittstelle für Abfragen über den Grundstücksuchdienst (Anhang 7).
 
 <sup>2</sup> Es anerkennt alternative Plattformen für den elektronischen Geschäftsverkehr mit dem Grundbuchamt.
 
@@ -86,11 +98,15 @@ Das EJPD und das VBS definieren für den Datenaustausch zwischen der amtlichen V
 
 <sup>3</sup> Sie stellen den Datenaustausch zwischen dem Grundbuch und der amtlichen Vermessung im Umfang des AVGBSDM sicher.
 
+<sup>4</sup> Sie realisieren die im Anhang 5 aufgeführten UPI-Schnittstellen, soweit die Grundbuchämter die Angaben für die Zuordnung der AHV-Nummer nicht aus einer Datenquelle nach Artikel 23*b*Buchstabe b GBV beziehen.[^17]
+
+<sup>5</sup> Sie stellen den Abruf der rechtswirksamen Daten des Hauptbuchs und der Daten des Personenidentifikationsregisters durch den Grundstücksuchdienst über die GBDBS sicher.[^18]
+
 # 3. Abschnitt: Datenbeschreibungssprachen
 
 ###### Art. 7
 
-<sup>1</sup> Das eGRISDM und das AVGBSDM werden in der Beschreibungssprache INTERLIS gemäss Schweizer Norm SN 612031, Ausgabe 2006-05[^4] beschrieben.
+<sup>1</sup> Das eGRISDM und das AVGBSDM werden in der Beschreibungssprache INTERLIS gemäss Schweizer Norm SN 612031, Ausgabe 2006-05[^19] beschrieben.
 
 <sup>2</sup> Die GBDBS wird in XML beschrieben.
 
@@ -109,13 +125,28 @@ Das eGRISDM umfasst die folgenden Teilmodelle:
 - a.
   obligatorische Teilmodelle:
   - 1. Hauptbuch mit den dazugehörenden Codetabellen,
-  - 2. Tagebuch mit den dazugehörenden Codetabellen;
+  - 2. Tagebuch mit den dazugehörenden Codetabellen,
+  - 3.[^20] Personenidentifikationsregister mit den dazugehörenden Codetabellen;
 - b.
   fakultative Teilmodelle:
   - 1. Personen-Stamm,
   - 2. Notizen.
 
 <sup>4</sup> Die obligatorischen Teilmodelle des eGRISDM müssen in ihrer jeweils geltenden Version in allen Grundbuchsystemen innerhalb von 24 Monaten ab Geltungsbeginn installiert und verfügbar gemacht werden.
+
+# 4a. Abschnitt:[^21] Verfahren der Übernahme und Aktualisierung von Daten; Protokollierung
+
+###### Art. 8a Verfahren der Übernahme und Aktualisierung von Daten
+
+<sup>1</sup> Das kantonale System kann die von der ZAS gemeldeten Aktualisierungen unmittelbar über die UPI-Schnittstelle «Mutationsmeldungen UPI an Dritte» (Anhang 5) oder mittelbar aus einer Datenquelle nach Artikel 23*b* Buchstabe b GBV beziehen.
+
+<sup>2</sup> Mit Ausnahme der Annullierung der AHV-Nummern übernimmt es die Aktualisierungen automatisch in das Personenidentifikationsregister.
+
+<sup>3</sup> Das Vorgehen des Grundbuchamtes im Fall einer Annullierung der AHV-Nummer richtet sich in jedem Fall nach Artikel 23*d* Absatz 3 GBV.
+
+###### Art. 8b Protokollierung der Übernahme und Aktualisierung von Daten
+
+Das kantonale System protokolliert die Übernahme und Aktualisierung von Daten des Personenidentifikationsregisters automatisch.
 
 # 5. Abschnitt: Das Datenmodell für den Datenaustausch zwischen der amtlichen<br>Vermessung und dem Grundbuch
 
@@ -151,7 +182,9 @@ Die GBDBS ermöglicht:
 - a. die Übertragung der rechtswirksamen und der gelöschten Daten des Hauptbuchs, des Tagebuchs und der Belege in strukturierter und maschinenlesbarer Form;
 - b. die Erstellung des gesamtschweizerischen Grundstücksindexes nach Artikel 27 Absatz 3 GBV;
 - c. den Export der rechtswirksamen und der gelöschten Daten des Hauptbuchs für die langfristige Sicherung durch den Bund;
-- d. den elektronischen Geschäftsverkehr mit den Grundbuchämtern.
+- d. den elektronischen Geschäftsverkehr mit den Grundbuchämtern;
+- e.[^22] den Abruf der rechtswirksamen Daten des Hauptbuchs und der Daten des Personenidentifikationsregisters durch den Grundstücksuchdienst;
+- f.[^23] die Übertragung der Identifikationsangaben der über den Grundstücksuchdienst abfragenden Behörden.
 
 <sup>2</sup> Die Datenstrukturen richten sich in Inhalt und Detaillierungsgrad nach dem eGRISDM.
 
@@ -161,11 +194,21 @@ Die GBDBS ermöglicht:
 
 <sup>5</sup> Die GBDBS muss in ihrer jeweils geltenden Version in allen Grundbuchsystemen innerhalb von 24 Monaten ab Geltungsbeginn installiert und verfügbar gemacht werden.
 
+# 6a. Abschnitt:[^24] Die Schnittstelle zum Suchindex des Grundstücksuchdienstes
+
+###### Art. 10a Schnittstelle zum Suchindex
+
+Die Schnittstelle zum Suchindex des Grundstücksuchdienstes ist im Anhang 6 aufgeführt.
+
+###### Art. 10b Datenübermittlung
+
+Das kantonale System übermittelt dem Suchindex des Grundstücksuchdienstes über die Schnittstelle die Daten nach Artikel 34*b* Absätze 5 und 6 GBV.
+
 # 7. Abschnitt: Die Schnittstelle für den Datenaustausch zwischen der amtlichen<br>Vermessung und dem Grundbuch
 
 ###### Art. 11 Definition
 
-Die AVGBS wird definiert durch das AVGBSDM und das Transferformat, das sich aus dem AVGBSDM und der SN 612031, Ausgabe 2006-05[^5] ergibt.
+Die AVGBS wird definiert durch das AVGBSDM und das Transferformat, das sich aus dem AVGBSDM und der SN 612031, Ausgabe 2006-05[^25] ergibt.
 
 ###### Art. 12 Einsatz
 
@@ -219,8 +262,8 @@ Die für die Grundbuchführung und für die amtliche Vermessung eingesetzten Inf
 
 Zulässige Datenformate für Eingaben an das Grundbuchamt sind:
 
-- a. für Grundbuchanmeldungen, die nicht bereits im Rechtsgrundausweis enthalten sind: PDF mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> des Obligationenrechts[^6] (OR); die in der Anmeldung enthaltenen Angaben können zusätzlich im Format XML beigefügt werden;
-- b. für öffentlich beurkundete Rechtsgrundausweise: die Formate nach der Verordnung des EJPD vom 2. Dezember 2011[^7] über die anerkannten Formate im Bereich der elektronischen öffentlichen Beurkundung;
+- a.[^26] für Grundbuchanmeldungen, die nicht bereits im Rechtsgrundausweis enthalten sind: PDF/A mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> des Obligationenrechts (OR)[^27]; die in der Anmeldung enthaltenen Angaben können zusätzlich im Format XML beigefügt werden;
+- b.[^28] für öffentlich beurkundete Rechtsgrundausweise: die Formate nach der Verordnung des EJPD vom 8. Dezember 2017[^29] über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV-EJPD);
 - c. für Rechtsgrundausweise in schriftlicher Form einschliesslich Beilagen: PDF/A mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> OR;
 - d. für Gesuche um Ausstellung eines Grundbuchauszugs oder einer Eintragungsbescheinigung: PDF mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> OR; vorbehalten bleiben Gesuche von authentifizierten Teilnehmerinnen oder Teilnehmern im Rahmen von alternativen Übermittlungsverfahren und kantonalen Grundbuch-Informationssystemen.
 
@@ -228,13 +271,14 @@ Zulässige Datenformate für Eingaben an das Grundbuchamt sind:
 
 Formate für Zustellungen des Grundbuchamtes an die Beteiligten sind:
 
-- a. für Eintragungsbescheinigungen und Anzeigen von grundbuchlichen Verfügungen: PDF/A oder XML; auf Verlangen der Empfängerin oder des Empfängers kann das Dokument in PDF/A mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> OR[^8] versehen werden; zusätzlich können ihm Angaben im Format XML beigefügt werden;
+- a. für Eintragungsbescheinigungen und Anzeigen von grundbuchlichen Verfügungen: PDF/A oder XML; auf Verlangen der Empfängerin oder des Empfängers kann das Dokument in PDF/A mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> OR[^30] versehen werden; zusätzlich können ihm Angaben im Format XML beigefügt werden;
 - b. für Fristansetzungen und Abweisungsverfügungen: PDF/A mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> OR;
-- c. für Grundbuchauszüge: PDF/A oder XML; auf Verlangen der Empfängerin oder des Empfängers kann der Auszug mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> OR versehen werden; zusätzlich können ihm Angaben im Format XML beigefügt werden.
+- c.[^31] für elektronische amtliche Auszüge: die Formate nach der EÖBV-EJPD[^32];
+- d.[^33] für nichtbeglaubigte Kopien und Auszüge: PDF oder XML; zusätzlich können dem Grundbuchauszug Angaben im Format XML beigefügt werden.
 
 ###### Art. 20 Zulässige Datenformate
 
-<sup>1</sup> Die zulässigen Versionen des Datenformats PDF/A richten sich nach dem Anhang der Verordnung des EJPD vom 2. Dezember 2011[^9] über die anerkannten Formate im Bereich der elektronischen öffentlichen Beurkundung.
+<sup>1</sup> Die zulässigen Versionen des Datenformats PDF/A richten sich nach dem Anhang der EÖBV-EJPD[^34].[^35]
 
 <sup>2</sup> Die Formate PDF und XML können in jeder gängigen Version verwendet werden.
 
@@ -244,10 +288,10 @@ Formate für Zustellungen des Grundbuchamtes an die Beteiligten sind:
 
 Das EJPD anerkennt eine alternative Plattform für den elektronischen Geschäftsverkehr mit dem Grundbuchamt, wenn sie:
 
-- a. für Signatur und Verschlüsselung Maschinenzertifikate (SSL-Zertifikate) einsetzt, die von einer anerkannten Anbieterin von Zertifizierungsdiensten nach dem Bundesgesetz vom 19. Dezember 2003[^10] über die elektronische Signatur (anerkannte Anbieterin) stammen;
+- a. für Signatur und Verschlüsselung Maschinenzertifikate (SSL-Zertifikate) einsetzt, die von einer anerkannten Anbieterin von Zertifizierungsdiensten nach dem Bundesgesetz vom 19. Dezember 2003[^36] über die elektronische Signatur (anerkannte Anbieterin) stammen;
 - b. nachweisen kann, welche Dokumente übermittelt beziehungsweise für die Erledigung der spezifizierten Aufgabe verwendet wurden;
 - c. die Eingaben und Zustellungen in geeigneter Weise vor unberechtigtem Zugriff durch Dritte schützt;
-- d. imstande ist, nach anerkannten Regeln bezüglich sicherer Übermittlung zu kommunizieren; dabei wird der Stand der Technik, wie er insbesondere in den eCH-Standards[^11] zum Ausdruck kommt, berücksichtigt;
+- d. imstande ist, nach anerkannten Regeln bezüglich sicherer Übermittlung zu kommunizieren; dabei wird der Stand der Technik, wie er insbesondere in den eCH-Standards[^37] zum Ausdruck kommt, berücksichtigt;
 - e über ausreichende Finanzmittel oder -garantien verfügt.
 
 ###### Art. 22 Anerkennungsverfahren
@@ -273,7 +317,17 @@ Dem Gesuch sind beizulegen:
 
 <sup>5</sup> Das EJPD entzieht die Anerkennung, wenn es feststellt, dass die Anerkennungsvoraussetzungen nicht mehr erfüllt sind.
 
-<sup>6</sup> Die Entscheidgebühr wird nach Zeitaufwand berechnet; der Stundenansatz beträgt 250 Franken. Im Übrigen sind die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^12] anwendbar.
+<sup>6</sup> Die Entscheidgebühr wird nach Zeitaufwand berechnet; der Stundenansatz beträgt 250 Franken. Im Übrigen sind die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^38] anwendbar.
+
+# 11a. Abschnitt:[^39] Technische Anforderungen an die Schnittstelle für Abfragen über den Grundstücksuchdienst und Bewilligung zur Verwendung der Schnittstelle
+
+###### Art. 22a Technische Anforderungen
+
+Die technischen Anforderungen an die Schnittstellen für Abfragen über den Grundstücksuchdienst sind im Anhang 7 aufgeführt.
+
+###### Art. 22b Gesuch um Bewilligung zur Verwendung der Schnittstelle
+
+Das Gesuch um Bewilligung zur Verwendung der Schnittstelle für Abfragen über den Grundstücksuchdienst muss den Nachweis enthalten, dass die technischen Anforderungen nach Artikel 22*a* erfüllt sind.
 
 # 12. Abschnitt: Langzeitsicherung
 
@@ -283,7 +337,7 @@ Dem Gesuch sind beizulegen:
 
 <sup>2</sup> Die Lieferung umfasst entweder eine Datei für das ganze Kantonsgebiet oder mehrere Dateien für je ein Teilgebiet (z.B. Grundbuchkreis).
 
-<sup>3</sup> Die Übermittlung der Dateien erfolgt über eine gesicherte Verbindung mit einem vom Bund zur Verfügung gestellten Computerprogramm sowie einem qualifizierten Signaturzertifikat nach dem Bundesgesetz vom 19. Dezember 2003[^13] über die elektronische Signatur und einem Authentifizierungszertifikat der gleichen Anbieterin.
+<sup>3</sup> Die Übermittlung der Dateien erfolgt über eine gesicherte Verbindung mit einem vom Bund zur Verfügung gestellten Computerprogramm sowie einem qualifizierten Signaturzertifikat nach dem Bundesgesetz vom 19. Dezember 2003[^40] über die elektronische Signatur und einem Authentifizierungszertifikat der gleichen Anbieterin.
 
 <sup>4</sup> Jeder Kanton bestimmt und meldet dem BJ pro Gebietseinheit eine für die Langzeitsicherung verantwortliche Person, welche dem Bund die von ihr signierte Datei übermittelt und mit ihrer Signatur bestätigt, dass es sich um den zu sichernden Datenbestand seines Grundbuchsystems handelt.
 
@@ -301,7 +355,7 @@ Dem Gesuch sind beizulegen:
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-Die Technische Verordnung des EJPD und des VBS vom 6. Juni 2007[^14] über das Grundbuch wird aufgehoben.
+Die Technische Verordnung des EJPD und des VBS vom 6. Juni 2007[^41] über das Grundbuch wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmung
 
@@ -314,6 +368,12 @@ Die Kantone machen bis zum 1. Januar 2014 in ihren Informatiksystemen verfügbar
 
 <sup>2</sup> Das EJPD kann die Fristen in begründeten Fällen verlängern.
 
+###### Art. 26a[^42] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021
+
+<sup>1</sup> In Abweichung von Artikel 8 Absatz 4 muss das obligatorische Teilmodell des Personenidentifikationsregisters nach Artikel 8 Absatz 3 Buchstabe a Ziffer 3 im Zeitpunkt des Inkrafttretens der Änderung vom 10. Dezember 2021 installiert und verfügbar sein.
+
+<sup>2</sup> In Abweichung von Artikel 10 Absatz 5 müssen die Funktionalitäten der GBDBS nach Artikel 10 Absatz 1 Buchstaben e und f im Zeitpunkt des Inkrafttretens der Änderung vom 10. Dezember 2021 installiert und verfügbar sein.
+
 ###### Art. 27 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2013 in Kraft.
@@ -322,37 +382,106 @@ Anhang 1
 
 (Art. 1 Bst. a, 2 Abs. 1 Bst. a und 8)
 
-# Datenmodell für das Grundbuch eGRISDM, in INTERLIS <br>beschrieben
+# Datenmodell für das Grundbuch eGRISDM, in INTERLIS <br>beschrieben[^43]
+
+**Version eGRISDM21**
 
 Anhang 2
 
 (Art. 1 Bst. b, 3 Abs. 1 Bst. a und 9)
 
-# Datenmodell für den Datenaustausch zwischen der amtlichen Vermessung und dem Grundbuch AVGBSDM, in INTERLIS beschrieben
+# Datenmodell für den Datenaustausch zwischen der amtlichen Vermessung und dem Grundbuch AVGBSDM, in INTERLIS beschrieben[^44]
+
+**AVGBSDM05**
 
 Anhang 3
 
-(Art. 1 Bst. c, 2 Abs. 1 Bst. c und 10)
+(Art. 1 Bst. c, 2 Abs. 1 Bst. c und h, 10)
 
-# Schnittstelle für den Bezug und den Austausch <br>von Grundbuchdaten GBDBS, in XML beschrieben
+# Schnittstelle für den Bezug und den Austausch <br>von Grundbuchdaten GBDBS, in XML beschrieben[^45]
+
+**GBDBS 2.1**
 
 Anhang 4
 
 (Art. 1 Bst. g und 2 Abs. 1 Bst. d)
 
-# Kriterienkatalog für die Anerkennung von alternativen<br>Plattformen
+# Kriterienkatalog für die Anerkennung von alternativen<br>Plattformen[^46]
+
+Anhang 5
+
+(Art. 1 Bst. i, 2 Abs. 1 Bst. e, 6 Abs. 4, 8*a* Abs. 1)
+
+# UPI-Schnittstellen (Unique Person Identification)
+
+| Bezeichnung des Schnittstelle | Zugrunde liegende technische Norm[^47] |
+|---|---|
+| «UPI Query Interface» | eCH-0085 |
+| «UPI Compare Interface» | eCH-0086 |
+| «Mutationsmeldungen UPI an Dritte» | eCH-0212 |
+
+Anhang 6
+
+(Art. 1 Bst. m, 2 Abs. 1 Bst. i, 10*a*, 10*b*)
+
+# Schnittstelle, über die der Grundstücksuchdienst die Inhalte des Suchindexes von den kantonalen Systemen erhält[^48]
+
+**Version 1.2**
+
+Anhang 7
+
+(Art. 1 Bst. n, 2 Abs. 1 Bst. j, 22*a*, 22*b*)
+
+# Schnittstelle für Abfragen über den Grundstücksuchdienst[^49]
+
+**Version 1.0.0**
 
 [^1]: SR 210
 [^2]: SR 211.432.1
 [^3]: SR 211.432.2
-[^4]: Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^5]: Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^6]: SR 220
-[^7]: [AS 2011 6265. AS 2013 2347 Art. 20]. Siehe heute: die V des EJPD vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (SR 211.435.11).
-[^8]: SR 220
-[^9]: [AS 2011 6265. AS 2013 2347 Art. 20]. Siehe heute: die V des EJPD vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (SR 211.435.11).
-[^10]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
-[^11]: www.eCH.ch
-[^12]: SR 172.041.1
-[^13]: SR 943.03
-[^14]: [AS 2007 3353]
+[^4]: Fassung gemäss Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^5]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^6]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^7]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^8]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^9]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^10]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^11]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^12]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^13]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^14]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^15]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^16]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^17]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^18]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^19]: Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^20]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^21]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^22]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^23]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^24]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^25]: Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^26]: Fassung gemäss Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^27]: SR 220
+[^28]: Fassung gemäss Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^29]: SR 211.435.11
+[^30]: SR 220
+[^31]: Fassung gemäss Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^32]: SR 211.435.11
+[^33]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^34]: SR 211.435.11
+[^35]: Fassung gemäss Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^36]: [AS 2004 5085; 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
+[^37]: www.eCH.ch
+[^38]: SR 172.041.1
+[^39]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^40]: SR 943.03
+[^41]: [AS 2007 3353]
+[^42]: Eingefügt durch Ziff. I der V des EJPD und des VBS vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 919).
+[^43]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Themen > Wirtschaft > Grundbuch & Schiffsregister konsultiert werden.
+[^44]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Themen > Wirtschaft > Grundbuch & Schiffsregister konsultiert werden.
+[^45]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Themen > Wirtschaft > Grundbuch & Schiffsregister konsultiert werden.
+[^46]: Der Text des Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Themen > Wirtschaft > Grundbuch & Schiffsregister konsultiert werden.
+[^47]: Die Spezifikation kann eingesehen und bezogen werden bei der Zentralen Ausgleichsstelle ZAS, Av. Edmond-Vaucher 18, Postfach 3000, 1211 Genf 2, www.zas.admin.ch > Partner und Institutionen > Unique Person Identification (UPI) > Schnittstelle UPIServices, und beim Verein eCH, Mainaustrasse 30, 8008 Zürich, www.ech.ch.
+[^48]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Themen > Wirtschaft > Grundbuch & Schiffsregister konsultiert werden.
+[^49]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Themen > Wirtschaft > Grundbuch & Schiffsregister konsultiert werden.
