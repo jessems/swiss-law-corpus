@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.11"
 title: "Personalverordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.11/versions/2156/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.11/versions/3407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14818"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalverordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 28.06.2005 (Stand 01.08.2016)
+vom 28.06.2005 (Stand 01.01.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -211,6 +211,12 @@ als Verordnung:[^1]
 
 <sup>1</sup> Dieser Erlass wird nach Genehmigung durch den Kantonsrat[^9] ab 1. September 2007 angewendet.
 
+###### Art. 28\* e) Bekanntgabe der zukünftigen Einstufung
+
+<sup>1</sup> Den Mitarbeitenden werden vor dem 1. September 2023 die Zuordnung ihrer Stelle zur entsprechenden Referenzfunktion, das massgebende Lohnband, die Höhe des Lohns ab 1. September 2023 sowie eine Änderung beim Anspruch auf Weiterbildungsurlaub schriftlich mitgeteilt.
+
+<sup>2</sup> Bestehende Arbeitsverträge sowie Verfügungen, mit denen bestehende Dienstverhältnisse vor Vollzugsbeginn des Nachtrags zur Personalverordnung der Pädagogischen Hochschule des Kantons St.Gallen vom 28. August 2012[^10] begründet wurden, bedürfen keiner Anpassung nach Art. 3 Bst. e der Personalverordnung vom 13. Dezember 2011[^11].
+
 nGS 41–40
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -241,6 +247,7 @@ nGS 41–40
 | Art. 16a | aufgehoben | 2016-086 | 23.08.2016 | 01.08.2016 |
 | Art. 18 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
 | Art. 19 | geändert | 47–119 | 28.08.2012 | 01.09.2012 |
+| Art. 28 | eingefügt | 2022-055 | 25.10.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -270,6 +277,7 @@ nGS 41–40
 | 28.08.2012 | 01.09.2012 | Art. 19 | geändert | 47–119 |
 | 23.08.2016 | 01.08.2016 | Art. 14c | aufgehoben | 2016-086 |
 | 23.08.2016 | 01.08.2016 | Art. 16a | aufgehoben | 2016-086 |
+| 25.10.2022 | 01.01.2023 | Art. 28 | eingefügt | 2022-055 |
 
 [^1]: Vom Kantonsrat genehmigt am 22. Februar 2006; in Vollzug ab 1. September 2007.
 [^2]: Art. 6 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sGS 230.323.
@@ -280,3 +288,5 @@ nGS 41–40
 [^7]: nGS 18–28 (sGS 143.5).
 [^8]: nGS 38–95 (sGS 216.11).
 [^9]: Art. 7 Abs. 2 Bst. d Ziff. 2 GPHSG.
+[^10]: nGS 47-119.
+[^11]: sGS 143.11.
