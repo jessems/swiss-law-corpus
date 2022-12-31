@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.4.11"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/7261/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.4.11/versions/7686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
 
 (IHBUV)
 
-vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -170,11 +170,11 @@ beschliesst:
 | Bevorschussung | Einkommen (1 Erwachsene/r 1 Kind) | Einkommen (1 Erwachsene/r 2 Kinder) | Einkommen (1 Erwachsene/r 3 Kinder) | Einkommen (1 Erwachsene/r 4 Kinder) |
 |---|---|---|---|---|
 | Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG | bis Fr. 4530 | bis Fr. 5310 | bis Fr. 6320 | bis Fr. 7230 |
-| Fr. 820 | bis Fr. 4605 | bis Fr. 5400 | bis Fr. 6425 | bis Fr. 7350 |
-| Fr. 684 | bis Fr. 4680 | bis Fr. 5490 | bis Fr. 6530 | bis Fr. 7470 |
-| Fr. 548 | bis Fr. 4755 | bis Fr. 5580 | bis Fr. 6635 | bis Fr. 7590 |
-| Fr. 412 | bis Fr. 4830 | bis Fr. 5670 | bis Fr. 6740 | bis Fr. 7710 |
-| Fr. 276 | bis Fr. 4905 | bis Fr. 5760 | bis Fr. 6845 | bis Fr. 7830 |
+| Fr. 840 | bis Fr. 4605 | bis Fr. 5400 | bis Fr. 6425 | bis Fr. 7350 |
+| Fr. 700 | bis Fr. 4680 | bis Fr. 5490 | bis Fr. 6530 | bis Fr. 7470 |
+| Fr. 560 | bis Fr. 4755 | bis Fr. 5580 | bis Fr. 6635 | bis Fr. 7590 |
+| Fr. 420 | bis Fr. 4830 | bis Fr. 5670 | bis Fr. 6740 | bis Fr. 7710 |
+| Fr. 280 | bis Fr. 4905 | bis Fr. 5760 | bis Fr. 6845 | bis Fr. 7830 |
 | Fr. 140 | bis Fr. 4990 | bis Fr. 5850 | bis Fr. 6950 | bis Fr. 7950 |
 | Kein Anspruch auf Bevorschussung | ab Fr. 4991 | ab Fr. 5851 | ab Fr. 6951 | ab Fr. 7951 |
 
@@ -191,11 +191,11 @@ beschliesst:
 | Bevorschussung | Einkommen (2 Erwachsene 1 Kind) | Einkommen (2 Erwachsene 2 Kinder) | Einkommen (2 Erwachsene 3 Kinder) | Einkommen (2 Erwachsene 4 Kinder) |
 |---|---|---|---|---|
 | Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG | bis Fr. 5480 | bis Fr. 6230 | bis Fr. 7240 | bis Fr. 8150 |
-| Fr. 820 | bis Fr. 5565 | bis Fr. 6330 | bis Fr. 7360 | bis Fr. 8280 |
-| Fr. 684 | bis Fr. 5650 | bis Fr. 6430 | bis Fr. 7480 | bis Fr. 8410 |
-| Fr. 548 | bis Fr. 5735 | bis Fr. 6530 | bis Fr. 7600 | bis Fr. 8540 |
-| Fr. 412 | bis Fr. 5820 | bis Fr. 6630 | bis Fr. 7720 | bis Fr. 8670 |
-| Fr. 276 | bis Fr. 5905 | bis Fr. 6730 | bis Fr. 7840 | bis Fr. 8800 |
+| Fr. 840 | bis Fr. 5565 | bis Fr. 6330 | bis Fr. 7360 | bis Fr. 8280 |
+| Fr. 700 | bis Fr. 5650 | bis Fr. 6430 | bis Fr. 7480 | bis Fr. 8410 |
+| Fr. 560 | bis Fr. 5735 | bis Fr. 6530 | bis Fr. 7600 | bis Fr. 8540 |
+| Fr. 420 | bis Fr. 5820 | bis Fr. 6630 | bis Fr. 7720 | bis Fr. 8670 |
+| Fr. 280 | bis Fr. 5905 | bis Fr. 6730 | bis Fr. 7840 | bis Fr. 8800 |
 | Fr. 140 | bis Fr. 5990 | bis Fr. 6830 | bis Fr. 7960 | bis Fr. 8930 |
 | Kein Anspruch auf Bevorschussung | ab Fr. 5991 | ab Fr. 6831 | ab Fr. 7961 | ab Fr. 8931 |
 
@@ -214,11 +214,11 @@ beschliesst:
 | Einkommen | Bevorschussung |
 |---|---|
 | bis Fr. 1200 | Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG |
-| bis Fr. 1300 | Fr. 820 |
-| bis Fr. 1400 | Fr. 684 |
-| bis Fr. 1500 | Fr. 548 |
-| bis Fr. 1600 | Fr. 412 |
-| bis Fr. 1700 | Fr. 276 |
+| bis Fr. 1300 | Fr. 840 |
+| bis Fr. 1400 | Fr. 700 |
+| bis Fr. 1500 | Fr. 560 |
+| bis Fr. 1600 | Fr. 420 |
+| bis Fr. 1700 | Fr. 280 |
 | bis Fr. 1800 | Fr. 140 |
 | ab Fr. 1801 | Kein Anspruch auf Bevorschussung |
 
@@ -378,6 +378,21 @@ beschliesst:
 | 31.01.2022 | Art. 12 Abs. 4 | totalrevidiert | 01.01.2022 | 2022_006 |
 | 31.01.2022 | Art. 13 Abs. 1 | geändert | 01.01.2022 | 2022_006 |
 | 31.01.2022 | Art. 13 Abs. 2 | geändert | 01.01.2022 | 2022_006 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 840" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 700" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 560" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 420" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 2, Tabelle, "Fr. 280" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 840" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 700" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 560" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 420" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 4, Tabelle, "Fr. 280" | umbenannt | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
+| 20.12.2022 | Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" / "Bevorschussung" | geändert | 01.01.2023 | 2022_145 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -386,11 +401,26 @@ beschliesst:
 | Erlass | Grunderlass | 14.12.2021 | 01.01.2022 | 2021_184 |
 | Art. 10 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 2 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 840" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 700" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 560" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 420" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 2, Tabelle, "Fr. 280" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
 | Art. 10 Abs. 3 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 4 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 840" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 700" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 560" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 420" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 4, Tabelle, "Fr. 280" | umbenannt | 20.12.2022 | 01.01.2023 | 2022_145 |
 | Art. 10 Abs. 5 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 6 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 10 Abs. 7 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
+| Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" / "Bevorschussung" | geändert | 20.12.2022 | 01.01.2023 | 2022_145 |
 | Art. 11 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 11 Abs. 2 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
 | Art. 11 Abs. 3 | totalrevidiert | 31.01.2022 | 01.01.2022 | 2022_006 |
