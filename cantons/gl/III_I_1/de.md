@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III I/1"
 title: "Anwaltsgesetz des Kantons Glarus"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20I/1/versions/2287/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20I/1/versions/2355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III I/1
 
 Anwaltsgesetz des Kantons Glarus
 
-Vom 05.05.2002 (Stand 01.07.2022)
+Vom 05.05.2002 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -30,6 +30,10 @@ beschliesst:
 ###### Art. 2 Geltungsbereich
 
 <sup>1</sup> Dieses Gesetz gilt für Personen, die über ein Anwaltspatent verfügen und Parteien vor glarnerischen Gerichten vertreten oder im Kanton Glarus mit entsprechender Berufsbezeichnung beratend tätig sind.
+
+###### Art. 2a \* Zugang zu amtlichen Dokumenten
+
+<sup>1</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^1] finden im Aufgabenbereich der Anwaltskommission keine Anwendung.
 
 ###### Art. 3 Berechtigung zur Parteivertretung
 
@@ -88,7 +92,7 @@ beschliesst:
 
 <sup>1</sup> Die Anwaltskommission erteilt das Glarner Anwaltspatent Bewerberinnen und Bewerbern, welche die fachlichen Voraussetzungen im Sinne von Artikel 7 BGFA erfüllen und die glarnerische Anwaltsprüfung bestanden haben.
 
-<sup>2</sup> Die Anwaltskommission bestimmt in einem Reglement[^1] die Einzelheiten der Anwaltsprüfung, welche eine Prüfung über die theoretischen und praktischen Kenntnisse zu umfassen hat, sowie die Modalitäten des für die Zulassung zur Prüfung erforderlichen Praktikums.
+<sup>2</sup> Die Anwaltskommission bestimmt in einem Reglement[^2] die Einzelheiten der Anwaltsprüfung, welche eine Prüfung über die theoretischen und praktischen Kenntnisse zu umfassen hat, sowie die Modalitäten des für die Zulassung zur Prüfung erforderlichen Praktikums.
 
 <sup>3</sup> Das Anwaltspatent erbringt den Nachweis der fachlichen Voraussetzungen im Sinne von Artikel 7 BGFA für die Eintragung im kantonalen Anwaltsregister und berechtigt die Inhaberin oder den Inhaber unter der Berufsbezeichnung «Rechtsanwältin» oder «Rechtsanwalt» oder unter einem gleichwertigen Titel aufzutreten.
 
@@ -124,7 +128,7 @@ beschliesst:
 
 <sup>1</sup> Disziplinarverfahren werden von Amtes wegen oder auf schriftliche Anzeige hin durchgeführt. Die anzeigende Person oder Behörde ist im Disziplinarverfahren nicht Partei.
 
-<sup>2</sup> Soweit sich aus Bundesrecht nichts anderes ergibt, sind die Bestimmungen des Verwaltungsrechtspflegegesetzes[^2] anwendbar.
+<sup>2</sup> Soweit sich aus Bundesrecht nichts anderes ergibt, sind die Bestimmungen des Verwaltungsrechtspflegegesetzes[^3] anwendbar.
 
 <sup>3</sup> Die Beschlüsse der Anwaltskommission sind der betroffenen Anwältin oder dem betroffenen Anwalt sowie den im Bundesrecht vorgesehenen Behörden schriftlich zu eröffnen.
 
@@ -172,7 +176,7 @@ beschliesst:
 
 ###### Art. 21 Gebühren
 
-<sup>1</sup> Für Amtshandlungen, die aufgrund dieses Gesetzes vorzunehmen sind, können nach Massgabe des Verwaltungsrechtspflegegesetzes und der Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^3] sowie des Reglements über die Anwaltsprüfung Gebühren erhoben werden.
+<sup>1</sup> Für Amtshandlungen, die aufgrund dieses Gesetzes vorzunehmen sind, können nach Massgabe des Verwaltungsrechtspflegegesetzes und der Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^4] sowie des Reglements über die Anwaltsprüfung Gebühren erhoben werden.
 
 <sup>2</sup> Die Eintragungen im Anwaltsregister und in der öffentlichen Liste sind kostenlos.
 
@@ -204,13 +208,13 @@ beschliesst:
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Disziplinarfälle werden nach dem bisherigen Recht behandelt. Sofern die Bestimmungen dieses Gesetzes für die Betroffene oder den Betroffenen günstiger sind, gelangen diese zur Anwendung.
 
-###### Art. 27 Änderung bisherigen Rechts[^4]
+###### Art. 27 Änderung bisherigen Rechts[^5]
 
 ###### Art. 28 Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Datum des Inkrafttretens: 1. Juli 2002[^5]
+Datum des Inkrafttretens: 1. Juli 2002[^6]
 
 SBE VIII/4 227
 
@@ -231,12 +235,14 @@ SBE VIII/4 227
 | 02.05.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | SBE XI/6 404 |
 | 02.05.2010 | 01.01.2011 | Art. 18 | aufgehoben | SBE XI/6 421 |
 | 05.09.2021 | 01.07.2022 | Art. 7 Abs. 1, k. | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 2a | eingefügt | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2002 | 01.07.2002 | Erstfassung | SBE VIII/4 227 |
+| Art. 2a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 | Art. 3 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 404 |
 | Art. 5 Abs. 1 | 01.05.2005 | 01.05.2005 | geändert | SBE IX/4 216 |
 | Art. 6 Abs. 4 | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 216 |
@@ -250,8 +256,9 @@ SBE VIII/4 227
 | Art. 19 Abs. 1 | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 101 |
 | Art. 20 Abs. 1 | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 101 |
 
-[^1]: GS III I/3
-[^2]: GS III G/1
-[^3]: GS III G/2
-[^4]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^5]: B des RR vom 11. Juni 2002
+[^1]: GS I F/1
+[^2]: GS III I/3
+[^3]: GS III G/1
+[^4]: GS III G/2
+[^5]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^6]: B des RR vom 11. Juni 2002
