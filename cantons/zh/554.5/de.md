@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.5"
 title: "Hundegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/554.5-067.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/554.5-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22871"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -47,7 +47,7 @@ Dieses Gesetz bezweckt den sicheren und verantwortungsbewussten Umgang mit Hunde
 
 - a. erteilt die nach diesem Gesetz notwendigen Bewilligungen,
 - b. nimmt Meldungen bei Verletzungen und auffälligem Verhalten entgegen,
-- c. kontrolliert auf Grund von Risikobeurteilungen die Hundehaltung,
+- c. kontrolliert aufgrund von Risikobeurteilungen die Hundehaltung,
 - d. nimmt die Ersatzvornahme vor, wenn sich die Halterin oder der Halter weigert, den Hund gemäss Tierseuchenverordnung[^5] kennzeichnen zu lassen,
 - e. trifft die notwendigen Anordnungen gemäss § 18, wenn keine Haftpflichtversicherung gemäss § 6 abgeschlossen werden kann,
 - f. trifft die notwendigen Anordnungen gemäss § 18, wenn sich die Halterin oder der Halter weigert, eine praktische Hundeausbildung gemäss § 7 zu absolvieren,
@@ -131,7 +131,8 @@ Es ist verboten, Hunde mitzuführen oder freizulassen:
 - a. in öffentlich zugänglichen Gebäuden,
 - b. an verkehrsreichen Strassen,
 - c. in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen,
-- d. an Orten, die von den zuständigen Behörden entsprechend signalisiert wurden.
+- d. an Orten, die von den zuständigen Behörden entsprechend signalisiert wurden,
+- e. [^6] im Wald und am Waldrand vom 1. April bis 31. Juli, ausgenommen Jagd-, Rettungs- und Diensthunde beim Einsatz und bei der Ausbildung.
 
 <sup>2</sup> Hunde sind im öffentlich zugänglichen Raum anzuleinen, wenn
 
@@ -159,13 +160,13 @@ Hunde sind so zu beaufsichtigen, dass Dritte nicht durch andauerndes Gebell oder
 
 ###### § 15 Streunende Hunde
 
-Die Polizei fängt streunende Hunde ein und meldet sie der Meldestelle für gefundene Tiere nach Art. 720 a Abs. 2 ZGB[^6].
+Die Polizei fängt streunende Hunde ein und meldet sie der Meldestelle für gefundene Tiere nach Art. 720a Abs. 2 ZGB[^7].
 
 # D. Meldungen, Abklärungen und Massnahmen
 
 ###### § 16 Meldungen bei Verletzungen und auffälligem Verhalten
 
-<sup>1</sup> Die gemäss eidgenössischer Tierschutzverordnung[^7] bestehende Meldepflicht bei erheblichen Verletzungen und Anzeichen eines übermässigen Aggressionsverhaltens gilt über die dort genannten Personenkreise hinaus für Gemeinden, Strafuntersuchungsbehörden, Gerichte, Polizei und für Tierheime, die Verzichts- und Findelhunde weitervermitteln.
+<sup>1</sup> Die gemäss eidgenössischer Tierschutzverordnung[^8] bestehende Meldepflicht bei erheblichen Verletzungen und Anzeichen eines übermässigen Aggressionsverhaltens gilt über die dort genannten Personenkreise hinaus für Gemeinden, Strafuntersuchungsbehörden, Gerichte, Polizei und für Tierheime, die Verzichts- und Findelhunde weitervermitteln.
 
 <sup>2</sup> Die zuständige Stelle nimmt ebenfalls Meldungen von geschädigten Personen und aus der Bevölkerung entgegen.
 
@@ -327,5 +328,6 @@ Das Gesetz über das Halten von Hunden vom 14. März 1971 wird aufgehoben.
 [^3]: ABl 2007, 732.
 [^4]: ABl 2007, 2177.
 [^5]: LS 916.22.
-[^6]: SR 210.
-[^7]: SR 455.1.
+[^6]: Eingefügt durch Jagdgesetz vom 1. Februar 2021 (OS 77, 600; ABl 2018-04-20). In Kraft seit 1. Januar 2023.
+[^7]: SR 210.
+[^8]: SR 455.1.
