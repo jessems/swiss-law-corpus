@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp)"
 short: "LEp"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-fr-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la lutte contre les maladies transmissibles<br>de l’homm
 
 (Loi sur les épidémies, LEp)
 
-du 28 septembre 2012 (Etat le 1<sup>er</sup> juillet 2022)
+du 28 septembre 2012 (État le 1<sup>er</sup> janvier 2023)
 
 *L’Assemblée fédérale de la Confédération suisse,*
 
@@ -646,31 +646,36 @@ Le système d’information sert les tâches suivantes:
 
 <sup>9</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^8]. Les demandes visant à obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier des données inexactes doivent être adressées à l’OFSP.
 
-###### Art. 60a[^9] Système de traçage de proximité pour le coronavirus
+###### Art. 60a[^9] Systèmes de traçage de proximité et de traçage de présence pour le coronavirus SARS-CoV-2
 
-<sup>1</sup> En plus du système d’information visé à l’art. 60, l’OFSP exploite un système de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP). Le système TP enregistre les rapprochements entre les téléphones portables de personnes qui participent au système et les informe si elles ont été potentiellement exposées au coronavirus.
+<sup>1</sup>
 
-<sup>2</sup> Le système TP et les données qu’il traite servent à informer les personnes visées à l’al. 1 et à établir des statistiques concernant le système. Le système TP et les données ne peuvent pas être utilisés à d’autres fins; ils ne peuvent pas en particulier servir aux autorités cantonales à ordonner ou à mettre en œuvre des mesures au sens des art. 33 à 38, ni à la police, aux autorités pénales ou aux services de renseignement.
+L’OFSP exploite les systèmes suivants servant à informer les personnes qui ont été potentiellement exposées au coronavirus SARS-CoV-2:
 
-<sup>3</sup> La participation au système TP est volontaire pour tous. Les autorités, les entreprises et les particuliers ne peuvent pas favoriser ou désavantager une personne en raison de sa participation ou de sa non-participation au système TP; les conventions contraires sont sans effet.
+- a. un système qui enregistre les rapprochements entre les téléphones portables de personnes qui participent au système (système de traçage de proximité);
+- b. un système que peuvent utiliser les personnes lorsqu’elles fréquentent une manifestation ou un établissement afin de saisir leur présence sans indiquer de données personnelles (système de traçage de présence).
 
-<sup>4</sup> Toute personne qui a été informée par le système TP de son exposition potentielle au coronavirus peut, sur présentation du message du système TP, se soumettre gratuitement à un test d’identification du coronavirus et à un test sérologique de mise en évidence des anticorps au coronavirus.
+<sup>2</sup> Les systèmes et les données traitées peuvent être utilisés uniquement pour informer les personnes qui ont été potentiellement exposées au coronavirus SARS-CoV-2 et pour établir des statistiques à cet égard. Ils ne peuvent pas en particulier servir aux autorités cantonales à ordonner ou à mettre en œuvre des mesures au sens des art. 33 à 38, ni à la police, aux autorités pénales ou aux services de renseignement.
+
+<sup>3</sup> La participation aux systèmes est volontaire pour tous. Les autorités, les entreprises et les particuliers ne peuvent pas favoriser ou désavantager une personne en raison de sa participation ou de sa non-participation; les conventions contraires sont sans effet.
+
+<sup>4</sup> Toute personne qui a été informée par un des systèmes de son exposition potentielle au coronavirus SARS-CoV-2 peut, sur présentation du message d’information reçu, se soumettre gratuitement à un test d’identification du coronavirus.
 
 <sup>5</sup>
 
-Le système TP est conçu selon les principes suivants:
+Les systèmes sont conçus selon les principes suivants:
 
-- a. lors du traitement des données, toutes les mesures techniques et organisationnelles appropriées doivent être prises pour éviter que les participants ne puissent être identifiés;
+- a. lors du traitement des données, toutes les mesures techniques et organisationnelles appropriées sont prises pour éviter que les participants puissent être identifiés;
 - b. dans la mesure du possible, les données sont traitées sur des composants décentralisés que les participants installent sur leur téléphone portable; en particulier, les données enregistrées sur le téléphone portable d’un participant concernant d’autres participants sont traitées et enregistrées exclusivement sur ce téléphone;
-- c. seules les données nécessaires au calcul de la distance et du temps de rapprochement et à l’émission des messages d’information sont collectées ou traitées; aucune donnée de géolocalisation n’est collectée ni traitée de quelque façon que ce soit;
+- c. le système de traçage de proximité ne collecte ou ne traite que les données nécessaires au calcul de la distance et du temps de rapprochement ainsi qu’à l’envoi de notifications; en particulier, aucune donnée de géolocalisation n’est saisie;
 - d. les données sont supprimées dès qu’elles ne sont plus nécessaires aux messages d’information;
-- e. le code source et les spécifications techniques de tous les composants du système TP sont publics; les programmes lisibles par une machine doivent avoir été élaborés, de manière avérée, au moyen de ce code source.
+- e. le code source et les spécifications techniques de tous les composants des systèmes sont publics; il doit être possible de prouver que les programmes lisibles par une machine ont été élaborés au moyen de ce code source.
 
 <sup>6</sup> La législation fédérale relative à la protection des données s’applique.
 
-<sup>7</sup> Le Conseil fédéral règle les modalités de l’organisation et de l’exploitation du système TP ainsi que du traitement des données.
+<sup>7</sup> Le Conseil fédéral règle les modalités de l’organisation et de l’exploitation des systèmes ainsi que du traitement des données.
 
-<sup>8</sup> Le Conseil fédéral prévoit l’arrêt du système TP, en particulier la désactivation ou la désinstallation de tous les composants installés sur les téléphones portables, dès que le système TP n’est plus requis ou qu’il ne se révèle pas suffisamment efficace pour lutter contre l’épidémie causée par le coronavirus.
+<sup>8</sup> Il prévoit l’arrêt des systèmes, en particulier la désactivation ou la désinstallation de tous les composants installés sur les téléphones portables, dès que les systèmes ne sont plus requis ou qu’ils ne se révèlent pas suffisamment efficaces pour lutter contre l’épidémie causée par le coronavirus SARS-CoV-2.
 
 ###### Art. 61 Données statistiques
 
@@ -700,9 +705,9 @@ En l’absence de législation assurant un niveau de protection adéquat, il n�
 - c. la communication est indispensable en l’espèce à la protection de la santé publique;
 - d. la communication est nécessaire en l’espèce pour protéger la vie ou l’intégrité corporelle de la personne concernée.
 
-###### Art. 62a[^10] Liaison du système TP avec des systèmes étrangers
+###### Art. 62a[^10] Liaison des systèmes de traçage de proximité et de traçage de présence avec des systèmes étrangers
 
-Le système TP visé à l’art. 60*a* peut être relié à des système étrangers correspondants, pour autant qu’un niveau adéquat de protection de la personnalité soit assuré dans l’État concerné par:
+Les systèmes visés à l’art. 60*a*peuvent être reliés à des systèmes étrangers correspondants, pour autant qu’un niveau adéquat de protection de la personnalité soit assuré dans l’État concerné par:
 
 - a. la législation, ou
 - b. des garanties suffisantes, notamment contractuelles.
@@ -861,7 +866,7 @@ Le Conseil fédéral peut conclure des accords internationaux concernant:
 - c. l’information immédiate en cas de risque de propagation transfrontalière d’une maladie transmissible;
 - d. l’harmonisation des mesures visant à détecter, à surveiller, à prévenir ou à combattre les maladies transmissibles;
 - e. le transport transfrontalier de cadavres;
-- f.[^15] la liaison du système TP visé à l’art. 60*a* avec des systèmes étrangers correspondants.
+- f.[^15] la liaison des systèmes de traçage de proximité et de traçage de présence visés à l’art. 60*a* avec des systèmes étrangers correspondants.
 
 <sup>2</sup> Les services fédéraux compétents coopèrent avec les autorités et les institutions étrangères ainsi qu’avec les organisations internationales.
 
@@ -903,7 +908,7 @@ Est puni d’une amende quiconque, intentionnellement:
 - k. enfreint les dispositions sur l’entrée et la sortie du pays (art. 41);
 - l. enfreint l’obligation de collaborer (art. 43, 47, al. 2, et 48, al. 2);
 - m. enfreint les dispositions sur le transport ainsi que sur l’importation, l’exportation ou le transit de marchandises (art. 45);
-- n.[^18] refuse une prestation destinée à l’usage public à une personne en raison de sa non-participation au système TP (art. 60*a*, al. 3).
+- n.[^18] refuse une prestation destinée à l’usage public à une personne en raison de sa non-participation au système de traçage de proximité ou au système de traçage de présence (art. 60*a*, al. 3).
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une amende de 5000 francs au plus pour les contraventions visées à l’al. 1.
 
@@ -946,20 +951,20 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
 [^2]: FF 2011 291
 [^3]: RS 832.10
 [^4]: RS 0.818.103
-[^5]: Nouvelle teneur selon le ch. 34 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^5]: Nouvelle teneur selon l’annexe ch. 34 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^6]: RS 0.818.103
 [^7]: RS 531
 [^8]: RS 235.1
-[^9]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongé jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
-[^10]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongé jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^9]: Introduit par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
+[^10]: Introduit par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
 [^11]: RS 220
 [^12]: RS 832.10
 [^13]: RS 832.20
 [^14]: RS 833.1
-[^15]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongée jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^15]: Introduite par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
 [^16]: RS 0.818.103
 [^17]: RS 311.0
-[^18]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongée jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^18]: Introduite par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
 [^19]: RS 313.0
 [^20]: [RO 1974 1071; 1985 1992 ch. I 2; 1991 362 ch. II 405; 1997 1155 annexe ch. 5; 2000 1891 ch. III 2; 2001 2790 annexe ch. 6; 2003 4803 annexe ch. 7; 2004 4763 annexe ch. II 3; 2005 2293; 2006 2197 annexe ch. 95, 4137; 2008 3437 ch. II 34; 2012 7281].
 [^21]: [RS 4 377; RO 1964 961 ch. IV let. a; 1974 1071 art. 37; 1985 1992 ch. I 3; 1991 362 ch. II 406; 2006 2197 annexe ch. 96.]
