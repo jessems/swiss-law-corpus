@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200859/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Verordnung
 über den Justizvollzug (Justizvollzugsverordnung, JVV)
-vom 22.08.2018 (Stand 01.04.2021)
+vom 22.08.2018 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 3, Artikel 10 Absatz 3, Artikel 11 Absatz 2, Artikel
 16 Absatz 6, Artikel 23 Absatz 3 und Artikel 65 Absatz 1 des Gesetzes vom 23.
-Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG) 1) sowie Artikel
+Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG)1) sowie Artikel
 12e des Einführungsgesetzes vom 20. Januar 2009 zum Ausländer- und zum
 Asylgesetz (EG AuG und AsylG)2),
 auf Antrag der Polizei- und Militärdirektion,
@@ -29,8 +29,7 @@ beschliesst:
 1 Organisation und Aufgaben
 1.1 Behörden des Justizvollzugs
 1.1.1 Zuständige Stellen der Sicherheitsdirektion *
-Art. 1
-Amt für Justizvollzug (AJV)
+Art. 1 Amt für Justizvollzug (AJV)
 1
 Das Amt für Justizvollzug (AJV) ist die für den Justizvollzug zuständige Stelle
 der Sicherheitsdirektion. Artikel 2 bleibt vorbehalten. *
@@ -38,8 +37,7 @@ der Sicherheitsdirektion. Artikel 2 bleibt vorbehalten. *
 
 Es erlässt ein Organisationsreglement.
 
-Art. 2
-Amt für Bevölkerungsdienste (ABEV) *
+Art. 2 Amt für Bevölkerungsdienste (ABEV) *
 1
 Der Migrationsdienst (MIDI) des Amts für Bevölkerungsdienste (ABEV) ist die
 zuständige Stelle der Sicherheitsdirektion für den Vollzug der strafrechtlichen
@@ -71,8 +69,7 @@ b
 
 1.2 Vollzugseinrichtungen
 1.2.1 Im Allgemeinen
-Art. 4
-Hausordnung
+Art. 4 Hausordnung
 1
 Jede Vollzugseinrichtung verfügt über eine Hausordnung.
 2
@@ -83,8 +80,7 @@ des Vollzugs.
 
 Die Hausordnungen der Gefängnisse und der Justizvollzugsanstalten (JVA)
 sind durch die Vorsteherin oder den Vorsteher des AJV zu genehmigen.
-Art. 5
-Beratende Gremien
+Art. 5 Beratende Gremien
 1
 Die Leitungen der Vollzugseinrichtungen können mit Zustimmung der Vorsteherin oder des Vorstehers des AJV Gremien einsetzen, die sie in konzeptionellen, betrieblichen, personellen, finanziellen und baulichen Fragen beraten.
 2
@@ -97,9 +93,9 @@ Die beratenden Gremien können mit den Eingewiesenen und dem Vollzugspersonal Ge
 
 Die Mitglieder der beratenden Gremien werden gemäss der Verordnung vom
 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder
-staatlicher Kommissionen1) entschädigt.
+staatlicher Kommissionen4) entschädigt.
 
-1)
+4)
 
 BSG 152.256
 
@@ -114,8 +110,7 @@ Der Kanton Bern verfügt über die Regionalgefängnisse Bern, Biel, Burgdorf,
 Moutier und Thun.
 
 1.2.3 Justizvollzugsanstalten
-Art. 7
-JVA Hindelbank
+Art. 7 JVA Hindelbank
 1
 Die JVA Hindelbank dient dem Vollzug von
 a
@@ -130,8 +125,7 @@ d
 Verwahrungen.
 2
 Sie nimmt nur weibliche Erwachsene auf.
-Art. 8
-JVA St. Johannsen
+Art. 8 JVA St. Johannsen
 1
 Die JVA St. Johannsen dient dem Vollzug von
 a
@@ -144,8 +138,7 @@ c
 Verwahrungen.
 2
 Sie nimmt nur männliche Erwachsene auf.
-Art. 9
-JVA Thorberg
+Art. 9 JVA Thorberg
 1
 Die JVA Thorberg dient dem Vollzug von
 a
@@ -160,8 +153,7 @@ d
 Verwahrungen.
 2
 Sie nimmt nur männliche Erwachsene auf.
-Art. 10
-JVA Witzwil
+Art. 10 JVA Witzwil
 1
 Die JVA Witzwil dient dem Vollzug von
 a
@@ -187,16 +179,15 @@ Art. 11
 Das Jugendheim Lory dient dem Vollzug von
 a
 
-freiheitsentziehenden strafrechtlichen Schutzmassnahmen und Freiheitsentzügen nach dem Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)1),
+freiheitsentziehenden strafrechtlichen Schutzmassnahmen und Freiheitsentzügen nach dem Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)5),
 b
 Kindesschutzmassnahmen nach dem Schweizerischen Zivilgesetzbuch
-vom 10. Dezember 1907 (ZGB)2).
+vom 10. Dezember 1907 (ZGB)6).
 2
 Es nimmt nur weibliche Jugendliche auf.
 
 1.2.5 Weitere Vollzugseinrichtungen
-Art. 12
-Anwendbares Recht
+Art. 12 Anwendbares Recht
 1
 Die weiteren Vollzugseinrichtungen haben das Bundesrecht und das kantonale Recht zu beachten.
 2
@@ -206,8 +197,7 @@ Die Durchführung und Ausgestaltung des Vollzugs erfolgt nach den Vorschriften d
 
 Die Bestimmungen zu den privaten Einrichtungen gemäss den Artikeln 14
 und 16 JVG bleiben vorbehalten.
-Art. 13
-Bewachungsstation am Inselspital (Bewa)
+Art. 13 Bewachungsstation am Inselspital (Bewa)
 1
 Die Bewachungsstation am Inselspital (Bewa) dient der Unterbringung und
 Versorgung von somatisch oder psychisch kranken Eingewiesenen, die aus Sicherheitsgründen nicht in ein anderes Spital eingewiesen werden können.
@@ -216,8 +206,8 @@ Versorgung von somatisch oder psychisch kranken Eingewiesenen, die aus Sicherhei
 Die ärztliche Leitung der Universitätsklinik für Allgemeine Innere Medizin des
 Inselspitals ist für die medizinische Versorgung der Eingewiesenen und die Koordination der Zusammenarbeit mit anderen Stellen im medizinischen Bereich
 zuständig.
-1)
-2)
+5)
+6)
 
 SR 311.1
 SR 210
@@ -232,8 +222,7 @@ Das AJV ist für die Sicherheit zuständig.
 1.3.1 Bewilligung an private Einrichtungen zum Vollzug von
 Freiheitsstrafen und freiheitsentziehenden strafrechtlichen
 Massnahmen an Erwachsenen
-Art. 14
-Verfahren
+Art. 14 Verfahren
 1
 Die privaten Einrichtungen haben ein Gesuch für eine Bewilligung zum
 Vollzug von Freiheitsstrafen und freiheitsentziehenden strafrechtlichen Massnahmen an Erwachsenen gemäss Artikel 14 Absatz 1 JVG beim AJV einzureichen.
@@ -257,8 +246,7 @@ g
 die Bestätigung der Kenntnisnahme des Gesuchs durch die Standortgemeinde.
 3
 Die Sicherheitsdirektion entscheidet über das Gesuch. *
-Art. 15
-Aufsicht
+Art. 15 Aufsicht
 1
 Das AJV übt die Aufsicht über den Vollzug von Freiheitsstrafen und freiheitsentziehenden strafrechtlichen Massnahmen an Erwachsenen in den privaten
 Einrichtungen aus und informiert die Sicherheitsdirektion periodisch und im Ereignisfall. *
@@ -275,8 +263,7 @@ Es veröffentlicht eine Liste der privaten Einrichtungen.
 
 6
 
-Art. 16
-Dauer, Entzug und Widerruf
+Art. 16 Dauer, Entzug und Widerruf
 1
 Eine Bewilligung zum Vollzug von Freiheitsstrafen und freiheitsentziehenden
 strafrechtlichen Massnahmen an Erwachsenen wird auf unbestimmte Zeit erteilt.
@@ -298,8 +285,7 @@ Sie widerruft eine Bewilligung, wenn sich herausstellt, dass die gesetzlichen
 Voraussetzungen für die Erteilung nicht erfüllt waren.
 
 1.3.2 Betriebsbewilligung an private Einrichtungen
-Art. 17
-Verfahren
+Art. 17 Verfahren
 1
 Die privaten Einrichtungen haben ein Gesuch für eine Betriebsbewilligung gemäss Artikel 14 Absatz 2 JVG beim AJV einzureichen.
 2
@@ -310,8 +296,7 @@ nach der Sozialhilfegesetzgebung enthalten.
 
 Die Sicherheitsdirektion entscheidet über das Gesuch. *
 
-Art. 18
-Aufsicht
+Art. 18 Aufsicht
 1
 Das AJV übt die Aufsicht über den Betrieb in den privaten Einrichtungen sinngemäss nach der Sozialhilfegesetzgebung aus und informiert die Sicherheitsdirektion periodisch und im Ereignisfall. *
 2
@@ -321,8 +306,7 @@ und die Bewilligungsauflagen eingehalten werden, Berichte einholen und
 Kontrollen durch Fachpersonen anordnen.
 
 1.3.3 Private Personen
-Art. 19
-Freiwillige Mitarbeiterinnen und Mitarbeiter
+Art. 19 Freiwillige Mitarbeiterinnen und Mitarbeiter
 1
 Das AJV arbeitet mit einer genügenden Anzahl von geeigneten freiwilligen
 Mitarbeiterinnen und Mitarbeitern zusammen.
@@ -344,8 +328,7 @@ Betreuung sowie zur Pflege und zum Aufbau von Beziehungen zur Aussenwelt.
 
 Sie leisten diese Arbeit ehrenamtlich, wobei ihnen die Auslagen durch das
 AJV ersetzt werden.
-Art. 20
-Aufsicht
+Art. 20 Aufsicht
 1
 Die beiziehende Stelle übt die Aufsicht über die privaten Personen aus.
 
@@ -353,17 +336,14 @@ Die beiziehende Stelle übt die Aufsicht über die privaten Personen aus.
 2.1 Freiheitsstrafen und freiheitsentziehende strafrechtliche
 Massnahmen
 2.1.1 Vollzugsverfahren
-Art. 21
-Vorzeitiger Straf- und Massnahmenvollzug
+Art. 21 Vorzeitiger Straf- und Massnahmenvollzug
 1
 Bewilligt die Strafbehörde den vorzeitigen Straf- und Massnahmenvollzug,
 teilt sie dies den BVD unverzüglich mit.
 2
 
 Die BVD verfügen den Zeitpunkt des Antritts und den Vollzugsort des vorzeitigen Straf- und Massnahmenvollzugs.
-Art. 22
-
-Mitteilung und Übermittlung des Strafentscheids und der Strafakten
+Art. 22 Mitteilung und Übermittlung des Strafentscheids und der Strafakten
 1
 Die Strafbehörde teilt den BVD den Strafentscheid innert zehn Tagen nach
 Eintritt der Rechtskraft mit.
@@ -384,17 +364,15 @@ Sie stellt den BVD die Strafakten im erforderlichen Umfang zu.
 
 8
 
-Art. 23
-Vollzugszeitpunkt
+Art. 23 Vollzugszeitpunkt
 1
 Freiheitsstrafen und freiheitsentziehende strafrechtliche Massnahmen sind in
 der Regel spätestens innert sechs Monaten nach Eintritt der Rechtskraft anzutreten.
 2
 
-Die Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)1) zum sofortigen Vollzugsantritt bleiben
+Die Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)7) zum sofortigen Vollzugsantritt bleiben
 vorbehalten.
-Art. 24
-Einweisung
+Art. 24 Einweisung
 1
 Die BVD weisen die verurteilte Person mit Einweisungsverfügung in den
 Vollzug einer Freiheitsstrafe oder einer strafrechtlichen Massnahme ein.
@@ -421,8 +399,7 @@ Die BVD bestimmen den Vollzugsort.
 
 Befindet sich die verurteilte Person in Freiheit, geht der Einweisungsverfügung in der Regel eine Aufgebotsverfügung zum Antritt der Freiheitsstrafe oder
 der strafrechtlichen Massnahme voraus.
-Art. 25
-Verlegung
+Art. 25 Verlegung
 1
 Das AJV ist zuständig für den Transport bei Verlegungen von einer Vollzugseinrichtung des AJV in eine andere Vollzugseinrichtung des Kantons Bern bei
 Einweisungen durch Behörden des Kantons Bern.
@@ -434,7 +411,7 @@ Es kann den Transport gemäss Absatz 1 bei Einweisungen durch eine Behörde eine
 Bei Bedarf können die Kantonspolizei und die Rettungsdienste beigezogen
 werden.
 
-1)
+7)
 
 SR 312.0
 
@@ -442,9 +419,7 @@ SR 312.0
 
 341.11
 
-Art. 26
-
-Besondere Vollzugsformen
+Art. 26 Besondere Vollzugsformen
 1. Verfahren
 1
 Die verurteilte Person kann innert 14 Tagen seit Erhalt der Aufgebotsverfügung bei den BVD ein schriftliches Gesuch um Anordnung der folgenden besonderen Vollzugsformen einreichen:
@@ -466,8 +441,7 @@ einer anderen besonderen Vollzugsform stellen.
 4
 
 Die BVD entscheiden über das Gesuch und legen bei Gutheissung in der Verfügung die Bedingungen fest.
-Art. 27
-2. Halbgefangenschaft
+Art. 27 2. Halbgefangenschaft
 1
 Halbgefangenschaft kann angeordnet werden, wenn
 a
@@ -496,8 +470,7 @@ einer Aus- und Weiterbildung verfügen.
 
 10
 
-Art. 28
-3. Gemeinnützige Arbeit
+Art. 28 3. Gemeinnützige Arbeit
 1
 Gemeinnützige Arbeit kann angeordnet werden, wenn
 a
@@ -520,8 +493,7 @@ missbraucht.
 2
 Ausländische Staatsangehörige müssen über ein Aufenthaltsrecht in der
 Schweiz verfügen.
-Art. 29
-4. Electronic Monitoring
+Art. 29 4. Electronic Monitoring
 1
 Electronic Monitoring kann angeordnet werden, wenn
 a
@@ -559,8 +531,7 @@ Haus- und Erziehungsarbeit ist der Arbeit grundsätzlich gleichgestellt.
 Ausländische Staatsangehörige müssen über ein Aufenthaltsrecht in der
 Schweiz und über eine Zulassung zur Ausübung einer Erwerbstätigkeit oder zu
 einer Aus- und Weiterbildung verfügen.
-Art. 30
-5. Rechtshilfe
+Art. 30 5. Rechtshilfe
 1
 Die BVD können im Rahmen der Rechtshilfe
 a
@@ -586,8 +557,7 @@ Dies erfolgt unter Beachtung der Vollzugsgrundsätze durch einen risikoorientier
 Die eingewiesene Person hat bei der Erreichung der Vollzugsziele aktiv mitzuwirken.
 
 2.1.3 Eintritt und Unterkunft
-Art. 32
-Eintritt
+Art. 32 Eintritt
 1
 Die eingewiesene Person erhält nach ihrem Eintritt in die Vollzugseinrichtung
 Gelegenheit zum Gespräch mit der Leitung der Vollzugseinrichtung oder dem
@@ -607,8 +577,7 @@ Fremdsprachigen Eingewiesenen ist wenn immer möglich ein Merkblatt abzugeben, i
 4
 
 Die Vollzugseinrichtung klärt die Lebensverhältnisse, den Gesundheitszustand und die Bedürfnisse der eingewiesenen Person ab.
-Art. 33
-Unterkunft
+Art. 33 Unterkunft
 1
 Der eingewiesenen Person wird in der Regel eine Einzelzelle zugewiesen.
 2
@@ -621,12 +590,10 @@ erfordern.
 Die eingewiesene Person darf die Unterkunft im Rahmen der Vollzugsvorschriften in angemessener Weise mit eigenen Sachen ausstatten, wobei Sicherheit und Ordnung sowie der Vollzugszweck gewährleistet bleiben müssen.
 
 2.1.4 Vollzugsplanung
-Art. 34
-Vollzugsplanung
+Art. 34 Vollzugsplanung
 1
 Die BVD steuern und koordinieren die Planung des Vollzugs.
-Art. 35
-Vollzugsplan
+Art. 35 Vollzugsplan
 1
 Dauert der voraussichtliche Aufenthalt in der Vollzugseinrichtung länger als
 sechs Monate, erstellt die Vollzugseinrichtung unter Einbezug der eingewiesenen Person und unter Berücksichtigung der Vollzugsplanung einen Vollzugsplan.
@@ -660,8 +627,7 @@ Die Vollzugseinrichtung bringt den Vollzugsplan den BVD zur Kenntnis.
 341.11
 
 2.1.5 Vollzugsstufen und Entlassung
-Art. 36
-Im Allgemeinen
+Art. 36 Im Allgemeinen
 1
 Die BVD können zur Erreichung der Vollzugsziele und zur schrittweisen Wiedereingliederung der eingewiesenen Person in die Gesellschaft folgende
 Vollzugsstufen anordnen:
@@ -686,20 +652,16 @@ Sie können mit der Anordnung einer Vollzugsstufe Auflagen verbinden.
 
 Sie können Vollzugsstufen widerrufen, wenn sich die eingewiesene Person
 nicht bewährt.
-Art. 37
-Einzelhaft
+Art. 37 Einzelhaft
 1
 In Einzelhaft verbringt die eingewiesene Person die Arbeits-, Ruhe- und Freizeit getrennt von den anderen Eingewiesenen in der Vollzugseinrichtung.
-Art. 38
-Geschlossener und offener Normalvollzug
+Art. 38 Geschlossener und offener Normalvollzug
 1
 Im Normalvollzug verbringt die eingewiesene Person die Arbeits-, Ruhe- und
 Freizeit in der Regel in der Vollzugseinrichtung.
 2
 
-Der geschlossene Normalvollzug wird in einer geschlossenen Vollzugseinrichtung oder in einer geschlossenen Abteilung einer offenen Vollzugseinrichtung
-vollzogen, die über besondere Sicherheitsvorkehrungen organisatorischer,
-baulicher und personeller Art verfügt.
+Der geschlossene Normalvollzug wird in einer geschlossenen Vollzugseinrichtung oder in einer geschlossenen Abteilung einer offenen Vollzugseinrichtung vollzogen, die über besondere Sicherheitsvorkehrungen organisatorischer, baulicher und personeller Art verfügt.
 3
 
 Der offene Normalvollzug wird in einer offenen Vollzugseinrichtung vollzogen,
@@ -707,8 +669,7 @@ die über geringere Sicherheitsvorkehrungen verfügt.
 4
 
 Die Vollzugseinrichtung kann im Normalvollzug weitere Zwischenstufen vorsehen, insbesondere die Unterbringung in einer Abteilung mit erhöhter Sicherheit, die externe Beschäftigung und das Wohnexternat.
-Art. 39
-Arbeitsexternat
+Art. 39 Arbeitsexternat
 1
 Im Arbeitsexternat arbeitet die eingewiesene Person ausserhalb der Vollzugseinrichtung und verbringt die Ruhe- und Freizeit in der Vollzugseinrichtung.
 
@@ -728,13 +689,11 @@ der Hälfte der Dauer der Sanktion angeordnet werden.
 
 Bei teilbedingten Freiheitsstrafen kann das Arbeitsexternat frühestens nach
 der Hälfe der Dauer des unbedingten Teils angeordnet werden.
-Art. 40
-Wohn- und Arbeitsexternat
+Art. 40 Wohn- und Arbeitsexternat
 1
 Im Wohn- und Arbeitsexternat wohnt und arbeitet die eingewiesene Person
 ausserhalb der Vollzugseinrichtung.
-Art. 41
-Electronic Monitoring
+Art. 41 Electronic Monitoring
 1
 Electronic Monitoring kann anstelle des Arbeitsexternats oder des Wohn- und
 Arbeitsexternats angeordnet werden.
@@ -750,8 +709,7 @@ Grundsätze gemäss Artikel 101,
 Pflichten der eingewiesenen Person gemäss Artikel 103.
 3
 Die BVD können der eingewiesenen Person an arbeitsfreien, aus- und weiterbildungsfreien und beschäftigungsfreien Tagen höchstens 48 Stunden pro Woche freie Zeit ausserhalb der Unterkunft gewähren.
-Art. 42
-Bedingte Entlassung
+Art. 42 Bedingte Entlassung
 1
 Sind die Voraussetzungen nach den Bestimmungen des StGB erfüllt, wird die
 eingewiesene Person bedingt aus der Freiheitsstrafe oder der freiheitsentziehenden strafrechtlichen Massnahme entlassen.
@@ -767,8 +725,7 @@ Sie ordnen in der Regel für die Dauer der Probezeit Bewährungshilfe an.
 
 Sie können der eingewiesenen Person Weisungen erteilen.
 
-Art. 43
-Definitive Entlassung
+Art. 43 Definitive Entlassung
 1
 Die Entlassung erfolgt definitiv
 a
@@ -787,13 +744,14 @@ bei Massnahmen mit dem Eintreten der Voraussetzungen gemäss dem
 StGB.
 
 2.1.6 Vermögenswerte
-Art. 44
-Grundsätze
+Art. 44 Grundsätze
 1
-Die Vollzugseinrichtung führt für jede eingewiesene Person ein Freikonto, ein
-Zweckkonto und ein Sperrkonto.
+Die Vollzugseinrichtung führt für jede eingewiesene Person *
+a * ein Freikonto,
+b * ein Zweckkonto (Sperrkonto 1),
+c * ein Sperrkonto (Sperrkonto 2),
+d * bei Bedarf ein Wiedergutmachungskonto (Sperrkonto 3).
 2
-
 Sie erstellt in der Regel zusammen mit der eingewiesenen Person ein Budget, wobei sie sich an den Vorgaben der Sozialhilfegesetzgebung orientiert.
 3
 
@@ -802,8 +760,7 @@ der eingewiesenen Person ein Budget.
 4
 
 Das AJV regelt die Einzelheiten zu den Konten unter Berücksichtigung der Artikel 45 bis 48.
-Art. 45
-Freikonto
+Art. 45 Freikonto
 1
 Das Freikonto dient der Deckung der persönlichen Auslagen, insbesondere
 für Aufwendungen für den täglichen Bedarf.
@@ -823,36 +780,45 @@ der Erlös aus der Verwertung von Wertsachen und Gegenständen gemäss Artikel 2
 3
 Die Leitung der Vollzugseinrichtung kann Höchstbeträge festlegen und die
 Restbeträge auf dem Zweckkonto gutschreiben.
-Art. 46
-Zweckkonto
+Art. 46 Zweckkonto (Sperrkonto 1) *
 1
 Das Zweckkonto dient der Deckung der persönlichen Auslagen.
 2
 
 a
-b
-
-c
 
 Auf dem Zweckkonto werden insbesondere gutgeschrieben:
 nicht deklariertes Bargeld, das während des Vollzugs aufgefunden wird,
-Beiträge aus der Alters- und Hinterlassenenversicherung und der Invalidenversicherung sowie Guthaben der Pensionskasse, wenn diese ausnahmsweise nicht auf ein Bankkonto der eingewiesenen Person überwiesen werden können,
-Taggelder aus der Unfallversicherung und der Krankenversicherung.
 
 341.11
 
 16
 
-3
+b
 
+Beiträge aus der Alters- und Hinterlassenenversicherung und der Invalidenversicherung sowie Guthaben der Pensionskasse, wenn diese ausnahmsweise nicht auf ein Bankkonto der eingewiesenen Person überwiesen werden können,
+c
+Taggelder aus der Unfallversicherung und der Krankenversicherung.
+3
 Die Vollzugseinrichtung kann Belastungen des Zweckkontos während des
 Vollzugs veranlassen oder auf Antrag der eingewiesenen Person bewilligen.
-Art. 47
-Sperrkonto
+Art. 47 Sperrkonto (Sperrkonto 2) *
 1
 Das Sperrkonto dient der Bildung einer Rücklage für die Zeit nach der Entlassung.
-Art. 48
-Austritt und Entlassung
+2
+
+Die Leitung der Vollzugseinrichtung kann Belastungen des Sperrkontos bei
+nicht ausreichenden Guthaben auf dem Freikonto und dem Zweckkonto auf
+Antrag der eingewiesenen Person bewilligen, wenn *
+a
+b
+
+ein direkter Zusammenhang zur Entlassungsvorbereitung besteht oder
+im Zeitpunkt des Antrags keine realistische Vollzugsöffnungsperspektive
+besteht und auf dem Sperrkonto ein Restbetrag mindestens in der Höhe
+des Vermögensfreibetrags nach den Vorgaben der Sozialhilfegesetzgebung verbleibt.
+
+Art. 48 Austritt und Entlassung
 1
 Beim Austritt aus einer Vollzugseinrichtung erhält die eingewiesene Person
 eine Abrechnung ihrer Konten.
@@ -866,8 +832,7 @@ oder einer geeigneten Stelle, wie namentlich die für die Gewährung von Sozialh
 Barauszahlungen erfolgen gegen Quittung.
 
 2.1.7 Gegenstände
-Art. 49
-Grundsätze
+Art. 49 Grundsätze
 1
 Die Leitung der Vollzugseinrichtung legt fest, welche Gegenstände der eingewiesenen Person aus Gründen der Sicherheit, Ruhe und Ordnung sowie der
 Gesundheit und Hygiene abgenommen werden.
@@ -875,6 +840,11 @@ Gesundheit und Hygiene abgenommen werden.
 
 Nicht zulässige Gegenstände werden durch die Vollzugseinrichtung aufbewahrt, vernichtet oder auf Kosten der eingewiesenen Person eingelagert oder
 versendet.
+
+17
+
+341.11
+
 3
 
 Für nicht abgenommene Gegenstände ist die eingewiesene Person selbst
@@ -883,20 +853,13 @@ verantwortlich.
 
 Die Vollzugseinrichtung sorgt dafür, dass die Eingewiesenen Gegenstände
 des täglichen Bedarfs einkaufen können.
-Art. 50
-Austritt
+Art. 50 Austritt
 1
 Wertsachen einer eingewiesenen Person, die sie beim Austritt aus einer Vollzugseinrichtung zurücklässt, werden nach Ablauf von fünf Jahren und die übrigen Gegenstände ein Jahr nach dem Austritt verwertet.
 2
 
 Der Erlös wird einem Fonds zur Unterstützung von Opfern und ihren Angehörigen oder von Eingewiesenen überwiesen.
-
-17
-
-341.11
-
-Art. 51
-Haftung
+Art. 51 Haftung
 1
 Die eingewiesene Person haftet für schuldhafte Beschädigungen, die über die
 ordentliche Abnützung hinausgehen.
@@ -908,13 +871,11 @@ Zur Schadensdeckung kann auf das Freikonto und das Zweckkonto zurückgegriffen w
 Die disziplinarische oder strafrechtliche Verfolgung vorsätzlicher Sachbeschädigungen bleibt vorbehalten.
 
 2.1.8 Arbeit und Aus- und Weiterbildung
-Art. 52
-Arbeit
+Art. 52 Arbeit
 1
 Bei der Arbeitszuweisung wird auf den gesundheitlichen Zustand und so weit
 als möglich auf die Fähigkeiten, die Ausbildung und die Neigungen der eingewiesenen Person Rücksicht genommen.
-Art. 53
-Aus- und Weiterbildung
+Art. 53 Aus- und Weiterbildung
 1
 Bei entsprechender Eignung und Motivation wird der eingewiesenen Person
 nach Möglichkeit Gelegenheit zu einer ihren Fähigkeiten entsprechenden Ausund Weiterbildung gegeben.
@@ -928,14 +889,18 @@ Arbeitszeit angerechnet wird.
 4
 
 Sie fördert Anlehren und Lehren sowie weitere schulische Aus- und Weiterbildungen der Eingewiesenen durch interne Kurse und Fernkurse.
+
+341.11
+
+18
+
 5
 
 Eingewiesenen im offenen Normalvollzug kann gestattet werden, ausserhalb
 der Vollzugseinrichtung an einer Aus- und Weiterbildung teilzunehmen.
 
 2.1.9 Arbeitsentgelt und Vergütung bei Aus- und Weiterbildung
-Art. 54
-Grundsätze
+Art. 54 Grundsätze
 1
 Die eingewiesene Person erhält ein von ihrer Arbeitsleistung abhängiges und
 den Umständen angepasstes Entgelt.
@@ -944,17 +909,14 @@ den Umständen angepasstes Entgelt.
 Die Höhe des Arbeitsentgelts in den Vollzugseinrichtungen bestimmt sich
 nach dem von der Konferenz des Strafvollzugskonkordats der Nordwest- und
 Innerschweiz periodisch festgelegten mittleren Ansatz.
-
-341.11
-
-18
-
 3
 
-Vom Arbeitsentgelt werden 50 Franken pro Vollzugsmonat auf dem Sperrkonto und der restliche Teil auf dem Zweckkonto und dem Freikonto gutgeschrieben, wobei mindestens 20 Prozent auf dem Zweckkonto und mindestens 60
-Prozent auf dem Freikonto gutzuschreiben sind.
-Art. 55
-Bewertung der Arbeitsleistung
+Vom Arbeitsentgelt werden pro Vollzugsmonat gutgeschrieben: *
+
+a * mindestens 50 und höchstens 75 Prozent auf dem Freikonto,
+b * mindestens 15 und höchstens 40 Prozent auf dem Zweckkonto,
+c * mindestens 10 Prozent auf dem Sperrkonto.
+Art. 55 Bewertung der Arbeitsleistung
 1
 Bei der Bewertung der Arbeitsleistung ist den individuellen Möglichkeiten der
 eingewiesenen Person Rechnung zu tragen.
@@ -962,38 +924,35 @@ eingewiesenen Person Rechnung zu tragen.
 
 Die Arbeitsverantwortlichen führen mit der eingewiesenen Person in der Regel monatlich ein Einzelgespräch, bei dem die Arbeitsleistungen besprochen
 und bewertet werden.
-Art. 56
-Umfang des Anspruchs auf Arbeitsentgelt
+Art. 56 Umfang des Anspruchs auf Arbeitsentgelt
 1
 Die eingewiesene Person hat vollen Anspruch auf das Arbeitsentgelt bei amtlichen Besuchen, Gerichtsterminen, Therapiesitzungen, Arztbesuchen, Ausund Weiterbildungen sowie Besuchen von im Anwaltsregister registrierten Anwältinnen und Anwälten, die während den ordentlichen Arbeitszeiten stattfinden.
 2
 
-Sie hat Anspruch auf ein reduziertes Arbeitsentgelt, das mindestens der Hälfte des mittleren Ansatzes entspricht, bei Krankheit, Unfall, unverschuldeter
-Arbeitsunfähigkeit und fehlender Arbeitsmöglichkeit.
+Sie hat Anspruch auf ein reduziertes Arbeitsentgelt, das mindestens der Hälfte des mittleren Ansatzes entspricht, bei Krankheit ab dem dritten Tag, Unfall,
+unverschuldeter Arbeitsunfähigkeit und fehlender Arbeitsmöglichkeit. *
 3
 
 Sie hat keinen Anspruch auf Arbeitsentgelt bei Arbeitsverweigerung, Arrest,
 Ausgang und Urlaub, privaten Besuchen, einer Entweichung, verschuldeter
 Arbeitsunfähigkeit und an gesetzlichen Feiertagen.
-4
-
-Sie erhält für angeordnete Arbeiten, die sie während Sonntagen sowie gesetzlichen Feiertagen verrichtet, und für angeordnete Überstunden besondere
-Zulagen, die von der Leitung der Vollzugseinrichtung festgelegt werden.
-Art. 57
-Vergütung bei Aus- und Weiterbildung
-1
-Die Bestimmungen dieses Unterabschnitts gelten sinngemäss für die Vergütung bei einer Aus- und Weiterbildung.
-
-2.1.10 Wiedergutmachung
-Art. 58
-Grundsätze
-1
-Die eingewiesene Person kann auf freiwilliger Basis Wiedergutmachung leisten. Die gerichtlich angeordnete Wiedergutmachung bleibt vorbehalten.
 
 19
 
 341.11
 
+4
+
+Sie erhält für angeordnete Arbeiten, die sie während Sonntagen sowie gesetzlichen Feiertagen verrichtet, und für angeordnete Überstunden besondere
+Zulagen, die von der Leitung der Vollzugseinrichtung festgelegt werden.
+Art. 57 Vergütung bei Aus- und Weiterbildung
+1
+Die Bestimmungen dieses Unterabschnitts gelten sinngemäss für die Vergütung bei einer Aus- und Weiterbildung.
+
+2.1.10 Wiedergutmachung
+Art. 58 Grundsätze
+1
+Die eingewiesene Person kann auf freiwilliger Basis Wiedergutmachung leisten. Die gerichtlich angeordnete Wiedergutmachung bleibt vorbehalten.
 2
 
 Fachpersonal begleitet die eingewiesene Person bei der Wiedergutmachung
@@ -1002,8 +961,7 @@ und arbeitet mit ihr die Tat auf.
 
 Die Wiedergutmachung hat die Bedürfnisse der Opfer und die finanziellen
 und psychischen Möglichkeiten der eingewiesenen Person zu berücksichtigen.
-Art. 59
-Form der Wiedergutmachung
+Art. 59 Form der Wiedergutmachung
 1
 Die Wiedergutmachung kann in der Form von Arbeitsleistung, finanzieller
 Leistung oder auf andere Weise erfolgen.
@@ -1011,8 +969,7 @@ Leistung oder auf andere Weise erfolgen.
 
 Die Form der Wiedergutmachung wird im Vollzugsplan festgelegt.
 
-Art. 60
-Direkte und substitutive Wiedergutmachung
+Art. 60 Direkte und substitutive Wiedergutmachung
 1
 Direkte Wiedergutmachung wird zugunsten von Opfern oder von ihren Angehörigen geleistet, sofern diese dem zustimmen.
 2
@@ -1024,11 +981,15 @@ Einrichtung oder einer anderen gemeinnützigen Organisation geleistet werden.
 
 Die Kontaktaufnahme zu Opfern oder ihren Angehörigen hat durch Fachpersonal zu erfolgen, um eine erneute Schädigung der Opfer und ihrer Angehörigen zu vermeiden.
 
+341.11
+
+20
+
 2.1.11 Gesundheitsfürsorge und Ernährung
-Art. 61
-Medizinische Versorgung
+Art. 61 Medizinische Versorgung
 1
-Die Vollzugseinrichtungen sorgen mit einer ausreichenden medizinischen Versorgung für die körperliche und geistige Gesundheit der Eingewiesenen.
+Die Vollzugseinrichtungen sorgen mit einer ausreichenden medizinischen
+Versorgung für die körperliche und geistige Gesundheit der Eingewiesenen.
 2
 
 Die medizinische Versorgung wird durch den Gesundheitsdienst der Vollzugseinrichtung und Ärztinnen und Ärzte sichergestellt, die an das Berufsgeheimnis
@@ -1041,56 +1002,46 @@ der Vollzugseinrichtung zu entsprechen.
 
 Für die Eingewiesenen besteht keine freie Arztwahl.
 
-341.11
-
-20
-
-Art. 62
-Gesundheitsschutz und Hygiene
+Art. 62 Gesundheitsschutz und Hygiene
 1
 Die Eingewiesenen haben die notwendigen Massnahmen zum Gesundheitsschutz und zur Hygiene zu unterstützen und den Anordnungen der Ärztin oder
 des Arztes, des Gesundheitsdienstes und des Personals der Vollzugseinrichtung Folge zu leisten.
-Art. 63
-Arzneimittel
+Art. 63 Arzneimittel
 1
 Rezeptpflichtige Arzneimittel werden nur gestützt auf eine Verordnung der
 Ärztin oder des Arztes der Vollzugseinrichtung abgegeben.
-Art. 64
-Präventionsmassnahmen
+Art. 64 Präventionsmassnahmen
 1
-Die Leitung der Vollzugseinrichtung sorgt für die Durchführung von Präventionsmassnahmen zum Schutz vor übertragbaren Krankheiten und zur Verhinderung von Suiziden sowie die regelmässige Information der Eingewiesenen über
-gesundheitsfördernde Massnahmen und gesundheitsschädigendes Verhalten.
+Die Leitung der Vollzugseinrichtung sorgt für die Durchführung von Präventionsmassnahmen zum Schutz vor übertragbaren Krankheiten und zur Verhinderung von Suiziden sowie die regelmässige Information der Eingewiesenen
+über gesundheitsfördernde Massnahmen und gesundheitsschädigendes Verhalten.
 2
 
 In den Vollzugseinrichtungen wird bedarfs- und situationsgerecht steriles Injektionsmaterial als infektionsprophylaktische Massnahme zur Verfügung gestellt.
-Art. 65
-Ernährung
+Art. 65 Ernährung
 1
 Die Eingewiesenen erhalten eine ausreichende und ausgewogene Ernährung.
 2
 
 Besondere Ernährung erhält, wer auf ärztliche Anordnung hin spezielle Kost
 benötigt.
-3
-
-Besonderen Anforderungen an die Ernährung, die sich aus der Religionszugehörigkeit oder aufgrund von konsequent vegetarischer Ernährung ergeben,
-wird Rechnung getragen.
-Art. 66
-Unfallversicherung
-1
-Der Kanton sorgt für eine subsidiäre Versicherung der Eingewiesenen gegen
-Unfall.
-
-2.1.12 Beziehungen zur Aussenwelt
-Art. 67
-Grundsätze
-1
-Die eingewiesene Person hat das Recht, mit Personen ausserhalb der Vollzugseinrichtung Kontakte zu pflegen.
 
 21
 
 341.11
 
+3
+
+Besonderen Anforderungen an die Ernährung, die sich aus der Religionszugehörigkeit oder aufgrund von konsequent vegetarischer Ernährung ergeben,
+wird Rechnung getragen.
+Art. 66 Unfallversicherung
+1
+Der Kanton sorgt für eine subsidiäre Versicherung der Eingewiesenen gegen
+Unfall.
+
+2.1.12 Beziehungen zur Aussenwelt
+Art. 67 Grundsätze
+1
+Die eingewiesene Person hat das Recht, mit Personen ausserhalb der Vollzugseinrichtung Kontakte zu pflegen.
 2
 
 Die Vollzugseinrichtung kann den Kontakt kontrollieren und zum Schutz der
@@ -1105,9 +1056,7 @@ Kosten in der Regel selbst.
 Die Leitung der Vollzugseinrichtung regelt die Einzelheiten des Umfangs und
 der Modalitäten der Beziehungen zur Aussenwelt unter Berücksichtigung der
 folgenden Bestimmungen.
-Art. 68
-
-Besuche
+Art. 68 Besuche
 1. Im Allgemeinen
 1
 Besuche sind während mindestens einer Stunde pro Woche gestattet.
@@ -1118,10 +1067,14 @@ anderen Regelmässigkeit erfolgen, wenn die Besuchszeit entsprechend verlängert
 3
 
 Beim Besuch dürfen Gegenstände und Bargeld im Rahmen der Vollzugsvorschriften übergeben werden.
-Art. 69
-2. Im Besonderen
+Art. 69 2. Im Besonderen
 1
 Amtliche Besuche sowie Besuche von Ärztinnen, Ärzten und im Anwaltsregister registrierten Anwältinnen und Anwälten werden nicht an das Besuchskontingent angerechnet.
+
+341.11
+
+22
+
 2
 
 Besuche von Anwältinnen und Anwälten können beaufsichtigt werden, das
@@ -1131,22 +1084,15 @@ Schriftstücken sind jedoch nicht zulässig.
 
 Sie können bei Missbrauch beschränkt oder untersagt werden.
 
-Art. 70
-Briefverkehr
+Art. 70 Briefverkehr
 1
 Der Empfang und der Versand von Briefen sind nicht beschränkt, soweit die
 notwendige Kontrolle durch Anzahl, Umfang oder Sprache nicht erheblich
 erschwert oder verunmöglicht wird.
 2
 
-Bei ernsthaftem Verdacht auf eine Gefährdung der Sicherheit, auf Hilfe für
-eine Entweichung oder auf eine Umgehung der Vollzugsvorschriften kann eine
+Bei ernsthaftem Verdacht auf eine Gefährdung der Sicherheit, auf Hilfe für eine Entweichung oder auf eine Umgehung der Vollzugsvorschriften kann eine
 inhaltliche Kontrolle angeordnet werden.
-
-341.11
-
-22
-
 3
 
 Die inhaltliche Kontrolle des Briefverkehrs mit Gerichten, Behörden, Amtsstellen, Geistlichen, Ärztinnen, Ärzten, Anwältinnen und Anwälten ist nicht zulässig.
@@ -1155,8 +1101,7 @@ Die inhaltliche Kontrolle des Briefverkehrs mit Gerichten, Behörden, Amtsstelle
 Nicht zulässige Briefsendungen werden unter Mitteilung an die eingewiesene
 Person durch die Vollzugseinrichtung aufbewahrt, vernichtet oder auf Kosten
 der eingewiesenen Person an die Absenderin oder den Absender retourniert.
-Art. 71
-Pakete
+Art. 71 Pakete
 1
 Die Eingewiesenen können im Rahmen der Vollzugsvorschriften Pakete empfangen.
 2
@@ -1172,8 +1117,7 @@ auszuhändigen, wenn ihr Besitz nach den Vollzugsvorschriften gestattet ist.
 Nicht zulässige Gegenstände werden unter Mitteilung an die eingewiesene
 Person durch die Vollzugseinrichtung aufbewahrt, vernichtet oder auf Kosten
 der eingewiesenen Person eingelagert oder an die Absenderin oder den Absender retourniert.
-Art. 72
-Telefon
+Art. 72 Telefon
 1
 Die Eingewiesenen können im Rahmen der Vollzugsvorschriften das Telefon
 benützen.
@@ -1181,26 +1125,23 @@ benützen.
 
 Telefonische Mitteilungen werden nur in dringenden Fällen weitergeleitet.
 
-Art. 73
-Zeitungen, Zeitschriften und Bücher
+23
+
+341.11
+
+Art. 73 Zeitungen, Zeitschriften und Bücher
 1
 Die Eingewiesenen können im Rahmen der Vollzugsvorschriften und ihrer finanziellen Möglichkeiten Zeitungen und Zeitschriften abonnieren und Bücher
 bestellen.
 2
 
 Publikationen, deren Inhalt gesetzlichen Vorschriften widerspricht, die Sicherheit und Ordnung gefährden oder dem Vollzugszweck zuwiderlaufen, sind verboten.
-Art. 74
-Elektronische Kommunikationsmittel und Geräte
+Art. 74 Elektronische Kommunikationsmittel und Geräte
 1
 Die Eingewiesenen können im Rahmen der Vollzugsvorschriften elektronische Kommunikationsmittel und Geräte benützen.
 2
 
 Die elektronischen Kommunikationsmittel und Geräte können kontrolliert werden.
-
-23
-
-341.11
-
 3
 
 Die Leitung der Vollzugseinrichtung berücksichtigt bei der Regelung der Einzelheiten insbesondere die Benutzung zu Aus- und Weiterbildungszwecken.
@@ -1208,8 +1149,7 @@ Die Leitung der Vollzugseinrichtung berücksichtigt bei der Regelung der Einzelh
 
 Sie kann für die Benutzung von elektronischen Kommunikationsmittel und
 Geräten eine Gebühr erheben.
-Art. 75
-Ausgang und Urlaub
+Art. 75 Ausgang und Urlaub
 1
 Die BVD können der eingewiesenen Person Ausgang oder Urlaub gewähren
 a
@@ -1233,9 +1173,12 @@ werden müssen.
 
 Mit der Gewährung können Auflagen verbunden werden.
 
+341.11
+
+24
+
 2.1.13 Soziale Betreuung
-Art. 76
-Grundsätze
+Art. 76 Grundsätze
 1
 Die Leitungen der Vollzugseinrichtungen und die Leitung der BVD stellen eine
 durchgehende soziale Betreuung der Eingewiesenen nach den Methoden der
@@ -1247,17 +1190,10 @@ Die Vollzugseinrichtungen und die BVD leisten und vermitteln die erforderliche S
 
 Das AJV regelt die Einzelheiten der Zuständigkeiten.
 
-Art. 77
-Wohnen und Arbeit
+Art. 77 Wohnen und Arbeit
 1
 Das AJV kann soweit notwendig geeignete Unterkünfte und Arbeitsplätze bereitstellen und dazu mit sozialen Einrichtungen Zusammenarbeitsvereinbarungen abschliessen.
-
-341.11
-
-24
-
-Art. 78
-Finanzen
+Art. 78 Finanzen
 1
 Die Vollzugseinrichtungen und die BVD können ausnahmsweise als Soforthilfe in Notsituationen kleinere finanzielle Beiträge an eine eingewiesene Person
 aus einem Fonds zur Unterstützung von Eingewiesenen ausrichten.
@@ -1270,16 +1206,19 @@ Das AJV regelt die Einzelheiten zur Ausrichtung von finanziellen Beiträgen
 und zur Gewährung von zinslosen Darlehen.
 
 2.1.14 Seelsorgerische und weitere religiöse Betreuung
-Art. 79
-Grundsätze
+Art. 79 Grundsätze
 1
 Die Leitung der Vollzugseinrichtung stellt die seelsorgerische und weitere religiöse Betreuung der Eingewiesenen sicher, wobei der religiösen Vielfalt angemessen Rechnung zu tragen ist.
 2
 
 Die Eingewiesenen können aus Gründen der Sicherheit und Ordnung von der
 Teilnahme an Gottesdiensten und anderen religiösen Veranstaltungen ausgeschlossen werden.
-Art. 80
-Seelsorgerische Betreuung
+
+25
+
+341.11
+
+Art. 80 Seelsorgerische Betreuung
 1
 Die seelsorgerische Betreuung in den Vollzugseinrichtungen wird von ausgebildeten und ordinierten Seelsorgerinnen und Seelsorgern sichergestellt, die
 dem bernischen Kirchendienst angehören.
@@ -1301,16 +1240,9 @@ Die Spesen der Seelsorgerinnen und Seelsorger werden von den Landeskirchen getra
 6
 
 Das AJV regelt die Einzelheiten der seelsorgerischen Betreuung in einer Vereinbarung mit den Landeskirchen.
-
-25
-
-341.11
-
-Art. 81
-Weitere religiöse Betreuung
+Art. 81 Weitere religiöse Betreuung
 1
-Zur Sicherstellung der weiteren religiösen Betreuung der Eingewiesenen
-ohne landeskirchliche Zugehörigkeit kann die Vollzugseinrichtung mit Vertreterinnen und Vertretern anderer religiöser Gemeinschaften zusammenarbeiten.
+Zur Sicherstellung der weiteren religiösen Betreuung der Eingewiesenen ohne landeskirchliche Zugehörigkeit kann die Vollzugseinrichtung mit Vertreterinnen und Vertretern anderer religiöser Gemeinschaften zusammenarbeiten.
 2
 
 Bei der Selektion der Vertreterinnen und Vertreter anderer religiöser
@@ -1335,6 +1267,11 @@ Art. 82
 1
 Die Freizeitangebote sind vielseitig auszugestalten, um ein differenziertes
 Freizeitverhalten sowie die körperliche und geistige Leistungsfähigkeit der Eingewiesenen zu fördern.
+
+341.11
+
+26
+
 2
 
 Die Vollzugseinrichtung stellt im Rahmen ihrer Möglichkeiten geeignete
@@ -1345,9 +1282,7 @@ Verfügung.
 Die Leitung der Vollzugseinrichtung sorgt für die Leitung und Aufsicht der Aktivitäten.
 
 2.1.16 Besondere Personengruppen
-Art. 83
-
-Jugendliche Eingewiesene
+Art. 83 Jugendliche Eingewiesene
 1. Anwendbare Bestimmungen
 1
 Die Durchführung und Ausgestaltung des Vollzugs bei jugendlichen Eingewiesenen erfolgt sinngemäss nach den folgenden Bestimmungen von Abschnitt
@@ -1356,16 +1291,6 @@ a
 b
 c
 d
-
-Vollzugsverfahren gemäss den Artikeln 21 bis 30,
-Vollzugsziele gemäss Artikel 31,
-Eintritt und Unterkunft gemäss den Artikeln 32 und 33,
-Vollzugsplanung gemäss den Artikeln 34 und 35,
-
-341.11
-
-26
-
 e
 f
 g
@@ -1374,6 +1299,10 @@ i
 k
 l
 
+Vollzugsverfahren gemäss den Artikeln 21 bis 30,
+Vollzugsziele gemäss Artikel 31,
+Eintritt und Unterkunft gemäss den Artikeln 32 und 33,
+Vollzugsplanung gemäss den Artikeln 34 und 35,
 Entlassung gemäss den Artikeln 42 und 43,
 Vermögenswerte gemäss den Artikeln 44 bis 48,
 Gegenstände gemäss den Artikeln 49 bis 51,
@@ -1391,8 +1320,7 @@ gemäss Artikel 91.
 2
 Die Anordnung von besonderen Sicherheitsmassnahmen durch die Leitung
 der Vollzugseinrichtung und Anordnungen der einweisenden Behörde zur Sicherstellung des Vollzugszwecks bleiben vorbehalten.
-Art. 84
-2. Aufenthalt ausserhalb der Zelle und im Freien
+Art. 84 2. Aufenthalt ausserhalb der Zelle und im Freien
 1
 Jugendliche Eingewiesene haben Anspruch auf täglich mindestens
 a
@@ -1400,36 +1328,34 @@ b
 
 acht Stunden Aufenthalt ausserhalb der Zelle,
 zwei Stunden Aufenthalt im Freien.
+
+27
+
+341.11
+
 2
+
 An Wochenenden und an gesetzlichen Feiertagen kann die zweite Stunde
 Aufenthalt im Freien durch einen Aufenthalt in einem Gemeinschaftsraum ersetzt werden.
-Art. 85
-3. Aus- und Weiterbildung
+Art. 85 3. Aus- und Weiterbildung
 1
 Sofern der Grundschulunterricht der jugendlichen Eingewiesenen innerhalb
 eines Jugendheims stattfindet, ist dieser mindestens drei Mal pro Woche anzubieten.
 2
 
 In anderen Vollzugseinrichtungen ist den Jugendlichen mindestens der Zugang zu Lehrmitteln zu ermöglichen.
-Art. 86
-4. Taschengeld
+Art. 86 4. Taschengeld
 1
 Jugendliche Eingewiesene erhalten im Rahmen der Vollzugsvorschriften ein
 Taschengeld.
 2
 
 Das AJV legt für die Höhe des Taschengelds periodisch einen mittleren Ansatz fest.
-
-27
-
-341.11
-
 3
 
 Das Taschengeld wird auf dem Zweckkonto und dem Freikonto gutgeschrieben, wobei mindestens 20 Prozent auf dem Zweckkonto und mindestens 60
 Prozent auf dem Freikonto gutzuschreiben sind.
-Art. 87
-5. Arbeitsentgelt und Vergütung bei Aus- und Weiterbildung
+Art. 87 5. Arbeitsentgelt und Vergütung bei Aus- und Weiterbildung
 1
 Jugendliche Eingewiesene erhalten für geleistete Arbeit ein den Umständen
 angepasstes Entgelt und bei einer Aus- und Weiterbildung eine Vergütung.
@@ -1442,17 +1368,19 @@ Aus- und Weiterbildung periodisch einen mittleren Ansatz fest.
 Vom Arbeitsentgelt und von der Vergütung bei einer Aus- und Weiterbildung
 werden 10 Prozent auf dem Sperrkonto und der restliche Teil auf dem Zweckkonto und dem Freikonto gutgeschrieben, wobei mindestens 20 Prozent auf
 dem Zweckkonto und mindestens 60 Prozent auf dem Freikonto gutzuschreiben sind.
-Art. 88
-6. Briefverkehr
+Art. 88 6. Briefverkehr
 1
 Der Empfang und der Versand von Briefen sind nicht beschränkt.
-Art. 89
-7. Soziale Betreuung und Freizeit
+
+341.11
+
+28
+
+Art. 89 7. Soziale Betreuung und Freizeit
 1
 Die soziale Betreuung und das Freizeitangebot in den Vollzugseinrichtungen
 sind auf die besonderen Bedürfnisse von jugendlichen Eingewiesenen auszurichten.
-Art. 90
-Weibliche Eingewiesene
+Art. 90 Weibliche Eingewiesene
 1
 Den geschlechtsspezifischen Anliegen und Bedürfnissen von weiblichen Eingewiesenen ist Rechnung zu tragen.
 2
@@ -1465,17 +1393,10 @@ während einer Schwangerschaft, der Geburt und der Zeit unmittelbar
 nach der Geburt sowie
 im Fall der gemeinsamen Unterbringung von Müttern und ihren Kleinkindern.
 
-Art. 91
-
-Kranke und betagte Eingewiesene sowie Eingewiesene mit Behinderung
+Art. 91 Kranke und betagte Eingewiesene sowie Eingewiesene mit Behinderung
 1
 Den besonderen Anliegen und Bedürfnissen von physisch oder psychisch
 kranken und betagten Eingewiesenen sowie von Eingewiesenen mit einer Behinderung ist Rechnung zu tragen.
-
-341.11
-
-28
-
 2
 
 Abweichungen von den Vollzugsvorschriften sowie der Vollzug in einer weiteren Vollzugseinrichtung gemäss Artikel 12 JVG sind möglich, wenn der Gesundheitszustand der eingewiesenen Person dies erfordert.
@@ -1483,8 +1404,7 @@ Abweichungen von den Vollzugsvorschriften sowie der Vollzug in einer weiteren Vo
 2.2 Besondere Vollzugsformen bei Freiheitsstrafen und
 freiheitsentziehenden strafrechtlichen Massnahmen
 2.2.1 Halbgefangenschaft
-Art. 92
-Anwendbare Bestimmungen
+Art. 92 Anwendbare Bestimmungen
 1
 Die Durchführung und Ausgestaltung der Halbgefangenschaft erfolgt sinngemäss nach den folgenden Bestimmungen von Abschnitt 2.1, soweit nachfolgend keine abweichenden Regelungen getroffen werden:
 a
@@ -1492,21 +1412,23 @@ b
 c
 d
 e
-f
-g
-h
-i
-k
-l
-m
-n
-o
 
 Vollzugsverfahren gemäss den Artikeln 21 bis 30,
 Vollzugsziele gemäss Artikel 31,
 Eintritt und Unterkunft gemäss den Artikeln 32 und 33,
 Vollzugsplanung gemäss den Artikeln 34 und 35,
 Entlassung gemäss den Artikeln 42 und 43,
+
+29
+
+341.11
+
+f
+g
+h
+i
+k
+
 Gegenstände gemäss den Artikeln 49 bis 51,
 Gesundheitsfürsorge und Ernährung gemäss den Artikeln 61 bis 66,
 Beziehungen zur Aussenwelt gemäss den Artikeln 67 bis 75,
@@ -1519,8 +1441,12 @@ weibliche Eingewiesene gemäss Artikel 90,
 kranke und betagte Eingewiesene sowie Eingewiesene mit Behinderung
 gemäss Artikel 91.
 
-Art. 93
-Grundsätze
+l
+m
+n
+o
+
+Art. 93 Grundsätze
 1
 In der Halbgefangenschaft verbringt die eingewiesene Person die Ruhe- und
 Freizeit in der Vollzugseinrichtung und setzt ihre Arbeit, ihre Aus- und Weiterbildung oder ihre Beschäftigung ausserhalb der Vollzugseinrichtung fort.
@@ -1532,17 +1458,11 @@ oder Beschäftigungstag ein Zeitfenster von in der Regel 14 Stunden ausserhalb d
 
 Sie hat pro Woche mindestens einen ganzen Tag in der Vollzugseinrichtung
 zu verbringen.
-
-29
-
-341.11
-
 4
 
 Die BVD erstellen unter Einbezug der eingewiesenen Person und der Vollzugseinrichtung sowie unter Berücksichtigung der Vollzugsplanung einen
 Vollzugsplan, der insbesondere das Wochenprogramm und die Betreuung festlegt.
-Art. 94
-Ausgang und Urlaub
+Art. 94 Ausgang und Urlaub
 1
 Die BVD können der eingewiesenen Person an arbeitsfreien, aus- und weiterbildungsfreien oder beschäftigungsfreien Tagen während den ordentlichen Einund Austrittszeiten der Vollzugseinrichtung folgenden Ausgang und Urlaub
 gewähren:
@@ -1553,8 +1473,12 @@ im 3. - 6. Monat: einmal fünf Stunden und einmal 24 Stunden pro Monat,
 ab dem 7. Monat: einmal fünf Stunden und einmal 36 Stunden pro Monat.
 2
 Sie können diese Befugnis an die Leitung der Vollzugseinrichtung delegieren.
-Art. 95
-Pflichten der eingewiesenen Person
+
+341.11
+
+30
+
+Art. 95 Pflichten der eingewiesenen Person
 1
 Die eingewiesene Person ist verpflichtet, den BVD insbesondere unverzüglich
 mitzuteilen, wenn sie
@@ -1565,8 +1489,7 @@ den Vollzugsplan nicht einhalten kann,
 während des Vollzugs die Arbeit, die Aus- und Weiterbildung oder die Beschäftigung verliert.
 
 2.2.2 Gemeinnützige Arbeit
-Art. 96
-Anwendbare Bestimmungen
+Art. 96 Anwendbare Bestimmungen
 1
 Die Durchführung und Ausgestaltung der gemeinnützigen Arbeit erfolgt sinngemäss nach den folgenden Bestimmungen von Abschnitt 2.1, soweit nachfolgend keine abweichenden Regelungen getroffen werden:
 a
@@ -1583,16 +1506,10 @@ Entlassung gemäss den Artikeln 42 und 43,
 Unfallversicherung gemäss Artikel 66,
 soziale Betreuung gemäss den Artikeln 76, 77 und 78 Absätze 1 und 3.
 
-Art. 97
-Grundsätze
+Art. 97 Grundsätze
 1
 Bei der gemeinnützigen Arbeit leistet die eingewiesene Person mindestens
 acht Stunden pro Woche unentgeltliche Arbeit zugunsten von sozialen Einrichtungen, Werken in öffentlichem Interesse oder hilfsbedürftigen Personen.
-
-341.11
-
-30
-
 2
 
 Bleibt sie der gemeinnützigen Arbeit fern, muss sie die versäumte Zeit nachholen.
@@ -1603,14 +1520,18 @@ Sie hat bei der Leistung der gemeinnützigen Arbeit den Anordnungen der Begünst
 
 Sie hat einen Wohnsitzwechsel unverzüglich den BVD zu melden.
 
-Art. 98
-Arbeitsplatz
+Art. 98 Arbeitsplatz
 1
 Das AJV stellt geeignete Plätze für die gemeinnützige Arbeit zur Verfügung,
 insbesondere für schwer vermittelbare Personen.
 2
 
 Es schliesst dazu mit geeigneten sozialen Einrichtungen und Werken in öffentlichem Interesse Vereinbarungen ab.
+
+31
+
+341.11
+
 3
 
 Die BVD können der eingewiesenen Person einen neuen Arbeitsplatz zuweisen, insbesondere wenn
@@ -1620,8 +1541,7 @@ b
 die soziale Einrichtung, das Werk in öffentlichem Interesse oder die hilfsbedürftige Person die Weiterbeschäftigung trotz Einhaltung der festgelegten Bedingungen und Auflagen durch die eingewiesene Person ablehnt,
 sich die bisherige Arbeit für die eingewiesene Person als ungeeignet erweist.
 
-Art. 99
-Haftung
+Art. 99 Haftung
 1
 Der Kanton haftet Dritten gegenüber subsidiär für die Schäden, die diesen
 von der eingewiesenen Person in Zusammenhang mit der Leistung der
@@ -1629,33 +1549,28 @@ gemeinnützigen Arbeit widerrechtlich zugefügt worden sind, wenn diese nicht
 von deren Haftpflichtversicherung getragen werden.
 2
 
-Die Entschädigung erfolgt gegen Abtretung des entsprechenden Teils der Forderung der Dritten an den Kanton.
+Die Entschädigung erfolgt gegen Abtretung des entsprechenden Teils der
+Forderung der Dritten an den Kanton.
 
 2.2.3 Electronic Monitoring
-Art. 100
-Anwendbare Bestimmungen
+Art. 100 Anwendbare Bestimmungen
 1
 Die Durchführung und Ausgestaltung des Electronic Monitoring erfolgt sinngemäss nach den folgenden Bestimmungen von Abschnitt 2.1, soweit nachfolgend keine abweichenden Regelungen getroffen werden:
 a
 b
 c
 d
+e
+f
 
 Vollzugsverfahren gemäss den Artikeln 21 bis 30,
 Vollzugsziele gemäss Artikel 31,
 Vollzugsplanung gemäss den Artikeln 34 und 35,
 Entlassung gemäss den Artikeln 42 und 43,
-
-31
-e
-f
-
-341.11
 Unfallversicherung gemäss Artikel 66,
 soziale Betreuung gemäss den Artikeln 76 bis 78.
 
-Art. 101
-Grundsätze
+Art. 101 Grundsätze
 1
 Der eingewiesenen Person steht pro Arbeitstag, Aus- und Weiterbildungstag
 oder Beschäftigungstag ein Zeitfenster von in der Regel 14 Stunden ausserhalb der Unterkunft zur Verfügung.
@@ -1663,8 +1578,12 @@ oder Beschäftigungstag ein Zeitfenster von in der Regel 14 Stunden ausserhalb d
 
 Die BVD erstellen unter Einbezug der eingewiesenen Person und unter Berücksichtigung der Vollzugsplanung einen Vollzugsplan, der insbesondere das
 Wochenprogramm und die Betreuung festlegt.
-Art. 102
-Freie Zeit
+
+341.11
+
+32
+
+Art. 102 Freie Zeit
 1
 Die BVD können der eingewiesenen Person an arbeitsfreien, aus- und weiterbildungsfreien oder beschäftigungsfreien Tagen folgende freie Zeit ausserhalb
 der Unterkunft gewähren:
@@ -1679,8 +1598,7 @@ im 5. und 6. Monat: sechs Stunden pro Tag oder einmal 24 Stunden pro
 Monat,
 ab dem 7. Monat: acht Stunden pro Tag oder einmal 36 Stunden pro Monat.
 
-Art. 103
-Pflichten der eingewiesenen Person
+Art. 103 Pflichten der eingewiesenen Person
 1
 Die eingewiesene Person ist verpflichtet, den BVD insbesondere unverzüglich
 mitzuteilen, wenn sie
@@ -1692,15 +1610,10 @@ den Vollzugsplan nicht einhalten kann,
 während des Vollzugs die Arbeit, die Aus- und Weiterbildung oder die Beschäftigung verliert,
 einen Wohnsitzwechsel plant.
 
-341.11
-
-32
-
 2.3 Vorläufige Festnahme, polizeilicher Gewahrsam,
 Sicherheitsgewahrsam sowie Untersuchungs- und Sicherheitshaft
 2.3.1 Anwendbare Bestimmungen
-Art. 104
-Erwachsene Eingewiesene
+Art. 104 Erwachsene Eingewiesene
 1
 Die Durchführung und Ausgestaltung der vorläufigen Festnahme, des polizeilichen Gewahrsams, des Sicherheitsgewahrsams sowie der Untersuchungsund Sicherheitshaft an Erwachsenen erfolgt sinngemäss nach den folgenden
 Bestimmungen von Abschnitt 2.1, soweit nachfolgend keine abweichenden Regelungen getroffen werden:
@@ -1711,7 +1624,6 @@ d
 e
 f
 g
-h
 
 Eintritt und Unterkunft gemäss den Artikeln 32 und 33,
 Vermögenswerte gemäss Artikel 48,
@@ -1720,6 +1632,13 @@ Aus- und Weiterbildung gemäss Artikel 53 Absatz 1,
 Gesundheitsfürsorge und Ernährung gemäss den Artikeln 61 bis 66,
 Beziehungen zur Aussenwelt gemäss den Artikeln 67 bis 74,
 soziale Betreuung gemäss den Artikeln 76 und 78 Absätze 1 und 3,
+
+33
+
+341.11
+
+h
+
 seelsorgerische und weitere religiöse Betreuung gemäss den Artikeln 79
 bis 81,
 i
@@ -1732,8 +1651,7 @@ gemäss Artikel 91.
 2
 Die Anordnung von besonderen Sicherheitsmassnahmen durch die Leitung
 der Vollzugseinrichtung und Anordnungen der Verfahrensleitung zur Sicherstellung des Zwecks des Freiheitsentzugs bleiben vorbehalten.
-Art. 105
-Jugendliche Eingewiesene
+Art. 105 Jugendliche Eingewiesene
 1
 Die Durchführung und Ausgestaltung der vorläufigen Festnahme, des polizeilichen Gewahrsams, des Sicherheitsgewahrsams sowie der Untersuchungsund Sicherheitshaft an Jugendlichen erfolgt sinngemäss nach den folgenden
 Bestimmungen von Abschnitt 2.1, soweit nachfolgend keine abweichenden Regelungen getroffen werden:
@@ -1742,20 +1660,14 @@ b
 c
 d
 e
+f
+g
 
 Eintritt und Unterkunft gemäss den Artikeln 32 und 33,
 Vermögenswerte gemäss Artikel 48,
 Gegenstände gemäss den Artikeln 49 bis 51,
 Gesundheitsfürsorge und Ernährung gemäss den Artikeln 61 bis 66,
 Beziehungen zur Aussenwelt gemäss den Artikeln 67 bis 74,
-
-33
-
-341.11
-
-f
-g
-
 soziale Betreuung gemäss den Artikeln 76 und 78 Absätze 1 und 3,
 seelsorgerische und weitere religiöse Betreuung gemäss den Artikeln 79
 bis 81,
@@ -1775,12 +1687,16 @@ Die Artikel 108 bis 110 finden keine Anwendung.
 Die Anordnung von besonderen Sicherheitsmassnahmen durch die Leitung
 der Vollzugseinrichtung und Anordnungen der Verfahrensleitung zur Sicherstellung des Zwecks des Freiheitsentzugs bleiben vorbehalten.
 
+341.11
+
+34
+
 2.3.2 Einweisung
 Art. 106
 1
 Die Einweisung in die Vollzugseinrichtung muss sich auf einen Haftgrund gemäss der StPO, der Schweizerischen Jugendstrafprozessordnung vom 20.
-März 2009 (Jugendstrafprozessordnung, JStPO) 1), dem Militärstrafprozess vom
-23. März 1979 (MStP)2) oder dem Polizeigesetz vom ■■■ (PolG)3) stützen.
+März 2009 (Jugendstrafprozessordnung, JStPO)8), dem Militärstrafprozess vom
+23. März 1979 (MStP)9) oder dem Polizeigesetz vom ■■■ (PolG)10) stützen.
 
 2.3.3 Grundsätze
 Art. 107
@@ -1789,8 +1705,7 @@ Der Vollzug hat den Zweck des Freiheitsentzugs sicherzustellen, wobei der
 Unschuldsvermutung Rechnung zu tragen ist.
 
 2.3.4 Vollzugsstufen
-Art. 108
-Im Allgemeinen
+Art. 108 Im Allgemeinen
 1
 Als Vollzugsstufen gelten bei erwachsenen Eingewiesenen
 a
@@ -1801,18 +1716,6 @@ der Normalvollzug.
 2
 Die eingewiesene Person wird nach der Einweisung in der Regel während der
 Dauer von 14 Tagen in Einzelhaft untergebracht.
-1)
-2)
-3)
-
-SR 312.1
-SR 322.1
-BSG 551.1
-
-341.11
-
-34
-
 3
 
 Die Leitung der Vollzugseinrichtung kann die eingewiesene Person im Einvernehmen mit der Verfahrensleitung vor Ablauf dieser Dauer im Normalvollzug
@@ -1821,15 +1724,25 @@ unterbringen.
 
 Nach Ablauf dieser Dauer kann die Unterbringung in Einzelhaft gestützt auf
 Artikel 35 JVG und zur Sicherstellung des Zwecks des Freiheitsentzugs angeordnet werden.
-Art. 109
-Einzelhaft
+Art. 109 Einzelhaft
 1
 In Einzelhaft verbringt die eingewiesene Person die Arbeits-, Ruhe- und Freizeit getrennt von den anderen Eingewiesenen in der Vollzugseinrichtung.
-Art. 110
-Normalvollzug
+Art. 110 Normalvollzug
 1
 Im Normalvollzug verbringt die eingewiesene Person ihre Arbeits-, Ruhe- und
 Freizeit in der Vollzugseinrichtung.
+8)
+
+SR 312.1
+SR 322.1
+10)
+BSG 551.1
+9)
+
+35
+
+341.11
+
 2
 
 Die eingewiesene Person kann sich mindestens drei Stunden am Tag ausserhalb der Zelle aufhalten.
@@ -1841,8 +1754,7 @@ Spätestens nach einer Aufenthaltsdauer von drei Monaten erfolgt durch die
 Vollzugseinrichtung eine Standortbestimmung zur Ausgestaltung und Durchführung des Vollzugs für die eingewiesene Person.
 
 2.3.6 Vermögenswerte
-Art. 112
-Grundsätze
+Art. 112 Grundsätze
 1
 Die Vollzugseinrichtung führt für jede eingewiesene Person ein Freikonto und
 ein Zweckkonto.
@@ -1850,8 +1762,7 @@ ein Zweckkonto.
 
 Das AJV regelt die Einzelheiten zu diesen Konten unter Berücksichtigung der
 folgenden Bestimmungen.
-Art. 113
-Freikonto
+Art. 113 Freikonto
 1
 Das Freikonto dient der Deckung der persönlichen Auslagen, insbesondere
 für Aufwendungen für den täglichen Bedarf.
@@ -1859,15 +1770,9 @@ für Aufwendungen für den täglichen Bedarf.
 
 Auf dem Freikonto werden unter Vorbehalt von Artikel 114 Absatz 3 insbesondere gutgeschrieben:
 a
-
-das Bargeld, das die eingewiesene Person beim Eintritt auf sich trägt,
-
-35
-
-341.11
-
 b
 
+das Bargeld, das die eingewiesene Person beim Eintritt auf sich trägt,
 das Bargeld, das die eingewiesene Person während des Vollzugs von Besucherinnen und Besuchern erhält,
 c
 das Bargeld, das der eingewiesenen Person per Post zugestellt wird,
@@ -1876,18 +1781,22 @@ der Erlös aus der Verwertung von Wertsachen und Gegenständen im Sinne von Arti
 3
 Die Leitung der Vollzugseinrichtung kann Höchstbeträge festlegen und die
 Restbeträge auf dem Zweckkonto gutschreiben.
-Art. 114
-Zweckkonto
+Art. 114 Zweckkonto
 1
 Das Zweckkonto dient der Deckung der persönlichen Auslagen.
 2
 
-Auf dem Zweckkonto werden insbesondere gutgeschrieben:
-
 a
+
+Auf dem Zweckkonto werden insbesondere gutgeschrieben:
+nicht deklariertes Bargeld, das während des Vollzugs aufgefunden wird,
+
+341.11
+
+36
+
 b
 
-nicht deklariertes Bargeld, das während des Vollzugs aufgefunden wird,
 Beiträge aus der Alters- und Hinterlassenenversicherung und der Invalidenversicherung sowie Guthaben der Pensionskasse, wenn diese ausnahmsweise nicht auf ein Bankkonto der eingewiesenen Person überwiesen werden können,
 c
 Taggelder aus der Unfallversicherung und der Krankenversicherung.
@@ -1911,15 +1820,11 @@ Neigungen der eingewiesenen Person Rücksicht genommen.
 2.3.8 Arbeitsentgelt
 Art. 116
 1
-Die eingewiesene Person erhält für geleistete Arbeit ein von ihrer Leistung abhängiges und den Umständen angepasstes Entgelt.
+Die eingewiesene Person erhält für geleistete Arbeit ein von ihrer Leistung
+abhängiges und den Umständen angepasstes Entgelt.
 2
 
 Das AJV legt für die Höhe des Arbeitsentgelts periodisch einen mittleren Ansatz fest.
-
-341.11
-
-36
-
 3
 
 Das Arbeitsentgelt wird auf dem Freikonto gutgeschrieben. Artikel 114 Absatz
@@ -1937,6 +1842,10 @@ b
 nach den Bestimmungen von Abschnitt 2.1, wenn der Vollzug einer strafrechtlichen Sanktion Zweck der Auslieferung ist.
 2
 Anordnungen der einweisenden Behörde bleiben vorbehalten.
+
+37
+
+341.11
 
 2.5 Freiheitsentziehende Zwangsmassnahmen des Ausländerrechts
 2.5.1 Anwendbare Bestimmungen
@@ -1968,10 +1877,6 @@ weibliche Eingewiesene gemäss Artikel 90,
 kranke und betagte Eingewiesene sowie Eingewiesene mit Behinderung
 gemäss Artikel 91.
 
-37
-
-341.11
-
 2.5.2 Einweisung
 Art. 119
 1
@@ -1986,8 +1891,7 @@ Soll der Vollzug in einer ausserkantonalen Vollzugseinrichtung erfolgen,
 spricht es sich mit der einweisenden Behörde ab.
 
 2.5.3 Vermögenswerte
-Art. 120
-Grundsätze
+Art. 120 Grundsätze
 1
 Die Vollzugseinrichtung führt für jede eingewiesene Person ein Freikonto und
 ein Zweckkonto.
@@ -1995,8 +1899,12 @@ ein Zweckkonto.
 
 Das AJV regelt die Einzelheiten zu diesen Konten unter Berücksichtigung der
 folgenden Bestimmungen.
-Art. 121
-Freikonto
+
+341.11
+
+38
+
+Art. 121 Freikonto
 1
 Das Freikonto dient der Deckung der persönlichen Auslagen, insbesondere
 für Aufwendungen für den täglichen Bedarf.
@@ -2015,32 +1923,25 @@ der Erlös aus der Verwertung von Wertsachen und Gegenständen im Sinne von Arti
 3
 Die Leitung der Vollzugseinrichtung kann Höchstbeträge festlegen und die
 Restbeträge auf dem Zweckkonto gutschreiben.
-Art. 122
-Zweckkonto
+Art. 122 Zweckkonto
 1
 Das Zweckkonto dient der Deckung der persönlichen Auslagen.
 2
 
+Auf dem Zweckkonto werden insbesondere gutgeschrieben:
+
 a
 b
 
-Auf dem Zweckkonto werden insbesondere gutgeschrieben:
 nicht deklariertes Bargeld, das während dem Vollzug aufgefunden wird,
 Taggelder aus der Unfallversicherung und der Krankenversicherung.
-
-341.11
-
-38
-
 3
-
 Das AJV kann einen Mindestbetrag festlegen, bis zu dem alle Vermögenswerte auf das Zweckkonto gutgeschrieben werden.
 4
 
 Die Vollzugseinrichtung kann Belastungen des Zweckkontos während des
 Vollzugs veranlassen oder auf Antrag der eingewiesenen Person bewilligen.
-Art. 123
-Austritt und Entlassung
+Art. 123 Austritt und Entlassung
 1
 Beim Austritt aus einer Vollzugseinrichtung erhält die eingewiesene Person
 eine Abrechnung ihrer Konten.
@@ -2057,6 +1958,10 @@ Bezahlung der Rückkehrkosten verwendet werden.
 
 Barauszahlungen erfolgen gegen Quittung.
 
+39
+
+341.11
+
 2.5.4 Arbeit
 Art. 124
 1
@@ -2070,7 +1975,8 @@ Neigungen der eingewiesenen Person Rücksicht genommen.
 2.5.5 Arbeitsentgelt
 Art. 125
 1
-Die eingewiesene Person erhält für geleistete Arbeit ein von ihrer Leistung abhängiges und den Umständen angepasstes Entgelt.
+Die eingewiesene Person erhält für geleistete Arbeit ein von ihrer Leistung
+abhängiges und den Umständen angepasstes Entgelt.
 2
 
 Kann einer arbeitswilligen Person keine Arbeit angeboten werden, erhält sie
@@ -2082,19 +1988,27 @@ Das AJV legt für die Höhe des Arbeitsentgelts und der Entschädigung periodisc
 
 Das Arbeitsentgelt und die Entschädigung werden auf dem Freikonto gutgeschrieben. Artikel 122 Absatz 3 bleibt vorbehalten.
 
-39
-
-341.11
-
 3 Umgang mit Personendaten
 3.1 Im Allgemeinen
-Art. 126
-Datensammlungen
+Art. 126 Datensammlungen
 1
 Das AJV führt zur Erfüllung seiner gesetzlichen Aufgaben Datensammlungen
 einschliesslich des Straf- und Massnahmenvollzugsregisters, in denen Personendaten von Eingewiesenen insbesondere in folgenden Bereichen erfasst
 werden können:
 a
+
+Stammdaten der eingewiesenen Person:
+1. Name, Vornamen und Aliasnamen,
+2. Geschlecht,
+3. erkennungsdienstliche Merkmale,
+4. Geburtsdatum,
+5. Zivilstand,
+6. Nationalität und Heimatort,
+7. Aufenthalts- und Niederlassungsbewilligung,
+8. Adressen,
+
+341.11
+9.
 
 b
 c
@@ -2106,19 +2020,23 @@ f
 g
 h
 i
-1)
+k
+l
+m
+n
+o
+p
+q
 
-Stammdaten der eingewiesenen Person:
-1. Name, Vornamen und Aliasnamen,
-2. Geschlecht,
-3. erkennungsdienstliche Merkmale,
-4. Geburtsdatum,
-5. Zivilstand,
-6. Nationalität und Heimatort,
-7. Aufenthalts- und Niederlassungsbewilligung,
-8. Adressen,
-9. Versichertennummer nach dem Bundesgesetz vom 20. Dezember
-1946 über die Alters- und Hinterlassenenversicherung (AHVG) 1),
+r
+s
+
+11)
+
+40
+
+Versichertennummer nach dem Bundesgesetz vom 20. Dezember
+1946 über die Alters- und Hinterlassenenversicherung (AHVG)11),
 10. Krankenkasse und Versichertennummer,
 11. Konfession,
 Behörden des Justizvollzugs und Vollzugseinrichtungen,
@@ -2137,29 +2055,6 @@ Vollzugsziele:
 Eintritt und Unterkunft,
 Vollzugsplanung,
 Auflagen und Weisungen,
-SR 831.10
-
-341.11
-k
-l
-m
-n
-o
-p
-q
-
-r
-s
-
-t
-u
-v
-w
-
-x
-
-40
-
 Vollzugsstufen und Entlassung,
 Vermögenswerte,
 Gegenstände,
@@ -2176,7 +2071,22 @@ und Therapeuten,
 Ernährung,
 Beziehungen zur Aussenwelt:
 1. Besucherdaten,
-2. Kontaktpersonen, insbesondere nahestehende Personen wie Ehegatten, Lebenspartnerinnen und Lebenspartner, Kinder, Eltern und
+
+SR 831.10
+
+41
+
+341.11
+2.
+
+t
+u
+v
+w
+
+x
+
+Kontaktpersonen, insbesondere nahestehende Personen wie Ehegatten, Lebenspartnerinnen und Lebenspartner, Kinder, Eltern und
 Geschwister sowie amtliche Kontaktpersonen,
 soziale Betreuung,
 seelsorgerische und weitere religiöse Betreuung,
@@ -2188,8 +2098,7 @@ Sicherheit und Ordnung:
 4. Entweichung,
 Kosten.
 
-Art. 127
-Abrufverfahren
+Art. 127 Abrufverfahren
 1
 Mitarbeiterinnen und Mitarbeiter der Kantonspolizei mit Ermittlungsaufgaben
 können gestützt auf Artikel 24 Absatz 3 Buchstabe a JVG folgende Personendaten elektronisch abrufen:
@@ -2199,6 +2108,9 @@ c
 d
 e
 f
+g
+h
+i
 
 Name, Vornamen und Aliasnamen,
 Geschlecht,
@@ -2206,31 +2118,25 @@ Geburtsdatum,
 Nationalität und Heimatort,
 Form des Freiheitsentzugs,
 Vollzugsort,
-
-41
-
-341.11
-
-g
-h
-i
-
 einweisende Behörde,
 Entweichung,
 Ausgang und Urlaub.
 2
 Das AJV kann den Strafbehörden gestützt auf Artikel 24 Absatz 3 Buchstabe
 b JVG Personendaten gemäss Absatz 1 Buchstaben a, b, c, d und f im elektronischen Abrufverfahren zugänglich machen.
-Art. 128
-Datenbekanntgabe an Dritte
+Art. 128 Datenbekanntgabe an Dritte
 1
 Bei Gutheissung eines Gesuchs gemäss Artikel 92a StGB können die BVD
 die Befugnis zur Weitergabe von zeitlich dringenden oder regelmässig wiederkehrenden Informationen an die Vollzugseinrichtung delegieren.
-Art. 129
-Datenvernichtung
+Art. 129 Datenvernichtung
 1
 Die Personendaten der eingewiesenen Person sind nach zehn Jahren zu vernichten, wobei die Frist mit dem Datum der jüngsten Unterlage eines Dossiers
 zu laufen beginnt.
+
+341.11
+
+42
+
 2
 
 Hat die eingewiesene Person ihre Freiheitsstrafe oder ihre strafrechtliche
@@ -2256,13 +2162,8 @@ Auswertung durch die Strafbehörden.
 Die Vorsteherin oder der Vorsteher des AJV ist vorgängig unter Angabe der
 Gründe über eine Auswertung von aufgezeichneten Daten zu informieren.
 
-341.11
-
-42
-
 3.3 Elektronische Überwachung mit technischen Geräten
-Art. 131
-Datenauswertung
+Art. 131 Datenauswertung
 1
 Zur Erfüllung ihrer gesetzlichen Aufgaben können die BVD Daten jederzeit
 auswerten, die bei einer elektronischen Überwachung nach dem StGB, beim
@@ -2279,11 +2180,14 @@ b
 bei einem Verstoss gegen die Auflagen oder die Bedingungen,
 soweit dies zur Erfüllung derer gesetzlichen Aufgaben erforderlich ist.
 
-Art. 132
-Datenvernichtung
+Art. 132 Datenvernichtung
 1
 Die Daten der elektronischen Überwachung sind spätestens ein Jahr nach
 der Aufzeichnung zu vernichten.
+
+43
+
+341.11
 
 4 Sicherheit und Ordnung
 4.1 Krisen- und Notfallkonzept
@@ -2307,10 +2211,6 @@ Meuterei,
 Geiselnahme,
 medizinische Notfälle.
 
-43
-
-341.11
-
 4.2 Zwangsanwendung
 Art. 134
 1
@@ -2321,8 +2221,7 @@ beim Einsatz von Hilfsmitteln sowie der Einsatz von Waffen sind zu dokumentieren
 Das AJV regelt die Einzelheiten des Einsatzes von Hilfsmitteln und Waffen.
 
 4.3 Disziplinarwesen
-Art. 135
-Zuständigkeiten
+Art. 135 Zuständigkeiten
 1
 Die Vorsteherin oder der Vorsteher des AJV verfügt Disziplinarsanktionen bei
 Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugseinrichtung richten.
@@ -2330,23 +2229,24 @@ Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugse
 
 In allen anderen Fällen verfügt die Leitung der Vollzugseinrichtung.
 
-Art. 136
-Arrest
+Art. 136 Arrest
 1
 Eingewiesene im Arrest bleiben von Arbeit, Freizeitbeschäftigung, Veranstaltungen, Einkauf, Besuchen sowie Ausgang und Urlaub ausgeschlossen.
 2
 
 Sie haben Anspruch auf täglich mindestens eine Stunde Aufenthalt im Freien.
 
-Art. 137
-Bussen
+341.11
+
+44
+
+Art. 137 Bussen
 1
 Einnahmen aus Bussen werden einem Fonds zur Unterstützung von Opfern
 und ihren Angehörigen oder von Eingewiesenen überwiesen.
 
 4.4 Gemeinsame Bestimmungen
-Art. 138
-Verfahren
+Art. 138 Verfahren
 1
 Die zuständige Behörde klärt bei besonderen Sicherheitsmassnahmen, massnahmenindizierten Zwangsmedikationen und Disziplinarsanktionen den Sachverhalt ab und hält ihn schriftlich fest.
 2
@@ -2356,13 +2256,7 @@ rechtliche Gehör.
 3
 
 Die Verfügung hat eine Begründung und eine Rechtsmittelbelehrung zu enthalten.
-
-341.11
-
-44
-
-Art. 139
-Register
+Art. 139 Register
 1
 Über die besonderen Sicherheitsmassnahmen und die Disziplinarsanktionen
 ist ein Register zu führen.
@@ -2392,57 +2286,54 @@ allfällige besondere Anordnungen der Leitung der Vollzugseinrichtung, der
 zeitliche Angaben über Kontrollgänge während des Vollzugs,
 Feststellungen über auffälliges Verhalten während des Vollzugs.
 
-Art. 140
-Sicherheitszelle
+Art. 140 Sicherheitszelle
 1
 Die Sicherheitszelle bei besonderen Sicherheitsmassnahmen und beim Arrest
 muss
 a
+
+eine genügende Frischluftzufuhr gewährleisten,
+
+45
+
+341.11
+
 b
 c
 d
 
-eine genügende Frischluftzufuhr gewährleisten,
 eine genügende natürliche Belichtung über Tag ermöglichen,
 über sanitäre Einrichtungen verfügen,
 mindestens mit einem Bett sowie mit einer Sitz- und Essensgelegenheit
 ausgestattet sein.
 
-Art. 141
-Besondere Gesundheitsfürsorge
+Art. 141 Besondere Gesundheitsfürsorge
 1
-Die Leitung der Vollzugseinrichtung sorgt dafür, dass der Gesundheitszustand
-von Eingewiesenen, gegen die eine besondere Sicherheitsmassnahme oder
-ein Arrest angeordnet worden ist, in regelmässigen Abständen überprüft und
-dokumentiert wird.
+Die Leitung der Vollzugseinrichtung sorgt dafür, dass der Gesundheitszustand von Eingewiesenen, gegen die eine besondere Sicherheitsmassnahme
+oder ein Arrest angeordnet worden ist, in regelmässigen Abständen überprüft
+und dokumentiert wird.
 2
 
 Kann bei einer besonderen Sicherheitsmassnahme, einem Arrest oder einer
 Zwangsanwendung eine erhebliche gesundheitliche Beeinträchtigung nicht
 ausgeschlossen werden, ist eine medizinische Untersuchung durchzuführen.
 
-45
-
-341.11
-
 5 Verfahren und Rechtsschutz
 Art. 142
 1
-Beschwerden gegen Verfügungen der Leitung der Vollzugseinrichtung sind für
-die Durchführung des Einigungsverfahrens beim AJV einzureichen.
+Beschwerden gegen Verfügungen der Leitung der Vollzugseinrichtung sind
+für die Durchführung des Einigungsverfahrens beim AJV einzureichen.
 
 6 Personal, Zusammenarbeit und Weiterentwicklung des
 Justizvollzugs
-Art. 143
-Personal
+Art. 143 Personal
 1
 Die Erfüllung der Aufgaben im Justizvollzug erfordert eine ausreichende Anzahl qualifizierter Mitarbeiterinnen und Mitarbeiter.
 2
 
 Das AJV sorgt für eine zielgerichtete Weiterbildung der Mitarbeiterinnen und
 Mitarbeiter.
-Art. 144
-Zusammenarbeit
+Art. 144 Zusammenarbeit
 1
 Alle im Justizvollzug tätigen Personen arbeiten im Interesse der Wiedereingliederung der Eingewiesenen in die Gesellschaft, der Rückfallverhütung und
 der Sicherheit eng zusammen.
@@ -2451,11 +2342,15 @@ der Sicherheit eng zusammen.
 Sie arbeiten eng mit Stellen zusammen, die ähnliche Aufgaben zu erfüllen haben, insbesondere mit den Kindes- und Erwachsenenschutzbehörden, den
 Sozialdiensten, regionalen Arbeitsvermittlungszentren, Berufsberatungsstellen
 sowie mit privaten Betreuungs- und Hilfsorganisationen.
+
+341.11
+
+46
+
 3
 
 Das AJV fördert und unterstützt die Zusammenarbeit von Praxis und Wissenschaft sowie geeignete wissenschaftliche Projekte, die dem Justizvollzug dienen.
-Art. 145
-Weiterentwicklung des Justizvollzugs
+Art. 145 Weiterentwicklung des Justizvollzugs
 1
 Das AJV verfolgt die Entwicklung des Justizvollzugs in der Schweiz und im
 Ausland.
@@ -2463,10 +2358,6 @@ Ausland.
 
 Der Justizvollzug berücksichtigt wenn immer möglich die Erkenntnisse von
 Praxis und Wissenschaft.
-
-341.11
-
-46
 
 7 Kosten
 7.1 Träger der Vollzugskosten bei Freiheitsstrafen und strafrechtlichen
@@ -2486,27 +2377,12 @@ Es führt die Aufwendungen und Einnahmen im Rahmen von Artikel 57 JVG
 einmal jährlich dem Lastenausgleich Sozialhilfe zu.
 
 7.1.2 Kostenbeteiligung der Eingewiesenen
-Art. 147
-Arbeitsexternat und Wohn- und Arbeitsexternat
+Art. 147 Arbeitsexternat und Wohn- und Arbeitsexternat
 1
 Erzielt die eingewiesene Person während des Vollzugs in der Vollzugsstufe
 des Arbeitsexternats und des Wohn- und Arbeitsexternats mit ihrer Arbeit, ihrer
 Aus- und Weiterbildung oder ihrer Beschäftigung ein Einkommen, hat sie sich
 mit höchstens 50 Franken pro Vollzugstag an den Vollzugskosten zu beteiligen.
-2
-
-Die BVD entscheiden im Einzelfall über die Höhe der Beteiligung der eingewiesenen Person.
-3
-
-Sie können auf Antrag der eingewiesenen Person und unter Berücksichtigung
-der finanziellen Verhältnisse die Kostenbeteiligung an den Vollzugskosten ganz
-oder teilweise erlassen.
-Art. 148
-Halbgefangenschaft
-1
-Erzielt die eingewiesene Person während des Vollzugs der Halbgefangenschaft mit ihrer Arbeit, ihrer Aus- und Weiterbildung oder ihrer Beschäftigung
-ein Einkommen, hat sie sich mit höchstens 50 Franken pro Vollzugstag an den
-Vollzugskosten zu beteiligen.
 2
 
 Die BVD entscheiden im Einzelfall über die Höhe der Beteiligung der eingewiesenen Person.
@@ -2520,8 +2396,23 @@ Die BVD entscheiden im Einzelfall über die Höhe der Beteiligung der eingewiese
 Sie können auf Antrag der eingewiesenen Person und unter Berücksichtigung
 der finanziellen Verhältnisse die Kostenbeteiligung an den Vollzugskosten ganz
 oder teilweise erlassen.
-Art. 149
-Electronic Monitoring
+4
+
+Die Absätze 1 bis 3 sind sinngemäss auf die externe Beschäftigung im Normalvollzug anwendbar, sofern ein vergleichbares Einkommen erzielt wird. *
+Art. 148 Halbgefangenschaft
+1
+Erzielt die eingewiesene Person während des Vollzugs der Halbgefangenschaft mit ihrer Arbeit, ihrer Aus- und Weiterbildung oder ihrer Beschäftigung
+ein Einkommen, hat sie sich mit höchstens 50 Franken pro Vollzugstag an den
+Vollzugskosten zu beteiligen.
+2
+
+Die BVD entscheiden im Einzelfall über die Höhe der Beteiligung der eingewiesenen Person.
+3
+
+Sie können auf Antrag der eingewiesenen Person und unter Berücksichtigung
+der finanziellen Verhältnisse die Kostenbeteiligung an den Vollzugskosten ganz
+oder teilweise erlassen.
+Art. 149 Electronic Monitoring
 1
 Die eingewiesene Person trägt die Kosten, die beim Festnetzanschluss vor
 Ort aufgrund des Electronic Monitoring anfallen.
@@ -2545,10 +2436,16 @@ Art. 150
 Das AJV trägt bei Einweisungen durch Behörden des Kantons Bern die
 Vollzugskosten bei
 a
+
+vorläufigen Festnahmen,
+
+341.11
+
+48
+
 b
 c
 
-vorläufigen Festnahmen,
 polizeilichem Gewahrsam und Sicherheitsgewahrsam,
 Untersuchungs- und Sicherheitshaft.
 2
@@ -2558,14 +2455,8 @@ Vollzugskosten bei freiheitsentziehenden Zwangsmassnahmen des Ausländerrechts. 
 
 Die einweisende Behörde des Kantons Bern trägt die Vollzugskosten bei ausserdienstlichem Arrest und Ersatzfreiheitsstrafen nach dem MStG.
 
-341.11
-
-48
-
 7.3 Träger der persönlichen Auslagen
-Art. 151
-
-Subsidiäre Kostenträger bei Eingewiesenen ohne Wohnsitz in der
+Art. 151 Subsidiäre Kostenträger bei Eingewiesenen ohne Wohnsitz in der
 Schweiz
 1
 Die persönlichen Auslagen von ausländischen Eingewiesenen ohne Wohnsitz
@@ -2581,8 +2472,19 @@ b
 von der gemäss Ausländer- und Asylgesetzgebung oder gemäss Sozialhilfegesetzgebung zuständigen Stelle bei Personen des Asylbereichs,
 vom AJV bei anderen Personen.
 
-Art. 152
-Subsidiäre Kostenträger der Behandlungskosten
+Art. 151a *
+Ersatzvornahme und Abtretung von Rückforderungsansprüchen
+1
+Die Vollzugseinrichtung kann einen Antrag auf Ausrichtung von Unterstützungsleistungen eines subsidiären Kostenträgers auch ohne Zustimmung der
+eingewiesenen Person stellen, wenn
+a
+b
+
+ein Anspruch auf Unterstützungsleistungen vermutet wird und
+die eingewiesene Person die Mitwirkung verweigert.
+2
+Die eingewiesene Person kann verpflichtet werden, ihre Rückforderungsansprüche für medizinische Leistungen durch die Krankenkasse an den zuständigen Kostenträger abzutreten.
+Art. 152 Subsidiäre Kostenträger der Behandlungskosten
 1
 Die Behandlungskosten von Ärztinnen und Ärzten, Spitälern oder Kliniken
 werden subsidiär vom AJV getragen.
@@ -2590,34 +2492,31 @@ werden subsidiär vom AJV getragen.
 
 Bei Einweisungen durch eine Behörde eines anderen Kantons oder des Bundes verrechnet das AJV die Kosten an diese weiter.
 
+49
+
+341.11
+
+Art. 152a *
+Beteiligung der Vollzugseinrichtung an den Beiträgen für die
+AHV
+1
+Die Vollzugseinrichtung beteiligt sich mit mindestens 50 Prozent an den geschuldeten AHV-Mindestbeiträgen von eingewiesenen Personen im Straf- und
+Massnahmenvollzug.
+
 8 Schlussbestimmungen
-Art. 153
-Änderung von Erlassen
+Art. 153 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
 b
 c
 
-1)
-2)
-3)
-
-Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV)1),
+Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV)12),
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Polizei- und Militärdirektion (Organisationsverordnung POM; OrV
-POM)2),
-Verordnung 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)3).
+POM)13),
+Verordnung 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)14).
 
-BSG 152.051
-BSG 152.221.141
-BSG 860.111
-
-49
-
-341.11
-
-Art. 154
-Aufhebung von Erlassen
+Art. 154 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 a
@@ -2625,34 +2524,41 @@ b
 c
 
 Verordnung vom 21. Januar 2015 über den Vollzug freiheitsentziehender
-Zwangsmassnahmen des Ausländerrechts (VZAV)1),
+Zwangsmassnahmen des Ausländerrechts (VZAV)15),
 Verordnung vom 5. Mai 2004 über den Straf- und Massnahmenvollzug
-(SMVV)2),
+(SMVV)16),
 Verordnung vom 26. Mai 1999 über den Vollzug von Freiheitsstrafen in
-der Form des Electronic Monitoring (EM-Verordnung) 3).
+der Form des Electronic Monitoring (EM-Verordnung)17).
 
-Art. 155
-Inkrafttreten
+Art. 155 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Dezember 2018 in Kraft.
 
+12)
+
+BSG 152.051
+BSG 152.221.141
+BSG 860.111
+15)
+BSG 122.202
+16)
+BSG 341.11
+17)
+BSG 341.12
+13)
+14)
+
+341.11
 Bern, 22. August 2018
 
-1)
-2)
-3)
-
-BSG 122.202
-BSG 341.11
-BSG 341.12
-
+50
 Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
 
-341.11
+51
 
-50
+341.11
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2668,6 +2574,22 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
 
 Inkrafttreten
 01.12.2018
@@ -2682,6 +2604,22 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -2696,6 +2634,22 @@ Art. 17 Abs. 3
 Art. 18 Abs. 1
 Art. 150 Abs. 2
 Art. 151 Abs. 1
+Art. 44 Abs. 1
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 1, d
+Art. 46
+Art. 47
+Art. 47 Abs. 2
+Art. 54 Abs. 3
+Art. 54 Abs. 3, a
+Art. 54 Abs. 3, b
+Art. 54 Abs. 3, c
+Art. 56 Abs. 2
+Art. 147 Abs. 4
+Art. 151a
+Art. 152a
 
 Änderung
 Erstfassung
@@ -2710,6 +2664,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 18-060
@@ -2724,10 +2694,26 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
-
-51
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
 
 341.11
+
+52
 
 Änderungstabelle - nach Artikel
 Element
@@ -2741,8 +2727,24 @@ Art. 15 Abs. 1
 Art. 16 Abs. 2
 Art. 17 Abs. 3
 Art. 18 Abs. 1
+Art. 44 Abs. 1
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 1, d
+Art. 46
+Art. 47
+Art. 47 Abs. 2
+Art. 54 Abs. 3
+Art. 54 Abs. 3, a
+Art. 54 Abs. 3, b
+Art. 54 Abs. 3, c
+Art. 56 Abs. 2
+Art. 147 Abs. 4
 Art. 150 Abs. 2
 Art. 151 Abs. 1
+Art. 151a
+Art. 152a
 
 Beschluss
 22.08.2018
@@ -2755,8 +2757,24 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
 24.02.2021
 24.02.2021
+07.12.2022
+07.12.2022
 
 Inkrafttreten
 01.12.2018
@@ -2769,8 +2787,24 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
@@ -2784,7 +2818,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 18-060
@@ -2797,5 +2847,21 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
 21-020
 21-020
+22-115
+22-115
