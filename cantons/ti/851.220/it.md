@@ -1,31 +1,28 @@
 ---
 jurisdiction: "TI"
 number: "851.220"
-title: "Decreto esecutivo concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2022"
+title: "Decreto esecutivo concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2023"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211308/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223620/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21116"
 format: "pdf"
 ---
 
 851.220
-
 Decreto esecutivo
 concernente la legge federale sulle prestazioni complementari
-all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2022
-(del 24 novembre 2021)
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2023
+del 16 novembre 2022 (stato 1° gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli articoli 9 capoverso 1 e 10 capoverso 2 della legge federale sulle prestazioni
-complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità del 6 ottobre 2006
-(LPC);
-visto l’articolo 4 della legge di applicazione della legge federale concernente le prestazioni
-complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità del 23 ottobre
-2007 (LaLPC);
-visti gli articoli 3 e 4 del regolamento della legge di applicazione della legge federale
-concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i
-superstiti e l’invalidità del 19 dicembre 2007 (Reg. LaLPC),
+visti gli articoli 9 capoverso 1 e 10 capoverso 2 della legge federale sulle prestazioni complementari all’assicurazione per
+la vecchiaia, i superstiti e l’invalidità del 6 ottobre 2006 (LPC);
+visto l'articolo 4 della legge di applicazione della legge federale concernente le prestazioni complementari
+all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità del 23 ottobre 2007 (LaLPC);
+visti gli articoli 3 e 4 del regolamento della legge di applicazione della legge federale concernente le prestazioni
+complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità del 19 dicembre 2007 (Reg. LaLPC),
+
 decreta:
 Retta giornaliera massima degli assicurati ospiti in istituto di cura per anziani
 Art. 1
@@ -43,10 +40,10 @@ a) 190 franchi mensili per i beneficiari di rendita, degenti in istituto di cura
 b) 300 franchi mensili per i beneficiari di rendita, degenti in istituto di cura per invalidi.
 Importo minimo della prestazione complementare
 Art. 4
-L’importo minimo della prestazione complementare annua ammonta a:
-a) 4’590.00 franchi per gli adulti;
-b) 3’514.80 franchi per i giovani adulti;
-c) 1’102.80 franchi per i minorenni.
+L'importo minimo della prestazione complementare annua ammonta a:
+a) 4'963.35 franchi per gli adulti;
+b) 3'640.65 franchi per i giovani adulti;
+c) 1'199.20 franchi per i minorenni.
 Letti elettrici
 1I letti azionati elettricamente sono consegnati in prestito ai beneficiari di prestazioni
 Art. 5
@@ -66,13 +63,9 @@ b) è stato sottoscritto un accordo tra le parti (cessione di credito);
 c) l’importo della nota d’onorario è di almeno 500 franchi.
 2Le note d’onorario che non adempiono le succitate condizioni sono rimborsate direttamente al
 beneficiario di prestazione complementare.
-Entrata in vigore e durata
-1
-
-851.220
+Entrata in vigore e durata di validità
 Art. 7
-Ottenuta l’approvazione federale, il presente decreto esecutivo è pubblicato nel Bollettino
-ufficiale delle leggi, entra in vigore il 1° gennaio 2022 e resta in vigore fino al 31 dicembre 2022.
-Pubblicato nel BU 2021, 402.
-
-2
+Ottenuta l’approvazione federale, il presente decreto esecutivo entra in vigore il 1°
+gennaio 2023 e resta in vigore fino al 31 dicembre 2023.
+Pubblicato nel BU 2022, 344.
+1
