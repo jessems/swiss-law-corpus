@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2022-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7518/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la scolarité obligatoire
 
 (loi scolaire, LS)
 
-du 09.09.2014 (version entrée en vigueur le 01.08.2022)
+du 09.09.2014 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -171,13 +171,23 @@ Décrète:
 
 <sup>2</sup> Lorsque le changement de cercle scolaire est autorisé pour des raisons de langue, la ou les communes du cercle scolaire du domicile ou de la résidence habituelle de l'élève décident, dans leur règlement scolaire, de la participation des parents aux frais d'écolage, dans les limites fixées par le Conseil d'Etat.
 
+# 1a Mobilité scolaire
+
 ###### Art. 17 Transports scolaires
 
 <sup>1</sup> Les élèves ont droit à un transport scolaire gratuit lorsque la distance à parcourir entre le lieu de domicile ou de résidence habituelle et le lieu de scolarisation, la nature du chemin et des dangers qui y sont liés, l'âge et la constitution des élèves le justifient.
 
 <sup>2</sup> Des transports scolaires gratuits sont également prévus pour permettre aux élèves de se rendre à un autre lieu d'enseignement, à l'intérieur ou à l'extérieur du cercle scolaire, lorsque les circonstances l'exigent.
 
+<sup>2a</sup> Les communes tiennent compte de la capacité des infrastructures existantes et à aménager dans l'organisation des transports scolaires. Elles veillent à la sécurité des écoliers lors du transport scolaire.
+
 <sup>3</sup> Le Conseil d'Etat fixe les conditions de la gratuité des transports.
+
+###### Art. 17a Chemin de l'école
+
+<sup>1</sup> Les communes veillent à ce que les itinéraires utilisés par les élèves pour se rendre à l'école ne soient pas particulièrement dangereux pour la circulation piétonnière.
+
+<sup>2</sup> Au besoin, elles prennent des mesures constructives et organisationnelles pour renforcer la sécurité et la praticabilité de ces itinéraires. A défaut, l'article 17 s'applique.
 
 # 2 Fonctionnement général de l'école
 
@@ -957,6 +967,9 @@ Décrète:
 | 15.09.2020 | Annexe 1 | abrogé | 01.01.2021 | 2020_118 |
 | 15.12.2020 | Art. 37 al. 4 | introduit | 01.01.2021 | 2020_190 |
 | 19.05.2021 | Art. 42 al. 1 | modifié | 01.08.2021 | 2021_051 |
+| 05.11.2021 | Section 1a | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 17 al. 2a | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 17a | introduit | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -971,6 +984,9 @@ Décrète:
 | Art. 12 | modifié | 13.03.2015 | 01.08.2015 | 2014_068a |
 | Art. 12 al. 2 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 16 al. 2 | modifié | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Section 1a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 17 al. 2a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 17a | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 18 | modifié | 09.09.2014 | 01.08.2016 | 2014_068 |
 | Art. 22 al. 2 | modifié | 27.03.2019 | 01.01.2020 | 2019_020 |
 | Art. 23 al. 2 | modifié | 17.11.2017 | 01.07.2018 | 2017_102 |

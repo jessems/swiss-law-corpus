@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2022-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7518/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die obligatorische Schule
 
 (Schulgesetz, SchG)
 
-vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2022)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -171,13 +171,23 @@ beschliesst:
 
 <sup>2</sup> Wird der Schulkreiswechsel aus sprachlichen Gründen erlaubt, so bestimmen die Gemeinde oder die Gemeinden des Schulkreises, in dem das Schulkind seinen Wohnsitz oder ständigen Aufenthaltsort hat, in ihrem Schulreglement innerhalb der vom Staatsrat gesetzten Grenzen den Anteil der Eltern an den Schulkosten.
 
+# 1a Schulmobilität
+
 ###### Art. 17 Schülertransporte
 
 <sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf unentgeltlichen Transport, wenn dies aufgrund der Distanz zwischen Wohnort oder ständigem Aufenthaltsort und Schulort, der Art und der besonderen Gefährlichkeit des Schulwegs, des Alters und der Entwicklung des Kindes gerechtfertigt ist.
 
 <sup>2</sup> Unentgeltliche Schülertransporte sind auch vorgesehen, damit Schülerinnen und Schüler einen anderen Unterrichtsort inner- oder ausserhalb des Schulkreises erreichen können, wenn dies aufgrund der Umstände nötig ist.
 
+<sup>2a</sup> Die Gemeinden berücksichtigen bei der Organisation des Schülertransports die Kapazität der bestehenden und zukünftigen Infrastruktur. Sie sorgen für die Sicherheit der Schülerinnen und Schüler während des Schülertransports.
+
 <sup>3</sup> Der Staatsrat legt die Voraussetzungen für die unentgeltlichen Schülertransporte fest.
+
+###### Art. 17a Schulweg
+
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die von den Schülerinnen und Schülern benutzten Schulwege für Fussgängerinnen und Fussgänger nicht besonders gefährlich sind.
+
+<sup>2</sup> Wenn nötig treffen sie bauliche und organisatorische Massnahmen, um die Sicherheit und Praktikabilität dieser Routen zu verbessern. Andernfalls gilt Artikel 17.
 
 # 2 Allgemeiner Schulbetrieb
 
@@ -957,6 +967,9 @@ beschliesst:
 | 15.09.2020 | Anhang 1 | aufgehoben | 01.01.2021 | 2020_118 |
 | 15.12.2020 | Art. 37 Abs. 4 | eingefügt | 01.01.2021 | 2020_190 |
 | 19.05.2021 | Art. 42 Abs. 1 | geändert | 01.08.2021 | 2021_051 |
+| 05.11.2021 | Abschnitt 1a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 17 Abs. 2a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 17a | eingefügt | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -971,6 +984,9 @@ beschliesst:
 | Art. 12 | geändert | 13.03.2015 | 01.08.2015 | 2014_068a |
 | Art. 12 Abs. 2 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 16 Abs. 2 | geändert | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Abschnitt 1a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 17 Abs. 2a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 17a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 18 | geändert | 09.09.2014 | 01.08.2016 | 2014_068 |
 | Art. 22 Abs. 2 | geändert | 27.03.2019 | 01.01.2020 | 2019_020 |
 | Art. 23 Abs. 2 | geändert | 17.11.2017 | 01.07.2018 | 2017_102 |
