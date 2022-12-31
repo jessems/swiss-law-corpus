@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2002-323-20201101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-323-20230101-de-xml-28.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. November 2020)
+(Stand am 1. Januar 2023)
 
 Die Schweizerische Eidgenossenschaft,
 
 im Folgenden «Schweiz» genannt, und
 
-die Europäische Gemeinschaft*[^2]*,
+die Europäische Gemeinschaft[^2],
 
 im Folgenden «Gemeinschaft» genannt,
 
@@ -190,84 +190,115 @@ Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig i
 | Für die <br>Schweizerische Eidgenossenschaft: Pascal Couchepin <br>Joseph Deiss | Für die Europäische Gemeinschaft: Joschka Fischer <br>Hans van den Broek |
 |---|---|
 
-# 1. Inhalt
+# Inhalt
 
-*Anhang 1*Zugeständnisse der Schweiz
+*Anhang 1* Zugeständnisse der Schweiz
 
-*Anhang 2*Zugeständnisse der Gemeinschaft
+*Anhang 2* Zugeständnisse der Europäischen Union
 
 *Anhang 3*
 
-*Anhang 4*Pflanzenschutz
+*Anhang 4* Pflanzenschutz
 
-- Anlage 1 Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
-- Anlage 2 Rechtsvorschriften
-- Anlage 3 Behörden, bei denen eine Liste der für die Ausstellung der Pflanzenpässe zuständigen amtlichen Stellen erhältlich ist
-- Anlage 4 Gebiete gemäss Artikel 4 und für sie geltende besondere Anforderungen
-- Anlage 5 Informationsaustausch
+Anlage 1 Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 
-*Anhang* *5*Futtermittel
+Anlage 2 Rechtsvorschriften
 
-- Anlage 1 Gemeinschaftsvorschriften
-- Anlage 2 Verzeichnis der Rechtsvorschriften gemäss Artikel 9
+Anlage 3 Behörden, bei denen eine Liste der für die Ausstellung der Pflanzenpässe zuständigen amtlichen Stellen erhältlich ist
+
+Anlage 4 Gebiete gemäss Artikel 4 und für sie geltende besondere Anforderungen
+
+Anlage 5 Informationsaustausch
+
+*Anhang* *5* Futtermittel
+
+Anlage 1 Gemeinschaftsvorschriften
+
+Anlage 2 Verzeichnis der Rechtsvorschriften gemäss Artikel 9
 
 *Anhang 6* Saatgutsektor
 
-- Anlage 1 Rechtsvorschriften
-- Anlage 2 In Artikel 2 Absatz 3 genannte Behörden
-- Anlage 3 Ausnahmeregelungen
-- Anlage 4 Liste der Drittländer
+Anlage 1 Rechtsvorschriften
 
-*Anhang* *7*Betreffend den Handel mit Weinbauerzeugnissen
+Anlage 2 In Artikel 2 Absatz 3 genannte Behörden
 
-- Anlage 1 Weinbauerzeugnisse gemäss Artikel 2
-- Anlage 2 In Artikel 3 Buchstaben a und b genannte besondere Bestimmungen
-- Anlage 3 Verzeichnisse der Rechtsakte und technischen Vorschriften für Weinbauerzeugnisse gemäss Artikel 4
-- Anlage 4 Geschützte Namen gemäss Artikel 5
-- Anlage 5 Bedingungen und Verfahren gemäss Artikel 8 Absatz 9 und Artikel 25 Absatz 1 Buchstabe b
+Anlage 3 Ausnahmeregelungen
 
-*Anhang* *8*Über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im Sektor Spirituosen und aromatisierte weinhaltige Getränke
+Anlage 4 Liste der Drittländer
 
-- Anlage 1 Geografische Angaben für Spirituosen mit Ursprungin der Europäischen Union
-- Anlage 2 Geschützte Bezeichnungen für Spirituosen mit Ursprung in der Schweiz
-- Anlage 3 Geschützte Bezeichnungen für aromatisierte Getränke mit Ursprung in der Gemeinschaft
-- Anlage 4 Geschützte Bezeichnungen für aromatisierte Getränke mit Ursprung in der Schweiz
-- Anlage 5 Verzeichnis der Rechtsakte gemäss Artikel 2 betreffend Spirituosen, aromatisierte Weine und aromatisierte Getränke
+*Anhang* *7* Betreffend den Handel mit Weinbauerzeugnissen
 
-*Anhang* *9*Landwirtschaftliche Erzeugnisse und Lebensmittel aus ökologischem Landbau
+Anlage 1 Weinbauerzeugnisse gemäss Artikel 2
 
-- Anlage 1 Verzeichnis der Rechtsvorschriften gemäss Artikel 3, die landwirtschaftliche Erzeugnisse und Lebensmittel aus öko-logischem Landbau betreffen
-- Anlage 2 Durchführungsvorschriften
+Anlage 2 In Artikel 3 Buchstaben a und b genannte besondere Bestimmungen
 
-*Anhang* *10*Anerkennung der Kontrolle der Konformität mit den Vermarktungsnormen für frisches Obst und Gemüse
+Anlage 3 Verzeichnisse der Rechtsakte und technischen Vorschriften für Weinbauerzeugnisse gemäss Artikel 4
 
-- Anlage Schweizerische Kontrollstellen, die zur Ausstellung der in Anhang 10 Artikel 3 vorgesehenen Kontrollbescheinigung zugelassen sind
+Anlage 4 Geschützte Namen gemäss Artikel 5
 
-*Anhang* *11*Veterinärhygienische und tierzüchterische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen
+Anlage 5 Bedingungen und Verfahren gemäss Artikel 8 Absatz 9 und Artikel 25 Absatz 1 Buchstabe b
 
-- Anlage 1 Seuchenbekämpfung/Seuchenmeldung
-- Anlage 2 Tiergesundheit: Handel und Vermarktung
-- Anlage 3 Einfuhr lebender Tiere und deren Sperma, Eier und Embryonen
-- Anlage 4 Tierzucht, einschliesslich Einfuhr von Zuchtmaterial aus Drittländern
-- Anlage 5 Lebende Tiere und deren Sperma und Embryonen: Grenzkontrollen und Kontrollgebühren
-- Anlage 6 Tierische Erzeugnisse
-- Anlage 7 Zuständige Behörden
-- Anlage 8 Anpassung an regionale Bedingungen
-- Anlage 9 Leitlinien für die Prüfverfahren
-- Anlage 10 Tierische Erzeugnisse: Grenzkontrollen und Kontrollgebühren
-- Anlage 11 Kontaktstellen
+*Anhang* *8* Über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im Sektor Spirituosen und aromatisierte weinhaltige Getränke
 
-*Anhang 12*Zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel
+Anlage 1 Geografische Angaben für Spirituosen mit Ursprungin der Europäischen Union
 
-- Anlage 1 Listen der jeweiligen g.A., die von der anderen Partei geschützt sind
-- Anlage 2 Rechtsvorschriften der Parteien
+Anlage 2 Geschützte Bezeichnungen für Spirituosen mit Ursprung in der Schweiz
+
+Anlage 3 Geschützte Bezeichnungen für aromatisierte Getränke mit Ursprung in der Gemeinschaft
+
+Anlage 4 Geschützte Bezeichnungen für aromatisierte Getränke mit Ursprung in der Schweiz
+
+Anlage 5 Verzeichnis der Rechtsakte gemäss Artikel 2 betreffend Spirituosen, aromatisierte Weine und aromatisierte Getränke
+
+*Anhang* *9* Landwirtschaftliche Erzeugnisse und Lebensmittel aus ökologischem Landbau
+
+Anlage 1 Verzeichnis der Rechtsvorschriften gemäss Artikel 3, die landwirtschaftliche Erzeugnisse und Lebensmittel aus öko-logischem Landbau betreffen
+
+Anlage 2 Durchführungsvorschriften
+
+*Anhang* *10* Anerkennung der Kontrolle der Konformität mit den Vermarktungsnormen für frisches Obst und Gemüse
+
+Anlage Schweizerische Kontrollstellen, die zur Ausstellung der in Anhang 10 Artikel 3 vorgesehenen Kontrollbescheinigung zugelassen sind
+
+*Anhang* *11* Veterinärhygienische und tierzüchterische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen
+
+Anlage 1 Seuchenbekämpfung/Seuchenmeldung
+
+Anlage 2 Tiergesundheit: Handel und Vermarktung
+
+Anlage 3 Einfuhr lebender Tiere und deren Sperma, Eier und Embryonen
+
+Anlage 4 Tierzucht, einschliesslich Einfuhr von Zuchtmaterial aus Drittländern
+
+Anlage 5 Lebende Tiere und deren Sperma und Embryonen: Grenzkontrollen und Kontrollgebühren
+
+Anlage 6 Tierische Erzeugnisse
+
+Anlage 7 Zuständige Behörden
+
+Anlage 8 Anpassung an regionale Bedingungen
+
+Anlage 9 Leitlinien für die Prüfverfahren
+
+Anlage 10 Tierische Erzeugnisse: Grenzkontrollen und Kontrollgebühren
+
+Anlage 11 Kontaktstellen
+
+*Anhang 12* Zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel
+
+Anlage 1 Listen der jeweiligen g.A., die von der anderen Partei geschützt sind
+
+Anlage 2 Rechtsvorschriften der Parteien
 
 *Schlussakte* Gemeinsamen Erklärungen
 
-- Anlage A Pflanzen, Pflanzenerzeugnisse und andere Gegenstände, für die die beiden Parteien nach einer Lösung gemäss den Bestimmungen des Anhangs 4 suchen
-- Anlage B Rechtsvorschriften
-- Anlage C Für die Ausstellung des Pflanzenpasses zuständige amtliche Stelle
-- Anlage D Gebiete gemäss Artikel 4 und für sie geltende besondere Anforderungen
+Anlage A Pflanzen, Pflanzenerzeugnisse und andere Gegenstände, für die die beiden Parteien nach einer Lösung gemäss den Bestimmungen des Anhangs 4 suchen
+
+Anlage B Rechtsvorschriften
+
+Anlage C Für die Ausstellung des Pflanzenpasses zuständige amtliche Stelle
+
+Anlage D Gebiete gemäss Artikel 4 und für sie geltende besondere Anforderungen
 
 *Schlussakte zur Änderung vom 23. Dezember 2008 und gemeinsame Erklärung*
 
@@ -281,245 +312,269 @@ Anhang 1
 
 Die Schweiz räumt für nachstehende Erzeugnisse aus der Gemeinschaft – gegebenenfalls im Rahmen einer festgesetzten jährlichen Menge – folgende Zollzugeständnisse ein:
 
-| Nummer des schweizerischen Zolltarifs | Bezeichnung | Zollansatz in CHF/100 kg brutto | Jahresmenge (in Tonnen Nettogewicht) |  |
-|---|---|---|---|---|
-| 0101 90 95 | Pferde, lebend (ausgenommen reinrassige Zuchttiere und Tiere zum Schlachten) (in Stück) | 0.00 | 100 Stück |  |
-| 0204 50 10 | Fleisch von Ziegen, frisch, gekühlt oder gefroren | 40.— | 100 |  |
-| 0207 14 81 | Brüste von Hühnern, gefroren | 15.— | 2 100 |  |
-| 0207 14 91 | Stücke und geniessbare Schlachtnebenprodukte von Hühnern, einschliesslich Lebern (ausgenommen Brüste), gefroren | 15.— | 1 200 |  |
-| 0207 27 81 | Brüste von Truthühnern, gefroren | 15.— | 800 |  |
-| 0207 27 91 | Stücke und geniessbare Schlachtnebenprodukte von Truthühnern, einschliesslich Lebern (ausgenommen Brüste), gefroren | 15.— | 600 |  |
-| 0207 33 11 | Enten, nicht in Stücke zerteilt, gefroren | 15.— | 700 |  |
-| 0207 34 00 | Fettlebern von Enten, Gänsen oder Perlhühnern, frisch oder gekühlt | 9.50 | 20 |  |
-| 0207 36 91 | Stücke und geniessbare Schlachtnebenprodukte von Enten, Gänsen oder Perlhühnern, gefroren (ausgenommen Fettlebern) | 15.— | 100 |  |
-| 0208 10 00 | Fleisch und geniessbare Schlachtnebenprodukte von Kaninchen oder Hasen, frisch, gekühlt oder gefroren | 11.— | 1 700 |  |
-| 0208 90 10 | Fleisch und geniessbare Schlachtnebenprodukte von Wild, frisch, gekühlt oder gefroren (ausgenommen von Hasen und Wildschweinen) | 0.00 | 100 |  |
-| ex 0210 11 91 | Schinken und Stücke davon, nicht ausgebeint, von Tieren der Schweinegattung (ausgenommen Wildschwein), gesalzen oder in Salzlake, getrocknet oder geräuchert | frei | 1 000<sup>(1)</sup> |  |
-| ex 0210 19 91 | Knochenloses Kotelettstück, in Salzlake und geräuchert | frei |  |  |
-| 0210 20 10 | Fleisch von Tieren der Rindviehgattung, getrocknet | frei | 200<sup>(2)</sup> |  |
-| ex 0407 00 10 | Vogeleier für den Konsum, in der Schale, frisch, haltbar gemacht oder gekocht | 47.— | 150 |  |
-| ex 0409 00 00 | Natürlicher Honig, von Akazien | 8.— | 200 |  |
-| ex 0409 00 00 | Natürlicher Honig, anderer (ausgenommen von Akazien) | 26.— | 50 |  |
-| 0602 10 00 | Stecklinge, unbewurzelt, und Propfreiser | frei | unbegrenzt |  |
-|  | Unterlagen von Kernobst (Sämlinge, Pflänzlinge): | frei | <sup>(3)</sup> |  |
-| 0602 20 11 | – veredelt, mit nackten Wurzeln |  |  |  |
-| 0602 20 19 | – veredelt, mit Wurzelballen |  |  |  |
-| 0602 20 21 | – nicht veredelt, mit nackten Wurzeln |  |  |  |
-| 0602 20 29 | – nicht veredelt, mit Wurzelballen |  |  |  |
-|  | Unterlagen von Steinobst (Sämlinge, Pflänzlinge): | frei | <sup>(3)</sup> |  |
-| 0602 20 31 | – veredelt, mit nackten Wurzeln |  |  |  |
-| 0602 20 39 | – veredelt, mit Wurzelballen |  |  |  |
-| 0602 20 41 | – nicht veredelt, mit nackten Wurzeln |  |  |  |
-| 0602 20 49 | – nicht veredelt, mit Wurzelballen |  |  |  |
-| [tab] | Pflanzen von geniessbaren Fruchtarten, ausgenommen Unterlagen von Kern- oder Steinobst (Sämlinge, Pflänzlinge): | frei | unbegrenzt |  |
-| 0602 20 51 | – mit nackten Wurzeln |  |  |  |
-| 0602 20 59 | – andere als mit nackten Wurzeln |  |  |  |
-| [tab] | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit nackten Wurzeln: | frei | <sup>(3)</sup> |  |
-| 0602 20 71 | – von Kernobst |  |  |  |
-| 0602 20 72 | – von Steinobst |  |  |  |
-| 0602 20 79 | – andere als von Kern- oder Steinobst | frei | unbegrenzt |  |
-|  |  | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit Wurzelballen: | frei | <sup>(3)</sup> |
-| 0602 20 81 | – von Kernobst |  |  |  |
-| 0602 20 82 | – von Steinobst |  |  |  |
-| 0602 20 89 | – andere als von Kern- oder Steinobst | frei | unbegrenzt |  |
-| 0602 30 00 | Rhododendren und Azaleen, auch veredelt | frei | unbegrenzt |  |
-| [tab] | Rosen, auch veredelt: | frei | unbegrenzt |  |
-| 0602 40 10 | – Rosenwildlinge und Rosenwildstämme |  |  |  |
-| [tab][tab]0602 40 91 | – andere als Rosenwildlinge und Rosenwildstämme:– mit nackten Wurzeln |  |  |  |
-| 0602 40 99 | – andere als mit nackten Wurzeln, mit Wurzelballen |  |  |  |
-| [tab] | Setzlinge (Sämlinge, Pflänzlinge) von Nutzpflanzen; Pilzmycel | frei | unbegrenzt |  |
-| 0602 90 11 | – Gemüsesetzlinge und Rollrasen |  |  |  |
-| 0602 90 12 | – Pilzmycel |  |  |  |
-| 0602 90 19 | – andere als Gemüsesetzlinge, Rollrasen oder Pilzmycel |  |  |  |
-| [tab] | Andere lebende Pflanzen (einschliesslich ihrer Wurzeln): | frei | unbegrenzt |  |
-| 0602 90 91 | – mit nackten Wurzeln |  |  |  |
-| 0602 90 99 | – andere als mit nackten Wurzeln, mit Wurzelballen |  |  |  |
-| 0603 11 10 | Rosen, geschnitten, zu Binde- oder Zier-zwecken, frisch, vom 1. Mai bis 25. Oktober | frei | 1 000 |  |
-| 0603 12 10 | Nelken, geschnitten, zu Binde- oder Zier-zwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |  |
-| 0603 13 10 | Orchideen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |  |
-| 0603 14 10 | Chrysanthemen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |  |
-|  | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober: |  |  |  |
-| 0603 19 11 | – verholzend |  |  |  |
-| 0603 19 19 | – andere als verholzend |  |  |  |
-| 0603 12 30 | Nelken, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April | frei | unbegrenzt |  |
-| 0603 13 30 | Orchideen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |  |
-| 0603 14 30 | Chrysanthemen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |  |
-| 0603 19 30 | Tulpen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |  |
-|  | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April | frei | unbegrenzt |  |
-| 0603 19 31 | – verholzend |  |  |  |
-| 0603 19 39 | – andere als verholzend |  |  |  |
-|  | Tomaten, frisch oder gekühlt: | frei | 10 000 |  |
-| [tab]0702 00 10 | – Cherry-Tomaten (Kirschentomaten):– vom 21. Oktober bis 30. April |  |  |  |
-| [tab]0702 00 20 | – Peretti-Tomaten (längliche Form):– vom 21. Oktober bis 30. April |  |  |  |
-| [tab] | – andere Tomaten, mit einem Durchmesser von 80 mm oder mehr (sog. Fleischtomaten): |  |  |  |
-| 0702 00 30 | – vom 21. Oktober bis 30. April |  |  |  |
-| [tab]0702 00 90 | – andere:– vom 21. Oktober bis 30. April |  |  |  |
-| [tab] | Eisbergsalat ohne Umblatt: | frei | 2 000 |  |
-| 0705 11 11 | – vom 1. Januar bis Ende Februar |  |  |  |
-|  | Witloof-Zichorie, frisch oder gekühlt: | frei | 2 000 |  |
-| 0705 21 10 | – vom 21. Mai bis 30. September |  |  |  |
-| 0707 00 10 | Salatgurken, vom 21. Oktober bis 14. April | 5.— | 200 |  |
-| 0707 00 30 | Einmachgurken mit einer Länge von mehr als 6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 21. Oktober bis 14. April | 5.— | 100 |  |
-| 0707 00 31 | Einmachgurken mit einer Länge von mehr als 6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 15. April bis 20. Oktober | 5.— | 2 100 |  |
-| 0707 00 50 | Cornichons, frisch oder gekühlt | 3.50 | 800 |  |
-|  | Auberginen, frisch oder gekühlt: | frei | 1 000 |  |
-| 0709 30 10 | – vom 16. Oktober bis 31. Mai |  |  |  |
-| 0709 51 000709 59 00 | Pilze, frisch oder gekühlt, der Gattung *Agar**i**cus* oder andere, ausgenommen Trüffeln | frei | unbegrenzt |  |
-| [tab] | Peperoni, frisch oder gekühlt: | 2.50 | unbegrenzt |  |
-| 0709 60 11 | – vom 1. November bis 31. März |  |  |  |
-| 0709 60 12 | Peperoni, frisch oder gekühlt, vom 1. April bis 31. Oktober | 5.— | 1 300 |  |
-|  | Zucchetti (einschliesslich Zucchettiblüten), frisch oder gekühlt: | frei | 2 000 |  |
-| 0709 90 50 | – vom 31. Oktober bis 19. April |  |  |  |
-| ex 0710 80 90 | Pilze, auch in Wasser oder Dampf gekocht, gefroren | frei | unbegrenzt |  |
-| 0711 90 90 | Gemüse und Gemüsemischungen, vorläufig haltbar gemacht (z. B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht geeignet | 0.00 | 150 |  |
-| 0712 20 00 | Speisezwiebeln, getrocknet, auch in Stücke oder Scheiben geschnitten, oder anders zerkleinert oder in Pulverform, aber nicht weiter zubereitet | 0.00 | 100 |  |
-| 0713 10 11 | Trockene Erbsen (*Pisum sativum*), ausgelöste, ganz, unbearbeitet, zu Futterzwecken | Ermässigung von 0.90 auf den Zollsatz | 1 000 |  |
-| 0713 10 19 | Trockene Erbsen (*Pisum sativum*), ausgelöste, ganz, unbearbeitet (weder zu Futterzwecken noch zu technischen Zwecken oder zur Herstellung von Bier) | 0.00 | 1 000 |  |
-|  | Haselnüsse (*Corylus spp*.), frisch oder getrocknet: | frei | unbegrenzt |  |
-| 0802 21 90 | – in der Schale, weder zu Futterzwecken noch zur Ölgewinnung |  |  |  |
-| 0802 22 90 | – ohne Schale, weder zu Futterzwecken noch zur Ölgewinnung |  |  |  |
-| 0802 32 90 | Nüsse | frei | 100 |  |
-| ex 0802 90 90 | Pinienkerne, frisch oder getrocknet | frei | unbegrenzt |  |
-| 0805 10 00 | Orangen, frisch oder getrocknet | frei | unbegrenzt |  |
-| 0805 20 00 | Mandarinen (einschliesslich Tangerinen und Satsumas); Wilkings und ähnliche Kreuzungen von Zitrusfrüchten, frisch oder getrocknet | frei | unbegrenzt |  |
-| 0807 11 00 | Wassermelonen, frisch | frei | unbegrenzt |  |
-| 0807 19 00 | andere Melonen als Wassermelonen, frisch | frei | unbegrenzt |  |
-|  | Aprikosen, frisch, in offener Packung: | frei | 2 100 |  |
-| 0809 10 11 | – vom 1. September bis 30. Juni |  |  |  |
-| [tab]0809 10 91 | in anderer Verpackung:– vom 1. September bis 30. Juni |  |  |  |
-| 0809 40 13 | Pflaumen, frisch, in offener Packung, vom 1. Juli bis 30. September | 0.00 | 600 |  |
-| 0810 10 10 | Erdbeeren, frisch, vom 1. September bis 14. Mai | frei | 10 000 |  |
-| 0810 10 11 | Erdbeeren, frisch, vom 15. Mai bis<br>31. August | 0.00 | 200 |  |
-| 0810 20 11 | Himbeeren, frisch, vom 1. Juni bis 14. September | 0.00 | 250 |  |
-| 0810 50 00 | Kiwis, frisch | frei | unbegrenzt |  |
-| ex 0811 10 00 | Erdbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur industriellen Weiterverarbeitung | 10.— | 1 000 |  |
-| ex 0811 20 90 | Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, schwarze, weisse oder rote Johannisbeeren und Stachelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur industriellen Weiterverarbeitung | 10.— | 1 200 |  |
-| 0811 90 10 | Heidelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen | 0.00 | 200 |  |
-| 0811 90 90 | Geniessbare Früchte, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen (mit Ausnahme von Erdbeeren, Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, schwarzen, weissen oder roten Johannisbeeren und Stachelbeeren, Heidelbeeren und tropischen Früchten) | 0.00 | 1 000 |  |
-| 0904 20 90 | Früchte der Gattungen *Capsicum*oder *Pimenta*, getrocknet oder zerrieben oder in Pulverform, verarbeitet | 0.00 | 150 |  |
-| 0910 20 00 | Safran | frei | unbegrenzt |  |
-| 1001 90 60 | Weizen und Mengkorn (mit Ausnahme von Hartweizen), denaturiert, zu Futterzwecken | Ermässigung von 0.60 auf den Zollansatz | 50 000 |  |
-| 1005 90 30 | Mais zu Futterzwecken | Ermässigung von 0.50 auf den Zollansatz | 13 000 |  |
-|  | Olivenöl, unbehandelt, nicht zu Futterzwecken: |  |  |  |
-| 1509 10 91 | – in Behältnissen aus Glas mit einem Fassungsvermögen von nicht mehr als 2 l | 60.60<sup>(</sup><sup>4)</sup> | unbegrenzt |  |
-| 1509 10 99 | – in Behältnissen aus Glas mit einem Fassungsvermögen von mehr als 2 l oder in anderen Behältnissen | 86.70<sup>(</sup><sup>4)</sup> | unbegrenzt |  |
-|  | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, nicht zu Futterzwecken: |  |  |  |
-| 1509 90 91 | – in Behältnissen aus Glas mit einem Fassungsvermögen von nicht mehr als 2 l | 60.60<sup>(</sup><sup>4)</sup> | unbegrenzt |  |
-| 1509 90 99 | – in Behältnissen aus Glas mit einem Fassungsvermögen von mehr als 2 l oder in anderen Behältnissen | 86.70<sup>(</sup><sup>4)</sup> | unbegrenzt |  |
-| ex 0210 19 91 | Schinken, in Salzlake, ohne Knochen, umgeben von einer Blase oder einem Kunstdarm | frei | 3 715 |  |
-| ex 0210 19 91 | Knochenloses Kotelettstück, geräuchert |  |  |  |
-| 1601 00 11 1601 00 21 | Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenerzeugnissen oder Blut; Lebensmittelzubereitungen auf der Grundlage dieser Erzeugnisse von Tieren der Positionen 0101–0104, andere als Wildschweine |  |  |  |
-| ex 0210 19 91ex 1602 49 10 | Schweinenacken, luftgetrocknet, auch gewürzt, ganz, in Stücken oder in dünnen Scheiben |  |  |  |
-|  | Tomaten, ganz oder in Stücken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht: |  |  |  |
-| 2002 10 10 | – in Behältnissen von mehr als 5 kg | 2.50 | unbegrenzt |  |
-| 2002 10 20 | – in Behältnissen von nicht mehr als 5 kg | 4.50 | unbegrenzt |  |
-|  | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, weder ganz noch in Stücken: | frei | unbegrenzt |  |
-| 2002 90 10 | – in Behältnissen von mehr als 5 kg |  |  |  |
-| 2002 90 21 | Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen Würzzusätzen, in Behältnissen von nicht mehr als 5 kg | frei | unbegrenzt |  |
-| 2002 90 29 | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, weder ganz noch in Stücken, Pulpe, Püree oder Tomatenkonzentrat, | frei | unbegrenzt |  |
-|  | – in Behältnissen von nicht mehr als 5 kg |  |  |  |
-| 2003 10 00 | Pilze der Gattung *Agaricus*, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | 0.00 | 1 700 |  |
-|  | Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |  |
-| ex 2004 90 18 | – in Behältnissen von mehr als 5 kg | 17.50 | unbegrenzt |  |
-| ex 2004 90 49 | – in Behältnissen von nicht mehr als 5 kg | 24.50 | unbegrenzt |  |
-|  | Spargel, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: | frei | unbegrenzt |  |
-| 2005 60 10 | – in Behältnissen von mehr als 5 kg |  |  |  |
-| 2005 60 90 | – in Behältnissen von nicht mehr als 5 kg |  |  |  |
-|  | Oliven, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: | frei | unbegrenzt |  |
-| 2005 70 10 | – in Behältnissen von mehr als 5 kg |  |  |  |
-| 2005 70 90 | – in Behältnissen von nicht mehr als 5 kg |  |  |  |
-|  | Kapern und Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |  |
-| ex 2005 99 11 | – in Behältnissen von mehr als 5 kg | 17.50 | unbegrenzt |  |
-| ex 2005 99 41 | – in Behältnissen von nicht mehr als 5 kg | 24.50 | unbegrenzt |  |
-| 2008 30 90 | Zitrusfrüchte, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | frei | unbegrenzt |  |
-| 2008 50 10 | Aprikosenpulpe, in anderer Weise zubereitet oder haltbar gemacht, ohne Zusatz von Zucker oder anderen Süssstoffen, anderweit weder genannt noch inbegriffen | 10.— | unbegrenzt |  |
-| 2008 50 90 | Aprikosen, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | 15.— | unbegrenzt |  |
-| 2008 70 10 | Pfirsichpulpe, in anderer Weise zubereitet oder haltbar gemacht, ohne Zusatz von Zucker oder anderen Süssstoffen, anderweit weder genannt noch inbegriffen | frei | unbegrenzt |  |
-| 2008 70 90 | Pfirsiche, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | frei | unbegrenzt |  |
-|  | Saft von anderen Zitrusfrüchten als Orangen, Pampelmusen oder Grapefruit, nicht gegoren, ohne Zusatz von Alkohol: |  |  |  |
-| ex 2009 39 19 | – ohne Zusatz von Zucker oder anderem Süssstoffen, eingedickt | 6.— | unbegrenzt |  |
-| ex 2009 39 20 | – mit Zusatz von Zucker oder anderen Süssstoffen eingedickt | 14.— | unbegrenzt |  |
-|  | Süssweine, Weinspezialitäten und Mistellen in Behältnissen: |  |  |  |
-| 2204 21 50 | – mit einem Fassungsvermögen von nicht mehr als 2 l<sup>(</sup><sup>5)</sup> | 8.50 | unbegrenzt |  |
-| 2204 29 50 | – mit einem Fassungsvermögen von mehr als 2 l<sup>(</sup><sup>5)</sup> | 8.50 | unbegrenzt |  |
-| ex 2204 21 50 | Portwein, in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l, gemäss Beschreibung<sup>(</sup><sup>6)</sup> | frei | 1 000 hl |  |
-| ex 2204 21 21 | Retsina (griechischer Weisswein), in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l, gemäss Beschreibung<sup>(</sup><sup>7)</sup> | frei | 500 hl |  |
-|  | Retsina (griechischer Weisswein), in Behältnissen mit einem Fassungsvermögen von mehr als 2 l, gemäss Beschreibung<sup>(</sup><sup>7)</sup>, mit einem Alkoholgehalt: |  |  |  |
-| ex 2204 29 21 | – von mehr als 13 % vol. |  |  |  |
-| ex 2204 29 22 | – von nicht mehr als 13 % vol. |  |  |  |
-| <sup>(</sup><sup>1)</sup>Einschliesslich 480 t für Parma und San-Daniele-Schinken gemäss dem Briefwechsel zwischen der Schweiz und der EG vom 25. Januar 1972.<sup>(2)</sup> Einschliesslich 170 t Bresaola gemäss dem Briefwechsel zwischen der Schweiz und der EG vom 25. Januar 1972.<sup>(</sup><sup>3)</sup>Im Rahmen eines jährlichen Gesamtkontingents von 60 000 Pflanzen.<sup>(</sup><sup>4)</sup>Einschliesslich der Garantiefondsbeiträge zur Finanzierung der Pflichtlagerhaltung.<sup>(</sup><sup>5)</sup>Gilt nur für Erzeugnisse im Sinne von Anhang 7 des Abkommens.<sup>(</sup><sup>6)</sup>Beschreibung: Als «Portwein» gilt Qualitätswein aus dem bestimmten Anbaugebiet Porto in Portugal im Sinne der Verordnung (EG) Nr. 1493/1999.<sup>(</sup><sup>7)</sup>Beschreibung: Unter «Retsina» versteht man Tafelwein im Sinne der gemeinschaftlichen Rechtsvorschriften gemäss Anhang VII Abschnitt A Nummer 2 der Verordnung (EG) Nr. 1493/1999. |  |  |  |  |
+| Position des schweizerischen Zolltarifs | Warenbezeichnung | Zollsatz <br>in CHF / 100 kg brutto | Jährliche Menge in Nettogewicht (Tonnen) |
+|---|---|---|---|
+| 0101 29 91 | Pferde, lebend (ausgenommen reinrassige Zuchttiere und Tiere zum Schlachten) (in Stück) | 0.00 | 100 Stück |
+| 0204 50 10 | Fleisch von Ziegen, frisch, gekühlt oder gefroren | 40.00 | 100 |
+| 0207 14 81 | Brüste von Hühnern, gefroren | 15.00 | 2 100 |
+| 0207 14 91 | Stücke und geniessbare Schlachtnebenprodukte von Hühnern, einschliesslich Lebern (ausgenommen Brüste), gefroren | 15.00 | 1 200 |
+| 0207 27 81 | Brüste von Truthühnern, gefroren | 15.00 | 800 |
+| 0207 27 91 | Stücke und geniessbare Schlachtnebenprodukte von Truthühnern, einschliesslich Lebern (ausgenommen Brüste), gefroren | 15.00 | 600 |
+| 0207 42 10 | Enten, nicht in Stücke zerteilt, gefroren | 15.00 | 700 |
+|  | Fettlebern von Enten oder Gänsen, frisch oder gekühlt |  |  |
+| 0207 43 00 | – von Enten |  |  |
+| 0207 53 00 | – von Gänsen | 9.50 | 20 |
+|  | Stücke und geniessbare Schlachtnebenprodukte von Enten, Gänsen oder Perlhühnern, gefroren (ausgenommen Fettlebern) |  |  |
+| 0207 45 91 | – von Enten |  |  |
+| 0207 55 91 | – von Gänsen |  |  |
+| 0207 60 91 | – von Perlhühnern | 15.00 | 100 |
+| 0208 10 00 | Fleisch und geniessbare Schlachtnebenerzeugnisse von Kaninchen oder Hasen, frisch, gekühlt oder gefroren | 11.00 | 1 700 |
+| 0208 90 10 | Fleisch und geniessbare Schlachtnebenprodukte von Wild, frisch, gekühlt oder gefroren (ausgenommen von Hasen und Wildschweinen) | 0.00 | 100 |
+| ex 0210 11 91 | Schinken und Stücke davon, nicht ausgebeint, von Tieren der Schweinegattung (ausgenommen Wildschwein), gesalzen oder in Salzlake, getrocknet oder geräuchert |  |  |
+| ex 0210 19 91 | Schinken und Stücke davon, ausgebeint, von Tieren der Schweinegattung (ausgenommen Wildschwein), gesalzen oder in Salzlake, getrocknet oder geräuchert | 0.00 | 1 000 (1) |
+| 0210 20 10 | Fleisch von Tieren der Rindviehgattung, getrocknet | 0.00 | 200 (2) |
+|  | Vogeleier für den Konsum, in der Schale |  |  |
+| ex 0407 21 10 | – von Hühnern (Gallus domesticus), frisch |  |  |
+| ex 0407 29 10 | – andere, frisch |  |  |
+| ex 0407 90 10 | – andere, haltbar gemacht oder gekocht | 47.00 | 150 |
+| ex 0409 00 00 | Natürlicher Honig, von Akazien | 8.00 | 200 |
+| ex 0409 00 00 | Natürlicher Honig, anderer (ausgenommen von Akazien) | 26.00 | 50 |
+| 0602 10 00 | Stecklinge, unbewurzelt, und Pfropfreiser | 0.00 | unbegrenzt |
+|  | Unterlagen von Kernobst (Sämlinge, Pflänzlinge): |  |  |
+| 0602 20 11 | – veredelt, mit nackten Wurzeln |  |  |
+| 0602 20 19 | – veredelt, mit Wurzelballen |  |  |
+| 0602 20 21 | – nicht veredelt, mit nackten Wurzeln |  |  |
+| 0602 20 29 | – nicht veredelt, mit Wurzelballen | 0.00 | (3) |
+|  | Unterlagen von Steinobst (Sämlinge, Pflänzlinge): |  |  |
+| 0602 20 31 | – veredelt, mit nackten Wurzeln |  |  |
+| 0602 20 39 | – veredelt, mit Wurzelballen |  |  |
+| 0602 20 41 | – nicht veredelt, mit nackten Wurzeln |  |  |
+| 0602 20 49 | – nicht veredelt, mit Wurzelballen | 0.00 | (3) |
+|  | Pflanzen von geniessbaren Fruchtarten, ausgenommen Unterlagen von Kern- oder Steinobst (Sämlinge, Pflänzlinge): |  |  |
+| 0602 20 51 | – wurzelnackt |  |  |
+| 0602 20 59 | – andere als mit nackten Wurzeln | 0.00 | unbegrenzt |
+|  | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit nackten Wurzeln: |  |  |
+| 0602 20 71 | – von Kernobst |  |  |
+| 0602 20 72 | – von Steinobst | 0.00 | (3) |
+| 0602 20 79 | – andere als von Kern- oder Steinobst | 0.00 | unbegrenzt |
+|  | Bäume, Sträucher und Stauden von geniessbaren Fruchtarten, mit Wurzelballen: |  |  |
+| 0602 20 81 | – von Kernobst |  |  |
+| 0602 20 82 | – von Steinobst | 0.00 | (3) |
+| 0602 20 89 | – andere als von Kern- oder Steinobst | 0.00 | unbegrenzt |
+| 0602 30 00 | Rhododendren und Azaleen, auch veredelt | 0.00 | unbegrenzt |
+|  | Rosen, auch veredelt: |  |  |
+| 0602 40 10 | – Rosenwildlinge und Rosenwildstämme |  |  |
+|  | – andere als Rosenwildlinge und Rosenwildstämme: |  |  |
+| 0602 40 91 | – wurzelnackt |  |  |
+| 0602 40 99 | – andere als mit nackten Wurzeln, mit Wurzelballen | 0.00 | unbegrenzt |
+|  | Setzlinge (Sämlinge, Pflänzlinge) von Nutzpflanzen; Pilzmycel |  |  |
+| 0602 90 11 | – Gemüsesetzlinge und Rollrasen |  |  |
+| 0602 90 12 | – Pilzmycel |  |  |
+| 0602 90 19 | – andere als Gemüsesetzlinge, Rollrasen oder Pilzmycel | 0.00 | unbegrenzt |
+|  | Andere lebende Pflanzen (einschliesslich ihrer Wurzeln): |  |  |
+| 0602 90 91 | – wurzelnackt |  |  |
+| 0602 90 99 | – andere als mit nackten Wurzeln, mit Wurzelballen | 0.00 | unbegrenzt |
+| 0603 11 10 | Rosen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
+| 0603 12 10 | Nelken, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
+| 0603 13 10 | Orchideen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
+| 0603 14 10 | Chrysanthemen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
+| 0603 15 10 | Lilien (Lilium spp.), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober |  |  |
+|  | Andere Blüten und Blütenknospen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober: |  |  |
+| 0603 19 11 | – verholzend |  |  |
+| 0603 19 18 | – – andere als verholzend | 0.00 | 1 000 |
+| 0603 12 30 | Nelken, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April | 0.00 | unbegrenzt |
+| 0603 13 30 | Orchideen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
+| 0603 14 30 | Chrysanthemen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
+| 0603 15 30 | Lilien (*Lilium* spp.), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
+| 0603 19 30 | Tulpen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April |  |  |
+|  | Blüten und Blütenknospen (ausser Nelken, Rosen, Orchideen und Chrysanthemen), geschnitten, zu Binde- oder Zierzwecken, frisch, vom 26. Oktober bis 30. April: |  |  |
+| 0603 19 31 | – verholzend |  |  |
+| 0603 19 38 | – andere als verholzend | 0.00 | unbegrenzt |
+|  | Tomaten, frisch oder gekühlt |  |  |
+| 0702 00 10 | Cherry-Tomaten (Kirschentomaten):– vom 21. Oktober bis 30. April |  |  |
+| 0702 00 20 | Peretti-Tomaten (längliche Form):– vom 21. Oktober bis 30. April |  |  |
+| 0702 00 30 | andere Tomaten, mit einem Durchmesser von 80 mm oder mehr (sog. Fleischtomaten):<br>vom 21. Oktober bis 30. April |  |  |
+| 0702 00 90 | andere:<br>vom 21. Oktober bis 30. April | 0.00 | 10 000 |
+|  | Eisbergsalat ohne Umblatt: |  |  |
+| 0705 11 11 | – vom 1. Januar bis Ende Februar | 0.00 | 2 000 |
+|  | Witloof-Zichorie, frisch oder gekühlt: |  |  |
+| 0705 21 10 | – vom 21. Mai bis 30. September | 0.00 | 2 000 |
+| 0707 00 10 | Salatgurken, vom 21. Oktober bis 14. April | 5.00 | 200 |
+| 0707 00 30 | Einmachgurken mit einer Länge von mehr als 6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom<br>21. Oktober bis 14. April | 5.00 | 100 |
+| 0707 00 31 | Einmachgurken mit einer Länge von mehr als 6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom<br>15. April bis 20. Oktober | 5.00 | 2 100 |
+| 0707 00 50 | Cornichons, frisch oder gekühlt | 3.50 | 800 |
+|  | Auberginen, frisch oder gekühlt: |  |  |
+| 0709 30 10 | – vom 16. Oktober bis 31. Mai | 0.00 | 1 000 |
+| 0709 51 000709 59 00 | Pilze, frisch oder gekühlt, der Gattung *Agaricus* oder andere, ausgenommen Trüffeln | 0.00 | unbegrenzt |
+|  | Peperoni, frisch oder gekühlt: |  |  |
+| 0709 60 11 | – vom 1. November bis 31. März | 2.50 | unbegrenzt |
+| 0709 60 12 | Peperoni, frisch oder gekühlt, vom 1. April bis 31. Oktober | 5.00 | 1 300 |
+|  | Zucchetti (einschliesslich Zucchettiblüten), frisch oder gekühlt: |  |  |
+| 0709 99 50 | – vom 31. Oktober bis 19. April | 0.00 | 2 000 |
+| ex 0710 80 90 | Pilze, auch in Wasser oder Dampf gekocht, gefroren | 0.00 | unbegrenzt |
+| 0711 90 90 | Gemüse und Gemüsemischungen, vorläufig haltbar gemacht (z. B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht geeignet | 0.00 | 150 |
+| 0712 20 00 | Getrocknete Zwiebeln, ganz, in Stücke oder Scheiben geschnitten, als Pulver oder sonst zerkleinert, jedoch nicht weiter zubereitet | 0.00 | 100 |
+| 0713 10 11 | Trockene Erbsen (*Pisum sativum*), ausgelöst, ganz, unbearbeitet, zu Futterzwecken | Ermässigung von 0.90 CHF auf den Zollsatz | 1 000 |
+| 0713 10 19 | Trockene Erbsen (*Pisum sativum*), ausgelöst, ganz, unbearbeitet (weder zu Futterzwecken noch zu technischen Zwecken oder zur Herstellung von Bier) | 0.00 | 1 000 |
+|  | Haselnüsse (*Corylus* spp.), frisch oder getrocknet: |  |  |
+| 0802 21 90 | – in der Schale, weder zu Futterzwecken noch zur Ölgewinnung |  |  |
+| 0802 22 90 | – ohne Schale, weder zu Futterzwecken noch zur Ölgewinnung | 0.00 | unbegrenzt |
+| 0802 32 90 | Schalenfrüchte | 0.00 | 100 |
+| ex 0802 90 90 | Pinienkerne, frisch oder getrocknet | 0.00 | unbegrenzt |
+| 0805 10 00 | Orangen, frisch oder getrocknet | 0.00 | unbegrenzt |
+|  | Mandarinen (einschliesslich Tangerinen und Satsumas), Wilkings und ähnliche Kreuzungen von Zitrusfrüchten, frisch oder getrocknet |  |  |
+| 0805 21 00 | Mandarinen, einschliesslich Tangerinen und Satsumas | 0.00 | unbegrenzt |
+| 0805 22 00 | Clementinen | 0.00 | unbegrenzt |
+| 0805 29 00 | andere | 0.00 | unbegrenzt |
+| 0807 11 00 | Wassermelonen, frisch | 0.00 | unbegrenzt |
+| 0807 19 00 | Melonen, frisch, andere als Wassermelonen | 0.00 | unbegrenzt |
+|  | Aprikosen, frisch, in offener Packung: |  |  |
+| 0809 10 11 | – vom 1. September bis 30. Juni |  |  |
+| 0809 10 91 | in anderer Verpackung:– vom 1. September bis 30. Juni | 0.00 | 2 100 |
+| 0809 40 13 | Pflaumen, frisch, in offener Packung, vom 1. Juli bis 30. September | 0.00 | 600 |
+| 0810 10 10 | Erdbeeren, frisch, vom 1. September bis 14. Mai | 0.00 | 10 000 |
+| 0810 10 11 | Erdbeeren, frisch, vom 15. Mai bis 31. August | 0.00 | 200 |
+| 0810 20 11 | Himbeeren, frisch, vom 1. Juni bis 14. September | 0.00 | 250 |
+| 0810 50 00 | Kiwis, frisch | 0.00 | unbegrenzt |
+| ex 0811 10 00 | Erdbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur industriellen Weiterverarbeitung | 10.00 | 1 000 |
+| ex 0811 20 90 | Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, Johannisbeeren und Stachelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur industriellen Weiterverarbeitung | 10.00 | 1 200 |
+| 0811 90 10 | Heidelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen | 0.00 | 200 |
+| 0811 90 90 | Geniessbare Früchte, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen (mit Ausnahme von Erdbeeren, Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, schwarzen, weissen oder roten Johannisbeeren und Stachelbeeren, Heidelbeeren und tropischen Früchten) | 0.00 | 1 000 |
+| 0904 22 00 | Früchte der Gattungen «Capsicum» oder «Pimenta», getrocknet oder gemahlen oder sonst zerkleinert | 0.00 | 150 |
+| 0910 20 00 | Safran | 0.00 | unbegrenzt |
+|  | Weizen und Mengkorn (mit Ausnahme von Hartweizen), zu Futterzwecken |  |  |
+| 1001 99 31 | – anderes Getreide des Kapitels 10 enthaltend |  |  |
+| 1001 99 39 | – andere | Ermässigung von 0.60 CHF auf den Zollsatz | 50 000 |
+|  | Mais zu Futterzwecken |  |  |
+| 1005 90 31 | – anderes Getreide des Kapitels 10 enthaltend |  |  |
+| 1005 90 39 | – andere | Ermässigung von 0.50 CHF auf den Zollsatz | 13 000 |
+|  | Olivenöl, unbehandelt, nicht zu Futterzwecken: |  |  |
+| 1509 10 91 | – in Behältnissen aus Glas mit einem Fassungsvermögen von nicht mehr als 2 l | 60.60 (4) | unbegrenzt |
+| 1509 10 99 | – in Behältnissen aus Glas mit einem Fassungsvermögen von mehr als 2 l oder in anderen Behältnissen | 86.70 (4) | unbegrenzt |
+|  | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, nicht zu Futterzwecken: |  |  |
+| 1509 90 91 | – in Behältnissen aus Glas mit einem Fassungsvermögen von nicht mehr als 2 l | 60.60 (4) | unbegrenzt |
+| 1509 90 99 | – in Behältnissen aus Glas mit einem Fassungsvermögen von mehr als 2 l oder in anderen Behältnissen | 86.70 (4) | unbegrenzt |
+| ex 0210 19 91 | Schinken, in Salzlake, ohne Knochen, umgeben von einer Blase oder einem Kunstdarm («jambon en vessie») |  |  |
+| ex 0210 1991 | Knochenloses Kotelettstück, geräuchert («jambon saumoné») |  |  |
+| ex 0210 19 91ex 1602 49 10 | Schweinenacken, luftgetrocknet, auch gewürzt, ganz, in Stücken oder in dünnen Scheiben («Coppa») |  |  |
+| 1601 00 111601 00 21 | Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenerzeugnissen oder Blut; Lebensmittelzubereitungen auf der Grundlage dieser Erzeugnisse von Tieren der Positionen 0101 bis 0104, andere als Wildschweine | 0.00 | 3 715 |
+|  | Tomaten, ganz oder in Stücken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht: |  |  |
+| 2002 10 102002 10 20 | in Behältnissen von mehr als 5 kg in Behältnissen von nicht mehr als 5 kg | 2.50 4.50 | unbegrenzt unbegrenzt |
+|  | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, weder ganz noch in Stücken: |  |  |
+| 2002 90 10 | – in Behältnissen von mehr als 5 kg | 0.00 | unbegrenzt |
+| 2002 90 21 | Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen Würzzusätzen, in Behältnissen von nicht mehr als 5 kg | 0.00 | unbegrenzt |
+| 2002 90 29 | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, weder ganz noch in Stücken, Pulpe, Püree oder Tomatenkonzentrat, |  |  |
+|  | – in Behältnissen von nicht mehr als 5 kg | 0.00 | unbegrenzt |
+| 2003 10 00 | Pilze der Gattung Agaricus, anders als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | 0.00 | 1 700 |
+|  | Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
+| ex 2004 90 18 | – in Behältnissen von mehr als 5 kg | 17.50 | unbegrenzt |
+| ex 2004 90 49 | – in Behältnissen von nicht mehr als 5 kg | 24.50 | unbegrenzt |
+|  | Spargeln, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
+| 2005 60 10 | – in Behältnissen von mehr als 5 kg |  |  |
+| 2005 60 90 | – in Behältnissen von nicht mehr als 5 kg | 0.00 | unbegrenzt |
+|  | Oliven, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
+| 2005 70 10 | – in Behältnissen von mehr als 5 kg |  |  |
+| 2005 70 90 | – in Behältnissen von nicht mehr als 5 kg | 0.00 | unbegrenzt |
+|  | Kapern und Artischocken, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006: |  |  |
+| ex 2005 99 11 | – in Behältnissen von mehr als 5 kg | 17.50 | unbegrenzt |
+| ex 2005 99 41 | – in Behältnissen von nicht mehr als 5 kg | 24.50 | unbegrenzt |
+| 2008 30 90 | Zitrusfrüchte, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | 0.00 | unbegrenzt |
+| 2008 50 10 | Aprikosenpulpe, in anderer Weise zubereitet oder haltbar gemacht, ohne Zusatz von Zucker oder anderen Süssstoffen, anderweit weder genannt noch inbegriffen | 10.00 | unbegrenzt |
+| 2008 50 90 | Aprikosen, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | 15.00 | unbegrenzt |
+| 2008 70 10 | Pfirsichpulpe, in anderer Weise zubereitet oder haltbar gemacht, ohne Zusatz von Zucker oder anderen Süssstoffen, anderweit weder genannt noch inbegriffen | 0.00 | unbegrenzt |
+| 2008 70 90 | Pfirsiche, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder genannt noch inbegriffen | 0.00 | unbegrenzt |
+|  | Saft von anderen Zitrusfrüchten als Orangen, Pampelmusen oder Grapefruit, nicht gegoren, ohne Zusatz von Alkohol: |  |  |
+| ex 2009 39 19 | – ohne Zusatz von Zucker oder anderen Süssstoffen, eingedickt | 6.00 | unbegrenzt |
+| ex 2009 39 20 | – mit Zusatz von Zucker oder anderen Süssstoffen, eingedickt | 14.00 | unbegrenzt |
+|  | Süssweine, Weinspezialitäten und Mistellen in Behältnissen: |  |  |
+| 2204 21 50 | – mit einem Fassungsvermögen von nicht mehr als 2 l (5) | 8.50 | unbegrenzt |
+| 2204 22 50 | – mehr als 2 l bis 10 l (5) | 8.50 | unbegrenzt |
+| 2204 29 60 | – mit einem Fassungsvermögen von mehr als 10 l (5) | 8.50 | unbegrenzt |
+| ex 2204 21 50 | Portwein, in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l, gemäss Beschreibung (6) | 0.00 | 1 000 hl |
+|  | Retsina (griechischer Weisswein) gemäss Beschreibung (7) |  |  |
+| ex 2204 21 21 | – in Behältnissen mit einem Inhalt von 2 l oder weniger |  |  |
+|  | – in Behältnissen mit einem Inhalt von mehr als 2 l bis 10 l, mit einem Alkoholgehalt: |  |  |
+| ex 2204 22 21 | – – von mehr als 13 % vol. |  |  |
+| ex 2204 22 22 | – – von nicht mehr als 13 % vol. |  |  |
+|  | – in Behältnissen mit einem Inhalt von mehr als 10 Liter, mit einem Alkoholgehalt von: |  |  |
+| ex 2204 29 23 | – – mehr als 13 % vol. |  |  |
+| ex 2204 29 24 | – – nicht mehr als 13 % vol. | 0.00 | 500 hl |
+|  | Hunde- und Katzenfutter, in Aufmachungen für den Einzelverkauf, in luftdicht verschlossenen Behältnissen; |  |  |
+| 2309 10 21 | – Milchpulver oder Molke enthaltend |  |  |
+| 2309 10 29 | – andere | 0.00 | 6 000 (8) |
+| <sup>(1)</sup> Einschliesslich 480 Tonnen für Parma- und San-Daniele-Schinken gemäss dem Briefwechsel zwischen der Schweiz und der EG vom 25. Januar 1972.<sup>(2)</sup> Einschliesslich 170 Tonnen Bresaola gemäss dem Briefwechsel zwischen der Schweiz und der EG vom 25. Januar 1972.<sup>(3)</sup> Im Rahmen eines jährlichen Gesamtkontingents von 60 000 Pflanzen.<sup>(4)</sup> Einschliesslich der Garantiefondsbeiträge zur Finanzierung der Pflichtlagerhaltung.<sup>(5)</sup> Gilt nur für Erzeugnisse im Sinne von Anhang 7 des Abkommens.<sup>(6)</sup> Beschreibung: Als «Portwein» gilt Qualitätswein aus dem bestimmten Anbaugebiet Porto in Portugal im Sinne der Verordnung (EG) Nr. 1493/1999.<sup>(7)</sup> Beschreibung: Unter «Retsina» versteht man Tafelwein im Sinne der gemeinschaftlichen Rechtsvorschriften gemäss Anhang VII Abschnitt A Nummer 2 der Verordnung (EG) Nr. 1493/1999.<sup>(8)</sup> Der Europäischen Gemeinschaft von der Schweiz gewährte Zugeständnisse gemäss dem Briefwechsel vom 30. Juni 1996. |  |  |  |
 
 Anhang 2
 
-# Zugeständnisse der Gemeinschaft
+# Zugeständnisse der Europäischen Union
 
-Die Gemeinschaft räumt für nachstehende Erzeugnisse aus der Schweiz – gegebenenfalls im Rahmen einer festgesetzten jährlichen Menge – folgende Zugeständnisse ein:
+Die Europäische Union räumt für nachstehende Erzeugnisse mit Ursprung in der Schweiz – gegebenenfalls im Rahmen einer festgesetzten jährlichen Menge – die folgenden:
 
-| KN-Code | Bezeichnung | Zollsatz in EUR/100 kg Nettogewicht | Jährliche Menge in Tonnen Nettogewicht |
+| KN-Code | Warenbezeichnung | Zollsatz in EUR/100 kg Nettogewicht | Jährliche Menge in Nettogewicht (Tonnen) |
 |---|---|---|---|
-| 0102 90 41 0102 90 49 0102 90 51 0102 90 59 0102 90 61 0102 90 69 0102 90 71 0102 90 79 | Lebende Rinder mit einem Gewicht von mehr als 160 kg | 0.00 | 4 600 Stück |
-| ex 0210 20 90 | Fleisch von Rindern, ohne Knochen, getrocknet | frei | 1 200 |
-| ex 0401 30 | Rahm, mit einem Milchfettgehalt von mehr als 6 GHT | frei | 2 000 |
+| 0102 29 410102 29 490102 29 510102 29 590102 29 610102 29 690102 29 910102 29 99ex 0102 39 10ex 0102 90 91 | Lebende Rinder mit einem Gewicht von mehr als 160 kg | 0.00 | 4 600 Stück |
+| ex 0210 20 90 | Fleisch von Rindern, ohne Knochen, <br>getrocknet | 0.00 | 1 200 |
+| ex 0401 40 100401 40 900401 50 110401 50 190401 50 310401 50 390401 50 910401 50 99 | Rahm, mit einem Milchfettgehalt von mehr als 6 GHT | 0.00 | 2 000 |
 | 0403 10 | Joghurt |  |  |
-| 0402 29 11ex 0404 90 83 | Milch zur Ernährung von Säuglingen, in luftdicht verschlossenen Behältnissen mit einem Gewicht des Inhalts von 500 g oder weniger, mit einem Milchfettgehalt von mehr als 10 GHT<sup>(</sup><sup>1)</sup> | 43.80 | unbegrenzt |
-| 0602 | Andere lebende Pflanzen (einschliesslich ihrer Wurzeln), Stecklinge und Pfropfreiser; Pilzmycel | frei | unbegrenzt |
-| 0603 11 00 0603 12 00 0603 13 00 0603 14 00 0603 19 | Blumen und Blüten sowie deren Knospen, geschnitten, zu Binde- oder Zierzwecken, frisch | frei | unbegrenzt |
-| 0701 10 00 | Pflanzkartoffeln/Saatkartoffeln, frisch oder gekühlt | frei | 4 000 |
-| 0702 00 00 | Tomaten, frisch oder gekühlt | frei<sup>(</sup><sup>2)</sup> | 1 000 |
-| 0703 10 19 0703 90 00 | Speisezwiebeln, ausgenommen Steckzwiebeln, Porree/Lauch und andere Gemüse der Allium-Arten, frisch oder gekühlt | frei | 5 000 |
-| 0704 10 00 0704 90 | Kohl, Blumenkohl/Karfiol, Kohlrabi, Wirsingkohl und ähnliche geniessbare Kohlarten der Gattung Brassica, ausgenommen Rosenkohl/Kohlsprossen, frisch oder gekühlt | frei | 5 500 |
-| 0705 | Salate (*Lactuca sativa*) und Chicorée (*Cichor**i**um*-Arten), frisch oder gekühlt | frei | 3 000 |
-| 0706 10 00 | Karotten und Speisemöhren, Speiserüben, frisch oder gekühlt | frei | 5 000 |
-| 0706 90 100706 90 90 | Rote Rüben, Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, ausgenommen Meerrettich (*Cochlearia arm**o**racia*), frisch oder gekühlt | frei | 3 000 |
-| 0707 00 05 | Gurken, frisch oder gekühlt | frei<sup>(</sup><sup>2)</sup> | 1 000 |
-| 0708 20 00 | Bohnen (*Vigna*-Arten, *Phaseolus*-Arten), frisch oder gekühlt | frei | 1 000 |
-| 0709 30 00 | Auberginen, frisch oder gekühlt | frei | 500 |
-| 0709 40 00 | Sellerie, ausgenommen Knollensellerie, frisch oder gekühlt | frei | 500 |
-| 0709 51 000709 59 | Pilze und Trüffeln, frisch oder gekühlt | frei | unbegrenzt |
-| 0709 70 00 | Gartenspinat, Neuseelandspinat und Gartenmelde, frisch oder gekühlt | frei | 1 000 |
-| 0709 90 10 | Salate (ausgenommen solche der Art *Lactuca sativa*sowie Chicorée (*Cichor**i**um*-Arten)) | frei | 1 000 |
-| 0709 90 20 | Mangold und Karde | frei | 300 |
-| 0709 90 50 | Fenchel, frisch oder gekühlt | frei | 1 000 |
-| 0709 90 70 | Zucchini (Courgettes), frisch oder gekühlt | Frei<sup>(2)</sup> | 1 000 |
-| 0709 90 90 | Anderes Gemüse, frisch oder gekühlt | frei | 1 000 |
-| 0710 80 610710 80 69 | Pilze, auch in Wasser oder Dampf gekocht, gefroren | frei | unbegrenzt |
-| 0712 90 | Gemüse, getrocknet, auch in Stücke oder Scheiben geschnitten, als Pulver oder sonst zerkleinert, auch aus vorher gekochtem, jedoch nicht weiter zubereitetem Gemüse, ausgenommen Speisezwiebeln, Pilze und Trüffeln | frei | unbegrenzt |
-| ex 0808 10 80 | Äpfel, andere als Mostäpfel, frisch | frei<sup>(</sup><sup>2)</sup> | 3 000 |
-| 0808 20 | Birnen und Quitten, frisch | frei<sup>(</sup><sup>2)</sup> | 3 000 |
-| 0809 10 00 | Aprikosen/Marillen, frisch | frei<sup>(</sup><sup>2)</sup> | 500 |
-| 0809 20 95 | Kirschen, andere als Sauerkirschen/Weichseln (*Prunus cerasus*), frisch | frei<sup>(</sup><sup>2)</sup> | 1 500<sup>(</sup><sup>3)</sup> |
-| 0809 40 | Pflaumen und Schlehen, frisch | frei<sup>(</sup><sup>2)</sup> | 1 000 |
-| 0810 10 00 | Erdbeeren | frei | 200 |
-| 0810 20 10 | Himbeeren, frisch | frei | 100 |
-| 0810 20 90 | Brombeeren, Maulbeeren und Loganbeeren, frisch | frei | 100 |
-| 1106 30 10 | Mehl, Griess und Pulver von Bananen | frei | 5 |
-| 1106 30 90 | Mehl, Griess und Pulver von anderen Früchten des Kapitels 8 | frei | unbegrenzt |
-| ex 0210 19 50 | Schinken, in Salzlake, ohne Knochen, umgeben von einer Blase oder einem Kunstdarm | frei | 1 900 |
+| 0402 29 11ex 0404 90 83 | Milch zur Ernährung von Säuglingen, in luftdicht verschlossenen Behältnissen mit einem Gewicht des Inhalts von 500 g oder weniger, mit einem Milchfettgehalt von mehr als 10 GHT (1) | 43.80 | unbegrenzt |
+| 0602 | Andere lebende Pflanzen (einschliesslich ihrer Wurzeln), Stecklinge und Pfropfreiser; Pilzmycel | 0.00 | unbegrenzt |
+| 0603 11 000603 12 000603 13 000603 14 000603 15 000603 19 | Blumen und Blüten sowie deren Knospen, geschnitten, zu Binde- oder Zierzwecken, frisch | 0.00 | unbegrenzt |
+| 0701 10 00 | Pflanzkartoffeln/Saatkartoffeln, frisch oder gekühlt | 0.00 | 4 000 |
+| 0702 00 00 | Tomaten, frisch oder gekühlt | 0.00 (2) | 1 000 |
+| 0703 10 190703 90 00 | Speisezwiebeln (andere als Steckzwiebeln) Porree/Lauch und andere Gemüse der Allium-Arten, frisch oder gekühlt | 0.00 | 5 000 |
+| 0704 10 000704 90 | Kohl, Blumenkohl/Karfiol, Kohlrabi, Wirsingkohl und ähnliche geniessbare Kohlarten der Gattung Brassica, ausgenommen Rosenkohl/Kohlsprossen, frisch oder gekühlt | 0.00 | 5 500 |
+| 0705 | Salate (Lactuca sativa) und Chicorée (Cichorium spp.), frisch oder gekühlt | 0.00 | 3 000 |
+| 0706 10 00 | Karotten und Speisemöhren, Speiserüben, frisch oder gekühlt | 0.00 | 5 000 |
+| 0706 90 100706 90 90 | Rote Rüben, Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, ausgenommen Meerrettich/Kren (*Cochlearia armoracia*), frisch oder gekühlt | 0.00 | 3 000 |
+| 0707 00 05 | Gurken, frisch oder gekühlt | 0.00 (2) | 1 000 |
+| 0708 20 00 | Bohnen (*Vigna* spp., *Phaseolus* spp.), frisch oder gekühlt | 0.00 | 1 000 |
+| 0709 30 00 | Auberginen, frisch oder gekühlt | 0.00 | 500 |
+| 0709 40 00 | Sellerie, ausgenommen Knollensellerie, frisch oder gekühlt | 0.00 | 500 |
+| 0709 51 000709 59 | Pilze und Trüffeln, frisch oder gekühlt | 0.00 | unbegrenzt |
+| 0709 70 00 | Gartenspinat, Neuseelandspinat und Gartenmelde, frisch oder gekühlt | 0.00 | 1 000 |
+| 0709 99 10 | Salate (ausgenommen solche der Art *Lactuca sativa* sowie Chicorée (*Cichorium* spp.) | 0.00 | 1 000 |
+| 0709 99 20 | Mangold und Karde, frisch oder gekühlt | 0.00 | 300 |
+| 0709 99 50 | Fenchel, frisch oder gekühlt | 0.00 | 1 000 |
+| 0709 93 10 | Zucchini (Courgettes), frisch oder gekühlt | 0.00 (2) | 1 000 |
+| 0709 93 900709 99 90 | Anderes Gemüse, frisch oder gekühlt | 0.00 | 1 000 |
+| 0710 80 610710 80 69 | Pilze, auch in Wasser oder Dampf gekocht, gefroren | 0.00 | unbegrenzt |
+| 0712 90 | Gemüse, getrocknet, auch in Stücke oder Scheiben geschnitten, als Pulver oder sonst zerkleinert, auch aus vorher gekochtem, jedoch nicht weiter zubereitetem Gemüse, ausgenommen Speisezwiebeln, Pilze und Trüffeln | 0.00 | unbegrenzt |
+| ex 0808 10 80 | Äpfel, andere als Mostäpfel, frisch | 0.00 (2) | 3 000 |
+| 0808 300808 40 | Birnen, frisch, und Quitten, frisch | 0.00 (2) | 3 000 |
+| 0809 10 00 | Aprikosen/Marillen, frisch | 0.00 (2) | 500 |
+| 0809 29 00 | Kirschen, andere als Sauerkirschen/Weichseln (*Prunus cerasus*), frisch | 0.00 (2) | 1 500 (3) |
+| 0809 40 | Pflaumen und Schlehen, frisch | 0.00 (2) | 1 000 |
+| 0810 10 00 | Erdbeeren | 0.00 | 200 |
+| 0810 20 10 | Himbeeren, frisch | 0.00 | 100 |
+| 0810 20 90 | Brombeeren, Maulbeeren und Loganbeeren, frisch | 0.00 | 100 |
+| 1106 30 10 | Mehl, Griess und Pulver von Bananen | 0.00 | 5 |
+| 1106 30 90 | Mehl, Griess und Pulver von anderen Früchten des Kapitels 8 | 0.00 | unbegrenzt |
+| ex 0210 19 50 | Schinken, in Salzlake, ohne Knochen, umgeben von einer Blase oder einem Kunstdarm | 0.00 | 1 900 |
 | ex 0210 19 81 | Knochenloses Kotelettstück, geräuchert |  |  |
-| ex 1601 00 | Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenerzeugnissen oder Blut; Lebensmittelzubereitungen auf der Grundlage dieser Erzeugnisse von Tieren der Positionen 0101–0104, andere als Wildschweine |  |  |
 | ex 0210 19 81ex 1602 49 19 | Schweinenacken, luftgetrocknet, auch gewürzt, ganz, in Stücken oder in dünnen Scheiben |  |  |
-| ex 2002 90 91ex 2002 90 99 | Pulver von Tomaten, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| 2003 90 00 | Pilze, andere der Gattung *Agaricus*, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | frei | unbegrenzt |
-| 0710 10 00 | Kartoffeln, auch in Wasser oder Dampf gekocht, gefroren | frei | 3 000 |
-| 2004 10 10 2004 10 99 | Kartoffeln, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren, ausgenommen Erzeugnisse der Position 2006, andere als in Form von Mehl, Griess oder Flocken |  |  |
-| 2005 20 80 | Kartoffeln, ohne Essig zubereitet oder haltbar gemacht, nicht gefroren, ausgenommen Erzeugnisse der Position 2006, andere als Zubereitungen in Form von Mehl, Griess oder Flocken bzw. Zubereitungen in dünnen Scheiben, in Fett oder in Öl gebacken, auch gesalzen oder aromatisiert, in luftdicht verschlossenen Verpackungen, zum unmittelbaren Genuss geeignet |  |  |
-| ex 2005 91 00ex 2005 99 | Pulver aus Gemüse und Mischungen von Gemüsen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| ex 2008 30 | Flocken und Pulver von Zitrusfrüchten, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4</sup><sup>)</sup> | frei | unbegrenzt |
-| ex 2008 40 | Flocken und Pulver von Birnen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| ex 2008 50 | Flocken und Pulver von Aprikosen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| 2008 60 | Kirschen, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssmitteln oder Alkohol, anderweit weder genannt noch inbegriffen | frei | 500 |
+| ex 1601 00 | Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenerzeugnissen oder Blut; Lebensmittelzubereitungen auf der Grundlage dieser Erzeugnisse von Tieren der Positionen 0101 bis 0104, andere als Wildschweine |  |  |
+| ex 2002 90 91ex 2002 90 99 | Pulver von Tomaten, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| 2003 90 90 | Pilze, andere als der Gattung Agaricus, anders als mit Essig oder Essigsäure zubereitet oder haltbar gemacht | 0.00 | unbegrenzt |
+| 0710 10 00 | Kartoffeln, auch in Wasser oder Dampf gekocht, gefroren |  |  |
+| 2004 10 102004 10 99 | Kartoffeln, anders als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren, ausgenommen Erzeugnisse der Position 2006, andere als in Form von Mehl, Griess oder Flocken |  |  |
+| 2005 20 80 | Kartoffeln, anders als mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, ausgenommen Erzeugnisse der Position 2006, andere als Zubereitungen in Form von Mehl, Griess oder Flocken und Zubereitungen in dünnen Scheiben, in Fett oder in Öl gebacken, auch gesalzen oder aromatisiert, in luftdicht verschlossenen Verpackungen, zum unmittelbaren Genuss geeignet | 0.00 | 3 000 |
+| ex 2005 91 00ex 2005 99 | Pulver aus Gemüse und Mischungen von Gemüsen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| ex 2008 30 | Flocken und Pulver von Zitrusfrüchten, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| ex 2008 40 | Flocken und Pulver von Birnen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| ex 2008 50 | Flocken und Pulver von Aprikosen/Marillen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| 2008 60 | Kirschen, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssmitteln oder Alkohol, anderweit weder genannt noch inbegriffen | 0.00 | 500 |
 | ex 0811 90 19ex 0811 90 39 | Kirschen, auch in Wasser oder Dampf gekocht, gefroren, mit Zusatz von Zucker oder anderen Süssmitteln |  |  |
-| 0811 90 80 | Süsskirschen, auch in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssmitteln |  |  |
-| ex 2008 70 | Flocken und Pulver von Pfirsichen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| ex 2008 80 | Flocken und Pulver von Erdbeeren, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| ex 2008 99 | Flocken und Pulver von anderen Früchten, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke<sup>(</sup><sup>4)</sup> | frei | unbegrenzt |
-| ex 2009 19 | Pulver von Orangensaft, auch mit Zusatz von Zucker oder anderen Süssmitteln | frei | unbegrenzt |
-| ex 2009 21 00ex 2009 29 | Pulver von Saft aus Pampelmusen oder Grapefruits, auch mit Zusatz von Zucker oder anderen Süssmitteln | frei | unbegrenzt |
-| ex 2009 31ex 2009 39 | Pulver von Saft aus anderen Zitrusfrüchten, auch mit Zusatz von Zucker oder anderen Süssmitteln | frei | unbegrenzt |
-| ex 2009 41ex 2009 49 | Pulver von Ananassaft, auch mit Zusatz von Zucker oder anderen Süssmitteln | frei | unbegrenzt |
-| ex 2009 71ex 2009 79 | Pulver von Apfelsaft, auch mit Zusatz von Zucker oder anderen Süssmitteln | frei | unbegrenzt |
-| ex 2009 80 | Pulver von Saft aus anderen Früchten oder Gemüsen, auch mit Zusatz von Zucker oder anderen Süssmitteln | frei | unbegrenzt |
-| <sup>(</sup><sup>1)</sup>Im Sinne dieser Unterposition gelten als «Milch zur Ernährung von Säuglingen» nur Erzeugnisse, die frei von pathogenen und toxikogenen Keimen sind und weniger als 10 000 lebensfähige aerobe Bakterien und weniger als 2 Colibakterien im Gramm enthalten.<sup>(2)</sup> Gegebenenfalls anstelle des Mindestsatzes der andere spezifische Zollsatz.<sup>(3)</sup> Einschliesslich der Menge von 1000 t gemäss dem Briefwechsel vom 14. Juli 1986.<sup>(</sup><sup>4)</sup>Vgl. gemeinsame Erklärung über die zolltarifliche Einreihung von Pulver von Gemüsen und Pulver von Früchten. |  |  |  |
+| 0811 90 80 | Kirschen, andere als Sauerkirschen/Weichseln (*Prunus cerasus*), auch in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssmitteln |  |  |
+| ex 2008 70 | Flocken und Pulver von Pfirsichen, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| ex 2008 80 | Flocken und Pulver von Erdbeeren, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| ex 2008 99 | Flocken und Pulver von anderen Früchten, auch mit Zusatz von Zucker, anderen Süssmitteln oder Stärke (4) | 0.00 | unbegrenzt |
+| ex 2009 19 | Pulver von Orangensaft, auch mit Zusatz von Zucker oder anderen Süssmitteln | 0.00 | unbegrenzt |
+| ex 2009 21 00ex 2009 29 | Pulver von Saft aus Pampelmusen oder Grapefruits, auch mit Zusatz von Zucker oder anderen Süssmitteln | 0.00 | unbegrenzt |
+| ex 2009 31ex 2009 39 | Pulver von Saft aus anderen Zitrusfrüchten, auch mit Zusatz von Zucker oder anderen Süssmitteln | 0.00 | unbegrenzt |
+| ex 2009 41ex 2009 49 | Pulver von Ananassaft, auch mit Zusatz von Zucker oder anderen Süssmitteln | 0.00 | unbegrenzt |
+| ex 2009 71ex 2009 79 | Pulver von Apfelsaft, auch mit Zusatz von Zucker oder anderen Süssmitteln | 0.00 | unbegrenzt |
+| ex 2009 81ex 2009 89 | Pulver von Saft aus anderen Früchten oder Gemüsen, auch mit Zusatz von Zucker oder anderen Süssmitteln | 0.00 | unbegrenzt |
+| <sup>(1)</sup> Im Sinne dieser Unterposition gelten als «Milch zur Ernährung von Säuglingen» nur Erzeugnisse, die frei von pathogenen und toxikogenen Keimen sind und weniger als 10 000 lebensfähige aerobe Bakterien und weniger als 2 Colibakterien im Gramm enthalten.<sup>(2)</sup> Gegebenenfalls anstelle des Mindestsatzes der andere spezifische Zollsatz.<sup>(3)</sup> Einschliesslich der Menge von 1000 Tonnen gemäss dem Briefwechsel vom 14. Juli 1986.<sup>(4)</sup> Vgl. gemeinsame Erklärung über die zolltarifliche Einreihung von Pulver von Gemüsen und Pulver von Früchten. |  |  |  |
 
 Anhang 3
 
@@ -617,7 +672,7 @@ Anlage 1
 - 1.1 Pflanzen der Arten *Amelanchier* Med., *Chaenomeles* Lindl., *Crataegus*L., *Cydonia* Mill., *Eriobotrya* Lindl., *Malus* Mill., Mespilus L., *Prunus*L., mit Ausnahme von *Prunus laurocerasus*L. et *Prunus lusitanica L*, *Pyracantha* Roem., Pyrus L. und Sorbus L., zum Anpflanzen bestimmt, ausgenommen Samen.
 - 1.2 Pflanzen von *Beta vulgaris*L. und *Humulus lupulus* L., zum Anpflanzen bestimmt, ausgenommen Samen.
 - 1.3 Pflanzen von ausläufer- oder knollenbildenden Arten von *Solanum*L. oder deren Hybriden, zum Anpflanzen bestimmt.
-- 1.4 Pflanzen von *Fortunella* Swingle, Poncirus Raf. und ihren Hybriden, *Cas**i**miroa* La Llave, *Clausena* Burm. f., *Vepris* Comm., *Zanthoxylum*L. und Vitis L., ausgenommen Früchte und Samen.
+- 1.4 Pflanzen von *Fortunella* Swingle, Poncirus Raf. und ihren Hybriden, *Casimiroa* La Llave, *Clausena* Burm. f., *Vepris* Comm., *Zanthoxylum*L. und Vitis L., ausgenommen Früchte und Samen.
 - 1.5 Unbeschadet der Nummer 1.6 Pflanzen von *Citrus*L., und deren Hybriden, ausgenommen Früchte und Samen.
 - 1.6 Früchte von *Citrus*L., *Fortunella* Swingle, *Poncirus* Raf., und ihre Hybriden, mit Blättern und Stielen.
 - 1.7
@@ -636,36 +691,36 @@ Anlage 1
 | ex 440199 | Holz von anderen als Nadelbäumen, (anderes als von den in der Unterpositions-Anmerkung 1 zu Kapitel 44 genannten tropischen Hölzern oder von anderen tropischen Hölzern, Eiche (*Quercus* spp.) oder Buche (*Fagus* spp.)), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm |
 
 - 2. Pflanzen, Pflanzenerzeugnisse und andere Gegenstände von Erzeugern mit Genehmigung für Erzeugung und Verkauf an Personen, die sich mit gewerbsmässiger Pflanzenerzeugung befassen, ausgenommen für den Verkauf an den Endverbraucher vorbereitete und verkaufsfertige Pflanzen, Pflanzenerzeugnisse und andere Gegenstände, sofern die zuständigen Dienststellen der EU-Mitgliedstaaten und der Schweiz sicherstellen, dass ihre Erzeugung deutlich von derjenigen anderer Erzeugnisse getrennt ist.
-- 2.1 Zum Anpflanzen bestimmte Pflanzen, ausgenommen Samen, der Gattungen *Abies* Mill. und *Apium graveolens*L., *Argyranthemum* spp., *Asparagus off**i**cinalis*L., *Aster* spp., *Brassica* spp., *Castanea* Mill., *Cucumis* spp., *Dend**r**anthema* (DC.) Des Moul., *Dianthus*L. et hybrides, *Exacum* spp., *Frag**a**ria L*, *Gerbera* Cass., *Gypsophila*L., alle Sorten von Neu-Guinea-Hybriden von *Impatiens*L., *Lactuca* spp., *Larix* Mill., *Leucanthemum*L., *Lupinus*L., *Pelargonium* l’Hérit. ex Ait., *Picea A.* Dietr., *Pinus*L., *Platanus*L., *Pop**u**lus*L., *Prunus laurocerasus*L., *Prunus lusitanica*L., *Pseudotsuga* Carr., Quercus L., *Rubus*L., *Spinacia*L., *Tanacetum*L., *Tsuga* Carr., *Verbena*L. und andere Pflanzen von krautigen Arten, ausser Pflanzen der Familie Gramineae und ausser Zwiebeln, Kormi, Rhizomen und Knollen.
+- 2.1 Zum Anpflanzen bestimmte Pflanzen, ausgenommen Samen, der Gattungen *Abies* Mill. und *Apium graveolens*L., *Argyranthemum* spp., *Asparagus officinalis*L., *Aster* spp., *Brassica* spp., *Castanea* Mill., *Cucumis* spp., *Dendranthema* (DC.) Des Moul., *Dianthus*L. et hybrides, *Exacum* spp., *Fragaria L*, *Gerbera* Cass., *Gypsophila*L., alle Sorten von Neu-Guinea-Hybriden von *Impatiens*L., *Lactuca* spp., *Larix* Mill., *Leucanthemum*L., *Lupinus*L., *Pelargonium* l’Hérit. ex Ait., *Picea A.* Dietr., *Pinus*L., *Platanus*L., *Populus*L., *Prunus laurocerasus*L., *Prunus lusitanica*L., *Pseudotsuga* Carr., Quercus L., *Rubus*L., *Spinacia*L., *Tanacetum*L., *Tsuga* Carr., *Verbena*L. und andere Pflanzen von krautigen Arten, ausser Pflanzen der Familie Gramineae und ausser Zwiebeln, Kormi, Rhizomen und Knollen.
 - 2.2 Pflanzen von Solanaceae, mit Ausnahme der unter Nummer 1.3 genannten, zum Anpflanzen bestimmt, ausgenommen Samen.
-- 2.3 Pflanzen von *Araceae*, *Marantaceae*, *Musaceae*, *Persea* spp. und *Strelitz**i**aceae*, bewurzelt, auch mit anhaftendem oder beigefügtem Nährsubstrat.
-- 2.4 Pflanzen von *Palmae*, die an der Basis des Stammes einen Durchmesser von über 5 cm aufweisen und zu folgenden Gattungen oder Arten zählen: *Brahea* Mart., *Butia* Becc., *Chamaerops*L., *Jubaea* Kunth., *Livistona* R. Br., *Pho**e**nix*L., *Sabal* Adans., *Syagrus* Mart., *Trachycarpus* H. Wendl., *Trithrinax* Mart., *Washingtonia* Raf.
+- 2.3 Pflanzen von *Araceae*, *Marantaceae*, *Musaceae*, *Persea* spp. und *Strelitziaceae*, bewurzelt, auch mit anhaftendem oder beigefügtem Nährsubstrat.
+- 2.4 Pflanzen von *Palmae*, die an der Basis des Stammes einen Durchmesser von über 5 cm aufweisen und zu folgenden Gattungen oder Arten zählen: *Brahea* Mart., *Butia* Becc., *Chamaerops*L., *Jubaea* Kunth., *Livistona* R. Br., *Phoenix*L., *Sabal* Adans., *Syagrus* Mart., *Trachycarpus* H. Wendl., *Trithrinax* Mart., *Washingtonia* Raf.
 - 2.5
   Pflanzen, Samen und Zwiebeln:
   - a) Samen und Zwiebeln von *Allium ascalonicum*L., *Allium cepa*L. und *Allium schoenoprasum*L., zum Anpflanzen bestimmt, und Pflanzen von *Allium porrum*L., zum Anpflanzen bestimmt;
   - b) Samen von *Medicago sativa*L.;
-  - c) Samen von *Helianthus annuus*L., *Solanum lycopersicum*L. und *Ph**a**seolus* L.
+  - c) Samen von *Helianthus annuus*L., *Solanum lycopersicum*L. und *Phaseolus* L.
 - 3. Zum Anpflanzen bestimmte Zwiebeln, Kormi, Knollen und Rhizome, die von Erzeugern mit Genehmigung für Erzeugung und Verkauf an Personen, die sich mit gewerbsmässiger Pflanzenerzeugung befassen, erzeugt werden, ausgenommen Pflanzen, Pflanzenerzeugnisse und andere Gegenstände, die für den Verkauf an den Endverbraucher vorbereitet und verkaufsfertig gemacht werden und bei denen die zuständigen amtlichen Stellen der Mitgliedstaaten gewährleisten, dass ihre Erzeugung deutlich von derjenigen anderer Erzeugnisse von *Camassia* Lindl., *Chionodoxa* Boiss., *Crocus flavus* Weston «Golden Yellow», *Dahlia* spp., *Galanthus*L., *Galtonia candicans* (Baker) Decne., Zwergformen und ihren Hybriden der Gattung *Gladiolus* Tourn. ex L., wie *Gladiolus callianthus* Marais, *Gladiolus colvillei* Sweet, *Gladiolus nanus* hort., *Gladiolus ramosus* hort. und *Gladiolus tubergenii* hort., sowie von *Hyacinthus*L., *Iris*L., *Ismene* Herbert, *Lilium* spp., *Muscari* Miller, *Narcissus*L., *Ornithogalum*L., *Puschkinia* Adams, *Scilla*L., *Tigridia* Juss. und *Tulipa*L. getrennt ist.
 
 ## B. Pflanzen, pflanzliche Erzeugnisse und andere Gegenstände mit Ursprung in anderen Gebieten als demjenigen einer der beiden Parteien, bei denen die pflanzenschutzrechtlichen Vorschriften bei der Einfuhr in die beiden Parteien gleichwertige Ergebnisse bewirken und die zwischen den beiden Parteien mit einem Pflanzenpass, wenn sie in Abschnitt A dieser Anlage genannt sind, oder andernfalls frei gehandelt werden können
 
-- 1. Unbeschadet der in Abschnitt C dieser Anlage genannten Pflanzen alle zum Anpflanzen bestimmten Pflanzen, ausgenommen Samen, jedoch einschliesslich Samen von Cruciferae, Gramineae, *Trifolium* spp., mit Ursprung in Argentinien, Australien, Bolivien, Chile, Neuseeland und Uruguay, den Gattungen Triticum, *Secale* und *X Triticosecale* aus Afghanistan, Indien, Iran, Irak, Mexiko, Nepal, Pakistan, Südafrika und den USA, von *Citrus*L., *Fo**r**tunella* Swingle und Poncirus Raf. und deren Hybriden, *Capsicum* spp., *Helianthus* *annuus* L., *Solanum lycopersicum* L., *Medicago sativa* L., *Prunus* L., Rubus L., *Oryza* spp., *Zea mais*L., *Allium ascalonicum*L., *All**i**um cepa*L., *Allium porrum*L., *Allium schoenoprasum*L. und *Phaseolus*L.
+- 1. Unbeschadet der in Abschnitt C dieser Anlage genannten Pflanzen alle zum Anpflanzen bestimmten Pflanzen, ausgenommen Samen, jedoch einschliesslich Samen von Cruciferae, Gramineae, *Trifolium* spp., mit Ursprung in Argentinien, Australien, Bolivien, Chile, Neuseeland und Uruguay, den Gattungen Triticum, *Secale* und *X Triticosecale* aus Afghanistan, Indien, Iran, Irak, Mexiko, Nepal, Pakistan, Südafrika und den USA, von *Citrus*L., *Fortunella* Swingle und Poncirus Raf. und deren Hybriden, *Capsicum* spp., *Helianthus* *annuus* L., *Solanum lycopersicum* L., *Medicago sativa* L., *Prunus* L., Rubus L., *Oryza* spp., *Zea mais*L., *Allium ascalonicum*L., *Allium cepa*L., *Allium porrum*L., *Allium schoenoprasum*L. und *Phaseolus*L.
 - 2.
   Pflanzenteile, ausgenommen Früchte und Samen, von:
-  - – *Castanea* Mill., *Dendranthema* (DC.) Des Moul., *Dianthus*L., *Gyps**o**phila*L., *Pelargonium* l’Hérit. ex Ait, *Phoenix* spp., *Populus*L., *Que**r**cus* L., *Solidago* L. und Schnittblumen von *Orchidaceae*;
+  - – *Castanea* Mill., *Dendranthema* (DC.) Des Moul., *Dianthus*L., *Gypsophila*L., *Pelargonium* l’Hérit. ex Ait, *Phoenix* spp., *Populus*L., *Quercus* L., *Solidago* L. und Schnittblumen von *Orchidaceae*;
   - – Nadelholz (*Coniferales*);
   - – *Acer saccharum* Marsh., mit Ursprung in den USA und Kanada;
   - – *Prunus*L., mit Ursprung in aussereuropäischen Ländern;
-  - – Schnittblumen von Aster spp., Eryngium L., *Hypericum*L., *Lisia**n**thus*L., *Rosa*L. und *Trachelium*L., mit Ursprung in aussereuropäischen Ländern;
+  - – Schnittblumen von Aster spp., Eryngium L., *Hypericum*L., *Lisianthus*L., *Rosa*L. und *Trachelium*L., mit Ursprung in aussereuropäischen Ländern;
   - – Blattgemüse von Apium *graveolens*L., *Ocimum*L., *Limnophila*L. und *Eryngium* L.;
   - – Blättern von *Manihot esculenta* Crantz;
   - – abgeschnittenen Ästen von *Betula*L., mit oder ohne Blattwerk;
-  - – abgeschnittenen Ästen von *Fraxinus*L., *Juglans ailantifolia* Carr., *Ju**g**lans mandshurica* Maxim., *Ulmus davidiana* Planch. und *Pterocarya rhoifolia*Siebold & Zucc., mit oder ohne Blattwerk, mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den USA;
+  - – abgeschnittenen Ästen von *Fraxinus*L., *Juglans ailantifolia* Carr., *Juglans mandshurica* Maxim., *Ulmus davidiana* Planch. und *Pterocarya rhoifolia*Siebold & Zucc., mit oder ohne Blattwerk, mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den USA;
   - – Amiris P. Browne, *Casimiroa* La Llave, Citropsis Swingle & Kellerman, Eremocitrus Swingle, *Esenbeckia* Kunth., Glycosmis Corrêa, *Merrillia* Swingle, *Naringi* Adans., *Tetradium* Lour., *Toddalia* Juss. und *Zanthoxylum* L.
-- 2.1 Pflanzenteile, ausser Früchten, aber einschliesslich Samen, von Aegle Corrêa, Aeglopsis Swingle, *Afraegle* Engl., *Atalantia* Corrêa, *Balsamocitrus* Stapf, *Burkillanthus* Swingle, *Calodendrum* Thunb., *Choisya* Kunth, *Cla**u**sena* Burm. f., *Limonia*L., *Microcitrus* Swingle, *Murraya J.* Koenig ex L., *Pamburus* Swingle, *Severinia* Ten., *Swinglea* Merr., *Triphasia* Lour und *Vepris* Comm.
+- 2.1 Pflanzenteile, ausser Früchten, aber einschliesslich Samen, von Aegle Corrêa, Aeglopsis Swingle, *Afraegle* Engl., *Atalantia* Corrêa, *Balsamocitrus* Stapf, *Burkillanthus* Swingle, *Calodendrum* Thunb., *Choisya* Kunth, *Clausena* Burm. f., *Limonia*L., *Microcitrus* Swingle, *Murraya J.* Koenig ex L., *Pam**burus* Swingle, *Severinia* Ten., *Swinglea* Merr., *Triphasia* Lour und *Vepris* Comm.
 - 3.
   Früchte von:
-  - – *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und Hybriden, *Momord**i**ca* L. und *Solanum melongena* L.;
+  - – *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und Hybriden, *Momordica* L. und *Solanum melongena* L.;
   - – *Annona*L., *Cydonia* Mill., Diospyros L., *Malus* Mill., *Mangifera*L., *Passiflora*L., *Prunus*L., *Psidium*L., *Pyrus*L., *Ribes*L., *Szygium* Gaertn. und *Vaccinium* L. mit Ursprung in aussereuropäischen Ländern;
   - – *Capsicum* L.
 - 4. Knollen von *Solanum tuberosum* L.
@@ -780,7 +835,7 @@ Bestimmungen der Union:
 - – Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der bakteriellen Ringfäule der Kartoffel
 - – Richtlinie 94/3/EG der Kommission vom 21. Januar 1994 über ein Verfahren zur Meldung der Beanstandung einer Sendung oder eines Schadorganismus, die aus einem Drittland stammen und eine unmittelbare Gefahr für die Pflanzengesundheit darstellen
 - – Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen für die Durchführung von Pflanzengesundheitskontrollen von aus Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des Bestimmungsorts
-- – Richtlinie 98/57/EG des Rates vom 20. Juli 1998 zur Bekämpfung von *Ral**s**tonia solanacearum* (Smith) Yabuuchi et al.
+- – Richtlinie 98/57/EG des Rates vom 20. Juli 1998 zur Bekämpfung von *Ralstonia solanacearum* (Smith) Yabuuchi et al.
 - – Entscheidung 98/109/EG der Kommission vom 2. Februar 1998 zur Ermächtigung der Mitgliedstaaten, vorübergehend Sofortmassnahmen gegen die Verbreitung von *Thripspalmi* Karny hinsichtlich Thailands zu treffen
 - – Richtlinie 2000/29/EG des Rates vom 8. Mai 2000 über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
 - – Entscheidung 2002/757/EG der Kommission vom 19. September 2002 über vorläufige Sofortmassnahmen zur Verhinderung der Einschleppung und Ausbreitung von *Phytophthora ramorum* Werres, De Cock & Man in ’t Veld sp. nov. in die bzw. in der Gemeinschaft
@@ -793,7 +848,7 @@ Bestimmungen der Union:
 - – Entscheidung 2004/416/EG der Kommission vom 29. April 2004 über befristete Sofortmassnahmen in Bezug auf bestimmte Zitrusfrüchte mit Ursprung in Argentinien oder Brasilien
 - – Entscheidung 2005/51/EG der Kommission vom 21. Januar 2005 zur Ermächtigung der Mitgliedstaaten, für die Einfuhr von mit Pestiziden oder persistenten organischen Schadstoffen verseuchten Böden zu Dekontaminierungszwecken vorübergehend Ausnahmen von bestimmten Vorschriften der Richtlinie 2000/29/EG des Rates zu gewähren
 - – Entscheidung 2005/359/EG der Kommission vom 29. April 2005 zur Abweichung von bestimmten Vorschriften der Richtlinie 2000/29/EG des Rates hinsichtlich Eichenstämmen (*Quercus* L.) mit Rinde mit Ursprung in den Vereinigten Staaten von Amerika
-- – Entscheidung 2006/473/EG der Kommission vom 5. Juli 2006 zur Anerkennung mehrerer Drittländer und Gebiete von Drittländern als frei von *Xa**n**thomonas campestris* (für Citrus pathogene Stämme), *Cercospora angole**n**sis* Carv. et Mendes und *Guignardia citricarpa* Kiely (für Citrus pathogene Stämme)
+- – Entscheidung 2006/473/EG der Kommission vom 5. Juli 2006 zur Anerkennung mehrerer Drittländer und Gebiete von Drittländern als frei von *Xanthomonas campestris* (für Citrus pathogene Stämme), *Cercospora angolensis* Carv. et Mendes und *Guignardia citricarpa* Kiely (für Citrus pathogene Stämme)
 - – Richtlinie 2006/91/EWG des Rates vom 7. November 2006 zur Bekämpfung der San-José-Schildlaus
 - – Entscheidung 2007/365/EG der Kommission vom 25. Mai 2007 über Dringlichkeitsmassnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von *Rhynchophorus ferrugineus* (Olivier)
 - – Richtlinie 2007/33/EG des Rates vom 11. Juni 2007 zur Bekämpfung von Kartoffelnematoden und zur Aufhebung der Richtlinie 69/465/EWG
@@ -802,8 +857,8 @@ Bestimmungen der Union:
 - – Durchführungsbeschluss 2011/778/EG der Kommission vom 28. November 2011 zur zur Ermächtigung bestimmter Mitgliedstaaten, für Pflanzkartoffeln mit Ursprung in bestimmten Provinzen Kanadas befristete Ausnahmen von einigen Vorschriften der Richtlinie 2000/29/EG des Rates zuzulassen
 - – Entscheidung 2011/787/EG der Kommission vom 29. November 2011 zur befristeten Ermächtigung der Mitgliedstaaten, zum Schutz vor der Verbreitung von *Ralstonia solanacearum* (Smith) Yabuuchi *et. a*L. Sofortmassnahmen gegenüber Ägypten zu treffen
 - – Durchführungsbeschluss 2012/138/EU der Kommission vom 1. März 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und die Ausbreitung von *Anoplophora chinensis* (Forster)
-- – Durchführungsbeschluss 2012/219/EU der Kommission vom 24. April 2012 zur Anerkennung Serbiens als frei von *Clavibacter michiganensis* ssp. s*ep**e**donicus* (Spieckermann & Kotthoff) Davis et *a*L.
-- – Durchführungsbeschluss 2012/270/EU der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von *Epitrix cucumeris* (Harris), *Epitrix simil**a**ris*(Gentner), *Epitrix subcrinita* (Lec.) und *Epitrix tuberis* (Gentner)
+- – Durchführungsbeschluss 2012/219/EU der Kommission vom 24. April 2012 zur Anerkennung Serbiens als frei von *Clavibacter michiganensis* ssp. s*epedonicus* (Spieckermann & Kotthoff) Davis et *a*L.
+- – Durchführungsbeschluss 2012/270/EU der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von *Epitrix cucumeris* (Harris), *Epitrix similaris*(Gentner), *Epitrix subcrinita* (Lec.) und *Epitrix tuberis* (Gentner)
 - – Durchführungsbeschluss 2012/697/EU der Kommission vom 8. November 2012 hinsichtlich Massnahmen zum Schutz vor der Einschleppung der Gattung *Pomacea* (Perry) in die EU und ihrer Ausbreitung in der EU
 - – Durchführungsbeschluss 2012/756/EU der Kommission vom 5. Dezember 2012 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von *Pseudomonas syringae* pv. *actinidiae* Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto
 - – Durchführungsbeschluss 2013/92/EU der Kommission vom 18. Februar 2013 betreffend die Überwachung, Pflanzengesundheitskontrollen und Massnahmen, die bei Holzverpackungsmaterial zu ergreifen sind, das bereits für den Transport spezifizierter Waren mit Ursprung in China verwendet wird
@@ -1896,58 +1951,52 @@ Anlage 3
 
 ## Von der Schweiz anerkannte Ausnahmeregelungen der Gemeinschaft[^40]
 
-(a) zur Entbindung einiger Mitgliedstaaten von der Verpflichtung, die Richtlinien 66/401/EWG, 66/402/EWG, 68/193/EWG, 2002/54/EG und 2002/57/EG des Rates über den Verkehr mit Futterpflanzen-, Getreide-, Wein-, Betarübensaatgut bzw. Saatgut von Öl- und Faserpflanzen hinsichtlich einiger Arten anzuwenden:
-
-- – Entscheidung 69/270/EG der Kommission (ABl. L 220 vom 1.9.1969, S. 8)
-- – Entscheidung 69/271/EG der Kommission (ABl. L 220 vom 1.9.1969, S. 9)
-- – Entscheidung 69/272/EG der Kommission (ABl. L 220 vom 1.9.1969, S. 10)
-- – Entscheidung 70/47/EG der Kommission (ABl. L 13 vom 19.1.1970, S. 26)
-- – Entscheidung 70/48/EG der Kommission (ABl. L 13 vom 19.1.1970, S. 27)
-- – Entscheidung 70/49/EG der Kommission (ABl. L 13 vom 19.1.1970, S. 28)
-- – Entscheidung 70/93/EG der Kommission (ABl. L 25 vom 2.2.1970, S. 16)
-- – Entscheidung 70/94/EG der Kommission (ABl. L 25 vom 2.2.1970, S. 17)
-- – Entscheidung 70/481/EG der Kommission (ABl. L 237 vom 28.10.1970, <br> S. 29)
-- – Entscheidung 73/123/EG der Kommission (ABl. L 145 vom 2.6.1973, S. 43)
-- – Entscheidung 74/5/EWG der Kommission (ABl. L 12 vom 15.1.1974, S. 13)
-- – Entscheidung 74/360/EWG der Kommission (ABl. L 196 vom 19.7.1974, S. 18)
-- – Entscheidung 74/361/EWG der Kommission (ABl. L 196 vom 19.7.1974, S. 19)
-- – Entscheidung 74/362/EWG der Kommission (ABl. L 196 vom 19.7.1974, S. 20)
-- – Entscheidung 74/491/EWG der Kommission (ABl. L 267 vom 03.10.1974, S. 18)
-- – Entscheidung 74/532/EWG der Kommission (ABl. L 299 vom 7.11.1974, S. 14)
-- – Entscheidung 80/301/EWG der Kommission (ABl. L 68 vom 14.03.1980, <br> S. 30)
-- – Entscheidung 80/512/EW der Kommission (ABl. L 126 vom 21.5.1980, <br> S. 15)
-- – Entscheidung 86/153/EW der Kommission (ABl. L 115 vom 3.5.1986, <br> S. 26)
-- – Entscheidung 89/101/EWG der Kommission (ABl. L 38 vom 10.2.1989, S. 37)
-- – Entscheidung 2005/325/EG der Kommission (ABl. L 109 vom 29.4.2005, <br> S. 1)
-- – Entscheidung 2005/886/EG der Kommission (ABl. L 326 vom 13.12.2005, S. 39)
-- – Entscheidung 2005/931/EG der Kommission (ABl. L 340 vom 23.12.2005, S. 67)
-- – Entscheidung 2008/462/EG der Kommission (ABl. L 109 vom 29.4.2005, S. 33);
-
-(b) zur Ermächtigung einiger Mitgliedstaaten, den Verkehr mit Saat- oder Pflanzgut einiger Sorten zu beschränken (vgl. Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten - 28. Gesamtausgabe, Spalte 4; ABl. C 302A vom 12.12.2009, S. 1);
-
-(c) zur Ermächtigung einiger Mitgliedstaaten, bezüglich des Vorhandenseins von *Avena fatua* in Getreidesaatgut strengere Vorschriften zu erlassen:
-
-- – Entscheidung 74/269/EWG der Kommission (ABl. L 141 vom 24.5.1974, S. 20)
-- – Entscheidung 74/531/EWG der Kommission (ABl. L 299 vom 7.11.1974, S. 13)
-- – Entscheidung 95/75/EG der Kommission (ABl. L 60 vom 18.3.1995, S. 30)
-- – Entscheidung 96/334/EG der Kommission (ABl. L 127 vom 25.5.1996, <br> S. 39)
-- – Entscheidung 2005/200/EG der Kommission (ABl. L 70 vom 16.3.2005, <br> S. 19);
-
-(d) zur Ermächtigung bestimmter Mitgliedstaaten, für den Verkehr mit Pflanzkartoffeln auf ihrem gesamten Gebiet oder auf Teilen davon strengere als die in den Anlagen I und II der Richtlinie 2002/56/EG des Rates vorgesehenen Massnahmen gegen bestimmte Krankheitserreger anzuwenden:
-
-- – Entscheidung 2004/3/EG der Kommission (ABl. L 2 vom 6.1.2004, S. 47);
-
-(e) zur Ermächtigung, die Einhaltung der Anforderungen an die Sortenreinheit bei Saatgut von apomiktischen Einklon-Sorten von *Poa pratensis* auch auf Grundlage der Ergebnisse von Saatgut- und Sämlingsuntersuchungen zu bewerten:
-
-- – Entscheidung 85/370/EW der Kommission (ABl. L 209 vom 6.8.1985, <br> S. 41);
-
-(f) zur Ermächtigung, das Vereinigte Königreich von bestimmten Verpflichtungen zur Anwendung der Richtlinien 66/402/EWG und 2002/57/EG des Rates in Bezug auf *Avena strigosa* Schreb. freizustellen:
-
-- – Entscheidung 2009/786/EG der Kommission vom 26. Oktober 2009 <br> (ABl. L 281/5 vom 28.10.2009);
-
-(g) zur Ermächtigung, Lettland von bestimmten Verpflichtungen zur Anwendung der Richtlinien 66/402/EWG und 2002/57/EG des Rates in Bezug auf *Avena strigosa* Schreb., *Brassica nigra* (L.) Koch und *Helianthus annuus* L. zu entbinden:
-
-- – Beschluss 2010/198/EU der Kommission vom 6. April 2010 (ABl. L 84/37 vom 7.4.2010).
+- (a)
+  zur Entbindung einiger Mitgliedstaaten von der Verpflichtung, die Richtlinien 66/401/EWG, 66/402/EWG, 68/193/EWG, 2002/54/EG und 2002/57/EG des Rates über den Verkehr mit Futterpflanzen-, Getreide-, Wein-, Betarübensaatgut bzw. Saatgut von Öl- und Faserpflanzen hinsichtlich einiger Arten anzuwenden:
+  - – Entscheidung 69/270/EG der Kommission (ABl. L 220 vom 1.9.1969, S. 8)
+  - – Entscheidung 69/271/EG der Kommission (ABl. L 220 vom 1.9.1969, S. 9)
+  - – Entscheidung 69/272/EG der Kommission (ABl. L 220 vom 1.9.1969, S. 10)
+  - – Entscheidung 70/47/EG der Kommission (ABl. L 13 vom 19.1.1970, S. 26)
+  - – Entscheidung 70/48/EG der Kommission (ABl. L 13 vom 19.1.1970, S. 27)
+  - – Entscheidung 70/49/EG der Kommission (ABl. L 13 vom 19.1.1970, S. 28)
+  - – Entscheidung 70/93/EG der Kommission (ABl. L 25 vom 2.2.1970, S. 16)
+  - – Entscheidung 70/94/EG der Kommission (ABl. L 25 vom 2.2.1970, S. 17)
+  - – Entscheidung 70/481/EG der Kommission (ABl. L 237 vom 28.10.1970, <br> S. 29)
+  - – Entscheidung 73/123/EG der Kommission (ABl. L 145 vom 2.6.1973, S. 43)
+  - – Entscheidung 74/5/EWG der Kommission (ABl. L 12 vom 15.1.1974, S. 13)
+  - – Entscheidung 74/360/EWG der Kommission (ABl. L 196 vom 19.7.1974, S. 18)
+  - – Entscheidung 74/361/EWG der Kommission (ABl. L 196 vom 19.7.1974, S. 19)
+  - – Entscheidung 74/362/EWG der Kommission (ABl. L 196 vom 19.7.1974, S. 20)
+  - – Entscheidung 74/491/EWG der Kommission (ABl. L 267 vom 03.10.1974, S. 18)
+  - – Entscheidung 74/532/EWG der Kommission (ABl. L 299 vom 7.11.1974, S. 14)
+  - – Entscheidung 80/301/EWG der Kommission (ABl. L 68 vom 14.03.1980, <br> S. 30)
+  - – Entscheidung 80/512/EW der Kommission (ABl. L 126 vom 21.5.1980, <br> S. 15)
+  - – Entscheidung 86/153/EW der Kommission (ABl. L 115 vom 3.5.1986, <br> S. 26)
+  - – Entscheidung 89/101/EWG der Kommission (ABl. L 38 vom 10.2.1989, S. 37)
+  - – Entscheidung 2005/325/EG der Kommission (ABl. L 109 vom 29.4.2005, <br> S. 1)
+  - – Entscheidung 2005/886/EG der Kommission (ABl. L 326 vom 13.12.2005, S. 39)
+  - – Entscheidung 2005/931/EG der Kommission (ABl. L 340 vom 23.12.2005, S. 67)
+  - – Entscheidung 2008/462/EG der Kommission (ABl. L 109 vom 29.4.2005, S. 33);
+- (b) zur Ermächtigung einiger Mitgliedstaaten, den Verkehr mit Saat- oder Pflanzgut einiger Sorten zu beschränken (vgl. Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten - 28. Gesamtausgabe, Spalte 4; ABl. C 302A vom 12.12.2009, S. 1);
+- (c)
+  zur Ermächtigung einiger Mitgliedstaaten, bezüglich des Vorhandenseins von *Avena fatua* in Getreidesaatgut strengere Vorschriften zu erlassen:
+  - – Entscheidung 74/269/EWG der Kommission (ABl. L 141 vom 24.5.1974, S. 20)
+  - – Entscheidung 74/531/EWG der Kommission (ABl. L 299 vom 7.11.1974, S. 13)
+  - – Entscheidung 95/75/EG der Kommission (ABl. L 60 vom 18.3.1995, S. 30)
+  - – Entscheidung 96/334/EG der Kommission (ABl. L 127 vom 25.5.1996, <br> S. 39)
+  - – Entscheidung 2005/200/EG der Kommission (ABl. L 70 vom 16.3.2005, <br> S. 19);
+- (d)
+  zur Ermächtigung bestimmter Mitgliedstaaten, für den Verkehr mit Pflanzkartoffeln auf ihrem gesamten Gebiet oder auf Teilen davon strengere als die in den Anlagen I und II der Richtlinie 2002/56/EG des Rates vorgesehenen Massnahmen gegen bestimmte Krankheitserreger anzuwenden:
+  - – Entscheidung 2004/3/EG der Kommission (ABl. L 2 vom 6.1.2004, S. 47);
+- (e)
+  zur Ermächtigung, die Einhaltung der Anforderungen an die Sortenreinheit bei Saatgut von apomiktischen Einklon-Sorten von *Poa pratensis* auch auf Grundlage der Ergebnisse von Saatgut- und Sämlingsuntersuchungen zu bewerten:
+  - – Entscheidung 85/370/EW der Kommission (ABl. L 209 vom 6.8.1985, <br> S. 41);
+- (f)
+  zur Ermächtigung, das Vereinigte Königreich von bestimmten Verpflichtungen zur Anwendung der Richtlinien 66/402/EWG und 2002/57/EG des Rates in Bezug auf *Avena strigosa* Schreb. freizustellen:
+  - – Entscheidung 2009/786/EG der Kommission vom 26. Oktober 2009 <br> (ABl. L 281/5 vom 28.10.2009);
+- (g)
+  zur Ermächtigung, Lettland von bestimmten Verpflichtungen zur Anwendung der Richtlinien 66/402/EWG und 2002/57/EG des Rates in Bezug auf *Avena strigosa* Schreb., *Brassica nigra* (L.) Koch und *Helianthus annuus* L. zu entbinden:
+  - – Beschluss 2010/198/EU der Kommission vom 6. April 2010 (ABl. L 84/37 vom 7.4.2010).
 
 Anlage 4
 
@@ -2567,31 +2616,29 @@ Vlaamse landwijn
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-appellation d’origine contrôlée g.U. Französisch
-
-gecontroleerde oorsprongsbenaming g.U. Niederländisch
-
-Vin de pays g.g.A Französisch
-
-Landwijn g.g.A Niederländisch
+| appellation d’origine contrôlée | g.U. | Französisch |
+|---|---|---|
+| gecontroleerde oorsprongsbenaming | g.U. | Niederländisch |
+| Vin de pays | g.g.A | Französisch |
+| Landwijn | g.g.A | Niederländisch |
 
 ### Bulgarien
 
 #### Weine mit geschützter Ursprungsbezeichnung
 
-Асеновград*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren ge**o**grafischen Einheit*
+Асеновград*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Asenovgrad
 
-Болярово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Болярово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Bolyarovo
 
-Брестник*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Брестник*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Brestnik
 
-Варна*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Варна*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Varna
 
@@ -2599,171 +2646,171 @@ Landwijn g.g.A Niederländisch
 
 *Gleichwertige Angabe:*Veliki Preslav
 
-Видин*, gegebenenfalls gefolgt von**einer**Teilregion und/oder kleineren geograf**i**schen Einheit*
+Видин*, gegebenenfalls gefolgt von**einer**Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Vidin
 
-Враца*,**gegebenenfalls gefolgt von**einer**Teilregion und/oder kleineren geograf**i**schen Einheit*
+Враца*, gegebenenfalls gefolgt von**einer**Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Vratsa
 
-Върбица*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Върбица*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Varbitsa
 
-Долината на Струма*, gegebenenfalls gefolgt von einer Teilregion und/oder klein**e**ren geografischen Einheit*
+Долината на Струма*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Struma valley
 
-Драгоево*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Драгоево*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Dragoevo
 
-Евксиноград*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren ge**o**grafischen Einheit*
+Евксиноград*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Evksinograd
 
-Ивайловград*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren ge**o**grafischen Einheit*
+Ивайловград*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Ivaylovgrad
 
-Карлово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Карлово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Karlovo
 
-Карнобат*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Карнобат*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Karnobat
 
-Ловеч*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Ловеч*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Lovech
 
-Лозицa*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Лозицa*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Lozitsa
 
-Лом*, gegebenenfa**lls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Лом*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Lom
 
-Любимец*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Любимец*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Lyubimets
 
-Лясковец*, gegebenenfalls gefol**gt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Лясковец*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Lyaskovets
 
-Мелник*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Мелник*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Melnik
 
-Монтана*, gegebenenfalls gefolgt von**einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Монтана*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Montana
 
-Нова Загора*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren ge**o**grafischen Einheit*
+Нова Загора*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Nova Zagora
 
-Нови Пазар*, gegebenenfalls gefolgt v**on einer Teilregion und/oder kleineren ge**o**grafischen Einheit*
+Нови Пазар*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Novi Pazar
 
-Ново село*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Ново село*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Novo Selo
 
-Оряховица*, gegebenenfalls gefolgt**von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Оряховица*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Oryahovitsa
 
-Павликени*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Павликени*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Pavlikeni
 
-Пазарджик*, gegebenenfalls gefolg**t von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Пазарджик*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Pazardjik
 
-Перущица*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Перущица*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Perushtitsa
 
-Плевен*, gegebenenfalls gefolgt**von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Плевен*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Pleven
 
-Пловдив*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Пловдив*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Plovdiv
 
-Поморие*, gegebenenfalls gefolgt von einer**Teilregion und/oder kleineren geograf**i**schen Einheit*
+Поморие*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Pomorie
 
-Русе*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Русе*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Ruse
 
-Сакар*, gegebenenfalls gefolgt von einer Teilregion und/**oder kleineren geograf**i**schen Einheit*
+Сакар*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Sakar
 
-Сандански*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Сандански*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Sandanski
 
-Свищов*, gegebenenfalls gefolgt von einer Teilregion und/oder kl**eineren geograf**i**schen Einheit*
+Свищов*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Svishtov
 
-Септември*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Септември*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Septemvri
 
-Славянци*, gegebenenfalls gefolgt von einer Teilregion und/oder klei**neren geograf**i**schen Einheit*
+Славянци*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Slavyantsi
 
-Сливен*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Сливен*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Sliven
 
-Стамболово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleinere**n ge**o**grafischen Einheit*
+Стамболово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Stambolovo
 
-Стара Загора*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren ge**o**grafischen Einheit*
+Стара Загора*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Stara Zagora
 
-Сунгурларе*, gegebenenfalls gefolgt von einer Teilregion und/oder**kleineren ge**o**grafischen Einheit*
+Сунгурларе*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Sungurlare
 
-Сухиндол*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Сухиндол*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Suhindol
 
-Търговище*, gegebenenfalls gefolgt von einer Teilregion und/oder k**leineren geogr**a**fischen Einheit*
+Търговище*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Targovishte
 
-Хан Крум*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Хан Крум*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Han Krum
 
-Хасково*, gegebenenfalls gefolgt von einer Teilregion und/oder kle**ineren geograf**i**schen Einheit*
+Хасково*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Haskovo
 
-Хисаря*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Хисаря*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Hisarya
 
-Хърсово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren ge**ograf**i**schen Einheit*
+Хърсово*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Harsovo
 
@@ -2771,19 +2818,19 @@ Landwijn g.g.A Niederländisch
 
 *Gleichwertige Angabe:*Southern Black Sea Coast
 
-Черноморски район – Северен*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geog**rafischen Einheit*
+Черноморски район – Северен*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Northen Black Sea Region
 
-Шивачево*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geogr**a**fischen Einheit*
+Шивачево*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Shivachevo
 
-Шумен*, gegebenenfalls gefolgt von einer Teilregion und/oder kle**ineren geograf**i**schen Einheit*
+Шумен*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Shumen
 
-Ямбол*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geograf**i**schen Einheit*
+Ямбол*, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 *Gleichwertige Angabe:*Yambol
 
@@ -2791,7 +2838,7 @@ Landwijn g.g.A Niederländisch
 
 Дунавска равнина
 
-*Gleichwertige A**ngabe*: Danube Plain
+*Gleichwertige Angabe*: Danube Plain
 
 Тракийска низина
 
@@ -2799,59 +2846,24 @@ Landwijn g.g.A Niederländisch
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Благородно сладко вино (БСВ) g.U. Bulgarisch
-
-Гарантирано и контролирано
-
-наименование за произход (ГКНП) g.U. Bulgarisch
-
-Гарантирано наименование за
-
-произход (ГНП) g.U. Bulgarisch
-
-Pегионално вино
-
-(Regional wine) g.g.A Bulgarisch
+| Благородно сладко вино (БСВ) | g.U. | Bulgarisch |
+|---|---|---|
+| Гарантирано и контролирано наименование <br>за произход (ГКНП) | g.U. | Bulgarisch |
+| Гарантирано наименование за произход (ГНП) | g.U. | Bulgarisch |
+| Pегионално вино (Regional wine) | g.g.A | Bulgarisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Колекционно
-
-(collection) g.U. Bulgarisch
-
-Ново
-
-(young) g.U./g.g.A Bulgarisch
-
-Премиум
-
-(premium) g.g.A Bulgarisch
-
-Премиум оук, или първо зареждане в
-
-бъчва
-
-(premium oak) g.U. Bulgarisch
-
-Премиум резерва
-
-(premium reserve) g.g.A Bulgarisch
-
-Резерва
-
-(reserve) g.U./g.g.A Bulgarisch
-
-Розенталер
-
-(Rosenthaler) g.U. Bulgarisch
-
-Специална селекция
-
-(special selection) g.U. Bulgarisch
-
-Специална резерва
-
-(special reserve) g.U. Bulgarisch
+| Колекционно<br>(collection) | g.U. | Bulgarisch |
+|---|---|---|
+| Ново<br>(young) | g.U./g.g.A | Bulgarisch |
+| Премиум<br>(premium) | g.g.A | Bulgarisch |
+| Премиум оук, или първо зареждане в бъчва <br>(premium oak) | g.U. | Bulgarisch |
+| Премиум резерв<br>(premium reserve) | g.g.A | Bulgarisch |
+| Резерва<br>(reserve) | g.U./g.g.A | Bulgarisch |
+| Розенталер<br>(Rosenthaler) | g.U. | Bulgarisch |
+| Специална селекция<br>(special selection) | g.U. | Bulgarisch |
+| Специална резерва<br>(special reserve) | g.U. | Bulgarisch |
 
 ### Tschechische Republik
 
@@ -2877,81 +2889,45 @@ Moravské
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-aromatické jakostní šumivé víno
-
-stanovené oblasti g.U. Tschechisch
-
-aromatický sekt s.o. g.U. Tschechisch
-
-jakostní likérové víno g.U. Tschechisch
-
-jakostní perlivé víno g.U. Tschechisch
-
-jakostní šumivé víno stanovené oblasti g.U. Tschechisch
-
-jakostní víno g.U. Tschechisch
-
-jakostní víno odrůdové g.U. Tschechisch
-
-jakostní víno s přívlastkem g.U. Tschechisch
-
-jakostní víno známkové g.U. Tschechisch
-
-V.O.C g.U. Tschechisch
-
-víno originální certifikace g.U. Tschechisch
-
-víno s přívlastkem kabinetní víno g.U. Tschechisch
-
-víno s přívlastkem ledové víno g.U. Tschechisch
-
-víno s přívlastkem pozdní sběr g.U. Tschechisch
-
-víno s přívlastkem slámové víno g.U. Tschechisch
-
-víno s přívlastkem výběr z bobulí g.U. Tschechisch
-
-víno s přívlastkem výběr z cibéb g.U. Tschechisch
-
-víno s přívlastkem výběr z hroznů g.U. Tschechisch
-
-Víno origininální certifikace (VOC
-
-*oder* V.O.C.) g.g.A Tschechisch
-
-zemské víno g.g.A Tschechisch
+| aromatické jakostní šumivé víno stanovené oblasti | g.U. | Tschechisch |
+|---|---|---|
+| aromatický sekt s.o. | g.U. | Tschechisch |
+| jakostní likérové víno | g.U. | Tschechisch |
+| jakostní perlivé víno | g.U. | Tschechisch |
+| jakostní šumivé víno stanovené oblasti | g.U. | Tschechisch |
+| jakostní víno | g.U. | Tschechisch |
+| jakostní víno odrůdové | g.U. | Tschechisch |
+| jakostní víno s přívlastkem | g.U. | Tschechisch |
+| jakostní víno známkové | g.U. | Tschechisch |
+| V.O.C | g.U. | Tschechisch |
+| víno originální certifikace | g.U. | Tschechisch |
+| víno s přívlastkem kabinetní víno | g.U. | Tschechisch |
+| víno s přívlastkem ledové víno | g.U. | Tschechisch |
+| víno s přívlastkem pozdní sběr | g.U. | Tschechisch |
+| víno s přívlastkem slámové víno | g.U. | Tschechisch |
+| víno s přívlastkem výběr z bobulí | g.U. | Tschechisch |
+| víno s přívlastkem výběr z cibéb | g.U. | Tschechisch |
+| víno s přívlastkem výběr z hroznů | g.U. | Tschechisch |
+| Víno origininální certifikace <br>(VOC *oder* V.O.C.) | g.g.A | Tschechisch |
+| zemské víno | g.g.A | Tschechisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Archivní víno g.U. Tschechisch
-
-Burčák g.U. Tschechisch
-
-Klaret g.U. Tschechisch
-
-Košer, Košer víno g.U. Tschechisch
-
-Labín g.U. Tschechisch
-
-Mladé víno g.U. Tschechisch
-
-Mešní víno g.U. Tschechisch
-
-Panenské víno, Panenská sklizeň g.U. Tschechisch
-
-Pěstitelský sekt (*) g.U. Tschechisch
-
-Pozdní sběr g.U. Tschechisch
-
-Premium g.U. Tschechisch
-
-Rezerva g.U. Tschechisch
-
-Růžák, Ryšák g.U. Tschechisch
-
-Zrálo na kvasnicích, Krášleno
-
-na kvasnicích, Školeno na kvasnicích g.U. Tschechisch
+| Archivní víno | g.U. | Tschechisch |
+|---|---|---|
+| Burčák | g.U. | Tschechisch |
+| Klaret | g.U. | Tschechisch |
+| Košer, Košer víno | g.U. | Tschechisch |
+| Labín | g.U. | Tschechisch |
+| Mladé víno | g.U. | Tschechisch |
+| Mešní víno | g.U. | Tschechisch |
+| Panenské víno, Panenská sklizeň | g.U. | Tschechisch |
+| Pěstitelský sekt (*) | g.U. | Tschechisch |
+| Pozdní sběr | g.U. | Tschechisch |
+| Premium | g.U. | Tschechisch |
+| Rezerva | g.U. | Tschechisch |
+| Růžák, Ryšák | g.U. | Tschechisch |
+| Zrálo na kvasnicích, Krášleno na kvasnicích, <br>Školeno na kvasnicích | g.U. | Tschechisch |
 
 ### Deutschland
 
@@ -2963,9 +2939,9 @@ Baden*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Franken*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Hessische Bergstrasse*, gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit*
+Hessische Bergstrasse*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Mittelrhein*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Mittelrhein*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Mosel*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
@@ -2973,7 +2949,7 @@ Nahe*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Pfalz*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Rheingau*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Rheingau*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Rheinhessen, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
 
@@ -3039,34 +3015,27 @@ Taubertäler
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-| Prädikatswein (Qualitätswein mit Prädikat(*)), *gefolgt von* – Kabinett– Spätlese– Auslese– Beerenauslese– Trockenbeerenauslese– Eiswein | g.U. | Deutsch |
+| Prädikatswein (Qualitätswein mit Prädikat(*)), *gefolgt von*:– Kabinett– Spätlese– Auslese– Beerenauslese– Trockenbeerenauslese– Eiswein | g.U. | Deutsch |
 |---|---|---|
-| Qualitätswein, *gegebenenfalls gefolgt* *von* b.A. (Qualitätswein bestimmter Anbaugebiete) | g.U. | Deutsch |
-| Qualitätslikörwein, *gegebenenfalls* *gefolgt von* b.A. (Qualitätslikörwein bestimmter Anbaugebiete) | g.U. | Deutsch |
-| Qualitätsperlwein, *gegebenenfalls* *gefolgt von* b.A. (Qualitätsperlwein bestimmter Anbaugebiete) | g.U. | Deutsch |
+| Qualitätswein, *gegebenenfalls gefolgt von* b.A.<br>(Qualitätswein bestimmter Anbaugebiete) | g.U. | Deutsch |
+| Qualitätslikörwein, *gegebenenfalls gefolgt von* b.A.<br>(Qualitätslikörwein bestimmter Anbaugebiete) | g.U. | Deutsch |
+| Qualitätsperlwein, *gegebenenfalls gefolgt von* b.A.<br>(Qualitätsperlwein bestimmter Anbaugebiete) | g.U. | Deutsch |
 | Sekt b.A. (Sekt bestimmter Anbaugebiete) | g.U. | Deutsch |
 | Landwein | g.g.A | Deutsch |
 | Winzersekt | g.U. | Deutsch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Affentaler g.U. Deutsch
-
-Badisch Rotgold g.U. Deutsch
-
-Ehrentrudis g.U. Deutsch
-
-Hock g.U. Deutsch
-
-Klassik/Classic g.U. Deutsch
-
-Liebfrau(en)milch g.U. Deutsch
-
-Riesling-Hochgewächs g.U. Deutsch
-
-Schillerwein g.U. Deutsch
-
-Weissherbst g.U. Deutsch
+| Affentaler | g.U. | Deutsch |
+|---|---|---|
+| Badisch Rotgold | g.U. | Deutsch |
+| Ehrentrudis | g.U. | Deutsch |
+| Hock | g.U. | Deutsch |
+| Klassik/Classic | g.U. | Deutsch |
+| Liebfrau(en)milch | g.U. | Deutsch |
+| Riesling-Hochgewächs | g.U. | Deutsch |
+| Schillerwein | g.U. | Deutsch |
+| Weissherbst | g.U. | Deutsch |
 
 ### Griechenland
 
@@ -3094,7 +3063,7 @@ Weissherbst g.U. Deutsch
 
 Ζίτσα
 
-*Gleich**wertige Angabe*: Zitsa
+*Gleichwertige Angabe*: Zitsa
 
 Λήμνος
 
@@ -3114,7 +3083,7 @@ Weissherbst g.U. Deutsch
 
 Μεσενικόλα
 
-*Gleichwertige**Angabe*: Messenikola
+*Gleichwertige Angabe*: Messenikola
 
 Μοσχάτος Κεφαλληνίας
 
@@ -3158,7 +3127,7 @@ Weissherbst g.U. Deutsch
 
 Πλαγιές Μελίτωνα
 
-*Gleichwertige An**gabe*: Cotes de Meliton
+*Gleichwertige Angabe*: Cotes de Meliton
 
 Ραψάνη
 
@@ -3182,7 +3151,7 @@ Weissherbst g.U. Deutsch
 
 Σητεία
 
-*Gleichwertige A**ngabe*: Sitia
+*Gleichwertige Angabe*: Sitia
 
 #### Weine mit geschützter geografischer Angabe
 
@@ -3232,7 +3201,7 @@ Toπικός Οίνος Μαγνησίας
 
 Ισμαρικός Τοπικός Οίνος
 
-*Gleichwe**rtige Angabe:* Regional wine of Ismaros-Ismarikos
+*Gleichwertige Angabe:* Regional wine of Ismaros-Ismarikos
 
 Κορινθιακός Τοπικός Οίνος
 
@@ -3244,7 +3213,7 @@ Toπικός Οίνος Μαγνησίας
 
 Λακωνικός Τοπικός Οίνος
 
-*Gleichwertige Anga**be:* Regional wine of Lakonia-Lakonikos
+*Gleichwertige Angabe:* Regional wine of Lakonia-Lakonikos
 
 Μακεδονικός Τοπικός Οίνος
 
@@ -3268,7 +3237,7 @@ Toπικός Οίνος Μαγνησίας
 
 Παιανίτικος Τοπικός Οίνος
 
-*Gleichwertige An**gabe:* Regional wine of Peanea
+*Gleichwertige Angabe:* Regional wine of Peanea
 
 Παλληνιώτικος Τοπικός Οίνος
 
@@ -3278,7 +3247,7 @@ Toπικός Οίνος Μαγνησίας
 
 *Gleichwertige Angabe:* Regional wine of Peloponnese-Peloponnesiakos
 
-Ρετσίνα Αττικής, *auch ergänzt durch den**Namen einer kleineren geografischen Ei**n**heit*
+Ρετσίνα Αττικής, *auch ergänzt durch den Namen einer kleineren geografischen Einheit*
 
 *Gleichwertige Angabe*: Retsina of Attiki
 
@@ -3288,7 +3257,7 @@ Toπικός Οίνος Μαγνησίας
 
 Ρετσίνα Γιάλτρων, *auch ergänzt durch* Evvia
 
-*Glei**chwertige Angabe*: Retsina of Gialtra
+*Gleichwertige Angabe*: Retsina of Gialtra
 
 Ρετσίνα Ευβοίας,*auch ergänzt durch den Namen einer kleineren geografischen Einheit*
 
@@ -3308,7 +3277,7 @@ Toπικός Οίνος Μαγνησίας
 
 Ρετσίνα Μαρκοπούλου, *auch ergänzt durch* Attika
 
-*Gleichwerti**ge Angabe:* Retsina of Markopoulo
+*Gleichwertige Angabe:* Retsina of Markopoulo
 
 Ρετσίνα Μεγάρων, *auch ergänzt durch* Attika
 
@@ -3318,7 +3287,7 @@ Toπικός Οίνος Μαγνησίας
 
 *Gleichwertige Angabe*: Retsina of Mesogia
 
-Ρετσίνα Παιανίας *oder* Ρετσίνα Λιοπεσίου, *auch ergänzt**durch* Attika
+Ρετσίνα Παιανίας *oder* Ρετσίνα Λιοπεσίου, *auch ergänzt durch* Attika
 
 *Gleichwertige Angabe:* Retsina of Peania *oder* Retsina of Liopesi
 
@@ -3456,7 +3425,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Κοζάνης
 
-*Gleichwerti**ge Angabe:* Regional wine of Kozani
+*Gleichwertige Angabe:* Regional wine of Kozani
 
 Τοπικός Οίνος Κοιλάδας Αταλάντης
 
@@ -3484,7 +3453,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Λετρίνων
 
-*Gleichwertig**e Angabe:* Regional wine of Letrines
+*Gleichwertige Angabe:* Regional wine of Letrines
 
 Τοπικός Οίνος Λευκάδας
 
@@ -3588,7 +3557,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Σερρών
 
-*Gleichwerti**ge Angabe*: Regional wine of Serres
+*Gleichwertige Angabe*: Regional wine of Serres
 
 Τοπικός Οίνος Σιάτιστας
 
@@ -3632,119 +3601,37 @@ Toπικός Οίνος Μαγνησίας
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Ονομασία Προέλευσης Ανωτέρας
-
-Ποιότητας (ΟΠΑΠ)
-
-*(appellation d’origine de qualité*
-
-*supérie**u**re)*g.U. Griechisch
-
-Ονομασία Προέλευσης Ελεγχόμενη
-
-(ΟΠΕ)
-
-*(appellation d**’**origine contrô**lée)*g.U. Griechisch
-
-Οίνος γλυκός φυσικός
-
-*(vin doux naturel)* g.U. Griechisch
-
-Οίνος φυσικώς γλυκύς
-
-*(vin naturellement doux)*g.U. Griechisch
-
-ονομασία κατά παράδοση *(appellation*
-
-*traditionne**l**le)* g.g.A Griechisch
-
-τοπικός οίνος
-
-*(vin de pays*) g.g.A Griechisch
+| Ονομασία Προέλευσης Ανωτέρας Ποιότητας (ΟΠΑΠ)<br>*(appellation d’origine de qualité supérieure)* | g.U. | Griechisch |
+|---|---|---|
+| Ονομασία Προέλευσης Ελεγχόμενη (ΟΠΕ)<br>*(**appellation d**’**origine contrôlée**)* | g.U. | Griechisch |
+| Οίνος γλυκός φυσικός<br>*(vin doux naturel)* | g.U. | Griechisch |
+| Οίνος φυσικώς γλυκύς<br>*(vin naturellement doux)* | g.U. | Griechisch |
+| ονομασία κατά παράδοση<br>*(appellation traditionnelle)* | g.g.A | Griechisch |
+| τοπικός οίνος<br>*(vin de pays)* | g.g.A | Griechisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Αγρέπαυλη
-
-(Agrepavlis) g.U./g.g.A Griechisch
-
-Αμπέλι
-
-(Ampeli) g.U./g.g.A Griechisch
-
-Αμπελώνας(ες)
-
-(Ampelonas (-ès)) g.U./g.g.A Griechisch
-
-Αρχοντικό
-
-(Archontiko) g.U./g.g.A Griechisch
-
-Κάβα
-
-(Cava) g.g.A Griechisch
-
-Από διαλεκτούς αμπελώνες
-
-(Grand Cru) g.U. Griechisch
-
-Ειδικά Επιλεγμένος
-
-(Grande réserve) g.U. Griechisch
-
-Κάστρο
-
-(Kastro) g.U./g.g.A Griechisch
-
-Κτήμα
-
-(Ktima) g.U./g.g.A Griechisch
-
-Λιαστός
-
-(Liastos) g.U./g.g.A Griechisch
-
-Μετόχι
-
-(Metochi) g.U./g.g.A Griechisch
-
-Μοναστήρι
-
-(Monastiri) g.U./g.g.A Griechisch
-
-Νάμα
-
-(Nama) g.U./g.g.A Griechisch
-
-Νυχτέρι
-
-(Nychteri) g.U. Griechisch
-
-Ορεινό κτήμα
-
-(Orino Ktima) g.U./g.g.A Griechisch
-
-Ορεινός αμπελώνας
-
-(Orinos Ampelonas) g.U./g.g.A Griechisch
-
-Πύργος
-
-(Pyrgos) g.U./g.g.A Griechisch
-
-Επιλογή ή Επιλεγμένος
-
-(Réserve) g.U. Griechisch
-
-Παλαιωθείς επιλεγμένος
-
-(Vieille réserve) g.U. Griechisch
-
-Βερντέα
-
-(Verntea) g.g.A Griechisch
-
-Vinsanto g.U. Lateinisch
+| Αγρέπαυλη<br>(Agrepavlis) | g.U./g.g.A | Griechisch |
+|---|---|---|
+| Αμπέλι<br>(Ampeli) | g.U./g.g.A | Griechisch |
+| Αμπελώνας(ες)<br>(Ampelonas (-ès)) | g.U./g.g.A | Griechisch |
+| Αρχοντικό<br>(Archontiko) | g.U./g.g.A | Griechisch |
+| Κάβα<br>(Cava) | g.g.A | Griechisch |
+| Από διαλεκτούς αμπελώνες <br>(Grand Cru) | g.U. | Griechisch |
+| Ειδικά Επιλεγμένος<br>(Grande réserve) | g.U. | Griechisch |
+| Κάστρο<br>(Kastro) | g.U./g.g.A | Griechisch |
+| Κτήμα<br>(Ktima) | g.U./g.g.A | Griechisch |
+| Λιαστός<br>(Liastos) | g.U./g.g.A | Griechisch |
+| Μετόχι<br>(Metochi) | g.U./g.g.A | Griechisch |
+| Μοναστήρι<br>(Monastiri) | g.U./g.g.A | Griechisch |
+| Νάμα<br>(Nama) | g.U./g.g.A | Griechisch |
+| Νυχτέρι<br>(Nychteri) | g.U. | Griechisch |
+| Ορεινό κτήμα<br>(Orino Ktima) | g.U./g.g.A | Griechisch |
+| Ορεινός αμπελώνας<br>(Orinos Ampelonas) | g.U./g.g.A | Griechisch |
+| Πύργος<br>(Pyrgos) | g.U./g.g.A | Griechisch |
+| Επιλογή ή Επιλεγμένος<br>(Réserve) | g.U. | Griechisch |
+| Παλαιωθείς επιλεγμένος<br>(Vieille réserve) | g.U. | Griechisch |
+| Βερντέα<br>(Verntea) | g.g.A | Griechisch |
 
 ### Spanien
 
@@ -4090,89 +3977,52 @@ Villaviciosa de Córdoba
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-D.O g.U. Spanisch
-
-D.O.Ca g.U. Spanisch
-
-Denominacion de origen g.U. Spanisch
-
-Denominacion de origen calificada g.U. Spanisch
-
-vino de calidad con indicación geográfica g.U. Spanisch
-
-vino de pago g.U. Spanisch
-
-vino de pago calificado g.U. Spanisch
-
-Vino dulce natural g.U. Spanisch
-
-Vino generoso g.U. Spanisch
-
-Vino generoso de licor g.U. Spanisch
-
-Vino de la Tierra g.g.A Spanisch
+| D.O | g.U. | Spanisch |
+|---|---|---|
+| D.O.Ca | g.U. | Spanisch |
+| Denominacion de origen | g.U. | Spanisch |
+| Denominacion de origen calificada | g.U. | Spanisch |
+| vino de calidad con indicación geográfica | g.U. | Spanisch |
+| vino de pago | g.U. | Spanisch |
+| vino de pago calificado | g.U. | Spanisch |
+| Vino dulce natural | g.U. | Spanisch |
+| Vino generoso | g.U. | Spanisch |
+| Vino generoso de licor | g.U. | Spanisch |
+| Vino de la Tierra | g.g.A | Spanisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Amontillado g.U. Spanisch
-
-Añejo g.U./g.g.A Spanisch
-
-Chacolí-Txakolina g.U. Spanisch
-
-Clásico g.U. Spanisch
-
-Cream g.U. Spanisch
-
-Criadera g.U. Spanisch
-
-Criaderas y Soleras g.U. Spanisch
-
-Crianza g.U. Spanisch
-
-Dorado g.U. Spanisch
-
-Fino g.U. Spanisch
-
-Fondillón g.U. Spanisch
-
-Gran reserva g.U. Spanisch
-
-Lágrima g.U. Spanisch
-
-Noble g.U./g.g.A Spanisch
-
-Oloroso g.U. Spanisch
-
-Pajarete g.U. Spanisch
-
-Pálido g.U. Spanisch
-
-Palo Cortado g.U. Spanisch
-
-Primero de Cosecha g.U. Spanisch
-
-Rancio g.U. Spanisch
-
-Raya g.U. Spanisch
-
-Reserva g.U. Spanisch
-
-Sobremadre g.U. Spanisch
-
-Solera g.U. Spanisch
-
-Superior g.U. Spanisch
-
-Trasañejo g.U. Spanisch
-
-Vino Maestro g.U. Spanisch
-
-Vendimia Inicial g.U. Spanisch
-
-Viejo g.U./g.g.A Spanisch
-
-Vino de Tea g.U. Spanisch
+| Amontillado | g.U. | Spanisch |
+|---|---|---|
+| Añejo | g.U./g.g.A | Spanisch |
+| Chacolí-Txakolina | g.U. | Spanisch |
+| Clásico | g.U. | Spanisch |
+| Cream | g.U. | Spanisch |
+| Criadera | g.U. | Spanisch |
+| Criaderas y Soleras | g.U. | Spanisch |
+| Crianza | g.U. | Spanisch |
+| Dorado | g.U. | Spanisch |
+| Fino | g.U. | Spanisch |
+| Fondillón | g.U. | Spanisch |
+| Gran reserva | g.U. | Spanisch |
+| Lágrima | g.U. | Spanisch |
+| Noble | g.U./g.g.A | Spanisch |
+| Oloroso | g.U. | Spanisch |
+| Pajarete | g.U. | Spanisch |
+| Pálido | g.U. | Spanisch |
+| Palo Cortado | g.U. | Spanisch |
+| Primero de Cosecha | g.U. | Spanisch |
+| Rancio | g.U. | Spanisch |
+| Raya | g.U. | Spanisch |
+| Reserva | g.U. | Spanisch |
+| Sobremadre | g.U. | Spanisch |
+| Solera | g.U. | Spanisch |
+| Superior | g.U. | Spanisch |
+| Trasañejo | g.U. | Spanisch |
+| Vino Maestro | g.U. | Spanisch |
+| Vendimia Inicial | g.U. | Spanisch |
+| Viejo | g.U./g.g.A | Spanisch |
+| Vino de Tea | g.U. | Spanisch |
 
 ### Frankreich
 
@@ -4308,7 +4158,7 @@ Bâtard-Montrachet
 
 Béarn, *gegebenenfalls gefolgt von* Bellocq
 
-Beaujolais, *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Ei**n**heit, gegebenenfalls gefolgt von* «Villages», *gegebenenfalls gefolgt von* «Supérieur»
+Beaujolais, *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Einheit, gegebenenfalls gefolgt von* «Villages», *gegebenenfalls gefolgt von* «Supérieur»
 
 Beaune
 
@@ -4380,7 +4230,7 @@ Bouzeron
 
 Brouilly
 
-Bugey, *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Ei**n**heit, gegebenenfalls unter Voranstellung von*«Vins du», «Mousseux du», «Pétillant»*oder*«Roussette du», *oder**gegebenenfalls gefolgt von* «Mousseux» *oder* «Pétillant», *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Einheit*
+Bugey, *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Einheit, gegebenenfalls unter Voranstellung von*«Vins du», «Mousseux du», «Pétillant» *oder*«Roussette du», *oder**gegebenenfalls gefolgt von* «Mousseux» *oder* «Pétillant», *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Einheit*
 
 Buzet
 
@@ -4424,7 +4274,7 @@ Chablis, *gegebenenfalls gefolgt von* Côte de Léchet, *gegebenenfalls gefolgt 
 
 Chablis, *gegebenenfalls gefolgt von* Côte de Savant, *gegebenenfalls gefolgt von* «premier cru»
 
-Chablis, *gegebenenfalls gefolgt von* Côte de Vaubarousse, *gegebenenfalls g**e**folgt von* «premier cru»
+Chablis, *gegebenenfalls gefolgt von* Côte de Vaubarousse, *gegebenenfalls gefolgt von* «premier cru»
 
 Chablis, *gegebenenfalls gefolgt von* Côte des Prés Girots, *gegebenenfalls gefolgt von* «premier cru»
 
@@ -4538,7 +4388,7 @@ Clairette de Bellegarde
 
 Clairette de Die
 
-Clairette de Languedoc, *gegebenenfalls gefolgt vom Namen* *einer kleineren geogr**a**fischen Einheit*
+Clairette de Languedoc, *gegebenenfalls gefolgt vom Namen* *einer kleineren geografischen Einheit*
 
 Clos de la Roche
 
@@ -4566,7 +4416,7 @@ Corse, *gegebenenfalls gefolgt von* Coteaux du Cap Corse, *gegebenenfalls unter 
 
 Corse, *gegebenenfalls gefolgt von* Figari, *gegebenenfalls unter Voranstellung von* «Vin de»
 
-Corse, *gegebenenfalls gefolgt von* Porto-Vecchio, *gegebenenfalls unter Voranste**l**lung von* «Vin de»
+Corse, *gegebenenfalls gefolgt von* Porto-Vecchio, *gegebenenfalls unter Voranstellung von* «Vin de»
 
 Corse, *gegebenenfalls gefolgt von* Sartène, *gegebenenfalls unter Voranstellung von* «Vin de»
 
@@ -4588,7 +4438,7 @@ Côte roannaise
 
 Côte Rôtie
 
-Coteaux champenois,*gegebenenfalls gefolgt vom**Namen einer kleineren geograf**i**schen Einheit*
+Coteaux champenois,*gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Einheit*
 
 Coteaux d’Aix-en-Provence
 
@@ -4624,7 +4474,7 @@ Coteaux du Languedoc, *gegebenenfalls gefolgt von* Saint-Saturnin
 
 Coteaux du Languedoc, *gegebenenfalls gefolgt von* Pic-Saint-Loup
 
-Coteaux du Layon, *gegebenenfalls gefolgt von* Val de Loire, *gegebenenfalls g**e**folgt vom* *Namen einer kleineren geografischen Einheit*
+Coteaux du Layon, *gegebenenfalls gefolgt von* Val de Loire, *gegebenenfalls gefolgt vom* *Namen einer kleineren geografischen Einheit*
 
 Coteaux du Layon Chaume, *gegebenenfalls gefolgt von* Val de Loire
 
@@ -4690,7 +4540,7 @@ Côtes du Rhône
 
 Côtes du Roussillon, *gegebenenfalls gefolgt von* Les Aspres
 
-Côtes du Roussillon Villages,*gegebenenfalls gefolgt vom* *Namen einer klein**e**ren geografischen Einheit*
+Côtes du Roussillon Villages,*gegebenenfalls gefolgt vom* *Namen einer kleineren geografischen Einheit*
 
 Côtes du Ventoux
 
@@ -4800,7 +4650,7 @@ Ladoix, *gegebenenfalls gefolgt von* «Côte de Beaune» *oder* «Côte de Beaun
 
 Lalande de Pomerol
 
-Languedoc, *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Ei**n**heit*
+Languedoc, *gegebenenfalls gefolgt vom**Namen einer kleineren geografischen Einheit*
 
 Languedoc Grès de Montpellier
 
@@ -4828,7 +4678,7 @@ Loupiac
 
 Lussac-Saint-Émilion
 
-Mâcon, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit, gegebenenfalls gefolgt von* «Supérieur» *oder* «Villages»
+Mâcon, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit, gegebenenfalls gefolgt von* «Supérieur» *oder* «Villages»
 
 *Gleichwertige Angabe*: Pinot-Chardonnay-Mâcon
 
@@ -4850,7 +4700,7 @@ Maranges, *gegebenenfalls gefolgt von* Le Clos des Rois
 
 Maranges, *gegebenenfalls gefolgt von* Les Clos Roussots
 
-Maranges, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit, gegebenenfalls gefolgt von* «Côte de Beaune» *oder* «Côte de Beaune-Villages»
+Maranges, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit, gegebenenfalls gefolgt von* «Côte de Beaune» *oder* «Côte de Beaune-Villages»
 
 Marcillac
 
@@ -4866,7 +4716,7 @@ Mazoyères-Chambertin
 
 Médoc
 
-Menetou-Salon, *gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit, gegebenenfalls gefolgt von* Val de Loire
+Menetou-Salon, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit, gegebenenfalls gefolgt von* Val de Loire
 
 Mercurey
 
@@ -4884,7 +4734,7 @@ Montagny
 
 Monthélie, *gegebenenfalls gefolgt von* «Côte de Beaune» *oder* «Côte de Beaune-Villages»
 
-Montlouis-sur-Loire, *gegebenenfalls gefolgt von* Val de Loire, *gegebenenfalls g**e**folgt von* «mousseux» *oder* «pétillant»
+Montlouis-sur-Loire, *gegebenenfalls gefolgt von* Val de Loire, *gegebenenfalls gefolgt von* «mousseux» *oder* «pétillant»
 
 Montrachet
 
@@ -4966,7 +4816,7 @@ Pouilly-Vinzelles
 
 Premières Côtes de Blaye
 
-Premières Côtes de Bordeaux, *gegebenenfalls gefolgt vom Namen einer klein**e**ren geografischen Einheit*
+Premières Côtes de Bordeaux, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Puisseguin-Saint-Emilion
 
@@ -4984,7 +4834,7 @@ Reuilly, *gegebenenfalls gefolgt von* Val de Loire
 
 Richebourg
 
-Rivesaltes, *gegebenenfalls gefolgt von* «Rancio», *gegebenenfalls unter Voranste**l**lung von* «Muscat»
+Rivesaltes, *gegebenenfalls gefolgt von* «Rancio», *gegebenenfalls unter Voranstellung von* «Muscat»
 
 Romanée (La)
 
@@ -5000,7 +4850,7 @@ Rosé des Riceys
 
 Rosette
 
-Roussette de Savoie, *gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit*
+Roussette de Savoie, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Ruchottes-Chambertin
 
@@ -5436,67 +5286,38 @@ Yonne
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Appellation contrôlée g.U. Französisch
-
-Appellation d’origine contrôlée g.U. Französisch
-
-Appellation d’origine Vin Délimité
-
-de qualité supérieure g.U. Französisch
-
-Vin doux naturel g.U. Französisch
-
-Vin de pays g.g.A Französisch
+| Appellation contrôlée | g.U. | Französisch |
+|---|---|---|
+| Appellation d’origine contrôlée | g.U. | Französisch |
+| Appellation d’origine<br>Vin Délimité de qualité supérieure | g.U. | Französisch |
+| Vin doux naturel | g.U. | Französisch |
+| Vin de pays | g.g.A | Französisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Ambré g.U. Französisch
-
-Clairet g.U. Französisch
-
-Claret g.U. Französisch
-
-Tuilé g.U. Französisch
-
-Vin jaune g.U. Französisch
-
-Château g.U. Französisch
-
-Clos g.U. Französisch
-
-Cru artisan g.U. Französisch
-
-Cru bourgeois g.U. Französisch
-
-Cru classé, *gegebenenfalls g**e**folgt von*
-
-Grand, Premier Grand, Deuxième,
-
-Troisième, Quatrième, Cinquième g.U. Französisch
-
-Edelzwicker g.U. Französisch
-
-Grand cru g.U. Französisch
-
-Hors d’âge g.U. Französisch
-
-Passe-tout-grains g.U. Französisch
-
-Premier Cru g.U. Französisch
-
-Primeur g.U./g.g.A Französisch
-
-Rancio g.U. Französisch
-
-Sélection de grains nobles g.U. Französisch
-
-Sur lie g.U./g.g.A Französisch
-
-Vendanges tardives g.U. Französisch
-
-Villages g.U. Französisch
-
-Vin de paille g.U. Französisch
+| Ambré | g.U. | Französisch |
+|---|---|---|
+| Clairet | g.U. | Französisch |
+| Claret | g.U. | Französisch |
+| Tuilé | g.U. | Französisch |
+| Vin jaune | g.U. | Französisch |
+| Château | g.U. | Französisch |
+| Clos | g.U. | Französisch |
+| Cru artisan | g.U. | Französisch |
+| Cru bourgeois | g.U. | Französisch |
+| Cru classé, *gegebenenfalls gefolgt von* Grand, <br>Premier Grand, Deuxième, Troisième, <br>Quatrième, Cinquième | g.U. | Französisch |
+| Edelzwicker | g.U. | Französisch |
+| Grand cru | g.U. | Französisch |
+| Hors d’âge | g.U. | Französisch |
+| Passe-tout-grains | g.U. | Französisch |
+| Premier Cru | g.U. | Französisch |
+| Primeur | g.U./g.g.A | Französisch |
+| Rancio | g.U. | Französisch |
+| Sélection de grains nobles | g.U. | Französisch |
+| Sur lie | g.U./g.g.A | Französisch |
+| Vendanges tardives | g.U. | Französisch |
+| Villages | g.U. | Französisch |
+| Vin de paille | g.U. | Französisch |
 
 ### Italien
 
@@ -6328,7 +6149,7 @@ Terracina
 
 *Gleichwertige Angabe:* Moscato di Terracina
 
-Terratico di Bibbona, *gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit*
+Terratico di Bibbona, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Terre dell’Alta Val d’Agri
 
@@ -6726,151 +6547,78 @@ Vigneti delle Dolomiti
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-D.O.C g.U. Italienisch
-
-D.O.C.G. g.U. Italienisch
-
-Denominazione di Origine Controllata
-
-e Garantita g.U. Italienisch
-
-Denominazione di Origine Controllata g.U. Italienisch
-
-Kontrollierte und garantierte
-
-Ursprungsbezeichnung g.U. Deutsch
-
-Kontrollierte Ursprungsbezeichnung g.U. Deutsch
-
-Vino Dolce Naturale g.U. Italienisch
-
-Inticazione geografica tipica (IGT) g.g.A Italienisch
-
-Landwein g.g.A Deutsch
-
-Vin de pays g.g.A Französisch
+| D.O.C | g.U. | Italienisch |
+|---|---|---|
+| D.O.C.G. | g.U. | Italienisch |
+| Denominazione di Origine Controllata e Garantita | g.U. | Italienisch |
+| Denominazione di Origine Controllata | g.U. | Italienisch |
+| Kontrollierte und garantierte Ursprungsbezeichnung | g.U. | Deutsch |
+| Kontrollierte Ursprungsbezeichnung | g.U. | Deutsch |
+| Vino Dolce Naturale | g.U. | Italienisch |
+| Inticazione geografica tipica (IGT) | g.g.A | Italienisch |
+| Landwein | g.g.A | Deutsch |
+| Vin de pays | g.g.A | Französisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Alberata *oder* vigneti ad alberata g.U. Italienisch
-
-Amarone g.U. Italienisch
-
-Ambra g.U. Italienisch
-
-Ambrato g.U. Italienisch
-
-Annoso g.U. Italienisch
-
-Apianum g.U. Italienisch
-
-Auslese g.U. Italienisch
-
-Buttafuoco g.U. Italienisch
-
-Cannellino g.U. Italienisch
-
-Cerasuolo g.U. Italienisch
-
-Chiaretto g.U./g.g.A Italienisch
-
-Ciaret g.U. Italienisch
-
-Château g.U. Französisch
-
-Classico g.U. Italienisch
-
-Dunkel g.U. Deutsch
-
-Fine g.U. Italienisch
-
-Fior d’Arancio g.U. Italienisch
-
-Flétri g.U. Französisch
-
-Garibaldi Dolce (*oder* GD) g.U. Italienisch
-
-Governo all’uso toscano g.U./g.g.A Italienisch
-
-Gutturnio g.U. Italienisch
-
-Italia Particolare (*oder* IP) g.U. Italienisch
-
-Klassisch/Klassisches Ursprungsgebiet g.U. Deutsch
-
-Kretzer g.U. Deutsch
-
-Lacrima g.U. Italienisch
-
-Lacryma Christi g.U. Italienisch
-
-Lambiccato g.U. Italienisch
-
-London Particolar (*oder* LP *oder*
-
-Inghilterra) g.U. Italienisch
-
-Occhio di Pernice g.U. Italienisch
-
-Oro g.U. Italienisch
-
-Passito *oder* Vino passito *oder*
-
-Vino Passito Liquoroso g.U./g.g.A Italienisch
-
-Ramie g.U. Italienisch
-
-Rebola g.U. Italienisch
-
-Recioto g.U. Italienisch
-
-Riserva g.U. Italienisch
-
-Rubino g.U. Italienisch
-
-Sangue di Giuda g.U. Italienisch
-
-Scelto g.U. Italienisch
-
-Sciacchetrà g.U. Italienisch
-
-Sciac-trà g.U. Italienisch
-
-Spätlese g.U./g.g.A Deutsch
-
-Soleras g.U. Italienisch
-
-Stravecchio g.U. Italienisch
-
-Strohwein g.U./g.g.A Deutsch
-
-Superiore g.U. Italienisch
-
-Superiore Old Marsala g.U. Italienisch
-
-Torchiato g.U. Italienisch
-
-Torcolato g.U. Italienisch
-
-Vecchio g.U. Italienisch
-
-Vendemmia Tardiva g.U./g.g.A Italienisch
-
-Verdolino g.U. Italienisch
-
-Vergine g.U. Italienisch
-
-Vermiglio g.U. Italienisch
-
-Vino Fiore g.U. Italienisch
-
-Vino Novello *oder* Novello g.U./g.g.A Italienisch
-
-Vin Santo *oder* Vino Santo *oder*
-
-Vinsanto g.U. Italienisch
-
-Vivace g.U./g.g.A Italienisch
+| Alberata *oder* vigneti ad alberata | g.U. | Italienisch |
+|---|---|---|
+| Amarone | g.U. | Italienisch |
+| Ambra | g.U. | Italienisch |
+| Ambrato | g.U. | Italienisch |
+| Annoso | g.U. | Italienisch |
+| Apianum | g.U. | Italienisch |
+| Auslese | g.U. | Italienisch |
+| Buttafuoco | g.U. | Italienisch |
+| Cannellino | g.U. | Italienisch |
+| Cerasuolo | g.U. | Italienisch |
+| Chiaretto | g.U./g.g.A | Italienisch |
+| Ciaret | g.U. | Italienisch |
+| Château | g.U. | Französisch |
+| Classico | g.U. | Italienisch |
+| Dunkel | g.U. | Deutsch |
+| Fine | g.U. | Italienisch |
+| Fior d’Arancio | g.U. | Italienisch |
+| Flétri | g.U. | Français |
+| Garibaldi Dolce (*oder* GD) | g.U. | Italienisch |
+| Governo all’uso toscano | g.U./g.g.A | Italienisch |
+| Gutturnio | g.U. | Italienisch |
+| Italia Particolare (*oder* IP) | g.U. | Italienisch |
+| Klassisch/Klassisches Ursprungsgebiet | g.U. | Deutsch |
+| Kretzer | g.U. | Deutsch |
+| Lacrima | g.U. | Italienisch |
+| Lacryma Christi | g.U. | Italienisch |
+| Lambiccato | g.U. | Italienisch |
+| London Particolar (*oder* LP *oder* Inghilterra) | g.U. | Italienisch |
+| Occhio di Pernice | g.U. | Italienisch |
+| Oro | g.U. | Italienisch |
+| Passito *oder* Vino passito *oder* Vino Passito Liquoroso | g.U./g.g.A | Italienisch |
+| Ramie | g.U. | Italienisch |
+| Rebola | g.U. | Italienisch |
+| Recioto | g.U. | Italienisch |
+| Riserva | g.U. | Italienisch |
+| Rubino | g.U. | Italienisch |
+| Sangue di Giuda | g.U. | Italienisch |
+| Scelto | g.U. | Italienisch |
+| Sciacchetrà | g.U. | Italienisch |
+| Sciac-trà | g.U. | Italienisch |
+| Spätlese | g.U./g.g.A | Deutsch |
+| Soleras | g.U. | Italienisch |
+| Stravecchio | g.U. | Italienisch |
+| Strohwein | g.U./g.g.A | Deutsch |
+| Superiore | g.U. | Italienisch |
+| Superiore Old Marsala | g.U. | Italienisch |
+| Torchiato | g.U. | Italienisch |
+| Torcolato | g.U. | Italienisch |
+| Vecchio | g.U. | Italienisch |
+| Vendemmia Tardiva | g.U./g.g.A | Italienisch |
+| Verdolino | g.U. | Italienisch |
+| Vergine | g.U. | Italienisch |
+| Vermiglio | g.U. | Italienisch |
+| Vino Fiore | g.U. | Italienisch |
+| Vino Novello *oder* Novello | g.U./g.g.A | Italienisch |
+| Vin Santo *oder* Vino Santo *oder* Vinsanto | g.U. | Italienisch |
+| Vivace | g.U./g.g.A | Italienisch |
 
 ### Zypern
 
@@ -6888,7 +6636,7 @@ Vivace g.U./g.g.A Italienisch
 
 *Gleichwertige Angabe:* Krasohoria Lemesou – Afames
 
-Κρασοχώρια Λεμεσού, *gegebenenfa**lls gefolgt von* Λαόνα
+Κρασοχώρια Λεμεσού, *gegebenenfalls gefolgt von* Λαόνα
 
 *Gleichwertige Angabe:* Krasohoria Lemesou – Laona
 
@@ -6908,7 +6656,7 @@ Vivace g.U./g.g.A Italienisch
 
 Λεμεσός
 
-*Gleichw**ertige* *Angabe*: Lemesos
+*Gleichwertige* *Angabe*: Lemesos
 
 Λευκωσία
 
@@ -6920,39 +6668,18 @@ Vivace g.U./g.g.A Italienisch
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Οίνος γλυκύς φυσικός g.U. Griechisch
-
-Οίνος Ελεγχόμενης Ονομασίας
-
-Προέλευσης (ΟΕΟΠ) g.U. Griechisch
-
-Τοπικός Οίνος g.g.A Griechisch
+| Οίνος γλυκύς φυσικός | g.U. | Griechisch |
+|---|---|---|
+| Οίνος Ελεγχόμενης Ονομασίας Προέλευσης (ΟΕΟΠ) | g.U. | Griechisch |
+| Τοπικός Οίνος | g.g.A | Griechisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Αμπελώνας (-ες)
-
-*(Ampelonas (-es))*
-
-(Vineyard(-s)) g.U./g.g.A Griechisch
-
-Κτήμα
-
-(Ktima)
-
-(Domain) g.U./g.g.A Griechisch
-
-Μοναστήρι
-
-(Monastiri)
-
-(Monastery) g.U./g.g.A Griechisch
-
-Μονή
-
-(Moni)
-
-(Monastery) g.U./g.g.A Griechisch
+| Αμπελώνας (-ες)<br>(Ampelonas (-es))<br>(Vineyard(-s)) | g.U./g.g.A | Griechisch |
+|---|---|---|
+| Κτήμα<br>(Ktima)<br>(Domain) | g.U./g.g.A | Griechisch |
+| Μοναστήρι<br>(Monastiri)<br>(Monastery) | g.U./g.g.A | Griechisch |
+| Μονή<br>(Moni)<br>(Monastery) | g.U./g.g.A | Griechisch |
 
 ### Luxemburg
 
@@ -6970,27 +6697,18 @@ Moselle Luxembourgeoise, *gefolgt vom Namen der Rebsorte, gefolgt von* Appellati
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Crémant de Luxembourg g.U. Französisch
-
-Marque nationale,*gefolgt von:*
-
-– appellation contrôlée
-
-– appellation d’origine contrôlée g.U. Französisch
+| Crémant de Luxembourg | g.U. | Französisch |
+|---|---|---|
+| Marque nationale, gefolgt von:– appellation contrôlée– appellation d’origine contrôlée | g.U. | Französisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG Nr. 1234/2007 des Rates)
 
-Château g.U. Französisch
-
-Grand premier cru
-
-Premier cru
-
-Vin classé g.U. Französisch
-
-Vendanges tardives g.U. Französisch
-
-Vin de glace g.U. Französisch
+| Château | g.U. | Französisch |
+|---|---|---|
+| Grand premier cru<br>Premier cru<br>Vin classé | g.U. | Französisch |
+| Vendanges tardives | g.U. | Französisch |
+| Vin de glace | g.U. | Französisch |
+| Vin de paille | g.U. | Französisch |
 
 Vin de paille g.U. Französisch
 
@@ -7006,7 +6724,7 @@ Balaton-felvidék*, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeind
 
 Balatonboglár*, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des Weinguts*
 
-Balatonfüred-Csopak*, gegebenenfalls gefolgt vom Namen der Teilr**egion, der G**e**meinde oder des Weinguts*
+Balatonfüred-Csopak*, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des Weinguts*
 
 Balatoni
 
@@ -7018,7 +6736,7 @@ Debrői Hárslevelű
 
 Duna
 
-Eger*, gege**benenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des Weinguts*
+Eger*, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des Weinguts*
 
 Egerszóláti Olaszrizling
 
@@ -7074,9 +6792,9 @@ Zala*, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des We
 
 #### Weine mit geschützter geografischer Angabe
 
-Alföldi, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Alföldi, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Balatonmelléki, *gegebenenfal**ls gefolgt vom Namen einer kleineren geograf**i**schen Einheit*
+Balatonmelléki, *gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Dél-alföldi
 
@@ -7102,35 +6820,25 @@ Zempléni
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-minőségi bor g.U. Ungarisch
-
-védett eredetű bor g.U. Ungarisch
-
-Tájbor g.g.A Ungarisch
+| minőségi bor | g.U. | Ungarisch |
+|---|---|---|
+| védett eredetű bor | g.U. | Ungarisch |
+| Tájbor | g.g.A | Ungarisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Aszú (3)(4)(5)(6) puttonyos g.U. Ungarisch
-
-Aszúeszencia g.U. Ungarisch
-
-Bikavér g.U. Ungarisch
-
-Eszencia g.U. Ungarisch
-
-Fordítás g.U. Ungarisch
-
-Máslás g.U. Ungarisch
-
-Késői szüretelésű bor g.U./g.g.A Ungarisch
-
-Válogatott szüretelésű bor g.U./g.g.A Ungarisch
-
-Muzeális bor g.U./g.g.A Ungarisch
-
-Siller g.U./g.g.A Ungarisch
-
-Szamorodni g.U. Ungarisch
+| Aszú (3)(4)(5)(6) puttonyos | g.U. | Ungarisch |
+|---|---|---|
+| Aszúeszencia | g.U. | Ungarisch |
+| Bikavér | g.U. | Ungarisch |
+| Eszencia | g.U. | Ungarisch |
+| Fordítás | g.U. | Ungarisch |
+| Máslás | g.U. | Ungarisch |
+| Késői szüretelésű bor | g.U./g.g.A | Ungarisch |
+| Válogatott szüretelésű bor | g.U./g.g.A | Ungarisch |
+| Muzeális bor | g.U./g.g.A | Ungarisch |
+| Siller | g.U./g.g.A | Ungarisch |
+| Szamorodni | g.U. | Ungarisch |
 
 ### Malta
 
@@ -7146,11 +6854,9 @@ Maltese Islands
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Denominazzjoni ta’ Oriġini Kontrollata
-
-(D.O.K.) g.U. Maltesisch
-
-Indikazzjoni Ġeografika Tipika (I.Ġ.T.) g.g.A Maltesisch
+| Denominazzjoni ta’ Oriġini Kontrollata (D.O.K.) | g.U. | Maltesisch |
+|---|---|---|
+| Indikazzjoni Ġeografika Tipika (I.Ġ.T.) | g.g.A | Maltesisch |
 
 ### Niederlande
 
@@ -7182,7 +6888,8 @@ Zuid Holland
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Landwijn g.g.A Niederländisch
+| Landwijn | g.g.A | Niederländisch |
+|---|---|---|
 
 ### Österreich
 
@@ -7190,31 +6897,31 @@ Landwijn g.g.A Niederländisch
 
 Burgenland*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Carnuntum*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Carnuntum*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Kamptal*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Kärnten*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Kremstal*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Kremstal*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Leithaberg*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Leithaberg*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Mittelburgenland*, gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit*
+Mittelburgenland*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Neusiedlersee*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Neusiedlersee-Hügelland*, gegebenenfalls gefolgt vom Namen einer kleineren ge**o**grafischen Einheit*
+Neusiedlersee-Hügelland*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Niederösterreich*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Oberösterreich*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Salzburg*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Salzburg*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Steirermark*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Süd-Oststeiermark*, gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit*
+Süd-Oststeiermark*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Südburgenland*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
@@ -7224,13 +6931,13 @@ Thermenregion*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen E
 
 Tirol*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Traisental*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Traisental*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Vorarlberg*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Vorarlberg*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Wachau*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
-Wagram*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit*
+Wagram*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
 Weinviertel*, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit*
 
@@ -7250,49 +6957,26 @@ Wien
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Prädikatswein *oder* Qualitätswein g.U. Deutsch<br>besonderer Reife und Leseart,
-
-gegebenenfalls gefolgt von:
-
-- – Ausbruch/Ausbruchwein
-- – Auslese/Auslesewein
-- – Beerenauslese/Beerenauslesewein
-- – Kabinett/Kabinettwein
-- – Schilfwein
-- – Spätlese/Spätlesewein
-- – Strohwein
-- – Trockenbeerenauslese
-- – Eiswein
-
-DAC g.U. Lateinisch
-
-Districtus Austriae Controllatus g.U. Lateinisch
-
-Qualitätswein oder Qualitätswein <br>mit staatlicher Prüfnummer g.U. Deutsch
-
-Landwein g.g.A Deutsch
+| Prädikatswein *oder* Qualitätswein<br>besonderer Reife und Leseart, *gegebenenfalls gefolgt von*:– Ausbruch/Ausbruchwein– Auslese/Auslesewein– Beerenauslese/Beerenauslesewein– Kabinett/Kabinettwein– Schilfwein– Spätlese/Spätlesewein– Strohwein– Trockenbeerenauslese– Eiswein | g.U. | Deutsch |
+|---|---|---|
+| DAC | g.U. | Lateinisch |
+| Districtus Austriae Controllatus | g.U. | Lateinisch |
+| Qualitätswein oder Qualitätswein mit staatlicher Prüfnummer | g.U. | Deutsch |
+| Landwein | g.g.A | Deutsch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Ausstich g.U./g.g.A Deutsch
-
-Auswahl g.U./g.g.A Deutsch
-
-Bergwein g.U./g.g.A Deutsch
-
-Klassik/Classic g.U. Deutsch
-
-Heuriger g.U./g.g.A Deutsch
-
-Gemischter Satz g.U./g.g.A Deutsch
-
-Jubiläumswein g.U./g.g.A Deutsch
-
-Reserve g.U. Deutsch
-
-Schilcher g.U./g.g.A Deutsch
-
-Sturm g.g.A Deutsch
+| Ausstich | g.U./g.g.A | Deutsch |
+|---|---|---|
+| Auswahl | g.U./g.g.A | Deutsch |
+| Bergwein | g.U./g.g.A | Deutsch |
+| Klassik/Classic | g.U. | Deutsch |
+| Heuriger | g.U./g.g.A | Deutsch |
+| Gemischter Satz | g.U./g.g.A | Deutsch |
+| Jubiläumswein | g.U./g.g.A | Deutsch |
+| Reserve | g.U. | Deutsch |
+| Schilcher | g.U./g.g.A | Deutsch |
+| Sturm | g.g.A | Deutsch |
 
 ### Portugal
 
@@ -7498,73 +7182,46 @@ Vinho Regional Transmontano
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Denominação de origem g.U. Portugiesisch
-
-Denominação de origem controlada g.U. Portugiesisch
-
-DO g.U. Portugiesisch
-
-DOC g.U. Portugiesisch
-
-Indicação de proveniência regulamentada g.g.A Portugiesisch
-
-IPR g.g.A Portugiesisch
-
-Vinho doce natural g.U. Portugiesisch
-
-Vinho generoso g.U. Portugiesisch
-
-Vinho regional g.g.A Portugiesisch
+| Denominação de origem | g.U. | Portugiesisch |
+|---|---|---|
+| Denominação de origem controlada | g.U. | Portugiesisch |
+| DO | g.U. | Portugiesisch |
+| DOC | g.U. | Portugiesisch |
+| Indicação de proveniência regulamentada | g.g.A | Portugiesisch |
+| IPR | g.g.A | Portugiesisch |
+| Vinho doce natural | g.U. | Portugiesisch |
+| Vinho generoso | g.U. | Portugiesisch |
+| Vinho regional | g.g.A | Portugiesisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Canteiro g.U. Portugiesisch
-
-Colheita Seleccionada g.U. Portugiesisch
-
-Crusted/Crusting g.U. Englisch
-
-Escolha g.U. Portugiesisch
-
-Escuro g.U. Portugiesisch
-
-Fino g.U. Portugiesisch
-
-Frasqueira g.U. Portugiesisch
-
-Garrafeira g.U./g.g.A Portugiesisch
-
-Lágrima g.U. Portugiesisch
-
-Leve g.U. Portugiesisch
-
-Nobre g.U. Portugiesisch
-
-Reserva g.U. Portugiesisch
-
-Velha reserva (*oder* grande reserva) g.U. Portugiesisch
-
-Ruby g.U. Englisch
-
-Solera g.U. Portugiesisch
-
-Super reserva g.U. Portugiesisch
-
-Superior g.U. Portugiesisch
-
-Tawny g.U. Englisch
-
-Vintage, *gegebenenfalls g**e**folgt von* Late
-
-Bottle (LBV) *oder* Character g.U. Englisch
-
-Vintage g.U. Englisch
+| Canteiro | g.U. | Portugiesisch |
+|---|---|---|
+| Colheita Seleccionada | g.U. | Portugiesisch |
+| Crusted/Crusting | g.U. | Englisch |
+| Escolha | g.U. | Portugiesisch |
+| Escuro | g.U. | Portugiesisch |
+| Fino | g.U. | Portugiesisch |
+| Frasqueira | g.U. | Portugiesisch |
+| Garrafeira | g.U./g.g.A | Portugiesisch |
+| Lágrima | g.U. | Portugiesisch |
+| Leve | g.U. | Portugiesisch |
+| Nobre | g.U. | Portugiesisch |
+| Reserva | g.U. | Portugiesisch |
+| Velha reserva (*oder* grande reserva) | g.U. | Portugiesisch |
+| Ruby | g.U. | Englisch |
+| Solera | g.U. | Portugiesisch |
+| Super reserva | g.U. | Portugiesisch |
+| Superior | g.U. | Portugiesisch |
+| Tawny | g.U. | Englisch |
+| Vintage, *gegebenenfalls gefolgt von* Late Bottle (LBV) *oder* Character | g.U. | Englisch |
+| Vintage | g.U. | Englisch |
 
 ### Rumänien
 
 #### Weine mit geschützter Ursprungsbezeichnung
 
-Aiud, *gegebenenfalls gefol**gt vom Namen der Teilregion*
+Aiud, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Alba Iulia, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
@@ -7574,7 +7231,7 @@ Banat, *gegebenenfalls gefolgt von* Dealurile Tirolului
 
 Banat, *gegebenenfalls gefolgt von* Moldova Nouă
 
-Banat, *geg**ebenenfalls gefolgt von* Silagiu
+Banat, *gegebenenfalls gefolgt von* Silagiu
 
 Banu Mărăcine, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
@@ -7582,7 +7239,7 @@ Bohotin, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Cernăteşti – Podgoria, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
-Coteşti, *gegebenenfalls gefolgt v**om Namen der Teilregion*
+Coteşti, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Cotnari
 
@@ -7594,7 +7251,7 @@ Crişana, *gegebenenfalls gefolgt von* Şimleu Silvaniei
 
 Dealu Bujorului, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
-Dealu Mare, *gegeben**enfalls gefolgt von* Boldeşti
+Dealu Mare, *gegebenenfalls gefolgt von* Boldeşti
 
 Dealu Mare, *gegebenenfalls gefolgt von* Breaza
 
@@ -7614,7 +7271,7 @@ Drăgăşani, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Huşi, *gegebenenfalls gefolgt von* Vutcani
 
-Iana, *gegebenenfalls gefolgt vom Namen der Teilr**egion*
+Iana, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Iaşi, *gegebenenfalls gefolgt von* Bucium
 
@@ -7626,7 +7283,7 @@ Lechinţa, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Mehedinţi, *gegebenenfalls gefolgt von* Corcova
 
-Mehedinţi, *gegebenenfalls**gefolgt von* Golul Drâncei
+Mehedinţi, *gegebenenfalls gefolgt von* Golul Drâncei
 
 Mehedinţi, *gegebenenfalls gefolgt von* Oreviţa
 
@@ -7636,7 +7293,7 @@ Mehedinţi, *gegebenenfalls gefolgt von* Vânju Mare
 
 Miniş, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
-Murfatlar, *gegebenenfalls gefolgt**von* Cernavodă
+Murfatlar, *gegebenenfalls gefolgt von* Cernavodă
 
 Murfatlar, *gegebenenfalls gefolgt von* Medgidia
 
@@ -7646,7 +7303,7 @@ Odobeşti, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Oltina, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
-Panciu, *gegebenenfalls**gefolgt vom Namen der Teilregion*
+Panciu, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Pietroasa, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
@@ -7674,7 +7331,7 @@ Colinele Dobrogei, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
 Dealurile Crişanei, *gegebenenfalls gefolgt vom Namen der Teilregion*
 
-Dealurile Moldovei *oder gegebenen**falls* Dealurile Covurluiului
+Dealurile Moldovei *oder gegebenenfalls* Dealurile Covurluiului
 
 Dealurile Moldovei *oder gegebenenfalls*Dealurile Hârlăului
 
@@ -7708,21 +7365,16 @@ Viile Timişului
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Vin cu denumire de origine controlată g.U. Rumänisch<br>(D.O.C.), gefolgt von:
-
-- – Cules la maturitate deplină – C.M.D.
-- – Cules târziu – C.T.
-- – Cules la înnobilarea boabelor – C.I.B.
-
-Vin spumant cu denumire <br>de origine controlată – D.O.C. g.U. Rumänisch
-
-Vin cu indicaţie geografică g.g.A Rumänisch
+| Vin cu denumire de origine controlată (D.O.C.), *gefolgt von*:– Cules la maturitate deplină – C.M.D.– Cules târziu – C.T.– Cules la înnobilarea boabelor – C.I.B. | g.U. | Rumänisch |
+|---|---|---|
+| Vin spumant cu denumire de origine controlată – D.O.C. | g.U. | Rumänisch |
+| Vin cu indicaţie geografică | g.g.A | Rumänisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Rezervă g.U./g.g.A Rumänisch
-
-Vin de vinotecă g.U. Rumänisch
+| Rezervă | g.U./g.g.A | Rumänisch |
+|---|---|---|
+| Vin de vinotecă | g.U. | Rumänisch |
 
 ### Slowenien
 
@@ -7730,17 +7382,17 @@ Vin de vinotecă g.U. Rumänisch
 
 Bela krajina,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Belokranjec,*gegebenenfalls gefolgt vom Namen einer kleineren g**eografischen Einheit und/oder einer Einzellage*
+Belokranjec,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Bizeljčan,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit und/oder einer Einzellage*
+Bizeljčan,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Bizeljsko-Sremič,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit und/oder ein**er Einzellage*
+Bizeljsko-Sremič,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
 *Gleichwertige Angabe*: Sremič-Bizeljsko
 
-Cviček, Dolenjska,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit und/oder einer Einzellage*
+Cviček, Dolenjska,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Dolenjska,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit und/o**der einer Einzellage*
+Dolenjska,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
 Goriška Brda,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
@@ -7748,19 +7400,19 @@ Goriška Brda,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei
 
 Kras,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Metliška črnina,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit und/oder einer Einzellage*
+Metliška črnina,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Prekmurje,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Ei**n**heit und/oder einer Einzellage*
+Prekmurje,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
 *Gleichwertige Angabe*: Prekmurčan
 
-Slovenska Istra,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit und/oder einer Einzellage*
+Slovenska Istra,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Štajerska Slovenija,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit und/oder einer Einzellage*
+Štajerska Slovenija,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
 Teran, Kras,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
-Vipavska dolina,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**schen Einheit und/oder einer Einzellage*
+Vipavska dolina,*gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage*
 
 *Gleichwertige Angabe:*Vipava, Vipavec, Vipavčan
 
@@ -7768,24 +7420,25 @@ Vipavska dolina,*gegebenenfalls gefolgt vom Namen einer kleineren geograf**i**sc
 
 Podravje, *auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in Adjektivform verwendet werden*
 
-Posavje, *auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in Adjektivform**verwendet werden*
+Posavje, *auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in Adjektivform verwendet werden*
 
 Primorska, *auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in Adjektivform verwendet werden*
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-| Kakovostno vino z zaščitenim geografskim poreklom (kakovostno vino ZGP), *gegebenenfalls g**e**folgt von* Mlado vino | g.U. | Slowenisch |
+| Kakovostno vino z zaščitenim geografskim poreklom (kakovostno vino ZGP), *gegebenenfalls gefolgt von*Mlado vino | g.U. | Slowenisch |
 |---|---|---|
 | Kakovostno peneče vino z zaščitenim geografskim poreklom (Kakovostno vino ZGP) | g.U. | Slowenisch |
 | Penina | g.U. | Slowenisch |
 | Vino s priznanim tradicionalnim poimenovanjem (vino PTP) | g.U. | Slowenisch |
 | Renome | g.U. | Slowenisch |
-| Vrhunsko vino z zaščitenim geografskim poreklom (vrhunsko vino ZGP), *gegebenenfalls g**e**folgt von:*– Pozna trgatev– Izbor– Jagodni izbor– Suhi jagodni izbor– Ledeno vino– Arhivsko vino (Arhiva)– Slamnovino (vino iz sušenega grozdja) | g.U. | Slowenisch |
+| Vrhunsko vino z zaščitenim geografskim poreklom (vrhunsko vino ZGP), *gegebenenfalls gefolgt von*:– Pozna trgatev– Izbor– Jagodni izbor– Suhi jagodni izbor– Ledeno vino– Arhivsko vino (Arhiva)– Slamnovino (vino iz sušenega grozdja) | g.U. | Slowenisch |
 | Vrhunsko peneče vino z zaščitenim geografskim poreklom (Vrhunsko peneče vino ZGP) | g.g.A | Slowenisch |
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Mlado vino g.U./g.g.A Slowenisch
+| Mlado vino | g.U./g.g.A | Slowenisch |
+|---|---|---|
 
 ### Slowakei
 
@@ -7793,7 +7446,7 @@ Mlado vino g.U./g.g.A Slowenisch
 
 Južnoslovenská vinohradnícka oblasť,*gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
-Južnoslovenská vinohradnícka oblasť, *gegebenenfalls gefolg**t von* Dunajskostredský vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Dunajskostredský vinohradnícky rajón
 
 Južnoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Galantský vinohradnícky rajón
 
@@ -7809,7 +7462,7 @@ Južnoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Strekovsk�
 
 Južnoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Štúrovský vinohradnícky rajón
 
-Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt**von* einer Teilregion und/oder kleineren geografischen Einheit
+Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* einer Teilregion und/oder kleineren geografischen Einheit
 
 Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Bratislavský vinohradnícky rajón
 
@@ -7825,7 +7478,7 @@ Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Pezinský vi
 
 Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Senecký vinohradnícky rajón
 
-Malokarpatská vinohradnícka oblasť, *gegebenenfalls gef**olgt von* Skalický vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Skalický vinohradnícky rajón
 
 Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Stupavský vinohradnícky rajón
 
@@ -7835,7 +7488,7 @@ Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Vrbovský vi
 
 Malokarpatská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Záhorský vinohradnícky rajón
 
-Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografis**chen Einheit*
+Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von* Nitriansky vinohradnícky rajón
 
@@ -7847,7 +7500,7 @@ Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von* Šintavský vino
 
 Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von* Tekovský vinohradnícky rajón
 
-Nitrianska vinohradnícka oblasť, *gegebenenfalls**gefolgt von* Vrábeľský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von* Vrábeľský vinohradnícky rajón
 
 Nitrianska vinohradnícka oblasť, *gegebenenfalls gefolgt von* Želiezovský vinohradnícky rajón
 
@@ -7863,7 +7516,7 @@ Stredoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Gemerský 
 
 Stredoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Hontiansky vinohradnícky rajón
 
-Stredoslovenská vinohradnícka oblasť, *ge**gebenenfalls gefolgt von* Ipeľský vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Ipeľský vinohradnícky rajón
 
 Stredoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Modrokamencký vinohradnícky rajón
 
@@ -7871,9 +7524,9 @@ Stredoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Tornaľsk�
 
 Stredoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Vinický vinohradnícky rajón
 
-Vinohradnícka oblasť Tokaj, *gegebenenfalls gefolgt vom**Namen einer der folge**n**den kleineren geografischen Einheiten:* Bara/Čerhov/Černochov/Malá Tŕňa/ Slovenské Nové Mesto/Veľká Tŕňa/Viničky
+Vinohradnícka oblasť Tokaj, *gegebenenfalls gefolgt vom**Namen einer der folgenden kleineren geografischen Einheiten:* Bara/Čerhov/Černochov/Malá Tŕňa/ Slovenské Nové Mesto/Veľká Tŕňa/Viničky
 
-Východoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von einer Teilreg**i**on und/oder kleineren geografischen Einheit*
+Východoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit*
 
 Východoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Kráľovskochlmecký vinohradnícky rajón
 
@@ -7887,7 +7540,7 @@ Východoslovenská vinohradnícka oblasť, *gegebenenfalls gefolgt von* Sobranec
 
 Južnoslovenská vinohradnícka oblasť, *auch ergänzt durch den Begriff «**oblastné vino»*
 
-Malokarpatská vinohradnícka oblasť, *auch ergänzt durch den Begriff «**oblastné v**i**no»*
+Malokarpatská vinohradnícka oblasť, *auch ergänzt durch den Begriff «**oblastné vino»*
 
 Nitrianska vinohradnícka oblasť, *auch ergänzt durch den Begriff «**oblastné vino»*
 
@@ -7899,7 +7552,7 @@ Východoslovenská vinohradnícka oblasť, *auch ergänzt durch den Begriff «**
 
 | Akostné víno | g.U. | Slowakisch |
 |---|---|---|
-| Akostné víno s prívlastkom, *e**r**gänzt durch*:– Kabinetné– Neskorý zber– Výber z hrozna– Bobuľovývýber– Hrozienkový výber– Cibébový výber– L’adový zber– Slamové víno | g.U. | Slowakisch |
+| Akostné víno s prívlastkom, *ergänzt durch*:– Kabinetné– Neskorý zber– Výber z hrozna– Bobuľovývýber– Hrozienkový výber– Cibébový výber– L’adový zber– Slamové víno | g.U. | Slowakisch |
 | Esencia | g.U. | Slowakisch |
 | Forditáš | g.U. | Slowakisch |
 | Mášláš | g.U. | Slowakisch |
@@ -7911,11 +7564,10 @@ Východoslovenská vinohradnícka oblasť, *auch ergänzt durch den Begriff «**
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-Mladé víno g.U. Slowakisch
-
-Archívne víno g.U. Slowakisch
-
-Panenská úroda g.U. Slowakisch
+| Mladé víno | g.U. | Slowakisch |
+|---|---|---|
+| Archívne víno | g.U. | Slowakisch |
+| Panenská úroda | g.U. | Slowakisch |
 
 ### Vereinigtes Königreich
 
@@ -8015,11 +7667,11 @@ Wales, *auch ersetzt durch* Wrexham
 
 #### Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr. 1234/2007 des Rates)
 
-quality (sparkling) wine g.U. Englisch
+| quality (sparkling) wine | g.U. | Englisch |
+|---|---|---|
+| Regional wine | g.g.A | Englisch |
 
-Regional wine g.g.A Englisch
-
-NB: Die kursiv geschriebenen Begriffe dienen lediglich zur Information und/oder Erläuterung und unterliegen somit nicht den Schutzbestimmungen gemäss diesem Anhang.
+- NB: Die kursiv geschriebenen Begriffe dienen lediglich zur Information und/oder Erläuterung und unterliegen somit nicht den Schutzbestimmungen gemäss diesem Anhang.
 
 ## Teil B: Geschützte Namen von Weinbauerzeugnissen mit Ursprung in der Schweiz
 
@@ -8487,15 +8139,15 @@ Anlage 1
 |  | Eau-de-vie de Jura | Frankreich |
 |  | Cognac | Frankreich |
 |  | (Die Bezeichnung *«Cognac»* kann durch eine der folgenden Angaben ergänzt werden: |  |
-|  | *–**Fine* | Frankreich |
-|  | *–**Grande Fine Champagne* | Frankreich |
-|  | *–**Grande Champagne* | Frankreich |
-|  | *–**Petite Fine Champagne* | Frankreich |
-|  | *–**Petite Champagne* | Frankreich |
-|  | *–**Fine Champagne* | Frankreich |
-|  | *–**Borderies* | Frankreich |
-|  | *–**Fins Bois* | Frankreich |
-|  | *–**Bons Bois)* | Frankreich |
+|  | *–* *Fine* | Frankreich |
+|  | *–* *Grande Fine Champagne* | Frankreich |
+|  | *–* *Grande Champagne* | Frankreich |
+|  | *–* *Petite Fine Champagne* | Frankreich |
+|  | *–* *Petite Champagne* | Frankreich |
+|  | *–* *Fine Champagne* | Frankreich |
+|  | *–* *Borderies* | Frankreich |
+|  | *–* *Fins Bois* | Frankreich |
+|  | *–* *Bons Bois)* | Frankreich |
 |  | Fine Bordeaux | Frankreich |
 |  | Fine de Bourgogne | Frankreich |
 |  | Armagnac | Frankreich |
@@ -8521,14 +8173,14 @@ Anlage 1
 |  | Aguardente de Vinho da Região dos Vinhos Verdes | Portugal |
 |  | Aguardente de Vinho da Região dos Vinhos Verdes de Alvarinho | Portugal |
 |  | Aguardente de Vinho Lourinhã | Portugal |
-|  | *Сунгурларска гроздова ракия/Гроздова ракия от Сунгурларе/Sungurlarska grozd**o**va rakiya/Grozdova rakiya* <br>aus Sungurlare | Bulgarien |
-|  | *Сливенска перла (Сливенска гроздова ракия/Гроздова ракия от Сливен)/ Slivenska perla (Slivenska gr**ozdova rakiya/Grozdova rakiya* aus Sliven) | Bulgarien |
+|  | *Сунгурларска гроздова ракия/Гроздова ракия от Сунгурларе/Sungurlarska grozdova rakiya/Grozdova rakiya* <br>aus Sungurlare | Bulgarien |
+|  | *Сливенска перла (Сливенска гроздова ракия/Гроздова ракия от Сливен)/ Slivenska perla (Slivenska grozdova rakiya/Grozdova rakiya* aus Sliven) | Bulgarien |
 |  | *Стралджанска Мускатова ракия/Мускатова ракия от Стралджа/Straldjanska Muscatova rakiya/Muscatova rakiya* aus Straldja | Bulgarien |
-|  | *Поморийска гроздова ракия/Гроздова ракия от Поморие/Pomoriyska grozdova r**akiya/Grozdova rakiya*aus Pomorie | Bulgarien |
+|  | *Поморийска гроздова ракия/Гроздова ракия от Поморие/Pomoriyska grozdova rakiya/Grozdova rakiya*aus Pomorie | Bulgarien |
 |  | *Русенска бисерна гроздова ракия/Бисерна гроздова ракия от Русе/Russenska biserna grozdova rakiya/Biserna grozdova rakiya* aus Ruse | Bulgarien |
-|  | *Бургаска Мускатова ракия/Мускатова ракия от Бургас/Bourgaska Muscato**va rakiya/Muscatova rakiya* aus Burgas | Bulgarien |
+|  | *Бургаска Мускатова ракия/Мускатова ракия от Бургас/Bourgaska Muscatova rakiya/Muscatova rakiya* aus Burgas | Bulgarien |
 |  | *Добруджанска мускатова ракия/Мускатова ракия от Добруджа/ Dobrudjanska muscatova rakiya/Muscatova rakiya* aus der Dobrudja | Bulgarien |
-|  | *Сухиндолска гроздова ракия/Гроздова ракия от Сухиндол/Suhindolska grozdo**va rakiya/Grozdova rakiya* aus Suhindol | Bulgarien |
+|  | *Сухиндолска гроздова ракия/Гроздова ракия от Сухиндол/Suhindolska grozdova rakiya/Grozdova rakiya* aus Suhindol | Bulgarien |
 |  | *Карловска гроздова ракия/Гроздова Ракия от Карлово/Karlovska grozdova rakiya/Grozdova Rakiya*aus Karlovo | Bulgarien |
 |  | Vinars Târnave | Rumänien |
 |  | Vinars Vaslui | Rumänien |
@@ -8584,7 +8236,7 @@ Anlage 1
 |  | Τσίπουρο/Tsipouro | Griechenland |
 |  | *Τσίπουρο Μακεδονίας/Tsipouro* aus Makedonien | Griechenland |
 |  | *Τσίπουρο Θεσσαλίας/Tsipouro* <br>aus Thessalien | Griechenland |
-|  | *Τσίπουρο Τυρνάβου/Tsipouro <br>*aus Tyrnavos | Griechenland |
+|  | *Τσίπουρο Τυρνάβου/Tsipouro**<br>*aus Tyrnavos | Griechenland |
 |  | Eau-de-vie de marc de marque nationale luxembourgeoise | Luxemburg |
 |  | Ζιβανία/Τζιβανία/Ζιβάνα/Zivania | Zypern |
 |  | Törkölypálinka | Ungarn |
@@ -9209,7 +8861,13 @@ Anlage 1
 
 # Schweizerische Kontrollstellen, die zur Ausstellung der in Anhang 10 Artikel 3 vorgesehenen Bescheinigung der Konformität zugelassen sind
 
-- 1. Qualiservice <br> Postfach 7960 <br> 3001 Bern <br> Schweiz
+Qualiservice
+
+Postfach 7960
+
+3001 Bern
+
+Schweiz
 
 Anlage 2
 
@@ -10539,7 +10197,7 @@ Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus diesen Benennungen
 | Handelsbedingungen | Äquivalenz |  |  |
 | Europäische Union* |  | Schweiz* |  |
 | * Jeder Verweis auf einen Rechtsakt ist – sofern nichts anderes angegeben ist – als Verweis auf die vor dem 31. Dezember 2014 zuletzt geänderte Fassung des betreffenden Rechtsakts zu verstehen. |  |  |  |
-| 1. Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. L 147 vom 31.5.2001, S. 1)2. Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte; ABl. L 300 vom 14.11.2009, S. 1)3. Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54 vom 26.2.2011, S. 1) | [tab] | 1. Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK; SR *817.190*)2. Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS; SR *817.190.1*)3. Tierseuchenverordnung vom 27. Juni 1995 (TSV; SR *916.401*)4. Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV; SR *916.443.10*)5. Verordnung vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten (VTNP; SR *916.441.22*) | Ja, mit Sonderbedingungen |
+| 1. Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. L 147 vom 31.5.2001, S. 1)2. Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte; ABl. L 300 vom 14.11.2009, S. 1)3. Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54 vom 26.2.2011, S. 1) |  | 1. Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK; SR *817.190*)2. Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS; SR *817.190.1*)3. Tierseuchenverordnung vom 27. Juni 1995 (TSV; SR *916.401*)4. Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV; SR *916.443.10*)5. Verordnung vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten (VTNP; SR *916.441.22*) | Ja, mit Sonderbedingungen |
 
 Sonderbedingungen
 
@@ -10570,13 +10228,12 @@ Die Dienststellen der Kantone und das Bundesamt für Lebensmittelsicherheit und 
 - – Ausfuhr in die Europäische Union: die Kantone sind zuständig für die Kontrolle der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich vorgeschriebenen Kontrollen sowie die Veterinärbescheinigungen über die Erfüllung der einschlägigen Bedingungen;
 - – das Bundesamt für Lebensmittelsicherheit und Veterinärwesen ist zuständig für die allgemeine Koordinierung, Audits der Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung der Normen und Vorschriften im Schweizer Markt zu gewährleisten. Es ist auch zuständig für Einfuhren von Lebensmitteln tierischer Herkunft und anderer tierischer Erzeugnisse aus Drittländern. Schliesslich erteilt es Genehmigungen für die Ausfuhr tierischer Nebenprodukte der Kategorien 1 und 2 in die Europäische Union.
 
-### Teil B: Europäische Union
+## Teil B: Europäische Union
 
 Die Veterinärbehörden der einzelnen Mitgliedstaaten der Europäischen Union und die Europäische Kommission sind gemeinsam für die Kontrollen zuständig. Es gelten folgende Bestimmungen:
 
 - – Ausfuhr in die Schweiz: die Mitgliedstaaten der Europäischen Union sind zuständig für die Kontrolle der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich vorgeschriebenen Kontrollen sowie die Veterinärbescheinigungen über die Erfüllung der einschlägigen Veterinärbedingungen;
 - – die Europäische Kommission ist zuständig für die allgemeine Koordinierung, Audits der Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung der Normen und Vorschriften im Europäischen Binnenmarkt zu gewährleisten.
-- [tab]
 
 Anlage 8
 
@@ -11060,9 +10717,9 @@ Die Parteien treffen alle erforderlichen Massnahmen, damit ihre jeweiligen Zollb
 
 Anlage 1
 
-# Listen der jeweiligen g.A., die von der anderen Partei <br>geschützt sind
+# Listen der jeweiligen g. A., die von der anderen Partei geschützt sind
 
-## 1. 1. Liste der g.A. der Schweiz
+## 1. Liste der g. A. der Schweiz
 
 | Erzeugnisart | Name | Schutz (1) |
 |---|---|---|
@@ -11077,1327 +10734,1335 @@ Anlage 1
 |  | Tête de Moine, Fromage de Bellelay | GUB |
 |  | Vacherin fribourgeois | GUB |
 |  | Vacherin Mont-d’Or | GUB |
-|  | Werdenberger Sauerkäse / Liechtensteiner <br>Sauerkäse / Bloderkäse | GUB |
+|  | Werdenberger Sauerkäse / Liechtensteiner Sauerkäse / Bloderkäse | GUB |
 | Obst: | Poire à Botzi | GUB |
 | Gemüse: | Cardon épineux genevois | GUB |
-| Fleisch- und Wurstwaren: | Glarner Kalberwurst | GGA |
+| Fleisch- und Wurstwaren: | Appenzeller Mostbröckli | GGA |
+|  | Appenzeller Pantli | GGA |
+|  | Appenzeller Siedwurst | GGA |
+|  | Berner Zungenwurst | GGA |
+|  | Bündnerfleisch | GGA |
+|  | Glarner Kalberwurst | GGA |
 |  | Jambon cru du Valais | GGA |
 |  | Lard sec du Valais | GGA |
 |  | Longeole | GGA |
+|  | Saucisse aux choux vaudoise | GGA |
 |  | Saucisse d’Ajoie | GGA |
 |  | Saucisson neuchâtelois / Saucisse neuchâteloise | GGA |
 |  | Saucisson vaudois | GGA |
-|  | Saucisse aux choux vaudoise | GGA |
 |  | St. Galler Bratwurst / St. Galler Kalbsbratwurst | GGA |
-|  | Bündnerfleisch | GGA |
 |  | Viande séchée du Valais | GGA |
-| Backwaren: | Zuger Kirschtorte[^90] | GGA |
-|  | Pain de seigle valaisan/Walliser Roggenbrot | GUB |
+| Backwaren: | Cuchaule / Freiburger Safranbrot | GUB |
+|  | Zuger Kirschtorte | GGA |
+|  | Pain de seigle valaisan / Walliser Roggenbrot | GUB |
 | Mühlenerzeugnisse: | Rheintaler Ribel / Türggen Ribel | GUB |
 | (1) Gemäss den geltenden Schweizer Rechtsvorschriften nach Anlage 2. |  |  |
 
-## 2. 2. Liste der g.A. der Union
+## 2. Liste der g. A. der Union
 
-Die Klassifizierung der Erzeugnisse ist in Anhang XI der Durchführungsverordnung (EU) Nr. 668/2014 der Kommission (ABl. L 179 vom 19.6.2014, S.36) enthalten.
+Die Klassifizierung der Erzeugnisse ist in Anhang XI der Durchführungsverordnung (EU) Nr. 668/2014 der Kommission (ABl. L 179 vom 19.6.2014, S. 36) enthalten.
 
-| Name | Transkription in lateinischen Buchstaben | Schutz (1) | Erzeugnisart |
-|---|---|---|---|
-| Gailtaler Almkäse |  | g.U. | Käse |
-| Gailtaler Speck |  | g.g.A. | Fleischerzeugnisse |
-| Marchfeldspargel |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pöllauer Hirschbirne |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Steirische Käferbohne |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Steirischer Kren |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Steirisches Kürbiskernöl |  | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Tiroler Almkäse / <br>Tiroler Alpkäse |  | g.U. | Käse |
-| Tiroler Bergkäse |  | g.U. | Käse |
-| Tiroler Graukäse |  | g.U. | Käse |
-| Tiroler Speck |  | g.g.A. | Fleischerzeugnisse |
-| Vorarlberger Alpkäse |  | g.U. | Käse |
-| Vorarlberger Bergkäse |  | g.U. | Käse |
-| Wachauer Marille |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Waldviertler Graumohn |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Beurre d’Ardenne |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Brussels grondwitloof |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fromage de Herve |  | g.U. | Käse |
-| Gentse azalea |  | g.g.A. | Blumen und Zierpflanzen |
-| Geraardsbergse Mattentaart |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck |
-| Jambon d’Ardenne |  | g.g.A. | Fleischerzeugnisse |
-| Liers vlaaike |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck |
-| Pâté gaumais |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Plate de Florenville |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Poperingse Hopscheuten / Poperingse Hoppescheuten |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Potjesvlees uit de Westhoek |  | g.g.A. | Fleischerzeugnisse |
-| Vlaams – Brabantse <br>Tafeldruif |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Vlaamse laurier |  | g.g.A. | Blumen und Zierpflanzen |
-| Bulgarsko rozovo maslo |  | g.g.A. | Ätherische Öle |
-| Горнооряховски суджук | Gornooryahovski sudzhuk | g.g.A. | Fleischerzeugnisse |
-| Γλυκό Τριαντάφυλλο Αγρού | Glyko Triantafyllo Agrou | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Κολοκάσι Σωτήρας / Κολοκάσι-Πούλλες Σωτήρας | Kolokasi Sotiras / Kolokasi-Poulles Sotiras | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κουφέτα Αμυγδάλου Γεροσκήπου | Koufeta Amygdalou Geroskipou | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Λουκούμι Γεροσκήπου | Loukoumi Geroskipou | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Παφίτικο Λουκάνικο | Pafitiko Loukaniko | g.g.A. | Fleischerzeugnisse |
-| Březnický ležák |  | g.g.A. | Bier |
-| Brněnské pivo/Starobrněnské pivo |  | g.g.A. | Bier |
-| Budějovické pivo |  | g.g.A. | Bier |
-| Budějovický měšťanský <br>var |  | g.g.A. | Bier |
-| Černá Hora |  | g.g.A. | Bier |
-| České pivo |  | g.g.A. | Bier |
-| Českobudějovické pivo |  | g.g.A. | Bier |
-| Český kmín |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Chamomilla bohemica |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Chelčicko — Lhenické ovoce |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Chodské pivo |  | g.g.A. | Bier |
-| Hořické trubičky |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Jihočeská Niva |  | g.g.A. | Käse |
-| Jihočeská Zlatá Niva |  | g.g.A. | Käse |
-| Karlovarské oplatky |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Karlovarské trojhránky |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Karlovarský suchar |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Lomnické suchary |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Mariánskolázeňské oplatky |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Nošovické kysané zelí |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olomoucké tvarůžky |  | g.g.A. | Käse |
-| Pardubický perník |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pohořelický kapr |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Štramberské uši |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Třeboňský kapr |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| VALAŠSKÝ FRGÁL |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Všestarská cibule |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Žatecký chmel |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Znojemské pivo |  | g.g.A. | Bier |
-| Aachener Printen |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Aachener Weihnachts-Leberwurst / Oecher Weihnachtsleberwurst |  | g.g.A. | Fleischerzeugnisse |
-| Abensberger Spargel / Abensberger Qualitätsspargel |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Aischgründer Karpfen |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Allgäuer Bergkäse |  | g.U. | Käse |
-| Allgäuer Sennalpkäse |  | g.U. | Käse |
-| Altenburger Ziegenkäse |  | g.U. | Käse |
-| Ammerländer Dielenrauchschinken / Ammerländer Katenschinken |  | g.g.A. | Fleischerzeugnisse |
-| Ammerländer Schinken / Ammerländer Knochenschinken |  | g.g.A. | Fleischerzeugnisse |
-| Bamberger Hörnla / <br>Bamberger Hörnle / <br>Bamberger Hörnchen |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Bayerische Breze / Bayerische Brezn / Bayerische Brez’n / Bayerische Brezel |  | g.g.A. | Backwaren, feine Back-waren, Süsswaren und Kleingebäck |
-| Bayerischer Meerrettich / Bayerischer Kren |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Bayerisches Bier |  | g.g.A. | Bier |
-| Bayerisches Rindfleisch / Rindfleisch aus Bayern |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Bornheimer <br>Spargel/Spargel aus dem Anbaugebiet Bornheim |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Bremer Bier |  | g.g.A. | Bier |
-| Bremer Klaben |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Diepholzer Moorschnucke |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Dithmarscher Kohl |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Dortmunder Bier |  | g.g.A. | Bier |
-| Dresdner Christstollen / Dresdner Stollen/ Dresdner Weihnachtsstollen |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Düsseldorfer Mostert / Düsseldorfer Senf Mostert / Düsseldorfer Urtyp Mostert / Aechter Düsseldorfer Mostert |  | g.g.A. | Senfpaste |
-| Elbe-Saale Hopfen |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Eichsfelder Feldgieker / Eichsfelder Feldkieker |  | g.g.A. | Fleischerzeugnisse |
-| Feldsalat von der Insel Reichenau |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Filderkraut / <br>Filderspitzkraut |  | g.g.A | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Flönz |  | g.g.A. | Fleischerzeugnisse |
-| Frankfurter Grüne Sosse / Frankfurter Grie Soss |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fränkischer Grünkern |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fränkischer Karpfen / Frankenkarpfen / Karpfen aus Franken |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Glückstädter Matjes |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Göttinger Feldkieker |  | g.g.A. | Fleischerzeugnisse |
-| Göttinger Stracke |  | g.g.A. | Fleischerzeugnisse |
-| Greussener Salami |  | g.g.A. | Fleischerzeugnisse |
-| Gurken von der Insel Reichenau |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Halberstädter Würstchen |  | g.g.A. | Fleischerzeugnisse |
-| Hessischer Apfelwein |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Hessischer Handkäse / Hessischer Handkäs |  | g.g.A. | Käse |
-| Hofer Bier |  | g.g.A. | Bier |
-| Hofer Rindfleischwurst |  | g.g.A. | Fleischerzeugnisse |
-| Holsteiner Karpfen |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Holsteiner Katenschinken / Holsteiner Schinken/ Holsteiner Katenrauchschinken/ Holsteiner Knochenschinken |  | g.g.A. | Fleischerzeugnisse |
-| Hopfen aus der Hallertau |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Höri Bülle |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Kölsch |  | g.g.A. | Bier |
-| Kulmbacher Bier |  | g.g.A. | Bier |
-| Lausitzer Leinöl |  | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Lübecker Marzipan |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Lüneburger Heidekartoffeln |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Lüneburger Heidschnucke |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Mainfranken Bier |  | g.g.A. | Bier |
-| Meissner Fummel |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Münchener Bier |  | g.g.A. | Bier |
-| Nieheimer Käse |  | g.g.A. | Käse |
-| Nürnberger Bratwürste / Nürnberger Rostbratwürste |  | g.g.A. | Fleischerzeugnisse |
-| Nürnberger Lebkuchen |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Obazda / Obatzter |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Oberlausitzer Biokarpfen |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Oberpfälzer Karpfen |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Odenwälder <br>Frühstückskäse |  | g.U. | Käse |
-| Oecher Puttes / <br>Aachener Puttes |  | g.g.A. | Fleischerzeugnisse |
-| Reuther Bier |  | g.g.A. | Bier |
-| Rheinisches Apfelkraut |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Rheinisches Zuckerrübenkraut / Rheinischer Zuckerrübensirup / Rheinisches Rübenkraut |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Salate von der Insel <br>Reichenau |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Salzwedeler Baumkuchen |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Schrobenhausener Spargel / Spargel aus dem Schrobenhausener Land / Spargel aus dem Anbaugebiet Schrobenhausen |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Schwäbische Maultaschen / Schwäbische Suppenmaultaschen |  | g.g.A. | Teigwaren |
-| Schwäbische Spätzle / Schwäbische Knöpfle |  | g.g.A. | Teigwaren |
-| Schwäbisch-Hällisches Qualitätsschweinefleisch |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Schwarzwälder Schinken |  | g.g.A. | Fleischerzeugnisse |
-| Schwarzwaldforelle |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Spalt Spalter |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Spargel aus Franken / Fränkischer Spargel / Franken-Spargel |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Spreewälder Gurken |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Spreewälder Meerrettich |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Stromberger Pflaume |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Tettnanger Hopfen |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Thüringer Leberwurst |  | g.g.A. | Fleischerzeugnisse |
-| Thüringer Rostbratwurst |  | g.g.A. | Fleischerzeugnisse |
-| Thüringer Rotwurst |  | g.g.A. | Fleischerzeugnisse |
-| Tomaten von der Insel Reichenau |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Walbecker Spargel |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Weideochse <br>vom Limpurger Rind |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Weisslacker / <br>Allgäuer Weisslacker |  | g.U. | Käse |
-| Westfälischer <br>Knochenschinken |  | g.g.A. | Fleischerzeugnisse |
-| Westfälischer <br>Pumpernickel |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Danablu |  | g.g.A. | Käse |
-| Esrom |  | g.g.A. | Käse |
-| Lammefjordsgulerod |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Lammefjordskartofler |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Vadehavslam |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Vadehavsstude |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Άγιος Ματθαίος Κέρκυρας | Agios Mattheos Kerkyras | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Αγουρέλαιο Χαλκιδικής | Agoureleo Chalkidikis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Ακτινίδιο Πιερίας | Aktinidio Pierias | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ακτινίδιο Σπερχειού | Aktinidio Sperchiou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ανεβατό | Anevato | g.U. | Käse |
-| Αποκορώνας Χανίων Κρήτης | Apokoronas Chanion Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Αρνάκι Ελασσόνας | Arnaki Elassonas | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Αρχάνες Ηρακλείου Κρήτης | Arxanes Irakliou Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Αυγοτάραχο Μεσολογγίου | Avgotaracho <br>Messolongiou | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Βιάννος Ηρακλείου Κρήτης | Viannos Irakliou Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Βόρειος Μυλοπόταμος Ρεθύμνης Κρήτης | Vorios Mylopotamos Rethymnis Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Γαλανό Μεταγγιτσίου Χαλκιδικής | Galano Metaggitsiou Chalkidikis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Γαλοτύρι | Galotyri | g.U. | Käse |
-| Γραβιέρα Αγράφων | Graviera Agrafon | g.U. | Käse |
-| Γραβιέρα Κρήτης | Graviera Kritis | g.U. | Käse |
-| Γραβιέρα Νάξου | Graviera Naxou | g.U. | Käse |
-| Ελιά Καλαμάτας | Elia Kalamatas | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Εξαιρετικό παρθένο ελαιόλαδο „Τροιζηνία“ | Exeretiko partheno <br>eleolado «Trizinia» | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Εξαιρετικό παρθένο ελαιόλαδο Θραψανό | Exeretiko partheno <br>eleolado Thrapsano | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Εξαιρετικό Παρθένο Ελαιόλαδο Σέλινο Κρήτης | Exeretiko Partheno <br>Eleolado Selino Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Ζάκυνθος | Zakynthos | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Θάσος | Thassos | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Θρούμπα Αμπαδιάς Ρεθύμνης Κρήτης | Throumpa Ampadias Rethymnis Kritis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Θρούμπα Θάσου | Throumpa Thassou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Θρούμπα Χίου | Throumpa Chiou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Καλαθάκι Λήμνου | Kalathaki Limnou | g.U. | Käse |
-| Καλαμάτα | Kalamata | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Κασέρι | Kasseri | g.U. | Käse |
-| Κατίκι Δομοκού | Katiki Domokou | g.U. | Käse |
-| Κατσικάκι Ελασσόνας | Katsikaki Elassonas | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Κελυφωτό φυστίκι Φθιώτιδας | Kelifoto fystiki Fthiotidas | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κεράσια τραγανά Ροδοχωρίου | Kerassia Tragana Rodochoriou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κεφαλογραβιέρα | Kefalograviera | g.U. | Käse |
-| Κεφαλονιά | Kefalonia | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Κολυμβάρι Χανίων Κρήτης | Kolymvari Chanion <br>Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Κονσερβολιά Αμφίσσης | Konservolia Amfissis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κονσερβολιά Αρτας | Konservolia Artas | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κονσερβολιά Αταλάντης | Konservolia Atalantis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κονσερβολιά Πηλίου Βόλου | Konservolia Piliou Volou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κονσερβολιά Ροβίων | Konservolia Rovion | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κονσερβολιά Στυλίδας | Konservolia Stylidas | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κοπανιστή | Kopanisti | g.U. | Käse |
-| Κορινθιακή Σταφίδα Βοστίτσα | Korinthiaki Stafida <br>Vostitsa | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κουμ Κουάτ Κέρκυρας | Koum kouat Kerkyras | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Κρανίδι Αργολίδας | Kranidi Argolidas | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Κρητικό παξιμάδι | Kritiko paximadi | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Κροκεές Λακωνίας | Krokees Lakonias | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Κρόκος Κοζάνης | Krokos Kozanis | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Λαδοτύρι Μυτιλήνης | Ladotyri Mytilinis | g.U. | Käse |
-| Λακωνία | Lakonia | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Λέσβος / Μυτιλήνη | Lesvos / Mytilini | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Λυγουριό Ασκληπιείου | Lygourio Asklipiiou | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Μανούρι | Manouri | g.U. | Käse |
-| Μανταρίνι Χίου | Mandarini Chiou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Μαστίχα Χίου | Masticha Chiou | g.U. | Natürliche Gummis und Harze |
-| Μαστιχέλαιο Χίου | Mastichelaio Chiou | g.U. | Ätherische Öle |
-| Μέλι Ελάτης Μαινάλου Βανίλια | Meli Elatis Menalou Vanilia | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Μεσσαρά | Messara | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Μετσοβόνε | Metsovone | g.U. | Käse |
-| Μήλα Ζαγοράς Πηλίου | Mila Zagoras Piliou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Μήλα Ντελίσιους Πιλαφά Τριπόλεως | Mila Delicious Pilafa Tripoleos | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Μήλο Καστοριάς | Milo Kastorias | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Μπάτζος | Batzos | g.U. | Käse |
-| Ξερά σύκα Κύμης | Xera syka Kymis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ξύγαλο Σητείας / Ξίγαλο Σητείας | Xygalo Siteias / Xigalo Siteias | g.U. | Käse |
-| Ξηρά Σύκα Ταξιάρχη | Xira Syka Taxiarchi | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ξυνομυζήθρα Κρήτης | Xynomyzithra Kritis | g.U. | Käse |
-| Ολυμπία | Olympia | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Πατάτα Κάτω Νευροκοπίου | Patata Kato Nevrokopiou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Πατάτα Νάξου | Patata Naxou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Πεζά Ηρακλείου Κρήτης | Peza Irakliou Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Πέτρινα Λακωνίας | Petrina Lakonias | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Πηχτόγαλο Χανίων | Pichtogalo Chanion | g.U. | Käse |
-| Πορτοκάλια Μάλεμε Χανίων Κρήτης | Portokalia Maleme <br>Chanion Kritis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Πράσινες Ελιές <br>Χαλκιδικής | Prasines Elies Chalkidikis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Πρέβεζα | Preveza | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Ροδάκινα Νάουσας | Rodakina Naoussas | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ρόδος | Rodos | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Σάμος | Samos | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Σαν Μιχάλη | San Michali | g.U. | Käse |
-| Σητεία Λασιθίου Κρήτης | Sitia Lasithiou Kritis | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Σταφίδα Ζακύνθου | Stafida Zakynthou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Σταφίδα Ηλείας | Stafida Ilias | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Σταφίδα Σουλτανίνα Κρήτης | Stafida Soultanina Kritis | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Σύκα Βραβρώνας Μαρκοπούλου <br>Μεσογείων | Syka Vavronas Markopoulou Messongion | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Σφέλα | Sfela | g.U. | Käse |
-| Τοματάκι Σαντορίνης | Tomataki Santorinis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Τσακώνικη μελιτζάνα Λεωνιδίου | Tsakoniki Melitzana Leonidiou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Τσίχλα Χίου | Tsikla Chiou | g.U. | Natürliche Gummis und Harze |
-| Φάβα Σαντορίνης | Fava Santorinis | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φάβα Φενεού | Fava Feneou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φασόλια Βανίλιες <br>Φενεού | Fasolia Vanilies Feneou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φασόλια (Γίγαντες Ελέφαντες) Πρεσπών Φλώρινας | Fassolia Gigantes Elefantes Prespon Florinas | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φασόλια (πλακέ μεγαλόσπερμα) Πρεσπών Φλώρινας | Fassolia <br>(plake megalosperma) Prespon Florinas | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φασόλια γίγαντες – ελέφαντες Καστοριάς | Fassolia Gigantes<br>Elefantes Kastorias | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φασόλια γίγαντες ελέφαντες Κάτω Νευροκοπίου | Fassolia Gigantes Elefantes Kato Nevrokopiou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φασόλια κοινά μεσόσπερμα Κάτω Νευροκοπίου | Fassolia kina <br>Messosperma Kato Nevrokopiou | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φέτα | Feta | g.U. | Käse |
-| Φιρίκι Πηλίου | Firiki Piliou | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φοινίκι Λακωνίας | Finiki Lakonias | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Φορμαέλλα Αράχωβας Παρνασσού | Formaella Arachovas Parnassou | g.U. | Käse |
-| Φυστίκι Αίγινας | Fystiki Eginas | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Φυστίκι Μεγάρων | Fystiki Megaron | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Χανιά Κρήτης | Chania Kritis | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite Campo <br>de Calatrava |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite Campo de Montiel |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de La Alcarria |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de la Rioja |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de la Comunitat Valenciana |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de Mallorca / <br>Aceite mallorquín / Oli de Mallorca / Oli mallorquí |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de Terra Alta / <br>Oli de Terra Alta |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite del Baix Ebre-Montsià / Oli del Baix Ebre-Montsià |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite del Bajo Aragón |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de Lucena |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite de Navarra |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite Monterrubio |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceite Sierra <br>del Moncayo |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Aceituna Aloreña de Málaga |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Aceituna de Mallorca / Aceituna Mallorquina / Oliva de Mallorca/Oliva Mallorquina |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Afuega’l Pitu |  | g.U. | Käse |
-| Ajo Morado <br>de las Pedroñeras |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Alcachofa de Benicarló / Carxofa de Benicarló |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Alcachofa de Tudela |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Alfajor de Medina Sidonia |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Almendra de Mallorca/Almendra Mallorquina /Ametlla de Mallorca /Ametlla Mallorquina |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Alubia de La Bãneza-León |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Antequera |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Arroz de Valencia / <br>Arròs de València |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Arroz del Delta del Ebro / Arròs del Delta de l’Ebre |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Arzùa-Ulloa |  | g.U. | Käse |
-| Avellana de Reus |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Azafrán de la Mancha |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Baena |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Berenjena de Almagro |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Botillo del Bierzo |  | g.g.A. | Fleischerzeugnisse |
-| Caballa de Andalucia |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Cabrales |  | g.U. | Käse |
-| Calasparra |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Calçot de Valls |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carne de Ávila |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Cantabria |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de la Sierra <br>de Guadarrama |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Morucha <br>de Salamanca |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Vacuno del País Vasco / Euskal Okela |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Castaña de Galicia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cebolla Fuentes de Ebro |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cebreiro |  | g.U. | Käse |
-| Cecina de León |  | g.g.A. | Fleischerzeugnisse |
-| Cereza del Jerte |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cerezas de la Montaña <br>de Alicante |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Chirimoya de la Costa tropical de Granada-Malaga |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Chorizo de Cantimpalos |  | g.g.A. | Fleischerzeugnisse |
-| Chorizo Riojano |  | g.g.A. | Fleischerzeugnisse |
-| Chosco de Tineo |  | g.g.A. | Fleischerzeugnisse |
-| Chufa de Valencia |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Cítricos Valencianos / Cítrics Valencians |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Clementinas de las Tierras del Ebro / Clementines <br>de les Terres de l’Ebre |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Coliflor de Calahorra |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cordero de Extremadura |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cordero de Navarra / Nafarroako Arkumea |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cordero Manchego |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cordero Segureño |  | g.g.A. | Fleischerzeugnisse |
-| Dehesa de Extremadura |  | g.U. | Fleischerzeugnisse |
-| Ensaimada de Mallorca / Ensaimada mallorquina |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Espárrago de Huétor-Tájar |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Espárrago de Navarra |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Estepa |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Faba Asturiana |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Faba de Lourenzá |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fesols de Santa Pau |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Gall del Penedès |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Gamoneu / Gamonedo |  | g.U. | Käse |
-| Garbanzo de Escacena |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Garbanzo de Fuentesaúco |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Gata-Hurdes |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Gofio Canario |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Granada Mollar de Elche / Granada de Elche |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Grelos de Galicia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Guijuelo |  | g.U. | Fleischerzeugnisse |
-| Idiazabal |  | g.U. | Käse |
-| Jamón de Huelva |  | g.U. | Fleischerzeugnisse |
-| Jamón de Serón |  | g.g.A. | Fleischerzeugnisse |
-| Jamón de Teruel/Paleta <br>de Teruel |  | g.U. | Fleischerzeugnisse |
-| Jamón de Trevélez |  | g.g.A. | Fleischerzeugnisse |
-| Jijona |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Judías de El Barco de Ávila |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Kaki Ribera del Xúquer |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Lacón Gallego |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Lechazo de Castilla y León |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Lenteja de La Armuña |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Lenteja de Tierra <br>de Campos |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Les Garrigues |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Los Pedroches |  | g.U. | Fleischerzeugnisse |
-| Mahón-Menorca |  | g.U. | Käse |
-| Mantecadas de Astorga |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Mantecados de Estepa |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Mantequilla de l’Alt Urgell y la Cerdanya / Mantega de l’Alt Urgell i la Cerdanya |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Mantequilla de Soria |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Manzana de Girona / <br>Poma de Girona |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Manzana Reineta del Bierzo |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mazapán de Toledo |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Mejillón de Galicia / Mexillón de Galicia |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Melocotón de Calanda |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melón de la Mancha |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melón de Torre <br>Pacheco-Murcia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melva de Andalucia |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Miel de Galicia / <br>Mel de Galicia |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de Granada |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de La Alcarria |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de Liébana |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de Tenerife |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mojama de Barbate |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Mojama de Isla Cristina |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Mongeta del Ganxet |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Montes de Granada |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Montes de Toledo |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Montoro-Adamuz |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Nísperos Callosa d’En Sarriá |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Oli de l’Empordà / <br>Aceite de L’Empordà |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Pa de Pagès Català |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pan de Alfacar |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pan de Cea |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pan de Cruz de Ciudad Real |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Papas Antiguas de Canarias |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pasas de Málaga |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pataca de Galicia / <br>Patata de Galicia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Patatas de Prades / <br>Patates de Prades |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pemento da Arnoia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pemento de Herbón |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pemento de Mougán |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pemento de Oímbra |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pemento do Couto |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pera de Jumilla |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pera de Lleida |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Peras de Rincón de Soto |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Picón Bejes-Tresviso |  | g.U. | Käse |
-| Pimentón de la Vera |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Pimentón de Murcia |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Pimiento Asado del Bierzo |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pimiento de Fresno-Benavente |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pimiento de Gernika <br>oder Gernikako Piperra |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pimiento Riojano |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pimientos del Piquillo <br>de Lodosa |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Plátano de Canarias |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Polvorones de Estepa |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pollo y Capón del Prat |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poniente de Granada |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Priego de Córdoba |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Queso Camerano |  | g.U. | Käse |
-| Queso Casin |  | g.U. | Käse |
-| Queso de Flor de Guía / Queso de Media Flor de Guía / Queso de Guía |  | g.U. | Käse |
-| Queso de La Serena |  | g.U. | Käse |
-| Queso de l’Alt Urgell <br>y la Cerdanya |  | g.U. | Käse |
-| Queso de Murcia |  | g.U. | Käse |
-| Queso de Murcia al vino |  | g.U. | Käse |
-| Queso de Valdeón |  | g.g.A. | Käse |
-| Queso Ibores |  | g.U. | Käse |
-| Queso Los Beyos |  | g.g.A. | Käse |
-| Queso Majorero |  | g.U. | Käse |
-| Queso Manchego |  | g.U. | Käse |
-| Queso Nata de Cantabria |  | g.U. | Käse |
-| Queso Palmero / <br>Queso de la Palma |  | g.U. | Käse |
-| Queso Tetilla / Queixo Tetilla |  | g.U. | Käse |
-| Queso Zamorano |  | g.U. | Käse |
-| Quesucos de Liébana |  | g.U. | Käse |
-| Roncal |  | g.U. | Käse |
-| Rosée des Pyrénées <br>Catalanes |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Salchichón de Vic / Llonganissa de Vic |  | g.g.A. | Fleischerzeugnisse |
-| San Simón da Costa |  | g.U. | Käse |
-| Sidra de Asturias / <br>Sidra d’Asturies |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Sierra de Cadiz |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Sierra de Cazorla |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Sierra de Segura |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Sierra Mágina |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Siurana |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Sobao Pasiego |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Sobrasada de Mallorca |  | g.g.A. | Fleischerzeugnisse |
-| Tarta de Santiago |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck |
-| Ternasco de Aragón |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ternera Asturiana |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ternera de Aliste |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ternera de Extremadura |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ternera de los Pirineos Catalanes / Vedella dels Pirineus Catalans / Vedell des Pyrénées Catalanes |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ternera de Navarra / Nafarroako Aratxea |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ternera Gallega |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Tomate La Cañada |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Torta del Casar |  | g.U. | Käse |
-| Turrón de Agramunt / Torró d’Agramunt |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Turrón de Alicante |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Uva de mesa embolsada «Vinalopó» |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Vinagre de Jerez |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Vinagre del Condado <br>de Huelva |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Vinagre de Montilla-Moriles |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Kainuun rönttönen |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck |
-| Kitkan viisas |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Lapin Poron kuivaliha |  | g.U. | Fleischerzeugnisse |
-| Lapin Poron kylmäsavuliha |  | g.U. | Fleischerzeugnisse |
-| Lapin Poron liha |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Lapin Puikula |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Puruveden muikku |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Abondance |  | g.U. | Käse |
-| Abricots rouges du Roussillon |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Agneau de lait des Pyrénées |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau de l’Aveyron |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau de Lozère |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau de Pauillac |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau du Périgord |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau de Sisteron |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau du Bourbonnais |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau du Limousin |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau <br>du Poitou-Charentes |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agneau du Quercy |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Ail blanc de Lomagne |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ail de la Drôme |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ail fumé d’Arleux |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ail rose de Lautrec |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Anchois de Collioure |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Artichaut du Rousillon |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asperge des sables des Landes |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asperges du Blayais |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Banon |  | g.U. | Käse |
-| Barèges-Gavarnie |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Béa du Roussillon |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Beaufort | – | g.U. | Käse |
-| Bergamote(s) de Nancy |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Beurre Charentes-Poitou / Beurre des Charentes / Beurre des Deux-Sèvres |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Beurre de Bresse |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Beurre d’Isigny |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Bleu d’Auvergne |  | g.U. | Käse |
-| Bleu de Gex Haut-Jura / Bleu de Septmoncel |  | g.U. | Käse |
-| Bleu des Causses |  | g.U. | Käse |
-| Bleu du Vercors-Sassenage |  | g.U. | Käse |
-| Bœuf charolais du Bourbonnais |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Bœuf de Bazas |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Bœuf de Chalosse |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Bœuf de Charolles |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Bœuf de Vendée |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Bœuf du Maine |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Boudin blanc de Rethel |  | g.g.A. | Fleischerzeugnisse |
-| Brie de Meaux |  | g.U. | Käse |
-| Brie de Melun |  | g.U. | Käse |
-| Brioche vendéenne |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Brocciu Corse / Brocciu |  | g.U. | Käse |
-| Camembert de Normandie |  | g.U. | Käse |
-| Canard à foie gras du Sud-Ouest (Chalosse, Gascogne, Gers, Landes, Périgord, Quercy) |  | g.g.A. | Fleischerzeugnisse |
-| Cantal / Fourme de Cantal / Cantalet |  | g.U. | Käse |
-| Chabichou du Poitou |  | g.U. | Käse |
-| Chaource |  | g.U. | Käse |
-| Chapon du Périgord |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Charolais |  | g.U. | Käse |
-| Chasselas de Moissac |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Châtaigne d’Ardèche |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Chevrotin |  | g.U. | Käse |
-| Cidre de Bretagne / <br>Cidre Breton |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Cidre de Normandie / <br>Cidre Normand |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Citron de Menton |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Clémentine de Corse |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Coco de Paimpol |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Comté |  | g.U. | Käse |
-| Coppa de Corse / Coppa de Corse – Coppa di Corsica |  | g.U. | Fleischerzeugnisse |
-| Coquille Saint-Jacques des Côtes d’Armor |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Cornouaille |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Crème de Bresse |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Crème d’Isigny |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Crème fraîche fluide d’Alsace |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Crottin de Chavignol / Chavignol |  | g.U. | Käse |
-| Dinde de Bresse |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Domfront |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Echalote d’Anjou |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Époisses |  | g.U. | Käse |
-| Farine de blé noir de Bretagne / Farine de blé noir de Bretagne – Gwinizh du Breizh |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Farine de châtaigne corse / Farina castagnina corsa |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Farine de Petit Epeautre <br>de Haute Provence |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Figue de Solliès |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fin Gras / <br>Fin Gras du Mézenc |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Foin de Crau |  | g.U. | Heu |
-| Fourme d’Ambert |  | g.U. | Käse |
-| Fourme de Montbrison |  | g.U. | Käse |
-| Fraise du Périgord |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fraises de Nîmes |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Gâche vendéenne |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Génisse Fleur d’Aubrac |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Gruyère<sup>[^91]</sup> |  | g.g.A. | Käse |
-| Haricot tarbais |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Huile d’olive <br>d’Aix-en-Provence |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile d’olive de Corse / Huile d’olive de Corse-Oliu di Corsica |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile d’olive de Haute-Provence |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile d’olive de la Vallée des Baux-de-Provence |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile d’olive de Nice |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile d’olive de Nîmes |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile d’olive de Nyons |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huile essentielle de lavande de Haute-Provence / Essence de lavande de Haute-Provence |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Huîtres Marennes Oléron |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Jambon d’Auvergne |  | g.g.A. | Fleischerzeugnisse |
-| Jambon de Bayonne |  | g.g.A. | Fleischerzeugnisse |
-| Jambon sec de Corse / Jambon sec de Corse – Prisuttu |  | g.U. | Fleischerzeugnisse |
-| Jambon de Lacaune |  | g.g.A. | Fleischerzeugnisse |
-| Jambon de l’Ardèche |  | g.g.A. | Fleischerzeugnisse |
-| Jambon de Vendée |  | g.g.A. | Fleischerzeugnisse |
-| Jambon sec des Ardennes/ Noix de Jambon sec des Ardennes |  | g.g.A. | Fleischerzeugnisse |
-| Kiwi de l’Adour |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Laguiole |  | g.U. | Käse |
-| Langres |  | g.U. | Käse |
-| Lentille verte du Puy |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Lentilles vertes du Berry |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Lingot du Nord |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Livarot |  | g.U. | Käse |
-| Lonzo de Corse / <br>Lonzo de Corse – Lonzu |  | g.U. | Fleischerzeugnisse |
-| Mâche nantaise |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mâconnais |  | g.U. | Käse |
-| Maine – Anjou |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Maroilles / Marolles |  | g.U. | Käse |
-| Melon de Guadeloupe |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melon du Haut-Poitou |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melon du Quercy |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Miel d’Alsace |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de Cévennes |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de Corse / <br>Mele di Corsica |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de Provence |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miel de sapin des Vosges |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mirabelles de Lorraine |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mogette de Vendée |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mont d’or / Vacherin <br>du Haut-Doubs |  | g.U. | Käse |
-| Morbier |  | g.U. | Käse |
-| Moules de Bouchot <br>de la Baie du Mont-Saint-Michel |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Moutarde de Bourgogne |  | g.g.A. | Senfpaste |
-| Munster / Munster-Géromé |  | g.U. | Käse |
-| Muscat du Ventoux |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Neufchâtel |  | g.U. | Käse |
-| Noisette de Cervione – Nuciola di Cervioni |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Noix de Grenoble |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Noix du Périgord |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Œufs de Loué |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Oie d’Anjou |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Oignon de Roscoff |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Oignon doux des Cévennes |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olive de Nice |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olive de Nîmes |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olives cassées de la Vallée des Baux-de-Provence |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olives noires de la Vallée des Baux de Provence |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olives noires de Nyons |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ossau-Iraty |  | g.U. | Käse |
-| Pâté de Campagne Breton |  | g.g.A. | Fleischerzeugnisse |
-| Pâtes d’Alsace |  | g.g.A. | Teigwaren |
-| Pays d’Auge / <br>Pays d’Auge-Cambremer |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Pélardon |  | g.U. | Käse |
-| Petit Épeautre <br>de Haute-Provence |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Picodon |  | g.U. | Käse |
-| Piment d’Espelette / <br>Piment d’Espelette – Ezpeletako Biperra |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Pintadeau de la Drôme |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Pintade de l’Ardèche |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poireaux de Créances |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pomelo de Corse |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pomme de terre de l’Île <br>de Ré |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pomme du Limousin |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pommes des Alpes de Haute Durance |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pommes de terre <br>de Merville |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pommes et poires <br>de Savoie / Pommes de Savoie / Poires de Savoie |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pont-l’Évêque |  | g.U. | Käse |
-| Porc d’Auvergne |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Porc de Franche-Comté |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Porc de la Sarthe |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Porc de Normandie |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Porc de Vendée |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Porc du Limousin |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Porc du Sud-Ouest |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poularde du Périgord |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poulet de l’Ardèche / Chapon de l’Ardèche |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poulet des Cévennes / Chapon des Cévennes |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poulet du Périgord |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Pouligny-Saint-Pierre |  | g.U. | Käse |
-| Prés-salés de la baie de Somme |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Prés-salés du Mont-Saint-Michel |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Pruneaux d’Agen / Pruneaux d’Agen mi-cuits |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Raviole du Dauphiné |  | g.g.A. | Teigwaren |
-| Reblochon / Reblochon <br>de Savoie |  | g.U. | Käse |
-| Rigotte de Condrieu |  | g.U. | Käse |
-| Rillettes de Tours |  | g.g.A. | Fleischerzeugnisse |
-| Riz de Camargue |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Rocamadour |  | g.U. | Käse |
-| Roquefort |  | g.U. | Käse |
-| Sainte-Maure de Touraine |  | g.U. | Käse |
-| Saint-Marcellin |  | g.g.A. | Käse |
-| Saint-Nectaire |  | g.U. | Käse |
-| Salers |  | g.U. | Käse |
-| Saucisse de Montbéliard |  | g.g.A. | Fleischerzeugnisse |
-| Saucisse de Morteau / Jésus de Morteau |  | g.g.A. | Fleischerzeugnisse |
-| Saucisson de Lacaune / Saucisse de Lacaune |  | g.g.A. | Fleischerzeugnisse |
-| Saucisson de l’Ardèche |  | g.g.A. | Fleischerzeugnisse |
-| Saucisson sec d’Auvergne / Saucisse sèche d’Auvergne |  | g.g.A. | Fleischerzeugnisse |
-| Selles-sur-Cher |  | g.U. | Käse |
-| Soumaintrain |  | g.g.A. | Käse |
-| Taureau de Camargue |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Tome des Bauges |  | g.U. | Käse |
-| Tomme de Savoie |  | g.g.A. | Käse |
-| Tomme des Pyrénées |  | g.g.A. | Käse |
-| Valençay |  | g.U. | Käse |
-| Veau d’Aveyron et <br>du Ségala |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Veau du Limousin |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles d’Alsace |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles d’Ancenis |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles d’Auvergne |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Bourgogne |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volaille de Bresse/Poulet de Bresse/Poularde de Bresse/Chapon de Bresse |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Bretagne |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Challans |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Cholet |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Gascogne |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Houdan |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Janzé |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de la Champagne |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de la Drôme |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de l’Ain |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Licques |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de l’Orléanais |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Loué |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Normandie |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles de Vendée |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles des Landes |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Béarn |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Berry |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Charolais |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Forez |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Gatinais |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Gers |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Languedoc |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Lauragais |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Maine |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du plateau de Langres |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Val de Sèvres |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Volailles du Velay |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Baranjski kulen |  | g.g.A. | Fleischerzeugnisse |
-| Dalmatinski pršut |  | g.g.A. | Fleischerzeugnisse |
-| Drniški pršut |  | g.g.A. | Fleischerzeugnisse |
-| Ekstra djevičansko <br>maslinovo ulje Cres |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Istarski pršut / <br>Istrski pršut |  | g.U. | Fleischerzeugnisse |
-| Korčulansko <br>maslinovo ulje |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Krčki pršut |  | g.g.A. | Fleischerzeugnisse |
-| Krčko maslinovo ulje |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Lički krumpir |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Neretvanska mandarina |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ogulinski kiseli kupus / Ogulinsko kiselo zelje |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Paška janjetina |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Poljički soparnik / Poljički zeljanik / Poljički uljenjak |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Šoltansko maslinovo ulje |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Zagorski puran |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Alföldi kamillavirágzat |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Budapesti szalámi / <br>Budapesti téliszalámi |  | g.g.A. | Fleischerzeugnisse |
-| Csabai kolbász / <br>Csabai vastagkolbász |  | g.g.A. | Fleischerzeugnisse |
-| Gönci kajszibarack |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Gyulai kolbász / <br>Gyulai pároskolbász |  | g.g.A. | Fleischerzeugnisse |
-| Hajdúsági torma |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Kalocsai fűszerpaprika örlemény |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Magyar szürkemarha hús |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Makói vöröshagyma / Makói hagyma |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Szegedi fűszerpaprika-őrlemény / Szegedi paprika |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Szegedi szalámi / <br>Szegedi téliszalámi |  | g.U. | Fleischerzeugnisse |
-| Szentesi paprika |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Szőregi rózsatő |  | g.g.A. | Blumen und Zierpflanzen |
-| Clare Island Salmon |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Connemara Hill lamb / Uain Sléibhe Chonamara |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Imokilly Regato |  | g.U. | Käse |
-| Timoleague Brown <br>Pudding |  | g.g.A. | Fleischerzeugnisse |
-| Waterford Blaa / Blaa |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Abbacchio Romano |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Acciughe Sotto Sale <br>del Mar Ligure |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Aceto balsamico di Modena |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Aceto balsamico <br>tradizionale di Modena |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Aceto balsamico tradizionale di Reggio Emilia |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Aglio Bianco Polesano |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Aglio di Voghiera |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Agnello del Centro Italia |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Agnello di Sardegna |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Alto Crotonese |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Amarene Brusche di Modena |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Anguria Reggiana |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Aprutino Pescarese |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Arancia del Gargano |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Arancia di Ribera |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Arancia Rossa di Sicilia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asiago |  | g.U. | Käse |
-| Asparago Bianco <br>di Bassano |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asparago bianco di Cimadolmo |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asparago di Badoere |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asparago di Cantello |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Asparago verde di Altedo |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Basilico Genovese |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Bergamotto di Reggio Calabria – Olio essenziale |  | g.U. | Ätherische Öle |
-| Bitto |  | g.U. | Käse |
-| Bra |  | g.U. | Käse |
-| Bresaola della Valtellina |  | g.g.A. | Fleischerzeugnisse |
-| Brisighella |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Brovada |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Bruzio |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Burrata di Andria |  | g.g.A. | Käse |
-| Caciocavallo Silano |  | g.U. | Käse |
-| Canestrato di Moliterno |  | g.g.A. | Käse |
-| Canestrato Pugliese |  | g.U. | Käse |
-| Canino |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Cantuccini Toscani / Cantucci Toscani |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Cappellacci di zucca ferraresi |  | g.g.A. | Teigwaren |
-| Capocollo di Calabria |  | g.U. | Fleischerzeugnisse |
-| Cappero di Pantelleria |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carciofo Brindisino |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carciofo di Paestum |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carciofo Romanesco del Lazio |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carciofo Spinoso di Sardegna |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carota dell’Altopiano del Fucino | – | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Carota Novella di Ispica |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cartoceto |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Casatella Trevigiana |  | g.U. | Käse |
-| Casciotta d’Urbino |  | g.U. | Käse |
-| Castagna Cuneo | – | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castagna del Monte Amiata |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castagna di Montella |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castagna di Vallerano |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castelmagno |  | g.U. | Käse |
-| Chianti Classico |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Ciauscolo |  | g.g.A. | Fleischerzeugnisse |
-| Cilento |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Ciliegia dell’Etna |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ciliegia di Marostica |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ciliegia di Vignola |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cinta Senese |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cipolla bianca <br>di Margherita |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cipolla Rossa di Tropea Calabria |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cipollotto Nocerino |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Clementine del Golfo <br>di Taranto |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Clementine di Calabria |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Collina di Brindisi |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Colline di Romagna |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Colline Pontine |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Colline Salernitane | — | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Colline Teatine |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Coppa di Parma |  | g.g.A. | Fleischerzeugnisse |
-| Coppa Piacentina |  | g.U. | Fleischerzeugnisse |
-| Coppia Ferrarese |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Cotechino Modena |  | g.g.A. | Fleischerzeugnisse |
-| Cozza di Scardovari |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Crudo di Cuneo |  | g.U. | Fleischerzeugnisse |
-| Culatello di Zibello |  | g.U. | Fleischerzeugnisse |
-| Culurgionis d’Ogliastra |  | g.g.A. | Teigwaren |
-| Dauno |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Fagioli Bianchi di Rotonda |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fagiolo Cannellino <br>di Atina |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fagiolo Cuneo |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fagiolo di Lamon <br>della Vallata Bellunese |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fagiolo di Sarconi |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fagiolo di Sorana |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Farina di castagne <br>della Lunigiana |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Farina di Neccio <br>della Garfagnana |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Farro di Monteleone <br>di Spoleto |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Farro della Garfagnana |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fichi di Cosenza |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fico Bianco del Cilento |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ficodindia dell’Etna |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ficodindia di San Cono |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Finocchiona |  | g.g.A. | Fleischerzeugnisse |
-| Fiore Sardo |  | g.U. | Käse |
-| Focaccia di Recco <br>col formaggio |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Fontina |  | g.U. | Käse |
-| Formaggella del Luinese |  | g.U. | Käse |
-| Formaggio di Fossa di Sogliano |  | g.U. | Käse |
-| Formai de Mut dell’Alta Valle Brembana |  | g.U. | Käse |
-| Fungo di Borgotaro |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Garda |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Gorgonzola |  | g.U. | Käse |
-| Grana Padano |  | g.U. | Käse |
-| Insalata di Lusia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Irpinia – Colline dell’Ufita |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Kiwi Latina |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| La Bella della Daunia | – | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Laghi Lombardi | – | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Lametia |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Lardo di Colonnata |  | g.g.A. | Fleischerzeugnisse |
-| Lenticchia di Castelluccio di Norcia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Limone Costa d’Amalfi |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Limone di Rocca Imperiale |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Limone di Siracusa |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Limone di Sorrento |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Limone Femminello <br>del Gargano |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Limone Interdonato <br>Messina |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Liquirizia di Calabria |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Lucca |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Maccheroncini <br>di Campofilone |  | g.g.A. | Teigwaren |
-| Marrone della Valle di Susa |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marrone del Mugello |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marrone di Caprese <br>Michelangelo |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marrone di Castel del Rio |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marrone di Combai |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marrone di Roccadaspide |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marrone di San Zeno |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Marroni del Monfenera |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mela Alto Adige / <br>Südtiroler Apfel |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mela di Valtellina |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mela Rossa Cuneo |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mela Val di Non |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melannurca Campana |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melanzana Rossa <br>di Rotonda |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Melone Mantovano |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Miele della Lunigiana |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miele delle Dolomiti Bellunesi |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miele Varesino |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Molise |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Montasio |  | g.U. | Käse |
-| Monte Etna |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Monte Veronese |  | g.U. | Käse |
-| Monti Iblei |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Mortadella Bologna |  | g.g.A. | Fleischerzeugnisse |
-| Mortadella di Prato |  | g.g.A. | Fleischerzeugnisse |
-| Mozzarella di Bufala Campana |  | g.U. | Käse |
-| Murazzano |  | g.U. | Käse |
-| Nocciola del Piemonte / Nocciola Piemonte |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Nocciola di Giffoni |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Nocciola Romana |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Nocellara del Belice |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Nostrano Valtrompia |  | g.U. | Käse |
-| Oliva Ascolana del Piceno |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Olio di Calabria |  | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Oliva di Gaeta |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pagnotta del Dittaino |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pampapato <br>di Ferrara/Pampepato <br>di Ferrara |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pancetta di Calabria |  | g.U. | Fleischerzeugnisse |
-| Pancetta Piacentina |  | g.U. | Fleischerzeugnisse |
-| Pane casareccio <br>di Genzano | – | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pane di Altamura | – | g.U. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pane di Matera |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pane Toscano |  | g.U. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Panforte di Siena |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Parmigiano Reggiano | – | g.U. | Käse |
-| Pasta di Gragnano |  | g.g.A. | Teigwaren |
-| Patata del Fucino |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Patata dell’Alto Viterbese |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Patata della Sila |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Patata di Bologna |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Patata novella di Galatina |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Patata Rossa di Colfiorito |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pecorino Crotonese |  | g.U. | Käse |
-| Pecorino delle Balze Volterrane |  | g.U. | Käse |
-| Pecorino di Filiano |  | g.U. | Käse |
-| Pecorino di Picinisco |  | g.U. | Käse |
-| Pecorino Romano |  | g.U. | Käse |
-| Pecorino Sardo |  | g.U. | Käse |
-| Pecorino Siciliano |  | g.U. | Käse |
-| Pecorino Toscano |  | g.U. | Käse |
-| Penisola Sorrentina |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Peperone di Pontecorvo |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Peperone di Senise |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pera dell’Emilia Romagna |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pera mantovana |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pescabivona |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pesca di Leonforte |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pesca di Verona |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pesca e nettarina <br>di Romagna |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Piacentinu Ennese |  | g.U. | Käse |
-| Piadina Romagnola / <br>Piada Romagnola |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Piave |  | g.U. | Käse |
-| Pistacchio verde di Bronte |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pizzoccheri della Valtellina |  | g.g.A. | Teigwaren |
-| Pomodorino del Piennolo del Vesuvio |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pomodoro di Pachino |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pomodoro S. Marzano dell’Agro Sarnese-Nocerino |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Porchetta di Ariccia |  | g.g.A. | Fleischerzeugnisse |
-| Pretuziano delle Colline Teramane |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Prosciutto Amatriciano |  | g.g.A. | Fleischerzeugnisse |
-| Prosciutto di Carpegna |  | g.U. | Fleischerzeugnisse |
-| Prosciutto di Modena |  | g.U. | Fleischerzeugnisse |
-| Prosciutto di Norcia |  | g.g.A. | Fleischerzeugnisse |
-| Prosciutto di Parma |  | g.U. | Fleischerzeugnisse |
-| Prosciutto di Sauris |  | g.g.A. | Fleischerzeugnisse |
-| Prosciutto di San Daniele |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Prosciutto Toscano |  | g.U. | Fleischerzeugnisse |
-| Prosciutto Veneto <br>Berico-Euganeo |  | g.U. | Fleischerzeugnisse |
-| Provolone del Monaco |  | g.U. | Käse |
-| Provolone Valpadana |  | g.U. | Käse |
-| Puzzone di Moena / <br>Spretz Tzaorì |  | g.U. | Käse |
-| Quartirolo Lombardo |  | g.U. | Käse |
-| Radicchio di Chioggia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Radicchio di Verona |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Radicchio Rosso di Treviso |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Radicchio Variegato di Castelfranco |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ragusano |  | g.U. | Käse |
-| Raschera |  | g.U. | Käse |
-| Ricciarelli di Siena |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Ricotta di Bufala Campana |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Ricotta Romana |  | g.U. | Käse |
-| Riso del Delta del Po |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Riso di Baraggia Biellese <br>e Vercellese |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Riso Nano Vialone <br>Veronese |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Riviera Ligure |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Robiola di Roccaverano |  | g.U. | Käse |
-| Sabina |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Salama da sugo |  | g.g.A. | Fleischerzeugnisse |
-| Salame Brianza |  | g.U. | Fleischerzeugnisse |
-| Salame Cremona |  | g.g.A. | Fleischerzeugnisse |
-| Salame di Varzi |  | g.g.A. | Fleischerzeugnisse |
-| Salame d’oca di Mortara |  | g.g.A. | Fleischerzeugnisse |
-| Salame Felino |  | g.g.A. | Fleischerzeugnisse |
-| Salame Piacentino |  | g.U. | Fleischerzeugnisse |
-| Salame Piemonte |  | g.g.A. | Fleischerzeugnisse |
-| Salame S. Angelo |  | g.g.A. | Fleischerzeugnisse |
-| Salamini italiani alla cacciatora |  | g.U. | Fleischerzeugnisse |
-| Salmerino del Trentino |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Salsiccia di Calabria |  | g.U. | Fleischerzeugnisse |
-| Salva Cremasco |  | g.U. | Käse |
-| Sardegna |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Scalogno di Romagna |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Sedano Bianco <br>di Sperlonga |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Seggiano |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Sicilia |  | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Silter |  | g.U. | Käse |
-| Soppressata di Calabria |  | g.U. | Fleischerzeugnisse |
-| Soprèssa Vicentina |  | g.U. | Fleischerzeugnisse |
-| Speck dell’Alto Adige / Südtiroler Markenspeck / Südtiroler Speck |  | g.g.A. | Fleischerzeugnisse |
-| Spressa delle Giudicarie |  | g.U. | Käse |
-| Squacquerone di Romagna |  | g.U. | Käse |
-| Stelvio / Stilfser |  | g.U. | Käse |
-| Strachitunt |  | g.U. | Käse |
-| Susina di Dro |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Taleggio |  | g.U. | Käse |
-| Tergeste |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Terra di Bari |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Terra d’Otranto |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Terre Aurunche |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Terre di Siena |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Terre Tarentine |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Tinca Gobba Dorata <br>del Pianalto di Poirino |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Toma Piemontese |  | g.U. | Käse |
-| Torrone di Bagnara |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Toscano |  | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Trote del Trentino |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Tuscia |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Umbria |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Uva da tavola di Canicattì |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Uva da tavola <br>di Mazzarrone |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Uva di Puglia |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Val di Mazara |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Valdemone |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Valle d’Aosta Fromadzo |  | g.U. | Käse |
-| Valle d’Aosta Jambon <br>de Bosses |  | g.U. | Fleischerzeugnisse |
-| Valle d’Aosta Lard d’Arnad |  | g.U. | Fleischerzeugnisse |
-| Valle del Belice |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Valli Trapanesi |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Valtellina Casera |  | g.U. | Käse |
-| Vastedda della valle <br>del Belìce |  | g.U. | Käse |
-| Veneto Valpolicella, Veneto Euganei e Berici, Veneto del Grappa |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Vitellone bianco <br>dell’Appennino Centrale |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Vulture |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Zafferano dell’Aquila |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Zafferano <br>di San Gimignano |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Zafferano di sardegna |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Zampone Modena |  | g.g.A. | Fleischerzeugnisse |
-| Daujėnų naminė duona |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Lietuviškas varškės sūris |  | g.g.A. | Käse |
-| Liliputas |  | g.g.A. | Käse |
-| Seinų / Lazdijų krašto medus / Miód z <br>Sejneńszczyny / Łoździejszczyzny |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Stakliškės |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Beurre rose – Marque nationale du Grand-Duché de Luxembourg |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Miel – Marque nationale <br>du Grand-Duché <br>de Luxembourg |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Salaisons fumées, marque nationale du Grand-Duché de Luxembourg |  | g.g.A. | Fleischerzeugnisse |
-| Viande de porc, marque nationale du Grand-Duché de Luxembourg |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carnikavas nēģi |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Latvijas lielie pelēkie zirņi |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Boeren-Leidse met sleutels |  | g.U. | Käse |
-| Brabantse Wal asperges |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| De Meerlander |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Edam Holland |  | g.g.A. | Käse |
-| Gouda Holland |  | g.g.A. | Käse |
-| Hollandse geitenkaas |  | g.g.A. | Käse |
-| Kanterkaas / Kanternagelkaas / Kanterkomijnekaas |  | g.U. | Käse |
-| Noord-Hollandse Edammer |  | g.U. | Käse |
-| Noord-Hollandse Gouda |  | g.U. | Käse |
-| Opperdoezer Ronde |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Westlandse druif |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Andruty Kaliskie |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Bryndza Podhalańska |  | g.U. | Käse |
-| Cebularz lubelski |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Chleb prądnicki |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Fasola korczyńska |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fasola Piękny Jaś z Doliny Dunajca / Fasola z Doliny Dunajca |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Fasola Wrzawska |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Jabłka grójeckie |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Jabłka łąckie |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Jagnięcina podhalańska |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Karp zatorski |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Kiełbasa lisiecka |  | g.g.A. | Fleischerzeugnisse |
-| Kołocz śląski/kołacz śląski |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck |
-| Krupnioki śląskie |  | g.g.A. | Fleischerzeugnisse |
-| Miód drahimski |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miód kurpiowski |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Miód wrzosowy z Borów Dolnośląskich |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Obwarzanek krakowski |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Oscypek |  | g.U. | Käse |
-| Podkarpacki miód <br>spadziowy |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Redykołka |  | g.U. | Käse |
-| Rogal świętomarciński |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Ser koryciński swojski |  | g.g.A. | Käse |
-| Śliwka szydłowska |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Suska sechlońska |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Truskawka kaszubska lub Kaszëbskô malëna |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Wielkopolski ser smażony |  | g.g.A. | Käse |
-| Wiśnia nadwiślanka |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Alheira <br>de Barroso-Montalegre |  | g.g.A. | Fleischerzeugnisse |
-| Alheira de Mirandela |  | g.g.A. | Fleischerzeugnisse |
-| Alheira de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Ameixa d’Elvas |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Amêndoa Douro |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Ananás dos Açores/São Miguel |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Anona da Madeira |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Arroz Carolino do Baixo Mondego |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Arroz Carolino Lezírias Ribatejanas |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Azeite de Moura |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Azeite de Trás-os-Montes |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Azeite do Alentejo <br>Interior |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Azeites da Beira Interior (Azeite da Beira Alta, Azeite da Beira Baixa) |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Azeites do Norte <br>Alentejano |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Azeites do Ribatejo |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Azeitona de conserva Negrinha de Freixo |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Azeitonas de Conserva <br>de Elvas e Campo Maior |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Batata de Trás-os-montes |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Batata doce de Aljezur |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Borrego da Beira |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Borrego <br>de Montemor-o-Novo |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Borrego do Baixo Alentejo |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Borrego do Nordeste Alentejano |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Borrego Serra da Estrela |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Borrego Terrincho |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Butelo de Vinhais /Bucho de Vinhais / Chouriço de Ossos de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Cabrito da Beira |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cabrito da Gralheira |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cabrito das Terras Altas <br>do Minho |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cabrito de Barroso |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cabrito do Alentejo |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cabrito Transmontano |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cacholeira Branca de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Capão de Freamunde |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carnalentejana |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Arouquesa |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Barrosã |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Cachena da Peneda |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne da Charneca |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Bísaro <br>Transmonano / Carne de Porco Transmontano |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Bovino Cruzado dos Lameiros do Barroso |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Bravo do Ribatejo |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne de Porco Alentejano |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne dos Açores |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Marinhoa |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Maronesa |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Mertolenga |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Carne Mirandesa |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Castanha da Terra Fria |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castanha de Padrela |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castanha dos Soutos <br>da Lapa |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Castanha Marvão-Portalegre |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cereja da Cova da Beira |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cereja de São Julião-Portalegre |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Chouriça de carne <br>de Barroso-Montalegre |  | g.g.A. | Fleischerzeugnisse |
-| Chouriça de carne de Melgaço |  | g.g.A. | Fleischerzeugnisse |
-| Chouriça de Carne <br>de Vinhais / Linguiça <br>de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Chouriça de sangue <br>de Melgaço |  | g.g.A. | Fleischerzeugnisse |
-| Chouriça doce de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Chouriço azedo de Vinhais / Azedo de Vinhais / Chouriço de Pão de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Chouriço de Abóbora <br>de Barroso-Montalegre |  | g.g.A. | Fleischerzeugnisse |
-| Chouriço de Carne <br>de Estremoz e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Chouriço de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Chouriço grosso de Estremoz e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Chouriço Mouro <br>de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Citrinos do Algarve |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Cordeiro Bragançano |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cordeiro de Barroso / <br>Anho de Barroso / Cordeiro de leite de Barroso |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Cordeiro Mirandês / <br>Canhono Mirandês |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Farinheira de Estremoz <br>e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Farinheira de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Fogaça da Feira |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck |
-| Ginja de Óbidos e Alcobaça |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Linguiça de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Linguiça do Baixo Alentejo / Chouriço de carne do Baixo Alentejo |  | g.g.A. | Fleischerzeugnisse |
-| Lombo Branco <br>de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Lombo Enguitado <br>de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Maçã Bravo de Esmolfe |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Maçã da Beira Alta |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Maçã da Cova da Beira |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Maçã de Alcobaça |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Maçã de Portalegre |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Maçã Riscadinha <br>de Palmela |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Maracujá dos Açores /<br> S. Miguel |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Mel da Serra da Lousã |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel da Serra de Monchique |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel da Terra Quente |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel das Terras Altas <br>do Minho |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel de Barroso |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel do Alentejo |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel do Parque <br>de Montezinho |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel do Ribatejo Norte (Serra d’Aire, Albufeira <br>de Castelo de Bode, Bairro, Alto Nabão) |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Mel dos Açores |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Meloa de Santa Maria – Açores |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Morcela de Assar de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Morcela de Cozer de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Morcela de Estremoz <br>e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Ovos moles de Aveiro |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Paio de Estremoz e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Paia de Lombo <br>de Estremoz e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Paia de Toucinho <br>de Estremoz e Borba |  | g.g.A. | Fleischerzeugnisse |
-| Painho de Portalegre |  | g.g.A. | Fleischerzeugnisse |
-| Paio de Beja |  | g.g.A. | Fleischerzeugnisse |
-| Pão de Ló de Ovar |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pastel de Chaves |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pastel de Tentúgal |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Pêra Rocha do Oeste |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Pêssego da Cova da Beira |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Presunto de Barrancos / Paleta de Barrancos |  | g.U. | Fleischerzeugnisse |
-| Presunto de Barroso |  | g.g.A. | Fleischerzeugnisse |
-| Presunto de Camp Maior <br>e Elvas / Paleta de Campo Maior e Elvas |  | g.g.A. | Fleischerzeugnisse |
-| Presunto de Melgaço |  | g.g.A. | Fleischerzeugnisse |
-| Presunto de Santana <br>da Serra / Paleta de Santana <br>da Serra |  | g.g.A. | Fleischerzeugnisse |
-| Presunto de Vinhais / <br>Presunto Bísaro de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Presunto do Alentejo / <br>Paleta do Alentejo |  | g.U. | Fleischerzeugnisse |
-| Queijo de Azeitão |  | g.U. | Käse |
-| Queijo de cabra <br>Transmontano |  | g.U. | Käse |
-| Queijo de Évora |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Queijo de Nisa |  | g.U. | Käse |
-| Queijo do Pico |  | g.U. | Käse |
-| Queijo mestiço de Tolosa |  | g.g.A. | Käse |
-| Queijo Rabaçal |  | g.U. | Käse |
-| Queijo São Jorge |  | g.U. | Käse |
-| Queijo Serpa |  | g.U. | Käse |
-| Queijo Serra da Estrela |  | g.U. | Käse |
-| Queijo Terrincho |  | g.U. | Käse |
-| Queijos da Beira Baixa (Queijo de Castelo Branco, Queijo Amarelo da Beira Baixa, Queijo Picante da Beira Baixa) |  | g.U. | Käse |
-| Requeijão da Beira Baixa |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Requeijão Serra da Estrela |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Salpicão <br>de Barroso-Montalegre |  | g.g.A. | Fleischerzeugnisse |
-| Salpicão de Melgaço |  | g.g.A. | Fleischerzeugnisse |
-| Salpicão de Vinhais |  | g.g.A. | Fleischerzeugnisse |
-| Sangueira de Barroso-Montalegre |  | g.g.A. | Fleischerzeugnisse |
-| Travia da Beira Baixa |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Vitela de Lafões |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Magiun de prune <br>Topoloveni |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Salam de Sibiu |  | g.g.A. | Fleischerzeugnisse |
-| Telemea de Ibăneşti |  | g.U. | Käse |
-| Bruna bönor från Öland |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Hånnlamb |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Kalix Löjrom |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Skånsk spettkaka |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Svecia |  | g.g.A. | Käse |
-| Upplandskubb |  | g.U. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Bovški sir |  | g.U. | Käse |
-| Ekstra deviško oljčno olje Slovenske Istre |  | g.U. | Fette (Butter, Margarine, Öle usw.) |
-| Kočevski gozdni med |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Kranjska klobasa |  | g.g.A. | Fleischerzeugnisse |
-| Kraška panceta |  | g.g.A. | Fleischerzeugnisse |
-| Kraški med |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Kraški pršut |  | g.g.A. | Fleischerzeugnisse |
-| Kraški zašink |  | g.g.A. | Fleischerzeugnisse |
-| Mohant |  | g.U. | Käse |
-| Nanoški sir |  | g.U. | Käse |
-| Prekmurska šunka |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Prleška tünka |  | g.g.A. | Fleischerzeugnisse |
-| Ptujski lük |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Šebreljski želodec |  | g.g.A. | Fleischerzeugnisse |
-| Slovenski med |  | g.g.A. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Štajersko prekmursko bučno olje |  | g.g.A. | Fette (Butter, Margarine, Öle usw.) |
-| Tolminc |  | g.U. | Käse |
-| Zgornjesavinjski želodec |  | g.g.A. | Fleischerzeugnisse |
-| Klenovecký syrec |  | g.g.A. | Käse |
-| Levický Slad |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Oravský korbáčik |  | g.g.A. | Käse |
-| Paprika Žitava / <br>Žitavská paprika |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Skalický trdelnik |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Slovenská bryndza |  | g.g.A. | Käse |
-| Slovenská parenica |  | g.g.A. | Käse |
-| Slovenský oštiepok |  | g.g.A. | Käse |
-| Tekovský salámový syr |  | g.g.A. | Käse |
-| Zázrivské vojky |  | g.g.A. | Käse |
-| Zázrivský korbáčik |  | g.g.A. | Käse |
-| Arbroath Smokies |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Armagh Bramley Apples |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Beacon Fell traditional Lancashire cheese |  | g.U. | Käse |
-| Bonchester cheese |  | g.U. | Käse |
-| Buxton blue |  | g.U. | Käse |
-| Carmarthen Ham |  | g.g.A. | Fleischerzeugnisse |
-| Cornish Clotted Cream |  | g.U. | Sonstige Erzeugnisse tierischen Ursprungs |
-| Cornish Pasty |  | g.g.A. | Backwaren, feine Backwaren, Süsswaren <br>und Kleingebäck |
-| Cornish Sardines |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Conwy Mussels |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Dorset Blue Cheese |  | g.g.A. | Käse |
-| Dovedale cheese |  | g.U. | Käse |
-| East Kent Goldings |  | g.U. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Exmoor Blue Cheese |  | g.g.A. | Käse |
-| Fal Oyster |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Fenland Celery |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Gloucestershire cider / perry |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Herefordshire cider / perry |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Isle of Man Manx <br>Loaghtan Lamb | – | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Jersey Royal potatoes | – | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Isle of Man Queenies |  | g.U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Kentish ale and Kentish strong ale | – | g.g.A. | Bier |
-| Lakeland Herdwick |  | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Lough Neagh Eel |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Melton Mowbray Pork Pie |  | g.g.A. | Fleischerzeugnisse |
-| Native Shetland Wool |  | g.U. | Wolle |
-| Newmarket Sausage |  | g.g.A. | Fleischerzeugnisse |
-| New Season Comber Potatoes / Comber Earlies |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Orkney beef | – | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Orkney lamb | – | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Orkney Scottish Island Cheddar |  | g.g.A. | Käse |
-| Pembrokeshire Earlies / Pembrokeshire Early Potatoes |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Rutland Bitter | – | g.g.A. | Bier |
-| Scotch Beef | – | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Scotch Lamb | – | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Scottish Farmed Salmon | – | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Scottish Wild Salmon |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Shetland Lamb | – | g.U. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Single Gloucester | – | g.U. | Käse |
-| Staffordshire Cheese | – | g.U. | Käse |
-| Stornoway Black Pudding |  | g.g.A. | Fleischerzeugnisse |
-| Swaledale cheese / Swaledale ewes’ cheese | – | g.U. | Käse |
-| Teviotdale Cheese |  | g.g.A. | Käse |
-| Traditional Ayrshire Dunlop |  | g.g.A. | Käse |
-| Traditional Cumberland Sausage |  | g.g.A. | Fleischerzeugnisse |
-| Traditional Grimsby Smoked Fish |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Vale of Evesham <br>Asparagus |  | g.g.A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Welsh Beef |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| Welsh lamb |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| West Country Beef |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| West Country farmhouse Cheddar cheese |  | g.U. | Käse |
-| West Country Lamb |  | g.g.A. | Fleisch (und Schlachtnebenerzeugnisse), frisch |
-| White Stilton cheese / <br>Blue Stilton cheese |  | g.U. | Käse |
-| Whitstable oysters |  | g.g.A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus |
-| Worcestershire cider/perry |  | g.g.A. | Andere unter Anhang I AEUV fallende Erzeugnisse |
-| Yorkshire Forced Rhubarb |  | g.U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet |
-| Yorkshire Wensleydale |  | g.g.A. | Käse |
-| (1) Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2. |  |  |  |
+| Name | Transkription in lateinischen Buchstaben | Schutz (1) | Erzeugnisart | Ursprung |
+|---|---|---|---|---|
+| Gailtaler Almkäse |  | g. U. | Käse | Österreich |
+| Gailtaler Speck |  | g. g. A. | Fleischerzeugnisse | Österreich |
+| Marchfeldspargel |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Österreich |
+| Pöllauer Hirschbirne |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Österreich |
+| Steirische Käferbohne |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Österreich |
+| Steirischer Kren |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Österreich |
+| Steirisches Kürbiskernöl |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Österreich |
+| Tiroler Almkäse / Tiroler Alpkäse |  | g. U. | Käse | Österreich |
+| Tiroler Bergkäse |  | g. U. | Käse | Österreich |
+| Tiroler Graukäse |  | g. U. | Käse | Österreich |
+| Tiroler Speck |  | g. g. A. | Fleischerzeugnisse | Österreich |
+| Vorarlberger Alpkäse |  | g. U. | Käse | Österreich |
+| Vorarlberger Bergkäse |  | g. U. | Käse | Österreich |
+| Wachauer Marille |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Österreich |
+| Waldviertler Graumohn |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Österreich |
+| Beurre d’Ardenne |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Belgien |
+| Brussels grondwitloof |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Belgien |
+| Fromage de Herve |  | g. U. | Käse | Belgien |
+| Gentse azalea |  | g. g. A. | Blumen und Zierpflanzen | Belgien |
+| Geraardsbergse Mattentaart |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Belgien |
+| Jambon d’Ardenne |  | g. g. A. | Fleischerzeugnisse | Belgien |
+| Liers vlaaike |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Belgien |
+| Pâté gaumais |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Belgien |
+| Plate de Florenville |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Belgien |
+| Poperingse Hopscheuten / Poperingse Hoppescheuten |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Belgien |
+| Potjesvlees uit de Westhoek |  | g. g. A. | Fleischerzeugnisse | Belgien |
+| Saucisson d’Ardenne / Collier d’Ardenne / Pipe d’Ardenne |  | g. g. A. | Fleischerzeugnisse | Belgien |
+| Vlaams – Brabantse Tafeldruif |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Belgien |
+| Vlaamse laurier |  | g. g. A. | Blumen und Zierpflanzen | Belgien |
+| Vlees van het rood ras van West-Vlaanderen |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Belgien |
+| Българско розово масло | Bulgarsko rozovo maslo | g. g. A. | Ätherische Öle | Bulgarien |
+| Горнооряховски суджук | Gornooryahovski sudzhuk | g. g. A. | Fleischerzeugnisse | Bulgarien |
+| Странджански манов мед / Maнов мед от Странджа | Strandzhanski manov med / Manov med ot Strandzha | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Bulgarien |
+| Γλυκό Τριαντάφυλλο Αγρού | Glyko Triantafyllo Agrou | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Zypern |
+| Κολοκάσι Σωτήρας / Κολοκάσι-Πούλλες Σωτήρας | Kolokasi Sotiras / Kolokasi-Poulles Sotiras | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Zypern |
+| Κουφέτα Αμυγδάλου Γεροσκήπου | Koufeta Amygdalou Geroskipou | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Zypern |
+| Λουκούμι Γεροσκήπου | Loukoumi Geroskipou | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Zypern |
+| Παφίτικο Λουκάνικο | Pafitiko Loukaniko | g. g. A. | Fleischerzeugnisse | Zypern |
+| Březnický ležák |  | g. g. A. | Bier | Tschechische Republik |
+| Brněnské pivo / Starobrněnské pivo |  | g. g. A. | Bier | Tschechische Republik |
+| Budějovické pivo |  | g. g. A. | Bier | Tschechische Republik |
+| Budějovický měšťanský var |  | g. g. A. | Bier | Tschechische Republik |
+| Černá Hora |  | g. g. A. | Bier | Tschechische Republik |
+| České pivo |  | g. g. A. | Bier | Tschechische Republik |
+| Českobudějovické pivo |  | g. g. A. | Bier | Tschechische Republik |
+| Český kmín |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Tschechische Republik |
+| Chamomilla bohemica |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Tschechische Republik |
+| Chelčicko – Lhenické ovoce |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Tschechische Republik |
+| Chodské pivo |  | g. g. A. | Bier | Tschechische Republik |
+| Hořické trubičky |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Jihočeská Niva |  | g. g. A. | Käse | Tschechische Republik |
+| Jihočeská Zlatá Niva |  | g. g. A. | Käse | Tschechische Republik |
+| Karlovarské oplatky |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Karlovarské trojhránky |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Karlovarský suchar |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Lomnické suchary |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren nd Kleingebäck | Tschechische Republik |
+| Mariánskolázeňské oplatky |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Nošovické kysané zelí |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Tschechische Republik |
+| Olomoucké tvarůžky |  | g. g. A. | Käse | Tschechische Republik |
+| Pardubický perník |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Pohořelický kapr |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Tschechische Republik |
+| Štramberské uši |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Třeboňský kapr |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Tschechische Republik |
+| VALAŠSKÝ FRGÁL |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Tschechische Republik |
+| Všestarská cibule |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Tschechische Republik |
+| Žatecký chmel |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Tschechische Republik |
+| Znojemské pivo |  | g. g. A. | Bier | Tschechische Republik |
+| Aachener Printen |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Aachener Weihnachts-Leberwurst / Oecher Weihnachtsleberwurst |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Abensberger Spargel / Abensberger Qualitätsspargel |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Aischgründer Karpfen |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Allgäuer Bergkäse |  | g. U. | Käse | Deutschland |
+| Allgäuer Sennalpkäse |  | g. U. | Käse | Deutschland |
+| Altenburger Ziegenkäse |  | g. U. | Käse | Deutschland |
+| Ammerländer Dielenrauchschinken / Ammerländer Katenschinken |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Ammerländer Schinken / Ammerländer Knochenschinken |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Bamberger Hörnla / Bamberger Hörnle / Bamberger Hörnchen |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Bayerische Breze / Bayerische Brezn / Bayerische Brez’n / Bayerische Brezel |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Bayerischer Meerrettich / Bayerischer Kren |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Bayerisches Bier |  | g. g. A. | Bier | Deutschland |
+| Bayerisches Rindfleisch / Rindfleisch aus Bayern |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Deutschland |
+| Bayrisch Blockmalz / Bayrischer Blockmalz / Echt Bayrisch Blockmalz / Aecht Bayrischer Blockmalz |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Beelitzer Spargel |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Bornheimer Spargel / Spargel aus dem Anbaugebiet Bornheim |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Bremer Bier |  | g. g. A. | Bier | Deutschland |
+| Bremer Klaben |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Diepholzer Moorschnucke |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Deutschland |
+| Dithmarscher Kohl |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Dortmunder Bier |  | g. g. A. | Bier | Deutschland |
+| Dresdner Christstollen / Dresdner Stollen / Dresdner Weihnachtsstollen |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Düsseldorfer Mostert / Düsseldorfer Senf Mostert / Düsseldorfer Urtyp Mostert / Aechter Düsseldorfer Mostert |  | g. g. A. | Senfpaste | Deutschland |
+| Elbe-Saale Hopfen |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Deutschland |
+| Eichsfelder Feldgieker / Eichsfelder Feldkieker |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Feldsalat von der Insel Reichenau |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Filderkraut / Filderspitzkraut |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Flönz |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Frankfurter Grüne Sosse / Frankfurter Grie Soss |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Fränkischer Grünkern |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Fränkischer Karpfen / Frankenkarpfen / Karpfen aus Franken |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Glückstädter Matjes |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Göttinger Feldkieker |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Göttinger Stracke |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Greussener Salami |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Gurken von der Insel Reichenau |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Halberstädter Würstchen |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Hessischer Apfelwein |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Deutschland |
+| Hessischer Handkäse / Hessischer Handkäs |  | g. g. A. | Käse | Deutschland |
+| Hofer Bier |  | g. g. A. | Bier | Deutschland |
+| Hofer Rindfleischwurst |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Holsteiner Karpfen |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Holsteiner Katenschinken / Holsteiner Schinken / Holsteiner Katenrauchschinken / Holsteiner Knochenschinken |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Hopfen aus der Hallertau |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Deutschland |
+| Höri Bülle |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Kölsch |  | g. g. A. | Bier | Deutschland |
+| Kulmbacher Bier |  | g. g. A. | Bier | Deutschland |
+| Lausitzer Leinöl |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Deutschland |
+| Lübecker Marzipan |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Lüneburger Heidekartoffeln |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Lüneburger Heidschnucke |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Deutschland |
+| Mainfranken Bier |  | g. g. A. | Bier | Deutschland |
+| Meissner Fummel |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Münchener Bier |  | g. g. A. | Bier | Deutschland |
+| Nieheimer Käse |  | g. g. A. | Käse | Deutschland |
+| Nürnberger Bratwürste / Nürnberger Rostbratwürste |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Nürnberger Lebkuchen |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Obazda / Obatzter |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Deutschland |
+| Oberlausitzer Biokarpfen |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Oberpfälzer Karpfen |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Odenwälder Frühstückskäse |  | g. U. | Käse | Deutschland |
+| Oecher Puttes / Aachener Puttes |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Reuther Bier |  | g. g. A. | Bier | Deutschland |
+| Rheinisches Apfelkraut |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Rheinisches Zuckerrübenkraut / Rheinischer Zuckerrübensirup / Rheinisches Rübenkraut |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Salate von der Insel Reichenau |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Salzwedeler Baumkuchen |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Schrobenhausener Spargel / Spargel aus dem Schrobenhausener Land / Spargel aus dem Anbaugebiet Schrobenhausen |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Schwäbische Maultaschen / Schwäbische Suppenmaultaschen |  | g. g. A. | Teigwaren | Deutschland |
+| Schwäbische Spätzle / Schwäbische Knöpfle |  | g. g. A. | Teigwaren | Deutschland |
+| Schwäbisch-Hällisches Qualitätsschweinefleisch |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Deutschland |
+| Schwarzwälder Schinken |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Schwarzwaldforelle |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Deutschland |
+| Spalt Spalter |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Deutschland |
+| Spargel aus Franken / Fränkischer Spargel / <br>Franken-Spargel |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Spreewälder Gurken |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Spreewälder Meerrettich |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Stromberger Pflaume |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Tettnanger Hopfen |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Deutschland |
+| Thüringer Leberwurst |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Thüringer Rostbratwurst |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Thüringer Rotwurst |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Tomaten von der Insel Reichenau |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Walbecker Spargel |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Deutschland |
+| Weideochse vom Limpurger Rind |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Deutschland |
+| Weisslacker / Allgäuer Weisslacker |  | g. U. | Käse | Deutschland |
+| Westfälischer Knochenschinken |  | g. g. A. | Fleischerzeugnisse | Deutschland |
+| Westfälischer Pumpernickel |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Deutschland |
+| Danablu |  | g. g. A. | Käse | Dänemark |
+| Esrom |  | g. g. A. | Käse | Dänemark |
+| Lammefjordsgulerod |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Dänemark |
+| Lammefjordskartofler |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Dänemark |
+| Vadehavslam |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Dänemark |
+| Vadehavsstude |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Dänemark |
+| Άγιος Ματθαίος Κέρκυρας | Agios Mattheos Kerkyras | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Αγκινάρα Ιρίων | Agkinara Irion | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Αγουρέλαιο Χαλκιδικής | Agoureleo Chalkidikis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Ακτινίδιο Πιερίας | Aktinidio Pierias | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Ακτινίδιο Σπερχειού | Aktinidio Sperchiou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Ανεβατό | Anevato | g. U. | Käse | Griechenland |
+| Αποκορώνας Χανίων Κρήτης | Apokoronas Chanion Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Αρνάκι Ελασσόνας | Arnaki Elassonas | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Griechenland |
+| Αρχάνες Ηρακλείου Κρήτης | Arxanes Irakliou Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Αυγοτάραχο Μεσολογγίου | Avgotaracho Messolongiou | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Griechenland |
+| Βιάννος Ηρακλείου Κρήτης | Viannos Irakliou Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Βόρειος Μυλοπόταμος Ρεθύμνης Κρήτης | Vorios Mylopotamos Rethymnis Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Γαλανό Μεταγγιτσίου Χαλκιδικής | Galano Metaggitsiou Chalkidikis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Γαλοτύρι | Galotyri | g. U. | Käse | Griechenland |
+| Γραβιέρα Αγράφων | Graviera Agrafon | g. U. | Käse | Griechenland |
+| Γραβιέρα Κρήτης | Graviera Kritis | g. U. | Käse | Griechenland |
+| Γραβιέρα Νάξου | Graviera Naxou | g. U. | Käse | Griechenland |
+| Ελιά Καλαμάτας | Elia Kalamatas | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Εξαιρετικό παρθένο <br>ελαιόλαδο «Τροιζηνία» | Exeretiko partheno eleolado «Trizinia» | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Εξαιρετικό παρθένο <br>ελαιόλαδο Θραψανό | Exeretiko partheno eleolado Thrapsano | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Εξαιρετικό Παρθένο Ελαιόλαδο Σέλινο Κρήτης | Exeretiko Partheno Eleolado Selino Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Ζάκυνθος | Zakynthos | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Θάσος | Thassos | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Θρούμπα Αμπαδιάς Ρεθύμνης Κρήτης | Throumpa Ampadias Rethymnis Kritis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Θρούμπα Θάσου | Throumpa Thassou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Θρούμπα Χίου | Throumpa Chiou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Καλαθάκι Λήμνου | Kalathaki Limnou | g. U. | Käse | Griechenland |
+| Καλαμάτα | Kalamata | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Κασέρι | Kasseri | g. U. | Käse | Griechenland |
+| Κατίκι Δομοκού | Katiki Domokou | g. U. | Käse | Griechenland |
+| Κατσικάκι Ελασσόνας | Katsikaki Elassonas | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Griechenland |
+| Κελυφωτό φυστίκι <br>Φθιώτιδας | Kelifoto fystiki <br>Fthiotidas | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κεράσια τραγανά <br>Ροδοχωρίου | Kerassia Tragana Rodochoriou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κεφαλογραβιέρα | Kefalograviera | g. U. | Käse | Griechenland |
+| Κεφαλονιά | Kefalonia | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Κολυμβάρι Χανίων Κρήτης | Kolymvari Chanion Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Κονσερβολιά Αμφίσσης | Konservolia Amfissis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κονσερβολιά Αρτας | Konservolia Artas | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κονσερβολιά Αταλάντης | Konservolia Atalantis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κονσερβολιά Πηλίου Βόλου | Konservolia Piliou Volou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κονσερβολιά Ροβίων | Konservolia Rovion | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κονσερβολιά Στυλίδας | Konservolia Stylidas | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κοπανιστή | Kopanisti | g. U. | Käse | Griechenland |
+| Κορινθιακή Σταφίδα <br>Βοστίτσα | Korinthiaki Stafida Vostitsa | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κουμ Κουάτ Κέρκυρας | Koum kouat Kerkyras | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Κρανίδι Αργολίδας | Kranidi Argolidas | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Κρασοτύρι Κω / Τυρί της Πόσιας | Krasotiri Ko – Tiri tis Possias | g. g. A. | Käse | Griechenland |
+| Κρητικό παξιμάδι | Kritiko paximadi | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Griechenland |
+| Κριτσά | Kritsa | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Κροκεές Λακωνίας | Krokees Lakonias | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Κρόκος Κοζάνης | Krokos Kozanis | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Griechenland |
+| Λαδοτύρι Μυτιλήνης | Ladotyri Mytilinis | g. U. | Käse | Griechenland |
+| Λακωνία | Lakonia | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Λέσβος / Μυτιλήνη | Lesvos / Mytilini | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Λυγουριό Ασκληπιείου | Lygourio Asklipiiou | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Μανούρι | Manouri | g. U. | Käse | Griechenland |
+| Μανταρίνι Χίου | Mandarini Chiou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Μαστίχα Χίου | Masticha Chiou | g. U. | Natürliche Gummis und Harze | Griechenland |
+| Μαστιχέλαιο Χίου | Mastichelaio Chiou | g. U. | Ätherische Öle | Griechenland |
+| Μελεκούνι | Melekouni | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Griechenland |
+| Μέλι Ελάτης Μαινάλου Βανίλια | Meli Elatis Menalou Vanilia | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Griechenland |
+| Μεσσαρά | Messara | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Μετσοβόνε | Metsovone | g. U. | Käse | Griechenland |
+| Μήλα Ζαγοράς Πηλίου | Mila Zagoras Piliou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Μήλα Ντελίσιους Πιλαφά Τριπόλεως | Mila Delicious Pila a Tripoleos | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Μήλο Καστοριάς | Milo Kastorias | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Μπάτζος | Batzos | g. U. | Käse | Griechenland |
+| Ξερά σύκα Κύμης | Xera syka Kymis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Ξύγαλο Σητείας / Ξίγαλο Σητείας | Xygalo Siteias / Xigalo Siteias | g. U. | Käse | Griechenland |
+| Ξηρά Σύκα Ταξιάρχη | Xira Syka Taxiarchi | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Ξυνομυζήθρα Κρήτης | Xynomyzithra Kritis | g. U. | Käse | Griechenland |
+| Ολυμπία | Olympia | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Πατάτα Κάτω Νευροκοπίου | Patata Kato Nevrokopiou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Πατάτα Νάξου | Patata Naxou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Πευκοθυμαρόμελο Κρήτης | Pefkothymaromelo Kritis | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Griechenland |
+| Πεζά Ηρακλείου Κρήτης | Peza Irakliou Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Πέτρινα Λακωνίας | Petrina Lakonias | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Πηχτόγαλο Χανίων | Pichtogalo Chanion | g. U. | Käse | Griechenland |
+| Πορτοκάλια Μάλεμε Χανίων Κρήτης | Portokalia Maleme Chanion Kritis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Πράσινες Ελιές Χαλκιδικής | Prasines Elies Chalkidikis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Πρέβεζα | Preveza | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Ροδάκινα Νάουσας | Rodakina Naoussas | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Ρόδος | Rodos | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Σάμος | Samos | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Σαν Μιχάλη | San Michali | g. U. | Käse | Griechenland |
+| Σητεία Λασιθίου Κρήτης | Sitia Lasithiou Kritis | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Σταφίδα Ζακύνθου | Stafida Zakynthou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Σταφίδα Ηλείας | Stafida Ilias | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Σταφίδα Σουλτανίνα Κρήτης | Stafida Soultanina Kritis | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Σύκα Βραβρώνας Μαρκοπούλου Μεσογείων | Syka <br>Vavronas Markopoulou Messongion | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Σφέλα | Sfela | g. U. | Käse | Griechenland |
+| Τοματάκι Σαντορίνης | Tomataki Santorinis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Τσακώνικη μελιτζάνα Λεωνιδίου | Tsakoniki Melitzana Leonidiou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Τσίχλα Χίου | Tsikla Chiou | g. U. | Natürliche Gummis und Harze | Griechenland |
+| Φάβα Σαντορίνης | Fava Santorinis | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φάβα Φενεού | Fava Feneou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φασόλια Βανίλιες Φενεού | Fasolia Vanilies Feneou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φασόλια (Γίγαντες Ελέφαντες) Πρεσπών Φλώρινας | Fassolia Gigantes Elefantes Prespon Florinas | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φασόλια (πλακέ μεγαλόσπερμα) Πρεσπών Φλώρινας | Fassolia (plake megalosperma) Prespon Florinas | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φασόλια γίγαντες – ελέφαντες Καστοριάς | Fassolia Gigantes Elefantes Kastorias | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φασόλια γίγαντες ελέφαντες Κάτω Νευροκοπίου | Fassolia Gigantes Elefantes Kato Nevrokopiou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φασόλια κοινά μεσόσπερμα Κάτω Νευροκοπίου | Fassolia kina Messosperma Kato Nevrokopiou | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φέτα | Feta | g. U. | Käse | Griechenland |
+| Φιρίκι Πηλίου | Firiki Piliou | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φοινίκι Λακωνίας | Finiki Lakonias | g. U. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Φορμαέλλα Αράχωβας Παρνασσού | Formaella Arachovas Parnassou | g. U. | Käse | Griechenland |
+| Φυστίκι Αίγινας | Fystiki Eginas | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Φυστίκι Μεγάρων | Fystiki Megaron | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Griechenland |
+| Χανιά Κρήτης | Chania Kritis | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Griechenland |
+| Aceite Campo de Calatrava |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite Campo de Montiel |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de La Alcarria |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de la Rioja |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de la Comunitat Valenciana |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de Mallorca / Aceite mallorquín / Oli de Mallorca / Oli mallorquí |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de Terra Alta / Oli de Terra Alta |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite del Baix Ebre-Montsià / Oli del Baix Ebre-Montsià |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite del Bajo Aragón |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de Lucena |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite de Navarra |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite Monterrubio |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceite Sierra del Moncayo |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Aceituna Aloreña de Málaga |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Aceituna de Mallorca / Aceituna Mallorquina / Oliva de Mallorca / Oliva Mallorquina |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Afuega’l Pitu |  | g. U. | Käse | Spanien |
+| Ajo Morado de las Pedroñeras |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Alcachofa de Benicarló / Carxofa de Benicarló |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Alcachofa de Tudela |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Alfajor de Medina Sidonia |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Almendra de Mallorca / Almendra Mallorquina / Ametlla de Mallorca / Ametlla Mallorquina |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Alubia de La Bãneza-León |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Antequera |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Arroz de Valencia / Arròs de València |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Arroz del Delta del Ebro / Arròs del Delta de l’Ebre |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Arzùa-Ulloa |  | g. U. | Käse | Spanien |
+| Avellana de Reus |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Azafrán de la Mancha |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Baena |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Berenjena de Almagro |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Botillo del Bierzo |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Caballa de Andalucia |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Spanien |
+| Cabrales |  | g. U. | Käse | Spanien |
+| Calasparra |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Calçot de Valls |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Capón de Vilalba |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Carne de Ávila |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Carne de Cantabria |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Carne de la Sierra de Guadarrama |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Carne de Salamanca |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Carne de Vacuno del País Vasco / Euskal Okela |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Castaña de Galicia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Cebolla Fuentes de Ebro |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Cebreiro |  | g. U. | Käse | Spanien |
+| Cecina de León |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Cereza del Jerte |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Cerezas de la Montaña de Alicante |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Chirimoya de la Costa tropical de Granada-Malaga |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Chorizo de Cantimpalos |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Chorizo Riojano |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Chosco de Tineo |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Chufa de Valencia |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Cítricos Valencianos / Cítrics Valencians |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Clementinas de las Tierras del Ebro / Clementines de les Terres de l’Ebre |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Coliflor de Calahorra |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Cordero de Extremadura |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Cordero de Navarra / Nafarroako Arkumea |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Cordero Manchego |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Cordero Segureño |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Dehesa de Extremadura |  | g. U. | Fleischerzeugnisse | Spanien |
+| Ensaimada de Mallorca / Ensaimada mallorquina |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Espárrago de Huétor-Tájar |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Espárrago de Navarra |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Estepa |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Faba Asturiana |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Faba de Lourenzá |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Fesols de Santa Pau |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Gall del Penedès |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Gamoneu / Gamonedo |  | g. U. | Käse | Spanien |
+| Garbanzo de Escacena |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Garbanzo de Fuentesaúco |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Gata-Hurdes |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Gofio Canario |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Granada Mollar de Elche / Granada de Elche |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Grelos de Galicia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Guijuelo |  | g. U. | Fleischerzeugnisse | Spanien |
+| Idiazabal |  | g. U. | Käse | Spanien |
+| Jabugo |  | g. U. | Fleischerzeugnisse | Spanien |
+| Jamón de Serón |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Jamón de Teruel / Paleta de Teruel |  | g. U. | Fleischerzeugnisse | Spanien |
+| Jamón de Trevélez |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Jijona |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Judías de El Barco de Ávila |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Kaki Ribera del Xúquer |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Lacón Gallego |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Lechazo de Castilla y León |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Lenteja de La Armuña |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Lenteja de Tierra de Campos |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Les Garrigues |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Los Pedroches |  | g. U. | Fleischerzeugnisse | Spanien |
+| Mahón-Menorca |  | g. U. | Käse | Spanien |
+| Mantecadas de Astorga |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Mantecados de Estepa |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Mantequilla de l’Alt Urgell y la Cerdanya / Mantega de l’Alt Urgell i la Cerdanya |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Mantequilla de Soria |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Manzana de Girona / Poma de Girona |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Manzana Reineta del Bierzo |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Mazapán de Toledo |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Mejillón de Galicia / Mexillón de Galicia |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Spanien |
+| Melocotón de Calanda |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Melón de la Mancha |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Melón de Torre Pacheco-Murcia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Melva de Andalucia |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Spanien |
+| Miel de Galicia / Mel de Galicia |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Spanien |
+| Miel de Granada |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Spanien |
+| Miel de La Alcarria |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Spanien |
+| Miel de Liébana |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Spanien |
+| Miel de Tenerife |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Spanien |
+| Miel Villuercas-Ibores |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Spanien |
+| Mojama de Barbate |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Spanien |
+| Mojama de Isla Cristina |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Spanien |
+| Mongeta del Ganxet |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Montes de Granada |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Montes de Toledo |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Montoro-Adamuz |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Morcilla de Burgos |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Nísperos Callosa d’En Sarriá |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Oli de l’Empordà / Aceite de L’Empordà |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Pa de Pagès Català |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Pan Galego / Pan Gallego |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Pan de Alfacar |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Pan de Cea |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Pan de Cruz de Ciudad Real |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Papas Antiguas de Canarias |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pasas de Málaga |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pataca de Galicia / Patata de Galicia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Patatas de Prades / Patates de Prades |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pemento da Arnoia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pemento de Herbón |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pemento de Mougán |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pemento de Oímbra |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pemento do Couto |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pera de Jumilla |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pera de Lleida |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Peras de Rincón de Soto |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Picón Bejes-Tresviso |  | g. U. | Käse | Spanien |
+| Pimentón de la Vera |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Pimentón de Murcia |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Pimiento Asado del Bierzo |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pimiento de Fresno-Benavente |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pimiento de Gernika / Gernikako Piperra |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pimiento Riojano |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Pimientos del Piquillo de Lodosa |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Plátano de Canarias |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Polvorones de Estepa |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Pollo y Capón del Prat |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Poniente de Granada |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Priego de Córdoba |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Queso Camerano |  | g. U. | Käse | Spanien |
+| Queso Casin |  | g. U. | Käse | Spanien |
+| Queso de Flor de Guía / Queso de Media Flor de Guía / Queso de Guía |  | g. U. | Käse | Spanien |
+| Queso de La Serena |  | g. U. | Käse | Spanien |
+| Queso de l’Alt Urgell y la Cerdanya |  | g. U. | Käse | Spanien |
+| Queso de Murcia |  | g. U. | Käse | Spanien |
+| Queso de Murcia al vino |  | g. U. | Käse | Spanien |
+| Queso de Valdeón |  | g. g. A. | Käse | Spanien |
+| Queso Ibores |  | g. U. | Käse | Spanien |
+| Queso Los Beyos |  | g. g. A. | Käse | Spanien |
+| Queso Majorero |  | g. U. | Käse | Spanien |
+| Queso Manchego |  | g. U. | Käse | Spanien |
+| Queso Nata de Cantabria |  | g. U. | Käse | Spanien |
+| Queso Palmero / Queso de la Palma |  | g. U. | Käse | Spanien |
+| Queso Tetilla / Queixo Tetilla |  | g. U. | Käse | Spanien |
+| Queso Zamorano |  | g. U. | Käse | Spanien |
+| Quesucos de Liébana |  | g. U. | Käse | Spanien |
+| Roncal |  | g. U. | Käse | Spanien |
+| Rosée des Pyrénées Catalanes |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien, Frankreich |
+| Salchichón de Vic / Llonganissa de Vic |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| San Simón da Costa |  | g. U. | Käse | Spanien |
+| Sidra de Asturias / Sidra d’Asturies |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Sierra de Cadiz |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Sierra de Cazorla |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Sierra de Segura |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Sierra Mágina |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Siurana |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Spanien |
+| Sobao Pasiego |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Sobrasada de Mallorca |  | g. g. A. | Fleischerzeugnisse | Spanien |
+| Tarta de Santiago |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Ternasco de Aragón |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Ternera Asturiana |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Ternera de Aliste |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Ternera de Extremadura |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Ternera de los Pirineos Catalanes / Vedella dels Pirineus Catalans / Vedell des Pyrénées Catalanes |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien, Frankreich |
+| Ternera de Navarra / Nafarroako Aratxea |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Ternera Gallega |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Spanien |
+| Tomate La Cañada |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Torta del Casar |  | g. U. | Käse | Spanien |
+| Turrón de Agramunt / Torró d’Agramunt |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Turrón de Alicante |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Spanien |
+| Uva de mesa embolsada «Vinalopó» |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Spanien |
+| Vinagre de Jerez |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Vinagre del Condado de Huelva |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Vinagre de Montilla-Moriles |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Spanien |
+| Kainuun rönttönen |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Finnland |
+| Kitkan viisas |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Finnland |
+| Lapin Poron kuivaliha |  | g. U. | Fleischerzeugniss | Finnland |
+| Lapin Poron kylmäsavuliha |  | g. U. | Fleischerzeugnisse | Finnland |
+| Lapin Poron liha |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Finnland |
+| Lapin Puikula |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Finnland |
+| Puruveden muikku |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Finnland |
+| Abondance |  | g. U. | Käse | Frankreich |
+| Abricots rouges du Roussillon |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Agneau de lait des Pyrénées |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau de l’Aveyron |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau de Lozère |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau de Pauillac |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau du Périgord |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau de Sisteron |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau du Bourbonnais |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau du Limousin |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau du Poitou-Charentes |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Agneau du Quercy |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Ail blanc de Lomagne |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Ail de la Drôme |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Ail fumé d’Arleux |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Ail rose de Lautrec |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Ail violet de Cadours |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Anchois de Collioure |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Frankreich |
+| Artichaut du Rousillon |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Asperge des sables des Landes |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Asperges du Blayais |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Banon |  | g. U. | Käse | Frankreich |
+| Barèges-Gavarnie |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Béa du Roussillon |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Beaufort | – | g. U. | Käse | Frankreich |
+| Bergamote(s) de Nancy |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Frankreich |
+| Beurre Charentes-Poitou / Beurre des Charentes / Beurre des Deux-Sèvres |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Beurre de Bresse |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Beurre d’Isigny |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Bleu d’Auvergne |  | g. U. | Käse | Frankreich |
+| Bleu de Gex Haut-Jura / Bleu de Septmoncel |  | g. U. | Käse | Frankreich |
+| Bleu des Causses |  | g. U. | Käse | Frankreich |
+| Bleu du Vercors-Sassenage |  | g. U. | Käse | Frankreich |
+| Bœuf charolais du Bourbonnais |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Bœuf de Bazas |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Bœuf de Chalosse |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Bœuf de Charolles |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Bœuf de Vendée |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Bœuf du Maine |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Boudin blanc de Rethel |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Brie de Meaux |  | g. U. | Käse | Frankreich |
+| Brie de Melun |  | g. U. | Käse | Frankreich |
+| Brillat-Savarin |  | g. g. A. | Käse | Frankreich |
+| Brioche vendéenne |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Frankreich |
+| Brocciu Corse / Brocciu |  | g. U. | Käse | Frankreich |
+| Bulot de la Baie de Granville |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Frankreich |
+| Camembert de Normandie |  | g. U. | Käse | Frankreich |
+| Canard à foie gras du Sud-Ouest (Chalosse, Gascogne, Gers, Landes, Périgord, Quercy) |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Cantal / Fourme de Cantal |  | g. U. | Käse | Frankreich |
+| Chabichou du Poitou |  | g. U. | Käse | Frankreich |
+| Chaource |  | g. U. | Käse | Frankreich |
+| Chapon du Périgord |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Charolais |  | g. U. | Käse | Frankreich |
+| Charolais de Bourgogne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Chasselas de Moissac |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Châtaigne d’Ardèche |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Chevrotin |  | g. U. | Käse | Frankreich |
+| Choucroute d’Alsace |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Cidre Cotentin / Cotentin |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Cidre de Bretagne / Cidre breton |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Cidre de Normandie / Cidre normand |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Citron de Menton |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Clémentine de Corse |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Coco de Paimpol |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Comté |  | g. U. | Käse | Frankreich |
+| Coppa de Corse / Coppa de Corse – Coppa di Corsica |  | g. U. | Fleischerzeugnisse | Frankreich |
+| Coquille Saint-Jacques des Côtes d’Armor |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Frankreich |
+| Cornouaille |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Crème de Bresse |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Crème d’Isigny / Crème fraîche d’Isigny |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Crème fraîche fluide d’Alsace |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Crottin de Chavignol / Chavignol |  | g. U. | Käse | Frankreich |
+| Dinde de Bresse |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Domfront |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Echalote d’Anjou |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Époisses |  | g. U. | Käse | Frankreich |
+| Farine de blé noir de Bretagne / Farine de blé noir de Bretagne – Gwinizh du Breizh |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Farine de châtaigne corse / Farina castagnina corsa |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Farine de Petit Epeautre de Haute Provence |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Figue de Solliès |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Fin Gras / Fin Gras du Mézenc |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Foin de Crau |  | g. U. | Heu | Frankreich |
+| Fourme d’Ambert |  | g. U. | Käse | Frankreich |
+| Fourme de Montbrison |  | g. U. | Käse | Frankreich |
+| Fraise du Périgord |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Fraises de Nîmes |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Gâche vendéenne |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Frankreich |
+| Génisse Fleur d’Aubrac |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Gruyère[^90] |  | g. g. A. | Käse | Frankreich |
+| Haricot tarbais |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Huile d’olive d’Aix-en-Provence |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile d’olive de Corse / Huile d’olive de Corse – Oliu di Corsica |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile d’olive de Haute-Provence |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile d’olive de la Vallée des Baux-de-Provence |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile d’olive de Nice |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile d’olive de Nîmes |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile d’olive de Nyons |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huile essentielle de lavande de Haute-Provence / Essence de lavande de Haute-Provence |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Frankreich |
+| Huîtres Marennes Oléron |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Jambon d’Auvergne |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Jambon de Bayonne |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Jambon noir de Bigorre |  | g. U. | Fleischerzeugnisse | Frankreich |
+| Jambon sec de Corse / Jambon sec de Corse – Prisuttu |  | g. U. | Fleischerzeugnisse | Frankreich |
+| Jambon de Lacaune |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Jambon de l’Ardèche |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Jambon de Vendée |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Jambon sec des Ardennes / Noix de Jambon sec des Ardennes |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Jambon du Kintoa |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Kintoa |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Kiwi de l’Adour |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Laguiole |  | g. U. | Käse | Frankreich |
+| Langres |  | g. U. | Käse | Frankreich |
+| Lentille verte du Puy |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Lentilles vertes du Berry |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Lingot du Nord |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Livarot |  | g. U. | Käse | Frankreich |
+| Lonzo de Corse / Lonzo de Corse – Lonzu |  | g. U. | Fleischerzeugnisse | Frankreich |
+| Lucques de Languedoc |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Mâche nantaise |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Mâconnais |  | g. U. | Käse | Frankreich |
+| Maine – Anjou |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Maroilles / Marolles |  | g. U. | Käse | Frankreich |
+| Melon de Guadeloupe |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Melon du Haut-Poitou |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Melon du Quercy |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Miel d’Alsace |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Miel des Cévennes |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Miel de Corse – Mele di Corsica |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Miel de Provence |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Miel de sapin des Vosges |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Mirabelles de Lorraine |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Mogette de Vendée |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Mont d’Or / Vacherin du Haut-Doubs |  | g. U. | Käse | Frankreich |
+| Morbier |  | g. U. | Käse | Frankreich |
+| Moules de Bouchot de la Baie du Mont-Saint- Michel |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Frankreich |
+| Moutarde de Bourgogne |  | g. g. A. | Senfpaste | Frankreich |
+| Munster / Munster-Géromé |  | g. U. | Käse | Frankreich |
+| Muscat du Ventoux |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Neufchâtel |  | g. U. | Käse | Frankreich |
+| Noisette de Cervione – Nuciola di Cervioni |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Noix de Grenoble |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Noix du Périgord |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Œufs de Loué |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Frankreich |
+| Oie d’Anjou |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Oignon de Roscoff |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Oignon doux des Cévennes |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Olive de Nice |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Olive de Nîmes |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Olives cassées de la Vallée des Baux-de-Provence |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Olives noires de la Vallée des Baux de Provence |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Olives noires de Nyons |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Ossau-Iraty |  | g. U. | Käse | Frankreich |
+| Pâté de Campagne Breton |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Pâtes d’Alsace |  | g. g. A. | Teigwaren | Frankreich |
+| Pays d’Auge / Pays d’Auge-Cambremer |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Pélardon |  | g. U. | Käse | Frankreich |
+| Petit Épeautre de Haute-Provence |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Picodon |  | g. U. | Käse | Frankreich |
+| Piment d’Espelette / Piment d’Espelette – Ezpeletako Biperra |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Pintadeau de la Drôme |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Pintade de l’Ardèche |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Poireaux de Créances |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pomelo de Corse |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pomme de terre de l’Île de Ré |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pomme du Limousin |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pommes des Alpes de Haute Durance |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pommes de terre de Merville |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pommes et poires de Savoie / Pommes de Savoie / Poires de Savoie |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Pont-l’Évêque |  | g. U. | Käse | Frankreich |
+| Porc d’Auvergne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc de Franche-Comté |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc de la Sarthe |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc de Normandie |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc de Vendée |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc du Limousin |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc du Sud-Ouest |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Porc noir de Bigorre |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Poularde du Périgord |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Poulet de l’Ardèche / Chapon de l’Ardèche |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Poulet des Cévennes / Chapon des Cévennes |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Poulet du Périgord |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Pouligny-Saint-Pierre |  | g. U. | Käse | Frankreich |
+| Prés-salés de la baie de Somme |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Prés-salés du Mont-Saint-Michel |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Pruneaux d’Agen / Pruneaux d’Agen mi-cuits |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Raclette de Savoie |  | g. g. A. | Käse | Frankreich |
+| Raviole du Dauphiné |  | g. g. A. | Teigwaren | Frankreich |
+| Reblochon / Reblochon de Savoie |  | g. U. | Käse | Frankreich |
+| Rigotte de Condrieu |  | g. U. | Käse | Frankreich |
+| Rillettes de Tours |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Riz de Camargue |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Frankreich |
+| Rocamadour |  | g. U. | Käse | Frankreich |
+| Roquefort |  | g. U. | Käse | Frankreich |
+| Sainte-Maure de Touraine |  | g. U. | Käse | Frankreich |
+| Saint-Marcellin |  | g. g. A. | Käse | Frankreich |
+| Saint-Nectaire |  | g. U. | Käse | Frankreich |
+| Salers |  | g. U. | Käse | Frankreich |
+| Saucisse de Montbéliard |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Saucisse de Morteau / Jésus de Morteau |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Saucisson de Lacaune / Saucisse de Lacaune |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Saucisson de l’Ardèche |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Saucisson sec d’Auvergne / Saucisse sèche d’Auvergne |  | g. g. A. | Fleischerzeugnisse | Frankreich |
+| Selles-sur-Cher |  | g. U. | Käse | Frankreich |
+| Soumaintrain |  | g. g. A. | Käse | Frankreich |
+| Taureau de Camargue |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Thym de Provence |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Frankreich |
+| Tome des Bauges |  | g. U. | Käse | Frankreich |
+| Tomme de Savoie |  | g. g. A. | Käse | Frankreich |
+| Tomme des Pyrénées |  | g. g. A. | Käse | Frankreich |
+| Valençay |  | g. U. | Käse | Frankreich |
+| Veau d’Aveyron et du Ségala |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Veau du Limousin |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles d’Alsace |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles d’Ancenis |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles d’Auvergne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Bourgogne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volaille de Bresse / Poulet de Bresse / Poularde de Bresse / Chapon de Bresse |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Bretagne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Challans |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Cholet |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Gascogne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Houdan |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Janzé |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de la Champagne |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de la Drôme |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de l’Ain |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Licques |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de l’Orléanais |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Normandie |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles de Vendée |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles des Landes |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Béarn |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Berry |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Charolais |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Forez |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Gatinais |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Gers |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Languedoc |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Lauragais |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Maine |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du plateau de Langres |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Val de Sèvres |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Volailles du Velay |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Frankreich |
+| Baranjski kulen |  | g. g. A. | Fleischerzeugnisse | Kroatien |
+| Dalmatinski pršut |  | g. g. A. | Fleischerzeugnisse | Kroatien |
+| Drniški pršut |  | g. g. A. | Fleischerzeugnisse | Kroatien |
+| Ekstra djevičansko maslinovo ulje Cres |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Kroatien |
+| Istarski pršut / Istrski pršut |  | g. U. | Fleischerzeugnisse | Kroatien, Slowenien |
+| Istra |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Kroatien, Slowenien |
+| Korčulansko maslinovo ulje |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Kroatien |
+| Krčki pršut |  | g. g. A. | Fleischerzeugnisse | Kroatien |
+| Krčko maslinovo ulje |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Kroatien |
+| Lička janjetina |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Kroatien |
+| Lički krumpir |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Kroatien |
+| Međimursko meso ’z tiblice |  | g. g. A. | Fleischerzeugnisse | Kroatien |
+| Neretvanska mandarina |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Kroatien |
+| Ogulinski kiseli kupus / Ogulinsko kiselo zelje |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Kroatien |
+| Paška janjetina |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Kroatien |
+| Paški sir |  | g. U. | Käse | Kroatien |
+| Poljički soparnik / Poljički zeljanik / Poljički uljenjak |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Kroatien |
+| Slavonski kulen / Slavonski kulin |  | g. g. A. | Fleischerzeugnisse | Kroatien |
+| Slavonski med |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Kroatien |
+| Šoltansko maslinovo ulje |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Kroatien |
+| Varaždinsko zelje |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Kroatien |
+| Zagorski mlinci |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Kroatien |
+| Zagorski puran |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Kroatien |
+| Alföldi kamillavirágzat |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Ungarn |
+| Budapesti szalámi / Budapesti téliszalámi |  | g. g. A. | Fleischerzeugnisse | Ungarn |
+| Csabai kolbász / Csabai vastagkolbász |  | g. g. A. | Fleischerzeugnisse | Ungarn |
+| Gönci kajszibarack |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Ungarn |
+| Gyulai kolbász / Gyulai pároskolbász |  | g. g. A. | Fleischerzeugnisse | Ungarn |
+| Hajdúsági torma |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Ungarn |
+| Kalocsai fűszerpaprika örlemény |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Ungarn |
+| Magyar szürkemarha hús |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Ungarn |
+| Makói petrezselyemgyökér |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Ungarn |
+| Makói vöröshagyma / Makói hagyma |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Ungarn |
+| Szegedi fűszerpaprika-őrlemény / Szegedi paprika |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Ungarn |
+| Szegedi szalámi / Szegedi téliszalámi |  | g. U. | Fleischerzeugnisse | Ungarn |
+| Szentesi paprika |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Ungarn |
+| Szőregi rózsatő |  | g. g. A. | Blumen und Zierpflanzen | Ungarn |
+| Clare Island Salmon |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Irland |
+| Connemara Hill lamb / Uain Sléibhe Chonamara |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Irland |
+| Imokilly Regato |  | g. U. | Käse | Irland |
+| Sneem Black Pudding |  | g. g. A. | Fleischerzeugnisse | Irland |
+| Timoleague Brown Pudding |  | g. g. A. | Fleischerzeugnisse | Irland |
+| Waterford Blaa / Blaa |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Irland |
+| Abbacchio Romano |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Acciughe Sotto Sale del Mar Ligure |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Italien |
+| Aceto balsamico di Modena |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Aceto balsamico tradizionale di Modena |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Aceto balsamico tradizionale di Reggio Emilia |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Aglio Bianco Polesano |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Aglio di Voghiera |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Agnello del Centro Italia |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Agnello di Sardegna |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Alto Crotonese |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Amarene Brusche di Modena |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Anguria Reggiana |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Aprutino Pescarese |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Arancia del Gargano |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Arancia di Ribera |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Arancia Rossa di Sicilia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Asiago |  | g. U. | Käse | Italien |
+| Asparago Bianco di Bassano |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Asparago bianco di Cimadolmo |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Asparago di Badoere |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Asparago di Cantello |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Asparago verde di Altedo |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Basilico Genovese |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Bergamotto di Reggio <br>Calabria – Olio essenziale |  | g. U. | Ätherische Öle | Italien |
+| Bitto |  | g. U. | Käse | Italien |
+| Bra |  | g. U. | Käse | Italien |
+| Bresaola della Valtellina |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Brisighella |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Brovada |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Bruzio |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Burrata di Andria |  | g. g. A. | Käse | Italien |
+| Caciocavallo Silano |  | g. U. | Käse | Italien |
+| Canestrato di Moliterno |  | g. g. A. | Käse | Italien |
+| Canestrato Pugliese |  | g. U. | Käse | Italien |
+| Canino |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Cantuccini Toscani / Cantucci Toscani |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Cappellacci di zucca ferraresi |  | g. g. A. | Teigwaren | Italien |
+| Capocollo di Calabria |  | g. U. | Fleischerzeugnisse | Italien |
+| Cappero di Pantelleria |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Carciofo Brindisino |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Carciofo di Paestum |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Carciofo Romanesco del Lazio |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Carciofo Spinoso di Sardegna |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Carota dell’Altopiano del Fucino | – | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Carota Novella di Ispica |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Cartoceto |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Casatella Trevigiana |  | g. U. | Käse | Italien |
+| Casciotta d’Urbino |  | g. U. | Käse | Italien |
+| Castagna Cuneo | – | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Castagna del Monte Amiata |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Castagna di Montella |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Castagna di Vallerano |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Castelmagno |  | g. U. | Käse | Italien |
+| Chianti Classico |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Ciauscolo |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Cilento |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Ciliegia dell’Etna |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Ciliegia di Marostica |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Ciliegia di Vignola |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Cinta Senese |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Cioccolato di Modica |  | g. g. A. | Schokolade und Nebenprodukte | Italien |
+| Cipolla bianca di Margherita |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Cipolla Rossa di Tropea Calabria |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Cipollotto Nocerino |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Clementine del Golfo di Taranto |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Clementine di Calabria |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Collina di Brindisi |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Colline di Romagna |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Colline Pontine |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Colline Salernitane | – | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Colline Teatine |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Coppa di Parma |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Coppa Piacentina |  | g. U. | Fleischerzeugnisse | Italien |
+| Coppia Ferrarese |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Cotechino Modena |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Cozza di Scardovari |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Italien |
+| Crudo di Cuneo |  | g. U. | Fleischerzeugnisse | Italien |
+| Culatello di Zibello |  | g. U. | Fleischerzeugnisse | Italien |
+| Culurgionis d’Ogliastra |  | g. g. A. | Teigwaren | Italien |
+| Dauno |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Fagioli Bianchi di Rotonda |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fagiolo Cannellino di Atina |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fagiolo Cuneo |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fagiolo di Lamon della Vallata Bellunese |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fagiolo di Sarconi |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fagiolo di Sorana |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Farina di castagne della Lunigiana |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Farina di Neccio della Garfagnana |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Farro di Monteleone di Spoleto |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Farro della Garfagnana |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fichi di Cosenza |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Fico Bianco del Cilento |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Ficodindia dell’Etna |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Ficodindia di San Cono |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Finocchiona |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Fiore Sardo |  | g. U. | Käse | Italien |
+| Focaccia di Recco col formaggio |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Fontina |  | g. U. | Käse | Italien |
+| Formaggella del Luinese |  | g. U. | Käse | Italien |
+| Formaggio di Fossa di Sogliano |  | g. U. | Käse | Italien |
+| Formai de Mut dell’Alta Valle Brembana |  | g. U. | Käse | Italien |
+| Fungo di Borgotaro |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Garda |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Gorgonzola |  | g. U. | Käse | Italien |
+| Grana Padano |  | g. U. | Käse | Italien |
+| Insalata di Lusia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Irpinia – Colline dell’Ufita |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Kiwi Latina |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| La Bella della Daunia | – | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Laghi Lombardi | – | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Lametia |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Lardo di Colonnata |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Lenticchia di Altamura |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Lenticchia di Castelluccio di Norcia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Limone Costa d’Amalfi |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Limone di Rocca Imperiale |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Limone di Siracusa |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Limone di Sorrento |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Limone Femminello del Gargano |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Limone Interdonato Messina |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Liquirizia di Calabria |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Lucanica di Picerno |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Lucca |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Maccheroncini di Campofilone |  | g. g. A. | Teigwaren | Italien |
+| Marche |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Marrone della Valle di Susa |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone del Mugello |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone di Caprese Michelangelo |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone di Castel del Rio |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone di Combai |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone di Roccadaspide |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone di San Zeno |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marrone di Serino / Castagna di Serino |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Marroni del Monfenera |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Mela Alto Adige / Südtiroler Apfel |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Mela di Valtellina |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Mela Rossa Cuneo |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Mela Val di Non |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Melannurca Campana |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Melanzana Rossa di Rotonda |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Melone Mantovano |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Miele della Lunigiana |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Italien |
+| Miele delle Dolomiti Bellunesi |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Italien |
+| Miele Varesino |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Italien |
+| Molise |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Montasio |  | g. U. | Käse | Italien |
+| Monte Etna |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Monte Veronese |  | g. U. | Käse | Italien |
+| Monti Iblei |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Mortadella Bologna |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Mortadella di Prato |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Mozzarella di Bufala Campana |  | g. U. | Käse | Italien |
+| Murazzano |  | g. U. | Käse | Italien |
+| Nocciola del Piemonte / Nocciola Piemonte |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Nocciola di Giffoni |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Nocciola Romana |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Nocellara del Belice |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Nostrano Valtrompia |  | g. U. | Käse | Italien |
+| Oliva Ascolana del Piceno |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Olio di Calabria |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Olio di Puglia |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Oliva di Gaeta |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Ossolano |  | g. U. | Käse | Italien |
+| Pagnotta del Dittaino |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pampapato di Ferrara / Pampepato di Ferrara |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Pancetta di Calabria |  | g. U. | Fleischerzeugnisse | Italien |
+| Pancetta Piacentina |  | g. U. | Fleischerzeugnisse | Italien |
+| Pane casareccio di Genzano | – | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Pane di Altamura | – | g. U. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Pane di Matera |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Pane Toscano |  | g. U. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Panforte di Siena |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Parmigiano Reggiano | – | g. U. | Käse | Italien |
+| Pasta di Gragnano |  | g. g. A. | Teigwaren | Italien |
+| Patata del Fucino |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Patata dell’Alto Viterbese |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Patata della Sila |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Patata di Bologna |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Patata novella di Galatina |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Patata Rossa di Colfiorito |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pecorino Crotonese |  | g. U. | Käse | Italien |
+| Pecorino delle Balze Volterrane |  | g. U. | Käse | Italien |
+| Pecorino di Filiano |  | g. U. | Käse | Italien |
+| Pecorino di Picinisco |  | g. U. | Käse | Italien |
+| Pecorino Romano |  | g. U. | Käse | Italien |
+| Pecorino Sardo |  | g. U. | Käse | Italien |
+| Pecorino Siciliano |  | g. U. | Käse | Italien |
+| Pecorino Toscano |  | g. U. | Käse | Italien |
+| Penisola Sorrentina |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Peperone di Pontecorvo |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Peperone di Senise |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pera dell’Emilia Romagna |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pera mantovana |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pescabivona |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pesca di Leonforte |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pesca di Verona |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pesca e nettarina di Romagna |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Piacentinu Ennese |  | g. U. | Käse | Italien |
+| Piadina Romagnola / Piada Romagnola |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Piave |  | g. U. | Käse | Italien |
+| Pistacchio verde di Bronte |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pitina |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Pizzoccheri della Valtellina |  | g. g. A. | Teigwaren | Italien |
+| Pomodorino del Piennolo del Vesuvio |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pomodoro di Pachino |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Pomodoro S. Marzano <br>dell’Agro Sarnese-Nocerino |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Porchetta di Ariccia |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Pretuziano delle Colline Teramane |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Prosciutto Amatriciano |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Prosciutto di Carpegna |  | g. U. | Fleischerzeugnisse | Italien |
+| Prosciutto di Modena |  | g. U. | Fleischerzeugnisse | Italien |
+| Prosciutto di Norcia |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Prosciutto di Parma |  | g. U. | Fleischerzeugnisse | Italien |
+| Prosciutto di Sauris |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Prosciutto di San Daniele |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Prosciutto Toscano |  | g. U. | Fleischerzeugnisse | Italien |
+| Prosciutto Veneto Berico-Euganeo |  | g. U. | Fleischerzeugnisse | Italien |
+| Provolone del Monaco |  | g. U. | Käse | Italien |
+| Provolone Valpadana |  | g. U. | Käse | Italien |
+| Puzzone di Moena / Spretz Tzaorì |  | g. U. | Käse | Italien |
+| Quartirolo Lombardo |  | g. U. | Käse | Italien |
+| Radicchio di Chioggia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Radicchio di Verona |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Radicchio Rosso di Treviso |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Radicchio Variegato di Castelfranco |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Ragusano |  | g. U. | Käse | Italien |
+| Raschera |  | g. U. | Käse | Italien |
+| Ricciarelli di Siena |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Ricotta di Bufala Campana |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Italien |
+| Ricotta Romana |  | g. U. | Käse | Italien |
+| Riso del Delta del Po |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Riso di Baraggia Biellese e Vercellese |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Riso Nano Vialone Veronese |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Riviera Ligure |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Robiola di Roccaverano |  | g. U. | Käse | Italien |
+| Sabina |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Salama da sugo |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salame Brianza |  | g. U. | Fleischerzeugnisse | Italien |
+| Salame Cremona |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salame di Varzi |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salame d’oca di Mortara |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salame Felino |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salame Piacentino |  | g. U. | Fleischerzeugnisse | Italien |
+| Salame Piemonte |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salame S. Angelo |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Salamini italiani alla cacciatora |  | g. U. | Fleischerzeugnisse | Italien |
+| Salmerino del Trentino |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Italien |
+| Salsiccia di Calabria |  | g. U. | Fleischerzeugnisse | Italien |
+| Salva Cremasco |  | g. U. | Käse | Italien |
+| Sardegna |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Scalogno di Romagna |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Sedano Bianco di Sperlonga |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Seggiano |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Sicilia |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Silter |  | g. U. | Käse | Italien |
+| Soppressata di Calabria |  | g. U. | Fleischerzeugnisse | Italien |
+| Soprèssa Vicentina |  | g. U. | Fleischerzeugnisse | Italien |
+| Speck dell’Alto Adige / Südtiroler Markenspeck / Südtiroler Speck |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Spressa delle Giudicarie |  | g. U. | Käse | Italien |
+| Squacquerone di Romagna |  | g. U. | Käse | Italien |
+| Stelvio / Stilfser |  | g. U. | Käse | Italien |
+| Strachitunt |  | g. U. | Käse | Italien |
+| Susina di Dro |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Taleggio |  | g. U. | Käse | Italien |
+| Tergeste |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Terra di Bari |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Terra d’Otranto |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Terre Aurunche |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Terre di Siena |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Terre Tarentine |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Tinca Gobba Dorata del Pianalto di Poirino |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Italien |
+| Toma Piemontese |  | g. U. | Käse | Italien |
+| Torrone di Bagnara |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Italien |
+| Toscano |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Trote del Trentino |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Italien |
+| Tuscia |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Umbria |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Uva da tavola di Canicattì |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Uva da tavola di Mazzarrone |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Uva di Puglia |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Italien |
+| Val di Mazara |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Valdemone |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Valle d’Aosta Fromadzo |  | g. U. | Käse | Italien |
+| Valle d’Aosta Jambon de Bosses |  | g. U. | Fleischerzeugnisse | Italien |
+| Valle d’Aosta Lard d’Arnad |  | g. U. | Fleischerzeugnisse | Italien |
+| Valle del Belice |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Valli Trapanesi |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Valtellina Casera |  | g. U. | Käse | Italien |
+| Vastedda della valle del Belìce |  | g. U. | Käse | Italien |
+| Veneto Valpolicella, Veneto Euganei e Berici, Veneto del Grappa |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Vitellone bianco dell’Appennino Centrale |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Vitelloni Piemontesi della coscia |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Italien |
+| Vulture |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Italien |
+| Zafferano dell’Aquila |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Zafferano di San Gimignano |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Zafferano di Sardegna |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Italien |
+| Zampone Modena |  | g. g. A. | Fleischerzeugnisse | Italien |
+| Daujėnų naminė duona |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Litauen |
+| Džiugas |  | g. g. A. | Käse | Litauen |
+| Kaimiškas Jovarų alus |  | g. g. A. | Bier | Litauen |
+| Lietuviškas varškės sūris |  | g. g. A. | Käse | Litauen |
+| Liliputas |  | g. g. A. | Käse | Litauen |
+| Seinų / Lazdijų krašto medus / Miód z Sejneńszczyny / Łoździejszczyzny |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Litauen, Polen |
+| Stakliškės |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Litauen |
+| Beurre rose – Marque nationale du Grand-Duché de Luxembourg |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Luxemburg |
+| Miel – Marque nationale du Grand-Duché de Luxembourg |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Luxemburg |
+| Salaisons fumées, marque nationale du Grand-Duché de Luxembourg |  | g. g. A. | Fleischerzeugnisse | Luxemburg |
+| Viande de porc, marque nationale du Grand-Duché de Luxembourg |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Luxemburg |
+| Carnikavas nēģi |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Lettland |
+| Latvijas lielie pelēkie zirņi |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Lettland |
+| Rucavas baltais sviests |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Lettland |
+| Boeren-Leidse met sleutels |  | g. U. | Käse | Niederlande |
+| Brabantse Wal asperges |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Niederlande |
+| De Meerlander |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Niederlande |
+| Edam Holland |  | g. g. A. | Käse | Niederlande |
+| Gouda Holland |  | g. g. A. | Käse | Niederlande |
+| Hollandse geitenkaas |  | g. g. A. | Käse | Niederlande |
+| Kanterkaas / Kanternagelkaas / Kanterkomijnekaas |  | g. U. | Käse | Niederlande |
+| Noord-Hollandse Edammer |  | g. U. | Käse | Niederlande |
+| Noord-Hollandse Gouda |  | g. U. | Käse | Niederlande |
+| Opperdoezer Ronde |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Niederlande |
+| Westlandse druif |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Niederlande |
+| Andruty Kaliskie |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Polen |
+| Bryndza Podhalańska |  | g. U. | Käse | Polen |
+| Cebularz lubelski |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Polen |
+| Chleb prądnicki |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Polen |
+| Czosnek galicyjski |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Fasola korczyńska |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Fasola Piękny Jaś z Doliny Dunajca / Fasola z Doliny Dunajca |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Fasola Wrzawska |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Jabłka grójeckie |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Jabłka łąckie |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Jagnięcina podhalańska |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Polen |
+| Karp zatorski |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Polen |
+| Kiełbasa biała parzona <br>wielkopolska |  | g. g. A. | Fleischerzeugnisse | Polen |
+| Kiełbasa lisiecka |  | g. g. A. | Fleischerzeugnisse | Polen |
+| Kiełbasa piaszczańska |  | g. g. A. | Fleischerzeugnisse | Polen |
+| Kołocz śląski / kołacz śląski |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Polen |
+| Krupnioki śląskie |  | g. g. A. | Fleischerzeugnisse | Polen |
+| Miód drahimski |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Polen |
+| Miód kurpiowski |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Polen |
+| Miód wrzosowy z Borów Dolnośląskich |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Polen |
+| Obwarzanek krakowski |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Polen |
+| Oscypek |  | g. U. | Käse | Polen |
+| Podkarpacki miód spadziowy |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Polen |
+| Redykołka |  | g. U. | Käse | Polen |
+| Rogal świętomarciński |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Polen |
+| Ser koryciński swojski |  | g. g. A. | Käse | Polen |
+| Śliwka szydłowska |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Suska sechlońska |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Truskawka kaszubska / <br>Kaszëbskô malëna |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Wielkopolski ser smażony |  | g. g. A. | Käse | Polen |
+| Wiśnia nadwiślanka |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Polen |
+| Alheira de Barroso-<br>Montalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Alheira de Mirandela |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Alheira de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Ameixa d’Elvas |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Amêndoa Coberta de <br>Moncorvo |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Amêndoa Douro |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Ananás dos Açores / São Miguel |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Anona da Madeira |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Arroz Carolino do Baixo Mondego |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Arroz Carolino Lezírias Ribatejanas |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Azeite de Moura |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Portugal |
+| Azeite de Trás-os-Montes |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Portugal |
+| Azeite do Alentejo Interior |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Azeites da Beira Interior (Azeite da Beira Alta, Azeite da Beira Baixa) |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Portugal |
+| Azeites do Norte Alentejano |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Portugal |
+| Azeites do Ribatejo |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Portugal |
+| Azeitona de conserva Negrinha de Freixo |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Azeitonas de Conserva de Elvas e Campo Maior |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Batata de Trás-os-montes |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Batata doce de Aljezur |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Borrego da Beira |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Borrego de Montemor-o-Novo |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Borrego do Baixo Alentejo |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Borrego do Nordeste Alentejano |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Borrego Serra da Estrela |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Borrego Terrincho |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Butelo de Vinhais / Bucho de Vinhais / Chouriço de Ossos de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Cabrito da Beira |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cabrito da Gralheira |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cabrito das Terras Altas do Minho |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cabrito de Barroso |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cabrito do Alentejo |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cabrito Transmontano |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cacholeira Branca de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Capão de Freamunde |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carnalentejana |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Arouquesa |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Barrosã |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Cachena da Peneda |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne da Charneca |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne de Bísaro Transmonano / Carne de Porco Transmontano |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne de Bovino Cruzado dos Lameiros do Barroso |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne de Bravo do Ribatejo |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne de Porco Alentejano |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne dos Açores |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Marinhoa |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Maronesa |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Mertolenga |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Carne Mirandesa |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Castanha da Terra Fria |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Castanha de Padrela |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Castanha dos Soutos da Lapa |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Castanha Marvão-Portalegre |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Cereja da Cova da Beira |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Cereja de São Julião-Portalegre |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Chouriça de carne de Barroso-Montalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriça de carne de Melgaço |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriça de Carne de Vinhais / Linguiça de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriça de sangue de Melgaço |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriça doce de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriço azedo de Vinhais / Azedo de Vinhais / Chouriço de Pão de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriço de Abóbora de Barroso-Montalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriço de Carne de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriço de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriço grosso de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Chouriço Mouro de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Citrinos do Algarve |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Cordeiro Bragançano |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cordeiro de Barroso / Anho de Barroso / Cordeiro de leite de Barroso |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cordeiro Mirandês / Canhono Mirandês |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Farinheira de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Farinheira de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Fogaça da Feira |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Folar de Valpaços |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Ginja de Óbidos e Alcobaça |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Linguiça de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Linguiça do Baixo Alentejo / Chouriço de carne do Baixo Alentejo |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Lombo Branco de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Lombo Enguitado de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Maçã Bravo de Esmolfe |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Maçã da Beira Alta |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Maçã da Cova da Beira |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Maçã de Alcobaça |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Maçã de Portalegre |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Maçã Riscadinha de Palmela |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Maracujá dos Açores / S. Miguel |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Mel da Serra da Lousã |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel da Serra de Monchique |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel da Terra Quente |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel das Terras Altas do Minho |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel de Barroso |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel do Alentejo |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel do Parque de Montezinho |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel do Ribatejo Norte (Serra d’Aire, Albufeira de Castelo de Bode, Bairro, Alto Nabão) |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Mel dos Açores |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Meloa de Santa Maria – Açores |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Morcela de Assar de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Morcela de Cozer de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Morcela de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Ovos moles de Aveiro |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Paio de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Paia de Lombo de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Paia de Toucinho de Estremoz e Borba |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Painho de Portalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Paio de Beja |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Pão de Ló de Ovar |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Pastel de Chaves |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Pastel de Tentúgal |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Portugal |
+| Pêra Rocha do Oeste |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Pêssego da Cova da Beira |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Portugal |
+| Presunto de Barrancos / Paleta de Barrancos |  | g. U. | Fleischerzeugnisse | Portugal |
+| Presunto de Barroso |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Presunto de Camp Maior e Elvas / Paleta de Campo Maior e Elvas |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Presunto de Melgaço |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Presunto de Santana da Serra / Paleta de Santana da Serra |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Presunto de Vinhais / Presunto Bísaro de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Presunto do Alentejo / Paleta do Alentejo |  | g. U. | Fleischerzeugnisse | Portugal |
+| Queijo de Azeitão |  | g. U. | Käse | Portugal |
+| Queijo de cabra Transmontano |  | g. U. | Käse | Portugal |
+| Queijo de Évora |  | g. U. | Käse | Portugal |
+| Queijo de Nisa |  | g. U. | Käse | Portugal |
+| Queijo do Pico |  | g. U. | Käse | Portugal |
+| Queijo mestiço de Tolosa |  | g. g. A. | Käse | Portugal |
+| Queijo Rabaçal |  | g. U. | Käse | Portugal |
+| Queijo São Jorge |  | g. U. | Käse | Portugal |
+| Queijo Serpa |  | g. U. | Käse | Portugal |
+| Queijo Serra da Estrela |  | g. U. | Käse | Portugal |
+| Queijo Terrincho |  | g. U. | Käse | Portugal |
+| Queijos da Beira Baixa (Queijo de Castelo Branco, Queijo Amarelo da Beira Baixa, Queijo Picante da Beira Baixa) |  | g. U. | Käse | Portugal |
+| Requeijão da Beira Baixa |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Requeijão Serra da Estrela |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Salpicão de Barroso-Montalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Salpicão de Melgaço |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Salpicão de Vinhais |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Sangueira de Barroso-Montalegre |  | g. g. A. | Fleischerzeugnisse | Portugal |
+| Travia da Beira Baixa |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Portugal |
+| Vitela de Lafões |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Portugal |
+| Cârnaţi de Pleşcoi |  | g. g. A. | Fleischerzeugnisse | Rumänien |
+| Magiun de prune Topoloveni |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Rumänien |
+| Novac afumat din Ţara Bârsei |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Rumänien |
+| Salam de Sibiu |  | g. g. A. | Fleischerzeugnisse | Rumänien |
+| Scrumbie de Dunăre afumată |  | g. g. A. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Rumänien |
+| Telemea de Ibăneşti |  | g. U. | Käse | Rumänien |
+| Telemea de Sibiu |  | g. g. A. | Käse | Rumänien |
+| Bruna bönor från Öland |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Schweden |
+| Hånnlamb |  | g. U. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Schweden |
+| Kalix Löjrom |  | g. U. | Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus | Schweden |
+| Skånsk spettkaka |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Schweden |
+| Svecia |  | g. g. A. | Käse | Schweden |
+| Upplandskubb |  | g. U. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Schweden |
+| Bovški sir |  | g. U. | Käse | Slowenien |
+| Ekstra deviško oljčno olje Slovenske Istre |  | g. U. | Fette (Butter, Margarine, Öle usw.) | Slowenien |
+| Jajca izpod Kamniških planin |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Slowenien |
+| Kočevski gozdni med |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Slowenien |
+| Kranjska klobasa |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Kraška panceta |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Kraški med |  | g. U. | Sonstige Erzeugnisse tierischen Ursprungs | Slowenien |
+| Kraški pršut |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Kraški zašink |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Mohant |  | g. U. | Käse | Slowenien |
+| Nanoški sir |  | g. U. | Käse | Slowenien |
+| Prekmurska šunka |  | g. g. A. | Fleisch (und Schlachtnebenerzeugnisse), frisch | Slowenien |
+| Prleška tünka |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Ptujski lük |  | g. g. A. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Slowenien |
+| Šebreljski želodec |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Slovenski med |  | g. g. A. | Sonstige Erzeugnisse tierischen Ursprungs | Slowenien |
+| Štajerski hmelj |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Slowenien |
+| Štajersko prekmursko bučno olje |  | g. g. A. | Fette (Butter, Margarine, Öle usw.) | Slowenien |
+| Tolminc |  | g. U. | Käse | Slowenien |
+| Zgornjesavinjski želodec |  | g. g. A. | Fleischerzeugnisse | Slowenien |
+| Klenovecký syrec |  | g. g. A. | Käse | Slowakei |
+| Levický Slad |  | g. g. A. | Andere unter Anhang I AEUV fallende Erzeugnisse | Slowakei |
+| Oravský korbáčik |  | g. g. A. | Käse | Slowakei |
+| Paprika Žitava / Žitavská paprika |  | g. U. | Andere unter Anhang I AEUV fallende Erzeugnisse | Slowakei |
+| Skalický trdelnik |  | g. g. A. | Backwaren, feine Backwaren, Süsswaren und Kleingebäck | Slowakei |
+| Slovenská bryndza |  | g. g. A. | Käse | Slowakei |
+| Slovenská parenica |  | g. g. A. | Käse | Slowakei |
+| Slovenský oštiepok |  | g. g. A. | Käse | Slowakei |
+| Stupavské zelé |  | g. U. | Obst, Gemüse und Getreide, unverarbeitet und verarbeitet | Slowakei |
+| Tekovský salámový syr |  | g. g. A. | Käse | Slowakei |
+| Zázrivské vojky |  | g. g. A. | Käse | Slowakei |
+| Zázrivský korbáčik |  | g. g. A. | Käse | Slowakei |
+| (1) Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2. |  |  |  |  |
 
 Anlage 2
 
 # Rechtsvorschriften der Parteien
 
-## Rechtsvorschriften der Europäischen Union
+Rechtsvorschriften der Europäischen Union
 
 Verordnung (EU) Nr. 1151/2012 des Europäischen Parlaments und des Rates vom 21. November 2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel (ABl. L 343 vom 14.12.2012, S. 1).
 
@@ -12405,11 +12070,11 @@ Delegierte Verordnung (EU) Nr. 664/2014 der Kommission vom 18. Dezember 2013 zur
 
 Durchführungsverordnung (EU) Nr. 668/2014 der Kommission vom 13. Juni 2014 mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 1151/2012 des Europäischen Parlaments und des Rates über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel (ABl. L 179 vom 19.6.2014, S. 36).
 
-## Rechtsvorschriften der Schweizerischen Eidgenossenschaft
+Rechtsvorschriften der Schweizerischen Eidgenossenschaft
 
-Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse, zuletzt geändert am 1. Januar 2017 (AS *2016* 3281).
+Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse, zuletzt geändert am 18. Dezember 2018 (SR *910.12*, AS *2020* 5445).
 
-# 2. Schlussakte
+# Schlussakte
 
 Die Bevollmächtigten <br>der Schweizerischen Eidgenossenschaft <br>und <br>der Europäischen Gemeinschaft,
 
@@ -12450,17 +12115,17 @@ Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 | Für die <br>Schweizerische Eidgenossenschaft: Pascal Couchepin <br>Joseph Deiss | Für die Europäische Gemeinschaft: Joschka Fischer <br>Hans van den Broek |
 |---|---|
 
-## 2.1. Gemeinsame Erklärung zu den Bilateralen Abkommen zwischen den Mitgliedstaaten der Europäischen Union und der Schweiz
+## Gemeinsame Erklärung zu den Bilateralen Abkommen zwischen den Mitgliedstaaten der Europäischen Union und der Schweiz
 
 Die Europäische Gemeinschaft und die Schweiz erkennen an, dass die Bestimmungen der bilateralen Abkommen zwischen den Mitgliedstaaten der Europäischen Union und der Schweiz unbeschadet und unter Vorbehalt der Verpflichtungen aus der Mitgliedschaft der Vertragsparteien in der Europäischen Union und in der Welthandelsorganisation gelten.
 
 Im Übrigen versteht es sich, dass die Bestimmungen dieser Abkommen nur dann Geltung behalten, wenn sie mit dem Gemeinschaftsrecht, einschliesslich der von der Gemeinschaft geschlossenen internationalen Übereinkommen, vereinbar sind.
 
-## 2.2. Gemeinsame Erklärung über die zolltarifliche Einreihung von Pulver von Gemüsen und Pulver von Früchten
+## Gemeinsame Erklärung über die zolltarifliche Einreihung von Pulver von Gemüsen und Pulver von Früchten
 
 Zur Sicherstellung und Erhaltung des Wertes der von der Gemeinschaft der Schweiz eingeräumten Zollzugeständnisse für bestimmte Pulver von Gemüsen und Pulver von Früchten gemäss Anhang 2 des Abkommens über den Handel mit landwirtschaftlichen Erzeugnissen kommen die Zollbehörden der Parteien überein, die Überarbeitung der zolltariflichen Einreihung der Pulver von Gemüsen und der Pulver von Früchten unter Berücksichtigung der bei der Anwendung der Zollzugeständnisse gesammelten Erfahrungen zu prüfen.
 
-## 2.3. Gemeinsame Erklärung zum Fleischsektor
+## Gemeinsame Erklärung zum Fleischsektor
 
 Ab 1. Juli 1999 eröffnet die Gemeinschaft unter Berücksichtigung der BSE-Krise und der von bestimmten Mitgliedstaaten gegenüber Ausfuhren aus der Schweiz ergriffenen Massnahmen ausnahmsweise ein autonomes Jahreszollkontingent von 700 Tonnen/netto getrocknetem Rindfleisch zum Wertzollsatz und unter Befreiung vom spezifischen Zoll, das bis zu einem Jahr nach Inkrafttreten des Abkommens gültig ist. Die Lage wird überprüft, wenn die Einfuhrbeschränkungen bestimmter Mitgliedstaaten gegenüber der Schweiz bis zu diesem Zeitpunkt nicht aufgehoben sind.
 
@@ -12468,11 +12133,11 @@ Im Gegenzug wird die Schweiz im selben Zeitraum ihre Zugeständnisse von 480 Ton
 
 Es gelten die Ursprungsregeln der nichtpräferentiellen Regelung.
 
-## 2.4. Gemeinsame Erklärung zur Verwaltung der Zollkontingente für den Fleischsektor durch die Schweiz
+## Gemeinsame Erklärung zur Verwaltung der Zollkontingente für den Fleischsektor durch die Schweiz
 
 Die Europäische Gemeinschaft und die Schweiz erklären ihre Absicht, insbesondere unter Berücksichtigung der WTO-Bestimmungen gemeinsam das Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente für den Fleischsektor zu überprüfen, um ein Verfahren zu erzielen, das weniger Handelshemmnisse mit sich bringt.
 
-## 2.5. Gemeinsame Erklärung zur Durchführung des Anhangs 4 betreffend Pflanzenschutz
+## Gemeinsame Erklärung zur Durchführung des Anhangs 4 betreffend Pflanzenschutz
 
 Die Schweiz und die Europäische Gemeinschaft, im Folgenden «die Parteien» genannt, verpflichten sich, Anhang 4 zum Bereich der Pflanzengesundheit so schnell wie möglich umzusetzen. Die Umsetzung dieses Anhangs 4 vollzieht sich für die in Anlage A dieser Erklärung genannten Pflanzen, Pflanzenerzeugnisse und anderen Gegenstände im Zuge der Angleichung der schweizerischen Rechtsvorschriften an die in Anlage B dieser Erklärung aufgeführten Rechtsvorschriften der Europäischen Gemeinschaft nach einem Verfahren, das auf die Einbeziehung der Pflanzen, Pflanzenerzeugnisse und anderen Gegenstände in die Anlage 1 des Anhangs 4 bzw. der Rechtsvorschriften der beiden Parteien in die Anlage 2 des genannten Anhangs abzielt. Dieses Verfahren dient ferner der Ergänzung der Anlagen 3 und 4 des genannten Anhangs auf der Grundlage der Anlagen C und D dieser Erklärung für die Gemeinschaft einerseits und auf der Grundlage der einschlägigen Bestimmungen für die Schweiz andererseits.
 
@@ -12496,7 +12161,7 @@ Anlage A
 
 *Humulus lupulus* L.
 
-*Prunus* L[^92]
+*Prunus* L[^91]
 
 #### 1.2 Teile von Pflanzen, ausgenommen Früchte und Samen, jedoch einschliesslich lebendem Blütenstaub zur Bestäubung
 
@@ -13043,11 +12708,11 @@ Bestimmungen der Europäischen Gemeinschaft:
 - – Richtlinie 95/41/EG der Kommission vom 19. Juli 1995 zur Änderung der Richtlinie 77/93/EWG des Rates über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
 - – Richtlinie 98/17/EG der Kommission vom 11. März 1998 zur Änderung der Richtlinie 92/76/EWG zur Anerkennung von gemeinschaftlichen Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken (Text von Bedeutung für den EWR).
 
-## Gemeinsame Erklärung betreffend den Verschnitt von Weinbauerzeugnissen mit Ursprung in der Gemeinschaft, die in schweizerischem Gebiet vermarktet werden
+### Gemeinsame Erklärung betreffend den Verschnitt von Weinbauerzeugnissen mit Ursprung in der Gemeinschaft, die in schweizerischem Gebiet vermarktet werden
 
 Gemäss Artikel 4 Absatz 1 in Verbindung mit Anlage 1 Buchstabe A des Anhangs 7 ist der Verschnitt von Weinbauerzeugnissen mit Ursprung in der Gemeinschaft miteinander oder mit Erzeugnissen anderen Ursprungs im Gebiet der Schweiz nur unter den Bedingungen zulässig, die in den in Anlage 1 genannten einschlägigen gemeinschaftlichen Rechtsvorschriften oder – in Ermangelung solcher Vorschriften – in den Rechtsvorschriften der Mitgliedstaaten gemäss Anlage 1 festgelegt sind. Die Bestimmungen von Artikel 371 der schweizerischen Lebensmittelverordnung vom 1. März 1995 finden daher auf diese Erzeugnisse keine Anwendung.
 
-## Gemeinsame Erklärung zu den Rechtsvorschriften für Spirituosen und aromatisierte weinhaltige Getränke
+### Gemeinsame Erklärung zu den Rechtsvorschriften für Spirituosen und aromatisierte weinhaltige Getränke
 
 In dem Wunsch, günstige Voraussetzungen für die Erleichterung und Förderung des Handels mit Spirituosen und aromatisierten weinhaltigen Getränken zu schaffen und zu diesem Zweck die technischen Hemmnisse im Handel mit diesen Getränken zu beseitigen, kommen die Parteien wie folgt überein:
 
@@ -13055,29 +12720,29 @@ Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die ent
 
 Sobald die Schweiz Rechtsvorschriften erlassen hat, die von beiden Parteien als den Rechtsvorschriften der Gemeinschaft gleichwertig angesehen werden, leiten die Gemeinschaft und die Schweiz die Verfahren ein, um in das Abkommen über die Landwirtschaft einen Anhang aufzunehmen, der die gegenseitige Anerkennung der jeweiligen Rechtsvorschriften für Spirituosen und aromatisierte weinhaltige Getränke vorsieht.
 
-## Gemeinsame Erklärung zum Schutz der geographischen Angaben und der Ursprungsbezeichnungen von landwirtschaftlichen Erzeugnissen und Lebensmitteln
+### Gemeinsame Erklärung zum Schutz der geographischen Angaben und der Ursprungsbezeichnungen von landwirtschaftlichen Erzeugnissen und Lebensmitteln
 
 Die Europäische Gemeinschaft und die Schweiz (im folgenden Parteien genannt) stimmen darin überein, dass der gegenseitige Schutz der geschützten Ursprungsbezeichnungen (g. U.) und der geschützten geographischen Angaben (g. g. A.) ein wichtiges Element der Liberalisierung des Handels mit landwirtschaftlichen Erzeugnissen und Lebensmitteln zwischen den beiden Parteien darstellt. Die Einbeziehung der entsprechenden Bestimmungen in das bilaterale Agrarabkommen ist eine notwendige Ergänzung zum Anhang 7 des Abkommens betreffend Handel mit Weinbauerzeugnissen, insbesondere zum Titel II, der den gegenseitigen Schutz der Bezeichnungen dieser Erzeugnisse vorsieht, sowie zum Anhang 8 des Abkommens über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im Sektor Spirituosen und aromatisierte weinhaltige Getränke.
 
 Die Parteien tragen dafür Sorge, dass die Bestimmungen zum gegenseitigen Schutz der geschützten Ursprungsbezeichnungen und der geschützten geographischen Angaben sowohl in Bezug auf die Bestimmungen über die Eintragung der geschützten Ursprungsbezeichnungen und der geschützten geographischen Angaben als auch in Bezug auf die Kontrollregelungen auf der Grundlage gleichwertiger Rechtsvorschriften in das Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen einbezogen werden. Beide Parteien kommen dieser Verpflichtung innerhalb einer angemessenen Frist nach, frühestens jedoch, wenn das Verfahren nach Artikel 17 der Verordnung (EWG) Nr. 2081/92 des Rates für die Gemeinschaft in ihrer jetzigen Zusammensetzung abgeschlossen ist. In der Zwischenzeit unterrichten sich die Parteien – unter Beachtung der rechtlichen Einschränkungen – gegenseitig über den Fortgang ihrer diesbezüglichen Arbeiten.
 
-## Gemeinsame Erklärung zum Anhang 11 betreffend veterinärhygienische und tierzüchterische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen
+### Gemeinsame Erklärung zum Anhang 11 betreffend veterinärhygienische und tierzüchterische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen
 
 Um eine geeignete Lösung zu finden, verfolgt die Kommission in Zusammenarbeit mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandelsorganisation keine Verfahren gegen die Gemeinschaft oder ihre Mitgliedstaaten einzuleiten.
 
-## Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
+### Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären, dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung des Protokolls 2 des Freihandelsabkommens von 1972 und der Beteiligung der Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Forschung, Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
 
-## Erklärung der Europäischen Gemeinschaft zu den «Käsefondue» genannten Zubereitungen
+### Erklärung der Europäischen Gemeinschaft zu den «Käsefondue» genannten Zubereitungen
 
 Die Europäische Gemeinschaft erklärt sich bereit, im Rahmen der Anpassung des Protokolls Nr. 2 des Freihandelsabkommens von 1972 die Liste der Käsesorten zu überprüfen, die für die «Käsefondue» genannten Zubereitungen verwendet werden.
 
-## Erklärung der Schweiz zu Grappa
+### Erklärung der Schweiz zu Grappa
 
 Die Schweiz erklärt, dass sie sich verpflichtet, die von der Gemeinschaft festgelegte Begriffsbestimmung für die Bezeichnung «Grappa» (Tresterbrand oder Trester) gemäss Artikel 1 Absatz 4 Buchstabe f der Verordnung (EWG) Nr. 1576/89 des Rates vom 29. Mai 1989 zu beachten.
 
-## Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform
+### Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform
 
 Die Schweiz erklärt, dass sie gegenwärtig nicht über besondere Rechtsvorschriften betreffend die Haltungsform und die Bezeichnung von Geflügel verfügt.
 
@@ -13087,7 +12752,7 @@ Die Schweiz erklärt, dass sie über einschlägige Rechtsvorschriften insbesonde
 
 Die Schweiz erklärt, dass die bestehenden Rechtsvorschriften in einer Weise angewandt werden, die eine angemessene und objektive Information des Konsumenten sicherstellt, um zu gewährleisten, dass Geflügel mit Ursprung in der Schweiz und solches mit Ursprung in der Gemeinschaft in lauterem Wettbewerb miteinander stehen. Die Schweiz trägt insbesondere dafür Sorge, dass die Verwendung von falschen oder irreführenden Angaben für den Konsumenten hinsichtlich der Art der Erzeugnisse, der Art der Haltung und der Bezeichnung des in der Schweiz in den Verkehr gebrachten Geflügels verhindert wird.
 
-## Erklärung zur Teilnahme der Schweiz an den Ausschüssen
+### Erklärung zur Teilnahme der Schweiz an den Ausschüssen
 
 Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden Fragen als Beobachter an den Sitzungen folgender Ausschüsse und Sachverständigengruppen teilnehmen:
 
@@ -13098,9 +12763,9 @@ Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 des EWR-Abkommens[^93] konsultieren.
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 des EWR-Abkommens[^92] konsultieren.
 
-# 3. Schlussakte zur Änderung vom 23. Dezember 2008<sup>[^94]</sup>
+# Schlussakte zur Änderung vom 23. Dezember 2008<sup>[^93]</sup>
 
 Die Bevollmächtigten <br>der Europäischen Gemeinschaft
 
@@ -13121,11 +12786,11 @@ Geschehen zu Paris am 23. Dezember zweitausendacht
 | Für die <br>Schweizerische Eidgenossenschaft: Hans Wyss | Für die Europäische Gemeinschaft: Paul Van Geldorp |
 |---|---|
 
-## 3.1. Erklärung der Schweiz zur Einfuhr von Fleisch von Tieren, bei denen Hormone zur Leistungsförderung eingesetzt wurden
+## Erklärung der Schweiz zur Einfuhr von Fleisch von Tieren, bei denen Hormone zur Leistungsförderung eingesetzt wurden
 
 Die Schweiz erklärt, dass sie der endgültigen Entscheidung der Welthandelsorganisation (WTO) in Bezug auf die Möglichkeit, die Einfuhr von Fleisch, das unter Verwendung von Hormonen zur Leistungsförderung bei Tieren erzeugt wurde, zu verbieten, gebührend Rechnung tragen wird und dass sie daher ihre Vorschriften über die Einfuhr von Fleisch aus Ländern, in denen die Verwendung von Hormonen zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich gegebenenfalls den Gemeinschaftsregeln in diesem Bereich anschliessen wird.
 
-# 4. Schlussakte zur Änderung vom 14. Mai 2009<sup>[^95]</sup>
+# Schlussakte zur Änderung vom 14. Mai 2009<sup>[^94]</sup>
 
 Die Bevollmächtigten <br>der Schweizerischen Eidgenossenschaft
 
@@ -13147,11 +12812,11 @@ haben die folgenden Erklärungen zur Kenntnis genommen, die dieser Schlussakte b
 | Für die <br>Schweizerische Eidgenossenschaft: Jacques de Watteville | Für die Europäische Gemeinschaft: Milena Vicenová |
 |---|---|
 
-## 4.1. Gemeinsame Erklärung <br>zur Aktualisierung der Anhänge 7 und 8 des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
+## Gemeinsame Erklärung <br>zur Aktualisierung der Anhänge 7 und 8 des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
 
 Angesichts der Fortentwicklung der Rechtsvorschriften der Vertragsparteien seit der Ausarbeitung und Annahme des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen verpflichten sich die Vertragsparteien, die Aktualisierung des Anhangs 7 über den Handel mit Weinbauerzeugnissen einerseits und des Anhangs 8 über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im Sektor Spirituosen und aromatisierte weinhaltige Getränke andererseits nach den in dem Abkommen vorgesehenen Verfahren rasch voranzutreiben; dadurch soll insbesondere der Fortentwicklung des gemeinschaftlichen Besitzstands infolge der Annahme der Verordnung (EG) Nr. 479/2008 vom 29. April 2008 über die gemeinsame Marktorganisation für Wein (ABl. L 148 vom 6.6.2008, S. 1) und der Verordnung (EG) Nr. 110/2008 vom 15. Januar 2008 zur Begriffsbestimmung, Bezeichnung, Aufmachung und Etikettierung von Spirituosen sowie zum Schutz geografischer Angaben für Spirituosen (ABl. L 39 vom 13.2.2008, S. 16) durch das Europäische Parlament und den Rat der Europäischen Union Rechnung getragen werden.
 
-## 4.2. Erklärung der Gemeinschaft <br>zu den Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente
+## Erklärung der Gemeinschaft <br>zu den Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente
 
 Das am 1. Juni 2002 in Kraft getretene Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (nachstehend «das Abkommen» genannt) eröffnet unter anderem Zollkontingente, um den Handel mit landwirtschaftlichen Erzeugnissen zwischen den Vertragsparteien zu erleichtern. In der «Gemeinsamen Erklärung zur Verwaltung der schweizerischen Zollkontingente für den Fleischsektor durch die Schweiz», die dem Abkommen beigefügt ist, haben die Parteien ihre Absicht erklärt, gemeinsam das Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente für den Fleischsektor zu überprüfen, um ein Verfahren zu erzielen, das weniger Handelshemmnisse mit sich bringt. Eine solche Überprüfung hat seit 2002 jedoch nicht stattgefunden.
 
@@ -13159,7 +12824,7 @@ Die Frage der Verwaltung im Wege von Ausschreibungen, wie sie von der Schweiz pr
 
 Die Gemeinschaft ist erfreut über die Aufnahme bilateraler Verhandlungen im Hinblick auf die vollständige Liberalisierung des bilateralen Handels mit landwirtschaftlichen Erzeugnissen und Lebensmitteln. Die Liberalisierung des Handels wird letztendlich zu einer Lösung dieser Frage führen. Angesichts der voraussichtlichen Dauer dieser Verhandlungen und der für die Umsetzung der Ergebnisse erforderlichen Zeit beantragt die Gemeinschaft jedoch, dass die Verfahren zur Verwaltung der Zollkontingente der Schweiz einstweilen angepasst werden, um Handelshemmnisse zu begrenzen.
 
-# 5. Schlussakte zur Änderung vom 17. Mai 2011[^96]
+# Schlussakte zur Änderung vom 17. Mai 2011[^95]
 
 Die Bevollmächtigten<br>der Schweizerischen Eidgenossenschaft
 
@@ -13174,7 +12839,7 @@ die am 17. Mai 2011 in Brüssel zur Unterzeichnung des Abkommens zwischen der Eu
 | Für die <br>Schweizerische Eidgenossenschaft: Johann N. Schneider-Ammann | Für die Europäsche Union: Sánder Fazekas<br>Dacian Ciolos |
 |---|---|
 
-## 5.1. Gemeinsame Erklärung<br>über gleich lautende Bezeichnungen
+## Gemeinsame Erklärung<br>über gleich lautende Bezeichnungen
 
 Die Parteien erkennen an, dass die Verfahren im Zusammenhang mit den Anträgen auf die Eintragung von g.A., die vor der Unterzeichnung der Absichtserklärung vom 11. Dezember 2009 eingegangen sind, aufgrund der jeweiligen Rechtsvorschriften der Parteien ungeachtet der Bestimmungen dieses Abkommens, insbesondere Anhang 12 Artikel 7, weitergeführt werden können.
 
@@ -13223,7 +12888,7 @@ Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel
 [^39]: Heute: des WBF (siehe AS 2012 3631).
 [^40]: Jeder Verweis auf einen Rechtsakt ist – sofern nicht anders angegeben – als Verweis auf die vor dem 31. Juli 2010 zuletzt geänderte Fassung des betreffenden Rechtsakts zu verstehen.
 [^41]: Die Anerkennung basiert bezüglich der Feldbesichtigung der Samenträgerbestände und der Saatgutkontrollen auf der Entscheidung 2003/17/EG des Rates (ABl. L 8 vom 14.1.2003, S. 10) sowie bezüglich der Kontrolle der Sortenerhaltungszüchtung auf der Entscheidung 2005/834/EG des Rates (ABl. L 312 vom 29.11.2005, S. 41). Für Norwegen gilt das Abkommen über den Europäischen Wirtschaftsraum.
-[^42]: SR 0.632.20 Anhang 1.C
+[^42]: SR 0.632.20 Anhang 1C
 [^43]: ABl. L 193 vom 24.7.2009, S. 60–139
 [^44]: SR 910.1
 [^45]: AS 1984 1317
@@ -13252,7 +12917,7 @@ Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel
 [^68]: Eingefügt durch Art. 1 Ziff. 1 des Abk. zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 4919, 2010 65).
 [^69]: Fassung gemäss Art. 1 Ziff. 2 des Abk. zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 4919, 2010 65).
 [^70]: Fassung gemäss Art. 1 Ziff. 3 des Abk. zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 4919, 2010 65).
-[^71]: SR 0.632.20 Anhang 1 A.4
+[^71]: SR 0.632.20 Anhang 1A.4
 [^72]: Fassung gemäss Art. 1 Ziff. 4 des Abk. zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 4919, 2010 65).
 [^73]: Entscheidung 2002/106/EG der Kommission vom 1. Februar 2002 zur Genehmigung eines Diagnosehandbuchs mit Diagnosemethoden, Probenahmeverfahren und Kriterien für die Auswertung von Laboruntersuchungen zur Bestätigung der Klassischen Schweinepest (ABl. L 39 vom 9.2.2002, S. 71).
 [^74]: Entscheidung 2003/422/EG der Kommission vom 26. Mai 2003 zur Genehmigung eines Diagnosehandbuchs für die Afrikanische Schweinepest (ABl. L 143 vom 11.6.2003, S. 35).
@@ -13271,10 +12936,9 @@ Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel
 [^87]: Durchführungsverordnung (EU) 2015/1375 der Kommission vom 10. August 2015 mit spezifischen Vorschriften für die amtlichen Fleischuntersuchungen auf Trichinen (ABl. L 212 vom 11.8.2015, S. 7).
 [^88]: Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmassnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125 vom 23.5.1996, S. 10).
 [^89]: SR 0.632.20
-[^90]: Gemäss Art. 2 des Beschlusses Nr. 1/2020 steht der Schutz der weiteren Verwendung dieser Bezeichnung zur Benennung und Aufmachung bestimmter vergleichbarer Erzeugnisse nicht schweizerischen Ursprungs im Gebiet der Union während einer Übergangszeit von zwei Jahren nach Inkrafttreten dieses Beschlusses nicht entgegen.
-[^91]: Die Modalitäten für die Verwendung der g.g.A. Gruyère sind in den Erwägungsgründen 8 und 9 der Durchführungsverordnung (EU) Nr. 110/2013 der Kommission vom 6. Februar 2013 zur Eintragung einer Bezeichnung in das Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geografischen Angaben [Gruyère (g.g.A.] (ABl. L 36 vom 7.2.2013, S. 1) beschrieben.
-[^92]: Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
-[^93]: BBl 1992 IV 668
-[^94]: Eingefügt durch das Abk. zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 4919, 2010 65).
-[^95]: Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-[^96]: Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011 (AS 2011 5149).
+[^90]: Die Modalitäten für die Verwendung der g. g. A. Gruyère sind in den Erwägungsgründen 8 und 9 der Durchführungsverordnung (EU) Nr. 110/2013 der Kommission vom 6. Februar 2013 zur Eintragung einer Bezeichnung in das Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geografischen Angaben [Gruyère (g. g. A.] (ABl. L 36 vom 7.2.2013, S. 1) beschrieben.
+[^91]: Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
+[^92]: BBl 1992 IV 668
+[^93]: Eingefügt durch das Abk. zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 4919, 2010 65).
+[^94]: Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
+[^95]: Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011 (AS 2011 5149).
