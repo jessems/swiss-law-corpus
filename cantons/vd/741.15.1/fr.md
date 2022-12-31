@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/223512/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 13.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 17.10.2023
 
 RÈGLEMENT
 741.15.1
@@ -58,19 +58,26 @@ remises ou rabais sur les émoluments dus.
 
 Art. 3
 
-Encaissement
+Encaissement 3
 
 1 Les émoluments sont encaissés en général sur facture.
 2 Le délai de paiement des factures est de 30 jours.
-3 Les émoluments peuvent, dans des cas particuliers, être réclamés d'avance, comptant ou contre-
+3 Les émoluments peuvent être réclamés d'avance, comptant ou contre-remboursement lorsque le
 
-remboursement.
+compte du client ou de la cliente présente des arriérés ou que le client ou la cliente a son domicile à
+l'étranger.
+4 Les émoluments pour les plaques à court terme, les plaques provisoires et les plaques d'exportation
+
+sont réclamés au comptant au moment de la prestation.
 
 Art. 4
 
-Frais
+Frais 3
 
-1 Des frais sont prélevés pour les rappels.
+1 Le premier rappel, en cas de retard de paiement d'un émolument, est sans frais. Les frais de deuxième
+
+rappel sont fixés à CHF 25.00.
+
 2 Les frais postaux, de publication dans la FAO ou liés à des remboursements peuvent être mis à la
 
 charge de l'administré.
@@ -115,13 +122,19 @@ Etablissement d'un permis de conduire international : CHF 30.00
 
 Art. 6
 
-Divers
+Divers 3
 
 1 Les prestations suivantes sont facturées :
 
 a.
 
+3
+
 Délivrance d'une autorisation de conduire : CHF 25.00
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+2
 
 b.
 
@@ -139,18 +152,16 @@ e.
 
 Décision refusant des dérogations à l'OAC : CHF 200.00
 
-2
-
 f.
 
-Examen de la demande d'échange d'un permis de conduire étranger lorsqu'une course de contrôle
+Traitement de la demande d'échange d'un permis de conduire étranger lorsqu'une course de contrôle
 est prescrite : CHF 50.00
 
 Section II
 Art. 7
 
 Examens
-Examens théoriques
+Examens théoriques 3
 
 1 Les émoluments pour les examens théoriques sont :
 
@@ -164,11 +175,11 @@ Examen individuel : CHF 190.00
 
 c.
 
-Module complémentaire pour les catégories C et D : CHF 50.00
+Examen complémentaire pour les catégories C et D : CHF 50.00
 
 d.
 
-Module OACP pour les catégories C, D et sous-catégories C1 et D1 : CHF 60.00
+Examen complémentaire OACP pour les catégories 95C et 95D : CHF 60.00
 
 e.
 
@@ -214,6 +225,12 @@ Catégories B, C et E, à l'heure : CHF 200.00
 
 4 L'autorisation de passer un examen dans un autre canton est facturée : CHF 30.00
 
+3
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+3
+
 Art. 8a
 
 Test psychotechnique d'aptitude à la conduite 2
@@ -221,12 +238,6 @@ Test psychotechnique d'aptitude à la conduite 2
 1 L'émolument pour le test d'aptitude à la conduite réalisé par le service après trois échecs à l'examen
 
 pratique est facturé: CHF 180.00.
-
-2
-
-Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
-
-3
 
 Art. 9
 
@@ -413,7 +424,7 @@ Permis
 
 Art. 15
 
-Permis de circulation, de navigation et de cyclomoteurs
+Permis de circulation, de navigation et de cyclomoteurs 3
 
 1 Les émoluments pour les permis de circulation sont :
 
@@ -457,8 +468,7 @@ de circulation : CHF 5.00
 
 d.
 
-Délivrance d'une vignette suite au renouvellement annuel de la taxe, à apposer sur la plaque de
-contrôle : CHF 5.00
+Délivrance d'une vignette relative à la taxe annuelle, à apposer sur la plaque de contrôle : CHF 5.00
 
 e.
 
@@ -479,6 +489,9 @@ les véhicules destinés à l'exportation
 1 Les émoluments pour les permis de circulation à court terme, établis sur la base de la durée des
 
 permis (sans l'assurance RC) sont :
+
+3
+
 a.
 
 Pour 24 heures : CHF 75.00
@@ -490,6 +503,8 @@ Pour 48 heures : CHF 80.00
 c.
 
 Pour 72 heures : CHF 90.00
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 
 6
 
@@ -533,18 +548,18 @@ Examen des qualifications professionnelles: CHF 160.00.
 
 Art. 18
 
-Permis divers et autorisations
+Permis divers et autorisations 3
 
 1 Les émoluments pour les prestations suivantes sont :
 
 a.
 
-Etablissement d'une autorisation individuelle pour un véhicule de remplacement, valable 30 jours :
-CHF 60.00
+Établissement d'un permis de circulation pour un véhicule de remplacement, valable 30 jours : CHF
+60.00
 
 b.
 
-Etablissement d'une autorisation générale pour véhicule de remplacement appelé à remplacer un
+Établissement d'un permis de circulation pour véhicule(s) de remplacement appelé(s) à remplacer un
 groupe de 10 véhicules légers ou cinq véhicules lourds, pour une période d'une année : CHF 350.00
 
 c.
@@ -560,11 +575,12 @@ Section II
 Art. 19
 
 Plaques d'immatriculation
-Plaques
+Plaques 3
 
 1 Les émoluments pour la remise ou l'échange de plaques sont :
 
 2
+3
 
 a.
 
@@ -579,13 +595,18 @@ c.
 
 Une plaque adhésive pour les bateaux : CHF 30.00
 
+Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+7
+
 d.
 
 Une plaque pour cyclomoteur : CHF 20.00
 
-Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
+e.
 
-7
+Une plaque (rouge) pour porte-charges arrière : CHF 30.00
 
 2 En cas de commande urgente (livraison dans les 5 à 10 jours), un émolument supplémentaire de
 
@@ -640,25 +661,26 @@ Section III
 Art. 22
 
 Contrôles techniques
-Principes
+Principes 3
 
-1 Les émoluments pour les contrôles techniques des véhicules routiers sont fixés dans l'Annexe I,
+1 Les émoluments pour les contrôles techniques et pour les validations de modifications techniques
 
-chiffre 1, du présent règlement.
+des véhicules routiers sont fixés dans l'Annexe I, chiffre 1, du présent règlement.
 
-2 Les émoluments pour les contrôles techniques des bateaux de plaisance et de sport sont fixés dans
+2 Les émoluments pour les contrôles techniques et pour les validations de modifications techniques
 
-l'Annexe I, chiffre 2, du présent règlement.
-
-3 Les émoluments pour les contrôles techniques des autres types de bateaux sont fixés selon le coût
-
-horaire.
-
+des bateaux de plaisance et de sport sont fixés dans l'Annexe I, chiffre 2, du présent règlement.
 2
+3
 
 Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 
 8
+
+3 Les émoluments pour les contrôles techniques et pour les validations de modifications techniques
+
+des autres types de bateaux sont fixés selon le coût horaire.
 
 Art. 23
 
@@ -810,12 +832,15 @@ provenance de l'étranger, en ce qui concerne le trajet sur le territoire canton
 
 Art. 29
 
-Autres autorisations spéciales
+Autres autorisations spéciales 3
 
 1 Les émoluments pour les véhicules dépourvus de plaques (conformément à l'article 33 de
 
 l'ordonnance sur l'assurance des véhicules ; OAV[E] ) ou les véhicules en charge (conformément aux
 art. 73, al. 4 et 77, al. 2 OCR[D] ) sont :
+
+3
+
 a.
 
 Première autorisation, valable 1 année civile, y compris visite de l'entreprise et détermination du
@@ -825,12 +850,13 @@ b.
 
 Autorisation annuelle : CHF 140.00
 
-2 Les émoluments pour l'utilisation industrielle d'un véhicule agricole (conformément à l'art. 90 OCR) ou
-
-pour l'utilisation particulière d'autres types de véhicules (cortège, train touristique, etc.) sont :
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 
 10
 
+2 Les émoluments pour l'utilisation industrielle d'un véhicule agricole (conformément à l'art. 90 OCR) ou
+
+pour l'utilisation particulière d'autres types de véhicules (cortège, train touristique, etc.) sont :
 a.
 
 Autorisation unique (1 jour, 1 course) : CHF 60.00
@@ -839,9 +865,7 @@ b.
 
 Autorisation saisonnière : CHF 100.00
 
-3 L'émolument pour l'autorisation annuelle de remorquage de containers, sur un parcours déterminé,
-
-par véhicule tracteur, est de : CHF 140.00
+3 ...
 
 [D] Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
 [E] Ordonnance du 20.11.1959 sur l'assurance des véhicules (RS 741.31)
@@ -918,12 +942,11 @@ d.
 
 Etablissement de l'autorisation, par mécanicien contrôleur : CHF 10.00
 
+11
+
 2 Les émoluments liés aux autorisations pour les contrôles du freinage en charge des véhicules lourds
 
 immatriculés sont :
-
-11
-
 a.
 
 Etablissement de la première autorisation, y compris visite : CHF 320.00
@@ -1035,22 +1058,22 @@ CHF 20.00
 
 Art. 36
 
-Renseignements, envoi de dossier
+Renseignements, envoi de dossier 3
 
 1 Les émoluments en lien avec les renseignements ou l'envoi de dossier sont :
 
 a.
 
-Renseignement sur l'identité d'un détenteur d'une plaque de contrôle ou sur son assurance :
-CHF 20.00
+Renseignement sur l'identité d'une personne détentrice d'une plaque de contrôle, si celle-ci ne s'est
+pas opposée à la divulgation des données, ou sur son assurance : CHF 20.00
 
 b.
 
-Renseignements tirés des registres du service, aux personnes autorisées : CHF 25.00
+Renseignement, tiré des registres du SAN, aux personnes autorisées : CHF 50.00
 
 c.
 
-Envoi d'une copie d'un dossier en cours de procédure : CHF 30.00
+Envoi ou remise d'une copie d'un dossier en cours de procédure : CHF 20.00
 
 2 Les autres renseignements qui nécessitent un travail complexe sont facturés au coût horaire.
 
@@ -1090,6 +1113,10 @@ Abrogation
 
 navigation est abrogé.
 
+3
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
 13
 
 Art. 39
@@ -1100,12 +1127,23 @@ Entrée en vigueur
 
 entre en vigueur le 1er janvier 2017.
 
-Annexes
+Annexes 3
 1. Annexes
+
+3
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 
 14
 
 Annexes
+
+1. VEHICULES ROUTIERS
+A = contrôle subséquent (art. 33 de l’ordonnance concernant les exigences techniques requises pour les véhicules
+routiers, OETV), 1ère immatriculation avec contrôle d’identification (art. 30 al. 1 bis OETV), contrôle en cas de
+modification technique, contrôle de véhicule dépourvus de plaques (art. 33 de l’ordonnance sur l’assurance des
+véhicules, OAV)
+B = 1ère immatriculation avec contrôle de fonctionnement (art. 30 al. 1 OETV)
 
 B
 
@@ -1137,7 +1175,7 @@ sellette
 
 1)
 
-Catégorie O1 (poids total ≤ 750 kg)
+Catégorie O1 (poids total 750 kg)
 
 27.-
 
@@ -1190,7 +1228,7 @@ dans un centre
 Machine de travail
 > 45 km/h
 
-Poids total ≤ 3'500 kg
+Poids total  3'500 kg
 
 65.-
 
@@ -1206,7 +1244,7 @@ Poids total > 3'500 kg4)
 
 1)
 
-Poids total ≤ 3'500 kg
+Poids total  3'500 kg
 
 60.-
 
@@ -1222,7 +1260,7 @@ Poids total > 3'500 kg4)
 
 1)
 
-Véhicule automobile agricole, tracteur industriel ≤ 45
+Véhicule automobile agricole, tracteur industriel  45
 km/h, chariot à moteur, chariot de travail et monoaxe
 
 80.-
@@ -1240,7 +1278,7 @@ spécial, d’un poids total > 3'500 kg4)
 
 320.-
 
-Camion ≤ 45 km/h
+Camion 45 km/h
 
 160.-
 
@@ -1260,8 +1298,8 @@ Camion ≤ 45 km/h
 
 320.-
 
-Remorque d’un poids total ≤ 3'500 kg, de travail, agricole
-ou industrielle limitée ≤ 45 km/h
+Remorque d’un poids total 3'500 kg, de travail, agricole
+ou industrielle limitée 45 km/h
 
 60.-
 
@@ -1270,7 +1308,7 @@ ou industrielle limitée ≤ 45 km/h
 160.-
 
 Remorque d’un poids total > 3'500 kg, de travail <
-60km/h4), agricole ou industrielle limitée ≤ 45 km/h
+60km/h4), agricole ou industrielle limitée 45 km/h
 
 80.-
 
@@ -1303,25 +1341,19 @@ Remorque
 > 3'500
 kg
 
-≤ 3'500
+3'500
 kg
 
 A
 
 Véhicule de travail, véhicule agricole ou
 véhicule de transport dont la vitesse maximale est
-limitée, contrôlé hors d’un centre (contrôle
+limitée, contrôlé hors d’ un centre (contrôle
 itinérant)
 
 Voiture
 automobile
 
-1. VEHICULES ROUTIERS
-A = contrôle subséquent (art. 33 de l’ordonnance concernant les exigences techniques requises pour les
-véhicules routiers, OETV), 1ère immatriculation avec contrôle d’identification (art. 30 al. 1 bis OETV),
-contrôle en cas de modification technique, contrôle de véhicule dépourvus de plaques (art. 33 de l’ordonnance
-sur l’assurance des véhicules, OAV)
-B = 1ère immatriculation avec contrôle de fonctionnement (art. 30 al. 1 OETV)
 C = 1ère immatriculation avec contrôle approfondi (art. 31 OETV)
 
 Remorque de travail
@@ -1331,7 +1363,7 @@ Machine de travail
 < 45 km/h
 
 Poids total
-≤ 3'500 kg
+ 3'500 kg
 Poids total
 > 3'500 kg
 
@@ -1342,8 +1374,9 @@ Contrôle technique complémentaire « retour partiel », 50% de l’émolument 
 franc inférieur), sauf pour « motocycle, tricycle à moteur, véhicule assimilé, remorque ou
 cyclomoteur », où l’émolument sera adapté au temps nécessaire
 
-Modification technique ou équipement complémentaire : émolument de la colonne A, fixé en fonction du genre
-de véhicule concerné et du nombre de périodes nécessaires (selon directives internes du service)
+Modification technique, équipement complémentaire, changement d'usage ou de genre et divers : émolument de
+la colonne A, fixé en fonction du genre de véhicule concerné et du nombre de périodes nécessaires (selon
+directives internes du service)
 Contrôle technique des véhicules particuliers ou de plusieurs véhicules lors d’une visite d’entreprise : coût
 horaire
 1)
@@ -1365,6 +1398,29 @@ tout
 
 Nombre de
 moteurs
+Aucun
+
+< 600 cm
+
+1
+
+2
+
+Aucun
+ 600 cm
+< 1000 cm
+
+1
+
+2
+
+Aucun
+
+ 1000 cm
+
+1
+
+2
 
 Matière
 
@@ -1442,29 +1498,6 @@ Autres
 
 140.-
 
-Aucun
-
-< 600 cm
-
-1
-
-2
-
-Aucun
-≥ 600 cm
-< 1000 cm
-
-1
-
-2
-
-Aucun
-
-≥ 1000 cm
-
-1
-
-2
 Contrôle technique complémentaire « retour complet », 100% de l’émolument correspondant
 Contrôle technique complémentaire « retour partiel », 50% de l’émolument correspondant (arrondi au
 franc inférieur)
