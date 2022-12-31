@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II E/2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/193951/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7249"
 format: "pdf"
 ---
 
 II E/2
 Gemeindegesetz
-Vom 3. Mai 1992 (Stand 1. Juli 2018)
+Vom 3. Mai 1992 (Stand 1. Januar 2023)
 
 Die Landsgemeinde,
 gestützt auf die Artikel 115–134 und 145 der Kantonsverfassung1), *
@@ -118,7 +118,7 @@ Die Gemeinden können durch die Gemeindeordnung ein Gemeindeparlament einführen
 des Gemeinderates zur vorläufigen oder endgültigen Erledigung übertragen.
 2
 Die Gemeindeordnung regelt die Bestellung, die Befugnisse, die Kompetenzaufteilung zwischen den Gemeindeorganen und das Verfahren des
-Gemeindeparlaments. Sie kann von diesem Gesetz abweichende Regelungen treffen, soweit dies durch diese Organisationsform bedingt ist. Subsidiär gilt die Landratsverordnung1) sinngemäss.
+Gemeindeparlaments. Sie kann von diesem Gesetz abweichende Regelungen treffen, soweit dies durch diese Organisationsform bedingt ist. Subsidiär gilt die Landratsverordnung2) sinngemäss.
 3
 Für die Wahlen in das Gemeindeparlament können die Gemeinden Wahlkreise bilden. *
 1
@@ -134,7 +134,7 @@ Bei Kirchgemeinden sowie bei Grenzänderungen genügt die Genehmigung
 durch den Landrat.
 1
 
-1)
+2)
 
 2
 
@@ -147,7 +147,7 @@ Verfahren.
 
 Art. 9 *
 
-……
+…
 
 Art. 10
 
@@ -155,12 +155,12 @@ Wirkung einer Vereinigung oder Aufteilung
 
 Die durch Vereinigung entstehende Gemeinde tritt in die Rechtsverhältnisse der bisherigen Gemeinden ein. Die Vereinbarung über die Vereinigung bestimmt den Namen und das Wappen der neuen Gemeinde. *
 2
-…… *
+…*
 3
 Die Vereinbarung über die Vereinigung kann vorsehen, dass die Mitglieder
 der Vorsteherschaften der bisherigen Gemeinden bis zum Ablauf der Amtsdauer gesamthaft die Vorsteherschaft der neuen Gemeinde bilden.
 4
-…… *
+…*
 5
 Nach einer Vereinigung müssen die Vorschriften der zusammengeschlossenen Gemeinden längstens innert vier Jahren ab Rechtskraft des Zusammenschlusses vereinheitlicht werden. Die früheren Vorschriften bleiben bis
 zu ihrer Vereinheitlichung in Kraft, soweit sie nicht der Vereinbarung über die
@@ -229,13 +229,16 @@ Die öffentlich-rechtlichen Korporationen organisieren sich selbst nach demokrat
 5
 Die öffentlich-rechtlichen Korporationen verwalten und nutzen ihre Güter
 selbstständig und berücksichtigen dabei die allgemeinen Gemeindeinteressen.
+6
+Ihre Rechnungslegung richtet sich nach Artikel 957 Absätze 2 und 3 Obligationenrecht3). Die Bestimmungen des Finanzhaushaltsrechts sind nicht
+anwendbar. *
 1
 
 2. Gemeindearten
 Art. 15–19 *
 Art. 20
 
-……
+…
 
 Geltung des Gesetzes für die Kirchgemeinden
 
@@ -247,21 +250,26 @@ a.
 Wo nach diesem Gesetz die Genehmigung oder Zustimmung einer
 kantonalen Instanz nötig ist, können die kirchlichen Vorschriften
 vorsehen, dass vorgängig kantonale kirchliche Instanzen mitwirken.
-b.
+1
+
+3)
+
+4
+
+SR 220
+
+II E/2
 Der Regierungsrat kann eine Aufsicht gegenüber Kirchgemeinden
 nur ausüben, wenn die kantonalen Kircheninstanzen diese nicht
 wahrnehmen oder wenn das staatliche Recht in schwerwiegender
 Weise verletzt wird.
-1
-
-4
-
-II E/2
 Der Rechtsschutz gegenüber den Kirchgemeinden richtet sich
-nach den Kirchenverfassungen1) und dem Verwaltungsrechtspflegegesetz2).
+nach den Kirchenverfassungen4) und dem Verwaltungsrechtspflegegesetz5).
 Die Landeskirchen können im Übrigen in Einzelfragen abweichende Bestimmungen erlassen, sofern die Rechtsstellung der Stimmberechtigten, die Funktionen der Gemeindebehörden und die
 Rechtsstellung der Gemeindebediensteten nicht beeinträchtigt
 werden.
+
+b.
 
 c.
 d.
@@ -271,7 +279,7 @@ d.
 Art. 21–25 *
 Art. 26
 
-……
+…
 
 Information der Öffentlichkeit
 
@@ -284,10 +292,7 @@ die Hauptanliegen von antragstellenden Stimmberechtigten;
 c.
 die finanziellen Auswirkungen der Geschäfte von erheblicher Tragweite.
 2
-Die Vorsteherschaft orientiert die Öffentlichkeit zudem regelmässig oder
-bei Bedarf über die für die Gemeindeeinwohner wichtigen Beschlüsse und
-Vorhaben der Behörden sowie über andere, für die Gemeinde wesentliche
-Vorkommnisse.
+…*
 1
 
 Art. 27
@@ -299,8 +304,8 @@ Zwischen den einzelnen Teilen einer Vorlage muss ein sachlicher Zusammenhang bes
 1
 2
 
-1)
-2)
+4)
+5)
 
 GS IV A/1
 GS III G/1
@@ -371,19 +376,19 @@ II E/2
 f. *
 g.
 
-……
+…
 in den Kirchgemeinden, die Vorsteherschaft, den Pfarrer oder die
 Pfarrerin sowie weitere kirchliche Bedienstete, soweit die kirchlichen Vorschriften dies vorsehen.
 
 Art. 31 *
 
-……
+…
 
 Art. 32
 
 Wahlvorschläge
 
-…… *
+…*
 Bei der Wahl von Angestellten sowie Pfarrerinnen und Pfarrern, die durch
 die Stimmberechtigten erfolgt, sind die von der Vorsteherschaft als wahlfähig erklärten Bewerbungen in die Wahl zu nehmen, wobei die Vorsteherschaft eine Wahlempfehlung abgeben kann. *
 1
@@ -396,7 +401,7 @@ Wählbarkeit
 Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind als Mitglieder von Gemeindebehörden oder als Behördenmitglieder oder Delegierte für
 Zweckverbände wählbar. *
 2–3
-…… *
+…*
 4
 In beratende Kommissionen ohne Entscheidungs- oder Aufsichtsbefugnisse können auch nicht stimmberechtigte Personen gewählt werden.
 1
@@ -422,7 +427,7 @@ dem Inhaber eines solchen so nah verwandt ist, dass ein Ausschlussgrund
 aus Verwandtschaft (Abs. 3) gegeben ist.
 5
 Schliessen gleichzeitig gewählte Personen einander aus, so wird diejenige
-als gewählt erklärt, die am meisten Stimmen erhalten hat. Bei Stimmen gleichheit entscheidet das Los. Niemand darf ein weiteres Amt antreten,
+als gewählt erklärt, die am meisten Stimmen erhalten hat. Bei Stimmengleichheit entscheidet das Los. Niemand darf ein weiteres Amt antreten,
 wenn er unvereinbare Amtspflichten übernehmen müsste.
 1
 
@@ -459,7 +464,7 @@ mehr zurückgenommen werden kann.
 
 Art. 37–38 *
 
-……
+…
 
 3.5. Obligatorische Abstimmungen
 Art. 39
@@ -579,7 +584,7 @@ jedes Geschäft, das aufgrund der Gesetzgebung oder eines
 Gemeindevertrags oder durch Beschluss der Vorsteherschaft den
 Stimmberechtigten vorgelegt wird.
 3
-…… *
+…*
 1
 2
 
@@ -607,7 +612,7 @@ Dringliche Beschlüsse der Vorsteherschaft
 In dringlichen Fällen kann die Vorsteherschaft, wenn alle anwesenden Mitglieder zustimmen, oder das Gemeindeparlament mit absoluter Mehrheit
 ausnahmsweise einen Beschluss anstelle der Stimmberechtigten fassen.
 2
-…… *
+…*
 3
 Mindestens 100 Stimmberechtigte, in Kirchgemeinden mindestens ein
 Zehntel der stimmberechtigten Konfessionsangehörigen, können innert
@@ -656,7 +661,7 @@ Eingaben und Petitionen
 
 Jede Person ist berechtigt, an die Gemeindebehörden Eingaben oder Petitionen (Gesuche) zu richten.
 2
-…… *
+…*
 1
 
 4. Durchführung der Gemeindeversammlung
@@ -693,7 +698,7 @@ der Regierungsrat es anordnet.
 Art. 49–51 *
 Art. 52 *
 
-……
+…
 
 Vorgängige Einreichung von Abänderungsanträgen zu Vorlagen
 
@@ -729,12 +734,12 @@ Leitung und Ordnung
 Der Präsident oder die Präsidentin der Vorsteherschaft leitet die Gemeindeversammlung. Im Verhinderungsfall oder im Fall einer Ausstandspflicht
 gilt Artikel 92 über die Stellvertretung.
 2–4
-…… *
+…*
 1
 
 Art. 55 *
 
-……
+…
 
 Art. 56
 
@@ -830,7 +835,7 @@ Art. 61
 
 Erläuterung des Abstimmungsverfahrens
 
-…… *
+…*
 Einwände gegen die Abstimmungsart sind vor Beginn der Abstimmung anzumelden; die Gemeindeversammlung entscheidet darüber.
 3
 Ist eine Abstimmungsfrage teilbar, so kann jeder Stimmberechtigte Teilung
@@ -843,7 +848,7 @@ Art. 62
 Abstimmung über Anträge auf Nichteintreten, Rückweisung und
 Verschiebung
 
-…… *
+…*
 Wird Rückweisung oder Verschiebung beschlossen, so geht das Geschäft
 an die Vorsteherschaft zurück. Bei Rückweisung muss diese das Geschäft
 neu begutachten, bei Verschiebung nur, soweit zusätzliche Gesichtspunkte
@@ -853,7 +858,7 @@ geprüft werden müssen.
 
 Art. 63 *
 
-……
+…
 
 Art. 64
 
@@ -915,7 +920,7 @@ zuerst über diese und danach über den bereinigten Voranschlag zu beschliessen.
 
 Art. 68 *
 
-……
+…
 
 Art. 69
 
@@ -927,7 +932,7 @@ anderes ausdrücklich bestimmt ist.
 
 Art. 70 *
 
-……
+…
 
 4.5. Rechtsschutz
 Art. 71
@@ -978,12 +983,12 @@ Art. 74
 
 Rücktritt vom Behördenamt *
 
-…… *
+…*
 3
 Ein Behördenmitglied soll während der Amtsdauer nur mit einer Ankündigung von mindestens drei Monaten zurücktreten, es sei denn, dass ihm die
 weitere Tätigkeit im Amt nicht mehr zugemutet werden kann.
 4
-…… *
+…*
 1–2
 
 Art. 75
@@ -1008,35 +1013,27 @@ II E/2
 sind Akten anzulegen.
 4
 
-Art. 76
+Art. 76 *
 
-Aufbewahrung, Archivierung
-
-Protokolle und wichtige Akten sind geordnet aufzubewahren und durch
-angemessene technische und organisatorische Massnahmen vor Zerstörung, Verlust oder unerlaubter Kenntnisnahme zu schützen.
-2
-Sie sind längstens nach zehn Jahren, nachdem sie nicht mehr regelmässig
-benötigt wurden, geordnet und gesichert zu archivieren.
-3
-Der Regierungsrat kann Richtlinien über die Aufbewahrung und Archivierung der Gemeindeakten erlassen.
-1
+…
 
 Art. 77
 
 Amtsgeheimnis
 
 Die Behördenmitglieder, die öffentlichen Bediensteten und die mit öffentlichen Aufgaben betrauten privaten Personen sind zur Verschwiegenheit über
-amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheimzuhalten sind. *
+amtliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein
+überwiegendes öffentliches oder privates Interesse gemäss Gesetz über die
+Information der Öffentlichkeit, den Datenschutz und das Archivwesen6) besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht. *
 2
-Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das
-Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen,
-über Angelegenheiten der Sozialhilfe, des Kindes- und Erwachsenenschutzwesens und der Gesundheitspflege sowie über Straf- oder Disziplinarverfahren. *
+…*
 3
 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus
 dem Amt bestehen.
 4
 Besondere Bestimmungen dieses Gesetzes, des übrigen kantonalen oder
-des eidgenössischen Rechts, die ausnahmsweise von der Pflicht zur Amtsverschwiegenheit entbinden und zur Herausgabe von Amtsakten ermächtigen, bleiben vorbehalten.
+des eidgenössischen Rechts, die von der Geheimhaltungspflicht entbinden
+und zur Herausgabe von amtlichen Dokumenten ermächtigen, bleiben vorbehalten. *
 1
 
 Art. 78
@@ -1052,21 +1049,22 @@ Art. 79
 
 Haftung für Schaden
 
-Die Haftung der Gemeinden, Zweckverbände und Korporationen für Schaden, den Amtsinhaber Dritten verursachen, richtet sich nach dem Staatshaftungsgesetz1).
-1
-
-1)
-
-18
-
-GS II F/2
-
-II E/2
+Die Haftung der Gemeinden, Zweckverbände und Korporationen für Schaden, den Amtsinhaber Dritten verursachen, richtet sich nach dem Staatshaftungsgesetz7).
+2
 Die Gemeinden, Zweckverbände und Korporationen können nach dem
 Staatshaftungsgesetz auf Amtsinhaber, die vorsätzlich oder grobfahrlässig
 gehandelt haben, Rückgriff nehmen.
-2
+1
 
+6)
+7)
+
+GS I F/1
+GS II F/2
+
+18
+
+II E/2
 Art. 80 *
 
 Geschenke und andere Vorteile
@@ -1087,8 +1085,7 @@ b.
 vorsätzlich oder fahrlässig ausser Amt oder Dienst sich so verhalten, dass dies mit dem Amt oder dem Dienst offensichtlich nicht
 vereinbar ist.
 2
-Als Disziplinarstrafen kommen zur Anwendung: der schriftliche Verweis,
-eine Geldbusse bis 5000 Franken, die Kürzung oder Aufhebung der ordentlichen Besoldungserhöhung, die Versetzung ins provisorische Dienstverhältnis oder in eine niedrigere Besoldungsklasse, die vorübergehende Einstellung im Dienst bis zu drei Monaten, die Androhung der Entlassung sowie die
+Als Disziplinarstrafen kommen zur Anwendung: der schriftliche Verweis, eine Geldbusse bis 5000 Franken, die Kürzung oder Aufhebung der ordentlichen Besoldungserhöhung, die Versetzung ins provisorische Dienstverhältnis oder in eine niedrigere Besoldungsklasse, die vorübergehende Einstellung im Dienst bis zu drei Monaten, die Androhung der Entlassung sowie die
 Entlassung aus dem Amt oder dem Dienst.
 3
 Die einzelnen Disziplinarmassnahmen können miteinander verbunden werden.
@@ -1106,9 +1103,6 @@ Die Massnahmen bei Verletzung von Dienstpflichten durch Angestellte
 richten sich nach Artikel 114a. *
 1
 
-19
-
-II E/2
 Art. 82
 
 Strafrechtliche Massnahmen bei Verletzung von Amts- und
@@ -1117,6 +1111,9 @@ Dienstpflichten
 Für strafrechtliche Massnahmen gelten die Artikel 312-322 des Schweizerischen Strafgesetzbuches.
 1
 
+19
+
+II E/2
 5.2. Vorsteherschaft
 Art. 83
 
@@ -1149,7 +1146,6 @@ Art. 85
 Kollegialsystem
 
 Die Vorsteherschaft ist eine Kollegialbehörde.
-2
 Die Mitglieder achten die Vertraulichkeit der Beratungen.
 3
 Möchte ein Mitglied gegenüber den Stimmberechtigten eine abweichende
@@ -1164,6 +1160,7 @@ den Mitgliedern, Ausschüssen oder Kommissionen oder einzelnen
 Verwaltungsstellen Geschäfte von untergeordneter Bedeutung zur
 selbstständigen Erledigung übertragen.
 1
+2
 
 Art. 86
 
@@ -1172,24 +1169,23 @@ Rechtssetzungs-, Vertrags- und Planungsbefugnisse
 Die Vorsteherschaft ist zuständig für:
 a.
 den Entwurf der Gemeindeordnung und der Gesetze der Gemeinde;
+b.
+den Erlass von Vollzugsverordnungen und Verwaltungsanweisungen;
+c.
+den Erlass von Vorschriften, zu dem sie durch die Gemeindeordnung oder durch Beschluss der Stimmberechtigten im Einzelfall
+ermächtigt worden ist (Art. 39 Abs. 2) oder die von besonderer
+Dringlichkeit sind;
 1
 
 20
 
 II E/2
-b.
-c.
-
 d.
 e.
 
 f
 Art. 87
 
-den Erlass von Vollzugsverordnungen und Verwaltungsanweisungen;
-den Erlass von Vorschriften, zu dem sie durch die Gemeindeordnung oder durch Beschluss der Stimmberechtigten im Einzelfall
-ermächtigt worden ist (Art. 39 Abs. 2) oder die von besonderer
-Dringlichkeit sind;
 den Entwurf von Vereinbarungen und Verträgen der Körperschaft
 mit andern Körperschaften;
 Abschluss, Änderung oder Kündigung von Verträgen, soweit:
@@ -1228,12 +1224,9 @@ Verwaltungsvermögen in Finanzvermögen;
 k.
 den Entscheid über die Aufnahme von Krediten;
 l. *
-……
+…
 1
 
-21
-
-II E/2
 Art. 88
 
 Weitere Sachbefugnisse
@@ -1242,7 +1235,11 @@ Der Vorsteherschaft obliegt im Weiteren:
 a. *
 Erlasse, Beschlüsse, Verträge oder Urteile durch Anordnungen
 oder durch Weisungen an die Verwaltung zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
-b.
+1
+
+21
+
+II E/2
 die Verwaltung, die Anstalten und Betriebe der Gemeinde oder
 des Zweckverbandes zu organisieren, zu führen und zu beaufsichtigen;
 c. *
@@ -1275,7 +1272,7 @@ wurden oder die sonst wahrgenommen werden müssen.
 Dem Gemeinderat obliegt zudem, für öffentliche Ruhe und Ordnung auf
 dem Gemeindegebiet zu sorgen und bei einer ernsten, unmittelbaren und offensichtlichen Gefährdung und im Falle eines Notstandes die gebotenen
 Massnahmen zu ergreifen. *
-1
+b.
 
 Art. 89
 
@@ -1283,21 +1280,21 @@ Zwangs- und Strafbefugnisse
 
 Die Vorsteherschaft kann, um die Entscheide der Stimmberechtigten und
 ihre eigenen Entscheide durchzusetzen, nach den Artikeln 127-131 Verwaltungsrechtspflegegesetz Zwangsmittel einsetzen.
+2
+Der Gemeinderat kann die kommunalen Kontrollorgane hinsichtlich der
+Übertretungstatbestände des Gemeinderechts ermächtigen, im Einverständnis mit der fehlbaren Person auf der Stelle eine Ordnungsbusse zu erheben.
+Er bestimmt die Übertretungen, die durch Ordnungsbussen zu ahnden sind,
+legt den Bussenbetrag fest und regelt das Verfahren. *
 1
 
 22
 
 II E/2
-Der Gemeinderat kann die kommunalen Kontrollorgane hinsichtlich der
-Übertretungstatbestände des Gemeinderechts ermächtigen, im Einverständnis mit der fehlbaren Person auf der Stelle eine Ordnungsbusse zu erheben.
-Er bestimmt die Übertretungen, die durch Ordnungsbussen zu ahnden sind,
-legt den Bussenbetrag fest und regelt das Verfahren. *
-3
 Anerkennt die betroffene Person die Widerhandlung nicht oder ist sie mit
 dem Ordnungsbussenverfahren nicht einverstanden, erfolgt Anzeige bei den
 Strafverfolgungsbehörden. Die Höchstgrenze der Ordnungsbussen beträgt
 1000 Franken. *
-2
+3
 
 Art. 90
 
@@ -1343,25 +1340,26 @@ Die Gemeindeordnung kann dem Präsidenten oder der Präsidentin eine
 selbstständige Ausgabenbefugnis einräumen.
 1
 
-23
-
-II E/2
 Art. 92
 
 Stellvertretung des Präsidenten oder der Präsidentin
 
 Werden die Mitglieder der Vorsteherschaft durch Urnenwahl bestimmt, so
-nimmt jenes Mitglied die Stellvertretung des Präsidenten oder der Präsidentin wahr, das mit den meisten Stimmen gewählt wurde. Werden die Mitglie der der Vorsteherschaft an der Gemeindeversammlung bestimmt, so wählt
+nimmt jenes Mitglied die Stellvertretung des Präsidenten oder der Präsidentin wahr, das mit den meisten Stimmen gewählt wurde. Werden die Mitglieder der Vorsteherschaft an der Gemeindeversammlung bestimmt, so wählt
 die Vorsteherschaft ihren Vizepräsidenten oder ihre Vizepräsidentin.
 2
 Der Vizepräsident oder die Vizepräsidentin vertritt im Verhinderungsfall
 oder im Fall einer Ausstandspflicht den Präsidenten oder die Präsidentin.
-3
+1
+
+23
+
+II E/2
 Ist auch der Vizepräsident oder die Vizepräsidentin an der Amtsführung
 verhindert, obliegt die Stellvertretung dem amtsältesten Mitglied der Vorsteherschaft.
 4
 Für einzelne Aufgabenbereiche kann die Vorsteherschaft besondere Stellvertretungen anordnen.
-1
+3
 
 5.3. Ausschüsse und Kommissionen *
 Art. 93
@@ -1392,18 +1390,18 @@ Stellung und Zusammensetzung
 
 Das Rechnungsprüfungsorgan der Gemeinde oder des Zweckverbandes
 ist die oberste Aufsichtsbehörde in Finanzfragen. Es dient den Stimmberechtigten bei Finanzbeschlüssen und bei der Oberaufsicht im Finanzbereich.
+2
+Als Rechnungsprüfungsorgan amtet die Rechnungsprüfungskommission,
+bestehend aus dem Präsidenten oder der Präsidentin und mindestens zwei
+Mitgliedern. Es können auch zwei oder mehr selbstständige Rechnungsrevisoren als Rechnungsprüfungsorgan gewählt werden, welche in der Körperschaft nicht stimmberechtigt sein müssen.
+3
+Das Rechnungsprüfungsorgan kann, wenn dies die Gemeindeordnung vorsieht, private Revisions- und Treuhandunternehmen oder Fachstellen der
+Finanzkontrolle von andern Körperschaften beiziehen.
 1
 
 24
 
 II E/2
-Als Rechnungsprüfungsorgan amtet die Rechnungsprüfungskommission,
-bestehend aus dem Präsidenten oder der Präsidentin und mindestens zwei
-Mitgliedern. Es können auch zwei oder mehr selbstständige Rechnungsrevisoren als Rechnungsprüfungsorgan gewählt werden, welche in der Körperschaft nicht stimmberechtigt sein müssen.
-3
-Das Rechnungsprüfungsorgan kann, wenn dies die Gemeindeordnung vorsieht, private Revisions- und Treuhandunternehmen oder Fachstellen der Finanzkontrolle von andern Körperschaften beiziehen.
-2
-
 Art. 96
 
 Aufgaben
@@ -1449,21 +1447,22 @@ Das Rechnungsprüfungsorgan arbeitet mit der kantonalen Finanzkontrolle
 zusammen, soweit diese im Bereiche der Gemeinden und der Zweckverbände eine Finanzaufsicht wahrnehmen muss.
 1
 
-25
-
-II E/2
 Art. 99a * Geschäftsprüfungskommission
 In den Gemeinden erfüllt grundsätzlich die Geschäftsprüfungskommission
 die Aufgaben des Rechnungsprüfungsorgans. Die Kirchgemeinden und
 Zweckverbände können eine abweichende Regelung treffen.
-2
+1
+
+25
+
+II E/2
 Der Geschäftsprüfungskommission obliegt zusätzlich die Prüfung der
 Rechtmässigkeit der Amtsführung der Gemeindebehörden und der Verwaltung, der Anträge des Gemeinderates über Voranschlag und Steuerfuss sowie von Geschäften mit direkter oder indirekter Kostenfolge, die in den Zuständigkeitsbereich der Stimmberechtigten fallen. Sie erstattet den Stimmberechtigten Bericht.
 3
 Die Gemeindeordnung kann die Rechnungsprüfungsaufgabe an externe
 Fachleute übertragen oder bestimmt die fachlichen Anforderungen an die
 Geschäftsprüfungskommission.
-1
+2
 
 5.5. Geschäftsordnung von Behörden und Kommissionen
 Art. 100
@@ -1517,16 +1516,12 @@ der Mitglieder von Kommissionen sowie der leitenden Bediensteten in Verwaltung, 
 
 Art. 104
 
-Publikation der Erlasse und Beschlüsse; Akteneinsicht
+Öffentlichkeit *
 
 Die Verhandlungen und Protokolle der Behörden und Kommissionen sind
 nicht öffentlich.
-2
-Behörden und Kommissionen veröffentlichen alle wichtigen Beschlüsse
-von allgemeinem Interesse, sofern nicht wesentliche öffentliche oder besonders schutzwürdige private Interessen entgegenstehen.
-3
-Wer in seinen schutzwürdigen Interessen berührt ist, kann einen Protokollauszug oder eine Aktenkopie verlangen, sofern nicht wesentliche öffentliche
-oder besonders schutzwürdige private Interessen entgegenstehen.
+2–3
+…*
 1
 
 5.6. Organisation der Verwaltung
@@ -1557,9 +1552,6 @@ Zweckverband beteiligt, erfüllt werden. Eine solche Beteiligung bedarf der
 Bewilligung des Regierungsrates.
 1
 
-27
-
-II E/2
 Art. 107
 
 Beratende Kommissionen
@@ -1569,6 +1561,9 @@ Kommissionen bestellt werden, welche die Vorsteherschaft bei der Rechtssetzung, 
 beraten.
 1
 
+27
+
+II E/2
 Art. 108
 
 Grundsätze der Organisation
@@ -1612,7 +1607,7 @@ Ihm oder ihr obliegt insbesondere:
 a.
 die Kasse und die Buchhaltung zu führen;
 b. *
-……
+…
 c.
 Forderungen einzutreiben;
 d.
@@ -1657,7 +1652,7 @@ begründen.
 
 Art. 112a–113 *
 
-……
+…
 
 Art. 114 * Publikation der Stellen
 Die Gemeinden und ihre Anstalten sowie die Zweckverbände schreiben zu
@@ -1725,7 +1720,7 @@ Art. 118
 
 Formelle Voraussetzungen
 
-Die Vereinbarung über eine Zusammenarbeit erfolgt durch öffentlich-rechtlichen Vertrag. Dieser legt namentlich den Zweck der Übereinkunft, die Or ganisation der Zusammenarbeit, die Beiträge und Abgeltungen, die Rechtsverhältnisse allfälliger Güter und die Kündigungs- und Auflösungsbedingungen fest.
+Die Vereinbarung über eine Zusammenarbeit erfolgt durch öffentlich-rechtlichen Vertrag. Dieser legt namentlich den Zweck der Übereinkunft, die Organisation der Zusammenarbeit, die Beiträge und Abgeltungen, die Rechtsverhältnisse allfälliger Güter und die Kündigungs- und Auflösungsbedingungen fest.
 2
 Privatrechtliche Verträge dürfen über administrative Hilfsgeschäfte, die
 Verwaltung von Finanzvermögen sowie über nicht hoheitlich handelnde, am
@@ -1863,7 +1858,7 @@ f.
 die Verwaltung, die Betriebe und die Anstalten des Verbandes.
 2
 Die Gründungsvereinbarung kann vorsehen, dass keine Delegiertenversammlung bestellt und dass an ihrer Stelle die Vorsteherschaft des Verbandes durch die Stimmberechtigten der Mitgliedgemeinden gewählt wird und
-auch die Befugnisse der Delegiertenversammlung nach Artikel 127 Buchstaben c–h wahrnimmt. In diesem Fall müssen auch die Mitglieder der Rech nungsprüfungskommission oder die Rechnungsrevisoren durch die Stimmberechtigten der Mitgliedgemeinden gewählt werden.
+auch die Befugnisse der Delegiertenversammlung nach Artikel 127 Buchstaben c–h wahrnimmt. In diesem Fall müssen auch die Mitglieder der Rechnungsprüfungskommission oder die Rechnungsrevisoren durch die Stimmberechtigten der Mitgliedgemeinden gewählt werden.
 1
 
 Art. 126
@@ -2091,7 +2086,7 @@ Umfang der Aufsicht
 
 Der Aufsicht des Kantons unterliegen die Beschlüsse der Stimmberechtigten und die gesamte Tätigkeit der Behörden und der Verwaltung der kommunalen Körperschaften, Anstalten und Betriebe.
 2
-…… *
+…*
 1
 
 Art. 140
@@ -2219,7 +2214,7 @@ und Wappen der zusammengelegten Gemeinde.
 Sie können an dieser Versammlung weitere Vorschriften erlassen.
 1
 
-Art. 147a * ……
+Art. 147a * …
 Art. 148 * Vorbereitung der Beschlussfassungen
 Die Vorbereitung der ausserordentlichen Versammlung einschliesslich der
 Erarbeitung der Vorlagen obliegt den Gemeindepräsidentinnen und Gemeindepräsidenten der zugehörigen bisherigen Gemeinden.
@@ -4110,6 +4105,96 @@ aufgehoben
 
 SBE 2017 25
 
+05.09.2021
+
+01.01.2023
+
+Art. 26 Abs. 2
+
+aufgehoben
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 76
+
+aufgehoben
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 77 Abs. 1
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 77 Abs. 2
+
+aufgehoben
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 77 Abs. 4
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 104
+
+Sachüberschrift geänd.
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 104 Abs. 2
+
+aufgehoben
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 104 Abs. 3
+
+aufgehoben
+
+SBE 2022 47
+
+01.05.2022
+
+01.01.2023
+
+Art. 14 Abs. 6
+
+eingefügt
+
+SBE 2022 30
+
 46
 
 II E/2
@@ -4375,6 +4460,16 @@ geändert
 
 SBE X/1 22
 
+Art. 14 Abs. 6
+
+01.05.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 30
+
 Art. 15
 
 04.05.2014
@@ -4485,16 +4580,6 @@ aufgehoben
 
 SBE 2014 40
 
-Art. 24
-
-07.05.2017
-
-01.01.2018
-
-aufgehoben
-
-SBE 2017 25
-
 47
 
 II E/2
@@ -4507,6 +4592,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 24
+
+07.05.2017
+
+01.01.2018
+
+aufgehoben
+
+SBE 2017 25
 
 Art. 24 Abs. 2
 
@@ -4557,6 +4652,16 @@ Art. 25
 aufgehoben
 
 SBE 2017 25
+
+Art. 26 Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 47
 
 Titel 3.2.
 
@@ -4898,6 +5003,19 @@ aufgehoben
 
 SBE 2017 25
 
+48
+
+II E/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 47
 
 06.05.2007
@@ -4917,19 +5035,6 @@ Art. 47
 totalrevidiert
 
 SBE X/7 497
-
-48
-
-II E/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 47 Abs. 2
 
@@ -5211,6 +5316,16 @@ aufgehoben
 
 SBE X/7 497
 
+Art. 76
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 47
+
 Art. 77 Abs. 1
 
 05.05.2002
@@ -5220,6 +5335,16 @@ Art. 77 Abs. 1
 geändert
 
 SBE VIII/4 258
+
+Art. 77 Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 77 Abs. 2
 
@@ -5240,6 +5365,26 @@ Art. 77 Abs. 2
 geändert
 
 SBE XII/4 282
+
+Art. 77 Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 47
+
+Art. 77 Abs. 4
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 80
 
@@ -5280,6 +5425,19 @@ Art. 81 Abs. 7
 eingefügt
 
 SBE VIII/4 258
+
+49
+
+II E/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 81 Abs. 7
 
@@ -5340,19 +5498,6 @@ Art. 87 Abs. 1, l.
 aufgehoben
 
 SBE X/7 497
-
-49
-
-II E/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 88 Abs. 1, a.
 
@@ -5524,6 +5669,36 @@ geändert
 
 SBE X/7 497
 
+Art. 104
+
+05.09.2021
+
+01.01.2023
+
+Sachüberschrift geänd.
+
+SBE 2022 47
+
+Art. 104 Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 47
+
+Art. 104 Abs. 3
+
+05.09.2021
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 47
+
 Art. 106
 
 04.05.2008
@@ -5674,6 +5849,19 @@ geändert
 
 SBE 2017 11
 
+50
+
+II E/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 114 Abs. 2
 
 01.05.2016
@@ -5763,19 +5951,6 @@ Titel 9.1.
 eingefügt
 
 SBE X/7 497
-
-50
-
-II E/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 147
 
