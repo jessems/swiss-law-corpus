@@ -1,272 +1,184 @@
 ---
 jurisdiction: "SH"
 number: "817.002"
-title: "Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen"
+title: "Vereinbarung betreffend das Interkantonale Labor"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/71925/de"
+version: "2023-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/817.002/versions/1647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14236"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.002
 
-Vereinbarung
-über eine gemeinsame Lebensmittelkontrolle
-der Kantone Appenzell Ausserrhoden,
-Appenzell Innerrhoden, Glarus und
-Schaffhausen
-vom 15. Dezember 2009
+Vereinbarung betreffend das Interkantonale Labor
 
-Die Regierungen der Kantone Appenzell Ausserrhoden, Appenzell
-Innerrhoden, Glarus und Schaffhausen,
-gestützt auf Art. 10 LKV 1), Art. 2 Abs. 2 LGV 2), Art. 2 Abs. 2 lit. b
-der Verordnung zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den
-Verkehr mit Giften 3) sowie Art. 5 EG LMG 4),
-vereinbaren:
+(IKLV)
 
-1. Abschnitt: Grundlagen
-Ziff. 1
-Die Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Gla- Zweck
-rus und Schaffhausen (Partnerkantone) vollziehen die gesetzlichen
-5)
-Bestimmungen über die Lebensmittelkontrolle gemeinsam.
-Ziff. 2
-Die Partnerkantone betreiben unter dem Namen "Interkantonales Interkantonales
-Labor", ergänzt mit einer Angabe der beteiligten Kantone und allen- Labor
-falls mit Bezeichnungen für Aufgabenbereiche, eine öffentlichrechtliche Anstalt ohne eigene Rechtspersönlichkeit (nachfolgend
-"Interkantonales Labor" genannt).
-2
-Für die Untersuchung von Lebensmittelproben und Gebrauchsgegenständen besteht ausschliesslich in Schaffhausen ein Labora1
+Vom 13.04.2022 (Stand 01.01.2023)
 
-Amtsblatt 2010, S. 669
-Schaffhauser Rechtsbuch 1997
+Die Regierungen der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden und Schaffhausen,
 
-1/2011
+gestützt auf Art. 10 der Verordnung über die Lebensmittelkontrolle vom 9. September 1996 (LKV)[^1], Art. 2 Abs. 2 der Verordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 3. Oktober 1995 (LGV)[^2], sowie Art. 4 des Gesetzes über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 10. Mai 2021 (EG LMG)[^3],
 
-1
+beschliessen:
 
-817.002
+# 1 Allgemeine Bestimmungen
 
-Gemeinsame Lebensmittelkontrolle AR, AI, GL, SH
+###### Art. 1 Name und Sitz
 
-torium. Das Interkantonale Labor betreibt eine Zweigstelle in Herisau und eine in Glarus.
+<sup>1</sup> Unter dem Namen «Interkantonales Labor» errichten die Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden und Schaffhausen (Partnerkantone) eine unselbständige öffentlich-rechtliche Anstalt mit Sitz und Laborbetrieb in Schaffhausen.
 
-Aufgaben
+<sup>2</sup> Das Interkantonale Labor betreibt mindestens eine Zweigstelle in einem weiteren Partnerkanton.
 
-Ziff. 3
-1
-Das Interkantonale Labor ist für den gemeinsamen Vollzug der
-Lebensmittelkontrolle zuständig. Es vollzieht zudem das Umweltrecht im Kanton Schaffhausen.
-2
-Die Regierungen der Partnerkantone können dem Interkantonalen
-Labor für ihre eigenen Gebiete weitere, sachverwandte Aufgaben
-zuweisen oder es von bestimmten Aufgaben entlasten. Ergeben
-sich daraus Änderungen von Globalbeiträgen oder Leistungsaufträgen von Partnerkantonen, so müssen diese zustimmen.
-3
-Die einzelnen Aufgaben gemäss Abs. 1 und 2 werden jährlich in
-einem Leistungsauftrag festgelegt.
+###### Art. 2 Zweck
 
-2. Abschnitt: Organisation
+<sup>1</sup> Das Interkantonale Labor vollzieht das eidgenössische Lebensmittel- und Gebrauchsgegenständerecht für die Partnerkantone, soweit der Vollzug der Kantonschemikerin oder dem Kantonschemiker obliegt (Lebensmittelkontrolle), sowie für den Kanton Schaffhausen das eidgenössische Umweltschutz-, Gewässerschutz- und Chemikalienrecht.
 
-Organe
+<sup>2</sup> Das Interkantonale Labor kann für die Partnerkantone weitere, sachverwandte Bereiche vollziehen. Ergeben sich daraus Änderungen der Globalbeiträge, so müssen die von der Änderung betroffenen Partnerkantone zustimmen.
 
-Aufsichtskommission
+<sup>3</sup> Die einzelnen Aufgaben werden jährlich in Leistungsaufträgen mit den Partnerkantonen festgelegt.
 
-2
+# 2 Organisation
 
-Ziff. 4
-Die Organe des Interkantonalen Labors sind:
-a) die Aufsichtskommission;
-b) die Kantonschemikerin oder der Kantonschemiker (Geschäftsleitung);
-c) die Revisionsstelle.
-Ziff. 5
-1
-Die Aufsichtskommission besteht aus den Vorsteherinnen und
-Vorstehern der für die Lebensmittelkontrolle zuständigen Departemente bzw. Direktionen. Sie konstituiert sich selbst.
-2
-Die Aufsichtskommission:
-a) genehmigt den jährlichen Leistungsauftrag, einschliesslich
-Budget;
-b) wählt die Geschäftsleitung;
-c) überwacht die Amtsführung der Geschäftsleitung und genehmigt deren Geschäftsbericht, einschliesslich Jahresrechnung;
-d) erlässt die notwendigen Reglemente zur Konkretisierung der
-vorliegenden Vereinbarung, namentlich in den Bereichen Personal und Finanzen.
-3
-Die Aufsichtskommission tritt mindestens einmal pro Jahr zusammen. Sie ist beschlussfähig, wenn mindestens drei der vier
+###### Art. 3 Organe
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Organe des Interkantonalen Labors sind:
 
-Gemeinsame Lebensmittelkontrolle AR, AI, GL, SH
+- a) die Aufsichtskommission
+- b) die Geschäftsleitung
+- c) die Revisionsstelle
 
-817.002
+###### Art. 4 Aufsichtskommission
 
-Mitglieder anwesend sind. Für Beschlüsse ist ein qualifiziertes
-Mehr erforderlich.
-Ziff. 6
-1
-Die Geschäftsleitung führt das Interkantonale Labor.
-Geschäftsleitung
-2
-Die Geschäftsleitung:
-a) ist für die Erfüllung des Leistungsauftrages sowie für die Einhaltung des Budgets verantwortlich;
-b) erstellt den Geschäftsbericht und erteilt der Aufsichtskommission auf Wunsch weitere Auskünfte;
-c) ist besorgt um eine optimale Nutzung der Räumlichkeiten und
-um die Instandhaltung der Einrichtungen;
-d) nimmt an den Sitzungen der Aufsichtskommission mit beratender Stimme teil;
-e) führt das Personal des Interkantonalen Labors.
-Ziff. 7
-1
-Revisionsstelle des Interkantonalen Labors ist die Finanzkontrolle Revisionsstelle
-des Kantons Schaffhausen. Die Aufsichtskommission kann ausnahmsweise eine weitere Revisionsstelle beiziehen.
-2
-Die Revisionsstelle prüft die Rechnung des Interkantonalen Labors. Sie erstattet der Aufsichtskommission Bericht.
+<sup>1</sup> Die Regierungen der Partnerkantone wählen je ein Mitglied aus ihrer Mitte in die Aufsichtskommission. Die Aufsichtskommission konstituiert sich selbst.
 
-3. Abschnitt: Personal und Betrieb
-Ziff. 8
-Die Mitarbeiterinnen und Mitarbeiter unterstehen dem Personal- Personal
-recht desjenigen Kantons, in dem der Schwerpunkt ihrer Tätigkeit
-liegt. Subsidiär gelten die Reglemente der Aufsichtskommission
-gemäss Ziff. 5 Abs. 2 lit. d.
-Ziff. 9
-1
-Das von der Aufsichtskommission bezeichnete Personal des In- Amtsterkantonalen Labors ist zur Vornahme von Amtshandlungen auf handlungen
-dem gesamten Gebiet der Partnerkantone befugt. Es wendet das
-Recht desjenigen Partnerkantons an, auf dessen Gebiet die entsprechende Amtshandlung stattfindet.
-2
-Der Rechtsschutz gegen Verfügungen des Interkantonalen Labors richtet sich nach dem Recht des Partnerkantons, auf dessen
+<sup>2</sup> Die Aufsichtskommission:
 
-Schaffhauser Rechtsbuch 1997
+- a) genehmigt den jährlichen Leistungsauftrag, einschliesslich Budget
+- b) wählt die Geschäftsleitung und bestimmt deren Vorsitz
+- c) überwacht die Geschäftsleitung
+- d) genehmigt den Geschäftsbericht, einschliesslich Jahresrechnung
+- e) wählt die Revisionsstelle
+- f) erlässt die notwendigen Reglemente zur Konkretisierung der vorliegenden Vereinbarung, namentlich in den Bereichen Organisation, Personal und Finanzen
 
-1/2011
+<sup>3</sup> Die Aufsichtskommission tritt mindestens einmal pro Jahr zusammen. Sie ist beschlussfähig, wenn alle drei Regierungsmitglieder oder ihre regierungsrätliche Stellvertretung anwesend sind. Für Beschlüsse ist Zustimmung durch zwei Regierungsvertretungen erforderlich. Die Wahlen nach Abs. 2 lit. b und e setzen Einstimmigkeit voraus.
 
-3
+###### Art. 5 Geschäftsleitung
 
-817.002
+<sup>1</sup> Die Geschäftsleitung führt das Interkantonale Labor.
 
-Gemeinsame Lebensmittelkontrolle AR, AI, GL, SH
+<sup>2</sup> Sie besteht aus mindestens zwei Mitgliedern. Die Kantonschemikerin / der Kantonschemiker ist Mitglied der Geschäftsleitung.
 
-Gebiet die der Verfügung zu Grunde liegende erste Amtshandlung
-vorgenommen wurde.
-3
-Die Haftung für Amtshandlungen richtet sich nach dem Recht
-desjenigen Partnerkantons, auf dessen Gebiet die schädigende
-Handlung oder Unterlassung stattgefunden hat.
+<sup>3</sup> Die Geschäftsleitung:
 
-Amtshilfe und
-Datenbearbeitung
+- a) ist für die Erfüllung des Leistungsauftrages sowie für die Einhaltung des Budgets verantwortlich
+- b) erstellt den Geschäftsbericht und erteilt der Aufsichtskommission auf Wunsch weitere Auskünfte
+- c) ist besorgt um eine optimale Nutzung der Räumlichkeiten und um die Instandhaltung der Einrichtungen
 
-Ziff. 10
-1
-Das Interkantonale Labor und die Behörden der Partnerkantone
-leisten sich gegenseitig Amtshilfe.
-2
-Die Datenbearbeitung durch das Interkantonale Labor richtet sich
-nach dem Recht am Ort der ersten Amtshandlung innerhalb der
-Partnerkantone.
+<sup>4</sup> Die vorsitzende Person der Geschäftsleitung:
 
-4. Abschnitt: Finanzierung
+- a) nimmt an den Sitzungen der Aufsichtskommission mit beratender Stimme teil
+- b) führt das Personal des Interkantonalen Labors
 
-Globalbeiträge
-der Partnerkantone
+###### Art. 6 Revisionsstelle
 
-4
+<sup>1</sup> Revisionsstelle des Interkantonalen Labors ist die Finanzkontrolle eines Partnerkantons oder ein qualifiziertes Revisionsunternehmen.
 
-Ziff. 11
-1
-Die zu erbringenden Leistungen werden von den vier Partnerkantonen durch je einen Globalbeitrag abgegolten.
-2
-Die Höhe der Globalbeiträge richtet sich nach den für den jeweiligen Partnerkanton zu erbringenden Leistungen. Bei der Festlegung
-werden ein Standortvorteil für den Untersuchungsstandort in
-Schaffhausen und die Höhe des Eigenkapitals des Interkantonalen
-Labors berücksichtigt.
-3
-Die Höhe der Globalbeiträge für die gemeinsame Lebensmittelkontrolle wird alljährlich im Rahmen der Budgetierung durch die
-Aufsichtskommission, die Höhe der Globalbeiträge für weitere Aufgaben durch den jeweils zuständigen Regierungsrat oder die zuständige Regierungsrätin vorgeschlagen.
-4
-Das Interkantonale Labor führt eine Jahresrechnung mit Bilanz,
-Erfolgs-, Investitions- und Geldflussrechnung. In der Bilanz wird ein
-Eigenkapital geführt, um Aufwandüberschüsse aufzufangen. Bei
-der Budgetierung wird ein Eigenkapital angestrebt, das 10 % der
-Globalbeiträge der Partnerkantone entspricht. In einem Finanzreglement gemäss Ziff. 5 Abs. 2 lit. d legt die Aufsichtskommission die
-Details fest.
-5
-Das Interkantonale Labor ist verantwortlich für den Unterhalt und
-die Instandhaltung der Einrichtungen und Installationen und stellt
-deren Finanzierung durch Einbezug in die Globalbeitragsrechnung
-sicher.
+<sup>2</sup> Die Revisionsstelle prüft die Rechnung des Interkantonalen Labors. Sie erstattet der Aufsichtskommission Bericht.
 
-Schaffhauser Rechtsbuch 1997
+# 3 Personal und Vollzug
 
-Gemeinsame Lebensmittelkontrolle AR, AI, GL, SH
+###### Art. 7 Personal
 
-817.002
+<sup>1</sup> Das Personal untersteht dem Personalrecht desjenigen Kantons, in dem der Schwerpunkt ihrer Tätigkeit liegt. Subsidiär gelten die Reglemente der Aufsichtskommission gemäss Art. 4 Abs. 2 lit. f.
 
-Ziff. 12
-1
-Das Interkantonale Labor erhebt für seine Tätigkeiten Gebühren. Gebühren
-Diese richten sich nach dem Recht desjenigen Partnerkantons, auf
-dessen Gebiet die gebührenpflichtige Amtshandlung stattfindet.
-2
-Für privatwirtschaftliche Dienstleistungen werden Marktpreise verlangt.
+###### Art. 8 Anwendbares kantonales Recht
 
-5. Abschnitt: Aufsicht und Haftung
-Ziff. 13
-Die Tätigkeit des Interkantonalen Labors untersteht den für die Aufsicht
-Oberaufsicht zuständigen parlamentarischen Kommissionen der
-Partnerkantone.
-Ziff. 14
-1
-Für die Verbindlichkeiten aus dem gemeinsamen Vollzug der Le- Haftung
-bensmittelkontrolle haften die Partnerkantone unbeschränkt und
-solidarisch. In den übrigen Aufgabenbereichen haftet derjenige
-Partnerkanton, in dem die fragliche Amtshandlung stattgefunden
-hat.
-2
-Im Innenverhältnis der Lebensmittelkontrolle werden die Verbindlichkeiten nach Massgabe der Einwohnerzahlen unter den Partnerkantonen aufgeteilt.
+<sup>1</sup> Das Interkantonale Labor, handelnd durch seine Organe und das Personal, wendet in Erfüllung der ihm übertragenen Vollzugsaufgaben das geltende Recht desjenigen Partnerkantons an, welches nach dem Territorialitätsprinzip zur Anwendung gelangt.
 
-6. Abschnitt: Schlussbestimmungen
-Ziff. 15
-1
-Diese Vereinbarung kann von jedem Partnerkanton bis Mitte ei- Kündigung
-nes Kalenderjahres auf Ende des übernächsten Jahres gekündigt
-werden. Die Vereinbarung wird durch die verbleibenden Partnerkantone weitergeführt.
-2
-Der austretende Partnerkanton hat Anrecht auf seinen Anteil am
-Eigenkapital des Interkantonalen Labors. Weitere Ansprüche auf
-Abgeltung bestehen nicht.
-3
-Der austretende Partnerkanton haftet für die vor seinem Austritt
-entstandenen Verbindlichkeiten des Interkantonalen Labors.
-Ziff. 16
-Diese Vereinbarung tritt am 1. Januar 2010 in Kraft.
+<sup>2</sup> Der Rechtsschutz gegen Rechts- und Realakte des Interkantonalen Labors richtet sich nach dem Recht des Partnerkantons, welches nach dem Territorialitätsprinzip zur Anwendung gelangt.
 
-Inkrafttreten
+<sup>3</sup> Die Haftung für Schädigung Dritter durch Organe oder das Personal in der Ausübung amtlicher Tätigkeit richtet sich nach dem Recht desjenigen Partnerkantons, welches nach dem Territorialitätsprinzip zur Anwendung gelangt.
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 9 Amtshilfe und Datenbearbeitung
 
-1/2011
+<sup>1</sup> Das Interkantonale Labor und die Behörden der Partnerkantone leisten sich gegenseitig Amtshilfe.
 
-5
+<sup>2</sup> Die Datenbearbeitung durch das Interkantonale Labor richtet sich nach dem Recht desjenigen Partnerkantons, welches nach dem Territorialitätsprinzip zur Anwendung gelangt.
 
-817.002
+# 4 Finanzhaushalt
 
-Gemeinsame Lebensmittelkontrolle AR, AI, GL, SH
+###### Art. 10 Rechnungslegung und Ertrags- / Aufwandüberschuss
 
-Aufhebungen
-bisheriger Vereinbarungen
+<sup>1</sup> Das Interkantonale Labor führt eine Jahresrechnung mit Bilanz, Erfolgs-, Geldfluss- und Investitionsrechnung sowie mit Anhang. Die Rechnungslegung für das Interkantonale Labor richtet sich nach HRM2.
 
-Ziff. 17
-Mit dem Inkrafttreten der vorliegenden Vereinbarung wird die Vereinbarung vom 12. Oktober 1999 über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen aufgehoben.
+<sup>2</sup> Allfällige Ertrags- oder Aufwandüberschüsse können über das entsprechende Eigenkapitalkonto verbucht werden. Für dieses wird eine Höhe angestrebt, die rund 10% der Globalbeiträge der Partnerkantone ausmacht.
 
-Fussnoten:
-1) Bereinigte Gesetzessammlung des Kantons Appenzell A.Rh.
-815.11.
-2) Gesetzessammlung des Kantons Appenzell I. Rh. 817.010.
-3) Gesetzessammlung des Kantons Glarus VIII/A/51/1.
-4) SHR 817.100.
-5) SR 817.0.
+<sup>3</sup> Die Aufsichtskommission regelt die Einzelheiten im Finanzreglement gemäss Art. 4 Abs. 2 lit. f.
 
-6
+###### Art. 11 Globalbeiträge der Partnerkantone
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die vom Interkantonalen Labor zu erbringenden Leistungen werden von den Partnerkantonen durch je einen Globalbeitrag abgegolten.
+
+<sup>2</sup> Die Höhe der Globalbeiträge richtet sich nach den für den jeweiligen Partnerkanton zu erbringenden Leistungen.
+
+<sup>3</sup> Bei der alljährlichen Erstellung des Budgets werden der Standortvorteil für den Untersuchungsstandort in Schaffhausen und die Höhe des Eigenkapitals berücksichtigt.
+
+<sup>4</sup> Das Interkantonale Labor stellt die Finanzierung von Erwerb, Instandhaltung, Unterhalt und Ersatz der Einrichtungen und Installationen durch Einbezug in das Budget und die Jahresrechnung sicher.
+
+###### Art. 12 Gebühren
+
+<sup>1</sup> Das Interkantonale Labor erhebt für seine Tätigkeiten Gebühren. Diese richten sich nach dem Recht desjenigen Partnerkantons, welches nach dem Territorialitätsprinzip zur Anwendung gelangt.
+
+<sup>2</sup> Für privatwirtschaftliche Dienstleistungen werden Marktpreise erhoben.
+
+# 5 Aufsicht und Haftung
+
+###### Art. 13 Aufsicht
+
+<sup>1</sup> Die Tätigkeit des Interkantonalen Labors untersteht den für die Oberaufsicht zuständigen parlamentarischen Kommissionen der Partnerkantone.
+
+###### Art. 14 Haftung
+
+<sup>1</sup> Für die Verbindlichkeiten aus dem gemeinsamen Vollzug des eidgenössischen Lebensmittel- und Gebrauchsgegenständerechts haften die Partnerkantone unbeschränkt und solidarisch. In den übrigen Aufgabenbereichen haftet derjenige Partnerkanton, für den die fragliche Amtshandlung ausgeübt worden ist.
+
+<sup>2</sup> Im Innenverhältnis der Lebensmittelkontrolle werden die Verbindlichkeiten nach Massgabe der Einwohnerzahlen unter den Partnerkantonen aufgeteilt.
+
+# 6 Schlussbestimmungen
+
+###### Art. 15 Kündigung
+
+<sup>1</sup> Diese Vereinbarung kann von jedem Partnerkanton bis Mitte eines Kalenderjahres auf Ende des übernächsten Jahres gekündigt werden. Die Vereinbarung wird durch die verbleibenden Partnerkantone weitergeführt.
+
+<sup>2</sup> Der austretende Partnerkanton hat Anrecht auf seinen Anteil am Eigenkapital des Interkantonalen Labors. Weitere Ansprüche auf Abgeltung bestehen nicht.
+
+<sup>3</sup> Der austretende Partnerkanton haftet für die vor seinem Austritt entstandenen Verbindlichkeiten des Interkantonalen Labors.
+
+###### Art. 16 Aufhebungen bisheriger Vereinbarungen
+
+<sup>1</sup> Mit dem Inkrafttreten der vorliegenden Vereinbarung wird die Vereinbarung vom 15. Dezember 2009 über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen aufgehoben.
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt am 1. Januar 2023 in Kraft.
+
+<sup>2</sup> Die Aufsichtskommission bringt die Vereinbarung dem Bund zur Kenntnis.
+
+Abl. 2022, S. 836
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.04.2022 | 01.01.2023 | Erlass | Erstfassung | Abl. 2022, S. 836 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.04.2022 | 01.01.2023 | Erstfassung | Abl. 2022, S. 836 |
+
+[^1]: SHR 817.100.
+[^2]: GS 817.010.
+[^3]: bGS 815.11.
