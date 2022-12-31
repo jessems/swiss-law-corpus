@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl)"
 short: "OEspl"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli esplosivi
 
 (OEspl)
 
-del 27 novembre 2000 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 27 novembre 2000 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -88,9 +88,9 @@ I requisiti di cui agli articoli 8–23 non sono applicabili alle materie giusta
 
 <sup>4</sup> Per i pezzi pirotecnici della categoria P3 è richiesta soltanto l’autorizzazione di fabbricazione e l’autorizzazione d’importazione. A essi non si applicano le altre prescrizioni sui pezzi pirotecnici.
 
-<sup>5</sup> L’Ufficio centrale Esplosivi e Pirotecnica (UCEP) può classificare, in determinati casi, un pezzo pirotecnico in un’altra categoria se ciò è necessario per motivi di ordine pubblico, pubblica sicurezza, incolumità delle persone o protezione ambientale.
+<sup>5</sup> L’Ufficio centrale Esplosivi (UCE)[^22] può classificare, in determinati casi, un pezzo pirotecnico in un’altra categoria se ciò è necessario per motivi di ordine pubblico, pubblica sicurezza, incolumità delle persone o protezione ambientale.
 
-###### Art. 7[^22] Fuochi d’artificio
+###### Art. 7[^23] Fuochi d’artificio
 
 <sup>1</sup> I fuochi d’artificio sono classificati dal fabbricante nelle categorie F1–F4 secondo i criteri di cui all’allegato 1 numero 2.
 
@@ -102,11 +102,11 @@ I requisiti di cui agli articoli 8–23 non sono applicabili alle materie giusta
 
 <sup>5</sup> I fuochi d’artificio della categoria F4 sono destinati unicamente a un uso professionale. Essi possono essere utilizzati esclusivamente da persone con conoscenze specialistiche. Non possono essere venduti nel commercio al dettaglio.
 
-<sup>6</sup> L’UCEP può classificare, in determinati casi, un fuoco d’artificio in un’altra categoria se ciò è necessario per motivi di ordine pubblico, pubblica sicurezza, incolumità delle persone o protezione ambientale.
+<sup>6</sup> L’UCE può classificare, in determinati casi, un fuoco d’artificio in un’altra categoria se ciò è necessario per motivi di ordine pubblico, pubblica sicurezza, incolumità delle persone o protezione ambientale.
 
-###### Art. 7a[^23] Obblighi
+###### Art. 7a[^24] Obblighi
 
-<sup>1</sup> Gli obblighi degli operatori economici sono disciplinati dagli articoli 5–8 e dagli allegati II e III, cui fanno riferimento, della direttiva 2014/28/UE[^24] nonché dagli articoli 8, 12 e 13 e dagli allegati I e II, cui fanno riferimento, della direttiva 2013/29/UE[^25], sempreché non derivino dalla presente ordinanza. L’UCEP svolge la funzione di autorità nazionale competente.
+<sup>1</sup> Gli obblighi degli operatori economici sono disciplinati dagli articoli 5–8 e dagli allegati II e III, cui fanno riferimento, della direttiva 2014/28/UE[^25] nonché dagli articoli 8, 12 e 13 e dagli allegati I e II, cui fanno riferimento, della direttiva 2013/29/UE[^26], sempreché non derivino dalla presente ordinanza. L’UCE svolge la funzione di autorità nazionale competente.
 
 <sup>2</sup> L’obbligo di apporre la marcatura CE non è applicabile. Le eventuali marcature CE già apposte possono essere mantenute sempreché siano conformi alle norme dell’UE.
 
@@ -121,51 +121,51 @@ Un importatore o un distributore è considerato un fabbricante ai sensi della pr
 
 ## Capitolo 1: Esplosivi
 
-###### Art. 8 Condizioni per la messa a disposizione sul mercato [^26]
+###### Art. 8 Condizioni per la messa a disposizione sul mercato [^27]
 
 <sup>1</sup>
 
-Gli esplosivi possono essere messi a disposizione sul mercato se:[^27]
+Gli esplosivi possono essere messi a disposizione sul mercato se:[^28]
 
-- a.[^28] sono conformi ai requisiti essenziali di sicurezza di cui all’allegato II della direttiva 2014/28/UE[^29];
+- a.[^29] sono conformi ai requisiti essenziali di sicurezza di cui all’allegato II della direttiva 2014/28/UE[^30];
 - b. sono conformi ai requisiti in materia d’identificazione e di tracciabilità di cui all’allegato 14;
-- c. adempiono le condizioni di cui agli articoli 18–23.[^30]
+- c. adempiono le condizioni di cui agli articoli 18–23.[^31]
 
 <sup>2</sup>
 
 Le disposizioni del presente capitolo non si applicano:
 
-- a.[^31] agli esplosivi utilizzati in quantità limitata a fini scientifici, di ricerca, di sviluppo o di prova;
-- b. a eccezione dell’articolo 19, agli esplosivi destinati a essere utilizzati dalla polizia;
-- c. [^32] ...
+- a.[^32] agli esplosivi utilizzati in quantità limitata a fini scientifici, di ricerca, di sviluppo o di prova;
+- b.[^33] a eccezione dell’articolo 19, agli esplosivi destinati a essere utilizzati dalla polizia, dall’esercito o dalle amministrazioni militari federali e cantonali o dalle loro regìe;
+- c. [^34] ...
 
-###### Art. 9[^33]
+###### Art. 9[^35]
 
-###### Art. 10[^34] Norme tecniche
+###### Art. 10[^36] Norme tecniche
 
-Le norme tecniche atte a concretare i requisiti essenziali di cui all’allegato II della direttiva 2014/28/UE[^35] sono definite conformemente all’articolo 6 della legge del 12 giugno 2009[^36] sulla sicurezza dei prodotti. L’UCEP definisce queste norme d’intesa con la Segreteria di Stato dell’economia (SECO).
+Le norme tecniche atte a concretare i requisiti essenziali di cui all’allegato II della direttiva 2014/28/UE[^37] sono definite conformemente all’articolo 6 della legge del 12 giugno 2009[^38] sulla sicurezza dei prodotti. L’UCE definisce queste norme d’intesa con la Segreteria di Stato dell’economia (SECO).
 
 ###### Art. 11 Dichiarazione di conformità
 
-<sup>1</sup> Chi mette a disposizione sul mercato esplosivi deve poter esibire una dichiarazione di conformità dalla quale risulta che gli esplosivi sono conformi ai requisiti essenziali di cui all’allegato II della direttiva 2014/28/UE[^37].[^38]
+<sup>1</sup> Chi mette a disposizione sul mercato esplosivi deve poter esibire una dichiarazione di conformità dalla quale risulta che gli esplosivi sono conformi ai requisiti essenziali di cui all’allegato II della direttiva 2014/28/UE[^39].[^40]
 
 <sup>2</sup>
 
 La dichiarazione di conformità è redatta in una lingua ufficiale svizzera o in inglese e contiene le seguenti indicazioni:
 
 - a. il nome o la sigla d’identificazione e l’indirizzo del fabbricante nonché il nome e l’indirizzo dell’importatore;
-- b. una descrizione circostanziata dell’esplosivo con i dati per l’identificazione, compreso il numero d’identificazione delle Nazioni Unite[^39];
+- b. una descrizione circostanziata dell’esplosivo con i dati per l’identificazione, compreso il numero d’identificazione delle Nazioni Unite[^41];
 - c. le prescrizioni, le norme o altre specificazioni tecniche applicate;
 - d. eventualmente la dichiarazione di concordanza con l’attestato di esame del tipo ai sensi dell’articolo 14 lettera a;
 - e. il nome e l’indirizzo della persona che firma la dichiarazione di conformità in nome del fabbricante o dell’importatore.
 
 <sup>3</sup> Se gli esplosivi sottostanno a più normative richiedenti ciascuna una dichiarazione di conformità, è possibile redigere una sola dichiarazione.
 
-<sup>4</sup> La dichiarazione di conformità deve poter essere esibita per dieci anni dall’ultima data di immissione sul mercato del prodotto.[^40]
+<sup>4</sup> La dichiarazione di conformità deve poter essere esibita per dieci anni dall’ultima data di immissione sul mercato del prodotto.[^42]
 
 ###### Art. 12 Adempimento dei requisiti
 
-<sup>1</sup> La prova della conformità ai requisiti essenziali di cui all’allegato II della direttiva 2014/28/UE[^41] è considerata fornita quando l’esplosivo è stato certificato conforme da un organismo preposto alla valutazione della conformità ai sensi dell’articolo 15.[^42]
+<sup>1</sup> La prova della conformità ai requisiti essenziali di cui all’allegato II della direttiva 2014/28/UE[^43] è considerata fornita quando l’esplosivo è stato certificato conforme da un organismo preposto alla valutazione della conformità ai sensi dell’articolo 15.[^44]
 
 <sup>2</sup> Si presume che gli esplosivi adempiano i requisiti essenziali, se sono stati fabbricati conformemente alle norme tecniche ai sensi dell’articolo 10.
 
@@ -192,9 +192,9 @@ La documentazione tecnica è redatta in una lingua ufficiale svizzera o in ingle
 
 <sup>3</sup> La documentazione tecnica va conservata per almeno dieci anni dall’ultima data di fabbricazione del prodotto.
 
-###### Art. 14[^43] Procedure di valutazione della conformità
+###### Art. 14[^45] Procedure di valutazione della conformità
 
-Per dimostrare la conformità degli esplosivi ai requisiti essenziali deve essere eseguita una delle seguenti procedure di cui all’allegato III della direttiva 2014/28/UE[^44]:
+Per dimostrare la conformità degli esplosivi ai requisiti essenziali deve essere eseguita una delle seguenti procedure di cui all’allegato III della direttiva 2014/28/UE[^46]:
 
 - a.
   esame UE del tipo (modulo B), in relazione con una delle seguenti procedure a scelta:
@@ -210,7 +210,7 @@ Per dimostrare la conformità degli esplosivi ai requisiti essenziali deve esser
 
 Gli organismi preposti all’esame e alla valutazione della conformità, che redigono i rapporti o rilasciano gli attestati relativi alle procedure di cui all’articolo 14, devono essere:
 
-- a. accreditati conformemente all’ordinanza del 17 giugno 1996[^45] sull’accredi-tamento e sulla designazione;
+- a. accreditati conformemente all’ordinanza del 17 giugno 1996[^47] sull’accredi-tamento e sulla designazione;
 - b. riconosciuti dalla Svizzera nel quadro di accordi internazionali; oppure
 - c. altrimenti abilitati dal diritto federale.
 
@@ -218,29 +218,29 @@ Gli organismi preposti all’esame e alla valutazione della conformità, che red
 
 ###### Art. 16 Controlli susseguenti
 
-<sup>1</sup> L’UCEP controlla a caso e a intervalli irregolari se gli esplosivi messi a disposizione sul mercato soddisfano i requisiti di conformità della presente ordinanza. A tal fine collabora con gli organi esecutivi cantonali e può fare capo a esperti.[^46]
+<sup>1</sup> L’UCE controlla a caso e a intervalli irregolari se gli esplosivi messi a disposizione sul mercato soddisfano i requisiti di conformità della presente ordinanza. A tal fine collabora con gli organi esecutivi cantonali e può fare capo a esperti.[^48]
 
-<sup>2</sup> Gli organi esecutivi cantonali informano immediatamente l’UCEP[^47] quando riscontrano esplosivi non conformi.
+<sup>2</sup> Gli organi esecutivi cantonali informano immediatamente l’UCE quando riscontrano esplosivi non conformi.
 
 <sup>3</sup> Per verificare la conformità, gli organi di controllo sono autorizzati, durante il normale orario di lavoro, ad accedere e a visitare senza preavviso i locali di produzione e di deposito, a consultare documenti, a raccogliere informazioni, a ordinare prove ed esami nonché a chiedere o prelevare campioni.
 
-<sup>4</sup> L’UCEP può chiedere che l’Ufficio federale della dogana e della sicurezza dei confini[^48] gli notifichi, per un determinato periodo, l’importazione di esplosivi. Deve designarli esattamente.
+<sup>4</sup> L’UCE può chiedere che l’Ufficio federale della dogana e della sicurezza dei confini[^49] gli notifichi, per un determinato periodo, l’importazione di esplosivi. Deve designarli esattamente.
 
-###### Art. 17 Provvedimenti in caso di non conformità degli esplosivi[^49]
+###### Art. 17 Provvedimenti in caso di non conformità degli esplosivi[^50]
 
-<sup>1</sup> Se, in base a informazioni ricevute, conclude che esplosivi messi a disposizione sul mercato non soddisfano i requisiti della presente ordinanza, l’UCEP ingiunge al fabbricante o all’importatore di rendere detti esplosivi conformi alle prescrizioni, minacciando il loro ritiro dal commercio in caso di non ottemperanza.[^50]
+<sup>1</sup> Se, in base a informazioni ricevute, conclude che esplosivi messi a disposizione sul mercato non soddisfano i requisiti della presente ordinanza, l’UCE ingiunge al fabbricante o all’importatore di rendere detti esplosivi conformi alle prescrizioni, minacciando il loro ritiro dal commercio in caso di non ottemperanza.[^51]
 
-<sup>2</sup> Se esplosivi non conformi rischiano di mettere in pericolo persone o cose quando sono utilizzati secondo la loro destinazione, l’UCEP prende le misure necessarie per mettere sotto sequestro gli esplosivi in questione, toglierli dalla circolazione e impedire ogni loro ulteriore rimessa in commercio.
+<sup>2</sup> Se esplosivi non conformi rischiano di mettere in pericolo persone o cose quando sono utilizzati secondo la loro destinazione, l’UCE prende le misure necessarie per mettere sotto sequestro gli esplosivi in questione, toglierli dalla circolazione e impedire ogni loro ulteriore rimessa in commercio.
 
-<sup>3</sup> L’UCEP è competente per fornire l’assistenza amministrativa internazionale. Informa in particolare la Commissione europea e gli Stati membri dell’UE dei provvedimenti adottati sulla base del presente articolo. Le restrizioni previste dall’articolo 22 LOTC sono applicabili.[^51]
+<sup>3</sup> L’UCE è competente per fornire l’assistenza amministrativa internazionale. Informa in particolare la Commissione europea e gli Stati membri dell’UE dei provvedimenti adottati sulla base del presente articolo. Le restrizioni previste dall’articolo 22 LOTC sono applicabili.[^52]
 
 ###### Art. 18 Contrassegno per l’identificazione
 
 <sup>1</sup> L’esplosivo deve contenere un fattore di rilevamento, omogeneamente distribuito, grazie al quale sia possibile stabilire con certezza, anche dopo l’esplosione, la provenienza e il periodo di fabbricazione dell’esplosivo.
 
-<sup>2</sup> Il fattore di rilevamento stesso e la sua concentrazione nella materia esplosiva devono essere approvati dall’UCEP.
+<sup>2</sup> Il fattore di rilevamento stesso e la sua concentrazione nella materia esplosiva devono essere approvati dall’UCE.
 
-<sup>3</sup> L’UCEP definisce le modalità del contrassegno, effettua controlli e le adegua se necessario.
+<sup>3</sup> L’UCE definisce le modalità del contrassegno, effettua controlli e le adegua se necessario.
 
 ###### Art. 19 Contrassegno ai fini del rilevamento
 
@@ -252,11 +252,11 @@ Agli esplosivi giusta la Convenzione internazionale del 1° marzo 1991 sul contr
 
 <sup>2</sup> Il marchio delle micce di sicurezza deve permanere anche dopo che la miccia è stata usata.
 
-<sup>3</sup> Dev’essere inoltre conforme all’allegato 14.[^52]
+<sup>3</sup> Dev’essere inoltre conforme all’allegato 14.[^53]
 
-###### Art. 21 Imballaggio, indicazioni e designazioni[^53]
+###### Art. 21 Imballaggio, indicazioni e designazioni[^54]
 
-<sup>1</sup> Gli imballaggi per la spedizione di esplosivi devono essere etichettati ed essere conformi alle prescrizioni dell’Accordo europeo del 30 settembre 1957[^54] relativo al trasporto internazionale su strada delle merci pericolose (ADR). Devono recare inoltre le indicazioni di cui all’articolo 19 capoverso 3 LEspl e all’allegato 14.[^55]
+<sup>1</sup> Gli imballaggi per la spedizione di esplosivi devono essere etichettati ed essere conformi alle prescrizioni dell’Accordo europeo del 30 settembre 1957[^55] relativo al trasporto internazionale su strada delle merci pericolose (ADR). Devono recare inoltre le indicazioni di cui all’articolo 19 capoverso 3 LEspl e all’allegato 14.[^56]
 
 <sup>2</sup>
 
@@ -283,36 +283,36 @@ Oltre alle indicazioni secondo il capoverso 1, ogni ulteriore unità d’imballa
 
 <sup>3</sup> Le capsule detonanti devono recare sul bossolo il marchio del fabbricante.
 
-<sup>4</sup> La marcatura dei detonatori e delle capsule detonanti deve inoltre essere conforme alle indicazioni stabilite dalle norme tecniche di cui all’allegato 14.[^56]
+<sup>4</sup> La marcatura dei detonatori e delle capsule detonanti deve inoltre essere conforme alle indicazioni stabilite dalle norme tecniche di cui all’allegato 14.[^57]
 
 ## Capitolo 2: Pezzi pirotecnici
 
-###### Art. 24[^57] Condizioni per la messa a disposizione sul mercato[^58]
+###### Art. 24[^58] Condizioni per la messa a disposizione sul mercato[^59]
 
 <sup>1</sup>
 
-I pezzi pirotecnici possono essere messi a disposizione sul mercato se:[^59]
+I pezzi pirotecnici possono essere messi a disposizione sul mercato se:[^60]
 
-- a.[^60] sono conformi ai requisiti essenziali di sicurezza di cui all’allegato I della direttiva 2013/29/UE[^61];
+- a.[^61] sono conformi ai requisiti essenziali di sicurezza di cui all’allegato I della direttiva 2013/29/UE[^62];
 - b. sono classificati in una delle categorie di cui agli articoli 6 e 7;
 - c. adempiono le condizioni di cui all’articolo 26.
 
-<sup>2</sup> I fuochi d’artificio delle categorie F1–F3 devono essere inoltre provvisti di un numero d’identificazione CH. Se quest’ultimo non è stato attribuito, occorre presentare una domanda all’UCEP.
+<sup>2</sup> I fuochi d’artificio delle categorie F1–F3 devono essere inoltre provvisti di un numero d’identificazione CH. Se quest’ultimo non è stato attribuito, occorre presentare una domanda all’UCE.
 
 <sup>3</sup>
 
 Le disposizioni del presente capitolo non si applicano ai pezzi pirotecnici:
 
 - a. utilizzati in quantità limitata a fini scientifici, di ricerca, di sviluppo o di prova;
-- b. destinati a essere utilizzati dalla polizia.
+- b.[^63] destinati a essere utilizzati dalla polizia, dall’esercito o dalle amministrazioni militari federali e cantonali o dalle loro regìe.
 
-###### Art. 25[^62] Norme tecniche
+###### Art. 25[^64] Norme tecniche
 
-Le norme tecniche atte a concretare i requisiti essenziali di cui all’allegato I della direttiva 2013/29/UE[^63] sono definite conformemente all’articolo 6 della legge del 12 giugno 2009[^64] sulla sicurezza dei prodotti. L’UCEP definisce queste norme d’intesa con la SECO.
+Le norme tecniche atte a concretare i requisiti essenziali di cui all’allegato I della direttiva 2013/29/UE[^65] sono definite conformemente all’articolo 6 della legge del 12 giugno 2009[^66] sulla sicurezza dei prodotti. L’UCE definisce queste norme d’intesa con la SECO.
 
-###### Art. 25a[^65] Procedure di valutazione della conformità
+###### Art. 25a[^67] Procedure di valutazione della conformità
 
-Per dimostrare la conformità dei pezzi pirotecnici ai requisiti essenziali deve essere eseguita una delle seguenti procedure di cui all’allegato II della direttiva 2013/29/UE[^66]:
+Per dimostrare la conformità dei pezzi pirotecnici ai requisiti essenziali deve essere eseguita una delle seguenti procedure di cui all’allegato II della direttiva 2013/29/UE[^68]:
 
 - a.
   esame UE del tipo (modulo B), in relazione con una delle seguenti procedure a scelta:
@@ -322,13 +322,13 @@ Per dimostrare la conformità dei pezzi pirotecnici ai requisiti essenziali deve
 - b. conformità basata sulla verifica dell’unità (modulo G); o
 - c. conformità basata sulla garanzia totale di qualità (modulo H), nella misura in cui la procedura riguardi fuochi d’artificio della categoria F4.
 
-###### Art. 25b[^67] Altre disposizioni applicabili
+###### Art. 25b[^69] Altre disposizioni applicabili
 
 Gli articoli 11–13 e 15–17 si applicano per analogia.
 
-###### Art. 26[^68] Imballaggio, indicazioni e designazioni
+###### Art. 26[^70] Imballaggio, indicazioni e designazioni
 
-<sup>1</sup> Gli imballaggi per la spedizione di pezzi pirotecnici devono essere etichettati ed essere conformi alle prescrizioni dell’ADR[^69] relativo al trasporto internazionale su strada delle merci pericolose.
+<sup>1</sup> Gli imballaggi per la spedizione di pezzi pirotecnici devono essere etichettati ed essere conformi alle prescrizioni dell’ADR[^71] relativo al trasporto internazionale su strada delle merci pericolose.
 
 <sup>2</sup>
 
@@ -341,19 +341,19 @@ Su ogni unità elementare d’imballaggio destinata alla vendita (imballaggio si
 - e. il peso lordo e la quantità netta di materiale esplosivo attivo;
 - f. le informazioni pertinenti di cui all’allegato 2;
 - g. per i pezzi pirotecnici per scopi professionali, l’uso previsto e la data di scadenza stabilita dal fabbricante;
-- h. per i fuochi d’artificio delle categorie F1–F3, il numero d’identificazione CH attribuito dall’UCEP.
+- h. per i fuochi d’artificio delle categorie F1–F3, il numero d’identificazione CH attribuito dall’UCE.
 
 <sup>3</sup> Le indicazioni devono essere redatte nelle tre lingue ufficiali in modo chiaro e inequivocabile.
 
 # Titolo 3: Diritto di commercio
 
-## Capitolo 1: Fabbricazione e importazione[^70]
+## Capitolo 1: Fabbricazione e importazione[^72]
 
 ### Sezione 1: Fabbricazione
 
 ###### Art. 27 Autorizzazione
 
-<sup>1</sup> Le autorizzazioni per la fabbricazione di esplosivi, di pezzi pirotecnici e di polvere da sparo sono rilasciate dall’UCEP.[^71]
+<sup>1</sup> Le autorizzazioni per la fabbricazione di esplosivi, di pezzi pirotecnici e di polvere da sparo sono rilasciate dall’UCE.[^73]
 
 <sup>2</sup> Anche chi prepara direttamente gli esplosivi o i pezzi pirotecnici sul luogo di utilizzazione deve avere un’autorizzazione di fabbricazione.
 
@@ -371,7 +371,7 @@ Nella domanda di autorizzazione per la fabbricazione si indica:
 
 Se si tratta di esplosivi, nella domanda si indica inoltre:
 
-- a. una descrizione circostanziata dell’esplosivo con i dati per l’identificazione, compreso il numero d’identificazione delle Nazioni Unite[^72];
+- a. una descrizione circostanziata dell’esplosivo con i dati per l’identificazione, compreso il numero d’identificazione delle Nazioni Unite[^74];
 - b. eventualmente l’attestato di conformità.
 
 ###### Art. 29 Autorizzazione per la fabbricazione di nuovi prodotti
@@ -382,24 +382,24 @@ Se si tratta di esplosivi, nella domanda si indica inoltre:
 
 ###### Art. 30 Autorizzazioni eccezionali
 
-In singoli casi motivati, l’UCEP può rilasciare un’autorizzazione eccezionale per la fabbricazione di prodotti che non corrispondono ai requisiti secondo gli articoli 8–25, se la sicurezza è garantita in altro modo.
+In singoli casi motivati, l’UCE può rilasciare un’autorizzazione eccezionale per la fabbricazione di prodotti che non corrispondono ai requisiti secondo gli articoli 8–25, se la sicurezza è garantita in altro modo.
 
 ### Sezione 2: Importazione
 
 ###### Art. 31 Autorizzazione d’importazione
 
-<sup>1</sup> Le autorizzazioni per l’importazione di esplosivi, di pezzi pirotecnici e di polvere da sparo sono rilasciate dall’UCEP.[^73]
+<sup>1</sup> Le autorizzazioni per l’importazione di esplosivi, di pezzi pirotecnici e di polvere da sparo sono rilasciate dall’UCE.[^75]
 
 <sup>2</sup>
 
 L’autorizzazione non è necessaria per l’importazione di:
 
-- a.[^74] fuochi d’artificio delle categorie F1–F3 fino a un peso lordo totale di 2,5 kg nel traffico turistico, ad eccezione dei fuochi d’artificio che scoppiano a terra;
+- a.[^76] fuochi d’artificio delle categorie F1–F3 fino a un peso lordo totale di 2,5 kg nel traffico turistico, ad eccezione dei fuochi d’artificio che scoppiano a terra;
 - b. pezzi pirotecnici incorporati in prodotti che sottostanno a loro volta a un obbligo d’esame riconosciuto.
 
 <sup>3</sup> Una copia dell’autorizzazione d’importazione va inviata al Cantone nel quale si trova il domicilio d’affari dell’importatore.
 
-###### Art. 32[^75] Domanda di autorizzazione
+###### Art. 32[^77] Domanda di autorizzazione
 
 <sup>1</sup>
 
@@ -415,7 +415,7 @@ Nella domanda d’autorizzazione si indica:
 
 Alle domande vanno allegate:
 
-- a. una descrizione dettagliata con i dati per l’identificazione compreso il numero d’identificazione delle Nazioni Unite[^76];
+- a. una descrizione dettagliata con i dati per l’identificazione compreso il numero d’identificazione delle Nazioni Unite[^78];
 - b. una dichiarazione di conformità, eventualmente l’attestato di conformità.
 
 <sup>3</sup> Per gli esplosivi si indica o si allega inoltre il codice associato al fattore di rilevamento di cui all’articolo 18.
@@ -426,7 +426,7 @@ Alle domande vanno allegate:
 
 L’articolo 30 è applicabile anche all’importazione.
 
-###### Art. 34[^77]
+###### Art. 34[^79]
 
 ## Capitolo 2: Vendita
 
@@ -449,11 +449,9 @@ L’autorizzazione per la vendita di prodotti ai sensi dell’articolo 27 capove
 
 <sup>1</sup> Un deposito di vendita vale come domicilio d’affari ai sensi dell’articolo 10 capoverso 2 della LEspl. In caso di succursali in più Cantoni, il Cantone che rilascia l’autorizzazione chiede l’approvazione degli altri. Se un Cantone si oppone, l’autorizzazione è negata oppure è limitata in conseguenza.
 
-<sup>2</sup> Il Cantone che rilascia l’autorizzazione ne informa l’UCEP, trasmettendogli copia del documento.[^78]
+<sup>2</sup> Il Cantone che rilascia l’autorizzazione ne informa l’UCE, trasmettendogli copia del documento.[^80]
 
-###### Art. 37 Autorizzazione per la fornitura di esplosivi da parte di uffici militari
-
-Il Dipartimento federale dell’economia, della formazione e della ricerca[^79] rilascia all’esercito, alle amministrazioni militari federali e cantonali o alle loro regie l’autorizzazione di fornire esplosivi a uffici civili e a privati.
+###### Art. 37[^81]
 
 ###### Art. 38 Depositi di esplosivi dei venditori
 
@@ -465,7 +463,7 @@ Il Dipartimento federale di giustizia e polizia, dopo aver sentito i Cantoni, de
 
 <sup>1</sup> Per l’esame delle domande è lecito far capo a esperti ed esigere campioni di merce e di imballaggi.
 
-<sup>2</sup> Per valutare la conformità con i requisiti di cui agli articoli 8–25*b*, l’UCEP può esigere dal richiedente ulteriori informazioni e documenti tecnici.[^80]
+<sup>2</sup> Per valutare la conformità con i requisiti di cui agli articoli 8–25*b*, l’UCE può esigere dal richiedente ulteriori informazioni e documenti tecnici.[^82]
 
 ###### Art. 40 Durata, oneri e trasmissibilità
 
@@ -499,7 +497,7 @@ Le indicazioni fornite nelle domande sottostanno al segreto d’ufficio.
 
 ###### Art. 45 Permesso per l’acquisto di esplosivi
 
-<sup>1</sup> Chi intende ottenere un permesso per l’acquisto di esplosivi deve fornire le indicazioni richieste nell’allegato 4 e confermarle con la sua firma.[^81] La domanda per un permesso d’acquisto è presentata all’autorità designata dal Cantone.
+<sup>1</sup> Chi intende ottenere un permesso per l’acquisto di esplosivi deve fornire le indicazioni richieste nell’allegato 4 e confermarle con la sua firma.[^83] La domanda per un permesso d’acquisto è presentata all’autorità designata dal Cantone.
 
 <sup>2</sup> Nel permesso d’acquisto figurano tutte le indicazioni necessarie al suo rilascio.
 
@@ -513,7 +511,7 @@ Le indicazioni fornite nelle domande sottostanno al segreto d’ufficio.
 
 <sup>3</sup> Il permesso d’acquisto per piccoli utilizzatori vale per tre mesi.
 
-###### Art. 47[^82] Permesso per l’acquisto di pezzi pirotecnici
+###### Art. 47[^84] Permesso per l’acquisto di pezzi pirotecnici
 
 <sup>1</sup> Per acquistare pezzi pirotecnici delle categorie T2, P2 e F4 è necessario un permesso.
 
@@ -545,9 +543,9 @@ Le indicazioni fornite nelle domande sottostanno al segreto d’ufficio.
 
 <sup>3</sup> Possono essere ritirati in più volte.
 
-## Capitolo 5: Permesso d’uso[^83]
+## Capitolo 5: Permesso d’uso[^85]
 
-### Sezione 1: Abilitazioni al brillamento e all’utilizzazione[^84]
+### Sezione 1: Abilitazioni al brillamento e all’utilizzazione[^86]
 
 ###### Art. 51 Principi
 
@@ -555,7 +553,7 @@ Le indicazioni fornite nelle domande sottostanno al segreto d’ufficio.
 
 <sup>2</sup> Le abilitazioni sono rilasciate in base a un esame.
 
-###### Art. 52 Menzioni[^85]
+###### Art. 52 Menzioni[^87]
 
 <sup>1</sup>
 
@@ -582,16 +580,16 @@ La *menzione C*abilita a:
 
 <sup>5</sup> L’abilitazione ai brillamenti per staccare valanghe non presume alcun’altra menzione.
 
-<sup>6</sup> Il permesso d’uso di pezzi pirotecnici abilita a utilizzare in modo indipendente i pezzi pirotecnici delle categorie T2, P2 e F4 menzionati nel permesso.[^86]
+<sup>6</sup> Il permesso d’uso di pezzi pirotecnici abilita a utilizzare in modo indipendente i pezzi pirotecnici delle categorie T2, P2 e F4 menzionati nel permesso.[^88]
 
-<sup>6bis</sup> Per l’utilizzazione di un pezzo pirotecnico della categoria P2 non è necessario un permesso d’uso se si tratta di un prodotto pronto all’uso.[^87]
+<sup>6bis</sup> Per l’utilizzazione di un pezzo pirotecnico della categoria P2 non è necessario un permesso d’uso se si tratta di un prodotto pronto all’uso.[^89]
 
 <sup>7</sup>
 
 Non necessitano di un permesso d’uso di pezzi pirotecnici le persone:
 
 - a. operanti nel settore dell’industria automobilistica o aeronautica che, nel quadro della loro attività professionale, montano, lavorano, riparano o smontano pezzi pirotecnici della categoria P2; e
-- b. che, sulla base della propria formazione professionale, hanno acquisito le necessarie conoscenze specialistiche.[^88]
+- b. che, sulla base della propria formazione professionale, hanno acquisito le necessarie conoscenze specialistiche.[^90]
 
 ###### Art. 53 Definizioni
 
@@ -599,7 +597,7 @@ Non necessitano di un permesso d’uso di pezzi pirotecnici le persone:
 
 <sup>2</sup> I brillamenti speciali esigono conoscenze specialistiche. Sono considerati speciali i brillamenti per staccare valanghe, abbattere edifici, distruggere grandi quantità di esplosivo nonché quelli subacquei.
 
-<sup>3</sup> Il rischio di danni connesso ai brillamenti è classificato nei livelli «scarso», «medio» ed «elevato». I limiti fra i livelli sono stabiliti dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^89] sotto forma di promemoria di pianificazione. Quest’ultimo tiene conto della formazione relativa alle singole abilitazioni.
+<sup>3</sup> Il rischio di danni connesso ai brillamenti è classificato nei livelli «scarso», «medio» ed «elevato». I limiti fra i livelli sono stabiliti dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^91] sotto forma di promemoria di pianificazione. Quest’ultimo tiene conto della formazione relativa alle singole abilitazioni.
 
 <sup>4</sup> Un brillamento comprende l’accensione contemporanea o ritardata di una o più cariche.
 
@@ -637,11 +635,11 @@ Sono esaminate:
 
 <sup>1</sup> Chi supera l’esame riceve un certificato e il permesso.
 
-<sup>2</sup> Il permesso è rilasciato dalla SEFRI. È firmato dal presidente di uno dei comitati che costituiscono la commissione d’esame e da un rappresentante della SEFRI.[^90]
+<sup>2</sup> Il permesso è rilasciato dalla SEFRI. È firmato dal presidente di uno dei comitati che costituiscono la commissione d’esame e da un rappresentante della SEFRI.[^92]
 
-<sup>3</sup> ...[^91]
+<sup>3</sup> ...[^93]
 
-###### Art. 57a[^92] Registro dei permessi
+###### Art. 57a[^94] Registro dei permessi
 
 <sup>1</sup>
 
@@ -659,7 +657,7 @@ La SEFRI tiene un registro dei permessi rilasciati in cui sono contenuti i dati 
 
 Per adempiere i loro compiti legali, le autorità seguenti possono consultare on line il registro dei permessi:
 
-- a. l’UCEP;
+- a. l’UCE;
 - b. i servizi cantonali specializzati.
 
 <sup>3</sup> I dati sono cancellati quando il titolare ha compiuto 99 anni.
@@ -668,23 +666,19 @@ Per adempiere i loro compiti legali, le autorità seguenti possono consultare on
 
 <sup>1</sup> Il permesso ha una durata di validità illimitata.
 
-<sup>2</sup> Tuttavia, se sono trascorsi più di cinque anni dall’ultima volta che il titolare del permesso ha ottenuto un’abilitazione o frequentato una formazione complementare, egli è tenuto a partecipare a un corso complementare prima di utilizzare esplosivi o pezzi pirotecnici.[^93]
+<sup>2</sup> Tuttavia, se sono trascorsi più di cinque anni dall’ultima volta che il titolare del permesso ha ottenuto un’abilitazione o frequentato una formazione complementare, egli è tenuto a partecipare a un corso complementare prima di utilizzare esplosivi o pezzi pirotecnici.[^95]
 
 <sup>3</sup> La SEFRI disciplina mediante direttive il programma della formazione complementare.
 
-###### Art. 58a[^94]
+###### Art. 58a[^96]
 
-###### Art. 58b[^95] Esonero dall’obbligo di partecipare a una formazione complementare a causa della pandemia di COVID-19
-
-<sup>1</sup> Fino al 27 settembre 2021 l’obbligo di cui all’articolo 58 capoverso 2 di partecipare a una formazione complementare non si applica ai titolari di un permesso che hanno ottenuto un’abilitazione o frequentato una formazione complementare l’ultima volta dopo il 31 dicembre 2014.
-
-<sup>2</sup> Mediante decisioni di portata generale, la SEFRI può prorogare il termine indicato nel capoverso 1 al massimo fino al 31 dicembre 2022 per i titolari di un permesso che hanno ottenuto un’abilitazione o frequentato una formazione complementare l’ultima volta dopo il 31 dicembre 2014 e che non hanno potuto partecipare a una formazione complementare perché quest’ultima non ha avuto luogo a causa della pandemia di COVID-19. Pubblica le decisioni di portata generale nel Foglio federale.
+###### Art. 58b[^97]
 
 ###### Art. 59 Riconoscimento di altri permessi
 
 <sup>1</sup>
 
-La Commissione d'esame[^96] decide nel singolo caso:
+La Commissione d'esame[^98] decide nel singolo caso:
 
 - a. in quale misura i permessi non contemplati nella presente ordinanza sono riconosciuti;
 - b. se il titolare di un tale permesso deve sottoporsi a un esame complementare.
@@ -695,7 +689,7 @@ La Commissione d'esame[^96] decide nel singolo caso:
 
 ###### Art. 60 Ritiro del permesso
 
-<sup>1</sup> Per principio, il Cantone di domicilio ritira il permesso quando il suo titolare è stato condannato per violazione grave delle prescrizioni di protezione o di sicurezza o per un reato in materia di esplosivi e la sentenza è passata in giudicato.
+<sup>1</sup> Per principio, il Cantone di domicilio ritira il permesso quando il suo titolare è stato condannato per violazione grave delle prescrizioni di protezione o di sicurezza o quando sussiste un motivo d’impedimento di cui all’articolo 14*a* capoverso 1 LEspl.[^99]
 
 <sup>2</sup> Può ritirare il permesso quando vi sono i presupposti per concludere che il titolare non offre più la garanzia di un’utilizzazione lecita e conforme alle regole dell’arte degli esplosivi o dei pezzi pirotecnici.
 
@@ -703,7 +697,7 @@ La Commissione d'esame[^96] decide nel singolo caso:
 
 <sup>4</sup> In vista di un imminente procedura di ritiro, gli organi esecutivi sequestrano il permesso. Questo rimane sotto sequestro fino alla conclusione della procedura. Durante tale periodo sono ritirate le abilitazioni di brillamento e di utilizzazione.
 
-<sup>5</sup> L’UCEP comunica all’autorità che ritira il permesso tutte le decisioni penali che possono comportare il ritiro del permesso.
+<sup>5</sup> L’UCE comunica all’autorità che ritira il permesso tutte le decisioni penali che possono comportare il ritiro del permesso.
 
 <sup>6</sup> Il Cantone comunica per scritto e senza indugio alla SEFRI ogni ritiro di permesso.
 
@@ -739,7 +733,7 @@ Vi regolano in particolare:
 
 ###### Art. 64 Adattamento dei regolamenti e revoca dell’approvazione
 
-<sup>1</sup> Se nuove condizioni lo esigono, segnatamente se le regole generali riconosciute della tecnica sono cambiate, la SEFRI può chiedere agli organizzatori di adeguare i regolamenti.[^97]
+<sup>1</sup> Se nuove condizioni lo esigono, segnatamente se le regole generali riconosciute della tecnica sono cambiate, la SEFRI può chiedere agli organizzatori di adeguare i regolamenti.[^100]
 
 <sup>2</sup> La SEFRI può revocare l’approvazione del regolamento, se l’organizzatore non svolge il corso o non effettua gli esami conformemente alle prescrizioni.
 
@@ -747,15 +741,15 @@ Vi regolano in particolare:
 
 <sup>1</sup> I partecipanti a un corso e i candidati a un esame ricevono dalla competente Commissione d'esame la documentazione relativa alla formazione o all’esame.
 
-<sup>2</sup> La documentazione deve essere conforme alle regole generali riconosciute dalla tecnica e al tenore dell’abilitazione secondo il regolamento e deve essere approvata da un comitato di esperti in materia.[^98]
+<sup>2</sup> La documentazione deve essere conforme alle regole generali riconosciute dalla tecnica e al tenore dell’abilitazione secondo il regolamento e deve essere approvata da un comitato di esperti in materia.[^101]
 
-### Sezione 4: Comitati di esperti[^99]
+### Sezione 4: Comitati di esperti[^102]
 
 ###### Art. 66
 
 <sup>1</sup>
 
-I comitati di esperti sono istituiti *ad hoc* e consigliano la SEFRI in particolare nei seguenti ambiti:[^100]
+I comitati di esperti sono istituiti *ad hoc* e consigliano la SEFRI in particolare nei seguenti ambiti:[^103]
 
 - a. coordinamento delle prescrizioni relative alla formazione e agli esami;
 - b. valutazione delle documentazioni relative alla formazione e agli esami;
@@ -763,20 +757,20 @@ I comitati di esperti sono istituiti *ad hoc* e consigliano la SEFRI in particol
 - d. attribuzione dei brillamenti e dei pezzi pirotecnici che sottostanno all’obbligo di un’autorizzazione d’acquisto alle singole abilitazioni;
 - e. riconoscimento di permessi.
 
-<sup>2</sup> La SEFRI decide, secondo i compiti e l’ambito specifico, in merito all’istituzione e alla composizione di un comitato di esperti. Ne assume inoltre la presidenza e la segreteria.[^101]
+<sup>2</sup> La SEFRI decide, secondo i compiti e l’ambito specifico, in merito all’istituzione e alla composizione di un comitato di esperti. Ne assume inoltre la presidenza e la segreteria.[^104]
 
 ### Sezione 5: Commercio agevolato
 
 ###### Art. 67
 
-Nei casi in cui gli esplosivi o i pezzi pirotecnici, in quantità limitate, servono per scopi scientifici, di ricerca, di sviluppo o di prova ai sensi degli articoli 8 capoverso 2 e 24 capoverso 3, si applicano le disposizioni seguenti ambiti:[^102]
+Nei casi in cui gli esplosivi o i pezzi pirotecnici, in quantità limitate, servono per scopi scientifici, di ricerca, di sviluppo o di prova ai sensi degli articoli 8 capoverso 2 e 24 capoverso 3, si applicano le disposizioni seguenti ambiti:[^105]
 
 - a. le autorizzazioni d’importazione possono essere rilasciate anche per gli esplosivi non conformi alle disposizioni d’ammissione degli articoli 8–23;
-- a<sup>bis</sup>.[^103] le autorizzazioni d’importazione possono essere rilasciate anche per i pezzi pirotecnici non conformi alle disposizioni degli articoli 24–26;
-- b.[^104] il rilascio del permesso d’acquisto non può essere subordinato all’esistenza di un permesso d’uso;
+- a<sup>bis</sup>.[^106] le autorizzazioni d’importazione possono essere rilasciate anche per i pezzi pirotecnici non conformi alle disposizioni degli articoli 24–26;
+- b.[^107] il rilascio del permesso d’acquisto non può essere subordinato all’esistenza di un permesso d’uso;
 - c. l’acquirente di esplosivi è autorizzato a custodirli senza limiti di tempo, conformemente alle prescrizioni in materia di deposito della presente ordinanza;
 - d. l’acquirente sottostà all’obbligo di tenere registri, analogo a quello dei grandi utilizzatori;
-- e.[^105] per l’utilizzazione degli esplosivi e dei pezzi pirotecnici a scopo vincolato non è necessario un permesso d’uso; la loro manipolazione è tuttavia consentita soltanto alle persone o sotto la sorveglianza di persone che possono dimostrare di possedere sufficienti conoscenze tecniche nella manipolazione delle sostanze esplosive.
+- e.[^108] per l’utilizzazione degli esplosivi e dei pezzi pirotecnici a scopo vincolato non è necessario un permesso d’uso; la loro manipolazione è tuttavia consentita soltanto alle persone o sotto la sorveglianza di persone che possono dimostrare di possedere sufficienti conoscenze tecniche nella manipolazione delle sostanze esplosive.
 
 # Titolo 4: Prescrizioni generali di comportamento
 
@@ -800,7 +794,7 @@ Nei casi in cui gli esplosivi o i pezzi pirotecnici, in quantità limitate, serv
 
 ###### Art. 70
 
-La costruzione, le attrezzature e l’esercizio degli impianti e degli edifici nei quali si fabbricano esplosivi, pezzi pirotecnici e polvere da sparo devono essere conformi alle prescrizioni della legge sul lavoro e delle relative ordinanze d’esecuzione 3 e 4 del 18 agosto 1993[^106].
+La costruzione, le attrezzature e l’esercizio degli impianti e degli edifici nei quali si fabbricano esplosivi, pezzi pirotecnici e polvere da sparo devono essere conformi alle prescrizioni della legge sul lavoro e delle relative ordinanze d’esecuzione 3 e 4 del 18 agosto 1993[^109].
 
 # Titolo 6: Deposito
 
@@ -832,7 +826,7 @@ I depositi esistenti vanno adeguati alle prescrizioni della presente ordinanza a
 
 ### Sezione 2: Pezzi pirotecnici
 
-###### Art. 72[^107] Depositi di pezzi pirotecnici per uso professionale<br>presso il fabbricante
+###### Art. 72[^110] Depositi di pezzi pirotecnici per uso professionale<br>presso il fabbricante
 
 <sup>1</sup> I fabbricanti di pezzi pirotecnici della categoria P2 devono depositare tali prodotti conformemente alle prescrizioni applicabili ai depositi di esplosivi presso il fabbricante.
 
@@ -840,7 +834,7 @@ I depositi esistenti vanno adeguati alle prescrizioni della presente ordinanza a
 
 ###### Art. 73 Deposito di fuochi d’artificio presso le fabbriche
 
-<sup>1</sup> I fabbricanti di fuochi d’artificio devono depositare i prodotti finiti in edifici isolati, a un solo piano, distanti almeno 15 m dalla parte pericolosa della fabbrica e almeno 20 m dai fondi limitrofi. Fra i singoli depositi, la distanza può essere ridotta a 7,5 m, a condizione che siano rispettate le prescrizioni antincendio dell’Associazione degli istituti cantonali di assicurazione antincendio (AICAA)[^108].[^109]
+<sup>1</sup> I fabbricanti di fuochi d’artificio devono depositare i prodotti finiti in edifici isolati, a un solo piano, distanti almeno 15 m dalla parte pericolosa della fabbrica e almeno 20 m dai fondi limitrofi. Fra i singoli depositi, la distanza può essere ridotta a 7,5 m, a condizione che siano rispettate le prescrizioni antincendio dell’Associazione degli istituti cantonali di assicurazione antincendio (AICAA)[^111].[^112]
 
 <sup>2</sup> Le porte e le finestre dei locali di deposito non devono guardare verso porte o finestre di altri edifici.
 
@@ -866,7 +860,7 @@ I depositi esistenti vanno adeguati alle prescrizioni della presente ordinanza a
 
 <sup>4</sup> In caso di costruzione di più edifici adibiti a deposito o magazzino, la loro reciproca distanza deve essere almeno pari al raggio del cratere (cfr. l’allegato 7); gli edifici devono essere separati gli uni dagli altri da un terrapieno privo di passaggi.
 
-<sup>5</sup> Se le distanze previste negli allegati 5 e 6 non possono essere rispettate, l’autorità competente per il rilascio dell’autorizzazione, d’intesa con l’UCEP, può accordare deroghe, a condizione che il richiedente dimostri, per esempio in base a calcoli e a una valutazione del rischio corrispondenti allo stato della scienza e della tecnica, che la sicurezza delle persone e la proprietà altrui è garantita sufficientemente in altro modo.
+<sup>5</sup> Se le distanze previste negli allegati 5 e 6 non possono essere rispettate, l’autorità competente per il rilascio dell’autorizzazione, d’intesa con l’UCE, può accordare deroghe, a condizione che il richiedente dimostri, per esempio in base a calcoli e a una valutazione del rischio corrispondenti allo stato della scienza e della tecnica, che la sicurezza delle persone e la proprietà altrui è garantita sufficientemente in altro modo.
 
 ###### Art. 75 Requisiti edilizi minimi; aerazione
 
@@ -908,13 +902,13 @@ I depositi esistenti vanno adeguati alle prescrizioni della presente ordinanza a
 
 <sup>1</sup> Tutte le porte degli edifici adibiti a deposito o magazzino aprirono verso l’esterno.
 
-<sup>2</sup> Le porte esterne sono conformi almeno alla classe 5 di resistenza antiscasso secondo la norma europea (ENV) 1627[^110] come pure alla norma EI60 secondo le prescrizioni antincendio dell’AICAA[^111] e hanno una battuta coperta sui quattro lati.[^112]
+<sup>2</sup> Le porte esterne sono conformi almeno alla classe 5 di resistenza antiscasso secondo la norma europea (ENV) 1627[^113] come pure alla norma EI60 secondo le prescrizioni antincendio dell’AICAA[^114] e hanno una battuta coperta sui quattro lati.[^115]
 
 <sup>3</sup> Le porte interne fra il locale dei mezzi d’innesco, un’eventuale anticamera e il deposito di materie esplosive vero e proprio sono costruite, a seconda delle loro dimensioni, con lamiera d’acciaio spessa 2–4 mm, con acciaio profilato oppure con altro materiale ignifugo dello spessore di almeno 4 cm nonché munite di chiavistello o di serratura a scatola.
 
 ###### Art. 79 Chiusura delle porte
 
-<sup>1</sup> La porta presenta una solida serratura con doppio chiavistello. Può essere munita sia di serratura interna a doppia mappa, sia di serratura esterna a doppio cilindro sufficientemente blindata oppure di una serratura di nuova generazione che garantisca una sicurezza equivalente. Il congegno di azionamento dei chiavistelli è amovibile oppure ha un punto di rottura prestabilito.[^113]
+<sup>1</sup> La porta presenta una solida serratura con doppio chiavistello. Può essere munita sia di serratura interna a doppia mappa, sia di serratura esterna a doppio cilindro sufficientemente blindata oppure di una serratura di nuova generazione che garantisca una sicurezza equivalente. Il congegno di azionamento dei chiavistelli è amovibile oppure ha un punto di rottura prestabilito.[^116]
 
 <sup>2</sup> Per la serratura a doppia mappa è necessaria una corrispondente chiave che azioni con precisione almeno 9 scontri e che sia munita di cannello prolungato.
 
@@ -924,13 +918,13 @@ I depositi esistenti vanno adeguati alle prescrizioni della presente ordinanza a
 
 ###### Art. 80 Impianti elettrici
 
-<sup>1</sup> Gli impianti elettrici sono installati secondo le regole riconosciute della tecnica per i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica valgono in particolare le norme IEC[^114] e CENELEC[^115]. In mancanza di norme internazionali armonizzate valgono le norme svizzere.
+<sup>1</sup> Gli impianti elettrici sono installati secondo le regole riconosciute della tecnica per i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica valgono in particolare le norme IEC[^117] e CENELEC[^118]. In mancanza di norme internazionali armonizzate valgono le norme svizzere.
 
 <sup>2</sup> Come illuminazione è ammessa unicamente quella elettrica.
 
 <sup>3</sup> Per il riscaldamento vanno utilizzati soltanto impianti che non possono né incendiare, né decomporre le merci depositate.
 
-<sup>4</sup> Tutti gli elementi metallici delle strutture e delle attrezzature degli edifici adibiti a deposito e magazzino sono collegati fra loro mediante buoni conduttori elettrici e messi a terra per evitare gli influssi elettrostatici. La protezione contro i fulmini è installata secondo i principi dell’Associazione svizzera degli elettricisti (ASE)[^116].
+<sup>4</sup> Tutti gli elementi metallici delle strutture e delle attrezzature degli edifici adibiti a deposito e magazzino sono collegati fra loro mediante buoni conduttori elettrici e messi a terra per evitare gli influssi elettrostatici. La protezione contro i fulmini è installata secondo i principi dell’Associazione svizzera degli elettricisti (ASE)[^119].
 
 ###### Art. 81 Dispositivi particolari e avvertimenti
 
@@ -977,11 +971,11 @@ Sui cantieri e su altri luoghi d’utilizzazione, le scorte non devono eccedere 
 
 ### Sezione 2: Pezzi pirotecnici
 
-###### Art. 86[^117] Pezzi pirotecnici per scopi professionali
+###### Art. 86[^120] Pezzi pirotecnici per scopi professionali
 
-<sup>1</sup> I pezzi pirotecnici della categoria P2 sono depositati e custoditi secondo le prescrizioni in materia di pezzi pirotecnici (art. 87–89).[^118]
+<sup>1</sup> I pezzi pirotecnici della categoria P2 sono depositati e custoditi secondo le prescrizioni in materia di pezzi pirotecnici (art. 87–89).[^121]
 
-<sup>1bis</sup> L’UCEP può anche chiedere che determinati pezzi pirotecnici siano depositati e custoditi secondo le prescrizioni in materia di esplosivi (art. 74–84). Se del caso, può autorizzare senza limiti di tempo la loro custodia in contenitori per esplosivi (art. 84) fino a un contenuto massimo di 25 kg di peso netto di sostanze o materie esplosive.[^119]
+<sup>1bis</sup> L’UCE può anche chiedere che determinati pezzi pirotecnici siano depositati e custoditi secondo le prescrizioni in materia di esplosivi (art. 74–84). Se del caso, può autorizzare senza limiti di tempo la loro custodia in contenitori per esplosivi (art. 84) fino a un contenuto massimo di 25 kg di peso netto di sostanze o materie esplosive.[^122]
 
 <sup>2</sup> I pezzi pirotecnici delle categorie T1, T2 e P1 possono essere depositati e custoditi secondo le prescrizioni in materia di fuochi d’artificio (art. 87–89).
 
@@ -993,7 +987,7 @@ Sui cantieri e su altri luoghi d’utilizzazione, le scorte non devono eccedere 
 
 <sup>3</sup> I depositi devono avere almeno una porta che si apre nella direzione di fuga, contrassegnata come uscita di soccorso.
 
-<sup>4</sup> Gli impianti elettrici vanno installati secondo le regole riconosciute della tecnica per i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica valgono in particolare le norme IEC[^120] e CENELEC[^121]. In mancanza di norme internazionali armonizzate valgono le norme svizzere. Gli edifici sono muniti di una protezione contro i fulmini secondo i principi dell’ASE[^122].
+<sup>4</sup> Gli impianti elettrici vanno installati secondo le regole riconosciute della tecnica per i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica valgono in particolare le norme IEC[^123] e CENELEC[^124]. In mancanza di norme internazionali armonizzate valgono le norme svizzere. Gli edifici sono muniti di una protezione contro i fulmini secondo i principi dell’ASE[^125].
 
 <sup>5</sup> I locali destinati al deposito di fuochi d’artificio in quantità pari o inferiore a 300 kg di peso lordo sono considerati piccoli depositi. Possono essere situati in zone d’abitazione, ma vanno costruiti con materiali refrattari e non devono contenere altre merci o sostanze infiammabili.
 
@@ -1003,7 +997,7 @@ Sui cantieri e su altri luoghi d’utilizzazione, le scorte non devono eccedere 
 
 ###### Art. 88 Prescrizioni d’esercizio per grandi e piccoli depositi
 
-<sup>1</sup> Nei locali adibiti a deposito possono essere eseguiti soltanto lavori generali di immagazzinamento e di spedizione. Cartelli ben visibili devono ricordare il divieto di fumare e di utilizzare fiamme e luci libere. I pezzi pirotecnici vanno depositati in luogo fresco e asciutto e, per quanto possibile, nel loro imballaggio di spedizione o di confezione.[^123]
+<sup>1</sup> Nei locali adibiti a deposito possono essere eseguiti soltanto lavori generali di immagazzinamento e di spedizione. Cartelli ben visibili devono ricordare il divieto di fumare e di utilizzare fiamme e luci libere. I pezzi pirotecnici vanno depositati in luogo fresco e asciutto e, per quanto possibile, nel loro imballaggio di spedizione o di confezione.[^126]
 
 <sup>2</sup> L’accesso ai locali è autorizzato soltanto alle persone ivi occupate secondo le istruzioni dei sorveglianti responsabili. In assenza del personale, i locali sono chiusi a chiave.
 
@@ -1027,9 +1021,9 @@ Sui cantieri e su altri luoghi d’utilizzazione, le scorte non devono eccedere 
 
 I titolari di imprese commerciali e di negozi designano le persone responsabili di vigilare sul deposito, sulla spedizione e sulla vendita dei pezzi pirotecnici. Tali persone devono avere esperienza nella manipolazione degli esplosivi, conoscere le prescrizioni legali e, in caso di esplosione o d’incendio, essere in grado di prendere i necessari provvedimenti di sicurezza.
 
-# Titolo 7: Trasporto di esplosivi[^124]
+# Titolo 7: Trasporto di esplosivi[^127]
 
-###### Art. 91 Trasporto su strade industriali e fino a luogo d’utilizzazione[^125]
+###### Art. 91 Trasporto su strade industriali e fino a luogo d’utilizzazione[^128]
 
 <sup>1</sup> Sulle strade e vie che servono esclusivamente all’uso privato, le materie esplosive e i mezzi d’innesco possono essere trasportati sullo stesso veicolo. Vanno lasciati nei loro imballaggi di spedizione, disposti in compartimenti separati del veicolo.
 
@@ -1039,9 +1033,9 @@ I titolari di imprese commerciali e di negozi designano le persone responsabili 
 
 <sup>4</sup> Anche il trasporto di quantità esigue di esplosivi nonché il trasporto a mano sul luogo d’utilizzazione sono consentiti soltanto in imballaggi o contenitori chiusi e resistenti.
 
-###### Art. 91a[^126] Documentazione per il trasporto intracomunitario[^127]
+###### Art. 91a[^129] Documentazione per il trasporto intracomunitario[^130]
 
-<sup>1</sup> Gli esplosivi trasportati sono accompagnati dal «documento sul trasferimento intracomunitario di esplosivi» previsto dalla decisione 2004/388/CE[^128], sprovvisto degli emblemi dell’Unione europea.
+<sup>1</sup> Gli esplosivi trasportati sono accompagnati dal «documento sul trasferimento intracomunitario di esplosivi» previsto dalla decisione 2004/388/CE[^131], sprovvisto degli emblemi dell’Unione europea.
 
 <sup>2</sup> Gli eventuali emblemi dell’Unione europea già apposti in conformità alle norme UE possono essere mantenuti.
 
@@ -1055,9 +1049,9 @@ I titolari di imprese commerciali e di negozi designano le persone responsabili 
 
 <sup>2</sup> Per definire tali regole occorre segnatamente far capo alla documentazione relativa alla formazione e agli esami nonché alle indicazioni del fabbricante e alle istruzioni per l’uso.
 
-###### Art. 93 Responsabilità dei titolari di permesso d’uso[^129]
+###### Art. 93 Responsabilità dei titolari di permesso d’uso[^132]
 
-<sup>1</sup> Fatto salvo l’articolo 52 capoversi 6<sup>bis</sup> e 7, i lavori di brillamento e i lavori che implicano l’uso di pezzi pirotecnici delle categorie T2, P2 o F4 devono essere diretti da persone titolari di un permesso d’uso. Queste ultime sono responsabili dell’osservanza delle prescrizioni e delle regole generali riconosciute dalla tecnica.[^130]
+<sup>1</sup> Fatto salvo l’articolo 52 capoversi 6<sup>bis</sup> e 7, i lavori di brillamento e i lavori che implicano l’uso di pezzi pirotecnici delle categorie T2, P2 o F4 devono essere diretti da persone titolari di un permesso d’uso. Queste ultime sono responsabili dell’osservanza delle prescrizioni e delle regole generali riconosciute dalla tecnica.[^133]
 
 <sup>2</sup> Quando si ricorre a esperti qualificati, questi sono responsabili che l’esecuzione dei lavori della loro parte del progetto avvenga secondo le loro istruzioni.
 
@@ -1105,7 +1099,7 @@ I titolari di imprese commerciali e di negozi designano le persone responsabili 
 
 <sup>3</sup> Sugli apparecchi devono figurare i dati tecnici necessari per un’utilizzazione sicura.
 
-<sup>4</sup> Gli apparecchi devono inoltre essere conformi ai requisiti essenziali di sicurezza secondo la legge federale del 12 giugno 2009[^131] sulla sicurezza dei prodotti e dell’ordinanza del 19 maggio 2010[^132] sulla sicurezza dei prodotti.[^133]
+<sup>4</sup> Gli apparecchi devono inoltre essere conformi ai requisiti essenziali di sicurezza secondo la legge federale del 12 giugno 2009[^134] sulla sicurezza dei prodotti e dell’ordinanza del 19 maggio 2010[^135] sulla sicurezza dei prodotti.[^136]
 
 ###### Art. 99 Distanza di sicurezza dagli impianti di energia elettrica
 
@@ -1140,7 +1134,7 @@ I brillamenti in prossimità di vie di comunicazione o impianti di approvvigiona
 Il capo minatore provvede affinché:
 
 - a. il brillamento non metta in pericolo nessuno né la proprietà altrui né l’ambiente;
-- b. tutte le strade e gli accessi che portano nella zona di pericolo del brillamento siano sorvegliati e sbarrati per la durata del pericolo; per lo sbarramento delle vie di comunicazione pubbliche sono applicabili le prescrizioni dell’ordinanza del 13 novembre 1962[^134] sulle norme della circolazione stradale (ONC);
+- b. tutte le strade e gli accessi che portano nella zona di pericolo del brillamento siano sorvegliati e sbarrati per la durata del pericolo; per lo sbarramento delle vie di comunicazione pubbliche sono applicabili le prescrizioni dell’ordinanza del 13 novembre 1962[^137] sulle norme della circolazione stradale (ONC);
 - c. gli esplosivi sul luogo del brillamento siano al sicuro e vengano riconsegnati al termine dei lavori;
 - d. l’innesco possa avvenire soltanto sotto la sua sorveglianza.
 
@@ -1200,17 +1194,17 @@ Il capo minatore dà i seguenti segnali d’avvertimento:
 
 ###### Art. 108 Distruzione
 
-<sup>1</sup> Piccole quantità di esplosivi, come singole cartucce di esplosivo o singoli detonatori, possono essere distrutte mediante brillamento dai titolari di un permesso, anche se in esso non figura un’abilitazione esplicita.[^135]
+<sup>1</sup> Piccole quantità di esplosivi, come singole cartucce di esplosivo o singoli detonatori, possono essere distrutte mediante brillamento dai titolari di un permesso, anche se in esso non figura un’abilitazione esplicita.[^138]
 
 <sup>2</sup> La distruzione di quantità più grandi di esplosivi è considerata brillamento speciale e va effettuata secondo le istruzioni dell’INSAI.
 
-<sup>3</sup> I pezzi pirotecnici possono essere distrutti unicamente da fabbricanti e persone appositamente formate. Gli operatori economici sono tenuti a riprendere i pezzi pirotecnici e a consegnarli ai fini della loro distruzione a una persona competente ai sensi del presente capoverso.[^136]
+<sup>3</sup> I pezzi pirotecnici possono essere distrutti unicamente da fabbricanti e persone appositamente formate. Gli operatori economici sono tenuti a riprendere i pezzi pirotecnici e a consegnarli ai fini della loro distruzione a una persona competente ai sensi del presente capoverso.[^139]
 
 ###### Art. 109 Smaltimento o riconsegna
 
 Gli esplosivi e i pezzi pirotecnici che non possono essere distrutti in base all’articolo 108 sono smaltiti dal proprietario in modo rispettoso dell’ambiente o riconsegnati a tale scopo al fabbricante.
 
-# Titolo 9: Registri, sorveglianza, tasse e collaborazione tecnico-scientifica[^137]
+# Titolo 9: Registri, sorveglianza, tasse e collaborazione tecnico-scientifica[^140]
 
 ## Capitolo 1: Registri
 
@@ -1224,17 +1218,17 @@ Dagli elenchi dei fabbricanti, importatori, venditori e utilizzatori di esplosiv
 
 - a. le entrate, le uscite e le giacenze;
 - b. il nome e l’indirizzo dei fornitori e dei clienti nonché le date delle operazioni commerciali;
-- c.[^138] i dati di cui all’allegato 14.
+- c.[^141] i dati di cui all’allegato 14.
 
-<sup>2bis</sup> Gli elenchi devono soddisfare i requisiti di cui all’allegato 14.[^139]
+<sup>2bis</sup> Gli elenchi devono soddisfare i requisiti di cui all’allegato 14.[^142]
 
 <sup>3</sup> Gli elenchi forniscono informazioni sulle mutazioni quotidiane e sulla ricapitolazione mensile.
 
-<sup>4</sup> Quali giustificativi per quanto registrato occorre poter esibire in qualsiasi momento le fatture e i permessi d’acquisto. Gli utilizzatori devono inoltre poter presentare le attestazioni per tutte le forniture giornaliere destinate ai cantieri, firmate da una persona con conoscenze specialistiche.[^140]
+<sup>4</sup> Quali giustificativi per quanto registrato occorre poter esibire in qualsiasi momento le fatture e i permessi d’acquisto. Gli utilizzatori devono inoltre poter presentare le attestazioni per tutte le forniture giornaliere destinate ai cantieri, firmate da una persona con conoscenze specialistiche.[^143]
 
 <sup>5</sup> Se le materie esplosive sono preparate, in caricatori, soltanto sul luogo d’utilizzazione, è tenuto un registro sul genere e le quantità dei loro componenti.
 
-<sup>6</sup> I fabbricanti, gli importatori e i venditori di pezzi pirotecnici e di polvere da sparo devono tenere un registro per ciascun genere d’articolo, eccettuati i fuochi d’artificio delle categorie F1–F3 ammessi nel commercio al dettaglio, mentre gli utilizzatori vi sono obbligati soltanto per i pezzi pirotecnici delle categorie T2, P2 e F4. I registri, i permessi d’acquisto nonché le autorizzazioni per l’accensione vanno conservati in modo ordinato per almeno dieci anni.[^141]
+<sup>6</sup> I fabbricanti, gli importatori e i venditori di pezzi pirotecnici e di polvere da sparo devono tenere un registro per ciascun genere d’articolo, eccettuati i fuochi d’artificio delle categorie F1–F3 ammessi nel commercio al dettaglio, mentre gli utilizzatori vi sono obbligati soltanto per i pezzi pirotecnici delle categorie T2, P2 e F4. I registri, i permessi d’acquisto nonché le autorizzazioni per l’accensione vanno conservati in modo ordinato per almeno dieci anni.[^144]
 
 ## Capitolo 2: Vigilanza
 
@@ -1242,7 +1236,7 @@ Dagli elenchi dei fabbricanti, importatori, venditori e utilizzatori di esplosiv
 
 <sup>1</sup> I Cantoni sorvegliano il commercio degli esplosivi e dei pezzi pirotecnici, in particolare la loro fabbricazione, vendita, deposito, messa al sicuro e utilizzazione.
 
-<sup>2</sup> Informano immediatamente l’UCEP, se riscontrano esplosivi o pezzi pirotecnici non ammessi o non più utilizzabili. Possono inviare all’UCEP campioni per esame.
+<sup>2</sup> Informano immediatamente l’UCE, se riscontrano esplosivi o pezzi pirotecnici non ammessi o non più utilizzabili. Possono inviare all’UCE campioni per esame.
 
 <sup>3</sup> Almeno ogni due anni e senza preavviso, esaminano gli elenchi dei fabbricanti, dei venditori e degli utilizzatori obbligati a tenere registri. Il controllo è iscritto nell’elenco, indicando la data.
 
@@ -1252,20 +1246,20 @@ Dagli elenchi dei fabbricanti, importatori, venditori e utilizzatori di esplosiv
 
 <sup>1</sup> I controlli alla frontiera spettano agli organi doganali.
 
-<sup>2</sup> Gli invii per i quali manca l’autorizzazione d’importazione sono trattenuti e annunciati all’UCEP.
+<sup>2</sup> Gli invii per i quali manca l’autorizzazione d’importazione sono trattenuti e annunciati all’UCE.
 
 <sup>3</sup>
 
 Gli invii sono trattenuti e annunciati alla SECO, se:
 
 - a. manca l’autorizzazione d’esportazione;
-- b. per il transito manca la prova della fornitura giuridicamente conforme (art. 25 dell’O del 25 giu. 1977[^142] sul controllo dei beni a duplice impiego).
+- b. per il transito manca la prova della fornitura giuridicamente conforme (art. 25 dell’O del 25 giu. 1977[^145] sul controllo dei beni a duplice impiego).
 
 ## Capitolo 3: Tasse
 
-###### Art. 112a[^143] Applicabilità dell’ordinanza generale sugli emolumenti
+###### Art. 112a[^146] Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^144] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^147] sugli emolumenti.
 
 ###### Art. 113 Per le autorizzazioni
 
@@ -1277,19 +1271,19 @@ Franchi
 - b. autorizzazioni d’importazione (art. 31) da 50 a 1000
 - c. autorizzazioni di vendita (art. 35) da 50 a 500
 - d. permessi d’acquisto (art. 45) da 20 a 200
-- e.[^145] permessi d’acquisto per piccoli utilizzatori (art. 46) da 5 a 200
-- f. [^146] permessi d’acquisto per le categorie T2, P2 e F4 da 5 a 200
+- e.[^148] permessi d’acquisto per piccoli utilizzatori (art. 46) da 5 a 200
+- f. [^149] permessi d’acquisto per le categorie T2, P2 e F4 da 5 a 200
 - g. autorizzazioni eccezionali ai sensi degli articoli 30 e 33 da 100 a 500
 
-<sup>2</sup> Le tasse per il rilascio dei permessi d’uso (art. 57) sono disciplinate dall’ordinanza del 16 giugno 2006[^147] sugli emolumenti della SEFRI.[^148]
+<sup>2</sup> Le tasse per il rilascio dei permessi d’uso (art. 57) sono disciplinate dall’ordinanza del 16 giugno 2006[^150] sugli emolumenti della SEFRI.[^151]
 
 ###### Art. 114 Per gli esami di capacità cantonali
 
-Per gli esami presso un Cantone in vista del conseguimento del permesso d’uso, la tassa ammonta a 300–1000 franchi.[^149]
+Per gli esami presso un Cantone in vista del conseguimento del permesso d’uso, la tassa ammonta a 300–1000 franchi.[^152]
 
-###### Art. 115[^150] Per i controlli
+###### Art. 115[^153] Per i controlli
 
-<sup>1</sup> Per decisioni concernenti i provvedimenti adottati in caso di non conformità degli esplosivi o dei pezzi pirotecnici (art. 17 e 25*b*), la tassa riscossa è compresa tra 100 e 5000 franchi.[^151]
+<sup>1</sup> Per decisioni concernenti i provvedimenti adottati in caso di non conformità degli esplosivi o dei pezzi pirotecnici (art. 17 e 25*b*), la tassa riscossa è compresa tra 100 e 5000 franchi.[^154]
 
 <sup>2</sup> Per controlli susseguenti ai sensi dell’articolo 16 possono essere riscosse tasse comprese tra 50 e 5000 franchi, se viene riscontrato che l’esplosivo non è conforme oppure che la dichiarazione o l’attestato di conformità non è sufficiente.
 
@@ -1303,13 +1297,13 @@ Alle tasse sono aggiunti gli esborsi relativi ai costi supplementari, segnatamen
 - b. le spese di viaggio e di trasporto;
 - c. i costi per i compiti che l’autorità competente fa eseguire a terzi.
 
-## Capitolo 4: Collaborazione tecnico-scientifica[^152]
+## Capitolo 4: Collaborazione tecnico-scientifica[^155]
 
-###### Art. 117[^153]
+###### Art. 117[^156]
 
-L’UCEP può collaborare con servizi tecnico-scientifici, in particolare con il Servizio scientifico di ricerca dell’Istituto forense di Zurigo. La collaborazione è disciplinata su base contrattuale.
+L’UCE può collaborare con servizi tecnico-scientifici, in particolare con il Servizio scientifico di ricerca dell’Istituto forense di Zurigo. La collaborazione è disciplinata su base contrattuale.
 
-# Titolo 9a:[^154] Banca dati BARBARA
+# Titolo 9a:[^157] Banca dati BARBARA
 
 ###### Art. 117a Scopo
 
@@ -1325,12 +1319,14 @@ BARBARA è composta di:
 
 - a. dati sulle autorizzazioni;
 - b. dati sullo scambio di comunicazioni e informazioni;
-- c. dati su eventi collegati al commercio di esplosivi, pezzi pirotecnici e polvere da sparo;
+- c.[^158] ...
 - d. documentazione tecnica.
 
 ###### Art. 117d Contenuto
 
-L’UCEP tratta in BARBARA i dati personali seguenti:
+<sup>1</sup>
+
+L’UCE tratta in BARBARA i dati personali seguenti:
 
 - a. i numeri d’identificazione attribuiti (art. 24);
 - b. le autorizzazioni di fabbricazione rilasciate (art. 27);
@@ -1339,12 +1335,7 @@ L’UCEP tratta in BARBARA i dati personali seguenti:
 - e. le autorizzazioni di vendita rilasciate (art. 35);
 - f. la gestione della corrispondenza e delle pratiche.
 
-<sup>2</sup>
-
-BARBARA contiene i seguenti dati resi anonimi sul commercio di esplosivi, pezzi pirotecnici e polvere da sparo:
-
-- a. i rapporti di polizia;
-- b. i rapporti d’inchiesta, segnatamente del Servizio scientifico di ricerca dell’Istituto forense di Zurigo.
+<sup>2</sup> ...[^159]
 
 ###### Art. 117e Diritti d’accesso
 
@@ -1352,8 +1343,8 @@ BARBARA contiene i seguenti dati resi anonimi sul commercio di esplosivi, pezzi 
 
 Le seguenti autorità possono accedere per mezzo di una procedura di richiamo ai dati registrati in BARBARA:
 
-- a. l’UCEP e i servizi cantonali responsabili dell’esecuzione della legislazione sugli esplosivi;
-- b. la Polizia giudiziaria federale per l’adempimento dei suoi compiti disciplinati dalla legge federale del 7 ottobre 1994[^155] sugli Uffici centrali di polizia giudiziaria della Confederazione, dal Codice di procedura penale[^156] e dalla legge federale del 23 dicembre 2011[^157] sulla protezione extraprocessuale dei testimoni.
+- a.[^160] l’UCE;
+- b. la Polizia giudiziaria federale per l’adempimento dei suoi compiti disciplinati dalla legge federale del 7 ottobre 1994[^161] sugli Uffici centrali di polizia giudiziaria della Confederazione, dal Codice di procedura penale[^162] e dalla legge federale del 23 dicembre 2011[^163] sulla protezione extraprocessuale dei testimoni.
 - c. il consulente per la protezione dei dati di fedpol per l’adempimento dei suoi compiti di controllo;
 - d. le persone incaricate della manutenzione informatica e della programmazione per l’adempimento dei loro compiti.
 
@@ -1361,16 +1352,16 @@ Le seguenti autorità possono accedere per mezzo di una procedura di richiamo ai
 
 ###### Art. 117f Trasmissione dei dati
 
-<sup>1</sup> L’UCEP può trasmettere dati a terzi, nella misura in cui essi ne abbiano bisogno per adempiere i loro compiti legali e siano autorizzati a trattarli.
+<sup>1</sup> L’UCE può trasmettere dati a terzi, nella misura in cui essi ne abbiano bisogno per adempiere i loro compiti legali e siano autorizzati a trattarli.
 
 <sup>2</sup>
 
-Su richiesta, l’UCEP può trasmettere dati registrati nella banca dati in particolare alle seguenti autorità, nella misura in cui esse ne abbiano bisogno per adempiere i loro compiti legali e siano autorizzate a trattarli:
+Su richiesta, l’UCE può trasmettere dati registrati nella banca dati in particolare alle seguenti autorità, nella misura in cui esse ne abbiano bisogno per adempiere i loro compiti legali e siano autorizzate a trattarli:
 
 - a. alle autorità di perseguimento penale federali e cantonali;
 - b. all’Istituto forense di Zurigo;
 - c. alla SUVA;
-- d.[^158] alla SEFRI.
+- d.[^164] alla SEFRI.
 
 ###### Art. 117g Verbalizzazione
 
@@ -1384,7 +1375,7 @@ Il trattamento dei dati in BARBARA è verbalizzato. I verbali sono conservati pe
 
 ###### Art. 117i Archiviazione
 
-L’offerta di dati all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 1992[^159] sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998[^160] sull’archiviazione.
+L’offerta di dati all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 1992[^165] sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998[^166] sull’archiviazione.
 
 ###### Art. 117j Sicurezza dei dati
 
@@ -1392,14 +1383,14 @@ L’offerta di dati all’Archivio federale è retta dall’articolo 21 della le
 
 La sicurezza dei dati è retta:
 
-- a. dall’articolo 7 della legge federale del 19 giugno 1992[^161] sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^162] sui ciber-rischi.[^163]
+- a. dall’articolo 7 della legge federale del 19 giugno 1992[^167] sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^168] sui ciber-rischi.[^169]
 
-<sup>2</sup> L’UCEP adotta le misure organizzative necessarie per impedire l’accesso non autorizzato ai dati.
+<sup>2</sup> L’UCE adotta le misure organizzative necessarie per impedire l’accesso non autorizzato ai dati.
 
 ###### Art. 117k Diritto all’informazione
 
-Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992[^164] sulla protezione dei dati.
+Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992[^170] sulla protezione dei dati.
 
 ###### Art. 117l Regolamento sul trattamento dei dati
 
@@ -1407,24 +1398,24 @@ Fedpol emana un regolamento sul trattamento dei dati in Barbara.
 
 # Titolo 10: Disposizioni finali
 
-###### Art. 118[^165] Allegati
+###### Art. 118[^171] Allegati
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–16 alle circostanze.
 
-###### Art. 119[^166]
+###### Art. 119[^172]
 
-###### Art. 119a[^167] Disposizioni transitorie concernenti la modifica del 12 maggio 2010
+###### Art. 119a[^173] Disposizioni transitorie concernenti la modifica del 12 maggio 2010
 
-<sup>1</sup> e <sup>2</sup> ...[^168]
+<sup>1</sup> e <sup>2</sup> ...[^174]
 
 - a. 1° gennaio 2012 per i fuochi d’artificio delle categorie F1–F3;
 - b. 1° gennaio 2014 per le categorie T1, T2, P1, P2, P3 e F4.
 
 <sup>3</sup> Con l’entrata in vigore della modifica del 12 maggio 2010, i pezzi pirotecnici non necessitano di alcun attestato di conformità, se la loro ammissione è avvenuta conformemente al diritto anteriore e non è ancora scaduta. Quest’esenzione è valida fino alla scadenza dell’ammissione, tuttavia non oltre il 3 luglio 2017.
 
-<sup>4</sup> ...[^169]
+<sup>4</sup> ...[^175]
 
-<sup>5</sup> Se per un pezzo pirotecnico non sono state ancora definite le norme necessarie per la procedura di valutazione della conformità, prevista dall’articolo 25, l’UCEP è competente per l’ammissione secondo le disposizioni dell’allegato 16.
+<sup>5</sup> Se per un pezzo pirotecnico non sono state ancora definite le norme necessarie per la procedura di valutazione della conformità, prevista dall’articolo 25, l’UCE è competente per l’ammissione secondo le disposizioni dell’allegato 16.
 
 <sup>6</sup> I pezzi pirotecnici della categoria T2 possono essere forniti all’acquirente senza permesso d’uso, finché il permesso d’uso per pezzi pirotecnici e il permesso d’acquisto per questa categoria non saranno disponibili, tuttavia al massimo fino al 1° gennaio 2014.
 
@@ -1434,15 +1425,15 @@ Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–1
 
 <sup>9</sup> I permessi di brillamento A con data anteriore al 1° gennaio 1991 nonché la menzione speciale per staccare valanghe con data d’esame anteriore al 1° gennaio 1988 abilitano soltanto all’utilizzazione entro i limiti finora ammessi.
 
-###### Art. 119b[^170] Disposizione transitoria concernente l’identificazione e la tracciabilità degli esplosivi
+###### Art. 119b[^176] Disposizione transitoria concernente l’identificazione e la tracciabilità degli esplosivi
 
-I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13 devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.[^171]
+I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13 devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.[^177]
 
-###### Art. 119c[^172] Disposizione transitoria concernente le etichette dei pezzi pirotecnici
+###### Art. 119c[^178] Disposizione transitoria concernente le etichette dei pezzi pirotecnici
 
 Le etichette dei pezzi pirotecnici recanti la vecchia denominazione delle categorie (1–4) sono ammesse sul mercato al massimo fino al 31 gennaio 2026.
 
-###### Art. 119d[^173] Disposizioni transitorie della modifica del 12 aprile 2017
+###### Art. 119d[^179] Disposizioni transitorie della modifica del 12 aprile 2017
 
 <sup>1</sup>
 
@@ -1453,15 +1444,19 @@ Le autorizzazioni di fabbricazione o d’importazione possono essere rilasciate 
 
 <sup>2</sup> Le autorizzazioni di fabbricazione o d’importazione rilasciate prima del 3 luglio 2017 rimangono valide fino alla loro scadenza.
 
-<sup>3</sup> ...[^174]
+<sup>3</sup> ...[^180]
 
-###### Art. 119e[^175] Disposizione transitoria della modifica del 18 novembre 2020
+###### Art. 119e[^181] Disposizione transitoria della modifica del 18 novembre 2020
 
 I pezzi pirotecnici la cui fabbricazione o importazione è stata autorizzata secondo l’articolo 119*d* capoversi 1 e 2 possono essere messi a disposizione sul mercato al massimo fino al 31 gennaio 2023.
 
+###### Art. 119f[^182] Disposizione transitoria della modifica del 25 maggio 2022
+
+I dati di cui agli articoli 117*c* lettera c e 117*d* capoverso 2 contenuti in BARBARA al momento dell’entrata in vigore della modifica del 25 maggio 2022, sono trasferiti nel sistema d’informazione di cui all’articolo 21 della legge federale del 25 settembre 2020[^183] sui precursori di sostanze esplodenti (LPre) (art. 22 lett. f LPre).
+
 ###### Art. 120 Abrogazione del diritto previgente
 
-L’ordinanza sugli esplosivi del 26 marzo 1980[^176] è abrogata.
+L’ordinanza sugli esplosivi del 26 marzo 1980[^184] è abrogata.
 
 ###### Art. 121 Entrata in vigore
 
@@ -1536,7 +1531,7 @@ Allegato 2
 - 6. Fuochi d’artificio della categoria F2:
 - «Non può essere fornito a persone di meno di 16 anni», «Da usarsi soltanto in spazi aperti» ed eventualmente la distanza minima o le distanze minime di sicurezza.
 - 7. Fuochi d’artificio della categoria F3:
-- «Non può essere fornito a persone di meno di 18 anni», «Da usarsi soltanto in spazi aperti» ed eventualmente la distanza minima o le distanze minime di sicurezza.
+- «Non può essere fornito a persone di meno di 18 anni», «Da usarsi soltanto in spazi aperti» ed eventualmente la distanza minima o le distanze minime di sicurezza.<br>
 - 8. Fuochi d’artificio della categoria F4:
 - «Può essere fornito soltanto dietro presentazione di un permesso d’acquisto o di un’autorizzazione per l’accensione. Può essere usato esclusivamente da persone con conoscenze specialistiche, titolari di un permesso d’uso», nonché la distanza minima o le distanze minime di sicurezza.
 
@@ -1794,7 +1789,7 @@ F = bretella per trasporto
 
 G = materia esplosiva
 
-Allegati 12.1-13
+Allegati 12.1–13
 
 Allegato 14
 
@@ -1822,26 +1817,26 @@ Le disposizioni del presente allegato non si applicano:
 
 <sup>4</sup> L’identificazione univoca comprende:
 
-- a. una parte leggibile a occhio nudo contenente il nome del fabbricante, un codice alfanumerico composto delle lettere CH che indicano il territorio svizzero come luogo di produzione o d’importazione, di tre cifre che indicano il sito di fabbricazione (assegnate dall’UCEP), del codice univoco del prodotto e delle informazioni logistiche indicate dal fabbricante;
+- a. una parte leggibile a occhio nudo contenente il nome del fabbricante, un codice alfanumerico composto delle lettere CH che indicano il territorio svizzero come luogo di produzione o d’importazione, di tre cifre che indicano il sito di fabbricazione (assegnate dall’UCE), del codice univoco del prodotto e delle informazioni logistiche indicate dal fabbricante;
 - b. un numero d’identificazione a lettura elettronica, sotto forma di codice a barre o di codice a matrice, direttamente collegato al codice d’identificazione alfanumerico secondo l’esempio qui riportato:
 
 [Bild]
 
-<sup>5</sup> Qualora le dimensioni troppo ridotte degli articoli non consentano di contrassegnarli con l’identificazione univoca completa ai sensi del capoverso 4, sono sufficienti il codice alfanumerico composto delle lettere CH che indicano il territorio svizzero come luogo di produzione o d’importazione e di tre cifre che indicano il sito di fabbricazione (assegnate dall’UCEP) nonché un identificativo a lettura elettronica, sotto forma di codice a barre o di codice a matrice, direttamente collegato al codice d’identificazione alfanumerico.
+<sup>5</sup> Qualora le dimensioni troppo ridotte degli articoli non consentano di contrassegnarli con l’identificazione univoca completa ai sensi del capoverso 4, sono sufficienti il codice alfanumerico composto delle lettere CH che indicano il territorio svizzero come luogo di produzione o d’importazione e di tre cifre che indicano il sito di fabbricazione (assegnate dall’UCE) nonché un identificativo a lettura elettronica, sotto forma di codice a barre o di codice a matrice, direttamente collegato al codice d’identificazione alfanumerico.
 
 <sup>6</sup> Qualora gli articoli non possano essere contrassegnati con l’identificazione univoca di cui al capoverso 5 a causa delle loro dimensioni o della loro particolare forma o progettazione, detta identificazione va apposta su ogni unità elementare d’imballaggio.
 
 <sup>7</sup> Ciascuna unità elementare d’imballaggio è sigillata.
 
-<sup>8</sup> Su ogni detonatore o carica di rinforzo oggetto della deroga di cui al capoverso 6 sono apposte tramite marcatura, in forma indelebile e in modo da essere chiaramente leggibili, le lettere CH che indicano il territorio svizzero come luogo di produzione o d’importazione e le tre cifre che indicano il sito di fabbricazione (assegnate dall’UCEP). Il numero di detonatori e di cariche di rinforzo contenuti è stampato su ogni unità elementare d’imballaggio.
+<sup>8</sup> Su ogni detonatore o carica di rinforzo oggetto della deroga di cui al capoverso 6 sono apposte tramite marcatura, in forma indelebile e in modo da essere chiaramente leggibili, le lettere CH che indicano il territorio svizzero come luogo di produzione o d’importazione e le tre cifre che indicano il sito di fabbricazione (assegnate dall’UCE). Il numero di detonatori e di cariche di rinforzo contenuti è stampato su ogni unità elementare d’imballaggio.
 
 <sup>9</sup> Ogni miccia detonante oggetto della deroga di cui al capoverso 6 reca l’identificazione univoca apposta tramite marcatura sulla bobina e, se del caso, su ogni unità elementare d’imballaggio.
 
 <sup>10</sup> I distributori che riconfezionano gli esplosivi devono assicurarsi che l’identificazione univoca sia apposta sull’esplosivo e su ogni unità elementare d’imballaggio.
 
-<sup>11</sup> Se il sito di fabbricazione si trova al di fuori del territorio svizzero o dello Spazio economico europeo (SEE), il fabbricante con sede in Svizzera o nel SEE contatta l’UCEP o l’autorità nazionale dello Stato d’importazione membro del SEE per richiedere l’assegnazione di un codice per il sito di fabbricazione.
+<sup>11</sup> Se il sito di fabbricazione si trova al di fuori del territorio svizzero o dello Spazio economico europeo (SEE), il fabbricante con sede in Svizzera o nel SEE contatta l’UCE o l’autorità nazionale dello Stato d’importazione membro del SEE per richiedere l’assegnazione di un codice per il sito di fabbricazione.
 
-<sup>12</sup> Se il sito di fabbricazione si trova al di fuori del territorio svizzero o del SEE e il fabbricante non ha sede né in Svizzera né nel SEE, l’importatore degli esplosivi in questione deve contattare l’UCEP o l’autorità nazionale dello Stato d’importazione membro del SEE per richiedere l’assegnazione di un codice per il sito di fabbricazione.
+<sup>12</sup> Se il sito di fabbricazione si trova al di fuori del territorio svizzero o del SEE e il fabbricante non ha sede né in Svizzera né nel SEE, l’importatore degli esplosivi in questione deve contattare l’UCE o l’autorità nazionale dello Stato d’importazione membro del SEE per richiedere l’assegnazione di un codice per il sito di fabbricazione.
 
 ## 3 Marcatura e apposizione dell’identificazione
 
@@ -1921,7 +1916,7 @@ Allegato 15
 
 # Equivalenze terminologiche
 
-Per interpretare correttamente le direttive 2014/28/UE[^177], 2013/29/UE[^178] e 2008/43/CE[^179] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
+Per interpretare correttamente le direttive 2014/28/UE[^185], 2013/29/UE[^186] e 2008/43/CE[^187] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
 
 ## 1. Espressioni in tedesco
 
@@ -1992,7 +1987,7 @@ Allegato 16
 
 ## 1 Ammissione
 
-<sup>1</sup> L’UCEP può rinunciare alla procedura d’ammissione, se la sicurezza è garantita da altre misure.
+<sup>1</sup> L’UCE può rinunciare alla procedura d’ammissione, se la sicurezza è garantita da altre misure.
 
 <sup>2</sup> Non necessitano dell’ammissione i pezzi pirotecnici incorporati in prodotti che a loro volta sottostanno a un obbligo d’esame riconosciuto.
 
@@ -2030,7 +2025,7 @@ vuoto = nessun accesso
 
 |  | Dati sulle autorizzazioni (DANTRAG) | Dati<br>amministrativi (DANTRAG) | Dati<br>sugli eventi (EREIGNISSE) | Biblioteca<br><br>(BIBLIOTHEK) |
 |---|---|---|---|---|
-| Ufficio centrale Esplosivi <br>e pirotecnica | B | B | B | B |
+| Ufficio centrale Esplosivi | B | B | B | B |
 
 ## Fornitori di servizi informatici fedpol
 
@@ -2046,12 +2041,6 @@ vuoto = nessun accesso
 | Divisione Indagini<br>Interventi speciali | A | A | A |  |
 | Divisione Indagini<br>Protezione dello Stato | A | A | A |  |
 
-## Autorità cantonali competenti
-
-|  | Dati sulle autorizzazioni (DANTRAG) | Dati amministrativi (DANTRAG) | Dati<br>sugli eventi (EREIGNISSE) | Biblioteca<br><br>(BIBLIOTHEK) |
-|---|---|---|---|---|
-| Uffici degli esplosivi | A | A | A | A |
-
 [^1]: RS 941.41
 [^2]: Nuova espr. giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229). Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: RS 822.11
@@ -2063,7 +2052,7 @@ vuoto = nessun accesso
 [^9]: RS 814.012
 [^10]: Nuovo testo giusta l’all. 6 n. 8 dell’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
 [^11]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^12]: Nuove espressioni giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247). Di detta mod. è tenuto conto in tutto il presente testo.
+[^12]: Nuove espr. giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247). Di detta mod. è tenuto conto in tutto il presente testo.
 [^13]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^14]: Introdotta dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^15]: Direttiva 2014/28/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla messa a disposizione sul mercato e al controllo degli esplosivi per uso civile (rifusione), versione della GU L 96 del 29.3.2014, pag. 1.
@@ -2073,161 +2062,169 @@ vuoto = nessun accesso
 [^19]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^20]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^21]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^22]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^23]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^24]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^22]: Nuova espr. giusta l’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353). Di detta mod. è tenuto conto in tutto il presente testo
+[^23]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^24]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^25]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^26]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^26]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
 [^27]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^28]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^29]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^30]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^29]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^30]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
 [^31]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^32]: Abrogata dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-[^33]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-[^34]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^35]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^36]: RS 930.11
+[^32]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^33]: Nuovo testo giusta l’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^34]: Abrogata dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+[^35]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+[^36]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^37]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^38]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^39]: Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è pubblicato nella RU. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+[^38]: RS 930.11
+[^39]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
 [^40]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^41]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^41]: Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è pubblicato nella RU. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 [^42]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^43]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^44]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^45]: RS 946.512
-[^46]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^47]: Nuova espr. giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229). Di detta mod. é tenuto conto in tutto il presente testo.
-[^48]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^49]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^43]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^44]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^45]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^46]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^47]: RS 946.512
+[^48]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^49]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^50]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^51]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^52]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^53]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^54]: RS 0.741.621
-[^55]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^56]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^57]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^58]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^52]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^53]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^54]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^55]: RS 0.741.621
+[^56]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^57]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^58]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^59]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^60]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^61]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^62]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^63]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^64]: RS 930.11
-[^65]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^66]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^61]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^62]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^63]: Nuovo testo giusta l’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^64]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^65]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^66]: RS 930.11
 [^67]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^68]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^69]: RS 0.741.621
-[^70]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 347).
-[^71]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^72]: Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è pubblicato nella RU. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+[^68]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^69]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^70]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^71]: RS 0.741.621
+[^72]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 347).
 [^73]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^74]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^75]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^76]: Figura nell’all. A dell’ADR (RS 0.741.621). Questo all. non è pubblicato nella RU. Il testo può essere ordinato presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
-[^77]: Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 347).
-[^78]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^79]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^80]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^81]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^82]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^74]: Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è pubblicato nella RU. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+[^75]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^76]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^77]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^78]: Figura nell’all. A dell’ADR (RS 0.741.621). Questo all. non è pubblicato nella RU. Il testo può essere ordinato presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+[^79]: Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 347).
+[^80]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^81]: Abrogato dall’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, con effetto dal 1° gen. 2023 (RU 2022 353).
+[^82]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^83]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^84]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^85]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^86]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^87]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
-[^88]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^89]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^90]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^91]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-[^92]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^93]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^94]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 28 mag. 2020 al 27 gen. 2021 (RU 2020 1829).
-[^95]: Introdotto dal n. I dell’O del 13 gen. 2021, in vigore dal 28 gen. 2021 al 31 dic. 2022 (RU 2021 25).
-[^96]: Nuova espr. giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229). Di detta mod. é tenuto conto in tutto il presente testo.
-[^97]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^98]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^99]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^87]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^88]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^89]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
+[^90]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^91]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^92]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^93]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+[^94]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^95]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^96]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 28 mag. 2020 al 27 gen. 2021 (RU 2020 1829).
+[^97]: Introdotto dal n. I dell’O del 13 gen. 2021, in vigore dal 28 gen. 2021 al 31 dic. 2022 (RU 2021 25).
+[^98]: Nuova espr. giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229). Di detta mod. é tenuto conto in tutto il presente testo.
+[^99]: Nuovo testo giusta l’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
 [^100]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^101]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^102]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^103]: Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^103]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^104]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^105]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^106]: RS 822.113/.114
+[^106]: Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^107]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^108]: Il testo delle prescrizioni può essere ottenuto presso l’Associazione degli istituti cantonali di assicurazione antincendio (AICAA), Bundesgasse 20, 3001 Bern; www.vkf.ch
-[^109]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^110]: Il testo della norma può essere consultato gratuitamente o ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^111]: Vedi la nota all’art. 73 cpv. 1.
+[^108]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^109]: RS 822.113/.114
+[^110]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^111]: Il testo delle prescrizioni può essere ottenuto presso l’Associazione degli istituti cantonali di assicurazione antincendio (AICAA), Bundesgasse 20, 3001 Bern; www.vkf.ch
 [^112]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^113]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^114]: International Electrotechnical Commission; le norme sono consultabili gratuitamente o ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^115]: Comité Européen de Normalisation Electrotecnique; le norme sono consultabili gratuitamente o ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^116]: I principi sono ottenibili presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
-[^117]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^118]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^119]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^120]: International Electrotechnical Commission; le norme sono ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^121]: Comité Européen de Normalisation Electrotecnique; le norme sono ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^122]: I principi sono ottenibili presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
-[^123]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^124]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^125]: Introdotta dal n. I dell’O del 21 set. 2012 (RU 2012 5315). Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^126]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
+[^113]: Il testo della norma può essere consultato gratuitamente o ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^114]: Vedi la nota all’art. 73 cpv. 1.
+[^115]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^116]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^117]: International Electrotechnical Commission; le norme sono consultabili gratuitamente o ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^118]: Comité Européen de Normalisation Electrotecnique; le norme sono consultabili gratuitamente o ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^119]: I principi sono ottenibili presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
+[^120]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^121]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^122]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^123]: International Electrotechnical Commission; le norme sono ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^124]: Comité Européen de Normalisation Electrotecnique; le norme sono ottenibili a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^125]: I principi sono ottenibili presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
+[^126]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^127]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^128]: Decisione 2004/388/CE della Commissione, del 15 apr. 2004, relativa alla documentazione sul trasferimento intracomunitario di esplosivi, GU L 120 del 24.4.2004, pag. 43; modificata da ultimo dalla decisione 2010/347/UE, GU L 155 del 22.6.2010, pag. 54.
-[^129]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^130]: Nuovo testo giusta il n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
-[^131]: RS 930.11
-[^132]: RS 930.111
-[^133]: Nuovo testo giusta l’all. 4 n. II 12 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-[^134]: RS 741.11
-[^135]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^136]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^137]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^138]: Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^139]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^140]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^141]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^142]: [RU 1997 1704; 1999 2471; 2000 187 art. 21 n. 11; 2002 349 n. II; 2005 601 all. 7 n. 43537; 2007 1469 all. 4 n. 63; 2008 5525 all. 4 n. II 3; 2009 6937 all. 4 n. II 22; 2011 3981; 2012 1703 all. 6 n. II 1, 1773 6781 appendice 2 n. 4; 2014 2507, 4553; 2016 493. RU 2016 2195 art. 30]. Vedi ora l’O del 3 giu. 2016 (RS 946.202.1).
-[^143]: Introdotto dall’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^144]: RS 172.041.1
-[^145]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^146]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^147]: RS 412.109.3
-[^148]: Introdotto dall’all. n. 5 dell’O dal 16 giu. 2006 sugli emolumenti della SEFRI (RU 2006 2639). Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^128]: Introdotta dal n. I dell’O del 21 set. 2012 (RU 2012 5315). Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^129]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
+[^130]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^131]: Decisione 2004/388/CE della Commissione, del 15 apr. 2004, relativa alla documentazione sul trasferimento intracomunitario di esplosivi, GU L 120 del 24.4.2004, pag. 43; modificata da ultimo dalla decisione 2010/347/UE, GU L 155 del 22.6.2010, pag. 54.
+[^132]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^133]: Nuovo testo giusta il n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
+[^134]: RS 930.11
+[^135]: RS 930.111
+[^136]: Nuovo testo giusta l’all. 4 n. II 12 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^137]: RS 741.11
+[^138]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^139]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^140]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^141]: Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^142]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^143]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^144]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^145]: [RU 1997 1704; 1999 2471; 2000 187 art. 21 n. 11; 2002 349 n. II; 2005 601 all. 7 n. 43537; 2007 1469 all. 4 n. 63; 2008 5525 all. 4 n. II 3; 2009 6937 all. 4 n. II 22; 2011 3981; 2012 1703 all. 6 n. II 1, 1773 6781 appendice 2 n. 4; 2014 2507, 4553; 2016 493. RU 2016 2195 art. 30]. Vedi ora l’O del 3 giu. 2016 (RS 946.202.1).
+[^146]: Introdotto dall’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^147]: RS 172.041.1
+[^148]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^149]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^150]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^151]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^152]: Introdotto dall’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^150]: RS 412.109.3
+[^151]: Introdotto dall’all. n. 5 dell’O dal 16 giu. 2006 sugli emolumenti della SEFRI (RU 2006 2639). Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^152]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 [^153]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^154]: Introdotto dall’appendice 2 n. 3 dell’O l’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^155]: RS 360
-[^156]: RS 312.0
-[^157]: RS 312.2
-[^158]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^159]: RS 235.1
-[^160]: RS 152.1
-[^161]: RS 235.1
-[^162]: RS 120.73
-[^163]: Nuovo testo giusta l’all. n. 37 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^164]: RS 235.1
-[^165]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^166]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-[^167]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^168]: Abrogati dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2627).
-[^169]: Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
-[^170]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
-[^171]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
-[^172]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^173]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
-[^174]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
-[^175]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
-[^176]: [RU 1980 536; 1984 424; 1990 1982; 1998 993; 2000 187 art. 21 n. 9, 291 n. II 8]
-[^177]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^178]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^179]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^154]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^155]: Introdotto dall’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^156]: Nuovo testo giusta l’appendice 2 n. 3 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^157]: Introdotto dall’appendice 2 n. 3 dell’O l’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^158]: Abrogata dall’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, con effetto dal 1° gen. 2023 (RU 2022 353).
+[^159]: Abrogato dall’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, con effetto dal 1° gen. 2023 (RU 2022 353).
+[^160]: Nuovo testo giusta l’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^161]: RS 360
+[^162]: RS 312.0
+[^163]: RS 312.2
+[^164]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^165]: RS 235.1
+[^166]: RS 152.1
+[^167]: RS 235.1
+[^168]: RS 120.73
+[^169]: Nuovo testo giusta l’all. n. 37 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^170]: RS 235.1
+[^171]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^172]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+[^173]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^174]: Abrogati dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2627).
+[^175]: Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
+[^176]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
+[^177]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
+[^178]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^179]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
+[^180]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
+[^181]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
+[^182]: Introdotto dall’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^183]: RS 941.42
+[^184]: [RU 1980 536; 1984 424; 1990 1982; 1998 993; 2000 187 art. 21 n. 9, 291 n. II 8]
+[^185]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^186]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^187]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
