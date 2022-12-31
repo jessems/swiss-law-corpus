@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/217"
 title: "Ordinanza dell'Assemblea federale del 18 marzo 2016 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs)"
 short: "OEs"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-217-20180101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-217-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’Assemblea federale <br>sull’organizzazione dell’esercito
 
 (Organizzazione dell’esercito, OEs)
 
-del 18 marzo 2016 (Stato 1° gennaio 2018)
+del 18 marzo 2016 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -46,15 +46,14 @@ L’esercito si articola in:
 - b.
   Comando Operazioni, comprendente:
   - 1. il Servizio informazioni militare,
-  - 2. le Forze terrestri, comprendenti tre brigate meccanizzate e il comando forze speciali,
-  - 3. quattro divisioni territoriali,
+  - 2.[^3] le Forze terrestri, comprendenti le tre brigate meccanizzate,
+  - 3.[^4] le quattro divisioni territoriali,
   - 4. il comando polizia militare,
-  - 5. le Forze aeree, comprendenti il Comando Impiego Forze aeree e una brigata d’istruzione e d’allenamento delle Forze aeree,
-  - 6. il Centro di competenza SWISSINT;
-- c.
-  Comando Supporto, comprendente:
-  - 1. la Base logistica dell’esercito, comprendente una brigata logistica e la Sanità militare,
-  - 2. la Base d’aiuto alla condotta, comprendente una brigata d’aiuto alla condotta;
+  - 5.[^5] le Forze aeree, comprendenti la brigata d’aviazione e la brigata DTA,
+  - 6. il Centro di competenza SWISSINT,
+  - 7.[^6] il comando forze speciali;
+- c.[^7] Base logistica dell’esercito, comprendente la brigata logistica e la Sanità militare;
+- c<sup>bis</sup>.[^8] Comando Ciber, comprendente la brigata di aiuto alla condotta;
 - d.
   Comando Istruzione, comprendente:
   - 1. l’Istruzione superiore dei quadri,
@@ -91,15 +90,26 @@ Dopo l’entrata in vigore della presente ordinanza il Consiglio federale introd
 - b. i cambiamenti di incorporazione e le nuove incorporazioni che il passaggio rende necessari;
 - c. l’articolazione dell’esercito.
 
+###### Art. 6a[^9] Disposizione transitoria della modifica del 18 marzo 2022
+
+Il Consiglio federale istituisce il Comando Ciber entro due anni dall’entrata in vigore della modifica del 18 marzo 2022.
+
 ###### Art. 7 Abrogazione di un altro atto normativo
 
-L’organizzazione dell’esercito del 4 ottobre 2002[^3] è abrogata.
+L’organizzazione dell’esercito del 4 ottobre 2002[^10] è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
-La presente ordinanza entra in vigore simultaneamente alla modifica del 18 marzo 2016[^4] della legge militare del 3 febbraio 1995.
+La presente ordinanza entra in vigore simultaneamente alla modifica del 18 marzo 2016[^11] della legge militare del 3 febbraio 1995.
 
 [^1]: RS 510.10
 [^2]: FF 2014 5939
-[^3]: [RU 2003 4027, 2004 5047 n. III, 2007 2971, 2009 3131 n. III 6921 n. I 6]
-[^4]: RU 2017 2297. In vigore dal 1° gen. 2018.
+[^3]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^4]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^5]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^6]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^7]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^8]: Introdotta dal n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^9]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
+[^10]: [RU 2003 4027; 2004 5047 n. III; 2007 2971; 2009 3131 n. III, 6921 n. I 6]
+[^11]: RU 2017 2297. In vigore dal 1° gen. 2018.
