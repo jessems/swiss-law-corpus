@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/3282/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/3454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Krankenversicherung
 
 (EG-KVG)
 
-vom 09.11.1995 (Stand 01.12.2021)
+vom 09.11.1995 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -51,7 +51,9 @@ als Gesetz:[^3]
 
 <sup>2</sup> Sie zahlt die Prämienverbilligung dem Versicherer aus, bei dem die Person versichert ist.
 
-<sup>3</sup> Der Kanton entschädigt die Sozialversicherungsanstalt für die erbrachten Leistungen.
+<sup>3</sup> Der Kanton entschädigt die Sozialversicherungsanstalt für die nach Abs. 1 Bst. b dieser Bestimmung erbrachten Leistungen.\*
+
+<sup>4</sup> Die politischen Gemeinden entschädigen die Sozialversicherungsanstalt für die nach Abs. 1 Bst. a dieser Bestimmung erbrachten Leistungen. Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der letzten Erhebung der kantonalen Statistikstelle berechnet.\*
 
 ###### Art. 4 Politische Gemeinde
 
@@ -283,6 +285,8 @@ nGS 43–131
 | Art. 1 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 2 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 3 | geändert | 47–90 | 26.06.2012 | 01.01.2014 |
+| Art. 3, Abs. 3 | geändert | 2023-002 | 24.01.2023 | 01.01.2023 |
+| Art. 3, Abs. 4 | eingefügt | 2023-002 | 24.01.2023 | 01.01.2023 |
 | Gliederungstitel 2.1<sup>bis</sup>. | eingefügt | 47–90 | 26.06.2012 | *keine Angabe* |
 | Art. 8a | eingefügt | 47–90 | 26.06.2012 | 01.01.2013 |
 | Art. 8b | eingefügt | 47–90 | 26.06.2012 | 01.01.2013 |
@@ -390,6 +394,8 @@ nGS 43–131
 | 16.11.2021 | 01.12.2021 | Art. 8d | aufgehoben | 2021-081 |
 | 16.11.2021 | 01.12.2021 | Art. 8e | aufgehoben | 2021-081 |
 | 16.11.2021 | 01.12.2021 | Art. 8f | aufgehoben | 2021-081 |
+| 24.01.2023 | 01.01.2023 | Art. 3, Abs. 3 | geändert | 2023-002 |
+| 24.01.2023 | 01.01.2023 | Art. 3, Abs. 4 | eingefügt | 2023-002 |
 
 [^1]: ABl 1995, 1511.
 [^2]: eidgKVG und eidgenössische Vollzugserlasse dazu.
