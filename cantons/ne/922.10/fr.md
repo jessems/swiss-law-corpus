@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.10"
 title: "Loi sur la faune sauvage"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/221285/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11668"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la faune sauvage (LFS)
 
 Etat au
-1er janvier 2018
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
@@ -529,13 +529,12 @@ pas satisfait aux obligations prévues par la présente loi et ses dispositions
 d'exécution, notamment à celles qui n'ont pas remis à l'autorité compétente,
 dûment rempli et signé, leur carnet de contrôle officiel, ou qui ne se sont pas
 acquittées des contributions dues.
-Retrait du permis
-
-Art. 36
+Retrait du permis Art. 3620)
+a) causes et durée
 
 1
 
-Le permis est retiré aux personnes qui:
+Le permis de chasse est retiré aux personnes qui:
 
 a) pourraient, en raison de leur état physique ou mental, mettre en danger la
 vie, l'intégrité corporelle ou les biens d'autrui;
@@ -551,7 +550,31 @@ de la faune;
 f) ont obtenu frauduleusement leur permis, ou le renouvellement de celui-ci,
 alors qu'elles n'en remplissaient pas les conditions;
 g) démontrent, de toute autre manière, leur méconnaissance des règles
-fondamentales applicables dans le domaine de la chasse.
+fondamentales applicables dans le domaine de la chasse;
+h) ont pratiqué la chasse sous l’influence de l’alcool, de stupéfiants ou de
+médicaments au sens de la loi fédérale sur la circulation routière (LCR), du
+19 décembre 195821), et de ses dispositions d’exécution;
+
+20)
+21)
+
+Teneur selon L du 25 janvier 2022 (FO 2022 N° 6) avec effet au 1er janvier 2023
+RS 741.01
+
+7
+
+922.10
+i) se sont soustraites aux contrôles prévus à l’article 67, alinéa 3 ou ont violé
+leur obligation de renseigner au sens de l’article 36a;
+j) ont fait l’objet d’un retrait de l’autorisation de posséder ou de porter des
+armes.
+1bis
+
+Une personne est réputée chasser sous l’influence de l’alcool lorsque son
+état d’ébriété atteint le seuil fixé par l’article 1 de l’ordonnance de l’Assemblée
+fédérale concernant les taux limites d’alcool admis en matière de circulation
+routière, du 15 juin 201222.
+
 2
 
 Le permis est retiré pour une durée d'un à cinq ans.
@@ -562,10 +585,28 @@ La durée du retrait est de trois ans au minimum si la personne s'est déjà vu
 interdire la chasse pour un motif semblable dans les cinq années précédentes.
 Elle est de dix ans au minimum en cas de mise en danger intentionnelle de la
 vie d'autrui.
+4
 
-7
+Le retrait pour les motifs visés à la lettre a peut être prononcé pour une durée
+indéterminée. Le permis est alors restitué sur présentation d’un avis médical ou
+après réalisation d’une expertise.
+Le Conseil d’Etat règle la procédure, les critères à prendre en considération
+pour déterminer la durée du retrait, ainsi que les conditions de restitution. Il peut
+prévoir des fourchettes de durée de retrait.
+5
 
-922.10
+Retrait du permis
+b) obligations de
+renseigner
+
+Art. 36a23) 1Les personnes au bénéfice d’un permis de chasse ont l’obligation
+de renseigner l’autorité compétente sur les circonstances qui pourraient fonder
+le retrait du permis de chasse au sens de l’article 36.
+Les autorités judiciaires et administratives, ainsi que les services de l’Etat
+renseignent gratuitement, à sa demande, l’autorité compétente pour prononcer
+le retrait du permis de chasse.
+2
+
 Nouvel examen
 
 Art. 37 1A l'issue de la période de retrait, la délivrance du permis peut être
@@ -591,11 +632,21 @@ judiciaire.
 
 Sont réservés les cas où le retrait immédiat du permis s'impose pour des
 raisons de sécurité.
+
+22)
+23)
+
+8
+
+RS 741.13
+Introduit par L du 25 janvier 2022 (FO 2022 N° 6) avec effet au 1 er janvier 2023
+
+922.10
 Section 3: Exercice de la chasse
 Définition
 
 Art. 39 1Exerce la chasse, au sens de la présente loi, toute personne qui
-participe, avec ou sans arme, à une poursuite ou à une manoeuvre dont le but
+participe, avec ou sans arme, à une poursuite ou à une manœuvre dont le but
 est de saisir ou de tuer un animal appartenant à la faune sauvage.
 2
 
@@ -641,9 +692,6 @@ d) en dehors des périodes fixées par le Conseil d'Etat.
 
 a) dans les zones protégées par le droit fédéral et les réserves naturelles du
 canton;
-8
-
-922.10
 b) là où elle est de nature à mettre en danger les personnes, les animaux
 domestiques ou les choses, en particulier à moins de 100 mètres des
 bâtiments d'habitation;
@@ -667,6 +715,9 @@ Il peut notamment:
 
 a) restreindre ou interdire certains modes de chasse;
 b) interdire l'usage de moyens artificiels destinés à déloger ou à attirer le gibier;
+9
+
+922.10
 c) interdire l'usage de véhicules à moteur dans l'exercice de la chasse;
 d) limiter le nombre de participants à un groupe de chasse;
 e) déterminer les types de chiens qui peuvent être utilisés pour la chasse, et la
@@ -716,9 +767,6 @@ En dehors de l'action de chasse, toute arme doit être déchargée.
 
 Tir du gibier
 
-9
-
-922.10
 Art. 48 1Le tir du gibier doit être accompli à distance adéquate, avec des
 projectiles appropriés, dans le but que la mort de l'animal intervienne sans
 retard.
@@ -739,10 +787,17 @@ Dommages causés par la faune
 Mesures de
 protection
 
-Art. 5020) 1Les propriétaires et leurs ayants droit sont tenus de prendre, dans
+Art. 5024) 1Les propriétaires et leurs ayants droit sont tenus de prendre, dans
 toute la mesure du possible, les précautions nécessaires pour protéger les
 animaux domestiques, les biens-fonds et les cultures contre les dommages que
 la faune sauvage est susceptible de leur causer.
+24)
+
+10
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+922.10
 2
 
 Dans les forêts, les mesures de protection nécessaires sont décidées et
@@ -787,6 +842,9 @@ par l'autorité
 
 Art. 54 1L'autorité compétente peut décider en tout temps des mesures contre
 certaines espèces de gibier ou contre les espèces protégées désignées par le
+Conseil fédéral qui causent des dommages importants dans les habitations et
+leurs dépendances, dans certains ouvrages ou installations techniques, parmi
+les animaux domestiques, dans les cultures ou en forêt.
 
 a) les mesures individuelles de protection et de défense contre les insectes ou
 d'autres sortes d'invertébrés, ainsi que les petits rongeurs, en tant qu'ils
@@ -795,16 +853,6 @@ b) l'utilisation des produits et des méthodes désignés par le Conseil d'Etat 
 lutter contre les insectes ou d'autres sortes d'invertébrés, ainsi que les petits
 rongeurs qui causent des dommages importants dans les cultures et en forêt.
 
-20)
-
-10
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-
-922.10
-Conseil fédéral qui causent des dommages importants dans les habitations et
-leurs dépendances, dans certains ouvrages ou installations techniques, parmi
-les animaux domestiques, dans les cultures ou en forêt.
 2
 
 En principe, ces mesures sont exécutées par les agents de la police de la faune.
@@ -837,6 +885,9 @@ a) les mesures de protection nécessaires n'ont pas été prises;
 b) la culture n'a pas fait l'objet des soins requis;
 c) la récolte n'a pas été faite en temps opportun;
 d) le dommage n'est pas exclusivement dû au gibier, au lynx ou au castor.
+11
+
+922.10
 2
 
 Pour le surplus, les dispositions du code des obligations concernant la preuve
@@ -853,7 +904,7 @@ Surveillance
 Agents, de la
 police de la faune
 
-Art. 5821) Ont qualité d'agents de la police de la faune:
+Art. 5825) Ont qualité d'agents de la police de la faune:
 a) le chef de l’unité administrative responsable de la faune et les gardes-faune
 permanents;
 b) les gardes-faune auxiliaires;
@@ -871,16 +922,7 @@ leur qualité s'ils en sont requis.
 Gardes-faune
 permanents
 
-21)
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 er septembre 2007 et L du 7
-novembre 2007 (FO 2007 N° 86) et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec
-effet au 1er janvier 2015
-
-11
-
-922.10
-Art. 6022) 1Les gardes-faune permanents sont des fonctionnaires rattachés à
+Art. 6026) 1Les gardes-faune permanents sont des fonctionnaires rattachés à
 l’unité administrative responsable de la faune.
 2
 
@@ -898,7 +940,7 @@ Gardes-faune
 auxiliaires
 a) nomination
 
-Art. 6123) 1Les gardes-faune auxiliaires sont nommés par le chef du
+Art. 6127) 1Les gardes-faune auxiliaires sont nommés par le chef du
 département désigné par le Conseil d'Etat, au début de chaque période
 administrative, après consultation des milieux intéressés.
 2
@@ -919,6 +961,17 @@ Les frais découlant de missions spéciales ordonnées par l'autorité compéten
 sont toutefois remboursés.
 c) statut
 
+25)
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du 7
+novembre 2007 (FO 2007 N° 86) et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec
+effet au 1er janvier 2015
+26) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+27) Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1er janvier 2018
+
+12
+
+922.10
 Art. 63 1Les gardes-faune auxiliaires sont assermentés et astreints au secret
 de fonction. Durant leur service, ils portent un signe distinctif et peuvent se munir
 d'une arme, selon la réglementation arrêtée par le Conseil d'Etat.
@@ -953,19 +1006,9 @@ information convenable du public.
 b) tâches
 spéciales
 
-Art. 6524) 1Les gardes-faune permanents et les gardes-faune auxiliaires sont
+Art. 6528) 1Les gardes-faune permanents et les gardes-faune auxiliaires sont
 en outre chargés:
 a) de collaborer à la protection, la surveillance et l'entretien des biotopes;
-22)
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1er janvier 2018
-24) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-23)
-
-12
-
-922.10
 b) d'observer, de surveiller et de chercher à dénombrer les animaux appartenant
 à la faune sauvage;
 c) de leur assurer les conditions de vie qui leur sont nécessaires et de les
@@ -992,22 +1035,41 @@ connaissance dans l'accomplissement de leur service.
 
 Ils prennent toutes mesures utiles pour établir les faits, identifier les auteurs et
 prévenir de nouvelles infractions.
+
+28)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+13
+
+922.10
 b) identification et
 contrôle
 
-Art. 67 1Les agents de la police de la faune ont le droit d'exiger la présentation
-d'une pièce d'identité, du permis de chasse ou de pêche et du carnet de contrôle
-de toute personne exerçant la chasse ou la pêche, ou suspecte de l'exercer,
-qu'ils rencontrent dans le cadre de leur service.
+Art. 6729) 1Les agents de la police de la faune ont le droit d'exiger la
+présentation d'une pièce d'identité, du permis de chasse ou de pêche et du
+carnet de contrôle de toute personne exerçant la chasse ou la pêche, ou
+suspecte de l'exercer, qu'ils rencontrent dans le cadre de leur service.
 2
 
 Ils peuvent contrôler les armes et les munitions, ainsi que les véhicules, coffres,
 sacs et autres articles pouvant servir à transporter ou à dissimuler des armes et
 des munitions, ou des animaux capturés ou abattus.
+Ils peuvent procéder aux contrôles nécessaires pour déterminer l’état d’ébriété,
+mais aussi la consommation de stupéfiants ou de médicaments, des personnes
+exerçant la chasse, et ce, par tous les moyens techniques utilisés dans le cadre
+de la circulation routière.
+3
+
+Le Conseil d’Etat fixe dans le règlement d’exécution la procédure de
+constatation et de contrôle de l’état d’incapacité à chasser sous l’effet de l’alcool,
+des stupéfiants ou des médicaments.
+4
+
 c) accès aux
 biens-fonds
 
-Art. 6825) 1Dans la mesure nécessaire à l'accomplissement de leur service, les
+Art. 6830) 1Dans la mesure nécessaire à l'accomplissement de leur service, les
 agents de la police de la faune ont accès à tous biens-fonds.
 2
 
@@ -1031,18 +1093,8 @@ e) séquestre en
 cas de péril en
 la demeure
 
-Art. 7026) 1S'il y a péril en la demeure, les agents de la police de la faune
+Art. 7031) 1S'il y a péril en la demeure, les agents de la police de la faune
 peuvent séquestrer provisoirement les objets et valeurs ayant servi ou devant
-
-25)
-26)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-
-13
-
-922.10
 servir à commettre une infraction, ou qui en sont le produit. Les animaux tués
 ou capturés de manière illicite sont toujours séquestrés.
 2
@@ -1064,12 +1116,21 @@ b) pénétrer sur le territoire d'un autre canton pour y accomplir leur service.
 
 Il peut aussi autoriser, à certaines conditions, les agents de la police de la faune
 d'un autre canton à exercer leurs fonctions sur territoire neuchâtelois.
+29)
 
+Teneur selon L du 25 janvier 2022 (FO 2022 N° 6) avec effet au 1 er janvier 2023
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+31) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+30)
+
+14
+
+922.10
 CHAPITRE 7
 Dispositions pénales
 Contraventions
 
-Art. 7227) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 7232) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
 jusqu'à 40.000 francs.
 2
@@ -1078,7 +1139,7 @@ La tentative et la complicité sont punissables.
 
 Confiscation
 
-Art. 7328)
+Art. 7333)
 
 1
 
@@ -1115,16 +1176,6 @@ Art. 75 1Toute décision prise par une autorité pénale du canton en applicatio
 de la loi fédérale sur la chasse et la protection des mammifères et oiseaux
 sauvages, de la présente loi ou de ses dispositions d'exécution est
 communiquée à l'autorité désignée par le Conseil d'Etat.
-
-27)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-45)
-28) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-
-14
-
-922.10
 2
 
 Si celle-ci en fait la demande, le dossier doit lui être soumis.
@@ -1144,14 +1195,23 @@ l'administration cantonale.
 
 Il pourvoit à l'exécution des prescriptions fédérales en matière de statistique.
 
-Procédure et voies Art. 7729)
+Procédure et voies
 de droit
 
-Sous réserve des prescriptions particulières de la présente loi et de
+32)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45)
+33) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+
+15
+
+922.10
+Art. 7734) Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par la
-loi sur la procédure et la juridiction administratives, du 27 juin 197930), et par la
+loi sur la procédure et la juridiction administratives, du 27 juin 197935), et par la
 loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198331).
+mars 198336).
 2
 
 Les décisions du Conseil d'Etat prises en application des articles 31 et 32
@@ -1188,9 +1248,9 @@ au fonds cantonal pour la conservation de la faune.
 Modification du
 droit antérieur
 
-Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197832), est
+Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197837), est
 abrogé et remplacé par la disposition suivante:
-Art. 4033)
+Art. 4038)
 
 1. Agents
 
@@ -1199,28 +1259,29 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) la loi cantonale sur la chasse, du 9 mars 195434);
+a) la loi cantonale sur la chasse, du 9 mars 195439);
+b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197840).
 
-29)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-RSN 152.130
-31) RSN 152.100
-32) RSN 923.10
-33) Texte inséré dans ladite loi
-34) RLN II 520
-30)
-
-15
-
-922.10
-b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197835).
 Référendum
 
 Art. 83 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
+34)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+RSN 152.130
+36) RSN 152.100
+37) RSN 923.10
+38) Texte inséré dans ladite loi
+39) RLN II 520
+40) RSN 923.10
+35)
+
+16
+
+922.10
 Art. 84 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
 de la présente loi.
 2
@@ -1230,11 +1291,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 6 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-35)
-
-16
-
-RSN 923.10
+17
 
 922.10
 TABLE DES MATIERES
@@ -1320,13 +1377,12 @@ Chasse
 Section 1: Dispositions générales
 Droit de chasse ..............................................................................
 Commission consultative de la faune .............................................
+Section 2: Permis de chasse
+
+18
 
 27
 28
-
-Section 2: Permis de chasse
-
-17
 
 922.10
 Principe ..........................................................................................
@@ -1337,6 +1393,9 @@ Validité du permis ............................................................
 Autorisation annuelle de chasse ....................................................
 Renouvellement .............................................................................
 Retrait du permis ............................................................................
+a) causes et durée .........................................................................
+Retrait du permis ............................................................................
+b) obligation de renseigner ............................................................
 Nouvel examen ..............................................................................
 Poursuites pénales ........................................................................
 
@@ -1348,6 +1407,9 @@ Poursuites pénales ............................................................
 34
 35
 36
+36
+36a
+36a
 37
 38
 
@@ -1415,11 +1477,6 @@ Tâches des agents de la police de la faune ...................................
 a) en général .................................................................................
 b) tâches spéciales ........................................................................
 Droits et obligations des agents .....................................................
-a) dénonciation ..............................................................................
-b) identification et contrôle .............................................................
-c) accès aux biens-fonds privés ....................................................
-
-18
 
 58
 59
@@ -1432,15 +1489,20 @@ c) accès aux biens-fonds privés ..............................................
 64
 65
 66
-66
-67
-68
+
+19
 
 922.10
+a) dénonciation ..............................................................................
+b) identification et contrôle .............................................................
+c) accès aux biens-fonds privés ....................................................
 d) saisie des permis .......................................................................
 e) séquestre ..................................................................................
 Accords intercantonaux ..................................................................
 
+66
+67
+68
 69
 70
 71
@@ -1476,6 +1538,8 @@ Abrogation du droit antérieur .................................................
 Référendum ...................................................................................
 Promulgation ..................................................................................
 
+20
+
 78
 78
 79
@@ -1484,5 +1548,3 @@ Promulgation ...................................................................
 82
 83
 84
-
-19
