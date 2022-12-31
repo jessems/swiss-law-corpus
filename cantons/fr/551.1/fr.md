@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.1/versions/7188/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.1/versions/7583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la Police cantonale
 
 (LPol)
 
-du 15.11.1990 (version entrée en vigueur le 01.07.2020)
+du 15.11.1990 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -525,9 +525,9 @@ Les emplacements des centres de région sont fixés par le Conseil d'Etat. Les e
 - b) en cas de danger grave et imminent pour des personnes se trouvant dans le domicile ou à proximité de celui-là;
 - c) lorsque des indices sérieux font présumer de la violence, des menaces ou du harcèlement.
 
-###### Art. 36a Accès aux propriétés privées et aux chemins ou sentiers publics
+###### Art. 36a Accès aux propriétés privées et aux infrastructures de mobilité
 
-<sup>1</sup> La police a le droit de passer, nonobstant toute défense, par tout chemin ou sentier publics ou privés ou au travers des propriétés lorsqu'elle le juge utile ou nécessaire à l'accomplissement de ses tâches.
+<sup>1</sup> La police a le droit de passer, nonobstant toute défense, par toute infrastructure de mobilité publique ou privée ou au travers des propriétés lorsqu'elle le juge utile ou nécessaire à l'accomplissement de ses tâches.
 
 ###### Art. 37 Contrainte physique et usage des armes
 
@@ -866,6 +866,8 @@ BL/AGS 1990 f 477 / d 485
 | 16.10.2019 | Art. 38c al. 1 | modifié | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 38d al. 1<sup>ter</sup> | introduit | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 38h | introduit | 01.07.2020 | 2019_082 |
+| 05.11.2021 | Art. 36a | titre modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 36a al. 1 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -963,6 +965,8 @@ BL/AGS 1990 f 477 / d 485
 | Art. 35 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 36 | modifié | 10.05.2007 | 01.07.2007 | 2007_057 |
 | Art. 36a | introduit | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 36a | titre modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 36a al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 38 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 38 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 38 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |

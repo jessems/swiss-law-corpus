@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.1/versions/7188/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.1/versions/7583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Kantonspolizei
 
 (PolG)
 
-vom 15.11.1990 (Fassung in Kraft getreten am 01.07.2020)
+vom 15.11.1990 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -525,9 +525,9 @@ Die Standorte der Regionalzentren werden vom Staatsrat festgesetzt. Die Standort
 - b) im Falle schwerer und unmittelbar drohender Gefahr für Personen, die sich in der Wohnung und in deren Nähe befinden;
 - c) wenn ernsthafte Anzeichen für Gewalt, Drohungen oder Nachstellungen bestehen.
 
-###### Art. 36a Zugang zu privaten Grundstücken und öffentlichen Wegen
+###### Art. 36a Zugang zu privaten Grundstücken und zu Mobilitätsinfrastrukturen
 
-<sup>1</sup> Die Polizei ist berechtigt, ungeachtet jedes Verbotes alle öffentlichen oder privaten Wege sowie private Grundstücke zu begehen, wenn sie dies zur Erfüllung ihrer Aufgaben für nötig oder nützlich erachtet.
+<sup>1</sup> Die Polizei ist, ungeachtet jedes Verbotes, berechtigt, alle öffentlichen oder privaten Mobilitätsinfrastrukturen sowie private Grundstücke zu begehen, wenn sie dies zur Erfüllung ihrer Aufgaben für nötig oder nützlich erachtet.
 
 ###### Art. 37 Körperlicher Zwang und Waffengebrauch
 
@@ -866,6 +866,8 @@ BL/AGS 1990 f 477 / d 485
 | 16.10.2019 | Art. 38c Abs. 1 | geändert | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 38d Abs. 1<sup>ter</sup> | eingefügt | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 38h | eingefügt | 01.07.2020 | 2019_082 |
+| 05.11.2021 | Art. 36a | Titel geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 36a Abs. 1 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -963,6 +965,8 @@ BL/AGS 1990 f 477 / d 485
 | Art. 35 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 36 | geändert | 10.05.2007 | 01.07.2007 | 2007_057 |
 | Art. 36a | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 36a | Titel geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 36a Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 38 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 38 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 38 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
