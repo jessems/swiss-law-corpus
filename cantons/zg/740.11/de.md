@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2022-01-25"
-source: "https://www.lexfind.ch/tolv/213492/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Energiegesetz
-Vom 12. Juli 2005 (Stand 25. Januar 2022)
+Vom 12. Juli 2005 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 2 des Energiegesetzes vom 1. Juni 20041),
@@ -73,13 +73,31 @@ Werte für den Energiebedarf bezogen sind, um 10 % bessere Werte erreichen.
 2
 Ergänzend gilt, dass bei Neubauten, Erweiterungen oder wesentlichen
 Umbauten von bestehenden Bauten der Anteil der nicht erneuerbaren Energie den zulässigen Wärmebedarf für Heizung und Warmwasser zu höchstens 60 % decken darf.
+§ 1b *
+Eigenstromerzeugung bei Neubauten
+1
+Neue Bauten erzeugen einen Teil der von ihnen benötigten Elektrizität selber.
+2
+Die Art der Eigenstromerzeugung ist bei Neubauten frei wählbar, soweit
+sie im, am, auf dem Gebäude oder dem dazugehörigen Grundstück erfolgt.
+Die zu installierende Leistung bemisst sich nach der Energiebezugsfläche.
+3
+Die im, am, auf dem Gebäude oder dem dazugehörigen Grundstück installierte Elektrizitätserzeugungsanlage bei Neubauten muss mindestens 10 W
+pro m² Energiebezugsfläche betragen, wobei nie 30 kW oder mehr verlangt
+werden.
+4
+Der Nachweis der minimal zu installierenden Leistung gemäss Abs. 3 ist
+im Rahmen des Baubewilligungsverfahrens mittels Formular zu erbringen.
+
+2
+
+740.11
 § 2
 Heizungen im Freien
 1
 Die Beheizung von Anlagen im Freien ist nur dann gestattet, wenn wenigstens zwei Drittel der benötigten Energie aus erneuerbaren Quellen stammen und die Energieverwendung bedarfsabhängig gesteuert ist.
 1a
-Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche
-sind befristet bis 31. März 2022 von den Vorgaben gemäss Abs. 1 befreit. *
+…*
 2
 Vorbehalten bleiben Erleichterungen aus Sicherheitsgründen.
 § 3
@@ -89,10 +107,6 @@ Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen
 und industriellen Prozessen, ist zu nutzen, soweit dies technisch und
 betrieblich möglich und unter Berücksichtigung eines kalkulatorischen
 Energiepreiszuschlages von mindestens 5 Rp./kWh (Erdöl, Erdgas, Elektrizität) wirtschaftlich tragbar ist.
-
-2
-
-740.11
 § 4
 Abrechnung der Heiz- und Warmwasserkosten nach Verbrauch
 1
@@ -118,36 +132,32 @@ Wer Eigentümer eines Gebäudes ist, kann dessen Gesamtenergieeffizienz
 zu Informationszwecken darstellen, von der Baubehörde als richtig erklären
 lassen2) und auf Formular der Baudirektion gegenüber Dritten ausweisen.
 
-2. Vollzug von Bundesrecht zur Energieversorgung
-§ 6
-
-Mit fossilen Brennstoffen betriebene
-Elektrizitätserzeugungsanlagen3)
-1
-Für mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen
-prüft die Baudirektion die Voraussetzungen von Art. 6 Bst. a und b des Eidgenössischen Energiegesetzes und entscheidet darüber zuhanden der Baubehörde.
-
 1)
 2)
-
-3)
 
 § 68 PBG
 Siehe Richtlinie 2002/91/EG des Europäischen Parlaments und des Rates vom 16. Dez.
 2002 über die Gesamtenergieeffizienz von Gebäuden, Art. 7.
-SR 730.0, Art. 6
 
 3
 
 740.11
+2. Vollzug von Bundesrecht zur Energieversorgung
+§ 6
+
+Mit fossilen Brennstoffen betriebene
+Elektrizitätserzeugungsanlagen1)
+1
+Für mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen
+prüft die Baudirektion die Voraussetzungen von Art. 6 Bst. a und b des Eidgenössischen Energiegesetzes und entscheidet darüber zuhanden der Baubehörde.
 § 7
 
 Anschlussbedingungen für unabhängige Produzenten von
-elektrischer Energie1)
+elektrischer Energie2)
 1
 Die Anschlussbedingungen für unabhängige Produzenten und die Erstattung von Mehrkosten werden im Streitfall durch die Baudirektion bestimmt.
 § 8
-Einführung des eidgenössischen Rohrleitungsgesetzes2)
+Einführung des eidgenössischen Rohrleitungsgesetzes3)
 1
 Bei Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger
 Brenn- und Treibstoffe mit einem Betriebsdruck über 5 bar, die der Aufsicht
@@ -164,29 +174,28 @@ von Rohrleitungsanlagen und den Baugesuchstellern für seinen Prüfaufwand direk
 Wo von vornherein die Rechte Dritter betroffen sind und keine gütliche
 Regelung zustande kommt, führt die Baudirektion unter Beizug des TISG
 ein Bewilligungsverfahren durch und koordiniert den Entscheid. Für das
-Verfahren gelten die Vorschriften des Planungs- und Baugesetzes sinngemäss3).
-4
-Für Bauvorhaben Dritter innerhalb des nach Art. 26 Abs. 2 Bst. a der Eidgenössischen Rohrleitungsverordnung4) bestimmten Abstandes von 10 m zu
-einer Rohrleitungsanlage mit einem Betriebsdruck über 5 bar hat die
-gemeindliche Baubehörde die Zustimmung der Baudirektion einzuholen.
-Liegt der Betriebsdruck zwischen 1 und 5 bar, gilt für Bauvorhaben die
-Pflicht zur Bauanzeige an die gemeindliche Baubehörde 5).
+Verfahren gelten die Vorschriften des Planungs- und Baugesetzes sinngemäss4).
 
 1)
 2)
 3)
 4)
-5)
 
 4
 
+SR 730.0, Art. 6
 SR 730.0, Art. 7; SR 730.01, Art. 5a
 SR 746.1
 BGS 721.11, § 43
-SR 746.11
-BGS 721.11, § 44 Abs. 2
 
 740.11
+Für Bauvorhaben Dritter innerhalb des nach Art. 26 Abs. 2 Bst. a der Eidgenössischen Rohrleitungsverordnung2) bestimmten Abstandes von 10 m zu
+einer Rohrleitungsanlage mit einem Betriebsdruck über 5 bar hat die
+gemeindliche Baubehörde die Zustimmung der Baudirektion einzuholen.
+Liegt der Betriebsdruck zwischen 1 und 5 bar, gilt für Bauvorhaben die
+Pflicht zur Bauanzeige an die gemeindliche Baubehörde 3).
+4
+
 3. Schlussbestimmungen
 § 9
 Zuständigkeiten
@@ -199,8 +208,8 @@ den Einwohnergemeinden. Im Übrigen kann sie Dritte mit dem Vollzug betrauen.
 § 10
 Aufhebung bisherigen Rechts
 1
-Die Vollziehungsverordnung zum Energiegesetz vom 28. März 19941) und
-die Verordnung zur vorläufigen Einführung des Eidgenössischen Energiegesetzes (EnG) vom 22. Dezember 19982) werden aufgehoben.
+Die Vollziehungsverordnung zum Energiegesetz vom 28. März 19944) und
+die Verordnung zur vorläufigen Einführung des Eidgenössischen Energiegesetzes (EnG) vom 22. Dezember 19985) werden aufgehoben.
 § 11 *
 Übergangsbestimmung
 1
@@ -209,21 +218,31 @@ Im Jahr 2009 sind sowohl die Schweizer Norm SN 520 380/1 «Thermische Energie im
 Die übrigen Änderungen sind von einer Übergangsfrist ausgenommen. Soweit sie einem energietechnischen Nachweis nach § 5 Abs. 1 zugrunde zu
 legen sind, gelten sie für nach dem Inkrafttreten der Verordnungsänderung
 eingereichte Unterlagen.
+
+2)
+3)
+4)
+5)
+
+SR 746.11
+BGS 721.11, § 44 Abs. 2
+GS 24, 423
+GS 26, 215
+
+5
+
+740.11
 § 12 *
 Inkrafttreten
 1
 Diese Verordnung tritt am Tage nach der Veröffentlichung im Amtsblatt
 in Kraft3).
 
-1)
-2)
 3)
 
-GS 24, 423
-GS 26, 215
-Inkrafttreten am 23. Juli 2005
+6
 
-5
+Inkrafttreten am 23. Juli 2005
 
 740.11
 
@@ -241,8 +260,8 @@ Beschluss
 22.04.2021
 19.10.2021
 25.01.2022
-
-6
+29.11.2022
+29.11.2022
 
 Inkrafttreten
 23.07.2005
@@ -257,6 +276,8 @@ Inkrafttreten
 01.05.2021
 23.10.2021
 25.01.2022
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -270,6 +291,8 @@ Erlass
 § 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
+§ 2 Abs. 1a
+§ 1b
 § 2 Abs. 1a
 
 Änderung
@@ -285,6 +308,8 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 28, 383
@@ -299,6 +324,10 @@ GS 2020/085
 GS 2021/020
 GS 2021/051
 GS 2022/003
+GS 2022/054
+GS 2022/054
+
+7
 
 740.11
 
@@ -308,6 +337,8 @@ Erlass
 §1
 §1
 § 1a
+§ 1b
+§ 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
@@ -317,15 +348,19 @@ Erlass
 § 11
 § 12
 
+8
+
 Beschluss
 12.07.2005
 11.11.2008
 19.06.2012
 19.06.2012
+29.11.2022
 01.12.2020
 22.04.2021
 19.10.2021
 25.01.2022
+29.11.2022
 11.11.2008
 11.11.2008
 11.11.2008
@@ -336,10 +371,12 @@ Inkrafttreten
 01.01.2009
 01.07.2012
 01.07.2012
+01.01.2023
 05.12.2020
 01.05.2021
 23.10.2021
 25.01.2022
+01.01.2023
 01.01.2009
 01.01.2009
 01.01.2009
@@ -351,9 +388,11 @@ totalrevidiert
 Titel geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 Titel geändert
 geändert
 totalrevidiert
@@ -364,13 +403,13 @@ GS 28, 383
 GS 29, 967
 GS 29, 539
 GS 29, 539
+GS 2022/054
 GS 2020/085
 GS 2021/020
 GS 2021/051
 GS 2022/003
+GS 2022/054
 GS 29, 967
 GS 29, 967
 GS 29, 967
 GS 29, 967
-
-7
