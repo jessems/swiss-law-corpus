@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6941/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/7658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code pénal
 
 (LACP)
 
-du 06.10.2006 (version entrée en vigueur le 01.01.2022)
+du 06.10.2006 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -77,9 +77,9 @@ Décrète:
 
 <sup>1</sup> Le droit de grâce est exercé par le Grand Conseil dans les causes jugées par les autorités cantonales en application du code pénal, d'une autre loi fédérale ou du droit cantonal.
 
-<sup>2</sup> Le recours en grâce, qui doit être motivé, est adressé au Conseil d'Etat.
+<sup>2</sup> Le recours en grâce, qui doit être motivé, est adressé au Grand Conseil.
 
-<sup>3</sup> Le Conseil d'Etat transmet le recours au Grand Conseil après que l'autorité chargée de l'application des sanctions pénales a pris les renseignements utiles.
+<sup>3</sup> La Commission des grâces, des pétitions et des motions populaires requiert de l'autorité chargée de l'application des sanctions pénales les renseignements utiles à l'examen du recours.
 
 <sup>4</sup> L'autorité chargée de l'application des sanctions pénales peut ordonner la suspension provisoire de la peine prononcée, jusqu'à droit connu sur le recours en grâce, notamment lorsque à défaut de cette mesure la grâce serait rendue illusoire.
 
@@ -271,6 +271,8 @@ Décrète:
 | 06.10.2021 | Art. 9 al. 2 | modifié | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 10 al. 1 | modifié | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 10 al. 3 | modifié | 01.01.2022 | 2021_120 |
+| 13.10.2022 | Art. 7 al. 2 | modifié | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 7 al. 3 | modifié | 01.01.2023 | 2022_110 |
 
 # Tableau des modifications – Par article
 
@@ -282,6 +284,8 @@ Décrète:
 | Art. 3 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 4 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 5 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 7 al. 2 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 7 al. 3 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 8a | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 8b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
