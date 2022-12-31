@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB)"
 short: "LB"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20210801-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur les banques et les caisses d’épargne
 
-(Loi sur les banques, LB)**[^1]**
+(Loi sur les banques, LB)[^1]
 
-du 8 novembre 1934 (Etat le 1<sup>er</sup> août 2021)
+du 8 novembre 1934 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -50,17 +50,17 @@ La présente loi ne s’applique notamment pas:
 Est réputé banque quiconque est principalement actif dans le secteur financier et:
 
 - a. accepte à titre professionnel des dépôts du public supérieurs à 100 millions de francs ou fait appel au public pour les obtenir;
-- b. accepte à titre professionnel des dépôts du public jusqu’à concurrence de 100 millions de francs ou fait appel au public pour les obtenir et investit ou rémunère ces dépôts, ou
+- b.[^10] accepte à titre professionnel des dépôts du public jusqu’à concurrence de 100 millions de francs ou des cryptoactifs désignés par le Conseil fédéral, ou fait appel au public pour les obtenir et investit ou rémunère ces dépôts ou ces actifs, ou
 - c. se refinance dans une mesure importante auprès de plusieurs banques ne participant pas de manière notable à son capital dans le but de financer pour son propre compte, de quelque manière que ce soit, un nombre indéterminé de personnes ou d’entreprises avec lesquelles il ne forme pas une entité économique.
 
-###### Art. 1b[^10] Promotion de l’innovation
+###### Art. 1b[^11] Promotion de l’innovation
 
 <sup>1</sup>
 
 Les dispositions de la présente loi s’appliquent par analogie aux personnes qui sont principalement actives dans le secteur financier et qui:
 
 - a. acceptent à titre professionnel des dépôts du public jusqu’à concurrence de 100 millions de francs ou des cryptoactifs désignés par le Conseil fédéral, ou font appel au public pour les obtenir, et
-- b. n’investissent ni ne rémunèrent ces dépôts ou actifs.[^11]
+- b. n’investissent ni ne rémunèrent ces dépôts ou actifs.[^12]
 
 <sup>2</sup> Le Conseil fédéral peut adapter le montant fixé à l’al. 1. Ce faisant, il tient compte de la compétitivité et de la capacité d’innovation de la place financière suisse.
 
@@ -77,33 +77,33 @@ Les personnes visées à l’al. 1 doivent notamment:
 
 Les dispositions suivantes sont réservées:
 
-- a. les comptes des personnes visées à l’al. 1 sont établis exclusivement selon les prescriptions du code des obligations (CO)[^12];
+- a. les comptes des personnes visées à l’al. 1 sont établis exclusivement selon les prescriptions du code des obligations (CO)[^13];
 - b. les personnes visées à l’al. 1 doivent faire contrôler leurs comptes annuels et, le cas échéant, leurs comptes consolidés conformément aux prescriptions du CO; l’art. 727*a*, al. 2 à 5 CO ne s’applique pas;
-- c. les personnes visées à l’al. 1 chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1 ou 4<sup>bis</sup>, de la loi du 16 décembre 2005 sur la surveillance de la révision[^13] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^14];
-- d.[^15] les dispositions sur les dépôts privilégiés (art. 37*a*) et le remboursement immédiat (art. 37*b*) ne s’appliquent ni aux dépôts du public ni aux cryptoactifs désignés par le Conseil fédéral détenus auprès des personnes visées à l’al. 1; les déposants doivent être informés de cette restriction avant d’effectuer le dépôt.
+- c. les personnes visées à l’al. 1 chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1 ou 4<sup>bis</sup>, de la loi du 16 décembre 2005 sur la surveillance de la révision[^14] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^15];
+- d.[^16] les dispositions sur les dépôts privilégiés (art. 37*a*) et le remboursement immédiat (art. 37*b*) ne s’appliquent ni aux dépôts du public ni aux cryptoactifs désignés par le Conseil fédéral détenus auprès des personnes visées à l’al. 1; les déposants doivent être informés de cette restriction avant d’effectuer le dépôt.
 
 <sup>5</sup> Dans des cas particuliers, la FINMA peut déclarer les al. 1 à 4 applicables aux personnes qui acceptent à titre professionnel des dépôts du public supérieurs à 100 millions de francs ou font appel au public pour les obtenir, n’investissent ni ne rémunèrent ces dépôts et garantissent la protection des clients par des mesures particulières.
 
 <sup>6</sup> Quiconque dépasse le seuil de 100 millions de francs doit l’annoncer dans les dix jours à la FINMA et lui présenter une demande d’autorisation au sens de l’art. 1*a* dans les 90 jours. L’al. 5 est réservé.
 
-###### Art. 2[^16]
+###### Art. 2[^17]
 
 <sup>1</sup>
 
 Les dispositions de la présente loi s’appliquent par analogie:
 
 - a. aux succursales de banques étrangères en Suisse;
-- b. aux représentants de banques étrangères qui exercent leur activité en Suisse.[^17]
+- b. aux représentants de banques étrangères qui exercent leur activité en Suisse.[^18]
 
-<sup>2</sup> La FINMA[^18] édicte les dispositions de détail. Elle peut en particulier exiger que les comptoirs disposent d’un capital de dotation suffisant et demander des sûretés.
+<sup>2</sup> La FINMA[^19] édicte les dispositions de détail. Elle peut en particulier exiger que les comptoirs disposent d’un capital de dotation suffisant et demander des sûretés.
 
-<sup>3</sup> Le Conseil fédéral est autorisé à conclure des traités internationaux basés sur le principe de la reconnaissance mutuelle de réglementations équivalentes des activités bancaires et de mesures équivalentes prises dans le domaine de la surveillance des banques, qui prévoient que les banques des États parties au traité peuvent, sans requérir l’autorisation de la FINMA, ouvrir une succursale ou une représentation en Suisse.[^19]
+<sup>3</sup> Le Conseil fédéral est autorisé à conclure des traités internationaux basés sur le principe de la reconnaissance mutuelle de réglementations équivalentes des activités bancaires et de mesures équivalentes prises dans le domaine de la surveillance des banques, qui prévoient que les banques des États parties au traité peuvent, sans requérir l’autorisation de la FINMA, ouvrir une succursale ou une représentation en Suisse.[^20]
 
-###### Art. 2<sup>bis</sup>[^20]
+###### Art. 2<sup>bis</sup>[^21]
 
 <sup>1</sup>
 
-Sont soumises aux chapitres XI et XII de la présente loi, pour autant qu’elles ne soient pas assujetties à la compétence de la FINMA en matière de faillite dans le cadre de la surveillance individuelle de l’établissement:
+Sont soumises aux chapitres XI, XII et XII*a* de la présente loi, pour autant qu’elles ne soient pas assujetties à la compétence de la FINMA en matière de faillite dans le cadre de la surveillance individuelle de l’établissement:[^22]
 
 - a. les sociétés mères d’un groupe financier ou d’un conglomérat financier domiciliées en Suisse;
 - b. les sociétés du groupe ayant leur siège en Suisse qui remplissent des fonctions importantes pour les activités soumises à autorisation (sociétés du groupe significatives).
@@ -112,9 +112,9 @@ Sont soumises aux chapitres XI et XII de la présente loi, pour autant qu’elle
 
 <sup>3</sup> La FINMA désigne les sociétés du groupe significatives et tient un répertoire de ces sociétés. Celui-ci est accessible au public.
 
-# Chapitre II Autorisation pour la banque d’exercer son activité[^21]
+# Chapitre II Autorisation pour la banque d’exercer son activité[^23]
 
-###### Art. 3[^22]
+###### Art. 3[^24]
 
 <sup>1</sup> La banque ne peut commencer son activité qu’après en avoir obtenu l’autorisation de la FINMA; elle ne peut s’inscrire au registre du commerce avant d’avoir reçu cette autorisation.
 
@@ -122,113 +122,117 @@ Sont soumises aux chapitres XI et XII de la présente loi, pour autant qu’elle
 
 L’autorisation est accordée lorsque les conditions suivantes sont réunies:
 
-- a. les statuts, les contrats de société et les règlements de la banque en définissent exactement le champ d’activité et prévoient l’organisation correspondant à cette activité; lorsque son but social ou l’importance de ses affaires l’exige, la banque doit instituer d’une part des organes de direction et, d’autre part, des organes préposés à la haute direction, à la surveillance et au contrôle, en délimitant les attributions de chacun d’entre eux de façon à garantir une surveillance appropriée de la gestion;
-- b.[^23] la banque fournit la preuve que le capital minimum fixé par le Conseil fédéral est entièrement libéré;
+- a.[^25] les statuts, les contrats de société et les règlements de la banque en définissent exactement le champ d’activité et prévoient l’organisation correspondant à cette activité; lorsque son but social ou l’importance de ses affaires l’exige, la banque doit instituer d’une part des organes de gestion et, d’autre part, des organes chargés de la haute direction, de la surveillance et du contrôle, en délimitant les attributions de chacun d’entre eux de façon à garantir une surveillance appropriée de la gestion;
+- b.[^26] la banque fournit la preuve que le capital minimum fixé par le Conseil fédéral est entièrement libéré;
 - c. les personnes chargées d’administrer et de gérer la banque jouissent d’une bonne réputation et présentent toutes garanties d’une activité irréprochable;
-- c<sup>bis</sup>.<sup>[^24]</sup> les personnes physiques ou morales qui détiennent dans une banque, directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote, ou qui de toute autre manière peuvent exercer une influence notable sur la gestion de la banque (participation qualifiée), donnent la garantie que leur influence n’est pas susceptible d’être exercée au détriment d’une gestion prudente et saine de la banque;
-- d.[^25] les membres de la direction de la banque ont leur domicile en un lieu qui leur permet d’exercer la gestion effective des affaires et d’en assumer la responsabilité.
+- c<sup>bis</sup>.<sup>[^27]</sup> les personnes physiques ou morales qui détiennent dans une banque, directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote, ou qui de toute autre manière peuvent exercer une influence notable sur la gestion de la banque (participation qualifiée), donnent la garantie que leur influence n’est pas susceptible d’être exercée au détriment d’une gestion prudente et saine de la banque;
+- d.[^28] les personnes chargées de la gestion de la banque ont leur domicile en un lieu qui leur permet d’exercer la gestion effective des affaires et d’en assumer la responsabilité.
 
-3 La banque remettra à la FINMA ses statuts, ses contrats de société et ses règlements, et l’informera de toutes les modifications qui y seront apportées ultérieurement, en tant qu’elles ont trait au but social, à l’activité de l’établissement, au capital social ou à l’organisation interne. Les modifications ne pourront être inscrites au registre du commerce qu’après avoir été approuvées par la FINMA.
+<sup>3</sup> La banque remettra à la FINMA ses statuts, ses contrats de société et ses règlements, et l’informera de toutes les modifications qui y seront apportées ultérieurement, en tant qu’elles ont trait au but social, à l’activité de l’établissement, au capital social ou à l’organisation interne. Les modifications ne pourront être inscrites au registre du commerce qu’après avoir été approuvées par la FINMA.
 
-<sup>4</sup> ...<sup>[^26]</sup>
+<sup>4</sup> …<sup>[^29]</sup>
 
-<sup>5</sup> Toute personne physique ou morale qui envisage de détenir, ou de cesser de détenir, directement ou indirectement, une participation qualifiée au sens de l’al. 2, let. c<sup>bis</sup>, dans une banque organisée selon le droit suisse, est tenue d’en informer préalablement la FINMA. Ce devoir d’information vaut également lorsqu’elle envisage d’augmenter ou de diminuer une telle participation et que ladite participation atteint ou dépasse les seuils de 20, 33 ou 50 pour cent du capital ou des droits de vote, ou descend en dessous de ceux-ci.[^27]
+<sup>5</sup> Toute personne physique ou morale qui envisage de détenir, ou de cesser de détenir, directement ou indirectement, une participation qualifiée au sens de l’al. 2, let. c<sup>bis</sup>, dans une banque organisée selon le droit suisse, est tenue d’en informer préalablement la FINMA. Ce devoir d’information vaut également lorsqu’elle envisage d’augmenter ou de diminuer une telle participation et que ladite participation atteint ou dépasse les seuils de 20, 33 ou 50 pour cent du capital ou des droits de vote, ou descend en dessous de ceux-ci.[^30]
 
-<sup>6</sup> La banque annonce les personnes qui remplissent les conditions de l’al. 5 dès qu’elle en a connaissance, mais au moins une fois par année.[^28]
+<sup>6</sup> La banque annonce les personnes qui remplissent les conditions de l’al. 5 dès qu’elle en a connaissance, mais au moins une fois par année.[^31]
 
-<sup>7</sup> Les banques organisées selon le droit suisse qui envisagent d’être actives à l’étranger par l’intermédiaire d’une filiale, d’une succursale, d’une agence ou d’une représentation en informent au préalable la FINMA.[^29]
+<sup>7</sup> Les banques organisées selon le droit suisse qui envisagent d’être actives à l’étranger par l’intermédiaire d’une filiale, d’une succursale, d’une agence ou d’une représentation en informent au préalable la FINMA.[^32]
 
-###### Art. 3a[^30]
+###### Art. 3a[^33]
 
 Est réputée banque cantonale toute banque créée en vertu d’un acte législatif cantonal et revêtant la forme d’un établissement ou d’une société anonyme. Le canton doit détenir dans cette banque une participation de plus d’un tiers du capital et des droits de vote. Il peut garantir l’intégralité ou une partie des engagements de la banque.
 
-###### Art. 3b[^31]
+###### Art. 3b[^34]
 
 Lorsqu’une banque fait partie d’un groupe financier ou d’un conglomérat financier, la FINMA peut subordonner l’octroi d’une autorisation à l’existence d’une surveillance consolidée adéquate par une autorité de surveillance des marchés financiers.
 
-###### Art. 3c[^32]
+###### Art. 3c[^35]
 
 <sup>1</sup>
 
 Deux ou plusieurs entreprises constituent un groupe financier si les conditions suivantes sont remplies:
 
-- a. au moins une banque ou un négociant en valeurs mobilières sont actifs dans le groupe;
+- a. au moins une banque ou une maison de titres[^36] sont actives dans le groupe;
 - b. les entreprises sont principalement actives dans le domaine financier;
 - c. elles forment une unité économique ou lorsqu’il y a lieu de supposer, en raison d’autres circonstances, qu’une ou plusieurs entreprises sous surveillance individuelle sont de fait ou juridiquement tenues de prêter assistance à une société du groupe.
 
 <sup>2</sup> Lorsqu’un groupe financier, au sens de l’al. 1, est principalement actif dans le secteur bancaire ou celui des valeurs mobilières et comprend au moins une société d’assurance d’une importance économique considérable, il forme un conglomérat financier dominé par le secteur bancaire ou celui du négoce en valeurs mobilières.
 
-###### Art. 3d[^33]
+###### Art. 3d[^37]
 
 <sup>1</sup>
 
 La FINMA peut soumettre un groupe financier ou un conglomérat financier dominé par le secteur bancaire ou celui du négoce en valeurs mobilières à la surveillance des groupes ou des conglomérats lorsqu’il:
 
-- a. détient en Suisse une banque ou un négociant en valeurs mobilières organisés selon le droit suisse ou
+- a. détient en Suisse une banque ou une maison de titres organisées selon le droit suisse ou
 - b. est en fait dirigé depuis la Suisse.
 
-<sup>2</sup> Lorsque d’autres autorités étrangères revendiquent elles aussi la surveillance partielle ou totale du groupe financier ou du conglomérat financier, la FINMA détermine avec celles-ci, sous réserve de ses attributions, les compétences, les modalités ainsi que l’objet de la surveillance dudit groupe ou conglomérat. Avant de se prononcer, la FINMA consulte les entreprises incorporées en Suisse du groupe financier ou du conglomérat financier en question.[^34]
+<sup>2</sup> Lorsque d’autres autorités étrangères revendiquent elles aussi la surveillance partielle ou totale du groupe financier ou du conglomérat financier, la FINMA détermine avec celles-ci, sous réserve de ses attributions, les compétences, les modalités ainsi que l’objet de la surveillance dudit groupe ou conglomérat. Avant de se prononcer, la FINMA consulte les entreprises incorporées en Suisse du groupe financier ou du conglomérat financier en question.[^38]
 
-###### Art. 3e[^35]
+###### Art. 3e[^39]
 
 <sup>1</sup> La FINMA exerce sa surveillance de groupe en complément à la surveillance individuelle d’une banque.
 
 <sup>2</sup> La FINMA exerce sa surveillance du conglomérat financier en complément à la surveillance individuelle d’une banque ou d’une entreprise d’assurance ainsi qu’à celle d’un groupe financier ou d’assurance par l’autorité compétente.
 
-###### Art. 3f[^36]
+###### Art. 3f[^40]
 
 <sup>1</sup> Les personnes chargées de la gestion, d’une part, et celles responsables de la haute direction, de la surveillance et du contrôle du groupe financier ou du conglomérat financier, d’autre part, doivent jouir d’une bonne réputation et présenter toutes garanties d’une activité irréprochable.
 
 <sup>2</sup> Le groupe financier ou le conglomérat financier doit être organisé de manière à pouvoir, en particulier, déterminer, limiter et contrôler les risques principaux.
 
-###### Art. 3g[^37]
+###### Art. 3g[^41]
 
 <sup>1</sup> La FINMA est autorisée à édicter des dispositions sur les fonds propres, les liquidités, la répartition des risques, les positions de risques intra-groupe et l’établissement des comptes pour les groupes financiers.
 
 <sup>2</sup> En ce qui concerne les conglomérats financiers dominés par le secteur bancaire ou celui du négoce en valeurs mobilières, la FINMA est autorisée à édicter ou à fixer cas par cas des dispositions sur les fonds propres, les liquidités, la répartition des risques, les positions de risques intra-groupe et l’établissement des comptes. Elle tient compte en matière de fonds propres des règles existant dans le domaine financier et des assurances ainsi que de l’importance relative des deux secteurs dans le conglomérat financier et des risques inhérents.
 
-###### Art. 3h[^38]
+<sup>3</sup> Le Conseil fédéral peut édicter des dispositions concernant la dotation financière et l’organisation des sociétés du groupe significatives visées à l’art. 2<sup>bis</sup>, al. 1, let. b, qui remplissent des fonctions importantes pour les banques d’importance systémique.[^42]
 
-###### Art. 3<sup>bis</sup>[^39]
+<sup>4</sup> Les exigences en matière de dotation financière et d’organisation sont fixées en fonction de l’étendue et du type des prestations de services importantes que les sociétés du groupe significatives doivent fournir en cas d’assainissement ou de faillite du groupe.[^43]
+
+###### Art. 3h[^44]
+
+###### Art. 3<sup>bis</sup>[^45]
 
 <sup>1</sup>
 
-La FINMA peut de surcroît lier l’octroi de l’autorisation à s’établir en Suisse à la réalisation des conditions ci-après, lorsqu’il s’agit d’une banque organisée selon le droit suisse mais qui est en mains étrangères, d’une succursale ou du représentant permanent d’une banque étrangère:[^40]
+La FINMA peut de surcroît lier l’octroi de l’autorisation à s’établir en Suisse à la réalisation des conditions ci-après, lorsqu’il s’agit d’une banque organisée selon le droit suisse mais qui est en mains étrangères, d’une succursale ou du représentant permanent d’une banque étrangère:[^46]
 
-- a.[^41] la réciprocité est garantie par les États où les étrangers détenant des participations qualifiées ont leur domicile civil ou leur siège; les dispositions divergentes d’engagements internationaux sont réservées;
+- a.[^47] la réciprocité est garantie par les États où les étrangers détenant des participations qualifiées ont leur domicile civil ou leur siège; les dispositions divergentes d’engagements internationaux sont réservées;
 - b. la raison sociale de la banque ne doit pas permettre de conclure au caractère suisse de l’établissement ni laisser présumer un tel caractère;
-- c.[^42] ...
+- c.[^48] …
 
-<sup>1bis</sup> Lorsqu’une banque fait partie d’un groupe financier ou d’un conglomérat financier, la FINMA peut subordonner l’octroi de son autorisation à l’accord des autorités étrangères compétentes.[^43]
+<sup>1bis</sup> Lorsqu’une banque fait partie d’un groupe financier ou d’un conglomérat financier, la FINMA peut subordonner l’octroi de son autorisation à l’accord des autorités étrangères compétentes.[^49]
 
 <sup>2</sup> La banque est tenue de renseigner la Banque nationale sur les affaires qu’elle traite ainsi que sur ses relations avec l’étranger.
 
 <sup>3</sup>
 
-Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le droit suisse et dans laquelle les participations qualifiées étrangères directes ou indirectes s’élèvent à plus de la moitié des voix ou qui est dominée d’autre manière par des étrangers.[^44] Sont réputées étrangères:
+Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le droit suisse et dans laquelle les participations qualifiées étrangères directes ou indirectes s’élèvent à plus de la moitié des voix ou qui est dominée d’autre manière par des étrangers.[^50] Sont réputées étrangères:
 
 - a. les personnes physiques qui n’ont pas la nationalité suisse ni ne sont au bénéfice du permis d’établissement;
 - b. les personnes morales et les sociétés de personnes qui ont leur siège à l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de personnes étrangères au sens défini sous let. a.
 
-###### Art 3<sup>ter</sup>[^45]
+###### Art 3<sup>ter</sup>[^51]
 
 <sup>1</sup> Les banques qui ont passé en mains étrangères doivent solliciter l’autorisation complémentaire prévue à l’art. 3<sup>bis</sup>.
 
-<sup>2</sup> Une nouvelle autorisation complémentaire doit être demandée en cas de changement dans les détenteurs étrangers des participations qualifiées.[^46]
+<sup>2</sup> Une nouvelle autorisation complémentaire doit être demandée en cas de changement dans les détenteurs étrangers des participations qualifiées.[^52]
 
-<sup>3</sup> Les membres de l’administration et de la direction de la banque sont tenus de communiquer à la FINMA tout fait permettant de conclure à une domination étrangère de l’établissement ou à une modification dans l’état des personnes détenant des participations qualifiées.[^47]
+<sup>3</sup> Les membres de l’administration et de l’organe de gestion de la banque sont tenus de communiquer à la FINMA tout fait permettant de conclure à une domination étrangère de l’établissement ou à une modification dans l’état des personnes détenant des participations qualifiées.[^53]
 
-###### Art. 3<sup>quater</sup>[^48]
+###### Art. 3<sup>quater</sup>[^54]
 
 <sup>1</sup> Le Conseil fédéral peut prévoir, dans des traités internationaux, que les conditions particulières d’autorisation conformément à l’art. 3<sup>bis</sup> et l’art. 3<sup>ter</sup> ne sont pas applicables, dans leur intégralité ou en partie, si des personnes physiques ressortissantes d’un État partie au traité ou des personnes morales ayant leur siège dans l’un de ces États fondent une banque organisée selon le droit suisse, en reprennent une ou acquièrent une participation qualifiée dans l’une d’elles. Il peut, sauf disposition internationale contraire, subordonner cette décision à l’octroi par l’État partie de la réciprocité.
 
 <sup>2</sup> Si la personne morale est elle-même dominée directement ou indirectement par des ressortissants d’un État tiers ou par des personnes morales ayant leur siège dans un État tiers, les dispositions mentionnées sont applicables.
 
-# Chapitre III Fonds propres, liquidité et autres règles de gestion[^49]
+# Chapitre III Fonds propres, liquidité et autres règles de gestion[^55]
 
-###### Art. 4[^50]
+###### Art. 4[^56]
 
-<sup>1</sup> Les banques sont tenues de disposer, à titre individuel et sur une base consolidée, d’un volume adéquat de fonds propres et de liquidités.[^51]
+<sup>1</sup> Les banques sont tenues de disposer, à titre individuel et sur une base consolidée, d’un volume adéquat de fonds propres et de liquidités.[^57]
 
 <sup>2</sup> Le Conseil fédéral définit les éléments constituant les fonds propres et les liquidités. Il fixe les exigences minimales en fonction du genre d’activité et des risques. La FINMA peut édicter des dispositions d’exécution.
 
@@ -236,25 +240,25 @@ Les dispositions de l’al. 1 s’appliquent à la banque organisée selon le dr
 
 <sup>4</sup> Une banque ne peut détenir une participation qualifiée dépassant 15 % de ses fonds propres dans une entreprise dont l’activité se situe hors du secteur financier ou des assurances. Le total de ces participations ne peut excéder 60 % des fonds propres. Le Conseil fédéral règle les exceptions.
 
-###### Art. 4<sup>bis</sup>[^52]
+###### Art. 4<sup>bis</sup>[^58]
 
 <sup>1</sup> Les prêts et avances qu’une banque accorde à un client de même que les participations qu’elle prend dans une entreprise doivent être proportionnés à l’ampleur de ses fonds propres.
 
 <sup>2</sup> Le règlement d’exécution fixera la relation entre les prêts, avances et participations, d’une part, et les fonds propres, d’autre part, selon qu’il s’agit ou non de collectivités de droit public et d’après la valeur des sûretés.
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> …[^59]
 
-###### Art. 4<sup>ter</sup>[^54]
+###### Art. 4<sup>ter</sup>[^60]
 
 <sup>1</sup> La banque ne peut accorder des crédits aux membres de ses organes, aux principaux actionnaires ainsi qu’aux personnes et sociétés qui leur sont proches qu’en vertu des principes généralement reconnus dans la branche.
 
-<sup>2</sup> ...[^55]
+<sup>2</sup> …[^61]
 
-###### Art. 4<sup>quater</sup> [^56]
+###### Art. 4<sup>quater</sup>[^62]
 
 Tant dans le pays qu’à l’étranger, les banques s’abstiendront de toute publicité trompeuse et ne se prévaudront pas non plus de leur siège en Suisse ou d’institutions suisses pour faire une publicité intempestive.
 
-###### Art. 4<sup>quinquies</sup>[^57]
+###### Art. 4<sup>quinquies</sup>[^63]
 
 <sup>1</sup>
 
@@ -266,13 +270,13 @@ Les banques sont autorisées à communiquer à leurs sociétés mères, qui sont
 
 <sup>2</sup> Si la communication d’informations au sens de l’al. 1 soulève des doutes, les banques peuvent requérir de la FINMA une décision autorisant ou interdisant leur transmission.
 
-###### Art. 4<sup>sexies</sup>[^58]
+###### Art. 4<sup>sexies</sup>[^64]
 
-<sup>Pour les cryptoactifs que la banque détient en tan</sup> <sup>t que valeurs déposées pour des clients déposants, la FINMA peut dans certains cas particuliers fixer un montant maximal si elle le juge nécessaire au vu des risques liés aux activités concernées. Elle tient en particulier compte de la fonction des cryptoa</sup><sup>ctifs, des technologies sous-jacentes ainsi que des facteurs de réduction des risques.</sup>
+<sup>Pour les cryptoactifs que la banque détient en tant que valeurs déposées pour des clients déposants, la FINMA peut dans certains cas particuliers fixer un montant maximal si elle le juge nécessaire au vu des risques liés aux activités concernées. Elle tient en particulier compte de la fonction des cryptoactifs, des technologies sous-jacentes ainsi que des facteurs de réduction des risques.</sup>
 
-###### Art. 5[^59]
+###### Art. 5[^65]
 
-# Chapitre IV[^60] Comptes annuels et bilans
+# Chapitre IV[^66] Comptes annuels et bilans
 
 ###### Art. 6 Établissement des comptes
 
@@ -286,7 +290,7 @@ Les banques établissent pour chaque exercice un rapport de gestion qui se compo
 
 <sup>2</sup> Les banques établissent des comptes intermédiaires au moins semestriellement.
 
-<sup>3</sup> Le rapport de gestion et les comptes intermédiaires sont établis conformément au titre trente-deuxième du code des obligations[^61], à la présente loi et à leurs dispositions d’exécution.
+<sup>3</sup> Le rapport de gestion et les comptes intermédiaires sont établis conformément au titre trente-deuxième du code des obligations[^67], à la présente loi et à leurs dispositions d’exécution.
 
 <sup>4</sup> Le Conseil fédéral peut prévoir des dérogations à l’al. 3 pour les cas exceptionnels.
 
@@ -296,19 +300,19 @@ Les banques établissent pour chaque exercice un rapport de gestion qui se compo
 
 <sup>2</sup> Les comptes intermédiaires sont accessibles au public dans la mesure où les dispositions d’exécution de la présente loi le prévoient.
 
-<sup>3</sup> Les al. 1 et 2 ne s’appliquent pas aux banquiers privés qui ne font pas appel au public pour obtenir des dépôts de fonds. L’art. 958*e*, al. 2, du code des obligations[^62] est réservé.
+<sup>3</sup> Les al. 1 et 2 ne s’appliquent pas aux banquiers privés qui ne font pas appel au public pour obtenir des dépôts de fonds. L’art. 958*e*, al. 2, du code des obligations[^68] est réservé.
 
 ###### Art. 6b Dispositions d’exécution
 
 <sup>1</sup> Le Conseil fédéral édicte des dispositions d’exécution concernant la forme, le contenu et la publicité des rapports de gestion et des comptes intermédiaires.
 
-<sup>2</sup> Il peut déroger aux dispositions du code des obligations[^63] relatives à la comptabilité et à la présentation des comptes si les particularités de l’activité bancaire ou la protection des créanciers le justifient et que la situation économique est présentée d’une manière équivalente.
+<sup>2</sup> Il peut déroger aux dispositions du code des obligations[^69] relatives à la comptabilité et à la présentation des comptes si les particularités de l’activité bancaire ou la protection des créanciers le justifient et que la situation économique est présentée d’une manière équivalente.
 
 <sup>3</sup> Le Conseil fédéral peut autoriser la FINMA à édicter des dispositions d’exécution dans les domaines de moindre portée, notamment dans les domaines techniques.
 
 <sup>4</sup> Lorsque les conditions visées à l’al. 2 sont remplies, la FINMA peut limiter l’application au secteur bancaire des normes comptables reconnues par le Conseil fédéral.
 
-# Chapitre V[^64] Banques d’importance systémique
+# Chapitre V[^70] Banques d’importance systémique
 
 ###### Art. 7 Définition et but
 
@@ -363,7 +367,7 @@ Le Conseil fédéral, après avoir entendu la Banque nationale et la FINMA, règ
 
 - a. les exigences visées à l’art. 9, al. 2;
 - b. les critères permettant d’évaluer la preuve selon l’al. 2;
-- c. les mesures que la FINMA peut ordonner si la banque ne peut fournir la preuve au sens de l’al. 2.[^65]
+- c. les mesures que la FINMA peut ordonner si la banque ne peut fournir la preuve au sens de l’al. 2.[^71]
 
 ###### Art. 10a Mesures en matière de rémunération
 
@@ -378,7 +382,7 @@ Il peut notamment, en tenant compte de la situation économique de la banque et 
 
 <sup>3</sup> Les banques d’importance systémique et leurs sociétés mères sont tenues de formuler une réserve contraignante dans leurs systèmes de rémunération aux termes de laquelle, en cas de soutien étatique au sens du présent article, la prétention légale à une rémunération variable peut être limitée.
 
-# Chapitre VI[^66] Capital complémentaire
+# Chapitre VI[^72] Capital complémentaire
 
 ###### Art. 11 Principes
 
@@ -391,9 +395,9 @@ Les banques et les sociétés mères de groupes financiers ou de conglomérats f
 
 <sup>2</sup> Les banques et les sociétés mères de groupes financiers ou de conglomérats financiers à dominante bancaire peuvent, indépendamment de leur forme juridique, prévoir dans les conditions d’émission des emprunts que les créanciers doivent abandonner leurs créances en cas de survenance d’un événement déterminé (emprunts assortis d’un abandon de créances).
 
-<sup>2bis</sup> Les banques coopératives peuvent prévoir dans leurs statuts la levée d’un capital de participation sociale.[^67]
+<sup>2bis</sup> Les banques coopératives peuvent prévoir dans leurs statuts la levée d’un capital de participation sociale.[^73]
 
-<sup>3</sup> Le capital complémentaire mentionné aux al. 1 à 2<sup>bis</sup> ne peut être créé que pour renforcer les fonds propres et pour prévenir ou maîtriser une situation critique de la banque.[^68]
+<sup>3</sup> Le capital complémentaire mentionné aux al. 1 à 2<sup>bis</sup> ne peut être créé que pour renforcer les fonds propres et pour prévenir ou maîtriser une situation critique de la banque.[^74]
 
 <sup>4</sup> Le capital obtenu par l’émission d’emprunts à conversion obligatoire ou d’emprunts assortis d’un abandon de créances selon le présent chapitre peut être pris en compte comme fonds propres, pour autant que la présente loi et ses dispositions d’exécution l’autorisent. Les conditions d’émission doivent avoir été approuvées par la FINMA.
 
@@ -405,7 +409,7 @@ Les banques et les sociétés mères de groupes financiers ou de conglomérats f
 
 <sup>3</sup>
 
-Au surplus, les dispositions du CO[^69] sur l’augmentation autorisée du capital sont applicables, à l’exception des dispositions suivantes:
+Au surplus, les dispositions du CO[^75] sur l’augmentation autorisée du capital sont applicables, à l’exception des dispositions suivantes:
 
 - a. art. 651, al. 1 et 2 (limitations concernant le montant et le délai de l’augmentation autorisée du capital);
 - b. art. 652*b*, al. 2 (justes motifs pour la suppression du droit de souscription);
@@ -444,13 +448,13 @@ Le conseil d’administration est habilité à émettre des emprunts à conversi
 
 <sup>8</sup>
 
-Les dispositions du CO[^70] concernant l’augmentation conditionnelle du capital ne sont pas applicables, à l’exception des dispositions suivantes:
+Les dispositions du CO[^76] concernant l’augmentation conditionnelle du capital ne sont pas applicables, à l’exception des dispositions suivantes:
 
 - a. art. 653*a*, al. 2 (apport minimal);
 - b. art. 653*d*, al. 2 (protection des titulaires d’un droit de conversion ou d’option);
 - c. art. 653*i* (épuration).
 
-###### Art. 14[^71] Capital de participation sociale des banques coopératives
+###### Art. 14[^77] Capital de participation sociale des banques coopératives
 
 <sup>1</sup> Le capital de participation sociale (art. 11, al. 2<sup>bis</sup>) doit être divisé en parts (bons de participation sociale). Les bons de participation sociale doivent être désignés comme tels. Ils sont émis contre un apport, ont une valeur nominale et ne confèrent pas la qualité d’associé.
 
@@ -462,9 +466,9 @@ Les dispositions du CO[^70] concernant l’augmentation conditionnelle du capita
 
 <sup>5</sup> Ils peuvent attaquer les décisions de l’assemblée générale comme un associé.
 
-<sup>6</sup> Ils peuvent soumettre une proposition de contrôle spécial à l’assemblée générale lorsque cela s’avère nécessaire pour l’exercice de leurs droits. Lorsque l’assemblée générale refuse la proposition, ils peuvent demander au tribunal, dans un délai de trois mois, d’instituer un contrôle spécial s’ils représentent ensemble 10 % du capital de participation sociale au moins ou un capital de participation sociale d’une valeur nominale de deux millions de francs. La procédure est régie par les art. 697*a* à 697*g* CO[^72], qui s’appliquent par analogie.
+<sup>6</sup> Ils peuvent soumettre une proposition de contrôle spécial à l’assemblée générale lorsque cela s’avère nécessaire pour l’exercice de leurs droits. Lorsque l’assemblée générale refuse la proposition, ils peuvent demander au tribunal, dans un délai de trois mois, d’instituer un contrôle spécial s’ils représentent ensemble 10 % du capital de participation sociale au moins ou un capital de participation sociale d’une valeur nominale de deux millions de francs. La procédure est régie par les art. 697*a* à 697*g* CO[^78], qui s’appliquent par analogie.
 
-###### Art. 14a[^73] Réserves, dividendes et acquisition par la banque coopérative de ses propres bons de participation sociale
+###### Art. 14a[^79] Réserves, dividendes et acquisition par la banque coopérative de ses propres bons de participation sociale
 
 <sup>1</sup>
 
@@ -487,89 +491,81 @@ La banque coopérative peut acquérir ses propres bons de participation sociale 
 
 <sup>5</sup> Le pourcentage fixé à l’al. 4, let. a, peut être porté à une hauteur maximale de 20 %, pour autant que les bons de participation sociale propres qui ont été acquis au‑delà de la limite de 10 % soient cédés ou annulés par une réduction de capital dans les deux ans;
 
-###### Art. 14b[^74] Obligation d’annoncer et liste pour les banques coopératives
+###### Art. 14b[^80] Obligation d’annoncer et liste pour les banques coopératives
 
-<sup>1</sup> Les obligations d’annoncer, de prouver et d’identifier liées à l’acquisition de bons de participation sociale non cotés qui doivent être remplies envers la banque coopérative sont soumises aux dispositions régissant l’acquisition d’actions au porteur non cotées, qui s’appliquent par analogie (art. 697*i* à 697*k* et 697*m* CO[^75]).
+<sup>1</sup> Les obligations d’annoncer, de prouver et d’identifier liées à l’acquisition de bons de participation sociale non cotés qui doivent être remplies envers la banque coopérative sont soumises aux dispositions régissant l’acquisition d’actions au porteur non cotées, qui s’appliquent par analogie (art. 697*i* à 697*k* et 697*m* CO[^81]).
 
 <sup>2</sup> La banque coopérative enregistre les détenteurs de bons de participation sociale et les ayants droit économiques annoncés dans la liste des associés.
 
 <sup>3</sup> La liste est régie, en sus des dispositions relatives à la liste des associés, par les dispositions du droit de la société anonyme sur le registre des actionnaires et des ayants droit économiques à annoncer à la société, qui s’appliquent par analogie (art. 697*l* CO).
 
-# Chapitre VII Dépôts d’épargne et valeurs déposées[^76]
+# Chapitre VII Dépôts d’épargne et valeurs déposées[^82]
 
 ###### Art. 15
 
-<sup>1</sup> Seules les banques qui publient des comptes annuels peuvent accepter des dépôts portant, sous quelque forme que ce soit, la dénomination d’«épargne». Les autres entreprises ne sont pas autorisées à accepter de tels dépôts et il leur est interdit, à propos des fonds déposés chez elles, de faire figurer le mot d’«épargne» dans leur raison sociale ou dans la désignation de leur but social, ou encore de s’en servir à des fins de publicité.[^77]
+<sup>1</sup> Seules les banques qui publient des comptes annuels peuvent accepter des dépôts portant, sous quelque forme que ce soit, la dénomination d’«épargne». Les autres entreprises ne sont pas autorisées à accepter de tels dépôts et il leur est interdit, à propos des fonds déposés chez elles, de faire figurer le mot d’«épargne» dans leur raison sociale ou dans la désignation de leur but social, ou encore de s’en servir à des fins de publicité.[^83]
 
-<sup>2</sup> et <sup>3</sup> ...[^78]
+<sup>2</sup> et <sup>3</sup> …[^84]
 
-###### Art. 16[^79]
+###### Art. 16[^85]
 
-Sont réputées valeurs déposées selon l’art. 37*d*:[^80]
+Sont réputées valeurs déposées selon l’art. 37*d*:[^86]
 
 - 1. les choses mobilières et les titres déposés par les clients;
-- 1<sup>bis</sup>[^81].
+- 1<sup>bis</sup>[^87].
   les cryptoactifs, si la banque s’est engagée à les tenir en tout temps à la disposition du client déposant et que ceux-ci:
   - a. sont attribués individuellement au client déposant, ou
   - b. sont attribués à une communauté et que la part qui revient au client déposant est clairement déterminée;
 - 2. les choses mobilières, les titres et les créances que la banque détient à titre fiduciaire pour le compte des clients déposants;
 - 3. les prétentions disponibles de la banque à des livraisons à l’encontre de tiers, résultant d’opérations au comptant, d’opérations à terme échues, d’opérations de couverture ou d’émissions pour le compte des clients déposants.
 
-# Chapitre VIII ...
+# Chapitre VIII …
 
-###### Art. 17[^82]
+###### Art. 17[^88]
 
-# Chapitre IX Contrôle et audit[^83]
+# Chapitre IX Contrôle et audit[^89]
 
-###### Art. 18[^84]
+###### Art. 18[^90]
 
-<sup>1</sup> Les banques, les groupes financiers et les conglomérats financiers chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^85] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^86].
+<sup>1</sup> Les banques, les groupes financiers et les conglomérats financiers chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^91] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^92].
 
-<sup>2</sup> Les banques, les groupes bancaires et les conglomérats financiers doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^87].
+<sup>2</sup> Les banques, les groupes bancaires et les conglomérats financiers doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^93].
 
-###### Art. 19 à 22[^88]
+###### Art. 19 à 22[^94]
 
-# Chapitre X Surveillance[^89]
+# Chapitre X Surveillance[^95]
 
-###### Art. 23[^90]
+###### Art. 23[^96]
 
 La FINMA peut procéder elle-même à des contrôles directs auprès de banques, de groupes bancaires et de conglomérats financiers, lorsque de tels contrôles s’avèrent nécessaires en raison de leur importance économique, de la complexité des faits ou du contrôle de modèles internes.
 
-###### Art. 23<sup>bis</sup>[^91]
+###### Art. 23<sup>bis</sup>[^97]
 
-<sup>1</sup> Lorsqu’une banque sous-traite des fonctions importantes à d’autres personnes physiques ou morales, l’obligation de renseigner et d’annoncer prévues à l’art. 29 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^92] s’applique aussi à ces personnes.
+<sup>1</sup> Lorsqu’une banque sous-traite des fonctions importantes à d’autres personnes physiques ou morales, l’obligation de renseigner et d’annoncer prévues à l’art. 29 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^98] s’applique aussi à ces personnes.
 
 <sup>2</sup> La FINMA peut à tout moment effectuer des contrôles auprès de ces personnes.
 
-###### Art. 23<sup>ter</sup>[^93]
+###### Art. 23<sup>ter</sup>[^99]
 
 Afin d’assurer l’application de l’art. 3, al. 2, let. c<sup>bis</sup>, et 5, de la présente loi, la FINMA peut en particulier suspendre l’exercice des droits de vote attachés aux actions ou parts détenues par des actionnaires ou des associés ayant une participation qualifiée.
 
-###### Art. 23<sup>quater</sup>[^94]
+###### Art. 23<sup>quater</sup>[^100]
 
-###### Art. 23<sup>quinquies</sup>[^95]
+###### Art. 23<sup>quinquies</sup>[^101]
 
-<sup>1</sup> En cas de retrait de leur autorisation d’exercer par la FINMA, les personnes morales, les sociétés en nom collectif et les sociétés en commandite sont dissoutes et les raisons individuelles[^96], radiées du registre du commerce. La FINMA désigne le liquidateur et surveille son activité.
+<sup>1</sup> En cas de retrait de leur autorisation d’exercer par la FINMA, les personnes morales, les sociétés en nom collectif et les sociétés en commandite sont dissoutes et les raisons individuelles[^102], radiées du registre du commerce. La FINMA désigne le liquidateur et surveille son activité.
 
 <sup>2</sup> Les mesures désignées au chapitre XI sont réservées.
 
-###### Art. 23<sup>sexies</sup>[^97]
+###### Art. 23<sup>sexies</sup>[^103]
 
-###### Art. 23<sup>septies</sup> [^98]
+###### Art. 23<sup>septies</sup> [^104]
 
-###### Art. 23<sup>octies</sup>[^99]
+###### Art. 23<sup>octies</sup>[^105]
 
-###### Art. 24[^100]
+###### Art. 24[^106]
 
-<sup>1</sup> ...[^101]
-
-<sup>2</sup> Dans les procédures visées aux chapitres XI et XII de la présente loi, les créanciers et les propriétaires d’une banque, d’une société mère ou d’une société du groupe significative au sens de l’art. 2<sup>bis</sup> ne peuvent recourir que contre l’homologation du plan d’assainissement et les opérations de réalisation. Les recours au sens de l’art. 17 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^102] sont exclus dans ces procédures.[^103]
-
-<sup>3</sup> Les recours formés dans les procédures visées aux chapitres XI et XII n’ont pas d’effet suspensif. Le juge instructeur peut restituer l’effet suspensif sur requête d’une partie. L’octroi de l’effet suspensif est exclu pour les recours contre l’homologation du plan d’assainissement.[^104]
-
-<sup>4</sup> Si le recours d’un créancier ou d’un propriétaire contre l’homologation du plan d’assainissement est admis, le tribunal ne peut qu’accorder une indemnisation.[^105]
-
-# Chapitre XI[^106] Mesures en cas de risque d’insolvabilité
+# Chapitre XI[^107] Mesures en cas de risque d’insolvabilité
 
 ###### Art. 25 Conditions
 
@@ -579,66 +575,83 @@ S’il existe des raisons sérieuses de craindre qu’une banque ne soit surende
 
 - a. des mesures protectrices selon l’art. 26;
 - b. une procédure d’assainissement selon les art. 28 à 32;
-- c. la faillite[^107] de la banque (faillite bancaire) selon les art. 33 à 37*g*.
+- c. la faillite[^108] de la banque (faillite bancaire) selon les art. 33 à 37*g*.
 
 <sup>2</sup> Les mesures protectrices peuvent être ordonnées isolément ou conjointement à une procédure d’assainissement ou de faillite.
 
-<sup>3</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 LP[^108]), à l’ajournement de la faillite des sociétés anonymes (art. 725 et 725*a* CO[^109]) ainsi qu’à l’obligation d’aviser le juge (art. 729*b*, al. 2,[^110] CO) ne s’appliquent pas aux banques.
+<sup>3</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite [LP][^109]), sur la menace d’insolvabilité (art. 725 CO[^110]), sur la perte de capital (art. 725*a* CO), sur le surendettement (art. 725*b* CO) et sur la réévaluation des immeubles et des participations (art. 725*c* CO) ainsi que sur l’obligation d’aviser le tribunal (art. 716*a*, al. 1, ch. 7, et 728*c* al. 3, CO) ne sont pas applicables aux banques.[^111]
 
-<sup>4</sup> Les ordres de la FINMA concernent l’ensemble du patrimoine de la banque avec les actifs et les passifs ainsi que les contrats, qu’ils se trouvent en Suisse ou à l’étranger.[^111]
+<sup>4</sup> Les ordres de la FINMA concernent l’ensemble du patrimoine de la banque avec les actifs et les passifs ainsi que les contrats, qu’ils se trouvent en Suisse ou à l’étranger.[^112]
 
 ###### Art. 26 Mesures protectrices
 
 <sup>1</sup>
 
-La FINMA peut prendre les mesures protectrices suivantes, notamment:[^112]
+La FINMA peut ordonner des mesures protectrices; elle peut notamment:[^113]
 
 - a. donner des instructions aux organes de la banque;
-- b.[^113] nommer un chargé d’enquête;
+- b.[^114] nommer un chargé d’enquête;
 - c. retirer aux organes leur pouvoir de représentation ou les démettre de leurs fonctions;
-- d. révoquer la société d’audit au sens de la présente loi ou l’organe de révision institué par le CO[^114];
+- d. révoquer la société d’audit au sens de la présente loi ou l’organe de révision institué par le CO[^115];
 - e. limiter l’activité de la banque;
 - f. interdire à la banque d’opérer des paiements, d’accepter des versements ou d’effectuer des transactions sur titres;
 - g. fermer la banque;
 - h. accorder un sursis ou proroger les échéances, sauf pour les créances gagées des centrales d’émission de lettres de gage.
 
-<sup>2</sup> Elle fait publier ces mesures de manière appropriée lorsque la publication est nécessaire à l’exécution des mesures ou à la protection de tiers.
+<sup>2</sup> Elle fait publier ces mesures de manière appropriée lorsque la publication est nécessaire à l’exécution des mesures ou à la protection de tiers. Elle peut y renoncer au cas où la publication compromettrait l’objectif des mesures ordonnées.[^116]
 
-<sup>3</sup> Le sursis déploie les effets prévus à l’art. 297 LP[^115], dans la mesure où la FINMA n’en décide pas autrement pour ce qui est du cours des intérêts.
+<sup>3</sup> Le sursis déploie les effets prévus à l’art. 297 LP[^117], dans la mesure où la FINMA n’en décide pas autrement pour ce qui est du cours des intérêts.
 
-###### Art. 27[^116] Primauté des accords de compensation, de réalisation et de transfert
+###### Art. 27[^118] Primauté des accords de compensation, de réalisation et de transfert
 
 <sup>1</sup>
 
 Sont exclus des dispositions des chapitres XI et XII de la présente loi les accords conclus préalablement sur:
 
 - a. la compensation de créances, y compris la méthode convenue et la détermination de la valeur;
-- b. la réalisation de gré à gré de garanties sous la forme de valeurs mobilières ou d’autres instruments financiers dont la valeur peut être déterminée de façon objective;
-- c. le transfert de créances et d’engagements ainsi que de garanties sous la forme de valeurs mobilières ou d’autres instruments financiers dont la valeur peut être déterminée de façon objective.
+- b.[^119] la réalisation de gré à gré de garanties sous la forme de valeurs mobilières ou d’autres instruments financiers, garanties en espèces (sans argent liquide) comprises, dont la valeur peut être déterminée de façon objective;
+- c.[^120] le transfert de créances et d’engagements ainsi que de garanties sous la forme de valeurs mobilières ou d’autres instruments financiers, garanties en espèces (sans argent liquide) comprises, dont la valeur peut être déterminée de façon objective.
 
 <sup>2</sup> L’art. 30*a* est réservé.
 
-###### Art. 28[^117] Procédure d’assainissement
+###### Art. 28[^121] Procédure d’assainissement
 
 <sup>1</sup> Lorsqu’il paraît vraisemblable qu’un assainissement aboutira ou que certains services bancaires pourront être maintenus, la FINMA peut ordonner une procédure d’assainissement.
 
-<sup>2</sup> Elle édicte les mesures et les décisions nécessaires à la mise en œuvre de la procédure d’assainissement.
+<sup>2</sup> Elle rend les décisions nécessaires à la mise en œuvre de la procédure d’assainissement.[^122]
 
 <sup>3</sup> Elle peut confier l’élaboration d’un plan d’assainissement à un délégué à l’assainissement.
 
-###### Art. 29[^118] Assainissement de la banque
+<sup>4</sup> Elle peut préciser les modalités de la procédure.[^123]
+
+###### Art. 28a[^124] Assainissement des banques cantonales
+
+<sup>1</sup> Lors de la procédure d’assainissement, la FINMA tient compte du statut particulier, des rapports de propriété et, le cas échéant, de la forme juridique des banques cantonales.
+
+<sup>2</sup> Lorsqu’une banque cantonale est menacée d’insolvabilité, la FINMA en informe immédiatement le canton et consulte ce dernier lors de l’élaboration du plan d’assainissement. Le canton désigne l’autorité compétente.
+
+<sup>3</sup> La FINMA peut prévoir des dérogations aux dispositions sur la procédure d’assainissement pour les banques cantonales, notamment en ce qui concerne la réduction entière du capital social ainsi que la conversion et la réduction de créances. Elle tient notamment compte des mesures prises par le canton pour assainir la banque.
+
+###### Art. 29[^125] Assainissement de la banque
 
 En cas d’assainissement de la banque, le plan d’assainissement doit garantir qu’à l’avenir, la banque respectera les conditions requises pour l’obtention d’une autorisation ainsi que les autres prescriptions légales.
 
-###### Art. 30[^119] Maintien de services bancaires
+###### Art. 30[^126] Maintien de services bancaires
 
 <sup>1</sup> Le plan d’assainissement peut prévoir le maintien de certains services bancaires indépendamment de la pérennité de la banque.
 
-<sup>2</sup> Il peut notamment transférer tout ou partie du patrimoine de la banque, avec les actifs et les passifs ainsi que les contrats, à d’autres sujets de droit ou à une banque relais.
+<sup>2</sup>
 
-<sup>3</sup> Si des contrats ou tout ou partie du patrimoine de la banque sont transférés, le repreneur prend la place de la banque lors de l’homologation du plan d’assainissement. La loi du 3 octobre 2003 sur la fusion[^120] n’est pas applicable.[^121]
+Il peut notamment prévoir:
 
-###### Art. 30a[^122] Ajournement de la résiliation de contrats
+- a. le transfert de tout ou partie du patrimoine de la banque, avec les actifs, les passifs et les contrats, à d’autres sujets de droit ou à une banque relais;
+- b. la réunion de la banque et d’une autre société en un nouveau sujet de droit;
+- c. la reprise de la banque par un autre sujet de droit;
+- d. la modification de la forme juridique de la banque.[^127]
+
+<sup>3</sup> Les sujets de droit et la banque relais visés à l’al. 2 remplacent la banque dès l’homologation du plan d’assainissement à hauteur du patrimoine transféré. La loi du 3 octobre 2003 sur la fusion[^128] n’est pas applicable.[^129]
+
+###### Art. 30a[^130] Ajournement de la résiliation de contrats
 
 <sup>1</sup>
 
@@ -660,54 +673,139 @@ L’ajournement est exclu ou caduc si la résiliation ou l’exercice d’un dro
 
 <sup>5</sup> Si les conditions d’autorisation et les autres dispositions légales sont respectées après l’échéance de l’ajournement, le contrat subsiste et les droits visés à l’al. 1 qui sont liés aux mesures ne peuvent plus être exercés.
 
-###### Art. 31[^123] Homologation du plan d’assainissement
+###### Art. 30b[^131] Mesures de capitalisation
+
+<sup>1</sup> Le plan d’assainissement peut prévoir la réduction des fonds propres existants et la création de nouveaux fonds propres, la conversion de fonds de tiers en fonds propres ainsi que la réduction de créances.
+
+<sup>2</sup> Les anciens propriétaires n’ont aucun droit de souscription.
+
+<sup>3</sup>
+
+Sont exclues de la conversion et de la réduction de créances:
+
+- a. les créances privilégiées de première et de deuxième classe selon l’art. 219, al. 4, LP[^132], dans la limite des privilèges accordés;
+- b. les créances couvertes, dans la limite de leur couverture;
+- c. les créances compensables, dans la limite des conditions nécessaires à leur compensation, et
+- d. les créances nées d’engagements que la banque était habilitée à contracter, avec l’approbation de la FINMA ou celle du chargé d’enquête ou du délégué à l’assainissement nommés par la FINMA, pendant la durée des mesures prévues à l’art. 26, al. 1, let. e à h, ou pendant une procédure d’assainissement.
+
+<sup>4</sup> La FINMA peut exclure des créances nées de livraisons de marchandises et de prestations de services, dans la mesure où le maintien des activités de la banque l’exige.
+
+<sup>5</sup>
+
+La conversion de fonds de tiers en fonds propres et la réduction de créances sont uniquement possibles lorsque, au préalable:
+
+- a. le capital convertible au sens de l’art. 11, al. 1, let. b, est entièrement converti en fonds propres et que les emprunts assortis d’un abandon de créances au sens de l’art. 11, al. 2, sont entièrement réduits, et que
+- b. le capital social est entièrement réduit.
+
+<sup>6</sup> Le Conseil fédéral peut désigner les instruments de dette qui, en dérogation à l’al. 5, let. b, sont réduits avant que le capital social soit entièrement réduit, pour autant que ces instruments soient émis par une banque cantonale et qu’ils prévoient une compensation ultérieure appropriée des créanciers.
+
+<sup>7</sup>
+
+La conversion de fonds de tiers en fonds propres et la réduction de créances doivent s’effectuer dans l’ordre suivant:
+
+- a. créances subordonnées;
+- b. créances fondées sur des instruments de dette destinés à absorber les pertes en présence de mesures d’insolvabilité (*bail-in bonds*); l’al. 8 est réservé;
+- c. autres créances, à l’exception des dépôts;
+- d. dépôts.
+
+<sup>8</sup> Les *bail-in bonds* émis en faveur d’autres créanciers par des sociétés mères visées à l’art. 2<sup>bis</sup>, al. 1, let. a, sont admis au rang visé à l’al. 7, let. c, pour autant que le montant des autres créances de même rang ne dépasse pas 5 % de la valeur nominale totale des *bail-in bonds* pouvant être pris en compte. Dans ce cas, les autres créances sont exclues de la conversion et de la réduction de créances.
+
+<sup>9</sup> La FINMA peut provisoirement suspendre la totalité des droits sociaux des nouveaux propriétaires.
+
+###### Art. 30c[^133] Plan d’assainissement
 
 <sup>1</sup>
 
-La FINMA homologue le plan d’assainissement s’il remplit notamment les conditions suivantes:
+Le plan d’assainissement doit satisfaire aux conditions suivantes:
 
-- a. être fondé sur une évaluation prudente des actifs de la banque;
-- b. être selon toute vraisemblance plus favorable aux créanciers que l’ouverture immédiate d’une faillite;
-- c. respecter la priorité des intérêts des créanciers sur ceux des propriétaires ainsi que l’ordre de collocation des créanciers;
-- d.[^124] tenir compte de manière appropriée des liens juridiques ou économiques entre les actifs, les passifs et les contrats.
+- a. être fondé sur une évaluation prudente des actifs et des passifs de la banque ainsi que sur une estimation prudente de l’assainissement requis;
+- b. ne pas être, selon toute vraisemblance, économiquement moins favorable aux créanciers que l’ouverture immédiate de la faillite bancaire;
+- c. tenir compte de manière appropriée de la priorité des intérêts des créanciers sur ceux des propriétaires ainsi que de l’ordre des créanciers;
+- d. tenir compte de manière appropriée des liens juridiques ou économiques entre les actifs, les passifs et les contrats.
 
-<sup>2</sup> L’approbation de l’assemblée générale de la banque n’est pas nécessaire.
+<sup>2</sup>
 
-<sup>3</sup> Si l’insolvabilité de la banque ne peut être résorbée d’une autre manière, le plan d’assainissement peut prévoir, sous réserve de respecter les droits des créanciers visés à l’al. 1, la réduction du capital propre et la création d’un nouveau capital propre, la conversion du capital de tiers en capital propre ainsi que la réduction de créances.[^125]
+Il énumère et commente les grandes lignes de l’assainissement et fournit notamment des précisions concernant:
 
-<sup>4</sup> La FINMA publie les grandes lignes du plan d’assainissement.[^126]
+- a. le respect des conditions énoncées à l’al. 1;
+- b. la manière dont la banque respecte les conditions d’autorisation et les autres prescriptions légales après l’assainissement;
+- c. la future structure du capital et le modèle commercial de la banque;
+- d. les actifs et les passifs de la banque;
+- e. l’organisation et la direction futures de la banque ainsi que la nomination et la révocation de ses organes;
+- f. les conditions de départ applicables aux organes sortants;
+- g. la future organisation du groupe ou du conglomérat;
+- h. le cas échéant, la manière dont les droits des propriétaires et des créanciers sont atteints et dans quelle mesure;
+- i. une éventuelle exclusion du droit de révocation de la banque visé à l’art. 32, al. 1, et des prétentions en matière de responsabilité visées à l’art. 39;
+- j. les opérations qui exigent une inscription au registre du commerce ou au registre foncier.
 
-###### Art. 31a[^127] Refus du plan d’assainissement
+###### Art. 31[^134] Homologation du plan d’assainissement
+
+<sup>1</sup> La FINMA homologue le plan d’assainissement si celui-ci remplit les conditions énoncées à l’art. 30*c*.
+
+<sup>2</sup> L’approbation des propriétaires n’est pas nécessaire.
+
+<sup>3</sup> La FINMA peut, en dérogation à l’art. 30*c*, al. 1, let. b, homologuer un plan d’assainissement des banques d’importance systémique économiquement moins favorable aux créanciers, dans la mesure où ceux-ci sont indemnisés de manière appropriée.
+
+<sup>4</sup> Elle publie les grandes lignes du plan d’assainissement. Elle indique en même temps comment les créanciers et les propriétaires concernés peuvent consulter ce plan.
+
+###### Art. 31a[^135] Refus du plan d’assainissement
 
 <sup>1</sup> Si le plan d’assainissement porte atteinte aux droits des créanciers, la FINMA fixe, au plus tard lors de son homologation, un délai dans lequel les créanciers peuvent le refuser.
 
-<sup>2</sup> Si des créanciers représentant selon les livres de la banque plus de la moitié des créances colloquées en troisième classe selon l’art. 219, al. 4, LP[^128] refusent le plan d’assainissement, la FINMA ordonne la faillite en vertu des art. 33 à 37*g*.
+<sup>2</sup> Si des créanciers représentant selon les livres de la banque plus de la moitié des créances colloquées en troisième classe selon l’art. 219, al. 4, LP[^136] refusent le plan d’assainissement, la FINMA ordonne la faillite en vertu des art. 33 à 37*g*.
 
-<sup>3</sup> Le présent article ne s’applique pas à l’assainissement d’une banque d’importance systémique.[^129]
+<sup>3</sup> Les al. 1 et 2 ne sont pas applicables à l’assainissement de banques d’importance systémique ni à celui de sociétés de groupes ou conglomérats financiers d’importance systémique.[^137]
 
-###### Art. 31b[^130] Compensation
+###### Art. 31b[^138] Contrepartie en cas de transfert
 
-<sup>1</sup> Si une partie seulement des actifs, des passifs et des contrats est transférée à une autre entité juridique ou à une banque relais, la FINMA ordonne une évaluation indépendante.
+<sup>1</sup> Si une partie seulement des actifs, des passifs ou des contrats est transférée à un autre sujet de droit ou à une banque relais, la FINMA peut fixer une contrepartie adéquate.
 
-<sup>2</sup> La FINMA règle la compensation entre les entités juridiques concernées et complète le plan d’assainissement dans le cadre d’un supplément.
+<sup>2</sup> Elle peut ordonner une évaluation indépendante à cette fin.
+
+###### Art. 31c[^139] Compensation en cas de mesures de capitalisation
+
+<sup>1</sup> S’il comprend une mesure de capitalisation mentionnée à l’art. 30*b*, le plan d’assainissement peut prévoir une compensation adéquate pour les propriétaires si l’évaluation visée à l’art. 30*c*, al. 1, let. a, montre que la valeur des fonds propres attribués aux créanciers dépasse la valeur nominale de leurs créances converties ou réduites selon l’art. 30*b*.
+
+<sup>2</sup> La compensation peut revêtir la forme d’une attribution d’actions, d’autres droits de participation, d’options ou de bons de récupération.
+
+###### Art. 31d[^140] Effets juridiques du plan d’assainissement
+
+<sup>1</sup>
+
+Les mesures du plan d’assainissement prennent effet comme suit:
+
+- a. pour les banques d’importance systémique et les sociétés de groupes ou conglomérats financiers d’importance systémique: dès l’homologation du plan d’assainissement;
+- b. dans tous les autres cas: à l’expiration du délai visé à l’art. 31*a*, al. 1, à condition que celui-ci n’ait pas été utilisé.
+
+<sup>2</sup>
+
+Le plan d’assainissement produit ses effets immédiatement pour, notamment:
+
+- a. la réduction des fonds propres existants et la création de nouveaux fonds propres;
+- b. la conversion de fonds de tiers en fonds propres;
+- c. la réduction de créances;
+- d. le transfert d’immeubles;
+- e. la constitution ou le transfert de droits réels sur des immeubles ou les modifications du capital social.
+
+<sup>3</sup> Les inscriptions au registre foncier, au registre du commerce ou à d’autres registres n’ont qu’une portée déclaratoire. Elles doivent être effectuées le plus rapidement possible.
 
 ###### Art. 32 Prétentions
 
-<sup>1</sup> Une fois que la FINMA a homologué le plan d’assainissement, la banque est autorisée à demander la révocation d’actes juridiques conformément aux art. 285 à 292 LP[^131].
+<sup>1</sup> Une fois que la FINMA a homologué le plan d’assainissement, la banque est autorisée à demander la révocation d’actes juridiques conformément aux art. 285 à 292 LP[^141].
 
 <sup>2</sup> Si le plan d’assainissement exclut pour la banque le droit de demander la révocation d’actes juridiques prévue à l’al. 1, chaque créancier est habilité à demander une telle révocation dans les limites où le plan d’assainissement porte atteinte à ses droits.
 
-<sup>2bis</sup> La révocation selon les art. 285 à 292 LP des actes juridiques d’un plan d’assainissement homologué par la FINMA est exclue.[^132]
+<sup>2bis</sup> La révocation selon les art. 285 à 292 LP des actes juridiques d’un plan d’assainissement homologué par la FINMA est exclue.[^142]
 
-<sup>3</sup> Pour le calcul des délais prévus aux art. 286 à 288 LP, le moment de l’homologation du plan d’assainissement est déterminant. Si la FINMA a pris au préalable une mesure protectrice prévue à l’art. 26, al. 1, let. e à h, le moment où la mesure a été décidée est déterminant.
+<sup>3</sup> Le moment déterminant pour le calcul des délais prévus aux art. 286 à 288 LP est celui de l’homologation du plan d’assainissement, en lieu et place de celui de l’ouverture de la faillite. Si la FINMA a ordonné au préalable une mesure protectrice prévue à l’art. 26, al. 1, let. e à h, le moment déterminant pour le calcul est celui où la mesure a été ordonnée.[^143]
 
-<sup>3bis</sup> Le droit de révocation se prescrit par deux ans à compter du jour de l’homologation du plan d’assainissement.[^133]
+<sup>3bis</sup> Le droit de révocation se prescrit par trois ans à compter du jour de l’homologation du plan d’assainissement.[^144]
 
-<sup>4</sup> Les al. 1 et 2 s’appliquent par analogie aux prétentions en matière de responsabilité au sens de l’art. 39.
+<sup>4</sup> Les al. 1 à 2<sup>bis</sup> s’appliquent par analogie aux prétentions en matière de responsabilité au sens de l’art. 39.[^145]
 
-# Chapitre XII[^134] Faillite de banques insolvables (faillite bancaire)
+# Chapitre XII[^146] Faillite de banques insolvables (faillite bancaire)
 
-###### Art. 33 Ordre de faillite et nomination des liquidateurs de la faillite[^135]
+###### Art. 33 Ordre de faillite et nomination des liquidateurs de la faillite[^147]
 
 <sup>1</sup> À défaut de perspectives d’assainissement ou si l’assainissement a échoué, la FINMA retire l’autorisation de la banque, en ordonne la faillite et publie sa décision.
 
@@ -717,13 +815,13 @@ La FINMA homologue le plan d’assainissement s’il remplit notamment les condi
 
 ###### Art. 34 Effets et procédure
 
-<sup>1</sup> La décision de faillite déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^136].
+<sup>1</sup> La décision de faillite déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^148].
 
-<sup>2</sup> Sous réserve des dispositions qui suivent, la faillite est effectuée selon les règles prescrites aux art. 221 à 270 LP.
+<sup>2</sup> La faillite est effectuée selon les règles prescrites aux art. 221 à 270 LP. La FINMA peut prendre des décisions dérogeant à ces règles; sont réservés les art. 35 à 37*m* de la présente loi.[^149]
 
-<sup>3</sup> La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
+<sup>3</sup> La FINMA peut préciser les modalités de la procédure.[^150]
 
-###### Art. 35[^137] Assemblée des créanciers et commission de surveillance
+###### Art. 35[^151] Assemblée des créanciers et commission de surveillance
 
 <sup>1</sup>
 
@@ -740,41 +838,48 @@ Le liquidateur de la faillite peut proposer à la FINMA d’adopter les mesures 
 
 <sup>2</sup> Les créanciers ne peuvent consulter l’état de collocation que dans la mesure nécessaire à la sauvegarde de leurs droits de créanciers; le secret professionnel au sens de l’art. 47 est préservé autant que possible.
 
-###### Art. 37 Engagements contractés lors de mesures protectrices
+###### Art. 37[^152] Engagements contractés lors de mesures protectrices ou pendant la procédure d’assainissement
 
-En cas de faillite, les engagements que la banque était habilitée à contracter durant la période d’exécution des mesures prévues à l’art. 26, al. 1, let. e à h, sont honorés avant toutes les autres créances.
+En cas de faillite, les engagements que la banque était habilitée à contracter, avec l’approbation de la FINMA ou celle du chargé d’enquête ou du délégué à l’assainissement nommés par la FINMA, pendant la durée des mesures prévues à l’art. 26, al. 1, let. e à h, ou pendant la procédure d’assainissement sont honorées avant toutes les autres créances.
 
-###### Art. 37a[^138] Dépôts privilégiés
+###### Art. 37a[^153] Dépôts privilégiés
 
-<sup>1</sup> Les dépôts libellés au nom du déposant, y compris les obligations de caisse déposées auprès de la banque au nom du déposant, sont attribués, jusqu’à un montant maximal de 100 000 francs par créancier, à la deuxième classe au sens de l’art. 219, al. 4, LP[^139].
+<sup>1</sup> Les dépôts libellés au nom du déposant, y compris les obligations de caisse déposées auprès de la banque au nom du déposant, sont attribués, jusqu’à un montant maximal de 100 000 francs par créancier, à la deuxième classe au sens de l’art. 219, al. 4, LP[^154].
 
-<sup>2</sup> Le Conseil fédéral peut adapter le montant maximal fixé à l’al. 1 à la dévaluation de la monnaie.
+<sup>2</sup> …[^155]
 
 <sup>3</sup> Les dépôts auprès d’entreprises qui exercent des activités de banque sans avoir reçu d’autorisation de la part de la FINMA ne jouissent d’aucun privilège.
 
 <sup>4</sup> Une créance n’est privilégiée qu’une fois, même si elle a plusieurs titulaires.
 
-<sup>5</sup> Les créances des fondations bancaires reconnues comme institutions de prévoyance au sens de l’art. 82 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^140] ainsi que les créances des fondations de libre passage reconnues comme institutions de libre passage au sens de la loi du 17 décembre 1993 sur le libre passage[^141] sont considérées comme étant celles de chacun des preneurs de prévoyance ou assurés. Elles sont privilégiées, indépendamment des autres dépôts de chacun des preneurs de prévoyance ou assurés, à concurrence du montant maximal fixé à l’al. 1.
+<sup>5</sup> Les créances des fondations bancaires reconnues comme institutions de prévoyance au sens de l’art. 82 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^156] ainsi que les créances des fondations de libre passage reconnues comme institutions de libre passage au sens de la loi du 17 décembre 1993 sur le libre passage[^157] sont considérées comme étant celles de chacun des preneurs de prévoyance ou assurés. Elles sont privilégiées, indépendamment des autres dépôts de chacun des preneurs de prévoyance ou assurés, à concurrence du montant maximal fixé à l’al. 1.
 
 <sup>6</sup> Les banques doivent disposer en permanence de créances couvertes en Suisse, ou d’autres actifs situés en Suisse, à hauteur de 125 % de leurs dépôts privilégiés. La FINMA peut relever ce taux; si les circonstances le justifient, elle peut accorder des exceptions en particulier aux établissements qui disposent, de par la structure de leurs activités, d’une couverture équivalente.
 
-###### Art. 37b[^142] Remboursement immédiat
+<sup>7</sup> Le Conseil fédéral définit plus précisément les dépôts et les déposants visés à l’al. 1. Il peut adapter le montant maximal fixé à l’al. 1 à la dévaluation de la monnaie.[^158]
 
-<sup>1</sup> Les dépôts privilégiés visés à l’art. 37*a*, al. 1, sont remboursés immédiatement, hors de la collocation, à partir des actifs liquides disponibles, toute compensation étant exclue.
+###### Art. 37b[^159] Remboursement à partir des actifs liquides disponibles
 
-<sup>2</sup> La FINMA fixe dans chaque cas le montant maximal des dépôts immédiatement remboursables. Elle tient compte de l’ordre des autres créanciers conformément à l’art. 219 LP[^143].
+<sup>1</sup>
 
-###### Art. 37c[^144]
+Les dépôts privilégiés visés à l’art. 37*a*, al. 1, sont remboursés à partir des actifs liquides disponibles, en dehors de la collocation et sans aucune compensation:
 
-###### Art. 37d[^145] Distraction de valeurs déposées
+- a. immédiatement: lorsqu’ils sont comptabilisés auprès de comptoirs suisses;
+- b. dès qu’un remboursement est possible en fait et en droit: lorsqu’ils sont comptabilisés auprès de comptoirs étrangers.
 
-Les valeurs déposées au sens de l’art. 16 de la présente loi sont distraites conformément aux art. 17 et 18 de la loi fédérale du 3 octobre 2008 sur les titres intermédiés[^146]. En cas de découvert, l’art. 19 de la loi sur les titres intermédiés est applicable aux valeurs en dépôt collectif.
+<sup>2</sup> La FINMA fixe dans chaque cas le montant maximal des dépôts remboursables au sens de l’al. 1. Elle tient compte de l’ordre des autres créanciers conformément à l’art. 219 LP[^160].
+
+###### Art. 37c[^161]
+
+###### Art. 37d[^162] Distraction de valeurs déposées
+
+Les valeurs déposées au sens de l’art. 16 de la présente loi sont distraites conformément aux art. 17 et 18 de la loi fédérale du 3 octobre 2008 sur les titres intermédiés[^163]. En cas de découvert, l’art. 19 de la loi sur les titres intermédiés est applicable aux valeurs en dépôt collectif.
 
 ###### Art. 37e Distribution et fin de la procédure
 
-<sup>1</sup> Le tableau de distribution n’est pas déposé.
+<sup>1</sup> Lorsque tous les actifs sont réalisés et que tous les procès ayant trait à la fixation de l’actif et du passif de la masse sont achevés, les liquidateurs de la faillite établissent le tableau de distribution définitif et le compte final, puis les soumettent à la FINMA pour approbation. Les procès découlant d’une cession de droits selon l’art. 260 LP[^164] ne sont pas concernés.[^165]
 
-<sup>2</sup> Après la distribution, les liquidateurs de la faillite remettent un rapport final à la FINMA.
+<sup>2</sup> Avant leur approbation, le tableau de distribution et le compte final sont déposés pour consultation pendant dix jours. Le dépôt et l’approbation sont publiés dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA.[^166]
 
 <sup>3</sup> La FINMA prend les décisions nécessaires pour clore la procédure. Elle publie la clôture.
 
@@ -784,7 +889,7 @@ Les valeurs déposées au sens de l’art. 16 de la présente loi sont distraite
 
 <sup>2</sup> Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure étrangère liée à la faillite de la banque, le montant qu’il a obtenu sera imputé, après déduction des frais encourus, sur le dividende qui lui revient dans la procédure suisse.
 
-###### Art. 37g[^147]
+###### Art. 37g[^167]
 
 <sup>1</sup> La FINMA décide de la reconnaissance des décisions de faillite et des mesures applicables en cas d’insolvabilité prononcées à l’étranger.
 
@@ -792,42 +897,94 @@ Les valeurs déposées au sens de l’art. 16 de la présente loi sont distraite
 
 La FINMA peut remettre le patrimoine situé en Suisse à la masse en faillite étrangère sans procédure suisse si la procédure d’insolvabilité étrangère remplit les conditions suivantes:
 
-- a. elle traite de manière équivalente les créances garanties par gage et les créances privilégiées en vertu de l’art. 219 LP[^148] des créanciers domiciliés en Suisse;
+- a. elle traite de manière équivalente les créances garanties par gage et les créances privilégiées en vertu de l’art. 219 LP[^168] des créanciers domiciliés en Suisse;
 - b. elle prend dûment en compte les autres créances des créanciers domiciliés en Suisse.
 
 <sup>3</sup> La FINMA peut aussi reconnaître les décisions de faillite et les mesures prononcées dans l’État où la banque a son siège effectif.
 
 <sup>4</sup> Si une procédure suisse est ouverte pour le patrimoine sis en Suisse, les créanciers colloqués en troisième classe selon l’art. 219, al. 4 LP, ainsi que les créanciers ayant leur domicile à l’étranger peuvent également être inclus dans l’état de collocation.
 
-<sup>4bis</sup> Si la banque a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, LP, est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)[^149] est définitif.[^150]
+<sup>4bis</sup> Si la banque a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, LP, est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)[^169] est définitif.[^170]
 
-<sup>5</sup> Au surplus, les art. 166 à 175 LDIP sont applicables.[^151]
+<sup>5</sup> Au surplus, les art. 166 à 175 LDIP sont applicables.[^171]
 
-# Chapitre XIII[^152] Garantie des dépôts
+# Chapitre XIIa[^172] Recours dans les procédures visées <br>aux chap. XI et XII
 
-###### Art. 37h Principe
+###### Art. 37g<sup>bis</sup> Recours contre l’homologation du plan d’assainissement
 
-<sup>1</sup> Les banques veillent à garantir auprès de leurs comptoirs suisses les dépôts privilégiés au sens de l’art. 37*a*, al. 1. Celles qui détiennent de tels dépôts sont tenues d’adhérer à cet effet au système d’autorégulation des banques.[^153]
+<sup>1</sup> Lorsqu’il admet un recours formé contre l’homologation du plan d’assainissement, le tribunal ne peut accorder qu’une indemnité.
+
+<sup>2</sup> L’indemnité prend en règle générale la forme d’une attribution d’actions, d’autres droits de participation, d’options ou de bons de récupération.
+
+###### Art. 37g<sup>ter</sup> Recours des créanciers et des propriétaires
+
+<sup>1</sup>
+
+Dans les procédures visées aux chap. XI et XII, les créanciers et les propriétaires d’une banque, d’une société mère ou d’une société du groupe significative au sens de l’art. 2<sup>bis</sup>, al. 1, peuvent recourir uniquement contre:
+
+- a. l’homologation du plan d’assainissement;
+- b. les opérations de réalisation;
+- c. l’approbation du tableau de distribution et du compte final.
+
+<sup>2</sup> Les opérations de réalisation du liquidateur de la faillite sont considérées comme des actes matériels. Toute personne qui a un intérêt digne de protection peut exiger que la FINMA rende une décision conformément à l’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^173].
+
+<sup>3</sup> La plainte prévue à l’art. 17 LP[^174] est exclue dans ces procédures.
+
+###### Art. 37g<sup>quater</sup> Délais
+
+<sup>1</sup> Le délai de recours contre l’homologation du plan d’assainissement et contre les opérations de réalisation est de dix jours. L’art. 22*a* PA[^175] n’est pas applicable.
+
+<sup>2</sup> Le délai de recours contre l’homologation du plan d’assainissement commence à courir le jour suivant la publication des grandes lignes du plan d’assainissement. Le délai de recours contre l’approbation du tableau de distribution et du compte final commence à courir le jour suivant la publication de l’approbation.
+
+###### Art. 37g<sup>quinquies</sup> Effet suspensif
+
+Les recours formés dans les procédures visées aux chap. XI et XII n’ont pas d’effet suspensif. Le juge instructeur peut accorder l’effet suspensif à la requête d’une partie. L’octroi de l’effet suspensif est exclu pour les recours contre:
+
+- a. le prononcé de mesures protectrices;
+- b. le prononcé d’une procédure d’assainissement;
+- c. l’homologation du plan d’assainissement, et
+- d. l’ordre de faillite.
+
+# Chapitre XIII[^176] Garantie des dépôts
+
+###### Art. 37h[^177] Principe
+
+<sup>1</sup> Les banques veillent à garantir les dépôts privilégiés au sens de l’art. 37*a*, al. 1, placés auprès de leurs comptoirs suisses. Avant d’accepter de tels dépôts, elles sont tenues d’adhérer au système d’autorégulation des banques.
 
 <sup>2</sup> Le système d’autorégulation est soumis à l’approbation de la FINMA.
 
 <sup>3</sup>
 
-Le système d’autorégulation est approuvé aux conditions suivantes:[^154]
+Il est approuvé:
 
-- a.[^155] il permet d’assurer le paiement des dépôts garantis dans un délai de 20 jours ouvrables suivant la réception de la communication concernant la prescription de mesures selon l’art. 26, al. 1, let. e à h, ou de la faillite selon les art. 33 à 37*g*;
-- b.[^156] il limite à 6 milliards de francs au plus la somme des contributions dues;
-- c. il garantit que chaque banque dispose en permanence, en plus du montant de sa liquidité légale, de moyens liquides correspondant à la moitié des contributions auxquelles elle est tenue.
+- a. s’il assure que l’organisme de garantie rembourse les dépôts garantis au chargé d’enquête, au délégué à l’assainissement ou au liquidateur de la faillite nommés par la FINMA au plus tard le septième jour ouvrable qui suit la date à laquelle il a reçu la communication de la FINMA annonçant l’ordre de faillite ou une mesure protectrice au sens de l’art. 26, al. 1, let. e à h;
+- b. s’il exige des banques des contributions dont le montant total équivaut à 1,6 % de la somme des dépôts garantis, mais à au moins 6 milliards de francs;
+- c.
+  s’il assure que chaque banque, en permanence:
+  - 1. dépose, auprès d’un sous-dépositaire sûr, des titres de haute qualité aisément réalisables ou des espèces en francs suisses d’un montant correspondant à la moitié des contributions auxquelles elle est tenue, ou
+  - 2. accorde à l’organisme de garantie un prêt en espèces d’un montant correspondant à la moitié des contributions auxquelles elle est tenue;
+- d. s’il exige de chaque banque qu’elle effectue, dans le cadre de son activité ordinaire les préparatifs nécessaires pour permettre au chargé d’enquête, au délégué à l’assainissement ou au liquidateur de la faillite d’établir un plan de remboursement, de prendre contact avec les déposants et de procéder au remboursement conformément à l’art. 37*j*.
 
-<sup>4</sup> Le Conseil fédéral peut adapter le montant indiqué à l’al. 3, let. b, dans la mesure où des circonstances particulières l’exigent.
+<sup>4</sup>
 
-<sup>5</sup> Si le système d’autorégulation ne satisfait pas aux exigences prévues aux al. 1 à 3, le Conseil fédéral règle la garantie des dépôts par voie d’ordonnance. Il désigne notamment les organismes de garantie et fixe le montant des contributions des banques.
+Les préparatifs visés à l’al. 3, let. d, comprennent notamment la mise en place:
 
-###### Art. 37i[^157] Mise en œuvre de la garantie des dépôts
+- a. d’une infrastructure adéquate;
+- b. de processus standardisés;
+- c. d’une liste des déposants dont les dépôts sont garantis selon l’al. 1 et des dépôts concernés;
+- d. d’un aperçu sommaire des autres dépôts privilégiés au sens de l’art. 37*a*, al. 1.
+
+<sup>5</sup> Le Conseil fédéral peut adapter les exigences prévues à l’al. 3, let. b, si des circonstances particulières l’exigent.
+
+<sup>6</sup> Si le système d’autorégulation ne satisfait pas aux exigences prévues aux al. 1 à 4, le Conseil fédéral règle la garantie des dépôts par voie d’ordonnance. Il désigne notamment l’organisme de garantie et fixe le montant des contributions des banques.
+
+<sup>7</sup> Les effets des formes de financement visées à l’al. 3, let. c, sur les exigences en matière de liquidités et de fonds propres doivent être neutralisés par un traitement si possible équivalent de ces formes de financement. Le Conseil fédéral élabore les dispositions d’exécution techniques.
+
+###### Art. 37i[^178] Mise en œuvre de la garantie des dépôts
 
 <sup>1</sup> Si la FINMA a ordonné une des mesures protectrices visées à l’art. 26, al. 1, let. e à h, ou la faillite au sens de l’art. 33, elle en fait part à l’organisme de garantie et l’informe des prestations qui sont nécessaires au remboursement des dépôts garantis.
 
-<sup>2</sup> Dans les 20 jours ouvrables suivant la réception de cette communication, l’organisme de garantie met le montant correspondant à la disposition du chargé d’enquête, du délégué à l’assainissement ou du liquidateur de la faillite, qui est désigné par la FINMA dans son prononcé.
+<sup>2</sup> Dans les sept jours ouvrables qui suivent la réception de cette communication, l’organisme de garantie met le montant correspondant à la disposition du chargé d’enquête, du délégué à l’assainissement ou du liquidateur de la faillite nommés par la FINMA.[^179]
 
 <sup>3</sup>
 
@@ -836,27 +993,45 @@ La FINMA peut reporter sa communication dans les cas suivants:
 - a. il y a des raisons de penser que la mesure protectrice ordonnée sera levée à bref délai;
 - b. les dépôts garantis ne sont pas affectés par la mesure protectrice.
 
-<sup>4</sup> Le délai prévu à l’al. 2 est interrompu si et aussi longtemps que la mesure protectrice ou la faillite ordonnées ne sont pas exécutoires.
+<sup>4</sup> …[^180]
 
-###### Art. 37j[^158] Exécution et cession légale
+###### Art. 37j[^181] Remboursement
 
-<sup>1</sup> Le chargé d’enquête, le délégué à l’assainissement ou le liquidateur de la faillite nommé par la FINMA, rembourse aux déposants leurs dépôts garantis.
+<sup>1</sup> Le chargé d’enquête, le délégué à l’assainissement ou le liquidateur de la faillite nommés par la FINMA établit un plan de remboursement sur la base de la liste des déposants mentionnée à l’art. 37*h*, al. 4, let. c.
 
-<sup>2</sup> Les dépôts garantis sont remboursés hors de toute compensation.
+<sup>2</sup> Il invite immédiatement les déposants mentionnés dans le plan de remboursement à lui transmettre leurs instructions de paiement en vue du remboursement des dépôts garantis.
 
-<sup>3</sup> Les déposants n’ont aucune prétention directe à l’encontre de l’organisme de garantie.
+<sup>3</sup> Il veille à ce que les dépôts garantis soient remboursés aux déposants immédiatement, mais au plus tard le septième jour ouvrable qui suit la réception des instructions de paiement.
 
-<sup>4</sup> Les droits des déposants passent à l’organisme de garantie à hauteur des remboursements effectués.
+<sup>4</sup> Si le montant mis à disposition par l’organisme de garantie n’est pas suffisant pour honorer les créances inscrites dans le plan de remboursement, le remboursement immédiat est exécuté au prorata.
 
-###### Art. 37k[^159] Échange d’informations
+<sup>5</sup>
+
+Le délai indiqué à l’al. 3 est prolongé ou suspendu pour les dépôts:
+
+- a. qui font l’objet de prétentions peu claires ou complexes;
+- b. pour lesquels un remboursement rapide n’est objectivement pas nécessaire, ou
+- c. qui font l’objet d’instructions de paiement imprécises ou peu claires.
+
+<sup>6</sup> Les dépôts visés à l’al. 5 sont définis plus précisément dans le cadre du système d’autorégulation qui doit être approuvé par la FINMA.
+
+###### Art. 37j<sup>bis</sup>[^182] Compensation, prétentions et cession légale
+
+<sup>1</sup> Les dépôts garantis sont remboursés sans aucune compensation.
+
+<sup>2</sup> Les déposants ne peuvent faire valoir aucune prétention directe envers l’organisme de garantie.
+
+<sup>3</sup> Les droits des déposants passent à l’organisme de garantie à hauteur des remboursements effectués.
+
+###### Art. 37k[^183] Échange d’informations
 
 <sup>1</sup> La FINMA fournit à l’organisme de garantie les informations nécessaires à l’accomplissement de ses tâches.
 
 <sup>2</sup> L’organisme de garantie communique tous renseignements utiles à la FINMA ainsi qu’au chargé d’enquête, au délégué à l’assainissement ou au liquidateur de la faillite nommé par la FINMA et leur transmet les documents dont ils ont besoin pour mettre en œuvre la garantie.
 
-# Chapitre XIIIa[^160] Avoirs en déshérence
+# Chapitre XIIIa[^184] Avoirs en déshérence
 
-###### Art. 37l Transfert[^161]
+###### Art. 37l Transfert[^185]
 
 <sup>1</sup> Une banque peut transférer des avoirs en déshérence à une autre banque sans l’approbation des créanciers.
 
@@ -866,7 +1041,7 @@ La FINMA peut reporter sa communication dans les cas suivants:
 
 <sup>4</sup> Le Conseil fédéral détermine les conditions dans lesquelles des avoirs sont réputés être en déshérence.
 
-###### Art. 37m[^162] Liquidation
+###### Art. 37m[^186] Liquidation
 
 <sup>1</sup> Les banques liquident les avoirs en déshérence après 50 ans, lorsque l’ayant droit ne s’est pas manifesté malgré une publication préalable. Les avoirs en déshérence à concurrence de 500 francs peuvent être liquidés sans publication préalable.
 
@@ -878,19 +1053,19 @@ La FINMA peut reporter sa communication dans les cas suivants:
 
 # Chapitre XIV Responsabilité et dispositions pénales
 
-###### Art. 38[^163]
+###### Art. 38[^187]
 
-<sup>1</sup> La responsabilité civile des banquiers privés est régie par le CO[^164].
+<sup>1</sup> La responsabilité civile des banquiers privés est régie par le CO[^188].
 
 <sup>2</sup> Pour les autres banques, l’art. 39 est applicable.
 
-###### Art. 39[^165]
+###### Art. 39[^189]
 
-La responsabilité des fondateurs d’une banque, celle des organes chargés de la gestion, de la direction générale, de la surveillance et du contrôle de la banque et celle des liquidateurs nommés par la banque est régis par les dispositions du droit de la société anonyme (art. 752 à 760 du code des obligations[^166]).
+La responsabilité des fondateurs d’une banque, celle des organes chargés de la gestion, de la direction générale, de la surveillance et du contrôle de la banque et celle des liquidateurs nommés par la banque est régis par les dispositions du droit de la société anonyme (art. 752 à 760 du code des obligations[^190]).
 
-###### Art. 40 à 45[^167]
+###### Art. 40 à 45[^191]
 
-###### Art. 46[^168]
+###### Art. 46[^192]
 
 <sup>1</sup>
 
@@ -902,33 +1077,33 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> ...[^169]
+<sup>3</sup> …[^193]
 
-###### Art. 47[^170]
+###### Art. 47[^194]
 
 <sup>1</sup>
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:
 
-- a.[^171] révèle un secret à lui confié ou dont il a eu connaissance en sa qualité d’organe, d’employé, de mandataire ou de liquidateur d’une banque ou d’une personne au sens de l’art. 1*b*, ou encore d’organe ou d’employé d’une société d’audit;
-- b. incite autrui à violer le secret professionnel;
-- c.[^172] révèle un secret qui lui a été confié au sens de la let. a ou exploite ce secret à son profit ou au profit d’un tiers.
+- a.[^195] révèle un secret à lui confié ou dont il a eu connaissance en sa qualité d’organe, d’employé, de mandataire ou de liquidateur d’une banque ou d’une personne au sens de l’art. 1*b*, ou encore d’organe ou d’employé d’une société d’audit;
+- b.[^196] tente d’inciter autrui à commettre une telle violation du secret professionnel;
+- c.[^197] révèle un secret qui lui a été confié au sens de la let. a ou exploite ce secret à son profit ou au profit d’un tiers.
 
-<sup>1bis</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire celui qui obtient pour lui-même ou pour un tiers un avantage pécuniaire en agissant selon l’al. 1, let. a ou c.[^173]
+<sup>1bis</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire celui qui obtient pour lui-même ou pour un tiers un avantage pécuniaire en agissant selon l’al. 1, let. a ou c.[^198]
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> ...[^174]
+<sup>3</sup> …[^199]
 
 <sup>4</sup> La violation du secret professionnel demeure punissable alors même que la charge, l’emploi ou l’exercice de la profession a pris fin.
 
 <sup>5</sup> Les dispositions de la législation fédérale et cantonale sur l’obligation de renseigner l’autorité et de témoigner en justice sont réservées.
 
-<sup>6</sup> La poursuite et le jugement des infractions réprimées par la présente disposition incombent aux cantons. Les dispositions générales du code pénal[^175] sont applicables.
+<sup>6</sup> La poursuite et le jugement des infractions réprimées par la présente disposition incombent aux cantons. Les dispositions générales du code pénal[^200] sont applicables.
 
-###### Art. 48[^176]
+###### Art. 48[^201]
 
-###### Art. 49[^177]
+###### Art. 49[^202]
 
 <sup>1</sup>
 
@@ -940,25 +1115,25 @@ Est puni d’une amende de 500 000 francs au plus celui qui, intentionnellement:
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
 
-<sup>3</sup> ...[^178]
+<sup>3</sup> …[^203]
 
-###### Art. 50[^179]
+###### Art. 50[^204]
 
-###### Art. 50<sup>bis</sup> [^180]
+###### Art. 50<sup>bis</sup> [^205]
 
-###### Art. 51[^181]
+###### Art. 51[^206]
 
-###### Art. 51<sup>bis</sup> [^182]
+###### Art. 51<sup>bis</sup> [^207]
 
 # Chapitre XV Dispositions transitoires et finales
 
-###### Art. 52[^183]
+###### Art. 52[^208]
 
 Au plus tard trois ans après l’entrée en vigueur de la modification du 30 septembre 2011 des chapitres V et VI, et par la suite tous les deux ans, le Conseil fédéral examine les dispositions concernées en comparant leur mise en œuvre avec celle des normes internationales correspondantes à l’étranger. Il en fait rapport à l’Assemblée fédérale et détermine les dispositions de lois et d’ordonnances qui doivent être modifiées.
 
-###### Art. 52a[^184]
+###### Art. 52a[^209]
 
-Au plus tard trois ans après l’entrée en vigueur de la modification du 15 juin 2018, le Conseil fédéral examine les dispositions concernées en les comparant avec les buts de la surveillance des marchés financiers au sens de la LFINMA[^185]. Il en fait rapport à l’Assemblée fédérale et détermine les dispositions de lois et d’ordonnances qui doivent être modifiées.
+Au plus tard trois ans après l’entrée en vigueur de la modification du 15 juin 2018, le Conseil fédéral examine les dispositions concernées en les comparant avec les buts de la surveillance des marchés financiers au sens de la LFINMA[^210]. Il en fait rapport à l’Assemblée fédérale et détermine les dispositions de lois et d’ordonnances qui doivent être modifiées.
 
 ###### Art. 53
 
@@ -966,40 +1141,40 @@ Au plus tard trois ans après l’entrée en vigueur de la modification du 15 ju
 
 À l’entrée en vigueur de la présente loi sont abrogés:
 
-- a.[^186] les dispositions cantonales sur les banques, à l’exception toutefois de celles qui visent les banques cantonales, de celles qui régissent le commerce, à titre professionnel, des papiers-valeurs et de celles qui règlent la surveillance de l’application des prescriptions de droit cantonal contre les abus en matière d’intérêts;
-- b. l’art. 57 du tit. fin. du code civil suisse[^187].
+- a.[^211] les dispositions cantonales sur les banques, à l’exception toutefois de celles qui visent les banques cantonales, de celles qui régissent le commerce, à titre professionnel, des papiers-valeurs et de celles qui règlent la surveillance de l’application des prescriptions de droit cantonal contre les abus en matière d’intérêts;
+- b. l’art. 57 du tit. fin. du code civil suisse[^212].
 
 <sup>2</sup> Les dispositions cantonales sur le privilège légal en faveur des dépôts d’épargne cessent leur effet si elles n’ont pas été remplacées, dans les trois ans à partir de l’entrée en vigueur de la présente loi, par de nouvelles dispositions conformes aux art. 15 et 16.
 
-###### Art. 54[^188]
+###### Art. 54[^213]
 
-###### Art. 55[^189]
+###### Art. 55[^214]
 
 ###### Art. 56
 
 Le Conseil fédéral fixera la date de l’entrée en vigueur de la présente loi et édictera les prescriptions nécessaires à son exécution.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mars 1935[^190]
+Date de l’entrée en vigueur: 1<sup>er</sup> mars 1935[^215]
 
-# Dispositions finales de la modification du 11 mars 1971[^191]
+# Dispositions finales de la modification du 11 mars 1971[^216]
 
-<sup>1</sup> Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi[^192] ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre leur activité.
+<sup>1</sup> Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi[^217] ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre leur activité.
 
 <sup>2</sup> Les sociétés financières qui sont désormais soumises à la présente loi s’annonceront à la Commission des banques dans les trois mois qui suivent son entrée en vigueur.
 
-<sup>3</sup> Les banques et les sociétés financières sont tenues de s’adapter, dans les deux ans qui suivent l’entrée en vigueur de la présente loi, aux prescriptions de l’art. 3, al. 2, let. a, c et d, ainsi qu’à celles de l’art. 3<sup>bis</sup>, al. 1, let. c[^193]. À défaut, l’autorisation peut leur être retirée.
+<sup>3</sup> Les banques et les sociétés financières sont tenues de s’adapter, dans les deux ans qui suivent l’entrée en vigueur de la présente loi, aux prescriptions de l’art. 3, al. 2, let. a, c et d, ainsi qu’à celles de l’art. 3<sup>bis</sup>, al. 1, let. c[^218]. À défaut, l’autorisation peut leur être retirée.
 
 <sup>4</sup> À l’effet de tenir compte du caractère propre aux sociétés financières et aux caisses de crédit à terme différé, le Conseil fédéral est autorisé à édicter des prescriptions particulières.
 
-# Dispositions finales de la modification du 18 mars 1994[^194]
+# Dispositions finales de la modification du 18 mars 1994[^219]
 
-<sup>1</sup> Les personnes physiques ou morales qui, au moment de l’entrée en vigueur de la modification du 18 mars 1994[^195] de la présente loi, détiennent des dépôts du public de façon non conforme à l’art. 1, al. 2, doivent les rembourser dans le délai de deux ans dès l’entrée en vigueur de la présente modification. La Commission des banques peut, le cas échéant, prolonger ou raccourcir ce délai lorsque des circonstances particulières le justifient.
+<sup>1</sup> Les personnes physiques ou morales qui, au moment de l’entrée en vigueur de la modification du 18 mars 1994[^220] de la présente loi, détiennent des dépôts du public de façon non conforme à l’art. 1, al. 2, doivent les rembourser dans le délai de deux ans dès l’entrée en vigueur de la présente modification. La Commission des banques peut, le cas échéant, prolonger ou raccourcir ce délai lorsque des circonstances particulières le justifient.
 
 <sup>2</sup> Les sociétés financières à caractère bancaire qui, avant l’entrée en vigueur de la présente modification, ont fait appel au public pour recevoir des fonds en dépôt avec l’autorisation de la Commission des banques, sont dispensées de requérir une nouvelle autorisation pour exercer une activité bancaire. Elles doivent se conformer aux prescriptions des art. 4<sup>bis</sup> et 4<sup>ter</sup> dans un délai d’une année à compter de l’entrée en vigueur de la présente modification.
 
 <sup>3</sup> Dans un délai d’une année à compter de l’entrée en vigueur de la présente modification, les banques sont tenues de se conformer aux dispositions de l’art. 3, al. 2, let. c<sup>bis</sup> et d, et de l’art. 4, al. 2<sup>bis</sup>.
 
-<sup>4</sup> Dans un délai de trois ans à compter de l’entrée en vigueur de la présente modification, les cantons doivent assurer le respect des dispositions de l’art. 3*a*[^196], al. 1, et de l’art. 18, al. 1. Lorsque la surveillance au sens de l’art. 3*a*, al. 2, est transférée à la Commission des banques avant l’expiration de ce délai, la condition requise à l’art. 18, al. 1 doit être remplie au moment du transfert.
+<sup>4</sup> Dans un délai de trois ans à compter de l’entrée en vigueur de la présente modification, les cantons doivent assurer le respect des dispositions de l’art. 3*a*[^221], al. 1, et de l’art. 18, al. 1. Lorsque la surveillance au sens de l’art. 3*a*, al. 2, est transférée à la Commission des banques avant l’expiration de ce délai, la condition requise à l’art. 18, al. 1 doit être remplie au moment du transfert.
 
 <sup>5</sup> Toute personne physique ou morale qui détient dans une banque une participation qualifiée au sens de l’art. 3, al. 2, let. c<sup>bis</sup>, doit communiquer celle-ci à la Commission des banques dans un délai d’une année qui suit l’entrée en vigueur de la présente modification.
 
@@ -1007,7 +1182,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> mars 1935[^190]
 
 <sup>7</sup> Les banques organisées selon le droit suisse doivent, dans un délai de trois mois à compter de l’entrée en vigueur de la présente modification, communiquer à la Commission des banques toutes les filiales, succursales, agences et représentations qu’elles ont créées à l’étranger.
 
-# Dispositions finales de la modification du 22 avril 1999[^197]
+# Dispositions finales de la modification du 22 avril 1999[^222]
 
 <sup>1</sup> Les banques cantonales qui étaient entièrement soumises à la surveillance de la Commission des banques au moment de l’entrée en vigueur de la présente loi sont considérées comme ayant obtenu l’autorisation conformément à l’art. 3.
 
@@ -1015,13 +1190,13 @@ Date de l’entrée en vigueur: 1<sup>er</sup> mars 1935[^190]
 
 <sup>3</sup> Pour la Banque cantonale de Genève, la participation des communes au capital est assimilée à la participation du canton au sens de l’art. 3*a,*pour autant que la participation existante du canton ne soit pas réduite.
 
-# Dispositions finales de la modification du 3 octobre 2003[^198]
+# Dispositions finales de la modification du 3 octobre 2003[^223]
 
 <sup>1</sup> Le système d’autorégulation est soumis à l’approbation de la Commission des banques dans l’année qui suit l’entrée en vigueur de la présente modification.
 
 <sup>2</sup> Si la Commission des banques décide la faillite d’une banque avant l’entrée en vigueur de cette modification, la faillite, le sursis bancaire ou le sursis concordataire sont régis par l’ancien droit.
 
-# Dispositions finales de la modification du 17 décembre 2004[^199]
+# Dispositions finales de la modification du 17 décembre 2004[^224]
 
 <sup>1</sup> Quiconque dirige de fait depuis la Suisse, sans détenir une banque en Suisse, un groupe financier ou un conglomérat financier, doit s’annoncer auprès de la Commission des banques dans les trois mois à compter de l’entrée en vigueur de la présente modification.
 
@@ -1029,13 +1204,17 @@ Date de l’entrée en vigueur: 1<sup>er</sup> mars 1935[^190]
 
 <sup>3</sup> Sur requête motivée, déposée avant l’échéance du délai, la Commission des banques peut prolonger celui-ci.
 
-# Dispositions transitoires de la modification du 30 septembre 2011[^200]
+# Dispositions transitoires de la modification du 30 septembre 2011[^225]
 
 La première adoption des dispositions visées à l’art. 10, al. 4, est soumise à l’approbation de l’Assemblée fédérale.
 
-# Disposition transitoire de la modification du 22 mars 2013[^201]
+# Disposition transitoire de la modification du 22 mars 2013[^226]
 
 Pour les avoirs en déshérence qui n’ont pas été réclamés depuis plus de 50 ans, à l’entrée en vigueur de la modification du 22 mars 2013 de la présente loi, le délai de publication est de cinq ans.
+
+# Disposition transitoire relative à la modification <br>du 17 décembre 2021[^227]
+
+Les exigences auxquelles le système d’autorégulation doit satisfaire en vertu de l’art. 37*h*, al. 3, let. d, doivent être remplies dans les cinq ans qui suivent l’entrée en vigueur de la modification du 17 décembre 2021.
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 22 avr. 1999, en vigueur depuis le 1er oct. 1999 (RO 1999 2405; FF 1998 3349).
 [^2]: [RS 1 3; RO 1976 2001]
@@ -1046,195 +1225,221 @@ Pour les avoirs en déshérence qui n’ont pas été réclamés depuis plus de 
 [^7]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^8]: Introduit par l’annexe ch. II 5 de la LF du 3 oct. 2003 sur la Banque nationale (RO 2004 1985; FF 2002 5645). Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
 [^9]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
-[^10]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
-[^11]: Nouvelle teneur selon le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
-[^12]: RS 220
-[^13]: RS 221.302
-[^14]: RS 956.1
-[^15]: Nouvelle teneur selon le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^17]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^18]: Nouvelle expression selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
-[^19]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^20]: Introduit par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^23]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^24]: Introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^25]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^26]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^27]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^28]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^29]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^30]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999 (RO 1999 2405; FF 1998 3349). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^31]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^32]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^33]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^34]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^11]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
+[^12]: Nouvelle teneur selon le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
+[^13]: RS 220
+[^14]: RS 221.302
+[^15]: RS 956.1
+[^16]: Nouvelle teneur selon le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^18]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^19]: Nouvelle expression selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^21]: Introduit par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^27]: Introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^28]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^29]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^30]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^31]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^32]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^33]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999 (RO 1999 2405; FF 1998 3349). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^34]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 [^35]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^36]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^36]: Nouvelle expression selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^37]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^38]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances (RS 961.01). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^39]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^40]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995 (RO 1995 2109; FF 1994 IV 995)
-[^42]: Abrogée par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^43]: Introduit par le ch. I de la LF du 16 déc. 1994 (RO 1995 2109; FF 1994 IV 995). Nouvelle teneur selon l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^38]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^39]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^40]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^41]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^42]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^43]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^44]: Introduit par l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances (RS 961.01). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^45]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^46]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995 (RO 1995 2109; FF 1994 IV 995)
+[^46]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^47]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995 (RO 1995 2109; FF 1994 IV 995)
-[^48]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^50]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er janv. 2005 (RO 2004 1985; FF 2002 5645).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^52]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157). Voir aussi les disp. fin. de la mod. du 18 mars 1994 à la fin du texte.
-[^53]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^54]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157). Voir aussi les disp. fin. de la mod. du 18 mars 1994 à la fin du texte.
-[^55]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^56]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^57]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^58]: Introduit par le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
-[^59]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^60]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^61]: RS 220
-[^62]: SR 220
-[^63]: RS 220
-[^64]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^65]: Voir aussi la disp. trans. de la mod. du 30 sept. 2011 à la fin du texte.
-[^66]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^67]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^68]: Nouvelle teneur selon l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^48]: Abrogée par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^49]: Introduit par le ch. I de la LF du 16 déc. 1994 (RO 1995 2109; FF 1994 IV 995). Nouvelle teneur selon l’annexe ch. II 6 de la LF du 17 déc. 2004 sur la surveillance des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^51]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995 (RO 1995 2109; FF 1994 IV 995)
+[^53]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^54]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^56]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er janv. 2005 (RO 2004 1985; FF 2002 5645).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^58]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157). Voir aussi les disp. fin. de la mod. du 18 mars 1994 à la fin du texte.
+[^59]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^60]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157). Voir aussi les disp. fin. de la mod. du 18 mars 1994 à la fin du texte.
+[^61]: Abrogé par le ch. I de la LF du 18 mars 1994, avec effet au 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^62]: Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^63]: Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^64]: Introduit par le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
+[^65]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^66]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^67]: RS 220
+[^68]: SR 220
 [^69]: RS 220
-[^70]: RS 220
-[^71]: Nouvelle teneur selon l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^72]: RS 220
+[^70]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^71]: Voir aussi la disp. trans. de la mod. du 30 sept. 2011 à la fin du texte.
+[^72]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
 [^73]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^74]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^74]: Nouvelle teneur selon l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^75]: RS 220
-[^76]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^77]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
-[^78]: Abrogés par l’annexe ch. 17 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^79]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^80]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
-[^81]: Introduit par le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
-[^82]: Abrogé par l’annexe ch. 5 de la LF du 3 oct. 2008 sur les titres intermédiés, avec effet au 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^83]: Nouvelle expression selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^84]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^85]: RS 221.302
-[^86]: RS 956.1
-[^87]: RS 220
-[^88]: Abrogés par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^89]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^90]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^91]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle teneur selon l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^76]: RS 220
+[^77]: Nouvelle teneur selon l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^78]: RS 220
+[^79]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^80]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^81]: RS 220
+[^82]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995 (RO 1995 246; FF 1993 I 757).
+[^84]: Abrogés par l’annexe ch. 17 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^85]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^86]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
+[^87]: Introduit par le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
+[^88]: Abrogé par l’annexe ch. 5 de la LF du 3 oct. 2008 sur les titres intermédiés, avec effet au 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^89]: Nouvelle expression selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^90]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^91]: RS 221.302
 [^92]: RS 956.1
-[^93]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^94]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^95]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^96]: Actuellement: entreprises individuelles.
-[^97]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^98]: Introduit par le ch. I de la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349). Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^99]: Introduit par le ch. I de la LF du 3 oct. 2003 (RO 2004 2767; FF 2002 7476). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^100]: Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^101]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^102]: RS 281.1
-[^103]: Introduit par le ch. I de la LF du 3 oct. 2003 (RO 2004 2767; FF 2002 7476). Nouvelle teneur selon l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^104]: Introduit par le ch. I 16 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF (RO 2006 5599; FF 2006 7351). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^105]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^106]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
-[^107]: Nouvelle expression selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645). Il a été tenu compte de cette mod. dans tout le texte.
-[^108]: RS 281.1
-[^109]: RS 220
-[^110]: Actuellement: art. 728c al. 3.
-[^111]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^112]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^113]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^114]: RS 220
-[^115]: RS 281.1
-[^116]: Nouvelle teneur selon l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^117]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^118]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^119]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^120]: RS 221.301
-[^121]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^122]: Introduit par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^123]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^124]: Introduite par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^125]: Nouvelle teneur selon l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^126]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^127]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^128]: RS 281.1
-[^129]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^130]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^131]: RS 281.1
-[^132]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^133]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^134]: Anciennement avant art. 29. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
-[^135]: Nouvelle expression selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645). Il a été tenu compte de cette mod. dans tout le texte.
+[^93]: RS 220
+[^94]: Abrogés par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^95]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^96]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^97]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle teneur selon l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^98]: RS 956.1
+[^99]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^100]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^101]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^102]: Actuellement: entreprises individuelles.
+[^103]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1995 246; FF 1993 I 757). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^104]: Introduit par le ch. I de la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349). Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^105]: Introduit par le ch. I de la LF du 3 oct. 2003 (RO 2004 2767; FF 2002 7476). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^106]: Abrogé par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), avec effet au 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^107]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
+[^108]: Nouvelle expression selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645). Il a été tenu compte de cette mod. dans tout le texte.
+[^109]: RS 281.1
+[^110]: RS 220
+[^111]: Nouvelle teneur selon le ch. IV 1 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^112]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^114]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^115]: RS 220
+[^116]: Phrase introduite par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^117]: RS 281.1
+[^118]: Nouvelle teneur selon l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^119]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^120]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^121]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^122]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^123]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^124]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^125]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^126]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^127]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^128]: RS 221.301
+[^129]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^130]: Introduit par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^131]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^132]: RS 281.1
+[^133]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^134]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^135]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
 [^136]: RS 281.1
-[^137]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^138]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^139]: RS 281.1
-[^140]: RS 831.40
-[^141]: RS 831.42
-[^142]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^143]: RS 281.1
-[^144]: Abrogé par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), avec effet au 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^145]: Nouvelle teneur selon le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
-[^146]: RS 957.1
-[^147]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^137]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier) (RO 2012 811; FF 2011 4365). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^138]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier) (RO 2012 811; FF 2011 4365). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^139]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^140]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^141]: RS 281.1
+[^142]: Introduit par le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^143]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^144]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^145]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^146]: Anciennement avant art. 29. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
+[^147]: Nouvelle expression selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645). Il a été tenu compte de cette mod. dans tout le texte.
 [^148]: RS 281.1
-[^149]: RS 291
-[^150]: Introduit par l’annexe ch. 2 de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863).
-[^151]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863).
-[^152]: Anciennement avant art. 36. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
+[^149]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^150]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^151]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^152]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^153]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^154]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^155]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^156]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^157]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^158]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^159]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^160]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^161]: Introduit par le ch. I de la LF du 22 mars 2014 (Avoirs en deshérence), en vigueur depuis le 1er janv. 2015 (RO 2014 1267; FF 2010 6853).
-[^162]: Introduit par le ch. I de la LF du 22 mars 2014 (Avoirs en deshérence), en vigueur depuis le 1er janv. 2015 (RO 2014 1267; FF 2010 6853).
-[^163]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^164]: RS 220
-[^165]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^166]: RS 220
-[^167]: Abrogés par le ch. I de la LF du 3 oct. 2003, avec effet au 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
-[^168]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^169]: Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^170]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^171]: Nouvelle teneur selon l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
-[^172]: Introduite selon le ch. I 2 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
-[^173]: Introduit selon le ch. I 2 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
-[^174]: Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^175]: RS 311.0
-[^176]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^177]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^178]: Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
-[^179]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^180]: Introduit par l’annexe ch. 22 du DPA (RO 1974 1857; FF 1971 I 1017). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^181]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^182]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^183]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-[^184]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
-[^185]: RS 956.1
-[^186]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^187]: RS 210
-[^188]: Abrogé par l’annexe ch. 17 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^189]: Abrogé par le ch. I de la LF du 11 mars 1971, avec effet au 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-[^190]: ACF du 26 fév. 1935
-[^191]: RO 1971 808; FF 1970 I 1157
-[^192]: Cette loi est entrée en vigueur le 1er juil. 1971 (art. 1 de l’ACF du 24 juin 1971; RO 1971 825).
-[^193]: Cette disp. est abrogée.
-[^194]: RO 1995 246; FF 1993 I 757
-[^195]: RO 1995 246
-[^196]: Cet art. a actuellement une nouvelle teneur.
-[^197]: RO 1999 2405; FF 1998 3349
-[^198]: RO 2004 2767; FF 2002 7476
-[^199]: RO 2005 5269; FF 2003 3353
-[^200]: RO 2012 811; FF 2011 4365
-[^201]: RO 2014 1267; FF 2010 6853
+[^154]: RS 281.1
+[^155]: Abrogé par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), avec effet au 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^156]: RS 831.40
+[^157]: RS 831.42
+[^158]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^159]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^160]: RS 281.1
+[^161]: Abrogé par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), avec effet au 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^162]: Nouvelle teneur selon le ch I. 6 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur le 1er août 2021 (RO 2021 33,399; FF 2020 223).
+[^163]: RS 957.1
+[^164]: RS 281.1
+[^165]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^166]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^167]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^168]: RS 281.1
+[^169]: RS 291
+[^170]: Introduit par l’annexe ch. 2 de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863).
+[^171]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863).
+[^172]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^173]: RS 172.021
+[^174]: RS 281.1
+[^175]: RS 172.021
+[^176]: Anciennement avant art. 36. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
+[^177]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151). Voir aussi les disp. trans. à la fin de ce texte.
+[^178]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^179]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^180]: Abrogé par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), avec effet au 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^181]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts) (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^182]: Introduit par le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^183]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^184]: Introduit par le ch. I de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^185]: Introduit par le ch. I de la LF du 22 mars 2014 (Avoirs en deshérence), en vigueur depuis le 1er janv. 2015 (RO 2014 1267; FF 2010 6853).
+[^186]: Introduit par le ch. I de la LF du 22 mars 2014 (Avoirs en deshérence), en vigueur depuis le 1er janv. 2015 (RO 2014 1267; FF 2010 6853).
+[^187]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^188]: RS 220
+[^189]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^190]: RS 220
+[^191]: Abrogés par le ch. I de la LF du 3 oct. 2003, avec effet au 1er juil. 2004 (RO 2004 2767; FF 2002 7476).
+[^192]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^193]: Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^194]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^195]: Nouvelle teneur selon l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
+[^196]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^197]: Introduite selon le ch. I 2 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
+[^198]: Introduit selon le ch. I 2 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
+[^199]: Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^200]: RS 311.0
+[^201]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^202]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^203]: Abrogé par l’annexe ch. 10 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339;FF 2014 7235).
+[^204]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^205]: Introduit par l’annexe ch. 22 du DPA (RO 1974 1857; FF 1971 I 1017). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^206]: Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^207]: Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Abrogé par l’annexe ch. 15 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^208]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
+[^209]: Introduit par l’annexe ch. II 14 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
+[^210]: RS 956.1
+[^211]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^212]: RS 210
+[^213]: Abrogé par l’annexe ch. 17 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^214]: Abrogé par le ch. I de la LF du 11 mars 1971, avec effet au 1er juil. 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+[^215]: ACF du 26 fév. 1935
+[^216]: RO 1971 808; FF 1970 I 1157
+[^217]: Cette loi est entrée en vigueur le 1er juil. 1971 (art. 1 de l’ACF du 24 juin 1971; RO 1971 825).
+[^218]: Cette disp. est abrogée.
+[^219]: RO 1995 246; FF 1993 I 757
+[^220]: RO 1995 246
+[^221]: Cet art. a actuellement une nouvelle teneur.
+[^222]: RO 1999 2405; FF 1998 3349
+[^223]: RO 2004 2767; FF 2002 7476
+[^224]: RO 2005 5269; FF 2003 3353
+[^225]: RO 2012 811; FF 2011 4365
+[^226]: RO 2014 1267; FF 2010 6853
+[^227]: RO 2022 732; FF 2020 6151
