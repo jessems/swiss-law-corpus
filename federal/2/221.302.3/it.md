@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2007-534-20210801-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-534-20230101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sull’abilitazione e la sorveglianza dei revisori
 
-(Ordinanza sui revisori, OSRev)**[^1]**
+(Ordinanza sui revisori, OSRev)[^1]
 
-del 22 agosto 2007 (Stato 1° agosto 2021)
+del 22 agosto 2007 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -74,9 +74,20 @@ Per diploma rilasciato da un’università o da una scuola universitaria profess
 
 La prova delle conoscenze necessarie del diritto svizzero è apportata se il richiedente ha superato con successo l’esame conforme a un regolamento riconosciuto dall’autorità di sorveglianza (art. 34).
 
-###### Art. 7 Sorveglianza dell’esperienza professionale[^14]
+###### Art. 7[^14] Esperienza professionale
 
-Si considera che l’esperienza professionale è stata acquisita sotto sorveglianza se il richiedente ha operato in base alle direttive impartitegli da uno specialista che soddisfa i requisiti legali e a cui era gerarchicamente sottoposto.
+<sup>1</sup> Si considera che l’esperienza professionale è stata acquisita prevalentemente nel campo della contabilità e della revisione dei conti (art. 4 cpv. 4 e 5 cpv. 2 LSR) se almeno tre quarti dell’esperienza professionale sono stati acquisiti in questi due settori.
+
+<sup>2</sup> Per l’abilitazione quale perito revisore, la parte dell’esperienza professionale nel campo della revisione dei conti deve essere pari ad almeno un terzo dell’esperienza professionale secondo il capoverso 1. Almeno un terzo di questa parte deve essere stato acquisito nel campo della revisione ordinaria.
+
+<sup>3</sup> Per l’abilitazione quale revisore, la parte dell’esperienza professionale nel campo della revisione dei conti deve essere pari ad almeno la metà dell’esperienza professionale secondo il capoverso 1.
+
+<sup>4</sup>
+
+Si considera che l’esperienza professionale è stata acquisita sotto sorveglianza (art. 4 cpv. 4 e 5 cpv. 2 LSR) se:
+
+- a. il richiedente ha operato in base alle direttive impartitegli da uno specialista che soddisfa i requisiti legali e cui era gerarchicamente sottoposto;
+- b. la sorveglianza è stata esercitata per almeno il 50 per cento di un impiego a tempo pieno per la durata di almeno tre mesi senza interruzioni significative; se la sorveglianza è stata esercitata per oltre due anni dalla medesima persona, è sufficiente un tasso d’occupazione del 20 per cento.
 
 ###### Art. 8 Iscrizione nel registro di commercio
 
@@ -684,11 +695,17 @@ Le imprese di revisione che forniscono servizi di revisione a società di cui al
 
 Nei due anni successivi all’entrata in vigore della presente ordinanza gli auditor responsabili che effettuano verifiche di persone di cui all’articolo 1*b* LBCR[^114] possono chiedere, in deroga all’articolo 11*d*<sup>bis</sup> capoverso 3, il computo integrale dell’esperienza professionale e delle ore di verifica negli ambiti di vigilanza di cui all’articolo 11*a* capoverso 1 lettere a e c, ai fini dei requisiti di cui all’articolo 11*d*<sup>bis</sup> capoversi 1 e 2.
 
+###### Art. 51d[^115] Disposizioni transitorie relative alla modifica del 23 novembre 2022
+
+<sup>1</sup> Le persone con una formazione secondo l’articolo 4 capoverso 2 lettera b LSR devono adempiere i requisiti di cui all’articolo 7 capoverso 2 al più tardi tre anni dopo l’entrata in vigore della modifica del 23 novembre 2022 e le persone con una formazione secondo l’articolo 4 capoverso 2 lettera c LSR al più tardi cinque anni dopo l’entrata in vigore della modifica del 23 novembre 2022.
+
+<sup>2</sup> I requisiti di cui all’articolo 7 capoversi 3 e 4 lettera b devono essere adempiuti al più tardi un anno dopo l’entrata in vigore della modifica del 23 novembre 2022.
+
 ###### Art. 52 Entrata in vigore
 
 <sup>1</sup> Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° settembre 2007.
 
-<sup>2</sup> L’articolo 10 capoverso 1 entra in vigore il 1° ottobre 2015. L’articolo 13 capoverso 2 e l’articolo 20 lettera j della versione del 22 agosto 2007[^115] non entrano in vigore.[^116]
+<sup>2</sup> L’articolo 10 capoverso 1 entra in vigore il 1° ottobre 2015. L’articolo 13 capoverso 2 e l’articolo 20 lettera j della versione del 22 agosto 2007[^116] non entrano in vigore.[^117]
 
 <sup>3</sup> L’articolo 21 entra in vigore il 1° settembre 2009.
 
@@ -702,13 +719,13 @@ Allegato 1
 
 I
 
-L’ordinanza del 15 giugno 1992[^117] sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+L’ordinanza del 15 giugno 1992[^118] sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^118]
+…[^119]
 
 Allegato 2
 
@@ -716,58 +733,58 @@ Allegato 2
 
 # Elenco delle autorità estere di sorveglianza dei revisori riconosciute
 
-- Australia Australian Securities and Investments Commission (ASIC)
-- Austria Abschlussprüferaufsichtsbehörde (APAB)
-- Belgio College van Toezicht op de Bedrijfsrevisoren / <br> Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
-- Bermuda Bermuda Public Accountability Board
-- Brasile Comissão de Valores Mobiliários (CVM)
-- Bulgaria Commission for Public Oversight of Statutory Auditors (CPOSA)
-- Canada Canadian Public Accountability Board (CPAB)
-- Cina China Securities Regulatory Commission (CSRC)
-- Croazia Croatian Audit Public Oversight Committee (APOC)
-- Corea del Sud Financial Services Commission (FSC), Securities and Futures Commission (SFC) e Financial Supervisory Service (FSS)
-- Danimarca Danish Business Authority (DBA)
-- Finlandia Finnish Patent and Registration Office, Auditor Oversight Unit (PRH)
-- Francia Haut Conseil du commissariat aux comptes (H3C)
-- Germania Abschlussprüferaufsichtsstelle (APAS)
-- Giappone Certified Public Accountants and Auditing Oversight Board (CPAAOB) e Financial Services Agency (FSA)
-- Gran Bretagna Financial Reporting Council (FRC)
-- Grecia Hellenic Accounting and Auditing Standards Oversight Board (ELTE)
-- Guernsey Guernsey Registry
-- Indonesia Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance
-- Irlanda Irish Auditing & Accounting Supervisory Authority (IAASA)
-- Islanda Public Auditors Oversight Board (PAOB)
-- Isola di Man Isle of Man Financial Services Authority (IoMFSA)
-- Italia Commissione Nazionale per le Società e la Borsa (CONSOB)
-- Jersey Jersey Financial Services Commission (JFSC)
-- Lettonia Ministry of Finance, Department of Taxes Administration and Accounting Policy, Audit Oversight Commission
-- Liechtenstein Finanzmarktaufsicht (FMA)
-- Lituania Authority of Audit, Accounting, Property Valuation and <br> Insolvency Management (AAAPVIM)
-- Lussemburgo Commission de Surveillance du Secteur Financier (CSSF)
-- Malta Ministry of Finance, The Economy & Investment
-- Mauritius Financial Reporting Council (FRC)
-- Norvegia Finanstilsynet
-- Nuova Zelanda Financial Markets Authority (FMA)
-- Paesi Bassi Authority for the Financial Markets (AFM)
-- Polonia Audit Oversight Commission (AOC)
-- Portogallo Securities Market Commission
-- Qatar Qatar Financial Centre Authority (QFC)
-- Repubblica Ceca Public Audit Oversight Board (RVDA)
-- Romania Consiliul Pentru Supravegherea În Interes Public A Profesiei Contabile (CSIPPC)
-- Singapore Accounting and Corporate Regulatory Authority (ACRA)
-- Slovacchia Auditing Oversight Authority
-- Slovenia Agency for Public Oversight of Auditing (APOA)
-- Spagna Accounting and Auditing Institute
-- Stati Uniti Public Company Accounting Oversight Board (PCAOB)
-- Sudafrica Independent Regulatory Board for Auditors (IRBA)
-- Svezia Swedish Inspectorate of Auditors
-- Taiwan Financial Supervisory Commission (FSC)
+| Australia | Australian Securities and Investments Commission (ASIC) |
+|---|---|
+| Austria | Abschlussprüferaufsichtsbehörde (APAB) |
+| Belgio | College van Toezicht op de Bedrijfsrevisoren / <br>Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE) |
+| Brasile | Comissão de Valores Mobiliários (CVM) |
+| Bulgaria | Commission for Public Oversight of Statutory Auditors (CPOSA) |
+| Canada | Canadian Public Accountability Board (CPAB) |
+| Cile | Comisión para el Mercado Financiero (CMF) |
+| Cina | China Securities Regulatory Commission (CSRC) e Ministry of Finance (MoF) |
+| Corea del Sud | Financial Services Commission (FSC), Securities and Futures Commission (SFC) e Financial Supervisory Service (FSS) |
+| Croazia | Ministry of Finance (MFin) |
+| Danimarca | Danish Business Authority (DBA) |
+| Finlandia | Finnish Patent and Registration Office, Auditor Oversight Unit (PRH) |
+| Francia | Haut Conseil du commissariat aux comptes (H3C) |
+| Germania | Abschlussprüferaufsichtstelle (APAS) |
+| Giappone | Certified Public Accountants and Auditing Oversight Board (CPAAOB) |
+| Grecia | Hellenic Accounting and Auditing Standards Oversight Board (ELTE) |
+| Guernsey | Guernsey Registry |
+| Indonesia | Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance |
+| Irlanda | Irish Auditing & Accounting Supervisory Authority (IAASA) |
+| Islanda | Public Auditors Oversight Board (PAOB) |
+| Isola di Man | Isle of Man Financial Services Authority (IoMFSA) |
+| Italia | Commissione Nazionale per le Società e la Borsa (CONSOB) |
+| Jersey | Jersey Financial Services Commission (JFSC) |
+| Lettonia | Ministry of Finance, Department of Taxes Administration and Accounting Policy, Audit Oversight Commission |
+| Liechtenstein | Finanzmarktaufsicht (FMA) |
+| Lituania | Authority of Audit, Accounting, Property Valuation and Insolvency Management (AAAPVIM) |
+| Lussemburgo | Commission de Surveillance du Secteur Financier (CSSF) |
+| Malta | Ministry of Finance, The Economy & Investment |
+| Mauritius | Financial Reporting Council (FRC) |
+| Norvegia | Finanstilsynet |
+| Nuova Zelanda | Financial Markets Authority (FMA) |
+| Paesi Bassi | Authority for the Financial Markets (AFM) |
+| Polonia | Polish Agency for Audit Oversight (PANA) |
+| Portogallo | Securities Market Commission |
+| Qatar | Qatar Financial Centre Authority (QFC) |
+| Regno Unito | Financial Reporting Council (FRC) |
+| Repubblica Ceca | Public Audit Oversight Board (RVDA) |
+| Romania | Authority for Public Oversight of the Statutory Audit Activity (ASPAAS) |
+| Singapore | Accounting and Corporate Regulatory Authority (ACRA) |
+| Slovacchia | Auditing Oversight Authority |
+| Slovenia | Agency for Public Oversight of Auditing (APOA) |
+| Spagna | Accounting and Auditing Institute |
+| Stati Uniti | Public Company Accounting Oversight Board (PCAOB) |
+| Sudafrica | Independent Regulatory Board for Auditors (IRBA) |
+| Svezia | Swedish Inspectorate of Auditors |
+| Taiwan<br>(Taipei cinese) | Financial Supervisory Commission (FSC) |
+| Thailandia | Securities and Exchange Commission (SEC) |
+| Turchia | Public Oversight Accounting and Auditing Standards Authority (POA) e Capital Markets Board of Turkey (CMB) |
+| Ungheria | Auditors’ Public Oversight Authority (Ministry of Finance) |
 
-(Taipei cinese)
-
-- Tailandia Securities and Exchange Commission (SEC)
-- Turchia Public Oversight Accounting and Auditing Standards Authority (POA) e Capital Markets Board of Turkey (CMB)
-- Ungheria Auditors’ Public Oversight Authority (Ministry for National Economy)
+- [tab]
 
 [^1]: RU 2007 4419
 [^2]: RS 221.302
@@ -782,7 +799,7 @@ Allegato 2
 [^11]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
 [^12]: Nuovo testo giusta il n. I dell’O del 18 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1777).
 [^13]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010 (RU 2010 5171).
-[^14]: Nuovo testo giusta l’all. n. 1 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^14]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2022 (RU 2022 768).
 [^15]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
 [^16]: Abrogato dal n. I dell’O del 23 ago. 2017, con effetto dal 1° ott. 2017 (RU 2017 4863).
 [^17]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
@@ -883,7 +900,8 @@ Allegato 2
 [^112]: Introdotto dal n. 1 dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
 [^113]: Introdotto dal n. II 1 dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
 [^114]: RS 952.0
-[^115]: RU 2007 3989
-[^116]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
-[^117]: [RU 1992 1210]
-[^118]: Le mod. possono essere consultate alla RU 2007 3989.
+[^115]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2022 (RU 2022 768).
+[^116]: RU 2007 3989
+[^117]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+[^118]: [RU 1992 1210]
+[^119]: Le mod. possono essere consultate alla RU 2007 3989.
