@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2022 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2023 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211797/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Gesetzessammlung des Kantons St.Gallen
 331.538.1
 
 Regierungsbeschluss
-über die Prämienverbilligung 2022 für in der Schweiz
+über die Prämienverbilligung 2023 für in der Schweiz
 obligatorisch versicherte Personen in einem EU-Mitgliedstaat
-vom 7. Dezember 2021 (Stand 1. Januar 2022)
+vom 6. Dezember 2022 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -48,31 +48,30 @@ Höhe
 
 Die regionalen Referenzprämien betragen:
 a) für eine erwachsene Person ab dem 26. Altersjahr:
-1. Region 1: Fr. 5'022.60
-2. Region 2: Fr. 4'643.40
-3. Region 3: Fr. 4'442.40
+1. Region 1: Fr. 5'253.60
+2. Region 2: Fr. 4'893.60
+3. Region 3: Fr. 4'624.80
 b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-1. Region 1: Fr. 3'559.20
-2. Region 2: Fr. 3'334.80
+1. Region 1: Fr. 3'746.40
+2. Region 2: Fr. 3'513.60
 1
 
 1
 2
 
 sGS 331.111.
-In Vollzug ab 1. Januar 2022.
+In Vollzug ab 1. Januar 2023.
 
-nGS 2021-096
+nGS 2022-072
 
 331.538.1
-
 c)
 
-3. Region 3: Fr. 3'210.00
+3. Region 3: Fr. 3'368.40
 für ein Kind:
-1. Region 1: Fr. 1'165.20
-2. Region 2: Fr. 1'069.20
-3. Region 3: Fr. 1'022.40
+1. Region 1: Fr. 1'204.80
+2. Region 2: Fr. 1'114.80
+3. Region 3: Fr. 1'052.40
 
 II. Belastungsgrenzen
 Art. 4
@@ -90,24 +89,25 @@ Art. 5
 
 Höhe
 
-Die Belastungsgrenzen in Prozent betragen:
-a) für erwerbstätige Personen mit einem massgebenden Einkommen bis
-Fr. 17'500.–: 14,0 Prozent. Die Belastungsgrenze erhöht sich für das gesamte
-massgebende Einkommen um je 0,0002 Prozentpunkte für jeden Franken, um
-den es Fr. 17'500.– übersteigt.
-b) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
-mit einem massgebenden Einkommen bis Fr. 26'250.–: 14,0 Prozent. Die Belastungsgrenze erhöht sich für das gesamte massgebende Einkommen um je
-0,0003 Prozentpunkte für jeden Franken, um den es Fr. 26'250.– übersteigt.
-c) für erwerbstätige Personen und mitversicherte Kinder:
-1. massgebendes Einkommen bis Fr. 30'000.–: 14,0 Prozent
-2. massgebendes Einkommen von Fr. 30'001.– bis Fr. 32'500.–: 16,0 Prozent
-3. massgebendes Einkommen ab Fr. 32'501.–: 18,0 Prozent
-d) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
-sowie mitversicherte Kinder:
-1. massgebendes Einkommen bis Fr. 40'000.–: 14,6 Prozent
-2. massgebendes Einkommen von Fr. 40'001.– bis Fr. 42'500.–: 16,6 Prozent
-3. massgebendes Einkommen ab Fr. 42'501.–: 18,6 Prozent
+Für erwerbstätige Personen mit einem massgebenden Einkommen bis Fr.
+17'500.– beträgt die Belastungsgrenze: 10,85 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0002 Prozentpunkte für jeden Franken,
+um den es Fr. 17'500.– übersteigt.
 1
+
+Für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
+mit einem massgebenden Einkommen bis Fr. 26'250.– beträgt die Belastungsgrenze: 10,85 Prozent. Diese erhöht sich für das gesamte massgebende Einkommen um je 0,0003 Prozentpunkte für jeden Franken, um den es Fr. 26'250.– übersteigt.
+2
+
+Für erwerbstätige Personen und mitversicherte Kinder gilt Folgendes:
+a) Bis zu einem massgebenden Einkommen von Fr. 17'500.–, zuzüglich Fr.
+8'750.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr
+und zuzüglich Fr. 5'250.– für jedes Kind beträgt die Belastungsgrenze: 9,65
+Prozent.
+b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a
+dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,0002 Prozentpunkte für die erwerbstätige Person, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene
+Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt
+0,00035 Prozentpunkte.
+3
 
 3
 
@@ -116,6 +116,18 @@ sowie mitversicherte Kinder:
 sGS 331.111.
 
 331.538.1
+Für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
+sowie mitversicherte Kinder gilt Folgendes:
+a) Bis zu einem massgebenden Einkommen von Fr. 26'250.–, zuzüglich Fr.
+8'750.– für jede weitere erwachsene Person bis zum vollendeten 25. Altersjahr
+und zuzüglich Fr. 5'250.– für jedes Kind beträgt die Belastungsgrenze: 11,10
+Prozent.
+b) Für jeden Franken, den das massgebende Einkommen den Betrag nach Bst. a
+dieser Bestimmung übersteigt, erhöht sich die Belastungsgrenze für das gesamte massgebende Einkommen um 0,00025 Prozentpunkte für die erwerbstätige Person und die mitversicherte Ehepartnerin oder den mitversicherten
+Ehepartner, zuzüglich 0,00005 Prozentpunkte für jede weitere erwachsene
+Person bis zum vollendeten 25. Altersjahr und zuzüglich 0,00003 Prozentpunkte für jedes Kind. Die maximale Erhöhung der Belastungsgrenze beträgt
+0,00035 Prozentpunkte.
+4
 
 III. Obergrenze des Einkommens
 Art. 6
@@ -140,8 +152,18 @@ l) für Verheiratete mit fünf und mehr Kindern Fr. 128'000.–
 1
 
 Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
-über die Krankenversicherung vom 12. Dezember 1995 5 wird sachgemäss angewendet.
+über die Krankenversicherung vom 12. Dezember 19955 wird sachgemäss angewendet.
 2
+
+4
+5
+
+SR 832.10.
+sGS 331.111.
+
+3
+
+331.538.1
 
 IV. Kaufkraftindex
 Art. 7
@@ -151,21 +173,17 @@ Art. 7
 Umrechnung in die Kaufkraft im Wohnsitzstaat
 
 Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und 1bis
-des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 6 anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten
-Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2022 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen 7 angewendet.
+des Bundesgesetzes über die Krankenversicherung vom 18. März 19946 anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten
+Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2023 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen 7 angewendet.
 1
 
-4
-5
 6
 7
 
-SR 832.10.
-sGS 331.111.
+4
+
 SR 832.10.
 SR 832.112.51.
-
-3
 
 331.538.1
 
@@ -177,22 +195,22 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2021-096
+2022-072
 
 Erlassdatum Vollzugsbeginn
-07.12.2021
-01.01.2022
+06.12.2022
+01.01.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-07.12.2021
-01.01.2022
+06.12.2022
+01.01.2023
 Erlass
-
-4
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-2021-096
+2022-072
+
+5
