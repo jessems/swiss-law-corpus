@@ -4,16 +4,16 @@ sr: "741.213.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/23"
 title: "Verordnung des UVEK vom 28. September 2001 über die Tempo-30-Zonen und die Begegnungszonen"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/23/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2002-23-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/23/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-23-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
 741.213.3
 
-Verordnung des UVEK<br>über die Tempo-30-Zonen und die Begegnungszonen**[^1]**
+Verordnung des UVEK<br>über die Tempo-30-Zonen und die Begegnungszonen[^1]
 
-vom 28. September 2001 (Stand am 1. Januar 2021)
+vom 28. September 2001 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und<br>Kommunikation,
 
@@ -31,17 +31,7 @@ Diese Verordnung regelt die Einzelheiten bei der Anordnung von Tempo-30-Zonen (A
 
 Bei allen Massnahmen, die zur Einhaltung der angeordneten Höchstgeschwindigkeiten erforderlich sind, ist darauf zu achten, dass die Strassen von allen dort zugelassenen Fahrzeugarten befahren werden können.
 
-###### Art. 3 Gutachten
-
-Das Gutachten nach Artikel 32 Absatz 4[^4] SVG, welches in Artikel 108 Absatz 4 SSV näher umschrieben wird, ist ein Kurzbericht und umfasst namentlich:
-
-- a. die Umschreibung der Ziele, die mit der Anordnung der Zone erreicht werden sollen;
-- b. einen Übersichtsplan mit der auf Grund des Raumplanungsrechts festgelegten Hierarchie der Strassen einer Ortschaft oder von Teilen einer Ortschaft;
-- c. eine Beurteilung bestehender und absehbarer Sicherheitsdefizite sowie Vorschläge für Massnahmen zu deren Behebung;
-- d. Angaben zum vorhandenen Geschwindigkeitsniveau (50-Prozent-Geschwindigkeit V<sub>50</sub> und 85-Prozent-Geschwindigkeit V<sub>85</sub>);
-- e. Angaben zur bestehenden und angestrebten Qualität als Wohn‑, Lebens- und Wirtschaftsraum, einschliesslich der Nutzungsansprüche;
-- f. Überlegungen zu möglichen Auswirkungen der geplanten Massnahme auf die ganze Ortschaft oder auf Teile der Ortschaft sowie Vorschläge zur Vermeidung allfälliger negativer Folgen;
-- g. eine Aufzählung und Umschreibung der Massnahmen, die erforderlich sind, um die angestrebten Ziele zu erreichen.
+###### Art. 3[^4]
 
 # 2. Abschnitt: Verkehrsrechtliche Massnahmen und Gestaltung des Strassenraums
 
@@ -64,13 +54,9 @@ Eine vom Rechtsvortritt abweichende Regelung durch Signale ist nur zulässig, we
 
 <sup>3</sup> Zur Einhaltung der angeordneten Höchstgeschwindigkeit sind nötigenfalls weitere Massnahmen zu ergreifen, wie das Anbringen von Gestaltungs- oder Verkehrsberuhigungselementen.
 
-# 3. Abschnitt: Kontrolle der realisierten Massnahmen
+# 3. Abschnitt: …
 
-###### Art. 6
-
-<sup>1</sup> Die realisierten Massnahmen sind spätestens nach einem Jahr auf ihre Wirkung zu überprüfen. Wurden die angestrebten Ziele nicht erreicht, so sind zusätzliche Massnahmen zu ergreifen.
-
-<sup>2</sup> Keine Wirkungsüberprüfung ist nötig beim Entzug des Rechtsvortritts nach Artikel 4 Absatz 1 Buchstabe b.[^6]
+###### Art. 6[^6]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -85,8 +71,8 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 [^1]: Fassung gemäss Ziff. I der V des UVEK vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2163).
 [^2]: SR 741.01
 [^3]: SR 741.21
-[^4]: Heute: nach Art. 32 Abs. 3.
+[^4]: Aufgehoben durch Ziff. I der V des UVEK vom 24. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 499).
 [^5]: Fassung gemäss Ziff. I der V des UVEK vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2163).
-[^6]: Eingefügt durch Ziff. I der V des UVEK vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2163).
+[^6]: Aufgehoben durch Ziff. I der V des UVEK vom 24. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 499).
 [^7]: In der AS nicht publiziert.
 [^8]: In der AS nicht publiziert.
