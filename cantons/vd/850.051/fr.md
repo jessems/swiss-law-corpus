@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2022-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8384beb2-f4ed-4b16-8e09-7e6290eea077/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a41f4977-437d-4ab5-b5db-077aed19c23f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "portal-html"
 ---
@@ -103,7 +103,7 @@ décrète
 - g. assure la formation des collaborateurs du département et, conjointement avec les associations de communes, celle des autorités d'application pour l'exécution de la présente loi ;
 - h. exerce l'action alimentaire conformément aux articles 289, alinéa 2 et 329, alinéa 3 du Code civil[^14] ;
 - i. engage la poursuite en vue de l'exécution forcée des décisions entrées en force au sens de l'article 43 de la présente loi ;
-- j. avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales compétentes les infractions à la présente loi ;
+- j. avalise la dénonciation, dénonce aux autorités pénales compétentes les infractions à la présente loi ou, le cas échéant, porte plainte contre toute personne responsable de violations à la présente loi ; le département a qualité de partie avec tous les droits, au sens de l'article 104, alinéa 2 CPP ;
 - k. signale à la justice de paix les cas où une curatelle de portée générale devrait être instituée (art.398 du Code civil) ;
 - l. cautionne, sur demande des autorités d'application, l'allocation par celles-ci d'aides financières exceptionnelles ;
 - m. signale à l'autorité de protection les cas où les curateurs négligent leurs devoirs envers les personnes concernées relevant de la présente loi ;
