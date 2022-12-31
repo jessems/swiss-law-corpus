@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fcce5f89-17dd-44e2-937e-bd2f6fd7c5d7/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1b42e614-2b1a-41ac-a36f-a2d4baf7ecb5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "portal-html"
 ---
@@ -107,7 +107,7 @@ décrète
 
 <sup>1</sup> Le Fonds de conservation de la faune, inscrit au bilan de l'Etat, est affecté au financement :
 
-- a. de mesures de protection, de conservation et de gestion des espèces animales ;
+- a. de mesures de protection, de conservation et de gestion des espèces animales, y compris les prestations des centres de soin aux espèces animales menacées ou potentiellement menacées ;
 - b. de prestations visant à protéger, restaurer et mettre en réseau des milieux naturels ;
 - c. de travaux de recherche, de collecte et de suivi des données biologiques ;
 - d. de mesures visant à former et sensibiliser le public.
@@ -118,7 +118,7 @@ décrète
 - b. le montant des surtaxes prévues à l'article 38 de la présente loi ;
 - c. le produit des finances d'examen ;
 - d. le produit de la vente des animaux tués qui sont vendus par l'Etat ;
-- e. le produit des amendes perçues pour les infractions à la présente loi ;
+- e. le produit des amendes et des amendes d'ordre pour les infractions à la présente loi et au droit fédéral;
 - f. les dommages-intérêts prévus à l'article 81 de la présente loi ;
 - g. les montants découlant des conventions-programmes passées avec la Confédération ;
 - h. tout autre versement extraordinaire.
@@ -151,7 +151,7 @@ décrète
 
 ###### Art. 18 Causes de mortalité diverses[^17]
 
-<sup>1</sup> Celui qui blesse ou tue de manière illicite ou par inadvertance du gibier ou un mammifère ou un oiseau protégé ou qui ramasse un tel animal mort ou une partie de celui-ci est tenu de l'annoncer ou de l'apporter au poste de gendarmerie ou de police le plus proche ou à un surveillant permanent de la faune et de se conformer aux prescriptions du département.
+<sup>1</sup> Celui qui blesse ou tue de manière illicite ou par inadvertance du gibier ou un mammifère ou un oiseau protégé ou qui ramasse un tel animal mort ou une partie de celui-ci est tenu de l'annoncer ou de l'apporter au poste de gendarmerie ou de police le plus proche ou à un agent permanent et de se conformer aux prescriptions du département.
 
 ###### Art. 19 Naturalisation d'animaux sauvages[^18]
 
@@ -241,7 +241,7 @@ décrète
 - d. ne pas être en faillite ou sous le coup d'un acte de défaut de biens;
 - e. ne pas être frappé d'une interdiction de chasser en vertu d'une décision prise par une autorité judiciaire ou administrative suisse;
 - f. être au bénéfice, pour tout dommage résultant de l'exercice de la chasse, d'une assurance responsabilité civile;
-- g. avoir, durant l'une des cinq dernières années, subi avec succès l'examen de chasse ou obtenu un permis de chasse dans notre canton;
+- g. avoir subi avec succès l'examen de chasse ou obtenu un permis de chasse dans le canton;
 - h. avoir subi avec succès la dernière épreuve périodique de tir.
 
 <sup>2</sup> Un permis de chasse sans port d'arme peut être délivré à celui qui remplit toutes les conditions mentionnées ci-dessus, à l'exception de la lettre h).
@@ -256,7 +256,7 @@ décrète
 
 ###### Art. 33 Recours[^21]
 
-<sup>1</sup> Les décisions en matière d'examen de chasse peuvent faire l'objet d'un recours au département.
+<sup>1</sup> La loi sur la procédure administrative est applicable aux décisions rendues en matière d'examen de chasse, ainsi qu'aux recours contre dites décisions.
 
 ###### Art. 34 Refus ou retrait du permis[^22]
 
@@ -268,7 +268,7 @@ décrète
 - b. pourrait, en raison de son état physique ou mental, mettre en danger la vie ou les biens d'autrui;
 - c. fait l'objet d'une poursuite pénale pour infraction à la législation sur la chasse[^23] , pour autant que l'infraction puisse justifier un retrait judiciaire de l'autorisation de chasser;
 - d. a provoqué un accident de chasse, mis en danger la vie ou les biens d'autrui, manipulé une arme à feu ou tiré sans prendre les précautions indispensables ou n'a pas déchargé son arme en dehors de l'action de chasse;
-- e. a résisté ou a porté atteinte à l'intégrité corporelle d'un agent de la police de la faune;
+- e. a résisté ou a porté atteinte à l'intégrité corporelle d'un agent de police faune-nature;
 - f. a contrevenu aux dispositions d'application des articles 47 et 48;
 - g. a abandonné du gibier mort ou un animal protégé tué involontairement;
 - h. a eu un comportement contraire aux règles de l'éthique cynégétique ou incorrect à l'égard de tiers dans l'exercice de la chasse;
@@ -280,12 +280,12 @@ décrète
 
 <sup>3</sup> L'interdiction est de trois ans au minimum si le délinquant s'est déjà vu interdire la chasse pour un motif semblable dans les cinq années précédentes. Elle est de dix ans en cas de mise en danger intentionnelle de la vie d'autrui.
 
-<sup>4</sup> Les agents de la police de la chasse peuvent retirer immédiatement le permis:
+<sup>4</sup> Les agents de police faune-nature peuvent retirer immédiatement le permis:
 
 - 1. à ceux qu'ils prennent en flagrant délit;
 - 2. s'il s'agit de prévenir une récidive, dans les cas mentionnés au deuxième alinéa.
 
-<sup>5</sup> Dans les quarante-huit heures, ils doivent en informer le département qui confirme la mesure de retrait ou restitue le permis.
+<sup>5</sup> Ils doivent en informer le département qui confirme la mesure de retrait ou restitue le permis.
 
 <sup>6</sup> Dans les cas de peu de gravité, le département prononcera des avertissements.
 
@@ -335,7 +335,7 @@ décrète
 - e. sur les lacs à moins de 200 mètres des habitations occupées et des lieux mentionnés sous lettre d);
 - f. dans les cimetières;
 - g. sans l'assentiment du propriétaire dans les cultures maraîchères, les jardins, les pépinières, les vergers et les parcs d'agrément;
-- h. dans les vignes jusqu'au 20 octobre ou jusqu'à la fin de la récolte, si celle-ci est postérieure à cette date;
+- h. dans les vignes jusqu'à la fin de la récolte;
 - i. dans les régions mises à ban pour cause d'épidémie ou d'épizootie.
 
 <sup>2</sup> Les opérations de piégeage dans ou à proximité des habitations sont réservées.
@@ -344,7 +344,7 @@ décrète
 
 ###### Art. 42 Présentation du permis et d'autres documents[^25]
 
-<sup>1</sup> Tout chasseur doit pouvoir présenter en tout temps à un agent de la police de la chasse le permis, la carte de contrôle de l'arme, l'attestation de tir pour l'arme utilisée et les documents permettant le contrôle du gibier tué, y compris les marques de contrôle.
+<sup>1</sup> Tout chasseur doit pouvoir présenter en tout temps à un agent de police faune-nature le permis, la carte de contrôle de l'arme, l'attestation de tir pour l'arme utilisée et les documents permettant le contrôle du gibier tué, y compris les marques de contrôle.
 
 <sup>2</sup> Il est également tenu de présenter son permis à un autre chasseur qui lui en fait la demande.
 
@@ -352,7 +352,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat peut limiter le nombre de participants d'un groupe de chasse .
 
-<sup>2</sup> La chasse «en râteau» à plus de trois personnes est interdite.
+<sup>2</sup> ...
 
 ###### Art. 44 Restriction d'accompagnement
 
@@ -394,7 +394,7 @@ décrète
 
 ###### Art. 51 Moyens artificiels[^28]
 
-<sup>1</sup> L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit.
+<sup>1</sup> L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit. Le Conseil d'Etat peut prévoir des dispositions particulières pour certains types de gibier.
 
 <sup>2</sup> Sont réservés les appâts destinés au piégeage.
 
@@ -632,19 +632,34 @@ décrète
 
 # Chapitre VIII Gardiennage
 
-###### Art. 67 Police de la faune[^53]
+###### Art. 67 Police faune-nature[^53]
 
-<sup>1</sup> Ont qualité d'agents de la police de la faune et sont chargés de la surveillance de la chasse:
+<sup>1</sup> La police faune-nature contribue à la police de l'environnement.
 
-- a. les surveillants permanents de la faune et les gardes-pêche permanents, ainsi que les collaborateurs du service désignés par le département;
+- a. ...
 - b. ...
-- c. les surveillants auxiliaires de la faune;
-- d. les inspecteurs et gardes forestiers;
-- e. les gardes-frontière fédéraux en tant que le service n'a pas à en souffrir.
+- c. ...
+- d. ...
+- e. ...
+
+<sup>2</sup> Le corps de police faune-nature est notamment composé d'agents permanents et d'agents auxiliaires au sens de la présente loi. Ces agents veillent au respect de l'application de la présente loi, de celle sur la pêche et de celle sur la protection de la nature.
+
+<sup>3</sup> Contribuent à la police faune-nature :
+
+- a. les collaborateurs du service désignés par le département;
+- b. les inspecteurs et gardes forestiers de triage;
+- c. les gardes-frontière fédéraux en tant que le service n'a pas à en souffrir.
+- d. la gendarmerie et les polices communales et intercommunales.
+
+<sup>4</sup> Les personnes mentionnées aux alinéas 2 et 3 qui précèdent disposent des droits et obligations prévus aux articles 68 à 73.
 
 ###### Art. 68 Droits et obligations des agents[^54] – a) mission générale
 
-<sup>1</sup> Les agents de la police de la faune sont tenus de dénoncer à l'autorité compétente toutes les infractions à la législation sur la faune et sur la chasse qui parviennent à leur connaissance. Ils prennent toutes les mesures utiles pour établir les faits, identifier les délinquants et prévenir de nouvelles infractions.
+<sup>1</sup> Les agents de police faune-nature sont tenus de dénoncer à l'autorité compétente toutes les infractions à la législation sur la faune et sur la chasse qui parviennent à leur connaissance. Ils prennent toutes les mesures utiles pour établir les faits, identifier les délinquants et prévenir de nouvelles infractions.
+
+<sup>2</sup> Ils sont compétents pour percevoir, en matière de forêt, chasse, pêche et protection de la nature, les amendes d'ordre de droit fédéral et de droit cantonal.
+
+<sup>3</sup> Ils assument également des missions de prévention, notamment lors de campagnes de sensibilisation.
 
 ###### Art. 69 b) légitimation
 
@@ -660,37 +675,37 @@ décrète
 
 ###### Art. 72 e) accès aux fonds privés et visite domiciliaire[^56]
 
-<sup>1</sup> Pour les besoins de leur mission, les agents de la police de la faune ont accès aux fonds privés.
+<sup>1</sup> Pour les besoins de leur mission, les agents de police faune-nature ont accès aux fonds privés.
 
 <sup>2</sup> Ils ne peuvent toutefois pénétrer dans une maison, une habitation, un local fermé faisant partie d'une maison, dans un espace, cour ou jardin clos attenant à une maison, que sur délégation du juge, du préfet ou, s'il y a péril en la demeure, d'un des fonctionnaires de police désignés par le règlement d'application de la loi sur la police cantonale[^57] . La visite domiciliaire est ordonnée et exécutée conformément aux dispositions du code de procédure pénale[^58] et de la loi sur les contraventions[^59] .
 
 ###### Art. 73 Secret de fonction[^60]
 
-<sup>1</sup> Les agents de la police de la faune sont tenus de garder le secret sur toutes les opérations auxquelles ils procèdent et sur les faits qui parviennent à leur connaissance dans l'exercice de leur fonction.
+<sup>1</sup> Les agents de police faune-nature sont tenus de garder le secret sur toutes les opérations auxquelles ils procèdent et sur les faits qui parviennent à leur connaissance dans l'exercice de leur fonction.
 
 <sup>2</sup> Cette obligation subsiste après la cessation des fonctions.
 
 <sup>3</sup> Les intéressés peuvent toutefois en être déliés par le chef du département.
 
-###### Art. 74 Surveillants permanents de la faune[^61]
+###### Art. 74 Agents permanents[^61]
 
-<sup>1</sup> Le canton est subdivisé en circonscriptions à la tête de chacune desquelles est placé un surveillant permanent de la faune.
+<sup>1</sup> Les agents permanents sont en charge soit d'une circonscription, soit de la surveillance d'un ou plusieurs sites de protection de la faune.
 
-<sup>2</sup> Le Conseil d'Etat fixe leur nombre et leurs tâches générales .
+<sup>2</sup> Le service fixe les limites des circonscriptions et détermine les sites de protection de la faune.
 
-<sup>3</sup> Le service nomme les surveillants permanents et fixe les limites des circonscriptions.
+<sup>3</sup> Il nomme les agents permanents, définit leur nombre et leurs tâches générales.
 
-<sup>4</sup> Le Conseil d'Etat désigne les surveillants permanents de la faune qui ont la compétence de la police judiciaire.
+<sup>4</sup> ...
 
-###### Art. 75 Surveillants auxiliaires[^62]
+###### Art. 75 Agents auxiliaires[^62]
 
-<sup>1</sup> Le département nomme également des surveillants auxiliaires. Il fixe leurs compétences et la durée de leur mandat.
+<sup>1</sup> Le service nomme également les agents auxiliaires. Il fixe leurs compétences et la durée de leur mandat.
 
-<sup>2</sup> Les surveillants auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution de tâches spéciales.
+<sup>2</sup> Les agents auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution de tâches spéciales.
 
 ###### Art. 76 Formation[^63]
 
-<sup>1</sup> Le département assure la formation de base et la formation continue des surveillants permanents et auxiliaires de la faune.
+<sup>1</sup> Le service assure la formation de base et la formation continue des agents permanents, des agents auxiliaires et de ceux qui contribuent aux tâches de police faune-nature.
 
 # Chapitre IX Dispositions pénales
 
@@ -702,15 +717,23 @@ décrète
 
 <sup>3</sup> Les dispositions pénales de la loi fédérale sur la chasse[^3] demeurent réservées.
 
-<sup>4</sup> La poursuite a lieu conformément à la loi sur les contraventions[^59] .
+<sup>4</sup> La poursuite a lieu conformément à la loi sur les contraventions, sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
 
-###### Art. 78 Interdiction de chasser[^65]
+###### Art. 77a Amendes d'ordre - procédure[^65]
+
+<sup>1</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre (LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
+
+###### Art. 77b Amendes d'ordre - définition et montants[^66]
+
+<sup>1</sup> Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces dernières.
+
+###### Art. 78 Interdiction de chasser[^67]
 
 <sup>1</sup> A titre de peine accessoire, le préfet ou le Ministère public peut interdire la chasse, pour une durée d'un an au moins et de cinq ans au plus, à l'auteur d'une infraction grave ou d'infractions répétées à la présente loi.
 
 ###### Art. 79 Confiscation
 
-<sup>1</sup> La confiscation des armes, engins et véhicules utilisés pour commettre une infraction peut être prononcée en application de l'article 58 du Code pénal suisse[^66] .
+<sup>1</sup> La confiscation des armes, engins et véhicules utilisés pour commettre une infraction peut être prononcée en application de l'article 58 du Code pénal suisse[^68] .
 
 ###### Art. 80 Confiscation du gibier
 
@@ -722,9 +745,9 @@ décrète
 
 <sup>2</sup> Elle sert de base au calcul des dommages et intérêts consécutifs à un délit ou une contravention de chasse, à moins qu'il ne soit établi qu'au moment où il a été tiré de façon illicite l'animal était déjà malade ou blessé.
 
-###### Art. 82 Produit des amendes[^67]
+###### Art. 82 Produit des amendes[^69]
 
-<sup>1</sup> Le produit des amendes est versé au Fonds de conservation de la faune.
+<sup>1</sup> Le produit des amendes et des amendes d'ordre est versé au Fonds de conservation de la faune et au Fonds de conservation de la nature s'agissant de biotopes ou d'espèces entrant dans le champ de la loi fédérale sur la protection de la nature et du paysage (LPN; RS 451).
 
 # Chapitre X Exécution de la loi et dispositions finales
 
@@ -736,9 +759,9 @@ décrète
 
 <sup>1</sup> La Commission consultative de la faune nommée par le Conseil d'Etat comprend notamment des représentants des milieux intéressés à la faune, des milieux agricoles et forestiers et des chasseurs.
 
-###### Art. 85 Tâches de la commission[^68]
+###### Art. 85 Tâches de la commission[^70]
 
-<sup>1</sup> La Commission consultative donne notamment son avis sur les problèmes de conservation de la faune, de protection des animaux, de l'introduction de prédateurs naturels, de conservation des biotopes, de réserves, de protection des diverses espèces, sur le plan de tir et sur ses modalités d'exécution ainsi que sur la nomination des surveillants permanents et auxiliaires.
+<sup>1</sup> La Commission consultative donne notamment son avis sur les problèmes de conservation de la faune, de protection des animaux, de réintroduction d'espèces animales disparues du canton, de conservation des biotopes, de réserves, de protection des diverses espèces ainsi que sur le plan de tir et sur ses modalités d'exécution.
 
 ###### Art. 86 Abrogation
 
@@ -761,21 +784,21 @@ décrète
 [^11]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
 [^12]: Voir règlement du 29.06.2005 sur les réserves de chasse et de protection de la faune du Canton de Vaud (BLV 922.03.3)
 [^13]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 12; entrée en vigueur au 01.01.2017)
-[^14]: Historique: Modif. 7 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017) / Modif. 8 du 20.09.2022 (Modification Al. 1, a; entrée en vigueur au 01.01.2023; Modification Al. 2, e; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^14]: Historique: Modif. 7 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017) / Modif. 8 du 20.09.2022 (Modification Al. 1, a; entrée en vigueur au 01.01.2023; Modification Al. 2, e; entrée en vigueur au 01.01.2023)
 [^15]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 16; entrée en vigueur au 01.01.2007)
 [^16]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
-[^17]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^17]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^18]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1,3; entrée en vigueur au 01.01.2007)
 [^19]: Historique: Modif. 2 du 05.12.2001 (Modification Art. 22; entrée en vigueur au 01.01.2003) / Modif. 3 du 07.11.2006 (Modification Art. 22; entrée en vigueur au 01.01.2007)
-[^20]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, g; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^21]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 33; entrée en vigueur au 01.01.2009) / Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^22]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 2, e; entrée en vigueur au 01.01.2023; Modification Al. 4-5; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^20]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, g; entrée en vigueur au 01.01.2023)
+[^21]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 33; entrée en vigueur au 01.01.2009) / Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^22]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 2, e; entrée en vigueur au 01.01.2023; Modification Al. 4-5; entrée en vigueur au 01.01.2023)
 [^23]: Loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0) et ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
-[^24]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^25]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^26]: Historique: Modif. 8 du 20.09.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^24]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023)
+[^25]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^26]: Historique: Modif. 8 du 20.09.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2023)
 [^27]: Voir loi fédérale du 13.12.1996 sur le matériel de guerre (RS 514.51), ordonnance du 25.02.1998 sur le matériel de guerre (RS 514.511), loi du 05.09.2000 sur les armes, les accessoires d’armes, les munitions et les substances explosibles (BLV 502.11) et règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[^28]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^28]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^29]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 55; entrée en vigueur au 01.01.2009)
 [^30]: Historique: Modif. 7 du 06.09.2016 (Introduction ; entrée en vigueur au 01.01.2017)
 [^31]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56a; entrée en vigueur au 01.01.2017)
@@ -800,28 +823,30 @@ décrète
 [^50]: Historique: Modif. 7 du 06.09.2016 (Introduction Al. 2; entrée en vigueur au 01.01.2017)
 [^51]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 65; entrée en vigueur au 01.01.2017)
 [^52]: Historique: Modif. 1 du 27.02.1991 (Abrogation Art. 66; entrée en vigueur au 01.07.1991)
-[^53]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1 a; entrée en vigueur au 01.01.2007; Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 1, a,c,d,e; entrée en vigueur au 01.01.2023; Introduction Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^54]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^53]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1 a; entrée en vigueur au 01.01.2007; Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 1, a,c,d,e; entrée en vigueur au 01.01.2023; Introduction Al. 2-4; entrée en vigueur au 01.01.2023)
+[^54]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 2-3; entrée en vigueur au 01.01.2023)
 [^55]: Historique: Modif. 5 du 19.05.2009 (Abrogation Art. 71; entrée en vigueur au 01.01.2011)
-[^56]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^56]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^57]: Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale (BLV 133.11.1)
 [^58]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 [^59]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^60]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^61]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-3; entrée en vigueur au 01.01.2023; Abrogation Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^62]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^63]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^64]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^65]: Historique: Modif. 5 du 19.05.2009 (Modification Art. 78; entrée en vigueur au 01.01.2011)
-[^66]: Code pénal suisse du 21.12.1937, RS 311.0
-[^67]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^68]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 67, Al. 2-4; entrée en vigueur au 01.01.2023; Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2023; Introduction Art. 77a; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^69]: Voir ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
-[^70]: Voir plan de tir du 9 juin 2015 sur la chasse en 2015-2016 (FAO 12.06.2015), modifié le 17 juillet 2015 (FAO 24.07.2015).
-[^71]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006) disponibles auprès du Service des forêts, de la faune et de la nature
-[^72]: Voir art.11 du concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
-[^73]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[^74]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1)
-[^75]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010, publiées dans la FAO du 16.05.2006 et disponible auprès de la Direction générale de l'environnement
-[^76]: Voir art.17 et ss de la loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0)
-[^77]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006), publiées dans la FAO du 16.05.2006 et disponible auprès du Service des forêts, de la faune et de la nature
+[^60]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^61]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-3; entrée en vigueur au 01.01.2023; Abrogation Al. 4; entrée en vigueur au 01.01.2023)
+[^62]: Historique: Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023)
+[^63]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^64]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^65]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 77a; entrée en vigueur au 01.01.2023)
+[^66]: Historique: Modif. 8 du 20.09.2022 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^67]: Historique: Modif. 5 du 19.05.2009 (Modification Art. 78; entrée en vigueur au 01.01.2011)
+[^68]: Code pénal suisse du 21.12.1937, RS 311.0
+[^69]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^70]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^71]: Voir ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
+[^72]: Voir plan de tir du 9 juin 2015 sur la chasse en 2015-2016 (FAO 12.06.2015), modifié le 17 juillet 2015 (FAO 24.07.2015).
+[^73]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006) disponibles auprès du Service des forêts, de la faune et de la nature
+[^74]: Voir art.11 du concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
+[^75]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
+[^76]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1)
+[^77]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010, publiées dans la FAO du 16.05.2006 et disponible auprès de la Direction générale de l'environnement
+[^78]: Voir art.17 et ss de la loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0)
+[^79]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006), publiées dans la FAO du 16.05.2006 et disponible auprès du Service des forêts, de la faune et de la nature
