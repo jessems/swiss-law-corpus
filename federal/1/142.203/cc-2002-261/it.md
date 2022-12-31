@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-261-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la libera circolazione delle persone tra la Svizzera e 
 
 (Ordinanza sulla libera circolazione delle persone, OLCP)[^1]
 
-del 22 maggio 2002 (Stato 1° gennaio 2021)
+del 22 maggio 2002 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -50,7 +50,7 @@ ordina:
 
 <sup>1</sup> La presente ordinanza non si applica ai cittadini dell’UE e dell’AELS e ai loro familiari il cui statuto è disciplinato dall’articolo 43 capoversi 1 lettere a–d, 2 e 3 dell’ordinanza del 24 ottobre 2007[^19] sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> Le disposizioni sui contingenti massimi risultanti dall’applicazione dell’articolo 10 paragrafo 4*d* primo e secondo periodo dell’Accordo sulla libera circolazione delle persone non si applicano ai cittadini della Croazia il cui statuto è disciplinato dall’articolo 43 capoverso 1 lettere e–h OASA.[^20]
 
 <sup>3</sup> ...[^21]
 
@@ -90,33 +90,46 @@ Ai cittadini dell’UE e dell’AELS e ai loro familiari è rilasciato un permes
 
 Per i familiari di cittadini dell’UE o dell’AELS e per i prestatori di servizi di cui all’articolo 2 capoverso 3, che non possiedono la cittadinanza di uno Stato membro dell’UE o dell’AELS, sono applicabili le disposizioni in materia di obbligo del visto degli articoli 8 e 9 dell’ordinanza del 15 agosto 2018[^38] concernente l’entrata e il rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizioni per il rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di dimora UE/AELS secondo le disposizioni dell’Accordo sulla libera circolazione delle persone o della Convenzione AELS.
 
-###### Art. 8[^39]
+###### Art. 8[^39] Assicurazione del permesso (art. 1 par. 1 e 27 par. 2 all. I in combinato disposto con l’art. 10 par. 2c e 4c dell’Acc. sulla libera circolazione delle persone)
 
-###### Art. 9 Procedure di notificazione e di permesso[^40] (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4 della Conv. AELS)[^41]
+Per l’entrata in Svizzera in vista dell’esercizio di un’attività lucrativa che necessita di un permesso UE/AELS, i cittadini della Croazia possono chiedere l’assicurazione del permesso (art. 5 OASA[^40]).
 
-<sup>1</sup> Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStrI e dagli articoli 9, 10, 12, 13, 15 e 16 OASA[^42].[^43]
+###### Art. 9 Procedure di notificazione e di permesso[^41] (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4 della Conv. AELS)[^42]
 
-<sup>1bis</sup> In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile oppure in caso di prestazioni di servizi per il conto di un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 1999[^44] sui lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 2003[^45] sui lavoratori distaccati in Svizzera. Non occorre notificare lo stipendio. In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha inizio l’attività.[^46]
+<sup>1</sup> Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStrI e dagli articoli 9, 10, 12, 13, 15 e 16 OASA[^43].[^44]
 
-<sup>1ter</sup> L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati in Svizzera è applicabile per analogia alla trasmissione della notificazione alla Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1<sup>bis</sup>primo periodo OLCP).[^47]
+<sup>1bis</sup> In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile oppure in caso di prestazioni di servizi per il conto di un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 1999[^45] sui lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 2003[^46] sui lavoratori distaccati in Svizzera. Non occorre notificare lo stipendio. In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha inizio l’attività.[^47]
 
-<sup>2</sup> Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza SIMIC del 12 aprile 2006[^48].[^49]
+<sup>1ter</sup> L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati in Svizzera è applicabile per analogia alla trasmissione della notificazione alla Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1<sup>bis</sup>primo periodo OLCP).[^48]
 
-<sup>3</sup> I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità competente nel luogo di lavoro. La notificazione dev’essere effettuata prima dell’assunzione d’impiego.[^50]
+<sup>2</sup> Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza SIMIC del 12 aprile 2006[^49].[^50]
+
+<sup>3</sup> I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità competente nel luogo di lavoro. La notificazione dev’essere effettuata prima dell’assunzione d’impiego.[^51]
 
 <sup>4</sup> I frontalieri che durante la settimana dimorano in Svizzera sono tenuti a notificarsi presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
 
-# Sezione 4: Dimora con attività lucrativa[^51]
+# Sezione 4: Dimora con attività lucrativa[^52]
 
-###### Art. 10 e 11[^52]
+###### Art. 10[^53] Computo sui contingenti massimi (art. 10 dell’Acc. sulla libera circolazione delle persone)
 
-###### Art. 12 Deroghe ai contingenti massimi ... <sup>[^53]</sup>
+Il permesso non è computato sui contingenti massimi stabiliti conformemente all’Accordo sulla libera circolazione delle persone se il cittadino della Croazia:
 
-<sup>1</sup> a <sup>3</sup> ...<sup>[^54]</sup>
+- a. non è entrato in Svizzera e ha rinunciato a svolgervi un’attività lucrativa, oppure
+- b. ha lasciato la Svizzera entro 90 giorni lavorativi dall’inizio dell’attività lucrativa.
 
-<sup>4</sup> I contingenti massimi non si applicano ai cittadini del Liechtenstein.[^55]
+###### Art. 11[^54] Ripartizione dei contingenti massimi
 
-<sup>5</sup> ...[^56]
+La Segreteria di Stato della migrazione (SEM) ripartisce per i cittadini della Croazia i contingenti massimi stabiliti conformemente all’articolo 10 dell’Accordo sulla libera circolazione delle persone.
+
+###### Art. 12[^55] Deroghe ai contingenti massimi (art. 10 par. 4d dell’Acc. sulla libera circolazione delle persone)
+
+<sup>1</sup> Le deroghe previste dalla LStrI e dall’OASA[^56] si applicano per analogia ai contingenti massimi fissati per i cittadini della Croazia.
+
+<sup>2</sup> I permessi di dimora UE/AELS rilasciati a cittadini della Croazia in virtù dell’articolo 27 paragrafo 3 lettera a dell’allegato I dell’Accordo sulla libera circolazione delle persone sono eccettuati dai contingenti massimi.
+
+<sup>3</sup> I contingenti massimi non si applicano ai cittadini della Croazia che svolgono un’attività lucrativa in qualità di dottorandi o postdottorandi presso scuole universitarie svizzere anche se cambiano posto o professione.
+
+<sup>4</sup> I contingenti massimi non si applicano ai cittadini del Liechtenstein.
 
 # Sezione 5: Prestazione transfrontaliera di servizi
 
@@ -261,7 +274,12 @@ Le seguenti ordinanze sono modificate come segue:
 
 Per le procedure pendenti al momento dell’entrata in vigore della presente ordinanza è applicabile il nuovo diritto.
 
-###### Art. 38[^84]
+###### Art. 38[^84] Disciplinamento transitorio (art. 10 dell’Acc. sulla libera circolazione delle persone e art. 26–34 all. I dell’Acc. sulla libera circolazione delle persone)
+
+In applicazione dell’articolo 10 paragrafo 4*d* primo e secondo periodo dell’Accordo sulla libera circolazione delle persone, i contingenti annuali massimi di nuovi permessi rilasciati ai lavoratori (salariati e indipendenti) della Croazia sono fissati provvisoriamente come segue:
+
+- a. 1007 permessi di soggiorno di breve durata UE/AELS;
+- b. 1150 permessi di dimora UE/AELS.
 
 # Sezione 17: Entrata in vigore
 
@@ -288,7 +306,7 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^17]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6413).
 [^18]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
 [^19]: RS 142.201
-[^20]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^20]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
 [^21]: Introdotto dal n. I dell’O del 25 apr. 2012 (RU 2012 2391). Abrogato dal n. I dell’O del 13 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1205).
 [^22]: Introdotto dal n. I dell’O del 22 mag. 2013 (RU 2013 1443). Abrogato dal n. I dell’O del 30 apr. 2014, con effetto dal 1° giu. 2014 (RU 2014 1099).
 [^23]: Introdotto dal n. I dell’O del 10 mag. 2017 (RU 2017 3093). Abrogato dal n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per i lavoratori dell’UE-2), con effetto dal 1° giu. 2019 (RU 2019 1575).
@@ -307,24 +325,24 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^36]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 1099).
 [^37]: Nuovo testo giusta l’art. 69 cpv. 2 n. 1 dell’O del 15 ago. 2018 concernente l’entrata e il rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
 [^38]: RS 142.204
-[^39]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
-[^40]: Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^41]: Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
-[^42]: RS 142.201
-[^43]: Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^44]: RS 823.20
-[^45]: RS 823.201
-[^46]: Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
-[^47]: Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^48]: RS 142.513
-[^49]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
-[^50]: Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^51]: Nuovo testo giusta il n. I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013 1247).
-[^52]: Abrogati dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
-[^53]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
-[^54]: Abrogati dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
-[^55]: Introdotto dal n. II dell’O del 10 dic. 2004 (RU 2004 5397). Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007 (RU 2007 2231).
-[^56]: Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2006 923). Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^39]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
+[^40]: RS 142.201
+[^41]: Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^42]: Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
+[^43]: RS 142.201
+[^44]: Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^45]: RS 823.20
+[^46]: RS 823.201
+[^47]: Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+[^48]: Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^49]: RS 142.513
+[^50]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
+[^51]: Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^52]: Nuovo testo giusta il n. I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013 1247).
+[^53]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
+[^54]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
+[^55]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
+[^56]: RS 142.201
 [^57]: Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004 (RU 2004 1569).
 [^58]: Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera circolazione delle persone.
 [^59]: Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 923).
@@ -352,4 +370,4 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^81]: Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
 [^82]: [RU 2002 1729]
 [^83]: Le mod. possono essere consultate alla RU 2002 1741.
-[^84]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^84]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
