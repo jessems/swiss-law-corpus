@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/220512/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Gesetz über die obligatorische Schule (Schulgesetz, SchG)
-vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2022)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -280,6 +280,7 @@ des Schulkreises, in dem das Schulkind seinen Wohnsitz oder ständigen Aufenthal
 2
 Wird der Schulkreiswechsel aus sprachlichen Gründen erlaubt, so bestimmen die Gemeinde oder die Gemeinden des Schulkreises, in dem das Schulkind seinen Wohnsitz oder ständigen Aufenthaltsort hat, in ihrem Schulreglement innerhalb der vom Staatsrat gesetzten Grenzen den Anteil der Eltern an
 den Schulkosten.
+1a Schulmobilität
 Art. 17
 Schülertransporte
 1
@@ -288,8 +289,28 @@ Schulwegs, des Alters und der Entwicklung des Kindes gerechtfertigt ist.
 2
 Unentgeltliche Schülertransporte sind auch vorgesehen, damit Schülerinnen
 und Schüler einen anderen Unterrichtsort inner- oder ausserhalb des Schulkreises erreichen können, wenn dies aufgrund der Umstände nötig ist.
+2a
+Die Gemeinden berücksichtigen bei der Organisation des Schülertransports
+die Kapazität der bestehenden und zukünftigen Infrastruktur. Sie sorgen für
+die Sicherheit der Schülerinnen und Schüler während des Schülertransports.
 3
 Der Staatsrat legt die Voraussetzungen für die unentgeltlichen Schülertransporte fest.
+
+6
+
+411.0.1
+
+Obligatorische Schule - G
+
+Art. 17a Schulweg
+1
+Die Gemeinden sorgen dafür, dass die von den Schülerinnen und Schülern
+benutzten Schulwege für Fussgängerinnen und Fussgänger nicht besonders
+gefährlich sind.
+2
+Wenn nötig treffen sie bauliche und organisatorische Massnahmen, um die
+Sicherheit und Praktikabilität dieser Routen zu verbessern. Andernfalls gilt
+Artikel 17.
 2
 
 Allgemeiner Schulbetrieb
@@ -300,17 +321,10 @@ Schuljahr
 Das administrative Schuljahr beginnt am 1. August und endet am 31. Juli.
 2
 Der Unterricht beginnt zwischen dem 15. August und dem 31. August.
-6
-
-411.0.1
-
-Obligatorische Schule - G
-
+3
 Das Schuljahr umfasst mindestens 38 Wochen und in der Regel 185 Schultage.
 4
 Der Staatsrat erlässt Bestimmungen über die wöchentliche Unterrichtszeit.
-3
-
 Art. 19
 Schulkalender
 1
@@ -333,10 +347,17 @@ Art. 21
 Sonderurlaub
 1
 Der Staatsrat erlässt Bestimmungen über die Gewährung von Sonderurlauben für Schulen, Klassen oder Schülerinnen und Schüler.
-2
+7
+
+411.0.1
+
+Obligatorische Schule - G
+
 Nach vorgängiger Benachrichtigung können Eltern ihr Kind ohne Angabe
 von Gründen vier halbe Schultage pro Schuljahr (Jokertage) nicht zur Schule
 schicken. Die Bedingungen und Modalitäten werden vom Staatsrat festgelegt.
+2
+
 Art. 22
 Lehrpläne und Lehrmittel
 1
@@ -344,13 +365,6 @@ Die Direktion bestimmt und veröffentlicht die Lehrpläne und setzt die Anzahl d
 sich auf die interkantonalen Lehrpläne stützt.
 2
 Die Direktion erstellt die Liste der anerkannten Lehrmittel und des Schulmaterials.
-
-7
-
-411.0.1
-
-Obligatorische Schule - G
-
 Art. 23
 Konfessioneller Religionsunterricht
 1
@@ -372,17 +386,6 @@ Um die Qualität der Schule zu verbessern und dafür zu sorgen, dass sie mit
 der gesellschaftlichen Entwicklung Schritt hält, kann die Direktion Projekte
 zur Schulentwicklung bewilligen oder durchführen, die unter anderem dazu
 dienen, neue Lehrmittel, Unterrichtsmethoden oder Schulstrukturen zu erproben. Ein Projekt muss zeitlich befristet sein und zudem begleitet und evaluiert werden.
-2
-Weicht ein Projekt von reglementarischen Bestimmungen ab, so muss es
-vorgängig vom Staatsrat bewilligt werden. Er legt dann die Zielsetzung, den
-Inhalt, den Geltungsbereich, die Dauer sowie die Evaluationsmodalitäten
-fest.
-Art. 25
-Studien und Umfragen zu Forschungszwecken
-1
-Zu Forschungszwecken oder zur Durchführung von Umfragen kann die Direktion den Zugang zu Schülerinnen und Schülern, Lehrpersonen, Klassen
-oder Schulen erlauben, sofern die Privatsphäre der einzelnen Personen geschützt wird, die Ziele mit den Interessen der Schule vereinbar sind und die
-schulische Arbeit dadurch nicht gestört wird.
 
 8
 
@@ -390,6 +393,18 @@ schulische Arbeit dadurch nicht gestört wird.
 
 Obligatorische Schule - G
 
+Weicht ein Projekt von reglementarischen Bestimmungen ab, so muss es
+vorgängig vom Staatsrat bewilligt werden. Er legt dann die Zielsetzung, den
+Inhalt, den Geltungsbereich, die Dauer sowie die Evaluationsmodalitäten
+fest.
+2
+
+Art. 25
+Studien und Umfragen zu Forschungszwecken
+1
+Zu Forschungszwecken oder zur Durchführung von Umfragen kann die Direktion den Zugang zu Schülerinnen und Schülern, Lehrpersonen, Klassen
+oder Schulen erlauben, sofern die Privatsphäre der einzelnen Personen geschützt wird, die Ziele mit den Interessen der Schule vereinbar sind und die
+schulische Arbeit dadurch nicht gestört wird.
 Art. 26
 Klassenbestände
 1
@@ -420,16 +435,6 @@ Art. 29
 Aufenthalt und Niederlassung der Eltern
 1
 Die Schule nimmt alle Kinder auf, die im Kanton wohnhaft sind, unabhängig von der Aufenthalts- und Niederlassungsbewilligung ihrer Eltern.
-2
-Die Einschulung eines Kindes schafft kein Anrecht auf die Erteilung der
-Aufenthalts- und Niederlassungsbewilligung an seine Eltern.
-3
-Die Schule führt keine Statistik über die Aufenthalts- und Niederlassungsbewilligung der Eltern und erteilt auch keine diesbezüglichen Auskünfte.
-Art. 30
-Zusammenarbeit zwischen Eltern und Schule
-1
-Die Eltern sind für die Erziehung ihres Kindes erstverantwortlich. Sie unterstützen die Schule in der Erfüllung ihrer pädagogischen Aufgabe, während
-die Schule ihrerseits den Eltern bei ihrer Erziehungsarbeit zur Seite steht.
 
 9
 
@@ -437,6 +442,18 @@ die Schule ihrerseits den Eltern bei ihrer Erziehungsarbeit zur Seite steht.
 
 Obligatorische Schule - G
 
+Die Einschulung eines Kindes schafft kein Anrecht auf die Erteilung der
+Aufenthalts- und Niederlassungsbewilligung an seine Eltern.
+3
+Die Schule führt keine Statistik über die Aufenthalts- und Niederlassungsbewilligung der Eltern und erteilt auch keine diesbezüglichen Auskünfte.
+2
+
+Art. 30
+Zusammenarbeit zwischen Eltern und Schule
+1
+Die Eltern sind für die Erziehung ihres Kindes erstverantwortlich. Sie unterstützen die Schule in der Erfüllung ihrer pädagogischen Aufgabe, während
+die Schule ihrerseits den Eltern bei ihrer Erziehungsarbeit zur Seite steht.
+2
 Die Direktion sorgt dafür, dass die Eltern über wichtige schulische Massnahmen, die der Kanton beschliesst, informiert werden. Die Eltern werden
 zudem über ihre Vereinigungen zu gesetzlichen und reglementarischen Vorlagen, die für sie von besonderem Interesse sind, konsultiert.
 3
@@ -450,8 +467,6 @@ Die Eltern halten sich an die Vorgaben der Schule, insbesondere an diejenigen de
 wenden.
 5
 Bevor ein Entscheid getroffen wird, der die Stellung des Kindes beeinträchtigt oder beeinträchtigen könnte, werden die Eltern angehört.
-2
-
 Art. 31
 Elternrat
 1
@@ -470,6 +485,12 @@ ein kohärentes Vorgehen gewährleistet werden. Es kann ein einziger Elternrat
 für sämtliche Schulen des gleichen Schulkreises gebildet werden.
 4
 Der Staatsrat erlässt die nötigen Ausführungsbestimmungen.
+10
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 32
 Verletzung der Schulpflichten
 1
@@ -477,17 +498,9 @@ Die Eltern tragen die Verantwortung dafür, dass ihr Kind die Schule besucht.
 2
 Wer absichtlich oder fahrlässig ein schulpflichtiges Kind nicht in eine öffentliche oder private Schule schickt oder ihm keinen genehmigten Unterricht
 zu Hause erteilt, wird vom Oberamt mit einer Busse von 100 bis 5000 Franken bestraft.
-
-10
-
-411.0.1
-
-Obligatorische Schule - G
-
+3
 Sobald der oberamtliche Entscheid definitiv und rechtskräftig ist, wird er
 der Direktion mitgeteilt.
-3
-
 4 Schülerinnen und Schüler
 Art. 33
 Rechte der Schülerinnen und Schüler
@@ -519,13 +532,6 @@ Sie besuchen die Schule in korrekter Kleidung und mit unverhülltem Gesicht.
 Sie halten sich an die von der Schule erlassenen Regeln.
 6
 Der Staatsrat kann weitere Pflichten festlegen.
-Art. 35
-Unterstützungsmassnahmen
-1
-Die Schule unterstützt und fördert Schülerinnen und Schüler mit besonderen
-schulischen Bedürfnissen mit geeigneten pädagogischen Massnahmen individueller und kollektiver Natur oder mit einer angepassten Unterrichtsorganisation.
-2
-Sie unterstützt die Schülerinnen und Schüler in der Sport-Kunst-Ausbildung.
 
 11
 
@@ -533,6 +539,14 @@ Sie unterstützt die Schülerinnen und Schüler in der Sport-Kunst-Ausbildung.
 
 Obligatorische Schule - G
 
+Art. 35
+Unterstützungsmassnahmen
+1
+Die Schule unterstützt und fördert Schülerinnen und Schüler mit besonderen
+schulischen Bedürfnissen mit geeigneten pädagogischen Massnahmen individueller und kollektiver Natur oder mit einer angepassten Unterrichtsorganisation.
+2
+Sie unterstützt die Schülerinnen und Schüler in der Sport-Kunst-Ausbildung.
+3
 Integrative Lösungen werden separierenden Lösungen vorgezogen, wobei
 das Wohl und die Entwicklungsmöglichkeiten der betreffenden Schülerinnen
 und Schüler beachtet sowie das schulische Umfeld und die Schulorganisation
@@ -542,8 +556,6 @@ Die Schule arbeitet mit den Kinderschutzbehörden zusammen, wenn die
 Entwicklung des Kindes oder Jugendlichen gefährdet scheint.
 5
 Der Staatsrat erlässt Vorschriften über die Unterstützungsmassnahmen sowie die Zuständigkeit und das Verfahren für die Gewährung solcher Massnahmen.
-3
-
 Art. 36
 Verlängerung der Schulzeit
 1
@@ -568,14 +580,6 @@ die Lernziele erreicht wurden.
 Der Staatsrat erlässt Bestimmungen über den Inhalt, die Kriterien und die
 Mitteilungsform der Beurteilung. Er legt ausserdem fest, in welchen Fällen
 besondere Lernziele und Beurteilungsregeln angewendet werden können.
-4
-Der Inhalt der Schulzeugnisse bezieht sich auf den Lehrplan der jeweiligen
-Sprachregion.
-Art. 38
-Promotion
-1
-Massgebend für den Übertritt von einem Schuljahr ins nächste oder von einem Zyklus in den nächsten sind die schulische Arbeit, die erworbenen
-Kenntnisse und Fähigkeiten sowie das Alter der Schülerin oder des Schülers.
 
 12
 
@@ -583,10 +587,18 @@ Kenntnisse und Fähigkeiten sowie das Alter der Schülerin oder des Schülers.
 
 Obligatorische Schule - G
 
+Der Inhalt der Schulzeugnisse bezieht sich auf den Lehrplan der jeweiligen
+Sprachregion.
+4
+
+Art. 38
+Promotion
+1
+Massgebend für den Übertritt von einem Schuljahr ins nächste oder von einem Zyklus in den nächsten sind die schulische Arbeit, die erworbenen
+Kenntnisse und Fähigkeiten sowie das Alter der Schülerin oder des Schülers.
+2
 Der Staatsrat erlässt die Bestimmungen für den Übertritt. Er legt zudem fest,
 in welchen Fällen besondere Übertrittsregeln angewendet werden können.
-2
-
 Art. 39
 Disziplinarmassnahmen
 1
@@ -614,17 +626,6 @@ angegeben werden.
 2
 Die Lehrperson wird über Entscheide informiert, die ihre Schülerinnen und
 Schüler betreffen.
-Art. 41
-Gesundheit der Schülerinnen und Schüler
-1
-Die Eltern sorgen in Zusammenarbeit mit der Schule und den Partnern der
-Gesundheit in der Schule für die Gesundheit der Schülerinnen und Schüler.
-Wichtige Themen zur Prävention von Risikoverhalten und zur Gesundheitsförderung werden auf der Grundlage eines allgemeinen Konzepts behandelt,
-das die Direktion zusammen mit der Direktion, die für die Gesundheitsförderung und Prävention zuständig ist 2), entwickelt.
-
-2)
-
-Heute: Direktion für Gesundheit und Soziales.
 
 13
 
@@ -632,6 +633,14 @@ Heute: Direktion für Gesundheit und Soziales.
 
 Obligatorische Schule - G
 
+Art. 41
+Gesundheit der Schülerinnen und Schüler
+1
+Die Eltern sorgen in Zusammenarbeit mit der Schule und den Partnern der
+Gesundheit in der Schule für die Gesundheit der Schülerinnen und Schüler.
+Wichtige Themen zur Prävention von Risikoverhalten und zur Gesundheitsförderung werden auf der Grundlage eines allgemeinen Konzepts behandelt,
+das die Direktion zusammen mit der Direktion, die für die Gesundheitsförderung und Prävention zuständig ist 2), entwickelt.
+2
 Die Schülerinnen und Schüler werden regelmässig ärztlich und zahnärztlich
 untersucht. Die Gemeinden sind entsprechend den Weisungen und unter der
 Aufsicht der für die Gesundheitsförderung und Prävention zuständigen Direktion für die Organisation und Durchführung dieser Kontrollen verantwortlich.
@@ -644,8 +653,6 @@ Schülern an den Schulen eine gesunde Ernährung angeboten wird, indem sie
 insbesondere darauf verzichten, ihnen übermässig gezuckerte Getränke und
 Lebensmittel zur Verfügung zu stellen. Der Zuckergehalt der vorverpackten
 Lebensmittel wird klar verständlich angezeigt.
-2
-
 Art. 42
 Schutz der Privatsphäre
 1
@@ -661,18 +668,22 @@ Schüler ist nur erlaubt, wenn damit ihr schulischer Werdegang verfolgt werden k
 Der Staatsrat erlässt Bestimmungen über den Inhalt der Datenbanken und
 Dateien und regelt die Zugangsmodalitäten und die Datenübermittlung sowie
 die Archivierung oder Vernichtung der Daten.
-3
-Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der Plattform Fri-Pers, und zur Übermittlung der
-Daten ans Bundesamt für Statistik verwendet werden.
-4
-Die Personendaten können über ein Abrufverfahren nach Artikel 10 Abs. 2
-des Gesetzes vom 25. November 1994 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
+2)
+
+Heute: Direktion für Gesundheit und Soziales.
 
 14
 
 411.0.1
 
 Obligatorische Schule - G
+
+Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der Plattform Fri-Pers, und zur Übermittlung der
+Daten ans Bundesamt für Statistik verwendet werden.
+4
+Die Personendaten können über ein Abrufverfahren nach Artikel 10 Abs. 2
+des Gesetzes vom 25. November 1994 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
+3
 
 5 Lehrerinnen und Lehrer
 Art. 44
@@ -711,7 +722,6 @@ Bei der Anstellung erhält die Lehrerin oder der Lehrer eine Unterrichtsberechti
 2
 Die Unterrichtsberechtigung endet mit dem Ablauf des Vertrags oder mit
 ihrem Entzug, unabhängig davon, welche Behörde die Massnahme ausgesprochen hat.
-
 15
 
 411.0.1
@@ -1570,6 +1580,9 @@ Beschluss
 15.09.2020
 15.12.2020
 19.05.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Berührtes Element
 Erlass
@@ -1615,6 +1628,9 @@ Art. 105 Abs. 1, a)
 Anhang 1
 Art. 37 Abs. 4
 Art. 42 Abs. 1
+Abschnitt 1a
+Art. 17 Abs. 2a
+Art. 17a
 
 Änderungstyp
 Grunderlass
@@ -1660,6 +1676,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 33
 
@@ -1707,6 +1726,9 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.08.2021
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2014_068
@@ -1752,6 +1774,9 @@ Quelle (ASF seit 2002)
 2020_118
 2020_190
 2021_051
+2021_147
+2021_147
+2021_147
 
 411.0.1
 
@@ -1767,6 +1792,9 @@ Art. 10 Abs. 6
 Art. 12
 Art. 12 Abs. 2
 Art. 16 Abs. 2
+Abschnitt 1a
+Art. 17 Abs. 2a
+Art. 17a
 Art. 18
 Art. 22 Abs. 2
 Art. 23 Abs. 2
@@ -1812,6 +1840,9 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1857,6 +1888,9 @@ Beschluss
 13.03.2015
 15.09.2020
 27.03.2019
+05.11.2021
+05.11.2021
+05.11.2021
 09.09.2014
 27.03.2019
 17.11.2017
@@ -1904,6 +1938,9 @@ Inkrafttreten
 01.08.2015
 01.01.2021
 01.08.2019
+01.01.2023
+01.01.2023
+01.01.2023
 01.08.2016
 01.01.2020
 01.07.2018
@@ -1949,6 +1986,9 @@ Quelle (ASF seit 2002)
 2014_068a
 2020_118
 2019_020
+2021_147
+2021_147
+2021_147
 2014_068
 2019_020
 2017_102
