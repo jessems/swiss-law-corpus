@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222666/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2022
+Dernières modifications au 1er janvier 2023
 
 Loi sur le revenu déterminant
 unifié
@@ -45,7 +45,7 @@ c) la hiérarchie des prestations sociales sous condition de ressources.
 équitable, qui simplifie l’accès aux prestations sociales cantonales, allège les procédures et renforce l’efficacité
 ainsi que l’efficience dans la délivrance des prestations au public.(11)
 3 Elle a également pour but de renforcer l’entraide administrative afin de prévenir les versements indus de
-prestations sociales cantonales et de faciliter les procédures de recouvrement. (9)
+prestations sociales cantonales et de faciliter les procédures de recouvrement.(9)
 Art. 2(7)
 Champ d’application
 1 La présente loi s’applique à toutes les prestations sociales sous condition de ressources qui font l’objet de
@@ -108,7 +108,7 @@ f) les prestations provenant de la prévoyance au sens de l’article 25 LIPP, �
 impotent et de la contribution d’assistance au sens des dispositions de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946, et de la loi fédérale sur l’assurance-invalidité, du 19 juin
 1959;(7)
 g) les autres revenus acquis au sens de l'article 26 LIPP;(1)
-h) les autres prestations sociales non comprises dans l’article 13 de la présente loi; (7)
+h) les autres prestations sociales non comprises dans l’article 13 de la présente loi;(7)
 i) les versements provenant de capitaux privés susceptibles de rachat, sous réserve de l'article 22, alinéa 1,
 lettre a, LIPP, au sens de l'article 27, lettre b, LIPP;(1)
 j) les prestations en capital versées par l'employeur ou par une institution de prévoyance professionnelle, à
@@ -120,10 +120,10 @@ articles 8, alinéa 2, et 27, lettre d, LIPP;(1)
 l) (7)
 m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille
 au sens de l'article 27, lettre f, LIPP;(1)
-n) les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction
-pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil, au
-sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre
-m, LIPP;(6)
+n) les prestations de l'assurance militaire, de même que la solde du service militaire et l'indemnité de fonction
+pour service de protection civile, ainsi que l'argent de poche des personnes astreintes au service civil, au
+sens de l'article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l'article 27, lettre
+o, LIPP;(12)
 o) les versements pour tort moral au sens de l'article 27, lettre h, LIPP;(1)
 p) (7)
 q) le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j,
@@ -134,7 +134,7 @@ s) les petites rémunérations provenant d’une activité lucrative salariée f
 prévue aux articles 2 et 3 de la loi fédérale concernant des mesures en matière de lutte contre le travail au
 noir, du 17 juin 2005, au sens de l’article 44 LIPP.(1)
 2 Le Conseil d'Etat définit par règlement les revenus pour lesquels un coefficient ou un forfait est pris en compte
-dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié. (8)
+dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié.(8)
 Art. 5
 Déductions sur le revenu prises en compte
 1 Les déductions suivantes sont prises en compte dans le calcul du socle du revenu déterminant unifié :(7)
@@ -153,7 +153,7 @@ perfectionnement à des fins professionnelles, frais de reconversion compris, au
 l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP
 pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des
 intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une
-société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale; (8)
+société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;(8)
 e) les frais de garde des enfants au sens de l'article 35 LIPP;(1)
 f) la pension alimentaire et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé
 judiciairement ou de fait, ainsi que les contributions d’entretien versées au partenaire ou ex-partenaire
@@ -163,7 +163,7 @@ g) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP; (7
 h) les frais médicaux et dentaires à charge, pour la part qui dépasse 5% du revenu net calculé selon les
 articles 4 et 5, alinéa 1, lettres a à g, de la présente loi.(8)
 2 Le Conseil d'Etat définit par règlement les déductions pour lesquelles un coefficient ou un forfait est pris en
-compte dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié.(8)
+compte dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié. (8)
 Art. 6
 Fortune prise en compte
 Le socle du revenu déterminant unifié comprend les éléments de fortune immobilière et mobilière suivants (art.
@@ -466,6 +466,7 @@ n.t. : 3/2
 13/1b 1°
 11. n. : 2/2d, (d. : 13G-13I >> 13H-13J) 13G;
 n.t. : 1/2
+12. n.t. : 4/1n
 
 Date
 d'adoption
@@ -512,5 +513,9 @@ vigueur
 19.05.2022
 
 01.11.2022
+
+02.09.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 7
