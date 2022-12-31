@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220601-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausweise für Schweizer Staatsangehörige
 
 (Ausweisverordnung, VAwG)
 
-vom 20. September 2002 (Stand am 1. Juni 2022)
+vom 20. September 2002 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -743,8 +743,8 @@ A = Abfrage; E = Eingabe und Abfrage
 | Datum der Ausstellung, Bst. k | E | A | E | E | A | A | A | E | E | A | A | E |
 | Datum Gültigkeitsablauf, Bst. l | E | A | E | E | A | A | A | E | E | A | A | E |
 | Ausweisnummer, Bst. m | E | A | E | E | A | A | A | E | E | A | A | E |
-| Ausweisart, Bst. m | E | A | E | E | A | A | A | E | E | A | A |  |
 | <sup>1</sup> Nur Vergleich, keine Anzeige auf dem Bildschirm und kein Datenexport möglich. |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ausweisart, Bst. m | E | A | E | E | A | A | A | E | E | A | A |  |
 | Maschinenlesbare Zone,<br>Art. 2 Abs. 2 AwG | E | A | E | E | A | A | A | E | E | A | A | E |
 | Einschränkung Geltungsbereich, Abs. 3 | E | A | E | E | A | A | A | E | E | A | A |  |
 | Von der Antragstellerin / vom Antragsteller verlangte Eintragungen, Abs. 4 | E | A | E | E | A | A | A | E | E | A | A |  |
@@ -776,7 +776,7 @@ A = Abfrage; E = Eingabe und Abfrage
 | Namen und Vornamen der Eltern, <br>Bst. d | E | A | E | E | A | A | A | E | E | A | A |  |
 | AHV-Versichertennummer | A |  |  |  |  |  |  |  |  |  |  |  |
 | Datum der Erst- und der <br>Neuausstellung, Bst. e | E | A | E | E | A | A | A | E | E | A | A |  |
-| Änderungen der im Ausweis<br>aufgeführten Daten | E | A | E | E | A | A | A | E | E | A | A |  |
+| Änderungen der im Ausweis <br>aufgeführten Daten | E | A | E | E | A | A | A | E | E | A | A |  |
 | Einträge über Schriftensperre, Bst. f | E |  | E | E | A |  |  | E | A |  |  |  |
 | Ausweishinterlegung | E | A | E | E | A | A | A | E | A | A | A |  |
 | Verweigerung | E | A | E | E | A |  |  | E | A |  |  |  |
@@ -790,29 +790,18 @@ A = Abfrage; E = Eingabe und Abfrage
 
 Abkürzungen:
 
-Fedpol Aw: Bundesamt für Polizei, Sektion Ausweisschriften <br>(zuständige Stelle des Bundes, Art. 12 Abs. 1 Bst. a AwG)
-
-Fedpol Pol: Bundesamt für Polizei als zuständige Polizeistelle des Bundes <br>(Art. 12 Abs. 2 Bst. d und f AwG sowie Art. 12 Abs. 3 AwG)
-
-EDA Ext AsB: EDA-externe ausstellende Behörde für Ausweise, provisorische Pässe und biometrische Pässe <br>(Art. 12 Abs. 1 Bst. b AwG) = Auslandsvertretung
-
-EDA Int AsB: EDA-interne ausstellende Behörde für biometrische Diplomaten- und Dienstpässe und provisorische Pässe <br>(Art. 12 Abs. 1 Bst. b AwG)
-
-EDA Int Red: EDA-interne Behörde zur Ausstellung von <br>Reiseersatzdokumenten
-
-GWK: Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)
-
-NDB: Nachrichtendienst des Bundes (Art. 12 Abs. 2 Bst. g AwG)
-
-Kant. AsB: kantonale ausstellende Behörde (Art. 12 Abs. 1 Bst. b AwG)
-
-Kant. PPS: kantonale ausstellende Behörde für provisorische Pässe <br>(Art. 12 Abs. 1 Bst. b AwG)
-
-Pol St ID-Abkl: von den Kantonen bezeichnete Polizeistellen <br>zur Identitätsabklärung (Art. 12 Abs. 2 Bst. d AwG)
-
-Pol St Verlust: von den Kantonen bezeichnete Polizeistellen zur Aufnahme <br>von Verlustmeldungen (Art. 12 Abs. 2 Bst. e AwG)
-
-Asf St: Ausfertigungsstelle für ordentliche Ausweise <br>(Art. 12 Abs. 1 Bst. c AwG)
+- Fedpol Aw: Bundesamt für Polizei, Sektion Ausweisschriften (zuständige Stelle des Bundes, Art. 12 Abs. 1 Bst. a AwG)
+- Fedpol Pol: Bundesamt für Polizei als zuständige Polizeistelle des Bundes und als zuständige Stelle für den Vollzug des Vorläuferstoffgesetzes vom 25. September 2020[^87] (Art. 12 Abs. 2 Bst. a, d und f und Abs. 3 AwG)
+- EDA Ext AsB: EDA-externe ausstellende Behörde für Ausweise, provisorische Pässe und biometrische Pässe (Art. 12 Abs. 1 Bst. b AwG) = Auslandsvertretung
+- EDA Int AsB: EDA-interne ausstellende Behörde für biometrische Diplomaten- und Dienstpässe und provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)
+- EDA Int Red: EDA-interne Behörde zur Ausstellung von Reiseersatzdokumenten
+- GWK: Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)
+- NDB: Nachrichtendienst des Bundes (Art. 12 Abs. 2 Bst. g AwG)
+- Kant. AsB: kantonale ausstellende Behörde (Art. 12 Abs. 1 Bst. b AwG)
+- Kant. PPS: kantonale ausstellende Behörde für provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)
+- Pol St ID-Abkl: von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung (Art. 12 Abs. 2 Bst. d AwG)
+- Pol St Verlust: von den Kantonen bezeichnete Polizeistellen zur Aufnahme von Verlustmeldungen (Art. 12 Abs. 2 Bst. e AwG)
+- Asf St: Ausfertigungsstelle für ordentliche Ausweise (Art. 12 Abs. 1 Bst. c AwG)
 
 Anhang 2
 
@@ -951,3 +940,4 @@ Anhang 3
 [^84]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
 [^85]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
 [^86]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
+[^87]: SR 941.42
