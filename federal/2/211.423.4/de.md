@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Pfandbriefgesetz vom 25. Juni 1930 (PfG)"
 short: "PfG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20150101/de/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20150101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20230101/de/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Pfandbriefgesetz
 
-(PfG)**[^1]**
+(PfG)[^1]
 
-vom 25. Juni 1930 (Stand am 1. Januar 2015)
+vom 25. Juni 1930 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -348,27 +348,39 @@ Der Bundesrat bestimmt, in welcher Form die jährlichen Bilanzen und Gewinn- und
 
 Die Artikel 33–35 und 37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^24] finden keine Anwendung.
 
-## VI. Aushändigung der Deckungswerte
+## VI. Prüfung und Verwaltung der Deckung
 
 ###### Art. 40[^25]
 
-<sup>1</sup> Die FINMA kann die Aushändigung der Deckungswerte anordnen, wenn eine Pfandbriefzentrale oder ein Mitglied, das einer Pfandbriefzentrale Darlehen schuldet, wiederholt Vorschriften schwer verletzt oder das Vertrauen in sie ernsthaft beeinträchtigt ist.
+<sup>1</sup> Wenn eine Pfandbriefzentrale oder ein Mitglied, das einer Pfandbriefzentrale Darlehen schuldet, gesetzliche Vorschriften, namentlich Eigenmittelvorschriften, verletzt oder das Vertrauen in sie ernsthaft beeinträchtigt ist, kann die FINMA einen Untersuchungsbeauftragten einsetzen und die Aushändigung der Deckungswerte anordnen.
 
-<sup>2</sup> Bis zur Wiederherstellung des ordnungsgemässen Zustands kann sie einen Untersuchungsbeauftragten mit der Verwaltung der Deckungswerte auf Kosten der Pfandbriefzentrale oder des Mitglieds beauftragen.
+<sup>2</sup> Die FINMA kann den Untersuchungsbeauftragten mit der Prüfung und Verwaltung der Deckung auf Kosten der Pfandbriefzentrale oder des Mitglieds beauftragen.
 
-## VII. Entzug der Ermächtigung<sup>[^26]</sup>
+## VIa. Separierung von Darlehen und Deckung
 
-###### Art. 41[^27]
+###### Art. 40a[^26]
 
-Widersetzt sich eine Pfandbriefzentrale wiederholt den von der Aufsichtsbehörde angeordneten Massnahmen, so kann die FINMA[^28] dem Bundesrat beantragen, ihr die Ermächtigung zur Pfandbriefausgabe zu entziehen.
+<sup>1</sup> Wird über ein Mitglied der Konkurs eröffnet, so ordnet die FINMA die Separierung der Darlehen und der Deckung, einschliesslich der eingehenden Zinsen und Rückzahlungen, an. Die Darlehen werden durch die Konkurseröffnung nicht fällig.
+
+<sup>2</sup> Die FINMA setzt zur Verwaltung der Darlehen und der Deckung einen Beauftragten ein. Dieser trifft alle Massnahmen, die erforderlich sind, um die vollständige und fristgerechte Erfüllung der Pflichten aus den Darlehen, einschliesslich Zins- und Rückzahlungen, zu gewährleisten.
+
+<sup>3</sup> Die FINMA kann die ganze oder teilweise Übertragung von Darlehen und der Deckung genehmigen.
+
+<sup>4</sup> Nach der Rückzahlung oder Übertragung der Darlehen hat der Beauftragte darüber abzurechnen, wie weit die Deckung beansprucht wurde.
+
+## VII. Entzug der Ermächtigung<sup>[^27]</sup>
+
+###### Art. 41[^28]
+
+Widersetzt sich eine Pfandbriefzentrale wiederholt den von der Aufsichtsbehörde angeordneten Massnahmen, so kann die FINMA[^29] dem Bundesrat beantragen, ihr die Ermächtigung zur Pfandbriefausgabe zu entziehen.
 
 ## VIII. Anwendung der Bestimmun-<br>gen über die Bankinsolvenz
 
-###### Art. 42[^29]
+###### Art. 42[^30]
 
-Die Artikel 25–37*g* des Bankengesetzes vom 8. November 1934[^30] gelten sinngemäss.
+Die Artikel 25–37*g* des Bankengesetzes vom 8. November 1934[^31] gelten sinngemäss.
 
-###### Art. 43[^31]
+###### Art. 43[^32]
 
 # Abschnitt VII: Verantwortlichkeits- und Strafbestimmungen
 
@@ -382,16 +394,16 @@ Wer diesem Gesetze oder der Vollziehungsverordnung zuwiderhandelt, haftet den Pf
 
 ### a. Übertretungen
 
-###### Art. 45[^32]
+###### Art. 45[^33]
 
 - 1. Wer als Pfandbriefe bezeichnete Schuldverschreibungen ausgibt, ohne dazu die Ermächtigung zu haben,
 - wer Pfandbriefe ausgibt oder Darlehen bezieht, trotzdem er weiss, dass deren Deckung unvollständig ist oder fehlt,
-- wird, sofern nicht nach dem Schweizerischen Strafgesetzbuch eine schwerere Strafe verwirkt ist, mit Busse bis zu 50 000 Franken bestraft.[^33]
+- wird, sofern nicht nach dem Schweizerischen Strafgesetzbuch eine schwerere Strafe verwirkt ist, mit Busse bis zu 50 000 Franken bestraft.[^34]
 - 2. Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 30 000 Franken.
 
 ### b. Ordnungswidrigkeiten
 
-###### Art. 46[^34]
+###### Art. 46[^35]
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig
 
@@ -400,17 +412,17 @@ Wer diesem Gesetze oder der Vollziehungsverordnung zuwiderhandelt, haftet den Pf
 - c. die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
 - [tab] wird mit Ordnungsbusse bis zu 5000 Franken bestraft.
 
-<sup>2</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe *c* bleibt die Strafverfolgung nach Artikel 285 des Schweizerischen Strafgesetzbuches[^35] vorbehalten.
+<sup>2</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe *c* bleibt die Strafverfolgung nach Artikel 285 des Schweizerischen Strafgesetzbuches[^36] vorbehalten.
 
-###### Art. 47[^36]
+###### Art. 47[^37]
 
-###### Art. 48–49[^37]
+###### Art. 48–49[^38]
 
 # Abschnitt VIII: Übergangs- und Schlussbestimmungen
 
 ## I. …
 
-###### Art. 50[^38]
+###### Art. 50[^39]
 
 ## II. Pfandbriefe kantonalen Rechtes
 
@@ -424,9 +436,9 @@ Von diesem Gesetz werden nicht berührt die vor seinem Inkrafttreten auf Grund k
 
 <sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes sind die Artikel 916–918 des Schweizerischen Zivilgesetzbuches[^39] aufgehoben. …[^40]
+<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes sind die Artikel 916–918 des Schweizerischen Zivilgesetzbuches[^40] aufgehoben. …[^41]
 
-Datum des Inkrafttretens: 1. Februar 1931[^41]
+Datum des Inkrafttretens: 1. Februar 1931[^42]
 
 [^1]: Fassung des Tit. gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1876; BBl 1981 III 197).
 [^2]: [BS 1 3]
@@ -452,20 +464,21 @@ Datum des Inkrafttretens: 1. Februar 1931[^41]
 [^22]: Eingefügt durch Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 [^23]: Fassung gemäss Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 [^24]: SR SR 956.1
-[^25]: Fassung gemäss Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^26]: Fassung gemäss Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^27]: Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1876; BBl 1981 III 197).
-[^28]: Ausdruck gemäss Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^30]: SR 952.0
-[^31]: Aufgehoben durch Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^32]: Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^33]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^34]: Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^35]: SR 311.0
-[^36]: Aufgehoben durch Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^37]: Aufgehoben durch Ziff. 3 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^38]: Aufgehoben durch Anhang Ziff. 5 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^39]: SR 210
-[^40]: Zweiter Satz aufgehoben durch Ziff. I des BG vom 5. Okt. 1967, mit Wirkung seit 15. Febr. 1968 (AS 1968 209; BBl 1967 I 625).
-[^41]: BRB vom 23. Jan. 1931 (AS 47 120).
+[^25]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^26]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^27]: Fassung gemäss Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^28]: Fassung gemäss Ziff. I des BG vom 19. März 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1876; BBl 1981 III 197).
+[^29]: Ausdruck gemäss Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^30]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^31]: SR 952.0
+[^32]: Aufgehoben durch Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^33]: Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^34]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^35]: Fassung gemäss Ziff. 3 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^36]: SR 311.0
+[^37]: Aufgehoben durch Anhang Ziff. 6 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^38]: Aufgehoben durch Ziff. 3 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^39]: Aufgehoben durch Anhang Ziff. 5 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^40]: SR 210
+[^41]: Zweiter Satz aufgehoben durch Ziff. I des BG vom 5. Okt. 1967, mit Wirkung seit 15. Febr. 1968 (AS 1968 209; BBl 1967 I 625).
+[^42]: BRB vom 23. Jan. 1931 (AS 47 120).
