@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "611"
 title: "Loi sur les finances cantonales"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49384/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 611
 
 Loi
-sur les finances cantonales
+sur les finances cantonales (LFin)13)
 du 18 octobre 2000
 
 Le Parlement de la République et Canton du Jura,
@@ -920,9 +920,9 @@ Gouvernement en matière de dépenses nouvelles.
 2 L'autorisation préalable du Gouvernement n'est pas nécessaire lorsque
 
 le dépassement de crédit se rapporte à une dépense absolument liée.
-3 L'ensemble
+3
 
-des dépassements de crédits est présenté au Parlement
+L'ensemble des dépassements de crédits est présenté au Parlement
 avec le compte d'Etat.
 SECTION 6 : Engagement de la dépense
 Principe
@@ -956,8 +956,10 @@ financière
 
 Art. 61a6) 1 L'autorité compétente vérifie, avant tout versement total ou
 partiel, l'existence de dettes en faveur de l'Etat dues par le bénéficiaire
-d'une prestation pécuniaire. Le cas échéant, elle peut compenser le
-versement de celle-ci avec lesdites dettes.
+d'une prestation pécuniaire. A cette fin, elle obtient les informations
+nécessaires auprès d'autres unités administratives, y compris auprès des
+autorités fiscales. Le cas échéant, l'autorité compétente peut compenser
+le versement de la prestation pécuniaire avec lesdites dettes.14)
 2 La compensation doit respecter notamment les conditions des articles
 
 120 et suivants du Code des obligations7) et les règles particulières en
@@ -965,7 +967,17 @@ cas de poursuite pour dettes et faillites.
 3 L'autorité compétente informe sans délai le bénéficiaire concerné par la
 
 compensation et, si nécessaire, rend une décision.
+Echange de
+données
+concernant le
+paiement
+
+Art. 61b15) L’unité administrative chargée de procéder à la vérification, au
+paiement ou à la comptabilisation de factures pour le compte d’une autre
+unité a accès aux données, y compris celles sensibles, nécessaires à la
+facturation.
 CHAPITRE VII : Autorités et compétences de gestion financière
+
 Renvoi
 
 Art. 62 Les compétences du peuple, du Parlement et du Gouvernement
@@ -992,6 +1004,9 @@ Art. 64 1 Le Gouvernement :
 a) en coordination avec le programme de législature, élabore le plan
 financier, la planification des investissements, les projets de budgets
 et de crédits ainsi que les comptes;
+18
+
+611
 b) arrête la politique en matière de placements et d'emprunts;
 c) met en place le contrôle de gestion, de manière progressive;
 d) décide du changement d'affectation de biens du patrimoine
@@ -999,10 +1014,6 @@ administratif, pour autant que cette décision ne provoque pas de
 dépenses;
 e) décide du transfert au patrimoine financier des biens du patrimoine
 administratif qui ne sont plus utilisés à des fins d'intérêt public;
-
-18
-
-611
 f) réalise les transactions immobilières relevant du patrimoine financier;
 g) autorise l'utilisation anticipée des crédits supplémentaires urgents
 conformément à l'article 57, alinéas 3 et 4, et les dépassements de
@@ -1036,7 +1047,6 @@ h)
 i)
 j)4)
 k)
-l)
 
 prépare le plan financier, la planification des investissements, le
 budget et les comptes;
@@ -1056,6 +1066,12 @@ conduit les procès relatifs à des intérêts pécuniaires lorsqu'un autre
 organe ne les conduit pas;
 assure la surveillance directe des activités de gestion financière dans
 le cadre de ses compétences spécifiques;
+
+19
+
+611
+l)
+
 est habilité à conclure des contrats d'échanges (swaps) de taux
 d'intérêts dans la gestion des échéances de taux sur les opérations
 d'emprunts; l'utilisation d'autres instruments dérivés doit
@@ -1066,10 +1082,6 @@ indique les buts, les risques et la finalité de l'opération.
 
 Le Département des Finances peut déléguer certaines de ses
 attributions à la Trésorerie générale ou à un autre service.4)
-19
-
-611
-
 Départements et
 services
 
@@ -1103,7 +1115,12 @@ surveillance sur l'administration et les tribunaux.
 2 Il exerce la surveillance du chef du Contrôle des finances.
 3 Il peut confier des mandats particuliers à sa commission de gestion et
 
-des finances et au Contrôle des finances.
+des finances et au Contrôle des finances
+
+20
+
+611
+
 4
 
 La commission de gestion et des finances a accès à toutes les
@@ -1116,10 +1133,6 @@ Art. 68 1 Le Gouvernement surveille les activités de gestion financière
 déployées par les départements et les services; il dispose des moyens
 découlant de son pouvoir de direction de l'administration.
 2 Il peut confier des mandats particuliers au Contrôle des finances.
-
-20
-
-611
 
 Département des
 Finances
@@ -1155,6 +1168,11 @@ les principes généraux en matière de révision.
 2 Il vérifie la conformité de la gestion financière et administrative sous les
 
 angles juridique, comptable, économique et informatique.
+
+21
+
+611
+
 Réquisition
 
 Art. 72 Le Contrôle des finances exerce ses activités :
@@ -1172,16 +1190,12 @@ de dispositions légales particulières :
 a) aux départements, aux subdivisions de l'administration et aux
 tribunaux;
 b) aux établissements cantonaux autonomes et non autonomes;
-
-21
-
-611
-
 c) aux collectivités, établissements et organisations, indépendamment de
 leur statut juridique, qui se voient confier l'exécution de tâches
 publiques par l'Etat;
 d) aux bénéficiaires de subventions ou d'une participation financière de
 l'Etat.
+
 Attributions
 
 Art. 74 1 Le Contrôle des finances :
@@ -1206,7 +1220,14 @@ l) participe à l'élaboration des prescriptions touchant la gestion
 financière;
 m) contrôle l'efficacité des offices de révision propres à certains
 organismes et coordonne les activités de contrôle.
-2 Le Contrôle des finances ne peut, en règle générale, être chargé de
+
+22
+
+611
+
+2 Le Contrôle des finances ne peut, en règle générale, être
+
+chargé de
 
 missions qui incombent à l'administration.
 3 Le Contrôle des finances a tous pouvoirs d'investigation, y compris en
@@ -1220,11 +1241,6 @@ communiquées au Contrôle des finances, par écrit et sans délai. La
 Chancellerie transmet les décisions du Parlement et du Gouvernement.
 Les départements et les services transmettent directement leurs
 décisions.
-
-22
-
-611
-
 2 Les organes soumis à surveillance remettent au Contrôle des finances,
 
 sur demande et nonobstant l'obligation de garder le secret, tout
@@ -1256,6 +1272,10 @@ propositions et discute notamment des mesures correctives déjà prises
 ou à prendre.
 3 Le rapport indique la voie de recours.
 
+23
+
+611
+
 Notification du
 rapport
 
@@ -1272,11 +1292,6 @@ président du Gouvernement et au chef du Département des Finances.
 
 Le rapport de mandat est transmis conformément aux exigences du
 mandant.
-
-23
-
-611
-
 Suite à donner
 au rapport
 
@@ -1309,6 +1324,11 @@ des dépenses effectuées indûment.
 
 diffusion figurent dans le rapport d'activité annuel du Contrôle des
 finances.
+
+24
+
+611
+
 Recours
 
 Art. 79 1 L'organe contrôlé peut contester les recommandations et les
@@ -1320,10 +1340,6 @@ Le délai de recours est de 30 jours. Le recours indique les
 recommandations et les propositions contestées ainsi que les motifs de
 recours.
 3 Le Gouvernement se prononce en dernier lieu.
-
-24
-
-611
 
 Relations de
 service
@@ -1362,6 +1378,11 @@ biens à une unité administrative et prévoir la transmission et l'échange
 des données nécessaire à l'accomplissement de ces tâches, y compris
 les données sensibles, telles que celles relatives à des condamnations
 pénales ou à l'octroi de l'aide sociale.10)
+
+25
+
+611
+
 2 Il gère l'introduction progressive du contrôle de gestion et des tableaux
 
 de bord, selon les priorités qu'il a fixées et les ressources dont il dispose.
@@ -1378,11 +1399,7 @@ vigueur
 
 Art. 84 1 La présente loi est soumise au référendum facultatif.
 
-25
-
-611
-
-2 Le Gouvernement en fixe l'entrée en vigueur 2).
+2 Le Gouvernement en fixe l'entrée en vigueur2).
 
 Delémont, le 18 octobre 2000
 
@@ -1390,7 +1407,6 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
-
 1)
 
 RSJU 101
@@ -1398,11 +1414,11 @@ RSJU 101
 3) Nouvelle teneur selon le ch. XX de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
 2010
-4) Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
+4) Nouvelle teneur selon le ch. I de la loi du 1 er septembre 2010, en vigueur depuis le
 1er janvier 2011
-5) Abrogé par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier
+5) Abrogé par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1 er janvier
 2011
-6) Introduit par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1 er janvier
+6) Introduit par le ch. I de la loi du 1 er septembre 2010, en vigueur depuis le 1 er janvier
 2011
 7) RS 220
 8) Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1 er août
@@ -1413,6 +1429,11 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 11) Introduit par le ch. I de la loi du 22 juin 2016, en vigueur depuis le 1 er janvier 2017
 12) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er janvier
 2018
+13) Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+1er janvier 2023
+14) Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+1er janvier 2023
+15) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er janvier 2023
 2)
 
 26
