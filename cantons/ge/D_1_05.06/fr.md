@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 1 05.06"
 title: "Règlement sur la planification et la gestion financière des investissements"
 lang: "fr"
-version: "2020-12-16"
-source: "https://www.lexfind.ch/tolv/218352/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31742"
 format: "pdf"
 ---
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 16 décembre 2020
+Dernières modifications au 1er janvier 2023
 
 Règlement sur la planification et
 la gestion financière des
@@ -79,7 +79,7 @@ Art. 6
 Budget d'investissement
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 1 Le budget d'investissement est constitué par le compte d'investissement prévisionnel.
 2 Il présente :
 
@@ -143,7 +143,7 @@ qui présentent un caractère transversal.
 membres de la fonction publique.
 Source SILGENEVE PUBLIC, 2
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 3 Le Conseil d'Etat édicte des règles de gouvernance et de fonctionnement communes aux commissions.
 4 Les commissions établissent des critères de sélection harmonisés entre les différentes commissions, figurant
 
@@ -218,20 +218,20 @@ b) crédits de construction ou d'équipement;
 c) subventions d'investissement en vue de la construction ou l'acquisition d'actifs par des tiers;
 Source SILGENEVE PUBLIC, 3
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 d) des crédits autorisant des projets de rénovation ou transformation d'actifs existants qui ne répondent pas
 aux critères fixés pour l'admissibilité des crédits de renouvellement;
 e) une combinaison des lettres b, c ou d.
 2 Les crédits d'équipement portent également sur le développement et la conception de systèmes d'information.
-Art. 20
-Etudes de faisabilité préalables
-En fonction de l'importance ou de la complexité du projet, celui-ci peut faire l'objet d'études préalables de
-faisabilité. Ces études ne sont pas activables et sont imputables au compte de fonctionnement.
+Art. 20(6) Etudes d'opportunité ou de faisabilité préalables
+En fonction de l'importance ou de la complexité du projet, celui-ci peut faire l'objet d'études d'opportunité ou de
+faisabilité préalables. Tant que l'intention d'achever l'actif n'est pas démontrée et qu'il n'est pas possible
+d'évaluer le coût de l'actif de façon fiable, les études sont comptabilisées au compte de fonctionnement.
 Art. 21
 Crédits d'étude
 1 L'octroi d'un crédit d'étude préalablement à toute demande de crédit de construction de bâtiments et
 d'infrastructures de génie civil est obligatoire.
-2 Le crédit d'étude couvre les études nécessaires jusqu'au dépôt de l'autorisation de construire, à savoir l'avantprojet et le projet définitif.
+2 Le crédit d'étude couvre les études nécessaires jusqu'au dépôt de l'autorisation de construire. (6)
 3 Les crédits d'étude sont activables au compte d'investissement lorsque l'investissement est réalisé.
 4 Les études détaillées effectuées dans le cadre du développement et de la conception de systèmes
 d'information peuvent faire l'objet d'un crédit d'étude.
@@ -274,7 +274,7 @@ Les crédits de renouvellement transversaux comprennent :
 a) le crédit de renouvellement transversal géré par l’office cantonal des bâtiments (2);
 b) le crédit de renouvellement transversal géré par l’office cantonal des systèmes d'information et du
 numérique(2);
-c) le crédit de renouvellement transversal géré par l’office cantonal du génie civil (2).
+c) le crédit de renouvellement transversal géré par l’office cantonal du génie civil(2).
 Art. 24
 Structure des crédits de renouvellement transversaux
 1 Chaque crédit de renouvellement transversal comprend au minimum 3 enveloppes selon les critères suivants :
@@ -285,7 +285,7 @@ répondre à leurs besoins spécifiques. Le poids relatif de cette enveloppe est
 total;(3)
 Source SILGENEVE PUBLIC, 4
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 c) la troisième enveloppe concerne les travaux divers et imprévus qui n'ont pu être planifiés. Le poids relatif
 de cette enveloppe est limité à 10% du crédit total.
 2 Si des études, au sens de l'article 21, sont nécessaires, leurs coûts doivent être inclus dans chacune des
@@ -348,10 +348,9 @@ Art. 28
 Principes
 1 Un crédit d'investissement doit couvrir l'intégralité des coûts d'investissement du projet ou des projets
 concernés.
-
 Source SILGENEVE PUBLIC, 5
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 2 Les coûts du projet d'investissement incluent le coût du travail des collaborateurs de la fonction publique qui
 
 ont contribué directement aux projets d'investissement; ce coût doit figurer dans les crédits d'investissement.
@@ -414,7 +413,7 @@ décrites dans les articles 29D à 29H.
 Art. 29D(5) Présentation des crédits par enveloppe
 Source SILGENEVE PUBLIC, 6
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 1 Les crédits d'investissement sont regroupés par enveloppe en fonction de leur régime de propriété foncière
 
 (ci-après : domanialité) :
@@ -476,7 +475,7 @@ b) en fonction de la taille du projet d'investissement, un comité de pilotage e
 voté. Il est institué et coordonné par l'investisseur transversal concerné.
 Source SILGENEVE PUBLIC, 7
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 3 Lorsque le projet s'écarte de façon importante de
 
 l'objectif fixé par la loi, que ce soit qualitativement ou
@@ -511,10 +510,9 @@ d'investissement pour éviter une situation de dépassement du montant du crédi
 3 Lorsque celui-ci ne peut être évité, le potentiel de dépassement doit être estimé de manière précise le plus
 rapidement possible et être porté à la connaissance du Conseil d'Etat, afin que ce dernier dépose une demande
 de crédit supplémentaire.
-Art. 34
-Crédits supplémentaires
-Toute demande de crédit supplémentaire dépassant le seuil de matérialité relative à un crédit d'investissement,
-au sens de l'article 32 de la loi, doit être autorisée avant que la dépense ne puisse être engagée.
+Art. 34(6) Crédits supplémentaires
+Toute demande de crédit supplémentaire, au sens de l'article 32 de la loi, doit être autorisée avant que la
+dépense ne puisse être engagée.
 Art. 35
 Délais et procédure
 1 Les investisseurs sont responsables du suivi attentif, de l'évaluation et du contrôle des crédits qui sont alloués
@@ -546,7 +544,7 @@ c) il édicte les règles de fonctionnement et de gouvernance des commissions de
 leurs règlements internes;
 Source SILGENEVE PUBLIC, 8
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
 d) il se prononce sur les demandes de modification des cahiers des charges présentées par un utilisateur et
 tranche les éventuels différends y relatifs;
 e) il se prononce sur la réallocation des enveloppes au sens de l'article 24, alinéa 3.
@@ -583,7 +581,7 @@ En matière de crédits d'ouvrage transversaux et de crédits de renouvellement 
 de présélection exercent les compétences suivantes :
 a) elles émettent des préavis à l'intention du Conseil d'Etat relatifs à la prise en compte et à l'ordre de priorité
 des demandes d'investissement émanant des départements;
-b) elles communiquent lesdits préavis au département des finances et des ressources humaines (1).
+b) elles communiquent lesdits préavis au département des finances et des ressources humaines(1).
 
 Section 2
 
@@ -610,13 +608,13 @@ Phase d'identification des besoins
 1 Durant la phase d'évaluation de la demande d'investissement, les investisseurs transversaux ont la
 responsabilité :
 a) d'établir les évaluations techniques relatives aux demandes d'investissement des utilisateurs;
-b) d'effectuer les études préliminaires ou études préalables de faisabilité nécessaires, à la demande de
-l'utilisateur.
+
 Source SILGENEVE PUBLIC, 9
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
+b) d'effectuer les études préliminaires ou études préalables de faisabilité nécessaires, à la demande de
+l'utilisateur.
 2 Les utilisateurs ont la responsabilité :
-
 a) de la préparation des dossiers de demandes d'investissement, comprenant la justification du besoin;
 b) de la présentation de leurs demandes d'investissement à l'investisseur transversal ou à la commission de
 présélection compétente.
@@ -675,18 +673,14 @@ des finances et des ressources humaines (1) de défauts ou malfaçons constatés
 d'un actif, des modifications envisagées ou des transferts d'usage concernant un actif.
 
 Section 3
-Art. 46
 
 Compétences en matière de crédits d'ouvrage départementaux
-
-Investisseurs départementaux
-
 Source SILGENEVE PUBLIC, 10
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
-1 Lorsque
-
-la réalisation d'un projet d'investissement ne relève pas de la compétence d'un investisseur
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
+Art. 46
+Investisseurs départementaux
+1 Lorsque la réalisation d'un projet d'investissement ne relève pas de la compétence d'un investisseur
 transversal, l'utilisateur a qualité d'investisseur départemental.
 2 L'investisseur départemental est chargé de réaliser les projets dont il bénéficie et d'effectuer les vérifications
 nécessaires à la mise en service de l'actif. Il est également chargé des tâches énumérées aux articles suivants.
@@ -720,7 +714,7 @@ humaines(1) au sujet de tout élément susceptible de modifier le coût final ou
 f) du contrôle budgétaire et de gestion relatif au projet.
 Phase de mise en service de l'actif
 2 Lorsque l'actif est mis en service, les investisseurs départementaux ont la responsabilité d'informer leur
-direction financière ainsi que le département des finances et des ressources humaines (1) :
+direction financière ainsi que le département des finances et des ressources humaines(1) :
 a) de la date de mise en service de l'actif; ils ont également la responsabilité d’établir le projet de loi de
 bouclement du crédit;
 b) de défauts ou malfaçons constatés, des soupçons de dépréciation d'un actif, des modifications envisagées
@@ -748,12 +742,14 @@ a) de présenter leurs demandes d'investissement, en proposant un ordre de prior
 transversal dans l'enveloppe mise à leur disposition;
 b) de préparer les dossiers de demandes d'investissement, comprenant la justification du besoin.
 Art. 51
+
 Phase d'élaboration et d'adoption du projet de loi
-1 Durant la phase d'élaboration du projet de loi autorisant le crédit de renouvellement transversal, l'investisseur
-transversal a la responsabilité :
 Source SILGENEVE PUBLIC, 11
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
+1 Durant la phase d'élaboration du projet de loi autorisant le crédit de renouvellement transversal, l'investisseur
+
+transversal a la responsabilité :
 a) de vérifier l'aspect technique des cahiers des charges établis par les utilisateurs;
 b) de contrôler que les besoins définis entrent dans les critères de délimitation définis dans l'article 22;
 c) de rédiger le projet de loi d'investissement;
@@ -817,12 +813,11 @@ responsabilité :
 a) de présenter au Conseil d'Etat leurs demandes d'investissement, y compris les demandes des entités
 tierces, dans le cadre du processus annuel de planification financière;
 b) de proposer un ordre de priorité de leurs demandes d'investissement;
-c) de transmettre leurs demandes d'investissement au département des finances et des ressources
-humaines(1).
 Source SILGENEVE PUBLIC, 12
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
-
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
+c) de transmettre leurs demandes d'investissement au département des finances et des ressources
+humaines(1).
 Art. 55
 Phase d'élaboration et d'adoption du projet de loi
 Durant la phase d'élaboration du projet de loi autorisant le crédit de renouvellement, l'investisseur
@@ -888,8 +883,6 @@ investissements
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (11/1b, 22/2b, 23/b, 27/2a 2°, 27/2b phr.
-1, 27/2b 1°, 27/2c, 32, 38 (note), 38/1
-phr. 1, 39/d, 40/b, 41/3 phr. 1, 45/1g, ,
 
 Date
 d'adoption
@@ -904,10 +897,11 @@ vigueur
 04.09.2018
 
 04.09.2018
-
 Source SILGENEVE PUBLIC, 13
 
-rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements ...
+rsGE D 1 05.06: Règlement sur la planification et la gestion financière des investissements (RPGFI)
+1, 27/2b 1°, 27/2c, 32, 38 (note), 38/1
+phr. 1, 39/d, 40/b, 41/3 phr. 1, 45/1g, ,
 45/3a, 45/4, 47/b, 49/1e, 49/2 phr. 1,
 51/1e, 52/1h, 52/5, 54/c, 56/1e, 56/3b, 57
 phr. 1)
@@ -920,6 +914,7 @@ phr. 1)
 (57/b)
 5. n. : section 4 du chap. III, 29A, 29B, 29C,
 29D, 29E, 29F, 29G, 29H
+6. n.t. : 20, 21/2, 34
 
 15.11.2018
 
@@ -934,5 +929,9 @@ phr. 1)
 09.12.2020
 
 16.12.2020
+
+22.06.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 14
