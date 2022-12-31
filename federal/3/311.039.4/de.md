@@ -4,8 +4,8 @@ sr: "311.039.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/800"
 title: "Verordnung vom 18. November 2015 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Prostitution"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/800/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2015-800-20160101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/800/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-800-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen zur Verhütung von Straftaten <br>im Zusammenhang mit Prostitution
 
-vom 18. November 2015 (Stand am 1. Januar 2016)
+vom 18. November 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -93,7 +93,9 @@ Es werden keine Massnahmen unterstützt, die:
 
 ###### Art. 6 Höchstansatz
 
-Die Finanzhilfen betragen höchstens 50 Prozent der anrechenbaren Kosten der jeweiligen Massnahme. Anrechenbar sind jene Kosten, die unmittelbar mit der Vorbereitung, der Durchführung und der Evaluation der Massnahme zusammenhängen.
+<sup>1</sup> Die Finanzhilfen betragen höchstens 50 Prozent der anrechenbaren Kosten der jeweiligen Massnahme. Anrechenbar sind jene Kosten, die unmittelbar mit der Vorbereitung, der Durchführung und der Evaluation der Massnahme zusammenhängen.
+
+<sup>2</sup> Handelt es sich um eine Unterstützung von wiederkehrenden Massnahmen, so darf der Anteil der Finanzhilfe höchstens 25 Prozent der Kosten dieser wiederkehrenden Massnahmen betragen.[^3]
 
 ###### Art. 7 Bemessung
 
@@ -111,7 +113,7 @@ Fedpol kann die Finanzhilfen entsprechend dem Fortschritt der jeweiligen Massnah
 
 ###### Art. 9 Grundlage und Rechtsform
 
-<sup>1</sup> Das Verfahren für die Gewährung von Finanzhilfen richtet sich nach den Bestimmungen des SuG[^3].
+<sup>1</sup> Das Verfahren für die Gewährung von Finanzhilfen richtet sich nach den Bestimmungen des SuG[^4].
 
 <sup>2</sup>
 
@@ -133,7 +135,7 @@ In der Verfügung oder im Vertrag werden namentlich festgelegt:
 
 ###### Art. 10 Gesuche
 
-<sup>1</sup> Gesuche um Finanzhilfe sind bei fedpol bis zum 31. Juli des Vorjahres vor dem Beginn des geplanten Unterstützungszeitraums einzureichen.
+<sup>1</sup> Gesuche um Finanzhilfe für Massnahmen, deren Durchführung im folgenden Kalenderjahr geplant ist, sind fedpol bis zum 31. Juli einzureichen. Betragen die Gesamtkosten für ein Projekt weniger als 10 000 Franken, so kann das Gesuch jederzeit eingereicht werden.[^5]
 
 <sup>2</sup>
 
@@ -186,4 +188,6 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 [^1]: SR 311.0
 [^2]: SR 616.1
-[^3]: SR 616.1
+[^3]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 773).
+[^4]: SR 616.1
+[^5]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 773).
