@@ -4,8 +4,8 @@ sr: "0.232.145.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1275_1275_1275"
 title: "Ausführungsordnung vom 28. April 1977 zum Budapester Vertrag über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2002-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1275_1275_1275/20021002/de/xml/fedlex-data-admin-ch-eli-cc-1981-1275_1275_1275-20021002-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1275_1275_1275/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1981-1275_1275_1275-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1981** 1275; BBl **1980** III 321
 
-Amtlicher deutscher Text*[^1]*
+Amtlicher deutscher Text[^1]
 
 Ausführungsordnung<br>zum Budapester Vertrag<br>über die internationale Anerkennung der Hinterlegung<br>von Mikroorganismen für die Zwecke von Patentverfahren
 
 Abgeschlossen in Budapest am 28. April 1977<br>Von der Bundesversammlung genehmigt am 10. März 1981[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981<br>Geändert am 20. Januar 1981, in Kraft getreten am 31. Januar 1981
 
-(Stand am 9. März 2004)
+(Stand am 1. Januar 2023)
 
 # Regel 1Kurzbezeichnungen und Auslegung der Bezeichnung «Unterschrift»
 
@@ -340,12 +340,12 @@ b) Hinsichtlich der von einem Amt für gewerbliches Eigentum erteilten und ver-�
 
 11.4 Gemeinsame Regeln
 
-a) Jeder Antrag, jede Erklärung, jede Bestätigung und jede Mitteilung nach den Regeln 11.1, 11.2 und 11.3 sind
+a)[^4] Jeder Antrag, jede Erklärung, jede Bestätigung und jede Mitteilung nach den Regeln 11.1, 11.2 und 11.3 sind:
 
-- i) in englischer, französischer, russischer oder spanischer Sprache abzufassen, wenn sie an eine internationale Hinterlegungsstelle gerichtet sind, deren Amtssprache Englisch, Französisch, Russisch oder Spanisch ist bzw. zu deren Amtssprachen Englisch, Französisch, Russisch oder Spanisch gehört, mit der Massgabe, dass sie, wenn sie in Russisch oder Spanisch abgefasst sein müssen, statt dessen in Englisch oder Französisch eingereicht werden können und dass das Internationale Büro, wenn sie so eingereicht werden, auf Antrag der in den erwähnten Regeln genannten beteiligten Partei oder der internationalen Hinterlegungsstelle unverzüglich und gebührenfrei eine beglaubigte Übersetzung in die russische oder spanische Sprache anzufertigen hat,
-- ii) in allen anderen Fällen in englischer oder französischer Sprache abzufassen mit der Massgabe, dass sie statt dessen in der Amtssprache oder in einer der Amtssprachen der internationalen Hinterlegungsstelle abgefasst werden können.
+- i) in englischer, französischer, arabischer, chinesischer, russischer oder spanischer Sprache abzufassen, wenn sie an eine internationale Hinterlegungsstelle gerichtet sind, deren Amtssprache Englisch, Französisch, Arabisch, Chinesisch, Spanisch oder Russisch ist bzw. zu deren Amtssprachen Englisch, Französisch, Arabisch, Chinesisch, Spanisch oder Russisch gehört, mit der Massgabe, dass sie, wenn sie in Arabisch, Chinesisch, Spanisch oder Russisch abgefasst sein müssen, stattdessen in Englisch oder Französisch eingereicht werden können und dass das Internationale Büro, wenn sie so eingereicht werden, auf Antrag der in den erwähnten Regeln genannten beteiligten Partei oder der internationalen Hinterlegungsstelle unverzüglich und gebührenfrei eine beglaubigte Übersetzung in die arabische, chinesische, spanische oder russische Sprache anzufertigen hat;
+- ii) in allen anderen Fällen in englischer oder französischer Sprache abzufassen mit der Massgabe, dass sie stattdessen in der Amtssprache oder in einer der Amtssprachen der internationalen Hinterlegungsstelle abgefasst werden können.
 
-b) Unbeschadet des Buchstaben a kann der in Regel 11. 1 genannte Antrag in russischer bzw. spanischer Sprache abgefasst werden, wenn er von einem Amt für gewerbliches Eigentum gestellt wird, dessen Amtssprache Russisch oder Spanisch ist; das Internationale Büro hat auf Antrag dieses Amtes oder der internationalen Hinterlegungsstelle, bei der der Antrag eingegangen ist, unverzüglich und gebührenfrei eine beglaubigte Übersetzung in die englische oder französische Sprache anzufertigen.
+b)[^5] Unbeschadet des Buchstaben a kann der in Regel 11. 1 genannte Antrag in arabischer, chinesischer, spanischer oder russischer Sprache abgefasst werden, wenn er von einem Amt für gewerbliches Eigentum gestellt wird, dessen Amtssprache Arabisch, Chinesisch, Spanisch oder Russisch ist; das Internationale Büro hat auf Antrag dieses Amtes oder der internationalen Hinterlegungsstelle, bei der der Antrag eingegangen ist, unverzüglich und gebührenfrei eine beglaubigte Übersetzung in die englische oder französische Sprache anzufertigen.
 
 c) Jeder Antrag, jede Erklärung, jede Bestätigung oder jede Mitteilung nach den Regeln 11.1, 11.2 und 11.3 bedarf der Schriftform und ist mit einer Unterschrift und dem Datum zu versehen.
 
@@ -409,7 +409,7 @@ Ist als Frist ein Monat oder eine Anzahl von Monaten bestimmt, so wird bei der B
 
 Ist als Frist eine Anzahl von Tagen bestimmt, wird bei der Berechnung der Frist mit dem Tag begonnen, der dem Tag folgt, in den das massgebliche Ereignis fällt; die Frist endet am letzten Tag der in Betracht kommenden Anzahl von Tagen.
 
-# Regel 13[^4]Veröffentlichung durch das Internationale Büro
+# Regel 13[^6]Veröffentlichung durch das Internationale Büro
 
 13.1 Form der Veröffentlichung
 
@@ -446,4 +446,6 @@ Geltungsbereich der Ausführungsordnung
 [^1]: Amtliche deutsche Übersetzung nach Art. 18 Abs. 1 Bst. c.
 [^2]: AS 1981 1261
 [^3]: SR 0.232.145.1
-[^4]: Fassung gemäss der Änd. vom 1. Okt. 2002 (AS 2004 1297).
+[^4]: Fassung gemäss Beschluss der Versammlung des Verbands von Budapest vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2023 77).
+[^5]: Fassung gemäss Beschluss der Versammlung des Verbands von Budapest vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2023 77).
+[^6]: Fassung gemäss Beschluss der Versammlung des Verbands von Budapest vom 1. Okt. 2002, in Kraft seit 2. Okt. 2010 (AS 2004 1297).
