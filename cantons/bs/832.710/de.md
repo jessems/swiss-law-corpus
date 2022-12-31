@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/5184/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/5738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Januar 2021)
+Vom 12. Dezember 1989 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -280,6 +280,26 @@ KB 30.12.1989
 | 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. c), ca) | eingefügt | KB 05.12.2020 |
 | 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. c), cb) | eingefügt | KB 05.12.2020 |
 | 15.12.2020 | 01.01.2021 | § 18 Abs. 2 | aufgehoben | KB 06.01.2021 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), aa) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ab) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ac) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ad) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ae) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), af) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ag) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ah) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. a), ai) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), ba) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bb) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bc) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bd) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), be) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bf) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bg) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bh) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bi) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. c), ca) | geändert | KB 02.12.2022 |
+| 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. c), cb) | geändert | KB 02.12.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -314,26 +334,46 @@ KB 30.12.1989
 | § 11 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | Titel (I.)VIII. | 20.12.2011 | 01.01.2012 | eingefügt | - |
 | § 12 Abs. 1, lit. a), aa) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), aa) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ab) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ab) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ac) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ac) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ad) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ad) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ae) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ae) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), af) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), af) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ag) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ag) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ah) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ah) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. a), ai) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ai) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), ba) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), ba) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bb) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bb) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bc) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bc) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bd) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bd) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), be) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), be) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bf) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bf) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bg) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bg) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bh) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bh) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. b), bi) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bi) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. c) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. c), ca) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. c), ca) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 12 Abs. 1, lit. c), cb) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. c), cb) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
 | § 13 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 14 Abs. 2, lit. b) | 04.05.1993 | 01.01.1993 | aufgehoben | - |
 | § 14 Abs. 2, lit. c) | 11.07.2006 | 10.12.2006 | geändert | - |
