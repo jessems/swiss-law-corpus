@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinance of 24 May 2006 on Freedom of Information in the Administration (Freedom of Information Ordinance, FoIO)"
 short: "FoIO"
 lang: "en"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20140901/en/xml/fedlex-data-admin-ch-eli-cc-2006-356-20140901-en-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Freedom of Information in the Administration
 
 (Freedom of Information Ordinance, FoIO)
 
-of 24 May 2006 (Status as of 1 September 2014)
+of 24 May 2006 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -41,6 +41,12 @@ A document shall be deemed to have been definitively issued, where:
 
 <sup>3</sup> A document shall be deemed to be for personal use, where it comprises information reserved for work-related purposes, provided that same shall solely be used by its creator or by a limited group of persons as work-supporting documentation, such as notes or working copies of documents.
 
+# Section 1a[^2] Scope of Application of the FoIA (Art. 2 FoIA)
+
+###### Art. 1a
+
+As a supervisory authority in accordance with Article 12 letter b<sup>ter</sup> of the Anti-Money Laundering Act of 10 October 1997[^3], in conjunction with Article 42<sup>ter</sup> of the Precious Metals Control Act of 20 June 1933[^4] (PMCA) and Article 36 paragraph 2 letter g of the PMCA, the Central Office for Precious Metals Control does not fall within the scope of the Freedom of Information Act.
+
 # Section 2 Right of Access to Official Documents
 
 ###### Art. 2 Principle of equal access for everybody (Art. 6 para. 1 FoIA)
@@ -61,7 +67,7 @@ If access to a public document is granted to one person, each further applicant 
 
 <sup>2</sup> The authority may confine itself to providing the applicant with a copy of the official document for inspection.
 
-<sup>3</sup> The identity of the applicant may be verified on entering the premises of the authority within the context of exercising domiciliary rights by the Federal Government pursuant to Article 62*f*of the Government and Administration Organisation Act of 21 March 1997[^2].
+<sup>3</sup> The identity of the applicant may be verified on entering the premises of the authority within the context of exercising domiciliary rights by the Federal Government pursuant to Article 62*f*of the Government and Administration Organisation Act of 21 March 1997[^5].
 
 ###### Art. 5 Provision of copies (Art. 6 para. 2 FoIA)
 
@@ -106,11 +112,11 @@ It must be sufficiently detailed in order to allow the authority to identify the
 
 <sup>2</sup> The Department shall regulate the competencies, the processing deadlines and modalities of inspection.
 
-###### Art. 9 Special needs of the media (Art. 10 para. 4 lett. a FoIA)
+###### Art. 9 Special needs of the media (Art. 10 para. 4 let. a FoIA)
 
 When processing applications filed by journalists, the authority shall, as far as possible, take account of the journalist's reporting deadline.
 
-###### Art. 10 Applications requiring particularly extensive processing (Art. 10 para. 4 lett. c FoIA)
+###### Art. 10 Applications requiring particularly extensive processing (Art. 10 para. 4 let. c FoIA)
 
 <sup>1</sup> An application is deemed to require processing where the authority is not in a position to process the application with the human and infrastructure resources at its disposal without seriously compromising the fulfilment of its other duties.
 
@@ -138,7 +144,7 @@ When processing applications filed by journalists, the authority shall, as far a
 
 <sup>3</sup> The Commissioner shall ascertain the result of mediation proceedings and inform the parties of same in writing.
 
-###### Art. 12a[^3] Requests for mediation that require particularly extensive processing (Art. 10 para. 4 lett. c, 13 and 14 FoIA)
+###### Art. 12a[^6] Requests for mediation that require particularly extensive processing (Art. 10 para. 4 let. c, 13 and 14 FoIA)
 
 <sup>1</sup>
 
@@ -149,7 +155,7 @@ A request for mediation requires particularly extensive processing by the Commis
 
 <sup>2</sup> If a request for mediation requires particularly extensive processing by the Commissioner, he may extend the deadline for the mediation proceedings or for the issue of a recommendation by an appropriate period.
 
-###### Art. 12b[^4] Duty to cooperate in mediation proceedings (Art. 13 and 20 FoIA)
+###### Art. 12b[^7] Duty to cooperate in mediation proceedings (Art. 13 and 20 FoIA)
 
 <sup>1</sup>
 
@@ -181,7 +187,7 @@ The parties are obliged:
 
 <sup>4</sup> Should the protection of personal data not be possible, the Commissioner shall refrain from publishing his recommendation.
 
-###### Art. 13a[^5] Information provided to the Commissioner by the authority (Art. 15 and 16 FoIA)
+###### Art. 13a[^8] Information provided to the Commissioner by the authority (Art. 15 and 16 FoIA)
 
 The administrative units of the Central Federal Administration shall provide the Commissioner with a copy of their ruling and any decisions made by the appeal instances.
 
@@ -189,7 +195,7 @@ The administrative units of the Central Federal Administration shall provide the
 
 ###### Art. 14 Principle
 
-Insofar as this Ordinance does not contain specific rules, the provisions of the General Fees Ordinance of 8 September 2004[^6] apply.
+Insofar as this Ordinance does not contain specific rules, the provisions of the General Fees Ordinance of 8 September 2004[^9] apply.
 
 ###### Art. 15 Waiver or reduction of fees (Art. 17 para. 2 and 3 FoIA)
 
@@ -199,7 +205,7 @@ Insofar as this Ordinance does not contain specific rules, the provisions of the
 
 <sup>3</sup> The authority may waive or reduce fees where it denies an application for access or only grants partial access.
 
-<sup>4</sup> If the authority charges a fee for an application for access made by a journalist, it shall reduce this fee by at least 50 per cent. It need not make any reduction if the application for access requires particularly extensive processing.[^7]
+<sup>4</sup> If the authority charges a fee for an application for access made by a journalist, it shall reduce this fee by at least 50 per cent. It need not make any reduction if the application for access requires particularly extensive processing.[^10]
 
 ###### Art. 16 Schedule of fees and information on prospective costs (Art. 17 para. 3 FoIA)
 
@@ -209,18 +215,18 @@ Insofar as this Ordinance does not contain specific rules, the provisions of the
 
 # Section 6 Processing and Publication of Official Documents; Information concerning Official Documents
 
-###### Art. 17 Processing of official documents (Art. 21 lett. a FoIA)
+###### Art. 17 Processing of official documents (Art. 21 let. a FoIA)
 
-The processing of official documents, and in particular their registration, is governed by Article 22 of the Government and the Administration Organisation Ordinance of 25 November 1998[^8], as well as by the provisions enacted by the competent department in application of the federal legislation governing the archiving of documents.
+The processing of official documents, and in particular their registration, is governed by Article 22 of the Government and the Administration Organisation Ordinance of 25 November 1998[^11], as well as by the provisions enacted by the competent department in application of the federal legislation governing the archiving of documents.
 
-###### Art. 18 Information concerning official documents (Art. 21 lett. b FoIA)
+###### Art. 18 Information concerning official documents (Art. 21 let. b FoIA)
 
 In the absence of any legislative provisions to the contrary, the authorities shall inform the public about official documents in the following way:
 
 - a. they shall publish, on the Internet, information as to their functions and important matters for which they are responsible;
 - b. they shall make available further information, as appropriate, which may facilitate the identification of official documents, insofar as doing so does not give rise to excessive costs.
 
-###### Art. 19 Publication of Official Documents (Art. 21 lett. c FoIA)
+###### Art. 19 Publication of Official Documents (Art. 21 let. c FoIA)
 
 The competent authority shall publish important official documents on the Internet as soon as possible, where:
 
@@ -253,7 +259,7 @@ Each authority shall inform the Commissioner, on an annual basis, of:
 
 Amendments to existing legislation are regulated in Annex 2.
 
-###### Art. 22a[^9] Transitional provision to the amendment of 20 April 2011
+###### Art. 22a[^12] Transitional provision to the amendment of 20 April 2011
 
 Requests for mediation that were submitted before the Amendment of 20 April 2011 comes into force are governed by the previous law.
 
@@ -299,15 +305,18 @@ Annex 2
 
 The ordinances below are amended as follows:
 
-...[^10]
+...[^13]
 
 [^1]: SR 152.3
-[^2]: SR 172.010
-[^3]: Inserted by No. I of the Ordinance of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
-[^4]: Inserted by No. I of the Ordinance of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
-[^5]: Inserted by No. I of the Ordinance of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
-[^6]: SR 172.041.1
-[^7]: Inserted by No. I of the Ordinance of 25 June 2014, in force since 1 Sept. 2014 (AS 2014 2169).
-[^8]: SR 172.010.1
-[^9]: Inserted by No. I of the Ordinance of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
-[^10]: The amendments may be consulted under AS 2006 2331.
+[^2]: Inserted by Annex No 1 of the O of 31 Aug. 2022, in force since 1 Jan. 2023 (AS 2022 552).
+[^3]: SR 955.0
+[^4]: SR 941.31
+[^5]: SR 172.010
+[^6]: Inserted by No I of the O of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
+[^7]: Inserted by No I of the O of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
+[^8]: Inserted by No I of the O of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
+[^9]: SR 172.041.1
+[^10]: Inserted by No I of the O of 25 June 2014, in force since 1 Sept. 2014 (AS 2014 2169).
+[^11]: SR 172.010.1
+[^12]: Inserted by No I of the O of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
+[^13]: The amendments may be consulted under AS 2006 2331.
