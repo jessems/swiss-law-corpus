@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "411.661"
-title: "Verordnung des Regierungsrates über Beiträge an Musikschulen"
+title: "Musikschulverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/214132/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
 format: "pdf"
 ---
 
 411.661
 
-Verordnung des Regierungsrates über Beiträge an
-Musikschulen * (Musikschulverordnung)
-vom 2. April 1991 (Stand 1. Januar 2015)
+Musikschulverordnung * (MSV)
+vom 2. April 1991 (Stand 1. Januar 2023)
 
 1. Voraussetzungen der Anerkennung
 § 1
@@ -31,12 +30,12 @@ dies nicht der Fall, kann die Anerkennung gemäss § 7 entzogen werden. *
 § 3
 Fächerangebot
 1 Die Musikschule muss für mindestens acht Instrumentenfamilien Unterricht anbieten.
-2 Einer Instrumentenfamilie gleichgesetzt werden
-1. * Elementare Musikerziehung und Rhythmik,
+2 Einer Instrumentenfamilie gleichgesetzt werden:
+1. * Elementare Musikerziehung und Rhythmik
 2.
-Gesang,
+Gesang
 3.
-Tanz beziehungsweise Ballett.
+Tanz beziehungsweise Ballett
 § 4*
 Anforderungen an den Unterricht
 1 Der Unterricht muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein sowie in der Regel einmal pro Woche mit einer Dauer von mindestens 30 Minuten erteilt werden. Das Amt für Volksschule kann
@@ -48,7 +47,7 @@ Ausnahmen bewilligen. *
 
 411.661
 
-Beiträge an Musikschulen (Musikschulverordnung)
+MSV
 
 2. Berechnung der Beiträge
 § 5*
@@ -63,9 +62,9 @@ werden, wenn sie die Anforderungen gemäss Abschnitt 1 erfüllt. *
 nicht beitragsberechtigt. *
 § 6*
 Beiträge
-1 Für Jahreslektionen zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1'910,
+1 Für Jahreslektionen zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 2'000,
 sofern es sich um qualifizierten Unterricht gemäss § 2 handelt. Der Ansatz für alle
-anderen Lektionen beträgt Fr. 1'380. Der Regierungsrat passt die Pauschalen alle
+anderen Lektionen beträgt Fr. 1'435. Der Regierungsrat passt die Pauschalen alle
 zwei Jahre der Kostenentwicklung an. *
 2 Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60 Minuten
 verhältnismässig gekürzt beziehungsweise erhöht.
@@ -86,17 +85,17 @@ Anerkennungsverfahren
 
 2
 
-Beiträge an Musikschulen (Musikschulverordnung)
+MSV
 
 411.661
 
 Sie haben dazu ein Gesuch mit folgenden Unterlagen einzureichen:
 1.
-Statuten, Reglemente usw.,
+Statuten, Reglemente usw.
 2.
-Liste der Musiklehrer mit Angabe ihrer Ausweise,
+Liste der Musiklehrer mit Angabe ihrer Ausweise
 3.
-Liste des Unterrichtsangebots.
+Liste des Unterrichtsangebots
 2
 
 § 8*
@@ -111,31 +110,19 @@ Gesuchseinreichung; Verwirkung
 1 Die Beitragsgesuche sind bis spätestens Ende Oktober des Beitragsjahres einzureichen.
 2 Wird ein Beitragsgesuch nicht fristgerecht eingereicht, erlischt die Beitragsberechtigung für das betreffende Beitragsjahr.
 
-4. Übergangs- und Schlussbestimmungen
-§ 9*
-
-…
-
-§ 10
-Inkrafttreten
-1 § 25a des Gesetzes über das Unterrichtswesen 1) und diese Verordnung treten mit
-der Veröffentlichung im Amtsblatt in Kraft.2)
-
-1)
-2)
-
-vom 15. November 1978
-In Kraft getreten am 6. April 1991.
+4. … *
+§ 9–10 * …
 
 3
 
 411.661
 
-Beiträge an Musikschulen (Musikschulverordnung)
+MSV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 §2
 § 2 Abs. 1
@@ -153,6 +140,7 @@ Erlasstitel
 § 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 1
+§ 6 Abs. 1
 § 6 Abs. 3
 § 6a
 § 6a Abs. 1
@@ -160,14 +148,17 @@ Erlasstitel
 §8
 § 8 Abs. 1
 § 8a
+Titel 4.
 §9
 §9
+§ 10
 
 4
 
 Beschluss
 02.04.1991
 25.11.2014
+29.11.2022
 25.11.2014
 25.11.2008
 25.11.2014
@@ -184,6 +175,7 @@ Beschluss
 28.09.2010
 18.12.2012
 25.11.2014
+29.11.2022
 25.11.2014
 28.03.2006
 12.12.2006
@@ -191,12 +183,15 @@ Beschluss
 16.04.2002
 25.11.2008
 13.12.1994
+29.11.2022
 12.12.2006
 18.12.2012
+29.11.2022
 
 Inkrafttreten
 06.04.1991
 01.01.2015
+01.01.2023
 01.01.2015
 01.01.2009
 01.01.2015
@@ -213,6 +208,7 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2015
+01.01.2023
 01.01.2015
 01.08.2006
 01.01.2007
@@ -220,11 +216,14 @@ Inkrafttreten
 01.01.2002
 01.01.2009
 01.01.1995
+01.01.2023
 01.01.2007
 01.01.2013
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
 geändert
 Titel geändert
 geändert
@@ -239,16 +238,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
 
 Amtsblatt
 ABl. 14/1991
 ABl. 48/2014
+ABl. 48/2022
 ABl. 48/2014
 ABl. 48/2008
 ABl. 48/2014
@@ -265,6 +268,7 @@ ABl. 50/2006
 ABl. 39/2010
 ABl. 51/2012
 ABl. 48/2014
+ABl. 48/2022
 ABl. 48/2014
 ABl. 14/2006
 ABl. 50/2006
@@ -272,5 +276,7 @@ ABl. 51/2012
 ABl. 16/2002
 ABl. 48/2008
 ABl. 50/1994
+ABl. 48/2022
 ABl. 50/2006
 ABl. 51/2012
+ABl. 48/2022
