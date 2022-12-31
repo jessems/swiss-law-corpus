@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215428/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.05.2022)
+du 28.03.2007 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -53,21 +53,20 @@ Dispositions dérogatoires pour certaines écoles
 Les conditions d’engagement du personnel de l’Inforama sont soumises à la
 législation sur le personnel du canton. *
 
-1)
-
 RSB 430.250
 * Tableaux des modifications à la fin du document
 07-57
+1)
 
 430.251.0
-
-2
 
 2
 
 Les conditions d’engagement des Ecoles techniques ES Bois Bienne sont
 soumises à la législation sur le personnel du canton, pour autant que les dispositions particulières de la législation sur la Haute école spécialisée bernoise ne
 soient pas applicables. *
+2
+
 3
 
 Les conditions d'engagement dans les écoles professionnelles subventionnées par le canton mentionnées ci-après sont soumises au droit privé et sont
@@ -104,10 +103,9 @@ LSE1). *
 2
 
 Les directeurs et directrices d'établissements particuliers de la scolarité obligatoire cantonaux engagent leurs membres du corps enseignant. *
-3
-
 La direction de l'Ecole cantonale de langue française engage ses membres
 du corps enseignant. *
+3
 
 1)
 
@@ -117,20 +115,20 @@ RSB 430.250
 
 430.251.0
 
-4
-
 L’Office des écoles moyennes et de la formation professionnelle engage les
 membres de la direction d’école qui assument la responsabilité générale des
 écoles cantonales du degré secondaire II et des écoles supérieures. *
+4
+
 5
 
 Les membres des directions d’école qui assument la responsabilité générale
 des écoles cantonales du degré secondaire II et des écoles supérieures engagent les autres membres des directions d’école et le corps enseignant. *
-6
-
 Dans les écoles subventionnées par le canton gérées en vertu de la loi du 14
 juin 2005 sur la formation professionnelle, la formation continue et l’orientation
 professionnelle (LFOP)2), *
+6
+
 a
 
 l’organe responsable désigne l’autorité d’engagement de la direction
@@ -144,18 +142,18 @@ Mise au concours
 1
 L’autorité d’engagement met au concours les fonctions à pourvoir pour une
 durée dépassant une année.
-2
-
 Si une fonction est prise en charge par un membre du corps enseignant déjà
 engagé, il peut être renoncé à la mise au concours.
+2
+
 3
 
 Si la fonction doit être pourvue pour une durée maximale de deux ans, il peut
 être renoncé à la mise au concours lorsque des motifs particuliers le justifient.
-4
-
 L’avis de mise au concours est publié au moins dans la Bourse de l'emploi
 électronique du canton.
+4
+
 Art. 7
 Engagement et décision
 1
@@ -189,9 +187,9 @@ non assorti de conditions *
 Les diplômes reconnus au sens de l’article 5, alinéa 1 LSE sont des diplômes
 ou des brevets d’enseignement reconnus au niveau suisse ou par le canton de
 Berne pour le degré d’enseignement considéré. *
+Les autorités suivantes décident si une formation correspond à un diplôme reconnu: *
 2
 
-Les autorités suivantes décident si une formation correspond à un diplôme reconnu: *
 a * la section compétente de l’Office de l’enseignement supérieur pour les
 membres du corps enseignant des établissements de la scolarité obligatoire ainsi que pour les membres du corps enseignant des écoles
 moyennes cantonales et des écoles professionnelles commerciales,
@@ -284,11 +282,11 @@ moins 12,5 pour cent de degré d’occupation.
 
 Si l’engagement comporte une fourchette, c’est le degré d’occupation moyen
 rémunéré au cours des deux années précédentes qui fait foi.
-3
-
 Si un membre du corps enseignant a plusieurs engagements partiels dans le
 champ d’application de la réorganisation, les réductions du degré d’occupation
 rémunéré des différents engagements sont additionnées.
+3
+
 Art. 16
 Annonce au service de placement
 1
@@ -297,11 +295,10 @@ l’école obligatoire et du conseil ou l’Office des écoles moyennes et de la
 2
 
 L’annonce et l’information ont lieu en règle générale neuf mois avant la résiliation des rapports de travail.
-3
-
 Lorsque les conditions visées aux articles 14 et 15 ne sont pas remplies, l’Of fice de l’école obligatoire et du conseil ou l’Office des écoles moyennes et de la
 formation professionnelle rend une décision à la demande du membre du corps
 enseignant concerné. *
+3
 
 2.2.2 Placement
 Art. 17
@@ -331,11 +328,11 @@ LSE ou au sein de l’administration cantonale.
 
 430.251.0
 
-3
-
 Il veille à entamer la procédure conduisant à un entretien d’embauche entre
 l’enseignant ou l’enseignante concernée et l’autorité d’engagement compétente
 pour le nouveau poste.
+3
+
 Art. 18
 Mesures d’accompagnement
 1
@@ -346,9 +343,9 @@ formation continue afin d’accroître ses chances sur le marché du travail. *
 2
 
 Il peut charger des tiers de mettre en place des entraînements à la candidature et des conseils en réinsertion professionnelle individuels ou de groupe. *
+D’autres mesures d’accompagnement peuvent être autorisées en cas de besoin.
 3
 
-D’autres mesures d’accompagnement peuvent être autorisées en cas de besoin.
 4
 
 La Direction de l’instruction publique et de la culture règle les détails par voie
@@ -367,9 +364,9 @@ sens de l’article 31 LPers ainsi que des articles 12 à 14 de l’ordonnance d
 
 Enseigner dans un degré d’enseignement supérieur est également considéré
 comme acceptable.
+La réduction de traitement maximale au sens de l’article 12 OPlac est calculée sur la base du traitement brut mensuel moyen des deux dernières années. *
 3
 
-La réduction de traitement maximale au sens de l’article 12 OPlac est calculée sur la base du traitement brut mensuel moyen des deux dernières années. *
 Art. 22
 Délégation des tâches
 1
@@ -394,10 +391,9 @@ dans la recherche d’un poste acceptable en vue d’éviter le chômage. *
 
 Les membres du corps enseignant concernés renseignent régulièrement par
 écrit le service de placement sur leurs candidatures.
-3
-
 Si le membre du corps enseignant n’accepte pas l’offre dans un délai de cinq
 jours ouvrés, celle-ci est considérée comme rejetée. *
+3
 
 2.2.4 … *
 Art. 24 *
@@ -434,20 +430,19 @@ ainsi que l’imputation d’échelons de traitement ou d’échelons prélimina
 
 430.251.0
 
-2
-
 Dans les écoles du degré secondaire II qui gèrent elles-mêmes les traitements, les membres de la direction d’école qui assument la responsabilité générale de l’école fixent, dans la décision d’engagement, le classement et l’imputation d’échelons de traitement ou d’échelons préliminaires des autres
 membres de la direction d’école et des enseignants et enseignantes. *
+2
+
 3
 
 La Section du personnel de l’Office des services centralisés de la Direction de
 l’instruction publique et de la culture rend les décisions concernant le classement des autres membres des directions d’école et membres du corps enseignant ainsi que l’imputation des échelons préliminaires ou des échelons de
 traitement. *
-4
-
 Elle assure aussi l’égalité en matière de classement des directions d’école et
 du corps enseignant visés aux alinéas 1 et 2. Elle dispose à cette fin d’un droit
 de consulter les dossiers.
+4
 
 3.2 Fixation du traitement de base
 Art. 29
@@ -460,22 +455,21 @@ de base ne subit aucune réduction. *
 Si l’enseignant ou l’enseignante ne satisfait pas entièrement aux exigences
 de formation, mais a acquis les aspects essentiels de la formation, son traitement de base subit une réduction de dix pour cent. S’il ou si elle n’a pas acquis
 les aspects essentiels de la formation, son traitement de base subit une réduction de 20 pour cent. *
-3
-
 Le traitement de base ne subit pas de réduction pour les disciplines pour lesquelles les exigences de formation ne sont pas remplies selon l’annexe 1A
 dans la mesure où l’enseignement dispensé dans ces disciplines représente
 moins de 25 pour cent du programme d’enseignement de l’enseignant ou de
 l’enseignante concernée. *
+3
+
 4
 
 Dès que les membres du corps enseignant satisfont aux exigences de formation requises, leur traitement est augmenté en conséquence au début du mois
 suivant. *
-5
-
 En cas de pénurie d’enseignants et d’enseignantes ou lorsqu’il est nécessaire
 de recruter des spécialistes, la Direction de l’instruction publique et de la
 culture règle par voie d’ordonnance les détails ainsi que les dérogations aux
 alinéas 1 à 4 fixées pour assurer la continuité de l’enseignement. *
+5
 
 430.251.0
 
@@ -507,9 +501,9 @@ l’enseignante, être prise en compte sur toute sa durée si elle a une utilit�
 
 L’expérience professionnelle acquise dans le cadre du métier ou en dehors
 de celui-ci ne peut être prise en compte plusieurs fois.
+Le temps consacré à la formation, à la formation continue ou aux stages y afférents n’est pas pris en compte.
 5
 
-Le temps consacré à la formation, à la formation continue ou aux stages y afférents n’est pas pris en compte.
 6
 
 La Section du personnel de l’Office des services centralisés de la Direction de
@@ -523,10 +517,9 @@ Art. 31
 Une formation qualifiante complémentaire, menée à terme, peut être honorée
 par l’imputation d’échelons de traitement si elle peut être valorisée directement
 dans l’exercice de la fonction. Dans ce cas, l'enseignant ou l'enseignante dépose une demande motivée. *
-2
-
 Le passage à un échelon de traitement supérieur intervient le mois suivant le
 dépôt de la demande, si celle-ci est admise. *
+2
 
 11
 3
@@ -567,11 +560,11 @@ de l’ordonnance du 18 mai 2005 sur le personnel (OPers)1). *
 Les remplaçants et les remplaçantes dont l’engagement a été contracté pour
 plus de trois mois perçoivent l’intégralité de leur traitement pendant six mois au
 plus, mais au plus tard jusqu’à la fin de leur engagement.
-5
-
 Les remplaçants et les remplaçantes dont l’engagement a été contracté pour
 un à trois mois perçoivent l’intégralité de leur traitement pendant les vingt jours
 de travail suivant le début de l’incapacité de travail.
+5
+
 6
 
 Sont réservées la suspension et la demande de remboursement du traitement
@@ -599,11 +592,11 @@ signalée à la direction de l’école. Un certificat médical indiquant la dur
 2
 
 Lorsque de courtes absences allant de un à cinq jours interviennent à plusieurs reprises, la direction d’école peut exiger le certificat médical plus tôt. *
-3
-
 Si l’absence pour cause de maladie ou d'accident dure plus longtemps, un
 nouveau certificat médical doit être produit tous les deux mois. L’autorité d’engagement peut exiger la présentation d’un certificat médical précisant la date à
 laquelle le travail pourra être repris partiellement ou totalement ainsi que la nécessité d’engager des mesures visant à faciliter la réintégration dans le processus de travail. *
+3
+
 4
 
 La direction d’école transmet le certificat médical à la Section du personnel de
@@ -623,19 +616,17 @@ Dans les établissements du degré secondaire II, la direction d’école peut e
 
 La Section du personnel de l’Office des services centralisés de la Direction de
 l’instruction publique et de la culture transmet le certificat et d’autres informations utiles au service désigné par la Direction conformément à l’alinéa 1. *
-3
-
 Elle peut exiger que la personne concernée se soumette à l’examen d’un médecin-conseil dans le but de clarifier la situation.
+3
 
 13
 
 430.251.0
 
-4
-
 Les enseignants et les enseignantes concernés soutiennent activement les
 efforts visant la réintégration dans le processus de travail et y collaborent, en
 particulier en mettant en oeuvre les mesures convenues.
+4
 
 4 Prestations spéciales
 4.1 Allocations et primes
@@ -651,10 +642,10 @@ fonction unique ou mensuelle.
 2
 
 L’allocation est fixée par les membres de la direction assumant la responsabilité générale de l’école et imputée au pool destiné aux tâches spéciales.
-3
-
 Elle s’élève à 500 francs par mois au maximum et n’est pas assujettie à la
 caisse de pension.
+3
+
 4
 
 Elle est réduite ou supprimée lorsque les conditions de son attribution ont disparu en totalité ou en partie.
@@ -663,12 +654,12 @@ Prime de fidélité
 1
 Les membres du corps enseignant ont droit à une prime de fidélité. La prime
 entière correspond à un congé payé de onze jours de travail ou à une rémunération équivalente.
-2
-
 En cas de conversion totale, le congé payé équivaut à un 1/24 du nombre de
 leçons annuelles. Il est calculé sur la base du degré d’occupation moyen des
 cinq dernières années. Une conversion partielle intervient proportionnellement
 au 1/24 des leçons annuelles. *
+2
+
 3
 
 L’autorité d’engagement décide, sur demande de l’enseignant ou l’enseignante, si la prime de fidélité est octroyée sous forme de congé payé. *
@@ -712,21 +703,20 @@ nombre de leçons hebdomadaires ou annuelles.
 Les annexes 3A et 3B de la présente ordonnance fixent, pour les différents
 types d’école et degrés d’enseignement, le nombre de leçons hebdomadaires
 ou annuelles correspondant à un degré d’occupation de 100 pour cent.
-3
-
 La Direction de l’instruction publique et de la culture fixe le nombre de leçons
 et les pourcentages de degré d’occupation pour les types d’école et les degrés
 d’enseignement qui ne sont pas mentionnés dans les annexes 3A et 3B, ainsi
 que pour certains cas particuliers. *
+3
 
 15
 
 430.251.0
 
-4
-
 Pour le corps enseignant dispensant une formation professionnelle supérieure ou une formation continue dans une école du degré secondaire II, l’autorité d’engagement peut exceptionnellement fixer un degré d'occupation dérogeant à l’alinéa 2 si la situation est particulière et qu’il n’en résulte pas des frais
 supplémentaires. *
+4
+
 Art. 43
 2 Ecarts par rapport au degré d’occupation rétribué
 1
@@ -735,23 +725,23 @@ La direction d’école peut décider d’accorder aux membres du corps enseigna
 
 Les écarts autorisés doivent si possible être compensés au cours du même
 semestre dans le cadre du mandat du corps enseignant ou par une augmentation ou une diminution du nombre de leçons dispensées. *
-3
-
 L’écart autorisé ne pouvant être compensé durant le même semestre doit être
 reporté dans le relevé individuel des heures d’enseignement. Un solde négatif
 peut être reporté sur l’année scolaire suivante, même sans l’accord de la personne concernée. *
+3
+
 4
 
 A la fin de l’année scolaire, un solde situé dans une fourchette maximale de
 moins 8 à plus 50 pour cent de degré d’occupation peut être reporté sur l’année scolaire suivante. La Direction de l’instruction publique et de la culture
 peut, dans des cas particuliers, autoriser des écarts plus importants. *
-5
-
 Lors d’une résiliation des rapports de travail, le solde, situé dans une fourchette maximale de moins 8 à plus 50 pour cent de degré d’occupation est pris
 en compte dans le dernier traitement. Cette prise en compte se fait sur la base
 du niveau du salaire atteint au moment où prend fin l’engagement. Les soldes
 négatifs ne sont pas pris en compte dans le dernier traitement lorsque le
 membre du corps enseignant concerné n’en est pas responsable. *
+5
+
 6
 
 La Direction de l’instruction publique et de la culture règle les détails par voie
@@ -784,9 +774,9 @@ soutien relevant de l'offre ordinaire de l'école obligatoire (OMO) 1), voit sa
 charge de travail augmenter considérablement parce qu’il doit s’entretenir avec
 des spécialistes ou se déplacer d’un lieu de travail à un autre, est indemnisé à
 raison de deux leçons par semaine au maximum. *
+Les inspecteurs et inspectrices scolaires décident de la charge de travail exceptionnelle et du montant de l’indemnisation.
 2
 
-Les inspecteurs et inspectrices scolaires décident de la charge de travail exceptionnelle et du montant de l’indemnisation.
 3
 
 La Direction de l’instruction publique et de la culture règle les détails par voie
@@ -803,11 +793,11 @@ Art. 47
 Degré d’occupation maximal
 1
 Le degré d’occupation rétribué ne peut dépasser 105 pour cent au maximum.
-2
-
 La Direction de l’instruction publique et de la culture peut, pour des raisons
 majeures, relever ou baisser ce taux par voie d’ordonnance pour certaines
 fonctions et catégories d’enseignants et d’enseignantes. *
+2
+
 Art. 47a *
 1
 L'article 60c OPers ne s'applique pas aux conditions d'engagement des enseignants et enseignantes.
@@ -828,19 +818,18 @@ individuel est accordée aux membres du corps enseignant au début du semestre s
 
 Sur demande et à condition que le fonctionnement de l’école le permette,
 l’autorité d’engagement peut autoriser la direction d’école et celle-ci peut autoriser les membres du corps enseignant à cumuler leur décharge horaire. *
-3
-
 Les écarts autorisés en vertu de l’article 43, alinéa 1 et le bonus cumulé de la
 décharge horaire ne peuvent dépasser en tout plus de 50 pour cent de degré
 d’occupation. *
+3
+
 4
 
 …*
 
-5
-
 La Direction de l’instruction publique et de la culture règle les détails par voie
 d’ordonnance. *
+5
 
 5.4 Congé
 5.4.1 Congé payé
@@ -849,26 +838,28 @@ Congés payés de courte durée et autres congés payés
 1
 La direction d’école accorde d’autres congés payés de courte durée dans les
 cas suivants: *
-a * maladie subite ou décès d’un proche parent: quatre jours ouvrés au maximum,
-b * propre mariage, partenariat enregistré entre personnes du même sexe ou
-déménagement: deux jours ouvrés au maximum,
-c * obligations familiales ou personnelles urgentes dont l’enseignant ou l’enseignante ne peut s’acquitter en dehors des heures de classe: le temps
-jugé nécessaire,
-d * journée d’information obligatoire destinée aux personnes astreintes au
-service militaire ou restitution du matériel personnel lors de la libération
-des obligations militaires: un jour ouvré au maximum.
+a * trois jours ouvrés au plus pour chaque cas de maladie subite d'un
+membre de la famille proche, dans la limite de dix jours ouvrés par année
+scolaire;
+a1 * quatre jours ouvrés au plus pour chaque cas de décès d'un membre de la
+famille proche;
+b * un jour ouvré par année scolaire pour son propre mariage ou son propre
+déménagement;
+c * le temps jugé nécessaire pour d'autres obligations familiales ou personnelles urgentes dont l’enseignante ou l’enseignant ne peut s’acquitter en
+dehors des heures de classe;
+d * un jour ouvré par année scolaire pour la participation, obligatoire ou facultative, à la séance d’information des conscrits ou pour la restitution du
+matériel personnel lors de la libération des obligations militaires.
 2
-Des congés payés de courte durée ne peuvent être accordés au total que jusqu’à concurrence de six jours ouvrés par année scolaire en fonction du degré
-d’occupation.
+…*
 
 430.251.0
 
 18
 
+La direction d’école autorise d’autres congés payés par année scolaire dans
+les cas suivants: *
 3
 
-En plus du maximum de congés payés visé à l’alinéa 2, la direction d’école
-accorde d’autres congés payés dans les cas suivants: *
 a
 
 participation à une journée cantonale d’enseignants et d’enseignantes: un
@@ -885,9 +876,9 @@ l’administration cantonale ou de ses institutions de prévoyance, ainsi
 qu’aux assemblées de leurs associations affiliées ou de leurs subdivisions
 telles que des sections: trois jours ouvrés au maximum.
 4
-Au cours de la première année de la vie de l’enfant, la direction d’école accorde aux mères qui allaitent un congé payé de trois jours ouvrés au plus par
-mois pour allaiter ou tirer leur lait, ce congé payé n’étant pas imputable au
-nombre maximal fixé à l’alinéa 2. *
+Au cours de la première année de la vie de l’enfant, elle accorde aux mères
+qui allaitent un congé payé de trois jours ouvrés au plus par mois, calculé en
+fonction du degré d'occupation, pour allaiter ou tirer leur lait. *
 5
 
 La suppléance doit si possible être réglée au niveau interne de l’école. *
@@ -899,16 +890,22 @@ de la formation professionnelle peuvent octroyer d’autres congés payés si ce
 derniers présentent un intérêt pour l’école ou si la personne concernée en a
 besoin pour achever une formation qui présente un intérêt pour le canton. Ils
 précisent alors à qui incombent les frais de remplacement. *
+Art. 49a *
+
+Congé payé pour prendre en charge un enfant gravement atteint
+dans sa santé en raison d'une maladie ou d'un accident
+1
+Le congé pour prendre en charge un enfant gravement atteint dans sa santé
+en raison d'une maladie ou d'un accident est régi par l'article 156a OPers.
 Art. 50
 Activités relevant des intérêts majeurs de l’école
 1
 Selon les possibilités de l’école, les membres du corps enseignant de l’école
 obligatoire peuvent être mis en congé pour être affectés à d’autres activités
 présentant un intérêt majeur pour l’école. *
-2
-
 Ces congés sont du ressort du service compétent de la commune qui prend à
 sa charge les frais de remplacement. Les congés autorisés doivent être signalés immédiatement au service chargé du versement des traitements.
+2
 
 19
 
@@ -924,10 +921,9 @@ le corps enseignant.
 
 Elle tient compte ce faisant des besoins de l’école.
 
-3
-
 La Direction de l’instruction publique et de la culture règle les détails par voie
 d’ordonnance. *
+3
 
 6 Mandat du corps enseignant
 6.1 Enseignement, éducation, conseil et encadrement
@@ -946,27 +942,26 @@ Art. 53
 Enseignement
 1
 L’enseignement comprend notamment la planification, la préparation, l’organisation, la dispensation des cours et leur évaluation.
-2
-
 Les membres du corps enseignant conçoivent l’enseignement de telle sorte
 qu’il permette la réalisation des objectifs de formation et facilite les processus
 d’apprentissage.
+2
+
 3
 
 Ils évaluent le travail des élèves ainsi que des apprenants et apprenantes.
 Cette évaluation sert à l’analyse, aux bilans de situation, à la promotion de l’apprentissage et à la sélection.
-4
-
 Ils collaborent dans le cadre de leur mandat aux examens de diplôme dans
 leur établissement ainsi qu’aux procédures d’admission et de passage.
+4
 
 430.251.0
 
 20
 
+Ils sont tenus de participer à l’organisation de manifestations scolaires particulières.
 5
 
-Ils sont tenus de participer à l’organisation de manifestations scolaires particulières.
 Art. 54
 Education
 1
@@ -1003,10 +998,9 @@ Art. 58
 Collaboration
 1
 Les membres du corps enseignant collaborent avec les élèves, les apprenants et les apprenantes, les personnes qui ont charge d’éducation, les collègues, la direction d’école, les autorités, les spécialistes, les services spécialisés et les formateurs ainsi qu’avec d’autres personnes faisant partie de l’environnement scolaire.
-2
-
 Ils collaborent avec les institutions de formation dont les élèves sont issus et
 avec celles qui les accueillent, ainsi qu’avec les autorités cantonales.
+2
 
 21
 
@@ -1032,11 +1026,11 @@ participation.
 Le corps enseignant doit consacrer quelque trois pour cent de son temps de
 travail annuel à la formation continue. La direction d’école peut l’y contraindre
 dans cette limite.
-3
-
 Les directions des établissements du degré secondaire II et des écoles supérieures peuvent, dans l’intérêt de l’école tout entière ou de certains membres
 du corps enseignant, modifier la pondération des différents volets du mandat
 du corps enseignant. *
+3
+
 Art. 61
 Obligation de présence
 1
@@ -1047,10 +1041,9 @@ l’enseignement, de l’école et de la qualité ainsi que pour la formation co
 2
 
 Elles sont tenues d’informer les membres du corps enseignant de cette obligation de présence au plus tard neuf mois à l’avance.
-3
-
 Dans des cas d’exception dûment motivés, les directions d’école peuvent libérer un membre du corps enseignant de son obligation de présence. Cette
 exemption doit être compensée.
+3
 
 430.251.0
 
@@ -1078,7 +1071,7 @@ d’école à un bilan sous la forme d’un entretien d’évaluation périodiqu
 Art. 64
 Contenu de l’entretien
 1
-L’entretien d’évaluation périodique est un instrument de pilotage et de promotion de la qualité.
+L’entretien d’évaluation périodique est un instrument de pilotage, de promotion de la qualité et de développement du personnel. *
 2
 
 Il porte notamment sur les points essentiels suivants:
@@ -1107,9 +1100,9 @@ mesures convenus sont consignés par écrit. Les personnes participant à l’en
 
 430.251.0
 
+Ils sont conservés sous forme physique ou électronique dans le dossier personnel du service du personnel compétent. *
 2
 
-Ils sont conservés sous forme physique ou électronique dans le dossier personnel du service du personnel compétent. *
 Art. 66
 Procédure en cas de désaccord
 1
@@ -1156,9 +1149,9 @@ continue à la direction d’école.
 
 24
 
+Sur demande, la direction d’école renseigne l’autorité d’engagement et l’inspection scolaire sur la formation continue du corps enseignant de l’école obligatoire. *
 2
 
-Sur demande, la direction d’école renseigne l’autorité d’engagement et l’inspection scolaire sur la formation continue du corps enseignant de l’école obligatoire. *
 Art. 70
 Autorisation obligatoire
 1
@@ -1168,10 +1161,9 @@ auprès de la direction d’école pour les cours de formation continue qui sont
 
 Les congés visés à l’alinéa 1 peuvent être accordés pour un total de six jours
 ouvrés maximum par année au corps enseignant de l’école obligatoire. *
-3
-
 Aucune autorisation n’est requise pour les cours de formation continue visés
 à l’alinéa 1 qui sont déclarés obligatoires par la Direction de l’instruction publique et de la culture. *
+3
 
 7.2.2 Financement
 Art. 71
@@ -1183,13 +1175,13 @@ et de la culture. *
 
 Il prend à sa charge les frais de remplacement éventuels des membres du
 corps enseignant qui assistent à des manifestations déclarées obligatoires.
-3
-
 Il prend en principe à sa charge les frais de remplacement éventuels des
 membres du corps enseignant qui animent des manifestations de formation
 continue déclarées obligatoires. Si ces derniers perçoivent un honoraire, ils
 participent aux frais de remplacement en rétrocédant au plus la moitié de leurs
 honoraires.
+3
+
 Art. 72
 Autres cours de formation continue
 1
@@ -1206,10 +1198,10 @@ l’institution qui les propose. *
 
 430.251.0
 
-3
-
 En l’absence de convention au sens de l’alinéa 2, les membres du corps enseignant des écoles visées à l’article 2, alinéa 1, lettres a à c LSE peuvent déposer une demande de prise en charge partielle ou totale des coûts, le préavis
 de la direction d’école devant être joint à la demande: *
+3
+
 a * auprès de l’Office de l’école obligatoire et du conseil, après avoir suivi la
 formation, s’ils enseignent dans la partie germanophone du canton et
 b * auprès de la Haute école pédagogique des cantons de Berne, du Jura et
@@ -1218,10 +1210,9 @@ de Neuchâtel, avant la formation, s’ils enseignent dans la partie francophone
 La direction d’école peut déposer une demande de prise en charge des coûts
 auprès des instances visées à l’alinéa 3 pour des cours de formation continue
 destinés au collège des enseignants et des enseignantes. *
-5
-
 Pour les membres du corps enseignant des écoles visées à l’article 2, alinéa
 1, lettres e, g et h LSE qui fréquentent des manifestations de formation continue pour lesquelles il n’existe aucune convention au sens de l’alinéa 2, les directions d’école statuent selon l’intérêt du service sur la prise en charge partielle ou totale des coûts. *
+5
 
 7.2.2a Obligation de rembourser dans les écoles du degré secondaire II
 et dans les écoles supérieures *
@@ -1231,13 +1222,13 @@ Toute personne enseignant dans un établissement visé à l’article 2, alinéa
 lettres e à h LSE qui reçoit une contribution de plus de 3000 francs aux coûts
 d’une formation continue ou se voit accorder un congé payé totalisant plus de
 dix jours ouvrés s’engage par écrit, avant le début de la formation, à rembourser ces dépenses.
-2
-
 Les articles 176 et 178a à 182 OPers s’appliquent par analogie. L’Office des
 services centralisés de la Direction de l’instruction publique et de la culture est
 compétent pour statuer sur une dispense de l’obligation de rembourser ainsi
 que sur le calcul et la facturation conformément aux articles 181 et 182
 OPers. *
+2
+
 3
 
 L’obligation de rembourser naît lorsque l’enseignant ou l’enseignante concernée interrompt sa formation pour des raisons personnelles ou interrompt son
@@ -1260,11 +1251,11 @@ au total. *
 2
 
 Les congés de formation sont accordés dans les limites des moyens financiers disponibles.
-3
-
 En règle générale, un congé de formation est accordé au plus tôt au bout de
 huit années d’enseignement dans une école soumise à la législation sur le statut du corps enseignant ou subventionnée par le canton et, au plus tard, huit
 ans avant l’âge légal de la retraite.
+3
+
 4
 
 Un congé de formation de trois mois au plus peut être accordé jusqu’à quatre
@@ -1274,11 +1265,11 @@ Présentation d’une demande
 1
 En règle générale, les membres du corps enseignant présentent leurs demandes de congé de formation au moins une année à l’avance auprès de la
 commission compétente pour les congés de formation.
-2
-
 Les membres du corps enseignant du degré secondaire II et des écoles supérieures qui enseignent dans la partie germanophone du canton soumettent
 leurs demandes de congé de formation à la section compétente de l’Office des
 écoles moyennes et de la formation professionnelle. *
+2
+
 3
 
 La demande de congé est accompagnée du préavis de la direction d’école et
@@ -1296,12 +1287,12 @@ canton. *
 
 430.251.0
 
-2
-
 La section compétente de l’Office des écoles moyennes et de la formation
 professionnelle statue sur l’admission ou le rejet des demandes de congé de
 formation des enseignants et des enseignantes du degré secondaire II et des
 écoles supérieures qui exercent dans la partie germanophone du canton. *
+2
+
 3
 
 La commission des congés de formation pour la partie francophone du canton
@@ -1326,11 +1317,11 @@ Remplacement
 1
 Le remplacement du ou de la bénéficiaire d’un congé de formation doit être
 assuré par une personne qualifiée.
-2
-
 Les frais de remplacement des bénéficiaires d’un congé de formation sont
 soumis à la répartition des charges s’ils ont été causés par le corps enseignant
 de l’école obligatoire. *
+2
+
 Art. 79
 Obligation d’enseigner
 1
@@ -1343,12 +1334,12 @@ résiliation par l’autorité d’engagement.
 
 28
 
-2
-
 La Section du personnel de l’Office des services centralisés de la Direction de
 l’instruction publique et de la culture peut déduire du traitement le montant à
 rembourser pour autant que cette mesure n’empiète pas sur le minimum vital
 selon le droit des poursuites. *
+2
+
 Art. 80
 
 Commissions d’examen des congés de formation
@@ -1393,10 +1384,10 @@ Neuchâtel.
 
 430.251.0
 
-4
-
 La Direction de l’instruction publique et de la culture désigne le président ou
 la présidente de chaque commission. *
+4
+
 Art. 81
 2 Période de fonction et rééligibilité
 1
@@ -1428,10 +1419,10 @@ payé pour une durée équivalente à trois programmes d’enseignement hebdomad
 exercent une charge publique au sens défini dans l’article 199 OPers, à condition que cette charge doive impérativement être exercée pendant les heures de
 classe et qu’elle n’ait donné lieu au versement d’aucune allocation pour perte
 de traitement.
-2
-
 Si l’exercice de la charge publique considérée implique un congé dont la durée dépasse celle qui est prévue à l’alinéa 1, les frais de remplacement qui en
 découlent (y compris les cotisations de l’employeur) sont facturés à l’enseignant ou l’enseignante concernée à la fin de l’année civile.
+2
+
 3
 
 1)
@@ -1455,11 +1446,11 @@ réglé de leur mandat.
 Il y a préjudice notamment en cas de conflit d’intérêts ou si l’enseignant ou
 l’enseignante est mise à contribution durablement et considérablement. Sont
 également proscrites les activités annexes qui sont incompatibles avec l’activité d’enseignement.
-3
-
 Les membres du corps enseignant sont tenus d’aviser l’autorité d’engagement de toutes les activités annexes rémunérées et de tous les faits pouvant
 nécessiter une autorisation. Les données particulièrement dignes de protection
 ou soumises au secret de fonction ne doivent pas être communiquées.
+3
+
 Art. 86
 Autorisation obligatoire
 1
@@ -1468,9 +1459,9 @@ Les activités annexes devant être annoncées doivent être autorisées par l�
 
 Aucune autorisation n’est requise pour les activités annexes devant être annoncées qui sont exercées par des membres du corps enseignant ayant un
 faible taux d’activité, si le temps consacré à l’activité annexe et à l’accomplissement du mandat du corps enseignant ne dépasse pas au total le temps de travail annuel et s’il n’y a pas de conflit d’intérêts.
+Une nouvelle autorisation doit être demandée en cas de changement considérable de la nature ou de l’ampleur d’une activité annexe autorisée.
 3
 
-Une nouvelle autorisation doit être demandée en cas de changement considérable de la nature ou de l’ampleur d’une activité annexe autorisée.
 Art. 87
 Activités annexes généralement autorisées
 1
@@ -1533,11 +1524,10 @@ scolarité obligatoire. Un pool distinct est prévu pour la direction de l’ens
 
 Les prescriptions de calcul ainsi que les principes applicables à l’utilisation et
 à la répartition des ressources attribuées aux pools sont fixés à l’annexe 4. *
-3
-
 Le service désigné de la Direction de l’instruction publique et de la culture fixe
 le pool de direction ainsi que le pool destiné à la direction de l’enseignement
 spécialisé. *
+3
 
 430.251.0
 
@@ -1553,10 +1543,9 @@ un pool destiné aux tâches spéciales exprimé en pourcentages de degré d’o
 Les prescriptions de calcul ainsi que les principes applicables à l’utilisation et
 à la répartition des ressources attribuées au pool destiné aux tâches spéciales
 sont fixés à l’annexe 4. *
-3
-
 Le service désigné de la Direction de l’instruction publique et de la culture fixe
 le pool destiné aux tâches spéciales. *
+3
 
 9.2b Pools pour les écoles du degré secondaire II *
 Art. 92a *
@@ -1568,10 +1557,10 @@ spéciales.
 
 Les prescriptions de calcul ainsi que les principes applicables à l’utilisation et
 à la répartition des ressources attribuées aux pools sont fixées dans la législation spéciale.
-3
-
 Le service compétent de la Direction de l’instruction publique et de la culture
 fixe les pools. *
+3
+
 Art. 93 *
 
 …
@@ -1603,23 +1592,22 @@ En cas de structures complexes dans les écoles du degré secondaire II et
 dans les écoles supérieures, l’Office des écoles moyennes et de la formation
 professionnelle peut relever d’une classe le traitement alloué à la direction
 d’école. *
-3
-
 Les membres du corps enseignant qui sont rétribués pour l’accomplissement
 de tâches spéciales se voient appliquer la classe de traitement ainsi que les
 échelons préliminaires et les échelons dont ils bénéficient en tant qu’enseignant ou enseignante. Lorsque des classes de traitement différentes sont attribuées pour leur activité d’enseignement, c’est la classe de traitement la plus
 élevée qui est applicable. *
+3
+
 4
 
 L’alinéa 3 de la présente ordonnance s’applique par analogie aux enseignants et enseignantes des établissements du degré secondaire II ou des
 écoles supérieures qui ne disposent pas d’un diplôme d’enseignement pour le
 degré d’enseignement concerné et exercent une fonction au sein de la direction ou accomplissent des tâches spéciales. La Section du personnel de l’Office des services centralisés de la Direction de l’instruction publique et de la
 culture statue sur leur classement. *
-5
-
 Si des pourcentages de degré d’occupation provenant du pool de direction
 sont utilisés pour l’accomplissement de tâches spéciales, le classement
 s’opère conformément à l’alinéa 3. *
+5
 
 9.4 Autres écoles et types d’école
 Art. 96
@@ -1666,12 +1654,12 @@ Transfert dans le nouveau système de rémunération
 Les membres du corps enseignant qui, à l’entrée en vigueur de la présente
 ordonnance, doivent être classés selon les annexes 1 et 2 dans une autre
 classe de traitement seront reclassés.
-2
-
 Les membres du corps enseignant n’ayant plus obtenu de progression
 d’échelons selon l’article 18 de l’ordonnance du 21 décembre 1994 sur le statut
 du personnel enseignant (OSE) sont transférés dans la classe de traitement
 correspondant à leur expérience professionnelle dans son ensemble.
+2
+
 1)
 2)
 
@@ -1683,11 +1671,11 @@ Abrogé par la modification du 25. 9. 2005 de la L sur le statut du corps enseig
 
 430.251.0
 
-3
-
 Les autres membres du corps enseignant garderont leur classe de traitement
 actuelle lors de leur transfert dans le nouveau système de rémunération. Ils accèdent à l’échelon préliminaire ou à l’échelon de traitement identique ou immédiatement supérieur aux échelons dans lesquels se situait le traitement brut
 qu’ils percevaient jusqu’alors.
+3
+
 4
 
 Le classement des membres du corps enseignant est adapté sur demande
@@ -1762,9 +1750,9 @@ Art. T1-1 *
 1
 Les membres du corps enseignant qui, à l'entrée en vigueur de la présente
 ordonnance, doivent être affectés à une classe de traitement inférieure conformément aux annexes 1 et 2 restent affectés à l'ancienne classe de traitement.
+Le classement des membres du corps enseignant n'est pas corrigé si la réduction de leur traitement de base au sens de l'annexe 1 est augmentée à l'entrée en vigueur de la présente ordonnance.
 2
 
-Le classement des membres du corps enseignant n'est pas corrigé si la réduction de leur traitement de base au sens de l'annexe 1 est augmentée à l'entrée en vigueur de la présente ordonnance.
 3
 
 Le classement des membres du corps enseignant est adapté sur demande à
@@ -1783,11 +1771,11 @@ Art. T2-1
 Les enseignants et enseignantes qui, à l'entrée en vigueur de la modification
 de l'annexe 1, doivent être affectés à une classe de traitement plus élevée sont
 reclassés d'office. *
-2
-
 Pour les enseignants et enseignantes dont le traitement de base subit une réduction trop élevée à l'entrée en vigueur de la modification de l'article 29, cette
 réduction sera d'office revue à la baisse en une ou deux fois et au plus tard le
 1er août 2016. *
+2
+
 6)
 
 Abrogée par O du 7.11.2007 sur les écoles moyennes (OEM); RSB 433.121
@@ -1796,32 +1784,31 @@ Abrogée par O du 7.11.2007 sur les écoles moyennes (OEM); RSB 433.121
 
 430.251.0
 
-3
-
 Les enseignants et enseignantes dont le traitement de base n'est pas suffisamment réduit à l'entrée en vigueur de la modification de l'article 29 bénéficient d'une garantie nominale des droits acquis pendant une durée maximale
 de huit années après l'entrée en vigueur de cette modification. Ils ne bénéficieront de la progression individuelle et de la progression générale de leur traitement que lorsque leur classement sera de nouveau conforme aux dispositions
 de l'article 29. *
+3
+
 4
 
 La classe de traitement et les échelons préliminaires attribués sont modifiés
 pour le mois suivant à la demande de l'enseignant ou de l'enseignante si celuici ou celle-ci peut se prévaloir d'une expérience professionnelle supplémentaire
 à l'entrée en vigueur de la modification de l'article 30 ou d'une formation qualifiante complémentaire à l'entrée en vigueur de l'article 14, alinéa 2 LSE. *
-5
-
 Les enseignants et les enseignantes qui, selon l'ancien droit, disposaient des
 compétences d'enseignement et des compétences spécialisées requises pour
 le degré d'enseignement considéré et qui sont réengagés au même degré
 d'enseignement, ne peuvent voir leur engagement assorti de conditions en rapport avec les conditions d'engagement. *
+5
+
 6
 
 Les rapports de travail des enseignants et enseignantes qui ne sont pas titulaires d'un diplôme d'enseignement spécialisé mais qui ont été engagés pour
 une durée indéterminée dans le cadre de la mise en oeuvre de l'article 17 de la
 loi du 19 mars 1992 sur l'école obligatoire sont maintenus sans changement. *
-7
-
 Les enseignants et les enseignantes dont les rapports de travail sont résiliés
 à la suite d'une réorganisation avant l'entrée en vigueur de la présente modification sont soumis aux dispositions de l'ancien droit en matière d'indemnité de
 départ. *
+7
 
 T3 Dispositions transitoires de la modification du 06.04.2022 *
 Art. T3-1 * Droit applicable
@@ -3503,6 +3490,17 @@ Décision
 06.04.2022
 06.04.2022
 06.04.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 46
 Entrée en vigueur
@@ -3525,6 +3523,17 @@ Entrée en vigueur
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -3551,6 +3560,17 @@ Art. 5 al. 3
 Titre T3
 Art. T3-1
 Art. T3-2
+Art. 49 al. 1, a
+Art. 49 al. 1, a1
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 1, d
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
+Art. 49a
+Art. 64 al. 1
+Annexe 3A
 
 modifié
 modifié
@@ -3571,6 +3591,17 @@ modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+Contenu modifié
 
 21-067
 21-067
@@ -3591,6 +3622,17 @@ introduit
 22-037
 22-037
 22-037
+22-110
+22-110
+22-110
+22-110
+22-110
+22-110
+22-110
+22-110
+22-110
+22-110
+22-110
 
 47
 
@@ -4340,10 +4382,10 @@ Art. 48 al. 5
 Art. 49 al. 1
 Art. 49 al. 1, a
 Art. 49 al. 1, a
+Art. 49 al. 1, a
+Art. 49 al. 1, a1
 Art. 49 al. 1, b
 Art. 49 al. 1, b
-Art. 49 al. 1, c
-Art. 49 al. 1, d
 
 01.09.2021
 26.02.2014
@@ -4385,10 +4427,10 @@ Art. 49 al. 1, d
 17.10.2012
 17.10.2012
 26.02.2014
+23.11.2022
+23.11.2022
 22.10.2014
 11.11.2020
-11.11.2020
-17.10.2012
 
 Entrée en vigueur
 01.11.2021
@@ -4431,10 +4473,10 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.08.2014
+01.01.2023
+01.01.2023
 01.01.2015
 01.01.2021
-01.01.2021
-01.01.2013
 
 Modification
 
@@ -4481,9 +4523,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 introduit
+modifié
+modifié
 
 21-067
 14-31
@@ -4525,10 +4567,10 @@ introduit
 12-93
 12-93
 14-31
+22-110
+22-110
 14-96
 20-117
-20-117
-12-93
 
 51
 
@@ -4538,11 +4580,20 @@ Elément
 
 Décision
 
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 1, c
+Art. 49 al. 1, d
+Art. 49 al. 1, d
+Art. 49 al. 2
+Art. 49 al. 3
 Art. 49 al. 3
 Art. 49 al. 3, d
 Art. 49 al. 4
+Art. 49 al. 4
 Art. 49 al. 5
 Art. 49 al. 6
+Art. 49a
 Art. 50 al. 1
 Art. 50 al. 1
 Art. 51 al. 3
@@ -4550,6 +4601,7 @@ Art. 60 al. 3
 Art. 61 al. 1
 Art. 61 al. 1
 Art. 61 al. 1
+Art. 64 al. 1
 Art. 65 al. 1
 Art. 65 al. 2
 Art. 66 al. 1
@@ -4572,6 +4624,200 @@ Art. 72 al. 3, a
 Art. 72 al. 3, a
 Art. 72 al. 3, b
 Art. 72 al. 4
+
+23.11.2022
+11.11.2020
+23.11.2022
+17.10.2012
+23.11.2022
+23.11.2022
+17.10.2012
+23.11.2022
+11.11.2020
+22.10.2014
+23.11.2022
+26.02.2014
+01.09.2021
+23.11.2022
+03.03.2010
+10.01.2013
+01.09.2021
+10.01.2013
+03.03.2010
+10.01.2013
+26.02.2014
+23.11.2022
+11.11.2020
+11.11.2020
+03.03.2010
+03.03.2010
+10.01.2013
+10.01.2013
+01.09.2021
+01.09.2021
+03.03.2010
+10.01.2013
+03.03.2010
+10.01.2013
+01.09.2021
+01.09.2021
+03.03.2010
+01.09.2021
+03.03.2010
+01.09.2021
+03.03.2010
+01.09.2021
+03.03.2010
+03.03.2010
+
+Entrée en vigueur
+01.01.2023
+01.01.2021
+01.01.2023
+01.01.2013
+01.01.2023
+01.01.2023
+01.01.2013
+01.01.2023
+01.01.2021
+01.01.2015
+01.01.2023
+01.08.2014
+01.11.2021
+01.01.2023
+01.08.2010
+01.08.2013
+01.11.2021
+01.08.2013
+01.08.2010
+01.08.2013
+01.08.2014
+01.01.2023
+01.01.2021
+01.01.2021
+01.08.2010
+01.08.2010
+01.08.2013
+01.08.2013
+01.11.2021
+01.11.2021
+01.08.2010
+01.08.2013
+01.08.2010
+01.08.2013
+01.11.2021
+01.11.2021
+01.08.2010
+01.11.2021
+01.08.2010
+01.11.2021
+01.08.2010
+01.11.2021
+01.08.2010
+01.08.2010
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+22-110
+20-117
+22-110
+12-93
+22-110
+22-110
+12-93
+22-110
+20-117
+14-96
+22-110
+14-31
+21-067
+22-110
+10-27
+13-9
+21-067
+13-9
+10-27
+13-9
+14-31
+22-110
+20-117
+20-117
+10-27
+10-27
+13-9
+13-9
+21-067
+21-067
+10-27
+13-9
+10-27
+13-9
+21-067
+21-067
+10-27
+21-067
+10-27
+21-067
+10-27
+21-067
+10-27
+10-27
+
+430.251.0
+
+52
+
+Elément
+
+Décision
+
 Art. 72 al. 5
 Titre 7.2.2a
 Art. 72a
@@ -4582,200 +4828,6 @@ Art. 74 al. 2
 Art. 74 al. 3
 Art. 75 al. 1
 Art. 75 al. 1
-
-17.10.2012
-11.11.2020
-22.10.2014
-26.02.2014
-01.09.2021
-03.03.2010
-10.01.2013
-01.09.2021
-10.01.2013
-03.03.2010
-10.01.2013
-26.02.2014
-11.11.2020
-11.11.2020
-03.03.2010
-03.03.2010
-10.01.2013
-10.01.2013
-01.09.2021
-01.09.2021
-03.03.2010
-10.01.2013
-03.03.2010
-10.01.2013
-01.09.2021
-01.09.2021
-03.03.2010
-01.09.2021
-03.03.2010
-01.09.2021
-03.03.2010
-01.09.2021
-03.03.2010
-03.03.2010
-26.02.2014
-26.02.2014
-26.02.2014
-01.09.2021
-01.09.2021
-10.01.2013
-01.09.2021
-01.09.2021
-03.03.2010
-10.01.2013
-
-Entrée en vigueur
-01.01.2013
-01.01.2021
-01.01.2015
-01.08.2014
-01.11.2021
-01.08.2010
-01.08.2013
-01.11.2021
-01.08.2013
-01.08.2010
-01.08.2013
-01.08.2014
-01.01.2021
-01.01.2021
-01.08.2010
-01.08.2010
-01.08.2013
-01.08.2013
-01.11.2021
-01.11.2021
-01.08.2010
-01.08.2013
-01.08.2010
-01.08.2013
-01.11.2021
-01.11.2021
-01.08.2010
-01.11.2021
-01.08.2010
-01.11.2021
-01.08.2010
-01.11.2021
-01.08.2010
-01.08.2010
-01.08.2014
-01.08.2014
-01.08.2014
-01.11.2021
-01.11.2021
-01.08.2013
-01.11.2021
-01.11.2021
-01.08.2010
-01.08.2013
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-12-93
-20-117
-14-96
-14-31
-21-067
-10-27
-13-9
-21-067
-13-9
-10-27
-13-9
-14-31
-20-117
-20-117
-10-27
-10-27
-13-9
-13-9
-21-067
-21-067
-10-27
-13-9
-10-27
-13-9
-21-067
-21-067
-10-27
-21-067
-10-27
-21-067
-10-27
-21-067
-10-27
-10-27
-14-31
-14-31
-14-31
-21-067
-21-067
-13-9
-21-067
-21-067
-10-27
-13-9
-
-430.251.0
-
-52
-
-Elément
-
-Décision
-
 Art. 75 al. 1
 Art. 75 al. 2
 Art. 75 al. 2
@@ -4810,17 +4862,17 @@ Art. 91 al. 1
 Art. 91 al. 2
 Art. 91 al. 2
 Art. 91 al. 3
-Art. 91 al. 3
-Art. 92
-Art. 92 al. 1
-Art. 92 al. 2
-Art. 92 al. 2
-Art. 92 al. 3
-Art. 92 al. 3
-Titre 9.2b
-Titre 9.2b
-Art. 92a
 
+26.02.2014
+26.02.2014
+26.02.2014
+01.09.2021
+01.09.2021
+10.01.2013
+01.09.2021
+01.09.2021
+03.03.2010
+10.01.2013
 01.09.2021
 10.01.2013
 01.09.2021
@@ -4855,18 +4907,18 @@ Art. 92a
 10.01.2013
 26.02.2014
 01.09.2021
-10.11.2021
-26.02.2014
-26.02.2014
-10.01.2013
-26.02.2014
-26.02.2014
-01.09.2021
-26.02.2014
-05.07.2017
-26.02.2014
 
 Entrée en vigueur
+01.08.2014
+01.08.2014
+01.08.2014
+01.11.2021
+01.11.2021
+01.08.2013
+01.11.2021
+01.11.2021
+01.08.2010
+01.08.2013
 01.11.2021
 01.08.2013
 01.11.2021
@@ -4901,21 +4953,21 @@ Entrée en vigueur
 01.08.2013
 01.08.2015
 01.11.2021
-01.01.2022
-01.08.2015
-01.08.2015
-01.08.2013
-01.08.2015
-01.08.2015
-01.11.2021
-01.08.2015
-01.08.2017
-01.08.2015
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4950,17 +5002,17 @@ modifié
 modifié
 modifié
 modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
 
+14-31
+14-31
+14-31
+21-067
+21-067
+13-9
+21-067
+21-067
+10-27
+13-9
 21-067
 13-9
 21-067
@@ -4995,16 +5047,6 @@ introduit
 13-9
 14-31
 21-067
-21-114
-14-31
-14-31
-13-9
-14-31
-14-31
-21-067
-14-31
-17-036
-14-31
 
 53
 
@@ -5014,6 +5056,16 @@ Elément
 
 Décision
 
+Art. 91 al. 3
+Art. 92
+Art. 92 al. 1
+Art. 92 al. 2
+Art. 92 al. 2
+Art. 92 al. 3
+Art. 92 al. 3
+Titre 9.2b
+Titre 9.2b
+Art. 92a
 Art. 92a al. 3
 Art. 93
 Art. 93
@@ -5048,17 +5100,17 @@ Art. T2-1 al. 3
 Art. T2-1 al. 4
 Art. T2-1 al. 5
 Art. T2-1 al. 6
-Art. T2-1 al. 7
-Titre T3
-Art. T3-1
-Art. T3-2
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
 
+10.11.2021
+26.02.2014
+26.02.2014
+10.01.2013
+26.02.2014
+26.02.2014
+01.09.2021
+26.02.2014
+05.07.2017
+26.02.2014
 01.09.2021
 03.03.2010
 26.02.2014
@@ -5093,67 +5145,67 @@ Annexe 1
 26.02.2014
 26.02.2014
 26.02.2014
-26.02.2014
-06.04.2022
-06.04.2022
-06.04.2022
-08.04.2009
-03.03.2010
-26.02.2014
-26.10.2016
-15.02.2017
-30.05.2018
 
 Entrée en vigueur
-01.11.2021
-01.08.2010
+01.01.2022
 01.08.2015
-01.08.2013
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2010
-01.08.2013
-01.08.2015
-01.11.2021
-01.08.2013
-01.08.2015
-01.11.2021
-01.11.2021
-01.08.2013
-01.11.2021
 01.08.2015
 01.08.2013
 01.08.2015
-01.11.2021
 01.08.2015
 01.11.2021
-01.11.2021
-01.08.2010
-01.08.2010
-01.08.2014
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.05.2022
-01.05.2022
-01.05.2022
-01.08.2009
-01.08.2010
-01.08.2014
 01.08.2017
-01.08.2017
-01.08.2018
+01.08.2015
+01.11.2021
+01.08.2010
+01.08.2015
+01.08.2013
+01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2010
+01.08.2013
+01.08.2015
+01.11.2021
+01.08.2013
+01.08.2015
+01.11.2021
+01.11.2021
+01.08.2013
+01.11.2021
+01.08.2015
+01.08.2013
+01.08.2015
+01.11.2021
+01.08.2015
+01.11.2021
+01.11.2021
+01.08.2010
+01.08.2010
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2014
+01.08.2014
+01.08.2014
 
 Modification
 
 Référence ROB
 
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
 modifié
 modifié
 abrogé
@@ -5188,17 +5240,17 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+21-114
+14-31
+14-31
+13-9
+14-31
+14-31
+21-067
+14-31
+17-036
+14-31
 21-067
 10-27
 14-31
@@ -5233,16 +5285,6 @@ Contenu modifié
 14-31
 14-31
 14-31
-14-31
-22-037
-22-037
-22-037
-09-46
-10-27
-14-31
-16-071
-17-010
-18-044
 
 430.251.0
 
@@ -5252,6 +5294,16 @@ Elément
 
 Décision
 
+Art. T2-1 al. 7
+Titre T3
+Art. T3-1
+Art. T3-2
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
 Annexe 1
 Annexe 1A
 Annexe 1A
@@ -5264,6 +5316,7 @@ Annexe 3A
 Annexe 3A
 Annexe 3A
 Annexe 3A
+Annexe 3A
 Annexe 3B
 Annexe 4
 Annexe 4
@@ -5272,6 +5325,16 @@ Annexe 4
 Annexe 4
 Annexe 4
 
+26.02.2014
+06.04.2022
+06.04.2022
+06.04.2022
+08.04.2009
+03.03.2010
+26.02.2014
+26.10.2016
+15.02.2017
+30.05.2018
 18.12.2019
 26.02.2014
 26.10.2016
@@ -5284,6 +5347,7 @@ Annexe 4
 26.02.2014
 26.10.2016
 15.02.2017
+23.11.2022
 26.02.2014
 18.09.2007
 28.05.2008
@@ -5293,6 +5357,16 @@ Annexe 4
 19.09.2018
 
 Entrée en vigueur
+01.08.2014
+01.05.2022
+01.05.2022
+01.05.2022
+01.08.2009
+01.08.2010
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2018
 01.08.2020
 01.08.2014
 01.08.2017
@@ -5305,6 +5379,7 @@ Entrée en vigueur
 01.08.2014
 01.08.2017
 01.08.2017
+01.01.2023
 01.08.2014
 01.01.2008
 01.08.2008
@@ -5317,6 +5392,16 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 introduit
 Contenu modifié
@@ -5336,7 +5421,18 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
+14-31
+22-037
+22-037
+22-037
+09-46
+10-27
+14-31
+16-071
+17-010
+18-044
 20-003
 14-31
 16-071
@@ -5349,6 +5445,7 @@ Contenu modifié
 14-31
 16-071
 17-010
+22-110
 14-31
 07-99
 08-63
@@ -5983,7 +6080,7 @@ sollicitées pour un poste à plein temps.
 430.251.0-A3A
 
 Annexe 3A à l’article 42, alinéa 2
-(état au 01.08.2017)
+(état au 01.01.2023)
 
 Durée d’enseignement dans le cadre du temps de travail annualisé
 pour des leçons de 45 minutes (école obligatoire et degré
@@ -6026,19 +6123,19 @@ hebdomadaire
 
 28
 
-3.5714
+3.57
 
 38
 
 29
 
-3.4483
+3.45
 
 39
 
 26
 
-3.8462
+3.85
 
 38
 37
@@ -6060,21 +6157,21 @@ hebdomadaire
 33
 34
 
-3.7037
-3.6363
-3.5714
-3.4483
-3.3333
-3.2258
-3.1250
-3.0303
-2.9412
+3.70
+3.64
+3.57
+3.45
+3.33
+3.23
+3.13
+3.03
+2.94
 
 39
 
 35
 
-2.8571
+2.86
 
 38
 37
@@ -6094,20 +6191,20 @@ hebdomadaire
 43
 44
 
-2.7778
-2.7027
-2.6316
-2.5641
-2.4691
-2.4096
-2.3256
-2.2727
+2.78
+2.70
+2.63
+2.56
+2.47
+2.41
+2.33
+2.27
 
 30
 
 45,5
 
-2.1978
+2.20
 
 Remarques
 
@@ -6168,13 +6265,13 @@ HarmoS])
 
 25
 
-4.0000
+4.00
 
 38
 
 26
 
-3.8462
+3.85
 
 37
 36
@@ -6194,20 +6291,20 @@ HarmoS])
 31,5
 33
 
-3.7736
-3.7037
-3.5714
-3.4483
-3.3333
-3.2787
-3.1746
-3.0303
+3.77
+3.70
+3.57
+3.45
+3.33
+3.28
+3.17
+3.03
 
 39
 
 24
 
-4.1667
+4.17
 
 38
 37
@@ -6229,27 +6326,27 @@ HarmoS])
 30,5
 31,5
 
-4.0816
-3.9216
-3.8462
-3.7736
-3.6364
-3.5088
-3.3333
-3.2787
-3.1746
+4.08
+3.92
+3.85
+3.77
+3.64
+3.51
+3.33
+3.28
+3.17
 
 39
 
 23
 
-4.3478
+4.35
 
 38
 
 23,5
 
-4.2553
+4.26
 
 Remarques:
 1. enseignement professionnel pratique, cf. article 46
