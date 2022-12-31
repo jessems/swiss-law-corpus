@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211481/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die beruflichen Tätigkeiten im Gesundheitswesen
 (Gesundheitsverordnung, GesV)
-vom 24.10.2001 (Stand 01.01.2022)
+vom 24.10.2001 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung von Artikel 14 bis 38 des Gesundheitsgesetzes vom 2. Dezember 19841) (GesG) und des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 20002) (Heilmittelgesetz, HMG) und
@@ -44,7 +44,6 @@ g*
 h
 i
 k
-1)
 
 Ärztinnen und Ärzte,
 Zahnärztinnen und Zahnärzte,
@@ -61,6 +60,7 @@ BSG 811.01
 SR 812.21
 * Änderungstabellen am Schluss des Erlasses
 01-79
+1)
 2)
 
 811.111
@@ -113,11 +113,11 @@ Die zuständige Stelle kann bei Bedarf weitere Unterlagen verlangen.
 3
 
 Über die Anerkennung von Diplomen, Ausbildungsabschlüssen, Fähigkeitsausweisen und praktischen Tätigkeiten entscheidet die zuständige Stelle.
-4
-
 Ist die Fachperson bereits Inhaberin einer Berufsausübungsbewilligung eines
 anderen Kantons, wird die Bewilligung nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
 BGBM1)) anerkannt. *
+4
+
 Art. 4
 Ausländische Fähigkeitsausweise
 1
@@ -130,10 +130,10 @@ SR 943.021
 
 811.111
 
-2
-
 Für berufliche Tätigkeiten des Gesundheitswesens, für die nach der Bundesgesetzgebung ein eidgenössisches Diplom verlangt wird, werden ausländische
 Fähigkeitsausweise nur nach Massgabe des Bundesrechts und des Staatsvertragsrecht anerkannt. *
+2
+
 3
 
 Bei Tätigkeiten, bei denen als Bewilligungsvoraussetzung ein gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von
@@ -180,10 +180,10 @@ Aufgehoben durch GRB vom 31. 1. 2007 betreffend den Beitritt des Kantons Bern zu
 
 4
 
-2
-
 Die zusätzliche Bewilligung nach Artikel 58 Absatz 2 Buchstabe f für die Vornahme von kapillaren Blutentnahmen und Impfungen wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller nachweisen kann, dass abgeschlossene
 Räumlichkeiten sowie eine Ausrüstung für Notfallsituationen vorhanden sind. *
+2
+
 Art. 6a *
 
 …
@@ -208,9 +208,9 @@ Betriebsführung
 1
 Die Inhaberin oder der Inhaber einer Betriebsbewilligung sorgt dafür, dass der
 Betrieb vorschriftsgemäss geführt wird und die Dienstleistungen ausschliesslich durch Personen angeboten werden, die über die dafür erforderliche fachliche Qualifikation sowie über die gegebenenfalls erforderliche Berufsausübungsbewilligung verfügen.
+Die Betriebsleiterin oder der Betriebsleiter eines Betriebs nach Artikel 5 Buchstaben a bis c muss den Betrieb persönlich führen und während der Öffnungszeiten in der Regel anwesend sein.
 2
 
-Die Betriebsleiterin oder der Betriebsleiter eines Betriebs nach Artikel 5 Buchstaben a bis c muss den Betrieb persönlich führen und während der Öffnungszeiten in der Regel anwesend sein.
 3
 
 Auf Geschäftsanschriften und in Ankündigungen eines Betriebs nach Artikel 5
@@ -381,10 +381,10 @@ SR 811.11
 
 8
 
-2
-
 Sie sind allein berechtigt, folgende Verrichtungen im Mund der Patientinnen
 und Patienten auszuüben, soweit die kantonale oder eidgenössische Gesetzgebung nichts anderes bestimmt
+2
+
 a
 b
 c
@@ -425,9 +425,8 @@ Art. 20 *
 Bewilligungsvoraussetzung
 1
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 MedBG.
-2
-
 Die zusätzliche Bewilligung nach Artikel 19 Absatz 2 wird erteilt, wenn die gesuchstellende Person über eine hinreichende fachliche Weiterbildung verfügt. *
+2
 
 2.4 Chiropraktorinnen und Chiropraktoren
 Art. 21
@@ -469,9 +468,8 @@ Art. 24
 
 Bewilligungsvoraussetzungen
 
-6
-
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 24 des Bundesgesetzes vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)1). *
+6
 
 2.6 Hebammen und Entbindungspfleger *
 Art. 25
@@ -498,11 +496,10 @@ SR 935.81
 
 10
 
-2
-
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
 GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
 höchstens einem Jahr anerkennen. *
+2
 
 2.7 Diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner *
 Art. 27
@@ -522,11 +519,10 @@ Art. 28
 Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind. *
-2
-
 Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms
 während mindestens zwei Jahren unter fachlich-pflegerischer Aufsicht ausgeübt haben. Das GA kann eine gleichwertige berufliche Tätigkeit im Ausland im
 Umfang von höchstens einem Jahr anerkennen. *
+2
 
 2.8 Physiotherapeutinnen und Physiotherapeuten
 Art. 29
@@ -573,11 +569,10 @@ Art. 32
 Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2
-
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
 GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
 höchstens einem Jahr anerkennen. *
+2
 
 2.10 Augenoptikerinnen und Augenoptiker
 Art. 33
@@ -609,17 +604,17 @@ Optometrische Messungen und Anpassungen von Kontaktlinsen *
 Optometrische Messungen und Anpassungen von Kontaktlinsen dürfen nur
 von Augenoptikerinnen und Augenoptikern durchgeführt werden, die im Besitz
 der entsprechenden Fähigkeitsausweise gemäss Artikel 36 Absatz 2 Buchstabe b sind. *
-2
-
 Augenoptikerinnen und Augenoptiker, welche die höhere Fachausbildung absolvieren, dürfen optometrische Messungen und Anpassungen von Kontaktlinsen unter fachlicher Aufsicht und Verantwortung einer Person nach Absatz 1
 vornehmen. *
+2
+
 3
 
 Optometrische Messungen und Anpassungen von Kontaktlinsen sind in einem abgetrennten Raum, der die dafür erforderlichen Einrichtungen aufweist,
 durchzuführen. *
+Bei Kindern unter sechzehn Jahren dürfen erstmalige optometrische Messungen und erstmalige Anpassungen von Kontaktlinsen erst nach vorgängiger augenärztlicher Untersuchung durchgeführt werden. *
 4
 
-Bei Kindern unter sechzehn Jahren dürfen erstmalige optometrische Messungen und erstmalige Anpassungen von Kontaktlinsen erst nach vorgängiger augenärztlicher Untersuchung durchgeführt werden. *
 5
 
 …*
@@ -716,11 +711,10 @@ Art. 42
 Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
-2
-
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
 GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
 höchstens einem Jahr anerkennen. *
+2
 
 2.14 Podologinnen und Podologen
 Art. 43
@@ -764,10 +758,10 @@ Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
 verfügen. *
-2
-
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
 die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
+2
+
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, System und
@@ -821,11 +815,10 @@ Bewilligungsvoraussetzungen
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über ein Diplom als diplomierte Dentalhygienikerin HF oder als diplomierter Dentalhygieniker HF oder über ein gemäss
 der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung
 von Ausbildungsabschlüssen anerkanntes Diplom verfügen. *
-2
-
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
 GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
 höchstens einem Jahr anerkennen. *
+2
 
 2.16 Heilpraktikerinnen und Heilpraktiker
 Art. 47
@@ -859,10 +852,10 @@ Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
 verfügen. *
-2
-
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
 die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
+2
+
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik, Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens,
@@ -875,10 +868,10 @@ Therapieformen der Heilpraktik gemäss Artikel 47 Absatz1.
 3
 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
 unter fachlicher Aufsicht ausgeübt haben.
-4
-
 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
+4
+
 5
 
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
@@ -899,10 +892,10 @@ Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchste
 
 18
 
-2
-
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
 die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
+2
+
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens,
@@ -912,10 +905,10 @@ den Regeln der Homöopathie.
 3
 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
 unter fachlicher Aufsicht ausgeübt haben.
-4
-
 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
+4
+
 5
 
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
@@ -932,10 +925,10 @@ Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
 verfügen. *
-2
-
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
 die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
+2
+
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens,
@@ -944,19 +937,17 @@ Anamnese, Befunderhebung, Meridiansysteme, Elementenlehre, Punktlokalisation und
 3
 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
 unter fachlicher Aufsicht ausgeübt haben.
-4
-
 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
+4
 
 19
 
 811.111
 
-5
-
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
 gleichwertig sind. *
+5
 
 2.19 Therapeutinnen und Therapeuten der TCM
 Art. 53
@@ -993,10 +984,9 @@ unter fachlicher Aufsicht ausgeübt haben.
 
 Die Fachkommission natürliche Heilmethoden erarbeitet zu Handen der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
-5
-
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
 gleichwertig sind. *
+5
 
 811.111
 
@@ -1043,11 +1033,10 @@ BSG 439.182.6
 
 811.111
 
-2
-
 Als Drogerie gilt jede Einrichtung, die unter fachlicher Leitung einer Drogistin
 oder eines Drogisten Detailhandel mit Arzneimitteln der Abgabekategorien D
 und E treibt. *
+2
 
 3.1.2 Aufgaben
 Art. 58
@@ -1140,16 +1129,16 @@ der übrigen Vorräte stattfinden kann. *
 
 811.111
 
+Die öffentliche Apotheke muss dem Publikum direkt zugänglich sein, insbesondere auch im Notfalldienst.
 3
 
-Die öffentliche Apotheke muss dem Publikum direkt zugänglich sein, insbesondere auch im Notfalldienst.
 4
 
 …*
 
+Das Publikum darf keinen freien Zugriff auf Arzneimittel der Abgabekategorien A bis D haben. *
 5
 
-Das Publikum darf keinen freien Zugriff auf Arzneimittel der Abgabekategorien A bis D haben. *
 Art. 64
 Privatapotheken
 1
@@ -1169,16 +1158,15 @@ Das GA führt vor der Bewilligungserteilung eine Inspektion durch und überprüf
 Bei Wechsel der Betriebsleitung und soweit es verordnungswidrige Zustände
 oder ein entsprechender Verdacht notwendig machen, nimmt das GA zusätzliche Inspektionen vor. Diese können jederzeit und so oft als nötig durchgeführt
 werden (ausserordentliche Inspektionen). *
-3
-
 Das GA kann eidgenössisch diplomierte Apothekerinnen und Apotheker, Drogistinnen und Drogisten sowie Ärztinnen und Ärzte mit der Durchführung von
 Inspektionen beauftragen. Die GSI bestimmt die Inspektorinnen und Inspektoren auf Antrag des GA und legt ihre Entschädigung fest. *
+3
+
 4
 
 Das GA kann im Rahmen der Marktüberwachung unentgeltlich die zur Überwachung der Sicherheit der Heilmittel notwendigen Muster erheben, die erforderlichen Auskünfte oder Unterlagen verlangen und jede erforderliche Unterstützung anfordern. *
-5
-
 Es erlässt Richtlinien zur Gewährleistung einer einheitlichen Inspektionspraxis. *
+5
 
 811.111
 
@@ -1201,10 +1189,10 @@ Art. 67 *
 Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie ist für
 die Qualität der in den Apotheken- oder Drogerieräumen befindlichen Heilmittel
 verantwortlich.
-2
-
 An Heilmitteln festgestellte Mängel, welche die Heilmittelsicherheit beeinträchtigen können, sind sofort dem Schweizerischen Heilmittelinstitut und dem
 GA zu melden. *
+2
+
 3
 
 Verluste von Betäubungsmitteln sind dem GA unverzüglich zu melden. *
@@ -1213,9 +1201,9 @@ Verluste von Betäubungsmitteln sind dem GA unverzüglich zu melden. *
 Art. 68
 1
 Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie hat einem erkennbaren Arzneimittelmissbrauch entgegenzutreten. *
+Bei begründetem Verdacht auf Missbrauch ist die Arzneimittelabgabe zu verweigern und mit der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, Rücksprache zu nehmen. *
 2
 
-Bei begründetem Verdacht auf Missbrauch ist die Arzneimittelabgabe zu verweigern und mit der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, Rücksprache zu nehmen. *
 3
 
 Schwerwiegende Fälle sind sofort dem Schweizerischen Heilmittelinstitut und
@@ -1244,20 +1232,19 @@ Name und Jahrgang der Patientin oder des Patienten enthält.
 2
 Entdeckt oder vermutet die Apothekerin oder der Apotheker mögliche Wechselwirkungen mit anderen Arzneimitteln, welche die Patientin oder der Patient
 anwendet, oder einen Irrtum seitens der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, so ist mit dieser unverzüglich Rücksprache zu nehmen. *
-3
-
 Die Apothekerin oder der Apotheker ist verpflichtet, die Patientinnen und Patienten auf den sachgerechten Gebrauch der ärztlich verschriebenen Heilmittel
 hinzuweisen. *
+3
+
 4
 
 Vermutet die Apothekerin oder der Apotheker eine Fälschung oder Verfälschung der ärztlichen Verschreibung, so hat sie oder er vor deren Ausführung
 mit der von der vermuteten Fälschung oder Verfälschung betroffenen Fachperson Kontakt aufzunehmen. Ist dies nicht möglich, wird im Falle der vermuteten
 Verfälschung die minimale Menge des Arzneimittels abgegeben und die betroffene Fachperson nachträglich orientiert. Mutmasslich gefälschte ärztliche Verschreibungen dürfen nicht ausgeführt werden. Sie sind zurückzubehalten und
 dem GA zuzustellen. *
-5
-
 Bei der Abgabe von kontrollierten Substanzen kann die Apothekerin oder der
 Apotheker die Identität der Patientin oder des Patienten überprüfen. *
+5
 
 1)
 
@@ -1282,10 +1269,10 @@ Art. 71 *
 Repetition
 1
 Eine ärztliche Verschreibung ist grundsätzlich drei Monate ab Ausstellungsdatum gültig.
-2
-
 Ist die ärztliche Verschreibung als «Dauerrezept» gekennzeichnet, so ist sie
 ein Jahr gültig.
+2
+
 3
 
 Die Fachperson, welche die ärztliche Verschreibung ausstellt, kann eine
@@ -1344,11 +1331,11 @@ Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können.
 Zugelassene Arzneimittel sind grundsätzlich in der Originalpackung mit der
 Arzneimittel-Patienteninformation als Packungsbeilage abzugeben, es sei
 denn, die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, verlange eine Abgabe «ohne Packung» oder «ohne Prospekt». *
-2
-
 Arzneimittel, die auf ärztliche Verschreibung abgegeben werden, sind mit
 dem Namen der Patientin oder des Patienten, mit dem Abgabeort sowie mit
 Angaben über die Dosierung zu beschriften. *
+2
+
 3
 
 …*
@@ -1361,10 +1348,10 @@ Verschreibung, Abgabe und Anwendung von Heilmitteln *
 Die Verschreibung, die Abgabe und die Anwendung von Heilmitteln richten
 sich nach den Artikeln 23 bis 26 und Artikel 48 HMG, den Artikeln 23 bis 27b
 VAM sowie den Artikeln 16 bis 20 der Medizinprodukteverordnung des Bundesrates vom 17. Oktober 2001 (MepV)1). *
-2
-
 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
 und verschreibungspflichtiger Arzneimittel (Art. 27a Abs. 1 und 2 VAM) berechtigt:
+2
+
 a
 b
 c
@@ -1393,10 +1380,10 @@ Artikel 19 Absatz 2 berechtigt. *
 
 Das GA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch
 die in Absatz 2 Buchstaben c bis f genannten Fachpersonen angewendet werden dürfen (Art. 27a Abs. 3 VAM). *
-4
-
 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
 Arzneimittel, die üblicherweise zu ihrem Tätigkeitsbereich gehören, berechtigt:
+4
+
 a
 b
 c
@@ -1412,10 +1399,9 @@ Therapeutinnen und Therapeuten der TCM.
 Inhaberinnen und Inhaber einer Bewilligung zur Führung einer Privatapotheke
 nach Artikel 32 GesG müssen ihre Patientinnen und Patienten darauf hinweisen, dass die Arzneimittel von ihrer Privatapotheke oder von einer öffentlichen
 Apotheke freier Wahl bezogen werden können.
-6
-
 Als Erstversorgung im Sinne von Artikel 31 Absatz 2 GesG gilt in der Regel
 die einmalige Abgabe der kleinsten Originalpackung eines Präparats. *
+6
 
 3.2.2 … *
 Art. 76–84 *
@@ -1448,6 +1434,9 @@ Verfügungen der zuständigen Stelle können nach den Bestimmungen des
 Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2) bei
 der Gesundheits-, Sozial- und Integrationsdirektorin oder beim Gesundheits-,
 Sozial- und Integrationsdirektor angefochten werden. *
+Art. 87a * Endabrechnung aus Leistungsverträgen
+1
+Das Gesundheitsamt verfügt die Endabrechnungen aus den Leistungsverträgen nach Artikel 4 Absatz 2 GesG spätestens ein Jahr nach Vertragsende.
 
 5 Übergangs- und Schlussbestimmungen
 Art. 88
@@ -1467,28 +1456,30 @@ Die Richtlinien nach Artikel 48 Absatz 4, Artikel 50 Absatz 4, Artikel 52 Absatz
 4, Artikel 54 Absatz 4 und Artikel 56 Absatz 4 sind durch die Fachkommission
 natürliche Heilmethoden zu Handen der GEF bis spätestens 1. Juni 2003 zu
 erarbeiten.
-2
-
 Gesuche für Berufsausübungsbewilligungen gemäss Artikel 2 Buchstaben q
 bis u werden ab Vorliegen der einschlägigen Richtlinien in der Reihenfolge des
 Eingangs bearbeitet. Dem KAZA wird für Gesuche um Erteilung einer Bewilligung, die vollständig eingereicht sind, ab Vorliegen der einschlägigen Richtlinien eine Übergangsfrist für das Ausstellen der Bewilligung von sieben Monaten
 gewährt.
+2
+
 Art. 90
 Änderung eines Erlasses
 1
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV) wird wie folgt geändert:
+
+2)
+
+BSG 155.21
+
+811.111
+
+30
+
 Art. 91
 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-
-2)
-
-Verordnung vom 15. August 1911 betreffend die Assistenten und Stellvertreter der Ärzte, Zahnärzte und Tierärzte
-BSG 155.21
-
-811.111
 2.
 3.
 4.
@@ -1503,8 +1494,7 @@ BSG 155.21
 13.
 14.
 
-30
-
+Verordnung vom 15. August 1911 betreffend die Assistenten und Stellvertreter der Ärzte, Zahnärzte und Tierärzte
 Verordnung vom 3. Dezember 19965 betreffend die Ausübung der Zahnheilkunde
 Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die
 Zahntechniker
@@ -1534,15 +1524,17 @@ Art. T1-1 *
 1
 Spitex-Organisationen, die nach Artikel 5 Buchstabe d neu der Bewilligungspflicht unterstehen, haben bis spätestens 30. Juni 2011 ein Gesuch um Erteilung einer Betriebsbewilligung beim ALBA einzureichen.
 
+31
 Bern, 24. Oktober 2001
 
+811.111
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-31
-
 811.111
+
+32
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1765,7 +1757,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-811.111
+33
 Beschluss
 26.10.2005
 26.10.2005
@@ -1813,7 +1805,7 @@ Beschluss
 26.10.2005
 26.10.2005
 
-32
+811.111
 Inkrafttreten
 01.01.2006
 01.01.2006
@@ -2002,7 +1994,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-33
+811.111
 Beschluss
 26.10.2005
 26.10.2005
@@ -2050,7 +2042,7 @@ Beschluss
 27.10.2010
 27.10.2010
 
-811.111
+34
 Inkrafttreten
 01.01.2006
 01.01.2006
@@ -2239,7 +2231,7 @@ BAG-Fundstelle
 10-96
 10-96
 
-811.111
+35
 Beschluss
 27.10.2010
 27.10.2010
@@ -2287,7 +2279,7 @@ Beschluss
 16.12.2020
 16.12.2020
 
-34
+811.111
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -2476,7 +2468,7 @@ BAG-Fundstelle
 21-001
 21-001
 
-35
+811.111
 Beschluss
 16.12.2020
 16.12.2020
@@ -2524,7 +2516,7 @@ Beschluss
 30.06.2021
 30.06.2021
 
-811.111
+36
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -2713,7 +2705,7 @@ BAG-Fundstelle
 21-057
 21-057
 
-811.111
+37
 Beschluss
 30.06.2021
 30.06.2021
@@ -2740,8 +2732,9 @@ Beschluss
 24.11.2021
 24.11.2021
 24.11.2021
+23.11.2022
 
-36
+811.111
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -2768,6 +2761,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Element
 Art. 59 Abs. 2, b
@@ -2795,6 +2789,7 @@ Art. 75 Abs. 3
 Art. 5 Abs. 1, d
 Art. 6a
 Art. 14a Abs. 2, c
+Art. 87a
 
 Änderung
 geändert
@@ -2822,6 +2817,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 
 BAG-Fundstelle
 21-057
@@ -2849,10 +2845,11 @@ BAG-Fundstelle
 21-122
 21-122
 21-122
-
-37
+22-105
 
 811.111
+
+38
 
 Änderungstabelle - nach Artikel
 Element
@@ -3075,7 +3072,7 @@ BAG-Fundstelle
 21-057
 05-124
 
-811.111
+39
 Element
 Art. 12 Abs. 3, c
 Art. 13
@@ -3123,7 +3120,7 @@ Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 34 Abs. 3
 
-38
+811.111
 Beschluss
 15.11.2017
 27.10.2010
@@ -3312,7 +3309,7 @@ BAG-Fundstelle
 10-96
 10-96
 
-39
+811.111
 Element
 Art. 34 Abs. 4
 Art. 34 Abs. 5
@@ -3360,7 +3357,7 @@ Art. 58 Abs. 2
 Art. 58 Abs. 2, a
 Art. 58 Abs. 2, b
 
-811.111
+40
 Beschluss
 27.10.2010
 27.10.2010
@@ -3549,7 +3546,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-811.111
+41
 Element
 Art. 58 Abs. 2, c
 Art. 58 Abs. 2, c
@@ -3597,7 +3594,7 @@ Art. 65 Abs. 3
 Art. 65 Abs. 3
 Art. 65 Abs. 3
 
-40
+811.111
 Beschluss
 26.10.2005
 30.06.2021
@@ -3786,7 +3783,7 @@ BAG-Fundstelle
 18-009
 21-001
 
-41
+811.111
 Element
 Art. 65 Abs. 3
 Art. 65 Abs. 4
@@ -3834,7 +3831,7 @@ Art. 73 Abs. 2, a
 Art. 73 Abs. 2, a
 Art. 74
 
-811.111
+42
 Beschluss
 30.06.2021
 26.10.2005
@@ -4023,7 +4020,7 @@ BAG-Fundstelle
 21-057
 05-124
 
-811.111
+43
 Element
 Art. 74 Abs. 1
 Art. 74 Abs. 2
@@ -4048,10 +4045,11 @@ Art. 83
 Art. 84
 Art. 86 Abs. 1
 Art. 87 Abs. 1
+Art. 87a
 Titel T1
 Art. T1-1
 
-42
+811.111
 Beschluss
 26.10.2005
 26.10.2005
@@ -4076,6 +4074,7 @@ Beschluss
 26.10.2005
 16.12.2020
 16.12.2020
+23.11.2022
 27.10.2010
 27.10.2010
 
@@ -4103,6 +4102,7 @@ Inkrafttreten
 01.01.2006
 01.03.2021
 01.03.2021
+01.01.2023
 01.01.2011
 01.01.2011
 
@@ -4132,6 +4132,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 
 BAG-Fundstelle
 05-124
@@ -4157,5 +4158,6 @@ BAG-Fundstelle
 05-124
 21-001
 21-001
+22-105
 10-96
 10-96
