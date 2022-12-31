@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221708/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Finanzausgleichsgesetz (FAG)
-Vom 25. Juni 2009 (Stand 1. Januar 2022)
+Vom 25. Juni 2009 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 135 der Kantonsverfassung vom 17. Mai 19841),
 beschliesst:2)
@@ -84,13 +84,12 @@ Einwohnerzahl.
 § 5*
 Horizontaler Ausgleich
 1
-Einwohnergemeinden, deren Steuerkraft über einem bestimmten Ausgleichsniveau liegt (kurz: Gebergemeinden), leisten Beiträge in den horizontalen Ausgleich an Einwohnergemeinden, deren Steuerkraft darunter liegt (kurz: Empfängergemeinden).
+Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt
+(«Gebergemeinden»), leisten Beiträge an Einwohnergemeinden, deren Steuerkraft darunterliegt («Empfängergemeinden»). *
 2
-Der Regierungsrat legt in der Verordnung die Höhe des Ausgleichsniveaus
-fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission. *
+Der Regierungsrat legt das Ausgleichsniveau für das Folgejahr mittels Verfügung («Finanzausgleichsverfügung») fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission. *
 3
-Das Ausgleichsniveau gilt jeweils für 3 Jahre, erstmals für die Jahre 2016–
-2018.
+…*
 § 6*
 Gebergemeinden
 1
@@ -104,7 +103,8 @@ dieser Differenz multipliziert mit ihrer Einwohnerzahl.
 § 6a *
 Empfängergemeinden
 1
-Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Abs. 2.
+Die Empfängergemeinden erhalten die Differenz zwischen ihrer Steuerkraft
+und dem Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -112,21 +112,20 @@ GS 36.1176
 185
 
 3
-
-Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl,
-erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten
-Beitrag.
 2
+
+…*
 
 § 6b *
-Zusatz, Reduktion, Ausgleichsfonds
+Ausgleichsfonds und Anpassung des Ausgleichsniveaus *
 1
-Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis
-zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem
-Abschöpfungssatz von 17 % entsprechen würde. Er wird einem Fonds («Ausgleichsfonds») entnommen. *
+Leisten die Gebergemeinden höhere Beiträge als dass die Empfängergemeinden erhalten, wird die Differenz in den Ausgleichsfonds eingelegt. *
 2
-Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum
-Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
+Leisten die Gebergemeinden geringere Beiträge als dass die Empfängergemeinden erhalten, wird die Differenz dem Ausgleichsfonds entnommen. *
+3
+Das Ausgleichsniveau wird im Finanzausgleichsjahr angepasst, wenn der
+Ausgleichsfonds ansonsten eine gewisse Grenze unter- oder überschreiten
+würde. Der Regierungsrat regelt die Einzelheiten in der Verordnung. *
 § 7*
 
 …
@@ -156,6 +155,9 @@ Der einzelne Gemeindebeitrag beträgt jährlich CHF 10.– pro Einwohner.
 Härtebeitrag *
 1
 Eine Einwohnergemeinde erhält einen Härtebeitrag aus einem Fonds («Härtefonds»), wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte. *
+2
+Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der
+Gemeindefinanzverordnung geführtes Rechnungswesen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -163,11 +165,6 @@ GS 36.1176
 185
 
 4
-
-Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der
-Gemeindefinanzverordnung geführtes Rechnungswesen.
-2
-
 § 9*
 
 …
@@ -215,6 +212,13 @@ Der Beitrag richtet sich nach der Anzahl Indexpunkte über dem kantonalen
 Durchschnitt.
 3
 Der Regierungsrat regelt die Definition des Sozialindex'.
+§ 13
+Nicht-Siedlungsfläche
+1
+Einwohnergemeinden, deren Anteil Nicht-Siedlungsfläche an der Gesamtfläche grösser ist als der entsprechende kantonale Durchschnitt, erhalten einen
+Beitrag als Lastenabgeltung für die Nicht-Siedlungsfläche. *
+2
+Der Beitrag richtet sich nach der Fläche über dem kantonalen Durchschnitt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -224,13 +228,6 @@ GS 36.1176
 
 5
 
-§ 13
-Nicht-Siedlungsfläche
-1
-Einwohnergemeinden, deren Anteil Nicht-Siedlungsfläche an der Gesamtfläche grösser ist als der entsprechende kantonale Durchschnitt, erhalten einen
-Beitrag als Lastenabgeltung für die Nicht-Siedlungsfläche. *
-2
-Der Beitrag richtet sich nach der Fläche über dem kantonalen Durchschnitt.
 § 14 *
 Gesamtbetrag, Berechnung
 1
@@ -247,16 +244,27 @@ die Berechnungsgrundlagen und Berechnungsweisen der Lastenabgeltungen.
 …
 
 4 Kompensationsleistungen *
-§ 15a * Leistung der Einwohnergemeinden
+§ 15a *
+
+Leistung der Einwohnergemeinden, vergangene Aufgabenverschiebungen *
 1
-Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme», «Kindes- und Erwachsenenschutzbehörde» und «Ambulante Kinder- und
-Jugendhilfe» leisten die Einwohnergemeinden dem Kanton jährlich
-CHF 8'550'000.–. *
+Zur Kompensation vergangener Aufgabenverschiebungen leisten die
+Einwohnergemeinden dem Kanton: *
 a. * …
 b. * …
 c. * …
+d. * im Jahr 2023 CHF 6'650'000.–,
+e. * im Jahr 2024 CHF 4'750'000.–,
+f. * im Jahr 2025 CHF 2'850'000.–,
+g. * im Jahr 2026 CHF 950'000.–.
 1bis
 …*
+2
+Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+§ 15abis * Leistung des Kantons, vergangene Aufgabenverschiebungen
+1
+Zur Kompensation vergangener Aufgabenverschiebungen leistet der Kanton
+den Einwohnergemeinden ab dem Jahr 2027 jährlich CHF 950'000.–.
 2
 Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 § 15b * Leistung des Kantons, Primarschule
@@ -267,9 +275,6 @@ a.
 im Jahr 2015 CHF 14'537'500.–,
 b.
 in den folgenden Jahren jährlich CHF 34'890'000.–.
-2
-Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -277,6 +282,9 @@ GS 36.1176
 185
 
 6
+
+Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
+2
 
 § 15c * Leistungen des Kantons, Ergänzungsleistungen
 1
@@ -323,7 +331,6 @@ Das Finanzausgleichsgesetz vom 5. Juni 20039) wird aufgehoben.
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
-
 3)
 4)
 5)
@@ -348,6 +355,7 @@ GS 36.1176
 
 185
 
+6 Übergangsbestimmungen *
 § 21 *
 Übergangsbeiträge
 1
@@ -365,11 +373,30 @@ Die Übergangsbeiträge betragen im Jahr 2016 80 %, im Jahr 2017 60 %, im
 Jahr 2018 40 % und im Jahr 2019 20 % der Differenz gemäss Abs. 2.
 4
 In der Verordnung werden die Differenzbeträge gemäss Abs. 2 für die betroffenen Einwohnergemeinden festgeschrieben.
+§ 21a * Übergangsregelung Vermögenssteuerreform I
+1
+Zur Abfederung der Auswirkungen der Vermögenssteuerreform I leistet der
+Kanton den Einwohnergemeinden in Ergänzung zur reduzierten Kompensationsleistung gemäss § 15a und § 15abis:
+a.
+im Jahr 2023 CHF 7'600'000.–,
+b.
+im Jahr 2024 CHF 5'700'000.–,
+c.
+im Jahr 2025 CHF 3'800'000.–,
+d.
+im Jahr 2026 CHF 1'900'000.–.
+2
+Der einzelne Gemeindeanteil richtet sich nach den Vermögenssteuererträgen
+von natürlichen Personen der Rechnungsjahre 2018–2020.
 § 22 *
 Übertragung Fondsvermögen
 1
 Auf den 1. Januar 2019 hin werden aus dem Ausgleichsfonds CHF 4 Mio. in
 den Härtefonds übertragen.
+§ 23 *
+Übergangsbestimmungen zur Teilrevision vom 30. Juni 2022
+1
+Der Regierungsrat legt das Ausgleichsniveau für das Jahr 2023 in der Finanzausgleichsverfügung 2023 fest.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -379,8 +406,8 @@ GS 36.1176
 
 8
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -777,7 +804,7 @@ GS 36.1176
 185
 
 9
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -997,6 +1024,206 @@ Inhalt geändert
 
 GS 2021.077
 
+30.06.2022
+
+01.01.2023
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 5 Abs. 3
+
+aufgehoben
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 6a Abs. 1
+
+geändert
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 6a Abs. 2
+
+aufgehoben
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 6b
+
+Titel geändert
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 6b Abs. 1
+
+geändert
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 6b Abs. 2
+
+geändert
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 6b Abs. 3
+
+eingefügt
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+Titel 6
+
+eingefügt
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+§ 23
+
+eingefügt
+
+GS 2022.075
+
+30.06.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.075
+
+15.09.2022
+
+01.01.2023
+
+§ 15a
+
+Titel geändert
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 15a Abs. 1
+
+geändert
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 15a Abs. 1, lit. d.
+
+eingefügt
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 15a Abs. 1, lit. e.
+
+eingefügt
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 15a Abs. 1, lit. f.
+
+eingefügt
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 15a Abs. 1, lit. g.
+
+eingefügt
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 15abis
+
+eingefügt
+
+GS 2022.115
+
+15.09.2022
+
+01.01.2023
+
+§ 21a
+
+eingefügt
+
+GS 2022.115
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -1004,11 +1231,38 @@ GS 36.1176
 185
 
 10
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.09.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.115
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1176
+
+185
+
+11
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1126,6 +1380,16 @@ totalrevidiert
 
 GS 2015.081
 
+§ 5 Abs. 1
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.075
+
 § 5 Abs. 2
 
 17.11.2011
@@ -1135,6 +1399,26 @@ GS 2015.081
 eingefügt
 
 GS 37.816
+
+§ 5 Abs. 2
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.075
+
+§ 5 Abs. 3
+
+30.06.2022
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.075
 
 §6
 
@@ -1166,6 +1450,26 @@ eingefügt
 
 GS 2015.081
 
+§ 6a Abs. 1
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.075
+
+§ 6a Abs. 2
+
+30.06.2022
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.075
+
 § 6b
 
 24.09.2015
@@ -1176,6 +1480,16 @@ eingefügt
 
 GS 2015.081
 
+§ 6b
+
+30.06.2022
+
+01.01.2023
+
+Titel geändert
+
+GS 2022.075
+
 § 6b Abs. 1
 
 27.09.2018
@@ -1185,6 +1499,36 @@ GS 2015.081
 geändert
 
 GS 2019.014
+
+§ 6b Abs. 1
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.075
+
+§ 6b Abs. 2
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.075
+
+§ 6b Abs. 3
+
+30.06.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.075
 
 §7
 
@@ -1306,6 +1650,23 @@ aufgehoben
 
 GS 2015.081
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1176
+
+185
+
+12
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 11
 
 24.09.2015
@@ -1386,6 +1747,16 @@ eingefügt
 
 GS 37.509
 
+§ 15a
+
+15.09.2022
+
+01.01.2023
+
+Titel geändert
+
+GS 2022.115
+
 § 15a Abs. 1
 
 18.09.2014
@@ -1396,23 +1767,6 @@ geändert
 
 GS 2014.119
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1176
-
-185
-
-11
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 15a Abs. 1
 
 16.12.2020
@@ -1422,6 +1776,16 @@ Publiziert mit
 geändert
 
 GS 2021.077
+
+§ 15a Abs. 1
+
+15.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.115
 
 § 15a Abs. 1, lit. a.
 
@@ -1473,6 +1837,46 @@ aufgehoben
 
 GS 2014.119
 
+§ 15a Abs. 1, lit. d.
+
+15.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.115
+
+§ 15a Abs. 1, lit. e.
+
+15.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.115
+
+§ 15a Abs. 1, lit. f.
+
+15.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.115
+
+§ 15a Abs. 1, lit. g.
+
+15.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.115
+
 § 15a Abs. 1bis
 
 30.05.2013
@@ -1492,6 +1896,16 @@ GS 38.228
 aufgehoben
 
 GS 2014.119
+
+§ 15abis
+
+15.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.115
 
 § 15b
 
@@ -1533,6 +1947,16 @@ geändert
 
 GS 2017.046
 
+Titel 6
+
+30.06.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.075
+
 § 21
 
 24.09.2015
@@ -1543,6 +1967,16 @@ eingefügt
 
 GS 2015.081
 
+§ 21a
+
+15.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.115
+
 § 22
 
 27.09.2018
@@ -1552,6 +1986,16 @@ GS 2015.081
 eingefügt
 
 GS 2019.014
+
+§ 23
+
+30.06.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.075
 
 Anhang 1
 
@@ -1623,6 +2067,43 @@ Inhalt geändert
 
 GS 2021.077
 
+Anhang 1
+
+30.06.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.075
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1176
+
+185
+
+13
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Anhang 1
+
+15.09.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.115
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -1649,7 +2130,7 @@ In Kraft seit
 
 01.01.2010
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
 weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
 den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
@@ -1658,7 +2139,15 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+27.11.2022 2022.115
+
+01.01.2023 2022/152, Vermögenssteuerreform I
+
+30.06.2022 2022.075
+
+01.01.2023 2022/105, Kurzfristige Anpassungen
 
 16.12.2020 2021.077
 
