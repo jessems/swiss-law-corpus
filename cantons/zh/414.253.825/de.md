@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185639/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ B. Zulassung zum Studium
 § 7.8 1 Bewerberinnen und Bewerber mit folgendem Abschluss Voraussetzungen
 werden zum Studium zugelassen:
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 1
 
@@ -102,8 +102,8 @@ können. Eine Nachbesserung kann nur erfolgen, wenn der nicht bestandene Leistun
 2 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
 
 E. Studienabschluss und Masterdiplom
-§ 16. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in Banking and Finance» abgeschlossen.
+§ 16.15 Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZHAW in Banking and Finance» abgeschlossen.
 § 17.5 Der Mastertitel wird vergeben, wenn
 a. alle erforderlichen Pflichtmodule bestanden sind,
 b.11 90 ECTS-Credits erreicht sind.
@@ -128,7 +128,7 @@ F. Schlussbestimmung
 § 19. Diese Studienordnung ersetzt die Studienordnung für den Aufhebung bisMasterstudiengang Banking and Finance an der Zürcher Hochschule herigen Rechts
 für Angewandte Wissenschaften vom 18. September 2008.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 3
 
@@ -150,6 +150,7 @@ H. Übergangsbestimmung vom 7. April 20164
 § 21.4 Studierende, die ihr Studium vor dem Herbstsemester 2016/
 2017 aufgenommen haben, schliessen dieses nach der vor der Änderung
 vom 7. April 2016 geltenden Regelung ab.
+
 1
 
 OS 67, 2; Begründung siehe ABl 2011, 3463. Vom Fachhochschulrat genehmigt
@@ -168,7 +169,16 @@ Kraft seit 1. April 2017.
 Kraft seit 1. April 2017.
 9 Fassung gemäss B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In Kraft
 seit 1. Februar 2018.
-10 Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In
+
+4
+
+Masterstudiengang Banking and Finance an der ZHAW
+
+414.253.825
+
+10
+
+Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 54; ABl 2017-11-17). In
 Kraft seit 1. Februar 2018.
 11 Fassung gemäss B vom 23. August 2018 (OS 74, 36; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
@@ -178,12 +188,15 @@ seit 1. Februar 2019.
 seit 1. April 2020.
 14 Fassung gemäss B vom 22. August 2019 (OS 75, 42; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
+15 Fassung gemäss B vom 2. Juni 2022 (OS 77, 518; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+1. 1. 23 - 119
 
-4
-
-Masterstudiengang Banking and Finance an der ZHAW
+5
 
 414.253.825
+
+Masterstudiengang Banking and Finance an der ZHAW
 
 Anhang7
 zur Studienordnung für den Masterstudiengang Banking
@@ -193,12 +206,10 @@ Der Anhang zur Studienordnung für den Masterstudiengang Banking
 and Finance an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die
 Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 20 - 108
-
-5
+6
