@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Ordonnance du 21 février 2018 sur l'administration de l'armée (OAA)"
 short: "OAA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-161-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-161-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’administration de l’armée
 
 (OAA)
 
-du 21 février 2018 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 février 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -119,7 +119,7 @@ Lorsqu’il n’est pas possible de tenir une comptabilité militaire conformém
 
 ###### Art. 12 Demandes de crédit
 
-<sup>1</sup> Lorsque le commanant entend engager une dépense non prévue, il adresse une demande de crédit à la BLA par la voie hiérarchique.
+<sup>1</sup> Lorsque le commandant entend engager une dépense non prévue, il adresse une demande de crédit à la BLA par la voie hiérarchique.
 
 <sup>2</sup> La BLA statue sur les demandes de crédit ne dépassant pas 50 000 francs; le Groupement Défense statue sur les demandes dépassant ce montant.
 
@@ -254,29 +254,29 @@ La remise d’un commandement en dehors du service donne droit:
 
 | Grade | francs |
 |---|---|
-| Commandant de corps | 30.— |
-| Divisionnaire | 27.— |
-| Brigadier | 25.— |
-| Colonel | 23.— |
-| Lieutenant-colonel | 20.— |
-| Major | 18.— |
-| Capitaine | 16.— |
-| Premier-lieutenant | 13.— |
-| Lieutenant | 12.— |
-| Adjudant-chef | 11,50 |
-| Adjudant-major | 11,50 |
-| Adjudant d’état-major | 11.— |
-| Adjudant sous-officier | 10.— |
-| Sergent-major chef | 9,50 |
-| Fourrier | 9,50 |
-| Sergent-major | 9.— |
-| Sergent-chef | 8,50 |
-| Sergent | 8.— |
-| Caporal | 7.— |
-| Appointé-chef | 6,50 |
-| Appointé | 6.— |
-| Soldat | 5.— |
-| Recrue | 4.— |
+| Commandant de corps | 43.50 |
+| Divisionnaire | 39.— |
+| Brigadier | 36.50 |
+| Colonel | 33.50 |
+| Lieutenant-colonel | 29.— |
+| Major | 26.— |
+| Capitaine | 23.50 |
+| Premier-lieutenant | 19.— |
+| Lieutenant | 17.50 |
+| Adjudant-chef | 16.50 |
+| Adjudant-major | 16.50 |
+| Adjudant d’état-major | 16.— |
+| Adjudant sous-officier | 14.50 |
+| Sergent-major chef | 14.— |
+| Fourrier | 14.— |
+| Sergent-major | 13.— |
+| Sergent-chef | 12.50 |
+| Sergent | 11.50 |
+| Caporal | 10.— |
+| Appointé-chef | 9.50 |
+| Appointé | 8.50 |
+| Soldat | 7.50 |
+| Recrue | 6.— .[^3] |
 
 <sup>2</sup> L’exercice d’une fonction correspondant à un grade supérieur ne donne pas droit à une solde plus élevée.
 
@@ -549,7 +549,7 @@ Si les frais d’installation de cantonnement, de protection des locaux ou de ra
 
 <sup>5</sup> Les militaires paient directement le prix de leur chambre au logeur.
 
-###### Art. 69[^3] Indemnités
+###### Art. 69[^4] Indemnités
 
 Les indemnités pour usage de locaux et de places sont calculées d’après le barème annexé.
 
@@ -626,13 +626,13 @@ L’utilisation d’églises ou de lieux de culte pour la célébration de servi
 
 <sup>2</sup> Si aucune indemnité horaire n’est demandée, la Confédération verse une indemnité forfaitaire de 50 francs pour la préparation, la prise en charge et la remise de l’installation.
 
-<sup>3</sup> En outre, la Confédération verse pour l’utilisation de l’installation de tir, des cibles et du matériel de marquage, collage de nouvelles cibles, fournitures et courant électrique compris, par coup, les indemnités suivantes:
+<sup>3</sup>
 
-a. installations ordinaires (mouvement vertical de la cible): 17 centimes;
+En outre, la Confédération verse pour l’utilisation de l’installation de tir, des cibles et du matériel de marquage, collage de nouvelles cibles, fournitures et courant électrique compris, par coup, les indemnités suivantes:
 
-b. installations électriques de cibles-navette ou de cibles-duel: 25 centimes;
-
-c. installations à marquage électronique: 30 centimes.
+- a. installations ordinaires (mouvement vertical de la cible): 17 centimes;
+- b. installations électriques de cibles-navette ou de cibles-duel: 25 centimes;
+- c. installations à marquage électronique: 30 centimes.
 
 <sup>4</sup> Le marquage et la sécurité sont du ressort de la troupe.
 
@@ -656,7 +656,7 @@ L’utilisation d’autres moyens de transport (téléphérique, remonte-pente, 
 
 La BLA convient avec les entreprises de transports publics d’une base contractuelle pour les voyages et les transports de la troupe, des conscrits et des autorités militaires.
 
-###### Art. 85[^4] Droit
+###### Art. 85[^5] Droit
 
 Les officiers, aspirants officiers, sous-officiers supérieurs et aspirants sous-officiers supérieurs ont droit au transport en première classe lorsqu’ils voyagent aux frais de la Confédération; les autres militaires et les conscrits voyagent en deuxième classe.
 
@@ -994,8 +994,8 @@ La BLA fixe le montant des indemnités qui ne sont pas déterminées par la pré
 
 Sont abrogées:
 
-- 1. l’ordonnance du 29 novembre 1995 sur l’administration de l’armée[^5],
-- 2. l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée[^6].
+- 1. l’ordonnance du 29 novembre 1995 sur l’administration de l’armée[^6],
+- 2. l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée[^7].
 
 ###### Art. 123 Entrée en vigueur
 
@@ -1040,14 +1040,14 @@ Annexe
 | 1.8.1 Lorsqu’une taxe communale est prélevée pour l’évacuation des ordures (taxes par conteneur, par sac, selon le poids, etc.), les coûts effectifs d’évacuation des ordures peuvent être facturés au tarif local et être payés par la caisse de service. |  |  |  |
 | 1.8.2 Lorsque les coûts effectifs d’évacuation des ordures ne peuvent être déterminés, la caisse de service peut payer, par personne et par jour, 10 centimes pour les ordures ménagères et 10 centimes pour les déchets de cuisine. |  |  |  |
 
-|  | Par personne et par jour | Chambres dans |  |
+|  | Par personne et par nuitée | Chambres dans |  |
 |---|---|---|---|
 |  |  | Hôtels et pensions <br> fr. | Bâtiments publics et privés fr. |
-| 2. Chambres | Les prix locaux (chauffage compris) sont applicables, mais au maximum fr.: |  |  |
+| 2. Chambre | Les prix locaux (chauffage compris) sont applicables, mais au maximum fr. |  |  |
 | Entretien des chambres et de l’équipement personnel par la troupe (cf. art. 68 et 81) |  |  |  |
-| 2.1 Cadres supérieurs et personnel militaire féminin logés en chambre |  | 70.— |  |
-| 2.2 Sous-officiers et troupe lorsque, pour des raisons de service, ils doivent être logés en chambre. |  | 30.– |  |
-|  | Les indemnités indiquées ci-dessus sont majorées de 25 % lorsque l’utilisation est de quatre nuits ou moins. |  |  |
+| 2.1 Cadres supérieurs et personnel militaire féminin logés en chambre |  | 100.— |  |
+| 2.2 Sous-officiers et troupe lorsque, pour des raisons de service, ils doivent être logés en chambre |  | 50.— |  |
+|  | Les indemnités indiquées ci-dessus sont majorées de 25 % lorsque l’utilisation est de quatre nuits ou moins |  |  |
 
 |  | Par | Locaux dans |  | Chauffage exclusivement pour les jours effectifs de chauffage |
 |---|---|---|---|---|
@@ -1060,7 +1060,7 @@ Annexe
 | b. lits avec matelas sans literie; | jour | 1,50 | 1,50 |  |
 | c. matelas avec literie. | jour | 1,50 | 1,50 |  |
 | Le nettoyage de la literie est à la charge de la caisse de service |  |  |  |  |
-| 4. Locaux pour les rapports (utilisation sporadique) éclairage compris | [tab] | [tab] | [tab] | [tab] |
+| 4. Locaux pour les rapports (utilisation sporadique) éclairage compris |  |  |  |  |
 | 4.1 Local jusqu’à 30 m<sup>2</sup> | jour d’utilisa-tion effective | 15.— | 11.— | 2,50 |
 | 4.2 Supplément pour locaux plus grands | par 10 m<sup>2</sup> en plus ou fraction de ce nombre/<br>jour d’utilisa-tion effective | 3.— | 3.— | –.50 |
 | 5. Magasins éclairage compris |  |  |  |  |
@@ -1094,7 +1094,8 @@ Annexe
 
 [^1]: RS 510.10
 [^2]: RS 510.30
-[^3]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6009).
-[^4]: Nouvelle teneur selon le ch. III de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^5]: [RO 1996 340 2752, 1997 2622 2779 ch. II 26, 1999 878 3532, 2000 2976, 2001 2706, 2002 4201, 2003 4007, 2004 3197, 2006 4269, 2008 4871, 2009 4291 app. ch. 2, 2011 5227 ch. I 4.3, 2014 771 ch. I 4.3]
-[^6]: [RO 1996 388, 1997 2623, 1999 882, 2000 67 2978, 2001 2708, 2002 4203, 2003 4059, 2004 3515 5295, 2009 5557, 2010 4923, 2011 5015, 2014 775 art. 47]
+[^3]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 769).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6009).
+[^5]: Nouvelle teneur selon le ch. III de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^6]: [RO 1996 340 2752, 1997 2622 2779 ch. II 26, 1999 878 3532, 2000 2976, 2001 2706, 2002 4201, 2003 4007, 2004 3197, 2006 4269, 2008 4871, 2009 4291 app. ch. 2, 2011 5227 ch. I 4.3, 2014 771 ch. I 4.3]
+[^7]: [RO 1996 388, 1997 2623, 1999 882, 2000 67 2978, 2001 2708, 2002 4203, 2003 4059, 2004 3515 5295, 2009 5557, 2010 4923, 2011 5015, 2014 775 art. 47]
