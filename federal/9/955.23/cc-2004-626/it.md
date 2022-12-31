@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2004-626-20210401-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-626-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’Ufficio di comunicazione in materia <br>di riciclaggio di de
 
 (OURD)
 
-del 25 agosto 2004 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 25 agosto 2004 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -49,54 +49,65 @@ Per adempiere i suoi compiti, l’Ufficio di comunicazione:
   - 4. dell’Autorità federale di vigilanza sui mercati finanziari (FINMA),
   - 5. della Commissione federale delle case da gioco (CFCG),
   - 6. dell’autorità intercantonale di vigilanza e d’esecuzione ai sensi dell’articolo 105 della legge federale del 29 settembre 2017[^6] sui giochi in denaro (Autorità intercantonale),
+  - 6<sup>bis</sup>.[^7] dell’Ufficio centrale di controllo dei metalli preziosi (Ufficio centrale),
   - 7. dei commercianti ai sensi dell’articolo 8*a* LRD,
-  - 8. degli uffici di revisione dei commercianti ai sensi dell’articolo 15 LRD;
+  - 8.[^8] delle imprese di revisione dei commercianti ai sensi dell’articolo 15 LRD;
 - b. procede agli accertamenti dei fatti che gli sono stati comunicati;
-- c.[^7] decide se e quali informazioni comunicate sono trasmesse alle autorità cantonali e federali di perseguimento penale;
+- c.[^9] decide se e quali informazioni comunicate sono trasmesse alle autorità cantonali e federali di perseguimento penale;
 - d. scambia a livello nazionale e internazionale le informazioni relative al riciclaggio di denaro, ai suoi reati preliminari, alla criminalità organizzata e al finanziamento del terrorismo;
-- e.[^8] gestisce un proprio sistema d’informazione per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo;
-- f.[^9] analizza i dati sul riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo e ne allestisce statistiche anonimizzate che gli permettono di effettuare analisi operative e strategich;
-- g.[^10] riceve informazioni dalle persone e dalle istituzioni di cui all’articolo 7 della legge federale del 18 dicembre 2015[^11] concernente il blocco e la restituzione dei valori patrimoniali di provenienza illecita di persone politicamente esposte all’estero (LVP).
+- e.[^10] gestisce un proprio sistema d’informazione per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo;
+- f.[^11] analizza i dati sul riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo e ne allestisce statistiche anonimizzate che gli permettono di effettuare analisi operative e strategich;
+- g.[^12] riceve informazioni dalle persone e dalle istituzioni di cui all’articolo 7 della legge federale del 18 dicembre 2015[^13] concernente il blocco e la restituzione dei valori patrimoniali di provenienza illecita di persone politicamente esposte all’estero (LVP).
 
-# Capitolo 2: Trattamento di comunicazioni e informazioni[^12]
+# Capitolo 2: Trattamento di comunicazioni e informazioni[^14]
 
 ## Sezione 1: Registrazione
 
-###### Art. 2[^13] Provenienza dei dati
+###### Art. 2[^15] Provenienza dei dati
 
-L’Ufficio di comunicazione tratta le comunicazioni e le informazioni:[^14]
+L’Ufficio di comunicazione tratta le comunicazioni e le informazioni:[^16]
 
-- a.[^15] di intermediari finanziari secondo gli articoli 9 capoverso 1 e 11*a* LRD nonché 305<sup>ter</sup> capoverso 2 del Codice penale[^16] (CP);
+- a.[^17] di intermediari finanziari secondo gli articoli 9 capoverso 1 e 11*a* LRD nonché 305<sup>ter</sup> capoverso 2 del Codice penale[^18] (CP);
+- a<sup>bis</sup>.[^19] di intermediari finanziari secondo l’articolo 9*b* LRD;
 - b. di organismi di autodisciplina secondo l’articolo 27 capoverso 4 LRD;
-- c.[^17]
+- c.[^20]
   secondo l’articolo 16 capoverso 1 LRD, se sono effettuate:
   - 1. dalla FINMA,
   - 2. dagli organismi di vigilanza,
   - 3. dalla CFCG,
-  - 4. dall’Autorità intercantonale;
-- d.[^18] di commercianti nonché dei loro uffici di revisione secondo gli articoli 9 capoverso 1<sup>bis</sup> e 15 capoverso 5 LRD;
-- e.[^19] secondo l’articolo 7 capoversi 1 e 2 LVP[^20].
+  - 4. dall’Autorità intercantonale,
+  - 5. dall’Ufficio centrale;
+- d.[^21] di commercianti nonché delle loro imprese di revisione secondo gli articoli 9 capoverso 1<sup>bis</sup> e 15 capoverso 5 LRD;
+- e.[^22] secondo l’articolo 7 capoversi 1 e 2 LVP[^23].
 
-###### Art. 3[^21] Analisi delle comunicazioni
+###### Art. 3[^24] Analisi delle comunicazioni
 
 <sup>1</sup>
 
-Le comunicazioni di cui all’articolo 2 lettere a–c indicano:
+Le comunicazioni di cui all’articolo 2 lettere a, b e c contengono:[^25]
 
 - a. il nome dell’intermediario finanziario, dell’autorità o dell’organismo da cui proviene la comunicazione, con l’indicazione di un numero di telefono tramite il quale è possibile contattare direttamente la persona competente;
-- b. l’autorità o l’organismo ai sensi dell’articolo 12 LRD o dell’articolo 43*a*della legge federale del 22 giugno 2007[^22] sulla vigilanza dei mercati finanziari che vigila sull’intermediario finanziario;
+- b. l’autorità o l’organismo ai sensi dell’articolo 12 LRD o dell’articolo 43*a*della legge federale del 22 giugno 2007[^26] sulla vigilanza dei mercati finanziari che vigila sull’intermediario finanziario;
 - c. i dati che consentono di identificare la controparte dell’intermediario finanziario conformemente all’articolo 3 LRD;
 - d. i dati che consentono di identificare l’avente economicamente diritto conformemente all’articolo 4 LRD;
 - e. i dati che consentono di identificare altre persone autorizzate a firmare o a rappresentare la controparte dell’intermediario finanziario;
 - f. i valori patrimoniali interessati al momento della comunicazione, compreso il saldo attuale del conto;
 - g. una descrizione per quanto possibile precisa della relazione d’affari, compresi il suo oggetto e il suo scopo, nonché il numero e la data di apertura della relazione d’affari interessata;
-- h. una descrizione e una documentazione per quanto possibile precise degli elementi di sospetto su cui si basa la comunicazione, compresi gli estratti conto e i documenti giustificativi dettagliati che documentano le transazioni sospette nonché eventuali collegamenti con altre relazioni d’affari ai sensi dell’articolo 9 LRD o dell’articolo 305<sup>ter</sup> capoverso 2 CP[^23] nonché il risultato degli accertamenti svolti secondo l’articolo 6 LRD.
+- h. una descrizione e una documentazione per quanto possibile precise degli elementi di sospetto su cui si basa la comunicazione, compresi gli estratti conto e i documenti giustificativi dettagliati che documentano le transazioni sospette nonché eventuali collegamenti con altre relazioni d’affari ai sensi dell’articolo 9 LRD o dell’articolo 305<sup>ter</sup> capoverso 2 CP[^27] nonché il risultato degli accertamenti svolti secondo l’articolo 6 LRD.
 
-<sup>2</sup> Le comunicazioni ai sensi dell’articolo 2 lettera d contengono per analogia almeno i dati ai sensi del capoverso 1 lettere a, c–e nonché h.
+<sup>1bis</sup>
 
-<sup>3</sup> Se le persone e le istituzioni che effettuano una comunicazione secondo l’articolo 7 capoversi 1 e 2 LVP[^24] non sono intermediari finanziari ai sensi della LRD, la loro comunicazione contiene almeno le informazioni ai sensi del capoverso 1 lettera f, sempre che ne siano a conoscenza.
+Le informazioni di cui all’articolo 2 lettera a<sup>bis</sup> contengono per analogia le informazioni e i documenti di cui al capoverso 1 lettere a e c–g. Inoltre contengono:
 
-###### Art. 3a[^25] Comunicare con l’Ufficio di comunicazione
+- a. il numero di riferimento che l’Ufficio di comunicazione ha assegnato alla comunicazione iniziale e che è servito a comunicare l’interruzione della relazione d’affari;
+- b. i documenti giustificativi attestanti l’interruzione della relazione d’affari e la data dell’interruzione;
+- c. la documentazione concernente il prelievo di importanti valori patrimoniali nel quadro dell’interruzione della relazione d’affari (*paper trail*).[^28]
+
+<sup>2</sup> Le comunicazioni di cui all’articolo 2 lettera d contengono per analogia almeno le informazioni e i documenti di cui al capoverso 1 lettere a, c–e nonché h.[^29]
+
+<sup>3</sup> Se le persone e le istituzioni che effettuano una comunicazione secondo l’articolo 7 capoversi 1 e 2 LVP[^30] non sono intermediari finanziari ai sensi della LRD, la loro comunicazione contiene almeno le informazioni ai sensi del capoverso 1 lettera f, sempre che ne siano a conoscenza.
+
+###### Art. 3a[^31] Comunicare con l’Ufficio di comunicazione
 
 <sup>1</sup> L’Ufficio di comunicazione mette a disposizione per lo scambio di comunicazioni un apposito sistema d’informazione.
 
@@ -104,42 +115,43 @@ Le comunicazioni di cui all’articolo 2 lettere a–c indicano:
 
 <sup>3</sup> Chi non utilizza il sistema d’informazione compila l’apposito modulo dell’Ufficio di comunicazione e trasmette la comunicazione in modo protetto.
 
-<sup>4</sup> I documenti di cui all’articolo 3 sono trasmessi all’Ufficio di comunicazione.
+<sup>4</sup> Le informazioni e i documenti di cui all’articolo 3 sono trasmessi all’Ufficio di comunicazione.[^32]
 
-###### Art. 4[^26] Registrazione
+###### Art. 4[^33] Registrazione
 
-<sup>1</sup> Le comunicazioni e le altre informazioni trasmesse all’Ufficio di comunicazione sono registrate nel sistema d’informazione. L’Ufficio di comunicazione conferma la ricezione dopo aver ricevuto tutti i dati di cui agli articoli 3 capoverso 1 e 3*a* capoversi 3 e 4. Il termine di cui all’articolo 23 capoverso 5 LRD inizia a decorrere dalla data della conferma di ricezione.[^27]
+<sup>1</sup> Le comunicazioni e le altre informazioni trasmesse all’Ufficio di comunicazione sono registrate nel sistema d’informazione. L’Ufficio di comunicazione conferma la ricezione delle comunicazioni dopo aver ricevuto tutte le informazioni e tutti i documenti di cui agli articoli 3 e 3*a*. Il termine di cui all’articolo 9*b* capoverso 1 LRD inizia a decorrere dalla data di ricevimento indicata sulla conferma di ricezione.[^34]
 
 <sup>2</sup> Se la comunicazione riguarda più controparti, l’Ufficio di comunicazione può trattare le varie relazioni d’affari separatamente.
 
-<sup>3</sup> Se trasmette informazioni che gli sono state comunicate a un’autorità di perseguimento penale ai sensi dell’articolo 23 capoverso 5 LRD o riceve una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera c LRD, l’Ufficio di comunicazione indica fino a quando rimane in vigore il blocco dei beni secondo l’articolo 10 capoverso 2 LRD.[^28]
+<sup>3</sup> ...[^35]
 
-<sup>4</sup> *...*[^29]
+<sup>4</sup> *...*[^36]
 
 ## Sezione 2: Analisi e accertamenti
 
-###### Art. 5[^30]
+###### Art. 5[^37]
 
-###### Art. 6 Ricerca di informazioni ai sensi della LUC[^31]
+###### Art. 6 Ricerca di informazioni ai sensi della LUC[^38]
 
 Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può procurarsi le informazioni di cui all’articolo 3 lettere a–e LUC.
 
-###### Art. 7 Collaborazione con le autorità e gli uffici
+###### Art. 7 Collaborazione con le autorità e gli uffici nonché con gli organismi di vigilanza e gli organismi di autodisciplina[^39]
 
 <sup>1</sup>
 
-L’Ufficio di comunicazione può richiedere alle autorità e agli uffici di cui all’articolo 4 capoverso 1 LUC e all’articolo 29 capoversi 1 e 2 LRD tutte le informazioni riguardanti il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo necessarie all’adempimento dei suoi compiti legali. L’Ufficio di comunicazione può verificare, segnatamente, se:[^32]
+L’Ufficio di comunicazione può richiedere o ricevere dalle autorità e dagli uffici di cui all’articolo 4 capoverso 1 LUC e all’articolo 29 capoversi 1–2<sup>bis</sup> LRD nonché dagli organismi di vigilanza e dagli organismi di autodisciplina di cui all’articolo 29*b* LRD tutte le informazioni riguardanti il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo necessarie all’adempimento dei suoi compiti legali. L’Ufficio di comunicazione può verificare, segnatamente, se:[^40]
 
 - a. la persona o la società interessata è o è stata oggetto di perseguimenti giudiziari o amministrativi;
 - b. la persona o la società è nota alle autorità di polizia;
-- c.[^33] la persona oggetto della comunicazione ha un domicilio in Svizzera ed è autorizzata a soggiornarvi e a esercitarvi un’attività lucrativa;
-- d.[^34] l’intermediario finanziario che ha trasmesso la comunicazione è sottoposto alla vigilanza della FINMA, della CFCG o dell’Autorità intercantonale.
+- c.[^41] la persona oggetto della comunicazione ha un domicilio in Svizzera ed è autorizzata a soggiornarvi e a esercitarvi un’attività lucrativa;
+- d.[^42] l’intermediario finanziario che ha trasmesso la comunicazione è sottoposto alla vigilanza della FINMA, della CFCG, dell’Autorità intercantonale o dell’Ufficio centrale;
+- e.[^43] l’intermediario finanziario che ha trasmesso la comunicazione è sottoposto alla vigilanza di un organismo di vigilanza o di un organismo di autodisciplina.
 
 <sup>2</sup> Lo scambio di informazioni avviene oralmente, in forma elettronica o cartacea.
 
-## Sezione 3: Trasmissione di informazioni a un’autorità di perseguimento penale[^35]
+## Sezione 3: Trasmissione di informazioni a un’autorità di perseguimento penale[^44]
 
-###### Art. 8[^36] Denuncia a un’autorità di perseguimento penale
+###### Art. 8[^45] Denuncia a un’autorità di perseguimento penale
 
 <sup>1</sup> Sulla base delle informazioni raccolte, l’Ufficio di comunicazione prende le misure di cui all’articolo 23 capoverso 4 LRD. Le informazioni che trasmette a un’autorità di perseguimento penale non possono contenere alcuna indicazione relativa all’autore della comunicazione o alla persona che ha comunicato informazioni.
 
@@ -147,11 +159,13 @@ L’Ufficio di comunicazione può richiedere alle autorità e agli uffici di cui
 
 ###### Art. 9 Informazione dell’intermediario finanziario
 
-<sup>1</sup> L’Ufficio di comunicazione informa l’intermediario finanziario sui passi intrapresi.[^37]
+<sup>1</sup> L’Ufficio di comunicazione informa l’intermediario finanziario in merito a un’eventuale trasmissione alla competente autorità di perseguimento penale secondo l’articolo 23 capoverso 5 LRD.[^46]
 
 <sup>2</sup> Se l’affare è stato trasmesso a un’autorità di perseguimento penale, non può essere fornita alcuna informazione all’intermediario finanziario senza una previa autorizzazione da parte dell’autorità in questione.
 
-###### Art. 10[^38] Informazione
+<sup>3</sup> Se trasmette informazioni a un’autorità di perseguimento penale conformemente all’articolo 23 capoverso 4 LRD o se riceve una comunicazione in virtù dell’articolo 9 capoverso 1 lettera c LRD, l’Ufficio di comunicazione informa l’intermediario finanziario del termine fino al quale si protrae il blocco dei beni secondo l’articolo 10 capoverso 2 LRD.[^47]
+
+###### Art. 10[^48] Informazione
 
 <sup>1</sup>
 
@@ -159,34 +173,35 @@ L’Ufficio di comunicazione può informare:
 
 - a. gli intermediari finanziari: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera a;
 - b. gli organismi di autoregolazione: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera b;
-- c.[^39] la FINMA: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 1;
-- c<sup>bis</sup>.[^40] gli organismi di vigilanza: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 2;
-- d.[^41] la CFCG: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 3;
-- e.[^42] l’Autorità intercantonale: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 4.[^43]
+- c.[^49] la FINMA: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 1;
+- c<sup>bis</sup>.[^50] gli organismi di vigilanza: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 2;
+- d.[^51] la CFCG: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 3;
+- e.[^52] l’Autorità intercantonale: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 4;
+- f.[^53] l’Ufficio centrale: sui passi che ha intrapreso in seguito a comunicazioni di cui all’articolo 2 lettera c numero 5.[^54]
 
 <sup>2</sup>
 
-Se constata che un intermediario finanziario non ha osservato i suoi obblighi di diligenza o i suoi obblighi in caso di sospetto di riciclaggio di denaro, l’Ufficio di comunicazione può, conformemente all’articolo 29 capoverso 1 LRD, trasmettere spontaneamente all’autorità di vigilanza competente le seguenti informazioni:
+Se constata che un intermediario finanziario non ha osservato i suoi obblighi di diligenza, i suoi obblighi in caso di sospetto di riciclaggio di denaro o i suoi impegni relativi alla consegna di informazioni secondo l’articolo 11*a* LRD, l’Ufficio di comunicazione può, conformemente all’articolo 29 capoverso 1 o 29*b* LRD, trasmettere spontaneamente all’autorità di vigilanza, all’organismo di vigilanza o all’organismo di autodisciplina competenti le seguenti informazioni:[^55]
 
-- a. il nome dell’intermediario finanziario che ha effettuato la comunicazione;
-- b. la data della comunicazione;
+- a.[^56] il nome dell’intermediario finanziario interessato;
+- b.[^57] ...
 - c. l’importo dei valori patrimoniali interessati;
 - d. la natura e il genere della violazione degli obblighi;
 - e. l’autorità di perseguimento penale adita.
 
 <sup>3</sup> L’Ufficio di comunicazione può informare la competente autorità di perseguimento penale adita.
 
-###### Art. 11[^44]
+###### Art. 11[^58]
 
 # Capitolo 3: Cooperazione
 
 ###### Art. 12 Autorità nazionali
 
-<sup>1</sup> ...[^45]
+<sup>1</sup> ...[^59]
 
-<sup>2</sup> Se è a conoscenza che un’autorità di perseguimento penale sta già conducendo un’inchiesta contro persone menzionate nella domanda, l’Ufficio di comunicazione rinvia di norma l’autorità richiedente all’autorità di perseguimento penale in questione per ottenere ulteriori informazioni.[^46]
+<sup>2</sup> Se è a conoscenza che un’autorità di perseguimento penale sta già conducendo un’inchiesta contro persone menzionate nella domanda, l’Ufficio di comunicazione rinvia di norma l’autorità richiedente all’autorità di perseguimento penale in questione per ottenere ulteriori informazioni.[^60]
 
-###### Art. 13[^47] Autorità straniere
+###### Art. 13[^61] Autorità straniere
 
 <sup>1</sup>
 
@@ -205,49 +220,53 @@ I dati personali e le informazioni ai sensi del capoverso 1 possono essere scamb
 
 <sup>3</sup> Gli articoli 6, 7 e 12 si applicano per analogia al trattamento delle domande di autorità straniere.
 
-# Capitolo 4: Sistema d’informazione[^48]
+# Capitolo 4: Sistema d’informazione[^62]
 
 ###### Art. 14 Scopo
 
-L’Ufficio di comunicazione utilizza il sistema d’informazione per:[^49]
+L’Ufficio di comunicazione utilizza il sistema d’informazione per:[^63]
 
 - a. adempiere i suoi compiti legali d’informazione e di accertamento;
-- b.[^50] procedere ad accertamenti in casi di riciclaggio di denaro, di suoi reati preliminari, di criminalità organizzata e di finanziamento del terrorismo;
-- c. collaborare con le autorità federali e cantonali di perseguimento penale;
-- d. collaborare con le autorità straniere analoghe e le autorità di perseguimento penale straniere;
-- e.[^51] collaborare con la FINMA, la CFCG e l’Autorità intercantonale;
-- f.[^52] elaborare analisi strategiche sulla base di statistiche anonimizzate.
+- b.[^64] procedere ad accertamenti in casi di riciclaggio di denaro, di suoi reati preliminari, di criminalità organizzata e di finanziamento del terrorismo;
+- c.[^65] collaborare con le autorità penali federali e cantonali;
+- d.[^66] collaborare con le autorità straniere di cui all’articolo 13;
+- e.[^67] collaborare con la FINMA, la CFCG, l’Autorità intercantonale, l’Ufficio centrale nonché gli organismi di vigilanza e gli organismi di autodisciplina;
+- e.[^68] collaborare con la FINMA, la CFCG e l’Autorità intercantonale;
+- e<sup>bis</sup>.[^69] collaborare con le altre autorità di cui all’articolo 29 capoverso 2 LRD;
+- f.[^70] elaborare analisi strategiche sulla base di statistiche anonimizzate.
 
 ###### Art. 15 Provenienza dei dati
 
-I dati memorizzati nel sistema d’informazione[^53] provengono da:
+I dati memorizzati nel sistema d’informazione[^71] provengono da:
 
-- a.[^54] comunicazioni e informazioni secondo l’articolo 2;
+- a.[^72] comunicazioni e informazioni secondo l’articolo 2;
+- a<sup>bis</sup>.[^73] informazioni secondo l’articolo 7;
 - b. domande di assistenza amministrativa e giudiziaria secondo gli articoli 12 e 13;
-- c.[^55] comunicazioni delle autorità di polizia concernenti le indagini effettuate prima dell’apertura di un’istruzione;
-- d.[^56] comunicazioni delle autorità federali e cantonali di perseguimento penale secondo l’articolo 29*a* LRD;
+- c.[^74] comunicazioni delle autorità di polizia concernenti le indagini effettuate prima dell’apertura di un’istruzione;
+- d.[^75] comunicazioni delle autorità penali federali e cantonali secondo l’articolo 29*a* LRD;
+- d<sup>bis</sup>.[^76] informazioni secondo l’articolo 29*b* LRD;
 - e. comunicazioni secondo gli articoli 4 e 8 capoverso 1 LUC, a condizione che servano all’adempimento dei compiti legali dell’Ufficio di comunicazione;
-- f .[^57] elenchi di persone e società, allegati a risoluzioni del Consiglio di sicurezza dell’ONU in relazione a sospetti di riciclaggio di denaro, di suoi reati preliminari, di appartenenza alla criminalità organizzata o di finanziamento del terrorismo;
-- g.[^58] elenchi di persone e società sospettate dalle autorità svizzere di riciclaggio di denaro, di suoi reati preliminari, di appartenere alla criminalità organizzata o di finanziamento del terrorismo;
+- f .[^77] elenchi di persone e società, allegati a risoluzioni del Consiglio di sicurezza dell’ONU in relazione a sospetti di riciclaggio di denaro, di suoi reati preliminari, di appartenenza alla criminalità organizzata o di finanziamento del terrorismo;
+- g.[^78] elenchi di persone e società sospettate dalle autorità svizzere di riciclaggio di denaro, di suoi reati preliminari, di appartenere alla criminalità organizzata o di finanziamento del terrorismo;
 - h. accertamenti effettuati dall’Ufficio di comunicazione stesso.
 
-###### Art. 16[^59] Dati trattati
+###### Art. 16[^79] Dati trattati
 
 <sup>1</sup>
 
-Ai fini della lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo, i dati trattati nel sistema d’informazione concernono:[^60]
+Ai fini della lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo, i dati trattati nel sistema d’informazione concernono:[^80]
 
-- a.[^61] le transazioni finanziarie effettuate durante il periodo cui si riferisce il sospetto;
-- b. le persone e le società, nei riguardi delle quali esiste il sospetto che riciclino o tentino di riciclare denaro, che appartengano a un’organizzazione criminale ai sensi dell’articolo 260<sup>ter</sup> CP o che favoriscano il finanziamento del terrorismo ai sensi dell’articolo 260<sup>quinquies</sup> CP;
-- c. le persone e le società, nei riguardi delle quali esiste il sospetto che preparino, commettano o favoriscano reati per i quali si presume siano atti preparatori del riciclaggio di denaro, o per i quali si presume il concorso di un’organizzazione ai sensi della lettera b.
+- a.[^81] le transazioni finanziarie effettuate durante il periodo cui si riferisce il sospetto;
+- b.[^82] le persone e le società, nei riguardi delle quali esiste il sospetto che abbiano adempiuto una delle fattispecie penali di cui all’articolo 23 capoverso 4 LRD o che preparino o favoriscano un simile reato;
+- c.[^83] ...
 
-<sup>2</sup> I terzi che non soddisfano le condizioni di cui al capoverso 1 possono essere registrati nel sistema d’informazione[^62] sempre che ciò serva agli scopi di cui all’articolo 14.
+<sup>2</sup> I terzi che non soddisfano le condizioni di cui al capoverso 1 possono essere registrati nel sistema d’informazione[^84] sempre che ciò serva agli scopi di cui all’articolo 14.
 
 ###### Art. 17 Codificazione
 
 La trasmissione dei dati del sistema d’informazione è codificata dall’inizio alla fine.
 
-###### Art. 18[^63] Funzioni
+###### Art. 18[^85] Funzioni
 
 <sup>1</sup>
 
@@ -255,7 +274,7 @@ Il sistema d’informazione serve per:
 
 - a.
   registrare, trattare e analizzare:
-  - 1. comunicazioni,
+  - 1.[^86] comunicazioni e informazioni,
   - 2. informazioni provenienti da uffici di comunicazione esteri,
   - 3. lo scambio di informazioni tra autorità,
   - 4. transazioni,
@@ -275,21 +294,32 @@ Il sistema d’informazione serve per:
 
 La sicurezza dei dati è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^64] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^65] sui ciber-rischi.[^66]
+- a. dall’ordinanza del 14 giugno 1993[^87] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^88] sui ciber-rischi.[^89]
 
-<sup>2</sup> L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.[^67]
+<sup>2</sup> L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.[^90]
 
-###### Art. 20[^68] Accesso al sistema d’informazione
+###### Art. 20[^91] Accesso al sistema d’informazione
 
-Hanno accesso al sistema d’informazione mediante una procedura di richiamo online:
+<sup>1</sup>
 
-- a. i collaboratori dell’Ufficio di comunicazione;
+Hanno accesso al sistema d’informazione mediante una procedura di richiamo:
+
+- a. i collaboratori dell’Ufficio di comunicazione, per trattare direttamente i dati nel sistema d’informazione;
 - b. le persone addette alla gestione del sistema, per le modifiche e gli adeguamenti del sistema.
 
-###### Art. 21 e 22[^69]
+<sup>2</sup>
 
-# Capitolo 5:[^70] Dati statistici, rapporto annuale e analisi
+Le autorità di cui all’articolo 35 capoverso 2 LRD hanno accesso mediante una procedura di richiamo alle generalità delle persone fisiche e giuridiche registrate nel sistema, qualora ne abbiano bisogno per uno degli scopi seguenti:
+
+- a. per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo;
+- b. per l’applicazione della LRD.
+
+<sup>3</sup> Se la procedura di confronto dà esito positivo, le autorità di cui all’articolo 35 capoverso 2 LRD possono chiedere all’Ufficio di comunicazione di trasmettere ulteriori dati.
+
+###### Art. 21 e 22[^92]
+
+# Capitolo 5:[^93] Dati statistici, rapporto annuale e analisi
 
 ###### Art. 23
 
@@ -298,7 +328,7 @@ Hanno accesso al sistema d’informazione mediante una procedura di richiamo onl
 Per valutare le informazioni relative al riciclaggio di denaro, ai suoi reati preliminari, alla criminalità organizzata e al finanziamento del terrorismo, l’Ufficio di comunicazione allestisce una statistica anonimizzata riguardante:
 
 - a. le comunicazioni ai sensi dell’articolo 2;
-- b. le domande di informazioni provenienti da autorità straniere analoghe;
+- b.[^94] le domande di informazioni provenienti dalle autorità straniere di cui all’articolo 13;
 - c. le procedure successive alle comunicazioni.
 
 <sup>2</sup>
@@ -307,7 +337,7 @@ La statistica contiene:
 
 - a. per le comunicazioni ai sensi del capoverso 1 lettera a: dati sul numero, il contenuto, il tipo, la provenienza, i casi sospetti, la frequenza, il genere dei reati e sulle modalità di trattamento di tali comunicazioni da parte dell’Ufficio di comunicazione;
 - b. per le domande di informazioni ai sensi del capoverso 1 lettera b: dati sul numero e la data di ricevimento delle domande, il Paese di provenienza e il numero di persone che sono oggetto della domanda;
-- c.[^71] per le procedure ai sensi del capoverso 1 lettera c: dati sul numero delle denunce trasmesse all’autorità di perseguimento penale e sull’esito della procedura.
+- c.[^95] per le procedure ai sensi del capoverso 1 lettera c: dati sul numero delle denunce trasmesse all’autorità di perseguimento penale e sull’esito della procedura.
 
 <sup>3</sup> L’Ufficio di comunicazione pubblica un rapporto annuale e rapporti d’analisi in merito alla lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo.
 
@@ -315,21 +345,21 @@ La statistica contiene:
 
 ###### Art. 24 Controllo
 
-I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza[^72] per l’esercizio delle loro funzioni di controllo.
+I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza[^96] per l’esercizio delle loro funzioni di controllo.
 
 ###### Art. 25 Comunicazione di dati
 
 <sup>1</sup> All’atto di ogni comunicazione di dati, i destinatari devono essere informati sull’affidabilità e sull’attualità dei dati del sistema d’informazione. Essi possono utilizzare i dati soltanto allo scopo per il quale sono stati loro trasmessi. Devono essere messi a conoscenza delle restrizioni d’uso e del fatto che l’Ufficio di comunicazione si riserva il diritto di informarsi sull’impiego di tali dati.
 
-<sup>2</sup> Se i dati sono trasmessi ad autorità nazionali o straniere, l’Ufficio di comunicazione indica, mediante una formulazione sempre identica, che i dati trasmessi hanno carattere meramente informativo e che la loro utilizzazione e trasmissione ad altre autorità sono subordinate al suo consenso scritto.
+<sup>2</sup> Se sono trasmesse ad autorità nazionali o straniere, a organismi di vigilanza o a organismi di autodisciplina, le informazioni possono essere utilizzate soltanto in conformità alle restrizioni imposte dall’Ufficio di comunicazione e dal detentore dei dati. L’Ufficio di comunicazione indica ogni volta che i dati trasmessi hanno carattere meramente informativo e che la loro trasmissione ad altre autorità è subordinata al suo consenso scritto.[^97]
 
-###### Art. 26[^73] Restrizioni concernenti la comunicazione di dati
+###### Art. 26[^98] Restrizioni concernenti la comunicazione di dati
 
-<sup>1</sup> All’atto della comunicazione di dati provenienti dal sistema d’informazione vanno osservati i divieti di utilizzazione. Se l’Ufficio di comunicazione intende trasmettere al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3 dell’11 agosto 1999[^74] sull’asilo. L’Ufficio di comunicazione può trasmettere al Paese d’origine o di provenienza dati concernenti persone ammesse provvisoriamente soltanto alle condizioni previste dall’articolo 6 della legge federale del 19 giugno 1992[^75] sulla protezione dei dati e previa consultazione della Segreteria di Stato della migrazione.
+<sup>1</sup> All’atto della comunicazione di dati provenienti dal sistema d’informazione vanno osservati i divieti di utilizzazione. Se l’Ufficio di comunicazione intende trasmettere al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3 dell’11 agosto 1999[^99] sull’asilo. L’Ufficio di comunicazione può trasmettere al Paese d’origine o di provenienza dati concernenti persone ammesse provvisoriamente soltanto alle condizioni previste dall’articolo 6 della legge federale del 19 giugno 1992[^100] sulla protezione dei dati e previa consultazione della Segreteria di Stato della migrazione.
 
 <sup>2</sup> L’Ufficio di comunicazione nega la comunicazione di dati del sistema d’informazione qualora interessi preponderanti pubblici o privati vi si oppongano.
 
-###### Art. 27[^76]
+###### Art. 27[^101]
 
 ###### Art. 28 Durata della conservazione e cancellazione dei dati
 
@@ -339,19 +369,19 @@ I dati personali sono trasmessi, su richiesta, alle autorità federali e cantona
 
 ###### Art. 29 Consegna di dati e documenti all’Archivio federale
 
-La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale è disciplinata dalla legge federale del 26 giugno 1998[^77] sull’archiviazione e dalle relative ordinanze d’esecuzione[^78].
+La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale è disciplinata dalla legge federale del 26 giugno 1998[^102] sull’archiviazione e dalle relative ordinanze d’esecuzione[^103].
 
 # Capitolo 7: Disposizioni finali
 
 ###### Art. 30 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 1998[^79] sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+L’ordinanza del 16 marzo 1998[^104] sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
 
-###### Art. 30a[^80] Disposizione transitoria della modifica del 27 novembre 2019
+###### Art. 30a[^105] Disposizione transitoria della modifica del 27 novembre 2019
 
 Le informazioni contenute nel sistema d’informazione GEWA comunicate all’Ufficio di comunicazione secondo il diritto anteriore saranno trasferite e trattate nel nuovo sistema d’informazione.
 
-###### Art. 31[^81] Entrata in vigore
+###### Art. 31[^106] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
@@ -574,78 +604,103 @@ Allegato 2
 [^4]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
 [^5]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
 [^6]: RS 935.51
-[^7]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^8]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^9]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^10]: Introdotta dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1943).
-[^11]: RS 196.1
-[^12]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^13]: Nuovo testo giusta l’all. n. 10 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+[^7]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^8]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^9]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^10]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^11]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^12]: Introdotta dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1943).
+[^13]: RS 196.1
 [^14]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^15]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^16]: RS 311.0
-[^17]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^18]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^19]: Introdotta dal n. I dell’O del 25 mag. 2016 (RU 2016 1943). Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^20]: RS 196.1
-[^21]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^22]: RS 956.1
-[^23]: RS 311.0
-[^24]: RS 196.1
-[^25]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^26]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^27]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^28]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^29]: Abrogato dal n. I dell’O del 27 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4701).
-[^30]: Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4943).
-[^31]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^32]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^15]: Nuovo testo giusta l’all. n. 10 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+[^16]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+[^17]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+[^18]: RS 311.0
+[^19]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^20]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^21]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^22]: Introdotta dal n. I dell’O del 25 mag. 2016 (RU 2016 1943). Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^23]: RS 196.1
+[^24]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^25]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^26]: RS 956.1
+[^27]: RS 311.0
+[^28]: Introdotto dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^29]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^30]: RS 196.1
+[^31]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^32]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^33]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^34]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^35]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^36]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^37]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^38]: Nuovo testo giusta l’all. n. 10 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^39]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^40]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^41]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^42]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^43]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^44]: Abrogato dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
-[^45]: Abrogato dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
-[^46]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^47]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^48]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^34]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^35]: Abrogato dall’all. n. 6 dell’O del 31 ago. 2022, con effetto dal 1° gen. 2023 (RU 2022 552).
+[^36]: Abrogato dal n. I dell’O del 27 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4701).
+[^37]: Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4943).
+[^38]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+[^39]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^40]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^41]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^42]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^43]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^44]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^45]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^46]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^47]: Introdotto dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^48]: Nuovo testo giusta l’all. n. 10 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
 [^49]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^50]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^50]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
 [^51]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^52]: Introdotta dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^53]: Nuova espr. giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701). Di detta mod. é tenuto conto in tutto il presente testo.
-[^54]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^55]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^56]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
-[^57]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^58]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^59]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^52]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^53]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^54]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^55]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^56]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^57]: Abrogata dall’all. n. 6 dell’O del 31 ago. 2022, con effetto dal 1° gen. 2023 (RU 2022 552).
+[^58]: Abrogato dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
+[^59]: Abrogato dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
 [^60]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^61]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^62]: Nuova espressione testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701). Di detta mod. è tenuto conto in tutto il testo.
+[^61]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^62]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
 [^63]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^64]: RS 235.11
-[^65]: RS 120.73
-[^66]: Nuovo testo giusta l’all. n. 38 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^67]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^68]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^69]: Abrogati dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
-[^70]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^71]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^72]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^73]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^74]: RS 142.314
-[^75]: RS 235.1
-[^76]: Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
-[^77]: RS 152.1
-[^78]: RS 152.11,152.12,152.13,152.21
-[^79]: [RU 1998 905,2000 1369 art. 30 n. 2,2002 96 art. 30 111 art. 19 n. 2 4362, 2003 3687 all. n. II 6]
-[^80]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^81]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^64]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^65]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^66]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^67]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^68]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^69]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^70]: Introdotta dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^71]: Nuova espr. giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701). Di detta mod. é tenuto conto in tutto il presente testo.
+[^72]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+[^73]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^74]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+[^75]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^76]: Introdotta dall’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^77]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^78]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^79]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^80]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^81]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^82]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^83]: Abrogata dall’all. n. 6 dell’O del 31 ago. 2022, con effetto dal 1° gen. 2023 (RU 2022 552).
+[^84]: Nuova espressione testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701). Di detta mod. è tenuto conto in tutto il testo.
+[^85]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^86]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^87]: RS 235.11
+[^88]: RS 120.73
+[^89]: Nuovo testo giusta l’all. n. 38 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^90]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^91]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^92]: Abrogati dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
+[^93]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^94]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^95]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^96]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^97]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^98]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^99]: RS 142.314
+[^100]: RS 235.1
+[^101]: Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
+[^102]: RS 152.1
+[^103]: RS 152.11,152.12,152.13,152.21
+[^104]: [RU 1998 905;2000 1369 art. 30 n. 2;2002 96 art. 30, 111 art. 19 n. 2, 4362; 2003 3687 all. n. II 6]
+[^105]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^106]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
