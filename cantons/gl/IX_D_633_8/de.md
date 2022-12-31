@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/8"
 title: "Weisung über die Entsorgungsbeiträge für Nutztierhalter"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/8/versions/1403/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/8/versions/2409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7648"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Weisung über die Entsorgungsbeiträge für Nutztierhalter
 
 (Entsorgungsbeitragsweisung)
 
-Vom 24.04.2014 (Stand 01.01.2014)
+Vom 24.04.2014 (Stand 01.01.2023)
 
 Der Kantonstierarzt,
 
@@ -29,9 +29,9 @@ bestimmt:
 
 - a. Pferd, Maulesel, Maultier
 - b. Pony, Kleinpferd, Esel
-- c. Rindvieh älter als 120 Tage
+- c. \* Rindvieh
 - d. Schwein (ohne Saugferkel)
-- e. Schaf oder Ziege älter als sechs Monate
+- e. \* Schaf oder Ziege
 - f. Hirsch, Lama, Alpaka
 - g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren
 - h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren
@@ -49,12 +49,16 @@ SBE 2014 12
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 24.04.2014 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 12 |
+| 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, c. | geändert | SBE 2023 07 |
+| 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, e. | geändert | SBE 2023 07 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.04.2014 | 01.01.2014 | Erstfassung | SBE 2014 12 |
+| Art. 1 Abs. 1, c. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 07 |
+| Art. 1 Abs. 1, e. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 07 |
 
 [^1]: GS IX D/633/2
 [^2]: GS IX D/633/5
