@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211303/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223610/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
 
 640.110
-
 Regolamento
 della legge tributaria
 (RLT)1
-(del 18 ottobre 1994)
+del 18 ottobre 1994 (stato 1° gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l’articolo 322 della legge tributaria del 21 giugno 1994 (LT),
@@ -41,7 +40,7 @@ principalmente a fini commerciali.
 spese di amministrazione e gli investimenti destinati al risparmio di energia e alla protezione
 dell’ambiente che sono deducibili, tenendo conto delle ordinanze emesse in materia di imposta
 federale diretta.
-(art. 37c)
+(art. 37c LT)
 Art. 2a5 1La tassazione separata dei redditi equivalenti agli investimenti è concessa solo su
 presentazione, da parte del contribuente, dell’attestazione di cui all’art. 5a cpv. 4, rilasciata
 dall’Ufficio dell’amministrazione e del controlling della Divisione dell’economia, che certifica
@@ -56,8 +55,11 @@ Art. 3-4
 Capitolo II
 Imposizione delle persone giuridiche
 
-Esenzioni
-(art. 65 LT)
+Esenzioni (art. 65 LT)
+1Per ottenere il riconoscimento di esenzione dall’imposta, le persone giuridiche di cui alle
+Art. 5
+lettere f) e g) dell’art. 65 LT devono presentare richiesta scritta all’Ufficio giuridico della Divisione
+delle contribuzioni.
 Titolo modificato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
 Art. abrogato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582; precedenti modifiche: BU 2002,
 467; BU 2009, 537; BU 2013, 554.
@@ -72,13 +74,9 @@ Art. abrogato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582; precedent
 1
 
 640.110
-1Per ottenere il riconoscimento di esenzione dall’imposta, le persone giuridiche di cui alle
-Art. 5
-lettere f) e g) dell’art. 65 LT devono presentare richiesta scritta all’Ufficio giuridico della Divisione
-delle contribuzioni.
 2…7
 
-(art. 37c, 87 cpv. 1bis e 1ter, 89, 155 cpv.4)
+(art. 37c, 87 cpv. 1bis e 1ter, 89, 155 cpv. 4 LT)
 Art. 5a8 1Sono considerate innovative (start-up), le società di capitali o cooperative:
 a) che hanno ricevuto un premio dal concorso “start up award” promosso dalla Fondazione i W.A.
 de Vigier;
@@ -110,21 +108,24 @@ previste agli art. 37c e 155 cpv. 4 LT. In casi eccezionali e su comprova di un 
 protezione, l’Ufficio dell’amministrazione e del controlling della Divisione dell’economia può
 rilasciare le attestazioni direttamente agli investitori.
 Capitolo III
-Imposizione alla fonte delle persone fisiche e giuridiche
-Art. 6
-Art. 7
-
 …13
+Art. 6-7
+
 …14
 Capitolo IV
 Imposizione degli utili immobiliari
 
-Rinuncia alla riscossione dell’imposta sugli utili immobiliari (art. 243a LT) 15
+Rinuncia alla riscossione dell’imposta sugli utili immobiliari (art. 243a LT)15
 Art. 8
 Si rinuncia alla riscossione dell’imposta sugli utili immobiliari quando la stessa risulta
 inferiore a fr. 30.--.
 Capitolo V
 Imposizione delle successioni e donazioni
+Esenzione dall’imposta di successione e donazione (art. 154 LT)
+Art. 9
+Per ottenere il riconoscimento di esenzione dall’imposta di successione e donazione, le
+persone giuridiche di cui all’art. 154 cpv. 1 lettera d) e cpv. 3 LT devono presentare richiesta scritta
+all’Ufficio giuridico della Divisione delle contribuzioni.
 Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedente modifica: BU 2002,
 467.
 8 Art. introdotto dal R 20.6.2018; in vigore dal 1.1.2018 - BU 2018, 249.
@@ -132,7 +133,7 @@ Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedent
 10 Lett. modificata dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 175.
 11 Lett. introdotta dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 175.
 12 Lett. introdotta dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 175.
-13 Art. abrogato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
+13 Capitolo abrogato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
 14 Art. abrogato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
 15 Nota marginale modificata dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
 7
@@ -140,11 +141,7 @@ Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedent
 2
 
 640.110
-Esenzione dall’imposta di successione e donazione (art. 154 LT)
-Art. 9
-Per ottenere il riconoscimento di esenzione dall’imposta di successione e donazione, le
-persone giuridiche di cui all’art. 154 cpv. 1 lettera d) e cpv. 3 LT devono presentare richiesta scritta
-all’Ufficio giuridico della Divisione delle contribuzioni.
+
 Retribuzione dei delegati comunali (art. 169 segg. LT)
 1Le prestazioni dei delegati comunali sono retribuite come segue:
 Art. 10
@@ -167,7 +164,7 @@ b) gli attivi, ivi comprese le prestazioni assicurative in capitale, nonché i p
 persone obbligate alla notifica;
 c) le indicazioni necessarie allo scioglimento del regime matrimoniale ed alla determinazione delle
 singole quote imponibili;
-d) la documentazione richiesta dall’ufficio delle imposte di successione e donazione.
+d) la documentazione richiesta dall’Ufficio delle imposte di successione e donazione.
 Rinuncia alla riscossione dell’imposta di successione e donazione (art. 243a LT)
 Art. 12a16 Si rinuncia alla riscossione dell’imposta di successione e donazione per ogni quota
 ereditaria, legato o donazione quando la stessa risulta inferiore a fr. 30.--.
@@ -193,6 +190,9 @@ donazioni.
 autorità di tassazione e degli altri uffici competenti per materia; i ricuperi d’imposta (art. 236 LT), le
 procedure semplificate di ricupero d’imposta per gli eredi (art. 238a LT), le autodenunce esenti da
 pena (art. 258 cpv. 3 e 265a LT) e le altre procedure penali amministrative (art. 266 cpv. 2 LT) sono
+di competenza dell’Ufficio delle procedure speciali, salvo nei casi di contravvenzioni fiscali di lieve
+entità (procedura semplificata per casi bagattella) che possono essere decisi anche dalla
+competente autorità di tassazione.
 Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
 Nota marginale modificata dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
 18 Art. modificato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 500; precedente modifica: BU 2015,
@@ -205,10 +205,8 @@ Nota marginale modificata dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 33
 3
 
 640.110
-di competenza dell’Ufficio delle procedure speciali, salvo nei casi di contravvenzioni fiscali di lieve
-entità (procedura semplificata per casi bagattella) che possono essere decisi anche dalla
-competente autorità di tassazione.
 2bisLa procedura semplificata per casi bagattella è applicabile, di principio, a tutti i casi di lieve entità
+
 di cui agli art. 258 cpv. 3, 258 cpv. 4, 258 cpv. 1-2, 259 e 238a LT, ove il contribuente, rispettivamente
 l’erede, abbia chiesto l’applicazione di questa procedura, abbia firmato il verbale di audizione e gli
 importi non dichiarati non superino (condizioni cumulative):
@@ -217,7 +215,7 @@ fiscali non prescritti, di fr. 100’000.–;
 b) fr. 200’000.– di sostanza lorda non dichiarata, per ogni periodo fiscale, per un massimo, nei
 periodi fiscali non prescritti, di fr. 2’000’000.–.
 Criteri di attribuzione dei contribuenti ai singoli uffici (art. 180 LT)
-a) Imposizione delle persone fisiche21
+a) imposizione delle persone fisiche21
 Art. 15
 I comprensori degli uffici circondariali di tassazione sono fissati come segue:
 a) l’Ufficio circondariale di Mendrisio comprende i Comuni del Distretto di Mendrisio e quelli del
@@ -254,6 +252,8 @@ contemporaneamente in più luoghi, fa stato il luogo in cui si trova la preponde
 imponibili; 29
 d) per le comunioni ereditarie e le società di persone fa stato il luogo a cui appartengono
 economicamente oppure dove vi è la sede o l’amministrazione.
+b) imposizione degli utili immobiliari
+
 Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457; precedenti modifiche: BU
 2004, 454; BU 2009, 537; BU 2012, 615; BU 2013, 554.
@@ -271,16 +271,16 @@ Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457; preced
 4
 
 640.110
-b) imposizione degli utili immobiliari
 1Per l’imposta sugli utili immobiliari l’attribuzione dei contribuenti avviene ai singoli uffici
 Art. 17
 di tassazione competenti in base al domicilio del contribuente al momento del trasferimento
 imponibile.30
 2Quando l’alienante non è assoggettato per appartenenza personale nel Cantone, l’imposizione
-sugli utili immobiliari è assegnata all’ufficio competente per la tassazione ordinaria dell’immobile
+sugli utili immobiliari è assegnata all’Ufficio competente per la tassazione ordinaria dell’immobile
 oggetto di trasferimento o al quale il trasferimento imponibile si riferisce.31
-3In presenza di una comunione ereditaria l’ufficio di tassazione competente per la tassazione è
+3In presenza di una comunione ereditaria l’Ufficio di tassazione competente per la tassazione è
 quello in cui è situato l’immobile oggetto di trasferimento o al quale l’imposizione fa riferimento.32
+
 Informazioni di altre autorità (art. 185 LT)
 Art. 18
 La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
@@ -312,7 +312,7 @@ prestazione della garanzia ex art. 253a LT viene percepita una tassa di fr. 50.-
 3Per ogni diffida inviata al notaio rogante che omette di riversare il deposito ricevuto viene percepita
 una tassa di fr. 50.-.39
 Autorità competente in materia di condoni (art. 246 LT)
-1L’ufficio esazione e condoni è l’autorità competente per le decisioni di condono.
+1L’Ufficio esazione e condoni è l’autorità competente per le decisioni di condono.
 Art. 22
 
 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
@@ -347,14 +347,13 @@ decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione
 esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
 procedura esecutiva è un’imposta comunale.42
 2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
-sono sempre di competenza di quest’ultimo ufficio.
-Tassa per il rilascio di attestazioni fiscali (191a LT)43
-Art. 2344 1Per ogni attestazione fiscale rilasciata o fotocopie di documenti, può essere prelevata
-una tassa da un minimo di fr. 30.-- a un massimo di fr. 300.-- a dipendenza dell’aggravio
-amministrativo.45
-2Per le attestazioni vincolanti ai sensi dell’art. 252 cpv. 4 LT e i nulla osta ai sensi dell’art. 172 della
-legge federale sull’imposta federale diretta, rilasciate dall’Ufficio esazione e condoni, è prelevata
-una tassa di fr. 150.--.
+sono sempre di competenza di quest’ultimo Ufficio.
+Tassa per il rilascio di attestazioni fiscali (191a LT)
+Art. 2343 1Per ogni attestazione fiscale rilasciata o fotocopie di documenti, può essere prelevata
+una tassa da un minimo di fr. 30.- a un massimo di fr. 300.- a dipendenza dell’aggravio
+amministrativo.44
+2Per i nulla osta ai sensi dell’art. 172 della legge federale sull’imposta federale diretta, rilasciati
+dall’Ufficio esazione e condoni, è prelevata una tassa di fr. 150.-.45
 Capitolo VII
 Imposte comunali
 Riversamento ai Comuni delle imposte alla fonte (art. 274 LT)
@@ -382,14 +381,14 @@ a) il decreto esecutivo concernente la tassazione dei terreni agricoli e foresta
 b) il decreto esecutivo concernente il Dipartimento competente in materia fiscale e
 l’organizzazione dell’Amministrazione cantonale delle contribuzioni del 1° settembre 1992;
 c) il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
-determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
+determinazione dell’Ufficio giurisdizionale competente per la tassazione ed il riparto del 20
 dicembre 1988;
 Cpv. modificato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582.
 Art. introdotto dal R 5.7.2005; in vigore dal 8.7.2005 - BU 2005, 216.
 42 Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
-43 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-44 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-45 Cpv. modificato dal R 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 57.
+43 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+44 Cpv. modificato dal R 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 57.
+45 Cpv. modificato dal R 7.12.2022; in vigore dal 1.1.2023 - BU 2022, 299.
 46 Cpv. abrogato dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331; precedenti modifiche: BU 2002,
 467; BU 2014, 566.
 47 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
