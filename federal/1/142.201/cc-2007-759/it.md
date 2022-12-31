@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20221122/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20221122-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’ammissione, il soggiorno e l’attività lucrativa
 
 (OASA)
 
-del 24 ottobre 2007 (Stato 22 novembre 2022)
+del 24 ottobre 2007 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1534,7 +1534,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 Allegato 1
 
-((art. 19−19*b*)
+(art. 19−19*b*)
 
 # Contingenti dei permessi di soggiorno di breve durata
 
@@ -1542,26 +1542,26 @@ Allegato 1
 
 - a. Contingente a disposizione dei Cantoni: 2000
 
-| Zurigo 394 | Sciaffusa 18 |
+| Zurigo 396 | Sciaffusa 17 |
 |---|---|
-| Berna 237 | Appenzello Esterno 10 |
+| Berna 236 | Appenzello Esterno 10 |
 | Lucerna 93 | Appenzello Interno 3 |
-| Uri 7 | San Gallo 115 |
+| Uri 7 | San Gallo 114 |
 | Svitto 31 | Grigioni 49 |
-| Obvaldo 9 | Argovia 131 |
+| Obvaldo 8 | Argovia 130 |
 | Nidvaldo 9 | Turgovia 52 |
-| Glarona 9 | Ticino 94 |
-| Zugo 45 | Vaud 178 |
+| Glarona 8 | Ticino 94 |
+| Zugo 45 | Vaud 180 |
 | Friburgo 57 | Vallese 68 |
-| Soletta 55 | Neuchâtel 42 |
-| Basilea Città 73 | Ginevra 146 |
+| Soletta 54 | Neuchâtel 42 |
+| Basilea Città 74 | Ginevra 148 |
 | Basilea Campagna 58 | Giura 17 |
 
 - b. Contingente a disposizione della Confederazione: 2000
 
-2. I contingenti sono validi dal 1° gennaio al 31 dicembre 2022.
+2. I contingenti sono validi dal 1° gennaio 2023 al 31 dicembre 2023.
 
-3. I contingenti liberati in virtù della modifica del 25 novembre 2020[^252] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
+3. I contingenti liberati in virtù della modifica del 24 novembre 2021[^252] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
 
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 19*a* sono stabiliti complessivamente a 3000:
 
@@ -1569,9 +1569,9 @@ Allegato 1
 |---|---|---|---|
 | 750 | 750 | 750 | 750 |
 
-5. I contingenti sono validi dal 1° gennaio al 31 dicembre 2022 e sono liberati trimestralmente.
+5. I contingenti sono validi dal 1° gennaio 2023 al 31 dicembre 2023 e sono liberati trimestralmente.
 
-6. I contingenti liberati in virtù della modifica del 25 novembre 2020 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
+6. I contingenti liberati in virtù della modifica del 24 novembre 2021 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
 
 7. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 19*b* sono stabiliti complessivamente a 1400:
 
@@ -1579,7 +1579,7 @@ Allegato 1
 |---|---|---|---|
 | 350 | 350 | 350 | 350 |
 
-8. I contingenti sono validi dal 1° gennaio al 31 dicembre 2022 e sono liberati trimestralmente.
+8. I contingenti sono validi dal 1° gennaio 2023 al 31 dicembre 2023 e sono liberati trimestralmente.
 
 Allegato 2
 
@@ -1591,26 +1591,26 @@ Allegato 2
 
 - a. Contingente a disposizione dei Cantoni: 1250
 
-| Zurigo 246 | Sciaffusa 11 |
+| Zurigo 247 | Sciaffusa 11 |
 |---|---|
 | Berna 148 | Appenzello Esterno 6 |
 | Lucerna 58 | Appenzello Interno 2 |
-| Uri 4 | San Gallo 72 |
-| Svitto 20 | Grigioni 31 |
-| Obvaldo 5 | Argovia 82 |
+| Uri 4 | San Gallo 71 |
+| Svitto 19 | Grigioni 31 |
+| Obvaldo 5 | Argovia 81 |
 | Nidvaldo 6 | Turgovia 33 |
 | Glarona 5 | Ticino 59 |
-| Zugo 28 | Vaud 111 |
+| Zugo 28 | Vaud 112 |
 | Friburgo 36 | Vallese 43 |
 | Soletta 34 | Neuchâtel 26 |
-| Basilea Città 46 | Ginevra 91 |
+| Basilea Città 46 | Ginevra 92 |
 | Basilea Campagna 36 | Giura 11 |
 
 - b. Contingente a disposizione della Confederazione: 3250
 
-2. I contingenti sono validi dal 1° gennaio al 31 dicembre 2022.
+2. I contingenti sono validi dal 1° gennaio 2023 al 31 dicembre 2023.
 
-3. I contingenti liberati in virtù della modifica del 25 novembre 2020[^253] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
+3. I contingenti liberati in virtù della modifica del 24 novembre 2021[^253] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
 
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20*a* sono stabiliti complessivamente a 500:
 
@@ -1618,9 +1618,9 @@ Allegato 2
 |---|---|---|---|
 | 125 | 125 | 125 | 125 |
 
-5. I contingenti sono validi dal 1° gennaio al 31 dicembre 2022 e sono liberati trimestralmente.
+5. I contingenti sono validi dal 1° gennaio 2023 al 31 dicembre 2023 e sono liberati trimestralmente.
 
-6. I contingenti liberati in virtù della modifica del 25 novembre 2020 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
+6. I contingenti liberati in virtù della modifica del 24 novembre 2021 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati sul primo trimestre dell’anno successivo.
 
 7. I contingenti dei permessi di dimora per le persone di cui all’articolo 20*b* sono stabiliti complessivamente a 2100:
 
@@ -1628,7 +1628,7 @@ Allegato 2
 |---|---|---|---|
 | 525 | 525 | 525 | 525 |
 
-8. I contingenti sono validi dal 1° gennaio al 31 dicembre 2022 e sono liberati trimestralmente.
+8. I contingenti sono validi dal 1° gennaio 2023 al 31 dicembre 2023 e sono liberati trimestralmente.
 
 Allegato 3
 
@@ -1909,8 +1909,8 @@ Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi se
 [^249]: RS 831.30
 [^250]: Introdotto dal n. I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
 [^251]: RS 0.142.113.672
-[^252]: RU 2020 5865
-[^253]: RU 2020 5865
+[^252]: RU 2021 841
+[^253]: RU 2021 841
 [^254]: RS 0.362.31
 [^255]: RS 0.362.1
 [^256]: RS 0.362.11
