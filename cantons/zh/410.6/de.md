@@ -1,106 +1,121 @@
 ---
 jurisdiction: "ZH"
 number: "410.6"
-title: "Musikschulverordnung"
+title: "Musikschulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122375/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/410.6-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22079"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Musikschulverordnung
+Musikschulgesetz (MuSG)
 
-410.6
+(vom 11. November 2019)[^1][^2]
 
-Musikschulverordnung
-(vom 29. September 1998)1
-Der Regierungsrat beschliesst:
-§ 1. Diese Verordnung regelt die Finanzierung des Unterrichts Zweck
-für Kinder, Jugendliche und junge Erwachsene bis zum vollendeten
-20. Altersjahr an Musikschulen, die eine musikalische Grundausbildung sowie Instrumental- und Ensembleunterricht anbieten.
-§ 2. Der Staat und die Gemeinden leisten Beiträge an Musikschu- Beiträge,
-Bedingungen
-len, sofern
-a. diese von Gemeinden geführt werden oder die Gemeinden in der
-Trägerschaft der Musikschulen vertreten sind und die Aufsicht
-über deren Betrieb und Finanzen ausüben;
-b. der Musikschulunterricht von qualifizierten, in der Regel diplomierten Lehrkräften erteilt wird;
-c. diese in musikalischer, pädagogischer und administrativer Hinsicht
-unter fachkundiger Leitung stehen;
-d. diese Schülerinnen und Schülern freien Zugang zum Musikschulunterricht bieten;
-e. diese der Vereinigung der Musikschulen des Kantons Zürich Jahresrechnung und Geschäftsbericht vorlegen.
-§ 3. 1 Der Staat leistet seine Beiträge in Form von Schülerpau- Schülerpauschalen
-schalen. Diese betragen pro Schülerin oder Schüler und Schuljahr
-a. Fr. 100 im Einzelunterricht;
-b. Fr. 75 im Unterricht zu zweit;
-c. Fr. 50 im Gruppenunterricht.
-2 Werden Schülerinnen oder Schüler im selben Schuljahr in mehreren Instrumenten unterrichtet oder besuchen sie sowohl Instrumentalals auch Ensembleunterricht, wird die Pauschale mehrfach ausgerichtet.
-3 Die Ansätze gelten für Lektionen von 40 und mehr Minuten im
-Einzelunterricht und im Unterricht zu zweit und von 45 und mehr
-Minuten im Gruppenunterricht. Bei kürzeren Lektionen wird ein entsprechend verminderter Beitrag ausgerichtet.
-§ 4. 1 Im gleichen Fach ist pro Woche eine Lektion beitragsberech- Lektionen
-tigt.
-2 Finden die Lektionen im 14-tägigen Rhythmus statt, halbiert sich
-die für die Beitragshöhe massgebende Lektionendauer.
-1. 7. 17 - 97
+Der Kantonsrat,
 
-1
+nach Einsichtnahme in die Anträge des Regierungsrates vom 31. Oktober 2018[^3] und der Kommission für Bildung und Kultur vom 10. September 2019[^4],
 
-410.6
+beschliesst:
 
-Musikschulverordnung
+###### § 1 Geltungsbereich
 
-Weitere
-Beiträge
+Dieses Gesetz regelt
 
-§ 5. 1 Der Staat richtet als Entgelt für die von der Vereinigung der
-Musikschulen des Kantons Zürich erbrachten Dienstleistungen den
-gemäss § 2 staatsbeitragsberechtigten Mitgliedern der Vereinigung eine
-zusätzliche Pauschale aus. Diese beträgt pro Schülerin oder Schüler
-und Schuljahr Fr. 1.50.3
-2 § 3 Abs. 2 und 3 sind sinngemäss anwendbar.
-3 Die von der Vereinigung zu erbringenden Dienstleistungen werden in einer Vereinbarung zwischen dem Volksschulamt und der Vereinigung geregelt.2
+- a. das Angebot an Musikunterricht an vom Kanton anerkannten Musikschulen ausserhalb des Unterrichts nach Lehrplan für Kinder, Jugendliche und junge Erwachsene bis zum Abschluss ihrer Erstausbildung, längstens aber bis zum vollendeten 25. Altersjahr, mit Wohnsitz im Kanton Zürich,
+- b. die Organisation, Anerkennung und Finanzierung der Musikschulen.
 
-Schülerzahlen
+###### § 2 Aufgaben der Gemeinden
 
-§ 6. 1 Die Staatsbeiträge an die Musikschulen werden aufgrund
-der Schülerzahlen des vorangegangenen Schuljahres ausgerichtet.
-2 Massgeblich ist das arithmetische Mittel der Schülerzahlen des
-Winter- und des Sommerhalbjahres.
+<sup>1</sup> Die Gemeinden gewährleisten Kindern, Jugendlichen und jungen Erwachsenen gemäss § 1 lit. a den Zugang zu einer Musikschule.
 
-Frist
+<sup>2</sup> Sie können dazu
 
-§ 7. 1 Die Musikschulen reichen die Staatsbeitragsgesuche jeweils
-bis zum 30. September an die Vereinigung ein.
-2 Der Anspruch auf einen Staatsbeitrag verfällt, wenn das Gesuch
-nicht fristgerecht eingereicht wird. Das Volksschulamt kann die Frist in
-begründeten Fällen erstrecken.2
+- a. eigene Musikschulen führen,
+- b. mit anderen Gemeinden zusammenarbeiten,
+- c. mit privaten Musikschulen zusammenarbeiten.
 
-Elternbeiträge
+###### § 3 Auftrag und Ziel der Musikschulen
 
-§ 8. 1 Die Beiträge der Eltern dürfen gesamthaft 50% der anrechenbaren Kosten der Musikschulen nicht übersteigen.
-2 Anrechenbar sind die Betriebskosten ohne Raumkosten.
-3 Sozial abgestufte Tarifsysteme sind zulässig.
+<sup>1</sup> Die Musikschulen ergänzen und vertiefen mit ihrem Angebot den Musikunterricht an der Volksschule und den Mittelschulen.
 
-Gemeindebeiträge
+<sup>2</sup> Das Angebot der Musikschulen
 
-§ 9. 1 Die nach Abzug der Beiträge des Staates und der Eltern
-verbleibenden Kosten werden von den Gemeinden getragen.
-2 Im Rahmen der Festsetzung des Steuerfussausgleiches werden
-höchstens 50% der anrechenbaren Kosten der Musikschulen, vermindert um den Beitrag des Staates, als Gemeindeanteil berücksichtigt.
+- a. ermöglicht musikalisch interessierten Kindern, Jugendlichen und jungen Erwachsenen eine musikalische Grundbildung, das Spielen eines Instrumentes, das Erlernen des Gesangs und das gemeinsame Musizieren,
+- b. fördert und unterstützt die musikalische Begabung der Schülerinnen und Schüler,
+- c. fördert besonders talentierte Schülerinnen und Schüler und bereitet sie auf ein Studium in Musik vor,
+- d. ermöglicht den Schülerinnen und Schülern eine aktive Teilnahme am Musikleben ihrer Region,
+- e. fördert öffentliche Auftritte der Schülerinnen und Schüler.
 
-Inkrafttreten
+<sup>3</sup> Die Musikschulen gewährleisten ein musikalisches Mindestangebot und stellen den Zugang zu einem erweiterten musikalischen Angebot sicher.
 
-§ 10. Diese Verordnung tritt rückwirkend auf Beginn des Schuljahres 1998/99 in Kraft.
+<sup>4</sup> Die für das Bildungswesen zuständige Direktion (Direktion) legt das musikalische Mindestangebot gemäss Abs. 3 fest.
 
-1
+###### § 4 Zusammenarbeit
 
-OS 54, 711.
-Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 208; ABl 2012, 1053). In Kraft
-seit 1. August 2012.
-3 Fassung gemäss RRB vom 15. Februar 2017 (OS 72, 177; ABl 2017-02-24). In
-Kraft seit 1. Januar 2017.
-2
+<sup>1</sup> Die Musikschulen arbeiten mit der Volksschule, den Mittelschulen, mit anderen Musikschulen und weiteren Musikinstitutionen zusammen.
 
-2
+<sup>2</sup> Sie koordinieren ihre Vorbereitungskurse für das Studium in Musik mit den Fachhochschulen.
+
+###### § 5 Anerkennung – a. Voraussetzungen
+
+<sup>1</sup> Die Direktion anerkennt eine Musikschule, wenn diese
+
+- a. Kindern, Jugendlichen und jungen Erwachsenen den freien Zugang zum Musikunterricht gemäss § 2 Abs. 1 bietet,
+- b. im Auftrag von mindestens einer Gemeinde tätig ist,
+- c. über ein Mindestangebot gemäss § 3 Abs. 3 verfügt,
+- d. Musikunterricht anbietet, der in der Regel von Lehrpersonen mit einem anerkannten Hochschuldiplom oder einer als gleichwertig geltenden Ausbildung erteilt wird,
+- e. die in ihrem Tätigkeitsgebiet üblichen Qualitätsstandards einhält und
+- f. über die notwendige Infrastruktur und das geeignete Instrumentarium verfügt.
+
+<sup>2</sup> Die Anerkennung kann mit Auflagen verbunden werden.
+
+###### § 6 b. Dauer
+
+<sup>1</sup> Die Direktion anerkennt Musikschulen für jeweils längstens acht Jahre.
+
+<sup>2</sup> Sie kann die Anerkennung widerrufen, wenn die Voraussetzungen gemäss § 5 nicht mehr erfüllt sind.
+
+###### § 7 Finanzierung
+
+Die Finanzierung der Musikschulen erfolgt durch
+
+- a. Beiträge des Kantons,
+- b. Beiträge der Gemeinden,
+- c. Elternbeiträge,
+- d. Einnahmen aus Dienstleistungen,
+- e. Drittmittel.
+
+###### § 8 Beiträge des Kantons
+
+<sup>1</sup> Der Kanton leistet an die Betriebskosten der Musikschulen Kostenanteile. Diese entsprechen insgesamt durchschnittlich 10% der anrechenbaren Betriebskosten.
+
+<sup>2</sup> Der Kanton leistet seine Beiträge als Schülerpauschalen.
+
+<sup>3</sup> Als anrechenbare Betriebskosten gelten die tatsächlichen Aufwendungen im Sinne des Auftrages gemäss § 3 für
+
+- a. die Löhne des Lehrpersonals, der Schulleitung sowie des administrativen und technischen Personals,
+- b. weitere Kosten gemäss Betriebsrechnung, soweit sie für die Musikschule notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
+
+<sup>4</sup> Raumkosten gelten nicht als anrechenbare Kosten.
+
+###### § 9 Elternbeiträge
+
+<sup>1</sup> Die Musikschulen können von den Eltern der Schülerinnen und Schüler, die den Musikunterricht gemäss § 2 Abs. 1 besuchen, Beiträge erheben.
+
+<sup>2</sup> Die Summe aller Elternbeiträge einer Musikschule darf 50% der anrechenbaren Betriebskosten nicht übersteigen.
+
+<sup>3</sup> Die Musikschulen berücksichtigen bei der Festlegung der Beiträge die wirtschaftliche Situation der Eltern sowie den erhöhten Ausbildungsbedarf musikalisch Begabter.
+
+###### § 10 Änderung bisherigen Rechts
+
+Das Volksschulgesetz vom 7. Februar 2005[^5] wird wie folgt geändert: . . .[^6]
+
+[^1]: OS 77, 533.
+[^2]: Inkrafttreten: 1. Januar 2023.
+[^3]: ABl 2018-11-09.
+[^4]: ABl 2019-09-20.
+[^5]: LS 412.100.
+[^6]: Text siehe OS 77, 533.
