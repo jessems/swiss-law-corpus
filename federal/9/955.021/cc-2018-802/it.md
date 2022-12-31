@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/802"
 title: "Ordinanza del 12 novembre 2018 della Commissione federale delle case da gioco sugli obblighi di diligenza delle case da gioco relativi alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Ordinanza della CFCG sul riciclaggio di denaro, ORD-CFCG)"
 short: "ORD-CFCG"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/802/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-802-20190101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/802/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-802-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>della Commissione federale delle case da gioco sugli obblighi<br>di
 
 (Ordinanza della CFCG sul riciclaggio di denaro, ORD-CFCG)
 
-del 12 novembre 2018 (Stato 1° gennaio 2019)
+del 12 novembre 2018 (Stato 1° gennaio 2023)
 
 La Commissione federale delle case da gioco (CFCG),
 
@@ -225,49 +225,24 @@ A seconda del caso i chiarimenti comprendono:
 
 <sup>2</sup> La casa da gioco verifica la plausibilità dei chiarimenti ottenuti, li documenta ed esamina se sono adempiute le condizioni per una comunicazione ai sensi dell’articolo 9 capoverso 1 LRD.
 
-## Sezione 5 Comunicazioni, mantenimento o interruzione della relazione d’affari (art. 9–11a LRD)
+## Sezione 5:[^8] Documentazione, rifiuto o interruzione della relazione d’affari (art. 3–7 LRD)
 
-###### Art. 18 Comunicazioni (art. 9 LRD; art. 305<sup>ter</sup> cpv.2 CP)
+###### Art. 18 Documentazione
 
-<sup>1</sup> La casa da gioco effettua le comunicazioni secondo l’articolo 9 LRD in una forma conforme alle istruzioni dell’Ufficio di comunicazione in materia di riciclaggio di denaro.
+Se la casa da gioco non effettua alcuna comunicazione perché è riuscita a dissipare il sospetto mediante chiarimenti complementari secondo l’articolo 6 LRD, ne documenta i motivi.
 
-<sup>2</sup> La casa da gioco che, in caso di una relazione d’affari sospetta, ne documenta i motivi non esercita il suo diritto di comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 del Codice penale (CP)[^8].
+###### Art. 19
 
-###### Art. 19 Obbligo di mantenere la relazione d’affari
-
-<sup>1</sup>
-
-La casa da gioco non può interrompere una relazione d’affari:
-
-- a. se sono soddisfatte le condizioni relative all’obbligo di comunicazione ai sensi dell’articolo 9 LRD;
-- b. se esercita il suo diritto di comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP.
-
-<sup>2</sup> La casa da gioco non può interrompere una relazione d’affari né autorizzare il ritiro di importanti valori patrimoniali se indizi concreti indicano che un’autorità sta per adottare misure di sicurezza.
+Abrogato
 
 ###### Art. 20 Rifiuto o interruzione della relazione d’affari
 
-<sup>1</sup>
-
-La casa da gioco rifiuta di avviare una relazione d’affari o interrompe una relazione d’affari già avviata se:
+La casa da gioco rifiuta di avviare una relazione d’affari oppure, fatto salvo l’articolo 12*a* dell’ordinanza dell’11 novembre 2015[^9] sul riciclaggio di denaro, interrompe una relazione d’affari già avviata se:
 
 - a. non riesce a verificare l’identità del giocatore o identificare l’avente economicamente diritto;
 - b. non riesce a chiarire il contesto economico del giocatore;
 - c. dubita delle indicazioni fornite dal giocatore anche dopo che è stata attuata la procedura di cui all’articolo 5 capoverso 1 LRD;
 - d. sospetta che le siano state fornite intenzionalmente indicazioni false sull’identità del giocatore o sul suo contesto economico oppure sull’avente economicamente diritto.
-
-<sup>2</sup>
-
-La casa da gioco sceglie, a propria discrezione, se mantenere o no una relazione d’affari:
-
-- a.
-  se entro 20 giorni lavorativi da una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera a LRD, l’Ufficio di comunicazione in materia di riciclaggio di denaro:
-  - 1. non le fornisce informazioni,
-  - 2. la informa che la comunicazione non viene trasmessa a un’autorità di perseguimento penale,
-  - 3. la informa che la comunicazione è trasmessa a un’autorità di perseguimento penale e che a partire da tale trasmissione non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi;
-- b. se dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera c LRD non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi dal momento in cui è giunta questa informazione; oppure
-- c. se dopo una comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP, l’Ufficio di comunicazione in materia di riciclaggio di denaro la informa che la sua comunicazione non sarà inoltrata a un’autorità di perseguimento penale.
-
-<sup>3</sup> Se intende interrompere la relazione d’affari, la casa da gioco può autorizzare il prelievo di importanti valori patrimoniali da parte del giocatore unicamente in una forma tale da consentire alle autorità di perseguimento penale di seguirne la traccia.
 
 # Capitolo 3: Provvedimenti organizzativi
 
@@ -293,7 +268,7 @@ La documentazione comprende segnatamente:
 
 <sup>4</sup> La casa da gioco conserva questa documentazione in Svizzera, in un luogo sicuro e accessibile in qualsiasi momento alle competenti autorità, per un periodo di dieci anni dalla cessazione della relazione d’affari.
 
-<sup>5</sup> La casa da gioco distrugge i dati relativi a una comunicazione ai sensi dell’articolo 9 capoverso 1 LRD o dell’articolo 305<sup>ter</sup> capoverso 2 CP[^9], cinque anni dopo la comunicazione all’autorità competente.
+<sup>5</sup> La casa da gioco distrugge i dati relativi a una comunicazione ai sensi dell’articolo 9 capoverso 1 LRD o dell’articolo 305<sup>ter</sup> capoverso 2 CP[^10], cinque anni dopo la comunicazione all’autorità competente.
 
 ## Sezione 2: Organizzazione interna (art. 8 LRD)
 
@@ -335,20 +310,21 @@ La casa da gioco provvede affinché i collaboratori ricevano una formazione di b
 
 ###### Art. 26 Abrogazione di un altro atto normativo
 
-L’ordinanza della Commissione federale delle case da gioco del 24 giugno 2015[^10] sul riciclaggio di denaro è abrogata.
+L’ordinanza della Commissione federale delle case da gioco del 24 giugno 2015[^11] sul riciclaggio di denaro è abrogata.
 
 ###### Art. 27 Entrata in vigore
 
-La presente ordinanza entra in vigore simultaneamente alla LGD[^11].
+La presente ordinanza entra in vigore simultaneamente alla LGD[^12].
 
 [^1]: RS 955.0
 [^2]: RS 935.51
 [^3]: RS 935.511
 [^4]: RS 943.03
-[^5]: RS 935.521.21
+[^5]: RS 935.511.1
 [^6]: www.fatf-gafi.org > pays > juridictions à hauts risques et juridictions sous surveillance
 [^7]: RS 946.231
-[^8]: RS 311.0
-[^9]: RS 311.0
-[^10]: [RU 2015 2313]
-[^11]: Entrata in vigore il 1° gennaio 2019 (RU 2018 5103).
+[^8]: Nuovo testo giusta il n. I dell’O del 25 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 706).
+[^9]: RS 955.01
+[^10]: RS 311.0
+[^11]: [RU 2015 2313]
+[^12]: Entrata in vigore il 1° gen. 2019 (RU 2018 5103).

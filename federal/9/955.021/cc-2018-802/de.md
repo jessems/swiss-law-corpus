@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/802"
 title: "Verordnung vom 12. November 2018 der Eidgenössischen Spielbankenkommission über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereiverordnung ESBK, GwV-ESBK)"
 short: "GwV-ESBK"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/802/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-802-20190101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/802/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-802-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>der Eidgenössischen Spielbankenkommission über<br>die Sorgfaltsp
 
 (Geldwäschereiverordnung ESBK, GwV-ESBK)
 
-vom 12. November 2018 (Stand am 1. Januar 2019)
+vom 12. November 2018 (Stand am 1. Januar 2023)
 
 Die Eidgenössische Spielbankenkommission (ESBK),
 
@@ -225,49 +225,24 @@ Die Abklärungen umfassen je nach Bedarf:
 
 <sup>2</sup> Die Spielbank überprüft die Ergebnisse der Abklärungen auf ihre Plausibilität, dokumentiert sie und prüft, ob die Voraussetzungen für eine Meldung nach Artikel 9 Absatz 1 GwG erfüllt sind.
 
-## 5. Abschnitt: Meldungen, Aufrechterhaltung oder Abbruch der Geschäftsbeziehung (Art. 9–11a GwG)
+## 5. Abschnitt:[^8] Dokumentationspflicht, Ablehnung oder Abbruch der Geschäftsbeziehung (Art. 3–7 GwG)
 
-###### Art. 18 Meldungen (Art. 9 GwG und 305<sup>ter</sup> Abs. 2 StGB)
+###### Art. 18 Dokumentation
 
-<sup>1</sup> Die Spielbank muss die Meldungen nach Artikel 9 GwG in einer Form erstatten, die die Vorgaben der Meldestelle für Geldwäscherei einhält.
+Erstattet die Spielbank keine Verdachtsmeldung, weil sie den Verdacht aufgrund zusätzlicher Abklärungen gemäss Artikel 6 GwG ausräumen konnte, so dokumentiert sie die zugrundeliegenden Gründe.
 
-<sup>2</sup> Die Spielbank, die bei zweifelhaften Geschäftsbeziehungen ihr Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 Strafgesetzbuch (StGB)[^8] nicht ausübt, muss die Gründe hierfür dokumentieren.
+###### Art. 19
 
-###### Art. 19 Pflicht zur Aufrechterhaltung der Geschäftsbeziehung
-
-<sup>1</sup>
-
-Die Spielbank darf eine Geschäftsbeziehung nicht abbrechen, wenn:
-
-- a. die Voraussetzungen für die Meldepflicht nach Artikel 9 GwG gegeben sind;
-- b. sie ihr Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 StGB ausübt.
-
-<sup>2</sup> Sie darf eine Geschäftsbeziehung weder abbrechen noch den Abzug bedeutender Vermögenswerte zulassen, wenn konkrete Anzeichen dafür bestehen, dass behördliche Sicherstellungsmassnahmen unmittelbar bevorstehen.
+Aufgehoben
 
 ###### Art. 20 Ablehnung oder Abbruch der Geschäftsbeziehung
 
-<sup>1</sup>
-
-Die Spielbank lehnt die Aufnahme einer Geschäftsbeziehung ab oder bricht eine bereits eingegangene Geschäftsbeziehung ab, wenn:
+Die Spielbank lehnt die Aufnahme einer Geschäftsbeziehung ab oder bricht eine bereits eingegangene Geschäftsbeziehung unter Vorbehalt von Artikel 12*a* der Geldwäschereiverordnung vom 11. November 2015[^9] ab, wenn:
 
 - a. es ihr nicht gelingt, die Identität der Spielerin oder des Spielers zu überprüfen oder die wirtschaftlich berechtigte Person zu identifizieren;
 - b. es ihr nicht gelingt, die wirtschaftlichen Hintergründe der Spielerin oder des Spielers abzuklären;
 - c. ihre Zweifel an den Angaben der Spielerin oder des Spielers auch nach der Durchführung des Verfahrens nach Artikel 5 Absatz 1 GwG bestehen bleiben;
-- d. sie den Verdacht hat, dass ihr gegenüber wissentlich falsche Angaben über die Identität oder die wirtschaftlichen Hintergründe der Spielerin oder des Spielers oder über die wirtschaftlich berechtigte Person gemacht wurden.
-
-<sup>2</sup>
-
-Sie entscheidet nach eigenem Ermessen über die Weiterführung oder den Abbruch der Geschäftsbeziehung, wenn:
-
-- a.
-  die Meldestelle für Geldwäscherei ihr nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe a GwG innert 20 Arbeitstagen:
-  - 1. keine Mitteilung macht,
-  - 2. mitteilt, dass die Meldung nicht an eine Strafverfolgungsbehörde weitergeleitet wird,
-  - 3. mitteilt, dass die Meldung an eine Strafverfolgungsbehörde weitergeleitet wird, und die Spielbank ab dem Zeitpunkt dieser Mitteilung innert fünf Arbeitstagen keine Verfügung der Strafverfolgungsbehörde erhält;
-- b. sie nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe c GwG nicht innert fünf Arbeitstagen eine Verfügung der Strafverfolgungsbehörde erhält; oder
-- c. sie nach einer Meldung nach Artikel 305<sup>ter</sup> Absatz 2 StGB eine Mitteilung der Meldestelle für Geldwäscherei erhält, wonach die Meldung nicht an eine Strafverfolgungsbehörde weitergeleitet wird.
-
-<sup>3</sup> Die Spielbank, die die Geschäftsbeziehung abbrechen will, darf den Rückzug bedeutender Vermögenswerte durch die Spielerin oder den Spieler nur in einer Form gestatten, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiterzuverfolgen.
+- d. sie den Verdacht hat, dass ihr gegenüber wissentlich falsche Angaben über die Identität der Spielerin oder des Spielers oder über ihren oder seinen wirtschaftlichen Hintergrund oder über die wirtschaftlich berechtigte Person gemacht wurden.
 
 # 3. Kapitel: Organisatorische Massnahmen
 
@@ -293,7 +268,7 @@ Die Dokumentation umfasst insbesondere:
 
 <sup>4</sup> Die Spielbank bewahrt diese Dokumentation nach Beendigung einer Geschäftsbeziehung zehn Jahre lang an einem sicheren, den berechtigten Stellen jederzeit zugänglichen Ort in der Schweiz auf.
 
-<sup>5</sup> Die im Zusammenhang mit einer Meldung nach Artikel 9 Absatz 1 GwG oder nach Artikel 305<sup>ter</sup>Absatz 2 StGB[^9] gesammelten Daten vernichtet sie fünf Jahre nach der Meldung an die zuständige Behörde.
+<sup>5</sup> Die im Zusammenhang mit einer Meldung nach Artikel 9 Absatz 1 GwG oder nach Artikel 305<sup>ter</sup>Absatz 2 StGB[^10] gesammelten Daten vernichtet sie fünf Jahre nach der Meldung an die zuständige Behörde.
 
 ## 2. Abschnitt: Interne Organisation (Art. 8 GwG)
 
@@ -335,20 +310,21 @@ Die Spielbank stellt sicher, dass die Mitarbeitenden bei Stelleneintritt eine Gr
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Verordnung der Eidgenössischen Spielbankenkommission vom 24. Juni 2015[^10] über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei wird aufgehoben.
+Die Verordnung der Eidgenössischen Spielbankenkommission vom 24. Juni 2015[^11] über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei wird aufgehoben.
 
 ###### Art. 27 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Geldspielgesetz[^11] in Kraft.
+Diese Verordnung tritt zusammen mit dem Geldspielgesetz[^12] in Kraft.
 
 [^1]: SR 955.0
 [^2]: SR 935.51
 [^3]: SR 935.511
 [^4]: SR 943.03
-[^5]: SR 935.521.21
+[^5]: SR 935.511.1
 [^6]: www.fatf-gafi.org > pays > juridictions à hauts risques et juridictions sous surveillance
 [^7]: SR 946.231
-[^8]: SR 311.0
-[^9]: SR 311.0
-[^10]: [AS 2015 2313]
-[^11]: Inkrafttreten: 1. Jan. 2019 (AS 2018 5103)
+[^8]: Fassung gemäss Ziff. I der V der ESBK vom 25. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 706).
+[^9]: SR 955.01
+[^10]: SR 311.0
+[^11]: [AS 2015 2313]
+[^12]: Inkrafttreten: 1. Jan. 2019 (AS 2018 5103)
