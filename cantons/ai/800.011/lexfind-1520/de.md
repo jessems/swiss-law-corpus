@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2022-01-02"
-source: "https://www.lexfind.ch/tolv/220828/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Pflegefinanzierung *
 (StKB Pflegefinanzierung)
-vom 30. November 2010 (Stand 2. Januar 2022)
+vom 30. November 2010 (Stand 1. Januar 2023)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
 sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
@@ -155,8 +155,8 @@ Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle – Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
@@ -285,6 +285,16 @@ Anhang 1
 Inhalt geändert
 
 2021-50
+
+22.11.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+2022-40
 
 4
 
@@ -295,7 +305,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -423,6 +433,16 @@ Inhalt geändert
 
 2021-50
 
+Anhang 1
+
+22.11.2022
+
+01.01.2023
+
+Inhalt geändert
+
+2022-40
+
 5
 
 800.011-A1
@@ -430,7 +450,7 @@ Inhalt geändert
 Kanton Appenzell Innerrhoden
 
 Anhang: Kantonale Pflegetarife gemäss Art. 2
-(Stand 1. Januar 2022)
+(Stand 1. Januar 2023)
 
 Art. A-1
 
@@ -551,6 +571,7 @@ Std./Tag
 800.011-A1
 
 Kanton Appenzell Innerrhoden
+
 Art. A-3
 
 Pflegetarife für Alters- und Pflegeheime (Art. 7 Abs. 1 lit. c KLV)
@@ -560,138 +581,134 @@ Pflegestufe
 (BESA)
 
 Anrechenbare
-Pflegekosten pro
-Tag
-
-Anteil Krankenversicherer pro
-Tag (Art. 7a KLV)
-
-Maximaler Anteil
+Anteil KrankenMaximaler Anteil
+Pflegekosten pro versicherer pro
 Patient pro Tag
-(Art. 25a KVG)
+Tag
+Tag (Art. 7a KLV) (Art. 25a KVG)
 
 Maximaler Anteil
 Kanton pro Tag
 
 1
 
-12.40
+12.70
 
 9.60
 
-2.80
+3.10
 
 --
 
 2
 
-37.20
+38.10
 
 19.20
 
-18.00
+18.90
 
 --
 
 3
 
-62.00
+63.50
 
 28.80
 
 23.00
 
-10.20
+11.70
 
 4
 
-86.80
+88.90
 
 38.40
 
 23.00
 
-25.40
+27.50
 
 5
 
-111.60
+114.30
 
 48.00
 
 23.00
 
-40.60
+43.30
 
 6
 
-136.40
+139.70
 
 57.60
 
 23.00
 
-55.80
+59.10
 
 7
 
-161.20
+165.10
 
 67.20
 
 23.00
 
-71.00
+74.90
 
 8
 
-186.00
+190.50
 
 76.80
 
 23.00
 
-86.20
+90.70
 
 9
 
-210.80
+215.90
 
 86.40
 
 23.00
 
-101.40
+106.50
 
 10
 
-235.60
+241.30
 
 96.00
 
 23.00
 
-116.60
+122.30
 
 11
 
-260.40
+266.70
 
 105.60
 
 23.00
 
-131.80
+138.10
 
 12
 
-285.20
+292.10
 
 115.20
 
 23.00
 
-147.00
+153.90
 
 Art. A-4
 
