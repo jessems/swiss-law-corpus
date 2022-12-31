@@ -1,29 +1,31 @@
 ---
 jurisdiction: "VS"
 number: "420.104"
-title: "Reglement betreffend die Ausübung von Bildungstätigkeiten der Tertiärstufe durch private, vom Staat Wallis nicht subventionierte Leistungserbringer"
+title: "Reglement über die Ausübung von Bildungstätigkeiten der Tertiärstufe durch private, vom Staat Wallis nicht subventionierte Leistungserbringer"
 lang: "fr"
-version: "2021-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/420.104/versions/2874/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/420.104/versions/3164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33425"
 format: "lexwork"
 ---
 
 420.104
 
-Règlement<br>concernant l’exercice d’activités de formation tertiaire par des prestataires privés non subventionnés par l’Etat du Valais
+Règlement<br>concernant l’exercice d’activités de formation tertiaire par des prestataires privés non subventionnés par l’Etat du Valais \*
 
-du 31.03.2021 (état 01.04.2021)
+(RAFTP)
+
+du 31.03.2021 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 29 et 76 de la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles du 30 septembre 2011 (loi sur l'encouragement et la coordination des hautes écoles, LEHE);
+vu les articles 29 et 63 de la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles du 30 septembre 2011 (loi sur l'encouragement et la coordination des hautes écoles, LEHE);
 
 vu l'ordonnance du Conseil des Hautes écoles sur la coordination de l'enseignement dans les hautes écoles suisses du 29 novembre 2019;
 
 vu les articles 67 et suivants de la loi fédérale sur la poursuite pour dettes et la faillite du 11 avril 1889 (LP);
 
-vu l'article 106 du code pénal suisse du 21 décembre 1937 (CPS);
+vu l'article 106 du code pénal suisse du 21 décembre 1937 (CP);
 
 vu les articles 12, 17 et 357 du code de procédure pénale suisse du 5 octobre 2007 (CPP);
 
@@ -39,7 +41,7 @@ vu l'article 27 de la loi sur la formation et la recherche universitaires du 2 f
 
 vu l'article 22 alinéa 3 de la loi sur l'information du public, la protection des données et l'archivage du 9 octobre 2008 (LIPDA);
 
-sur la proposition du département en charge de la formation,
+sur la proposition du département en charge de la formation, \*
 
 ordonne: [^1]
 
@@ -125,7 +127,7 @@ ordonne: [^1]
 
 <sup>1</sup> Si le prestataire privé fournit à des tiers une information peu claire, incorrecte ou trompeuse ou qu'il omet des informations essentielles, le service responsable lui ordonne une mise en conformité immédiate, assortie d'une sanction.
 
-<sup>2</sup> Le service responsable prononce la sanction sous la forme d'une amende au sens de l'article 27 alinéa 3 lettre a LFRU. Avant toute sanction, le prestataire privé en cause est entendu.
+<sup>2</sup> Le service responsable prononce la sanction sous la forme d'une amende au sens de l'article 63 LEHE pour ce qui est de la protection des appellations (art. 6) respectivement de l'article 27 alinéa 3 lettre a LFRU s'agissant de la protection des titres (art. 7). Avant toute sanction, le prestataire privé en cause est entendu. \*
 
 <sup>3</sup> Le département peut ordonner la cessation des activités de formation (fermeture de l'établissement du prestataire privé concerné) si l'une des conditions suivantes est remplie:
 
@@ -133,7 +135,9 @@ ordonne: [^1]
 - b) après demande de mise en conformité et la prononciation d'une sanction, le prestataire privé diffuse à nouveau une information abusive et mensongère, ou
 - c) pour toutes autres contraventions graves.
 
-<sup>4</sup> Le non-respect des articles 6 et 7 du présent règlement est passible d'une amende d'un montant maximal de 10'000 francs.
+<sup>4</sup> Le non-respect de l'article 6 du présent règlement est passible d'une amende de 200'000 francs au plus si le prestataire privé agit intentionnellement, ou d'une amende de 100'000 francs au plus s'il agit par négligence. \*
+
+<sup>5</sup> Le non-respect de l'article 7 du présent règlement est passible d'une amende de 10'000 francs au plus. \*
 
 ###### Art. 10 Recours
 
@@ -154,11 +158,21 @@ RCV RO/AGS 2021-038
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 31.03.2021 | 01.04.2021 | Acte législatif | première version | RO/AGS 2021-038 |
+| 01.02.2023 | 01.01.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-014 |
+| 01.02.2023 | 01.01.2023 | Préambule | modifié | RO/AGS 2023-014 |
+| 01.02.2023 | 01.01.2023 | Art. 9 al. 2 | modifié | RO/AGS 2023-014 |
+| 01.02.2023 | 01.01.2023 | Art. 9 al. 4 | modifié | RO/AGS 2023-014 |
+| 01.02.2023 | 01.01.2023 | Art. 9 al. 5 | introduit | RO/AGS 2023-014 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 31.03.2021 | 01.04.2021 | première version | RO/AGS 2021-038 |
+| Titre de l'acte législatif | 01.02.2023 | 01.01.2023 | modifié | RO/AGS 2023-014 |
+| Préambule | 01.02.2023 | 01.01.2023 | modifié | RO/AGS 2023-014 |
+| Art. 9 al. 2 | 01.02.2023 | 01.01.2023 | modifié | RO/AGS 2023-014 |
+| Art. 9 al. 4 | 01.02.2023 | 01.01.2023 | modifié | RO/AGS 2023-014 |
+| Art. 9 al. 5 | 01.02.2023 | 01.01.2023 | introduit | RO/AGS 2023-014 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
