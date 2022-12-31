@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20220701-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente gli impianti elettrici a bassa tensione
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
 
-del 7 novembre 2001 (Stato 1° luglio 2022)
+del 7 novembre 2001 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -162,11 +162,11 @@ Se un’impresa occupa il responsabile tecnico a tempo parziale, l’autorizzazi
 
 <sup>1</sup> Le imprese devono occupare almeno un responsabile tecnico a tempo pieno ogni 20 persone occupate nell’installazione.
 
-<sup>2</sup> Nelle imprese che occupano più di 20 persone nell’installazione, ad ogni responsabile tecnico occupato a tempo pieno possono essere sottoposte al massimo tre persone autorizzate a eseguire il controllo secondo l’articolo 27 capoverso 1, ciascuna delle quali a sua volta può sorvegliare al massimo altre 10 persone.
+<sup>2</sup> Un’impresa può sottoporre ad ogni responsabile tecnico al massimo tre persone autorizzate a eseguire il controllo secondo l’articolo 27 capoverso 1, ciascuna delle quali a sua volta può sorvegliare al massimo altre 10 persone.[^24]
 
 <sup>3</sup> Le succursali devono soddisfare i requisiti di cui al capoverso 1 come l’impresa stessa. Possono organizzarsi conformemente al capoverso 2.
 
-###### Art. 10a[^24] Esecuzione di lavori d’installazione da parte di personale dell’impresa stessa
+###### Art. 10a[^25] Esecuzione di lavori d’installazione da parte di personale dell’impresa stessa
 
 <sup>1</sup>
 
@@ -187,7 +187,7 @@ Le imprese possono affidare l’esecuzione di lavori d’installazione solamente
 
 <sup>7</sup> L’Ispettorato decide circa l’equivalenza dei diplomi.
 
-###### Art. 10b[^25] Affidamento dei lavori ad altre imprese e a persone singole
+###### Art. 10b[^26] Affidamento dei lavori ad altre imprese e a persone singole
 
 <sup>1</sup>
 
@@ -202,13 +202,13 @@ Le imprese titolari di un’autorizzazione d’installazione secondo l’articol
 
 ###### Art. 11 Autorizzazione sostitutiva
 
-<sup>1</sup> Se un’impresa non occupa temporaneamente una persona del mestiere, l’Ispettorato può rilasciarle un’autorizzazione sostitutiva se l’impresa occupa almeno una persona autorizzata al controllo o una persona che soddisfa le condizioni per il rilascio di un’autorizzazione per lavori a impianti propri all’impresa (art. 13). Tale persona deve essere menzionata nell’autorizzazione sostitutiva.[^26]
+<sup>1</sup> Se un’impresa non occupa temporaneamente una persona del mestiere, l’Ispettorato può rilasciarle un’autorizzazione sostitutiva se l’impresa occupa almeno una persona autorizzata al controllo o una persona che soddisfa le condizioni per il rilascio di un’autorizzazione per lavori a impianti propri all’impresa (art. 13). Tale persona deve essere menzionata nell’autorizzazione sostitutiva.[^27]
 
 <sup>2</sup> L’autorizzazione sostitutiva è valida sei mesi; essa può essere prorogata al massimo di sei mesi.
 
 <sup>3</sup> Per tutto il tempo in cui l’impresa dispone di un’autorizzazione sostitutiva, l’Ispettorato controlla particolarmente i suoi lavori d’installazione. Le spese sono a carico del titolare dell’autorizzazione sostitutiva.
 
-## Sezione 3:[^27] Autorizzazione d’installazione limitata
+## Sezione 3:[^28] Autorizzazione d’installazione limitata
 
 ###### Art. 12 Tipi
 
@@ -256,8 +256,8 @@ Il titolare dell’autorizzazione provvede affinché:
 
 Un’autorizzazione per lavori d’installazione su impianti la cui esecuzione richiede conoscenze specifiche, in particolare su impianti di allarme, montacarichi, nastri trasportatori, insegne luminose, impianti fotovoltaici, impianti di batterie fissi, gruppi statici di continuità e battelli, è concessa a un’impresa che affida l’esecuzione di tali lavori a propri dipendenti, i quali:
 
-- a.[^28] soddisfano le condizioni per il rilascio di un’autorizzazione per lavori su impianti propri all’impresa (art. 13 cpv. 1) e dimostrano di aver svolto, sotto la sorveglianza di una persona del mestiere o sotto la direzione di una persona che ha superato il relativo esame dell’Ispettorato, tre anni di attività pratica su tali impianti; o
-- b.[^29]
+- a.[^29] soddisfano le condizioni per il rilascio di un’autorizzazione per lavori su impianti propri all’impresa (art. 13 cpv. 1) e dimostrano di aver svolto, sotto la sorveglianza di una persona del mestiere o sotto la direzione di una persona che ha superato il relativo esame dell’Ispettorato, tre anni di attività pratica su tali impianti; o
+- b.[^30]
   hanno superato un esame organizzato dall’Ispettorato e:
   - 1. dimostrano di aver svolto, sotto la direzione di un titolare dell’autorizzazione, tre anni di attività pratica su tali impianti, o
   - 2. hanno concluso una formazione specialistica su tali impianti definita dall’Ispettorato.
@@ -266,7 +266,7 @@ Un’autorizzazione per lavori d’installazione su impianti la cui esecuzione r
 
 <sup>3</sup> L’articolo 13 capoverso 4 lettere a e b si applica per analogia.
 
-<sup>4</sup> I dipendenti dell’impresa non menzionati nell’autorizzazione possono eseguire lavori di manutenzione e riparazione ad impianti di allarme, montacarichi, nastri trasportatori e battelli se hanno seguito un corso riconosciuto dall’Ispettorato per simili lavori su relativi impianti, comprendente almeno 40 lezioni di sicurezza elettrica, nell’impresa o presso un centro di formazione riconosciuto. I lavori devono concludersi con un controllo dei lavori eseguiti. Il risultato di questo controllo deve essere documentato.[^30]
+<sup>4</sup> I dipendenti dell’impresa non menzionati nell’autorizzazione possono eseguire lavori di manutenzione e riparazione ad impianti di allarme, montacarichi, nastri trasportatori e battelli se hanno seguito un corso riconosciuto dall’Ispettorato per simili lavori su relativi impianti, comprendente almeno 40 lezioni di sicurezza elettrica, nell’impresa o presso un centro di formazione riconosciuto. I lavori devono concludersi con un controllo dei lavori eseguiti. Il risultato di questo controllo deve essere documentato.[^31]
 
 ###### Art. 15 Autorizzazione di raccordo
 
@@ -281,20 +281,20 @@ L’autorizzazione di raccordo è concessa a un’impresa che affida l’esecuzi
 
 <sup>3</sup> L’articolo 13 capoverso 4 lettere a e b si applica per analogia.
 
-<sup>4</sup> I dipendenti dell’impresa non menzionati nell’autorizzazione possono eseguire lavori di manutenzione e riparazione a componenti rilevanti per il funzionamento e collegati direttamente a una centralina di comando a valle di un interruttore generale, di impianti sanitari, di riscaldamento, di refrigerazione, di ventilazione e di climatizzazione, se hanno seguito, all’interno dell’impresa o presso un centro di formazione riconosciuto, un corso riconosciuto dall’Ispettorato per lavori di questo tipo sugli impianti in questione, comprendente almeno 40 lezioni sulla sicurezza elettrica. I lavori devono concludersi con un controllo dei lavori eseguiti. Il risultato di questo controllo deve essere documentato.[^31]
+<sup>4</sup> I dipendenti dell’impresa non menzionati nell’autorizzazione possono eseguire lavori di manutenzione e riparazione a componenti rilevanti per il funzionamento e collegati direttamente a una centralina di comando a valle di un interruttore generale, di impianti sanitari, di riscaldamento, di refrigerazione, di ventilazione e di climatizzazione, se hanno seguito, all’interno dell’impresa o presso un centro di formazione riconosciuto, un corso riconosciuto dall’Ispettorato per lavori di questo tipo sugli impianti in questione, comprendente almeno 40 lezioni sulla sicurezza elettrica. I lavori devono concludersi con un controllo dei lavori eseguiti. Il risultato di questo controllo deve essere documentato.[^32]
 
 ## Sezione 4: Lavori d’installazione senza autorizzazione
 
 ###### Art. 16
 
-<sup>1</sup> Non necessitano di un’autorizzazione d’installazione le persone del mestiere secondo l’articolo 8, le persone autorizzate a eseguire il controllo secondo l’articolo 27 e gli installatori elettricisti AFC che eseguono lavori d’installazione nei locali da loro abitati o di loro proprietà e nei locali a questi annessi.[^32]
+<sup>1</sup> Non necessitano di un’autorizzazione d’installazione le persone del mestiere secondo l’articolo 8, le persone autorizzate a eseguire il controllo secondo l’articolo 27 e gli installatori elettricisti AFC che eseguono lavori d’installazione nei locali da loro abitati o di loro proprietà e nei locali a questi annessi.[^33]
 
 <sup>2</sup>
 
 Non necessitano inoltre di un’autorizzazione d’installazione le persone che:
 
 - a. installano singole prese di corrente e singoli interruttori in impianti esistenti situati in locali da loro abitati e nei locali annessi, in circuiti terminali monofase a valle di ruttori di sovraintensità e protetti da ruttore differenziale con un’intensità nominale di funzionamento non superiore a 30 mA;
-- b. montano e smontano fonti luminose, con i relativi interruttori, in locali da loro abitati e nei locali annessi.[^33]
+- b. montano e smontano fonti luminose, con i relativi interruttori, in locali da loro abitati e nei locali annessi.[^34]
 
 <sup>3</sup> Gli impianti elettrici di cui ai capoversi 1 e 2 lettera a devono essere controllati dal titolare di un’autorizzazione di controllo. La persona che esegue il controllo deve consegnare un rapporto di sicurezza al proprietario dell’impianto.
 
@@ -307,7 +307,7 @@ Non necessitano inoltre di un’autorizzazione d’installazione le persone che:
 L’autorizzazione generale d’installazione per le imprese indica:
 
 - a. il titolare dell’autorizzazione;
-- b.[^34] il responsabile tecnico e il suo tasso di occupazione nonché le persone autorizzate a eseguire il controllo secondo l’articolo 10 capoverso 2; e
+- b.[^35] il responsabile tecnico e il suo tasso di occupazione nonché le persone autorizzate a eseguire il controllo secondo l’articolo 10 capoverso 2; e
 - c. le altre persone del mestiere che hanno il diritto di firma nei confronti dei gestori di rete.
 
 <sup>2</sup>
@@ -316,7 +316,7 @@ Le autorizzazioni d’installazione limitate indicano:
 
 - a. il titolare dell’autorizzazione;
 - b. la persona che possiede le conoscenze professionali richieste per il rilascio dell’autorizzazione; e
-- c. il tipo e l’estensione dei lavori d’installazione autorizzati ed eventualmente i materiali e gli impianti per i quali l’autorizzazione è valida.[^35]
+- c. il tipo e l’estensione dei lavori d’installazione autorizzati ed eventualmente i materiali e gli impianti per i quali l’autorizzazione è valida.[^36]
 
 <sup>3</sup> Le autorizzazioni per i lavori d’installazione interni all’impresa indicano inoltre il titolare dell’autorizzazione di controllo che garantisce l’assistenza tecnica conformemente all’articolo 13 capoverso 4.
 
@@ -337,7 +337,7 @@ L’autorizzazione d’installazione è revocata se:
 - a. le condizioni per il rilascio non sono più soddisfatte;
 - b. nonostante diffida, il titolare dell’autorizzazione o il suo personale infrangono gravemente la presente ordinanza.
 
-<sup>3</sup> L’Ispettorato rende pubblica la revoca di un’autorizzazione d’installazione.[^36]
+<sup>3</sup> L’Ispettorato rende pubblica la revoca di un’autorizzazione d’installazione.[^37]
 
 ###### Art. 20 Registro delle autorizzazioni d’installazione
 
@@ -349,7 +349,7 @@ L’autorizzazione d’installazione è revocata se:
 
 <sup>1</sup> L’Ispettorato organizza gli esami necessari per ottenere le autorizzazioni limitate d’installazione (art. 13 cpv. 1 lett. c, 14 cpv. 1 lett. b e 15 cpv. 3).
 
-<sup>2</sup> Il DATEC disciplina le condizioni d’esame in collaborazione con le organizzazioni del mondo del lavoro.[^37]
+<sup>2</sup> Il DATEC disciplina le condizioni d’esame in collaborazione con le organizzazioni del mondo del lavoro.[^38]
 
 # Capitolo 3: Esecuzione dei lavori d’installazione
 
@@ -365,17 +365,17 @@ I lavori agli impianti elettrici devono di regola essere effettuati solo se non 
 - d. messa a terra e cortocircuitata quando esiste il pericolo di tensioni indotte o di ritorno di tensione;
 - e. schermata dalle parti vicine rimaste sotto tensione.
 
-<sup>2</sup> Possono lavorare agli impianti elettrici sotto tensione solo gli installatori elettricisti AFC o persone con formazione equivalente. Devono essere specialmente istruiti ed equipaggiati per tali lavori secondo le più recenti conoscenze in materia.[^38]
+<sup>2</sup> Possono lavorare agli impianti elettrici sotto tensione solo gli installatori elettricisti AFC o persone con formazione equivalente. Devono essere specialmente istruiti ed equipaggiati per tali lavori secondo le più recenti conoscenze in materia.[^39]
 
 <sup>3</sup> Per i lavori agli impianti elettrici sotto tensione, devono sempre essere impiegate due persone. Una di esse è designata quale responsabile.
 
-###### Art. 23[^39] Obbligo di notifica in caso di autorizzazione generale d’installazione
+###### Art. 23[^40] Obbligo di notifica in caso di autorizzazione generale d’installazione
 
 <sup>1</sup> I titolari di un’autorizzazione generale d’installazione o di un’autorizzazione sostitutiva devono notificare al gestore della rete a bassa tensione cui è collegato l’impianto elettrico i lavori effettuati sull’impianto, prima della loro esecuzione.
 
 <sup>2</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.
 
-###### Art. 24[^40] Prima verifica durante la realizzazione e controllo finale interno all’impresa
+###### Art. 24[^41] Prima verifica durante la realizzazione e controllo finale interno all’impresa
 
 <sup>1</sup> Prima della messa in servizio di un impianto elettrico o di sue parti deve essere effettuata una prima verifica durante la realizzazione. Questa prima verifica deve essere messa a verbale.
 
@@ -390,21 +390,21 @@ Prima della consegna di un impianto elettrico al proprietario deve essere effett
 
 <sup>4</sup> Le persone che effettuano il controllo finale devono indicare i risultati di questo controllo in un rapporto di sicurezza (art**.** 37).
 
-<sup>5</sup> Il rapporto di sicurezza deve essere consegnato al proprietario dell’impianto dal titolare dell’autorizzazione generale d’installazione o dell’autorizzazione sostitutiva. Per i lavori per i quali sussiste una deroga dell’Ispettorato secondo l’articolo 23 è sufficiente il verbale della prima verifica.[^41]
+<sup>5</sup> Il rapporto di sicurezza deve essere consegnato al proprietario dell’impianto dal titolare dell’autorizzazione generale d’installazione o dell’autorizzazione sostitutiva. Per i lavori per i quali sussiste una deroga dell’Ispettorato secondo l’articolo 23 è sufficiente il verbale della prima verifica.[^42]
 
 <sup>6</sup> Dopo il controllo finale, il proprietario notifica al gestore della rete la conclusione dei lavori d’installazione e gli consegna il rapporto di sicurezza.
 
-###### Art. 25[^42] Obbligo di notifica in caso di autorizzazioni d’installazione limitate
+###### Art. 25[^43] Obbligo di notifica in caso di autorizzazioni d’installazione limitate
 
-<sup>1</sup> I lavori d’installazione eseguiti nell’ambito di un’autorizzazione d’installazione limitata devono essere notificati, prima di essere intrapresi, al gestore della rete di distribuzione a bassa tensione cui è collegato l’impianto elettrico.[^43]
+<sup>1</sup> I lavori d’installazione eseguiti nell’ambito di un’autorizzazione d’installazione limitata devono essere notificati, prima di essere intrapresi, al gestore della rete di distribuzione a bassa tensione cui è collegato l’impianto elettrico.[^44]
 
-<sup>1bis</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.[^44]
+<sup>1bis</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.[^45]
 
 <sup>2</sup> Le persone menzionate nell’autorizzazione limitata effettuano una prima verifica o un controllo dei lavori eseguiti e redigono un verbale in merito. Lo firmano e lo conservano per gli organi di controllo.
 
 <sup>3</sup> Redigono un elenco dei lavori eseguiti.
 
-<sup>4</sup> Il titolare di un’autorizzazione d’installazione limitata consegna al proprietario dell’impianto il verbale della prima verifica o il verbale del controllo dei lavori eseguiti.[^45]
+<sup>4</sup> Il titolare di un’autorizzazione d’installazione limitata consegna al proprietario dell’impianto il verbale della prima verifica o il verbale del controllo dei lavori eseguiti.[^46]
 
 # Capitolo 4: Controllo degli impianti
 
@@ -430,9 +430,9 @@ I gestori di rete possono assumere i compiti di un organo di controllo indipende
 - a. costituiscono un’unità organizzativa indipendente sul piano giuridico e finanziario; o
 - b. effettuano controlli tecnici come organo di controllo indipendente o servizio d’ispezione accreditato solo per impianti che non sono alimentati dalle loro reti di distribuzione a bassa tensione. In questo caso per i controlli tecnici devono tenere una contabilità separata.
 
-<sup>4</sup> L’accreditamento dei servizi d’ispezione è retto dall’ordinanza del 17 giugno 1996[^46] sull’accreditamento e sulla designazione. Il DATEC può stabilire i requisiti tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni professionali.
+<sup>4</sup> L’accreditamento dei servizi d’ispezione è retto dall’ordinanza del 17 giugno 1996[^47] sull’accreditamento e sulla designazione. Il DATEC può stabilire i requisiti tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni professionali.
 
-###### Art. 27[^47] Autorizzazione di controllo
+###### Art. 27[^48] Autorizzazione di controllo
 
 <sup>1</sup>
 
@@ -467,9 +467,9 @@ L’autorizzazione di controllo è revocata se:
 - a. le condizioni per il rilascio non sono più soddisfatte;
 - b. nonostante diffida, il titolare dell’autorizzazione o il suo personale infrangono gravemente la presente ordinanza.
 
-<sup>3</sup> L’autorizzazione di controllo accordata a un’impresa si estingue quando quest’ultima non impiega più personale che dispone delle conoscenze tecniche richieste.[^48]
+<sup>3</sup> L’autorizzazione di controllo accordata a un’impresa si estingue quando quest’ultima non impiega più personale che dispone delle conoscenze tecniche richieste.[^49]
 
-<sup>4</sup> L’Ispettorato rende pubblica la revoca di un’autorizzazione di controllo.[^49]
+<sup>4</sup> L’Ispettorato rende pubblica la revoca di un’autorizzazione di controllo.[^50]
 
 ###### Art. 29 Registro delle autorizzazioni di controllo
 
@@ -487,7 +487,7 @@ Chi ha partecipato alla concezione, all’esecuzione, alla modifica o alla ripar
 
 ## Sezione 2: Competenze e compiti degli organi di controllo
 
-###### Art. 32[^50] Controlli tecnici
+###### Art. 32[^51] Controlli tecnici
 
 <sup>1</sup> Gli organi di controllo indipendenti e i servizi d’ispezione accreditatieffettuano controlli tecnici di impianti elettrici su mandato dei proprietari e redigono i relativi rapporti di sicurezza.
 
@@ -502,13 +502,13 @@ Le attività secondo il capoverso 1 devono essere effettuate solo da servizi d�
 
 <sup>4</sup> Le competenze di controllo degli impianti elettrici e i periodi di controllo sono stabiliti nell’allegato.
 
-###### Art. 33[^51] Compiti dei gestori di rete
+###### Art. 33[^52] Compiti dei gestori di rete
 
 <sup>1</sup> I gestori di rete si assicurano che siano depositati i rapporti di sicurezza relativi agli impianti elettrici alimentati dalle loro reti di distribuzione a bassa tensione, nella misura in cui questo compito non spetti all’Ispettorato conformemente all’articolo 34 capoverso 3.
 
-<sup>1bis</sup> Notificano all’Ispettorato il completamento degli impianti di produzione di energia collegati alla loro rete di distribuzione a bassa tensione entro 14 giorni dal deposito dei rapporti di sicurezza di cui all’articolo 35 capoverso 3.[^52]
+<sup>1bis</sup> Notificano all’Ispettorato il completamento degli impianti di produzione di energia collegati alla loro rete di distribuzione a bassa tensione entro 14 giorni dal deposito dei rapporti di sicurezza di cui all’articolo 35 capoverso 3.[^53]
 
-<sup>1ter</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.[^53]
+<sup>1ter</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.[^54]
 
 <sup>2</sup> Verificano con controlli a campione la correttezza dei rapporti di sicurezza e, se del caso, ordinano le misure necessarie per eliminare le lacune.
 
@@ -529,13 +529,13 @@ Tengono un registro degli impianti elettrici che alimentano; questo registro ind
 
 ###### Art. 34 Compiti dell’Ispettorato
 
-<sup>1</sup> L’Ispettorato vigila sugli altri organi di controllo e sui titolari di un’autorizzazione generale d’installazione nonché di un’autorizzazione sostitutiva. Assiste gli altri organi di controllo nell’esecuzione della sorveglianza sul controllo degli impianti e può ordinare i provvedimenti necessari al riguardo.[^54]
+<sup>1</sup> L’Ispettorato vigila sugli altri organi di controllo e sui titolari di un’autorizzazione generale d’installazione nonché di un’autorizzazione sostitutiva. Assiste gli altri organi di controllo nell’esecuzione della sorveglianza sul controllo degli impianti e può ordinare i provvedimenti necessari al riguardo.[^55]
 
-<sup>2</sup> Controlla gli impianti elettrici che non sono controllati né da un organo di controllo indipendente né da un servizio d’ispezione accreditato.[^55]
+<sup>2</sup> Controlla gli impianti elettrici che non sono controllati né da un organo di controllo indipendente né da un servizio d’ispezione accreditato.[^56]
 
 <sup>3</sup> Se i controlli tecnici degli impianti elettrici ai sensi dell’articolo 32 capoverso 2 sono stati affidati a servizi d’ispezione accreditati, l’Ispettorato si procura i rapporti di sicurezza e ne esamina saltuariamente la correttezza. L’articolo 33 capoversi 3 e 4 si applica per analogia.
 
-<sup>3bis</sup> Può attribuire al proprietario di un impianto, dietro sua richiesta, l’incarico di tenere e sorvegliare un elenco dei rapporti di sicurezza depositati.[^56]
+<sup>3bis</sup> Può attribuire al proprietario di un impianto, dietro sua richiesta, l’incarico di tenere e sorvegliare un elenco dei rapporti di sicurezza depositati.[^57]
 
 <sup>4</sup> Nei casi controversi, l’Ispettorato decide se un impianto soddisfa le prescrizioni della presente ordinanza.
 
@@ -548,25 +548,25 @@ Tengono un registro degli impianti elettrici che alimentano; questo registro ind
 Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di controllo di 20 anni conformemente all’allegato deve presentare al gestore della rete che alimenta l’impianto un rapporto di sicurezza secondo l’articolo 37 che dimostri che l’impianto:
 
 - a. è conforme alle prescrizioni della presente ordinanza e alle regole della tecnica;
-- b. è stato controllato secondo l’articolo 24.[^57]
+- b. è stato controllato secondo l’articolo 24.[^58]
 
 <sup>2</sup> Se si tratta di un impianto di produzione di energia ai sensi dell’articolo 2 capoverso 1 lettera c non collegato a una rete di distribuzione a bassa tensione per l’alimentazione di un impianto fisso, il proprietario consegna il rapporto di sicurezza all’Ispettorato al momento della messa in servizio.
 
-<sup>3</sup> Il proprietario che riprende dal realizzatore un impianto di produzione di energia secondo l’articolo 2 capoverso 1 lettera c collegato a una rete di distribuzione a bassa tensione fa eseguire entro due mesi un collaudo dell’impianto di produzione di energia da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^58]
+<sup>3</sup> Il proprietario che riprende dal realizzatore un impianto di produzione di energia secondo l’articolo 2 capoverso 1 lettera c collegato a una rete di distribuzione a bassa tensione fa eseguire entro due mesi un collaudo dell’impianto di produzione di energia da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^59]
 
-<sup>4</sup> Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di controllo inferiore a 20 anni conformemente all’allegato fa eseguire entro sei mesi un collaudo da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^59]
+<sup>4</sup> Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di controllo inferiore a 20 anni conformemente all’allegato fa eseguire entro sei mesi un collaudo da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^60]
 
 ###### Art. 36 Rapporti periodici
 
 <sup>1</sup> I gestori di rete invitano per scritto, almeno sei mesi prima della scadenza di un periodo di controllo, i proprietari degli impianti alimentati dalle loro reti a presentare un rapporto di sicurezza conformemente all’articolo 37 prima della fine del periodo di controllo.
 
-<sup>1bis</sup> I rappresentanti di raggruppamenti ai fini del consumo proprio (art. 18 cpv. 1 lett. a dell’ordinanza del 1° novembre 2017[^60] sull’energia) notificano al gestore di rete i nominativi dei proprietari degli impianti elettrici partecipanti al raggruppamento. I proprietari sostengono opportunamente i rappresentanti e in particolare li informano di qualsiasi cambiamento di proprietà.[^61]
+<sup>1bis</sup> I rappresentanti di raggruppamenti ai fini del consumo proprio (art. 18 cpv. 1 lett. a dell’ordinanza del 1° novembre 2017[^61] sull’energia) notificano al gestore di rete i nominativi dei proprietari degli impianti elettrici partecipanti al raggruppamento. I proprietari sostengono opportunamente i rappresentanti e in particolare li informano di qualsiasi cambiamento di proprietà.[^62]
 
-<sup>2</sup> L’Ispettorato invita per scritto, almeno sei mesi prima della scadenza del periodo di controllo, i proprietari di impianti speciali secondo il numero 1 dell’allegato e i proprietari di impianti di produzione di energia secondo l’articolo 35 capoverso 2 a presentare il rapporto di sicurezza.[^62]
+<sup>2</sup> L’Ispettorato invita per scritto, almeno sei mesi prima della scadenza del periodo di controllo, i proprietari di impianti speciali secondo il numero 1 dell’allegato e i proprietari di impianti di produzione di energia secondo l’articolo 35 capoverso 2 a presentare il rapporto di sicurezza.[^63]
 
 <sup>3</sup> Questo termine può essere prorogato di un anno al massimo dopo la scadenza del periodo di controllo stabilito. Se, dopo due diffide, il rapporto di sicurezza non è stato presentato entro il termine stabilito, il gestore della rete affida all’Ispettorato l’esecuzione dei controlli periodici.
 
-<sup>3bis</sup> L’Ispettorato invita per scritto i titolari di un’autorizzazione per lavori a impianti propri all’impresa secondo l’articolo 13 a fornire l’attestazione del servizio di ispezione accreditato al quale si sono rivolti almeno sei mesi prima della scadenza di ogni terzo periodo di controllo; i titolari di un’autorizzazione limitata secondo gli articoli 14 e 15 sono invitati a fornire questa attestazione prima della scadenza di ogni periodo di controllo.[^63]
+<sup>3bis</sup> L’Ispettorato invita per scritto i titolari di un’autorizzazione per lavori a impianti propri all’impresa secondo l’articolo 13 a fornire l’attestazione del servizio di ispezione accreditato al quale si sono rivolti almeno sei mesi prima della scadenza di ogni terzo periodo di controllo; i titolari di un’autorizzazione limitata secondo gli articoli 14 e 15 sono invitati a fornire questa attestazione prima della scadenza di ogni periodo di controllo.[^64]
 
 <sup>4</sup> La periodicità dei controlli per i diversi impianti è stabilita nell’allegato. In casi eccezionali, l’Ispettorato può autorizzare deroghe a questi controlli periodici.
 
@@ -577,7 +577,7 @@ Il proprietario che riprende dal realizzatore un impianto elettrico con un perio
 Il rapporto di sicurezza deve contenere almeno le indicazioni seguenti:
 
 - a. indirizzo dell’impianto e del proprietario;
-- b.[^64] descrizione dell’impianto incluse le norme applicate e le sue eventuali particolarità;
+- b.[^65] descrizione dell’impianto incluse le norme applicate e le sue eventuali particolarità;
 - c. periodicità del controllo;
 - d. nome e indirizzo dell’installatore;
 - e. risultati del controllo finale interno all’impresa conformemente all’articolo 24;
@@ -588,7 +588,7 @@ Il rapporto di sicurezza deve contenere almeno le indicazioni seguenti:
 Il rapporto di sicurezza deve essere è firmato:
 
 - a. dalle persone che hanno eseguito il controllo; e
-- b. da una delle persone autorizzate ad eseguire il controllo menzionate nell’autorizzazione d’installazione.[^65]
+- b. da una delle persone autorizzate ad eseguire il controllo menzionate nell’autorizzazione d’installazione.[^66]
 
 <sup>3</sup> Il DATEC stabilisce il contenuto tecnico del rapporto di sicurezza. Sente al riguardo l’Ispettorato e le organizzazioni professionali.
 
@@ -614,17 +614,17 @@ Il rapporto di sicurezza deve essere è firmato:
 
 <sup>3</sup> Se i difetti non sono eliminati o i provvedimenti ordinati non sono eseguiti entro il termine fissato, il gestore della rete ne affida l’esecuzione all’Ispettorato.
 
-<sup>3bis</sup> L’Ispettorato fissa un ulteriore termine per l’eliminazione dei difetti. Se tale termine trascorre senza che i difetti siano stati eliminati, l’Ispettorato può ordinare a terzi di eliminare i difetti a spese del proprietario dell’impianto o interrompere o far interrompere l’alimentazione della parte dell’impianto interessato, nella misura in cui essa non serva a garantire il fabbisogno immediato d’emergenza.[^66]
+<sup>3bis</sup> L’Ispettorato fissa un ulteriore termine per l’eliminazione dei difetti. Se tale termine trascorre senza che i difetti siano stati eliminati, l’Ispettorato può ordinare a terzi di eliminare i difetti a spese del proprietario dell’impianto o interrompere o far interrompere l’alimentazione della parte dell’impianto interessato, nella misura in cui essa non serva a garantire il fabbisogno immediato d’emergenza.[^67]
 
-<sup>4</sup> Può informare altri organi interessati, in particolare le autorità cantonali competenti in materia di protezione contro gli incendi o la competente assicurazione immobiliare, sui difetti degli impianti elettrici e sul rifiuto del proprietario dell’impianto di eliminarli.[^67]
+<sup>4</sup> Può informare altri organi interessati, in particolare le autorità cantonali competenti in materia di protezione contro gli incendi o la competente assicurazione immobiliare, sui difetti degli impianti elettrici e sul rifiuto del proprietario dell’impianto di eliminarli.[^68]
 
-# Capitolo 5: Tasse, disposizioni penali[^68]
+# Capitolo 5: Tasse, disposizioni penali[^69]
 
 ###### Art. 41 Tasse
 
-Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^69] sull’Ispettorato federale degli impianti a corrente forte.
+Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^70] sull’Ispettorato federale degli impianti a corrente forte.
 
-###### Art. 42[^70] Disposizioni penali
+###### Art. 42[^71] Disposizioni penali
 
 È punito secondo l’articolo 55 capoverso 3 LIE chiunque:
 
@@ -644,11 +644,11 @@ Per l’attività di controllo e per le decisioni secondo la presente ordinanza,
 
 ###### Art. 43 Diritto previgente: abrogazione
 
-L’ordinanza del 6 settembre 1989[^71] concernente gli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del 6 settembre 1989[^72] concernente gli impianti elettrici a bassa tensione è abrogata.
 
 ###### Art. 44 Disposizioni transitorie
 
-<sup>1</sup> e <sup>2</sup> …[^72]
+<sup>1</sup> e <sup>2</sup> …[^73]
 
 <sup>3</sup> Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 
@@ -667,9 +667,9 @@ I periodi di controllo fissati in base al diritto anteriore sono mantenuti. Se i
 
 <sup>8</sup> I gestori di rete che non rispondono ai requisiti di cui all’articolo 26 capoverso 3 possono assumere i compiti di un organo di controllo indipendente o di un servizio d’ispezione accreditato per sei mesi al massimo dall’entrata in vigore della presente ordinanza.
 
-###### Art. 44a[^73] Disposizioni transitorie della modifica del 23 agosto 2017
+###### Art. 44a[^74] Disposizioni transitorie della modifica del 23 agosto 2017
 
-<sup>1</sup> I riconoscimenti della qualità di persona del mestiere o dell’autorizzazione di controllo rilasciati prima dell’entrata in vigore della modifica del 23 agosto 2017 o rilasciati in base ai regolamenti dell’ EIT.swiss[^74] sullo svolgimento degli esami professionali del 28 maggio 2003 o degli esami professionali superiori nella professione di installatore elettricista e telematica e del 14 dicembre 2009 rimangono validi.
+<sup>1</sup> I riconoscimenti della qualità di persona del mestiere o dell’autorizzazione di controllo rilasciati prima dell’entrata in vigore della modifica del 23 agosto 2017 o rilasciati in base ai regolamenti dell’ EIT.swiss[^75] sullo svolgimento degli esami professionali del 28 maggio 2003 o degli esami professionali superiori nella professione di installatore elettricista e telematica e del 14 dicembre 2009 rimangono validi.
 
 <sup>2</sup> Le imprese che hanno ricevuto un’autorizzazione d’installazione prima dell’entrata in vigore della modifica del 23 agosto 2017 devono adeguare l’organizzazione dell’impresa alle esigenze di cui all’articolo 9 entro tre anni dall’entrata in vigore di tale modifica.
 
@@ -772,54 +772,55 @@ Allegato
 [^21]: RS 412.101
 [^22]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^23]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^24]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^24]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 800).
 [^25]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^26]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^26]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^27]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^28]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^28]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^29]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^30]: Correzione del 31 ott. 2017 (RU 2017 5761).
-[^31]: La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7785).
-[^32]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^30]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^31]: Correzione del 31 ott. 2017 (RU 2017 5761).
+[^32]: La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7785).
 [^33]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^34]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^35]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^36]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^37]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^38]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^39]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^40]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^41]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^42]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^43]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^44]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^45]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^46]: RS 946.512
-[^47]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^39]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^40]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^41]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^42]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^43]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^44]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^45]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^46]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^47]: RS 946.512
 [^48]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^49]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^50]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^51]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^52]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^52]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^53]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^54]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^54]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
 [^55]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^56]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^57]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^58]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^59]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^60]: RS 730.01
-[^61]: Introdotto dal n. II dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
-[^62]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^63]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^64]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^56]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^57]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^58]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^59]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^60]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^61]: RS 730.01
+[^62]: Introdotto dal n. II dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^63]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^64]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^65]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^66]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^67]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^66]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^67]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^68]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^69]: RS 734.24
-[^70]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^71]: [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n. II 20, 2000 762 n. I 4]
-[^72]: Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^73]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^74]: La designazione dell’unione è stata adattata in applicazione dell’art. 12 cpv. 2 della Legge del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 22 giu. 2019. Di detta modifica è tenuto conto in tutto il presente testo.
+[^69]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^70]: RS 734.24
+[^71]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^72]: [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n. II 20, 2000 762 n. I 4]
+[^73]: Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^74]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^75]: La designazione dell’unione è stata adattata in applicazione dell’art. 12 cpv. 2 della Legge del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 22 giu. 2019. Di detta modifica è tenuto conto in tutto il presente testo.
