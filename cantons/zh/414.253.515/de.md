@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.515"
 title: "Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-08-01"
-source: "https://zh.odat.ch/cc/414.253.515-113.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.515-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23588"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -136,9 +136,9 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 16[^5] Titel
+###### § 16[^6] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Angewandter Psychologie» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Angewandter Psychologie» abgeschlossen.
 
 ###### § 17 Abschluss des Studiums
 
@@ -148,7 +148,7 @@ Das Masterstudium ist abgeschlossen, wenn 120 ECTS-Credits[^5] in den vorgeschri
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Note der Masterarbeit wird doppelt gewichtet.
 
-###### § 19[^6][^7] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 19[^7][^8] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -165,13 +165,13 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsre
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Oktober 2008 in Kraft.
 
-# G. Übergangsbestimmung zur Änderung vom 30. April 2020[^7]
+# G. Übergangsbestimmung zur Änderung vom 30. April 2020[^8]
 
-###### § 21[^7]
+###### § 21[^8]
 
 <sup>1</sup> Studierende, die vor dem Herbstsemester 2021/2022 ihr Studium aufgenommen haben, schliessen dieses mit den Vertiefungstiteln gemäss der vor der Änderung vom 30. April 2020 geltenden Regelung ab.
 
-<sup>2</sup> Ausgenommen sind Studierende, die ihr Studium nicht bis Ende des Herbstsemesters 2023/2024 abgeschlossen haben, sowie Studierende, die durch Verzögerungen in den Studiengang ohne Vertiefungen übertreten. Diese schliessen ihr Studium mit dem Titel «Master of Science ZFH in Angewandter Psychologie» ab.
+<sup>2</sup> Ausgenommen sind Studierende, die ihr Studium nicht bis Ende des Herbstsemesters 2023/2024 abgeschlossen haben, sowie Studierende, die durch Verzögerungen in den Studiengang ohne Vertiefungen übertreten. Diese schliessen ihr Studium mit dem Titel «Master of Science ZHAW in Angewandter Psychologie» ab.[^6]
 
 # Anhang[^4] zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -179,7 +179,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang in Angewandter Psycholo
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -196,6 +196,7 @@ www.zhaw.ch ) eingesehen werden.
 [^3]: Aufgehoben durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
 [^4]: Fassung gemäss B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
 [^5]: Fassung gemäss B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
-[^6]: Aufgehoben durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
-[^7]: Eingefügt durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
-[^8]: Eingefügt durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 507; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^7]: Aufgehoben durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^8]: Eingefügt durch B vom 30. April 2020 (OS 75, 390; ABl 2020-06-12). In Kraft seit 1. August 2021.
+[^9]: Eingefügt durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
