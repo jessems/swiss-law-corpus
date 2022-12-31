@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/815"
 title: "Verordnung des WBF vom 9. Dezember 2013 zur Forschungs- und Innovationsförderungsverordnung (V-FIFG-WBF)"
 short: "V-FIFG-WBF"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2013-815-20180801-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-815-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung des WBF <br>zur Forschungs- und Innovationsförderungsverordnung
 
 (V-FIFG-WBF)
 
-vom 9. Dezember 2013 (Stand am 1. August 2018)
+vom 9. Dezember 2013 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
-gestützt auf die Artikel 9, 19, 20 Absatz 3, 42 Absatz 3 und 52 Absatz 5<br>der Forschungs- und Innovationsförderungsverordnung vom 29. November 2013[^1] (V-FIFG)<br>sowie auf Artikel 17 Absatz 2 der Verordnung vom 12. September 2014[^2] über die Massnahmen für die Beteiligung der Schweiz an den Rahmenprogrammen der Europäischen Union im Bereich Forschung und Innovation,[^3]
+gestützt auf die Artikel 9, 19, 20 Absatz 3, 42 Absatz 3 und 52 Absatz 5 <br>der Forschungs- und Innovationsförderungsverordnung vom 29. November 2013[^1] (V-FIFG) <br>sowie auf Artikel 17 Absatz 2 der Verordnung vom 20. Januar 2021[^2] über die Massnahmen für die Beteiligung der Schweiz an den Programmen der Europäischen Union im Bereich Forschung und Innovation,[^3]
 
 verordnet:
 
@@ -34,53 +34,65 @@ verordnet:
 
 <sup>2</sup> Die Skizzen erläutern die Hauptanliegen des Themenvorschlags und begründen ihn namentlich im Hinblick auf die Zielsetzungen für NFP.
 
-<sup>3</sup> Das SBFI publiziert zum Zeitpunkt des Aufrufs zum Einreichen von Vorschlägen für eine Prüfrunde die weiteren Vorgaben im Internet[^4].[^5]
+<sup>3</sup> Das SBFI publiziert die Fristen und Vorgaben zum Einreichen von Vorschlägen im Internet[^4].[^5]
 
-<sup>4</sup> Es informiert die interessierten Kreise periodisch über laufende und über neue Prüfrunden. Dazu publiziert es jeweils im Internet die Frist zum Einreichen neuer Vorschläge für die laufende Prüfrunde.[^6]
+<sup>4</sup> …[^6]
 
 <sup>5</sup> Eine neue Prüfrunde wird erst lanciert, wenn die vorangehende abgeschlossen ist. Eine Prüfrunde gilt dann als abgeschlossen, wenn der Bundesrat einen Entscheid zur Durchführung von neuen NFP gefällt hat.
 
 ###### Art. 2 Selektion der eingereichten Vorschläge; Programmvorschläge <br>des SBFI
 
-<sup>1</sup> Das SBFI[^7] erstellt pro Prüfrunde eine Prioritätenliste von Themenvorschlägen. Gestützt darauf erarbeitet es als Richtzahl fünf kurze Programmvorschläge.
+<sup>1</sup> Das SBFI erstellt pro Prüfrunde eine Prioritätenliste von Themenvorschlägen. Gestützt darauf erarbeitet es Programmvorschläge.[^7]
 
 <sup>2</sup>
 
 Jeder Programmvorschlag legt dar:
 
-- a. die vordringlichen Fragen und Problemstellungen, auf die von der Wissenschaft ein Beitrag für die Praxis erwartet wird (Forschungsauftrag);
+- a.[^8] die vordringlichen Fragen und Problemstellungen, auf die von der Wissenschaft ein neuer Beitrag für die Praxis erwartet wird (Forschungsauftrag);
 - b. die wichtigsten Programmvorgaben wie die Programmstruktur, die Gewichtung der zu behandelnden Fragen und Probleme sowie den vorgesehenen Finanz- und Zeitrahmen.
 
-###### Art. 3 Machbarkeitsprüfung durch den SNF[^8]
+###### Art. 3 Machbarkeitsprüfung durch den SNF[^9]
 
 <sup>1</sup>
 
 Der Schweizerische Nationalfonds (SNF) klärt in der Machbarkeitsprüfung für die Programmvorschläge namentlich ab:
 
 - a. ob die Wissenschaft einen relevanten, praxisorientierten Beitrag zur Problemlösung leisten kann;
-- b. welches Forschungspotenzial in der Schweiz verfügbar ist oder aufzubauen wäre;
+- b.[^10] ob das erforderliche Forschungspotenzial in der Schweiz verfügbar ist oder aufzubauen wäre;
 - c. ob die Thematik im nationalen oder im internationalen Kontext bereits bearbeitet wird;
 - d. ob das Instrument NFP unter Berücksichtigung des vorgesehenen Finanz- und Zeitrahmens für eine Bearbeitung insgesamt geeignet ist.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> …[^11]
 
 <sup>3</sup> Ergibt die Machbarkeitsprüfung, dass sich ein Programmvorschlag für die wissenschaftliche Bearbeitung im Rahmen eines NFP nicht eignet, so legt der SNF dem SBFI den entsprechenden Befund in einem Kurzbericht dar.
 
 <sup>4</sup> Das SBFI entscheidet gestützt auf den Kurzbericht, ob der Programmvorschlag verworfen wird oder in abgeänderter Form weiterbearbeitet werden soll.
 
-###### Art. 4[^10] Prüfung der Programmkonzepte durch Bundesstellen und weitere Kreise
+###### Art. 3a[^12] Ausarbeitung der Programmkonzepte durch den SNF
+
+Gestützt auf die Ergebnisse der Machbarkeitsprüfung formuliert der SNF im Programmkonzept für die als machbar befundenen Vorschläge den Forschungsauftrag in wissenschaftlich bearbeitbare Fragen und Problemstellungen. Dabei berücksichtigt er die nachfolgenden Eckpunkte des möglichen Programms:
+
+- a. Ziele und Schwerpunkte des Programms;
+- b. Forschungsdauer des Programms;
+- c. Grobaufteilung der finanziellen Mittel auf die Schwerpunkte;
+- d. nationales und internationales Forschungsumfeld;
+- e. Adressatinnen und Adressaten und praktischer Nutzen.
+
+###### Art. 4[^13] Prüfung der Programmkonzepte durch Bundesstellen und weitere Kreise
 
 <sup>1</sup> Die im interdepartementalen Koordinationsausschuss für Ressortforschung vertretenen Bundesstellen berücksichtigen in ihrer Beurteilung der Programmkonzepte namentlich die Forschungskonzepte nach Politikbereichen und prüfen, ob von den vorgeschlagenen Programmen ein Beitrag zur Lösung von Bundesaufgaben erwartet werden kann.
 
-<sup>2</sup> Das SBFI kann die Stellungnahme interessierter Kreise aus Politik und Gesellschaft, namentlich der Kantone, nichtstaatlicher Organisationen und der Verbände, einholen. Der Kreis der konsultierten Stellen richtet sich nach den Erfordernissen der Programmkonzepte.
+<sup>2</sup> Das SBFI kann die Stellungnahme interessierter Kreise aus Politik und Gesellschaft, namentlich der Kantone, nichtstaatlicher Organisationen und der Verbände, einholen.[^14]
 
-###### Art. 5[^11] Fristen
+###### Art. 5[^15] Fristen
 
 <sup>1</sup> Für die Erstellung von Machbarkeitsprüfungen durch den SNF gilt eine Frist von höchstens drei Monaten.
 
-<sup>2</sup> Nach Vorliegen der Machbarkeitsprüfungen gilt für die Erarbeitung der Programmkonzepte durch den SNF eine Frist von sechs bis neun Monaten. Das SBFI legt im Einzelfall die genaue Frist nach Absprache mit dem SNF fest.
+<sup>2</sup> Nach Vorliegen der Machbarkeitsprüfungen gilt für die Erarbeitung der Programmkonzepte durch den SNF eine Frist von höchstens neun Monaten.[^16]
 
-<sup>3</sup> Nach dem Entscheid des Bundesrates unterbreitet der SNF die Ausschreibungsunterlagen binnen vier Monaten dem SBFI zur Genehmigung.
+<sup>3</sup> Nach dem Entscheid des Bundesrates unterbreitet der SNF die Ausschreibungsunterlagen innert höchstens vier Monaten dem SBFI zur Genehmigung.[^17]
+
+<sup>4</sup> Das SBFI legt die genauen Fristen im Einzelfall nach Absprache mit dem SNF fest.[^18]
 
 ###### Art. 6 Wirkungsprüfung
 
@@ -88,7 +100,7 @@ Der Schweizerische Nationalfonds (SNF) klärt in der Machbarkeitsprüfung für d
 
 <sup>2</sup> Das SBFI entscheidet im Einzelfall über die zu prüfenden Programme und über die Gegenstände einer Prüfung.
 
-<sup>3</sup> Es kann dem Schweizerischen Wissenschaftsrat (SWR)[^12] Prüfungsaufträge erteilen.
+<sup>3</sup> Es kann dem Schweizerischen Wissenschaftsrat (SWR) Prüfaufträge erteilen.[^19]
 
 ## 2. Abschnitt: Nationale Forschungsschwerpunkte
 
@@ -101,7 +113,8 @@ Bei der Ausschreibung neuer nationaler Forschungsschwerpunkte (NFS) informiert d
 - a. die allgemeinen und die spezifischen Vorgaben des Bundes;
 - b. den allgemeinen Finanzrahmen, die Laufdauer und die maximale Anzahl NFS, die im Rahmen der jeweiligen Ausschreibungsverfahren bewilligt werden können;
 - c. das Verfahren mit den entsprechenden Fristen und die Zuständigkeiten im Auswahl- und Entscheidverfahren;
-- d. die formalen und die materiellen Vorgaben für die Einreichung von Skizzen und Gesuchen für NFS, insbesondere das Erfordernis der offiziellen Unterstützungsschreiben der involvierten Heiminstitutionen; und
+- d. die formalen und die materiellen Vorgaben für die Einreichung von Skizzen und Gesuchen für NFS, insbesondere das Erfordernis der offiziellen Unterstützungsschreiben der involvierten Heiminstitutionen;
+- d<sup>bis</sup>.[^20] das Erfordernis, nur Skizzen und Gesuche einzureichen, die in der strategischen Planung der Heiminstitution abgestützt sind oder dort künftig aufgenommen werden; und
 - e. die Auswahlkriterien.
 
 <sup>2</sup> Die Ausschreibung erfolgt periodisch im Auftrag des SBFI.
@@ -115,9 +128,9 @@ Bei der wissenschaftlichen und der strukturellen Prüfung der Vorhaben wendet de
 - a. strategische Relevanz des Forschungsthemas für den Forschungsplatz Schweiz;
 - b. wissenschaftliche Qualität des Gesamtforschungsplans und der Teilprojekte, einschliesslich des Potenzials zur Stimulierung der Interdisziplinarität, neuer wissenschaftlicher Ansätze und Methoden innerhalb von Disziplinen oder der Zusammenarbeit in neuen Forschungsbereichen;
 - c. kritische Masse und Mehrwert des NFS im Vergleich zur Summe der Einzelprojekte;
-- d. Plausibilität der Ziele und Massnahmen bezüglich Wissens- und Technologietransfer, Nachwuchs- und Frauenförderung;
+- d.[^21] Plausibilität der Ziele und Massnahmen bezüglich Wissens- und Technologietransfer, Nachwuchsförderung und Förderung der Gleichstellung;
 - e. wissenschaftliche Eignung der Hauptbeteiligten;
-- f. Qualität des Managements des NFS und Eignung der NFS-Leiterin oder des NFS-Leiters;
+- f.[^22] Qualität des Managements des NFS und Eignung der NFS-Leiterin oder des NFS-Leiters und ihrer Stellvertretung;
 - g. Angemessenheit der beantragten Finanzierung sowie Drittmittelausstattung;
 - h. Eignung der Heiminstitutionen.
 
@@ -133,21 +146,21 @@ Bei der forschungs- und hochschulpolitischen Prüfung der Vorhaben, namentlich d
 
 ###### Art. 9 Verfahren auf Skizzenstufe
 
-<sup>1</sup> Die Skizzen für NFS müssen von den potenziellen NFS-Leiterinnen und -Leitern gemäss den in der Ausschreibung definierten Vorgaben beim SNF eingereicht werden.
+<sup>1</sup> Die Skizzen für NFS müssen von der designierten NFS-Leitung gemäss den in der Ausschreibung definierten Vorgaben beim SNF eingereicht werden.[^23]
 
 <sup>2</sup> Der SNF informiert das SBFI über die fristgerecht eingereichten Skizzen.
 
 <sup>3</sup> Er führt die wissenschaftliche und die strukturelle Beurteilung gemäss den in Artikel 8 festgelegten Kriterien und gemäss den in der jeweiligen Ausschreibung vorgegebenen Verfahren durch.
 
-<sup>4</sup> …[^13]
+<sup>4</sup> …[^24]
 
-<sup>5</sup> Er eröffnet den potenziellen NFS-Leiterinnen und -Leitern das Ergebnis der Beurteilung.
+<sup>5</sup> Er eröffnet der designierten NFS-Leitung das Ergebnis der Beurteilung.[^25]
 
 ###### Art. 10 Verfahren auf Gesuchsstufe
 
 <sup>1</sup> Die Teilnahme auf Gesuchsstufe setzt die Eingabe auf Skizzenstufe voraus.
 
-<sup>2</sup> Gesuche für NFS müssen durch die potenziellen NFS-Leiterinnen und -Leiter beim SNF eingereicht werden.
+<sup>2</sup> Gesuche für NFS müssen durch die designierte NFS-Leitung beim SNF eingereicht werden.[^26]
 
 <sup>3</sup> Der SNF führt die wissenschaftliche und die strukturelle Beurteilung gemäss den in Artikel 8 festgelegten Kriterien und gemäss den in der jeweiligen Ausschreibung vorgegebenen Verfahren durch.
 
@@ -157,9 +170,9 @@ Bei der forschungs- und hochschulpolitischen Prüfung der Vorhaben, namentlich d
 
 ###### Art. 11 Evaluation
 
-<sup>1</sup> Stellt der SNF Antrag auf Abbruch eines NFS, so kann das SBFI den SWR zwecks Entscheidfindung mit der Evaluation des betroffenen NFS beauftragen.
+<sup>1</sup> Stellt der SNF Antrag auf Abbruch eines NFS, so kann das SBFI den SWR[^27] zwecks Entscheidfindung mit der Evaluation des betroffenen NFS beauftragen.
 
-<sup>2</sup> Die Evaluation einzelner auslaufender oder abgeschlossener NFS im Interesse der Weiterentwicklung des Forschungs- und Hochschulstandorts soll namentlich aufzeigen, ob das Ziel der strukturellen Nachhaltigkeit mit dem durchgeführten NFS im nationalen Kontext erreicht wurde.
+<sup>2</sup> Die Evaluation einzelner auslaufender oder abgeschlossener NFS soll im Interesse der Weiterentwicklung des Forschungs- und Hochschulstandorts aufzeigen, ob das Ziel der Etablierung nachhaltiger Strukturen mit dem durchgeführten NFS im nationalen Kontext erreicht wurde.[^28]
 
 <sup>3</sup> Das SBFI kann dem SWR im Rahmen von Evaluationen Aufträge erteilen.
 
@@ -169,9 +182,9 @@ Bei der forschungs- und hochschulpolitischen Prüfung der Vorhaben, namentlich d
 
 <sup>1</sup> Gesuche um Beiträge sind dem SBFI jeweils per 30. Juni des dritten Jahres einer laufenden BFI-Periode im Hinblick auf eine Unterstützung in der darauffolgenden BFI-Periode einzureichen.
 
-<sup>2</sup> Das SBFI konsultiert bei der Prüfung aller Gesuche den SWR. Dieser kann direkt mit den Gesuchstellerinnen und Gesuchstellern in Kontakt treten und Vor-Ort-Besuche vornehmen, bevor er seine Empfehlungen an das SBFI abgibt.[^14]
+<sup>2</sup> Das SBFI konsultiert bei der Prüfung aller Gesuche den SWR. Dieser kann direkt mit den Gesuchstellerinnen und Gesuchstellern in Kontakt treten und Vor-Ort-Besuche vornehmen, bevor er seine Empfehlungen an das SBFI abgibt.[^29]
 
-<sup>3</sup> Das SBFI stellt dem WBF einen Antrag.[^15]
+<sup>3</sup> Das SBFI stellt dem WBF einen Antrag.[^30]
 
 <sup>4</sup> Es eröffnet den Gesuchstellerinnen und Gesuchstellern die Entscheide des WBF.
 
@@ -181,15 +194,15 @@ Bei der forschungs- und hochschulpolitischen Prüfung der Vorhaben, namentlich d
 
 <sup>2</sup> Für die Weiterführung der Unterstützung gilt Artikel 12 Absatz 1.
 
-<sup>3</sup> Das SBFI prüft jährlich auf der Grundlage der Berichte nach Artikel 14, ob die Voraussetzungen für die gewährten Bundesbeiträge erfüllt sind.[^16]
+<sup>3</sup> Das SBFI prüft jährlich auf der Grundlage der Berichte nach Artikel 14, ob die Voraussetzungen für die gewährten Bundesbeiträge erfüllt sind.[^31]
 
 <sup>4</sup> Stellt das SBFI im letzten Jahr der jeweiligen BFI-Periode fest, dass der Bundesbeitrag mehr als 50 Prozent des Gesamtaufwands oder der Grundfinanzierung beträgt, so verfügt es die entsprechende Kürzung des Beitrags. Die Kürzung wird im Rahmen der Auszahlung der letzten Tranche vollzogen.
 
 <sup>5</sup> Fallen gewichtige Voraussetzungen der Beitragsberechtigung dahin, so kann das WBF auf Antrag des SBFI die Unterstützung während einer laufenden BFI-Periode sistieren oder abbrechen.
 
-###### Art. 14[^17] Berichterstattung
+###### Art. 14[^32] Berichterstattung
 
-<sup>1</sup> Die Forschungseinrichtungen von nationaler Bedeutung erstatten dem SBFI jährlich Bericht über ihre Tätigkeit, ihre Aufwände und deren Finanzierung; Sachleistungen sind in Geld umgerechnet auszuweisen. Die Forschungseinrichtungen reichen mit ihrem Bericht zudem den Prüfbericht ihrer Revisionsstelle ein.
+<sup>1</sup> Die Forschungseinrichtungen von nationaler Bedeutung erstatten dem SBFI jährlich Bericht über ihre Tätigkeit, ihre Aufwände und deren Finanzierung; Sachleistungen sind in Geld umgerechnet auszuweisen. Die Forschungseinrichtungen reichen mit ihrem Bericht zudem den Prüfbericht der externen Revisionsstelle ein.[^33]
 
 <sup>2</sup> Das SBFI prüft aufgrund der Jahresberichte und der jährlichen Berichte der Revisionsstellen die Kostenbeteiligungen des Bundes am Gesamtaufwand oder an der Grundfinanzierung der Forschungseinrichtung.
 
@@ -201,27 +214,21 @@ Bei der forschungs- und hochschulpolitischen Prüfung der Vorhaben, namentlich d
 
 ###### Art. 15
 
-<sup>1</sup> Das SBFI ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^18] abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
+<sup>1</sup> Das SBFI ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^34] abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 
-<sup>2</sup> Das SBFI ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklärungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen, namentlich im Rahmen der Europäischen Zusammenarbeit auf dem Gebiet der wissenschaftlichen und technischen Forschung (COST).
+<sup>2</sup> Das SBFI ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklärungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen.[^35]
 
 ## 2. Abschnitt: Bilaterale wissenschaftliche Zusammenarbeit ausserhalb <br>internationaler Programme und Organisationen
 
-###### Art. 16 Verfahren
+###### Art. 16[^36] Nationaler Steuerungsausschuss
 
-<sup>1</sup> Ein nationaler Steuerungsausschuss kann für mehrere Schwerpunktländer oder ‑regionen zuständig sein.
-
-<sup>2</sup> Das SBFI legt die Vertretung in den Steuerungsausschüssen fest. Die Vertretung des SBFI hat den Vorsitz.
-
-<sup>3</sup> Im Rahmen der Ausschreibung der gemeinsamen Forschungsprojekte nach Artikel 52 Absatz 3 V-FIFG werden die Modalitäten der Gesuchseinreichung durch den SNF bekannt gegeben.
-
-<sup>4</sup> Der SNF teilt den Projektverantwortlichen die Entscheide über die Gutheissung oder Ablehnung der Gesuche mit. Das Vorgehen richtet sich nach den Richtlinien des SNF.
+Das SBFI legt die Vertretung im nationalen Steuerungsausschuss fest. Ein Treffen des Steuerungsausschusses auf operationeller Stufe findet mindestens einmal im Jahr statt, ein weiteres Treffen auf strategischer Stufe mindestens einmal pro BFI-Periode. Die Vertretung des SBFI hat den Vorsitz.
 
 # 4. Kapitel: Schlussbestimmungen
 
 ###### Art. 17 Aufhebung anderer Erlasse
 
-<sup>1</sup> Die Verordnung vom 4. Juli 2001[^19] über die Gewährung von Beiträgen für die internationale Zusammenarbeit in Bildung und Wissenschaft wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 4. Juli 2001[^37] über die Gewährung von Beiträgen für die internationale Zusammenarbeit in Bildung und Wissenschaft wird aufgehoben.
 
 <sup>2</sup>
 
@@ -236,20 +243,38 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 [^1]: SR 420.11
 [^2]: SR 420.126
-[^3]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^4]: www.sbfi.admin.ch
-[^5]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^6]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^7]: www.sbfi.admin.ch
-[^8]: Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3567).
-[^9]: Aufgehoben durch Ziff. I der V des WBF vom 11. Okt. 2016, mit Wirkung seit 1. Nov. 2016 (AS 2016 3567).
-[^10]: Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3567).
-[^11]: Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3567).
-[^12]: Die Bezeichnung des Rates wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2018 angepasst.Die Änd. wurde im ganzen Text berücksichtigt.
-[^13]: Aufgehoben durch Ziff. I der V des WBF vom 19. Juni 2018, mit Wirkung seit 1. Aug. 2018 (AS 2018 2561).
-[^14]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^15]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^16]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^17]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
-[^18]: SR 172.010
-[^19]: [AS 2001 1818, 2004 4873]
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^4]: www.sbfi.admin.ch > Forschung und Innovation > Förderinstrumente > Nationale Forschungsprogramme
+[^5]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^6]: Aufgehoben durch Ziff. I der V des WBF vom 7. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 700).
+[^7]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^8]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^9]: Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3567).
+[^10]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^11]: Aufgehoben durch Ziff. I der V des WBF vom 11. Okt. 2016, mit Wirkung seit 1. Nov. 2016 (AS 2016 3567).
+[^12]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^13]: Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3567).
+[^14]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^15]: Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3567).
+[^16]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^17]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^18]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^19]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^20]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^21]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^22]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^23]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^24]: Aufgehoben durch Ziff. I der V des WBF vom 19. Juni 2018, mit Wirkung seit 1. Aug. 2018 (AS 2018 2561).
+[^25]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^26]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^27]: Die Bezeichnung des Rates wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2018 angepasst. Die Änd. wurde im ganzen Text berücksichtigt.
+[^28]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^29]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
+[^30]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
+[^31]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
+[^32]: Fassung gemäss Ziff. I der V des WBF vom 19. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2561).
+[^33]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^34]: SR 172.010
+[^35]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^36]: Fassung gemäss Ziff. I der V des WBF vom 7. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 700).
+[^37]: [AS 2001 1818; 2004 4873]
