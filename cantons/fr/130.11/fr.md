@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "130.11"
 title: "Justizreglement"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220382/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6324"
 format: "pdf"
 ---
 
 130.11
 Règlement sur la justice (RJ)
-du 30.11.2010 (version entrée en vigueur le 01.02.2022)
+du 30.11.2010 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu le code du 19 décembre 2008 de procédure civile (CPC);
@@ -642,29 +642,21 @@ Justice – R
 Médiation (art. 127 al. 3 LJ)
 
 Art. 52
-Frais de la médiation – En général
-1
-Les honoraires du médiateur ou de la médiatrice, dans le cadre d'une procédure judiciaire, sont fixés par l'autorité compétente au fond, sur la base d'un
-tarif horaire de 150 francs.
-2
-Les débours sont facturés en sus.
+
+…
+
 Art. 53
-Frais de la médiation – En cas d'assistance judiciaire
-1
-En cas d'assistance judiciaire, l'indemnité horaire du médiateur ou de la médiatrice est fixée à 130 francs.
+
+…
+
 Art. 54
 
-Frais de la médiation – Pour les affaires non pécuniaires relevant
-du droit de l'enfant et de la famille
-1
-Pour les médiations dans les affaires non pécuniaires relevant du droit de
-l'enfant et de la famille (art. 127 al. 2 LJ), l'indemnité horaire est la même
-qu'en cas d'assistance judiciaire.
+…
+
 Art. 55
-Frais de la médiation – Remboursement
-1
-Dans les cas visés par l'article 127 al. 2 LJ, le Service de la justice est compétent pour exiger le remboursement des frais, dans un délai de dix ans,
-conformément aux codes de procédure.
+
+…
+
 2.4
 
 Assistance judiciaire (art. 123 et 124 LJ)
@@ -686,18 +678,11 @@ difficulté de l'affaire.
 En cas de fixation sur la base d'une liste de frais détaillée, l'indemnité ho raire est de 180 francs. Si l'affaire a été essentiellement traitée par un ou une
 stagiaire, les opérations qu'il ou elle a menées sont rémunérées sur la base
 d'une indemnité horaire de 120 francs; la liste de frais indique quelles opérations ont été menées par des stagiaires.
-14
-
-130.11
-
-Justice – R
-
+3
 En matière civile, l'indemnité est fixée par le président ou la présidente de
 l'autorité saisie ou par un ou une juge délégué-e. En matière pénale, elle est
 fixée par l'autorité saisie en même temps que celle-ci statue sur le fond,
 conformément à l'article 135 al. 2 CPP.
-3
-
 Art. 58
 Débours
 1
@@ -706,10 +691,17 @@ coûtant, sous réserve de ce qui suit.
 2
 L'autorité fixe forfaitairement les frais de copie, de port et de téléphone à 5
 % de l'indemnité de base.
-3
 Les indemnités de déplacement, englobant tous les frais (transport, repas,
 etc.) ainsi que le temps y consacré, sont fixées conformément aux articles 76
 et suivants du présent règlement.
+3
+
+14
+
+130.11
+
+Justice – R
+
 Art. 59
 Remboursement (art. 123 al. 3 LJ)
 1
@@ -739,12 +731,6 @@ Art. 61a Recours
 1
 Les décisions de fixation sont susceptibles de recours au Tribunal cantonal,
 conformément aux codes de procédure civile et de procédure pénale.
-15
-
-130.11
-
-Justice – R
-
 2.5
 
 Dépens en matière civile (art. 124 LJ et 96 CPC)
@@ -759,6 +745,12 @@ Elles sont applicables par analogie en matière de protection de l'enfant et de
 l'adulte.
 3
 Elles sont également applicables par analogie aux dépens alloués par les organes de la justice civile statuant sur des litiges relevant du droit de la poursuite; les tarifs spéciaux sont réservés.
+15
+
+130.11
+
+Justice – R
+
 2.5.2
 
 Honoraires
@@ -792,15 +784,7 @@ b) les affaires traitées en procédure simplifiée dont la valeur litigieuse ne
 dépasse pas 30'000 francs: indemnité maximale de 6000 francs;
 c) les affaires où l'autorité de protection de l'enfant et de l'adulte alloue des
 dépens: indemnité maximale de 3000 francs;
-16
-
-130.11
-
-Justice – R
-
-d)
-
-l'intervention civile au procès pénal:
+d) l'intervention civile au procès pénal:
 1.
 pour la phase d'instruction et de première instance, une indemnité
 maximale de 15'000 francs,
@@ -814,11 +798,18 @@ même indemnité maximale qu'en première instance;
 g) les recours au sens des articles 103, 110 et 319 let. b CPC: indemnité
 maximale de 3000 francs;
 h) …
-2
+16
+
+130.11
+
+Justice – R
+
 L'autorité de fixation (art. 72) peut augmenter ces montants jusqu'à leur
 double si des circonstances particulières le justifient; l'indemnité globale ne
 peut toutefois être supérieure à celle qui aurait été allouée en cas de fixation
 détaillée.
+2
+
 Art. 65
 Fixation détaillée – Base
 1
@@ -836,16 +827,7 @@ selon l'annexe 2 par tranches de 1000 francs supplémentaires jusqu'à
 140'000 francs; la valeur déterminante est arrondie aux 1000 francs inférieurs;
 b) 50 % pour une valeur déterminante de 140'000 francs, taux qui progresse selon l'annexe 2 par tranches de 5000 francs supplémentaires jusqu'à 700'000 francs; la valeur déterminante est arrondie aux 5000 francs
 inférieurs;
-
-17
-
-130.11
-
-Justice – R
-
-c)
-
-150 % pour une valeur déterminante de 700'000 francs, taux qui progresse selon l'annexe 2 par tranches de 100'000 francs supplémentaires
+c) 150 % pour une valeur déterminante de 700'000 francs, taux qui progresse selon l'annexe 2 par tranches de 100'000 francs supplémentaires
 jusqu'à 3'000'000 de francs; la valeur déterminante est arrondie aux
 100'000 francs inférieurs;
 d) 250 % pour une valeur déterminante de 3'000'000 de francs, taux qui
@@ -855,7 +837,13 @@ e) 350 % pour une valeur déterminante de 17'000'000 de francs et au-delà.
 3
 La valeur déterminante au sens de l'alinéa 2 est la valeur litigieuse calculée
 conformément aux articles 91 et suivants du code de procédure civile.
-4
+
+17
+
+130.11
+
+Justice – R
+
 Lorsque, dans un procès entre époux, des prétentions litigieuses relatives au
 régime matrimonial ont fait l'objet de la procédure probatoire, l'autorité fixe
 équitablement le travail spécifique à ces conclusions et alloue la moitié du
@@ -870,6 +858,8 @@ déterminante dès le moment où la valeur litigieuse a été valablement modifi
 Le supplément peut être réduit jusqu'à la moitié du montant fixé selon l'alinéa 2, lorsque le procès se termine sans jugement, lorsque la partie condamnée aux dépens était défaillante, lorsque la procédure a été particulièrement
 brève ou lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et
 l'intérêt des parties au procès.
+4
+
 Art. 67
 Fixation détaillée – Correspondance
 1
@@ -881,13 +871,6 @@ droit à un paiement forfaitaire, à titre d'honoraires, de 500 francs au maximu
 Exceptionnellement, l'autorité de fixation peut aller jusqu'à un maximum de
 700 francs, notamment lorsque la cause a nécessité une correspondance d'une
 ampleur extraordinaire.
-
-18
-
-130.11
-
-Justice – R
-
 2.5.3
 
 Débours
@@ -906,6 +889,12 @@ du présent règlement.
 4
 En cas de fixation globale sans dépôt de liste, l'autorité tient équitablement
 compte des débours lors de la fixation de l'indemnité.
+18
+
+130.11
+
+Justice – R
+
 2.5.4
 
 Procédure
@@ -920,9 +909,8 @@ droit.
 Toutefois, en cas de fixation globale, l'avocat ou l'avocate peut présenter
 une liste détaillée.
 Art. 70
-
 Présentation de la liste – Liste
-
+1
 La liste indique, dans l'ordre chronologique, les prestations effectuées par
 l'avocat ou l'avocate, leur objet et leur durée; elle comprend également l'indication du montant des honoraires et des débours correspondant à chaque
 prestation.
@@ -931,8 +919,6 @@ La liste peut être remplacée par une copie de la fiche comptable comprenant
 toutes ces indications.
 3
 La liste mentionnera en outre, après le détail des prestations, le total des honoraires, celui des indemnités de route et celui des autres débours.
-1
-
 Art. 71
 Présentation de la liste – Délai de production
 1
@@ -940,13 +926,6 @@ La liste détaillée doit être remise à l'autorité de fixation dans un délai
 par le président ou la présidente, ou par le ou la juge délégué-e.
 2
 A l'expiration du délai, l'autorité procède d'office à la fixation conformément à l'article 73 al. 2.
-
-19
-
-130.11
-
-Justice – R
-
 Art. 72
 Fixation – Autorité
 1
@@ -961,7 +940,13 @@ nécessité pour la conduite du procès; elle provoque, au besoin, des explicati
 Lorsque la liste détaillée n'a pas été présentée conformément aux exigences
 des articles 69 à 71 du présent règlement, l'autorité de fixation statue d'office
 sur la base du dossier judiciaire et des pièces produites.
-3
+
+19
+
+130.11
+
+Justice – R
+
 En cas de fixation détaillée, la décision de fixation est, en principe, portée
 directement sur la liste par l'indication du total de la somme allouée ainsi que
 de l'état des dépens qui en résulte; l'autorité de fixation indique, en outre, sur
@@ -969,6 +954,8 @@ la liste la mesure dans laquelle elle a décidé de ne pas admettre des débours
 ou des honoraires.
 4
 La décision de fixation des dépens figure dans la décision finale, laquelle indique la voie et le délai de recours.
+3
+
 Art. 74
 
 …
@@ -988,13 +975,6 @@ L'Etat prend en charge les frais de défense du ou de la prévenu-e, aux conditi
 La fixation des honoraires et débours d'avocat et d'avocate dus au titre d'indemnité a lieu sur la base d'un tarif horaire de 250 francs. Toutefois, dans les
 cas particulièrement complexes ou nécessitant des connaissances spécifiques,
 le tarif horaire peut être augmenté jusqu'à 350 francs.
-
-20
-
-130.11
-
-Justice – R
-
 2.6
 
 Déplacements des avocats et avocates (art. 124 LJ et 104 CPC)
@@ -1016,8 +996,16 @@ tableau des distances de l'annexe 1 du présent règlement.
 3
 Pour les déplacements hors du canton, l'indemnité est fixée conformément à
 l'alinéa 1.
-4
+
+20
+
+130.11
+
+Justice – R
+
 Pour les déplacements à l'intérieur de la localité où est située l'étude, l'indemnité aller-retour est fixée forfaitairement à 30 francs.
+4
+
 Art. 78
 En cas d'assistance judiciaire
 1
@@ -1036,13 +1024,6 @@ Elles restent à la charge du client ou de la cliente, à moins que le ou la jug
 ne décide expressément, dans le cadre des articles 104 et suivants du code de
 procédure civile, de les mettre partiellement ou totalement à la charge de la
 partie adverse.
-
-21
-
-130.11
-
-Justice – R
-
 2a
 
 Indemnités des membres des autorités judiciaires
@@ -1068,9 +1049,16 @@ Les juges suppléants du Tribunal cantonal reçoivent un forfait horaire pour
 la préparation des séances et la rédaction de rapports. Celui-ci s'élève à 180
 francs s'ils exercent une activité lucrative indépendante et à 110 francs s'ils
 sont salariés.
-2
+21
+
+130.11
+
+Justice – R
+
 L'alinéa 1 s'applique par analogie aux juges arbitres siégeant aux tribunaux
 arbitraux en assurances sociales.
+2
+
 Art. 79c Indemnités de séance – Membres permanents
 1
 Les juges professionnels et les collaborateurs et collaboratrices de l'ordre judiciaire n'ont droit à une indemnité de séance que pour les séances fixées
@@ -1084,13 +1072,6 @@ Art. 79d Autres indemnités
 Les dispositions du règlement du personnel de l'Etat s'appliquent par analogie aux indemnités de subsistance, aux indemnités de déplacement et aux indemnités en cas de dommages.
 2
 Toutefois, pour les juges du Tribunal cantonal, les indemnités de déplacement sont calculées à raison de 74 centimes par kilomètre parcouru par le trajet le plus direct si l'intéressé-e utilise son véhicule privé ou selon les frais effectifs s'il utilise un autre moyen de transport.
-
-22
-
-130.11
-
-Justice – R
-
 Art. 79e Versement et adaptations périodiques
 1
 Les indemnités dues en vertu de la section 2 sont versées par le Service du
@@ -1110,6 +1091,13 @@ Disposition transitoire
 La rémunération des assesseur-e-s et assesseur-e-s suppléants des Cours
 spéciales du Tribunal cantonal est fixée par les articles 2 et 2 bis de l'arrêté du 5
 décembre 1977 fixant les indemnités des membres des autorités judiciaires.
+
+22
+
+130.11
+
+Justice – R
+
 Art. 81
 Abrogations
 1
@@ -1134,27 +1122,23 @@ h) l'arrêté du 23 novembre 1998 désignant les officiers de la Police cantonal
 i)
 le tarif du 16 novembre 1998 des indemnités de partie en matière pénale
 (RSF 32.16);
+j)
+l'ordonnance du 27 janvier 2009 concernant l'accès des autorités judiciaires, par voie d'appel, aux données du Service cantonal des contributions (RSF 32.17);
+k) l'ordonnance du 21 décembre 2004 concernant l'investigation secrète
+(RSF 32.71);
+l)
+l'arrêté du 4 septembre 1920 ordonnant des mesures pour assurer le
+maintien de la tranquillité et de l'ordre (RSF 550.14);
+m) l'ordonnance du 31 mars 2008 concernant la surveillance de la correspondance par télécommunication pour retrouver une personne disparue
+(RSF 551.42);
+n) l'arrêté du 16 août 1995 introduisant une procédure simple et rapide
+pour les contestations relatives aux assurances complémentaires à l'assurance-maladie sociale (RSF 842.1.19).
+
 23
 
 130.11
 
 Justice – R
-
-j)
-k)
-l)
-m)
-n)
-
-l'ordonnance du 27 janvier 2009 concernant l'accès des autorités judiciaires, par voie d'appel, aux données du Service cantonal des contributions (RSF 32.17);
-l'ordonnance du 21 décembre 2004 concernant l'investigation secrète
-(RSF 32.71);
-l'arrêté du 4 septembre 1920 ordonnant des mesures pour assurer le
-maintien de la tranquillité et de l'ordre (RSF 550.14);
-l'ordonnance du 31 mars 2008 concernant la surveillance de la correspondance par télécommunication pour retrouver une personne disparue
-(RSF 551.42);
-l'arrêté du 16 août 1995 introduisant une procédure simple et rapide
-pour les contestations relatives aux assurances complémentaires à l'assurance-maladie sociale (RSF 842.1.19).
 
 Art. 82
 Modifications
@@ -1186,6 +1170,16 @@ l'arrêté du 8 octobre 1832 fixant le rang des autorités subalternes dans
 les cérémonies publiques (RSF 129.3.21);
 9.
 l'arrêté du 8 juillet 1986 concernant les cartes de légitimation pour magistrats et collaborateurs de l'Etat (RSF 129.4.11);
+10. l'arrêté du 5 décembre 1977 fixant les indemnités des membres des autorités judiciaires (RSF 131.0.16);
+11. le tarif du 17 décembre 1991 des frais de procédure et des indemnités
+en matière de juridiction administrative (RSF 150.12);
+12. l'arrêté du 16 août 1989 sur le placement d'enfants (RSF 212.3.85);
+13. l'arrêté du 14 juin 2000 relatif à l'assistance judiciaire en matière de privation de liberté à des fins d'assistance (RSF 212.5.52);
+14. le règlement du 9 décembre 1986 d'exécution de la loi sur le registre
+foncier (RSF 214.5.11);
+15. l'arrêté du 26 septembre 1988 établissant le contrat-type de travail dans
+l'agriculture (RSF 222.5.92);
+
 1)
 
 Annexe modificatrice non reproduite dans le RSF.
@@ -1196,12 +1190,6 @@ Annexe modificatrice non reproduite dans le RSF.
 
 Justice – R
 
-10.
-11.
-12.
-13.
-14.
-15.
 16.
 
 17.
@@ -1215,16 +1203,12 @@ Justice – R
 25.
 26.
 27.
+28.
+29.
+30.
+31.
+32.
 
-l'arrêté du 5 décembre 1977 fixant les indemnités des membres des autorités judiciaires (RSF 131.0.16);
-le tarif du 17 décembre 1991 des frais de procédure et des indemnités
-en matière de juridiction administrative (RSF 150.12);
-l'arrêté du 16 août 1989 sur le placement d'enfants (RSF 212.3.85);
-l'arrêté du 14 juin 2000 relatif à l'assistance judiciaire en matière de privation de liberté à des fins d'assistance (RSF 212.5.52);
-le règlement du 9 décembre 1986 d'exécution de la loi sur le registre
-foncier (RSF 214.5.11);
-l'arrêté du 26 septembre 1988 établissant le contrat-type de travail dans
-l'agriculture (RSF 222.5.92);
 l'arrêté du 25 avril 1972 concernant les personnes compétentes pour former opposition à l'encontre des commandements de payer notifiés à
 l'Etat, conformément à l'article 65 de la loi fédérale du 11 avril 1889 sur
 la poursuite pour dettes et la faillite (RSF 28.17);
@@ -1246,6 +1230,16 @@ le règlement du 22 août 2000 sur les subventions (RSub) (RSF 616.11);
 l'arrêté du 13 février 2001 concernant l'échéance et la perception des
 créances fiscales (RSF 631.13);
 l'arrêté du 5 janvier 1995 d'exécution de la loi fédérale sur l'impôt fédéral direct (RSF 634.1.11);
+l'arrêté du 12 mars 1973 concernant la protection de la faune et de la
+flore fribourgeoise (RSF 721.1.11);
+l'arrêté du 24 mars 1981 relatif à la protection des escargots (RSF
+721.1.21);
+l'arrêté du 9 juin 1998 concernant la cueillette des champignons (RSF
+721.1.51);
+l'ordonnance du 14 décembre 2009 concernant la réserve mycologique
+La Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de la Chanéaz (RSF 721.1.52);
+l'arrêté du 12 octobre 1999 concernant la réserve mycologique Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale du
+Höllbach (RSF 721.1.53);
 
 25
 
@@ -1253,11 +1247,6 @@ l'arrêté du 5 janvier 1995 d'exécution de la loi fédérale sur l'impôt féd
 
 Justice – R
 
-28.
-29.
-30.
-31.
-32.
 33.
 34.
 35.
@@ -1270,17 +1259,13 @@ Justice – R
 42.
 43.
 44.
+45.
+46.
+47.
+48.
+49.
+50.
 
-l'arrêté du 12 mars 1973 concernant la protection de la faune et de la
-flore fribourgeoise (RSF 721.1.11);
-l'arrêté du 24 mars 1981 relatif à la protection des escargots (RSF
-721.1.21);
-l'arrêté du 9 juin 1998 concernant la cueillette des champignons (RSF
-721.1.51);
-l'ordonnance du 14 décembre 2009 concernant la réserve mycologique
-La Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de la Chanéaz (RSF 721.1.52);
-l'arrêté du 12 octobre 1999 concernant la réserve mycologique Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale du
-Höllbach (RSF 721.1.53);
 le règlement du 31 mai 1983 concernant la réserve naturelle du lac de
 Pérolles (RSF 721.2.31);
 le règlement du 11 janvier 1983 concernant la protection de la réserve
@@ -1306,27 +1291,26 @@ l'ordonnance du 2 juin 2004 sur les mesures d'accompagnement à la
 libre circulation des personnes (OMA) (RSF 866.0.31);
 l'arrêté du 9 février 1971 d'application de la législation fédérale sur les
 épizooties (AAE) (RSF 914.10.11);
+l'arrêté du 24 octobre 1938 concernant l'exécution de la loi du 2 décembre 1899 sur le commerce du bétail, révisée partiellement par les
+lois des 11 mars 1921 et 17 novembre 1923 (RSF 914.3.21);
+le règlement du 11 décembre 2001 sur les forêts et la protection contre
+les catastrophes naturelles (RFCN) (RSF 921.11);
+l'ordonnance du 16 décembre 2003 sur la surveillance de la faune et de
+la flore, de la chasse et de la pêche (OSurv) (RSF 922.21);
+le règlement du 24 novembre 2009 concernant l'exercice de la pêche
+concédé par permis en 2010, 2011 et 2012 (RSF 923.12);
+l'arrêté du 23 septembre 1996 sur le contrôle des prix (RSF 942.11);
+le règlement du 27 novembre 1978 d'exécution de la loi du 15 novembre 1977 sur les cinémas et les théâtres (RSF 953.11).
 26
 
 130.11
 
 Justice – R
 
-45.
-
-l'arrêté du 24 octobre 1938 concernant l'exécution de la loi du 2 décembre 1899 sur le commerce du bétail, révisée partiellement par les
-lois des 11 mars 1921 et 17 novembre 1923 (RSF 914.3.21);
-46. le règlement du 11 décembre 2001 sur les forêts et la protection contre
-les catastrophes naturelles (RFCN) (RSF 921.11);
-47. l'ordonnance du 16 décembre 2003 sur la surveillance de la faune et de
-la flore, de la chasse et de la pêche (OSurv) (RSF 922.21);
-48. le règlement du 24 novembre 2009 concernant l'exercice de la pêche
-concédé par permis en 2010, 2011 et 2012 (RSF 923.12);
-49. l'arrêté du 23 septembre 1996 sur le contrôle des prix (RSF 942.11);
-50. le règlement du 27 novembre 1978 d'exécution de la loi du 15 novembre 1977 sur les cinémas et les théâtres (RSF 953.11).
-2
 Au surplus, les organes chargés des publications officielles adaptent les
 actes réglementaires qui ne sont pas modifiés par le présent règlement, notamment pour y introduire la formule standard renvoyant à la loi sur la justice. Si l'adaptation se fait après la publication de l'acte dans le Recueil officiel fribourgeois, un avis est publié dans ce dernier.
+2
+
 Art. 83
 Entrée en vigueur
 1
@@ -1619,12 +1603,20 @@ Elément touché
 18.02.2022
 18.02.2022
 18.02.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Art. 64
 Art. 22
 Art. 3 al. 1
 Art. 7 al. 2
 Art. 79e al. 2
+Art. 52
+Art. 53
+Art. 54
+Art. 55
 
 Type de
 modification
@@ -1633,6 +1625,10 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -1641,6 +1637,10 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -1675,14 +1675,10 @@ vigueur
 01.01.2013
 01.07.2015
 01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2015
 
 Source (ROF depuis 2002)
@@ -1692,6 +1688,10 @@ Source (ROF depuis 2002)
 2022_018
 2022_018
 2022_018
+2022_125
+2022_125
+2022_125
+2022_125
 
 Tableau des modifications – Par article
 Elément touché
@@ -1724,15 +1724,11 @@ Art. 42
 Art. 43
 Art. 43
 Art. 47
+Art. 52
+Art. 53
+Art. 54
+Art. 55
 Art. 57
-Art. 58
-Art. 61a
-Art. 62
-Art. 64
-Art. 64
-Art. 64
-Art. 65
-Art. 68
 
 Type de
 modification
@@ -1765,14 +1761,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 
 Adoption
@@ -1805,14 +1797,10 @@ Adoption
 18.12.2012
 22.06.2015
 22.06.2015
-22.06.2015
-22.06.2015
-22.06.2015
-18.12.2012
-18.12.2012
-22.06.2015
-14.03.2016
-22.06.2015
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 22.06.2015
 
 29
@@ -1846,20 +1834,24 @@ Adoption
 2012_129
 2015_057
 2015_057
-2015_057
-2015_057
-2015_057
-2012_129
-2012_129
-2015_057
-2016_038
-2015_057
+2022_125
+2022_125
+2022_125
+2022_125
 2015_057
 
 130.11
 
 Justice – R
 Elément touché
+Art. 58
+Art. 61a
+Art. 62
+Art. 64
+Art. 64
+Art. 64
+Art. 65
+Art. 68
 Art. 69
 Art. 71
 Art. 72
@@ -1880,6 +1872,14 @@ Annexe 1
 Type de
 modification
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1897,6 +1897,14 @@ modifié
 contenu modifié
 
 Adoption
+22.06.2015
+22.06.2015
+18.12.2012
+18.12.2012
+22.06.2015
+14.03.2016
+22.06.2015
+22.06.2015
 22.06.2015
 22.06.2015
 22.06.2015
@@ -1920,6 +1928,14 @@ Entrée en
 vigueur
 01.07.2015
 01.07.2015
+01.01.2013
+01.01.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
@@ -1936,6 +1952,14 @@ vigueur
 01.07.2015
 
 Source (ROF depuis 2002)
+2015_057
+2015_057
+2012_129
+2012_129
+2015_057
+2016_038
+2015_057
+2015_057
 2015_057
 2015_057
 2015_057
