@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Ordonnance du DFI du 14 juin 2021concernant la répartition des communes dans les trois régions de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité et la loi fédérale sur les prestations transitoires pour les chômeurs âgés"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-375-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-375-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
 831.301.114
 
-Ordonnance du DFI<br>concernant la répartition des communes dans les trois régions de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité et la loi fédérale sur les prestations transitoires pour les chômeurs âgés
+Ordonnance du DFI<br>concernant la répartition des communes dans les trois régions <br>de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité et la loi fédérale sur les prestations transitoires pour les chômeurs âgés
 
-du 14 juin 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 14 juin 2021 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -36,7 +36,7 @@ Les montants maximaux qui ont été réduits ou augmentés à la suite d’une d
 
 ###### Art. 3
 
-Le mois de mai de l’année précédente est déterminant pour examiner si le loyer d’au moins 90 % des bénéficiaires de prestations complémentaires ou de prestations transitoires dans la commune concernée est couvert en cas de réduction des montants maximaux (art. 10, al. 1<sup>sexies</sup>, LPC et art. 9, al. 6, LPtra).
+Le mois de mai de l’année précédente est déterminant pour examiner si le loyer d’au moins 90 % des bénéficiaires de prestations complémentaires et des bénéficiaires de prestations transitoires dans la commune concernée est couvert en cas de réduction des montants maximaux (art. 10, al. 1<sup>sexies</sup>, LPC et art. 9, al. 6, LPtra).[^5]
 
 ###### Art. 4
 
@@ -46,11 +46,11 @@ Le mois de mai de l’année précédente est déterminant pour examiner si le l
 
 <sup>3</sup> Le pourcentage retenu est applicable à tous les ménages visés à l’art. 10, al. 1, let. b, ch. 1 et 2, LPC et à l’art. 9, al. 1, let. b, ch. 1 et 2, LPtra.
 
-<sup>4</sup> En dérogation aux al. 1 et 3, le montant maximal peut être augmenté au montant maximal d’une région dont le montant maximal est plus élevé en vertu de l’art. 10, al. 1, let. b, ch. 1 et 2, LPC et de l’art. 9, al. 1, let. b, ch. 1 et 2, LPtra, à condition que l’augmentation maximale de 10 % selon l’art. 10, al. 1<sup>sexies</sup>, LPC et l’art. 9, al. 6, LPtra ne soit pas dépassée.[^5]
+<sup>4</sup> En dérogation aux al. 1 et 3, le montant maximal peut être augmenté au montant maximal d’une région dont le montant maximal est plus élevé en vertu de l’art. 10, al. 1, let. b, ch. 1 et 2, LPC et de l’art. 9, al. 1, let. b, ch. 1 et 2, LPtra, à condition que l’augmentation maximale de 10 % selon l’art. 10, al. 1<sup>sexies</sup>, LPC et l’art. 9, al. 6, LPtra ne soit pas dépassée.[^6]
 
 ###### Art. 5
 
-L’ordonnance du DFI du 12 mars 2020 concernant la répartition des communes dans les trois régions de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^6] est abrogée.
+L’ordonnance du DFI du 12 mars 2020 concernant la répartition des communes dans les trois régions de loyer définies par la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^7] est abrogée.
 
 ###### Art. 6
 
@@ -66,7 +66,6 @@ Annexe 1
 
 | Commune | Région |
 |---|---|
-| Adlikon | 3 |
 | Adliswil | 2 |
 | Aesch (ZH) | 3 |
 | Aeugst am Albis | 3 |
@@ -130,7 +129,6 @@ Annexe 1
 | Hochfelden | 2 |
 | Hombrechtikon | 2 |
 | Horgen | 2 |
-| Humlikon | 3 |
 | Höri | 2 |
 | Hüntwangen | 3 |
 | Hüttikon | 2 |
@@ -714,7 +712,6 @@ Annexe 1
 | Unteriberg | 3 |
 | Vorderthal | 3 |
 | Wangen (SZ) | 2 |
-| Wollerau | 2 |
 
 ## Obwald
 
@@ -768,7 +765,7 @@ Annexe 1
 | Walchwil | 2 |
 | Zug | 2 |
 
-## Fribourg
+### Fribourg
 
 | Commune | Région |
 |---|---|
@@ -805,7 +802,7 @@ Annexe 1
 | Delley-Portalban | 3 |
 | Düdingen | 2 |
 | Echarlens | 2 |
-| Ecublens (FR) | 3 |
+| Écublens (FR) | 3 |
 | Estavayer | 2 |
 | Ferpicloz | 2 |
 | Fribourg | 2 |
@@ -1173,9 +1170,8 @@ Annexe 1
 | Appenzell | 2 |
 | Gonten | 3 |
 | Oberegg | 3 |
-| Rüte | 3 |
 | Schlatt-Haslen | 3 |
-| Schwende | 3 |
+| Schwende-Rüte | 3 |
 
 ## Saint-Gall
 
@@ -1206,7 +1202,6 @@ Annexe 1
 | Gommiswald | 3 |
 | Gossau (SG) | 2 |
 | Grabs | 2 |
-| Hemberg | 3 |
 | Häggenschwil | 3 |
 | Jonschwil | 2 |
 | Kaltbrunn | 3 |
@@ -1223,7 +1218,6 @@ Annexe 1
 | Niederbüren | 3 |
 | Niederhelfenschwil | 3 |
 | Oberbüren | 2 |
-| Oberhelfenschwil | 3 |
 | Oberriet (SG) | 2 |
 | Oberuzwil | 2 |
 | Pfäfers | 3 |
@@ -1436,7 +1430,7 @@ Annexe 1
 | Hausen (AG) | 2 |
 | Hellikon | 2 |
 | Hendschiken | 2 |
-| Herznach | 2 |
+| Herznach-Ueken | 2 |
 | Hirschthal | 2 |
 | Holderbank (AG) | 2 |
 | Holziken | 2 |
@@ -1537,7 +1531,6 @@ Annexe 1
 | Thalheim (AG) | 3 |
 | Turgi | 2 |
 | Tägerig | 2 |
-| Ueken | 2 |
 | Uerkheim | 3 |
 | Uezwil | 3 |
 | Unterentfelden | 2 |
@@ -1721,9 +1714,7 @@ Annexe 1
 | Maggia | 3 |
 | Magliaso | 2 |
 | Manno | 2 |
-| Maroggia | 2 |
 | Massagno | 2 |
-| Melano | 2 |
 | Melide | 2 |
 | Mendrisio | 2 |
 | Mergoscia | 3 |
@@ -1752,7 +1743,6 @@ Annexe 1
 | Riva San Vitale | 2 |
 | Riviera | 2 |
 | Ronco sopra Ascona | 2 |
-| Rovio | 2 |
 | Sant’Antonino | 2 |
 | Savosa | 2 |
 | Serravalle | 3 |
@@ -1763,6 +1753,7 @@ Annexe 1
 | Torricella-Taverne | 2 |
 | Tresa | 2 |
 | Vacallo | 2 |
+| Val Mara | 2 |
 | Vernate | 2 |
 | Verzasca | 3 |
 | Vezia | 2 |
@@ -1796,7 +1787,7 @@ Annexe 1
 | Bex | 2 |
 | Bioley-Magnoux | 3 |
 | Bière | 3 |
-| Blonay | 2 |
+| Blonay-Saint-Légier | 2 |
 | Bofflens | 3 |
 | Bogis-Bossey | 2 |
 | Bonvillars | 3 |
@@ -1870,18 +1861,17 @@ Annexe 1
 | Duillier | 3 |
 | Dully | 3 |
 | Démoret | 3 |
-| Echallens | 2 |
-| Echandens | 2 |
-| Echichens | 2 |
-| Eclépens | 2 |
-| Ecublens (VD) | 2 |
-| Epalinges | 2 |
-| Ependes (VD) | 3 |
-| Essertes | 3 |
+| Échallens | 2 |
+| Échandens | 2 |
+| Échichens | 2 |
+| Éclépens | 2 |
+| Écublens (VD) | 2 |
+| Épalinges | 2 |
+| Épendes (VD) | 3 |
 | Essertines-sur-Rolle | 3 |
 | Essertines-sur-Yverdon | 3 |
-| Etagnières | 2 |
-| Etoy | 2 |
+| Étagnières | 2 |
+| Étoy | 2 |
 | Eysins | 2 |
 | Faoug | 3 |
 | Ferreyres | 3 |
@@ -1978,7 +1968,7 @@ Annexe 1
 | Ormont-Dessous | 3 |
 | Ormont-Dessus | 3 |
 | Orny | 3 |
-| Oron | 2 |
+| Oron | 3 |
 | Orzens | 3 |
 | Oulens-sous-Echallens | 3 |
 | Pailly | 3 |
@@ -2018,7 +2008,6 @@ Annexe 1
 | Saint-Cergue | 3 |
 | Saint-George | 3 |
 | Saint-Livres | 3 |
-| Saint-Légier-La Chiésaz | 2 |
 | Saint-Oyens | 3 |
 | Saint-Prex | 2 |
 | Saint-Saphorin (Lavaux) | 2 |
@@ -2112,8 +2101,8 @@ Annexe 1
 | Embd | 3 |
 | Ergisch | 3 |
 | Ernen | 3 |
-| Evionnaz | 3 |
-| Evolène | 3 |
+| Évionnaz | 3 |
+| Évolène | 3 |
 | Ferden | 3 |
 | Fiesch | 3 |
 | Fieschertal | 3 |
@@ -2352,21 +2341,22 @@ Annexe 2
 
 | Commune | Montants maximaux (en francs) |
 |---|---|
-| Bettingen | Personne seule: 16 440 2 personnes: 19 440 3 personnes: 21 600 4 personnes et plus: 23 520 |
-| Riehen | Personne seule: 16 440 2 personnes: 19 440 3 personnes: 21 600 4 personnes et plus: 23 520 |
+| Bettingen | Personne seule: 17 580 2 personnes: 20 820 3 personnes: 23 100 4 personnes et plus: 25 200 |
+| Riehen | Personne seule: 17 580 2 personnes: 20 820 3 personnes: 23 100 4 personnes et plus: 25 200 |
 
 ## Neuchâtel
 
 | Commune | Montants maximaux (en francs) |
 |---|---|
-| La Chaux-de-Fonds | Personne seule: 14 316 2 personnes: 17 016 3 personnes: 18 636 4 personnes et plus: 20 256 |
-| Le Locle | Personne seule: 14 316 2 personnes: 17 016 3 personnes: 18 636 4 personnes et plus: 20 256 |
-| Val-de-Ruz | Personne seule: 15 108 2 personnes: 17 964 3 personnes: 19 668 4 personnes et plus: 21 384 |
-| Val-de-Travers | Personne seule: 14 316 2 personnes: 17 016 3 personnes: 18 636 4 personnes et plus: 20 256 |
+| La Chaux-de-Fonds | Personne seule: 15 336 2 personnes: 18 204 3 personnes: 19 932 4 personnes et plus: 21 708 |
+| Le Locle | Personne seule: 15 336 2 personnes: 18 204 3 personnes: 19 932 4 personnes et plus: 21 708 |
+| Val-de-Ruz | Personne seule: 16 368 2 personnes: 19 416 3 personnes: 21 264 4 personnes et plus: 23 160 |
+| Val-de-Travers | Personne seule: 15 336 2 personnes: 18 204 3 personnes: 19 932 4 personnes et plus: 21 708 |
 
 [^1]: RS 831.30
 [^2]: RS 831.301
 [^3]: RS 837.2
 [^4]: RS 837.21
-[^5]: Introduit par le ch. I de l’O du DFI du 11 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 740).
-[^6]: [RO 2020 1281, 6291]
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 612).
+[^6]: Introduit par le ch. I de l’O du DFI du 11 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 740).
+[^7]: [RO 2020 1281, 6291]

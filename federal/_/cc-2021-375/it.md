@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Ordinanza del DFI del 14 giugno 2021 sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani
 
-del 14 giugno 2021 (Stato 1° gennaio 2022)
+del 14 giugno 2021 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -34,9 +34,9 @@ ordina:
 
 Gli importi massimi che sono stati ridotti o aumentati in seguito a una richiesta secondo l’articolo 10 capoverso 1<sup>sexies</sup> LPC o dell’articolo 9 capoverso 6 LPTD figurano nell’allegato 2.
 
-###### Art. 3
+###### Art. 3[^5]
 
-Nel caso di una riduzione degli importi massimi, il mese determinante per verificare se nel Comune interessato la pigione del 90 per cento dei beneficiari di prestazioni complementari o di prestazioni transitorie è coperta (art. 10 cpv. 1<sup>sexies</sup> LPC e art. 9 cpv. 6 LPTD) è quello di maggio dell’anno precedente.
+Nel caso di una riduzione degli importi massimi, il mese determinante per verificare se nel Comune interessato la pigione del 90 per cento dei beneficiari di prestazioni complementari e dei beneficiari di prestazioni transitorie è coperta (art. 10 cpv. 1<sup>sexies</sup> LPC e art. 9 cpv. 6 LPTD) è quello di maggio dell’anno precedente.
 
 ###### Art. 4
 
@@ -46,11 +46,11 @@ Nel caso di una riduzione degli importi massimi, il mese determinante per verifi
 
 <sup>3</sup> La percentuale si applica a tutte le economie domestiche di cui all’articolo 10 capoverso 1 lettera b numeri 1 e 2 LPC e all’articolo 9 capoverso 1 lettera b numeri 1 e 2 LPTD.
 
-<sup>4</sup> In deroga ai capoversi 1 e 3, l’importo massimo può essere aumentato all’importo massimo di una regione il cui importo massimo è superiore secondo l’articolo 10 capoverso 1 lettera b numeri 1 e 2 LPC e l’articolo 9 capoverso 1 lettera b numeri 1 e 2 LPTD, a condizione che non sia superato l’aumento massimo del 10 per cento secondo l’articolo 10 capoverso 1<sup>sexies</sup> LPC e l’articolo 9 capoverso 6 LPTD.[^5]
+<sup>4</sup> In deroga ai capoversi 1 e 3, l’importo massimo può essere aumentato all’importo massimo di una regione il cui importo massimo è superiore secondo l’articolo 10 capoverso 1 lettera b numeri 1 e 2 LPC e l’articolo 9 capoverso 1 lettera b numeri 1 e 2 LPTD, a condizione che non sia superato l’aumento massimo del 10 per cento secondo l’articolo 10 capoverso 1<sup>sexies</sup> LPC e l’articolo 9 capoverso 6 LPTD.[^6]
 
 ###### Art. 5
 
-L’ordinanza del DFI del 12 marzo 2020[^6] sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+L’ordinanza del DFI del 12 marzo 2020[^7] sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
 
 ###### Art. 6
 
@@ -66,7 +66,6 @@ Allegato 1
 
 | Comune | Regione |
 |---|---|
-| Adlikon | 3 |
 | Adliswil | 2 |
 | Aesch (ZH) | 3 |
 | Aeugst am Albis | 3 |
@@ -130,7 +129,6 @@ Allegato 1
 | Hochfelden | 2 |
 | Hombrechtikon | 2 |
 | Horgen | 2 |
-| Humlikon | 3 |
 | Höri | 2 |
 | Hüntwangen | 3 |
 | Hüttikon | 2 |
@@ -1173,9 +1171,8 @@ Allegato 1
 | Appenzell | 2 |
 | Gonten | 3 |
 | Oberegg | 3 |
-| Rüte | 3 |
 | Schlatt-Haslen | 3 |
-| Schwende | 3 |
+| Schwende-Rüte | 3 |
 
 ## San Gallo
 
@@ -1206,7 +1203,6 @@ Allegato 1
 | Gommiswald | 3 |
 | Gossau (SG) | 2 |
 | Grabs | 2 |
-| Hemberg | 3 |
 | Häggenschwil | 3 |
 | Jonschwil | 2 |
 | Kaltbrunn | 3 |
@@ -1223,7 +1219,6 @@ Allegato 1
 | Niederbüren | 3 |
 | Niederhelfenschwil | 3 |
 | Oberbüren | 2 |
-| Oberhelfenschwil | 3 |
 | Oberriet (SG) | 2 |
 | Oberuzwil | 2 |
 | Pfäfers | 3 |
@@ -1436,7 +1431,7 @@ Allegato 1
 | Hausen (AG) | 2 |
 | Hellikon | 2 |
 | Hendschiken | 2 |
-| Herznach | 2 |
+| Herznach-Ueken | 2 |
 | Hirschthal | 2 |
 | Holderbank (AG) | 2 |
 | Holziken | 2 |
@@ -1537,7 +1532,6 @@ Allegato 1
 | Thalheim (AG) | 3 |
 | Turgi | 2 |
 | Tägerig | 2 |
-| Ueken | 2 |
 | Uerkheim | 3 |
 | Uezwil | 3 |
 | Unterentfelden | 2 |
@@ -1721,9 +1715,7 @@ Allegato 1
 | Maggia | 3 |
 | Magliaso | 2 |
 | Manno | 2 |
-| Maroggia | 2 |
 | Massagno | 2 |
-| Melano | 2 |
 | Melide | 2 |
 | Mendrisio | 2 |
 | Mergoscia | 3 |
@@ -1752,7 +1744,6 @@ Allegato 1
 | Riva San Vitale | 2 |
 | Riviera | 2 |
 | Ronco sopra Ascona | 2 |
-| Rovio | 2 |
 | Sant’Antonino | 2 |
 | Savosa | 2 |
 | Serravalle | 3 |
@@ -1763,6 +1754,7 @@ Allegato 1
 | Torricella-Taverne | 2 |
 | Tresa | 2 |
 | Vacallo | 2 |
+| Val Mara | 2 |
 | Vernate | 2 |
 | Verzasca | 3 |
 | Vezia | 2 |
@@ -1796,7 +1788,7 @@ Allegato 1
 | Bex | 2 |
 | Bioley-Magnoux | 3 |
 | Bière | 3 |
-| Blonay | 2 |
+| Blonay-Saint-Légier | 2 |
 | Bofflens | 3 |
 | Bogis-Bossey | 2 |
 | Bonvillars | 3 |
@@ -1877,7 +1869,6 @@ Allegato 1
 | Ecublens (VD) | 2 |
 | Epalinges | 2 |
 | Ependes (VD) | 3 |
-| Essertes | 3 |
 | Essertines-sur-Rolle | 3 |
 | Essertines-sur-Yverdon | 3 |
 | Etagnières | 2 |
@@ -1978,7 +1969,7 @@ Allegato 1
 | Ormont-Dessous | 3 |
 | Ormont-Dessus | 3 |
 | Orny | 3 |
-| Oron | 2 |
+| Oron | 3 |
 | Orzens | 3 |
 | Oulens-sous-Echallens | 3 |
 | Pailly | 3 |
@@ -2018,7 +2009,6 @@ Allegato 1
 | Saint-Cergue | 3 |
 | Saint-George | 3 |
 | Saint-Livres | 3 |
-| Saint-Légier-La Chiésaz | 2 |
 | Saint-Oyens | 3 |
 | Saint-Prex | 2 |
 | Saint-Saphorin (Lavaux) | 2 |
@@ -2352,21 +2342,22 @@ Allegato 2
 
 | Comune | Importi massimi (in franchi) |
 |---|---|
-| Bettingen | 1 persona: 16 440 2 persone: 19 440 3 persone: 21 600 4 persone e più: 23 520 |
-| Riehen | 1 persona: 16 440 2 persone: 19 440 3 persone: 21 600 4 persone e più: 23 520 |
+| Bettingen | 1 persona: 17 580 2 persone: 20 820 3 persone: 23 100 4 persone e più: 25 200 |
+| Riehen | 1 persona: 17 580 2 persone: 20 820 3 persone: 23 100 4 persone e più: 25 200 |
 
 ## Neuchâtel
 
 | Comune | Importi massimi (in franchi) |
 |---|---|
-| La Chaux-de-Fonds | 1 persona: 14 316 2 persone: 17 016 3 persone: 18 636 4 persone e più: 20 256 |
-| Le Locle | 1 persona: 14 316 2 persone: 17 016 3 persone: 18 636 4 persone e più: 20 256 |
-| Val-de-Ruz | 1 persona: 15 108 2 persone: 17 964 3 persone: 19 668 4 persone e più: 21 384 |
-| Val-de-Travers | 1 persona: 14 316 2 persone: 17 016 3 persone: 18 636 4 persone e più: 20 256 |
+| La Chaux-de-Fonds | 1 persona: 15 336 2 persone: 18 204 3 persone: 19 932 4 persone e più: 21 708 |
+| Le Locle | 1 persona: 15 336 2 persone: 18 204 3 persone: 19 932 4 persone e più: 21 708 |
+| Val-de-Ruz | 1 persona: 16 368 2 persone: 19 416 3 persone: 21 264 4 persone e più: 23 160 |
+| Val-de-Travers | 1 persona: 15 336 2 persone: 18 204 3 persone: 19 932 4 persone e più: 21 708 |
 
 [^1]: RS 831.30
 [^2]: RS 831.301
 [^3]: RS 837.2
 [^4]: RS 831.21
-[^5]: Introdotto dal n. I dell’O del DFI dell’11 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 740).
-[^6]: [RU 2020 1281, 6291]
+[^5]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 612).
+[^6]: Introdotto dal n. I dell’O del DFI dell’11 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 740).
+[^7]: [RU 2020 1281, 6291]

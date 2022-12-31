@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Verordnung des EDI vom 14. Juni 2021 über die Zuteilung der Gemeinden zu den drei Mietzinsregionen nach dem Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und dem Bundesgesetz über Überbrückungsleistungen für ältere Arbeitslose"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-375-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-375-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Zuteilung der Gemeinden zu den drei Mietzinsregionen <br>nach dem Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und dem Bundesgesetz über Überbrückungsleistungen für ältere Arbeitslose
 
-vom 14. Juni 2021 (Stand am 1. Januar 2022)
+vom 14. Juni 2021 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -30,9 +30,9 @@ verordnet:
 
 Die gestützt auf einen Antrag nach Artikel 10 Absatz 1<sup>sexies</sup> ELG oder Artikel 9 Absatz 6 ÜLG gesenkten oder erhöhten Höchstbeträge sind in Anhang 2 festgelegt.
 
-###### Art. 3
+###### Art. 3[^5]
 
-Der Monat Mai des Vorjahres ist massgebend für die Prüfung, ob in der betreffenden Gemeinde im Falle einer Senkung der Höchstbeträge der Mietzins von 90 Prozent der Bezügerinnen und Bezüger von Ergänzungsleistungen beziehungsweise von Überbrückungsleistungen gedeckt ist (Art. 10 Abs. 1<sup>sexies</sup> ELG und Art. 9 Abs. 6 ÜLG).
+Der Monat Mai des Vorjahres ist massgebend für die Prüfung, ob in der betreffenden Gemeinde im Falle einer Senkung der Höchstbeträge der Mietzins von 90 Prozent der Bezügerinnen und Bezüger von Ergänzungsleistungen und der Bezügerinnen und Bezüger von Überbrückungsleistungen gedeckt ist (Art. 10 Abs. 1<sup>sexies</sup> ELG und Art. 9 Abs. 6 ÜLG).
 
 ###### Art. 4
 
@@ -42,11 +42,11 @@ Der Monat Mai des Vorjahres ist massgebend für die Prüfung, ob in der betreffe
 
 <sup>3</sup> Der Prozentsatz gilt für alle Haushaltgrössen gemäss Artikel 10 Absatz 1 Buchstabe b Ziffern 1 und 2 ELG und nach Artikel 9 Absatz 1 Buchstabe b Ziffern 1 und 2 ÜLG.
 
-<sup>4</sup> In Abweichung der Absätze 1 und 3 kann der Höchstbetrag auf den Höchstbetrag einer Region mit einem höheren Höchstbetrag nach Artikel 10 Absatz 1 Buchstabe b Ziffern 1 und 2 ELG und Artikel 9 Absatz 1 Buchstabe b Ziffern 1 und 2 ÜLG erhöht werden, sofern die maximale Erhöhung von 10 Prozent nach Artikel 10 Absatz 1<sup>sexies</sup> ELG und Artikel 9 Absatz 6 ÜLG nicht überschritten wird.[^5]
+<sup>4</sup> In Abweichung der Absätze 1 und 3 kann der Höchstbetrag auf den Höchstbetrag einer Region mit einem höheren Höchstbetrag nach Artikel 10 Absatz 1 Buchstabe b Ziffern 1 und 2 ELG und Artikel 9 Absatz 1 Buchstabe b Ziffern 1 und 2 ÜLG erhöht werden, sofern die maximale Erhöhung von 10 Prozent nach Artikel 10 Absatz 1<sup>sexies</sup> ELG und Artikel 9 Absatz 6 ÜLG nicht überschritten wird.[^6]
 
 ###### Art. 5
 
-Die Verordnung des EDI vom 12. März 2020[^6] über die Zuteilung der Gemeinden zu den drei Mietzinsregionen nach dem Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
+Die Verordnung des EDI vom 12. März 2020[^7] über die Zuteilung der Gemeinden zu den drei Mietzinsregionen nach dem Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
 
 ###### Art. 6
 
@@ -62,7 +62,6 @@ Anhang I
 
 | Gemeinde | Region |
 |---|---|
-| Adlikon | 3 |
 | Adliswil | 2 |
 | Aesch (ZH) | 3 |
 | Aeugst am Albis | 3 |
@@ -126,7 +125,6 @@ Anhang I
 | Hochfelden | 2 |
 | Hombrechtikon | 2 |
 | Horgen | 2 |
-| Humlikon | 3 |
 | Höri | 2 |
 | Hüntwangen | 3 |
 | Hüttikon | 2 |
@@ -776,7 +774,7 @@ Anhang I
 | Belfaux | 2 |
 | Belmont-Broye | 3 |
 | Billens-Hennens | 3 |
-| Bois-d'Amont | 3 |
+| Bois-d’Amont | 3 |
 | Bossonnens | 2 |
 | Botterens | 3 |
 | Broc | 2 |
@@ -1169,9 +1167,8 @@ Anhang I
 | Appenzell | 2 |
 | Gonten | 3 |
 | Oberegg | 3 |
-| Rüte | 3 |
 | Schlatt-Haslen | 3 |
-| Schwende | 3 |
+| Schwende-Rüte | 3 |
 
 ## St. Gallen
 
@@ -1202,7 +1199,6 @@ Anhang I
 | Gommiswald | 3 |
 | Gossau (SG) | 2 |
 | Grabs | 2 |
-| Hemberg | 3 |
 | Häggenschwil | 3 |
 | Jonschwil | 2 |
 | Kaltbrunn | 3 |
@@ -1219,7 +1215,6 @@ Anhang I
 | Niederbüren | 3 |
 | Niederhelfenschwil | 3 |
 | Oberbüren | 2 |
-| Oberhelfenschwil | 3 |
 | Oberriet (SG) | 2 |
 | Oberuzwil | 2 |
 | Pfäfers | 3 |
@@ -1432,7 +1427,7 @@ Anhang I
 | Hausen (AG) | 2 |
 | Hellikon | 2 |
 | Hendschiken | 2 |
-| Herznach | 2 |
+| Herznach-Ueken | 2 |
 | Hirschthal | 2 |
 | Holderbank (AG) | 2 |
 | Holziken | 2 |
@@ -1533,7 +1528,6 @@ Anhang I
 | Thalheim (AG) | 3 |
 | Turgi | 2 |
 | Tägerig | 2 |
-| Ueken | 2 |
 | Uerkheim | 3 |
 | Uezwil | 3 |
 | Unterentfelden | 2 |
@@ -1717,9 +1711,7 @@ Anhang I
 | Maggia | 3 |
 | Magliaso | 2 |
 | Manno | 2 |
-| Maroggia | 2 |
 | Massagno | 2 |
-| Melano | 2 |
 | Melide | 2 |
 | Mendrisio | 2 |
 | Mergoscia | 3 |
@@ -1748,7 +1740,6 @@ Anhang I
 | Riva San Vitale | 2 |
 | Riviera | 2 |
 | Ronco sopra Ascona | 2 |
-| Rovio | 2 |
 | Sant'Antonino | 2 |
 | Savosa | 2 |
 | Serravalle | 3 |
@@ -1759,6 +1750,7 @@ Anhang I
 | Torricella-Taverne | 2 |
 | Tresa | 2 |
 | Vacallo | 2 |
+| Val Mara | 2 |
 | Vernate | 2 |
 | Verzasca | 3 |
 | Vezia | 2 |
@@ -1792,7 +1784,7 @@ Anhang I
 | Bex | 2 |
 | Bioley-Magnoux | 3 |
 | Bière | 3 |
-| Blonay | 2 |
+| Blonay-Saint-Légier | 2 |
 | Bofflens | 3 |
 | Bogis-Bossey | 2 |
 | Bonvillars | 3 |
@@ -1873,7 +1865,6 @@ Anhang I
 | Ecublens (VD) | 2 |
 | Epalinges | 2 |
 | Ependes (VD) | 3 |
-| Essertes | 3 |
 | Essertines-sur-Rolle | 3 |
 | Essertines-sur-Yverdon | 3 |
 | Etagnières | 2 |
@@ -1974,7 +1965,7 @@ Anhang I
 | Ormont-Dessous | 3 |
 | Ormont-Dessus | 3 |
 | Orny | 3 |
-| Oron | 2 |
+| Oron | 3 |
 | Orzens | 3 |
 | Oulens-sous-Echallens | 3 |
 | Pailly | 3 |
@@ -2014,7 +2005,6 @@ Anhang I
 | Saint-Cergue | 3 |
 | Saint-George | 3 |
 | Saint-Livres | 3 |
-| Saint-Légier-La Chiésaz | 2 |
 | Saint-Oyens | 3 |
 | Saint-Prex | 2 |
 | Saint-Saphorin (Lavaux) | 2 |
@@ -2348,21 +2338,22 @@ Anhang 2
 
 | Gemeinde | Höchstbeträge (in Franken) |
 |---|---|
-| Bettingen | 1 Person: 16 440 2 Personen: 19 440 3 Personen: 21 600 4 Personen und mehr: 23 520 |
-| Riehen | 1 Person: 16 440 2 Personen: 19 440 3 Personen: 21 600 4 Personen und mehr: 23 520 |
+| Bettingen | 1 Person: 17 580 2 Personen: 20 820 3 Personen: 23 100 4 Personen und mehr: 25 200 |
+| Riehen | 1 Person: 17 580 2 Personen: 20 820 3 Personen: 23 100 4 Personen und mehr: 25 200 |
 
 ## Neuenburg
 
 | Gemeinde | Höchstbeträge (in Franken) |
 |---|---|
-| La Chaux-de-Fonds | 1 Person: 14 316 2 Personen: 17 016 3 Personen: 18 636 4 Personen und mehr: 20 256 |
-| Le Locle | 1 Person: 14 316 2 Personen: 17 016 3 Personen: 18 636 4 Personen und mehr: 20 256 |
-| Val-de-Ruz | 1 Person: 15 108 2 Personen: 17 964 3 Personen: 19 668 4 Personen: 21 384 |
-| Val-de-Travers | 1 Person: 14 316 2 Personen: 17 016 3 Personen: 18 636 4 Personen und mehr: 20 256 |
+| La Chaux-de-Fonds | 1 Person: 15 336 2 Personen: 18 204 3 Personen: 19 932 4 Personen und mehr: 21 708 |
+| Le Locle | 1 Person: 15 336 2 Personen: 18 204 3 Personen: 19 932 4 Personen und mehr: 21 708 |
+| Val-de-Ruz | 1 Person: 16 368 2 Personen: 19 416 3 Personen: 21 264 4 Personen: 23 160 |
+| Val-de-Travers | 1 Person: 15 336 2 Personen: 18 204 3 Personen: 19 932 4 Personen und mehr: 21 708 |
 
 [^1]: SR 831.30
 [^2]: SR 831.301
 [^3]: SR 837.2
 [^4]: SR 837.21
-[^5]: Eingefügt durch Ziff. I der V des EDI vom 11. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 740).
-[^6]: [AS 2020 1281, 6291]
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 612).
+[^6]: Eingefügt durch Ziff. I der V des EDI vom 11. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 740).
+[^7]: [AS 2020 1281, 6291]
