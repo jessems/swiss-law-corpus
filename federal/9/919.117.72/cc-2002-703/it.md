@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-703-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-703-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’estensione delle misure di solidarietà<br>delle or
 
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni<br>di produttori, OOCOP)
 
-del 30 ottobre 2002 (Stato 1° gennaio 2022)
+del 30 ottobre 2002 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -348,7 +348,7 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 ## 2. Utilizzo dei contributi
 
-Il contributo versato conformemente al numero 1 può essere impiegato solo per le campagne pubblicitarie annuali di promozione dei vini svizzeri degli anni 2020–2022. I fondi rimasti inutilizzati al termine di ogni anno possono essere riportati a nuovo per finanziare le stesse misure.
+Il contributo versato conformemente al numero 1 può essere impiegato solo per le campagne pubblicitarie annuali di promozione dei vini svizzeri negli anni 2023–2025. I fondi rimasti inutilizzati al termine di ogni anno possono essere riportati a nuovo per finanziare le stesse misure.
 
 ## 3. Trasmissione di dati
 
@@ -359,7 +359,7 @@ I servizi cantonali competenti della vitivinicoltura e del controllo della vende
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2022.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 [^1]: RS 910.1
 [^2]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
