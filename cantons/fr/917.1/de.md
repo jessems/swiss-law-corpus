@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7066/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Bodenverbesserungen
 
 (BVG)
 
-vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2022)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -115,7 +115,7 @@ beschliesst:
 
 ###### Art. 10 Angeordnete Bodenverbesserung
 
-<sup>1</sup> Besteht ein öffentliches Interesse, insbesondere beim Strassen- und Schienenbau oder bei Gewässerkorrektionen, so kann der Staatsrat die Durchführung einer Güterzusammenlegung oder einer andern Bodenverbesserung sowie Massnahmen zur Erhaltung der landwirtschaftlichen, rebbaulichen und forstwirtschaftlichen Fläche anordnen.
+<sup>1</sup> Besteht ein öffentliches Interesse, insbesondere beim Bau einer Mobilitätsinfrastruktur oder bei Gewässerkorrektionen, so kann der Staatsrat die Durchführung einer Güterzusammenlegung oder einer anderen Bodenverbesserung sowie Massnahmen zur Erhaltung der landwirtschaftlichen, rebbaulichen und forstwirtschaftlichen Fläche anordnen.
 
 <sup>2</sup> Das Unternehmen organisiert sich als Bodenverbesserungskörperschaft. Wenn nötig entscheidet der Staatsrat über deren Organisation.
 
@@ -173,9 +173,11 @@ beschliesst:
 
 <sup>1</sup> Die Bodenverbesserungsprojekte, die Bauten betreffen, werden nach den Artikeln 16 ff. aufgelegt. Nach Abschluss des Auflage- und Einspracheverfahrens werden sie von der Direktion genehmigt.
 
-<sup>2</sup> Sie sind den in der Raumplanungs- und Baugesetzgebung und in der Strassengesetzgebung vorgesehenen Bewilligungsverfahren nicht unterstellt.
+<sup>2</sup> Sie sind den in der Raumplanungs- und Baugesetzgebung vorgesehenen Bewilligungsverfahren nicht unterstellt; die Absätze 3 und 4 bleiben vorbehalten.
 
 <sup>3</sup> Für Hochbauten ist jedoch lediglich eine öffentliche Auflage und eine Baubewilligung gemäss Raumplanungs- und Baugesetzgebung erforderlich.
+
+<sup>4</sup> Mobilitätsinfrastrukturen, die in ein Bodenverbesserungsprojekt eingebunden sind und nicht überwiegend einem land-, forst- oder alpwirtschaftlichen Interesse dienen, unterliegen der Gesetzgebung über die Mobilität.
 
 ###### Art. 18b Bauprojekte – Genehmigungsverfahren
 
@@ -717,19 +719,17 @@ beschliesst:
 
 <sup>3</sup> Diese Entscheide werden vor der Erstellung des neuen Zustandes getroffen.
 
+###### Art. 94a Wege – Rechtsstellung
+
+<sup>1</sup> Von einer Körperschaft erstellte Wege gelten als Privatstrassen.
+
 ###### Art. 95 Wege – Übernahme von Wegen
 
-<sup>1</sup> Unter Vorbehalt der Genehmigung durch die zuständige Gemeindebehörde werden die Wege in der Regel durch die Gemeinde übernommen.
+<sup>1</sup> Die Körperschaft, solange sie nicht aufgelöst ist, oder die Unterhaltskörperschaft, wenn sie gebildet wird, können von der Gemeinde verlangen, dass sie das Eigentum an einer privaten Bodenverbesserungsstrasse übernimmt.
 
-<sup>2</sup> Die Schätzungskommission kann nicht übernommene Wege zu öffentlichen Flurwegen erklären.
+<sup>2</sup> …
 
-###### Art. 96 Wege – Nicht übernommene Wege
-
-<sup>1</sup> Wege, die nicht zu den öffentlichen Sachen der Gemeinde übergegangen sind (Art. 95), gelten als Privatstrassen, die gemäss Entscheid der Schätzungskommission dem Gemeingebrauch zugewiesen wurden oder nicht.
-
-<sup>2</sup> Die Änderung dieser Zweckbestimmung wird durch den Gemeinderat oder, wenn der Weg auf dem Gebiet mehrerer Gemeinden gelegen ist, durch den Staatsrat beschlossen. Wurde die Körperschaft nicht aufgelöst, so fällt der Entscheid in ihre Kompetenz; wurde eine Unterhaltskörperschaft gegründet, so ist sie dafür zuständig.
-
-<sup>3</sup> Die Entscheide über die Zweckbestimmung und deren Änderung sind während dreissig Tagen öffentlich aufzulegen.
+###### Art. 96 …
 
 ###### Art. 97 Übernahme anderer Werke
 
@@ -831,9 +831,9 @@ beschliesst:
 
 <sup>4</sup> Die Rechte und ihre allfällige Schätzung werden zu gleicher Zeit wie der neue Zustand des Eigentums aufgelegt.
 
-###### Art. 113 Anpassung – der öffentlichen Fusswege
+###### Art. 113 Anpassung – der öffentlichen Durchgänge
 
-<sup>1</sup> Die Schätzungskommission passt ebenfalls die öffentlichen Fusswege gemäss Artikel 112 an.
+<sup>1</sup> Die Schätzungskommission passt ebenfalls die öffentlichen Durchgänge gemäss Artikel 112 an.
 
 ###### Art. 114 Inkulturnahme – Beschluss
 
@@ -898,7 +898,7 @@ beschliesst:
 - c) die Bonitierungsgrundsätze und -muster, die Detailbonitierungen und die Ansprüche jedes Eigentümers;
 - d) das generelle Wegnetz und die anderen gemeinschaftlichen Werke, deren Klassifizierung sowie ihre Hauptmerkmale;
 - e) die Abzüge;
-- f) der neue Zustand des Eigentums, der Dienstbarkeiten, der Grundlasten, der vorgemerkten persönlichen Rechte und der öffentlichen Fusswege sowie die Ausgleichszahlungen und ihre Anpassung an den Realwert;
+- f) der neue Zustand des Eigentums, der Dienstbarkeiten, der Grundlasten, der vorgemerkten persönlichen Rechte und der öffentlichen Durchgänge sowie die Ausgleichszahlungen und ihre Anpassung an den Realwert;
 - g) die vorübergehenden Werte;
 - h) der Übergangskataster, unter Vorbehalt der Ergänzungen, die in die Kompetenz des Grundbuchverwalters fallen;
 - i) der Vermarkungsplan;
@@ -1126,17 +1126,19 @@ beschliesst:
 
 ###### Art. 157 Rechtsstellung der Wege
 
-<sup>1</sup> Durch eine Körperschaft erstellte Alpwege, die nicht von den Gemeinden übernommen wurden, auf deren Gebiet sie liegen, gelten als Privatstrassen, die, gemäss Entscheid der Körperschaft und nach Anhören der Gemeinden, dem Gemeingebrauch zugewiesen wurden oder nicht.
+<sup>1</sup> Von einer Körperschaft erstellte Alpwege gelten als Privatstrassen.
 
-<sup>2</sup> Die Änderung dieser Zweckbestimmung wird durch die Körperschaft nach Anhören der Gemeinden beschlossen.
+<sup>1a</sup> Die Körperschaft kann von der Gemeinde verlangen, dass sie das Eigentum an einem Alpweg übernimmt.
 
-<sup>3</sup> Die Entscheide über die Zweckbestimmung oder deren Änderung sind während dreissig Tagen öffentlich aufzulegen.
+<sup>2</sup> …
+
+<sup>3</sup> …
 
 ###### Art. 158 Unterhalt der Wege – Grundsätze
 
 <sup>1</sup> Die durch die Gemeinden übernommenen Wege werden durch diese unterhalten, sobald die Übertragung vollzogen wurde.
 
-<sup>2</sup> Die Körperschaftswege werden, unabhängig davon, ob sie dem Gemeingebrauch zugewiesen wurden oder nicht, von der Körperschaft unterhalten. Die Gemeinden können dennoch den Unterhalt übernehmen und von den interessierten Eigentümern einen von der Schätzungskommission festgesetzten Beitrag verlangen.
+<sup>2</sup> Die Wege, die im Eigentum der Körperschaft bleiben, unabhängig davon, ob sie im Gemeingebrauch sind oder nicht, werden von der Körperschaft unterhalten. Die Gemeinden können dennoch den Unterhalt übernehmen und von den interessierten Eigentümern einen von der Schätzungskommission festgesetzten Beitrag verlangen.
 
 ###### Art. 159 Unterhalt der Wege – Besondere Fälle
 
@@ -1689,6 +1691,22 @@ BL/AGS 1990 f 241 / d 242
 | 05.11.2021 | Art. 208 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
 | 05.11.2021 | Art. 208 Abs. 2 | geändert | 01.01.2022 | 2021_144 |
 | 05.11.2021 | Art. 208 Abs. 3 | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 10 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 18a Abs. 2 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 18a Abs. 3 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 18a Abs. 4 | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 94a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 95 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 95 Abs. 2 | aufgehoben | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 96 | aufgehoben | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 113 | Titel geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 113 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 120 Abs. 1, f) | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 157 Abs. 1 | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 157 Abs. 1a | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 157 Abs. 2 | aufgehoben | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 157 Abs. 3 | aufgehoben | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 158 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1708,6 +1726,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 5 Abs. 3 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 6 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 13 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | geändert | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 14 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -1716,6 +1735,9 @@ BL/AGS 1990 f 241 / d 242
 | Art. 14 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 16 | geändert | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18a | eingefügt | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
+| Art. 18a Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 18a Abs. 3 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 18a Abs. 4 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 18b | eingefügt | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18b | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -1733,7 +1755,14 @@ BL/AGS 1990 f 241 / d 242
 | Art. 78 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 80 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 84 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 94a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 95 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 95 Abs. 2 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 96 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 113 | Titel geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 113 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 115 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 120 Abs. 1, f) | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 135 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 138 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 138 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
@@ -1749,6 +1778,11 @@ BL/AGS 1990 f 241 / d 242
 | Art. 152 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 152 Abs. 2 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 155 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
+| Art. 157 Abs. 1 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 157 Abs. 1a | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 157 Abs. 2 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 157 Abs. 3 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 158 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 160 | aufgehoben | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 161 | geändert | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 163 | geändert | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
