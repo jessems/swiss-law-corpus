@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221929/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2022)
+Vom 13. Dezember 2005 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
@@ -245,6 +245,11 @@ Eigenmietwert im Einzelfall nachweislich über 60 % des Marktmietwerts, so
 wird er auf schriftlich und begründetes Gesuch hin auf einen Wert von 60 % reduziert. Zum individuellen Nachweis sind Liegenschaften geeignet, welche
 nach Lage, Beschaffenheit (Baujahr, Wohnfläche, Kubatur und Gebäudeart)
 und Ausstattung vergleichbar sowie an Dritte vermietet sind.
+§ 1c *
+Brandlagerwert (§ 27ter Abs. 1bis StG)
+1
+Die Basellandschaftliche Gebäudeversicherung meldet der Steuerverwaltung
+sowie den Einwohnergemeinden den einfachen Brandlagerwert der obligatorisch versicherten Gebäude.
 § 2
 Unternutzungsabzug (§ 27ter StG)
 1
@@ -252,14 +257,7 @@ Ein Unternutzungsabzug kann nur für das am Wohnsitz dauernd selbst bewohnte Woh
 2
 Mit dem Unternutzungsabzug wird lediglich einer räumlichen, nicht aber einer
 zeitlichen Unternutzung Rechnung getragen.
-3
-Eine Liegenschaft gilt nur dann als erheblich untergenutzt, wenn 1 oder mehrere Zimmer während des ganzen Jahres weder als Schlaf-, Wohn-, Arbeits-,
-Bastel- noch als Gästezimmer oder auf andere Weise genutzt werden. Eine erhebliche Unternutzung kann dann entstehen, wenn eine alleinstehende, steuerpflichtige Person über mehr als 4 Zimmer oder ein Ehepaar bzw. 2 in eingetragener Partnerschaft lebende Personen ohne im gleichen Haushalt lebende
-Kinder über mehr als 5 Zimmer verfügen. Für halbe Räume gibt es keinen
-Abzug. Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen
-gewährt werden, die ungewollt über eine zu grosse Liegenschaft verfügen. *
-4
-... *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -268,6 +266,14 @@ GS 35.0784
 
 331.11
 
+Eine Liegenschaft gilt nur dann als erheblich untergenutzt, wenn 1 oder mehrere Zimmer während des ganzen Jahres weder als Schlaf-, Wohn-, Arbeits-,
+Bastel- noch als Gästezimmer oder auf andere Weise genutzt werden. Eine erhebliche Unternutzung kann dann entstehen, wenn eine alleinstehende, steuerpflichtige Person über mehr als 4 Zimmer oder ein Ehepaar bzw. 2 in eingetragener Partnerschaft lebende Personen ohne im gleichen Haushalt lebende
+Kinder über mehr als 5 Zimmer verfügen. Für halbe Räume gibt es keinen
+Abzug. Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen
+gewährt werden, die ungewollt über eine zu grosse Liegenschaft verfügen. *
+4
+... *
+5
 Der Unternutzungsabzug berechnet sich nach der Formel: Eigenmietwert des
 Gebäudes x Anzahl nicht genutzter Räume / Anzahl Zimmer (+ 1 [StWE] bzw.
 + 2 [EFH] Nebenräume)
@@ -275,7 +281,7 @@ Gebäudes x Anzahl nicht genutzter Räume / Anzahl Zimmer (+ 1 [StWE] bzw.
 Ein Unternutzungsabzug führt nicht zu einer Kürzung der abziehbaren
 Schuldzinsen. Für die Berechnung der Pauschale für die Unterhaltskosten wird
 vom reduzierten Eigenmietwert ausgegangen.
-5
+3
 
 § 3
 
@@ -295,11 +301,6 @@ würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steue
 Hin- und Rückfahrt über Mittag können aber höchstens die Kosten
 für auswärtige Verpflegung gemäss Bst. b (CHF 15 pro Tag, jedoch
 höchstens CHF 3'200 pro Jahr) geltend gemacht werden.
-4. * bei unentgeltlicher Benützung eines Geschäftsfahrzeugs für Fahrten
-zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke:
-Die steuerpflichtige Person kann anstelle der Abrechnung über die
-tatsächlichen Kosten der privaten Nutzung und des Fahrkostenabzugs nach § 29 Abs. 1 Bst. a des Steuergesetzes eine pauschale
-Fahrkostenberechnung vornehmen. In diesem Fall beträgt ihr Einkommen aus dieser Nutzung pro Monat pauschal 0,9 % des Kaufpreises des Fahrzeugs.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -308,14 +309,17 @@ GS 35.0784
 331.11
 
 4
+4. *
+
 b. *
 
 c.
 
-d. *
-
-e.
-
+bei unentgeltlicher Benützung eines Geschäftsfahrzeugs für Fahrten
+zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke:
+Die steuerpflichtige Person kann anstelle der Abrechnung über die
+tatsächlichen Kosten der privaten Nutzung und des Fahrkostenabzugs nach § 29 Abs. 1 Bst. a des Steuergesetzes eine pauschale
+Fahrkostenberechnung vornehmen. In diesem Fall beträgt ihr Einkommen aus dieser Nutzung pro Monat pauschal 0,9 % des Kaufpreises des Fahrzeugs.
 die Mehrkosten für auswärtige Verpflegung: CHF 15 für jede auswärtige
 Hauptmahlzeit (in der Regel nur für das Mittagessen), bei ständiger auswärtiger Verpflegung CHF 3'200 pro Jahr. Wird die Hauptmahlzeit durch
 den Arbeitgeber verbilligt (Kantine, Personalrestaurant, Kostenbeitrag in
@@ -346,6 +350,25 @@ CHF 10 zu stehen kommen.
 für die Mehrkosten der auswärtigen Unterkunft: ortsübliche Auslagen für ein Zimmer.
 3.
 für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+5
+d. *
+
+e.
+f.
+g.
+
+h.
+i.
+
+k.
+
 die Mehrkosten bei Schicht- oder Nachtarbeit: Für jeden ausgewiesenen
 Tag mit durchgehender, mindestens 8-stündiger Schicht- oder Nachtarbeit für die Mehrkosten gegenüber der normalen Verpflegung zu Hause
 CHF 15, bei ganzjähriger Schicht- oder Nachtarbeit CHF 3'200 pro Jahr.
@@ -354,30 +377,16 @@ eingenommen werden können. Der Abzug für Schicht- oder Nachtarbeit
 kann nicht zusätzlich zum Abzug für auswärtige Verpflegung (Bst. b) beansprucht werden.
 die Mehrkosten bei Schwerarbeit: Für den vermehrten Nahrungs- und
 Getränkeaufwand bei Schwerarbeit (Giesser, Teerarbeiter, Schwertransportarbeiter usw.) bis CHF 350.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-5
-
-331.11
-
-f.
-
 die Kosten für besondere Berufskleider (Überkleider, Berufsmäntel usw.),
 sofern diese Berufskleider nicht vom Arbeitgeber zur Verfügung gestellt
 werden.
-g.
 die Kosten für das private Arbeitszimmer: Steuerpflichtige, die einen wesentlichen Teil ihres Berufes ausserhalb des Arbeitsorts erledigen müssen, weil am Arbeitsort kein entsprechender Raum zur Verfügung steht,
 und die ein Zimmer ihrer Privatwohnung mit einem entsprechend ausgeschiedenen Arbeitsplatz regelmässig für diese Berufstätigkeit benützen,
 können die Kosten des privaten Arbeitszimmers in Abzug bringen. Der
 Abzug bemisst sich nach der Formel: Eigenmietwert beziehungsweise
 Mietzins / Anzahl Zimmer + 1
-h.
 Weiterbildungskosten und Kosten für Fachliteratur, soweit sie zur Erhaltung oder Sicherung der erreichten Stellung und für den Aufstieg im
 angestammten Beruf im normalen Rahmen notwendig sind.
-i.
 die für die Umschulung auf einen anderen Beruf notwendigen Kosten:
 Der Abzug von Umschulungskosten setzt grundsätzlich entweder eine
 abgeschlossene Erstausbildung in einem öffentlich anerkannten Beruf
@@ -388,14 +397,8 @@ Beeinträchtigung auf sich nehmen muss. Zu den abziehbaren Umschulungskosten geh
 können abgezogen werden, soweit sie nicht von Dritten (Arbeitgeber,
 Arbeitslosenversicherung, Invalidenversicherung) getragen werden oder
 durch Stipendien gedeckt sind.
-k.
 Auslagen für Behelfsmittel zur Behebung körperlicher Schäden, wie Prothesen, Hörapparate und dergleichen, mit Ausnahme der Brillen, soweit
 sie für die Berufsausübung erforderlich sind.
-l.
-die vom Steuerpflichtigen an seinen Berufsverband einbezahlten statutarischen Mitgliederbeiträge.
-2
-Die in Abs. 1 erwähnten Abzüge sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder im
-Nebenberuf ausgeübt wird. Kein Abzug ist zulässig für Kosten, die der Arbeitgeber übernommen hat.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -405,6 +408,13 @@ GS 35.0784
 
 331.11
 
+l.
+
+die vom Steuerpflichtigen an seinen Berufsverband einbezahlten statutarischen Mitgliederbeiträge.
+2
+Die in Abs. 1 erwähnten Abzüge sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder im
+Nebenberuf ausgeübt wird. Kein Abzug ist zulässig für Kosten, die der Arbeitgeber übernommen hat.
+3
 Für die mit einer Nebenerwerbstätigkeit verbundenen Berufskosten wird ein
 Pauschalabzug von 20 % der Nettoeinkünfte aus dieser Tätigkeit, mindestens
 CHF 800, gesamthaft aber höchstens CHF 2'400 pro Jahr gewährt. Belaufen
@@ -415,8 +425,6 @@ der Regel gesondert vergütet werden. *
 Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig, so kann er den Betrag von CHF 500 (Pauschalabzug für weitere
 Berufsauslagen) nur abziehen, sofern der unselbständige Erwerb höher ist als
 der selbständige.
-3
-
 § 4
 
 Steuerfreie Rücklagen für Forschung, Betriebsumstellungen
@@ -437,7 +445,6 @@ steuerbaren Geschäftseinkommens bzw. Reingewinns (ohne Bildung von Rücklagen u
 4
 Die Höhe der steuerfreien Rücklagen für Betriebsumstellungen und Betriebsumstrukturierungen richtet sich nach den vorgesehenen notwendigen Massnahmen sowie nach der Ertragslage. Rücklagen für ein bestimmtes Vorhaben
 dürfen während höchstens 5 Jahren gebildet werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -871,27 +878,27 @@ Gemeinden die Höchstsätze.
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
 Der Vergütungszins beträgt: *
-a. * für das Kalenderjahr 2019
+a. * für das Kalenderjahr 2020
 0,2 %;
 *
 b.
-für das Kalenderjahr 2020
+für das Kalenderjahr 2021
 0,2 %;
-c. * für das Kalenderjahr 2021
+c. * für das Kalenderjahr 2022
 0,2 %;
-d. * für das Kalenderjahr 2022
+d. * für das Kalenderjahr 2023
 0,2 %.
 2
 Der Verzugszins beträgt: *
-a. * für das Kalenderjahr 2019
+a. * für das Kalenderjahr 2020
 6,0 %;
 *
 b.
-für das Kalenderjahr 2020
-6,0 %;
-c. * für das Kalenderjahr 2021
+für das Kalenderjahr 2021
 5,0 %;
-d. * für das Kalenderjahr 2022
+c. * für das Kalenderjahr 2022
+5,0 %;
+d. * für das Kalenderjahr 2023
 5,0 %.
 3
 Die Berechnung der Zinsen gemäss den Abs. 1 und 2 wird auf der Basis eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
@@ -1521,6 +1528,96 @@ geändert
 
 GS 2021.105
 
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 1, lit. a.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 1, lit. c.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 1, lit. d.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 2, lit. a.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 2, lit. b.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 2, lit. c.
+
+geändert
+
+GS 2022.099
+
+06.12.2022
+
+01.01.2023
+
+§ 19 Abs. 2, lit. d.
+
+geändert
+
+GS 2022.099
+
+10.01.2023
+
+01.01.2023
+
+§ 1c
+
+eingefügt
+
+GS 2023.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1579,6 +1676,16 @@ GS 2018.074
 eingefügt
 
 GS 2018.074
+
+§ 1c
+
+10.01.2023
+
+01.01.2023
+
+eingefügt
+
+GS 2023.003
 
 § 2 Abs. 3
 
@@ -1880,6 +1987,16 @@ geändert
 
 GS 2021.105
 
+§ 19 Abs. 1, lit. a.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
+
 § 19 Abs. 1, lit. b.
 
 11.12.2018
@@ -1891,26 +2008,6 @@ eingefügt
 GS 2018.081
 
 § 19 Abs. 1, lit. b.
-
-30.11.2021
-
-01.01.2022
-
-geändert
-
-GS 2021.105
-
-§ 19 Abs. 1, lit. c.
-
-03.12.2019
-
-01.01.2020
-
-eingefügt
-
-GS 2019.070
-
-§ 19 Abs. 1, lit. c.
 
 30.11.2021
 
@@ -1937,6 +2034,46 @@ Wirkung
 
 Publiziert mit
 
+§ 19 Abs. 1, lit. b.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
+
+§ 19 Abs. 1, lit. c.
+
+03.12.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.070
+
+§ 19 Abs. 1, lit. c.
+
+30.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.105
+
+§ 19 Abs. 1, lit. c.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
+
 § 19 Abs. 1, lit. d.
 
 24.11.2020
@@ -1956,6 +2093,16 @@ GS 2020.095
 geändert
 
 GS 2021.105
+
+§ 19 Abs. 1, lit. d.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
 
 § 19 Abs. 2
 
@@ -2027,6 +2174,16 @@ geändert
 
 GS 2021.105
 
+§ 19 Abs. 2, lit. a.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
+
 § 19 Abs. 2, lit. b.
 
 11.12.2018
@@ -2046,6 +2203,16 @@ GS 2018.081
 geändert
 
 GS 2021.105
+
+§ 19 Abs. 2, lit. b.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
 
 § 19 Abs. 2, lit. c.
 
@@ -2067,6 +2234,16 @@ geändert
 
 GS 2021.105
 
+§ 19 Abs. 2, lit. c.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
+
 § 19 Abs. 2, lit. d.
 
 24.11.2020
@@ -2086,6 +2263,16 @@ GS 2020.095
 geändert
 
 GS 2021.105
+
+§ 19 Abs. 2, lit. d.
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.099
 
 § 19 Abs. 3
 
