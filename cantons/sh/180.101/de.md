@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.101"
 title: "Verordnung über die Entlöhnung des Staatspersonals"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181058/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32119"
 format: "pdf"
 ---
@@ -34,10 +34,10 @@ Kanton.
 2
 Sie regelt die Entlöhnung und weitere finanzielle Massnahmen und
 Leistungen.
-3
-Der Regierungsrat kann ergänzende oder ausführende Richtlinien
+3 Der Regierungsrat kann ergänzende oder ausführende Richtlinien
 erlassen.
-4 Vorbehalten bleiben besondere Regelungen.
+4
+Vorbehalten bleiben besondere Regelungen.
 
 2. Abschnitt:
 
@@ -60,13 +60,13 @@ Schaffhauser Rechtsbuch 1997
 180.101
 
 Lohnverordnung
-
 tretungen der Personalverbände in der Personalkommission vorgeschlagen. Der Regierungsrat kann dem Bewertungsteam weitere
 Aufgaben erteilen.
 3 Die Schlüsselfunktionen werden grundsätzlich durch Mitglieder des
 Bewertungsteams (Personaldienste sowie der betroffene Fachbereich und Personalverband) bewertet. Zusätzlich kann die Departementssekretärin oder der Departementssekretär bzw. die Staatsschreiberin oder der Staatsschreiber oder die Präsidentin oder der
 Präsident des Obergerichtes beratend teilnehmen.
-4 Die weiteren Funktionen werden grundsätzlich durch die im Bewertungsteam vertretenen Personaldienste bewertet und haben sich
+4
+Die weiteren Funktionen werden grundsätzlich durch die im Bewertungsteam vertretenen Personaldienste bewertet und haben sich
 nach den Anker- und Schlüsselfunktionen auszurichten. Für Informationen über die Funktionen werden Vorgesetzte beigezogen. Der
 Regierungsrat kann Funktionen einer bewerteten Funktion zuordnen.
 5 Bei Bedarf können weitere Personen für die Bewertung sowie für
@@ -76,15 +76,17 @@ Schaffhausen erfolgen. Der Regierungsrat und der Stadtrat ordnen
 die Zusammenarbeit durch Vereinbarungen oder gleichlautende Beschlüsse. Sie orientieren sich gegenseitig über alle Begebenhei-ten,
 welche die Ausübung ihrer Pflichten bei der Funktionsbewertung betreffen können, und koordinieren die zu treffenden Massnahmen.
 § 3
+
 Zuordnung
 
-1 Der Funktionswert ergibt sich aus der Summe der Einzelbewertungen.
+Der Funktionswert ergibt sich aus der Summe der Einzelbewertungen.
 2 Die im Bewertungsteam vertretenen Personaldienste ordnen jede
 Stelle einer Funktion und auf Grund des Funktionswertes einem
 Lohnband zu.
 3 Ändern sich die Aufgaben einer Stelle unbefristet und wesentlich,
 ist die Zuordnung zu einer Funktion zu überprüfen und nötigenfalls
 anzupassen.
+1
 
 § 4
 Genehmigung
@@ -92,8 +94,7 @@ und Änderung
 
 2
 
-1
-Die Lohnbandzuteilungen der Anker- und Schlüsselfunktionen sind
+1 Die Lohnbandzuteilungen der Anker- und Schlüsselfunktionen sind
 dem Regierungsrat zur Genehmigung vorzulegen. Die Lohnbandzuteilung der weiteren Funktionen erfolgt durch die im Bewertungsteam vertretenen Personaldienste, sofern sich der Regierungsrat
 nicht die Genehmigung der Lohnbandzuteilung einzelner weiterer
 Funktionen vorbehält. Die im Bewertungsteam vertretenen Personaldienste können dem Regierungsrat über das zuständige
@@ -103,16 +104,17 @@ Schaffhauser Rechtsbuch 1997
 180.101
 
 Lohnverordnung
-
 Departement von sich aus weitere Funktionen zur Genehmigung unterbreiten.
-2 Die im Bewertungsteam vertretenen Personaldienste überprüfen
+2
+Die im Bewertungsteam vertretenen Personaldienste überprüfen
 aus eigener Beurteilung oder auf Antrag von Dienststellen, ob
 Gründe für Änderungen an Bewertungen vorliegen. Sie leiten nötigenfalls das Verfahren nach § 2 ein.
 3 Ein Funktionswert wird angepasst, wenn der zu Grunde liegende
 Bewertungskatalog angepasst werden muss oder wenn Anforderungen oder Belastungen an eine Funktion sich so wesentlich geändert
 haben, dass eine Funktion auf Grund des neuen Funktions-wertes
 einem anderen Lohnband zugeordnet werden muss.
-4 Allfällige Anpassungen erfolgen jeweils auf Beginn des nächsten
+4
+Allfällige Anpassungen erfolgen jeweils auf Beginn des nächsten
 Kalenderjahres. Für neue Funktionen ist der Zeitpunkt des Stellenantrittes bzw. der Übernahme massgebend. Ändern sich Ausbildungswege, so erfolgen allfällige Anpassungen von Funktionswerten frühestens auf den Zeitpunkt, in dem mehr als die Hälfte der Personen mit der betreffenden Funktion über die neue Ausbildung verfügt, und nur noch Personen mit der neuen Ausbildung angestellt
 werden können.
 
@@ -121,41 +123,47 @@ werden können.
 Lohnsystem und Entlöhnung
 
 § 5
-1 Der Regierungsrat legt die Lohnbänder fest.
 Funktionslohn
+Der Regierungsrat legt die Lohnbänder fest.
 und Lohnband
-2 Das Lohnbandminimum entspricht dem Funktionslohn, also dem
+Das Lohnbandminimum entspricht dem Funktionslohn, also dem
 jährlichen Grundeinkommen unabhängig von Leistung und Erfahrung.
-3 Das Lohnbandmaximum entspricht zusätzlichen 55.6 Prozent des
+3
+Das Lohnbandmaximum entspricht zusätzlichen 53.2 Prozent des
 Funktionslohnes. 8)
 4 Die Lohnbänder werden in Bandpositionen unterteilt.
 5 Das Lohnband bildet den Rahmen für die individuelle leistungsgerechte Lohnentwicklung nach Massgabe der Lohnentwicklungsmatrix.
 6 Der Regierungsrat legt die Lohnentwicklungsmatrix fest. Diese berücksichtigt das Alter, das Lohnbandminimum und die Gesamtbeurteilung aus dem Personalgespräch. 3)
-§ 6
 1
+2
+
+§ 6
 Soweit nicht der Regierungsrat zuständig ist, legt die Anstellungs- Lohnfindung bei
 behörde den Anfangslohn im Einvernehmen mit dem zuständigen Neuanstellungen
 Personaldienst fest.
 
+1
+
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2023
 
 3
 
 180.101
 
 Lohnverordnung
-
 2 Für den Bereich der Rechtspflege legt der Regierungsrat den Anfangslohn fest für Mitarbeiterinnen und Mitarbeiter der Lohnbänder
 10 bis 17 sowie von Personen, die keinem Lohnband zugeordnet
 sind, aber eine vergleichbare Tätigkeit ausüben. Im Übrigen erfolgt
 die Lohnfindung durch die Anstellungsbehörde im Einvernehmen mit
 dem Personalamt.
-3 Der Anfangslohn hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden der interne Vergleich und die Lage auf
+3
+Der Anfangslohn hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden der interne Vergleich und die Lage auf
 dem Arbeitsmarkt berücksichtigt. Für homogene Berufsgruppen
 kann das zuständige Departement Richtlinien erlassen.
-4 Der Anfangslohn kann unter dem für eine Funktion vorgesehenen
+4
+Der Anfangslohn kann unter dem für eine Funktion vorgesehenen
 Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden. Der Lohn kann in diesem Fall schrittweise angehoben
 werden.
 5 Für die Einarbeitungszeit, längstens zwei Jahre, kann ein fester
@@ -170,21 +178,20 @@ Lohnfestsetzung und
 Der Jahresgrundlohn wird in 13 Raten ausbezahlt, zwei davon im
 Monat Dezember. … 2)
 2 Die Gewährung individueller Lohnerhöhungen sowie Lohnkürzungen sind vom Ergebnis der Leistungsbeurteilung sowie der Bandposition und deren Steigung abhängig. Der Regierungsrat erlässt Weisungen. 3)
-3 Die Lohnvorschläge werden auf Grund der Lohnentwicklungsmatrix
+3
+Die Lohnvorschläge werden auf Grund der Lohnentwicklungsmatrix
 unter Berücksichtigung der Budgetvorgaben innerhalb der vom Regierungsrat bestimmten Abrechnungskreise rechnerisch ermittelt. In
 begründeten Fällen kann die Dienststelle im Einvernehmen mit dem
 zuständigen Personaldienst von den berechneten Lohnvorschlägen
 abweichen. Dabei ist die der betreffenden Dienststelle zur Verfügung
 stehende Lohnsumme einzuhalten.
-4
-Erfolgt der Eintritt einer Mitarbeiterin oder eines Mitarbeiters oder
+4 Erfolgt der Eintritt einer Mitarbeiterin oder eines Mitarbeiters oder
 die Festlegung eines neuen Lohnes in der zweiten Jahreshälfte, so
 tritt die erste ordentliche, individuelle Lohnanpassung in der Regel
 auf Beginn des übernächsten Kalenderjahres ein.
 5 Auf eine Lohnerhöhung kann verzichtet werden, wenn die Abwesenheit einer Mitarbeiterin oder eines Mitarbeiters vom Arbeitsplatz
 sechs Monate übersteigt oder wenn aus anderen Gründen eine Leistungsbeurteilung nicht sinnvoll ist.
-6
-Während der Kündigungsfrist und, soweit nichts anderes geregelt
+6 Während der Kündigungsfrist und, soweit nichts anderes geregelt
 oder vereinbart ist, im befristetem Arbeitsverhältnis wird keine Lohnerhöhung gewährt. Ausgenommen sind Kündigungen im Hinblick auf
 den Übertritt in den Ruhestand.
 1
@@ -194,10 +201,10 @@ Schaffhauser Rechtsbuch 1997
 180.101
 
 Lohnverordnung
-
 7 Über die Lohnänderungen wird jährlich in geeigneter Form Bericht
 erstattet.
-8 Die zuständigen Personaldienste begleiten die Jahreslohnrunde
+8
+Die zuständigen Personaldienste begleiten die Jahreslohnrunde
 administrativ. Sie sorgen für die notwendigen Führungsinformationen.
 
 § 8
@@ -233,8 +240,7 @@ eine angemessene Zulage in Prozenten des Grundlohnes beschliessen.
 1
 
 § 11
-1
-Einmalige Leistungen oder besondere Belastungen können spe- Prämien
+1 Einmalige Leistungen oder besondere Belastungen können spe- Prämien
 ziell belohnt werden, insbesondere durch Ausrichtung von Spon-
 
 Schaffhauser Rechtsbuch 1997
@@ -246,24 +252,27 @@ Schaffhauser Rechtsbuch 1997
 180.101
 
 Lohnverordnung
-
 tanprämien, Einzel- oder Gruppenprämien oder Gewährung von zusätzlichen freien Tagen.
-2 Mitarbeiterinnen und Mitarbeitern im Lohnmaximum kann eine Anerkennungsprämie entrichtet werden, wenn ihre Gesamtbeurteilung
+2
+Mitarbeiterinnen und Mitarbeitern im Lohnmaximum kann eine Anerkennungsprämie entrichtet werden, wenn ihre Gesamtbeurteilung
 sehr gut ist.
-3 Der Regierungsrat beantragt dem Kantonsrat mit dem Voranschlag
+3
+Der Regierungsrat beantragt dem Kantonsrat mit dem Voranschlag
 die für Prämien zur Verfügung stehenden Mittel. Er beschliesst über
 die Zuteilung der Mittel und die Grundsätze der Verteilung.
 4 Die Gerichte, die Anstalten und Betriebe sowie das Erziehungsdepartement für die Schulen entscheiden im Rahmen der zur Verfügung stehenden Mittel in eigener Kompetenz über die Gewährung
 von Prämien.
 5 Auf die Ausrichtung von Prämien besteht kein Anspruch.
-6 Über die Gewährung von Prämien wird jährlich in geeigneter Form
+6
+Über die Gewährung von Prämien wird jährlich in geeigneter Form
 Bericht erstattet.
 § 12
+
 Jubiläumsgabe
 
 6
 
-1 Mitarbeiterinnen und Mitarbeiter erhalten nach 15 beim Kanton geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 2'000.-- (Vollpensum), nach 25 und nach 40 Dienstjahren eine Jubiläumsgabe in der
+Mitarbeiterinnen und Mitarbeiter erhalten nach 15 beim Kanton geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 2'000.-- (Vollpensum), nach 25 und nach 40 Dienstjahren eine Jubiläumsgabe in der
 Höhe eines Zwölftels des Jahresbruttolohnes. 6)
 2
 Für den Jubiläumstag wird ein freier Arbeitstag gewährt. Er soll
@@ -278,10 +287,12 @@ wird die nebenamtliche Tätigkeit.
 5
 Die Jubiläumsgabe kann, sofern es der Dienstbetrieb zulässt, in
 Form von zusätzlichen freien Tagen, längstens 22 Arbeitstagen, bezogen werden. 6)
-6 Über Gesuche um volle oder teilweise Umwandlung der Jubiläumsgabe in zusätzliche freie Tage entscheidet die vorgesetzte Stelle.
+6
+Über Gesuche um volle oder teilweise Umwandlung der Jubiläumsgabe in zusätzliche freie Tage entscheidet die vorgesetzte Stelle.
 Die Personaldienste sind über den Entscheid zu informieren. 6)
 7
 … 7)
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -315,7 +326,8 @@ die Entwicklung der Teuerung einzubeziehen.
 1
 
 § 15
-1 Die Entschädigungen für Stellvertretungen, die nicht anderweitig Stellvertretungen
+1
+Die Entschädigungen für Stellvertretungen, die nicht anderweitig Stellvertretungen
 festgelegt sind, werden vom Regierungsrat festgesetzt.
 2 Die durch Ämterkumulation verursachten Stellvertretungskosten
 sind von den Amtsinhaberinnen und Amtsinhabern selbst zu tragen.
@@ -339,7 +351,6 @@ Schaffhauser Rechtsbuch 1997
 180.101
 
 Lohnverordnung
-
 §
 
 10 Abs. 1 und Abs. 2 lit. a
@@ -371,8 +382,7 @@ keine längere Frist bis höchstens 30 Tage vereinbart worden ist.
 Wird die Probezeit verlängert, beträgt die Kündigungsfrist während
 der Verlängerung 30 Tage. Die Kündigungsfrist beträgt auch 30
 Tage, wenn bei der Übernahme einer anderen Funktion eine Probezeit vereinbart wird.
-2
-Nach Ablauf der Probezeit kann das Arbeitsverhältnis unter Einhaltung der folgenden Fristen gekündigt werden
+2 Nach Ablauf der Probezeit kann das Arbeitsverhältnis unter Einhaltung der folgenden Fristen gekündigt werden
 a) bei Mitarbeiterinnen und Mitarbeitern in den Lohnbändern 1 bis
 11 und Personen, die keinem Lohnband zugeordnet sind, im
 ersten Dienstjahr zwei Monate, ab dem zweiten Jahr drei Monate; im Arbeitsvertrag kann eine längere Frist bis höchstens
@@ -396,7 +406,6 @@ der Mitarbeiter folgende Personen hinterlässt
 Schaffhauser Rechtsbuch 1997
 
 Lohnverordnung
-
 §
 
 180.101
@@ -420,6 +429,7 @@ dem zuständigen Personaldienst erteilt.
 
 Die wöchentliche Normalarbeitszeit der vollamtlichen Mitarbeiterinnen und Mitarbeiter beträgt 42 Stunden. Soweit es der Dienstbetrieb zulässt, kann täglich eine bezahlte Pause von maximal 15
 Minuten im Arbeitsumfeld erfolgen.
+
 1
 
 §
@@ -461,7 +471,6 @@ Schaffhauser Rechtsbuch 1997
 180.101
 
 Lohnverordnung
-
 2 Der bezahlte Schwangerschafts- bzw. Mutterschaftsurlaub beginnt in der Regel zwei Wochen vor dem errechneten Tag der Niederkunft. Die Vorgesetzte oder der Vorgesetzte kann der Mitarbeiterin ausnahmsweise gestatten, bis längstens zur Niederkunft zu
 arbeiten. Die Krankenanstalten und das Erziehungsdepartement
 für Lehrpersonen legen den Beginn des bezahlten Schwangerschafts- bzw. Mutterschaftsurlaubes in eigener Kompetenz fest.
@@ -484,7 +493,7 @@ Lohnstruktur
 
 10
 
-1 Der Regierungsrat genehmigt die Lohnbandzuteilungen aller in die
+Der Regierungsrat genehmigt die Lohnbandzuteilungen aller in die
 neue Lohnstruktur zu überführenden Funktionen.
 2 Gestützt darauf nimmt der zuständige Personaldienst in Absprache
 mit den Vorgesetzten die individuelle Einreihung (Lohnband, Lohn,
@@ -494,8 +503,7 @@ Einreihung durch schriftliche Mitteilung bekannt. Die Mitteilung enthält einen 
 3
 Die Einreihung in die neuen Lohnbänder erfolgt auf der Basis des
 aktuellen Lohns. Der Regierungsrat legt die Einzelheiten fest, insbesondere den Einbau einer allfälligen Treueprämie sowie die Entschädigungen und Zulagen, welche in den für die Überführung massgebenden Lohn einzurechnen sind.
-4
-Mitarbeiterinnen und Mitarbeiter, deren Lohn unter dem Minimum
+4 Mitarbeiterinnen und Mitarbeiter, deren Lohn unter dem Minimum
 des neu vorgesehenen Lohnbands liegt, werden bei der Einreihung
 auf das entsprechende Lohnbandminimum angehoben. Mitarbeiterinnen und Mitarbeiter von aufholenden Funktionen, deren Lohn sich
 bereits in den unteren Bandpositionen bis zur oberen Grenze der
@@ -503,6 +511,7 @@ mittleren Bandposition befindet, werden abgestuft angehoben. Der
 Regierungsrat legt die Einzelheiten fest.
 5 Mitarbeiterinnen und Mitarbeiter, deren Lohn über dem Maximum
 des neu vorgesehenen Lohnbands liegt, erhalten so lange keine
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -514,19 +523,24 @@ generellen und individuellen Lohnerhöhungen, bis ihr Lohn innerhalb
 des Lohnbands liegt. Ist dies nach drei Jahren nicht der Fall, wird der
 Lohn auf das Maximum des neuen Lohnbands festgesetzt.
 § 18
-1 Diese Verordnung tritt am 1. November 2005 in Kraft.
 In-Kraft-Treten
-2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
-3 Sie löst in Anwendung von Art. 45 in Verbindung mit Art. 47 Abs. 2
+Diese Verordnung tritt am 1. November 2005 in Kraft.
+Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
+3
+Sie löst in Anwendung von Art. 45 in Verbindung mit Art. 47 Abs. 2
 des Personalgesetzes das Dekret über die Besoldungen, die Zulagen und die Ferienregelung der dem Personalgesetz unterstellten
 Arbeitnehmer des Kantons (Besoldungsdekret) vom 25. Januar
 1971 ab.
 4 § 52 Abs. 3 Satz 2 der Personalverordnung vom 14. Dezember
 2004 wird aufgehoben.
-5 Diese Verordnung ist im Amtsblatt zu veröffentlichen 1) und in die
+5
+Diese Verordnung ist im Amtsblatt zu veröffentlichen 1) und in die
 kantonale Gesetzessammlung aufzunehmen.
+1
+2
 
 Fussnoten:
+
 1) Amtsblatt 2005, S. 1259.
 2) Satz 2 aufgehoben gemäss § 86 Abs. 3 der Verordnung über die Kantonale Pensionskasse Schaffhausen.
 3) Fassung gemäss RRB vom 19. Oktober 2010, in Kraft getreten am
@@ -539,10 +553,11 @@ bis 31. Dezember anfallende Gaben sind nach der bisherigen Regelung weiterhin in
 1. Januar 2019 (Amtsblatt 2018, S. 2025). Er gilt für Dienstjubiläen ab
 dem 1. Januar 2019. Bereits früher in freie Tage umgewandelte oder
 bis 31. Dezember anfallende Gaben sind nach der bisherigen Regelung weiterhin in Zeitform zu beziehen, soweit nichts anderes vorgeschrieben ist.
-8) Fassung gemäss RRB vom 7. Januar 2020, in Kraft getreten am 1. Januar 2020 (Amtsblatt 2020, S. 52).
+8) Fassung gemäss RRB vom 10. Januar 2023, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2023, S. 35).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2023
 
 11
