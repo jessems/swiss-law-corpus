@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Legge federale del 25 settembre 2015 sul trasporto di merci da parte di imprese ferroviarie e di navigazione (Legge sul trasporto di merci, LTM)"
 short: "LTM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-328-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-328-20230101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sul trasporto di merci da parte di imprese ferroviarie<br>e 
 
 (Legge sul trasporto di merci, LTM)
 
-del 25 settembre 2015 (Stato 1° gennaio 2022)
+del 25 settembre 2015 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -131,16 +131,7 @@ La responsabilità extracontrattuale delle imprese è retta dagli articoli 40*b*
 
 <sup>2</sup> La Confederazione può promuovere le nuove offerte del trasporto di merci per ferrovia fintanto che le stesse non possano essere prestate in modo finanziariamente autonomo, ma al massimo per tre anni.
 
-###### Art. 9a[^10] Contributi per mitigare le ripercussioni della crisi della COVID-19
-
-<sup>1</sup> ...[^11]
-
-<sup>2</sup>
-
-Gli aiuti finanziari della Confederazione sono versati soltanto se:
-
-- a.[^12] ...
-- b.[^13] l’impresa non distribuisce dividendi per gli esercizi 2020, 2021 e 2022.
+###### Art. 9a[^10]
 
 ###### Art. 10 Innovazioni tecniche
 
@@ -150,7 +141,7 @@ La Confederazione può promuovere gli investimenti in innovazioni tecniche nel s
 
 ###### Art. 11
 
-<sup>1</sup> La costruzione e la modifica di impianti di trasbordo TC di importanza nazionale sotto il profilo della politica dei trasporti sono rette dalla Lferr[^14].
+<sup>1</sup> La costruzione e la modifica di impianti di trasbordo TC di importanza nazionale sotto il profilo della politica dei trasporti sono rette dalla Lferr[^11].
 
 <sup>2</sup> La Confederazione designa nella concezione di cui all’articolo 3 gli impianti di trasbordo TC di importanza nazionale sotto il profilo della politica dei trasporti.
 
@@ -166,7 +157,7 @@ Mediante misure di pianificazione del territorio, i Cantoni e i Comuni provvedon
 
 <sup>2</sup> Prima di decidere, l’autorità cui compete il rilascio della licenza di costruzione (autorità direttiva) sottopone la domanda all’Ufficio federale dei trasporti (UFT) affinché verifichi il rispetto delle disposizioni del diritto ferroviario.
 
-<sup>3</sup> L’UFT chiede al gestore dell’infrastruttura un parere sotto il profilo del diritto ferroviario. Sulla base di quest’ultimo esprime il proprio parere; in esso precisa anche se occorra un’autorizzazione d’esercizio secondo l’articolo 18*w* Lferr[^15].
+<sup>3</sup> L’UFT chiede al gestore dell’infrastruttura un parere sotto il profilo del diritto ferroviario. Sulla base di quest’ultimo esprime il proprio parere; in esso precisa anche se occorra un’autorizzazione d’esercizio secondo l’articolo 18*w* Lferr[^12].
 
 <sup>4</sup> Il parere dell’UFT è vincolante per l’autorità direttiva.
 
@@ -240,7 +231,7 @@ Il gestore dell’infrastruttura può adattare o smantellare i dispositivi di ra
 
 <sup>1</sup> Il contratto d’utilizzazione di veicoli disciplina l’uso di veicoli ferroviari per l’esecuzione di trasporti secondo la presente legge.
 
-<sup>2</sup> Al contratto d’utilizzazione di veicoli nel traffico nazionale e internazionale si applica l’appendice D (Regole uniformi concernenti i contratti d’utilizzazione di veicoli nel traffico internazionale ferroviario – CUV) della Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999[^16] (COTIF).
+<sup>2</sup> Al contratto d’utilizzazione di veicoli nel traffico nazionale e internazionale si applica l’appendice D (Regole uniformi concernenti i contratti d’utilizzazione di veicoli nel traffico internazionale ferroviario – CUV) della Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999[^13] (COTIF).
 
 <sup>3</sup> Il Consiglio federale può prevedere deroghe per il traffico interno.
 
@@ -250,7 +241,7 @@ Il gestore dell’infrastruttura può adattare o smantellare i dispositivi di ra
 
 <sup>2</sup> Il contratto di trasporto non richiede per la sua validità forma speciale.
 
-<sup>3</sup> Per il resto, al contratto di trasporto nel traffico nazionale e internazionale si applica l’appendice B (Regole uniformi concernenti il contratto di trasporto internazionale per ferrovia delle merci – CIM) della COTIF[^17].
+<sup>3</sup> Per il resto, al contratto di trasporto nel traffico nazionale e internazionale si applica l’appendice B (Regole uniformi concernenti il contratto di trasporto internazionale per ferrovia delle merci – CIM) della COTIF[^14].
 
 <sup>4</sup> Il Consiglio federale può prevedere deroghe per il traffico interno.
 
@@ -273,7 +264,7 @@ Il gestore dell’infrastruttura può adattare o smantellare i dispositivi di ra
 L’UFT giudica le controversie riguardanti:
 
 - a. l’obbligo di concedere il raccordo (art. 15) e le condizioni imposte al raccordato;
-- b. l’applicazione della Lferr[^18], in particolare per quanto concerne la costruzione e l’esercizio dei binari di raccordo, nonché il loro incrocio con strade e altri impianti e i veicoli;
+- b. l’applicazione della Lferr[^15], in particolare per quanto concerne la costruzione e l’esercizio dei binari di raccordo, nonché il loro incrocio con strade e altri impianti e i veicoli;
 - c. i requisiti di sicurezza per la costruzione, l’esercizio, la manutenzione e il rinnovo dei binari di raccordo.
 
 <sup>2</sup> La procedura dinanzi all’UFT è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
@@ -322,7 +313,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>3</sup> L’articolo 9 ha effetto sino al 31 dicembre 2027.
 
-Data dell’entrata in vigore: 1° luglio 2016[^19]
+Data dell’entrata in vigore: 1° luglio 2016[^16]
 
 Allegato
 
@@ -334,14 +325,14 @@ I
 
 Sono abrogate:
 
-- 1. la legge del 19 dicembre 2008[^20] sul trasporto di merci;
-- 2. la legge federale del 5 ottobre 1990[^21] sui binari di raccordo ferroviario.
+- 1. la legge del 19 dicembre 2008[^17] sul trasporto di merci;
+- 2. la legge federale del 5 ottobre 1990[^18] sui binari di raccordo ferroviario.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^22]
+...[^19]
 
 [^1]: RS 101
 [^2]: FF 2014 3253
@@ -352,16 +343,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^7]: RS 510.10
 [^8]: RS 742.101
 [^9]: Nuova espr. giusta l’all. n. 7 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
-[^10]: Introdotto dal n. I 3 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19, in vigore dal 26 set. 2020 (RU 2020 3825; FF 2020 5907).
-[^11]: In vigore fino al 31 dic. 2021 (RU 2020 3825; FF 2020 5907).
-[^12]: In vigore fino al 31 dic. 2021 (RU 2020 3825; FF 2020 5907).
-[^13]: Nuovo testo giusta il n. II della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19), in vigore dal 1° gen. 2022 al 31 dic. 2022 (RU 2021 877; FF 2021 2614).
-[^14]: RS 742.101
+[^10]: Introdotto dal n. I 3 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19, in vigore dal 26 set. 2020 al 31 dic. 2021 (RU 2020 3825; FF 2020 5907), cpv. 2 lett. b in vigore dal 1° gen. 2022 al 31 dic. 2022 giusta il n. II della LF del 17 dic. 2021 (Proroga del sostegno ai trasporti pubblici nella crisi della COVID-19 (RU 2021 877; FF 2021 2614).
+[^11]: RS 742.101
+[^12]: RS 742.101
+[^13]: RS 0.742.403.12
+[^14]: RS 0.742.403.12
 [^15]: RS 742.101
-[^16]: RS 0.742.403.12
-[^17]: RS 0.742.403.12
-[^18]: RS 742.101
-[^19]: DCF del 25 mag. 2016.
-[^20]: [RU 2009 5597 n. II 23, 6019; 2012 5619 n. I 5; 2013 1603 art. unico cpv. 1 lett. a]
-[^21]: [RU 1992 565; 1995 3517 n. I 13; 2000 2355 all. n. 19; 2006 2197 all. n. 76; 2007 5779 n. II 20; 2009 5597 n. II 16, 5973 n. I 2]
-[^22]: Le mod. possono essere consultate alla RU 2016 1845.
+[^16]: DCF del 25 mag. 2016.
+[^17]: [RU 2009 5597 n. II 23, 6019; 2012 5619 n. I 5; 2013 1603 art. unico cpv. 1 lett. a]
+[^18]: [RU 1992 565; 1995 3517 n. I 13; 2000 2355 all. n. 19; 2006 2197 all. n. 76; 2007 5779 n. II 20; 2009 5597 n. II 16, 5973 n. I 2]
+[^19]: Le mod. possono essere consultate alla RU 2016 1845.

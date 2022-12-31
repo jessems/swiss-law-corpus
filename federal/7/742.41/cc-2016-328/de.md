@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Bundesgesetz vom 25. September 2015 über den Gütertransport durch Bahn- und Schifffahrtsunternehmen (Gütertransportgesetz, GüTG)"
 short: "GüTG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-328-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-328-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Gütertransport durch Bahn- und <br>Schifffahrtsuntern
 
 (Gütertransportgesetz, GüTG)
 
-vom 25. September 2015 (Stand am 1. Januar 2022)
+vom 25. September 2015 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -131,16 +131,7 @@ Für die ausservertragliche Haftung der Unternehmen gelten die Artikel 40*b*–4
 
 <sup>2</sup> Der Bund kann neue Angebote des Gütertransports auf der Schiene fördern, bis sie eigenwirtschaftlich erbracht werden können, längstens jedoch während drei Jahren.
 
-###### Art. 9a[^10] Beiträge zur Milderung der Auswirkungen der Covid-19-Krise
-
-<sup>1</sup> …[^11]
-
-<sup>2</sup>
-
-Finanzhilfen des Bundes setzen voraus, dass:
-
-- a.[^12] …
-- b.[^13] das Unternehmen für die Geschäftsjahre 2020, 2021 und 2022 keine Dividenden ausschüttet.
+###### Art. 9a[^10]
 
 ###### Art. 10 Technische Neuerungen
 
@@ -150,7 +141,7 @@ Der Bund kann Investitionen in technische Neuerungen im Gütertransport auf der 
 
 ###### Art. 11
 
-<sup>1</sup> Der Bau und die Änderung von KV-Umschlagsanlagen von nationaler verkehrspolitischer Bedeutung richten sich nach dem EBG[^14].
+<sup>1</sup> Der Bau und die Änderung von KV-Umschlagsanlagen von nationaler verkehrspolitischer Bedeutung richten sich nach dem EBG[^11].
 
 <sup>2</sup> Der Bund legt im Konzept nach Artikel 3 die KV-Umschlagsanlagen von nationaler verkehrspolitischer Bedeutung fest.
 
@@ -166,7 +157,7 @@ Kantone und Gemeinden sorgen mit Massnahmen der Raumplanung dafür, dass die Ind
 
 <sup>2</sup> Die für die Erteilung der Baubewilligung zuständige Behörde (Leitbehörde) unterbreitet vor ihrem Entscheid das Gesuch dem Bundesamt für Verkehr (BAV) zur Prüfung, ob die eisenbahnrechtlichen Bestimmungen eingehalten werden.
 
-<sup>3</sup> Das BAV holt bei der Infrastrukturbetreiberin eine eisenbahnrechtliche Stellungnahme ein. Gestützt darauf gibt es seine Stellungnahme ab und bestimmt darin auch, ob eine Betriebsbewilligung nach Artikel 18*w* EBG[^15] erforderlich ist.
+<sup>3</sup> Das BAV holt bei der Infrastrukturbetreiberin eine eisenbahnrechtliche Stellungnahme ein. Gestützt darauf gibt es seine Stellungnahme ab und bestimmt darin auch, ob eine Betriebsbewilligung nach Artikel 18*w* EBG[^12] erforderlich ist.
 
 <sup>4</sup> Die Stellungnahme des BAV ist für die Leitbehörde verbindlich.
 
@@ -240,7 +231,7 @@ Sie kann Anschlussvorrichtungen anpassen oder zurückbauen, wenn:
 
 <sup>1</sup> Der Wagenverwendungsvertrag regelt die Benützung von Eisenbahnwagen zur Durchführung von Beförderungen nach diesem Gesetz.
 
-<sup>2</sup> Für den Wagenverwendungsvertrag gilt im nationalen und im internationalen Verkehr Anhang D (Einheitliche Rechtsvorschriften für Verträge über die Verwendung von Wagen im internationalen Eisenbahnverkehr – CUV) zum Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999[^16] (COTIF).
+<sup>2</sup> Für den Wagenverwendungsvertrag gilt im nationalen und im internationalen Verkehr Anhang D (Einheitliche Rechtsvorschriften für Verträge über die Verwendung von Wagen im internationalen Eisenbahnverkehr – CUV) zum Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999[^13] (COTIF).
 
 <sup>3</sup> Der Bundesrat kann für den nationalen Verkehr abweichende Vorschriften erlassen.
 
@@ -250,7 +241,7 @@ Sie kann Anschlussvorrichtungen anpassen oder zurückbauen, wenn:
 
 <sup>2</sup> Der Beförderungsvertrag bedarf zu seiner Gültigkeit keiner besonderen Form.
 
-<sup>3</sup> Im Übrigen gilt für den Beförderungsvertrag im nationalen und im internationalen Verkehr Anhang B (Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern – CIM) zum COTIF[^17].
+<sup>3</sup> Im Übrigen gilt für den Beförderungsvertrag im nationalen und im internationalen Verkehr Anhang B (Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern – CIM) zum COTIF[^14].
 
 <sup>4</sup> Der Bundesrat kann für den nationalen Verkehr abweichende Vorschriften erlassen.
 
@@ -273,7 +264,7 @@ Sie kann Anschlussvorrichtungen anpassen oder zurückbauen, wenn:
 Das BAV entscheidet über Streitigkeiten betreffend:
 
 - a. die Pflicht zur Anschlussgewährung (Art. 15) und die dem Anschliesser auferlegten Bedingungen;
-- b. die Anwendung des EBG[^18], namentlich auf Bau und Betrieb der Anschlussgleise, auf deren Kreuzungen mit Strassen und anderen Anlagen sowie auf die Fahrzeuge;
+- b. die Anwendung des EBG[^15], namentlich auf Bau und Betrieb der Anschlussgleise, auf deren Kreuzungen mit Strassen und anderen Anlagen sowie auf die Fahrzeuge;
 - c. die Erfordernisse der Sicherheit bei Bau, Betrieb, Unterhalt und Erneuerung der Anschlussgleise.
 
 <sup>2</sup> Das Verfahren vor dem BAV richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
@@ -322,7 +313,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>3</sup> Artikel 9 gilt bis zum 31. Dezember 2027.
 
-Inkrafttreten: 1. Juli 2016[^19]
+Inkrafttreten: 1. Juli 2016[^16]
 
 Anhang
 
@@ -330,18 +321,18 @@ Anhang
 
 # Aufhebung und Änderung anderer Erlasse
 
-## I
+I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Gütertransportgesetz vom 19. Dezember 2008[^20];
-- 2. Bundesgesetz vom 5. Oktober 1990[^21] über die Anschlussgleise.
+- 1. Gütertransportgesetz vom 19. Dezember 2008[^17];
+- 2. Bundesgesetz vom 5. Oktober 1990[^18] über die Anschlussgleise.
 
-## II
+II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^19]
 
 [^1]: SR 101
 [^2]: BBl 2014 3827
@@ -352,16 +343,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 510.10
 [^8]: SR 742.101
 [^9]: Ausdruck gemäss Anhang Ziff. 7 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
-[^10]: Eingefügt durch Ziff. I 3 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft seit 26. Sept. 2020 (AS 2020 3825; BBl 2020 6713).
-[^11]: In Kraft bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
-[^12]: In Kraft bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
-[^13]: Fassung gemäss Ziff. II des BG vom 17. Dez. 2021 (Verlängerung der Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise), in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 877; BBl 2021 2614).
-[^14]: SR 742.101
+[^10]: Eingefügt durch Ziff. I 3 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713). Abs. 2 Bst. b verlängert bis zum 31. Dez. 2022 durch Ziff. II des BG vom 17. Dez. 2021 (Verlängerung der Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise) (AS 2021 877; BBl 2021 2614).
+[^11]: SR 742.101
+[^12]: SR 742.101
+[^13]: SR 0.742.403.12
+[^14]: SR 0.742.403.12
 [^15]: SR 742.101
-[^16]: SR 0.742.403.12
-[^17]: SR 0.742.403.12
-[^18]: SR 742.101
-[^19]: BRB vom 25. Mai 2016
-[^20]: [AS 2009 5597 Ziff. II 23, 6019; 2012 5619 Ziff. I 5; 2013 1603 einziger Art. Abs. 1 Bst. a]
-[^21]: [AS 1992 565; 1995 3517 Ziff. I 13; 2000 2355 Anhang Ziff. 19; 2006 2197 Anhang Ziff. 76; 2007 5779 Ziff. II 20; 2009 5597 Ziff. II 16, 5973 Ziff. I 2]
-[^22]: Die Änderungen können unter AS 2016 1845 konsultiert werden.
+[^16]: BRB vom 25. Mai 2016
+[^17]: [AS 2009 5597 Ziff. II 23, 6019; 2012 5619 Ziff. I 5; 2013 1603 einziger Art. Abs. 1 Bst. a]
+[^18]: [AS 1992 565; 1995 3517 Ziff. I 13; 2000 2355 Anhang Ziff. 19; 2006 2197 Anhang Ziff. 76; 2007 5779 Ziff. II 20; 2009 5597 Ziff. II 16, 5973 Ziff. I 2]
+[^19]: Die Änderungen können unter AS 2016 1845 konsultiert werden.
