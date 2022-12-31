@@ -1,4656 +1,986 @@
 ---
 jurisdiction: "FR"
 number: "122.72.21"
-title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
+title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221574/fr"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.72.21
-Arrêté concernant la classification des fonctions du
-personnel de l'Etat
-du 19.11.1990 (version entrée en vigueur le 01.09.2022)
+
+Ordonnance relative à la classification des fonctions du personnel de l'Etat
+
+du 29.11.2022 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
-personnel de l'Etat (ci-après: LTP);
-Vu les arrêtés sectoriels de classification;
+
+Vu le règlement du 17 décembre 2002 du personnel de l'Etat (RPers);
+
+Vu le règlement du 11 juin 1991 relatif à la procédure d'évaluation et de classification des fonctions du personnel de l'Etat (RECF);
+
 Considérant:
-Il y a lieu, conformément à l'article 13 al. 3 LTP, de publier la classification
-actuelle des fonctions.
+
+Eu égard aux nombreuses modifications dont a fait l'objet, depuis son entrée en vigueur le 1<sup>er</sup> janvier 1991, l'annexe à l'arrêté du 19 novembre 1990 concernant la classification des fonctions du personnel de l'Etat, une révision totale de cette annexe et de l'arrêté, qui revêt désormais la forme d'une ordonnance, s'impose.
+
+Il y a donc lieu de publier la classification actuelle des fonctions.
+
 Sur la proposition de la Direction des finances,
 
 Arrête:
-Art. 1
-Champ d'application
-1
-Le présent arrêté fixe la classification des fonctions dans l'échelle des traitements prévue à l'article 4 LTP.
-2
-La classification des fonctions dans l'échelle des traitements hors classe fait
-l'objet d'un arrêté particulier.
-Art. 2
-Tableau de classification
-1
-Les fonctions du personnel de l'Etat sont classées d'après le tableau en annexe 1.
-Art. 3
-Fonctions de référence
-1
-Les fonctions énumérées dans le tableau de classification sont des fonctions
-de référence.
-Art. 4
-Attribution des classes initiales et des classes de sélection
-1
-Les classes attribuées par le tableau de classification aux fonctions de référence sont des classes de fonction (art. 14 let. b LTP).
-
-1
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
-
-Les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de référence
-sont les classes de traitement immédiatement inférieures aux classes de fonction fixées par le tableau de classification.
-2bis
-Pour les collaborateurs engagés après le 1er mars 1994, les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de référence sont les classes
-de traitement situées deux classes en dessous des classes de fonction fixées
-par le tableau de classification.
-3
-Les classes de sélection (art. 14 let. c LTP) attribuées aux fonctions de référence sont les classes de traitement immédiatement supérieures aux classes de
-fonction fixées par le tableau de classification. Toutefois, le Conseil d'Etat
-peut, pour certaines fonctions, attribuer des classes de sélection non contiguës
-aux classes de fonction. La liste de ces fonctions fait l'objet d'un arrêté particulier.
-2
-
-Art. 5
-Classification dans l'éventail des classes de fonction
-1
-Lorsque plusieurs classes de fonction sont attribuées à une fonction de référence, la classification dans l'éventail des classes est établie par le Conseil
-d'Etat.
-2
-Cette classification figure dans des directives adoptées par le Conseil d'Etat
-et distribuées aux autorités d'engagement ainsi qu'au Service du personnel et
-d'organisation.
-Art. 6
-Rattachement des postes de travail
-1
-Chaque poste de travail est rattaché à une fonction de référence et à une
-classe de fonction conformément au tableau de classification et aux directives
-adoptées par le Conseil d'Etat en vertu de l'article 5 al. 2.
-Art. 7
-Information
-1
-Lors de l'entrée en vigueur du présent arrêté, le collaborateur reçoit une information indiquant son rattachement à une fonction de référence.
-Art. 8
-Modification de la classification
-1
-Les modifications de la classification telle qu'elle résulte du tableau de classification et des directives adoptées par le Conseil d'Etat sont soumises à la
-procédure prévue par le règlement du 11 juin 1991 relatif à la procédure
-d'évaluation et de classification des fonctions du personnel de l'Etat.
-Art. 9
-Abrogation
-1
-Les arrêtés sectoriels et individuels de classification sont abrogés.
-
-2
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
-
-Art. 10
-Entrée en vigueur et publication
-1
-Cet arrêté entre en vigueur le 1er janvier 1991.
-2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
-
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
-
-Classification des fonctions du personnel de l'Etat de Fribourg
-(art. 2)
-
-3
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-19.11.1990
-11.06.1991
-29.10.1991
-16.11.1992
-03.05.1993
-16.07.1993
-15.03.1994
-14.07.1995
-21.01.1997
-09.06.1998
-09.12.1998
-29.06.1999
-07.02.2000
-20.03.2000
-03.10.2000
-24.04.2001
-01.05.2001
-29.05.2001
-04.02.2002
-14.11.2002
-14.11.2002
-17.12.2002
-18.02.2003
-25.02.2003
-24.03.2003
-23.06.2003
-06.10.2003
-03.11.2003
-16.12.2003
-16.12.2003
-03.05.2004
-06.07.2004
-17.08.2005
-20.12.2005
-20.12.2005
-12.12.2006
-11.06.2007
-08.01.2008
-09.12.2008
-03.02.2009
-07.04.2009
-15.09.2009
-22.12.2009
-04.05.2010
-30.11.2010
-01.03.2011
-03.10.2011
-11.10.2011
-13.12.2011
-
-Acte
-Art. 8
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Art. 4
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Art. 5
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-acte de base
-modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-4
-
-Entrée en
-vigueur
-01.01.1991
-01.01.1992
-01.01.1992
-01.01.1993
-03.05.1993
-01.09.1993
-01.03.1994
-14.07.1995
-01.01.1997
-01.07.1998
-01.01.1999
-01.01.1999
-01.03.2000
-01.04.2000
-01.10.2000
-01.07.2001
-01.06.2001
-01.09.2001
-01.01.2002
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.07.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.03.2004
-01.09.2004
-01.09.2005
-01.01.2006
-01.01.2006
-01.01.2007
-01.07.2007
-01.01.2008
-01.08.2009
-01.03.2009
-01.05.2009
-01.10.2009
-01.01.2010
-01.01.2010
-01.01.2011
-01.03.2011
-01.01.2012
-01.09.2011
-01.01.2012
-
-Source (ROF depuis 2002)
-BL/AGS 1990 f 502 / d 510
-BL/AGS 1991 f 302 / d 308
-BL/AGS 1991 f 591 / d 603
-BL/AGS 1992 f 490 / d 492
-BL/AGS 1993 f 242 / d 241
-BL/AGS 1993 f 370 / d 374
-BL/AGS 1994 f 200 / d 204
-BL/AGS 1995 f 377 / d 379
-BL/AGS 1997 f 38 / d 38
-BL/AGS 1998 f 317 / d 319
-BL/AGS 1998 f 630 / d 639
-BL/AGS 1999 f 239 / d 242
-BL/AGS 2000 f 33 / d 36
-BL/AGS 2000 f 89 / d 93
-BL/AGS 2000 f 630 / d 606
-BL/AGS 2001 f 207 / d 212
-BL/AGS 2001 f 223 / d 226
-BL/AGS 2001 f 245 / d 248
-2002_018
-2002_120
-2002_120
-2003_024
-2003_041
-2003_045
-2003_053
-2003_092
-2003_123
-2003_149
-2003_188
-2004_008
-2004_058
-2004_087
-2005_078
-2005_148
-2005_149
-2007_022
-2007_065
-2008_001
-2008_146
-2009_009
-2009_039
-2009_103
-2009_149
-2010_056
-2010_153
-2011_021
-2011_096
-2011_098
-2011_144
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Adoption
-
-Elément touché
-
-30.04.2013
-23.06.2014
-23.06.2014
-30.06.2014
-15.12.2014
-15.12.2014
-23.12.2014
-05.05.2015
-16.02.2016
-12.04.2016
-04.07.2016
-02.05.2017
-03.07.2017
-03.07.2017
-29.08.2017
-05.12.2017
-19.12.2017
-25.09.2018
-20.11.2018
-30.04.2019
-04.07.2019
-16.06.2020
-29.06.2020
-26.05.2021
-07.12.2021
-14.12.2021
-23.08.2022
-04.10.2022
-
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-Entrée en
-vigueur
-01.06.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2015
-01.01.2015
-01.07.2015
-01.01.2015
-01.01.2016
-01.05.2016
-01.08.2016
-01.01.2017
-01.08.2017
-01.08.2017
-01.07.2017
-01.01.2018
-01.01.2018
-01.03.2019
-01.12.2018
-01.03.2019
-01.07.2019
-01.08.2020
-01.08.2020
-01.08.2021
-01.01.2022
-01.01.2022
-01.09.2022
-01.09.2022
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1991
-01.03.1994
-01.01.2003
-01.01.1992
-01.01.1992
-01.01.1993
-03.05.1993
-01.09.1993
-14.07.1995
-01.01.1997
-01.07.1998
-01.01.1999
-01.01.1999
-01.03.2000
-01.04.2000
-
-Source (ROF depuis 2002)
-
-2013_030
-2014_058
-2014_061
-2014_056
-2014_108
-2014_109
-2014_115
-2015_042
-2016_028
-2016_057
-2016_096
-2017_036
-2017_065
-2017_066
-2017_073
-2017_107
-2017_124
-2018_081
-2018_109
-2019_028
-2019_063
-2020_078
-2020_084
-2021_056
-2021_171
-2021_186
-2022_090
-2022_104
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 4
-Art. 5
-Art. 8
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-Adoption
-19.11.1990
-15.03.1994
-14.11.2002
-11.06.1991
-29.10.1991
-16.11.1992
-03.05.1993
-16.07.1993
-14.07.1995
-21.01.1997
-09.06.1998
-09.12.1998
-29.06.1999
-07.02.2000
-20.03.2000
-
-5
-
-BL/AGS 1990 f 502 / d 510
-BL/AGS 1994 f 200 / d 204
-2002_120
-BL/AGS 1991 f 302 / d 308
-BL/AGS 1991 f 591 / d 603
-BL/AGS 1992 f 490 / d 492
-BL/AGS 1993 f 242 / d 241
-BL/AGS 1993 f 370 / d 374
-BL/AGS 1995 f 377 / d 379
-BL/AGS 1997 f 38 / d 38
-BL/AGS 1998 f 317 / d 319
-BL/AGS 1998 f 630 / d 639
-BL/AGS 1999 f 239 / d 242
-BL/AGS 2000 f 33 / d 36
-BL/AGS 2000 f 89 / d 93
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Elément touché
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-Adoption
-03.10.2000
-24.04.2001
-01.05.2001
-29.05.2001
-04.02.2002
-14.11.2002
-17.12.2002
-18.02.2003
-25.02.2003
-24.03.2003
-23.06.2003
-06.10.2003
-03.11.2003
-16.12.2003
-16.12.2003
-03.05.2004
-06.07.2004
-17.08.2005
-20.12.2005
-20.12.2005
-12.12.2006
-11.06.2007
-08.01.2008
-09.12.2008
-03.02.2009
-07.04.2009
-15.09.2009
-22.12.2009
-04.05.2010
-30.11.2010
-01.03.2011
-03.10.2011
-11.10.2011
-13.12.2011
-30.04.2013
-23.06.2014
-23.06.2014
-30.06.2014
-15.12.2014
-15.12.2014
-23.12.2014
-05.05.2015
-16.02.2016
-12.04.2016
-04.07.2016
-02.05.2017
-03.07.2017
-03.07.2017
-29.08.2017
-05.12.2017
-19.12.2017
-
-6
-
-Entrée en
-vigueur
-01.10.2000
-01.07.2001
-01.06.2001
-01.09.2001
-01.01.2002
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.07.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.03.2004
-01.09.2004
-01.09.2005
-01.01.2006
-01.01.2006
-01.01.2007
-01.07.2007
-01.01.2008
-01.08.2009
-01.03.2009
-01.05.2009
-01.10.2009
-01.01.2010
-01.01.2010
-01.01.2011
-01.03.2011
-01.01.2012
-01.09.2011
-01.01.2012
-01.06.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2015
-01.01.2015
-01.07.2015
-01.01.2015
-01.01.2016
-01.05.2016
-01.08.2016
-01.01.2017
-01.08.2017
-01.08.2017
-01.07.2017
-01.01.2018
-01.01.2018
-
-Source (ROF depuis 2002)
-BL/AGS 2000 f 630 / d 606
-BL/AGS 2001 f 207 / d 212
-BL/AGS 2001 f 223 / d 226
-BL/AGS 2001 f 245 / d 248
-2002_018
-2002_120
-2003_024
-2003_041
-2003_045
-2003_053
-2003_092
-2003_123
-2003_149
-2003_188
-2004_008
-2004_058
-2004_087
-2005_078
-2005_148
-2005_149
-2007_022
-2007_065
-2008_001
-2008_146
-2009_009
-2009_039
-2009_103
-2009_149
-2010_056
-2010_153
-2011_021
-2011_096
-2011_098
-2011_144
-2013_030
-2014_058
-2014_061
-2014_056
-2014_108
-2014_109
-2014_115
-2015_042
-2016_028
-2016_057
-2016_096
-2017_036
-2017_065
-2017_066
-2017_073
-2017_107
-2017_124
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Elément touché
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-Adoption
-25.09.2018
-20.11.2018
-30.04.2019
-04.07.2019
-16.06.2020
-29.06.2020
-26.05.2021
-07.12.2021
-14.12.2021
-23.08.2022
-04.10.2022
-
-7
-
-Entrée en
-vigueur
-01.03.2019
-01.12.2018
-01.03.2019
-01.07.2019
-01.08.2020
-01.08.2020
-01.08.2021
-01.01.2022
-01.01.2022
-01.09.2022
-01.09.2022
-
-Source (ROF depuis 2002)
-2018_081
-2018_109
-2019_028
-2019_063
-2020_078
-2020_084
-2021_056
-2021_171
-2021_186
-2022_090
-2022_104
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
-
-ANNEXE 1
-Classification des fonctions du personnel de l’Etat de Fribourg (art. 2)
-
-TABLE DES MATIERES
-1 00
-1 10
-
-Administration
-Administration générale
-
-1 20
-
-Traduction
-
-1 30
-
-Comptabilité – caisse – contrôle financier
-
-1 40
-
-Taxation – contrôle – révision
-
-1 45
-
-Registre foncier (RF)
-
-1 50
-
-Archives – bibliothèques – médiathèques
-
-1 55
-
-Offices régionaux de placement ORP
-
-1 60
-
-Etablissement cantonal des assurances sociales (ECAS)
-
-2 00
-2 10
-
-Justice – police – prison
-Justice
-
-2 20
-
-Gendarmerie
-
-2 30
-
-Sûreté
-
-2 35
-
-Services généraux
-
-2 40
-
-Etablissement de détention fribourgeois (EDFR)
-
-…
-3 00
-3 10
-
-Enseignement
-Ecoles enfantines et primaires
-
-3 20
-
-Ecoles du cycle d’orientation (CO)
-
-3 30
-
-Ecoles professionnelles initiales
-
-3 35
-
-Ecoles supérieures ES
-
-3 40
-
-Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR, HEdSFR)
-
-3 45
-
-Haute Ecole pédagogique Fribourg (HEP-PH FR)
-1
-
-Personnel de l'Etat, classification des fonctions – A
-
-3 47
-
-…
-
-3 50
-
-Ecoles du degré secondaire supérieur (DSS)
-
-3 60
-
-Consultants – inspecteurs scolaires – directeurs d’école
-
-3 70
-
-Conservatoire (CF)
-
-3 80
-
-Université (Uni)
-
-4 00
-4 10
-
-Manuel et exploitation
-Manuel
-
-4 15
-
-Magasiniers
-
-4 20
-
-Personnel d’intendance
-
-4 25
-
-Entretien des immeubles
-
-4 30
-
-Entretien des routes
-
-4 35
-
-Archéologie
-
-4 40
-
-Surveillance
-
-4 45
-
-Forêts
-
-4 50
-
-Cuisines
-
-4 55
-
-Expertise de véhicules
-
-4 60
-
-Arsenal (ARS)
-
-5 00
-5 10
-
-Technique et scientifique
-Domaine général technique et scientifique
-
-5 20
-
-Musée – monuments historiques
-
-5 25
-
-Archéologie
-
-5 30
-
-Forêts
-
-5 35
-
-Laboratoire
-
-122.72.21
-
-5 37
-
-Service vétérinaire
-
-5 40
-
-Protection civile (PC)
-
-5 50
-
-Grangeneuve
-
-5 55
-
-Etablissement cantonal d’assurance des bâtiments (ECAB)
-
-5 60
-
-Informatique
-
-6 00
-6 10
-
-Médical-paramédical-social
-Personnel extrahospitalier
-2
-
-Personnel de l'Etat, classification des fonctions – A
-
-6 20
-
-Soins dentaires scolaires
-
-6 30
-
-Personnel hospitalier
-
-6 31
-
-Médecins
-
-6 32
-
-Pharmaciens – chimistes
-
-6 33
-
-Personnel soignant
-
-6 34
-
-Personnel médico-technique et thérapeutique
-
-6 35
-
-Personnel d’exploitation et d’intendance
-
-122.72.21
-
-Abréviations
-ABS Association des bibliothécaires suisses
-ARS
-
-Arsenal cantonal
-
-BCU
-
-Bibliothèque cantonale et universitaire
-
-CC
-
-Certificat de capacité
-
-CDS
-
-Conférence des directeurs de santé publique
-
-CF
-
-Conservatoire
-
-CL
-
-Classe selon échelle des traitements du personnel de l’Etat
-
-CO
-
-Cycle d’orientation
-
-CRS
-
-Croix-Rouge suisse
-
-DI
-
-Degré inférieur selon article 5 LTP
-
-DSS
-
-Degré secondaire supérieur
-
-ECAB Etablissement cantonal d’assurance des bâtiments
-ECAS Etablissement cantonal des assurances sociales
-EDFR Etablissement de détention fribourgeois
-EIA
-
-Ecole d’ingénieurs et d’architectes
-
-EM
-
-Ecole des métiers
-
-EP
-
-Ecole professionnelle
-
-EPF
-
-Ecole polytechnique fédérale
-
-ES
-
-Ecoles supérieures
-
-ET
-
-Ecole technique
-
-ETS
-
-Ecole technique supérieure
-
-HEF-TG
-HEP
-
-Haute Ecole fribourgeoise de technique et de gestion
-
-Haute Ecole pédagogique
-3
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-
-HES
-
-Hautes écoles spécialisées
-
-IEI I
-
-Installations électriques intérieures
-
-LTP
-
-Loi sur les traitements du personnel de l’Etat
-
-OCN
-
-Office de la circulation et de la navigation
-
-OFFT Office fédéral de la formation professionnelle et de la technologie
-ORP
-
-Offices régionaux de placement
-
-PC
-
-Protection civile
-
-RPE
-
-Règlement du personnel de l’Etat
-
-SAEF Service archéologique
-SCC
-
-Service cantonal des contributions
-
-SITel Service de l’informatique et des télécommunications
-Uni Université
-———————
-
-Classification des fonctions du personnel de l’Etat de
-Fribourg
-Les fonctions dont les classes sont spécifiées par la lettre « m » ont fait
-l’objet d’une évaluation selon Evalfri, et le Conseil d’Etat a modifié la
-classification existant au moment de l’évaluation.
-Les fonctions dont les classes sont spécifiées par la lettre « c » ont fait l’objet
-d’une évaluation selon Evalfri, et le Conseil d’Etat a confirmé la
-classification existant au moment de l’évaluation.
-Fonctions :
-
-CL
-
-1 00
-
-Administration
-
-1 10
-
-Administration générale
-
-010
-
-Aide de bureau
-
-03–05
-
-030
-
-Employé/e de bureau
-
-06–08
-
-050
-
-Téléphoniste réceptionniste
-
-06–08
-
-070
-
-Huissier/ière
-
-10–14
-
-090
-
-Secrétaire
-
-08–10
-
-m
-
-110
-
-Secrétaire de direction
-
-12–16
-
-m
-
-4
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-130
-
-Assistant/e de direction
-
-16–18
-
-c
-
-150
-
-Employé/e d’administration
-
-08–10
-
-m
-
-170
-
-Collaborateur/trice administratif/ive
-
-12–14
-
-m
-
-180
-
-Collaborateur/trice administratif/ive
-supérieur/e
-
-16–18
-
-c
-
-190
-
-Collaborateur/trice administratif/ive
-diplômé/e
-
-18–20
-
-210
-
-Chef de bureau
-
-13–15
-
-230
-
-Adjoint/e du chef de section
-
-14–18
-
-250
-
-Adjoint/e du chef de secteur
-
-14–18
-
-270
-
-Adjoint/e du préposé d’un office
-
-14–18
-
-280
-
-Officier/ière de l’état civil
-
-14
-
-m
-
-290
-
-Chef/fe d’office de l’état civil régional
-
-16
-
-c
-
-310
-
-Secrétaire de préfecture
-
-18
-
-330
-
-Adjoint/e administratif/ive
-
-16–22
-
-350
-
-Chef de section
-
-18–24
-
-370
-
-Chef de secteur
-
-18–24
-
-390
-
-Préposé/e d’un office
-
-18–24
-
-410
-
-Collaborateur/trice scientifique
-
-20–24
-
-c
-
-430
-
-Juriste
-
-20–24
-
-c
-
-450
-
-Economiste
-
-20–24
-
-c
-
-490
-
-Adjoint/e du chef de service
-
-16–26
-
-510
-
-Adjoint/e du directeur *
-
-530
-
-Adjoint/e de l’administrateur *
-
-550
-
-...
-
-570
-
-Chef/fe de service adjoint/e
-
-590
-
-Directeur/trice adjoint/e *
-
-23–26
-23–26
-25–32
-27–30
-
-610
-
-Administrateur/trice adjoint/e *
-
-630
-
-Conservateur/trice du registre foncier
-
-24–30
-
-650
-
-Conseiller/ère scientifique
-
-26–30
-
-670
-
-Conseiller/ère juridique
-
-26–30
-
-5
-
-27–30
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-690
-
-Conseiller/ère économique
-
-26–30
-
-710
-
-Chef/fe de service
-
-24–36
-
-720
-
-Directeur/trice d’une institution culturelle
-
-28–30
-
-725
-
-Directeur/trice adjoint/e d’une institution 25–28
-culturelle
-
-730
-
-Secrétaire général/e
-
-750
-
-Directeur/trice *
-
-m
-
-34
-
-m
-
-28–36
-
-m
-
-770
-
-Administrateur/trice *
-
-790
-
-Lieutenant/e de préfet
-
-810
-
-…
-
-1 20
-
-Traduction
-
-010
-
-Interprète
 
-18
+###### Art. 1 Champ d'application
+
+<sup>1</sup> La présente ordonnance fixe la classification des fonctions du personnel de l'Etat dans l'échelle générale des traitements.
 
-030
+<sup>2</sup> La classification des fonctions dans l'échelle spéciale des traitements fait l'objet d'une ordonnance particulière.
 
-Traducteur/trice
+###### Art. 2 Tableau de classification
 
-22
+<sup>1</sup> Les fonctions du personnel de l'Etat sont classées d'après le tableau figurant dans l'Annexe 2.
 
-050
+###### Art. 3 Fonctions de référence
 
-Chef traducteur/trice
+<sup>1</sup> Les fonctions énumérées dans le tableau de classification sont des fonctions de référence.
 
-26–28
+###### Art. 4 Attribution des classes de fonction
 
-1 30
+<sup>1</sup> Les classes attribuées par le tableau de classification aux fonctions de référence sont des classes de fonction.
 
-Comptabilité – caisse – contrôle financier
+###### Art. 5 Classification dans l'éventail des classes de fonction
 
-010
+<sup>1</sup> Lorsque plusieurs classes de fonction sont attribuées à une fonction de référence, la classification dans l'éventail des classes est établie par le Conseil d'Etat.
 
-Employé/e de comptabilité
+<sup>2</sup> Cette classification figure dans des directives adoptées par le Conseil d'Etat et distribuées aux autorités d'engagement ainsi qu'au Service du personnel et d'organisation.
 
-08–10
+###### Art. 6 Rattachement des postes de travail
 
-020
+<sup>1</sup> Chaque poste de travail est rattaché à une fonction de référence et à une classe de fonction, conformément au tableau de classification et aux directives adoptées par le Conseil d'Etat en vertu de l'article 5 al. 2.
 
-Collaborateur/trice en gestion comptable
+###### Art. 7 Modification de la classification
 
-12–14
+<sup>1</sup> Les modifications de la classification telle qu'elle résulte du tableau de classification et des directives adoptées par le Conseil d'Etat sont soumises à la procédure prévue par le RECF.
 
-030
+# A1 ANNEXE 1 – Classification des fonctions: explications préliminaires
 
-…
+## A1-1 TABLE DES MATIÈRES
 
-050
+###### Art. A1-1
 
-Caissier/ière
+<sup>1</sup> La table des matières des fonctions contenues dans l'Annexe 2 se présente comme il suit:
 
-12–14
+- 1 00 ADMINISTRATION
+  -  Administration générale
+  -  Traduction
+  -  Comptabilité – Caisse – Contrôle financier
+  -  Taxation – Contrôle – Révision
+  -  Archives – Bibliothèques – Médiathèques
+  -  Offices régionaux de placement (ORP)
+  -  Etablissement cantonal des assurances sociales (ECAS)
+- 2 00 SÉCURITÉ – JUSTICE
+  -  Justice
+  -  Gendarmerie
+  -  Sûreté
+  -  Divisions (Commandement, Logistique & Informatique, RH & Formation)
+  -  Etablissement de détention fribourgeois (EDFR)
+  -  Sécurité civile et militaire (SCM)
+- 3 00 ENSEIGNEMENT
+  -  Ecoles primaires
+  -  Ecoles du cycle d'orientation (CO)
+  -  Ecoles professionnelles initiales
+  -  Ecoles supérieures (ES)
+  -  Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR, HEdS-FR)
+  -  Haute Ecole pédagogique Fribourg (HEP-PH FR)
+  -  Ecoles du degré secondaire supérieur (DSS)
+  -  Consultant/e/s – Inspectorat scolaire
+  -  Conservatoire de Fribourg (COF)
+  -  Université (Uni)
+- 4 00 MANUEL ET EXPLOITATION
+  -  Manuel
+  -  Personnel de magasin
+  -  Personnel d'intendance
+  -  Entretien des immeubles
+  -  Entretien des routes
+  -  Surveillance
+  -  Forêts
+  -  Personnel de cuisine
+- 5 00 TECHNIQUE ET SCIENTIFIQUE
+  -  Domaine général technique et scientifique
+  -  Office de la circulation et de la navigation (OCN)
+  -  Musées – Monuments historiques
+  -  Archéologie (SAEF)
+  -  Forêts
+  -  Laboratoire
+  -  Service de la sécurité alimentaire et des affaires vétérinaires (SAAV)
+  -  Grangeneuve
+  -  Informatique
+- 6 00 MÉDICAL – PARAMÉDICAL – SOCIAL
+  -  Personnel extrahospitalier
+  -  Soins dentaires scolaires
+  -  Personnel hospitalier
+  -  Médecins
+  -  Pharmacien/ne/s – Chimistes
+  -  Personnel soignant
+  -  Personnel médico-technique et thérapeutique
+  -  Personnel d'exploitation et d'intendance
 
-070
+## A1-2 ABRÉVIATIONS
 
-Chef du service financier de district
+###### Art. A1-2
 
-18
+<sup>1</sup> Les abréviations utilisées dans les annexes sont les suivantes:
 
-090
+**ASP** Assistant/e de sécurité publique
 
-Inspecteur/trice financier/ière
+**CC** Certificat de capacité
 
-18–22
+**CO** Cycle d'orientation
 
-m
+**COF** Conservatoire de Fribourg
 
-110
+**CRS** Croix-Rouge suisse
 
-Spécialiste en finance et comptabilité
+**DSS** Ecoles du degré secondaire supérieur
 
-16–18
+**ECAS** Etablissement cantonal des assurances sociales
 
-m
+**EDFR** Etablissement de détention fribourgeois
 
-130
+**EP** Ecole professionnelle
 
-Chef comptable
+**EPD** Etudes postdiplômes
 
-18–22
+**EPF/universitaire** Ecole polytechnique fédérale/universitaire
 
-150
+**ES** Ecoles supérieures
 
-Chef de la comptabilité générale de l’Etat
+**H** Harmonisation de la scolarité obligatoire (HarmoS)
 
-29–30
+**HEdS-FR** Haute Ecole de santé Fribourg
 
-1 40
+**HEG-FR** Haute Ecole de gestion Fribourg
 
-Taxation – contrôle – révision
+**HEIA-FR** Haute Ecole d'ingénierie et d'architecture Fribourg
 
-010
+**HEP** Haute Ecole pédagogique
 
-Taxateur/trice assurance-chômage
+**HEP-PH FR** Haute Ecole pédagogique Fribourg
 
-10–12
+**HES** Hautes écoles spécialisées
 
-m
+**HES-SO//FR** Haute Ecole spécialisée de Suisse occidentale//Fribourg
 
-030
+**HETS-FR** Haute Ecole de travail social Fribourg
 
-Taxateur/trice fiscal/e
+**OAI** Office cantonal de l'assurance-invalidité
 
-12–15
+**OCN** Office de la circulation et de la navigation
 
-m
+**ORP** Offices régionaux de placement
 
-050
+**PC** Protection civile
 
-Contrôleur/euse fiscal/e
+**RPers** Règlement du personnel de l'Etat
 
-11–15
+**SAAV** Service de la sécurité alimentaire et des affaires vétérinaires
 
-070
+**SAEF** Service archéologique
 
-Taxateur/trice fiscal/e principal/e
+**SCC** Service cantonal des contributions
 
-16–17
+**SCM** Sécurité civile et militaire
 
-090
+**SITel** Service de l'informatique et des télécommunications
 
-Contrôleur/euse fiscal/e principal/e
+**TIC** Technologies de l'information et de la communication
 
-16–17
+**Uni** Université
 
-30–34
-25–28
+## A1-3 ÉVALUATION DES FONCTIONS SELON LE SYSTÈME EVALFRI
 
-m
+###### Art. A1-3
 
-* Pour les établissements selon l’article 2 RPers.
+<sup>1</sup> Les fonctions dont les classes sont spécifiées par la lettre «m» ont fait l'objet d'une évaluation selon le système Evalfri, et le Conseil d'Etat a modifié la classification existant au moment de l'évaluation.
 
-6
+<sup>2</sup> Les fonctions dont les classes sont spécifiées par la lettre «c» ont fait l'objet d'une évaluation selon le système Evalfri, et le Conseil d'Etat a confirmé la classification existant au moment de l'évaluation.
 
-m
+# A2 ANNEXE 2 – Classification des fonctions: tableau de classification (art. 2)
 
-m
+## 1 00 ADMINISTRATION
 
-122.72.21
+### 1 10 Administration générale
 
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
+###### Art. A2-1
 
-CL
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Administration générale»:
 
-110
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 10 010 | Aide de bureau | 03–05 |  |
+| 1 10 030 | Employé/e de bureau | 06–08 |  |
+| 1 10 050 | Téléphoniste réceptionniste | 06–08 |  |
+| 1 10 070 | Huissier/ière | 10–14 |  |
+| 1 10 090 | Secrétaire | 08–10 | m |
+| 1 10 110 | Secrétaire de direction | 12–16 | m |
+| 1 10 130 | Assistant/e de direction | 16–18 | c |
+| 1 10 150 | Employé/e d'administration | 08–10 | m |
+| 1 10 160 | Collaborateur/trice administratif/ve du Registre foncier | 10–12 |  |
+| 1 10 170 | Collaborateur/trice administratif/ive | 12–14 | m |
+| 1 10 180 | Collaborateur/trice administratif/ive supérieur/e | 16–18 | c |
+| 1 10 190 | Collaborateur/trice administratif/ive diplômé/e | 18–20 |  |
+| 1 10 210 | Chef/fe de bureau | 13–15 |  |
+| 1 10 230 | Adjoint/e du/de la chef/fe de section | 14–18 |  |
+| 1 10 250 | Adjoint/e du/de la chef/fe de secteur | 14–18 |  |
+| 1 10 280 | Officier/ière de l'état civil | 14 | m |
+| 1 10 290 | Chef/fe d'office de l'état civil régional | 16 | c |
+| 1 10 330 | Adjoint/e administratif/ive | 16–22 |  |
+| 1 10 350 | Chef/fe de section | 18–24 |  |
+| 1 10 370 | Chef/fe de secteur | 18–24 |  |
+| 1 10 410 | Collaborateur/trice scientifique | 20–24 | c |
+| 1 10 430 | Juriste | 20–24 | c |
+| 1 10 450 | Economiste | 20–24 | c |
+| 1 10 490 | Adjoint/e du/de la chef/fe de service | 16–26 |  |
+| 1 10 510 | Adjoint/e du/de la directeur/trice (pour les établissements selon l'article 2 RPers) | 23–26 |  |
+| 1 10 570 | Chef/fe de service adjoint/e | 25–32 | m |
+| 1 10 590 | Directeur/trice adjoint/e (pour les établissements selon l'article 2 RPers) | 27–30 |  |
+| 1 10 630 | Conservateur/trice du Registre foncier | 24–30 |  |
+| 1 10 650 | Conseiller/ère scientifique | 26–30 |  |
+| 1 10 670 | Conseiller/ère juridique | 26–30 |  |
+| 1 10 690 | Conseiller/ère économique | 26–30 |  |
+| 1 10 710 | Chef/fe de service | 24–36 | m |
+| 1 10 720 | Directeur/trice d'une institution culturelle | 28–30 |  |
+| 1 10 725 | Directeur/trice adjoint/e d'une institution culturelle | 25–28 |  |
+| 1 10 730 | Secrétaire général/e | 34 | m |
+| 1 10 750 | Directeur/trice (pour les établissements selon l'article 2 RPers) | 28–36 | m |
+| 1 10 770 | Administrateur/trice (pour les établissements selon l'article 2 RPers) | 30–34 |  |
+| 1 10 790 | Lieutenant/e de préfet | 25–28 | m |
 
-Aide-réviseur
+### 1 20 Traduction
 
-14–16
+###### Art. A2-2
 
-130
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Traduction»:
 
-Réviseur/e
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 20 010 | Interprète | 18 |  |
+| 1 20 030 | Traducteur/trice | 22 | m |
+| 1 20 050 | Chef/fe traducteur/trice | 26–28 |  |
 
-19–23
+### 1 30 Comptabilité – Caisse – Contrôle financier
 
-150
+###### Art. A2-3
 
-…
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Comptabilité – Caisse – Contrôle financier»:
 
-170
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 30 010 | Employé/e de comptabilité | 08–10 | m |
+| 1 30 020 | Collaborateur/trice en gestion comptable | 12–14 |  |
+| 1 30 090 | Inspecteur/trice financier/ière | 18–22 | m |
+| 1 30 110 | Collaborateur/trice spécialisé/e en comptabilité | 16–18 | m |
+| 1 30 130 | Chef/fe comptable | 18–22 |  |
+| 1 30 150 | Chef/fe de la comptabilité générale de l'Etat | 29–30 |  |
 
-Chef de secteur adjoint/e SCC
+### 1 40 Taxation – Contrôle – Révision
 
-20–25
+###### Art. A2-4
 
-190
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Taxation – Contrôle – Révision»:
 
-Chef de secteur SCC
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 40 010 | Taxateur/trice assurance-chômage | 10–12 | m |
+| 1 40 030 | Taxateur/trice fiscal/e | 12–15 | m |
+| 1 40 070 | Taxateur/trice fiscal/e principal/e | 16–17 |  |
+| 1 40 130 | Réviseur/e | 19–23 | c |
+| 1 40 170 | Chef/fe de secteur adjoint/e SCC | 20–25 |  |
+| 1 40 190 | Chef/fe de secteur SCC | 24–27 |  |
+| 1 40 210 | Chef/fe de section SCC | 28–29 |  |
 
-24–27
+### 1 50 Archives – Bibliothèques – Médiathèques
 
-210
+###### Art. A2-5
 
-Chef de section SCC
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Archives – Bibliothèques – Médiathèques»:
 
-28–29
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 50 010 | Aide-bibliothécaire | 04–06 | m |
+| 1 50 070 | Agent/e en information documentaire | 08–10 | m |
+| 1 50 110 | Bibliothécaire-médiathécaire | 15–18 | m |
+| 1 50 150 | Bibliothécaire-médiathécaire scientifique | 18–20 | c |
+| 1 50 190 | Chef/fe de secteur/d'unité | 22–24 | c |
 
-1 45
+### 1 55 Offices régionaux de placement (ORP)
 
-Registre foncier (RF)
+###### Art. A2-6
 
-010
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Offices régionaux de placement (ORP)»:
 
-Collaborateur/trice
-Registre foncier
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 55 010 | Conseiller/ère en personnel ORP | 16–18 | m |
+| 1 55 050 | Chef/fe de groupe ORP | 20–22 |  |
 
-1 50
+### 1 60 Etablissement cantonal des assurances sociales (ECAS)
 
-Archives – bibliothèques
+###### Art. A2-7
 
-010
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Administration» est la suivante pour le sous-domaine «Etablissement cantonal des assurances sociales (ECAS)»:
 
-Aide-bibliothécaire
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 1 60 010 | Collaborateur/trice spécialisé/e ECAS | 10–12 | m |
+| 1 60 020 | Conseiller/ère en personnel OAI | 16–18 |  |
+| 1 60 050 | Chef/fe de secteur ECAS | 16 | m |
+| 1 60 060 | Conseiller/ère en réadaptation professionnelle | 22 |  |
 
-04–06
+## 2 00 SÉCURITÉ – JUSTICE
 
-030
+### 2 10 Justice
 
-Aide-relieur/euse
+###### Art. A2-8
 
-09–10
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Sécurité – Justice» est la suivante pour le sous-domaine «Justice»:
 
-050
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 2 10 010 | Substitut/e à l'Office des poursuites | 16–20 |  |
+| 2 10 020 | Huissier/ière à l'Office des poursuites | 14 |  |
+| 2 10 040 | Huissier/ière-chef/fe de secteur à l'Office des poursuites | 15 |  |
+| 2 10 060 | Huissier/ière à l'Office des faillites | 11 |  |
+| 2 10 070 | Substitut/e à l'Office des faillites | 20 |  |
+| 2 10 090 | Préposé/e à l'Office des poursuites | 22–26 | m |
+| 2 10 110 | Greffier/ière de 1<sup>re</sup> instance | 21–24 | m |
+| 2 10 120 | Greffier/ière-chef/fe de 1<sup>re</sup> instance | 25–27 |  |
+| 2 10 130 | Greffier/ière au Tribunal cantonal | 23–24 |  |
+| 2 10 220 | Greffier/ière-rapporteur/e au Tribunal cantonal | 26–29 |  |
+| 2 10 320 | Magistrat/e de 1<sup>re</sup> instance | 33 |  |
 
-Commis archiviste
+### 2 20 Gendarmerie
 
-08–11
+###### Art. A2-9
 
-070
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Sécurité – Justice» est la suivante pour le sous-domaine «Gendarmerie»:
 
-Agent/e en information documentaire
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 2 20 010 | ASP convoyeur/euse | 10–12 | m |
+| 2 20 020 | ASP chef/fe convoyeur/euse | 15 |  |
+| 2 20 030 | Assistant/e de sécurité publique | 10–12 | m |
+| 2 20 050 | Policier/ière | 16 | m |
+| 2 20 070 | Agent/e spécialisé/e | 17 |  |
+| 2 20 090 | Chef/fe de poste | 16 | m |
+| 2 20 210 | Chef/fe de groupe | 18–20 | m |
+| 2 20 230 | Sous-officier/ière spécialisé/e | 20–22 |  |
+| 2 20 290 | Chef/fe de section adjoint/e | 21 |  |
+| 2 20 410 | Chef/fe de section | 23–24 | m |
+| 2 20 430 | Officier/ière spécialisé/e | 24–26 |  |
+| 2 20 440 | Sous-chef/fe de la sécurité routière | 24–25 |  |
+| 2 20 450 | Chef/fe de la sécurité routière | 26–28 |  |
+| 2 20 460 | Sous-chef/fe de région | 24–25 |  |
+| 2 20 470 | Chef/fe de région | 26–28 | m |
+| 2 20 490 | Chef/fe de corps adjoint/e | 29 |  |
+| 2 20 510 | Chef/fe de corps | 30–32 |  |
 
-08–10
+### 2 30 Sûreté
 
-m
+###### Art. A2-10
 
-090
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Sécurité – Justice» est la suivante pour le sous-domaine «Sûreté»:
 
-…
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 2 30 010 | Inspecteur/trice | 17 | m |
+| 2 30 070 | Agent/e spécialisé/e | 17 |  |
+| 2 30 210 | Chef/fe de groupe | 18–20 |  |
+| 2 30 230 | Sous-officier/ière spécialisé/e | 20–22 |  |
+| 2 30 290 | Chef/fe de brigade adjoint/e | 21 |  |
+| 2 30 410 | Chef/fe de brigade | 23–24 |  |
+| 2 30 430 | Officier/ière spécialisé/e | 24–26 |  |
+| 2 30 470 | Chef/fe de commissariat | 26–28 |  |
+| 2 30 490 | Chef/fe de corps adjoint/e | 29 |  |
+| 2 30 510 | Chef/fe de corps | 30–32 |  |
 
-110
+### 2 35 Divisions (Commandement, Logistique & Informatique, RH & Formation)
 
-Bibliothécaire-médiathécaire
+###### Art. A2-11
 
-15–18
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Sécurité – Justice» est la suivante pour le sous-domaine «Divisions (Commandement, Logistique & Informatique, RH & Formation)»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 2 35 030 | Assistant/e de sécurité publique | 10–12 | m |
+| 2 35 050 | Policier/ière | 16 | m |
+| 2 35 060 | Inspecteur/trice | 17 | m |
+| 2 35 070 | Agent/e spécialisé/e | 17 |  |
+| 2 35 210 | Chef/fe de groupe | 18–20 |  |
+| 2 35 230 | Sous-officier/ière spécialisé/e | 20–22 |  |
+| 2 35 290 | Chef/fe de section adjoint/e | 21 |  |
+| 2 35 410 | Chef/fe de section | 22–23 |  |
+| 2 35 430 | Officier/ière spécialisé/e | 24–26 |  |
+| 2 35 470 | Chef/fe de secteur | 24–26 |  |
+| 2 35 490 | Chef/e de division adjoint/e | 27 |  |
+| 2 35 510 | Chef/e de division | 29–31 |  |
 
-130
+### 2 40 Etablissement de détention fribourgeois (EDFR)
 
-…
+###### Art. A2-12
 
-150
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Sécurité – Justice» est la suivante pour le sous-domaine «Etablissement de détention fribourgeois (EDFR)»:
 
-Bibliothécaire-médiathécaire scientifique
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 2 40 010 | Agent/e de détention | 15 | m |
+| 2 40 020 | Chef/fe de secteur | 17–18 |  |
+| 2 40 040 | Chef/fe de section | 19–21 |  |
+| 2 40 060 | Chef/fe de division | 26 |  |
 
-18–20
+### 2 50 Sécurité civile et militaire (SCM)
 
-c
+###### Art. A2-13
 
-170
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Sécurité – Justice» est la suivante pour le sous-domaine «Sécurité civile et militaire (SCM)»:
 
-…
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 2 50 010 | Instructeur/trice PC | 14–16 | c |
 
-190
+## 3 00 ENSEIGNEMENT
 
-Chef/fe de secteur/d’unité
+### 3 10 Ecoles primaires
 
-22–24
+###### Art. A2-14
 
-c
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles primaires»:
 
-1 55
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 10 010 | Enseignant/e primaire 1H–2H | 18 | m |
+| 3 10 030 | Enseignant/e d'activités créatrices | 16 | m |
+| 3 10 050 | Enseignant/e primaire 3H–8H | 18 | m |
+| 3 10 070 | Enseignant/e de classe spéciale et de soutien | 22 | c |
+| 3 10 110 | Adjoint/e du/de la directeur/trice d'école primaire | 20 |  |
+| 3 10 120 | Directeur/trice d'école primaire | 24 |  |
 
-Offices régionaux de placement ORP
+### 3 20 Ecoles du cycle d'orientation (CO)
 
-010
+###### Art. A2-15
 
-Conseiller/ère en personnel ORP
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles du cycle d'orientation (CO)»:
 
-16–18
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 20 050 | Enseignant/e de branches spéciales CO | 18–22 | m |
+| 3 20 060 | Educateur/trice spécialisé/e | 18 |  |
+| 3 20 070 | Enseignant/e de classe de soutien CO | 22 | c |
+| 3 20 110 | Enseignant/e du CO | 22 | c |
+| 3 20 150 | Adjoint/e du/de la directeur/trice d'école du cycle d'orientation | 24 |  |
+| 3 20 160 | Directeur/trice d'école du cycle d'orientation | 28 | m |
 
-m
+### 3 30 Ecoles professionnelles initiales
 
-050
+###### Art. A2-16
 
-Chef/fe de groupe ORP
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles professionnelles initiales»:
 
-20–22
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 30 030 | Maître/sse professionnel/le | 22–25 | c |
+| 3 30 070 | Doyen/ne EP | 25–27 | m |
+| 3 30 110 | Directeur/trice d'une école de formation professionnelle initiale | 30 | m |
 
-1 60
+### 3 35 Ecoles supérieures (ES)
 
-Etablissement cantonal des assurances
-sociales (ECAS)
+###### Art. A2-17
 
-010
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles supérieures (ES)»:
 
-Collaborateur/trice spécialisé/e ECAS
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 35 030 | Enseignant/e ES | 22–25 |  |
 
-10–12
+### 3 40 Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR, HEdS-FR)
 
-020
+###### Art. A2-18
 
-Conseiller/ère en personnel OAI
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR, HEdS-FR)»:
 
-16–18
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 40 010 | Collaborateur/trice technique HES | 17–20 |  |
+| 3 40 030 | Chef/fe de secteur HES | 22–24 |  |
+| 3 40 050 | Praticien/ne formateur/trice HES | Rémunération par indemnité |  |
+| 3 40 110 | Chargé/e de cours HES | 25 |  |
+| 3 40 130 | Maître/sse d'enseignement HES | 25 |  |
+| 3 40 150 | Professeur/e HES assistant/e | 25 |  |
+| 3 40 170 | Professeur/e HES associé/e | 26–27 |  |
+| 3 40 190 | Professeur/e HES ordinaire | 28 + indemnité[^1] |  |
 
-030
+### 3 45 Haute Ecole pédagogique Fribourg (HEP-PH FR)
 
-Chef/fe de groupe ECAS
+###### Art. A2-19
 
-14
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Haute Ecole pédagogique Fribourg (HEP-PH FR)»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 45 080 | Doyen/ne HEP | 28–29 |  |
+| 3 45 110 | Chargé/e de cours HEP | 23–25 |  |
+| 3 45 130 | Maître/sse d'enseignement HEP | 25 |  |
+| 3 45 150 | Professeur/e HEP assistant/e | 25 |  |
+| 3 45 170 | Professeur/e HEP associé/e | 26–27 |  |
+| 3 45 190 | Professeur/e HEP ordinaire | 28 |  |
 
-050
+### 3 50 Ecoles du degré secondaire supérieur (DSS)
 
-Chef/fe de secteur ECAS
-Conseiller/ère
-en
-professionnelle
+###### Art. A2-20
 
-16
-réadaptation 22
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Ecoles du degré secondaire supérieur (DSS)»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 50 090 | Enseignant/e DSS | 25 | m |
+| 3 50 110 | Proviseur/e de collège | 27 | m |
+| 3 50 120 | Directeur/trice d'école du secondaire supérieur | 30 | m |
 
-060
-2 00
+### 3 60 Consultant-e-s – Inspectorat scolaire
 
-Justice – police – prison
+###### Art. A2-21
 
-administratif/ive
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Consultant-e-s – Inspectorat scolaire»:
 
-7
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 60 010 | Collaborateur/trice pédagogique | 19–25 | m |
+| 3 60 070 | Conseiller/ère en orientation professionnelle, universitaire et de carrière | 22 |  |
+| 3 60 090 | Administrateur/trice d'école | 19–24 |  |
+| 3 60 110 | Inspecteur/trice scolaire | 26–29 | m |
 
-c
+### 3 70 Conservatoire de Fribourg (COF)
 
-du 10–12
+###### Art. A2-22
 
-m
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Conservatoire de Fribourg (COF)»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 70 030 | Professeur/e du Conservatoire | 17–20 | m |
 
-122.72.21
+### 3 80 Université (Uni)
 
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
+###### Art. A2-23
 
-CL
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Université (Uni)»:
 
-2 10
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 3 80 010 | Maître/sse de sport Uni | 23–25 |  |
+| 3 80 030 | Maître/sse assistant/e Uni | 25 |  |
+| 3 80 040 | Maître/sse d'enseignement et de recherche Uni | 28 |  |
+| 3 80 050 | Lecteur/trice | 23–27 |  |
+| 3 80 070 | Collaborateur/trice d'institut Uni | 19–23 |  |
+| 3 80 080 | Administrateur/trice de faculté | 22–24 |  |
+| 3 80 110 | Directeur/trice d'institut Uni | 31 |  |
+| 3 80 130 | Professeur/e associé/e | 31 |  |
+| 3 80 140 | Professeur/e extraordinaire | 35 |  |
+| 3 80 150 | Professeur/e ordinaire | 36 |  |
 
-Justice
+## 4 00 MANUEL ET EXPLOITATION
 
-010
+### 4 10 Manuel
 
-Substitut/e à l’Office des poursuites
+###### Art. A2-24
 
-16–20
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Manuel»:
 
-020
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 10 030 | Ouvrier/ière spécialisé/e | 04–06 | m |
+| 4 10 050 | Ouvrier/ière qualifié/e | 08–10 | m |
+| 4 10 070 | Contremaître/sse | 13–15 |  |
+| 4 10 090 | Chef/fe d'atelier | 13–15 |  |
 
-Huissier/ière à l'Office des poursuites
+### 4 15 Personnel de magasin
 
-14
+###### Art. A2-25
 
-030
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Personnel de magasin»:
 
-Substitut au Registre du commerce
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 15 010 | Responsable de matériel | 07–09 |  |
+| 4 15 030 | Magasinier/ière | 07–09 |  |
+| 4 15 050 | Chef/fe magasinier/ière | 10–12 |  |
 
-12–16
+### 4 20 Personnel d'intendance
 
-040
+###### Art. A2-26
 
-Huissier/ière-chef/fe de secteur à l'Office
-des poursuites
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Personnel d'intendance»:
 
-15
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 20 010 | Employé/e de maison | 04–06 | m |
+| 4 20 030 | Employé/e de lingerie | 04–06 | m |
+| 4 20 050 | Employé/e de cafétéria | 04–06 | m |
+| 4 20 070 | Gouvernant/e | 08–12 |  |
 
-050
+### 4 25 Entretien des immeubles
 
-…
+###### Art. A2-27
 
-060
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Entretien des immeubles»:
 
-Huissier/ière à l'Office des faillites
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 25 010 | Personnel de nettoyage | 03–05 |  |
+| 4 25 030 | Aide-concierge | 04–06 |  |
+| 4 25 050 | Concierge | 11 | m |
+| 4 25 070 | Chef/fe concierge | 12–13 |  |
 
-11
+### 4 30 Entretien des routes
 
-070
+###### Art. A2-28
 
-Substitut à l’Office des faillites
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Entretien des routes»:
 
-20
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 30 010 | Cantonnier/ière | 06–08 | m |
+| 4 30 050 | Chauffeur/e cantonnier/ière | 09 | m |
+| 4 30 070 | Chauffeur/e machiniste | 09 | m |
+| 4 30 110 | Chef/fe d'équipe | 12 | m |
 
-090
+### 4 40 Surveillance
 
-Préposé/e à l’Office des poursuites
+###### Art. A2-29
 
-22–26
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Surveillance»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 40 010 | Garde-faune | 14–15 | m |
+| 4 40 020 | Surveillant/e des réserves naturelles | 13–14 |  |
+| 4 40 030 | Surveillant/e de musée | 08–10 | m |
 
-110
+### 4 45 Forêts
 
-Greffier/ière de 1re instance
+###### Art. A2-30
 
-21–24
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Forêts»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 45 010 | Travailleur/euse de forêt | 05–08 | m |
+| 4 45 030 | Forestier/ière bûcheron/ne qualifié/e | 10 | m |
+| 4 45 050 | Forestier/ière bûcheron/ne spécialisé/e | 11 | m |
+| 4 45 070 | Chef/fe d'équipe (forestier/ière bûcheron/ne) | 12 | m |
+| 4 45 090 | Contremaître/sse forestier/ière | 14 |  |
 
-120
+### 4 50 Personnel de cuisine
 
-Greffier/ière-chef/fe de 1re instance
+###### Art. A2-31
 
-25–27
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Manuel et exploitation» est la suivante pour le sous-domaine «Personnel de cuisine»:
 
-130
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 4 50 010 | Employé/e de cuisine | 04–06 | m |
+| 4 50 030 | Cuisinier/ière | 08–12 | c |
+| 4 50 050 | Sous-chef/fe cuisinier/ière | 13 | m |
+| 4 50 070 | Chef/fe cuisinier/ière | 14–16 | m |
 
-Greffier/ière au Tribunal cantonal
+## 5 00 TECHNIQUE ET SCIENTIFIQUE
 
-23–24
+### 5 10 Domaine général technique et scientifique
 
-150
+###### Art. A2-32
 
-…
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Domaine général technique et scientifique»:
 
-170
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 10 010 | Employé/e technique | 06–08 |  |
+| 5 10 030 | Employé/e technique qualifié/e | 08–10 |  |
+| 5 10 050 | Dessinateur/trice | 08–12 |  |
+| 5 10 070 | Préparateur/trice en sciences | 10–11 | m |
+| 5 10 080 | Préparateur/trice humain | 10–13 |  |
+| 5 10 090 | Assistant/e technique | 12–14 |  |
+| 5 10 110 | Collaborateur/trice technique | 12–14 | m |
+| 5 10 130 | Collaborateur/trice technique supérieur/e | 16–18 | c |
+| 5 10 170 | Chef/fe technique | 16–18 |  |
+| 5 10 190 | Technicien/ne | 12–14 |  |
+| 5 10 220 | Inspecteur/trice du travail | 17–21 |  |
+| 5 10 230 | Collaborateur/trice technique diplômé/e B | 16–18 | m |
+| 5 10 240 | Collaborateur/trice technique diplômé/e A | 18–20 | m |
+| 5 10 250 | Adjoint/e du/de la chef/fe d'un service technique | 16–22 |  |
+| 5 10 270 | Chef/fe d'un service technique | 18–24 |  |
+| 5 10 290 | Chef/fe de section/secteur HES | 20–24 |  |
+| 5 10 330 | Chef/fe de section EPF/universitaire – Chef/fe de secteur EPF/universitaire | 24–28 |  |
 
-…
+### 5 15 Office de la circulation et de la navigation (OCN)
 
-180
+###### Art. A2-33
 
-…
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Office de la circulation et de la navigation (OCN)»:
 
-210
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 15 010 | Expert/e de la circulation | 12–13 | c |
+| 5 15 030 | Expert/e principal/e de la circulation | 14–15 | c |
+| 5 15 050 | Chef/fe expert/e de la circulation | 16–18 |  |
 
-…
+### 5 20 Musées – Monuments historiques
 
-220
+###### Art. A2-34
 
-Greffier/ière-rapporteur/e
-cantonal
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Musées – Monuments historiques»:
 
-230
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 20 030 | Rédacteur/trice responsable d'inventaire | 22–24 |  |
+| 5 20 050 | Restaurateur/trice d'art | 18–20 |  |
 
-…
+### 5 25 Archéologie (SAEF)
 
-240
+###### Art. A2-35
 
-…
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Archéologie (SAEF)»:
 
-280
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 25 020 | Technicien/ne de fouille spécialisé/e | 16 |  |
+| 5 25 030 | Assistant/e scientifique SAEF | 18–20 | m |
+| 5 25 050 | Chef/fe de secteur SAEF | 22–24 |  |
 
-…
+### 5 30 Forêts
 
-290
+###### Art. A2-36
 
-…
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Forêts»:
 
-310
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 30 010 | Forestier/ière | 15–16 | m |
+| 5 30 030 | Ingénieur/e forestier/ière d'arrondissement | 28 |  |
 
-…
+### 5 35 Laboratoire
 
-320
+###### Art. A2-37
 
-Magistrat/e de 1re instance
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Laboratoire»:
 
-330
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 35 070 | Laborantin/e | 11–12 | m |
+| 5 35 090 | Laborantin/e spécialisé/e | 13–14 | m |
+| 5 35 110 | Laborantin/e-chef/fe | 15 | m |
+| 5 35 170 | Chef/fe de laboratoire EPF/universitaire | 24–28 |  |
 
-...
+### 5 37 Service de la sécurité alimentaire et des affaires vétérinaires (SAAV)
 
-2 20
+###### Art. A2-38
 
-Gendarmerie
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Service de la sécurité alimentaire et des affaires vétérinaires (SAAV)»:
 
-010
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 37 020 | Assistant/e officiel/le au contrôle des viandes | 12–14 |  |
+| 5 37 040 | Contrôleur/euse des denrées alimentaires | 16–18 | m |
+| 5 37 060 | Inspecteur/trice cantonal/e des denrées alimentaires | 18–20 | m |
+| 5 37 110 | Vétérinaire officiel/le | 22–24 |  |
+| 5 37 120 | Vétérinaire officiel/le chef/fe de site | 26–27 |  |
 
-Convoyeur/euse
+### 5 50 Grangeneuve
 
-10–12
+###### Art. A2-39
 
-020
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Grangeneuve»:
 
-Chef/fe convoyeur/euse
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 50 030 | Conseiller/ère en économie familiale | 16–18 | m |
+| 5 50 150 | Sous-chef/fe d'exploitation Grangeneuve | 15–19 |  |
+| 5 50 170 | Chef/fe d'exploitation Grangeneuve | 17–21 |  |
+| 5 50 210 | Collaborateur/trice technique supérieur/e Grangeneuve | 15–18 |  |
+| 5 50 230 | Ingénieur/e Grangeneuve | 18–23 | m |
+| 5 50 250 | Collaborateur/trice scientifique Grangeneuve | 20–25 | m |
+| 5 50 270 | Adjoint/e du/de la chef/fe de station Grangeneuve | 28 |  |
+| 5 50 290 | Chef/fe de station Grangeneuve | 29 |  |
+| 5 50 310 | Sous-directeur/trice Grangeneuve | 31 |  |
 
-15
+### 5 60 Informatique
 
-030
+###### Art. A2-40
 
-Hôtesse de police
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Technique et scientifique» est la suivante pour le sous-domaine «Informatique»:
 
-10–12
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 5 60 010 | Collaborateur/trice helpdesk TIC | 10–12 |  |
+| 5 60 020 | Technicien/ne informatique | 10–16 |  |
+| 5 60 030 | Contrôleur/euse système TIC | 14–17 |  |
+| 5 60 040 | Administrateur/trice système TIC | 12–17 |  |
+| 5 60 050 | Manager d'application TIC | 16–21 |  |
+| 5 60 060 | Manager de services TIC | 19–21 |  |
+| 5 60 110 | Analyste de test TIC | 14–18 |  |
+| 5 60 120 | Informaticien/ne de gestion | 16–20 |  |
+| 5 60 130 | Manager de test TIC | 16–20 |  |
+| 5 60 140 | Développeur/euse de logiciels | 17–23 |  |
+| 5 60 150 | Ingénieur/e système TIC | 18–23 |  |
+| 5 60 160 | Data scientist | 17–23 |  |
+| 5 60 220 | Chef/fe de projet TIC | 20–24 |  |
+| 5 60 310 | Manager de la qualité TIC | 18–20 |  |
+| 5 60 320 | Responsable de la sécurité TIC | 21–25 |  |
+| 5 60 340 | Architecte TIC | 21–25 |  |
+| 5 60 440 | Chef/fe de secteur SITel | 18–24 |  |
+| 5 60 490 | Adjoint/e du/de la chef/fe de section SITel | 24–26 |  |
+| 5 60 510 | Chef/fe de section SITel | 27–28 |  |
 
-m
+## 6 00 MÉDICAL – PARAMÉDICAL – SOCIAL
 
-050
+### 6 10 Personnel extrahospitalier
 
-Policier/ière
+###### Art. A2-41
 
-16
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Personnel extrahospitalier»:
 
-m
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 10 020 | Assistant/e socio-éducatif/ive | 10 |  |
+| 6 10 040 | Educateur/trice de l'enfance | 14 |  |
+| 6 10 050 | Infirmier/ière diplômé/e CRS | 14 |  |
+| 6 10 070 | Infirmier/ière de santé publique | 18 | m |
+| 6 10 090 | Conseiller/ère en santé sexuelle et reproductive | 18 | m |
+| 6 10 110 | Formateur/trice en santé sexuelle | 18 | m |
+| 6 10 130 | Collaborateur/trice social/e | 13 |  |
+| 6 10 160 | Assistant/e social/e | 18–20 | m |
+| 6 10 190 | Logopédiste | 18–21 | m |
+| 6 10 210 | Thérapeute en psychomotricité | 20 | c |
+| 6 10 230 | Psychologue | 21–22 | m |
+| 6 10 250 | Psychologue spécialisé/e | 24–25 | m |
+| 6 10 270 | Médecin permanent/e | 27–31 |  |
+| 6 10 290 | Médecin-chef/fe adjoint/e | 30–33 |  |
 
-au
+### 6 20 Soins dentaires scolaires
 
-Tribunal 26–29
+###### Art. A2-42
 
-33
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Soins dentaires scolaires»:
 
-8
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 20 010 | Assistant/e dentaire | 09 | m |
+| 6 20 020 | Educateur/trice en hygiène dentaire | 09 | m |
+| 6 20 030 | Médecin dentiste | 30 |  |
+| 6 20 040 | Médecin orthodontiste | 31–33 |  |
+| 6 20 050 | Hygiéniste dentaire | 14 |  |
 
-m
+### 6 30 Personnel hospitalier
 
-122.72.21
+### 6 31 Médecins
 
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
+###### Art. A2-43
 
-CL
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Médecins»:
 
-070
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 31 010 | Médecin permanent/e | 27–31 |  |
+| 6 31 040 | Médecin-sous-directeur/trice | 34–35 |  |
 
-Agent/e spécialisé/e
+### 6 32 Pharmacien/ne/s – Chimistes
 
-17
+###### Art. A2-44
 
-090
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Pharmacien/ne/s – Chimistes»:
 
-Chef/fe de poste
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 32 010 | Pharmacien/ne | 20–21 |  |
+| 6 32 030 | Pharmacien/ne-chef/fe | 30–33 |  |
 
-16
+### 6 33 Personnel soignant
 
-m
+###### Art. A2-45
 
-210
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Personnel soignant»:
 
-Chef/fe de groupe
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 33 020 | Auxiliaire de santé | 06 |  |
+| 6 33 030 | Aide soignant/e | 07 |  |
+| 6 33 040 | Gestionnaire en intendance | 08 |  |
+| 6 33 050 | Nurse | 08 | m |
+| 6 33 060 | Assistant/e en soins et santé communautaire | 11–12 | m |
+| 6 33 070 | Infirmier/ière assistant/e CC CRS | 11 | m |
+| 6 33 080 | Aide en soins et accompagnement | 07 |  |
+| 6 33 110 | Homme sage-femme/sage-femme | 17 | m |
+| 6 33 130 | Infirmier/ière diplômé/e I | 12–14 | m |
+| 6 33 150 | Infirmier/ière | 17 | m |
+| 6 33 170 | Infirmier/ière spécialisé/e | 18–19 | m |
+| 6 33 180 | Expert/e en soins diplômé/e EPD ES | 20 | m |
+| 6 33 210 | Infirmier/ière-chef/fe adjoint/e d'unité de soins/secteur | 19–21 | m |
+| 6 33 230 | Infirmier/ière-chef/fe d'unité de soins/secteur | 21–23 | m |
+| 6 33 260 | Infirmier/ière enseignant/e | 21 | m |
+| 6 33 270 | Infirmier/ière responsable de l'enseignement | 22 | m |
+| 6 33 310 | Infirmier/ière-chef/fe adjoint/e de clinique/service | 21–22 | m |
+| 6 33 330 | Infirmier/ière-chef/fe de clinique/service | 23–25 | m |
+| 6 33 380 | Infirmier/ière-chef/fe de site | 25–29 | m |
 
-18–20
+### 6 34 Personnel médico-technique et thérapeutique
 
-m
+###### Art. A2-46
 
-230
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Personnel médico-technique et thérapeutique»:
 
-Sous-officier/ière spécialisé/e
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 34 040 | Agent/e de stérilisation | 05–06 | m |
+| 6 34 050 | Assistant/e en pharmacie | 11 | m |
+| 6 34 060 | Assistant/e technique en salle d'opération | 06–07 | m |
+| 6 34 130 | Animateur/trice | 10–12 |  |
+| 6 34 160 | Assistant/e médical/e | 11–12 |  |
+| 6 34 170 | Laborantin/e médical/e | 13–14 | m |
+| 6 34 180 | Technicien/ne en analyses biomédicales | 15–16 |  |
+| 6 34 190 | Masseur/euse | 12 |  |
+| 6 34 210 | Diététicien/ne | 16 |  |
+| 6 34 230 | Ergothérapeute | 17 | m |
+| 6 34 250 | Physiothérapeute | 17 | m |
+| 6 34 260 | Technicien/ne en salle d'opération | 16 | m |
+| 6 34 270 | Technicien/ne en radiologie | 17 | m |
+| 6 34 310 | Technicien/ne thérapeute spécialisé/e | 18–19 |  |
+| 6 34 330 | Adjoint/e du/de la chef/fe d'un secteur médico-technique | 18–21 | m |
+| 6 34 350 | Chef/fe d'un secteur médico-technique | 20–23 | m |
 
-20–22
+### 6 35 Personnel d'exploitation et d'intendance
 
-290
+###### Art. A2-47
 
-Chef/fe de section adjoint/e
+<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Médical – Paramédical – Social» est la suivante pour le sous-domaine «Personnel d'exploitation et d'intendance»:
 
-21
+| Codes | Fonctions | Classes | Statut |
+|---|---|---|---|
+| 6 35 010 | Vendeur/euse | 06–08 |  |
+| 6 35 090 | Intendant/e | 17–20 |  |
+| 6 35 110 | Chef/fe d'exploitation | 16–20 |  |
 
-410
+2022_122
 
-Chef/fe de section
+# Tableau des modifications – Par date d'adoption
 
-23–24
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 29.11.2022 | Acte | acte de base | 01.01.2023 | 2022_122 |
 
-430
+# Tableau des modifications – Par article
 
-Officier/ière spécialisé/e
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 29.11.2022 | 01.01.2023 | 2022_122 |
 
-24–26
-
-440
-
-Sous-chef/fe de la circulation
-
-24–25
-
-450
-
-Chef/fe de la police de la circulation
-
-26–28
-
-460
-
-Sous-chef/fe de région
-
-24–25
-
-470
-
-Chef/fe de région
-
-26–28
-
-490
-
-Chef/fe de corps adjoint/e
-
-29
-
-510
-
-Chef/fe de corps
-
-30–32
-
-2 30
-
-Sûreté
-
-010
-
-Inspecteur/trice
-
-17
-
-070
-
-Agent/e spécialisé/e
-
-17
-
-210
-
-Chef/fe de groupe
-
-18–20
-
-230
-
-Sous-officier/ière spécialisé/e
-
-20–22
-
-290
-
-Chef/fe de brigade adjoint/e
-
-21
-
-410
-
-Chef/fe de brigade
-
-23–24
-
-430
-
-Officier/ière spécialisé/e
-
-24–26
-
-470
-
-Chef/fe de secteur
-
-26–28
-
-490
-
-Chef/fe de corps adjoint/e
-
-29
-
-510
-
-Chef/fe de corps
-
-30–32
-
-2 35
-
-Services généraux
-
-070
-
-Agent/e spécialisé/e
-
-17
-
-210
-
-Chef/fe de groupe
-
-18–20
-
-230
-
-Sous-officier/ière spécialisé/e
-
-20–22
-
-290
-
-Chef/fe de section adjoint/e
-
-21
-
-410
-
-Chef/fe de section
-
-22–23
-
-430
-
-Officier/ière spécialisé/e
-
-24–26
-9
-
-m
-
-m
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-470
-
-Chef/fe de secteur
-
-24–26
-
-490
-
-Chef/fe des services généraux adjoint/e
-
-27
-
-510
-
-Chef/fe des services généraux
-
-29–31
-
-2 40
-
-Etablissement de détention fribourgeois
-(EDFR)
-
-010
-
-Agent/e de détention
-
-15
-
-020
-
-Chef/fe de secteur
-
-17–18
-
-030
-
-…
-
-040
-
-Chef/fe de section
-
-050
-
-…
-
-060
-
-Chef/fe de division
-
-2 50
-
-…
-
-010
-
-…
-
-030
-
-…
-
-050
-
-…
-
-3 00
-
-Enseignement
-
-3 10
-
-Ecoles primaires
-
-010
-
-Enseignant/e primaire 1H–2H
-
-18
-
-m
-
-030
-
-Enseignant/e d’activités créatrices
-
-16
-
-m
-
-050
-
-Enseignant/e primaire 3H–8H
-
-18
-
-m
-
-070
-
-Enseignant/e de classe spéciale et de 22
-soutien
-Adjoint/e
-du/de
-la
-responsable 20
-d’établissement
-
-c
-
-110
-
-m
-
-19–21
-26
-
-120
-
-Responsable d’établissement
-
-3 20
-
-Ecoles du cycle d’orientation (CO)
-
-050
-
-Enseignant/e de branches spéciales CO
-
-18–22
-
-060
-
-Educateur/trice spécialisé/e
-
-18
-
-070
-
-Enseignant/e de classe de soutien CO
-
-22
-
-c
-
-110
-
-Enseignant/e du CO
-
-22
-
-c
-
-150
-
-Adjoint/e du/de la directeur/trice école du 24
-CO
-10
-
-24
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-160
-
-Directeur/trice école du CO
-
-28
-
-m
-
-3 30
-
-Ecoles professionnelles initiales
-
-010
-
-…
-
-030
-
-Maître/sse professionnel/elle
-
-22–25
-
-c
-
-070
-
-Doyen/ne EP
-
-25–27
-
-m
-
-110
-
-Directeur/trice d'une école de formation 30
-professionnelle initiale
-
-3 35
-
-Ecoles supérieures (ES)
-
-030
-
-Enseignant/e ES
-
-050
-
-…
-
-090
-
-Doyen/ne EM
-
-3 40
-
-Hautes écoles spécialisées
-(HEG-FR, HETS-FR, HEIA-FR, HEdS-FR)
-
-010
-
-Collaborateur/trice technique EIA
-
-17–20
-
-030
-
-Chef/fe de secteur EIA
-
-050
-
-Praticien/ne formateur/trice HES
-
-22–24
-Rémunération par
-indemnité
-
-070
-
-…
-
-110
-
-Chargé/e de cours HES
-
-25
-
-130
-
-Maître/sse d’enseignement HES
-
-25
-
-150
-
-Professeur/e HES assistant/e
-
-25
-
-170
-
-Professeur/e HES associé/e
-
-26–27
-
-190
-
-Professeur/e HES ordinaire
-
-28
-
-m
-
-22–25
-26
-
-+ indemnité *
-*)
-
-cf. règlement de la HES-SO//FR sur l’accès à
-la fonction de professeur-e HES ordinaire
-pour le corps professoral de la Haute Ecole
-spécialisée de Suisse occidentale//Fribourg
-(HES-SO//FR).
-
-3 45
-
-Haute Ecole pédagogique Fribourg (HEPPH FR)
-
-040
-
-…
-
-060
-
-…
-11
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-080
-
-Doyen/ne HEP
-
-28–29
-
-090
-
-…
-
-110
-
-Chargé/e de cours HEP
-
-23–25
-
-130
-
-Maître/sse d’enseignement HEP
-
-25
-
-150
-
-Professeur/e HEP assistant/e
-
-25
-
-170
-
-Professeur/e HEP associé/e
-
-26–27
-
-190
-
-Professeur/e HEP ordinaire
-
-28
-
-3 47
-
-…
-
-080
-
-…
-
-120
-
-…
-
-160
-3 50
-
-…
-Ecoles du degré secondaire supérieur
-(DSS)
-
-090
-
-Enseignant/e DSS
-
-110
-
-Proviseur/e de collège
-
-120
-
-Directeur/trice d’une
-secondaire supérieur
-
-école
-
-3 60
-
-Consultant-e-s
-scolaires
-
-inspecteurs/trices
-
-010
-
-Collaborateur/trice pédagogique
-
-19–25
-
-020
-
-Conseiller/ère pédagogique
-
-21
-
-030
-
-…
-
-050
-070
-
-…
-Conseiller/ère
-en
-orientation 22
-professionnelle, universitaire et de carrière
-
-090
-
-Administrateur/trice d’école
-
-19–24
-
-110
-
-Inspecteur/trice scolaire
-
-26–29
-
-130
-
-Directeur/trice école du CO
-
-26–27
-
-150
-
-Directeur/trice d’une école de formation 25–28
-professionnelle
-
-170
-
-Directeur/trice école du degré secondaire 28–29
-supérieur
-
-–
-
-12
-
-du
-
-25
-
-m
-
-27
-
-m
-
-degré 30
-
-m
-
-m
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-3 70
-
-Conservatoire (CF)
-
-010
-
-Professeur/e non diplômé/e CF
-
-11–16
-
-030
-
-Professeur/e du Conservatoire
-
-17–20
-
-070
-
-…
-
-090
-
-Conseiller/ère
-musicales
-
-3 80
-
-Université (Uni)
-
-010
-
-Maître/sse de sport Uni
-
-23–25
-
-030
-
-Maître/sse assistant/e Uni
-
-25
-
-040
-
-Maître/sse d’enseignement et de recherche 28
-Uni
-
-050
-
-Lecteur/trice
-
-23–27
-
-070
-
-Collaborateur/trice d’institut Uni
-
-19–23
-
-080
-
-Administrateur/trice de faculté
-
-22–24
-
-090
-
-Adjoint/e du directeur/trice d’institut Uni
-
-25–26
-
-110
-
-Directeur/trice d’institut Uni
-
-31
-
-130
-
-Professeur associé/e
-
-31
-
-140
-
-Professeur/e extraordinaire
-
-35
-
-150
-
-Professeur/e ordinaire
-
-36
-
-4 00
-
-Manuel et exploitation
-
-4 10
-
-Manuel
-
-010
-
-…
-
-030
-
-Ouvrier/ière spécialisé/e
-
-04–06
-
-m
-
-050
-
-Ouvrier/ière qualifié/e
-
-08–10
-
-m
-
-070
-
-Contremaître
-
-13–15
-
-090
-
-Chef d’atelier
-
-13–15
-
-4 15
-
-Magasiniers
-
-010
-
-Responsable de matériel
-
-07–09
-
-030
-
-Magasinier/ière
-
-07–09
-
-050
-
-Chef magasinier/ière
-
-10–12
-
-4 20
-
-Personnel d’intendance
-
-artistique
-
-de
-
-13
-
-m
-
-branches 25
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-010
-
-Employé/e de maison
-
-04–06
-
-m
-
-030
-
-Employé/e de lingerie
-
-04–06
-
-m
-
-050
-
-Employé/e de cafétéria
-
-04–06
-
-m
-
-070
-
-Gouvernante
-
-08–12
-
-090
-
-Intendante
-
-17–19
-
-4 25
-
-Entretien des immeubles
-
-010
-
-Personnel de nettoyage
-
-03–05
-
-030
-
-Aide-concierge
-
-04–06
-
-050
-
-Concierge
-
-11
-
-070
-
-Chef concierge
-
-12–13
-
-4 30
-
-Entretien des routes
-
-010
-
-Cantonnier/ière
-
-030
-
-...
-
-050
-
-m
-
-06–08
-
-m
-
-Chauffeur/e cantonnier/ière
-
-09
-
-m
-
-070
-
-Chauffeur/e machiniste
-
-09
-
-m
-
-110
-
-Chef d’équipe
-
-12
-
-m
-
-130
-
-Chef d’exploitation
-
-13–15
-
-4 35
-
-Archéologie (SAEF)
-
-010
-
-Fouilleur/euse
-
-05–07
-
-m
-
-030
-
-Restaurateur/trice SAEF
-
-08–10
-
-m
-
-4 40
-
-Surveillance
-
-010
-
-Garde-faune
-
-14–15
-
-m
-
-020
-
-Surveillant/e des réserves naturelles
-
-13–14
-
-030
-
-Surveillant/e de musée
-
-08–10
-
-m
-
-050
-
-…
-
-4 45
-
-Forêts
-
-010
-
-Travailleur/euse de forêt
-
-05–08
-
-m
-
-030
-
-Forestier/ière bûcheron/ne qualifié/e
-
-10
-
-m
-
-050
-
-Forestier/ière bûcheron/ne spécialisé/e
-
-11
-
-m
-
-070
-
-Chef/fe d’équipe (forestier/ière
-bûcheron/ne)
-
-12
-
-m
-
-14
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-090
-
-Contremaître/sse forestier/ière
-
-14
-
-4 50
-
-Cuisines
-
-010
-
-Employé/e de cuisine
-
-04–06
-
-m
-
-030
-
-Cuisinier/ière
-
-08–12
-
-c
-
-050
-
-Sous-chef/fe cuisinier/ière
-
-13
-
-m
-
-070
-
-Chef/fe cuisinier/ière
-
-14–16
-
-m
-
-4 60
-
-Arsenal (ARS)
-
-010
-
-Employé/e d’exploitation ARS
-
-030
-
-Employé/e d’exploitation spécialisé/e ARS 06–09
-
-050
-
-Ouvrier/ière qualifié/e ARS
-
-070
-
-Contremaître remplaçant/e d’exploitation 11–13
-ARS
-
-090
-
-Contremaître d’exploitation ARS
-
-5 00
-
-Technique et scientifique
-
-5 10
-
-Domaine général technique et scientifique
-
-010
-
-Employé/e technique
-
-06–08
-
-030
-
-Employé/e technique qualifié/e
-
-08–10
-
-050
-
-Dessinateur/trice
-
-08–12
-
-070
-
-Préparateur/trice en sciences
-
-10–11
-
-080
-
-Préparateur/trice humain
-
-10–13
-
-090
-
-Assistant/e technique
-
-12–14
-
-110
-
-Collaborateur/trice technique
-
-12–14
-
-m
-
-130
-
-Collaborateur/trice technique supérieur/e
-
-16–18
-
-c
-
-150
-
-Chef de chantier diplômé/e
-
-16–18
-
-170
-
-Chef technique
-
-16–18
-
-190
-
-Technicien/ienne
-
-12–14
-
-210
-
-Technicien/ienne ET
-
-16–18
-
-220
-
-Inspecteur/trice du travail
-
-17–21
-
-230
-
-Collaborateur/trice technique diplômé/e B
-
-16–18
-
-m
-
-240
-
-Collaborateur/trice technique diplômé/e A
-
-18–20
-
-m
-
-250
-
-Adjoint/e du chef d’un service technique
-
-16–22
-
-15
-
-04–05
-08–12
-
-12–15
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-270
-
-Chef d’un service technique
-
-18–24
-
-290
-
-Chef/fe de section/secteur HES
-
-20–24
-
-310
-
-…
-
-330
-
-Chef de section EPF/universitaire – Chef de 24–28
-secteur EPF/universitaire
-
-5 15
-
-Expertise de véhicules et examen de
-conduite
-
-010
-
-Expert/e de la circulation
-
-12–13
-
-c
-
-030
-
-Expert/e principal/e de la circulation
-
-14–15
-
-c
-
-050
-
-Chef/fe expert/e de la circulation
-
-16–18
-
-5 20
-
-Musée – monuments historiques
-
-010
-
-Rédacteur/trice d’inventaire
-
-20
-
-030
-
-Rédacteur/trice responsable d’inventaire
-
-22–24
-
-050
-
-Restaurateur/trice d’art
-
-18–20
-
-070
-
-…
-
-5 25
-
-Archéologie (SAEF)
-
-010
-
-Technicien/ne de fouille
-
-13
-
-020
-
-Technicien/ne de fouille spécialisé/e
-
-16
-
-030
-
-Assistant/e scientifique SAEF
-
-18–20
-
-050
-
-Chef de secteur SAEF
-
-22–24
-
-5 30
-
-Forêts
-
-010
-
-Forestier/ière
-
-030
-
-Ingénieur/e forestier/ière d’arrondissement 28
-
-5 35
-
-Laboratoire
-
-010
-
-Aide de laboratoire
-
-03–05
-
-030
-
-Aide-laborantin/ine
-
-06–08
-
-050
-
-Laboriste
-
-10–12
-
-070
-
-Laborantin/ine
-
-11–12
-
-m
-
-090
-
-Laborantin/ine spécialisé/e
-
-13–14
-
-m
-
-110
-
-Laborantin/ine- chef/fe
-
-15
-
-m
-
-130
-
-Contrôleur/euse des denrées alimentaires
-
-16–18
-
-m
-
-15–16
-
-16
-
-m
-m
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-140
-
-Inspecteur/trice cantonal/e des denrées 18–20
-alimentaires
-
-150
-
-Chef de laboratoire ETS
-
-20–24
-
-170
-
-Chef de laboratoire EPF/universitaire
-
-24–28
-
-5 37
-
-Service vétérinaire
-
-020
-
-Assistant/e officiel/le au contrôle des 12–14
-viandes
-
-030
-
-Vétérinaire officiel/le
-
-22–24
-
-050
-
-Vétérinaire officiel/le chef/fe de site
-
-26–27
-
-5 40
-
-Protection civile (PC)
-
-010
-
-Instructeur/trice PC
-
-030
-
-…
-
-050
-
-…
-
-070
-
-…
-
-090
-
-…
-
-5 50
-
-Grangeneuve
-
-010
-
-Maître/sse de pratique Grangeneuve
-
-09–15
-
-030
-
-Conseiller/ère en économie familiale
-
-16–18
-
-050
-
-Directeur/trice école ménagère agricole
-
-19
-
-070
-
-...
-
-090
-
-Inspecteur/trice de laiterie
-
-16–20
-
-110
-
-Chef d’atelier Grangeneuve
-
-19
-
-130
-
-Chef de la culture maraîchère Grangeneuve 20
-
-150
-
-Sous-chef d’exploitation Grangeneuve
-
-15–19
-
-170
-
-Chef d’exploitation Grangeneuve
-
-17–21
-
-190
-210
-
-Technicien/ienne Grangeneuve
-10–12
-Collaborateur/trice technique supérieur/e 15–18
-Grangeneuve
-
-230
-
-Ingénieur/e Grangeneuve
-
-18–23
-
-m
-
-250
-
-Collaborateur/trice scientifique
-Grangeneuve
-
-20–25
-
-m
-
-270
-
-Adjoint/e du chef de station Grangeneuve
-
-28
-
-14–16
-
-17
-
-m
-
-c
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-290
-
-Chef de station Grangeneuve
-
-29
-
-310
-
-Sous-directeur/trice Grangeneuve
-
-31
-
-5 55
-
-Etablissement cantonal d’assurance des
-bâtiments (ECAB)
-
-010
-
-Inspecteur/trice IEI
-
-17–20
-
-030
-
-Inspecteur/trice du feu d’arrondissement
-
-17–20
-
-050
-
-Adjoint/e à l’inspecteur cantonal ECAB
-
-20–22
-
-070
-
-Inspecteur/trice des taxes et sinistres
-
-22–24
-
-090
-
-Inspecteur/trice technique des sapeurs- 22–24
-pompiers
-
-110
-
-Inspecteur/trice cantonal/e des IEI
-
-23–25
-
-130
-
-Inspecteur/trice cantonal/e du feu
-
-24–26
-
-5 60
-
-Informatique
-
-010
-
-Collaborateur/trice helpdesk TIC
-
-10–12
-
-020
-
-Technicien/ne informatique
-
-10–16
-
-030
-
-Contrôleur/euse système TIC
-
-14–17
-
-040
-
-Administrateur/trice système TIC
-
-12–17
-
-050
-
-Manager d’application TIC
-
-16–21
-
-060
-
-Manager de services TIC
-
-19–21
-
-070
-
-…
-
-090
-
-…
-
-110
-
-Analyste de test TIC
-
-14–18
-
-120
-
-Informaticien/ne de gestion
-
-16–20
-
-130
-
-Manager de test TIC
-
-16–20
-
-140
-
-Développeur/euse de logiciels
-
-17–23
-
-150
-
-Ingénieur/e système TIC
-
-18–23
-
-160
-
-Data scientist
-
-17–23
-
-170
-
-…
-
-190
-
-…
-
-210
-
-…
-
-220
-
-Chef/fe de projet TIC
-
-20–24
-
-18
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-230
-
-…
-
-250
-
-…
-
-270
-
-…
-
-290
-
-…
-
-310
-
-Manager de la qualité TIC
-
-18–20
-
-320
-
-Responsable de la sécurité TIC
-
-21–25
-
-330
-
-…
-
-340
-
-Architecte TIC
-
-350
-
-...
-
-370
-
-...
-
-390
-
-…
-
-410
-
-…
-
-430
-
-…
-
-440
-
-Chef/fe de secteur SITel
-
-450
-
-...
-
-470
-
-...
-
-490
-
-Adjoint/e du chef de section SITel
-
-24–26
-
-510
-
-Chef/fe de section SITel
-
-27–28
-
-6 00
-
-Médical – paramédical – social
-
-6 10
-
-Personnel extrahospitalier
-
-010
-
-Animateur/trice d’un centre d’étudiants
-
-10
-
-020
-
-Assistant/e socio-éducatif/ive
-
-10
-
-030
-
-…
-
-040
-
-Educateur/trice de l’enfance
-
-14
-
-050
-
-Infirmier/ière diplômé/e CRS
-
-14
-
-070
-
-Infirmier/ière de santé publique
-
-18
-
-m
-
-090
-
-Conseiller/ère en santé sexuelle
-et reproductive
-
-18
-
-m
-
-110
-
-Formateur/trice en santé sexuelle
-
-18
-
-m
-
-130
-
-Collaborateur/trice social/e
-
-13
-
-150
-
-…
-
-21–25
-
-18–24
-
-19
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-160
-
-Assistant/e social/e
-
-18–20
-
-m
-
-170
-
-...
-
-190
-
-Logopédiste
-
-18–21
-
-m
-
-210
-
-Thérapeute en psychomotricité
-
-20
-
-c
-
-230
-
-Psychologue
-
-21–22
-
-m
-
-250
-
-Psychologue spécialisé/e
-
-24–25
-
-m
-
-270
-
-Médecin permanent
-
-27–31
-
-290
-
-Médecin-chef adjoint/e
-
-30–33
-
-310
-
-...
-
-6 20
-
-Soins dentaires scolaires
-
-010
-
-Assistant/e dentaire
-
-09
-
-m
-
-020
-
-Educateur/trice en hygiène dentaire
-
-09
-
-m
-
-030
-
-Médecin dentiste
-
-30
-
-040
-
-Médecin orthodontiste
-
-31–33
-
-050
-
-Hygiéniste dentaire
-
-14
-
-6 30
-
-Personnel hospitalier
-
-6 31
-
-Médecins
-
-010
-
-Médecin permanent
-
-27–31
-
-040
-
-Médecin-sous-directeur/trice
-
-34–35
-
-6 32
-
-Pharmaciens – chimistes
-
-010
-
-Pharmacien/ienne
-
-20–21
-
-030
-
-Pharmacien/ienne-chef
-
-30–33
-
-050
-
-Biochimiste
-
-30–33
-
-6 33
-
-Personnel soignant
-
-010
-
-…
-
-020
-
-Auxiliaire de soins
-
-06
-
-030
-
-Aide soignant/e
-
-07
-
-040
-
-Gestionnaire en intendance
-
-08
-
-050
-
-Nurse
-
-060
-
-Assistant/e
-en
-communautaire
-
-soins
-
-20
-
-et
-
-08
-
-m
-
-santé 11–12
-
-m
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-070
-
-Infirmier/ière assistant/e CC CRS
-
-11
-
-080
-
-Aide en soins et accompagnement
-
-07
-
-090
-
-Infirmier/ière
-spécialisé/e
-
-CC
-
-CRS 11
-
-m
-
-110
-
-Homme sage-femme/sage-femme
-
-17
-
-m
-
-130
-
-Infirmier/ière diplômé/e I
-
-12–14
-
-m
-
-150
-
-Infirmier/ière
-
-17
-
-m
-
-170
-
-Infirmier/ière spécialisé/e
-
-18 – 19
-
-m
-
-180
-
-Expert/e en soins diplômé/e EPD ES
-
-20
-
-210
-
-Infirmier/ière-chef/fe adjoint/e d'unité
-de soins/secteur
-Infirmier/ière-chef/fe d’unité de soins/
-secteur
-
-19–21
-
-m
-m
-
-21–23
-
-m
-
-21
-
-m
-
-de 22
-
-m
-
-230
-
-assistant/e
-
-250
-
-...
-
-260
-
-Infirmier/ière enseignant/e
-
-270
-
-Infirmier/ière
-l’enseignement
-
-290
-
-Infirmier/ière responsable de l’hygiène 17–18
-hospitalière
-Infirmier/ière-chef/fe adjoint/e
-21–22
-de clinique/service
-
-310
-
-responsable
-
-m
-
-m
-
-330
-
-Infirmier/ière-chef/fe de clinique/service
-
-23–25
-
-380
-
-Infirmier/ière-chef/fe de site
-
-25–29
-
-390
-
-Infirmier/ière-chef général/e
-
-27–29
-
-6 34
-
-Personnel
-thérapeutique
-
-010
-
-Aide-animateur/trice
-
-06–07
-
-030
-
-Aide-moniteur/trice
-
-06–07
-
-040
-
-Agent/e de stérilisation
-
-05–06
-
-m
-
-050
-
-Assistant/e en pharmacie
-
-11
-
-m
-
-060
-
-Assistant/e technique en salle d’opération
-
-06–07
-
-m
-
-070
-
-Aide de pathologie
-
-06–09
-
-090
-
-Moniteur/trice d’atelier
-
-10–12
-
-médico-technique
-
-21
-
-m
-m
-
-et
-
-122.72.21
-
-Personnel de l'Etat, classification des fonctions – A
-Fonctions :
-
-CL
-
-110
-
-Moniteur/trice socioprofessionnel/elle
-
-10–12
-
-130
-
-Animateur/trice
-
-10–12
-
-150
-
-Employé/e de laboratoire
-
-06–08
-
-160
-
-Assistant/e médical/e
-
-11–12
-
-170
-
-Laborantin/e médical/e
-
-13–14
-
-180
-
-Technicien/ne en analyses biomédicales
-
-15–16
-
-190
-
-Masseur/euse
-
-12
-
-210
-
-Diététicien/ne
-
-16
-
-230
-
-Ergothérapeute
-
-17
-
-m
-
-250
-
-Physiothérapeute
-
-17
-
-m
-
-260
-
-Technicien/ne en salle d’opération
-
-16
-
-m
-
-270
-
-Technicien/ne en radiologie
-
-17
-
-m
-
-310
-
-Technicien/ne thérapeute spécialisé/e
-
-18–19
-
-330
-
-Adjoint/e du/de la chef/fe d’un secteur 18–21
-médico-technique
-
-m
-
-350
-
-Chef/fe d’un secteur médico-technique
-
-m
-
-370
-
-…
-
-6 35
-
-Personnel d’exploitation et d’intendance
-
-010
-
-Vendeur/euse
-
-06–08
-
-030
-
-Postier/ière
-
-08–12
-
-050
-
-Portier de nuit
-
-08–12
-
-070
-
-Intendante adjointe
-
-14–15
-
-090
-
-Intendante
-
-19–20
-
-110
-
-Chef d’exploitation
-
-16–20
-
-130
-
-Sous-directeur/trice technique
-
-27–29
-
-22
-
-20–23
-
-m
+[^1]: Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur‑e HES ordinaire pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR).
