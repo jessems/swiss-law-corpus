@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "435.141"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/79216/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15950"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 435.141
 Verordnung über den Natur- und
 Heimatschutz
-Vom 14. November 1980 (Stand 1. Januar 2010)
+Vom 14. November 1980 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 126 des Planungs- und Baugesetzes vom 3. Dezember 19781)
@@ -32,7 +32,8 @@ Landwirtschaft11) und den Wald12).*
 B. Förderung
 1
 Der Kanton und die Gemeinden fördern die Bestrebungen des Natur- und
-Heimatschutzes insbesondere auf der Grundlage von Inventaren sowie Naturkonzepten durch Beiträge an die Durchführung freiwilliger Massnahmen, durch Publikationen, durch den Unterricht in der Schule und auf andere geeignete Weise.
+Heimatschutzes insbesondere auf der Grundlage von Inventaren sowie Naturkonzepten durch Beiträge an die Durchführung freiwilliger Massnahmen, durch Publikationen, durch den Unterricht in der Schule und auf
+andere geeignete Weise.
 § 3
 C. Aufgabe und Zuständigkeit
 1
@@ -74,7 +75,8 @@ GS 88, 476
 Die Regionalplanungsorganisationen handeln aufgrund des Planungsund Baugesetzes im Rahmen ihrer Statuten.
 3
 Massnahmen von kantonaler Bedeutung trifft der Kanton. Er ergreift
-nach Anhörung der betroffenen Regionalplanungsorganisation oder Gemeinde auch Schutzmassnahmen von regionaler oder kommunaler Bedeutung, wenn Region und Gemeinden nicht tätig werden.
+nach Anhörung der betroffenen Regionalplanungsorganisation oder
+Gemeinde auch Schutzmassnahmen von regionaler oder kommunaler Bedeutung, wenn Region und Gemeinden nicht tätig werden.
 2
 
 § 4
@@ -129,7 +131,8 @@ Für die Juraschutzzone gelten überdies die Vorschriften dieser Verordnung (dri
 a) Zuständigkeit und rechtliches Gehör
 1
 Verfügungen zum Schutz von einzelnen Objekten erlässt für den Kanton
-der Regierungsrat und für die Gemeinde der Gemeinderat, soweit die Gemeindeorganisation nichts anderes bestimmt.
+der Regierungsrat und für die Gemeinde der Gemeinderat, soweit die
+Gemeindeorganisation nichts anderes bestimmt.
 2
 
 435.141
@@ -142,9 +145,10 @@ b) Eröffnung und Rechtsmittel
 1
 Die Schutzverfügung ist zu begründen und den Betroffenen schriftlich zu
 eröffnen. Berührt die Verfügung einen grösseren Interessentenkreis, so ist
-sie überdies im Amtsblatt und im Publikationsorgan der betreffenden Gemeinde zu publizieren.
+sie überdies im Amtsblatt und im Publikationsorgan der betreffenden
+Gemeinde zu publizieren.
 2
-Schutzverfügungen des Gemeinderates sind mit der Rechtsmittelbelehrung zu versehen, wonach innert 10 Tagen seit Zustellung beim Regierungsrat Beschwerde geführt werden kann (§ 199 Gemeindegesetz1)).
+Schutzverfügungen des Gemeinderates sind mit der Rechtsmittelbelehrung zu versehen, wonach innert 10 Tagen seit Zustellung beim Regierungsrat Beschwerde geführt werden kann.*
 § 11
 c) Inhalt
 1
@@ -172,7 +176,7 @@ als es für den sofortigen Schutz notwendig ist.
 § 13* G. Interessenabwägung
 1
 In Fällen, in welchen zusammen mit den Interessen des Natur- und Heimatschutzes auch andere Interessen abzuwägen sind, ist die Verordnung
-über Verfahrenskoordination und Umweltverträglichkeitsprüfung2) anzuwenden.
+über Verfahrenskoordination und Umweltverträglichkeitsprüfung1) anzuwenden.
 § 14* H. Inventar
 1
 Das Bau- und Justizdepartement führt über sämtliche Schutzgebiete und
@@ -181,9 +185,7 @@ Schutzverfügungen von Kanton und Gemeinden ein Verzeichnis.
 Die Gemeinden haben dem Bau- und Justizdepartement von allen Schutzmassnahmen Kenntnis zu geben.
 
 1)
-2)
 
-BGS 131.1.
 BGS 711.15.
 
 3
@@ -193,7 +195,7 @@ BGS 711.15.
 1
 Zur Finanzierung der mit Massnahmen des Natur- und Heimatschutzes
 verbundenen Aufwendungen dient der Natur- und Heimatschutzfonds
-(§ 128 Planungs- und Baugesetz3)).
+(§ 128 Planungs- und Baugesetz2)).
 
 2. Allgemeine Schutzbestimmungen
 § 16
@@ -215,9 +217,8 @@ möglich, wenn übergeordnete öffentliche Interessen die Terrainveränderungen 
 § 18
 c) Rekultivierung
 1
-Die Errichtung und Erweiterung von Steinbrüchen, Kiesgruben und andern Materialentnahmestellen sowie Deponien darf nur bewilligt werden,
-wenn durch Bedingungen und Auflagen die Endgestaltung des Geländes
-sichergestellt ist.
+Die Errichtung und Erweiterung von Steinbrüchen, Kiesgruben und
+andern Materialentnahmestellen sowie Deponien darf nur bewilligt werden, wenn durch Bedingungen und Auflagen die Endgestaltung des Geländes sichergestellt ist.
 2
 Bei der Bewilligung ist darauf zu achten, dass das Gelände in kleinen
 Etappen abgebaut oder aufgefüllt und möglichst rasch instandgestellt
@@ -238,8 +239,7 @@ Die Waldgesetzgebung bleibt vorbehalten.*
 1
 Hecken und andere Lebensräume von bedrohten Tier- und Pflanzenarten
 dürfen weder entfernt noch vermindert werden. Das sachgemässe Zurückschneiden ist gestattet.
-
-3)
+2)
 
 4
 
@@ -298,7 +298,7 @@ a) Standort
 Bauten in der Juraschutzzone haben in besonderer Weise auf das Ortsund Landschaftsbild Rücksicht zu nehmen.
 1)
 
-BGS BGS 711.1.
+BGS 711.1.
 
 5
 
@@ -332,7 +332,8 @@ die Landschaft einzufügen. In der Regel sind für Fassaden erd- oder holzfarben
 Der Regierungsrat kann an ausserordentliche und nicht durch sonstige
 Beiträge gedeckte Mehraufwendungen, welche sich beim Bau, Ausbau
 oder Umbau von landwirtschaftlichen Wohn- und Betriebsgebäuden in der
-Juraschutzzone wegen Massnahmen des Natur- und Heimatschutzes ergeben, aus dem Natur- und Heimatschutzfonds Beiträge leisten oder die Kosten ganz übernehmen.
+Juraschutzzone wegen Massnahmen des Natur- und Heimatschutzes ergeben, aus dem Natur- und Heimatschutzfonds Beiträge leisten oder die
+Kosten ganz übernehmen.
 2
 Der Regierungsrat erlässt über die Beitragsvoraussetzungen besondere
 Richtlinien.
@@ -352,10 +353,8 @@ weitergehende Vorschriften kommunaler, regionaler oder kantonaler Schutzgebiete,
 6
 
 435.141
-
 4. Weitere Gebiete von besonderer Schönheit
 und Eigenart
-
 § 30
 Weitere Gebiete von besonderer Schönheit und Eigenart
 1
@@ -469,7 +468,7 @@ GS 82, 132.
 GS 82, 129.
 
 435.141
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 07.05.1996
 07.05.1996
@@ -505,6 +504,8 @@ Beschluss
 22.12.2009
 22.12.2009
 22.12.2009
+13.09.2022
+13.09.2022
 
 Inkrafttreten
 01.01.1997
@@ -541,6 +542,8 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2023
+01.01.2023
 
 Element
 § 20
@@ -577,6 +580,8 @@ Element
 § 37
 § 38
 § 39
+§ 10 Abs. 2
+§ 20 Abs. 7
 
 Änderung
 totalrevidiert
@@ -613,14 +618,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2022, 34
+GS 2022, 34
 
 9
 
 435.141
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 2
 §2
@@ -630,6 +638,7 @@ Element
 § 7 Abs. 2
 § 7 Abs. 3
 § 8 Abs. 2
+§ 10 Abs. 2
 § 13
 § 14
 § 15
@@ -640,6 +649,7 @@ Element
 § 20
 § 20 Abs. 2
 § 20 Abs. 3
+§ 20 Abs. 7
 § 20 Abs. 7
 § 21
 § 28
@@ -668,6 +678,7 @@ Beschluss
 22.12.2009
 22.12.2009
 22.12.2009
+13.09.2022
 22.11.2005
 22.11.2005
 22.11.2005
@@ -679,6 +690,7 @@ Beschluss
 22.11.2005
 22.11.2003
 22.11.2005
+13.09.2022
 22.11.2005
 22.11.2005
 22.12.2009
@@ -704,6 +716,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2023
 01.04.2006
 01.04.2006
 01.04.2006
@@ -715,6 +728,7 @@ Inkrafttreten
 01.04.2006
 01.04.2006
 01.04.2006
+01.01.2023
 01.04.2006
 01.04.2006
 01.01.2010
@@ -740,6 +754,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -751,6 +766,7 @@ totalrevidiert
 geändert
 geändert
 eingefügt
+geändert
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -768,4 +784,6 @@ totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2022, 34
+GS 2022, 34
 -
