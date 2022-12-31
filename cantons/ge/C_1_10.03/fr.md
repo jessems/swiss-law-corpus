@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/218276/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi s
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2020
+Dernières modifications au 1er janvier 2023
 
 Règlement d’application de
 certaines dispositions de la loi
@@ -31,11 +31,14 @@ septembre 2015;(10)
 vu l'article 1 de la loi pénale genevoise, du 17 novembre 2006,
 arrête :
 
-Chapitre I(8)
+Chapitre I
+
+(8)
 
 Commission consultative de l'école inclusive
 
-Art. 1(8) Mission
+Art. 1(8)
+Mission
 1 La commission consultative de l'école inclusive (ci-après : la commission) a pour mission de se positionner
 sur le système inclusif mis en œuvre au sein du département de l'instruction publique, de la formation et de la
 jeunesse(11) (ci-après : département).
@@ -43,7 +46,8 @@ jeunesse(11) (ci-après : département).
 a) de fournir des préavis au département en matière d'école inclusive;
 b) d'étudier ou de proposer au département toute mesure de nature à favoriser l'école inclusive;
 c) de veiller à la coordination des efforts fournis en la matière.
-Art. 2(8) Nomination et composition
+Art. 2(8)
+Nomination et composition
 1 La commission comprend 20 membres nommés par le Conseil d'Etat.
 2 Conformément à la loi sur les commissions officielles, du 18 septembre 2009, la durée du mandat des
 membres de la commission est de 5 ans. Le mandat commence au 1 er décembre de l’année du renouvellement
@@ -68,14 +72,15 @@ j) 1 représentant des prestataires du secteur subventionné;
 k) 1 représentant du secteur parascolaire;
 l) 2 représentants des associations du domaine de la migration;
 m) 1 représentant des milieux intéressés à la cohésion sociale;
+n) 1 représentant du conseil interprofessionnel pour la formation;
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-n) 1 représentant du conseil interprofessionnel pour la formation;
 o) 1 représentant des milieux d'insertion sociale et professionnelle;
 p) 1 représentant des prestataires thérapeutiques;
 q) 1 représentant de l’Association des communes genevoises.
-Art. 3(8) Mode de fonctionnement
+Art. 3(8)
+Mode de fonctionnement
 1 Le président de la commission convoque celle-ci en séance plénière au moins trois fois l'an et aussi souvent
 que nécessaire.
 2 Cinq membres peuvent demander la convocation de la commission.
@@ -96,11 +101,14 @@ Ils assurent le lien et/ou font valoir les intérêts du milieu représenté.
 favoriser une réflexion partagée, le président peut communiquer aux membres de la commission des
 documents contenant des informations sur les travaux de la commission, transmissibles à leurs réseaux de
 collaboration.(9)
-Art. 4(8) Rémunération
+Art. 4(8)
+Rémunération
 Les membres de la commission sont rémunérés conformément au règlement sur les commissions officielles,
 du 10 mars 2010.
 
-Chapitre II(10)
+Chapitre II
+
+(10)
 
 Instances participatives
 
@@ -121,7 +129,9 @@ Art. 7(10) Composition, désignation et fonctionnement
 Les règles relatives à la composition, à la désignation et au fonctionnement des instances participatives sont
 fixées dans des directives ad hoc, conformément aux besoins de chaque degré d'enseignement.
 
-Chapitre III(12)
+Chapitre III
+
+(12)
 
 Service de médiation scolaire
 
@@ -131,13 +141,15 @@ la gestion du climat scolaire visant à maintenir un cadre de vie propice à l'a
 2 Dans ce cadre, il contribue :
 a) à la prévention et à la gestion des conflits;
 b) à la prévention et à la lutte contre les situations de violence à l’école;
+c) à la consolidation de la communication entre l'école et les familles;
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-c) à la consolidation de la communication entre l'école et les familles;
 d) au renforcement des liens avec les partenaires de l'école.
 3 En outre, il a pour mission complémentaire de gérer un espace de soutien et de médiation.
-4 Il n'a pas la compétence d'examiner une affaire qui fait l'objet d'une procédure judiciaire ou qui a été
+4 Il
+
+n'a pas la compétence d'examiner une affaire qui fait l'objet d'une procédure judiciaire ou qui a été
 préalablement tranchée par une autorité ou une juridiction administrative, civile ou pénale.
 Art. 9(12) Espace de soutien et de médiation
 1 L'espace de soutien et de médiation est destiné à faciliter le dialogue et à favoriser la résolution des conflits
@@ -149,11 +161,16 @@ c) une démarche de médiation.
 3 L'espace de soutien et de médiation peut être saisi par les élèves fréquentant un établissement scolaire public
 et/ou leurs parents, par les bénéficiaires de prestations du département ainsi que par les subdivisions de celuici.
 
-Chapitre IV(12) Traitement des données
+Chapitre IV
+
+Traitement des données
+
 Section 1(10)
 
 Direction de l’organisation et de la sécurité de l’information et service
 écoles-médias
+
+(12)
 
 Art. 10(12) Mission
 1 La mission de la direction de l’organisation et de la sécurité de l’information est définie par le règlement sur
@@ -193,10 +210,10 @@ c) aux autres offices et services du département pour autant que l’accompliss
 d) à la centrale de compensation du Département fédéral des finances.
 2 Ils peuvent aussi communiquer ces données aux entités ou personnes suivantes, aux conditions ci-dessous :
 a) aux communes pour les prestations qu’elles servent aux élèves ou à leurs parents;
+b) aux écoles privées pour leur mission d’enseignement;
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-b) aux écoles privées pour leur mission d’enseignement;
 c) aux entreprises de formation pour leur mission d'enseignement;
 d) aux institutions parascolaires, culturelles et sportives intervenant dans les écoles ou subventionnées et
 offrant des prestations adaptées aux besoins et à l’âge des élèves;
@@ -204,7 +221,7 @@ e) à des enseignants, des élèves ou anciens élèves, ou à des associations 
 lorsque ceux-ci sollicitent la communication des noms et prénoms ou adresses d’anciens élèves à des fins
 commémoratives ou récréatives en lien avec la scolarité de ceux-ci.
 3 La communication de données relatives aux élèves est en outre régie par la loi sur l’information du public,
-l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. (10)
+l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(10)
 
 Section 2(1)
 
@@ -254,7 +271,9 @@ alors tenus au devoir découlant de l’alinéa 2.
 4 Demeure en outre réservée l’éventuelle dénonciation pénale d'auteurs de crimes ou délits autres que les
 infractions à la législation fédérale et cantonale sur les étrangers.
 
-Chapitre V(12)
+Chapitre V
+
+(12)
 
 Mises à l'amende
 
@@ -262,10 +281,10 @@ Art. 15(12) Violation de la loi sur l'instruction publique et/ou de l'un de ses 
 1 Les services compétents pour prononcer les amendes prévues aux articles 39 et 45 de la loi sur l'instruction
 publique, du 17 septembre 2015, à l'encontre des contrevenants de plus de 18 ans révolus exclusivement sont
 les suivants :
+a) la direction générale de l'enseignement obligatoire;
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
-a) la direction générale de l'enseignement obligatoire;
 b) la direction générale de l'enseignement secondaire II;
 c) le service de l'enseignement privé.(7)
 2 Demeurent réservées les dispositions relatives à la discipline scolaire des élèves et le régime disciplinaire des
@@ -280,7 +299,12 @@ reconnaissance des diplômes de fin d'études, du 18 février 1993.(7)
 prononcer les amendes conformément à l'article 29 de la loi sur les bourses et prêts d'études, du 17 décembre
 2009.(8)
 
-Chapitre VI(12) Dispositions finales et transitoires
+Chapitre VI
+
+(12)
+
+Dispositions finales et transitoires
+
 Art. 17(12) Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de certaines dispositions de la loi sur l’instruction publique, du 16 décembre
@@ -288,7 +312,15 @@ a) le règlement d’application de certaines dispositions de la loi sur l’ins
 b) le règlement sur les conseils d’établissement, du 17 décembre 2007.
 Art. 18(12) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
-
+Art. 19(13) Disposition transitoire
+Modification du 30 novembre 2022 – Sorties scolaires
+Pour l’année scolaire 2022-2023, le coût additionnel des sorties scolaires accomplies au 30 juin 2023, tel que
+défini à l'article 53, alinéa 3, de la loi sur l'instruction publique, du 17 septembre 2015, est réparti comme suit
+entre les communes et le canton :
+a) les communes prennent en charge entièrement le coût additionnel pour les élèves du degré primaire
+domiciliés sur leur territoire, à l'exception du montant relatif aux élèves domiciliés hors canton, qui est pris
+en charge par le canton uniquement;
+b) le canton prend en charge entièrement le coût additionnel pour les élèves du degré secondaire I.
 RSG
 
 Intitulé
@@ -297,30 +329,22 @@ C 1 10.03 R d’application de certaines
 dispositions de la loi sur
 l’instruction publique
 Modifications :
-1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III,
-section 1 du chap. III, (d. : 15-18 >> 20-23)
-15, 16, section 2 du chap. III, 17, 18, section 3
-du chap. III, 19
-2. n.t. : rectification selon 7C/1, B 2 05 (18/1c)
+1. n. : (d. : chap. III-IV >> chap. IV-V)
+chap. III, section 1 du chap. III, (d. : 1518 >> 20-23) 15, 16, section 2 du chap.
+III, 17, 18, section 3 du chap. III, 19
+2. n.t. : rectification selon 7C/1, B 2 05
+(18/1c)
 3. n.t. : 8/1c phr. 1, 20/1, 21/1
 4. n.t. : 12/1 2°
 5. n.t. : 21/3
-6. a. : chap. I, chap. II (d. : chap. III-V >> chap. IIII), 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
-(d. : 15-23 >> 1-9)
+6. a. : chap. I, chap. II (d. : chap. III-V >>
+chap. I-III), 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11,
+12, 13, 14 (d. : 15-23 >> 1-9)
 7. n.t. : 1°cons., 6/1, 7/1
-8. n. : (d. : chap. I-III >> chap. II-IV) chap. I, (d. :
-1-9 >> 5-13) 1, 2, 3, 4;
+8. n. : (d. : chap. I-III >> chap. II-IV) chap. I,
+(d. : 1-9 >> 5-13) 1, 2, 3, 4;
 n.t. : 1°cons.;
 a. : 11/2 (d. : 11/3 >> 11/2)
-9. n. : 3/7
-10. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d.
-: 5-13 >> 8-16) 5, 6, 7;
-n.t. : 1°cons., section 1 du chap. III, 8, 9/1 phr.
-1, 9/3, 15
-11. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-10/2b)
-12. n. : (d. : chap. III-V >> chap. IV-VI) chap. III,
-(d. : 8-16 >> 10-18) 8, 9
 
 Date
 d'adoption
@@ -337,12 +361,14 @@ vigueur
 29.12.2011
 
 15.05.2014
+
+15.05.2014
+
 25.06.2014
 14.01.2015
 27.05.2015
 16.12.2015
 
-15.05.2014
 25.08.2014
 21.01.2015
 03.06.2015
@@ -353,6 +379,20 @@ vigueur
 
 27.01.2016
 12.10.2016
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
+9. n. : 3/7
+10. n. : (d. : chap. II-IV >> chap. III-V)
+chap. II, (d. : 5-13 >> 8-16) 5, 6, 7;
+n.t. : 1°cons., section 1 du chap. III, 8,
+9/1 phr. 1, 9/3, 15
+11. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+10/2b)
+12. n. : (d. : chap. III-V >> chap. IV-VI)
+chap. III, (d. : 8-16 >> 10-18) 8, 9
+13. n. : 19
 
 21.12.2016
 26.04.2017
@@ -368,4 +408,8 @@ vigueur
 
 01.01.2020
 
-Source SILGENEVE PUBLIC, 5
+30.11.2022
+
+01.01.2023
+
+Source SILGENEVE PUBLIC, 6
