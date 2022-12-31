@@ -3,262 +3,464 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220408/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
 
 122.91.11
 Reglement über das öffentliche Beschaffungswesen (ÖBR)
-vom 28.04.1998 (Fassung in Kraft getreten am 01.02.2022)
+vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 6. Oktober 1995 über den Binnenmarkt
-(BGBM);
-gestützt auf die Interkantonale Vereinbarung vom 25. November 1994 über
-das öffentliche Beschaffungswesen (IVöB);
-gestützt auf das Gesetz vom 11. Februar 1998 über das öffentliche Beschaffungswesen;
-auf Antrag der Baudirektion,
+gestützt auf die Interkantonale Vereinbarung vom 15. November 2019 über
+das öffentliche Beschaffungswesen (IVöB 2019);
+gestützt auf das Gesetz vom 2. Februar 2022 über das öffentliche Beschaffungswesen (ÖBG);
+auf Antrag der Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt,
 
 beschliesst:
+1
+
+Allgemeine Bestimmungen
+
 Art. 1
 Zweck
 1
-Dieses Reglement regelt:
-a) die Beschaffungen im Staatsvertragsbereich;
-b) die übrigen öffentlichen Beschaffungen.
-1 Beschaffungen im Staatsvertragsbereich
-1.1
-
-Anwendungsbereich
-
+Dieses Reglement bezweckt die Anwendung der Interkantonalen Vereinbarung vom 15. November 2019 über das öffentliche Beschaffungswesen
+(IVöB 2019) und des Gesetzes vom 2. Februar 2022 über das öffentliche Beschaffungswesen (ÖBG).
 Art. 2
-Auftraggeberbetriebe (Art. 8 Abs. 1 IVöB)
+
+Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt
 1
-Neben den öffentlich-rechtlichen Anstalten des Staates unterstehen auch die
-Freiburgischen Verkehrsbetriebe (tpf) und die Freiburgischen Elektrizitätswerke (FEW) der Gesetzgebung über das öffentliche Beschaffungswesen.
-2
-Die Freiburger Kantonalbank ist dieser Gesetzgebung nicht unterstellt.
-Art. 3
-Auftragsarten (Art. 6 IVöB)
-1
-Werden Dienstleistungen nach Annex 4 IVöB im Rahmen eines Bauauftrages im Sinne von Anhang 1 dieses Reglements erbracht, so sind sie nicht in
-diesem Auftrag eingeschlossen.
+Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
+(RIMU) erfüllt namentlich die folgenden Aufgaben:
+a) Erlassen von Richtlinien und Empfehlungen, insbesondere zur Organisation des öffentlichen Beschaffungswesens und zur Nachhaltigkeit;
+b) Bereitstellen von Musterdokumenten und Allgemeinen Geschäftsbedingungen zu den verschiedenen Leistungsarten für die öffentlichen Auftraggeberinnen und Auftraggeber;
+c) Beantworten spezifischer und allgemeiner Rechtsfragen.
 
 1
 
 122.91.11
 
-Öffentliches Beschaffungswesen – R
+Öffentliche Beschaffungswesen – R
+
+Art. 3
+
+Kompetenzzentrum für das öffentliche Beschaffungswesen (Art.
+15 ÖBG)
+1
+Das Kompetenzzentrum für das öffentliche Beschaffungswesen des Kantons
+Freiburg (das Kompetenzzentrum) setzt sich zusammen aus:
+a) der Generalsekretärin oder dem Generalsekretär der RIMU (Vorsitz);
+b) der oder des kantonalen Delegierten für nachhaltige Entwicklung;
+c) der juristischen Beraterin oder dem juristischen Berater, die oder der bei
+der RIMU für Rechtsfragen des öffentlichen Beschaffungsrechts zuständig ist;
+d) der Kantonsingenieurin oder dem Kantonsingenieur;
+e) der Kantonsarchitektin oder dem Kantonsarchitekten;
+f)
+der Vorsteherin oder dem Vorsteher des Amts für Drucksachen und
+Material (DMA);
+g) einer Vertreterin oder einem Vertreter des Amts für Informatik und Telekommunikation (ITA);
+h) einer Vertreterin oder einem Vertreter der Kantonspolizei;
+i)
+einer oder mehreren Personen, die den Vorstand des Freiburger
+Gemeindeverbands (FGV) vertreten.
+2
+Die Sozialpartner, Berufsverbände und verschiedene Fachpersonen werden
+eingeladen, wenn die behandelten Themen sie betreffen.
+3
+Das Kompetenzzentrum berät und informiert die Auftraggeberinnen und
+Auftraggeber im Bereich des öffentlichen Beschaffungswesens. Dabei erfüllt
+es namentlich folgende Aufgaben:
+a) Verfolgung der Entwicklung der übergeordneten Gesetzgebung über
+das öffentliche Beschaffungswesen und Unterrichtung des Staatsrats
+über erforderliche Anpassungen der kantonalen Gesetzgebung;
+b) Beantwortung spezifischer und allgemeiner Rechtsfragen zum öffentlichen Beschaffungswesen;
+c) Anbieten von Schulungen für Angestellte der öffentlichen Verwaltung;
+d) Empfehlungen und Vorschläge für Richtlinien für öffentliche Auftraggeberinnen und Auftraggeber, insbesondere im Hinblick auf die Nachhaltigkeit;
+e) Unterbreiten von Vorschlägen für die Bildung von Arbeitsgruppen zu
+verschiedenen Themen;
+f)
+Unterstützung von Auftraggeberinnen und Auftraggebern bei der Erstellung von Musterdokumenten für Ausschreibungen;
+
+2
+
+122.91.11
+
+Öffentliche Beschaffungswesen – R
+
+g)
+
+Verwaltung der Freiburger Seite auf der gemeinsam von Bund und
+Kantonen betriebenen Internetplattform für öffentliche Beschaffungen
+(Plattform simap.ch).
 
 Art. 4
-Auftragswert (Art. 7 IVöB)
+Beschaffungsstellen (Art. 10 ÖBG)
 1
-Die Bestimmungen über das öffentliche Beschaffungswesen dürfen nicht
-durch Aufteilung des Auftrages umgangen werden.
+Die Beschaffungsstellen sind für die professionelle Beschaffung von standardisierten Gütern und Dienstleistungen zuständig, die ein grosses Volumen
+ausmachen und in mehreren Ämtern der Kantonsverwaltung verwendet werden.
 2
-Der Auftragswert umfasst alle Formen von Entschädigungen. Die Mehrwertsteuer (MWST) wird nicht berücksichtigt.
-Art. 4a
-Bauauftrag
-1
-Als Rohbau gelten alle Arbeiten für die tragenden Elemente eines Bauwerks. Die übrigen Arbeiten gehören zum Ausbau.
-2
-Unter Bauwerk versteht man das Ergebnis aller Bauarbeiten an Gebäuden
-und Tiefbauarbeiten, mit Ausnahme der Liefer- und Dienstleistungsaufträge.
+Zu den Aufgaben der Beschaffungsstellen gehören:
+a) Bedarfsanalyse;
+b) Definition der Einkaufsstrategie und der Waren- und Dienstleistungspalette;
+c) Marktforschung;
+d) Verwaltung der Ausschreibungen;
+e) Auswahl der Anbieterinnen und Anbieter;
+f)
+Führung von Verhandlungen;
+g) Umsetzung der Verträge und Kontrolle der Verpflichtungen.
 3
-Für Bauwerke ausserhalb des Staatsvertragsbereichs wird das anzuwendende Verfahren gemäss dem Wert des einzelnen Bauauftrags festgelegt.
+Die nach Art der Güter und Leistungen zentralisierten Beschaffungsstellen,
+die Verwaltungseinheiten, denen sie unterstellt sind, und ihre Beziehungen zu
+den antragstellenden Ämtern werden von der RIMU durch Verordnung festgelegt.
 Art. 5
-Liefer- und Dienstleistungsaufträge
+Auftraggeberinnen und Auftraggeber (Art. 16 ÖBG)
 1
-Werden mehrere gleichartige Liefer- oder Dienstleistungsaufträge vergeben
-oder wird ein Liefer- oder Dienstleistungsauftrag in mehrere gleichartige Einzelaufträge (Lose) unterteilt, so erfolgt die Berechnung des Auftragswerts:
-a) entweder nach dem tatsächlichen Wert der entsprechenden, wiederkehrenden Verträge, die in den letzten zwölf Monaten oder im vergangenen
-Rechnungsjahr abgeschlossen wurden; dieser Wert müsste möglichst
-korrigiert sein, um Änderungen in Menge und Wert, die in den folgenden zwölf Monaten eintreten können, zu berücksichtigen;
-b) oder nach dem geschätzten Wert von wiederkehrenden Aufträgen im
-Rechnungsjahr oder in den zwölf Monaten, die dem Erstauftrag folgen.
-2
-Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert
-massgebend.
-3
-Für Liefer- und Dienstleistungsaufträge in Form von Leasing, Miete oder
-Mietkauf sowie für Aufträge, die nicht ausdrücklich einen Gesamtpreis vorsehen, wird der Auftragswert auf folgender Grundlage berechnet:
-a) bei Aufträgen mit bestimmter Dauer: Gesamtwert für die gesamte Laufzeit des Vertrags, sofern diese zwölf Monate oder weniger beträgt, oder
-der Gesamtwert einschliesslich des geschätzten Restwerts, wenn die
-Laufzeit länger als zwölf Monate dauert;
-b) bei Verträgen mit unbestimmter Laufzeit: die monatliche Rate multipliziert mit 48.
+Bei jedem Beschaffungsprozess übernehmen die Auftraggeberinnen und
+Auftraggeber unter anderem die folgenden Aufgaben:
+a) Bedarfsanalyse;
+b) Definition der Einkaufsstrategie;
+c) Marktforschung;
+d) Verwaltung der Ausschreibungen;
+e) Auswahl der Anbieterinnen und Anbieter;
+f)
+Führung von Verhandlungen;
+g) Umsetzung der Verträge und Kontrolle der Verpflichtungen.
 
-2
+3
 
 122.91.11
 
-Öffentliches Beschaffungswesen – R
+Öffentliche Beschaffungswesen – R
 
 Art. 6
-Beteiligte Unternehmen
-1
-Der Auftraggeber kann vom Anbieter genauere Angaben verlangen über:
-a) die Art und den Umfang von Leistungen, die untervergeben werden sollen;
-b) den Namen und den Sitz der an der Ausführung beteiligten Unternehmen;
-c) den Nachweis der Eignung der an der Ausführung beteiligten Unternehmen.
-Art. 6a
-Arbeitsschutzbestimmungen und Arbeitsbedingungen
-1
-Der Auftraggeber stellt sicher, dass der Anbieter:
-a) die geltenden Arbeitsschutzbestimmungen und Arbeitsbedingungen sowie die Gleichbehandlung von Frau und Mann einhält;
-b) Dritte, denen er Aufträge weiterleitet, vertraglich verpflichtet, diese Bestimmungen einzuhalten.
-2
-Als Arbeitsbedingungen gelten die Vorschriften der Gesamt- und Normalarbeitsverträge; wo diese fehlen, gelten die orts- und berufsüblichen Vorschriften. Alle in der Schweiz geltenden Bestimmungen werden als gleichwertig
-betrachtet.
-3
-Auf Verlangen hat der Anbieter die Einhaltung der Arbeitsschutzbestimmungen und der Arbeitsbedingungen sowie die Erfüllung der Zahlungspflichten gegenüber Sozialinstitutionen und der öffentlichen Hand nachzuweisen
-oder den Auftraggeber zur Nachprüfung zu bevollmächtigen.
-Art. 6b
-Unvereinbarkeit
-1
-Personen und Unternehmen, die an der Vorbereitung der Ausschreibungsunterlagen oder des Vergabeverfahrens derart mitwirken, dass sie die Vergabe
-zu ihren Gunsten beeinflussen können, dürfen kein Angebot einreichen.
-1.2
 
-Verfahrensarten und besondere Anbieter
-
+Teilnahmebedingungen und Eignungskriterien (Art. 12, 26 und
+27 IVöB 2019)
+1
+Um zu prüfen, ob die Anbieterinnen und Anbieter die Teilnahmebedingungen und die Eignungskriterien erfüllen, kann die Auftraggeberin oder der
+Auftraggeber unter Berücksichtigung des jeweiligen Auftrags insbesondere
+bestimmte Nachweise verlangen, die in Anhang 1 beispielhaft aufgeführt
+sind.
 Art. 7
 
-…
+Einhaltung der Arbeitsbedingungen (Art. 12 IVöB 2019 und 6
+ÖBG)
+1
+Die betroffenen paritätischen Organe und Berufsverbände sensibilisieren die
+verschiedenen Akteurinnen und Akteure für die Einhaltung der Arbeitsbedingungen und erhalten Zugang zu den Baustellen, um zu informieren.
+2
+
+Vergabeverfahren
 
 Art. 8
-
-…
-
-3
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Art. 9
-Freihändiges Verfahren (Art. 12 Abs. 1 Bst. c IVöB)
+Ausschreibungsunterlagen (Art. 36 IVöB 2019)
 1
-Der Auftraggeber kann einen Auftrag unabhängig vom Auftragswert direkt
-und ohne Ausschreibung vergeben, wenn eine der folgenden Bedingungen erfüllt ist:
-a) Im offenen oder selektiven Verfahren geht kein Angebot ein, oder die
-Eignungskriterien werden von keinem Anbieter erfüllt.
-b) Alle im offenen oder selektiven Verfahren eingereichten Angebote wurden aufeinander abgestimmt, oder keines dieser Angebote entspricht
-den wesentlichen Anforderungen der Ausschreibung.
-c) Aufgrund der technischen oder künstlerischen Besonderheiten des Auftrages oder aus Gründen des Schutzes geistigen Eigentums kommt nur
-ein Anbieter in Frage, und es gibt keine angemessene Alternative.
-bis
-c ) Die Einhaltung übergeordneter Grundsätze, wie Geheimhaltung,
-Berufsgeheimnis oder Schutz der Persönlichkeit, ist sonst nicht möglich.
-d) Aufgrund unvorhersehbarer Ereignisse wird die Beschaffung so dringlich, dass kein offenes oder selektives Verfahren durchgeführt werden
-kann.
-e) Auf Grund unvorhersehbarer Ereignisse werden zur Ausführung oder
-Abrundung eines zuvor im Wettbewerb vergebenen Auftrags zusätzliche Leistungen notwendig, deren Trennung vom ursprünglichen Auftrag aus technischen und wirtschaftlichen Gründen für den Auftraggeber mit erheblichen Schwierigkeiten verbunden wäre. Der Wert der zusätzlichen Leistungen darf höchstens die Hälfte des Werts des ursprünglichen Auftrags ausmachen.
-f)
-Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits erbrachter Leistungen müssen dem ursprünglichen Anbieter vergeben werden,
-weil nur dadurch die Austauschbarkeit mit bereits vorhandenem Material oder Dienstleistungen gewährleistet ist.
-g) Der Auftraggeber beschafft Erstanfertigungen von Gütern (Prototypen)
-oder neuartige Dienstleistungen, die auf sein Ersuchen im Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrages
-hergestellt oder entwickelt werden.
-h) Der Auftraggeber vergibt einen neuen gleichartigen Auftrag, der sich
-auf einen Grundauftrag bezieht, der im offenen oder selektiven Verfahren vergeben wurde. Er hat in der Ausschreibung für den Grundauftrag
-darauf hingewiesen, dass für solche Aufträge das freihändige Vergabeverfahren angewendet werden kann.
+Die Ausschreibungsunterlagen müssen zusätzlich zu den in Artikel 36
+IVöB 2019 genannten Angaben Folgendes enthalten:
+a) die Methode zur Bewertung des Preiskriteriums;
+b) die Zahlungsbedingungen;
+c) die Bedingungen für die Anwendung der Konventionalstrafe (Art. 12
+IVöB 2019 und 5 ÖBG);
+d) gegebenenfalls das vorbehaltene Recht, die Leistungen unter Bedingungen zu vergeben;
+e) die Verpflichtung, dass die berücksichtigte Anbieterin oder der berücksichtigte Anbieter ein Kartenkontrollsystem oder ein gleichwertiges
+Personalkontrollsystem einrichtet, um insbesondere die Einhaltung der
+geltenden Arbeitsbedingungen und die Bezahlung der Sozialabgaben
+während der Ausführung der Bauaufträge sicherzustellen (Art. 7 ÖBG).
+Art. 9
+
+Fragen der Anbieterinnen und Anbieter (Art. 35 und 36
+IVöB 2019)
+1
+Die Auftraggeberin oder der Auftraggeber kann in den Ausschreibungsunterlagen den Zeitpunkt festlegen, bis zu dem sie oder er Fragen unter Einhaltung der geforderten Form akzeptiert.
 
 4
 
 122.91.11
 
-Öffentliches Beschaffungswesen – R
+Öffentliche Beschaffungswesen – R
 
-hbis) Der Auftraggeber hat im Voraus die Absicht bekannt gegeben, den Vertrag mit dem Gewinner eines Planungs-, Gesamtleistungswettbewerbs
-oder eines Parallelprojektierungsmandats abzuschliessen.
-i)
-Der Auftraggeber beschafft Güter an Warenbörsen.
-j)
-Der Auftraggeber kann Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den
-üblichen Preisen liegt (insbesondere bei Liquidationsverkäufen).
-2
-Der Auftraggeber erstellt über jeden freihändig vergebenen Auftrag einen
-Bericht. Dieser enthält:
-a) den Namen des Auftragnehmers;
-b) den Wert und die Art des Auftrags;
-c) das Ursprungsland der Leistung;
-d) die Bestimmung von Absatz 1, nach der der Auftrag freihändig vergeben wurde.
-Art. 10
-Arbeitsgemeinschaften
-1
-Wird die Bildung von Arbeitsgemeinschaften in der öffentlichen Ausschreibung oder in den Ausschreibungsunterlagen nicht ausdrücklich ausgeschlossen oder begrenzt, so können mehrere Anbieter ein gemeinsames Angebot
-einreichen.
-Art. 11
-
-General- oder Totalunternehmen und Einbezug von Zulieferanten
-1
-Der Auftraggeber kann nähere Angaben über Art und Umfang der Arbeiten
-oder Dienstleistungen, die an Zulieferanten vergeben werden, wie auch die
-Bekanntgabe von Namen und Sitz der an der Ausführung des Auftrages beteiligten Unternehmen verlangen. Er kann zudem Auskünfte über die Eignung der vorgeschlagenen Zulieferanten anfordern.
-2
-Vergibt der Auftraggeber einen Auftrag an ein General- oder Totalunternehmen oder an ein Unternehmen mit Zulieferanten, so stellt der Auftragnehmer
-vertraglich sicher, dass alle an der Ausführung des Auftrages beteiligten Unternehmen den Eignungskriterien nach Artikel 20 dieses Reglementes und
-den Anforderungen nach Artikel 11 Bst. a, e, f, g IVöB entsprechen.
+Sie oder er anonymisiert alle Fragen, die sich auf die Ausschreibung oder
+die Ausschreibungsunterlagen beziehen, und stellt sie zusammen mit den entsprechenden Antworten innerhalb eines Arbeitstages nach Ablauf der Frist
+für die Einreichung von Fragen allen Anbieterinnen und Anbietern gleichzeitig zur Verfügung.
 3
-Der Auftraggeber kann vom Generalunternehmen verlangen, dass es die
-Arbeiten und Dienstleistungen, die es ausführen muss, ausschreibt.
+Die Anbieterinnen und Anbieter informieren die Auftraggeberin oder den
+Auftraggeber unverzüglich über jeden offensichtlichen Fehler, den sie in den
+Ausschreibungsunterlagen feststellen.
+2
+
+Art. 10
+Protokoll der Angebotsöffnung (Art. 37 IVöB 2019)
+1
+Innerhalb von 2 Tagen nach Öffnung der Angebote erhalten alle Anbieterinnen und Anbieter das Offertöffnungsprotokoll per E-Mail.
+2
+Darin sind mindestens die Namen der anwesenden Personen, die Namen der
+Anbieterinnen und Anbieter, die Daten der Angebotseingänge und die Gesamtpreise der Angebote sowie allfällige Varianten und Teilangebote festzuhalten.
+3
+Die Öffnung kann öffentlich oder unter Ausschluss der Öffentlichkeit stattfinden.
+3
+
+Wettbewerbe und Studienaufträge (Art. 22 IVöB 2019 und 11 ÖBG)
+
+Art. 11
+Grundsätze
+1
+Mit Wettbewerbs- und mit Studienauftragsverfahren kann die Auftraggeberin oder der Auftraggeber verschiedene Lösungen, insbesondere in konzeptioneller, gestalterischer, ökologischer, wirtschaftlicher, funktionaler oder
+technischer Hinsicht, ausarbeiten lassen.
+2
+Diese Verfahren stellen ein geeignetes Mittel dar, um ein optimales, qualitativ hochwertiges Projekt zu erreichen und die Partnerin oder den Partner für
+die Durchführung des Projekts zu identifizieren, wobei das Erfordernis der
+Unparteilichkeit und technische, ökologische, soziale und ökonomische
+Aspekte beachtet werden.
+3
+Sie bilden die bewährte und generell zweckmässigste Beschaffungsform für
+Architektur- und Ingenieurleistungen wie auch für Leistungen verwandter
+Berufszweige, z. B. Bau, Raumplanung oder Städtebau, insbesondere wenn
+das Projekt architektonische, städtebauliche oder landschaftliche Fragen aufwirft.
 
 5
 
 122.91.11
 
-Öffentliches Beschaffungswesen – R
-
-1.3
-
-Veröffentlichung
+Öffentliche Beschaffungswesen – R
 
 Art. 12
-Form (Art. 13 Bst. a IVöB)
+Anwendungsbereich
 1
-Im offenen oder selektiven Verfahren werden die Ausschreibungen auf der
-vom Verein simap.ch geführten Internetplattform für öffentliche Beschaffungen (www.simap.ch) veröffentlicht. Im Amtsblatt erscheint gleichzeitig ein
-Hinweis auf die Veröffentlichung der Ausschreibungen.
-2
-…
-3
-Im Einladungsverfahren sowie im freihändigen Verfahren erfolgt die Einladung zur Einreichung von Angeboten durch direkte Mitteilung. Im freihändigen Verfahren kann dies formlos erfolgen.
-Art. 12a Sammelaufträge
-1
-Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft in einer einzigen Publikation veröffentlicht werden. Diese Publikation
-enthält mindestens die Informationen gemäss Artikel 14 sowie die Aufforderung, dass die Anbieter ihr Interesse mitteilen sollen, und die Bezeichnung
-der Stelle, wo zusätzliche Informationen eingeholt werden können.
+Wettbewerbs- und Studienauftragsverfahren können zur Beschaffung sämtlicher Leistungen im Sinne von Artikel 8 Abs. 2 IVöB 2019 durchgeführt
+werden.
 Art. 13
-Sprache (Art. 13 Bst. a IVöB)
+Unterscheidungen
 1
-Die Ausschreibung muss in einer der Amtssprachen des Kantons erfolgen.
-Die Ausschreibung des Staats muss in den beiden Sprachen erfolgen.
+Wettbewerbe und Studienaufträge können eine von drei Formen annehmen:
+a) Ideenwettbewerb oder -studie;
+b) Projektwettbewerb oder -studie;
+c) Gesamtleistungswettbewerb oder -studie.
 2
-Ist sie nicht in der Sprache des Bauortes verfasst, wird ihr eine Zusammenfassung in dieser Sprache beigefügt. Die Zusammenfassung enthält folgende
-Angaben:
-a) den Namen und die Adresse des Auftraggebers;
-b) die geforderte Leistung;
-c) die Frist für die Einreichung des Antrags auf Teilnahme im selektiven
-Verfahren oder für die Einreichung des Angebots;
-d) die Adresse, bei der die Ausschreibungsunterlagen verlangt werden
-können.
+Wettbewerbsverfahren kommen bei Aufgabenstellungen zur Anwendung,
+die im Voraus genügend und abschliessend bestimmt werden können.
+3
+Studienauftragsverfahren eignen sich für Aufgabenstellungen, die aufgrund
+ihrer Komplexität erst im Laufe des weiteren Verfahrens im direkten Dialog
+zwischen dem Beurteilungsgremium und den Bewerberinnen und Bewerbern
+präzisiert und vervollständigt werden können.
 Art. 14
-Angaben (Art. 13 Bst. a IVöB)
+Verfahren
 1
-Die Ausschreibung enthält mindestens folgende Angaben:
-a) Name und Adresse des Auftraggebers;
-b) Verfahrensart;
-c) Art und Umfang des Auftrags, einschliesslich Optionen für zusätzliche
-Aufträge;
+Wettbewerbe und Studienaufträge sind Gegenstand einer Ausschreibung,
+die im offenen oder selektiven Verfahren durchgeführt wird, wenn der gemäss Artikel 15 ermittelte Wert mindestens den in Anhang 2 IVöB 2019
+angegebenen massgeblichen Schwellenwert erreicht.
+2
+Wird der Wettbewerb oder der Studienauftrag im selektiven Verfahren
+durchgeführt, so legt die Auftraggeberin oder der Auftraggeber Kriterien für
+die Auswahl der Bewerberinnen und Bewerber fest. Die Zahl der Bewerberinnen und Bewerber, die zur Teilnahme an der zweiten Stufe eingeladen
+werden, muss ausreichend sein, um einen echten Wettbewerb zu gewährleisten. Die Auftraggeberin oder der Auftraggeber legt die Liste der Bewerberinnen und Bewerber fest, die zum Wettbewerb zugelassen werden; die nicht berücksichtigten Bewerberinnen und Bewerber werden darüber informiert.
+3
+Wird der massgebende Schwellenwert nach Anhang 2 IVöB 2019 nicht erreicht, so können Wettbewerbe und Studienaufträge im Einladungsverfahren
+durchgeführt werden.
+4
+Die Zahl der Bewerberinnen und Bewerber kann im Laufe des Verfahrens
+reduziert werden, wenn diese Möglichkeit im Wettbewerbs- oder Studienauftragsreglement erwähnt wurde.
+
 6
 
 122.91.11
 
-Öffentliches Beschaffungswesen – R
+Öffentliche Beschaffungswesen – R
 
+Art. 15
+Wert
+1
+Der Wert eines Wettbewerbs entspricht:
+a) beim Ideenwettbewerb dem Gesamtbetrag aller Preise;
+b) beim Projektwettbewerb und beim Gesamtleistungswettbewerb dem
+Gesamtbetrag der Preise zuzüglich dem geschätzten Wert der im Wettbewerbsreglement definierten Leistungen, die am Ende des Wettbewerbs vergeben werden.
+2
+Der Wert von Studienaufträgen entspricht:
+a) beim Ideenauftrag dem Gesamtbetrag der Entschädigungen;
+b) beim Projektauftrag und beim Gesamtleistungsauftrag dem Gesamtbetrag der Entschädigungen zuzüglich dem geschätzten Wert der im Studienauftragsreglement definierten Leistungen, die nach Abschluss des
+Studienauftrags vergeben werden.
+Art. 16
+Vorstudie (Art. 11 ÖBG)
+1
+Die Vorstudie enthält die Informationen, die für die Beurteilung des
+Projekts nötig sind, und bestimmt, ob ein Wettbewerb oder Studienaufträge
+organisiert werden muss oder müssen.
+2
+In ihr werden namentlich folgende Punkte untersucht und vorgestellt:
+a) der Kontext und die Bedingungen des Projekts;
+b) das Projekt, einschliesslich der von der Auftraggeberin oder dem Auftraggeber verfolgten spezifischen Ziele und deren oder dessen Bedürfnisse;
+c) der Budgetrahmen und die Finanzierungsbedingungen;
+d) architektonische, ästhetische oder städtebauliche Fragen.
+3
+Wenn der Gesamtwert des Projekts, das für die Beschaffung in Betracht gezogen wird, weniger als 10 Millionen Franken beträgt, ist die Vorstudie fakultativ.
+4
+Zur Durchführung der Vorstudie kann die Auftraggeberin oder der Auftraggeber externe Dienstleister beauftragen.
+Art. 17
+Zusammensetzung der unabhängigen Jury
+1
+Die unabhängige Jury setzt sich zusammen aus:
+a) Fachpersonen aus mindestens einem massgebenden Gebiet der ausgeschriebenen Leistung;
+b) weiteren von der Auftraggeberin oder dem Auftraggeber frei bestimmten Personen.
+7
+
+122.91.11
+
+Öffentliche Beschaffungswesen – R
+
+Die Mehrheit der Jurymitglieder muss aus Fachpersonen bestehen.
+Mindestens die Hälfte der Fachpersonen muss von der Auftraggeberin oder
+dem Auftraggeber unabhängig sein.
+4
+Für die Prüfung besonderer Fragen kann die Jury beratende Sachverständige
+hinzuziehen.
+5
+Die Namen der Jurymitglieder werden im Wettbewerbs- oder Studienauftragsreglement angegeben.
+2
+3
+
+Art. 18
+Aufgaben der unabhängigen Jury
+1
+Die unabhängige Jury bewertet die Vorschläge, die im Rahmen eines Wettbewerbs oder Studienauftrags eingereicht werden.
+2
+Sie spricht insbesondere eine Empfehlung zuhanden der Auftraggeberin
+oder des Auftraggebers aus für die Erteilung eines Folgeauftrags an die
+Gewinnerin oder den Gewinner und für das weitere Vorgehen.
+3
+Sie kann auch die Weiterentwicklung eines besonders herausragenden Beitrags empfehlen, der in wesentlichen Punkten von den Anforderungen in der
+Ausschreibung und im Reglement des Wettbewerbs oder des Studienauftrags
+abweicht, wenn die Auftraggeberin oder der Auftraggeber diese Möglichkeit
+ausdrücklich vorgesehen hat und das im Wettbewerbs- oder Studienauftragsreglement hierfür festgelegte Quorum erfüllt.
+4
+Im Wettbewerbsverfahren hat die Jury ausserdem folgende Befugnisse:
+a) Sie nimmt die Rangierung der Beiträge vor, die mit den Anforderungen
+in der Ausschreibung übereinstimmen, und entscheidet über die Preisverleihung;
+b) Sie kann herausragende Beiträge empfehlen, die in wesentlichen Punkten von den Anforderungen in der Ausschreibung abweichen.
+Art. 19
+Ansprüche aus Wettbewerbs- oder Studienauftragsverfahren
+1
+Die Auftraggeberin oder der Auftraggeber legt im Wettbewerbs- oder Studienauftragsreglement fest:
+a) ob die Gewinnerin oder der Gewinner den Zuschlag für einen zusätzlichen Auftrag erhält;
+b) welche Rechte den Bewerberinnen und Bewerbern (insbesondere Preise, Entschädigungen und allfällige Ankäufe) zustehen.
+
+8
+
+122.91.11
+
+Öffentliche Beschaffungswesen – R
+
+Im Reglement gibt sie oder er zudem an, welchen Abgeltungsanspruch die
+Urheberin oder der Urheber eines Beitrags hat, wenn ein Folgeauftrag in
+Aussicht gestellt wurde und eine der folgenden Voraussetzungen erfüllt ist:
+a) Die Auftraggeberin oder der Auftraggeber vergibt den Auftrag an Dritte, obwohl die Jury empfohlen hat, er sei der Urheberin oder dem Urheber des Beitrags zu erteilen.
+b) Die Auftraggeberin oder der Auftraggeber verwendet den Beitrag mit
+dem Einverständnis der Urheberin oder des Urhebers weiter, ohne dieser oder diesem einen Folgeauftrag zu erteilen.
+c) Die Auftraggeberin oder der Auftraggeber verzichtet vorläufig oder
+endgültig auf die Umsetzung des Vorhabens.
+2
+
+Art. 20
+Besondere Bestimmungen zum Wettbewerbsverfahren
+1
+Im Wettbewerbsverfahren müssen die Beiträge anonym eingereicht werden.
+Bewerberinnen und Bewerber, die gegen das Anonymitätsgebot verstossen,
+werden vom Wettbewerb ausgeschlossen.
+2
+Die Auftraggeberin oder der Auftraggeber kann die Anonymität vorzeitig
+aufheben, sofern im Wettbewerbsprogramm auf diese Möglichkeit hingewiesen wurde.
+Art. 21
+Umgang mit den Berufsregeln
+1
+Die Auftraggeberin oder der Auftraggeber bestimmt die Einzelheiten des
+Wettbewerbs- oder Studienauftragsverfahrens.
+2
+Sie oder er kann sich hierbei auf die Regeln des Schweizerischen Ingenieurund Architektenvereins beziehen.
+3
+Bei Lücken in den Wettbewerbs- oder Studienauftragsreglementen orientiert
+sich die Auftraggeberin oder der Auftraggeber an den Regeln des Schweizerischen Ingenieur- und Architektenvereins.
+4
+
+Veröffentlichungen und Statistik
+
+Art. 22
+Veröffentlichungen (Art. 48 IVöB 2019)
+1
+Im offenen und im selektiven Verfahren veröffentlicht die Auftraggeberin
+oder der Auftraggeber die Vorankündigung, die Ausschreibung, den Zuschlag und den Abbruch des Verfahrens auf der Plattform simap.ch.
+2
+Im freihändigen Verfahren nach Artikel 21 Abs. 2 IVöB 2019 veröffentlicht
+die Auftraggeberin oder der Auftraggeber den Zuschlag auf der Plattform simap.ch, auch bei Aufträgen, deren Wert den Schwellenwert des Staatsvertragsbereichs nicht erreicht.
+9
+
+122.91.11
+
+Öffentliche Beschaffungswesen – R
+
+Zuschläge nach Artikel 21 Abs. 2 IVöB 2019 sind spätestens 30 Tage nach
+dem Zuschlag zu veröffentlichen.
+3
+
+Art. 23
+Inhalt der Veröffentlichung des Zuschlags
+1
+Die Veröffentlichung des Zuschlags enthält die Angaben nach Artikel 48
+Abs. 6 IVöB 2019.
+2
+Die Veröffentlichung der Verfügung des Zuschlags enthält zudem eine
+Rechtsmittelbelehrung und die Beschwerdefrist, wenn:
+a) keine individuelle Eröffnung der Verfügung erfolgt;
+b) ein freihändiges Verfahren nach Artikel 21 Abs. 2 IVöB 2019 durchgeführt wird.
+Art. 24
+Statistik (Art. 50 IVöB 2019)
+1
+Die RIMU erstellt jährlich eine elektronische Statistik über die Aufträge im
+Staatsvertragsbereich.
+2
+Zu diesem Zweck arbeiten die Auftraggeberinnen und Auftraggeber mit der
+RIMU zusammen und übermitteln die Daten zu den Aufträgen über die Plattform simap.ch.
+3
+Die RIMU liefert die jährliche Statistik an das Interkantonale Organ für das
+öffentliche Beschaffungswesen (InöB) zuhanden des Staatssekretariats für
+Wirtschaft (SECO).
+4
+Die Auftraggeberinnen und Auftraggeber stellen der oder dem Delegierten
+für nachhaltige Entwicklung die für das Nachhaltigkeitsmonitoring erforderlichen Daten zur Verfügung. Die RIMU legt fest, welche Dokumente und Informationen darunter fallen.
+A1
+
+ANHANG 1 – Nachweis der Erfüllung der Teilnahmebedingungen
+und der Erfüllung der Eignungskriterien (Art. 6 ÖBR)
+
+Art. A1-1 Nachweis der Erfüllung der Teilnahmebedingungen und der Erfüllung der Eignungskriterien (Art. 6 ÖBR)
+1
+Als Nachweis (oder gleichwertig) für die Erfüllung insbesondere der Teilnahmebedingungen und der Eignungskriterien gelten:
+a) eine ehrenwörtliche Erklärung oder Bestätigung der Einhaltung:
+1.
+der Bestimmungen über den Arbeitsschutz;
+2.
+der Arbeitsbedingungen;
+3.
+
+der Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit;
+10
+
+122.91.11
+
+Öffentliche Beschaffungswesen – R
+
+4.
+5.
+6.
+7.
+
+b)
+c)
 d)
+
 e)
 f)
 g)
@@ -267,1433 +469,91 @@ i)
 j)
 k)
 l)
+
+des Umweltrechts;
+der Verhaltensregeln zur Vermeidung von Korruption;
+der Bezahlung der Sozialabgaben und fälligen Steuern;
+der Melde- und Bewilligungspflichten gemäss dem Bundesgesetz
+gegen die Schwarzarbeit vom 17. Juni 2005 (BGSA; SR 822.41);
+8.
+des Wettbewerbsverbots.
+ein Handelsregisterauszug;
+ein Betreibungsregisterauszug;
+ein am Erfüllungsort geltender unterzeichneter Gesamtarbeitsvertrag
+(GAV) oder Normalarbeitsvertrag (NAV) in Verbindung mit dem ausgeschriebenen Auftrag oder eine gegenüber einer offiziellen Stelle am
+Erfüllungsort abgegebene Verpflichtungserklärung zur Einhaltung der
+entsprechenden Bedingungen;
+der letzte Revisionsbericht bei juristischen Personen;
+eine Bankgarantie, einschliesslich einer Erfüllungsgarantie für die auszuführenden Arbeiten oder einer Gewährleistungsgarantie bei Abnahme
+der Arbeiten;
+eine Bankerklärung, die garantiert, dass der Anbieterin oder dem Anbieter im Falle der Auftragserteilung entsprechende Kredite gewährt
+werden;
+ein Nachweis der Haftpflichtversicherung;
+Zulassungen oder Sonderbewilligungen, einschliesslich der Bewilligung zur Betreibung eines bestimmten Gewerbes oder zur Durchführung bestimmter Tätigkeiten;
+eine Bescheinigung über das Vorliegen eines anerkannten Qualitätsmanagementsystems;
+die Liste der in den letzten fünf Jahren vor der Ausschreibung erbrachten wichtigsten Leistungen, die hinsichtlich Komplexität und Bedeutung für den auszuführenden Auftrag relevant sind;
+die Referenzen, bei denen die Auftraggeberin oder der Auftraggeber in
+Erfahrung bringen kann, ob die Anbieterin oder der Anbieter ihre oder
+seine bisherigen Leistungen ordnungsgemäss erbracht hat, und insbesondere folgende Auskünfte einholen kann: Wert der Leistungen, Zeit
+und Ort der Leistungserbringung, Stellungnahme der damaligen Auftraggeberin oder des damaligen Auftraggebers, ob die Leistung den anerkannten Regeln der Technik entsprach;
+
+11
+
+122.91.11
+
+Öffentliche Beschaffungswesen – R
+
 m)
 n)
 o)
 p)
 
-…
-…
-Ausführungs- und Lieferfrist;
-Sprache des Verfahrens;
-Eignungskriterien und finanzielle Garantien, für den Fall, dass keine
-Ausschreibungsunterlagen abgegeben werden;
-Bezugsstelle der Ausschreibungsunterlagen sowie deren Preis und die
-Zahlungsart;
-Adresse und Frist für die Einreichung des Antrags auf Teilnahme im selektiven Verfahren oder für die Einreichung des Angebots;
-gegebenenfalls der Ausschluss oder die Einschränkung von Angeboten
-von Arbeits- oder Bietergemeinschaften, wenn keine Ausschreibungsunterlagen abgegeben werden;
-Zuschlagskriterien sowie deren Rangordnung und Gewichtung für den
-Fall, dass keine Ausschreibungsunterlagen abgegeben werden;
-…
-…
-Hinweis, dass der Auftrag im Staatsvertragsbereich liegt;
-Beschwerdeweg und -frist.
+q)
+r)
 
-Art. 15
-Ausschreibungsunterlagen
-1
-Die Ausschreibungsunterlagen enthalten folgende Angaben:
-a) Name und Adresse des Auftraggebers;
-b) Art und Umfang des Auftrags;
-c) Varianten und Auftragsdauer;
-d) Stelle, bei der zusätzliche Auskünfte eingeholt werden können;
-e) Sprache der Angebote und der Unterlagen;
-f)
-Ort und Frist für die Einreichung des Antrags auf Teilnahme im selektiven Verfahren oder für die Einreichung des Angebots;
-g) Dauer und Gültigkeit des Angebots;
-h) Eignungskriterien und vom Anbieter zu erbringende Nachweise;
-i)
-Zuschlagskriterien sowie deren Rangordnung und Gewichtung;
-j)
-Zahlungsbedingungen;
-k) Datum, Zeit und Ort der Angebotsöffnung.
-
-7
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Die Ausschreibungsunterlagen können bei Bedarf zusätzlich folgende Angaben enthalten:
-a) vorgesehener Zeitplan für die Veröffentlichung von Nebenarbeiten;
-b) besondere Bedingungen betreffend Varianten, Teilangebote und Bildung von Losen;
-c) Ausschluss oder Einschränkung von Angeboten von Arbeits- oder Bietergemeinschaften;
-d) allfällige Unterbrechung des Verfahrens, falls die vorgesehene Finanzierung des Auftrags für das wirtschaftlich günstigste Angebot nicht
-ausreichen würde;
-e) das anwendbare Recht bei mehreren Auftraggebern (Art. 8 Abs. 3
-IVöB) oder wenn die Ausführung nicht am Sitz des Auftraggebers stattfindet (Art. 8 Abs. 4 IVöB);
-3
-Die Ausschreibungsunterlagen stehen dem Auftragnehmer ab der Veröffentlichung des Auftrages zur Verfügung.
-2
-
-Art. 16
-Technische Spezifikationen (Art. 13 Bst. b IVöB)
-1
-Der Auftraggeber bezeichnet in den Ausschreibungsunterlagen die erforderlichen technischen Spezifikationen. Diese:
-a) umschreiben eher den Nutzen des Produkts als seine Konstruktion;
-b) sind auf der Grundlage von internationalen Normen und, wenn solche
-fehlen, auf der Grundlage der in der Schweiz angewandten technischen
-Normen definiert.
-2
-Anforderungen oder Hinweise in Bezug auf besondere Handelsmarken oder
-Handelsnamen, Patente, Muster oder Typen sowie auf einen bestimmten Ursprung oder Produzenten sind nicht zulässig, es sei denn, dass es keine hinreichend genaue oder verständliche Art und Weise der Beschreibung des Beschaffungsbedarfs gibt, und sofern in den Ausschreibungsunterlagen die
-Worte «oder gleichwertig» einbezogen werden.
-3
-Weicht ein Anbieter von diesen Normen ab, so hat er die Gleichwertigkeit
-dieser technischen Spezifikationen zu beweisen.
-4
-Der Auftraggeber darf nicht auf eine den Wettbewerb ausschaltende Art und
-Weise von einem Unternehmen, das ein geschäftliches Interesse an der Beschaffung haben könnte, Hinweise einholen oder annehmen, die bei der Ausarbeitung der Spezifikationen für eine bestimmte Beschaffung verwendet
-werden können.
-
-8
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Art. 17
-Auskünfte
-1
-Die Auftraggeber beantworten kurzfristig die Anfragen zu den Ausschreibungen oder zu deren Unterlagen, soweit die zusätzlichen Informationen den
-Anbieter nicht in ungerechtfertigter Weise begünstigen.
-2
-Wichtige Auskünfte an einen Anbieter müssen gleichzeitig auch allen anderen Anbietern mitgeteilt werden.
-Art. 17a Vertraulichkeit und Urheberrechte (Art. 11 Bst. g IVöB)
-1
-Die vom Anbieter eingereichten Unterlagen müssen, insbesondere soweit
-Geschäfts- und Fabrikationsgeheimnisse betroffen sind, vertraulich behandelt
-werden.
-2
-Diese Unterlagen dürfen ohne das Einverständnis des Anbieters weder genutzt noch an Dritte weitergeleitet werden.
-Art. 18
-Fristen: Grundsatz (Art. 13 Bst. c IVöB)
-1
-Jede Frist ist einheitlich und so festzulegen, dass niemand benachteiligt
-wird. Bei der Festlegung der Fristen werden namentlich die Komplexität des
-Auftrages, der Umfang der Unteraufträge sowie die erforderliche Zeit zur
-Übermittlung der Gesuche oder Angebote berücksichtigt.
-2
-Die Verlängerung einer Frist gilt für alle Anbieter. Sie ist diesen gleichzei tig und rechtzeitig mitzuteilen.
-3
-Es gelten folgende Minimalfristen:
-a) im offenen Verfahren zur Entgegennahme der Angebote: 40 Tage ab
-der Veröffentlichung der Ausschreibung;
-b) für die Entgegennahme eines Gesuches zur Teilnahme an einem selektiven Verfahren ohne ständige Listen: 25 Tage ab der Veröffentlichung
-der Ausschreibung. Die Frist für die Entgegennahme eines Angebots
-darf nicht weniger als 40 Tage ab der Zustellung der Einladung zur
-Angebotseingabe betragen;
-c) im selektiven Verfahren mit Verwendung ständiger Listen für die Einreichung eines Angebots: 40 Tage ab der ersten Zustellung der Einladungen zur Angebotseingabe.
-Art. 19
-Fristen: Ausnahmen (Art. 13 Bst. c IVöB)
-1
-In bestimmten Fällen können die Fristen nach Artikel 18 verkürzt werden.
-Sie dürfen aber die absolute Minimalfrist von 10 Tagen nie unterschreiten.
-
-9
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Die Fristen nach Artikel 18 können in den folgenden Fällen auf 24 Tage
-verkürzt werden:
-a) wenn eine separate Anzeige zwischen 40 Tagen und 12 Monaten im
-Voraus mit den in Artikel 14 vorgesehenen Angaben veröffentlicht
-wurde und die interessierten Anbieter zudem unterrichtet wurden, dass
-sie zusätzliche Auskünfte verlangen können;
-b) wenn es sich um eine zweite Ausschreibung oder um eine nachträgliche
-Ausschreibung von Aufträgen wiederkehrender Art handelt;
-c) in dringenden Fällen, bei denen die Einhaltung der Fristen nach Artikel
-18 unmöglich ist.
-3
-Beim selektiven Verfahren mit Verwendung von ständigen Listen kann die
-Frist einvernehmlich zwischen dem Auftraggeber und den ausgewählten Anbietern festgelegt werden. Kommt keine Einigung zustande, muss die festgelegte Frist so beschaffen sein, dass genügend Zeit zur Ausarbeitung eines entsprechenden Angebots bleibt.
-2
-
-1.4 Eignung der Anbieter
-Art. 20
-Eignungskriterien (Art. 13 Bst. d IVöB)
-1
-Der Auftraggeber kann von den Anbietern verlangen, dass sie ihre Leistungsfähigkeit im fachlichen, finanziellen, wirtschaftlichen, technischen und
-organisatorischen Bereich nachweisen. Zu diesem Zweck legt er Eignungskriterien fest.
-2
-Er veröffentlicht die Eignungskriterien und die Liste der zu erbringenden
-Nachweise in der Ausschreibung oder in den entsprechenden Unterlagen.
-3
-Für die Beurteilung der Eignung des Anbieters kann der Auftraggeber namentlich alle oder einen Teil der in Anhang 2 erwähnten Unterlagen verlangen.
-4
-Im offenen Verfahren kann der Auftraggeber von den Anbietern im Voraus
-eine ehrenwörtliche Erklärung verlangen, dass sie alle verlangten Eignungskriterien erfüllen und bereit sind, den Nachweis auf Verlangen des Auftraggebers auszuhändigen. Im Allgemeinen werden nur die Unterlagen der nach
-der Prüfung der Angebote bestplatzierten Anbieter eingefordert.
-Art. 21
-Ständige Listen (Art. 13 Bst. e IVöB)
-1
-Die Auftraggeber können ständige Listen über qualifizierte Anbieter führen
-oder führen lassen.
-
-10
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Die Auftraggeber, die ständige Listen qualifizierter Anbieter führen oder
-führen lassen, lassen alljährlich mindestens eine Mitteilung im Amtsblatt mit
-folgenden Angaben veröffentlichen:
-a) Aufzählung der geführten Listen;
-b) Aufnahmebedingungen und Prüfungsmethoden;
-c) Dauer der Gültigkeit und Verfahren zum Nachführen der Listen.
-3
-Sind die Listen höchstens drei Jahre gültig, so genügt eine Veröffentlichung
-zu Beginn dieser Periode. Dieses System darf nicht dazu benützt werden, das
-WTO-Übereinkommen zu umgehen.
-4
-Ein Kontrollverfahren muss jederzeit gestatten, die Eignung eines Kandidaten zu prüfen, der einen Antrag um Aufnahme und Eintragung in einer vernünftig kurzen Frist einreicht. Der Auftraggeber hat seinen Entscheid dem
-Bewerber schriftlich zu begründen.
-5
-Die eingetragenen Anbieter werden über die Streichung aus einer Liste informiert. Die Streichung aus der Liste erfolgt aufgrund von Artikel 25 und ist
-schriftlich zu begründen.
-2
-
-Art. 22
-Prüfung der Eignung von Anbietern
-1
-Der Auftraggeber überprüft die Eignung der Anbieter nach Artikel 20.
-1.5
-
-Angebote
-
-Art. 23
-Einreichung (Art. 13 Bst. c IVöB)
-1
-Das Angebot muss schriftlich, in geschlossenem Briefumschlag, direkt oder
-per Post eingereicht werden und innerhalb der Frist bei der in der Ausschreibung genannten Amtsstelle vollständig eintreffen. Auf dem Briefumschlag
-müssen der Gegenstand des Angebots und der Name des Anbieters stehen.
-2
-Das Angebot kann auch elektronisch eingereicht werden, wenn:
-a) der Auftraggeber die elektronische Einreichung in der Ausschreibung
-zulässt;
-b) Gewähr für die Identität des Anbieters und die Vertraulichkeit des
-Angebots besteht;
-c) die Unabänderlichkeit des Angebots gewährleistet ist.
-3
-Das Angebot muss in der Sprache des Vergabeverfahrens abgefasst sein.
-Angebote für Aufträge des Staats können in einer der beiden Sprachen abgefasst sein. Das Angebot muss mit der rechtsgültigen oder beglaubigten Unterschrift des Verfassers versehen sein.
-4
-Das Angebot darf nach Ablauf der Frist nicht mehr geändert werden.
-11
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Art. 23a Einreichung des Antrags auf Teilnahme
-1
-Der Antrag auf Teilnahme im selektiven Verfahren muss innerhalb der Frist
-schriftlich, per Post oder, soweit der Auftraggeber dies zulässt, per Fax oder
-elektronischer Übermittlung erfolgen.
-Art. 23b Entschädigung
-1
-Die Ausarbeitung des Antrags auf Teilnahme im selektiven Verfahren oder
-des Angebots gibt grundsätzlich kein Anrecht auf Vergütung.
-Art. 24
-Öffnung der Angebote
-1
-Die in einem offenen oder selektiven Verfahren fristgemäss eingereichten
-Angebote müssen nach dem in den Ausschreibungsunterlagen festgelegten
-Zeitpunkt und am angegebenen Ort von mindestens zwei Vertretern des Auftraggebers geöffnet werden.
-2
-Über die Öffnung der Angebote wird ein Protokoll erstellt. Darin sind mindestens die Namen der anwesenden Personen, die Namen der Anbieter, die
-Eingangsdaten und die Gesamtpreise der Angebote festzuhalten.
-3
-Alle Anbieter haben das Recht, auf Verlangen Einsicht in dieses Protokoll
-zu erhalten, das ihnen spätestens im Moment des Zuschlags ausgehändigt
-werden muss.
-Art. 25
-Ausschlussgründe
-1
-Ein Angebot kann ausgeschlossen werden, wenn der Anbieter namentlich:
-a) die geforderten Eignungskriterien nicht oder nicht mehr erfüllt;
-b) falsche Auskünfte erteilt hat;
-c) seine Steuern oder Sozialabgaben nicht bezahlt hat;
-d) den Bestimmungen von Artikel 11 Bst. e, f, g IVöB nicht genügt;
-e) Vereinbarungen getroffen hat, die einen wirksamen Wettbewerb
-einschränken oder erheblich beeinträchtigen;
-f)
-in einem Konkursverfahren steht;
-g) für ein berufliches Fehlverhalten durch Gerichtsentscheid schuldig gesprochen wurde;
-h) wesentliche Formerfordernisse verletzt hat, insbesondere durch Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit
-des Angebots oder Änderung der Ausschreibungsunterlagen.
+bei Planungswettbewerben ein objektspezifischer Nachweis, insbesondere hinsichtlich Ausbildung, Leistungsfähigkeit und Praxis der Anbieterin oder des Anbieters;
+eine Erklärung über Anzahl und Funktion der in den letzten drei Jahren
+vor der Ausschreibung bei der Anbieterin oder dem Anbieter beschäftigten Personen;
+eine Erklärung zur einsetzbaren Personalkapazität, sowohl in Fest- wie
+auch temporärer Anstellung, und Ausstattung im Hinblick auf die Erbringung des zu vergebenden Auftrags;
+eine Kopie der Studiennachweise und Bescheinigungen über die berufliche Befähigung der Mitarbeitenden der Anbieterin oder des Anbieters
+bzw. von deren oder dessen Führungskräften, insbesondere der für die
+Ausführung des zu vergebenden Auftrags vorgesehenen verantwortlichen Personen;
+ein Strafregisterauszug der Führungskräfte sowie der für die Ausführung des ausgeschriebenen Auftrags vorgesehenen verantwortlichen
+Personen;
+eine Erklärung über die Zahl der in den letzten vier Jahren vor der Ausschreibung bei der Anbieterin oder dem Anbieter beschäftigten Lernenden und eine Bescheinigung ihres Lehrabschlusses.
 
 12
 
 122.91.11
 
-Öffentliches Beschaffungswesen – R
-
-Bei der Vergabe von Aufträgen dürfen nur Angebote von Anbietern berücksichtigt werden, die die Bestimmungen des Arbeitsschutzes, die Arbeitsbedingungen der Gesamtarbeitsverträge und die üblichen Arbeitsverträge oder,
-wenn solche fehlen, die in der Schweiz geltenden branchenüblichen Vorschriften einhalten.
-2
-
-Art. 26
-Prüfung der Angebote
-1
-Die Angebote werden nach einheitlichen Kriterien technisch und rechnerisch geprüft. Es können Dritte als Sachverständige eingesetzt werden.
-2
-Offensichtliche Fehler, wie Rechnungs- und Schreibfehler, werden korrigiert.
-3
-Danach wird eine objektive Vergleichstabelle über die Angebote erstellt.
-Art. 27
-Erläuterungen
-1
-Der Auftraggeber kann von den Anbietern schriftliche Erläuterungen über
-ihre Eignung und ihr Angebot verlangen.
-2
-Mündliche Erläuterungen werden vom Auftraggeber schriftlich festgehalten.
-Art. 28
-Verhandlungsverbot (Art. 11 Bst. c IVöB)
-1
-Verhandlungen zwischen dem Auftraggeber und den Anbietern über Preise,
-Preisrabatte und Änderungen des Leistungsinhalts sind untersagt.
-2
-Im freihändigen Verfahren sind solche Verhandlungen zulässig.
-Art. 29
-Ungewöhnlich niedrige Angebote
-1
-Erhält ein Auftraggeber ein Angebot, das in auffallender Weise viel niedriger ist als die anderen, so kann er vom Anbieter Auskünfte verlangen, um
-sich zu vergewissern, dass dieser die Teilnahmebedingungen einhält und die
-Auftragsbedingungen erfüllen kann.
-1.6 Zuschlag des Auftrages
-Art. 30
-Zuschlagskriterien (Art. 13 Bst. f IVöB)
-1
-Der Auftrag wird dem Anbieter mit dem wirtschaftlich günstigsten Angebot
-vergeben. Es können insbesondere folgende Kriterien berücksichtigt werden:
-Qualität, Preis, Fristen, Betriebskosten, Kundendienst, nachhaltige Entwicklung, Zweckmässigkeit, technischer Wert, Ausbildung von Lehrlingen, Ästhetik, Qualitätssicherung, Kreativität und Infrastruktur.
-
-13
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Ein Auftrag für weitgehend standardisierte Güter kann auch ausschliesslich
-nach dem Kriterium des tiefsten Preises vergeben werden.
-2
-
-Art. 31
-Aufteilung des Auftrags
-1
-Der Auftraggeber kann einen Auftrag nur dann und in dem Masse aufteilen
-und ohne ihre Zustimmung an verschiedene Anbieter vergeben, als er dies in
-den Ausschreibungsunterlagen dargelegt hat oder wenn er vor dem Zuschlag
-ihr Einverständnis erhalten hat.
-Art. 32
-Bekanntmachung des Zuschlags
-1
-Für Aufträge im Staatsvertragsbereich veröffentlicht jeder Auftraggeber
-spätestens 72 Tage nach dem Zuschlag eine Mitteilung auf der vom Verein
-simap.ch geführten Internetplattform für öffentliche Beschaffungen (www.simap.ch). Im Amtsblatt erscheint gleichzeitig ein Hinweis auf die Mitteilung.
-Die Mitteilung enthält folgende Angaben:
-a) Art des Vergabeverfahrens;
-b) Art und Umfang der bestellten Leistung;
-c) Name und Adresse des Auftraggebers;
-d) Datum des Zuschlags;
-e) Name und Adresse des Auftragnehmers;
-f)
-Preis des berücksichtigten Angebots.
-2
-…
-3
-…
-Art. 33
-Widerruf des Zuschlags
-1
-Der Auftraggeber kann den Zuschlag aus den Gründen nach Artikel 25 widerrufen.
-Art. 34
-Abbruch und Wiederholung des Verfahren (Art. 13 Bst. i IVöB)
-1
-Der Auftraggeber kann das Verfahren aus guten Gründen abbrechen oder
-wiederholen, namentlich wenn:
-a) kein Angebot eingereicht wurde, das den in den Ausschreibungsunterlagen oder in der Ausschreibung festgelegten technischen Anforderungen
-und Kriterien entsprach;
-b) die eingereichten Angebote keinen wirksamen Wettbewerb garantieren;
-c) aufgrund veränderter Rahmen- oder Randbedingungen günstigere
-Angebote zu erwarten sind;
-d) eine wesentliche Änderung des Auftrags erforderlich wurde;
-14
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-e)
-
-er über keine ausreichende Finanzierung für die Vergabe an das
-wirtschaftlich günstigste Angebot verfügt. 2 Der Abbruch oder die Wiederholung des Verfahrens wird den Anbietern sofort schriftlich und begründet mitgeteilt. Sie geben den Anbietern keinerlei Anrecht auf Entschädigung.
-2
-Der Abbruch oder die Wiederholung des Verfahrens wird den Anbietern sofort mit Begründung schriftlich mitgeteilt und auf der vom Verein simap.ch
-geführten Internetplattform für öffentliche Beschaffungen (www.simap.ch)
-veröffentlicht. Im Amtsblatt erscheint gleichzeitig ein Hinweis auf die Veröffentlichung.
-3
-Der Abbruch oder die Wiederholung des Verfahrens gibt den Anbietern keinerlei Anrecht auf Entschädigung.
-Art. 34a Eröffnung von Verfügungen (Art. 13 Bst. g und h IVöB)
-1
-Der Auftraggeber eröffnet Verfügungen durch persönliche Zustellung oder
-durch Veröffentlichung im Amtsblatt.
-2
-Die Verfügungen des Auftraggebers werden summarisch begründet und mit
-einer Rechtsmittelbelehrung versehen.
-3
-Auf Gesuch hin gibt der Auftraggeber dem nicht berücksichtigten Anbieter
-folgende Angaben bekannt:
-a) das angewendete Verfahren;
-b) den Namen des berücksichtigten Anbieters;
-c) den Preis des berücksichtigten Angebots;
-d) die wesentlichen Gründe für die Nichtberücksichtigung seines
-Angebots;
-e) die ausschlaggebenden Merkmale und Vorteile des berücksichtigten
-Angebots.
-1.7
-
-Rechtsschutz
-
-Art. 35
-Beschwerdefrist
-1
-Der Entscheid des als Beschwerdebehörde urteilenden Oberamtmannes über
-einen Gemeindeentscheid über das öffentliche Beschaffungswesen kann innert 10 Tagen mit Beschwerde angefochten werden.
-1.8
-
-Aufsicht
-
-Art. 36
-
-…
-
-15
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-Art. 37
-Aufsicht über die Anbieter (Art. 4 Abs. 2 Bst. e IVöB)
-1
-Die Auftraggeber können kontrollieren oder kontrollieren lassen, ob die Bestimmungen über den Arbeitsschutz, die Arbeitsbedingungen und die Gleichbehandlung von Frau und Mann eingehalten werden. Auf Verlangen müssen
-die Anbieter die Einhaltung nachweisen.
-2
-
-Übrige öffentliche Beschaffungen
-
-Art. 38
-Grundsätze
-1
-Für die öffentlichen Aufträge ausserhalb des Staatsvertragsbereichs (Art. 7
-Abs. 1bis IVöB) gelten die Bestimmungen:
-a) der Interkantonalen Vereinbarung;
-b) dieses Reglements, mit Ausnahme der Artikel 15 Abs. 1 Bst. k, 18 Abs.
-3, 19 und 32.
-2
-Die Bestimmungen des Bundes über die Nationalstrassen bleiben vorbehalten.
-Art. 39
-Gegenrecht
-1
-Die Anbieter aus andern Kantonen werden unter Vorbehalt der in Artikel 3
-des Binnenmarktgesetzes vorgesehenen Ausnahmen zugelassen.
-2
-Die ausländischen Anbieter werden nur unter Vorbehalt des Gegenrechts
-gegenüber schweizerischen Anbietern zugelassen.
-Art. 40
-
-…
-
-Art. 41
-Wahl des Verfahrens
-1
-Ein Auftrag kann nach dem freihändigen Verfahren vergeben werden, wenn
-er unter:
-a) 150'000 Franken liegt für Bauaufträge für den Ausbau;
-b) 100'000 Franken liegt für Lieferaufträge;
-c) 300'000 Franken liegt für Bauaufträge für den Rohbau;
-d) 150'000 Franken liegt für Dienstleistungsaufträge.
-2
-Ein Auftrag kann nach dem Einladungsverfahren vergeben werden, wenn er
-unter:
-a) 250'000 Franken liegt für Bauaufträge für den Ausbau;
-b) 250'000 Franken liegt für Lieferaufträge;
-c) 250'000 Franken liegt für Dienstleistungsaufträge;
-16
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-d) 500'000 Franken liegt für Bauaufträge für den Rohbau.
-3
-Die Aufträge über den Schwellenwerten nach Absatz 2 werden nach dem
-offenen Verfahren oder dem selektiven Verfahren vergeben. Das freihändige
-Verfahren wird nur angewandt, wenn die Voraussetzungen nach Artikel 9 erfüllt sind.
-Art. 42
-
-…
-
-Art. 43
-Fristen
-1
-Die Frist zur Einreichung der Angebote beträgt für Aufträge unter
-500'000 Franken 10 bis 30 Tage. Für die übrigen Aufträge beträgt sie mehr
-als 30 Tage.
-Art. 44
-Öffnung der Angebote
-1
-Der Auftraggeber legt die Erfordernisse zur Öffnung der Angebote fest.
-Art. 45
-
-…
-
-3 Statistik und Archivierung
-Art. 46
-
-…
-
-Art. 47
-
-…
-
-Art. 47a Statistik (Art. 4 Abs. 2 Bst. e IVöB)
-1
-Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
-übermittelt dem Interkantonalen Organ auf dessen Aufforderung die jährliche
-Statistik über die Aufträge im Staatsvertragsbereich zuhanden des Bundes.
-Art. 47b Archivierung (Art. 13 Bst. i IVöB)
-1
-Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten während mindestens drei Jahren nach dem rechtsgültigen Abschluss
-des Verfahrens aufbewahrt.
-2
-Zu den Vergabeakten gehören:
-a) die Ausschreibung;
-b) die Ausschreibungsunterlagen;
-c) das Offertöffnungsprotokoll;
-d) die Korrespondenz über das Vergabeverfahren;
-e) Verfügungen im Rahmen des Vergabeverfahrens;
-17
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-f)
-g)
-
-4
-
-das berücksichtigte Angebot;
-Berichte über die im Staatsvertragsbereich freihändig vergebenen Aufträge (Art. 9 Abs. 2).
-Wettbewerb
-
-Art. 48
-1
-Für den Bau eines Gebäudes oder eines Kunstbauwerkes findet grundsätzlich ein Wettbewerb statt.
-2
-Der Auftraggeber kann jedoch auf den Wettbewerb verzichten, wenn der
-Wert tiefer liegt als:
-a) 5 Millionen Franken für ein Gebäude (Preisindex, Januar 1998);
-b) 10 Millionen Franken für ein Kunstbauwerk (Preisindex, Januar 1998).
-3
-Er kann ebenfalls darauf verzichten, wenn es sich um einen Umbau handelt
-oder wenn das Objekt eine besondere Komplexität aufweist oder für einen
-Wettbewerb ungeeignet ist.
-4
-Grundsätzlich gelten die Bestimmungen über die Architektur- und Tiefbauwettbewerbe des Schweizerischen Ingenieur- und Architektenvereins.
-5 Strafbestimmung
-Art. 49
-Schwer wiegende Widerhandlungen gegen die Vergabebestimmungen werden durch Verwarnung, Entzug des erteilten Auftrags, Auferlegung einer
-Busse von bis zu 10 % der bereinigten Angebotssumme oder Ausschluss von
-künftigen Vergaben für die Dauer bis zu fünf Jahren geahndet.
-2
-Dieser Entscheid kann innert 10 Tagen beim Kantonsgericht angefochten
-werden.
-3
-Diese Sanktionsmöglichkeiten gelten unbeschadet weiterer rechtlicher
-Schritte gegen den fehlbaren Anbieter.
-1
-
-6 Schlussbestimmungen
-Art. 50
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a) das Reglement vom 16. April 1974 über die Ausschreibung und Vergebung von Arbeiten und Lieferungen für den Staat (SGF 122.91.41);
-
-18
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-b)
-c)
-d)
-
-der Beschluss vom 27. Januar 1975 über die Schaffung einer Zentralkartei für Vergebungen (SGF 122.91.42);
-der Beschluss vom 30. Dezember 1980 über die Vergebung von Aufträgen an Architekten und Ingenieure und über die Organisation von Wettbewerben durch den Staat (SGF 122.91.51);
-die Artikel 61 und 62 des Ausführungsreglements vom 28. Dezember
-1981 zum Gesetz über die Gemeinden (SGF 140.11).
-
-Art. 51
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. Juli 1998 in Kraft.
-2
-Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
-
-ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
-Anhang 1:
-Anhang 2:
-
-Bauaufträge (Art. 3)
-Nachweise (Art. 20 Abs. 3)
-
-19
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
+Öffentliche Beschaffungswesen – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-28.04.1998
-10.05.1999
-10.05.1999
-22.01.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
+12.12.2022
 
 Berührtes Element
 Erlass
-Art. 3
-Art. 41
-Art. 41
-Art. 1
-Abschnitt 1
-Art. 2
-Art. 4
-Art. 4a
-Art. 5
-Art. 6
-Art. 6a
-Art. 6b
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Abschnitt 1.3
-Art. 12
-Art. 12a
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17a
-Art. 20
-Art. 23
-Art. 23a
-Art. 23b
-Art. 24
-Art. 25
-Art. 28
-Art. 30
-Art. 32
-Art. 34
-Art. 34a
-Art. 35
-Art. 36
-Art. 38
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 45
-Abschnitt 3
-Art. 46
-Art. 47
-Art. 47a
-Art. 47b
-Art. 49
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 
-20
-
-Inkrafttreten
-01.07.1998
-15.05.1999
-15.05.1999
-01.01.2002
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1998 f 199 / d 199
-BL/AGS 1999 f 139 / d 142
-BL/AGS 1999 f 139 / d 142
-2002_013
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-Beschluss
-21.12.2004
-21.12.2004
-21.12.2004
-21.12.2004
-21.12.2004
-21.12.2004
-21.12.2004
-21.12.2004
-21.12.2004
-08.01.2008
-20.05.2008
-20.05.2008
-20.05.2008
-21.12.2010
-21.12.2010
-21.12.2010
-05.09.2011
-18.02.2022
-
-Berührtes Element
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 19
-Art. 23
-Art. 32
-Art. 38
-Art. 42
-Art. 49
-Abschnitt 3
-Art. 46
-Art. 47
-Art. 12
-Art. 32
-Art. 34
-Art. 41
-Art. 47a Abs. 1
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Inkrafttreten
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.10.2011
-01.02.2022
-
-Quelle (ASF seit 2002)
-2004_173
-2004_173
-2004_173
-2004_173
-2004_173
-2004_173
-2004_173
-2004_173
-2004_173
-2008_001
-2008_056
-2008_056
-2008_056
-2010_163
-2010_163
-2010_163
-2011_071
-2022_018
-
-Inkrafttreten
-01.07.1998
-01.01.2003
-01.01.2003
-01.01.2003
-15.05.1999
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2011
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2003
-01.01.2005
-01.01.2003
-01.01.2005
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1998 f 199 / d 199
-2002_130
-2002_130
-2002_130
-BL/AGS 1999 f 139 / d 142
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2004_173
-2010_163
-2002_130
-2002_130
-2004_173
-2002_130
-2004_173
-2002_130
-2004_173
-2002_130
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_130
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 1
-Abschnitt 1
-Art. 2
-Art. 3
-Art. 4
-Art. 4a
-Art. 5
-Art. 6
-Art. 6a
-Art. 6b
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Abschnitt 1.3
-Art. 12
-Art. 12
-Art. 12
-Art. 12a
-Art. 13
-Art. 13
-Art. 14
-Art. 14
-Art. 15
-Art. 15
-Art. 16
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
-28.04.1998
-26.11.2002
-26.11.2002
-26.11.2002
-10.05.1999
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-21.12.2004
-21.12.2010
-26.11.2002
-26.11.2002
-21.12.2004
-26.11.2002
-21.12.2004
-26.11.2002
-21.12.2004
-26.11.2002
+12.12.2022
 
-21
+13
 
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-Berührtes Element
-Art. 17a
-Art. 19
-Art. 20
-Art. 23
-Art. 23
-Art. 23a
-Art. 23b
-Art. 24
-Art. 25
-Art. 28
-Art. 30
-Art. 32
-Art. 32
-Art. 32
-Art. 34
-Art. 34
-Art. 34a
-Art. 35
-Art. 36
-Art. 38
-Art. 38
-Art. 40
-Art. 41
-Art. 41
-Art. 41
-Art. 41
-Art. 42
-Art. 42
-Art. 43
-Art. 45
-Abschnitt 3
-Abschnitt 3
-Art. 46
-Art. 46
-Art. 47
-Art. 47
-Art. 47a
-Art. 47a Abs. 1
-Art. 47b
-Art. 49
-Art. 49
-
-Änderungstyp
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-
-Beschluss
-26.11.2002
-21.12.2004
-26.11.2002
-26.11.2002
-21.12.2004
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-21.12.2004
-21.12.2010
-26.11.2002
-21.12.2010
-26.11.2002
-26.11.2002
-26.11.2002
-26.11.2002
-21.12.2004
-26.11.2002
-10.05.1999
-22.01.2002
-26.11.2002
-05.09.2011
-26.11.2002
-21.12.2004
-26.11.2002
-26.11.2002
-26.11.2002
-20.05.2008
-26.11.2002
-20.05.2008
-26.11.2002
-20.05.2008
-26.11.2002
-18.02.2022
-26.11.2002
-26.11.2002
-08.01.2008
-
-22
-
-Inkrafttreten
-01.01.2003
-01.01.2005
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2011
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2003
-15.05.1999
-01.01.2002
-01.01.2003
-01.10.2011
-01.01.2003
-01.01.2005
-01.01.2003
-01.01.2003
-01.01.2003
-01.07.2008
-01.01.2003
-01.07.2008
-01.01.2003
-01.07.2008
-01.01.2003
-01.02.2022
-01.01.2003
-01.01.2003
-01.01.2008
-
-Quelle (ASF seit 2002)
-2002_130
-2004_173
-2002_130
-2002_130
-2004_173
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2002_130
-2004_173
-2010_163
-2002_130
-2010_163
-2002_130
-2002_130
-2002_130
-2002_130
-2004_173
-2002_130
-BL/AGS 1999 f 139 / d 142
-2002_013
-2002_130
-2011_071
-2002_130
-2004_173
-2002_130
-2002_130
-2002_130
-2008_056
-2002_130
-2008_056
-2002_130
-2008_056
-2002_130
-2022_018
-2002_130
-2002_130
-2008_001
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-ANHANG 1
-Bauaufträge (Art. 3)
-
-Zentrale ProdukteKlassifikation
-(CPC)
-Referenznummer
-
-1. Vorbereitung des Baugeländes und der Baustellen 511
-2. Bauarbeiten für Hochbauten
-
-512
-
-3. Bauarbeiten für Tiefbauten
-
-513
-
-4. Montage und Bau von Fertigbauten
-
-514
-
-5. Arbeiten spezialisierter Bauunternehmen
-
-515
-
-6. Einrichtungsarbeiten von Installationen
-
-516
-
-7. Ausbauarbeiten und Endfertigung von Bauten
-517
-8. Miete oder Leasing von Bau- oder Abbruch- 518
-Ausrüstungen inbegriffen Personalleistungen
-
-1
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-ANHANG 2
-Nachweise (Art. 20 Abs. 3)
-1. Handelsregisterauszug
-2. Betreibungsregisterauszug
-3. Erklärung über Anzahl und Funktion der in den drei Jahren vor der
-Ausschreibung im Unternehmen beschäftigten Personen
-4. Erklärung betreffend einsetzbare Personalkapazität und Ausstattung im
-Hinblick auf die Erbringung des zu vergebenden Auftrags
-5. Studiennachweise und Bescheinigungen über die berufliche Befähigung
-der Mitarbeiter und Mitarbeiterinnen des Unternehmens und/oder von
-dessen Führungskräften, insbesondere aber der für die Ausführung des
-zu vergebenden Auftrags vorgesehenen verantwortlichen Personen
-6. Erklärung
-betreffend
-Verpflichtung
-zur
-Einhaltung
-der
-Arbeitsbedingungen
-7. Liste der in den letzten fünf Jahren vor der Ausschreibung erbrachten
-wichtigsten Leistungen
-8. Referenzen, bei denen der Auftraggeber die ordnungsgemässe
-Erbringung dieser Leistungen überprüfen und insbesondere folgende
-Auskünfte einholen kann: Wert der Leistung; Zeit und Ort der
-Leistungserbringung; Stellungnahme (des damaligen Auftraggebers), ob
-die Leistung den anerkannten Regeln der Technik entsprach und ob sie
-ordnungsgemäss erbracht wurde
-9. Bei Planungswettbewerben objektspezifische Nachweise, insbesondere
-hinsichtlich Ausbildung, Leistungsfähigkeit und Praxis
-10. Bescheinigung
-über
-das
-Vorliegen
-eines
-anerkannten
-Qualitätsmanagementsystems
-11. Bilanzen oder Bilanzauszüge des Unternehmens für die letzten drei
-Geschäftsjahre vor der Ausschreibung
-12. Erklärung über den Gesamtumsatz der Unternehmung in den der
-Ausschreibung vorangegangenen drei Jahren
-13. Bankerklärungen, die garantieren, dass dem Anbieter oder der
-Anbieterin im Falle der Auftragserteilung entsprechende Kredite
-gewährt werden
-14. Bankgarantie
-15. Letzter Prüfungsbericht der Revisionsstelle bei juristischen Personen
-1
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
-16. Strafregisterauszug der verantwortlichen Führungskräfte sowie der für
-die Ausführung des ausgeschriebenen Auftrags vorgesehenen
-verantwortlichen Personen
-17. Nachweis der Bezahlung von Sozialabgaben und Steuern
-
-2
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2023
+2022_130
