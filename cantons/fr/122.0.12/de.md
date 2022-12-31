@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220392/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Verordnung über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
-vom 12.03.2002 (Fassung in Kraft getreten am 01.02.2022)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
@@ -265,7 +265,7 @@ f)
 den Wasserbau;
 g) die öffentlichen Sachen des Kantons;
 gbis) die Planung und Lenkung der Mobilität;
-h) die Strassen;
+h) die Mobilitätsinfrastrukturen;
 i)
 die Strassensignalisation und die Reklamen;
 j)
@@ -605,17 +605,20 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+20.12.2022
 
 Berührtes Element
 Art. 5
 Art. 5 Abs. 1
 Art. 8
 Art. 8 Abs. 1
+Art. 8 Abs. 1, h)
 
 Änderungstyp
 Titel geändert
 geändert
 Titel geändert
+geändert
 geändert
 
 122.0.12
@@ -625,12 +628,14 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
 
 Quelle (ASF seit 2002)
 2022_009
 2022_009
 2022_009
 2022_009
+2022_147
 
 Inkrafttreten
 01.01.2003
@@ -673,7 +678,6 @@ Inkrafttreten
 01.10.2011
 01.04.2012
 01.07.2021
-01.07.2008
 
 Quelle (ASF seit 2002)
 2002_034
@@ -716,7 +720,6 @@ Quelle (ASF seit 2002)
 2011_090
 2012_021
 2021_087
-2008_058
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -760,7 +763,6 @@ Art. 6
 Art. 6
 Art. 7
 Art. 7 Abs. 1, m)
-Art. 8
 
 Änderungstyp
 Grunderlass
@@ -796,7 +798,6 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -846,7 +847,6 @@ Beschluss
 27.09.2011
 06.03.2012
 28.06.2021
-03.06.2008
 
 9
 
@@ -856,8 +856,10 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 1, d)
+Art. 8 Abs. 1, h)
 Art. 9
 Art. 9
 Art. 9
@@ -870,6 +872,7 @@ Art. 9a
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -879,15 +882,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 Beschluss
+03.06.2008
 13.04.2010
 06.12.2011
 27.05.2014
 31.01.2022
 31.01.2022
 02.04.2019
+20.12.2022
 18.05.2005
 14.12.2010
 14.12.2010
@@ -899,12 +905,14 @@ Beschluss
 10
 
 Inkrafttreten
+01.07.2008
 01.05.2010
 01.01.2012
 01.07.2014
 01.02.2022
 01.02.2022
 01.04.2019
+01.01.2023
 01.06.2005
 01.01.2011
 01.01.2011
@@ -915,12 +923,14 @@ Inkrafttreten
 
 122.0.12
 Quelle (ASF seit 2002)
+2008_058
 2010_047
 2011_135
 2014_052
 2022_009
 2022_009
 2019_023
+2022_147
 2005_049
 2010_138
 2010_144

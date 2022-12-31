@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220392/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Ordonnance fixant les attributions des Directions du Conseil
 d'Etat et de la Chancellerie d'Etat (OADir)
-du 12.03.2002 (version entrée en vigueur le 01.02.2022)
+du 12.03.2002 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45, 46 et 48 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration;
@@ -277,7 +277,7 @@ f)
 l'aménagement des cours d'eau;
 g) le domaine public cantonal;
 gbis) la gestion de la mobilité;
-h) les routes;
+h) les infrastructures de mobilité;
 i)
 la signalisation routière et les réclames;
 j)
@@ -623,12 +623,14 @@ Elément touché
 31.01.2022
 31.01.2022
 31.01.2022
+20.12.2022
 
 Art. 3 al. 1, q)
 Art. 5
 Art. 5 al. 1
 Art. 8
 Art. 8 al. 1
+Art. 8 al. 1, h)
 
 Type de
 modification
@@ -636,6 +638,7 @@ introduit
 titre modifié
 modifié
 titre modifié
+modifié
 modifié
 
 Entrée en
@@ -645,6 +648,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -687,7 +691,6 @@ vigueur
 01.01.2005
 01.01.2008
 01.01.2010
-01.10.2011
 
 Source (ROF depuis 2002)
 
@@ -696,6 +699,7 @@ Source (ROF depuis 2002)
 2022_009
 2022_009
 2022_009
+2022_147
 
 Tableau des modifications – Par article
 Elément touché
@@ -733,7 +737,6 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5 al. 1
-Art. 6
 Art. 6
 Art. 6
 Art. 6
@@ -777,7 +780,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
 Adoption
 12.03.2002
@@ -817,7 +819,6 @@ Adoption
 21.12.2004
 10.12.2007
 15.09.2009
-27.09.2011
 
 9
 
@@ -858,12 +859,12 @@ Adoption
 2004_166
 2007_126
 2009_102
-2011_090
 
 122.0.12
 
 Attributions des Directions et de la Chancellerie – O
 Elément touché
+Art. 6
 Art. 7
 Art. 7 al. 1, m)
 Art. 8
@@ -873,6 +874,7 @@ Art. 8
 Art. 8
 Art. 8 al. 1
 Art. 8 al. 1, d)
+Art. 8 al. 1, h)
 Art. 9
 Art. 9
 Art. 9
@@ -889,6 +891,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
 abrogé
@@ -898,9 +901,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 
 Adoption
+27.09.2011
 06.03.2012
 28.06.2021
 03.06.2008
@@ -910,6 +915,7 @@ Adoption
 31.01.2022
 31.01.2022
 02.04.2019
+20.12.2022
 18.05.2005
 14.12.2010
 14.12.2010
@@ -922,6 +928,7 @@ Adoption
 
 Entrée en
 vigueur
+01.10.2011
 01.04.2012
 01.07.2021
 01.07.2008
@@ -931,6 +938,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.04.2019
+01.01.2023
 01.06.2005
 01.01.2011
 01.01.2011
@@ -940,6 +948,7 @@ vigueur
 01.03.2016
 
 Source (ROF depuis 2002)
+2011_090
 2012_021
 2021_087
 2008_058
@@ -949,6 +958,7 @@ Source (ROF depuis 2002)
 2022_009
 2022_009
 2019_023
+2022_147
 2005_049
 2010_138
 2010_144
