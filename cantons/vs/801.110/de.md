@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "801.110"
 title: "Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/801.110/versions/2061/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/801.110/versions/3076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19431"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Beschluss<br>zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten
 
-vom 02.11.2016 (Stand 01.01.2017)
+vom 02.11.2016 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen den Artikel 57 Absatz 3 der Kantonsverfassung;
 
-eingesehen den Artikel 98 des Gesundheitsgesetzes vom 14. Februar 2008;
+eingesehen den Artikel 115 des Gesundheitsgesetzes vom 12. März 2020 (GG);
 
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 beschliesst:
 
@@ -80,6 +80,7 @@ beschliesst:
 - o) alle der Einregistrierung unterworfenen Akten ohne bestimmten Vertragswert
 - p) provisorische Einregistrierungen
 - q) Gebührenpflichtige Amtshandlungen des Grundbuchamtes, die nicht schon der Einregistrierung unterworfen sind
+- r) \* Entscheide der Kindes- und Erwachsenenschutzbehörden
 
 ###### Art. 2
 
@@ -109,9 +110,13 @@ CSW BO/Abl. 46/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 02.11.2016 | 01.01.2017 | Erlass | Erstfassung | BO/Abl. 46/2016 |
+| 28.09.2022 | 01.01.2023 | Ingress | geändert | RO/AGS 2022-074 |
+| 28.09.2022 | 01.01.2023 | Art. 1 Abs. 1, r) | eingefügt | RO/AGS 2022-074 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 02.11.2016 | 01.01.2017 | Erstfassung | BO/Abl. 46/2016 |
+| Ingress | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-074 |
+| Art. 1 Abs. 1, r) | 28.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-074 |

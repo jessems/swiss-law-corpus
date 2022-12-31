@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "801.110"
 title: "Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/801.110/versions/2061/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/801.110/versions/3076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19431"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Arrêté<br>fixant le barème du droit spécial perçu pour la promotion de la santé et la prévention des maladies
 
-du 02.11.2016 (état 01.01.2017)
+du 02.11.2016 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 57 alinéa 3 de la Constitution cantonale;
 
-vu l'article 98 de la loi sur la santé du 14 février 2008;
+vu l'article 115 de la loi sur la santé du 12 mars 2020 (LS);
 
-sur la proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé, \*
 
 arrête:
 
@@ -80,6 +80,7 @@ arrête:
 - o) actes soumis à l'enregistrement sans valeur déterminée
 - p) enregistrements provisoires
 - q) toutes opérations du registre foncier soumises à émoluments, qui ne sont pas soumises à l'enregistrement
+- r) \* décisions des autorités de protection de l'enfant et de l'adulte
 
 ###### Art. 2
 
@@ -109,9 +110,13 @@ RCV BO/Abl. 46/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 02.11.2016 | 01.01.2017 | Acte législatif | première version | BO/Abl. 46/2016 |
+| 28.09.2022 | 01.01.2023 | Préambule | modifié | RO/AGS 2022-074 |
+| 28.09.2022 | 01.01.2023 | Art. 1 al. 1, r) | introduit | RO/AGS 2022-074 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 02.11.2016 | 01.01.2017 | première version | BO/Abl. 46/2016 |
+| Préambule | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-074 |
+| Art. 1 al. 1, r) | 28.09.2022 | 01.01.2023 | introduit | RO/AGS 2022-074 |
