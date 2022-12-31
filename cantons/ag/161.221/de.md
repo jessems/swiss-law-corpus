@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.221"
 title: "Verordnung über die Vergütung von Inkonvenienzen"
 lang: "de"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/1411/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/514"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Inkonvenienzen
 (Inkonvenienzverordnung)
-Vom 27. Februar 2002 (Stand 1. November 2018)
+Vom 27. Februar 2002 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 1 lit. c des Dekrets über die Löhne des kantonalen Personals
@@ -48,78 +48,47 @@ um 06.00 Uhr des dem Feiertag folgenden Tages.
 SAR 165.130
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2002 S. 75
 
 1
 
 161.221
 § 3
 b) Entschädigung
+1
 Mitarbeitende erhalten eine Entschädigung von Fr. 7.20 pro Stunde geleisteter
 Nacht-, Wochenend- oder Feiertagsarbeit. *
 2
-Bei Nachtarbeit besteht ausserdem Anspruch auf einen Zeitzuschlag von 10 %
-beziehungsweise 15 % ab dem vollendeten 50. Altersjahr, wenn der Nachtdienst
-mehr als 4 Stunden dauert.
+Bei Nachtarbeit besteht ausserdem Anspruch auf einen Zeitzuschlag von 10 % beziehungsweise 15 % ab dem vollendeten 50. Altersjahr, wenn der Nachtdienst mehr
+als 4 Stunden dauert.
 3
-In der Regel ist der Zeitzuschlag zu kompensieren. Ist dies innerhalb von
-12 Monaten nicht möglich, kann die Anstellungsbehörde einen Geldzuschlag gewähren, der sich auf der Grundlage des individuellen Jahreslohns ohne Zulagen
-bemisst. *
+In der Regel ist der Zeitzuschlag zu kompensieren. Ist dies innerhalb von 12 Monaten nicht möglich, kann die Anstellungsbehörde einen Geldzuschlag gewähren, der
+sich auf der Grundlage des individuellen Jahreslohns ohne Zulagen bemisst. *
 4
 Angebrochene Stunden im Monatstotal zählen als volle Stunden.
-1
-
 § 4
 c) gelegentliche Leistung
 1
 Bei nur gelegentlich geleisteter Nacht-, Wochenend- oder Feiertagsarbeit bestimmt
-sich die Entschädigung nach der Überstundenregelung gemäss § 27 der Personalund Lohnverordnung (PLV) vom 25. September 2000 1).
+sich die Entschädigung nach der Überstundenregelung gemäss § 27 der Personalund Lohnverordnung (PLV) vom 25. September 2000 2).
 § 5
 
 Pikettdienst
 a) Begriff
 1
-Pikettdienst leisten Mitarbeitende, die sich auf dienstliche Anordnung hin ausserhalb der ordentlichen Arbeitszeit bereithalten, um nötigenfalls kurzfristig einen
-Arbeitseinsatz zu leisten. Der Pikettdienst wird nicht am Arbeitsort geleistet.
+Pikettdienst leisten Mitarbeitende, die sich auf dienstliche Anordnung hin ausserhalb der ordentlichen Arbeitszeit bereithalten, um nötigenfalls kurzfristig einen Arbeitseinsatz zu leisten. Der Pikettdienst wird nicht am Arbeitsort geleistet.
 § 6
 b) Entschädigung
 1
-Die Entschädigung für Pikettdienst beträgt Fr. 3.– pro geleistete Stunde. *
-Dauer des Pikettdienstes in Stunden
-
-Entschädigung in Fr.
-
-2 bis 4 *
-
-…
-
-bis 12 *
-
-…
-
-bis 18 *
-
-…
-
-bis 24 *
-
-…
-
+…*
+1bis
+Die Entschädigung für Pikettdienst beträgt Fr. 4.– pro geleistete Stunde. *
+1ter
+Absatz 1bis gilt auch für Mitarbeitende, die vertraglich verpflichtet sind, unbezahlte Arbeitspausen zu unterbrechen, um dienstliche Aufgaben zu erledigen. *
 2
-
 Für einzelne Berufsgruppen oder Organisationseinheiten kann der Regierungsrat in
 begründeten Fällen (namentlich aufgrund der Absehbarkeit der Piketteinsätze oder
 aufgrund der Arbeitsmarktsituation) abweichende Regelungen erlassen. *
-
-1)
-
-2
-
-SAR 165.111
-
-161.221
 3
-
 Der Einsatz im Rahmen des Dienstes wird wie folgt entschädigt:
 a)
 mit einer Zeitkompensation von 150 % der Einsatzzeit oder
@@ -128,16 +97,23 @@ mit einer Zeitkompensation von 100 % und einem Geldzuschlag auf der
 Grundlage des individuellen Jahreslohns ohne Zulagen von 50 % der Einsatzzeit.
 4
 Die Anstellungsbehörde entscheidet über die Entschädigungsart. Bei einem Einsatz
-wird mindestens eine Stunde entschädigt.
+wird mindestens eine halbe Stunde entschädigt. *
 5
 Der Arbeitsweg gilt als Einsatzzeit.
+
+2)
+
+2
+
+SAR 165.111
+
+161.221
 § 6bis * Einsatz aus der Freizeit
+1
 Mitarbeitende, die in ihrer Freizeit infolge eines unvorhergesehenen Ereignisses zu
 einem Einsatz gelangen, werden mit einer Zeitkompensation von 150 % der Einsatzzeit und einem Geldzuschlag von Fr. 200.– pro Einsatz entschädigt. *
 2
 …*
-1
-
 § 7
 
 Bereitschaftsdienst
@@ -148,8 +124,7 @@ zu sein. Der Bereitschaftsdienst wird am Arbeitsort geleistet.
 § 8
 b) Entschädigung
 1
-Jeder geleistete Bereitschaftsdienst wird mit einem Geldzuschlag von Fr. 40.–
-sowie mit einer Zeitgutschrift von einem Drittel der Bereitschaftsdienstzeit entschädigt.
+Jeder geleistete Bereitschaftsdienst wird mit einem Geldzuschlag von Fr. 100.– sowie mit einer Zeitgutschrift von einem Drittel der Bereitschaftsdienstzeit entschädigt. *
 2
 Geleistete Einsätze im Rahmen des Bereitschaftsdienstes werden nicht zusätzlich
 entschädigt.
@@ -158,26 +133,27 @@ Ruhezeiten
 1
 Mitarbeitenden ist nach Einsätzen während dem Pikett- beziehungsweise Bereitschaftsdienst hinreichend Ruhezeit zu gewähren.
 
-3
-
-161.221
-
 2. Besondere Bestimmungen
 § 10
 Pauschale Entschädigungen für Pikettdienst *
 1
-An Stelle von Entschädigungen gemäss § 6 erhalten eine jährliche Pauschalentschädigung für Pikettdienst: *
+An Stelle von Entschädigungen gemäss § 6 Abs. 1bis erhalten eine jährliche
+Pauschalentschädigung für Pikettdienst: *
 a) * Polizeioffiziere
 Fr. 4'000.–
-b) * Oberstaatsanwältinnen/Oberstaatsanwälte, Staatsanwältinnen/ Staatsanwälte, AssistenzStaatsanwältinnen/Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
+b) * Oberstaatsanwältinnen/Oberstaatsanwälte, Staatsanwältinnen/ Staatsanwälte, Assistenz-Staatsanwältinnen/
+Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
 Fr. 4'000.–
 c) * …
 d) * …
-e) * Mitglieder der Anstaltsleitungen Jugendheim Aarburg
-und Justizvollzugsanstalt Lenzburg
+e) * In die Pikettorganisationen eingebundene Mitarbeitende
+des Amts für Justizvollzug sowie des Jugendheims Aarburg und der Justizvollzugsanstalt Lenzburg bis maximal
 Fr. 4'000.–
-f) * Mitarbeitende Vollzugsdienste und Bewährungshilfe
-Fr. 3'000.–
+f) * …
+
+3
+
+161.221
 g) * Mitglieder sowie Fachrichterinnen und Fachrichter von
 Gerichten, welche Pikettdienst leisten, durch Beschluss
 der Justizleitung bis maximal
@@ -185,6 +161,8 @@ Fr. 4'000.–
 2
 Die Anstellungsbehörde kann an Stelle einer Barauszahlung Freizeit in gleichem
 Umfang gewähren. *
+3
+Die pauschale Entschädigung gilt in der Regel für ein Vollpensum. Die Anstellungsbehörde kann den Pauschalbetrag bei tieferen Pensen entsprechend anpassen. *
 § 11
 Pikettdienst von Mitgliedern des kantonalen Führungsstabes
 1
@@ -193,34 +171,32 @@ für Pikettdienst von Fr. 500.–, sofern sie nicht bereits eine andere Pikettdi
 § 12
 Pikettdienst im Strassenunterhalt
 1
-Für Pikettdienst im Strassenunterhalt werden an Stelle von Entschädigungen gemäss § 6 folgende jährliche Pauschalentschädigungen ausgerichtet:
-a) * Für den Unterhalt an Kantonsstrassen während des Winterdienstes:
-Fr. 2'300.–
+Strassenmeister, die gemäss Sommereinsatzplan des Strassenunterhalts die Telefonbereitschaft sicherstellen, erhalten von April bis Oktober eine monatliche Entschädigung von Fr. 40.–. *
+a) * …
 b) * …
 c) * …
-d) * für den ganzjährigen Unterhalt von Kantonsstrassen als
-Strassenmeisterin/Strassenmeister und Leitung Elektrodienst:
-Fr. 3'000.–
-e) * für den ganzjährigen Elektrodienst an Kantonsstrassen:
-Fr. 1'900.–
-
-4
-
-161.221
+d) * …
+e) * …
 § 13
 Überwachung des Strassenzustandes ab Wohnort
+1
 Für die Überwachung des Strassenzustandes ab Wohnort wird Mitarbeitenden, die
 mehr als 3 Kilometer vom Dienstort entfernt wohnen, eine jährliche Pauschalentschädigung ausgerichtet. Die Entschädigung richtet sich nach Anhang I dieser Verordnung.
+§ 13a * Nachtarbeit im baulichen und betrieblichen Unterhalt der Strasseninfrastruktur
 1
-
+Mitarbeitende, die Nachtarbeiten im Zusammenhang mit dem baulichen und
+betrieblichen Unterhalt verrichten, werden mit einer Zeitkompensation von 150 %
+der Einsatzzeit sowie einem Geldzuschlag gemäss § 3 Abs. 1 entschädigt.
 § 14
 Arbeiten mit Bindemitteln, an Hand- und Balkenbrause und im Wasser
 1
 Für Arbeiten mit Bindemitteln, an Hand- und Balkenbrause und im Wasser erhalten Mitarbeitende jährliche Pauschalentschädigungen. Diese richten sich nach Anhang II beziehungsweise Anhang III dieser Verordnung.
-§ 15
-Arbeiten mit Sandstrahlen
-1
-Für das regelmässige Arbeiten mit Sandstrahlen erhalten Mitarbeitende eine Entschädigung von Fr. 1'000.– pro Jahr.
+§ 15 *
+4
+
+…
+
+161.221
 § 16
 Kursleitungen im Rahmen von Jugend- und Sport-Kursen
 1
@@ -241,10 +217,6 @@ Mitarbeitende der Staatskanzlei, die bei Wahlen und Abstimmungen an Samstagen
 und Sonntagen mitarbeiten, erhalten neben der Zeitgutschrift eine Entschädigung
 von Fr. 30.– pro Stunde. *
 
-5
-
-161.221
-
 3. Schluss- und Übergangsbestimmungen
 § 18
 Aufhebung geltenden Rechts
@@ -252,23 +224,36 @@ Aufhebung geltenden Rechts
 Es werden aufgehoben:
 a)
 Verordnung über die Abgeltung von Nacht-, Samstags- und Sonntagsdienst
-sowie von Pikett- und Bereitschaftsdienst in staatlichen Anstalten vom
-26. Oktober 1981 1);
+sowie von Pikett- und Bereitschaftsdienst in staatlichen Anstalten vom 26.
+Oktober 1981 3);
 b)
 Verordnung über das Dienstverhältnis und die Besoldung der Handwerker,
 Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes
-(Personalverordnung Regiebetriebe) vom 5. März 1973 2);
+(Personalverordnung Regiebetriebe) vom 5. März 1973 4);
 c)
 Verordnung über die Abgeltung des Pikettdienstes und der Inkonvenienzen
 für Strassenmeister, Chauffeure und Strassenarbeiter sowie ständige Arbeiter
 und Hilfsarbeiter der Abteilung Tiefbau des Baudepartementes vom 5. März
-1973 3).
+1973 5).
 § 19
 Publikation und Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
 2002 in Kraft.
 
+3)
+4)
+
+5)
+
+AGS Bd. 10 S. 477; Bd. 12 S. 255; Bd. 13 S. 11
+AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
+Bd. 13 S. 471; 2001 S. 37
+AGS Bd. 8 S. 523; Bd. 10 S. 514; Bd. 12 S. 265
+
+5
+
+161.221
 Aarau, 27. Februar 2002
 
 Regierungsrat Aargau
@@ -277,22 +262,13 @@ WERNLI
 Staatsschreiber
 PFIRTER
 
-1)
-2)
-
-3)
-
 6
-
-AGS Bd. 10 S. 477; Bd. 12 S. 255; Bd. 13 S. 11
-AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
-Bd. 13 S. 471; 2001 S. 37
-AGS Bd. 8 S. 523; Bd. 10 S. 514; Bd. 12 S. 265
 
 161.221
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+27.02.2002
 08.09.2004
 08.09.2004
 08.09.2004
@@ -307,6 +283,7 @@ Beschluss
 16.11.2011
 
 Inkrafttreten
+01.04.2002
 01.11.2004
 01.11.2004
 01.11.2004
@@ -347,6 +324,21 @@ Inkrafttreten
 27.06.2012
 12.09.2018
 12.09.2018
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 01.01.2012
 01.01.2012
@@ -363,8 +355,24 @@ Inkrafttreten
 01.01.2013
 01.11.2018
 01.11.2018
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
+Erlass
 § 1 Abs. 2
 § 6bis
 § 10 Abs. 1
@@ -399,8 +407,24 @@ bis 4"
 § 10 Abs. 1, lit. g)
 § 6bis Abs. 1
 § 6bis Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 1ter
+§ 6 Abs. 4
+§ 8 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 1, lit. e)
+§ 10 Abs. 1, lit. f)
+§ 10 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. e)
+§ 13a
+§ 15
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 geändert
@@ -415,30 +439,31 @@ geändert
 aufgehoben
 
 AGS Fundstelle
-AGS 2004 S. 116
-AGS 2004 S. 116
-AGS 2004 S. 116
-AGS 2004 S. 116
-AGS 2004 S. 116
-AGS 2010 S. 202
-AGS 2010 S. 202
-AGS 2010 S. 202
-AGS 2010 S. 202
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
+2002 S. 75
+2004 S. 116
+2004 S. 116
+2004 S. 116
+2004 S. 116
+2004 S. 116
+2010 S. 202
+2010 S. 202
+2010 S. 202
+2010 S. 202
+2011/6-25
+2011/6-25
+2011/6-25
 
 aufgehoben
 
-AGS 2011/6-25
+2011/6-25
 
 aufgehoben
 
-AGS 2011/6-25
+2011/6-25
 
 aufgehoben
 
-AGS 2011/6-25
+2011/6-25
 
 geändert
 Titel geändert
@@ -455,22 +480,52 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
 
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2012/5-9
-AGS 2018/6-9
-AGS 2018/6-9
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2011/6-25
+2012/5-09
+2018/6-09
+2018/6-09
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
+2022/18-17
 
 7
 
@@ -478,9 +533,11 @@ AGS 2018/6-9
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 3
+§ 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 1, Tabelle, "2
 bis 4"
@@ -490,58 +547,80 @@ bis 4"
 18"
 § 6 Abs. 1, Tabelle, "bis
 24"
+§ 6 Abs. 1bis
+§ 6 Abs. 1ter
 § 6 Abs. 2
+§ 6 Abs. 4
 § 6bis
 § 6bis Abs. 1
 § 6bis Abs. 2
+§ 8 Abs. 1
 § 10
+§ 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 1, lit. a)
 § 10 Abs. 1, lit. b)
 § 10 Abs. 1, lit. c)
 § 10 Abs. 1, lit. d)
 § 10 Abs. 1, lit. e)
+§ 10 Abs. 1, lit. e)
+§ 10 Abs. 1, lit. f)
 § 10 Abs. 1, lit. f)
 § 10 Abs. 1, lit. g)
 § 10 Abs. 1, lit. g)
 § 10 Abs. 2
+§ 10 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 1, lit. a)
 § 12 Abs. 1, lit. a)
 § 12 Abs. 1, lit. b)
 § 12 Abs. 1, lit. c)
 § 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. d)
 § 12 Abs. 1, lit. e)
 § 12 Abs. 1, lit. e)
+§ 12 Abs. 1, lit. e)
+§ 13a
+§ 15
 § 17 Abs. 1
 
 8
 
 Beschluss
+27.02.2002
 08.09.2004
 16.11.2011
 09.06.2010
 16.11.2011
+23.11.2022
 16.11.2011
 
 Inkrafttreten
+01.04.2002
 01.11.2004
 01.01.2012
 01.01.2011
 01.01.2012
+01.01.2023
 01.01.2012
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
-AGS 2004 S. 116
-AGS 2011/6-25
-AGS 2010 S. 202
-AGS 2011/6-25
-AGS 2011/6-25
+2002 S. 75
+2004 S. 116
+2011/6-25
+2010 S. 202
+2011/6-25
+2022/18-17
+2011/6-25
 
 16.11.2011
 
@@ -549,7 +628,7 @@ AGS 2011/6-25
 
 aufgehoben
 
-AGS 2011/6-25
+2011/6-25
 
 16.11.2011
 
@@ -557,7 +636,7 @@ AGS 2011/6-25
 
 aufgehoben
 
-AGS 2011/6-25
+2011/6-25
 
 16.11.2011
 
@@ -565,99 +644,155 @@ AGS 2011/6-25
 
 aufgehoben
 
-AGS 2011/6-25
+2011/6-25
 
+23.11.2022
+23.11.2022
 16.11.2011
+23.11.2022
 08.09.2004
 12.09.2018
 12.09.2018
+23.11.2022
 16.11.2011
 08.09.2004
+23.11.2022
 16.11.2011
 09.06.2010
 09.06.2010
 09.06.2010
 16.11.2011
+23.11.2022
 16.11.2011
+23.11.2022
 16.11.2011
 27.06.2012
 08.09.2004
+23.11.2022
+23.11.2022
+16.11.2011
+23.11.2022
 16.11.2011
 16.11.2011
 16.11.2011
-16.11.2011
+23.11.2022
 08.09.2004
 16.11.2011
+23.11.2022
+23.11.2022
+23.11.2022
 16.11.2011
 
+01.01.2023
+01.01.2023
 01.01.2012
+01.01.2023
 01.11.2004
 01.11.2018
 01.11.2018
+01.01.2023
 01.01.2012
 01.11.2004
+01.01.2023
 01.01.2012
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2012
+01.01.2023
 01.01.2012
+01.01.2023
 01.01.2012
 01.01.2013
 01.11.2004
+01.01.2023
+01.01.2023
+01.01.2012
+01.01.2023
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
+01.01.2023
 01.11.2004
 01.01.2012
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2012
 
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+aufgehoben
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 geändert
 
-AGS 2011/6-25
-AGS 2004 S. 116
-AGS 2018/6-9
-AGS 2018/6-9
-AGS 2011/6-25
-AGS 2004 S. 116
-AGS 2011/6-25
-AGS 2010 S. 202
-AGS 2010 S. 202
-AGS 2010 S. 202
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2012/5-9
-AGS 2004 S. 116
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2011/6-25
-AGS 2004 S. 116
-AGS 2011/6-25
-AGS 2011/6-25
+2022/18-17
+2022/18-17
+2011/6-25
+2022/18-17
+2004 S. 116
+2018/6-09
+2018/6-09
+2022/18-17
+2011/6-25
+2004 S. 116
+2022/18-17
+2011/6-25
+2010 S. 202
+2010 S. 202
+2010 S. 202
+2011/6-25
+2022/18-17
+2011/6-25
+2022/18-17
+2011/6-25
+2012/5-09
+2004 S. 116
+2022/18-17
+2022/18-17
+2011/6-25
+2022/18-17
+2011/6-25
+2011/6-25
+2011/6-25
+2022/18-17
+2004 S. 116
+2011/6-25
+2022/18-17
+2022/18-17
+2022/18-17
+2011/6-25
 
 161.221
 
