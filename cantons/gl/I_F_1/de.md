@@ -1,1268 +1,754 @@
 ---
 jurisdiction: "GL"
 number: "I F/1"
-title: "Gesetz über den Schutz von Personendaten"
+title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/193949/de"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/1/versions/2347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6770"
-format: "pdf"
+format: "lexwork"
 ---
 
 I F/1
-Gesetz über den Schutz von Personendaten *
-(Datenschutzgesetz, DSG)
-Vom 5. Mai 2002 (Stand 1. Januar 2017)
-
-(Erlassen von der Landsgemeinde am 5. Mai 2002)
-
-1. Einleitende Bestimmungen
-Art. 1
-
-Zweck
-
-Dieses Gesetz dient dem Schutz des Grundrechts jeder Person vor dem
-Missbrauch der sie betreffenden Daten, welche die öffentlichen Organe des
-Kantons bearbeiten.
-1
-
-Art. 2
-
-Geltungsbereich
-
-Die Bestimmungen dieses Gesetzes gelten, unabhängig von den dabei
-angewandten Mitteln und Verfahren, für jedes Bearbeiten von Personendaten durch öffentliche Organe; als solche gelten:
-a.
-der Regierungsrat, die regierungsrätlichen Kommissionen sowie
-die kantonale Verwaltung,
-b.
-die Gerichte, Rekurskommissionen und die übrigen staatlichen
-Justizbehörden, soweit sie Verwaltungsaufgaben versehen,
-c.
-die Gemeinden,
-d.
-die weiteren öffentlich-rechtlichen Körperschaften und Anstalten
-von Kanton und Gemeinden,
-e.
-Private, soweit ihnen öffentliche Aufgaben übertragen sind.
-2
-Das Gesetz ist nicht anwendbar auf:
-a.
-das nicht hoheitliche Handeln öffentlicher Organe anlässlich der
-Teilnahme am wirtschaftlichen Wettbewerb;
-b.
-den Landrat und dessen Kommissionen;
-c.
-hängige Zivilprozesse und Strafverfahren, eingeschlossen die polizeilichen Untersuchungen im Rahmen von Ermittlungsverfahren;
-d. *
-hängige Verfahren der Staats- und Verwaltungsgerichtsbarkeit;
-e.
-die öffentlich-rechtlich anerkannten Landeskirchen und die Kirchgemeinden im Bereich ihrer inneren Angelegenheiten;
-f.
-die öffentlichen Register, mit Ausnahme der in Artikel 13 dieses
-Gesetzes vorgesehenen Register;
-g. *
-……
-3
-Abweichende und ergänzende Bestimmungen in anderen Gesetzen bleiben
-vorbehalten, sofern sie den Schutz vor widerrechtlicher Bearbeitung von
-Personendaten im Sinne dieses Gesetzes sicherstellen.
-1
-
-SBE VIII/4 203
-
-1
-
-I F/1
-Art. 3
-
-Begriffe
-
-Die folgenden Ausdrücke bedeuten:
-a.
-Personendaten: alle Angaben, die sich auf eine bestimmte oder
-bestimmbare natürliche oder juristische Person oder eine Personengesellschaft des Handelsrechts beziehen;
-b.
-besonders schützenswerte Personendaten: namentlich Angaben
-über religiöse, weltanschauliche, politische oder gewerkschaftliche Ansichten und Tätigkeiten, über die Gesundheit und die Intimsphäre, die ethnische Herkunft, über Massnahmen der Sozialhilfe
-sowie über strafrechtliche oder administrative Verfolgungen und
-Sanktionen;
-c.
-Bearbeiten: jeder Umgang mit Personendaten, insbesondere das
-Beschaffen, Erheben, Aufzeichnen, Sammeln, Aufbewahren, Verwenden, Berichtigen, Umarbeiten, Bekanntgeben, Veröffentlichen,
-Zugänglichmachen, Archivieren oder Vernichten von Personendaten;
-d.
-Datensammlung: jeder Bestand von Personendaten, der so aufgebaut ist, dass die Daten nach den betroffenen Personen
-erschliessbar sind;
-e.
-Inhaber einer Datensammlung: öffentliche Organe, die über den
-Zweck, den Inhalt und die Verwendung der Datensammlung entscheiden.
-1
-
-2. Bearbeiten von Personendaten
-Art. 4
-
-Grundsätze
-
-Personendaten dürfen bearbeitet werden,
-a.
-wenn dafür eine Rechtsgrundlage besteht, oder
-b.
-wenn es zur Erfüllung einer auf einer Rechtsgrundlage beruhenden
-Aufgabe unentbehrlich ist, oder
-c.
-wenn und soweit die betroffene Person eingewilligt hat.
-2
-Die Bearbeitung von Personendaten muss verhältnismässig sein. Sie hat
-sich insbesondere auf die notwendigen und geeigneten Personendaten zu
-beschränken.
-3
-Personendaten müssen richtig, und soweit es der Zweck des Bearbeitens
-verlangt, vollständig und aktuell sein.
-1
-
-Art. 5
-
-Besonders schützenswerte Personendaten
-
-Besonders schützenswerte Personendaten dürfen unter Vorbehalt einer
-ausdrücklichen Zustimmung der betroffenen Person nur bearbeitet werden,
-wenn es in einem formellen Gesetz vorgesehen oder zur Erfüllung einer in einem formellen Gesetz vorgesehenen Aufgabe unentbehrlich ist.
-1
-
-2
-
-I F/1
-Sie dürfen nicht für Zwecke bearbeitet werden, die sich mit dem ursprünglichen Beschaffungszweck nicht vereinbaren lassen, die für die betroffene
-Person aus den Umständen nicht erkennbar waren oder mit denen die
-betroffene Person nicht rechnen musste.
-2
-
-Art. 6
-
-Verantwortlichkeiten, Auslagerung, Strafbestimmung *
-
-Bearbeiten mehrere öffentliche Organe Personendaten aus einer gemeinsamen Datensammlung, trägt in erster Linie der Inhaber der Datensammlung
-die Verantwortung; jede Behörde bleibt aber für ihren Bereich verantwortlich. Dem Inhaber der Datensammlung ist die Durchführung von Kontrollen
-über die Einhaltung der Datenschutzbestimmungen bei den andern öffentlichen Organen zu gestatten.
-2
-Das Bearbeiten von Personendaten darf an Dritte ausgelagert werden,
-a. *
-……
-b.
-wenn das den Auftrag vergebende öffentliche Organ dafür sorgt,
-dass die Daten nur so bearbeitet werden, wie es ihm selbst erlaubt
-ist, und
-c.
-wenn keine Geheimhaltungspflichten entgegenstehen.
-3
-Die Einhaltung der Bestimmungen über den Datenschutz und die Datensicherheit seitens des beauftragten Dritten ist mittels Weisungen, Kontrollrechten, Auflagen, Vereinbarungen oder mit andern geeigneten Mitteln sicher zustellen. Der Beauftragte darf die zur Verfügung gestellten Personendaten nur dem Auftraggeber bekannt geben und nicht in eigenem Ermessen
-bearbeiten, unter Vorbehalt anderslautender Vereinbarung.
-4
-Wer als beauftragte Person für das Bearbeiten von Personendaten ohne
-anderslautende ausdrückliche Ermächtigung des auftraggebenden Organs
-Personendaten für sich oder andere verwendet oder anderen bekannt gibt,
-wird mit Busse bestraft. *
-1
-
-Art. 7
-
-Beschaffen von Personendaten
-
-Die Beschaffung von Personendaten hat grundsätzlich bei den betroffenen
-Personen selbst in einer für sie erkennbaren Weise zu erfolgen.
-2
-Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das öffentliche Organ den Zweck, die Rechtsgrundlage der Datenbeschaffung und
-allfällige weitere Empfänger der Daten an. Es weist darauf hin, ob eine Aus kunftspflicht besteht und welche Folgen eine Verweigerung der Auskunft haben kann.
-3
-Im Übrigen können Personendaten bei Dritten beschafft werden, wenn eine
-direkte Erhebung bei der betroffenen Person unverhältnismässig oder nicht
-möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss
-Artikel 4 beachtet werden. *
-1
-
-3
-
-I F/1
-Art. 7a *
-
-Videoüberwachung
-
-Zur Wahrung des Hausrechts, insbesondere zum Schutz von Personen und
-Sachen vor Übergriffen sowie zur Verfolgung und Ahndung von solchen,
-dürfen öffentliche, allgemein zugängliche Orte mit Bildaufzeichnungs- und
-Bildübermittlungsgeräten überwacht werden.
-2
-Die Überwachung ist von jenem öffentlichen Organ anzuordnen, welchem
-das Benützungsrecht oder die Hoheit über den zu überwachenden Ort zusteht.
-3
-Es hat die Aufsichtsstelle (Art. 20) über die Überwachung vorgängig zu informieren und stellt sicher, dass am überwachten Ort in geeigneter Weise
-auf die Überwachung und das verantwortliche öffentliche Organ hingewiesen wird.
-4
-Aufnahmen sind umgehend nach deren Auswertung, spätestens jedoch
-nach Ablauf einer Woche seit der Aufzeichnung zu vernichten, sofern sie
-nicht zu Beweiszwecken in einem straf-, zivil- oder verwaltungsrechtlichen
-Verfahren benötigt werden.
-1
-
-Art. 8
-
-Datensicherheit
-
-Wer Personendaten bearbeitet, sorgt durch angemessene organisatorische
-und technische Vorkehren für ihre Sicherung vor Verlust sowie vor unbefugter Bearbeitung oder Kenntnisnahme.
-2
-Der Regierungsrat erlässt hinsichtlich einzuhaltender Mindestanforderungen nach Anhörung insbesondere der mit der Informatik befassten Facheinheit sowie des Landesarchivs ausführende Vorschriften. *
-1
-
-Art. 9
-
-Allgemeine Einschränkung der Bekanntgabe von Personendaten
-
-Die Bekanntgabe von Personendaten kann aus überwiegenden öffentlichen oder aus schutzwürdigen privaten Interessen eingeschränkt, mit Auflagen verbunden oder verweigert werden.
-2
-Vorbehalten bleiben gesetzliche Geheimhaltungsvorschriften oder besondere Datenschutzvorschriften.
-3
-…… *
-1
-
-Art. 10
-
-Bekanntgabe von Personendaten
-
-Personendaten dürfen nur dann von einem öffentlichen Organ im Einzelfall
-oder im Rahmen einer Listenauskunft bekannt gegeben werden, wenn alternativ
-a.
-dafür eine Rechtsgrundlage besteht;
-b. *
-die Gesuch stellende Person glaubhaft macht, dass die Personendaten zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe unentbehrlich sind;
-1
-
-4
-
-I F/1
-c. *
-
-die Gesuch stellende Person glaubhaft macht, dass die betroffene
-Person die Zustimmung verweigert, um die Durchsetzung von
-Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu vereiteln; unter Vorbehalt von dringenden, bedeutsamen Gesuchen ist der betroffenen Person vor einer Bekanntgabe Gelegenheit zur Stellungnahme zu geben;
-d.
-die betroffene Person zugestimmt hat oder ihr mutmassliches Einverständnis aufgrund der Interessenlage und der Umstände des
-Einzelfalles vorausgesetzt werden darf;
-e.
-die Daten von der betroffenen Person allgemein zugänglich gemacht worden sind oder aus allgemein zugänglichen amtlichen
-oder amtlich bewilligten Veröffentlichungen stammen.
-2
-Zusätzlich können Personendaten einem privaten Gesuchsteller im Einzelfall bekannt gegeben werden, wenn er schutzwürdige, insbesondere ideelle
-oder politische Zwecke verfolgende Interessen an den Personendaten
-glaubhaft machen kann. Besonders schützenswerte Personendaten dürfen
-nur mit schriftlicher Einwilligungserklärung der betroffenen Person bekannt
-gegeben werden.
-3
-Personendaten dürfen ohne Anfrage gemeldet oder im Abrufverfahren (Online-Betrieb) bekannt gegeben werden, wenn dies in einem Rechtssatz ausdrücklich vorgesehen ist. Für besonders schützenswerte Personendaten bedarf es einer formell-gesetzlichen Grundlage.
-4
-Name, Vorname, Adresse, Geburtsdatum und Heimatort dürfen auch dann
-bekannt gegeben werden, wenn die vorstehenden Voraussetzungen nicht
-erfüllt sind.
-5
-Die Bekanntgabe von systematisch aufbereiteten Personendaten für
-wirtschaftliche Zwecke, insbesondere die Veräusserung von Personendaten
-an gewerbsmässig tätige Unternehmungen, ist zulässig, wenn sie in einem
-formellen Gesetz vorgesehen ist.
-Art. 10a * Datenübermittlung ins Ausland
-Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn
-dadurch die Persönlichkeit der betroffenen Person schwerwiegend gefährdet würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen Schutz gewährleistet.
-2
-Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet,
-so können Personendaten ins Ausland nur bekannt gegeben werden, wenn:
-a.
-hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten;
-b.
-die betroffene Person im Einzelfall eingewilligt hat;
-c.
-die Bearbeitung in unmittelbarem Zusammenhang mit dem Abschluss oder der Abwicklung eines Vertrags steht und es sich um
-Personendaten des Vertragspartners handelt;
-1
-
-5
-
-I F/1
-d.
-
-e.
-f.
-g.
-
-Art. 11
-
-die Bekanntgabe im Einzelfall entweder für die Wahrung eines
-überwiegenden öffentlichen Interesses oder für die Feststellung,
-Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht
-unerlässlich ist;
-die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder
-die körperliche Integrität der betroffenen Person zu schützen;
-die betroffene Person die Daten allgemein zugänglich gemacht
-und eine Bearbeitung nicht ausdrücklich untersagt hat;
-die Bekanntgabe innerhalb derselben juristischen Person oder Gesellschaft oder zwischen juristischen Personen oder Gesellschaften, die einer einheitlichen Leitung unterstehen, stattfindet, sofern
-die Beteiligten Datenschutzregeln unterstehen, welche einen
-angemessenen Schutz gewährleisten.
-Datenbearbeitung für nicht personenbezogene Zwecke
-
-Für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik, können Personendaten auch dann bearbeitet werden,
-wenn die Voraussetzungen der vorstehenden Artikel nicht erfüllt sind; dabei
-ist jedoch sicherzustellen, dass
-a.
-die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt, und
-b.
-die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
-2
-Vorbehalten bleiben besondere Vorschriften, insbesondere im Bereich der
-medizinischen Forschung.
-1
-
-Art. 12
-
-Vernichten und Archivieren
-
-Die öffentlichen Organe müssen die Personendaten, die sie zur Erfüllung
-ihrer Aufgaben oder zu Sicherungs- oder Beweiszwecken voraussichtlich
-nicht mehr benötigen, einem Archiv der öffentlichen Hand zur Ablieferung
-anbieten.
-2
-Werden zur Archivierung angebotene Personendaten als nicht archivwürdig bezeichnet, sollen sie vernichtet werden, ausser wenn
-a.
-sie anonymisiert sind;
-b.
-sie zu Beweis- oder Sicherungszwecken aufbewahrt werden müssen;
-c.
-die Löschung aufgrund einer erfolgten Vernetzung von Datensammlungen die Integrität anderer Datenstämme gefährdet und
-sich dies technisch nicht verhindern lässt.
-3
-Über die Vernichtung von Personendaten ist ein Protokoll zu erstellen.
-1
-
-6
-
-I F/1
-3. Rechte der betroffenen Personen
-Art. 13
-
-Register
-
-Die öffentlichen Organe im Sinne von Artikel 2 führen, soweit sie dem Gesetz unterstehen, über ihre Datensammlungen ein Register. Die Aufsichtsstelle holt periodisch Angaben über wesentliche Änderungen ein. Sie kann
-den öffentlichen Organen über die Führung der Register Weisungen erteilen. *
-2
-Die Aufsichtsstelle führt ein zentrales öffentliches Register, das auf den
-Registern nach Absatz 1 beruht.
-3
-Die Register enthalten für jede Datensammlung zumindest Angaben über
-die Bezeichnung des Inhabers der Datensammlung, die Rechtsgrundlage
-und den Zweck der Bearbeitung, die Herkunft der bearbeiteten Personendaten sowie die Empfänger, denen Personendaten durch ein Abrufverfahren
-oder ohne Anfrage gemeldet werden.
-4
-Nicht registriert werden müssen Datensammlungen, die nicht regelmässig
-und nicht auf Dauer geführt werden oder die rechtmässig veröffentlicht worden sind.
-1
-
-Art. 14
-
-Einsichts- und Auskunftsrecht
-
-Jede betroffene Person kann Einsicht in das öffentliche, zentrale Register
-der Datensammlungen der Aufsichtsstelle verlangen.
-2
-Jede betroffene Person, die sich über ihre Identität ausweist, erhält auf
-Verlangen Auskunft über und Einsicht in ihre von einem öffentlichen Organ
-geführten Personendaten, soweit keine Geheimhaltungsvorschriften und keine wichtigen öffentlichen oder schutzwürdigen privaten Interessen entgegenstehen. Bestehen nur für einen Teil der Daten Hinderungsgründe, so wird
-das Auskunfts- und Einsichtsrecht nur betreffend diesen Teils eingeschränkt. Die Auskunft wird in allgemein verständlicher Form und auf Verlangen schriftlich erteilt.
-3
-Würde das Einsichtsbegehren für das öffentliche Organ zu einem unverhältnismässigen Verwaltungsaufwand führen, kann die Einsichtnahme ausnahmsweise vom Nachweis eines erheblichen schutzwürdigen Interesses
-und von der Bevorschussung der voraussichtlichen Gebühr nach Artikel 22
-abhängig gemacht oder auf einen schriftlichen Auszug beschränkt werden.
-4
-Kann die Kenntnisnahme von Personendaten zu einer schwerwiegenden
-Belastung der betroffenen Person führen, so erteilt der Inhaber der Datensammlung die Auskunft einer von der betroffenen Person bezeichneten Vertrauensperson.
-1
-
-Art. 15
-
-Recht auf Berichtigung
-
-Jede betroffene Person kann vom öffentlichen Organ verlangen, dass unrichtige Daten über die eigene Person berichtigt oder ergänzt werden.
-1
-
-7
-
-I F/1
-Bestreitet das öffentliche Organ die Unrichtigkeit, obliegt ihm der Beweis
-für die Richtigkeit. Die betroffene Person hat bei der Abklärung mitzuwirken.
-3
-Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden, insbesondere von solchen, die eine Wertung menschlichen
-Verhaltens enthalten, kann die betroffene Person die Aufnahme einer kurzen
-Gegendarstellung oder eines Vermerks über die bestrittene Richtigkeit verlangen.
-2
-
-Art. 16
-
-Unterlassungs-, Beseitigungs- und Feststellungsansprüche
-
-Wer ein schutzwürdiges Interesse hat, kann bezüglich der eigenen Daten
-vom öffentlichen Organ verlangen, dass
-a.
-ein widerrechtliches Bearbeiten der Daten unterlassen wird;
-b.
-die Folgen eines widerrechtlichen Bearbeitens soweit als möglich
-beseitigt werden;
-c.
-die Widerrechtlichkeit einer Bearbeitung festgestellt wird.
-1
-
-Art. 17
-
-Sperrung
-
-Jede betroffene Person kann von einem öffentlichen Organ mit schriftlichem Gesuch verlangen, dass es bestimmte sie betreffende Personendaten
-Privaten nicht bekannt gibt.
-2
-Das öffentliche Organ verfügt die Bekanntgabe im Einzelfall trotz der Sperre oder hebt sie auf, wenn
-a.
-eine Rechtspflicht zur Bekanntgabe besteht oder
-b.
-die gesuchstellende Person glaubhaft macht, dass die Sperre sie
-in der Durchsetzung von schutzwürdigen, eigenen Rechtsansprüchen gegenüber der betroffenen Person erheblich behindert.
-1
-
-Art. 18
-
-Rechtsschutz
-
-Das öffentliche Organ erlässt einen beschwerdefähigen, begründeten Entscheid, wenn eine gesuchstellende Person oder eine betroffene Drittperson
-es verlangt.
-2
-Die Aufsichtsstelle ist ebenfalls berechtigt gegen den Entscheid des öffentlichen Organs, der auch ihr zu eröffnen ist, Beschwerde zu führen. *
-3
-Im Übrigen richten sich das Verfahren und der Rechtsschutz nach dem
-Verwaltungsrechtspflegegesetz 1) und nach dem Gerichtsorganisationsgesetz2).
-1
-
-Art. 19
-
-Schlichtungsverfahren
-
-Jede in eigenen Rechten betroffene Person kann der Aufsichtsstelle einen
-Antrag auf Schlichtung stellen, wenn sie eine Verletzung von Datenschutzvorschriften rügt. *
-1
-
-1)
-2)
-
-8
-
-GS III G/1
-GS III A/2
-
-I F/1
-Kommt eine Einigung zustande, hält die Aufsichtsstelle dies schriftlich fest;
-das Verfahren gilt damit als erledigt.
-3
-Scheitert der Schlichtungsversuch, gibt die Aufsichtsstelle dem öffentlichen Organ bei festgestellter Rechtsverletzung eine schriftliche Empfehlung
-ab.
-2
-
-4. Aufsicht und Gebühren
-Art. 20
-
-Unabhängige Aufsichtsstelle *
-
-Der Landrat wählt auf Vorschlag des Regierungsrats ein kantonales Datenschutzkontrollorgan auf die verfassungsmässige Amtsdauer (Aufsichtsstelle). Dieses ist verpflichtet, seine Interessenbindungen offen zu legen. Der
-Regierungsrat kann in einer Verordnung die Nebenerwerbstätigkeit des Datenschutzkontrollorgans regeln. Statt der Wahl eines kantonalen Datenschutzkontrollorgans kann der Landrat auf Vorschlag des Regierungsrates
-dessen Aufgaben auch einer kantonsübergreifenden Aufsichtsstelle übertragen. *
-1a
-Die Aufsichtsstelle ist unabhängig und bei der Erfüllung ihrer Aufgaben an
-keine Weisungen gebunden. Administrativ ist sie der Staatskanzlei oder einem Departement zugeordnet. *
-1b
-Die Aufsichtsstelle erstellt ihr eigenes Budget zuhanden des Regierungsrates und des Landrates. *
-2
-Die dem Datenschutzgesetz unterstehenden öffentlichen Organe sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben sowie der Feststellung des Sachverhalts zu unterstützen. In Aussicht genommene Erlasse
-und Projekte, die Aspekte des Datenschutzes berühren können, sind der
-Aufsichtsstelle unaufgefordert zur allfälligen Stellungnahme zu unterbreiten.
-3
-Der Regierungsrat und die kantonalen Gerichte sind von der Aufsicht durch
-die Aufsichtsstelle ausgenommen.
-1
-
-Art. 21
-
-Aufgaben und Befugnisse der Aufsichtsstelle *
-
-Die Aufsichtsstelle *
-a. *
-kontrolliert nach einem von ihr autonom aufgestellten Prüfprogramm die Anwendung des Datenschutzgesetzes;
-b. *
-bringt dem öffentlichen Organ oder dessen Aufsichtsbehörden
-Mängel bei der Bearbeitung von Personendaten zur Kenntnis und
-empfiehlt nötigenfalls Massnahmen;
-c. *
-berät in Zusammenarbeit mit den zuständigen Facheinheiten der
-Verwaltung, insbesondere mit der die Informatik betreuenden Einheit und dem Landesarchiv, die öffentlichen Organe in Fragen des
-Datenschutzes und der Datensicherheit
-d.
-erteilt den betroffenen Personen Auskunft über ihre Rechte;
-1
-
-9
-
-I F/1
-vermittelt zwischen betroffenen Personen und öffentlichen Organen und führt auf Verlangen das Schlichtungsverfahren gemäss
-Artikel 19 durch;
-f.
-führt nach eigenem Ermessen Beschwerde gegen Verfügungen
-der öffentlichen Organe;
-g.
-erstattet auf behördliches Gesuch hin schriftliche Amtshilfe;
-h.
-nimmt Stellung zu Erlassen und Projekten, die Aspekte des Datenschutzes berühren können;
-i.
-sorgt für die Führung des zentralen Registers und erteilt nötigenfalls Weisungen über die Führung der andern auf diesem Gesetz
-beruhenden Register;
-k. *
-erstattet der Wahlbehörde jährlich Bericht über ihre Tätigkeit, der
-veröffentlicht wird;
-l. *
-arbeitet mit den Datenschutz-Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen.
-1a
-Die öffentlichen Organe haben der Aufsichtsstelle mitzuteilen, wie sie sich
-zu empfohlenen Massnahmen (Abs. 1 Bst. b) stellen. Lehnt ein öffentliches
-Organ eine empfohlene Massnahme ab, hat es innert 40 Tagen ab Kenntnisnahme der abgegebenen Empfehlung eine Verfügung zu erlassen. Die Aufsichtsstelle ist berechtigt, gegen diese Verfügung Beschwerde zu erheben. *
-2
-Zur Wahrnehmung ihrer Aufgaben kann die Aufsichtsstelle bei öffentlichen
-Organen, ungeachtet allfälliger Geheimhaltungsvorschriften, Auskünfte über
-das Bearbeiten von Personendaten einholen, Einsicht in Datensammlungen,
-Unterlagen und Akten nehmen und sich Bearbeitungen von Personendaten
-vorführen lassen. Sie kann für einzelne Aufgaben externe Experten beiziehen. *
-3
-Die Aufsichtsstelle untersteht denselben Geheimhaltungspflichten wie das
-Personendaten bearbeitende öffentliche Organ, auch nach Beendigung der
-Amtsausübung. *
-e.
-
-Art. 22
-
-Gebühren
-
-Die öffentlichen Organe sowie die Aufsichtsstelle behandeln die Gesuche
-von betroffenen Personen, welche die ihnen gemäss diesem Gesetz zustehenden Rechte geltend machen, in der Regel kostenlos. *
-2
-Nach vorgängig erfolgtem Hinweis kann jedoch vom Gesuchsteller eine
-angemessene Verwaltungsgebühr von höchstens 500 Franken verlangt werden, insbesondere wenn
-a.
-die Behandlung eines Gesuches einen grossen Aufwand erfordert;
-b.
-die Gesuch stellende Person wiederholt ohne schutzwürdiges Interesse oder in rechtsmissbräuchlicher Weise die gleichen Begehren bei demselben öffentlichen Organ stellt.
-3
-Der Regierungsrat kann für begründete Fälle weitere Ausnahmen von der
-Kostenlosigkeit vorsehen.
-1
-
-10
-
-I F/1
-5. Übergangs- und Schlussbestimmungen
-Art. 23
-
-Übergangsbestimmungen
-
-Innert drei Jahren nach Inkrafttreten dieses Gesetzes haben die dem Gesetz unterstehenden öffentlichen Organe ihre bestehenden Datensammlungen dem neuen Recht anzupassen und ihre Register zu erstellen. Die Aufsichtsstelle richtet das kantonale Register der Datensammlungen innert vier
-Jahren nach Inkrafttreten des Gesetzes ein.
-2
-Datensammlungen, die bei Inkrafttreten dieses Gesetzes bestehen, dürfen
-während drei Jahren benützt werden, auch wenn die Voraussetzungen des
-Gesetzes nicht erfüllt sind. Der Regierungsrat kann die Frist aus wichtigen
-Gründen für einzelne Datensammlungen erstrecken.
-1
-
-Art. 24
-
-Ausführungsbestimmungen
-
-Der Regierungsrat erlässt die notwendigen Ausführungs- und Vollzugsbestimmungen.
-1
-
-Art. 25
-1
-
-Inkrafttreten
-
-Das Gesetz tritt auf den 1. Januar 2003 in Kraft.
-
-11
-
-I F/1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-01.05.2005
-
-01.05.2005
-
-Art. 6 Abs. 2, a.
-
-aufgehoben
-
-SBE IX/4 211
-
-04.05.2008
-
-04.05.2008
-
-Art. 2 Abs. 2, d.
-
-geändert
-
-SBE X/7 471
-
-04.05.2008
-
-04.05.2008
-
-Art. 2 Abs. 2, g.
-
-aufgehoben
-
-SBE X/7 471
-
-04.05.2008
 
-04.05.2008
+Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
 
-Art. 6
+(IDAG)
 
-Sachüberschrift geänd.
+Vom 05.09.2021 (Stand 01.01.2023)
 
-SBE X/7 471
+Die Landsgemeinde,
 
-04.05.2008
+gestützt auf Artikel 69 Absatz 1 und Artikel 80 Absatz 1 der Verfassung des Kantons Glarus[^1],
 
-04.05.2008
+erlässt:
 
-Art. 6 Abs. 4
+# 1. Allgemeine Bestimmungen
 
-eingefügt
+## 1.1. Gegenstand und Geltungsbereich
 
-SBE X/7 471
+###### Art. 1 Gegenstand
 
-04.05.2008
+<sup>1</sup> Dieses Gesetz regelt:
 
-04.05.2008
+- a. die amtliche Information der Öffentlichkeit;
+- b. den Zugang zu amtlichen Dokumenten;
+- c. den Umgang mit Personendaten durch öffentliche Organe;
+- d. das Archivwesen.
 
-Art. 9 Abs. 3
+###### Art. 2 Geltungsbereich
 
-aufgehoben
+<sup>1</sup> Dieses Gesetz gilt für sämtliche öffentlichen Organe.
 
-SBE X/7 471
+<sup>2</sup> Es gilt nicht, soweit öffentliche Organe am wirtschaftlichen Wettbewerb teilnehmen, dabei privatrechtlich und nicht in Erfüllung einer öffentlichen Aufgabe handeln. Soweit dabei Personendaten bearbeitet werden, ist das Bundesgesetz über den Datenschutz[^2] anwendbar. Die Aufsicht richtet sich nach diesem Gesetz.
 
-04.05.2008
+<sup>3</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten gelten nicht für Leistungserbringer des Gesundheits- und Sozialwesens, insbesondere für das Kantonsspital Glarus und für die Sozialversicherungen Glarus.
 
-04.05.2008
+<sup>4</sup> Die Rechte und Ansprüche von betroffenen Personen während hängigen Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege richten sich nach dem anwendbaren Verfahrensrecht.
 
-Art. 10 Abs. 1, b.
+<sup>5</sup> Von der Aufsicht durch die Fachstelle Datenschutz ausgenommen sind:
 
-geändert
+- a. der Landrat;
+- b. der Regierungsrat;
+- c. die kantonalen Gerichte;
+- d. die kantonalen Rekurskommissionen;
+- e. die kantonale Schlichtungsbehörde;
+- f. die Landeskirchen und ihre Kirchgemeinden;
+- g. die Glarner Kantonalbank;
+- h. die Anwaltskommission und die von ihr beaufsichtigten Urkundspersonen.
 
-SBE X/7 471
+## 1.2. Begriffe
 
-04.05.2008
+###### Art. 3 Amtliches Dokument
 
-04.05.2008
+<sup>1</sup> Ein amtliches Dokument ist jede Information, die:
 
-Art. 10 Abs. 1, c.
+- a. auf einem beliebigen Informationsträger aufgezeichnet ist;
+- b. sich in der Verfügungsmacht eines öffentlichen Organs befindet, von dem sie stammt oder dem sie bekanntgegeben worden ist;
+- c. die Erfüllung einer öffentlichen Aufgabe betrifft.
 
-geändert
+<sup>2</sup> Nicht als amtliches Dokument gilt eine Information, die:
 
-SBE X/7 471
+- a. kommerziell genutzt wird;
+- b. nicht fertig gestellt ist;
+- c. zum persönlichen Gebrauch bestimmt ist, wie Arbeitshilfsmittel, persönliche Dokumente oder E-Mails;
+- d. in einem Terminkalender, einer Agenda oder einem Wochenplan eingetragen ist.
 
-04.05.2008
+<sup>3</sup> Als amtliches Dokument gelten auch Informationen, die durch einen einfachen elektronischen Vorgang aus aufgezeichneten Informationen erstellt werden können, welche die Anforderungen nach Absatz 1 erfüllen.
 
-04.05.2008
+###### Art. 4 Öffentliches Organ
 
-Art. 10a
+<sup>1</sup> Als öffentliche Organe gelten:
 
-eingefügt
+- a. die Behörden, Verwaltungen und Kommissionen des Kantons und der Gemeinden;
+- b. die Behörden, Verwaltungen und Kommissionen der kantonalen und kommunalen öffentlich-rechtlichen Körperschaften, Anstalten und Stiftungen;
+- c. natürliche oder juristische Personen oder andere Organisationen des öffentlichen oder privaten Rechts, soweit sie eine öffentliche Aufgabe erfüllen.
 
-SBE X/7 471
+###### Art. 5 Personendaten
 
-04.05.2008
+<sup>1</sup> Personendaten sind Informationen, die sich auf eine bestimmte oder bestimmbare natürliche Person beziehen.
 
-04.05.2008
+<sup>2</sup> Besonders schützenswerte Personendaten sind solche, bei deren Bearbeitung eine erhöhte Gefahr für eine Persönlichkeitsverletzung besteht.
 
-Art. 18 Abs. 2
+<sup>3</sup> Stammdaten sind Personendaten, bei deren Bearbeitung eine geringe Gefahr für eine Persönlichkeitsverletzung besteht.
 
-geändert
+###### Art. 6 Betroffene Person
 
-SBE X/7 471
+<sup>1</sup> Eine betroffene Person ist eine natürliche Person, über die Personendaten bearbeitet werden.
 
-04.05.2008
+###### Art. 7 Bearbeiten, Profiling
 
-04.05.2008
+<sup>1</sup> Bearbeiten ist jeder Umgang mit Personendaten, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das Beschaffen, Speichern, Aufbewahren, Verwenden, Verändern, Bekanntgeben, Archivieren, Löschen oder Vernichten von sowie das Durchführen logischer oder rechnerischer Operationen mit Personendaten.
 
-Art. 19 Abs. 1
+<sup>2</sup> Profiling ist jede automatisierte Auswertung von Personendaten zur Analyse von persönlichen Merkmalen oder zur Vorhersage von Entwicklungen, insbesondere hinsichtlich Arbeitsleistung, wirtschaftliche Lage, Gesundheit, Intimsphäre oder Mobilität.
 
-geändert
+<sup>3</sup> Ergebnisse aus dem Profiling gelten als besonders schützenswerte Personendaten.
 
-SBE X/7 471
+###### Art. 8 Verletzung der Datensicherheit
 
-04.05.2008
+<sup>1</sup> Die Datensicherheit ist verletzt, wenn Personendaten ungeachtet der Absicht:
 
-04.05.2008
+- a. verloren gehen, vernichtet, gelöscht oder verändert werden;
+- b. unbefugten Personen offengelegt oder zugänglich gemacht werden.
 
-Art. 20
+###### Art. 9 Anonymisieren, Pseudonymisieren
 
-Sachüberschrift geänd.
+<sup>1</sup> Beim Anonymisieren werden Personendaten derart verändert, dass die Informationen über persönliche oder sachliche Verhältnisse nicht mehr oder nur mit einem unverhältnismässig grossen Aufwand einer bestimmten oder bestimmbaren natürlichen Person zugeordnet werden können.
 
-SBE X/7 471
+<sup>2</sup> Beim Pseudonymisieren werden Personendaten derart verändert, dass sie ohne Hinzuziehung zusätzlicher Informationen nicht mehr einer bestimmten oder bestimmbaren natürlichen Person zugeordnet werden können.
 
-04.05.2008
+# 2. Öffentlichkeitsprinzip
 
-04.05.2008
+## 2.1. Information der Öffentlichkeit
 
-Art. 20 Abs. 1
+###### Art. 10 Information der Öffentlichkeit
 
-geändert
+<sup>1</sup> Die öffentlichen Organe informieren die Öffentlichkeit von Amtes wegen über Angelegenheiten von allgemeinem Interesse.
 
-SBE X/7 471
+<sup>2</sup> Über hängige Verfahren kann informiert werden:
 
-04.05.2008
+- a. wenn dies zur Vermeidung oder Berichtigung falscher Meldungen erforderlich ist;
+- b. in Fällen von besonderem allgemeinen Interesse.
 
-04.05.2008
+<sup>3</sup> Die Information ist unzulässig, wenn:
 
-Art. 20 Abs. 1a
+- a. sie gesetzlich untersagt ist;
+- b. ihr überwiegende öffentliche oder private Interessen entgegenstehen.
 
-eingefügt
+<sup>4</sup> Die Information muss rasch, umfassend, sachlich und klar sein.
 
-SBE X/7 471
+## 2.2. Zugang zu amtlichen Dokumenten
 
-04.05.2008
+###### Art. 11 Recht auf Zugang
 
-04.05.2008
+<sup>1</sup> Jede Person hat das Recht auf Zugang zu amtlichen Dokumenten.
 
-Art. 20 Abs. 1b
+<sup>2</sup> Ist ein amtliches Dokument in einem Publikationsorgan oder auf der Internetseite des öffentlichen Organs veröffentlicht, gilt das Recht auf Zugang als erfüllt.
 
-eingefügt
+<sup>3</sup> Vorbehalten bleiben spezialgesetzliche Bestimmungen, die abweichende Voraussetzungen für den Zugang zu bestimmten Informationen vorsehen.
 
-SBE X/7 471
+###### Art. 12 Ausschluss
 
-04.05.2008
+<sup>1</sup> Der Zugang ist ausgeschlossen zu:
 
-04.05.2008
+- a. Unterlagen und Protokollen nicht öffentlicher Sitzungen;
+- b. amtlichen Dokumenten hängiger Geschäfte und Verfahren oder über Positionen in laufenden Vertragsverhandlungen;
+- c. amtlichen Dokumenten, die spezialgesetzlich als geheim oder vertraulich bezeichnet werden.
 
-Art. 21
+<sup>2</sup> Sitzungen öffentlicher Organe gelten als nicht öffentlich, ausser sie werden für öffentlich erklärt.
 
-Sachüberschrift geänd.
+###### Art. 13 Einschränkungen
 
-SBE X/7 471
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten wird eingeschränkt, aufgeschoben oder verweigert, soweit überwiegende öffentliche oder private Interessen entgegenstehen.
 
-04.05.2008
+<sup>2</sup> Überwiegende öffentliche Interessen liegen insbesondere vor, wenn durch Gewährung des Zugangs:
 
-04.05.2008
+- a. die freie Meinungs- und Willensbildung des öffentlichen Organs beeinträchtigt werden könnte;
+- b. die Position eines öffentlichen Organs in laufenden oder absehbaren Verhandlungen gefährdet werden könnte;
+- c. die zielkonforme Durchführung konkreter Massnahmen öffentlicher Organe beeinträchtigt werden könnte;
+- d. Informationen vermittelt werden könnten, welche dem öffentlichen Organ von Dritten freiwillig und unter Zusicherung der Geheimhaltung mitgeteilt worden sind;
+- e. die öffentliche Ordnung oder Sicherheit gefährdet werden könnte;
+- f. die Beziehungen zu anderen Gemeinwesen beeinträchtigt werden könnten.
 
-Art. 21 Abs. 1
+<sup>3</sup> Überwiegende private Interessen liegen insbesondere vor, wenn durch Gewährung des Zugangs:
 
-geändert
+- a. die Privatsphäre Dritter beeinträchtigt werden könnte;
+- b. Berufs-, Geschäfts- oder Fabrikationsgeheimnisse offenbart werden könnten;
+- c. das Urheberrecht verletzt werden könnte.
 
-SBE X/7 471
+<sup>4</sup> Enthält das amtliche Dokument Personendaten Dritter, sind diese vor der Gewährung des Zugangs nach Möglichkeit zu anonymisieren oder pseudonymisieren (Art. 31).
 
-04.05.2008
+# 3. Datenschutz
 
-04.05.2008
+## 3.1. Voraussetzungen für die Bearbeitung von Personendaten
 
-Art. 21 Abs. 1, a.
+###### Art. 14 Rechtmässigkeit
 
-geändert
+<sup>1</sup> Öffentliche Organe dürfen Personendaten nur bearbeiten, wenn und soweit:
 
-SBE X/7 471
+- a. dafür eine gesetzliche Grundlage besteht;
+- b. dies zur Erfüllung einer auf einer gesetzlichen Grundlage beruhenden öffentlichen Aufgabe erforderlich ist;
+- c. die betroffene Person eingewilligt hat;
+- d. die betroffene Person die Informationen allgemein zugänglich gemacht hat;
+- e. die Einwilligung der betroffenen Person nicht oder nur mit unverhältnismässigem Aufwand erhältlich gemacht, sie aber aufgrund der Umstände vorausgesetzt werden kann; oder
+- f. die betroffene Person öffentliche Leistungen beansprucht.
 
-04.05.2008
+<sup>2</sup> Die Bearbeitung von besonders schützenswerten Personendaten und das Profiling sind nur zulässig, wenn und soweit:
 
-04.05.2008
+- a. dafür eine Grundlage im Gesetz besteht;
+- b. dies für die Erfüllung einer im Gesetz klar umschriebenen Aufgabe erforderlich ist;
+- c. die betroffene Person eingewilligt hat;
+- d. die betroffene Person die Informationen allgemein zugänglich gemacht hat;
+- e. die Einwilligung der betroffenen Person nicht oder nur mit unverhältnismässigem Aufwand erhältlich gemacht werden kann und die Datenbearbeitung ausschliesslich im Interesse der betroffenen Person liegt; oder
+- f. die betroffene Person öffentliche Leistungen beansprucht.
 
-Art. 21 Abs. 1, b.
+<sup>3</sup> Eine Einwilligung ist rechtsgenüglich, wenn sie nach angemessener Information, freiwillig und eindeutig beziehungsweise für die Bearbeitung besonders schützenswerter Daten und das Profiling ausdrücklich erteilt worden ist. Sie ist auf den Einzelfall beschränkt und kann jederzeit widerrufen werden.
 
-geändert
+###### Art. 15 Verhältnismässigkeit
 
-SBE X/7 471
+<sup>1</sup> Öffentliche Organe dürfen nur diejenigen Personendaten bearbeiten, die für die Erfüllung ihrer öffentlichen Aufgabe in persönlicher, sachlicher und zeitlicher Hinsicht geeignet und erforderlich sind.
 
-04.05.2008
+## 3.2. Grundsätze für die Bearbeitung von Personendaten
 
-04.05.2008
+###### Art. 16 Richtigkeit
 
-Art. 21 Abs. 1, k.
+<sup>1</sup> Personendaten müssen richtig und, soweit es der Zweck des Bearbeitens verlangt, vollständig und aktuell sein.
 
-geändert
+<sup>2</sup> Die Beweislast für die Richtigkeit trägt das öffentliche Organ. Die betroffene Person hat bei der Abklärung mitzuwirken.
 
-SBE X/7 471
+###### Art. 17 Datensicherheit
 
-04.05.2008
+<sup>1</sup> Personendaten müssen durch angemessene organisatorische und technische Massnahmen gesichert werden, sodass eine Verletzung der Datensicherheit vermieden werden kann.
 
-04.05.2008
+<sup>2</sup> Die Massnahmen und deren Angemessenheit richten sich insbesondere nach:
 
-Art. 21 Abs. 1, l.
+- a. der Gefahr für eine Persönlichkeits- oder Grundrechtsverletzung;
+- b. dem Zweck und Umfang der Bearbeitung;
+- c. dem jeweiligen Stand der Technik.
 
-geändert
+###### Art. 18 Zweckbindung
 
-SBE X/7 471
+<sup>1</sup> Personendaten dürfen nur für Zwecke bearbeitet werden, die:
 
-04.05.2008
+- a. bei der Beschaffung angegeben wurden;
+- b. aus den Umständen ersichtlich sind;
+- c. gesetzlich vorgesehen sind.
 
-04.05.2008
+###### Art. 19 Datenvermeidung und Datensparsamkeit
 
-Art. 21 Abs. 1a
+<sup>1</sup> Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass:
 
-eingefügt
+- a. keine oder möglichst wenig Personendaten anfallen;
+- b. die Bearbeitung von Personendaten auf das für den Verwendungszweck nötige Mindestmass beschränkt ist.
 
-SBE X/7 471
+<sup>2</sup> Es macht von den Möglichkeiten der Anonymisierung und Pseudonymisierung Gebrauch, soweit dies möglich ist und der Aufwand in einem angemessenen Verhältnis zum angestrebten Schutzzweck steht.
 
-04.05.2008
+## 3.3. Beschaffung von Personendaten
 
-04.05.2008
+###### Art. 20 Quellen
 
-Art. 21 Abs. 2
+<sup>1</sup> Personendaten müssen bei der betroffenen Person selbst beschafft werden.
 
-geändert
+<sup>2</sup> Personendaten dürfen bei anderen öffentlichen Organen oder bei Dritten beschafft werden, wenn und soweit:
 
-SBE X/7 471
+- a. eine gesetzliche Bestimmung es erlaubt;
+- b. eine direkte Erhebung bei der betroffenen Person nicht möglich oder unverhältnismässig ist;
+- c. die Natur der öffentlichen Aufgabe es erfordert.
 
-04.05.2008
+###### Art. 21 Informationspflichten
 
-04.05.2008
+<sup>1</sup> Das öffentliche Organ informiert die betroffene Person bei der Beschaffung angemessen über:
 
-Art. 21 Abs. 3
+- a. die Identität und die Kontaktdaten des verantwortlichen öffentlichen Organs;
+- b. die bearbeiteten Personendaten und deren Kategorie;
+- c. die Rechtsgrundlage und den Zweck der Bearbeitung;
+- d. die Empfängerinnen und Empfänger oder die Kategorie der Empfängerinnen und Empfänger, falls die Daten weitergegeben werden.
 
-geändert
+<sup>2</sup> Die Informationspflicht gilt auch dann, wenn Personendaten bei anderen öffentlichen Organen oder Dritten beschafft werden.
 
-SBE X/7 471
+<sup>3</sup> Die Informationspflicht entfällt, wenn und soweit:
 
-04.05.2008
+- a. die betroffene Person bereits über die Angaben nach Absatz 1 verfügt;
+- b. die Bearbeitung der Personendaten gesetzlich ausdrücklich vorgesehen ist;
+- c. die Information nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
 
-04.05.2008
+<sup>4</sup> Die Mitteilung der Information kann unter denselben Voraussetzungen eingeschränkt, aufgeschoben oder unterlassen werden wie das Recht auf Zugang zu den eigenen Personendaten nach Artikel 37.
 
-Art. 22 Abs. 1
+## 3.4. Bekanntgabe von Personendaten
 
-geändert
+###### Art. 22 Bekanntgabe an öffentliche Organe
 
-SBE X/7 471
+<sup>1</sup> Personendaten dürfen anderen inner- und ausserkantonalen öffentlichen Organen bekannt gegeben werden, wenn und soweit:
 
-04.05.2014
+- a. die Voraussetzungen für das Bearbeiten von Personendaten (Art. 14 und 15) erfüllt sind;
+- b. die vorgesetzten öffentlichen Organe die Personendaten im Rahmen ihrer Aufsichtstätigkeiten benötigen.
 
-01.09.2014
+<sup>2</sup> Stammdaten dürfen auch dann bekannt gegeben werden, wenn die Voraussetzungen von Absatz 1 nicht erfüllt sind.
 
-Art. 7 Abs. 3
+###### Art. 23 Bekanntgabe an Private
 
-geändert
+<sup>1</sup> Öffentliche Organe geben Privaten Personendaten nur bekannt, wenn und soweit:
 
-SBE 2014 36
+- a. dafür eine gesetzliche Grundlage besteht;
+- b. die Bekanntgabe nötig ist, um eine gesetzliche Aufgabe erfüllen zu können;
+- c. die betroffene Person gemäss Artikel 14 Absatz 3 eingewilligt hat;
+- d. die ersuchende Person glaubhaft macht, dass die betroffene Person die Einwilligung verweigert oder die Bekanntgabe sperrt, um die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu vereiteln;
+- e. die Personendaten allgemein zugänglich sind oder in öffentlichen Registern und amtlichen Veröffentlichungen enthalten sind;
+- f. die ersuchende Person Gewähr bietet, die Personendaten ausschliesslich für gemeinnützige oder schutzwürdige ideelle Zwecke zu verwenden und nicht weiterzugeben.
 
-04.05.2014
+<sup>2</sup> Stammdaten dürfen auch dann bekannt gegeben werden, wenn die Voraussetzungen von Absatz 1 nicht erfüllt sind.
 
-01.09.2014
+<sup>3</sup> Die Bekanntgabe für wirtschaftliche Zwecke ist nur zulässig, wenn dafür eine Grundlage im Gesetz vorgesehen ist.
 
-Art. 8 Abs. 2
+###### Art. 24 Bekanntgabe ins Ausland
 
-geändert
+<sup>1</sup> Personendaten dürfen ins Ausland bekannt gegeben werden, wenn im Empfängerland ein angemessener Datenschutz gewährleistet ist.
 
-SBE 2014 36
+<sup>2</sup> Ist ein angemessener Datenschutz nicht gewährleistet, dürfen Personendaten ins Ausland im Einzelfall bekannt gegeben werden, wenn und soweit:
 
-04.05.2014
+- a. eine völkerrechtliche Verpflichtung zur Bekanntgabe besteht;
+- b. die betroffene Person gemäss Artikel 14 Absatz 3 eingewilligt hat;
+- c. es sich um allgemein zugängliche Personendaten handelt oder sie in öffentlichen Registern und amtlichen Veröffentlichungen enthalten sind;
+- d. sie für die Wahrnehmung schutzwürdiger Interessen oder die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich sind;
+- e. die Bearbeitung in unmittelbarem Zusammenhang mit dem Abschluss oder der Abwicklung eines Vertrags steht und es sich nur um Personendaten der Vertragsparteien handelt.
 
-01.09.2014
+<sup>3</sup> Werden Personendaten zur Information der Öffentlichkeit auf der Internetseite eines öffentlichen Organs allgemein zugänglich gemacht, so gilt dies nicht als Bekanntgabe ins Ausland, auch wenn sie vom Ausland her aufgerufen werden können.
 
-Art. 13 Abs. 1
+###### Art. 25 Einschränkungen
 
-geändert
+<sup>1</sup> Die Bekanntgabe von Personendaten kann eingeschränkt, aufgeschoben oder verweigert werden, soweit ihr überwiegende öffentliche oder private Interessen entgegenstehen.
 
-SBE 2014 36
+<sup>2</sup> Vorbehalten bleiben spezialgesetzliche Geheimhaltungs- oder besondere Datenschutzvorschriften.
 
-04.05.2014
+## 3.5. Bearbeitung von Personendaten zu besonderen Zwecken
 
-01.09.2014
+###### Art. 26 Datenbearbeitung für nicht personenbezogene Zwecke
 
-Art. 20 Abs. 1b
+<sup>1</sup> Öffentliche Organe dürfen Personendaten für nicht personenbezogene Zwecke, wie insbesondere für die Wissenschaft, Forschung, Planung und Statistik, bearbeiten und an Dritte bekanntgeben, wenn und soweit:
 
-geändert
+- a. dies nicht durch eine besondere Geheimhaltungsvorschrift ausgeschlossen ist;
+- b. die Personendaten anonymisiert oder pseudonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt;
+- c. der Dritte die Personendaten nur mit Zustimmung des öffentlichen Organs weitergibt;
+- d. die Datensicherheit gewährleistet ist;
+- e. die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht erkennbar sind.
 
-SBE 2014 36
+<sup>2</sup> Einmal für bestimmte, nicht personenbezogene Zwecke beschaffte Personendaten dürfen zu einem späteren Zeitpunkt nicht mehr für andere Zwecke bearbeitet werden.
 
-04.05.2014
+###### Art. 27 Datenbearbeitung im Auftrag
 
-01.09.2014
+<sup>1</sup> Öffentliche Organe dürfen andere öffentliche Organe oder Private mit der Bearbeitung von Personendaten beauftragen, wenn und soweit:
 
-Art. 21 Abs. 1, c.
+- a. dem Auftrag keine gesetzliche oder vertragliche Regelung entgegensteht;
+- b. dafür eine schriftliche Regelung besteht;
+- c. der Auftrag klar umschrieben ist;
+- d. durch geeignete Massnahmen sichergestellt ist, dass die Personendaten durch den Auftragnehmer nur so bearbeitet werden, wie es ihm selbst erlaubt ist.
 
-geändert
+<sup>2</sup> Die Weiterübertragung durch den Auftragnehmer bedarf der schriftlichen Zustimmung des auftraggebenden öffentlichen Organs.
 
-SBE 2014 36
+<sup>3</sup> Das öffentliche Organ berücksichtigt die datenschutzrechtlichen Belange bereits bei der Auswahl des Auftragnehmers und bleibt für die Einhaltung des Datenschutzes verantwortlich.
 
-01.05.2016
+###### Art. 28 Überwachung mit optisch-elektronischen Anlagen
 
-01.01.2017
+<sup>1</sup> Zur Wahrung des Hausrechts, insbesondere zum Schutz von Personen und Sachen vor Übergriffen sowie zur Verfolgung und Ahndung von solchen, dürfen öffentliche, allgemein zugängliche Orte mit Bildaufzeichnungs- und Bildübermittlungsgeräten überwacht werden.
 
-Erlasstitel
+<sup>2</sup> Die Überwachung ist von jenem öffentlichen Organ anzuordnen, welchem das Benützungsrecht oder die Hoheit über den zu überwachenden Ort zusteht.
 
-geändert
+<sup>3</sup> Es hat die Fachstelle Datenschutz über die Überwachung vorgängig zu informieren und stellt sicher, dass am überwachten Ort in geeigneter Weise auf die Überwachung und das verantwortliche öffentliche Organ hingewiesen wird.
 
-SBE 2016 15
+<sup>4</sup> Aufnahmen sind umgehend nach deren Auswertung, spätestens jedoch nach Ablauf einer Woche seit der Aufzeichnung zu vernichten, sofern sie nicht zu Beweis- und Sicherungszwecken benötigt werden.
 
-01.05.2016
+###### Art. 29 Datenbearbeitung zu Testzwecken
 
-01.01.2017
+<sup>1</sup> Öffentliche Organe dürfen Personendaten auch ohne gesetzliche Grundlage bearbeiten, wenn und soweit die praktische Umsetzung eine Testphase zwingend erforderlich macht, weil die Erfüllung der Aufgabe:
 
-Art. 7a
+- a. technische Neuerungen erfordert, deren Auswirkungen zunächst ausgewertet werden müssen;
+- b. bedeutende organisatorische oder technische Massnahmen erfordert, deren Wirksamkeit zunächst geprüft werden muss;
+- c. die Zusammenarbeit zwischen öffentlichen Organen bedingt, die zunächst erprobt werden muss;
+- d. die gesetzliche Grundlage bereits geschaffen, aber noch nicht in Kraft gesetzt worden ist.
 
-eingefügt
+<sup>2</sup> Die Datenbearbeitung zu Testzwecken ohne gesetzliche Grundlage ist auf maximal fünf Jahre zu befristen und zu evaluieren. Die Bestimmungen über die Vorab-Konsultation (Art. 34) gelten sinngemäss.
 
-SBE 2016 15
+## 3.6. Vernichtung und Anonymisierung
 
-12
+###### Art. 30 Vernichtung, Löschung
 
-I F/1
+<sup>1</sup> Werden Personendaten zur Erfüllung der öffentlichen Aufgabe sowie zu Sicherungs- und Beweiszwecken nicht mehr benötigt, sind sie durch das verantwortliche öffentliche Organ zu vernichten oder zu löschen.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>2</sup> Die Vernichtung oder Löschung kann unterbleiben, wenn und soweit:
 
-Beschluss
+- a. die Integrität anderer, mit den betroffenen Personendaten vernetzter Datenstämme gefährdet würde;
+- b. dies technisch nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
 
-Inkrafttreten
+<sup>3</sup> Vorbehalten bleibt die Anbietepflicht gegenüber dem Landesarchiv oder den Gemeindearchiven (Art. 42).
 
-Änderung
+###### Art. 31 Anonymisierung, Pseudonymisierung
 
-SBE Fundstelle
+<sup>1</sup> Personendaten sind nach Möglichkeit zu anonymisieren oder zu pseudonymisieren, wenn und soweit:
 
-Erlasstitel
+- a. das öffentliche Organ in Betracht zieht, den Zugang zu amtlichen Dokumenten zu gewähren, die Personendaten Dritter enthalten;
+- b. für die Datenbearbeitung für nicht personenbezogene Zwecke (Art. 26);
+- c. an Stelle der Vernichtung oder Löschung (Art. 30).
 
-01.05.2016
+<sup>2</sup> Der Anonymisierungsgrundsatz ist nicht verletzt, wenn Personen, welche mit den Einzelheiten des Falles vertraut sind, gegebenenfalls trotz Verschleierung erkennen können, um wen es geht.
 
-01.01.2017
+## 3.7. Verantwortlichkeiten für die Durchsetzung des Datenschutzes
 
-geändert
+###### Art. 32 Verantwortliches öffentliches Organ
 
-SBE 2016 15
+<sup>1</sup> Für jedes Bearbeiten von Personendaten muss ein öffentliches Organ bestimmt sein, das für die Einhaltung des Datenschutzes verantwortlich ist.
 
-Art. 2 Abs. 2, d.
+<sup>2</sup> Bearbeiten mehrere öffentliche Organe einen gemeinsamen Datenbestand, regeln sie die Verantwortung.
 
-04.05.2008
+<sup>3</sup> Das verantwortliche öffentliche Organ ist verpflichtet, den Nachweis zu erbringen, dass der Datenschutz eingehalten wird.
 
-04.05.2008
+###### Art. 33 Datenschutz-Folgenabschätzung
 
-geändert
+<sup>1</sup> Führt eine vorgesehene Bearbeitung von Personendaten voraussichtlich zu einem hohen Risiko für die Persönlichkeit und die Grundrechte der betroffenen Person, muss das verantwortliche öffentliche Organ vorgängig eine Datenschutz-Folgenabschätzung durchführen.
 
-SBE X/7 471
+<sup>2</sup> Die Datenschutz-Folgenabschätzung umschreibt und bewertet insbesondere die geplante Bearbeitung, die Risiken für die Persönlichkeit und die Grundrechte der betroffenen Person sowie die Massnahmen, die vorgesehen sind, um das Risiko einer Verletzung zu verringern.
 
-Art. 2 Abs. 2, g.
+<sup>3</sup> Auf die Datenschutz-Folgenabschätzung kann verzichtet werden, wenn bereits ein genügender Nachweis über die Einhaltung des Datenschutzes vorliegt.
 
-04.05.2008
+###### Art. 34 Vorab-Konsultation
 
-04.05.2008
+<sup>1</sup> Ergibt sich aus der Datenschutz-Folgenabschätzung (Art. 33), dass die vorgesehene Bearbeitung insbesondere aufgrund der Verwendung neuer Technologien, Mechanismen oder Verfahren ein hohes Risiko für die Verletzung der Persönlichkeit oder für die Grundrechte der betroffenen Person hätte, so informiert das verantwortliche öffentliche Organ die Fachstelle Datenschutz.
 
-aufgehoben
+<sup>2</sup> Die Fachstelle Datenschutz gibt innerhalb von drei Monaten eine Empfehlung nach Artikel 58 ab, wenn die vorgesehene Bearbeitung Bestimmungen über den Datenschutz verletzen würde. Dabei kann sie insbesondere auch die versuchsweise Durchführung (Art. 29) empfehlen.
 
-SBE X/7 471
+<sup>3</sup> Die Frist nach Absatz 2 kann um einen Monat verlängert werden, wenn es sich um eine komplexe Bearbeitung von Personendaten handelt.
 
-Art. 6
+###### Art. 35 Meldung von Verletzungen der Datensicherheit
 
-04.05.2008
+<sup>1</sup> Der Auftragnehmer meldet dem auftraggebenden öffentlichen Organ Verletzungen der Datensicherheit unverzüglich, sobald er davon Kenntnis erhält.
 
-04.05.2008
+<sup>2</sup> Das verantwortliche öffentliche Organ meldet der Fachstelle Datenschutz Verletzungen der Datensicherheit unverzüglich, sobald es davon Kenntnis erhält.
 
-Sachüberschrift geänd.
+<sup>3</sup> Die Meldung nach Absatz 2 kann unterbleiben, wenn die Verletzung der Datensicherheit voraussichtlich nicht zu einem Risiko für die Persönlichkeit und die Grundrechte der betroffenen Person führt.
 
-SBE X/7 471
+<sup>4</sup> Das öffentliche Organ informiert ausserdem die betroffene Person, wenn es zu deren Schutz erforderlich ist oder es die Fachstelle Datenschutz verlangt.
 
-Art. 6 Abs. 2, a.
+<sup>5</sup> Die Information der betroffenen Person kann unterlassen, eingeschränkt oder aufgeschoben werden, wenn und soweit:
 
-01.05.2005
+- a. überwiegende öffentliche oder private Interessen dies erfordern;
+- b. die Information unmöglich oder unverhältnismässig ist.
 
-01.05.2005
+## 3.8. Rechte der Betroffenen
 
-aufgehoben
+###### Art. 36 Recht auf Zugang zu eigenen Personendaten
 
-SBE IX/4 211
+<sup>1</sup> Jede Person kann vom verantwortlichen öffentlichen Organ Informationen darüber verlangen, ob und welche Personendaten über sie bearbeitet werden.
 
-Art. 6 Abs. 4
+<sup>2</sup> Zusätzlich zu den Angaben nach Artikel 21 umfasst das Zugangsrecht die Angaben zur Herkunft und zur Aufbewahrungsdauer der Personendaten.
 
-04.05.2008
+<sup>3</sup> Niemand kann im Voraus auf das Zugangsrecht verzichten.
 
-04.05.2008
+<sup>4</sup> Vom Zugangsrecht ausgeschlossen sind Personendaten, die von den öffentlichen Organen ausschliesslich zum persönlichen Gebrauch bearbeitet werden.
 
-eingefügt
+<sup>5</sup> Vorbehalten bleiben spezialgesetzliche Bestimmungen, die abweichende Voraussetzungen für den Zugang zu Personendaten vorsehen oder den Zugang ganz oder teilweise ausschliessen.
 
-SBE X/7 471
+###### Art. 37 Einschränkung des Zugangsrechts
 
-Art. 7 Abs. 3
+<sup>1</sup> Das Recht auf Zugang zu eigenen Personendaten kann eingeschränkt, aufgeschoben oder verweigert werden, soweit ein Gesetz oder überwiegende öffentliche oder private Interessen dies verlangen.
 
-04.05.2014
+<sup>2</sup> Führt die Kenntnisnahme von Personendaten zu einer schwerwiegenden Belastung der betroffenen Person, so kann die Auskunft einer Vertrauensperson erteilt werden. Sofern die betroffene Person es ausdrücklich wünscht, ist ihr jedoch trotzdem umfassend Auskunft zu geben.
 
-01.09.2014
+###### Art. 38 Rechte bei widerrechtlicher Datenbearbeitung
 
-geändert
+<sup>1</sup> Jede betroffene Person kann vom verantwortlichen öffentlichen Organ verlangen, dass es:
 
-SBE 2014 36
+- a. widerrechtliches Bearbeiten von Personendaten unterlässt;
+- b. Personendaten, die widerrechtlich bearbeitet worden sind, vernichtet oder löscht;
+- c. die Folgen eines widerrechtlichen Bearbeitens beseitigt;
+- d. die Widerrechtlichkeit des Bearbeitens feststellt;
+- e. den Entscheid Dritten mitteilt oder veröffentlicht, wenn sie ein schutzwürdiges Interesse hat.
 
-Art. 7a
+###### Art. 39 Berichtigungsrecht
 
-01.05.2016
+<sup>1</sup> Jede betroffene Person kann vom verantwortlichen öffentlichen Organ verlangen, dass unrichtige Personendaten berichtigt werden.
 
-01.01.2017
+<sup>2</sup> Die Berichtigung erfolgt durch:
 
-eingefügt
+- a. ganze oder teilweise Vernichtung oder Löschung;
+- b. Änderung bestehender oder Hinzufügen von ergänzenden oder neu erhobenen Daten.
 
-SBE 2016 15
+<sup>3</sup> Kann weder die Richtigkeit noch die Unrichtigkeit festgestellt werden, kann die betroffene Person die Aufnahme eines Bestreitungsvermerks oder einer kurzen Gegendarstellung sowie eine entsprechende Einschränkung der Bearbeitung verlangen.
 
-Art. 8 Abs. 2
+<sup>4</sup> Die betroffene Person kann überdies verlangen, dass das verantwortliche öffentliche Organ den Entscheid Dritten mitteilt oder veröffentlicht, wenn sie ein schutzwürdiges Interesse hat.
 
-04.05.2014
+<sup>5</sup> Die Berichtigung von Personendaten kann nicht verlangt werden in Bezug auf Bestände öffentlich zugänglicher Gedächtnisinstitutionen wie Bibliotheken, Bildungseinrichtungen, Museen oder Archive. Die betroffene Person kann jedoch verlangen, dass ein Bestreitungsvermerk oder eine kurze Gegendarstellung beigegeben wird.
 
-01.09.2014
+<sup>6</sup> Nach dem Tod der betroffenen Person stehen die Rechte auch Personen zu, die in gerader Linie mit der verstorbenen Person verwandt waren, mit ihr bis zum Tod verheiratet war, in eingetragener Partnerschaft oder faktischer Lebensgemeinschaft lebte oder ihr Willensvollstrecker ist, wenn sie ein schutzwürdiges Interesse nachweisen.
 
-geändert
+###### Art. 40 Recht auf Datensperrung
 
-SBE 2014 36
+<sup>1</sup> Jede betroffene Person kann vom verantwortlichen öffentlichen Organ verlangen, dass es die Bekanntgabe von bestimmten Personendaten an Private sperrt.
 
-Art. 9 Abs. 3
+<sup>2</sup> Das verantwortliche öffentliche Organ verweigert die Sperrung, hebt sie auf oder gibt Personendaten trotzdem bekannt, wenn und soweit:
 
-04.05.2008
+- a. eine gesetzliche Pflicht zur Bekanntgabe besteht;
+- b. die Bekanntgabe zur Erfüllung einer auf einer gesetzlichen Grundlage beruhenden öffentlichen Aufgabe notwendig ist;
+- c. die um Bekanntgabe ersuchende Person glaubhaft macht, dass die Sperre sie in der Durchsetzung von schutzwürdigen, eigenen Rechtsansprüchen gegenüber der betroffenen Person erheblich behindert.
 
-04.05.2008
+<sup>3</sup> Auf das Verfahren nach Absatz 2 sind Artikel 49–51 sinngemäss anwendbar.
 
-aufgehoben
+###### Art. 41 Zugang zu Daten verstorbener Personen
 
-SBE X/7 471
+<sup>1</sup> Das verantwortliche öffentliche Organ gewährt Dritten Zugang zu Daten verstorbener Personen, wenn und soweit:
 
-Art. 10 Abs. 1, b.
+- a. der Dritte ein schutzwürdiges Interesse an der Auskunft nachweist, in gerader Linie mit der verstorbenen Person verwandt war, mit ihr bis zum Tod verheiratet war, in eingetragener Partnerschaft oder faktischer Lebensgemeinschaft lebte oder ihr Willensvollstrecker ist;
+- b. dem Zugang keine ausdrückliche Erklärung noch ein besonderes Schutzbedürfnis der verstorbenen Person entgegenstehen;
+- c. dem Zugang keine sonstigen überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
-04.05.2008
+<sup>2</sup> Das Erfordernis der Entbindung vom Amts- oder Berufsgeheimnis bleibt vorbehalten.
 
-04.05.2008
+# 4. Archivwesen
 
-geändert
+###### Art. 42 Aktenführungs- und Aktenaufbewahrungspflicht, Anbietepflicht
 
-SBE X/7 471
+<sup>1</sup> Die öffentlichen Organe sind verpflichtet, amtliche Dokumente vollständig und geordnet zu führen, zu sichern und aufzubewahren, soweit sie für die Erfüllung öffentlicher Aufgaben oder zu Beweis- und Sicherungszwecken, die Öffentlichkeit, die Nachvollziehbarkeit staatlichen Handelns oder die Überlieferung kulturellen Erbes von Bedeutung sind.
 
-Art. 10 Abs. 1, c.
+<sup>2</sup> Sie sind verpflichtet, ihre amtlichen Dokumente dem für sie zuständigen Archiv regelmässig anzubieten. Die Glarner Kantonalbank ist von der Anbietepflicht ausgenommen.
 
-04.05.2008
+<sup>3</sup> Das zuständige Archiv entscheidet über die Archivwürdigkeit und die Notwendigkeit der Übernahme der ihm angebotenen amtlichen Dokumente.
 
-04.05.2008
+<sup>4</sup> Durch die zuständigen Archive nicht übernommene amtliche Dokumente sind zu vernichten oder zu löschen, wenn und soweit sie nicht mehr zur Erfüllung einer gesetzlichen Aufgabe oder zu Sicherungs- und Beweiszwecken benötigt werden oder von Gesetzes wegen weiterhin aufzubewahren sind.
 
-geändert
+<sup>5</sup> Das Archivgut ist unveräusserlich.
 
-SBE X/7 471
+###### Art. 43 Landesarchiv
 
-Art. 10a
+<sup>1</sup> Der Kanton führt ein zentrales Archiv zur dauerhaften Dokumentation staatlichen Handelns und zur Bewahrung des kulturellen Erbes.
 
-04.05.2008
+<sup>2</sup> Es sorgt für die Erhaltung, Erschliessung und den Zugang zum Archivgut.
 
-04.05.2008
+<sup>3</sup> Es ist befugt, im Rahmen der Erfüllung seiner Aufgaben Richtlinien und Weisungen zu erlassen und in Datenbestände kantonaler öffentlicher Organe Einsicht zu nehmen.
 
-eingefügt
+<sup>4</sup> Der Regierungsrat regelt die weiteren Aufgaben und Befugnisse.
 
-SBE X/7 471
+###### Art. 44 Gemeindearchive
 
-Art. 13 Abs. 1
+<sup>1</sup> Die Gemeinden führen Archive nach Massgabe dieses Gesetzes. Sie erlassen die notwendigen Vorschriften.
 
-04.05.2014
+<sup>2</sup> Die Gemeinden können bestimmte Aufgaben gegen Entgelt an den Kanton übertragen.
 
-01.09.2014
+###### Art. 45 Schutzfristen
 
-geändert
+<sup>1</sup> Für im Landesarchiv oder in den Gemeindearchiven aufbewahrte amtliche Dokumente gilt eine Schutzfrist von 30 Jahren seit ihrer Erstellung.
 
-SBE 2014 36
+<sup>2</sup> Enthalten die amtlichen Dokumente Personendaten, gilt eine Schutzfrist von zehn Jahren seit dem Tod der betroffenen Person. Ist das Todesdatum nicht bekannt, endet die Schutzfrist 100 Jahre nach der Geburt der betroffenen Person. Ist auch dieses Datum nicht bekannt, so endet sie 80 Jahre nach Erstellung der amtlichen Dokumente.
 
-Art. 18 Abs. 2
+<sup>3</sup> Amtliche Dokumente, welche der Öffentlichkeit bereits vor der Archivierung zugänglich gemacht worden sind, unterliegen keiner Schutzfrist.
 
-04.05.2008
+###### Art. 46 Zugang zu archivierten Dokumenten
 
-04.05.2008
+<sup>1</sup> Nach Ablauf der Schutzfrist hat jede Person ein Recht auf Zugang zu archivierten amtlichen Dokumenten.
 
-geändert
+<sup>2</sup> Während der Schutzfristen ist der Zugang zu gewähren:
 
-SBE X/7 471
+- a. dem abliefernden öffentlichen Organ zu seinen amtlichen Dokumenten;
+- b. zu Forschungs- und statistischen Zwecken unter Beachtung von Artikel 26;
+- c. Dritten, wenn sie überwiegende öffentliche oder private Interessen nachweisen, wobei das öffentliche Organ, welches die amtlichen Dokumente abgeliefert hat, vorgängig anzuhören ist.
 
-Art. 19 Abs. 1
+<sup>3</sup> Das Archivgut darf dabei nicht verändert werden.
 
-04.05.2008
+###### Art. 47 Einschränkungen des Zugangsrechts
 
-04.05.2008
+<sup>1</sup> Das Recht auf Zugang zu archivierten amtlichen Dokumenten kann eingeschränkt, aufgeschoben oder verweigert werden, wenn und soweit:
 
-geändert
+- a. gesetzliche Bestimmungen den Zugang ausschliessen;
+- b. Informationen vermittelt werden könnten, welche dem öffentlichen Organ von Dritten freiwillig und unter Zusicherung der Geheimhaltung mitgeteilt worden sind;
+- c. überwiegende öffentliche oder private Interessen dem Zugang entgegenstehen;
+- d. der Zustand oder der Schutz des Archivgutes es erfordert.
 
-SBE X/7 471
+<sup>2</sup> Es besteht kein Anspruch darauf, dass archivierte amtliche Dokumente für die Gewährung des Zugangs aufbereitet werden.
 
-Art. 20
+# 5. Gemeinsame Bestimmungen
 
-04.05.2008
+###### Art. 48 Verhältnis der Zugangsrechte
 
-04.05.2008
+<sup>1</sup> Die Zugangsrechte nach diesem Gesetz richten sich nach folgender Reihenfolge:
 
-Sachüberschrift geänd.
+- a. archivrechtliches Zugangsrecht nach Artikel 46;
+- b. datenschutzrechtliches Zugangsrecht nach Artikel 36;
+- c. informationsrechtliches Zugangsrecht nach Artikel 11.
 
-SBE X/7 471
+<sup>2</sup> In erstinstanzlichen Verwaltungsverfahren geht das Akteneinsichtsrecht nach Artikel 67 des Verwaltungsrechtspflegegesetzes (VRG)[^3] den Zugangsrechten nach diesem Gesetz vor.
 
-Art. 20 Abs. 1
+###### Art. 49 Geltendmachung von Ansprüchen
 
-04.05.2008
+<sup>1</sup> Das Gesuch um Zugang zu amtlichen Dokumenten ist an das öffentliche Organ zu richten, welches das Dokument erstellt oder von Dritten, welche diesem Gesetz nicht unterstehen, als Hauptadressat erhalten hat.
 
-04.05.2008
+<sup>2</sup> Gesuche um Zugang zu Personendaten und zur Geltendmachung der weiteren datenschutzrechtlichen Ansprüche sind an das verantwortliche öffentliche Organ zu richten.
 
-geändert
+<sup>3</sup> Das Gesuch um Zugang zu archivierten amtlichen Dokumenten ist an das Landesarchiv oder das zuständige Gemeindearchiv zu richten.
 
-SBE X/7 471
+<sup>4</sup> Die Ansprüche können mündlich oder schriftlich geltend gemacht werden. Der Gegenstand ist hinreichend zu umschreiben.
 
-Art. 20 Abs. 1a
+###### Art. 50 Mitteilung und Anhörung
 
-04.05.2008
+<sup>1</sup> Zieht das zuständige öffentliche Organ die teilweise oder vollständige Abweisung des Gesuchs in Betracht, hat es der gesuchstellenden Person vorgängig Mitteilung zu machen.
 
-04.05.2008
+<sup>2</sup> Sind schutzwürdige Interessen Dritter betroffen, sind diese vorgängig anzuhören.
 
-eingefügt
+<sup>3</sup> Zieht das zuständige öffentliche Organ in Betracht, dem Gesuch entgegen den eingeholten Stellungnahmen der betroffenen Dritten zu entsprechen, hat es diesen vorgängig Mitteilung zu machen.
 
-SBE X/7 471
+###### Art. 51 Entscheid
 
-Art. 20 Abs. 1b
+<sup>1</sup> Die gesuchstellende Person oder die betroffene Person kann beim öffentlichen Organ innert 30 Tagen nach der Mitteilung gemäss Artikel 50 Absätze 1 und 3 den Erlass eines anfechtbaren Entscheids verlangen.
 
-04.05.2008
+###### Art. 52 Form der Zugangsgewährung
 
-04.05.2008
+<sup>1</sup> Das Zugangsrecht wird gewährt durch:
 
-eingefügt
+- a. Auskunftserteilung;
+- b. Einsichtnahme;
+- c. Herausgabe und Zustellung.
 
-SBE X/7 471
+<sup>2</sup> Die Einsichtnahme beinhaltet auch das Recht, Kopien oder Fotos zu erstellen und Notizen zu machen.
 
-Art. 20 Abs. 1b
+<sup>3</sup> Es besteht kein Anspruch auf eine bestimmte Form der Zugangsgewährung.
 
-04.05.2014
+###### Art. 53 Verfahren und Rechtsschutz
 
-01.09.2014
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem VRG.
 
-geändert
+<sup>2</sup> Entscheide eines öffentlichen Organs, für welche die Bestimmungen des VRG kein Rechtsmittel vorsehen, sind unmittelbar beim Verwaltungsgericht anfechtbar. Erstinstanzliche Entscheide des Verwaltungsgerichts sind beim Obergericht anfechtbar.
 
-SBE 2014 36
+<sup>3</sup> Die Beschwerdeinstanzen haben auch Zugang zu amtlichen Dokumenten, welche der Geheimhaltung unterliegen.
 
-Art. 21
+###### Art. 54 Kosten und Gebühren
 
-04.05.2008
+<sup>1</sup> Für die Geltendmachung der Rechte und Ansprüche nach diesem Gesetz werden keine Kosten erhoben.
 
-04.05.2008
+<sup>2</sup> Eine angemessene Gebühr kann erhoben werden bei:
 
-Sachüberschrift geänd.
+- a. aufwendigen Verfahren, insbesondere bei komplizierten Verhältnissen oder bei umfangreichen Anonymisierungen oder Pseudonymisierungen von amtlichen Dokumenten;
+- b. der Erstellung von Kopien für Gesuch stellende Personen.
 
-SBE X/7 471
+<sup>3</sup> Die Höhe der Gebühr sowie deren Bemessung richten sich nach der Kostenverordnung[^4].
 
-Art. 21 Abs. 1
+<sup>4</sup> Die Erhebung von Kosten in Rechtsmittelverfahren richtet sich nach dem VRG.
 
-04.05.2008
+# 6. Aufsichts- und Kontrollorgan
 
-04.05.2008
+###### Art. 55 Fachstelle Datenschutz
 
-geändert
+<sup>1</sup> Die Fachstelle Datenschutz beaufsichtigt die Anwendung der Vorschriften über den Datenschutz.
 
-SBE X/7 471
+<sup>2</sup> Sie ist fachlich selbstständig, unabhängig und bei der Erfüllung ihrer Aufgaben an keine Weisungen gebunden. Sie legt jährlich ein autonomes Prüfprogramm fest.
 
-Art. 21 Abs. 1, a.
+<sup>3</sup> Die Fachstelle Datenschutz verfügt über ein Sekretariat und ein eigenes Budget. Sie ist administrativ der Staatskanzlei zugewiesen und kann für ihre Aufgabenerfüllung Dritte beiziehen.
 
-04.05.2008
+<sup>4</sup> Sie behandelt Anfragen, Meldungen und Anzeigen vertraulich. Ihre Abklärungen und die dazugehörigen Unterlagen sind nicht öffentlich zugänglich im Sinne von Artikel 11.
 
-04.05.2008
+###### Art. 56 Leitung
 
-geändert
+<sup>1</sup> Die Fachstelle Datenschutz wird von einer in Datenschutzfragen ausgewiesenen Fachperson geleitet.
 
-SBE X/7 471
+<sup>2</sup> Die Ernennung, die Amtsdauer, die Auflösung des Arbeitsverhältnisses während der Amtsdauer, die Wiederwahl und Nichtwiederwahl sowie die Massnahmen bei Pflichtverletzungen der Leiterin oder des Leiters richten sich nach dem Personalgesetz[^5].
 
-Art. 21 Abs. 1, b.
+<sup>3</sup> Die Leiterin oder der Leiter darf kein anderes öffentliches Amt, keine leitende Funktion in einer politischen Partei und keine andere Erwerbstätigkeit ausüben. Der Regierungsrat kann Ausnahmen bewilligen. Versieht die Leiterin oder der Leiter ein Teilpensum, darf die Bewilligung einer anderen Erwerbstätigkeit nur verweigert werden, wenn dadurch die Ausübung der Funktion sowie die Unabhängigkeit und das Ansehen beeinträchtigt werden.
 
-04.05.2008
+<sup>4</sup> Im Übrigen gelten die allgemeinen personalrechtlichen Bestimmungen.
 
-04.05.2008
+###### Art. 57 Aufgaben
 
-geändert
+<sup>1</sup> Die Fachstelle Datenschutz:
 
-SBE X/7 471
+- a. verfolgt die Entwicklungen, welche für den Datenschutz massgeblich sind;
+- b. berät die öffentlichen Organe bei der Anwendung der Vorschriften über den Datenschutz und erteilt Privaten Auskunft über ihre Rechte;
+- c. nimmt Stellung zu Rechtsetzungsprojekten und Massnahmen, welche für den Datenschutz erheblich sind;
+- d. sensibilisiert öffentliche Organe und die Bevölkerung in Bezug auf den Datenschutz;
+- e. vermittelt zwischen öffentlichen Organen und Privaten;
+- f. behandelt Anzeigen von betroffenen Personen und informiert sie innerhalb von höchstens drei Monaten über das Ergebnis der Untersuchung oder den Stand der Abklärungen.
 
-Art. 21 Abs. 1, c.
+<sup>2</sup> Die Fachstelle Datenschutz arbeitet zur Erfüllung ihrer Aufgaben mit den Datenschutzaufsichtsorganen der anderen Kantone, des Bundes und des Auslandes zusammen und sorgt für den Austausch sachdienlicher Informationen.
 
-04.05.2014
+<sup>3</sup> Sie legt dem Landrat im Rahmen des Tätigkeitsberichts der Regierung jährlich Rechenschaft über ihre Tätigkeit ab und berichtet über wichtige Feststellungen sowie die Beurteilung und Wirkung der Bestimmungen über den Datenschutz.
 
-01.09.2014
+###### Art. 58 Befugnisse
 
-geändert
+<sup>1</sup> Die Fachstelle Datenschutz wird von Amtes wegen oder auf Anzeige hin tätig. Dem öffentlichen Organ ist von einer Anzeige Kenntnis und Gelegenheit zur Stellungnahme zu geben.
 
-SBE 2014 36
+<sup>2</sup> Die Fachstelle Datenschutz klärt den Sachverhalt von Amtes wegen ab. Sie hat das Recht, jederzeit bei den öffentlichen Organen, bei Auftragnehmern (Art. 27) sowie bei Empfängerinnen und Empfängern von Personendaten ungeachtet einer allfälligen Geheimhaltungspflicht Auskünfte einzuholen, Akten und Dokumente heraus zu verlangen und sich Datenbearbeitungen vorführen zu lassen.
 
-Art. 21 Abs. 1, k.
+<sup>3</sup> Stellt die Fachstelle Datenschutz fest, dass Vorschriften über den Datenschutz verletzt werden, kann sie dem öffentlichen Organ eine Empfehlung abgeben. Das öffentliche Organ hat zu erklären, ob es der Empfehlung folgt oder nicht.
 
-04.05.2008
+<sup>4</sup> Lehnt das öffentliche Organ die Befolgung der Empfehlung ab oder entspricht es dieser nicht, kann die Fachstelle Datenschutz die Empfehlung ganz oder teilweise als Entscheid erlassen.
 
-04.05.2008
+<sup>5</sup> Werden die Persönlichkeit oder die Grundrechte betroffener Personen offensichtlich gefährdet oder verletzt, kann die Fachstelle Datenschutz die Bearbeitung von Personendaten vorsorglich einschränken oder untersagen. Der Beschwerde gegen vorsorgliche Massnahmen kommt keine aufschiebende Wirkung zu.
 
-geändert
+<sup>6</sup> Das öffentliche Organ, an welches der Entscheid gerichtet ist, kann diesen mit Verwaltungsbeschwerde beim Regierungsrat anfechten. Die Fachstelle Datenschutz ist berechtigt, gegen den Entscheid des Regierungsrates Beschwerde beim Verwaltungsgericht zu erheben.
 
-SBE X/7 471
+###### Art. 59 Übertragung der Aufgaben
 
-Art. 21 Abs. 1, l.
+<sup>1</sup> Der Landrat kann die Aufgaben der Fachstelle Datenschutz ganz oder teilweise an eine ausserkantonale Stelle übertragen.
 
-04.05.2008
+<sup>2</sup> Im Rahmen und Umfang der Übertragung erfüllt die ausserkantonale Stelle die Aufgaben nach diesem Gesetz und verfügt über die entsprechenden Befugnisse.
 
-04.05.2008
+<sup>3</sup> Die Leiterin oder der Leiter der ausserkantonalen Stelle ist durch den Landrat zu bestätigen. Im Übrigen entscheidet er über das anwendbare Personalrecht für die Leiterin oder den Leiter sowie die weiteren Angestellten. Artikel 56 Absatz 3 bleibt vorbehalten.
 
-geändert
+# 7. Straf- und vermögensrechtliche Verantwortlichkeit
 
-SBE X/7 471
+###### Art. 60 Strafbestimmung
 
-Art. 21 Abs. 1a
+<sup>1</sup> Wer als auftragnehmende private Person für das Bearbeiten von Personendaten ohne ausdrückliche Ermächtigung des auftraggebenden öffentlichen Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.
 
-04.05.2008
+<sup>2</sup> Wer Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Veröffentlichung entzogen ist, rechtswidrig offenbart, wird mit Busse bestraft.
 
-04.05.2008
+<sup>3</sup> Die fahrlässige Widerhandlung ist nicht strafbar.
 
-eingefügt
+###### Art. 61 Schadenersatz und Genugtuung
 
-SBE X/7 471
+<sup>1</sup> Die Person, die einen Schaden erleidet, weil die Bestimmungen dieses Gesetzes verletzt wurden, kann Schadenersatz- und Genugtuungsansprüche gemäss dem Staatshaftungsgesetz[^6] geltend machen.
 
-Art. 21 Abs. 2
+<sup>2</sup> Sie kann bei Gutheissung des Begehrens verlangen, dass der Entscheid ganz oder teilweise veröffentlicht oder an Dritte mitgeteilt wird.
 
-04.05.2008
+# 8. Schlussbestimmungen
 
-04.05.2008
+###### Art. 62 Übergangsbestimmung betreffend Öffentlichkeitsprinzip
 
-geändert
+<sup>1</sup> Die Bestimmungen über das Öffentlichkeitsprinzip sind auf amtliche Dokumente anwendbar, die nach Inkrafttreten dieses Gesetzes von einem öffentlichen Organ erstellt oder empfangen wurden.
 
-SBE X/7 471
+###### Art. 63 Übergangsbestimmung betreffend Datenbearbeitungen
 
-Art. 21 Abs. 3
+<sup>1</sup> Datenbearbeitungen, die im Zeitpunkt des Inkrafttretens dieses Gesetzes abgeschlossen sind, richten sich mit Ausnahme der Rechte der betroffenen Person (Art. 36–41) nach bisherigem Recht.
 
-04.05.2008
+<sup>2</sup> Datenbearbeitungen, die unter bisherigem Recht begonnen wurden und fortdauern, müssen spätestens drei Jahre nach Inkrafttreten den Anforderungen dieses Gesetzes genügen.
 
-04.05.2008
+<sup>3</sup> Die Artikel 33 (Datenschutz-Folgenabschätzung) und 34 (Vorab-Konsultation) sind auf Datenbearbeitungen nicht anwendbar, die vor Inkrafttreten diese Gesetzes begonnen wurden, wenn der Bearbeitungszweck unverändert bleibt und keine neuen Daten beschafft werden.
 
-geändert
+<sup>4</sup> Im Übrigen gilt das neue Recht für Datenbearbeitungen ab dem Zeitpunkt seines Inkrafttretens.
 
-SBE X/7 471
+###### Art. 64 Übergangsbestimmungen betreffend laufende Verfahren
 
-Art. 22 Abs. 1
+<sup>1</sup> Dieses Gesetz gilt nicht für im Zeitpunkt seines Inkrafttretens hängige Schlichtungsverfahren vor der Aufsichtsstelle.
 
-04.05.2008
+<sup>2</sup> Es ist ebenfalls nicht anwendbar auf hängige Beschwerdeverfahren gegen erstinstanzliche Entscheide, die vor dem Inkrafttreten ergangen sind.
 
-04.05.2008
+<sup>3</sup> Diese Fälle unterstehen dem bisherigen Recht.
 
-geändert
+###### Art. 65 Übergangsbestimmung betreffend Daten juristischer Personen
 
-SBE X/7 471
+<sup>1</sup> Für öffentliche Organe finden Vorschriften in kantonalen und kommunalen Erlassen, die sich auf Personendaten beziehen, während fünf Jahren nach Inkrafttreten dieses Gesetzes weiter Anwendung auf Daten juristischer Personen.
 
-13
+SBE 2022 47
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 05.09.2021 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 47 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.09.2021 | 01.01.2023 | Erstfassung | SBE 2022 47 |
+
+[^1]: GS I A/1/1
+[^2]: SR 235.1
+[^3]: GS III G/1
+[^4]: GS III G/2
+[^5]: GS II A/6/1
+[^6]: GS II F/2
