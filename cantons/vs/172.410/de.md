@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207404/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Besoldung der Angestellten des
 Staates Wallis *
-vom 10.07.1997 (Stand 01.07.2021)
+vom 10.07.1997 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -60,44 +60,32 @@ Art. 4
 Vertretung bei Abwesenheit, befristete Vertretung und Entschädigung für die Stellvertretung *
 
 Im Falle vorübergehender Abwesenheit eines Angestellten wegen Krankheit, Unfall, Militärdienst, Ferien, bezahltem Urlaub, unbezahltem Urlaub
-oder aus ähnlichen Gründen hat der für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden ohne Anspruch auf besonderes Entgelt
-zu erledigen. *
+oder aus ähnlichen Gründen hat der für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden ohne Anspruch auf besonderes Entgelt zu
+erledigen. *
 1
 
-Für Vertretungen von mehr als sechs Monaten kann ab dem 7. Monat
-eine Entschädigung gewährt werden. *
+Für Vertretungen von mehr als sechs Monaten kann ab dem 7. Monat eine
+Entschädigung gewährt werden. *
 2
 
-Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz
-zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet. *
+Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung
+und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet. *
 3
 
-Die Gewährung einer Entschädigung wird von der Anstellungsbehörde
-entschieden, aufgrund vorgängiger Vormeinung der Dienststelle für Personalmanagement (nachstehend: DPM). *
+Die Gewährung einer Entschädigung wird von der Anstellungsbehörde entschieden, aufgrund vorgängiger Vormeinung der Dienststelle für Personalmanagement (nachstehend: DPM). *
 4
 
 Art. 5
 
 Lohnbegehren
 
-Sämtliche Lohnbegehren werden einmal jährlich im Rahmen des Voranschlages geprüft. Diese Begehren sind bis zum 31. Januar einzureichen.
-Sie werden durch die Klassifikationskommission zuhanden des Staatsrates
-behandelt. *
+Sämtliche Lohnbegehren werden einmal jährlich im Rahmen des Voranschlages geprüft. Diese Begehren sind bis zum 31. Januar einzureichen. Sie
+werden durch die Klassifikationskommission zuhanden des Staatsrates behandelt. *
 1
 
 Art. 5a *
 
-Funktionskette
-
-In Übereinstimmung mit den Grundsätzen betreffend die Funktionsketten,
-wird für sämtliche Angestellte, welche neu angestellt werden, befördert oder
-neu eingestuft werden, eine Warteklasse direkt unter der normalen Funktionsklasse angewendet.
-1
-
-Die Anwendungsbestimmungen sind in den Entscheiden betreffend die
-Funktionsketten, die Neueinstufung, der Beförderung oder der Anstellung
-geregelt.
-2
+…
 
 Art. 6
 
@@ -106,9 +94,6 @@ Meldung persönlicher Veränderungen
 Der Angestellte ist verpflichtet, jede Veränderung seiner persönlichen Verhältnisse (Adressänderung, Zivilstand usw.) unverzüglich der entsprechenden Instanz zu melden. *
 1
 
-2
-
-172.410
 2 Verfahren zur Beurteilung von Leistung und Verhalten
 Art. 7
 
@@ -117,6 +102,9 @@ Begriff und Zielsetzung
 Die Beurteilung von Leistung und Verhalten ist ein Instrument der Personalführung. *
 1
 
+2
+
+172.410
 2
 
 Sie zielt vorwiegend darauf ab:
@@ -161,23 +149,22 @@ die allenfalls notwendigen Massnahmen;
 die Festlegung der künftigen Arbeitsziele;
 die Beurteilung der Leistungen und des Verhaltens sowie der Abweichungen;
 e) * die Zufriedenheit des Angestellten.
-3
-
-172.410
-Bei Versetzungen und Beförderungen ist der Dienstchef zum Zeitpunkt
-der Beurteilung für dieselbe zuständig. *
+Bei Versetzungen und Beförderungen ist der Dienstchef zum Zeitpunkt der
+Beurteilung für dieselbe zuständig. *
 4
 
 Der Angestellte, der gleichzeitig in mehreren Dienststellen arbeitet, wird in
 jeder Dienststelle beurteilt. Die Beurteilungen werden entsprechend dem jeweiligen Beschäftigungsgrad berücksichtigt. *
 5
 
+3
+
+172.410
 Das Beurteilungsblatt wird vom Beurteilenden und vom Angestellten unterzeichnet. Letzterer bestätigt mit seiner Unterschrift, von der Beurteilung
 Kenntnis erhalten zu haben und dass das Beurteilungsgespräch stattgefunden hat. Bevor diese Formalität erfüllt ist, wird über die finanziellen Auswirkungen der Beurteilung nicht entschieden. *
 6
 
-Die Beurteilungsformulare werden von den Dienststellen in das elektronische Personaldossier abgelegt. Die vom Dienstchef ausgefüllte und unterzeichnete Zusammenfassung der Beurteilung muss der Dienststelle für
-Personalmanagement spätestens bis zum 30. November übermittelt werden. *
+Die Beurteilungsformulare werden von den Dienststellen in das elektronische Personaldossier abgelegt. Die vom Dienstchef ausgefüllte und unterzeichnete Zusammenfassung der Beurteilung muss der Dienststelle für Personalmanagement spätestens bis zum 30. November übermittelt werden. *
 7
 
 Art. 9
@@ -215,11 +202,8 @@ das Merkmal "Führungsverhalten" angewendet.
 
 3
 
-4
-
 Die verschiedenen Kriterien können in Unterkriterien aufgeteilt werden.
 
-172.410
 Art. 11
 
 Zielsetzungen *
@@ -227,9 +211,13 @@ Zielsetzungen *
 Die für die Beurteilung massgebenden beruflichen und persönlichen Zielsetzungen werden für jede Amtsperiode anlässlich des Beurteilungsgesprächs über die Vorperiode vereinbart.
 1
 
-Die Zahl der Zielsetzungen variiert grundsätzlich in jeder Periode zwischen 1 und 3. *
+Die Zahl der Zielsetzungen variiert grundsätzlich in jeder Periode zwischen
+1 und 3. *
 2
 
+4
+
+172.410
 Der Dienstchef und der Departementsvorsteher stellen sicher, dass die
 beruflichen Zielsetzungen mit den Zielen der operativen Leistungsaufträge
 übereinstimmen. *
@@ -276,25 +264,27 @@ Art. 14 *
 
 …
 
-5
-
-172.410
 3 Individuelle Erhöhung aufgrund der Leistung
 Art. 15
 
 Anfängliche Erhöhung
 
-Die anfängliche Erhöhung eines neuangestellten Mitarbeiters wird wie
-folgt festgelegt: *
+Die anfängliche Erhöhung eines neuangestellten Mitarbeiters wird wie folgt
+festgelegt: *
 1
 
 a)
-gleiche oder ähnliche frühere Tätigkeit: zwei Prozent pro Jahr;
 b)
+c) *
+
+gleiche oder ähnliche frühere Tätigkeit: zwei Prozent pro Jahr;
 teilweise vergleichbare frühere Tätigkeit: ein Prozent pro Jahr;
-c) * frühere Tätigkeit ohne Zusammenhang, insbesondere Jahre, die der
+frühere Tätigkeit ohne Zusammenhang, insbesondere Jahre, die der
 Kindererziehung oder Pflege abhängiger Personen gewidmet waren:
 0.5 Prozent pro Jahr.
+5
+
+172.410
 2
 
 Teile eines Jahres werden pro Monat und prorata angerechnet. *
@@ -304,10 +294,8 @@ Teile eines Jahres werden pro Monat und prorata angerechnet. *
 Das Schlusstotal wird auf 0.5 Prozent aufgerundet. *
 
 Art. 15a * Globalbudget pro Departement
-Der Departementsvorsteher verteilt, im Rahmen des vom Staatsrat für
-das Departement festgesetzten Globalbudgets, die Globalbudgets für die
-individuelle Erhöhung aufgrund der Leistung und die Leistungsprämie auf
-die einzelnen Dienststellen. *
+Der Departementsvorsteher verteilt, im Rahmen des vom Staatsrat für das
+Departement festgesetzten Globalbudgets, die Globalbudgets für die individuelle Erhöhung aufgrund der Leistung und die Leistungsprämie auf die einzelnen Dienststellen. *
 1
 
 Er teilt seinen Entscheid den betroffenen Dienststellen, der Kantonalen Finanzverwaltung und der DPM eine Woche nach der Genehmigung des Globalbudgets durch den Staatsrat mit. *
@@ -324,11 +312,7 @@ aufgrund seiner Leistung, die anhand der Gesamtbeurteilung des Vorjahres
 gemäss nachfolgender Tabelle berechnet wird: *
 1
 
-Gesamtbeurteilung
-
-Individuelle Erhöhung (auf den
-Zehntel gerundet)
-
+Gesamtbeurteilung Individuelle Erhöhung (auf den Zehntel gerundet)
 A+ *
 
 2.5 - 3.0 Prozent
@@ -345,27 +329,27 @@ C*
 
 0 Prozent
 
-6
-
-172.410
 Die Gewährung der individuellen Lohnerhöhung für den Dienstchef liegt in
 der Kompetenz des Departementsvorstehers. *
 2
 
 Die individuelle Erhöhung aufgrund der Leistung beginnt am 1. Januar des
-dem Dienstantritt folgenden Jahres, sofern dieser spätestens am 30. Juni
-erfolgte. *
+dem Dienstantritt folgenden Jahres, sofern dieser spätestens am 30. Juni erfolgte. *
 3
 
 Die individuelle Erhöhung aufgrund der Leistung kann bis zur Maximalbesoldung von 140 Prozent erfolgen.
 4
 
-Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz 1 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen
-Beschluss gilt der Koeffizient 1.
+Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz
+1 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen Beschluss gilt der Koeffizient 1.
 5
 
-Die Gewährung der individuellen Erhöhung kann innerhalb von zehn Tagen nach ihrer Bekanntgabe (unterschriebenes Beurteilungsformular)
-schriftlich beim Departementsvorsteher angefochten werden. *
+6
+
+172.410
+Die Gewährung der individuellen Erhöhung kann innerhalb von zehn Tagen
+nach ihrer Bekanntgabe (unterschriebenes Beurteilungsformular) schriftlich
+beim Departementsvorsteher angefochten werden. *
 6
 
 4 Leistungsprämie
@@ -404,12 +388,9 @@ Genügende Qualifikation.
 Ausnahmsweise hat der Angestellte, dem die letzte individuelle Erhöhung
 aufgrund der Leistung wegen dem Grenzwert von 140 Prozent nicht mehr
 vollumfänglich gewährt werden kann, Anspruch auf eine Leistungsprämie in
-jenem Jahr, in dem das Maximum erreicht wird, und sofern alle Vorausset zungen erfüllt sind. Die Der Prozentsatz der Leistungsprämie entspricht jenem der nicht gewährten individuellen Erhöhung. *
+jenem Jahr, in dem das Maximum erreicht wird, und sofern alle Voraussetzungen erfüllt sind. Die Der Prozentsatz der Leistungsprämie entspricht jenem der nicht gewährten individuellen Erhöhung. *
 2
 
-7
-
-172.410
 Art. 19 *
 
 Berechnungsgrundlagen
@@ -417,15 +398,10 @@ Berechnungsgrundlagen
 Die Leistungsprämie wird auf der Grundlage der Grundbesoldung und der
 individuellen Erhöhung aufgrund der Leistung, gemäss Entscheid des
 Dienstchefs und im Rahmen des Globalbudgets, das vom Staatsrat für das
-entsprechende Departement festgelegt wurde, nach folgender Abstufung
-berechnet:
+entsprechende Departement festgelegt wurde, nach folgender Abstufung berechnet:
 1
 
-Gesamtbeurteilung
-
-Individuelle Erhöhung (auf den
-Zehntel gerundet)
-
+Gesamtbeurteilung Individuelle Erhöhung (auf den Zehntel gerundet)
 A+
 
 5.0 - 7.0 Prozent
@@ -433,7 +409,10 @@ A+
 A
 
 2.5 - 5.0 Prozent
+7
 
+172.410
+Gesamtbeurteilung Individuelle Erhöhung (auf den Zehntel gerundet)
 B
 
 0/2.0 - 2.5 Prozent
@@ -449,8 +428,8 @@ Bei Beförderungen wird die Leistungsprämie bis Ende des laufenden Kalenderjahr
 Während dieser Zeit bleibt die frühere Besoldung in jedem Fall garantiert.
 3
 
-Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz 1 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen
-Beschluss gilt der Koeffizient 1.
+Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz
+1 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen Beschluss gilt der Koeffizient 1.
 4
 
 Im Falle einer Beanstandung gilt dasselbe Verfahren wie bei der Gewährung der individuellen Erhöhung.
@@ -475,19 +454,18 @@ Im Falle von Vergehen wird die für ein Jahr gewährte Leistungsprämie
 nach Anhörung des Angestellten durch Entscheid des Staatsrates herabgesetzt oder entzogen. *
 1
 
-8
-
-172.410
 5 Andere Bestandteile der Besoldung
 5.1 Ausserordentliche Anerkennung *
 Art. 23 *
 
 Grundsatz
 
-Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten eine Prämie bis maximal 1'000 Franken oder zusätzlicher Urlaub bis
-maximal drei Tage gewährt werden. *
+Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten eine Prämie bis maximal 1'000 Franken oder zusätzlicher Urlaub bis maximal drei Tage gewährt werden. *
 1
 
+8
+
+172.410
 Art. 24 *
 
 Bedingungen und Modalitäten
@@ -505,7 +483,9 @@ Die Gewährung einer ausserordentlichen Anerkennung für den Dienstchef
 liegt in der Kompetenz des Departementsvorstehers.
 4
 
-Der Dienstchef und/oder der Departementsvorsteher können, falls notwendig, eine aussergewöhnliche Anerkennung zwischen mehreren Angestellten aufteilen und zwar im Minimum 200 Franken oder einen Tag zusätzlichen Urlaub pro Angestellten. *
+Der Dienstchef und/oder der Departementsvorsteher können, falls notwendig, eine aussergewöhnliche Anerkennung zwischen mehreren Angestellten
+aufteilen und zwar im Minimum 200 Franken oder einen Tag zusätzlichen
+Urlaub pro Angestellten. *
 5
 
 Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden. *
@@ -522,9 +502,10 @@ wieder aufgenommen wird, besteht ein Besoldungsanspruch während acht
 Wochen.
 1
 
-9
+Bei Verlängerung der Mutterschaftsentschädigung gemäss Artikel 16c
+Absatz 3 EOG, wird der Lohn gestützt auf Artikel 6 Absatz 2 kGPers und Ar tikel 329f Absatz 2 OR während maximal 42 Tagen zu 100 Prozent weiterbezahlt. *
+1bis
 
-172.410
 Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, wird
 der Besoldungsanspruch prorata temporis gekürzt.
 2
@@ -533,18 +514,19 @@ der Besoldungsanspruch prorata temporis gekürzt.
 
 …*
 
-Falls, aus medizinischen Gründen, welche durch ein ärztliches Zeugnis
-belegt werden, die Abwesenheit länger als 16 Wochen dauert, gelten die
-Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag der
-Abwesenheit.
+9
+
+172.410
+Falls, aus medizinischen Gründen, welche durch ein ärztliches Zeugnis belegt werden, die Abwesenheit länger als 16 Wochen dauert, gelten die Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag der Abwesenheit.
 4
 
 Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis im Zeitpunkt der Niederkunft nicht mehr besteht oder suspendiert
 ist. *
 5
 
-Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung
-bei Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet. *
+Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt
+vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung bei
+Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet. *
 6
 
 Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von 16
@@ -553,11 +535,13 @@ höchstens zwei Wochen verlangen. *
 7
 
 Art. 25a * Mutterschaftsentschädigung
-Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung ausrichtet.
+Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene
+Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung
+ausrichtet.
 1
 
-Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
-der Mutterschaftsentschädigung direkt durch den Angestellten einzufordern. *
+Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo der
+Mutterschaftsentschädigung direkt durch den Angestellten einzufordern. *
 2
 
 Art. 25b * Familienzulagen und Sozialzulage
@@ -575,55 +559,60 @@ Spezielle Arbeitsbedingungen können für schwangere Frauen vorgesehen
 werden, um ihre Gesundheit und diejenige des Kindes zu schützen.
 1
 
-10
-
-172.410
 Art. 25d * Bedingungen während der Stillzeit
 Der gesamte Zeitaufwand für das Stillen gilt als bezahlte Arbeitszeit, wenn
 die Angestellte ihr Kind während dem ersten Lebensjahr an ihrem Arbeitsort
-stillt. Die gleichen Regeln gelten, wenn die Angestellte eine Milchpumpe
-verwendet.
+stillt. Die gleichen Regeln gelten, wenn die Angestellte eine Milchpumpe verwendet.
 1
 
+10
+
+172.410
 Wenn sich die Angestellte für das Stillen von ihrem Kind während dem 1.
 Lebensjahr vom Arbeitsort entfernt, hat sie das Recht auf einen bezahlten
 Urlaub, welcher 50 Prozent der Abwesenheit zum Stillen entspricht, aber
 maximal eine Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten
-sind so festzulegen, dass die Abwesenheiten während der Arbeitszeit so
-gering wie möglich gehalten werden können.
+sind so festzulegen, dass die Abwesenheiten während der Arbeitszeit so gering wie möglich gehalten werden können.
 2
 
-Art. 25e * Urlaub zur Adoption
-Der in Artikel 14 Absatz 4 des Gesetzes über die Besoldung der Angestellten des Staates Wallis vorgesehene Urlaub zur Adoption gilt gleichermassen für männliches und weibliches Personal.
+Art. 25e * Urlaub bei gemeinschaftlicher Adoption oder Einzeladoption *
+Der in Artikel 14 Absatz 4 des Gesetzes über die Besoldung der Angestellten des Staates Wallis vorgesehene Urlaub zur Adoption gilt gleichermassen
+für männliches und weibliches Personal.
 1
 
 2
 
 Seine Dauer beträgt drei Viertel des Mutterschaftsurlaubes.
 
-Der Adoptionsurlaub wird wirksam sobald sich das Kind am Wohnsitz in
-der Schweiz befindet.
+Der Adoptionsurlaub wird zum Zeitpunkt der Aufnahme des Kindes wirksam. *
 3
 
-Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um
-Vorkehrungen im Hinblick auf die Adoption zu treffen.
+Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um Vorkehrungen im Hinblick auf die Adoption zu treffen.
 4
 
-Abgesehen von den zwei Wochen, welche vorbezogen werden können,
-um Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt werden.
+Der Adoptionsurlaub muss zum Zeitpunkt der Aufnahme des Kindes am
+Stück bezogen werden. Im ersten Jahr nach der Aufnahme des Kindes können jedoch zehn Arbeitstage in Form von Tagen oder Wochen genommen
+werden. *
 5
 
 Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der
 Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf 16 Wochen festgelegt. Ein Minimum von vier Wochen sollte
-von jedem Elternteil genommen werden.
+von jedem Elternteil genommen werden. *
 6
+
+Falls die Ausgleichskasse eine Entschädigung (EO) bezahlt, gehört diese
+dem Arbeitgeber, der weiterhin den vollen Lohn auszahlt. *
+7
+
+Werden gleichzeitig mehrere Kinder aufgenommen, so entsteht nur ein Anspruch. *
+8
 
 Art. 25f *
 
-Vaterschaftsurlaub
+Elternschaftsurlaub *
 
-Ein Vaterschaftsurlaub von zehn Arbeitstagen wird gewährt gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung,
-wobei der Sonderurlaub spätestens in den sechs auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. *
+Gegen Vorweisung der Kopie der Geburtsurkunde oder der Elternschaftsurkunde wird ein Elternschaftsurlaub von zehn Arbeitstagen gewährt, wobei
+der Urlaub spätestens in den sechs auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. *
 1
 
 11
@@ -645,8 +634,9 @@ flexiblen Rentenalters *
 
 Der vollzeit- oder zu mindestens 50 Prozent teilzeitbeschäftige Angestellte
 kann auf Gesuch hin ermächtigt werden, seinen Beschäftigungsgrad um
-höchstens 20 Prozent pro Woche ab dem Beginn des flexiblen Rentenalters, beziehungsweise 2 Jahre vorher für das Personal der Strafanstalten
-und der Kantonspolizei, spätestens aber bis zum ordentlichen AHV-Rentenalter, herabzusetzen. *
+höchstens 20 Prozent pro Woche ab dem Beginn des flexiblen Rentenalters,
+beziehungsweise 2 Jahre vorher für das Personal der Strafanstalten und der
+Kantonspolizei, spätestens aber bis zum ordentlichen AHV-Rentenalter, herabzusetzen. *
 1
 
 2
@@ -693,8 +683,7 @@ kompensieren, kann dem Angestellten welcher sich vorzeitig pensionieren
 lässt bei seinem Austritt eine Kapitalabfindung entrichtet werden. *
 1
 
-Diese beträgt zwischen 20'000 und 35'000 Franken bei einer Vorpensionierung von mindestens einem Jahr vor dem Referenzrücktrittsalter. Dieser
-Betrag wird vom Staatsrat alljährlich festgelegt, insbesondere aufgrund der
+Diese beträgt zwischen 20'000 und 35'000 Franken bei einer Vorpensionierung von mindestens einem Jahr vor dem Referenzrücktrittsalter. Dieser Betrag wird vom Staatsrat alljährlich festgelegt, insbesondere aufgrund der
 Arbeitsmarktsituation und der Ausrichtung der Personalpolitik. Bruchstücke
 eines Jahres werden pro rata temporis berücksichtigt. *
 2
@@ -716,8 +705,10 @@ Wenn die Umstände ausnahmsweise eine Überzeit verlangen, muss diese
 in Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden. *
 1
 
-Falls die Überzeit nicht durch Freizeit kompensiert werden kann, wird diese, je Stunde zu 125 Prozent der auf die Stunde umgerechneten Besoldung vergütet. Es werden jedoch höchstens 100 Stunden an Überzeit entschädigt. Die Entschädigung erfolgt bei der Beendigung des Dienstverhältnisses oder auf Entscheid des Staatsrates ausnahmsweise im Verlaufe der
-Tätigkeit. *
+Falls die Überzeit nicht durch Freizeit kompensiert werden kann, wird diese, je Stunde zu 125 Prozent der auf die Stunde umgerechneten Besoldung
+vergütet. Es werden jedoch höchstens 100 Stunden an Überzeit entschädigt.
+Die Entschädigung erfolgt bei der Beendigung des Dienstverhältnisses oder
+auf Entscheid des Staatsrates ausnahmsweise im Verlaufe der Tätigkeit. *
 2
 
 Jährlich am 31. Dezember werden die Überstunden, welche 100 Stunden
@@ -728,12 +719,12 @@ Angestellte, die in den Besoldungsklassen 1 bis 6 eingereiht sind, dürfen
 Überzeit nur durch Freizeit kompensieren. *
 4
 
-13
-
-172.410
 Beim Tod eines Angestellten ist der Saldo der Überzeit vollumfänglich geschuldet und mit einem Zuschlag von 25 Prozent ausbezahlt. *
 5
 
+13
+
+172.410
 Vergütungen für ausserordentliche Dienstleistungen werden von Fall zu
 Fall vom Staatsrat festgesetzt. *
 6
@@ -747,8 +738,7 @@ Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen *
 
 Die Sonderzulagen für das Personal der Luftseibahnen, der Sektion der
 Beschäftigungsinspektion, des Asylbereichs und anderer vom Staatsrat bezeichneten Organisationseinheiten, dessen Funktion einen obligatorischen
-Nachtdienst oder Dienst an Sonn- und Feiertagen verlangt, sind wie folgt
-geregelt: *
+Nachtdienst oder Dienst an Sonn- und Feiertagen verlangt, sind wie folgt geregelt: *
 1
 
 a) * Nachtdienst sieben Franken pro Stunde und Ausrichtung einer Zeitzulage von 25 Prozent;
@@ -766,7 +756,11 @@ Nacht-, Sonn- und Feiertagsdienst beinhaltet, werden wie folgt geregelt: *
 
 a) * Nachtdienst, sieben Franken pro Stunde;
 b) * Sonn und Feiertagsdienst, sechs Franken pro Stunde.
-Nachtdienst ist jener Dienst, der zwischen 20 Uhr und 6 Uhr, am Samstag, Sonntag und Feiertagen ab 18 Uhr, geleistet wird. Sonn- und Feiertagsdienst ist jener Dienst, der zwischen einem Samstag oder Vorabend eines Feiertages um 18 Uhr und Montag oder den auf einen Feiertag folgenden Tag um 6 Uhr geleistet wird. Das Kumulieren der Zulagen für Nachtdienst und Sonntagsdienst ist zulässig. Diese Zulagen werden nicht indexiert. *
+Nachtdienst ist jener Dienst, der zwischen 20 Uhr und 6 Uhr, am Samstag,
+Sonntag und Feiertagen ab 18 Uhr, geleistet wird. Sonn- und Feiertagsdienst ist jener Dienst, der zwischen einem Samstag oder Vorabend eines
+Feiertages um 18 Uhr und Montag oder den auf einen Feiertag folgenden
+Tag um 6 Uhr geleistet wird. Das Kumulieren der Zulagen für Nachtdienst
+und Sonntagsdienst ist zulässig. Diese Zulagen werden nicht indexiert. *
 4
 
 Die Zulagen für das Personal der Kantonspolizei und für das Werk- und
@@ -777,7 +771,9 @@ Unterhaltspersonal der mit dem Unterhalt der Strassen betrauten Dienststelle wer
 
 172.410
 Art. 29a * Pikettdienst - Definition
-Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen Arbeitszeit für den Arbeitgeber bereitzuhalten, um nötigenfalls unverzüglich verfügbar zu sein.
+Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen
+Arbeitszeit für den Arbeitgeber bereitzuhalten, um nötigenfalls unverzüglich
+verfügbar zu sein.
 1
 
 2
@@ -796,10 +792,8 @@ Staatsrat bezeichneten Organisationseinheiten erlaubt.
 5
 
 Art. 29b * Pikettdienst - Entschädigung und Zeitausgleich
-Die pauschale Vergütung für Bereitschaftsdienst beträgt 30 Franken pro
-ordentlichen Arbeitstag (während der Woche) und 48 Franken für einen
-ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen. Die Vergütung für einzelne Stunden beträgt zwei Franken pro
-Stunde. Die Vergütung für Präsenzdienst beträgt sechs Franken pro Stunde. *
+Die pauschale Vergütung für Bereitschaftsdienst beträgt 30 Franken pro ordentlichen Arbeitstag (während der Woche) und 48 Franken für einen ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien
+Tagen. Die Vergütung für einzelne Stunden beträgt zwei Franken pro Stunde. Die Vergütung für Präsenzdienst beträgt sechs Franken pro Stunde. *
 1
 
 Die Einsatzzeit, einschliesslich der Reisezeit, wird zu 125 Prozent durch
@@ -815,7 +809,8 @@ Die Zahlungsmodalitäten werden durch das für die Kantonsfinanzen zuständige D
 4
 
 Die Vergütungen für das Personal der Kantonspolizei und das Werk- und
-Unterhaltspersonal der mit dem Unterhalt der Strassen betraute Dienststelle werden in speziellen Reglementen des Staatsrates festgelegt. *
+Unterhaltspersonal der mit dem Unterhalt der Strassen betraute Dienststelle
+werden in speziellen Reglementen des Staatsrates festgelegt. *
 5
 
 Art. 30
@@ -823,8 +818,7 @@ Art. 30
 Rechnungstellung für Mahlzeiten
 
 Die Rechnungstellung für die vom Erziehungs- und Pflegepersonal der
-kantonalen Krankenanstalten und den vom Staat subventionierten Institutionen ausserhalb der Arbeitsstunden eingenommenen Mahlzeiten erfolgt
-gemäss folgenden Ansätzen:
+kantonalen Krankenanstalten und den vom Staat subventionierten Institutionen ausserhalb der Arbeitsstunden eingenommenen Mahlzeiten erfolgt gemäss folgenden Ansätzen:
 1
 
 15
@@ -847,18 +841,17 @@ Nachtessen
 Fr. 7
 
 Diese Tarife finden weder auf jene Angestellte Anwendung, bei denen im
-Anstellungsvertrag ausdrücklich vereinbart wurde, dass die Verpflegung
-und Übernachtung unentgeltlich durch die Anstalt erfolgt, noch auf jene, die
-in den Genuss der vom Staatsrat gewährten Sonderbedingungen gelangen,
+Anstellungsvertrag ausdrücklich vereinbart wurde, dass die Verpflegung und
+Übernachtung unentgeltlich durch die Anstalt erfolgt, noch auf jene, die in
+den Genuss der vom Staatsrat gewährten Sonderbedingungen gelangen,
 Anwendung.
 2
 
 Die Mahlzeiten, die aus erzieherischen Gründen (Pflicht zum gemeinsamen Essen mit den Behinderten oder Kranken) während der Arbeitszeit eingenommen werden, sind durchwegs unentgeltlich.
 3
 
-Die Unentgeltlichkeit für die Gesamtheit der Mahlzeiten wird ebenfalls
-dem Erziehungs- und Pflegepersonal während der Dauer von Lagern
-gewährt.
+Die Unentgeltlichkeit für die Gesamtheit der Mahlzeiten wird ebenfalls dem
+Erziehungs- und Pflegepersonal während der Dauer von Lagern gewährt.
 4
 
 Dieses Vorgehen ist anwendbar auf alle kantonalen Krankenanstalten und
@@ -869,8 +862,7 @@ Art. 31
 
 Entschädigungen für ausserhalb der üblichen Arbeitszeit ausgeführte Tätigkeiten
 
-Sämtliche offiziellen freien Tage gelten als ausserhalb der üblichen
-Arbeitszeit. *
+Sämtliche offiziellen freien Tage gelten als ausserhalb der üblichen Arbeitszeit. *
 1
 
 Jede Entschädigung des Angestellten, der beauftragt ist, während der üblichen Arbeitszeiten Arbeiten zu leisten, die nicht in sein Pflichtenheft fallen,
@@ -887,7 +879,8 @@ Der Angestellte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusammenh
 Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf der Dienststelle vereinbar ist, durch Freizeit kompensieren. *
 4
 
-Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen Spesenentschädigungen.
+Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen
+Spesenentschädigungen.
 5
 
 16
@@ -898,20 +891,19 @@ Art. 32 *
 Zum Experten oder Dozenten ernannte Angestellte
 a) Definition
 
-Als Dozent gilt jener Angestellte, welcher die Aufgabe hat, seine Kenntnisse gelegentlich in Form von Kursen an folgende Institutionen weiterzugeben: Berufsfachschule, höhere Fachschule, Fachhochschule. *
+Als Dozent gilt jener Angestellte, welcher die Aufgabe hat, seine Kenntnisse gelegentlich in Form von Kursen an folgende Institutionen weiterzugeben:
+Berufsfachschule, höhere Fachschule, Fachhochschule. *
 1
 
-Als Experte gilt jener Angestellte, welcher die Kompetenzen eines Kandidaten überprüft und dazu Prüfungen und/oder Verteidigungen von Diplomarbeiten vorbereitet und durchführt. Er wird in diese Funktion durch den
-entsprechenden Departementsvorsteher benannt.
+Als Experte gilt jener Angestellte, welcher die Kompetenzen eines Kandidaten überprüft und dazu Prüfungen und/oder Verteidigungen von Diplomarbeiten vorbereitet und durchführt. Er wird in diese Funktion durch den entsprechenden Departementsvorsteher benannt.
 2
 
-Der Chefexperte ist verantwortlich für alle Experten seiner Branche. Er
-wird in diese Funktion durch den entsprechenden Departementsvorsteher
-benannt.
+Der Chefexperte ist verantwortlich für alle Experten seiner Branche. Er wird
+in diese Funktion durch den entsprechenden Departementsvorsteher benannt.
 3
 
 Art. 32a * b) Experte, Chefexperte oder Dozent für die berufliche Weiterbildung
-Der durch einen Entscheid des Vorstehers des mit der Bildung beauftrag ten Departementes oder des Departements, mit welchem ein Delegationsvertrag abgeschlossen wurde, ernannte Experte, Chefexperte oder Dozent
+Der durch einen Entscheid des Vorstehers des mit der Bildung beauftragten Departementes oder des Departements, mit welchem ein Delegationsvertrag abgeschlossen wurde, ernannte Experte, Chefexperte oder Dozent
 kann die Aufgaben im Rahmen der beruflichen Grundausbildung während
 der Arbeitszeit erfüllen, sofern diese mit den Interessen seiner Dienststelle
 zu vereinbaren sind. Es werden ihm keine Entschädigungen vergütet. *
@@ -922,14 +914,14 @@ ernannte Experte, Chefexperte oder Dozent der die Aufgaben im Rahmen
 der beruflichen Grundausbildung ausserhalb seiner regulären Arbeitszeit erfüllt, erhält eine Entschädigung, welche in einem Staatsratsentscheid festgesetzt ist. Es werden ihm keine Stunden als Arbeitszeit angerechnet.
 2
 
-Der Angestellte kann während seiner regulären Arbeitszeit Kurse vorbereiten und Prüfungen korrigieren, sofern dies mit den Interessen seiner
-Dienststelle zu vereinbaren ist. In diesem Fall wird die tatsächlich aufgewendete Zeit als Arbeitszeit angerechnet. Andernfalls wird der Dozent gemäss den Tarifen des Staatsratsentscheides entschädigt.
+Der Angestellte kann während seiner regulären Arbeitszeit Kurse vorbereiten und Prüfungen korrigieren, sofern dies mit den Interessen seiner Dienststelle zu vereinbaren ist. In diesem Fall wird die tatsächlich aufgewendete
+Zeit als Arbeitszeit angerechnet. Andernfalls wird der Dozent gemäss den
+Tarifen des Staatsratsentscheides entschädigt.
 3
 
 Art. 32c * c) Experte, Chefexperte oder Dozent für Höhere Ausbildungen
 Der ernannte Experte, Chefexperte oder Dozent im Rahmen der höheren
-Weiterbildung (Brevets, Diplome, usw.) erfüllt diese Aufgaben in seiner Freizeit, wenn sie nicht explizit im Pflichtenheft erwähnt sind. Es werden ihm
-keine Stunden als Arbeitszeit angerechnet.
+Weiterbildung (Brevets, Diplome, usw.) erfüllt diese Aufgaben in seiner Freizeit, wenn sie nicht explizit im Pflichtenheft erwähnt sind. Es werden ihm keine Stunden als Arbeitszeit angerechnet.
 1
 
 17
@@ -953,8 +945,8 @@ Vorbehalten bleiben die Bestimmungen des Reglements über die Arbeitszeit bezüg
 Art. 33a * Verwaltung der Arbeitszeit, der Absenzen, der gleitenden
 Arbeitszeit
 Die Verwaltung der Arbeitszeit und der Absenzen der Angestellten wird
-durch die Dienstchefs und den direkten Vorgesetzten in Zusammenarbeit
-mit der DPM gewährleistet.
+durch die Dienstchefs und den direkten Vorgesetzten in Zusammenarbeit mit
+der DPM gewährleistet.
 1
 
 Der Staatsrat beschliesst auf dem Reglementsweg die notwendigen Bestimmungen.
@@ -1008,9 +1000,8 @@ ab dem 50. Altersjahr *
 
 30 Tage
 
-ab dem 57. Altersjahr beziehungs32 Tage
-weise ab dem 55 Altersjahr für das
-Personal der Strafanstalten und der
+ab dem 57. Altersjahr beziehungsweise ab dem 55 Al- 32 Tage
+tersjahr für das Personal der Strafanstalten und der
 Kantonspolizei *
 Für den Teilzeit-Angestellten werden die Anzahl Ferientage im Verhältnis
 zu seinem Beschäftigungsgrad festgelegt. *
@@ -1020,14 +1011,16 @@ Werden die Ferien aufgeteilt, so muss der Angestellte mindestens zehn
 Tage Ferien ohne Unterbruch beziehen. Ausnahmen von dieser Regel müssen Gegenstand eines Gesuches an den zuständigen Dienstchef bilden. *
 3
 
-Die Ferien müssen während dem Kalenderjahr bezogen werden (01. Januar bis 31. Dezember). Werden die Ferien infolge ausserordentlicher Umstände nicht bezogen, können diese bis spätestens am 30. April des folgenden Jahres übertragen werden. Der Feriensaldo, welcher am 30. April des
-folgenden Jahres noch nicht bezogen wurde, wird ohne Entschädigung
-oder Umbuchung aufgehoben. *
+Die Ferien müssen während dem Kalenderjahr bezogen werden (01. Januar bis 31. Dezember). Werden die Ferien infolge ausserordentlicher Umstände nicht bezogen, können diese bis spätestens am 30. April des folgenden
+Jahres übertragen werden. Der Feriensaldo, welcher am 30. April des folgenden Jahres noch nicht bezogen wurde, wird ohne Entschädigung oder
+Umbuchung aufgehoben. *
 4
 
-Die Ferienplanung wird so festgelegt, dass das reibungslose Funktionieren der Dienststelle gewährleistet werden kann. Die Vorgesetzten überwachen die Erstellung der Ferienpläne und sind verantwortlich für die Verwaltung der verbleibenden Ferientage. Im Rahmen des Möglichen wird den
-Wünschen der Angestellten Rechnung getragen. Während den Schulferien
-haben diejenigen Angestellten, mit schulpflichtigen Kindern oder Jugendlichen in Ausbildung bis zu ihrer Volljährigkeit, Vorrang. *
+Die Ferienplanung wird so festgelegt, dass das reibungslose Funktionieren
+der Dienststelle gewährleistet werden kann. Die Vorgesetzten überwachen
+die Erstellung der Ferienpläne und sind verantwortlich für die Verwaltung der
+verbleibenden Ferientage. Im Rahmen des Möglichen wird den Wünschen
+der Angestellten Rechnung getragen. Während den Schulferien haben diejenigen Angestellten, mit schulpflichtigen Kindern oder Jugendlichen in Ausbildung bis zu ihrer Volljährigkeit, Vorrang. *
 5
 
 6
@@ -1071,17 +1064,15 @@ Bei einem unbezahlten Urlaub erfolgt eine verhältnismässige Herabsetzung des F
 Die Ferien dürfen nicht gekürzt werden, wenn: *
 
 a)
-b)
-c)
-d)
 
 eine Angestellte wegen Schwangerschaft bis zu zwei Monaten an der
 Arbeitsleistung verhindert ist;
+b)
 eine Angestellte einen Mutterschaftsurlaub bezogen hat;
-ein Angestellter einen Vaterschaftsurlaub bezogen hat, oder
-ein Angestellter einen Betreuungsurlaub nach Artikel 37b bezogen
-hat.
-
+c) * ein Angestellter einen Elternschaftsurlaub bezogen hat;
+cbis) * ein Angestellter einen Adoptionsurlaub bezogen hat, oder
+d)
+ein Angestellter einen Betreuungsurlaub nach Artikel 37b bezogen hat.
 Art. 36b * Bezug, Unterbruch und Verschiebung der Ferien
 Im Falle einer Krankheit oder eines Unfalls während den Ferien muss der
 Angestellte ein ärztliches Zeugnis ab dem 1. Tag Krankheit oder Unfall vorweisen. Die Ferien werden dann als unterbrochen betrachtet.
@@ -1094,8 +1085,8 @@ dem Saldo des Ferienanspruchs des Angestellten belastet. *
 
 Bei aussergewöhnlichen oder nicht vorhersehbaren Umständen kann der
 Dienstchef den Bezug oder die Verschiebung der Ferien anordnen, oder
-vom Angestellten die Rückkehr aus den Ferien fordern, sofern diese Massnahmen für die Ausführung der Aufgaben der Dienststelle oder für die Wahrung der gesetzlichen Bestimmungen absolut notwendig sind. In diesem
-Fall übernimmt der Staat alle eventuellen Unkosten, die daraus entstehen.
+vom Angestellten die Rückkehr aus den Ferien fordern, sofern diese Massnahmen für die Ausführung der Aufgaben der Dienststelle oder für die Wahrung der gesetzlichen Bestimmungen absolut notwendig sind. In diesem Fall
+übernimmt der Staat alle eventuellen Unkosten, die daraus entstehen.
 3
 
 20
@@ -1111,34 +1102,28 @@ Ereignis zu beziehen sind, gemäss folgender Tabelle gewährt: *
 
 a)
 
-b) *
-
-c) *
-
-d) *
-e) *
-2
-
 im Todesfall:
 1. * fünf Arbeitstage: Ehegatte, eingetragene Partnerschaft, Konkubinatspartner, eigene Kinder,
 2.
 drei Arbeitstage: Vater, Mutter,
 3.
 zwei Arbeitstage: Bruder, Schwester, Schwiegervater, Schwiegermutter;
-im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
-1. * ein Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager
-oder Schwägerin, Onkel, Tante, Neffe, Nichte, Stiefsohn, Stieftochter, Schwiegersohn, Schwiegertochter,
+b) * im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
+1. * ein Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager oder
+Schwägerin, Onkel, Tante, Neffe, Nichte, Stiefsohn, Stieftochter,
+Schwiegersohn, Schwiegertochter,
 2.
 ein halber Tag: Vetter oder Base im 1. Grad, Pate, Patin, Patenkind;
-bei Verehelichung zivilisch/eingetragende Partnerschaft:
-1. * sechs Arbeitstage welche in den folgenden zwölf Monaten nach
-der eigenen Heirat/eingetragenden Partnerschaft zu beziehen
-sind,
-2. * ein Arbeitstag: bei zivilischer Hochzeit/eingetragener Partnerschaft bis zum zweiten Grad inklusive, unter der Bedingung,
-dass die Feier an einem Arbeitstag stattfindet;
-Umzug der Hauptwohnung im Maximum einmal pro Jahr: einen
+c) * bei zivilischer Heirat:
+1. * sechs Arbeitstage, welche in den folgenden zwölf Monaten nach
+der eigenen zivilischen Heirat zu beziehen sind,
+2. * ein Arbeitstag: bei zivilischer Heirat bis zum zweiten Grad inklusive, unter der Bedingung, dass die Feier an einem Arbeitstag
+stattfindet;
+cbis) * Adoption des Kindes des Ehegatten oder Partners: ein Tag;
+d) * Umzug der Hauptwohnung im Maximum einmal pro Jahr: einen
 Arbeitstag;
-bei Ausnahmen (namentlich Ereignis ins Ausland) entscheidet der Departementchef.
+e) * bei Ausnahmen (namentlich Ereignis ins Ausland) entscheidet der Departementchef.
+2
 
 …*
 
@@ -1152,8 +1137,7 @@ Ereignis auf einen geplanten Arbeitstag fällt. *
 4
 
 Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie
-verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher Paare. Als Konkubinatspartner gelten Paare, welche im gleichen
-Haushalt leben. *
+verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher Paare. Als Konkubinatspartner gelten Paare, welche im gleichen Haushalt leben. *
 5
 
 21
@@ -1161,10 +1145,9 @@ Haushalt leben. *
 172.410
 Art. 37a * Urlaub für die Betreuung von Angehörigen *
 Bei Krankheit oder Unfall eines Familienangehörigen, oder Partners, hat
-der Dienstchef, die Kompetenz um einen Urlaub von maximal fünf Arbeitstagen für den einen und gleichen Fall von Krankheit oder Unfall zu bewilligen. Diese Anzahl Tage wird je nach Bedarf und Art der Krankheit oder des
-Unfalls festgelegt. Einem Angestellten können jedoch maximal zehn Tage
-pro Jahr gewährt werden, wenn im gleichen Jahr mehrere Krankheiten oder
-Unfälle eines oder mehrerer Angehöriger auftreten sollten. *
+der Dienstchef, die Kompetenz um einen Urlaub von maximal fünf Arbeitstagen für den einen und gleichen Fall von Krankheit oder Unfall zu bewilligen.
+Diese Anzahl Tage wird je nach Bedarf und Art der Krankheit oder des Unfalls festgelegt. Einem Angestellten können jedoch maximal zehn Tage pro
+Jahr gewährt werden, wenn im gleichen Jahr mehrere Krankheiten oder Unfälle eines oder mehrerer Angehöriger auftreten sollten. *
 1
 
 2
@@ -1173,9 +1156,8 @@ Unfälle eines oder mehrerer Angehöriger auftreten sollten. *
 
 Art. 37b * Urlaub für die Betreuung eines Kindes, das aufgrund einer
 Krankheit oder eines Unfalls schwer beeinträchtigt ist
-Hat der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung im
-Sinne von Artikel 16n bis 16s EOG, weil sein Kind wegen Krankheit oder
-Unfall gesundheitlich schwer beeinträchtigt ist, so hat er Anspruch auf einen
+Hat der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung im Sinne von Artikel 16n bis 16s EOG, weil sein Kind wegen Krankheit oder Unfall
+gesundheitlich schwer beeinträchtigt ist, so hat er Anspruch auf einen
 Betreuungsurlaub von höchstens vierzehn Wochen.
 1
 
@@ -1196,8 +1178,10 @@ Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher
 weiterhin den vollen Lohn auszahlt.
 5
 
-Stellt die Ausgleichskasse fest, dass der Arbeitnehmer die Voraussetzungen für die Gewährung von Betreuungsgeld im Sinne der Artikel 16n bis
-16s EOG nicht erfüllt, so gilt der Urlaub, den er genommen hätte, als unbezahlter Urlaub oder als Kompensation von seinem Stundenguthaben, Ferienbezug und/oder Treueurlaub.
+Stellt die Ausgleichskasse fest, dass der Arbeitnehmer die Voraussetzungen für die Gewährung von Betreuungsgeld im Sinne der Artikel 16n bis 16s
+EOG nicht erfüllt, so gilt der Urlaub, den er genommen hätte, als unbezahlter
+Urlaub oder als Kompensation von seinem Stundenguthaben, Ferienbezug
+und/oder Treueurlaub.
 6
 
 7
@@ -1208,13 +1192,14 @@ Es gelten die Artikel 16n bis 16s EOG.
 
 172.410
 Art. 37c * Beerdigung eines Mitarbeiters oder eines engen Familienmitglieds eines Mitarbeiters
-Bei der Beerdigung eines Mitarbeiters oder eines engen Familienangehörigen eines Mitarbeiters entscheidet der Dienstchef welche Mitarbeiter teilnehmen dürfen. In diesem Fall können die tatsächliche Dauer der Beerdigung und die Reisezeit unabhängig vom Zeitpunkt der Abdankungsfeier
-verbucht werden, höchstens jedoch bis zur normalen Arbeitszeit (8 Std. 24
-Min.).
+Bei der Beerdigung eines Mitarbeiters oder eines engen Familienangehörigen eines Mitarbeiters entscheidet der Dienstchef welche Mitarbeiter teilnehmen dürfen. In diesem Fall können die tatsächliche Dauer der Beerdigung
+und die Reisezeit unabhängig vom Zeitpunkt der Abdankungsfeier verbucht
+werden, höchstens jedoch bis zur normalen Arbeitszeit (8 Std. 24 Min.).
 1
 
 Entscheidet sich ein Mitarbeiter aus freiem Willen an der Abdankungsfeier
-eines Mitarbeiters teilzunehmen, wird die damit verbundene Zeit von seinem Arbeitszeitkonto abgezogen.
+eines Mitarbeiters teilzunehmen, wird die damit verbundene Zeit von seinem
+Arbeitszeitkonto abgezogen.
 2
 
 Art. 38
@@ -1222,7 +1207,8 @@ Art. 38
 Öffentliches Amt
 
 Der Angestellte, der ein öffentliches Amt bekleidet, hat Anspruch auf
-Sonderurlaub von höchstens zehn Tagen pro Jahr (prorata temporis), sofern er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen
+Sonderurlaub von höchstens zehn Tagen pro Jahr (prorata temporis), sofern
+er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen
 kann. *
 1
 
@@ -1240,24 +1226,24 @@ Ist der Anspruch von zehn Tagen erschöpft, so werden allfällige zusätzliche A
 Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches Arbeitsvolumen erfordert, wird eine angemessene Herabsetzung des Beschäftigungsgrades mit einer entsprechenden Kürzung der Besoldung vorgenommen. *
 5
 
-Der Staatsrat regelt die Einzelheiten zur Anwendung der vorstehenden
-Bestimmungen in Richtlinien. *
+Der Staatsrat regelt die Einzelheiten zur Anwendung der vorstehenden Bestimmungen in Richtlinien. *
 6
 
 Art. 38a * Personalverbände
-Von dem Moment an, wo ein Angestellter als Vertreter des Staatspersonals an einer vom Staat Wallis geschaffenen Kommission, Arbeitsgruppe
-oder an einem Vorstand teilnimmt, werden die geleisteten Arbeitsstunden
-als Arbeitszeit angerechnet. *
+Von dem Moment an, wo ein Angestellter als Vertreter des Staatspersonals
+an einer vom Staat Wallis geschaffenen Kommission, Arbeitsgruppe oder an
+einem Vorstand teilnimmt, werden die geleisteten Arbeitsstunden als
+Arbeitszeit angerechnet. *
 1
 
-23
-
-172.410
 Der Staatsrat gewährt den Präsidenten von Personalverbänden und ihren
 Stellvertretern bezahlte Urlaube bis zu maximal fünf Tagen pro Jahr, und
 den anderen Vorstandsmitglieder der Personalverbände, welche dem Verband angeschlossen sind, bis zu maximal drei Tagen.
 2
 
+23
+
+172.410
 Die Arbeitsstunden, welche von den Delegierten geleistet werden, die an
 gewerkschaftlichen Versammlungen teilnehmen, werden als Arbeitszeit
 angerechnet.
@@ -1300,35 +1286,36 @@ c)
 
 Beteiligung an einem Ausbildungskurs auf kantonaler oder nationaler
 Ebene;
-Durchführung einer Inspektion des Materials und der Einrichtungen
-für den Feuerschutz, die vom Staat angeordnet wurde;
+Durchführung einer Inspektion des Materials und der Einrichtungen für
+den Feuerschutz, die vom Staat angeordnet wurde;
 Beteiligung an einem kommunalen Feuerwehrkurs, der durch die
 Wohnsitzgemeinde des Betroffenen organisiert wird.
 
-Der Angestellte, der im Rahmen der unter Absatz 1 zitierten Aktivitäten
-entlöhnt wird, kann keinen Sonderurlaub beziehen.
+Der Angestellte, der im Rahmen der unter Absatz 1 zitierten Aktivitäten entlöhnt wird, kann keinen Sonderurlaub beziehen.
 2
 
-Für andere Aktivitäten und die Beteiligung an einer örtlichen Feuerwehrkommission muss ein Urlaub auf Kosten der Ferien beantragt werden, wobei den Anforderungen der Dienststelle Rechnung getragen werden muss.
+Für andere Aktivitäten und die Beteiligung an einer örtlichen Feuerwehrkommission muss ein Urlaub auf Kosten der Ferien beantragt werden, wobei
+den Anforderungen der Dienststelle Rechnung getragen werden muss.
 3
 
-24
-
-172.410
 Art. 41
 1
+
+24
 
 Unbezahlte Urlaube
 
 Der Staatsrat unterstützt die Gewährung von unbezahlten Urlauben. *
 
+172.410
 Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die
-Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder Vaterschaftsurlaub einen unbezahlten Urlaub (pro rata temporis) zu beziehen.
-Für diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeberund Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im
-Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten
-Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird die
-Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern sie
-ihre Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit dem Dienstchef festgelegt. *
+Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder Elternschaftsurlaub einen unbezahlten Urlaub (pro rata temporis) zu beziehen. Für
+diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und
+Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub
+nach einem Schwangerschaftsurlaub oder einer Adoption wird die Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern sie ihre Tätigkeit
+nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder
+aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit
+dem Dienstchef festgelegt. *
 2
 
 Der Dienstchef kann einem Angestellten auf begründetes Gesuch hin und
@@ -1337,13 +1324,13 @@ sechs Monaten gewähren (prorata temporis), sofern dadurch die Tätigkeit
 der Dienststelle nicht merklich beeinträchtigt wird. Länger dauernde unbezahlte Urlaube fallen in die Entscheidkompetenz des Departementsvorstehers. *
 3
 
-Für den Antragssteller sind die Artikel 2 fortfolgende des Gesetzes betref fend die Besoldung der Angestellten des Staates Wallis während des unbezahlten Urlaubs nicht anwendbar. Nicht anwendbar sind ausserdem während diesem Zeitraum die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger. *
+Für den Antragssteller sind die Artikel 2 fortfolgende des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis während des unbezahlten Urlaubs nicht anwendbar. Nicht anwendbar sind ausserdem während diesem Zeitraum die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger. *
 4
 
 Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, ev. Berufsvorsorgeversicherung, usw.). *
 5
 
-Art. 41a * Elternurlaub
+Art. 41a * Unbezahlter Elternurlaub *
 Die Angestellten, Eltern von Kindern zwischen 0 und 12 Jahren haben
 einen Anspruch auf einen unbezahlten Elternurlaub von maximal zehn Tagen pro Jahr (prorata temporis).
 1
@@ -1360,7 +1347,8 @@ Art. 42 *
 Anerkennung der Diensttreue und Pensionierung
 
 Die Anerkennung der Diensttreue der aktiven Mitarbeiter und derjenigen
-Mitarbeiter, welche in den Ruhestand treten, wird in einer Sonderverordnung behandelt. *
+Mitarbeiter, welche in den Ruhestand treten, wird in einer Sonderverordnung
+behandelt. *
 1
 
 2
@@ -1423,30 +1411,24 @@ Art. 42e * Verzicht auf eine Stelle mit Wiederaufnahme einer untergeordneten Ste
 Im Rahmen der beruflichen Mobilität hat der Angestellte die Möglichkeit,
 frühestens ab Beginn des flexiblen Rentenalters, beziehungsweise 2 Jahre
 vorher für das Personal der Strafanstalten und der Kantonspolizei, seine
-Stelle zugunsten einer tiefer eingestuften Stelle in der entsprechenden
-Lohnklasse aufzugeben, sofern eine Stelle frei ist und die Anforderungen
-an die Stelle erfüllt werden.
+Stelle zugunsten einer tiefer eingestuften Stelle in der entsprechenden Lohnklasse aufzugeben, sofern eine Stelle frei ist und die Anforderungen an die
+Stelle erfüllt werden.
 1
 
 Diese Massnahme betrifft die Funktionen, welche in den Lohnklassen 1A
 bis 10 eingestuft sind.
 2
 
-Die durch diese Massnahme betroffenen Kaderfunktionen der Kantonspolizei sind in Artikel 28 der Verordnung zum Gesetz über die Kantonspolizei
-erwähnt.
+Die durch diese Massnahme betroffenen Kaderfunktionen der Kantonspolizei sind in Artikel 28 der Verordnung zum Gesetz über die Kantonspolizei erwähnt.
 3
 
-Der Staat übernimmt die Bezahlung der ordentlichen Beiträge an die
-berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), die sich aus
-der Änderung der Lohnklasse ergeben und es ermöglichen, das versicherte
-Gehalt auf dem früheren Stand beizubehalten.
+Der Staat übernimmt die Bezahlung der ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), die sich aus der
+Änderung der Lohnklasse ergeben und es ermöglichen, das versicherte Gehalt auf dem früheren Stand beizubehalten.
 4
 
 Diese Beitragsübernahme gemäss Absatz 4 gilt für eine Dauer von höchstens 3 aufeinander folgenden Jahren und höchstens bis zum ordentlichen
-AHV-Alter, frühestens ab Beginn des flexiblen Rentenalters, beziehungsweise 2 Jahre vorher für das Personal der Strafanstalten und der Kantonspolizei. Falls der Angestellte nach diesen 3 Jahren weiterhin erwerbstätig
-bleibt oder über das ordentliche AHV-Alter erwerbstätig bleibt, findet die
-Massnahme keine Anwendung mehr und es treten sämtliche mit der neuen
-Stelle verbundenen Bedingungen in Kraft.
+AHV-Alter, frühestens ab Beginn des flexiblen Rentenalters, beziehungsweise 2 Jahre vorher für das Personal der Strafanstalten und der Kantonspolizei. Falls der Angestellte nach diesen 3 Jahren weiterhin erwerbstätig bleibt
+oder über das ordentliche AHV-Alter erwerbstätig bleibt, findet die Massnahme keine Anwendung mehr und es treten sämtliche mit der neuen Stelle verbundenen Bedingungen in Kraft.
 5
 
 Diese Massnahme kann mit den in Artikel 26 dieser Verordnung vorgesehenen Massnahmen kombiniert werden.
@@ -1477,8 +1459,9 @@ Die Besoldungsentwicklung nach Inkrafttreten der vorliegenden Verordnung unterli
 
 Die Empfänger einer Leistungsprämie vor Inkrafttreten der vorliegenden
 Verordnung bleiben den alten Bestimmungen über die Erfahrungsanteile
-und die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für das Beurteilungsverfahren und die Berechnungsgrundlagen gelten die neuen Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit,
-auf diese Elemente einen Koeffizienten zwischen 0.6 und 1.4 anzuwenden.
+und die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für das Beurteilungsverfahren und die Berechnungsgrundlagen gelten
+die neuen Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit, auf
+diese Elemente einen Koeffizienten zwischen 0.6 und 1.4 anzuwenden.
 3
 
 4
@@ -1526,23 +1509,34 @@ Kraft treten.
 28
 
 172.410
+Art. T1-1 * Übergangsbestimmung der Änderung vom 30.11.2022
+Für Personal, das vor weniger als einem Jahr neu angestellt, befördert
+oder neu eingestuft wurde und das gemäss seinem individuellen Entscheid
+einer vorgesehenen Warteklasse unterliegt, wird die Warteklasse von Amtes
+wegen aufgehoben und ab dem 1. Januar 2023 die normale Funktionsklasse
+angewendet.
+1
+
+In Funktionsketten, die eine Warteklasse und einen automatischen Übergang in die normale Funktionsklasse nach frühestens einem Jahr vorsehen,
+wird die Warteklasse ab dem 1. Januar 2023 aufgehoben.
+2
+
+29
+
+172.410
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-10.07.1997
-
-Inkrafttreten
-01.01.1998
-
-Element
-Erlass
+Beschluss Inkrafttreten Element
 
 Änderung
+
+10.07.1997 01.01.1998
+
+Erlass
+
 Erstfassung
 
-09.07.1999
-
-01.01.2000
+09.07.1999 01.01.2000
 
 Art. 27 Abs. 2
 
@@ -1594,55 +1588,6 @@ geändert
 06.09.2006
 06.09.2006
 06.09.2006
-06.09.2006
-
-13.10.2000
-13.10.2000
-13.10.2000
-13.10.2000
-13.10.2000
-13.10.2000
-13.10.2000
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-24.08.2001
-01.01.2005
-01.01.2005
-01.01.2004
-01.01.2004
-01.01.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.07.2005
-01.08.2005
-01.01.2005
-01.01.2005
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
 
 Art. 38 Abs. 1
 Art. 38 Abs. 2
@@ -1690,7 +1635,6 @@ Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, d)
 Art. 12 Abs. 1, e)
-Art. 12 Abs. 2
 
 geändert
 geändert
@@ -1738,13 +1682,62 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
 
-Quelle Publikation
-RO/AGS 1997 f 166 | d
-166
-RO/AGS 1999 f 145 | d
-145
+30
+
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+24.08.2001
+01.01.2005
+01.01.2005
+01.01.2004
+01.01.2004
+01.01.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.08.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+Quelle
+Publikation
+RO/AGS 1997 f
+166 | d 166
+RO/AGS 1999 f
+145 | d 145
 BO/Abl. 41/2000
 BO/Abl. 41/2000
 BO/Abl. 41/2000
@@ -1791,12 +1784,9 @@ BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
-BO/Abl. 49/2006
-
-29
 
 172.410
-Beschluss
+Beschluss Inkrafttreten Element
 06.09.2006
 06.09.2006
 06.09.2006
@@ -1804,28 +1794,10 @@ Beschluss
 06.09.2006
 06.09.2006
 06.09.2006
-
-Inkrafttreten
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-
 06.09.2006
-
-01.01.2008
-
 06.09.2006
-
-01.01.2008
-
 06.09.2006
-
-01.01.2008
-
+06.09.2006
 06.09.2006
 06.09.2006
 06.09.2006
@@ -1868,7 +1840,19 @@ Inkrafttreten
 22.12.2010
 22.12.2010
 22.12.2010
+22.12.2010
 
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1911,24 +1895,19 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2011
 
-30
-
-Element
+Art. 12 Abs. 2
 Art. 13
 Art. 14
 Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 15a
 Art. 16 Abs. 1
-Art. 16 Abs. 1,
-Tabelle, "A+"
-Art. 16 Abs. 1,
-Tabelle, "A"
-Art. 16 Abs. 1,
-Tabelle, "B"
-Art. 16 Abs. 1,
-Tabelle, "C"
+Art. 16 Abs. 1, Tabelle, "A+"
+Art. 16 Abs. 1, Tabelle, "A"
+Art. 16 Abs. 1, Tabelle, "B"
+Art. 16 Abs. 1, Tabelle, "C"
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 16 Abs. 6
@@ -1971,131 +1950,130 @@ Art. 29 Abs. 2
 Art. 29 Abs. 2, a)
 Art. 29 Abs. 2, b)
 Art. 29 Abs. 3
+Art. 29 Abs. 3, a)
 
 Änderung
-totalrevidiert
+
+Quelle
+Publikation
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-umbenannt
-
-Quelle Publikation
 BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-
-umbenannt
-
-BO/Abl. 49/2006
-
-umbenannt
-
-BO/Abl. 49/2006
-
-umbenannt
-
-BO/Abl. 49/2006
-
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 totalrevidiert
-geändert
-geändert
-geändert
-wieder in Kraft
-wieder in Kraft
+BO/Abl. 49/2006
 aufgehoben
-geändert
-geändert
-geändert
-geändert
+BO/Abl. 49/2006
 eingefügt
-geändert
-geändert
-geändert
+BO/Abl. 49/2006
 eingefügt
+BO/Abl. 49/2006
 eingefügt
+BO/Abl. 49/2006
 geändert
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
 geändert
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
 eingefügt
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
 eingefügt
+BO/Abl. 49/2006
+totalrevidiert
+BO/Abl. 49/2006
 geändert
+BO/Abl. 49/2006
 geändert
+BO/Abl. 49/2006
 geändert
+BO/Abl. 49/2006
+wieder in Kraft BO/Abl. 49/2006
+wieder in Kraft BO/Abl. 49/2006
+aufgehoben
+BO/Abl. 49/2006
+geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
 eingefügt
+BO/Abl. 6/2007
 geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+BO/Abl. 6/2007
 eingefügt
-eingefügt
+BO/Abl. 6/2007
 geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+eingefügt
+BO/Abl. 6/2007
+eingefügt
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+geändert
+BO/Abl. 6/2007
+eingefügt
+BO/Abl. 6/2007
+geändert
+BO/Abl. 17/2008
+eingefügt
+BO/Abl. 17/2008
+geändert
+BO/Abl. 26/2008
+geändert
+BO/Abl. 26/2008
+geändert
+BO/Abl. 26/2008
+geändert
+BO/Abl. 52/2010
+geändert
+BO/Abl. 52/2010
+geändert
+BO/Abl. 52/2010
+eingefügt
+BO/Abl. 52/2010
+eingefügt
+BO/Abl. 52/2010
+geändert
+BO/Abl. 52/2010
+eingefügt
+BO/Abl. 52/2010
 
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 17/2008
-BO/Abl. 17/2008
-BO/Abl. 26/2008
-BO/Abl. 26/2008
-BO/Abl. 26/2008
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
+31
 
 172.410
-Beschluss
+Beschluss Inkrafttreten Element
+
+Änderung
+
 22.12.2010
 22.12.2010
 22.12.2010
 22.12.2010
-22.12.2010
-22.06.2011
 22.06.2011
 22.06.2011
 22.06.2011
@@ -2147,13 +2125,67 @@ Beschluss
 22.06.2011
 22.06.2011
 
-Inkrafttreten
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+32
+
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -2205,8 +2237,6 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 
-Element
-Art. 29 Abs. 3, a)
 Art. 29 Abs. 3, b)
 Art. 29 Abs. 4
 Art. 29 Abs. 5
@@ -2261,68 +2291,9 @@ Art. 25d
 Art. 25e
 Art. 25f
 Art. 26 Abs. 1
-Art. 26 Abs. 2
 
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 52/2010
+Quelle
+Publikation
 BO/Abl. 52/2010
 BO/Abl. 52/2010
 BO/Abl. 52/2010
@@ -2377,12 +2348,13 @@ BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
-BO/Abl. 26/2011
-
-31
 
 172.410
-Beschluss
+Beschluss Inkrafttreten Element
+
+Änderung
+
+22.06.2011
 22.06.2011
 22.06.2011
 22.06.2011
@@ -2409,7 +2381,111 @@ Beschluss
 22.06.2011
 22.06.2011
 
-Inkrafttreten
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Quelle
+Publikation
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+eingefügt
+
+BO/Abl. 26/2011
+
+eingefügt
+
+BO/Abl. 26/2011
+
+eingefügt
+
+BO/Abl. 26/2011
+
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -2436,18 +2512,14 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 
-22.06.2011
-
-01.01.2012
-
-22.06.2011
-
-01.01.2012
+22.06.2011 01.01.2012
+22.06.2011 01.01.2012
+22.06.2011 01.01.2012
 
 22.06.2011
-
-01.01.2012
-
+22.06.2011
+22.06.2011
+22.06.2011
 22.06.2011
 22.06.2011
 22.06.2011
@@ -2475,10 +2547,12 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
 
-32
-
-Element
+Art. 26 Abs. 2
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 28 Abs. 3
@@ -2503,25 +2577,18 @@ Art. 35 Abs. 2, b)
 Art. 35 Abs. 2, d)
 Titel 7
 Art. 36 Abs. 1
-Art. 36 Abs. 1,
-Tabelle, "bis zum
-44. Altersjahr"
-Art. 36 Abs. 1,
-Tabelle, "vom 45.
-bis zum 49.
-Altersjahr"
-Art. 36 Abs. 1,
-Tabelle, "ab dem
-50. Altersjahr"
-Art. 36 Abs. 1,
-Tabelle, "ab dem
-57. Altersjahr
-beziehungsweise
-ab dem 55
-Altersjahr für das
-Personal der
-Strafanstalten und
-der Kantonspolizei"
+Art. 36 Abs. 1, Tabelle, "bis
+zum 44. Altersjahr"
+Art. 36 Abs. 1, Tabelle, "vom
+45. bis zum 49. Altersjahr"
+Art. 36 Abs. 1, Tabelle, "ab
+dem 50. Altersjahr"
+Art. 36 Abs. 1, Tabelle, "ab
+dem 57. Altersjahr
+beziehungsweise ab dem 55
+Altersjahr für das Personal der
+Strafanstalten und der
+Kantonspolizei"
 Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 36 Abs. 5
@@ -2535,209 +2602,39 @@ Art. 37 Abs. 2
 Art. 37 Abs. 4
 Art. 37 Abs. 5
 Art. 37a Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-
-eingefügt
-
-BO/Abl. 26/2011
-
-eingefügt
-
-BO/Abl. 26/2011
-
-eingefügt
-
-BO/Abl. 26/2011
-
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-
-172.410
-Beschluss
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-
-Inkrafttreten
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.09.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.09.2020
-01.01.2020
-
-Element
 Art. 37a Abs. 2
 Art. 38 Abs. 1
 Art. 38 Abs. 5
 Art. 38a
+
+33
+
+172.410
+Beschluss Inkrafttreten Element
+
+Änderung
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+18.12.2019
+
 Art. 39 Abs. 1
 Art. 39 Abs. 1, a)
 Art. 39 Abs. 1, b)
@@ -2758,291 +2655,594 @@ Art. 42a
 Art. 42b
 Art. 42c
 Art. 4 Abs. 1
+
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+18.12.2019 01.01.2020
+
 Art. 8 Abs. 7
+
+geändert
+
+18.12.2019 01.01.2020
+
 Art. 17 Abs. 1
+
+geändert
+
+18.12.2019 01.01.2020
+
 Art. 25b Abs. 2
+
+geändert
+
+18.12.2019 01.01.2020
+
 Art. 26
-Art. 26 Abs. 1
-Art. 26 Abs. 2bis
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 26b
-Art. 27 Abs. 2
-Art. 29 Abs. 5
-Art. 29b Abs. 5
-Art. 31 Abs. 1
-Art. 32 Abs. 1
-Art. 32a Abs. 1
-Art. 35
-Art. 36 Abs. 1,
-Tabelle, "ab dem
-57. Altersjahr
-beziehungsweise
-ab dem 55
-Altersjahr für das
-Personal der
-Strafanstalten und
-der Kantonspolizei"
-Art. 36b Abs. 2
-Art. 41 Abs. 2
-Art. 41 Abs. 4
-Art. 41a Abs. 2
-Art. 42e
-Art. 42d
 
-Änderung
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 Titel geändert
+
+18.12.2019 01.01.2020
+
+Art. 26 Abs. 1
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 26 Abs. 2bis
+
 eingefügt
+
+18.12.2019 01.01.2020
+
+Art. 26 Abs. 3
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 26 Abs. 4
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 26 Abs. 5
+
 eingefügt
+
+18.12.2019 01.09.2020
+
+Art. 26b
+
 eingefügt
+
+18.12.2019 01.01.2020
+
+Art. 27 Abs. 2
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 29 Abs. 5
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 29b Abs. 5
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 31 Abs. 1
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 32 Abs. 1
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 32a Abs. 1
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 35
+
 aufgehoben
-umbenannt
-
-Quelle Publikation
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-
-33
-
-172.410
-Beschluss
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-
-Inkrafttreten
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-23.12.2020
-23.12.2020
-
-01.01.2021
-01.01.2021
-
-23.12.2020
-23.12.2020
-
-01.01.2021
-01.01.2021
-
-23.12.2020
-
-01.01.2021
-
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.07.2021
-01.01.2021
 
 34
 
-Element
-Art. 25f Abs. 1
-Art. 25f Abs. 2
-Art. 25f Abs. 3
-Art. 36a Abs. 6
-Art. 37 Abs. 1, a),
-1.
-Art. 37 Abs. 1, b)
-Art. 37 Abs. 1, b),
-1.
-Art. 37 Abs. 1, c)
-Art. 37 Abs. 1, c),
-1.
-Art. 37 Abs. 1, c),
-2.
-Art. 37 Abs. 1, d)
-Art. 37 Abs. 1, e)
-Art. 37 Abs. 2
-Art. 37a
-Art. 37a Abs. 1
-Art. 37a Abs. 2
-Art. 37b
-Art. 37c
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2020
+
+Quelle
+Publikation
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+
+172.410
+Beschluss Inkrafttreten Element
 
 Änderung
+
+18.12.2019 01.01.2020
+
+umbenannt
+
+18.12.2019 01.01.2020
+
+Art. 36 Abs. 1, Tabelle, "ab
+dem 57. Altersjahr
+beziehungsweise ab dem 55
+Altersjahr für das Personal der
+Strafanstalten und der
+Kantonspolizei"
+Art. 36b Abs. 2
+
+18.12.2019 01.01.2020
+
+Art. 41 Abs. 2
+
 geändert
+
+18.12.2019 01.01.2020
+
+Art. 41 Abs. 4
+
+geändert
+
+18.12.2019 01.01.2020
+
+Art. 41a Abs. 2
+
+geändert
+
+18.12.2019 01.09.2020
+
+Art. 42e
+
 eingefügt
+
+18.12.2019 01.01.2020
+
+Art. 42d
+
 eingefügt
+
+23.12.2020 01.01.2021
+
+Art. 25f Abs. 1
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 25f Abs. 2
+
 eingefügt
-geändert
 
-Quelle Publikation
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
+23.12.2020 01.01.2021
 
-geändert
-geändert
+Art. 25f Abs. 3
 
-RO/AGS 2020-129
-RO/AGS 2020-129
-
-geändert
-geändert
-
-RO/AGS 2020-129
-RO/AGS 2020-129
-
-geändert
-
-RO/AGS 2020-129
-
-geändert
 eingefügt
+
+23.12.2020 01.01.2021
+
+Art. 36a Abs. 6
+
+eingefügt
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, a), 1.
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, b)
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, b), 1.
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, c)
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, c), 1.
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, c), 2.
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, d)
+
+geändert
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 1, e)
+
+eingefügt
+
+23.12.2020 01.01.2021
+
+Art. 37 Abs. 2
+
 aufgehoben
+
+23.12.2020 01.01.2021
+
+Art. 37a
+
 Titel geändert
+
+23.12.2020 01.01.2021
+
+Art. 37a Abs. 1
+
 geändert
+
+23.12.2020 01.01.2021
+
+Art. 37a Abs. 2
+
 aufgehoben
-eingefügt
+
+23.12.2020 01.07.2021
+
+Art. 37b
+
 eingefügt
 
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
+23.12.2020 01.01.2021
+
+Art. 37c
+
+eingefügt
+
+geändert
+
+Quelle
+Publikation
+RO/AGS 2020011
+
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+
+35
+
+172.410
+Beschluss Inkrafttreten Element
+
+Änderung
+
+30.11.2022 01.01.2023
+
+Art. 5a
+
+30.11.2022 01.01.2023
+
+Art. 25 Abs. 1
+
+30.11.2022 01.01.2023
+
+Art. 25e
+
+Titel geändert
+
+30.11.2022 01.01.2023
+
+Art. 25e Abs. 3
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 25e Abs. 5
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 25e Abs. 6
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 25e Abs. 7
+
+eingefügt
+
+30.11.2022 01.01.2023
+
+Art. 25e Abs. 8
+
+eingefügt
+
+30.11.2022 01.01.2023
+
+Art. 25f
+
+Titel geändert
+
+30.11.2022 01.01.2023
+
+Art. 25f Abs. 1
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 36a Abs. 6, c)
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 36a Abs. 6, c )
+
+eingefügt
+
+30.11.2022 01.01.2023
+
+Art. 37 Abs. 1, c)
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 37 Abs. 1, c), 1.
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 37 Abs. 1, c), 2.
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 37 Abs. 1, cbis)
+
+eingefügt
+
+30.11.2022 01.01.2023
+
+Art. 41 Abs. 2
+
+geändert
+
+30.11.2022 01.01.2023
+
+Art. 41a
+
+Titel geändert
+
+30.11.2022 01.01.2023
+
+Art. T1-1
+
+eingefügt
+
+36
+
+aufgehoben
+eingefügt
+
+bis
+
+bis
+
+Quelle
+Publikation
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
 
 172.410
 
 Änderungstabelle - Nach Artikel
 Element
+
+Beschluss Inkrafttreten Änderung
+
 Erlass
 
-Beschluss
-10.07.1997
+10.07.1997 01.01.1998
 
-Inkrafttreten
-01.01.1998
-
-Änderung
 Erstfassung
 
 Erlasstitel
 Art. 1 Abs. 1
 Art. 4
 Art. 4 Abs. 1
+
+22.06.2011
+22.06.2011
+22.06.2011
+18.12.2019
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2020
+
+geändert
+geändert
+Titel geändert
+geändert
+
 Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 4 Abs. 4
 Art. 5 Abs. 1
 Art. 5a
 Art. 5a
+Art. 5a
+
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+22.06.2011
+30.11.2022
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.01.2007
+01.07.2011
+01.01.2023
+
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+aufgehoben
+
 Art. 6 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2, b)
@@ -3067,6 +3267,82 @@ Art. 8 Abs. 6
 Art. 8 Abs. 7
 Art. 8 Abs. 7
 Art. 8 Abs. 7
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+22.06.2011
+18.12.2019
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
 Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 11
@@ -3077,219 +3353,102 @@ Art. 12 Abs. 1, a)
 Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, d)
+
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Quelle
+Publikation
+RO/AGS 1997 f
+166 | d 166
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+RO/AGS 2022090
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+
+37
+
+172.410
+Element
+
+Beschluss Inkrafttreten Änderung
+
 Art. 12 Abs. 1, e)
 Art. 12 Abs. 2
 Art. 13
 Art. 14
 Art. 15 Abs. 1
-
-22.06.2011
-22.06.2011
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-22.06.2011
-06.09.2006
-06.09.2006
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-06.09.2006
-22.06.2011
-06.09.2006
-22.06.2011
-06.09.2006
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-06.09.2006
-22.06.2011
-06.09.2006
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-06.09.2006
-22.06.2011
-18.12.2019
-06.09.2006
-22.06.2011
-06.09.2006
-22.06.2011
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-22.06.2011
-
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2007
-01.01.2007
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2020
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.07.2011
-
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-
-Quelle Publikation
-RO/AGS 1997 f 166 | d
-166
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-
-35
-
-172.410
-Element
 Art. 15 Abs. 1, c)
 Art. 15 Abs. 2
 Art. 15 Abs. 3
@@ -3298,19 +3457,62 @@ Art. 15a
 Art. 15a Abs. 1
 Art. 15a Abs. 2
 Art. 16 Abs. 1
-Art. 16 Abs. 1,
-Tabelle, "A+"
-Art. 16 Abs. 1,
-Tabelle, "A"
-Art. 16 Abs. 1,
-Tabelle, "B"
-Art. 16 Abs. 1,
-Tabelle, "C"
+Art. 16 Abs. 1, Tabelle, "A+"
+Art. 16 Abs. 1, Tabelle, "A"
+Art. 16 Abs. 1, Tabelle, "B"
+Art. 16 Abs. 1, Tabelle, "C"
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 16 Abs. 6
 Art. 17 Abs. 1
 Art. 17 Abs. 1
+
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+18.12.2019
+
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2007
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2020
+
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 18 Abs. 1
@@ -3330,6 +3532,50 @@ Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 24 Abs. 5
 Art. 24 Abs. 6
+Art. 25 Abs. 1bis
+
+06.09.2006
+06.09.2006
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+21.01.2004
+06.09.2006
+22.06.2011
+21.01.2004
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+30.11.2022
+
+01.01.2008
+01.01.2008
+01.07.2011
+01.07.2011
+01.01.2008
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2008
+01.01.2004
+01.01.2008
+01.07.2011
+01.01.2004
+01.01.2008
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2023
+
 Art. 25 Abs. 3
 Art. 25 Abs. 3
 Art. 25 Abs. 5
@@ -3340,107 +3586,7 @@ Art. 25 Abs. 7
 Art. 25 Abs. 7
 Art. 25a
 Art. 25a Abs. 2
-Art. 25b
-Art. 25b
-Art. 25b Abs. 2
-Art. 25c
-Art. 25d
-Art. 25e
 
-36
-
-Beschluss
-22.06.2011
-06.09.2006
-06.09.2006
-22.06.2011
-06.09.2006
-22.06.2011
-22.06.2011
-06.09.2006
-06.09.2006
-
-Inkrafttreten
-01.07.2011
-01.01.2007
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.07.2011
-01.01.2008
-01.01.2008
-
-Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-umbenannt
-
-Quelle Publikation
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 49/2006
-BO/Abl. 49/2006
-
-06.09.2006
-
-01.01.2008
-
-umbenannt
-
-BO/Abl. 49/2006
-
-06.09.2006
-
-01.01.2008
-
-umbenannt
-
-BO/Abl. 49/2006
-
-06.09.2006
-
-01.01.2008
-
-umbenannt
-
-BO/Abl. 49/2006
-
-06.09.2006
-06.09.2006
-06.09.2006
-06.09.2006
-18.12.2019
-06.09.2006
-06.09.2006
-22.06.2011
-22.06.2011
-06.09.2006
-06.09.2006
-22.06.2011
-06.09.2006
-22.06.2011
-06.09.2006
-21.01.2004
-06.09.2006
-22.06.2011
-21.01.2004
-06.09.2006
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
 29.06.2005
 22.06.2011
 29.06.2005
@@ -3451,37 +3597,7 @@ BO/Abl. 49/2006
 22.06.2011
 29.06.2005
 22.06.2011
-29.06.2005
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-22.06.2011
 
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2020
-01.01.2008
-01.01.2008
-01.07.2011
-01.07.2011
-01.01.2008
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2008
-01.01.2004
-01.01.2008
-01.07.2011
-01.01.2004
-01.01.2008
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
 01.07.2005
 01.07.2011
 01.07.2005
@@ -3492,161 +3608,263 @@ BO/Abl. 49/2006
 01.07.2011
 01.07.2005
 01.07.2011
-01.07.2005
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
 
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-wieder in Kraft
-geändert
-aufgehoben
-wieder in Kraft
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
+38
 
+Quelle
+Publikation
+aufgehoben
 BO/Abl. 49/2006
+aufgehoben
 BO/Abl. 49/2006
+totalrevidiert
 BO/Abl. 49/2006
+aufgehoben
 BO/Abl. 49/2006
-RO/AGS 2020-011
-BO/Abl. 49/2006
-BO/Abl. 49/2006
+geändert
 BO/Abl. 26/2011
+geändert
 BO/Abl. 26/2011
+eingefügt
 BO/Abl. 49/2006
+eingefügt
 BO/Abl. 49/2006
+geändert
 BO/Abl. 26/2011
+eingefügt
 BO/Abl. 49/2006
+geändert
 BO/Abl. 26/2011
+eingefügt
+BO/Abl. 26/2011
+geändert
 BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+umbenannt
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
+eingefügt
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
+geändert
+RO/AGS 2020011
+geändert
+BO/Abl. 49/2006
+eingefügt
+BO/Abl. 49/2006
+geändert
+BO/Abl. 26/2011
+geändert
+BO/Abl. 26/2011
+totalrevidiert
+BO/Abl. 49/2006
+geändert
+BO/Abl. 49/2006
+aufgehoben
+BO/Abl. 26/2011
+geändert
+BO/Abl. 49/2006
+geändert
+BO/Abl. 26/2011
+geändert
+BO/Abl. 49/2006
+aufgehoben
 BO/Abl. 5/2004
-BO/Abl. 49/2006
+wieder in Kraft BO/Abl. 49/2006
+geändert
 BO/Abl. 26/2011
+aufgehoben
 BO/Abl. 5/2004
-BO/Abl. 49/2006
+wieder in Kraft BO/Abl. 49/2006
+geändert
 BO/Abl. 26/2011
+geändert
 BO/Abl. 26/2011
+geändert
 BO/Abl. 26/2011
+eingefügt
 BO/Abl. 26/2011
+eingefügt
+RO/AGS 2022090
+geändert
 BO/Abl. 28/2005
+aufgehoben
 BO/Abl. 26/2011
+eingefügt
 BO/Abl. 28/2005
+eingefügt
 BO/Abl. 28/2005
+geändert
 BO/Abl. 17/2008
+geändert
 BO/Abl. 26/2011
+eingefügt
 BO/Abl. 17/2008
+geändert
 BO/Abl. 26/2011
+eingefügt
 BO/Abl. 28/2005
-BO/Abl. 26/2011
-BO/Abl. 28/2005
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
+geändert
 BO/Abl. 26/2011
 
 172.410
 Element
-Art. 25f
-Art. 25f Abs. 1
-Art. 25f Abs. 2
-Art. 25f Abs. 3
-Art. 26
-Art. 26 Abs. 1
-Art. 26 Abs. 1
-Art. 26 Abs. 2
-Art. 26 Abs. 2bis
-Art. 26 Abs. 3
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 26b
-Art. 27 Abs. 1
-Art. 27 Abs. 2
 
-Beschluss
-22.06.2011
-23.12.2020
-23.12.2020
-23.12.2020
-18.12.2019
-22.06.2011
-18.12.2019
-22.06.2011
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-18.12.2019
-22.06.2011
-09.07.1999
+Beschluss Inkrafttreten Änderung
 
-Inkrafttreten
-01.07.2011
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2020
-01.07.2011
-01.01.2020
-01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.09.2020
-01.07.2011
-01.01.2000
+Art. 25b
+Art. 25b
+Art. 25b Abs. 2
 
-Änderung
+29.06.2005 01.07.2005
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
 eingefügt
+totalrevidiert
 geändert
+
+Art. 25c
+Art. 25d
+Art. 25e
+Art. 25e
+
+22.06.2011
+22.06.2011
+22.06.2011
+30.11.2022
+
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
+
+Art. 25e Abs. 3
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 25e Abs. 5
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 25e Abs. 6
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 25e Abs. 7
+
+30.11.2022 01.01.2023
+
+eingefügt
+
+Art. 25e Abs. 8
+
+30.11.2022 01.01.2023
+
+eingefügt
+
+Art. 25f
+Art. 25f
+
+22.06.2011 01.07.2011
+30.11.2022 01.01.2023
+
+eingefügt
+Titel geändert
+
+Art. 25f Abs. 1
+
+23.12.2020 01.01.2021
+
+geändert
+
+Art. 25f Abs. 1
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 25f Abs. 2
+
+23.12.2020 01.01.2021
+
+eingefügt
+
+Art. 25f Abs. 3
+
+23.12.2020 01.01.2021
+
+eingefügt
+
+Art. 26
+
+18.12.2019 01.01.2020
+
+Titel geändert
+
+Art. 26 Abs. 1
+Art. 26 Abs. 1
+
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
 geändert
 geändert
+
+Art. 26 Abs. 2
+Art. 26 Abs. 2bis
+
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
 aufgehoben
 eingefügt
+
+Art. 26 Abs. 3
+
+18.12.2019 01.01.2020
+
 geändert
+
+Art. 26 Abs. 4
+
+18.12.2019 01.01.2020
+
 geändert
+
+Art. 26 Abs. 5
+
+18.12.2019 01.01.2020
+
 eingefügt
+
+Art. 26b
+
+18.12.2019 01.09.2020
+
 eingefügt
+
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+
+22.06.2011 01.07.2011
+09.07.1999 01.01.2000
+
 geändert
 geändert
 
@@ -3654,754 +3872,870 @@ Art. 27 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 2
-Art. 28 Abs. 1
-Art. 28 Abs. 2
-Art. 28 Abs. 3
-Art. 28 Abs. 3
-Art. 28 Abs. 4
-Art. 28 Abs. 4
-Art. 28 Abs. 5
-Art. 28 Abs. 5
-Art. 28 Abs. 6
-Art. 28 Abs. 7
-Art. 29
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-Art. 29 Abs. 1, a)
-Art. 29 Abs. 1, a)
-Art. 29 Abs. 1, b)
-Art. 29 Abs. 1, b)
-Art. 29 Abs. 1, c)
-Art. 29 Abs. 2
-Art. 29 Abs. 2
-Art. 29 Abs. 2, a)
-Art. 29 Abs. 2, b)
-Art. 29 Abs. 3
-Art. 29 Abs. 3, a)
-Art. 29 Abs. 3, b)
-Art. 29 Abs. 4
-Art. 29 Abs. 5
-Art. 29 Abs. 5
-Art. 29a
-Art. 29b
-Art. 29b Abs. 1
-Art. 29b Abs. 3
-Art. 29b Abs. 4
-Art. 29b Abs. 5
-Art. 29b Abs. 5
-Art. 31 Abs. 1
 
 27.06.2001
 22.12.2004
 22.06.2011
 18.12.2019
-24.01.2007
-24.01.2007
-24.01.2007
-22.06.2011
-24.01.2007
-22.06.2011
-24.01.2007
-22.06.2011
-22.06.2011
-22.06.2011
-17.01.2001
-17.01.2001
-22.12.2010
-15.10.2003
-22.12.2010
-17.01.2001
-15.10.2003
-17.01.2001
-17.01.2001
-22.12.2010
-22.12.2010
-22.12.2010
-22.12.2010
-22.12.2010
-22.12.2010
-22.12.2010
-22.12.2010
-18.12.2019
-17.01.2001
-17.01.2001
-23.04.2008
-23.04.2008
-23.04.2008
-22.12.2010
-18.12.2019
-22.06.2011
 
 24.08.2001
 01.01.2005
 01.07.2011
 01.01.2020
-01.01.2007
-01.01.2007
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2001
-01.01.2001
-01.01.2011
-01.01.2005
-01.01.2011
-01.01.2001
-01.01.2005
-01.01.2001
-01.01.2001
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2020
-01.01.2001
-01.01.2001
-01.07.2008
-01.07.2008
-01.07.2008
-01.01.2011
-01.01.2020
-01.07.2011
 
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
+
+Art. 28 Abs. 1
+
+24.01.2007 01.01.2007
+
 geändert
 
-Quelle Publikation
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2023
+
+Quelle
+Publikation
+BO/Abl. 28/2005
 BO/Abl. 26/2011
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-011
+RO/AGS 2020011
 BO/Abl. 26/2011
-RO/AGS 2020-011
 BO/Abl. 26/2011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
 BO/Abl. 26/2011
-RO/AGS 1999 f 145 | d
-145
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2022090
+BO/Abl. 26/2011
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020011
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 26/2011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+RO/AGS 2020011
+BO/Abl. 26/2011
+RO/AGS 1999 f
+145 | d 145
 BO/Abl. 34/2001
 BO/Abl. 3/2005
 BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 5/2001
-BO/Abl. 5/2001
-BO/Abl. 52/2010
-BO/Abl. 49/2004
-BO/Abl. 52/2010
-BO/Abl. 5/2001
-BO/Abl. 49/2004
-BO/Abl. 5/2001
-BO/Abl. 5/2001
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-RO/AGS 2020-011
-BO/Abl. 5/2001
-BO/Abl. 5/2001
-BO/Abl. 26/2008
-BO/Abl. 26/2008
-BO/Abl. 26/2008
-BO/Abl. 52/2010
-RO/AGS 2020-011
-BO/Abl. 26/2011
-
-37
-
-172.410
-Element
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 32
-Art. 32 Abs. 1
-Art. 32a
-Art. 32a Abs. 1
-Art. 32c
-Art. 33
-Art. 33a
-Art. 33b
-Art. 34 Abs. 1
-Art. 35
-Art. 35
-Art. 35 Abs. 1
-Art. 35 Abs. 2, b)
-Art. 35 Abs. 2, d)
-Titel 7
-Titel 7
-Art. 36 Abs. 1
-Art. 36 Abs. 1,
-Tabelle, "bis zum
-44. Altersjahr"
-Art. 36 Abs. 1,
-Tabelle, "vom 45.
-bis zum 49.
-Altersjahr"
-Art. 36 Abs. 1,
-Tabelle, "ab dem
-50. Altersjahr"
-Art. 36 Abs. 1,
-Tabelle, "ab dem
-57. Altersjahr
-beziehungsweise
-ab dem 55
-Altersjahr für das
-Personal der
-Strafanstalten und
-der Kantonspolizei"
-Art. 36 Abs. 1,
-Tabelle, "ab dem
-57. Altersjahr
-beziehungsweise
-ab dem 55
-Altersjahr für das
-Personal der
-Strafanstalten und
-der Kantonspolizei"
-Art. 36 Abs. 2
-Art. 36 Abs. 3
-Art. 36 Abs. 4
-Art. 36 Abs. 5
-Art. 36 Abs. 5
-Art. 36 Abs. 6
-Art. 36 Abs. 6
-
-38
-
-Beschluss
-18.12.2019
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-18.12.2019
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-22.06.2011
-24.08.2005
-22.06.2011
-22.06.2011
-22.06.2011
-
-Inkrafttreten
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2020
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2005
-01.07.2011
-01.01.2012
-01.01.2012
-
-Änderung
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-RO/AGS 2020-011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 44/2005
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-
-22.06.2011
-
-01.01.2012
-
-eingefügt
-
-BO/Abl. 26/2011
-
-22.06.2011
-
-01.01.2012
-
-eingefügt
-
-BO/Abl. 26/2011
-
-22.06.2011
-
-01.01.2012
-
-eingefügt
-
-BO/Abl. 26/2011
-
-18.12.2019
-
-01.01.2020
-
-umbenannt
-
-RO/AGS 2020-011
-
-22.06.2011
-22.06.2011
-24.01.2007
-24.01.2007
-22.06.2011
-29.06.2005
-24.01.2007
-
-01.07.2011
-01.07.2011
-01.01.2008
-01.01.2007
-01.07.2011
-01.07.2005
-01.01.2007
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 28/2005
-BO/Abl. 6/2007
-
-172.410
-Element
-Art. 36 Abs. 6
-Art. 36 Abs. 7
-Art. 36 Abs. 7
-Art. 36 Abs. 8
-Art. 36 Abs. 8
-Art. 36a
-Art. 36a Abs. 6
-Art. 36b
-Art. 36b Abs. 2
-Art. 37 Abs. 1
-Art. 37 Abs. 1
-Art. 37 Abs. 1, a),
-1.
-Art. 37 Abs. 1, b)
-Art. 37 Abs. 1, b),
-1.
-Art. 37 Abs. 1, c)
-Art. 37 Abs. 1, c),
-1.
-Art. 37 Abs. 1, c),
-2.
-Art. 37 Abs. 1, d)
-Art. 37 Abs. 1, e)
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 4
-Art. 37 Abs. 4
-Art. 37 Abs. 5
-Art. 37a
-Art. 37a
-Art. 37a Abs. 1
-Art. 37a Abs. 1
-Art. 37a Abs. 2
-Art. 37a Abs. 2
-Art. 37b
-Art. 37c
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 2
-Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 38 Abs. 5
-Art. 38 Abs. 5
-Art. 38 Abs. 6
-Art. 38a
-Art. 38a
-Art. 38a Abs. 1
-Art. 39 Abs. 1
-Art. 39 Abs. 1
-Art. 39 Abs. 1, a)
-Art. 39 Abs. 1, b)
-Art. 39 Abs. 1, c)
-Art. 39 Abs. 2
-Art. 39 Abs. 2
-Art. 39 Abs. 3
-
-Beschluss
-22.06.2011
-24.01.2007
-22.06.2011
-24.01.2007
-22.06.2011
-22.06.2011
-23.12.2020
-22.06.2011
-18.12.2019
-24.01.2007
-22.06.2011
-23.12.2020
-
-Inkrafttreten
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-01.07.2011
-01.01.2021
-01.07.2011
-01.01.2020
-01.01.2007
-01.07.2011
-01.01.2021
-
-Änderung
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-129
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-RO/AGS 2020-129
-
-23.12.2020
-23.12.2020
-
-01.01.2021
-01.01.2021
-
-geändert
-geändert
-
-RO/AGS 2020-129
-RO/AGS 2020-129
-
-23.12.2020
-23.12.2020
-
-01.01.2021
-01.01.2021
-
-geändert
-geändert
-
-RO/AGS 2020-129
-RO/AGS 2020-129
-
-23.12.2020
-
-01.01.2021
-
-geändert
-
-RO/AGS 2020-129
-
-23.12.2020
-23.12.2020
-24.01.2007
-22.06.2011
-23.12.2020
-24.01.2007
-22.06.2011
-22.06.2011
-24.01.2007
-23.12.2020
-22.06.2011
-23.12.2020
-22.06.2011
-23.12.2020
-23.12.2020
-23.12.2020
-27.09.2000
-22.06.2011
-27.09.2000
-27.09.2000
-27.09.2000
-27.09.2000
-22.06.2011
-27.09.2000
-27.09.2000
-22.06.2011
-24.01.2007
-24.01.2007
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-24.01.2007
-22.06.2011
-24.01.2007
-
-01.01.2021
-01.01.2021
-01.01.2007
-01.07.2011
-01.01.2021
-01.01.2007
-01.07.2011
-01.07.2011
-01.01.2007
-01.01.2021
-01.07.2011
-01.01.2021
-01.07.2011
-01.01.2021
-01.07.2021
-01.01.2021
-13.10.2000
-01.07.2011
-13.10.2000
-13.10.2000
-13.10.2000
-13.10.2000
-01.07.2011
-13.10.2000
-13.10.2000
-01.07.2011
-01.01.2007
-01.01.2007
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-RO/AGS 2020-129
-RO/AGS 2020-129
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-RO/AGS 2020-129
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-RO/AGS 2020-129
-BO/Abl. 26/2011
-RO/AGS 2020-129
-BO/Abl. 26/2011
-RO/AGS 2020-129
-RO/AGS 2020-129
-RO/AGS 2020-129
-BO/Abl. 41/2000
-BO/Abl. 26/2011
-BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 26/2011
-BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
+RO/AGS 2020011
 BO/Abl. 6/2007
 
 39
 
 172.410
 Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 28 Abs. 4
+Art. 28 Abs. 5
+Art. 28 Abs. 5
+Art. 28 Abs. 6
+Art. 28 Abs. 7
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, c)
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2, a)
+Art. 29 Abs. 2, b)
+Art. 29 Abs. 3
+Art. 29 Abs. 3, a)
+Art. 29 Abs. 3, b)
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 29 Abs. 5
+
+24.01.2007
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+22.06.2011
+17.01.2001
+17.01.2001
+22.12.2010
+15.10.2003
+22.12.2010
+17.01.2001
+15.10.2003
+17.01.2001
+17.01.2001
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+18.12.2019
+
+01.01.2007
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2001
+01.01.2001
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.2001
+01.01.2005
+01.01.2001
+01.01.2001
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+Art. 29a
+Art. 29b
+Art. 29b Abs. 1
+Art. 29b Abs. 3
+Art. 29b Abs. 4
+Art. 29b Abs. 5
+Art. 29b Abs. 5
+
+17.01.2001
+17.01.2001
+23.04.2008
+23.04.2008
+23.04.2008
+22.12.2010
+18.12.2019
+
+01.01.2001
+01.01.2001
+01.07.2008
+01.07.2008
+01.07.2008
+01.01.2011
+01.01.2020
+
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Art. 31 Abs. 1
+Art. 31 Abs. 1
+
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
+geändert
+geändert
+
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 32
+Art. 32 Abs. 1
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+18.12.2019
+
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+
+Art. 32a
+Art. 32a Abs. 1
+
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
+eingefügt
+geändert
+
+Art. 32c
+Art. 33
+Art. 33a
+Art. 33b
+Art. 34 Abs. 1
+Art. 35
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+
+40
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2020
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Quelle
+Publikation
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 52/2010
+BO/Abl. 49/2004
+BO/Abl. 52/2010
+BO/Abl. 5/2001
+BO/Abl. 49/2004
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+RO/AGS 2020011
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 52/2010
+RO/AGS 2020011
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+172.410
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. 35
+
+18.12.2019 01.01.2020
+
+aufgehoben
+
+Art. 35 Abs. 1
+Art. 35 Abs. 2, b)
+Art. 35 Abs. 2, d)
+Titel 7
+Titel 7
+Art. 36 Abs. 1
+Art. 36 Abs. 1, Tabelle, "bis
+zum 44. Altersjahr"
+Art. 36 Abs. 1, Tabelle, "vom
+45. bis zum 49. Altersjahr"
+Art. 36 Abs. 1, Tabelle, "ab
+dem 50. Altersjahr"
+Art. 36 Abs. 1, Tabelle, "ab
+dem 57. Altersjahr
+beziehungsweise ab dem 55
+Altersjahr für das Personal der
+Strafanstalten und der
+Kantonspolizei"
+Art. 36 Abs. 1, Tabelle, "ab
+dem 57. Altersjahr
+beziehungsweise ab dem 55
+Altersjahr für das Personal der
+Strafanstalten und der
+Kantonspolizei"
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 36 Abs. 4
+Art. 36 Abs. 5
+Art. 36 Abs. 5
+Art. 36 Abs. 6
+Art. 36 Abs. 6
+Art. 36 Abs. 6
+Art. 36 Abs. 7
+Art. 36 Abs. 7
+Art. 36 Abs. 8
+Art. 36 Abs. 8
+Art. 36a
+Art. 36a Abs. 6
+
+22.06.2011
+22.06.2011
+22.06.2011
+24.08.2005
+22.06.2011
+22.06.2011
+22.06.2011
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2005
+01.07.2011
+01.01.2012
+01.01.2012
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Quelle
+Publikation
+RO/AGS 2020011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 44/2005
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+22.06.2011 01.01.2012
+
+eingefügt
+
+BO/Abl. 26/2011
+
+22.06.2011 01.01.2012
+
+eingefügt
+
+BO/Abl. 26/2011
+
+22.06.2011 01.01.2012
+
+eingefügt
+
+BO/Abl. 26/2011
+
+18.12.2019 01.01.2020
+
+umbenannt
+
+RO/AGS 2020011
+
+22.06.2011
+22.06.2011
+24.01.2007
+24.01.2007
+22.06.2011
+29.06.2005
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+23.12.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+
+Art. 36a Abs. 6, c)
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 36a Abs. 6, c )
+
+30.11.2022 01.01.2023
+
+eingefügt
+
+Art. 36b
+Art. 36b Abs. 2
+
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
+eingefügt
+geändert
+
+Art. 37 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 1, a), 1.
+
+24.01.2007 01.01.2007
+22.06.2011 01.07.2011
+23.12.2020 01.01.2021
+
+geändert
+geändert
+geändert
+
+Art. 37 Abs. 1, b)
+
+23.12.2020 01.01.2021
+
+geändert
+
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2022090
+BO/Abl. 26/2011
+RO/AGS 2020011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+RO/AGS 2020129
+RO/AGS 2020129
+
+bis
+
+01.07.2011
+01.07.2011
+01.01.2008
+01.01.2007
+01.07.2011
+01.07.2005
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2021
+
+41
+
+172.410
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. 37 Abs. 1, b), 1.
+
+23.12.2020 01.01.2021
+
+geändert
+
+Art. 37 Abs. 1, c)
+
+23.12.2020 01.01.2021
+
+geändert
+
+Art. 37 Abs. 1, c)
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 37 Abs. 1, c), 1.
+
+23.12.2020 01.01.2021
+
+geändert
+
+Art. 37 Abs. 1, c), 1.
+
+30.11.2022 01.01.2023
+
+geändert
+
+Art. 37 Abs. 1, c), 2.
+
+23.12.2020 01.01.2021
+
+geändert
+
+Art. 37 Abs. 1, c), 2.
+
+30.11.2022 01.01.2023
+
+geändert
+
+bis
+
+Art. 37 Abs. 1, c )
+
+30.11.2022 01.01.2023
+
+eingefügt
+
+Art. 37 Abs. 1, d)
+
+23.12.2020 01.01.2021
+
+geändert
+
+Art. 37 Abs. 1, e)
+
+23.12.2020 01.01.2021
+
+eingefügt
+
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+
+24.01.2007 01.01.2007
+22.06.2011 01.07.2011
+23.12.2020 01.01.2021
+
+geändert
+geändert
+aufgehoben
+
+Art. 37 Abs. 4
+Art. 37 Abs. 4
+Art. 37 Abs. 5
+Art. 37a
+Art. 37a
+
+24.01.2007
+22.06.2011
+22.06.2011
+24.01.2007
+23.12.2020
+
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+
+Art. 37a Abs. 1
+Art. 37a Abs. 1
+
+22.06.2011 01.07.2011
+23.12.2020 01.01.2021
+
+geändert
+geändert
+
+Art. 37a Abs. 2
+Art. 37a Abs. 2
+
+22.06.2011 01.07.2011
+23.12.2020 01.01.2021
+
+geändert
+aufgehoben
+
+Art. 37b
+
+23.12.2020 01.07.2021
+
+eingefügt
+
+Art. 37c
+
+23.12.2020 01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 5
+Art. 38 Abs. 6
+Art. 38a
+Art. 38a
+Art. 38a Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 1, a)
+Art. 39 Abs. 1, b)
+
+27.09.2000
+22.06.2011
+27.09.2000
+27.09.2000
+27.09.2000
+27.09.2000
+22.06.2011
+27.09.2000
+27.09.2000
+22.06.2011
+24.01.2007
+24.01.2007
+22.06.2011
+22.06.2011
+22.06.2011
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+42
+
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2007
+01.01.2021
+
+13.10.2000
+01.07.2011
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+01.07.2011
+13.10.2000
+13.10.2000
+01.07.2011
+01.01.2007
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+
+Quelle
+Publikation
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2022090
+RO/AGS 2022090
+RO/AGS 2020129
+RO/AGS 2020129
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+RO/AGS 2020129
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+RO/AGS 2020129
+BO/Abl. 26/2011
+RO/AGS 2020129
+BO/Abl. 26/2011
+RO/AGS 2020129
+RO/AGS 2020129
+RO/AGS 2020129
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+172.410
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. 39 Abs. 1, c)
+Art. 39 Abs. 2
+Art. 39 Abs. 2
+Art. 39 Abs. 3
 Art. 39 Abs. 3
 Art. 40
 Art. 41 Abs. 1
 Art. 41 Abs. 1
 Art. 41 Abs. 2
 Art. 41 Abs. 2
+
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+29.06.2005
+22.06.2011
+22.06.2011
+18.12.2019
+
+Art. 41 Abs. 2
+
+30.11.2022 01.01.2023
+
+geändert
+
 Art. 41 Abs. 3
 Art. 41 Abs. 4
 Art. 41 Abs. 4
+
+22.06.2011 01.07.2011
+22.06.2011 01.07.2011
+18.12.2019 01.01.2020
+
+eingefügt
+eingefügt
+geändert
+
 Art. 41 Abs. 5
 Art. 41a
+Art. 41a
+
+22.06.2011 01.07.2011
+22.06.2011 01.07.2011
+30.11.2022 01.01.2023
+
+eingefügt
+eingefügt
+Titel geändert
+
 Art. 41a Abs. 2
+
+18.12.2019 01.01.2020
+
+geändert
+
 Art. 42
 Art. 42 Abs. 1
 Art. 42 Abs. 2
@@ -4410,24 +4744,7 @@ Art. 42a
 Art. 42b
 Art. 42c
 Art. 42e
-Art. 42d
-Art. 43 Abs. 4
 
-40
-
-Beschluss
-22.06.2011
-22.06.2011
-29.06.2005
-22.06.2011
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-18.12.2019
 24.08.2005
 22.06.2011
 22.06.2011
@@ -4436,22 +4753,42 @@ Beschluss
 22.06.2011
 22.06.2011
 18.12.2019
-18.12.2019
-06.09.2006
 
-Inkrafttreten
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Art. 42d
+
+18.12.2019 01.01.2020
+
+eingefügt
+
+Art. 43 Abs. 4
+Art. T1-1
+
+06.09.2006 01.01.2008
+30.11.2022 01.01.2023
+
+aufgehoben
+eingefügt
+
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
 01.07.2011
 01.07.2011
 01.08.2005
 01.07.2011
 01.07.2011
 01.01.2020
-01.07.2011
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-01.01.2020
+
 01.01.2005
 01.07.2011
 01.07.2011
@@ -4460,46 +4797,38 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.09.2020
-01.01.2020
-01.01.2008
 
-Änderung
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 totalrevidiert
 geändert
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
-Quelle Publikation
+Quelle
+Publikation
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 30/2005
 BO/Abl. 26/2011
 BO/Abl. 26/2011
-RO/AGS 2020-011
+RO/AGS 2020011
+RO/AGS 2022090
 BO/Abl. 26/2011
 BO/Abl. 26/2011
-RO/AGS 2020-011
+RO/AGS 2020011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
-RO/AGS 2020-011
+RO/AGS 2022090
+RO/AGS 2020011
 BO/Abl. 44/2005
 BO/Abl. 26/2011
 BO/Abl. 26/2011
@@ -4507,6 +4836,9 @@ BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
-RO/AGS 2020-011
-RO/AGS 2020-011
+RO/AGS 2020011
+RO/AGS 2020011
 BO/Abl. 49/2006
+RO/AGS 2022090
+
+43
