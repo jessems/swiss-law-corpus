@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.181"
 title: "Verordnung über den Vollzug des Bundesgesetzes über die Nationalstrassen im Kanton Bern vom 8. März 1960"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214406/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20312"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant exécution de la loi fédérale du 8 mars 1960 sur les routes
 nationales
-du 03.03.1961 (état au 01.03.2022)
+du 03.03.1961 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne
 en application de l'article 61 de la loi fédérale du 8 mars 1960 sur les routes nationales1), appelée ci-après la loi fédérale,
@@ -41,18 +41,17 @@ et de leurs installations annexes.
 2
 
 Il est en particulier compétent pour délivrer à l'intention des autorités fédérales des préavis revêtant une importance de principe, notamment dans l'établissement des plans directeurs (art. 10 de la loi fédérale), des projets géné raux (art. 13 et 19), de zones réservées (art. 14) et du programme de construction (art. 11, 2e al.).
+Il statue sur les subsides de l'Etat à allouer sur la base de la présente ordonnance.
 3
 
-Il statue sur les subsides de l'Etat à allouer sur la base de la présente ordonnance.
 4
 
 Le Grand Conseil statue sur les demandes de substitution au sens de l'article
 55 de la loi fédérale.
-1)
-
 RS 725.11
 * Tableaux des modifications à la fin du document
 1961 d 34 | f 37
+1)
 
 732.181
 
@@ -85,14 +84,13 @@ Art. 6
 Zones réservées
 1 établissement
 1
-Une fois fixées ou supprimées par le Département fédéral de l’intérieur les
-zones à réserver au projet, la décision est publiée par la Direction des travaux
-publics et des transports dans la Feuille officielle et dans la feuille officielle
-d’avis. *
-2
-
+Une fois les zones à réserver au projet fixées ou supprimées par le Départe ment fédéral de l’intérieur, la décision est communiquée par la Direction des
+travaux publics et des transports dans la Feuille officielle et dans l'organe de
+publication officiel de la commune. *
 Cette décision peut être déférée au Conseil fédéral conformément aux articles 124 et suivants de la loi fédérale d'organisation judiciaire du 16 décembre
 19431).
+2
+
 3
 
 La fixation des zones réservées au projet entre en force dès sa publication
@@ -109,17 +107,15 @@ Abrogée par LF du 20. 12. 1968 sur la procédure administrative; RS 172.021
 
 732.181
 
+Avant remise du préavis du Conseil-exécutif (art. 14 de la loi fédérale), la Direction des travaux publics et des transports peut déposer publiquement pendant dix jours les plans des zones réservées auprès des administrations communales compétentes; il est loisible, pendant ce délai, d’adresser à ces dernières des observations écrites, sur papier timbré. Le dépôt des plans sera
+communiqué par la Feuille officielle et l'organe de publication officiel de la commune. La publication mentionnera exactement le délai imparti. L’article 36 de la
+loi sur la réglementation des constructions est applicable par analogie. *
 4
 
-Avant remise du préavis du Conseil-exécutif (art. 14 de la loi fédérale), la Direction des travaux publics et des transports a la faculté de déposer publiquement pendant dix jours les plans des zones réservées auprès des administrations communales compétentes; il est loisible, pendant ce délai, d’adresser à
-ces dernières des observations écrites, sur papier timbré. Le dépôt des plans
-sera rendu public par la Feuille officielle et la feuille officielle d’avis. La publication mentionnera exactement le délai imparti. L’article 36 de la loi sur la réglementation des constructions est applicable par analogie. *
 5
 
 Dans les dix jours qui suivent l'expiration du délai de dépôt, le conseil communal envoie les plans, avec le certificat de dépôt et les observations reçues, ainsi que son rapport et ses propositions, à la Direction des travaux publics et des
 transports; sur la base de cette documentation, celle-ci présente ses propositions au Conseil-exécutif en vue du préavis à donner aux autorités fédérales. *
-6
-
 Dans les zones réservées au projet, aucune construction nouvelle et aucune
 transformation augmentant la valeur des bâtiments ne pourront être faites sans
 autorisation. Sous les mêmes conditions il ne pourra pas être établi de carrières ou dépôts de matériaux, ni procédé à des reboisements ou modifications
@@ -131,6 +127,8 @@ comme des demandes ordinaires de permis de bâtir d'après les prescriptions
 du décret cantonal applicable en la matière. L'autorisation de construire doit,
 pour être valable, être approuvée par l'autorité fédérale compétente (art. 16 de
 la loi fédérale).
+6
+
 7
 
 En vue d'assurer le tracé de routes nationales, il peut être également déposé
@@ -150,56 +148,58 @@ Abrogée, actuellement L du 9. 6. 1985 sur les constructions; RSB 721.0
 
 4
 
+Les objections au tracé sont présentées lors du dépôt public des projets généraux. *
 2
 
-Les objections au tracé sont présentées lors du dépôt public des projets généraux. *
 3
 
 Le Conseil-exécutif examine les observations et oppositions présentées; il
 soumet ses propositions, accompagnées des préavis des autorités communales, au Service fédéral des routes et des digues pour mise au point (art. 19
 de la loi fédérale). *
-4
-
 Les projets généraux sont soumis à l'approbation du Conseil fédéral (art. 20
 de la loi fédérale).
+4
+
 Art. 8
 Les projets définitifs
 1
 Les projets définitifs, comportant des alignements basés sur les documents
-cadastraux, doivent être mis à l’enquête publique pendant 30 jours. La publication du dépôt a lieu dans la Feuille officielle et dans la feuille officielle d’avis;
-elle mentionne exactement le délai de dépôt. Elle précise que pendant le délai
-d’enquête, des oppositions au projet définitif ou aux alignements qu’il prévoit
-peuvent être formées par écrit et motivées (art. 27, al. 1 de la loi fédérale). *
+cadastraux, doivent être mis à l’enquête publique pendant 30 jours. L'annonce
+du dépôt a lieu dans la Feuille officielle et dans l'organe de publication officiel
+de la commune; elle mentionne exactement le délai de dépôt. Elle précise que
+pendant le délai d’enquête, des oppositions au projet définitif ou aux alignements qu’il prévoit peuvent être formées par écrit et motivées (art. 27, al. 1 de
+la loi fédérale). *
 2
 
 Des piquetages devront signaler les changements rendus nécessaires dans
 le terrain par la construction de la route (art. 26 de la loi fédérale).
-3
-
 Dans les 30 jours dès l'expiration du délai de dépôt, le conseil communal envoie à la Direction des travaux publics et des transports les plans mis à l'enquête, munis du certificat de dépôt et accompagnés des oppositions reçues; il
 y joint son préavis. *
+3
+
 4
 
 Le Conseil-exécutif statue sur les oppositions (art. 27, 2e al. de la loi fédérale).
 
-5
-
 Les projets définitifs mis au point doivent être soumis pour approbation au
 Département fédéral de l'intérieur.
+5
+
 6
 
 Si les projets définitifs doivent subir des compléments ou modifications sensibles, il y a lieu de procéder à une nouvelle mise à l'enquête publique. Si la
 mise au point ne touche qu'un nombre relativement faible de personnes pouvant faire opposition, elle doit être communiquée aux intéressés, auxquels sera
 imparti un délai d'opposition de 30 jours (art. 28, 2e al. de la loi fédérale).
-7
-
-La Direction des travaux publics et des transports fait connaître dans les communes l’alignement approuvé par publication dans la Feuille officielle et dans la
-feuille officielle d’avis. L’article 5 est réservé. L’alignement entre en force dès
-sa publication dans la Feuille officielle. Les plans seront déposés dans les administrations communales pour y être consultés. *
 
 5
 
 732.181
+
+La Direction des travaux publics et des transports fait connaître dans les communes l’alignement approuvé par une communication dans la Feuille officielle
+et dans l'organe de publication officiel de la commune. L’article 5 est réservé.
+L’alignement entre en force dès sa publication dans la Feuille officielle. Les
+plans seront déposés dans les administrations communales pour y être consultés. *
+7
 
 Art. 9
 Alignements; effets
@@ -213,10 +213,10 @@ Sous réserve de dispositions cantonales ou communales plus rigoureuses,
 des travaux de construction doivent être autorisés à l'intérieur des alignements
 lorsque le permettent la sécurité du trafic, l'hygiène des habitations et la nécessité d'un élargissement éventuel de la route dans l'avenir (art. 22 à 24 de la loi
 fédérale).
-3
-
 Les autorités ordinaires statuent sur les demandes de construction à l'intérieur des alignements. Pour être valable, l'autorisation de construire doit être
 approuvée par l'autorité fédérale compétente (art. 24 de la loi fédérale).
+3
+
 Art. 10
 Indemnité
 1
@@ -226,6 +226,14 @@ nationales urbaines. *
 
 Si les prétentions sont entièrement ou partiellement contestées, la procédure
 prévue aux articles 57 et suivants de la loi fédérale du 20 juin 1930 sur l'expropriation1) sera ouverte (art. 18 et 25 de la loi fédérale). L'intéressé est également légitimé à ouvrir la procédure.
+
+1)
+
+RS 711
+
+732.181
+
+6
 
 3 Acquisition de terrain
 Art. 11
@@ -238,21 +246,12 @@ d'expropriation (art. 30, 1er al. de la loi fédérale).
 
 Le Conseil-exécutif arrête le mode d'acquisition (art. 32, 1 er al. de la loi fédérale). Il désigne une commission d'acquisition, dont il fixe l'organisation et les
 attributions (3e al.).
-
-1)
-
-RS 711
-
-732.181
-
-6
-
-3
-
 La Direction des finances procède aux acquisitions qu'il y a lieu de faire à titre
 de prévoyance; la Direction des travaux publics et des transports s'occupe des
 autres achats, en accord avec la Direction de l'économie, de l'énergie et de
 l'environnement, et en faisant appel à la commission d'acquisition. *
+3
+
 Art. 12
 Remembrements
 1
@@ -266,28 +265,16 @@ règle générale, n'excédera pas six mois, pour se prononcer sur un remaniemen
 La décision concernant les prestations et frais de remembrement à mettre au
 compte de la construction de la route devra être publiée (art. 34 et 38 de la loi
 fédérale).
-3
-
 Le Conseil-exécutif peut ordonner les remembrements nécessités par la
 construction de la route (art. 36 de la loi fédérale). Il édicte les dispositions
 d'exécution voulues.
+3
+
 4
 
 Le Conseil-exécutif décide l'envoi en possession anticipé du terrain nécessaire si les travaux de construction de la route doivent commencer avant la clôture de la procédure de remembrement. Au préalable, la Direction de l'économie, de l'énergie et de l'environnement entendra les intéressés et prendra les
 mesures utiles pour l'estimation du sol (art. 37 de la loi fédérale). *
-5
 
-La Direction des travaux publics et des transports soumet les projets de nouvelle répartition des terres à l'approbation du Service fédéral des routes et des
-digues; celui-ci exerce la haute surveillance, d'entente avec l'Office fédéral des
-améliorations foncières et les autres services fédéraux intéressés et examine si
-la répartition ne nuit pas aux travaux routiers. Les autorités compétentes pour
-accorder les subventions veillent à l'observation des dispositions relatives à
-ces dernières (art. 33, 2e al. et 35 de la loi fédérale). *
-6
-
-Les requêtes de mise en compte de frais selon l'article 38 de la loi fédérale
-doivent être adressées à la Direction des travaux publics et des transports, à
-l'intention du Département fédéral de l'intérieur. *
 1)
 
 RS 210
@@ -296,9 +283,22 @@ RS 210
 
 732.181
 
+La Direction des travaux publics et des transports soumet les projets de nouvelle répartition des terres à l'approbation du Service fédéral des routes et des
+digues; celui-ci exerce la haute surveillance, d'entente avec l'Office fédéral des
+améliorations foncières et les autres services fédéraux intéressés et examine si
+la répartition ne nuit pas aux travaux routiers. Les autorités compétentes pour
+accorder les subventions veillent à l'observation des dispositions relatives à
+ces dernières (art. 33, 2e al. et 35 de la loi fédérale). *
+5
+
+6
+
+Les requêtes de mise en compte de frais selon l'article 38 de la loi fédérale
+doivent être adressées à la Direction des travaux publics et des transports, à
+l'intention du Département fédéral de l'intérieur. *
+Pour le surplus sont applicables à la procédure les dispositions de la législation fédérale et cantonale concernant les améliorations foncières et le remembrement de terrain à bâtir.
 7
 
-Pour le surplus sont applicables à la procédure les dispositions de la législation fédérale et cantonale concernant les améliorations foncières et le remembrement de terrain à bâtir.
 Art. 13
 Expropriation
 1
@@ -309,29 +309,16 @@ fédérale sur l'expropriation1) (art. 39, 1er al. de la loi fédérale).
 La Direction des travaux publics et des transports établit par communes les
 plans d'expropriation et les tableaux des droits expropriés; elle les transmet,
 avec les plans du projet définitif approuvé, au président de la Commission fédérale d'estimation (art. 39, 2e al. de la loi fédérale). *
-3
-
 Le tableau des droits expropriés indique les immeubles dont l'expropriation
 est requise; il mentionne les propriétaires et les surfaces, ainsi que les droits
 réels restreints à exproprier constatés par le registre foncier ou les autres registres publics (art. 27, 2e al. de la loi fédérale sur l'expropriation).
+3
+
 4
 
 Si les négociations de conciliation concernant les prétentions annoncées ont
 eu lieu, la Direction des travaux publics et des transports a la faculté de requérir auprès du président de la commission d'estimation l'envoi en possession anticipé (art. 39, 3e al. de la loi fédérale sur les routes nationales 2), article 76 de la
 loi fédérale sur l'expropriation3)). *
-
-4 Construction et entretien
-Art. 14
-Généralités
-1
-La Direction des travaux publics et des transports adjuge et surveille les travaux en application par analogie de l'ordonnance concernant l'adjudication de
-travaux, pour autant que le Conseil fédéral n'a pas arrêté des principes
-contraires (art. 41, 2e al. de la loi fédérale). *
-2
-
-Le service compétent de la Direction des travaux publics et des transports
-prend les mesures nécessaires de protection pendant les travaux (art. 42 de la
-loi fédérale) et ouvre les routes à la circulation (art. 43 de la loi fédérale). *
 
 1)
 2)
@@ -345,12 +332,24 @@ RS 711
 
 8
 
-3
+4 Construction et entretien
+Art. 14
+Généralités
+1
+La Direction des travaux publics et des transports adjuge et surveille les travaux en application par analogie de l'ordonnance concernant l'adjudication de
+travaux, pour autant que le Conseil fédéral n'a pas arrêté des principes
+contraires (art. 41, 2e al. de la loi fédérale). *
+2
 
+Le service compétent de la Direction des travaux publics et des transports
+prend les mesures nécessaires de protection pendant les travaux (art. 42 de la
+loi fédérale) et ouvre les routes à la circulation (art. 43 de la loi fédérale). *
 Il veille au rétablissement de l'état antérieur conforme au droit (art. 15, 23 et
 44 de la loi fédérale), ainsi qu'à l'entretien et à l'utilisation des routes nationales
 et de leurs installations techniques (art. 6 de la loi fédérale), pour autant qu'il ne
 s'agisse pas d'attributions de la police des routes. *
+3
+
 Art. 15
 Autorisation en vue des mesures à prendre pour les constructions
 1
@@ -370,27 +369,26 @@ dans la mesure répondant aux besoins du trafic et en conformité avec les princ
 La construction, l'agrandissement et l'exploitation de ces installations annexes
 exigent une autorisation du Conseil-exécutif fixant les conditions et les charges
 voulues, ainsi que les émoluments à acquitter.
-3
-
 Pour le surplus sont applicables en particulier les prescriptions de la police
 des constructions, de la protection des eaux, du commerce et de l'industrie, de
 l'hygiène publique, ainsi que la réglementation des conditions de travail déclarée obligatoire par les autorités compétentes. Demeurent réservées les prescriptions spéciales du Conseil fédéral concernant l'exploitation des installations
 annexes.
-4
+3
+
+9
+
+732.181
 
 Les projets sont soumis à l'approbation de l'autorité fédérale compétente (art.
 7 et 50 de la loi fédérale).
+4
+
 Art. 17
 Interdiction d'installations diminuant la visibilité
 1
 Les installations telles que plantations, clôtures et dépôts de matériaux qui
 compromettent la circulation en diminuant la visibilité sont interdites à l'intérieur
 des alignements; si elles existent déjà, elles doivent être enlevées à la demande du propriétaire de la route (art. 51, 1er al. de la loi fédérale).
-
-9
-
-732.181
-
 Art. 18
 Installations temporaires de protection
 1
@@ -411,12 +409,12 @@ Réclame extérieure et sur la voie publique
 1
 Toute réclame et toute annonce sont interdites à l'intérieur de l'alignement
 des routes nationales.
-2
-
 La loi fédérale sur la circulation routière2) (art. 53 de la loi fédérale) et, sous
 réserve des dispositions d'exécution du Conseil fédéral, l'ordonnance cantonale du 30 juin 1939 concernant la réclame extérieure et sur la voie publique 3)
 s'appliquent aux réclames et annonces aux abords des routes nationales à
 l'extérieur de l'alignement.
+2
+
 3
 
 1)
@@ -424,7 +422,6 @@ l'extérieur de l'alignement.
 3)
 
 …*
-
 Abrogée par L du 4. 6. 2008 sur les routes (LR); RSB 732.11
 RS 741.01
 Abrogée, actuellement D du 28. 1. 2009 concernant la procédure d'octroi du permis de
@@ -444,9 +441,8 @@ et du service sanitaire sur les routes nationales et il peut participer à la co
 
 La coordination des services de sécurité intervenant sur les routes nationales
 incombe à la Direction de la sécurité. *
-3
-
 Les dispositions générales régissant les divers services de sécurité sont applicables au demeurant.
+3
 
 6 Dispositions finales1) *
 Art. 21
@@ -519,6 +515,7 @@ Décision
 02.02.2022
 02.02.2022
 02.02.2022
+19.10.2022
 
 Entrée en vigueur
 08.04.1961
@@ -561,6 +558,7 @@ Entrée en vigueur
 01.03.2022
 01.03.2022
 01.03.2022
+01.01.2023
 
 Elément
 
@@ -608,6 +606,7 @@ Art. 6 al. 1
 Art. 6 al. 4
 Art. 8 al. 1
 Art. 8 al. 7
+Art. 6 al. 1
 
 première version
 introduit
@@ -624,6 +623,7 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -690,10 +690,41 @@ modifié
 22-010
 22-010
 22-010
+22-088
 
 732.181
+Décision
+19.10.2022
+19.10.2022
+19.10.2022
 
 12
+Entrée en vigueur
+01.01.2023
+01.01.2023
+01.01.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 4
+Art. 8 al. 1
+Art. 8 al. 7
+
+modifié
+modifié
+modifié
+
+22-088
+22-088
+22-088
+
+13
+
+732.181
 
 Tableau des modifications par disposition
 Elément
@@ -706,6 +737,8 @@ Art. 3 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
+Art. 6 al. 1
+Art. 6 al. 4
 Art. 6 al. 4
 Art. 6 al. 4
 Art. 6 al. 4
@@ -715,7 +748,9 @@ Art. 7 al. 2
 Art. 7 al. 3
 Art. 8 al. 1
 Art. 8 al. 1
+Art. 8 al. 1
 Art. 8 al. 3
+Art. 8 al. 7
 Art. 8 al. 7
 Art. 8 al. 7
 Art. 8 al. 7
@@ -737,9 +772,6 @@ Art. 18 al. 1
 Art. 19 al. 1
 Art. 20 al. 3
 Titre 5
-Art. 20a
-Art. 20a al. 2
-Titre 6
 
 03.03.1961
 24.06.2020
@@ -747,19 +779,23 @@ Titre 6
 25.08.2010
 24.06.2020
 02.02.2022
+19.10.2022
 25.08.2010
 24.06.2020
 02.02.2022
+19.10.2022
 24.06.2020
 24.06.2020
 02.12.1992
 02.12.1992
 25.08.2010
 02.02.2022
+19.10.2022
 24.06.2020
 25.08.2010
 24.06.2020
 02.02.2022
+19.10.2022
 24.06.2020
 24.06.2020
 24.06.2020
@@ -778,9 +814,6 @@ Titre 6
 24.06.2020
 20.12.2000
 03.12.1986
-03.12.1986
-24.06.2020
-03.12.1986
 
 Entrée en vigueur
 08.04.1961
@@ -789,19 +822,23 @@ Entrée en vigueur
 01.11.2010
 01.08.2020
 01.03.2022
+01.01.2023
 01.11.2010
 01.08.2020
 01.03.2022
+01.01.2023
 01.08.2020
 01.08.2020
 31.12.1992
 31.12.1992
 01.11.2010
 01.03.2022
+01.01.2023
 01.08.2020
 01.11.2010
 01.08.2020
 01.03.2022
+01.01.2023
 01.08.2020
 01.08.2020
 01.08.2020
@@ -819,9 +856,6 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.01.2001
-27.02.1987
-27.02.1987
-01.08.2020
 27.02.1987
 
 Modification
@@ -863,11 +897,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 introduit
-introduit
-modifié
-modifié
 
 1961 d 34 | f 37
 20-065
@@ -875,19 +910,23 @@ modifié
 10-68
 20-065
 22-010
+22-088
 10-68
 20-065
 22-010
+22-088
 20-065
 20-065
 1992 d 440 | f 461
 1992 d 440 | f 461
 10-68
 22-010
+22-088
 20-065
 10-68
 20-065
 22-010
+22-088
 20-065
 20-065
 20-065
@@ -906,10 +945,36 @@ modifié
 20-065
 01-9
 1986 d 339 | f 349
+
+732.181
+
+14
+
+Elément
+
+Décision
+
+Art. 20a
+Art. 20a al. 2
+Titre 6
+
+03.12.1986
+24.06.2020
+03.12.1986
+
+Entrée en vigueur
+27.02.1987
+01.08.2020
+27.02.1987
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+modifié
+
 1986 d 339 | f 349
 20-065
 1986 d 339 | f 349
-
-13
-
-732.181
