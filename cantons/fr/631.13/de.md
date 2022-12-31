@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.13"
 title: "Verordnung über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/6910/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/8647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Fälligkeit und den Bezug der Steuerforderungen
 
-vom 13.02.2001 (Fassung in Kraft getreten am 01.01.2022)
+vom 13.02.2001 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,13 +49,13 @@ beschliesst:
 
 ###### Art. 3 Allgemeiner Fälligkeitstermin
 
-<sup>1</sup> Die Differenz zwischen dem gemäss Veranlagung geschuldeten Steuerbetrag und dem provisorisch als Akontozahlungen fakturierten Betrag wird am allgemeinen Fälligkeitstermin fällig. Sie muss am 30. Tag nach der Eröffnung der Schlussabrechnung bezahlt sein.
+<sup>1</sup> …
 
 <sup>2</sup> Für natürliche Personen ist der allgemeine Fälligkeitstermin der 30. April des dem Steuerjahr folgenden Jahres.
 
 <sup>3</sup> Für juristische Personen ist der allgemeine Fälligkeitstermin das Ende des vierten Monats nach Abschluss der Steuerperiode.
 
-<sup>4</sup> Für die Steuerpflichtigen am Ende der Steuerpflicht ist der allgemeine Fälligkeitstermin das Eröffnungsdatum der Schlussabrechnung, falls diese vor den in den Absätzen 1 oder 2 festgelegten Daten erstellt wird.
+<sup>4</sup> Für die Steuerpflichtigen am Ende der Steuerpflicht ist der allgemeine Fälligkeitstermin das Eröffnungsdatum der Schlussabrechnung, falls diese vor dem in Absatz 2 festgelegten Datum erstellt wird.
 
 <sup>5</sup> Die KSTV legt den allgemeinen Fälligkeitstermin für die steuerpflichtige Person fest, die einer beschränkten oder besonderen Steuerpflicht unterliegt.
 
@@ -105,9 +105,7 @@ beschliesst:
 
 <sup>1</sup> Das Verfahren der Anrechnung ausländischer Quellensteuern ist dem Verfahren für die Anrechnung der Verrechnungssteuer gleichgestellt.
 
-###### Art. 10 Ausgleichszins
-
-<sup>1</sup> Der Ausgleichszins berechnet sich ab dem allgemeinen Fälligkeitstermin bis zum Eröffnungsdatum der letzten Abrechnung auf der Differenz zwischen der gemäss Veranlagung geschuldeten Steuer und der als Akontozahlungen fakturierten Steuer. Die Verrechnungssteuer, die Einzahlungen und die Übertragungen von Guthaben werden berücksichtigt.
+###### Art. 10 …
 
 ###### Art. 11 Fälligkeit der Schlussabrechnung
 
@@ -119,7 +117,7 @@ beschliesst:
 
 ###### Art. 12 Zwangsvollstreckung
 
-<sup>1</sup> Der Bezug der nicht fristgerecht entrichteten Steuern erfolgt gemäss dem Bundesgesetz vom 11.April 1889 über Schuldbetreibung und Konkurs (SchKG) und dessen Vollzugsbestimmungen.
+<sup>1</sup> Der Bezug der nicht fristgerecht entrichteten Steuern erfolgt gemäss dem Bundesgesetz vom 11.April 1889 über Schuldbetreibung und Konkurs (SchKG)[^1] und dessen Vollzugsbestimmungen.
 
 <sup>2</sup> ...
 
@@ -155,6 +153,9 @@ BL/AGS 2001 f 22 / d 22
 | 06.09.2021 | Art. 9 Abs. 1 | geändert | 01.01.2022 | 2021_105 |
 | 06.09.2021 | Art. 11 Abs. 1 | geändert | 01.01.2022 | 2021_105 |
 | 06.09.2021 | Art. 12a | eingefügt | 01.01.2022 | 2021_105 |
+| 06.12.2022 | Art. 3 Abs. 1 | aufgehoben | 01.01.2023 | 2022_126 |
+| 06.12.2022 | Art. 3 Abs. 4 | geändert | 01.01.2023 | 2022_126 |
+| 06.12.2022 | Art. 10 | aufgehoben | 01.01.2023 | 2022_126 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -163,12 +164,17 @@ BL/AGS 2001 f 22 / d 22
 | Erlass | Grunderlass | 13.02.2001 | 01.01.2001 | BL/AGS 2001 f 22 / d 22 |
 | Erlasstitel | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Ingress | geändert | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 3 Abs. 1 | aufgehoben | 06.12.2022 | 01.01.2023 | 2022_126 |
+| Art. 3 Abs. 4 | geändert | 06.12.2022 | 01.01.2023 | 2022_126 |
 | Art. 8 Abs. 1 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 8 Abs. 2 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 8 Abs. 3 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 8 Abs. 4 | aufgehoben | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 9 | Titel geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 9 Abs. 1 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 10 | aufgehoben | 06.12.2022 | 01.01.2023 | 2022_126 |
 | Art. 11 Abs. 1 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 12 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 12a | eingefügt | 06.09.2021 | 01.01.2022 | 2021_105 |
+
+[^1]: SR 281.1

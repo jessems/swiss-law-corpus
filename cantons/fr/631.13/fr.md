@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.13"
 title: "Verordnung über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/6910/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/8647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant l'échéance et la perception des créances fiscales
 
-du 13.02.2001 (version entrée en vigueur le 01.01.2022)
+du 13.02.2001 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,13 +49,13 @@ Arrête:
 
 ###### Art. 3 Terme général d'échéance
 
-<sup>1</sup> La différence entre le montant de l'impôt dû selon la taxation et le montant provisoire facturé au titre d'acomptes est échue au terme général d'échéance. Elle doit être payée le trentième jour qui suit la date de notification du décompte.
+<sup>1</sup> …
 
 <sup>2</sup> Pour les personnes physiques, le terme général d'échéance est fixé au 30 avril de l'année qui suit l'année fiscale.
 
 <sup>3</sup> Pour les personnes morales, le terme général d'échéance est fixé à la fin du quatrième mois qui suit la clôture de la période fiscale.
 
-<sup>4</sup> Pour les contribuables en fin d'assujettissement, le terme général d'échéance est fixé à la date de notification du décompte si ce dernier est établi avant la date retenue dans les alinéas 1 ou 2.
+<sup>4</sup> Pour les contribuables en fin d'assujettissement, le terme général d'échéance est fixé à la date de notification du décompte si ce dernier est établi avant la date retenue dans l'alinéa 2.
 
 <sup>5</sup> Le SCC fixe le terme général d'échéance pour le contribuable qui présente un assujettissement partiel ou particulier.
 
@@ -105,9 +105,7 @@ Arrête:
 
 <sup>1</sup> Le traitement de l'imputation d'impôts étranger à la source est assimilé au traitement de l'imputation de l'impôt anticipé.
 
-###### Art. 10 Intérêt compensatoire
-
-<sup>1</sup> L'intérêt compensatoire est calculé à partir du terme général d'échéance jusqu'à la date de notification du dernier décompte sur la différence entre l'impôt dû selon la taxation et l'impôt facturé au titre d'acomptes. L'impôt anticipé, les versements et les transferts de crédits sont pris en compte.
+###### Art. 10 …
 
 ###### Art. 11 Echéance du décompte final
 
@@ -119,7 +117,7 @@ Arrête:
 
 ###### Art. 12 Exécution forcée
 
-<sup>1</sup> La perception des créances fiscales impayées dans les délais a lieu conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) et à ses dispositions d'exécution.
+<sup>1</sup> La perception des créances fiscales impayées dans les délais a lieu conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^1] et à ses dispositions d'exécution.
 
 <sup>2</sup> ...
 
@@ -155,6 +153,9 @@ BL/AGS 2001 f 22 / d 22
 | 06.09.2021 | Art. 9 al. 1 | modifié | 01.01.2022 | 2021_105 |
 | 06.09.2021 | Art. 11 al. 1 | modifié | 01.01.2022 | 2021_105 |
 | 06.09.2021 | Art. 12a | introduit | 01.01.2022 | 2021_105 |
+| 06.12.2022 | Art. 3 al. 1 | abrogé | 01.01.2023 | 2022_126 |
+| 06.12.2022 | Art. 3 al. 4 | modifié | 01.01.2023 | 2022_126 |
+| 06.12.2022 | Art. 10 | abrogé | 01.01.2023 | 2022_126 |
 
 # Tableau des modifications – Par article
 
@@ -163,12 +164,17 @@ BL/AGS 2001 f 22 / d 22
 | Acte | acte de base | 13.02.2001 | 01.01.2001 | BL/AGS 2001 f 22 / d 22 |
 | Titre de l'acte | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Préambule | modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 3 al. 1 | abrogé | 06.12.2022 | 01.01.2023 | 2022_126 |
+| Art. 3 al. 4 | modifié | 06.12.2022 | 01.01.2023 | 2022_126 |
 | Art. 8 al. 1 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 8 al. 2 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 8 al. 3 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 8 al. 4 | abrogé | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 9 | titre modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 9 al. 1 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 10 | abrogé | 06.12.2022 | 01.01.2023 | 2022_126 |
 | Art. 11 al. 1 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 12 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 12a | introduit | 06.09.2021 | 01.01.2022 | 2021_105 |
+
+[^1]: RS 281.1
