@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.715"
 title: "Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185635/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23596"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ e. Data Science,
 f. Electrical Engineering,
 g. Energy and Environment,
 h. Mechanical Engineering,
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 1
 
@@ -132,7 +132,7 @@ wurden. Die Studienleitung kann auf Antrag des Advisors in begründeten Fällen 
 «Masterarbeit» kann eine Nachbesserung angeboten werden. Der
 Advisor entscheidet über Art und Zeitpunkt der Nachbesserung.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 3
 
@@ -156,8 +156,8 @@ Modulnoten. Die Modulnoten werden nach ECTS-Credits4 gewichtet.
 
 Titel
 
-§ 17. Das Masterstudium wird mit dem Titel «Master of Science
-ZFH in Engineering mit Vertiefung in [Vertiefungsrichtung]» abgeschlossen.
+§ 17.5 Das Masterstudium wird mit dem Titel «Master of Science
+ZHAW in Engineering mit Vertiefung in [Vertiefungsrichtung]» abgeschlossen.
 
 F. Schlussbestimmung
 Aufhebung bisherigen Rechts
@@ -172,7 +172,6 @@ Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in d
 22. August 2019 geltenden Regelung übertreten.
 2 Im Übrigen gilt die Studienordnung gemäss der Änderung vom
 22. August 2019.
-
 1
 
 OS 70, 17; Begründung siehe ABl 2014-12-19. Vom Fachhochschulrat genehmigt am 9. Dezember 2014.
@@ -181,6 +180,8 @@ OS 70, 17; Begründung siehe ABl 2014-12-19. Vom Fachhochschulrat genehmigt am 9
 seit 1. April 2020.
 4 Fassung gemäss B vom 22. August 2019 (OS 75, 35; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
+5 Fassung gemäss B vom 2. Juni 2022 (OS 77, 513; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
 
@@ -195,12 +196,12 @@ Der Anhang zur Studienordnung für den Masterstudiengang Engineering an der Zür
 weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher
 Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 5
