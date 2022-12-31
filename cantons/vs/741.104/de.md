@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211858/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 über den Tarif der Gebühren und Kosten im
 Bereich der Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr
-vom 15.12.2021 (Stand 01.01.2022)
+vom 15.12.2021 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)
@@ -63,7 +63,7 @@ infolge anderer Umstände, die einen Ersatz erforderlich machen
 Art. 3
 1
 
-Fr. 40
+Lernfahrausweis
 
 Fr. 30
 
@@ -72,31 +72,22 @@ Führerprüfungen
 Führerprüfungen:
 
 a)
-b)
-
-c)
-d)
-
-e)
-
-f)
-g)
-
-2
-
-Lernfahrausweis
 
 Bewilligung zur Prüfung oder zu einer Kontrollfahrt
+b)
 Ausstellen einer neuen Bewilligung nach Verlust,
 Diebstahl oder infolge anderer Umstände, die
 den Ersatz erforderlich machen
+c)
 theoretische Basisprüfung
-zusätzliche theoretische Prüfungen für die Kategorien C oder D oder die Unterkategorien C1
+d) * zusätzliche theoretische Prüfungen für die Kategorien C oder D oder die Unterkategorien C1
 oder D1
-Prüfung über die Zusatztheorie, welche zum Erstellen der Bewilligung für gewerbsmässige Personenbeförderung für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1
+e) * Prüfung über die Zusatztheorie, welche zum Erstellen der Bewilligung für gewerbsmässige Personenbeförderung für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1
 oder C1 oder der Spezialkategorie F gefordert
 wird
+f)
 individuelle Theorieprüfung auf Gesuch hin
+g)
 praktische Prüfung:
 1.
 Kategorie A, Unterkategorie A1
@@ -108,14 +99,16 @@ Kategorie C, CE, Unterkategorie C1, D1
 4.
 Kategorie D
 
-Fr. 10
-
-Fr. 10
-Fr. 30
-
-Fr. 80
+2
 
 Fr. 40
+
+Fr. 10
+Fr. 10
+Fr. 30
+Fr. 30
+
+Fr. 30
 Fr. 90
 Fr. 80
 Fr. 90
@@ -125,21 +118,13 @@ Fr. 180
 741.104
 5.
 
-h)
-i)
-
-j)
-
-k)
-l)
-m)
-
 zusätzliche praktische Prüfung, welche zum
 Erstellen der Bewilligung für gewerbsmässige Transporte für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1 oder C1 oder der Spezialkategorie
 F gefordert wird
 Fr. 90
-Theorieprüfung CZV
-Fr. 80
+h) * Theorieprüfung CZV
+Fr. 60
+i)
 besondere Prüfungen: für nachfolgende besondere Prüfungen, die von
 der Behörde angeordnet werden, wird eine Gebühr zwischen Fr. 30
 und Fr. 180 je nach Umfang der Leistung erhoben, wenn die Gebühr
@@ -147,16 +132,18 @@ dafür nicht in diesem Reglement vorgesehen ist: erneute theoretische
 und/oder praktische Prüfung, Kontrollfahrt, praktische Führerprüfung
 mit einem an eine Behinderung angepassten Fahrzeug, Fahreignungstest, praktische Führerprüfung der Kategorien G oder M, jede andere
 besondere Prüfung;
+j)
 theoretische, praktische oder besondere Prüfung, für die keine Abmeldung 7 Werktage vor dem vorgesehenen Datum erfolgte: für die
 gewünschte oder angeordnete Prüfung vorgesehene Gebühr;
+k)
 fristgerechte Annullierung einer praktischen Prüfung
 Fr. 20
+l)
 Bewilligung für eine theoretische oder praktische
 Führerprüfung in einem anderen Kanton
 Fr. 30
-Konsultation des Resultats einer Theorieprüfung
-Fr. 30
-
+m) * Konsultation des Resultats einer Theorieprüfung
+Fr. 30 bis 250
 Art. 4
 1
 
@@ -167,7 +154,6 @@ Führerausweis und Bewilligungen:
 a)
 b)
 c)
-
 d)
 e)
 
@@ -181,10 +167,8 @@ Ausstellen eines Führerausweises oder einer Bewilligung nach einem Ausweisentzu
 
 Fr. 50
 Fr. 40
-
 Fr. 120
 Fr. 40
-
 Fr. 50
 
 3
@@ -221,19 +205,17 @@ Fr. 60
 Transport- und Arbeitsanhänger mit einem
 Gesamtgewicht bis und mit 3,50 t
 Fr. 50
-3.
-schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder
+3. * schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder
 gleich 18 t, einschliesslich Fahrzeuge für
 den Transport von Gütern sowie Arbeitskarren und Arbeitsmaschinen; Gesellschaftswagen mit einem Gesamtgewicht bis und
 mit 19,50 t; Transport- und Arbeitsanhänger
 mit einem Gesamtgewicht grösser als 3,50 t
-Fr. 130
-4.
-schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie
+Fr. 100
+4. * schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie
 Arbeitskarren und Arbeitsmaschinen; Gesellschaftswagen mit einem Gesamtgewicht
 grösser als 19,50 t; Landwirtschaftliche
 Fahrzeuge mit einem Gesamtgewicht grösser als 3,50 t
-Fr. 130
+Fr. 120
 5.
 Motorräder, drei- und vierrädrige Kleinmotorfahrzeuge; Anhänger für Motorräder und
 drei- und vierrädrige Kleinmotorfahrzeuge
@@ -255,18 +237,16 @@ Fr. 120
 Transport- und Arbeitsanhänger mit einem
 Gesamtgewicht bis und mit 3,50 t
 Fr. 100
-3.
-schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder
+3. * schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder
 gleich 18 t, einschliesslich Fahrzeuge für
 den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge; Gesellschaftswagen mit einem Gesamtgewicht bis und mit 19,50 t;
 Transport- und Arbeitsanhänger mit einem
 Gesamtgewicht grösser als 3,50 t
-Fr. 260
-4.
-schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie
+Fr. 200
+4. * schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie
 Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge; Gesellschaftswagen mit einem Gesamtgewicht grösser
 als 19,50 t
-Fr. 260
+Fr. 240
 5.
 Motorräder, drei- und vierrädrige Kleinmotorfahrzeuge
 Fr. 100
@@ -303,10 +283,9 @@ Nachkontrolle für Motorfahrzeuge deren
 Gesamtgewicht kleiner oder gleich 3,50 t
 beträgt
 Fr. 30 bis 60
-2.
-Nachkontrolle für Motorfahrzeuge deren
+2. * Nachkontrolle für Motorfahrzeuge deren
 Gesamtgewicht 3,50 t überschreitet
-Fr. 50 bis 130
+Fr. 50 bis 120
 Kontrolle von Spezialfahrzeugen und besondere Arbeiten (Studium
 des Dossiers, mehrere Umbauten oder Änderungen, Messungen der
 Lärm- und Abgasemissionen, Eichen des Zählers, Tests unter Belastung, usw.): nach Zeitaufwand;
@@ -352,7 +331,6 @@ Fr. 50
 Fr. 30
 
 Fr. 50
-
 Fr. 250
 
 Fr. 30
@@ -366,10 +344,8 @@ Sonderbewilligungen:
 a)
 
 b)
-
 c)
 d)
-
 e)
 
 Ausstellen einer Bewilligung zur Benützung öffentlicher Strassen auf
@@ -526,8 +502,8 @@ Schild für Motorfahrrad
 Vignette für Motorfahrrad mit Steuern (Haftpflichtversicherung nicht eingeschlossen)
 Ausserordentliche obligatorische Kontrolle nach
 Polizeirapport
-Erstellungskosten für ein Motorfahrradschild und/
-oder eine Motorfahrrad-Vignette
+Erstellungskosten für ein Motorfahrradschild
+und/oder eine Motorfahrrad-Vignette
 
 Fr. 20
 Fr. 4
@@ -591,7 +567,6 @@ h)
 i)
 
 j)
-
 k)
 l)
 m)
@@ -645,7 +620,6 @@ Fr. 30 bis 50
 
 741.104
 o)
-
 p)
 q)
 r)
@@ -690,7 +664,6 @@ Andere Gebühren und Auslagen:
 a)
 b)
 c)
-
 d)
 e)
 f)
@@ -708,7 +681,6 @@ Bescheinigungen, Erklärungen, Zeugnisse
 
 Fr. 60
 Fr. 30
-
 Fr. 10
 Fr. max. 30
 Fr. 5
@@ -719,61 +691,104 @@ Fr. 20 bis 50
 741.104
 h)
 
-i)
-
-j)
-k)
-l)
-
-m)
-
-n)
-
-o)
-p)
-
-12
-
 Kosten der ärztlichen Untersuchungen, der ärztlichen, psychotechnischen psychologischen und psychiatrischen Gutachten: zu Lasten der
 betroffenen Person mit direkter Bezahlung an die oder das mit dem
 Gutachten betraute Person oder Institut;
+i)
 Nachkontrolle von Unternehmen, die Inhaber eines kollektiven Fahrzeugausweises und von
 Händlerschildern sind
 Fr. 150
+j)
 Haftpflichtversicherung: gemäss Tarif der Versicherungsgesellschaften;
+k)
 jedes Mal, wenn die Kosten der Dienstleistung nach Zeitaufwand berechnet werden, kostet die Arbeitsstunde Fr. 120 pro Person;
+l)
 zu nach Zeitaufwand berechneten Beträgen kommen die Reisekosten,
 welche eine nach Buchstabe d berechnete Stundenentschädigung und
 eine Kilometerentschädigung von Fr. 0,70 pro tatsächlich zurückgelegtem Kilometer umfassen. Die Reisekosten werden nicht erhoben bei
 Führer-prüfungen und bei Kontrollen von landwirtschaftlichen Fahrzeugen, die ausserhalb der offiziellen Kontrollhallen durchgeführt werden;
-Grundausbildung zur Gewährung der Befreiung
+m) Grundausbildung zur Gewährung der Befreiung
 der Einzelprüfung vor der erstmaligen Inverkehrsetzung von typengenehmigten leichten Motorwagen
 Fr. 150
-Verwaltungsgebühren für technische Kontrollen
+n) * Verwaltungsgebühren für technische Kontrollen
 von landwirtschaftlichen Fahrzeugen durch Delegationsbetriebe
-Fr. 20
+Fr. 10
+o)
 Expressversand
 Fr. 20 bis 40
+p)
 andere nicht in diesem Reglement vorgesehene Dienstleistungen:
 nach ihrer Wichtigkeit.
+
+12
 
 741.104
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.12.2021
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, m)
+Art. 5 Abs. 1, a), 3.
+Art. 5 Abs. 1, a), 4.
+Art. 5 Abs. 1, b), 3.
+Art. 5 Abs. 1, b), 4.
+Art. 5 Abs. 1, d), 2.
+Art. 13 Abs. 1, n)
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 RO/AGS 2021-176
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
 
 13
 
@@ -782,17 +797,67 @@ RO/AGS 2021-176
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, m)
+Art. 5 Abs. 1, a), 3.
+Art. 5 Abs. 1, a), 4.
+Art. 5 Abs. 1, b), 3.
+Art. 5 Abs. 1, b), 4.
+Art. 5 Abs. 1, d), 2.
+Art. 13 Abs. 1, n)
 
 14
 
 Beschluss
 15.12.2021
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 RO/AGS 2021-176
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105

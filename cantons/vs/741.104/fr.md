@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211858/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Règlement
 fixant le tarif des émoluments et des frais en
 matière d'admission des personnes et des
 véhicules à la circulation routière
-du 15.12.2021 (état 01.01.2022)
+du 15.12.2021 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la circulation routière du 19 décembre 1958 (LCR) et
@@ -52,10 +52,9 @@ a)
 
 délivrance d'un permis d'élève conducteur
 
-Fr. 40
-
 * Tableaux des modifications à la fin du document
 
+Fr. 40
 1
 
 741.104
@@ -73,34 +72,24 @@ Examens de conduite
 Examens de conduite:
 
 a)
-b)
-
-c)
-d)
-e)
-
-f)
-g)
-
-h)
-
-2
-
-Fr. 30
 
 autorisation de se présenter à un examen ou à
 une course de contrôle
+b)
 établissement d'une nouvelle autorisation suite à
 perte, vol, changement d’adresse ou toute autre
 circonstance nécessitant son remplacement
+c)
 examens théoriques de base
-examen théorique complémentaire pour les catégories C ou D ou les sous-catégories C1 ou D1
-examen portant sur la théorie complémentaire
+d) * examen théorique complémentaire pour les catégories C ou D ou les sous-catégories C1 ou D1
+e) * examen portant sur la théorie complémentaire
 exigée pour la délivrance de l'autorisation de
 transporter des personnes à titre professionnel
 aux titulaires d'un permis de conduire des catégories B ou C, des sous-catégories B1 ou C1 ou
 de la catégorie spéciale F
+f)
 examen théorique individuel sur requête
+g)
 examen pratique:
 1.
 catégorie A, sous-catégorie A1
@@ -116,15 +105,18 @@ examen complémentaire pratique exigé
 pour la délivrance de l'autorisation d'effectuer des transports à titre professionnel aux
 titulaires d'un permis de conduire des catégories B ou C, des sous-catégories B1 ou
 C1 ou de la catégorie spéciale F
-examen théorique OACP
+h) * examen théorique OACP
+
+2
+
+Fr. 30
 
 Fr. 10
-
 Fr. 10
 Fr. 30
-Fr. 80
+Fr. 30
 
-Fr. 40
+Fr. 30
 Fr. 90
 Fr. 80
 Fr. 90
@@ -132,16 +124,10 @@ Fr. 135
 Fr. 180
 
 Fr. 90
-Fr. 80
+Fr. 60
 
 741.104
 i)
-
-j)
-
-k)
-l)
-m)
 
 examens particuliers: pour les examens particuliers suivants ordonnés
 par l'autorité, il sera perçu un émolument fixé entre Fr. 30 et Fr. 180
@@ -149,17 +135,19 @@ selon l'importance de la prestation, si l'émolument pour cette dernière
 n'est pas prévu dans le présent règlement: nouvel examen théorique
 et/ou pratique, course de contrôle, examen pratique de conduite d’un
 véhicule adapté à un handicap, test psychotechnique, examen pratique des catégories G ou M, tout autre examen particulier;
+j)
 examen théorique, pratique ou particulier non décommandé 7 jours
 ouvrables avant le jour fixé: émolument prévu pour l'examen sollicité
 ou ordonné;
+k)
 annulation dans le délai fixé d'un rendez-vous
 pour un examen pratique
 Fr. 20
+l)
 autorisation de subir l'examen de conduite (théorie et/ou pratique) dans un autre canton
 Fr. 30
-consultation du résultat d'un examen théorique
-Fr. 30
-
+m) * consultation du résultat d'un examen théorique
+de Fr. 30 à Fr. 250
 Art. 4
 1
 
@@ -220,24 +208,22 @@ Fr. 60
 remorques de transport et de travail dont le
 poids total est inférieur ou égal à 3,50 t
 Fr. 50
-3.
-voitures automobiles lourdes dont le poids
+3. * voitures automobiles lourdes dont le poids
 total est supérieur à 3,50 t mais inférieur ou
 égal à 18 t comprenant les véhicules pour
 le transport de choses, les chariots et les
 machines de travail; autocars dont le poids
 total est inférieur ou égal à 19,50 t; remorques de transport et de travail dont le
 poids total est supérieur à 3,50 t
-Fr. 130
-4.
-voitures automobiles lourdes dont le poids
+Fr. 100
+4. * voitures automobiles lourdes dont le poids
 total est supérieur à 18 t comprenant les
 véhicules pour le transport de choses, les
 chariots et les machines de travail; autocars
 dont le poids total est supérieur à 19,50 t;
 véhicules agricoles dont le poids total est
 supérieur à 3,50 t
-Fr. 130
+Fr. 120
 5.
 motocycles, tricycles et quadricycles à moteur; remorques attelées aux motocycles,
 tricycles et quadricycles à moteur
@@ -253,7 +239,7 @@ poids total est inférieur ou égal à 3,50 t
 Fr. 100
 
 741.104
-3.
+3. *
 
 c)
 
@@ -270,14 +256,13 @@ autocars dont le poids total est inférieur ou
 égal à 19,50 t; remorques de transport et
 de travail dont le poids total est supérieur à
 3,50 t
-Fr. 260
-4.
-voitures automobiles lourdes dont le poids
+Fr. 200
+4. * voitures automobiles lourdes dont le poids
 total est supérieur à 18 t comprenant les
 véhicules pour le transport de choses, les
 chariots et les machines de travail, les véhicules agricoles; autocars dont le poids total
 est supérieur à 19,50 t
-Fr. 260
+Fr. 240
 5.
 motocycles, tricycles et quadricycles à moteur
 Fr. 100
@@ -303,10 +288,9 @@ contrôle complémentaire pour les véhicules
 dont le poids total est inférieur ou égal à
 3,50 t
 Fr. 30 à Fr. 60
-2.
-contrôle complémentaire pour les véhicules
+2. * contrôle complémentaire pour les véhicules
 dont le poids total est supérieur à 3,50 t
-Fr. 50 à Fr.130
+Fr. 50 à Fr.120
 contrôles des véhicules spéciaux et travaux particuliers (étude du dossier, cumul de transformations ou de modifications, mesures des émissions sonores ou polluantes, étalonnage de compteur, tests en charge,
 etc.): selon le temps consacré;
 
@@ -315,7 +299,6 @@ etc.): selon le temps consacré;
 741.104
 f)
 g)
-
 h)
 i)
 
@@ -336,7 +319,6 @@ Permis de circulation:
 a)
 b)
 c)
-
 d)
 
 e)
@@ -360,11 +342,9 @@ Art. 7
 
 Fr. 50
 Fr. 50
-
 Fr. 30
 
 Fr. 50
-
 Fr. 250
 
 Fr. 30
@@ -394,10 +374,8 @@ Fr. 120
 3.
 
 b)
-
 c)
 d)
-
 e)
 
 véhicule dont le poids total est supérieur à
@@ -473,7 +451,6 @@ g)
 
 h)
 i)
-
 j)
 
 8
@@ -623,14 +600,11 @@ h)
 i)
 
 j)
-
 k)
 l)
 m)
 n)
-
 o)
-
 p)
 q)
 r)
@@ -725,7 +699,6 @@ g)
 h)
 
 i)
-
 j)
 k)
 
@@ -758,39 +731,30 @@ du temps consacré, le prix de l’heure est de Fr. 120 par personne;
 741.104
 l)
 
-m)
-
-n)
-o)
-p)
-
-12
-
 aux montants facturés en fonction du temps consacré, s’ajoutent les
 frais de déplacement qui comprennent une indemnité horaire calculée
 conformément à la lettre d ci-devant et une indemnité de Fr. 0,70 par
 kilomètre effectif parcouru. Les frais de déplacement ne sont pas perçus pour les examens de conduite ainsi que pour les contrôles des véhicules agricoles effectués à l’extérieur des halles officielles de
 contrôle;
-formation de base pour l'octroi de la dispense de
+m) formation de base pour l'octroi de la dispense de
 contrôle individuel précédant la première mise en
 circulation pour les véhicules automobiles légers
 réceptionnés
 Fr. 150
-émoluments administratifs pour l’expertise agricole des délégataires
-Fr. 20
+n) * émoluments administratifs pour l’expertise agricole des délégataires
+Fr. 10
+o)
 envoi EXPRESS
 Fr. 20 à Fr. 40
+p)
 autres prestations non prévues par le présent règlement: selon leur importance.
+
+12
 
 741.104
 
 Tableau des modifications par date de décision
-Décision
-15.12.2021
-
-Entrée en
-vigueur
-01.01.2022
+Adoption
 
 Elément
 
@@ -798,12 +762,72 @@ Modification
 
 Source publication
 
+15.12.2021
+
+Entrée en
+vigueur
+01.01.2022
+
 Acte législatif
+
+RO/AGS 2021-176
+
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 3 al. 1, h)
+Art. 3 al. 1, m)
+Art. 5 al. 1, a), 3.
+Art. 5 al. 1, a), 4.
+Art. 5 al. 1, b), 3.
+Art. 5 al. 1, b), 4.
+Art. 5 al. 1, d), 2.
+Art. 13 al. 1, n)
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-RO/AGS 2021-176
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
 
 13
 
@@ -812,17 +836,50 @@ RO/AGS 2021-176
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
 
 15.12.2021
 
-14
-
 Entrée en
 vigueur
 01.01.2022
+
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 3 al. 1, h)
+Art. 3 al. 1, m)
+Art. 5 al. 1, a), 3.
+Art. 5 al. 1, a), 4.
+Art. 5 al. 1, b), 3.
+Art. 5 al. 1, b), 4.
+Art. 5 al. 1, d), 2.
+Art. 13 al. 1, n)
+
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+14
 
 Modification
 
@@ -830,5 +887,25 @@ Source publication
 
 première
 version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 RO/AGS 2021-176
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
+RO/AGS 2022-105
