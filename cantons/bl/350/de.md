@@ -1,2090 +1,718 @@
 ---
 jurisdiction: "BL"
 number: "350"
-title: "Gesetz über die Versicherung von Gebäuden und Grundstücken"
+title: "Gebäudeversicherungsgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/221748/de"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350/versions/3484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2722"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 350
 
-Gesetz
-über die Versicherung von Gebäuden und Grundstücken *
-(Sachversicherungsgesetz)
-Vom 12. Januar 1981 (Stand 1. Januar 2018)
-Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
-
-1 Zweck und Organisation
-§ 1*
-Zweck
-1
-Dieses Gesetz bezweckt eine umfassende Regelung der Versicherung von
-Gebäuden und Grundstücken.
-§ 2
-Trägerschaft
-1
-Unter dem Namen Basellandschaftliche Gebäudeversicherung (im folgenden:
-BGV) besteht eine Anstalt des öffentlichen Rechts mit eigener Rechtspersönlichkeit und Sitz in Liestal.
-2
-Sie haftet für ihre Verbindlichkeiten ausschliesslich mit ihrem Vermögen. Eine
-Haftung des Kantons besteht nicht.
-§ 3
-Aufgaben
-1
-Die BGV versichert Gebäude und Grundstücke gegen die im Gesetz genann ten Gefahren.
-2
-... *
-§ 4
-Landrat
-1
-Dem Landrat obliegt die Oberaufsicht über die Beteiligungen gemäss Gesetz
-vom 15. Juni 20172) über die Beteiligungen (PCGG). *
-2
-…*
-§ 5
-Regierungsrat
-1
-Der Regierungsrat erlässt die erforderlichen allgemeinen Bestimmungen zum
-Vollzug dieses Gesetzes.
-1) In der Volksabstimmung vom 5. April 1981 angenommen.
-2) GS 2017.077, SGS 314
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-2
-
-350
-
-Er wählt die Mitglieder der Verwaltungskommission, den Präsidenten bzw. die
-Präsidentin der Verwaltungskommission und die Kontrollstelle. *
-3
-Er kann kantonale Ämter zur Mitwirkung beim Vollzug dieses Gesetzes verpflichten.
-4
-Er bestimmt die Höhe der jährlichen Beiträge, die die privaten Versicherungs gesellschaften der BGV zur Förderung der Schadenverhütung und -bekämpfung zu leisten haben. *
-2
-
-§ 6
-Verwaltungskommission
-1
-Die Verwaltungskommission besteht aus 7 Mitgliedern, darin eingeschlossen
-der Präsident bzw. die Präsidentin. Sie wird auf eine Amtsdauer von 4 Jahren
-gewählt. *
-2
-…*
-3
-Die Verwaltungskommission:
-a.
-beaufsichtigt die Geschäftsführung der Direktion;
-b.
-genehmigt den jährlichen Voranschlag;
-c. * erstattet Geschäftsberichte und Jahresrechnungen zuhanden des Regierungsrates;
-d.
-wählt die Direktion, das erforderliche Personal sowie die nebenamtlichen
-Schätzer;
-e.
-entscheidet über die Zeichnungsberechtigung;
-f.
-setzt den massgebenden Versicherungsindex fest;
-g. * bestimmt im Rahmen der gesetzlichen Vorschriften die Grundprämien
-und die Prämienzuschläge (kurz: Versicherungsprämien);
-gbis. * legt die Präventions- und Interventionsbeiträge fest,
-h.
-genehmigt die Rückversicherungsverträge;
-i.
-entscheidet über die Anlage der Reserven;
-k.
-regelt das Verfahren zur Festsetzung der Versicherungswerte und der
-Entschädigung im Schadenfall;
-l.
-erlässt Richtlinien über den Selbstbehalt und die Verzinsung der Entschädigungen;
-m. erlässt Richtlinien über die Bauversicherung;
-n.
-setzt die allgemeinen Versicherungsbedingungen für die Wasserschadenversicherung und die Prämien hiefür fest;
-o.
-erlässt Richtlinien über die Schadenberechnung bei der Grundstückversicherung;
-p.
-regelt den Einbezug ausgeschlossener Gefahren in die Versicherung.
-§ 7
-Direktion
-1
-Die Direktion besteht aus dem Direktor und dessen Stellvertreter.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-3
-
-350
-
-Sie leitet die BGV, vertritt sie nach aussen und führt die Beschlüsse der Verwaltungskommission aus.
-2
-
-§ 8
-Kontrollstelle
-1
-Die Kontrollstelle besteht aus 3 fachkundigen Mitgliedern. Diese werden für
-eine Amtsdauer von 4 Jahren gewählt.
-2
-Die Kontrollstelle hat die Betriebsrechnung und die Bilanz auf deren Richtigkeit zu prüfen und zu untersuchen, ob die Darstellung des Geschäftsergebnisses und der Vermögenslage den tatsächlichen Verhältnissen entspricht.
-
-2 Gebäudeversicherung
-2.1 Versicherungspflicht und -werte
-§ 9
-Versicherungspflicht
-1
-Sämtliche Gebäude im Kantonsgebiet sind bei der BGV gegen Feuer- und
-Elementarschäden zu versichern. Eine anderweitige Versicherung ist nicht zulässig.
-§ 10
-Beginn und Ende der Versicherung
-1
-Die Versicherungspflicht beginnt bei Neubauten und wertvermehrenden Ausbauten mit der Inangriffnahme der Bauarbeiten.
-2
-Die Versicherungspflicht endet mit dem Abbruch oder einem Totalschaden
-des Gebäudes.
-§ 11
-Versicherungswerte
-1
-Die Gebäude sind zum Neuwert versichert.
-2
-Die BGV kann, solange wichtige Gründe vorliegen, ein Gebäude zum Zeitwert versichern oder mit dem Eigentümer eine feste Versicherungssumme vereinbaren.
-§ 12
-Baukostenänderung
-1
-Die Verwaltungskommission hat wesentliche Änderungen der Baukosten jährlich durch eine allgemeine Erhöhung oder Ermässigung der Versicherungswerte zu berücksichtigen. Ausgenommen sind feste Versicherungssummen gemäss § 11 Absatz 2.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-4
-
-350
-
-2.2 Versicherte Gefahren
-§ 13
-Feuerschäden
-1
-Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
-a.
-Feuer, Rauch oder Hitze,
-b.
-Blitzschlag,
-c.
-Explosion.
-2
-Nicht vergütet werden Schäden, die durch Abnutzung oder durch ordentlichen
-Gebrauch der versicherten Sache entstanden sind.
-3
-Schäden an Gebäuden, die durch herabstürzende Luftfahrzeuge oder Teile
-davon verursacht worden sind, hat die Gebäudeversicherung zu vergüten, soweit nicht ein Dritter hiefür ersatzpflichtig ist.
-§ 14
-Elementarschäden
-1
-Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
-a.
-Sturmwind,
-b.
-Hagel,
-c.
-Hochwasser, Überschwemmung,
-d.
-Lawinen, Schneedruck oder Schneerutsch,
-e.
-Steinschlag oder Erdrutsch.
-2
-Nicht versichert sind:
-a.
-Schäden, die nicht durch eines der in Absatz 1 genannten Elementarereignisse selbst an versicherten Gebäuden verursacht worden sind,
-b.
-Schäden, die nicht durch eine Einwirkung von aussergewöhnlicher Heftigkeit entstanden sind,
-c.
-Schäden, die durch künstliche Eingriffe, durch andauernde Einwirkung
-von Wasser oder durch Bodenbewegung allmählich entstanden sind,
-d.
-Schäden, die voraussehbar waren und durch rechtzeitige, zumutbare
-Massnahmen hätten verhindert werden können, wie Schäden zufolge ungeeigneten Baugrundes, nicht fachgerechter Planung oder Ausführung
-von Hoch- oder Tiefbauarbeiten oder mangelhaften Gebäudeunterhaltes
-sowie Schäden, die sich erfahrungsgemäss periodisch wiederholen können.
-§ 15
-Nebenleistungen
-1
-Die BGV vergütet ferner:
-a.
-notwendige Abbruch- und Räumungskosten, soweit sie das Gebäude
-betreffen, höchstens jedoch bis 10% der Entschädigung,
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-5
-
-350
-
-b.
-
-die Kosten der zum Schutze noch vorhandener Gebäudeteile erforderlichen Vorkehren; dienen diese Vorkehren nicht nur dem Schutz der Überreste des Gebäudes oder eines Gebäudeteils, vergütet die BGV den ihrem Interesse entsprechenden Kostenanteil,
-für unbenützbar gewordene Wohnräume den Mietzins während längstens
-12 Monaten; massgebend ist der Mietzins für den Wohnraum in unmöbliertem Zustand.
-
-c.
-
-§ 16
-Ausschlüsse
-1
-Nicht vergütet werden Schäden an Gebäuden, die unmittelbar oder mittelbar
-durch Veränderungen der Atomkernstruktur, Raumfahrzeuge, Erdbeben,
-Wasser aus Stauseen, Massnahmen oder Übungen des Militärs oder von Zivilschutzorganisationen, kriegerische Ereignisse oder innere Unruhen entstanden
-sind.
-2
-Für Schäden, die bei der Planung, Ausführung oder Überwachung von Bauarbeiten vom Eigentümer oder von Dritten schuldhaft herbeigeführt worden sind,
-haftet die BGV nicht.
-3
-Die Verwaltungskommission kann ausgeschlossene Gefahren ganz oder teilweise in die Versicherung einbeziehen, sobald das zu wirtschaftlich tragbaren
-Bedingungen möglich ist.
-2.3 Berechnung der Entschädigung
-§ 17
-Totalschaden
-1
-Wird ein Gebäude ganz zerstört und wieder hergestellt, vergütet die BGV den
-im Zeitpunkt des Schadens massgebenden Neuwert.
-2
-Übersteigt die Entwertung des Gebäudes im Zeitpunkt des Schadens 50%,
-beschränkt sich die Entschädigung bei Vollschaden und Wiederherstellung auf
-den doppelten Zeitwert.
-3
-Die Frist zur Wiederherstellung des Gebäudes beträgt 3 Jahre. Sie kann in
-besonderen Fällen von der BGV um höchstens 2 Jahre verlängert werden.
-4
-Wird das Gebäude nicht wieder hergestellt, ist bei Vollschaden dessen Ver kehrswert zu vergüten. Die Entschädigung bei Nichtwiederherstellung darf diejenige für Wiederherstellung nicht übersteigen.
-§ 18
-Schaden an unvollendeten Gebäuden
-1
-Bei unvollendeten Gebäuden sind nur die zur Zeit des Schadenereignisses
-eingebauten und mit dem Gebäude zu versichernden Teile und Einrichtungen
-zu entschädigen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-6
-
-350
-
-§ 19
-Sonderfälle
-1
-Für Gebäude, die zum Zeitwert versichert sind, beschränkt sich bei Vollschaden die Entschädigung bei Wiederherstellung auf den Zeitwert.
-2
-Bei Gebäuden, für die eine feste Versicherungssumme vereinbart worden ist,
-beschränkt sich die Entschädigung bei Vollschaden auf diese Summe.
-§ 20
-Teilschäden
-1
-Bei Teilschäden gelten die §§ 15–18 sinngemäss.
-2
-Sind die Wiederherstellungskosten im Vergleich zum entstandenen Schaden
-unverhältnismässig hoch, kann die BGV eine Minderwertentschädigung ausrichten.
-§ 21
-Abbruchobjekte
-1
-Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht mehr
-benützbar sind, beschränkt sich die Entschädigung auf den Abbruchwert,
-selbst wenn die Gebäude neu erstellt werden.
-2
-Bei Teilschaden an solchen Objekten vergütet die BGV die Kosten einer behelfsmässigen Reparatur, sofern sich eine solche lohnt, höchstens jedoch den
-Abbruchwert.
-2.4 Freiwillige Versicherung
-§ 22
-Versicherung gebäudeähnlicher Objekte
-1
-Der Eigentümer kann gebäudeähnliche Objekte bei der BGV gegen Feuer-,
-Elementar- und Wasserschäden versichern.
-§ 23
-Wasserschadenversicherung
-1
-Der Eigentümer eines Gebäudes kann für sein Gebäude bei der BGV eine
-Wasserschadenversicherung abschliessen.
-§ 24
-Besondere Bestimmungen
-1
-Der Eigentümer und die BGV sind berechtigt, eine freiwillige Versicherung auf
-Ende eines Kalenderjahres schriftlich zu kündigen. Die Kündigungsfrist beträgt
-3 Monate.
-2
-Aus wichtigen Gründen kann die BGV den Abschluss einer freiwilligen Versicherung ablehnen.
-3
-Im übrigen gelten für freiwillige Versicherungen die Bestimmungen dieses
-Gesetzes und das eidgenössische Privatversicherungsrecht sinngemäss.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-7
-
-350
-
-3 Grundstückversicherung
-3.1 Versicherungspflicht
-§ 25
-Grundsatz, Ausnahmen
-1
-Sämtliche Grundstücke im Kanton Basel-Landschaft, ohne die darauf erstellten Gebäude und gebäudeähnlichen Objekte sowie ohne die Fahrhabe, sind
-bei der BGV gegen die in den §§ 26 und 27 genannten Gefahren zu versichern.
-2
-Eine anderweitige Versicherung ist nicht zulässig. In besonderen Fällen kann
-der Regierungsrat für bestimmte Gefahren Ausnahmen bewilligen.
-3
-Bestimmte Grundstücke oder Teile davon können vom Regierungsrat von der
-Versicherungspflicht befreit werden.
-3.2 Versicherte Gefahren
-§ 26
-Elementarschaden
-1
-Die Versicherung erstreckt sich auf Schäden, die durch die nachstehenden
-Naturereignisse entstanden sind: Hochwasser, Überschwemmung, Überführung von Schutt und Geröll, Bodensenkung, Sturmwind, Duftbruch, Schneedruck sowie Erd- und Felsrutsch.
-2
-Nicht versichert sind:
-a.
-Schäden, die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit zurückzuführen sind,
-b.
-Schäden, die durch fortgesetztes Einwirken verursacht worden sind,
-c.
-Schäden, die sich erfahrungsgemäss periodisch wiederholen können,
-d. * Schäden, die voraussehbar waren und deren Entstehen durch rechtzeitige, zumutbare Massnahmen hätten verhindert werden können, namentlich solche, die auf mangelhafte Pflege oder mangelhaften Unterhalt zurückzuführen sind,
-e.
-Schäden, die als Folge künstlicher Erdbewegungen entstanden sind,
-f.
-Schäden, die durch tierische, pflanzliche oder pilzliche Schädlinge verursacht worden sind,
-g.
-Schäden, die als Folge von Frost, Dürre, Nässe oder Hagel entstanden
-sind.
-3
-Nicht gedeckt sind Schäden an Obstertrag und Bodenerträgnissen. *
-4
-§ 16 bleibt vorbehalten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-8
-
-350
-
-§ 27
-Feuerschaden
-1
-Die Versicherung erstreckt sich auf:
-a.
-Blitzschlagschäden an Wald-, Obst- und Zierbäumen,
-b.
-Kulturschäden als Folge von Feuerschäden an Gebäuden oder Fahrhabe, soweit hiefür nicht ein Dritter haftbar ist,
-*
-c.
-...
-2
-Der Regierungsrat kann die Deckung der Feuerversicherung auf weitere
-Landschäden ausdehnen, sofern es sich als notwendig erweist.
-3.3 Berechnung der Entschädigung
-§ 28
-Grundsätze für die Schadenermittlung
-1
-Für die Schadenermittlung gelten folgende Grundsätze:
-a.
-Bei Grundstücken sind die Aufwendungen für die Wiederherstellung des
-früheren Zustandes zu vergüten. Daraus sich ergebende Verbesserungen
-gegenüber dem früheren Zustand hat der Versicherte zu tragen.
-b. * ...
-c. * ...
-d. * Bei beschädigten, gesunden Obst- und Zierbäume werden die Kosten für
-die Wiederbeschaffung der Jungpflanzen gleicher Art sowie die anerkannten Räumungs- und Wiederinstandstellungskosten vergütet.
-*
-e.
-Bei Waldschäden sind die erschwerte Holzhauerei und die Holzentwertung zu vergüten.
-2
-Die Grundsätze für die Schadenermittlung gelten für alle Grundstücke. Für erhöhte Entschädigungsleistungen im Schadenfall hat der Grundeigentümer eine
-Zusatzversicherung abzuschliessen und die hiefür erforderlichen Prämienzuschläge gemäss § 35 zu entrichten.
-3
-Entschädigungsansprüche gegenüber Dritten sowie Beitragsleistungen aller
-Art sind angemessen zu berücksichtigen.
-§ 29
-Auszahlung der Entschädigung
-1
-Die Entschädigung wird erst ausbezahlt, wenn der Schaden sachgemäss behoben ist. Bei Duftbruch und Sturm sowie in besonderen Fällen kann die Entschädigung nach rechtskräftiger Feststellung des Schadens ausbezahlt werden.
-2
-Erfolgt die Behebung des Schadens nicht innert 1 Jahr, verliert der Eigentü mer den Anspruch auf Entschädigung. Aus wichtigen Gründen kann diese Frist
-um höchstens 1 Jahr verlängert werden.
-3
-Eine Minderwertentschädigung kann ausgerichtet werden, wenn:
-a.
-eine Instandstellung nicht möglich ist,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-9
-
-350
-
-b.
-
-eine Instandstellung entsprechend der bisherigen Benützung des Grundstückes nicht nötig ist,
-die Instandstellungskosten im Verhältnis zum bisherigen Ertrag oder gemessen am Wert des Landes unverhältnismässig gross sind.
-
-c.
-
-4 Allgemeine Versicherungsbestimmungen
-4.1 Finanzierung
-§ 30
-Rechnungsführung
-1
-Für die Gebäudeversicherung und die Grundstückversicherung ist getrennt
-Rechnung zu führen. Beide Versicherungen müssen selbsttragend sein.
-§ 31
-Prämiengrundsätze
-1
-Die Prämien sind für beide Versicherungen nach anerkannten versicherungstechnischen Grundsätzen so festzulegen, dass die Einnahmen ausreichen, um:
-a.
-die Schäden zu bezahlen,
-b.
-ausreichende Reserven zu äufnen,
-c. * ...
-d.
-die Verwaltungskosten zu decken.
-2
-Die BGV kann die erforderlichen Rückversicherungsverträge abschliessen
-oder sich Rückversicherungsgemeinschaften anschliessen. Diese Verträge bedürfen der Genehmigung durch die Verwaltungskommission.
-§ 32
-Grundprämien für die Gebäudeverslcherung
-1
-Für die Berechnung der Grundprämien ist die Bauart massgebend.
-§ 33
-Grundprämien für die Grundstückversicherung
-1
-Die Grundprämie setzt sich aus einem Grund- und einem Flächenbetrag zusammen.
-2
-Beiträge aller Art für die Hilfeleistung bei Elementarschäden an Kulturland,
-Kulturen und Wald sind der Rechnung der Grundstückversicherung gutzuschreiben.
-§ 34
-Zuschläge für erhöhte Schadengefahr und -vergütung
-1
-Ist ein Gebäude oder ein Grundstück einer erhöhten Schadengefahr ausgesetzt oder ist mit erhöhter Schadenvergütung zu rechnen, kann ein Prämienzuschlag erhoben werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-10
-
-350
-
-Wirkt sich die Gefahr auf Nachbargebäude oder -Grundstücke aus, ist der
-Prämienzuschlag auch für diese zu entrichten. Der belastete Eigentümer kann
-den Prämienzuschlag vom Verursacher zurückfordern, sofern vertraglich nicht
-etwas anderes vereinbart ist.
-2
-
-§ 34a * Präventions- und Interventionsbeiträge *
-1
-Die Gebäudeeigentümerinnen und Gebäudeeigentümer entrichten nebst der
-Versicherungsprämie zweckgebundene Beiträge zur Finanzierung von Beiträgen für den hoheitlichen, präventiven und interventiven Schutz von Personen
-vor Feuerschäden sowie von Gebäuden und Anlagen vor Feuer- und Elementarschäden (kurz: Präventions- und Interventionsbeiträge). *
-2
-Die Präventions- und Interventionsbeiträge müssen in einem angemessenen
-Verhältnis zur Versicherungsprämie stehen. *
-§ 35
-Gefahrenerhöhung und -verminderung
-1
-Der Eigentümer hat der BGV jede wesentliche Gefahrenerhöhung innert Monatsfrist zu melden.
-2
-Hat die Eigentümerin oder der Eigentümer die wesentliche Gefahrenerhöhung nicht angezeigt, fordert die BGV die entgangenen Versicherungsprämien
-und Präventions- und Interventionsbeiträge nach. *
-3
-Bei Gefahrenverminderung sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag von dem Zeitpunkt an zu berichtigen, da die
-Eigentümerin oder der Eigentümer der BGV die Änderung schriftlich mitgeteilt
-hat. *
-§ 36 *
-Verjährung
-1
-Der BGV entgangene oder von ihr zu Unrecht bezogene Versicherungsprämien und Präventions- und Interventionsbeiträge können höchstens für das laufende Jahr und die vorangegangenen 5 Jahre nach- oder zurückgefordert werden. *
-§ 37 *
-Fälligkeit und Bezug
-1
-Die Versicherungsprämie und der Präventions- und Interventionsbeitrag werden jährlich erhoben. Sie sind innert 30 Tagen nach Rechnungsstellung zu bezahlen. *
-2
-Ändert der Versicherungswert oder die Schadengefahr während des Kalenderjahres, sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag den neuen Verhältnissen anzupassen. Für angebrochene Monate
-werden sie voll berechnet. *
-3
-Im Schadenfall sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag für das laufende Jahr voll geschuldet. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-11
-
-350
-
-§ 38 *
-Haftung
-1
-Die Erwerberin oder der Erwerber und die Veräussererin oder der Veräusserer eines Gebäudes oder Grundstückes haften der BGV solidarisch für noch
-ausstehende Versicherungsprämien und Präventions- und Interventionsbeiträge. *
-2
-Für die Versicherungsprämien und die Präventions- und Interventionsbeiträge
-sowie für die Schätzungskosten besteht ohne Eintragung in das Grundbuch
-das gesetzliche Grundpfandrecht gemäss § 148 des Gesetzes vom 16. November 20063) über die Einführung des Zivilgesetzbuches (EG ZGB). *
-3
-Die Versicherungsprämien-, die Präventions- und Interventionsbeiträge- und
-die Schätzungskostenrechnung sind einem vollstreckbaren Urteil im Sinne des
-Artikels 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt. *
-4.2 Ausschluss
-§ 39
-Ausschluss, Vorbehalt
-1
-Die BGV kann ein Gebäude oder ein Grundstück teilweise im Sinne eines Deckungsvorbehalts oder ganz von der Versicherung ausschliessen, wenn: *
-a. * die Schadengefahr besonders gross und durch zumutbare Abwehrmassnahmen nicht angemessen gemindert worden ist oder
-b. * eine angeordnete Schutzmassnahme gemäss der Gesetzgebung über
-die Brand- und Naturgefahrenprävention nicht oder nicht vollständig umgesetzt worden ist.
-1bis
-Bei teilweisem Ausschluss ist die Versicherungsprämie und der Präventions- und Interventionsbeitrag vollständig zu entrichten. *
-2
-Derartige Verfügungen dürfen erst erlassen werden, wenn die Massnahmen
-nicht fristgerecht getroffen worden sind. In ausserordentlichen Fällen kann ein
-Ausschluss oder ein Vorbehalt sofort verfügt werden. *
-3
-Sobald der Eigentümer den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt ist, hat die BGV das Gebäude oder das Grundstück wieder in
-die Versicherung aufzunehmen bzw. den Vorbehalt aufzuheben.
-4
-Der Ausschluss und die Wiederaufnahme sind dem Eigentümer, dem Grundbuchamt, den Grundpfandgläubigern und der Gemeinde schriftlich mitzuteilen.
-4.3 Rechte und Pflichten im Schadenfall
-§ 40
-Anzeigepflicht
-1
-Ein Schaden ist der BGV unverzüglich zu melden.
-
-3) GS 36.153, SGS 211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-12
-
-350
-
-§ 41
-Säumnisfolge
-1
-Die BGV ist zur Ablehnung eines Entschädigungsbegehrens berechtigt,
-wenn:
-a.
-die Anzeige so spät eingereicht wird, dass Schadenursache oder -umfang
-nicht mehr festgestellt werden kann,
-b.
-die Meldung erst nach Behebung des Schadens erfolgt,
-c.
-der Entschädigungsanspruch nicht innert 1 Jahr nach dem Schadenereignis geltend gemacht wird.
-§ 42
-Pflicht zur Schadenminderung
-1
-Im Schadenfall sind die Eigentümer und die Benützer eines Gebäudes oder
-Grundstückes verpflichtet, alle zumutbaren Vorkehren zu treffen, die geeignet
-sind, den Schaden möglichst klein zu halten.
-2
-Die BGV vergütet ihrem Interesse entsprechend die hiefür aufgewendeten
-Kosten. Ausgenommen sind Auslagen für unzweckmässige Vorkehren.
-§ 43
-Ermittlungsverfahren
-1
-Zur Ermittlung der Ursache und zur Feststellung allfälliger Verantwortlichkeiten ist bei Feuerschäden durch die Staatsanwaltschaft eine Untersuchung zu
-führen. Nach abgeschlossener Untersuchung sind die Akten der BGV zur Einsichtnahme zuzustellen. *
-2
-Die BGV ist berechtigt, auch bei anderen Schadenereignissen eine derartige
-Untersuchung zu verlangen.
-3
-Der BGV stehen im Strafverfahren die gleichen Rechte wie dem Verletzten
-zu.
-§ 44
-Schadenschätzung
-1
-Die BGV ermittelt die Höhe des Schadens auf ihre Kosten.
-2
-Ohne Zustimmung der BGV dürfen am Gebäude oder am Grundstück keine
-Veränderungen vorgenommen werden. Ausgenommen sind Veränderungen,
-die der Schadenminderung dienen oder die aus polizeilichen Gründen geboten
-sind.
-§ 45
-Verbot der Bereicherung
-1
-Die Entschädigung darf den Betrag des wirklich erlittenen Schadens nicht
-übersteigen. In keinem Fall darf sich der Eigentümer bereichern.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-13
-
-350
-
-§ 46
-Allgemeiner Selbstbehalt
-1
-Die Verwaltungskommission kann für bestimmte Schadenereignisse einen allgemeinen Selbstbehalt festsetzen. Dieser ist massvoll festzulegen und hat sich
-im branchenüblichen Rahmen zu halten.
-§ 47
-Verwirkung und Kürzung
-1
-Hat der Eigentümer den Schaden vorsätzlich herbeigeführt, besteht kein Anspruch auf Entschädigung.
-2
-Bei grober Fahrlässigkeit kann die Entschädigung dem Grad des Verschuldens entsprechend gekürzt werden.
-§ 48
-Zahlung der Entschädigung
-1
-Bei Wiederherstellung wird die Entschädigung ausbezahlt, wenn der Schaden
-behoben ist. Bei grossen Schäden können Teilzahlungen geleistet werden.
-2
-Bei Nichtwiederherstellung wird die Entschädigung ausbezahlt, wenn der
-Schadenplatz geräumt worden ist.
-3
-Die Zahlung der Entschädigung gemäss § 29 bleibt vorbehalten.
-§ 49
-Sicherung der Grundpfandgläubiger
-1
-Bestehen auf dem Schadenobjekt Grundpfandrechte, darf die Entschädigung
-nur mit Zustimmung aller Grundpfandgläubiger an den Eigentümer ausbezahlt
-werden. (Artikel 822 ZGB).
-2
-Wird die Zustimmung verweigert, darf die Entschädigung dem Eigentümer
-erst ausbezahlt werden, wenn das Schadenobjekt wieder hergestellt ist.
-3
-Soweit Grundpfandgläubiger für ihre Forderungen aus dem Vermögen des
-Schuldners nicht gedeckt sind, haftet die BGV bis zur Höhe der Entschädigung
-auch dann, wenn der Eigentümer des Entschädigungsanspruches ganz oder
-teilweise verlustig geht.
-4
-Der Eigentümer hat der BGV die Leistungen an die Grundpfandgläubiger zurückzuerstatten.
-5
-Bei einem vollständigen Ausschluss von der Versicherung ist die BGV gemäss Absatz 3 bis zur Rückzahlung der Grundpfandschulden entschädigungspflichtig, längstens jedoch während 2 Jahren. Für diese Zeit hat die Eigentümerin oder der Eigentümer die Versicherungsprämie und den Präventions- und Interventionsbeitrag uneingeschränkt zu entrichten. *
-§ 50
-Rückgriff
-1
-Ist ein Dritter für den Schaden haftbar, gehen die Schadenersatzansprüche
-des Eigentümers auf die BGV über, soweit sie Entschädigung leistet. Die BGV
-ist nach den Bestimmungen des Obligationenrechts zum Rückgriff auf den Verantwortlichen berechtigt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-350
-
-14
-
-Der Eigentümer ist für jede Handlung, durch die er dieses Recht der BGV
-schmälert, verantwortlich.
-2
-
-4.4 Rechtspflege
-§ 51
-Verfahren
-1
-Gegen Verfügungen der Direktion der BGV kann innert 10 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. *
-2
-Zur Behandlung von Beschwerden kann die Verwaltungskommission fachkundige Experten beiziehen. *
-3
-Gegen Verfügungen der Verwaltungskommission kann innert 10 Tagen beim
-Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde
-erhoben werden. *
-4
-Rückgriffsansprüche sind beim Zivilrichter geltend zu machen.
-
-5 ... *
-§ 52 *
-
-…
-
-§ 53 *
-
-…
-
-§ 54 *
-
-…
-
-6 Schlussbestimmungen
-§ 55
-Massgebendes Recht
-1
-Die Verpflichtungen der BGV und der Versicherten richten sich nach dem
-Recht, unter dem sie entstanden sind.
-2
-Die aufgrund des bisherigen Gesetzes rechtskräftigen Versicherungswerte
-gelten bis zu einer Neuschätzung weiter; sie sind auch massgebend für die Bestimmung des Neuwertes.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-15
-
-350
-
-§ 56
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a.
-die §§ 1–65 des Gesetzes vom 26. August 1963 4) über die Versicherung
-von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die
-Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz),
-b.
-die §§ 1–15 der Vollziehungsverordnung vom 19. Dezember 1963 5) zum
-Gesetz über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des
-Löschwesens (Versicherungsgesetz).
-§ 57
-Inkrafttreten
-1
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.6)
-
-4) GS 22.526
-5) GS 22.576
-6) Durch LRB vom 30. April 1981 auf den 1. Januar 1982 in Kraft gesetzt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-350
-
-16
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.01.1981
-
-01.01.1982
-
-Erlass
-
-Erstfassung
-
-GS 27.690
-
-13.06.1988
-
-01.01.1989
-
-§ 51 Abs. 1
-
-geändert
-
-GS 29.694
-
-13.06.1988
-
-01.01.1989
-
-§ 51 Abs. 2
-
-geändert
-
-GS 29.694
-
-22.02.2001
-
-01.04.2002
-
-§ 51 Abs. 3
-
-geändert
-
-GS 34.208
-
-13.12.2001
-
-01.01.2002
-
-§ 26 Abs. 2, lit. d.
-
-geändert
-
-GS 34.440
-
-13.12.2001
-
-01.01.2002
-
-§ 26 Abs. 3
-
-geändert
-
-GS 34.440
-
-13.12.2001
-
-01.01.2002
-
-§ 27 Abs. 1, lit. c.
-
-aufgehoben
-
-GS 34.440
-
-13.12.2001
-
-01.01.2002
-
-§ 28 Abs. 1, lit. b.
-
-aufgehoben
-
-GS 34.440
-
-13.12.2001
-
-01.01.2002
-
-§ 28 Abs. 1, lit. c.
-
-aufgehoben
-
-GS 34.440
-
-13.12.2001
-
-01.01.2002
-
-§ 28 Abs. 1, lit. e.
-
-geändert
-
-GS 34.440
-
-17.10.2002
-
-01.01.2003
-
-Erlasstitel
-
-geändert
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-§1
-
-totalrevidiert
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-§ 3 Abs. 2
-
-aufgehoben
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-§ 28 Abs. 1, lit. d.
-
-geändert
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-Titel 5
-
-aufgehoben
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-§ 52
-
-aufgehoben
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-§ 53
-
-aufgehoben
-
-GS 34.820
-
-17.10.2002
-
-01.01.2003
-
-§ 54
-
-aufgehoben
-
-GS 34.820
-
-12.03.2009
-
-01.01.2011
-
-§ 43 Abs. 1
-
-geändert
-
-GS 37.107
-
-14.10.2010
-
-01.01.2011
-
-§ 6 Abs. 3, lit. g.
-
-geändert
-
-GS 37.345
-
-14.10.2010
-
-01.01.2011
-
-§ 6 Abs. 3, lit. gbis.
-
-eingefügt
-
-GS 37.345
-
-14.10.2010
+Gebäudeversicherungsgesetz Basel-Landschaft
 
-01.01.2011
+(GVG BL)
 
-§ 31 Abs. 1, lit. c.
+Vom 24.03.2022 (Stand 01.01.2023)
 
-aufgehoben
+Der Landrat des Kantons Basel-Landschaft,
 
-GS 37.345
+gestützt auf die §§ 63 Abs. 1 und 128 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
-14.10.2010
+beschliesst:[^2]
 
-01.01.2011
+# 1 Allgemeine Bestimmungen
 
-§ 34a
+###### § 1 Zweck
 
-eingefügt
+<sup>1</sup> Dieses Gesetz bezweckt den finanziellen Ausgleich für Eigentümerschaften, deren Gebäude oder Grundstücke durch Feuer- oder durch Elementarereignisse beschädigt oder zerstört worden sind.
 
-GS 37.345
+<sup>2</sup> Der finanzielle Ausgleich erfolgt durch Versicherung. Der Versicherung gehen Schadensvermeidung (Prävention) und Schadensbekämpfung (Feuerwehr) voraus.
 
-14.10.2010
+###### § 2 Regelungs- und Geltungsbereich
 
-01.01.2011
+<sup>1</sup> Dieses Gesetz regelt:
 
-§ 35 Abs. 2
+- a. die Gebäudeversicherung als Unternehmen;
+- b. die obligatorischen Versicherungen von Gebäuden und Grundstücken gegen Feuer- und Elementarschäden;
+- c. die freiwilligen Zusatzversicherungen.
 
-geändert
+<sup>2</sup> Dieses Gesetz gilt für die Gebäude und Grundstücke des Bundes sowie seiner Gesellschaften, Anstalten und Betriebe nur dann, wenn sich diese ihm unterstellt haben.
 
-GS 37.345
+###### § 3 Basellandschaftliche Gebäudeversicherung
 
-14.10.2010
+<sup>1</sup> Es besteht die Basellandschaftliche Gebäudeversicherung («BGV») als selbständiges öffentlich-rechtliches Unternehmen in Form einer Anstalt mit eigener Rechtspersönlichkeit.
 
-01.01.2011
+<sup>2</sup> Die BGV vollzieht:
 
-§ 35 Abs. 3
+- a. die Gesetzgebung über die Brand- und Naturgefahrenprävention;
+- b. die Gesetzgebung über die Feuerwehr;
+- c. dieses Gesetz und seine Ausführungsbestimmungen.
 
-geändert
+<sup>3</sup> Die BGV:
 
-GS 37.345
+- a. nimmt zudem alle Aufgaben wahr, die direkt oder indirekt mit Abs. 2 zusammenhängen, insbesondere das Abschliessen von Verträgen sowie das Eingehen von Beteiligungen;
+- b. kann vom Kanton mittels Leistungsvereinbarungen Aufgaben übernehmen;
+- c. führt ihre Rechnung nach anerkannten Standards;
+- d. haftet für ihre Verbindlichkeiten ausschliesslich selbst.
 
-14.10.2010
+# 2 Versicherungsgrundsätze
 
-01.01.2011
+## 2.1 Obligatorische Versicherungen
 
-§ 36
+###### § 4 Gebäude und Grundstücke
 
-totalrevidiert
+<sup>1</sup> Die Gebäude und die Grundstücke im Kantonsgebiet sind bei der BGV je obligatorisch gegen Feuer- und Elementarschäden versichert.
 
-GS 37.345
+###### § 5 Gebäudedefinition
 
-14.10.2010
+<sup>1</sup> Gebäude im Sinne dieses Gesetzes sind gedeckte, unbewegliche sowie auf Dauer erstellte Bauwerke, die zur dauernden Aufnahme von Menschen, Tieren oder Sachen geeignet sind, mit deren Bestandteilen und Innenausbauten.
 
-01.01.2011
+<sup>2</sup> Der Landrat legt im Dekret fest:
 
-§ 37
+- a. welche Arten von Bauwerken nicht als Gebäude gelten;
+- b. welche Bestandteile und Inneneinrichtungen nicht als zu den Gebäuden gehörig gelten.
 
-totalrevidiert
+###### § 6 Grundstücksdefintion
 
-GS 37.345
+<sup>1</sup> Grundstücke im Sinne dieses Gesetzes sind die Parzellen ohne die darauf befindlichen Werke und Anlagen.
 
-14.10.2010
+<sup>2</sup> Der Landrat legt im Dekret fest:
 
-01.01.2011
+- a. welche Parzellen nicht als Grundstücke im Sinne dieses Gesetzes gelten;
+- b. welche Elemente von und auf Grundstücken nicht versichert sind.
 
-§ 38
+<sup>3</sup> Der Regierungsrat legt in der Verordnung fest, welche Elemente von oder auf Grundstücken versichert sind. Insbesondere kann er forstliche Waldstrassen öffentlich-rechtlicher Körperschaften als versichert festlegen.
 
-totalrevidiert
+###### § 7 Prämien und Leistungen
 
-GS 37.345
+<sup>1</sup> Die BGV versichert die Gebäude und die Grundstücke gegen angemessene Prämien.
 
-14.10.2010
+<sup>2</sup> Sie richtet bei Wiederherstellung der beschädigten oder zerstörten Gebäude und Grundstücke ausreichende Versicherungsleistungen aus und bei Nichtwiederherstellung angemessene Entschädigungen sowie in beiden Fällen schadensbedingte Zusatzleistungen.
 
-01.01.2011
+###### § 8 Versicherungsnehmerinnen und Versicherungsnehmer
 
-§ 39 Abs. 1
+<sup>1</sup> Versicherungsnehmerinnen und Versicherungsnehmer der Gebäude und Grundstücke sind deren Eigentümerinnen und Eigentümer gemäss Grundbucheintrag.
 
-geändert
+<sup>2</sup> Die BGV verwendet zur Identifizierung der Versicherungsnehmerinnen und Versicherungsnehmer soweit vorhanden systematisch die AHV-Versichertennummer bzw. eine Unternehmensidentifikationsnummer.
 
-GS 37.345
+###### § 9 Daten
 
-14.10.2010
+<sup>1</sup> Die BGV meldet der kantonalen Steuerverwaltung die steuerrelevanten Daten der Gebäude.
 
-01.01.2011
+<sup>2</sup> Sie meldet und bezieht Daten gemäss der kantonalen Registergesetzgebung.
 
-§ 49 Abs. 5
+<sup>3</sup> Sie kann Daten, die nicht im Rahmen der kantonalen Registergesetzgebung bezogen werden können und die sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt, direkt an der Quelle beziehen.
 
-geändert
+## 2.2 Freiwillige Zusatzversicherungen
 
-GS 37.345
+###### § 10 Umfang
 
-12.01.2017
+<sup>1</sup> Die BGV kann folgende freiwillige Zusatzversicherungen anbieten:
 
-01.01.2018
+- a. Versicherung von Gebäuden gegen Wasserschäden;
+- b. Versicherung von weiteren baulichen Objekten gegen Feuer- und Elementarschäden und/oder gegen Wasserschäden.
 
-§ 5 Abs. 4
+<sup>2</sup> Weitere bauliche Objekte im Sinne dieses Gesetzes sind unbewegliche bauliche Erzeugnisse, die auf Dauer erstellt und nicht mit einem Gebäude verbunden sind.
 
-eingefügt
+<sup>3</sup> Der Verwaltungsrat der BGV («Verwaltungsrat») legt die versicherbaren weiteren baulichen Objekte fest.
 
-GS 2017.043
+###### § 11 Grundsätze
 
-12.01.2017
+<sup>1</sup> Jede freiwillige Zusatzversicherung:
 
-01.01.2018
+- a. muss für die Versicherungsnehmerinnen und Versicherungsnehmer rechtsgleich sein;
+- b. kann beidseitig gekündigt werden.
 
-§ 6 Abs. 3, lit. gbis.
+<sup>2</sup> Der Verwaltungsrat legt die allgemeinen Versicherungsbedingungen für die freiwilligen Zusatzversicherungen fest.
 
-geändert
+<sup>3</sup> Für die Anwendung der freiwilligen Zusatzversicherungen gilt das Privatrecht, insbesondere das eidgenössische Versicherungsvertragsgesetz[^3].
 
-GS 2017.043
+## 2.3 Gemeinsame Bestimmungen
 
-12.01.2017
+###### § 12 Selbsttragende Versicherungen
 
-01.01.2018
+<sup>1</sup> Die Versicherungen der Gebäude und der Grundstücke sowie die Gesamtheit der freiwilligen Zusatzversicherungen müssen je selbsttragend sein und dürfen sich nicht gegenseitig finanzieren.
 
-§ 34a
+###### § 13 Ausschüttung eines Rechnungsüberschusses
 
-Titel geändert
+<sup>1</sup> Die BGV kann einen allfälligen Rechnungsüberschuss der einzelnen Versicherungen ganz oder teilweise an die Versicherungsnehmerinnen und Versicherungsnehmer ausschütten, sofern die Höhe der Sollreserven dies zulässt.
 
-GS 2017.043
+<sup>2</sup> Der Verwaltungsrat beschliesst über Ausschüttungen und legt deren Einzelheiten fest.
 
-12.01.2017
+# 3 Versicherte Schäden
 
-01.01.2018
+## 3.1 Gebäude
 
-§ 34a Abs. 1
+###### § 14 Feuerschadenversicherung
 
-geändert
+<sup>1</sup> Die Gebäude sind durch die Feuerschadenversicherung versichert gegen Schäden, die entstanden sind durch:
 
-GS 2017.043
+- a. Feuer, Rauch, Hitze;
+- b. Blitzschlag;
+- c. Explosion;
+- d. notlandende oder abstürzende Luftfahrzeuge, Raumfahrzeuge, Satelliten oder Drohnen oder Teile davon.
 
-12.01.2017
+<sup>2</sup> Nicht versichert sind Feuer-, Rauch-, Hitze- oder Explosionsschäden an Gebäuden, welche entstanden sind durch:
 
-01.01.2018
+- a. Abnutzung; oder
+- b. ungenügenden oder mangelhaften Unterhalt.
 
-§ 34a Abs. 2
+###### § 15 Elementarschadenversicherung
 
-geändert
+<sup>1</sup> Die Gebäude sind durch die Elementarschadenversicherung versichert gegen Schäden, die entstanden sind durch:
 
-GS 2017.043
+- a. Hochwasser, Überschwemmung;
+- b. Überführung von Schutt und Geröll;
+- c. Steinschlag, Felssturz;
+- d. Erdrutsch, Erdfall;
+- e. Sturmwind;
+- f. Hagel;
+- g. Lawinen, Schneedruck, Schneerutsch.
 
-12.01.2017
+<sup>2</sup> Nicht versichert sind Schäden an Gebäuden:
 
-01.01.2018
+- a. die nicht auf höhere Gewalt zurückzuführen sind;
+- b. die nicht durch eine Einwirkung von aussergewöhnlicher Heftigkeit entstanden sind;
+- c. die nicht plötzlich aufgetreten sind;
+- d. die infolge nicht fachgerechter Planung oder Bauausführung oder aus mangelhaftem Unterhalt entstanden sind; oder
+- e. für die die Versicherungsnehmerinnen und Versicherungsnehmer gegenüber Dritten Garantieansprüche besitzen.
 
-§ 35 Abs. 2
+## 3.2 Grundstücke
 
-geändert
+###### § 16 Feuerschadenversicherung
 
-GS 2017.043
+<sup>1</sup> Die Grundstücke sind durch die Feuerschadenversicherung gegen Schäden versichert, die entstanden sind durch:
 
-12.01.2017
+- a. Feuer;
+- b. Blitzschlag;
+- c. Explosion;
+- d. notlandende oder abstürzende Luftfahrzeuge, Raumfahrzeuge, Satelliten oder Drohnen oder Teile davon.
 
-01.01.2018
+<sup>2</sup> Nicht versichert sind Feuer- und Explosionsschäden an Grundstücken, welche entstanden sind durch ungenügenden oder mangelhaften Unterhalt.
 
-§ 35 Abs. 3
+###### § 17 Elementarschadenversicherung
 
-geändert
+<sup>1</sup> Die Grundstücke sind durch die Elementarschadenversicherung gegen Schäden versichert, die entstanden sind durch:
 
-GS 2017.043
+- a. Hochwasser, Überschwemmung;
+- b. Überführung von Schutt und Geröll;
+- c. Steinschlag, Felssturz;
+- d. Erdrutsch, Erdfall;
+- e. Sturmwind;
+- f. Eisregen;
+- g. Lawinen, Schneedruck, Schneerutsch.
 
-12.01.2017
+<sup>2</sup> Nicht versichert sind Schäden an Grundstücken:
 
-01.01.2018
+- a. die nicht auf höhere Gewalt zurückzuführen sind;
+- b. die nicht durch eine Einwirkung von aussergewöhnlicher Heftigkeit entstanden sind;
+- c die nicht plötzlich aufgetreten sind;
+- d. die infolge nicht fachgerechter Planung oder Bauausführung oder aus mangelhaftem Unterhalt entstanden sind; oder
+- e. die als Folge von Dürre, Frost oder Hagel entstanden sind.
 
-§ 36 Abs. 1
+## 3.3 Gemeinsame Bestimmungen
 
-geändert
+###### § 18 Nicht versicherte Schäden
 
-GS 2017.043
+<sup>1</sup> Nicht versichert sind Feuer- und Elementarschäden an Gebäuden und an Grundstücken, die mittelbar oder unmittelbar entstanden sind durch:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. Rückstau innerhalb des Gebäudes aus Ableitungen;
+- b. Grundwasser;
+- c. Wasser aus Stauanlagen;
+- d. Erdbeben;
+- e. Sprengungen;
+- f. Handlungen der Armee oder des Zivilschutzes;
+- g. Veränderungen der Atomkernstruktur oder durch Nuklearunfälle;
+- h. kriegerische Ereignisse oder durch innere Unruhen.
 
-GS 27.690
+<sup>2</sup> Nicht versichert sind Elementarschäden an Gebäuden und an Grundstücken, welche für die Versicherungsnehmerinnen und Versicherungsnehmer zumutbarerweise voraussehbar waren und welche sie durch rechtzeitige, zumutbare Massnahmen hätten verhindern können.
 
-350
+###### § 19 Härtefall
 
-17
-Beschlussdatum
+<sup>1</sup> Die BGV kann bei Schäden, die aufgrund der §§ 14–17 nicht versichert sind und die dadurch zu einer übermässigen Härte führen würden, angemessene Leistungen ausrichten.
 
-Inkraft seit
+# 4 Versicherungsdeckung
 
-Element
+## 4.1 Gebäude
 
-Wirkung
+###### § 20 Beginn und Ende der Versicherung
 
-Publiziert mit
+<sup>1</sup> Die Gebäude sind ab Beginn der Bauarbeiten versichert. Als Bauarbeiten gelten solche für Neubauten, für wertverändernde An-, Aus- und Umbauten sowie für wertverändernde Gebäuderenovationen.
 
-12.01.2017
+<sup>2</sup> Die Versicherung endet zum Zeitpunkt des Abbruchs oder des Totalschadens des Gebäudes.
 
-01.01.2018
+###### § 21 Meldepflichten der Versicherungsnehmerinnen und Versicherungsnehmer
 
-§ 37 Abs. 1
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer haben der BGV innert 1 Monat zu melden:
 
-geändert
+- a. den Beginn der Bauarbeiten gemäss § 20 Abs. 1 sowie deren Ende;
+- b. die Änderung der Nutzungsart des Gebäudes;
+- c. das Ende der Versicherung gemäss § 20 Abs. 2.
 
-GS 2017.043
+<sup>2</sup> Die Unterlassung einer Meldung gemäss Abs. 1 hat die Nachforderung zu wenig entrichteter Gesamtabgaben bzw. die Verwirkung der Rückforderung zu viel entrichteter Gesamtabgaben zur Folge.
 
-12.01.2017
+###### § 22 Gebäudeschätzung
 
-01.01.2018
+<sup>1</sup> Die BGV nimmt die Gebäudeschätzung vor und trägt die damit verbundenen Kosten.
 
-§ 37 Abs. 2
+<sup>2</sup> Sie führt die Gebäudeschätzung periodisch durch und kann dafür Dritte sowie Gemeinde- und Kantonsbehörden oder Register beiziehen.
 
-geändert
+<sup>3</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer sowie die Benützerinnen und Benützer des Gebäudes haben für die Gebäudeschätzung den Mitarbeitenden der BGV sowie den Personen und Organen gemäss Abs. 2 den Zutritt zum Gebäude und dessen Begehung zu gewähren und sie dabei zu begleiten.
 
-GS 2017.043
+<sup>4</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer haben den Personen und Organen gemäss Abs. 2 alle erforderlichen Auskünfte zu erteilen und ihnen alle dienlichen Unterlagen wie Baupläne und Bauabrechnungen zur Verfügung zu stellen.
 
-12.01.2017
+<sup>5</sup> Der Verwaltungsrat legt die Einzelheiten der Gebäudeschätzung fest.
 
-01.01.2018
+###### § 23 Versicherungswerte
 
-§ 37 Abs. 3
+<sup>1</sup> Die Gebäude sind zum Neuwert versichert.
 
-geändert
+<sup>2</sup> Ein Gebäude ist zum Zeitwert versichert, wenn sich sein aktueller Wert gegenüber seinem Neuwert um mehr als die Hälfte vermindert hat.
 
-GS 2017.043
+<sup>3</sup> Auf Begehren der Versicherungsnehmerin oder des Versicherungsnehmers kann ein Gebäude zu einem bestimmten Versicherungswert unter dem Neuwert versichert werden, wenn wichtige Gründe vorliegen.
 
-12.01.2017
+<sup>4</sup> Die BGV kann die Versicherungswerte jährlich der Baukostenentwicklung anpassen.
 
-01.01.2018
+## 4.2 Grundstücke
 
-§ 38 Abs. 1
+###### § 24 Versicherungswert
 
-geändert
+<sup>1</sup> Für Grundstücke wird kein Versicherungswert festgelegt.
 
-GS 2017.043
+## 4.3 Deckungsausschluss
 
-12.01.2017
+###### § 25 Grundsatz
 
-01.01.2018
+<sup>1</sup> Die BGV kann ein Gebäude oder ein Grundstück ganz oder teilweise von der Versicherungsdeckung ausschliessen, wenn:
 
-§ 38 Abs. 2
+- a. das Gebäude wegen seines Standorts, seiner Konstruktion, seines baulichen Zustands oder der Art seiner Benutzung besonders gefährdet ist und angemessene Abwehrmassnahmen zumutbar sind, jedoch von der Versicherungsnehmerin oder dem Versicherungsnehmer nicht ergriffen worden sind;
+- b. das Grundstück wegen seiner Lage oder seiner Art der Benutzung besonders gefährdet ist und angemessene Abwehrmassnahmen zumutbar sind, jedoch von der Versicherungsnehmerin oder dem Versicherungsnehmer nicht ergriffen worden sind;
+- c. angeordnete Schutzmassnahmen gemäss der Gesetzgebung über die Brand- und Naturgefahrenprävention nicht oder nicht vollständig umgesetzt worden sind.
 
-geändert
+<sup>2</sup> Für Gebäude und Grundstücke:
 
-GS 2017.043
+- a. die von der Versicherungsdeckung ganz ausgeschlossen sind, ist die Gesamtabgabe nicht zu entrichten;
+- b. die von der Versicherungsdeckung teilweise ausgeschlossen sind, ist die Gesamtabgabe weiterhin zu entrichten.
 
-12.01.2017
+<sup>3</sup> Die BGV erhebt bei besonders gefährdeten Gebäuden oder Grundstücken, die sie nicht von der Versicherungsdeckung ausschliesst, einen risikogerechten Zuschlag auf der Versicherungsprämie.
 
-01.01.2018
+###### § 26 Verfahren
 
-§ 38 Abs. 3
+<sup>1</sup> Vor Erlass einer Verfügung gemäss § 25 Abs. 1 Bst. a bzw. b räumt die BGV eine angemessene Frist für angemessene und zumutbare Abwehrmassnahmen gegen die besondere Gefährdung ein.
 
-geändert
+<sup>2</sup> Die BGV teilt einen Deckungsausschluss sowie dessen Aufhebung der Grundpfandgläubigerschaft mit. Sie teilt dies zudem der Baubewilligungsbehörde mit, sofern dies für diese wesentlich ist.
 
-GS 2017.043
+# 5 Gesamtabgabe
 
-12.01.2017
+## 5.1 Allgemeine Bestimmungen
 
-01.01.2018
+###### § 27 Umfang der Gesamtabgabe
 
-§ 39 Abs. 1
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer entrichten als Gesamtabgabe:
 
-geändert
+- a. den allfälligen Präventions- und Feuerwehrbeitrag;
+- b. die Versicherungsprämien für die obligatorischen Versicherungen;
+- c. die Versicherungsprämien für die allfälligen freiwilligen Zusatzversicherungen;
+- d. die bundesrechtlichen Abgaben.
 
-GS 2017.043
+###### § 28 Präventions- und Feuerwehrbeitrag
 
-12.01.2017
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer der Versicherung der Gebäude und der weiteren baulichen Objekte gegen Feuer- und Elementarschäden entrichten einen zweckgebundenen Beitrag zur Finanzierung des hoheitlichen, präventiven und interventiven Schutzes von Personen vor Feuerschäden sowie von Gebäuden vor Feuer- und Elementarschäden («Präventions- und Feuerwehrbeitrag»).
 
-01.01.2018
+<sup>2</sup> Der Verwaltungsrat legt die Höhe des Präventions- und Feuerwehrbeitrags fest.
 
-§ 39 Abs. 1, lit. a.
+###### § 29 Versicherungsprämien
 
-eingefügt
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer entrichten Prämien für die Versicherung ihrer Gebäude und ihrer Grundstücke gegen Feuer- und Elementarschäden.
 
-GS 2017.043
+<sup>2</sup> Die Versicherungsprämien für die Versicherung der Gebäude gegen Feuer- und Elementarschäden richten sich nach der Bauart des Gebäudes und nach dessen Nutzungsart.
 
-12.01.2017
+<sup>3</sup> Die Versicherungsprämien für die Versicherung der Grundstücke gegen Feuer- und Elementarschäden bestehen aus einem Grundbetrag sowie aus einem Flächenbetrag.
 
-01.01.2018
+<sup>4</sup> Die BGV kann von denjenigen öffentlich-rechtlichen Körperschaften, deren forstliche Waldstrassen versichert sind, frühestens nach 3 Jahren seit Inkrafttreten dieses Gesetzes einen Zuschlag auf den Grundstücksversicherungsprämien erheben.
 
-§ 39 Abs. 1, lit. b.
+###### § 30 Festlegung
 
-eingefügt
+<sup>1</sup> Der Verwaltungsrat legt die einzelnen Versicherungsprämien fest.
 
-GS 2017.043
+<sup>2</sup> Er hat die Versicherungsprämien so festzulegen, dass sie ausreichen, um:
 
-12.01.2017
+- a. die Versicherungsleistungen, die Entschädigungen und die Zusatzleistungen auszurichten;
+- b. Rückstellungen zu tätigen und adäquate Reserven zu äufnen;
+- c. den Verpflichtungen aus den Verträgen und Beteiligungen gemäss § 3 Abs. 3 Bst. a nachzukommen;
+- d. die jeweiligen Verwaltungskosten zu decken.
 
-01.01.2018
+<sup>3</sup> Für die Festlegung allfälliger Zuschläge gemäss § 29 Abs. 4 ist die Einhaltung von Abs. 2 Bst. d fakultativ.
 
-§ 39 Abs. 1bis
+## 5.2 Besondere Bestimmungen
 
-eingefügt
+###### § 31 Veränderte Verhältnisse
 
-GS 2017.043
+<sup>1</sup> Ändert der Versicherungswert eines Gebäudes oder die Versicherungsprämie oder besteht das Versicherungsverhältnis nur während eines Teils des Kalenderjahres, ist die Gesamtabgabe anteilsmässig zu entrichten. Angebrochene Monate werden als ganze gezählt.
 
-12.01.2017
+###### § 32 Sicherung
 
-01.01.2018
+<sup>1</sup> Die Rechnung für die obligatorisch basierten Teile der Gesamtabgabe ergeht als Verfügung und ist gerichtlichen Entscheiden gemäss Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^4] gleichgestellt.
 
-§ 39 Abs. 2
+<sup>2</sup> Für die obligatorisch basierten Teile der Gesamtabgabe besteht am Grundstück ein gesetzliches Grundpfandrecht gemäss § 148 Abs. 1 Bst. e des Gesetzes vom 16. November 2006[^5] über die Einführung des Schweizerischen Zivilgesetzbuches.
 
-geändert
+###### § 33 Haftung
 
-GS 2017.043
+<sup>1</sup> Wer ein Gebäude oder ein Grundstück erwirbt, haftet gegenüber der BGV für die noch ausstehenden Gesamtabgaben solidarisch mit der Person, die es veräussert hat.
 
-12.01.2017
+###### § 34 Verjährung und Verrechnung
 
-01.01.2018
+<sup>1</sup> Zu wenig oder zu viel entrichtete Gesamtabgaben oder Teile davon können höchstens für das laufende und die vorangegangenen 5 Jahre nachgefordert bzw. zurückgefordert werden. Vorbehalten bleibt § 21 Abs. 2.
 
-§ 49 Abs. 5
+<sup>2</sup> Die Verjährungsfrist beginnt:
 
-geändert
+- a. mit der Meldung über den Beginn der Bauarbeiten bzw. über deren Ende;
+- b. mit der Meldung über die Änderung der Nutzungsart des Gebäudes; bzw.
+- c. ab dem Zeitpunkt des Abbruchs des Gebäudes.
 
-GS 2017.043
+<sup>3</sup> Die BGV kann fällige Gesamtabgaben mit Versicherungsleistungen, Entschädigungen und Zusatzleistungen verrechnen.
 
-12.01.2017
+# 6 Schadenfall
 
-01.01.2018
+###### § 35 Pflichten
 
-Anhang 1
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer sowie die Benützerinnen und Benützer des versicherten Objekts sind im Schadenfall verpflichtet:
 
-Inhalt geändert
+- a. den Schaden zu begrenzen, soweit es ihnen möglich und zumutbar ist;
+- b. den Schaden unverzüglich sowie vor dessen Behebung der BGV zu melden;
+- c. wesentliche Veränderungen am beschädigten Objekt zu unterlassen, sofern diese nicht von der BGV bewilligt wurden;
+- d. den Mitarbeitenden der BGV und deren beauftragten Dritten den Zutritt zum versicherten Objekt und dessen Begehung zu gewähren;
+- e. den Mitarbeitenden der BGV und deren beauftragten Dritten alle erforderlichen Auskünfte wahrheitsgetreu zu erteilen und ihnen alle dienlichen Unterlagen zur Verfügung zu stellen.
 
-GS 2017.043
+<sup>2</sup> Die BGV verweigert oder kürzt die Versicherungsleistung, die Entschädigung oder die Zusatzleistungen, wenn die Pflichten gemäss Abs. 1 verletzt werden.
 
-15.06.2017
+###### § 36 Schadensursache
 
-01.01.2018
+<sup>1</sup> Die BGV ermittelt die Schadensursache in dem Umfange, der für die Versicherung bedeutsam ist.
 
-§ 4 Abs. 1
+<sup>2</sup> Sie kann zur Ermittlung der Schadensursache sowie allfälliger Schadensverantwortlicher Dritte sowie Gemeinde- und Kantonsstellen beiziehen.
 
-geändert
+<sup>3</sup> Die BGV ist berechtigt, eine Strafuntersuchung zu verlangen. In den Strafuntersuchungen und -verfahren stehen der BGV volle Parteirechte zu.
 
-GS 2017.077
+###### § 37 Schadenshöhe
 
-15.06.2017
+<sup>1</sup> Die BGV ermittelt die Schadenshöhe in dem Umfange, der für die Versicherung bedeutsam ist.
 
-01.01.2018
+<sup>2</sup> Sie kann zur Ermittlung der Schadenshöhe Dritte sowie Gemeinde- und Kantonsstellen beiziehen.
 
-§ 4 Abs. 2
+# 7 Grundsätze der BGV-Leistungen
 
-aufgehoben
+###### § 38 Bereicherungsverbot
 
-GS 2017.077
+<sup>1</sup> Versicherungsleistungen, Entschädigungen und Zusatzleistungen dürfen zu keiner Bereicherung der Versicherungsnehmerinnen und Versicherungsnehmer oder Dritter führen.
 
-15.06.2017
+###### § 39 Selbstbehalte
 
-01.01.2018
+<sup>1</sup> Der Verwaltungsrat kann Selbstbehalte auf Versicherungsleistungen, Entschädigungen und Zusatzleistungen festlegen.
 
-§ 5 Abs. 2
+<sup>2</sup> Allfällige Selbstbehalte müssen verhältnismässig sein und haben sich im branchenüblichen Umfang zu halten.
 
-geändert
+###### § 40 Schuldhafte Schadensverursachung
 
-GS 2017.077
+<sup>1</sup> Versicherungsnehmerinnen und Versicherungsnehmer, die ein versichertes Schadensereignis vorsätzlich herbeiführten, haben keinen Anspruch auf die Versicherungsleistung, die Entschädigung oder die Zusatzleistungen.
 
-15.06.2017
+<sup>2</sup> Die BGV kürzt die Versicherungsleistung, die Entschädigung oder die Zusatzleistungen nach Massgabe des Verschuldens, wenn:
 
-01.01.2018
+- a. die Versicherungsnehmerin oder der Versicherungsnehmer das versicherte Schadensereignis grobfahrlässig herbeiführte;
+- b. die Versicherungsnehmerin oder der Versicherungsnehmer bei der Beaufsichtigung, der Anstellung oder Aufnahme derjenigen Person grobfahrlässig gehandelt hat, die in häuslicher Gemeinschaft mit ihr oder ihm lebt oder für deren Handlungen sie oder er einstehen muss und die ein versichertes Schadensereignis vorsätzlich oder grobfahrlässig herbeiführte.
 
-§ 6 Abs. 1
+###### § 41 Ausrichtung
 
-geändert
+<sup>1</sup> Die BGV richtet die Versicherungsleistung, die Entschädigung oder die Zusatzleistungen entweder an die Versicherungsnehmerin oder den Versicherungsnehmer oder auf deren Anweisung an Dritte aus. Vorbehalten bleibt § 42.
 
-GS 2017.077
+###### § 42 Grundpfandrechte
 
-15.06.2017
+<sup>1</sup> Bestehen auf dem Schadensobjekt Grundpfandrechte, richtet die BGV die Versicherungsleistung, die Entschädigung oder die Zusatzleistungen gemäss der Vereinbarung zwischen der Grundpfandgläubigerschaft und der Versicherungsnehmerin oder dem Versicherungsnehmer aus (Art. 822 Abs. 1 ZGB).
 
-01.01.2018
+<sup>2</sup> Ändert die Eigentümerschaft eines grundpfandbelasteten Schadensobjekts bevor die Schadenabwicklung abgeschlossen ist, richtet die BGV die Versicherungsleistung, die Entschädigung oder die Zusatzleistungen gemäss der Vereinbarung zwischen der vorherigen Eigentümerschaft, der jetzigen Eigentümerschaft, der vorherigen Grundpfandgläubigerschaft und der jetzigen Grundpfandgläubigerschaft aus.
 
-§ 6 Abs. 2
+<sup>3</sup> Solange die Vereinbarung gemäss Abs. 1 bzw. 2 nicht zustande kommt, ist die BGV nicht zur Ausrichtung der Versicherungsleistung, der Entschädigung oder der Zusatzleistungen verpflichtet.
 
-aufgehoben
+###### § 43 Anspruchsübergang und Rückgriffsrecht
 
-GS 2017.077
+<sup>1</sup> Haften Dritte für den Schaden an einem versicherten Objekt, gehen die Schadenersatzansprüche der Versicherungsnehmerin oder des Versicherungsnehmers auf die BGV über, soweit diese Versicherungsleistungen, Entschädigungen oder Zusatzleistungen ausgerichtet hat.
 
-15.06.2017
+<sup>2</sup> Der BGV steht das Rückgriffsrecht auf haftpflichtige Dritte zu.
 
-01.01.2018
+<sup>3</sup> Die Versicherungsnehmerin oder der Versicherungsnehmer ist gegenüber der BGV für jede ihrer bzw. seiner Handlung ersatzpflichtig, die deren Rückgriffsrecht schmälert.
 
-§ 6 Abs. 3, lit. c.
+###### § 44 Schadenersatz
 
-geändert
+<sup>1</sup> Die BGV leistet Ersatz für Schäden an Bauten, Anlagen, Einrichtungen, Gärten, Wegen und Plätzen, die durch die Bekämpfung eines versicherten Schadensereignisses entstanden sind.
 
-GS 2017.077
+<sup>2</sup> § 43 gilt sinngemäss.
 
-15.06.2017
+# 8 Leistungen bei Gebäudeschäden
 
-01.01.2018
+## 8.1 Wiederherstellung
 
-Anhang 1
+###### § 45 Definition
 
-Inhalt geändert
+<sup>1</sup> Als Wiederherstellung eines total- oder teilbeschädigten Gebäudes gilt der Wiederaufbau eines Gebäudes bzw. Gebäudeteils in finanziell vergleichbarer Bauart, in vergleichbarem Volumen, in gleichem Ausbaustandard sowie im Kantonsgebiet.
 
-GS 2017.077
+###### § 46 Versicherungsleistungen
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die BGV richtet für ein totalbeschädigtes Gebäude folgende Versicherungsleistungen aus:
 
-GS 27.690
+- a. bei Neuwertversicherung den Betrag der notwendigen Wiederherstellungskosten bis zur Höhe des Versicherungswerts gemäss Police;
+- b. bei Zeitwertversicherung, die aufgrund der Police besteht, den Betrag der notwendigen Wiederherstellungskosten bis zur Höhe des Versicherungswerts gemäss Police;
+- c. bei Zeitwertversicherung, die erst im Schadensfall festgestellt wird, den Betrag des festgestellten, doppelten Zeitwerts sowie den Betrag der zu viel entrichteten Gesamtabgabe für höchstens 5 Jahre;
+- d. bei festem Versicherungswert den Betrag des Versicherungswerts gemäss Police.
 
-350
+<sup>2</sup> Sie richtet bei der Wiederherstellung eines teilbeschädigten Gebäudes die Versicherungsleistungen analog zu Abs. 1 bis höchstens zu derjenigen Höhe aus, die dem Anteil des Schadens am Gebäude entspricht.
 
-18
+<sup>3</sup> Sie richtet bei der Wiederherstellung eines total- oder teilbeschädigten Gebäudes, das sich im Bau befindet, die Versicherungsleistung in der Höhe der notwendigen Wiederherstellungskosten aus.
 
-Änderungstabelle - Nach Artikel
-Element
+###### § 47 Ausnahmen
 
-Beschlussdatum
+<sup>1</sup> Die BGV kann in den Fällen von § 46 Abs. 1 Bst. a und b bei wichtigen Gründen eine Versicherungsleistung ausrichten, die den Versicherungswert gemäss Police übersteigt.
 
-Inkraft seit
+<sup>2</sup> Sie kann eine angemessen gekürzte Versicherungsleistung ausrichten, wenn im Falle einer Unterversicherung die Versicherungsnehmerin oder der Versicherungsnehmer die Meldepflichten gemäss § 21 Abs. 1 verletzt hat.
 
-Wirkung
+###### § 48 Versicherungsleistung bei ungleichwertiger Wiederherstellung
 
-Publiziert mit
+<sup>1</sup> Die BGV richtet bei ungleichwertiger Wiederherstellung eines total- oder teilbeschädigten Gebäudes, bei dem ein Wiederherstellungskriterium gemäss § 45 Abs. 1 wertmässig über- oder unterschritten wird, für die Wertdifferenz keine Versicherungsleistung aus.
 
-Erlass
+<sup>2</sup> Werden Wiederherstellungskriterien gemäss § 45 Abs. 1 wertmässig einerseits über- und andererseits unterschritten, werden die Wertdifferenzen miteinander verrechnet.
 
-12.01.1981
+###### § 49 Pflichten und Säumnisfolgen
 
-01.01.1982
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer sind verpflichtet:
 
-Erstfassung
+- a. die Wiederherstellung des total beschädigten Gebäudes oder des beschädigten Gebäudeteils innert 5 Jahren seit dem Schadensereignis zu vollenden;
+- b. die Begehren um Auszahlung von Versicherungsleistungen und allfälliger Zusatzleistungen durch Rechnungen zu belegen;
+- c. die Auszahlungsbegehren gemäss Bst. b spätestens innert 1 Jahr seit dem Ende der Wiederherstellungsfrist zu stellen.
 
-GS 27.690
+<sup>2</sup> Bei Nichteinhaltung der Wiederherstellungsfrist sind die Ansprüche auf Versicherungsleistung und auf allfällige Zusatzleistungen verwirkt.
 
-Erlasstitel
+<sup>3</sup> Zu spät gestellte Auszahlungsbegehren gelten als verwirkt.
 
-17.10.2002
+## 8.2 Nichtwiederherstellung
 
-01.01.2003
+###### § 50 Definition
 
-geändert
+<sup>1</sup> Als Nichtwiederherstellung eines total- oder teilbeschädigten Gebäudes gilt:
 
-GS 34.820
+- a. der Verzicht auf den Wiederaufbau des Gebäudes auf dem Kantonsgebiet bzw. der Verzicht auf den Wiederaufbau des Gebäudeteils; oder
+- b. die Nichteinhaltung der Wiederherstellungsfrist.
 
-§1
+###### § 51 Entschädigung
 
-17.10.2002
+<sup>1</sup> Die BGV richtet bei Nichtwiederherstellung eines total- oder teilbeschädigten Gebäudes eine Entschädigung in der Höhe des vollen bzw. anteilsmässigen Verkehrswerts zum Zeitpunkt des Schadenereignisses aus.
 
-01.01.2003
+<sup>2</sup> Als Verkehrswert gilt der handelsübliche Verkaufswert des Gebäudes bzw. des Gebäudeteils ohne Land.
 
-totalrevidiert
+###### § 52 Pflichten und Säumnisfolgen
 
-GS 34.820
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer sind verpflichtet:
 
-§ 3 Abs. 2
+- a. das totalbeschädigte Gebäude oder den beschädigten Gebäudeteil innert 5 Jahren seit dem Schadensereignis abzuräumen;
+- b. die Begehren um Auszahlung allfälliger Zusatzleistungen durch Rechnungen zu belegen;
+- c. die Auszahlungsbegehren gemäss Bst. b spätestens innert 1 Jahr seit dem Ende der Abräumungsfrist zu stellen.
 
-17.10.2002
+<sup>2</sup> Bei Nichteinhaltung der Abräumungsfrist sind die Ansprüche auf Entschädigung und auf allfällige Zusatzleistungen verwirkt.
 
-01.01.2003
+<sup>3</sup> Zu spät gestellte Auszahlungsbegehren gelten als verwirkt.
 
-aufgehoben
+## 8.3 Gemeinsame Bestimmungen
 
-GS 34.820
+###### § 53 Zusatzleistungen
 
-§ 4 Abs. 1
+<sup>1</sup> Die BGV richtet zur Versicherungsleistung oder zur Entschädigung folgende Zusatzleistungen aus:
 
-15.06.2017
+- a. Ersatz der Kosten für Schadenminderungsmassnahmen für das Gebäude, die vor einem akut drohenden Schadenseintritt oder während oder nach diesem getroffen worden und nicht offensichtlich unzweckmässig gewesen sind;
+- b. Ersatz der Kosten für Massnahmen, die zum Schutz noch vorhandener Gebäudeteile erforderlich sind;
+- c. Ersatz der Kosten für notwendige, das Gebäude betreffende Abbruch-, Räumungs- und Entsorgungsmassnahmen bis insgesamt höchstens 15 % des Versicherungsneuwerts;
+- d. Ausgleich von schadensbedingten Mietzinsausfällen bei Wohnräumen samt zugehörigen Bastelräumen und Autoeinstellplätzen während längstens 12 Monaten.
 
-01.01.2018
+<sup>2</sup> Sie richtet ausserdem Zusatzleistungen für Massnahmen aus, die vor einem akut drohenden Schadenseintritt getroffen worden sind und die das sichere Entstehen von versicherten Schäden am Gebäude verhindert haben.
 
-geändert
+###### § 54 Minderwertabgeltung
 
-GS 2017.077
+<sup>1</sup> Die BGV kann anstelle der Versicherungsleistung einen Minderwert abgelten, wenn:
 
-§ 4 Abs. 2
+- a. ein beschädigter Gebäudebestandteil noch gebrauchstauglich ist, dessen Reparatur oder Neuanschaffung aber unverhältnismässig wäre;
+- b. die Wiederherstellungskosten im Vergleich zum entstandenen Schaden unverhältnismässig hoch wären.
 
-15.06.2017
+###### § 55 Abbruchobjekt
 
-01.01.2018
+<sup>1</sup> Als Abbruchobjekt gilt ein Gebäude, das abgebrochen werden soll oder das wegen seines Zerfalls nicht mehr benutzbar ist, unabhängig davon, ob es nach einer Beschädigung wiederhergestellt wird oder nicht.
 
-aufgehoben
+<sup>2</sup> Die BGV richtet für beschädigte Gebäudeteile eines Abbruchobjekts eine Abbruchentschädigung aus für die Kosten einer behelfsmässigen Notreparatur und/oder für Abbruch-, Räumungs- und Entsorgungskosten.
 
-GS 2017.077
+<sup>3</sup> Sie erstattet zudem zu viel entrichtete Gesamtabgaben für längstens 5 Jahre zurück.
 
-§ 5 Abs. 2
+<sup>4</sup> Zusätzlich zur Abbruchentschädigung werden keine Zusatzleistungen ausgerichtet.
 
-15.06.2017
+###### § 56 Zeitpunkt der Auszahlung
 
-01.01.2018
+<sup>1</sup> Die BGV zahlt die Versicherungsleistung und die allfälligen Zusatzleistungen nach Massgabe des Wiederherstellungsfortschritts aus.
 
-geändert
+<sup>2</sup> Sie zahlt die Entschädigungen und die allfälligen Zusatzleistungen nach erfolgter Räumung des beschädigten Gebäudes oder Gebäudeteils aus.
 
-GS 2017.077
+<sup>3</sup> Die BGV kann bei versicherten Elementarschäden, die mit Sicherheit in naher Zukunft eintreten werden, ihre Leistungen schon vor dem Schadeneintritt ausrichten.
 
-§ 5 Abs. 4
+# 9 Leistungen bei Grundstücksschäden
 
-12.01.2017
+###### § 57 Versicherungsleistung
 
-01.01.2018
+<sup>1</sup> Die BGV richtet für beschädigte Grundstücke, vorbehältlich Abs. 2, folgende Versicherungsleistungen aus:
 
-eingefügt
+- a. bei beschädigtem Boden den Betrag der notwendigen Wiederherstellungskosten;
+- b. bei beschädigten, gesunden Kulturen oder beschädigtem, gesundem Bewuchs den Betrag für die notwendigen Pflegekosten und für die Beschaffung und Bepflanzung der entsprechenden Jungpflanzen.
 
-GS 2017.043
+<sup>2</sup> Sie richtet bei beschädigtem Wald folgende Versicherungsleistungen aus:
 
-§ 6 Abs. 1
+- a. den Betrag für die Massnahmen einer notwendigen Wiederherstellung des ursprünglichen Erdreichs und/oder der ursprünglichen Waldstrasse;
+- b. einen Betrag für die erschwerte Holzhauerei sowie für die Holzentwertung.
 
-15.06.2017
+<sup>3</sup> Erfährt das beschädigte Grundstück durch die Wiederherstellung eine Verbesserung, sind deren Kosten durch die Versicherungsnehmerin oder den Versicherungsnehmer zu tragen.
 
-01.01.2018
+###### § 58 Pflichten und Säumnisfolgen
 
-geändert
+<sup>1</sup> Die Versicherungsnehmerinnen und Versicherungsnehmer sind verpflichtet:
 
-GS 2017.077
+- a. die Wiederherstellung des beschädigten Grundstücks innert 5 Jahren seit dem Schadensereignis zu vollenden;
+- b. die Begehren um Auszahlung von Versicherungsleistungen und allfälliger Zusatzleistungen durch Rechnungen zu belegen;
+- c. die Auszahlungsbegehren gemäss Bst. b spätestens innert 1 Jahr seit dem Ende der Wiederherstellungsfrist zu stellen.
 
-§ 6 Abs. 2
+<sup>2</sup> Bei Nichteinhaltung der Wiederherstellungsfrist sind die Ansprüche auf Versicherungsleistung und auf allfällige Zusatzleistungen verwirkt.
 
-15.06.2017
+<sup>3</sup> Zu spät gestellte Auszahlungsbegehren gelten als verwirkt.
 
-01.01.2018
+###### § 59 Entschädigung
 
-aufgehoben
+<sup>1</sup> Die BGV richtet bei Nichtwiederherstellung eines beschädigten Grundstückes eine angemessene Entschädigung aus.
 
-GS 2017.077
+###### § 60 Zusatzleistungen
 
-§ 6 Abs. 3, lit. c.
+<sup>1</sup> Die BGV richtet zur Versicherungsleistung oder zur Entschädigung folgende Zusatzleistungen aus:
 
-15.06.2017
+- a. Ersatz der Kosten für Schadenminderungsmassnahmen für das Grundstück, die vor einem akut drohenden Schadenseintritt oder während oder nach diesem getroffen worden und nicht offensichtlich unzweckmässig gewesen sind;
+- b. Ersatz der Kosten für notwendige, das Grundstück betreffende Räumungs- und Entsorgungsmassnahmen mit Ausnahme solcher für beschädigte Waldbestockung.
 
-01.01.2018
+<sup>2</sup> Sie richtet ausserdem Zusatzleistungen für Massnahmen aus, die vor einem akut drohenden Schadenseintritt getroffen worden sind und die das sichere Entstehen von versicherten Schäden verhindert haben.
 
-geändert
+###### § 61 Minderwertabgeltung
 
-GS 2017.077
+<sup>1</sup> Die BGV kann anstelle der Versicherungsleistung einen Minderwert abgelten, wenn:
 
-§ 6 Abs. 3, lit. g.
+- a. eine Wiederherstellung des ursprünglichen Zustands aufgrund der bisherigen Nutzung nicht notwendig ist;
+- b. die Wiederherstellungskosten im Vergleich zum entstandenen Schaden unverhältnismässig hoch wären.
 
-14.10.2010
+###### § 62 Zeitpunkt der Auszahlung
 
-01.01.2011
+<sup>1</sup> Die BGV zahlt die Versicherungsleistung und die allfälligen Zusatzleistungen nach Massgabe des Wiederherstellungsfortschritts aus.
 
-geändert
+<sup>2</sup> Sie kann bei Schäden, die durch Sturmwind oder Eisregen entstanden sind, sowie in besonderen Fällen die Versicherungsleistung und die allfälligen Zusatzleistungen bereits nach Feststellung des Schadens auszahlen.
 
-GS 37.345
+# 10 Basellandschaftliche Gebäudeversicherung
 
-§ 6 Abs. 3, lit. gbis.
+## 10.1 Organisation
 
-14.10.2010
+###### § 63 Organe
 
-01.01.2011
+<sup>1</sup> Die BGV umfasst folgende Organe:
 
-eingefügt
+- a. Verwaltungsrat, bestehend aus 5–7 Mitgliedern;
+- b. Geschäftsleitung.
 
-GS 37.345
+<sup>2</sup> Der Verwaltungsrat bildet das strategische Führungsorgan gemäss § 5 des Gesetzes vom 15. Juni 2017[^6] über die Beteiligungen (Public Corporate Governance, PCGG).
 
-§ 6 Abs. 3, lit. gbis.
+###### § 64 Rechnungsrevision
 
-12.01.2017
+<sup>1</sup> Die BGV unterliegt der Rechnungsrevision.
 
-01.01.2018
+<sup>2</sup> Die Rechnungsrevision ist durch eine Revisionsgesellschaft nach anerkannten Standards durchzuführen.
 
-geändert
+###### § 65 Regierungsrat
 
-GS 2017.043
+<sup>1</sup> Der Regierungsrat übt gemäss § 9 Abs. 1 PCGG die Aufsicht über die BGV aus.
 
-§ 26 Abs. 2, lit. d.
+<sup>2</sup> Er nimmt weiter die Funktionen gemäss § 9 Abs. 2 PCGG wahr, so insbesondere:
 
-13.12.2001
+- a. Wahl der Mitglieder des Verwaltungsrats;
+- b. Bestimmung der Präsidentin oder des Präsidenten des Verwaltungsrats aus dessen Mitte;
+- c. Genehmigung des Geschäftsberichts und der Jahresrechnung.
 
-01.01.2002
+<sup>3</sup> Er bestimmt die Höhe der jährlichen Beiträge, die die privaten Versicherungsgesellschaften der BGV zur Förderung der Schadenverhütung und -bekämpfung zu leisten haben.
 
-geändert
+###### § 66 Landrat
 
-GS 34.440
+<sup>1</sup> Der Landrat übt gemäss § 10 Abs. 1 PCGG die Oberaufsicht über die BGV aus.
 
-§ 26 Abs. 3
+<sup>2</sup> Er nimmt weiter die Funktionen gemäss § 10 Abs. 2 PCGG wahr, so insbesondere die Kenntnisnahme des Geschäftsberichts und der Jahresrechnung.
 
-13.12.2001
+## 10.2 Aufgaben
 
-01.01.2002
+###### § 67 Verwaltungsrat
 
-geändert
+<sup>1</sup> Der Verwaltungsrat nimmt in den Bereichen Brand- und Naturgefahrenprävention, Feuerwehr sowie Versicherungen insbesondere die nachfolgenden Aufgaben wahr:
 
-GS 34.440
+- a. Er nimmt die Aufgaben wahr, die ihm von den Gesetzgebungen über die Brand- und Naturgefahrenprävention, über die Feuerwehr sowie über die Gebäudeversicherung aufgetragen sind.
+- b. Er bestimmt im Rahmen der Eigentümerstrategie des PCGG die strategische Ausrichtung der BGV und führt sie in strategischer Hinsicht.
+- c. Er sorgt für die finanzielle Stabilität der BGV, für ein internes Kontrollsystem (IKS) sowie für die Einhaltung der Rechtsvorschriften (Compliance).
+- d. Er legt die interne Organisation der BGV fest.
+- e. Er erlässt die notwendigen Reglemente und Richtlinien.
 
-§ 27 Abs. 1, lit. c.
+###### § 68 Geschäftsleitung
 
-13.12.2001
+<sup>1</sup> Die Geschäftsleitung nimmt in den Bereichen Brand- und Naturgefahrenprävention, Feuerwehr sowie Versicherungen insbesondere die nachfolgenden Aufgaben wahr:
 
-01.01.2002
+- a. Sie nimmt die Aufgaben wahr, die ihr von den Gesetzgebungen über die Brand- und Naturgefahrenprävention, über die Feuerwehr sowie über die Gebäudeversicherung aufgetragen sind.
+- b. Sie setzt die strategischen Vorgaben des Verwaltungsrats um, erfüllt dessen Aufträge und führt die BGV in operativer Hinsicht.
+- c. Sie erlässt die notwendigen internen Weisungen.
+- d. Sie vertritt die BGV nach aussen.
 
-aufgehoben
+# 11 Schlussbestimmungen
 
-GS 34.440
+###### § 69 Rechtspflege
 
-§ 28 Abs. 1, lit. b.
+<sup>1</sup> Bei Uneinigkeiten zwischen der BGV und den Versicherungsnehmerinnen und Versicherungsnehmern suchen sich die Parteien auf gütlichem Wege zu einigen. Erfolgt keine Einigung, erlässt die Geschäftsleitung eine Verfügung.
 
-13.12.2001
+<sup>2</sup> Gegen die Verfügung der Geschäftsleitung kann innert 10 Tagen beim Verwaltungsrat Beschwerde erhoben werden.
 
-01.01.2002
+<sup>3</sup> Das Verfügungs- und das Beschwerdeverfahren richten sich nach dem Verwaltungsverfahrensgesetz[^7].
 
-aufgehoben
+<sup>4</sup> Gegen den Entscheid des Verwaltungsrats kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden. Das Verfahren richtet sich nach der Verwaltungsprozessordnung[^8].
 
-GS 34.440
+###### § 70 Übergangsbestimmungen
 
-§ 28 Abs. 1, lit. c.
+<sup>1</sup> Schadenfälle, die sich vor dem Inkrafttreten dieses Gesetzes und seiner Ausführungsbestimmungen ereignet haben, werden nach bisherigem Recht erledigt.
 
-13.12.2001
+<sup>2</sup> Die Rechtspflege richtet sich nach dem neuen Recht.
 
-01.01.2002
+GS 2022.106
 
-aufgehoben
+# Anhänge
 
-GS 34.440
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14685)
 
-§ 28 Abs. 1, lit. d.
+# Änderungstabelle - Nach Beschlussdatum
 
-17.10.2002
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 24.03.2022 | 01.01.2023 | Erlass | Erstfassung | GS 2022.106 |
 
-01.01.2003
+# Änderungstabelle - Nach Paragraf
 
-geändert
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 24.03.2022 | 01.01.2023 | Erstfassung | GS 2022.106 |
 
-GS 34.820
-
-§ 28 Abs. 1, lit. e.
-
-13.12.2001
-
-01.01.2002
-
-geändert
-
-GS 34.440
-
-§ 31 Abs. 1, lit. c.
-
-14.10.2010
-
-01.01.2011
-
-aufgehoben
-
-GS 37.345
-
-§ 34a
-
-14.10.2010
-
-01.01.2011
-
-eingefügt
-
-GS 37.345
-
-§ 34a
-
-12.01.2017
-
-01.01.2018
-
-Titel geändert
-
-GS 2017.043
-
-§ 34a Abs. 1
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 34a Abs. 2
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 35 Abs. 2
-
-14.10.2010
-
-01.01.2011
-
-geändert
-
-GS 37.345
-
-§ 35 Abs. 2
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 35 Abs. 3
-
-14.10.2010
-
-01.01.2011
-
-geändert
-
-GS 37.345
-
-§ 35 Abs. 3
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 36
-
-14.10.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.345
-
-§ 36 Abs. 1
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 37
-
-14.10.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.345
-
-§ 37 Abs. 1
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 37 Abs. 2
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 37 Abs. 3
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 38
-
-14.10.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.345
-
-§ 38 Abs. 1
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-350
-
-19
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 38 Abs. 2
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 38 Abs. 3
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 39 Abs. 1
-
-14.10.2010
-
-01.01.2011
-
-geändert
-
-GS 37.345
-
-§ 39 Abs. 1
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 39 Abs. 1, lit. a.
-
-12.01.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.043
-
-§ 39 Abs. 1, lit. b.
-
-12.01.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.043
-
-§ 39 Abs. 1bis
-
-12.01.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.043
-
-§ 39 Abs. 2
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 43 Abs. 1
-
-12.03.2009
-
-01.01.2011
-
-geändert
-
-GS 37.107
-
-§ 49 Abs. 5
-
-14.10.2010
-
-01.01.2011
-
-geändert
-
-GS 37.345
-
-§ 49 Abs. 5
-
-12.01.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.043
-
-§ 51 Abs. 1
-
-13.06.1988
-
-01.01.1989
-
-geändert
-
-GS 29.694
-
-§ 51 Abs. 2
-
-13.06.1988
-
-01.01.1989
-
-geändert
-
-GS 29.694
-
-§ 51 Abs. 3
-
-22.02.2001
-
-01.04.2002
-
-geändert
-
-GS 34.208
-
-Titel 5
-
-17.10.2002
-
-01.01.2003
-
-aufgehoben
-
-GS 34.820
-
-§ 52
-
-17.10.2002
-
-01.01.2003
-
-aufgehoben
-
-GS 34.820
-
-§ 53
-
-17.10.2002
-
-01.01.2003
-
-aufgehoben
-
-GS 34.820
-
-§ 54
-
-17.10.2002
-
-01.01.2003
-
-aufgehoben
-
-GS 34.820
-
-Anhang 1
-
-12.01.2017
-
-01.01.2018
-
-Inhalt geändert
-
-GS 2017.043
-
-Anhang 1
-
-15.06.2017
-
-01.01.2018
-
-Inhalt geändert
-
-GS 2017.077
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-Erlasstitel
-
-Gesetz über die Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz)
-
-SGS-Nr.
-
-350
-
-GS-Nr.
-
-27.690
-
-Erlassdatum 12. Januar 1981 (LRV 1979-131)
-In Kraft seit
-
-1. Januar 1982
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
-
-15.06.2017
-
-2017.077
-
-01.01.2018
-
-LRV 2016-212
-
-12.01.2017
-
-2017.043
-
-01.01.2018
-
-LRV 2015-434 (BNPG)
-
-14.10.2010
-
-37.345
-
-01.01.2011
-
-LRV 2010-246
-
-12.03.2009
-
-37.85
-
-01.01.2011
-
-mit EG StPO
-
-17.10.2002
-
-34.820
-
-01.01.2003
-
-LRV 2002-138
-
-13.12.2001
-
-34.440
-
-01.01.2002
-
-LRV 2001-246
-
-22.02.2001
-
-34.193
-
-01.04.2002
-
-LRV 2000-090
-
-13.06.1988
-
-29.694
-
-01.01.1989
-
-Landratsprotokoll nicht elektronisch
+[^1]: SGS 100
+[^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Mai 2022. Beschluss des Landrats gemäss § 63 GpR (SGS 120) mit Verfügung der Landeskanzlei vom 30. Mai 2022 (publiziert im Amtsblatt Nr. 22 vom 2. Juni 2022) für rechtskräftig erklärt.
+[^3]: SR 221.229.1
+[^4]: SR 281.1
+[^5]: SGS 211
+[^6]: SGS 314
+[^7]: SGS 175
+[^8]: SGS 271
