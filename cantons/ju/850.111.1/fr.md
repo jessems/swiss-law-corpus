@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207437/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ b) Montants
 
 Art. 4 1 Le forfait mensuel pour l'entretien est déterminé en fonction du
 nombre de personnes faisant ménage commun.
-2 Les montants forfaitaires4)10) sont les suivants :
+2 Les montants forfaitaires4)10)13) sont les suivants :
 
 Nombre de personnes dans le ménage
 
@@ -71,27 +71,27 @@ Francs
 
 1 personne
 
-997.-
+1 022.-
 
 2 personnes
 
-1'525.-
+1'563.-
 
 3 personnes
 
-1'854.-
+1'900.-
 
 4 personnes
 
-2'134.-
+2'187.-
 
 5 personnes
 
-2'413.-
+2'473.-
 
 par personne supplémentaire
 
-202.-
+207.-
 
 3 Pour les jeunes adultes qui ne participent pas à une formation initiale, qui
 
@@ -118,11 +118,11 @@ Art. 6 1 Les personnes séjournant dans un établissement reçoivent, en sus
 du prix de pension, un montant forfaitaire destiné à couvrir leurs dépenses
 personnelles non comprises dans le prix de pension tels que les vêtements,
 les chaussures, le coiffeur, l'argent de poche, etc., en lieu et place du forfait
-pour l'entretien. Ce montant est de 240 francs.10)
+pour l'entretien. Ce montant est de 246 francs10)13).
 2
 
 Les personnes incarcérées dans une prison suisse bénéficient d'un
-montant forfaitaire de 150 francs.10)
+montant forfaitaire de 150 francs10).
 
 2
 
@@ -627,11 +627,13 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RS
 8) Nouvelle teneur selon le ch. I de l'arrêté du 17 novembre 2015, en vigueur depuis le
 1er janvier 2016
 9) RSJU 831.301
-10) Nouveaux montants selon le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le
-1er mars 2017. Nouveaux montants selon le ch. I de l'arrêté du 27 avril 2021, en vigueur
-depuis le 1er juillet 2021.
+10) Nouveau(x) montant(s) selon le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis
+le 1er mars 2017. Nouveau(x) montant(s) selon le ch. I de l'arrêté du 27 avril 2021, en
+vigueur depuis le 1er juillet 2021.
 11) Introduit par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1 er mars 2017
 12) Abrogé par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1er mars 2017
+13) Nouveau(x) montant(s) selon le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis
+le 1er janvier 2023
 2)
 
 11
