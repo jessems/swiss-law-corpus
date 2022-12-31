@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218392/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31808"
 format: "pdf"
 ---
 
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 1er janvier 2023
 
 Loi relative à la perception et aux
 garanties des impôts des
@@ -47,11 +47,11 @@ Art. 2
 Hiérarchie des normes
 1 Les dispositions spéciales contenues dans d'autres lois cantonales sont applicables si elles dérogent à la
 présente loi.
-2 Les dispositions de la loi de procédure fiscale, contenues dans la 1 re partie et la 2e partie, titres I et II et IV à
+2 Les dispositions de la loi de procédure fiscale, contenues dans la 1re partie et la 2e partie, titres I et II et IV à
 VI, sont applicables à la procédure de perception, pour autant que la présente loi n'y déroge pas.
 Art. 3
 Autorité compétente
-Le département des finances et des ressources humaines (8) (ci-après : département) est l'autorité compétente
+Le département des finances et des ressources humaines(8) (ci-après : département) est l'autorité compétente
 de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts
 régis par celle-ci.
 
@@ -75,14 +75,12 @@ complémentaire (ci-après : les impôts périodiques des personnes physiques) a
 communaux annuels sur le bénéfice et le capital des personnes morales, y compris les centimes additionnels,
 et l’impôt immobilier complémentaire (ci-après : les impôts périodiques des personnes morales), sont perçus à
 titre provisoire, sous forme d'acomptes.
-
-Source SILGENEVE PUBLIC, 1
-
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
 2 Les acomptes sont perçus sur la base d'un calcul provisoire de l'impôt communiqué au contribuable sous la
-
 forme d'une facture d'acomptes. Les procédures de réclamation et de recours ne sont pas ouvertes contre la
 facture d'acomptes.
+Source SILGENEVE PUBLIC, 1
+
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 
 Section 2
 
@@ -146,13 +144,14 @@ jusqu'au terme général d'échéance.
 4 Durant la période mentionnée à l'alinéa 3, il est tenu compte des versements volontaires, à la date du
 paiement, et des transferts de crédits, à la date du transfert.
 5 Le Conseil d'Etat fixe, par voie réglementaire, les modalités d'application de la présente disposition.
+Art. 10
+
+Recalcul des intérêts sur acomptes
 Source SILGENEVE PUBLIC, 2
 
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
-
-Art. 10
-Recalcul des intérêts sur acomptes
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 1 Lorsque le montant de l'impôt qui découle d'une décision ou d'un jugement entrés en force est inférieur à celui
+
 facturé au titre d'acomptes, l'intérêt est calculé dans les limites des acomptes recalculés selon le montant de
 l'impôt.
 2 Lorsque le contribuable a obtenu la diminution ou la suppression de ses acomptes et que le montant de l'impôt
@@ -213,17 +212,14 @@ notification du bordereau de taxation et du décompte final.
 3 En cas de versements volontaires ou de transferts de crédits postérieurs au terme général d’échéance, la
 différence est rectifiée et les intérêts courent, durant la période visée à l’alinéa 2, pro rata temporis.
 Art. 15
-
 Recalcul des intérêts compensatoires positifs ou négatifs
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
 1 Lorsque le montant de l'impôt contesté est confirmé ou modifié suite à une réclamation ou à un recours, les
-
 intérêts compensatoires positifs ou négatifs sont recalculés compte tenu de la nouvelle période durant laquelle
 ils courent et, le cas échéant, du nouveau montant de l'impôt.
 2 Ils courent du terme général d'échéance jusqu'à la notification du décompte final rectificatif.
+Source SILGENEVE PUBLIC, 3
+
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 
 Chapitre III
 
@@ -294,15 +290,16 @@ Art. 20A(9) Echéance et délai de paiement
 2 L’impôt est en outre échu dans tous les cas :
 a) le jour où le débiteur de la prestation imposable qui entend quitter durablement le pays prend des
 dispositions en vue de son départ;
-Source SILGENEVE PUBLIC, 4
-
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
 b) lors de la réquisition de la radiation du registre du commerce d’une personne morale assujettie à l’impôt;
 c) dès qu’un débiteur de la prestation imposable sans domicile en Suisse cesse d’avoir une entreprise ou un
 établissement stable situé dans le canton;
 d) lors de l’ouverture de la faillite du débiteur de la prestation imposable;
+Source SILGENEVE PUBLIC, 4
+
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 e) au décès du débiteur de la prestation imposable.
 3 Il doit être payé dans un délai de 30 jours dès l’échéance.
+
 Art. 20B(9) Intérêts moratoires
 1 Des intérêts moratoires sont dus par le débiteur de la prestation imposable en cas de non-paiement ou de
 paiement tardif ou insuffisant de l’impôt à la source, ou en cas de taxation d’office.
@@ -357,17 +354,18 @@ Chapitre I
 Principes
 
 Art. 21
-
 Bases de la perception
-Source SILGENEVE PUBLIC, 5
-
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
 Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçus sur la base d’une décision de taxation
 ou d'un prononcé.
 Art. 22
+
 Contenu de la décision
+Source SILGENEVE PUBLIC, 5
+
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 1 La décision de taxation et le prononcé sont intitulés « bordereau ».
 2 Le bordereau contient notamment la désignation des impôts, rappels d’impôt, amendes, intérêts et frais que
+
 le contribuable doit acquitter, leur échéance et leur délai de paiement, ainsi que les éléments prévus à
 l'article 36, alinéas 2 et 3, de la loi de procédure fiscale.
 3 Chaque impôt, y compris les intérêts et les frais y relatifs, fait l'objet d'un bordereau séparé. De même en estil du rappel d'impôt et des intérêts moratoires qui y sont liés et de l'amende prononcée suite à une procédure
@@ -429,20 +427,18 @@ paiement.
 décision ou un jugement entrés en force, l'alinéa 1 est applicable en ce qui concerne le cours de l'intérêt
 moratoire. Demeure réservé l'article 27, alinéa 3.
 Art. 27
-
 Intérêts lors de rappels d'impôt, de prononcés d'amendes et de décisions sur frais
-
-Source SILGENEVE PUBLIC, 6
-
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
 1 En cas de rappels d'impôt relatifs à des impôts périodiques, l'intérêt visé à l'article 59, alinéa 1, de la loi de
-
 procédure fiscale commence à courir dès le terme général d’échéance de l’année ou de la période fiscale
 concernée, jusqu'à la notification du rappel d'impôt.
 2 Dans le cas des impôts non périodiques, il court dès le 31 e jour à compter de la notification de la décision de
 taxation ou, à défaut d’une décision de taxation, dès le premier jour qui suit la fin de l’année ou de la période
 fiscale.
+Source SILGENEVE PUBLIC, 6
+
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 3 En ce qui concerne les amendes et les frais résultant de la procédure pénale, en cas de réclamation et de
+
 recours, l'intérêt commence à courir à l'expiration du délai de 30 jours à compter de la notification d’un prononcé
 rectificatif ou de l'entrée en force de la décision ou du jugement.
 
@@ -490,10 +486,14 @@ enregistrés
 1 En cas de remboursement à des époux vivant en ménage commun, chaque conjoint est habilité à recevoir
 valablement ces montants dans la mesure où ils concernent des impôts perçus sur la base d'une taxation
 conjointe.
-2 Lorsque des montants d'impôt perçus auprès de contribuables mariés, qui faisaient ménage commun, doivent
-être remboursés après leur divorce ou leur séparation en droit ou de fait, le remboursement est effectué par
-moitié à chacun d'eux. Les époux ou ex-époux peuvent toutefois présenter au département, dans le délai fixé
-par celui-ci, une convention signée par chacun d'eux prévoyant une clé de répartition différente.
+2 Lorsque des montants d’impôts perçus auprès de contribuables mariés, qui faisaient ménage commun,
+doivent être remboursés après leur divorce ou leur séparation en droit ou de fait, le remboursement est effectué
+selon la part respective de chacun des époux dans le montant de l’impôt global, conformément aux critères qui
+s’appliquent à la responsabilité pour le paiement de l’impôt prévus à l’article 12 de la loi sur l’imposition des
+personnes physiques, du 27 septembre 2009. Si aucun impôt n’est dû, le remboursement est effectué à la
+personne qui s’est acquittée des acomptes. Les époux ou ex-époux peuvent toutefois présenter au
+département, dans le délai fixé par celui-ci, une convention signée par chacun d’eux prévoyant une clé de
+répartition différente.(10)
 3 Dans le cas de transferts de crédit ou de compensation par le département, les alinéas 1 et 2 sont applicables
 par analogie.
 4 Les alinéas 1 à 3 sont applicables par analogie aux partenaires enregistrés, conformément à la loi fédérale
@@ -507,15 +507,14 @@ Art. 32
 Restitution : montants payés par erreur
 1 Le contribuable peut demander la restitution d'un montant payé par erreur, s'il ne le devait pas ou ne le devait
 qu'en partie.
-
-Source SILGENEVE PUBLIC, 7
-
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
-2 La demande en restitution doit être adressée au département(8), dans les 5 ans à compter de la connaissance
-
+2 La demande en restitution doit être adressée au département (8), dans les 5 ans à compter de la connaissance
 par le contribuable du motif de la restitution. Le droit à la restitution s'éteint 10 ans après la fin de l'année au
 cours de laquelle a eu lieu le paiement.
+Source SILGENEVE PUBLIC, 7
+
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 3 L'article 22, alinéas 2 et 3, de la loi de procédure fiscale est applicable par analogie à la suspension et
+
 l'interruption de la prescription.
 4 La restitution a lieu pour autant qu'aucune dette susceptible de compensation n'existe. Demeure réservé
 l’article 29.
@@ -581,15 +580,16 @@ et la faillite, du 11 avril 1889.
 6 Le présent article s’applique au débiteur de la prestation imposable. (9)
 
 Chapitre VI
+Art. 37
+
+Remise de l'impôt
 
 Remise de l'impôt
 Source SILGENEVE PUBLIC, 8
 
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
-
-Art. 37
-Remise de l'impôt
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 1 Le contribuable peut se voir remettre tout ou partie de l'impôt dû, du rappel d'impôt, de l'amende infligée suite
+
 à une contravention, des intérêts et des frais si, par suite de circonstances indépendantes de sa volonté, il est
 tombé dans le dénuement et que le paiement intégral de la somme due aurait pour lui des conséquences très
 dures.
@@ -601,9 +601,9 @@ département.(9)
 ou partiellement, si sa demande est manifestement infondée.(9)
 5 La décision du département peut être subordonnée à des conditions telles que le versement d'acomptes ou
 l'obtention de garanties.(9)
-6 Demeure réservé l'article 69, alinéa 1, de la loi de procédure fiscale.(9)
-7 Le Conseil d'Etat précise, par voie réglementaire, la procédure et les conditions de la remise.(9)
-8 Les décisions en matière de remise ouvrent les mêmes voies de droit que les décisions de taxation.(9)
+6 Demeure réservé l'article 69, alinéa 1, de la loi de procédure fiscale. (9)
+7 Le Conseil d'Etat précise, par voie réglementaire, la procédure et les conditions de la remise. (9)
+8 Les décisions en matière de remise ouvrent les mêmes voies de droit que les décisions de taxation. (9)
 
 Titre V
 
@@ -641,18 +641,19 @@ qui est invité à déclarer s'il s'y oppose.
 3 S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
 4 En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté,
 que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale
-contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice (3)
+contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice(3)
 contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
 Art. 41(4) Hypothèque légale
 1 La part des impôts cantonaux et communaux sur le revenu et le bénéfice relative au bénéfice provenant de
 l'aliénation de tout ou partie d'un immeuble sis dans le canton, de même que l'impôt immobilier complémentaire
 et l'impôt sur les bénéfices et gains immobiliers, sont garantis par une hypothèque légale sans inscription au
+sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 147 de la loi d'application du
+code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(6)
 Source SILGENEVE PUBLIC, 9
 
-rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes ...
-sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 147 de la loi d'application du
-code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (6)
+rsGE D 3 18: Loi relative à la perception et aux garanties des impôts des personnes physiques et ...
 2 Cette hypothèque légale ne peut grever que des immeubles qui sont ou ont été la propriété du contribuable
+
 ou sont ou ont été grevés d’un usufruit en sa faveur.
 
 Titre VI
@@ -713,6 +714,7 @@ titre II, section 1 du chap. IV du titre II,
 20A, 20B, section 2 du chap. IV du titre
 II, 20C, 20D, 20E, 20F, 20G, 32/7, 36/6,
 (d. : 37/2-7 >> 37/3-8) 37/2
+10. n.t. : 31/2
 
 Date
 d'adoption
@@ -751,5 +753,9 @@ vigueur
 16.01.2020
 
 01.01.2021
+
+12.11.2021
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 10
