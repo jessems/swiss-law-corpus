@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.1/versions/3023/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.1/versions/3455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15279"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (GVG)
 
-vom 26.12.1960 (Stand 01.01.2021)
+vom 26.12.1960 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -45,7 +45,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Gebäudeversicherung beschafft sich die erforderlichen Mittel durch die Prämien der Versicherten.\*
 
-<sup>2</sup> Die Mittel der Gebäudeversicherung dürfen nur zur Erfüllung ihres Zweckes verwendet werden. Vorbehalten bleiben die Vorschriften über die Kantonshilfskasse für nichtversicherbare Elementarschäden.[^5]\*
+<sup>2</sup> Die Mittel der Gebäudeversicherung dürfen nur zur Erfüllung ihres Zweckes verwendet werden.\*
 
 <sup>3</sup> Für die Verbindlichkeiten der Gebäudeversicherung haftet ausschliesslich ihr eigenes Vermögen.\*
 
@@ -79,7 +79,7 @@ als Gesetz:[^3]
 - a)\* die Vorsteherin oder der Vorsteher des zuständigen Departementes als Präsidentin oder Präsident;
 - b)\* wenigstens vier weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe der Gebäudeversicherung sind nicht wählbar.
 
-<sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Al<sup>ter</sup>sjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
+<sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
 
 ###### Art. 5<sup>bis</sup>\* 2. Aufgaben
 
@@ -103,7 +103,7 @@ als Gesetz:[^3]
 
 - a)\* übt die Aufsicht über die Gebäudeversicherung aus;
 - b)\* wählt den Verwaltungsrat und legt die Entschädigung fest;
-- c)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^6] werden sachgemäss angewendet;
+- c)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^5] werden sachgemäss angewendet;
 - d)\* wählt die Revisionsstelle;
 - e)\* genehmigt das Geschäftsreglement;
 - f)\* genehmigt den Geschäftsbericht;
@@ -125,7 +125,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Gebäude auf dem Gebiete des Kantons St.Gallen müssen bei der Gebäudeversicherung versichert sein.\*
 
-<sup>2</sup> Die Gebäude des Bundes sind von der Versicherungspflicht befreit.[^7]\*
+<sup>2</sup> Die Gebäude des Bundes sind von der Versicherungspflicht befreit.[^6]\*
 
 ###### Art. 10\* Ausschluss von der Versicherung a) Grundsatz
 
@@ -138,7 +138,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Gebäude oder Gebäudeteile werden nicht ausgeschlossen, wenn:\*
 
-- 1. sie in ausgeschiedenen Notentlastungsräumen nach dem Wasserbaugesetz[^8] liegen;
+- 1. sie in ausgeschiedenen Notentlastungsräumen nach dem Wasserbaugesetz[^7] liegen;
 - 2. die möglichen und zumutbaren Massnahmen zum Schutz der Gebäude getroffen wurden;
 - 3.\* kein anderer Ausschlussgrund nach Abs. 1 und 1<sup>bis</sup> dieser Bestimmung dieses Erlasses vorliegt.
 
@@ -165,13 +165,13 @@ als Gesetz:[^3]
 
 ###### Art. 12 Bauzeitversicherung
 
-<sup>1</sup> Neubauten sowie erhebliche bauliche Wertvermehrungen sind auf Beginn der Bauarbeiten zum steigenden Werte zu versichern.[^9]
+<sup>1</sup> Neubauten sowie erhebliche bauliche Wertvermehrungen sind auf Beginn der Bauarbeiten zum steigenden Werte zu versichern.[^8]
 
-<sup>2</sup> Als Versicherungssumme gelten die Baukosten, soweit sie bei der Einschätzung des vollendeten Gebäudes zu berücksichtigen sind.[^10]
+<sup>2</sup> Als Versicherungssumme gelten die Baukosten, soweit sie bei der Einschätzung des vollendeten Gebäudes zu berücksichtigen sind.[^9]
 
 ###### Art. 13\* Gebäudeschätzung
 
-<sup>1</sup> Zuständigkeiten, Verfahren und Kostentragung der Gebäudeschätzung richten sich nach dem Gesetz über die Durchführung der Grundstückschätzung.[^11]
+<sup>1</sup> Zuständigkeiten, Verfahren und Kostentragung der Gebäudeschätzung richten sich nach dem Gesetz über die Durchführung der Grundstückschätzung.[^10]
 
 ###### Art. 14 Versicherungswerte a) Arten
 
@@ -199,7 +199,7 @@ als Gesetz:[^3]
 
 ###### Art. 16<sup>bis</sup>\* d) Eröffnung des Verkehrswertes
 
-<sup>1</sup> Der Verkehrswert des versicherten Gebäudes wird erst im Versicherungsfall eröffnet.[^12]
+<sup>1</sup> Der Verkehrswert des versicherten Gebäudes wird erst im Versicherungsfall eröffnet.[^11]
 
 ###### Art. 17 Neuwertversicherung
 
@@ -212,7 +212,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Gebäudeversicherung kann ein Gebäude von der Neuwertversicherung ausschliessen oder Vorbehalte anbringen, wenn:\*
 
-- a) das Gebäude baupolizeilichen Vorschriften[^13], Feuerschutzbestimmungen[^14], anderen Sicherheitsvorschriften oder allgemein anerkannten Regeln der Baukunde nicht entspricht;
+- a) das Gebäude baupolizeilichen Vorschriften[^12], Feuerschutzbestimmungen[^13], anderen Sicherheitsvorschriften oder allgemein anerkannten Regeln der Baukunde nicht entspricht;
 - b) das Gebäude verwahrlost leersteht;
 - c) wichtige Gründe beim Versicherten vorliegen.
 
@@ -220,10 +220,10 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Versicherung beginnt:\*
 
-- 1. bei Vorliegen einer Baubewilligung[^15] mit Baubeginn;
-- 2. für nicht bewilligte oder nicht bewilligungspflichtige[^16] Bauten oder bauliche Änderungen mit der Anmeldung;
-- 3. mit der Einreichung eines Schätzungsbegehrens[^17]; vorbehalten bleibt das Bestehen einer Bauzeitversicherung;[^18]
-- 4. in den übrigen Fällen mit vollzogener Schätzung.[^19]
+- 1. bei Vorliegen einer Baubewilligung[^14] mit Baubeginn;
+- 2. für nicht bewilligte oder nicht bewilligungspflichtige[^15] Bauten oder bauliche Änderungen mit der Anmeldung;
+- 3. mit der Einreichung eines Schätzungsbegehrens[^16]; vorbehalten bleibt das Bestehen einer Bauzeitversicherung;[^17]
+- 4. in den übrigen Fällen mit vollzogener Schätzung.[^18]
 
 <sup>2</sup> Wird der Versicherungsbeginn weder durch eine Baubewilligung noch durch eine Anmeldung oder ein Schätzungsbegehren ausgelöst, so kann die Gebäudeversicherung die Versicherung anordnen. Sie beginnt mit der Übergabe der Anordnung an die Post.\*
 
@@ -272,7 +272,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Gebäudeversicherung teilt die Gebäude nach ihrer Bauart in Gebäudeklassen ein.\*
 
-<sup>2</sup> Die Regierung umschreibt die Gebäudeklassen durch Verordnung.[^20]\*
+<sup>2</sup> Die Regierung umschreibt die Gebäudeklassen durch Verordnung.[^19]\*
 
 ###### Art. 23\* Prämienberechnung\*
 
@@ -315,9 +315,9 @@ als Gesetz:[^3]
 
 ###### Art. 29 b) Vollstreckung und vorläufiger Bezug
 
-<sup>1</sup> Die rechtskräftigen Prämienrechnungen sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.[^21]\*
+<sup>1</sup> Die rechtskräftigen Prämienrechnungen sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.[^20]\*
 
-<sup>2</sup> Ist im Zeitpunkt der Rechnungstellung ein Rechtsmittel gegen die Gebäudeschätzung anhängig oder wird ein Rechtsmittel gegen die Prämienrechnung ergriffen,[^22] so werden die Prämien vorläufig bezogen. Über Mehr- oder Minderprämien ist nach Erledigung der Streitsache abzurechnen.\*
+<sup>2</sup> Ist im Zeitpunkt der Rechnungstellung ein Rechtsmittel gegen die Gebäudeschätzung anhängig oder wird ein Rechtsmittel gegen die Prämienrechnung ergriffen,[^21] so werden die Prämien vorläufig bezogen. Über Mehr- oder Minderprämien ist nach Erledigung der Streitsache abzurechnen.\*
 
 ###### Art. 29<sup>bis</sup>\* …
 
@@ -346,7 +346,7 @@ als Gesetz:[^3]
 - 1. Feuer, Rauch, Hitze oder elektrischen Strom, sofern es sich nicht um bestimmungsgemässe Einwirkungen handelt;
 - 2. Blitzschlag oder Explosion;
 - 3.\* Sturmwind, Hagel, Hochwasser, Überschwemmung, Schneedruck, Schneerutsch, Lawine, Steinschlag, Erdrutsch oder Felssturz;
-- 4.\* Luftfahrzeuge und Abwurf von Gegenständen aus der Luft, soweit nicht ein Dritter ersatzpflichtig ist und für den Schaden aufkommt;[^23]
+- 4.\* Luftfahrzeuge und Abwurf von Gegenständen aus der Luft, soweit nicht ein Dritter ersatzpflichtig ist und für den Schaden aufkommt;[^22]
 - 5. Lösch-, Rettungs- oder Sicherungsvorkehren der Feuer- und Wasserwehren.
 
 <sup>2</sup> Ausgenommen sind Schäden, die im Wesentlichen auf andere Ursachen zurückgehen.\*
@@ -359,7 +359,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Keine Leistungspflicht besteht für Schäden, welche die Folge von Erdbeben, Volksunruhen oder kriegerischen Ereignissen sind.\*
 
-<sup>2</sup> Werden solche Schäden nicht anderweitig vergütet,[^24] so kann die Gebäudeversicherung nach Weisung der Regierung höchstens einen Viertel des Eigenkapitals für die Hilfeleistung verwenden. Sie kann ferner Gemeinschaften und Hilfsorganisationen, die sich zur Deckung solcher Schäden bilden, beitreten.\*
+<sup>2</sup> Werden solche Schäden nicht anderweitig vergütet,[^23] so kann die Gebäudeversicherung nach Weisung der Regierung höchstens einen Viertel des Eigenkapitals für die Hilfeleistung verwenden. Sie kann ferner Gemeinschaften und Hilfsorganisationen, die sich zur Deckung solcher Schäden bilden, beitreten.\*
 
 ###### Art. 33 Verweigerung oder Kürzung bei Selbstverschulden
 
@@ -398,13 +398,13 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei Gebäudeschäden, deren Wiederherstellungskosten in einem offensichtlichen Missverhältnis zur Beschädigung stehen, wird anstelle des Schadens nach Versicherungswert ein angemessener bleibender Minderwert ermittelt, wenn die beschädigten Gebäudeteile weiterhin gebrauchstauglich sind.\*
 
-<sup>2</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^25]
+<sup>2</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^24]
 
 ## (4.2.) 2. Bemessung der Leistungen
 
 ###### Art. 36 Grundsätze
 
-<sup>1</sup> Soweit das Gesetz nichts anderes bestimmt,[^26] vergütet die Gebäudeversicherung den ermittelten Schaden.\*
+<sup>1</sup> Soweit das Gesetz nichts anderes bestimmt,[^25] vergütet die Gebäudeversicherung den ermittelten Schaden.\*
 
 <sup>2</sup> …\*
 
@@ -431,19 +431,19 @@ als Gesetz:[^3]
 
 ###### Art. 37\* Beschränkung auf den Verkehrswert a) Regel
 
-<sup>1</sup> Die Versicherungsleistung entspricht höchstens dem Verkehrswert[^27], wenn ein zerstörtes Gebäude nicht innert dreier Jahre vom Versicherten oder von ihm gleichgestellten Personen für den bisherigen Zweck wiederhergestellt wird.
+<sup>1</sup> Die Versicherungsleistung entspricht höchstens dem Verkehrswert[^26], wenn ein zerstörtes Gebäude nicht innert dreier Jahre vom Versicherten oder von ihm gleichgestellten Personen für den bisherigen Zweck wiederhergestellt wird.
 
 <sup>2</sup> …\*
 
-<sup>3</sup> Ist das Gebäude nicht gänzlich zerstört worden, so wird der auf den zerstörten Teil entfallende Verkehrswert[^28] nach dem Verhältnis zwischen Schadensumme und Zeit-[^29] oder Neuwert[^30] des ganzen Gebäudes berechnet. Er ist besonders zu schätzen, wenn diese Rechnungsweise zu einem unbilligen Ergebnis führt.
+<sup>3</sup> Ist das Gebäude nicht gänzlich zerstört worden, so wird der auf den zerstörten Teil entfallende Verkehrswert[^27] nach dem Verhältnis zwischen Schadensumme und Zeit-[^28] oder Neuwert[^29] des ganzen Gebäudes berechnet. Er ist besonders zu schätzen, wenn diese Rechnungsweise zu einem unbilligen Ergebnis führt.
 
 ###### Art. 37<sup>bis</sup>\* b) Sonderfälle
 
-<sup>1</sup> Die Gebäudeversicherung kann ausnahmsweise die Frist zur Wiederherstellung erstrecken. In Härtefällen kann sie bei Nichtwiederaufbau die Versicherungsleistung bei einer wesentlichen Differenz zwischen geschätztem Verkehrswert[^31] und wirklichem Verkehrswert[^32] im Zeitpunkt des Schadenereignisses oder bei einer erheblichen Differenz zwischen dem geschätzten Verkehrswert[^33] und dem Zeitwert[^34] angemessen erhöhen.\*
+<sup>1</sup> Die Gebäudeversicherung kann ausnahmsweise die Frist zur Wiederherstellung erstrecken. In Härtefällen kann sie bei Nichtwiederaufbau die Versicherungsleistung bei einer wesentlichen Differenz zwischen geschätztem Verkehrswert[^30] und wirklichem Verkehrswert[^31] im Zeitpunkt des Schadenereignisses oder bei einer erheblichen Differenz zwischen dem geschätzten Verkehrswert[^32] und dem Zeitwert[^33] angemessen erhöhen.\*
 
 <sup>2</sup> Wesentliche Wertverminderungen seit der Einschätzung sind zu berücksichtigen.
 
-<sup>3</sup> Übersteigt der Verkehrswert[^35] den Neuwert[^36], so wird bei Nichtwiederaufbau nur der Neuwert ausbezahlt.
+<sup>3</sup> Übersteigt der Verkehrswert[^34] den Neuwert[^35], so wird bei Nichtwiederaufbau nur der Neuwert ausbezahlt.
 
 ###### Art. 38 Anrechnung von Vorteilen
 
@@ -457,9 +457,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Gebäudeversicherung vergütet dem Versicherten den Wert der nicht mehr verwendbaren Überreste, wenn öffentlich-rechtliche Vorschriften die Wiederherstellung des zerstörten Gebäudes auf den gleichen Grundmauern verhindern oder nur beschränkt gestatten.\*
 
-<sup>2</sup> Entschädigungsansprüche des Versicherten gegen das Gemeinwesen gehen im Ausmass der Versicherungsleistung auf die Gebäudeversicherung über. Soweit ein Anspruch gegen politische Gemeinde oder Kanton besteht, ist für die Bemessung die Schadenschätzung gemäss diesem Gesetz[^37] verbindlich.\*
+<sup>2</sup> Entschädigungsansprüche des Versicherten gegen das Gemeinwesen gehen im Ausmass der Versicherungsleistung auf die Gebäudeversicherung über. Soweit ein Anspruch gegen politische Gemeinde oder Kanton besteht, ist für die Bemessung die Schadenschätzung gemäss diesem Gesetz[^36] verbindlich.\*
 
-<sup>3</sup> Fällt eine Entschädigungspflicht des Gemeinwesens in Betracht, so kann es innert dreier Monate nach dem Schadenereignis verlangen, dass ihm die Schadenschätzung eröffnet wird.[^38] Dem Versicherten darf aus einer allfälligen Neuschätzung kein Nachteil erwachsen.
+<sup>3</sup> Fällt eine Entschädigungspflicht des Gemeinwesens in Betracht, so kann es innert dreier Monate nach dem Schadenereignis verlangen, dass ihm die Schadenschätzung eröffnet wird.[^37] Dem Versicherten darf aus einer allfälligen Neuschätzung kein Nachteil erwachsen.
 
 ###### Art. 39<sup>bis</sup>\* Gleichstellung
 
@@ -519,7 +519,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Kosten der Untersuchung werden von der Gebäudeversicherung getragen. Ausgenommen bleiben die Kosten eines Strafverfahrens.\*
 
-<sup>3</sup> Die Gebäudeversicherung hat im Strafverfahren volle Parteirechte[^39].\*
+<sup>3</sup> Die Gebäudeversicherung hat im Strafverfahren volle Parteirechte[^38].\*
 
 ###### Art. 46 Schätzungsverfahren
 
@@ -545,19 +545,19 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei Kleinschäden können Versicherungsleistungen ausnahmsweise vorzeitig ausbezahlt werden.
 
-<sup>2</sup> Die Regierung legt die Voraussetzungen durch Verordnung[^40] fest.
+<sup>2</sup> Die Regierung legt die Voraussetzungen durch Verordnung[^39] fest.
 
 ###### Art. 49\* b) grössere Schadenfälle
 
 <sup>1</sup> Ist das Gebäude mehr als zur Hälfte zerstört oder liegt eine grosse Schadensumme vor, so wird in der Regel innert zweier Monate, nachdem die Schadenschätzung rechtskräftig geworden ist, der Betrag ausbezahlt, auf den der Versicherte auch bei Nichtwiederherstellung Anspruch hätte. Der Rest wird nach Baufortschritt ausbezahlt.
 
-<sup>2</sup> Die Versicherungsleistungen werden vom Tag des Schadenereignisses bis zur Auszahlung, längstens für drei Jahre, zum Referenzzinssatz für Hypotheken[^41] ohne Zinseszins verzinst. Die Nebenleistungen werden nicht verzinst.\*
+<sup>2</sup> Die Versicherungsleistungen werden vom Tag des Schadenereignisses bis zur Auszahlung, längstens für drei Jahre, zum Referenzzinssatz für Hypotheken[^40] ohne Zinseszins verzinst. Die Nebenleistungen werden nicht verzinst.\*
 
 <sup>3</sup> Die Verzinsung kann über die dreijährige Wiederaufbaufrist hinaus erstreckt werden, wenn der Verzögerungsgrund nicht beim Versicherten liegt.
 
 ###### Art. 50 c) Rechte der Grundpfandgläubiger
 
-<sup>1</sup> Die Rechte der Grundpfandgläubiger werden nach Art. 822 ZGB[^42] gewahrt.
+<sup>1</sup> Die Rechte der Grundpfandgläubiger werden nach Art. 822 ZGB[^41] gewahrt.
 
 <sup>2</sup> Wird das Gebäude wiederhergestellt, so darf die Entschädigung dem Versicherten nach dem Baufortschritt ausbezahlt werden.
 
@@ -569,13 +569,13 @@ als Gesetz:[^3]
 
 <sup>1</sup> Ersatzansprüche des Versicherten gegen einen Dritten für den Schaden gehen auf die Gebäudeversicherung über, soweit sie Entschädigung leistet.\*
 
-<sup>2</sup> Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht der Gebäudeversicherung verkürzt.[^43]\*
+<sup>2</sup> Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht der Gebäudeversicherung verkürzt.[^42]\*
 
-<sup>3</sup> Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben oder für deren Handlungen er einstehen muss,[^44] besteht kein Rückgriffsrecht, wenn sie den Schaden nur leichtfahrlässig herbeigeführt haben.
+<sup>3</sup> Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben oder für deren Handlungen er einstehen muss,[^43] besteht kein Rückgriffsrecht, wenn sie den Schaden nur leichtfahrlässig herbeigeführt haben.
 
 ###### Art. 52 Rückforderung
 
-<sup>1</sup> Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder die Kürzung der Versicherungsleistung begründet hätten,[^45] so kann die Gebäudeversicherung eine entsprechende Rückforderung geltend machen.\*
+<sup>1</sup> Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder die Kürzung der Versicherungsleistung begründet hätten,[^44] so kann die Gebäudeversicherung eine entsprechende Rückforderung geltend machen.\*
 
 <sup>2</sup> Das Rückforderungsrecht erlischt mit dem Ablauf von zehn Jahren nach dem Schadenereignis.
 
@@ -618,7 +618,7 @@ als Gesetz:[^3]
 
 ###### Art. 57\* Weitere Vorschriften
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die Verwaltungsrechtspflege[^46] Anwendung.
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die Verwaltungsrechtspflege[^45] Anwendung.
 
 <sup>2</sup> Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren und über die Gebäude- und die Schadenschätzungen.
 
@@ -640,21 +640,21 @@ als Gesetz:[^3]
 
 ###### Art. 60 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925[^47] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925[^46] wird aufgehoben.
 
-###### Art. 61 Übergangsbestimmungen[^48]
+###### Art. 61 Übergangsbestimmungen[^47]
 
-###### Art. 62 [^49]
+###### Art. 62 [^48]
 
-###### Art. 63 [^50]
+###### Art. 63 [^49]
 
 ###### Art. 64 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.[^51]\*
+<sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.[^50]\*
 
-###### Art. 65\* Übergangsbestimmungen des IV. Nachtrags vom 17. November 2015[^52]
+###### Art. 65\* Übergangsbestimmungen des IV. Nachtrags vom 17. November 2015[^51]
 
-<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen des Gesetzes über die Gebäudeversicherung vom 29. Dezember 1960[^53] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
+<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen des Gesetzes über die Gebäudeversicherung vom 29. Dezember 1960[^52] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
 
 <sup>2</sup> Bei Gebäuden, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses bereits bestehen oder über eine rechtskräftige Baubewilligung verfügen, kommt im Fall unterbliebener Schutzmassnahmen der gefährdungsabhängige Selbstbehalt nach Art. 36ter dieses Erlasses nur zur Anwendung, wenn der Versicherte vor dem Schadenfall von der Gebäudeversicherung ausdrücklich auf den unzureichenden Schutz aufmerksam gemacht worden ist.\*
 
@@ -673,6 +673,7 @@ nGS 1, 467
 | Art. 2, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 2, Abs. 2 | geändert | 11–137 | 03.12.1976 | 01.03.1977 |
 | Art. 2, Abs. 2 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
+| Art. 2, Abs. 2 | geändert | 2023-001 | 24.01.2023 | 01.01.2023 |
 | Art. 2, Abs. 3 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 2, Abs. 4 | aufgehoben | 11–137 | 03.12.1976 | 01.03.1977 |
 | Art. 2<sup>bis</sup> | geändert | 31–133 | 11.01.1996 | *keine Angabe* |
@@ -1119,57 +1120,57 @@ nGS 1, 467
 | 28.01.2020 | 01.01.2021 | Art. 42<sup>ter</sup> | eingefügt | 2019-104 |
 | 28.01.2020 | 01.01.2021 | Art. 51, Abs. 1 | geändert | 2019-104 |
 | 28.01.2020 | 01.01.2021 | Art. 58, Abs. 1, 3. | aufgehoben | 2019-104 |
+| 24.01.2023 | 01.01.2023 | Art. 2, Abs. 2 | geändert | 2023-001 |
 
 [^1]: ABl 1959, 1016.
 [^2]: G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
 [^3]: Abgekürzt GVG. nGS 1, 467; nGS 12–27; nGS 13–118. Vom Grossen Rat erlassen am 24. November 1960, nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Dezember 1960, in Vollzug ab 1. Januar 1961.
 [^4]: sGS 871.1.
-[^5]: G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1; VV dazu, sGS 383.11.
-[^6]: sGS 143.1.
-[^7]: Vgl. Art. 10 Abs. 2 des BG über die politischen und polizeilichen Garantien zugunsten der Eidgenossenschaft (Garantiegesetz) vom 26. März 1934, SR 170.21.
-[^8]: sGS 734.1.
-[^9]: Art. 18 Abs. 2 dieses G.
-[^10]: Art. 14 dieses G.
-[^11]: sGS 814.1.
-[^12]: Vgl. Art. 37 und 49 dieses G.
-[^13]: Vgl. insbesondere Art. 49 ff. BauG, sGS 731.1.
-[^14]: Vgl. insbesondere Art. 15 ff. FSG, sGS 871.1; Art. 7 ff. der VV dazu, sGS 871.11.
-[^15]: Art. 87 BauG, sGS 731.1.
-[^16]: Art. 78 BauG, sGS 731.1.
-[^17]: Art. 13 dieses G.
-[^18]: Art. 12 dieses G.
-[^19]: Art. 13 dieses G.
-[^20]: sGS 873.11.
-[^21]: Vgl. Art. 80 Abs. 2 des BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1. Für die Prämien besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht; Art. 167 Abs. 2 Ziff. 1 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^22]: Art. 54 ff. dieses G.
-[^23]: Vgl. Art. 125 der eidgV über die Luftfahrt (Luftfahrtverordnung) vom 14. November 1973, SR 748.01.
-[^24]: Vgl. Art. 33 Abs. 2 der Militärorganisation der Schweizerischen Eidgenossenschaft, SR 510.10 (aufgehoben), nunmehr BG über die Armee und die Militärverwaltung vom 3. Februar 1995, SR 510.10; Art. 86 ff. des Bundesbeschlusses über die Verwaltung der Armee vom 30. März 1949, SR 510.30.
-[^25]: sGS 873.11.
-[^26]: Art. 31 Abs. 2, Art. 32, 36 Abs. 3, Art. 37, 38, 39, 46 Abs. 2, Art. 47 Abs. 2 und Art. 48 Abs. 3 dieses G.
+[^5]: sGS 143.1.
+[^6]: Vgl. Art. 10 Abs. 2 des BG über die politischen und polizeilichen Garantien zugunsten der Eidgenossenschaft (Garantiegesetz) vom 26. März 1934, SR 170.21.
+[^7]: sGS 734.1.
+[^8]: Art. 18 Abs. 2 dieses G.
+[^9]: Art. 14 dieses G.
+[^10]: sGS 814.1.
+[^11]: Vgl. Art. 37 und 49 dieses G.
+[^12]: Vgl. insbesondere Art. 49 ff. BauG, sGS 731.1.
+[^13]: Vgl. insbesondere Art. 15 ff. FSG, sGS 871.1; Art. 7 ff. der VV dazu, sGS 871.11.
+[^14]: Art. 87 BauG, sGS 731.1.
+[^15]: Art. 78 BauG, sGS 731.1.
+[^16]: Art. 13 dieses G.
+[^17]: Art. 12 dieses G.
+[^18]: Art. 13 dieses G.
+[^19]: sGS 873.11.
+[^20]: Vgl. Art. 80 Abs. 2 des BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1. Für die Prämien besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht; Art. 167 Abs. 2 Ziff. 1 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^21]: Art. 54 ff. dieses G.
+[^22]: Vgl. Art. 125 der eidgV über die Luftfahrt (Luftfahrtverordnung) vom 14. November 1973, SR 748.01.
+[^23]: Vgl. Art. 33 Abs. 2 der Militärorganisation der Schweizerischen Eidgenossenschaft, SR 510.10 (aufgehoben), nunmehr BG über die Armee und die Militärverwaltung vom 3. Februar 1995, SR 510.10; Art. 86 ff. des Bundesbeschlusses über die Verwaltung der Armee vom 30. März 1949, SR 510.30.
+[^24]: sGS 873.11.
+[^25]: Art. 31 Abs. 2, Art. 32, 36 Abs. 3, Art. 37, 38, 39, 46 Abs. 2, Art. 47 Abs. 2 und Art. 48 Abs. 3 dieses G.
+[^26]: Art. 14 Abs. 4 dieses G.
 [^27]: Art. 14 Abs. 4 dieses G.
-[^28]: Art. 14 Abs. 4 dieses G.
-[^29]: Art. 14 Abs. 3 dieses G.
-[^30]: Art. 14 Abs. 2 dieses G.
+[^28]: Art. 14 Abs. 3 dieses G.
+[^29]: Art. 14 Abs. 2 dieses G.
+[^30]: Art. 14 Abs. 4 dieses G.
 [^31]: Art. 14 Abs. 4 dieses G.
 [^32]: Art. 14 Abs. 4 dieses G.
-[^33]: Art. 14 Abs. 4 dieses G.
-[^34]: Art. 14 Abs. 3 dieses G.
-[^35]: Art. 14 Abs. 4 dieses G.
-[^36]: Art. 14 Abs. 2 dieses G.
-[^37]: Art. 46 f. dieses G.
-[^38]: Art. 47 dieses G.
-[^39]: Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007, SR 312.0.
-[^40]: sGS 873.11.
-[^41]: SR 221.213.11 und SR 221.213.111.
-[^42]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^43]: Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^44]: Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
-[^45]: Art. 33 Abs. 1 und 2 dieses G.
-[^46]: sGS 951.1.
-[^47]: bGS 4, 589.
+[^33]: Art. 14 Abs. 3 dieses G.
+[^34]: Art. 14 Abs. 4 dieses G.
+[^35]: Art. 14 Abs. 2 dieses G.
+[^36]: Art. 46 f. dieses G.
+[^37]: Art. 47 dieses G.
+[^38]: Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007, SR 312.0.
+[^39]: sGS 873.11.
+[^40]: SR 221.213.11 und SR 221.213.111.
+[^41]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^42]: Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^43]: Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
+[^44]: Art. 33 Abs. 1 und 2 dieses G.
+[^45]: sGS 951.1.
+[^46]: bGS 4, 589.
+[^47]: Überholt durch Vollzug.
 [^48]: Überholt durch Vollzug.
 [^49]: Überholt durch Vollzug.
-[^50]: Überholt durch Vollzug.
-[^51]: In Vollzug ab 1. Januar 1961.
-[^52]: nGS 2016-020.
-[^53]: sGS 873.1.
+[^50]: In Vollzug ab 1. Januar 1961.
+[^51]: nGS 2016-020.
+[^52]: sGS 873.1.
