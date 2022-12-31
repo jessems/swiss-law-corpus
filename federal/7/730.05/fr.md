@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordonnance du 22 novembre 2006 sur les émoluments et les taxes de surveillance dans le domaine de l'énergie (Oémol-En)"
 short: "Oémol-En"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-2006-762-20190601-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-762-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Ordonnance<br>sur les émoluments et les taxes de surveillance dans le domaine de l’énergie
 
-(Oémol-En)**<sup>[^1]</sup>**
+(Oémol-En)<sup>[^1]</sup>
 
-du 22 novembre 2006 (Etat le 1<sup>er</sup> juin 2019)
+du 22 novembre 2006 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 28 de la loi fédérale du 1<sup>er</sup> octobre 2010 sur les ouvrages d’accumulation (LOA)[^2],<br>vu l’art. 52*a* de la loi du 22 décembre 1916 sur les forces hydrauliques[^3],<br>vu l’art. 61 de la loi du 30 septembre 2016 sur l’énergie[^4],<br>vu l’art. 83 de la loi du 21 mars 2003 sur l’énergie nucléaire[^5],<br>vu les art. 3*a* et 3*b* de la loi du 24 juin 1902 sur les installations électriques[^6],<br>vu les art. 21, al. 5, et 28 de la loi du 23 mars 2007 sur l’approvisionnement <br>en électricité[^7],<br>vu l’art. 52, al. 2, ch. 4, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^8],<br>vu l’art. 55 de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^9],<br>vu l’art. 42 de la loi du 22 mars 1991 sur la radioprotection[^10],<br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^11],[^12]
+vu l’art. 42, al. 2, de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^2], <br>vu l’art. 28 de la loi fédérale du 1<sup>er</sup> octobre 2010 sur les ouvrages d’accumulation (LOA)[^3],<br>vu l’art. 52*a* de la loi du 22 décembre 1916 sur les forces hydrauliques[^4], <br>vu l’art. 61 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^5], <br>vu l’art. 83 de la loi du 21 mars 2003 sur l’énergie nucléaire[^6], <br>vu les art. 3*a* et 3*b* de la loi du 24 juin 1902 sur les installations électriques[^7], <br>vu les art. 21, al. 5, et 28 de la loi du 23 mars 2007 sur l’approvisionnement en électricité[^8], <br>vu l’art. 52, al. 2, ch. 4, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^9], <br>vu l’art. 55 de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^10], <br>vu l’art. 42 de la loi du 22 mars 1991 sur la radioprotection[^11],<br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^12],[^13]
 
 arrête:
 
@@ -37,19 +37,25 @@ La présente ordonnance régit les émoluments:
   - 1. de l’Office fédéral de l’énergie (OFEN),
   - 2. des organisations et personnes de droit public ou privé chargées de l’exécution dans le domaine de l’énergie (autres organes d’exécution),
   - 3. de l’organe d’exécution;
-- b. destinés à indemniser le travail d’information des cantons conformément à l’art. 3*a*, al. 2, de la loi sur les installations électriques.[^13]
+- b. destinés à indemniser le travail d’information des cantons conformément à l’art. 3*a*, al. 2, de la loi sur les installations électriques.[^14]
 
-<sup>2</sup> Elle régit en outre les taxes de surveillance dans le domaine de l’énergie nucléaire et de l’approvisionnement en électricité.[^14]
+<sup>2</sup> Elle régit en outre les taxes de surveillance dans le domaine de l’énergie nucléaire et de l’approvisionnement en électricité.[^15]
 
-<sup>3</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^15] s’applique pour autant que la présente ordonnance ne contienne aucune réglementation spéciale.
+<sup>3</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^16] s’applique pour autant que la présente ordonnance ne contienne aucune réglementation spéciale.
 
-<sup>4</sup> …[^16]
+<sup>4</sup> …[^17]
 
-###### Art. 2[^17] Renonciation aux émoluments
+###### Art. 2[^18] Renonciation aux émoluments
 
 <sup>1</sup> Aucun émolument n’est perçu pour les procédures d’octroi de subventions fédérales.
 
-<sup>2</sup> Sont exclus de l’al. 1 les procédures d’octroi de contributions à la recherche de ressources géothermiques et de garanties pour la géothermie.
+<sup>2</sup>
+
+Sont exclues de l’al. 1 les procédures d’octroi:
+
+- a. de contributions d’investissement pour la prospection et la mise en valeur d’un réservoir géothermique;
+- b. de contributions pour l’utilisation directe de la géothermie pour la production de chaleur;
+- c. de garanties pour la géothermie.[^19]
 
 ###### Art. 3 Calcul des émoluments
 
@@ -57,9 +63,9 @@ La présente ordonnance régit les émoluments:
 
 <sup>2</sup> Lorsqu’aucun montant n’a été fixé pour une prestation ou une décision donnée, l’émolument est calculé en fonction du temps investi. Son montant varie entre 75 et 250 francs l’heure selon la fonction occupée par les personnes en charge du dossier.
 
-<sup>3</sup> Les émoluments destinés à indemniser le travail d’information des cantons sont fixés sur la base de la convention de prestations visée à l’art. 9*e*, al. 2, de la loi sur l’approvisionnement en électricité. Aucun émolument n’est perçu pour indemniser le travail d’information effectué dans le cadre d’un mandat de base de la Confédération.[^18]
+<sup>3</sup> Les émoluments destinés à indemniser le travail d’information des cantons sont fixés sur la base de la convention de prestations visée à l’art. 9*e*, al. 2, de la loi sur l’approvisionnement en électricité. Aucun émolument n’est perçu pour indemniser le travail d’information effectué dans le cadre d’un mandat de base de la Confédération.[^20]
 
-###### Art. 3a[^19] Débours
+###### Art. 3a[^21] Débours
 
 Font également partie des débours, les frais de logement et de repas auxquels l’OFEN doit faire face dans l’exercice de ses tâches.
 
@@ -67,13 +73,13 @@ Font également partie des débours, les frais de logement et de repas auxquels 
 
 <sup>1</sup>
 
-L’OFEN[^20] et les autres organes d’exécution peuvent réduire les émoluments ou renoncer à en percevoir pour:[^21]
+L’OFEN[^22] et les autres organes d’exécution peuvent réduire les émoluments ou renoncer à en percevoir pour:[^23]
 
 - a. la surveillance d’ouvrages d’accumulation, pour autant qu’ils servent à limiter des risques;
 - b. des projets de recherche;
 - c. la promotion de l’échange d’informations dans le cadre d’une coopération internationale ou régionale.
 
-<sup>2</sup> Ils peuvent réduire les émoluments ou renoncer à en percevoir pour d’autres justes motifs.[^22]
+<sup>2</sup> Ils peuvent réduire les émoluments ou renoncer à en percevoir pour d’autres justes motifs.[^24]
 
 ###### Art. 5 Suppléments d’émoluments
 
@@ -88,11 +94,11 @@ Un supplément s’élevant au maximum à 100 % de l’émolument de base peut �
 
 <sup>3</sup> Les suppléments d’émoluments doivent être motivés et indiqués séparément.
 
-###### Art. 5a[^23] Acompte
+###### Art. 5a[^25] Acompte
 
 Si la procédure s’étend sur plus d’une année, l’OFEN peut facturer un acompte annuel sur l’émolument, selon ses débours.
 
-###### Art. 6[^24] Perception d’émoluments par un autre organe d’exécution
+###### Art. 6[^26] Perception d’émoluments par un autre organe d’exécution
 
 <sup>1</sup> Si des tâches d’exécution sont confiées à d’autres organes que l’OFEN, ceux-ci facturent eux-mêmes les émoluments, tranchent dans les cas de contestation relatifs aux coûts et se chargent de l’encaissement.
 
@@ -100,7 +106,7 @@ Si la procédure s’étend sur plus d’une année, l’OFEN peut facturer un a
 
 <sup>3</sup> Si l’OFEN charge un autre organe de l’exécution, il fixe de concert avec lui la part du produit des émoluments que l’organe en question peut affecter à la couverture de ses frais.
 
-###### Art. 7[^25] Perception d’émoluments et de taxes de surveillance
+###### Art. 7[^27] Perception d’émoluments et de taxes de surveillance
 
 <sup>1</sup> L’OFEN ou un autre organe d’exécution peut prélever trimestriellement les émoluments et les taxes de surveillance.
 
@@ -112,7 +118,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 
 # Section 2 Dispositions particulières
 
-###### Art. 9 Emoluments dans le domaine des droits d’eau
+###### Art. 9 Émoluments dans le domaine des droits d’eau
 
 <sup>1</sup>
 
@@ -120,24 +126,24 @@ L’OFEN perçoit des émoluments notamment pour:
 
 - a. l’examen des demandes d’octroi, de modification, de renouvellement ou de prolongation des concessions de droits d’eau relatives aux aménagements internationaux et à leurs compléments;
 - b. les décisions relatives au retrait ou à la caducité de ces concessions;
-- c.[^26] les autorisations, les décisions ainsi que les prestations fondées sur la loi sur l’utilisation des forces hydrauliques et sur la loi sur la protection des eaux;
+- c.[^28] les autorisations, les décisions ainsi que les prestations fondées sur la loi sur l’utilisation des forces hydrauliques et sur la loi sur la protection des eaux;
 - d. l’expertise de projets;
 - e. la surveillance des ouvrages d’accumulation et l’examen des projets de construction qui lui sont obligatoirement soumis.
 
 <sup>2</sup>
 
-Les tâches de surveillance comprennent notamment les inspections des ouvrages d’accumulation et les séances avec les exploitants de ces derniers ainsi que l’examen: [^27]
+Les tâches de surveillance comprennent notamment les inspections des ouvrages d’accumulation et les séances avec les exploitants de ces derniers ainsi que l’examen: [^29]
 
 - a. des rapports annuels de mesures et de contrôles;
 - b. des rapports quinquennaux;
 - c. des rapports des essais de fonctionnement des organes de décharges équipés de vannes;
 - d. des rapports techniques concernant l’examen de la sécurité;
 - e. des consignes d’exploitation et de surveillance des ouvrages d’accumulation;
-- f. [^28] des dossiers de préparation des plans d’urgence.
+- f. [^30] des dossiers de préparation des plans d’urgence.
 
-<sup>3</sup> Pour les aménagements internationaux, les dispositions contraires des traités internationaux sont réservées. [^29]
+<sup>3</sup> Pour les aménagements internationaux, les dispositions contraires des traités internationaux sont réservées. [^31]
 
-###### Art. 9a[^30] Taxe de surveillance dans le domaine des ouvrages d’accumulation
+###### Art. 9a[^32] Taxe de surveillance dans le domaine des ouvrages d’accumulation
 
 <sup>1</sup>
 
@@ -164,7 +170,7 @@ Les coûts liés aux activités suivantes sont financés par la taxe de surveill
 
 <sup>6</sup> Pour les ouvrages internationaux, la part du volume de retenue entrant dans le calcul de la taxe de surveillance est égale aux parts de forces hydrauliques revenant à la Suisse. Les dispositions contraires des traités internationaux demeurent réservées.
 
-###### Art. 10[^31] Emoluments dans le domaine de l’énergie en général
+###### Art. 10[^33] Émoluments dans le domaine de l’énergie en général
 
 <sup>1</sup>
 
@@ -174,9 +180,9 @@ L’OFEN perçoit des émoluments notamment pour:
 - b. la reconnaissance des organismes d’essai;
 - c. les décisions relatives aux mesures liées aux contrôles subséquents des installations et des appareils.
 
-<sup>2</sup> L’OFEN et l’organe d’exécution peuvent percevoir des émoluments pour des renseignements visés à l’art. 99, al. 1, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^32], lorsqu’ils nécessitent des recherches approfondies.
+<sup>2</sup> L’OFEN et l’organe d’exécution peuvent percevoir des émoluments pour des renseignements visés à l’art. 99, al. 1, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^34], lorsqu’ils nécessitent des recherches approfondies.
 
-###### Art. 11[^33] Emoluments dans le domaine de l’énergie nucléaire
+###### Art. 11[^35] Émoluments dans le domaine de l’énergie nucléaire
 
 L’OFEN perçoit des émoluments notamment pour:
 
@@ -187,9 +193,9 @@ L’OFEN perçoit des émoluments notamment pour:
 - e. les expertises de projets;
 - f. la mise en œuvre, l’examen et la surveillance de travaux liés à la procédure de sélection des dépôts en couches géologiques profondes et au programme de gestion des déchets nucléaires;
 - g. les activités liées au contrôle des matières nucléaires;
-- h.[^34] les activités de surveillance du fonds de désaffectation et du fonds de gestion.
+- h.[^36] les activités de surveillance du fonds de désaffectation et du fonds de gestion.
 
-###### Art. 12[^35] Taxes de surveillance dans le domaine de l’énergie nucléaire
+###### Art. 12[^37] Taxes de surveillance dans le domaine de l’énergie nucléaire
 
 <sup>1</sup> Les coûts de l’OFEN qui ne sont pas couverts par les émoluments visés à l’art. 11 sont couverts par une taxe de surveillance.
 
@@ -203,22 +209,22 @@ Ils comprennent notamment:
   - 2. étude de l’évolution de la science et des techniques, formation et perfectionnement liés à cette étude;
 - b. les coûts supportés par la Suisse pour les contrôles effectués par l’Agence internationale de l’énergie atomique (AIEA).
 
-###### Art. 13[^36] Emoluments dans le domaine de l’électricité
+###### Art. 13[^38] Émoluments dans le domaine de l’électricité
 
 L’OFEN perçoit des émoluments notamment pour:
 
 - a. les approbations de plans;
 - b. la couverture des indemnisations versées par l’OFEN aux cantons pour leur travail d’information conformément aux conventions de prestations.
 
-###### Art. 13a[^37] Emoluments dans le domaine de l’approvisionnement en électricité et de la production d’énergie
+###### Art. 13a[^39] Émoluments dans le domaine de l’approvisionnement en électricité et de la production d’énergie
 
 L’OFEN et la Commission de l’électricité (ElCom) perçoivent des émoluments, notamment pour les mesures et les décisions prises dans le cadre:
 
 - a. de l’approvisionnement en électricité;
-- b. des conditions de raccordement des installations productrices d’énergie;
+- b.[^40] de l’injection d’énergie de réseau et de la consommation propre;
 - c. des suppléments sur les coûts de transport des réseaux à haute tension.
 
-###### Art. 13b[^38] Taxe de surveillance dans le domaine de l’approvisionnement en électricité
+###### Art. 13b[^41] Taxe de surveillance dans le domaine de l’approvisionnement en électricité
 
 L’OFEN et l’ElCom prélèvent la taxe de surveillance pour la collaboration avec les autorités étrangères. La taxe couvre en particulier les dépenses pour:
 
@@ -226,14 +232,14 @@ L’OFEN et l’ElCom prélèvent la taxe de surveillance pour la collaboration 
 - b. la participation à des groupes de travail sur des tâches internationales telles que les procédures à suivre en cas de congestion,
 - c. les contacts avec le groupe des régulateurs européens de l’électricité et du gaz (ERGEG), avec certains régulateurs et avec la Commission européenne concernant des tâches internationales telles que l’élaboration de standards de sécurité, de procédures en cas de congestion et de compensation des coûts de transit.
 
-###### Art. 13c[^39] Emoluments dans le domaine des conventions d’objectifs
+###### Art. 13c[^42] Émoluments dans le domaine des conventions d’objectifs
 
-Les tiers mandatés par l’OFEN conformément aux art. 49, al. 1, let. a et c, et 51, al. 4, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie[^40] prélèvent des émoluments pour:
+Les tiers mandatés par l’OFEN conformément aux art. 49, al. 1, let. a et c, et 51, al. 4, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie[^43] prélèvent des émoluments pour:
 
 - a. l’élaboration de la proposition de convention d’objectifs avec les entreprises;
 - b. l’aide aux entreprises dans le cadre de l’établissement du rapport annuel concernant la mise en œuvre de la convention d’objectifs.
 
-###### Art. 14 Emoluments dans le domaine des installations de transport par conduites
+###### Art. 14 Émoluments dans le domaine des installations de transport par conduites
 
 <sup>1</sup>
 
@@ -242,29 +248,29 @@ L’OFEN perçoit des émoluments notamment pour:
 - a. les approbations de plans;
 - b. les autorisations d’exploiter;
 - c. les décisions liées aux projets de construction de tiers;
-- d.[^41] les décisions liées à l’obligation de transport pour des tiers.
+- d.[^44] les décisions liées à l’obligation de transport pour des tiers.
 
 <sup>2</sup>
 
 L’Inspection fédérale des pipelines perçoit des émoluments notamment pour:
 
-- a. la surveillance technique de la construction selon l’art. 18 de l’ordonnance du 2 février 2000 sur les installations de transport par conduites (OITC)[^42];
+- a. la surveillance technique de la construction selon l’art. 18 de l’ordonnance du 2 février 2000 sur les installations de transport par conduites (OITC)[^45];
 - b. la surveillance technique de l’exploitation selon l’art. 24 OITC;
 - c. la participation à la procédure d’approbation de plans.
 
-###### Art. 14a[^43] Emoluments dans le domaine de la géothermie
+###### Art. 14a[^46] Émoluments dans le domaine de la géothermie
 
 <sup>1</sup>
 
 L’OFEN peut prélever un émolument de 25 000 francs au maximum pour le traitement:
 
-- a. d’une demande de contribution à la recherche de ressources géothermiques pour la prospection (art. 33, al. 1, LEne);
-- b. d’une demande de contribution à la recherche de ressources géothermiques pour l’exploration (art. 33, al. 1, LEne);
-- c. d’une demande de contribution pour l’utilisation directe de la géothermie (art. 34, al. 2, de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^44]).
+- a. d’une demande de contribution d’investissement pour la prospection d’un réservoir géothermique (art. 27*b*, al. 1, let. a, LEne);
+- b. d’une demande de contribution d’investissement pour la mise en valeur d’un réservoir géothermique (art. 27*b*, al. 1, let. b, LEne);
+- c. d’une demande de contribution pour l’utilisation directe de la géothermie pour la production de chaleur (art. 34, al. 2, de la loi sur le CO<sub>2</sub>).
 
-<sup>2</sup> L’OFEN peut prélever un émolument de 50 000 francs au maximum pour le traitement d’une demande de garantie pour la géothermie (art. 33, al. 2, LEne).
+<sup>2</sup> L’OFEN peut prélever un émolument de 50 000 francs au maximum pour le traitement d’une demande de garantie pour la géothermie (art. 33, al. 1, LEne).
 
-###### Art. 14b[^45] Perception des émoluments par l’organe d’exécution
+###### Art. 14b[^47] Perception des émoluments par l’organe d’exécution
 
 L’organe d’exécution perçoit des émoluments calculés en fonction de la charge de travail pour les coûts d’exécution liés au système de garantie d’origine.
 
@@ -272,7 +278,7 @@ L’organe d’exécution perçoit des émoluments calculés en fonction de la c
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-L’ordonnance du 30 septembre 1985 sur les émoluments dans le domaine de l’énergie nucléaire[^46] est abrogée.
+L’ordonnance du 30 septembre 1985 sur les émoluments dans le domaine de l’énergie nucléaire[^48] est abrogée.
 
 ###### Art. 16 Modification du droit en vigueur
 
@@ -288,7 +294,7 @@ Annexe 1
 
 # Tarif des émoluments
 
-## 1. Emoluments pour la surveillance des ouvrages d’accumulation
+## 1. Émoluments pour la surveillance des ouvrages d’accumulation
 
 Pour la surveillance des ouvrages d’accumulation et pour l’examen des projets de construction afférents, l’émolument est calculé conformément au tarif horaire. Cependant, l’émolument annuel de surveillance pour les tâches visées à l’art. 9, al. 2, ne peut dépasser, contrôle quinquennal inclus:
 
@@ -300,7 +306,7 @@ Pour la surveillance des ouvrages d’accumulation et pour l’examen des projet
 
 ## 2. …
 
-## 3. Emoluments dans le domaine des installations de transport par conduites
+## 3. Émoluments dans le domaine des installations de transport par conduites
 
 Les émoluments s’élèvent à:
 
@@ -321,7 +327,7 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-…[^47]
+…[^49]
 
 Annexe 3
 
@@ -329,65 +335,67 @@ Annexe 3
 
 # Barème des émoluments dans le domaine de la garantie d’origine
 
-|  | Emoluments en francs | Unité |
+|  | Émoluments en francs | Unité |
 |---|---|---|
 | 1. Enregistrement et saisie |  |  |
-| Emolument de base pour une installation de production d’électricité (selon le type d’installation) | max. 200 | par an |
-| Emolument de base pour un compte utilisateur (selon le type de compte) | max. 200 | par an |
+| Émolument de base pour une installation de production d’électricité (selon le type d’installation) | max. 200 | par an |
+| Émolument de base pour un compte utilisateur (selon le type de compte) | max. 200 | par an |
 | Saisie de la quantité d’électricité produite (selon le type d’installation) | max. 0.03 | par MWh |
 | 2. Transactions |  |  |
-| Etablissement des garanties d’origine (selon le type d’installation) | max. 0.03 | par MWh |
+| Établissement des garanties d’origine (selon le type d’installation) | max. 0.03 | par MWh |
 | Transmission de garanties d’origine en Suisse | max. 0.03 | par MWh |
 | Importation et exportation de garanties d’origine | max. 0.03 | par MWh |
-| Etablissement d’ordres permanents | max. 200 | par affaire |
+| Établissement d’ordres permanents | max. 200 | par affaire |
 | 3. Annulation |  |  |
 | Annulation des garanties d’origine | max. 0.03 | par MWh |
-| Etablissement des confirmations d’annulation des garanties d’origine | max. 100 | par affaire |
+| Établissement des confirmations d’annulation des garanties d’origine | max. 100 | par affaire |
 
 [^1]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^2]: RS 721.101
-[^3]: RS 721.80
-[^4]: RS 730.0
-[^5]: RS 732.1
-[^6]: RS 734.0
-[^7]: RS 734.7
-[^8]: RS 746.1
-[^9]: RS 814.20
-[^10]: RS 814.50
-[^11]: RS 172.010
-[^12]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
-[^14]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^15]: RS 172.041.1
-[^16]: Introduit par l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité (RO 2008 1223). Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7101).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^18]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
-[^19]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^20]: Nouvelle expression selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101). Il a été tenu compte de cette mod. dans tout le texte.
-[^21]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^23]: Introduit par le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
+[^2]: RS 641.71
+[^3]: RS 721.101
+[^4]: RS 721.80
+[^5]: RS 730.0
+[^6]: RS 732.1
+[^7]: RS 734.0
+[^8]: RS 734.7
+[^9]: RS 746.1
+[^10]: RS 814.20
+[^11]: RS 814.50
+[^12]: RS 172.010
+[^13]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 787).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
+[^15]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
+[^16]: RS 172.041.1
+[^17]: Introduit par l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité (RO 2008 1223). Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7101).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 787).
+[^20]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
+[^21]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
+[^22]: Nouvelle expression selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101). Il a été tenu compte de cette mod. dans tout le texte.
+[^23]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 [^24]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^25]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
-[^28]: Introduite par le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
+[^25]: Introduit par le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
+[^26]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
+[^27]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
-[^30]: Introduit par l’annexe ch. II de l’O du 17 oct. 2012 sur les ouvrages d’accumulation, en vigueur depuis le 1er janv. 2013 (RO 2012 5995).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^32]: RS 730.03
-[^33]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5737).
-[^34]: Introduite selon le ch. I de l’O du 13 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1427).
+[^30]: Introduite par le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 665).
+[^32]: Introduit par l’annexe ch. II de l’O du 17 oct. 2012 sur les ouvrages d’accumulation, en vigueur depuis le 1er janv. 2013 (RO 2012 5995).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
+[^34]: RS 730.03
 [^35]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5737).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
-[^37]: Introduit par l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5739).
-[^38]: Introduit par l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
-[^39]: Introduit par le ch. III 1 de l’O du 7 mars 2014 (RO 2014 611). Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^40]: RS 730.01
-[^41]: Introduite selon le ch. I de l’O du 13 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1427).
-[^42]: RS 746.11
-[^43]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^44]: RS 641.71
-[^45]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
-[^46]: [RO1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 ch. II 43, 1999 15]
-[^47]: Les mod. peuvent être consultées au RO 2006 4889.
+[^36]: Introduite selon le ch. I de l’O du 13 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1427).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5737).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1345).
+[^39]: Introduit par l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5739).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 787).
+[^41]: Introduit par l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
+[^42]: Introduit par le ch. III 1 de l’O du 7 mars 2014 (RO 2014 611). Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
+[^43]: RS 730.01
+[^44]: Introduite selon le ch. I de l’O du 13 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1427).
+[^45]: [RO 2000 746; 2006 4889 annexe 2 ch. 4; 2008 2745 annexe ch. 4; 2013 749 ch. III; 2015 4791 annexe ch. 1. RO 2019 2205 art. 35]. Voir actuellement l’O du 26 juin 2019 (RS 746.11).
+[^46]: Introduit par le ch. I de l’O du 1er nov. 2017 (RO 2017 7101). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 787).
+[^47]: Introduit par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7101).
+[^48]: [RO1985 1477; 1993 2598; 1995 4959; 1997 2128, 2779 ch. II 43; 1999 15]
+[^49]: Les mod. peuvent être consultées au RO 2006 4889.
