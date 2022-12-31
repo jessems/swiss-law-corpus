@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "640.11"
-title: "Verordnung zum Gesetz über die Staats- und Gemeindesteuern"
+title: "Steuerverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/2532/show_as_json"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/2583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
 
 640.11
 
-Verordnung zum Gesetz über die Staats- und Gemeindesteuern \*
+Steuerverordnung \*
 
 (StV)
 
-vom 10.11.1992 (Stand 01.07.2022)
+vom 10.11.1992 (Stand 01.01.2023)
 
 # 1. Allgemeine Bestimmungen
 
@@ -294,7 +294,7 @@ vom 10.11.1992 (Stand 01.07.2022)
 
 <sup>1–2</sup> … \*
 
-<sup>3</sup> Das Gemeindesteueramt teilt dem Schuldner der steuerbaren Leistung den anwendbaren Tarif mit. \*
+<sup>3</sup> Die Steuerverwaltung teilt dem Schuldner der steuerbaren Leistung den anwendbaren Tarif mit. \*
 
 <sup>4</sup> … \*
 
@@ -322,9 +322,9 @@ vom 10.11.1992 (Stand 01.07.2022)
 
 ###### § 26 \* Abrechnungsperiode, Ablieferung
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung hat in der Regel monatlich mit der Bezugsbehörde abzurechnen. Auf Antrag kann die Bezugsbehörde Schuldnern der steuerbaren Leistung mit bis zu zehn Quellensteuerpflichtigen die vierteljährliche Abrechnung gestatten. \*
+<sup>1</sup> Der Schuldner der steuerbaren Leistung hat in der Regel monatlich mit der Steuerverwaltung abzurechnen. Auf Antrag kann die Steuerverwaltung Schuldnern der steuerbaren Leistung mit bis zu zehn Quellensteuerpflichtigen die vierteljährliche Abrechnung gestatten. \*
 
-<sup>2</sup> Der Schuldner der steuerbaren Leistung hat die Quellensteuern innert 20 Tagen nach Beginn des auf die Fälligkeit folgenden Monats oder bei vierteljährlicher Abrechnung innert 20 Tagen nach Quartalsende mit der Bezugsbehörde abzurechnen. \*
+<sup>2</sup> Der Schuldner der steuerbaren Leistung hat die Quellensteuern innert 20 Tagen nach Beginn des auf die Fälligkeit folgenden Monats oder bei vierteljährlicher Abrechnung innert 20 Tagen nach Quartalsende mit der Steuerverwaltung abzurechnen. \*
 
 <sup>3</sup> Für verspätet abgelieferte Quellensteuerabrechnungen werden Ausgleichszinsen erhoben. \*
 
@@ -385,9 +385,9 @@ vom 10.11.1992 (Stand 01.07.2022)
 
 ###### § 32 Bezugsbehörde
 
-<sup>1</sup> Die Einkommens- und Vermögenssteuer natürlicher Personen sowie die Quellensteuer werden durch die Politische Gemeinde bezogen. \*
+<sup>1</sup> Die Einkommens- und Vermögenssteuer werden durch die Politische Gemeinde bezogen. \*
 
-<sup>2</sup> Der Bezug der Gewinn- und Kapitalsteuer beziehungsweise der Minimalsteuer vom Grundeigentum juristischer Personen, der Quellensteuer auf Renten und Kapitalabfindungen, der Liegenschaftensteuer, der Grundstückgewinnsteuer sowie sämtlicher Bussen und Gebühren obliegt der Steuerverwaltung. \*
+<sup>2</sup> Der Bezug der Gewinn- und Kapitalsteuer beziehungsweise der Minimalsteuer vom Grundeigentum juristischer Personen, der Quellensteuer, der Liegenschaftensteuer, der Grundstückgewinnsteuer sowie sämtlicher Bussen und Gebühren obliegt der Steuerverwaltung. \*
 
 <sup>3</sup> Der Bezug der Handänderungssteuer erfolgt durch das Grundbuchamt.
 
@@ -574,7 +574,7 @@ vom 10.11.1992 (Stand 01.07.2022)
 
 <sup>2</sup> Bei Beginn und Ende der unbeschränkten Steuerpflicht während der Steuerperiode wird die Steuergutschrift im Verhältnis der Dauer der Steuerpflicht gewährt. Im interkantonalen Verhältnis richtet sich die Anspruchsgewährung sinngemäss nach der Einheit der Steuerperiode.
 
-<sup>3</sup> Quellensteuerpflichtige mit Wohnsitz im Thurgau haben ihren Anspruch auf Steuergutschriften bis Ende März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres, oder bei Wegzug innerhalb von 30 Tagen nach Ende der Steuerpflicht, bei der Bezugsbehörde geltend zu machen. Bei einer allfälligen nachträglichen ordentlichen Veranlagung erfolgt die Steuergutschrift auf diesem Weg.
+<sup>3</sup> Quellensteuerpflichtige mit Wohnsitz im Thurgau haben ihren Anspruch auf Steuergutschriften bis Ende März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres oder bei Wegzug innerhalb von 30 Tagen nach Ende der Steuerpflicht bei der Steuerverwaltung geltend zu machen. Bei einer allfälligen nachträglichen ordentlichen Veranlagung erfolgt die Steuergutschrift auf diesem Weg. \*
 
 <sup>4</sup> Bei gemeinsamer elterlicher Sorge von getrennt besteuerten Elternteilen ohne gemeinsamen Haushalt gilt § 12a Abs. 2 sinngemäss. Die Steuergutschriften werden diesfalls je hälftig beiden Elternteilen zugesprochen.
 
@@ -666,7 +666,7 @@ vom 10.11.1992 (Stand 01.07.2022)
 
 <sup>4</sup> Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung von Fr. 5 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Abs. 1 des Gesetzes verrechnet wird. \*
 
-<sup>5</sup> Für die Beschaffung und den Betrieb des Quellensteuerprogrammes hat jede Politische Gemeinde jährlich einen festen Betrag von Fr. 800 sowie pro quellensteuerpflichtige Person Fr. 9.50 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Abs. 1 des Gesetzes verrechnet werden. \*
+<sup>5</sup> … \*
 
 ###### § 53 Ablieferung
 
@@ -743,6 +743,7 @@ ABl. 51/1992
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 10.11.1992 | 01.01.1993 | Erstfassung | ABl. 51/1992 |
+| Erlasstitel | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | Erlasstitel | 28.06.2022 | 01.07.2022 | geändert | ABl. 26/2022 |
 | Titel 2.1. | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 1a | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
@@ -859,6 +860,7 @@ ABl. 51/1992
 | § 22a Abs. 2 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
 | § 22a Abs. 2 | 01.09.2020 | 01.01.2021 | aufgehoben | ABl. 36/2020 |
 | § 22a Abs. 3 | 01.09.2020 | 01.01.2021 | geändert | ABl. 36/2020 |
+| § 22a Abs. 3 | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | § 22a Abs. 4 | 01.09.2020 | 01.01.2021 | aufgehoben | ABl. 36/2020 |
 | § 22b | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 22b | 01.09.2020 | 01.01.2021 | aufgehoben | ABl. 36/2020 |
@@ -883,7 +885,9 @@ ABl. 51/1992
 | Titel 4.3. | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 26 | 18.10.1994 | 01.01.1995 | geändert | ABl. 42/1994 |
 | § 26 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
+| § 26 Abs. 1 | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | § 26 Abs. 2 | 11.11.2003 | 01.01.2004 | geändert | ABl. 45/2003 |
+| § 26 Abs. 2 | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | § 26 Abs. 3 | 11.11.2003 | 01.01.2004 | geändert | ABl. 45/2003 |
 | § 26a | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 26a | 01.09.2020 | 01.01.2021 | aufgehoben | ABl. 36/2020 |
@@ -910,8 +914,10 @@ ABl. 51/1992
 | § 31b | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 32 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 32 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
+| § 32 Abs. 1 | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | § 32 Abs. 2 | 04.12.2007 | 01.01.2008 | geändert | ABl. 49/2007 |
 | § 32 Abs. 2 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
+| § 32 Abs. 2 | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | § 33 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | ABl. 50/2020 |
 | § 34 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 34a | 08.12.2020 | 01.01.2021 | eingefügt | ABl. 50/2020 |
@@ -946,6 +952,7 @@ ABl. 51/1992
 | § 46a | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 46a Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | ABl. 50/2020 |
 | § 46b | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
+| § 46b Abs. 3 | 16.11.2021 | 01.01.2023 | geändert | ABl. 46/2021 |
 | § 46c | 18.02.2020 | 01.01.2020 | eingefügt | ABl. 8/2020 |
 | § 47 | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 48 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
@@ -969,6 +976,7 @@ ABl. 51/1992
 | § 52 Abs. 2 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
 | § 52 Abs. 4 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
 | § 52 Abs. 5 | 06.12.2016 | 01.01.2017 | eingefügt | ABl. 49/2016 |
+| § 52 Abs. 5 | 16.11.2021 | 01.01.2023 | aufgehoben | ABl. 46/2021 |
 | § 54a | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | § 54b | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | § 55 | 18.08.1998 | 01.01.1999 | Titel geändert | ABl. 33/1998 |
