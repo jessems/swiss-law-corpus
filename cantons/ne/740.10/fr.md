@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d’exécution de la loi cantonale sur l’énergie"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206468/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’exécution de la loi cantonale sur l’énergie (RELCEn)
 
 État au
-1er mai 2021
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’énergie (LEne), du 30 septembre 20161), et son
@@ -40,8 +40,13 @@ législation sur l’énergie et du présent règlement.
 
 b. services
 
-Art. 2 1Le service de l'énergie et de l’environnement (ci-après : le service) est
+Art. 24) 1Le service de l'énergie et de l’environnement (ci-après : le service) est
 l'organe d'exécution du département.
+Sous réserve de dispositions particulières de la loi cantonale sur l’énergie
+(LCEn), du 1er septembre 2020 ou du présent règlement, il est l’autorité
+compétente pour octroyer des dérogations.
+1bis
+
 Le service de la sécurité civile et militaire est chargé de l’application des
 dispositions relatives à l’exemplarité des véhicules de l’État et des communes
 (art. 6, LCEn).
@@ -62,6 +67,16 @@ compétences du service.
 Les communes au bénéfice d'une délégation de compétence effectuent leurs
 tâches conformément aux directives émises par le service, afin notamment de
 garantir une application uniforme du présent règlement.
+
+FO 2021 No 11
+1) RS 730.0
+2) RS 730.01
+3) RSN 740.1
+4) Teneur selon A du 14 décembre 2022 (FO 2022 N° 50) avec effet au 1er janvier 2023
+
+1
+
+740.10
 3
 
 Chaque année, elles font rapport de leurs activités au service. En tout temps,
@@ -71,15 +86,6 @@ tâches reçues par délégation.
 
 Les communes sont chargées de l'application des dispositions relatives au
 raccordement obligatoires à un réseau de chauffage à distance (art. 21, LCEn).
-
-FO 2021 No 11
-1) RS 730.0
-2) RS 730.01
-3) RSN 740.1
-
-1
-
-740.10
 Principes
 
 Art. 4 Les constructions et installations, ainsi que les équipements s’y trouvant,
@@ -143,6 +149,10 @@ totalement clos destiné à protéger les gens, les animaux et les choses,
 notamment contre les influences atmosphériques. Correspondent également
 à cette définition les constructions mobiles, pour autant qu’elles nécessitent
 une autorisation en vertu de la législation sur les constructions.
+
+2
+
+740.10
 b) installation / aménagement : équipements ou surfaces aménagées, mis en
 place durablement et s’appuyant sur le sol, mais ne constituant pas un
 bâtiment, par exemple : rampes, places de parc, terrains de sport, stands de
@@ -150,9 +160,6 @@ tir, téléphériques, etc.
 c) équipements / installations techniques du bâtiment : dispositifs en rapport à
 un bâtiment ou à une installation et qui sont liés de façon significative à la
 consommation d’énergie.
-2
-
-740.10
 d) transformations : un élément de construction est dit « touché par les
 transformations » si l’on y entreprend des travaux plus importants qu’un
 simple rafraîchissement ou des réparations mineures.
@@ -195,6 +202,11 @@ normalisation (SNV), ci-après « norme SN EN 13201 » ;
 i) les labels MINERGIE® sont ceux définis par l’association MINERGIE® ;
 j) les certificats CECB® sont ceux définis par l’association CECB® ;
 k) Display® est défini par l’association Énergie-Cités.
+
+3
+
+740.10
+
 Coûts externes
 
 Art. 10 1Lors d’études de variantes mettant en comparaison différents
@@ -207,9 +219,7 @@ aux mesures d’économies d’énergies, à l’exception du cas de l’article
 3
 
 La norme SIA 480 doit être appliquée.
-3
 
-740.10
 État de la
 technique
 
@@ -266,18 +276,18 @@ de bâtiments existants ;
 d) les installations éoliennes dont la hauteur sur terrain naturel n’excède pas 30
 mètres hors tout à partir du terrain naturel ;
 e) les génératrices mobiles ;
+
+4
+
+740.10
 f) les installations de secours pour la production d'électricité ainsi que leur
 exploitation pour des essais d'une durée inférieure à 50 heures par an ;
 g) les installations alimentant des équipements qui ne peuvent pas être
 raccordés au réseau électrique.
 Conditions
 
-4
-
 Art. 14 1Pour obtenir un préavis favorable, la construction et l’exploitation
 d’installations productrices d’électricité alimentées avec des combustibles :
-
-740.10
 a) fossiles doit récupérer la chaleur produite avec un rendement annuel global
 correspondant aux spécifications figurant à l'annexe 1 ;
 b) renouvelables (gazeux, solides ou liquides) doit utiliser la majeure partie de
@@ -333,15 +343,15 @@ Pour la performance globale, les valeurs limites :
 
 a) se calculent avec les valeurs mentionnées dans l’annexe 4, valables pour
 une température moyenne annuelle de 9,4°C ;
+5
+
+740.10
 b) sont majorées, respectivement réduites, de 6% lorsque la température
 moyenne annuelle est plus basse, respectivement plus élevée, d’un Kelvin.
 L’adaptation de la valeur limite PH,li est fonction de l’écart de la température de
 dimensionnement par rapport à -8°C.
 3
 
-5
-
-740.10
 Transformation,
 changement
 d’affectation ou
@@ -408,15 +418,15 @@ a) les bâtiments dont le permis de construire est limité à trois ans au maxim
 (constructions provisoires) ;
 b) des changements d’affectation, pour autant qu’aucun local concerné par une
 telle opération ne tombe sous le coup de l’article 19 ci-dessus ;
+
+6
+
+740.10
 c) des projets pour lesquels il est établi, sur la base d'une procédure de calcul
 reconnue, qu'il n'y aura pas une consommation accrue d'énergie et que le
 confort est garanti ;
 d) les bâtiments de la catégorie XII et des locaux qui ne servent pas au séjour
 prolongé de personnes (moins d’une heure par jour) ;
-
-6
-
-740.10
 e) des éléments de construction qui, pour des raisons d’exploitation, ne peuvent
 pas être adaptés.
 Construction
@@ -478,6 +488,9 @@ Art. 26 Les performances requises par la norme SIA 180 doivent être
 respectées. Ces performances s'appliquent en particulier aux domaines de
 l'étanchéité de l'enveloppe du bâtiment et des méthodes d'aération.
 
+7
+
+740.10
 Besoins d’énergie
 annuels
 
@@ -485,10 +498,6 @@ Art. 27 1Dans les bâtiments à construire et les extensions (surélévations,
 annexes, etc.), les besoins d’énergie annuels pondérés pour le chauffage, la
 préparation de l’eau chaude sanitaire, la ventilation et le rafraîchissement ne
 doivent pas dépasser les valeurs de l’annexe 5.
-
-7
-
-740.10
 2
 
 Les bâtiments à construire ou ceux considérés comme tel doivent être équipés
@@ -558,14 +567,13 @@ d’installations de couplage chaleur-force et celle provenant de panneaux
 photovoltaïques selon l’article 27 alinéa 2 ci-dessus.
 3
 
+8
+
+740.10
 4
 
 Les facteurs de pondération (g) appliqués aux différents agents énergétiques
 sont ceux déterminés par l'EnDK sur le plan national.
-
-8
-
-740.10
 Justification
 
 Art. 29 Pour les catégories d’ouvrages I (habitat collectif) et II (habitat
@@ -631,15 +639,15 @@ et exploitation
 
 Art. 35 1Le dimensionnement des installations doit correspondre à l'état de la
 technique.
+
+9
+
+740.10
 2
 
 Lors du remplacement d'installations, tout nouvel équipement devra être
 dimensionné en tenant compte des données d'exploitation et des
 consommations recueillies préalablement.
-
-9
-
-740.10
 3
 
 Les installations doivent être mises en service et réglées selon les règles de
@@ -658,7 +666,7 @@ Production de
 chaleur
 
 Art. 36 1Les exigences requises en matière de pertes par effluents gazeux sont
-fixées par les dispositions de la législation sur la protection de l'air (OPair4)).
+fixées par les dispositions de la législation sur la protection de l'air (OPair5)).
 2
 
 Les chaudières installées dans des bâtiments à construire et alimentées par
@@ -707,16 +715,16 @@ combinée avec une des variantes suivantes :
 a) la présence de 2 mesures réalisées dans les règles de l’art répondant en tout
 point aux exigences des solutions standards correspondantes de l’annexe 8,
 respectivement d’une solution standard de l’annexe 9, ou
-b) l’atteinte après remplacement de la classe C du CECB® pour la performance
-énergétique globale du bâtiment, ou
 
-4)
+5)
 
 10
 
 RS 814.318.142.1
 
 740.10
+b) l’atteinte après remplacement de la classe C du CECB® pour la performance
+énergétique globale du bâtiment, ou
 c) l’atteinte après remplacement de la classe D du CECB® pour la performance
 énergétique globale du bâtiment et la mise en œuvre dans les règles de l'art
 d’une solution standard de l’annexe 8, ou
@@ -784,6 +792,9 @@ exclusivement électriquement doivent être remplacés ou complétés par d’au
 installations selon l’alinéa 2 ci-dessus d’ici au 1er janvier 2030.
 3
 
+11
+
+740.10
 Distribution et
 émission de
 chaleur
@@ -791,9 +802,6 @@ chaleur
 Art. 40 1Les systèmes d’émission de chaleur neufs ou remplacés doivent être
 dimensionnés et exploités de manière à ce que les températures de départ ne
 dépassent pas 50°C lorsque la température extérieure atteint la valeur servant
-11
-
-740.10
 au dimensionnement ; pour les chauffages au sol, ce seuil est de 35°C. Sont
 dispensés le chauffage de halles au moyen de panneaux rayonnants, les
 systèmes de chauffage des serres et des constructions semblables, pour autant
@@ -859,10 +867,10 @@ rejets thermiques
 Art. 41 Les rejets thermiques apparaissant dans le bâtiment, en particulier
 ceux provenant de la production de froid ainsi que de processus artisanaux ou
 industriels, doivent être utilisés dans la mesure où les possibilités techniques
-ainsi que les conditions d’exploitation le permettent et où cela ne requiert pas
-d’investissement disproportionné.
 
 740.10
+ainsi que les conditions d’exploitation le permettent et où cela ne requiert pas
+d’investissement disproportionné.
 Installation de
 ventilation
 
@@ -938,16 +946,15 @@ doit être annoncé au service suffisamment tôt, afin que la conformité puisse
 vérifiée avant le début des travaux.
 7
 
+13
+
+740.10
 Rafraîchissement,
 humidification et
 déshumidification
 
 Art. 43 1Pour le maintien du confort dans les bâtiments existants, les
 installations de climatisation sont à ériger de telle sorte que :
-
-13
-
-740.10
 a) la puissance électrique nécessaire au transport et au traitement des fluides,
 y compris la puissance nécessaire au rafraîchissement, à l’humidification, à
 la déshumidification et au traitement de l’eau n’excède pas 12 W/m2, ou
@@ -1011,14 +1018,13 @@ radiateurs mobiles, pour autant qu'ils soient équipés d'un thermostat d'ambian
 et d'une horloge.
 2
 
+14
+
+740.10
 3
 
 Les chauffages à résistance de secours ne sont admis que dans une mesure
 limitée :
-
-14
-
-740.10
 a) pour des pompes à chaleur, durant la phase de séchage du bâtiment ou si
 ce chauffage électrique fonctionne lorsque la température extérieure est
 inférieure à la température de dimensionnement ;
@@ -1090,12 +1096,13 @@ privé
 Art. 51 Les communes peuvent introduire, dans leurs règlements des
 constructions les exigences à respecter en matière d'illumination de façades, de
 vitrines et de terrains de sport, d'enseignes et de réclames lumineuses, ainsi
-que pour tout autre éclairage extérieur privé visible au loin et, en particulier, fixer
-les conditions en matière d'efficacité énergétique et de pollution lumineuse.
 
 15
 
 740.10
+que pour tout autre éclairage extérieur privé visible au loin et, en particulier, fixer
+les conditions en matière d'efficacité énergétique et de pollution lumineuse.
+
 CHAPITRE 7
 Décompte individuel des frais de chauffage et d'eau chaude
 Équipement
@@ -1125,8 +1132,7 @@ appareils requis pour l’établissement du décompte individuel des frais de
 chauffage par bâtiment doivent être installés lorsque plus de 75% de l'enveloppe
 d’un ou de plusieurs bâtiments est rénovée.
 Isolation thermique Art. 54 Dans le cas de surfaces chauffantes, l'élément de construction
-en cas de surface
-séparant le système d'émission de chaleur de l'unité d'occupation adjacente doit
+en cas de surface séparant le système d'émission de chaleur de l'unité d'occupation adjacente doit
 chauffante
 
 présenter un coefficient de transmission thermique (valeur U) inférieur ou égal
@@ -1577,10 +1583,10 @@ justificatifs et à l'aide des directives établies par le service.
 
 Un label décerné par l'association MINERGIE® a valeur de dossier énergétique.
 
-4
-
 Le dossier énergétique doit être signé conjointement par le maître de l’ouvrage
 et par le responsable du projet.
+4
+
 Constructions et
 Art. 85 1Dans le cas des constructions et des installations soumises à un
 installations
@@ -1718,7 +1724,7 @@ Dispositions finales
 Abrogation
 
 Art. 95 Le règlement d'exécution de la loi cantonale sur l'énergie (RELCEn),
-du 19 novembre 20025), est abrogé.
+du 19 novembre 20026), est abrogé.
 
 Dispositions
 transitoires
@@ -1755,7 +1761,7 @@ Le présent règlement entre en vigueur le 1er mai 2021.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
 
-5)
+6)
 
 24
 
