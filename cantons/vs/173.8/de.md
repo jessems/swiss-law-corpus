@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215455/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ betreffend den Tarif der Kosten und
 Entschädigungen vor Gerichts- oder
 Verwaltungsbehörden
 (GTar)
-vom 11.02.2009 (Stand 01.05.2022)
+vom 11.02.2009 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Schweizerische Zivilprozessordnung (ZPO);
@@ -340,9 +340,7 @@ von 200'001 bis 500'000 Franken
 
 von 9'000 bis 42'000 Franken *
 
-von 500'001 bis 1'000'000 Franken
-
-von 18'000 bis 60'000 Franken *
+von 500'001 bis 1'000'000 Franken von 18'000 bis 60'000 Franken *
 
 6
 
@@ -498,8 +496,7 @@ Art. 26
 Sozialversicherungen
 
 Unter Vorbehalt gegensätzlicher Bestimmungen des Bundesrechts wird für
-die Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts
-eine Gebühr von 280 bis 5'000 Franken erhoben. *
+die Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts eine Gebühr von 280 bis 5'000 Franken erhoben. *
 1
 
 Das Schiedsgericht im Sinne des Bundesgesetzes über die Krankenversicherung erhebt eine Gebühr von 470 bis 20'000 Franken.
@@ -738,14 +735,11 @@ von 800'001 bis 900'000 Franken
 
 von 31'100 bis 38'500 Franken
 
-von 900'001 bis 1'000'000 Franken
-
-von 33'100 bis 41'200 Franken
-
+von 900'001 bis 1'000'000 Franken von 33'100 bis 41'200 Franken
 über einer 1'000'000 Franken
 
-3.3 Prozent ohne 140'000 Franken
-zu überschreiten
+3.3 Prozent ohne 140'000 Franken zu
+überschreiten
 
 Die Tabelle dieses Artikels wird ebenfalls auf das summarische Verfahren
 bei einer Streitigkeit geldwerter Natur, das zu einem Endurteil führt, angewandt.
@@ -928,10 +922,8 @@ der Behörde werden auf freiem Papier geschrieben.
 Die Urteile, Entscheide, gerichtlichen Vergleiche, Klageabstand und Klageanerkennung, welche die Verpflichtung zur Zahlung einer Summe enthalten, sind vom Wertstempel befreit.
 2
 
-Die Sitzungen des Gemeinderichters oder einer Gerichtsbehörde sowie die
-Urteile der Gerichtsbehörden und die Entscheide der Kinder- und Erwachsenenschutzbehörde sind, in Anwendung des Gesetzes über die Schaffung
-eines kantonalen Fonds für Tuberkulosenbekämpfung, einer Spezialgebühr
-unterworfen.
+Die Sitzungen vor dem Gemeinderichter oder einer Gerichtsbehörde sowie
+die Urteile und Entscheide der Gerichtsbehörden sind von der Erhebung einer Spezialgebühr gemäss Gesundheitsgesetz befreit. *
 3
 
 Art. 43
@@ -944,9 +936,6 @@ den Streitwert an, wenn der Index der Konsumentenpreise ab Inkrafttreten
 dieses Gesetzes eine Änderung von fünf Punkten erfahren hat.
 1
 
-16
-
-173.8
 Art. 44
 
 Aufhebung
@@ -955,6 +944,9 @@ Das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor den
 Gerichts- und Verwaltungsbehörden vom 14. Mai 1998 ist aufgehoben.
 1
 
+16
+
+173.8
 Art. 45
 
 Änderung des bestehenden Rechts
@@ -1004,602 +996,465 @@ seinem Inkrafttreten hängig sind, wobei die nach altem Recht erfolgten Vorschü
 2
 
 Art. 47
-1
 
 Inkrafttreten
 
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-17
+1
 
-173.8
+Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+
 2
 
-18
-
 Der Staatsrat setzt das Datum des Inkrafttretens fest.
+
+17
 
 173.8
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-11.02.2009
+Beschluss Inkrafttreten Element
+11.02.2009 01.01.2011
 
-Inkrafttreten
-01.01.2011
-
-Element
 Erlass
 
-Änderung
-Erstfassung
-
 12.03.2014
 12.03.2014
 12.03.2014
 16.12.2014
 16.12.2014
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-geändert
-geändert
-geändert
-geändert
-geändert
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
 
 Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, b)
 Art. 23 Abs. 1, c)
 Art. 13 Abs. 3
-Art. 16 Abs. 1,
-Tabelle, "bis 2'000
-Franken" / "Wird
-die Gebühr wie
+Art. 16 Abs. 1, Tabelle, "bis 2'000
+Franken" / "Wird die Gebühr wie
 folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 2'001
-bis 8'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 8'001
-bis 20'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-20'001 bis 50'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-50'001 bis 100'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-100'001 bis
-200'000 Franken" /
-"Wird die Gebühr
-wie folgt
+Art. 16 Abs. 1, Tabelle, "von 2'001
+bis 8'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 8'001
+bis 20'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+20'001 bis 50'000 Franken" /
+"Wird die Gebühr wie folgt
 festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-200'001 bis
-500'000 Franken" /
-"Wird die Gebühr
-wie folgt
+Art. 16 Abs. 1, Tabelle, "von
+50'001 bis 100'000 Franken" /
+"Wird die Gebühr wie folgt
 festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+100'001 bis 200'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+200'001 bis 500'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+500'001 bis 1'000'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "mehr als
+1'000'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, c)
+Art. 22 Abs. 1, d)
+Art. 22 Abs. 1, e)
+Art. 22 Abs. 1, f)
+Art. 22 Abs. 1, g)
+Art. 22 Abs. 1, h)
 
-Quelle Publikation
-BO/Abl. 13/2009,
-RO/AGS 2010 f 390 | d
-399
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+16.12.2014 01.01.2015
+16.12.2014 01.01.2015
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+
+18
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+
+Quelle
+Publikation
+Erstfassung BO/Abl. 13/2009,
+RO/AGS 2010 f
+390 | d 399
+geändert
 BO/Abl. 15/2014
+geändert
 BO/Abl. 15/2014
+geändert
 BO/Abl. 15/2014
+geändert
 BO/Abl. 4/2015
+geändert
+BO/Abl. 4/2015
+geändert
+
 BO/Abl. 4/2015
 
 geändert
 
 BO/Abl. 4/2015
+
+geändert
+
+BO/Abl. 4/2015
+
+geändert
+
+BO/Abl. 4/2015
+
+geändert
+
+BO/Abl. 4/2015
+
+geändert
+
+BO/Abl. 4/2015
+
+geändert
+
+BO/Abl. 4/2015
+
+geändert
+
+BO/Abl. 4/2015
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+
+173.8
+Beschluss Inkrafttreten Element
+
+Änderung
+
+16.12.2014 01.01.2015
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 13 Abs. 3
+
+geändert
+geändert
+geändert
+
+10.11.2016 01.01.2018
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 16 Abs. 1, Tabelle, "bis 2'000
+Franken" / "Wird die Gebühr wie
+folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 2'001
+bis 8'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 8'001
+bis 20'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+20'001 bis 50'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+50'001 bis 100'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+100'001 bis 200'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+200'001 bis 500'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+500'001 bis 1'000'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "mehr als
+1'000'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 17 Abs. 1
+
+10.11.2016 01.01.2018
+
+Art. 18 Abs. 1
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 19 Abs. 1
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 22 Abs. 1, a)
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 22 Abs. 1, b)
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 22 Abs. 1, c)
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 22 Abs. 1, d)
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 22 Abs. 1, e)
+
+geändert
+
+10.11.2016 01.01.2018
+
+Art. 22 Abs. 1, f)
+
+geändert
+
+10.11.2016 01.01.2018
+10.11.2016 01.01.2018
+10.11.2016 01.01.2018
+
+10.11.2016 01.01.2018
+
+10.11.2016 01.01.2018
+
+10.11.2016 01.01.2018
+
+10.11.2016 01.01.2018
+
+10.11.2016 01.01.2018
+
+Quelle
+Publikation
+BO/Abl. 4/2015
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
 
 19
 
 173.8
-Beschluss
-16.12.2014
-
-Inkrafttreten
-01.01.2015
-
-16.12.2014
-
-01.01.2015
-
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-20
-
-Element
-Art. 16 Abs. 1,
-Tabelle, "von
-500'001 bis
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "mehr als
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 17 Abs. 1
-Art. 18 Abs. 1
-Art. 19 Abs. 1
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 1, c)
-Art. 22 Abs. 1, d)
-Art. 22 Abs. 1, e)
-Art. 22 Abs. 1, f)
-Art. 22 Abs. 1, g)
-Art. 22 Abs. 1, h)
-Art. 25 Abs. 1
-Art. 26 Abs. 1
-Art. 13 Abs. 3
+Beschluss Inkrafttreten Element
 
 Änderung
-geändert
 
-Quelle Publikation
-BO/Abl. 4/2015
-
-geändert
-
-BO/Abl. 4/2015
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Art. 16 Abs. 1,
-Tabelle, "bis 2'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 2'001
-bis 8'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 8'001
-bis 20'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-20'001 bis 50'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-
-geändert
-
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-173.8
-Beschluss
-10.11.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-geändert
-
-Quelle Publikation
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-01.01.2018
-
-Element
-Art. 16 Abs. 1,
-Tabelle, "von
-50'001 bis 100'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-100'001 bis
-200'000 Franken" /
-"Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-200'001 bis
-500'000 Franken" /
-"Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-500'001 bis
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "mehr als
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 17 Abs. 1
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 18 Abs. 1
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 19 Abs. 1
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 22 Abs. 1, a)
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 22 Abs. 1, b)
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 22 Abs. 1, c)
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 22 Abs. 1, d)
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 22 Abs. 1, e)
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 22 Abs. 1, f)
-
-geändert
-
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 Abs. 1, g)
 
 geändert
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 Abs. 1, h)
 
 geändert
 
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
+10.11.2016 01.01.2018
 
-21
-
-173.8
-Beschluss
-10.11.2016
-
-Inkrafttreten
-01.01.2018
-
-Element
 Art. 23 Abs. 1, a)
 
-Änderung
 geändert
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 23 Abs. 1, b)
 
 geändert
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 23 Abs. 1, c)
 
 geändert
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 25 Abs. 1
 
 geändert
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 26 Abs. 1
 
 geändert
 
-18.11.2021
-
-01.05.2022
+18.11.2021 01.05.2022
 
 Art. 15 Abs. 1, a)
 
 geändert
 
-18.11.2021
-
-01.05.2022
+18.11.2021 01.05.2022
 
 Art. 15 Abs. 1, b)
 
 geändert
 
-18.11.2021
-
-01.05.2022
+18.11.2021 01.05.2022
 
 Art. 23 Abs. 1, c)
 
 geändert
 
-22
+18.11.2021 01.01.2023
 
-Quelle Publikation
+Art. 42 Abs. 3
+
+geändert
+
+20
+
+Quelle
+Publikation
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
@@ -1610,612 +1465,462 @@ BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
 34/2017
-RO/AGS 2022-029,
-2022-030
-RO/AGS 2022-029,
-2022-030
-RO/AGS 2022-029,
-2022-030
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022029, 2022-030
+RO/AGS 2022029, 2022-030
+RO/AGS 2022029, 2022-030
+RO/AGS 2022029, 2022-030
 
 173.8
 
 Änderungstabelle - Nach Artikel
 Element
+
+Beschluss Inkrafttreten Änderung
+
 Erlass
 
-Beschluss
-11.02.2009
-
-Inkrafttreten
-01.01.2011
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 13/2009,
-RO/AGS 2010 f 390 | d
-399
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2022-029,
-2022-030
-RO/AGS 2022-029,
-2022-030
-BO/Abl. 4/2015
+11.02.2009 01.01.2011
 
 Art. 13 Abs. 3
 Art. 13 Abs. 3
 
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
 
 Art. 15 Abs. 1, a)
 
-18.11.2021
-
-01.05.2022
-
-geändert
+18.11.2021 01.05.2022
 
 Art. 15 Abs. 1, b)
 
-18.11.2021
+18.11.2021 01.05.2022
 
-01.05.2022
+Art. 16 Abs. 1, Tabelle, "bis 2'000
+Franken" / "Wird die Gebühr wie
+folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "bis 2'000
+Franken" / "Wird die Gebühr wie
+folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 2'001
+bis 8'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 2'001
+bis 8'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 8'001
+bis 20'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von 8'001
+bis 20'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+20'001 bis 50'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+20'001 bis 50'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+50'001 bis 100'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+50'001 bis 100'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+100'001 bis 200'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
 
+16.12.2014 01.01.2015
+
+Quelle
+Publikation
+Erstfassung BO/Abl. 13/2009,
+RO/AGS 2010 f
+390 | d 399
 geändert
-
-Art. 16 Abs. 1,
-Tabelle, "bis 2'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "bis 2'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 2'001
-bis 8'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 2'001
-bis 8'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 8'001
-bis 20'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von 8'001
-bis 20'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-20'001 bis 50'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-
-16.12.2014
-
-01.01.2015
-
+BO/Abl. 4/2015
 geändert
+BO/Abl. 49/2016,
+34/2017
+geändert
+RO/AGS 2022029, 2022-030
+geändert
+RO/AGS 2022029, 2022-030
+geändert
+BO/Abl. 4/2015
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 geändert
 
 BO/Abl. 49/2016,
 34/2017
 
-16.12.2014
-
-01.01.2015
+16.12.2014 01.01.2015
 
 geändert
 
 BO/Abl. 4/2015
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 geändert
 
 BO/Abl. 49/2016,
 34/2017
 
-16.12.2014
-
-01.01.2015
+16.12.2014 01.01.2015
 
 geändert
 
 BO/Abl. 4/2015
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 geändert
 
 BO/Abl. 49/2016,
 34/2017
 
-16.12.2014
-
-01.01.2015
+16.12.2014 01.01.2015
 
 geändert
 
 BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
+
+21
+
+173.8
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. 16 Abs. 1, Tabelle, "von
+100'001 bis 200'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+200'001 bis 500'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+200'001 bis 500'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+500'001 bis 1'000'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "von
+500'001 bis 1'000'000 Franken" /
+"Wird die Gebühr wie folgt
+festgesetzt"
+Art. 16 Abs. 1, Tabelle, "mehr als
+1'000'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 16 Abs. 1, Tabelle, "mehr als
+1'000'000 Franken" / "Wird die
+Gebühr wie folgt festgesetzt"
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+
+10.11.2016 01.01.2018
+
+geändert
+
+16.12.2014 01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+geändert
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 18 Abs. 1
+Art. 18 Abs. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 19 Abs. 1
+Art. 19 Abs. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, a)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, b)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, c)
+Art. 22 Abs. 1, c)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, d)
+Art. 22 Abs. 1, d)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, e)
+Art. 22 Abs. 1, e)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, f)
+Art. 22 Abs. 1, f)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 22 Abs. 1, g)
+
+16.12.2014 01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+
+22
+
+Quelle
+Publikation
+BO/Abl. 49/2016,
+34/2017
+
+173.8
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Art. 22 Abs. 1, g)
+
+10.11.2016 01.01.2018
+
+geändert
+
+Art. 22 Abs. 1, h)
+Art. 22 Abs. 1, h)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, a)
+
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 1, b)
+
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 1, c)
+
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 23 Abs. 1, c)
+
+18.11.2021 01.05.2022
+
+geändert
+
+Art. 25 Abs. 1
+Art. 25 Abs. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 26 Abs. 1
+Art. 26 Abs. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+geändert
+geändert
+
+Art. 42 Abs. 3
+
+18.11.2021 01.01.2023
+
+geändert
+
+Quelle
+Publikation
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022029, 2022-030
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022029, 2022-030
 
 23
-
-173.8
-Element
-Art. 16 Abs. 1,
-Tabelle, "von
-20'001 bis 50'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-50'001 bis 100'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-50'001 bis 100'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-100'001 bis
-200'000 Franken" /
-"Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-100'001 bis
-200'000 Franken" /
-"Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-200'001 bis
-500'000 Franken" /
-"Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-200'001 bis
-500'000 Franken" /
-"Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-500'001 bis
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-
-24
-
-Beschluss
-10.11.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-geändert
-
-Quelle Publikation
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-173.8
-Element
-Art. 16 Abs. 1,
-Tabelle, "von
-500'001 bis
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "mehr als
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "mehr als
-1'000'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
-Art. 17 Abs. 1
-Art. 17 Abs. 1
-
-Beschluss
-10.11.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-geändert
-
-Quelle Publikation
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 18 Abs. 1
-Art. 18 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 19 Abs. 1
-Art. 19 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, a)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 1, b)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, c)
-Art. 22 Abs. 1, c)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, d)
-Art. 22 Abs. 1, d)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, e)
-Art. 22 Abs. 1, e)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, f)
-Art. 22 Abs. 1, f)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, g)
-Art. 22 Abs. 1, g)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 22 Abs. 1, h)
-Art. 22 Abs. 1, h)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 23 Abs. 1, a)
-Art. 23 Abs. 1, a)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 23 Abs. 1, b)
-
-12.03.2014
-
-01.01.2015
-
-geändert
-
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-
-25
-
-173.8
-Element
-Art. 23 Abs. 1, b)
-
-Beschluss
-10.11.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-geändert
-
-Art. 23 Abs. 1, c)
-Art. 23 Abs. 1, c)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 23 Abs. 1, c)
-
-18.11.2021
-
-01.05.2022
-
-geändert
-
-Art. 25 Abs. 1
-Art. 25 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 26 Abs. 1
-Art. 26 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-26
-
-Quelle Publikation
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2022-029,
-2022-030
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017

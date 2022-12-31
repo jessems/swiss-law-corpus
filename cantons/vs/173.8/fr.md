@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215455/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 fixant le tarif des frais et dépens devant les
 autorités judiciaires ou administratives
 (LTar)
-du 11.02.2009 (état 01.05.2022)
+du 11.02.2009 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 vu le code de procédure civile suisse (CPC);
@@ -88,7 +88,7 @@ Les débours de l'autorité comprennent les honoraires des experts, interprètes
 autres dépenses nécessitées par la procédure engagée.
 2
 
-L'émolument de justice (ci-après: émolument) est la taxe perçue en contrepartie de l'intervention de l'autorité saisie de la cause, couvrant en outre, forfaitairement, les frais de chancellerie et autres frais analogues.
+L'émolument de justice (ci-après: émolument) est la taxe perçue en contrepartie de l'intervention de l'autorité saisie de la cause, couvrant en outre, for faitairement, les frais de chancellerie et autres frais analogues.
 3
 
 Art. 4
@@ -143,7 +143,7 @@ de droit administratif.
 
 En cas de recours dirigé exclusivement contre une décision en matière de
 frais et dépens, les frais et dépens finalement arrêtés portent intérêt à cinq
-pour cent dès le trentième jour à compter du jugement ou de la décision objet du recours.
+pour cent dès le trentième jour à compter du jugement ou de la décision ob jet du recours.
 2
 
 L'entrée en force de la décision ou du jugement au fond n'est pas affectée
@@ -567,7 +567,7 @@ Conseil juridique commis d'office
 
 Le conseil juridique habilité à se faire indemniser en vertu des dispositions
 en matière d'assistance judiciaire perçoit, en sus du remboursement de ses
-débours justifiés, des honoraires correspondant au 70 pour cent des honoraires prévus aux articles 31 à 40, mais au moins à une rémunération équitable telle que définie par la jurisprudence du Tribunal fédéral.
+débours justifiés, des honoraires correspondant au 70 pour cent des honoraires prévus aux articles 31 à 40, mais au moins à une rémunération équi table telle que définie par la jurisprudence du Tribunal fédéral.
 1
 
 2
@@ -595,13 +595,13 @@ Art. 31
 
 Procédures devant le juge de commune
 
-1 Devant le juge de commune, les honoraires sont fixés comme il suit:
+Devant le juge de commune, les honoraires sont fixés comme il suit:
 
 a)
 b)
 
 pour la proposition de jugement de 60 à 250 francs;
-pour la procédure de décision de 250à 900 francs.
+pour la procédure de décision de 250 à 900 francs.
 
 Pour la procédure de révision, d'interprétation et de rectification, les honoraires oscillent entre 250 et 900 francs.
 2
@@ -616,8 +616,7 @@ la procédure ordinaire ou simplifiée, et tranchées en première ou unique ins
 
 Pour une valeur litigieuse
 
-Les honoraires sont fixés dans
-les limites
+Les honoraires sont fixés dans les limites
 
 inférieure à 2'000 francs
 
@@ -684,8 +683,7 @@ de 14'400 à 19'700 francs
 173.8
 Pour une valeur litigieuse
 
-Les honoraires sont fixés dans
-les limites
+Les honoraires sont fixés dans les limites
 
 de 250'001 à 300'000 francs
 
@@ -723,15 +721,9 @@ de 800'001 à 900'000 francs
 
 de 31'100 à 38'500 francs
 
-de 900'001 à 1'000'000 de francs
-
-de 33'300 à 41'200 francs
-
-supérieure à 1'000'000 de francs
-
-3.3 pour cent sans dépasser
-140'000 francs
-
+de 900'001 à 1'000'000 de francs de 33'300 à 41'200 francs
+supérieure à 1'000'000 de francs 3.3 pour cent sans dépasser 140'000
+francs
 Le barème du présent article s'applique également aux procédures sommaires portant sur une contestation de nature pécuniaire et conduisant au
 prononcé d'un jugement à caractère final.
 2
@@ -919,11 +911,9 @@ Les jugements, décisions, transactions judiciaires, acquiescements et désistem
 timbre proportionnel.
 2
 
-Sont affranchis du droit spécial perçu en application de la loi créant un
-fonds cantonal pour la lutte contre la tuberculose les séances devant le juge
-de commune ou une autorité judiciaire, ainsi que les jugements et décisions
-des autorités judiciaires et des autorités de protection de l'enfant et de
-l'adulte.
+Sont affranchis du droit spécial perçu en application de la loi sur la santé
+les séances devant le juge de commune ou une autorité judiciaire, ainsi que
+les jugements et décisions des autorités judiciaires. *
 3
 
 Art. 43
@@ -936,9 +926,6 @@ référence à la valeur litigieuse chaque fois que l'indice suisse des prix à 
 consommation subit une variation de cinq points comptés dès l'entrée en vigueur de la présente loi.
 1
 
-15
-
-173.8
 Art. 44
 
 Abrogation
@@ -947,6 +934,9 @@ La loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
 administratives du 14 mai 1998 est abrogée.
 1
 
+15
+
+173.8
 Art. 45
 
 Modifications du droit en vigueur
@@ -1010,130 +1000,124 @@ Le Conseil d'Etat fixe la date de son entrée en vigueur.
 173.8
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
-Elément
+Entrée en vigueur Elément
 
-Modification
-
-Source publication
-
-11.02.2009
-
-Entrée en
-vigueur
-01.01.2011
+11.02.2009 01.01.2011
 
 Acte législatif
 
-première
-version
-
 12.03.2014
 12.03.2014
 12.03.2014
 16.12.2014
 16.12.2014
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-modifié
-modifié
-modifié
-modifié
-modifié
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-16.12.2014
-
-01.01.2015
 
 Art. 23 al. 1, a)
 Art. 23 al. 1, b)
 Art. 23 al. 1, c)
 Art. 13 al. 3
-Art. 16 al. 1,
-Tableau, "jusqu'à
-2'000 francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"jusqu'à 2'000 francs" /
+"L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"de 2'001 à 8'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de 2'001
-à 8'000 francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 8'001 à 20'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de 8'001
-à 20'000 francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 20'001 à 50'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de
-20'001 à 50'000
-francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 50'001 à 100'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de
-50'001 à 100'000
-francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 100'001 à 200'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de
-100'001 à 200'000
-francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 200'001 à 500'000
+francs" / "L'émolument
+est fixé dans les
 limites"
+Art. 16 al. 1, Tableau,
+"de 500'001 à
+1'000'000 francs" /
+"L'émolument est fixé
+dans les limites"
 
-BO/Abl. 13/2009,
-RO/AGS 2010 f 390 | d
-399
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+16.12.2014 01.01.2015
+
+Modification
+
+Source
+publication
+première version BO/Abl. 13/2009,
+RO/AGS 2010 f
+390 | d 399
+modifié
 BO/Abl. 15/2014
+modifié
 BO/Abl. 15/2014
+modifié
 BO/Abl. 15/2014
+modifié
 BO/Abl. 4/2015
+modifié
+BO/Abl. 4/2015
+
+modifié
+
+BO/Abl. 4/2015
+
+modifié
+
+BO/Abl. 4/2015
+
+modifié
+
+BO/Abl. 4/2015
+
+modifié
+
+BO/Abl. 4/2015
+
+modifié
+
+BO/Abl. 4/2015
+
+modifié
+
 BO/Abl. 4/2015
 
 modifié
@@ -1143,20 +1127,11 @@ BO/Abl. 4/2015
 17
 
 173.8
-Décision
-16.12.2014
+Adoption
 
-Entrée en
-vigueur
-01.01.2015
+Entrée en vigueur Elément
 
-16.12.2014
-
-01.01.2015
-
-16.12.2014
-
-01.01.2015
+16.12.2014 01.01.2015
 
 16.12.2014
 16.12.2014
@@ -1188,46 +1163,29 @@ vigueur
 01.01.2015
 01.01.2018
 
-10.11.2016
+10.11.2016 01.01.2018
 
-01.01.2018
+10.11.2016 01.01.2018
 
-10.11.2016
+10.11.2016 01.01.2018
 
-01.01.2018
+10.11.2016 01.01.2018
 
-10.11.2016
+10.11.2016 01.01.2018
 
-01.01.2018
+10.11.2016 01.01.2018
+
+10.11.2016 01.01.2018
 
 18
 
-Elément
-
 Modification
 
-Source publication
-
-Art. 16 al. 1,
-Tableau, "de
-200'001 à 500'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-500'001 à
+Art. 16 al. 1, Tableau,
+"au-dessus de
 1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "audessus de
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
+"L'émolument est fixé
+dans les limites"
 Art. 17 al. 1
 Art. 18 al. 1
 Art. 19 al. 1
@@ -1245,51 +1203,61 @@ Art. 13 al. 3
 
 modifié
 
-BO/Abl. 4/2015
-
-modifié
-
-BO/Abl. 4/2015
-
-modifié
-
-BO/Abl. 4/2015
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Art. 16 al. 1,
-Tableau, "jusqu'à
-2'000 francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"jusqu'à 2'000 francs" /
+"L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"de 2'001 à 8'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de 2'001
-à 8'000 francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 8'001 à 20'000
+francs" / "L'émolument
+est fixé dans les
 limites"
-Art. 16 al. 1,
-Tableau, "de 8'001
-à 20'000 francs" /
-"L'émolument est
-fixé dans les
+Art. 16 al. 1, Tableau,
+"de 20'001 à 50'000
+francs" / "L'émolument
+est fixé dans les
+limites"
+Art. 16 al. 1, Tableau,
+"de 50'001 à 100'000
+francs" / "L'émolument
+est fixé dans les
+limites"
+Art. 16 al. 1, Tableau,
+"de 100'001 à 200'000
+francs" / "L'émolument
+est fixé dans les
+limites"
+Art. 16 al. 1, Tableau,
+"de 200'001 à 500'000
+francs" / "L'émolument
+est fixé dans les
 limites"
 
 modifié
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Source
+publication
+BO/Abl. 4/2015
 
 BO/Abl. 4/2015
 BO/Abl. 4/2015
@@ -1306,6 +1274,26 @@ BO/Abl. 4/2015
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
 BO/Abl. 49/2016,
 34/2017
 
@@ -1320,916 +1308,637 @@ BO/Abl. 49/2016,
 34/2017
 
 173.8
-Décision
-10.11.2016
+Adoption
 
-Entrée en
-vigueur
-01.01.2018
+Entrée en vigueur Elément
 
-Elément
+10.11.2016 01.01.2018
 
 Modification
+modifié
 
-Source publication
+10.11.2016 01.01.2018
 
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-10.11.2016
-
-01.01.2018
-
-Art. 16 al. 1,
-Tableau, "de
-20'001 à 50'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-50'001 à 100'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-100'001 à 200'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-200'001 à 500'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-500'001 à
+Art. 16 al. 1, Tableau,
+"de 500'001 à
 1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "audessus de
+"L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"au-dessus de
 1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
+"L'émolument est fixé
+dans les limites"
 Art. 17 al. 1
 
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 18 al. 1
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 19 al. 1
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, a)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, b)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, c)
 
 modifié
 
-19
-
-173.8
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, d)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, e)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, f)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, g)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 22 al. 1, h)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 23 al. 1, a)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 23 al. 1, b)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 23 al. 1, c)
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 25 al. 1
 
 modifié
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 Art. 26 al. 1
 
 modifié
 
-18.11.2021
-
-01.05.2022
+18.11.2021 01.05.2022
 
 Art. 15 al. 1, a)
 
 modifié
 
-18.11.2021
-
-01.05.2022
+18.11.2021 01.05.2022
 
 Art. 15 al. 1, b)
 
 modifié
 
-18.11.2021
-
-01.05.2022
+18.11.2021 01.05.2022
 
 Art. 23 al. 1, c)
 
 modifié
 
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2022-029,
-2022-030
-RO/AGS 2022-029,
-2022-030
-RO/AGS 2022-029,
-2022-030
+18.11.2021 01.01.2023
 
-20
+Art. 42 al. 3
+
+modifié
+
+10.11.2016 01.01.2018
+
+Source
+publication
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022029, 2022-030
+RO/AGS 2022029, 2022-030
+RO/AGS 2022029, 2022-030
+RO/AGS 2022029, 2022-030
+
+19
 
 173.8
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
-Modification
-
-Source publication
-
-11.02.2009
+Acte législatif
 
 Entrée en
 vigueur
-01.01.2011
-
-Acte législatif
-
-première
-version
+11.02.2009 01.01.2011
 
 Art. 13 al. 3
 Art. 13 al. 3
 
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
 
 Art. 15 al. 1, a)
 
-18.11.2021
-
-01.05.2022
-
-modifié
+18.11.2021 01.05.2022
 
 Art. 15 al. 1, b)
 
-18.11.2021
+18.11.2021 01.05.2022
 
-01.05.2022
+Art. 16 al. 1, Tableau,
+"jusqu'à 2'000 francs" /
+"L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"jusqu'à 2'000 francs" /
+"L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"de 2'001 à 8'000 francs"
+/ "L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"de 2'001 à 8'000 francs"
+/ "L'émolument est fixé
+dans les limites"
+Art. 16 al. 1, Tableau,
+"de 8'001 à 20'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 8'001 à 20'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 20'001 à 50'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 20'001 à 50'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 50'001 à 100'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 50'001 à 100'000
+francs" / "L'émolument
+est fixé dans les limites"
 
+16.12.2014 01.01.2015
+
+Source
+publication
+première version BO/Abl. 13/2009,
+RO/AGS 2010 f
+390 | d 399
 modifié
-
-Art. 16 al. 1,
-Tableau, "jusqu'à
-2'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "jusqu'à
-2'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de 2'001
-à 8'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de 2'001
-à 8'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de 8'001
-à 20'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de 8'001
-à 20'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 13/2009,
-RO/AGS 2010 f 390 | d
-399
 BO/Abl. 4/2015
+modifié
 BO/Abl. 49/2016,
 34/2017
-RO/AGS 2022-029,
-2022-030
-RO/AGS 2022-029,
-2022-030
+modifié
+RO/AGS 2022029, 2022-030
+modifié
+RO/AGS 2022029, 2022-030
+modifié
 BO/Abl. 4/2015
 
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 modifié
 
 BO/Abl. 49/2016,
 34/2017
 
-16.12.2014
-
-01.01.2015
+16.12.2014 01.01.2015
 
 modifié
 
 BO/Abl. 4/2015
 
-10.11.2016
-
-01.01.2018
+10.11.2016 01.01.2018
 
 modifié
 
 BO/Abl. 49/2016,
 34/2017
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+20
+
+Adoption
+
+Modification
+
+173.8
+Elément
+
+Entrée en
+vigueur
+16.12.2014 01.01.2015
+
+Modification
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016 01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 18 al. 1
+Art. 18 al. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 19 al. 1
+Art. 19 al. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, a)
+Art. 22 al. 1, a)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, b)
+Art. 22 al. 1, b)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, c)
+Art. 22 al. 1, c)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, d)
+Art. 22 al. 1, d)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, e)
+
+16.12.2014 01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+
+Art. 16 al. 1, Tableau,
+"de 100'001 à 200'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 100'001 à 200'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 200'001 à 500'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 200'001 à 500'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 500'001 à 1'000'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"de 500'001 à 1'000'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"au-dessus de 1'000'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 16 al. 1, Tableau,
+"au-dessus de 1'000'000
+francs" / "L'émolument
+est fixé dans les limites"
+Art. 17 al. 1
+Art. 17 al. 1
+
+Adoption
+
+modifié
+
+Source
+publication
+BO/Abl. 4/2015
 
 21
 
 173.8
 Elément
 
-Décision
+Modification
 
-Art. 16 al. 1,
-Tableau, "de
-20'001 à 50'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-20'001 à 50'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-50'001 à 100'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-50'001 à 100'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-100'001 à 200'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-100'001 à 200'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-200'001 à 500'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
+Art. 22 al. 1, e)
+
+Entrée en
+vigueur
+10.11.2016 01.01.2018
+
+Art. 22 al. 1, f)
+Art. 22 al. 1, f)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, g)
+Art. 22 al. 1, g)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, h)
+Art. 22 al. 1, h)
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, a)
+Art. 23 al. 1, a)
+
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, b)
+Art. 23 al. 1, b)
+
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, c)
+Art. 23 al. 1, c)
+
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, c)
+
+18.11.2021 01.05.2022
+
+modifié
+
+Art. 25 al. 1
+Art. 25 al. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 26 al. 1
+Art. 26 al. 1
+
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+
+modifié
+modifié
+
+Art. 42 al. 3
+
+18.11.2021 01.01.2023
+
+modifié
 
 22
 
-Modification
-
-Source publication
-
-16.12.2014
-
-Entrée en
-vigueur
-01.01.2015
+Adoption
 
 modifié
 
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-173.8
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-01.01.2018
-
-Art. 16 al. 1,
-Tableau, "de
-200'001 à 500'000
-francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-500'001 à
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-500'001 à
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "audessus de
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "audessus de
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 17 al. 1
-Art. 17 al. 1
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 18 al. 1
-Art. 18 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 19 al. 1
-Art. 19 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, a)
-Art. 22 al. 1, a)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, b)
-Art. 22 al. 1, b)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, c)
-Art. 22 al. 1, c)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, d)
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-
-23
-
-173.8
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-01.01.2018
-
-Art. 22 al. 1, d)
-
-modifié
-
-Art. 22 al. 1, e)
-Art. 22 al. 1, e)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, f)
-Art. 22 al. 1, f)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, g)
-Art. 22 al. 1, g)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, h)
-Art. 22 al. 1, h)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, a)
-Art. 23 al. 1, a)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, b)
-Art. 23 al. 1, b)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, c)
-Art. 23 al. 1, c)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, c)
-
-18.11.2021
-
-01.05.2022
-
-modifié
-
-Art. 25 al. 1
-Art. 25 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 26 al. 1
-Art. 26 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
+Source
+publication
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 4/2015
@@ -2250,13 +1959,11 @@ BO/Abl. 49/2016,
 BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
-RO/AGS 2022-029,
-2022-030
+RO/AGS 2022029, 2022-030
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
-
-24
+RO/AGS 2022029, 2022-030
