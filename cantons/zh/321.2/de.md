@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/321.2-107.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/321.2-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -100,9 +100,7 @@ Die eingesetzten Personen zeigen bei der Erhebung von Ordnungsbussen ihren Diens
 
 # 1. Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015[^9] :
 
-Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10)
-
-Fr. 100
+Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10) Fr. 100
 
 # 2. Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^10] :
 
@@ -118,42 +116,50 @@ Fr. 100
 - e. Verschmutzung von Kulturland und Freizeitflächen durch Kot sowie unkorrektes Beseitigen von Kot in Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13) Fr. 60
 - f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14) Fr. 60
 - g. Missachten der Meldepflichten gegenüber den Gemeinden (§ 21) Fr. 100
+- h. [^12] Verstoss gegen die Leinenpflicht im Wald und am Waldrand vom 1. April bis 31. Juli (§ 11 Abs. 1 lit. e) Fr. 60
 
-# 4. Hundeverordnung vom 25. November 2009[^12] :
+# 4. Hundeverordnung vom 25. November 2009[^13] :
 
 - a. Nichtvorweisen der verlangten Bestätigungen (§ 13 Abs. 4) Fr. 30
 - b. Missachten der Ausweispflicht beim Führen des Hundes im öffentlich zugänglichen Raum (§ 27 Abs. 2) Fr. 30
 
-# 5. Verordnung über den Baulärm vom 27. November 1969[^13] :
+# 5. Verordnung über den Baulärm vom 27. November 1969[^14] :
 
 Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (§ 4 a Abs. 1) Fr. 50
 
-# 6. Gesetz über die Fischerei vom 5. Dezember 1976[^14] :
+# 6. Gesetz über die Fischerei vom 5. Dezember 1976[^15] :
 
 - a. Nichtmitführen der Fischereiberechtigung (§ 5) Fr. 20
 - b. Nichtüberwachen der Angelgeräte (§ 24) Fr. 20
 
-# 7. Gastgewerbegesetz vom 1. Dezember 1996[^15] :
+# 7. Gastgewerbegesetz vom 1. Dezember 1996[^16] :
 
 - a. Vernachlässigen von Ordnung und guter Sitte im Gastwirtschaftsbetrieb (§ 17 Abs. 1) Fr. 80
 - b. Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch die Wirtin oder den Wirt (§ 22 Abs. 1) Fr. 80
 
-# 8. Verordnung zum Gastgewerbegesetz vom 16. Juli 1997[^16] :
+# 8. Verordnung zum Gastgewerbegesetz vom 16. Juli 1997[^17] :
 
 - a. Nichtbefolgen der Schliessungsvorschriften durch die Wirtin oder den Wirt (§ 8 Abs. 1) Fr. 80
 - b. Nichtbefolgen der Schliessungsvorschriften durch den Gast (§ 8 Abs. 2) Fr. 20
 
-# Anhang 2 Weitere Organe (§ 5)
+# 9.[^12] Kantonale Jagdverordnung vom 5. Oktober 2022[^18]:
 
-|  | Bundesgesetz vom 1. Juli 1966<br>über den Natur- und Heimatschutz | Bundesgesetz vom 4. Oktober 1991<br>über den Wald | Bundesgesetz vom 20. Juni 1986 über<br>die Jagd und den Schutz wildlebender<br>Säugetiere und Vögel | Bundesgesetz vom 21. Juni 1991<br>über die Fischerei | Gesetz über die Fischerei<br>vom 5. Dezember 1976 | Gesetz über das Meldewesen und die<br>Einwohnerregister vom 11. Mai 2015 | Verordnung zum Gastgewerbe gesetz<br>vom 16. Juli 1997 |
-|---|---|---|---|---|---|---|---|
-| Jagdliche Revieraufsicht | X | X | X |  |  |  |  |
-| Naturschutz- und Reservats-<br>aufsicht (Rangerinnen und<br>Ranger) | X | X | X | X | X |  |  |
-| Staats- und Revier förste rin-<br>nen und -förster |  | X |  |  |  |  |  |
-| Wildhüterinnen und -hüter | X | X | X | X | X |  |  |
-| Fischereiaufseherinnen<br>und -aufseher | X | X | X | X | X |  |  |
-| Mit der Führung des<br>Einwohner registers betraute<br>Personen der Gemeinden |  |  |  |  |  | X |  |
-| Polizeistunden kontrolleu rin-<br>nen und -kontrolleure der<br>Gemeinden |  |  |  |  |  |  | X |
+- a. Jagen mit abgelaufenem Treffsicherheitsnachweis Fr. 100
+- b. Verwendung nicht zugelassener Jagdhunde Fr. 100
+- c. Verstoss gegen das Fütterungsverbot von § 18 des Kantonalen Jagdgesetzes vom 1. Februar 2021[^19] Fr. 200
+- d. Verstoss gegen die kantonalrechtlichen Bestimmungen über die Verwendung von Waffen und Munition Fr. 100
+
+# Anhang 2[^20] Weitere Organe (§ 5)
+
+|  | Bundesgesetz vom 1. Juli 1966<br>über den Natur- und Heimatschutz | Bundesgesetz vom 4. Oktober 1991<br>über den Wald | Bundesgesetz vom 20. Juni 1986<br>über die Jagd und den Schutz wild-<br>lebender Säugetiere und Vögel | Bundesgesetz vom 21. Juni 1991<br>über die Fischerei | Gesetz über die Fischerei<br>vom 5. Dezember 1976 | Gesetz über das Meldewesen und<br>die Einwohnerregister vom 11. Mai 2015 | Hundegesetz vom 14. April 2008,<br>§ 11 Abs. 1 lit. e | Verordnung zum Gastgewerbegesetz<br>vom 16. Juli 1997 | Kantonale Jagdverordnung<br>vom 5. Oktober 2022 |
+|---|---|---|---|---|---|---|---|---|---|
+| Jagdliche Revieraufsicht | X | X | X |  |  |  | X |  | X |
+| Naturschutz- und Reservats-<br>aufsicht (Rangerinnen und<br>Ranger) | X | X | X | X | X |  | X |  | X |
+| Staats- und Revierförsterin-<br>nen und -förster |  | X |  |  |  |  |  |  |  |
+| Wildhüterinnen und -hüter | X | X | X | X | X |  | X |  | X |
+| Fischereiaufseherinnen und<br>-aufseher | X | X | X | X | X |  | X |  | X |
+| Mit der Führung des<br>Einwohner registers betraute<br>Personen der Gemeinden |  |  |  |  |  | X |  |  |  |
+| Polizeistundenkontrolleurin-<br>nen und -kontrolleure der<br>Gemeinden |  |  |  |  |  |  |  | X |  |
 
 [^1]: OS 74, 596; Begründung siehe ABl 2019-12-13.
 [^2]: Inkrafttreten: 1. Januar 2020.
@@ -166,8 +172,12 @@ Verursachen von störendem Lärm durch Bauarbeiten zwischen 19.00 und 7.00 Uhr (
 [^9]: LS 142.1.
 [^10]: LS 331.
 [^11]: LS 554.5.
-[^12]: LS 554.51.
-[^13]: LS 713.5.
-[^14]: LS 923.1.
-[^15]: LS 935.11.
-[^16]: LS 935.12.
+[^12]: Eingefügt durch RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
+[^13]: LS 554.51.
+[^14]: LS 713.5.
+[^15]: LS 923.1.
+[^16]: LS 935.11.
+[^17]: LS 935.12.
+[^18]: LS 922.11.
+[^19]: LS 922.1.
+[^20]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In Kraft seit 1. Januar 2023.
