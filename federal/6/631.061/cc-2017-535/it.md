@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordinanza del 23 agosto 2017 sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)"
 short: "OTDD"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-535-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza <br>sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini
 
-(Ordinanza sul trattamento dei dati nell’UDSC, OTDD)**[^1]**
+(Ordinanza sul trattamento dei dati nell’UDSC, OTDD)[^1]
 
-del 23 agosto 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 23 agosto 2017 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1187,21 +1187,21 @@ I collaboratori dell’Ufficio centrale di controllo dei metalli preziosi e degl
 
 Allegato 43
 
-# Sistema d’informazione relativo ai marchi d’artefice, alle patenti di fonditore, ai permessi per saggiatori del commercio e ai marchi di fusione
+# Sistema d’informazione relativo ai marchi d’artefice, alle patenti di fonditore, alle patenti di acquirente, alle autorizzazioni di esercitare la professione di saggiatore del commercio, alle autorizzazioni complementari per il commercio di metalli preziosi bancari e ai marchi di fusione
 
 ## 1. Scopo
 
 Il sistema d’informazione serve per:
 
-- 1.1 la registrazione delle patenti di fonditore e dei permessi per saggiatori del commercio rilasciati dall’Ufficio centrale di controllo dei metalli preziosi;
+- 1.1 la registrazione delle patenti di fonditore, delle patenti di acquirente, delle autorizzazioni di esercitare la professione di saggiatore del commercio e delle autorizzazioni complementari per il commercio di metalli preziosi bancari rilasciati dall’Ufficio centrale di controllo dei metalli preziosi;
 - 1.2 la registrazione dei marchi d’artefice e dei marchi di fusione rilasciati dall’Ufficio centrale di controllo dei metalli preziosi.
 
 ## 2. Contenuto
 
 Il sistema d’informazione può contenere i seguenti dati:
 
-- 2.1 dati personali delle persone fisiche e giuridiche che dispongono di marchi d’artefice, patenti di fonditore, permessi per saggiatori del commercio e marchi di fusione;
-- 2.2 marchi d’artefice e marchi di fusione;
+- 2.1 dati personali delle persone fisiche e giuridiche che dispongono di marchi d’artefice, patenti di fonditore, patenti di acquirente, autorizzazioni di esercitare la professione di saggiatore del commercio, autorizzazioni complementari per il commercio di metalli preziosi bancari e marchi di fusione;
+- 2.3 numero delle patenti di fonditore, delle patenti di acquirente, delle autorizzazioni di esercitare la professione di saggiatore del commercio e delle autorizzazioni complementari per il commercio di metalli preziosi bancari,
 - 2.3 numero delle patenti di fonditore e dei permessi per saggiatori del commercio;
 - 2.4 data della registrazione, della modifica e della cancellazione.
 
@@ -1217,8 +1217,8 @@ Il sistema d’informazione può contenere i seguenti dati:
   - b. genere di commercio;
   - c. numero di controllo;
   - d. riproduzione del marchio;
-  - e. data in cui è stata presentata la domanda per una patente di fonditore, un permesso per saggiatori del commercio, un marchio d’artefice o un marchio di fusione;
-  - f. data in cui è stata rilasciata la patente di fonditore, il permesso per saggiatori del commercio, il marchio d’artefice o il marchio di fusione;
+  - e. data in cui è stata presentata la domanda per una patente di fonditore, un’autorizzazione di esercitare la professione di saggiatore del commercio, un’autorizzazione complementare per il commercio di metalli preziosi bancari, un marchio d’artefice o un marchio di fusione;
+  - f. data in cui è stata rilasciata la patente di fonditore, l’autorizzazione di esercitare la professione di saggiatore del commercio, l’autorizzazione complementare per il commercio di metalli preziosi bancari, il marchio d’artefice o il marchio di fusione;
   - g. modifiche e cancellazioni.
 
 Allegato 44
