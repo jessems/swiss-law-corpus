@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/162"
 title: "Verordnung vom 2. März 2018 über den Bundesstab Bevölkerungsschutz (VBSTB)"
 short: "VBSTB"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/162/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-162-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/162/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-162-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Bundesstab Bevölkerungsschutz
 
 (VBSTB)
 
-vom 2. März 2018 (Stand am 1. Januar 2021)
+vom 2. März 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -107,7 +107,7 @@ In der Direktorenkonferenz sind vertreten:
 - b. die Direktorinnen und Direktoren der Bundesämter und Anstalten des Bundes nach Anhang 1;
 - c. die Chefinnen und Chefs der kantonalen Führungsorganisationen oder deren Stabschefinnen und Stabschefs;
 - d. die Generalsekretärinnen und Generalsekretäre der kantonalen Regierungskonferenzen;
-- e. die oder der Delegierte des Sicherheitsverbunds Schweiz und die oder der Beauftragte des Bundesrats für den Koordinierten Sanitätsdienst.
+- e.[^5] die oder der Delegierte des Sicherheitsverbunds Schweiz.
 
 <sup>2</sup>
 
@@ -179,7 +179,7 @@ Die beteiligten Bundesstellen und Kantone informieren das Einsatz- und Supportel
 
 <sup>3</sup> Sie ist die Kontaktstelle des BSTB im Bereich der Vorsorge.
 
-###### Art. 12 und 13[^5]
+###### Art. 12 und 13[^6]
 
 ###### Art. 14 Information und Infoline
 
@@ -221,18 +221,18 @@ Ständige Mitglieder des BSTB sind:
   aus dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport:
   - 5.1 BABS,
   - 5.2 Kommando Operationen der Armee,
-  - 5.3 Koordinierter Sanitätsdienst,
+  - 5.3 …
   - 5.4 Nachrichtendienst des Bundes,
   - 5.5 Bundesamt für Landestopografie;
 - 6.
   aus dem Eidgenössischen Finanzdepartement:
   - 6.1 Eidgenössische Zollverwaltung,
-  - 6.2 ...
+  - 6.2 …
 - 7.
   aus dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung:
   - 7.1 Bundesamt für Landwirtschaft,
   - 7.2 Bundesamt für wirtschaftliche Landesversorgung,
-  - 7.3 Bundesamt für Zivildienst[^6];
+  - 7.3 Bundesamt für Zivildienst[^7];
 - 8.
   aus dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation:
   - 8.1 Bundesamt für Verkehr,
@@ -269,19 +269,20 @@ Anhang 3
 
 I
 
-Die ABCN-Einsatzverordnung vom 20. Oktober 2010[^7] wird aufgehoben.
+Die ABCN-Einsatzverordnung vom 20. Oktober 2010[^8] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^8]
+…[^9]
 
 [^1]: SR 520.1
 [^2]: SR 814.50
 [^3]: SR 818.101
 [^4]: Fassung gemäss Anhang 3 Ziff. II 5 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^5]: Aufgehoben durch Anhang 3 Ziff. II 5 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5087).
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst.
-[^7]: [AS 2010 5395, 2015 195 Anhang Ziff. 3, 2017 4261 Anhang 11 Ziff. 3]
-[^8]: Die Änderungen können unter AS 2018 1093 konsultiert werden.
+[^5]: Fassung gemäss Ziff. II 1 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^6]: Aufgehoben durch Anhang 3 Ziff. II 5 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5087).
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst.
+[^8]: [AS 2010 5395, 2015 195 Anhang Ziff. 3, 2017 4261 Anhang 11 Ziff. 3]
+[^9]: Die Änderungen können unter AS 2018 1093 konsultiert werden.
