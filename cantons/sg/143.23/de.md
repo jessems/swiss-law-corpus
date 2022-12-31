@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2022"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2023"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211782/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2022
-vom 7. Dezember 2021 (Stand 1. Januar 2022)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2023
+vom 20. Dezember 2022 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,16 +25,16 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2022 nach den Ansätzen gemäss Anhang zu diesem Erlass.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2023 nach den Ansätzen gemäss Anhang zu diesem Erlass.
 1
 
 1
 2
 
 sGS 143.1.
-In Vollzug ab 1. Januar 2022.
+In Vollzug ab 1. Januar 2023.
 
-nGS 2021-094
+nGS 2022-076
 
 143.23
 
@@ -46,16 +46,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2021-094
+2022-076
 
 Erlassdatum Vollzugsbeginn
-07.12.2021
-01.01.2022
+20.12.2022
+01.01.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-07.12.2021
-01.01.2022
+20.12.2022
+01.01.2023
 Erlass
 
 2
@@ -64,14 +64,14 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2021-094
+2022-076
 
 143.23
 Anhang
 
-Lohntabelle für das Jahr 20221
+Lohntabelle für das Jahr 20231
 nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung der Verordnung über
-die Bemessung des Lohns des Staatspersonals im Jahr 2022.
+die Bemessung des Lohns des Staatspersonals im Jahr 2023.
 Ansätze der Lohnklassen
 Klasse
 
@@ -83,81 +83,81 @@ Jahreslohn mit
 13. Monatslohn bis
 Fr.
 
-32'801.60
-35'202.70
-37'607.70
-39'949.00
-42'291.60
-44'916.30
-47'548.80
-50'182.60
-52'812.50
-55'781.70
-59'042.10
-62'015.20
-64'931.10
-67'294.50
-70'231.20
-73'162.70
-76'675.30
-80'477.80
-84'295.90
-88'104.90
-92'203.80
-96'309.20
-100'708.40
-105'099.80
-109'497.70
-114'474.10
-119'754.70
-125'325.20
-130'884.00
-136'747.00
-142'610.00
-186'214.60
-197'026.70
-207'842.70
-218'654.80
-229'460.40
-240'279.00
+33'294.30
+35'731.80
+38'173.20
+40'549.60
+42'927.30
+45'591.00
+48'263.80
+50'936.60
+53'605.50
+56'620.20
+59'928.70
+62'947.30
+65'906.10
+68'304.60
+71'285.50
+74'261.20
+77'827.10
+81'686.80
+85'562.10
+89'428.30
+93'588.30
+97'754.80
+102'220.30
+106'678.00
+111'140.90
+116'192.70
+121'552.60
+127'206.30
+132'848.30
+138'799.70
+144'749.80
+189'009.60
+199'982.90
+210'961.40
+221'936.00
+232'904.10
+243'883.90
 
-40'340.30
-43'296.50
-46'254.00
-49'136.10
-52'018.20
-55'246.10
-58'487.00
-61'724.00
-64'951.90
-68'611.40
-72'619.30
-76'280.10
-79'866.80
-82'771.00
-86'381.10
-89'986.00
-94'312.40
-98'987.20
-103'682.80
-108'369.30
-113'409.40
-118'457.30
-123'866.60
-129'269.40
-134'680.00
-140'803.00
-147'293.90
-154'150.10
-160'988.10
-168'196.60
-175'406.40
-186'214.60
-197'026.70
-207'842.70
-218'654.80
-229'460.40
-240'279.00
+40'946.10
+43'947.80
+46'949.50
+49'874.50
+52'799.50
+56'075.50
+59'365.80
+62'650.90
+65'926.90
+69'642.30
+73'710.00
+77'425.40
+81'065.40
+84'013.80
+87'678.50
+91'336.70
+95'728.10
+100'473.10
+105'238.90
+109'995.60
+115'112.40
+120'235.70
+125'725.60
+131'210.30
+136'701.50
+142'916.80
+149'503.90
+156'464.10
+163'404.80
+170'721.20
+178'038.90
+189'009.60
+199'982.90
+210'961.40
+221'936.00
+232'904.10
+243'883.90
 
 1
 2
@@ -238,5 +238,5 @@ Fr.
 1
 2
 
-Ansätze gegenüber 2021 unverändert.
+Ansätze gegenüber 2022 verändert.
 sGS 143.1.
