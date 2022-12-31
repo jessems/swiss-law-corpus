@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/194084/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7587"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 V D/1/1
 Gesetz über die Kantonale Sachversicherung Glarus
 (Sachversicherungsgesetz, SachVG)
-Vom 2. Mai 2010 (Stand 1. September 2014)
+Vom 2. Mai 2010 (Stand 1. Januar 2023)
 
 Die Landsgemeinde,
 gestützt auf Artikel 48 der Kantonsverfassung1),
@@ -23,13 +23,15 @@ Art. 1
 
 Rechtsform und Sitz
 
-Die Kantonale Sachversicherung Glarus (Glarnersach) ist eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Glarus; sie ist dem
-zuständigen Departement administrativ zugewiesen.
 1
 
+Die Kantonale Sachversicherung Glarus (Glarnersach) ist eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Glarus; sie ist dem
+zuständigen Departement administrativ zugewiesen.
 Art. 2
 
 Aufgaben
+
+1
 
 Die Glarnersach hat folgende Aufgaben:
 a.
@@ -51,18 +53,16 @@ Risikopolitik.
 3
 Die Glarnersach haftet für ihre Verbindlichkeiten ausschliesslich mit ihrem
 Vermögen.
-1
-
 Art. 3
 
 Beteiligungen und Zusammenarbeit
+
+1
 
 Die Glarnersach kann im Rahmen ihrer Aufgaben alle Geschäfte tätigen,
 die ihrer Entwicklung dienen. Insbesondere kann sie Verbindungen mit
 anderen Institutionen eingehen, Rückversicherungsverträge abschliessen
 und sich an Schadenpools beteiligen.
-1
-
 1)
 
 GS I A/1/1
@@ -75,6 +75,8 @@ V D/1/1
 2. Organisation
 2.1. Organe
 Art. 4
+1
+
 Die Organe der Glarnersach sind:
 a.
 der Verwaltungsrat;
@@ -82,12 +84,13 @@ b.
 die Geschäftsleitung;
 c.
 die Revisionsstelle.
-1
 
 2.2. Verwaltungsrat
 Art. 5
 
 Zusammensetzung und Wahl
+
+1
 
 Der Verwaltungsrat besteht aus einem Präsidenten oder einer Präsidentin
 sowie vier bis sechs Mitgliedern. Die Wahl erfolgt jeweils für ein Jahr. Die
@@ -99,20 +102,19 @@ Gründen abberufen.
 Im Verwaltungsrat ist der Regierungsrat von Amtes wegen vertreten durch
 den Vorsteher oder die Vorsteherin des zuständigen Departements. Die Vertretung des Regierungsrates und allfällige Verwaltungsratsmitglieder aus
 dem Landrat dürfen im Verwaltungsrat zusammen nicht in der Überzahl sein.
-1
-
 Art. 6
 
 Wahlvoraussetzungen
+
+1
 
 Wählbar in den Verwaltungsrat sind Personen, die Gewähr für eine
 einwandfreie Geschäftstätigkeit bieten und einen guten Ruf geniessen.
 2
 Die Mehrheit des Verwaltungsrats verfügt insbesondere über ausgewiesene Kenntnisse in Unternehmensführung oder in den Bereichen Versicherung,
 Bau, Brandschutz bzw. Feuerwehr, Finanzen oder Recht.
-1
-
 Art. 7
+1
 
 Konstituierung und Bildung von Ausschüssen
 
@@ -124,7 +126,6 @@ dessen einzelnen Mitgliedern oder Dritten die Vorbereitung bzw. die Ausführung 
 3
 Die Wahl der Vorsitzenden der Ausschüsse und der Mitglieder erfolgt
 durch den Verwaltungsrat.
-1
 
 2
 
@@ -132,6 +133,8 @@ V D/1/1
 Art. 8
 
 Befugnisse
+
+1
 
 Dem Verwaltungsrat obliegen die oberste Leitung der Glarnersach und die
 Überwachung der Geschäftsführung.
@@ -169,15 +172,15 @@ l.
 Abschluss von Verträgen von strategischer Bedeutung, unter Vorbehalt der Genehmigung durch den Regierungsrat.
 3
 Ihm fallen überdies alle Aufgaben bzw. Entscheide zu, die gemäss den gesetzlichen Bestimmungen nicht einem anderen Organ der Glarnersach übertragen sind.
-1
 
 2.3. Geschäftsleitung
 Art. 9
 
 Aufgabe
 
-Die Geschäftsleitung besorgt nach Massgabe des Geschäfts- und Organisationsreglements die gesamte Geschäftsführung.
 1
+
+Die Geschäftsleitung besorgt nach Massgabe des Geschäfts- und Organisationsreglements die gesamte Geschäftsführung.
 
 3
 
@@ -185,6 +188,8 @@ V D/1/1
 Art. 10
 
 Unvereinbarkeit
+
+1
 
 Die Mitglieder des Verwaltungsrats dürfen nicht als Angestellte, Beauftragte oder Organe eines die Glarnersach in ihrem Kerngeschäft und in ihrem
 Hauptgeschäftskreis konkurrenzierenden Unternehmens tätig sein.
@@ -196,27 +201,39 @@ Bei Interessenkonflikten haben die Mitglieder der Leitungsorgane in den
 Ausstand zu treten.
 4
 Der Verwandtenausschluss im Verwaltungsrat richtet sich nach Artikel 76 Absatz 1 der Kantonsverfassung2).
+
+2.4. Rechnungslegung und Revision *
+Art. 11
 1
 
-2.4. Revision
-Art. 11
 Die Glarnersach stellt im Geschäftsbericht ihre Vermögens-, Finanz- und
 Ertragslage getrennt nach den Aufgabenbereichen gemäss Artikel 2 Absatz 1 dar.
+1a
+Die Rechnungslegung erfolgt nach anerkannten Standards und Regeln.
+Die Bestimmungen des Finanzhaushaltsrechts sind nicht anwendbar. *
 2
 Der Regierungsrat beauftragt auf Vorschlag des Verwaltungsrats jeweils für
 ein Jahr eine befähigte externe Revisionsstelle mit der Prüfung, ob die Geschäftstätigkeit (Buchführung, Geschäftsbericht usw.) den gesetzlichen Vorgaben, den anerkannten Standards sowie den versicherungstechnischen
 Grundsätzen entspricht. Die Revisionsstelle erstattet Bericht an den Verwaltungsrat zuhanden des Regierungsrates.
-1
 
 3. Haftung und Personelles
 Art. 12
 
 Haftung
 
-Die Haftung der Mitglieder der Organe der Glarnersach sowie aller weiterer
-Angestellten richtet sich nach dem Staatshaftungsgesetz 3).
 1
 
+Die Haftung der Mitglieder der Organe der Glarnersach sowie aller weiterer
+Angestellten richtet sich nach dem Staatshaftungsgesetz 3).
+Art. 13
+
+Personal
+
+1
+
+Das Personal der Glarnersach wird öffentlich-rechtlich nach den Bestimmungen des kantonalen Personalrechts angestellt.
+2
+Der Verwaltungsrat kann für Mitarbeitende des Aussendienstes privatrechtliche Anstellungsverhältnisse beschliessen.
 1)
 2)
 3)
@@ -228,16 +245,9 @@ GS I A/1/1
 GS II F/2
 
 V D/1/1
-Art. 13
-
-Personal
-
-Das Personal der Glarnersach wird öffentlich-rechtlich nach den Bestimmungen des kantonalen Personalrechts angestellt.
-2
-Der Verwaltungsrat kann für Mitarbeitende des Aussendienstes privatrechtliche Anstellungsverhältnisse beschliessen.
 3
-Es gelten im Übrigen die Bestimmungen des Personalgesetzes 1).
-1
+
+Es gelten im Übrigen die Bestimmungen des Personalgesetzes 4).
 
 4. Aufsicht
 Art. 14
@@ -275,22 +285,17 @@ Art. 16
 
 Gemeinden
 
+1
+
 Die Gemeinden haben der Glarnersach sämtliche für die Ausübung derer
 Tätigkeit im Bereich der obligatorischen Versicherung und dem Kulturschadenfonds erforderlichen Auskünfte zu erteilen.
 2
 Sie stellen die erteilten Baubewilligungen der Glarnersach zu.
-1
-
-1)
-
-GS II A/6/1
-
-5
-
-V D/1/1
 Art. 17
 
 Kanton
+
+1
 
 Die Auskunftspflicht der kantonalen Verwaltungsstellen und Behörden entspricht derjenigen der Gemeinden, insbesondere haben Kantonspolizei,
 Staatsanwaltschaft und Gerichte im Rahmen der prozessrechtlichen Bestimmungen die erforderlichen Auskünfte zu erteilen und der Glarnersach die
@@ -299,7 +304,20 @@ entsprechenden Unterlagen zur Verfügung zu stellen, soweit das zur Erledigung v
 Die gegenseitige Abgeltung von Leistungen zwischen der Glarnersach und
 anderen Verwaltungsstellen bestimmt der Regierungsrat nach Rücksprache
 mit dem Verwaltungsrat.
+4)
+
+GS II A/6/1
+
+5
+
+V D/1/1
+Art. 17a * Datenbearbeitung
 1
+
+Die Glarnersach ist befugt, die zur Erfüllung ihrer Aufgaben geeigneten und
+erforderlichen Personendaten, einschliesslich besonders schützenswerter
+Personendaten, zu bearbeiten und Profiling zu betreiben. Sie darf Personendaten, einschliesslich besonders schützenswerter Personendaten, an Dritte
+bekanntgeben, sofern dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
 6. Gebäudeversicherung im Monopol
 6.1. Umfang
@@ -307,25 +325,27 @@ Art. 18
 
 Obligatorium
 
+1
+
 Alle Gebäude im Kanton Glarus sind gegen Feuer- und Elementarschaden
 zu versichern.
 2
 Die Kontrolle des Obligatoriums obliegt der Glarnersach.
-1
-
 Art. 19
 
 Monopol
+
+1
 
 Die obligatorische Versicherung von Gebäuden gegen Feuer- und Elementarschäden muss bei der Glarnersach erfolgen; für die gleichen Gefahren
 dürfen anderweitig keine Versicherungsverträge abgeschlossen werden.
 2
 Nicht vom Versicherungsmonopol der Glarnersach erfasst werden Industrie- und Hotelbauten.
-1
-
 Art. 20
 
 Gebäude
+
+1
 
 Als Gebäude gilt jedes Bauwerk, das Raum schafft, überdacht ist, betreten
 werden kann sowie zum Schutz von Menschen, Tieren oder Sachen dient.
@@ -341,20 +361,18 @@ Stollen, Kavernen, Tunnels;
 d.
 nicht umfassend genutzte landwirtschaftliche Ställe und Scheunen
 auf Meldung des Eigentümers.
-1
-
-6
-
-V D/1/1
 Art. 21
+1
 
 Industrie- und Hotelbauten
 
 Als industrielle Bauten gelten alle betriebsnotwendigen Gebäude von
 Betrieben, die gemäss eidgenössischem Arbeitsgesetz aufgrund einer Verfügung des Staatssekretariats für Wirtschaft den Sondervorschriften für industrielle Betriebe unterstellt sind.
-2
+6
+
+V D/1/1
 Als Hotelbauten gelten Beherbergungsbetriebe mit mehr als 30 Gästebetten.
-1
+2
 
 Art. 22
 
@@ -368,10 +386,10 @@ Art. 23
 
 Beginn der Versicherungsdeckung
 
-Die Versicherungsdeckung beginnt, sobald der Antrag für die Bauzeitversicherung oder die Schätzungsanmeldung der Glarnersach überbracht oder
-der Post übergeben worden ist.
 1
 
+Die Versicherungsdeckung beginnt, sobald der Antrag für die Bauzeitversicherung oder die Schätzungsanmeldung der Glarnersach überbracht oder
+der Post übergeben worden ist.
 Art. 24
 
 Ende von Versicherungspflicht und Versicherungsdeckung
@@ -387,6 +405,8 @@ Art. 25
 
 Ausschluss von der Versicherung
 
+1
+
 Gebäude, die namentlich infolge Standort, Konstruktion, Zustand oder Benützung einer erhöhten Schadengefahr ausgesetzt sind, die durch zumutbare Abwehrmassnahmen nicht gemildert worden sind, können von der Versicherung ganz oder teilweise ausgeschlossen werden.
 2
 Vor dem Ausschluss muss der Versicherte erfolglos gemahnt worden sein,
@@ -398,15 +418,13 @@ getroffen worden sind.
 Der Ausschluss und die Wiederaufnahme in die Versicherung sind neben
 dem Eigentümer auch den Grundpfandgläubigern, dem Grundbuchamt und
 der entsprechenden Gemeinde mitzuteilen.
-1
 
-7
-
-V D/1/1
 6.2. Versicherte Gefahren
 Art. 26
 
 Feuerversicherung
+
+1
 
 Die Gebäude sind versichert gegen Schäden, die plötzlich und unfallmässig entstehen durch:
 a.
@@ -418,14 +436,18 @@ Explosion.
 2
 Nicht zu vergüten sind Schäden, die durch normale Abnützung oder durch
 ordentlichen Gebrauch der versicherten Sache entstanden sind.
-3
+7
+
+V D/1/1
 Schäden an Gebäuden, die durch herabstürzende Luft- und Raumfahrzeuge oder Teile davon verursacht worden sind, hat die Gebäudeversicherung
 zu vergüten, soweit nicht Dritte hiefür ersatzpflichtig sind.
-1
+3
 
 Art. 27
 
 Elementarschäden
+
+1
 
 Die Gebäude sind des Weiteren versichert gegen Schäden, die plötzlich
 und unfallmässig entstehen durch:
@@ -458,9 +480,8 @@ f.
 Grundwasser;
 g.
 schlechten Baugrund oder künstlich vorgenommene Bodenveränderungen.
-1
-
 Art. 28
+1
 
 Ausgeschlossene Gefahren
 
@@ -472,11 +493,7 @@ b.
 Kontamination ausserhalb der Schadenstätte;
 c.
 Meteoriten, Erdbeben;
-1
-
-8
-
-V D/1/1
+d.
 Kriegsereignisse, innere Unruhen, Anwendung von militärischer
 oder polizeilicher Gewalt;
 e.
@@ -485,20 +502,22 @@ f.
 Einsätze und Übungen von Militär, Polizei oder Zivilschutz.
 2
 Der Regierungsrat kann die Gebäudeversicherung ermächtigen, ausgeschlossene Gefahren ganz oder teilweise in die Versicherungsdeckung einzubeziehen.
-d.
 
+8
+
+V D/1/1
 6.3. Versicherungswerte
 Art. 29
 
 Neuwertversicherung
 
+1
+
 Die Gebäude sind grundsätzlich zum Neuwert versichert.
+2
 Als Neuwert gilt die Kostensumme, die für die Erstellung des versicherten
 Gebäudes in gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich
 ist.
-1
-2
-
 Art. 30
 
 Zeitwertversicherung
@@ -513,22 +532,25 @@ Art. 31
 
 Steigende Bauzeitversicherung
 
-Befindet sich ein Gebäude im Bau oder sind wertvermehrende Änderungen
-an einem bestehenden Gebäude im Gang, gilt der dem Baufortschritt entsprechende Wert als Versicherungswert.
 1
 
+Befindet sich ein Gebäude im Bau oder sind wertvermehrende Änderungen
+an einem bestehenden Gebäude im Gang, gilt der dem Baufortschritt entsprechende Wert als Versicherungswert.
 Art. 32
 
 Versicherungswert nach Ermessen
 
+1
+
 In ausserordentlichen Fällen, insbesondere bei unersetzbaren historischen
 Bauten, kann der Versicherungswert unter Berücksichtigung von Erfahrungswerten nach Ermessen festgelegt werden.
-1
 
 6.4. Versicherungsaufnahme
 Art. 33
 
 Schätzungen
+
+1
 
 Schätzungen des Versicherungswertes von Gebäuden finden statt:
 a.
@@ -539,30 +561,28 @@ c.
 auf begründetes Gesuch des Eigentümers;
 d.
 auf Anordnung der Gebäudeversicherung.
-1
-
-9
-
-V D/1/1
+2
 Gebäudeschätzungen sind grundsätzlich kostenlos; der Eigentümer trägt
 die Kosten für von ihm verlangte Schätzungen.
-2
-
 Art. 34
 
 Pflichten des Eigentümers
+
+1
 
 Der Eigentümer ist dafür verantwortlich, dass die Schätzungsorgane das
 Gebäude ungehindert betreten können.
 2
 Er ist berechtigt und, sofern es die Schätzungsorgane verlangen, verpflichtet, der Schätzung beizuwohnen und alle Auskünfte zu erteilen sowie alle
 Unterlagen vorzuweisen, die für die Schätzung von Bedeutung sind.
-3
+9
+
+V D/1/1
 Erhöhungen der Gefahren durch Nutzungsänderungen oder andere Umstände bzw. ungenügende Versicherungsdeckung sind vom Eigentümer unverzüglich der Glarnersach zu melden.
 4
 Zur Verhütung von Schäden hat der Eigentümer alles Zumutbare vorzukehren, insbesondere hat er das Gebäude ordnungsgemäss zu unterhalten und
 die geltenden Sicherheitsvorschriften zu beachten.
-1
+3
 
 Art. 35
 
@@ -578,14 +598,17 @@ Art. 36
 
 Versicherungsbestätigung
 
+1
+
 Die Gebäudeversicherung hat dem Versicherungsnehmer eine Versicherungsbestätigung (Police) auszuhändigen, die insbesondere Aufschluss
 gibt über Versicherungssumme, Kubatur, Altersentwertung, Prämiensatz, allfällige Ausschlüsse.
-1
 
 6.5. Versicherungsprämien
 Art. 37
 
 Prämienhöhe
+
+1
 
 Die Prämien sind so festzulegen, dass sie unter Berücksichtigung von Risiko und Solidarität gesamthaft ausreichen, um
 a.
@@ -597,12 +620,8 @@ die gesetzlich vorgesehenen Beiträge für den Kulturschadenfonds
 zu leisten;
 d.
 die übrigen betriebsnotwendigen Kosten sowie Ausgaben zu decken.
-1
-
-10
-
-V D/1/1
 Art. 38
+1
 
 Prämienzahlung
 
@@ -616,19 +635,20 @@ nur für diese Zeit geschuldet.
 Im Schadenfall ist die Prämie für das laufende Jahr voll geschuldet; es besteht kein Anspruch auf Rückerstattung.
 4
 Bei teilweisem Ausschluss aus der Versicherung erfolgt keine Prämienreduktion.
-1
+10
 
+V D/1/1
 Art. 39
 
 Prämienschuldner
+
+1
 
 Die Prämie hat zu leisten, wer im Zeitpunkt der Rechnungsstellung im
 Grundbuch als Eigentümer des Gebäudes eingetragen ist; für ausstehende
 Prämien haftet der Erwerber eines Gebäudes mit dem bisherigen Eigentümer solidarisch.
 2
 Gehört das Gebäude mehreren Personen, haften sie solidarisch.
-1
-
 Art. 40
 
 Vollstreckung
@@ -644,33 +664,28 @@ Art. 41
 
 Verjährung der Prämien
 
+1
+
 Der Gebäudeversicherung entgangene oder von ihr zu Unrecht bezogene
 Prämien können höchstens für das laufende und die vorangegangenen fünf
 Jahre nach- oder zurückgefordert werden.
-1
-
 Art. 42
 
 Prämienrückerstattung
 
+1
+
 Bei gutem Geschäftsgang können Prämienrückerstattungen erfolgen; diese
 werden in der Regel mit der Prämie für das Folgejahr verrechnet.
-1
 
 6.6. Verfahren im Schadenfall
 Art. 43
-1
-
-1)
 
 Anzeigepflicht und Säumnisfolge
 
+1
+
 Ein Schaden ist der Glarnersach unverzüglich zu melden.
-GS III B/1/1
-
-11
-
-V D/1/1
 Die Glarnersach ist zur Ablehnung des Schadens berechtigt, wenn
 a.
 die Meldung so spät eingereicht wird, dass Schadenursache oder
@@ -686,22 +701,32 @@ Art. 44
 
 Pflicht zur Schadenabwehr und Schadenminderung
 
-Im Schadenfall sind die Eigentümer und die Benützer eines Gebäudes oder
-Grundstücks verpflichtet, alle zumutbaren Vorkehrungen zur Schadenabwehr und Schadenminderung zu treffen.
 1
 
+Im Schadenfall sind die Eigentümer und die Benützer eines Gebäudes oder
+Grundstücks verpflichtet, alle zumutbaren Vorkehrungen zur Schadenabwehr und Schadenminderung zu treffen.
+1)
+
+GS III B/1/1
+
+11
+
+V D/1/1
 Art. 45
 
 Schadenermittlung
 
+1
+
 Die Glarnersach ermittelt den Schaden auf ihre Kosten.
 Ohne ihre Zustimmung dürfen am Gebäude oder am Grundstück keine Veränderungen vorgenommen werden. Ausgenommen sind Vorkehrungen gemäss Artikel 44 oder solche, die aus polizeilichen Gründen geboten sind.
-1
 2
 
 Art. 46
 
 Schadensumme
+
+1
 
 Ist ein Gebäude vollständig zerstört, entspricht die zu entschädigende
 Schadensumme dem zum Zeitpunkt des Schadeneintrittes indexierten Neuwert.
@@ -721,12 +746,8 @@ Die Frist zur Wiederherstellung des Gebäudes beträgt drei Jahre. Sie kann
 in besonderen Fällen um höchstens zwei Jahre verlängert werden. Während
 öffentlich-rechtlicher oder privatrechtlicher Streitigkeiten betreffend das
 Baugesuch steht diese Frist still.
-1
-
-12
-
-V D/1/1
 Art. 47
+1
 
 Nebenleistungen
 
@@ -742,19 +763,23 @@ Sachen am oder im Gebäude bewegt, verändert oder geschützt
 werden müssen;
 d.
 für die Schutt- und Geröllräumung in der unmittelbaren Gebäudeumgebung mit Ausnahme von landwirtschaftlich genutzten Flächen.
-1
 
+12
+
+V D/1/1
 Art. 48
 
 Unterversicherung
 
-Übersteigt die Höhe des Schadens den Versicherungswert, ist der Schaden
-in dem Verhältnis zu ersetzen, in dem der Versicherungswert zur Schaden höhe steht, sofern nicht etwas anderes vereinbart ist.
 1
 
+Übersteigt die Höhe des Schadens den Versicherungswert, ist der Schaden
+in dem Verhältnis zu ersetzen, in dem der Versicherungswert zur Schaden höhe steht, sofern nicht etwas anderes vereinbart ist.
 Art. 49
 
 Kürzung und Verwirkung der zu entschädigenden Schadensumme
+
+1
 
 Die Schadenleistung kann im Verhältnis des Verschuldensgrades gekürzt
 werden, wenn der Eigentümer
@@ -771,42 +796,40 @@ die Meldung von Gefahrenerhöhungen unterlassen hat.
 2
 Hat der Eigentümer den Schaden vorsätzlich und schuldhaft herbeigeführt
 oder dabei mitgewirkt, wird keine Schadenleistung ausgerichtet.
-1
-
 Art. 50
 
 Auszahlung
+
+1
 
 Bei Wiederherstellung wird die Entschädigung ausbezahlt, wenn der Schaden behoben ist. Bei grossen Schäden können nach Baufortschritt Teilzahlungen geleistet werden.
 2
 Bei Nichtwiederherstellung wird die Entschädigung ausbezahlt, wenn der
 Schadenplatz aufgeräumt worden ist.
-1
-
-13
-
-V D/1/1
+3
 50 000 Franken übersteigende Versicherungsleistungen werden vom Tag
 des Schadenereignisses bis zur Auszahlung, längstens für drei Jahre, zum
 hypothekarischen Referenzzinssatz des Eidgenössischen Volkswirtschaftsdepartements ohne Zinseszins verzinst; Nebenleistungen werden nicht verzinst.
-3
-
 Art. 51
 
 Selbstbehalt
 
-Der Verwaltungsrat bestimmt in den Vollzugsvorschriften den Selbstbehalt.
-Der Selbstbehalt ist massvoll festzulegen und hat sich im branchenübli chen Rahmen zu halten.
 1
-2
 
+Der Verwaltungsrat bestimmt in den Vollzugsvorschriften den Selbstbehalt.
+2
+Der Selbstbehalt ist massvoll festzulegen und hat sich im branchenüblichen Rahmen zu halten.
 Art. 52
 
 Sicherung der Grundpfandgläubiger
 
+1
+
 Bestehen auf dem Schadenobjekt Grundpfandrechte, darf die Entschädigung nur mit Zustimmung aller Grundpfandgläubiger an den Eigentümer
 ausbezahlt werden (Art. 822 ZGB).
-2
+13
+
+V D/1/1
 Wird die Zustimmung verweigert, darf die Entschädigung dem Eigentümer
 erst ausbezahlt werden, wenn das Schadenobjekt wiederhergestellt ist. Vorbehalten bleibt Artikel 822 Absatz 2 ZGB.
 3
@@ -817,7 +840,7 @@ zur Rückzahlung der Grundpfandschulden, längstens jedoch während zweier Jahre
 bleibt.
 5
 Der Eigentümer ist der Glarnersach für diese Leistungen rückerstattungspflichtig.
-1
+2
 
 Art. 53
 
@@ -835,19 +858,17 @@ Art. 54
 
 Haftungsbeschränkung bei Grossereignissen
 
-Die Summe aller Versicherungsleistungen aus einem einzigen versicherten
-Feuer- oder Elementarereignis, die nicht durch eine Rückversicherung gedeckt ist, kann vom Landrat auf Antrag des Regierungsrates auf einen bestimmten Prozentsatz der bestehenden Reserven beschränkt werden.
 1
 
-14
-
-V D/1/1
+Die Summe aller Versicherungsleistungen aus einem einzigen versicherten
+Feuer- oder Elementarereignis, die nicht durch eine Rückversicherung gedeckt ist, kann vom Landrat auf Antrag des Regierungsrates auf einen bestimmten Prozentsatz der bestehenden Reserven beschränkt werden.
+2
 Wird diese Limite überschritten, werden die auf die einzelnen Objekte ent fallenden Entschädigungen anteilsmässig gekürzt; bis zur Festsetzung der
 Versicherungsleistung aus dem gleichen Ereignis ist die Auszahlung zu sistieren oder auf Teilzahlungen zu beschränken.
-2
 
 7. Versicherung im Wettbewerb
 Art. 55
+1
 
 Umfang
 
@@ -855,21 +876,26 @@ Die Glarnersach versichert im Wettbewerb mit den privaten Versicherungsgesellsch
 sowie weitere Gefahren.
 2
 Der Verwaltungsrat kann die Glarnersach ermächtigen, weitere Versicherungen anzubieten, sofern diese mit den in Absatz 1 versicherten Sachen in Zusammenhang stehen.
-3
+
+14
+
+V D/1/1
 Er legt die allgemeinen Versicherungsbedingungen fest, wobei er diesbezüglich die zwingenden Bestimmungen der Bundesgesetzgebung zum Versicherungsvertrag berücksichtigt.
-1
+3
 
 Art. 56
 
 Geschäftskreis
 
-Der Geschäftskreis erstreckt sich schwergewichtig auf den Kanton. Die
-Glarnersach kann in den angrenzenden Wirtschaftsräumen und in besonderen Fällen auch in der übrigen Schweiz ihre Dienstleistungen anbieten, so fern ihr daraus keine ausserordentlichen Risiken erwachsen.
 1
 
+Der Geschäftskreis erstreckt sich schwergewichtig auf den Kanton. Die
+Glarnersach kann in den angrenzenden Wirtschaftsräumen und in besonderen Fällen auch in der übrigen Schweiz ihre Dienstleistungen anbieten, so fern ihr daraus keine ausserordentlichen Risiken erwachsen.
 Art. 57
 
 Versicherungsantrag
+
+1
 
 Wer bei der Glarnersach eine Versicherung im Wettbewerb abschliessen
 will, hat einen schriftlichen Antrag einzureichen.
@@ -879,49 +905,52 @@ des Antrages zu übergeben.
 3
 Die Glarnersach ist berechtigt, einen Versicherungsantrag innert 14 Tagen
 abzulehnen oder den Beginn der Versicherung von der Erfüllung von Bedingungen abhängig zu machen.
-1
-
 Art. 58
 
 Versicherungsbestätigung
 
-Die Glarnersach hat dem Versicherungsnehmer eine Versicherungsbestätigung (Police) auszuhändigen, in der die Rechte und Pflichten der Parteien
-festgehalten sind.
 1
 
-15
-
-V D/1/1
+Die Glarnersach hat dem Versicherungsnehmer eine Versicherungsbestätigung (Police) auszuhändigen, in der die Rechte und Pflichten der Parteien
+festgehalten sind.
 Art. 59
 
 Ergänzendes Recht
 
+1
+
 Im Übrigen gelten für die Versicherung im Wettbewerb ergänzend und
 sinngemäss die materiellen Bestimmungen der Bundesgesetzgebung über
 den Versicherungsvertrag.
-1
-
 Art. 60
 
 Steuerpflicht
 
-Im Rahmen der Versicherung im Wettbewerb ist die Glarnersach steuer pflichtig.
 1
+
+Im Rahmen der Versicherung im Wettbewerb ist die Glarnersach steuerpflichtig.
 
 8. Kulturschadenfonds
 Art. 61
 
 Zweck
 
+1
+
 Der Kulturschadenfonds richtet Beiträge an die Behebung von Elementarschäden an Kulturland aus, sofern diese Elementarschäden üblicherweise
 nicht versichert werden.
-2
+
+15
+
+V D/1/1
 Der Kulturschadenfonds ist Verbindungs- und Abwicklungsstelle für Gesuche an den Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden.
-1
+2
 
 Art. 62
 
 Gegenstand
+
+1
 
 Die Beiträge werden ausgerichtet für Schäden, die durch Sturmwind,
 Hochwasser, Überschwemmung, Lawine, Schneedruck, Schneerutsch,
@@ -933,11 +962,11 @@ landwirtschaftlichen Kulturen, Wegen und Strassen.
 2
 Juristische Personen, insbesondere Bund, Kantone und Gemeinden sind
 von Beitragsleistungen ausgeschlossen, vorbehalten sind natürliche Personen, denen das Land verpachtet wurde.
-1
-
 Art. 63
 
 Ausschlüsse
+
+1
 
 Nicht berücksichtigt werden Schäden:
 a.
@@ -951,11 +980,7 @@ die nicht auf die Einwirkung von aussergewöhnlicher Heftigkeit
 oder die auf fortgesetztes Einwirken zurückzuführen sind;
 c.
 bei denen damit zu rechnen ist, dass sie sich in kurzen Zeitabständen wiederholen;
-1
-
-16
-
-V D/1/1
+d.
 die als Folge künstlicher Erdbewegungen, mangelhafter Anlagen
 oder anderer direkter oder indirekter menschlicher Einwirkung entstanden sind;
 e.
@@ -969,20 +994,22 @@ an vergandetem Land.
 2
 Nicht vergütet werden ausserdem Aufwendungen für Schaden verhütende
 Massnahmen.
-d.
-
 Art. 64
+1
 
 Schadenermittlung, Wiederherstellung
 
 Die Schadenermittlung nimmt die Glarnersach nach den Richtlinien des
 Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden
 vor. Die Wiederherstellungsarbeiten sind, soweit zumutbar, vom Geschädigten selber mit eigenen Mitteln auszuführen.
-1
+16
 
+V D/1/1
 Art. 65
 
 Entschädigung
+
+1
 
 Der Kulturschadenfonds richtet seine Beiträge in Ergänzung der Leistungen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden aus.
 2
@@ -991,11 +1018,11 @@ des Kulturschadenfonds vor.
 3
 Sind die Fondsreserven nicht ausreichend, werden die Schäden gleichmässig gekürzt. Bereits zugesicherte und ausbezahlte Leistungen erfahren
 keine Kürzung.
-1
-
 Art. 66
 
 Finanzierung, Haftung
+
+1
 
 Dem Kulturschadenfonds fliessen zu:
 a.
@@ -1009,17 +1036,11 @@ c.
 die Zinsen des Fondsvermögens und der Schadenreserven;
 d.
 die Überschüsse der Betriebsrechnung sowie allfällige andere Zuwendungen.
-1
-
-17
-
-V D/1/1
+2
 Sind zufolge von Katastrophenfällen die Fondsreserven stark reduziert
 worden, so kann der Regierungsrat auf Antrag des Verwaltungsrats den Beitrag gemäss Absatz 1 Buchstabe b auf bestimmte Zeit angemessen erhöhen.
 3
 Für die Verbindlichkeit des Kulturschadenfonds haftet nur sein Vermögen.
-2
-
 Art. 67
 1
 2
@@ -1034,22 +1055,29 @@ Art. 68
 
 Einsprache
 
+1
+
 Gegen Verfügungen der Glarnersach, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben
 werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen.
 Im Übrigen richtet sich das Verfahren nach Artikel 82 des Verwaltungsrechtspflegegesetzes1).
-1
+1)
 
+GS III G/1
+
+17
+
+V D/1/1
 Art. 69
 
 Beschwerde
+
+1
 
 Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde beim Verwaltungsgericht geführt werden; dieses kann auch die
 Angemessenheit des Einspracheentscheides prüfen.
 2
 Ist die Höhe der Versicherungsprämie streitig, hat die Beschwerde keine
 aufschiebende Wirkung.
-1
-
 Art. 70
 
 Versicherung im Wettbewerb
@@ -1063,27 +1091,22 @@ Art. 71
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden das Sachversicherungsgesetz vom 2. Mai 1993 und die Verordnung vom 2. März 1994 zum Sachversicherungsgesetz aufgehoben. Aufgehoben werden zudem alle Bestimmungen, die diesem Gesetz widersprechen.
 1
 
-1)
-
-18
-
-GS III G/1
-
-V D/1/1
+Mit dem Inkrafttreten dieses Gesetzes werden das Sachversicherungsgesetz vom 2. Mai 1993 und die Verordnung vom 2. März 1994 zum Sachversicherungsgesetz aufgehoben. Aufgehoben werden zudem alle Bestimmungen, die diesem Gesetz widersprechen.
 Art. 72
 
 Änderung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 7. Mai 1995
-über den Brandschutz und die Feuerwehr wie folgt geändert: 1)
 1
 
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 7. Mai 1995
+über den Brandschutz und die Feuerwehr wie folgt geändert: 1)
 Art. 73
 
 Übergangsbestimmungen
+
+1
 
 Für die bestehenden Versicherungsverhältnisse gilt ab dem Inkrafttreten
 dieses Gesetzes das neue Recht.
@@ -1095,21 +1118,19 @@ Amtsdauer hinaus bis spätestens 31. Dezember 2010 im Amt. Der Regierungsrat wä
 Verwaltungsrat mit Amtsantritt der Mitglieder auf den 1. Januar 2011.
 4
 Im Zeitpunkt des Inkrafttretens dieses Gesetzes bei der Verwaltungskommission oder beim Verwaltungsgericht hängige Beschwerdeverfahren werden nach altem Recht beurteilt.
-1
-
 Art. 74
 
 Inkrafttreten
 
-Dieses Gesetz tritt am 1. Januar 2011 in Kraft. Die Übergangsbestimmung
-in Artikel 73 Absatz 3 ist sofort gültig.
 1
 
+Dieses Gesetz tritt am 1. Januar 2011 in Kraft. Die Übergangsbestimmung
+in Artikel 73 Absatz 3 ist sofort gültig.
 1)
 
-Die Änderungen wurden im betroffenen Erlass eingefügt.
+18
 
-19
+Die Änderungen wurden im betroffenen Erlass eingefügt.
 
 V D/1/1
 
@@ -1134,7 +1155,37 @@ geändert
 
 SBE 2014 41
 
-20
+05.09.2021
+
+01.01.2023
+
+Art. 17a
+
+eingefügt
+
+SBE 2022 47
+
+01.05.2022
+
+01.01.2023
+
+Titel 2.4.
+
+geändert
+
+SBE 2022 30
+
+01.05.2022
+
+01.01.2023
+
+Art. 11 Abs. 1a
+
+eingefügt
+
+SBE 2022 30
+
+19
 
 V D/1/1
 
@@ -1159,4 +1210,34 @@ geändert
 
 SBE 2014 41
 
-21
+Titel 2.4.
+
+01.05.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 30
+
+Art. 11 Abs. 1a
+
+01.05.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 30
+
+Art. 17a
+
+05.09.2021
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 47
+
+20
