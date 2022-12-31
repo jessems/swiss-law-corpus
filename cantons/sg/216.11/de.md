@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.11"
 title: "Personalverordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/185249/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14818"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.11
 
 Personalverordnung der Pädagogischen Hochschule St.Gallen*
-vom 28. Juni 2005 (Stand 1. August 2016)
+vom 28. Juni 2005 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -410,11 +410,29 @@ Dieser Erlass wird nach Genehmigung durch den Kantonsrat 9 ab 1. September
 2007 angewendet.
 1
 
+Art. 28*
+
+e) Bekanntgabe der zukünftigen Einstufung
+
+Den Mitarbeitenden werden vor dem 1. September 2023 die Zuordnung ihrer
+Stelle zur entsprechenden Referenzfunktion, das massgebende Lohnband, die
+Höhe des Lohns ab 1. September 2023 sowie eine Änderung beim Anspruch auf
+Weiterbildungsurlaub schriftlich mitgeteilt.
+1
+
+Bestehende Arbeitsverträge sowie Verfügungen, mit denen bestehende Dienstverhältnisse vor Vollzugsbeginn des Nachtrags zur Personalverordnung der
+Pädagogischen Hochschule des Kantons St.Gallen vom 28. August 201210 begründet wurden, bedürfen keiner Anpassung nach Art. 3 Bst. e der Personalverordnung vom 13. Dezember 201111.
+2
+
 8
 9
+10
+11
 
 nGS 38–95 (sGS 216.11).
 Art. 7 Abs. 2 Bst. d Ziff. 2 GPHSG.
+nGS 47-119.
+sGS 143.11.
 
 7
 
@@ -446,6 +464,7 @@ Art. 16a
 Art. 16a
 Art. 18
 Art. 19
+Art. 28
 
 Änderungstyp
 Grunderlass
@@ -472,6 +491,7 @@ eingefügt
 aufgehoben
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 41–40
@@ -498,6 +518,7 @@ nGS-Fundstelle
 2016-086
 47–119
 47–119
+2022-055
 
 Erlassdatum
 28.06.2005
@@ -524,6 +545,7 @@ Erlassdatum
 23.08.2016
 28.08.2012
 28.08.2012
+25.10.2022
 
 Vollzugsbeginn
 01.09.2007
@@ -550,6 +572,7 @@ Vollzugsbeginn
 01.08.2016
 01.09.2012
 01.09.2012
+01.01.2023
 
 Änderungstyp
 Grunderlass
@@ -562,11 +585,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 nGS-Fundstelle
 41–40
-47–119
 47–119
 47–119
 47–119
@@ -580,7 +601,6 @@ nGS-Fundstelle
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 28.06.2005
-28.08.2012
 28.08.2012
 28.08.2012
 28.08.2012
@@ -604,7 +624,6 @@ Vollzugsbeginn
 01.09.2012
 01.09.2012
 01.09.2012
-01.09.2012
 
 Bestimmung
 Erlass
@@ -617,7 +636,6 @@ Art. 4
 Art. 5
 Art. 6
 Art. 7a
-Art. 8
 
 216.11
 Erlassdatum
@@ -632,10 +650,13 @@ Erlassdatum
 28.08.2012
 28.08.2012
 28.08.2012
+28.08.2012
 23.08.2016
 23.08.2016
+25.10.2022
 
 Vollzugsbeginn
+01.09.2012
 01.09.2012
 01.01.2013
 01.09.2012
@@ -649,8 +670,10 @@ Vollzugsbeginn
 01.09.2012
 01.08.2016
 01.08.2016
+01.01.2023
 
 Bestimmung
+Art. 8
 Art. 9
 Art. 10
 Art. 11
@@ -664,6 +687,7 @@ Art. 18
 Art. 19
 Art. 14c
 Art. 16a
+Art. 28
 
 Änderungstyp
 geändert
@@ -671,6 +695,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -679,6 +704,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
 47–119
@@ -692,7 +718,9 @@ nGS-Fundstelle
 47–119
 47–119
 47–119
+47–119
 2016-086
 2016-086
+2022-055
 
 9
