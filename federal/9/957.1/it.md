@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo)"
 short: "LTCo"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2009-450-20210201-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-450-20230101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui titoli contabili
 
 (Legge sui titoli contabili, LTCo)
 
-del 3 ottobre 2008 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
+del 3 ottobre 2008 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -36,6 +36,8 @@ decreta:
 
 <sup>1</sup> La presente legge si applica ai titoli contabili che un ente di custodia ha accreditato su un conto titoli.
 
+<sup>1bis</sup> L’articolo 31 capoverso 2 è applicabile, alle condizioni di cui all’articolo 31 capoverso 1, ai titoli contabili affidati a un ente di custodia in Svizzera o all’estero, anche se la loro custodia è retta dal diritto estero.[^3]
+
 <sup>2</sup> La presente legge lascia impregiudicate le disposizioni concernenti l’iscrizione di azioni nominative nel registro delle azioni.
 
 ###### Art. 3 Titoli contabili
@@ -47,7 +49,7 @@ Sono titoli contabili ai sensi della presente legge i diritti fungibili di credi
 - a. accreditati su un conto titoli; e
 - b. dei quali i titolari dei conti possono disporre secondo le disposizioni della presente legge.
 
-<sup>1bis</sup> Per titolo contabile ai sensi della presente legge s’intende anche qualsiasi strumento finanziario custodito secondo il diritto estero, nonché ogni diritto sullo stesso, cui il predetto diritto estero attribuisce una funzione comparabile.[^3]
+<sup>1bis</sup> Per titolo contabile ai sensi della presente legge s’intende anche qualsiasi strumento finanziario custodito secondo il diritto estero, nonché ogni diritto sullo stesso, cui il predetto diritto estero attribuisce una funzione comparabile.[^4]
 
 <sup>2</sup> Il titolo contabile ha effetto nei confronti dell’ente di custodia e di qualsiasi terzo; esso non è accessibile agli altri creditori dell’ente di custodia.
 
@@ -59,15 +61,15 @@ Sono titoli contabili ai sensi della presente legge i diritti fungibili di credi
 
 Sono considerati enti di custodia:
 
-- a. le banche secondo la legge dell’8 novembre 1934[^4] sulle banche;
-- b.[^5] le società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^6] sugli istituti finanziari;
-- c.[^7] le direzioni dei fondi secondo l’articolo 32 della legge sugli istituti finanziari, sempre che gestiscano conti di quote;
-- d.[^8] i depositari centrali di cui all’articolo 61 della legge del 19 giugno 2015[^9] sull’infrastruttura finanziaria;
+- a. le banche secondo la legge dell’8 novembre 1934[^5] sulle banche;
+- b.[^6] le società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^7] sugli istituti finanziari;
+- c.[^8] le direzioni dei fondi secondo l’articolo 32 della legge sugli istituti finanziari, sempre che gestiscano conti di quote;
+- d.[^9] i depositari centrali di cui all’articolo 61 della legge del 19 giugno 2015[^10] sull’infrastruttura finanziaria;
 - e. la Banca nazionale svizzera secondo la legge del 3 ottobre 2003 sulla Banca nazionale;
-- f.[^10] la Posta svizzera secondo la legge del 17 dicembre 2010[^11] sull’organizzazione della Posta; e
-- g.[^12] i sistemi di negoziazione TRD secondo gli articoli 73*a*–73*f* della legge del 19 giugno 2015[^13] sull’infrastruttura finanziaria, in riferimento a diritti valori registrati secondo gli articoli 973*d*–973*i* del Codice delle obbligazioni[^14] che sono immobilizzati.
+- f.[^11] la Posta svizzera secondo la legge del 17 dicembre 2010[^12] sull’organizzazione della Posta; e
+- g.[^13] i sistemi di negoziazione TRD secondo gli articoli 73*a*–73*f* della legge del 19 giugno 2015[^14] sull’infrastruttura finanziaria, in riferimento a diritti valori registrati secondo gli articoli 973*d*–973*i* del Codice delle obbligazioni[^15] che sono immobilizzati.
 
-<sup>3</sup> Sono considerati enti di custodia, sempre che gestiscano conti titoli nel quadro della loro attività, anche le banche estere, le società di intermediazione mobiliare estere e altri istituti finanziari esteri come pure gli enti di custodia centrali esteri.[^15]
+<sup>3</sup> Sono considerati enti di custodia, sempre che gestiscano conti titoli nel quadro della loro attività, anche le banche estere, le società di intermediazione mobiliare estere e altri istituti finanziari esteri come pure gli enti di custodia centrali esteri.[^16]
 
 ###### Art. 5 Definizioni
 
@@ -77,10 +79,10 @@ Nella presente legge sono considerati:
 - b. *titolare del conto*: una persona o una comunità di persone a cui è intestato un conto titoli gestito da un ente di custodia;
 - c. *investitore*: un titolare del conto che non sia ente di custodia; oppure un ente di custodia che gestisce titoli contabili per conto proprio;
 - d. *investitore qualificato*: un ente di custodia; un’impresa di assicurazione sottoposta a vigilanza; un ente di diritto pubblico, un istituto di previdenza o un’impresa con tesoreria professionale;
-- e. *titoli di credito**custoditi collettivamente*: titoli di credito ai sensi dell’articolo 973*a*del Codice delle obbligazioni[^16];
+- e. *titoli di credito**custoditi collettivamente*: titoli di credito ai sensi dell’articolo 973*a*del Codice delle obbligazioni[^17];
 - f. *certificato globale*: un titolo di credito ai sensi dell’articolo 973*b*del Codice delle obbligazioni;
-- g.[^17] *diritti valori semplici*: diritti ai sensi dell’articolo 973*c* del Codice delle obbligazioni;
-- h.[^18] *diritti valori registrati*: diritti ai sensi dell’articolo 973*d* del Codice delle obbligazioni.
+- g.[^18] *diritti valori semplici*: diritti ai sensi dell’articolo 973*c* del Codice delle obbligazioni;
+- h.[^19] *diritti valori registrati*: diritti ai sensi dell’articolo 973*d* del Codice delle obbligazioni.
 
 # Capitolo 2: Costituzione, conversione ed estinzione dei titoli contabili
 
@@ -92,22 +94,22 @@ I titoli contabili si costituiscono:
 
 - a. depositando titoli di credito in custodia collettiva presso un ente di custodia e accreditandoli su uno o più conti titoli;
 - b. depositando certificati globali presso un ente di custodia e accreditandoli su uno o più conti titoli;
-- c.[^19] iscrivendo diritti valori semplici nel registro principale di un ente di custodia e accreditandoli su uno o più conti titoli;
-- d.[^20] trasferendo diritti valori registrati a un ente di custodia e accreditandoli su uno o più conti titoli.
+- c.[^20] iscrivendo diritti valori semplici nel registro principale di un ente di custodia e accreditandoli su uno o più conti titoli;
+- d.[^21] trasferendo diritti valori registrati a un ente di custodia e accreditandoli su uno o più conti titoli.
 
-<sup>2</sup> Per ogni emissione di diritti valori semplici, il registro principale è tenuto da un solo ente di custodia. Il registro contiene indicazioni sull’emissione, il quantitativo e il taglio dei diritti valori emessi; esso è pubblico.[^21]
+<sup>2</sup> Per ogni emissione di diritti valori semplici, il registro principale è tenuto da un solo ente di custodia. Il registro contiene indicazioni sull’emissione, il quantitativo e il taglio dei diritti valori emessi; esso è pubblico.[^22]
 
-<sup>3</sup> In occasione del trasferimento a un ente di custodia, i diritti valori registrati vanno immobilizzati nel registro dei diritti valori.[^22]
+<sup>3</sup> In occasione del trasferimento a un ente di custodia, i diritti valori registrati vanno immobilizzati nel registro dei diritti valori.[^23]
 
 ###### Art. 7 Conversione
 
-<sup>1</sup> Sempre che le condizioni d’emissione o gli statuti societari non dispongano diversamente, l’emittente può, in qualsiasi momento e senza il consenso del titolare del conto, convertire rispettivamente in una delle altre due forme i titoli di credito, certificati globali o diritti valori semplici custoditi collettivamente e depositati o registrati come base di titoli contabili.[^23] Esso se ne assume le spese.
+<sup>1</sup> Sempre che le condizioni d’emissione o gli statuti societari non dispongano diversamente, l’emittente può, in qualsiasi momento e senza il consenso del titolare del conto, convertire rispettivamente in una delle altre due forme i titoli di credito, certificati globali o diritti valori semplici custoditi collettivamente e depositati o registrati come base di titoli contabili.[^24] Esso se ne assume le spese.
 
-<sup>2</sup> I titolari dei conti possono esigere in qualsiasi momento che l’emittente rilasci, per i titoli contabili costituiti mediante deposito di un certificato globale o iscrizione di diritti valori semplici in un registro principale, lo stesso numero di titoli di credito della stessa categoria, sempre che le condizioni d’emissione o gli statuti societari lo prevedano.[^24] Essi se ne assumono le spese, salvo che le condizioni d’emissione o gli statuti societari dispongano diversamente.
+<sup>2</sup> I titolari dei conti possono esigere in qualsiasi momento che l’emittente rilasci, per i titoli contabili costituiti mediante deposito di un certificato globale o iscrizione di diritti valori semplici in un registro principale, lo stesso numero di titoli di credito della stessa categoria, sempre che le condizioni d’emissione o gli statuti societari lo prevedano.[^25] Essi se ne assumono le spese, salvo che le condizioni d’emissione o gli statuti societari dispongano diversamente.
 
 <sup>3</sup> L’ente di custodia assicura che la conversione non comporti un mutamento del numero complessivo dei diritti di credito o inerenti alla qualità di membro emessi.
 
-###### Art. 8 Fornitura ed estinzione in generale[^25]
+###### Art. 8 Fornitura ed estinzione in generale[^26]
 
 <sup>1</sup>
 
@@ -120,9 +122,9 @@ I titolari dei conti possono esigere in qualsiasi momento che l’ente di custod
 
 <sup>3</sup> L’ente di custodia assicura che i titoli di credito vengano forniti unicamente se sul corrispondente conto titoli è stato addebitato lo stesso numero di titoli contabili della stessa categoria.
 
-###### Art. 8a[^26] Fornitura di azioni al portatore di società anonime senza titoli di partecipazione quotati in borsa
+###### Art. 8a[^27] Fornitura di azioni al portatore di società anonime senza titoli di partecipazione quotati in borsa
 
-Per le società anonime senza titoli di partecipazione quotati in borsa le cui azioni al portatore rivestono la forma di titoli contabili, l’ente di custodia designato dalla società secondo l’articolo 697*j* capoverso 5 del Codice delle obbligazioni[^27] assicura che i titoli di credito siano forniti solo:
+Per le società anonime senza titoli di partecipazione quotati in borsa le cui azioni al portatore rivestono la forma di titoli contabili, l’ente di custodia designato dalla società secondo l’articolo 697*j* capoverso 5 del Codice delle obbligazioni[^28] assicura che i titoli di credito siano forniti solo:
 
 - a. in caso di cessazione della funzione dell’ente di custodia, all’ente di custodia in Svizzera designato come sostituto dalla società;
 - b. in caso di conversione delle azioni al portatore in azioni nominative, alla società;
@@ -132,7 +134,7 @@ Per le società anonime senza titoli di partecipazione quotati in borsa le cui a
 
 ###### Art. 9 Autorizzazione alla subcustodia
 
-<sup>1</sup> Un ente di custodia può far custodire titoli contabili, titoli di credito, diritti valori semplici e diritti valori registrati da un ente di subcustodia in Svizzera o all’estero.[^28] Il consenso del titolare del conto non è necessario.
+<sup>1</sup> Un ente di custodia può far custodire titoli contabili, titoli di credito, diritti valori semplici e diritti valori registrati da un ente di subcustodia in Svizzera o all’estero.[^29] Il consenso del titolare del conto non è necessario.
 
 <sup>2</sup> La subcustodia all’estero necessita tuttavia del consenso esplicito del titolare del conto se l’ente di custodia estero non sottostà a una vigilanza adeguata alla sua attività.
 
@@ -153,17 +155,49 @@ Per le società anonime senza titoli di partecipazione quotati in borsa le cui a
 Sono considerati disponibili:
 
 - a. i titoli contabili accreditati su un conto titoli dell’ente di custodia presso un ente di subcustodia;
-- b.[^29] i titoli di credito, i diritti valori registrati, i certificati globali o i diritti valori semplici custoditi collettivamente presso l’ente di custodia e iscritti nel suo registro principale; e
+- b.[^30] i titoli di credito, i diritti valori registrati, i certificati globali o i diritti valori semplici custoditi collettivamente presso l’ente di custodia e iscritti nel suo registro principale; e
 - c. le pretese, di cui l’ente di custodia può disporre liberamente, tendenti alla fornitura di titoli contabili da parte di altri enti di custodia durante il periodo prescritto o usuale sul mercato corrispondente per un’operazione ordinaria, ma al massimo durante otto giorni.
+
+###### Art. 11a[^31] Segregazione
+
+<sup>1</sup> L’ente di custodia è tenuto a iscrivere i portafogli propri e di terzi separatamente nei suoi libri contabili.
+
+<sup>2</sup> L’ente di custodia che detiene portafogli propri e di terzi presso un ente di subcustodia in Svizzera deve detenere questi portafogli su conti titoli distinti. Gli enti di subcustodia devono offrire agli enti di custodia la possibilità di detenere i portafogli propri e di terzi su conti titoli distinti.
+
+<sup>3</sup> In caso di custodia all’estero, l’ente di custodia svizzero concorda con il primo ente di subcustodia estero che quest’ultimo detenga i portafogli propri e di terzi su conti titoli distinti.
+
+<sup>4</sup> Se il diritto dello Stato in questione o motivi operativi non consentono di concludere un accordo ai sensi del capoverso 3, l’ente di custodia svizzero prende altri provvedimenti volti a garantire al titolare del conto un livello di protezione equivalente.
+
+<sup>5</sup>
+
+L’ente di custodia svizzero non è tenuto a prendere i provvedimenti di cui al capoverso 4 se:
+
+- a. a causa delle caratteristiche dei titoli contabili interessati o dei servizi finanziari ad essi connessi, la subcustodia può avvenire soltanto nello Stato in questione; o
+- b. il titolare del conto ha ordinato all’ente di custodia, per scritto o in un’altra forma che consente la prova per testo, di custodire i titoli contabili presso un ente di subcustodia in tale Stato.
+
+<sup>6</sup>
+
+L’ente di custodia svizzero che detiene portafogli di terzi presso un ente di subcustodia mette a disposizione del titolare del conto una prima informazione in forma standardizzata, su supporto cartaceo o elettronico. Esso indica:
+
+- a. che di norma la custodia è affidata a un ente di subcustodia;
+- b. che, a seconda dell’emittente, l’ente di subcustodia può avere sede all’estero e che in tal caso la custodia è sottoposta al diritto estero;
+- c. che la custodia all’estero comporta dei rischi per il titolare del conto e specifica di quali rischi generali si tratta;
+- d. i costi della custodia di titoli contabili.
+
+###### Art. 11b[^32] Trasmissione di dati a enti di subcustodia e ad altri enti
+
+<sup>1</sup> L’ente di custodia svizzero può trasmettere direttamente all’ente di subcustodia svizzero o estero, nonché ad altri enti e società, tutti i dati di cui questi, oppure gli enti di subcustodia, gli enti o le società che, a catena, li seguono, necessitano per adempiere gli obblighi legali connessi con la custodia.
+
+<sup>2</sup> L’ente di custodia fornisce ai titolari dei conti una prima informazione in forma standardizzata, su supporto cartaceo o elettronico, in merito alla possibilità della trasmissione dei dati di cui al capoverso 1 e al fatto che, a seconda del diritto estero applicabile, i dati dei clienti possono essere trasmessi ad autorità dello Stato in questione.
 
 ###### Art. 12 Portafogli propri e di terzi
 
 <sup>1</sup>
 
-Se l’ente di custodia detiene su diversi conti titoli portafogli propri e di terzi presso un ente di subcustodia, i titoli contabili dei titolari dei conti e le loro pretese di fornitura non sono pregiudicati da:
+Se l’ente di custodia detiene portafogli propri e di terzi presso un ente di subcustodia, i titoli contabili dei titolari dei conti e le loro pretese di fornitura non sono pregiudicati da:[^33]
 
 - a. un accordo di compensazione tra l’ente di custodia e un ente di subcustodia al quale il titolare del conto non ha aderito in qualità di parte;
-- b. diritti di pegno, di ritenzione e di realizzazione dell’ente di subcustodia o di terzi per i quali il titolare del conto non ha dato il consenso.
+- b.[^34] diritti di pegno, di ritenzione e di realizzazione dell’ente di subcustodia o di terzi che esulano dal diritto di ritenzione e di realizzazione dell’ente di custodia secondo l’articolo 21 e per i quali il titolare del conto non ha dato il consenso.
 
 <sup>2</sup> L’ente di custodia può disporre dei titoli contabili di un titolare del conto soltanto dopo averli trasferiti, esercitando il suo diritto di godimento, sul proprio conto titoli.
 
@@ -206,7 +240,7 @@ Il titolare del conto può chiedere in qualsiasi momento all’ente di custodia 
 Se nei confronti di un ente di custodia è avviata una procedura di liquidazione forzata finalizzata all’esecuzione generale, il liquidatore separa d’ufficio dalla massa, nella misura degli averi in titoli dei titolari dei conti dell’ente di custodia:
 
 - a. i titoli contabili accreditati su un conto titoli dell’ente di custodia presso un ente di subcustodia;
-- b.[^30] i titoli di credito, i diritti valori registrati, i certificati globali o i diritti valori semplici custoditi collettivamente presso l’ente di custodia e iscritti nel suo registro principale; e
+- b.[^35] i titoli di credito, i diritti valori registrati, i certificati globali o i diritti valori semplici custoditi collettivamente presso l’ente di custodia e iscritti nel suo registro principale; e
 - c. le pretese, di cui l’ente di custodia può disporre liberamente, tendenti alla fornitura di titoli contabili da parte di terzi e derivanti da operazioni di cassa, operazioni a termine scadute, operazioni di copertura o emissioni per conto dei titolari dei conti.
 
 <sup>2</sup> Se l’ente di custodia detiene su un solo conto titoli portafogli propri e di terzi presso un ente di subcustodia, si presume che si tratti di titoli contabili dei suoi titolari dei conti*.*
@@ -219,7 +253,7 @@ I titoli contabili e le pretese della loro fornitura, separati dalla massa, sono
 
 - a. trasferiti all’ente di custodia indicato dal titolare del conto;
 - b. forniti al titolare del conto sotto forma di titoli di credito; o
-- c. trasferiti al titolare del conto sotto forma di diritti valori registrati.[^31]
+- c. trasferiti al titolare del conto sotto forma di diritti valori registrati.[^36]
 
 <sup>5</sup> Sono salve le pretese dell’ente di custodia secondo l’articolo 21.
 
@@ -262,9 +296,9 @@ Le istruzioni di un ente di custodia che partecipa a un sistema di conteggio e d
 
 <sup>3</sup> Se lo prevede il contratto di garanzia concluso con il titolare del conto, l’ente di custodia, anziché restituirli, può realizzare i titoli contabili conformemente all’articolo 31.
 
-###### Art. 23a[^32] Trasmissione di informazioni
+###### Art. 23a[^37] Trasmissione di informazioni
 
-L’ente di custodia designato da una società anonima secondo l’articolo 697*i* capoverso 4 o l’articolo 697*j* capoverso 3 del Codice delle obbligazioni[^33] deve assicurare che gli enti di custodia che, a catena, lo seguono, trasmettano su richiesta le seguenti informazioni:
+L’ente di custodia designato da una società anonima secondo l’articolo 697*i* capoverso 4 o l’articolo 697*j* capoverso 3 del Codice delle obbligazioni[^38] deve assicurare che gli enti di custodia che, a catena, lo seguono, trasmettano su richiesta le seguenti informazioni:
 
 - a. il nome e il cognome o la ditta nonché l’indirizzo dell’azionista; e
 - b. il nome e il cognome o la ditta nonché l’indirizzo dell’avente economicamente diritto.
@@ -282,13 +316,13 @@ Dei titoli contabili si dispone mediante:
 - a. trasferimento, su istruzioni del titolare del conto all’ente di custodia; e
 - b. accredito sul conto titoli dell’acquirente.
 
-<sup>2</sup> L’ordine di disporre è considerato eseguito con la conclusione dell’accredito necessario e ha effetto nei confronti di terzi. Se mediante l’ordine di disporre è conferito il diritto a pieno titolo, il titolare del conto disponente perde i suoi diritti sul titolo contabile.[^34]
+<sup>2</sup> L’ordine di disporre è considerato eseguito con la conclusione dell’accredito necessario e ha effetto nei confronti di terzi. Se mediante l’ordine di disporre è conferito il diritto a pieno titolo, il titolare del conto disponente perde i suoi diritti sul titolo contabile.[^39]
 
 <sup>3</sup> Sono salve le norme concernenti l’acquisto mediante successione a titolo universale o esecuzione forzata.
 
 <sup>4</sup> Sono altresì salve le limitazioni della trasferibilità delle azioni nominative. Altre limitazioni della trasferibilità non hanno alcun effetto nei confronti dell’acquirente o di terzi.
 
-###### Art. 25[^35] Accordo di controllo
+###### Art. 25[^40] Accordo di controllo
 
 <sup>1</sup> Dei titoli contabili si può anche disporre, con effetto nei confronti di terzi, concludendo un accordo irrevocabile tra il titolare del conto e l’ente di custodia, secondo cui quest’ultimo deve eseguire le istruzioni dell’acquirente senza ulteriore consenso o partecipazione del titolare del conto.
 
@@ -300,7 +334,7 @@ L’ordine di disporre può riferirsi a:
 - b. tutti i titoli contabili accreditati su un conto titoli; o
 - c. una quota dei titoli contabili accreditati su un conto titoli, determinata in funzione del valore.
 
-###### Art. 26[^36] Accordo con l’ente di custodia
+###### Art. 26[^41] Accordo con l’ente di custodia
 
 <sup>1</sup> Il titolare del conto può disporre dei titoli contabili mediante la conclusione di un accordo con l’ente di custodia a favore di quest’ultimo. Con la conclusione dell’accordo, l’ordine di disporre ha effetto nei confronti di terzi.
 
@@ -320,14 +354,14 @@ L’addebito di titoli contabili su un conto titoli deve essere stornato se:
   - 1. nulle,
   - 2. che non provengono dal titolare del conto o dal suo rappresentante,
   - 3. revocate tempestivamente dal titolare del conto, o
-  - 4. contestate a causa di un errore nella dichiarazione o nella trasmissione, dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle obbligazioni[^37];
+  - 4. contestate a causa di un errore nella dichiarazione o nella trasmissione, dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle obbligazioni[^42];
 - c. l’accredito sul conto titoli dell’acquirente non è conforme alle istruzioni o non è avvenuto entro il termine usuale per l’esecuzione.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere a e b, il titolare del conto deve dimostrare che le istruzioni erano viziate. Il diritto allo storno non sussiste se l’ente di custodia dimostra che non conosceva il vizio delle istruzioni e che, pur avendo adottato provvedimenti e procedure che si potevano ragionevolmente esigere da lui, non era tenuto a conoscerlo.
 
 <sup>3</sup> Per il titolare del conto, lo storno ripristina la situazione anteriore all’addebito. Sono salve le pretese di risarcimento secondo le disposizioni del Codice delle obbligazioni.
 
-<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’addebito.[^38]
+<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’addebito.[^43]
 
 <sup>5</sup> I titolari dei conti che hanno la qualità di investitori qualificati possono prendere accordi contrari con il proprio ente di custodia.
 
@@ -344,7 +378,7 @@ L’ente di custodia può stornare l’accredito di titoli contabili su un conto
 
 <sup>3</sup> Lo storno è escluso se il conto titoli non comprende più titoli contabili di questa categoria o se terzi hanno acquisito in buona fede diritti su di essi. In tal caso l’ente di custodia ha diritto a un risarcimento, salvo che il titolare del conto abbia alienato i titoli contabili in buona fede o non dovesse attendersi la restituzione.
 
-<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’accredito.[^39]
+<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’accredito.[^44]
 
 <sup>5</sup> I titolari dei conti che hanno la qualità di investitori qualificati possono prendere accordi contrari con il proprio ente di custodia.
 
@@ -359,11 +393,11 @@ Chi acquista in buona fede, a titolo oneroso, titoli contabili o diritti su tito
 - a. l’alienante non era autorizzato a disporre dei titoli contabili; o
 - b. l’accredito dei titoli contabili sul conto titoli dell’alienante è stato stornato.
 
-<sup>2</sup> Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del Codice delle obbligazioni[^40] concernenti l’indebito arricchimento, a restituire lo stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle obbligazioni.
+<sup>2</sup> Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del Codice delle obbligazioni[^45] concernenti l’indebito arricchimento, a restituire lo stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle obbligazioni.
 
 <sup>3</sup> Se nei confronti dell’acquirente tenuto alla restituzione è avviata una procedura di esecuzione forzata finalizzata all’esecuzione generale, l’avente diritto può separare dalla massa lo stesso numero di titoli contabili della stessa categoria, se simili titoli contabili si trovano nella massa.
 
-<sup>4</sup> Le pretese di cui al capoverso 2 si prescrivono in tre anni dal giorno in cui l’avente diritto ha avuto conoscenza della sua pretesa e dell’identità del suo debitore, ma in ogni caso in dieci anni dal giorno dell’addebito. È fatto salvo l’articolo 60 capoverso 2 del Codice delle obbligazioni.[^41]
+<sup>4</sup> Le pretese di cui al capoverso 2 si prescrivono in tre anni dal giorno in cui l’avente diritto ha avuto conoscenza della sua pretesa e dell’identità del suo debitore, ma in ogni caso in dieci anni dal giorno dell’addebito. È fatto salvo l’articolo 60 capoverso 2 del Codice delle obbligazioni.[^46]
 
 <sup>5</sup> Se le condizioni per lo storno secondo l’articolo 28 sono adempiute, l’acquirente non ha il diritto di sollevare obiezioni contro lo storno di un accredito in virtù del presente articolo.
 
@@ -371,9 +405,9 @@ Chi acquista in buona fede, a titolo oneroso, titoli contabili o diritti su tito
 
 <sup>1</sup> Se sono state prese più disposizioni in merito a titoli contabili o a diritti su titoli contabili conformemente alle norme della presente legge, la disposizione anteriore è prioritaria rispetto a quella posteriore.
 
-<sup>2</sup> Se l’ente di custodia conclude con il titolare del conto un accordo secondo l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a quella dell’acquirente.[^42]
+<sup>2</sup> Se l’ente di custodia conclude con il titolare del conto un accordo secondo l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a quella dell’acquirente.[^47]
 
-<sup>3</sup> ...[^43]
+<sup>3</sup> ...[^48]
 
 <sup>4</sup> Le intese contrarie circa la priorità rimangono salve, ma hanno effetto soltanto tra le parti all’intesa.
 
@@ -386,7 +420,7 @@ Chi acquista in buona fede, a titolo oneroso, titoli contabili o diritti su tito
 Il beneficiario di una garanzia può realizzare i titoli contabili su cui è stata costituita una garanzia alle condizioni convenute nel contratto di garanzia:
 
 - a. vendendo i titoli contabili e computandone il ricavo nel credito garantito; o
-- b. appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.[^44]
+- b. appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.[^49]
 
 <sup>2</sup> Questa facoltà sussiste anche in una procedura di esecuzione forzata nei confronti del garante e se sono state ordinate misure di risanamento o di protezione di qualsiasi tipo.
 
@@ -404,7 +438,7 @@ Il beneficiario di una garanzia può realizzare i titoli contabili su cui è sta
 
 ###### Art. 33
 
-<sup>1</sup> Sempre che il presente articolo non disponga diversamente, l’ente di custodia risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei confronti del titolare del conto secondo le norme del Codice delle obbligazioni[^45].
+<sup>1</sup> Sempre che il presente articolo non disponga diversamente, l’ente di custodia risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei confronti del titolare del conto secondo le norme del Codice delle obbligazioni[^50].
 
 <sup>2</sup> L’ente di custodia che fa custodire lecitamente titoli contabili presso un ente di subcustodia risponde della debita diligenza nello scegliere e nell’istruire l’ente di subcustodia e nel sorvegliare il rispetto costante dei criteri di selezione.
 
@@ -437,7 +471,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^46] 1° gennaio 2010<br>Art. 470 cpv. 2<sup>bis</sup> del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
+Data dell’entrata in vigore:[^51] 1° gennaio 2010<br>Art. 470 cpv. 2<sup>bis</sup> del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
 
 Allegato
 
@@ -447,52 +481,57 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-...[^47]
+...[^52]
 
 [^1]: RS 101
 [^2]: FF 2006 8533
-[^3]: Introdotto dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^4]: RS 952.0
-[^5]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^6]: RS 954.1
-[^7]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^8]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^9]: RS 958.1
-[^10]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^11]: RS 783.1
-[^12]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^13]: RS 958.1
-[^14]: RS 220
-[^15]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^16]: RS 220
-[^17]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^18]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^19]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^20]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^21]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^22]: Introdotto dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^23]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^3]: Introdotto dall’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^4]: Introdotto dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^5]: RS 952.0
+[^6]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^7]: RS 954.1
+[^8]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^9]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^10]: RS 958.1
+[^11]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^12]: RS 783.1
+[^13]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^14]: RS 958.1
+[^15]: RS 220
+[^16]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^17]: RS 220
+[^18]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^19]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^20]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^21]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^22]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^23]: Introdotto dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^24]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^25]: Nuovo testo giusta il n. I 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
-[^26]: Introdotto dal n. 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
-[^27]: RS 220
-[^28]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^25]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^26]: Nuovo testo giusta il n. I 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^27]: Introdotto dal n. 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^28]: RS 220
 [^29]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^30]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^31]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^32]: Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^33]: RS 220
-[^34]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^35]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^36]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^37]: RS 220
-[^38]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^39]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^40]: RS 220
-[^41]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^42]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^43]: Abrogato dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^44]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^31]: Introdotto dall’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^32]: Introdotto dall’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^33]: Nuovo testo giusta l’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^34]: Nuovo testo giusta l’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^35]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^36]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^37]: Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^38]: RS 220
+[^39]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^40]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^41]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^42]: RS 220
+[^43]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^44]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^45]: RS 220
-[^46]: DCF del 6 mag. 2009.
-[^47]: Le mod. possono essere consultate alla RU 2009 3577.
+[^46]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^47]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^48]: Abrogato dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^49]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^50]: RS 220
+[^51]: DCF del 6 mag. 2009.
+[^52]: Le mod. possono essere consultate alla RU 2009 3577.

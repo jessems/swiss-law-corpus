@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)"
 short: "LTI"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-450-20210201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-450-20230101-fr-xml-8.xml"
 format: "akn"
 ---
 
 957.1
 
-Loi fédérale <br>sur les titres intermédiés**[^1]∗**
+Loi fédérale <br>sur les titres intermédiés[^1]*
 
 (LTI)
 
-du 3 octobre 2008 (Etat le 1<sup>er</sup> février 2021)
+du 3 octobre 2008 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -36,6 +36,8 @@ arrête:
 
 <sup>1</sup> La présente loi s’applique aux titres intermédiés qu’un dépositaire a inscrits au crédit d’un compte de titres.
 
+<sup>1bis</sup> L’art. 31, al. 2, est applicable, aux conditions visées à l’art. 31, al. 1, aux titres intermédiés qui sont conservés par un dépositaire en Suisse ou à l’étranger, même si leur conservation est régie par le droit étranger.[^4]
+
 <sup>2</sup> Elle ne porte pas atteinte aux dispositions sur l’inscription d’actions nominatives au registre des actions.
 
 ###### Art. 3 Titres intermédiés
@@ -47,7 +49,7 @@ Les titres intermédiés au sens de la présente loi sont les créances et les d
 - a. ils sont inscrits au crédit d’un compte de titres;
 - b. le titulaire du compte peut en disposer selon la présente loi.
 
-<sup>1bis</sup> Sont également considérés comme des titres intermédiés au sens de la présente loi tout instrument financier et tout droit sur un instrument financier dont la conservation est soumise à un droit étranger qui lui reconnaît une fonction comparable.[^4]
+<sup>1bis</sup> Sont également considérés comme des titres intermédiés au sens de la présente loi tout instrument financier et tout droit sur un instrument financier dont la conservation est soumise à un droit étranger qui lui reconnaît une fonction comparable.[^5]
 
 <sup>2</sup> Les titres intermédiés sont opposables au dépositaire ainsi qu’à tout tiers; ils sont soustraits à la mainmise des autres créanciers du dépositaire.
 
@@ -59,15 +61,15 @@ Les titres intermédiés au sens de la présente loi sont les créances et les d
 
 Sont des dépositaires:
 
-- a. les banques au sens de la loi du 8 novembre 1934 sur les banques[^5];
-- b.[^6] les maisons de titres au sens de l’art. 41 la loi fédérale du 15 juin 2018 sur les établissements financiers[^7];
-- c.[^8] les directions de fonds au sens de l’art. 32 de la loi fédérale sur les établissements financiers, dans la mesure où elles tiennent des comptes de parts;
-- d.[^9] les dépositaires centraux au sens de l’art. 61 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^10];
+- a. les banques au sens de la loi du 8 novembre 1934 sur les banques[^6];
+- b.[^7] les maisons de titres au sens de l’art. 41 la loi fédérale du 15 juin 2018 sur les établissements financiers[^8];
+- c.[^9] les directions de fonds au sens de l’art. 32 de la loi fédérale sur les établissements financiers, dans la mesure où elles tiennent des comptes de parts;
+- d.[^10] les dépositaires centraux au sens de l’art. 61 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^11];
 - e. la Banque nationale suisse au sens de la loi du 3 octobre 2003 sur la Banque nationale;
-- f.[^11] la Poste Suisse au sens de la loi du 17 décembre 2010 sur l’organisation de la Poste[^12], et
-- g.[^13] les systèmes de négociation fondés sur la TRD au sens des art. 73*a* à 73*f* de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^14] s’agissant des droits-valeurs inscrits au sens des art. 973*d* à 973*i* du code des obligations[^15] qui sont immobilisés.
+- f.[^12] la Poste Suisse au sens de la loi du 17 décembre 2010 sur l’organisation de la Poste[^13], et
+- g.[^14] les systèmes de négociation fondés sur la TRD au sens des art. 73*a* à 73*f* de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^15] s’agissant des droits-valeurs inscrits au sens des art. 973*d* à 973*i* du code des obligations[^16] qui sont immobilisés.
 
-<sup>3</sup> Sont également considérés comme des dépositaires, lorsqu’ils tiennent des comptes de titres dans le cadre de leur activité professionnelle, les banques étrangères, les maisons de titres étrangères et les autres établissements financiers étrangers, ainsi que les dépositaires centraux étrangers.[^16]
+<sup>3</sup> Sont également considérés comme des dépositaires, lorsqu’ils tiennent des comptes de titres dans le cadre de leur activité professionnelle, les banques étrangères, les maisons de titres étrangères et les autres établissements financiers étrangers, ainsi que les dépositaires centraux étrangers.[^17]
 
 ###### Art. 5 Définitions
 
@@ -77,10 +79,10 @@ Dans la présente loi, on entend par:
 - b. *titulaire d’un compte:* une personne ou une communauté au nom de laquelle un dépositaire tient un compte de titres;
 - c. *investisseur:* le titulaire d’un compte dont il n’est pas le dépositaire ou le dépositaire qui détient des titres intermédiés pour son propre compte;
 - d. *investisseur qualifié:* un dépositaire; une entreprise d’assurance soumise à une surveillance prudentielle; une corporation de droit public, une institution de prévoyance ou une entreprise disposant d’une trésorerie gérée à titre professionnel;
-- e. *papiers-valeurs en dépôt collectif:* des papiers-valeurs conservés conformément à l’art. 973*a* du code des obligations[^17];
+- e. *papiers-valeurs en dépôt collectif:* des papiers-valeurs conservés conformément à l’art. 973*a* du code des obligations[^18];
 - f. *certificat global:* un papier-valeur au sens de l’art. 973*b* du code des obligations;
-- g.[^18] *droits-valeurs simples:* des droits au sens de l’art. 973*c* du code des obligations;
-- h.[^19] *droits-valeurs inscrits:* des droits au sens de l’art. 973*d* du code des obligations.
+- g.[^19] *droits-valeurs simples:* des droits au sens de l’art. 973*c* du code des obligations;
+- h.[^20] *droits-valeurs inscrits:* des droits au sens de l’art. 973*d* du code des obligations.
 
 # Chapitre 2 Création, conversion et extinction de titres intermédiés
 
@@ -92,22 +94,22 @@ Des titres intermédiés sont créés:
 
 - a. lorsqu’un dépositaire reçoit des papiers-valeurs en dépôt collectif et qu’il les inscrit au crédit d’un ou de plusieurs comptes de titres;
 - b. lorsqu’un dépositaire reçoit en dépôt un certificat global et qu’il inscrit les droits correspondants au crédit d’un ou de plusieurs comptes de titres;
-- c.[^20] lorsqu’un dépositaire inscrit des droits-valeurs simples au registre principal et les droits correspondants au crédit d’un ou de plusieurs comptes de titres;
-- d.[^21] lorsqu’un dépositaire se voit transférer des droits-valeurs inscrits et qu’il inscrit les droits correspondants au crédit d’un ou de plusieurs comptes de titres.
+- c.[^21] lorsqu’un dépositaire inscrit des droits-valeurs simples au registre principal et les droits correspondants au crédit d’un ou de plusieurs comptes de titres;
+- d.[^22] lorsqu’un dépositaire se voit transférer des droits-valeurs inscrits et qu’il inscrit les droits correspondants au crédit d’un ou de plusieurs comptes de titres.
 
-<sup>2</sup> Pour chaque émission de droits-valeurs simples, un seul dépositaire tient le registre principal. Celui-ci comporte des indications sur l’émission, le nombre et la valeur nominale des droits-valeurs émis; il est public.[^22]
+<sup>2</sup> Pour chaque émission de droits-valeurs simples, un seul dépositaire tient le registre principal. Celui-ci comporte des indications sur l’émission, le nombre et la valeur nominale des droits-valeurs émis; il est public.[^23]
 
-<sup>3</sup> Lors de leur transfert au dépositaire, les droits-valeurs inscrits sont immobilisés dans le registre de droits-valeurs.[^23]
+<sup>3</sup> Lors de leur transfert au dépositaire, les droits-valeurs inscrits sont immobilisés dans le registre de droits-valeurs.[^24]
 
 ###### Art. 7 Conversion
 
-À moins que ses statuts ou que les conditions de l’émission n’en disposent autrement, l’émetteur peut, en tout temps et sans le consentement du titulaire d’un compte, convertir en l’une des deux autres formes les titres déposés auprès d’un intermédiaire sous la forme de papiers-valeurs en dépôt collectif, de certificats globaux ou de droits-valeurs simples.[^24] Il en supporte les frais.
+<sup>1</sup> À moins que ses statuts ou que les conditions de l’émission n’en disposent autrement, l’émetteur peut, en tout temps et sans le consentement du titulaire d’un compte, convertir en l’une des deux autres formes les titres déposés auprès d’un intermédiaire sous la forme de papiers-valeurs en dépôt collectif, de certificats globaux ou de droits-valeurs simples.[^25] Il en supporte les frais.
 
-<sup>2</sup> Pour autant que les statuts de l’émetteur ou que les conditions de l’émission le prévoient, le titulaire d’un compte peut exiger en tout temps de l’émetteur qu’il établisse des papiers-valeurs dont le nombre et le genre correspondent aux titres intermédiés qui sont inscrits à son compte et qui sont fondés sur le dépôt d’un certificat global ou sur l’inscription de droits-valeurs simples au registre principal.[^25] Il supporte les frais de cette conversion à moins que les conditions de l’émission ou les statuts de l’émetteur n’en disposent autrement.
+<sup>2</sup> Pour autant que les statuts de l’émetteur ou que les conditions de l’émission le prévoient, le titulaire d’un compte peut exiger en tout temps de l’émetteur qu’il établisse des papiers-valeurs dont le nombre et le genre correspondent aux titres intermédiés qui sont inscrits à son compte et qui sont fondés sur le dépôt d’un certificat global ou sur l’inscription de droits-valeurs simples au registre principal.[^26] Il supporte les frais de cette conversion à moins que les conditions de l’émission ou les statuts de l’émetteur n’en disposent autrement.
 
 <sup>3</sup> Le dépositaire s’assure que la conversion des titres ne modifie pas le nombre total des créances et des droits sociaux émis.
 
-###### Art. 8 Délivrance et extinction en général[^26]
+###### Art. 8 Délivrance et extinction en général[^27]
 
 <sup>1</sup>
 
@@ -120,7 +122,7 @@ Le titulaire d’un compte peut exiger en tout temps du dépositaire qu’il lui
 
 <sup>3</sup> Le dépositaire s’assure que la remise des papiers-valeurs n’intervienne que lorsque des titres intermédiés dont le nombre et le genre correspondent aux papiers-valeurs ont été débités du compte de titres correspondant.
 
-###### Art. 8a[^27] Délivrance d’actions au porteur de sociétés anonymes sans titres de participation cotés en bourse
+###### Art. 8a[^28] Délivrance d’actions au porteur de sociétés anonymes sans titres de participation cotés en bourse
 
 Pour les sociétés anonymes qui n’ont pas de titres de participation cotés en bourse et dont les actions au porteur sont émises sous forme de titres intermédiés, le dépositaire désigné par la société en vertu de l’art. 697j, al. 5, du code des obligations s’assure que les papiers-valeurs soient remis uniquement:
 
@@ -132,7 +134,7 @@ Pour les sociétés anonymes qui n’ont pas de titres de participation cotés e
 
 ###### Art. 9 Autorisation
 
-<sup>1</sup> Tout dépositaire est autorisé à détenir des titres intermédiés, des papiers-valeurs, des droits-valeurs simples ou des droits-valeurs inscrits auprès d’un sous-dépositaire en Suisse ou à l’étranger.[^28] Le consentement du titulaire du compte n’est pas requis.
+<sup>1</sup> Tout dépositaire est autorisé à détenir des titres intermédiés, des papiers-valeurs, des droits-valeurs simples ou des droits-valeurs inscrits auprès d’un sous-dépositaire en Suisse ou à l’étranger.[^29] Le consentement du titulaire du compte n’est pas requis.
 
 <sup>2</sup> Le consentement exprès du titulaire du compte est toutefois requis si le dépositaire à l’étranger n’est pas soumis à une surveillance adéquate.
 
@@ -153,17 +155,49 @@ Pour les sociétés anonymes qui n’ont pas de titres de participation cotés e
 Sont des titres disponibles:
 
 - a. les titres intermédiés inscrits au crédit d’un compte de titres que le dépositaire détient auprès d’un sous-dépositaire;
-- b.[^29] les titres que le dépositaire conserve lui-même, en dépôt collectif, sous la forme de papiers-valeurs, de droits-valeurs inscrits, de certificats globaux ou de droits-valeurs simples inscrits à son registre principal;
+- b.[^30] les titres que le dépositaire conserve lui-même, en dépôt collectif, sous la forme de papiers-valeurs, de droits-valeurs inscrits, de certificats globaux ou de droits-valeurs simples inscrits à son registre principal;
 - c. les titres dont le dépositaire peut librement exiger la remise par d’autres dépositaires pendant la durée prescrite ou usuelle du règlement régulier sur le marché correspondant, mais au plus pendant huit jours.
+
+###### Art. 11a[^31] Ségrégation
+
+<sup>1</sup> Le dépositaire est tenu de séparer dans ses comptes ses propres titres et les titres de tiers.
+
+<sup>2</sup> S’il détient ses propres titres et des titres de tiers auprès d’un sous-dépositaire en Suisse, il doit le faire sur des comptes de titres distincts. Le sous-dépositaire doit lui offrir la possibilité de détenir ses propres titres et les titres de tiers sur des comptes de titres distincts.
+
+<sup>3</sup> En cas de détention de titres intermédiés à l’étranger, le dépositaire suisse convient avec le premier sous-dépositaire étranger que celui-ci détiendra ses propres titres et les titres de tiers sur des comptes de titres distincts.
+
+<sup>4</sup> Si une convention au sens de l’al. 3 n’est pas possible en vertu du droit de l’État concerné ou pour des raisons opérationnelles, le dépositaire suisse prend d’autres mesures pour offrir un niveau de protection comparable au titulaire du compte.
+
+<sup>5</sup>
+
+Le dépositaire suisse n’est pas tenu de prendre les mesures visées à l’al. 4 si:
+
+- a. la détention de titres intermédiés auprès d’un sous-dépositaire ne peut avoir lieu que dans l’État concerné en raison des caractéristiques des titres en question ou des services financiers liés à ces titres, ou que
+- b. le titulaire du compte a donné l’instruction au dépositaire, par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte, de détenir les titres intermédiés auprès d’un sous-dépositaire dans l’État concerné.
+
+<sup>6</sup>
+
+Le dépositaire suisse qui détient des titres de tiers auprès d’un sous-dépositaire met au préalable des informations à la disposition du titulaire du compte, sous une forme standardisée sur papier ou électroniquement. Il lui indique:
+
+- a. que les titres sont détenus en règle générale auprès d’un sous-dépositaire;
+- b. que le sous-dépositaire peut, selon l’émetteur, avoir son siège à l’étranger et que la détention de titres intermédiés est soumise dans ce cas au droit étranger;
+- c. que la détention de titres intermédiés à l’étranger comporte des risques et de quels risques généraux il s’agit;
+- d. les coûts liés à la détention de titres intermédiés.
+
+###### Art. 11b[^32] Transmission de données à des sous-dépositaires et à d’autres organismes
+
+<sup>1</sup> Le dépositaire suisse peut directement transmettre au sous-dépositaire suisse ou étranger, ainsi qu’à d’autres organismes et sociétés, toutes les données dont ceux-ci ou des sous-dépositaires, des organes ou des sociétés situés en aval de la chaîne ont besoin pour remplir leurs obligations légales en matière de conservation.
+
+<sup>2</sup> Le dépositaire informe au préalable le titulaire du compte, sous une forme standardisée sur papier ou électroniquement, de la possibilité de transmettre des données conformément à l’al. 1 et du fait que les données relatives aux clients peuvent être transmises aux autorités de l’État concerné si le droit étranger applicable le prévoit.
 
 ###### Art. 12 Proprestitres et titres de tiers
 
 <sup>1</sup>
 
-Si le dépositaire détient ses propres titres et des titres de tiers sur des comptes de titres distincts auprès d’un sous-dépositaire, les titres du titulaire d’un compte et ses droits à la remise de titres ne sont pas affectés par:
+Si le dépositaire détient ses propres titres et des titres de tiers auprès d’un sous-dépositaire, les titres intermédiés des titulaires d’un compte et leurs droits à la remise de titres ne sont pas affectés par:[^33]
 
 - a. une convention de compensation conclue entre le dépositaire et le sous-dépositaire à laquelle le titulaire du compte n’est pas partie;
-- b. tout droit de gage, de rétention ou de réalisation du sous-dépositaire ou d’un tiers auquel le titulaire du compte n’a pas consenti.
+- b.[^34] un droit de gage, de rétention ou de réalisation du sous-dépositaire ou de tiers qui va au-delà du droit de rétention ou de réalisation du dépositaire visé à l’art. 21 et auquel le titulaire du compte n’a pas consenti.
 
 <sup>2</sup> Le dépositaire ne peut pas disposer des titres du titulaire du compte avant de les avoir transférés à son propre compte dans l’exercice de son droit d’utilisation.
 
@@ -206,7 +240,7 @@ Le titulaire d’un compte de titres peut exiger en tout temps du dépositaire q
 Lorsqu’un dépositaire fait l’objet d’une procédure de liquidation forcée tendant à l’exécution générale, le liquidateur distrait d’office de la masse, à concurrence des avoirs en compte de titres disponibles:
 
 - a. les titres intermédiés inscrits au crédit d’un compte de titres que le dépositaire détient auprès d’un sous-dépositaire;
-- b.[^30] les titres que le dépositaire conserve lui-même, en dépôt collectif, sous la forme de papiers-valeurs, de droits-valeurs inscrits, de certificats globaux ou de droits-valeurs simples inscrits à son registre principal;
+- b.[^35] les titres que le dépositaire conserve lui-même, en dépôt collectif, sous la forme de papiers-valeurs, de droits-valeurs inscrits, de certificats globaux ou de droits-valeurs simples inscrits à son registre principal;
 - c. les prétentions librement disponibles du dépositaire à l’encontre de tiers portant sur la livraison de titres intermédiés résultant d’opérations au comptant, d’opérations à terme échues, d’opérations de couverture ou d’émissions pour le compte de titulaires d’un compte.
 
 <sup>2</sup> Si le dépositaire détient ses propres titres et les titres de ses clients titulaires d’un compte sur un même compte de titres auprès d’un sous-dépositaire, les titres inscrits au crédit de ce compte sont présumés être ceux de ses clients titulaires d’un compte.
@@ -219,7 +253,7 @@ Les titres distraits et les prétentions à la remise de titres sont:
 
 - a. transférés au nouveau dépositaire désigné par le titulaire d’un compte;
 - b. remis au titulaire d’un compte sous la forme de papiers-valeurs, ou
-- c. transférés au titulaire d’un compte sous la forme de droits-valeurs inscrits.[^31]
+- c. transférés au titulaire d’un compte sous la forme de droits-valeurs inscrits.[^36]
 
 <sup>5</sup> Les prétentions du dépositaire visées à l’art. 21 sont réservées.
 
@@ -262,9 +296,9 @@ L’instruction d’un dépositaire qui participe à un système de compensation
 
 <sup>3</sup> Si le contrat constitutif de la sûreté conclu avec le titulaire du compte le stipule, le dépositaire peut réaliser les titres conformément à l’art. 31 au lieu de les restituer.
 
-###### Art. 23a[^32] Transmission des informations
+###### Art. 23a[^37] Transmission des informations
 
-Le dépositaire désigné par une société anonyme en vertu des art. 697*i*, al. 4, ou 697*j*, al. 3, du code des obligations[^33] doit veiller à ce que les dépositaires situés en aval de la chaîne lui transmettent, sur demande, les informations suivantes:
+Le dépositaire désigné par une société anonyme en vertu des art. 697*i*, al. 4, ou 697*j*, al. 3, du code des obligations[^38] doit veiller à ce que les dépositaires situés en aval de la chaîne lui transmettent, sur demande, les informations suivantes:
 
 - a. nom et prénom ou raison sociale et adresse de l’actionnaire;
 - b. nom, prénom et adresse de l’ayant droit économique.
@@ -282,13 +316,13 @@ L’acte de disposition portant sur des titres intermédiés intervient:
 - a. par une instruction du titulaire d’un compte au dépositaire tendant au transfert des titres à l’acquéreur;
 - b. par l’inscription des titres au crédit du compte de l’acquéreur (bonification).
 
-<sup>2</sup> L’acte de disposition est parfait et opposable aux tiers au moment de la bonification. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres intermédiés au même moment.[^34]
+<sup>2</sup> L’acte de disposition est parfait et opposable aux tiers au moment de la bonification. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres intermédiés au même moment.[^39]
 
 <sup>3</sup> Les dispositions relatives à l’acquisition par succession universelle ou par exécution forcée sont réservées.
 
 <sup>4</sup> Les restrictions à la transmissibilité des actions nominatives sont réservées. Toute autre restriction à la transmissibilité est inopposable à l’acquéreur et aux tiers.
 
-###### Art. 25[^35] Convention de contrôle
+###### Art. 25[^40] Convention de contrôle
 
 <sup>1</sup> Le titulaire d’un compte peut disposer de titres intermédiés et l’acte de disposition est rendu opposable aux tiers en concluant avec le dépositaire une convention par laquelle le dépositaire s’engage irrévocablement à exécuter les instructions de l’acquéreur sans nouveau consentement ni concours du titulaire du compte.
 
@@ -300,7 +334,7 @@ L’acte de disposition peut porter:
 - b. sur tous les titres figurant au crédit d’un compte;
 - c. sur une partie des titres figurant au crédit d’un compte à concurrence d’une valeur déterminée.
 
-###### Art. 26[^36] Convention avec le dépositaire
+###### Art. 26[^41] Convention avec le dépositaire
 
 <sup>1</sup> Le titulaire d’un compte peut disposer de titres intermédiés en faveur du dépositaire en concluant avec lui une convention. L’acte de disposition est opposable aux tiers dès la conclusion de la convention.
 
@@ -320,14 +354,14 @@ Le débit de titres intermédiés dans un compte de titres peut être extourné:
   - 1. nulle,
   - 2. n’émanant pas du titulaire du compte ni de son représentant,
   - 3. révoquée en temps utile par le titulaire du compte,
-  - 4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un dol ou d’une crainte fondée; l’art. 26 du code des obligations[^37] est réservé;
+  - 4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un dol ou d’une crainte fondée; l’art. 26 du code des obligations[^42] est réservé;
 - c. si la bonification au compte de titres de l’acquéreur ne correspond pas à l’instruction ou n’a pas lieu dans le délai usuel pour l’exécution.
 
 <sup>2</sup> Dans le cas mentionné à l’al. 1, let. a et b, le titulaire du compte doit prouver que l’instruction était défectueuse. Le droit à l’extourne n’existe pas si le dépositaire prouve qu’il ne connaissait pas le défaut de l’instruction ni n’aurait dû le connaître bien qu’il ait mis en œuvre à cette fin des mesures et des procédures raisonnables.
 
 <sup>3</sup> Par l’extourne, le titulaire du compte est traité comme si le débit n’avait jamais été effectué. Des dommages-intérêts fondés sur le code des obligations sont réservés.
 
-<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date du débit.[^38]
+<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date du débit.[^43]
 
 <sup>5</sup> Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au présent article par convention avec leur dépositaire.
 
@@ -344,7 +378,7 @@ Le dépositaire peut extourner la bonification de titres intermédiés dans un c
 
 <sup>3</sup> L’extourne est exclue lorsqu’aucun titre intermédié du même genre ne figure plus au crédit du compte ou lorsque des tiers ont acquis des droits sur ces titres de bonne foi. Dans ce cas, le dépositaire a droit à la contrevaleur des titres crédités, sauf si le titulaire du compte s’est dessaisi des titres de bonne foi ou ne pouvait s’attendre à être tenu de les restituer.
 
-<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date de la bonification.[^39]
+<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date de la bonification.[^44]
 
 <sup>5</sup> Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au présent article par convention avec leur dépositaire.
 
@@ -359,11 +393,11 @@ Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés 
 - a. si l’aliénateur n’avait pas le pouvoir de disposer des titres intermédiés;
 - b. si la bonification des titres intermédiés a été extournée dans le compte de l’aliénateur.
 
-<sup>2</sup> Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations[^40] sur l’enrichissement illégitime. Les droits de tiers ne sont pas affectés. D’autres prétentions fondées sur le code des obligations sont réservées.
+<sup>2</sup> Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations[^45] sur l’enrichissement illégitime. Les droits de tiers ne sont pas affectés. D’autres prétentions fondées sur le code des obligations sont réservées.
 
 <sup>3</sup> Si l’acquéreur tenu à la restitution fait l’objet d’une procédure d’exécution forcée tendant à l’exécution générale, l’ayant droit peut exiger à son profit la distraction de titres intermédiés en même nombre et de même genre dans la mesure où de tels titres se trouvent dans la masse.
 
-<sup>4</sup> Les prétentions fondées sur l’al. 2 se prescrivent par trois ans à compter du jour où le titulaire du compte débité a eu connaissance de son droit et de l’identité de son débiteur et, dans tous les cas, par dix ans à compter de la date du débit. L’art. 60, al. 2, du code des obligations est réservé.[^41]
+<sup>4</sup> Les prétentions fondées sur l’al. 2 se prescrivent par trois ans à compter du jour où le titulaire du compte débité a eu connaissance de son droit et de l’identité de son débiteur et, dans tous les cas, par dix ans à compter de la date du débit. L’art. 60, al. 2, du code des obligations est réservé.[^46]
 
 <sup>5</sup> L’acquéreur ne peut invoquer le présent article pour s’opposer à l’extourne d’une bonification visée à l’art. 28.
 
@@ -371,9 +405,9 @@ Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés 
 
 <sup>1</sup> Entre les actes de disposition relatifs à des titres intermédiés ou à des droits sur des titres intermédiés qui ont été effectués selon les dispositions de la présente loi, l’acte antérieur prime l’acte postérieur.
 
-<sup>2</sup> Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci sont réputés subordonnés aux droits de l’acquéreur.[^42]
+<sup>2</sup> Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci sont réputés subordonnés aux droits de l’acquéreur.[^47]
 
-<sup>3</sup> ...[^43]
+<sup>3</sup> …[^48]
 
 <sup>4</sup> Les accords modifiant le rang des droits sur des titres intermédiés sont réservés; ils ne déploient d’effets qu’entre les parties à ces accords.
 
@@ -386,7 +420,7 @@ Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés 
 Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les réaliser aux conditions stipulées dans le contrat constitutif de la sûreté:
 
 - a. en vendant les titres intermédiés et en compensant le produit de la réalisation avec la créance garantie;
-- b. si leur valeur peut être estimée objectivement, en s’appropriant les titres intermédiés et en imputant leur valeur sur la créance garantie.[^44]
+- b. si leur valeur peut être estimée objectivement, en s’appropriant les titres intermédiés et en imputant leur valeur sur la créance garantie.[^49]
 
 <sup>2</sup> Ce droit subsiste lorsque le constituant de la sûreté fait l’objet d’une procédure d’exécution forcée ou d’une mesure d’assainissement ou de protection.
 
@@ -404,7 +438,7 @@ Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les
 
 ###### Art. 33
 
-<sup>1</sup> Le dépositaire répond des dommages causés au titulaire d’un compte en rapport avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations[^45], pour autant que le présent article n’en dispose pas autrement.
+<sup>1</sup> Le dépositaire répond des dommages causés au titulaire d’un compte en rapport avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations[^50], pour autant que le présent article n’en dispose pas autrement.
 
 <sup>2</sup> Le dépositaire qui détient des titres intermédiés auprès d’un sous-dépositaire répond du soin avec lequel il l’a choisi et instruit et du soin avec lequel il a contrôlé que les critères de son choix ont été durablement respectés.
 
@@ -437,7 +471,7 @@ Les modifications du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:[^46] 1<sup>er</sup> janvier 2010
+Date de l'entrée en vigueur:[^51] 1<sup>er</sup> janvier 2010
 
 Art. 470, al. 2<sup>bis</sup>, du code des obligations (ch. 3 de l’annexe): 1<sup>er</sup> octobre 2009
 
@@ -449,52 +483,57 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^47]
+…[^52]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2006 8817
-[^4]: Introduit par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^5]: RS 952.0
-[^6]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^7]: RS 954.1
-[^8]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^9]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^10]: RS 958.1
-[^11]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^12]: RS 783.1
-[^13]: Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^14]: RS 958.1
-[^15]: RS 220
-[^16]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^17]: RS 220
-[^18]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^19]: Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^20]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^21]: Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^22]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^23]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux dé-veloppements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^24]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^4]: Introduit par l’annexe ch. 8 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^5]: Introduit par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^6]: RS 952.0
+[^7]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^8]: RS 954.1
+[^9]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^10]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^11]: RS 958.1
+[^12]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^13]: RS 783.1
+[^14]: Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^15]: RS 958.1
+[^16]: RS 220
+[^17]: Nouvelle teneur selon l’annexe ch. II 17 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^18]: RS 220
+[^19]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^20]: Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^21]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^22]: Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^23]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^24]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux dé-veloppements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^25]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^26]: Nouvelle teneur selon le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^27]: Introduit par le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^28]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^26]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^27]: Nouvelle teneur selon le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^28]: Introduit par le ch. I 4 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
 [^29]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^30]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^31]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^32]: Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^33]: RS 220
-[^34]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^35]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^36]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^37]: RS 220
-[^38]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^39]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^40]: RS 220
-[^41]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^42]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^43]: Abrogé par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^44]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^31]: Introduit par l’annexe ch. 8 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^32]: Introduit par l’annexe ch. 8 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^33]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^34]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^35]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^36]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^37]: Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^38]: RS 220
+[^39]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^40]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^41]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^42]: RS 220
+[^43]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^44]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^45]: RS 220
-[^46]: ACF du 6 mai 2009
-[^47]: Les mod. peuvent être consultées au RO 2009 3577.
+[^46]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^47]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^48]: Abrogé par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^49]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^50]: RS 220
+[^51]: ACF du 6 mai 2009
+[^52]: Les mod. peuvent être consultées au RO 2009 3577.
