@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.111"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200849/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/236299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23291"
 format: "pdf"
 ---
@@ -14,13 +14,11 @@ format: "pdf"
 551.111
 
 Polizeiverordnung (PolV)
-vom 20.11.2019 (Stand 01.04.2021)
+vom 20.11.2019 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 16 Absatz 5, Artikel 38, Artikel 48 Absatz 3, Artikel 52 Absatz
-2, Artikel 75 Absatz 1, Artikel 76 Absatz 2, Artikel 103 Absatz 3, Artikel 128, Artikel 138 Absatz 2, Artikel 155 Absatz 2, Artikel 169 Absatz 4 und 5, Artikel 176
-Absatz 1 und 2 sowie Artikel 183 des Polizeigesetzes vom 10. Februar 2019
-(PolG)1),
+gestützt auf Artikel 16 Absatz 5, Artikel 38, Artikel 48 Absatz 3, Artikel 52 Absatz 2, Artikel 75 Absatz 1, Artikel 76 Absatz 2, Artikel 103 Absatz 3, Artikel
+128, Artikel 138 Absatz 2, Artikel 155 Absatz 2, Artikel 169 Absatz 4 und 5, Artikel 176 Absatz 1 und 2 sowie Artikel 183 des Polizeigesetzes vom 10. Februar 2019 (PolG)1),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 
@@ -168,9 +166,9 @@ Weitergabe von Informationen.
 3
 
 Die kantonale Aufsichtsbehörde plant ihre Aufsichtstätigkeit und legt jährliche,
-variierende Schwerpunkte fest. Sie koordiniert ihre Aufsichtstätigkeit mit der unabhängigen Aufsichtsbehörde gemäss Artikel 76 ff. des Bundesgesetzes vom
-25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz,
-NDG)1).
+variierende Schwerpunkte fest. Sie koordiniert ihre Aufsichtstätigkeit mit der
+unabhängigen Aufsichtsbehörde gemäss Artikel 76 ff. des Bundesgesetzes
+vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG)1).
 4
 
 Die jährliche Berichterstattung an den Regierungsrat und die Geschäftsprüfungskommission des Grossen Rates umfasst alle Prüfaspekte gemäss Absatz
@@ -460,8 +458,8 @@ Orange Drehlichter dürfen von den Gemeinden nur im Zusammenhang mit
 Werkhöfen eingesetzt werden.
 3
 
-Davon ausgenommen sind die Sicherheits- und Rettungsorganisationen gemäss Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG) 1) und
-Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG) 2).
+Davon ausgenommen sind die Sicherheits- und Rettungsorganisationen gemäss Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG)1) und
+Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG)2).
 Art. 24
 Statistik
 1
@@ -608,7 +606,7 @@ Gewalttätiges Verhalten und Gewaltausübung im Sinn von Artikel 54 PolG liegen 
 a
 
 strafbare Handlungen gegen Leib und Leben gemäss Artikel 111–113,
-117, 122, 123, 125 Absatz 2, 126 Absatz 1, 129, 133 und 134 des Strafge setzbuches (StGB)3),
+117, 122, 123, 125 Absatz 2, 126 Absatz 1, 129, 133 und 134 des Strafgesetzbuches (StGB)3),
 b
 Sachbeschädigungen gemäss Artikel 144 StGB,
 c
@@ -633,7 +631,8 @@ Hinderung einer Amtshandlung gemäss Artikel 286 StGB.
 Als gewalttätiges Verhalten gilt auch die Gefährdung der öffentlichen Sicherheit durch das Mitführen oder Verwenden von Waffen, Sprengmitteln, Schiesspulver, Laserpointern sowie pyrotechnischen und anderen gefährlichen Gegenständen an Veranstaltungen.
 3
 
-Ein besonders schwerer Fall von Gewaltausübung im Sinne von Artikel 57 Absatz 2 PolG liegt insbesondere vor,
+Ein besonders schwerer Fall von Gewaltausübung im Sinne von Artikel 57
+Absatz 2 PolG liegt insbesondere vor,
 a
 b
 c
@@ -691,7 +690,7 @@ Das Sekretariat des Kontaktgremiums wird vom Generalsekretariat der Sicherheitsd
 Die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion sowie die Polizeikommandantin oder der Polizeikommandant oder deren Stellvertretung nehmen von Amtes wegen mit beratender Stimme und Antragsrecht an
 den Sitzungen teil.
 Art. 38
-Sitzungen und Beschlüsse
+Sitzungen und Beschlüsse
 1
 Das Kontaktgremium Sicherheit Kanton–Gemeinden tritt auf Einladung der
 oder des Vorsitzenden zusammen, so oft es die Geschäfte erfordern, in der
@@ -773,13 +772,12 @@ Bearbeitung biometrischer erkennungsdienstlicher Daten1).
 3.3 Verwertung nach Sicherstellung
 Art. 43
 1
-Die Kantonspolizei kann für Verwertungen gemäss Artikel 103 PolG mit geeigneten Behörden wie insbesondere dem örtlich zuständigen Betreibungs- und
-Konkursamt oder dem örtlich zuständigen Regierungsstatthalteramt zusammenarbeiten.
+Die Kantonspolizei kann für Verwertungen gemäss Artikel 103 PolG mit geeigneten Behörden wie insbesondere dem örtlich zuständigen Betreibungsund Konkursamt oder dem örtlich zuständigen Regierungsstatthalteramt zusammenarbeiten.
 
 3.4 Verdeckte Vorermittlung und Legendierung
 Art. 44
 1
-Die personalrechtliche Stellung der verdeckten Vorermittlerinnen und Vorermittler richtet sich nach der Verordnung vom 27. Oktober 2010 über die perso nalrechtliche Stellung von verdeckten Ermittlerinnen und Ermittlern 2).
+Die personalrechtliche Stellung der verdeckten Vorermittlerinnen und Vorermittler richtet sich nach der Verordnung vom 27. Oktober 2010 über die personalrechtliche Stellung von verdeckten Ermittlerinnen und Ermittlern2).
 
 3.5 Video- und Audioüberwachung
 3.5.1 Bei Massenveranstaltungen
@@ -793,7 +791,8 @@ b
 1)
 2)
 
-im Vorfeld einer Veranstaltung oder Kundgebung zu Gewalttätigkeiten aufgerufen wird,
+im Vorfeld einer Veranstaltung oder Kundgebung zu Gewalttätigkeiten
+aufgerufen wird,
 in der Vergangenheit bei vergleichbaren Veranstaltungen oder Kundgebungen Gewalttätigkeiten verübt worden sind,
 
 SR 361.3
@@ -842,7 +841,7 @@ Art. 48
 Vernichtung
 1
 Aufzeichnungen, die im Hinblick auf die in Artikel 47 genannten Zwecke nicht
-benötigt werden, sind spätestens 100 Tage nach der Veranstaltung oder Kundgebung unbearbeitet zu vernichten. Über die Vernichtung ist Protokoll zu füh ren.
+benötigt werden, sind spätestens 100 Tage nach der Veranstaltung oder Kundgebung unbearbeitet zu vernichten. Über die Vernichtung ist Protokoll zu führen.
 2
 
 Aufzeichnungen, die als Beweismittel im Hinblick auf ein straf-, ein personaloder ein zivilrechtliches Verfahren aufbewahrt werden, sind spätestens nach
@@ -883,9 +882,7 @@ Mitteilung, wie und wo die Videoüberwachung erkennbar gemacht wird,
 Anzahl der Videoüberwachungsgeräte und Angaben zu ihren technischen
 Eigenschaften,
 g
-Mitteilung, ob mit den Videoüberwachungsgeräten eine Aufzeichnung,
-eine Echtzeitüberwachung oder beides kombiniert durchgeführt werden
-soll,
+Mitteilung, ob mit den Videoüberwachungsgeräten eine Aufzeichnung, eine Echtzeitüberwachung oder beides kombiniert durchgeführt werden soll,
 h
 Mitteilung, welche Datenbearbeitungssysteme und -programme verwendet werden sollen und mit welchen Massnahmen für die gebotene Datensicherheit bei der Speicherung, der Übermittlung an die Kantonspolizei
 sowie der Vernichtung der Daten gesorgt wird,
@@ -902,7 +899,8 @@ sich um wesentliche Änderungen, ist eine erneute Zustimmung erforderlich.
 
 Der Gemeinderat ordnet die Videoüberwachung an, wenn die Zustimmung
 der Kantonspolizei vorliegt. Die Verfügung ist mit den wesentlichen Angaben
-und einer Rechtsmittelbelehrung im amtlichen Anzeiger zu veröffentlichen.
+und einer Rechtsmittelbelehrung im amtlichen Publikationsorgan der Gemeinde
+zu veröffentlichen. *
 6
 
 Der Gemeinderat meldet der Kantonspolizei, welche Personen im Ereignisfall
@@ -1027,8 +1025,9 @@ der beteiligten Personen sowie das Datum, den Umfang und das Ergebnis der
 Überprüfung.
 3
 
-Die zur Anordnung der Videoüberwachung zuständige Behörde bzw. die Inhaberinnen und Inhaber des Hausrechts sorgen für die Vernichtung der von ihnen
-gespeicherten Bildaufzeichnungen nach deren Übermittlung an die Kantonspolizei. Die Vernichtung der Bildaufzeichnungen nach Ablauf der Frist gemäss Artikel 127 Absatz 1 Satz 2 PolG erfolgt automatisiert.
+Die zur Anordnung der Videoüberwachung zuständige Behörde bzw. die Inhaberinnen und Inhaber des Hausrechts sorgen für die Vernichtung der von ihnen gespeicherten Bildaufzeichnungen nach deren Übermittlung an die
+Kantonspolizei. Die Vernichtung der Bildaufzeichnungen nach Ablauf der Frist
+gemäss Artikel 127 Absatz 1 Satz 2 PolG erfolgt automatisiert.
 4
 
 Die zuständige Behörde bzw. die Inhaberinnen und Inhaber des Hausrechts
@@ -1152,7 +1151,8 @@ ein Alter von mindestens 21 Jahren,
 eine abgeschlossene Berufsausbildung oder gleichwertige Qualifikation
 gemäss den anwendbaren Prüfungsordnungen des Schweizerischen Polizei-Instituts (SPI),
 c
-Vorliegen einer aktuellen arbeitsmedizinischen Bestätigung über die Tauglichkeit für den Dienst.
+Vorliegen einer aktuellen arbeitsmedizinischen Bestätigung über die
+Tauglichkeit für den Dienst.
 2
 Über die Aufnahme in die Polizeischule und in den polizeilichen Sicherheitsassistentenlehrgang entscheidet die Polizeikommandantin oder der Polizeikommandant. Sie oder er legt die geeigneten Prüfungen und Eignungsabklärungen fest.
 Art. 62
@@ -1228,7 +1228,8 @@ geleisteten ganzen Dienstmonat um 1/36.
 Art. 67
 Verzicht auf Geltendmachung
 1
-Auf die Geltendmachung des rückzahlungspflichtigen Betrags kann im Einvernehmen mit dem Personalamt verzichtet werden, wenn
+Auf die Geltendmachung des rückzahlungspflichtigen Betrags kann verzichtet
+werden, wenn *
 a
 b
 c
@@ -1237,7 +1238,9 @@ der Austritt aus gesundheitlichen Gründen erfolgt, die eine weitere Ausübung d
 die Rückzahlungspflicht für die Mitarbeiterin oder den Mitarbeiter eine besondere Härte bedeutet,
 sich zeigt, dass die betroffene Mitarbeiterin oder der betroffene Mitarbeiter
 sich für den Polizeidienst oder den Sicherheitsassistentendienst nicht
-oder nicht mehr eignet und im Interesse der betroffenen Person eine Trennung im gegenseitigen Einverständnis der Kündigung durch die Kantonspolizei vorzuziehen ist.
+oder nicht mehr eignet und im Interesse der betroffenen Person eine
+Trennung im gegenseitigen Einverständnis der Kündigung durch die
+Kantonspolizei vorzuziehen ist.
 
 5.5 Sonderregelung für die Aufnahme in den Polizeidienst
 Art. 68
@@ -1308,7 +1311,8 @@ Die Zeitgutschrift beträgt 25 Prozent der Sollarbeitszeit.
 Art. 72
 Grundsatz
 1
-Nebenfunktionen werden unter den Voraussetzungen gemäss Absatz 2 mit einer monatlichen, versicherten Funktionszulage entschädigt.
+Nebenfunktionen werden unter den Voraussetzungen gemäss Absatz 2 mit
+einer monatlichen, versicherten Funktionszulage entschädigt.
 2
 
 Nebenfunktionen können befristet oder unbefristet übernommen werden. Die
@@ -1491,7 +1495,7 @@ BSG 154.21
 
 b
 
-Verordnung vom 15. Dezember 2004 über den Vollzug des eidgenössischen Waffenrechts (Kantonale Waffenverordnung, KWV) 2).
+Verordnung vom 15. Dezember 2004 über den Vollzug des eidgenössischen Waffenrechts (Kantonale Waffenverordnung, KWV)2).
 
 Art. 85
 Aufhebung von Erlassen
@@ -1571,22 +1575,32 @@ Der Staatsschreiber: Auer
 Beschluss
 20.11.2019
 24.02.2021
+19.10.2022
+23.11.2022
 
 Inkrafttreten
 01.01.2020
 01.04.2021
+01.01.2023
+01.01.2023
 
 Element
 Erlass
 Art. 60 Abs. 1
+Art. 49 Abs. 5
+Art. 67 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 19-078
 21-020
+22-088
+22-110
 
 551.111
 
@@ -1595,20 +1609,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 49 Abs. 5
 Art. 60 Abs. 1
+Art. 67 Abs. 1
 
 Beschluss
 20.11.2019
+19.10.2022
 24.02.2021
+23.11.2022
 
 Inkrafttreten
 01.01.2020
+01.01.2023
 01.04.2021
+01.01.2023
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-078
+22-088
 21-020
+22-110
