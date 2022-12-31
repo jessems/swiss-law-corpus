@@ -4,8 +4,8 @@ sr: "173.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/622"
 title: "Verordnung der Bundesversammlung vom 30. September 2011 über die Richterstellen am Bundesgericht"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/622/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2011-622-20120101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/622/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2011-622-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung der Bundesversammlung*<br>*über die Richterstellen am Bundesgericht
 
-vom 30. September 2011 (Stand am 1. Januar 2012)
+vom 30. September 2011 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 1 Absatz 5 des Bundesgerichtsgesetzes vom 17. Juni 2005[^1],<br>nach Einsicht in den Bericht der Kommission für Rechtsfragen des Nationalrates <br>vom 8. April 2011[^2]<br>und in die Stellungnahme des Bundesrates vom 4. Mai 2011[^3],
+gestützt auf Artikel 1 Absatz 5 des Bundesgerichtsgesetzes vom 17. Juni 2005[^1], <br>nach Einsicht in den Bericht der Kommission für Rechtsfragen des Nationalrates <br>vom 8. April 2011[^2] <br>und in die Stellungnahme des Bundesrates vom 4. Mai 2011[^3],
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 Das Bundesgericht besteht aus:
 
-- a. 38 ordentlichen Richterinnen und Richtern;
+- a.[^4] 40 ordentlichen Richterinnen und Richtern;
 - b. 19 nebenamtlichen Richterinnen und Richtern.
 
 ###### Art. 2 Controlling und Berichterstattung
@@ -41,3 +41,4 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^1]: SR 173.110
 [^2]: BBl 2011 4509
 [^3]: BBl 2011 4519
+[^4]: Fassung gemäss Ziff. I der V der BVers vom 16. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 819; BBl 2022 1931, 2128).
