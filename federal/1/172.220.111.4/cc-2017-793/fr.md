@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>concernant la protection des données personnelles du personnel de
 
 (OPDC)
 
-du 22 novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 27, 27*d*, al. 6, et 28, al. 1<sup>quater</sup>, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^1], <br>vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^2],
+vu les art. 27, al. 5 et 27*d*, al. 6 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^1],<br>vu l’art. 29 de la loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^2],[^3]
 
 arrête:
 
@@ -32,16 +32,16 @@ arrête:
 
 <sup>1</sup>
 
-La présente ordonnance règle le traitement des données personnelles des candidats à un emploi, des employés et des anciens employés de l’administration fédérale visés à l’art. 1, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^3], hors domaine des EPF, ainsi que:
+La présente ordonnance règle le traitement des données personnelles des candidats à un emploi, des employés et des anciens employés de l’administration fédérale visés à l’art. 1, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^4], hors domaine des EPF, ainsi que:
 
-- a. du personnel régi par le code des obligations[^4] (art. 6, al. 5 et 6, LPers);
+- a. du personnel régi par le code des obligations[^5] (art. 6, al. 5 et 6, LPers);
 - b. du personnel du Département fédéral des affaires étrangères (DFAE) engagé à l’étranger sur la base d’un contrat de droit privé et non transférable;
-- c. des personnes en formation, régies par la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^5];
-- d. du personnel régi par l’ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^6].
+- c. des personnes en formation, régies par la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^6];
+- d. du personnel régi par l’ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^7].
 
-<sup>2</sup> Le chap. 4 de la présente ordonnance s’applique en outre aux personnes liées à l’administration fédérale par un mandat ou un contrat de location de services et aux consuls honoraires.
+<sup>2</sup> Les chapitres 4 et 6 de la présente ordonnance s’appliquent en outre aux personnes liées à l’administration fédérale par un mandat ou un contrat de location de services et aux consuls honoraires.[^8]
 
-<sup>3</sup> La présente ordonnance ne s’applique pas si la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^7] et l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^8] contiennent des dispositions concernant le traitement des données personnelles de candidats ou d’employés et d’anciens employés du Département fédéral de la défense, de la protection de la population et des sports (DDPS).
+<sup>3</sup> La présente ordonnance ne s’applique pas si la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^9] et l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^10] contiennent des dispositions concernant le traitement des données personnelles de candidats ou d’employés et d’anciens employés du Département fédéral de la défense, de la protection de la population et des sports (DDPS).
 
 ###### Art. 2 Information des employés
 
@@ -63,7 +63,7 @@ Les employés peuvent demander conseil aux conseillers à la protection des donn
 
 ###### Art. 5 Droit d’accès, de rectification et d’effacement
 
-<sup>1</sup> Les personnes concernées peuvent exercer leur droit d’accès, de rectification et d’effacement des données auprès du service du personnel concerné, de la Consultation sociale du personnel de l’administration fédérale (CSPers) et du service médical. Les art. 15, 27 et 60 sont réservés.
+<sup>1</sup> Les personnes concernées peuvent exercer leur droit d’accès, de rectification et d’effacement des données auprès du service du personnel concerné, de la Consultation sociale du personnel de l’administration fédérale (CSPers) et des médecins désignés par le Département fédéral des finances. Les art. 15 et 27 sont réservés.[^11]
 
 <sup>2</sup> Les données incorrectes doivent être corrigées d’office.
 
@@ -85,7 +85,15 @@ Les employés peuvent demander conseil aux conseillers à la protection des donn
 
 <sup>3</sup> La communication se limite aux informations nécessaires au but de la demande.
 
-<sup>4</sup> Les dispositions du présent article s’appliquent aussi aux employés qui changent d’unité administrative à l’intérieur de l’administration fédérale. L’art. 35 est réservé.
+<sup>4</sup> Les dispositions du présent article s’appliquent aussi aux employés qui changent d’unité administrative à l’intérieur de l’administration fédérale. Les art. 7*a*, 7*b*, 22 et 35 sont réservés.[^12]
+
+###### Art. 7a[^13] Communication de données dans le cadre de réorganisations ou de reprises d’exploitation organisationnelle
+
+Les données nécessaires à la vérification du caractère raisonnablement exigible d’un travail ou au transfert de rapports de travail peuvent être communiquées à la nouvelle unité administrative pour la préparation et la mise en œuvre de réorganisations ou de reprises d’exploitation organisationnelle. L’employé concerné doit être informé de la communication des données.
+
+###### Art. 7b[^14] Communication de données en cas de prestations financières indues
+
+La communication de données entre unités administratives est possible si la fourniture d’une prestation financière indue à un employé a été constatée ou qu’il en existe un soupçon fondé. L’employé concerné doit être informé de la communication des données.
 
 # Chapitre 2 Dossier de candidature
 
@@ -93,9 +101,11 @@ Les employés peuvent demander conseil aux conseillers à la protection des donn
 
 ###### Art. 8 Candidature
 
-<sup>1</sup> Les candidats peuvent transmettre leur dossier de candidature sur papier ou par voie électronique.
+<sup>1</sup> Les candidats transmettent leur dossier de candidature par voie électronique. Exceptionnellement, ils peuvent le transmettre sur papier.[^15]
 
 <sup>2</sup> Les unités administratives peuvent saisir électroniquement un dossier de candidature transmis sur papier.
+
+<sup>3</sup> Au lieu de mener des entretiens de candidature sur place, les unités administratives peuvent tenir des conférences audio ou vidéo, ou encore utiliser des enregistrements réalisés par le candidat. Ces différentes sources documentaires font partie du dossier de candidature.[^16]
 
 ###### Art. 9 Contenu
 
@@ -107,9 +117,9 @@ Les employés peuvent demander conseil aux conseillers à la protection des donn
 
 <sup>1</sup> Les services du personnel, les centres de services spécialisés dans la gestion du personnel et les personnes responsables du choix des candidats traitent les données des dossiers de candidature dans leur domaine pour autant que l’exécution de leurs tâches l’exige.
 
-<sup>2</sup> À l’issue de la procédure de candidature, les données des personnes engagées sont saisies dans le dossier du personnel (art. 19 à 23) et dans le système d’information pour la gestion des données du personnel (art. 30 à 38).
+<sup>2</sup> À l’issue de la procédure de candidature, les données des personnes engagées sont saisies dans le dossier du personnel (art. 19 à 23) et dans le système d’information pour la gestion des données du personnel (art. 30 à 38). Les sources documentaires visées à l’art. 8, al. 3, ne sont pas concernées.[^17]
 
-<sup>3</sup> Les dossiers de candidature transmis sur papier sont renvoyés aux candidats non retenus. Les autres données, à l’exception de la lettre de candidature, sont détruites au plus tard dans les trois mois suivant la clôture de la procédure de candidature. Sont réservés les accords spéciaux conclus avec les candidats. Le délai de conservation d’un dossier peut être prolongé si ce dernier est nécessaire au traitement de recours selon l’art. 13, al. 2, de la loi du 24 mars 1995 sur l’égalité[^9].
+<sup>3</sup> Les dossiers de candidature transmis sur papier sont renvoyés aux candidats non retenus. Les autres données, à l’exception de la lettre de candidature, sont détruites au plus tard dans les trois mois suivant la clôture de la procédure de candidature. Sont réservés les accords spéciaux conclus avec les candidats. Le délai de conservation d’un dossier peut être prolongé si ce dernier est nécessaire au traitement de recours selon l’art. 13, al. 2, de la loi du 24 mars 1995 sur l’égalité[^18].
 
 ###### Art. 11 Tests de personnalité
 
@@ -183,7 +193,7 @@ Les dossiers du personnel peuvent contenir les données sensibles suivantes:
 
 - a. données relatives à la personne, à sa famille et à ses proches;
 - b. informations tirées du dossier de candidature;
-- c. données relatives à la santé en lien avec les rapports de travail, notamment certificats médicaux et absences consécutives à une maladie ou un accident, rapports du service médical, évaluations de l’aptitude au travail et données de la gestion des cas;
+- c.[^19] données relatives à la santé en lien avec les rapports de travail, notamment certificats médicaux et absences consécutives à une maladie ou un accident, expertises médicales, évaluations de l’aptitude au travail et données de la gestion des cas;
 - d. données relatives aux prestations, aux compétences et au potentiel;
 - e. certificats de travail;
 - f. actes de procédure et décisions des autorités, notamment saisies de salaire, décisions du service chargé des contrôles de sécurité relatifs aux personnes, extraits de jugements en vue de déterminer les ayants droit aux allocations familiales, actes concernant des litiges liés aux rapports de travail et actes concernant des enquêtes disciplinaires;
@@ -192,17 +202,27 @@ Les dossiers du personnel peuvent contenir les données sensibles suivantes:
 
 <sup>2</sup> Les données contenues dans le dossier du personnel sont énumérées à l’annexe 2.
 
-###### Art. 20 Traitement des données
+###### Art. 20[^20] Traitement des données
 
-Les services du personnel, les centres de services spécialisés dans la gestion du personnel et les supérieurs hiérarchiques traitent les données des dossiers du personnel pour autant que l’exécution de leurs tâches l’exige.
+Les services suivants traitent les données des dossiers du personnel pour autant que l’exécution de leurs tâches l’exige:
+
+- a. les services du personnel;
+- b. les centres de services spécialisés dans la gestion du personnel;
+- c. les supérieurs hiérarchiques;
+- d. les domaines spécialisés de l’OFPER;
+- e. les services juridiques.
 
 ###### Art. 21 Responsabilité
 
 La responsabilité de la protection des données incombe aux unités administratives; la responsabilité des départements est réservée lorsque leurs centres de services spécialisés dans la gestion du personnel ont accès aux dossiers du personnel.
 
-###### Art. 22 Transmission du dossier en cas de transfert interne
+###### Art. 22[^21] Transmission du dossier en cas de transfert interne
 
-En cas de transfert dans une autre unité administrative, le dossier du personnel n’est pas transmis à celle-ci. Toute dérogation doit être convenue avec l’employé concerné.
+<sup>1</sup> En cas de transfert dans une autre unité administrative, le dossier du personnel n’est pas transmis à celle-ci. Toute dérogation doit être convenue avec l’employé concerné.
+
+<sup>2</sup> En cas de transfert dans une autre unité administrative consécutif à une reprise d’exploitation organisationnelle, le dossier du personnel est transmis à la nouvelle unité administrative.
+
+<sup>3</sup> En accord avec l’employé concerné, la nouvelle unité administrative peut demander à l’ancienne unité administrative de lui fournir les documents que l’employé a déjà remis à celle-ci.
 
 ###### Art. 23 Conservation, archivage et destruction
 
@@ -226,7 +246,7 @@ Les données non sensibles peuvent être reprises du système d’information po
 
 <sup>1</sup> Les personnes responsables au sein du département octroient à la demande des unités administratives les droits d’accès aux services du personnel et aux centres de services spécialisés dans la gestion du personnel.
 
-<sup>2</sup> Les services du personnel et les centres de services spécialisés dans la gestion du personnel peuvent octroyer, au besoin, un droit d’accès aux supérieurs hiérarchiques.
+<sup>2</sup> Les services du personnel et les centres de services spécialisés dans la gestion du personnel peuvent octroyer, au besoin, un droit d’accès aux supérieurs hiérarchiques, au service juridique concerné et aux domaines spécialisés de l’OFPER.[^22]
 
 ###### Art. 27 Droit d’accès des employés
 
@@ -280,7 +300,10 @@ L’IGDP comprend les modules suivants:
 - d. gestion du temps, pour la gestion des données relatives au temps de travail;
 - e. gestion des coûts de personnel, pour la planification et le contrôle de gestion des coûts de personnel;
 - f. développement du personnel, pour le plan de carrière et la planification du développement des employés;
-- g. gestion des déplacements, pour la saisie et le décompte des déplacements, y compris les coûts de déplacement et les frais correspondants.
+- g. gestion des déplacements, pour la saisie et le décompte des déplacements, y compris les coûts de déplacement et les frais correspondants;
+- h.[^23] introduction du personnel, pour la gestion des données personnelles des nouveaux employés;
+- i.[^24] données de base servant à l’établissement des certificats de travail;
+- j.[^25] gestion des absences consécutives à une maladie ou un accident.
 
 ###### Art. 33 Traitement des données
 
@@ -299,11 +322,11 @@ L’IGDP comprend les modules suivants:
 Les données, y compris les données sensibles, contenues dans l’IGDP peuvent être communiquées à d’autres systèmes d’information:
 
 - a. si pour l’autre système d’information il existe une base légale pour la communication des données et une base légale formelle pour la communication de données sensibles;
-- b. si le système d’information a été annoncé au Préposé fédéral à la protection des données, à l’exception des fichiers visés à l’art. 18 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^10];
+- b. si le système d’information a été annoncé au Préposé fédéral à la protection des données, à l’exception des fichiers visés à l’art. 18 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^26];
 - c. si un règlement de traitement a été établi pour ce système d’information;
 - d. s’il n’existe pas d’exigence de sécurité accrue pour les données des employés.
 
-<sup>2</sup> La communication des données a lieu par le biais de la base centralisée des identités visée à l’art. 13 de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^11], pour autant que les données soient disponibles.
+<sup>2</sup> La communication des données a lieu par le biais de la base centralisée des identités visée à l’art. 13 de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^27], pour autant que les données soient disponibles.
 
 <sup>3</sup> La communication des données peut se faire via un distributeur.
 
@@ -348,17 +371,17 @@ Le système d’information pour le contrôle de gestion du personnel contient l
 - a. données relatives à la santé en lien avec les rapports de travail, notamment absences consécutives à une maladie ou un accident;
 - b. données relatives aux prestations et aux compétences.
 
-<sup>2</sup> Les données destinées au système d’information pour le contrôle de gestion du personnel sont reprises de l’IGDP. Elles ne doivent pas être modifiées.
+<sup>2</sup> Les données destinées au système d’information pour le contrôle de gestion du personnel sont reprises de l’IGDP.[^28]
 
 <sup>3</sup>
 
 Les données relatives à la gestion du temps dans le système d’information pour le contrôle de gestion du personnel sont reprises également des systèmes suivants:
 
-- a. systèmes d’information nécessaires aux processus de soutien dans les domaines des finances et de la logistique de l’administration fédérale, visés aux art. 42 à 47 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^12];
-- b. système d’information pour la gestion intégrée des ressources, visé aux art. 179*a* à 179*f* de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^13];
-- c. système d’information sur le personnel de la Pharmacie de l’armée, visé aux art. 72*g*<sup>septies</sup> à 72*g*<sup>undecies</sup> de l’ordonnance du 16 décembre 2009 sur le système d’information de l’armée (OSIAr)[^14];
+- a. systèmes d’information nécessaires aux processus de soutien dans les domaines des finances et de la logistique de l’administration fédérale, visés aux art. 42 à 47 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^29];
+- b. système d’information pour la gestion intégrée des ressources, visé aux art. 179*a* à 179*f* de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^30];
+- c. système d’information sur le personnel de la Pharmacie de l’armée, visé aux art. 72*g*<sup>septies</sup> à 72*g*<sup>undecies</sup> de l’ordonnance du 16 décembre 2009 sur le système d’information de l’armée (OSIAr)[^31];
 - d. système d’information sur le personnel des unités administratives du DDPS hors du Groupement Défense, visé aux art. 72*j* à 72*j*<sup>sexies</sup> OSIAr;
-- e. système d’information « Perizoll », visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^15] [^16].
+- e. système d’information « Perizoll », visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^32] [^33].
 
 <sup>4</sup> Les données contenues dans le système d’information pour le contrôle de gestion du personnel sont énumérées à l’annexe 4.
 
@@ -378,7 +401,20 @@ Le système d’information pour le contrôle de gestion du personnel comprend l
 
 <sup>1</sup> Les services du personnel, les centres de services spécialisés dans la gestion du personnel, les services financiers, les domaines spécialisés de l’OFPER et les services d’assistance technique traitent les données pour autant que l’exécution de leurs tâches l’exige.
 
+<sup>1bis</sup> Les employés peuvent consulter leurs propres données, notamment les données relatives au temps de travail, pour autant qu’ils disposent d’un droit d’accès.[^34]
+
+<sup>1ter</sup> Les supérieurs hiérarchiques peuvent consulter les données de leurs collaborateurs, notamment les données relatives au temps de travail, pour autant qu’ils disposent d’un droit d’accès.[^35]
+
 <sup>2</sup> L’étendue des droits de traitement est réglée à l’annexe 4.
+
+###### Art. 42a[^36] Communication des données
+
+Les données, y compris les données sensibles, contenues dans le système d’information pour le contrôle de gestion du personnel peuvent être communiquées à d’autres systèmes d’information:
+
+- a. si pour l’autre système d’information il existe une base légale pour la communication des données et une base légale formelle pour la communication des données sensibles;
+- b. si le système d’information a été déclaré au Préposé fédéral à la protection des données et à la transparence, à l’exception des fichiers visés à l’art. 18 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^37];
+- c. si un règlement de traitement a été établi pour ce système d’information, et
+- d. s’il n’existe pas d’exigence de sécurité accrue pour les données des employés.
 
 ###### Art. 43 Conservation, archivage et destruction
 
@@ -428,7 +464,7 @@ Les participants aux cours, les responsables de la formation et de l’encadreme
 Les services responsables collectent les données pour le LMS de la Confédération:
 
 - a. auprès des participants aux cours;
-- b. dans la base centralisée des identités visée à l’art. 13 OIAM[^17].
+- b.[^38] dans l’IGDP.
 
 ###### Art. 50 Conservation, archivage et destruction
 
@@ -472,7 +508,7 @@ La durée de conservation est de cinq ans dans les cas suivants:
 Elle est de dix ans dans les cas suivants:
 
 - a. conseils et soutien dans les domaines de la gestion des revenus et du règlement des dettes;
-- b. décisions concernant les demandes de prestations au sens de l’ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération[^18];
+- b. décisions concernant les demandes de prestations au sens de l’ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération[^39];
 - c. affectations des moyens financiers destinés à l’intégration professionnelle de personnes handicapées dans l’administration fédérale.
 
 <sup>4</sup> Les demandes d’affectation des moyens financiers au sens de l’al. 3, let. c, sont conservées par l’OFPER pendant les dix ans qui suivent l’affectation des moyens financiers.
@@ -501,63 +537,25 @@ La CSPers octroie dans chaque cas d’espèce, aux personnes et aux services au 
 
 La CSPers est responsable de son système d’information.
 
-# Chapitre 8 Données relatives à la santé
-
-## Section 1 Dispositions générales
+# Chapitre 8[^40] Données relatives à la santé
 
 ###### Art. 59 Contenu du dossier médical
 
-Le dossier médical peut contenir notamment les données énumérées à l’annexe 7.
+Les médecins chargés de réaliser des expertises médicales ne peuvent communiquer à l’unité administrative ou à des tiers des données relatives à la santé que si les exigences énoncées à l’art. 28, al. 2 à 4, LPers sont remplies.
 
-###### Art. 60 Communication de données au médecin de confiance
+###### Art. 60 à 66
 
-Si le service médical estime que les renseignements contenus dans le dossier médical sont préjudiciables à l’employé, il peut communiquer les données à un médecin de confiance désigné par l’employé.
-
-###### Art. 61 Communication de données à des tiers
-
-<sup>1</sup> Seules les conclusions des constats médicaux établis par le service médical sont communiquées au service du personnel. Le contenu du dossier médical n’est communiqué au service du personnel ou à des tiers que si l’employé a donné préalablement son consentement écrit.
-
-<sup>2</sup> Si l’employé ne donne pas son consentement, le service juridique de l’OFPER est le service compétent selon l’art. 28, al. 3, LPers pour autoriser la communication de données relatives à la santé ou de dossiers médicaux.
-
-###### Art. 62 Conservation, archivage et destruction
-
-<sup>1</sup> Le dossier médical des employés et des candidats est conservé par le service médical.
-
-<sup>2</sup> Le dossier médical des employés est conservé pendant les 40 ans qui suivent la fin des rapports de travail.
-
-<sup>3</sup> Le dossier médical des candidats qui n’ont pas été engagés est conservé au maximum pendant dix ans.
-
-<sup>4</sup> Les unités administratives informent le service médical de la fin des rapports de travail des employés et du non-engagement de candidats.
-
-<sup>5</sup> À l’expiration du délai de conservation, les données sont proposées aux Archives fédérales. Les données jugées sans valeur archivistique par les Archives fédérales sont détruites.
-
-## Section 2 Système d’information du service médical
-
-###### Art. 63 But
-
-Le système d’information du service médical sert à la gestion, à l’exploitation et à l’archivage électroniques des dossiers des employés et des candidats.
-
-###### Art. 64 Accès aux données
-
-Le service médical octroie dans chaque cas d’espèce à ses collaborateurs, selon leur fonction et leur rôle dans l’application, un droit d’accès temporaire et limité à une partie du contenu.
-
-###### Art. 65 Journalisation
-
-<sup>1</sup> Les accès au système informatique du service médical et les modifications qui y sont apportées font en permanence l’objet d’un procès-verbal.
-
-<sup>2</sup> Les procès-verbaux sont conservés pendant un an.
-
-<sup>3</sup> Ils peuvent être analysés par le service compétent de l’OFPER afin de vérifier le respect des prescriptions en matière de protection des données.
-
-###### Art. 66 Responsabilité
-
-Le service médical est responsable de son système d’information.
+*Abrogés*
 
 # Chapitre 9 Dispositions finales
 
 ###### Art. 67 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées à l’annexe 8.
+
+###### Art. 67a[^41] Disposition transitoire relative à la modification du 19 octobre 2022
+
+L’OFPER conserve le dossier médical des employés et des candidats pendant dix ans à compter de l’entrée en vigueur de la modification du 19 octobre 2022, pour autant que ce dossier ait été créé avant le 1<sup>er</sup> janvier 2021.
 
 ###### Art. 68 Entrée en vigueur
 
@@ -605,7 +603,9 @@ Curriculum vitae
 
 Certificats, diplômes, références
 
-Autres documents
+Autres documents mis à la disposition de l’employeur par le candidat
+
+Sources documentaires
 
 Annexe 2
 
@@ -648,11 +648,11 @@ Annexe 2
 
 ## 5 Santé
 
-- 5.1 Attestation médicale d’aptitude à l’entrée
-- 5.2 Évaluation de l’aptitude médicale
+- 5.1 Évaluation de l’aptitude au travail réalisée lors de l’entrée en service des personnes qui exercent des fonctions déterminantes pour la sécurité
+- 5.2 Évaluation de l’aptitude au travail réalisée pendant les rapports de travail des personnes qui exercent des fonctions déterminantes pour la sécurité
 - 5.3 Certificats médicaux
 - 5.4 Autorisations accordées aux médecins et aux assurances
-- 5.5 Demandes / avis du service médical
+- 5.5 Mandats confiés aux médecins et expertises médicales des médecins
 - 5.6 Durée des absences pour cause de maladie ou d’accident
 
 ## 6 Assurances en général
@@ -691,7 +691,7 @@ Annexe 3
 
 ### 1.1 Tableau
 
-| Dénomination | OFPER- CCHR (assistance) | Domaine OFPER | OFIT-<br>OFCL (assistance) | Centres de services spécialisés | Services du personnel | Services financiers | Collaborateurs | Supérieurs hiérarchiques |
+| Dénomination | OFPER-CCRH <br>(assistance) | Domaine OFPER | OFIT<br>(assistance) | Centres de services spécialisés | Services <br>du personnel | Services <br>financiers | Collaborateurs | Supérieurs <br>hiérarchiques |
 |---|---|---|---|---|---|---|---|---|
 | Mutation | M1) | S | M2) | M | M | S | S, M3) | S, G |
 | But | 4 | 4 | 5 | 1 | 1 | 2 | 1 | 1, 3 |
@@ -701,8 +701,8 @@ Annexe 3
 
 #### 1.2.1 Dénomination
 
-- CCHR Competence Center Human Resources
-- OFIT-OFCL Office fédéral de l’informatique et de la télécommunication – solution d’entreprise
+- CCRH Centre de compétences Ressources humaines
+- OFIT Office fédéral de l’informatique et de la télécommunication
 
 #### 1.2.2 Mutation
 
@@ -923,33 +923,36 @@ Annexe 4
 
 ### 1.1 Tableau
 
-| Dénomination | OFPER- CCHR (assistance) | Domaine OFPER | OFIT-OFCL (assistance) | Services du personnel / contrôleurs de gestion RH | Services financiers / contrôleurs financiers |
-|---|---|---|---|---|---|
-| Téléchargement / lecture des données | S | S | D/S | S | S |
-| But | Contrôle de gestion | Contrôle de gestion | Contrôle de gestion | Contrôle de gestion | Contrôle de gestion |
-| Étendue | A | A | A | B | C |
+| Dénomination | OFPER-CCRH (assistance) | Domaine OFPER | OFIT <br>(assistance) | Services du<br>personnel / contrôleurs de gestion RH | Services financiers / contrôleurs financiers | Collaborateurs | Supérieurs hiérarchiques |
+|---|---|---|---|---|---|---|---|
+| Téléchargement / lecture des données | S/SI | S/SI | L/S/SI | S/SI | S | S | S |
+| But | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Étendue | A | A | A | B | C | D | E |
 
 ### 1.2 Légende du tableau
 
 #### 1.2.1 Dénomination
 
-- CCHR Competence Center Human Resources
-- OFIT-OFCL Office fédéral de l’informatique et de la télécommunication – solution d’entreprise
+- CCRH Centre de compétences Ressources humaines
+- OFIT Office fédéral de l’informatique et de la télécommunication
 
 #### 1.2.2 Téléchargement / lecture des données
 
-- D Téléchargement des données
+- L Téléchargement
 - S Lecture
+- SI Simulation
 
 #### 1.2.3 But
 
-- Contrôle de gestion
+- 1 Contrôle de gestion
 
 #### 1.2.4 Étendue
 
 - A Toute l’administration fédérale
 - B Propre périmètre comptable
-- C Uniquement contrôle de gestion du personnel dans le propre périmètre comptable
+- C Contrôle de gestion du personnel dans le propre périmètre comptable
+- D Propres données
+- E Données des subordonnés
 
 ## 2 Données saisies
 
@@ -1099,17 +1102,17 @@ Annexe 5
 
 ## Données personnelles
 
-- 1. Numéro personnel*
-- 2. Nom*
-- 3. Prénom*
-- 4. Sexe*
+- 1. Numéro personnel
+- 2. Nom
+- 3. Prénom
+- 4. Sexe
 - 5. Date de naissance
-- 6. Langue de correspondance*
-- 7. Adresse électronique professionnelle*
-- 8. Unité organisationnelle*
-- 9. Adresse professionnelle*
-- 10. Fonction*
-- 11. Identificateurs personnels locaux*
+- 6. Langue de correspondance
+- 7. Adresse électronique professionnelle
+- 8. Unité organisationnelle
+- 9. Adresse professionnelle / adresse privée
+- 10. Fonction
+- 11. Identificateurs personnels locaux
 - 12. Numéro de téléphone mobile (communiqué volontairement et saisi par la personne elle-même)
 - 13. Succès de la formation (tests réussis / non réussis)
 - 14. État d’avancement de la formation (non commencée / en cours / terminée)
@@ -1117,7 +1120,6 @@ Annexe 5
 - 16. Inscriptions à des cours / annulations de cours / participations à des cours
 - 17. Capacités et compétences acquises dans le cadre des cours accomplis
 - 18. Rôle dans le LMS (participant au cours, formateur, administrateur des cours)
-- * Données provenant de la base centralisée des identités
 
 Annexe 6
 
@@ -1145,27 +1147,6 @@ Annexe 6
 
 Annexe 7
 
-(art. 59)
-
-# Données du dossier médical
-
-## 1 Données de base
-
-- 1.1 Coordonnées (nom, prénom, date de naissance, numéro AVS, profession, qualifications, fonction, supérieur hiérarchique, etc.)
-- 1.2 Médecins et hôpitaux
-- 1.3 Catégories professionnelles
-- 1.4 Services et lieux de service
-- 1.5 Unité d’imputation
-
-## 2 Cas concrets
-
-- 2.1 Correspondance (services, rapports médicaux, collaborateurs ou leurs représentants, par ex. avocat, syndicat, etc.)
-- 2.2 Saisie des prestations
-- 2.3 Fixations de dates
-- 2.4 Résultats des examens
-- 2.5 Diagnostics
-- 2.6 Aptitude médicale
-
 Annexe 8
 
 (art. 67)
@@ -1174,31 +1155,54 @@ Annexe 8
 
 I
 
-L’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération[^19] est abrogée.
+L’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération[^42] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^20]
+…[^43]
 
 [^1]: RS 172.220.1
 [^2]: RS 235.2
-[^3]: RS 172.220.111.3
-[^4]: RS 220
-[^5]: RS 412.10
-[^6]: RS 172.220.111.9
-[^7]: RS 510.91
-[^8]: RS 510.911
-[^9]: RS 151.1
-[^10]: RS 235.11
-[^11]: RS 172.010.59
-[^12]: RS 611.01
-[^13]: RS 510.91
-[^14]: RS 510.911
-[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^16]: RS 631.061
-[^17]: RS 172.010.59
-[^18]: RS 172.222.023
-[^19]: [RO 2011 5589, 2013 1617 2209 ch. III, 2015 4095]
-[^20]: Les mod. peuvent être consultées au RO 2017 7271.
+[^3]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^4]: RS 172.220.111.3
+[^5]: RS 220
+[^6]: RS 412.10
+[^7]: RS 172.220.111.9
+[^8]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^9]: RS 510.91
+[^10]: RS 510.911
+[^11]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^13]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^14]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^16]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^18]: RS 151.1
+[^19]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^23]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^24]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^25]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^26]: RS 235.11
+[^27]: RS 172.010.59
+[^28]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^29]: RS 611.01
+[^30]: RS 510.91
+[^31]: RS 510.911
+[^32]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^33]: RS 631.061
+[^34]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^35]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^36]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^37]: RS 235.11
+[^38]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^39]: RS 172.222.023
+[^40]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^41]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^42]: [RO 2011 5589, 2013 1617 2209 ch. III, 2015 4095]
+[^43]: Les mod. peuvent être consultées au RO 2017 7271.
