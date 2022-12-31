@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/221233/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.01
 
 Personalgesetz (PG)
-vom 16.09.2004 (Stand 01.05.2021)
+vom 16.09.2004 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -373,9 +373,78 @@ das Verfahren der Datenbearbeitung,
 den Zugriff auf die Daten und die entsprechenden Zuständigkeiten,
 die technischen und die organisatorischen Massnahmen zur Gewährleistung der Datensicherheit und zur Verhinderung von Missbräuchen.
 
+1.5 Bearbeitung von Personendaten
+Art. 12f
+Personalinformationssystem
+1
+Die Finanzdirektion betreibt im Rahmen eines Enterprise Resource Planning
+Systems (ERP) ein Personalinformationssystem, in dem Daten über Personen
+bearbeitet werden, die zur Aufgabenerfüllung gemäss diesem Gesetz notwendig sind.
+
 153.01
 
 8
+
+Im Personalinformationssystem wird die Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)1) bearbeitet.
+2
+
+3
+
+Soweit es zur Aufgabenerfüllung gemäss diesem Gesetz zwingend notwendig
+ist, werden im Personalinformationssystem besonders schützenswerte Personendaten über Folgendes bearbeitet:
+a
+b
+c
+d
+e
+f
+
+die religiöse Zugehörigkeit,
+die politischen Ansichten und Zugehörigkeiten,
+die Leistungsbeurteilung,
+die Gesundheit,
+Massnahmen zur sozialen Hilfe oder fürsorgerischen Betreuung,
+Strafverfahren sowie administrative und strafrechtliche Sanktionen.
+4
+Soweit es zur Aufgabenerfüllung gemäss diesem Gesetz zwingend notwendig
+ist,
+a
+b
+
+können im Personalinformationssystem aus zentralen Personendatensammlungen des Kantons besonders schützenswerte Daten nach Absatz
+3 abgerufen werden, einschliesslich früherer Daten,
+darf im Personalinformationssystem ein Profiling nach der anwendbaren
+Gesetzgebung vorgenommen werden.
+
+Art. 12g
+Bekanntgabe von Personendaten
+1
+Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Institutionen,
+unter Vorbehalt besonderer Geheimhaltungspflichten,
+a
+b
+
+können Personendaten anderen kantonalen Stellen bekanntgeben, soweit
+dies für die Aufgabenerfüllung notwendig ist,
+dürfen besonders schützenswerte Daten anderen kantonalen Stellen bekannt geben, soweit es für die Aufgabenerfüllung zwingend notwendig ist.
+
+Art. 12h
+Verantwortlichkeit
+1
+Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Institutionen
+sind für die Einhaltung der Datenschutzvorschriften verantwortlich.
+Art. 12i
+Weitergehende Datenschutzanforderungen
+1
+Weitergehende Datenschutzanforderungen an das Personalinformationssystem regelt der Regierungsrat durch Verordnung.
+
+1)
+
+SR 831.10
+
+9
+
+153.01
 
 2 Begründung, Änderung und Beendigung des
 Arbeitsverhältnisses
@@ -425,9 +494,9 @@ Wenn die Gründe für die vorläufige Einstellung im Amt entfallen, wird die Ein
 Ein allfälliges Verfahren zur Beendigung des Arbeitsverhältnisses ist innert
 angemessener Frist zu eröffnen.
 
-9
-
 153.01
+
+10
 
 Die Einstellung im Amt soll nur so lange dauern, als es die rasche Durchführung des Verfahrens zur Beendigung des Arbeitsverhältnisses erfordert.
 5
@@ -468,9 +537,9 @@ Abweichungen sind insbesondere zulässig für Beendigungsfristen und -gründe, F
 Nebenbeschäftigung, Ferien und Urlaub.
 2
 
-153.01
+11
 
-10
+153.01
 
 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss des
 Arbeitsvertrags zuständig ist, sind es die Direktionen oder die Staatskanzlei sowie die diesem Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit
@@ -513,9 +582,9 @@ Artikel 13 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbeh
 
 BSG 161.1
 
-11
-
 153.01
+
+12
 
 Art. 21
 Stellenbesetzung
@@ -562,9 +631,9 @@ Kündigung durch die Angestellten *
 Die Angestellten können das Arbeitsverhältnis schriftlich unter Wahrung einer
 Frist von drei Monaten jeweils auf Ende eines Monats kündigen. *
 
-153.01
+13
 
-12
+153.01
 
 Art. 25
 Kündigung durch die Anstellungsbehörde *
@@ -611,9 +680,9 @@ Abweichungen von diesem Gesetz sind zulässig betreffend Kündigungsfrist
 darf. Überdies können Beiträge an die Kosten einer externen Unterstützung bei
 der beruflichen Neuorientierung gewährt werden.
 
-13
-
 153.01
+
+14
 
 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss der
 Austrittsvereinbarung zuständig ist, sind es die Direktionen oder die Staatskanzlei sowie für ihren jeweiligen Bereich die diesem Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit im Einvernehmen mit der zuständigen
@@ -651,9 +720,9 @@ betroffen sind.
 
 SR 151.1
 
-153.01
+15
 
-14
+153.01
 
 Kündigungen, die während einer Sperrfrist erklärt werden, sind nichtig. Bei
 Arbeitsverhältnissen, die vor Beginn einer Sperrfrist gekündigt worden sind,
@@ -704,9 +773,9 @@ Der Arbeitsweg hat unter Berücksichtigung des Wohnortes der von der
 Entlassung bedrohten Person und ihrer persönlichen Verhältnisse keine
 besondere Härte zur Folge.
 
-15
-
 153.01
+
+16
 
 c
 
@@ -749,9 +818,9 @@ Invalidenrente und, bei Vorliegen der Voraussetzungen, auf Kinderrenten,
 wenn sie zum Zeitpunkt der Auflösung das 56. Lebensjahr vollendet haben und
 mindestens 16 Beitragsjahre bei der Vorsorgeeinrichtung nachweisen. *
 
-153.01
+17
 
-16
+153.01
 
 Die Sonderrente wird bis zum Erreichen des vollen reglementarischen Altersrentenanspruchs ausgerichtet. *
 2
@@ -791,9 +860,9 @@ Finanzdirektion betroffen ist. *
 Der Regierungsrat stellt das Verschulden fest, wenn er Anstellungsbehörde
 ist. Die zuständige Behörde gemäss Absatz 2 kann den Entscheid der Verschuldensfeststellung an den Regierungsrat überweisen, wenn das Verschulden verwaltungsintern umstritten ist. *
 
-17
-
 153.01
+
+18
 
 Die diesem Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit
 stellen, wenn sie Anstellungsbehörde gemäss Artikel 19 sind, das Verschulden
@@ -834,9 +903,9 @@ d * die Geschäftsprüfungskommission des Grossen Rates für die Staatsschreiber
 den Generalsekretär des Grossen Rates und für die Beauftragte oder den
 Beauftragten für Datenschutz,
 
-153.01
+19
 
-18
+153.01
 
 e * die Finanzkommission des Grossen Rates für die Vorsteherin oder den
 Vorsteher der Finanzkontrolle,
@@ -886,10 +955,10 @@ Die Behörde nach Absatz 4 beantragt die Abberufung, wenn Unfähigkeit, dauerhaf
 oder ein anderer wichtiger Grund die Fortsetzung der Amtsführung unzumutbar
 machen.
 
-19
+153.01
 4
 
-153.01
+20
 
 Zuständig für die Antragstellung sind
 
@@ -935,9 +1004,9 @@ durch die Anstellungsbehörde verpflichtet werden, an einem bestimmten Ort
 oder in einem bestimmten Gebiet zu wohnen. Ferner kann ihnen eine Dienstwohnung zugewiesen werden. *
 3
 
-153.01
+21
 
-20
+153.01
 
 Art. 46
 Personaldaten
@@ -976,17 +1045,15 @@ das sich über die Art und Dauer des Arbeitsverhältnisses sowie über ihre Leis
 Wenn es gewünscht wird, erhalten sie eine Bestätigung, die sich auf Angaben
 über die Art und Dauer des Arbeitsverhältnisses beschränkt.
 
-21
-
 153.01
+
+22
 
 Art. 50a * Melderecht bei Missständen und Schutz
 1
-Wer der Meldestelle für Missstände gemäss Artikel 17a des Gesetzes vom 1.
-Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz,
-KFKG)1) eine Meldung im guten Glauben erstattet oder bei der Abklärung Unterstützung leistet, darf deswegen im Anstellungsverhältnis nicht benachteiligt
-werden. Als Benachteiligung gelten insbesondere Kündigung, Zurückstufung in
-der Hierarchie, Versetzung, Verweigerung der Beförderung oder des Gehaltsaufstiegs sowie die bewusste Beeinträchtigung psychischer Art und deren Duldung.
+Wer der Meldestelle Missstände gemäss Artikel 40 bis 43 des Kantonalen Finanzkontrollgesetzes vom 7. März 2022 (KFKG) 1) eine Meldung im guten Glauben erstattet oder bei der Abklärung Unterstützung leistet, darf deswegen im
+Anstellungsverhältnis nicht benachteiligt werden. Als Benachteiligung gelten
+insbesondere Kündigung, Zurückstufung in der Hierarchie, Versetzung, Verweigerung der Beförderung oder des Gehaltsaufstiegs sowie die bewusste Beeinträchtigung psychischer Art und deren Duldung. *
 2
 
 Wer wegen einer solchen Meldung oder der Unterstützung bei der Abklärung
@@ -1014,45 +1081,44 @@ Pflicht zur Abgabe der für die Ausübung des öffentlichen Amtes bezogenen
 Entschädigung festlegen. *
 3
 
-1)
-
 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
-
-BSG 622.1
-
-153.01
-
-22
 
 Art. 52a * Kantonsvertretungen
 1
 Mitarbeiterinnen und Mitarbeiter, die den Kanton namentlich in Verwaltungsräten, Verwaltungen, Stiftungsräten und Aufsichtskommissionen vertreten, nehmen diese Mandate während der Arbeitszeit wahr.
+1)
+
+BSG 622.1
+
+23
 2
+
+153.01
 
 Sämtliche Entschädigungen aus solcher Tätigkeit stehen dem Kanton zu.
 
-Der Regierungsrat kann einer Mitarbeiterin oder einem Mitarbeiter während
-der Dauer der Ausübung eines Mandats gemäss Absatz 1 eine funktionsbezogene Zulage im Sinne von Artikel 87 gewähren. Er berücksichtigt dabei insbesondere die mit dem Mandat verbundene Verantwortung.
 3
 
-4
-
+Der Regierungsrat kann einer Mitarbeiterin oder einem Mitarbeiter während
+der Dauer der Ausübung eines Mandats gemäss Absatz 1 eine funktionsbezogene Zulage im Sinne von Artikel 87 gewähren. Er berücksichtigt dabei insbesondere die mit dem Mandat verbundene Verantwortung.
 Für die Arbeitnehmer- und Arbeitgebervertretung des Kantons in der BPK und
 der BLVK sind die Absätze 1 bis 3 nicht anwendbar. Für diese Mandate gilt Artikel 53 sinngemäss.
+4
+
 Art. 53
 Nebenbeschäftigungen
 1
 Die Ausübung einer Nebenbeschäftigung ist nur zulässig, wenn sie die Aufgabenerfüllung nicht beeinträchtigt und mit der beruflichen Tätigkeit vereinbar ist.
-Eine Bewilligung der Aufsichtsbehörde ist erforderlich, sofern Arbeitszeit beansprucht wird. Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinnahmen verbunden werden.
 2
 
-3
-
+Eine Bewilligung der Aufsichtsbehörde ist erforderlich, sofern Arbeitszeit beansprucht wird. Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinnahmen verbunden werden.
 Für die Benutzung kantonaler Einrichtungen für private Zwecke, insbesondere
 zum Erzielen eines Nebenerwerbseinkommens, ist eine kostendeckende Benutzungsgebühr zu leisten.
-Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann bestimmte Nebenbeschäftigungen generell zulassen oder als unzulässig bezeichnen.
+3
+
 4
 
+Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann bestimmte Nebenbeschäftigungen generell zulassen oder als unzulässig bezeichnen.
 Art. 54
 Ersatz von Personen- oder Sachschaden
 1
@@ -1061,10 +1127,6 @@ einen Personen- oder Sachschaden, der weder von einem Dritten noch vom
 Arbeitgeber auf Grund einer anderen Regelung ersetzt wird, leistet der Arbeitgeber auf Gesuch hin Ersatz, sofern die Schädigung nicht ausschliesslich auf
 ihr Verschulden zurückzuführen ist. Der Ersatz kann bei Mitverschulden gekürzt werden.
 
-23
-
-153.01
-
 3.2 Pflichten
 Art. 55
 Grundsatz
@@ -1072,6 +1134,11 @@ Grundsatz
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, die Interessen des
 Arbeitgebers zu wahren und ihre Aufgaben gegenüber der Bevölkerung und
 dem Arbeitgeber rechtmässig, gewissenhaft, wirtschaftlich und initiativ zu erfüllen.
+
+153.01
+
+24
+
 Art. 56
 Mitwirkung bei der Ausbildung
 1
@@ -1092,10 +1159,10 @@ und Stellvertreter, für Amtsvorsteherinnen und Amtsvorsteher, für die hauptamt
 Stellvertreterinnen und Stellvertreter sowie für weitere vergleichbare Funktionen gilt die Vertrauensarbeitszeit.
 2
 
+Diese Mitarbeiterinnen und Mitarbeiter
+
 a
 b
-
-Diese Mitarbeiterinnen und Mitarbeiter
 
 sind von der Arbeitszeiterfassung befreit,
 erhalten zwei der folgenden Leistungen gemäss ihrer Wahl:
@@ -1109,11 +1176,7 @@ haben Anrecht auf den maximalen Ferienanspruch.
 3
 Der Regierungsrat kann die Vertrauensarbeitszeit für weitere Funktionen oder
 Mitarbeiterinnen und Mitarbeiter in anderen Gehaltsklassen vorsehen.
-
-153.01
 4
-
-24
 
 Er regelt die Einzelheiten durch Verordnung.
 
@@ -1122,21 +1185,26 @@ Amtsgeheimnis, Aussagen vor Gericht
 1
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, über die Angelegenheiten zu schweigen, die ihnen in ihrer dienstlichen Stellung zur Kenntnis gelangen und die ihrer Natur nach oder nach besonderer Vorschrift geheim zu halten
 sind. Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
-2
+
+25
+
+153.01
 
 Über diese Angelegenheiten dürfen Mitarbeiterinnen und Mitarbeiter vor Gerichten, vor andern verwaltungsunabhängigen Justizbehörden, in erstinstanzlichen Verwaltungsverfahren sowie im verwaltungsinternen Beschwerdeverfahren nur aussagen, wenn die zuständige Behörde sie dazu ermächtigt. Für Organe der gerichtlichen Polizei gilt eine generelle Ermächtigung. *
+2
+
+3
+
 Zuständig für die Ermächtigung zur Aussage ist die Aufsichtsbehörde. Ist der
 Regierungsrat Aufsichtsbehörde, liegt die Zuständigkeit bei der betreffenden
 Direktion oder der Staatskanzlei. *
-3
-
-4
-
 Die Ermächtigung darf nur verweigert werden, wenn überwiegende öffentliche
 oder private Interessen es verlangen.
-Die Mitteilungsrechte und -pflichten nach der besonderen Gesetzgebung bleiben vorbehalten.
+4
+
 5
 
+Die Mitteilungsrechte und -pflichten nach der besonderen Gesetzgebung bleiben vorbehalten.
 Art. 59
 Ausstandspflicht
 1
@@ -1146,59 +1214,25 @@ a
 b
 c*
 
-d
-e
-f
-
 in der Sache ein persönliches Interesse haben,
 an einem Vorentscheid mitgewirkt haben,
 mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten
 Grade verwandt oder verschwägert oder durch Ehe, eingetragene Partnerschaft, faktische Lebensgemeinschaft oder Adoption verbunden sind,
 wobei die Auflösung der Ehe oder der eingetragenen Partnerschaft den
 Ausstandsgrund nicht aufhebt,
+d
 die gesetzlichen Voraussetzungen für das Amt nicht mehr erfüllen,
+e
 eine Partei vertreten haben oder für eine Partei in der gleichen Sache tä tig gewesen sind,
+f
 aus anderen Gründen in der Sache befangen sein könnten.
-
-25
-
-153.01
-
-Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)).
 2
-
+Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)).
 Art. 60
 Geistiges Eigentum
 1
 Immaterielle Arbeitsergebnisse, welche die Mitarbeiterinnen und Mitarbeiter in
 Erfüllung ihrer dienstrechtlichen Verpflichtungen sowie in Ausübung der beruflichen Tätigkeit schaffen, gelten ohne weiteres als dem Arbeitgeber abgetreten.
-2
-
-Im Rahmen der Ausübung der beruflichen Tätigkeit, aber ausserhalb der Erfüllung der dienstrechtlichen Verpflichtungen geschaffene immaterielle Arbeitsergebnisse sind dem Arbeitgeber bekannt zu geben; dieser kann sie gegen Bezahlung einer angemessenen Vergütung innert sechs Monaten ab Bekanntgabe erwerben.
-Die Anstellungsbehörde kann durch Verfügung oder Vertrag ganz oder teilweise auf die Rechte des Arbeitgebers verzichten. *
-3
-
-Art. 61
-Annahme von Geschenken
-1
-Den Mitarbeiterinnen und Mitarbeitern ist es untersagt, Geschenke oder
-andere Vergünstigungen, die im Zusammenhang mit ihrer beruflichen Tätigkeit
-stehen oder stehen könnten, für sich oder für andere anzunehmen oder sich
-versprechen zu lassen.
-2
-
-Von diesem Verbot sind Höflichkeitsgeschenke von geringem Wert ausgenommen.
-
-4 Gehalt und andere finanzielle Leistungen
-4.1 Gehalt
-4.1.1 Allgemeine Bestimmungen
-Art. 62
-Gehaltsanspruch
-1
-Die Mitarbeiterinnen und Mitarbeiter haben während der Dauer des Arbeitsverhältnisses Anspruch auf ein Gehalt und gegebenenfalls auf Zulagen.
-Vom Gehalt wird der Wert von Naturalbezügen in Abzug gebracht. Ihr Wert
-wird durch den Regierungsrat festgesetzt.
-2
 
 1)
 
@@ -1208,6 +1242,33 @@ BSG 155.21
 
 26
 
+Im Rahmen der Ausübung der beruflichen Tätigkeit, aber ausserhalb der Erfüllung der dienstrechtlichen Verpflichtungen geschaffene immaterielle Arbeitsergebnisse sind dem Arbeitgeber bekannt zu geben; dieser kann sie gegen Bezahlung einer angemessenen Vergütung innert sechs Monaten ab Bekanntgabe erwerben.
+2
+
+3
+
+Die Anstellungsbehörde kann durch Verfügung oder Vertrag ganz oder teilweise auf die Rechte des Arbeitgebers verzichten. *
+Art. 61
+Annahme von Geschenken
+1
+Den Mitarbeiterinnen und Mitarbeitern ist es untersagt, Geschenke oder
+andere Vergünstigungen, die im Zusammenhang mit ihrer beruflichen Tätigkeit
+stehen oder stehen könnten, für sich oder für andere anzunehmen oder sich
+versprechen zu lassen.
+Von diesem Verbot sind Höflichkeitsgeschenke von geringem Wert ausgenommen.
+2
+
+4 Gehalt und andere finanzielle Leistungen
+4.1 Gehalt
+4.1.1 Allgemeine Bestimmungen
+Art. 62
+Gehaltsanspruch
+1
+Die Mitarbeiterinnen und Mitarbeiter haben während der Dauer des Arbeitsverhältnisses Anspruch auf ein Gehalt und gegebenenfalls auf Zulagen.
+2
+
+Vom Gehalt wird der Wert von Naturalbezügen in Abzug gebracht. Ihr Wert
+wird durch den Regierungsrat festgesetzt.
 Art. 63
 Grundsatz
 1
@@ -1228,6 +1289,10 @@ die Verhältnisse auf dem Arbeitsmarkt,
 die Teuerungsentwicklung,
 die Finanzlage des Kantons sowie
 die Gehälter der bereits beschäftigten Mitarbeiterinnen und Mitarbeiter.
+
+27
+
+153.01
 
 Art. 64
 Rückforderungen, Verrechnung
@@ -1255,22 +1320,16 @@ Mutterschaftsurlaub
 1
 Die Mitarbeiterinnen haben Anspruch auf bezahlten Mutterschaftsurlaub. Der
 Regierungsrat legt die Dauer unter Berücksichtigung der Dauer des Arbeitsverhältnisses fest.
-
-27
-
-153.01
-
 Art. 67
 Gehaltsfortzahlung für Familienangehörige
 1
 Im Todesfall haben die Familienangehörigen bzw. andere Personen, deren
 Versorgerin die verstorbene Person war, vom Todestag an Anspruch auf das
 Gehalt für den Rest des laufenden Monats und für drei weitere Monate.
-2
-
 Bei einer Aufteilung der Gehaltsfortzahlung auf mehrere Berechtigte darf die
 Gesamtleistungen den Betrag gemäss Absatz 1 nicht übersteigen. Haben Berechtigte Unterhaltsleistungen erhalten, die auf Vertrag oder Urteil beruhen,
 werden diese Leistungen höchstens im bisherigen Umfang längstens drei Monate weiter ausgerichtet. *
+2
 
 4.1.2 Gehaltssystem
 Art. 68
@@ -1278,6 +1337,11 @@ Gehaltsbestandteile
 1
 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell
 festgelegten Gehaltsbestandteil.
+
+153.01
+
+28
+
 Das Grundgehalt bemisst sich nach der für die Funktion massgebenden Gehaltsklasse.
 2
 
@@ -1296,11 +1360,6 @@ Art. 70
 Einreihung der Funktionen
 1
 Der Regierungsrat reiht durch Verordnung jede Funktion in eine Gehaltsklasse ein. Er aktualisiert die Einreihungen periodisch nach Massgabe allfällig veränderter Verhältnisse.
-
-153.01
-
-28
-
 Art. 71
 Anfangsgehalt
 1
@@ -1322,16 +1381,21 @@ Individueller Gehaltsaufstieg
 1
 Der Aufstieg vom Grundgehalt zum maximalen Gehalt erfolgt mittels Gehaltsstufen. Der Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung
 fest.
-2
+
+29
+
+153.01
 
 Der Gehaltsaufstieg stützt sich auf die Leistungs- und Verhaltensbeurteilung
 nach Artikel 48. Überdies kann eine für die Ausübung der Funktion dienliche
 Fort- und Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
+2
+
+3
+
 Ausnahmsweise kann einzelnen Mitarbeiterinnen und Mitarbeitern oder einer
 Berufsgruppe ein ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es
 die besonderen Verhältnisse erfordern.
-3
-
 4
 
 Auf den Gehaltsaufstieg besteht kein Anspruch.
@@ -1346,11 +1410,6 @@ Ausnahmen von der Leistungs- und Verhaltensbeurteilung
 Der Regierungsrat bestimmt die Funktionen, deren Tätigkeit eine gehaltsrelevante Leistungs- und Verhaltensbeurteilung als unzweckmässig erscheinen
 lässt. Er legt für diese Funktionen den Gehaltsaufstieg oder die Gehaltshöhe
 fest.
-
-29
-
-153.01
-
 Art. 74
 Genereller Gehaltsaufstieg
 1
@@ -1365,21 +1424,24 @@ Finanzierung des Gehaltsaufstiegs
 1
 Der Regierungsrat legt jährlich den Anteil der Gehaltssumme fest, der für den
 generellen und individuellen Gehaltsaufstieg zur Verfügung steht.
-Der Anteil für den individuellen Gehaltsaufstieg wird so festgelegt, dass die
-Ziele des Gehaltssystems erreicht werden können. *
 2
 
-3
-
+Der Anteil für den individuellen Gehaltsaufstieg wird so festgelegt, dass die
+Ziele des Gehaltssystems erreicht werden können. *
 In ausserordentlichen Finanzlagen kann der Anteil reduziert werden. Zumindest der Gehaltsaufstieg, der sich innerhalb der im genehmigten Voranschlag
 eingestellten Lohnsumme finanzieren lässt, ist jedoch zu gewähren. *
-Der Regierungsrat kann zur Aufhebung von Gehaltsrückständen zusätzlich
-Mittel zur Verfügung stellen. *
+3
+
 4
 
+Der Regierungsrat kann zur Aufhebung von Gehaltsrückständen zusätzlich
+Mittel zur Verfügung stellen. *
+Er berichtet dem Grossen Rat periodisch über die Verwendung des Gehaltssummenanteils für den individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg.
 5
 
-Er berichtet dem Grossen Rat periodisch über die Verwendung des Gehaltssummenanteils für den individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg.
+153.01
+
+30
 
 4.1.3 Besondere Entschädigungen
 Art. 76
@@ -1387,23 +1449,18 @@ Auslagenersatz
 1
 Den Mitarbeiterinnen und Mitarbeitern werden Auslagen ersetzt, die bei der
 Aufgabenerfüllung entstanden sind.
-Der Regierungsrat regelt das Nähere und legt die Entschädigungsansätze
-fest.
 2
 
+Der Regierungsrat regelt das Nähere und legt die Entschädigungsansätze
+fest.
 Art. 77
 Besondere Verhältnisse
 1
 Der Regierungsrat regelt die zusätzliche Entschädigung oder Abgeltung für
 Arbeit unter besonderen Verhältnissen (Pikett-, Nacht-, Wochenend-, Schichtarbeit u. a.). *
-2
-
 Er bestimmt die Berufsgruppen, die keinen Anspruch auf Entschädigung oder
 Abgeltung haben.
-
-153.01
-
-30
+2
 
 Art. 78
 Entschädigung bei Versetzung
@@ -1433,6 +1490,10 @@ Diese wird durch den Regierungsrat oder durch die von ihm ermächtigte Organisat
 
 Vorbehalten bleiben die bundesrechtlich geregelten Entschädigungsansätze.
 
+31
+
+153.01
+
 4.1.4 Sonderregelungen
 Art. 81
 Justizbehörden *
@@ -1456,10 +1517,6 @@ Franken. Der Regierungsrat kann den Betrag der Teuerung anpassen.
 Im Übrigen findet die Spesenregelung für Mitglieder des Regierungsrates
 sinngemäss Anwendung.
 
-31
-
-153.01
-
 4.2 Zulagen
 4.2.1 Familienzulagen *
 Art. 83
@@ -1475,7 +1532,17 @@ Familienausgleichskasse *
 Der Kanton als Arbeitgeber schliesst sich einer bestehenden Familienausgleichskasse an oder beteiligt sich an einer Neugründung.
 Art. 85 *
 
+1)
+2)
+
+SR 836.2
+BSG 832.71
+
 …
+
+153.01
+
+32
 
 4.2.2 Betreuungszulagen
 Art. 86 *
@@ -1505,36 +1572,30 @@ CHF 600
 2
 Eltern von mehr als sechs zulagenberechtigten Kindern erhalten keine
 Betreuungszulage.
-3
-
 Der Anspruch auf Betreuungszulage besteht auch für Mitarbeiterinnen und
 Mitarbeiter, deren Anspruch auf Familienzulagen wegen einer Anspruchskonkurrenz nicht zum Zug kommt. Erhalten beide Elternteile gleichzeitig Betreuungszulagen nach diesem Gesetz oder vergleichbare von andern Arbeitgebern
 ausgerichtete Zulagen, darf der Gesamtbetrag der bezogenen Betreuungszulagen die Obergrenze gemäss Absatz 1 nicht überschreiten.
-1)
-2)
+3
 
-SR 836.2
-BSG 832.71
-
-153.01
-
-32
-
-Für Teilzeitbeschäftigte wird die Betreuungszulage im Verhältnis zum Beschäftigungsgrad ausgerichtet.
 4
 
-5
-
+Für Teilzeitbeschäftigte wird die Betreuungszulage im Verhältnis zum Beschäftigungsgrad ausgerichtet.
 Der Regierungsrat passt die Betreuungszulagen periodisch nach dem für die
 Grundgehälter massgebenden Ansatz (Art. 74) der Teuerung an.
+5
 
 4.2.3 Funktionsbezogene Zulagen
 Art. 87
 1
 Den Mitarbeiterinnen und Mitarbeitern kann für die Übernahme von zusätzlichen Aufgaben oder für die länger dauernde Vertretung eine funktionsbezogene Zulage gewährt werden. *
+2
+
 Der Regierungsrat regelt die Höhe und die Voraussetzungen zur Gewährung
 der Zulagen durch Verordnung.
-2
+
+33
+
+153.01
 
 4.2.4 Arbeitsmarktzulage
 Art. 88
@@ -1564,10 +1625,6 @@ Die Leistungsprämie beträgt pro Jahr und Person höchstens einen Dreizehntel d
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
-33
-
-153.01
-
 Art. 90
 Innovationsprämien
 1
@@ -1589,6 +1646,11 @@ aus einem entsprechenden Entgelt in bar. *
 
 Der Regierungsrat regelt den Umfang der Treueprämie nach Massgabe der
 Dauer des Arbeitsverhältnisses durch Verordnung.
+
+153.01
+
+34
+
 Art. 92
 Weitere Anreizsysteme
 1
@@ -1599,24 +1661,20 @@ Art. 93
 1
 Der Arbeitgeber kann die Kosten für Aus-, Fort- und Weiterbildung der Mitarbeiterinnen und Mitarbeiter ganz oder teilweise übernehmen, soweit er daran
 ein Interesse hat.
+2
+
 Die Gewährung der Beiträge kann mit der Verpflichtung verknüpft werden,
 dass die Beiträge ganz oder teilweise zurückerstattet werden müssen, wenn
 das Arbeitsverhältnis vor einem bestimmten Zeitpunkt beendet wird oder wenn
 die Aus-, Fort- oder Weiterbildung aus Gründen, die bei der betreffenden Person liegen, nicht abgeschlossen wird.
-2
-
-3
-
 Die zuständige Behörde kann zur Regelung der Finanzierung und Rückzahlung von Fort- und Weiterbildungsbeiträgen im Einzelfall öffentlich-rechtliche
 Verträge abschliessen.
-Rückzahlungsverpflichtungen gegenüber anderen Arbeitgeberinnen und
-Arbeitgebern für Bildungsbeiträge können durch den Arbeitgeber abgelöst werden, wenn ein betriebliches Interesse nachgewiesen ist.
+3
+
 4
 
-153.01
-
-34
-
+Rückzahlungsverpflichtungen gegenüber anderen Arbeitgeberinnen und
+Arbeitgebern für Bildungsbeiträge können durch den Arbeitgeber abgelöst werden, wenn ein betriebliches Interesse nachgewiesen ist.
 Der Regierungsrat regelt das Nähere durch Verordnung. Er regelt namentlich
 die Zuständigkeiten sowie die Form und die Modalitäten der Rückzahlungsverpflichtung.
 5
@@ -1634,6 +1692,10 @@ der jährlichen Gehaltssumme nicht übersteigen.
 3
 
 Der Regierungsrat regelt die Einzelheiten.
+
+35
+
+153.01
 
 Art. 94
 Ferien
@@ -1659,10 +1721,6 @@ bei der es sich nicht um Ferien oder arbeitsfreie Tage handelt.
 
 Der Regierungsrat regelt die Gewährung von bezahltem und unbezahltem Urlaub durch Verordnung.
 
-35
-
-153.01
-
 4.6 Verjährung
 Art. 97
 1
@@ -1674,12 +1732,21 @@ Art. 98
 Versicherungen *
 1
 Die Mitarbeiterinnen und Mitarbeiter sind nach den Vorschriften des Bundesgesetzes vom 20. März 1981 über die Unfallversicherung (UVG 1)) versichert.
+Der Regierungsrat kann UVG-Zusatzversicherungen abschliessen und bestimmen, in welchem Umfang sich der Kanton als Arbeitgeber an deren Prämien beteiligt.
 2
 
-Der Regierungsrat kann UVG-Zusatzversicherungen abschliessen und bestimmen, in welchem Umfang sich der Kanton als Arbeitgeber an deren Prämien beteiligt.
+3
+
 Er kann zudem Krankentaggeldversicherungen abschliessen. Der Kanton als
 Arbeitgeber beteiligt sich zur Hälfte an der Prämie. *
-3
+
+1)
+
+SR 832.20
+
+153.01
+
+36
 
 Art. 99
 Berufliche Vorsorge
@@ -1704,14 +1771,6 @@ werden kann, den Schaden selber zu tragen.
 3
 
 Für Verletzungen der körperlichen Integrität und schwere Persönlichkeitsverletzungen haben die Geschädigten Anspruch auf eine angemessene Genugtuung.
-1)
-
-SR 832.20
-
-153.01
-
-36
-
 Art. 101
 
 Haftung von Organisationen oder Personen ausserhalb der
@@ -1719,21 +1778,25 @@ Kantonsverwaltung
 1
 Öffentliche Organisationen des kantonalen Rechts und private Organisationen oder Personen, die unmittelbar mit kantonalen öffentlichen Aufgaben
 betraut sind, haften für den Schaden, den ihre Organe oder Angestellten in Erfüllung ihrer Aufgabe Dritten widerrechtlich zugefügt haben.
+Wird ein Schaden, für den eine Organisation oder eine Person gemäss Absatz 1 haftet, nicht gedeckt, steht der Kanton für den Ausfall ein. In diesem Umfang geht die Forderung der Geschädigten auf den Kanton über.
 2
 
-Wird ein Schaden, für den eine Organisation oder eine Person gemäss Absatz 1 haftet, nicht gedeckt, steht der Kanton für den Ausfall ein. In diesem Umfang geht die Forderung der Geschädigten auf den Kanton über.
 Art. 102
 Rückgriff
 1
 Die verantwortlichen Personen können von Dritten nicht belangt werden.
-Dem Kanton oder der öffentlichen Organisation steht für die den Dritten geleisteten Entschädigungen der Rückgriff auf die verantwortlichen Personen zu,
-sofern diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 2
 
-3
-
+Dem Kanton oder der öffentlichen Organisation steht für die den Dritten geleisteten Entschädigungen der Rückgriff auf die verantwortlichen Personen zu,
+sofern diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
 Mehrere verantwortliche Personen haften gegenüber dem Kanton oder der öffentlichen Organisation anteilsmässig nach dem Grad ihres Verschuldens,
 wenn sie den Schaden gemeinsam verursacht haben.
+3
+
+37
+
+153.01
+
 Der Kanton oder die öffentliche Organisation kann auf die Ansprüche gegenüber den verantwortlichen Personen ganz oder teilweise verzichten, wenn es
 nach den Umständen gerechtfertigt erscheint. Dabei sind insbesondere die
 Entstehung der Schädigung, das bisherige Verhalten und eine allfällige finanzielle Notlage der Betroffenen zu berücksichtigen.
@@ -1751,10 +1814,6 @@ Der Kanton oder die öffentliche Organisation kann auf die Ansprüche gegenüber
 nach den Umständen gerechtfertigt erscheint. Dabei sind insbesondere die
 Entstehung der Schädigung, das bisherige Verhalten und eine allfällige finanzielle Notlage der Betroffenen zu berücksichtigen.
 3
-
-37
-
-153.01
 
 Art. 104 *
 
@@ -1777,6 +1836,11 @@ oder Person zu richten. Diese erlässt eine Verfügung.
 
 Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den
 Vorschriften des VRPG geführt werden.
+
+153.01
+
+38
+
 Ansprüche auf Schadenersatz oder Genugtuung gegen die im Kanton gelegenen Listenspitäler und Listengeburtshäuser sowie gegen die im Kanton zugelassenen Rettungsdienste sind durch Klage beim Regionalgericht geltend zu
 machen. Das Verfahren richtet sich nach der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)1). *
 3
@@ -1793,14 +1857,6 @@ Entsprechende Ansprüche aus der Amtstätigkeit von Mitgliedern des Verwaltungsg
 3–4
 
 …*
-
-1)
-
-SR 272
-
-153.01
-
-38
 
 Art. 105
 Ergänzende und konkurrierende Vorschriften
@@ -1826,7 +1882,14 @@ Verfügung
 1
 Unter Vorbehalt anders lautender Vorschriften dieses Gesetzes oder besonderer Gesetze erlässt der Arbeitgeber eine Verfügung, wenn bei Streitigkeiten
 aus dem Arbeitsverhältnis keine Einigung zu Stande kommt.
+1)
+
+SR 272
+
+39
 2
+
+153.01
 
 Soweit dieses Gesetz nichts anderes bestimmt, verfügt
 
@@ -1843,40 +1906,40 @@ Art. 108
 Rechtspflege *
 1
 Soweit dieses Gesetz nichts anderes bestimmt, gilt das VRPG.
-2
-
 Beschwerden gegen die Kündigung von Arbeitsverhältnissen und gegen die
 vorläufige Einstellung haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
+2
 
-39
-
-153.01
+3
 
 Soweit das Obergericht und die Generalstaatsanwaltschaft ihre Befugnis
 nach Artikel 19 übertragen haben, entscheiden sie über Beschwerden gegen
 Verfügungen der von ihnen ermächtigten Behörden. *
-3
 
 8 Vollzug
 Art. 109
 Verordnung des Regierungsrates
 1
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
-2
-
 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind,
 ganz oder teilweise an die zuständige Direktion oder die Staatskanzlei, an eine
 selbstständige öffentlich-rechtliche Anstalt, an das Obergericht oder an das
 Verwaltungsgericht übertragen, soweit die Kantonsverfassung und dieses Gesetz die Übertragung nicht ausschliessen.
+2
+
 Art. 110
 Gesamtarbeitsvertrag
 1
 Der Regierungsrat kann, statt eine Verordnung zu erlassen, einen öffentlichrechtlichen Gesamtarbeitsvertrag (GAV) abschliessen.
-Gegenstand des GAV kann alles sein, was in der Regelungskompetenz des
-Regierungsrates liegt.
 2
 
+Gegenstand des GAV kann alles sein, was in der Regelungskompetenz des
+Regierungsrates liegt.
+
+153.01
 3
+
+40
 
 Der GAV enthält zudem Bestimmungen über
 
@@ -1899,11 +1962,6 @@ Bestehende Arbeitsverhältnisse
 1
 Laufende Amtsperioden werden mit dem Inkrafttreten dieses Gesetzes nicht
 unterbrochen.
-
-153.01
-
-40
-
 Unbefristete Arbeitsverhältnisse, die bei Inkrafttreten dieses Gesetzes bestehen, werden nach neuem Recht weitergeführt.
 2
 
@@ -1925,6 +1983,14 @@ Finanzielle Leistungen an nebenamtlich Tätige
 1
 Bis zum Erlass einer Regelung gemäss Artikel 80 werden die nebenamtlich
 tätigen Personen gemäss den bisherigen Vorschriften entschädigt
+1)
+
+BSG 430.250
+
+41
+
+153.01
+
 Art. 114
 Hängige Verfahren
 1
@@ -1939,29 +2005,25 @@ gerechtes Lohnsystem» in der Volksabstimmung angenommen wird, tritt Artikel
 1 Der Aufstieg innerhalb einer Gehaltsklasse erfolgt durch Anrechnung von Gehaltsstufen. Der Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung fest.
 2 Der Aufstieg über die Gehaltsstufen ist von der Erfahrung und der individuellen Leistungsbeurteilung nach Artikel 48 abhängig. Überdies kann eine für die
 Ausübung der Funktion dienliche Fort- und Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
-
-1)
-
-BSG 430.250
-
-41
-
-153.01
-
 3 Ausnahmsweise kann einzelnen Mitarbeiterinnen und Mitarbeitern oder einer
 Berufsgruppe ein ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es
 die besonderen Verhältnisse erfordern.
 4 Der Regierungsrat sorgt nach Rücksprache mit den Personalverbänden bei
 der Zuteilung der für den individuellen Gehaltsaufstieg zur Verfügung stehenden Mittel für eine ausgewogene Berücksichtigung von Erfahrung und Leistung.
 5 Der Regierungsrat regelt das Nähere durch Verordnung. Er erlässt insbesondere Regeln für die Anrechnung der Erfahrung und für die systematische Beurteilung der Leistung der Mitarbeiterinnen und Mitarbeiter.
-2
-
 Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein
 gerechtes Lohnsystem» abgelehnt und die vom Grossen Rat am 20. November
 2003 verabschiedete Änderung des Gesetzes vom 5. November 1992 über das
 öffentliche Dienstrecht (Personalgesetz, PG) in der Volksabstimmung angenommen wird, tritt Artikel 72 mit folgendem Wortlaut in Kraft (Formulierung gemäss grüner Vorlage, Verzicht auf Erfahrungsaufstieg):
+2
+
 1 Der Aufstieg vom Grundgehalt zum maximalen Gehalt erfolgt mittels Gehaltsstufen. Der Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung
 fest.
+
+153.01
+
+42
+
 2 Der Gehaltsaufstieg stützt sich auf die Leistungs- und Verhaltensbeurteilung
 nach Artikel 48. Überdies kann eine für die Ausübung der Funktion dienliche
 Fort- und Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
@@ -1970,15 +2032,10 @@ Berufsgruppe ein ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es
 die besonderen Verhältnisse erfordern.
 4 Auf den Gehaltsanstieg besteht kein Anspruch.
 5 Der Regierungsrat regelt das Nähere durch Verordnung.
-3
-
 Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein
 gerechtes Lohnsystem» und die vom Grossen Rat am 20. November 2003 verabschiedete Änderung des Gesetzes vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG) in der Volksabstimmung abgelehnt werden, tritt Artikel 72 mit dem Wortlaut in Kraft, wie er vom Grossen Rat in der
 zweiten Lesung verabschiedet worden ist.
-
-153.01
-
-42
+3
 
 Art. 116
 Ablösung der Betreuungszulage
@@ -1991,52 +2048,50 @@ Art. 117
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
+1.
+2.
+3.
+4.
+5.
+6.
+1)
+2)
+3)
+4)
+5)
+
+6)
+
 Publikationsgesetz vom 18. Januar 1993 (PuG)1):
 Einführungsgesetz vom 16. November 1998 zum Bundesgesetz über die
 Gleichstellung von Frau und Mann (EG GIG)2):
-3. Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) 3):
-4. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 4):
-5. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
+Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) 3):
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 4):
+Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
 Zivil- und Strafsachen (GOG)5):
-6. Gemeindegesetz vom 16. März 1998 (GG)6):
-7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 7):
-8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung
-der Schiffe (Schifffahrtsgesetz):8)
-9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und
-Arbeitnehmer (KZG)9):
-10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)10):
-11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)11):
-1.
-2.
-
+Gemeindegesetz vom 16. März 1998 (GG)6):
 BSG 103.1
 BSG 152.072
-3)
 Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41
-4)
 BSG 155.21
-5)
 Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1
-6)
 BSG 170.11
-7)
-BSG 410.11
-8)
-BSG 767.1
-9)
-Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71
-10)
-BSG 841.11
-11)
-BSG 841.21
-1)
-2)
 
 43
 
 153.01
 
+7.
+8.
+
+Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 1):
+Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung
+der Schiffe (Schifffahrtsgesetz):2)
+9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und
+Arbeitnehmer (KZG)3):
+10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)4):
+11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)5):
 Art. 118
 Aufhebung von Erlassen
 1
@@ -2060,13 +2115,31 @@ Art. 119
 Veröffentlichung
 1
 Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die
-politischen Rechte (GPR)3) erfolgt nach der Erwahrung des Ergebnisses der
+politischen Rechte (GPR)6) erfolgt nach der Erwahrung des Ergebnisses der
 Volksabstimmung zum «Volksvorschlag für ein gerechtes Lohnsystem» (Art. 18
 GPR).
 Art. 120
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Juli 2005 in Kraft.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+BSG 410.11
+BSG 767.1
+Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71
+BSG 841.11
+BSG 841.21
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+
+153.01
+
+44
 
 T1 Übergangsbestimmungen der Änderung vom 02.04.2008 *
 Art. T1-1 *
@@ -2085,14 +2158,8 @@ Sie können die gesamthafte Differenz bei der zuständigen Stelle der Finanzdire
 3
 
 4
-3)
 
 Die Übergangsbestimmung betreffend Ziffern 2 und 3 gilt für zehn Jahre.
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-
-153.01
-
-44
 
 Bereinigung von Gesetzen und Dekreten: Der Regierungsrat wird ermächtigt,
 Änderungen von Gesetzen und Dekreten, die bloss die Terminologie dieser
@@ -2113,6 +2180,10 @@ Der Regierungsrat evaluiert innerhalb von drei Jahren ab Inkrafttreten die
 Auswirkungen von Artikel 57a auf die betroffenen Funktionen und erstellt dem
 Grossen Rat einen entsprechenden Bericht, beinhaltend ebenso einen Antrag
 über eine allfällige Erweiterung des Anwendungsbereichs der Vertrauensarbeitszeit auf weitere Funktionen oder Gehaltsklassen.
+
+45
+
+153.01
 
 A1 Anhang 1: zu Artikel 69
 Art. A1-1
@@ -2149,14 +2220,6 @@ Grundgehalt
 06
 
 46'856.55
-
-45
-
-153.01
-
-Gehaltsklasse
-
-Grundgehalt
 
 07
 
@@ -2210,6 +2273,14 @@ Grundgehalt
 
 77'077.65
 
+153.01
+
+46
+
+Gehaltsklasse
+
+Grundgehalt
+
 20
 
 81'089.45
@@ -2249,14 +2320,6 @@ Grundgehalt
 29
 
 132'174.90
-
-153.01
-
-46
-
-Gehaltsklasse
-
-Grundgehalt
 
 30
 
@@ -2671,8 +2734,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -3003,6 +3066,7 @@ Beschluss
 10.03.2021
 10.03.2021
 10.03.2021
+07.03.2022
 
 50
 Inkrafttreten
@@ -3040,6 +3104,7 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.05.2021
+01.01.2023
 
 Element
 Art. 50a
@@ -3076,6 +3141,7 @@ Art. 18 Abs. 3
 Art. 27a Abs. 3
 Art. 35 Abs. 2
 Art. 107 Abs. 2, c
+Art. 50a Abs. 1
 
 Änderung
 eingefügt
@@ -3108,6 +3174,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3148,6 +3215,7 @@ BAG-Fundstelle
 21-026
 21-026
 21-026
+22-086
 
 51
 
@@ -3636,6 +3704,7 @@ Art. 44
 Art. 45 Abs. 3
 Art. 48 Abs. 2
 Art. 50a
+Art. 50a Abs. 1
 Art. 52 Abs. 2
 Art. 52a
 Art. 57 Abs. 1
@@ -3657,7 +3726,6 @@ Art. 81
 Art. 81 Abs. 1
 Art. 81 Abs. 1
 Art. 81 Abs. 2
-Titel 4.2.1
 
 153.01
 Beschluss
@@ -3684,6 +3752,7 @@ Beschluss
 02.04.2008
 02.04.2008
 17.03.2014
+07.03.2022
 20.11.2012
 18.01.2016
 07.03.2019
@@ -3705,7 +3774,6 @@ Beschluss
 22.11.2007
 11.06.2009
 20.11.2012
-02.04.2008
 
 Inkrafttreten
 01.01.2012
@@ -3731,6 +3799,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.09.2014
+01.01.2023
 01.06.2013
 01.01.2017
 01.01.2020
@@ -3752,7 +3821,6 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.06.2013
-01.01.2009
 
 Änderung
 geändert
@@ -3779,6 +3847,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -3796,7 +3865,6 @@ geändert
 Titel geändert
 aufgehoben
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -3825,6 +3893,7 @@ BAG-Fundstelle
 08-108
 08-108
 14-71
+22-086
 13-23
 16-048
 19-049
@@ -3846,10 +3915,10 @@ BAG-Fundstelle
 08-49
 09-147 | 10-44
 13-23
-08-108
 
 153.01
 Element
+Titel 4.2.1
 Art. 83
 Art. 83 Abs. 1
 Art. 84
@@ -3889,6 +3958,7 @@ Art. T3-1
 Beschluss
 02.04.2008
 02.04.2008
+02.04.2008
 08.09.2005
 02.04.2008
 02.04.2008
@@ -3925,6 +3995,7 @@ Beschluss
 Inkrafttreten
 01.01.2009
 01.01.2009
+01.01.2009
 01.01.2007
 01.01.2009
 01.01.2009
@@ -3959,6 +4030,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -3973,8 +4045,8 @@ geändert
 eingefügt
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3995,6 +4067,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-108
 08-108
 08-108
 06-39
