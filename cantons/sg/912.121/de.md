@@ -3,144 +3,72 @@ jurisdiction: "SG"
 number: "912.121"
 title: "Beschluss des Departementes des Innern über die Zivilstandskreise und die Amtssitze"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/219543/de"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.121/versions/3416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16980"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 912.121
 
-Beschluss des Departementes des Innern über die
-Zivilstandskreise und die Amtssitze
-vom 8. Dezember 2010 (Stand 1. Januar 2011)
+Beschluss des Departementes des Innern über die Zivilstandskreise und die Amtssitze
+
+vom 08.12.2010 (Stand 01.01.2023)
 
 Das Departement des Innern des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 1 Abs. 1 der eidgenössischen Zivilstandsverordnung vom
-28. April 20041 und Art. 1 Abs. 1 der Zivilstandsverordnung vom 14. Juni 20052
-als Beschluss:3
-Art. 1
 
-Bezeichnung
+gestützt auf Art. 1 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004[^1] und Art. 1 Abs. 1 der Zivilstandsverordnung vom 14. Juni 2005[^2]
 
-1
+als Beschluss:[^3]
 
-Zivilstandskreis
-St.Gallen
-Rorschach
+###### Art. 1 Bezeichnung
 
-Rheintal
+<sup>1</sup>
 
-Werdenberg
-Sarganserland
+| Zivilstandskreis | Zugehörige politische Gemeinden | Amtssitz |
+|---|---|---|
+| St.Gallen | St.Gallen, Eggersriet, Wittenbach, Häggenschwil, Muolen, Degersheim | St.Gallen |
+| Rorschach | Mörschwil, Goldach, Steinach, Berg, Tübach, Untereggen, Rorschacherberg, Rorschach, Thal, Rheineck, St.Margrethen | Rorschach |
+| Rheintal | Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet, Rüthi | Altstätten |
+| Werdenberg | Sennwald, Gams, Grabs, Buchs, Sevelen, Wartau | Buchs |
+| Sarganserland | Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten | Vilters-Wangs |
+| Uznach | Amden, Weesen, Schänis, Benken, Kaltbrunn, Gommiswald, Uznach, Schmerikon\* | Uznach |
+| Rapperswil-Jona\* | Rapperswil-Jona, Eschenbach\* | Rapperswil-Jona |
+| Toggenburg | Wildhaus-Alt St.Johann, Nesslau, Ebnat-Kappel, Wattwil, Lichtensteig, Neckertal, Bütschwil-Ganterschwil, Lütisburg, Mosnang\* | Wattwil |
+| Uzwil | Jonschwil, Oberuzwil, Uzwil, Flawil, Oberbüren | Uzwil |
+| Wil | Kirchberg, Wil, Zuzwil, Niederhelfenschwil\* | Wil |
+| Gossau | Niederbüren, Waldkirch, Andwil, Gossau, Gaiserwald | Gossau |
 
-1
-2
-3
+###### Art. 2 Vollzugsbeginn
 
-Zugehörige politische
-Amtssitz
-Gemeinden
-St.Gallen, Eggersriet, Wit- St.Gallen
-tenbach, Häggenschwil,
-Muolen, Degersheim
-Mörschwil, Goldach, Stein- Rorschach
-ach, Berg, Tübach, Untereggen, Rorschacherberg,
-Rorschach, Thal, Rheineck,
-St.Margrethen
-Au, Berneck, Balgach, Die- Altstätten
-poldsau, Widnau, Rebstein,
-Marbach, Altstätten, Eichberg, Oberriet, Rüthi
-Sennwald, Gams, Grabs,
-Buchs
-Buchs, Sevelen, Wartau
-Sargans, Vilters-Wangs,
-Vilters-Wangs
-Bad Ragaz, Pfäfers, Mels,
-Flums, Walenstadt, Quarten
-
-SR 211.112.2.
-sGS 912.1.
-Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3972 f.; in Vollzug ab 1. Januar 2011.
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
 nGS 46–37
 
-912.121
-Zivilstandskreis
-Uznach
+# \* Änderungstabelle - Nach Bestimmung
 
-See-Linth
-Toggenburg
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–37 | 08.12.2010 | 01.01.2011 |
+| Art. 1, Abs. 1, Tabelle, "Uznach" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" | umbenannt | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Toggenburg" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
+| Art. 1, Abs. 1, Tabelle, "Wil" / "Zugehörige politische Gemeinden" | geändert | 2022-062 | 06.12.2022 | 01.01.2023 |
 
-Uzwil
-Wil
-Gossau
+# \* Änderungstabelle - Nach Erlassdatum
 
-Art. 2
-1
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 08.12.2010 | 01.01.2011 | Erlass | Grunderlass | 46–37 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Uznach" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" | umbenannt | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Rapperswil-Jona" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Toggenburg" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
+| 06.12.2022 | 01.01.2023 | Art. 1, Abs. 1, Tabelle, "Wil" / "Zugehörige politische Gemeinden" | geändert | 2022-062 |
 
-2
-
-Zugehörige politische
-Gemeinden
-Amden, Weesen, Schänis,
-Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon
-Rapperswil-Jona, Eschenbach, Goldingen,
-St.Gallenkappel
-Wildhaus-Alt St.Johann,
-Stein, Nesslau-Krummenau, Ebnat-Kappel,
-Wattwil, Lichtensteig,
-Oberhelfenschwil, Neckertal, Hemberg, Krinau,
-Bütschwil, Lütisburg, Mosnang, Ganterschwil
-Jonschwil, Oberuzwil,
-Uzwil, Flawil, Oberbüren
-Kirchberg, Wil, Bronschhofen, Zuzwil, Niederhelfenschwil
-Niederbüren, Waldkirch,
-Andwil, Gossau, Gaiserwald
-
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2011 angewendet.
-
-Amtssitz
-Uznach
-
-Rapperswil-Jona
-Wattwil
-
-Uzwil
-Wil
-Gossau
-
-912.121
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–37
-
-Erlassdatum Vollzugsbeginn
-08.12.2010
-01.01.2011
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-08.12.2010
-01.01.2011
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–37
-
-3
+[^1]: SR 211.112.2.
+[^2]: sGS 912.1.
+[^3]: Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3972 f.; in Vollzug ab 1. Januar 2011.
