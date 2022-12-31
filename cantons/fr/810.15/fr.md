@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220416/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/259225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.15
 Ordonnance sur les études d'impact sur l'environnement et
 les procédures décisives (OEIEP)
-du 02.07.2002 (version entrée en vigueur le 01.02.2022)
+du 02.07.2002 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement;
@@ -110,11 +110,11 @@ et de l'environnement est l'autorité compétente.
 3
 Le SEn est le service de coordination.
 Art. 6
-Procédure décisive selon la loi sur les routes
+Procédure décisive selon la loi sur la mobilité
 1
-Pour les projets dont la réalisation dépend de la loi sur les routes (Annexe
-2), la procédure décisive est celle de l'approbation du plan de route (art. 37 de
-la loi sur les routes).
+Pour les projets dont la réalisation dépend de la loi sur la mobilité (Annexe
+2), la procédure décisive est celle de l'approbation du plan d'infrastructure de
+mobilité (art. 85 ss de la loi sur la mobilité).
 2
 La Direction du développement territorial, des infrastructures, de la mobilité
 et de l'environnement est l'autorité compétente.
@@ -157,6 +157,7 @@ c)
 d)
 e)
 f)
+
 g)
 
 3
@@ -270,8 +271,11 @@ La présente ordonnance entre en vigueur avec effet rétroactif au 1 er juillet
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
+
 Annexe 2:
+
 Annexe 3:
+
 Annexe 4:
 
 Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 2 décembre 2008 sur l'aménagement
@@ -356,6 +360,8 @@ Annexe 1
 01.04.2022
 01.04.2022
 01.04.2022
+20.12.2022
+20.12.2022
 
 Annexe 2
 Annexe 3
@@ -375,6 +381,8 @@ Art. 7 al. 3
 Art. 5 al. 3
 Art. 5a al. 2
 Art. 6 al. 2
+Art. 6
+Art. 6 al. 1
 
 Type de
 modification
@@ -417,6 +425,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+titre modifié
 modifié
 
 7
@@ -466,6 +476,8 @@ Source (ROF depuis 2002)
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
+01.01.2023
 
 2010_041
 2010_041
@@ -485,6 +497,8 @@ Source (ROF depuis 2002)
 2022_045
 2022_045
 2022_045
+2022_147
+2022_147
 
 2002_077
 2002_120
@@ -530,6 +544,8 @@ Art. 5 al. 3
 Art. 5a
 Art. 5a al. 2
 Art. 6
+Art. 6
+Art. 6 al. 1
 Art. 6 al. 2
 Art. 7
 Art. 7
@@ -572,6 +588,8 @@ modifié
 modifié
 introduit
 modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -618,6 +636,8 @@ Source (ROF depuis 2002)
 27.02.2018
 01.04.2022
 14.11.2002
+20.12.2022
+20.12.2022
 01.04.2022
 14.11.2002
 27.03.2007
@@ -656,6 +676,8 @@ vigueur
 01.03.2018
 01.02.2022
 01.01.2003
+01.01.2023
+01.01.2023
 01.02.2022
 01.01.2003
 01.03.2007
@@ -712,6 +734,8 @@ vigueur
 2018_014
 2022_045
 2002_120
+2022_147
+2022_147
 2022_045
 2002_120
 2007_044
@@ -786,16 +810,18 @@ Type d’installation
 
 21.2
 
-* Installations destinées à la production d’énergie d’une
-puissance thermique ou pyrolytique :
+* Installations destinées à la production d’énergie d’une puissance
+thermique ou pyrolytique :
 –
 
 supérieure à 50 MWth pour les énergies fossiles
 
 –
-–
 
 supérieure à 20 MWth pour les énergies renouvelables
+
+–
+
 supérieure à 20 MWth pour les énergies combinées (fossiles
 et renouvelables)
 1
@@ -813,7 +839,7 @@ supérieure à 5000 tonnes de substrat (substance fraîche) par an
 
 * Centrales à accumulation et centrales au fil de l’eau ainsi que
 centrales à pompage-turbinage d’une puissance installée
-supérieure à 3 MW, 2e étape
+supérieure à 3 MW, 2 e étape
 
 21.4
 
@@ -853,15 +879,16 @@ Type d’installation
 
 Réservoirs destinés au stockage de gaz, de combustibles ou de
 carburants, d’une capacité supérieure, en conditions normales, à
-50 000 m3 de gaz ou 5000 m3 de liquide
+50 000 m3 de gaz ou 5000 m 3 de liquide
 
 22.4
 
 …
 
+Constructions hydrauliques 1)
+
 3
 
-Constructions hydrauliques 1)
 1) Le type d’installation prévu au chiffre 30.3 de l’annexe OEIE est interdit selon
 
 l’article 34 let. a de la loi du 18 décembre 2009 sur les eaux.
@@ -872,9 +899,9 @@ Type d’installation
 
 30.1
 
-Ouvrages de régularisation du niveau ou de l’écoulement des
-eaux de lacs naturels d’une superficie moyenne supérieure à 3
-km2 et prescriptions relatives au fonctionnement
+Ouvrages de régularisation du niveau ou de l’écoulement des eaux
+de lacs naturels d’une superficie moyenne supérieure à 3 km 2 et
+prescriptions relatives au fonctionnement
 
 2
 
@@ -884,12 +911,11 @@ Etudes d'impact sur l'environnement – O
 
 30.2
 
-Mesures d’aménagement hydrauliques telles que : endiguements,
-corrections, construction d’installations de rétention des
-matériaux charriés ou des crues, lorsque le devis excède 10
-millions de francs
-
 4
+
+Mesures d’aménagement hydrauliques telles que : endiguements,
+corrections, construction d’installations de rétention des matériaux
+charriés ou des crues, lorsque le devis excède 10 millions de francs
 
 Elimination des déchets
 
@@ -913,10 +939,10 @@ limitation et l’élimination des déchets (OLED ; RS 814.600).
 40.5
 
 Décharges des types C, D et E 1)
-1) Les décharges des types C, D et E sont décrites aux chiffres 3, 4 et
+1) Les décharges des types C, D et E sont décrites aux chiffres 3, 4 et 5
 
-5 de l’annexe 5 de l’ordonnance fédérale du 4 décembre 2015 sur
-la limitation et l’élimination des déchets (OLED ; RS 814.600).
+de l’annexe 5 de l’ordonnance fédérale du 4 décembre 2015 sur la
+limitation et l’élimination des déchets (OLED ; RS 814.600).
 
 40.6
 
@@ -925,12 +951,12 @@ la limitation et l’élimination des déchets (OLED ; RS 814.600).
 40.7
 
 Installations de traitement des déchets :
-a) installations destinées au tri ou au traitement physique de
-plus de 10 000 tonnes de déchets par an
+a) installations destinées au tri ou au traitement physique de plus
+de 10 000 tonnes de déchets par an
 b) installations destinées au traitement biologique de plus de
 5000 tonnes de déchets par an
-c) installations destinées au traitement thermique ou chimique
-de plus de 1000 tonnes de déchets par an
+c) installations destinées au traitement thermique ou chimique de
+plus de 1000 tonnes de déchets par an
 
 40.8
 
@@ -939,19 +965,16 @@ spéciaux
 
 40.9
 
-Installations d’épuration des eaux usées
-supérieure à 20 000 équivalents-habitants
+Installations d’épuration des eaux usées d’une capacité supérieure
+à 20 000 équivalents-habitants
 
 5
 
 Constructions et installations militaires
 
 …
+
 3
-
-d’une
-
-capacité
 
 810.15
 
@@ -972,13 +995,13 @@ eux différents domaines de sports d’hiver
 
 60.3
 
-Modifications de terrain supérieures à 5000 m2 pour des
+Modifications de terrain supérieures à 5000 m 2 pour des
 installations de sports d’hiver
 
 60.4
 
-Canons à neige, si la surface destinée à être enneigée est
-supérieure à 50 000 m2
+Canons à neige, si la surface destinée à être enneigée est supérieure
+à 50 000 m2
 
 60.5
 
@@ -1026,14 +1049,14 @@ de vieux métaux
 
 70.5
 
-Installations d’une surface d’exploitation supérieure à 5000 m2
-ou d’une capacité de production supérieure à 1000 tonnes par an
-pour la synthèse de produits chimiques
+Installations d’une surface d’exploitation supérieure à 5000 m 2 ou
+d’une capacité de production supérieure à 1000 tonnes par an pour
+la synthèse de produits chimiques
 
 70.5a
 
-Installations d’une capacité de production supérieure à 100
-tonnes par an pour la synthèse de substances actives de produits
+Installations d’une capacité de production supérieure à 100 tonnes
+par an pour la synthèse de substances actives de produits
 phytosanitaires, de biocides et de médicaments
 
 4
@@ -1044,9 +1067,9 @@ Etudes d'impact sur l'environnement – O
 
 70.6
 
-Installations d’une surface d’exploitation supérieure à 5000 m2
-ou d’une capacité de production supérieure à 10 000 tonnes par
-an pour la transformation de produits chimiques selon les types
+Installations d’une surface d’exploitation supérieure à 5000 m 2 ou
+d’une capacité de production supérieure à 10 000 tonnes par an
+pour la transformation de produits chimiques selon les types
 d’installation Nos 70.5 et 70.5a
 
 70.7
@@ -1084,9 +1107,9 @@ Fabriques de cellulose d’une capacité de production supérieure à
 
 70.13
 
-Installations industrielles destinées à la fabrication de papier et
-de carton, avec une capacité de production supérieure à 20 tonnes
-par jour
+Installations industrielles destinées à la fabrication de papier et de
+carton, avec une capacité de production supérieure à 20 tonnes par
+jour
 
 70.14
 
@@ -1095,9 +1118,8 @@ Usines fabriquant des panneaux d’aggloméré
 70.15
 
 Installations de traitement de surface de métaux et de matières
-plastiques utilisant un procédé électrolytique ou chimique,
-lorsque le volume des cuves affecté au traitement est supérieur à
-30 m3
+plastiques utilisant un procédé électrolytique ou chimique, lorsque
+le volume des cuves affecté au traitement est supérieur à 30 m 3
 
 70.16
 
@@ -1107,10 +1129,9 @@ supérieure à 50 tonnes par jour
 
 70.17
 
-Installations destinées à la fusion de matières minérales, y
-compris celles qui sont destinées à la production de fibres
-minérales, avec une capacité de fusion supérieure à 20 tonnes par
-jour
+Installations destinées à la fusion de matières minérales, y compris
+celles qui sont destinées à la production de fibres minérales, avec
+une capacité de fusion supérieure à 20 tonnes par jour
 
 5
 
@@ -1122,8 +1143,8 @@ Etudes d'impact sur l'environnement – O
 
 Installations destinées à la fabrication de produits céramiques par
 cuisson, avec une capacité de production supérieure à 75 tonnes
-par jour ou une capacité de four supérieure à 4 m3 et une densité
-d’enfournement supérieure à 300 kg/m3 par four
+par jour ou une capacité de four supérieure à 4 m 3 et une densité
+d’enfournement supérieure à 300 kg/m 3 par four
 
 70.19
 
@@ -1140,10 +1161,10 @@ heure ou à 200 tonnes par an
 
 70.21
 
-Abattoirs, boucheries en gros et autres exploitations destinées à
-la fabrication de produits alimentaires à partir de matières
-premières animales (autres que le lait), avec une capacité de
-production de produits finis supérieure à 30 tonnes par jour
+Abattoirs, boucheries en gros et autres exploitations destinées à la
+fabrication de produits alimentaires à partir de matières premières
+animales (autres que le lait), avec une capacité de production de
+produits finis supérieure à 30 tonnes par jour
 
 70.22
 
@@ -1179,8 +1200,9 @@ capacité de l’exploitation (étables d’alpage exceptées) est
 supérieure à 125 unités de gros bétail (UGB). Selon l’ordonnance
 sur la terminologie agricole, le coefficient de conversion en UGB
 des animaux consommant des fourrages grossiers est de 0,5
-(ordonnance du 7 décembre 1998 sur la terminologie agricole,
-RS 910.91)
+(ordonnance du 7 décembre 1998 sur la terminologie agricole, RS
+910.91)
+
 6
 
 810.15
@@ -1190,14 +1212,14 @@ Etudes d'impact sur l'environnement – O
 80.5
 
 Centres commerciaux et magasins spécialisés d’une surface de
-vente supérieure à 7500 m2
+vente supérieure à 7500 m 2
 
 80.6
 
 Places de transbordement des marchandises et centres de
-distribution disposant d’une surface de stockage des
-marchandises supérieure à 20 000 m2 ou d’un volume de
-stockage supérieur à 120 000 m3
+distribution disposant d’une surface de stockage des marchandises
+supérieure à 20 000 m2 ou d’un volume de stockage supérieur à
+120 000 m3
 
 80.7
 
@@ -1240,10 +1262,10 @@ Type d’installation
 11.2
 
 * Routes principales aménagées avec l’aide de la Confédération
-(art. 12 de la loi fédérale du 22 mars 1985 concernant
-l’utilisation de l’impôt sur les huiles minérales à affectation
-obligatoire et des autres moyens affectés à la circulation routière
-et au trafic aérien, RS 725.116.2)
+(art. 12 de la loi fédérale du 22 mars 1985 concernant l’utilisation
+de l’impôt sur les huiles minérales à affectation obligatoire et des
+autres moyens affectés à la circulation routière et au trafic aérien,
+RS 725.116.2)
 
 11.3
 
@@ -1273,15 +1295,15 @@ Type d’installation
 Améliorations foncières générales :
 a) améliorations foncières générales de plus de 400 hectares
 b) améliorations foncières générales avec irrigation ou drainage
-de terres agricoles d’une superficie supérieure à 20 hectares
-ou modifications de terrain supérieures à 5 hectares
+de terres agricoles d’une superficie supérieure à 20 hectares ou
+modifications de terrain supérieures à 5 hectares
 c) projets généraux de desserte agricole concernant une zone
 supérieure à 400 hectares
 
 80.2
 
-Projets de desserte forestière concernant une zone supérieure à
-400 hectares
+Projets de desserte forestière concernant une zone supérieure à 400
+hectares
 
 1
 
@@ -1294,9 +1316,9 @@ Installations soumises à l’EIE pour lesquelles la procédure décisive
 dépend de la loi du 4 février 1972 sur le domaine public (art. 5a) 1)
 1) Les chiffres se rapportent à l’annexe de l’ordonnance fédérale. Lorsque le
 
-projet concerne un type d’installation marqué d’un astérisque *, l’Office
-fédéral de l’environnement devra être consulté dans le cadre de la procédure
-décisive (art. 13 al. 3 OEIE).
+projet concerne un type d’installation marqué d’un astérisque *, l’Office fédéral
+de l’environnement devra être consulté dans le cadre de la procédure décisive
+(art. 13 al. 3 OEIE).
 
 3 Constructions hydrauliques
 No
@@ -1318,8 +1340,8 @@ Type d’installation
 80.9
 
 Dispositifs de captage ou installations d’alimentation
-artificielle des eaux souterraines lorsque le volume annuel
-de captage ou d’alimentation atteint ou dépasse 10 millions
-de m3
+artificielle des eaux souterraines lorsque le volume annuel de
+captage ou d’alimentation atteint ou dépasse 10 millions de
+m3
 
 1

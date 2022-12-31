@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220416/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/259225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.15
 Verordnung über die Umweltverträglichkeitsprüfungen und
 die massgeblichen Verfahren (UVPVV)
-vom 02.07.2002 (Fassung in Kraft getreten am 01.02.2022)
+vom 02.07.2002 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
@@ -113,10 +113,10 @@ Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist die
 3
 Das AfU ist die Koordinationsbehörde.
 Art. 6
-Massgebliches Verfahren gemäss Strassengesetz
+Massgebliches Verfahren gemäss Mobilitätsgesetz
 1
-Für Projekte, deren Realisierung vom Strassengesetz (Anhang 2) abhängt,
-ist die Plangenehmigung das massgebliche Verfahren (Art. 37 Strassengesetz).
+Für Projekte, deren Realisierung vom Mobilitätsgesetz (Anhang 2) abhängt,
+ist die Plangenehmigung das massgebliche Verfahren (Art. 85 ff. Mobilitätsgesetz).
 2
 Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist die zuständige Behörde.
 3
@@ -212,8 +212,7 @@ Die zuständige Behörde führt die Umweltverträglichkeitsprüfung gemäss
 UVPV durch und sorgt für eine gute Koordination mit den übrigen notwendigen Bewilligungen. Dabei hört sie gegebenenfalls die betroffene Subventionsbehörde des Bundes an.
 2
 Die zuständige Behörde gibt im Amtsblatt bekannt, wo der Umweltverträglichkeitsbericht, dessen Beurteilung durch das AfU, die Ergebnisse einer allfälligen Anhörung des BAFU sowie der definitive Entscheid – soweit er die
-Ergebnisse der Prüfung betrifft – eingesehen werden können (Art. 20
-UVPV).
+Ergebnisse der Prüfung betrifft – eingesehen werden können (Art. 20 UVPV).
 4
 
 Vorsorge und Kontrolle
@@ -252,7 +251,10 @@ indem sie eine ökologische Abnahme der Bauarbeiten durchführt.
 3
 Die ökologische Bauabnahme wird von der Bauherrin oder dem Bauherrn in
 Zusammenarbeit mit der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den betroffenen Dienststellen durchgeführt.
-5 Schlussbestimmungen
+5
+
+Schlussbestimmungen
+
 Art. 15
 Aufhebung
 1
@@ -265,8 +267,10 @@ Diese Verordnung wird rückwirkend auf den 1. Juli 2002 in Kraft gesetzt.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
+
 Anhang 2:
 Anhang 3:
+
 Anhang 4:
 
 UVP-pflichtige Anlagen, für die das massgebliche Verfahren
@@ -353,6 +357,8 @@ Anhang 1
 01.04.2022
 01.04.2022
 01.04.2022
+20.12.2022
+20.12.2022
 
 Anhang 2
 Anhang 3
@@ -372,6 +378,8 @@ Art. 7 Abs. 3
 Art. 5 Abs. 3
 Art. 5a Abs. 2
 Art. 6 Abs. 2
+Art. 6
+Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -414,6 +422,10 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+
+7
 
 Inkrafttreten
 01.07.2002
@@ -481,6 +493,8 @@ Quelle (ASF seit 2002)
 01.02.2022
 01.02.2022
 01.02.2022
+01.01.2023
+01.01.2023
 
 2010_041
 2010_041
@@ -500,32 +514,16 @@ Quelle (ASF seit 2002)
 2022_045
 2022_045
 2022_045
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Ingress
-
-Änderungstyp
-Grunderlass
-geändert
-
-Beschluss
-02.07.2002
-15.03.2010
-
-7
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2002
-2002_077
-01.01.2010
-2010_041
+2022_147
+2022_147
 
 810.15
 
 Umweltverträglichkeitsprüfungen – V
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
+Ingress
 Ingress
 Art. 3
 Art. 3
@@ -540,6 +538,8 @@ Art. 5 Abs. 3
 Art. 5a
 Art. 5a Abs. 2
 Art. 6
+Art. 6
+Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 7
 Art. 7
@@ -566,6 +566,8 @@ Anhang 3
 Anhang 4
 
 Änderungstyp
+Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -579,6 +581,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -606,6 +610,8 @@ Inhalt geändert
 eingefügt
 
 Beschluss
+02.07.2002
+15.03.2010
 27.02.2018
 14.11.2002
 01.12.2009
@@ -620,6 +626,8 @@ Beschluss
 27.02.2018
 01.04.2022
 14.11.2002
+20.12.2022
+20.12.2022
 01.04.2022
 14.11.2002
 27.03.2007
@@ -641,6 +649,8 @@ Beschluss
 15.03.2010
 
 Inkrafttreten
+01.07.2002
+01.01.2010
 01.03.2018
 01.01.2003
 01.01.2010
@@ -655,6 +665,8 @@ Inkrafttreten
 01.03.2018
 01.02.2022
 01.01.2003
+01.01.2023
+01.01.2023
 01.02.2022
 01.01.2003
 01.03.2007
@@ -676,6 +688,8 @@ Inkrafttreten
 01.01.2010
 
 Quelle (ASF seit 2002)
+2002_077
+2010_041
 2018_014
 2002_120
 2009_133
@@ -690,6 +704,8 @@ Quelle (ASF seit 2002)
 2018_014
 2022_045
 2002_120
+2022_147
+2022_147
 2022_045
 2002_120
 2007_044
@@ -840,19 +856,20 @@ Anlagetyp
 22.3
 
 Lager für Gas, Brennstoff und Treibstoff, die bei
-Normalbedingungen mehr als 50 000 m3 Gas bzw. 5000 m3
+Normalbedingungen mehr als 50 000 m3 Gas bzw. 5000 m 3
 Flüssigkeit enthalten
 
 22.4
 
 …
 
+Wasserbau 1)
+
 3
 
-Wasserbau 1)
-1) Der Anlagetyp nach Ziffer 30.3 des UVPV-Anhangs ist gemäss Artikel 34 Bst.
+1) Der Anlagetyp nach Ziffer 30.3 des UVPV-Anhangs ist gemäss Artikel 34 Bst. a
 
-a des Gewässergesetzes vom 18. Dezember 2009 verboten.
+des Gewässergesetzes vom 18. Dezember 2009 verboten.
 
 Nr.
 
@@ -860,8 +877,8 @@ Anlagetyp
 
 30.1
 
-Werke zur Regulierung des Wasserstandes oder des Abflusses
-von natürlichen Seen von mehr als 3 km2 mittlerer Seeoberfläche
+Werke zur Regulierung des Wasserstandes oder des Abflusses von
+natürlichen Seen von mehr als 3 km 2 mittlerer Seeoberfläche
 einschliesslich der Betriebsvorschriften
 
 2
@@ -874,15 +891,9 @@ Umweltverträglichkeitsprüfungen – V
 
 4
 
-Wasserbauliche
-Massnahmen
-wie:
-Verbauungen,
-Eindämmungen,
-Korrektionen,
-Geschiebeund
-Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr
-als 10 Millionen Franken
+Wasserbauliche Massnahmen wie: Verbauungen, Eindämmungen,
+Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im
+Kostenvoranschlag von mehr als 10 Millionen Franken
 
 Entsorgung
 
@@ -967,8 +978,8 @@ Schneesportanlagen
 
 60.4
 
-Beschneiungsanlagen, sofern die beschneibare Fläche über
-50 000 m2 beträgt
+Beschneiungsanlagen, sofern die beschneibare Fläche über 50 000
+m2 beträgt
 
 60.5
 
@@ -988,6 +999,8 @@ Golfplätze mit neun und mehr Löchern
 
 Pistenanlagen für motorsportliche Veranstaltungen
 
+7
+
 von
 
 mehr
@@ -999,8 +1012,6 @@ als
 m2
 
 für
-
-7
 
 Industrielle Betriebe
 
@@ -1028,7 +1039,7 @@ Altmetallen
 70.5
 
 Anlagen zur Synthese von chemischen Produkten mit einer
-Betriebsfläche von mehr als 5000 m2 oder einer
+Betriebsfläche von mehr als 5000 m 2 oder einer
 Produktionskapazität von mehr als 1000 t pro Jahr
 
 4
@@ -1050,10 +1061,10 @@ Produktionskapazität von mehr als 100 t pro Jahr
 
 70.6
 
-Anlagen für die Verarbeitung von chemischen Produkten nach
-den Anlagetypen Nrn. 70.5 und 70.5a mit einer Betriebsfläche
-von mehr als 5000 m2 oder einer Produktionskapazität von mehr
-als 10 000 t pro Jahr
+Anlagen für die Verarbeitung von chemischen Produkten nach den
+Anlagetypen Nrn. 70.5 und 70.5a mit einer Betriebsfläche von
+mehr als 5000 m 2 oder einer Produktionskapazität von mehr als
+10 000 t pro Jahr
 
 70.7
 
@@ -1073,8 +1084,8 @@ Zementfabriken
 
 70.10a
 
-Belagswerke mit einer Produktionskapazität von mehr als
-20 000 t pro Jahr
+Belagswerke mit einer Produktionskapazität von mehr als 20 000 t
+pro Jahr
 
 70.11
 
@@ -1084,8 +1095,8 @@ Herstellung von Glasfasern mit einer Schmelzkapazität von über
 
 70.12
 
-Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität
-von mehr als 50 000 t im Jahr
+Zellstoff-(Zellulose-)Fabriken mit einer Produktionskapazität von
+mehr als 50 000 t im Jahr
 
 70.13
 
@@ -1100,7 +1111,7 @@ Spanplattenwerke
 
 Anlagen zur Oberflächenbehandlung von Metallen und
 Kunststoffen durch ein elektrolytisches oder chemisches
-Verfahren, wenn das Volumen der Wirkbäder 30 m3 übersteigt
+Verfahren, wenn das Volumen der Wirkbäder 30 m 3 übersteigt
 
 70.16
 
@@ -1122,9 +1133,9 @@ Umweltverträglichkeitsprüfungen – V
 70.18
 
 Anlagen zur Herstellung von keramischen Erzeugnissen durch
-Brennen mit einer Produktionskapazität von über 75 t pro Tag
-oder einer Ofenkapazität von mehr als 4 m3 und einer
-Besatzdichte pro Ofen von über 300 kg pro m3
+Brennen mit einer Produktionskapazität von über 75 t pro Tag oder
+einer Ofenkapazität von mehr als 4 m 3 und einer Besatzdichte pro
+Ofen von über 300 kg pro m 3
 
 70.19
 
@@ -1173,16 +1184,11 @@ mit einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
 80.4
 
 Anlagen für die Haltung landwirtschaftlicher Nutztiere mit einer
-Betriebsgesamtkapazität von über 125 Grossvieheinheiten
-(GVE).
-Ausgenommen
-sind
-Alpställe.
-Gemäss
-der
-Landwirtschaftlichen Begriffsverordnung (LBV vom 7.
-Dezember 1998, SR 910.91) werden die Raufutter verzehrenden
-Tiere mit dem GVE-Faktor 0,5 multipliziert
+Betriebsgesamtkapazität von über 125 Grossvieheinheiten (GVE).
+Ausgenommen sind Alpställe. Gemäss der Landwirtschaftlichen
+Begriffsverordnung (LBV vom 7. Dezember 1998, SR 910.91)
+werden die Raufutter verzehrenden Tiere mit dem GVE-Faktor 0,5
+multipliziert
 
 6
 
@@ -1193,7 +1199,7 @@ Umweltverträglichkeitsprüfungen – V
 80.5
 
 Einkaufszentren und Fachmärkte mit einer Verkaufsfläche von
-mehr als 7500 m2
+mehr als 7500 m 2
 
 80.6
 
@@ -1242,10 +1248,8 @@ Anlagetyp
 11.2
 
 * Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
-des Bundesgesetzes vom 22. März 1985 über die Verwendung
-der zweckgebundenen Mineralölsteuer und weiterer für den
-Strassen- und Luftverkehr zweckgebundener Mittel, SR
-725.116.2)
+des Bundesgesetzes vom 22. März 1985 über die Verwendung der
+zweckgebundenen Mineralölsteuer und weiterer für den Strassenund Luftverkehr zweckgebundener Mittel, SR 725.116.2)
 
 11.3
 
@@ -1312,13 +1316,8 @@ Anlagetyp
 30.4
 
 Ausbeutung von Kies, Sand und anderem Material aus
-Gewässern von mehr als 50 000 m3 pro Jahr (ohne
-einmalige
-Entnahme
-aus
-Gründen
-der
-Hochwassersicherheit)
+Gewässern von mehr als 50 000 m3 pro Jahr (ohne einmalige
+Entnahme aus Gründen der Hochwassersicherheit)
 
 8 Andere Anlagen
 Nr.
