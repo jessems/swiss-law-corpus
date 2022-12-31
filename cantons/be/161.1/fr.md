@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207275/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
-du 11.06.2009 (état au 01.07.2021)
+du 11.06.2009 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -31,9 +31,9 @@ du Ministère public.
 
 Elle crée les conditions nécessaires à une organisation efficace des autorités
 ainsi qu'au déroulement en temps utile des procédures judiciaires et des poursuites pénales.
+Elle détermine les organes qui exercent la surveillance sur les autorités judiciaires et le Ministère public.
 3
 
-Elle détermine les organes qui exercent la surveillance sur les autorités judiciaires et le Ministère public.
 Art. 2
 Autorités judiciaires
 1
@@ -119,12 +119,11 @@ dispositions contraires de la présente loi.
 2
 
 Ils peuvent coopérer lorsque cela semble opportun afin de garantir l’emploi efficient et économe des ressources.
-3
-
 Ils peuvent convenir avec les Directions de l’administration cantonale compétentes que celles-ci assument des tâches administratives sur mandat de leur
 part, en particulier dans les domaines de l’administration du personnel ainsi
 que des finances et de la comptabilité. Cette disposition ne concerne pas les
 tâches administratives relevant de la puissance publique, notamment le pouvoir de rendre des décisions.
+3
 
 3
 
@@ -147,10 +146,10 @@ Coopération avec la Direction de la sécurité *
 Les autorités judiciaires et le Ministère public peuvent demander le soutien de
 la Police cantonale pour garantir la sécurité, la tranquillité et l’ordre pendant les
 débats.
-2
-
 Le service compétent de la Direction de la sécurité amène et transporte les
 personnes sur mandat des autorités judiciaires ou du Ministère public. *
+2
+
 Art. 8
 Accréditation
 1
@@ -160,8 +159,8 @@ La Cour suprême et le Tribunal administratif peuvent prévoir, pour euxmêmes e
 Art. 9
 Principe
 1
-Sauf dispositions contraires de la présente loi, la législation sur le pilotage
-des finances et des prestations s’applique par analogie.
+Sauf dispositions contraires de la présente loi, la législation sur les finances
+s’applique par analogie. *
 2
 
 Les principes de l’accent mis sur les effets et de l’accent mis sur les rentrées
@@ -199,11 +198,11 @@ Les trois groupes de produits font l’objet d’un compte spécial commun.
 
 Le budget et le plan intégré «mission-financement» sont portés à la connaissance de la Commission de justice du Grand Conseil avant d’être transmis au
 Conseil-exécutif.
-5
-
 Le Conseil-exécutif reprend le budget et le plan intégré «mission-financement» élaborés par la Direction de la magistrature, les insère sans modification
 dans le budget et dans le plan intégré «mission-financement» du canton, et
 prend position à leur égard.
+5
+
 Art. 12
 Règlements de gestion
 1
@@ -236,19 +235,19 @@ de la magistrature sont placés sous la haute surveillance du Grand Conseil.
 
 161.1
 
-2
-
 Les tribunaux des mesures de contrainte, le Tribunal pénal économique, le
 Tribunal des mineurs, les tribunaux régionaux ainsi que les autorités régionales
 de conciliation sont placés sous la surveillance de la Cour suprême.
+2
+
 3
 
 La Commission des recours en matière fiscale, la Commission de recours
 contre les mesures administratives prononcées en vertu de la loi sur la circulation routière, la Commission d’estimation en matière d’expropriation et la Commission des améliorations foncières sont placées sous la surveillance du Tribunal administratif.
-4
-
 Les procureurs et procureures ainsi que les procureurs et procureures des
 mineurs sont placés sous la surveillance du Parquet général.
+4
+
 Art. 14
 Convention sur la gestion des ressources
 1
@@ -285,11 +284,11 @@ Elle fixe son organisation et ses processus de décision dans un règlement.
 
 6
 
-4
-
 Les représentants et représentantes de la Direction de la magistrature
 peuvent se faire accompagner par des experts et expertes aux séances des
 commissions permanentes du Grand Conseil.
+4
+
 Art. 18
 Tâches et compétences en matière d'autorisation de dépenses
 1
@@ -297,16 +296,14 @@ La Direction de la magistrature accomplit les tâches suivantes:
 a
 b*
 c
-d
+d*
 e*
 f*
-g
+g*
 
-h
+h*
 
 i*
-
-k
 
 Elle est l'interlocutrice du Grand Conseil et du Conseil-exécutif pour toutes
 les questions ayant trait à la fois aux autorités judiciaires et au Ministère
@@ -316,31 +313,33 @@ de gestion des autorités judiciaires et du Ministère public.
 Elle prend position sur les réglementations du Conseil-exécutif qui
 concernent les autorités judiciaires ou le Ministère public.
 Elle règle les compétences en matière d'autorisation de dépenses des autorités judiciaires et du Ministère public dans le cadre des prescriptions de
-la législation sur le pilotage des finances et des prestations.
+la législation sur les finances.
 Elle soumet chaque année un rapport d'activité au Grand Conseil.
 Elle défend devant le Grand Conseil le budget, le plan intégré «mission-financement», le rapport de gestion ainsi que le rapport d'activité, et désigne à cette fin un représentant ou une représentante
 Elle accomplit, dans les domaines des autorités judiciaires et du Ministère
-public, les tâches administratives que la législation sur le pilotage des finances et des prestations attribue au Conseil-exécutif pour le domaine de
-l'administration cantonale, sauf dispositions contraires de la présente loi.
+public, les tâches administratives que la législation sur les finances attribue au Conseil-exécutif pour le domaine de l'administration cantonale,
+sauf dispositions contraires de la présente loi.
 Elle peut, avec l'accord de la Commission de justice du Grand Conseil,
 autoriser des écarts soumis à crédit supplémentaire par rapport aux
-soldes arrêtés dans le budget si ces écarts ne dépassent pas un million
-de francs par groupe de produits.
+soldes arrêtés dans le budget
+1. * si ces écarts ne dépassent pas un million de francs par groupe de
+produits ou
+2. * si l'organe compétent ne dispose d'aucune liberté d'action.
 Elle peut, avec l'accord de la Commission de justice du Grand Conseil,
 contracter avant l'autorisation du crédit supplémentaire des engagements
 qu'il est impossible de différer sans que cela n'entraîne pour le canton des
 conséquences particulièrement préjudiciables.
-Elle est responsable d'édicter, dans le cadre des dispositions légales, des
-directives stratégiques applicables au personnel, aux finances et à la
-comptabilité ainsi qu'à la gestion de l'informatique, et garantit un controlling en la matière. Elle peut donner des instructions à cet égard aux autorités judiciaires et au Ministère public, et édicter les règlements nécessaires.
 
 7
 
 161.1
 
-l*
+k
 
-Elle coordonne, en collaboration avec les services compétents de la Direction de la sécurité ainsi que de la Direction des travaux publics et des
+Elle est responsable d'édicter, dans le cadre des dispositions légales, des
+directives stratégiques applicables au personnel, aux finances et à la
+comptabilité ainsi qu'à la gestion de l'informatique, et garantit un controlling en la matière. Elle peut donner des instructions à cet égard aux autorités judiciaires et au Ministère public, et édicter les règlements nécessaires.
+l * Elle coordonne, en collaboration avec les services compétents de la Direction de la sécurité ainsi que de la Direction des travaux publics et des
 transports, l'édiction de directives stratégiques dans le domaine de la sécurité
 m Elle dirige l'état-major des ressources, fixe l'organisation et les tâches de
 ce dernier dans un règlement, et engage son chef ou sa cheffe ainsi que
@@ -366,11 +365,10 @@ que de l'informatique pour les autorités judiciaires et le Ministère public en
 2
 
 Le chef ou la cheffe de l'état-major des ressources participe avec voix consultative aux séances de la Direction de la magistrature.
-3
-
 L'état-major des ressources collabore étroitement avec les responsables des
 ressources des autorités judiciaires et du Ministère public, et peut leur donner
 des instructions techniques dans les domaines du personnel et des finances. *
+3
 
 7 Membres des autorités et personnel
 Art. 20
@@ -378,40 +376,40 @@ Membres des autorités judiciaires *
 1
 A moins que la présente loi n'en dispose autrement, toutes les personnes
 exerçant une fonction de juge sont réputées membres des autorités judiciaires. *
-2
-
-Les juges à titre principal n'exercent aucune autre activité principale en plus
-de leur fonction. Les juges à titre accessoire exercent en règle générale leur
-fonction parallèlement à une autre activité non judiciaire.
-3
-
-Les juges à plein temps ont un degré d'occupation de 100 pour cent. Les
-juges à temps partiel ont un degré d'occupation inférieur à 100 pour cent.
 
 161.1
 
 8
 
-4
+Les juges à titre principal n'exercent aucune autre activité principale en plus
+de leur fonction. Les juges à titre accessoire exercent en règle générale leur
+fonction parallèlement à une autre activité non judiciaire.
+2
 
+3
+
+Les juges à plein temps ont un degré d'occupation de 100 pour cent. Les
+juges à temps partiel ont un degré d'occupation inférieur à 100 pour cent.
 Les juges ordinaires sont élus pour une période de fonction ordinaire. Les
 juges extraordinaires sont désignés pour une période plus courte ou dans des
 cas particuliers. *
+4
+
 5
 
 Les présidents et présidentes de tribunal sont les juges de première instance
 à titre principal.
-6
-
 Les membres suppléants sont élus et engagés en renfort pour une période de
 fonction ordinaire.
+6
+
 7
 
 Les juges spécialisés possèdent des connaissances spécifiques dans un domaine concerné par l'objet de la procédure, mais ne doivent pas avoir de formation juridique.
-8
-
 Les juges non professionnels ne doivent pas avoir de formation juridique. Ils
 n'exercent pas d'activité professionnelle dans le domaine juridique. *
+8
+
 Art. 21
 Election, réélection et effectif des juges
 1
@@ -423,9 +421,7 @@ Il détermine le taux d’occupation des juges à temps partiel lors de leur él
 
 Le Grand Conseil fixe par voie de décret *
 
-a*
-
-le nombre maximum de postes de juge à titre principal ainsi que de président ou présidente des autorités régionales de conciliation,
+a * le nombre maximum de postes de juge à titre principal ainsi que de président ou présidente des autorités régionales de conciliation,
 b * le nombre maximum de juges spécialisés, de juges non professionnels et
 de membres suppléants,
 c * les conditions d’éligibilité des juges, dans la mesure où les dispositions de
@@ -436,16 +432,16 @@ Art. 21a * Préparation de l'élection
 1
 La Commission de justice du Grand Conseil prépare l'élection et la réélection
 des juges.
-2
+
+9
+
+161.1
 
 Elle recommande au Grand Conseil une candidature pour chaque poste de
 juge à pourvoir, après avoir entendu en particulier la Cour suprême, le Tribunal
 administratif, le Parquet général, l'Association des avocats bernois ainsi que
 l'Association des juges et procureurs bernois, et décide quels candidats et candidates sortants sont proposés en vue d'une réélection.
-
-9
-
-161.1
+2
 
 3
 
@@ -476,34 +472,31 @@ que les procureurs généraux suppléants et procureures générales suppléante
 
 Le Parquet général engage par contrat de droit public les procureurs et procureures en chef, les autres procureurs et procureures ainsi que les procureurs et
 procureures des mineurs.
-3
-
 Le Grand Conseil fixe par voie de décret le nombre total maximum de postes
 de procureur ou procureure ainsi que de procureur ou procureure des mineurs
 [Teneur du 20. 11. 2012] après avoir entendu la Commission de justice et le
 procureur général ou la procureure générale. *
+3
+
 Art. 23
 Serment, promesse
 1
 Avant leur entrée en fonction, tous les membres des autorités judiciaires et du
 Parquet général élus par le Grand Conseil prêtent serment ou font la promesse. Une nouvelle assermentation n'est pas requise en cas de réélection
 suivant immédiatement la période de fonction arrivée à son terme. *
-2
-
-L'assermentation des juges des tribunaux suprêmes et des membres du Parquet général a lieu devant le Grand Conseil, sauf dans le cas des membres
-suppléants. Les autres juges sont assermentés par la Direction de la magistrature. *
-3
-
-Les formulations de l'article 3 de la loi du 8 novembre 1988 sur le Grand
-Conseil (LGC)1) sont applicables au serment et à la promesse.
-1)
-
-Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
 
 161.1
 
 10
 
+L'assermentation des juges des tribunaux suprêmes et des membres du Parquet général a lieu devant le Grand Conseil, sauf dans le cas des membres
+suppléants. Les autres juges sont assermentés par la Direction de la magistrature. *
+2
+
+3
+
+Les formulations de l'article 3 de la loi du 8 novembre 1988 sur le Grand
+Conseil (LGC)1) sont applicables au serment et à la promesse.
 Art. 24
 Période de fonction, élections complémentaires
 1
@@ -523,10 +516,10 @@ titre principal du tribunal concerné.
 
 Chaque tribunal peut proposer une ou plusieurs candidatures.
 
-3
-
 Les personnes élues le sont pour trois ans et peuvent être reconduites une
 fois dans leur fonction.
+3
+
 4
 
 Le Grand Conseil élit les présidents et présidentes ainsi que les vice-présidents et vice-présidentes parmi les juges des autorités judiciaires compétentes
@@ -536,10 +529,18 @@ Art. 26
 Juges, procureurs et procureures extraordinaires
 1
 En cas de surcharge ou pour d’autres justes motifs, la Cour suprême et le Tribunal administratif peuvent engager pour une période limitée une personne éligible à la fonction concernée en qualité de juge extraordinaire pour les autorités judiciaires placées sous leur surveillance respective.
-2
-
 Pour des motifs identiques, le Parquet général peut engager une personne
 susceptible d’exercer la fonction concernée en qualité de procureur ou procureure extraordinaire pour les ministères publics placés sous sa surveillance.
+2
+
+1)
+
+Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
+
+11
+
+161.1
+
 Art. 27
 Incompatibilité à raison de la fonction
 1
@@ -548,11 +549,6 @@ de l’administration cantonale.
 2
 
 Exception faite des juges spécialisés en droit du travail, les membres d’un tribunal régional ne peuvent faire partie d’une autorité régionale de conciliation.
-
-11
-
-161.1
-
 Art. 28
 Incompatibilité à raison de la personne
 1
@@ -597,6 +593,10 @@ Berne-Mittelland,
 le procureur général ou la procureure générale ainsi que les procureurs
 généraux suppléants et les procureures générales suppléantes.
 
+161.1
+
+12
+
 Art. 30
 Activités annexes et charges publiques
 1
@@ -605,18 +605,13 @@ au bénéfice d'une autorisation pour exercer des activités annexes ou des
 charges publiques. *
 2
 
+L'autorisation est accordée par
+
 a
 
-L'autorisation est accordée par
 la Commission de justice du Grand Conseil pour les membres de la Cour
 suprême, du Tribunal administratif et du Parquet général,
-
-161.1
-
-12
-
 b
-
 la Cour suprême ou le Tribunal administratif pour les membres des autorités judiciaires placées sous leur surveillance respective,
 c
 le Parquet général pour les membres des ministères publics cantonaux et
@@ -628,11 +623,11 @@ de leur fonction, à l'indépendance de l'autorité judiciaire ou à sa réputat
 
 Les juges à titre principal ne peuvent représenter professionnellement des
 tiers devant une autorité judiciaire ou une autorité administrative du canton.
-5
-
 A l'exception des membres de la Commission des recours en matière fiscale,
 les juges à titre accessoire ne peuvent représenter professionnellement des
 tiers devant l'autorité judiciaire auprès de laquelle ils exercent leur fonction.
+5
+
 Art. 31
 Indemnités journalières et indemnités de déplacement
 1
@@ -650,23 +645,24 @@ Art. 33
 
 Greffiers et greffières, secrétaires juristes et secrétaires non juristes
 1
-Les autorités judiciaires disposent de greffiers et de greffières ainsi que de secrétaires non juristes. Leur nombre est fixé par l’autorité judiciaire concernée
+Les autorités judiciaires disposent de greffiers et de greffières ainsi que de
+secrétaires non juristes. Leur nombre est fixé par l’autorité judiciaire concernée
 dans les limites des ressources disponibles.
-2
-
-Le Ministère public dispose de secrétaires juristes ainsi que de secrétaires
-non juristes. Leur nombre est fixé par le ministère public concerné dans les limites des ressources disponibles.
-3
-
-Les greffiers et greffières ainsi que les secrétaires juristes sont en règle générale titulaires du brevet de notaire bernois ou d’un brevet d’avocat.
-4
-
-Les tâches et les compétences des greffiers et greffières ainsi que des secrétaires juristes sont fixées dans un règlement. Les tâches, les compétences et
-les responsabilités prévues par la législation spéciale sont réservées.
 
 13
 
 161.1
+
+Le Ministère public dispose de secrétaires juristes ainsi que de secrétaires
+non juristes. Leur nombre est fixé par le ministère public concerné dans les limites des ressources disponibles.
+2
+
+3
+
+Les greffiers et greffières ainsi que les secrétaires juristes sont en règle générale titulaires du brevet de notaire bernois ou d’un brevet d’avocat.
+Les tâches et les compétences des greffiers et greffières ainsi que des secrétaires juristes sont fixées dans un règlement. Les tâches, les compétences et
+les responsabilités prévues par la législation spéciale sont réservées.
+4
 
 5
 
@@ -695,9 +691,9 @@ Elle se compose de la Section civile et de la Section pénale.
 
 Le Tribunal de commerce, l'autorité de surveillance en matière de poursuite et
 de faillite ainsi que le Tribunal de la protection de l'enfant et de l'adulte font partie de la Section civile. *
+L'autorité de surveillance des avocats et la commission des examens d'avocat sont rattachées administrativement à la Cour suprême.
 4
 
-L'autorité de surveillance des avocats et la commission des examens d'avocat sont rattachées administrativement à la Cour suprême.
 Art. 36
 Direction
 1
@@ -708,10 +704,15 @@ Présidence
 1
 Le président ou la présidente de la Cour suprême veille à la marche régulière
 des affaires des juridictions civile et pénale.
-2
+
+161.1
+
+14
 
 Il ou elle représente la Cour suprême vis-à-vis des tiers. Les organes de direction de la Cour suprême ainsi que l'inspecteur ou l'inspectrice des tribunaux
 lui sont subordonnés. *
+2
+
 3
 
 Sa suppléance est assurée par un vice-président ou une vice-présidente.
@@ -720,65 +721,55 @@ Art. 38
 Plénum
 1
 Les juges à titre principal constituent le plénum.
-
-161.1
 2
 
 Il incombe au plénum
 
 a
-b
-c*
-d
-e
-f
-g
-h*
-i
-k*
-l
-
-m
 
 de fixer les principes applicables aux juridictions civile et pénale et à la juridiction des mineurs ainsi que d'approuver la stratégie de la Cour suprême et la conception sur la surveillance et le controlling;
+b
 d'édicter des règlements, en particulier sur l'organisation et l'administration de la Cour suprême ainsi que sur la surveillance;
-d'affecter les juges aux sections, au Tribunal de commerce, à l'autorité de
+c * d'affecter les juges aux sections, au Tribunal de commerce, à l'autorité de
 surveillance en matière de poursuite et de faillite et au Tribunal de la protection de l'enfant et de l'adulte
+d
 de désigner les présidents et présidentes des sections;
+e
 de nommer les membres de l'autorité de surveillance des avocats et de la
 commission des examens d'avocat;
+f
 de procéder aux autres nominations et désignations, dans la mesure où
 un règlement ne les attribue pas à un autre organe de la Cour suprême;
+g
 de soumettre des propositions au Grand Conseil pour la présidence de la
 Cour suprême et la création de postes à temps partiel;
-d'approuver les objectifs de prestation, le budget, le plan intégré «missionfinancement» et le rapport d'activité à l'intention de la Direction de la magistrature;
+h * d'approuver les objectifs de prestation, le budget, le plan intégré «missionfinancement» et le rapport d'activité à l'intention de la Direction de la magistrature;
+i
 d'engager le secrétaire général ou la secrétaire générale ainsi que de désigner son suppléant ou sa suppléante;
-…
+k* …
+l
 de statuer sur les modifications apportées au cours de la période de fonction au taux d'occupation des juges de la Cour suprême, avec l'accord
 des titulaires et pour autant que le nombre total de pourcentages de
 postes n'augmente pas;
-d'octroyer le brevet d'avocat.
-
+m d'octroyer le brevet d'avocat.
 Art. 39 *
 Directoire *
 1
 Le directoire se compose
 a
-b
-c
-
-14
 
 du président ou de la présidente de la Cour suprême,
-des présidents et présidentes des sections,
-du secrétaire général ou de la secrétaire générale,
 
 15
 
 161.1
 
-2
+b
+c
 
+des présidents et présidentes des sections,
+du secrétaire général ou de la secrétaire générale,
+2
 Il est responsable de l'administration de la Cour suprême et compétent pour
 toutes les affaires qui ne sont pas attribuées à un autre organe, en particulier
 pour
@@ -825,24 +816,23 @@ ordonner que des juges prêtent main-forte à une autre section;
 préparer toutes les affaires du plénum et formuler des propositions à leur
 égard.
 
+161.1
+
+16
+
 Art. 40
 Directoire élargi
 1
 Le directoire de la Cour suprême et les juges en chef des tribunaux régionaux
 forment le directoire élargi. *
-
-161.1
-
-16
-
 2
 
 Le directoire élargi est l’organe de coordination inter-instances des juridictions
 civile et pénale.
-3
-
 Les juges en chef des tribunaux régionaux représentent également les intérêts des autres autorités judiciaires cantonales et régionales ayant leur siège
 dans leur région.
+3
+
 4
 
 Le règlement de gestion de la Cour suprême fixe les compétences du directoire élargi.
@@ -852,10 +842,10 @@ Secrétariat général
 Le secrétaire général ou la secrétaire générale est à la tête de l'administration
 de la Cour suprême et soutient les organes de direction de cette dernière dans
 l'accomplissement de leurs tâches. *
-2
-
 Il ou elle assure le secrétariat de la présidence et du plénum, et dirige le se crétariat général. Les domaines du personnel, des finances et de la comptabilité, les autres services centraux ainsi que l'infrastructure de la Cour suprême relèvent de sa compétence. Les compétences de l'état-major des ressources de
 la Direction de la magistrature sont réservées. *
+2
+
 3
 
 Il ou elle coordonne l'information du public.
@@ -883,15 +873,15 @@ Président ou présidente de section
 1
 Le président ou la présidente d’une section dirige cette dernière et est responsable de l’attribution des cas ainsi que de l’équilibre de la charge de travail.
 2
-3
 
 Il ou elle décide du recours à des membres suppléants.
-
-Il ou elle exerce simultanément la fonction de vice-président ou de vice-présidente de la Cour suprême.
 
 17
 
 161.1
+
+Il ou elle exerce simultanément la fonction de vice-président ou de vice-présidente de la Cour suprême.
+3
 
 4
 
@@ -901,19 +891,17 @@ Autorité appelée à statuer
 1
 Sauf dispositions contraires de la loi, l'autorité appelée à statuer se compose
 de trois juges.
-2
-
 Les jugements du Tribunal de commerce sont rendus par trois juges, dont
 deux juges spécialisés. Lorsque toutes les parties le requièrent dans l'échange
 des mémoires ou sur ordre du juge instructeur ou de la juge instructrice, un se cond membre juriste et un troisième juge spécialisé ou une troisième juge spécialisée participent au jugement. Le président ou la présidente ordonne les mesures provisionnelles requises avant litispendance.
+2
+
 3
 
 Les jugements du Tribunal de la protection de l'enfant et de l'adulte sont en
 règle générale rendus par trois juges, dont deux juges spécialisés. Il est possible de renoncer à faire appel aux juges spécialisés lorsque les faits sont établis ou qu'aucune question spécifique à une discipline ne se pose. Dans ce
 cas, la décision appartient *
-a*
-
-au président ou à la présidente, qui connaît en tant que juge unique des
+a * au président ou à la présidente, qui connaît en tant que juge unique des
 recours contre
 1. * les décisions et décisions sur recours incidentes, y compris en matière d'assistance judiciaire gratuite,
 2. * les décisions et décisions sur recours d'irrecevabilité,
@@ -933,11 +921,14 @@ Sauf dispositions contraires de la présente loi, le plénum, le directoire, le 
 des voix exprimées. Chaque juge à temps partiel dispose d’une voix. Pour être
 valable, une décision doit avoir été prise par plus de la moitié de tous les
 membres.
-2
-
-Le président ou la présidente départage les voix en cas d’égalité; le sort décide dans les cas de nomination.
 
 161.1
+
+18
+
+Le président ou la présidente départage les voix en cas d’égalité; le sort décide dans les cas de nomination.
+2
+
 3
 
 L’abstention est exclue dans le domaine jurisprudentiel.
@@ -945,8 +936,6 @@ L’abstention est exclue dans le domaine jurisprudentiel.
 4
 
 Les décisions par voie de circulation sont admises.
-
-18
 
 8.2 Tribunal administratif
 Art. 47
@@ -970,8 +959,6 @@ Art. 48
 Election et éligibilité
 1
 Le Grand Conseil élit les juges de chaque cour du Tribunal administratif.
-2
-
 Il élit en outre, pour le Tribunal arbitral des assurances sociales, deux à cinq
 représentants ou représentantes respectivement des assureurs et des fournisseurs de prestations au sens de la législation fédérale sur l'assurance-maladie,
 sur l'assurance-accidents, sur l'assurance-invalidité et sur l'assurance militaire.
@@ -980,24 +967,25 @@ Les représentants et représentantes des assureurs et des fournisseurs de
 prestations au Tribunal arbitral des assurances sociales doivent comprendre et
 parler les deux langues officielles; aucune formation juridique n'est requise de
 leur part. *
+2
+
 3
 
 Les juges et les membres suppléants de la Cour des affaires de langue française doivent être de langue maternelle française.
-4
-
 Si le fonctionnement du tribunal l'exige, la Commission de justice du Grand
 Conseil peut, sur proposition du Tribunal administratif, nommer pour une durée
 limitée des personnes éligibles à la fonction de juge comme membres extraordinaires. Si la suppléance ne concerne qu'une seule affaire, la nomination relève du président ou de la présidente du Tribunal administratif.
-Art. 49
-Direction
-1
-La direction du Tribunal administratif incombe au président ou à la présidente,
-au plénum et au directoire.
+4
 
 19
 
 161.1
 
+Art. 49
+Direction
+1
+La direction du Tribunal administratif incombe au président ou à la présidente,
+au plénum et au directoire.
 Art. 50
 Présidence
 1
@@ -1016,45 +1004,45 @@ Les juges à titre principal ainsi que les membres extraordinaires nommés par
 la Commission de justice du Grand Conseil constituent le plénum.
 2
 
-Il incombe au plénum
-
 a
-b
-c
-d
-e
-f
-g*
-h
-i
-k
-l
+
+Il incombe au plénum
 
 de fixer les principes applicables à la juridiction administrative ainsi que
 d'approuver la stratégie du Tribunal administratif et la conception sur la
 surveillance et le controlling;
+b
 d'édicter des règlements, en particulier sur l'organisation et l'administration du Tribunal administratif ainsi que sur la surveillance;
+c
 de désigner les présidents et présidentes des cours pour une période de
 trois ans, et de confier la vice-présidence du Tribunal administratif à l'une
 de ces personnes;
+d
 de désigner les présidents et présidentes neutres du Tribunal arbitral des
 assurances sociales ainsi que les représentants et représentantes du Tribunal administratif au sein d'autres autorités judiciaires;
+e
 de soumettre des propositions au Grand Conseil pour la présidence du
 Tribunal administratif et la création de postes à temps partiel;
+f
 de prendre position à l'intention de la Commission de justice du Grand
 Conseil au sujet de l'élection et de la réélection des juges;
-d'approuver les objectifs de prestation et le rapport d'activité à l'intention
+g * d'approuver les objectifs de prestation et le rapport d'activité à l'intention
 de la Direction de la magistrature;
+h
 d'engager le secrétaire général ou la secrétaire générale ainsi que de désigner son suppléant ou sa suppléante;
+i
 de statuer sur les modifications apportées au cours de la période de fonction au taux d'occupation des juges, avec l'accord des titulaires et pour
 autant que le nombre total de pourcentages de postes n'augmente pas;
+
+161.1
+k
+l
+
+20
+
 d'attribuer les membres extraordinaires du Tribunal administratif aux
 cours;
 d'ordonner que des juges prêtent main-forte à une autre cour.
-
-161.1
-
-20
 
 Art. 52
 Directoire
@@ -1070,42 +1058,42 @@ du secrétaire général ou de la secrétaire générale.
 2
 Il est responsable de l'administration du Tribunal administratif et compétent
 pour toutes les affaires qui ne sont pas attribuées à un autre organe, en particulier pour
-a*
-b
-c
-d
-e
-f
-g
-h
-i*
-k
-l
-m
-n
-
-adopter les objectifs de prestation et le rapport d'activité à l'intention du
+a * adopter les objectifs de prestation et le rapport d'activité à l'intention du
 plénum ainsi que le budget, le plan intégré «mission-financement» et le
 rapport de gestion à l'intention de la Direction de la magistrature;
+b
 approuver l'organisation des cours sur proposition de ces dernières;
+c
 proposer au plénum les candidats et candidates à la présidence des
 cours, sur proposition de ces dernières;
+d
 engager ou désigner le ou la responsable du controlling, sur proposition
 du président ou de la présidente du Tribunal administratif;
+e
 engager les greffiers et greffières et les attribuer aux cours, sur proposition de ces dernières;
+f
 engager le personnel administratif et l'attribuer aux cours, sur proposition
 de ces dernières, et au secrétariat général, sur proposition du secrétaire
 général ou de la secrétaire générale;
+g
 garantir la disponibilité de prestations scientifiques et administratives suffisantes;
+h
 exercer la surveillance;
-nommer les juges extraordinaires des autorités judiciaires placées sous la
+i * nommer les juges extraordinaires des autorités judiciaires placées sous la
 surveillance du Tribunal administratif;
+k
 conclure des conventions sur la gestion des ressources avec les autorités
 judiciaires surveillées par le Tribunal administratif;
+l
 décider de la coopération administrative avec les autres autorités judiciaires et les Directions;
-conclure des conventions sur le transfert de tâches administratives;
+m conclure des conventions sur le transfert de tâches administratives;
+n
 préparer toutes les affaires du plénum et formuler des propositions à leur
 égard.
+
+21
+
+161.1
 
 Art. 53
 Secrétariat général
@@ -1113,11 +1101,6 @@ Secrétariat général
 Le secrétaire général ou la secrétaire générale est à la tête de l’administration
 du Tribunal administratif et soutient les organes de direction de ce dernier dans
 l’accomplissement de leurs tâches.
-
-21
-
-161.1
-
 2
 
 Il ou elle assure le secrétariat de la présidence et du plénum, et dirige le se crétariat général. Les domaines du personnel, des finances et de la comptabilité ainsi que de l’infrastructure du Tribunal administratif relèvent de sa compétence. Les compétences de l’état-major des ressources de la Direction de la
@@ -1129,7 +1112,8 @@ Il ou elle coordonne l’information du public.
 Art. 54
 Cours
 1
-Les cours sont compétentes pour connaître des litiges déférés au Tribunal administratif selon la répartition suivante:
+Les cours sont compétentes pour connaître des litiges déférés au Tribunal
+administratif selon la répartition suivante:
 a
 
 La Cour des assurances sociales connaît de tous les litiges découlant du
@@ -1150,11 +1134,11 @@ Les cours veillent à l’unité de la jurisprudence en leur sein et entre elles
 4
 
 Elles désignent un suppléant ou une suppléante à leur président ou présidente et décident de leur organisation par voie de règlement.
-5
-
 En cas de besoin, les juges sont tenus de prêter main-forte aux juges des
 autres cours. Ils peuvent être détachés dans une autre cour pour des affaires
 déterminées.
+5
+
 Art. 55
 Président ou présidente de cour
 1
@@ -1164,37 +1148,36 @@ Art. 56
 Autorité appelée à statuer
 1
 L’autorité appelée à statuer se compose habituellement de trois juges.
+
+161.1
 2
+
+22
+
+La composition est de cinq juges lors
 
 a
 b
 c
 
-La composition est de cinq juges lors
 de litiges d’une importance fondamentale,
 de conflits de compétences,
 de demandes de révocation de membres d’autorité à titre principal.
-
-161.1
-
-22
-
 3
-
 La composition est de deux juges en présence d’affaires manifestement fondées ou manifestement infondées.
-4
-
 Le Tribunal arbitral des assurances sociales statue dans une composition de
 trois membres, soit un membre d’une cour en qualité de président ou de présidente neutre et un représentant ou une représentante, respectivement, des assureurs et des fournisseurs de prestations concernés. Ces deux personnes
 sont désignées par le président ou la présidente neutre.
+4
+
 5
 
 L’autorité statue par voie de circulation en cas d’unanimité. Les litiges qui ne
 sont pas d’une importance fondamentale ou qui n’ont pas une grande portée
 peuvent être jugés par voie de circulation, la décision étant rendue à la majorité. Dans les autres cas, l’autorité appelée à statuer procède à des délibérations.
+Chaque membre de l’autorité appelée à statuer peut demander des délibérations.
 6
 
-Chaque membre de l’autorité appelée à statuer peut demander des délibérations.
 Art. 57
 Juge unique
 1
@@ -1216,9 +1199,6 @@ d
 contre les décisions et les décisions sur recours de radiation du rôle,
 e * au sens de l'article 31, alinéa 2 de la loi du 9 décembre 2019 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur les étrangers et
 l'intégration (Li LFAE)2).
-3
-Ils approuvent au besoin les transactions.
-
 1)
 2)
 
@@ -1226,8 +1206,11 @@ RS 272
 RSB 122.20
 
 23
+3
 
 161.1
+
+Ils approuvent au besoin les transactions.
 
 4
 
@@ -1235,23 +1218,23 @@ Ils connaissent en outre de toutes les affaires pour lesquelles les parties
 concluent de façon concordante à l'admission du recours ou de la demande
 ainsi que des affaires que la législation attribue à la compétence du ou de la
 juge unique.
-5
-
 Lorsque la législation prévoit la compétence de juge unique du président ou
 de la présidente du Tribunal administratif, celle-ci revient au président ou à la
 présidente de la cour concernée. Une compétence de juge unique du président
 ou de la présidente d'une cour prévue par la législation peut être transférée à
 un membre de cette cour.
+5
+
 6
 
 Le ou la juge unique peut demander que l'autorité appelée à statuer soit composée en application de l'article 56 lorsque les circonstances de droit ou de fait
 le justifient.
-7
-
 Lors de litiges portés devant le Tribunal arbitral des assurances sociales, le
 président ou la présidente neutre approuve les transactions et connaît des requêtes ou actions qui ont été retirées, sont devenues sans objet ou sont manifestement irrecevables. Il ou elle connaît en outre des affaires pour lesquelles
 les parties concluent de façon concordante à l’admission du recours ou de la
 demande. *
+7
+
 Art. 58
 Vote
 1
@@ -1286,10 +1269,10 @@ membres suppléants.
 
 Il se trouve au siège du Tribunal régional de Berne-Mittelland, dont il utilise
 l’infrastructure.
-3
-
 Il assume également les fonctions du Tribunal régional des mesures de
 contrainte de Berne-Mittelland.
+3
+
 Art. 60
 Juge en chef
 1
@@ -1308,11 +1291,11 @@ Membres suppléants et entraide
 1
 La Cour suprême désigne les membres suppléants, en règle générale parmi
 les présidents et présidentes de tribunal de la région de Berne-Mittelland.
-2
-
 Les membres à titre principal du Tribunal cantonal des mesures de contrainte
 sont tenus de prêter main-forte au Tribunal régional de Berne-Mittelland en
 qualité de présidents ou de présidentes de tribunal. *
+2
+
 3
 
 En cas de besoin, le ou la juge en chef et le directoire concernés se mettent
@@ -1338,10 +1321,10 @@ Juge en chef
 1
 La Cour suprême désigne le ou la juge en chef du Tribunal pénal économique. La personne désignée l'est pour trois ans et peut être reconduite dans
 sa fonction.
-2
-
 Les membres à titre principal du Tribunal pénal économique soumettent une
 proposition à la Cour suprême. *
+2
+
 Art. 65
 Autorité appelée à statuer
 1
@@ -1359,10 +1342,9 @@ de la procédure.
 Les membres à titre principal du Tribunal pénal économique sont tenus de
 prêter main-forte en premier lieu au Tribunal régional de Berne-Mittelland en
 qualité de présidents ou de présidentes de tribunal. *
-3
-
 En cas de besoin, le ou la juge en chef et le directoire concernés se mettent
 d'accord. S'ils ne parviennent pas à s'entendre, le directoire de la Cour suprême tranche.
+3
 
 161.1
 
@@ -1379,16 +1361,16 @@ compose de présidents ou présidentes ainsi que de juges spécialisés.
 La Cour suprême désigne le ou la juge en chef du Tribunal des mineurs sur
 proposition des présidents et présidentes de ce tribunal. La personne désignée
 l'est pour trois ans et peut être reconduite dans sa fonction. *
+Un président ou une présidente du Tribunal des mineurs au moins doit être
+de langue française.
 3
 
-Un président ou une présidente du Tribunal des mineurs au moins doit être de
-langue française.
 4
 
-Le Tribunal des mineurs se trouve au siège du Tribunal régional de Berne-Mittelland, dont il utilise l'infrastructure.
+Le Tribunal des mineurs se trouve au siège du Tribunal régional de BerneMittelland, dont il utilise l'infrastructure.
+Il siège en règle générale à l'agence régionale du Ministère public des mineurs ou au tribunal régional.
 5
 
-Il siège en règle générale à l'agence régionale du Ministère public des mineurs ou au tribunal régional.
 Art. 68
 Suppléance, entraide
 1
@@ -1397,10 +1379,9 @@ Les présidents et présidentes du Tribunal des mineurs se suppléent mutuelleme
 
 Ils sont tenus de prêter main-forte aux tribunaux régionaux de Berne-Mittelland et du Jura bernois-Seeland en qualité de présidents ou de présidentes de
 tribunal.
-3
-
 En cas de besoin, le ou la juge en chef et le directoire concernés se mettent
 d’accord. S’ils ne parviennent pas à s’entendre, le directoire de la Cour suprême tranche.
+3
 
 9.4 Commission des recours en matière fiscale
 Art. 69
@@ -1412,10 +1393,9 @@ en matière fiscale. Son siège est à Berne.
 
 La commission se compose de deux juges à titre principal qui occupent les
 fonctions de président ou de présidente et de vice-président ou de vice-présidente, ainsi que de juges spécialisés.
-3
-
 Elle comporte deux chambres, chacune étant composée d’un ou d’une juge à
 titre principal et d’un nombre identique de juges spécialisés.
+3
 
 27
 
@@ -1429,12 +1409,12 @@ Les juges à titre principal président les chambres. Ils se suppléent mutuelle
 
 Les juges spécialisés ne sont pas rattachés à une chambre en particulier.
 Leur affectation est décidée par le ou la juge à titre principal selon les besoins.
-3
-
 L’autorité de la Commission des recours en matière fiscale appelée à statuer
 est habituellement composée d’un ou d’une juge à titre principal ainsi que de
 deux juges spécialisés. Lors de litiges d’une importance fondamentale, elle fait
 appel en sus à deux autres juges spécialisés.
+3
+
 4
 
 Les juges à titre principal statuent en qualité de juges uniques sur
@@ -1462,9 +1442,9 @@ Les juges à titre principal et les juges spécialisés constituent le plénum.
 
 Le plénum est dirigé par le président ou la présidente de la Commission des
 recours en matière fiscale, en son absence par le vice-président ou la vice-présidente.
+La présence d’au moins un ou une juge à titre principal et de six juges spécialisés est requise pour que le plénum puisse décider valablement.
 3
 
-La présence d’au moins un ou une juge à titre principal et de six juges spécialisés est requise pour que le plénum puisse décider valablement.
 Art. 72
 Directoire
 1
@@ -1483,22 +1463,19 @@ Les membres du directoire ont un droit de vote égal.
 
 28
 
+Le directoire est responsable de l'administration de la Commission des recours en matière fiscale. Il est en particulier compétent pour
 3
 
-Le directoire est responsable de l'administration de la Commission des recours en matière fiscale. Il est en particulier compétent pour
-a*
-b
-c
-d
-
-adopter le budget, le plan intégré «mission-financement», le rapport de
+a * adopter le budget, le plan intégré «mission-financement», le rapport de
 gestion et le rapport d'activité à l'intention des organes compétents;
+b
 engager les membres du secrétariat juridique, les experts-comptables et
 les expertes-comptables ainsi que le personnel de chancellerie;
+c
 garantir la disponibilité de prestations scientifiques et administratives suffisantes;
+d
 accomplir toutes les autres tâches administratives qui ne relèvent pas du
 plénum.
-
 Art. 73
 Eligibilité
 1
@@ -1513,9 +1490,9 @@ Composition
 Il existe pour l’ensemble du territoire cantonal une commission de recours qui
 statue en dernière instance sur les recours formés contre les mesures administratives prononcées à l’égard des conducteurs et conductrices de véhicules
 ainsi que contre le résultat d’examens de conduite et de courses de contrôle.
+La commission se compose d’un président ou d’une présidente, d’un viceprésident ou d’une vice-présidente et de juges spécialisés.
 2
 
-La commission se compose d’un président ou d’une présidente, d’un viceprésident ou d’une vice-présidente et de juges spécialisés.
 Art. 75
 Autorité appelée à statuer
 1
@@ -1541,15 +1518,15 @@ en matière d’expropriation fonctionnant comme tribunal d’expropriation.
 2
 
 La commission se compose d’un président ou d’une présidente, d’un viceprésident ou d’une vice-présidente et de juges spécialisés.
-3
-
 En cas de besoin, le Tribunal administratif peut nommer un président ou une
 présidente extraordinaire.
+3
+
 Art. 77
 Autorité appelée à statuer
 1
-La Commission d’estimation en matière d’expropriation statue dans une composition de trois juges. L’autorité appelée à statuer se compose du président ou
-de la présidente, ou du vice-président ou de la vice-présidente, qui dirige les
+La Commission d’estimation en matière d’expropriation statue dans une composition de trois juges. L’autorité appelée à statuer se compose du président
+ou de la présidente, ou du vice-président ou de la vice-présidente, qui dirige les
 débats, et de deux juges spécialisés.
 2
 
@@ -1560,9 +1537,9 @@ Art. 78
 Composition
 1
 Il existe pour l’ensemble du territoire cantonal une Commission des améliorations foncières.
+La commission se compose d’un président ou d’une présidente, d’un viceprésident ou d’une vice-présidente et de juges spécialisés.
 2
 
-La commission se compose d’un président ou d’une présidente, d’un viceprésident ou d’une vice-présidente et de juges spécialisés.
 3
 
 En cas de besoin, le Tribunal administratif peut nommer un président ou une
@@ -1611,22 +1588,21 @@ Le Conseil-exécutif désigne le siège de chaque tribunal régional.
 
 Le tribunal régional se compose de présidents ou présidentes de tribunal, de
 juges spécialisés ainsi que de juges non professionnels.
-4
-
 Ses jugements sont rendus par un ou une juge unique en matière civile, sauf
 dans les procédures relevant du droit du travail au sens de l'article 9 de la loi
 du 11 juin 2009 portant introduction du code de procédure civile, du code de
 procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)2). Ils sont rendus par un ou une juge unique ou par une autorité collé giale en matière pénale.
+4
+
 5
 
 Un président ou une présidente de tribunal dirige l’autorité appelée à statuer.
 
-6
-
 En matière pénale, le tribunal collégial statue dans une composition de trois
 ou de cinq juges, à savoir un président ou une présidente de tribunal et deux
 ou quatre juges non professionnels.
+6
 
 1)
 2)
@@ -1663,10 +1639,9 @@ gestion des tribunaux régionaux fixent les détails.
 La Cour suprême désigne le ou la juge en chef parmi les présidents et présidentes de tribunal en fonction dans la région concernée. La personne désignée
 l’est pour trois ans et peut être reconduite dans sa fonction. Les présidents et
 présidentes de tribunal du tribunal régional concerné soumettent une proposition à la Cour suprême.
-5
-
 Les présidents et présidentes de tribunal du tribunal régional concerné désignent le juge en chef suppléant ou la juge en chef suppléante, le greffier ou la
 greffière en chef ainsi que le ou la responsable des ressources.
+5
 
 10.3 Tribunaux régionaux des mesures de contrainte
 Art. 83
@@ -1679,11 +1654,10 @@ et de l’Oberland.
 
 Les juges régionaux des mesures de contrainte traitent les affaires de détention du ministère public de leur région et rendent les autres décisions qui leur
 incombent de par la loi.
-3
-
 S’il n’est possible d’atteindre ni les juges régionaux des mesures de
 contrainte ni leurs suppléants ou suppléantes, un autre président ou une autre
 présidente de tribunal de la région judiciaire concernée les remplace. *
+3
 
 10.4 Autorités régionales de conciliation
 Art. 84
@@ -1695,18 +1669,18 @@ Il existe une autorité de conciliation dans chaque région judiciaire.
 
 32
 
-2
-
 L’autorité de conciliation se compose de présidents ou présidentes ainsi que
 de juges spécialisés.
+2
+
 3
 
 Elle peut utiliser l’infrastructure du tribunal régional.
 
-4
-
 L’Autorité de conciliation du Jura bernois-Seeland est dotée d’une agence
 dans le Jura bernois.
+4
+
 Art. 85
 Litiges et tâches en rapport avec la loi sur l'égalité
 1
@@ -1726,10 +1700,10 @@ Juge en chef
 La Cour suprême désigne le ou la juge en chef de l'autorité régionale de
 conciliation. La personne désignée l'est pour trois ans et peut être reconduite
 dans sa fonction.
-2
-
 Les membres à titre principal de l'autorité régionale de conciliation soumettent
 une proposition à la Cour suprême. *
+2
+
 Art. 87
 Entraide
 1
@@ -1753,21 +1727,20 @@ RS 151.1
 
 161.1
 
-2
-
 Dans les litiges relevant du droit du travail, l'autorité de conciliation se compose d'un président ou d'une présidente, ainsi que d'un représentant ou d'une
 représentante des salariés d'une part et des employeurs d'autre part.
+2
+
 3
 
 Dans les litiges relatifs aux baux à loyer ou à ferme d'habitations ou de locaux
 commerciaux, l'autorité de conciliation se compose d'un président ou d'une
 présidente, ainsi que d'un représentant ou d'une représentante des locataires
 d'une part et des bailleurs d'autre part. *
-4
-
 Dans les litiges relevant de la loi sur l'égalité, l'autorité de conciliation statue
 dans une composition de cinq membres. L'autorité appelée à statuer se compose d'un président ou d'une présidente et d'une représentation paritaire d'employeurs et d'employés des secteurs privé et public, l'ensemble des représentants et représentantes étant constitué d'un nombre égal d'hommes et de
 femmes.
+4
 
 11 Ministère public
 Art. 89
@@ -1793,10 +1766,10 @@ Art. 90
 Parquet général
 1
 Le Parquet général se compose du procureur général ou de la procureure générale ainsi que des procureurs généraux suppléants ou procureures générales suppléantes.
-2
-
 Le procureur général ou la procureure générale dirige le Ministère public. Il ou
 elle est responsable du professionnalisme et de l’efficacité de la poursuite pénale.
+2
+
 3
 
 Il ou elle peut donner des instructions au sein du Ministère public.
@@ -1805,9 +1778,9 @@ Il ou elle peut donner des instructions au sein du Ministère public.
 
 34
 
+Au surplus, le procureur général ou la procureure générale ainsi que ses suppléants et suppléantes assument les tâches que la loi leur attribue, en particulier devant les organes de la Cour suprême compétents pour connaître des recours et des appels. Ils peuvent déléguer leurs compétences dans un cas déterminé à un autre membre du Ministère public.
 4
 
-Au surplus, le procureur général ou la procureure générale ainsi que ses suppléants et suppléantes assument les tâches que la loi leur attribue, en particulier devant les organes de la Cour suprême compétents pour connaître des recours et des appels. Ils peuvent déléguer leurs compétences dans un cas déterminé à un autre membre du Ministère public.
 5
 
 Le Parquet général dispose d’un ou d’une responsable des ressources en
@@ -1843,10 +1816,10 @@ Oberland.
 2
 Le Ministère public du Jura bernois-Seeland est compétent sur le territoire
 des régions administratives du Jura bernois et du Seeland; les autres ministères publics régionaux sont compétents sur le territoire des régions administratives éponymes.
-3
-
 Le Ministère public du Jura bernois-Seeland est doté d’une agence dans le
 Jura bernois.
+3
+
 Art. 93
 Procureurs et procureures en chef
 1
@@ -1857,25 +1830,25 @@ une procureure en chef.
 
 161.1
 
+Les procureurs et procureures en chef sont responsables du professionnalisme et de l’efficacité de la poursuite pénale.
 2
 
-Les procureurs et procureures en chef sont responsables du professionnalisme et de l’efficacité de la poursuite pénale.
 3
 
 Ils peuvent donner des instructions aux procureurs et procureures qui leur
 sont subordonnés.
-4
-
 Ils peuvent se saisir des cas traités par les procureurs et procureures qui leur
 sont subordonnés, les attribuer à un autre procureur ou à une autre procureure
 de leur ministère public, ou constituer une équipe de procureurs et procureures.
+4
+
 5
 
 Les présentes dispositions s’appliquent par analogie au Ministère public des
 mineurs.
+Les procureurs et procureures en chef des ministères publics régionaux inspectent régulièrement les maisons d’arrêt régionales.
 6
 
-Les procureurs et procureures en chef des ministères publics régionaux inspectent régulièrement les maisons d’arrêt régionales.
 Art. 94
 
 Responsables des agences régionales du Ministère public des mineurs
@@ -1906,11 +1879,11 @@ RSB 155.21
 
 36
 
-2
-
 Lorsque l’entrée en vigueur de la présente loi modifie des rapports de travail
 de membres d’autorité à titre principal s’agissant de la fonction, du domaine
 d’activité ou du statut, les dispositions de la législation sur le personnel relatives aux conséquences d’une non-réélection non fautive ne sont pas applicables si la personne concernée
+2
+
 a
 
 est élue par le Grand Conseil à la fonction de juge ou nommée par le Par quet général à la fonction de procureur ou de procureure, ou de procureur
@@ -2000,8 +1973,6 @@ Les actes législatifs suivants sont abrogés:
 1.
 2.
 
-1)
-
 ordonnance du 18 mars 2009 sur le contrôle judiciaire des mesures de
 contrainte dans le droit des étrangers (OCMC) (RSB 122.23),
 loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale
@@ -2029,6 +2000,7 @@ RSB 842.11
 RSB 913.1
 12)
 RSB 122.20
+1)
 2)
 
 161.1
@@ -2345,6 +2317,12 @@ Décision
 02.09.2020
 02.09.2020
 09.09.2020
+15.06.2022
+15.06.2022
+15.06.2022
+15.06.2022
+15.06.2022
+15.06.2022
 
 161.1
 Entrée en vigueur
@@ -2374,6 +2352,12 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.07.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -2407,6 +2391,12 @@ Art. 7
 Art. 7 al. 2
 Art. 18 al. 1, l
 Art. 57 al. 7
+Art. 9 al. 1
+Art. 18 al. 1, d
+Art. 18 al. 1, g
+Art. 18 al. 1, h
+Art. 18 al. 1, h, 1.
+Art. 18 al. 1, h, 2.
 
 titre modifié
 modifié
@@ -2434,6 +2424,12 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 
 13-23
 13-23
@@ -2461,6 +2457,12 @@ modifié
 20-091
 20-091
 21-018
+22-098
+22-098
+22-098
+22-098
+22-098
+22-098
 
 161.1
 
@@ -2474,10 +2476,16 @@ Décision
 Texte législatif
 Art. 7
 Art. 7 al. 2
+Art. 9 al. 1
 Art. 14 al. 1
 Art. 18 al. 1, b
+Art. 18 al. 1, d
 Art. 18 al. 1, e
 Art. 18 al. 1, f
+Art. 18 al. 1, g
+Art. 18 al. 1, h
+Art. 18 al. 1, h, 1.
+Art. 18 al. 1, h, 2.
 Art. 18 al. 1, i
 Art. 18 al. 1, l
 Art. 18 al. 1, l
@@ -2506,20 +2514,20 @@ Art. 29 al. 2, e
 Art. 30 al. 1
 Art. 35 al. 3
 Art. 37 al. 2
-Art. 38 al. 2, c
-Art. 38 al. 2, h
-Art. 38 al. 2, k
-Art. 39
-Art. 39
-Art. 40 al. 1
 
 11.06.2009
 02.09.2020
 02.09.2020
+15.06.2022
 20.11.2012
 20.11.2012
+15.06.2022
 20.11.2012
 20.11.2012
+15.06.2022
+15.06.2022
+15.06.2022
+15.06.2022
 20.11.2012
 20.11.2012
 02.09.2020
@@ -2547,22 +2555,22 @@ Art. 40 al. 1
 20.11.2012
 20.11.2012
 01.02.2012
-20.11.2012
-01.02.2012
-20.11.2012
-20.11.2012
-20.11.2012
-20.11.2012
 20.11.2012
 
 Entrée en vigueur
 01.01.2010
 01.11.2020
 01.11.2020
+01.01.2023
 01.06.2013
 01.06.2013
+01.01.2023
 01.06.2013
 01.06.2013
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.06.2013
 01.06.2013
 01.11.2020
@@ -2590,12 +2598,6 @@ Entrée en vigueur
 01.06.2013
 01.06.2013
 01.01.2013
-01.06.2013
-01.01.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
 01.06.2013
 
 Modification
@@ -2609,6 +2611,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -2636,21 +2644,21 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
 modifié
 
 09-147
 20-091
 20-091
+22-098
 13-23
 13-23
+22-098
 13-23
 13-23
+22-098
+22-098
+22-098
+22-098
 13-23
 13-23
 20-091
@@ -2678,12 +2686,6 @@ modifié
 13-23
 13-23
 12-47
-13-23
-12-47
-13-23
-13-23
-13-23
-13-23
 13-23
 
 43
@@ -2694,6 +2696,12 @@ Elément
 
 Décision
 
+Art. 38 al. 2, c
+Art. 38 al. 2, h
+Art. 38 al. 2, k
+Art. 39
+Art. 39
+Art. 40 al. 1
 Art. 41 al. 1
 Art. 41 al. 2
 Art. 42
@@ -2721,6 +2729,12 @@ Art. 85 al. 1
 Art. 86 al. 2
 Art. 88 al. 3
 
+01.02.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
 20.11.2012
 20.11.2012
 20.11.2012
@@ -2749,6 +2763,12 @@ Art. 88 al. 3
 20.11.2012
 
 Entrée en vigueur
+01.01.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2784,6 +2804,12 @@ modifié
 modifié
 abrogé
 modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
 introduit
 introduit
 introduit
@@ -2807,6 +2833,12 @@ modifié
 modifié
 modifié
 
+12-47
+13-23
+13-23
+13-23
+13-23
+13-23
 13-23
 13-23
 13-23
