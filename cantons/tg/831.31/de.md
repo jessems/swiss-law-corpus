@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "831.31"
-title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/2275/show_as_json"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/2589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
 
 831.31
 
-Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
+Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
 
 (TG ELV)
 
-vom 11.12.2007 (Stand 01.10.2021)
+vom 11.12.2007 (Stand 01.01.2023)
 
 # 1. Allgemeine Bestimmungen
 
@@ -43,16 +43,16 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 <sup>1</sup> Vergütet werden Kosten bis insgesamt höchstens Fr. 4'800 pro Jahr:
 
-- 1. für einen Notfalltransport in der Schweiz;
-- 2. für eine notwendige Verlegung;
-- 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort;
-- 4. \* für den Transport zur nächstgelegenen Tagesstruktur nach § 12.
+- 1. für einen Notfalltransport in der Schweiz
+- 2. für eine notwendige Verlegung
+- 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort
+- 4. \* für den Transport zur nächstgelegenen Tagesstätte nach § 12
 
 <sup>2</sup> Für den Transport nach Abs. 1 Ziff. 3 und Ziff. 4 werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. \*
 
 <sup>3</sup> Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen, zumutbaren Transportmittels vergütet. \*
 
-<sup>4</sup> Für private Personenwagen werden pauschal höchstens 70 Rp./km vergütet; erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./km. \*
+<sup>4</sup> Für private Personenwagen werden pauschal höchstens Fr. 0.70 pro km vergütet; erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens Fr. 0.25 pro km. \*
 
 ###### § 5 Vergütung nach dem Tod
 
@@ -70,16 +70,16 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 <sup>1</sup> Anerkannte Heime im Kanton Thurgau im Sinne von Art. 25a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^3] sind:
 
-- 1. Einrichtungen, die auf der Spitalliste gemäss § 29 TG KVG[^4] und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung[^5] aufgeführt sind;
-- 2. Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)[^6];
-- 3. Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss § 6c SHG;
-- 4. Einrichtungen mit Betriebsbewilligung gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (PAVO)[^7];
-- 5. Pflegefamilien mit Bewilligung gemäss Art. 4 PAVO;
-- 6. Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote[^8].
+- 1. Einrichtungen, die auf der Spitalliste gemäss § 29 des Gesetzes über die Krankenversicherung (TG KVG)[^4] und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung (TG KVV)[^5] aufgeführt sind
+- 2. Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)[^6]
+- 3. Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss § 6c SHG
+- 4. Einrichtungen mit Betriebsbewilligung gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (PAVO)[^7]
+- 5. Pflegefamilien mit Bewilligung gemäss Art. 4 PAVO
+- 6. Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote[^8]
 
 ###### § 6 Maximal anrechenbare Tagestaxe \*
 
-<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165 angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
+<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 180 angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
 
 <sup>1</sup> Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: \*
 
@@ -107,7 +107,7 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 <sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung[^9].
 
-# 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
+# 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstätten \*
 
 ###### § 9 Anerkannte ambulante Organisationen \*
 
@@ -127,7 +127,7 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 ###### § 11 Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft \*
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: \*
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen \*
 
 - 1. nicht in der EL-Berechnung eingeschlossen sind und
 - 2. \* durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
@@ -145,8 +145,8 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 <sup>2</sup> Keine Kosten werden vergütet:
 
-- 1. bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat;
-- 2. bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^12].
+- 1. bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat
+- 2. bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^12]
 
 ###### § 12a \* Anerkannte gemeinnützige Entlastungsdienste
 
@@ -156,7 +156,7 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 <sup>1</sup> Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25 pro Stunde und Haushalt. \*
 
-<sup>2</sup> Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25 pro Stunde und Haushalt und Fr. 4'800 pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
+<sup>2</sup> Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25 pro Stunde und Haushalt und Fr. 4'800 pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, die \*
 
 - 1. nicht im gleichen Haushalt lebt oder
 - 2. \* nicht über eine anerkannte ambulante Organisation eingesetzt wird.
@@ -169,7 +169,7 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 ###### § 14a \* Betreutes Wohnen
 
-<sup>1</sup> Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu Hause werden mit höchstens Fr. 8'400 pro Jahr und Wohnung vergütet, wenn:
+<sup>1</sup> Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu Hause werden mit höchstens Fr. 8'400 pro Jahr und Wohnung vergütet, wenn
 
 - 1. die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
 - 2. das Heim die Weisungen des Departementes für Finanzen und Soziales betreffend die Bewilligung und den Betrieb von Einrichtungen für pflegebedürftige Menschen (Pflegeheime) erfüllt und
@@ -177,7 +177,7 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 ###### § 15 Anrechnung der Hilflosenentschädigung
 
-<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG[^13], so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag nach Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
+<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG, so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag nach Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
 
 <sup>2</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den Kosten abgezogen.
 
@@ -189,9 +189,9 @@ vom 11.12.2007 (Stand 01.10.2021)
 
 <sup>1</sup> Vergütet werden die Kosten für:
 
-- 1. kostspielige orthopädische Schuhzurichtungen an Konfektionsschuhen;
-- 2. automatische Zusätze zu Sanitäreinrichtungen, sofern eine zu Hause lebende Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig ist;
-- 3. Nachtstühle bei zu Hause lebenden Personen.
+- 1. kostspielige orthopädische Schuhzurichtungen an Konfektionsschuhen
+- 2. automatische Zusätze zu Sanitäreinrichtungen, sofern eine zu Hause lebende Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig ist
+- 3. Nachtstühle bei zu Hause lebenden Personen
 
 <sup>2</sup> Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV besteht zudem bei Hilfsmitteln:
 
@@ -203,7 +203,7 @@ vom 11.12.2007 (Stand 01.10.2021)
 <sup>1</sup> Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem Höchstvergütungsbetrag Pflege (HVB Pflege) von ärztlich angeordneten Mitteln und Gegenständen, die
 
 - 1. Untersuchungen und Behandlungen dienen,
-- 2. in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 der Krankenpflege-Leistungsverordnung [KLV][^14]) gelistet sind und
+- 2. in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 der Krankenpflege-Leistungsverordnung [KLV][^13]) gelistet sind und
 - 3. durch anerkannte ambulante Organisationen im Sinne von § 9 oder Pflegeheime im Sinne der kantonalen Pflegeheimliste abgegeben oder durch Pflegefachpersonen in ihrer beruflichen Tätigkeit angewendet werden.
 
 <sup>2</sup> Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem Höchstvergütungsbetrag Selbstanwendung (HVB Selbstanwendung) von ärztlich angeordneten Mitteln und Gegenständen, die
@@ -252,11 +252,13 @@ ABl. 50/2007
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
 | Erlasstitel | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| Erlasstitel | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
 | § 3 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 4 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 4 Abs. 1, 3. | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 4 Abs. 1, 4. | 03.12.2013 | 01.01.2014 | eingefügt | 49/2013 |
 | § 4 Abs. 1, 4. | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 4 Abs. 1, 4. | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
 | § 4 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 4 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 4 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
@@ -269,6 +271,7 @@ ABl. 50/2007
 | § 6 | 28.10.2014 | 01.01.2015 | Titel geändert | 44/2014 |
 | § 6 Abs. 1a | 10.11.2015 | 01.01.2016 | eingefügt | 46/2015 |
 | § 6 Abs. 1a | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 1a | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
 | § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 6 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
@@ -295,6 +298,7 @@ ABl. 50/2007
 | § 6 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 6 Abs. 2 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 7 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| Titel 3. | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
 | § 9 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
 | § 9 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 9a | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
@@ -342,5 +346,4 @@ ABl. 50/2007
 [^10]: RB 832.1
 [^11]: SR 831.26
 [^12]: SR 831.30
-[^13]: SR 831.30
-[^14]: SR 832.112.31
+[^13]: SR 832.112.31
