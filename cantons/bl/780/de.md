@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/780/versions/1337/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/780/versions/3487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3592"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Landschaft
 
 (USG BL)
 
-Vom 27.02.1991 (Stand 01.01.2015)
+Vom 27.02.1991 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -39,6 +39,8 @@ beschliesst:[^2]
 <sup>1</sup> Wer Massnahmen nach diesem Gesetz verursacht, trägt die Kosten dafür.
 
 <sup>2</sup> Vorbehalten bleiben die abweichenden Vorschriften in kantonalen Spezialgesetzen.
+
+<sup>3</sup> Die Feuerwehren des Kantons, der Gemeinden und der Betriebe gelten in Ausübung ihres gesetzlichen Auftrags nicht als Verursacherinnen gemäss diesem Gesetz. \*
 
 ###### § 3 Zusammenarbeit
 
@@ -574,7 +576,7 @@ GS 30.787
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/637)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12446)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -604,12 +606,15 @@ GS 30.787
 | 29.01.2015 | 01.01.2015 | § 34 Abs. 3 | aufgehoben | GS 2015.052 |
 | 29.01.2015 | 01.01.2015 | § 34 Abs. 4 | aufgehoben | GS 2015.052 |
 | 29.01.2015 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2015.052 |
+| 24.03.2022 | 01.01.2023 | § 2 Abs. 3 | eingefügt | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 27.02.1991 | 01.01.1992 | Erstfassung | GS 30.787 |
+| § 2 Abs. 3 | 24.03.2022 | 01.01.2023 | eingefügt | GS 2022.106 |
 | § 3a | 21.02.2008 | 01.01.2009 | eingefügt | GS 36.832 |
 | § 6 | 07.02.2013 | 01.01.2014 | Titel geändert | GS 38.247 |
 | § 6 Abs. 1 | 07.02.2013 | 01.01.2014 | aufgehoben | GS 38.247 |
@@ -633,6 +638,7 @@ GS 30.787
 | § 51 Abs. 2 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1088 |
 | § 56a | 22.09.2011 | 01.02.2012 | eingefügt | GS 37.801 |
 | Anhang 1 | 29.01.2015 | 01.01.2015 | Name und Inhalt geändert | GS 2015.052 |
+| Anhang 1 | 24.03.2022 | 01.01.2023 | Inhalt geändert | GS 2022.106 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 2. Juni 1991 angenommen.
