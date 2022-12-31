@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/815"
 title: "Verordnung vom 22. November 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten (VMob)"
 short: "VMob"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-815-20180101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-815-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten
 
 (VMob)
 
-vom 22. November 2017 (Stand am 1. Januar 2018)
+vom 22. November 2017 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 79 Absatz 1 und 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1] (MG),
+gestützt auf die Artikel 72, 79 Absatz 1 und 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1] (MG),[^2]
 
 verordnet:
 
@@ -66,7 +66,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 Bei Angehörigen von Formationen mit ständigen Bereitschaftsauflagen enthält das Dienstbüchlein Angaben über:
 
-- a. die Verbandsnummer im Rahmen einer Mobilmachung;
+- a.[^3] die Verbandsbezeichnung im Rahmen einer Mobilmachung;
 - b. den Einrückungsort;
 - c. das Verhalten beim Einrücken.
 
@@ -88,7 +88,7 @@ Eine Dispensation wird nur gewährt, wenn:
 - a. die wichtige Aufgabe voraussichtlich während der ganzen Dauer des Dienstes erfüllt werden muss; und
 - b. ein Urlaub während Teilen des Dienstes nicht ausreicht oder nicht zweckmässig ist.
 
-<sup>4</sup> Ein Urlaub wird nur gewährt, wenn der Dienstbetrieb dies zulässt. Im Übrigen gelten die Bestimmungen des Dienstreglements der Schweizerischen Armee vom 22. Juni 1994[^2] über den persönlichen Urlaub.
+<sup>4</sup> Ein Urlaub wird nur gewährt, wenn der Dienstbetrieb dies zulässt. Im Übrigen gelten die Bestimmungen des Dienstreglements der Schweizerischen Armee vom 22. Juni 1994[^4] über den persönlichen Urlaub.
 
 <sup>5</sup> Generelle Dispensationen oder Urlaube für bestimmte Personengruppen, die wichtige Aufgaben in den zivilen Bereichen des SVS erfüllen müssen, sind zur Behebung von Not- oder Mangellagen möglich.
 
@@ -124,9 +124,9 @@ Als wichtige Aufgaben in den zivilen Bereichen des SVS gelten Tätigkeiten:
 
 Das Kommando Operationen kann die Dispensation vom Assistenz- oder vom Aktivdienst ausser Kraft setzen, wenn bei einem Aufgebot besondere Verhältnisse, wie die geringe Zahl der aufgebotenen Personen, diese Massnahme rechtfertigen.
 
-###### Art. 12 Mobilmachung zum Aktivdienst: Allgemeine Vollzugs- und Duldungspflichten der Kantone, der Gemeinden und von Privatpersonen
+###### Art. 12 Mobilmachung zum Assistenz- und Aktivdienst: Allgemeine Vollzugs- und Duldungspflichten der Kantone, der Gemeinden und von Privatpersonen[^5]
 
-<sup>1</sup> Die Kantone und die Gemeinden sowie alle natürlichen und juristischen Privatpersonen vollziehen die ihnen im Zusammenhang mit der Vorbereitung und Durchführung einer Mobilmachung zum Aktivdienst übertragenen Aufgaben und dulden den Vollzug solcher Aufgaben.
+<sup>1</sup> Die Kantone und die Gemeinden sowie alle natürlichen und juristischen Privatpersonen vollziehen die ihnen im Zusammenhang mit der Vorbereitung und Durchführung einer Mobilmachung zum Assistenz- und Aktivdienst übertragenen Aufgaben und dulden den Vollzug solcher Aufgaben.[^6]
 
 <sup>2</sup>
 
@@ -136,25 +136,25 @@ Diese Aufgaben umfassen insbesondere:
 - b. die Unterstützung bei einer allfälligen Requisition;
 - c. die Kontrollen der Vorbereitungen für ein Aufgebot.
 
-###### Art. 13 Mobilmachung zum Aktivdienst: Spezifische Pflichten der Kantone
+###### Art. 13 Mobilmachung zum Assistenz- und Aktivdienst: Spezifische Pflichten der Kantone[^7]
 
-<sup>1</sup> Im Fall einer Mobilmachung zum Aktivdienst betreiben die Kantone innerhalb von sechs Stunden nach dem Entscheid zu einem Aufgebot eine Auskunftsstelle für die aufgebotenen Angehörigen der Armee.
+<sup>1</sup> Im Fall einer Mobilmachung zum Assistenz- und Aktivdienst betreiben die Kantone innerhalb von sechs Stunden nach dem Entscheid zu einem Aufgebot eine Auskunftsstelle für die aufgebotenen Angehörigen der Armee.[^8]
 
 <sup>2</sup> Die Stelle gibt Auskunft über den Einrückungsort, den Einrückungszeitpunkt und mögliche Transportmittel für das Einrücken.
 
-###### Art. 14 Mobilmachung zum Aktivdienst: Spezifische Pflichten der Gemeinden
+###### Art. 14 Mobilmachung zum Assistenz- und Aktivdienst: Spezifische Pflichten der Gemeinden[^9]
 
-<sup>1</sup> Die Gemeinden verbreiten bei einer Mobilmachung zum Aktivdienst bei Bedarf das Aufgebot mittels Plakatanschlag.
+<sup>1</sup> Die Gemeinden verbreiten bei einer Mobilmachung zum Assistenz- und Aktivdienst bei Bedarf das Aufgebot mittels Plakatanschlag.[^10]
 
 <sup>2</sup> Gemeinden mit einem Einrückungsort oder einem Logistikcenter der Armee halten im Fall einer Mobilmachung zum Aktivdienst die Zufahrtstrassen und -wege zum Einrückungsort und zum Logistikcenter der Armee frei. Sie leiten die zivilen Verkehrsteilnehmerinnen und -teilnehmer nötigenfalls um. Sie stellen den Winterdienst auf diesen Strassen und Wegen sicher.
 
-<sup>3</sup> Die Gemeinden überlassen der Armee im Fall einer Mobilmachung zum Aktivdienst auf erste Aufforderung hin alle notwendigen, geeigneten und verfügbaren Räumlichkeiten und Plätze zur Benutzung mit den erforderlichen Einrichtungen und Gerätschaften für die Unterkunft der Truppe, einschliesslich der Armeetiere, der Fahrzeuge und des mitgeführten Materials.
+<sup>3</sup> Die Gemeinden überlassen der Armee im Fall einer Mobilmachung zum Assistenz- und Aktivdienst auf erste Aufforderung hin alle notwendigen, geeigneten und verfügbaren Räumlichkeiten und Plätze zur Benutzung mit den erforderlichen Einrichtungen und Gerätschaften für die Unterkunft der Truppe, einschliesslich der Armeetiere, der Fahrzeuge und des mitgeführten Materials.[^11]
 
 <sup>4</sup> Die Pflicht nach Absatz 3 gilt auch im Fall einer Mobilmachung zum Assistenzdienst.
 
 ###### Art. 15 Pflichten der konzessionierten Transportunternehmen
 
-<sup>1</sup> Konzessionierte Transportunternehmen sind bei einer Mobilmachung zum Aktivdienst verpflichtet, Angehörige der Armee in Uniform bei Vorweisen des Dienstbüchleins oder des persönlichen Aufgebots an den Einrückungsort zu transportieren.
+<sup>1</sup> Konzessionierte Transportunternehmen sind bei einer Mobilmachung zum Assistenz- und Aktivdienst verpflichtet, Angehörige der Armee in Uniform bei Vorweisen des Dienstbüchleins oder des persönlichen Aufgebots an den Einrückungsort zu transportieren.[^12]
 
 <sup>2</sup> Die Kosten für den Transport werden vom Bund übernommen.
 
@@ -162,12 +162,22 @@ Diese Aufgaben umfassen insbesondere:
 
 ###### Art. 16 Änderung eines anderen Erlasses
 
-…[^3]
+…[^13]
 
 ###### Art. 17 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 [^1]: SR 510.10
-[^2]: SR 510.107.0
-[^3]: Die Änderung kann unter AS 2017 7525 konsultiert werden.
+[^2]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^3]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^4]: SR 510.107.0
+[^5]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^6]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^7]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^9]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^10]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^11]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^12]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^13]: Die Änderung kann unter AS 2017 7525 konsultiert werden.

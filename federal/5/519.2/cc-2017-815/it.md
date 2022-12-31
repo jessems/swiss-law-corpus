@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/815"
 title: "Ordinanza del 22 novembre 2017 sulla mobilitazione per determinati servizi d'appoggio e servizi attivi (OMob)"
 short: "OMob"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-815-20180101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-815-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla mobilitazione per determinati servizi d’appoggio e servizi 
 
 (OMob)
 
-del 22 novembre 2017 (Stato 1° gennaio 2018)
+del 22 novembre 2017 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 79 capoverso 1 e 150 capoverso 1 della legge militare <br>del 3 febbraio 1995[^1] (LM),
+visti gli articoli 72, 79 capoverso 1 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^1] (LM),[^2]
 
 ordina:
 
@@ -66,7 +66,7 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 
 Per i militari di formazioni con obblighi permanenti di prontezza, il libretto di servizio contiene indicazioni concernenti:
 
-- a. il numero della formazione nell’ambito di una mobilitazione;
+- a.[^3] la designazione della formazione nell’ambito di una mobilitazione;
 - b. il luogo d’entrata in servizio;
 - c. il comportamento in occasione dell’entrata in servizio.
 
@@ -88,7 +88,7 @@ La dispensa è accordata unicamente se:
 - a. il compito importante deve essere adempiuto verosimilmente durante tutta la durata del servizio; e
 - b. non è sufficiente o non è appropriato un congedo durante parti del servizio.
 
-<sup>4</sup> Un congedo è accordato unicamente se l’andamento del servizio lo consente. Per il rimanente si applicano per analogia le disposizioni del Regolamento di servizio dell’esercito svizzero del 22 giugno 1994[^2] sul congedo personale.
+<sup>4</sup> Un congedo è accordato unicamente se l’andamento del servizio lo consente. Per il rimanente si applicano per analogia le disposizioni del Regolamento di servizio dell’esercito svizzero del 22 giugno 1994[^4] sul congedo personale.
 
 <sup>5</sup> Dispense o congedi generali per determinati gruppi di persone che devono adempiere compiti importanti nei settori civili della RSS sono possibili per ovviare a situazioni d’emergenza o di penuria.
 
@@ -124,9 +124,9 @@ Sono considerati compiti importanti nei settori civili della RSS le attività:
 
 Il Comando Operazioni può annullare la dispensa dal servizio d’appoggio o dal servizio attivo se, in occasione di una chiamata, circostanze particolari, quali il numero ridotto di persone chiamate in servizio, giustificano tale misura.
 
-###### Art. 12 Mobilitazione per il servizio attivo: obblighi generali d’esecuzione e di tolleranza dei Cantoni, dei Comuni e dei privati
+###### Art. 12 Mobilitazione per il servizio d’appoggio e il servizio attivo: obblighi generali d’esecuzione e di tolleranza dei Cantoni, dei Comuni e dei privati[^5]
 
-<sup>1</sup> I Cantoni e i Comuni nonché tutte le persone fisiche e giuridiche eseguono i compiti loro affidati in relazione alla preparazione e all’esecuzione di una mobilitazione per il servizio attivo e tollerano l’esecuzione di tali compiti.
+<sup>1</sup> I Cantoni e i Comuni nonché tutte le persone fisiche e giuridiche eseguono i compiti loro affidati in relazione alla preparazione e all’esecuzione di una mobilitazione per il servizio d’appoggio e il servizio attivo e tollerano l’esecuzione di tali compiti.[^6]
 
 <sup>2</sup>
 
@@ -136,25 +136,25 @@ Detti compiti comprendono in particolare:
 - b. l’assistenza in caso di un’eventuale requisizione;
 - c. i controlli dei preparativi per una chiamata in servizio.
 
-###### Art. 13 Mobilitazione per il servizio attivo: obblighi specifici dei Cantoni
+###### Art. 13 Mobilitazione per il servizio d’appoggio e il servizio attivo: obblighi specifici dei Cantoni[^7]
 
-<sup>1</sup> In caso di mobilitazione per il servizio attivo, i Cantoni attivano entro sei ore dalla decisione di chiamata in servizio un organo d’informazione per i militari chiamati in servizio.
+<sup>1</sup> In caso di mobilitazione per il servizio d’appoggio e il servizio attivo, i Cantoni attivano entro sei ore dalla decisione di chiamata in servizio un organo d’informazione per i militari chiamati in servizio.[^8]
 
 <sup>2</sup> L’organo fornisce informazioni sul luogo e sul momento dell’entrata in servizio e sui possibili mezzi di trasporto per l’entrata in servizio.
 
-###### Art. 14 Mobilitazione per il servizio attivo: obblighi specifici dei Comuni
+###### Art. 14 Mobilitazione per il servizio d’appoggio e il servizio attivo: obblighi specifici dei Comuni[^9]
 
-<sup>1</sup> In caso di mobilitazione per il servizio attivo, i Comuni diffondo se necessario la chiamata in servizio esponendo gli appositi affissi.
+<sup>1</sup> In caso di mobilitazione per il servizio d’appoggio e il servizio attivo, i Comuni diffondono se necessario la chiamata in servizio esponendo gli appositi affissi.[^10]
 
 <sup>2</sup> In caso di mobilitazione per il servizio attivo, i Comuni sul cui territorio è ubicato un luogo d’entrata in servizio o con un centro logistico dell’esercito tengono libere le strade e le vie di accesso al luogo dell’entrata in servizio e al centro logistico dell’esercito. Se del caso, deviano gli utenti civili della strada. Garantiscono il servizio invernale su queste strade e vie.
 
-<sup>3</sup> In caso di mobilitazione per il servizio attivo, i Comuni concedono all’esercito, su richiesta, l’uso di tutti i locali e le piazze indispensabili, adatti e disponibili unitamente alle installazioni e alle attrezzature necessarie per l’alloggio della truppa, compreso il ricovero degli animali dell’esercito, dei veicoli e del materiale.
+<sup>3</sup> In caso di mobilitazione per il servizio d’appoggio e il servizio attivo, i Comuni concedono all’esercito, su richiesta, l’uso di tutti i locali e le piazze indispensabili, adatti e disponibili unitamente alle installazioni e alle attrezzature necessarie per l’alloggio della truppa, compreso il ricovero degli animali dell’esercito, dei veicoli e del materiale.[^11]
 
 <sup>4</sup> L’obbligo secondo il capoverso 3 si applica anche in caso di mobilitazione per il servizio d’appoggio.
 
 ###### Art. 15 Obblighi delle imprese di trasporto titolari di una concessione
 
-<sup>1</sup> Nel caso di una mobilitazione per il servizio attivo, le imprese di trasporto titolari di una concessione sono tenute a trasportare al luogo d’entrata in servizio i militari in uniforme che presentano il libretto di servizio o la chiamata in servizio personale.
+<sup>1</sup> Nel caso di una mobilitazione per il servizio d’appoggio e il servizio attivo, le imprese di trasporto titolari di una concessione sono tenute a trasportare al luogo d’entrata in servizio i militari in uniforme che presentano il libretto di servizio o la chiamata in servizio personale.[^12]
 
 <sup>2</sup> I costi di trasporto sono a carico della Confederazione.
 
@@ -162,12 +162,22 @@ Detti compiti comprendono in particolare:
 
 ###### Art. 16 Modifica di un altro atto normativo
 
-…[^3]
+…[^13]
 
 ###### Art. 17 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
 [^1]: RS 510.10
-[^2]: RS 510.107.0
-[^3]: La mod. può essere consultata alla RU 2017 7525.
+[^2]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^3]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^4]: RS 510.107.0
+[^5]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^6]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^7]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^8]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^9]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^10]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^11]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^12]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^13]: La mod. può essere consultata alla RU 2017 7525.
