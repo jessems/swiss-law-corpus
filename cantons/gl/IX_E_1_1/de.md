@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/1/1/versions/1984/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/1/1/versions/2318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6842"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX E/1/1
 
 Einführungsgesetz zum Bundesgesetz über den Wald
 
-Vom 07.05.1995 (Stand 01.01.2018)
+Vom 07.05.1995 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
