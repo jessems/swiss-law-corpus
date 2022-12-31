@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordinanza del 29 ottobre 2003 sullo sport militare"
 short: "OATFS"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20200201/it/xml/fedlex-data-admin-ch-eli-cc-2003-584-20200201-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2003-584-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
 512.38
 
-Ordinanza<br>sullo sport militare**[^1]**
+Ordinanza<br>sullo sport militare[^1]
 
-del 29 ottobre 2003 (Stato 1° febbraio 2020)
+del 29 ottobre 2003 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 16 capoverso 2 lettera c e 30 capoverso 1 della legge del 17 giugno 2011[^2] sulla promozione dello sport;<br>visti gli articoli 41 capoverso 3, 51 capoverso 4, 62 capoverso 3 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^3],[^4]
+visti gli articoli 16 capoverso 2 lettera c e 30 capoverso 1 della legge del 17 giugno 2011[^2] sulla promozione dello sport;<br>visti gli articoli 41 capoverso 3, 48*a* capoverso 3, 51 capoverso 4, 62 capoverso 3 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^3],[^4]
 
 ordina:
 
@@ -72,11 +72,11 @@ Il conteggio delle spese d’organizzazione avviene nell’ambito dei crediti pr
 
 <sup>1</sup> La Svizzera, in quanto membro del Consiglio Internazionale dello Sport Militare (CISM), partecipa alle sue gare.[^12]
 
-<sup>2</sup> Per la preparazione alle gare del CISM possono essere organizzati corsi d’allenamento.
+<sup>2</sup> Per la preparazione alle gare del CISM possono essere organizzati campi d’allenamento[^13].
 
 <sup>3</sup> L’Aggruppamento Difesa designa il capo della delegazione e nomina i delegati svizzeri nonché i rappresentanti nei differenti comitati e nelle commissioni.
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> ...[^14]
 
 ###### Art. 8 Organizzazione di gare del CISM in Svizzera
 
@@ -89,7 +89,7 @@ Per l’organizzazione di gare del CISM in Svizzera sono determinanti le disposi
 Sono considerate grandi manifestazioni internazionali di sport militare:
 
 - a. la Patrouille des Glaciers (PDG);
-- b.[^14] ...
+- b.[^15] ...
 - c. lo Swiss Tank Challenge (STC);
 - d. la Swiss Air Force Competition (SAFC).
 
@@ -99,15 +99,15 @@ L’Aggruppamento Difesa designa gli organizzatori.
 
 ###### Art. 11 Partecipazione
 
-<sup>1</sup> La partecipazione a grandi manifestazioni internazionali di sport militare è aperta a tutti i militari.[^15]
+<sup>1</sup> La partecipazione a grandi manifestazioni internazionali di sport militare è aperta a tutti i militari.[^16]
 
 <sup>2</sup> Gli organizzatori possono definire categorie di ospiti per i militari di eserciti stranieri, gli ex militari, il Corpo delle guardie di confine e i corpi di polizia.
 
-<sup>2bis</sup> Possono inoltre essere autorizzati a partecipare alla PDG concorrenti civili. Sono parimenti considerati concorrenti civili i militari, i militari di eserciti stranieri, gli ex militari, i membri del Corpo delle guardie di confine e dei corpi di polizia che hanno compiuto il 65° anno di età.[^16]
+<sup>2bis</sup> Possono inoltre essere autorizzati a partecipare alla PDG concorrenti civili. Sono parimenti considerati concorrenti civili i militari, i militari di eserciti stranieri, gli ex militari, i membri del Corpo delle guardie di confine e dei corpi di polizia che hanno compiuto il 65° anno di età.[^17]
 
-<sup>3</sup> Nel bando possono essere stabiliti contingenti per i singoli gruppi di partecipanti.[^17]
+<sup>3</sup> Nel bando possono essere stabiliti contingenti per i singoli gruppi di partecipanti.[^18]
 
-<sup>4</sup> La partecipazione è possibile al massimo fino al compimento del 65° anno d’età. Questo limite d’età non si applica ai concorrenti civili della PDG.[^18]
+<sup>4</sup> La partecipazione è possibile al massimo fino al compimento del 65° anno d’età. Questo limite d’età non si applica ai concorrenti civili della PDG.[^19]
 
 ###### Art. 12 Spese d’organizzazione
 
@@ -121,7 +121,7 @@ L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito a
 
 <sup>1</sup> L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito alla partecipazione di delegazioni dell’esercito a campionati di eserciti stranieri.
 
-<sup>2</sup> ...[^19]
+<sup>2</sup> ...[^20]
 
 ## Sezione 4: Corsi volontari di sport militare
 
@@ -137,9 +137,9 @@ L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito a
 
 <sup>1</sup> La partecipazione ai corsi di sport militare è aperta a tutti i militari.
 
-<sup>2</sup> Se vi sono posti liberi, possono partecipare anche ex militari che non hanno ancora compiuto 65 anni, previo versamento di un contributo alle spese.[^20]
+<sup>2</sup> Se vi sono posti liberi, possono partecipare anche ex militari che non hanno ancora compiuto 65 anni, previo versamento di un contributo alle spese.[^21]
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> ...[^22]
 
 <sup>4</sup> Annualmente è consentito partecipare a un corso di sport militare estivo e a uno invernale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
 
@@ -157,9 +157,9 @@ L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito a
 
 <sup>1</sup> La partecipazione ai corsi è aperta a tutti i militari che dispongono di un’adeguata istruzione militare.
 
-<sup>2</sup> Se vi sono posti liberi, possono partecipare anche ex militari che non hanno ancora compiuto 65 anni, previo versamento di un contributo alle spese.[^22]
+<sup>2</sup> Se vi sono posti liberi, possono partecipare anche ex militari che non hanno ancora compiuto 65 anni, previo versamento di un contributo alle spese.[^23]
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
 <sup>4</sup> Annualmente è consentito partecipare a un corso d’alpinismo estivo e a uno invernale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
 
@@ -169,7 +169,7 @@ L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito a
 
 Nell’ambito delle feste cantonali di tiro possono essere organizzate gare militari.
 
-###### Art. 20[^24] Partecipazione
+###### Art. 20[^25] Partecipazione
 
 La partecipazione è possibile al massimo fino al compimento del 65° anno d’età.
 
@@ -183,7 +183,7 @@ Nell’ambito dei crediti concessi, la Confederazione versa un contributo di die
 
 <sup>1</sup> Come funzionari e personale di servizio per i corsi e le gare sono impiegati militari. Essi possono prestare il servizio anche su base volontaria.
 
-<sup>2</sup> Se necessario e al più tardi fino al compimento del 65° anno d’età, è possibile impiegare ex militari come funzionari di gara volontari o personale di servizio volontario. [^25]
+<sup>2</sup> Se necessario e al più tardi fino al compimento del 65° anno d’età, è possibile impiegare ex militari come funzionari di gara volontari o personale di servizio volontario. [^26]
 
 ###### Art. 23 Condizioni quadro per i funzionari di gara e il personale di servizio
 
@@ -191,9 +191,9 @@ Nell’ambito dei crediti concessi, la Confederazione versa un contributo di die
 
 <sup>2</sup> Se per l’organizzazione di gare sono impiegati unità di truppa, corpi di truppa o scuole interi, i militari interessati ricevono la sussistenza dalla cucina della propria truppa.
 
-## Sezione 8: Soldo, computo, materiale e assicurazione[^26]
+## Sezione 8: Soldo, computo, materiale e assicurazione[^27]
 
-###### Art. 23a[^27] Soldo e computo
+###### Art. 23a[^28] Soldo e computo
 
 <sup>1</sup> I militari che partecipano ad attività secondo il presente capitolo nel quadro di un servizio d’istruzione di base o di un servizio di perfezionamento della truppa ricevono il soldo per i corrispondenti giorni.
 
@@ -222,13 +222,13 @@ Non hanno diritto al soldo:
 
 ###### Art. 26 Assicurazione militare
 
-I militari e gli ex militari che partecipano o collaborano alle attività fuori del servizio secondo la presente ordinanza sono assicurati nell’ambito della legge federale del 19 giugno 1992[^28] sull’assicurazione militare.
+I militari e gli ex militari che partecipano o collaborano alle attività fuori del servizio secondo la presente ordinanza sono assicurati nell’ambito della legge federale del 19 giugno 1992[^29] sull’assicurazione militare.
 
 ###### Art. 27 Assicurazione contro gli infortuni
 
 L’Aggruppamento Difesa, d’intesa con l’Amministrazione federale delle finanze, conclude un’assicurazione contro gli infortuni per le persone non assicurate presso l’assicurazione militare che sono autorizzate a partecipare ad attività fuori del servizio secondo la presente ordinanza.
 
-# Capitolo 2a:[^29] Sport di punta in servizio militare
+# Capitolo 2a:[^30] Sport di punta in servizio militare
 
 ###### Art. 27a Selezione
 
@@ -242,25 +242,38 @@ L’Aggruppamento Difesa, d’intesa con l’Amministrazione federale delle fina
 
 <sup>2</sup>
 
-I soldati sport e i soldati CISM, nonché i militari impiegati come loro allenatori, assistenti o funzionari, possono ogni anno:[^30]
+I soldati sport e i soldati CISM, nonché i militari impiegati come loro allenatori, assistenti o funzionari, possono ogni anno:[^31]
 
 - a. utilizzare per lo sport di punta, nel quadro di servizi di perfezionamento della truppa e con computo sul totale obbligatorio di giorni di servizio d’istruzione, al massimo 30 giorni di servizio militare con diritto al soldo;
 - b. in via supplementare, prestare, senza computo sul totale obbligatorio di giorni di servizio d’istruzione, al massimo 100 giorni l’anno di servizio militare con diritto al soldo.
 
-<sup>3</sup> I capoversi 1 e 2 non sono applicabili ai soldati sport e ai soldati CISM assunti come militari a contratto temporaneo.
+<sup>3</sup> I capoversi 1 e 2 lettera b non sono applicabili ai soldati sport e ai soldati CISM assunti come militari a contratto temporaneo.[^32]
 
-<sup>4</sup> I militari incorporati nello stato maggiore del Centro di competenza sport dell’esercito o nello stato maggiore speciale sport possono essere chiamati a prestare singoli giorni di servizio per i corsi di ripetizione.[^31]
+<sup>4</sup> I militari incorporati nello stato maggiore del Centro di competenza sport dell’esercito o nello stato maggiore speciale sport possono essere chiamati a prestare singoli giorni di servizio per i corsi di ripetizione.[^33]
 
-<sup>5</sup> Il servizio militare è prestato senz’arma.[^32]
+<sup>5</sup> Il servizio militare è prestato senz’arma.[^34]
+
+<sup>6</sup>
+
+Per i servizi militari all’estero che non vengono prestati nell’ambito dell’articolo 7 valgono le seguenti disposizioni:
+
+- a. le persone che prestano servizio militare indossano abiti civili;
+- b. ricevono il soldo e l’indennità per perdita di guadagno;
+- c. sono coperte dall’assicurazione militare;
+- d. organizzano e finanziano autonomamente la sussistenza, l’alloggio e i trasporti; resta riservato il sostegno da parte di terzi;
+- e. si procurano e finanziano autonomamente l’equipaggiamento necessario; resta riservato il sostegno da parte di terzi;
+- f. hanno il permesso di guidare veicoli privati nel rispetto delle disposizioni legali vigenti sul posto;
+- g. nel quadro di un accordo con il Comando Istruzione definiscono i dettagli per i servizi militari secondo il presente capoverso;
+- h. con riserva delle prestazioni dell’assicurazione militare stabilite per legge, la Confederazione non risponde di alcun danno in relazione a servizi militari secondo il presente capoverso.[^35]
 
 ###### Art. 27c Allenamenti e gare
 
 Nel quadro dei servizi militari secondo l’articolo 27*b*o dell’assunzione come militare a contratto temporaneo:
 
 - a. i soldati sport possono svolgere le giornate di preparazione a gare sportive internazionali (quali Giochi olimpici, campionati mondiali e campionati europei) nonché le gare;
-- b. i soldati CISM possono svolgere corsi d’allenamento per la preparazione alle gare CISM nonché le gare CISM.
+- b. i soldati CISM possono svolgere campi d’allenamento per la preparazione alle gare CISM nonché le gare CISM.
 
-###### Art. 27d[^33] Attribuzione o assegnazione
+###### Art. 27d[^36] Attribuzione o assegnazione
 
 <sup>1</sup>
 
@@ -281,7 +294,7 @@ Le persone attribuite o assegnate secondo il capoverso 1:
 
 # Capitolo 3: Disposizioni finali
 
-###### Art. 28[^34]
+###### Art. 28[^37]
 
 ###### Art. 29 Esecuzione
 
@@ -289,24 +302,24 @@ Le persone attribuite o assegnate secondo il capoverso 1:
 
 L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza ed emana le istruzioni necessarie. Esso disciplina segnatamente i dettagli concernenti:
 
-- a. l’attività dei quadri e dei concorrenti nei corsi d’allenamento e nelle gare delle differenti discipline del CISM;
+- a. l’attività dei quadri e dei concorrenti nei campi d’allenamento e nelle gare delle differenti discipline del CISM;
 - b. l’invito di delegazioni di eserciti stranieri e il conteggio delle spese imputabili;
 - c. la partecipazione a campionati di eserciti stranieri, la selezione, l’invio comandato e il conteggio delle spese imputabili;
 - d. l’organizzazione e la partecipazione a gare militari nelle feste cantonali di tiro;
-- e.[^35] ...
+- e.[^38] ...
 
 <sup>2</sup>
 
 Esso definisce un organo centrale responsabile:
 
 - a. della gestione del fabbisogno di corsi e gare della truppa fuori del servizio;
-- b. dell’osservanza delle prescrizioni concernenti il soldo e il computo sul totale obbligatorio di giorni di servizio d’istruzione di corsi e gare della truppa fuori del servizio.[^36]
+- b. dell’osservanza delle prescrizioni concernenti il soldo e il computo sul totale obbligatorio di giorni di servizio d’istruzione di corsi e gare della truppa fuori del servizio.[^39]
 
-<sup>3</sup> Esso presenta annualmente al capo dell’esercito un rapporto sui corsi e le gare della truppa fuori del servizio e ne valuta in tale sede l’ulteriore fabbisogno e l’ulteriore utilità per l’esercito.[^37]
+<sup>3</sup> Esso presenta annualmente al capo dell’esercito un rapporto sui corsi e le gare della truppa fuori del servizio e ne valuta in tale sede l’ulteriore fabbisogno e l’ulteriore utilità per l’esercito.[^40]
 
 ###### Art. 30 Diritto previgente: abrogazione
 
-L’ordinanza del 28 febbraio 1996[^38] sull’attività della truppa fuori del servizio è abrogata.
+L’ordinanza del 28 febbraio 1996[^41] sull’attività della truppa fuori del servizio è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -315,7 +328,7 @@ La presente ordinanza entra in vigore il 1º gennaio 2004.
 [^1]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^2]: RS 415.0
 [^3]: RS 510.10
-[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^4]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
 [^5]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^6]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^7]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
@@ -324,29 +337,32 @@ La presente ordinanza entra in vigore il 1º gennaio 2004.
 [^10]: Introdotto dal n. I dell’O del 4 giu. 2010 (RU 2010 2667). Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
 [^11]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^12]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^13]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^14]: Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^15]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^16]: Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
-[^17]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^18]: Introdotto dal n. I dell’O del 21 ago. 2013 (RU 2013 2761). Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
-[^19]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^20]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^21]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^22]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^23]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^24]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^13]: Nuova espr. giusta l’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^14]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^15]: Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^16]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^17]: Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
+[^18]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^19]: Introdotto dal n. I dell’O del 21 ago. 2013 (RU 2013 2761). Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
+[^20]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^21]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^22]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^23]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^24]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
 [^25]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^26]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^27]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^28]: RS 833.1
-[^29]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^30]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^27]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^28]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^29]: RS 833.1
+[^30]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^31]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
-[^32]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
-[^33]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
-[^34]: Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^35]: Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^36]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^37]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^38]: [RU 1996 1026, 1999 1295]
+[^32]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
+[^33]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^34]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^35]: Introdotto dall’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
+[^36]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^37]: Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^38]: Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^39]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^40]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^41]: [RU 1996 1026, 1999 1295]
