@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/201969/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 170.111
 
 Gemeindeverordnung (GV)
-vom 16.12.1998 (Stand 01.11.2020)
+vom 16.12.1998 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 161 des Gemeindegesetzes vom 16. März 1998 (GG) 1),
@@ -28,43 +28,42 @@ Einleitung des Verfahrens
 1
 Das Verfahren für die Bildung, die Aufhebung, die Veränderung des Gebiets
 und den Zusammenschluss von Gemeinden wird durch eine oder mehrere beteiligte Gemeinden eingeleitet. *
-2
-
 Das Amt für Gemeinden und Raumordnung koordiniert in Zusammenarbeit
 mit dem zuständigen Regierungsstatthalteramt auf Wunsch der Gemeinden
 das Verfahren.
+2
+
 3
 
-Es kann im Rahmen von Artikel 4b Absatz 2 Buchstaben b und c GG das Ver fahren für einen Gemeindezusammenschluss einleiten. *
+Es kann im Rahmen von Artikel 4b Absatz 2 Buchstaben b und c GG das Verfahren für einen Gemeindezusammenschluss einleiten. *
 Art. 2
 Verträge der Gemeinden
 1
 Die beteiligten Gemeinden schliessen über die Ausgestaltung und den
 Vollzug der Bildung, Aufhebung oder Veränderung des Gebiets soweit erforderlich einen Vertrag ab. *
-2
-
 Bei einem freiwilligen Gemeindezusammenschluss regelt der Vertrag die Art
 des Zusammenschlusses gemäss Artikel 4c GG und enthält die für den Vollzug
 notwendigen Regelungen gemäss Artikel 4e GG. *
+2
+
 3
 
 Der Vertrag bedarf zu seiner Gültigkeit der Annahme durch die Stimmberechtigten aller beteiligten Gemeinden und der Genehmigung durch das zuständige
 Organ gemäss Artikel 3 Absatz 1. *
 
-1)
-
 BSG 170.11
 * Änderungstabellen am Schluss des Erlasses
 99-7
+1)
 
 170.111
 
 2
 
-4
-
 Wird eine Gemeinde von der Bildung, Aufhebung oder Veränderung nur teilweise berührt, bedarf der Vertrag ausserdem der Zustimmung der in diesem
 Gebietsteil wohnhaften Stimmberechtigten. *
+4
+
 Art. 3
 Entscheid des Regierungsrats *
 1
@@ -73,9 +72,9 @@ Entscheid des Regierungsrats *
 
 Die Direktion für Inneres und Justiz unterbreitet auf Ersuchen der beteiligten
 Gemeinden die Vorlage dem Regierungsrat. *
+Im Beschluss nach Absatz 1 entscheidet der Regierungsrat über die Genehmigung des Vertrags nach Artikel 2 und ordnet soweit erforderlich insbesondere *
 3
 
-Im Beschluss nach Absatz 1 entscheidet der Regierungsrat über die Genehmigung des Vertrags nach Artikel 2 und ordnet soweit erforderlich insbesondere *
 a * die Grenzen der Verwaltungsregionen und Verwaltungskreise,
 b
 die Nachführung der Vermessungswerke und die Grundbuchführung und
@@ -99,9 +98,8 @@ Bürgerrecht
 1
 Wer im Zeitpunkt eines Zusammenschlusses Bürgerin oder Bürger einer aufgehobenen Gemeinde ist, erwirbt von Gesetzes wegen das Bürgerrecht der
 neuen oder erweiterten Gemeinde.
-2
-
 Vorbehalten bleiben abweichende Vereinbarungen im Rahmen der Bürgerrechtsgesetzgebung.
+2
 
 3
 
@@ -135,11 +133,11 @@ Art. 10
 Bedeutung des Geschäftsverzeichnisses
 1
 Die Stimmberechtigten dürfen nur über die in der Einladung zur Gemeindeversammlung bezeichneten Gegenstände endgültig beschliessen.
-2
-
 Die Gemeindeversammlung kann Anträge, die einen nicht angekündigten Gegenstand betreffen, beraten und erheblich oder unerheblich erklären. Erheblich
 erklärte Anträge unterbreitet der Gemeinderat einer späteren Versammlung
 zum Entscheid.
+2
+
 Art. 11
 
 Beschlussfassung
@@ -151,9 +149,10 @@ beschlussfähig.
 
 Bei allen Abstimmungen über Sachgeschäfte entscheidet die Mehrheit der
 Stimmenden.
+Die oder der Vorsitzende stimmt mit und gibt bei Stimmengleichheit den
+Stichentscheid, soweit die Gemeinde keine andere Regelung vorsieht.
 3
 
-Die oder der Vorsitzende stimmt mit und gibt bei Stimmengleichheit den Stichentscheid, soweit die Gemeinde keine andere Regelung vorsieht.
 Art. 12
 2 Gemeindeparlament, Gemeinderat und Kommissionen
 1
@@ -163,20 +162,21 @@ Das Gemeindeparlament, der Gemeinderat und die Kommissionen sind beschlussfähig
 
 4
 
+Bei Abstimmungen entscheidet die Mehrheit der Stimmenden, soweit nicht
+ein Gemeindeerlass etwas anderes vorsieht.
 2
 
-Bei Abstimmungen entscheidet die Mehrheit der Stimmenden, soweit nicht ein
-Gemeindeerlass etwas anderes vorsieht.
 3
 
-Die oder der Vorsitzende stimmt mit und gibt bei Stimmengleichheit den Stichentscheid, soweit die Gemeinde keine andere Regelung vorsieht.
+Die oder der Vorsitzende stimmt mit und gibt bei Stimmengleichheit den
+Stichentscheid, soweit die Gemeinde keine andere Regelung vorsieht.
 Art. 13
 3 Zirkularbeschlüsse
 1
 Der Gemeinderat und die Kommissionen können Beschlüsse auf dem Zirkularweg fassen, wenn alle Mitglieder mit diesem Verfahren einverstanden sind.
+Die Gemeinden können Zirkularbeschlüsse ausschliessen oder dafür weitergehende Voraussetzungen vorsehen.
 2
 
-Die Gemeinden können Zirkularbeschlüsse ausschliessen oder dafür weitergehende Voraussetzungen vorsehen.
 Art. 14
 Sachverhaltsänderung
 1
@@ -215,10 +215,10 @@ längere Frist vorschreiben.
 
 170.111
 
-3
-
 Anmeldungen, die den Vorschriften nicht entsprechen, haben den Verlust des
 Anspruchs für die betreffende Wahl zur Folge.
+3
+
 Art. 18
 Bekanntmachung und Abklärung des Anspruchs
 1
@@ -244,10 +244,10 @@ Wahlvereinbarung
 Politische Parteien, inbegriffen Minderheiten im Sinne von Artikel 40 des
 Gemeindegesetzes1), können unter Vorbehalt der Zustimmung des Wahlorgans
 die Sitzansprüche in einer Wahlvereinbarung festlegen.
-2
-
 Sie beachten dabei die Grundsätze betreffend den Minderheitenschutz und
 die Wahlvorschriften des Gemeindereglementes.
+2
+
 3
 
 Wahlvereinbarungen sind für eine Amtsdauer gültig.
@@ -278,10 +278,10 @@ Linien angebracht, als Sitze zu vergeben sind, sowie eine Linie für die Parteis
 
 Die Verwendung ausseramtlicher Wahlzettel mit vorgedruckten Namen von
 Kandidatinnen und Kandidaten sowie vorgedruckter Parteistimme ist zulässig.
-3
-
 Auf den ausseramtlichen Wahlzetteln der Minderheit dürfen nur ihre eigenen
 Kandidatinnen und Kandidaten vorgedruckt sein.
+3
+
 Art. 24
 1.2 Ausfüllen der Wahlzettel
 1
@@ -291,18 +291,18 @@ sind sowie die Parteibezeichnung (Parteistimme) einsetzen.
 2
 
 Die ausseramtlichen Wahlzettel dürfen nur handschriftlich abgeändert werden.
-3
-
 Enthält ein Wahlzettel mehr Namen, als Sitze zu vergeben sind, streicht der
 Wahlausschuss auf amtlichen Wahlzetteln die letzten Namen, auf ausseramtlichen die letzten gedruckten Namen.
+3
+
 4
 
 Für die Bereinigung der Parteistimmen gelten die in Absatz 3 aufgeführten
 Grundsätze.
-5
-
 Wahlzettel, welche eine Parteistimme, jedoch keinen Namen einer Kandidatin
 oder eines Kandidaten enthalten, sind ungültig.
+5
+
 Art. 25
 2 Offene Wahlen
 1
@@ -334,10 +334,10 @@ aufgestellt hat, findet ein zweiter Wahlgang statt.
 
 Für den zweiten Wahlgang hat die Minderheit eine Kandidatin oder einen
 Kandidaten mehr vorzuschlagen, als Sitze zu besetzen sind.
-3
-
 Die Kandidatin oder der Kandidat mit der geringsten Stimmenzahl fällt aus der
 Wahl.
+3
+
 Art. 28
 3 Gemeindevorschriften
 1
@@ -375,11 +375,10 @@ BSG 170.11
 
 8
 
-2
-
 Stimmberechtigte, die als Vertreterin oder Vertreter eines Bezirkes in ein Organ gewählt werden, gelten bis zum Ablauf der Amtsdauer als Vertreterin oder
 Vertreter dieses Bezirkes, auch wenn sie oder er in einen anderen Bezirk ihrer
 Wohngemeinde umziehen.
+2
 
 4 Öffentlichkeit und Veröffentlichungen
 Art. 33
@@ -391,7 +390,7 @@ der Bevölkerung und über den Datenschutz.
 Art. 34
 Veröffentlichungen
 1
-Informationen, welche die Gemeinde veröffentlichen muss, werden im amtlichen Anzeiger bekanntgemacht. *
+Informationen, welche die Gemeinde veröffentlichen muss, werden im amtlichen Publikationsorgan der Gemeinde bekanntgemacht. *
 
 5 Protokoll
 Art. 35
@@ -430,16 +429,16 @@ Beschluss während 30 Tagen öffentlich aufzulegen.
 
 170.111
 
+Der Beginn sowie Ort und Zeit der öffentlichen Auflage werden vorgängig veröffentlicht.
 2
 
-Der Beginn sowie Ort und Zeit der öffentlichen Auflage werden vorgängig veröffentlicht.
 Art. 38
 2 Reglemente von Gemeindeverbänden
 1
 Reglemente von Gemeindeverbänden, die von den Stimmberechtigten erlassen werden, sind in allen Verbandsgemeinden aufzulegen.
 2
 
-Die Auflage wird in den amtlichen Anzeigern der Verbandsgemeinden veröffentlicht. *
+Die Auflage wird in den amtlichen Publikationsorganen der Verbandsgemeinden veröffentlicht. *
 Art. 39
 
 Genehmigung
@@ -447,10 +446,10 @@ Genehmigung
 1
 Für die Genehmigung von Reglementen ist das Amt für Gemeinden und
 Raumordnung zuständig.
+Das Amt für Gemeinden und Raumordnung kann bei anderen Fachstellen
+des Kantons Mitberichte einholen.
 2
 
-Das Amt für Gemeinden und Raumordnung kann bei anderen Fachstellen des
-Kantons Mitberichte einholen.
 3
 
 Besondere Vorschriften bleiben vorbehalten.
@@ -460,9 +459,9 @@ Art. 40
 1
 Genehmigungspflichtige Reglemente sind der Regierungsstatthalterin oder
 dem Regierungsstatthalter in drei originalunterzeichneten Exemplaren einzureichen.
+Der Eingabe ist eine Bestätigung beizulegen, wonach die Auflage ordnungsgemäss durchgeführt worden ist.
 2
 
-Der Eingabe ist eine Bestätigung beizulegen, wonach die Auflage ordnungsgemäss durchgeführt worden ist.
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter überweist das Reglement mit allfälligen Bemerkungen an die Genehmigungsbehörde.
@@ -471,10 +470,10 @@ Art. 41
 1
 Weist das Reglement erhebliche Mängel auf oder stehen verschiedene Möglichkeiten zur Behebung eines Mangels offen, wird die Genehmigung ganz
 oder teilweise verweigert.
-2
-
 Zur Behebung von Widersprüchen oder von Unvereinbarkeiten mit übergeordnetem Recht kann die Genehmigungsbehörde untergeordnete Änderungen,
 die sich zwangsläufig ergeben, in der Genehmigungsverfügung vornehmen.
+2
+
 3
 
 Die Genehmigungsverfügung heilt rechtliche Mängel nicht.
@@ -498,10 +497,10 @@ die Genehmigungsbehörde der Gemeinde davon unverzüglich Kenntnis.
 2
 
 Beschwerden gegen genehmigungspflichtige Reglemente werden im Genehmigungsverfahren behandelt.
-3
-
 Gegen Verfügungen der Genehmigungsbehörden kann nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 (VRPG1)) und des Gemeindegesetzes Beschwerde geführt werden. *
+3
+
 Art. 44
 Rechtswirkungen von Erlassen
 1
@@ -521,7 +520,8 @@ d
 
 vorgängig die Inkraftsetzung von Erlassen unter Hinweis auf allfällige von
 der Genehmigungsbehörde verfügte Änderungen,
-die Ausserkraftsetzung von Erlassen, die nicht durch neue Vorschriften ersetzt werden,
+die Ausserkraftsetzung von Erlassen, die nicht durch neue Vorschriften
+ersetzt werden,
 die Nichtgenehmigung beschlossener Reglemente und
 den Verzicht eines Gemeindeorgans auf die Weiterverfolgung von öffentlich aufgelegten Vorschriften.
 
@@ -554,11 +554,10 @@ Art. 49
 Aufbewahrung genehmigungspflichtiger Erlasse
 1
 Von jedem genehmigten Reglement ist je ein Exemplar bei der Genehmigungsbehörde, dem Regierungsstatthalteramt und der Gemeinde aufzubewahren.
-2
-
 Stimmen die Ausfertigungen nicht überein, ist der Wortlaut des bei der Genehmigungsbehörde aufbewahrten Exemplars massgebend. Vorbehalten bleibt
 der Nachweis, dass das Gemeindeorgan einen anderen Wortlaut beschlossen
 und dieser genehmigt worden ist.
+2
 
 7 Bussen
 Art. 50
@@ -609,9 +608,9 @@ Art. 55
 5 Vollzug
 1
 Die rechtskräftige Busse ist innert 30 Tagen an die Gemeinde zu bezahlen.
+Wird die Busse nicht innert Frist bezahlt, überweist die Gemeinde die Bussenverfügung dem zuständigen Regionalgericht zur Bestimmung der Ersatzfreiheitsstrafe (Art. 36 Abs. 2 i.V.m. 106 Abs. 5 StGB 2)). *
 2
 
-Wird die Busse nicht innert Frist bezahlt, überweist die Gemeinde die Bussenverfügung dem zuständigen Regionalgericht zur Bestimmung der Ersatzfreiheitsstrafe (Art. 36 Abs. 2 i.V.m. 106 Abs. 5 StGB 2)). *
 Art. 56
 Einzug gerichtlich festgelegter Bussen
 1
@@ -636,11 +635,9 @@ die Rechnungsprüfung.
 2
 Die zuständigen Organe führen den Finanzhaushalt nach folgenden Grundsätzen: *
 a
-b*
-2)
-
 Gesetzmässigkeit,
-Wirtschaftlichkeit,
+b * Wirtschaftlichkeit,
+2)
 
 SR 311.0, AS 2006 3459
 
@@ -704,18 +701,18 @@ Das Rechnungswesen umfasst den Finanzplan, das Budget und die Jahresrechnung. *
 
 14
 
-2
-
 Es gelten die Grundsätze des öffentlichen Rechnungswesens, insbesondere
 das amtliche Rechnungsschema nach Harmonisiertem Rechnungslegungsmodell 2 (HRM2). Die Direktion für Inneres und Justiz erlässt dazu nähere Vorschriften. *
+2
+
 3
 
 Ergänzend finden die allgemein anerkannten kaufmännischen Grundsätze
 Anwendung.
-4
-
 Gemeinden, die ihre Instrumente des Rechnungswesens nach der institutionellen Gliederung darstellen, haben diese zusätzlich nach der funktionalen
 Gliederung auszuwerten. *
+4
+
 Art. 61
 Jährlichkeit
 1
@@ -741,18 +738,18 @@ Die Gemeinden erstellen einen Finanzplan, welcher durch das zuständige Organ be
 Einwohnergemeinden, gemischte Gemeinden, Gesamtkirchgemeinden und
 Kirchgemeinden stellen die Tabelle «Ergebnisse der Finanzplanung» vor Ende
 Dezember dem Amt für Gemeinden und Raumordnung zu. *
-3
-
 Der Finanzplan gibt einen Überblick über die mutmassliche Entwicklung des
 Finanzhaushaltes in den nächsten vier bis acht Jahren.
+3
+
 4
 
 Der Finanzplan ist mindestens jährlich der Entwicklung anzupassen. *
 
-5
-
 Die Direktion für Inneres und Justiz erlässt Bestimmungen zu Form und Inhalt
 des Finanzplans. *
+5
+
 6
 
 Der Finanzplan ist öffentlich.
@@ -776,20 +773,20 @@ Finanzplan bei Bilanzfehlbeträgen
 1
 Budgetiert eine Gemeinde einen Bilanzfehlbetrag oder weist sie einen solchen in der Jahresrechnung aus, enthält der Finanzplan einen Überblick gemäss Artikel 64 Absatz 3 und zeigt zusätzlich auf, wie und innert welcher Frist
 der Bilanzfehlbetrag ausgeglichen wird. *
-2
-
 Die Frist für den Ausgleich darf acht Jahre seit der erstmaligen Bilanzierung
 des Bilanzfehlbetrags nicht übersteigen. *
+2
+
 3
 
 Der Finanzplan ist bis zum Ausgleich des Bilanzfehlbetrages jährlich dem Amt
 für Gemeinden und Raumordnung mit Kopie an das Regierungsstatthalteramt
 einzureichen. *
-4
-
 Als ordentlicher Jahressteuerertrag im Sinne von Artikel 74 Absatz 2 des
 Gemeindegesetzes gilt die Gesamtheit der Erträge und Aufwände der letzten
 genehmigten Jahresrechnung aus *
+4
+
 a
 b
 c
@@ -820,18 +817,17 @@ auf realistischen Annahmen und Prognosen beruht.
 
 16
 
-3
-
 Der Finanzplan mit Sanierungsmassnahmen ist zusammen mit dem Budget
 dem Gemeindeparlament oder den Stimmberechtigten zur Kenntnisnahme zu
 unterbreiten. *
+3
+
 4
 
 Der Finanzplan mit Sanierungsmassnahmen ist dem Amt für Gemeinden und
 Raumordnung mit Kopie an das Regierungsstatthalteramt einzureichen. *
-5
-
 Die Direktion für Inneres und Justiz regelt die Darstellung der Sanierungsmassnahmen. *
+5
 
 8.2.3 Budget *
 Art. 67
@@ -937,8 +933,8 @@ Art. 77 *
 Art. 78
 Erfolgsrechnung *
 1
-Die Erfolgsrechnung enthält die Ausgaben für den Wertverzehr (Aufwand) und
-die damit zusammenhängenden Einnahmen (Ertrag). *
+Die Erfolgsrechnung enthält die Ausgaben für den Wertverzehr (Aufwand)
+und die damit zusammenhängenden Einnahmen (Ertrag). *
 2
 
 Sie weist auf der ersten Stufe das operative und auf der zweiten Stufe das
@@ -953,20 +949,17 @@ Das Gesamtergebnis der Erfolgsrechnung verändert das Eigenkapital. *
 Als ausserordentlicher Aufwand und Ertrag gelten *
 
 a
-b
-c
-d
-e*
-f*
-g*
 
 Einlagen in und Entnahmen aus Spezialfinanzierungen, die eine Vorfinanzierung bezwecken und ausschliesslich auf einer kommunalen Rechtsgrundlage basieren,
+b
 Einlagen in und Entnahmen aus Rücklagen der Globalbudgetbereiche,
+c
 Entnahmen aus der Neubewertungsreserve,
+d
 Einlagen in und Entnahmen aus der Schwankungsreserve,
-zusätzliche Abschreibungen,
-Einlagen in und Entnahmen aus Spezialfinanzierungen Übertragung Verwaltungsvermögen nach Artikel 85a und
-die Abtragung des Bilanzfehlbetrags.
+e * zusätzliche Abschreibungen,
+f * Einlagen in und Entnahmen aus Spezialfinanzierungen Übertragung Verwaltungsvermögen nach Artikel 85a und
+g * die Abtragung des Bilanzfehlbetrags.
 
 8.2.4.4 Investitionsrechnung *
 Art. 79
@@ -1012,10 +1005,10 @@ bis 1000
 
 100'000 Franken
 
-2
-
 Alle übrigen öffentlich-rechtlichen Körperschaften gemäss Artikel 2 Absatz 1
 GG dürfen unter Berücksichtigung entweder des Umsatzes der Erfolgsrechnung oder der Bilanzsumme folgende Aktivierungsgrenzen nicht überschreiten:
+2
+
 Umsatz der Erfolgsrechnung:
 
 Bilanzsumme:
@@ -1041,10 +1034,10 @@ grösser als 80 Millionen Franken
 
 100'000 Franken
 
-3
-
 Ergeben die Bilanzsumme und der Umsatz der Erfolgsrechnung gemäss Absatz 2 für eine Gemeinde unterschiedliche Aktivierungsgrenzen ist der tiefere
 Wert massgebend.
+3
+
 4
 
 Massgebend für die Aktivierungsgrenzen gemäss Absatz 2 ist der Durchschnitt des Umsatzes der Erfolgsrechnung und der Bilanzsumme der drei vorangehenden Rechnungsjahre.
@@ -1066,10 +1059,9 @@ der Geldmittel.
 Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), den
 Geldfluss aus Investitionstätigkeit (Investitionsrechnung) und den Geldfluss aus
 Finanzierungstätigkeit gestuft dar.
-3
-
 Die Direktion für Inneres und Justiz kann für Kleinstkörperschaften sowie Gesamtkirchgemeinden und Kirchgemeinden, welche die in Artikel 64a Absatz 2
 festgelegten Werte nicht erreichen, Erleichterungen vorsehen. *
+3
 
 8.2.4.6 Anhang zur Jahresrechnung *
 Art. 80 *
@@ -1138,22 +1130,20 @@ Finanzvermögen
 1
 Finanzvermögen wird bei seiner erstmaligen Bilanzierung zum Anschaffungsoder Herstellungswert bilanziert. Entstehen der Gemeinde keine Kosten, wird
 es zum Verkehrswert zum Zeitpunkt des Zugangs bilanziert. *
-2
-
 Das Finanzvermögen wird periodisch neu bewertet und zum Verkehrswert am
 Bilanzierungsstichtag in der Bilanz geführt. *
+2
+
 3
 
 Die Neubewertung gemäss Anhang 1 erfolgt *
 
-a*
-
-bei Liegenschaften mit Ausnahme von Baurechten mindestens alle fünf
+a * bei Liegenschaften mit Ausnahme von Baurechten mindestens alle fünf
 Jahre sowie bei Änderung des amtlichen Werts,
 b * jährlich bei allen andern Vermögenswerten.
 4
-Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder
-Verlusten sofort zu berichtigen. *
+Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen
+oder Verlusten sofort zu berichtigen. *
 
 170.111
 
@@ -1185,19 +1175,19 @@ Das Verwaltungsvermögen wird je Anlagekategorie linear nach der Nutzungsdauer a
 
 Die Anlagekategorien und die Nutzungsdauer werden im Anhang 2 geregelt. *
 
+Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen
+oder Verlusten sofort zu berichtigen. *
 3
 
-Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder
-Verlusten sofort zu berichtigen. *
 4
 
 Darlehen und Beteiligungen werden nur abgeschrieben, wenn dauerhafte
 Wertverminderungen oder Verluste eingetreten sind. Die Berichtigung erfolgt
 sofort. *
-5
-
 Darlehen und Beteiligungen können im Umfang früher getätigter und nachgewiesener Abschreibungen bis höchstens zum Anschaffungswert aufgewertet
 werden, wenn der Verkehrswert mindestens gleich hoch wie der neue Buchwert ist. *
+5
+
 Art. 84
 
 Zusätzliche Abschreibungen
@@ -1205,20 +1195,17 @@ Zusätzliche Abschreibungen
 1
 Einwohnergemeinden, gemischte Gemeinden, Gesamtkirchgemeinden und
 Kirchgemeinden nehmen zusätzliche Abschreibungen vor, wenn im entsprechenden Rechnungsjahr *
-a*
-b*
-
-in der Erfolgsrechnung ein Ertragsüberschuss ausgewiesen wird und
-die ordentlichen Abschreibungen kleiner als die Nettoinvestitionen sind.
+a * in der Erfolgsrechnung ein Ertragsüberschuss ausgewiesen wird und
+b * die ordentlichen Abschreibungen kleiner als die Nettoinvestitionen sind.
 
 23
 
 170.111
 
-1a
-
 Weist die Gemeinde einen Bilanzfehlbetrag auf, ist zuerst dieser abzutragen,
 bevor zusätzliche Abschreibungen vorgenommen werden. *
+1a
+
 2
 
 Bei gebührenfinanzierten Spezialfinanzierungen sind keine zusätzlichen
@@ -1236,16 +1223,14 @@ Art. 85
 1
 Die zusätzlichen Abschreibungen entsprechen der Differenz Nettoinvestitionen zu ordentlichen Abschreibungen, aber höchstens dem Ertragsüberschuss.
 Es wird nur der Allgemeine Haushalt berücksichtigt. *
+Die zusätzlichen Abschreibungen werden auf der Passivseite im Konto zusätzliche Abschreibungen bilanziert. *
 2
 
-Die zusätzlichen Abschreibungen werden auf der Passivseite im Konto zusätzliche Abschreibungen bilanziert. *
 3
 
 Sie werden zugunsten des Kontos Bilanzüberschuss/-fehlbetrag aufgelöst,
 wenn *
-a*
-
-im Rechnungsjahr ein Aufwandüberschuss des Allgemeinen Haushalts resultiert und
+a * im Rechnungsjahr ein Aufwandüberschuss des Allgemeinen Haushalts resultiert und
 b * das Verhältnis zwischen Bilanzüberschuss und Summe der Steuereinnahmen und Zahlungen aus oder an den Finanzausgleich unter einen bestimmen Wert fällt.
 4
 Die Berechnungsformel, der massgebende Wert je nach Gemeindeart und die
@@ -1264,10 +1249,10 @@ verzinsen. *
 
 24
 
-3
-
 Werden gebührenfinanzierte Vermögenswerte zu einem höheren Wert als
 dem Buchwert übertragen, so ist für jede Aufgabenart eine separate Spezialfinanzierung «Übertragung Verwaltungsvermögen» zu bilden. Diese Spezialfinanzierungen können verzinst werden. *
+3
+
 4
 
 Die Einlage in die Spezialfinanzierungen muss bei der Übertragung des Verwaltungsvermögens erfolgen, um die Aufwertung zu neutralisieren. *
@@ -1275,23 +1260,16 @@ Die Einlage in die Spezialfinanzierungen muss bei der Übertragung des Verwaltun
 
 Entnahmen aus den Spezialfinanzierungen sind wie folgt vorzunehmen: *
 
-a*
-b*
-c*
-d*
-e*
-
-anteilsmässig bei der ganz oder teilweisen Rücknahme der übertragenen
+a * anteilsmässig bei der ganz oder teilweisen Rücknahme der übertragenen
 Aufgabe,
-anteilsmässig beim Verkauf oder Teilverkauf der Beteiligung, wenn dadurch die entsprechende öffentliche Aufgabe der Gemeinde zu einem Teil
+b * anteilsmässig beim Verkauf oder Teilverkauf der Beteiligung, wenn dadurch die entsprechende öffentliche Aufgabe der Gemeinde zu einem Teil
 oder ganz entfällt,
-zur Deckung von Wertverminderungen auf dem Verwaltungsvermögensteil, welcher die Bildung der Spezialfinanzierung ausgelöst hat,
-von jeder einzelnen Einlage einer Spezialfinanzierung gemäss Absatz 2
+c * zur Deckung von Wertverminderungen auf dem Verwaltungsvermögensteil, welcher die Bildung der Spezialfinanzierung ausgelöst hat,
+d * von jeder einzelnen Einlage einer Spezialfinanzierung gemäss Absatz 2
 einen gleich bleibenden Anteil während 16 Jahren, wobei erst fünf Jahre
 nach der Einlage mit der Entnahme begonnen werden darf, oder
-bei den gebührenfinanzierten Aufgaben nach den Vorgaben von Buchstabe d, wobei die Entnahme bei den Bereichen Wasserversorgung, Abwasser- und Abfallentsorgung ausschliesslich den Gebührenpflichtigen zu
+e * bei den gebührenfinanzierten Aufgaben nach den Vorgaben von Buchstabe d, wobei die Entnahme bei den Bereichen Wasserversorgung, Abwasser- und Abfallentsorgung ausschliesslich den Gebührenpflichtigen zu
 Gute kommen darf.
-
 Art. 85b * Burgergemeinden und andere steuerpflichtige Körperschaften
 1
 Bei Burgergemeinden und anderen steuerpflichtigen öffentlich-rechtlichen
@@ -1323,9 +1301,9 @@ in einem Reglement der Gemeinde.
 2
 Das Reglement legt den Zweck der Spezialfinanzierung und die Zuständigkeit
 zur Bestimmung von Einlagen und Entnahmen fest.
+Spezialfinanzierungen dürfen nicht mit im voraus bestimmten Anteilen der ordentlichen Gemeindesteuern oder der Liegenschaftssteuern gespeist werden.
 3
 
-Spezialfinanzierungen dürfen nicht mit im voraus bestimmten Anteilen der ordentlichen Gemeindesteuern oder der Liegenschaftssteuern gespeist werden.
 Art. 88
 Vorschüsse
 1
@@ -1380,11 +1358,11 @@ Art. 92
 Grundsatz
 1
 Zweckbestimmte Zuwendungen Dritter sind im Rahmen der Zweckbestimmung zu verwenden. *
-2
-
 Enthält die Zweckbestimmung keine abweichende Regelung, verwendet der
 Gemeinderat die Mittel. Er kann dazu durch Verordnung andere Organe oder
 Dritte einsetzen. *
+2
+
 3
 
 Die Gemeinde hat die ihr zugewendeten Gelder zu verzinsen. *
@@ -1393,10 +1371,10 @@ Art. 93
 Zweckänderung *
 1
 Die Bestimmung der Zuwendung darf abgeändert werden, wenn der ursprüngliche Zweck nicht mehr erfüllt werden kann. *
-2
-
 Für die Änderung des Zwecks ist der mutmassliche, zeitgemäss ausgelegte
 Wille der Stifterin oder des Stifters massgebend. *
+2
+
 3
 
 Das Amt für Gemeinden und Raumordnung verfügt auf Antrag der Gemeinde
@@ -1433,10 +1411,10 @@ Soweit die Erfüllung besonderer Aufgaben einen eigenen Rechnungskreis erfordert
 2
 
 Sonderrechnungen im Sinne von Absatz 1 sind in Budget und Jahresrechnung aufzunehmen. Ausgenommen sind solche von gemeindeeigenen Banken. *
-3
-
 Die Gemeinden können Rechnungen von Gemeindeunternehmen gemäss Artikel 65 GG und von weiteren Organisationen mit eigener Rechtspersönlichkeit
 gemäss Artikel 67 GG in Budget und Jahresrechnung konsolidieren. *
+3
+
 4
 
 Die Direktion für Inneres und Justiz regelt die Einzelheiten der Konsolidierung
@@ -1451,19 +1429,14 @@ Art. 97
 Öffentliches Verzeichnis *
 1
 Die Gemeinde gibt in einem öffentlichen Verzeichnis Auskunft über *
-a*
-b*
-c*
-
-Personen, die für die Gemeinde in Organen Dritter tätig sind,
-Mitgliedschaften in Vereinen inklusive Haftungspflichten und
-vertragliche Beziehungen, die zur Erfüllung von Gemeindeaufgaben eingegangen worden sind.
+a * Personen, die für die Gemeinde in Organen Dritter tätig sind,
+b * Mitgliedschaften in Vereinen inklusive Haftungspflichten und
+c * vertragliche Beziehungen, die zur Erfüllung von Gemeindeaufgaben eingegangen worden sind.
 2
 …*
-3
-
 Ausserhalb der Jahresrechnung sind die Inventare und ein Verzeichnis der
 Sammelkonten aufzuführen. Die Sammelkonten werden nicht in das Verzeichnis aufgenommen, wenn alle Positionen in der Bilanz einzeln enthalten sind. *
+3
 
 8.2.12 Finanzstatistik
 Art. 98
@@ -1494,9 +1467,7 @@ Ausgaben sind geld- und buchmässige Vorfälle, die der Erfolgs- oder Investitio
 
 Zur Bestimmung der Zuständigkeit werden den Ausgaben gleichgestellt:
 
-a*
-
-Gewährung von Darlehen mit Ausnahme von Anlagen des Finanzvermögens,
+a * Gewährung von Darlehen mit Ausnahme von Anlagen des Finanzvermögens,
 b
 Bürgschaftsverpflichtungen und andere Sicherheitsleistungen,
 c * Beteiligung an juristischen Personen des Privatrechts mit Ausnahme von
@@ -1570,22 +1541,18 @@ Verpflichtungskredite
 1
 Verpflichtungskredite sind zu beschliessen für
 a
-b*
-c
-
 Investitionen,
-Investitionsbeiträge und
+b * Investitionsbeiträge und
+c
 für Ausgaben, die in späteren Rechnungsjahren fällig werden.
-
 Art. 108
 Rahmenkredit
 1
-Der Rahmenkredit ist ein Verpflichtungskredit für mehrere Einzelvorhaben, die
-zueinander in einer sachlichen Beziehung stehen.
-2
-
+Der Rahmenkredit ist ein Verpflichtungskredit für mehrere Einzelvorhaben,
+die zueinander in einer sachlichen Beziehung stehen.
 Bei Beschlussfassung über den Rahmenkredit ist festzulegen, welches Organ
 die Einzelvorhaben beschliessen kann.
+2
 
 170.111
 
@@ -1599,9 +1566,9 @@ Abrechnung
 
 Die Abrechnung ist demjenigen Organ zur Kenntnis zu bringen, welches den
 Verpflichtungskredit für Investitionen beschlossen hat. *
+Die Abrechnung über Verpflichtungskredite für Investitionen der Stimmberechtigten ist in Gemeinden mit einem Parlament diesem zur Kenntnis zu bringen. *
 3
 
-Die Abrechnung über Verpflichtungskredite für Investitionen der Stimmberechtigten ist in Gemeinden mit einem Parlament diesem zur Kenntnis zu bringen. *
 Art. 110
 Budgetkredit *
 1
@@ -1614,10 +1581,10 @@ Art. 111
 Ausgabenbeschlüsse
 1
 Neue einmalige Ausgaben der Erfolgsrechnung dürfen mit dem Budget beschlossen werden. *
-2
-
 Sie sind als neue Ausgaben bekannt zu geben, wenn sie in die Zuständigkeit
 der Stimmberechtigten oder des Gemeindeparlaments fallen.
+2
+
 3
 
 Ist das Parlament zuständig für den Beschluss über das Budget, darf es neue
@@ -1625,10 +1592,11 @@ einmalige Ausgaben der Erfolgsrechnung nur im Rahmen seiner Ausgabenbefugnis bes
 Art. 112
 Nachkredite *
 1
-Reicht ein Kredit nicht aus, um die mit dem Kreditbeschluss bezweckte Aufgabe zu erfüllen, sind die erforderlichen zusätzlichen Ausgaben mit einem Nachkredit zu beschliessen. *
+Reicht ein Kredit nicht aus, um die mit dem Kreditbeschluss bezweckte Aufgabe zu erfüllen, sind die erforderlichen zusätzlichen Ausgaben mit einem
+Nachkredit zu beschliessen. *
+Nachkredite sind dem zuständigen Organ zu unterbreiten, bevor weitere Verpflichtungen eingegangen werden. *
 2
 
-Nachkredite sind dem zuständigen Organ zu unterbreiten, bevor weitere Verpflichtungen eingegangen werden. *
 3
 
 Wird ein Nachkredit erst beantragt, wenn die Gemeinde bereits verpflichtet
@@ -1638,13 +1606,13 @@ Art. 113
 Finanzanlagen *
 1
 Finanzanlagen sind Vorfälle, welche die Zusammensetzung des Finanzvermögens, jedoch nicht dessen Höhe verändern. *
-2
-
-Die Mittel sind sicher anzulegen. *
 
 31
+2
 
 170.111
+
+Die Mittel sind sicher anzulegen. *
 
 8.4 Organisation und internes Kontrollsystem
 Art. 114
@@ -1662,10 +1630,10 @@ anwendbar.
 
 Soweit dieser Abschnitt keine Abweichungen vorsieht, gelten die Bestimmungen über den Finanzhaushalt. Insbesondere sind die Finanzbuchhaltung und
 die Jahresrechnung nach dem anwendbaren Rechnungslegungsmodell zu führen bzw. zu erstellen. *
-3
-
 Abweichungen von den Bestimmungen über den Finanzhaushalt, die für die
 Einführung von wirkungsorientierten Steuerungsmodellen erforderlich sind, bedürfen einer Bewilligung des Amtes für Gemeinden und Raumordnung.
+3
+
 Art. 116
 1
 Die Bewilligung gemäss Artikel 115 Absatz 3 wird erteilt, wenn die Gemeinde
@@ -1679,10 +1647,10 @@ Art. 117
 Wirkungs- und leistungsorientierte Führung *
 1
 Die kommunalen Aufgaben werden als Produkte umschrieben. Mehrere Produkte können zu einer Produktegruppe zusammengefasst werden. *
-2
-
 Für Produkte oder Produktegruppen werden Wirkungs- oder Leistungsziele
 festgelegt. *
+2
+
 3
 
 Die Führung der Verwaltung oder die Beauftragung von Dritten erfolgt mittels
@@ -1701,9 +1669,9 @@ Kosten und Erlös für ein Produkt, eine Produktegruppe oder für alle Produkteg
 2
 
 Die Stimmberechtigten oder das Gemeindeparlament beschliessen das Globalbudget und, soweit das Reglement dies vorsieht, die Wirkungs- oder Leistungsziele. *
+Dem beschlussfassenden Organ sind die voraussichtlichen Bruttoaufwendungen und -erträge oder Bruttokosten und -erlöse sowie die Wirkungs- und Leistungsziele zur Kenntnis zu bringen. *
 3
 
-Dem beschlussfassenden Organ sind die voraussichtlichen Bruttoaufwendungen und -erträge oder Bruttokosten und -erlöse sowie die Wirkungs- und Leistungsziele zur Kenntnis zu bringen. *
 4
 
 Die Gemeinde bestimmt für jedes Produkt, jede Produktegruppe oder für alle
@@ -1746,10 +1714,10 @@ Die Rechnungsprüfungsorgane müssen verwaltungsunabhängig sein.
 
 170.111
 
-3
-
 Wird die Prüfung einer Revisionsstelle gemäss Absatz 1 Buchstabe c übertragen, gilt das Erfordernis der Unabhängigkeit sowohl für die Revisionsstelle als
 auch für alle Personen, welche die Prüfung durchführen.
+3
+
 4
 
 Die Direktion für Inneres und Justiz erlässt nähere Vorschriften zur Rechnungsprüfung. *
@@ -1758,10 +1726,10 @@ Befähigung *
 1
 Die Rechnungsprüfungsorgane müssen befähigt sein, ihre Aufgaben bei der
 zu prüfenden Gemeinde zu erfüllen. *
-2
-
 Eine Person ist zur Prüfung der Gemeinderechnung befähigt, wenn sie über
 ausreichende Kenntnisse des Gemeindefinanzhaushaltes, des Rechnungswesens und der Revision von Gemeinderechnungen verfügt. *
+2
+
 Art. 124
 Besondere Voraussetzungen
 1
@@ -1773,11 +1741,11 @@ Rechnungsprüfungsorgan zu prüfen, das besondere fachliche Voraussetzungen erf�
 Ein Rechnungsprüfungsorgan erfüllt die besonderen fachlichen Voraussetzungen im Sinne von Absatz 1, wenn es zusätzlich zu den in Artikel 123 Absatz
 2 erwähnten Qualifikationen über eine vertiefte Ausbildung im Bereich der Revisionstätigkeit sowie hinreichende Erfahrung im kommunalen Finanz- und
 Rechnungswesen verfügt.
-3
-
 Wird die Prüfung von einem Rechnungsprüfungsorgan vorgenommen, das
 aus mehreren Personen besteht, muss nur die Person, welche die Prüfung
 leitet, die besonderen fachlichen Voraussetzungen erfüllen.
+3
+
 4
 
 Rechnungsprüfungsorgane gemäss Artikel 122 Absatz 1 Buchstabe c, die
@@ -1812,17 +1780,17 @@ Art. 126a * Bescheinigung der Gemeinde zur Jahresrechnung *
 1
 Der Gemeinderat und das Rechnungsprüfungsorgan erstellen jährlich eine
 «Bescheinigung der Gemeinde zur Jahresrechnung». *
+Das Amt für Gemeinden und Raumordnung prüft gestützt auf diese Bescheinigung, ob es aufsichtsrechtliche Massnahmen gestützt auf Artikel 142 einleiten muss und beschafft sich so zudem allgemeine Finanzdaten und Informationen zur Beurteilung der Finanzlage der Gemeinden. *
 2
 
-Das Amt für Gemeinden und Raumordnung prüft gestützt auf diese Bescheinigung, ob es aufsichtsrechtliche Massnahmen gestützt auf Artikel 142 einleiten muss und beschafft sich so zudem allgemeine Finanzdaten und Informationen zur Beurteilung der Finanzlage der Gemeinden. *
 3
 
 Die Gemeinden reichen die Bescheinigung dem Amt für Gemeinden und
 Raumordnung mit Kopie an das Regierungsstatthalteramt vor Ende Juli ein. *
-4
-
 Die Direktion für Inneres und Justiz erlässt nähere Vorschriften zum Inhalt der
 «Bescheinigung der Gemeinde zur Jahresrechnung». *
+4
+
 Art. 127
 Sonderprüfung
 1
@@ -1849,10 +1817,10 @@ die Aufsicht über die Gemeinden, soweit dafür nicht durch besondere Vorschrift
 
 170.111
 
-2
-
 Sie oder er trifft alle erforderlichen Vorkehren und Massnahmen, die notwendig sind, um die ordnungsgemässe Führung und Verwaltung der Gemeinden
 zu gewährleisten.
+2
+
 3
 
 Sie oder er berät und unterstützt die Gemeinden.
@@ -1882,10 +1850,10 @@ Finanzaufsicht
 Das Amt für Gemeinden und Raumordnung unterstützt und beaufsichtigt die
 Gemeinden bei der Führung ihrer Finanzhaushalte, soweit nicht für bestimmte
 aufsichtsrechtliche Massnahmen der Regierungsrat zuständig ist. *
-2
-
 Das Amt für Gemeinden und Raumordnung kann jederzeit alle erforderlichen
 Unterlagen verlangen und die Gemeinden zu Kontrollzwecken besuchen.
+2
+
 Art. 143
 Früherkennungssystem *
 1
@@ -1900,10 +1868,10 @@ Internet zur Ermittelung der gemeindeeigenen Ergebnisse des Früherkennungssyste
 
 36
 
-3
-
 Es unterstützt und berät die Gemeinden bei einer kritischen Entwicklung der
 Finanzlage. *
+3
+
 Art. 144
 Information bei Aufhebung von Wahlen oder Beschlüssen
 1
@@ -1927,10 +1895,10 @@ angehören, unterliegt der Genehmigungspflicht gemäss Artikel 56 des Gemeindege
 Interkantonale öffentlich-rechtliche Körperschaften und Anstalten sind in der
 Regel dem Recht des Kantons zu unterstellen, in dem sich das Schwergewicht
 der Gemeindeverbindung befindet.
-3
-
 Untersteht die Körperschaft oder Anstalt dem bernischen Recht, unterliegt der
 bernischen Gerichtsbarkeit die Beurteilung von Streitigkeiten
+3
+
 a
 b
 
@@ -1940,11 +1908,10 @@ c
 zwischen der Gemeindeverbindung und ihren Benützerinnen und Benützern.
 4
 Das anwendbare Recht und die Gerichtsbarkeit müssen aus der reglementarischen Grundlage der Gemeindeverbindung ersichtlich sein.
-5
-
 Der Regierungsrat kann aus wichtigen Gründen eine abweichende Ordnung
 gestatten. Ihm steht zu, mit Nachbarkantonen die Stellung interkantonaler
 Gemeindeverbindungen zu regeln.
+5
 
 1)
 
@@ -1965,11 +1932,11 @@ die Befähigung gemäss Artikel 123 und 124 nicht genügen.
 
 Die Haftung von Rechnungsprüfungsorganen gemäss Absatz 1 richtet sich
 nach dem Gemeindegesetz vom 20. Mai 19731).
-3
-
 Rechnungsprüfungsorgane, die ihr Amt ab dem 1. Januar 1999 oder später
 antreten, müssen in jedem Fall zur Rechnungsprüfung gemäss Art. 123 und
 124 befähigt sein.
+3
+
 Art. 148
 Altrechtliche Bilanzfehlbeträge
 1
@@ -2050,18 +2017,18 @@ Art. T2-1 * Einführung Harmonisiertes Rechnungslegungsmodell 2 (HRM2)
 Einwohnergemeinden, gemischte Gemeinden und Regionalkonferenzen führen das Harmonisierte Rechnungslegungsmodell 2 (HRM2) gemäss bernischer
 Gemeindegesetzgebung auf den 1. Januar 2016 ein. Sie erstellen erstmals das
 Budget 2016 nach diesen Bestimmungen.
-2
-
 Für Gesamtkirchgemeinden und Kirchgemeinden ist der Einführungszeitpunkt
 gemäss Absatz 1 der 1. Januar 2019.
+2
+
 3
 
 Gemeindeverbände führen HRM2 spätestens auf den 1. Januar 2018 und frühestens gemäss Absatz 1 ein.
-4
-
 Für alle übrigen öffentlich-rechtlichen Körperschaften gemäss Artikel 2 Absatz
 1 GG ist der späteste Einführungszeitpunkt der 1. Januar 2022, der früheste
 gemäss Absatz 1.
+4
+
 Art. T2-2 * Testgemeinden
 1
 Das AGR kann höchstens zehn Einwohnergemeinden oder gemischten
@@ -2127,11 +2094,11 @@ Ziffer 6. vorgesehen aufgelöst wird.
 
 40
 
-3
-
 Ausnahme: Burgergemeinden und andere steuerpflichtige öffentlich-rechtliche
 Körperschaften nehmen allfällige Wertberichtigungen bei Einführung von
 HRM2 gemäss der Steuergesetzgebung vor.
+3
+
 Art. T2-4 * Bewertung und Abschreibung bestehendes Verwaltungsvermögen
 1
 Grundsatz
@@ -4068,6 +4035,8 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+19.10.2022
+19.10.2022
 
 50
 Inkrafttreten
@@ -4076,6 +4045,8 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2023
+01.01.2023
 
 Element
 Art. 122 Abs. 1, b
@@ -4083,6 +4054,8 @@ Art. 122 Abs. 4
 Art. 126a Abs. 4
 Art. 141 Abs. 3
 Anhang 2
+Art. 34 Abs. 1
+Art. 38 Abs. 2
 
 Änderung
 geändert
@@ -4090,6 +4063,8 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
 
 BAG-Fundstelle
 20-091
@@ -4097,6 +4072,8 @@ BAG-Fundstelle
 20-091
 20-091
 20-091
+22-088
+22-088
 
 51
 
@@ -4129,6 +4106,8 @@ Art. 3 Abs. 4
 Art. 5 Abs. 1
 Art. 18 Abs. 2
 Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 38 Abs. 2
 Art. 38 Abs. 2
 Art. 43 Abs. 3
 Art. 51 Abs. 1
@@ -4144,8 +4123,6 @@ Art. 57 Abs. 2, b
 Art. 57 Abs. 2, d
 Art. 57 Abs. 2, e
 Art. 57 Abs. 2, f
-Art. 57 Abs. 2, g
-Art. 57 Abs. 2, h
 
 Beschluss
 16.12.1998
@@ -4173,7 +4150,9 @@ Beschluss
 16.10.2013
 23.02.2005
 25.08.2010
+19.10.2022
 25.08.2010
+19.10.2022
 29.10.2008
 27.10.2010
 27.10.2010
@@ -4183,8 +4162,6 @@ Beschluss
 27.10.2010
 26.04.2006
 27.10.2010
-17.10.2012
-17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -4217,7 +4194,9 @@ Inkrafttreten
 01.01.2014
 01.05.2005
 01.11.2010
+01.01.2023
 01.11.2010
+01.01.2023
 01.01.2009
 01.01.2011
 01.01.2011
@@ -4227,8 +4206,6 @@ Inkrafttreten
 01.01.2011
 01.01.2007
 01.01.2011
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -4267,6 +4244,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4276,8 +4255,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 99-7
@@ -4305,7 +4282,9 @@ BAG-Fundstelle
 13-82
 05-22
 10-68
+22-088
 10-68
+22-088
 08-122
 10-108
 10-108
@@ -4320,11 +4299,11 @@ BAG-Fundstelle
 12-94
 12-94
 12-94
-12-94
-12-94
 
 170.111
 Element
+Art. 57 Abs. 2, g
+Art. 57 Abs. 2, h
 Art. 59
 Art. 59
 Art. 59 Abs. 1
@@ -4368,11 +4347,11 @@ Art. 65 Abs. 4, d
 Art. 66 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 3
-Art. 66 Abs. 4
-Art. 66 Abs. 5
 
 52
 Beschluss
+17.10.2012
+17.10.2012
 23.02.2005
 17.10.2012
 17.10.2012
@@ -4416,10 +4395,10 @@ Beschluss
 23.02.2005
 02.09.2020
 17.10.2012
-14.10.2009
-23.02.2005
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.05.2005
 01.01.2013
 01.01.2013
@@ -4463,10 +4442,10 @@ Inkrafttreten
 01.05.2005
 01.11.2020
 01.01.2013
-01.01.2010
-01.05.2005
 
 Änderung
+eingefügt
+eingefügt
 Titel geändert
 Titel geändert
 geändert
@@ -4510,10 +4489,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+12-94
+12-94
 05-22
 12-94
 12-94
@@ -4557,11 +4536,11 @@ BAG-Fundstelle
 05-22
 20-091
 12-94
-09-119
-05-22
 
 53
 Element
+Art. 66 Abs. 4
+Art. 66 Abs. 5
 Art. 66 Abs. 5
 Titel 8.2.3
 Art. 67 Abs. 1
@@ -4605,11 +4584,11 @@ Art. 78
 Art. 78 Abs. 1
 Art. 78 Abs. 2
 Art. 78 Abs. 3
-Art. 78 Abs. 4
-Art. 78 Abs. 4, e
 
 170.111
 Beschluss
+14.10.2009
+23.02.2005
 02.09.2020
 17.10.2012
 23.02.2005
@@ -4653,10 +4632,10 @@ Beschluss
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-16.03.2016
 
 Inkrafttreten
+01.01.2010
+01.05.2005
 01.11.2020
 01.01.2013
 01.05.2005
@@ -4700,10 +4679,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.05.2016
 
 Änderung
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -4747,10 +4726,10 @@ Titel geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
+09-119
+05-22
 20-091
 12-94
 05-22
@@ -4794,11 +4773,11 @@ BAG-Fundstelle
 12-94
 12-94
 12-94
-12-94
-16-026
 
 170.111
 Element
+Art. 78 Abs. 4
+Art. 78 Abs. 4, e
 Art. 78 Abs. 4, f
 Art. 78 Abs. 4, g
 Titel 8.2.4.4
@@ -4842,11 +4821,11 @@ Art. 83 Abs. 2
 Art. 83 Abs. 3
 Art. 83 Abs. 4
 Art. 83 Abs. 5
-Art. 83 Abs. 5
-Art. 84
 
 54
 Beschluss
+17.10.2012
+16.03.2016
 16.03.2016
 16.03.2016
 17.10.2012
@@ -4889,11 +4868,11 @@ Beschluss
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-16.03.2016
 17.10.2012
 
 Inkrafttreten
+01.01.2013
+01.05.2016
 01.05.2016
 01.05.2016
 01.01.2013
@@ -4936,11 +4915,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.05.2016
 01.01.2013
 
 Änderung
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -4952,12 +4931,12 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+Titel geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
-Titel geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4984,10 +4963,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-Titel geändert
 
 BAG-Fundstelle
+12-94
+16-026
 16-026
 16-026
 12-94
@@ -5030,12 +5009,12 @@ BAG-Fundstelle
 12-94
 12-94
 12-94
-12-94
-16-026
 12-94
 
 55
 Element
+Art. 83 Abs. 5
+Art. 84
 Art. 84 Abs. 1
 Art. 84 Abs. 1
 Art. 84 Abs. 1
@@ -5079,11 +5058,11 @@ Art. 93 Abs. 1
 Art. 93 Abs. 2
 Art. 93 Abs. 3
 Art. 94 Abs. 2
-Art. 94 Abs. 2
-Titel 8.2.10
 
 170.111
 Beschluss
+16.03.2016
+17.10.2012
 23.02.2005
 17.10.2012
 16.03.2016
@@ -5127,10 +5106,10 @@ Beschluss
 17.10.2012
 17.10.2012
 23.02.2005
-17.10.2012
-17.10.2012
 
 Inkrafttreten
+01.05.2016
+01.01.2013
 01.05.2005
 01.01.2013
 01.05.2016
@@ -5174,11 +5153,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.05.2005
-01.01.2013
-01.01.2013
 
 Änderung
 geändert
+Titel geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -5221,10 +5200,10 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
+16-026
+12-94
 05-22
 12-94
 16-026
@@ -5268,11 +5247,11 @@ BAG-Fundstelle
 12-94
 12-94
 05-22
-12-94
-12-94
 
 170.111
 Element
+Art. 94 Abs. 2
+Titel 8.2.10
 Art. 95
 Art. 95
 Art. 95 Abs. 2
@@ -5316,11 +5295,11 @@ Art. 110 Abs. 2
 Art. 111 Abs. 1
 Art. 111 Abs. 3
 Art. 112
-Art. 112 Abs. 1
-Art. 112 Abs. 1
 
 56
 Beschluss
+17.10.2012
+17.10.2012
 17.10.2012
 16.03.2016
 23.02.2005
@@ -5364,10 +5343,10 @@ Beschluss
 17.10.2012
 17.10.2012
 17.10.2012
-25.08.2010
-17.10.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 01.05.2016
 01.05.2005
@@ -5411,10 +5390,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.11.2010
-01.01.2013
 
 Änderung
+geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -5458,10 +5437,10 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+12-94
+12-94
 12-94
 16-026
 05-22
@@ -5505,11 +5484,11 @@ BAG-Fundstelle
 12-94
 12-94
 12-94
-10-68
-12-94
 
 57
 Element
+Art. 112 Abs. 1
+Art. 112 Abs. 1
 Art. 112 Abs. 2
 Art. 112 Abs. 3
 Art. 113
@@ -5553,11 +5532,11 @@ Art. 125 Abs. 3
 Art. 126 Abs. 1
 Art. 126 Abs. 2
 Art. 126a
-Art. 126a
-Art. 126a
 
 170.111
 Beschluss
+25.08.2010
+17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -5601,10 +5580,10 @@ Beschluss
 17.10.2012
 25.08.2010
 25.08.2010
-17.10.2012
-16.03.2016
 
 Inkrafttreten
+01.11.2010
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5648,12 +5627,12 @@ Inkrafttreten
 01.01.2013
 01.11.2010
 01.11.2010
-01.01.2013
-01.05.2016
 
 Änderung
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -5695,10 +5674,10 @@ aufgehoben
 geändert
 geändert
 eingefügt
-Titel geändert
-Titel geändert
 
 BAG-Fundstelle
+10-68
+12-94
 12-94
 12-94
 12-94
@@ -5742,11 +5721,11 @@ BAG-Fundstelle
 12-94
 10-68
 10-68
-12-94
-16-026
 
 170.111
 Element
+Art. 126a
+Art. 126a
 Art. 126a Abs. 1
 Art. 126a Abs. 1
 Art. 126a Abs. 2
@@ -5790,10 +5769,11 @@ Art. T2-4 Abs. 2,
 1.
 Art. T2-4 Abs. 2,
 1a
-Anhang 1
 
 58
 Beschluss
+17.10.2012
+16.03.2016
 17.10.2012
 16.03.2016
 16.03.2016
@@ -5838,6 +5818,8 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.05.2016
+01.01.2013
+01.05.2016
 01.05.2016
 01.05.2016
 01.01.2013
@@ -5878,6 +5860,8 @@ Inkrafttreten
 01.05.2016
 
 Änderung
+Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -5920,6 +5904,8 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+12-94
+16-026
 12-94
 16-026
 16-026
@@ -5969,25 +5955,20 @@ eingefügt
 
 16-026
 
-17.10.2012
-
-01.01.2013
-
-eingefügt
-
-12-94
-
 59
 
 170.111
 
 Element
 Anhang 1
+Anhang 1
 
 Beschluss
+17.10.2012
 16.03.2016
 
 Inkrafttreten
+01.01.2013
 01.05.2016
 
 Anhang 2
@@ -6006,6 +5987,7 @@ Anhang 3
 01.05.2016
 
 Änderung
+eingefügt
 Name und Inhalt
 geändert
 eingefügt
@@ -6014,6 +5996,7 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+12-94
 16-026
 12-94
 16-026
