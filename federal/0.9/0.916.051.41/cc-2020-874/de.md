@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Vereinbarung vom 28. September 2020 zwischen der Schweiz und Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anhängen)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2020-874-20200101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2020-874-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 28. September 2020
 
 Rückwirkend in Kraft getreten am 1. Januar 2020
 
-(Stand am 1. Januar 2020)
+(Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -191,24 +191,24 @@ Tabelle 1: Ausgaben, Beteiligung nach effektiver Berechnung
 
 Für die in der folgenden Tabelle aufgeführten Ausgaben wird die finanzielle Beteiligung Liechtensteins gemäss Artikel 11 berechnet. Das Bundesamt für Landwirtschaft weist die Zahlen jährlich aus.
 
-| Budgetrubrik | Massnahme |
+| Budgetrubrik<br>(SK = Sachkonto; IA = Innenauftrag; <br>KST = Kostenstelle) | Massnahme |
 |---|---|
 | Tierzucht |  |
 | Tierzucht; Massnahmen |  |
-| 3632002000 | Herdebuch (alle anerkannten Rassen) |
-| 3632002020 | Leistungsprüfungen |
-| 3632002300 | Erhalt Schweizer Rasse |
+| SK 3643080840 | Herdebuch (alle anerkannten Rassen) |
+| SK 3643080841 | Leistungsprüfungen |
+| SK 3643080842 | Erhalt Schweizer Rasse |
 | Milchwirtschaft |  |
 | Administration Milch; Massnahmen |  |
-| 3119509410 | Administration Milchbeihilfen |
+| SK 3119501000; IA 6200053 | Administration Milchpreisstützung |
 | Milchpreisstützung; Massnahmen |  |
-| 3632003100 | Zulage für verkäste Milch |
-| 3632003200 | Zulage für Fütterung ohne Silage |
+| SK 3643080890; <br>IA 6200400 bis IA 6200406 | Zulage für verkäste Milch |
+| SK 3643080890; IA 6200407 | Zulage für silagefreie Fütterung |
 | Viehwirtschaft |  |
 | Beihilfen Viehwirtschaft |  |
 | Viehwirtschaft; Massnahmen |  |
-| 3632004100 | Inlandbeihilfen Schlachtvieh und Fleisch |
-| 3632004100 | Beihilfen Inlandeier |
+| SK 3643080803; IA 6200056 | Inlandbeihilfen Schlachtvieh und Fleisch |
+| SK 3643080803; IA 6200272 | Beihilfen Inlandeier |
 
 Tabelle 2: Ausgaben, Beteiligung nach pauschaler Berechnung
 
@@ -218,28 +218,24 @@ Für die in der folgenden Tabelle aufgeführten Ausgaben wird die finanzielle Be
 |---|---|---|
 | Viehwirtschaft |  |  |
 | Private Organisation; Massnahmen |  |  |
-| 3119509600 | Neutrale Qualitätseinstufung; Ermittlung Schlachtgewicht/LV Proviande | 100 |
+| SK 3119501000; IA 6200055 | Vollzugsaufgaben SV Schlachtviehverordnung | 100 |
 | Beratungswesen |  |  |
 | Beratungswesen; Massnahmen |  |  |
-| 3632001100 | Beratungswesen | 25 |
+| SK 3633180810<br>SK 3643080810 | Beratungswesen | 25 |
 | Pflanzenschutz |  |  |
-| Pflanzenschutz; Dienstleistungen Dritter |  |  |
-| 3610001000 | Entschädigung private Organisationen für Kontrollen und Zertifizierung | 100 |
-| Pflanzenschutz; Infrastruktur |  |  |
-| 3112009010 | Unterhalt Infrastruktur Pflanzenschutz | 100 |
-| Pflanzenschutz; Betrieb |  |  |
-| 3112009020 | Betriebsausgaben Pflanzenschutz | 100 |
-| Pflanzenschutz; Übrige Sachausgaben; Anteil |  |  |
-| – Diverse Konti | Anteil | 10 |
 | Pflanzenschutz; Bekämpfungsmassnahmen |  |  |
-| 3632001300 | Bekämpfungsmassnahmen | 25 |
+| SK 3632080860<br>SK 3643080860; exkl. IA 6200291 und 6200295 | Bekämpfungsmassnahmen | 25 |
+| Pflanzenschutz; Dienstleistungen Dritter |  |  |
+| SK 3643080860; IA 6200291 | Kontrollen Pflanzengesundheit und Zertifizierung | 100 |
+| Pflanzenschutz; Sach- und Betriebsausgaben Eidgenössischer Pflanzenschutzdienst |  |  |
+| Diverse SK; IA 6200415<br>SK 3119600010 – 3119600050;<br>KST 3115 | Sach- und Betriebsausgaben Eidgenössischer Pflanzenschutzdienst | 100 |
 | Absatzförderung |  |  |
 | Absatzförderung; Massnahmen |  |  |
-| 3632003000 | Qualitäts- und Absatzförderung | 25 |
+| SK 3633180850<br>SK 3643080850 | Qualitäts- und Absatzförderung | 25 |
 | Obstverwertung |  |  |
 | Obstverwertung; Massnahmen |  |  |
-| 3632005510 | Qualitätssicherung | 6 |
-| 3632005530 | Verwertung von Früchten | 6 |
+| SK 3643080870; IA 6200073 | Qualitätssicherungsdienst | 6 |
+| SK 3643080870; IA 6200076, 6200078, 6200079, 6200150, 6200170, 6200230; 6200284 bis 6200288 | Verwertung von Früchten | 6 |
 
 Tabelle 3: Einnahmen, Beteiligung nach effektiver Berechnung
 
@@ -265,7 +261,7 @@ Die in der folgenden Tabelle aufgeführten Massnahmen werden durch Liechtenstein
 
 | Liechtensteinische Budgetrubrik | Massnahme |
 |---|---|
-| Produktgebundene Zulagen**[^4]** |  |
+| Produktgebundene Zulagen[^4] |  |
 | Zulage für Verkehrsmilch |  |
 | 805.366.00.01 | Zulage für Verkehrsmilch |
 | Zulage für Getreide |  |
@@ -273,9 +269,7 @@ Die in der folgenden Tabelle aufgeführten Massnahmen werden durch Liechtenstein
 
 # 3. Verwaltungskostenpauschale
 
-Die von Liechtenstein im Zusammenhang mit der Umsetzung dieser Vereinbarung zu entrichtende jährliche Verwaltungskostenpauschale beträgt ab dem Kalenderjahr 2020 CHF 40 000.–.
-
-Die nächste Überprüfung der Verwaltungskostenpauschale durch die zuständigen schweizerischen und liechtensteinischen Behörden wird für das Kalenderjahr 2022 erfolgen.
+Die von Liechtenstein im Zusammenhang mit der Umsetzung dieser Vereinbarung gemäss Art. 13 Abs. 1 zu entrichtende jährliche Verwaltungskostenpauschale wurde gemäss Art. 13 Abs. 2 ab dem Kalenderjahr 2022 auf CHF 40 000.– festgelegt.
 
 Anhang 2
 
