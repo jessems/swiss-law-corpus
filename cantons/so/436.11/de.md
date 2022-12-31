@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "436.11"
 title: "Verordnung über den Schutz der historischen Kulturdenkmäler"
 lang: "de"
-version: "2005-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/436.11/versions/3609/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/436.11/versions/5282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16156"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Schutz der historischen Kulturdenkmäler
 
 (Kulturdenkmäler-Verordnung)
 
-Vom 19.12.1995 (Stand 01.08.2005)
+Vom 19.12.1995 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -236,7 +236,7 @@ beschliesst:
 
 ###### § 32
 
-<sup>1</sup> Schutzverfügungen des Gemeinderates gemäss §§ 7 Absatz 1 litera b und 11 Absatz 1 können innert 10 Tagen seit Zustellung beim Regierungsrat angefochten werden.[^7]
+<sup>1</sup> Schutzverfügungen des Gemeinderates gemäss §§ 7 Absatz 1 litera b und 11 Absatz 1 können innert 10 Tagen seit Zustellung beim Regierungsrat angefochten werden.\*
 
 <sup>2</sup> Gegen Beschlüsse des Regierungsrates, die Schutzverfügungen betreffen, kann binnen 10 Tagen Beschwerde beim Verwaltungsgericht eingereicht werden.
 
@@ -302,7 +302,7 @@ beschliesst:
 
 ###### § 39 Widerhandlungen
 
-<sup>1</sup> Bei Widerhandlungen gegen diese Verordnung oder die gestützt darauf erlassenen Massnahmen gelten die Vollstreckungs- und Strafbestimmungen gemäss §§ 149–153 Planungs- und Baugesetz vom 3. Dezember 1978[^8].
+<sup>1</sup> Bei Widerhandlungen gegen diese Verordnung oder die gestützt darauf erlassenen Massnahmen gelten die Vollstreckungs- und Strafbestimmungen gemäss §§ 149–153 Planungs- und Baugesetz vom 3. Dezember 1978[^7].
 
 # 8. Schlussbestimmungen
 
@@ -310,13 +310,13 @@ beschliesst:
 
 <sup>1</sup> Alle mit dieser Verordnung im Widerspruch stehenden Erlasse werden aufgehoben, insbesondere
 
-- a) die Verordnung über Bauliche Beaufsichtigung der schutzwürdigen Burgen und Ruinen vom 13. Juni 1939[^9];
-- b) die Verordnung über Schutz und Erhaltung von Altertümern und historischen Kunstdenkmälern – Versetzung von schutzwürdigen Kantonsgrenzsteinen vom 13. Januar 1942[^10];
-- c) die Verordnung über die Subventionierung von Restaurierungsarbeiten an alten Bauwerken von künstlichem Wert vom 11. November 1955[^11];
-- d) das Reglement über die Obliegenheiten des kantonalen Denkmalpflegers vom 16. Juli 1957[^12];
-- e) die Verordnung über den Schutz der historischen Kulturdenkmäler vom 18. April 1962[^13];
-- f) die Verordnung über den Aufgabenbereich des Ausschusses für Archäologie vom 21. Mai 1968[^14] ;
-- g) das Pflichtenheft des Kantonsarchäologen vom 21. Mai 1968[^15].
+- a) die Verordnung über Bauliche Beaufsichtigung der schutzwürdigen Burgen und Ruinen vom 13. Juni 1939[^8];
+- b) die Verordnung über Schutz und Erhaltung von Altertümern und historischen Kunstdenkmälern – Versetzung von schutzwürdigen Kantonsgrenzsteinen vom 13. Januar 1942[^9];
+- c) die Verordnung über die Subventionierung von Restaurierungsarbeiten an alten Bauwerken von künstlichem Wert vom 11. November 1955[^10];
+- d) das Reglement über die Obliegenheiten des kantonalen Denkmalpflegers vom 16. Juli 1957[^11];
+- e) die Verordnung über den Schutz der historischen Kulturdenkmäler vom 18. April 1962[^12];
+- f) die Verordnung über den Aufgabenbereich des Ausschusses für Archäologie vom 21. Mai 1968[^13] ;
+- g) das Pflichtenheft des Kantonsarchäologen vom 21. Mai 1968[^14].
 
 ###### § 41 Übergangsbestimmungen
 
@@ -337,12 +337,14 @@ GS 93, 776
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 19.12.1995 | 01.05.1996 | Erlass | Erstfassung | GS 93, 776 |
+| 13.09.2022 | 01.01.2023 | § 32 Abs. 1 | geändert | GS 2022, 34 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.1995 | 01.05.1996 | Erstfassung | GS 93, 776 |
+| § 32 Abs. 1 | 13.09.2022 | 01.01.2023 | geändert | GS 2022, 34 |
 
 [^1]: SR 210.
 [^2]: BGS 211.1.
@@ -350,12 +352,11 @@ GS 93, 776
 [^4]: BGS 711.1.
 [^5]: Departementsbezeichnung im ganzen Erlass Fassung vom 12. Juli 2005.
 [^6]: BGS 211.1.
-[^7]: § 199 Gemeindegesetz vom 16. Februar 1992; BGS 131.1.
-[^8]: BGS 711.1.
-[^9]: GS 74, 543 (BGS 436.31).
-[^10]: GS 75, 405 (BGS 436.35).
-[^11]: GS 80, 64 (BGS 436.381).
-[^12]: GS 80, 165 (BGS 436.51).
-[^13]: GS 82, 256 (BGS 436.11).
-[^14]: GS 84, 159 (BGS 436.61).
-[^15]: GS 84, 160 (BGS 436.62).
+[^7]: BGS 711.1.
+[^8]: GS 74, 543 (BGS 436.31).
+[^9]: GS 75, 405 (BGS 436.35).
+[^10]: GS 80, 64 (BGS 436.381).
+[^11]: GS 80, 165 (BGS 436.51).
+[^12]: GS 82, 256 (BGS 436.11).
+[^13]: GS 84, 159 (BGS 436.61).
+[^14]: GS 84, 160 (BGS 436.62).
