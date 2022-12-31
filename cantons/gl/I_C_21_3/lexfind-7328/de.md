@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211689/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. Januar 2022)
+Vom 12. August 2014 (Stand 1. Januar 2023)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) und Artikel 14
@@ -23,19 +23,21 @@ Art. 1
 
 Gegenstand
 
-Diese Verordnung regelt den Betrieb und die Nutzung einer kantonalen Datenplattform.
 1
 
+Diese Verordnung regelt den Betrieb und die Nutzung einer kantonalen Datenplattform.
 Art. 2
 
 Zuständigkeit
 
-Die Abteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
 1
 
+Die Abteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
 Art. 3
 
 Datenlieferung an Datenplattform
+
+1
 
 Die Einwohnerkontrollen der Gemeinden übermitteln von jeder in ihrem
 Einwohnerregister verzeichneten Personen die Personendaten (Identifikatoren und Merkmale) gemäss Artikel 6 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
@@ -47,16 +49,15 @@ fortlaufend und unmittelbar der Datenplattform zu übermitteln.
 Die in elektronischer Form zu liefernden Personendaten haben die gleichen
 technischen Qualitätsanforderungen aufzuweisen, wie sie die eidgenössische Registerharmonisierungsgesetzgebung für die Lieferung der in Artikel 6
 RHG aufgeführten Personendaten an das Bundesamt für Statistik vorschreibt.
-1
-
 Art. 4
 
 Datenhoheit
 
+1
+
 Die Hoheit über die der Datenplattform gelieferten Daten bleibt bei den
 Gemeinden. Nur sie sind berechtigt, Daten zu ändern und Dritten über die in
 die Datenplattform aufgenommenen Personendaten Auskunft zu erteilen.
-1
 
 1)
 2)
@@ -72,6 +73,8 @@ I C/21/3
 Art. 5
 
 Zugriff auf Datenplattform
+
+1
 
 Die zugriffsberechtigten Verwaltungsstellen, der Gegenstand und die Modalitäten der Zugriffsberechtigung auf die Datenplattform werden im Anhang
 bezeichnet.
@@ -89,27 +92,27 @@ c.
 Export: Berechtigung für den elektronischen Datenexport;
 d.
 Automatisiert: Berechtigung zum automatischen Bezug von Personendaten via Schnittstelle mit Fachapplikationen.
-1
-
 Art. 6
 
 Wegzug; Todesfall
 
-Nach Ablauf von 3 Jahren seit dem Wegzug aus dem Kanton oder dem Todestag sind keine Zugriffe auf die Personendaten der Weggezogenen oder
-Verstorbenen mehr zu gewähren.
 1
 
+Nach Ablauf von 3 Jahren seit dem Wegzug aus dem Kanton oder dem Todestag sind keine Zugriffe auf die Personendaten der Weggezogenen oder
+Verstorbenen mehr zu gewähren.
 Art. 7
 
 Kontrolle
 
+1
+
 Datenzugriffe werden protokolliert.
 Die Abteilung Informatik kontrolliert stichprobenweise die erfolgten Zugriffe
 auf die Einhaltung dieser Verordnung.
-1
 2
 
 Art. 8
+1
 
 Verantwortung
 
@@ -118,7 +121,6 @@ nach Massgabe von Artikel 5 Absatz 2 bestimmten Zugriffsberechtigungen
 verfügbar sind.
 2
 Die Leitung der zum Datenbezug berechtigten Verwaltungsstelle überwacht die korrekte Handhabung der gewährten Zugriffsrechte.
-1
 
 2
 
@@ -185,6 +187,26 @@ Inhalt geändert
 
 SBE 2021 32
 
+29.11.2022
+
+01.01.2023
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2022 55
+
+20.12.2022
+
+01.01.2023
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2022 67
+
 3
 
 I C/21/3
@@ -249,6 +271,26 @@ Anhang Anhang 1
 Inhalt geändert
 
 SBE 2021 32
+
+Anhang Anhang 1
+
+29.11.2022
+
+01.01.2023
+
+Inhalt geändert
+
+SBE 2022 55
+
+Anhang Anhang 1
+
+20.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+SBE 2022 67
 
 4
 
@@ -356,12 +398,15 @@ Automatisiert
 
 x
 
+x
+
 Export
 
 x
 
 x
 
+x
 x
 x
 x
@@ -380,9 +425,11 @@ AuslandschweizerStimmregister
 
 x
 x
+x
 
 Personendaten 8
 
+x
 x
 x
 
@@ -392,11 +439,13 @@ Personendaten 4
 
 x
 x
+x
 
 Personendaten 6
 
 Personendaten 3
 
+x
 x
 x
 x
@@ -408,6 +457,7 @@ Personendaten 2
 Verwaltungsstellen
 Zivil- und Strafgericht
 Verwaltungsgericht
+Schlichtungsbehörde
 Staatskanzlei
 Finanzen und Gesundheit
 Hauptabteilung Gesundheit
@@ -422,13 +472,15 @@ Abteilung Landesbibliothek
 Bildung und Kultur
 Sonderpädagogik
 Bildung und Kultur
-Beratung für
-Fremdsprachige/Integration
+Fachstelle Gesellschaft
 Bildung und Kultur
 Hauptabteilung Höheres
 Schulwesen und Berufsbildung
 Bildung und Kultur
 Stipendienwesen
+Bau und Umwelt
+Hauptabteilung Mobilität und
+Tiefbau
 Bau und Umwelt
 Abteilung Tiefbau
 Bau und Umwelt
@@ -447,8 +499,6 @@ Amtsstelle Arbeit
 Volkswirtschaft und Inneres
 Abteilung Arbeitsvermittlung
 (RAV)
-Volkswirtschaft und Inneres
-Arbeitslosenkasse
 
 Personendaten 1
 
@@ -493,52 +543,6 @@ x
 x
 
 x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
 
 x
 
@@ -578,7 +582,51 @@ x
 x
 
 x
+x
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 x
 
 x
@@ -617,159 +665,113 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
 Automatisiert
 
 x
 
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+Export
 
 x
 
 Historie
 
-Export
+x
 
 Einfach-Abfrage
 
 x
 
-x
-x
-
 AuslandschweizerStimmregister
 
+x
+
 Personendaten 8
-
-Personendaten 7
-
-Personendaten 6
-
-x
-
-Personendaten 5
-
-x
 
 Personendaten 4
 
 x
 
+Personendaten 7
+
 Personendaten 3
 
+x
+
+Personendaten 6
+
 Personendaten 2
+
+x
+
+Personendaten 5
 
 Personendaten 1
 
 Verwaltungsstellen
+Volkswirtschaft und Inneres
+Arbeitslosenkasse
+Volkswirtschaft und Inneres
+Behindertenfragen
+Volkswirtschaft und Inneres
+Fachstelle Asylwesen
+Volkswirtschaft und Inneres
+Pflege und Betreuung
 Volkswirtschaft und Inneres
 Abteilung Kindes- und
 Erwachsenenschutz
@@ -809,6 +811,111 @@ Gemeinde Glarus Nord
 Einwohnerkontrolle
 Gemeinde Glarus Süd
 Einwohnerkontrolle
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
