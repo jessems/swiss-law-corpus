@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2018-08-29"
-source: "https://www.lexfind.ch/tolv/218335/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionne
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 2 septembre 2020
+Dernières modifications au 1er janvier 2023
 
 Règlement d'application de la loi
 sur la formation professionnelle
@@ -209,13 +209,13 @@ Art. 15
 Mesures particulières
 1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation
 professionnelle de 3 ou 4 ans (ci-après : formation avec certificat) en concertation avec l’école professionnelle,
-les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours
-interentreprises.
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
+les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours
+interentreprises.
 2 L’office peut soumettre une personne en formation avec certificat à un examen intermédiaire, soit de sa propre
-
 initiative, soit à la demande de l’école professionnelle, du prestataire de la formation, des représentants légaux
 de la personne en formation ou du commissaire ou de la commissaire de formation lorsque :
 a) il y a doute sur les aptitudes professionnelles de la personne en formation, notamment si ses résultats sont
@@ -237,7 +237,7 @@ Art. 16(6) Procédure de reconnaissance et surveillance
 reconnaissance des filières de formation et des études postdiplômes des écoles supérieures, du 11 mars 2005,
 l'office préavise les demandes de reconnaissance des filières de formation professionnelle supérieure.
 2 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur
-demande de reconnaissance au Secrétariat d’Etat à la formation, à la recherche et à l’innovation(7) (ci-après :
+demande de reconnaissance au Secrétariat d’Etat à la formation, à la recherche et à l’innovation (7) (ci-après :
 secrétariat d’Etat(7)).
 3 L'office exerce la surveillance des écoles supérieures lorsqu'elles offrent des filières de formation reconnues
 par le secrétariat d’Etat(7).
@@ -274,10 +274,10 @@ est membre de droit de la commission d’examen.
 Art. 18(6) Recours
 1 Peuvent faire l'objet d'un recours auprès de l'office dans un délai de 30 jours à compter de la notification de la
 décision :
-a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
+a) les décisions prises par la commission d'examen prévue à l'article 17, alinéa 2, du présent règlement;
 b) les décisions prises par un établissement privé d'enseignement supérieur (ES) reconnu par le secrétariat
 d’Etat(7) et ayant un mandat du canton au sens de l'article 61, alinéa 1, lettre a, de la loi fédérale sur la
 formation professionnelle, du 13 décembre 2002.
@@ -735,66 +735,57 @@ Chapitre II
 
 Fondation en faveur de la formation professionnelle et continue
 
-Section 1
+Section 1(18)
 
-Assujettissement et modalités de la perception
+Financement de la Fondation en faveur de la formation professionnelle et
+continue
 
 (1)
 
-Art. 55(1) Détermination de l'effectif des salariés
-1 Avant le 31 août, les caisses d'allocations familiales communiquent l'effectif des salariés déterminant le
-montant de la cotisation à l'administration de la fondation en faveur de la formation professionnelle et continue
-(ci-après : la fondation) au moyen d'une formule ad hoc.
+Art. 55(18) Perception des cotisations et transfert à la Fondation en faveur de la formation
+professionnelle et continue
+1 Sur proposition du conseil de la Fondation en faveur de la formation professionnelle et continue (ci-après : la
+fondation), le Conseil d'Etat fixe chaque année en octobre dans un arrêté :
 Source SILGENEVE PUBLIC, 11
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-2 Les employeurs et employeuses tenus au versement de la cotisation sont déterminés par l'article 23 de la loi
+a) les taux de cotisation prévus à l'article 63, alinéas 2, 3 et 4, lettre a, de la loi;
+b) le taux relatif aux frais de gestion des caisses d'allocations familiales chargées de la perception des
+cotisations au sens des articles 63, alinéa 4, lettre b, et 64 de la loi (ci-après : caisses), après consultation
+de celles-ci.
+2 Les conditions sont perçues, en principe, selon les mêmes modalités et dans les mêmes intervalles que les
+cotisations dues à l'assurance-vieillesse et survivants fédérale. Pour le prélèvement des cotisations, les caisses
+peuvent appliquer les mêmes échéances que celles prévues par la loi sur les allocations familiales, du 1 er mars
+1996, et son règlement d'exécution, du 19 novembre 2008.
+3 Pour fixer les acomptes de cotisation, les caisses se réfèrent aux masses salariales connues ou estimées au
+sens de l'article 63, alinéa 2, de la loi, en fonction des catégories déterminant le taux en pour mille de la
+cotisation selon l'article 63, alinéa 3, de la loi.
+4 Les montants perçus, déduction faite des frais de gestion, sont transférés à la fondation, en principe dans le
+mois qui suit l’encaissement.
+Art. 56(18) Détermination du taux moyen
+Le calcul du taux moyen au sens de l'article 63, alinéa 3, de la loi est calculé par la fondation sur la base des
+données fournies par les caisses.
+Art. 57(18) Organes chargés de la perception
+Les organes chargés de la perception sont les caisses d’allocations familiales privées ou publiques au sens
+des articles 14 et 18, alinéas 1 et 2, de la loi sur les allocations familiales, du 1 er mars 1996.
+Art. 58(18)
+Art. 59(18) Rapport annuel de gestion des caisses et attestation de conformité
+1 Chaque caisse adresse à la fondation un rapport annuel de gestion portant sur le montant des cotisations
+perçues et le montant des cotisations impayées.
+2 Elle joint à ce rapport une attestation de conformité établie par un organe de révision indépendant.
+Art. 60(18) Collaboration
+La fondation et les caisses collaborent à l’application des dispositions légales et réglementaires applicables,
+ainsi qu’à l’élaboration du budget prévisionnel de la fondation; elles peuvent constituer un organe de liaison.
 
-sur les allocations familiales, du 1er mars 1996.
-Art. 56
-Détermination de la masse salariale générale
-1 Le montant de la masse salariale générale, au sens de l'article 61, alinéas 2 et 3, de la loi, est communiqué
-par l'office cantonal de la statistique (enquête annuelle).
-2 Il est tenu compte des salaires versés au cours de l'année civile précédant celle de la fixation de la cotisation.
-3 Le salaire pris en considération correspond au salaire déterminant défini à l'article 5 de la loi fédérale sur
-l'assurance-vieillesse et survivants, du 20 décembre 1946.
-Art. 57
-Organes chargés de la perception
-Les organes chargés de la perception au sens de l'article 64 de la loi sont :
-a) les caisses d'allocations familiales privées, au sens de la loi sur les allocations familiales, du 1 er mars 1996,
-auprès des employeurs ou employeuses qui leur sont affiliés;
-b) le service cantonal d'allocations familiales auprès :
-– des employeurs ou employeuses qui lui sont affiliés,
-– des employeurs ou employeuses affiliés à la caisse d'allocations familiales des administrations et
-institutions cantonales, instituée par l'article 18, alinéa 2, de la loi sur les allocations familiales, du
-1er mars 1996.
-Art. 58
+Section 2(18)
 
-Modalités de perception et transfert à la direction
-de la fondation(1)
-1 Les organes chargés de la perception prélèvent la cotisation avant le 31 décembre de l'année pour laquelle
-elle est due.
-2 Ils transfèrent les montants prélevés dans leur intégralité à l'administration de la fondation(1), en principe dans
-le mois qui suit.
-Art. 59
-Contrôle des organes chargés de la perception
-Les institutions habilitées à contrôler les comptes des caisses d'allocations familiales procèdent également,
-chaque année, au contrôle des comptes des organes chargés de la perception au sens de l'article 57 du présent
-règlement.
-Art. 60
-Collaboration et organes chargés de la perception
-La direction de la fondation(1) et les organes chargés de la perception collaborent à l'application du présent titre;
-à cet effet, ils peuvent constituer un organe de liaison.
+Constitution et fonctionnement de l'organe exécutif de la fondation
 
-Section 2
-
-Direction de la fondation(1)
-
-Art. 61
-Conseil de la fondation(1)
-La fondation(1) est dirigée par un organe tripartite, formé de représentants de l'Etat, des associations
-professionnelles d'employeurs et d’employeuses ainsi que de travailleurs et de travailleuses. Il est dénommé
-conseil de la fondation(1) en faveur de la formation professionnelle et continue (ci-après : conseil).
+Art. 61(18) Composition et obligations des membres
+La fondation est dirigée par un organe tripartite, formé de personnes représentant l'Etat, les associations
+professionnelles d'employeuses et d’employeurs ainsi que les associations professionnelles de travailleuses et
+de travailleurs, au sens de l'article 69, alinéa 1, de la loi. Il est dénommé conseil de la Fondation en faveur de
+la formation professionnelle et continue (ci-après : conseil).
 Art. 62
 Attributions du conseil
 1 Le conseil est responsable de la gestion générale de la fondation(1).
@@ -803,50 +794,53 @@ a) de statuer, conformément à l'article 60 de la loi, sur les demandes de part
 par les associations professionnelles, l'Etat, les collectivités publiques qui en dépendent et les
 établissements de droit public ainsi que par les entreprises privées au sens de l'article 60, alinéa 2, lettre
 d, de la loi;
-b) d'établir le budget général de la fondation(1);
-c) de proposer au Conseil d'Etat le montant global de la cotisation à percevoir auprès des assujettis ainsi que
-la subvention, calculée conformément à l'article 61 de la loi;
-d) de proposer au Conseil d'Etat des priorités si les demandes de participation financière conduisent à un
-dépassement du plafond de 5‰;
-e) de superviser la comptabilité générale de la fondation(1);
-f) de s'assurer, avec les services compétents de l'administration de l'affectation correcte des sommes
-allouées;
-g) de remettre, à la fin de chaque exercice, son rapport de gestion au Conseil d'Etat et au conseil
-interprofessionnel pour la formation.
+b) d'établir le budget général de la fondation;
+c) de proposer au Conseil d'Etat le taux de cotisation pour chaque catégorie visée à l'article 63, alinéa 3, de
+la loi;
+d) de superviser la comptabilité générale de la fondation et d’approuver les comptes;
+e) de s'assurer avec l'administration de la fondation de l'affectation correcte des sommes allouées;
+f) d'établir chaque année un rapport de gestion conformément à l'article 70, alinéa 3, de la loi.(18)
+Art. 63(18) Composition du conseil
+1 Au sens de l’article 69 de la loi, le conseil est composé de 2 membres et de 1 membre suppléant par
+groupement, soit :
+a) 2 personnes représentant l'Etat, à savoir :
+– la directrice générale ou le directeur général de l'office,
+– 1 personne représentant le département;
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-Art. 63
-Composition du conseil
-1 Le conseil est composé de 6 membres et d'autant de suppléants et suppléantes, désignés par le Conseil
-d'Etat, soit :
-a) 2 personnes représentant l'Etat, à savoir :
-– le directeur général ou la directrice générale de l'office,
-– 1 personne représentant le département(3);
-b) 2 personnes représentant les associations d'employeurs et d’employeuses proposées par le conseil
-interprofessionnel pour la formation et nommées pour 5 ans;(10)
-c) 2 personnes représentant les associations de travailleurs et de travailleuses proposées par le conseil
-interprofessionnel pour la formation et nommées pour 5 ans.(10)
-2 Le conseil désigne pour un an son président ou sa présidente et son vice-président ou sa vice-présidente
-choisis successivement parmi les représentants des employeurs ou employeuses, des travailleurs ou
-travailleuses et de l'Etat.
-3 Les membres sont tenus au secret de fonction.(2)
+b) 2 personnes représentant les associations professionnelles d’employeuses et d'employeurs proposées par
+leur association faîtière désignée;
+c) 2 personnes représentant les associations professionnelles de travailleuses et de travailleurs proposées
+par leur association faîtière désignée.
+2 Le conseil désigne pour 1 an sa présidente ou son président et sa vice-présidente ou son vice-président
+choisis successivement parmi les personnes représentant les employeuses ou employeurs et les personnes
+représentant les travailleuses ou travailleurs.
+3 Le conseil peut prévoir la création d’un bureau composé d’une représentante ou d’un représentant par
+groupement chargé de gérer les affaires courantes en lien avec la direction. Dans ce cas, le bureau est reconduit
+à chaque changement de présidence.
 Art. 64
 Séances du conseil
 1 Le conseil se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre. Quatre de ses
 membres peuvent en demander la convocation.(14)
 2 Les votes s’expriment au sein des 3 groupements représentés.
-3 Les décisions sont prises à la majorité des voix exprimées. En cas d’égalité, la voix du président départage. (14)
+3 Les décisions du conseil au sens de l'article 70, alinéa 2, de la loi concernant les requêtes présentées
+conformément à la section 3 du chapitre II du titre IX du présent règlement sont prises à l'unanimité, sous
+réserve des éventuelles abstentions. Demeure réservé l'article 69, alinéa 3, de la loi. (18)
 Art. 65
 Commission et experts
 1 Le conseil peut constituer parmi ses membres et leurs suppléants ou suppléantes autant de commissions qu’il
 est nécessaire.
 2 Le conseil peut faire appel à des experts.
 Art. 66(15)
-Art. 67(9) Organe de contrôle de la comptabilité de la fondation
-Sous réserve de la compétence du service d'audit interne de l'Etat de Genève, le contrôle de la comptabilité de
-la fondation est soumis à une société fiduciaire agréée par la Chambre des experts comptables, conformément
-à l’article 12 des statuts de la fondation.
+Art. 67(18) Contrôle et révision de la comptabilité de la fondation
+1 Le conseil désigne, chaque année, un organe externe de révision remplissant les mêmes conditions
+d’indépendance que celles imposées par l’article 728 du code des obligations aux organes effectuant un
+contrôle ordinaire.
+2 L’étendue du contrôle et du rapport de révision est équivalente à celle du contrôle ordinaire pour les sociétés
+anonymes, au sens des articles 728a, 728b et 730a du code des obligations, applicables par analogie à titre de
+droit cantonal supplétif.
+3 Le conseil peut demander que le contrôle porte, de manière supplémentaire, sur certains points précis.
 
 Section 3
 
@@ -876,11 +870,12 @@ Art. 69
 Formulation des requêtes
 1 La demande de participations financières formulée en vertu de l'article 60, alinéas 1 et 2, de la loi doit être
 adressée au conseil au moyen de la formule officielle établie à cet effet.
-2 Elle doit indiquer notamment :
-a) les nom et adresse du requérant;
 Source SILGENEVE PUBLIC, 13
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
+2 Elle doit indiquer notamment :
+
+a) les nom et adresse du requérant;
 b) l'identité de la ou des personnes responsables des actions proposées;
 c) la nature des actions prévues, telles qu'elles sont notamment définies à l'article 60, alinéa 4, de la loi;
 d) le contenu des programmes, la durée, l'époque et la périodicité des interventions ou des cours;
@@ -900,12 +895,12 @@ Art. 71
 Relation avec d'autres services de l'Etat
 Le conseil peut s’adresser à d’autres services de l’Etat en vue d’obtenir les renseignements et documents utiles
 à l’instruction d’un dossier.
-Art. 72
-Versement de la contribution
-1 La contribution de la fondation(1), calculée sur la base de forfaits, est versée au requérant conformément à
-l'article 75, lettre c, du présent règlement, durant la période de l’action de formation concernée.
-2 Après la clôture des comptes de l’action de formation, les montants excédentaires sont, dans la règle, déduits
-de la prochaine contribution ou, si cela n’est pas possible, remboursés.
+Art. 72(18) Versement de la contribution
+1 La contribution de la fondation, calculée sur la base de coûts réels, est versée à la requérante ou au requérant
+conformément à l'article 75, lettre c, du présent règlement durant la période de l’action de formation concernée.
+2 Après la clôture des comptes de l’action de formation, les montants excédentaires sont remboursés par la
+requérante ou le requérant à la fondation. Les montants déficitaires peuvent faire l'objet d'une nouvelle
+demande de la requérante ou du requérant auprès de la fondation.
 Art. 73
 Retrait de la contribution
 1 La contribution de la fondation(1) est annulée et remboursée si :
@@ -918,46 +913,33 @@ Section 4
 
 Administration de la fondation(1)
 
-Art. 74
-Organe administratif
-1 L’administration de la fondation(1) est assurée par un administrateur ou une administratrice, secondé par le
-personnel nécessaire.
-2 L’administrateur ou l’administratrice est subordonné fonctionnellement au conseil. Il ou elle dépend
-administrativement de l’office.
+Art. 74(18) Organe administratif
+1 L’administration de la fondation est assurée par une directrice ou un directeur, secondé par le personnel
+nécessaire.
+2 La directrice ou le directeur est subordonné fonctionnellement au conseil.
 Art. 75
-Attributions
-L'administrateur ou l’administratrice a pour attributions :
-a) de recevoir les demandes de participations financières et de les transmettre à l'office pour un premier
-examen;
-b) de préparer les dossiers et de les communiquer au conseil, accompagnés des observations de l’office;
+Attributions de la directrice ou du directeur(18)
+La directrice ou le directeur a pour attributions :(18)
+a) de recevoir les demandes de participations financières;(18)
+b) de préparer les dossiers et de les communiquer au conseil;(18)
 c) d'exécuter les ordres de paiements décidés par le conseil;
-d) d'obtenir des caisses d'allocations familiales l'effectif des salariés ou salariées, conformément à l'article 55
-du présent règlement;
-e) de soumettre au conseil le budget annuel ainsi que la cotisation et la subvention à proposer au Conseil
-d'Etat;
-f) de comptabiliser les cotisations prélevées par les organes chargés de la perception et de leur rembourser
-les frais facturés conformément à l'article 67, alinéa 2, de la loi, après les avoir soumis pour approbation
-au conseil;
+d) de collaborer avec les caisses afin de s'assurer de la mise en œuvre des articles 55 à 60 du présent
+règlement;(18)
+e) de soumettre au conseil le budget annuel;(18)
+f) de comptabiliser les cotisations prélevées par les organes chargés de la perception et de vérifier la
+déduction des frais de gestion de la perception de la cotisation conformément à l'article 67, alinéa 2, de la
+loi;(18)
 g) de tenir la comptabilité générale de la fondation(1);
 h) d'élaborer, chaque année, le rapport de gestion de la fondation(1).
-Art. 76
-
-Couverture des frais résultant de l'administration
-de la fondation(1)
-Les frais administratifs résultant de l’administration de la fondation (1) sont inclus dans la subvention de l’Etat
-prévue à l’article 61, alinéa 3, de la loi.
+Art. 76(18) Couverture des frais résultant de l'administration de la fondation (1)
+Les frais de l'administration de la fondation viennent en déduction des cotisations versées à celle-ci.
+Art. 77(18) Relation avec les requérantes et requérants
 Source SILGENEVE PUBLIC, 14
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-
-Art. 77
-Relation avec les requérants
-L’administrateur ou l’administratrice assure la liaison avec les requérants. Il ou elle les conseille en vue de la
-préparation de leur requête.
-Art. 78
-Subvention
-Les frais administratifs résultant de l’administration de la fondation (1) sont inclus dans la subvention de l’Etat
-prévue à l’article 61, alinéa 3, de la loi.
+L’administration de la fondation assure la liaison avec les requérantes et requérants. Elle les conseille en vue
+de la préparation de leur requête.
+Art. 78(18)
 
 Titre X
 
@@ -1020,14 +1002,14 @@ interprofessionnel.(10)
 a) de 2 personnes représentant le bureau du conseil interprofessionnel désignées parmi les personnes
 représentant les associations professionnelles d’employeurs et d’employeuses ainsi que les associations
 professionnelles de travailleurs et travailleuses;
-Source SILGENEVE PUBLIC, 15
-
-rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant l'office cantonal de l'emploi;
 d) de 2 personnes représentant les centres de formation des établissements publics;
 e) de 2 personnes représentant les centres de formation d'entreprises privées;
 f) de 2 personnes représentant les institutions publiques de formation continue;
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
 g) de 2 personnes représentant les institutions réputées d'utilité publique;
 h) de 2 personnes représentant les institutions privées de formation continue.
 Art. 86
@@ -1070,7 +1052,7 @@ représentant les associations professionnelles d'employeurs et d'employeuses ai
 professionnelles de travailleurs et de travailleuses;
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant la direction générale de l'enseignement secondaire II (16);
-d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse(8);
+d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse (8);
 e) d'une personne représentant la direction générale de l'office cantonal de l'emploi;
 f) d'une personne représentant la direction générale de l'Hospice général;
 g) d'une personne représentant la Fondation genevoise pour l'animation socioculturelle;
@@ -1083,14 +1065,13 @@ Art. 86D(6) Séance et secrétariat
 2 Le groupe EQIP peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
 3 La présidence du groupe EQIP est assurée, en alternance tous les 2 ans et demi, par les personnes
 représentant le bureau du conseil interprofessionnel.(10)
-Source SILGENEVE PUBLIC, 16
-
-rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
 4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe EQIP, qui peut faire
-
 appel également à d'autres experts.
 5 Les membres du groupe EQIP et des sous-groupes sont rémunérés selon les modalités prévues par le
 règlement sur les commissions officielles, du 10 mars 2010.
+Source SILGENEVE PUBLIC, 16
+
+rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
 
 Chapitre III
 
@@ -1146,16 +1127,15 @@ Commissions spécifiques à un champ professionnel ou à un métier
 2 Les personnes qui participent aux commissions spécifiques sont désignées, chaque année, par les
 associations professionnelles, après ratification des candidatures par les membres de la commission. Seul le
 président ou la présidente de la commission spécifique doit obligatoirement être membre de la commission.
-Source SILGENEVE PUBLIC, 17
-
-rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-3 Le
-
-département désigne ses représentants ou ses représentantes ainsi que les représentants ou les
+3 Le département désigne ses représentants ou ses représentantes ainsi que les représentants ou les
 représentantes des établissements de droit public au sein des commissions spécifiques.
 4 Les commissions spécifiques ont pour attribution de veiller au bon fonctionnement de l’ensemble des filières
 de formation relatives à un champ professionnel ou à un métier.
+Source SILGENEVE PUBLIC, 17
+
+rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
 5 Une commission spécifique est tenue de rendre compte, au moins une fois par année, de son activité à la
+
 commission. Elle peut constituer des groupes de travail composés d’experts ou d'expertes dont elle détermine
 le mandat.
 6 Les personnes participant aux séances des commissions spécifiques et des groupes de travail reçoivent une
@@ -1212,6 +1192,10 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39,
 jeunesse » par « office de l'enfance et de
 la jeunesse » : 86C/2d
 9. n.t. : 67
+10. n.t. : 17/2, 33/3, 63/1b, 63/1c, 79, 85/1,
+86/3, 86C/1, 86D/3
+11. n.t. : 28/1
+12. n.t. : 1/2a
 
 Date
 d'adoption
@@ -1252,42 +1236,46 @@ vigueur
 01.05.2013
 
 28.05.2014
+16.12.2015
 
 01.06.2014
+19.12.2015
+
+20.01.2016
+29.06.2016
+
+27.01.2016
+29.08.2016
 Source SILGENEVE PUBLIC, 18
 
 rsGE C 2 05.01: Règlement d'application de la loi sur la formation professionnelle (RFP)
-10. n.t. : 17/2, 33/3, 63/1b, 63/1c, 79, 85/1,
-86/3, 86C/1, 86D/3
-11. n.t. : 28/1
-12. n.t. : 1/2a
 13. n. : (d. : 7/1-3 >> 7/2-4) 7/1; n.t. : 7/2
 14. n.t. : 64/1, 64/3
 15. a. : 66
 16. n.t. : rectification selon 7C/1, B 2 05 (4/2,
 45/2, 86C/2c)
 17. n. : 11A
+18. n.t. : section 1 du chap. II du titre IX, 55,
+56, 57, 59, 60, section 2 du chap. II du
+titre IX, 61, 62/2, 63, 64/3, 67, 72, 74, 75
+(note), 75 phr. 1, 75/a, 75/b, 75/d, 75/e,
+75/f, 76, 77;
+a. : 58, 78
 
-16.12.2015
-
-19.12.2015
-
-20.01.2016
-29.06.2016
 06.12.2017
 16.05.2018
 22.08.2018
 04.09.2018
 
-27.01.2016
-29.08.2016
 01.01.2018
 01.06.2018
 29.08.2018
 04.09.2018
 
 26.08.2020
+14.12.2022
 
 02.09.2020
+01.01.2023
 
 Source SILGENEVE PUBLIC, 19
