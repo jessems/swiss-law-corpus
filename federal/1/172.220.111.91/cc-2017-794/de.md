@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/794"
 title: "Verordnung des VBS vom 30. November 2017 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH-VBS)"
 short: "PVFMH-VBS"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/794/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-794-20180101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/794/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-794-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS<br>über das Personal für die Friedensförderung, die Stärk
 
 (PVFMH-VBS)
 
-vom 30. November 2017 (Stand am 1. Januar 2018)
+vom 30. November 2017 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz <br>und Sport (VBS),
 
@@ -65,7 +65,7 @@ Die Kandidatinnen und Kandidaten werden im Rahmen:
 
 - a.
   der grundsätzlichen Eignungsabklärung geprüft, untersucht und beurteilt betreffend:
-  - 1. ihren Gesundheitszustand,
+  - 1.[^2] ihren Gesundheitszustand und ihren Impfstatus,
   - 2. ihre körperliche Leistungsfähigkeit: Ausdauer, Kraft, Schnelligkeit und koordinativen Fähigkeiten,
   - 3. ihre Intelligenz und ihre Persönlichkeit: allgemeine Intelligenz, Problemlösefähigkeit, Konzentrationsfähigkeit, Aufmerksamkeit, Flexibilität, Gewissenhaftigkeit, Selbstbewusstsein und persönliche Neigungen,
   - 4. ihre Psyche: psychische Gesundheit, Angstfreiheit, Selbstbewusstsein, Stressresistenz, emotionale Stabilität und Umgänglichkeit,
@@ -74,7 +74,7 @@ Die Kandidatinnen und Kandidaten werden im Rahmen:
   - 7. ihre Sprachkenntnisse;
 - b.
   der funktionsbezogenen Eignungsabklärung geprüft und beurteilt betreffend:
-  - 1. das Vorliegen von besonderen persönlichen Verhältnissen nach der Verordnung vom 22. November 2017[^2] über die Militärdienstpflicht (VMDP),
+  - 1. das Vorliegen von besonderen persönlichen Verhältnissen nach der Verordnung vom 22. November 2017[^3] über die Militärdienstpflicht (VMDP),
   - 2. ihre Eignung zur Ausübung bestimmter Mannschafts- oder Kaderfunktionen, soweit sich diese nicht aus dem allgemeinen Anforderungsprofil nach Buchstabe a ergeben.
 
 ###### Art. 4 Bestimmung der Anforderungsprofile
@@ -92,9 +92,7 @@ Das Kompetenzzentrum SWISSINT:
 
 <sup>3</sup> Für das fliegende und das springende Personal der Armee sowie für Spezialistinnen und Spezialisten der Luftwaffe wird die medizinische Eignungsabklärung im Fliegerärztlichen Institut durchgeführt und dauert höchstens einen Tag.
 
-###### Art. 6 Anrechenbarkeit
-
-Soweit die Ausbildungsdienstpflicht nicht erfüllt ist, werden alle für die Eignungsabklärung zugunsten des Friedensförderungsdienstes erforderlichen Tage gemäss der VMDP[^3] an die Ausbildungsdienstpflicht angerechnet.
+###### Art. 6[^4]
 
 # 3. Abschnitt: Ausbildung des Personals
 
@@ -109,13 +107,13 @@ Angehendes Personal für Einsätze in den Bereichen Friedensförderung, Stärkun
 
 <sup>2</sup> Die einsatzbezogene Ausbildung kann ganz oder teilweise ausserhalb des Kompetenzzentrums SWISSINT durchgeführt werden.
 
-###### Art. 8 Anrechenbarkeit
+###### Art. 8[^5]
 
-Soweit die Ausbildungsdienstpflicht noch nicht erfüllt ist, wird die einsatzbezogene Ausbildung nach Artikel 43 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^4] (MG) besoldet und an die Ausbildungsdienstpflicht angerechnet.
+###### Art. 9[^6] Ausbildungsdienste nach VMDP
 
-###### Art. 9 Ausbildungsdienste nach VMDP
+<sup>1</sup> Fällt ein Ausbildungsdienst gemäss VMDP[^7] ganz oder teilweise mit einem Einsatz zusammen, so ordnet das Kommando Operationen eine Dienstverschiebung aus militärischen Gründen an.
 
-Fällt ein Ausbildungsdienst gemäss VMDP[^5] zeitlich ganz oder teilweise mit einem Einsatz zusammen, so ordnet die zuständige Behörde eine Dienstverschiebung aus militärischen Gründen an.
+<sup>2</sup> In begründeten Ausnahmefällen kann das Kommando Operationen Ausbildungsdienste gemäss VMDP während der Dauer eines Einsatzes bewilligen.
 
 # 4. Abschnitt: Arbeitsverhältnis und Zuständigkeiten
 
@@ -125,19 +123,29 @@ Fällt ein Ausbildungsdienst gemäss VMDP[^5] zeitlich ganz oder teilweise mit e
 
 <sup>2</sup> Aus der absolvierten Ausbildung kann kein Recht auf eine Anstellung für einen Einsatz abgeleitet werden.
 
-<sup>3</sup> Während der Dauer des Arbeitsverhältnisses gilt das Personal als Zeitmilitär nach Artikel 47 Absatz 3 MG[^6]; davon ausgenommen sind Berufsmilitärs nach Artikel 47 Absatz 1 MG. Zeitmilitärs sind nicht der Verordnung des VBS vom 9. Dezember 2003[^7] über das militärische Personal unterstellt.
+<sup>3</sup> Während der Dauer des Arbeitsverhältnisses gilt das Personal als Zeitmilitär nach Artikel 47 Absatz 3 MG[^8]; davon ausgenommen sind Berufsmilitärs nach Artikel 47 Absatz 1 MG. Zeitmilitärs sind nicht der Verordnung des VBS vom 9. Dezember 2003[^9] über das militärische Personal unterstellt.
 
 ###### Art. 11 Befristung des Arbeitsvertrags
 
 <sup>1</sup> Der Arbeitsvertrag für die Ausbildung ist auf deren Dauer befristet.
 
-<sup>2</sup> Der Arbeitsvertrag für den konkreten Einsatz ist auf dessen Dauer befristet. Ist die Einsatzdauer unbestimmt, so wird der Arbeitsvertrag auf längstens ein Jahr befristet.
+<sup>2</sup> Der Arbeitsvertrag für den konkreten Einsatz ist auf dessen Dauer befristet. Ist die Einsatzdauer unbestimmt, so wird der Arbeitsvertrag in der Regel auf ein Jahr befristet.[^10]
 
-<sup>3</sup> Wird die Ausbildung oder der Einsatz teilweise als Militärdienst mit Anrechnung an die Ausbildungsdienstpflicht geleistet, so wird der Arbeitsvertrag für die übrige Dauer der Ausbildung oder des Einsatzes geschlossen.
+<sup>3</sup> …[^11]
 
-<sup>4</sup> Der Arbeitsvertrag für den Einsatz kann im gegenseitigen Einvernehmen einmal verlängert werden. In besonders begründeten Einzelfällen kann das Kommando Operationen der Gruppe Verteidigung eine weitere Verlängerung bewilligen.
+<sup>4</sup> Der Arbeitsvertrag für den Einsatz kann im gegenseitigen Einvernehmen verlängert werden. Nach zwei Einsatzverlängerungen braucht es für eine weitere Verlängerung die Bewilligung des Kommando Operationen der Gruppe Verteidigung.[^12]
 
 <sup>5</sup> Ein einzelner Arbeitsvertrag oder ohne Unterbruch aneinandergereihte Arbeitsverträge dürfen gesamthaft die Dauer von zehn Jahren nicht überschreiten.
+
+###### Art. 11a[^13] Arbeitsverträge für Spezialistinnen und Spezialisten
+
+<sup>1</sup> Für Spezialistinnen und Spezialisten können Arbeitsverträge mit Maximaldauer von 5 Jahren ausgestellt werden. Die Maximaldauer und die Kündigungsmöglichkeit sind im Arbeitsvertrag festzuhalten.
+
+<sup>2</sup> Die Arbeitsverträge regeln sowohl die einsatzbezogene Ausbildung als auch den Einsatz.
+
+<sup>3</sup> Zwischen den Einsätzen werden die Spezialistinnen und Spezialisten auf Grundlage des Arbeitsvertrages innerhalb der Gruppe Verteidigung eingesetzt. Die zuständige Stelle stellt die notwendigen Poolstellen bereit.
+
+<sup>4</sup> Der Arbeitsvertrag für den Einsatz kann im gegenseitigen Einvernehmen verlängert werden. Nach einer Einsatzverlängerung braucht es für eine weitere Verlängerung die Bewilligung des Kommando Operationen der Gruppe Verteidigung.
 
 ###### Art. 12 Militärischer Grad
 
@@ -153,18 +161,18 @@ Das Personal bekleidet im Rahmen der Ausbildung und des Einsatzes grundsätzlich
 
 Vorbehalten bleiben:
 
-- a. die Ernennung zum Fachoffizier nach Artikel 104 MG[^8];
-- b. die befristete Verleihung eines anderen Grades nach Artikel 75 Absatz 2 Buchstabe c VMDP[^9].
+- a. die Ernennung zum Fachoffizier nach Artikel 104 MG[^14];
+- b. die befristete Verleihung eines anderen Grades nach Artikel 75 Absatz 2 Buchstabe c VMDP[^15].
 
 ###### Art. 13 Zuständigkeiten hinsichtlich Arbeitgeberentscheide und Personalbetreuung
 
-<sup>1</sup> Für die Arbeitgeberentscheide sind die Stellen nach Artikel 2 der Bundespersonalverordnung vom 3. Juli 2001[^10] und den gestützt darauf erlassenen Regelungen zuständig.
+<sup>1</sup> Für die Arbeitgeberentscheide sind die Stellen nach Artikel 2 der Bundespersonalverordnung vom 3. Juli 2001[^16] und den gestützt darauf erlassenen Regelungen zuständig.
 
-<sup>2</sup> Für die Betreuung des Personals ist das Kommando Operationen der Gruppe Verteidigung nach Anhang 1 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^11] zuständig.
+<sup>2</sup> Für die Betreuung des Personals ist das Kommando Operationen der Gruppe Verteidigung nach Anhang 1 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^17] zuständig.
 
 ###### Art. 14 Qualifikation und Vorschlag
 
-Für die Qualifikation und den Vorschlag von Personal in der Ausbildung und im Einsatz sind die Artikel 73 und 74 VMDP[^12] sinngemäss anwendbar.
+Für die Qualifikation und den Vorschlag von Personal in der Ausbildung und im Einsatz sind die Artikel 73 und 74 VMDP[^18] sinngemäss anwendbar.
 
 ###### Art. 15 Melden des militärdienstpflichtigen Personals bei der Wehrpflichtersatzverwaltung
 
@@ -206,22 +214,28 @@ Das Personal hat für das Ein- und das Auspacken vor Beginn und am Ende des Eins
 
 ###### Art. 19 Aufhebung eines anderen Erlasses
 
-Die Verordnung des VBS vom 25. August 2009[^13] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe wird aufgehoben.
+Die Verordnung des VBS vom 25. August 2009[^19] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 [^1]: SR 172.220.111.9
-[^2]: SR 512.21
+[^2]: Fassung gemäss Ziff. I der V des VBS vom 5. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 795).
 [^3]: SR 512.21
-[^4]: SR 510.10
-[^5]: SR 512.21
-[^6]: SR 510.10
-[^7]: SR 172.220.111.310.2
+[^4]: Aufgehoben durch Ziff. I der V des VBS vom 5. Dez. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 795).
+[^5]: Aufgehoben durch Ziff. I der V des VBS vom 5. Dez. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 795).
+[^6]: Fassung gemäss Ziff. I der V des VBS vom 5. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 795).
+[^7]: SR 512.21
 [^8]: SR 510.10
-[^9]: SR 512.21
-[^10]: SR 172.220.111.3
-[^11]: SR 172.010.1
-[^12]: SR 512.21
-[^13]: [AS 2009 4773, 2010 6099 Ziff. I 3]
+[^9]: SR 172.220.111.310.2
+[^10]: Fassung gemäss Ziff. I der V des VBS vom 5. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 795).
+[^11]: Aufgehoben durch Ziff. I der V des VBS vom 5. Dez. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 795).
+[^12]: Fassung gemäss Ziff. I der V des VBS vom 5. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 795).
+[^13]: Eingefügt durch Ziff. I der V des VBS vom 5. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 795).
+[^14]: SR 510.10
+[^15]: SR 512.21
+[^16]: SR 172.220.111.3
+[^17]: SR 172.010.1
+[^18]: SR 512.21
+[^19]: [AS 2009 4773; 2010 6099 Ziff. I 3]
