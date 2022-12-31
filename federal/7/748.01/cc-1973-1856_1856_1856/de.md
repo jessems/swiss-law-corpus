@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV)"
 short: "LFV"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20221001/de/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20221001-de-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Luftfahrt
 
 (Luftfahrtverordnung, LFV)<sup>[^1]</sup>
 
-vom 14. November 1973 (Stand am 1. Oktober 2022)
+vom 14. November 1973 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -735,8 +735,8 @@ Eine Betriebsbewilligung wird einem Gesuchsteller nur erteilt, wenn er:
 - a.
   über die folgenden Sicherstellungen verfügt:
   - 1. für Haftpflichtansprüche im Falle von Tod oder Körperverletzung: über eine minimale Sicherstellung von 250 000 Sonderziehungsrechten gemäss der Definition des Internationalen Währungsfonds je Reisenden,
-  - 2.[^141] für Haftpflichtansprüche im Falle von Beschädigung von Reisegepäck: über eine minimale Sicherstellung von 1131 Sonderziehungsrechten je Reisenden,
-  - 3.[^142] für Haftpflichtansprüche im Falle von Beschädigung von Gütern: über eine minimale Sicherstellung von 19 Sonderziehungsrechten je Kilogramm;und
+  - 2.[^141] für Haftpflichtansprüche im Falle von Beschädigung von Reisegepäck: über eine minimale Sicherstellung von 1288 Sonderziehungsrechten je Reisenden,
+  - 3.[^142] für Haftpflichtansprüche im Falle von Beschädigung von Gütern: über eine minimale Sicherstellung von 22 Sonderziehungsrechten je Kilogramm; und
 - b. nachweist, dass er gegen die Folgen seiner Haftpflicht bis zu den Beträgen nach Buchstabe a versichert ist.[^143]
 
 <sup>2</sup> In den Versicherungsvertrag ist folgende Bestimmung aufzunehmen: Endigt der Vertrag vor dem im Nachweis über die Sicherstellung angegebenen Zeitpunkt, so verpflichtet sich die Versicherungsunternehmung, gleichwohl Ersatzansprüche bis zum Entzug der Bewilligung nach den Bestimmungen des Vertrages zu decken, längstens aber während 15 Tagen, nachdem das BAZL vom Ende des Vertrags benachrichtigt worden ist. Als Zeitpunkt des Entzugs gilt der Tag, an dem die Entzugsverfügung rechtskräftig wird.
@@ -1226,7 +1226,7 @@ Die Bescheinigung über die Sicherstellung gibt Auskunft über
 
 ###### Art. 132a Minimale Sicherstellung der Haftpflichtansprüche der Reisenden[^182]
 
-<sup>1</sup> B Die minimale Sicherstellung für Haftpflichtansprüche der Reisenden beträgt 250 000 Sonderziehungsrechte je Reisenden. Bei nichtgewerbsmässigen Flügen, die mit Luftfahrzeugen mit einem Abfluggewicht bis zu 2700 kg durchgeführt werden, kann die minimale Sicherstellung unter diesem Betrag liegen, muss aber mindestens 113 100 Sonderziehungsrechte je Reisenden betragen.[^183]
+<sup>1</sup> Die minimale Sicherstellung für Haftpflichtansprüche der Reisenden beträgt 250 000 Sonderziehungsrechte je Reisenden. Bei nichtgewerbsmässigen Flügen, die mit Luftfahrzeugen mit einem Abfluggewicht bis zu 2700 kg durchgeführt werden, kann die minimale Sicherstellung unter diesem Betrag liegen, muss aber mindestens 128 821 Sonderziehungsrechte je Reisenden betragen.[^183]
 
 <sup>2</sup> Bei nichtgewerbsmässigen Flügen ohne Reisende kann auf die Sicherstellung für Haftpflichtansprüche der Reisenden verzichtet werden.
 
@@ -1510,8 +1510,8 @@ Anhang
 [^138]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
 [^139]: Diese Dokumente können überdies beim Buchhandel oder bei der ICAO (www.icao.int) bestellt oder abonniert werden.
 [^140]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^141]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^142]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^141]: Fassung gemäss Ziff. II der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 622).
+[^142]: Fassung gemäss Ziff. II der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 622).
 [^143]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
 [^144]: Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
 [^145]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
@@ -1552,7 +1552,7 @@ Anhang
 [^180]: Aufgehoben durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, mit Wirkung seit 5. Sept. 2005 (AS 2005 4243).
 [^181]: Eingefügt durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
 [^182]: Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^183]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^183]: Fassung gemäss Ziff. II der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 622).
 [^184]: Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
 [^185]: Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
 [^186]: SR 220
