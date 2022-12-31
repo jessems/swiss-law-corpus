@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/593"
 title: "Ordinanza del 14 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici sui suoi emolumenti (OEm-Swissmedic)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-593-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-593-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>sui suoi em
 
 (OEm-Swissmedic)
 
-del 14 settembre 2018 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 14 settembre 2018 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 Approvata dal Consiglio federale il 21 settembre 2018
 
@@ -55,13 +55,13 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 <sup>3</sup> Se l’onere supplementare ai sensi del capoverso 2 è straordinariamente elevato, Swissmedic comunica in anticipo gli emolumenti previsti alla persona soggetta al pagamento.
 
-###### Art. 6 Supplemento sugli emolumenti per procedura di omologazione accelerata
+###### Art. 6[^6] Supplemento sugli emolumenti per procedura di omologazione accelerata
 
-Nella procedura di omologazione accelerata (art. 7 dell’ordinanza del 21 settembre 2018[^6] sui medicamenti), gli emolumenti per le nuove omologazioni (allegato 1 n. 1), per le estensioni di omologazione (allegato 1 n. 4) e per indicazioni nuove o modificate (allegato 1 n. 5.1) sono maggiorati del 50 per cento.
+Nella procedura di omologazione accelerata (art. 7 dell’ordinanza del 21 settembre 2018[^7] sui medicamenti), gli emolumenti per le nuove omologazioni, per le estensioni di omologazione e per indicazioni nuove o modificate sono maggiorati del 50 per cento.
 
-###### Art. 7 Supplemento sugli emolumenti per procedura con preannuncio
+###### Art. 7[^8] Supplemento sugli emolumenti per procedura con preannuncio
 
-Per le nuove omologazioni (allegato 1 n. 1) e per le indicazioni nuove o modificate (allegato 1 n. 5.1), presentate nell’ambito di una procedura con preannuncio e trattate con un termine abbreviato del 20 per cento, gli emolumenti raddoppiano.
+Per le nuove omologazioni e per le indicazioni nuove o modificate, presentate nell’ambito di una procedura con preannuncio e trattate con un termine abbreviato del 20 per cento, gli emolumenti raddoppiano.
 
 ###### Art. 8 Riduzioni generali degli emolumenti
 
@@ -75,9 +75,9 @@ Per le nuove omologazioni (allegato 1 n. 1) e per le indicazioni nuove o modific
 
 ###### Art. 9 Riduzione degli emolumenti per nuove omologazioni
 
-L’emolumento per nuove omologazioni (allegato numero 1.1–1.3) non è riscosso su:
+L’emolumento per nuove omologazioni non è riscosso su:[^9]
 
-- a. medicamenti per uso umano importanti per malattie rare ai sensi dell’articolo 4 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^7] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM);
+- a. medicamenti per uso umano importanti per malattie rare ai sensi dell’articolo 4 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^10] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM);
 - b. medicamenti veterinari importanti per malattie rare di cui all’articolo 8 OOSM;
 - c. medicamenti con indicazione esclusivamente pediatrica.
 
@@ -89,23 +89,23 @@ L’emolumento per nuove omologazioni (allegato numero 1.1–1.3) non è riscoss
 
 <sup>3</sup> Gli emolumenti per le domande trattate in applicazione dell’articolo 14 capoverso 1 lett. a<sup>quater</sup> LATer sono ridotti del 90 per cento.
 
-###### Art. 11 Riduzione degli emolumenti per domande collettive
+###### Art. 11[^11] Riduzione degli emolumenti per domande collettive
 
-Se la stessa variazione ai sensi dell’allegato 1 numeri 5, 6, 7 o 9.4 con documentazione dal contenuto identico è presentata contemporaneamente per più medicamenti (domanda collettiva), l’emolumento per il secondo e per ogni ulteriore medicamento è ridotto dell’80 per cento.
+Se la stessa variazione con documentazione dal contenuto identico è presentata contemporaneamente per più medicamenti (domanda collettiva), l’emolumento per il secondo e per ogni ulteriore medicamento è ridotto dell’80 per cento.
 
 ###### Art. 12 Riduzione degli emolumenti per motivi di interesse pubblico
 
 Swissmedic può rinunciare interamente o in parte alla riscossione degli emolumenti se sussiste un interesse pubblico preponderante alla riduzione degli emolumenti.
 
-###### Art. 13 Tetto massimo degli emolumenti per estensioni di omologazioni e modifiche
+###### Art. 13[^12] Tetto massimo degli emolumenti per estensioni di omologazioni e modifiche
 
-Se per un medicamento omologato sono richieste contemporaneamente una o più estensioni di omologazioni conformemente all’allegato 1 numero 4, o variazioni conformemente all’allegato 1 numeri 5, 6 e 7 (domanda multipla), Swissmedic riscuote al massimo l’emolumento che applicherebbe per la nuova omologazione di questo medicamento. Da questo importo sono esclusi i supplementi di cui all’articolo 5.
+Se per un medicamento omologato sono richieste contemporaneamente una o più estensioni di omologazioni o variazioni (domanda multipla), Swissmedic riscuote al massimo l’emolumento che applicherebbe per la nuova omologazione di questo medicamento. Da questo importo sono esclusi i supplementi di cui all’articolo 5.
 
 ###### Art. 14 Esborsi
 
 <sup>1</sup>
 
-Oltre agli esborsi di cui all’articolo 6 OGeEm[^8], sono considerati esborsi:
+Oltre agli esborsi di cui all’articolo 6 OGeEm[^13], sono considerati esborsi:
 
 - a. i costi sostenuti da Swissmedic nell’ambito di atti amministrativi, segnatamente di assunzioni delle prove;
 - b. i costi delle indagini scientifiche;
@@ -116,7 +116,7 @@ Oltre agli esborsi di cui all’articolo 6 OGeEm[^8], sono considerati esborsi:
 
 ###### Art. 15 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 dicembre 2011[^9] sugli emolumenti per gli agenti terapeutici è abrogata.
+L’ordinanza del 2 dicembre 2011[^14] sugli emolumenti per gli agenti terapeutici è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -140,7 +140,7 @@ Allegato 1
 | 2.1 Omologazione temporanea (art. 9*a* LATer) | 80 000.– | 2 000.– |
 | 2.2 Medicamenti con principio attivo noto con innovazione<br>(art. 14 cpv. 1 lett. a LATer) | 30 000.– | 5 000.– |
 | 2.3 Medicamenti con principio attivo noto senza innovazione<br>(art. 14 cpv. 1 lett. a LATer) | 15 000.– | 3 000.– |
-| 2.4 Medicamenti fitoterapeutici (art. 14 cpv. 1 lett. c<sup>bis</sup> LATer) | 5 000.– |  |
+| 2.4 Medicamenti fitoterapeutici (art. 14 cpv. 1 lett. c<sup>bis</sup> LATer) | 3 000.– |  |
 | 2.5 Medicamenti complementari con indicazione (art. 14 cpv. 1 lett. b LATer) | 3 000.– | 3 000.– |
 | 2.6 Medicamenti complementari senza indicazione (art. 14 cpv. 1 lett. b LATer) | 1 500.– | 1 500.– |
 | 2.7 Medicamenti complementari senza indicazione con dossier in forma ridotta | 500.– | 500.– |
@@ -153,33 +153,47 @@ Allegato 1
 | 2.14 Importazione parallela (art. 14 cpv. 2 LATer) | 4 000.– |  |
 | 3 Emolumenti per nuove omologazioni sulla base di una notifica |  |  |
 | 3.1 Medicamenti di cui all’articolo 15 capoverso 1 lettera b LATer | 500.– | s. o. |
-| 3.2 Dossier di base dell’azienda o Master-Dossier o modello di documentazione della qualità per medicamenti complementari (art. 37 dell’ordinanza del 7 settembre 2018[^10] sui medicamenti complementari e fitoterapeutici) | 1 000.– | 1 000.– |
+| 3.2 Dossier di base dell’azienda o Master-Dossier o modello di documentazione della qualità per medicamenti complementari (art. 37 dell’ordinanza del 7 settembre 2018[^15] sui medicamenti complementari e fitoterapeutici) | 1 000.– | 1 000.– |
 | 3.3 Medicamenti complementari senza indicazione sulla base di un dossier di base dell’azienda e un Master-Dossier o un modello di documentazione della qualità omologati (art. 15 cpv. 1 lett. a LATer); per ogni 20 notifiche o parti di esse | 200.– | 200.– |
 | 3.4 Medicamenti veterinari (art. 39 e 40 OOSM) | s. o. | 500.– |
 | 3.5 Co-marketing (art. 34 OOSM) | 2 000.– | 500.– |
-| 4 Emolumenti per estensioni di omologazioni |  |  |
-| 4.1 Variazione della forma farmaceutica | 25 000.– | 3 000.– |
-| 4.2 Variazione del principio attivo | 15 000.– | 3 000.– |
+| 4 Emolumenti per estensioni di omologazioni di medicamenti per uso umano |  |  |
+| 4.1 Variazione della forma farmaceutica | 25 000.– |  |
+| 4.2 Variazione del principio attivo | 15 000.– |  |
 | 4.3 Variazione della biodisponibilità | 15 000.– |  |
 | 4.4 Variazione farmacocinetica (p.es. modifica della velocità di rilascio) | 15 000.– |  |
-| 4.5 Variazione o integrazione della posologia (= dosaggio) | 15 000.– | 3 000.– |
-| 4.6 Variazione o aggiunta di un modo di somministrazione | 15 000.– | 3 000.– |
+| 4.5 Variazione o integrazione della posologia (= dosaggio) | 15 000.– |  |
+| 4.6 Variazione o aggiunta di un modo di somministrazione | 15 000.– |  |
 | 4.7 Variazione a un organismo geneticamente modificato in un medicamento o di principi attivi fabbricati con procedura o tecnologie ricombinanti | 15 000.– |  |
-| 4.8 Variazione o integrazione di una specie di animali da reddito cui è destinato il medicamento. | s. o. | 3 000.– |
-| 5 Emolumenti per variazioni importanti di tipo II**[^11]** |  |  |
-| 5.1 Indicazione nuova o modificata | 15 000.– | 2 500.– |
-| 5.2 Posologia raccomandata nuova o modificata | 10 000.– | 2 500.– |
-| 5.3 Variazione importante dell’informazione sul medicamento | 5 000.– | 2 000.– |
-| 5.4 Variazione importante della qualità | 5 000.– | 2 000.– |
-| 5.5 Trasferimento in un’altra categoria di dispensazione | 5 000.– | 2 000.– |
-| 5.6 Altre variazioni importanti | 2 000.– | 2 000.– |
-| 5.7 Variazione o integrazione di una specie di animali domestici cui è destinato il medicamento. | s. o. | 2 000.– |
-| 5.8 Variazione del tempo di attesa | s. o. | 2 000.– |
-| 6 Emolumenti per variazioni di tipo IB |  |  |
-| 6.1 Variazioni minori di tipo IB | 750.– | 750.– |
-| 7 Emolumenti per variazioni di tipo IA |  |  |
-| 7.1 Variazioni minori di tipo IA, notifica immediatamente dopo l’attuazione della variazione | 200.– | 200.– |
-| 7.2 Variazioni minori di tipo IA, notifica entro 12 mesi dall’attuazione della variazione | [tab]200.– | [tab]200.– |
+| 5 Emolumenti per variazioni importanti di tipo II di medicamenti per uso umano |  |  |
+| 5.1 Indicazione nuova o modificata | 25 000.– |  |
+| 5.2 Posologia raccomandata nuova o modificata | 10 000.– |  |
+| 5.3 Variazione importante dell’informazione sul medicamento | 4 000.– |  |
+| 5.4 Variazione importante della qualità | 3 500.– |  |
+| 5.5 Trasferimento in un’altra categoria di dispensazione | 5 000.– |  |
+| 5.6 Altre variazioni importanti | 5 000.– |  |
+| 6 Emolumenti per variazioni di tipo IB di medicamenti per uso umano |  |  |
+| 6.1 Variazioni minori di tipo IB | 750.– |  |
+| 7 Emolumenti per variazioni di tipo IA di medicamenti per uso umano |  |  |
+| 7.1 Variazioni minori di tipo IA, notifica immediatamente dopo l’attuazione della variazione | 200.– |  |
+| 7.2 Variazioni minori di tipo IA, notifica entro 12 mesi dall’attuazione della variazione | 200.– | [tab] |
+| 7*a* Emolumenti per le modifiche con valutazione dei medicamenti veterinari |  |  |
+| 7*a*.1 Variazione della forma farmaceutica | [tab] | 3 000.– |
+| 7*a*.2 Variazione del principio attivo |  | 3 000.– |
+| 7*a*.3 Variazione o integrazione della posologia (= dosaggio) |  | 3 000.– |
+| 7*a*.4 Variazione o aggiunta di un modo di somministrazione |  | 3 000.– |
+| 7*a*.5 Variazione o integrazione di una specie di animali da reddito cui è destinato il medicamento |  | 3 000.– |
+| 7*a*.6 Indicazione nuova o modificata |  | 2 500.– |
+| 7*a*.7 Posologia raccomandata nuova o modificata |  | 2 500.– |
+| 7*a*.8 Variazione importante dell’informazione sul medicamento |  | 2 000.– |
+| 7*a*.9 Variazione importante della qualità |  | 2 000.– |
+| 7*a*.10 Trasferimento in un’altra categoria di dispensazione |  | 2 000.– |
+| 7*a*.11 Altre variazioni importanti |  | 2 000.– |
+| 7*a*.12 Variazione o integrazione di una specie di animali domestici cui è destinato il medicamento |  | 2 000.– |
+| 7*a*.13 Variazione del tempo di attesa |  |  |
+| 7*a*.14 Altre variazioni minori |  | 750.– |
+| 7*b* Emolumenti per le modifiche senza valutazione dei medicamenti veterinari |  |  |
+| 7*b*.1 Modifica senza valutazione |  | 200.– |
 | 8 Rinnovo e rinuncia |  |  |
 | 8.1 Rinnovo dell’omologazione | 500.– | 500.– |
 | 8.2 Rinuncia all’omologazione | 300.– | 300.– |
@@ -195,7 +209,7 @@ Allegato 1
 |---|---|---|
 | 1. Relazione periodica sulla sicurezza del medicamento e sul rapporto rischio-beneficio | 3000.– | 300.– |
 | 2. Oneri relativi alla clinica o preclinica | 3000.– | 2000.– |
-| 3. Oneri relativi alla qualità | 1500.– | 1000.– |
+| 3. Oneri relativi alla qualità | 1 000.– | 750.– |
 | 4. Aggiornamento di un Plasma Master File | 3000.– | s. o. |
 
 ## III. Emolumenti per liberazione di lotti
@@ -243,23 +257,28 @@ Allegato 2
 |---|---|
 | 1 Immissione in commercio |  |
 | 1.1 Notifica per l’immissione in commercio di un dispositivo medico | 300.– |
-| 1.2 Deroga per l’immissione in commercio di dispositivi medici non conformi | 1 000.– |
 | 2 Autorizzazione di sperimentazioni cliniche |  |
 | 2.1 Nuova sperimentazione clinica | 5 000.– |
-| 2.2 Variazione di una sperimentazione clinica | 1 000.– |
-| 3 Valutazione di conformità |  |
-| 3.1 Prima denominazione o rinnovo della designazione di un organismo di valutazione della conformità | 15 000.– |
-| 3.2 Variazione della designazione di un organismo di valutazione della conformità | 10 000.– |
+| 2.2 Verifica semplificata di una sperimentazione clinica | 1 500.– |
+| 2.3 Variazione di una sperimentazione clinica | 1 000.– |
+| 3 Designazione di un organismo di valutazione della conformità |  |
+| 3.1 Prima denominazione o rivalutazione della designazione di un organismo di valutazione della conformità | 15 000.– |
+| 3.2 Estensione della designazione di un organismo di valutazione della conformità | 10 000.– |
 | 4 Rilascio di un certificato di esportazione per un dispositivo medico | 200.– |
+| 5 Assegnazione di un numero di registrazione unico svizzero (CHRN) a un operatore economico | 200.– |
 
 [^1]: RS 812.21
 [^2]: RS 810.21
 [^3]: RS 818.101
-[^4]: RS 612.121
+[^4]: RS 812.121
 [^5]: RS 172.041.1
-[^6]: RS 812.212.21
-[^7]: RS 812.212.23
-[^8]: RS 172.041.1
-[^9]: [RU 2012 705]
-[^10]: RS 812.212.24
-[^11]: Regolamento (CE) n. 1234/2008 della Commissione, del 24 novembre 2008, concernente l’esame delle variazioni dei termini delle autorizzazioni all’immissione in commercio di medicinali per uso umano e di medicinali veterinari; GU L 334 del 12.12.2008, pag. 7; modificato da ultimo dal regolamento (UE) n. 712/2012, GU L 209 del 4.8.2012, pag. 4.
+[^6]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^7]: RS 812.212.21
+[^8]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^9]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^10]: RS 812.212.23
+[^11]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^12]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^13]: RS 172.041.1
+[^14]: [RU 2012 705]
+[^15]: RS 812.212.24
