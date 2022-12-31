@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/3160/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/3400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-vom 18.09.2001 (Stand 01.01.2021)
+vom 18.09.2001 (Stand 01.01.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -343,7 +343,9 @@ als Verordnung:[^2]
 
 <sup>1</sup> Bei einem Eigentümerwechsel werden die zu viel bezahlten Prämien der bisherigen Eigentümerschaft bis zum letzten Tag des dem Grundbucheintrag vorangehenden Monats zurückerstattet. Die neue Eigentümerschaft schuldet die Prämie ab Beginn des Monats, in dem der Grundbucheintrag erfolgt. Nicht ausgeschieden werden Kleinbeträge.
 
-<sup>2</sup> Wenn die bisherige und die neue Eigentümerschaft auf eine Ausscheidung der Prämienforderung ausdrücklich verzichten, kann die Gebäudeversicherung die Prämienrückerstattung und die Prämiennachforderung für das Jahr des Grundbucheintrags unterlassen.
+<sup>1<sup>bis</sup></sup> Die Rückerstattung erfolgt auf Antrag der bisherigen oder der neuen Eigentümerschaft. Für die Antragstellung gilt eine Frist von dreissig Tagen.\*
+
+<sup>2</sup> Wenn die bisherige und die neue Eigentümerschaft auf einen Antrag nach Abs. 1<sup>bis</sup> dieser Bestimmung verzichten, unterlässt die Gebäudeversicherung die Prämienausscheidung für das Jahr des Grundbucheintrags.\*
 
 <sup>3</sup> Im Fall einer Bauzeitversicherung wird die Prämie ungeachtet allfälliger früherer Handänderungen vollständig durch den zum Zeitpunkt der Abrechnung der Bauzeitversicherungsprämie im Grundbuch eingetragenen Eigentümer geschuldet.
 
@@ -355,7 +357,7 @@ als Verordnung:[^2]
 
 ###### Art. 45 Grundsatz
 
-<sup>1</sup> Anspruch auf Versicherungsleistungen besteht, wenn:
+<sup>1</sup> Anspruch auf Versicherungsleistungen besteht, wenn zugleich:\*
 
 - a) ein versichertes Ereignis vorliegt;
 - b) ein Gebäudeschaden entstanden ist, der unmittelbar auf das versicherte Ereignis zurückgeführt werden kann;
@@ -424,8 +426,8 @@ als Verordnung:[^2]
 
 - a) die Pflichtverletzung den eingetretenen Gebäudeschaden zumindest begünstigt hat;
 - b) die den Schaden verursachende Gefährdung für den Versicherten nach allgemeiner Erfahrung erkennbar sein musste;
-- c) der Unterhalt des Gebäudes offenkundig stark vernachlässigt und dessen Verletzlichkeit dadurch spürbar erhöht worden ist;
-- d) die Ertüchtigung des Gebäudes oder eine besondere Schutzmassnahme nach allgemeiner Erfahrung geboten sowie verhältnismässig und zumutbar gewesen wäre.
+- c)\* der Unterhalt des Gebäudes offenkundig stark vernachlässigt und dessen Verletzlichkeit dadurch spürbar erhöht worden ist oder die Ertüchtigung des Gebäudes oder eine besondere Schutzmassnahme nach allgemeiner Erfahrung geboten sowie verhältnismässig und zumutbar gewesen wäre;
+- d)\* …
 
 ## (4.3.) 3. Selbstbehalt
 
@@ -441,13 +443,17 @@ als Verordnung:[^2]
 
 <sup>2</sup> Je nach dem versicherten Gebäudewert beträgt der Wahlselbstbehalt Fr. 5000.–, Fr. 10 000.–, Fr. 20 000.–, Fr. 50 000.– oder Fr. 100 000.–, höchstens jedoch 2 Prozent des versicherten Gebäudewertes.\*
 
-<sup>3</sup> Der Wahlselbstbehalt kann geändert werden:\*
+<sup>3</sup> Der Wahlselbstbehalt kann geändert werden innerhalb von dreissig Tagen nach:\*
 
-- a) auf Jahresanfang;
-- b) bei einer Neueinschätzung;
-- c) beim Eigentumswechsel.
+- a)\* Erhalt der jährlichen Prämienrechnung;
+- b)\* einer Neueinschätzung;
+- c)\* einem Eigentumswechsel.
 
 <sup>4</sup> Für Bauzeitversicherungen ist kein Wahlselbstbehalt zulässig.\*
+
+<sup>5</sup> Die Änderung des Wahlselbstbehalts gilt ab dem Folgemonat nach Eingang der Meldung nach Abs. 3 dieser Bestimmung.\*
+
+<sup>6</sup> Nach einem Eigentumswechsel entfällt der Wahlselbstbehalt vorbehältlich der Meldung nach Abs. 3 Bst. c dieser Bestimmung.\*
 
 ###### Art. 55<sup>bis</sup>\* Gefährdungsabhängiger Selbstbehalt a) Anwendung
 
@@ -714,7 +720,10 @@ nGS 36–94
 | Art. 43, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 43, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 43<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 43<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2022-048 | 16.08.2022 | 01.01.2023 |
+| Art. 43<sup>bis</sup>, Abs. 2 | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
 | Art. 44 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 45, Abs. 1 | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
 | Art. 47, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 47, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 47, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
@@ -729,13 +738,21 @@ nGS 36–94
 | Art. 52, Abs. 2, b) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 52, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 53<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2017 |
+| Art. 53<sup>bis</sup>, Abs. 2, c) | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
+| Art. 53<sup>bis</sup>, Abs. 2, d) | aufgehoben | 2022-048 | 16.08.2022 | 01.01.2023 |
 | Art. 54, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 54, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55, Abs. 3 | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
+| Art. 55, Abs. 3, a) | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
+| Art. 55, Abs. 3, b) | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
+| Art. 55, Abs. 3, c) | geändert | 2022-048 | 16.08.2022 | 01.01.2023 |
 | Art. 55, Abs. 4 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55, Abs. 5 | eingefügt | 2022-048 | 16.08.2022 | 01.01.2023 |
+| Art. 55, Abs. 6 | eingefügt | 2022-048 | 16.08.2022 | 01.01.2023 |
 | Art. 55<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2017 |
 | Art. 55<sup>ter</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2017 |
 | Art. 58 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
@@ -915,6 +932,17 @@ nGS 36–94
 | 13.10.2020 | 01.01.2021 | Art. 2, Abs. 4 | eingefügt | 2020-080 |
 | 27.04.2021 | 01.01.2021 | Art. 2, Abs. 2 | geändert | 2021-037 |
 | 27.04.2021 | 01.01.2021 | Art. 2, Abs. 4 | geändert | 2021-037 |
+| 16.08.2022 | 01.01.2023 | Art. 43<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 43<sup>bis</sup>, Abs. 2 | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 45, Abs. 1 | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 53<sup>bis</sup>, Abs. 2, c) | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 53<sup>bis</sup>, Abs. 2, d) | aufgehoben | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 55, Abs. 3 | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 55, Abs. 3, a) | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 55, Abs. 3, b) | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 55, Abs. 3, c) | geändert | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 55, Abs. 5 | eingefügt | 2022-048 |
+| 16.08.2022 | 01.01.2023 | Art. 55, Abs. 6 | eingefügt | 2022-048 |
 
 [^1]: sGS 873.1.
 [^2]: In Vollzug ab 1. Januar 2002.
