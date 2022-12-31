@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/860"
 title: "Ordonnance du 25 mars 2015 sur la responsabilité civile en matière nucléaire (ORCN)"
 short: "ORCN"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/860/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-860-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/860/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-860-20230101-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la responsabilité civile en matière nucléaire
 
 (ORCN)
 
-du 25 mars 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 mars 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -27,7 +27,7 @@ arrête:
 
 ###### Art. 1 En général (art. 8, al. 2, LRCN)
 
-Le montant total de la couverture est de 1200 millions d’euros, auxquels s’ajoutent 10 % de ce montant pour les intérêts et les coûts alloués par une autorité judiciaire:
+Le montant total de la couverture est de 1200 millions d’euros, auxquels s’ajoutent 10 % de ce montant pour les intérêts et pour les coûts alloués par une autorité judiciaire:[^2]
 
 - a. pour les centrales nucléaires;
 - b. pour le dépôt intermédiaire Würenlingen (ZWILAG);
@@ -38,15 +38,17 @@ Le montant total de la couverture est de 1200 millions d’euros, auxquels s’a
 
 ###### Art. 2 Montant total réduit (art. 8, al. 3, LRCN)
 
-<sup>1</sup> Le montant total de la couverture est de 70 millions d’euros, auxquels s’ajoutent 10 % de ce montant pour les intérêts et coûts alloués par une autorité: judiciaire
+<sup>1</sup>
+
+Le montant total de la couverture est de 70 millions d’euros, auxquels s’ajoutent 10 % de ce montant pour les intérêts et pour les coûts alloués par une autorité judiciaire:[^3]
 
 - a. pour les installations de recherche nucléaire;
 - b. pour le dépôt intermédiaire fédéral;
-- c.[^2] pour les installations dans lesquelles des déchets radioactifs provenant d’installations nucléaires sont stockés en vue de leur décroissance (dépôts de décroissance).
+- c.[^4] pour les installations dans lesquelles des déchets radioactifs provenant d’installations nucléaires sont stockés en vue de leur décroissance (dépôts de décroissance).
 
 <sup>2</sup> Ce montant de couverture vaut également si plusieurs installations de ce type sont réputées constituer une installation nucléaire unique au sens de l’art. 2, let. a, LRCN.
 
-<sup>3</sup> Le montant total de la couverture, par transport de substances nucléaires non mentionnées à l’art. 1, let. c, ch. 1 et 2, est de 80 millions d’euros, auxquels s’ajoutent 10 % de ce montant pour les intérêts et les coûts alloués par une autorité: judiciaire.
+<sup>3</sup> Le montant total de la couverture, par transport de substances nucléaires non mentionnées à l’art. 1, let. c, ch. 1 et 2, est de 80 millions d’euros, auxquels s’ajoutent 10 % de ce montant pour les intérêts et pour les coûts alloués par une autorité judiciaire.[^5]
 
 # Section 2 Couverture privée
 
@@ -58,7 +60,7 @@ La couverture visée à l’art. 9, al. 1, LRCN consiste en un montant de base e
 
 <sup>1</sup>
 
-Le montant de base est de 1 milliard de francs suisses:
+Le montant de base est de 1200 millions d’euros:[^6]
 
 - a. pour les centrales nucléaires;
 - b. pour le ZWILAG;
@@ -67,7 +69,7 @@ Le montant de base est de 1 milliard de francs suisses:
   - 1. de combustibles nucléaires irradiés dont le poids total des substances nucléaires est supérieur à 100 kg,
   - 2. de solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés dont le poids total des substances nucléaires est supérieur à 100 kg.
 
-<sup>2</sup> Si ce montant de base représente moins de 700 millions d’euros, le montant en francs suisses doit être augmenté d’autant.
+<sup>2</sup> …[^7]
 
 <sup>3</sup> Pour les substances nucléaires qui ne sont pas mentionnées à l’art. 1, let. c, ch. 1 et 2, le montant de base est de 80 millions d’euros par transport.
 
@@ -77,7 +79,7 @@ Le montant de base est de 70 millions d’euros:
 
 - a. pour les installations de recherche nucléaire;
 - b. pour le dépôt intermédiaire fédéral;
-- c.[^3] pour les dépôts de décroissance.
+- c.[^8] pour les dépôts de décroissance.
 
 ###### Art. 5 Montant couvrant les intérêts et les coûts alloués par une autorité judiciaire
 
@@ -85,7 +87,7 @@ Le montant prévu pour les intérêts et les coûts alloués par une autorité j
 
 ###### Art. 6 Coûts couverts
 
-<sup>1</sup> Outre les dommages nucléaires, le montant de base couvre les coûts d’expertises extrajudiciaires, les dépens des lésés et les frais de sauvetage au sens de l’art. 70 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^4].
+<sup>1</sup> Outre les dommages nucléaires, le montant de base couvre les coûts d’expertises extrajudiciaires, les dépens des lésés et les frais de sauvetage au sens de l’art. 70 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^9].
 
 <sup>2</sup>
 
@@ -111,11 +113,13 @@ Le prestataire de couverture privé peut exclure de la couverture visée aux art
 
 <sup>2</sup>
 
-De plus, le prestataire de couverture privé peut exclure les dommages et coûts suivants de la couverture visée aux art. 4 et 5, pour autant qu’ils dépassent globalement 50 % du montant de couverture prévu à l’art. 4, al. 1 et 2, et à l’art. 5:
+De plus, il peut exclure les dommages et coûts suivants de la couverture visée aux art. 4 et 5, pour autant qu’ils dépassent globalement 50 % du montant de couverture prévu à l’art. 4, al. 1 et à l’art. 5:[^10]
 
-- a. le coût des mesures de restauration d’un environnement dégradé au sens de l’art. 1, par. (a), ch. (vii), n<sup>o</sup>4, de la Convention de Paris[^5];
+- a. le coût des mesures de restauration d’un environnement dégradé au sens de l’art. 1, par. (a), ch. (vii), n<sup>o</sup>4, de la Convention de Paris[^11];
 - b. tout manque à gagner directement en relation avec une utilisation ou une jouissance quelconque de l’environnement au sens de l’art. 1, par. (a), ch. (vii), n<sup>o</sup>5, de la Convention de Paris;
 - c. le coût des mesures de sauvegarde visé à l’art. 1, par. (a), ch. (vii), n<sup>o</sup> 6 de la Convention de Paris, pour autant qu’il se rapporte aux let. a et b.
+
+<sup>3</sup> Il peut adapter l’étendue de ses exclusions pour l’année civile suivante, à condition que la couverture minimale correspondante soit respectée.[^12]
 
 # Section 3 Couverture assurée par la Confédération
 
@@ -123,17 +127,17 @@ De plus, le prestataire de couverture privé peut exclure les dommages et coûts
 
 <sup>1</sup> Les contributions dues annuellement à la Confédération par les exploitants d’installations nucléaires aux fins de couvrir les dommages nucléaires causés par leur installation nucléaire sont calculées conformément aux annexes 1 et 3.
 
-<sup>2</sup> La décision relative au montant de ces contributions intervient au plus tard le 15 décembre pour l’année suivante.
+<sup>2</sup> La décision relative au montant de ces contributions intervient au plus tard le 15 décembre pour l’année suivante. Lorsque le prestataire de couverture privé adapte sa couverture conformément à l’art. 7, al. 3, ce délai est prolongé au plus tard jusqu’au 15 février de l’année suivante.[^13]
 
 ###### Art. 9 Contributions à verser pour le transport de substances nucléaires (art. 12 LRCN)
 
 <sup>1</sup> Les contributions que doivent verser à la Confédération les personnes responsables du transport de substances nucléaires pour la couverture des dommages nucléaires se calculent selon les annexes 2 et 3.
 
-<sup>2</sup> L’Office fédéral de l’énergie (OFEN) évalue et perçoit les contributions à l’avance pour chaque exercice.
+<sup>2</sup> L’Office fédéral de l’énergie (OFEN) évalue et perçoit les contributions à l’avance pour chaque exercice, mais au plus tard le 15 décembre de l’exercice précédent.[^14]
 
 <sup>3</sup> Dans cette évaluation provisoire des contributions, l’OFEN distingue les substances nucléaires visées à l’art. 1, let. c, et les substances nucléaires visées à l’art. 2, al. 3.
 
-<sup>4</sup> Au terme de l’exercice comptable, l’OFEN calcule les contributions définitives. Les montants excédentaires ou manquants par rapport aux contributions versées et évaluées conformément aux al. 2 et 3 sont perçus ou remboursés ultérieurement.
+<sup>4</sup> Au terme de l’exercice comptable, l’OFEN calcule les contributions définitives et les communique au plus tard jusqu’au 28 février. Les montants excédentaires ou manquants par rapport aux contributions évaluées et versées conformément aux al. 2 et 3 sont perçus ou remboursés ultérieurement.[^15]
 
 ###### Art. 10 Obligation de communiquer
 
@@ -153,6 +157,8 @@ S’agissant des transports de substances nucléaires, les prestataires de couve
   - 2. le nombre des transports qui seront vraisemblablement effectués par ces exploitants au cours de l’année suivante.
 
 <sup>3</sup> La communication visée à l’al. 2 présente séparément les substances nucléaires visées à l’art. 1, let. c, et les substances nucléaires visées à l’art. 2, al. 3.
+
+<sup>4</sup> Lorsque le prestataire de couverture privé adapte les risques exclus de sa couverture selon l’art. 7, al. 3, le délai visé aux al. 1 et 2, let. b, est prolongé jusqu’au 15 décembre.[^16]
 
 ###### Art. 11 Monnaie et échéance
 
@@ -180,7 +186,7 @@ L’exploitant d’une installation nucléaire suisse répond des dommages nucl�
 
 ###### Art. 15 Transports effectués sur le seul territoire suisse
 
-Quiconque entend transporter des substances nucléaires sur le seul territoire suisse n’est pas soumis à l’obligation de présenter un certificat au sens de l’art. 4, let. d, de la Convention de Paris[^6].
+Quiconque entend transporter des substances nucléaires sur le seul territoire suisse n’est pas soumis à l’obligation de présenter un certificat au sens de l’art. 4, let. d, de la Convention de Paris[^17].
 
 # Section 5 Fonds pour dommages nucléaires
 
@@ -220,9 +226,9 @@ Le fonds est grevé par:
 
 <sup>2</sup> Le Département de l’environnement, des transports, de l’énergie et de la communication charge un organe de contrôle indépendant de réviser les comptes annuels du fonds. Le rapport de cet organe est envoyé aux cotisants.
 
-<sup>3</sup> Seules les personnes ou les entreprises de révision agréées par l’Autorité fédérale de surveillance en matière de révision en qualité d’experts-réviseurs selon la loi du 16 décembre 2005 sur la surveillance de la révision[^7] peuvent exercer la fonction d’organe de révision.
+<sup>3</sup> Seules les personnes ou les entreprises de révision agréées par l’Autorité fédérale de surveillance en matière de révision en qualité d’experts-réviseurs selon la loi du 16 décembre 2005 sur la surveillance de la révision[^18] peuvent exercer la fonction d’organe de révision.
 
-<sup>4</sup> La surveillance financière du fonds par le Contrôle fédéral des finances, fondée sur la loi du 28 juin 1967 sur le contrôle des finances[^8], est réservée.
+<sup>4</sup> La surveillance financière du fonds par le Contrôle fédéral des finances, fondée sur la loi du 28 juin 1967 sur le contrôle des finances[^19], est réservée.
 
 # Section 6 Dispositions finales
 
@@ -232,9 +238,9 @@ L’OFEN est le service compétent visé à l’art. 31, al. 2, LRCN.
 
 ###### Art. 21 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 5 décembre 1983 sur la responsabilité civile en matière nucléaire[^9] est abrogée.
+<sup>1</sup> L’ordonnance du 5 décembre 1983 sur la responsabilité civile en matière nucléaire[^20] est abrogée.
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> …[^21]
 
 ###### Art. 22 Disposition transitoire
 
@@ -256,24 +262,24 @@ Annexe 1
 
 Les contributions aux fins de couvrir les dommages nucléaires causés par les centrales nucléaires et le ZWILAG se calculent comme suit:
 
-| Contribution <br>à la Confédération = | [Bild] |
+| Contribution à la Confédération = | [Bild] |
 |---|---|
 
 où
 
 | S<sub>Conf.</sub> | = | Supplément sur la prime de risque proprement dite contenu dans les primes brutes de la Confédération. |
 |---|---|---|
-| L<sub>1</sub> | = | Limite supérieure des dommages couverts par la Confédération. Cette limite correspond au montant total de la couverture visé à l’art. 1 (1200 millions d’euros). |
-| L<sub>0</sub> | = | Limite inférieure de la partie 1. Cette limite correspond à la couverture privée visée aux art. 4, al. 1 et 2, et 5 (1 milliard de francs suisses soit au moins 700 millions d’euros). |
-| S<sub>0</sub> | = | Sous-limite inférieure pour les dommages causés par des actes terroristes. Cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 1 (500 millions de francs suisses soit au moins 350 millions d’euros). |
-| [Bild] | = | Sous-limite inférieure pour les dommages qui surviennent alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées. Cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 2 (500 millions de francs suisses soit au moins 350 millions d’euros). |
-| p<sup>partie1</sup> | = | Probabilité que survienne un dommage nucléaire couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5 (1 milliard de francs suisses soit au moins 700 millions d’euros). |
+| L<sub>1</sub> | = | Limite supérieure des dommages couverts par la Confédération; cette limite correspond au montant total de la couverture visé à l’art. 1 (1200 millions d’euros). |
+| L<sub>0</sub> | = | Limite inférieure de la partie 1; cette limite correspond à la couverture privée visée aux art. 4, al. 1 et 2, et 5. |
+| S<sub>0</sub> | = | Sous-limite inférieure pour les dommages causés par des actes terroristes; cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 1. |
+| [Bild] | = | Sous-limite inférieure pour les dommages qui surviennent alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées; cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 2. |
+| p<sup>partie1</sup> | = | Probabilité que survienne un dommage nucléaire couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5. |
 | p<sup>partie2</sup> | = | Probabilité que survienne un dommage nucléaire totalement exclu de la couverture privée. |
-| p<sup>partie3</sup> | = | Probabilité que survienne un dommage nucléaire couvert par les prestataires de couverture privés, en vertu de l’art. 7, al. 1, let. b, ch. 1, à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5 (500 millions de francs suisses soit au moins 350 millions d’euros). |
-| p<sup>partie4</sup> | = | Probabilité que survienne un dommage nucléaire couvert par les prestataires de couverture privés, conformément à l’art. 7, al. 1, let. b, ch. 2, à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5 (500 millions de francs suisses soit au moins 350 millions d’euros). |
-| P<sub>E</sub> | = | Prime pour la couverture des dommages nucléaires visés à l’art. 1, par. (a), ch. (vii), n<sup>o</sup> 4 à 6 de la Convention de Paris et globalement pris en charge par les prestataires de couverture privés à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5 (art. 7, al. 2, let. a à c). |
+| p<sup>partie3</sup> | = | Probabilité que survienne un dommage nucléaire couvert par les prestataires de couverture privés, en vertu de l’art. 7, al. 1, let. b, ch. 1, à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5. |
+| p<sup>partie4</sup> | = | Probabilité que survienne un dommage nucléaire couvert par les prestataires de couverture privés, conformément à l’art. 7, al. 1, let. b, ch. 2, à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5. |
+| P<sub>E</sub> | = | Prime pour la couverture des dommages nucléaires visés à l’art. 1, par. (a), ch. (vii), n<sup>o</sup> 4 à 6, de la Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire[^22] qui sont globalement pris en charge par les prestataires de couverture privés à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5 (art. 7, al. 2, let. a à c). |
 
-Les montants de couverture mentionnés sont majorés de 10 % pour les intérêts et les coûts alloués par une autorité judiciaire.
+Les montants de couverture mentionnés sont majorés de 10 % pour les intérêts et pour les coûts alloués par une autorité judiciaire.
 
 Annexe 2
 
@@ -281,28 +287,27 @@ Annexe 2
 
 # Transports de combustibles nucléaires irradiés et de solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés dont le poids total des substances nucléaires est supérieur à 100 kg
 
-Les contributions aux fins de couvrir les dommages nucléaires causés par le transport de combustibles nucléaires irradiés et de solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés dont le poids total des substances nucléaires est supérieur à 100 kg se calculent comme suit:
+Les contributions aux fins de couvrir les dommages nucléaires causés par le transport de combustibles nucléaires irradiés et de solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés dont le poids total des substances nucléaires est supérieur à 100 kg, se calculent comme suit:
 
-| Contribution <br>à la Conféderation = | [Bild] |
+| Contribution à la Confédération = | [Bild] |
 |---|---|
 
-où:
+où
 
 | S<sub>Conf.</sub> | = | Supplément sur la prime de risque proprement dite contenu dans les primes brutes de la Confédération. |
 |---|---|---|
-| L<sub>1</sub> | = | Limite supérieure des dommages couverts par la Confédération. Cette limite correspond au montant total de la couverture visé à l’art. 1 (1200 millions d’euros). |
-| L<sub>0</sub> | = | Limite inférieure de la partie 1. Cette limite correspond à la couverture privée visée aux art. 4, al. 1 et 2, et 5 (1 milliard de francs suisses soit au moins 700 millions d’euros). |
-| S<sub>0</sub> | = | Sous-limite inférieure pour les dommages causés par des actes terroristes. Cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 1 (500 millions de francs suisses soit au moins 350 millions <br>d’euros). |
-| [Bild] | = | Sous-limite inférieure pour les dommages qui surviennent alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées. Cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 2 (500 millions de francs suisses soit au moins 350 millions d’euros). |
-| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5 (1 milliard de francs suisses soit au moins 700 millions d’euros). |
+| L<sub>1</sub> | = | Limite supérieure des dommages couverts par la Confédération; cette limite correspond au montant total de la couverture visé à l’art. 1. |
+| L<sub>0</sub> | = | Limite inférieure de la partie 1; cette limite correspond à la couverture privée visée aux art. 4, al. 1 et 2, et 5. |
+| S<sub>0</sub> | = | Sous-limite inférieure pour les dommages causés par des actes terroristes; cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 1. |
+| [Bild] | = | Sous-limite inférieure pour les dommages qui surviennent alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées; cette limite correspond à la couverture privée visée à l’art. 7, al. 1, let. b, ch. 2. |
+| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5. |
 | [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit totalement exclu de la couverture privée. |
-| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse suite à des actes terroristes; |
-| Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse suite à des actes terroristes; |  |  |
+| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse suite à des actes terroristes. |
 | [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées. |
-| q<sup>partie1</sup> | = | Probabilité que survienne, durant le transport de combustibles nucléaires irradiés et de solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés dont le poids total des substances nucléaires est supérieur à 100 kg, un dommage nucléaire couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5 (1 milliard de francs suisses soit au moins 700 millions d’euros). |
-| P<sub>E</sub> | = | Prime pour la couverture des dommages nucléaires visés à l’art. 1, par. (a), ch. (vii), n<sup>o</sup> 4 à 6 de la Convention de Paris et globalement pris en charge par les prestataires de couverture privés à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5 (art. 7, al. 2, let. a à c). |
+| q<sup>partie1</sup> | = | Probabilité que survienne, durant le transport de combustibles nucléaires irradiés et de solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés dont le poids total des substances nucléaires est supérieur à 100 kg, un dommage nucléaire qui soit couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5. |
+| P<sub>E</sub> | = | Prime pour la couverture des dommages nucléaires visés à l’art. 1, par. (a), ch. (vii), n<sup>o</sup> 4 à 6, de la Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire[^23] qui sont globalement pris en charge par les prestataires de couverture privés à concurrence de 50 % du montant de couverture visé aux art. 4, al. 1 et 2, et 5 (art. 7, al. 2, let. a à c). |
 
-Les montants de couverture mentionnés sont majorés de 10 % pour les intérêts et les coûts alloués par une autorité judicaire.
+Les montants de couverture mentionnés sont majorés de 10 % pour les intérêts et pour les coûts alloués par une autorité judiciaire.
 
 Annexe 3
 
@@ -312,28 +317,41 @@ Annexe 3
 
 Les contributions aux fins de couvrir les dommages nucléaires causés par les installations de recherche nucléaire, le dépôt intermédiaire fédéral, les dépôts de décroissance et les transports de substances nucléaires non mentionnées à l’art. 1, let. c, ch. 1 et 2, se calculent comme suit:
 
-| Contribution versée <br>à la Confédération = | [Bild] |
+| Contribution à la Confédération = | [Bild] |
 |---|---|
 
-où:
+où
 
-| S<sub>Conf.</sub> | = | supplément sur la prime de risque proprement dite compris dans les primes brutes de la Confédération; |
+| S<sub>Conf.</sub> | = | Supplément sur la prime de risque proprement dite contenu dans les primes brutes de la Confédération. |
 |---|---|---|
-| L<sub>1</sub> | = | limite supérieure des dommages assurés par la Confédération; cette limite correspond au montant total de couverture réduit visé à l’art. 2 (70 ou 80 millions d’euros); |
-| [Bild] | = | probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit couvert par les prestataires de couverture privés à concurrence du montant visé à art. 4, al. 1 et 2, et à l’art 5 (1 milliard de francs suisses, soit au moins 700 millions d’euros); |
-| [Bild] | = | probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit totalement exclu de la couverture privée; |
-| [Bild] | = | probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées; |
-| q<sup>partie1</sup> | = | probabilité que survienne un dommage nucléaire causé par des installations de recherche nucléaire, le dépôt intermédiaire fédéral, les dépôts de décroissance et le transport de substances nucléaires non mentionnées à l’art. 1, let. c, ch. 1 et 2, dommage couvert par les prestataires de couverture privés à concurrence du montant total de couverture réduit visé à l’art. 2 (70 ou 80 millions d’euros). |
+| L<sub>1</sub> | = | Limite supérieure des dommages couverts par la Confédération; cette limite correspond au montant total de couverture réduit visé à l’art. 2 (70 ou 80 millions d’euros). |
+| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit couvert par les prestataires de couverture privés à concurrence du montant visé aux art. 4, al. 1 et 2, et 5. |
+| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse qui soit totalement exclu de la couverture privée. |
+| [Bild] | = | Probabilité que survienne un dommage nucléaire causé par une centrale nucléaire suisse alors que les valeurs limites de radioactivité en vigueur au moment considéré sont respectées. |
+| q<sup>partie1</sup> | = | Probabilité que survienne un dommage nucléaire causé par des installations de recherche nucléaire, le dépôt intermédiaire fédéral, les dépôts de décroissance et le transport de substances nucléaires non mentionnées à l’art. 1, let. c, ch. 1 et 2, dommage couvert par les prestataires de couverture privés à concurrence du montant total de couverture réduit visé à l’art. 2 (70 ou 80 millions d’euros). |
 
-Les montants de couverture mentionnés sont majorés de 10 % pour les intérêts et les frais.
+Les montants de couverture mentionnés sont majorés de 10 % pour les intérêts et pour les coûts alloués par une autorité judiciaire.
 
 [^1]: RS 732.44
-[^2]: Introduite par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2022 (RO 2021 861).
-[^3]: Introduite par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2022 (RO 2021 861).
-[^4]: RS 221.229.1
-[^5]: Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004 (FF 2007 5197)
-[^6]: FF 2007 5197
-[^7]: RS 221.302
-[^8]: RS 614.0
-[^9]: [RO 1983 1898; 1985 1981; 1987 1484 ch. III; 1997 2497; 2001 322; 2003 2478; 2007 4477 ch. IV 21; 2015 315]
-[^10]: Les mod. peuvent être consultées au RO 2021 860.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^4]: Introduite par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2022 (RO 2021 861).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^7]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 812).
+[^8]: Introduite par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2022 (RO 2021 861).
+[^9]: RS 221.229.1
+[^10]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^11]: Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004 (FF 2007 5197)
+[^12]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^16]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 812).
+[^17]: FF 2007 5197
+[^18]: RS 221.302
+[^19]: RS 614.0
+[^20]: [RO 1983 1898; 1985 1981; 1987 1484 ch. III; 1997 2497; 2001 322; 2003 2478; 2007 4477 ch. IV 21; 2015 315]
+[^21]: Les mod. peuvent être consultées au RO 2021 860.
+[^22]: RS 0.732.44
+[^23]: RS 0.732.44
