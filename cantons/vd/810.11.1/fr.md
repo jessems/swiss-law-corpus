@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.11.1"
 title: "RÈGLEMENT d'application de la loi du 16 novembre 1993 sur les Hospices cantonaux"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/220785/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19410"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 30.08.2022
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 01.01.2023
 
 RÈGLEMENT
 810.11.1
@@ -1089,6 +1089,27 @@ Abrogation des règlements en vigueur
 du 10 décembre 1997 sur les réserves spéciales affectées au bilan des Hospices cantonaux sont
 abrogés.
 
+Art. 56a
+
+Taux d'intérêt pour le calcul de la part intérêt de la compensation financière 4
+
+1 En dérogation à l'article 37 alinéa 1 et pour les exercices budgétaires 2023 à 2027, le taux d'intérêt
+
+applicable au calcul de la part « intérêts » de la compensation financière versée par le CHUV se monte à
+1%.
+2
+4
+
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 24.08.2022 entré en vigueur le 01.01.2023
+
+15
+
+2 Si toutefois durant cette période le taux moyen de la dette consolidée de l'Etat dépasse 2% ou
+
+descend en-dessous de 1% pendant un exercice, le régime de l'article 37 alinéa 1 est à nouveau
+appliqué.
+
 Art. 57
 
 Entrée en vigueur
@@ -1096,12 +1117,6 @@ Entrée en vigueur
 1 Le département en charge de la santé est chargé de l'exécution du présent règlement qui entre en
 
 vigueur le 1er juin 2009.
-
-2
-
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-15
 
 Annexes
 1. Annexe-catégories de fonds
