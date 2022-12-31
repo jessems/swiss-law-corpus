@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/852.12-115.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/852.12-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -267,15 +267,15 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dieser Änderung ausgestellt bzw. getroffen wurden, behalten ihre Gültigkeit.
 
-# Anhang[^12]
+# Anhang[^13]
 
 # Entschädigung (§ 22)
 
-| 1. Tarif pro Stunde (§ 22 Abs. 1 lit. a) | Fr. 176.50 |
+| 1. Tarif pro Stunde (§ 22 Abs. 1 lit. a) | Fr. 181.65 |
 |---|---|
 | 2. Wegpauschale (§ 22 Abs. 1 lit. b und Abs. 2) |  |
-| 2.1 Standardpauschale | Fr. 82.30 |
-| 2.2 Erhöhte Pauschale | Fr. 174.90 |
+| 2.1 Standardpauschale | Fr. 84.70 |
+| 2.2 Erhöhte Pauschale | Fr. 180.00 |
 
 [^1]: OS 66, 1008; Begründung siehe ABl 2011, 3592.
 [^2]: Inkrafttreten: 1. Januar 2012.
@@ -289,5 +289,6 @@ Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dies
 [^10]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
 [^11]: LS 211.17.
 [^12]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
-[^13]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
-[^14]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 187; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
+[^13]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 553; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^14]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^15]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 187; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
