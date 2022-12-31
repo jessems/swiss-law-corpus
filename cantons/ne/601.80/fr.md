@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/54845/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur les subventions (RELSub)
 
 Etat au
-er
-1 janvier 2015
+1er janvier 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -40,10 +39,8 @@ février 1999.
 Il peut requérir la collaboration des autres départements.
 
 Service financier
-Art. 2 Le service financier
-et service juridique confiées au département.
-
-et le service juridique exécutent les tâches
+Art. 2 Le service financier et le service juridique exécutent les tâches confiées
+et service juridique au département.
 
 CHAPITRE 2
 Inventaire des subventions
@@ -80,16 +77,11 @@ Publication
 Art. 4 L'inventaire est publié dans la Feuille officielle et sur Internet
 périodiquement, mais au moins une fois par législature.
 
-o
-
-FO 2003 N 12
-1)
-RSN 601.8
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 2003 No 12
+1) RSN 601.8
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -99,8 +91,8 @@ Principes applicables en matière de législation
 Conformité à la loi
 
 Art. 5 1Le rapport accompagnant tout acte législatif aux termes duquel des
-subventions cantonales peuvent être octroyées doit porter sur sa conformité
-aux principes de la loi sur les subventions et du présent règlement.
+subventions cantonales peuvent être octroyées doit porter sur sa conformité aux
+principes de la loi sur les subventions et du présent règlement.
 2
 
 Il doit comporter une analyse des répercussions financières.
@@ -115,17 +107,21 @@ conditions
 Art. 63) 1Par le biais de charges et de conditions, les subventions peuvent en
 particulier imposer aux bénéficiaires, dans la mesure où les circonstances le
 permettent, de manière cumulative ou non:
-a) le respect des dispositions générales ou particulières relatives à la
-protection des travailleurs et à l'égalité dans le secteur concerné;
+a) le respect des dispositions générales ou particulières relatives à la protection
+des travailleurs et à l'égalité dans le secteur concerné;
 b) le respect des obligations sociales et fiscales;
 c) une participation active dans le secteur de la formation continue ou des
 apprentis;
 d) d'autres conditions en termes de gestion.
-2
-
 Pour les cautionnements s’appliquent par ailleurs les dispositions de l'article 8
 du règlement général d’exécution de la loi sur les finances de l’Etat et des
 Communes (RLFinEC), du 20 août 20144).
+2
+
+L’interdiction de la vaisselle plastique à usage unique est régie par le règlement
+sur les plastiques à usage unique, du 17 août 20225).
+3
+
 Catégorie
 
 Art. 7 La catégorie de la subvention est déterminée par l'inventaire si elle ne
@@ -153,31 +149,31 @@ la subvention globale assortie d'un mandat de prestations doivent être utilisé
 en priorité dans les actes législatifs.
 2
 
-La subvention proportionnelle à la dépense ou la prise en charge de déficits
-ne peut être prévue que si les subventions mentionnées à l'alinéa 1 ne
-permettent pas de répondre aux principes de l'opportunité, de la subsidiarité,
-de l'efficacité ou de l'économie.
+La subvention proportionnelle à la dépense ou la prise en charge de déficits ne
+peut être prévue que si les subventions mentionnées à l'alinéa 1 ne permettent
+pas de répondre aux principes de l'opportunité, de la subsidiarité, de l'efficacité
+ou de l'économie.
 Contrôle de la
 législation
+3)
 
+4)
+5)
+
+2
+
+Teneur selon R du 20 août 2014 (RSN 601.0; FO 2014 N° 35) avec effet au 1er janvier 2015
+et R du 17 août 2022 (RSN 727.02; FO 2022 N° 33) avec effet au 1er janvier 2023
+RSN 601.0
+RSN 727.02
+
+601.80
 Art. 10 1Le département coordonne le contrôle de la législation applicable en
 matière de subventions.
 2
 
 Il soumet à cet effet à l'approbation du Conseil d'Etat une méthodologie, une
 organisation et une planification appropriées.
-
-3)
-4)
-
-2
-
-er
-
-Teneur selon R du 20 août 2014 (RSN 601.0; FO 2014 N° 35) avec effet au 1 janvier 2015
-RSN 601.0
-
-601.80
 3
 
 Les départements concernés sont chargés d'effectuer les contrôles.
@@ -189,8 +185,8 @@ proportionnelles à la dépense ou des prises en charge de déficits.
 5
 
 Les départements concernés proposent au Conseil d'Etat les modifications
-législatives nécessaires pour adapter la législation aux principes de la loi sur
-les subventions.
+législatives nécessaires pour adapter la législation aux principes de la loi sur les
+subventions.
 
 CHAPITRE 4
 Octroi des subventions
@@ -232,8 +228,8 @@ L'article 12, alinéas 2 et 3, est applicable par analogie.
 Taux de
 subventionnement
 
-Art. 14 Le taux de subventionnement est celui fixé par la législation en
-vigueur au moment de la décision, quelle que soit la date de la demande.
+Art. 14 Le taux de subventionnement est celui fixé par la législation en vigueur
+au moment de la décision, quelle que soit la date de la demande.
 
 Ordre de priorité
 des subventions
@@ -255,6 +251,10 @@ budgétaire
 
 Art. 16 1Une enveloppe budgétaire peut être prévue en lieu et place de la
 couverture du déficit dans le cadre des subventions à l'exploitation.
+
+3
+
+601.80
 2
 
 Les modalités d'utilisation de cette enveloppe budgétaire sont définies par
@@ -264,25 +264,22 @@ ratifiées par le Conseil d'Etat.
 
 Elles doivent notamment porter sur le montant et la nature de l'enveloppe
 budgétaire.
-
-3
-
-601.80
 4
 
 L'enveloppe budgétaire doit être liée à un mandat de prestations définissant
 clairement les objectifs à atteindre et prévoyant les dispositions financières à
 prendre lorsqu'elle n'est pas entièrement utilisée ou dépassée.
-Compensation des Art. 16a5) 1Avant tout versement d’une aide financière, l’autorité compétente
+Compensation des Art. 16a6) 1Avant tout versement d’une aide financière, l’autorité compétente
 aides financières informe le service financier de l’octroi de la subvention.
-2
 
 Le service financier compense l’aide financière avec les dettes échues dues à
 l’Etat et informe l’autorité compétente du montant compensé.
-3
+2
 
 Le service financier élabore les directives nécessaires à la mise en œuvre de
 la compensation.
+3
+
 Obligation de
 collaborer et de
 renseigner
@@ -292,7 +289,7 @@ ne donne pas lieu à indemnisation.
 2
 
 Le traitement des données personnelles est régi par la loi cantonale sur la
-protection de la personnalité, du 14 décembre 19826).
+protection de la personnalité, du 14 décembre 19827).
 3
 
 L'autorité compétente ne peut exiger, de la part des personnes soumises à
@@ -303,9 +300,9 @@ subventions requiert ces informations.
 Organe de
 révision
 
-Art. 187) 1L'organe de révision doit répondre aux conditions prévues par la loi
-fédérale sur l'agrément et la surveillance des réviseurs (loi sur la surveillance
-de la révision, LSR), du 16 décembre 20058).
+Art. 188) 1L'organe de révision doit répondre aux conditions prévues par la loi
+fédérale sur l'agrément et la surveillance des réviseurs (loi sur la surveillance de
+la révision, LSR), du 16 décembre 20059).
 2
 
 Il procède en principe à un contrôle ordinaire.
@@ -327,6 +324,21 @@ Art. 20 Dans les six mois à compter de l'entrée en vigueur du présent
 règlement, le service juridique dresse l'inventaire arrêté au 31 décembre 2002
 et le fait publier.
 
+6)
+7)
+8)
+
+9)
+
+4
+
+Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
+RSN 150.30
+Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 21 janvier 2014 (FO 2014 N° 4) avec
+effet immédiat
+RS 221.302
+
+601.80
 Entrée en vigueur
 et publication
 
@@ -341,16 +353,4 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-7)
-
-8)
-
-4
-
-Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
-RSN 150.30
-Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 21 janvier 2014 (FO 2014 N° 4)
-avec effet immédiat
-RS 221.302
+5
