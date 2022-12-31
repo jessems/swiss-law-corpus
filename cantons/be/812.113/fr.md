@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.113"
 title: "Direktionsverordnung über die Spitalversorgung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215371/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33706"
 format: "pdf"
 ---
@@ -15,41 +15,35 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les soins hospitaliers (ODSH)
-du 23.11.2021 (état au 01.01.2022)
+du 23.11.2021 (état au 01.01.2023)
 
-La Direction de la santé, des affaires sociales et de l’intégration du canton de
+Le directeur de la santé, des affaires sociales et de l’intégration du canton de
 Berne,
-vu l’article 27b, alinéa 1, l’article 32, alinéa 1, l’article 33, alinéa 3, l’article 34,
-alinéa 2, l’article 35, alinéa 3 et l’article 48, alinéa 1 de l’ordonnance du 23 octobre 2013 sur les soins hospitaliers (OSH)1)
+vu l’article 27b, alinéa 1, l’article 31c, alinéa 3, l’article 31e, alinéa 2, l’article 32,
+alinéa 1, l’article 33, alinéa 3, l’article 34, alinéa 2, l’article 35, alinéa 3 et l’article 48, alinéa 1 de l’ordonnance du 23 octobre 2013 sur les soins hospitaliers
+(OSH)1), *
 arrête:
 Art. 1
 Objet
 1
 La présente ordonnance de Direction règle
 a
-b
-c
 
 le montant des coûts d’exploitation normatifs dans le domaine du sauvetage,
+b
 les paramètres régissant la formation et le perfectionnement dans les professions de la santé non universitaires,
-la nature et le volume des données à livrer par les fournisseurs de prestations ainsi que la date de leur remise.
-
+c * la nature et le volume des données à livrer par les fournisseurs de prestations ainsi que la date de leur remise,
+d * les disciplines médicales dans lesquelles l’offre est considérée comme insuffisante dans le cadre de la formation postgrade en médecine.
 Art. 2
 Coûts d’exploitation normatifs dans le domaine du sauvetage
 1
-Les coûts d’exploitation normatifs s’élèvent à 1'707'617 francs par an et par
-équipe de sauvetage.
+Les coûts d’exploitation normatifs s’élèvent à 1'714'969 francs par an et par
+équipe de sauvetage. *
 2
 
 Le montant visé à l’alinéa 1 ne comprend pas d’éventuelles indemnités pour
 des prestations relevant de la loi cantonale du 19 mars 2014 sur la protection
 de la population et sur la protection civile (LCPPCi)2).
-Art. 3
-
-Formation et perfectionnement dans les professions de la santé
-non universitaires
-1
-L’annexe 1 règle les professions de la santé non universitaires pour lesquelles les fournisseurs de prestations participent à la formation et au perfectionnement.
 
 1)
 
@@ -63,6 +57,12 @@ RSB 521.1
 
 2
 
+Art. 3
+
+Formation et perfectionnement dans les professions de la santé
+non universitaires
+1
+L’annexe 1 règle les professions de la santé non universitaires pour lesquelles les fournisseurs de prestations participent à la formation et au perfectionnement.
 2
 
 L’annexe 2 règle les normes applicables aux différentes professions de la
@@ -87,6 +87,34 @@ selon l’annexe 6.
 
 Les fournisseurs de prestations transmettent à l’ODS les données requises
 selon les chiffres 1 et 5 à 9 de l’annexe 5 par le biais de la plateforme électronique mise à leur disposition par l'ODS.
+Art. 4a *
+
+Disciplines médicales dans lesquelles l’offre est insuffisante dans
+le cadre de la formation postgrade en médecine
+1
+Sont considérées comme disciplines médicales dans lesquelles l’offre est insuffisante pour ce qui est de l’indemnisation de la prestation de formation postgrade selon l’article 31c OSH
+a
+b
+
+la pédiatrie,
+la psychiatrie et psychothérapie d’enfants et d’adolescents.
+2
+Sont considérées comme disciplines médicales dans lesquelles l’offre est insuffisante pour ce qui est de la promotion des places de formation postgrade
+selon l’article 31e OSH
+a
+b
+c
+d
+
+la médecine interne générale,
+la psychiatrie et psychothérapie,
+la pédiatrie,
+la psychiatrie et psychothérapie d’enfants et d’adolescents.
+
+3
+
+812.113
+
 Art. 5
 Entrée en vigueur
 1
@@ -96,16 +124,28 @@ Berne, le 23 novembre 2021
 
 Le directeur de la santé, des affaires sociales et de l’intégration: Schnegg
 
-3
-
 812.113
+
+4
 
 Tableau des modifications par date de décision
 Décision
 23.11.2021
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Entrée en vigueur
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -114,14 +154,32 @@ Modification
 Référence ROB
 
 Texte législatif
+Préambule
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 2 al. 1
+Art. 4a
+Annexe 5
 
 première version
+modifié
+modifié
+introduit
+modifié
+introduit
+Contenu modifié
 
 21-126
+22-116
+22-116
+22-116
+22-116
+22-116
+22-116
+
+5
 
 812.113
-
-4
 
 Tableau des modifications par disposition
 Elément
@@ -129,19 +187,49 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 2 al. 1
+Art. 4a
+Annexe 5
 
 23.11.2021
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Entrée en vigueur
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+introduit
+modifié
+introduit
+Contenu modifié
 
 21-126
+22-116
+22-116
+22-116
+22-116
+22-116
+22-116
 
 1
 
@@ -497,7 +585,7 @@ en CHF
 812.113-A5
 
 Annexe 5 à l’article 4, alinéa 1
-(état au 01.01.2022)
+(état au 01.01.2023)
 Les fournisseurs de prestations hospitalières et les maisons de naissance remettent les
 données suivantes à l’Office de la santé (ODS):
 Fournisseurs Données concernant les Fréquence et
@@ -575,13 +663,11 @@ naissance
 par voie
 électronique
 
-semestrielle,
+annuelle, trois
 par voie
 art. 84a, al. 1,
-trois mois après électronique, via la lit. f LAMal
-la fin du
-plateforme SDEP
-semestre
+mois après la fin électronique, via la lit. f LAMal
+de l’année civile plateforme SDEP
 
 Plateforme pour le relevé des données hospitalières
 Loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal; RS 832.10)
@@ -602,16 +688,15 @@ Forme
 
 Base légale
 
-semestrielle,
+annuelle, trois
 par voie
 6 Fournisseurs de statistique médicale des
 art. 127 LSH
 prestations
 hôpitaux par site et
-trois mois après électronique, via la
-psychiatriques données complémentaires la fin du
-plateforme SDEP
-ambulatoires en en psychiatrie sur les cas semestre
+mois après la fin électronique, via la
+psychiatriques données complémentaires de l’année civile plateforme SDEP
+ambulatoires en en psychiatrie sur les cas
 milieu
 ambulatoires et les cas de
 hospitalier
@@ -705,7 +790,7 @@ et 79a LAMal
 1
 
 Ordonnance fédérale du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par
-les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l’assurancemaladie (RS 832.104)
+les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l’assurancemaladie (OCP; RS 832.104)
 
 3
 
@@ -740,8 +825,8 @@ répertoriés
 rapport d’activité sur
 l’aumônerie hospitalière
 
-annuelle, le
-1er octobre
+annuelle, le 31
+mars
 
 par voie
 électronique
