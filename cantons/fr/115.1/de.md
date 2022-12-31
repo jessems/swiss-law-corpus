@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2021-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6967/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/7655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung der politischen Rechte
 
 (PRG)
 
-vom 06.04.2001 (Fassung in Kraft getreten am 01.12.2021)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1231,6 +1231,8 @@ beschliesst:
 
 <sup>5</sup> Werden diese Formvorschriften nicht eingehalten, so sind die Unterschriften ungültig.
 
+<sup>6</sup> Die Absätze 2 Bst. c, 3 Bst. a und 4 gelten nicht für fakultative parlamentarische Finanzreferendumsbegehren.
+
 ###### Art. 107 Einreichung der Bogen
 
 <sup>1</sup> Die Unterschriftenbogen müssen vor Ablauf der für die Unterschriftensammlung vorgesehenen Frist bei der Staatskanzlei eintreffen.
@@ -1253,6 +1255,12 @@ beschliesst:
 
 <sup>3</sup> Die Bestätigung muss datiert sein, die Zahl der gültigen Unterschriften für den betreffenden Gegenstand enthalten und von der für das Stimmregister verantwortlichen Person unterzeichnet sein. Es darf keine Gebühr erhoben werden.
 
+###### Art. 109a Prüfung der Unterschriften - Fakultatives parlamentarisches Finanzreferendum
+
+<sup>1</sup> Innerhalb von 5 Tagen nach der Einreichung eines fakultativen parlamentarischen Finanzreferendumsbegehrens leitet die Staatskanzlei die Unterschriftenbogen zur Prüfung an das Sekretariat des Grossen Rates weiter.
+
+<sup>2</sup> Das Sekretariat des Grossen Rates hat 5 Tage Zeit, um die Unterschriftenbogen zu prüfen und zu bestätigen und sie der Staatskanzlei zur Auszählung zurückzusenden.
+
 ###### Art. 110 Auszählung der Unterschriften
 
 <sup>1</sup> Die Staatskanzlei stellt die Zahl der gültigen Unterschriften fest.
@@ -1260,7 +1268,7 @@ beschliesst:
 <sup>2</sup> Folgende Unterschriften sind ungültig und werden bei der Auszählung nicht berücksichtigt:
 
 - a) die Unterschriften eines Bogens, der dem Artikel 106 nicht entspricht;
-- b) die Unterschriften, die nicht von der für das Stimmregister verantwortlichen Person bestätigt wurden;
+- b) die Unterschriften, die nicht gemäss Artikel 109 oder 109a bestätigt wurden;
 - c) die Unterschriften, die nicht innerhalb der gesetzlichen Frist eingereicht wurden;
 - d) die Unterschriften, die von den Unterzeichnerinnen und Unterzeichnern nicht vollständig von Hand geschrieben wurden;
 - e) die Unterschriften, die nicht von den erforderlichen Angaben zur Person der Unterzeichnerin oder des Unterzeichners begleitet sind;
@@ -1271,7 +1279,7 @@ beschliesst:
 
 ###### Art. 110a Öffentlichkeit der Unterschriftenbogen
 
-<sup>1</sup> Die Unterschriftenbogen sind nicht öffentlich.
+<sup>1</sup> Die Unterschriftenbogen sind nicht öffentlich. Eine Ausnahme bilden die Bogen mit Unterschriften zur Unterstützung eines fakultativen parlamentarischen Finanzreferendumsbegehrens.
 
 ###### Art. 111 Veröffentlichung des Auszählungsergebnisses
 
@@ -2000,6 +2008,10 @@ BL/AGS 2001 f 138 / d 141
 | 21.08.2020 | Art. 10 Abs. 3 | geändert | 01.01.2021 | 2020_098 |
 | 16.12.2020 | Art. 1 Abs. 3 | eingefügt | 01.01.2021 | 2020_193 |
 | 07.09.2021 | Art. 94 Abs. 5 | geändert | 01.12.2021 | 2021_107 |
+| 13.10.2022 | Art. 106 Abs. 6 | eingefügt | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 109a | eingefügt | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 110 Abs. 2, b) | geändert | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 110a Abs. 1 | geändert | 01.01.2023 | 2022_110 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2100,10 +2112,14 @@ BL/AGS 2001 f 138 / d 141
 | Art. 104 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Abschnitt 4.2 | geändert | 07.09.2006 | 01.01.2007 | 2006_085 |
 | Art. 106 | geändert | 07.09.2006 | 01.01.2007 | 2006_087 |
+| Art. 106 Abs. 6 | eingefügt | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 109 | geändert | 07.09.2006 | 01.01.2007 | 2006_087 |
 | Art. 109 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 109a | eingefügt | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 110 | geändert | 07.09.2006 | 01.01.2007 | 2006_087 |
+| Art. 110 Abs. 2, b) | geändert | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 110a | eingefügt | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 110a Abs. 1 | geändert | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 111 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 112 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 117 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
