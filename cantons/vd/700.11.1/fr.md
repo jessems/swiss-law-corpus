@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "700.11.1"
 title: "RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/223565/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/231192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19108"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 20.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.07.2023 (Actuelle)
+Document généré le : 19.07.2023
 
 RÈGLEMENT
 700.11.1
@@ -1831,24 +1831,24 @@ Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 
 27
 
-Annexes 2, 3, 6, 7, 9
-1. 700.11.1.annexeI
-2. 700.11.1.annexeII
-3. 700.11.1.annexeIII
-
-2
-3
-7
-9
+Annexes 2, 3, 6, 7, 9, 16
+1. Annexe I
+2. Annexe II
+3. Annexe III
 
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
+7
 Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
+9
 Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
+16 Modifié par le règlement du 14.12.2022 entré en vigueur le 01.01.2023
+2
+3
 
 28
 
-700.11.1.annexeI
+Annexe I
 
 Annexe 1
 au règlement du 19 septembre 1986
@@ -1988,7 +1988,7 @@ l’administration militaire (loi, art. 103);
 la loi sur les armes, les accessoires d’armes, les munitions et les
 substances explosives (loi, art. 103 et 120).
 
-700.11.1.annexeII
+Annexe II
 
 Annexe II
 au règlement du 19 septembre 1986
@@ -2009,10 +2009,13 @@ Economie
 
 Constructions situées dans un secteur "S" de protection des Sécurité et environnement
 eaux
-Constructions mises à l'inventaire, classées ou situées dans Infrastructures ou
+Constructions mises à l'inventaire, classées ou situées dans
 un site classé ou mis à l'inventaire, ou dans une région
-Sécurité et environnement
 archéologique
+
+Infrastructures ou
+Sécurité et environnement
+
 Constructions frappées par une limite des constructions
 d'une route cantonale hors traversée de localité ou
 nationale
@@ -2084,11 +2087,17 @@ collecteur de l’Etat hors traversée de localité
 Sécurité et environnement
 
 Eaux météoriques
-Constructions dont les eaux de surface sont déversées dans Sécurité et environnement
+Constructions dont les eaux de surface sont déversées dans
 un collecteur de l'Etat hors traversée de localité
-Constructions dont les eaux de surface sont déversées dans Sécurité et environnement
+
+Sécurité et environnement
+
+Constructions dont les eaux de surface sont déversées dans
 les eaux publiques superficielles ou souterraines
 (notamment : lacs, cours d'eau, etc.)
+
+Sécurité et environnement
+
 Ouvrages et activités soumis à autorisation spéciale
 Entreprises industrielles ou entreprises assimilées à des
 entreprises industrielles
@@ -2112,8 +2121,8 @@ ou l’organisation du travail
 – Entreprises présentant des dangers importants pour les
 travailleurs ou utilisant des produits ou des installations
 dangereuses
-Entreprises assimilées à des entreprises industrielles au
 Economie sous réserve
+Entreprises assimilées à des entreprises industrielles au
 sens de l’article 1 OLTr 4
 des compétences attribuées
 à la Ville de Lausanne par la
@@ -2206,6 +2215,12 @@ jeux, etc.) soumis à licences
 
 Economie
 
+Salons au sens de l’article 8 de la loi du 30 mars 2004 sur
+l’exercice de la prostitution (LPros)
+
+Economie, innovation, emploi
+et patrimoine
+
 Grands magasins et centres d'achats
 
 Sécurité et environnement
@@ -2241,11 +2256,14 @@ hors des zones à bâtir (art. 40c, alinéa 2, du règlement)
 
 Sécurité et environnement
 
-Décharges contrôlées pour matériaux inertes (OTD art. 22, Sécurité et environnement
+Décharges contrôlées pour matériaux inertes (OTD art. 22,
 al. 1er, lettre a, annexe I, chiffres 1 et 1.1), pour résidus
 stabilisés (OTD art. 22, al. 1er, lettre b, annexe I, chiffre 2)
 et décharges contrôlées bioactives (OTD art. 22, al. 1er,
 lettre c, annexe I, chiffre 3)
+
+Sécurité et environnement
+
 Traitement des déchets (toute installation servant à la
 collecte, au transport, au tri, au conditionnement, au
 recyclage, à la valorisation ou au traitement des déchets,
@@ -2313,11 +2331,14 @@ Source de radiations ionisantes et installations y relatives
 
 Sécurité et environnement
 
-Sources de rayonnement non ionisant, soit équipements de Sécurité et environnement
+Sources de rayonnement non ionisant, soit équipements de
 téléphonie avec une puissance apparente rayonnée totale
 d’au moins 6 W (mâts, antennes, cabines, etc.), stations
 émettrices pour la radiodiffusion et autres applications de
 radio-communication
+
+Sécurité et environnement
+
 Ouvrages d'accumulation
 
 Sécurité et environnement
@@ -2373,7 +2394,7 @@ Sécurité et environnement
 
 7/7
 
-700.11.1.annexeIII
+Annexe III
 
 Annexe III
 au règlement du 19 septembre 1986
