@@ -3,16 +3,16 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/194244/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/235882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "pdf"
 ---
 
 IX D/633/5
 Verordnung über die Viehsteuer *
-(Viehsteuerverordnung, ViehStv)
-Vom 22. April 2014 (Stand 1. Januar 2018)
+(Viehsteuerverordnung, ViehStV)
+Vom 22. April 2014 (Stand 1. Januar 2023)
 
 Der Regierungsrat,
 gestützt auf Artikel 25 des Einführungsgesetzes zum Tierschutzgesetz und
@@ -30,14 +30,14 @@ Pferd, Maulesel, Maultier
 b.
 Pony, Kleinpferde, Esel
 2.50 Franken;
-c.
-Rindvieh älter als 120 Tage
+c. *
+Rindvieh
 2.50 Franken;
 d.
 Schwein (ohne Saugferkel)
 1.00 Franken;
-e.
-Schaf und Ziegen älter als sechs Monate
+e. *
+Schaf und Ziegen
 0.60 Franken;
 f.
 Hirsch, Lama, Alpaka
@@ -138,6 +138,36 @@ geändert
 
 SBE 2018 18
 
+24.01.2023
+
+01.01.2023
+
+Erlasstitel
+
+geändert
+
+SBE 2023 06
+
+24.01.2023
+
+01.01.2023
+
+Art. 1 Abs. 1, c.
+
+geändert
+
+SBE 2023 06
+
+24.01.2023
+
+01.01.2023
+
+Art. 1 Abs. 1, e.
+
+geändert
+
+SBE 2023 06
+
 3
 
 IX D/633/5
@@ -162,6 +192,36 @@ Erlasstitel
 geändert
 
 SBE 2016 04
+
+Erlasstitel
+
+24.01.2023
+
+01.01.2023
+
+geändert
+
+SBE 2023 06
+
+Art. 1 Abs. 1, c.
+
+24.01.2023
+
+01.01.2023
+
+geändert
+
+SBE 2023 06
+
+Art. 1 Abs. 1, e.
+
+24.01.2023
+
+01.01.2023
+
+geändert
+
+SBE 2023 06
 
 Art. 1 Abs. 2
 
