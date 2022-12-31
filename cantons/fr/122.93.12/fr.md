@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220409/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "pdf"
 ---
@@ -12,13 +12,11 @@ format: "pdf"
 122.93.12
 Règlement concernant la Commission d'acquisition des
 immeubles
-du 28.12.1984 (version entrée en vigueur le 01.02.2022)
+du 28.12.1984 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi d'application du 14 février 1961 de la loi fédérale du 8 mars 1960
-sur les routes nationales (art. 6 et 7);
-Vu la loi du 15 décembre 1967 sur les routes (art. 41);
-Sur la proposition de la Direction de l'intérieur et de l'agriculture,
+Vu la loi du 5 novembre 2021 sur la mobilité;
+Sur la proposition de la Direction de l'aménagement du territoire, de l'environnement et des constructions,
 
 Arrête:
 1
@@ -85,9 +83,8 @@ Compétences générales de la Commission
 1
 La Commission accomplit les tâches que la loi place dans sa compétence,
 notamment celles que lui confient la loi sur l'aménagement du territoire et les
-constructions, la loi d'application de la loi fédérale sur les routes nationales,
-la loi sur les routes et le règlement sur les forêts et la protection contre les catastrophes naturelles ainsi que celles de même nature que lui confie l'Etat par
-ses Directions et services.
+constructions, la loi sur la mobilité et le règlement sur les forêts et la protection contre les catastrophes naturelles ainsi que celles de même nature que lui
+confie l'Etat par ses Directions et services.
 2
 Dans le cadre de ses attributions:
 a) elle fixe, sous réserve de l'approbation du Conseil d'Etat, les conditions
@@ -265,6 +262,8 @@ Elément touché
 04.06.2019
 14.12.2021
 18.02.2022
+20.12.2022
+20.12.2022
 
 Acte
 Art. 1
@@ -293,6 +292,8 @@ Art. 1 al. 1
 Art. 15 al. 1, e)
 Art. 2 al. 1, d)
 Art. 1 al. 2
+Préambule
+Art. 7 al. 1
 
 Type de
 modification
@@ -304,6 +305,8 @@ modifié
 introduit
 modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -353,12 +356,15 @@ vigueur
 01.07.2019
 01.01.2022
 01.02.2022
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.1985
+01.01.2023
 01.10.1996
 01.01.2002
 01.01.2003
@@ -369,9 +375,6 @@ vigueur
 01.01.2002
 01.01.2003
 01.03.2007
-01.01.2012
-01.01.2018
-01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -402,10 +405,13 @@ BL/AGS 1996 f 406 / d 410
 2019_043
 2021_186
 2022_018
+2022_147
+2022_147
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Préambule
 Art. 1
 Art. 1
 Art. 1
@@ -416,9 +422,6 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
-Art. 2
-Art. 2
-Art. 2 al. 1, d)
 
 Type de
 modification
@@ -434,11 +437,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
 Adoption
 28.12.1984
+20.12.2022
 16.09.1996
 11.12.2001
 14.11.2002
@@ -449,13 +451,11 @@ Adoption
 11.12.2001
 14.11.2002
 27.03.2007
-06.12.2011
-11.12.2017
-14.12.2021
 
 6
 
 BL/AGS 1984 f 418 / d 427
+2022_147
 BL/AGS 1996 f 406 / d 410
 2002_008
 2002_120
@@ -466,19 +466,20 @@ BL/AGS 1996 f 406 / d 410
 2002_008
 2002_120
 2007_044
-2011_135
-2017_114
-2021_186
 
 122.93.12
 
 Commission d'acquisition des immeubles – R
 Elément touché
+Art. 2
+Art. 2
+Art. 2 al. 1, d)
 Art. 4
 Art. 6
 Art. 7
 Art. 7
 Art. 7
+Art. 7 al. 1
 Art. 8
 Art. 8bis
 Art. 10
@@ -496,6 +497,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -505,11 +510,15 @@ modifié
 modifié
 
 Adoption
+06.12.2011
+11.12.2017
+14.12.2021
 16.11.2010
 28.01.2003
 16.09.1996
 11.12.2001
 11.12.2017
+20.12.2022
 16.09.1996
 16.09.1996
 16.09.1996
@@ -524,10 +533,14 @@ Adoption
 Entrée en
 vigueur
 01.01.2012
+01.01.2018
+01.01.2022
+01.01.2012
 01.01.2003
 01.10.1996
 01.01.2002
 01.01.2018
+01.01.2023
 01.10.1996
 01.10.1996
 01.10.1996
@@ -538,11 +551,15 @@ vigueur
 01.10.1996
 
 Source (ROF depuis 2002)
+2011_135
+2017_114
+2021_186
 2010_127
 2003_027
 BL/AGS 1996 f 406 / d 410
 2002_008
 2017_114
+2022_147
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410

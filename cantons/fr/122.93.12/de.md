@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220409/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "pdf"
 ---
@@ -12,13 +12,11 @@ format: "pdf"
 122.93.12
 Reglement betreffend die Kommission für
 Grundstückerwerb
-vom 28.12.1984 (Fassung in Kraft getreten am 01.02.2022)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz
-vom 8. März 1960 über die Nationalstrassen (Art. 6 und 7);
-gestützt auf das Strassengesetz vom 15. Dezember 1967 (Art. 41);
-auf Antrag der Direktion des Innern und der Landwirtschaft,
+gestützt auf das Mobilitätsgesetz vom 5. November 2021;
+auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
 1
@@ -44,20 +42,20 @@ c) mindestens ein Jurist;
 d) Vertreter von Grangeneuve und des Tiefbauamts.
 2
 Die Vertreter der Verwaltung sind verpflichtet, an den Sitzungen teilzunehmen, an denen Probleme ihrer Dienststelle behandelt werden.
-
-1
-
-122.93.12
-
-Kommission für Grundstückerwerb – R
-
 Art. 3
 Ernennung
 1
 Der Staatsrat ernennt die Mitglieder und den Sekretär der Kommission. Er
 bezeichnet den Präsidenten.
+1
+
+122.93.12
+
+Kommission für Grundstückerwerb – R
 2
+
 Die Kommission bestimmt ihren Vizepräsidenten selbst.
+
 Art. 4
 Dauer und Entlöhnung
 1
@@ -78,10 +76,10 @@ Der Sekretär ist, Ausnahmen vorbehalten, ein Mitarbeiter des Staats, welcher ve
 Art. 7
 Allgemeine Kompetenzen der Kommission
 1
-Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Raumplanungs-und
-Baugesetz, das Ausführungsgesetz zum Bundesgesetz über die Nationalstrassen und das Strassengesetz, das Reglement über den Wald und den Schutz
-vor Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die ihr der
-Staat durch seine Direktionen und Dienststellen überträgt.
+Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Raumplanungs- und
+Baugesetz, das Mobilitätsgesetz, das Reglement über den Wald und den
+Schutz vor Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die
+ihr der Staat durch seine Direktionen und Dienststellen überträgt.
 2
 Im Rahmen ihrer Befugnisse:
 a) setzt sie, unter Vorbehalt der Genehmigung durch den Staatsrat, die
@@ -91,18 +89,15 @@ b) unterbreitet sie Vorschläge betreffend den Erwerb von Grundstücken,
 die Zweckmässigkeit von Landumlegungen und die Wahl der Grundstücke, die für Ersatzaufforstungen zu bestimmen sind;
 c) kann sie eingeladen werden, ihre Meinung über die Zweckmässigkeit
 der Einleitung eines Enteignungsverfahrens zu äussern;
+d) macht sie Vorschläge zur Höhe der Mehrwertabgabe gemäss Artikel
+113a Abs. 2 des Raumplanungs- und Baugesetzes vom 2. Dezember
+2008 und Artikel 20 des Gesetzes vom 2. März 1999 über den Wald
+und den Schutz vor Naturereignissen.
 2
 
 122.93.12
 
 Kommission für Grundstückerwerb – R
-
-d)
-
-macht sie Vorschläge zur Höhe der Mehrwertabgabe gemäss Artikel
-113a Abs. 2 des Raumplanungs- und Baugesetzes vom 2. Dezember
-2008 und Artikel 20 des Gesetzes vom 2. März 1999 über den Wald
-und den Schutz vor Naturereignissen.
 
 Art. 8
 Besondere Kompetenzen der Kommission
@@ -145,16 +140,18 @@ Korrespondenz und die wichtigen Dokumente.
 Art. 12
 
 …
+
+Art. 13
+Jahresbericht
+1
+Die Kommission erstattet dem Staatsrat jährlich Bericht über ihre Tätigkeit.
+
 3
 
 122.93.12
 
 Kommission für Grundstückerwerb – R
 
-Art. 13
-Jahresbericht
-1
-Die Kommission erstattet dem Staatsrat jährlich Bericht über ihre Tätigkeit.
 Art. 14
 Aufgaben des Büros
 1
@@ -253,6 +250,8 @@ Beschluss
 04.06.2019
 14.12.2021
 18.02.2022
+20.12.2022
+20.12.2022
 
 Berührtes Element
 Erlass
@@ -282,6 +281,8 @@ Art. 1 Abs. 1
 Art. 15 Abs. 1, e)
 Art. 2 Abs. 1, d)
 Art. 1 Abs. 2
+Ingress
+Art. 7 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -292,6 +293,8 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -340,6 +343,8 @@ Inkrafttreten
 01.07.2019
 01.01.2022
 01.02.2022
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 1984 f 418 / d 427
@@ -369,9 +374,12 @@ BL/AGS 1996 f 406 / d 410
 2019_043
 2021_186
 2022_018
+2022_147
+2022_147
 
 Inkrafttreten
 01.01.1985
+01.01.2023
 01.10.1996
 01.01.2002
 01.01.2003
@@ -384,12 +392,10 @@ Inkrafttreten
 01.03.2007
 01.01.2012
 01.01.2018
-01.01.2022
-01.01.2012
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1984 f 418 / d 427
+2022_147
 BL/AGS 1996 f 406 / d 410
 2002_008
 2002_120
@@ -402,13 +408,11 @@ BL/AGS 1996 f 406 / d 410
 2007_044
 2011_135
 2017_114
-2021_186
-2010_127
-2003_027
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
 Art. 1
 Art. 1
 Art. 1
@@ -421,9 +425,6 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
-Art. 2 Abs. 1, d)
-Art. 4
-Art. 6
 
 Änderungstyp
 Grunderlass
@@ -440,11 +441,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 Beschluss
 28.12.1984
+20.12.2022
 16.09.1996
 11.12.2001
 14.11.2002
@@ -457,9 +457,6 @@ Beschluss
 27.03.2007
 06.12.2011
 11.12.2017
-14.12.2021
-16.11.2010
-28.01.2003
 
 6
 
@@ -467,9 +464,13 @@ Beschluss
 
 Kommission für Grundstückerwerb – R
 Berührtes Element
+Art. 2 Abs. 1, d)
+Art. 4
+Art. 6
 Art. 7
 Art. 7
 Art. 7
+Art. 7 Abs. 1
 Art. 8
 Art. 8bis
 Art. 10
@@ -484,6 +485,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -493,9 +498,13 @@ geändert
 geändert
 
 Beschluss
+14.12.2021
+16.11.2010
+28.01.2003
 16.09.1996
 11.12.2001
 11.12.2017
+20.12.2022
 16.09.1996
 16.09.1996
 16.09.1996
@@ -508,9 +517,13 @@ Beschluss
 7
 
 Inkrafttreten
+01.01.2022
+01.01.2012
+01.01.2003
 01.10.1996
 01.01.2002
 01.01.2018
+01.01.2023
 01.10.1996
 01.10.1996
 01.10.1996
@@ -521,9 +534,13 @@ Inkrafttreten
 01.10.1996
 
 Quelle (ASF seit 2002)
+2021_186
+2010_127
+2003_027
 BL/AGS 1996 f 406 / d 410
 2002_008
 2017_114
+2022_147
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
