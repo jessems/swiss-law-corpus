@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.16"
 title: "Tarif für die Benützung der Kanalisationen der Kantonsstrassen für die Abwasserableitung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.16/versions/7428/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.16/versions/7697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5663"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Tarif concernant l'utilisation des canalisations des routes cantonales pour l'évacuation des eaux
 
-du 07.12.1992 (version entrée en vigueur le 01.01.2016)
+du 07.12.1992 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu l'article 110 de la loi du 15 décembre 1967 sur les routes;
+Vu l'article 133 de la loi du 5 novembre 2021 sur la mobilité;
 
-Vu l'article 72 du règlement du 7 décembre 1992 d'exécution de la loi sur les routes;
+Vu le règlement sur la mobilité;
 
 Sur la proposition de la Direction des travaux publics,
 
@@ -85,12 +85,14 @@ BL/AGS 1992 f 542 / d 542
 | 07.12.2015 | Art. 1 | modifié | 01.01.2016 | 2015_132 |
 | 07.12.2015 | Art. 5 | modifié | 01.01.2016 | 2015_132 |
 | 07.12.2015 | Art. 5a | introduit | 01.01.2016 | 2015_132 |
+| 20.12.2022 | Préambule | modifié | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.12.1992 | 01.01.1993 | BL/AGS 1992 f 542 / d 542 |
+| Préambule | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 1 | modifié | 07.12.2015 | 01.01.2016 | 2015_132 |
 | Art. 5 | modifié | 07.12.2015 | 01.01.2016 | 2015_132 |
 | Art. 5a | introduit | 07.12.2015 | 01.01.2016 | 2015_132 |
