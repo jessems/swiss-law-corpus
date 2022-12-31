@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-282-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2000-282-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale dell’interno
 
 (OOrg-DFI)
 
-del 28 giugno 2000 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 28 giugno 2000 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -36,12 +36,14 @@ Il Dipartimento persegue gli obiettivi seguenti:
 
 - a. promuovere il benessere fisico, spirituale e sociale degli abitanti della Svizzera e impegnarsi affinché siano protetti da pericoli per la salute e da rischi sociali;
 - b.[^3] ...
-- c. mettere a disposizione dati ed informazioni per una migliore comprensione nella società;
+- c.[^4] mettere a disposizione dati e informazioni per l’adempimento dei compiti della Confederazione e per una migliore comprensione della società;
+- c<sup>bis</sup>.[^5] coordinare la standardizzazione e l’armonizzazione dei dati necessari alla messa in atto dell’utilizzo multiplo dei dati;
+- c<sup>ter</sup>.[^6] promuovere lo sviluppo della scienza dei dati in seno all’Amministrazione federale;
 - d. mantenere vivi e trasmettere il patrimonio culturale ed i valori documentari della Svizzera;
 - e. incoraggiare la molteplicità delle culture, l’attività artistica e la comprensione tra le comunità linguistiche e culturali;
 - f. lottare contro ogni forma di discriminazione e promuovere le pari opportunità;
 - g. promuovere il benessere di bambini, giovani e famiglie;
-- h.[^4] garantire la salute e il benessere degli animali.
+- h.[^7] garantire la salute e il benessere degli animali.
 
 ###### Art. 2 Principi che reggono l’attività del Dipartimento
 
@@ -49,7 +51,7 @@ Il Dipartimento persegue i propri obiettivi ed espleta i propri compiti non solo
 
 - a. lavora in stretta collaborazione con i Cantoni e con organizzazioni non governative, con partner sociali ed associazioni economiche;
 - b. si attiene al principio della sussidiarietà;
-- c. mira a soluzioni comprensibili, eque e moderne grazie a procedure concise;
+- c.[^8] mira a soluzioni comprensibili, eque e orientate al futuro e punta alla rapidità e alla digitalizzazione delle procedure e del trattamento dell’informazione;
 - d. cerca la collaborazione internazionale, in particolare a livello europeo;
 - e. accompagna la propria attività ad una politica informativa chiara ed aperta.
 
@@ -57,7 +59,7 @@ Il Dipartimento persegue i propri obiettivi ed espleta i propri compiti non solo
 
 ## Sezione 1: La Segreteria generale
 
-###### Art. 3 Funzioni[^5]
+###### Art. 3 Funzioni[^9]
 
 <sup>1</sup>
 
@@ -75,12 +77,12 @@ Altri compiti particolari assunti dalla Segreteria generale sono:
 
 - a. vigilanza sulle fondazioni di interesse collettivo sottoposte alla Confederazione;
 - b. istruzione di ricorsi contro decisioni di uffici del Dipartimento;
-- c.[^6] gestione del Servizio per la lotta al razzismo e della segreteria della Commissione federale contro il razzismo;
-- d.[^7] tutela, nei settori di competenza del Dipartimento e d’intesa con la Segreteria generale del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR), degli interessi del proprietario nei confronti di Identitas AG (art. 7*a* della legge del 1° luglio 1966[^8] sulle epizoozie).
+- c.[^10] gestione del Servizio per la lotta al razzismo e della segreteria della Commissione federale contro il razzismo;
+- d.[^11] tutela, nei settori di competenza del Dipartimento e d’intesa con la Segreteria generale del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR), degli interessi del proprietario nei confronti di Identitas AG (art. 7*a* della legge del 1° luglio 1966[^12] sulle epizoozie).
 
-###### Art. 3a[^9] Ufficio federale per le pari opportunità delle persone con disabilità[^10]
+###### Art. 3a[^13] Ufficio federale per le pari opportunità delle persone con disabilità[^14]
 
-L’Ufficio federale per le pari opportunità delle persone con disabilità adempie i compiti che gli spettano in virtù della legge del 13 dicembre 2002[^11] sui disabili e dell’ordinanza del 19 novembre 2003[^12] sui disabili.
+L’Ufficio federale per le pari opportunità delle persone con disabilità adempie i compiti che gli spettano in virtù della legge del 13 dicembre 2002[^15] sui disabili e dell’ordinanza del 19 novembre 2003[^16] sui disabili.
 
 ## Sezione 2: Disposizioni comuni per gli uffici
 
@@ -88,15 +90,15 @@ L’Ufficio federale per le pari opportunità delle persone con disabilità adem
 
 <sup>1</sup> Gli obiettivi di cui agli articoli 5–13 fungono da criteri guida per le unità amministrative del Dipartimento nell’adempimento dei loro compiti e nell’assunzione delle proprie competenze, come sono fissate nella legislazione federale.
 
-<sup>2</sup> In linea di principio, la preparazione di atti legislativi federali e di accordi internazionali spetta ai singoli Uffici in ragione del loro settore d’attività; nel caso di atti internazionali, la preparazione avviene in accordo con il Dipartimento federale degli affari esteri (DFAE) e con il DEFR (economia esterna).[^13]
+<sup>2</sup> In linea di principio, la preparazione di atti legislativi federali e di accordi internazionali spetta ai singoli Uffici in ragione del loro settore d’attività; nel caso di atti internazionali, la preparazione avviene in accordo con il Dipartimento federale degli affari esteri (DFAE) e con il DEFR (economia esterna).[^17]
 
 <sup>3</sup> Nei loro ambiti di competenza, gli Uffici adempiono i compiti esecutivi assegnati loro dagli atti legislativi federali e dagli accordi internazionali.
 
-<sup>4</sup> Nell’ambito dei propri compiti e nel quadro degli obiettivi di politica estera della Svizzera nonché in accordo con il DFAE e con il DEFR[^14] (economia esterna) ed eventualmente con altri Dipartimenti ed Uffici federali, gli Uffici rappresentano la Svizzera in organizzazioni internazionali e partecipano a comitati specifici nazionali ed internazionali e all’elaborazione ed esecuzione di accordi internazionali.
+<sup>4</sup> Nell’ambito dei propri compiti e nel quadro degli obiettivi di politica estera della Svizzera nonché in accordo con il DFAE e con il DEFR[^18] (economia esterna) ed eventualmente con altri Dipartimenti ed Uffici federali, gli Uffici rappresentano la Svizzera in organizzazioni internazionali e partecipano a comitati specifici nazionali ed internazionali e all’elaborazione ed esecuzione di accordi internazionali.
 
 ## Sezione 3: I singoli uffici
 
-###### Art. 5 Ufficio federale per l’uguaglianza fra donna e uomo
+###### Art. 5[^19] Ufficio federale per l’uguaglianza fra donna e uomo
 
 <sup>1</sup> L’Ufficio federale per l’uguaglianza fra donna e uomo (UFU) è l’autorità competente in materia di parità tra i sessi.
 
@@ -105,24 +107,26 @@ L’Ufficio federale per le pari opportunità delle persone con disabilità adem
 L’UFU persegue soprattutto gli obiettivi seguenti:
 
 - a. lottare contro ogni forma di discriminazione sessuale diretta o indiretta;
-- b. promuovere e garantire la parità tra i sessi in tutti gli ambiti.
+- b. promuovere e garantire la parità tra i sessi in tutti gli ambiti;
+- c. prevenire e lottare contro la violenza nei confronti delle donne e la violenza domestica.
 
 <sup>3</sup>
 
 Al fine di raggiungere questi obiettivi, l’UFU assume le funzioni seguenti:
 
-- a. partecipa all’elaborazione di atti normativi federali, nella misura in cui sono significativi per la parità;
-- b. si occupa di questioni inerenti la politica della parità, elabora raccomandazioni ad autorità e privati e può redigere perizie;
-- c. informa e sensibilizza il pubblico partecipando a progetti di importanza nazionale ed internazionale, organizzando conferenze, distribuendo pubblicazioni e gestendo un centro di documentazione.
+- a. si occupa di questioni inerenti alla politica della parità;
+- b. partecipa all’elaborazione di atti normativi federali significativi per la parità;
+- c. elabora raccomandazioni per autorità e privati e redige perizie;
+- d. informa e sensibilizza il pubblico partecipando a progetti di importanza nazionale ed internazionale, organizzando conferenze ed elaborando pubblicazioni;
+- e. è l’organismo di coordinamento di cui all’articolo 10 della Convenzione di Istanbul dell’11 maggio 2011[^20];
+- f. accorda aiuti finanziari ai sensi della legge federale del 24 marzo 1995[^21] sulla parità dei sessi (LPar) e dell’ordinanza del 13 novembre 2019[^22] contro la violenza nei confronti delle donne e la violenza domestica e controlla l’esecuzione dei programmi e delle misure finanziati.
 
 <sup>4</sup>
 
 Inoltre l’UFU adempie i seguenti compiti particolari:
 
-- a. esamina le domande di aiuto finanziario ai sensi della legge federale del 24 marzo 1995[^15] sulla parità dei sessi e controlla l’esecuzione dei programmi di promovimento;
-- b. assicura lo scambio di informazioni con la Commissione federale per i problemi della donna.
-
-<sup>5</sup> L’Ufficio federale del personale è competente per le questioni inerenti la parità dei sessi all’interno dell’Amministrazione federale.
+- a. mette a disposizione dei datori di lavoro uno strumento di analisi standardizzato gratuito ai sensi dell’articolo 13*c* capoverso 2 LPar;
+- b. esegue controlli della parità salariale ai sensi dell’articolo 4 dell’ordinanza del 12 febbraio 2020[^23] sugli appalti pubblici.
 
 ###### Art. 6 Ufficio federale della cultura
 
@@ -142,20 +146,20 @@ Al fine di raggiungere questi obiettivi, l’UFC assume le funzioni seguenti:
 - a. definisce e mette in atto una politica culturale globale della Confederazione;
 - b. elabora e concretizza insieme a comitati interni alla Confederazione ed in collaborazione con terzi misure di sostegno in tutti gli ambiti dell’attività culturale; ne fanno parte segnatamente l’ambito cinematografico, le belle arti e l’arte applicata, la tutela dei monumenti, la protezione del paesaggio abitativo e l’archeologia;
 - c. controlla, coordina e collabora all’elaborazione ed all’esecuzione del diritto in ambito culturale;
-- d.[^16] disciplina il trasferimento dei beni culturali e gestisce il Servizio specializzato;
+- d.[^24] disciplina il trasferimento dei beni culturali e gestisce il Servizio specializzato;
 - e. gestisce e sostiene istituzioni attive nella raccolta, cura, accesso e mediazione di beni culturali.
 
 <sup>4</sup>
 
 Inoltre l’UFC adempie i seguenti compiti particolari:
 
-- a.[^17] ...
+- a.[^25] ...
 - b. promuove la formazione dei giovani svizzeri all’estero;
 - c. sostiene la minoranza culturale Jenisch.
 
 ###### Art. 7 Archivio federale svizzero
 
-<sup>1</sup> L’Archivio federale svizzero (AFS)[^18] è l’autorità competente in materia di archiviazione dei documenti della Confederazione.
+<sup>1</sup> L’Archivio federale svizzero (AFS)[^26] è l’autorità competente in materia di archiviazione dei documenti della Confederazione.
 
 <sup>2</sup>
 
@@ -198,7 +202,7 @@ Al fine di raggiungere questi obiettivi, MeteoSvizzera assume le funzioni seguen
 
 ###### Art. 9 Ufficio federale della sanità pubblica
 
-<sup>1</sup> L’Ufficio federale della sanità pubblica (UFSP) è l’autorità competente in materia di salute umana, di politica nazionale della sanità, di collaborazione della Svizzera con la politica internazionale della sanità, di sicurezza sociale nei settori malattia e infortunio e nei settori della protezione del consumatore che gli sono stati affidati.[^19]
+<sup>1</sup> L’Ufficio federale della sanità pubblica (UFSP) è l’autorità competente in materia di salute umana, di politica nazionale della sanità, di collaborazione della Svizzera con la politica internazionale della sanità, di sicurezza sociale nei settori malattia e infortunio e nei settori della protezione del consumatore che gli sono stati affidati.[^27]
 
 <sup>2</sup>
 
@@ -208,41 +212,42 @@ L’UFSP persegue in particolare gli obiettivi seguenti:
 - b. riconoscere precocemente nuove minacce per la salute ed essere sempre pronto a far fronte in modo efficace a crisi;
 - c. fornire alla popolazione ed alle cerchie attive nel settore sanitario le informazioni necessarie su questioni riguardanti la salute e lo sviluppo sanitario;
 - d. proteggere, nel proprio ambito di attività, il consumatore da frode;
-- e.[^20] garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
-- f.[^21] assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
+- e.[^28] garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
+- f.[^29] assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
 
 <sup>3</sup>
 
 Al fine di raggiungere questi obiettivi, l’UFSP assume le funzioni seguenti:
 
 - a.
-  prepara, controlla, coordina e partecipa all’elaborazione ed all’esecuzione di atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:[^22]
+  prepara, controlla, coordina e partecipa all’elaborazione ed all’esecuzione di atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:[^30]
   - 1. controllo e lotta alle malattie contagiose, ampiamente diffuse o maligne, in particolare anche la prevenzione di malattie da tossicodipendenza,
   - 2. radioprotezione,
   - 3. trapianto di organi, tessuti e cellule,
-  - 4.[^23] medicina riproduttiva, fatte salve le competenze dell’Ufficio federale dello stato civile e dell’Ufficio federale di statistica,
-  - 5.[^24] esami genetici sull’essere umano, fatte salve le competenze dell’Ufficio federale di polizia,
-  - 6.[^25] ricerca sull’essere umano, inclusa la ricerca sulle cellule staminali embrionali umane,
-  - 7.[^26] impiego di farmaci, tabacco e altri articoli per fumatori, prodotti del tabacco, stupefacenti, organismi e sostanze chimiche,
-  - 8.[^27] formazione, perfezionamento e aggiornamento nelle professioni mediche accademiche,
-  - 9.[^28] assicurazione malattie, assicurazione infortuni e assicurazione militare;
-- b.[^29] indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche;
-- c.[^30] collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
-- d.[^31] informa sulla protezione della salute, dei consumatori e degli assicurati;
+  - 4.[^31] medicina riproduttiva, fatte salve le competenze dell’Ufficio federale dello stato civile e dell’Ufficio federale di statistica,
+  - 5.[^32] esami genetici sull’essere umano, fatte salve le competenze dell’Ufficio federale di polizia,
+  - 6.[^33] ricerca sull’essere umano, inclusa la ricerca sulle cellule staminali embrionali umane,
+  - 7.[^34] impiego di farmaci, tabacco e altri articoli per fumatori, prodotti del tabacco, stupefacenti, organismi e sostanze chimiche,
+  - 8.[^35] formazione, perfezionamento e aggiornamento nelle professioni mediche accademiche,
+  - 9.[^36] assicurazione malattie, assicurazione infortuni e assicurazione militare;
+- b.[^37] indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche;
+- c.[^38] collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
+- d.[^39] informa sulla protezione della salute, dei consumatori e degli assicurati;
 - e. controlla le ripercussioni di misure legislative o di altro genere sulla salute;
 - f. assicura una collaborazione internazionale attiva.
 
-###### Art. 10 Ufficio federale di statistica
+###### Art. 10[^40] Ufficio federale di statistica
 
-<sup>1</sup> L’Ufficio federale di statistica (UST) è l’autorità competente per la statistica ufficiale in Svizzera.
+<sup>1</sup> L’Ufficio federale di statistica (UST) è l’autorità competente per la statistica ufficiale svizzera. È responsabile del coordinamento della gestione dei dati della Confederazione, della scienza dei dati e dell’intelligenza artificiale.
 
 <sup>2</sup>
 
-L’UST persegue in maniera indipendente dal punto di vista tecnico e secondo principi scientifici soprattutto gli obiettivi seguenti:
+L’UST persegue soprattutto gli obiettivi seguenti:
 
-- a. produrre e diffondere risultati statistici rappresentativi sulla situazione e sullo sviluppo della popolazione, dell’economia, della società, del territorio e dell’ambiente in Svizzera;
-- b. mettere a disposizione informazioni statistiche per l’opinione pubblica, per il processo decisionale politico ed economico, per la pianificazione e la valutazione nello Stato e nella società e per la ricerca;
-- c. coordinare ed adeguare tra loro le statistiche ufficiali della Confederazione, dei Cantoni e dei Comuni.
+- a. garantire la produzione e la diffusione di risultati statistici rappresentativi sulla situazione e sullo sviluppo della popolazione, dell’economia, della società, del territorio e dell’ambiente in Svizzera in maniera indipendente dal punto di vista tecnico e secondo principi scientifici;
+- b. assicurare il coordinamento e l’armonizzazione della statistica ufficiale di Confederazione, Cantoni e Comuni;
+- c. tenere i registri di riferimento di cui all’articolo 10 della legge del 9 ottobre 1992[^41] sulla statistica federale, gestire piattaforme elettroniche di comunicazione centrali della Confederazione, in particolare Sedex, e piattaforme di interoperabilità e offrire servizi di base per il trattamento digitale dei dati;
+- d. sostenere la Confederazione e, su richiesta, i Cantoni, i Comuni e le cerchie interessate nei settori della scienza dei dati, dei metodi statistici, dell’intelligenza artificiale e della trasformazione digitale.
 
 <sup>3</sup>
 
@@ -250,9 +255,19 @@ Al fine di raggiungere questi obiettivi, l’UST assume le funzioni seguenti:
 
 - a. mette a disposizione di un vasto pubblico informazioni statistiche, analizza dati statistici per cerchie specifiche di utenti e offre consulenze alle cerchie interessate alla statistica;
 - b. prepara e mette in atto le decisioni per una politica coerente nel settore della statistica pubblica ed elabora il programma statistico quadriennale;
-- c. progetta, organizza e realizza rilevazioni statistiche, gestisce un pool di dati;
-- d. cura la stretta collaborazione e lo scambio di conoscenze con la scienza e la ricerca;
-- e. provvede all’integrazione della statistica svizzera nel sistema internazionale, in particolare nel sistema statistico dell’Unione Europea.
+- c. progetta, organizza e realizza rilevazioni statistiche e gestisce un pool di dati;
+- d. cura la stretta collaborazione con la scienza, la ricerca e l’economia nei settori della statistica, della gestione dei dati, della scienza dei dati e dell’intelligenza artificiale;
+- e. provvede all’integrazione della statistica svizzera nel sistema internazionale, in particolare nel sistema statistico dell’Unione europea;
+- f. mette a disposizione online un catalogo nazionale dei metadati.
+
+<sup>4</sup>
+
+Assume inoltre, in stretta collaborazione in particolare con gli altri uffici federali, i ruoli istituzionali seguenti di:
+
+- a. amministratore svizzero dei dati (*Swiss Data Steward*) e amministratore dei dati statistici (*Statistics Data Steward*);
+- b. Centro di competenza per la scienza dei dati (DSCC) della Confederazione;
+- c. segreteria della Rete di competenze per l’intelligenza artificiale (CNAI) della Confederazione;
+- d. segreteria per l’Open Government Data dell’Amministrazione federale centrale.
 
 ###### Art. 11 Ufficio federale delle assicurazioni sociali
 
@@ -262,10 +277,10 @@ Al fine di raggiungere questi obiettivi, l’UST assume le funzioni seguenti:
 
 L’UFAS persegue soprattutto gli obiettivi seguenti:
 
-- a.[^32] garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e perdita della persona che si assume il sostentamento e di perdita di guadagno delle persone che prestano il servizio militare, il servizio civile, il servizio di protezione civile;
+- a.[^42] garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e perdita della persona che si assume il sostentamento e di perdita di guadagno delle persone che prestano il servizio militare, il servizio civile, il servizio di protezione civile;
 - b. sviluppare in modo sostenibile le assicurazioni sociali tenendo conto della situazione sociale ed economica e dei suoi cambiamenti;
 - c. sostenere e promuovere la politica a favore delle famiglie, dei giovani, dei bambini e della maternità;
-- d.[^33] ...
+- d.[^43] ...
 - e. impegnarsi per raggiungere un equilibrio sociale tra gruppi di popolazione in grado di fornire prestazioni economiche differenti;
 
 <sup>3</sup>
@@ -277,9 +292,9 @@ Al fine di raggiungere questi obiettivi, l’UFAS assume le funzioni seguenti:
 - c. informa e consiglia nel settore delle assicurazioni sociali;
 - d. promuove, nel settore delle assicurazioni sociali, la collaborazione tra le cerchie interessate. Coordina ed adegua tra loro le varie misure tanto all’interno del proprio settore di competenze quanto con le ulteriori misure sociopolitiche della Confederazione, dei Cantoni, dei Comuni.
 
-###### Art. 12[^34] Ufficio federale della sicurezza alimentare e di veterinaria
+###### Art. 12[^44] Ufficio federale della sicurezza alimentare e di veterinaria
 
-<sup>1</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è il centro di competenza della Confederazione nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale.[^35]
+<sup>1</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è il centro di competenza della Confederazione nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale.[^45]
 
 <sup>2</sup>
 
@@ -291,48 +306,50 @@ Sulla base dei risultati della ricerca scientifica, l’USAV persegue soprattutt
 - d. garantire che gli animali siano indenni da epizoozie trasmissibili ad altri animali e agli esseri umani;
 - e. vigilare sulla protezione degli animali contro i dolori, le sofferenze e le lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato selvatico;
 - f. promuovere l’apertura dei mercati per le derrate alimentari, gli oggetti d’uso, gli animali e i prodotti animali;
-- g.[^36] valutare i prodotti fitosanitari per quanto concerne i loro effetti nocivi sulla salute degli utilizzatori non professionali, dei residenti e degli astanti;
-- h.[^37] garantire che i prodotti fitosanitari siano omologati conformemente alle prescrizioni.
+- g.[^46] valutare i prodotti fitosanitari per quanto concerne i loro effetti nocivi sulla salute degli utilizzatori non professionali, dei residenti e degli astanti;
+- h.[^47] garantire che i prodotti fitosanitari siano omologati conformemente alle prescrizioni.
 
-<sup>3</sup> L’USAV prepara e partecipa all’elaborazione di atti normativi nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale. Controlla e coordina la loro esecuzione.[^38]
+<sup>3</sup> L’USAV prepara e partecipa all’elaborazione di atti normativi nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale. Controlla e coordina la loro esecuzione.[^48]
 
-<sup>4</sup> All’USAV è subordinato in quanto istituto di ricerca l’Istituto di virologia e di immunologia (IVI). L’IVI è il centro di competenza della Confederazione in materia di lotta contro le epizoozie. Si occupa segnatamente della diagnostica, della sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento di impedire danni sanitari ed economici; esso procede parimenti alla registrazione dei vaccini a uso veterinario.
+<sup>4</sup> All’USAV è subordinato, in quanto istituto di ricerca, l’Istituto di virologia e di immunologia (IVI). L’IVI è il centro di competenza della Confederazione in materia di lotta contro le epizoozie. Si occupa segnatamente della diagnostica, della sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento di impedire danni sanitari ed economici.[^49]
 
-<sup>5</sup> All’USAV è aggregata amministrativamente l’Unità federale per la filiera agroalimentare (UFAL). È condotta congiuntamente dai direttori dell’Ufficio federale dell’agricoltura e dell’USAV. Sostiene tali uffici nei compiti di vigilanza sull’esecuzione della legislazione in materia di salute dei vegetali, alimenti per animali, epizoozie, protezione degli animali e derrate alimentari, nonché nell’elaborazione del piano di controllo nazionale pluriennale. Quale organo di coordinamento contribuisce a garantire la sicurezza delle derrate alimentari in tutte le fasi di produzione lungo la catena alimentare.[^39]
+<sup>5</sup> All’USAV è aggregata amministrativamente l’Unità federale per la filiera agroalimentare (UFAL). È condotta congiuntamente dai direttori dell’Ufficio federale dell’agricoltura e dell’USAV. Sostiene tali uffici nei compiti di vigilanza sull’esecuzione della legislazione in materia di salute dei vegetali, alimenti per animali, epizoozie, protezione degli animali e derrate alimentari, nonché nell’elaborazione del piano di controllo nazionale pluriennale. Quale organo di coordinamento contribuisce a garantire la sicurezza delle derrate alimentari in tutte le fasi di produzione lungo la catena alimentare.[^50]
 
-<sup>6</sup> AllʼUSAV è aggregato amministrativamente e tecnicamente il servizio d’omologazione dei prodotti fitosanitari.[^40]
+<sup>6</sup> AllʼUSAV è aggregato amministrativamente e tecnicamente il servizio d’omologazione dei prodotti fitosanitari.[^51]
 
-###### Art. 13[^41]
+###### Art. 13[^52]
 
-###### Art. 14 e 15[^42]
+###### Art. 14 e 15[^53]
 
 # Capitolo 3: Unità amministrative dell’amministrazione federale decentrata
 
-###### Art. 16[^43]
+###### Art. 16[^54]
 
-###### Art. 16a[^44]
+###### Art. 16a[^55]
 
-###### Art. 16b e 16c[^45]
+###### Art. 16b e 16c[^56]
 
-###### Art. 16d[^46] Museo nazionale svizzero
+###### Art. 16d[^57] Museo nazionale svizzero
 
-I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati nella legge del 12 giugno 2009[^47] sui musei e le collezioni.
+I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati nella legge del 12 giugno 2009[^58] sui musei e le collezioni.
 
-###### Art. 16e[^48] Fondazione «Pro Helvetia»
+###### Art. 16e[^59] Fondazione «Pro Helvetia»
 
-<sup>1</sup> I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati nella legge dell’11 dicembre 2009[^49] sulla promozione della cultura.
+<sup>1</sup> I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati nella legge dell’11 dicembre 2009[^60] sulla promozione della cultura.
 
-<sup>2</sup> Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del Codice delle obbligazioni[^50].
+<sup>2</sup> Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del Codice delle obbligazioni[^61].
 
-###### Art. 16f[^51] Istituto svizzero per gli agenti terapeutici
+###### Art. 16f[^62] Istituto svizzero per gli agenti terapeutici
 
 <sup>1</sup> L’Istituto svizzero per gli agenti terapeutici (Swissmedic) con sede a Berna è l’autorità di vigilanza della Confederazione per gli agenti terapeutici.
 
-<sup>2</sup> Il suo statuto, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati dalla legge del 15 dicembre 2000[^52] sugli agenti terapeutici.
+<sup>2</sup> Il suo statuto, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati dalla legge del 15 dicembre 2000[^63] sugli agenti terapeutici.
 
-###### Art. 16g[^53] Commissione di alta vigilanza della previdenza professionale
+###### Art. 16g[^64]
 
-I compiti e l’organizzazione della Commissione di alta vigilanza della previdenza professionale sono disciplinati nella legge federale del 25 giugno 1982[^54] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di organizzazione e di gestione emanato conformemente a tale legge.
+###### Art. 16h[^65] Compenswiss (Fondi di compensazione AVS/AI/IPG)
+
+I compiti e l’organizzazione di Compenswiss (Fondi di compensazione AVS/AI/IPG) sono disciplinati nella legge del 16 giugno 2017[^66] sui fondi di compensazione.
 
 # Capitolo 4: Disposizioni finali
 
@@ -342,11 +359,11 @@ Il Dipartimento emana un regolamento interno ai sensi dell’articolo 29 OLOGA.
 
 ###### Art. 18 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 1988[^55] dell’Ufficio per l’uguaglianza fra donna e uomo è abrogata.
+L’ordinanza istitutiva del 24 febbraio 1988[^67] dell’Ufficio per l’uguaglianza fra donna e uomo è abrogata.
 
 ###### Art. 19 Modifica del diritto vigente
 
-...[^56]
+...[^68]
 
 ###### Art. 20 Entrata in vigore
 
@@ -355,56 +372,68 @@ La presente ordinanza entra in vigore il 1° agosto 20
 [^1]: RS 172.010
 [^2]: RS 172.010.1
 [^3]: Abrogata dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^4]: Introdotta dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^5]: Introdotto dall’all. 2 n. 2 dell’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4501).
-[^6]: Nuovo testo giusta l’art. 13 cpv. 2 dell’O del 14 ott. 2009 sui progetti in favore dei diritti umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
-[^7]: Introdotta dall’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^8]: RS 916.40
+[^4]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^5]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^6]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^7]: Introdotta dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^8]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
 [^9]: Introdotto dall’all. 2 n. 2 dell’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4501).
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: RS 151.3
-[^12]: RS 151.31
-[^13]: Nuovo testo giusta l’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^14]: Nuova espr. giusta l’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^15]: RS 151.1
-[^16]: Nuovo testo giusta l’art. 28 dell’O del 13 apr. 2005 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2010 2653).
-[^17]: Abrogata dal n. I dell’O del 10 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5255).
-[^18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^19]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^20]: Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^21]: Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^22]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^23]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^24]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^25]: Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^26]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^27]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^28]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^29]: Nuovo testo giusta l’all. n. 3 dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^10]: Nuovo testo giusta l’art. 13 cpv. 2 dell’O del 14 ott. 2009 sui progetti in favore dei diritti umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
+[^11]: Introdotta dall’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^12]: RS 916.40
+[^13]: Introdotto dall’all. 2 n. 2 dell’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4501).
+[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^15]: RS 151.3
+[^16]: RS 151.31
+[^17]: Nuovo testo giusta l’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^18]: Nuova espr. giusta l’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^19]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^20]: RS 0.311.35
+[^21]: RS 151.1
+[^22]: RS 311.039.7
+[^23]: RS 172.056.11
+[^24]: Nuovo testo giusta l’art. 28 dell’O del 13 apr. 2005 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2010 2653).
+[^25]: Abrogata dal n. I dell’O del 10 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5255).
+[^26]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^27]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^28]: Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^29]: Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
 [^30]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^31]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^32]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^33]: Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5009).
-[^34]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^35]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^36]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^37]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^38]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^39]: Nuovo testo giusta l’all. 4 n. 1 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^40]: Introdotto dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^41]: Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^42]: Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
-[^43]: Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
-[^44]: Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
-[^45]: Introdotti dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Abrogati dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
-[^46]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^47]: RS 432.30
-[^48]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^49]: RS 442.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2012.
-[^50]: RS 220
-[^51]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta l’all. 6 n. II 12 dell’O del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
-[^52]: RS 812.21
-[^53]: Introdotto dal n. I dell’O del 10 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3321).
-[^54]: RS 831.40
-[^55]: [RU 1988 408]
-[^56]: Le mod. possono essere consultate alla RU 2000 1837.
+[^31]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^32]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^33]: Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^34]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^35]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^36]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^37]: Nuovo testo giusta l’all. n. 3 dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^38]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^39]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^40]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^41]: RS 431.01
+[^42]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^43]: Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5009).
+[^44]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^45]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^46]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^47]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^48]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^49]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^50]: Nuovo testo giusta l’all. 4 n. 1 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^51]: Introdotto dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^52]: Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^53]: Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
+[^54]: Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
+[^55]: Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
+[^56]: Introdotti dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Abrogati dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
+[^57]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^58]: RS 432.30
+[^59]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^60]: RS 442.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2012.
+[^61]: RS 220
+[^62]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta l’all. 6 n. II 12 dell’O del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
+[^63]: RS 812.21
+[^64]: Introdotto dal n. I dell’O del 10 giu. 2011 (RU 2011 3321). Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
+[^65]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^66]: RS 830.2
+[^67]: [RU 1988 408]
+[^68]: Le mod. possono essere consultate alla RU 2000 1837.
