@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2022-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/2334/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/2389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Organisation der Zivil- und Strafrechtspflege
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 26. August 2010 (Stand 1. Mai 2022)
+Vom 26. August 2010 (Stand 1. Januar 2023)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 14 und Art. 445 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^1], auf Art. 4, Art. 5, Art. 54 Abs. 2, Art. 68 Abs. 2 lit. d, Art. 129, Art. 142 Abs. 3 und Art. 356 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^2], auf Art. 6 Abs. 2, Art. 7 Abs. 3 und Art. 8 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009[^3], auf Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^4], auf Art. 13 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^5], auf Art. 2 Abs. 1 des Ordnungsbussengesetzes (OBG) vom 18. März 2016[^6] sowie auf § 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1 der Kantonsverfassung (KV)[^7], \*
+gestützt auf Art. 14 und Art. 445 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^1], Art. 4, Art. 5, Art. 54 Abs. 2, Art. 68 Abs. 2 lit. d, Art. 129, Art. 142 Abs. 3 und Art. 356 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^2], Art. 6 Abs. 2, Art. 7 Abs. 3 und Art. 8 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009[^3], Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^4], Art. 13 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)[^5] sowie gestützt auf § 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1 der Kantonsverfassung (KV)[^6], \*
 
 beschliesst:
 
@@ -139,21 +139,23 @@ beschliesst:
 
 ###### § 14 Personelle Dotation
 
-<sup>1</sup> Das Obergericht besteht aus sieben Mitgliedern und sechs Ersatzmitgliedern.
+<sup>1</sup> Das Obergericht besteht aus sieben Mitgliedern, bei teilweiser Besetzung mit Teilämtern aus höchstens neun Mitgliedern, und sechs Ersatzmitgliedern. \*
 
 <sup>2</sup> Der Kantonsrat legt die Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichts und des Strafgerichts fest.
 
-<sup>3</sup> Er legt für alle Gerichte die Zahl der Voll-, Teil- und Nebenämter sowie die Beschäftigungsgrade der Teilämter fest. Der Beschäftigungsgrad für ein Teilamt beträgt mindestens 50 Prozent.
+<sup>3</sup> Der Kantonsrat legt für alle Gerichte die Zahl der Voll-, Teil- und Nebenämter sowie die Beschäftigungsgrade der Teilämter fest. Der Beschäftigungsgrad für die Präsidien beträgt mindestens 80 Prozent, für ein Teilamt mindestens 50 Prozent. \*
 
-<sup>4</sup> Der Kantonsrat beschliesst die Festlegungen nach den Absätzen 2 und 3 jeweils vor der Wahl auf Antrag des Obergerichts. Das Kantonsgericht und das Strafgericht sind vorgängig durch das Obergericht anzuhören. Das Vorgehen findet sinngemäss auch auf Ersatzwahlen und Teilrücktritte Anwendung.
+<sup>4</sup> Der Kantonsrat beschliesst die Festlegungen nach Abs. 2 und 3 jeweils vor der Wahl auf Antrag des Obergerichts. Das Kantonsgericht und das Strafgericht sind vorgängig durch das Obergericht anzuhören. \*
 
-<sup>5</sup> Das Obergericht kann während der laufenden Amtsperiode, im Rahmen der für ein Gericht gesamthaft festgelegten Stellenprozente und mit Zustimmung der betroffenen Personen, die Beschäftigungsgrade der Richterinnen und Richter bis zu höchstens 20 Stellenprozenten verändern.
+<sup>4a</sup> Bei Ergänzungswahlen während laufender Amtsperiode kann die erweiterte Justizprüfungskommission des Kantonsrats auf Antrag des Obergerichts vollamtliche Richterstellen mit Teilämtern zu je 50 Prozent zur Wahl ausschreiben lassen. Sie teilt dies dem Regierungsrat zwecks Festsetzung der Ergänzungswahl gemäss § 57 Abs. 1 WAG[^7] mit. Die Ausschreibung erfolgt gemäss § 29 Abs. 1 WAG durch die Staatskanzlei. \*
+
+<sup>5</sup> Das Obergericht kann während der laufenden Amtsperiode im Rahmen der für ein Gericht gesamthaft festgelegten Stellenprozente und mit Zustimmung der betroffenen Richterinnen und Richter deren Beschäftigungsrade bis zu höchstens 50 Stellenprozenten verändern. \*
 
 ###### § 15 Wahl - Ordentliche Mitglieder und Ersatzmitglieder
 
 <sup>1</sup> Das Volk wählt die ordentlichen Mitglieder und Ersatzmitglieder der Gerichte.
 
-<sup>2</sup> Der Kantonsrat wählt die Präsidentin oder den Präsidenten aus den vollamtlichen Mitgliedern des betreffenden Gerichts.
+<sup>2</sup> Der Kantonsrat wählt die Präsidentin oder den Präsidenten aus den Mitgliedern des betreffenden Gerichts. \*
 
 ###### § 16 Ausserordentliche Ersatzmitglieder
 
@@ -686,7 +688,13 @@ beschliesst:
 
 <sup>1</sup> Für Amtshandlungen und Dienstleistungen der Justizbehörden ausserhalb von Verfahren sind Gebühren geschuldet, sofern die Gesetzgebung nicht ausdrücklich Kostenfreiheit festlegt.
 
-<sup>2</sup> Das Obergericht regelt die Bemessung und die Höhe der Gebühren in einer Verordnung.
+<sup>2</sup> Gebührenpflichtig ist, wer von einem Gericht, einer Amtsstelle, einer Kommission oder einer Person der Zivil- und Strafrechtspflege eine gesetzlich vorgesehene oder ihm sonst zustehende Dienstleistung bzw. die Abgabe von Daten jeglicher Art verlangt (beispielsweise Abgabe von Kopien, Anonymisierung von Urteilen, Bescheinigungen, Beglaubigungen, Aufbewahrung, Akteneinsichtnahme, jegliche Amtshandlungen gemäss übergeordnetem Recht). \*
+
+<sup>3</sup> Grundlagen für die Festsetzung dieser Gebühren bilden der mit dem Begehren verbundene Zeitaufwand sowie die anfallenden Kosten und Auslagen. \*
+
+<sup>4</sup> Das Obergericht regelt die Bemessung und die Höhe der Gebühren in einer Verordnung. \*
+
+<sup>5</sup> Für die Abgabe eines anonymisierten Entscheides beträgt die Gebühr pro Seite 5.00 Franken, jedoch maximal 100.00 Franken pro Entscheid. Für wissenschaftliche Zwecke oder bei besonders geringem Aufwand kann diese Gebühr angemessen herabgesetzt oder erlassen werden. Die Abgabe von anonymisierten Entscheiden an Amtsstellen erfolgt kostenlos. \*
 
 ## 3.3. Richterinnen und Richter sowie Personal
 
@@ -1362,6 +1370,17 @@ GS 30, 619
 | 27.01.2022 | 01.05.2022 | § 105 Abs. 2 | aufgehoben | GS 2022/024 |
 | 27.01.2022 | 01.05.2022 | § 105 Abs. 3 | eingefügt | GS 2022/024 |
 | 27.01.2022 | 01.05.2022 | § 106 Abs. 1 | geändert | GS 2022/024 |
+| 25.08.2022 | 01.01.2023 | Ingress | geändert | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 14 Abs. 1 | geändert | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 14 Abs. 3 | geändert | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 14 Abs. 4 | geändert | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 14 Abs. 4a | eingefügt | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 14 Abs. 5 | geändert | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 15 Abs. 2 | geändert | GS 2022/058 |
+| 25.08.2022 | 01.01.2023 | § 63 Abs. 2 | geändert | GS 2022/059 |
+| 25.08.2022 | 01.01.2023 | § 63 Abs. 3 | eingefügt | GS 2022/059 |
+| 25.08.2022 | 01.01.2023 | § 63 Abs. 4 | eingefügt | GS 2022/059 |
+| 25.08.2022 | 01.01.2023 | § 63 Abs. 5 | eingefügt | GS 2022/059 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1372,10 +1391,21 @@ GS 30, 619
 | Ingress | 31.01.2019 | 13.04.2019 | geändert | GS 2019/021 |
 | Ingress | 31.01.2019 | 13.04.2019 | geändert | GS 2019/022 |
 | Ingress | 27.01.2022 | 01.05.2022 | geändert | GS 2022/024 |
+| Ingress | 25.08.2022 | 01.01.2023 | geändert | GS 2022/058 |
+| § 14 Abs. 1 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/058 |
+| § 14 Abs. 3 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/058 |
+| § 14 Abs. 4 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/058 |
+| § 14 Abs. 4a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/058 |
+| § 14 Abs. 5 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/058 |
+| § 15 Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/058 |
 | § 33 Abs. 2 | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 46 Abs. 8 | 31.01.2019 | 13.04.2019 | eingefügt | GS 2019/021 |
 | § 53 Abs. 5 | 23.05.2013 | 01.10.2013 | eingefügt | GS 2013/052 |
 | § 62a | 31.08.2017 | 01.01.2018 | eingefügt | GS 2017/052 |
+| § 63 Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/059 |
+| § 63 Abs. 3 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/059 |
+| § 63 Abs. 4 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/059 |
+| § 63 Abs. 5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/059 |
 | § 67a | 31.01.2019 | 13.04.2019 | eingefügt | GS 2019/022 |
 | § 69 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 94 Abs. 1a | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
@@ -1402,8 +1432,8 @@ GS 30, 619
 [^3]: SR 312.1
 [^4]: SR 311.0
 [^5]: SR 281.1
-[^6]: SR 314.1
-[^7]: BGS 111.1
+[^6]: BGS 111.1
+[^7]: BGS 131.1
 [^8]: SR 211.222.32
 [^9]: SR 0.275.11
 [^10]: SR 935.61
