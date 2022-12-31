@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Verordnung vom 1. November 2017 über die Anforderungen an die Energieeffizienz serienmässig hergestellter Anlagen, Fahrzeuge und Geräte (Energieeffizienzverordnung, EnEV)"
 short: "EnEV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Anforderungen an die Energieeffizienz serienmässig herg
 
 (Energieeffizienzverordnung, EnEV)
 
-vom 1. November 2017 (Stand am 1. Januar 2022)
+vom 1. November 2017 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -37,8 +37,8 @@ verordnet:
 In dieser Verordnung bedeuten:
 
 - a. *Inverkehrbringen:* das erstmalige entgeltliche oder unentgeltliche Überlassen von serienmässig hergestellten Anlagen, Fahrzeugen oder Geräten auf dem schweizerischen Markt; dem Inverkehrbringen gleichgestellt ist das erstmalige Anbieten dieser Anlagen, Fahrzeuge oder Geräte;
-- b. *Abgeben:* das weitere gewerbsmässige Verkaufen von serienmässig hergestellten Anlagen, Fahrzeugen oder Geräten auf dem schweizerischen Markt; dem Abgeben gleichgestellt ist das weitere Anbieten dieser Anlagen, Fahrzeuge oder Geräte im Hinblick auf deren gewerbsmässiges Verkaufen;
-- c.[^6] *Anbieten:* jede auf das Inverkehrbringen oder Abgeben gerichtete Tätigkeit wie das Ausstellen in Geschäftsräumen oder an Veranstaltungen, das Abbilden in Werbeprospekten, Katalogen, elektronischen Medien oder durch andere derartige Tätigkeiten.
+- b.[^6] *Abgeben:* das weitere gewerbsmässige Überlassen von serienmässig hergestellten Anlagen, Fahrzeugen oder Geräten auf dem schweizerischen Markt; dem Abgeben gleichgestellt ist das weitere Anbieten dieser Anlagen, Fahrzeuge oder Geräte im Hinblick auf deren gewerbsmässiges Überlassen;
+- c.[^7] *Anbieten:* jede auf das Inverkehrbringen oder Abgeben gerichtete Tätigkeit wie das Ausstellen in Geschäftsräumen oder an Veranstaltungen, das Abbilden in Werbeprospekten, Katalogen, elektronischen Medien oder durch andere derartige Tätigkeiten.
 
 # 2. Kapitel: Anforderungen an das Inverkehrbringen und Abgeben
 
@@ -54,19 +54,19 @@ Die in den Anhängen 1.1–3.2 aufgeführten, serienmässig hergestellten Anlage
 
 ###### Art. 4 Mindestanforderungen
 
-<sup>1</sup> Die Mindestanforderungen an den spezifischen Energieverbrauch, an die Energieeffizienz und an die energieverbrauchsrelevanten Eigenschaften von Anlagen und Geräten sind in den Anhängen 1.1–2.13 festgelegt.[^7]
+<sup>1</sup> Die Mindestanforderungen an den spezifischen Energieverbrauch, an die Energieeffizienz und an die energieverbrauchsrelevanten Eigenschaften von Anlagen und Geräten sind in den Anhängen 1.1–2.14 festgelegt.[^8]
 
 <sup>2</sup> Die Mindestanforderungen gelten auch für Anlagen und Geräte, die für den gewerblichen Eigengebrauch beschafft werden.
 
 ###### Art. 5 Konformitätsbewertungsverfahren
 
-<sup>1</sup> Der spezifische Energieverbrauch, die Energieeffizienz sowie die energieverbrauchsrelevanten Eigenschaften von Anlagen und Geräten werden durch ein Konformitätsbewertungsverfahren ermittelt; die Einzelheiten sind in den Anhängen 1.1–3.2 geregelt.[^8]
+<sup>1</sup> Der spezifische Energieverbrauch, die Energieeffizienz sowie die energieverbrauchsrelevanten Eigenschaften von Anlagen und Geräten werden durch ein Konformitätsbewertungsverfahren ermittelt; die Einzelheiten sind in den Anhängen 1.1–3.2 geregelt.[^9]
 
-<sup>2</sup> Das Konformitätsbewertungsverfahren ist nach einem der in Artikel 8 Ziffer 2 der Richtlinie 2009/125/EG[^9] vorgesehenen Verfahren durchzuführen.
+<sup>2</sup> Das Konformitätsbewertungsverfahren ist nach einem der in Artikel 8 Ziffer 2 der Richtlinie 2009/125/EG[^10] vorgesehenen Verfahren durchzuführen.
 
 ###### Art. 6 Kennzeichnung
 
-<sup>1</sup> Wer die in den Anhängen 1.1–1.22[^10], 3.1[^11] und 3.2 aufgeführten Anlagen und Geräte in Verkehr bringt oder abgibt, muss sie mit der Energieetikette kennzeichnen.[^12]
+<sup>1</sup> Wer die in den Anhängen 1.1–1.22[^11], 3.1[^12] und 3.2 aufgeführten Anlagen und Geräte in Verkehr bringt oder abgibt, muss sie mit der Energieetikette kennzeichnen.[^13]
 
 <sup>2</sup> Die Energieetikette muss in einheitlicher und vergleichbarer Form Auskunft geben über den Verbrauch an Energie und an anderen Ressourcen sowie über den Nutzen bei den massgebenden Betriebsarten; die Einzelheiten sind in den Anhängen nach Absatz 1 geregelt.
 
@@ -121,15 +121,15 @@ Die technischen Unterlagen müssen in einer schweizerischen Amtssprache oder in 
 
 Prüf- und Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen erstellen, müssen:
 
-- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^13] akkreditiert sein;
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^14] akkreditiert sein;
 - b. von der Schweiz im Rahmen von internationalen Übereinkommen anerkannt sein; oder
 - c. durch das Bundesrecht anderweitig ermächtigt sein.
 
-## 2. Abschnitt: Serienmässig hergestellte Personenwagen, Lieferwagen, leichte Sattelschlepper und deren serienmässig hergestellte Bestandteile[^14]
+## 2. Abschnitt: Serienmässig hergestellte Personenwagen, Lieferwagen, leichte Sattelschlepper und deren serienmässig hergestellte Bestandteile[^15]
 
-###### Art. 10[^15] Kennzeichnung bei Personenwagen, Lieferwagen und leichten Sattelschleppern
+###### Art. 10[^16] Kennzeichnung bei Personenwagen, Lieferwagen und leichten Sattelschleppern
 
-<sup>1</sup> Wer einen serienmässig hergestellten Personenwagen, Lieferwagen oder leichten Sattelschlepper im Sinne von Artikel 11 Absatz 2 Buchstabe a, e oder i der Verordnung vom 19. Juni 1995[^16] über die technischen Anforderungen an Strassenfahrzeuge (VTS), der nicht mehr als 2000 Kilometer Fahrleistung aufweist (neuer Personenwagen, neuer Lieferwagen oder neuer leichter Sattelschlepper), in Verkehr bringt oder abgibt, muss ihn mit dem Energieverbrauch und weiteren Eigenschaften gemäss Anhang 4.1 kennzeichnen.
+<sup>1</sup> Wer einen serienmässig hergestellten Personenwagen, Lieferwagen oder leichten Sattelschlepper im Sinne von Artikel 11 Absatz 2 Buchstabe a, e oder i der Verordnung vom 19. Juni 1995[^17] über die technischen Anforderungen an Strassenfahrzeuge (VTS), der nicht mehr als 2000 Kilometer Fahrleistung aufweist (neuer Personenwagen, neuer Lieferwagen oder neuer leichter Sattelschlepper), in Verkehr bringt oder abgibt, muss ihn mit dem Energieverbrauch und weiteren Eigenschaften gemäss Anhang 4.1 kennzeichnen.
 
 <sup>2</sup> Wer einen serienmässig hergestellten Personenwagen Lieferwagen oder leichten Sattelschlepper mit mehr als 2000 Kilometern Fahrleistung in Verkehr bringt oder abgibt und diesen gemäss Anhang 4.1 kennzeichnet, muss die zum Zeitpunkt der Kennzeichnung gültigen Angaben verwenden.
 
@@ -139,7 +139,7 @@ Prüf- und Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen ers
 
 <sup>2</sup> Das Bundesamt für Strassen stellt die dafür notwendigen Daten zur Verfügung.
 
-<sup>3</sup> Das BFE erstellt Datenbanken und Listen, die Angaben nach Anhang 4.1 Ziffern 1–3 der in Verkehr gebrachten oder abgegebenen aktuellen serienmässig hergestellten Personenwagen enthalten. Insbesondere erstellt es Ranglisten nach den Kriterien des Energieverbrauchs und der CO<sub>2</sub>-Emissionen. Es orientiert sich dabei an Anhang II der Richtlinie 1999/94/EG[^17].[^18]
+<sup>3</sup> Das BFE erstellt Datenbanken und Listen, die Angaben nach Anhang 4.1 Ziffern 1–3 der in Verkehr gebrachten oder abgegebenen aktuellen serienmässig hergestellten Personenwagen enthalten. Insbesondere erstellt es Ranglisten nach den Kriterien des Energieverbrauchs und der CO<sub>2</sub>-Emissionen. Es orientiert sich dabei an Anhang II der Richtlinie 1999/94/EG[^18].[^19]
 
 <sup>4</sup> Es stellt die Informationen aus den Datenbanken und die Listen nach Absatz 3 auf dem Internet zur Verfügung und aktualisiert sie regelmässig.
 
@@ -147,30 +147,30 @@ Prüf- und Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen ers
 
 <sup>1</sup>
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlässt folgende Bestimmungen zu Anhang 4.1:[^19]
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlässt folgende Bestimmungen zu Anhang 4.1:[^20]
 
 - a. Es legt die Grenzen der Energieeffizienz-Kategorien fest.
-- b.[^20] Es legt den Durchschnitt der CO<sub>2</sub>-Emissionen aufgrund der erstmals immatrikulierten serienmässig hergestellten Personenwagen fest.
+- b.[^21] Es legt den Durchschnitt der CO<sub>2</sub>-Emissionen aufgrund der erstmals immatrikulierten serienmässig hergestellten Personenwagen fest.
 - c. Es legt die Faktoren zur Berechnung der Benzinäquivalente und der Primärenergie-Benzinäquivalente sowie der CO<sub>2</sub>-Emissionen aus der Treibstoff- und der Strombereitstellung fest. Es berücksichtigt dabei die neuen Erkenntnisse der Wissenschaft und der Technik und die internationale Entwicklung.
-- d.[^21] …
+- d.[^22] …
 
 <sup>2</sup> Es passt die Festlegungen nach Absatz 1 jährlich an. Die Anpassungen werden jeweils bis zum 31. Juli des laufenden Jahres bekannt gegeben und auf den 1. Januar des Folgejahres in Kraft gesetzt.
 
-<sup>3</sup> Als erstmals immatrikulierte Personenwagen gelten typengenehmigte Personenwagen, die ihren Energieverbrauch ausweisen müssen (Art. 97 Abs. 4 VTS[^22]) und die innerhalb eines Jahres bis zum 31. Mai des Vorjahres erstmals in der Schweiz immatrikuliert wurden.[^23]
+<sup>3</sup> Als erstmals immatrikulierte Personenwagen gelten Personenwagen, die ihren Energieverbrauch ausweisen müssen (Art. 97 Abs. 4 VTS[^23]) und die innerhalb eines Jahres bis zum 31. Mai des Vorjahres erstmals in der Schweiz immatrikuliert wurden.[^24]
 
-###### Art. 12a[^24] Biogener Anteil des Treibstoffgemischs aus Erdgas und Biogas
+###### Art. 12a[^25] Biogener Anteil des Treibstoffgemischs aus Erdgas und Biogas
 
 <sup>1</sup> Bei Personenwagen, Lieferwagen und leichten Sattelschleppern, die mit dem Treibstoffgemisch aus Erdgas und Biogas betrieben werden können, gelten die CO<sub>2</sub>-Emissionen, die aus der Verwendung des anerkannten biogenen Anteils dieses Treibstoffgemischs stammen, als nicht klimarelevant.
 
 <sup>2</sup> Der anerkannte biogene Anteil beträgt 20 Prozent.
 
-###### Art. 13[^25] Inverkehrbringen und Abgeben von Reifen
+###### Art. 13[^26] Inverkehrbringen und Abgeben von Reifen
 
-Wer Reifen der Klassen C1, C2 oder C3 gemäss der Verordnung (EU) 2020/740[^26] in die Schweiz importiert oder in der Schweiz in Verkehr bringt oder abgibt, muss die Anforderungen nach Anhang 4.2 erfüllen.[^27]
+Wer Reifen der Klassen C1, C2 oder C3 gemäss der Verordnung (EU) 2020/740[^27] in die Schweiz importiert oder in der Schweiz in Verkehr bringt oder abgibt, muss die Anforderungen nach Anhang 4.2 erfüllen.[^28]
 
 # 3. Kapitel: Vollzug
 
-###### Art. 14[^28] Kontrolle und Massnahmen
+###### Art. 14[^29] Kontrolle und Massnahmen
 
 <sup>1</sup> Das BFE kontrolliert auf geeignete Weise und in angemessenem Umfang, ob die in Verkehr gebrachten oder abgegebenen serienmässig hergestellten Anlagen, Fahrzeuge und Geräte sowie deren serienmässig hergestellte Bestandteile den Vorschriften dieser Verordnung entsprechen. Es führt zu diesem Zweck Stichproben durch und verfolgt begründete Hinweise, wonach Vorschriften dieser Verordnung nicht eingehalten werden.
 
@@ -180,7 +180,7 @@ Es kann im Rahmen der Kontrolltätigkeit insbesondere:
 
 - a. von den Herstellern, Importeuren und Händlern den Zugang zu den Unterlagen und Informationen verlangen, die für die Kontrolle erforderlich sind;
 - b. die Grundstücke, Gebäude, Betriebe, Räume, Anlagen und sonstige Infrastrukturen während der üblichen Arbeitszeit betreten;
-- c.[^29] für Anlagen und Geräte eine energietechnische Überprüfung (Konformitätsüberprüfung) anordnen; die Hersteller, Importeure und Händler haben dem BFE die dazu erforderlichen Anlagen und Geräte unentgeltlich zur Verfügung zu stellen.
+- c.[^30] für Anlagen und Geräte eine energietechnische Überprüfung (Konformitätsüberprüfung) anordnen; die Hersteller, Importeure und Händler haben dem BFE die dazu erforderlichen Anlagen und Geräte unentgeltlich zur Verfügung zu stellen.
 
 <sup>3</sup>
 
@@ -190,13 +190,13 @@ Ergibt die Kontrolle, dass Vorschriften dieser Verordnung verletzt sind, so verf
 - b. die Behebung der Verletzung, den Rückruf, die Beschlagnahme und die Einziehung einer Anlage, eines Fahrzeugs oder eines Gerätes oder eines Bestandteils davon verfügen;
 - c. die von ihm getroffenen Massnahmen veröffentlichen.
 
-<sup>4</sup> Ergibt die Kontrolle, dass die Anlagen oder Geräte den Anforderungen dieser Verordnung nicht entsprechen, so trägt die Person, die diese in Verkehr gebracht oder abgegeben hat, die im Rahmen der Kontrolle entstandenen Kosten.[^30]
+<sup>4</sup> Ergibt die Kontrolle, dass die Anlagen oder Geräte den Anforderungen dieser Verordnung nicht entsprechen, so trägt die Person, die diese in Verkehr gebracht oder abgegeben hat, die im Rahmen der Kontrolle entstandenen Kosten.[^31]
 
-###### Art. 15[^31]
+###### Art. 15[^32]
 
 # 4. Kapitel: Strafbestimmungen
 
-###### Art. 16[^32]
+###### Art. 16[^33]
 
 Nach Artikel 70 Absätze 1 Buchstabe g und 2 EnG wird bestraft, wer Produkte, die nicht unter diese Verordnung fallen, mit Etiketten, Zeichen, Symbolen oder Beschriftungen versieht, die zu einer Verwechslung führen können mit:
 
@@ -209,9 +209,9 @@ Nach Artikel 70 Absätze 1 Buchstabe g und 2 EnG wird bestraft, wer Produkte, di
 
 Die Änderung anderer Erlasse wird in Anhang 5 geregelt.
 
-###### Art. 17a[^33] Übergangsbestimmung zu Artikel 12
+###### Art. 17a[^34] Übergangsbestimmung zu Artikel 12
 
-<sup>1</sup> Für Personenwagen, die noch nicht über nach dem aktuellen Messverfahren gemäss Artikel 97 Absatz 5 VTS[^34] gemessene Werte verfügen, kann das UVEK eigene Energieeffizienz-Kategorien und eine besondere Kennzeichnung vorsehen.
+<sup>1</sup> Für Personenwagen, die noch nicht über nach dem aktuellen Messverfahren gemäss Artikel 97 Absatz 5 VTS[^35] gemessene Werte verfügen, kann das UVEK eigene Energieeffizienz-Kategorien und eine besondere Kennzeichnung vorsehen.
 
 <sup>2</sup> Die Festlegungen nach Artikel 12 Absatz 1 werden 2019 bis zum 30. November bekannt gegeben und auf den 1. Januar 2020 in Kraft gesetzt.
 
@@ -221,13 +221,13 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 Anhang 1.1
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Kühlgeräte
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für netzbetriebene Kühlgeräte mit einem Gesamtrauminhalt von mehr als 10 Litern und höchstens 1500 Litern nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2019[^35].
+- 1.1 Dieser Anhang gilt für netzbetriebene Kühlgeräte mit einem Gesamtrauminhalt von mehr als 10 Litern und höchstens 1500 Litern nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2019[^36].
 - 1.2 Ausgenommen sind die Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/2019.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) 2019/2019.
 
@@ -241,7 +241,7 @@ Anhang 1.1
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Kühlgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) 2019/2019 sowie den Anhängen II und IV der Delegierten Verordnung (EU) 2019/2016[^36] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Kühlgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) 2019/2019 sowie den Anhängen II und IV der Delegierten Verordnung (EU) 2019/2016[^37] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle ein Kühl- gerät anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) 2019/2019 sowie nach Anhang IX Ziffer 2 der Delegierten Verordnung (EU) 2019/2016 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
@@ -250,21 +250,19 @@ Anhang 1.1
 - 4.2 Die Vorgaben für die bereitzustellenden Informationen bei visuell wahrnehmbarer Werbung, bei technischem Werbematerial für den Fernabsatz und beim Telemarketing richten sich nach Anhang VII der Delegierten Verordnung (EU) 2019/2016.
 - 4.3 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2016.
 
-## 5 Übergangsbestimmungen
+## 5 Übergangsbestimmung
 
-- 5.1 Kühlgeräte, welche die ab 1. März 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
-- 5.2 Kühlgeräte, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
-- 5.3 Kühlgeräte, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
+- Kühlgeräte, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
 
 Anhang 1.2
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltswaschmaschinen und Haushaltswaschtrockner
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für netzbetriebene Haushaltswaschmaschinen und Haushaltswaschtrockner nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2023[^37].
+- 1.1 Dieser Anhang gilt für netzbetriebene Haushaltswaschmaschinen und Haushaltswaschtrockner nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2023[^38].
 - 1.2 Ausgenommen sind die Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/2023.
 - 1.3 Von den Anforderungen nach Anhang II Artikel 1–6 und 9 Ziffer 1 Buchstaben a und c Ziffer 2 Buchstaben i und vii der Verordnung (EU) 2019/2023 ausgenommen sind die Geräte nach Artikel 1 Absatz 3 der Verordnung (EU) 2019/2023.
 - 1.4 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) 2019/2023.
@@ -275,7 +273,7 @@ Anhang 1.2
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushaltswaschmaschinen und Haushaltswaschtrockner nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II, III und VI der Verordnung (EU) 2019/2023 sowie den Anhängen II, IV und VI der Delegierten Verordnung (EU) 2019/2014[^38] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushaltswaschmaschinen und Haushaltswaschtrockner nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II, III und VI der Verordnung (EU) 2019/2023 sowie den Anhängen II, IV und VI der Delegierten Verordnung (EU) 2019/2014[^39] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Haushaltswaschmaschine oder einen Haushaltswaschtrockner anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) 2019/2023 sowie nach Anhang IX Ziffer 2 der Delegierten Verordnung (EU) 2019/2014 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
@@ -284,15 +282,14 @@ Anhang 1.2
 - 4.2 Die Vorgaben für die bereitzustellenden Informationen bei visuell wahrnehmbarer Werbung, bei technischem Werbematerial für den Fernabsatz und beim Telemarketing richten sich nach Anhang VII der Delegierten Verordnung (EU) 2019/2014.
 - 4.2 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2014.
 
-## 5 Übergangsbestimmungen
+## 5 Übergangsbestimmung
 
-- 5.1 Haushaltswaschmaschinen und Haushaltswaschtrockner, welche die ab 1. März 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
-- 5.2 Haushaltswaschmaschinen und Haushaltswaschtrockner, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
-- 5.3 Haushaltswaschmaschinen und Haushaltswaschtrockner, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
+- Haushaltswaschmaschinen und Haushaltswaschtrockner, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+- [tab]
 
 Anhang 1.3
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltswäschetrockner
 
@@ -300,11 +297,13 @@ Anhang 1.3
 
 - 1.1 Dieser Anhang gilt für netzbetriebene Haushaltswäschetrockner.
 - 1.2 Ausgenommen sind Haushaltswäschetrockner, die auch mit anderen Energiequellen betrieben werden können.
-- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 932/2012[^39].
+- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 932/2012[^40].
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Haushaltswäschetrockner nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn ihr Energieeffizienzindex (EEI) gemäss Anhang II Ziffer 1 der Delegierten Verordnung (EU) Nr. 932/2012[^40] unter 42 liegt.
+- 2.1 Haushaltswäschetrockner nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 42 liegt.
+- 2.2 Ab 1. Januar 2024 dürfen Haushaltswäschetrockner nach Ziffer 1 mit einer Trocknungsleistung von bis zu 4 kg pro Stunde (Standard-Baumwollprogramm bei vollständiger Befüllung) nur in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 24 liegt.
+- 2.3 Ab 1. Januar 2024 dürfen Haushaltswäschetrockner nach Ziffer 1 mit einer Trocknungsleistung über 4 kg pro Stunde (Standard-Baumwollprogrammdauer bei vollständiger Befüllung) nur in Verkehr gebracht und abgegeben werden, wenn ihr EEI gemäss Anhang II Ziffer 1 der Verordnung (EU) 932/2012 unter 32 liegt.
 
 ## 3 Konformitätsbewertungsverfahren
 
@@ -316,11 +315,16 @@ Anhang 1.3
 - 4.1 Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen nach den Anhängen I–IV, VI und VII der Delegierten Verordnung (EU) Nr. 392/2012[^42] vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 - 4.2 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) Nr. 392/2012.
 
+## 5 Übergangsbestimmung
+
+- Haushaltswäschetrockner, welche die ab 1. Januar 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+- [tab]
+
 Anhang 1.4
 
 Anhang 1.5
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltsgeschirrspüler
 
@@ -345,15 +349,14 @@ Anhang 1.5
 - 4.2 Die Vorgaben für die bereitzustellenden Informationen bei visuell wahrnehmbarer Werbung, bei technischem Werbematerial für den Fernabsatz und beim Telemarketing richten sich nach Anhang VII der Delegierten Verordnung (EU) 2019/2017.
 - 4.3 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2017.
 
-## 5 Übergangsbestimmungen
+## 5 Übergangsbestimmung
 
-- 5.1 Haushaltsgeschirrspüler, welche die ab 1. März 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
-- 5.2 Haushaltsgeschirrspüler, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
-- 5.3 Haushaltsgeschirrspüler, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
+- Haushaltsgeschirrspüler, welche die ab 1. März 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+- [tab]
 
 Anhang 1.6
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltselektrobacköfen
 
@@ -379,10 +382,11 @@ Anhang 1.6
 
 - 4.1 Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen nach den Anhängen I–VI der Delegierten Verordnung (EU) Nr. 65/2014[^47] vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 - 4.2 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VII der Delegierten Verordnung (EU) Nr. 65/2014.
+- [tab]
 
 Anhang 1.7
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltsdunstabzugshauben
 
@@ -415,7 +419,7 @@ Anhang 1.7
 
 Anhang 1.8
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Staubsauger
 
@@ -433,12 +437,13 @@ Anhang 1.8
 
 - 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Staubsauger nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 666/2013[^53] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Staubsauger anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EU) Nr. 666/2013 erfüllen.
+- [tab]
 
 Anhänge 1.9–1.11
 
 Anhang 1.12
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von elektronischen Displays
 
@@ -464,14 +469,14 @@ Anhang 1.12
 - 4.2 Die Vorgaben für die bereitzustellenden Informationen bei visuell wahrnehmbarer Werbung, bei technischem Werbematerial für den Fernabsatz und beim Telemarketing richten sich nach Anhang VII der Delegierten Verordnung (EU) 2019/2013.
 - 4.3 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VIII der Delegierten Verordnung (EU) 2019/2013.
 
-## 5 Übergangsbestimmungen
+## 5 Übergangsbestimmung
 
-- 5.1 Elektronische Displays, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
-- 5.2 Elektronische Displays, welche die ab 1. März 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2023 abgegeben werden.
+- Elektronische Displays, welche die ab 1. März 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2023 abgegeben werden.
+- [tab]
 
 Anhang 1.13
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Raumklimageräte und Komfortventilatoren
 
@@ -498,11 +503,12 @@ Anhang 1.13
 
 ## 5 Übergangsbestimmung
 
+- [tab]
 - Raumklimageräte und Komfortventilatoren, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4.2 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Geräte mit bisherigen Etiketten dürfen ab diesem Datum noch während zwei Jahren abgegeben werden.
 
 Anhang 1.14
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener gewerblicher Kühllagerschränke, Schnellkühler/-froster, Verflüssigungssätze und Prozesskühler
 
@@ -541,10 +547,11 @@ Anhang 1.14
 
 - 5.1 Geräte, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht und abgegeben werden.
 - 5.2 Geräte, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4.2 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Geräte mit bisherigen Etiketten dürfen ab diesem Datum noch während zwei Jahren abgegeben werden.
+- [tab]
 
 Anhang 1.15
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Warmwasserbereitern und Warmwasserspeichern
 
@@ -557,8 +564,8 @@ Anhang 1.15
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
 - 2.1 Warmwasserbereiter nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang II der Verordnung (EU) Nr. 814/2013[^65] erfüllen.
-- 2.2 …
-- 2.3 Warmwasserspeicher mit einem Speichervolumen ≤ 500 Liter dürfen nur noch in Verkehr gebracht und abgegeben werden, wenn ihre Warmhalteverluste nicht grösser sind als die für Geräte der Klasse B gemäss Anhang II Ziffer 2 der Delegierten Verordnung (EU) Nr. 812/2013[^66] zulässigen Werte.
+- 2.2 Elektrische konventionelle Warmwasserbereiter nach Ziffer 1 mit einem Speichervolumen ≥ 150 Liter dürfen nur noch in Verkehr gebracht und abgegeben werden, wenn ihre Warmwasserbereitungs-Energieeffizienz nicht kleiner ist, als die für Geräte der Klasse B gemäss Anhang II Ziffer 2 der Delegierten Verordnung (EU) Nr. 812/2013[^66] zulässigen Werte. Ausgenommen sind Einbau-Warmwasserbereiter mit Abmessungen nach dem Schweizer Mass-System (SMS).
+- 2.3 Warmwasserspeicher mit einem Speichervolumen ≤ 500 Liter dürfen nur noch in Verkehr gebracht und abgegeben werden, wenn ihre Warmhalteverluste nicht grösser sind als die für Geräte der Klasse B gemäss Anhang II Ziffer 2 der Delegierten Verordnung (EU) Nr. 812/2013 zulässigen Werte.
 - 2.4 Warmwasserspeicher mit einem Speichervolumen von > 500 bis ≤ 2000 Liter dürfen nur noch in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II Ziffer 2 der Delegierten Verordnung (EU) Nr. 814/2013 erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
@@ -574,14 +581,14 @@ Anhang 1.15
   - b. Bezüglich des Zeitplans für die Inkraftsetzung der neuen Etiketten und ihrer Gestaltung gelten die Vorschriften nach Artikel 3 der Delegierten Verordnung (EU) Nr. 812/2013.
   - c. Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang X der Delegierten Verordnung (EU) Nr. 812/2013.
 
-## 5 Übergangsbestimmungen
+## 5 Übergangsbestimmung
 
-- 5.1 Warmwasserbereiter und Warmwasserspeicher, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht und abgegeben werden.
-- 5.2 Warmwasserbereiter und Warmwasserspeicher, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4 Buchstabe b nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Geräte mit bisherigen Etiketten dürfen ab diesem Datum noch während zwei Jahren abgegeben werden.
+- Elektrische konventionelle Warmwasserbereiter nach Ziffer 1, welche die ab 1. Januar 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+- [tab]
 
 Anhang 1.16
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Raumheizgeräten und Kombiheizgeräten
 
@@ -594,7 +601,7 @@ Anhang 1.16
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
 - 2.1 Raumheizgeräte und Kombiheizgeräte nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang II der Verordnung (EU) Nr. 813/2013[^70] erfüllen.
-- 2.2 …
+- 2.2 Ab 1. Januar 2024 dürfen elektrische Raumheizgeräte mit Heizkessel und elektrische Kombiheizgeräte mit Heizkessel nach Ziffer 1 in Verkehr gebracht und abgegeben werden, wenn ihr jahreszeitbedingte Raumheizungs-Energieeffizienz gemäss Anhang III der Verordnung (EU) Nr. 813/2013 über 40 Prozent liegt. Ausgenommen sind Geräte für unterirdische Schutz- und Militärbauten.
 
 ## 3 Konformitätsbewertungsverfahren
 
@@ -609,14 +616,14 @@ Anhang 1.16
   - b. Bezüglich des Zeitplans für die Inkraftsetzung der neuen Etiketten und ihrer Gestaltung gelten die Vorschriften nach Artikel 3 der Delegierten Verordnung (EU) Nr. 811/2013.
   - c. Die Angaben nach Anhang II Ziffer 5 Buchstabe c der Verordnung (EU) Nr. 813/2013[^73] sind dauerhaft auf dem Heizgerät anzubringen.
 
-## 5 Übergangsbestimmungen
+## 5 Übergangsbestimmung
 
-- 5.1 Raumheizgeräte und Kombiheizgeräte, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht und abgegeben werden.
-- 5.2 Raumheizgeräte und Kombiheizgeräte, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4 Buchstabe b nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Raumheizgeräte und Kombiheizgeräte mit bisherigen Etiketten dürfen ab diesem Datum noch während zwei Jahren abgegeben werden.
+- Elektrische Raumheizgeräte mit Heizkessel und elektrische Kombiheizgeräte mit Heizkessel nach Ziffer 1, welche die ab 1. Januar 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+- [tab]
 
 Anhang 1.17
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Lüftungsanlagen
 
@@ -640,10 +647,11 @@ Anhang 1.17
 
 - 4.1 Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen nach den Anhängen II–VIII der Delegierten Verordnung (EU) Nr. 1254/2014[^77] vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 - 4.2 Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VII der Delegierten Verordnung (EU) Nr. 1254/2014.
+- [tab]
 
 Anhang 1.18
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Einzelraumheizgeräten
 
@@ -655,45 +663,52 @@ Anhang 1.18
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Einzelraumheizgeräte nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang II der Verordnung (EU) Nr. 2015/1188[^79] erfüllen.
+- 2.1 Einzelraumheizgeräte nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang II der Verordnung (EU) 2015/1188 erfüllen.
+- 2.2 Ab 1. Januar 2024 dürfen elektrische Einzelraumheizgeräte mit Ausnahme von gewerblich genutzter Einzelraumheizgeräten nach Ziffer 1 in Verkehr gebracht und abgegeben werden, wenn ihr Raumheizungs-Jahresnutzungsgrad gemäss Anhang III der Verordnung (EU) 2015/1188 nicht unter 39 Prozent liegt. Ausgenommen sind Kirchenbankheizungen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die Eigenschaften der Einzelraumheizgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) Nr. 2015/1188[^80] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die Eigenschaften der Einzelraumheizgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) Nr. 2015/1188[^79] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle ein Einzelraumheizgerät anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) Nr. 2015/1188 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
 
 -
-  Bei Einzelraumheizgeräten mit einer Nennwärmeleistung von höchstens 50 kW nach Artikel 1 der Delegierten Verordnung (EU) Nr. 2015/1186[^81] gilt:
+  Bei Einzelraumheizgeräten mit einer Nennwärmeleistung von höchstens 50 kW nach Artikel 1 der Delegierten Verordnung (EU) Nr. 2015/1186[^80] gilt:
   - a. Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen nach den Anhängen II–VI und VIII der Delegierten Verordnung (EU) Nr. 2015/1186 vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
   - b. Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VII der Delegierten Verordnung (EU) Nr. 2015/1186.
 
+## 5 Übergangsbestimmung
+
+- Elektrische Einzelraumheizgeräte mit Ausnahme von gewerblich genutzten Einzelraumheizgeräten nach Ziffer 1, welche die ab 1. Januar 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+  - [tab]
+  - [tab]
+
 Anhang 1.19
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Festbrennstoff-Einzelraumheizgeräten
 
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Festbrennstoff-Einzelraumheizgeräte mit einer Nennwärmeleistung von höchstens 50 kW.
-- 1.2 Ausgenommen sind Festbrennstoff-Einzelraumheizgeräte nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 2015/1185[^82].
+- 1.2 Ausgenommen sind Festbrennstoff-Einzelraumheizgeräte nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 2015/1185[^81].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) Nr. 2015/1185.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Ab 1. Januar 2022 dürfen Festbrennstoff-Einzelraumheizgeräte nach Ziffer 1 in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang II der Verordnung (EU) Nr. 2015/1185[^83] erfüllen.
+- Ab 1. Januar 2022 dürfen Festbrennstoff-Einzelraumheizgeräte nach Ziffer 1 in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang II der Verordnung (EU) Nr. 2015/1185[^82] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die Eigenschaften der Festbrennstoff-Einzelraumheizgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) Nr. 2015/1185[^84] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die Eigenschaften der Festbrennstoff-Einzelraumheizgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) Nr. 2015/1185[^83] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle ein Festbrennstoff-Einzelraumheizgerät anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) Nr. 2015/1185 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
 
 -
-  Bei Festbrennstoff-Einzelraumheizgeräten nach Artikel 1 der Delegierten Verordnung (EU) Nr. 2015/1186[^85] gilt:
+  Bei Festbrennstoff-Einzelraumheizgeräten nach Artikel 1 der Delegierten Verordnung (EU) Nr. 2015/1186[^84] gilt:
   - a. Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen nach den Anhängen II–VI und VIII der Delegierten Verordnung (EU) Nr. 2015/1186 vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
   - b. Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VII der Delegierten Verordnung (EU) Nr. 2015/1186.
 
@@ -703,14 +718,14 @@ Anhang 1.19
 
 Anhang 1.20
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Festbrennstoffkesseln
 
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Festbrennstoffkessel mit einer Nennwärmeleistung von bis zu 500 kW.
-- 1.2 Ausgenommen sind Festbrennstoffkessel nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 2015/1189[^86].
+- 1.2 Ausgenommen sind Festbrennstoffkessel nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 2015/1189[^85].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) Nr. 2015/1189.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
@@ -719,13 +734,13 @@ Anhang 1.20
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die Eigenschaften der Festbrennstoffkessel nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) Nr. 2015/1189[^87] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die Eigenschaften der Festbrennstoffkessel nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) Nr. 2015/1189[^86] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Festbrennstoffkessel anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) Nr. 2015/1189 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
 
 -
-  Bei Festbrennstoffkesseln mit einer Nennwärmeleistung von höchstens 70 kW nach Artikel 1 der Delegierten Verordnung (EU) Nr. 2015/1187[^88] gilt:
+  Bei Festbrennstoffkesseln mit einer Nennwärmeleistung von höchstens 70 kW nach Artikel 1 der Delegierten Verordnung (EU) Nr. 2015/1187[^87] gilt:
   - a. Die Angabe der energieverbrauchsrelevanten Eigenschaften und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen nach den Anhängen II–VI, VIII und IX der Delegierten Verordnung (EU) Nr. 2015/1187 vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
   - b. Bezüglich des Zeitplans für die Inkraftsetzung der neuen Etiketten und ihrer Gestaltung gelten die Vorschriften nach Artikel 3 der Delegierten Verordnung (EU) Nr. 2015/1187.
   - c. Die für den Internetverkauf massgebenden Vorgaben richten sich nach Anhang VII der Delegierten Verordnung (EU) Nr. 2015/1187.
@@ -737,13 +752,13 @@ Anhang 1.20
 
 Anhang 1.21
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von netzbetriebenen Kühlgeräten mit Direktverkaufsfunktion
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für netzbetriebene Kühlgeräte mit Direktverkaufsfunktion nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2024[^89].
+- 1.1 Dieser Anhang gilt für netzbetriebene Kühlgeräte mit Direktverkaufsfunktion nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2024[^88].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/2024.
 - 1.3 Von den Anforderungen nach Anhang II Artikel 1 und 3 Buchstabe k ausgenommen sind die Geräte nach Artikel 1 Absatz 3 der Verordnung (EU) 2019/2024.
 - 1.4 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2019/2024.
@@ -758,7 +773,7 @@ Anhang 1.21
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Kühlgeräte mit Direktverkaufsfunktion nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) 2019/2024 sowie den Anhängen II und IV der Delegierten Verordnung (EU) 2019/2018[^90] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Kühlgeräte mit Direktverkaufsfunktion nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II und III der Verordnung (EU) 2019/2024 sowie den Anhängen II und IV der Delegierten Verordnung (EU) 2019/2018[^89] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle ein Kühlgerät mit Direktverkaufsfunktion anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) 2019/2024 sowie nach Anhang IX Ziffer 2 der Delegierten Verordnung (EU) 2019/2018 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
@@ -774,13 +789,13 @@ Anhang 1.21
 
 Anhang 1.22
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Lichtquellen und separaten Betriebsgeräten
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Lichtquellen und separate Betriebsgeräte nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2020[^91].
+- 1.1 Dieser Anhang gilt für Lichtquellen und separate Betriebsgeräte nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/2020[^90].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/2020.
 - 1.3 Für Geräte nach Artikel 1 Absatz 3 der Verordnung (EU) 2019/2020 gelten die Anforderungen nach Anhang II Artikel 3 Buchstabe e der Verordnung (EU) 2019/2020.
 - 1.4 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2019/2020.
@@ -791,7 +806,7 @@ Anhang 1.22
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Lichtquellen und separaten Betriebsgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II, III und V der Verordnung (EU) 2019/2020 und dem Anhang II der Delegierten Verordnung (EU) 2019/2015[^92] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Lichtquellen und separaten Betriebsgeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II, III und V der Verordnung (EU) 2019/2020 und dem Anhang II der Delegierten Verordnung (EU) 2019/2015[^91] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Lichtquelle oder ein separates Betriebsgerät anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffern 1 und 2 der Verordnung (EU) 2019/2020 sowie nach Anhang IX Ziffer 2 der Delegierten Verordnung (EU) 2019/2015 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs und Kennzeichnung
@@ -802,51 +817,51 @@ Anhang 1.22
 
 ## 5 Übergangsbestimmung
 
-- 5.1 Lichtquellen und separate Betriebsgeräte, welche die ab 1. September 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2022 abgegeben werden.
-- 5.2 Lichtquellen, welche die ab 1. September 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. August 2025 abgegeben werden.
-- 5.3 Lichtquellen, welche die Anforderungen an die Kennzeichnung gemäss Ziffer 4 nicht erfüllen, dürfen ab Datum der Inkraftsetzung der neuen Etiketten nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2022 abgegeben werden.
+- Lichtquellen, welche die ab 1. September 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. August 2025 abgegeben werden.
+- [tab]
 
 Anhang 2.1
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener elektrischer und elektronischer Haushalts- und Bürogeräte im Bereitschafts- und Aus-Zustand
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für netzbetriebene elektrische und elektronische Haushalts- und Bürogeräte nach Artikel 1 der Verordnung (EG) Nr. 1275/<br> 2008[^93].
+- 1.1 Dieser Anhang gilt für netzbetriebene elektrische und elektronische Haushalts- und Bürogeräte nach Artikel 1 der Verordnung (EG) Nr. 1275/<br> 2008[^92].
 - 1.2
   Ausgenommen sind:
-  - a. informationstechnische Geräte, die nicht der Klasse B nach der Norm EN 55022:2006[^94] entsprechen;
+  - a. informationstechnische Geräte, die nicht der Klasse B nach der Norm EN 55022:2006[^93] entsprechen;
   - b. informationstechnische Geräte, die für den Betrieb mit einer Nennspannung > 300 V ausgelegt sind;
   - c. elektrische und elektronische Haushalts- und Bürogeräte, die mit einem externen Niederspannungsnetzteil, mit einer Ausgangsspannung < 6 V und einer Ausgangsstromstärke ≥ 550 mA in Verkehr gebracht werden;
-  - d. Desktop-Computer, integrierte Desktop-Computer und Notebook-Computer gemäss Artikel 4 der Verordnung (EU) Nr. 617/2013[^95];
-  - e. Fernsehgeräte nach Artikel 7 der Verordnung (EG) Nr. 642/2009[^96].
+  - d. Desktop-Computer, integrierte Desktop-Computer und Notebook-Computer gemäss Artikel 4 der Verordnung (EU) Nr. 617/2013[^94];
+  - e. Fernsehgeräte nach Artikel 7 der Verordnung (EG) Nr. 642/2009[^95].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EG) Nr. 1275/2008.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- 2.1 Haushalts- und Bürogeräte nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II der Verordnung (EG) Nr. 1275/2008[^97] erfüllen.
+- 2.1 Haushalts- und Bürogeräte nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II der Verordnung (EG) Nr. 1275/2008[^96] erfüllen.
 - 2.2 …
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushalts- und Bürogeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang II der Verordnung (EG) Nr. 1275/2008[^98] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushalts- und Bürogeräte nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang II der Verordnung (EG) Nr. 1275/2008[^97] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle ein Haushalts- und ein Bürogerät anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 1 Absatz 2 und Ziffer 2 der Verordnung (EG) Nr. 1275/2008 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Vernetzte Haushalts- und Bürogeräte, das heisst Geräte, die mit einem Netzwerk verbunden werden können oder einen oder mehrere Netzwerk-Ports aufweisen, müssen die Anforderungen an die Produktinformationen gemäss Anhang II Ziffer 7 der Verordnung (EG) Nr. 1275/2008 erfüllen[^99].
+- Vernetzte Haushalts- und Bürogeräte, das heisst Geräte, die mit einem Netzwerk verbunden werden können oder einen oder mehrere Netzwerk-Ports aufweisen, müssen die Anforderungen an die Produktinformationen gemäss Anhang II Ziffer 7 der Verordnung (EG) Nr. 1275/2008 erfüllen[^98].
+- [tab]
 
 Anhang 2.2
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener externer Netzteile
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für netzbetriebene externe Netzteile nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/1782[^100].
+- 1.1 Dieser Anhang gilt für netzbetriebene externe Netzteile nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/1782[^99].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/1782.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) 2019/1782.
 
@@ -866,16 +881,17 @@ Anhang 2.2
 ## 5 Übergangsbestimmungen
 
 - Netzteile, welche die geltenden Anforderungen nicht erfüllen, dürfen ab dem 31. Dezember 2020 nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
+- [tab]
 
 Anhang 2.3
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Computern
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Computer nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 617/2013[^101].
+- 1.1 Dieser Anhang gilt für Computer nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 617/2013[^100].
 - 1.2 Ausgenommen sind die Produktgruppen nach Artikel 1 Absatz 3 der Verordnung (EU) Nr. 617/2013.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) Nr. 617/2013.
 
@@ -894,7 +910,7 @@ Anhang 2.3
 
 Anhang 2.4
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Set-Top-Boxen
 
@@ -902,29 +918,30 @@ Anhang 2.4
 
 -
   Dieser Anhang gilt für netzbetriebene Geräte für den Empfang, die Decodierung und die Aufzeichnung von Radio- und Fernsehsendungen sowie für interaktive Prozesse oder ähnliche Dienste. Es sind dies:
-  - a. komplexe Set-Top-Boxen nach den Anhängen B und F des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^102];
-  - b. einfache Set-Top-Boxen nach den Artikeln 1 und 2 der Verordnung (EG) Nr. 107/2009[^103].
+  - a. komplexe Set-Top-Boxen nach den Anhängen B und F des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^101];
+  - b. einfache Set-Top-Boxen nach den Artikeln 1 und 2 der Verordnung (EG) Nr. 107/2009[^102].
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- 2.1 Set-Top-Boxen nach Ziffer 1 Buchstabe a dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^104] erfüllen.
+- 2.1 Set-Top-Boxen nach Ziffer 1 Buchstabe a dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^103] erfüllen.
 - 2.2 Set-Top-Boxen nach Ziffer 1 Buchstabe a müssen zudem die Anforderungen an die Energieeffizienz im Bereitschafts- und Aus-Zustand gemäss Anhang 2.1 dieser Verordnung erfüllen.
-- 2.3 Set-Top-Boxen nach Ziffer 1 Buchstabe b dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I Ziffern 2–4 und 7 der Verordnung (EG) Nr. 107/2009[^105] erfüllen.
+- 2.3 Set-Top-Boxen nach Ziffer 1 Buchstabe b dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I Ziffern 2–4 und 7 der Verordnung (EG) Nr. 107/2009[^104] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe a anhand der Vorgaben und Methoden nach den Anhängen C und E des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^106] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
-- 3.2 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe b anhand der Vorgaben und Methoden nach Anhang I der Verordnung (EG) Nr. 107/2009[^107] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe a anhand der Vorgaben und Methoden nach den Anhängen C und E des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013[^105] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.2 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Set-Top-Boxen nach Ziffer 1 Buchstabe b anhand der Vorgaben und Methoden nach Anhang I der Verordnung (EG) Nr. 107/2009[^106] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.3 Im Rahmen der Konformitätsüberprüfung der Set-Top-Boxen nach Ziffer 1 Buchstabe a testet die Kontrollstelle eine Set-Top-Box anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte dürfen die vorgeschriebenen Werte des *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU (Version 3.1)* vom 19. Juni 2013 nicht überschreiten.
 - 3.4 Im Rahmen der Konformitätsüberprüfung der Set-Top-Boxen nach Ziffer 1 Buchstabe b testet die Kontrollstelle eine Set-Top-Box anhand der Vorgaben und Methoden nach Ziffer 3.2; die Messwerte müssen die Anforderungen nach Anhang II der Verordnung (EG) Nr. 107/2009 vorgeschriebenen Werte erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
 - Wer Set-Top-Boxen nach Ziffer 1 Buchstabe a in Verkehr bringt oder abgibt, muss dafür sorgen, dass der Energieverbrauch im aktiven Betriebsmodus (P<sub>on</sub> in W) und im vorinstallierten Bereitschaftszustand (P<sub>standby</sub> und P<sub>APD</sub> in W) sowie der jährliche Gesamtenergieverbrauch (TEC in kWh) im Internet frei einsehbar ist.
+- [tab]
 
 Anhang 2.5
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener Haushaltskochmulden
 
@@ -932,56 +949,58 @@ Anhang 2.5
 
 - 1.1 Dieser Anhang gilt für netzbetriebene elektrische Haushaltskochmulden, einschliesslich solcher, die nicht für den Hausgebrauch verkauft werden.
 - 1.2 Ausgenommen sind Haushaltskochmulden, die mit anderen Energiequellen betrieben werden können.
-- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 66/2014[^108].
+- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 66/2014[^107].
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- 2.1 Haushaltskochmulden nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I Ziffer 1.2 der Verordnung (EU) Nr. 66/2014[^109] erfüllen.
+- 2.1 Haushaltskochmulden nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I Ziffer 1.2 der Verordnung (EU) Nr. 66/2014[^108] erfüllen.
 - 2.2 …
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushaltskochmulden nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I Ziffern 1.2 und 2.2 und II Ziffer 2 der Verordnung (EU) Nr. 66/2014[^110] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushaltskochmulden nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I Ziffern 1.2 und 2.2 und II Ziffer 2 der Verordnung (EU) Nr. 66/2014[^109] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Haushaltskochmulde anhand der Vorgaben und Methoden unter Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EU) Nr. 66/2014 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften ist nach Anhang I Ziffer 2 der Verordnung (EU) Nr. 66/2014[^111] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften ist nach Anhang I Ziffer 2 der Verordnung (EU) Nr. 66/2014[^110] vorzunehmen.
+- [tab]
 
 Anhang 2.6
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Ventilatoren
 
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Ventilatoren mit einer Eingangsleistung der Antriebmotoren zwischen 0,125 und 500 kW.
-- 1.2 Ausgenommen sind die Ventilatoren nach Artikel 1 Ziffern 2 und 3 der Verordnung (EU) Nr. 327/2011[^112].
+- 1.2 Ausgenommen sind die Ventilatoren nach Artikel 1 Ziffern 2 und 3 der Verordnung (EU) Nr. 327/2011[^111].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 327/2011.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Ventilatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang I der Verordnung (EU) Nr. 327/2011[^113] erfüllen.
+- Ventilatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang I der Verordnung (EU) Nr. 327/2011[^112] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Ventilatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 327/2011[^114] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Ventilatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 327/2011[^113] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Ventilator anhand der Vorgaben und Methoden unter Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EU) Nr. 327/2011 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 327/2011[^115] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 327/2011[^114] vorzunehmen.
+- [tab]
 
 Anhang 2.7
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Motoren und Frequenzumrichtern
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Motoren und Frequenzumrichter gemäss Artikel 2 Absatz 1 der Verordnung (EU) 2019/1781[^116].
+- 1.1 Dieser Anhang gilt für Motoren und Frequenzumrichter gemäss Artikel 2 Absatz 1 der Verordnung (EU) 2019/1781[^115].
 - 1.2 Von den Anforderungen nach Anhang I Artikel 1 und 2 Ziffern 1, 2, 5–11, 13 ausgenommen sind die Geräte nach Artikel 2 Absätze 2 und 3 der Verordnung (EU) 2019/1781.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 3 der Verordnung (EU) 2019/1781.
 
@@ -1004,98 +1023,101 @@ Anhang 2.7
 
 - 5.1 Motoren und Frequenzumrichter, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 30. Juni 2022 abgegeben werden.
 - 5.2 Motoren, welche die ab 1. Juli 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 30. Juni 2024 abgegeben werden.
+- [tab]
 
 Anhang 2.8
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Nassläufer-Umwälzpumpen
 
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Nassläufer-Umwälzpumpen.
-- 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EG) Nr. 641/2009[^117].
+- 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EG) Nr. 641/2009[^116].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EG) Nr. 641/2009.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Nassläufer-Umwälzpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EG) Nr. 641/2009[^118] erfüllen.
+- Nassläufer-Umwälzpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EG) Nr. 641/2009[^117] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Nassläufer-Umwälzpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang II der Verordnung (EG) Nr. 641/2009[^119] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Nassläufer-Umwälzpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang II der Verordnung (EG) Nr. 641/2009[^118] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Nassläufer-Umwälzpumpe anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EG) Nr. 641/2009 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang I Ziffer 2 der Verordnung (EG) Nr. 641/2009[^120] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang I Ziffer 2 der Verordnung (EG) Nr. 641/2009[^119] vorzunehmen.
+- [tab]
 
 Anhang 2.9
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Wasserpumpen
 
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Wasserpumpen.
-- 1.2 Ausgenommen sind Wasserpumpen nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 547/2012[^121].
+- 1.2 Ausgenommen sind Wasserpumpen nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 547/2012[^120].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) Nr. 547/2012.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Wasserpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II der Verordnung (EU) Nr. 547/2012[^122] erfüllen.
+- Wasserpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II der Verordnung (EU) Nr. 547/2012[^121] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Wasserpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang III der Verordnung (EU) Nr. 547/2012[^123] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Wasserpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang III der Verordnung (EU) Nr. 547/2012[^122] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Wasserpumpe anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) Nr. 547/2012 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang II Ziffer 2 der Verordnung (EU) Nr. 547/2012[^124] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang II Ziffer 2 der Verordnung (EU) Nr. 547/2012[^123] vorzunehmen.
 
 Anhang 2.10
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Leistungstransformatoren
 
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Leistungstransformatoren mit einer Mindestnennleistung von 1 kVA, die in mit 50 Hz betriebenen Stromübertragungs- und Verteilungsnetzen oder in industriellen Anwendungen verwendet werden.
-- 1.2 Ausgenommen sind die Leistungstransformatoren nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 548/2014[^125].
+- 1.2 Ausgenommen sind die Leistungstransformatoren nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 548/2014[^124].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 548/2014.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- 2.1 Leistungstransformatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EU) Nr. 548/2014[^126] erfüllen.
+- 2.1 Leistungstransformatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EU) Nr. 548/2014[^125] erfüllen.
 - 2.2 Ab 1. Juli 2021 sind die Anforderungen der Stufe 2 nach Anhang I der Verordnung (EU) Nr. 548/2014 zu erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Leistungstransformatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 548/2014[^127] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Leistungstransformatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 548/2014[^126] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Leistungstransformator anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EU) Nr. 548/2014 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weitere Produkteinformationen ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 548/2014[^128] anzugeben.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weitere Produkteinformationen ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 548/2014[^127] anzugeben.
 
 ## 5 Übergangsbestimmungen
 
 - 5.1 Leistungstransformatoren, welche die Anforderungen nach Ziffer 2.1 nicht erfüllen, dürfen weder in Verkehr gebracht noch abgegeben werden.
-- 5.2 Ausgenommen von Ziffer 5.1 sind vor dem 31. Dezember 2015 rechtsverbindlich bestellte Leistungstransformatoren nach Anhang I Ziffern 1.2–1.4 und 2 der Verordnung (EU) Nr. 548/2014[^129].
+- 5.2 Ausgenommen von Ziffer 5.1 sind vor dem 31. Dezember 2015 rechtsverbindlich bestellte Leistungstransformatoren nach Anhang I Ziffern 1.2–1.4 und 2 der Verordnung (EU) Nr. 548/2014[^128].
 - 5.3 Geräte, welche die ab 1. Juli 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht oder abgegeben werden.
+- [tab]
 
 Anhang 2.11
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Luftheizungsprodukten, Kühlungsprodukten, Prozesskühlern mit hoher Betriebstemperatur und Gebläsekonvektoren
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren nach Artikel 1 Absatz 1 der Verordnung (EU) 2016/2281[^130].
+- 1.1 Dieser Anhang gilt für Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren nach Artikel 1 Absatz 1 der Verordnung (EU) 2016/2281[^129].
 - 1.2 Ausgenommen sind Geräte, die mindestens eines der Kriterien nach Artikel 1 Absatz 2 der Verordnung (EU) 2016/2281 erfüllen.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2016/2281.
 
@@ -1115,16 +1137,17 @@ Anhang 2.11
 ## 5 Übergangsbestimmungen
 
 - 5.1 Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
+- [tab]
 
 Anhang 2.12
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Servern und Datenspeicherprodukten
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Server und Online-Datenspeicherprodukte nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/424[^131].
+- 1.1 Dieser Anhang gilt für Server und Online-Datenspeicherprodukte nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/424[^130].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/424.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2019/424.
 
@@ -1148,16 +1171,17 @@ Anhang 2.12
 - 5.1 Server und Online-Datenspeicherprodukte, welche die geltenden Anforderungen nicht erfüllen, dürfen ab dem 31. Dezember 2020 nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
 - 5.2 Server und Online-Datenspeicherprodukte, welche die ab 1. März 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
 - 5.3 Server und Online-Datenspeicherprodukte, welche die ab 1. Januar 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2023 abgegeben werden.
+- [tab]
 
 Anhang 2.13
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben von Schweissgeräten
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Schweissgeräte nach Artikel 1 Absätze 1 und 2 der Verordnung (EU) 2019/1784[^132].
+- 1.1 Dieser Anhang gilt für Schweissgeräte nach Artikel 1 Absätze 1 und 2 der Verordnung (EU) 2019/1784[^131].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 3 der Verordnung (EU) 2019/1784.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2019/1784.
 
@@ -1179,12 +1203,43 @@ Anhang 2.13
 
 - 5.1 Schweissgeräte, welche die geltenden Anforderungen nicht erfüllen, dürfen nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2021 abgegeben werden.
 - 5.2 Schweissgeräte, welche die ab 1. Januar 2023 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2023 abgegeben werden.
+- [tab]
+
+Anhang 2.14
+
+(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
+
+# Anforderungen an die Energieeffizienz und an das Inverkehrbringen und Abgeben netzbetriebener gewerblicher Kochfelder, offener Gratinier- oder Warmhalte-Öfen mit starker Oberhitze (Salamander) und Fritteusen
+
+## 1 Geltungsbereich
+
+-
+  Dieser Anhang gilt für:
+  - a. netzbetriebene gewerbliche Kochfelder;
+  - b. netzbetriebene gewerbliche offene Gratinier- oder Warmhalte-Öfen mit starker Oberhitze (Salamander);
+  - c. netzbetriebene gewerbliche Fritteusen.
+
+## 2 Anforderungen an das Inverkehrbringen und Abgeben
+
+- 2.1 Netzbetriebene gewerbliche Kochfelder nach Ziffer 1 Buchstabe a dürfen ab 1. Januar 2024 nur noch in Verkehr gebracht und abgegeben werden, wenn es sich um Induktions-Kochfelder oder um Infrarot-Kochfelder mit Topferkennungsfunktion, die sich nicht dauerhaft deaktivieren lässt, handelt.
+- 2.2 Netzbetriebene gewerbliche offene Gratinier- oder Warmhalte-Öfen mit starker Oberhitze (Salamander) nach Ziffer 1 Buchstabe b dürfen ab 1. Januar 2024 nur noch in Verkehr gebracht und abgegeben werden, wenn sie durch eine Tellererkennungsfunktion automatisch ein- und ausschalten.
+- 2.3 Netzbetriebene gewerbliche Fritteusen nach Ziffer 1 Buchstabe c dürfen ab 1. Januar 2024 nur noch in Verkehr gebracht und abgegeben werden, wenn ihr Becken mit einer Wärmedämmung mit einem minimalen R-Wert von 0,12 Quadratmeter Kelvin pro Watt gedämmt ist. Allfällige Kaltzonen zur Verlängerung der Öllebensdauer müssen nicht isoliert werden.
+
+## 3 Konformitätsbewertungsverfahren
+
+- 3.1 Im Rahmen der Konformitätsbewertung werden die nach Ziffer 2 erforderlichen Eigenschaften der netzbetriebenen gewerblichen Küchengeräte anhand der technischen Unterlagen bewertet; die technischen Unterlagen müssen die Funktionsweise der erforderlichen Eigenschaften erläutern und im Falle von Fritteusen für die Wärmedämmung des Beckens den R-Wert in Quadratmeter Kelvin pro Watt auf zwei Dezimalstellen und die Dicke der Dämmschicht in Millimeter enthalten.
+- 3.2 Im Rahmen der Konformitätsüberprüfung prüft die Kontrollstelle ein netzbetriebenes gewerbliches Küchengerät auf die Bau- und Funktionsweise der erforderlichen Eigenschaft.
+
+## 4 Übergangsbestimmung
+
+- Netzbetriebene gewerbliche Küchengeräte, welche die ab 1. Januar 2024 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2024 abgegeben werden.
+- [tab]
 
 Anhang 3.1
 
 Anhang 3.2
 
-(Art. 4 Abs. 1, 5 Abs. 1, 6 Abs. 1, 7 Abs. 1, 8 Abs. 1)
+(Art. 5 Abs. 1, 6 Abs. 1, 7 Abs. 1 und 8 Abs. 1)
 
 # Angabe des Energieverbrauchs und weiterer Eigenschaften netzbetriebener Haushaltskaffeemaschinen
 
@@ -1195,7 +1250,7 @@ Anhang 3.2
 
 ## 2 Konformitätsbewertungsverfahren
 
-- 2.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushaltskaffeemaschinen nach Ziffer 1 gemäss der europäischen Norm EN 60661[^133] gemessen und berechnet. Der jährliche Energieverbrauch errechnet sich über die Multiplikation des gemäss Norm ermittelten Energieverbrauchs mit 365; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 2.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Haushaltskaffeemaschinen nach Ziffer 1 gemäss der europäischen Norm EN 60661[^132] gemessen und berechnet. Der jährliche Energieverbrauch errechnet sich über die Multiplikation des gemäss Norm ermittelten Energieverbrauchs mit 365; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 2.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Haushaltskaffeemaschine anhand der Vorgaben und Methoden nach Ziffer 2.1; die Messwerte dürfen die deklarierten Werte nicht um mehr als 5 Prozent überschreiten.
 
 ## 3 Angabe des Energieverbrauchs und Kennzeichnung
@@ -1231,17 +1286,23 @@ Anhang 3.2
   - [tab] B: 72 % ≤ x < 90 %
   - [tab] C: 90 % ≤ x < 112 %
   - [tab] D: 112 % ≤ x
-- 3.3 Zudem muss beim Internetverkauf mit dem ersten Mausklick respektive beim Rollover über das Produktebild oder den Pfeil mit der Energieeffizienzklasse die ganze Energieetikette erscheinen.
+- 3.3 Beim Internetverkauf ist der Anzeigemechanismus der Energieetikette in der Nähe des Produktpreises darzustellen. Die Grösse ist so zu wählen, dass die Energieetikette gut sichtbar und leserlich ist; die Proportionen müssen der in Ziffer 3.1 festgelegten Grösse entsprechen.
+- 3.4 Die Energieetikette kann beim Internetverkauf mit Hilfe einer geschachtelten Anzeige dargestellt werden, wobei das für den Zugang zur Energieetikette verwendete Bild den Vorgaben in Ziffer 3.5 entsprechen muss. Mit dem ersten Mausklick respektive beim Rollover über das Bild muss die ganze Energieetikette erscheinen.
+- 3.5 Das für den Zugang zur Energieetikette genutzte Bild muss bei der geschachtelten Anzeige beim Internetverkauf ein Pfeil in der Farbe der Energieeffizienzklasse des Produkts auf der Energieetikette sein. Der Pfeil muss die Energieeffizienzklasse des Produkts in Weiss in einer Schriftgrösse, die der des Preises entspricht, enthalten und einem der folgenden zwei Formate entsprechen:
+
+[Bild]
+
+- [tab]
 
 Anhang 4.1
 
-(Art. 10, 11 und 12*a*)
+(Art. 10, 11 und 12)
 
 # Angabe des Energieverbrauchs und weiterer Eigenschaften von Personenwagen, Lieferwagen und leichten Sattelschleppern
 
 ## 1 Bestimmungen zum Energieverbrauch
 
-- 1.1 Der Energieverbrauch bemisst sich nach Artikel 97 Absatz 5 VTS[^134] und wird in der gebräuchlichen Einheit (Liter, Kubikmeter, Kilowattstunden oder Kilogramm) pro 100 Kilometer (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/<br> 100 km) angegeben.
+- 1.1 Der Energieverbrauch bemisst sich nach Artikel 97 Absatz 5 VTS[^133] und wird in der gebräuchlichen Einheit (Liter, Kubikmeter, Kilowattstunden oder Kilogramm) pro 100 Kilometer (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/<br> 100 km) angegeben.
 - 1.2 Bei Fahrzeugen, die nicht mit Benzin betrieben werden, ist zusätzlich das Benzinäquivalent pro 100 Kilometer anzugeben.
 - 1.3 Liegt für ein Fahrzeug weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt noch eine Übereinstimmungsbescheinigung vor, so können provisorische Werte verwendet werden. Die Angaben sind als provisorisch zu bezeichnen und umgehend zu ersetzen, sobald eine schweizerische Typengenehmigung, ein schweizerisches Datenblatt oder eine Übereinstimmungsbescheinigung vorliegt.
 
@@ -1255,8 +1316,9 @@ Anhang 4.1
 
 - 3.1 Die Personenwagen werden entsprechend ihrem absoluten Energieverbrauch in die Energieeffizienz-Kategorien A–G eingeteilt.
 - 3.2 Als absoluter Energieverbrauch gilt das auf die zweite Stelle nach dem Komma gerundete Primärenergie-Benzinäquivalent.
-- 3.3 Für die Festlegung der Grenzen der Energieeffizienz-Kategorien A–G werden die aktuellen Fahrzeugtypen entsprechend ihrem absoluten Energieverbrauch in absteigender Reihe geordnet und gleichmässig in sieben Sektoren aufgeteilt. Die unteren Grenzen der Energieeffizienz-Kategorien bestimmen sich nach dem absoluten Energieverbrauch des letzten im entsprechenden Sektor aufgeführten Fahrzeugtyps.
-- 3.4 Als aktuelle Fahrzeugtypen gelten typengenehmigte Personenwagen, die ihren Energieverbrauch ausweisen müssen (Art. 97 Abs. 4 VTS) und die innerhalb der zwei Jahre bis zum 31. Mai des Vorjahres erstmals hätten zugelassen werden können.
+- 3.3 Kategoriengrenzen
+- 3.3.1 Die Grenze zwischen den Kategorien B und C wird gestützt auf das Primärenergie-Benzinäquivalent (PE-BÄ) festgesetzt, das dem Zielwert gemäss Artikel 17*b* Absatz 2 Buchstabe a der CO<sub>2</sub>-Verordnung vom 30. November 2012[^134] entspricht.
+- 3.3.2 Die übrigen Kategoriengrenzen werden so festgesetzt, dass der Unterschied von einer Kategoriengrenze zur nächsthöheren oder nächsttieferen Kategoriengrenze jeweils 20 Prozent des dem Zielwert entsprechenden PE-BÄ beträgt.
 
 ## 4 Kennzeichnung in Verkaufsstellen und an Ausstellungen
 
@@ -1267,8 +1329,8 @@ Anhang 4.1
 - 4.5 In Verkaufsstellen muss ein Hinweis auf die Internetplattform des BFE für den Bereich der Energieeffizienz von Fahrzeugen gut sichtbar platziert werden. Das BFE stellt diese Hinweise kostenlos zur Verfügung.
 - 4.6 Die Listen nach Artikel 11 Absatz 3 müssen in der Verkaufsstelle eingesehen werden können. Werden sie in gedruckter Form aufgelegt, so müssen sie mindestens halbjährlich aktualisiert werden. Eine Liste in gedruckter Form kann beim BFE kostenlos bestellt werden.
 - 4.7 Energieetikette
-- 4.7.1 Die Energieetikette ist unter Verwendung der Typengenehmigungsnummer oder der Datenblattnummer mit dem vom BFE unter der Internetadresse www.energieetikette.ch zur Verfügung gestellten Online-Tool zu erstellen. Die Darstellung entspricht dem unter Ziffer 10 abgebildeten Beispiel
-- 4.7.2 Liegt weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt vor, so ist eine Energieetikette über ein ebenfalls vom BFE zur Verfügung gestelltes Online-Tool unter Verwendung der Werte aus der Übereinstimmungsbescheinigung nach Artikel 18 der Richtlinie 2007/46/<br> EG[^135] zu erstellen. Die Zugangsdaten zu diesem Online-Tool sind unter Angabe einer verantwortlichen Person beim BFE zu beantragen.
+- 4.7.1 Die Energieetikette ist unter Verwendung der Typengenehmigungsnummer, der Datenblattnummer, der Vehicle Identification Number (VIN) oder der Stammnummer mit dem vom BFE unter der Internetadresse www.energieetikette.ch zur Verfügung gestellten Online-Tool zu erstellen. Die Darstellung entspricht dem unter Ziffer 10 abgebildeten Beispiel.
+- 4.7.2 Liegt weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt vor und lässt sich die Energieetikette nicht mittels der VIN oder der Stammnummer erstellen, so ist die Energieetikette über ein ebenfalls vom BFE zur Verfügung gestelltes Online-Tool unter Verwendung der Werte aus der Übereinstimmungsbescheinigung nach Artikel 36 oder 37 der Verordnung (EU) 2018/858[^135] zu erstellen. Die Zugangsdaten zu diesem Online-Tool sind unter Angabe einer verantwortlichen Person beim BFE zu beantragen.
 - 4.7.3 Liegt für einen Personenwagen weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt noch eine Übereinstimmungsbescheinigung vor, so wird die Energieetikette unter Verwendung provisorischer Werte erstellt und als provisorisch bezeichnet. Sie ist umgehend zu ersetzen, sobald eine schweizerische Typengenehmigung, ein schweizerisches Datenblatt oder eine Übereinstimmungsbescheinigung vorliegt. Das Erstellen der provisorischen Etikette richtet sich nach Ziffer 4.7.2.
 - 4.7.4
   Die Energieetikette enthält insbesondere folgende Angaben:
@@ -1280,7 +1342,7 @@ Anhang 4.1
   - f. Art des benötigten Energieträgers;
   - g. Energieverbrauch nach Ziffer 1.1;
   - h. CO<sub>2</sub>-Emissionen nach Ziffer 2.1 oder 2.2;
-  - i. den Zielwert der CO<sub>2</sub>-Emissionen gemäss Artikel 17*b* Absatz 2 Buchstabe a der CO<sub>2</sub>-Verordnung vom 30. November 2012[^136];
+  - i. den Zielwert der CO<sub>2</sub>-Emissionen gemäss Artikel 17*f* Absatz 2 Buchstabe a der CO<sub>2</sub>-Verordnung vom 30. November 2012[^136];
   - j. Energieeffizienz-Kategorie mit Abbildung der gesamten Skala;
   - k. QR-Code mit Verlinkung auf die Internetadresse www.verbrauchs<br> katalog.ch.
 - 4.7.5 In gedruckter Form muss die Energieetikette das Format 297 mm × 210 mm (DIN-A4-Hochformat) aufweisen.
@@ -1305,15 +1367,15 @@ Anhang 4.1
 
 ## 7 Kennzeichnung in Preislisten und Online-Konfiguratoren
 
-- 7.1 Wer für neue Personenwagen, Lieferwagen oder leichte Sattelschlepper Preislisten oder einen Online-Konfigurator zur Verfügung stellt, muss darin die einzelnen Fahrzeuge mit den Angaben zum Energieverbrauch gemäss den Ziffern 1.1 und 1.2 und zu den CO<sub>2</sub>-Emissionen gemäss Ziffer 2 kennzeichnen. Bei Personenwagen sind zusätzlich die Energieeffizienz-Kategorie, der Zielwert der CO<sub>2</sub>-Emissionen gemäss Artikel 17*b* Absatz 2 Buchstabe a der CO<sub>2</sub>-Verordnung und die durchschnittlichen CO<sub>2</sub>-Emissionen der betreffenden Neuwagenflotte (Art. 12 Abs. 1 Bst. b des CO<sub>2</sub>-Gesetzes) anzugeben.
+- 7.1 Wer für neue Personenwagen, Lieferwagen oder leichte Sattelschlepper Preislisten oder einen Online-Konfigurator zur Verfügung stellt, muss darin die einzelnen Fahrzeuge mit den Angaben zum Energieverbrauch gemäss den Ziffern 1.1 und 1.2 und zu den CO<sub>2</sub>-Emissionen gemäss Ziffer 2 kennzeichnen. Bei Personenwagen sind zusätzlich die Energieeffizienz-Kategorie, der Zielwert der CO<sub>2</sub>-Emissionen gemäss Artikel 17*f* Absatz 2 Buchstabe a der CO<sub>2</sub>-Verordnung und der Durchschnitt der CO<sub>2</sub>-Emissionen nach Artikel 12 Absatz 1 Buchstabe b anzugeben.
 - 7.2 Die Angaben müssen gut lesbar dargestellt werden und mindestens dieselbe Schriftgrösse aufweisen, wie sie für allfällige technische Informationen und Angaben zur Ausstattung verwendet wird.
 - 7.3 Gelten Preise oder weitere Angaben für verschiedene Versionen eines Fahrzeugs, so können die Angaben als Bandbreite für sämtliche Versionen angegeben werden.
 - 7.4 Bei Online-Konfiguratoren ist die Energieeffizienz-Kategorie zusätzlich entsprechend Ziffer 5.3 grafisch darzustellen. Die Grösse ist so zu wählen, dass die Skala auch bei flüchtigem Hinschauen gut sicht- und lesbar ist. Sämtliche Angaben müssen spätestens beim fertig konfigurierten Fahrzeug gemacht werden.
 
 ## 8 Fahrzeuge mit mehreren Energieträgern
 
-- 8.1 Bei Fahrzeugen mit Mehrstoff-Motoren, die gemäss Typengenehmigung mit verschiedenen Energieträgern betrieben werden können, die in der Schweiz flächendeckend angeboten werden, erfolgen die Angabe zum Energieverbrauch, zu den CO<sub>2</sub>-Emissionen, die Berechnung des Benzinäquivalents und die Einteilung in die Energieeffizienz-Kategorie anhand des Energieträgers mit dem tiefsten Primärenergie-Benzinäquivalent.
-- 8.2 Bei Fahrzeugen die gemäss Typengenehmigung teilweise elektrisch angetrieben werden und deren Batterien über das Stromnetz aufgeladen werden können, erfolgt die Angabe zum Energieverbrauch, die Berechnung des Benzinäquivalents, die Berechnung der CO<sub>2</sub>-Emissionen aus der Treibstoff- und der Strombereitstellung sowie die Einteilung in die Energieeffizienz-Kategorie anhand der Summe aus Treibstoff- und Stromverbrauch.
+- 8.1 Bei Fahrzeugen mit Mehrstoff-Motoren, die mit verschiedenen Energieträgern betrieben werden können, die in der Schweiz flächendeckend angeboten werden, erfolgen die Angabe zum Energieverbrauch und zu den CO<sub>2</sub>-Emissionen, die Berechnung des Benzinäquivalents und die Einteilung in die Energieeffizienz-Kategorie anhand des Energieträgers mit dem tiefsten Primärenergie-Benzinäquivalent.
+- 8.2 Bei Fahrzeugen die teilweise elektrisch angetrieben werden und deren Batterien über das Stromnetz aufgeladen werden können, erfolgt die Angabe zum Energieverbrauch, die Berechnung des Benzinäquivalents, die Berechnung der CO<sub>2</sub>-Emissionen aus der Treibstoff- und der Strombereitstellung sowie die Einteilung in die Energieeffizienz-Kategorie anhand der Summe aus Treibstoff- und Stromverbrauch.
 
 ## 9 Übergangsbestimmung zu Ziffer 3
 
@@ -1349,6 +1411,7 @@ Anhang 4.2
 ## 3 Konformitätsbewertungsverfahren
 
 - Die zur Verfügung zu stellenden Informationen zu den Parametern der Kennzeichnung von Reifen nach Ziffer 1 werden nach den Prüf- und Messmethoden nach Artikel 9 der Verordnung (EU) 2020/740[^140] ermittelt.
+- [tab]
 
 Anhang 5
 
@@ -1363,41 +1426,41 @@ Anhang 5
 [^3]: SR 814.01
 [^4]: SR 946.51
 [^5]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 329).
-[^6]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^7]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^8]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^9]: Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Okt. 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. L 285 vom 31.10.2009, S. 10; geändert durch Richtlinie 2012/27/EU, ABl. L 315 vom 14.11.2012, S. 1.
-[^10]: Anhang 1.21 tritt am 1. März 2021 in Kraft, Anhang 1.22 tritt am 1. September 2021 in Kraft (AS 2020 1439 1442).
-[^11]: Anhang 3.1 wird am 1. September 2021 aufgehoben.
-[^12]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^13]: SR 946.512
-[^14]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^6]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Jan. 2023 (AS 2022 356).
+[^7]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
+[^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 776).
+[^9]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
+[^10]: Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Okt. 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. L 285 vom 31.10.2009, S. 10; geändert durch Richtlinie 2012/27/EU, ABl. L 315 vom 14.11.2012, S. 1.
+[^11]: Anhang 1.21 tritt am 1. März 2021 in Kraft, Anhang 1.22 tritt am 1. September 2021 in Kraft (AS 2020 1439 1442).
+[^12]: Anhang 3.1 wird am 1. September 2021 aufgehoben.
+[^13]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
+[^14]: SR 946.512
 [^15]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
-[^16]: SR 741.41
-[^17]: Richtlinie 1999/94/EG des Europäischen Parlaments und des Rates vom 13. Dezember 1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. L 12 vom 18. Januar 2000, S. 16; zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21. November 2008, S. 1.
-[^18]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^16]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^17]: SR 741.41
+[^18]: Richtlinie 1999/94/EG des Europäischen Parlaments und des Rates vom 13. Dezember 1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. L 12 vom 18. Januar 2000, S. 16; zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21. November 2008, S. 1.
 [^19]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
 [^20]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
-[^21]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3469).
-[^22]: SR 741.41
-[^23]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
-[^24]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
-[^25]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Mai 2021 (AS 2020 6125).
-[^26]: Verordnung (EU) 2020/740 des Europäischen Parlaments und des Rates vom 25. Mai 2020 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009, Fassung gemäss ABl. L 177 vom 5.6.2020, S. 1, geändert durch Berichtigung, ABl. L 382 vom 28.10.2021, S. 52.
-[^27]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 819).
-[^28]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^29]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 329).
+[^21]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^22]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3469).
+[^23]: SR 741.41
+[^24]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019 (AS 2019 3469). Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 776).
+[^25]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^26]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Mai 2021 (AS 2020 6125).
+[^27]: Verordnung (EU) 2020/740 des Europäischen Parlaments und des Rates vom 25. Mai 2020 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009, Fassung gemäss ABl. L 177 vom 5.6.2020, S. 1, geändert durch Berichtigung, ABl. L 382 vom 28.10.2021, S. 52.
+[^28]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 819).
+[^29]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
 [^30]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 329).
-[^31]: Aufgehoben durch Ziff. I der V vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 329).
-[^32]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^33]: Eingefügt durch Ziff. I der V vom 27. Juni 2018 (AS 2018 2671). Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
-[^34]: SR 741.41
-[^35]: Verordnung (EU) 2019/2019 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Kühlgeräte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 643/2009 der Kommission, ABl. L 315 vom 5.12.2019, S. 187; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^36]: Delegierte Verordnung (EU) 2019/2016 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten und zur Aufhebung der Delegierten Verordnung (EU) Nr. 1060/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 102; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
-[^37]: Verordnung (EU) 2019/2023 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Haushaltswaschmaschinen und Haushaltswaschtrockner gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 1275/2008 der Kommission und zur Aufhebung der Verordnung (EU) Nr. 1015/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 285; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^38]: Delegierte Verordnung (EU) 2019/2014 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Haushaltswaschmaschinen und Haushaltswaschtrocknern sowie zur Aufhebung der Delegierten Verordnung (EU) Nr. 1061/2010 der Kommission und der Richtlinie 96/60/EG der Kommission, ABl. L 315 vom 5.12.2019, S. 29; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
-[^39]: Verordnung (EU) Nr. 932/2012 der Kommission vom 3. Oktober 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltswäschetrocknern, ABl. L 278 vom 12.10.2012, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^40]: Siehe Fussnote zu Ziff. 1.3.
+[^31]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 329).
+[^32]: Aufgehoben durch Ziff. I der V vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 329).
+[^33]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
+[^34]: Eingefügt durch Ziff. I der V vom 27. Juni 2018 (AS 2018 2671). Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^35]: SR 741.41
+[^36]: Verordnung (EU) 2019/2019 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Kühlgeräte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 643/2009 der Kommission, ABl. L 315 vom 5.12.2019, S. 187; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^37]: Delegierte Verordnung (EU) 2019/2016 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten und zur Aufhebung der Delegierten Verordnung (EU) Nr. 1060/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 102; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^38]: Verordnung (EU) 2019/2023 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Haushaltswaschmaschinen und Haushaltswaschtrockner gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 1275/2008 der Kommission und zur Aufhebung der Verordnung (EU) Nr. 1015/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 285; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^39]: Delegierte Verordnung (EU) 2019/2014 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Haushaltswaschmaschinen und Haushaltswaschtrocknern sowie zur Aufhebung der Delegierten Verordnung (EU) Nr. 1061/2010 der Kommission und der Richtlinie 96/60/EG der Kommission, ABl. L 315 vom 5.12.2019, S. 29; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^40]: Verordnung (EU) Nr. 932/2012 der Kommission vom 3. Oktober 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltswäschetrocknern, ABl. L 278 vom 12.10.2012, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
 [^41]: Siehe Fussnote zu Ziff. 1.3.
 [^42]: Delegierte Verordnung (EU) Nr. 392/2012 der Kommission vom 1. März 2012 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Kennzeichnung von Haushaltswäschetrocknern in Bezug auf den Energieverbrauch, ABl. L 123 vom 9.5.2012, S. 1; geändert durch Verordnung (EU) Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
 [^43]: Verordnung (EU) 2019/2022 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Haushaltsgeschirrspüler gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 1275/2008 der Kommission und zur Aufhebung der Verordnung (EU) Nr. 1016/2010 der Kommission, ABl. L 315 vom 5.12.2019, S. 267; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
@@ -1437,62 +1500,62 @@ Anhang 5
 [^77]: Delegierte Verordnung (EU) Nr. 1254/2014 der Kommission vom 11. Juli 2014 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Kennzeichnung von Wohnraumlüftungsgeräten in Bezug auf den Energieverbrauch, Fassung gemäss ABl. L 337 vom 25.11.2014, S. 27.
 [^78]: Verordnung (EU) Nr. 2015/1188 der Kommission vom 28. April 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Einzelraumheizgeräten, ABl. L 193 vom 21.7.2015, S. 76; zuletzt geändert durch Verordnung (EU) 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
 [^79]: Siehe Fussnote zu Ziff. 1.2.
-[^80]: Siehe Fussnote zu Ziff. 1.2.
-[^81]: Delegierte Verordnung (EU) Nr. 2015/1186 der Kommission vom 24. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Einzelraumheizgeräten, ABl. L 193 vom 21.7.2015, S. 20; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
-[^82]: Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Festbrennstoff-Einzelraumheizgeräten ABl. L 193 vom 21.7.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^80]: Delegierte Verordnung (EU) Nr. 2015/1186 der Kommission vom 24. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Einzelraumheizgeräten, ABl. L 193 vom 21.7.2015, S. 20; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
+[^81]: Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Festbrennstoff-Einzelraumheizgeräten ABl. L 193 vom 21.7.2015, S. 1; zuletzt geändert durch Verordnung (EU) 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^82]: Siehe Fussnote zu Ziff. 1.2.
 [^83]: Siehe Fussnote zu Ziff. 1.2.
-[^84]: Siehe Fussnote zu Ziff. 1.2.
-[^85]: Delegierte Verordnung (EU) Nr. 2015/1186 der Kommission vom 24. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Einzelraumheizgeräten, ABl. L 193 vom 21.7.2015, S. 20; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
-[^86]: Verordnung (EU) Nr. 2015/1189 der Kommission vom 28. April 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Festbrennstoffkesseln ABl. L 193 vom 21.7.2015, S. 100; zuletzt geändert durch Verordnung (EU) 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^87]: Siehe Fussnote zu Ziff. 1.2.
-[^88]: Delegierte Verordnung (EU) Nr. 2015/1187 der Kommission vom 27. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Festbrennstoffkesseln und Verbundanlagen aus einem Festbrennstoffkessel, Zusatzheizgeräten, Temperaturreglern und Solareinrichtungen, ABl. L 193 vom 21.7.2015, S. 43; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
-[^89]: Verordnung (EU) 2019/2024 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Kühlgeräte mit Direktverkaufsfunktion gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 315 vom 5.12.2019, S. 313; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^90]: Delegierte Verordnung (EU) 2019/2018 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten mit Direktverkaufsfunktion, ABl. L 315 vom 5.12.2019, S. 155; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
-[^91]: Verordnung (EU) 2019/2020 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Lichtquellen und separate Betriebsgeräte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 244/2009, (EG) Nr. 245/2009 und (EU) Nr. 1194/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 209; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^92]: Delegierte Verordnung (EU) 2019/2015 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Lichtquellen und zur Aufhebung der Delegierten Verordnung (EU) Nr. 874/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 68; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
-[^93]: Verordnung (EG) Nr. 1275/2008 der Kommission vom 17. Dezember 2008 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Ökodesign-Anforderungen an den Stromverbrauch elektrischer und elektronischer Haushalts- und Bürogeräte im Bereitschafts- und im Aus-Zustand, ABl. L 339 vom 18.12.2008, S. 45; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^94]: Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und Informationstechnik (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
-[^95]: Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Computern und Computerservern, Fassung gemäss ABl. L 175 vom 27.6.2013, S. 13; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^96]: Verordnung (EG) Nr. 642/2009 der Kommission vom 22. Juli 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Fernsehgeräten, ABl. L 191 vom 23.7.2009, S. 42; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^84]: Delegierte Verordnung (EU) Nr. 2015/1186 der Kommission vom 24. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Einzelraumheizgeräten, ABl. L 193 vom 21.7.2015, S. 20; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
+[^85]: Verordnung (EU) Nr. 2015/1189 der Kommission vom 28. April 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Festbrennstoffkesseln ABl. L 193 vom 21.7.2015, S. 100; zuletzt geändert durch Verordnung (EU) 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^86]: Siehe Fussnote zu Ziff. 1.2.
+[^87]: Delegierte Verordnung (EU) Nr. 2015/1187 der Kommission vom 27. April 2015 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Festbrennstoffkesseln und Verbundanlagen aus einem Festbrennstoffkessel, Zusatzheizgeräten, Temperaturreglern und Solareinrichtungen, ABl. L 193 vom 21.7.2015, S. 43; zuletzt geändert durch Delegierte Verordnung (EU) 2017/254, ABl. L 38 vom 15.2.2017, S. 1.
+[^88]: Verordnung (EU) 2019/2024 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Kühlgeräte mit Direktverkaufsfunktion gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 315 vom 5.12.2019, S. 313; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^89]: Delegierte Verordnung (EU) 2019/2018 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates im Hinblick auf die Energieverbrauchskennzeichnung von Kühlgeräten mit Direktverkaufsfunktion, ABl. L 315 vom 5.12.2019, S. 155; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^90]: Verordnung (EU) 2019/2020 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Lichtquellen und separate Betriebsgeräte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 244/2009, (EG) Nr. 245/2009 und (EU) Nr. 1194/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 209; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^91]: Delegierte Verordnung (EU) 2019/2015 der Kommission vom 11. März 2019 zur Ergänzung der Verordnung (EU) 2017/1369 des Europäischen Parlaments und des Rates in Bezug auf die Energieverbrauchskennzeichnung von Lichtquellen und zur Aufhebung der Delegierten Verordnung (EU) Nr. 874/2012 der Kommission, ABl. L 315 vom 5.12.2019, S. 68; zuletzt geändert durch Verordnung (EU) 2021/340, ABl. L 68 vom 26.2.2021, S. 62.
+[^92]: Verordnung (EG) Nr. 1275/2008 der Kommission vom 17. Dezember 2008 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Ökodesign-Anforderungen an den Stromverbrauch elektrischer und elektronischer Haushalts- und Bürogeräte im Bereitschafts- und im Aus-Zustand, ABl. L 339 vom 18.12.2008, S. 45; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^93]: Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und Informationstechnik (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
+[^94]: Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Computern und Computerservern, Fassung gemäss ABl. L 175 vom 27.6.2013, S. 13; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^95]: Verordnung (EG) Nr. 642/2009 der Kommission vom 22. Juli 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Fernsehgeräten, ABl. L 191 vom 23.7.2009, S. 42; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^96]: Siehe Fussnote zu Ziff. 1.1.
 [^97]: Siehe Fussnote zu Ziff. 1.1.
 [^98]: Siehe Fussnote zu Ziff. 1.1.
-[^99]: Siehe Fussnote zu Ziff. 1.1.
-[^100]: Verordnung (EU) 2019/1782 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an externe Netzteile gemäss der Richtlinie 2009/125/ EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 278/2009 der Kommission, ABl. L 272 vom 25.10.2019, S. 95.
-[^101]: Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Computern und Computerservern, ABl. L 175 vom 27.6.2013, S. 13; zuletzt geändert durch Verordnung (EU) 2019/424, ABl. L 74 vom 18.3.2019, S. 46.
-[^102]: Das Voluntary Industry Agreement kann im Internet beim BFE kostenlos abgerufen werden unter www.bfe.admin.ch > Home > Themen > Energieeffizienz > Elektrogeräte > Elektronische Geräte > Unterhaltungselektronik.
-[^103]: Verordnung (EG) Nr. 107/2009 der Kommission vom 4. Februar 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Set-Top-Boxen, ABl. L 36 vom 5.2.2009, S. 8; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^104]: Siehe Fussnote zu Ziff. 1 Bst. a.
-[^105]: Siehe Fussnote zu Ziff. 1 Bst. b.
-[^106]: Siehe Fussnote zu Ziff. 1 Bst. a.
-[^107]: Siehe Fussnote zu Ziff. 1 Bst. b.
-[^108]: Verordnung (EU) Nr. 66/2014 der Kommission vom 14. Januar 2014 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltsbacköfen, -kochmulden und -dunstabzugshauben, ABl. L 29 vom 31.1.2014, S. 33; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^99]: Verordnung (EU) 2019/1782 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an externe Netzteile gemäss der Richtlinie 2009/125/ EG des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 278/2009 der Kommission, ABl. L 272 vom 25.10.2019, S. 95.
+[^100]: Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Computern und Computerservern, ABl. L 175 vom 27.6.2013, S. 13; zuletzt geändert durch Verordnung (EU) 2019/424, ABl. L 74 vom 18.3.2019, S. 46.
+[^101]: Das Voluntary Industry Agreement kann im Internet beim BFE kostenlos abgerufen werden unter www.bfe.admin.ch > Home > Themen > Energieeffizienz > Elektrogeräte > Elektronische Geräte > Unterhaltungselektronik.
+[^102]: Verordnung (EG) Nr. 107/2009 der Kommission vom 4. Februar 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Set-Top-Boxen, ABl. L 36 vom 5.2.2009, S. 8; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^103]: Siehe Fussnote zu Ziff. 1 Bst. a.
+[^104]: Siehe Fussnote zu Ziff. 1 Bst. b.
+[^105]: Siehe Fussnote zu Ziff. 1 Bst. a.
+[^106]: Siehe Fussnote zu Ziff. 1 Bst. b.
+[^107]: Verordnung (EU) Nr. 66/2014 der Kommission vom 14. Januar 2014 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltsbacköfen, -kochmulden und -dunstabzugshauben, ABl. L 29 vom 31.1.2014, S. 33; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^108]: Siehe Fussnote zu Ziff. 1.2.
 [^109]: Siehe Fussnote zu Ziff. 1.2.
 [^110]: Siehe Fussnote zu Ziff. 1.2.
-[^111]: Siehe Fussnote zu Ziff. 1.2.
-[^112]: Verordnung (EU) Nr. 327/2011 der Kommission vom 30. März 2011 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Ventilatoren, die durch Motoren mit einer elektrischen Eingangsleistung zwischen 125 W und 500 kW angetrieben werden, ABl. L 90 vom 6.4.2011, S. 8; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^111]: Verordnung (EU) Nr. 327/2011 der Kommission vom 30. März 2011 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Ventilatoren, die durch Motoren mit einer elektrischen Eingangsleistung zwischen 125 W und 500 kW angetrieben werden, ABl. L 90 vom 6.4.2011, S. 8; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^112]: Siehe Fussnote zu Ziff. 1.2.
 [^113]: Siehe Fussnote zu Ziff. 1.2.
 [^114]: Siehe Fussnote zu Ziff. 1.2.
-[^115]: Siehe Fussnote zu Ziff. 1.2.
-[^116]: Verordnung (EU) 2019/1781 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Elektromotoren und Drehzahlregelungen gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 641/2009 im Hinblick auf die Festlegung von Anforderungen an dieumweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen und zur Aufhebung der Verordnung (EG) Nr. 640/2009 der Kommission, ABl. L 272 vom 25.10.2019, S. 74; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^117]: Verordnung (EG) Nr. 641/2009 der Kommission vom 22. Juli 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen, ABl. L 191 vom 27.3.2009, S. 35; zuletzt geändert durch Verordnung (EU) 2019/1781, ABl. L 272 vom 25.10.2019, S. 74.
+[^115]: Verordnung (EU) 2019/1781 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Elektromotoren und Drehzahlregelungen gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 641/2009 im Hinblick auf die Festlegung von Anforderungen an dieumweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen und zur Aufhebung der Verordnung (EG) Nr. 640/2009 der Kommission, ABl. L 272 vom 25.10.2019, S. 74; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^116]: Verordnung (EG) Nr. 641/2009 der Kommission vom 22. Juli 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen, ABl. L 191 vom 27.3.2009, S. 35; zuletzt geändert durch Verordnung (EU) 2019/1781, ABl. L 272 vom 25.10.2019, S. 74.
+[^117]: Siehe Fussnote zu Ziff. 1.2.
 [^118]: Siehe Fussnote zu Ziff. 1.2.
 [^119]: Siehe Fussnote zu Ziff. 1.2.
-[^120]: Siehe Fussnote zu Ziff. 1.2.
-[^121]: Verordnung (EU) Nr. 547/2012 der Kommission vom 25. Juni 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Wasserpumpen, ABl. L 165 vom 26.6.2012, S. 28; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^120]: Verordnung (EU) Nr. 547/2012 der Kommission vom 25. Juni 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Wasserpumpen, ABl. L 165 vom 26.6.2012, S. 28; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
+[^121]: Siehe Fussnote zu Ziff. 1.2.
 [^122]: Siehe Fussnote zu Ziff. 1.2.
 [^123]: Siehe Fussnote zu Ziff. 1.2.
-[^124]: Siehe Fussnote zu Ziff. 1.2.
-[^125]: Verordnung (EU) Nr. 548/2014 der Kommission vom 21. Mai 2014 zur Umsetzung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich Kleinleistungs-, Mittelleistungs- und Grossleistungstransformatoren, ABl. L 152 vom 22.05.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1783, ABl. L 272 vom 25.10.2019, S. 107.
+[^124]: Verordnung (EU) Nr. 548/2014 der Kommission vom 21. Mai 2014 zur Umsetzung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich Kleinleistungs-, Mittelleistungs- und Grossleistungstransformatoren, ABl. L 152 vom 22.05.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1783, ABl. L 272 vom 25.10.2019, S. 107.
+[^125]: Siehe Fussnote zu Ziff. 1.2.
 [^126]: Siehe Fussnote zu Ziff. 1.2.
 [^127]: Siehe Fussnote zu Ziff. 1.2.
 [^128]: Siehe Fussnote zu Ziff. 1.2.
-[^129]: Siehe Fussnote zu Ziff. 1.2.
-[^130]: Verordnung (EU) 2016/2281 der Kommission vom 30. November 2016 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte im Hinblick auf Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren, Fassung gemäss, ABl. L 346 vom 20.12.2016, S. 1.
-[^131]: Verordnung (EU) 2019/424 der Kommission vom 15. März 2019 zur Festlegung von Ökodesign-Anforderungen an Server und Datenspeicherprodukte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 617/2013 der Kommission, ABl. L 74 vom 18.3.2019, S. 46; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^132]: Verordnung (EU) 2019/1784 der Kommission vom 1. Oktober 2019 zur Festlegung von Anforderungen an die umweltgerechte Gestaltung von Schweissgeräten gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 272 vom 25.10.2019, S. 121.
-[^133]: Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und Informationstechnik (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
-[^134]: SR 741.41
-[^135]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Fahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, ABl. L 263 vom 9. Oktober 2007, S. 1; zuletzt geändert durch die Verordnung (EU) 2019/318, ABl. L 58 vom 26. Februar 2019, S. 1.
+[^129]: Verordnung (EU) 2016/2281 der Kommission vom 30. November 2016 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte im Hinblick auf Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren, Fassung gemäss, ABl. L 346 vom 20.12.2016, S. 1.
+[^130]: Verordnung (EU) 2019/424 der Kommission vom 15. März 2019 zur Festlegung von Ökodesign-Anforderungen an Server und Datenspeicherprodukte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 617/2013 der Kommission, ABl. L 74 vom 18.3.2019, S. 46; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^131]: Verordnung (EU) 2019/1784 der Kommission vom 1. Oktober 2019 zur Festlegung von Anforderungen an die umweltgerechte Gestaltung von Schweissgeräten gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 272 vom 25.10.2019, S. 121.
+[^132]: Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und Informationstechnik (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
+[^133]: SR 741.41
+[^134]: SR 641.711
+[^135]: Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. L 151 vom 14.6.2018, S. 1; zuletzt geändert durch die Delegierte Verordnung (EU) 2021/1445 der Kommission vom 23. Juni 2021, ABl. L 313 vom 6.9.2021, S. 4–8.
 [^136]: SR 641.711
 [^137]: Siehe Fussnote zu Artikel 13.
 [^138]: Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Typengenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/543 der Kommission vom 3. April 2019, ABl. L 95 vom 4.4.2019, S. 1.
