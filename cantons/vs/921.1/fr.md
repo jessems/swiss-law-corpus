@@ -1,1511 +1,773 @@
 ---
 jurisdiction: "VS"
 number: "921.1"
-title: "Gesetz über den Wald und die Naturgefahren"
+title: "Gesetz über den Wald"
 lang: "fr"
-version: "2020-07-10"
-source: "https://www.lexfind.ch/tolv/191674/fr"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/3160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.1
 
-Loi
-sur les forêts et les dangers naturels
-(LcFDN)
-du 14.09.2011 (état 10.07.2020)
+Loi<br>sur les forêts \*
+
+(LcFo)
+
+du 14.09.2011 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
+
 vu la loi fédérale sur les forêts du 4 octobre 1991;
+
 vu les articles 15, 30, 44, 69 à 71 et 80 de la Constitution cantonale;
-vu les articles 43 et 94 de la loi sur l’organisation des Conseils et les rap ports entre les pouvoirs du 28 mars 1996;
+
+vu les articles 43 et 94 de la loi sur l’organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
-1
+# 1 Dispositions générales
 
-La présente loi a pour but d’assurer:
+###### Art. 1 But et champ d'application
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> La présente loi a pour but d’assurer:
 
-f)
-2
+- a) que les fonctions de la forêt, notamment ses fonctions protectrice, environnementale, sociale et économique soient durablement remplies;
+- b) la conservation tant qualitative que quantitative de la forêt;
+- c) la protection de la forêt en tant que milieu naturel et élément du paysage culturel, et sa mise en valeur en faveur de la biodiversité;
+- d) la promotion de l'économie forestière et de l'économie du bois;
+- e) \* …
+- f) la non-extension de la forêt dans et aux abords immédiats des zones à bâtir.
 
-But et champ d'application
+<sup>2</sup> Elle s'applique à toutes les forêts du canton, tant publiques que privées.
 
-que les fonctions de la forêt, notamment ses fonctions protectrice, environnementale, sociale et économique soient durablement remplies;
-la conservation tant qualitative que quantitative de la forêt;
-la protection de la forêt en tant que milieu naturel et élément du paysage culturel, et sa mise en valeur en faveur de la biodiversité;
-la promotion de l'économie forestière et de l'économie du bois;
-la défense contre les dangers naturels afin de protéger les personnes
-et les biens de valeur notable dans le domaine des avalanches, des
-instabilités de terrain ainsi que des laves torrentielles liées aux cours
-d'eau forestiers. Demeurent réservés les domaines de compétence
-soumis à la législation sur l'aménagement des cours d'eau;
-la non-extension de la forêt dans et aux abords immédiats des zones
-à bâtir.
+<sup>3</sup> Elle complète et exécute la législation fédérale en matière de forêts.
 
-Elle s'applique à toutes les forêts du canton, tant publiques que privées.
+###### Art. 2 Définition de la forêt
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Par forêt, on entend toutes les surfaces couvertes d’arbres ou d’arbustes forestiers à même d’exercer des fonctions forestières. Leur origine, leur mode d’exploitation et la mention au registre foncier ne sont pas pertinents.
 
-1
+<sup>2</sup> Le Conseil d’Etat fixe les critères déterminants pour qu’un boisement soit considéré comme forêt.
 
-921.1
-3
+# 2 Autorités compétentes
 
-Elle complète et exécute la législation fédérale en matière de forêts.
+###### Art. 3 Conseil d'Etat
 
-Art. 2
+<sup>1</sup> Le Conseil d’Etat exerce la haute surveillance dans les domaines régis par le droit fédéral et cantonal en matière de forêts. \*
 
-Définition de la forêt
+###### Art. 4 Département
 
-Par forêt, on entend toutes les surfaces couvertes d’arbres ou d’arbustes
-forestiers à même d’exercer des fonctions forestières. Leur origine, leur
-mode d’exploitation et la mention au registre foncier ne sont pas pertinents.
-1
+<sup>1</sup> Le département en charge des forêts (ci-après: le département) est compétent pour l’application du droit fédéral et cantonal en la matière. \*
 
-Le Conseil d’Etat fixe les critères déterminants pour qu’un boisement soit
-considéré comme forêt.
-2
+<sup>2</sup> Demeurent réservées les compétences expressément attribuées à une autre autorité.
 
-2 Autorités compétentes
-Art. 3
+###### Art. 5 Service
 
-Conseil d'Etat
+<sup>1</sup> Le service en charge des forêts (ci-après: le service) se compose d'une administration centrale ainsi que des arrondissements. \*
 
-Le Conseil d’Etat exerce la haute surveillance dans les domaines régis
-par le droit fédéral et cantonal en matière de forêts et de dangers naturels.
-1
+<sup>2</sup> Il exerce toutes les compétences qui lui sont attribuées dans la présente loi. Il peut déléguer l’exercice de ses tâches par le biais de mandats de prestations. \*
 
-Art. 4
+<sup>3</sup> Dans l’accomplissement de ses tâches, le service collabore, au besoin, avec les autres services concernés.
 
-Département
+<sup>4</sup> Sont réservées les compétences expressément attribuées à une autre autorité.
 
-Le département en charge des forêts et des dangers naturels (ci-après: le
-département) est compétent pour l’application du droit fédéral et cantonal
-en la matière.
-1
+###### Art. 6 Arrondissements
 
-Demeurent réservées les compétences expressément attribuées à une
-autre autorité.
-2
+<sup>1</sup> Le Conseil d’Etat répartit le territoire en arrondissements.
 
-Art. 5
+<sup>2</sup> Ceux-ci conseillent les communes, les propriétaires de forêts ainsi que les tiers concernés sur toutes les questions ayant trait à la forêt. \*
 
-Service
+###### Art. 7 Triages forestiers
 
-Le service en charge des forêts et des dangers naturels (ci-après: le service) se compose d'une administration centrale ainsi que des arrondissements.
-1
+<sup>1</sup> Afin de garantir, dans le domaine forestier, l'accomplissement des tâches légales et d'intérêt public au niveau communal et régional, les arrondissements sont divisés en triages formés d'un ou plusieurs propriétaires de forêts. Les communes municipales peuvent adhérer au triage. \*
 
-Il exerce toutes les compétences qui lui sont attribuées dans la présente
-loi.
-2
+<sup>2</sup> Les triages forestiers doivent être dimensionnés de manière à permettre l'engagement d'un garde forestier à plein temps. La formation de triages forestiers comprenant plusieurs propriétaires de forêts est soumise à l'approbation du Conseil d’Etat. \*
 
-Dans l’accomplissement de ses tâches, le service collabore, au besoin,
-avec les autres services concernés.
-3
+<sup>3</sup> Le Conseil d'Etat peut contraindre les propriétaires de forêts à la formation d'un triage commun, lorsque l'accomplissement des tâches de police et de gestion forestière l'exige.
 
-Sont réservées les compétences expressément attribuées à une autre autorité.
-4
+###### Art. 8 Gardes forestiers
 
-2
+<sup>1</sup> Le garde forestier est l’employé du triage forestier, des communes municipales ou des bourgeoisies. Il est nommé par son employeur. \*
 
-921.1
-Art. 6
-1
+<sup>2</sup> Seuls les titulaires d’un diplôme d'une école forestière ou d’une haute école spécialisée reconnue peuvent être nommés gardes forestiers. La nomination du garde forestier est soumise à l’approbation du service.
 
-Arrondissements
+<sup>3</sup> Le garde forestier est soumis au service dans l'accomplissement des tâches relevant de la présente loi. Pour cela, le service participe au salaire du garde forestier par une indemnité.
 
-Le Conseil d’Etat répartit le territoire en arrondissements.
+<sup>4</sup> Les communes municipales participent à hauteur de 30 pour cent au salaire du garde forestier pour les tâches générales d’intérêt public qui entrent dans le cadre de ses fonctions.
 
-Ceux-ci conseillent les communes, les propriétaires de forêts ainsi que les
-tiers concernés sur toutes les questions ayant trait à la forêt et aux dangers
-naturels.
-2
+###### Art. 9 Délégation de compétences
 
-Art. 7
+<sup>1</sup> Les autorités compétentes peuvent, de cas en cas ou de manière générale, déléguer leurs compétences de décision découlant de la présente loi aux autorités inférieures.
 
-Triages forestiers
+<sup>2</sup> La délégation fait l’objet d’une publication dans le Bulletin officiel.
 
-Afin de garantir, dans le domaine forestier, l’accomplissement des tâches
-légales et d’intérêt public au niveau communal et régional, les arrondissements sont divisés en triages formés d’un ou plusieurs propriétaires de forêts. Les communes municipales peuvent adhérer au triage.
-1
+###### Art. 10 Coordination
 
-Les triages doivent être dimensionnés de manière à permettre l'engagement d'un garde forestier à plein temps. La formation de triages comprenant plusieurs propriétaires de forêts est soumise à l'approbation du
-Conseil d’Etat.
-2
+<sup>1</sup> Lorsqu'un projet nécessite plusieurs autorisations relevant d’autorités distinctes, les décisions spéciales sont intégrées dans une décision globale rendue par l’autorité cantonale de la procédure décisive, contre laquelle une seule voie de recours est ouverte.
 
-Le Conseil d'Etat peut contraindre les propriétaires de forêts à la forma tion d'un triage commun, lorsque l'accomplissement des tâches de police et
-de gestion forestière l'exige.
-3
+<sup>2</sup> En cas de contradictions et à défaut de conciliation, l’autorité cantonale de la procédure décisive tranche.
 
-Art. 8
+<sup>3</sup> Les décisions sont notifiées séparément, mais de manière simultanée, quand une attraction de compétences n’est pas réalisable, notamment quand la décision de la procédure décisive est communale.
 
-Gardes forestiers
+###### Art. 11 Facturation de frais et émoluments
 
-Le garde forestier est l’employé du triage. Il est nommé par son employeur.
-1
+<sup>1</sup> Les prestations fournies par le service, sur mandat des communes municipales, de propriétaires de forêts ou de tiers, peuvent faire l’objet d’une facturation.
 
-Seuls les titulaires d’un diplôme d'une école forestière ou d’une haute
-école spécialisée reconnue peuvent être nommés gardes forestiers. La nomination du garde forestier est soumise à l’approbation du service.
-2
+<sup>2</sup> Les émoluments sont prélevés lors du traitement des demandes, conformément à la loi sur la procédure et la juridiction administratives.
 
-Le garde forestier est soumis au service dans l'accomplissement des
-tâches relevant de la présente loi. Pour cela, le service participe au salaire
-du garde forestier par une indemnité.
-3
+<sup>3</sup> Les triages peuvent édicter de leur côté une réglementation analogue.
 
-Les communes municipales participent à hauteur de 30 pour cent au salaire du garde forestier pour les tâches générales d’intérêt public qui entrent
-dans le cadre de ses fonctions.
-4
+###### Art. 12 Fonds forestier cantonal \*
 
-Art. 9
+<sup>1</sup> Pour garantir l'exécution des obligations liées à l'application de la présente loi, l'autorité compétente peut exiger des sûretés (caution, garantie bancaire avec cautionnement solidaire, assurance, etc.).
 
-Délégation de compétences
+<sup>2</sup> Le canton crée un fonds forestier permettant de financer les mesures prises par lui-même, à titre d'exécution par substitution, les mesures prises à titre de compensation au défrichement ainsi que toutes autres mesures justifiées par la présente loi.
 
-Les autorités compétentes peuvent, de cas en cas ou de manière générale, déléguer leurs compétences de décision découlant de la présente loi
-aux autorités inférieures.
-1
+<sup>3</sup> Y sont déposées les sûretés exigées, les plus-values ainsi que les amendes perçues dans le cadre de l'application de la législation forestière fédérale et cantonale.
 
-3
+<sup>4</sup> Les sûretés déposées ne sont utilisées que pour l'exécution des obligations exigées par l'autorité compétente.
 
-921.1
-2
+# 3 Conservation et protection des forêts
 
-La délégation fait l’objet d’une publication dans le Bulletin officiel.
+## 3.1 Constatation de la nature forestière et défrichement
 
-Art. 10
+###### Art. 13 Constatation de la nature forestière
 
-Coordination
+<sup>1</sup> Le Conseil d’Etat est compétent pour décider de la constatation de la nature forestière.
 
-Lorsqu'un projet nécessite plusieurs autorisations relevant d’autorités distinctes, les décisions spéciales sont intégrées dans une décision globale
-rendue par l’autorité cantonale de la procédure décisive, contre laquelle
-une seule voie de recours est ouverte.
-1
+<sup>2</sup> Celle-ci s’effectue:
 
-En cas de contradictions et à défaut de conciliation, l’autorité cantonale de
-la procédure décisive tranche.
-2
+- a) d'office, pour délimiter définitivement une forêt d'une zone à bâtir ou si elle est rendue nécessaire par l'accomplissement de tâches publiques;
+- b) sur demande, si le demandeur justifie d'un intérêt digne de protection;
+- c) \* d'office ou sur demande, hors zone à bâtir, par une constatation simplifiée;
+- d) \* sur demande de la commune pour la délimitation définitive de la forêt en dehors de la zone à bâtir par une procédure simplifiée dans les régions où le canton veut empêcher l’extension de la forêt. Le Conseil d’Etat définit ces régions.
 
-Les décisions sont notifiées séparément, mais de manière simultanée,
-quand une attraction de compétences n’est pas réalisable, notamment
-quand la décision de la procédure décisive est communale.
-3
+<sup>3</sup> Les modalités sont définies par le service. \*
 
-Art. 11
+###### Art. 14 Définition du défrichement
 
-Facturation de frais et émoluments
+<sup>1</sup> Par défrichement, on entend tout changement d’affectation du sol forestier à des fins non forestières.
 
-Les prestations fournies par le service, sur mandat des communes municipales, de propriétaires de forêts ou de tiers, peuvent faire l’objet d’une
-facturation.
-1
+<sup>2</sup> Par défrichement durable, on entend tout changement d'affectation permanent du sol forestier exigeant une compensation à un autre endroit.
 
-Les émoluments sont prélevés lors du traitement des demandes, conformément à la loi sur la procédure et la juridiction administratives.
-2
+<sup>3</sup> Par défrichement temporaire, on entend le changement d'affectation du sol forestier limité dans le temps permettant une compensation au même endroit.
 
-3
+<sup>4</sup> N’est pas considérée comme défrichement l’utilisation du sol forestier pour:
 
-Les triages peuvent édicter de leur côté une réglementation analogue.
+- a) des constructions et installations forestières;
+- b) de petites constructions et installations non forestières.
 
-Art. 12
+<sup>5</sup> Dans les deux cas, le sol forestier utilisé demeure soumis à la législation sur les forêts.
 
-Fonds forestier
+###### Art. 15 Interdiction de défricher et dérogations
 
-Pour garantir l'exécution des obligations liées à l'application de la présente
-loi, l'autorité compétente peut exiger des sûretés (caution, garantie bancaire avec cautionnement solidaire, assurance, etc.).
-1
+<sup>1</sup> Les défrichements sont interdits.
 
-Le canton crée un fonds forestier permettant de financer les mesures
-prises par lui-même, à titre d'exécution par substitution, les mesures prises
-à titre de compensation au défrichement ainsi que toutes autres mesures
-justifiées par la présente loi.
-2
+<sup>2</sup> Le département peut accorder une autorisation de défricher à titre exceptionnel, sous réserve du respect des conditions fixées par la législation fédérale, lorsque le requérant démontre que le défrichement répond à des exigences primant l'intérêt à la conservation de la forêt. \*
 
-Y sont déposées les sûretés exigées, les plus-values ainsi que les
-amendes perçues dans le cadre de l'application de la législation forestière
-fédérale et cantonale.
-3
+###### Art. 16 Compensation du défrichement
 
-Les sûretés déposées ne sont utilisées que pour l'exécution des obligations exigées par l'autorité compétente.
-4
+<sup>1</sup> En principe, tout défrichement doit être compensé en nature par le requérant, dans la même région et de manière équivalente du point de vue quantitatif et qualitatif.
 
-4
+<sup>2</sup> Le Conseil d’Etat définit les régions dans lesquelles la surface forestière augmente. Dans ces situations, il peut être renoncé à une compensation en nature. \*
 
-921.1
-3 Conservation et protection des forêts
-3.1 Constatation de la nature forestière et défrichement
-Art. 13
+<sup>3</sup> Dans ces cas, le service veille à une compensation au défrichement équivalente en termes de surface et de fonction soit par le biais de mesures en faveur de la forêt, de la nature et du paysage, soit dans le cadre d’un projet régional de compensation, au profit duquel une contribution financière appropriée est versée au fonds forestier cantonal. \*
 
-Constatation de la nature forestière
+<sup>4</sup> Les conditions pour le renoncement à une compensation au défrichement sont régies par les dispositions fédérales. \*
 
-Le Conseil d’Etat est compétent pour décider de la constatation de la nature forestière.
-1
+###### Art. 17 Contribution de plus-value
 
-2
+<sup>1</sup> Les plus-values réalisées sur la valeur du fonds grâce à l’octroi d'une autorisation de défricher sont à verser, par le requérant, au fonds forestier.
 
-Celle-ci s’effectue:
+<sup>2</sup> Le Conseil d’Etat fixe les critères déterminants.
 
-a)
+<sup>3</sup> La contribution de plus-value n’est pas due lorsque l’autorisation de défrichement octroyée est liée à l’une des mesures d’aménagement prévues à l’article 10c LcAT. \*
 
-b)
-c)
+###### Art. 18 Afforestation et répartition des forêts
 
-d'office, pour délimiter définitivement une forêt d'une zone à bâtir ou
-si elle est rendue nécessaire par l'accomplissement de tâches publiques;
-sur demande, si le demandeur justifie d'un intérêt digne de protection;
-d'office ou sur demande, hors zone à bâtir, par une constatation simplifiée.
+<sup>1</sup> Le service encourage les reboisements, pour autant que ceux-ci répondent à un intérêt public prépondérant.
 
-Art. 14
+<sup>2</sup> L'élimination d’un boisement naturel pour éviter une extension forestière indésirable est de la compétence du propriétaire foncier.
 
-Définition du défrichement
+<sup>3</sup> Les communes municipales peuvent définir, dans le cadre de la planification communale et régionale et en collaboration avec le service, les changements souhaitables à long terme en matière de répartition des forêts. \*
 
-Par défrichement, on entend tout changement d’affectation du sol forestier à des fins non forestières.
-1
+###### Art. 19 Mention au registre foncier
 
-Par défrichement durable, on entend tout changement d'affectation permanent du sol forestier exigeant une compensation à un autre endroit.
-2
+<sup>1</sup> Le service requiert les mentions suivantes au registre foncier:
 
-Par défrichement temporaire, on entend le changement d'affectation du
-sol forestier limité dans le temps permettant une compensation au même
-endroit.
-3
+- a) mesures ordonnées par décision ou conclues contractuellement;
+- b) \* obligation d’effectuer une compensation du défrichement.
 
-N’est pas considérée comme défrichement l’utilisation du sol forestier
-pour:
-4
+<sup>2</sup> Dans les cas décrits à l’alinéa 1 lettre a, les frais de mention sont à la charge de l’autorité de décision ou répartis entre les parties aux contrats et dans ceux décrits à l’alinéa 1 lettre b à la charge du bénéficiaire de l’autorisation de défrichement.
 
-a)
-b)
+## 3.2 Forêt et aménagement du territoire
 
-des constructions et installations forestières;
-de petites constructions et installations non forestières.
+###### Art. 20 Insertion des forêts dans les plans d'affectation
 
-Dans les deux cas, le sol forestier utilisé demeure soumis à la législation
-sur les forêts.
-5
+<sup>1</sup> L’insertion d’une forêt dans une zone d’affectation est subordonnée à une autorisation de défricher.
 
-Art. 15
-1
+###### Art. 21 Constructions et installations forestières en forêt
 
-Interdiction de défricher et dérogations
+<sup>1</sup> Par constructions et installations forestières en forêt, on entend les aménagements nécessaires à une exploitation rationnelle de la forêt, liés à l’endroit prévu et qui restent en principe réservés à un usage forestier, ainsi que les constructions de protection contre les catastrophes naturelles forestières selon l’article 19 de la loi fédérale sur les forêts (LFo). \*
 
-Les défrichements sont interdits.
+<sup>2</sup> De telles constructions ou installations ne requièrent aucune autorisation de défricher, mais restent soumises à une autorisation forestière délivrée par le service et une autorisation par l’autorité compétente. \*
 
-5
+<sup>3</sup> Leur implantation ne doit s’opposer à aucun intérêt public prépondérant. Un usage non forestier demeure néanmoins possible dans une mesure restreinte.
 
-921.1
-Le département peut accorder une autorisation de défricher à titre exceptionnel, sous réserve du respect des conditions fixées par la législation fédérale, lorsque l’intérêt général lié à un projet prime l’intérêt à la conservation de la forêt.
-2
+<sup>4</sup> Demeurent réservées les autorisations prévues par d’autres législations.
 
-Art. 16
+###### Art. 22 Petites constructions et installations non forestières en forêt
 
-Compensation du défrichement
+<sup>1</sup> Les petites constructions et installations non forestières en forêt ne nécessitent aucune autorisation de défricher, mais restent soumises à une autorisation forestière délivrée par le service ainsi qu’à une dérogation selon la législation en matière d’aménagement du territoire. [^1] \*
 
-En principe, tout défrichement doit être compensé en nature par le requérant, dans la même région et de manière équivalente du point de vue quantitatif et qualitatif.
-1
+<sup>2</sup> Demeurent réservées les autorisations prévues par d’autres législations.
 
-Si la compensation en nature va, selon l’avis du service, à l’encontre
-d’autres intérêts dignes de protection, notamment agricoles ou en matière
-de protection de la nature et du paysage, le requérant verse en lieu et
-place une compensation financière appropriée au fonds forestier.
-2
+###### Art. 23 Distance par rapport à la forêt
 
-Dans ce cas, le service veille à l’exécution de la compensation du défrichement par des mesures équivalentes en faveur de la nature et du paysage.
-3
+<sup>1</sup> Les constructions et les installations en limite de forêt doivent respecter une distance de 10 mètres à la lisière. Des distances inférieures peuvent être admises dans des cas exceptionnels dûment justifiés. L’autorité compétente en matière d’autorisation de construire ne peut accorder une telle dérogation qu'avec l’assentiment écrit du service. \*
 
-Art. 17
+<sup>1<sup>bis</sup></sup> Les modalités sont définies par le service. \*
 
-Contribution de plus-value
+<sup>2</sup> Dans le cadre de leur planification, de leur propre initiative ou sur demande du service, les communes prescrivent des distances et/ou des lignes de distance supérieures pour tout ou partie de leur territoire.
 
-Les plus-values réalisées sur la valeur du fonds grâce à l’octroi d'une autorisation de défricher sont à verser, par le requérant, au fonds forestier.
-1
+<sup>2<sup>bis</sup></sup> Exceptionnellement, les communes peuvent prévoir des distances aux forêts inférieures sur la base d'alignements. Ces distances doivent être fixées dans le plan d'affectation. \*
 
-2
+<sup>3</sup> … \*
 
-Le Conseil d’Etat fixe les critères déterminants.
+<sup>4</sup> Les propriétaires fonciers sont tenus de veiller à ce que l’extension de la forêt ne réduise pas les écarts minimaux par rapport aux constructions et installations.
 
-La contribution de plus-value n’est pas due lorsque l’autorisation de défrichement octroyée est liée à l’une des mesures d’aménagement prévues à
-l’article 10c LcAT. *
-3
+<sup>5</sup> Demeurent réservées les dispositions légales en matière de protection contre les incendies.
 
-Art. 18
+## 3.3 Accès et circulation en forêt
 
-Afforestation et répartition des forêts
+###### Art. 24 Accessibilité
 
-Le service encourage les reboisements, pour autant que ceux-ci répondent à un intérêt public prépondérant.
-1
+<sup>1</sup> Chacun a libre accès à la forêt.
 
-L'élimination d’un boisement naturel pour éviter une extension forestière
-indésirable est de la compétence du propriétaire foncier.
-2
+<sup>2</sup> Les clôtures et autres installations qui limitent l’accès à la forêt ne sont autorisées que pour garantir le rajeunissement ou pour protéger d'autres intérêts publics prépondérants.
 
-Les communes municipales définissent, dans le cadre de la planification
-communale et régionale et en collaboration avec le service, les changements souhaitables à long terme en matière de répartition des forêts.
-3
+<sup>3</sup> L’organisation de grandes manifestations en forêt est soumise à une autorisation écrite de l’autorité compétente.
 
-6
+<sup>4</sup> Demeurent réservées d’autres restrictions prononcées par le service pour préserver des intérêts publics prépondérants.
 
-921.1
-Art. 19
-1
+###### Art. 25 Circulation de véhicules à moteur
 
-Mention au registre foncier
+<sup>1</sup> La circulation de véhicules à moteur est autorisée en forêt, sur les routes et les chemins de randonnée forestiers, uniquement pour accomplir les activités de gestion forestière.
 
-Le service requiert les mentions suivantes au registre foncier:
+<sup>2</sup> La circulation de véhicules à moteur liée à des infrastructures ou activités particulières, telles que l’utilisation à des fins agricoles et alpestres, pour la gestion du gibier et pour la chasse, peut être autorisée par le service, de manière générale ou individuellement.
 
-a)
-b)
+<sup>3</sup> Les communes municipales peuvent, en accord avec le service, délivrer d’autres autorisations.
 
-mesures ordonnées par décision ou conclues contractuellement;
-obligation d'effectuer une compensation du défrichement.
+<sup>4</sup> Les communes municipales édictent un règlement sur l’utilisation des routes forestières et veillent à la mise en place d’une signalisation adéquate et aux contrôles nécessaires. \*
 
-Dans les cas décrits à l’alinéa 1 lettre a, les frais de mention sont à la
-charge de l’autorité de décision ou répartis entre les parties aux contrats et
-dans ceux décrits à l’alinéa 1 lettre b à la charge du bénéficiaire de l’autorisation de défrichement.
-2
+<sup>5</sup> Demeure réservée la circulation de véhicules à moteur prévue par la législation fédérale.
 
-3.2 Forêt et aménagement du territoire
-Art. 20
+###### Art. 26 Mobilité de loisirs
 
-Insertion des forêts dans les plans d'affectation
+<sup>1</sup> Afin d’assurer les fonctions forestières, le Conseil d'Etat peut limiter la mobilité de loisirs par arrêté. A défaut, la loi sur la mobilité de loisirs s'applique. \*
 
-L’insertion d’une forêt dans une zone d’affectation est subordonnée à une
-autorisation de défricher.
-1
+## 3.4 Protection des forêts contre d'autres atteintes
 
-Art. 21
+###### Art. 27 Exploitation préjudiciable
 
-Constructions et installations forestières en forêt
+<sup>1</sup> Les exploitations préjudiciables à la forêt qui, en raison de leur impact modéré, ne nécessitent pas d’autorisation de défricher, mais perturbent et compromettent néanmoins les fonctions forestières, sont soumises à une autorisation spéciale du service ainsi qu’à l’accord des propriétaires de forêts concernés.
 
-Par constructions et installations forestières en forêt, on entend les aménagements nécessaires à une exploitation rationnelle de la forêt, liés à l’endroit prévu et qui restent en principe réservés à un usage forestier.
-1
+<sup>1<sup>bis</sup></sup> Le service peut exiger des mesures de compensation, mises en œuvre de manière analogue aux mesures de compensation liées à un défrichement. Les dispositions y relatives sont applicables par analogie. \*
 
-De telles constructions ou installations ne requièrent aucune autorisation
-de défricher, mais restent soumises à une autorisation délivrée par l’autorité compétente selon la législation en matière d’aménagement du territoire.
-2
+<sup>2</sup> Les droits à de telles exploitations doivent être supprimés, si nécessaire, au moyen d’une expropriation.
 
-Leur implantation ne doit s’opposer à aucun intérêt public prépondérant.
-Un usage non forestier demeure néanmoins possible dans une mesure restreinte.
-3
+<sup>3</sup> Demeurent réservées les autorisations prévues par d’autres législations.
 
-4
+###### Art. 28 Partage et vente
 
-Demeurent réservées les autorisations prévues par d’autres législations.
+<sup>1</sup> Le partage et la vente de forêts publiques ainsi que de forêts appartenant à des sociétés d’allmends ou à des corporations analogues (consortages), de même que le partage de forêts privées sont soumis à une autorisation forestière délivrée par le service.
 
-Art. 22
+<sup>2</sup> La vente de forêts privées ne nécessite aucune autorisation forestière.
 
-Petites constructions et installations non forestières en forêt
+<sup>3</sup> Demeurent réservées les autorisations prévues par d’autres législations.
 
-Les petites constructions et installations non forestières en forêt ne nécessitent aucune autorisation de défricher, mais restent soumises à une
-autorisation forestière délivrée par le service ainsi qu’à une dérogation selon la législation en matière d’aménagement du territoire.
-1
+## 3.5 Protection contre les atteintes naturelles
 
-2
+###### Art. 29 Danger d'incendie de forêt
 
-Demeurent réservées les autorisations prévues par d’autres législations.
+<sup>1</sup> Toute action pouvant causer un dégât de feu ou un incendie de forêt est interdite. Font exception les feux contrôlés visant à protéger la forêt.
 
-7
+<sup>2</sup> On ne peut allumer de feu à proximité de la forêt ou en forêt qu'aux endroits désignés à cet effet par les communes municipales ou à d'autres emplacements manifestement sans danger et qu’en niveau de danger faible à marqué. Chaque feu doit être surveillé et éteint avant d'être abandonné. \*
 
-921.1
-Art. 23
+<sup>3</sup> Sont réservées les compétences du département chargé de la police du feu, selon la loi sur la protection contre l'incendie et les éléments naturels (LPIEN) en matière d'interdiction ou de limitation de l'usage de feux ou de feux d'artifice en plein air. \*
 
-Distance par rapport à la forêt
+<sup>4</sup> Le service élabore et adapte en cas de nécessité, en collaboration avec le service en charge du domaine du feu, un concept cantonal et des concepts régionaux de lutte contre les incendies de forêt et détermine les zones à risques prioritaires. \*
 
-Les constructions et les installations en limite de forêt doivent respecter
-une distance de dix mètres à la lisière. Des distances inférieures peuvent
-être admises à titre exceptionnel. L’autorité compétente en matière d’autorisation de construire ne peut accorder une telle dérogation qu'avec l’assentiment écrit du service.
-1
+<sup>5</sup> Les communes municipales prennent, en collaboration avec les services concernés, les mesures de prévention et de protection visant à réduire le risque d'incendies de forêt.
 
-Dans le cadre de leur planification, de leur propre initiative ou sur demande du service, les communes prescrivent des distances et/ou des
-lignes de distance supérieures pour tout ou partie de leur territoire.
-2
+###### Art. 30 Organismes nuisibles \*
 
-Les modifications de terrain (terrassements, nivellements, cultures agricoles, etc.) sont admises jusqu’à une distance de trois mètres de la lisière.
-3
+<sup>1</sup> Les propriétaires de forêts sont tenus de lutter contre les organismes nuisibles et les néophytes conformément aux directives du service.
 
-Les propriétaires fonciers sont tenus de veiller à ce que l’extension de la
-forêt ne réduise pas les écarts minimaux par rapport aux constructions et
-installations.
-4
+<sup>2</sup> En cas de non-respect des directives, là où le maintien des fonctions prioritaires l’exige, le service, la commune municipale concernée entendue, ordonne l'exécution par substitution des mesures nécessaires, aux frais du défaillant.
 
-Demeurent réservées les dispositions légales en matière de protection
-contre les incendies.
-5
+<sup>3</sup> A cette fin, les autorités compétentes ou le tiers mandaté ont droit au libre accès sur le domaine privé pour toutes les tâches découlant de la lutte concernant les organismes envahissants et autres parasites ou ravageurs, après information publique. \*
 
-3.3 Accès et circulation en forêt
-Art. 24
-1
+<sup>4</sup> Le Conseil d'Etat peut interdire la plantation de néophytes qui perturbent ou compromettent les fonctions de la forêt à l'intérieur et à proximité de celle-ci. \*
 
-Accessibilité
+###### Art. 31 Dommages dus au gibier
 
-Chacun a libre accès à la forêt.
+<sup>1</sup> Le service précise, dans le cadre de la planification forestière, les fondements d’une gestion durable des forêts et du gibier.
 
-Les clôtures et autres installations qui limitent l’accès à la forêt ne sont
-autorisées que pour garantir le rajeunissement ou pour protéger d'autres
-intérêts publics prépondérants.
-2
+<sup>2</sup> Les propriétaires de forêts intègrent, dans la gestion de leurs forêts et en fonction de leurs moyens financiers, des mesures visant à améliorer l’espace vital du gibier.
 
-L’organisation de grandes manifestations en forêt est soumise à une autorisation écrite de l’autorité compétente.
-3
+<sup>3</sup> Les autorités compétentes en matière de chasse prennent, en collaboration avec les services concernés, les mesures propres à maintenir à un niveau acceptable les dégâts dûs au gibier, de manière à ce que les buts définis à l’article 1 de la présente loi ne soient pas compromis.
 
-Demeurent réservées d’autres restrictions prononcées par le service pour
-préserver des intérêts publics prépondérants.
-4
+<sup>4</sup> Dans le cadre de mesures de contrôle et pour le monitoring des dégâts du gibier à la forêt, le service peut installer des caméras de surveillance ou d’autres installations techniques. \*
 
-Art. 25
+# 4 Gestion des forêts
 
-Circulation de véhicules à moteur
+###### Art. 32 Principes de gestion
 
-La circulation de véhicules à moteur est autorisée en forêt, sur les routes
-et les chemins de randonnée forestiers, uniquement pour accomplir les activités de gestion forestière.
-1
+<sup>1</sup> La gestion des forêts incombe à leur propriétaire ou aux entreprises forestières que les propriétaires de forêt ont créées dans ce but. \*
 
-8
+<sup>2</sup> Le canton ne répond pas des dommages causés par des événements naturels, résultant d'une négligence dans le devoir de gestion du propriétaire. Demeurent réservées les dispositions en matière de droit civil.
 
-921.1
-La circulation de véhicules à moteur liée à des infrastructures ou activités
-particulières, telles que l’utilisation à des fins agricoles et alpestres, pour la
-gestion du gibier et pour la chasse, peut être autorisée par le service, de
-manière générale ou individuellement.
-2
+<sup>3</sup> La forêt doit être gérée de manière durable par la pratique d’une sylviculture proche de la nature, afin de garantir l’ensemble de ses fonctions.
 
-Les communes municipales peuvent, en accord avec le service, délivrer
-d’autres autorisations.
-3
+<sup>4</sup> … \*
 
-Les communes municipales veillent à la mise en place d’une signalisation
-adéquate et aux contrôles nécessaires.
-4
+###### Art. 33 Planification forestière
 
-Demeure réservée la circulation de véhicules à moteur prévue par la législation fédérale.
-5
+<sup>1</sup> La planification forestière est l’outil de mise en œuvre de la politique forestière et a pour but de fixer les objectifs de développement et de gestion, en intégrant les intérêts liés à l’aménagement du territoire et en réglant la coordination avec d’autres domaines concernés par la gestion des forêts.
 
-Art. 26
+<sup>2</sup> Elle comprend:
 
-Mobilité de loisirs
+- a) les concepts et les documents de base;
+- b) le plan forestier cantonal et/ou régional;
+- c) le plan de gestion.
 
-La législation en matière de mobilité de loisirs règle les prescriptions en la
-matière, en particulier la procédure en matière d’approbation de plans et
-d'autorisations de construire.
-1
+<sup>3</sup> Le service se charge d’acquérir et d’actualiser les données de base concernant la forêt valaisanne. Il élabore et tient à jour le plan forestier cantonal et régional, en collaboration avec les partenaires concernés.
 
-3.4 Protection des forêts contre d'autres atteintes
-Art. 27
+<sup>4</sup> Les propriétaires de forêts peuvent élaborer un plan de gestion. \*
 
-Exploitation préjudiciable
+<sup>5</sup> Le service veille à la participation et à l’information des autorités et de la population.
 
-Les exploitations préjudiciables à la forêt qui, en raison de leur impact modéré, ne nécessitent pas d’autorisation de défricher, mais perturbent et
-compromettent néanmoins les fonctions forestières, sont soumises à une
-autorisation spéciale du service ainsi qu’à l’accord des propriétaires de forêts concernés.
-1
+###### Art. 34 Coupes de bois
 
-Le service peut exiger des mesures de compensation, mises en œuvre
-de manière analogue aux mesures de compensation liées à un défrichement. Les dispositions y relatives sont applicables par analogie. *
-1bis
+<sup>1</sup> Les coupes de bois et autres interventions sylvicoles en forêts publiques et privées sont soumises à une autorisation du service.
 
-Les droits à de telles exploitations doivent être supprimés, si nécessaire,
-au moyen d’une expropriation.
-2
+<sup>2</sup> Le garde forestier procède au martelage des coupes de bois, sous réserve des dispositions particulières fixées par le service; il peut solliciter l’appui du service. \*
 
-3
+<sup>3</sup> Dans les forêts privées, le propriétaire peut, sans martelage et moyennant un permis de coupe écrit du garde forestier, exploiter jusqu’à dix mètres cube de bois par an.
 
-Demeurent réservées les autorisations prévues par d’autres législations.
+###### Art. 35 Comptabilité forestière, fonds de réserve forestier et statistique
 
-Art. 28
+<sup>1</sup> Les triages et les entreprises forestières doivent tenir une comptabilité forestière. \*
 
-Partage et vente
+<sup>2</sup> … \*
 
-Le partage et la vente de forêts publiques ainsi que de forêts appartenant
-à des sociétés d’allmends ou à des corporations analogues (consortages),
-de même que le partage de forêts privées sont soumis à une autorisation
-forestière délivrée par le service.
-1
+<sup>3</sup> L’utilisation du fonds est réservée en priorité à la gestion forestière. Le Conseil d’Etat en fixe les conditions d’utilisation. Ce fonds est exempt d’impôts.
 
-9
+<sup>4</sup> Les propriétaires fournissent au service la situation du compte au bouclement de chaque exercice annuel.
 
-921.1
-2
+<sup>5</sup> Les propriétaires de forêts sont tenus de fournir au service les informations et données nécessaires à la statistique cantonale et fédérale.
 
-La vente de forêts privées ne nécessite aucune autorisation forestière.
+###### Art. 36 Réserves forestières
 
-3
+<sup>1</sup> Les réserves forestières ont pour but de protéger et conserver des forêts importantes du point de vue écologique, scientifique et paysager. Les réserves forestières peuvent être associées, en principe, à d’autres sites protégés d’importance nationale et cantonale.
 
-Demeurent réservées les autorisations prévues par d’autres législations.
+<sup>2</sup> Le service élabore un concept pour la détermination des sites potentiels de réserves forestières.
 
-3.5 Protection contre les atteintes naturelles
-Art. 29
+<sup>3</sup> Le canton conclut les conventions nécessaires avec les propriétaires forestiers qui ont droit à un dédommagement approprié pour l’accomplissement des prestations découlant de cette convention.
 
-Danger d'incendie de forêt
+<sup>4</sup> Les restrictions d’utilisation doivent être inscrites au Registre foncier, sur réquisition, en tant que servitude personnelle à charge du fonds du propriétaire forestier et en faveur du canton. \*
 
-Toute action pouvant causer un dégât de feu ou un incendie de forêt est
-interdite. Font exception les feux contrôlés visant à protéger la forêt.
-1
+###### Art. 37 Reboisement
 
-On ne peut allumer de feu en forêt ou à proximité qu'aux endroits désignés à cet effet par les communes municipales ou à d’autres emplacements manifestement sans danger. Chaque feu doit être surveillé et éteint
-avant d'être abandonné.
-2
+<sup>1</sup> Les vides occasionnés par des événements naturels ou anthropiques, s’ils perturbent ou compromettent la fonction prioritaire de protection de la forêt, doivent être reboisés dans un délai raisonnable avec des essences d’arbres et de buissons adaptées à la station, lorsque le rajeunissement ne s’effectue pas de manière naturelle.
 
-Sont réservées les compétences du département chargé de la police du
-feu, selon la loi sur la protection contre l'incendie et les éléments naturels
-(LPIEN) en matière d'interdiction ou de limitation de l'usage de feux ou de
-feux d'artifice en plein air. *
-3
+###### Art. 38 Desserte forestière
 
-Le service élabore et adapte en cas de nécessité, en collaboration avec le
-service en charge du domaine du feu, un concept de lutte contre les incendies de forêt et détermine les zones à risques prioritaires. *
-4
+<sup>1</sup> Les forêts doivent être desservies de telle manière qu’une gestion optimale en regard de leurs fonctions prioritaires puisse être garantie.
 
-Les communes municipales prennent, en collaboration avec les services
-concernés, les mesures de prévention et de protection visant à réduire le
-risque d'incendies de forêt.
-5
+<sup>2</sup> L’entretien et la réfection de routes forestières utilisées également à d’autres fins incombe aux communes municipales concernées. Les propriétaires fonciers ou les tiers qui utilisent une route forestière participent à son entretien selon le règlement d’utilisation communal. \*
 
-Art. 30
+<sup>3</sup> Si les forêts ne sont pas desservies, les propriétaires fonciers voisins doivent supporter le passage nécessaire sur leur fonds et les installations nécessaires à leur gestion. Les éventuels frais et dommages doivent faire l’objet d’une indemnisation de la part du propriétaire des forêts qui en bénéficie. \*
 
-Parasites et néophytes
+<sup>4</sup> Le service tranche en cas de désaccord entre les intéressés portant sur la construction des routes forestières, leur entretien, le droit d’usage, le droit de passage sur d'autres fonds ainsi que sur l’indemnisation correspondante.
 
-Les propriétaires de forêts sont tenus de lutter contre les organismes nuisibles et les néophytes conformément aux directives du service.
-1
+###### Art. 39 Entretien des forêts le long des routes, des cours d’eau, des lignes à haute tension, des remontées mécaniques, des chemins de fer et installations similaires \*
 
-En cas de non-respect des directives, là où le maintien des fonctions prioritaires l’exige, le service, la commune municipale concernée entendue, ordonne l'exécution par substitution des mesures nécessaires, aux frais du
-défaillant.
-2
+<sup>1</sup> Les forêts traversées ou touchées par des voies publiques destinées à la circulation de véhicules à moteur doivent être entretenues par le propriétaire de la route et à ses propres frais, sur une largeur suffisante pour assurer la sécurité du trafic. Le département peut édicter d’autres dispositions d’application.
 
-A cette fin, les autorités compétentes ou le tiers mandaté ont droit au libre
-accès sur le domaine privé pour toutes les tâches découlant de la lutte
-concernant les organismes envahissants et autres parasites ou ravageurs,
-après information publique. *
-3
+<sup>1<sup>bis</sup></sup> Les forêts le long des lignes à haute tension, des remontées mécaniques, des chemins de fer et installations similaires doivent être entretenues sur une largeur suffisante par le propriétaire de l'installation ou l’exploitant à ses frais. Le service peut édicter d’autres dispositions d’application. \*
 
-10
+<sup>2</sup> L’entretien des boisements situés le long d’un cours d’eau est réglé par la législation sur les dangers naturels et les cours d’eau. \*
 
-921.1
-Art. 31
+<sup>3</sup> … \*
 
-Dommages dus au gibier
+# 5 … \*
 
-Le service précise, dans le cadre de la planification forestière, les fondements d’une gestion durable des forêts et du gibier.
-1
+###### Art. 40 \* …
 
-Les propriétaires de forêts intègrent, dans la gestion de leurs forêts et en
-fonction de leurs moyens financiers, des mesures visant à améliorer l’espace vital du gibier.
-2
+###### Art. 41 \* …
 
-Les autorités compétentes en matière de chasse prennent, en collaboration avec les services concernés, les mesures propres à maintenir à un niveau acceptable les dégâts dûs au gibier, de manière à ce que les buts définis à l’article 1 de la présente loi ne soient pas compromis.
-3
+###### Art. 42 \* …
 
-4 Gestion des forêts
-Art. 32
-1
+###### Art. 43 \* …
 
-Principes de gestion
+# 6 Mesures d'encouragement
 
-La gestion des forêts incombe à leur propriétaire.
+###### Art. 44 Principes
 
-Le canton ne répond pas des dommages causés par des événements naturels, résultant d'une négligence dans le devoir de gestion du propriétaire.
-Demeurent réservées les dispositions en matière de droit civil.
-2
+<sup>1</sup> Les subventions d'encouragement au sens de la présente loi sont allouées dans la limite des crédits accordés aux conditions suivantes:
 
-La forêt doit être gérée de manière durable par la pratique d’une sylviculture proche de la nature, afin de garantir l’ensemble de ses fonctions.
-3
+- a) \* les mesures doivent être exécutées de manière économique et professionnelle;
+- b) \* les mesures doivent être appréciées dans leur ensemble et dans leur action conjointe par rapport aux autres dispositions légales pertinentes;
+- c) le bénéficiaire doit fournir une prestation propre adaptée à ses moyens, aux efforts personnels qu'on est en droit d'attendre de lui ainsi qu'aux autres sources de financement dont il pourrait disposer;
+- d) les tiers, s'ils sont usufruitiers ou responsables de dégâts, doivent participer au financement;
+- e) les litiges éventuels doivent être réglés durablement et de manière à assurer la conservation des forêts.
 
-Si la gestion de la forêt est manifestement négligée et que ses fonctions
-protectrices ou celle des forêts voisines sont compromises ou perturbées,
-la commune municipale ou, lorsque celle-ci n’exécute pas ses obligations,
-le service ordonne les mesures nécessaires, aux frais du défaillant. *
-4
+<sup>2</sup> Les subventions du canton incluent les éventuelles participations financières de la Confédération convenues par le biais de conventions-programmes.
 
-Art. 33
+<sup>3</sup> L'ordonnance précise les critères d’octroi des subventions.
 
-Planification forestière
+<sup>4</sup> Les subventions peuvent être allouées sous forme de forfait ou en pourcent des coûts reconnus.
 
-La planification forestière est l’outil de mise en œuvre de la politique forestière et a pour but de fixer les objectifs de développement et de gestion, en
-intégrant les intérêts liés à l’aménagement du territoire et en réglant la coordination avec d’autres domaines concernés par la gestion des forêts.
-1
+###### Art. 45 Formation professionnelle, recherche, gestion forestière et filière bois
 
-2
+<sup>1</sup> Le service peut participer aux coûts de la formation initiale et continue du personnel forestier ainsi qu’au fonctionnement des écoles forestières intercantonales. \*
 
-Elle comprend:
+<sup>2</sup> Le service soutient la recherche dans les domaines de la forêt et des dangers naturels.
 
-a)
-b)
-c)
+<sup>3</sup> Il peut confier à des associations cantonales et régionales, moyennant un soutien financier, des tâches relevant de la gestion des forêts et de la valorisation du bois.
 
-les concepts et les documents de base;
-le plan forestier cantonal et/ou régional;
-le plan de gestion.
+<sup>4</sup> En vue d'assurer la sécurité et la qualité du travail, le département fixe les exigences minimales relatives à la formation des ouvriers forestiers qui exécutent des travaux pour des tiers. \*
 
-11
+###### Art. 46 Promotion de l'utilisation du bois
 
-921.1
-Le service se charge d’acquérir et d’actualiser les données de base
-concernant la forêt valaisanne. Il élabore et tient à jour le plan forestier cantonal et régional, en collaboration avec les partenaires concernés.
-3
+<sup>1</sup> Le canton encourage, dans la mesure où elle s'y prête, l'utilisation du bois produit selon les principes du développement durable lors de la planification, de la construction et de l'exploitation de ses propres bâtiments ou installations. \*
 
-4
+<sup>2</sup> Le service soutient la commercialisation et l’utilisation du bois produit durablement, en particulier en soutenant des projets innovants. \*
 
-Les propriétaires de forêts peuvent élaborer un plan de gestion.
+<sup>3</sup> Lors de l'acquisition de produits en bois, il tient compte d'une gestion forestière durable et proche de la nature ainsi que du but de réduction des émissions de gaz à effet de serre. \*
 
-Le service veille à la participation et à l’information des autorités et de la
-population.
-5
+###### Art. 47 \* …
 
-Art. 34
+###### Art. 48 Subventionnement des forêts protectrices
 
-Coupes de bois
+<sup>1</sup> Le canton soutient la création, l’entretien et la remise en état des forêts protectrices et de leurs infrastructures, par l’octroi de subventions allant jusqu’à 98 pour cent des coûts reconnus. \*
 
-Les coupes de bois et autres interventions sylvicoles en forêts publiques
-et privées sont soumises à une autorisation du service.
-1
+<sup>2</sup> Les communes municipales, sur le territoire desquelles se situe la forêt, doivent apporter une contribution allant jusqu’à dix pour cent des coûts reconnus.
 
-Le garde forestier procède au martelage des coupes de bois, sous réserve des dispositions particulières fixées par le service; il peut solliciter
-l’appui de l’ingénieur d’arrondissement.
-2
+###### Art. 49 Subventionnement de la biodiversité en forêt
 
-Dans les forêts privées, le propriétaire peut, sans martelage et moyennant
-un permis de coupe écrit du garde forestier, exploiter jusqu’à dix mètres
-cube de bois par an.
-3
+<sup>1</sup> Le canton soutient les mesures en faveur de la biodiversité en forêt par l’octroi de subventions allant jusqu’à 90 pour cent des coûts reconnus.
 
-Art. 35
-1
+<sup>2</sup> Les communes municipales, sur le territoire desquelles se situe la forêt, doivent apporter une contribution allant jusqu’à dix pour cent des coûts reconnus.
 
-Comptabilité forestière, fonds de réserve forestier et statistique
+###### Art. 50 Subventionnement de l'économie forestière
 
-Les triages forestiers doivent tenir une comptabilité forestière.
+<sup>1</sup> Le canton encourage les mesures d’amélioration de la gestion des forêts et de la filière du bois par l’octroi de subventions allant jusqu’à 80 pour cent des coûts reconnus.
 
-Chaque propriétaire de forêt publique doit créer un fonds de réserve forestier alimenté par les revenus nets issus de la gestion de ses forêts. Il
-peut confier la gestion du fonds au triage dont il fait partie.
-2
+###### Art. 51 Entretien d'ouvrages subventionnés
 
-L’utilisation du fonds est réservée en priorité à la gestion forestière. Le
-Conseil d’Etat en fixe les conditions d’utilisation. Ce fonds est exempt d’impôts.
-3
+<sup>1</sup> Les bénéficiaires de contributions financières ainsi que leurs successeurs sont tenus d’assurer par un entretien courant approprié des ouvrages et biens subventionnés, leur aptitude au service et leur durabilité et de les utiliser selon leur affectation. \*
 
-Les propriétaires fournissent au service la situation du compte au bouclement de chaque exercice annuel.
-4
+<sup>2</sup> Lorsque cet entretien courant est négligé au point que l'aptitude au service de l’ouvrage n’est plus remplie, le département peut ordonner la remise en état aux frais de l'intéressé ou exiger la restitution des subventions versées. \*
 
-Les propriétaires de forêts sont tenus de fournir au service les informations et données nécessaires à la statistique cantonale et fédérale.
-5
+<sup>3</sup> En cas de changement d'affectation, les subventions doivent être restituées, totalement ou partiellement, par le bénéficiaire ou ses successeurs.
 
-Art. 36
+<sup>4</sup> Le service peut requérir l’inscription de l'obligation d’entretien ou de restitution des subventions au registre foncier.
 
-Réserves forestières
+###### Art. 52 Crédits d'investissements
 
-Les réserves forestières ont pour but de protéger et conserver des forêts
-importantes du point de vue écologique, scientifique et paysager. Les réserves forestières peuvent être associées, en principe, à d’autres sites protégés d’importance nationale et cantonale.
-1
+<sup>1</sup> Le canton peut soutenir les mesures de rationalisation de la gestion par des crédits d’investissement sous forme de prêts sans intérêt. \*
 
-12
+###### Art. 53 Cas d'urgence \*
 
-921.1
-Le service élabore un concept pour la détermination des sites potentiels
-de réserves forestières.
-2
+<sup>1</sup> Le Conseil d'Etat prend, en collaboration avec la Confédération, les mesures qui s'imposent pour remédier aux cas d'urgence affectant l'économie forestière.
 
-Le canton conclut les conventions nécessaires avec les propriétaires forestiers qui ont droit à un dédommagement approprié pour l’accomplissement des prestations découlant de cette convention.
-3
+<sup>2</sup> En cas de catastrophe, d’atteinte ou de mise en péril de la population ou de biens de valeur notable en raison d’événements exceptionnels, les communes municipales peuvent, avec l'accord du service, prendre, sans délai, toutes les mesures forestières nécessaires. Les éventuelles autorisations nécessaires peuvent être demandées a posteriori. \*
 
-Les restrictions d’utilisation doivent être inscrites au registre foncier, sur
-requête du service, en tant que servitude personnelle à charge du fonds du
-propriétaire forestier et en faveur du canton.
-4
+<sup>3</sup> Le canton peut soutenir financièrement les mesures dictées par les circonstances en cas de dégâts naturels ou d’incendie de forêt. \*
 
-Art. 37
+###### Art. 54 Remboursement des prestations de portée générale
 
-Reboisement
+<sup>1</sup> Les propriétaires forestiers ont droit à un remboursement approprié de la part des communes municipales intéressées, lorsque leurs forêts, en raison de fonctions particulières, exigent un aménagement ou un entretien récréatif spécial ou lorsqu'une amélioration de la gestion est rendue impossible.
 
-Les vides occasionnés par des événements naturels ou anthropiques, s’ils
-perturbent ou compromettent la fonction prioritaire de protection de la forêt,
-doivent être reboisés dans un délai raisonnable avec des essences
-d’arbres et de buissons adaptées à la station, lorsque le rajeunissement ne
-s’effectue pas de manière naturelle.
-1
+<sup>2</sup> Les propriétaires forestiers ont droit à un dédommagement approprié de la part des propriétaires de routes, de chemins de fer, de lignes électriques ou d'autres ouvrages, lorsque ces derniers rendent la gestion forestière plus coûteuse, plus difficile ou impossible.
 
-Art. 38
+# 7 Dispositions pénales et contraintes administratives
 
-Desserte forestière
+###### Art. 55 Police des forêts
 
-Les forêts doivent être desservies de telle manière qu’une gestion optimale en regard de leurs fonctions prioritaires puisse être garantie.
-1
+<sup>1</sup> La police des forêts est assurée par le service et par les gardes forestiers qui sont tenus, de même que les gardes-chasse, les gardes-pêche, la police cantonale des constructions et les organes des polices communales, de dénoncer les violations de la présente loi et de ses dispositions d’application.
 
-L’entretien de routes forestières utilisées également à d’autres fins incombe aux communes municipales concernées. Les propriétaires fonciers
-ou les tiers qui utilisent une route forestière participent à son entretien de
-manière proportionnelle.
-2
+<sup>2</sup> Dans l’exercice de leurs tâches, les personnes en charge de la police des forêts peuvent exiger des contrevenants qu’ils présentent leurs papiers d’identité.
 
-S'il n'existe pas d'accès aux forêts, les propriétaires fonciers voisins
-doivent supporter sur leur fonds le passage nécessaire à leur gestion. Les
-éventuels frais et dommages doivent faire l’objet d’une indemnisation de la
-part du propriétaire des forêts.
-3
+<sup>3</sup> Le garde forestier peut séquestrer le bois abattu illégalement.
 
-Le service tranche en cas de désaccord entre les intéressés portant sur la
-construction des routes forestières, leur entretien, le droit d’usage, le droit
-de passage sur d'autres fonds ainsi que sur l’indemnisation correspondante.
-4
+<sup>4</sup> Le garde forestier ou le service, représenté par le collaborateur responsable, ordonne l’arrêt des coupes de bois non autorisées ainsi que d’autres travaux et activités violant la présente loi. \*
 
-13
+<sup>5</sup> … \*
 
-921.1
-Art. 39
+###### Art. 56 Rétablissement
 
-Entretien des forêts le long des routes et des cours d'eau
+<sup>1</sup> Si par la suite d’un acte illégal ou d’une négligence, des travaux de rétablissement se révèlent nécessaires, l’autorité compétente pour l’octroi de l’autorisation peut en décréter l’exécution.
 
-Les forêts traversées ou touchées par des voies publiques destinées à la
-circulation de véhicules à moteur doivent être entretenues par le propriétaire de la route et à ses propres frais, sur une largeur suffisante pour assurer la sécurité du trafic. Le département peut édicter d’autres dispositions
-d’application.
-1
+<sup>2</sup> Demeure expressément réservée la compétence du service pour ordonner la remise en état des lieux dans les cas de constructions et d’installations selon les articles 21 et 22 de la présente loi.
 
-L’entretien des boisements situés dans le lit d’un cours d’eau est réglé par
-la législation sur l’aménagement des cours d’eau.
-2
+###### Art. 57 Exécution par substitution
 
-3
+<sup>1</sup> En cas d’inexécution d’obligations légales, l’autorité compétente ordonne ou prend, à l’échéance du délai imparti, les mesures nécessaires aux frais du défaillant. L’autorité peut exiger que ce dernier fasse l’avance des frais prévisibles. \*
 
-Demeurent réservées les dispositions de l’article 38.
+<sup>2</sup> Lorsqu’une autorité n’exécute pas ses tâches, le département ordonne ou prend les mesures nécessaires aux frais de la défaillante.
 
-5 Protection contre les dangers naturels
-Art. 40
+###### Art. 58 Prescription
 
-Principes
+<sup>1</sup> La remise en état des lieux conformément aux prescriptions ne peut plus être exigée dix ans après l’exécution des travaux irréguliers, à moins que des intérêts publics prépondérants ou que des dispositions spéciales l'exigent.
 
-Là où la protection de la population ou de biens de valeur notable l’exige,
-les régions concernées doivent être protégées par des mesures adéquates
-contre les éléments naturels tels qu'avalanches et instabilités de terrain,
-ainsi que contre les laves torrentielles dans les torrents forestiers.
-1
+<sup>2</sup> La prétention à un rétablissement se prescrit dans tous les cas après 30 ans.
 
-Art. 41
-1
+###### Art. 59 Hypothèque légale
 
-Cadastres et cartes de dangers
+<sup>1</sup> Le remboursement à l’autorité compétente des frais entraînés par l’exécution des mesures par substitution au propriétaire foncier ainsi que le paiement des frais administratifs sont garantis par une hypothèque légale.
 
-Le service élabore et tient à jour le cadastre des dangers.
+<sup>2</sup> L'hypothèque prend naissance, sans inscription, en même temps que la créance qu'elle garantit. La créance ainsi que les intérêts, frais de réalisation et autres coûts accessoires sont en premier rang en concours avec les autres hypothèques légales de droit public et priment tout autre gage immobilier.
 
-Les cartes de dangers sont élaborées et mises à jour par les communes
-municipales, en collaboration avec le service et les organes compétents.
-2
+<sup>3</sup> L’hypothèque légale est inscrite au registre foncier sur la seule réquisition de l'autorité compétente.
 
-La procédure de mise à l'enquête publique et d'adoption des zones de
-dangers naturels est celle prévue par la législation en matière d'aménagement de cours d'eau.
-3
+###### Art. 60 Dispositions pénales
 
-Les communes municipales doivent fournir au service, et selon ses direc tives, l’ensemble des données nécessaires à la gestion des risques et à
-l’information du public.
-4
+<sup>1</sup> Celui qui contrevient aux dispositions de la présente loi et à ses dispositions d’exécution est puni d’une amende allant jusqu’à 20'000 francs.
 
-Art. 42
+<sup>2</sup> Le service sanctionne les contraventions prévues par le droit forestier fédéral ou cantonal. Sont applicables les dispositions du code de procédure pénale suisse, respectivement de la loi sur la procédure et la juridiction administratives. Le service a qualité de partie à la procédure. \*
 
-Observation et prévention
+<sup>3</sup> Les gardes forestiers et les collaborateurs du service répriment par une amende d’ordre, jusqu’à concurrence d’un montant de 300 francs, les contraventions de droit cantonal et fédéral selon la procédure simplifiée fixée dans l’ordonnance. \*
 
-Les communes municipales nomment, en collaboration avec le service,
-des chargés d'observation communaux ou régionaux, qui ont pour tâche de
-récolter les données et de fournir les informations et les conseils nécessaires aux personnes amenées à prendre des décisions tant aux niveaux
-cantonal que communal.
-1
+<sup>4</sup> Les délits prévus par la législation fédérale qui ne sont pas réprimés par une amende d’ordre sont dénoncés par le service aux autorités pénales ordinaires qui statuent en application du code de procédure pénale suisse. Le service a qualité de partie à la procédure. L’autorité judiciaire a l’obligation de lui communiquer les rapports de police et de lui notifier la décision qu’il a rendue suite à sa dénonciation. \*
 
-14
+<sup>5</sup> En cas de délit et de contravention commis par des entreprises commerciales, l’article 44 LFo s’applique. \*
 
-921.1
-Le service veille à une organisation adéquate des chargés d'observation
-ainsi qu’à leur formation.
-2
+<sup>6</sup> Les valeurs patrimoniales liées à l’infraction peuvent être confisquées conformément aux dispositions du code pénal suisse. \*
 
-Afin de disposer des bases de décision nécessaires à l’alerte, à l’identification du danger ainsi qu’au suivi d’événements naturels, le service met en
-place, gère et entretient, en collaboration avec les communes municipales
-et en complément au réseau national de mesures, un réseau cantonal de
-mesures.
-3
+###### Art. 60a \* Police
 
-Art. 43
+<sup>1</sup> Les polices cantonale et municipale prêtent leur aide aux autorités chargées de l’application de la présente loi qui le demandent.
 
-Mesures de protection
+<sup>2</sup> En particulier, elles enquêtent, de leur propre initiative, sur des infractions ainsi que sur mandat des autorités.
 
-Les communes municipales ou les tiers concernés planifient et prennent,
-en collaboration avec le service, les mesures de protection qui s'imposent
-pour réduire le danger. Les mesures de protection font l'objet de projets
-d'exécution ayant force exécutoire. *
-1
+###### Art. 61 Procédure
 
-Les projets d'exécution sont approuvés par le Conseil d'Etat. La procédure est régie par la législation cantonale sur l'aménagement des cours
-d'eau pour l'approbation des projets d'exécution. *
-2
+<sup>1</sup> La loi sur la procédure et la juridiction administratives (LPJA) est applicable dans la mesure où la procédure n’est pas réglée par les dispositions fédérales ou par celles des procédures décisives. \*
 
-3
+# 8 Dispositions finales
 
-Le service peut, au besoin, ordonner les mesures nécessaires. *
+###### Art. 62 Dispositions transitoires
 
-6 Mesures d'encouragement
-Art. 44
+<sup>1</sup> Les dispositions de la présente loi sont applicables aux procédures pendantes au moment de son entrée en vigueur, pour autant qu'elles soient plus favorables aux intéressés.
 
-Principes
+###### Art. 63 Exécution
 
-Les subventions d'encouragement au sens de la présente loi sont allouées dans la limite des crédits accordés aux conditions suivantes:
-1
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'exécution nécessaires à l'application de la présente loi.
 
-a)
-b)
-c)
+<sup>2</sup> Dans le cadre de leurs attributions légales, le Conseil d'Etat, le département, les services concernés ainsi que les communes municipales sont compétents pour conclure des conventions avec les autorités extracantonales voisines, en vue de trouver des solutions à des problèmes communs.
 
-d)
-e)
+###### Art. 64 Abrogation et modification d'actes législatifs
 
-les mesures doivent être exécutées de manière économique et selon
-les règles de l'art;
-les mesures doivent être appréciées dans un contexte global, notamment par rapport aux autres dispositions légales pertinentes;
-le bénéficiaire doit fournir une prestation propre adaptée à ses
-moyens, aux efforts personnels qu'on est en droit d'attendre de lui
-ainsi qu'aux autres sources de financement dont il pourrait disposer;
-les tiers, s'ils sont usufruitiers ou responsables de dégâts, doivent
-participer au financement;
-les litiges éventuels doivent être réglés durablement et de manière à
-assurer la conservation des forêts.
+<sup>1</sup> Sont abrogées, dès l'entrée en vigueur de la présente loi:
 
-15
+- a) la loi forestière du 1<sup>er</sup> février 1985;
+- b) toutes les autres dispositions contraires à la présente loi.
 
-921.1
-Les subventions du canton incluent les éventuelles participations financières de la Confédération convenues par le biais de conventions-programmes.
-2
+<sup>2</sup> Les dispositions légales et conventions forestières existantes restent en vigueur jusqu'à leur abrogation formelle, pour autant qu'elles ne soient pas contraires à la présente loi.
 
-3
+RCV BO/Abl. 38/2011, 52/2011
 
-L'ordonnance précise les critères d’octroi des subventions.
+# Tableau des modifications par date de décision
 
-Les subventions peuvent être allouées sous forme de forfait ou en
-pourcent des coûts reconnus.
-4
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 14.09.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 38/2011, 52/2011 |
+| 16.05.2013 | 01.01.2014 | Art. 27 al. 1<sup>bis</sup> | introduit | BO/Abl. 36/2013, 52/2013 |
+| 16.05.2013 | 01.01.2014 | Art. 30 al. 3 | introduit | BO/Abl. 36/2013, 52/2013 |
+| 16.05.2013 | 01.01.2014 | Art. 32 al. 4 | modifié | BO/Abl. 36/2013, 52/2013 |
+| 16.05.2013 | 01.01.2014 | Art. 57 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
+| 16.05.2013 | 01.01.2014 | Art. 60a | introduit | BO/Abl. 36/2013, 52/2013 |
+| 16.05.2013 | 01.01.2014 | Art. 61 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
+| 09.09.2016 | 15.04.2019 | Art. 17 al. 3 | introduit | RO/AGS 2019-023, 2019-024 |
+| 15.12.2016 | 01.01.2018 | Art. 43 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 43 al. 2 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 43 al. 3 | introduit | BO/Abl. 1/2017, 31/2017 |
+| 14.12.2017 | 01.05.2018 | Art. 29 al. 3 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 14.12.2017 | 01.05.2018 | Art. 29 al. 4 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 17.06.2020 | 10.07.2020 | Art. 48 al. 1 | modifié | RO/AGS 2020-085 |
+| 10.06.2022 | 01.01.2023 | Titre de l'acte législatif | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 1 al. 1, e) | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 3 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 4 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 5 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 5 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 6 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 7 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 7 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 8 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 12 | titre modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 13 al. 2, c) | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 13 al. 2, d) | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 13 al. 3 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 15 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 16 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 16 al. 3 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 16 al. 4 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 18 al. 3 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 19 al. 1, b) | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 21 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 21 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 22 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 al. 2<sup>bis</sup> | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 al. 3 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 25 al. 4 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 26 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 29 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 29 al. 4 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 30 | titre modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 30 al. 4 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 31 al. 4 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 32 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 32 al. 4 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 33 al. 4 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 34 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 35 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 35 al. 2 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 36 al. 4 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 38 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 38 al. 3 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 | titre modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 al. 3 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Titre 5 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 40 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 41 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 42 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 43 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 44 al. 1, a) | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 44 al. 1, b) | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 45 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 45 al. 4 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 46 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 46 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 46 al. 3 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 47 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 48 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 51 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 51 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 52 al. 1 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 53 | titre modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 53 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 53 al. 3 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 55 al. 4 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 55 al. 5 | abrogé | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 al. 2 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 al. 3 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 al. 4 | modifié | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 al. 5 | introduit | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 al. 6 | introduit | RO/AGS 2022-112 |
 
-Art. 45
+# Tableau des modifications par disposition
 
-Formation professionnelle, recherche, gestion forestière et filière bois
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 14.09.2011 | 01.01.2012 | première version | BO/Abl. 38/2011, 52/2011 |
+| Titre de l'acte législatif | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 1 al. 1, e) | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 3 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 4 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 5 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 5 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 6 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 7 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 7 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 8 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 12 | 10.06.2022 | 01.01.2023 | titre modifié | RO/AGS 2022-112 |
+| Art. 13 al. 2, c) | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 13 al. 2, d) | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 13 al. 3 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 15 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 16 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 16 al. 3 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 16 al. 4 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 17 al. 3 | 09.09.2016 | 15.04.2019 | introduit | RO/AGS 2019-023, 2019-024 |
+| Art. 18 al. 3 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 19 al. 1, b) | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 21 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 21 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 22 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 23 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 23 al. 1<sup>bis</sup> | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 23 al. 2<sup>bis</sup> | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 23 al. 3 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 25 al. 4 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 26 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 27 al. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
+| Art. 29 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 29 al. 3 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
+| Art. 29 al. 4 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
+| Art. 29 al. 4 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 30 | 10.06.2022 | 01.01.2023 | titre modifié | RO/AGS 2022-112 |
+| Art. 30 al. 3 | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
+| Art. 30 al. 4 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 31 al. 4 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 32 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 32 al. 4 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
+| Art. 32 al. 4 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 33 al. 4 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 34 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 35 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 35 al. 2 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 36 al. 4 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 38 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 38 al. 3 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 39 | 10.06.2022 | 01.01.2023 | titre modifié | RO/AGS 2022-112 |
+| Art. 39 al. 1<sup>bis</sup> | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 39 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 39 al. 3 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Titre 5 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 40 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 41 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 42 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 43 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 43 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 43 al. 2 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 43 al. 3 | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
+| Art. 44 al. 1, a) | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 44 al. 1, b) | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 45 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 45 al. 4 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 46 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 46 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 46 al. 3 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 47 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 48 al. 1 | 17.06.2020 | 10.07.2020 | modifié | RO/AGS 2020-085 |
+| Art. 48 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 51 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 51 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 52 al. 1 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 53 | 10.06.2022 | 01.01.2023 | titre modifié | RO/AGS 2022-112 |
+| Art. 53 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 53 al. 3 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 55 al. 4 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 55 al. 5 | 10.06.2022 | 01.01.2023 | abrogé | RO/AGS 2022-112 |
+| Art. 57 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
+| Art. 60 al. 2 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 60 al. 3 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 60 al. 4 | 10.06.2022 | 01.01.2023 | modifié | RO/AGS 2022-112 |
+| Art. 60 al. 5 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 60 al. 6 | 10.06.2022 | 01.01.2023 | introduit | RO/AGS 2022-112 |
+| Art. 60a | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
+| Art. 61 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 
-Dans les limites des enveloppes budgétaires, le service peut participer
-aux coûts de la formation de base et continue du personnel forestier ainsi
-qu’au fonctionnement des écoles forestières intercantonales. Le département peut édicter les prescriptions concernant la formation minimale des
-ouvriers forestiers.
-1
-
-Le service soutient la recherche dans les domaines de la forêt et des dangers naturels.
-2
-
-Il peut confier à des associations cantonales et régionales, moyennant un
-soutien financier, des tâches relevant de la gestion des forêts et de la valorisation du bois.
-3
-
-Art. 46
-
-Promotion de l'utilisation du bois
-
-Lors de l’élaboration de projets cantonaux, les services concernés veillent
-à ce que le bois soit pris en considération, en tenant compte notamment
-des critères de développement durable.
-1
-
-2
-
-Le service soutient les projets en faveur de la promotion du bois.
-
-Art. 47
-
-Subventionnement des mesures de protection contre les dangers naturels
-
-Le canton soutient, par l'octroi de subventions allant jusqu'à 90 pour cent
-des coûts reconnus, les études de base et toutes mesures constructives ou
-organisationnelles destinées à protéger la population et les biens de valeur
-notable contre les dangers naturels.
-1
-
-Le canton peut refuser de participer aux mesures de protection des
-constructions contre les dégâts naturels lorsqu’il n’a pas été suffisamment
-tenu compte, dans l’utilisation du sol, des dangers potentiels, notamment
-par la non-observation des cartes de dangers ou des mises en garde des
-autorités.
-2
-
-16
-
-921.1
-Art. 48
-
-Subventionnement des forêts protectrices
-
-Le canton soutient la création, l’entretien et la remise en état des forêts
-protectrices et de leurs infrastructures, par l’octroi de subventions allant
-jusqu’à 98 pour cent des coûts reconnus. *
-1
-
-Les communes municipales, sur le territoire desquelles se situe la forêt,
-doivent apporter une contribution allant jusqu’à dix pour cent des coûts reconnus.
-2
-
-Art. 49
-
-Subventionnement de la biodiversité en forêt
-
-Le canton soutient les mesures en faveur de la biodiversité en forêt par
-l’octroi de subventions allant jusqu’à 90 pour cent des coûts reconnus.
-1
-
-Les communes municipales, sur le territoire desquelles se situe la forêt,
-doivent apporter une contribution allant jusqu’à dix pour cent des coûts reconnus.
-2
-
-Art. 50
-
-Subventionnement de l'économie forestière
-
-Le canton encourage les mesures d’amélioration de la gestion des forêts
-et de la filière du bois par l’octroi de subventions allant jusqu’à 80 pour cent
-des coûts reconnus.
-1
-
-Art. 51
-
-Entretien d'ouvrages subventionnés
-
-Les bénéficiaires de contributions financières ainsi que leurs successeurs
-sont tenus d'entretenir dûment les ouvrages et biens subventionnés, de
-maintenir leur fonctionnalité et de les utiliser selon leur affectation.
-1
-
-Lorsque cet entretien est manifestement négligé, le département peut ordonner la remise en état aux frais de l'intéressé ou exiger la restitution des
-subventions versées.
-2
-
-En cas de changement d'affectation, les subventions doivent être restituées, totalement ou partiellement, par le bénéficiaire ou ses successeurs.
-3
-
-Le service peut requérir l’inscription de l'obligation d’entretien ou de restitution des subventions au registre foncier.
-4
-
-17
-
-921.1
-Art. 52
-
-Crédits d'investissements
-
-Afin de rationaliser la gestion forestière, le canton peut soutenir les triages
-et les entreprises forestières avec des crédits d’investissement sous forme
-de prêts sans intérêt.
-1
-
-Art. 53
-
-Cas d'urgence et situations de catastrophe
-
-Le Conseil d'Etat prend, en collaboration avec la Confédération, les mesures qui s'imposent pour remédier aux cas d'urgence affectant l'économie
-forestière.
-1
-
-En cas de catastrophe, d’atteinte ou de mise en péril de la population ou
-de biens de valeur notable en raison d’événements exceptionnels, les communes municipales peuvent, avec l'accord du service, prendre, sans délai,
-toutes les mesures nécessaires. Les éventuelles autorisations nécessaires
-peuvent être demandées a posteriori.
-2
-
-Le canton peut soutenir financièrement les mesures dictées par les circonstances en cas de catastrophe naturelle ou d’incendie de forêt.
-3
-
-Art. 54
-
-Remboursement des prestations de portée générale
-
-Les propriétaires forestiers ont droit à un remboursement approprié de la
-part des communes municipales intéressées, lorsque leurs forêts, en raison
-de fonctions particulières, exigent un aménagement ou un entretien récréatif spécial ou lorsqu'une amélioration de la gestion est rendue impossible.
-1
-
-Les propriétaires forestiers ont droit à un dédommagement approprié de
-la part des propriétaires de routes, de chemins de fer, de lignes électriques
-ou d'autres ouvrages, lorsque ces derniers rendent la gestion forestière
-plus coûteuse, plus difficile ou impossible.
-2
-
-7 Dispositions pénales et contraintes administratives
-Art. 55
-
-Police des forêts
-
-La police des forêts est assurée par le service et par les gardes forestiers
-qui sont tenus, de même que les gardes-chasse, les gardes-pêche, la police cantonale des constructions et les organes des polices communales,
-de dénoncer les violations de la présente loi et de ses dispositions d’application.
-1
-
-18
-
-921.1
-Dans l’exercice de leurs tâches, les personnes en charge de la police des
-forêts peuvent exiger des contrevenants qu’ils présentent leurs papiers
-d’identité.
-2
-
-3
-
-Le garde forestier peut séquestrer le bois abattu illégalement.
-
-Le service ou le garde forestier ordonnent l’arrêt d’une coupe de bois non
-autorisée ainsi que d’autres travaux et activités violant la présente loi.
-4
-
-Pour l’exécution des décisions, il peut être fait appel à l’aide de la police
-cantonale.
-5
-
-Art. 56
-
-Rétablissement
-
-Si par la suite d’un acte illégal ou d’une négligence, des travaux de rétablissement se révèlent nécessaires, l’autorité compétente pour l’octroi de
-l’autorisation peut en décréter l’exécution.
-1
-
-Demeure expressément réservée la compétence du service pour ordonner la remise en état des lieux dans les cas de constructions et d’installations selon les articles 21 et 22 de la présente loi.
-2
-
-Art. 57
-
-Exécution par substitution
-
-En cas d’inexécution d’obligations légales, l’autorité compétente ordonne
-ou prend, à l’échéance du délai imparti, les mesures nécessaires aux frais
-du défaillant. L’autorité peut exiger que ce dernier fasse l’avance des frais
-prévisibles. *
-1
-
-Lorsqu’une autorité n’exécute pas ses tâches, le département ordonne ou
-prend les mesures nécessaires aux frais de la défaillante.
-2
-
-Art. 58
-
-Prescription
-
-La remise en état des lieux conformément aux prescriptions ne peut plus
-être exigée dix ans après l’exécution des travaux irréguliers, à moins que
-des intérêts publics prépondérants ou que des dispositions spéciales
-l'exigent.
-1
-
-La prétention à un rétablissement se prescrit dans tous les cas après 30
-ans.
-2
-
-19
-
-921.1
-Art. 59
-
-Hypothèque légale
-
-Le remboursement à l’autorité compétente des frais entraînés par l’exécution des mesures par substitution au propriétaire foncier ainsi que le paiement des frais administratifs sont garantis par une hypothèque légale.
-1
-
-L'hypothèque prend naissance, sans inscription, en même temps que la
-créance qu'elle garantit. La créance ainsi que les intérêts, frais de réalisation et autres coûts accessoires sont en premier rang en concours avec les
-autres hypothèques légales de droit public et priment tout autre gage immobilier.
-2
-
-L’hypothèque légale est inscrite au registre foncier sur la seule réquisition
-de l'autorité compétente.
-3
-
-Art. 60
-
-Dispositions pénales
-
-Celui qui contrevient aux dispositions de la présente loi et à ses dispositions d’exécution est puni d’une amende allant jusqu’à 20'000 francs.
-1
-
-Le service sanctionne les contraventions prévues par le droit fédéral ou
-cantonal. Sont applicables les dispositions du Code de procédure pénale
-suisse, respectivement de la loi sur la procédure et la juridiction administratives. Le service a qualité de partie à la procédure.
-2
-
-Les gardes forestiers peuvent réprimer par une amende d’ordre, jusqu’à
-concurrence d’un montant de 500 francs, les contraventions de droit cantonal selon la procédure simplifiée fixée dans l’ordonnance. Il n’est pas tenu
-compte des antécédents ni de la situation personnelle du contrevenant. Les
-contraventions sont fixées dans l’ordonnance.
-3
-
-Les délits prévus par la législation fédérale sont dénoncés par le service
-aux autorités pénales ordinaires qui statuent en application du Code de
-procédure pénale suisse. Le service a qualité de partie à la procédure.
-L’autorité judiciaire a l’obligation de lui communiquer les rapports de police
-et de lui notifier la décision qu’il a rendue suite à sa dénonciation.
-4
-
-Art. 60a * Police
-Les polices cantonale et municipale prêtent leur aide aux autorités chargées de l’application de la présente loi qui le demandent.
-1
-
-En particulier, elles enquêtent, de leur propre initiative, sur des infractions
-ainsi que sur mandat des autorités.
-2
-
-20
-
-921.1
-Art. 61
-
-Procédure
-
-La loi sur la procédure et la juridiction administratives (LPJA) est applicable dans la mesure où la procédure n’est pas réglée par les dispositions
-fédérales ou par celles des procédures décisives. *
-1
-
-8 Dispositions finales
-Art. 62
-
-Dispositions transitoires
-
-Les dispositions de la présente loi sont applicables aux procédures pendantes au moment de son entrée en vigueur, pour autant qu'elles soient
-plus favorables aux intéressés.
-1
-
-Art. 63
-
-Exécution
-
-Le Conseil d'Etat arrête les dispositions d'exécution nécessaires à l'application de la présente loi.
-1
-
-Dans le cadre de leurs attributions légales, le Conseil d'Etat, le département, les services concernés ainsi que les communes municipales sont
-compétents pour conclure des conventions avec les autorités extracantonales voisines, en vue de trouver des solutions à des problèmes communs.
-2
-
-Art. 64
-1
-
-Abrogation et modification d'actes législatifs
-
-Sont abrogées, dès l'entrée en vigueur de la présente loi:
-
-a)
-b)
-
-la loi forestière du 1er février 1985;
-toutes les autres dispositions contraires à la présente loi.
-
-Les dispositions légales et conventions forestières existantes restent en
-vigueur jusqu'à leur abrogation formelle, pour autant qu'elles ne soient pas
-contraires à la présente loi.
-2
-
-21
-
-921.1
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-14.09.2011
-
-Entrée en
-vigueur
-01.01.2012
-
-Modification
-
-Source publication
-
-Art. 27 al. 1
-
-première
-version
-introduit
-
-Art. 30 al. 3
-
-introduit
-
-01.01.2014
-
-Art. 32 al. 4
-
-modifié
-
-16.05.2013
-
-01.01.2014
-
-Art. 57 al. 1
-
-modifié
-
-16.05.2013
-
-01.01.2014
-
-Art. 60a
-
-introduit
-
-16.05.2013
-
-01.01.2014
-
-Art. 61 al. 1
-
-modifié
-
-09.09.2016
-
-15.04.2019
-
-Art. 17 al. 3
-
-introduit
-
-15.12.2016
-
-01.01.2018
-
-Art. 43 al. 1
-
-modifié
-
-15.12.2016
-
-01.01.2018
-
-Art. 43 al. 2
-
-modifié
-
-15.12.2016
-
-01.01.2018
-
-Art. 43 al. 3
-
-introduit
-
-14.12.2017
-
-01.05.2018
-
-Art. 29 al. 3
-
-modifié
-
-14.12.2017
-
-01.05.2018
-
-Art. 29 al. 4
-
-modifié
-
-17.06.2020
-
-10.07.2020
-
-Art. 48 al. 1
-
-modifié
-
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-RO/AGS 2019-023,
-2019-024
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 2/2018,
-16/2018
-BO/Abl. 2/2018,
-16/2018
-RO/AGS 2020-085
-
-16.05.2013
-
-01.01.2014
-
-16.05.2013
-
-01.01.2014
-
-16.05.2013
-
-22
-
-Acte législatif
-bis
-
-921.1
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-14.09.2011
-
-Entrée en
-vigueur
-01.01.2012
-
-Modification
-
-Source publication
-
-15.04.2019
-
-première
-version
-introduit
-
-01.01.2014
-
-introduit
-
-14.12.2017
-
-01.05.2018
-
-modifié
-
-Art. 29 al. 4
-
-14.12.2017
-
-01.05.2018
-
-modifié
-
-Art. 30 al. 3
-
-16.05.2013
-
-01.01.2014
-
-introduit
-
-Art. 32 al. 4
-
-16.05.2013
-
-01.01.2014
-
-modifié
-
-Art. 43 al. 1
-
-15.12.2016
-
-01.01.2018
-
-modifié
-
-Art. 43 al. 2
-
-15.12.2016
-
-01.01.2018
-
-modifié
-
-Art. 43 al. 3
-
-15.12.2016
-
-01.01.2018
-
-introduit
-
-Art. 48 al. 1
-Art. 57 al. 1
-
-17.06.2020
-16.05.2013
-
-10.07.2020
-01.01.2014
-
-modifié
-modifié
-
-Art. 60a
-
-16.05.2013
-
-01.01.2014
-
-introduit
-
-Art. 61 al. 1
-
-16.05.2013
-
-01.01.2014
-
-modifié
-
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 2019-023,
-2019-024
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 2/2018,
-16/2018
-BO/Abl. 2/2018,
-16/2018
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-RO/AGS 2020-085
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-
-Art. 17 al. 3
-
-09.09.2016
-
-Art. 27 al. 1bis
-
-16.05.2013
-
-Art. 29 al. 3
-
-23
+[^1]: Conformément à l’article 52 de la loi fédérale sur les forêts (LFo), la modification du 10 juin 2022 de la loi cantonale sur les forêts (LcFO) était soumise à l’approbation de la Confédération. Celle-ci n’a pas approuvé la nouvelle teneur de l’alinéa 1 et le nouvel alinéa 1<sup>bis</sup> de l’article 22 LcFo. La version adoptée par le Grand Conseil le 10 juin 2022 peut être consultée par le lien suivant: https://lex.vs.ch/app/fr/referendums/expired
