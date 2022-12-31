@@ -1,156 +1,108 @@
 ---
 jurisdiction: "BL"
 number: "106.11"
-title: "Verordnung über das Amtsblatt"
+title: "Verordnung zum Publikationsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/106.11/versions/1428/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/106.11/versions/3449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3676"
 format: "lexwork"
 ---
 
 106.11
 
-Verordnung<br>über das Amtsblatt \*
+Verordnung<br>zum Publikationsgesetz
 
-Vom 25.11.1980 (Stand 01.01.2016)
+(Vo PublG)
+
+Vom 29.11.2022 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 22 der Staatsverfassung[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Publikationsgesetz (PublG) vom 30. Juni 2022[^2],
 
 beschliesst:
 
-###### § 1
+###### § 1 Gegenstand
 
-<sup>1</sup> Mit der Herausgabe und Administration (Rechnungstellung, Versand usw.) «des Amtsblattes des Kantons Basel-Landschaft» wird die Landeskanzlei beauftragt.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Publikationsgesetzes vom 30. Juni 2022[^3] betreffend das Amtsblatt sowie die chronologische und die systematische Gesetzessammlung.
 
-<sup>2</sup> Das Amtsblatt enthält neben den amtlichen und halbamtlichen Publikationen auch kommerzielle Inserate. \*
+<sup>2</sup> Der Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster) ist in der kantonalen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (KÖREBKV) vom 12. Dezember 2017[^4] geregelt.
 
-<sup>3</sup> Die Landeskanzlei verpachtet den kommerziellen Inseratenteil des Amtsblattes. \*
+###### § 2 Zuständigkeit der Landeskanzlei
 
-###### § 2 \*
+<sup>1</sup> Die Landeskanzlei ist zuständig für die Herausgabe des Amtsblatts sowie der chronologischen und der systematischen Gesetzessammlung.
 
-<sup>1</sup> Der Abonnementspreis des Amtsblattes inkl. Beilagen Gesetzessammlung und Register beträgt CHF 100 im Jahr, die Zustellung durch die Post im Gebiet der Schweiz inbegriffen, beginnend jeweils am 1. Januar. Für das angebrochene Jahr wird der Preis pro Monat durch die Landeskanzlei festgelegt. Preis bei Auslandzustellung CHF 120. \*
+<sup>2</sup> Die Landeskanzlei stellt mit einer Leistungsvereinbarung sicher, dass:
 
-<sup>2</sup> Der Preis der Einzelnummer des Amtsblattes inkl. Porto beträgt CHF 4. \*
+- a. ein sicherer und datenschutzkonformer Betrieb der Plattformen für die Veröffentlichung des Amtsblatts sowie der chronologischen und der systematischen Gesetzessammlung gewährleistet wird;
+- b. die Modalitäten der Aufgabenerfüllung durch den Plattformbetreibenden und die Zugriffsrechte auf die Plattformen zur Veröffentlichung der amtlichen Publikationen geregelt werden.
 
-<sup>3</sup> Der Preis der Einzelbroschüre Gesetzessammlung inkl. Porto beträgt CHF 5. \*
+<sup>3</sup> Die Landeskanzlei legt die Rubriken des Amtsblatts und der systematischen Gesetzessammlung fest.
 
-<sup>4</sup> Die kantonalen Instanzen, Mitglieder kantonaler Behörden und öffentlich-rechtliche Institutionen, an welchen der Kanton allein oder mehrheitlich beteiligt ist, erhalten das Amtsblatt unentgeltlich. \*
+###### § 3 Erfassen von amtlichen Bekanntmachungen
 
-###### § 3 \*
+<sup>1</sup> Die öffentlichen Organe gemäss Gesetz über die Information und den Datenschutz[^5] sind als Meldestellen für die Erfassung von amtlichen Bekanntmachungen in ihrem Aufgabenbereich auf der Publikationsplattform zuständig.
 
-<sup>1</sup> Der Zeilenpreis für folgende Publikationen beträgt CHF 4, pro Publikation aber mindestens CHF 15: \*
+<sup>2</sup> In Ausnahmefällen kann die Landeskanzlei mit der Erfassung einer amtlichen Bekanntmachung beauftragt werden.
 
-- a. allgemeine Bekanntmachungen;
-- b. ausserkantonale Publikationen;
-- c. kirchliche Publikationen;
-- d. \* ...
-- e. Stellenausschreibungen;
-- f. gerichtliche Publikationen, ausgenommen der in Absatz 2 Buchstabe b genannten Vorladungen, Verbotsbewilligungen und Konkurseröffnungen bevorstehend;
-- g. Betreibungs- und Konkursämter.
+###### § 4 Unkostenbeitrag für die Veröffentlichung amtlicher Bekanntmachungen im Amtsblatt
 
-<sup>2</sup> Die Pauschale für folgende Publikationen beträgt:
+<sup>1</sup> Für amtliche Bekanntmachungen wird den Meldestellen pro Publikation ein Unkostenbeitrag von CHF 19.50 durch den Betreibenden der Publikationsplattform in Rechnung gestellt.
 
-- a. \* pro Planauflage CHF 42;
-- b. gerichtliche Publikationen:
-  -  für eine Vorladung CHF 24;
-  -  für eine Verbotsbewilligung CHF 36;
-  -  für eine Konkurseröffnung bevorstehend CHF 24;
-- c. \* pro Submission CHF 108 bzw. Zeilenpreis;
-- d. pro Erbenaufruf oder Erbschaftsausschlagung CHF 25.
+<sup>2</sup> Die Meldestellen können den Unkostenbeitrag den natürlichen und juristischen Personen weiterverrechnen, die die Publikation der amtlichen Bekanntmachung verursacht haben.
 
-<sup>3</sup> Für 3-malige Publikation der übrigen erbschaftsamtlichen Publikationen wird eine Pauschale von CHF 78 erhoben. \*
+<sup>3</sup> Die Weiterverrechnung des Unkostenbeitrags setzt eine genügende Rechtsgrundlage zur Erhebung von Gebühren für die zugrundeliegende Amtshandlung voraus.
 
-###### § 4
+###### § 5 Zeitpunkt der Veröffentlichung von amtlichen Bekanntmachungen im Amtsblatt
 
-<sup>1</sup> Die Publikationspreise sind zu entrichten für:
+<sup>1</sup> Amtliche Bekanntmachungen werden auf der Publikationsplattform in der Regel jeweils montags und donnerstags veröffentlicht.
 
-- a. \* die Veröffentlichung von Vorladungen, Urteilen, Verschollenerklärungen, Namensänderungen, Versteigerungen, Konzessionsgesuchen usw. durch die Zentral- und Bezirksverwaltung sowie die richterlichen Behörden,
-- b. die Bekanntmachungen der Gemeinden,
-- c. die Bekanntmachungen ausserkantonaler Amtsstellen und öffentlich-rechtlicher Anstalten,
-- d. alle anderen amtlichen und halbamtlichen Publikationen.
+###### § 6 Bezug von amtlichen Bekanntmachungen
 
-###### § 5 \* …
+<sup>1</sup> Der Zugang zum Amtsblatt und der chronologischen Gesetzessammlung im Internet ist unentgeltlich.
 
-###### § 5a \*
+<sup>2</sup> Ein Zusammenzug der in der chronologischen Gesetzessammlung veröffentlichten Erlasse, Erlassänderungen und -aufhebungen des laufenden Monats ist jeweils am Ende des Monats im Internet kostenlos verfügbar.
 
-<sup>1</sup> Die Preise gemäss §§ 2 und 3 verstehen sich inklusive Mehrwertsteuer.
+<sup>3</sup> Die veröffentlichten amtlichen Bekanntmachungen der laufenden Woche können bei der Landeskanzlei ab Donnerstag gegen eine Gebühr von CHF 6.– (inkl. Porto) in gedruckter Form bezogen werden.
 
-###### § 6
+<sup>4</sup> Der monatliche Zusammenzug der in der chronologischen Gesetzessammlung veröffentlichten Erlasse, Erlassänderungen und -aufhebungen kann bei der Landeskanzlei gegen eine Gebühr von CHF 6.– (inkl. Porto) jeweils am Ende des Monats in gedruckter Form bezogen werden.
 
-<sup>1</sup> Es werden aufgehoben:
+###### § 7 Informationssicherheit und Datenschutz
 
-- a. die Regierungsratsverordnung vom 2. November 1976[^2] über die Abonnements- und Publikationspreise für das Amtsblatt,
-- b. der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 1974[^3] betreffend Verwaltungsbeiträge an die Kosten des Amtsblattes.
+<sup>1</sup> Die Informationen des Amtsblatts werden mit einer elektronischen Signatur oder einem elektronischen Siegel gemäss Art. 8 Abs. 2 der Verordnung über das Schweizerische Handelsamtsblatt (VSHAB) vom 15. Februar 2006[^6] versehen.
 
-###### § 7
+<sup>2</sup> Der Zugriff auf Meldungen mit Personendaten ist nur so lange für die Öffentlichkeit möglich, bis der Zweck der Veröffentlichung erfüllt ist.
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1981 in Kraft.
+<sup>3</sup> Die Meldestelle bestimmt die Zeitdauer der Veröffentlichung bei amtlichen Texten mit Personendaten.
 
-GS 27.607
+<sup>4</sup> Die Dauer des Zugriffs auf Meldungen, die sowohl im Amtsblatt als auch im SHAB veröffentlicht werden, bestimmt sich nach Art. 11 Abs. 2 und 3 VSHAB.
+
+###### § 8 Archivierung
+
+<sup>1</sup> Die Archivierung der amtlichen Meldungen aus dem Amtsblatt und der Inhalte der chronologischen Gesetzessammlung erfolgt jährlich durch das Staatsarchiv.
+
+<sup>2</sup> Von den im Amtsblatt veröffentlichten Texten werden alle Daten aufbewahrt, die notwendig sind, um die ursprünglich veröffentlichten Texte wiederherzustellen («abgeschlossene Daten»).
+
+<sup>3</sup> Die abgeschlossenen Daten werden getrennt von den öffentlich zugänglichen Kommunikationsnetzen im Staatsarchiv des Kantons aufbewahrt.
+
+GS 2022.089
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 25.11.1980 | 01.01.1981 | Erlass | Erstfassung | GS 27.607 |
-| 09.12.1986 | 01.01.1987 | § 1 Abs. 2 | eingefügt | GS 29.364 |
-| 09.12.1986 | 01.01.1987 | § 1 Abs. 3 | eingefügt | GS 29.364 |
-| 01.11.1994 | 01.01.1995 | Erlasstitel | geändert | GS 31.806 |
-| 01.11.1994 | 01.01.1995 | § 2 | totalrevidiert | GS 31.806 |
-| 29.02.2000 | 01.01.2000 | § 2 Abs. 4 | eingefügt | GS 33.1163 |
-| 03.04.2001 | 01.05.2001 | § 3 | totalrevidiert | GS 34.68 |
-| 06.12.2011 | 01.01.2012 | § 3 Abs. 1 | geändert | GS 37.722 |
-| 06.12.2011 | 01.01.2012 | § 3 Abs. 2, Bst. c. | geändert | GS 37.722 |
-| 06.12.2011 | 01.01.2012 | § 3 Abs. 3 | geändert | GS 37.722 |
-| 06.12.2011 | 01.01.2012 | § 5 | aufgehoben | GS 37.722 |
-| 06.12.2011 | 01.01.2012 | § 5a | totalrevidiert | GS 37.722 |
-| 04.12.2012 | 01.01.2013 | § 3 Abs. 1, Bst. d. | aufgehoben | wg. GS 37.1145 |
-| 04.12.2012 | 01.01.2013 | § 4 Abs. 1, Bst. a. | geändert | wg. GS 37.1145 |
-| 08.12.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 2 Abs. 2 | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 2 Abs. 3 | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 2 Abs. 4 | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 2, Bst. a. | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 2, Bst. b., 1. | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 2, Bst. b., 2. | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 2, Bst. b., 3. | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 2, Bst. c. | geändert | GS 2015.083 |
-| 08.12.2015 | 01.01.2016 | § 3 Abs. 3 | geändert | GS 2015.083 |
+| 29.11.2022 | 01.01.2023 | Erlass | Erstfassung | GS 2022.089 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 25.11.1980 | 01.01.1981 | Erstfassung | GS 27.607 |
-| Erlasstitel | 01.11.1994 | 01.01.1995 | geändert | GS 31.806 |
-| § 1 Abs. 2 | 09.12.1986 | 01.01.1987 | eingefügt | GS 29.364 |
-| § 1 Abs. 3 | 09.12.1986 | 01.01.1987 | eingefügt | GS 29.364 |
-| § 2 | 01.11.1994 | 01.01.1995 | totalrevidiert | GS 31.806 |
-| § 2 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 2 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 2 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 2 Abs. 4 | 29.02.2000 | 01.01.2000 | eingefügt | GS 33.1163 |
-| § 2 Abs. 4 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 | 03.04.2001 | 01.05.2001 | totalrevidiert | GS 34.68 |
-| § 3 Abs. 1 | 06.12.2011 | 01.01.2012 | geändert | GS 37.722 |
-| § 3 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 Abs. 1, Bst. d. | 04.12.2012 | 01.01.2013 | aufgehoben | wg. GS 37.1145 |
-| § 3 Abs. 2, Bst. a. | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 Abs. 2, Bst. b., 1. | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 Abs. 2, Bst. b., 2. | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 Abs. 2, Bst. b., 3. | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 Abs. 2, Bst. c. | 06.12.2011 | 01.01.2012 | geändert | GS 37.722 |
-| § 3 Abs. 2, Bst. c. | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 3 Abs. 3 | 06.12.2011 | 01.01.2012 | geändert | GS 37.722 |
-| § 3 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.083 |
-| § 4 Abs. 1, Bst. a. | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
-| § 5 | 06.12.2011 | 01.01.2012 | aufgehoben | GS 37.722 |
-| § 5a | 06.12.2011 | 01.01.2012 | totalrevidiert | GS 37.722 |
+| Erlass | 29.11.2022 | 01.01.2023 | Erstfassung | GS 2022.089 |
 
-[^1]: Aufgehoben. Heute: Kantonsverfassung vom 17. Mai 1984 (SGS 100, GS 29.276)
-[^2]: GS 26.207, 226
-[^3]: Nicht publiziert.
+[^1]: SGS 100
+[^2]: SGS 106
+[^3]: SGS 106
+[^4]: SGS 211.59
+[^5]: SGS 162
+[^6]: SR 221.415
