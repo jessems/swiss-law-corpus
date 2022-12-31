@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.3"
 title: "Gesetz über die Finanzierung der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.3/versions/5533/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.3/versions/7718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6495"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Loi concernant le financement des hôpitaux et des maisons de naissance
 
-du 04.11.2011 (version entrée en vigueur le 01.01.2012)
+(LFiH)
+
+du 04.11.2011 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -102,9 +104,13 @@ Décrète:
 - f) les modalités d'évaluation, de suivi et de contrôle;
 - g) les charges et conditions imposées aux hôpitaux et aux maisons de naissance ainsi que les conséquences en cas de non-respect.
 
-<sup>2</sup> Les mandats de prestations sont conclus pour une durée de cinq ans au maximum, avec des avenants annuels.
+<sup>2</sup> Le Conseil d'Etat détermine de cas en cas le contenu et la durée des mandats de prestations, ainsi que les modalités de leur signature.
 
-<sup>3</sup> Pour le surplus, le Conseil d'Etat fixe le contenu des mandats de prestations et les modalités de leur signature.
+<sup>3</sup> …
+
+###### Art. 7a Aide aux investissements
+
+<sup>1</sup> L'Etat peut octroyer des aides financières aux investissements des hôpitaux publics.
 
 ###### Art. 8 Contrôles particuliers
 
@@ -155,12 +161,20 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 04.11.2011 | Acte | acte de base | 01.01.2012 | 2011_122 |
+| 18.11.2022 | Titre de l'acte | modifié | 01.01.2023 | 2022_120 |
+| 18.11.2022 | Art. 7 al. 2 | modifié | 01.01.2023 | 2022_120 |
+| 18.11.2022 | Art. 7 al. 3 | abrogé | 01.01.2023 | 2022_120 |
+| 18.11.2022 | Art. 7a | introduit | 01.01.2023 | 2022_120 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Titre de l'acte | modifié | 18.11.2022 | 01.01.2023 | 2022_120 |
+| Art. 7 al. 2 | modifié | 18.11.2022 | 01.01.2023 | 2022_120 |
+| Art. 7 al. 3 | abrogé | 18.11.2022 | 01.01.2023 | 2022_120 |
+| Art. 7a | introduit | 18.11.2022 | 01.01.2023 | 2022_120 |
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2012 (ACE 10.01.2012).

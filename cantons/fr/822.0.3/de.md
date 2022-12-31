@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.3"
 title: "Gesetz über die Finanzierung der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.3/versions/5533/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.3/versions/7718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6495"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Finanzierung der Spitäler und Geburtshäuser
 
-vom 04.11.2011 (Fassung in Kraft getreten am 01.01.2012)
+(SFiG)
+
+vom 04.11.2011 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -102,9 +104,13 @@ beschliesst:
 - f) die Einzelheiten in Bezug auf Beurteilung, Kontrolle und Nachkontrolle;
 - g) die Pflichten und Anforderungen an die Spitäler und die Geburtshäuser, sowie die Konsequenzen bei deren Nichteinhaltung.
 
-<sup>2</sup> Die Leistungsaufträge werden längstens für fünf Jahre abgeschlossen und enthalten Zusatzverträge, die jährlich geregelt werden.
+<sup>2</sup> Der Staatsrat bestimmt den Inhalt und die Dauer der Leistungsaufträge von Fall zu Fall und regelt deren Unterzeichnung.
 
-<sup>3</sup> Im Übrigen bestimmt der Staatsrat den Inhalt der Leistungsaufträge und regelt die Unterzeichnung.
+<sup>3</sup> …
+
+###### Art. 7a Investitionshilfe
+
+<sup>1</sup> Der Staat kann für Investitionen der öffentlichen Spitäler Finanzhilfen gewähren.
 
 ###### Art. 8 Besondere Kontrollen
 
@@ -155,12 +161,20 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 04.11.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_122 |
+| 18.11.2022 | Erlasstitel | geändert | 01.01.2023 | 2022_120 |
+| 18.11.2022 | Art. 7 Abs. 2 | geändert | 01.01.2023 | 2022_120 |
+| 18.11.2022 | Art. 7 Abs. 3 | aufgehoben | 01.01.2023 | 2022_120 |
+| 18.11.2022 | Art. 7a | eingefügt | 01.01.2023 | 2022_120 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Erlasstitel | geändert | 18.11.2022 | 01.01.2023 | 2022_120 |
+| Art. 7 Abs. 2 | geändert | 18.11.2022 | 01.01.2023 | 2022_120 |
+| Art. 7 Abs. 3 | aufgehoben | 18.11.2022 | 01.01.2023 | 2022_120 |
+| Art. 7a | eingefügt | 18.11.2022 | 01.01.2023 | 2022_120 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
 [^2]: Datum des Inkrafttretens: 1. Januar 2012 (StRB 10.01.2012).
