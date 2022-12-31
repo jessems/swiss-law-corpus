@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.422"
 title: "Richtlinie betreffend Unterstützungsleistungen für Personen aus dem Asylbereich ohne Aufenthaltsbewilligung"
 lang: "de"
-version: "2022-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.422/versions/2376/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.422/versions/2403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34044"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Richtlinie betreffend Unterstützungsleistungen für Personen aus dem Asylbereic
 
 (Unterstützungsrichtlinie)
 
-Vom 21. September 2022 (Stand 1. Oktober 2022)
+Vom 21. September 2022 (Stand 1. Januar 2023)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -40,7 +40,9 @@ verfügt:
 
 ###### § 2 Teuerungsanpassung
 
-<sup>1</sup> Die Anpassung des Grundbedarfs für den Lebensunterhalt an die Teuerung erfolgt im gleichen prozentualen Umfang wie die Teuerungsanpassung der Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung. Die Beträge werden auf den nächsten Franken gerundet.
+<sup>1</sup> Die Anpassung des Grundbedarfs für den Lebensunterhalt an die Teuerung erfolgt im gleichen prozentualen Umfang wie die Teuerungsanpassung der Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung. \*
+
+<sup>2</sup> Die Beträge werden für Personengruppen im Asylbereich nach § 1 Abs. 1 dieser Richtlinie auf den nächsten Franken gerundet. \*
 
 # 2. Unterstützungsleistungen im Asylbereich
 
@@ -50,12 +52,12 @@ verfügt:
 
 | Haushaltgrösse | Grundbedarf pro Monat |
 |---|---|
-| 1 Person | 458 Franken |
-| 2 Personen | 866 Franken |
-| 3 Personen | 1241 Franken |
-| 4 Personen | 1452 Franken |
-| 5 Personen | 1640 Franken |
-| Pro weitere Person | + 204 Franken |
+| 1 Person | 470 Franken \* |
+| 2 Personen | 888 Franken \* |
+| 3 Personen | 1273 Franken \* |
+| 4 Personen | 1489 Franken \* |
+| 5 Personen | 1681 Franken \* |
+| Pro weitere Person | + 209 Franken \* |
 
 <sup>2</sup> Je nach den konkreten Umständen, insbesondere der Wohnsituation, kann das Kantonale Sozialamt Zuschläge gewähren oder Abzüge veranschlagen.
 
@@ -141,7 +143,7 @@ verfügt:
 
 ###### § 8 Grundbedarf für den Lebensunterhalt
 
-<sup>1</sup> Wird die Nothilfe in bar geleistet, beträgt der Grundbedarf für den Lebensunterhalt 8 Franken pro Person.
+<sup>1</sup> Wird die Nothilfe in bar geleistet, beträgt der Grundbedarf für den Lebensunterhalt 9 Franken pro Person. \*
 
 <sup>2</sup> Bei unbegleiteten Minderjährigen und bei anderen verletzlichen Personen kann das Kantonale Sozialamt den Grundbedarf für den Lebensunterhalt bis zu maximal den um 10 Prozent reduzierten Beträgen gemäss § 3 Abs. 1 dieser Richtlinie erhöhen.
 
@@ -152,11 +154,29 @@ GS 2022/049
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 21.09.2022 | 01.10.2022 | Erlass | Erstfassung | GS 2022/049 |
+| 15.12.2022 | 01.01.2023 | § 2 Abs. 1 | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 2 Abs. 2 | eingefügt | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 3 Abs. 1, Tabelle, "1 Person" / "Grundbedarf pro Monat" | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 3 Abs. 1, Tabelle, "2 Personen" / "Grundbedarf pro Monat" | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 3 Abs. 1, Tabelle, "3 Personen" / "Grundbedarf pro Monat" | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 3 Abs. 1, Tabelle, "4 Personen" / "Grundbedarf pro Monat" | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 3 Abs. 1, Tabelle, "5 Personen" / "Grundbedarf pro Monat" | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 3 Abs. 1, Tabelle, "Pro weitere Person" / "Grundbedarf pro Monat" | geändert | GS 2022/073 |
+| 15.12.2022 | 01.01.2023 | § 8 Abs. 1 | geändert | GS 2022/073 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.09.2022 | 01.10.2022 | Erstfassung | GS 2022/049 |
+| § 2 Abs. 1 | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 2 Abs. 2 | 15.12.2022 | 01.01.2023 | eingefügt | GS 2022/073 |
+| § 3 Abs. 1, Tabelle, "1 Person" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 3 Abs. 1, Tabelle, "2 Personen" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 3 Abs. 1, Tabelle, "3 Personen" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 3 Abs. 1, Tabelle, "4 Personen" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 3 Abs. 1, Tabelle, "5 Personen" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 3 Abs. 1, Tabelle, "Pro weitere Person" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
+| § 8 Abs. 1 | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
 
 [^1]: BGS 861.42
