@@ -3,313 +3,299 @@ jurisdiction: "ZH"
 number: "813.18"
 title: "Gesetz über die Integrierte Psychiatrie Winterthur – Zürcher Unterland"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/134426/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/813.18-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24086"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-ipwG
+Gesetz über die Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipwG)
 
-813.18
+(vom 29. Oktober 2018)[^1][^2]
 
-Gesetz
-über die Integrierte Psychiatrie Winterthur – Zürcher
-Unterland (ipwG)
-(vom 29. Oktober 2018)1, 2
 Der Kantonsrat,
-nach Einsichtnahme in die Anträge des Regierungsrates vom 20. September 20173 und der Kommission für soziale Sicherheit und Gesundheit vom 8. Mai 2018,
+
+nach Einsichtnahme in die Anträge des Regierungsrates vom 20. September 2017[^3] und der Kommission für soziale Sicherheit und Gesundheit vom 8. Mai 2018,
+
 beschliesst:
 
-A. Grundlagen
-§ 1. Unter dem Namen «Integrierte Psychiatrie Winterthur – Zür- Rechtscher Unterland (ipw)» besteht eine Anstalt des kantonalen öffentlichen persönlichkeit
-Rechts mit eigener Rechtspersönlichkeit und Sitz in Winterthur.
-§ 2. Die ipw
-Zweck
-a. dient der integrierten psychiatrischen Versorgung, insbesondere für
-die Regionen Winterthur und Zürcher Unterland,
-b. unterstützt die Forschung und Lehre der Hochschulen,
-c. unterstützt die Aus-, Weiter- und Fortbildung in Berufen des Gesundheitswesens.
-§ 3. Die Eigentümerstrategie für die ipw umfasst insbesondere: Eigentümera. mittelfristige Ziele des Kantons als Eigentümer und Vorgaben zu strategie
-deren Erreichung,
-b. finanzielle Zielwerte, insbesondere zum Eigenkapital, zur Rendite
-und zur zulässigen Verschuldung,
-c. Vorgaben zum Rechnungslegungsstandard, zur Berichterstattung
-und zum Risikocontrolling,
-d. Vorgaben zu einer zweckgebundenen Investitions- und Immobilienplanung (Immobilienstrategie).
-§ 4. 1 Die Festlegung der medizinischen Leistungsaufträge für die Leistungsipw richtet sich nach den Bestimmungen des Spitalplanungs- und -finan- aufträge
-zierungsgesetzes vom 2. Mai 20116.
+# A. Grundlagen
 
-1. 4. 19 - 104
+###### § 1 Rechtspersönlichkeit
 
-1
+Unter dem Namen «Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw)» besteht eine Anstalt des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit und Sitz in Winterthur.
 
-813.18
+###### § 2 Zweck
 
-ipwG
+Die ipw
 
-2 Der Regierungsrat kann weitere Leistungsaufträge festlegen. Leistungsmengen, Preise und Modalitäten werden in Leistungsvereinbarungen zwischen der ipw und den zuständigen Direktionen des Regierungsrates vereinbart.
-3 Die ipw kann weitere Leistungen erbringen, soweit dadurch die
-Erfüllung der kantonalen Leistungsaufträge und die dafür zur Verfügung gestellten Mittel nicht beeinträchtigt werden.
+- a. dient der integrierten psychiatrischen Versorgung, insbesondere für die Regionen Winterthur und Zürcher Unterland,
+- b. unterstützt die Forschung und Lehre der Hochschulen,
+- c. unterstützt die Aus-, Weiter- und Fortbildung in Berufen des Gesundheitswesens.
 
-Beteiligung und
-Auslagerung
+###### § 3 Eigentümerstrategie
 
-§ 5. 1 Die ipw kann
-a. Betriebsbereiche in rechtlich eigenständige Einheiten überführen
-und privatrechtliche Gesellschaften gründen,
-b. sich an anderen Unternehmen beteiligen.
-2 § 4 Abs. 3 ist sinngemäss anwendbar.
+Die Eigentümerstrategie für die ipw umfasst insbesondere:
 
-B. Kantonsrat und Regierungsrat
-Aufgaben des
-Kantonsrates
+- a. mittelfristige Ziele des Kantons als Eigentümer und Vorgaben zu deren Erreichung,
+- b. finanzielle Zielwerte, insbesondere zum Eigenkapital, zur Rendite und zur zulässigen Verschuldung,
+- c. Vorgaben zum Rechnungslegungsstandard, zur Berichterstattung und zum Risikocontrolling,
+- d. Vorgaben zu einer zweckgebundenen Investitions- und Immobilienplanung (Immobilienstrategie).
 
-§ 6. Der Kantonsrat
-a. übt die Oberaufsicht aus,
-b. genehmigt die Wahl der Präsidentin oder des Präsidenten und der
-einzelnen Mitglieder des Spitalrates,
-c. genehmigt Entscheide gemäss § 5 Abs. 1 lit. a,
-d. genehmigt die Eigentümerstrategie und den Bericht über deren
-Umsetzung,
-e. genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts.
+###### § 4 Leistungsaufträge
 
-Aufgaben des
-Regierungsrates
-a. Aufsicht und
-Organisation
+<sup>1</sup> Die Festlegung der medizinischen Leistungsaufträge für die ipw richtet sich nach den Bestimmungen des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^4].
 
-§ 7. Der Regierungsrat
-a. übt die allgemeine Aufsicht aus,
-b. unterbreitet dem Kantonsrat den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur
-Deckung des Verlusts zur Genehmigung,
-c. genehmigt Beteiligungen, Auslagerungen und Gesellschaftsgründungen
-1. gemäss § 5 Abs. 1 lit. a unter Vorbehalt der Genehmigung des
-Kantonsrates,
-2. gemäss § 5 Abs. 1 lit. b endgültig,
-d. wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
-e. genehmigt das Spitalstatut und das Personalreglement,
-f. genehmigt den Entschädigungsbericht.
-2
+<sup>2</sup> Der Regierungsrat kann weitere Leistungsaufträge festlegen. Leistungsmengen, Preise und Modalitäten werden in Leistungsvereinbarungen zwischen der ipw und den zuständigen Direktionen des Regierungsrates vereinbart.
 
-ipwG
+<sup>3</sup> Die ipw kann weitere Leistungen erbringen, soweit dadurch die Erfüllung der kantonalen Leistungsaufträge und die dafür zur Verfügung gestellten Mittel nicht beeinträchtigt werden.
 
-813.18
+###### § 5 Beteiligung und Auslagerung
 
-§ 8. 1 Der Regierungsrat beschliesst die Eigentümerstrategie und b. Eigentümergenehmigt den Bericht der für das Gesundheitswesen zuständigen Direk- strategie
-tion über deren Umsetzung.
-2 Er unterbreitet dem Kantonsrat die Eigentümerstrategie und den
-Bericht zur Genehmigung.
-3 Er überprüft die Eigentümerstrategie mindestens alle vier Jahre
-und führt sie nach.
-§ 9. Der Regierungsrat
-c. Leistungsaufträge
-a. legt die Leistungsaufträge für die ipw fest,
-b. genehmigt die von der für das Gesundheitswesen zuständigen Direktion ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für die ipw,
-c. entscheidet bei Uneinigkeit der Vertragspartner endgültig über Leistungsvereinbarungen gemäss § 4 Abs. 2.
+<sup>1</sup> Die ipw kann
 
-C. Spitalrat
-§ 10. 1 Der Spitalrat besteht aus fünf bis sieben Mitgliedern.
-Zusammen2 Die Amtsdauer beträgt vier Jahre. Eine Wiederwahl ist möglich. setzung
-3 An den Sitzungen des Spitalrates nehmen mit beratender Stimme
-und Antragsrecht teil:
-a. eine Vertreterin oder ein Vertreter der für das Gesundheitswesen
-zuständigen Direktion,
-b. in der Regel die oder der Vorsitzende der Geschäftsleitung.
+- a. Betriebsbereiche in rechtlich eigenständige Einheiten überführen und privatrechtliche Gesellschaften gründen,
+- b. sich an anderen Unternehmen beteiligen.
 
-a.
-b.
-c.
-d.
-e.
+<sup>2</sup> § 4 Abs. 3 ist sinngemäss anwendbar.
 
-§ 11. 1 Der Spitalrat ist das oberste Führungsorgan der ipw.
-Aufgaben
-2 Er hat folgende Aufgaben:
-a. im
-Allgemeinen
-Er ernennt die Spitaldirektorin oder den Spitaldirektor und die
-weiteren Mitglieder der Geschäftsleitung.
-Er übt die Aufsicht über die mit der Geschäftsführung betrauten
-Personen aus.
-Er regelt die Zuständigkeit der Organe und Organisationseinheiten
-der ipw zum Erlass von Anordnungen.
-Er sorgt für ein angemessenes Risikomanagement und ein internes
-Kontrollsystem.
-Er erlässt sein Organisationsreglement, das Spitalstatut, das Personalreglement, das Finanzreglement, die Taxordnung sowie weitere
-Reglemente.
+# B. Kantonsrat und Regierungsrat
 
-1. 4. 19 - 104
+###### § 6 Aufgaben des Kantonsrates
 
-3
+Der Kantonsrat
 
-813.18
+- a. übt die Oberaufsicht aus,
+- b. genehmigt die Wahl der Präsidentin oder des Präsidenten und der einzelnen Mitglieder des Spitalrates,
+- c. genehmigt Entscheide gemäss § 5 Abs. 1 lit. a,
+- d. genehmigt die Eigentümerstrategie und den Bericht über deren Umsetzung,
+- e. genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts.
 
-ipwG
+###### § 7 Aufgaben des Regierungsrates – a. Aufsicht und Organisation
 
-f. Er regelt die Zusammenarbeit mit Hochschulen und schliesst die
-entsprechenden Verträge ab.
-g. Er stellt zuhanden des Regierungsrates Antrag für finanzielle Beiträge nach § 19 Abs. 3.
-b. Unternehmensstrategie
+Der Regierungsrat
 
-§ 12. Der Spitalrat
-a. setzt die vom Regierungsrat beschlossene Eigentümerstrategie um
-und erstattet der für das Gesundheitswesen zuständigen Direktion
-Bericht darüber,
-b. legt die Unternehmensstrategie fest.
+- a. übt die allgemeine Aufsicht aus,
+- b. unterbreitet dem Kantonsrat den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zur Genehmigung,
+- c. genehmigt Beteiligungen, Auslagerungen und Gesellschaftsgründungen
+  - 1. gemäss § 5 Abs. 1 lit. a unter Vorbehalt der Genehmigung des Kantonsrates,
+  - 2. gemäss § 5 Abs. 1 lit. b endgültig,
+- d. wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
+- e. genehmigt das Spitalstatut und das Personalreglement,
+- f. genehmigt den Entschädigungsbericht.
 
-c. Leistungsaufträge
+###### § 8 b. Eigentümerstrategie
 
-§ 13. Der Spitalrat
-a. ist verantwortlich für die Erfüllung der Leistungsaufträge des Kantons,
-b. schliesst Leistungsvereinbarungen mit den zuständigen Direktionen
-des Regierungsrates ab,
-c. legt die weiteren Leistungen gemäss § 4 Abs. 3 fest.
+<sup>1</sup> Der Regierungsrat beschliesst die Eigentümerstrategie und genehmigt den Bericht der für das Gesundheitswesen zuständigen Direktion über deren Umsetzung.
 
-d. Berichterstattung
+<sup>2</sup> Er unterbreitet dem Kantonsrat die Eigentümerstrategie und den Bericht zur Genehmigung.
 
-§ 14. Der Spitalrat verabschiedet zuhanden des Regierungsrates
-den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts.
+<sup>3</sup> Er überprüft die Eigentümerstrategie mindestens alle vier Jahre und führt sie nach.
 
-D. Geschäftsleitung
-§ 15. 1 Die Geschäftsleitung ist das operative Führungsorgan der
-ipw und vertritt diese gegen aussen.
-2 Die Spitaldirektorin oder der Spitaldirektor hat den Vorsitz der
-Geschäftsleitung. Sie oder er ist gegenüber den weiteren Geschäftsleitungsmitgliedern weisungsbefugt.
-3 Die Geschäftsleitung
-a. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
-b. erstellt den Geschäftsbericht, die Jahresrechnung und den Antrag
-zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Spitalrates,
-c. erstellt die Finanzplanung zuhanden des Spitalrates,
-d. führt alle Geschäfte, die keinem anderen Organ übertragen sind.
+###### § 9 c. Leistungsaufträge
 
-4
+Der Regierungsrat
 
-ipwG
+- a. legt die Leistungsaufträge für die ipw fest,
+- b. genehmigt die von der für das Gesundheitswesen zuständigen Direktion ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für die ipw,
+- c. entscheidet bei Uneinigkeit der Vertragspartner endgültig über Leistungsvereinbarungen gemäss § 4 Abs. 2.
 
-813.18
+# C. Spitalrat
 
-E. Personal
-§ 16. 1 Die Arbeitsverhältnisse sind öffentlich-rechtlich. Um aus- Arbeitsserordentlich qualifizierte Fachkräfte zu gewinnen oder zu erhalten, verhältnis
-können in Einzelfällen Arbeitsverträge nach Privatrecht abgeschlossen werden.
-2 Für das öffentlich-rechtlich angestellte Personal gelten die für das
-Staatspersonal anwendbaren Bestimmungen. Das Personalreglement
-kann davon abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
-§ 17. Die Erwirtschaftung und die Verwendung von ärztlichen Ärztliche
-Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zu- Zusatzhonorare
-satzhonorare vom 12. Juni 20065.
-§ 18. 1 Das Personal wird bei der Stiftung BVK Personalvorsorge Berufliche
-Vorsorge
-des Kantons Zürich versichert.
-2 Die Assistenz- und Oberärztinnen und Assistenz- und Oberärzte
-sowie die Assistentinnen und Assistenten und Oberassistentinnen und
-Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband
-Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
+###### § 10 Zusammensetzung
 
-F. Mittel
-§ 19. 1 Der Kanton stellt der ipw ein Dotationskapital zur Verfü- Dotationskapital und weitere
-gung.
-staatliche Mittel
-2 Der Kantonsrat beschliesst die Erhöhung oder Senkung des Dotationskapitals.
-3 Der Kanton kann der ipw für bestimmte Zwecke weitere Mittel
-zur Verfügung stellen. Diese gelten als neue Ausgabe gemäss § 37 Abs. 1
-des Gesetzes über Controlling und Rechnungslegung vom 9. Januar
-20064.
-§ 20. Die ipw darf in dem in der Eigentümerstrategie festgelegten Fremdmittel
-Rahmen Fremdmittel aufnehmen.
-§ 21. 1 Der Kanton räumt der ipw an den von ihr für die Erfüllung Baurechte
-des gesetzlichen Zweckes benötigten Grundstücken Baurechte ein.
-2 Der Regierungsrat bezeichnet die betroffenen Grundstücke und
-regelt die Einzelheiten der Baurechte vertraglich.
-3 Das Baurecht endet an denjenigen Grundstücken vorzeitig, die
-für die Erfüllung des gesetzlichen Auftrags und des Leistungsauftrags
-der ipw nicht mehr benötigt werden.
-1. 4. 19 - 104
+<sup>1</sup> Der Spitalrat besteht aus fünf bis sieben Mitgliedern.
 
-5
+<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Eine Wiederwahl ist möglich.
 
-813.18
+<sup>3</sup> An den Sitzungen des Spitalrates nehmen mit beratender Stimme und Antragsrecht teil:
 
-ipwG
+- a. eine Vertreterin oder ein Vertreter der für das Gesundheitswesen zuständigen Direktion,
+- b. in der Regel die oder der Vorsitzende der Geschäftsleitung.
 
-4 Die Übertragung eines Baurechts auf Dritte ist nur in Ausnahmefällen zulässig. Sie unterliegt der Genehmigung durch den Regierungsrat und den Kantonsrat.
-5 Die Vermietung von Bauten an Dritte ist in der Investitions- und
-Immobilienplanung auszuweisen.
+###### § 11 Aufgaben – a. im Allgemeinen
 
-G. Planung und Rechnungslegung
-Immobilienplanung
+<sup>1</sup> Der Spitalrat ist das oberste Führungsorgan der ipw.
 
-§ 22. Die ipw koordiniert die Planung ihrer Immobilien mit der
-strategischen Immobilienplanung des Regierungsrates.
+<sup>2</sup> Er hat folgende Aufgaben:
 
-Finanzplanung
+- a. Er ernennt die Spitaldirektorin oder den Spitaldirektor und die weiteren Mitglieder der Geschäftsleitung.
+- b. Er übt die Aufsicht über die mit der Geschäftsführung betrauten Personen aus.
+- c. Er regelt die Zuständigkeit der Organe und Organisationseinheiten der ipw zum Erlass von Anordnungen.
+- d. Er sorgt für ein angemessenes Risikomanagement und ein internes Kontrollsystem.
+- e. Er erlässt sein Organisationsreglement, das Spitalstatut, das Personalreglement, das Finanzreglement, die Taxordnung sowie weitere Reglemente.
+- f. Er regelt die Zusammenarbeit mit Hochschulen und schliesst die entsprechenden Verträge ab.
+- g. Er stellt zuhanden des Regierungsrates Antrag für finanzielle Beiträge nach § 19 Abs. 3.
 
-§ 23. 1 Die ipw erstellt jährlich eine mittelfristige Planerfolgsrechnung und eine mittelfristige Planbilanz.
-2 Sie informiert den Regierungsrat darüber.
+###### § 12 b. Unternehmensstrategie
 
-Rechnungslegung
+Der Spitalrat
 
-§ 24. 1 Die ipw führt ihre Rechnung nach einem anerkannten
-Rechnungslegungsstandard. Der Regierungsrat legt den Standard fest.
-2 Für jeden Drittmittelkredit wird eine separate Rechnung geführt.
+- a. setzt die vom Regierungsrat beschlossene Eigentümerstrategie um und erstattet der für das Gesundheitswesen zuständigen Direktion Bericht darüber,
+- b. legt die Unternehmensstrategie fest.
 
-H. Rechtspflege
-§ 25. 1 Anordnungen der Spitaldirektorin oder des Spitaldirektors und der Geschäftsleitung können mit Rekurs beim Spitalrat angefochten werden.
-2 Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+###### § 13 c. Leistungsaufträge
 
-I. Schluss- und Übergangsbestimmungen
-Betriebsübernahme
+Der Spitalrat
 
-§ 26. 1 Mit Inkrafttreten dieses Gesetzes
-a. führt die selbstständige öffentlich-rechtliche Anstalt den Betrieb der
-bisherigen ipw weiter,
-b. gehen die vom Kanton auf den Namen der bisherigen ipw begründeten Rechte und eingegangenen Pflichten sowie das Eigentum an
-den Bauten, Anlagen und Betriebseinrichtungen auf die selbstständige öffentlich-rechtliche Anstalt über,
-c. gehen die Rechtsverhältnisse, welche die bisherige ipw betreffen,
-insbesondere die Anstellungsverhältnisse mit dem Personal, auf die
-selbstständige öffentlich-rechtliche Anstalt über.
-6
+- a. ist verantwortlich für die Erfüllung der Leistungsaufträge des Kantons,
+- b. schliesst Leistungsvereinbarungen mit den zuständigen Direktionen des Regierungsrates ab,
+- c. legt die weiteren Leistungen gemäss § 4 Abs. 3 fest.
 
-ipwG
+###### § 14 d. Berichterstattung
 
-813.18
+Der Spitalrat verabschiedet zuhanden des Regierungsrates den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts.
 
-2
+# D. Geschäftsleitung
 
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
-a. legt der Regierungsrat die Eröffnungsbilanz fest,
-b. wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode am
-30. Juni 2023 endet.
-§ 27. Die zum Zeitpunkt der Einräumung der Baurechte gemäss Bewertung der
-§ 21 auf den betroffenen Grundstücken stehenden Bauten und Anla- Immobilien
-gen werden der ipw zum Buchwert zu Eigentum übertragen.
-§ 28. 1 Der Regierungsrat legt in der Eröffnungsbilanz eine Eigen- Eröffnungsbilanz
-kapitalquote von höchstens 60% fest.
-2 Die Werte gehen zum Buchwert auf die ipw über.
-3 Sie werden bis zum Erreichen der Eigenkapitalquote als Dotationskapital eingebracht oder der Reserve zugewiesen. Im übersteigenden
-Betrag werden sie gegen eine Darlehensforderung des Kantons übertragen. Eine zusätzliche Bareinlage ist ausgeschlossen.
-§ 29. 1 Das Darlehen gemäss § 28 Abs. 3 wird zum internen Zins- Verzinsung und
-Amortisation
-satz des Kantons verzinst.
-2 Die jährliche Amortisation des Darlehens entspricht mindestens
-dem Wertverlust der Bauten, Anlagen und Betriebseinrichtungen bei
-Anwendung branchenüblicher Abschreibungssätze. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist
-von 30 Tagen auf Ende eines Monats zulässig.
-§ 30. Bis zum Erlass neuer Regelungen gelten die bisherigen Ver- Weitergeltung
-bisherigen
-ordnungen und Reglemente.
-Rechts
+###### § 15
 
-1
+<sup>1</sup> Die Geschäftsleitung ist das operative Führungsorgan der ipw und vertritt diese gegen aussen.
 
-OS 74, 80.
-Inkrafttreten: 1. Januar 2019.
-3 ABl 2017-10-06.
-4 LS 611.
-5 LS 813.14.
-6 LS 813.20.
-2
+<sup>2</sup> Die Spitaldirektorin oder der Spitaldirektor hat den Vorsitz der Geschäftsleitung. Sie oder er ist gegenüber den weiteren Geschäftsleitungsmitgliedern weisungsbefugt.
 
-1. 4. 19 - 104
+<sup>3</sup> Die Geschäftsleitung
 
-7
+- a. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
+- b. erstellt den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Spitalrates,
+- c. erstellt die Finanzplanung zuhanden des Spitalrates,
+- d. führt alle Geschäfte, die keinem anderen Organ übertragen sind.
+
+# E. Personal
+
+###### § 16 Arbeitsverhältnis
+
+<sup>1</sup> Die Arbeitsverhältnisse sind öffentlich-rechtlich. Um ausserordentlich qualifizierte Fachkräfte zu gewinnen oder zu erhalten, können in Einzelfällen Arbeitsverträge nach Privatrecht abgeschlossen werden.
+
+<sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann davon abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
+
+<sup>3</sup> Für das ärztliche Personal ab Stufe Oberärztin und Oberarzt (ärztliches Kader) kann das Personalreglement[^5] zudem abweichende Regelungen betreffend Vergütung und Beendigung des Arbeitsverhältnisses vorsehen.[^6]
+
+###### § 17[^7] Vergütung des ärztlichen Kaders
+
+<sup>1</sup> Das Personalreglement[^5] legt die höchstens zulässige Gesamtvergütung der Angehörigen des ärztlichen Kaders fest. Die Gesamtvergütung darf 1 Mio. Franken pro Jahr nicht übersteigen.
+
+<sup>2</sup> Die Vergütung kann einen variablen Bestandteil enthalten. Dieser beträgt höchstens 30% der Gesamtvergütung.
+
+<sup>3</sup> Der variable Bestandteil wird durch folgende Faktoren bestimmt, die höchstens zum genannten Anteil berücksichtigt werden können:
+
+- a. Qualität des Spitals und des Versorgungsbereichs bis zu 60%,
+- b. wirtschaftlicher Erfolg des Spitals und des Versorgungsbereichs bis zu 60%,
+- c. individuelle Leistung der oder des Angestellten bis zu 60%.
+
+###### § 18 Berufliche Vorsorge
+
+<sup>1</sup> Das Personal wird bei der Stiftung BVK Personalvorsorge des Kantons Zürich versichert.
+
+<sup>2</sup> Die Assistenz- und Oberärztinnen und Assistenz- und Oberärzte sowie die Assistentinnen und Assistenten und Oberassistentinnen und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
+
+# F. Mittel
+
+###### § 19 Dotationskapital und weitere staatliche Mittel
+
+<sup>1</sup> Der Kanton stellt der ipw ein Dotationskapital zur Verfügung.
+
+<sup>2</sup> Der Kantonsrat beschliesst die Erhöhung oder Senkung des Dotationskapitals.
+
+<sup>3</sup> Der Kanton kann der ipw für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Diese gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^8].
+
+###### § 19a[^6] Erträge aus ärztlichen Zusatzleistungen
+
+<sup>1</sup> Erträge aus ärztlichen Zusatzleistungen für Patientinnen und Patienten fliessen in die Betriebsrechnung des Spitals.
+
+<sup>2</sup> 5% bis 10% dieser Erträge werden für Einmalzulagen des nichtärztlichen und des nicht zum ärztlichen Kader gehörenden Personals eingesetzt.
+
+###### § 20 Fremdmittel
+
+Die ipw darf in dem in der Eigentümerstrategie festgelegten Rahmen Fremdmittel aufnehmen.
+
+###### § 21 Baurechte
+
+<sup>1</sup> Der Kanton räumt der ipw an den von ihr für die Erfüllung des gesetzlichen Zweckes benötigten Grundstücken Baurechte ein.
+
+<sup>2</sup> Der Regierungsrat bezeichnet die betroffenen Grundstücke und regelt die Einzelheiten der Baurechte vertraglich.
+
+<sup>3</sup> Das Baurecht endet an denjenigen Grundstücken vorzeitig, die für die Erfüllung des gesetzlichen Auftrags und des Leistungsauftrags der ipw nicht mehr benötigt werden.
+
+<sup>4</sup> Die Übertragung eines Baurechts auf Dritte ist nur in Ausnahmefällen zulässig. Sie unterliegt der Genehmigung durch den Regierungsrat und den Kantonsrat.
+
+<sup>5</sup> Die Vermietung von Bauten an Dritte ist in der Investitions- und Immobilienplanung auszuweisen.
+
+# G. Planung und Rechnungslegung
+
+###### § 22 Immobilienplanung
+
+Die ipw koordiniert die Planung ihrer Immobilien mit der strategischen Immobilienplanung des Regierungsrates.
+
+###### § 23 Finanzplanung
+
+<sup>1</sup> Die ipw erstellt jährlich eine mittelfristige Planerfolgsrechnung und eine mittelfristige Planbilanz.
+
+<sup>2</sup> Sie informiert den Regierungsrat darüber.
+
+###### § 24 Rechnungslegung
+
+<sup>1</sup> Die ipw führt ihre Rechnung nach einem anerkannten Rechnungslegungsstandard. Der Regierungsrat legt den Standard fest.
+
+<sup>2</sup> Für jeden Drittmittelkredit wird eine separate Rechnung geführt.
+
+# H. Rechtspflege
+
+###### § 25
+
+<sup>1</sup> Anordnungen der Spitaldirektorin oder des Spitaldirektors und der Geschäftsleitung können mit Rekurs beim Spitalrat angefochten werden.
+
+<sup>2</sup> Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+
+# I. Schluss- und Übergangsbestimmungen
+
+###### § 26 Betriebsübernahme
+
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes
+
+- a. führt die selbstständige öffentlich-rechtliche Anstalt den Betrieb der bisherigen ipw weiter,
+- b. gehen die vom Kanton auf den Namen der bisherigen ipw begründeten Rechte und eingegangenen Pflichten sowie das Eigentum an den Bauten, Anlagen und Betriebseinrichtungen auf die selbstständige öffentlich-rechtliche Anstalt über,
+- c. gehen die Rechtsverhältnisse, welche die bisherige ipw betreffen, insbesondere die Anstellungsverhältnisse mit dem Personal, auf die selbstständige öffentlich-rechtliche Anstalt über.
+
+<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
+
+- a. legt der Regierungsrat die Eröffnungsbilanz fest,
+- b. wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode am 30. Juni 2023 endet.
+
+###### § 27 Bewertung der Immobilien
+
+Die zum Zeitpunkt der Einräumung der Baurechte gemäss § 21 auf den betroffenen Grundstücken stehenden Bauten und Anlagen werden der ipw zum Buchwert zu Eigentum übertragen.
+
+###### § 28 Eröffnungsbilanz
+
+<sup>1</sup> Der Regierungsrat legt in der Eröffnungsbilanz eine Eigenkapitalquote von höchstens 60% fest.
+
+<sup>2</sup> Die Werte gehen zum Buchwert auf die ipw über.
+
+<sup>3</sup> Sie werden bis zum Erreichen der Eigenkapitalquote als Dotationskapital eingebracht oder der Reserve zugewiesen. Im übersteigenden Betrag werden sie gegen eine Darlehensforderung des Kantons übertragen. Eine zusätzliche Bareinlage ist ausgeschlossen.
+
+###### § 29 Verzinsung und Amortisation
+
+<sup>1</sup> Das Darlehen gemäss § 28 Abs. 3 wird zum internen Zinssatz des Kantons verzinst.
+
+<sup>2</sup> Die jährliche Amortisation des Darlehens entspricht mindestens dem Wertverlust der Bauten, Anlagen und Betriebseinrichtungen bei Anwendung branchenüblicher Abschreibungssätze. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist von 30 Tagen auf Ende eines Monats zulässig.
+
+###### § 30 Weitergeltung bisherigen Rechts
+
+Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente.
+
+# Übergangsbestimmung zur Änderung vom 5. Juli 2021
+
+(OS 76, 612)
+
+Die ipw führt das neue Anstellungs- und Vergütungssystem gemäss §§ 16 Abs. 3, 17 und 19 a kostenneutral ein.
+
+[^1]: OS 74, 80.
+[^2]: Inkrafttreten: 1. Januar 2019.
+[^3]: ABl 2017-10-06.
+[^4]: LS 813.20.
+[^5]: LS 813.182.
+[^6]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^7]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^8]: LS 611.
