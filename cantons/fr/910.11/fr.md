@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/7094/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/7720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'agriculture
 
 (RAgri)
 
-du 27.03.2007 (version entrée en vigueur le 01.01.2022)
+du 27.03.2007 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -729,7 +729,8 @@ Arrête:
 - c) non-recours aux herbicides sur terres ouvertes: 200 francs par hectare et par an;
 - d) non-recours aux produits phytosanitaires de synthèse sur parcelles cultivées en vigne et parcelles de cultures fruitières de forme compacte: 1'500 francs par hectare et par an;
 - e) plantation de variétés résistantes de vignes et de cultures fruitières de forme compacte: 6'000 francs par hectare, à la plantation;
-- f) bandes herbeuses sur terres ouvertes d'une largeur de 3 mètres au minimum le long de routes et des chemins ou intra-parcellaires: 2 francs par mètre linéaire de bande herbeuse et par an.
+- f) bandes herbeuses sur terres ouvertes d'une largeur de 3 mètres au minimum le long de routes et des chemins ou intra-parcellaires: 2 francs par mètre linéaire de bande herbeuse et par an;
+- g) application sélective automatisée d'herbicides sur surfaces herbagères: 100 francs par hectare et par an.
 
 <sup>2</sup> Les surfaces bénéficiant de contributions fédérales à l'agriculture biologique ou de contributions fédérales pour le non-recours aux herbicides ou aux fongicides représentant un risque élevé sont exclues des contributions prévues à l'alinéa 1 let. d.
 
@@ -1096,6 +1097,7 @@ Arrête:
 | 14.12.2021 | Art. 92 al. 3 | introduit | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 92a | titre modifié | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 92b | introduit | 01.01.2022 | 2021_186 |
+| 10.01.2023 | Art. 82 al. 1, g) | introduit | 01.01.2023 | 2023_001 |
 
 # Tableau des modifications – Par article
 
@@ -1208,6 +1210,7 @@ Arrête:
 | Art. 82 al. 1, d) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 82 al. 1, e) | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 82 al. 1, f) | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 82 al. 1, g) | introduit | 10.01.2023 | 01.01.2023 | 2023_001 |
 | Art. 82 al. 2 | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 82 al. 3 | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 83 | titre modifié | 14.12.2021 | 01.01.2022 | 2021_186 |

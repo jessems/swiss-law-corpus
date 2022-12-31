@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/7094/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/7720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsreglement
 
 (LandwR)
 
-vom 27.03.2007 (Fassung in Kraft getreten am 01.01.2022)
+vom 27.03.2007 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -729,7 +729,8 @@ beschliesst:
 - c) Herbizidverzicht auf offenen Ackerflächen: 200 Franken pro Hektare und Jahr;
 - d) Verzicht auf synthetische Pflanzenschutzmittel auf Rebflächen und Obstkulturen in geschlossenen Anlagen: 1'500 Franken pro Hektare und Jahr;
 - e) Anpflanzung resistenter Sorten auf Rebflächen und Obstkulturen in geschlossenen Anlagen: 6'000 Franken pro Hektare, bei der Anpflanzung;
-- f) Mindestens 3 Meter breite Grünstreifen im offenen Ackerland entlang von Strassen und Wegen oder Grünstreifen zwischen Parzellen: 2 Franken pro Laufmeter Grünstreifen und Jahr.
+- f) Mindestens 3 Meter breite Grünstreifen im offenen Ackerland entlang von Strassen und Wegen oder Grünstreifen zwischen Parzellen: 2 Franken pro Laufmeter Grünstreifen und Jahr;
+- g) gezielte automatische Anwendung von Herbiziden auf Grünflächen: 100 Franken pro Hektare und Jahr.
 
 <sup>2</sup> Flächen, für die Bundesbeiträge für biologische Landwirtschaft oder Bundesbeiträge für den Herbizidverzicht oder den Verzicht auf Fungizide mit besonderem Risikopotenzial ausgerichtet werden, sind von den Beträgen nach Absatz 1 Bst. d ausgenommen.
 
@@ -1096,6 +1097,7 @@ beschliesst:
 | 14.12.2021 | Art. 92 Abs. 3 | eingefügt | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 92a | Titel geändert | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 92b | eingefügt | 01.01.2022 | 2021_186 |
+| 10.01.2023 | Art. 82 Abs. 1, g) | eingefügt | 01.01.2023 | 2023_001 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1208,6 +1210,7 @@ beschliesst:
 | Art. 82 Abs. 1, d) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 82 Abs. 1, e) | eingefügt | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 82 Abs. 1, f) | eingefügt | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 82 Abs. 1, g) | eingefügt | 10.01.2023 | 01.01.2023 | 2023_001 |
 | Art. 82 Abs. 2 | eingefügt | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 82 Abs. 3 | eingefügt | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 83 | Titel geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
