@@ -3,243 +3,86 @@ jurisdiction: "JU"
 number: "555.1"
 title: "Loi sur les jours fériés officiels et le repos dominical"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/49099/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9269"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-555.1
+Loi sur les jours fériés officiels et le repos dominical
 
-Loi
-sur les jours fériés officiels et le repos dominical1)
-du 26 octobre 1978
+du 31 août 2022
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
-vu l'article 82, alinéa 3, de la Constitution cantonale,
+Le Parlement de la République et Canton du Jura
+
 arrête :
 
-Jours fériés
-officiels
+###### Article premier But
 
-Article premier Sont jours fériés officiels :
-a) les dimanches;
-b) les jours de grande fête qui ne tombent pas un dimanche;
-c) Nouvel-An, le 2 janvier, le lundi de Pâques, le lundi de Pentecôte, le
-1er mai et le 23 juin.
+La présente loi a pour but de fixer les jours fériés officiels et les jours fériés assimilés à un dimanche ainsi que de protéger le repos dominical.
 
-Grandes fêtes
+###### Art. 2 Terminologie
 
-Art. 2 Sont réputés grandes fêtes : Vendredi saint, Pâques, l'Ascension,
-la Pentecôte, la Fête-Dieu, l'Assomption, le Jeûne fédéral, la Toussaint et
-Noël.
+Les termes utilisés dans la présente loi pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Principe du
-repos
-dominical
+###### Art. 3 Jours fériés officiels
 
-Art. 3 1 Pendant les jours fériés officiels, il est interdit de se livrer à un
-travail ou à une occupation qui cause du bruit ou qui trouble sérieusement
-les offices religieux ou, d'une manière générale, la paix dominicale.
-2 Il est notamment interdit :
+Sont jours fériés officiels :
 
-a) de se livrer au colportage et à la vente ambulante;
-b) d'amener du bétail sur les places, routes ou chemins publics et de l'y
-exposer en vente.
-3
+- a) les dimanches;
+- b) Nouvel-An, le 2 janvier, Vendredi saint, Pâques, le lundi de Pâques, le 1er mai, l’Ascension, la Pentecôte, le lundi de Pentecôte, la Fête-Dieu, le 23 juin, le 1er août, l’Assomption, la Toussaint et Noël.
 
-Le lundi de Pâques, le lundi de Pentecôte, ainsi que le 2 janvier, le
+###### Art. 4 Jours fériés officiels assimilés au dimanche
 
-1er mai et le 23 juin, pour autant que ces trois derniers jours ne coïncident
-pas avec un dimanche, il est permis de se livrer à des travaux agricoles,
-domestiques et forestiers.
-4 L'exploitation des auberges et établissements analogues, ainsi que des
+Sont réputés jours fériés officiels assimilés au dimanche : Nouvel-An, Vendredi saint, le lundi de Pâques, le 1er mai, l’Ascension, le lundi de Pentecôte, la Fête-Dieu, le 1er août et Noël.
 
-cinémas, est soumise aux prescriptions spéciales particulières de la
-Confédération et du canton.
+###### Art. 5 Principe du repos dominical et exceptions
 
-1
+<sup>1</sup> Pendant les jours fériés officiels, il est interdit de se livrer à un travail ou à une occupation qui cause du bruit ou qui trouble sérieusement la paix dominicale, de quelque façon que ce soit.
 
-555.1
+<sup>2</sup> Sont réservés les travaux nécessaires à écarter des dangers sérieux, les travaux agricoles urgents et indispensables, les manifestations sportives et culturelles, les manifestations, événements et pratiques traditionnels.
 
-Prescriptions
-spéciales
+<sup>3</sup> Sont réservés également les activités et établissements soumis à la législation spéciale, notamment sur les activités économiques, les auberges, les spectacles et les divertissements ainsi que les jeux d’argent.
 
-Art. 4 1 Les jours de grande fête sont absolument interdits : les exercices
-de tir et de défense contre le feu, les exercices pratiqués dans l'instruction
-préparatoire, les fêtes de tir, de gymnastique, de chant et autres, les
-productions musicales publiques, ainsi que toutes les manifestations
-sportives ou bruyantes, réunions publiques et cortèges non religieux.
-2
+<sup>4</sup> Pendant les jours fériés officiels, il est interdit d’occuper du personnel, sauf si l’entreprise n’est pas soumise à la législation fédérale sur le travail, si elle appartient à une catégorie soustraite par cette législation à l’interdiction de travailler le dimanche ou si une autorisation de travailler le dimanche a été accordée en vertu de cette législation.
 
-Lors des autres jours fériés officiels, ces manifestations seront
-suspendues pendant la durée de l'office religieux du matin, si elles sont
-de nature à le troubler.
-3 L'organisation de camps, de courses et de sorties de gymnastes qui tient
+<sup>5</sup> Pendant les jours fériés officiels, le colportage, la vente ambulante, la vente de bétail sur la place publique et l’exploitation des stations de lavage de véhicules sont interdits.
 
-compte de la solennité de la grande fête est autorisée.
-Autorisations
-d'exception
+###### Art. 6 Occupation de travailleurs durant les jours fériés officiels non assimilés au dimanche
 
-Art. 5 L'autorité de police locale peut, pour des motifs pertinents,
-autoriser des dérogations à l'interdiction stipulée aux articles 3 et 4. C'est
-le cas notamment pour les carillons, le chant, la musique sérieuse et les
-manifestations traditionnelles.
+<sup>1</sup> Sous réserve des entreprises non soumises à la législation fédérale sur le travail, à celles soustraites à l’interdiction de travailler le dimanche et à celles au bénéfice d’une autorisation de travailler le dimanche en vertu de la législation précitée, toute occupation de travailleurs, dans des tâches bruyantes ou gênantes, durant les jours fériés officiels non assimilés au dimanche, est soumise à une autorisation délivrée par le Service de l’économie et de l’emploi.
 
-Jeux publics et
-jeux de quilles
+<sup>2</sup> Le travail régulier ou périodique est autorisé lorsque des raisons techniques ou économiques le rendent indispensable et que les travailleurs ont donné leur accord.
 
-Art. 6 1 Les jeux publics où l'enjeu est l'argent ou des choses en nature,
-ainsi que les jeux de quilles, sont absolument interdits les jours de grande
-fête, jusqu'à 11 heures les autres jours fériés officiels.
-2 Demeurent réservées les dispositions de la loi sur le jeu 2).
+<sup>3</sup> Le travail temporaire est autorisé en cas de besoin urgent dûment établi et lorsque les travailleurs ont donné leur accord.
 
-Prescriptions
-spéciales;
-règlements
-communaux
+###### Art. 7 Disposition pénale
 
-Art. 7 1 Les communes municipales édictent des règlements sur
-l'application du repos dominical, en s'inspirant du principe posé dans la
-présente loi et dans le cadre des articles 3 à 5. Elles peuvent en
-particulier permettre complètement ou partiellement, ou soumettre à une
-autorisation préalable, l'exercice d'activités et l'occupation de travailleurs
-durant les jours fériés officiels en ce qui concerne :
-a) les travaux domestiques indispensables, ainsi que les soins à donner
-aux animaux et aux plantes;
-b) la récolte des fourrages, céréales et autres produits du sol, qui
-risqueraient de se perdre ou diminuer de valeur;
-c) l'exécution de travaux servant à des établissements ayant un
-caractère public ou d'utilité publique, et ceux destinés aux arts, à la
-science, à l'éducation ou à l'enseignement, aux œuvres sociales, aux
-soins aux malades, y compris les soins à domicile, ou à l'hygiène
-publique;
-d) l'exercice du commerce de transports, la location de véhicules à
-moteur et autres, l'exploitation de garages et de postes distributeurs
-d'essence;
-e) la vente, dans les kiosques et les gares, de journaux, de cartes
-postales illustrées, de livres et de marchandises destinées aux
-voyageurs, la vente sur la rue de marchandises qui seront spécifiées,
-ainsi que les travaux et les ventes dans les expositions;
+<sup>1</sup> Pour autant qu’aucune autre disposition pénale ne soit applicable, sera puni d’une amende de 500 francs au plus, celui qui se livre, durant un jour férié, à une activité ou une occupation interdite par l’article 5 ou qui occupe des travailleurs sans autorisation au sens de l’article 6.
 
-2
+<sup>2</sup> En cas de récidive dans les cinq ans à compter de l’infraction, le maximum de l’amende est de 5 000 francs.
 
-555.1
-f) les travaux isolés qui sont nécessaires en vue de parer ou de remédier
-à des dérangements sérieux d'exploitation, de prévenir l'altération
-imprévue de matières ou de marchandises, ou de parer à un état de
-nécessité provoqué par des phénomènes naturels ou des accidents.
-L'autorisation de la Recette et Administration de district est requise
-lorsque des travaux d'urgence doivent être exécutés dans plusieurs
-communes. Le Département de l'Environnement et de l'Equipement
-est compétent pour autoriser des travaux le dimanche sur les routes
-cantonales.
-2
+###### Art. 8 Dispositions d’exécution
 
-Les règlements peuvent, dans les mêmes limites, contenir des
-prescriptions quant à l'ouverture, les jours fériés officiels, des magasins, y
-compris les fromageries, les magasins de fleurs, les boulangeries et les
-laiteries.
-3
+Le Gouvernement édicte les dispositions d’exécution de la présente loi par voie d’ordonnance.
 
-Les communes groupent en un même chapitre les prescriptions
-spéciales qui concernent le travail accompli durant les jours fériés officiels
-dans les entreprises servant au tourisme, et qui doivent, de ce fait,
-s'appliquer pendant la saison touristique dans les stations. Le Service des
-communes contrôle la concordance de ces prescriptions avec celles de la
-Confédération et du canton.
-4 Les règlements sont soumis à l'approbation du Service des communes.
+###### Art. 9 Abrogation du droit en vigueur
 
-Ordonnance de
-substitution
+Sont abrogés :
 
-Art. 8 Pour les communes qui n’établiront pas de règlement propre ou qui
-n'auront pas adapté leur règlement dans l'année qui suivra l'entrée en
-vigueur de la présente loi, le Gouvernement fixera lui-même, par voie
-d'ordonnance, les prescriptions nécessaires. Celles-ci resteront en
-vigueur tant que le règlement à présenter par la commune n’aura pas été
-approuvé.
+- 1. la loi du 26 octobre 1978 sur les jours fériés officiels et le repos dominical;
+- 2. le décret du 13 décembre 1979 fixant huit jours fériés officiels assimilés au dimanche.
 
-Voie de
-recours
+###### Art. 10 Référendum
 
-Art. 9 Il peut être recouru, en application des dispositions de la loi sur les
-communes3) et du Code de procédure administrative4), contre les
-décisions de l'autorité de police locale fondées sur la présente loi, le
-règlement communal ou l'ordonnance de substitution promulguée par le
-Gouvernement.
-Art. 10 1 Toute occupation de travailleurs durant les jours fériés officiels,
-dans la mesure où elle n'est pas réglée dans les dispositions qui
-précèdent, notamment tout travail dominical passager, permanent ou
-périodique, est soumis à une autorisation de l'autorité cantonale
-compétente. Un travail dominical passager peut être autorisé lorsqu'il est
-établi qu'il répond à une nécessité impérieuse et que les travailleurs ont
-donné leur accord. Le travail dominical permanent ou périodique peut
-être autorisé s'il est inévitable pour des raisons techniques ou
-économiques.
+La présente loi est soumise au référendum facultatif.
 
-3
+###### Art. 11 Entrée en vigueur
 
-555.1
+Le Gouvernement fixe l'entrée en vigueur[^1] de la présente loi.
 
-2 La demande est faite par l'employeur et sera préavisée par l'autorité de
+Delémont, le 31 août 2022
 
-police locale ou l'autorité communale compétente selon le règlement.
-Réserve de la
-législation
-fédérale
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Brigitte Favre Le secrétaire : Fabien Kohler
 
-Art. 11 La législation fédérale demeure réservée.
-
-Repos
-compensatoire
-et rétribution
-due aux
-travailleurs
-
-Art. 12 Pour le repos compensatoire et la rétribution due aux travailleurs
-font règle la législation fédérale et cantonale, ainsi que les dispositions
-des contrats-types de travail, des contrats collectifs et des contrats
-d'engagement.
-
-Peines
-
-Art. 13 1 Les contrevenants aux prescriptions de la présente loi, du
-règlement communal ou de l'ordonnance de substitution promulguée par
-le Gouvernement, comme aux décisions fondées sur ces textes, sont
-passibles d'une amende allant jusqu'à 1’000 francs.
-2 L'occupation illicite de travailleurs rend l'employeur punissable.
-
-Exécution
-
-Art. 14 Le Gouvernement est chargé de l'application de la présente loi,
-notamment de la promulgation de l'ordonnance de substitution prévue à
-l'article 8.
-
-Entrée en
-vigueur
-
-Art. 15 Le Gouvernement fixe la date de l'entrée en vigueur5) de la
-présente loi.
-Delémont, le 26 octobre 1978
-
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président :François Lachat
-Le secrétaire général : Joseph Boinay
-
-1)
-2)
-3)
-4)
-5)
-
-Loi du 6 décembre 1964 sur les jours fériés officiels et le repos dominical (RSB 555.1)
-RSJU 935.51
-RSJU 190.11
-RSJU 175.1
-1er janvier 1979
-
-4
+[^1]: 1er janvier 2023
