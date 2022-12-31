@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "941.2"
 title: "Gesetz über die Reklamen"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/941.2/versions/7222/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/941.2/versions/8012/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5681"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Reklamen
 
 (RekG)
 
-vom 06.11.1986 (Fassung in Kraft getreten am 01.01.2014)
+vom 06.11.1986 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -44,6 +44,8 @@ beschliesst:
 ###### Art. 2 Grundsatz
 
 <sup>1</sup> Unter Vorbehalt der in Artikel 3 vorgesehenen Ausnahmen bedarf es einer Bewilligung, um die von diesem Gesetz erfassten Reklamen aufzustellen, zu benützen oder zu ändern.
+
+<sup>2</sup> Wenn für die Reklame gleichzeitig ein Baubewilligungsgesuch gestellt wird, gilt die Baubewilligung als Bewilligung der Reklame.
 
 ###### Art. 3 Ausnahmen
 
@@ -198,12 +200,14 @@ BL/AGS 1986 f 325 / d 334
 | 06.10.2006 | Art. 16 | geändert | 01.01.2007 | 2006_120 |
 | 31.05.2010 | Art. 17 | geändert | 01.01.2011 | 2010_066 |
 | 12.09.2012 | Art. 11 | geändert | 01.01.2014 | 2012_084 |
+| 05.11.2021 | Art. 2 Abs. 2 | eingefügt | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
+| Art. 2 Abs. 2 | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |

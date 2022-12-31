@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "941.2"
 title: "Gesetz über die Reklamen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/941.2/versions/7222/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/941.2/versions/8012/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5681"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les réclames
 
 (LRec)
 
-du 06.11.1986 (version entrée en vigueur le 01.01.2014)
+du 06.11.1986 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -44,6 +44,8 @@ Décrète:
 ###### Art. 2 Principe
 
 <sup>1</sup> Une autorisation est nécessaire pour placer, utiliser ou pour modifier les réclames visées par la présente loi, sous réserve des exceptions prévues à l'article 3.
+
+<sup>2</sup> Lorsque la réclame fait simultanément l'objet d'une demande de permis de construire, ce dernier fait office d'autorisation de réclame.
 
 ###### Art. 3 Exceptions
 
@@ -198,12 +200,14 @@ BL/AGS 1986 f 325 / d 334
 | 06.10.2006 | Art. 16 | modifié | 01.01.2007 | 2006_120 |
 | 31.05.2010 | Art. 17 | modifié | 01.01.2011 | 2010_066 |
 | 12.09.2012 | Art. 11 | modifié | 01.01.2014 | 2012_084 |
+| 05.11.2021 | Art. 2 al. 2 | introduit | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
+| Art. 2 al. 2 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
