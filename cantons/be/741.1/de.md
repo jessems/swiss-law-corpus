@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.1"
 title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200883/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20303"
 format: "pdf"
 ---
@@ -14,19 +14,19 @@ format: "pdf"
 741.1
 
 Kantonales Energiegesetz (KEnG)
-vom 15.05.2011 (Stand 01.04.2021)
+vom 15.05.2011 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 89 Absatz 1 und 4 der Bundesverfassung (BV) 1) und
-Artikel 35 Absatz 2 und 3 der Kantonsverfassung 2), gestützt auf Artikel 19 des
-eidgenössischen Energiegesetzes vom 26. Juni 1998 (EnG)3), Artikel 30 Absatz
-1 des Bundesgesetzes vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)4) und Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)5),
-auf Antrag des Regierungsrates,
+Artikel 35 Absatz 2 und 3 der Kantonsverfassung2), gestützt auf Artikel 60 Absatz 2 des eidgenössischen Energiegesetzes vom 30. September 2016
+(EnG)3), Artikel 30 Absatz 1 des Bundesgesetzes vom 23. März 2007 über die
+Stromversorgung (Stromversorgungsgesetz, StromVG)4) und Artikel 36 des
+Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)5),
+auf Antrag des Regierungsrates, *
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Dieses Gesetz regelt
 a
@@ -43,8 +43,7 @@ die Förderungsmassnahmen.
 2
 Die Treibstoffversorgung sowie der Energieverbrauch von Fahrzeugen und
 Geräten bilden nicht Gegenstand dieses Gesetzes.
-Art. 2
-Ziele
+Art. 2 Ziele
 1
 Das Gesetz strebt im Dienste der Nachhaltigen Entwicklung eine wirtschaftliche, sichere, ausreichende, umwelt- und klimaschonende Energieversorgung
 und -nutzung an.
@@ -88,10 +87,9 @@ a
 b
 
 den gesamtkantonalen Wärmebedarf in Gebäuden bis 2035 um mindestens 20 Prozent zu senken,
-den gesamtkantonalen Wärme- und Strombedarf möglichst mit CO 2-neutralen, erneuerbaren Energien zu decken.
+den gesamtkantonalen Wärme- und Strombedarf möglichst mit CO2-neutralen, erneuerbaren Energien zu decken.
 
-Art. 3
-Geltungsbereich
+Art. 3 Geltungsbereich
 1
 Das Gesetz gilt für die Energieversorgung auf dem Kantonsgebiet, unabhängig davon, ob die Energie innerhalb oder ausserhalb des Kantons genutzt wird.
 Es gilt zudem für die Energienutzung in Gebäuden und Anlagen auf dem
@@ -99,9 +97,7 @@ Kantonsgebiet.
 2
 
 Kanton und Gemeinden berücksichtigen bei ihrer Gesetzgebungs-, Regierungs- und Verwaltungstätigkeit die Ziele dieses Gesetzes.
-Art. 4
-
-Begriffe
+Art. 4 Begriffe
 1. Allgemein
 1
 Die Energieversorgung umfasst Gewinnung, Umwandlung, Lagerung, Bereitstellung, Transport, Übertragung und Verteilung von Energieträgern und Energie für Gebäude und Anlagen.
@@ -128,9 +124,8 @@ von mehr als 5 Gigawattstunden oder einem Elektrizitätsverbrauch von mehr
 als 0,5 Gigawattstunden pro Verbrauchsstätte und pro Jahr.
 6
 
-Als Gemeinden gelten die Einwohnergemeinden und die gemischten Gemeinden im Sinne des Gemeindegesetzes vom 16. März 1998 (GG)1).
-Art. 5
-2. Stromversorgung
+Als Gemeinden gelten die Einwohnergemeinden und die gemischten Gemeinden im Sinne des Gemeindegesetzes vom 16. März 1998 (GG)6).
+Art. 5 2. Stromversorgung
 1
 Als Netzbetreiber gelten die Energieversorgungsunternehmen, die ein Elektrizitätsverteilnetz betreiben.
 2
@@ -144,8 +139,7 @@ den Antrieb von Pumpen in Pumpspeicherkraftwerken.
 
 2 Energieplanung
 2.1 Kantonale Energieplanung
-Art. 6
-Grundlagen
+Art. 6 Grundlagen
 1
 Die Wirtschafts-, Energie- und Umweltdirektion beschafft die Grundlagen für
 die Beurteilung des künftigen Bedarfs und Angebots an Energie im Kanton und
@@ -158,7 +152,7 @@ Sie ist berechtigt, dazu von den öffentlichen Verwaltungen, den im Kanton täti
 Sie und die von ihr beigezogenen Personen wahren dabei die öffentlichen
 und privaten Geheimhaltungsinteressen. *
 
-1)
+6)
 
 BSG 170.11
 
@@ -166,8 +160,7 @@ BSG 170.11
 
 4
 
-Art. 7
-Energiestrategie des Regierungsrates
+Art. 7 Energiestrategie des Regierungsrates
 1
 Der Regierungsrat legt die Ziele der kantonalen Energiepolitik in der Energiestrategie fest und zeigt auf, wie und in welchem Zeitraum sie verwirklicht werden sollen. Er berücksichtigt dabei die energiepolitischen Vorgaben des Bundes und die Grundsätze der Nachhaltigen Entwicklung.
 2
@@ -178,8 +171,7 @@ und nimmt die nötigen Anpassungen vor.
 
 Er unterbreitet die Energiestrategie dem Grossen Rat zur Kenntnisnahme.
 
-Art. 8
-Umsetzung der Energiestrategie
+Art. 8 Umsetzung der Energiestrategie
 1
 Der Regierungsrat erarbeitet periodisch Massnahmenpläne zur Umsetzung
 der Energiestrategie.
@@ -187,8 +179,7 @@ der Energiestrategie.
 
 Die Wirtschafts-, Energie- und Umweltdirektion kann zur Umsetzung der
 Energiestrategie Leistungsverträge mit Gemeinden, Planungsregionen, Regionalkonferenzen, Energieversorgungsunternehmen oder Privaten abschliessen. *
-Art. 9
-Kantonaler Richtplan
+Art. 9 Kantonaler Richtplan
 1
 Der Regierungsrat bezeichnet im kantonalen Richtplan die für die kantonale
 Energieversorgung wichtigen und koordinationsbedürftigen Standorte der bestehenden und der künftig notwendigen Infrastrukturanlagen zur Energieversorgung und -nutzung.
@@ -197,9 +188,7 @@ Energieversorgung wichtigen und koordinationsbedürftigen Standorte der bestehen
 Er berücksichtigt dabei die Energieplanungen des Bundes und der Nachbarkantone.
 
 2.2 Kommunale und regionale Energieplanung
-Art. 10
-
-Kommunale und regionale Richtpläne Energie
+Art. 10 Kommunale und regionale Richtpläne Energie
 1. Kommunaler Richtplan Energie
 1
 Der kommunale Richtplan Energie stimmt die angestrebte räumliche Entwicklung und die Energieversorgung aufeinander ab und zeigt auf, in welcher zeitlichen Folge und mit welchen Mitteln die Ziele erreicht werden sollen.
@@ -216,13 +205,11 @@ Gemeinden, die einen kommunalen Richtplan Energie zu erlassen haben. Den
 3
 
 Benachbarte Gemeinden stimmen ihre kommunalen Richtpläne Energie aufeinander ab.
-Art. 11
-2. Regionaler Richtplan Energie
+Art. 11 2. Regionaler Richtplan Energie
 1
 Die Planungsregion beziehungsweise die Regionalkonferenz kann die erforderliche gemeindeübergreifende Abstimmung durch Erlass eines regionalen
 Richtplans Energie vornehmen.
-Art. 12
-3. Form und Verfahren
+Art. 12 3. Form und Verfahren
 1
 Der Regierungsrat legt die Form und die minimalen Inhalte des kommunalen
 und des regionalen Richtplans Energie durch Verordnung fest.
@@ -230,43 +217,51 @@ und des regionalen Richtplans Energie durch Verordnung fest.
 
 Das Verfahren zum Erlass des kommunalen und des regionalen Richtplans
 Energie richtet sich nach der Baugesetzgebung.
-Art. 13
-
-Kommunale Nutzungspläne
+Art. 13 Kommunale Nutzungspläne
 1. Vorschriften zur Energienutzung
 1
-Die Gemeinden können für das ganze Gemeindegebiet oder für Teile davon in
-der baurechtlichen Grundordnung oder in Überbauungsordnungen die Verpflichtung einführen,
-a
-
-bei Gebäuden, die neu erstellt oder so umgebaut oder umgenutzt werden,
-dass die Energienutzung beeinflusst wird, einen bestimmten erneuerbaren Energieträger einzusetzen oder das Gebäude an ein Fernwärmeoder Fernkälteverteilnetz anzuschliessen,
-b
-bei Gebäuden, die neu erstellt oder erweitert werden, den Höchstanteil
-nicht erneuerbarer Energien am zulässigen Wärmebedarf weiter zu begrenzen.
+Die Gemeinden können für das ganze Gemeindegebiet oder für Teile davon
+in der baurechtlichen Grundordnung oder in Überbauungsordnungen die Verpflichtung einführen, *
+a * bei Gebäuden, die neu erstellt werden oder deren Heizungen oder zentrale Anlagen zur Warmwasseraufbereitung zu wesentlichen Teilen ersetzt
+werden, einen bestimmten, erneuerbaren Energieträger einzusetzen oder
+das Gebäude an ein Fernwärme- oder Fernkälteverteilnetz anzuschliessen,
+b * bei Gebäuden, die neu erstellt oder erweitert werden, die gewichtete Gesamtenergieeffizienz weiter zu begrenzen.
 2
-Wo die Gemeinde eine Anschlusspflicht an ein Fernwärme- oder Fernkältenetz vorsieht, ist das zuständige Energieversorgungsunternehmen nach Massgabe der verfügbaren Energiemenge verpflichtet, den Haushalten und Betrieben des Gebiets die benötigte Fernwärme oder Fernkälte zu liefern.
-Art. 14
-2. Nutzungsbonus
+Wo die Gemeinde eine Anschlusspflicht an ein Fernwärme- oder Fernkälteverteilnetz vorsieht, ist das zuständige Energieversorgungsunternehmen nach
+Massgabe der verfügbaren Energiemenge verpflichtet, den Haushalten und
+Betrieben des Gebiets die benötigte Fernwärme oder Fernkälte zu liefern. *
+3
+
+Die Gemeinden können für Gesamtüberbauungen eine gemeinsame gewichtete Gesamtenergieeffizienz vorschreiben. *
+4
+
+Sie bestimmen die gewichtete Gesamtenergieeffizienz so, dass im Ergebnis
+die Anforderungen von Artikel 42 eingehalten werden. *
+5
+
+Der Kanton stellt den Gemeinden für die Vorschriften gemäss Absatz 1 und 3
+Musterregelungen zur Verfügung. *
+
+741.1
+
+6
+
+6
+
+Der Regierungsrat kann für die weitere Begrenzung der Gesamtenergieeffizienz gemäss Artikel 13 Absatz 1 Buchstabe b eine Bandbreite vorsehen. *
+Art. 14 2. Nutzungsbonus
 1
 Die Gemeinden können in der baurechtlichen Grundordnung oder in Überbauungsordnungen einen Nutzungsbonus vorsehen, indem das vorgegebene
 Mass der baulichen Nutzung um bis zu zehn Prozent erhöht wird, wenn
 a
 
 Gebäude gegenüber dem Minimalstandard der Energienutzung wesentlich erhöhte Anforderungen erfüllen und
-
-741.1
-
-6
-
 b
-
 die Massstäblichkeit der Bebauung und die Qualität der Aussenräume dadurch nicht beeinträchtigt werden.
 2
 Der Nutzungsbonus nach Absatz 1 ist nicht auf ein anderes Grundstück übertragbar und gilt, wenn mehrere Gebäude auf dem gleichen Grundstück erstellt
 werden, nur für die Gebäude, die die Anforderungen von Absatz 1 erfüllen.
-Art. 15
-3. Vorschriften zu gemeinsamen Heiz- und Heizkraftwerken
+Art. 15 3. Vorschriften zu gemeinsamen Heizwerken und Heizkraftwerken *
 1
 Die Gemeinden können in der baurechtlichen Grundordnung oder in Überbauungsordnungen für Gesamtüberbauungen und Neubaugebiete vorschreiben, dass ein gemeinsames Heizwerk oder Heizkraftwerk erstellt wird.
 2
@@ -278,46 +273,40 @@ Planung, Erstellung oder den Betrieb der Anlagen vertraglich an Dritte.
 Können sich die Grundeigentümerinnen und Grundeigentümer über die
 Kostentragung nicht einigen, verfügt die Gemeinde die Kostenteilung nach
 Massgabe des Interesses der Beteiligten.
-Art. 16
-4. Vorbehalt der Nutzung eigener erneuerbarer Energien
+Art. 16 4. Ausnahme von der Anschlusspflicht und Vorbehalt der Nutzung
+eigener erneuerbarer Energien *
 1
-Wer höchstens 25 Prozent des zulässigen Wärmebedarfs für Heizung und
-Warmwasser mit nicht erneuerbaren Energien deckt, kann nicht zum Anschluss
-an ein Fernwärmeverteilnetz oder an ein gemeinsames Heiz- oder Heizkraftwerk verpflichtet werden.
+Keine Anschlusspflicht nach Artikel 13 und 15 besteht für Gebäude, die bei
+der gewichteten Gesamtenergieeffizienz in der höchsten Klasse sind. *
 2
 
 Die Gemeinden dürfen den Grundeigentümerinnen und Grundeigentümern,
-die zum Anschluss an ein Fernwärmeverteilnetz oder an ein gemeinsames
-Heiz- oder Heizkraftwerk verpflichtet sind, die Nutzung eigener erneuerbarer
-Energien nicht untersagen.
-Art. 17
-5. Baurechtliche Gestaltungsvorschriften
-1
-Die Gemeinden achten beim Erlass von baurechtlichen Gestaltungsvorschriften darauf, dass diese die effiziente Energienutzung im Gebäude und die aktive oder passive Nutzung der Sonnenenergie nicht unnötig behindern.
-
-3 Leitungsgebundene Energie
-3.1 Allgemeines
-Art. 18
-Planungsgrundsätze
-1
-Planung, Bau, Unterhalt und Finanzierung des Energieverteilnetzes sind Sache der zuständigen Energieversorgungsunternehmen.
+die zum Anschluss an ein Fernwärmeverteilnetz oder an ein gemeinsames Heizwerk oder Heizkraftwerk verpflichtet sind, die Nutzung eigener erneuerbarer Energien nicht untersagen. *
 
 7
 
 741.1
 
+Art. 17 5. Baurechtliche Gestaltungsvorschriften
+1
+Die Gemeinden achten beim Erlass von baurechtlichen Gestaltungsvorschriften darauf, dass diese die effiziente Energienutzung im Gebäude und die aktive oder passive Nutzung der Sonnenenergie nicht unnötig behindern.
+
+3 Leitungsgebundene Energie
+3.1 Allgemeines
+Art. 18 Planungsgrundsätze
+1
+Planung, Bau, Unterhalt und Finanzierung des Energieverteilnetzes sind Sache der zuständigen Energieversorgungsunternehmen.
 2
 
 Diese berücksichtigen bei der Planung die Planungsgrundsätze des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz,
-RPG)1). Insbesondere stimmen sie die Planung auf die Raum- und die
+RPG)7). Insbesondere stimmen sie die Planung auf die Raum- und die
 Erschliessungsplanung der Gemeinden ab, nehmen Rücksicht auf die Landschaft, das Ortsbild und, soweit möglich, auch auf die bestehende Grundstücksparzellierung. *
 3
 
 Soweit möglich und verhältnismässig, sind neue Leitungen in den Boden zu
 verlegen. Bei Leitungen, die in Strassen verlegt werden sollen oder bereits in
 solchen verlegt sind, stimmen die Energieversorgungsunternehmen ihre Arbeiten an den Leitungen mit den von den Strasseneigentümerinnen und -eigentümern vorgesehenen Arbeiten an den Strassen ab.
-Art. 19
-Bewilligung der Leitungen
+Art. 19 Bewilligung der Leitungen
 1
 Das Bewilligungsverfahren für Stark- und Schwachstromleitungen sowie für
 Gasleitungen, die der Plangenehmigungspflicht nach Bundesrecht unterliegen,
@@ -325,20 +314,26 @@ richtet sich nach den Vorschriften des Bundesrechts.
 2
 
 Die Bewilligungspflicht und das Bewilligungsverfahren für die übrigen Leitungen richten sich nach der Bau- und der Strassengesetzgebung.
-Art. 20
-
-Öffentlich-rechtliche Sicherung der Durchleitungsrechte
+Art. 20 Öffentlich-rechtliche Sicherung der Durchleitungsrechte
 1. Anwendbares Recht
 1
 Die Sicherung der Durchleitungsrechte für Stark- und Schwachstromleitungen
 sowie für Gasleitungen, die der Plangenehmigungspflicht nach Bundesrecht
 unterliegen, erfolgt nach den Vorschriften des Bundesrechts.
+
+7)
+
+SR 700
+
+741.1
+
+8
+
 2
 
 Falls für das übrige Energieverteilnetz eine privatrechtliche Sicherung der
 Durchleitungsrechte nicht möglich ist, können diese mit einer Überbauungsordnung öffentlich-rechtlich gesichert werden.
-Art. 21
-2. Zuständigkeit und Verfahren
+Art. 21 2. Zuständigkeit und Verfahren
 1
 Ist die Erschliessung mit Energie nicht bereits durch eine Überbauungsordnung der Gemeinde geregelt und ist die Gemeinde nicht bereit, dafür eine
 Überbauungsordnung auszuarbeiten, kann das Energieversorgungsunternehmen die Überbauungsordnung erarbeiten.
@@ -346,19 +341,11 @@ Ist die Erschliessung mit Energie nicht bereits durch eine Überbauungsordnung d
 
 Die Gemeinde ist für den Beschluss der Überbauungsordnung zuständig, die
 zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion für deren Genehmigung. *
-1)
-
-SR 700
-
-741.1
 3
-
-8
 
 Im Übrigen richtet sich das Verfahren nach der Baugesetzgebung.
 
-Art. 22
-3. Kantonale Überbauungsordnung
+Art. 22 3. Kantonale Überbauungsordnung
 1
 Lehnt die Gemeinde den Beschluss der Überbauungsordnung ab oder können sich mehrere betroffene Gemeinden nicht einigen, erlässt die Wirtschafts-,
 Energie- und Umweltdirektion eine kantonale Überbauungsordnung, sofern
@@ -368,8 +355,7 @@ oder gefährdeter regionaler Interessen erforderlich ist. *
 
 Im Übrigen richtet sich das Verfahren nach der Baugesetzgebung.
 
-Art. 23
-4. Wirkung
+Art. 23 4. Wirkung
 1
 Mit der Genehmigung der Überbauungsordnung ist das Energieverteilnetz in
 seinem Bestand geschützt.
@@ -381,33 +367,26 @@ Anlagen erstellt oder Vorkehren getroffen werden, die den Bau und den Unterhalt 
 
 Die genehmigte Linienführung der Leitungen kann im Grundbuch angemerkt
 werden.
-Art. 24
-5. Entschädigung
-1
-Die Geltendmachung und Durchsetzung allfälliger Entschädigungsansprüche
-der Grundeigentümerinnen und Grundeigentümer richten sich nach den Vorschriften des Enteignungsgesetzes vom 3. Oktober 1965 1) und nach der Baugesetzgebung.
-Art. 25
-Gemeindeverträge
-1
-Die Gemeinden können mit den Energieversorgungsunternehmen Abgaben
-und Leistungen für die Inanspruchnahme des öffentlichen Grundes und für weitere Inkonvenienzen vertraglich vereinbaren.
-
-3.2 Versorgung mit Elektrizität
-Art. 26
-Anwendbares Recht
-1
-Für Elektrizitätsverteilnetze, die mit 50 Hertz Wechselstrom betrieben werden,
-gilt das StromVG. Ergänzend sind die Vorschriften dieses Abschnitts zu beachten.
-1)
-
-BSG 711.0
 
 9
 
 741.1
 
-Art. 27
-Bezeichnung und Zuteilung von neuen Netzgebieten
+Art. 24 5. Entschädigung
+1
+Die Geltendmachung und Durchsetzung allfälliger Entschädigungsansprüche
+der Grundeigentümerinnen und Grundeigentümer richten sich nach den Vorschriften des Enteignungsgesetzes vom 3. Oktober 19658) und nach der Baugesetzgebung.
+Art. 25 Gemeindeverträge
+1
+Die Gemeinden können mit den Energieversorgungsunternehmen Abgaben
+und Leistungen für die Inanspruchnahme des öffentlichen Grundes und für weitere Inkonvenienzen vertraglich vereinbaren.
+
+3.2 Versorgung mit Elektrizität
+Art. 26 Anwendbares Recht
+1
+Für Elektrizitätsverteilnetze, die mit 50 Hertz Wechselstrom betrieben werden,
+gilt das StromVG. Ergänzend sind die Vorschriften dieses Abschnitts zu beachten.
+Art. 27 Bezeichnung und Zuteilung von neuen Netzgebieten
 1
 Für Gebiete, die noch nicht mit Elektrizität erschlossen sind, werden die Netzgebiete dann bezeichnet, wenn ein Bedarf entsteht. Es sind dabei insbesondere die Kriterien der Versorgungssicherheit und der Wirtschaftlichkeit der
 Erschliessung und des Netzbetriebs sowie die Raum-, Erschliessungs- und
@@ -420,45 +399,19 @@ Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion bezeichnet
 Sie teilt durch Verfügung ein neues Netzgebiet dem Netzbetreiber zu, der die
 Versorgungssicherheit und die Wirtschaftlichkeit der Erschliessung und des
 Netzbetriebs am besten gewährleisten kann.
-Art. 28
-Leistungsaufträge nach Artikel 5 Absatz 1 StromVG
+Art. 28 Leistungsaufträge nach Artikel 5 Absatz 1 StromVG
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann
 den Netzbetreibern Leistungsaufträge erteilen *
 a
-b*
-
 zur Stärkung der Grundversorgung,
-zur Sicherstellung der Versorgungssicherheit im Netzgebiet, insbesondere
+b * zur Sicherstellung der Versorgungssicherheit im Netzgebiet, insbesondere
 für die Bewältigung ausserordentlicher Lagen, oder
 c
 zur Steigerung der Energieeffizienz.
-2
-Bei der Erteilung von Leistungsaufträgen sind Wettbewerbsverzerrungen zwischen den Netzbetreibern zu vermeiden.
-Art. 29
-Änderung der Verhältnisse
-1
-Ändern sich die Verhältnisse, passt die zuständige Stelle der Wirtschafts-,
-Energie- und Umweltdirektion die Netzgebiete, die Zuteilungsverfügung und die
-Leistungsaufträge an. *
-Art. 30
-Anschlusspflicht im Netzgebiet
-1
-Die Netzbetreiber sind verpflichtet, in ihrem Netzgebiet an das Elektrizitätsverteilnetz anzuschliessen:
-a
-b
-c
-d
-e
+8)
 
-alle Endverbraucherinnen und Endverbraucher innerhalb der Bauzone,
-alle ganzjährig bewohnten Liegenschaften und Siedlungen ausserhalb der
-Bauzone,
-alle zonenkonformen und standortgebundenen Gebäude und Anlagen
-ausserhalb der Bauzone,
-alle Anlagen ausserhalb der Bauzone, die aus Sicherheitsgründen einen
-Elektrizitätsanschluss benötigen, und
-alle Elektrizitätserzeugerinnen und Elektrizitätserzeuger.
+BSG 711.0
 
 741.1
 
@@ -466,12 +419,35 @@ alle Elektrizitätserzeugerinnen und Elektrizitätserzeuger.
 
 2
 
+Bei der Erteilung von Leistungsaufträgen sind Wettbewerbsverzerrungen zwischen den Netzbetreibern zu vermeiden.
+Art. 29 Änderung der Verhältnisse
+1
+Ändern sich die Verhältnisse, passt die zuständige Stelle der Wirtschafts-,
+Energie- und Umweltdirektion die Netzgebiete, die Zuteilungsverfügung und die
+Leistungsaufträge an. *
+Art. 30 Anschlusspflicht im Netzgebiet
+1
+Die Netzbetreiber sind verpflichtet, in ihrem Netzgebiet an das Elektrizitätsverteilnetz anzuschliessen:
+a
+b
+
+alle Endverbraucherinnen und Endverbraucher innerhalb der Bauzone,
+alle ganzjährig bewohnten Liegenschaften und Siedlungen ausserhalb der
+Bauzone,
+c
+alle zonenkonformen und standortgebundenen Gebäude und Anlagen
+ausserhalb der Bauzone,
+d
+alle Anlagen ausserhalb der Bauzone, die aus Sicherheitsgründen einen
+Elektrizitätsanschluss benötigen, und
+e
+alle Elektrizitätserzeugerinnen und Elektrizitätserzeuger.
+2
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann auf
 Gesuch hin einen Netzbetreiber dazu verpflichten, Endverbraucherinnen und
 Endverbraucher ausserhalb der Bauzone, die nicht nach Absatz 1 angeschlossen werden müssen, an das Elektrizitätsnetz anzuschliessen, wenn deren
 Selbstversorgung technisch nicht möglich oder wirtschaftlich nicht tragbar ist. *
-Art. 31
-Anschlusspflicht ausserhalb des Netzgebietes
+Art. 31 Anschlusspflicht ausserhalb des Netzgebietes
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann auf
 Gesuch hin einen Netzbetreiber dazu verpflichten, Endverbraucherinnen und
@@ -480,42 +456,37 @@ einem andern Netzgebiet an sein Netz anzuschliessen, wenn besondere Verhältniss
 2
 
 Die Anschlusspflicht des Netzbetreibers des andern Netzgebiets fällt in diesem Umfang dahin.
-Art. 32
-Anschlusskosten
+Art. 32 Anschlusskosten
 1
 Die Kosten für den Anschluss an das Elektrizitätsverteilnetz sind grundsätzlich von der Endverbraucherin oder vom Endverbraucher zu tragen.
+
+11
+
+741.1
+
 2
 
 Für die Anschlusskosten der Elektrizitätserzeugerinnen oder Elektrizitätserzeuger gilt die Regelung der Energiegesetzgebung des Bundes.
-Art. 33
-
-Massnahmen zur Angleichung unverhältnismässiger Unterschiede
-in den Netznutzungstarifen
+Art. 33 Massnahmen zur Angleichung unverhältnismässiger Unterschiede in
+den Netznutzungstarifen
 1
 Der Regierungsrat trifft die nötigen Massnahmen zur Angleichung unverhältnismässiger Unterschiede in den Netznutzungstarifen im Sinne von Artikel 14
 Absatz 4 erster Satz StromVG. Er hört vorgängig die betroffenen Kreise an.
 
 4 Energienutzung
 4.1 Allgemeines
-Art. 34
-Grundsätze
+Art. 34 Grundsätze
 1
 Die Energie ist sparsam und effizient zu nutzen.
 2
-3
 
 Soweit möglich sind erneuerbare Energien und Abwärme zu nutzen.
 
+3
+
 Gebäude und Anlagen sind so zu erstellen, zu betreiben und zu unterhalten,
 dass möglichst geringe Energieverluste eintreten.
-
-11
-
-741.1
-
-Art. 35
-
-Festlegung der detaillierten Minimalanforderungen an die Energienutzung
+Art. 35 Festlegung der detaillierten Minimalanforderungen an die Energienutzung
 1
 Der Regierungsrat legt im Rahmen der nachfolgenden Bestimmungen durch
 Verordnung die detaillierten Minimalanforderungen an die Energienutzung für
@@ -524,25 +495,31 @@ neue und für bestehende Gebäude und Anlagen fest.
 
 Er beachtet dabei den Grundsatz, dass die Massnahmen zur sparsamen und
 effizienten Energienutzung wirtschaftlich tragbar und betrieblich möglich sein
-sollen. Die Massnahmen müssen in einem angemessenen Verhältnis zu der erzielbaren Einsparung stehen. Zudem berücksichtigt er den Stand der Technik
+sollen. Die Massnahmen müssen in einem angemessenen Verhältnis zu der
+erzielbaren Einsparung stehen. Zudem berücksichtigt er den Stand der Technik
 und stimmt seine Festlegungen mit den andern Kantonen ab.
 3
 
 Er kann für Vorhaben, die für die Energienutzung von geringer Bedeutung
 sind, Erleichterungen oder die Befreiung von der Einhaltung der Minimalanforderungen vorsehen.
-Art. 36
-Ausnahmen
+Art. 36 Ausnahmen *
 1
 Ausnahmen von den Vorschriften über die Energienutzung können gewährt
 werden, wenn die Ausnahmevoraussetzungen des Baugesetzes vom 9. Juni
-1985 (BauG)1) erfüllt sind.
+1985 (BauG)9) erfüllt sind.
+9)
+
+BSG 721.0
+
+741.1
 2
+
+12
 
 Artikel 38 bleibt vorbehalten.
 
 4.2 Anpassungspflicht
-Art. 37
-Anpassungspflicht für bestehende Gebäude und Anlagen
+Art. 37 Anpassungspflicht für bestehende Gebäude und Anlagen
 1
 Soweit nachfolgend nichts anderes bestimmt wird, sind Gebäude oder Teile
 davon, die den Minimalanforderungen für bestehende Gebäude beziehungsweise Gebäudeteile nicht entsprechen, spätestens dann an diese anzupassen,
@@ -550,30 +527,19 @@ wenn sie so umgebaut oder umgenutzt werden, dass die Energienutzung beeinflusst 
 2
 
 Soweit nachfolgend nichts anderes bestimmt wird, sind haustechnische Anlagen dann anzupassen, wenn sie erneuert, umgebaut oder geändert werden.
-Art. 38
-Ausnahmen für Baudenkmäler
+Art. 38 Ausnahmen für Baudenkmäler
 1
 Aus Gründen des Denkmalschutzes können für Baudenkmäler Ausnahmen
 von der Anpassungspflicht gemäss Artikel 37 gewährt werden, soweit dies der
 Schutzzweck erfordert und das öffentliche Interesse am Schutz des betreffenden Gebäudes das öffentliche Interesse an dessen Anpassung überwiegt.
-1)
-
-BSG 721.0
-
-741.1
-
-12
 
 4.3 Minimalanforderungen
-Art. 39
-Anforderungen an die Gebäudehülle
+Art. 39 Anforderungen an die Gebäudehülle
 1
 Bei Gebäuden, die beheizt, belüftet, gekühlt oder befeuchtet werden, ist die
 Gebäudehülle so auszugestalten, dass möglichst geringe Energieverluste auftreten.
-Art. 40
-
-Anforderungen an haustechnische Anlagen
-1. Heizung, Warmwasser
+Art. 40 Anforderungen an gebäudetechnische Anlagen
+1. Heizung, Warmwasser *
 1
 Heizungen und Anlagen zur Warmwasseraufbereitung sind so auszulegen, zu
 betreiben und zu unterhalten, dass Energieverbrauch und Umweltbelastung
@@ -581,52 +547,71 @@ möglichst gering bleiben.
 2
 
 a
-b
 
 Nicht gestattet sind
+
 die Installation neuer ortsfester elektrischer Widerstandsheizungen zur
 Gebäudebeheizung,
+b
 der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch ortsfeste elektrische Widerstandsheizungen.
-
-Art. 41
-2. Lüftungs-, Kühl- und Klimaanlagen
-1
-Für Lüftungs-, Kühl- und Klimaanlagen sind soweit möglich erneuerbare Energien oder Abwärme einzusetzen.
-2
-
-Der Regierungsrat kann für Lüftungs-, Kühl- und Klimaanlagen den zulässigen Energiebedarf festlegen.
-Art. 42
-Wärmebedarf, Höchstanteil nicht erneuerbarer Energie
-1
-Der Regierungsrat kann für neue Gebäude und für Erweiterungen von bestehenden Gebäuden den zulässigen Wärmebedarf für Heizung und Warmwasser
-festlegen.
-2
-
-Bei neuen Gebäuden und bei der Erweiterung von Gebäuden dürfen höchstens 80 Prozent des zulässigen Wärmebedarfs mit nicht erneuerbarer Energie
-gedeckt werden.
 3
-
-Der Regierungsrat kann diesen Höchstanteil in Abstimmung mit den andern
-Kantonen senken.
-Art. 43
-Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-1
-Neue Gebäude und Gebäudegruppen mit zentraler Wärmeversorgung für fünf
-oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+In Wohnbauten sind zentrale Wassererwärmer nicht gestattet, die ausschliesslich direkt elektrisch beheizt werden. *
 
 13
 
 741.1
 
+Art. 40a *
+1a. Ersatz von Wärmeerzeugern
+1
+Der Ersatz eines Wärmeerzeugers zur Gebäudebeheizung ist meldepflichtig.
+2
+
+Wird bei einem Gebäude, das älter als 20 Jahre ist, der Wärmeerzeuger ersetzt, sind die Anforderungen erfüllt, wenn
+a
+b
+
+eine Standardlösung fachgerecht umgesetzt wird oder
+die gewichtete Gesamtenergieeffizienz des Gebäudes den kantonalen
+Anforderungen entspricht.
+3
+Der Regierungsrat legt die betroffenen Gebäudekategorien, die Standardlösungen und die Anforderungen an die gewichtete Gesamtenergieeffizienz sowie die Berücksichtigung von erneuerbarem Gas durch Verordnung fest.
+Art. 41 2. Lüftungs-, Kühl- und Klimaanlagen
+1
+Für Lüftungs-, Kühl- und Klimaanlagen sind soweit möglich erneuerbare Energien oder Abwärme einzusetzen.
+2
+
+Der Regierungsrat kann für Lüftungs-, Kühl- und Klimaanlagen den zulässigen Energiebedarf festlegen.
+Art. 42 Gewichtete Gesamtenergieeffizienz *
+1
+Neue Gebäude und Erweiterungen von Gebäuden müssen so gebaut und
+ausgerüstet werden, dass die gewichtete Gesamtenergieeffizienz für Heizung,
+Warmwasser, Lüftung, Klimatisierung, Beleuchtung und Geräte abzüglich
+Eigenenergieproduktion möglichst nahe bei Null ist. *
+2
+
+Der Regierungsrat legt in Abstimmung mit den anderen Kantonen die Grenzwerte der gewichteten Gesamtenergieeffizienz für Heizung, Warmwasser, Lüftung, Klimatisierung, Beleuchtung und Geräte abzüglich Eigenenergieproduktion durch Verordnung fest. *
+3
+
+…*
+
+Art. 43 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+1
+Neue Gebäude und Gebäudegruppen mit zentraler Wärmeversorgung für fünf
+oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 2
 
 Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr
 Nutzeinheiten sind bei der Gesamterneuerung des Heizungs- oder des Warmwassersystems entsprechend auszurüsten.
+
+741.1
+
+14
+
 3
 
 Wo die nötigen Geräte zur Erfassung des individuellen Wärmeverbrauchs installiert sind, müssen die Kosten für Heizung und Warmwasser zum überwiegenden Teil unter Berücksichtigung des ermittelten Wärmeverbrauchs der einzelnen Bezüger und Bezügerinnen verteilt werden.
-Art. 44
-Wärmekraftkopplung und Abwärmenutzung
+Art. 44 Wärmekraftkopplung und Abwärmenutzung
 1
 Neue Wärmeerzeugungsanlagen, die mit fossilen Energien betrieben werden,
 sind grundsätzlich als Wärmekraftkopplungsanlagen auszugestalten. Der Regierungsrat legt fest, bis zu welcher Wärmeleistung die Wärmeerzeugungsanlagen von dieser Bestimmung ausgenommen sind.
@@ -634,9 +619,7 @@ sind grundsätzlich als Wärmekraftkopplungsanlagen auszugestalten. Der Regierun
 
 Anlagen, in denen nutzbare Abwärme erzeugt wird, sind mit Einrichtungen zu
 deren Nutzung, insbesondere zur Wärmerückgewinnung, auszustatten.
-Art. 45
-
-Wärmenutzung bei Elektrizitätserzeugungsanlagen
+Art. 45 Wärmenutzung bei Elektrizitätserzeugungsanlagen
 1. Mit fossilen Brennstoffen betriebene Anlagen
 1
 Der Neubau und die Änderung von Elektrizitätserzeugungsanlagen, die mit
@@ -648,8 +631,7 @@ Ausgenommen sind Anlagen, die keine Verbindung zum allgemeinen Elektrizitätsver
 
 Im Übrigen gelten die Vorschriften des EnG.
 
-Art. 46
-2. Mit erneuerbaren gasförmigen Brennstoffen betriebene Anlagen
+Art. 46 2. Mit erneuerbaren gasförmigen Brennstoffen betriebene Anlagen
 1
 Der Neubau von Elektrizitätserzeugungsanlagen, die mit erneuerbaren gasförmigen Brennstoffen betrieben werden, ist nur zulässig, wenn die im Betrieb
 entstehende Wärme fachgerecht und weitgehend genutzt wird.
@@ -658,21 +640,18 @@ entstehende Wärme fachgerecht und weitgehend genutzt wird.
 Diese Anforderung gilt nicht, wenn überwiegend landwirtschaftliches Grüngut
 verwertet wird, keine Verbindung zum allgemeinen Gasverteilnetz besteht und
 diese auch nicht mit verhältnismässigem Aufwand hergestellt werden kann.
-
-741.1
-
-14
-
-Art. 47
-
-3. Mit erneuerbaren festen oder flüssigen Brennstoffen betriebene
+Art. 47 3. Mit erneuerbaren festen oder flüssigen Brennstoffen betriebene
 Anlagen
 1
 Der Neubau von Elektrizitätserzeugungsanlagen, die mit erneuerbaren festen
 oder flüssigen Brennstoffen betrieben werden, ist nur zulässig, wenn die im
 Betrieb entstehende Wärme fachgerecht und weitgehend genutzt wird.
-Art. 48
-Heizungen im Freien
+
+15
+
+741.1
+
+Art. 48 Heizungen im Freien
 1
 Heizungen im Freien sind ausschliesslich mit erneuerbaren Energien oder
 nicht anders nutzbarer Abwärme zu betreiben.
@@ -689,8 +668,7 @@ und
 bauliche und betriebliche Massnahmen nicht möglich oder unverhältnismässig sind und
 die Heizung im Freien mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet ist.
 
-Art. 49
-Beheizte Freiluftbäder
+Art. 49 Beheizte Freiluftbäder
 1
 Freiluftbäder dürfen ausschliesslich mit erneuerbaren Energien oder mit nicht
 anders nutzbarer Abwärme beheizt werden.
@@ -698,32 +676,30 @@ anders nutzbarer Abwärme beheizt werden.
 
 Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste
 vorhanden ist.
-Art. 50
-Nur zeitweise belegte Gebäude
+Art. 50 Nur zeitweise belegte Gebäude
 1
 Neubauten, die nur zeitweise belegt sein werden, sind so auszurüsten, dass
 die Raumtemperatur ausserhalb der Belegzeit automatisch abgesenkt wird
 oder aus der Ferne abgesenkt werden kann.
-Art. 51
-Beleuchtung
+Art. 51 Beleuchtung
 1
-Beleuchtungen sind energieeffizient und umweltschonend zu betreiben. Die
-Lichtstärke und die Dauer der Beleuchtung sind auf das Mass zu beschränken,
-das aus Sicherheitsgründen erforderlich und für den Verwendungszweck geboten ist.
+Neue und bestehende Beleuchtungen sind energieeffizient und umweltschonend zu betreiben. Die Lichtstärke und die Dauer der Beleuchtung sind auf das
+Mass zu beschränken, das aus Sicherheitsgründen erforderlich und für den
+Verwendungszweck geboten ist. *
 2
 
 Der Regierungsrat kann für Nichtwohnbauten den zulässigen Elektrizitätsbedarf für Beleuchtung festlegen.
-
-15
-
-741.1
-
 3
 
 Beleuchtungen, die himmelwärts strahlen oder die Landschaft beleuchten,
 sind verboten. Die Gemeinde kann aus wichtigen Gründen befristete Ausnahmen bewilligen. Die Erneuerung und die Verlegung rechtmässig bestehender
 Anlagen sind zulässig, wenn der Betreiber nachweist, dass gleichzeitig der
 Energieverbrauch der Anlage gesenkt wird.
+
+741.1
+
+16
+
 4
 
 Klar auf ein Objekt begrenzte Beleuchtungen, wie die Beleuchtung von Baudenkmälern, Skipisten usw., fallen nicht unter das Verbot von Absatz 3.
@@ -733,7 +709,7 @@ Art. 52
 1
 Gebäude und Anlagen von Kanton und Gemeinden sind so zu bauen und zu
 nutzen, dass sie als Vorbilder für die Verwirklichung der Ziele dieses Gesetzes
-dienen.
+dienen. *
 2
 
 Die Gebäudehüllen von neuen kantonalen Gebäuden sowie von bestehenden
@@ -746,8 +722,7 @@ der Baukosten für die Erstellung oder Gesamtrenovation von Gebäuden, so
 werden die Minimalanforderungen an die Energienutzung erhöht.
 
 4.5 Grossverbraucher
-Art. 53
-Grundsatz
+Art. 53 Grundsatz
 1
 Grossverbraucherinnen und Grossverbraucher können durch die Wirtschafts-,
 Energie- und Umweltdirektion verpflichtet werden, ihren Energieverbrauch zu
@@ -757,17 +732,16 @@ zu treffen. *
 
 Die Massnahmen sind für die Grossverbraucherinnen und Grossverbraucher
 zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind. *
-
-741.1
-
-16
-
-Art. 54
-Vertragliche Regelung
+Art. 54 Vertragliche Regelung
 1
 Artikel 53 Absatz 1 ist nicht anwendbar für Grossverbraucherinnen und
 Grossverbraucher, die sich in einem Vertrag mit der Wirtschafts-, Energie- und
 Umweltdirektion verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. *
+
+17
+
+741.1
+
 2
 
 Überdies kann der Regierungsrat Grossverbraucherinnen und Grossverbraucher, die sich nach Absatz 1 zur Einhaltung vorgegebener Ziele verpflichten,
@@ -775,19 +749,18 @@ von der Einhaltung einzelner Minimalanforderungen (Art. 39 ff.) entbinden. *
 3
 
 Verträge, die Grossverbraucherinnen und Grossverbraucher zur Reduktion
-des Energieverbrauchs oder zur Reduktion der CO 2-Emissionen mit dem Bund
+des Energieverbrauchs oder zur Reduktion der CO₂-Emissionen mit dem Bund
 abschliessen, sind den Verträgen gemäss Absatz 1 gleichgestellt. *
 
 5 Förderung
-Art. 55
-Grundsatz
+Art. 55 Grundsatz
 1
 Kanton und Gemeinden fördern die effiziente, sparsame, wirtschaftliche und
 umweltschonende Energieversorgung und -nutzung.
-Art. 56
-Information, Beratung
+Art. 56 Information, Beratung
 1
-Der Kanton fördert und unterstützt die Information, Aus- und Weiterbildung sowie die Beratung in Energiefragen.
+Der Kanton fördert und unterstützt die Information, Aus- und Weiterbildung
+sowie die Beratung in Energiefragen.
 2
 
 Die Planungsregionen bzw. Regionalkonferenzen führen unabhängige Beratungsstellen für Energiefragen (Energieberatungsstellen).
@@ -796,28 +769,24 @@ Die Planungsregionen bzw. Regionalkonferenzen führen unabhängige Beratungsstel
 Der Kanton gewährt den Planungsregionen bzw. Regionalkonferenzen Abgeltungen an die Kosten der Energieberatung, wenn die vom Regierungsrat in der
 Verordnung festzulegenden Qualitätsanforderungen erfüllt werden. Die Abgeltungen werden in Form von Pauschalbeiträgen von 0.80 bis 1.50 Franken pro
 Kopf der Bevölkerung der betreffenden Region gewährt.
-Art. 57
-Energieplanung, Leistungsverträge
+Art. 57 Energieplanung, Leistungsverträge
 1
 Soweit dieses Gesetz den Erlass eines Richtplans Energie vorschreibt, leistet
 der Kanton den Verpflichteten eine Abgeltung von 50 Prozent der anrechenbaren Kosten. *
 2
 
 a
+b
 
 Er kann Finanzhilfen bis zu 50 Prozent gewähren
 an die anrechenbaren Kosten der Ausarbeitung von freiwilligen Richtplänen Energie oder
-
-17
+an andere aus Leistungsverträgen im Sinne von Artikel 8 Absatz 2 entstehende anrechenbare Kosten.
 
 741.1
 
-b
+18
 
-an andere aus Leistungsverträgen im Sinne von Artikel 8 Absatz 2 entstehende anrechenbare Kosten.
-
-Art. 58
-Energienutzung
+Art. 58 Energienutzung
 1
 Der Kanton kann Finanzhilfen leisten
 a
@@ -828,12 +797,10 @@ b
 von maximal 35 Prozent der Anlagekosten für die Erstellung oder den
 Ersatz von Anlagen zur Gewinnung, Verteilung und Nutzung von erneuerbaren Energien oder Abwärme und für die Erhöhung der Energieeffizienz.
 2
-Er kann Finanzhilfen von maximal 250 Franken pro Quadratmeter Energiebezugsfläche leisten für besonders energieeffiziente Gebäude.
-Art. 59
-Gebäudeanpassungen sowie Abbruch und Neubau
+…*
+Art. 59 Gebäudeanpassungen sowie Abbruch und Neubau
 1
-Der Kanton kann Finanzhilfen an Gebäudeanpassungen gewähren, wenn
-eine Verbesserung um mindestens zwei Effizienzklassen des Gebäudeenergieausweises der Kantone erzielt wird.
+Der Kanton kann Finanzhilfen an Gebäudeanpassungen gewähren, wenn eine Verbesserung der gewichteten Gesamtenergieeffizienz erzielt wird. *
 2
 
 Der Beitrag nach Absatz 1 beträgt zwischen 5000 und 250 000 Franken pro
@@ -848,8 +815,11 @@ die Höhe eines allfälligen Bundesbeitrags.
 3
 Gleiche Finanzhilfen können gewährt werden, wenn ein Gebäude nicht angepasst, sondern abgebrochen und durch ein neues Gebäude mit gleicher
 Zweckbestimmung ersetzt wird. Massgebliche Energiebezugsfläche nach Absatz 2 ist diejenige des abgebrochenen Gebäudes, ausser die Energiebezugsfläche des neuen Gebäudes sei kleiner.
-Art. 60
-Bürgschaftsgenossenschaften
+4
+
+Der Kanton kann für besonders energieeffiziente Gebäude Finanzhilfen von
+maximal 250 Franken pro Quadratmeter Energiebezugsfläche leisten. *
+Art. 60 Bürgschaftsgenossenschaften
 1
 Der Kanton kann Finanzhilfen gewähren an Bürgschaftsgenossenschaften,
 die Hypothekardarlehen verbürgen für die energetische Anpassung von Gebäuden.
@@ -857,22 +827,21 @@ die Hypothekardarlehen verbürgen für die energetische Anpassung von Gebäuden.
 
 Finanzhilfen können an die Deckung von Bürgschaftsverlusten und an die
 Verwaltungskosten geleistet werden.
-
-741.1
-
-18
-
 3
 
 Es werden nur Verluste aus Bürgschaften bis zu 500 000 Franken gedeckt.
 Der Kanton übernimmt maximal 65 Prozent des Verlustes.
+
+19
+
+741.1
+
 4
 
 Der Kanton kann für die erstmalige Kapitalisierung ein langfristiges, nachrangiges Darlehen von höchstens fünfzehn Millionen Franken gewähren.
 
 6 Vollzug und Rechtspflege
-Art. 61
-Ausführungsvorschriften
+Art. 61 Ausführungsvorschriften
 1
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
 Vorschriften, insbesondere über
@@ -891,12 +860,8 @@ die Energieberatungsstellen,
 f
 die Staatsbeiträge nach Kapitel 5.
 2
-Sobald der Gebäudeenergieausweis der Kantone mit den Anforderungen zur
-Einhaltung der Effizienzklassen durch interkantonalen Vertrag eingeführt ist,
-kann der Regierungsrat durch Verordnung festlegen, dass bei Gebäuden anstelle der Minimalanforderungen an die Energienutzung eine bestimmte Effizienzklasse des Gebäudeenergieausweises der Kantone einzuhalten ist.
-Art. 62
-
-Prüfung der Minimalanforderungen an die Energienutzung
+…*
+Art. 62 Prüfung der Minimalanforderungen an die Energienutzung
 1. Im Baubewilligungsverfahren
 1
 Die Einhaltung der Minimalanforderungen an die Energienutzung wird im
@@ -908,17 +873,15 @@ Bei Vorhaben, die einer Umweltverträglichkeitsprüfung nach dem USG unterliegen
 
 Ausnahmebewilligungen nach Artikel 36, 38 und 48 erteilt die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion. Zu Ausnahmegesuchen
 nach Artikel 38 hört sie die kantonale Denkmalpflege an. *
-
-19
+Art. 63 2. Baubewilligungsfreie Vorhaben
+1
+Bei der Ausführung eines baubewilligungsfreien Vorhabens sorgt die Bauherrschaft selbst für die Einhaltung der Minimalanforderungen an die Energienutzung.
 
 741.1
 
-Art. 63
-2. Baubewilligungsfreie Vorhaben
-1
-Bei der Ausführung eines baubewilligungsfreien Vorhabens sorgt die Bauherrschaft selbst für die Einhaltung der Minimalanforderungen an die Energienutzung.
-Art. 64
-Durchsetzung der Minimalanforderungen an die Energienutzung
+20
+
+Art. 64 Durchsetzung der Minimalanforderungen an die Energienutzung
 1
 Die Durchsetzung der Minimalanforderungen an die Energienutzung bei der
 Erstellung, Änderung oder Umnutzung von Gebäuden und Anlagen obliegt den
@@ -930,16 +893,14 @@ Die Baupolizeibehörden können auch bei der Ausführung von baubewilligungsfrei
 
 Die Baupolizeibehörden ohne entsprechendes Fachpersonal ziehen für die
 Baukontrolle und für die allfällige Anordnung von Wiederherstellungsmassnahmen ausgewiesene Energiefachleute bei.
-Art. 65
-Unterstützung und Aufsicht
+Art. 65 Unterstützung und Aufsicht
 1
 Die Wirtschafts-, Energie- und Umweltdirektion unterstützt die Baubewilligungs- und Baupolizeibehörden beim Vollzug. *
 2
 
 Vernachlässigen die Baubewilligungs- oder Baupolizeibehörden trotz Mahnung ihre Vollzugspflichten und werden dadurch öffentliche Interessen gefährdet, so kann an ihrer Stelle die zuständige Stelle der Wirtschafts-, Energie- und
 Umweltdirektion die erforderlichen Massnahmen anordnen. *
-Art. 66
-Befugnisse der Baupolizei- und Aufsichtsbehörden
+Art. 66 Befugnisse der Baupolizei- und Aufsichtsbehörden
 1
 Die Baupolizeibehörden und die zuständige Stelle der Wirtschafts-, Energieund Umweltdirektion sind befugt, von der Bauherrschaft, den Eigentümerinnen
 und Eigentümern, den Mieterinnen und Mietern oder Pächterinnen und Pächtern von Gebäuden, Anlagen und Einrichtungen alle zur Erfüllung ihrer Aufgaben erforderlichen Angaben und Unterlagen zu verlangen, Liegenschaften zu
@@ -948,31 +909,28 @@ prüfen. *
 2
 
 Die in Absatz 1 genannten Personen sind verpflichtet, bei den Kontrollarbeiten soweit zumutbar mitzuwirken und diese zu erleichtern.
-
-741.1
-
-20
-
-Art. 67
-Durchsetzung der Leistungsaufträge und der Anschlusspflicht
+Art. 67 Durchsetzung der Leistungsaufträge und der Anschlusspflicht
 1
 Kommt ein Netzbetreiber seinen Leistungsaufträgen gemäss Artikel 28 oder
 Anschlusspflichten gemäss Artikel 30 nicht nach, setzt ihm die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion eine angemessene Frist zur
 Erfüllung seiner Pflichten. Nötigenfalls ordnet die zuständige Stelle
 der Wirtschafts-, Energie- und Umweltdirektion die Ersatzvornahme an. *
+
+21
+
+741.1
+
 2
 
 Ist die Grundversorgung oder die Versorgungssicherheit in einem Netzgebiet
 gefährdet, kann die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion dem Netzbetreiber den Betrieb des betroffenen Netzgebiets entziehen
 und dieses nach Anhörung des Netzeigentümers und der Gemeinde einem
 andern Netzbetreiber zuteilen. *
-Art. 68
-Strafbestimmungen
+Art. 68 Strafbestimmungen
 1
 Widerhandlungen gegen die in Artikel 37 verankerten Pflichten, die Bau- und
 Einrichtungsvorschriften des Gesetzes (Art. 39 bis 51), die zugehörigen Ausführungsvorschriften oder gestützt auf diese Vorschriften erlassene Verfügungen werden nach Artikel 50 bis 52 des Baugesetzes bestraft.
-Art. 69
-Rechtspflege
+Art. 69 Rechtspflege
 1
 Verfügungen der zuständigen Stelle der Direktion für Inneres und Justiz, die
 gestützt auf die Artikel 10 bis 17 ergehen, sowie alle Verfügungen, die gestützt
@@ -989,20 +947,10 @@ Die Gemeinden sind beschwerdebefugt.
 
 4
 
-Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
-
-1)
-
-BSG 155.21
-
-21
-
-741.1
+Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)10). *
 
 7 Übergangs- und Schlussbestimmungen
-Art. 70
-
-Übergangsbestimmungen
+Art. 70 Übergangsbestimmungen
 1. Richtpläne und Vorschriften der Gemeinden
 1
 Die Gemeinden gemäss Artikel 10 Absatz 2 erlassen die kommunalen Richtpläne Energie innert zehn Jahren ab Inkrafttreten dieses Gesetzes.
@@ -1010,56 +958,92 @@ Die Gemeinden gemäss Artikel 10 Absatz 2 erlassen die kommunalen Richtpläne En
 
 Hält eine Gemeinde die Frist gemäss Absatz 1 nicht ein, kann der Regierungsrat die zuständige Stelle der Direktion für Inneres und Justiz zur Ersatzvornahme ermächtigen. Deren Verfügungen betreffend die Ersatzvornahme
 können bei der Direktion für Inneres und Justiz angefochten werden. Diese entscheidet kantonal letztinstanzlich. *
+10)
+
+BSG 155.21
+
+741.1
+
+22
+
 3
 
 Gemeindevorschriften, die Grundeigentümerinnen und Grundeigentümer verpflichten, ihr Gebäude an ein Erdgasversorgungsnetz anzuschliessen, sind
 nach zehn Jahren ab Inkrafttreten dieses Gesetzes nicht mehr anwendbar.
-Art. 71
-2. Anforderungen an die Energienutzung
+Art. 71 2. Anforderungen an die Energienutzung
 1
 Die Minimalanforderungen nach Abschnitt 4.3 gelten für alle baubewilligungspflichtigen Bauvorhaben, für welche das Baugesuch nach Inkrafttreten dieses
 Gesetzes eingereicht worden ist. Sie gelten für alle baubewilligungsfreien Bauvorhaben, mit deren Ausführung im Zeitpunkt des Inkrafttretens noch nicht begonnen worden ist.
-Art. 72
-3. Bestehende ortsfeste elektrische Widerstandsheizungen
+Art. 72 3. Bestehende ortsfeste elektrische Widerstandsheizungen
 1
 Bestehende ortsfeste elektrische Widerstandsheizungen sind innert zwanzig
 Jahren ab Inkrafttreten dieses Gesetzes durch Heizungen zu ersetzen, die den
 Anforderungen dieses Gesetzes entsprechen.
-Art. 73
-Änderung von Erlassen
+Art. 73 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
 
-Gemeindegesetz vom 16. März 1998 (GG)1):
-Baugesetz vom 9. Juni 1985 (BauG)2)
+Gemeindegesetz vom 16. März 1998 (GG)11):
+Baugesetz vom 9. Juni 1985 (BauG)12)
 
-Art. 74
-Aufhebung von Erlassen
+Art. 74 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-1)
-2)
-
-Energiegesetz vom 14. Mai 1981 (EnG) (BSG 741.1),
-BSG 170.11
-BSG 721.0
-
-741.1
 2.
 3.
 
-22
-
+Energiegesetz vom 14. Mai 1981 (EnG) (BSG 741.1),
 Dekret vom 21. August 1990 über die Leitsätze der kantonalen Energiepolitik (BSG 741.21),
 Dekret vom 4. Februar 1987 über Staatsleistungen an die Energieversorgung (DEV) (BSG 741.61).
 
-Art. 75
-Inkrafttreten
+Art. 75 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+11)
+12)
+
+BSG 170.11
+BSG 721.0
+
+23
+
+741.1
+
+T1 Übergangsbestimmungen der Änderung vom 09.03.2022 *
+Art. T1-1 *
+Bestehende zentrale Elektro-Wassererwärmer
+1
+Bestehende Wassererwärmer im Sinne von Artikel 40 Absatz 3 sind innert 20
+Jahren ab Inkrafttreten dieser Änderung durch Anlagen zu ersetzen, die den
+gesetzlichen Anforderungen entsprechen.
+2
+
+Der Regierungsrat regelt durch Verordnung die Befreiung von der Ersatzpflicht für bestehende Wassererwärmer,
+a
+b
+
+die für die Energienutzung von geringer Bedeutung sind oder
+bei denen die Warmwasseraufbereitung überwiegend mit Strom aus erneuerbarer Eigenproduktion erfolgt.
+
+Art. T1-2 *
+Leuchtreklamen und Schaufensterbeleuchtungen
+1
+Leuchtreklamen und Schaufensterbeleuchtungen sind innert fünf Jahren ab
+Inkrafttreten dieser Änderung an die gesetzlichen Vorschriften anzupassen.
+Art. T1-3 *
+Kommunale Vorschriften zur Energienutzung
+1
+Die bisherigen Vorschriften der Gemeinden gestützt auf Artikel 13 Absatz 1
+Buchstabe b gelten nach dem Inkrafttreten dieser Änderung weiter.
+2
+
+Der Kanton stellt den Gemeinden die notwendigen Angaben zur Umrechnung
+von der bisherigen auf die Berechnungsweise gemäss dieser Änderung zur
+Verfügung.
 
 Bern, 17. März 2010
 
@@ -1070,9 +1054,9 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 1024 vom 15. Juni 2011:
 Inkraftsetzung auf den 1. Januar 2012
 
-23
-
 741.1
+
+24
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1106,6 +1090,18 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
 
 Inkrafttreten
 01.01.2012
@@ -1138,6 +1134,18 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -1170,6 +1178,18 @@ Art. 69 Abs. 1
 Art. 69 Abs. 2
 Art. 69 Abs. 4
 Art. 70 Abs. 2
+Ingress
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 13 Abs. 6
+Art. 15
+Art. 16
+Art. 16 Abs. 1
 
 Änderung
 Erstfassung
@@ -1201,6 +1221,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -1234,18 +1266,150 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+
+25
+Beschluss
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+
+741.1
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+Art. 16 Abs. 2
+Art. 36
+Art. 40
+Art. 40 Abs. 3
+Art. 40a
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 51 Abs. 1
+Art. 52 Abs. 1
+Art. 58 Abs. 2
+Art. 59 Abs. 1
+Art. 59 Abs. 4
+Art. 61 Abs. 2
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+
+Änderung
+geändert
+Titel geändert
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
 
 741.1
 
-24
+26
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 8 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 13 Abs. 6
+Art. 15
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
 Art. 18 Abs. 2
 Art. 21 Abs. 2
 Art. 22 Abs. 1
@@ -1255,25 +1419,41 @@ Art. 28 Abs. 1, b
 Art. 29 Abs. 1
 Art. 30 Abs. 2
 Art. 31 Abs. 1
+Art. 36
+Art. 40
+Art. 40 Abs. 3
+Art. 40a
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 51 Abs. 1
+Art. 52 Abs. 1
 Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 54 Abs. 1
 Art. 54 Abs. 2
 Art. 54 Abs. 3
-Art. 57 Abs. 1
-Art. 62 Abs. 3
-Art. 65 Abs. 1
-Art. 65 Abs. 2
-Art. 66 Abs. 1
-Art. 67 Abs. 1
-Art. 67 Abs. 2
-Art. 69 Abs. 1
-Art. 69 Abs. 2
-Art. 69 Abs. 4
-Art. 70 Abs. 2
 
 Beschluss
 15.05.2011
+09.03.2022
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
 17.02.2021
 17.02.2021
 17.02.2021
@@ -1283,21 +1463,16 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
 17.02.2021
 17.02.2021
 17.02.2021
@@ -1306,6 +1481,23 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
+01.01.2023
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1315,21 +1507,16 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1347,6 +1534,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1358,8 +1551,14 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1370,6 +1569,140 @@ geändert
 
 BAG-Fundstelle
 11-91
+22-096
+21-016
+21-016
+21-016
+21-016
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+22-096
+21-016
+21-016
+21-016
+21-016
+21-016
+
+27
+Element
+Art. 57 Abs. 1
+Art. 58 Abs. 2
+Art. 59 Abs. 1
+Art. 59 Abs. 4
+Art. 61 Abs. 2
+Art. 62 Abs. 3
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 66 Abs. 1
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 69 Abs. 4
+Art. 70 Abs. 2
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+
+741.1
+Beschluss
+17.02.2021
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+09.03.2022
+09.03.2022
+09.03.2022
+09.03.2022
+
+Inkrafttreten
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Änderung
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-016
+22-096
+22-096
+22-096
+22-096
 21-016
 21-016
 21-016
@@ -1380,22 +1713,7 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
+22-096
+22-096
+22-096
+22-096
