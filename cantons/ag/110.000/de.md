@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3031/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.01.2022)
+Vom 25.06.1980 (Stand 01.01.2023)
 
 Das Aargauer Volk,
 
@@ -592,11 +592,13 @@ gibt sich nachstehende Verfassung:
 
 ## 5.2. Der Grosse Rat
 
-###### § 76 1. Stellung und Zusammensetzung
+###### § 76 1. Stellung, Zusammensetzung und Vertretung \*
 
 <sup>1</sup> Der Grosse Rat ist die gesetzgebende und die oberste Aufsicht führende Behörde des Kantons.
 
 <sup>2</sup> Er besteht aus hundertvierzig Mitgliedern. \*
+
+<sup>3</sup> Das Gesetz regelt die Vertretung längerfristig verhinderter Mitglieder. \*
 
 ###### § 77 2. Wahl
 
@@ -1211,6 +1213,8 @@ Bd. 10 S. 561
 | 28.08.2018 | 01.07.2019 | § 59 Abs. 3 | eingefügt | 2019/3-02 |
 | 10.12.2019 | 01.01.2022 | § 31 Abs. 1, lit. b) | geändert | 2021/12-02 |
 | 30.06.2020 | 01.01.2021 | § 55<sup>bis</sup> Abs. 1 | aufgehoben | 2020/15-04 |
+| 18.01.2022 | 01.01.2023 | § 76 | Titel geändert | 2022/18-02 |
+| 18.01.2022 | 01.01.2023 | § 76 Abs. 3 | eingefügt | 2022/18-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1269,7 +1273,9 @@ Bd. 10 S. 561
 | § 75 Abs. 1 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 9 |
 | § 75 Abs. 2 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 9 |
 | § 75 Abs. 3 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 9 |
+| § 76 | 18.01.2022 | 01.01.2023 | Titel geändert | 2022/18-02 |
 | § 76 Abs. 2 | 18.05.2003 | 01.09.2004 | geändert | 2004 S. 107 |
+| § 76 Abs. 3 | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-02 |
 | § 77 Abs. 2 | 18.09.2007 | 01.07.2008 | geändert | 2008 S. 69 |
 | § 77 Abs. 3 | 18.09.2007 | 01.07.2008 | geändert | 2008 S. 69 |
 | § 78 Abs. 1 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
