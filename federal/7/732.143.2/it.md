@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/378"
 title: "Ordinanza del 9 giugno 2006 concernente i corpi di guardia degli impianti nucleari (OCGIN)"
 short: "OCGIN"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20090101/it/xml/fedlex-data-admin-ch-eli-cc-2006-378-20090101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i corpi di guardia degli impianti nucleari
 
 (OCGIN)
 
-del 9 giugno 2006 (Stato 1° gennaio 2009)
+del 9 giugno 2006 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -226,15 +226,17 @@ Le guardie devono possedere le seguenti qualifiche:
 
 <sup>5</sup> L’IFSN può consultare la documentazione.[^11]
 
-###### Art. 17 Idoneità psicofisica
+###### Art. 17[^12] Idoneità psicofisica
 
 <sup>1</sup> La verifica dell’idoneità psicofisica serve ad accertare che il candidato soddisfi i requisiti dal profilo dello stato di salute, quali una capacità percettiva sufficiente, abilità al lavoro a turni e nessuna dipendenza da sostanze psicotrope.
 
-<sup>2</sup> Un medico di fiducia della SUVA verifica annualmente l’idoneità psicofisica dei membri dei corpi di guardia nell’ambito degli esami preventivi di medicina del lavoro e comunica i risultati alla SUVA.
+<sup>2</sup> Un medico esamina ogni anno l’idoneità psicofisica dei membri dei corpi di guardia. Se non si tratta di uno specialista in medicina del lavoro, il medico trasmette il risultato dell’esame a uno specialista di tale settore.
 
-<sup>3</sup> La SUVA decide in merito all’idoneità psicofisica. La decisione è comunicata in forma scritta al titolare della licenza, che provvede a inserirla nella documentazione conformemente all’articolo 37 OEPIN[^12].
+<sup>3</sup> Lo specialista in medicina del lavoro valuta, sulla base degli esami effettuati, l’idoneità psicofisica dei membri dei corpi di guardia. Esso trasmette tale valutazione al titolare della licenza.
 
-<sup>4</sup> L’IFSN può consultare la documentazione.[^13]
+<sup>4</sup> Il titolare della licenza integra la valutazione di medicina del lavoro nella documentazione di cui all’articolo 37 OEPIN[^13]. Fondandosi su di essa, decide in merito all’idoneità psicofisica dei membri dei corpi di guardia e registra il risultato nella documentazione.
+
+<sup>5</sup> L’IFSN può consultare la documentazione.
 
 # Sezione 6: Protezione dei dati
 
@@ -311,17 +313,17 @@ Il corpo di guardia può essere dotato dei seguenti mezzi da servizio d’ordine
 - – spray irritanti in confezioni grandi.
 
 [^1]: RS 732.1
-[^2]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^3]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^4]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^5]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^6]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^7]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^2]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^3]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 20085747).
+[^4]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 20085747).
+[^5]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 20085747).
+[^6]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^7]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^8]: RS 412.10
-[^9]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^9]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^10]: RS 732.143.1
-[^11]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-[^12]: RS 732.143.1
-[^13]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^11]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^12]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 806).
+[^13]: RS 732.143.1
 [^14]: RS 235.1
-[^15]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+[^15]: Nuovo testo giusta il n. 15 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
