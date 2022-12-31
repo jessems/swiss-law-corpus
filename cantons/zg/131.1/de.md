@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/1863/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/2386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wahlen und Abstimmungen
 
 (Wahl- und Abstimmungsgesetz, WAG)
 
-Vom 28. September 2006 (Stand 1. Januar 2019)
+Vom 28. September 2006 (Stand 1. Januar 2023)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -226,19 +226,30 @@ beschliesst:
 
 ###### § 23a \* Elektronische Erfassung und Auswertung der Wahl- und Stimmzettel
 
-<sup>1</sup> Der Kanton unterhält ein EDV-Programm, das
+<sup>1</sup> Der Kanton unterhält ein elektronisches Erfassungs- und Auswertungssystem, welches \*
 
-- a) die Stimmbüros der Einwohnergemeinden bei der Übertragung des Inhalts der Wahl- und Stimmzettel in elektronischer Form unterstützt;
+- a) \* die Stimmbüros der Gemeinden bei der Erfassung und der Übertragung des Inhalts der Wahl- und Stimmzettel in elektronischer Form unterstützt;
 - b) den so erfassten Inhalt der Wahl- und Stimmzettel auswertet;
 - c) die Ergebnisse der Wahl oder Abstimmung ermittelt;
-- d) die Daten zwischen den Stimmbüros der Einwohnergemeinden und der Staatskanzlei übermittelt;
+- d) \* die Daten zwischen den Stimmbüros der Gemeinden und der Staatskanzlei übermittelt;
 - e) die erforderlichen statistischen Auswertungen vornimmt.
 
-<sup>2</sup> Das EDV-Programm kann für kantonale und eidgenössische Urnenwahlen und -abstimmungen zum Einsatz kommen; über seinen Einsatz entscheidet die Staatskanzlei.
+<sup>2</sup> Die Staatskanzlei entscheidet über den Einsatz des elektronischen Erfassungs- und Auswertungssystems \*
 
-<sup>3</sup> Wenn die Staatskanzlei den Einsatz des EDV-Programms anordnet, sind die Einwohnergemeinden verpflichtet, dieses zu verwenden.
+- a) \* bei eidgenössischen und kantonalen Wahlen und Abstimmungen;
+- b) \* bei gemeindlichen Gesamterneuerungswahlen.
 
-<sup>4</sup> Das EDV-Programm wird den Einwohnergemeinden für kantonale und eidgenössische Urnenwahlen und -abstimmungen kostenlos zur Verfügung gestellt. Bei Gesamterneuerungswahlen steht dieses auch für gemeindliche Wahlen kostenlos zur Verfügung.
+<sup>3</sup> Die Staatskanzlei stellt das elektronische Erfassungs- und Auswertungssystem den Gemeinden auch für die übrigen gemeindlichen Wahlen und die gemeindlichen Abstimmungen zur Verfügung. \*
+
+<sup>4</sup> Wenn die Staatskanzlei den Einsatz des elektronischen Erfassungs- und Auswertungssystems für eidgenössische und kantonale Wahlen und Abstimmungen sowie für gemeindliche Gesamterneuerungswahlen anordnet, sind die Gemeinden verpflichtet, dieses zu verwenden. \*
+
+<sup>5</sup> Die Gemeinden übernehmen den Support und die Kosten des elektronischen Erfassungs- und Auswertungssystems, sofern am Abstimmungs- oder Wahltag \*
+
+- a) keine eidgenössische oder kantonale Abstimmung stattfindet;
+- b) keine eidgenössische oder kantonale Wahl stattfindet;
+- c) keine gemeindliche Gesamterneuerungswahl stattfindet, bei der die Staatskanzlei das elektronische Erfassungs- und Auswertungssystem angeordnet hat.
+
+<sup>6</sup> In den übrigen Fällen übernimmt der Kanton den Support und die Kosten des elektronischen Erfassungs- und Auswertungssystems. \*
 
 # 2. Abstimmungen
 
@@ -318,6 +329,8 @@ beschliesst:
 
 <sup>4</sup> Jede vorgeschlagene Person muss unterschriftlich bestätigen, dass sie den Wahlvorschlag annimmt. Fehlt die Bestätigung, so wird ihr Name gestrichen.
 
+<sup>5</sup> Die Annahme des Wahlvorschlags kann nicht widerrufen werden. \*
+
 ###### § 32a \* Inhalt bei Majorzwahlen
 
 <sup>1</sup> Bei Majorzwahlen darf ein Wahlvorschlag nicht mehr Namen enthalten, als Mandate zu vergeben sind. Weitere Wahlvorschläge für gleiche Personen sind ungültig.
@@ -326,11 +339,15 @@ beschliesst:
 
 <sup>3</sup> Jede vorgeschlagene Person muss unterschriftlich bestätigen, dass sie den Wahlvorschlag annimmt. Fehlt die Bestätigung, fällt der Wahlvorschlag dahin.
 
+<sup>4</sup> Die Annahme des Wahlvorschlags kann nicht widerrufen werden. \*
+
 ###### § 33 Unterzeichnung
 
 <sup>1</sup> Jeder Wahlvorschlag muss von zehn Stimmberechtigten des betreffenden Wahlkreises unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen werden. \*
 
 <sup>2</sup> Die erstunterzeichnende Person gilt als Vertreterin des betreffenden Wahlvorschlages, sofern nicht ausdrücklich etwas anderes festgelegt wurde. Wer den Wahlvorschlag vertritt, ist berechtigt und verpflichtet, die zur Beseitigung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzugeben.
+
+<sup>2a</sup> Die Vertretung des betreffenden Wahlvorschlags führt auf dem Wahlvorschlag die Erreichbarkeit auf (Telefonnummer und E-Mail-Adresse). \*
 
 <sup>3</sup> Hat eine Person mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, werden ihre Unterschriften von allen Wahlvorschlägen für diese Wahlart gestrichen. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlags mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht werden können. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, einzureichen. \*
 
@@ -346,19 +363,25 @@ beschliesst:
 
 <sup>1</sup> Die Wahlvorschläge liegen auf der Staatskanzlei bzw. auf der Gemeindekanzlei bis zum Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, zur Einsicht auf. Bis zu diesem Zeitpunkt können Mängel der Wahlvorschläge geltend gemacht werden.
 
-<sup>2</sup> Festgestellte Mängel sind bis spätestens am folgenden Tag der Vertreterin oder dem Vertreter des betreffenden Wahlvorschlages mitzuteilen.
+<sup>2</sup> Festgestellte Mängel sind bis spätestens am folgenden Tag, 12.00 Uhr, der Vertreterin oder dem Vertreter des betreffenden Wahlvorschlags mitzuteilen. \*
 
-<sup>3</sup> Wird ein Mangel nicht bis zum folgenden Montag, 17.00 Uhr, behoben, wird der Wahlvorschlag als ungültig erklärt. Betrifft der Mangel nur einzelne Vorgeschlagene, so wird nur deren Name gestrichen.
+<sup>3</sup> Wird ein Mangel nicht bis zum Freitag nach dem Wahlanmeldeschluss, 12.00 Uhr, behoben, wird der Wahlvorschlag als ungültig erklärt und die Ungültigkeit der Vertreterin oder dem Vertreter des Wahlvorschlags umgehend, jedoch spätestens bis 17.00 Uhr, mitgeteilt. Betrifft der Mangel nur einzelne Vorgeschlagene, so wird nur deren Name gestrichen. \*
 
 ###### § 36 Ergänzung von Wahlvorschlägen
 
-<sup>1</sup> Die Vertreterinnen oder Vertreter von Wahlvorschlägen, auf denen Vorgeschlagene amtlich gestrichen wurden, werden eingeladen, die Wahlvorschläge bis zum zweiten Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, zu ergänzen.
+<sup>1</sup> Die Vertreterinnen oder Vertreter von Wahlvorschlägen, auf denen Vorgeschlagene amtlich gestrichen wurden, werden eingeladen, die Wahlvorschläge bis zum Montag nach dem Wahlanmeldeschluss, 17.00 Uhr, zu ergänzen. \*
 
 <sup>2</sup> Bis zum gleichen Zeitpunkt können Wahlvorschläge ergänzt werden, wenn seit der Einreichung Vorgeschlagene gestorben sind oder die Wahlfähigkeit verloren haben.
 
 <sup>3</sup> Die für den Ersatz Vorgeschlagenen müssen schriftlich bestätigen, dass sie den Wahlvorschlag annehmen. Fehlt diese Bestätigung, wird der Ersatzvorschlag gestrichen.
 
 <sup>4</sup> Verlangt die Vertreterin oder der Vertreter des Wahlvorschlages nichts anderes, werden die Ersatzvorschläge am Ende des Wahlvorschlages angereiht.
+
+###### § 36a \* Abschluss des Bereinigungsverfahrens
+
+<sup>1</sup> Das Bereinigungsverfahren ist am ersten Montag nach dem Wahlanmeldeschluss, 17.00 Uhr, abgeschlossen.
+
+<sup>2</sup> Nach Abschluss des Bereinigungsverfahrens kann kein Wahlvorschlag mehr geändert werden.
 
 ###### § 37 Listen bei Proporzwahlen \*
 
@@ -584,7 +607,7 @@ beschliesst:
 
 <sup>3</sup> Wahlvorschläge sind bis zum siebtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. \*
 
-<sup>3a</sup> Für die Wahl der Mitglieder des Ständerats setzt der Regierungsrat den Wahltag sowie die Frist für die Einreichung der Wahlvorschläge jeweils so fest, dass die Teilnahme der gewählten Ständerätinnen bzw. Ständeräte an den Gesamterneuerungswahlen des Bundesrats gewährleistet ist. Die Fristen für die Bereinigung (§ 35) sowie für die Ergänzung von Wahlvorschlägen (§ 36) können in Ausnahmefällen verkürzt werden. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. \*
+<sup>3a</sup> Für die Wahl der Mitglieder des Ständerats setzt der Regierungsrat den Wahltag sowie die Frist für die Einreichung der Wahlvorschläge jeweils so fest, dass die Teilnahme der gewählten Ständerätinnen bzw. Ständeräte am ersten Tag der Wintersession gewährleistet ist. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. \*
 
 <sup>4</sup> Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten für gewählt zu erklären, als noch Mandate zu besetzen sind. Bei Stimmengleichheit entscheidet das Los.
 
@@ -601,6 +624,16 @@ beschliesst:
 <sup>1</sup> Der Kantonsrat stellt die Gültigkeit der Kantonsrats-, Regierungsrats-, Ständerats- und Richterwahlen fest.
 
 <sup>2</sup> Ratsmitglieder, deren Wahl bestritten ist, treten in den Ausstand.
+
+### 3.1.5 Amtsführung in speziellen Fällen \*
+
+###### § 58a \* Amtsführung bis zur Wahl des Präsidiums
+
+<sup>1</sup> Bis zur Wahl der Präsidentin oder des Präsidenten führt, sofern das Vizepräsidium noch nicht besetzt ist, das amtsälteste, bei gleicher Amtsdauer das ältere Mitglied der Behörde den Vorsitz.
+
+###### § 58b \* Weiterführung der Amtsgeschäfte bei Beschwerden
+
+<sup>1</sup> Wird eine Wahl kassiert, haben die bisherigen Mitglieder der Behörde die Amtsgeschäfte so lange weiterzuführen, bis eine gültige Neuwahl zustande gekommen ist.
 
 ## 3.2. Gemeindewahlen
 
@@ -679,7 +712,7 @@ beschliesst:
 - a) Verletzung des Stimmrechts;
 - b) Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen.
 
-<sup>2</sup> Die Beschwerde ist innert zehn Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am zehnten Tag nach der amtlichen Veröffentlichung der Ergebnisse im Amtsblatt einzureichen. \*
+<sup>2</sup> Die Beschwerde ist innert zehn Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am zehnten Tag nach der amtlichen Veröffentlichung der Ergebnisse im Amtsblatt, einzureichen. Bei einem zweiten Wahlgang für die Wahl der Mitglieder des Ständerats beträgt die Beschwerdefrist drei Tage. \*
 
 <sup>3</sup> Die Beschwerde hat keine aufschiebende Wirkung.
 
@@ -815,6 +848,28 @@ GS 28, 883
 | 29.03.2018 | 01.01.2019 | § 67 Abs. 2 | geändert | GS 2018/050 |
 | 29.03.2018 | 01.01.2019 | § 67a | eingefügt | GS 2018/050 |
 | 29.03.2018 | 01.01.2019 | § 69 Abs. 2 | geändert | GS 2018/050 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 1 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 1, a) | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 1, d) | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 2 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 2, a) | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 2, b) | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 3 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 4 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 5 | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 23a Abs. 6 | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 32 Abs. 5 | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 32a Abs. 4 | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 33 Abs. 2a | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 35 Abs. 2 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 35 Abs. 3 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 36 Abs. 1 | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 36a | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 56 Abs. 3a | geändert | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | Titel 3.1.5 | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 58a | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 58b | eingefügt | GS 2022/057 |
+| 25.08.2022 | 01.01.2023 | § 67 Abs. 2 | geändert | GS 2022/057 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -830,6 +885,16 @@ GS 28, 883
 | § 19 Abs. 1, b) | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | Titel 1.6. | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 23a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 23a Abs. 1 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 23a Abs. 1, a) | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 23a Abs. 1, d) | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 23a Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 23a Abs. 2, a) | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 23a Abs. 2, b) | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 23a Abs. 3 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 23a Abs. 4 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 23a Abs. 5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 23a Abs. 6 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 29 | 27.08.2009 | 01.05.2010 | totalrevidiert | GS 30, 457 |
 | § 29 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 29 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
@@ -842,12 +907,19 @@ GS 28, 883
 | § 31 Abs. 2 | 29.03.2018 | 01.01.2019 | aufgehoben | GS 2018/050 |
 | § 32 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
 | § 32 Abs. 3 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 32 Abs. 5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 32a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 32a Abs. 4 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 33 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 33 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 33 Abs. 2a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 33 Abs. 3 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 33 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 34 Abs. 3 | 29.08.2013 | 01.01.2014 | aufgehoben | GS 2013/081 |
+| § 35 Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 35 Abs. 3 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 36 Abs. 1 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 36a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 37 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
 | § 37 Abs. 3 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 37a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
@@ -890,7 +962,11 @@ GS 28, 883
 | § 56 Abs. 3 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
 | § 56 Abs. 3a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 56 Abs. 3a | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 56 Abs. 3a | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
 | § 57 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| Titel 3.1.5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 58a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 58b | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 59 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 60 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 61 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
@@ -903,6 +979,7 @@ GS 28, 883
 | § 65 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 67 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 67 Abs. 2 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 67 Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
 | § 67a | 29.03.2018 | 01.01.2019 | eingefügt | GS 2018/050 |
 | § 69 | 02.05.2013 | 01.01.2014 | Titel geändert | GS 2013/034 |
 | § 69 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
