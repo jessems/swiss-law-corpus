@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.111.1"
 title: "Strassenverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/132090/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23517"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les routes (OR)
-du 29.10.2008 (état au 01.01.2020)
+du 29.10.2008 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 30, alinéa 4, et l’article 86 de la loi du 4 juin 2008 sur les routes
@@ -47,12 +47,11 @@ les talus dont l’entretien ne peut être raisonnablement exigé du riverain,
 les plantations, les arbres placés le long des routes et les arbres d’alignement.
 2
 Les réglementations spéciales concernant les parties de constructions communes, comme celles partagées avec des infrastructures ferroviaires, sont réservées.
-1)
-
 RSB 732.11
 RSB 761.11
 * Tableaux des modifications à la fin du document
 08-124
+1)
 2)
 
 732.111.1
@@ -78,10 +77,10 @@ bordent.
 
 Elle numérote les immeubles en collaboration avec l’assurance immobilière.
 
-3
-
 Elle veille à ce que le géomètre conservateur obtienne les données dont il a
 besoin pour l’exécution de ses tâches.
+3
+
 Art. 5
 Marquage
 1
@@ -90,9 +89,9 @@ La collectivité publique compétente doit en règle générale effectuer le mar
 
 Les parties intégrantes de la route situées en dehors de la parcelle de route
 peuvent être garanties par des servitudes.
+A l’intersection de deux routes, le marquage est continu sur celle de la catégorie la plus élevée; aux passages à niveau, le marquage routier est interrompu sur le secteur de la voie ferrée.
 3
 
-A l’intersection de deux routes, le marquage est continu sur celle de la catégorie la plus élevée; aux passages à niveau, le marquage routier est interrompu sur le secteur de la voie ferrée.
 Art. 6
 Changements de souveraineté et de propriétaire
 1
@@ -104,20 +103,19 @@ cantonale.
 
 Le Conseil-exécutif promulgue simultanément l’arrêté concernant le plan du
 réseau routier et la modification de la classification de la route.
-3
-
 Après l’entrée en force de cette décision, l’Office des ponts et chaussées fait
 inscrire le changement de propriétaire au registre foncier.
+3
 
 3
 
 732.111.1
 
-4
-
 Les frais de mutation consécutifs à la modification de la classification d’une
 route sont partagés à parts égales entre les deux collectivités publiques
 concernées.
+4
+
 Art. 7
 Résolution des conflits au sein de la coopération partenariale
 1
@@ -146,12 +144,12 @@ Gestion de la circulation
 Les communes concernées et les régions de planification ou les conférences
 régionales sont impliquées dans la conception de la gestion du trafic sur les
 routes cantonales.
-2
-
 Le fait de subordonner, à une gestion cantonale du trafic, des routes communales, des routes privées affectées à l’usage commun ou des voies d’accès,
 nécessite l’accord des communes sur le territoire desquelles se trouve la route
 et celui des régions de planification ou des conférences régionales correspondantes. Cet accord n’est pas nécessaire si l’absence de cette subordination
 compromet des missions supérieures, en particulier le fonctionnement du réseau routier supérieur.
+2
+
 Art. 10
 
 Routes d’approvisionnement
@@ -165,11 +163,11 @@ l'annexe 1. *
 
 4
 
-2
-
 Sont déterminantes pour l’admissibilité des modifications apportées aux
 routes d’approvisionnement les normes techniques applicables aux transports
 exceptionnels et les caractéristiques ci-dessous:
+2
+
 Itinéraire d’approvisionnement
 
 Largeur de passage
@@ -237,10 +235,10 @@ duites)
 
 50
 
-3
-
 La notion de capacité de charge totale mentionnée à l’alinéa 2 s’entend sans
 véhicule tracteur.
+3
+
 4
 
 L’inscription d’une route dans l’annexe 1 ou le classement d’une route selon
@@ -251,10 +249,10 @@ Art. 11
 2 Maintien en état d’ouverture
 1
 Les routes d’approvisionnement doivent être maintenues constamment ouvertes.
-2
-
 Le plan du réseau routier indique l’état de mise en œuvre du plan des routes
 d’approvisionnement selon l’annexe 1 de la présente ordonnance. *
+2
+
 3
 
 Les bâtiments bordant une route d’approvisionnement qui peuvent affecter le
@@ -265,10 +263,10 @@ de la route requièrent l’approbation de l’Office des ponts et chaussées.
 
 732.111.1
 
-4
-
 L’Office des ponts et chaussées est chargé de la surveillance du réseau des
 routes d’approvisionnement. Il est habilité à prendre toutes les mesures nécessaires pour les maintenir ouvertes en permanence. Il peut, en cas de nécessi té, procéder à une exécution par substitution aux frais de l’obligé ou de l’obligée.
+4
+
 Art. 12
 Voies de communication historiques
 1
@@ -280,9 +278,8 @@ Art. 13
 Acquisition de terrain
 1
 L’autorité compétente en matière de construction des routes décide si le terrain nécessaire aux routes publiques est acquis de gré à gré, par voie d’expropriation ou par voie de remaniement.
-2
-
 Si un grand terrain arable situé dans une zone agricole est nécessaire, le terrain est en général acquis par voie de remaniement.
+2
 
 3 Routes cantonales
 Art. 14
@@ -364,12 +361,11 @@ Standard de construction
 1 Objectif et processus
 1
 L’objectif d’un projet de construction routière est fondamentalement d’atteindre le standard de référence.
-2
-
 Dans le cadre d’un projet de construction routière, le besoin d’intervention et
 le standard de construction sont établis en collaboration partenariale avec les
 services spécialisés, les régions et les communes concernées, et avec les
 autres milieux intéressés.
+2
 
 7
 
@@ -395,7 +391,7 @@ e
 trafic de deux-roues léger traversant: en fonction du TJM et des trajets
 scolaires,
 f
-trafic piétonnier le long de la route: en fonction du TJM, du nombre de pié tons et des trajets scolaires,
+trafic piétonnier le long de la route: en fonction du TJM, du nombre de piétons et des trajets scolaires,
 g
 trafic piétonnier traversant: en fonction du TJM, du nombre de piétons et
 des trajets scolaires,
@@ -409,10 +405,10 @@ vitesse maximale: respect à 85%.
 2
 Le standard de référence contribue au développement du site et à l’urbanisme. Il vise à réduire les clivages et à soutenir les liaisons anciennes et nouvelles de même que le développement des centres culturels et commerciaux
 dans les localités et les quartiers.
-3
-
 Les prescriptions communales sont prises en compte dans toute la mesure
 du possible.
+3
+
 Art. 19
 3 Etapes du processus
 1
@@ -504,10 +500,10 @@ pédestre
 1
 Le plan sectoriel cantonal du réseau des itinéraires de randonnée pédestre
 contient les principaux itinéraires pédestres et les itinéraires complémentaires.
-2
-
 Les principaux itinéraires de randonnée pédestre sont en règle générale reliés à un arrêt des transports publics; ils doivent satisfaire à au moins un des
 critères suivants:
+2
+
 a
 b
 
@@ -641,10 +637,10 @@ classes 1 à 3 selon les catégories de la carte nationale au 1:25 000 qui sont 
 dix pour cent de la longueur des pistes cyclables et des chemins de randonnée
 pédestre figurant dans le plan sectoriel cantonal et situés en dehors des routes
 des classes 1 à 3.
-3
-
 La longueur des routes au sens de l’alinéa 2 est pondérée par les facteurs
 suivants:
+3
+
 a
 b
 
@@ -664,14 +660,13 @@ Crédits d’objet du Grand Conseil
 Une augmentation de capacité au sens de l’article 55 LR 1) est considérée
 comme substantielle lorsque l’aire de circulation pour le trafic individuel motorisé est agrandie, notamment par l’adjonction d’une nouvelle voie de circulation.
 Art. 36
-Crédit budgétaire pour l’entretien courant
+Crédit budgétaire pour l’entretien courant *
 1
-L’entretien courant des routes cantonales est financé par un crédit budgétaire;
-il est débité au compte de fonctionnement.
-2
-
+L’entretien courant des routes cantonales est financé par un crédit budgétaire; il est débité au compte de fonctionnement. *
 L’entretien courant inclut notamment le nettoyage de la route, l’entretien de la
 végétation, le service hivernal, la maintenance et les petites réparations.
+2
+
 Art. 37
 
 Crédit d’étude, délégation des compétences en matière d’autorisation de dépenses
@@ -745,9 +740,9 @@ Prononcé de mesures en matière de circulation routière
 Les mesures en matière de circulation routière au sens de la loi fédérale du
 19 décembre 1958 sur la circulation routière (LCR) 2) sont décidées, ordonnées,
 modifiées ou annulées par l’autorité compétente au sens des articles 43 à 45.
+Sont réservées les attributions des services de police cantonaux et communaux et celles des autorités de construction des routes relatives aux prescriptions provisoires en matière de circulation et de déviations ainsi qu’aux mesures de signalisation nécessaires.
 2
 
-Sont réservées les attributions des services de police cantonaux et communaux et celles des autorités de construction des routes relatives aux prescriptions provisoires en matière de circulation et de déviations ainsi qu’aux mesures de signalisation nécessaires.
 3
 
 Les mesures en matière de circulation routière à maintenir plus de huit jours
@@ -804,11 +799,11 @@ Sous réserve des alinéas 2 à 5, l’autorité compétente pour prononcer des 
 L’accord de l’Office des ponts et chaussées est requis sur toutes les routes
 pour les indications de direction, telles que la signalisation touristique, qui sont
 obligatoirement soumises à un plan d’ensemble local ou régional.
+Lorsque la responsabilité de l’indication des directions est déléguée à des organisations privées, en application de l’article 115 de l’ordonnance fédérale du
+5 septembre 1979 sur la signalisation routière (OSR) 1), l’Office des ponts et
+chaussées édicte les directives nécessaires.
 3
 
-Lorsque la responsabilité de l’indication des directions est déléguée à des organisations privées, en application de l’article 115 de l’ordonnance fédérale du
-5 septembre 1979 sur la signalisation routière (OSR)1), l’Office des ponts et
-chaussées édicte les directives nécessaires.
 1)
 
 RS 741.21
@@ -817,11 +812,11 @@ RS 741.21
 
 732.111.1
 
-4
-
 Dans leur secteur délimité par les panneaux de localité, les autorités communales compétentes sont responsables, pour toutes les routes, des indications
 de direction signalant les destinations locales importantes, les parcs de stationnement importants et les grandes entreprises. L’accord de l’Office des ponts et
 chaussées est requis pour les indications de direction sur les routes cantonales.
+4
+
 5
 
 Pour l’indication de l’emplacement d’entreprises, les autorités locales compétentes tiennent compte des principes suivants:
@@ -839,20 +834,20 @@ Autorisations pour les journées sans véhicules à moteur
 Si les mesures de durée limitée de circulation routière liées aux journées locales ou régionales sans véhicules à moteur touchent le réseau routier cantonal ou de grand transit, leur mise en œuvre est obligatoirement soumise à une
 autorisation de l’Office des ponts et chaussées. Ce dernier consulte la police
 cantonale pour évaluer la situation.
-2
-
 L’autorisation n’est délivrée que si l’intérêt public à la fluidité du trafic ne subit
 pas de préjudice important. Doivent être pris en considération notamment le
 coût des mesures en matière de circulation routière, la durée et le moment de
 l’interruption du trafic, l’adéquation des itinéraires de détournement et les répercussions sur l’environnement.
+2
+
 3
 
 Une demande motivée doit être déposée au moins trois mois à l’avance. L’Office des ponts et chaussées édicte les directives relatives aux documents à inclure dans la demande.
-4
-
 Les coûts du projet, notamment ceux requis par les clarifications, la mise en
 œuvre des mesures en matière de circulation routière et le service d’ordre,
 sont à la charge des requérants.
+4
+
 Art. 47
 Autorisations exceptionnelles
 1
@@ -864,9 +859,8 @@ cas.
 
 16
 
-2
-
 Les courses indispensables des services publics tels que la police, les pompiers, les ambulances et le service d’entretien des routes, n’exigent pas d’autorisation exceptionnelle.
+2
 
 7.3 Signalisation
 Art. 48
@@ -885,12 +879,13 @@ l’organe qu’elle habilite.
 
 La pose d’indicateurs de direction provisoires pour des manifestations ou des
 rencontres privées en tout genre est réservée aux autorités communales compétentes; cette disposition s’applique à toutes les routes à l’exception des
-routes nationales, des autoroutes cantonales et des semi-autoroutes cantonales. L’accord de l’Office des ponts et chaussées est requis pour poser des indicateurs de direction provisoires sur les routes cantonales.
-3
-
+routes nationales, des autoroutes cantonales et des semi-autoroutes cantonales. L’accord de l’Office des ponts et chaussées est requis pour poser des
+indicateurs de direction provisoires sur les routes cantonales.
 Lorsque des particuliers sont habilités à poser des signaux sur des routes publiques, les autorités compétentes pour les prescriptions de circulation peuvent
 édicter des directives sur la manière de les aménager. Lorsque les signaux
 d’associations sont posés sur plusieurs routes, selon un plan, ce plan nécessite l’approbation de l’Office des ponts et chaussées.
+3
+
 4
 
 Les autorités communales compétentes édictent les directives concernant la
@@ -907,9 +902,9 @@ compétente d’une autorisation d’utilisation du domaine public pour des inst
 
 732.111.1
 
+La signalisation relative aux chantiers est soumise à la surveillance des organes de police cantonaux et communaux.
 2
 
-La signalisation relative aux chantiers est soumise à la surveillance des organes de police cantonaux et communaux.
 Art. 51
 Coûts
 1
@@ -922,10 +917,10 @@ en dérogation à la lettre a, des tiers qui rendent nécessaire la pose de sign
 2
 Les coûts relatifs aux signaux posés sur les aires de circulation publiques appartenant à des propriétaires privés sont à la charge des communes si elles
 ont elles-mêmes décidé ou ordonné de les y poser.
-3
-
 Les dispositions réglant la prise en charge des coûts visent également les
 frais de pose, d’entretien et de suppression des signaux.
+3
+
 Art. 52
 Suppression
 1
@@ -935,9 +930,9 @@ pas ou plus aux prescriptions doivent être supprimés par les autorités compé
 
 Les indicateurs de direction spécifiques à une entreprise doivent être supprimés si la pose d’un indicateur de direction collectif signalant une zone ou un
 quartier est ordonnée.
+Si des signaux doivent être supprimés pour l’une des raisons citées aux alinéas 1 et 2, les intéressés à la signalisation n’auront droit à aucune indemnité.
 3
 
-Si des signaux doivent être supprimés pour l’une des raisons citées aux alinéas 1 et 2, les intéressés à la signalisation n’auront droit à aucune indemnité.
 Art. 53
 Exécution par substitution
 1
@@ -977,9 +972,9 @@ doit être de 0,5 m à compter du bord de la chaussée.
 2
 
 La distance à la route des clôtures plus hautes doit être augmentée de la différence entre leur hauteur et 1,2 m.
+Dans les endroits où la visibilité est restreinte, les clôtures ne doivent pas dépasser la chaussée de plus de 0,6 m.
 3
 
-Dans les endroits où la visibilité est restreinte, les clôtures ne doivent pas dépasser la chaussée de plus de 0,6 m.
 4
 
 Les clôtures pouvant présenter un danger, telles que les clôtures en fil de fer
@@ -1008,10 +1003,10 @@ dehors des zones d’habitation.
 
 732.111.1
 
-2
-
 Sont applicables à tous les autres types d’arbres, aux haies, aux arbustes,
 aux cultures agricoles et éléments analogues les dispositions relatives aux clôtures. L’article 56, alinéa 3 s’applique également à de telles plantes préexistantes.
+2
+
 3
 
 Aucune disposition en matière de distance n’est applicable aux plantes faisant partie intégrante d’une route (haies, arbres, allées et autres éléments analogues).
@@ -1287,12 +1282,16 @@ Entrée en vigueur
 13.11.2019
 13.11.2019
 13.11.2019
+16.11.2022
+16.11.2022
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -1328,6 +1327,8 @@ Art. 11 al. 2
 Art. 37 al. 1
 Art. 60 al. 1
 Annexe 1
+Art. 36
+Art. 36 al. 1
 
 modifié
 
@@ -1362,12 +1363,16 @@ modifié
 modifié
 modifié
 Contenu modifié
+titre modifié
+modifié
 
 19-070
 19-070
 19-070
 19-070
 19-070
+22-099
+22-099
 
 732.111.1
 
@@ -1520,6 +1525,8 @@ Art. 10 al. 2, Tableau, "Type IV
 mètres"
 Art. 10 al. 4
 Art. 11 al. 2
+Art. 36
+Art. 36 al. 1
 Art. 37 al. 1
 Art. 60 al. 1
 Annexe 1
@@ -1579,6 +1586,8 @@ modifié
 
 13.11.2019
 13.11.2019
+16.11.2022
+16.11.2022
 13.11.2019
 13.11.2019
 27.10.2010
@@ -1586,6 +1595,8 @@ modifié
 
 01.01.2020
 01.01.2020
+01.01.2023
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2011
@@ -1593,6 +1604,8 @@ modifié
 
 modifié
 modifié
+titre modifié
+modifié
 modifié
 modifié
 Contenu modifié
@@ -1600,6 +1613,8 @@ Contenu modifié
 
 19-070
 19-070
+22-099
+22-099
 19-070
 19-070
 10-95
