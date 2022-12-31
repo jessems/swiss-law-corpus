@@ -3,394 +3,179 @@ jurisdiction: "LU"
 number: "402"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223404/de"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/402/versions/3998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10148"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 402
+402
+
 Kulturförderungsgesetz
-vom 13. September 1994 (Stand 1. Dezember 2022)
+
+vom 13.09.1994 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 1994 1,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 1994[^1],
+
 beschliesst:
 
-§ 1
-1
+###### § 1 Grundsätze
 
-Grundsätze
-Der Kanton und die Gemeinden fördern das kulturelle Leben zu Stadt und Land.
+<sup>1</sup> Der Kanton und die Gemeinden fördern das kulturelle Leben zu Stadt und Land.
 
-2
+<sup>2</sup> Sie fördern, erhalten und vermitteln kulturelle Werte.
 
-Sie fördern, erhalten und vermitteln kulturelle Werte.
+<sup>3</sup> Sie achten dabei die Freiheit der Kulturschaffenden.
 
-3
+###### § 2 Kriterien
 
-Sie achten dabei die Freiheit der Kulturschaffenden.
+<sup>1</sup> Der Kanton fördert das kulturelle und künstlerische Schaffen vor allem nach den Kriterien
 
-§ 2
+- a. Qualität,
+- a.<sup>bis</sup> \* Professionalität,
+- b. Bedeutung für den Kanton Luzern,
+- c. Vermittlung an möglichst viele und verschiedene Bevölkerungsgruppen.
 
-Kriterien
-Der Kanton fördert das kulturelle und künstlerische Schaffen vor allem nach den Kriterien
-a.
-Qualität,
-a.bis * Professionalität,
-b.
-Bedeutung für den Kanton Luzern,
-c.
-Vermittlung an möglichst viele und verschiedene Bevölkerungsgruppen.
-2
-Er berücksichtigt angemessen die verschiedenen kulturellen und regionalen Interessen.
-1
+<sup>2</sup> Er berücksichtigt angemessen die verschiedenen kulturellen und regionalen Interessen.
 
-§ 3
+###### § 3 Arten
 
-Arten
-Der Kanton fördert das kulturelle Leben insbesondere durch
-a.
-Beiträge an Kulturschaffende und -vermittler auf Gesuch hin,
-b.
-Werkbeiträge, die im Rahmen von Wettbewerben vergeben werden,
-c.
-Auszeichnung besonderer Leistungen,
-d.
-Vergabe von Aufträgen,
-e.
-Ankäufe von Werken,
-f.
-fachliche Beratung,
-1
+<sup>1</sup> Der Kanton fördert das kulturelle Leben insbesondere durch
 
-1
+- a. Beiträge an Kulturschaffende und -vermittler auf Gesuch hin,
+- b. Werkbeiträge, die im Rahmen von Wettbewerben vergeben werden,
+- c. Auszeichnung besonderer Leistungen,
+- d. Vergabe von Aufträgen,
+- e. Ankäufe von Werken,
+- f. fachliche Beratung,
+- g. Zurverfügungstellen von kantonseigenen Räumlichkeiten, Einrichtungen und Anlagen,
+- h. Unterstützung von Kulturbetrieben und -organisationen,
+- i. Beteiligung an Kulturbetrieben.
 
-*
+<sup>2</sup> Der Kanton führt ein Museum zu den Themen Natur, Geschichte und Gesellschaft. Er kann weitere Anstalten errichten oder eigene kulturelle Sammlungen unterhalten. \*
 
-GR 1994 384
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>3</sup> Der Kanton bemüht sich um gute Rahmenbedingungen für das Kulturschaffen und die Kulturförderung.
+
+###### § 4 Zusammenarbeit
+
+<sup>1</sup> Zur Koordination der Kulturförderung arbeitet der Kanton mit Gemeinden, Gemeindeverbänden, andern Kantonen, dem Bund, Kirchen und Privaten zusammen.
+
+<sup>2</sup> Er regt zur Zusammenarbeit unter Kulturträgern an und fördert den Kulturkontakt und den Kulturaustausch. \*
+
+<sup>3</sup> Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie arbeiten zu diesem Zwecke zusammen. \*
+
+<sup>4</sup> … \*
+
+###### § 5 Subsidiarität
+
+<sup>1</sup> Die kantonale Kulturförderung ist gegenüber Leistungen von Privaten, Gemeinden und Gemeindeverbänden grundsätzlich subsidiär.
+
+###### § 6 Zuständigkeiten
+
+<sup>1</sup> Der Regierungsrat erlässt die für die Anwendung dieses Gesetzes notwendigen Verordnungen.
+
+<sup>2</sup> Er wählt zur fachlichen Beratung der zuständigen Behörden eine kantonale Kulturförderungskommission auf eine ordentliche Amtsdauer von vier Jahren und beruft bei Bedarf weitere Fachkommissionen und Jurys. Er kann der Kulturförderungskommission und allfälligen weiteren Fachkommissionen für besondere Bereiche oder Gegenstände seine Entscheidsbefugnis übertragen.
+
+<sup>3</sup> Das Bildungs- und Kulturdepartement[^2] vollzieht das Gesetz und die Verordnungen des Regierungsrates.
+
+###### § 7 Finanzierung
+
+<sup>1</sup> Der Kanton unterstützt kulturelle Bestrebungen
+
+- a. aus allgemeinen Staatsmitteln,
+- a.<sup>bis</sup> \* aus Lotteriegeldern,
+- b. aus Zuwendungen.
+
+<sup>2</sup> Für die wiederkehrende Unterstützung von Kulturbetrieben und -organisationen sowie die Beteiligung an ihnen kann der Kanton Subventionsverträge abschliessen.
+
+<sup>3</sup> Der Kanton führt zur Mitfinanzierung der kantonalen Kulturförderung einen separaten Fonds. Dieser wird durch Beiträge aus dem kantonalen Anteil am Gewinn der Lotterien geäufnet, welche durch die Genossenschaft Swisslos Interkantonale Landeslotterie durchgeführt werden. Die Zuteilung der Beiträge richtet sich nach der Lotteriegesetzgebung. \*
+
+###### § 7a \* Zweckverband für die Finanzierung grosser Kulturbetriebe
+
+<sup>1</sup> Der Zweckverband für die Finanzierung grosser Kulturbetriebe ist eine Körperschaft des kantonalen öffentlichen Rechts im Sinn von § 56 des Gemeindegesetzes vom 4. Mai 2004[^3].
+
+<sup>2</sup> Verbandsmitglieder sind
+
+- a. \* der Kanton Luzern mit einer Beteiligung von 60 Prozent,
+- b. \* die Stadt Luzern mit einer Beteiligung von 40 Prozent.
+
+<sup>3</sup> Der Zweckverband bestimmt die grossen Kulturbetriebe des Kantons Luzern, denen er Beiträge ausrichtet, und schliesst mit ihnen Leistungsvereinbarungen ab. Der Beschluss des Zweckverbandes, dass einem Kulturbetrieb Beiträge ausgerichtet werden, bedarf der Genehmigung des Kantonsrates und der Stadt Luzern. \*
+
+<sup>4</sup> Die Ausgaben des Zweckverbands werden von den Mitgliedern im Verhältnis ihrer Beteiligungen getragen. Beitragserhöhungen, die über eine Anpassung an die Teuerung hinausgehen, bedürfen der Genehmigung des Kantonsrates und der Stadt Luzern.
+
+<sup>5</sup> Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von § 26 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^4]. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet. \*
+
+<sup>6</sup> Das Nähere wird nach den Vorgaben des Gemeindegesetzes vom 4. Mai 2004 in den Statuten geregelt.
+
+###### § 8 \* Ausschluss eines Rechtsanspruchs
+
+<sup>1</sup> Mit Ausnahme der Leistungen nach § 7a besteht kein Rechtsanspruch auf Leistungen des Kantons und der Gemeinden.
+
+###### § 9 \* …
+
+###### § 9a \* Übergangsbestimmung zur Änderung vom 25. Oktober 2021
+
+<sup>1</sup> Die Finanzierungsanteile von Kanton und Stadt Luzern gemäss § 7a Absatz 2 kommen ab 2025 zur Anwendung.
+
+<sup>2</sup> Sie werden schrittweise wie folgt angepasst:
+
+- a. 2023: Beteiligung des Kantons Luzern von 66,67 Prozent und der Stadt Luzern von 33,33 Prozent;
+- b. 2024: Beteiligung des Kantons Luzern von 63,33 Prozent und der Stadt Luzern von 36,67 Prozent.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^5].
 
 K 1994 2591 | G 1994 405
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 402
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 13.09.1994 | 01.01.1995 | Erstfassung | K 1994 2591 \| G 1994 405 |
+| § 2 Abs. 1, a.<sup>bis</sup> | 16.03.2015 | 01.01.2015 | eingefügt | G 2015 163 |
+| § 3 Abs. 2 | 12.09.2022 | 01.12.2022 | geändert | G 2022-066 |
+| § 4 Abs. 2 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 4 Abs. 3 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 4 Abs. 4 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 7 Abs. 1, a.<sup>bis</sup> | 16.03.2015 | 01.01.2015 | eingefügt | G 2015 163 |
+| § 7 Abs. 3 | 16.03.2015 | 01.01.2015 | eingefügt | G 2015 163 |
+| § 7a | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
+| § 7a Abs. 2, a. | 25.10.2021 | 01.01.2023 | geändert | G 2022-004 |
+| § 7a Abs. 2, b. | 25.10.2021 | 01.01.2023 | geändert | G 2022-004 |
+| § 7a Abs. 3 | 16.03.2015 | 01.01.2015 | geändert | G 2015 163 |
+| § 7a Abs. 5 | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
+| § 8 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 9 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 9 | 25.10.2021 | 01.01.2023 | aufgehoben | G 2022-004 |
+| § 9a | 25.10.2021 | 01.01.2023 | eingefügt | G 2022-004 |
 
-g.
+# Änderungstabelle - nach Beschlussdatum
 
-Zurverfügungstellen von kantonseigenen Räumlichkeiten, Einrichtungen und Anlagen,
-h.
-Unterstützung von Kulturbetrieben und -organisationen,
-i.
-Beteiligung an Kulturbetrieben.
-2
-Der Kanton führt ein Museum zu den Themen Natur, Geschichte und Gesellschaft. Er
-kann weitere Anstalten errichten oder eigene kulturelle Sammlungen unterhalten. *
-Der Kanton bemüht sich um gute Rahmenbedingungen für das Kulturschaffen und die
-Kulturförderung.
-3
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.09.1994 | 01.01.1995 | Erlass | Erstfassung | K 1994 2591 \| G 1994 405 |
+| 10.09.2007 | 01.01.2008 | § 4 Abs. 2 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 4 Abs. 3 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 4 Abs. 4 | aufgehoben | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 7a | eingefügt | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 8 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 9 | geändert | G 2007 342 |
+| 13.09.2010 | 01.01.2011 | § 7a Abs. 5 | geändert | G 2010 252 |
+| 16.03.2015 | 01.01.2015 | § 2 Abs. 1, a.<sup>bis</sup> | eingefügt | G 2015 163 |
+| 16.03.2015 | 01.01.2015 | § 7 Abs. 1, a.<sup>bis</sup> | eingefügt | G 2015 163 |
+| 16.03.2015 | 01.01.2015 | § 7 Abs. 3 | eingefügt | G 2015 163 |
+| 16.03.2015 | 01.01.2015 | § 7a Abs. 3 | geändert | G 2015 163 |
+| 25.10.2021 | 01.01.2023 | § 7a Abs. 2, a. | geändert | G 2022-004 |
+| 25.10.2021 | 01.01.2023 | § 7a Abs. 2, b. | geändert | G 2022-004 |
+| 25.10.2021 | 01.01.2023 | § 9 | aufgehoben | G 2022-004 |
+| 25.10.2021 | 01.01.2023 | § 9a | eingefügt | G 2022-004 |
+| 12.09.2022 | 01.12.2022 | § 3 Abs. 2 | geändert | G 2022-066 |
 
-§ 4
-
-Zusammenarbeit
-Zur Koordination der Kulturförderung arbeitet der Kanton mit Gemeinden, Gemeindeverbänden, andern Kantonen, dem Bund, Kirchen und Privaten zusammen.
-1
-
-Er regt zur Zusammenarbeit unter Kulturträgern an und fördert den Kulturkontakt und
-den Kulturaustausch. *
-2
-
-Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie
-arbeiten zu diesem Zwecke zusammen. *
-3
-
-4
-
-…*
-
-§ 5
-
-Subsidiarität
-Die kantonale Kulturförderung ist gegenüber Leistungen von Privaten, Gemeinden und
-Gemeindeverbänden grundsätzlich subsidiär.
-1
-
-§ 6
-
-Zuständigkeiten
-Der Regierungsrat erlässt die für die Anwendung dieses Gesetzes notwendigen Verordnungen.
-1
-
-Er wählt zur fachlichen Beratung der zuständigen Behörden eine kantonale Kulturförderungskommission auf eine ordentliche Amtsdauer von vier Jahren und beruft bei Bedarf weitere Fachkommissionen und Jurys. Er kann der Kulturförderungskommission
-und allfälligen weiteren Fachkommissionen für besondere Bereiche oder Gegenstände
-seine Entscheidsbefugnis übertragen.
-2
-
-Das Bildungs- und Kulturdepartement2 vollzieht das Gesetz und die Verordnungen des
-Regierungsrates.
-3
-
-2
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungsund Kulturdepartement» ersetzt.
-
-Nr. 402
-
-3
-
-§ 7
-
-Finanzierung
-Der Kanton unterstützt kulturelle Bestrebungen
-a.
-aus allgemeinen Staatsmitteln,
-a.bis * aus Lotteriegeldern,
-b.
-aus Zuwendungen.
-2
-Für die wiederkehrende Unterstützung von Kulturbetrieben und -organisationen sowie
-die Beteiligung an ihnen kann der Kanton Subventionsverträge abschliessen.
-1
-
-Der Kanton führt zur Mitfinanzierung der kantonalen Kulturförderung einen separaten
-Fonds. Dieser wird durch Beiträge aus dem kantonalen Anteil am Gewinn der Lotterien
-geäufnet, welche durch die Genossenschaft Swisslos Interkantonale Landeslotterie
-durchgeführt werden. Die Zuteilung der Beiträge richtet sich nach der Lotteriegesetzgebung. *
-3
-
-§ 7a *
-
-Zweckverband für die Finanzierung grosser Kulturbetriebe
-Der Zweckverband für die Finanzierung grosser Kulturbetriebe ist eine Körperschaft
-des kantonalen öffentlichen Rechts im Sinn von § 56 des Gemeindegesetzes vom 4. Mai
-20043.
-1
-
-Verbandsmitglieder sind
-a.
-der Kanton Luzern mit einer Beteiligung von 70 Prozent,
-b.
-die Stadt Luzern mit einer Beteiligung von 30 Prozent.
-3
-Der Zweckverband bestimmt die grossen Kulturbetriebe des Kantons Luzern, denen er
-Beiträge ausrichtet, und schliesst mit ihnen Leistungsvereinbarungen ab. Der Beschluss
-des Zweckverbandes, dass einem Kulturbetrieb Beiträge ausgerichtet werden, bedarf der
-Genehmigung des Kantonsrates und der Stadt Luzern. *
-2
-
-Die Ausgaben des Zweckverbands werden von den Mitgliedern im Verhältnis ihrer Beteiligungen getragen. Beitragserhöhungen, die über eine Anpassung an die Teuerung
-hinausgehen, bedürfen der Genehmigung des Kantonsrates und der Stadt Luzern.
-4
-
-Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von
-§ 26 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September
-20104. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet. *
-5
-
-Das Nähere wird nach den Vorgaben des Gemeindegesetzes vom 4. Mai 2004 in den
-Statuten geregelt.
-6
-
-§ 8*
-
-Ausschluss eines Rechtsanspruchs
-Mit Ausnahme der Leistungen nach § 7a besteht kein Rechtsanspruch auf Leistungen
-des Kantons und der Gemeinden.
-1
-
-3
-4
-
-SRL Nr. 150
-SRL Nr. 600 (G 2010 252)
-
-4
-
-Nr. 402
-
-§ 9*
-
-Übergangsbestimmung zur Änderung vom 10. September 2007
-Der Zweckverband beschliesst über die Beiträge ab 2009. Die Finanzierungsanteile
-von Kanton und Stadt Luzern gemäss § 7a kommen ab 2012 zur Anwendung.
-1
-
-Bei der Finanzierung des Kunstmuseums Luzern kommen für die Jahre 2009 bis 2011
-die heutigen Finanzierungsanteile von Kanton und Stadt zur Anwendung.
-2
-
-Bei der Finanzierung des Luzerner Sinfonieorchesters und des Luzerner Theaters werden die Beitragssätze für die Jahre 2009 bis 2011, ausgehend von einer hälftigen Kostentragung von Kanton und Stadt im Jahre 2008, schrittweise den Beitragssätzen gemäss
-§ 7a Absatz 2 angepasst.
-3
-
-§ 10
-
-Inkrafttreten
-Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum5.
-1
-
-5
-
-Die Referendumsfrist lief am 18. November 1994 unbenützt ab (K 1994 3278).
-
-Nr. 402
-
-5
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 2 Abs. 1, a. bis
-§ 3 Abs. 2
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 7 Abs. 1, a. bis
-§ 7 Abs. 3
-§ 7a
-§ 7a Abs. 3
-§ 7a Abs. 5
-§8
-§9
-
-Beschlussdatum
-13.09.1994
-16.03.2015
-12.09.2022
-10.09.2007
-10.09.2007
-10.09.2007
-16.03.2015
-16.03.2015
-10.09.2007
-16.03.2015
-13.09.2010
-10.09.2007
-10.09.2007
-
-Inkrafttreten
-01.01.1995
-01.01.2015
-01.12.2022
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2011
-01.01.2008
-01.01.2008
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 1994 2591 | G 1994 405
-G 2015 163
-G 2022-066
-G 2007 342
-G 2007 342
-G 2007 342
-G 2015 163
-G 2015 163
-G 2007 342
-G 2015 163
-G 2010 252
-G 2007 342
-G 2007 342
-
-6
-
-Nr. 402
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-13.09.1994
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-10.09.2007
-13.09.2010
-16.03.2015
-16.03.2015
-16.03.2015
-16.03.2015
-12.09.2022
-
-Inkrafttreten
-01.01.1995
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.12.2022
-
-Element
-Erlass
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 7a
-§8
-§9
-§ 7a Abs. 5
-§ 2 Abs. 1, a. bis
-§ 7 Abs. 1, a. bis
-§ 7 Abs. 3
-§ 7a Abs. 3
-§ 3 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-
-Fundstelle G
-K 1994 2591 | G 1994 405
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2007 342
-G 2010 252
-G 2015 163
-G 2015 163
-G 2015 163
-G 2015 163
-G 2022-066
+[^1]: GR 1994 384
+[^2]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+[^3]: SRL Nr. 150
+[^4]: SRL Nr. 600 (G 2010 252)
+[^5]: Die Referendumsfrist lief am 18. November 1994 unbenützt ab (K 1994 3278).
