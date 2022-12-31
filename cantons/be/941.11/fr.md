@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211428/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2022)
+du 16.08.2000 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
@@ -23,13 +23,11 @@ vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 1
 arrête:
 
 1 Organisation
-Art. 1
-Surveillance des poids et mesures du canton
+Art. 1 Surveillance des poids et mesures du canton
 1
 Les poids et mesures du canton sont placés sous la surveillance de l'Office
 de l’économie (OEC). *
-Art. 2 *
-Exécution
+Art. 2 * Exécution
 1
 La responsabilité de l’exécution incombe à l'OEC, aux vérificateurs et vérificatrices ainsi qu’à leur personnel assistant. *
 2
@@ -37,8 +35,7 @@ La responsabilité de l’exécution incombe à l'OEC, aux vérificateurs et vé
 L'OEC conclut un contrat de prestations avec les vérificateurs et les vérificatrices et règle l’indemnisation de leurs travaux, pour autant que ceux-ci ne
 soient pas couverts par les émoluments et prévus dans la législation fédérale
 sur la métrologie. *
-Art. 3 *
-Offices de vérification
+Art. 3 * Offices de vérification
 1
 Il existe cinq offices de vérification dans le canton de Berne, auxquels sont
 rattachés les arrondissements de vérification suivants:
@@ -68,8 +65,7 @@ Office de vérification BE+3: communes selon l’annexe 2,
 Office de vérification BE+4: arrondissement administratif de la Haute-Argovie et communes selon l’annexe 3,
 Office de vérification BE+5: arrondissements administratifs du Jura bernois, de Biel-Bienne et du Seeland.
 
-Art. 4
-Organisation des offices de vérification
+Art. 4 Organisation des offices de vérification
 1
 Le vérificateur ou la vérificatrice dirige l'office de vérification.
 2
@@ -78,8 +74,7 @@ Il ou elle peut engager du personnel assistant par un contrat de droit privé.
 Celui-ci détermine en particulier la rémunération du personnel assistant, versée
 par le vérificateur ou la vérificatrice, ainsi que les obligations professionnelles
 spéciales lui incombant. L'engagement doit être approuvé par l'OEC. *
-Art. 5
-Suppléance *
+Art. 5 Suppléance *
 1
 L'OEC règle la suppléance des vérificateurs et des vérificatrices. *
 2–3
@@ -87,15 +82,12 @@ L'OEC règle la suppléance des vérificateurs et des vérificatrices. *
 …*
 
 2 Contrôle a posteriori *
-Art. 6
-Contrôle a posteriori *
+Art. 6 Contrôle a posteriori *
 1
 Les vérificateurs et les vérificatrices procèdent à un contrôle a posteriori,
 conformément à la loi fédérale sur la métrologie, à intervalles réguliers, mais
 au moins tous les quatre ans. *
-Art. 7 *
-
-…
+Art. 7 * …
 
 3 Poursuite pénale
 Art. 8
@@ -122,28 +114,27 @@ d'un recours adressé à la Direction de l’économie, de l’énergie et de l�
 2
 
 La procédure de recours est régie par la loi du 23 mai 1989 sur la procédure
-et la juridiction administratives (LPJA)1). *
+et la juridiction administratives (LPJA)3). *
 
 5 Dispositions finales
-Art. 10
-Abrogation d'un acte législatif
+Art. 10 Abrogation d'un acte législatif
 1
 L'ordonnance du 23 décembre 1981 sur les poids et mesures (RSB 941.11)
 est abrogée.
-Art. 11
-Entrée en vigueur
+Art. 11 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
 A1 Annexe 1: Office de vérification BE+2 (à l'art. 3, lit. b) *
-Art. A1-1 * Office de vérification BE+2
+Art. A1-1 *
+Office de vérification BE+2
 1
 Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg,
 Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Konolfingen, Landiswil, Langnau im
 Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rüschegg, Schangnau, Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald
 (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
 
-1)
+3)
 
 RSB 155.21
 
@@ -152,7 +143,8 @@ RSB 155.21
 4
 
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
-Art. A2-1 * Office de vérification BE+3
+Art. A2-1 *
+Office de vérification BE+3
 1
 Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Dürrenroth, Ferenbalm,
 Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz,
@@ -161,11 +153,13 @@ Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen b. Bern,
 Zollikofen. *
 
 A3 Annexe 3: Office de vérification BE+4 (à l'art. 3, lit. d) *
-Art. A3-1 * Office de vérification BE+4
+Art. A3-1 *
+Office de vérification BE+4
 1
-Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee, Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank,
-Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach,
-Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. Münchenbuchsee, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten,
+Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten,
+Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b.
+Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Berne, le 16 août 2000
 
@@ -412,6 +406,7 @@ Décision
 17.02.2021
 17.02.2021
 20.10.2021
+23.11.2022
 
 6
 Entrée en vigueur
@@ -426,6 +421,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -444,7 +440,9 @@ Art. 8 al. 2
 Art. 9 al. 1
 Art. 9 al. 2
 Art. A2-1 al. 1
+Art. A3-1 al. 1
 
+modifié
 modifié
 modifié
 modifié
@@ -468,6 +466,7 @@ modifié
 21-017
 21-017
 21-089
+22-108
 
 7
 
@@ -712,6 +711,7 @@ Art. A3-1 al. 1
 Art. A3-1 al. 1
 Art. A3-1 al. 1
 Art. A3-1 al. 1
+Art. A3-1 al. 1
 
 16.12.2020
 16.09.2009
@@ -724,6 +724,7 @@ Art. A3-1 al. 1
 13.11.2013
 28.10.2015
 14.10.2020
+23.11.2022
 
 Entrée en vigueur
 01.01.2021
@@ -737,6 +738,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2016
 01.01.2021
+01.01.2023
 
 Modification
 
@@ -753,6 +755,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 20-141
 09-106
@@ -765,3 +768,4 @@ modifié
 13-101
 15-89
 20-104
+22-108

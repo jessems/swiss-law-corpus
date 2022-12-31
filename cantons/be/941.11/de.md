@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211428/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.01.2022)
+vom 16.08.2000 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
@@ -26,13 +26,11 @@ auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
 1 Organisation
-Art. 1
-Aufsicht über das kantonale Mass- und Gewichtswesen
+Art. 1 Aufsicht über das kantonale Mass- und Gewichtswesen
 1
 Das kantonale Mass- und Gewichtswesen steht unter der Aufsicht des Amts
 für Wirtschaft (AWI). *
-Art. 2 *
-Vollzug
+Art. 2 * Vollzug
 1
 Für den Vollzug sind das AWI, die Eichmeisterinnen und Eichmeister sowie
 deren Assistenzpersonal zuständig. *
@@ -41,8 +39,7 @@ deren Assistenzpersonal zuständig. *
 Das AWI schliesst mit den Eichmeisterinnen und Eichmeistern einen Leistungsvertrag ab und regelt die Abgeltung für die Arbeitsaufwendungen, soweit
 diese nicht durch die Gebühren gemäss der Bundesgesetzgebung über das
 Messwesen abgedeckt sind. *
-Art. 3 *
-Eichämter
+Art. 3 * Eichämter
 1
 Im Kanton Bern bestehen fünf Eichämter, denen folgende Eichkreise zugeordnet sind:
 a
@@ -71,8 +68,7 @@ Eichamt BE+4: Verwaltungskreis Oberaargau und Gemeinden gemäss
 Anhang 3,
 Eichamt BE+5: Verwaltungskreise Berner Jura, Biel/Bienne und Seeland.
 
-Art. 4
-Organisation der Eichämter
+Art. 4 Organisation der Eichämter
 1
 Die Eichmeisterin oder der Eichmeister steht dem Eichamt vor.
 2
@@ -80,8 +76,7 @@ Die Eichmeisterin oder der Eichmeister steht dem Eichamt vor.
 Sie oder er kann Assistenzpersonal mittels privatrechtlichem Vertrag anstellen. Dieser bestimmt insbesondere die Entschädigung des Assistenzpersonals
 durch die Eichmeisterin oder den Eichmeister sowie die besonderen dem
 Assistenzpersonal obliegenden Berufspflichten. Die Anstellung bedarf der Genehmigung durch das AWI. *
-Art. 5
-Stellvertretung *
+Art. 5 Stellvertretung *
 1
 Das AWI regelt die Stellvertretung der Eichmeisterinnen und Eichmeister. *
 2–3
@@ -89,14 +84,11 @@ Das AWI regelt die Stellvertretung der Eichmeisterinnen und Eichmeister. *
 …*
 
 2 Nachträgliche Kontrolle *
-Art. 6
-Nachträgliche Kontrolle *
+Art. 6 Nachträgliche Kontrolle *
 1
 Die Eichmeisterinnen und Eichmeister haben die nachträgliche Kontrolle gemäss dem Bundesgesetz über das Messwesen regelmässig, mindestens aber
 alle vier Jahre vorzunehmen. *
-Art. 7 *
-
-…
+Art. 7 * …
 
 3 Strafverfolgung
 Art. 8
@@ -120,20 +112,19 @@ Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des AWI
 kann innert 30 Tagen seit der Eröffnung bei der Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. *
 2
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1). *
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)3). *
 
 5 Schlussbestimmungen
-Art. 10
-Aufhebung eines Erlasses
+Art. 10 Aufhebung eines Erlasses
 1
 Die Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen (BSG 941.11) wird aufgehoben.
-Art. 11
-Inkrafttreten
+Art. 11 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
 A1 Anhang 1: Eichamt BE+2 (zu Art. 3 Bst. b) *
-Art. A1-1 * Eichamt BE+2
+Art. A1-1 *
+Eichamt BE+2
 1
 Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg,
 Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Konolfingen, Landiswil, Langnau im
@@ -141,7 +132,7 @@ Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern
 Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald (BE),
 Walkringen, Wichtrach, Worb, Zäziwil. *
 
-1)
+3)
 
 BSG 155.21
 
@@ -150,7 +141,8 @@ BSG 155.21
 4
 
 A2 Anhang 2: Eichamt BE+3 (zu Art. 3 Bst. c) *
-Art. A2-1 * Eichamt BE+3
+Art. A2-1 *
+Eichamt BE+3
 1
 Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Dürrenroth, Ferenbalm,
 Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz,
@@ -159,11 +151,13 @@ Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen b. Bern,
 Zollikofen. *
 
 A3 Anhang 3: Eichamt BE+4 (zu Art. 3 Bst. d) *
-Art. A3-1 * Eichamt BE+4
+Art. A3-1 *
+Eichamt BE+4
 1
-Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee, Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank,
-Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach,
-Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. Münchenbuchsee, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten,
+Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten,
+Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b.
+Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Bern, 16. August 2000
 
@@ -410,6 +404,7 @@ Beschluss
 17.02.2021
 17.02.2021
 20.10.2021
+23.11.2022
 
 6
 Inkrafttreten
@@ -423,6 +418,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.01.2022
+01.01.2023
 
 Element
 Art. A1-1 Abs. 1
@@ -435,8 +431,10 @@ Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. A2-1 Abs. 1
+Art. A3-1 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -459,6 +457,7 @@ BAG-Fundstelle
 21-017
 21-017
 21-089
+22-108
 
 7
 
@@ -697,6 +696,7 @@ Art. A3-1 Abs. 1
 Art. A3-1 Abs. 1
 Art. A3-1 Abs. 1
 Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
 
 8
 Beschluss
@@ -710,6 +710,7 @@ Beschluss
 13.11.2013
 28.10.2015
 14.10.2020
+23.11.2022
 
 Inkrafttreten
 01.01.2010
@@ -722,6 +723,7 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2021
+01.01.2023
 
 Änderung
 eingefügt
@@ -730,6 +732,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -746,3 +749,4 @@ BAG-Fundstelle
 13-101
 15-89
 20-104
+22-108
