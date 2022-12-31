@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220901-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. September 2022)
+vom 26. Mai 2016 (Stand am 1. Januar 2023)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -152,9 +152,9 @@ Anhang 2
 | RIR0104 | Alarmsysteme Luftverkehr | 4 |
 | RIR0105 | Flugtelemetrie/Flugfernwirken | 3 |
 | RIR0201 | Terrestrische Rundfunksender | 16 |
-| RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 21 |
-| RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 11 |
-| RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 29 |
+| RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 22 |
+| RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 12 |
+| RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 30 |
 | RIR0501 | Digitale zellulare Telefonie | 18 |
 | RIR0503 | Drahtlose Telefone | 9 |
 | RIR0504 | Funkanlagen für Notfalldienste | 11 |
@@ -167,25 +167,26 @@ Anhang 2
 | RIR0702 | Wettersonden | 7 |
 | RIR0703 | Wetterradar | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 17 |
-| RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 18 |
+| RIR0805 | Speiseverbindungen (Feeder Links) | 1 |
+| RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 18 |
+| RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 19 |
 | RIR0809 | Satellitennavigationssysteme (RNSS) | 4 |
 | RIR1001 | Alarmanlagen | 12 |
 | RIR1002 | Eisenbahnanwendungen | 11 |
 | RIR1003 | Suchen, Verfolgen und Erfassen von Daten | 17 |
-| RIR1004 | Funkortung | 16 |
+| RIR1004 | Funkortung | 17 |
 | RIR1005 | Induktive Anwendungen | 13 |
-| RIR1006 | Drahtlose Anwendungen im Gesundheitswesen | 18 |
+| RIR1006 | Drahtlose Anwendungen im Gesundheitswesen | 19 |
 | RIR1007 | Modell-Fernsteuerungen | 9 |
 | RIR1008 | Allgemeiner Kurzstreckenfunk | 22 |
 | RIR1009 | Drahtlose Mikrofonanlagen | 25 |
-| RIR1010 | Breitband-Datenübertragungssysteme | 18 |
+| RIR1010 | Breitband-Datenübertragungssysteme | 19 |
 | RIR1011 | Hochfrequenz-Identifikationsanlagen (RFID) | 12 |
 | RIR1012 | Transport- und Verkehrstelematik (TTT) | 16 |
 | RIR1013 | Drahtlose Audioanlagen | 16 |
 | RIR1021 | Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen | 12 |
 | RIR1023 | Ultra-Breitband-Anwendungen (UWB) | 11 |
-| RIR1101 | Amateurfunkanlagen | 13 |
+| RIR1101 | Amateurfunkanlagen | 14 |
 | RIR1102 | CB-Funkanlagen | 9 |
 | RIR1108 | Funkortung (zivil) | 9 |
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220901-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° settembre 2022)
+del 26 maggio 2016 (Stato 1° gennaio 2023)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -153,9 +153,9 @@ Allegato 2
 | RIR0104 | Sistemi d’emergenza aeronautica | 4 |
 | RIR0105 | Telemetria/telecomando aeronautica | 3 |
 | RIR0201 | Emittenti di radiodiffusione terrestre | 16 |
-| RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 21 |
-| RIR0301 | Ponti radio punto a multipunto | 11 |
-| RIR0302 | Ponti radio punto a punto | 29 |
+| RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 22 |
+| RIR0301 | Ponti radio punto a multipunto | 12 |
+| RIR0302 | Ponti radio punto a punto | 30 |
 | RIR0501 | Telefonia digitale cellulare | 18 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
@@ -168,25 +168,26 @@ Allegato 2
 | RIR0702 | Sonde meteorologiche | 7 |
 | RIR0703 | Radar meteorologici | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 17 |
-| RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 18 |
+| RIR0805 | Collegamenti di alimentazione (Feeder Links) | 1 |
+| RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 18 |
+| RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 19 |
 | RIR0809 | Sistemi di navigazione satellitare (RNSS) | 4 |
 | RIR1001 | Sistemi d’allarme | 12 |
 | RIR1002 | Applicazioni ferroviarie | 11 |
 | RIR1003 | Ricerca, seguito ed acquisizione di dati | 17 |
-| RIR1004 | Radiodeterminazione | 16 |
+| RIR1004 | Radiodeterminazione | 17 |
 | RIR1005 | Applicazioni induttive | 13 |
-| RIR1006 | Applicazioni senza filo nel settore sanitario | 18 |
+| RIR1006 | Applicazioni senza filo nel settore sanitario | 19 |
 | RIR1007 | Telecomandi di modelli ridotti | 9 |
 | RIR1008 | Applicazioni non specifiche a corta portata | 22 |
 | RIR1009 | Microfoni senza filo | 25 |
-| RIR1010 | Sistemi di trasmissione dati a banda larga | 18 |
+| RIR1010 | Sistemi di trasmissione dati a banda larga | 19 |
 | RIR1011 | Identificazione tramite radiofrequenza (RFID) | 12 |
 | RIR1012 | Telematica dei trasporti e del traffico (TTT) | 16 |
 | RIR1013 | Applicazioni audio senza filo | 16 |
 | RIR1021 | Telecomando, trasmissione di dati e telemetria a potenza elevata | 12 |
 | RIR1023 | Applicazioni a banda ultra larga (UWB) | 11 |
-| RIR1101 | Impianti per radioamatori | 13 |
+| RIR1101 | Impianti per radioamatori | 14 |
 | RIR1102 | Impianti di radiocomunicazione CB | 9 |
 | RIR1108 | Radiolocalizzazione (civile) | 9 |
 
