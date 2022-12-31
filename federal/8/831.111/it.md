@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>concernente l’assicurazione facoltativa <br>per la vecchiaia, i superstiti e l’invalidità
 
-(OAF)**[^1]**
+(OAF)[^1]
 
-del 26 maggio 1961 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 26 maggio 1961 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -109,18 +109,18 @@ Sono reputati aver pagato contributi propri, a condizione che il coniuge abbia v
 - a. i coniugi senza attività lucrativa di assicurati che esercitano un’attività lucrativa;
 - b. gli assicurati che collaborano nell’azienda del coniuge, se non percepiscono un salario in contanti.
 
-**Art. 13**b*[^28]* Aliquota di contribuzione per l’AVS/AI
+###### Art. 13b[^28] Aliquota di contribuzione per l’AVS/AI
 
-<sup>1</sup> I contributi degli assicurati che esercitano un’attività lucrativa ammontano al 10,1 per cento del reddito determinante. Gli assicurati devono versare almeno il contributo minimo di 958 franchi annui.
+<sup>1</sup> I contributi degli assicurati che esercitano un’attività lucrativa ammontano al 10,1 per cento del reddito determinante. Gli assicurati devono versare almeno il contributo minimo di 980 franchi annui.
 
-<sup>2</sup> Gli assicurati che non esercitano un’attività lucrativa pagano un contributo, compreso tra 958 e 23 950 franchi annui, sulla base della loro sostanza e del reddito conseguito in forma di rendita. Il contributo è calcolato come segue:
+<sup>2</sup> Gli assicurati che non esercitano un’attività lucrativa pagano un contributo, compreso tra 980 e 24 500 franchi annui, sulla base della loro sostanza e del reddito conseguito in forma di rendita. Il contributo è calcolato come segue:
 
 | Sostanza o reddito annuo conseguito in forma di rendita moltiplicato per 20 Franchi |  | Contributo annuo (AVS+AI) Franchi | Supplemento per ogni 50 000 franchi ulteriori di sostanza o di reddito conseguito in forma di rendita moltiplicato per 20 Franchi |
 |---|---|---|---|
-| meno di | 550 000 | 958 | – |
-|  | 550 000 | 1 010 | 101 |
-|  | 1 750 000 | 3 434 | 151,50 |
-|  | 8 550 000 e oltre | 23 950 | – |
+| fino a | 590 000 | 980 | – |
+| a partire da | 590 000 | 1 090.80 | 101 |
+| a partire da | 1 740 000 | 3 413.80 | 151.50 |
+| a partire da | 8 740 000 | 24 500 | – |
 
 ###### Art. 14[^29] Base di calcolo dei contributi, anno contributivo
 
@@ -134,7 +134,7 @@ Sono reputati aver pagato contributi propri, a condizione che il coniuge abbia v
 
 Durante l’anno contributivo gli assicurati possono versare periodicamente acconti.
 
-###### Art. 14b[^32] Fissazione dei contributi(S (Stato 1° gennaio 2021), compensazione e taermine di pagamento
+###### Art. 14b[^32] Fissazione dei contributi(S (Stato 1° gennaio 2023), compensazione e taermine di pagamento
 
 <sup>1</sup> Gli assicurati devono fornire alla Cassa di compensazione i dati necessari alla fissazione dei contributi entro il 31 marzo dell’anno successivo all’anno contributivo.[^33]
 
@@ -242,7 +242,7 @@ Allegato
 
 Gli articoli 3, 4, 5, 13 capoverso 1, 16 capoverso 2, 20 capoverso 1 e 21 capoverso 2 (stato 17 ottobre 2006), menzionati nelle disposizioni transitorie della modifica del 16 marzo 2007, hanno il tenore seguente:
 
-Art. 3 Competenze delle rappresentanze svizzere*[^61]*
+Art. 3 Competenze delle rappresentanze svizzere[^61]
 
 <sup>1</sup> Le rappresentanze svizzere trattano gli affari concernenti le persone della loro circoscrizione consolare e corrispondono, a tal fine, direttamente con la Cassa di compensazione; i loro compiti sono in particolare:[^62]
 
@@ -266,7 +266,7 @@ Art. 4 Rimborso delle spese e rapporti d’ispezione
 
 <sup>2bis</sup> L’ispezione dei servizi AVS/AI è affidata alla Cassa di compensazione.[^70]
 
-Art. 5*[^71]* Obbligo di fornire informazioni
+Art. 5[^71] Obbligo di fornire informazioni
 
 Gli assicurati sono tenuti a fornire alla rappresentanza svizzera, al servizio AVS/AI, alla Cassa di compensazione e all’Ufficio AI per gli assicurati residenti all’estero tutte le informazioni necessarie all’applicazione dell’assicurazione facoltativa e, a richiesta, a comprovarne l’esattezza mediante documenti giustificativi.
 
@@ -313,7 +313,7 @@ Art. 21 cpv. 2
 [^25]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
 [^26]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5633).
 [^27]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5633).
-[^28]: Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4613).
+[^28]: Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 605).
 [^29]: Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
 [^30]: RS 831.101
 [^31]: Introdotto dal n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).

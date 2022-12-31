@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>concernant l’assurance-vieillesse, survivants et invalidité facultative
 
-(OAF)**[^1]**
+(OAF)[^1]
 
-du 26 mai 1961 (Etat le 1<sup>er</sup> janvier 2021)
+du 26 mai 1961 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -111,16 +111,16 @@ Sont réputés avoir payé eux-mêmes des cotisations, pour autant que leur conj
 
 ###### Art. 13b[^30] Taux de cotisation AVS/AI
 
-<sup>1</sup> Les cotisations des assurés exerçant une activité lucrative sont égales à 10,1 % du revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de 958 francs par an.
+<sup>1</sup> Les cotisations des assurés exerçant une activité lucrative sont égales à 10,1 % du revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de 980 francs par an.
 
-<sup>2</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise entre 958 francs et 23 950 francs par an, déterminée sur la base de leur fortune et du revenu acquis sous forme de rente. La cotisation se calcule comme suit:
+<sup>2</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise entre 980 francs et 24 500 francs par an, déterminée sur la base de leur fortune et du revenu acquis sous forme de rente. La cotisation se calcule comme suit:
 
 | Fortune ou revenu annuel acquis sous forme de rente, multiplié par 20 fr. |  | Cotisation annuelle (AVS + AI) fr. | Supplément pour chaque tranche supplémentaire de 50 000 francs de fortune ou de revenu acquis sous forme de rente, multiplié par 20 fr. |
 |---|---|---|---|
-| moins de | 550 000 | 958 | – |
-|  | 550 000 | 1 010 | 101 |
-|  | 1 750 000 | 3 434 | 151,50 |
-|  | 8 550 000 et plus | 23 950 | – |
+| moins de | 590 000 | 980 | – |
+| dès | 590 000 | 1090,80 | 101 |
+| dès | 1 740 000 | 3413,80 | 151,50 |
+| dès | 8 740 000 | 24 500 | – |
 
 ###### Art. 14[^31] Calcul des cotisations, année de cotisation
 
@@ -242,11 +242,11 @@ Annexe
 
 La teneur, au 17 octobre 2006, des art. 3, 4, 5, 13, al. 1, 16, al. 2, 20, al. 1, et 21, al. 2, mentionnés dans les dispositions transitoires relatives à la modification du 16 mars 2007, est la suivante:
 
-Art. 3 Attributions des représentations suisses*[^64]*1 Les représentations suisses règlent les affaires concernant les personnes relevant de leur circonscription consulaire et traitent à cet effet directement avec la caisse de compensation; leurs attributions sont notamment les suivantes:[^65]a. recevoir les déclarations d’adhésions et vérifier les indications qu’elles contiennent;b. tenir le rôle des personnes assurées facultativement;c.[^66] fixer les cotisations;d. percevoir les cotisations, en tant qu’elles ne sont pas versées directement à la caisse de compensation;e. recevoir les demandes de prestations d’assurance et collaborer à l’examen du bien-fondé de ces demandes;f.[^67] payer à l’étranger les prestations en espèces si celles-ci ne sont pas versées directement par la caisse de compensation;g.[^68] régler avec la caisse de compensation les comptes concernant les cotisations et les prestations en espèces.2 Les attributions mentionnées à l’al. 1 peuvent être confiées à un centre commun à plusieurs représentations suisses appelé ci-après «service AVS/AI».[^69]
+Art. 3 Attributions des représentations suisses[^64]1 Les représentations suisses règlent les affaires concernant les personnes relevant de leur circonscription consulaire et traitent à cet effet directement avec la caisse de compensation; leurs attributions sont notamment les suivantes:[^65]a. recevoir les déclarations d’adhésions et vérifier les indications qu’elles contiennent;b. tenir le rôle des personnes assurées facultativement;c.[^66] fixer les cotisations;d. percevoir les cotisations, en tant qu’elles ne sont pas versées directement à la caisse de compensation;e. recevoir les demandes de prestations d’assurance et collaborer à l’examen du bien-fondé de ces demandes;f.[^67] payer à l’étranger les prestations en espèces si celles-ci ne sont pas versées directement par la caisse de compensation;g.[^68] régler avec la caisse de compensation les comptes concernant les cotisations et les prestations en espèces.2 Les attributions mentionnées à l’al. 1 peuvent être confiées à un centre commun à plusieurs représentations suisses appelé ci-après «service AVS/AI».[^69]
 
 Art. 4 Remboursement des frais et rapports d’inspection1 Les dépenses supplémentaires des représentations suisses (frais de personnel et de matériel) occasionnées par l’application de l’art. 3, al. 1, sont remboursées à forfait au Département fédéral des affaires étrangères et mises à la charge de la caisse de compensation.[^70]1bis Les frais de personnel et de matériel des services AVS/AI sont remboursés à leur montant effectif au Département fédéral des affaires étrangères par la caisse de compensation.[^71]2 Les rapports d’inspection au Département fédéral des affaires étrangères fourniront, à l’Office fédéral des assurances sociales et à la caisse de compensation, des renseignements sur la gestion de l’assurance facultative par les représentations suisses.[^72]2bis La caisse de compensation est chargée de procéder aux inspections auprès des services AVS/AI.[^73]
 
-Art. 5*[^74]* Obligation de renseignerLes assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous les renseignements nécessaires à l’application de l’assurance facultative; sur demande, ils établiront par pièces l’exactitude de leurs indications.
+Art. 5[^74] Obligation de renseignerLes assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous les renseignements nécessaires à l’application de l’assurance facultative; sur demande, ils établiront par pièces l’exactitude de leurs indications.
 
 Art. 13, al. 11 Les assurés sont exclus de l’assurance facultative s’ils n’ont pas acquitté entièrement les cotisations dues pour une année civile jusqu’au 31 décembre de l’année civile suivante. Il en va de même s’ils ne remettent pas à la représentation suisse, au service AVS/AI ou à la caisse de compensation jusqu’au 31 décembre de l’année suivante les justificatifs qui leur ont été demandés.[^75]
 
@@ -285,7 +285,7 @@ Art. 21, al. 22 Les certificats doivent en règle générale être attestés par
 [^27]: Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2828).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5633).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5633).
-[^30]: Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4613).
+[^30]: Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 605).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 1359).
 [^32]: RS 831.101
 [^33]: Introduit par le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 1359).
