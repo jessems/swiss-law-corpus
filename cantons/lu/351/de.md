@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2022-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/3928/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.06.2022)
+vom 06.04.2004 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^3],
+gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4<sup>sexies</sup> Absatz 3, 4<sup>septies</sup> Absatz 4, 4<sup>octies</sup> Absatz 3, 4<sup>novies</sup> Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^3],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes, \*
 
@@ -66,6 +66,86 @@ beschliesst:
 
 <sup>2</sup> Innerhalb des Departementssekretariates sind einzig die Mitarbeitenden der Anlaufstelle Kantonales Bedrohungsmanagement berechtigt, die Personendaten gemäss § 13b des Gesetzes über die Luzerner Polizei einzusehen und zu bearbeiten.
 
+###### § 3b \* Betrieb von Analysesystemen im Bereich der seriellen Kriminalität
+
+<sup>1</sup> Analysesysteme zur seriellen Kriminalität unterstützen die Luzerner Polizei dabei, Deliktserien oder Tendenzen zu solchen Serien sowie Wiederholungstäterinnen und -täter zu erkennen und in der Folge polizeiliche Massnahmen darauf abzustimmen. Die Ergebnisse der Analyse dürfen in Echtzeit auf verschiedenen elektronischen Geräten angezeigt werden.
+
+<sup>2</sup> In den Analysesystemen können folgende Kategorien von Daten bearbeitet werden:
+
+- a. Angaben zum Ereignis und zum Ereignisort,
+- b. Angaben zum Tatvorgehen und zu den Tatmitteln, bei Cyberdelikten insbesondere zur Hard-, Soft- und Malware,
+- c. Angaben zur bekannten und unbekannten Täterschaft und zu verdächtigen Personen, insbesondere:
+  -  Namen sowie Vor-, Alias- und Elternnamen,
+  -  Geburtsdatum,
+  -  Identifikationsnummer in Ausweispapieren,
+  -  Heimat- und Geburtsort sowie Nationalität,
+  -  Wohnadressen und elektronische Adressen,
+  -  Angaben zu Kommunikationsmitteln,
+  -  Geschlecht,
+  -  Fotos,
+  -  biometrische Daten, wie Fingerabdrücke und Gesichtserkennungsdaten,
+  -  Haar-, Augen- und Hautfarbe sowie weitere Erkennungsmerkmale,
+- d. Angaben zu analogen und digitalen Spuren,
+- e. Prozesskontrollnummern gemäss Artikel 8 Absatz 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^13],
+- f. Angaben zu geschädigten natürlichen und juristischen Personen, wie:
+  -  Namen und Vornamen,
+  -  Geburtsdatum,
+  -  Geschlecht,
+  -  Angaben zu Kommunikationsmitteln,
+  -  bei juristischen Personen: Firma und Sitz,
+- g. Angaben zum Deliktsgut,
+- h. Angaben zu Fahrzeugen, die in einem Zusammenhang mit dem Ereignis stehen könnten,
+- i. Angaben zu Fallverbindungen zwischen Ereignissen,
+- j. Angaben zu Informationsquellen,
+- k. Ereignisbilder,
+- l. Informationen zu Zahlungsmitteln und zum Geldfluss,
+- m. Zugangsdaten zu Datenbearbeitungssystemen,
+- n. Verfahrensdaten.
+
+<sup>3</sup> Ausschliesslich Angehörige der Luzerner Polizei mit spezialisierter Ausbildung sind berechtigt, in den Analysesystemen Daten zu bearbeiten. Die übrigen Angehörigen der Luzerner Polizei dürfen lediglich von den Analyseergebnissen Kenntnis nehmen.
+
+###### § 3c \* Gemeinsamer Betrieb von Einsatzleitzentralen
+
+<sup>1</sup> Zum gemeinsamen Betrieb von Einsatzleitzentralen dürfen Personendaten aus den folgenden Datenbearbeitungssystemen mit den Polizeikorps anderer Kantone ausgetauscht und bearbeitet werden:
+
+- a. Einsatzleitsystem,
+- b. Geografisches Informationssystem (GIS) mit markierten Standorten der Einsatzmittel in Echtzeit,
+- c. Systeme zur Darstellung von Lagebildern,
+- d. Systeme der Verkehrs- und Videoüberwachung,
+- e. Notruftelefonie,
+- f. Datensammlungen zur Abschätzung der Gefährlichkeit von Personen,
+- g. Dienstpläne der Polizeikorps.
+
+###### § 3d \* Polizeilicher Informationssystem-Verbund des Bundes und der Kantone
+
+<sup>1</sup> Der Datenaustausch im Rahmen des polizeilichen Informationssystem-Verbundes des Bundes und der Kantone erfolgt in den folgenden Systemen:
+
+- a. polizeiliche Abfrageplattform des Bundes und der Kantone als Informationsdrehscheibe für das Abrufen von kantonalen, nationalen und internationalen Daten über Personen, Fahrzeuge, Sachen und deren Vorgänge,
+- b. Ermittlungssystem des Bundes für den Austausch von Daten über Vorermittlungen und Ermittlungen innerhalb von Strafverfahren sowie für die Koordination von interkantonalen oder internationalen Ermittlungsmassnahmen.
+
+<sup>2</sup> Von den kantonalen Datenbanken über Personen, Fahrzeuge, Sachen und deren Vorgänge können diejenigen Kategorien von Daten ausgetauscht werden, welche die Polizeien zur Erfüllung ihrer Aufgaben benötigen. Von den kantonalen Datenbanken über Vorermittlungen und Ermittlungen innerhalb von Strafverfahren können die Datenkategorien nach § 3b Absatz 2 dieser Verordnung ausgetauscht werden. Im Übrigen richtet sich der Inhalt der Datenbanken, deren Daten ausgetauscht werden können, nach dem Bundesrecht.
+
+<sup>3</sup> Die Angehörigen der Luzerner Polizei haben Zugriff auf die polizeiliche Abfrageplattform nach Absatz 1a, soweit sie Zugriffsberechtigung zu den einzelnen Systemen haben. Die Zugriffsberechtigungen auf das Ermittlungssystem des Bundes sind im Bundesrecht geregelt.
+
+###### § 3e \* Systeme zur Darstellung von Lagebildern
+
+<sup>1</sup> In einem System zur Darstellung von Lagebildern wird die Gesamtheit der Zustände sowie deren mögliche Entwicklungen in den Bereichen Umwelt, Gefahren, Bedrohung, polizeiliche Mittel und Mittel der Blaulichtorganisationen von anderen Kantonen dargestellt. Das Lagebild darf in Echtzeit auf verschiedenen elektronischen Geräten angezeigt werden.
+
+<sup>2</sup> In den Systemen zur Darstellung von Lagebildern können folgende Kategorien von Daten bearbeitet werden:
+
+- a. Informationen zu Ereignissen, stationären Objekten und Veranstaltungen, einschliesslich Bewilligungen der Polizei oder von Dritten,
+- b. Verkehrslage und Baustellenmanagement,
+- c. Informationen zum Einsatz und zur Verfügbarkeit der polizeilichen Mittel,
+- d. aktuelle Brennpunkte der Polizeiarbeit,
+- e. statistische Zahlen, Analyseergebnisse und Handlungsempfehlungen zu Seriendelikten oder zum Eigenschutz,
+- f. Lageberichte von Partnerorganisationen,
+- g. Fahndungen und Angaben zu vermissten Personen,
+- h. Wegweisungen,
+- i. Bewachungsaufträge,
+- j. Lagerapport für die strategische Polizeiführung.
+
+<sup>3</sup> Die Luzerner Polizei legt die Zugriffsberechtigungen auf Inhalte des Lagebildes für die einzelnen Benutzerrollen in einem Informationssicherheits- und Datenschutzkonzept fest. Als intern klassifizierte Inhalte können von allen Angehörigen der Luzerner Polizei eingesehen werden, die Zugriff auf die Stammdatenbank der Luzerner Polizei haben. Die Einsicht in sensible Daten, namentlich in besonders schützenswerte Personendaten, sowie weiter gehende Datenbearbeitungsrechte sind speziell bezeichneten Angehörigen der Luzerner Polizei vorbehalten.
+
 # 2 Dienstrechtliche Vorschriften
 
 ###### § 4 Aufnahmebedingungen Polizeikorps
@@ -93,7 +173,7 @@ beschliesst:
 
 ###### § 7 Besoldung
 
-<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^13].
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^14].
 
 # 3 Organisation
 
@@ -211,7 +291,7 @@ beschliesst:
 
 ###### § 13 \* Einvernahme von Zeuginnen und Zeugen
 
-<sup>1</sup> Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^14]; StPO).
+<sup>1</sup> Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^15]; StPO).
 
 ###### § 13a \* Längere vorläufige Festnahme wegen Übertretung
 
@@ -231,8 +311,8 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^15],
-- b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003[^16].
+- a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^16],
+- b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003[^17].
 
 ###### § 16 Inkrafttreten
 
@@ -248,6 +328,7 @@ G 2004 293
 | Erlasstitel | 14.12.2010 | 01.01.2011 | geändert | G 2010 358 |
 | Ingress | 21.01.2011 | 01.02.2011 | geändert | G 2011 47 |
 | Ingress | 04.09.2018 | 01.10.2018 | geändert | G 2018-051 |
+| Ingress | 06.12.2022 | 01.01.2023 | geändert | G 2022-081 |
 | § 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 378 |
 | § 1 Abs. 2 | 21.01.2011 | 01.02.2011 | geändert | G 2011 47 |
 | § 2 | 11.06.2004 | 01.07.2004 | geändert | G 2004 331 |
@@ -262,6 +343,10 @@ G 2004 293
 | § 2 Abs. 7 | 04.09.2018 | 01.10.2018 | eingefügt | G 2018-051 |
 | § 2a | 04.09.2018 | 01.10.2018 | eingefügt | G 2018-051 |
 | § 3a | 04.09.2018 | 01.10.2018 | eingefügt | G 2018-051 |
+| § 3b | 06.12.2022 | 01.01.2023 | eingefügt | G 2022-081 |
+| § 3c | 06.12.2022 | 01.01.2023 | eingefügt | G 2022-081 |
+| § 3d | 06.12.2022 | 01.01.2023 | eingefügt | G 2022-081 |
+| § 3e | 06.12.2022 | 01.01.2023 | eingefügt | G 2022-081 |
 | § 4 Abs. 1, b. | 20.11.2007 | 01.01.2008 | geändert | G 2007 378 |
 | § 4 Abs. 2 | 27.11.2018 | 01.01.2019 | geändert | G 2018-097 |
 | § 5 | 20.11.2007 | 01.01.2008 | geändert | G 2007 378 |
@@ -367,6 +452,11 @@ G 2004 293
 | 09.12.2020 | 01.01.2021 | § 9 Abs. 1, g., 1. | geändert | G 2020-099 |
 | 28.09.2021 | 01.11.2021 | § 5 Abs. 1, b. | geändert | G 2021-067 |
 | 05.07.2022 | 01.06.2022 | § 2 Abs. 2, a. | geändert | G 2022-037 |
+| 06.12.2022 | 01.01.2023 | Ingress | geändert | G 2022-081 |
+| 06.12.2022 | 01.01.2023 | § 3b | eingefügt | G 2022-081 |
+| 06.12.2022 | 01.01.2023 | § 3c | eingefügt | G 2022-081 |
+| 06.12.2022 | 01.01.2023 | § 3d | eingefügt | G 2022-081 |
+| 06.12.2022 | 01.01.2023 | § 3e | eingefügt | G 2022-081 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
@@ -380,7 +470,8 @@ G 2004 293
 [^10]: SRL Nr. 354
 [^11]: SR 121
 [^12]: SR 780.1
-[^13]: SRL Nr. 73a
-[^14]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^15]: G 1998 244 (SRL Nr. 351)
-[^16]: G 2003 410 (SRL Nr. 352)
+[^13]: SR 363
+[^14]: SRL Nr. 73a
+[^15]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^16]: G 1998 244 (SRL Nr. 351)
+[^17]: G 2003 410 (SRL Nr. 352)
