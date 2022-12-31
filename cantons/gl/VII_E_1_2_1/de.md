@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/2/1"
 title: "Verordnung über den Vollzug der Energiegesetzgebung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/194262/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7581"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII E/1/2/1
 Verordnung über den Vollzug der
 Energiegesetzgebung *
-Vom 4. September 2001 (Stand 1. September 2014)
+Vom 4. September 2001 (Stand 1. Januar 2023)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung, das Energiegesetz vom 7. Mai 2000 und die Verordnung vom 27. Juni 2001 zum Energiegesetz1), *
@@ -62,8 +62,8 @@ Energieversorgung
 
 Das Departement Bau und Umwelt ist zuständig für die Bewilligung der
 Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit
-einer elektrischen Leistung von mehr als 200 kW bis 1 MW (Art. 3 Abs. 1
-Energiegesetz).
+einer elektrischen Leistung von mehr als 200 Kilowatt bis 1 Megawatt
+(Art. 5 Abs. 4a Energiegesetz). *
 1
 
 1)
@@ -122,10 +122,11 @@ Art. 2a *
 
 2
 
-……
+…
 
 VII E/1/2/1
-3. Wärmeschutz von Gebäuden *
+3. Bestehende Gebäude und Neubauten *
+3.1. Wärmeschutz von Gebäuden *
 Art. 3 *
 
 Anforderungen und Nachweis winterlicher Wärmeschutz
@@ -133,8 +134,7 @@ Anforderungen und Nachweis winterlicher Wärmeschutz
 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen, Gewächshäusern und Traglufthallen – nach den Absätzen 2–4.
 2
 Für den Nachweis eines ausreichenden Wärmeschutzes sind in der Norm
-SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009, zwei Verfahren
-definiert. Diese sind mit folgenden Einschränkungen anzuwenden:
+SIA 380/1 «Heizwärmebedarf», Ausgabe 2016, zwei Verfahren definiert. Diese sind mit folgenden Einschränkungen anzuwenden: *
 a.
 Einhaltung von Einzelanforderungen an die Wärmedämmung der
 einzelnen Teile der Gebäudehülle:
@@ -150,9 +150,11 @@ Einhaltung einer Systemanforderung in Form eines spezifischen
 Heizwärmebedarfs: die Berechnung der Anforderung erfolgt mit
 den Werten gemäss Anhang 4.
 3
-Beim Systemnachweis sind für den ganzen Kanton die Daten der Klimastation Glarus zu verwenden (Anhang 1). Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt
-der mit den Werten von Anhang 4 errechnete Grenzwert für eine Jahresmitteltemperatur von 8,5° C. Er wird um 8 Prozent pro K höhere oder tiefere
-Jahresmitteltemperatur der Klimastation reduziert bzw. erhöht.
+Beim Systemnachweis sind für den ganzen Kanton die Daten der Klimastation Glarus zu verwenden. Auf eine Klimakorrektur der Grenzwerte bei den
+Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt der mit den
+Werten von Anhang 4 errechnete Grenzwert für den Heizwärmebedarf QH,li
+für eine Jahresmitteltemperatur von 9,4 Grad Celsius. Die Anpassung des
+Grenzwerts für die spezifische Heizleistung PH,li erfolgt entsprechend der Abweichung der Auslegungstemperatur zu minus 8 Grad Celsius. *
 4
 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
 umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung
@@ -170,24 +172,25 @@ Der sommerliche Wärmeschutz von Gebäuden ist nachzuweisen.
 Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die
 Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der
 Technik einzuhalten.
-3
-Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik einzuhalten.
 1
 2
 
 3
 
 VII E/1/2/1
+Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik einzuhalten.
+3
+
 Art. 3b *
 
 Befreiung / Erleichterungen
 
 Erleichterungen von den Anforderungen an den winterlichen Wärmeschutz
 der Gebäudehülle gemäss Artikel 3 sind möglich bei:
-a.
-Gebäuden, die auf weniger als 10° C aktiv beheizt werden, ausgenommen Kühlräume;
-b.
-Kühlräumen, die nicht auf unter 8° C aktiv gekühlt werden;
+a. *
+Gebäuden, die auf weniger als 10 Grad Celsius aktiv beheizt werden, ausgenommen Kühlräume;
+b. *
+Kühlräumen, die nicht auf unter 8 Grad Celsius aktiv gekühlt werden;
 c.
 Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
 (provisorische Bauten).
@@ -197,198 +200,483 @@ Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere
 Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
 3
 Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss Artikel 3a sind befreit:
-a.
-Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
-(provisorische Bauten);
+a. *
+Gebäude, deren Baubewilligung auf maximal drei Jahre befristet
+ist (provisorische Gebäude);
 b.
 Umnutzungen, wenn damit keine Räume neu unter Artikel 3a fallen;
-c.
+c. *
 Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten
-wird.
+wird und die Behaglichkeit gewährleistet ist;
+d. *
+Gebäude der Kategorie XII und Räume, welche nicht dem längeren
+Aufenthalt von Personen dienen (unter einer Stunde pro Tag);
+e. *
+Bauteile, die aus betrieblichen Gründen nicht ausgerüstet werden
+können.
 1
 
 Art. 4
 
 Kühlräume
 
-Bei Kühlräumen, die auf weniger als 8° C gekühlt werden, darf der mittlere
-Wärmezufluss durch die umschliessenden Bauteile 5 W/m² nicht überschreiten. Für die entsprechende Berechnung ist von der Auslegungstemperatur
-des Kühlraumes einerseits und den folgenden Umgebungstemperaturen
-andererseits auszugehen: *
+Bei Kühlräumen, die auf weniger als 8 Grad Celsius gekühlt werden, darf
+der mittlere Wärmezufluss durch die umschliessenden Bauteile 5 Watt pro
+Quadratmeter nicht überschreiten. Für die entsprechende Berechnung ist
+von der Auslegungstemperatur des Kühlraumes einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen: *
 a.
 in beheizten Räumen: Auslegungstemperatur für die Beheizung;
-b.
-gegen Aussenklima: 20° C;
-c.
-gegen Erdreich oder ungeheizte Räume: 10° C.
+b. *
+gegen Aussenklima: 20 Grad Celsius;
+c. *
+gegen Erdreich oder ungeheizte Räume: 10 Grad Celsius.
 2
-Für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen sind die
-Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U ≤ 0,15 W/m²K einhalten.
+Für Kühl- und Tiefkühlräume mit weniger als 30 Kubikmeter Nutzvolumen
+sind die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile
+einen mittleren U-Wert kleiner oder gleich 0,15 Watt pro Quadratmeter Kelvin einhalten. *
 1
 
+4
+
+VII E/1/2/1
 Art. 5 *
 
 Gewächshäuser und beheizte Traglufthallen
 
-Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss Empfehlung EnFK «Beheizte Gewächshäuser».
+Für Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten
+werden müssen, gelten die Anforderungen gemäss Empfehlung EnFK «Beheizte Gewächshäuser». *
 2
 Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung
 EnFK «Beheizte Traglufthallen».
 1
 
+3.2. Wärmebedarf von Neubauten *
+Art. 5a *
+
+Anforderungen an Neubauten
+
+Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung
+und Klimatisierung in Neubauten darf die Werte nach Anhang 4a nicht überschreiten.
+2
+Bei den Gebäudekategorien VI und XI gilt die Anforderung ohne Berücksichtigung des Bedarfs für Warmwasser. Bei Vorhaben der Kategorien VI, XI
+und XII sind mindestens 20 Prozent der Energie für die Wassererwärmung
+aus erneuerbarer Energie zu decken. Bei Neubauten der öffentlichen Hand
+beträgt der Mindestanteil 90 Prozent. Bei Vorhaben der Gebäudekategorien
+XII ist die Nutzung der Abwärme aus Fortluft, Bade- und Duschwasser zu
+optimieren.
+3
+Die Höhenkorrektur für die Klimastation Glarus beträgt 0 Kilowattstunden
+pro Quadratmeter.
 4
+Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden.
+5
+Erweiterungen von bestehenden Gebäuden sind von den Anforderungen
+gemäss Absatz 1 befreit, wenn die neu geschaffene Energiebezugsfläche:
+a.
+weniger als 50 Quadratmeter beträgt; oder
+b.
+maximal 20 Prozent der Energiebezugsfläche des bestehenden
+Gebäudeteiles und nicht mehr als 1000 Quadratmeter beträgt.
+1
+
+Art. 5b *
+
+Berechnungsregeln
+
+Zur Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser, Lüftung und Klimatisierung wird der Nutzwärmebedarf für Heizung Q h,eff
+und Warmwasser QW mit den Nutzungsgraden η der gewählten Wärmeer zeugungen dividiert und mit dem Gewichtungsfaktor g der eingesetzten
+Energieträger multipliziert sowie der ebenfalls mit dem entsprechenden
+Gewichtungsfaktor g gewichtete Elektrizitätsaufwand für Lüftung und Klimatisierung ELK addiert.
+2
+Es wird nur die dem Gebäude zugeführte hochwertige Energie für Raumheizung, Warmwasser, Lüftung und Raumklimatisierung in den Energiebedarf eingerechnet. Die nutzungsabhängigen Prozessenergien werden nicht
+in den Energiebedarf eingerechnet.
+1
+
+5
 
 VII E/1/2/1
-4. Anforderung an haustechnische Anlagen *
+Elektrizität aus Eigenstromerzeugung wird nicht in die Berechnung des
+gewichteten Energiebedarfs einbezogen. Ausgenommen ist Elektrizität aus
+Wärme-Kraft-Koppelungs-Anlagen.
+4
+Für die Gewichtung der Energieträger gelten die von der Konferenz der
+Energiedirektoren definierten nationalen Gewichtungsfaktoren.
+3
+
+Art. 5c *
+
+Nachweis mittels Standardlösungskombination
+
+Für die Gebäudekategorien I (Wohnen Mehrfamilienhaus) und II (Wohnen
+Einfamilienhaus) gelten die Anforderungen gemäss Artikel 5a als erbracht,
+wenn eine der in Anhang 4b aufgeführten Standardlösungskombinationen
+aus Gebäudehülle/Wärmeerzeugung fachgerecht umgesetzt wird.
+2
+Die Anforderungen gemäss Artikel 5a gelten als erbracht, wenn die Massnahmen gemäss Nachweis mit dem Energienachweistool für einfache Bauten fachgerecht umgesetzt werden.
+1
+
+4. Gebäudetechnische Anlagen *
 Art. 6 *
 
-Wassererwärmer und Wärmespeicher
+Zentrale Elektro-Wassererwärmer *
 
-Wassererwärmer sind für eine Betriebstemperatur von maximal 60° C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus
-betrieblichen oder aus hygienischen Gründen höher sein muss.
-1
-
-Art. 6a *
-
-Wärmedämmung von lüftungstechnischen Anlagen
-
-Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
-nach Temperaturdifferenz im Auslegungsfall und λ-Wert des Dämmmaterials
-gemäss Anhang 5 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen wie z. B. bei Kreuzungen,
-Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen
-im Bereich der thermischen Hülle sowie bei Platzproblemen bei Erneuerungen und Sanierungen können die Dämmstärken reduziert werden.
-1
-
-Art. 6b *
-
-Kühlen, Be- und Entfeuchten
-
-Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für
-Kühlung, Be- und Entfeuchtung ist immer zulässig, wenn der elektrische
-Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusiver allfälliger Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung 7 W/m² in Neubauten resp. 12 W/m² in bestehenden Bauten nicht überschreitet.
+Bestehende zentrale Elektro-Wassererwärmer, die ausschliesslich direkt
+elektrisch beheizt werden, sind bei Wohnbauten innerhalb von 15 Jahren
+nach Inkrafttreten der Änderung des Energiegesetzes vom 5. September
+2021 durch Anlagen so zu ersetzen oder durch andere Anlagen so zu ergänzen, dass sie den Anforderungen des Energiegesetzes entsprechen. *
 2
-Bei Anlagen für die Komfortlüftung, welche nicht unter Absatz 1 fallen, sind
-die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung
-nach dem Stand der Technik auszulegen und zu betreiben.
-3
-Bei Anlagen, welche nicht unter Absatz 1 fallen, müssen die Auslegung und
-der Betrieb einer allfälligen Befeuchtung nach dem Stand der Technik erfolgen.
+Auf begründetes Gesuch hin kann ausnahmsweise die Installation neuer
+oder der Ersatz bestehender zentraler Elektro-Wassererwärmer bewilligt
+werden. *
 1
 
-Art. 7
+Art. 6a–7 * …
+Art. 7a *
 
 Wärmeverteilung und -abgabe
 
-Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
-dürfen bei der massgebenden Auslegetemperatur höchstens 50° C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
-2
-Für Umbauten, in denen infolge Auslegung der Heizflächen die Vorlauftemperatur erhöht werden muss, ist ein Nachweis zu erbringen.
-3
 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
 inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
-Dämmstärken gemäss Anhang 6 gegen Wärmeverluste zu dämmen: *
+Dämmstärken gemäss Anhang 5 gegen Wärmeverluste zu dämmen:
 a.
 Verteilleitungen der Heizung in unbeheizten Räumen;
+b.
+alle warmgehaltenen Teile des Warmwasserverteilsystems, in beheizten oder unbeheizten Räumen und im Freien.
+2
+In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 Grad Celsius und bei
+Armaturen, Pumpen usw. können die Dämmstärken reduziert werden. Die
+angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90 Grad
+Celsius, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 1
 
-5
+6
 
 VII E/1/2/1
-Warmwasserleitungen in unbeheizten Räumen, ausgenommen
-Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
-c.
-Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
-d.
-Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
+Bei erdverlegten Leitungen dürfen die Wärmedurchgangskoeffizienten (URWerte) gemäss Anhang 6 nicht überschritten werden.
 4
-In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30° C und bei Armaturen,
-Pumpen usw. können die Dämmstärken reduziert werden. Die angegebenen
-Dämmstärken gelten für Betriebstemperaturen bis 90° C, bei höheren
-Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
+Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
 5
-Bei erdverlegten Leitungen dürfen die U_R-Werte gemäss Anhang 6 nicht
-überschritten werden. *
-6
-Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
-7
 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
-Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30° C beheizt werden.
-b.
+Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30 Grad Celsius beheizt werden. In diesem Fall ist mindestens eine Referenzraumregelung pro Wohnoder Nutzeinheit zu installieren.
+3
+
+Art. 7b *
+
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+
+In Gebäuden und Gebäudegruppen, für welche eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und evtl.
+Warmwasser) zum überwiegenden Teil anhand des gemessenen Verbrauchs
+der einzelnen Nutzeinheiten abzurechnen.
+1
+
+Art. 7c *
+
+Ausrüstungspflicht bei wesentlichen Erneuerungen
+
+Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs für die Heizung pro Gebäude
+auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu
+über 75 Prozent saniert wird.
+1
 
 Art. 8
 
 Lüftungstechnische Anlagen
 
-Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten.
+Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten. Der Temperatur-Änderungsgrad muss dem
+Stand der Technik entsprechen, sofern keine Anforderung der Energieeffizienzverordnung2) gilt. *
 2
 Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer
 kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder
-einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 1000 m³/h beträgt und die Betriebsdauer mehr als 500 h/a
-beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen
-Gebäude als eine Anlage. *
-3
-Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht
-überschreiten:
-a.
-bis 1000 m³/h: 3 m/s;
-b.
-bis 2000 m³/h: 4 m/s;
-c.
-bis 4000 m³/h: 5 m/s;
-d.
-bis 10'000 m³/h: 6 m/s;
-e.
-über 10'000 m³/h: 7 m/s.
-Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter
-Energieverbrauch auftritt, ebenso bei weniger als 1000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar
-sind.
+einer Nutzung der Wärme der Abluft auszurüsten, sofern: *
+a. *
+der Abluftvolumenstrom mehr als 1000 Kubikmeter pro Stunde beträgt; und
+b. *
+die Betriebsdauer mehr als 500 Stunden pro Jahr beträgt.
+2a
+Mehrere getrennte einfache Abluftanlagen im gleichen Gebäude gelten als
+eine Anlage. *
+2b
+Andere Lösungen sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch
+eintritt. *
 1
 
-6
+2)
 
-VII E/1/2/1
-Lufttechnische Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszurüsten, die einen individuellen Betrieb ermöglichen. *
-4
-
-Art. 9 *
-
-Elektrische Energie in öffentlichen Hochbauten
-
-In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 2006) einzuhalten.
-1
-
-Art. 9a *
-
-Grenzwerte für den Elektrizitätsbedarf
-
-Für Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf gemäss SIA 380/4 «Elektrische Energie im
-Hochbau» (Ausgabe 2006) für Beleuchtung und entweder Lüftung oder Lüftung/Klimatisierung nachgewiesen werden. Davon ausgenommen sind
-Wohnbauten oder Teile davon.
-2
-Beleuchtung: Wird der Nachweis erbracht, dass der Zielwert der spezifischen Leistung für die Beleuchtung eingehalten wird, kann auf den Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf
-Beleuchtung verzichtet werden.
-3
-Lüftung: Wird der Nachweis erbracht, dass der Grenzwert der spezifischen
-Leistung für die Lüftung eingehalten wird, kann auf den Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf Lüftung verzichtet werden. Auf den Nachweis Lüftung kann verzichtet werden, wenn die
-mechanisch belüftete Nettofläche weniger als 500 m² beträgt.
-4
-Lüftung/Klimatisierung: Wird der Nachweis erbracht, dass der elektrische
-Leistungsbedarf für Lüftung/Klimatisierung für eine neue Anlage 7 W/m²
-oder für eine bestehende und sanierte Anlage 12 W/m² oder kleiner ist (vgl.
-Art. 6b), kann auf den Nachweis der Einhaltung des Grenzwertes für den
-jährlichen Elektrizitätsbedarf Lüftung/Klimatisierung verzichtet werden.
-1
-
-Art. 10
-
-Minergie-Standard in kantonalen Hochbauten
-
-Neubauten des Kantons sind nach dem Minergie-Standard auszuführen.
-Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
-1
-2
+SR 730.02
 
 7
+
+VII E/1/2/1
+Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 Meter pro Sekunde und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten: *
+a. *
+bis 1000 Kubikmeter pro Stunde: 3 Meter pro Sekunde;
+b. *
+bis 2000 Kubikmeter pro Stunde: 4 Meter pro Sekunde;
+c. *
+bis 4000 Kubikmeter pro Stunde: 5 Meter pro Sekunde;
+d. *
+bis 10 000 Kubikmeter pro Stunde: 6 Meter pro Sekunde;
+e. *
+über 10 000 Kubikmeter pro Stunde: 7 Meter pro Sekunde.
+3a
+Grössere Luftgeschwindigkeiten sind zulässig: *
+a.
+wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch eintritt;
+b.
+bei weniger als 1000 Jahresbetriebsstunden;
+c.
+bei Anlagen, bei denen die grössere Luftgeschwindigkeit wegen
+einzelner räumlicher Hindernisse nicht vermeidbar ist.
+4
+Lüftungstechnische Anlagen für Räume oder Raumgruppen mit wesentlich
+abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszurüsten, die einen individuellen Betrieb ermöglichen. *
+3
+
+Art. 8a *
+
+Wärmedämmung von lüftungstechnischen Anlagen
+
+Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
+nach Temperaturdifferenz im Auslegungsfall und Wärmeleitfähigkeit (λ-Wert)
+des Dämmmaterials gemäss Norm SIA 382/1,«Lüftungs- und Klimaanlage –
+Allgemeine Grundlagen und Anforderungen», Ausgabe 2014, Ziffer 5.9 gegen
+Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden.
+2
+In begründeten Fällen wie z. B. bei kurzen Leitungsstücken, Kreuzungen,
+Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen
+im Bereich der thermischen Hülle sowie bei Platzproblemen bei Ersatz und
+Erneuerungen können die Dämmstärken reduziert werden.
+1
+
+Art. 9–9a * …
+Art. 9b *
+
+Eigenstromerzeugung bei Neubauten; a. Berechnungsgrundlage
+
+Die im, auf oder am Gebäude installierte Elektrizitätserzeugungsanlage bei
+Neubauten muss mindestens 10 Watt pro Quadratmeter Energiebezugsfläche betragen, wobei nie 30 Kilowatt-Peak oder mehr verlangt werden.
+2
+Die Art der Eigenstromerzeugung ist frei wählbar, soweit sie auf dem, am
+oder im Gebäude erfolgt.
+3
+Erweiterungen von bestehenden Gebäuden sind von den Anforderungen
+gemäss Absatz 1 befreit, wenn die neu geschaffene Energiebezugsfläche:
+a.
+weniger als 50 Quadratmeter beträgt; oder
+b.
+maximal 20 Prozent der Energiebezugsfläche des bestehenden
+Gebäudeteiles und nicht mehr als 1000 Quadratmeter beträgt.
+1
+
+8
+
+VII E/1/2/1
+Elektrizität aus Wärme-Kraft-Koppelung kann nur berücksichtigt werden,
+wenn sie nicht zur Erfüllung der Anforderungen an die Deckung des Wärmebedarfs (gemäss Art. 5a) eingerechnet wird. Bei Wohnbauten muss die Anlage mit erneuerbaren Brennstoffen betrieben werden.
+4
+
+Art. 9c *
+
+Eigenstromerzeugung bei Neubauten; b. Befreiung
+
+Eine Befreiung von der Pflicht zur Eigenstromerzeugung gemäss Artikel 14a des Energiegesetzes oder eine Abweichung von der Minimalvorgabe
+muss von der Abteilung Umweltschutz und Energie bewilligt werden.
+2
+Ausnahmetatbestände liegen vor, wenn zwingende technische oder
+betriebliche Hindernisse, wirtschaftliche Unverhältnismässigkeit oder denkmalpflegerische Gründe die Bestimmungen gemäss Artikel 9b als unverhältnismässig erscheinen lassen.
+3
+Die Ersatzabgabe beträgt 2000 Franken pro nicht realisiertem Kilowatt
+Leistung. Sie wird alle fünf Jahre dem Kostenniveau angepasst.
+4
+Eine Ersatzinvestition in eine Anlage zur Produktion von Elektrizität aus erneuerbaren Quellen kann in Ausnahmefällen anerkannt werden, wenn:
+a.
+die Produktion mindestens gleich gross ist wie die Vorgabe;
+b.
+die Investition auf dem Kantonsgebiet über einen anerkannten
+Träger erfolgt;
+c.
+die Investition mindestens während 15 Jahren an das Gebäude
+gebunden ist; und
+d.
+die Investition nur gemeinsam mit dem Gebäude veräussert werden darf.
+1
+
+Art. 9d *
+
+Grenzwerte für den Elektrizitätsbedarf Beleuchtung
+
+Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 Quadratmeter muss die Einhaltung der Grenzwerte
+für den jährlichen Elektrizitätsbedarf für Beleuchtung EL gemäss SIA 387/4
+«Elektrizität in Gebäuden – Beleuchtung: Berechnung und Anforderungen»,
+Ausgabe 2017, nachgewiesen werden. Davon ausgenommen sind Wohnbauten oder Teile davon.
+2
+Die Anforderung gemäss Absatz 1 gilt ebenfalls als erfüllt, wenn mit dem
+Hilfsprogramm Beleuchtung der Energiefachstellenkonferenz nachgewiesen
+wird, dass die Vorgabe an die spezifische Leistung pL bestimmt aus Grenzrespektive Zielwert gemäss Tabelle 13 der Norm SIA 387/4 eingehalten wird.
+1
+
+Art. 9e *
+
+Ortsfeste elektrische Widerstandsheizungen
+
+Bestehende ortsfeste elektrische Widerstandsheizungen mit Wasserverteilsystem (zentrale Elektroheizungen) sind innerhalb von 15 Jahren nach Inkrafttreten der Änderung des Energiegesetzes vom 5. September 2021
+durch Heizungen zu ersetzen, die den Anforderungen des Energiegesetzes
+entsprechen.
+1
+
+9
+
+VII E/1/2/1
+Keine Frist besteht für elektrische Widerstandsheizungen, die als Zusatzheizungen zu Wärmepumpen oder als Notheizungen eingebaut sind. Beim
+Ersatz der ganzen Systeme oder wesentlicher Teile davon, insbesondere der
+Wärmepumpe oder der elektrischen Widerstandsheizung, ist die Anlage an
+die Anforderungen des Energiegesetzes anzupassen.
+3
+Die Installation neuer oder der Ersatz bestehender ortsfester elektrischer
+Widerstandsheizungen kann auf begründetes Gesuch hin bewilligt werden,
+wenn:
+a.
+das betroffene Gebäude abgelegen oder schlecht zugänglich ist;
+und
+b.
+die Installation eines anderen Heizsystems technisch nicht möglich, wirtschaftlich nicht zumutbar oder in Anbetracht der Gesamtumstände unverhältnismässig ist.
+4
+Ausnahmen gemäss Absatz 3 können insbesondere gewährt werden für:
+a.
+Bergbahnstationen;
+b.
+Alphütten;
+c.
+Bergrestaurants;
+d.
+Schutzbauten;
+e.
+provisorische Bauten;
+f.
+die Beheizung einzelner Arbeitsplätze in ungenügend oder nicht
+beheizten Räumen.
+5
+Der Ersatz einzelner bestehender ortsfester elektrischer Widerstandsheizungen ohne Wasserverteilsystem (dezentrale Elektroheizungen) kann bewilligt werden, wenn die Installation eines anderen Heizsystems technisch
+nicht möglich, wirtschaftlich nicht zumutbar oder in Anbetracht der Gesamtumstände unverhältnismässig ist.
+2
+
+Art. 9f *
+
+Bewilligung Wärmeerzeugerersatz
+
+Die Bewilligung für den Ersatz des Wärmeerzeugers wird erteilt, wenn der
+Gesuchsteller oder die Gesuchstellerin nachweist, dass die fachgerechte
+Umsetzung einer Standardlösung gemäss Artikel 9e der Verordnung zum
+Energiegesetz gewährleistet ist.
+2
+Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden.
+3
+Gebäude mit gemischter Nutzung sind von den Anforderungen befreit,
+wenn der Wohnanteil:
+a.
+den übrigen Nutzungen untergeordnet ist; und
+b.
+150 Quadratmeter Energiebezugsfläche nicht überschreitet.
+4
+Ist der Ersatz mit Wärmeerzeugern, die im Betrieb keine fossilen CO₂-Emissionen freisetzen, technisch nicht möglich, können Ausnahmen bewilligt
+werden. Der Ersatz ist technisch nicht möglich, wenn aufgrund der dichten
+Überbauung, der Lage gegenüber dem Grundwasser, der Lage zu Wärmenetzen, oder der Grösse und Konstruktion des Gebäudes keine der Standardlösungen gemäss Artikel 9e der Verordnung zum Energiegesetz ausgeführt werden kann.
+1
+
+10
+
+VII E/1/2/1
+Wer ausserordentliche Verhältnisse geltend macht, muss diese mit geeigneten Belegen gegenüber der zuständigen Behörde nachweisen, beispielsweise mit Bauplänen, Fotos, Gutachten eines unabhängigen Experten und
+weiteren Dokumenten für den Nachweis der technischen Nichtmachbarkeit.
+6
+Wird eine Ausnahme gemäss Absatz 4 geltend gemacht, so müssen innert
+drei Jahren nach dem (Wieder-)Einbau einer fossilen Heizung mindestens
+zwei der folgenden Ersatzmassnahmen durchgeführt werden:
+a.
+kompletter Ersatz der Fenster entlang der thermischen Gebäudehülle: U-Wert des Glases der neuen Fenster kleiner oder gleich
+0.7 Watt pro Quadratmeter Kelvin;
+b.
+Wärmedämmung des Daches oder des Estrichbodens: U-Wert
+neues Dach oder Estrichboden kleiner oder gleich 0,2 Watt pro
+Quadratmeter Kelvin, Fläche mindestens 0,5 Quadratmeter pro
+Quadratmeter Energiebezugsfläche;
+c.
+Wärmedämmung der Fassade: U-Wert neue Fassade kleiner oder
+gleich 0,2 Watt pro Quadratmeter Kelvin, Fläche mindestens 0,5
+Quadratmeter pro Quadratmeter Energiebezugsfläche;
+d.
+kontrollierte Wohnungslüftung (WRG): Neu-Einbau einer
+kontrollierten Wohnungslüftung mit Wärmerückgewinnung und einem WRG-Wirkungsgrad von mindestens 70 Prozent;
+e.
+Warmwasserwärmepumpe mit Fotovoltaikanlage: Wärmepumpenboiler und Fotovoltaikanlage mit mindestens 5 Watt peak pro Quadratmeter Energiebezugsfläche;
+f.
+thermische Sonnenkollektoren für die Wassererwärmung: Solaranlage: Mindestfläche 2 Prozent der Energiebezugsfläche;
+7
+Effizienzgewinne, die beim Ersatz des Wärmeerzeugers aufgrund des technischen Fortschritts entstehen (z. B. Brennwerttechnik), können nicht angerechnet werden.
+8
+Bereits vor dem Einbau ausgeführte Massnahmen können angerechnet
+werden.
+9
+Der Nachweis der Erfüllung dieser Anforderungen erfolgt durch:
+a.
+die fachgerechte Umsetzung von zwei Ersatzmassnahmen gemäss Absatz 6;
+b.
+die Zertifizierung des Gebäudes nach Minergie;
+c.
+die Erreichung der Klasse C bei der GEAK-Gesamtenergieeffizienz.
+5
+
+Art. 9g *
+
+Wärmeerzeugung mit erneuerbaren Brennstoffen
+
+Die Verwendung von Zertifikaten für erneuerbare gasförmige oder flüssige
+Brennstoffe sowie mit erneuerbaren Energien synthetisch hergestellte
+Brennstoffe zur Erfüllung der Anforderungen gemäss Artikel 9e Absatz 3
+Buchstabe d der Verordnung zum Energiegesetz ist zulässig, sofern diese
+im schweizerischen Treibhausgasinventar angerechnet werden.
+1
+
+11
+
+VII E/1/2/1
+Der Anteil erneuerbarer Energien beim Brennstoff muss 100 Prozent betragen.
+3
+Die Gesuchstellerin oder der Gesuchsteller erbringt den Nachweis, dass für
+die Lebensdauer von 20 Jahren Zertifikate gemäss Absatz 1 hinterlegt werden.
+4
+Der Gaslieferant, der Gasnetzbetreiber und der Anlagebetreiber gewähren
+der zuständigen kommunalen Baubehörde und der Abteilung Umweltschutz
+und Energie Einsicht in die für den Vollzug erforderlichen Daten.
+2
+
+Art. 10 *
+
+…
+
+Art. 10a * Gebäudeautomation
+Neubauten der Gebäudekategorien III bis XII (SIA 380/1) mit mindestens
+5000 Quadratmeter Energiebezugsfläche sind mit Einrichtungen zur Gebäudeautomation auszurüsten, die folgende Überwachungsfunktionen aufweisen:
+a.
+Erfassung der Energieverbrauchsdaten getrennt nach Hauptenergieträger;
+b.
+Ermittlung der Energieeffizienz-Kennzahlen der Wärmepumpen
+und Kältemaschinen;
+c.
+Ermittlung der Energieeffizienz-Kennzahlen von Wärmerückgewinnungs- und Abwärmenutzungsanlagen;
+d.
+Erfassung der Betriebszeiten der Hauptkomponenten für die Aufbereitung und Verteilung der Wärme, Kälte und Luft;
+e.
+Erfassung der wichtigsten Vor- und Rücklauftemperaturen sowie
+einiger repräsentativer Raumtemperaturen und der Aussentemperatur.
+1
+
+Art. 10b * Ferienhäuser und Ferienwohnungen
+Die Übergangsfrist für die Befreiung von der Nachrüstpflicht für die Regulierung der Raumtemperatur gemäss Artikel 27a des Energiegesetzes beträgt 10 Jahre ab Inkrafttreten der Änderung des Energiegesetzes vom
+5. September 2021.
+1
+
+12
 
 VII E/1/2/1
 5. Weitere Bestimmungen *
@@ -398,76 +686,12 @@ Beizug von Privaten zur Kontrolle *
 
 Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an
 eine sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung vom 8. November 2005 über den Vollzug der privaten Kontrolle im
-Energiebereich1). Das Departement für Bau und Umwelt bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit dieser Vereinbarung wahr.
+Energiebereich3). Das Departement für Bau und Umwelt bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit dieser Vereinbarung wahr.
 1
 
-Art. 11a * Berechnungsregeln
-Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert
-für den Heizwärmebedarf gemäss Artikel 3 und dem Wärmebedarf für
-Warmwasser entsprechend der Standardnutzung gemäss SIA Norm 380/1
-(Ausgabe 2009).
-2
-Elektrizität wird mit dem Faktor 2 gewichtet.
-3
-Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung
-des Heizwärmebedarfs der effektive Energiebedarf für Lüftung inkl. Energiebedarf für Luftförderung eingesetzt werden. Der hygienisch notwendige
-Aussenluftvolumenstrom ist dabei zu gewährleisten.
-1
+Art. 11a–11b *
 
-Art. 11b * Nachweis mittels Standardlösung
-Die Anforderung gemäss Artikel 13a des Gesetzes gilt als erbracht, wenn
-eine der folgenden Standardlösungen fachgerecht ausgeführt wird:
-1.
-verbesserte Wärmedämmung: U-Wert opake Bauteile gegen aussen ≤ 0,12 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K;
-2.
-verbesserte Wärmedämmung, Komfortlüftung: U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster ≤ 1,0 W/
-m²K; Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
-3.
-verbesserte Wärmedämmung, Solaranlage: U-Wert opake Bauteile
-gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K;
-Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent
-der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von
-verglasten, selektiv beschichteten Absorbern;
-4.
-Holzfeuerung, Solaranlage: Holzfeuerung für Heizung; Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der EBF; als
-Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-5.
-automatische Holzfeuerung: automatische Holzfeuerung für Heizung und Wassererwärmung ganzjährig (z.B. Pelletheizung);
-1
-
-1)
-
-8
-
-Beitrittsbeschluss RR 30. Mai 2006 per 1. Juli 2006; GS VII E/2
-
-VII E/1/2/1
-6.
-
-7.
-
-8.
-
-9.
-
-10.
-11.
-
-Wärmepumpe mit Erdsonde oder Wasser: elektrisch angetriebene
-Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder WasserWasser-Wärmepumpe mit Grund- oder Oberflächenwasser als
-Wärmequelle, für Heizung und Wassererwärmung ganzjährig;
-Wärmepumpe mit Aussenluft: elektrisch angetriebene AussenluftWasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig; die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der
-Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung ohne zusätzliche elektrische Nachwärmung erbracht
-werden kann; maximale Vorlauftemperatur von 35° C für die Heizung;
-Komfortlüftung und Solaranlage: Komfortlüftung mit Zuluft, Abluft
-und Wärmerückgewinnung; Sonnenkollektoren für Heizung und
-Wassererwärmung mindestens 5 Prozent der EBF; als Mass der
-Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Solaranlage: Sonnenkollektoren für Heizung und Wassererwärmung mindestens 7 Prozent der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Abwärme: Nutzung von Abwärme, z.B. Fernwärme aus KVA, warme Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung
-und Wassererwärmung ganzjährig;
-Wärmekraftkopplung: Wärmekraftkopplungsanlage mit einem
-elektrischen Wirkungsgrad von mindestens 30 Prozent für mindestens 70 Prozent des Wärmebedarfs für Heizung und Warmwasser.
+…
 
 Art. 11c * Zumutbare Massnahmen
 Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind
@@ -489,17 +713,27 @@ c.
 Weisung vom 8. Dezember 1977 bezüglich Raumtemperaturen.
 1
 
-9
+Art. 12a * Übergangsbestimmungen
+Die zuständige Baubewilligungsbehörde prüft die Energienachweise für ein
+Projekt im Rahmen des Baubewilligungsverfahrens.
+2
+Erstinstanzliche Baubewilligungsverfahren, die bei Inkrafttreten strengerer
+gesetzlicher Auflagen noch hängig sind, richten sich nach bisherigem Recht.
+Rechtsmittelverfahren richten sich nach dem Recht, welches für den erstinstanzlichen Entscheid massgebend war.
+1
 
-VII E/1/2/1
 Art. 13 *
 1
+
+3)
 
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Oktober 2001 in Kraft.
 
-10
+Beitrittsbeschluss RR 30. Mai 2006 per 1. Juli 2006; GS VII E/2
+
+13
 
 VII E/1/2/1
 
@@ -884,7 +1118,7 @@ geändert
 
 SBE XI/4 278
 
-11
+14
 
 VII E/1/2/1
 Beschluss
@@ -977,7 +1211,700 @@ geändert
 
 SBE 2014 25
 
-12
+13.12.2022
+
+01.01.2023
+
+Art. 1d Abs. 1
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Titel 3.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Titel 3.1.
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3b Abs. 1, a.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3b Abs. 1, b.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3b Abs. 3, a.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3b Abs. 3, c.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3b Abs. 3, d.
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 3b Abs. 3, e.
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 4 Abs. 1, b.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 4 Abs. 1, c.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 4 Abs. 2
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Titel 3.2.
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 5a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 5b
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 5c
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Titel 4.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 6
+
+Sachüberschrift geänd.
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 6 Abs. 2
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 6a
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 6b
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 7
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 7a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 7b
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 7c
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 2, a.
+
+eingefügt
+
+SBE 2022 60
+
+15
+
+VII E/1/2/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 2, b.
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 2a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 2b
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3, a.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3, b.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3, c.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3, d.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3, e.
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 3a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8 Abs. 4
+
+geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 8a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9a
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9b
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9c
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9d
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9e
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9f
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 9g
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 10
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 10a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 10b
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 11a
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 11b
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Art. 12a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 1
+
+aufgehoben
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 2
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 3
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 4
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 4a
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 4b
+
+eingefügt
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 5
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 6
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+13.12.2022
+
+01.01.2023
+
+Anhang 7
+
+aufgehoben
+
+SBE 2022 60
+
+16
 
 VII E/1/2/1
 
@@ -1071,6 +1998,16 @@ Art. 1d
 eingefügt
 
 SBE XI/4 278
+
+Art. 1d Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
 
 Titel 2.
 
@@ -1172,6 +2109,26 @@ geändert
 
 SBE XI/4 278
 
+Titel 3.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Titel 3.1.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
 Art. 3
 
 11.12.2007
@@ -1191,6 +2148,26 @@ Art. 3
 totalrevidiert
 
 SBE XI/4 278
+
+Art. 3 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 3 Abs. 3
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
 
 Art. 3a
 
@@ -1212,6 +2189,66 @@ eingefügt
 
 SBE XI/4 278
 
+Art. 3b Abs. 1, a.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 3b Abs. 1, b.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 3b Abs. 3, a.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 3b Abs. 3, c.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 3b Abs. 3, d.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 3b Abs. 3, e.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
 Art. 4 Abs. 1
 
 17.11.2009
@@ -1222,6 +2259,59 @@ geändert
 
 SBE XI/4 278
 
+Art. 4 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 4 Abs. 1, b.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 4 Abs. 1, c.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+17
+
+VII E/1/2/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 4 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
 Art. 5
 
 17.11.2009
@@ -1231,6 +2321,56 @@ Art. 5
 totalrevidiert
 
 SBE XI/4 278
+
+Art. 5 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Titel 3.2.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 5a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 5b
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 5c
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
 
 Titel 4.
 
@@ -1252,6 +2392,16 @@ geändert
 
 SBE XI/4 278
 
+Titel 4.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
 Art. 6
 
 17.11.2009
@@ -1261,6 +2411,36 @@ Art. 6
 totalrevidiert
 
 SBE XI/4 278
+
+Art. 6
+
+13.12.2022
+
+01.01.2023
+
+Sachüberschrift geänd.
+
+SBE 2022 60
+
+Art. 6 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 6 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
 
 Art. 6a
 
@@ -1272,6 +2452,16 @@ eingefügt
 
 SBE XI/4 278
 
+Art. 6a
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
 Art. 6b
 
 17.11.2009
@@ -1281,6 +2471,26 @@ Art. 6b
 eingefügt
 
 SBE XI/4 278
+
+Art. 6b
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
+Art. 7
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
 
 Art. 7 Abs. 3
 
@@ -1302,6 +2512,46 @@ geändert
 
 SBE XI/4 278
 
+Art. 7a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 7b
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 7c
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 8 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
 Art. 8 Abs. 2
 
 17.11.2009
@@ -1311,6 +2561,126 @@ Art. 8 Abs. 2
 geändert
 
 SBE XI/4 278
+
+Art. 8 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 2, a.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 8 Abs. 2, b.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 8 Abs. 2a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 8 Abs. 2b
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 8 Abs. 3
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 3, a.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 3, b.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 3, c.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 3, d.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 3, e.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8 Abs. 3a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
 
 Art. 8 Abs. 4
 
@@ -1322,6 +2692,39 @@ geändert
 
 SBE XI/4 278
 
+Art. 8 Abs. 4
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 60
+
+Art. 8a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+18
+
+VII E/1/2/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 9
 
 11.12.2007
@@ -1332,6 +2735,16 @@ totalrevidiert
 
 SBE X/6 429
 
+Art. 9
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
 Art. 9a
 
 17.11.2009
@@ -1341,6 +2754,106 @@ Art. 9a
 eingefügt
 
 SBE XI/4 278
+
+Art. 9a
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
+Art. 9b
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 9c
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 9d
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 9e
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 9f
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 9g
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 10
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
+Art. 10a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Art. 10b
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
 
 Titel 5.
 
@@ -1361,19 +2874,6 @@ Titel 5.
 geändert
 
 SBE XI/4 278
-
-13
-
-VII E/1/2/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 11
 
@@ -1405,6 +2905,16 @@ eingefügt
 
 SBE XI/4 278
 
+Art. 11a
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
 Art. 11b
 
 17.11.2009
@@ -1414,6 +2924,16 @@ Art. 11b
 eingefügt
 
 SBE XI/4 278
+
+Art. 11b
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
 
 Art. 11c
 
@@ -1445,6 +2965,16 @@ geändert
 
 SBE XI/4 278
 
+Art. 12a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
 Art. 13
 
 21.03.2006
@@ -1455,241 +2985,476 @@ totalrevidiert
 
 SBE IX/7 380
 
-14
+Anhang 1
 
-VII E/1/2/1
-Anhang 1: Daten der Klimastation Glarus
-Stand: 1. Januar 2010
-Die für den Systemnachweis zu verwendenden Daten der Klimastation
-Glarus gemäss Artikel 3 Absatz 2 (Grundlage: SIA 381/2, Ausgabe 1988):
-Klimastation Glarus
-ta °C
-2
-GH MJ/m
-2
-GS MJ/m
-2
-GE MJ/m
-2
-GW MJ/m
-2
-GN MJ/m
+13.12.2022
 
-Höhe: 480 m ü.M
+01.01.2023
 
-Jan. Febr. März April Mai Juni Juli Aug. Sept.
--2.0 0.2 2.9 8.3 12.0 15.6 17.0 16.0 13.9
-130 193 330 449 565 595 630 526 401
-207 253 310 314 299 280 309 337 361
-79 112 188 242 299 309 321 284 221
-92 127 188 247 294 298 321 284 237
-46 56 86 108 158 167 164 116 92
+aufgehoben
 
-Okt. Nov. Dez. Jahr
-9.5 4.1 -1.9 8.0
-278 133 105 4335
-334 213 196 3413
-156 78 68 2357
-170 89 79 2426
-75 41 39 1148
+SBE 2022 60
 
-1
+Anhang 2
 
-VII E/1/2/1
-Anhang 2: U-Wert-Grenzwerte bei Neubauten
-Stand: 1. Januar 2010
+13.12.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+Anhang 3
+
+13.12.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+Anhang 4
+
+13.12.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+Anhang 4a
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Anhang 4b
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 60
+
+Anhang 5
+
+13.12.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+Anhang 6
+
+13.12.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+SBE 2022 60
+
+Anhang 7
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 60
+
+19
+
+Anhang 2
+
+Einzelbauteilgrenzwerte bei Neubauten und neuen Bauteilen
+(Art. 3 Abs. 2)
 
 Bauteil gegen
 Bauteil
-
-Opake Bauteile:
-- Dach, Decke
-- Wand, Boden
-Opake Bauteile mit
-Flächenheizungen
-Fenster, Fenstertüren und Türen
-Fenster mit vorgelagerten Heizkörpern
-Tore (Türen grösser
-als 6 m²)
+opake Bauteile (Dach, Decke, Wand,
+Boden)
+Fenster, Fenstertüren
+Türen
+Tore (gemäss SIA Norm 343)
 Storenkasten
 
-Grenzwerte Uli in W (m²K) mit
-Wärmebrückennachweis
-Unbeheizte
-Aussenklima
-Räume oder
-oder weniger
-mehr als 2 m
-als 2 m im
-Erdreich
-im Erdreich
-
-Grenzwerte Uli in W (m²K) mit
-Wärmebrückennachweis
-Aussenklima
-Unbeheizte
-oder weniger
-Räume oder
-als 2 m im
-mehr als 2 m
-Erdreich
-im Erdreich
-
-0,20
-0,20
-0,20
-
-0,25
-0,28
-0,25
+Grenzwerte Uli in W/(m2·K)
+mit Wärmebrückennachweis
+Aussenklima oder weniger
+unbeheizte Räume oder
+als 2 m im Erdreich
+mehr als 2 m im Erdreich
 
 0,17
-0,17
-0,17
-
-0,25
-0,25
-0,25
-
-1,30
-
-1,60
-
-1,30
-
-1,60
-
-1,00
-
-1,30
-
-1,00
-
-1,30
-
-1,70
-
-2,00
-
-1,70
-
-2,00
-
+1,0
+1,2
+1,7
 0,50
 
-0,50
-
-0,50
-
-0,50
-
-1
-
-VII E/1/2/1
-Anhang 3: U-Wert-Grenzwerte bei Umbauten und
-Umnutzungen
-Stand: 1. Januar 2010
-Bauteil gegen Bauteil
-
-Opake Bauteile:
-- Dach, Decke
-- Wand, Boden
-Opake Bauteile mit Flächenheizungen
-Fenster, Fenstertüren und Türen
-Fenster mit vorgelagerten Heizkörpern
-Tore (Türen grösser als 6 m²)
-Storenkasten
-
-Grenzwerte Uli in W
-(m²K) mit Wärmebrückennachweis
-
-Unbeheizte Räume
-oder mehr als 2 m im
-Erdreich
+Längenbezogener Wärmedurchgangskoeffizient 
+Typ 1: Auskragungen in Form von Platten oder Riegeln
+Typ 2: Unterbrechung der Wärmedämmschicht durch Wände,
+Böden oder Decken
+Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder
+vertikalen Gebäudekanten
+Typ 5: Fensteranschlag
+Punktbezogener Wärmedurchgangskoeffizient 
+Punktuelle Durchdringungen der Wärmedämmung
 
 0,25
-0,25
-0,25
-1,30
-1,00
-1,70
+1,3
+1,5
+2,0
 0,50
-
-0,28
+Grenzwert
+W/(m·K)
 0,30
+0,20
+0,20
+0,15
+Grenzwert
+W/K
+0,30
+
+Anhang 3
+
+Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen (Art. 3 Abs. 2)
+
+Grenzwerte Uli in W/(m2·K)
+Bauteil gegen Aussenklima oder weniger unbeheizte Räume oder
+Bauteil
+als 2 m im Erdreich
+mehr als 2 m im Erdreich
+opake Bauteile (Dach, Decke, Wand, Boden)
+0,25
 0,28
-1,60
-1,30
-2,00
+Fenster, Fenstertüren
+1,0
+1,3
+Türen
+1,2
+1,5
+Tore (gemäss SIA Norm 343)
+1,7
+2,0
+Storenkasten
+0,50
 0,50
 
-1
+Anhang 4
 
-VII E/1/2/1
-Anhang 4: Grenzwerte für den Heizwärmebedarf pro
-Jahr von Neubauten, Umbauten und Umnutzungen (bei
-8,5°C Jahresmitteltemperatur)
-Stand: 1. Januar 2010
+Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten
+und Umnutzungen (Art. 3 Abs. 2)
+
+Grenzwerte für den Heizwärmebedarf pro Jahr (bei 9,4 °C Jahresmitteltemperatur) und die spez.
+Heizleistung (bei -8 °C Auslegungstemperatur)
 Gebäudekategorie
-
-I
-Wohnen MFH
-II Wohnen EFH
-III Verwaltung
-IV Schulen
-V Verkauf
-VI Restaurants
-VII Versammlungslokale
-VIII Spitäler
-IX Industrie
-X Lager
-XI Sportbauten
-XII Hallenbäder
-
 Grenzwerte für Neubauten
-Qh,li0
-MJ/m²
-55
-65
-65
-70
-50
-95
-95
-80
-60
-60
-75
-70
-
 Grenzwerte für Umbauten
 und Umnutzungen
-ΔQh,li
-Qh,li0-Umbauten/Umnutzungen
-MJ/m²
-MJ/m²
-65
-1,25 Qh,li0-Neubauten
-65
-85
+QH,li0
+PH,li
+QH,li,re
+QH,li
+kWh/m2
+W/m2
+kWh/m2
+kWh/m2
+I
+Wohnen MFH
+13
+15
+20
+II
+Wohnen EFH
+16
+15
+25
+III
+Verwaltung
+13
+15
+25
+IV
+Schulen
+14
+15
+20
+V
+Verkauf
+7
+14
+–
+VI
+Restaurants
+16
+15
+–
+1, 5 * QH,li
+VII
+Versammlungslokale
+18
+15
+–
+VIII
+Spitäler
+18
+17
+–
+IX
+Industrie
+10
+14
+–
+X
+Lager
+14
+14
+–
+XI
+Sportbauten
+16
+14
+–
+XII
+Hallenbäder
+15
+18
+–
+
+Anhang 4a
+
+I
+II
+III
+IV
+V
+VI
+VII
+VIII
+IX
+X
+XI
+XII
+
+Grenzwerte für den gewichteten Energiebedarf in Neubauten (Art. 5a Abs. 1)
+
+Wohnen MFH
+Wohnen EFH
+Verwaltung
+Schulen
+Verkauf
+Restaurants
+Versammlungslokale
+Spitäler
+Industrie
+Lager
+Sportbauten
+Hallenbäder
+
+Grenzwerte für Neubauten
+EHWLK in kWh/m²
+35
+35
+40
+35
+40
+45
+40
 70
-65
-75
-75
-80
-70
-70
-70
-90
+20
+20
+25
+keine Anforderung an EHWLK
+
+Anhang 4b
+
+Standardlösungskombinationen (Art. 5c Abs. 1)
+
+Standardlösungskombinationen
+
+Wärmeerzeugung
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+Automatische Holzfeuerung
+
+Fernwärme aus KVA, ARA oder
+ern. Energien
+
+Elektr. Wärmepumpe Aussenluft
+
+Stückholzfeuerung
+
+Mit CO2-freinem Gas betriebene
+Wärmepumpe
 
 1
 
-VII E/1/2/1
-Anhang 5: Minimale Dämmstärken gemäss Artikel 7
-Absatz 3 bei Verteilleitungen der Heizung sowie bei
-Warmwasserleitungen
-Stand: 1. Januar 2010
+Opake Bauteile gegen aussen
+0,17 W/(m2·K)
+Fenster
+1,00 W/(m2·K)
+Kontrollierte Wohnungslüftung (KWL)
+
+
+
+
+
+
+
+
+
+–
+
+–
+
+2
+
+Opake Bauteile gegen aussen
+0,17 W/(m2·K)
+Fenster
+1,00 W/(m2·K)
+Th. Solaranlage für WW mit mind. 2% der EBF
+
+()
+
+()
+
+()
+
+()
+
+
+
+–
+
+Gebäudehülle
+
+Elektr. Wärmepumpe Erdsonde
+oder Wasser
+
+Anforderungen:
+
+3
+
+Opake Bauteile gegen aussen
+Fenster
+
+0,15 W/(m2·K)
+1,00 W/(m2·K)
+
+
+
+
+
+
+
+–
+
+–
+
+–
+
+4
+
+Opake Bauteile gegen aussen
+Fenster
+
+0,15 W/(m2·K)
+0,80 W/(m2·K)
+
+()
+
+()
+
+()
+
+
+
+–
+
+–
+
+()
+
+()
+
+()
+
+()
+
+()
+
+
+
+()
+
+()
+
+()
+
+()
+
+()
+
+()
+
+5
+
+6
+
+Opake Bauteile gegen aussen
+0,15 W/(m2·K)
+Fenster
+1,00 W/(m2·K)
+Kontrollierte Wohnungslüftung (KWL)
+Th. Solaranlage für WW mit mind. 2% der EBF
+Opake Bauteile gegen aussen
+0,15 W/(m2·K)
+Fenster
+0,80 W/(m2·K)
+Kontrollierte Wohnungslüftung (KWL)
+Th. Solaranlage für H+WW mit mind. 7% der EBF
+
+ Standardlösungskombination ist möglich (Beispiel: «1A»)
+() Standardlösungskombination ist möglich, aber bereits durch andere abgedeckt (Beispiel: «2A»)
+Randbedingungen:
+Die Jahresarbeitszahl für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
+Der Wirkungsgrad der Wärmerückgewinnung bei KWL muss mindestens 80% betragen.
+Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA oder erneuerbaren Energien,
+sofern fossiler Anteil im Fünfjahresdurchschnitt <= 25%.
+
+Anhang 5
+
+Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei
+Warmwasserleitungen (Art. 7a Abs. 1)
+
 Rohrnennweite
+[DN]
 10 - 15
 20 - 32
 40 - 50
@@ -1697,23 +3462,27 @@ Rohrnennweite
 100 - 150
 175 - 200
 
-Zoll bei   0.03 W/mK bis  0.05 W/mK
-40 mm
-¾" - 1¼"
-50 mm
-60 mm
-1½" - 2"
-80 mm
-2½" - 3"
-100 mm
+Zoll
+3
+
+/8" - 1/2"
+/4" - 11/4"
+11/2" - 2"
+21/2" - 3"
 4" - 6"
-120 mm
 7" - 8"
 3
 
-/8" - ½"
+bei λ > 0,03 W/(m·K)
+bis λ ≤ 0,05 W/(m·K)
+40 mm
+50 mm
+60 mm
+80 mm
+100 mm
+120 mm
 
-bei  0.03 W/mK
+bei λ ≤ 0,03 W/(m·K)
 30 mm
 40 mm
 50 mm
@@ -1721,132 +3490,80 @@ bei  0.03 W/mK
 80 mm
 80 mm
 
-1
-
-VII E/1/2/1
-Anhang 6: Minimale UR-Werte gemäss Artikel 7 Absatz 5
-für erdverlegte Leitungen
-Stand: 1. Januar 2010
-Für starre Rohre [W/mK]
+Anhang 6
 DN
 
+Maximale UR-Werte für erdverlegte Leitungen (Art. 7a Abs. 3)
 20
-¾"
-0.14
+3
+/4"
 
 25
 1"
-0.17
 
 32
 5
 /4"
-0.18
 
 40
-1½"
-0.21
+11/2"
 
 50
 2"
-0.22
 
 65
-2½"
-0.25
+21/2"
 
 80
 3"
-0.27
 
 100
 4"
-0.28
 
 125
 5"
-0.31
 
 150
 6"
-0.34
 
 175
 7"
-0.36
 
 200
 8"
-0.37
 
-100
-4"
-0.31
+Für starre Rohre [W/(m·K)]
+0,14 0,17 0,18
 
-125
-5"
-0.34
+0,21
 
-150
-6"
-0.36
+0,22
 
-175
-7"
-0.38
+0,25
 
-200
-8"
-0.40
+0,27
 
-Für flexible Rohre sowie Doppelrohre [W/mK]
-DN
+0,28
 
-20
-¾"
-0.16
+0,31
 
-25
-1"
-0.18
+0,34
 
-32
-5
-/4"
-0.18
+0,36
 
-40
-1½"
-0.24
+0,37
 
-50
-2"
-0.27
+Für flexible Rohre sowie Doppelrohre [W/(m·K)]
+0,16 0,18 0,18 0,24 0,27 0,27
 
-65
-2½"
-0.27
+0,28
 
-80
-3"
-0.28
+0,31
 
-1
+0,34
 
-VII E/1/2/1
-Anhang 7: Minimale Dämmstärken bei Luftkanälen,
-Rohren und Geräten von Lüftungs- und Klimaanlagen
-Stand: 1. Januar 2010
-Temperaturdifferenz in K im Auslegungsfall
-Dämmstärke in mm bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK
+0,36
 
-5
-30
+0,38
 
-10
-60
-
-15 oder mehr
-100
-
-1
+0,40
