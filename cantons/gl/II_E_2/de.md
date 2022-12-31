@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II E/2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20E/2/versions/1973/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20E/2/versions/2351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7249"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ II E/2
 
 Gemeindegesetz
 
-Vom 03.05.1992 (Stand 01.07.2018)
+Vom 03.05.1992 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -131,6 +131,8 @@ beschliesst:
 
 <sup>5</sup> Die öffentlich-rechtlichen Korporationen verwalten und nutzen ihre Güter selbstständig und berücksichtigen dabei die allgemeinen Gemeindeinteressen.
 
+<sup>6</sup> Ihre Rechnungslegung richtet sich nach Artikel 957 Absätze 2 und 3 Obligationenrecht[^3]. Die Bestimmungen des Finanzhaushaltsrechts sind nicht anwendbar. \*
+
 # 2. Gemeindearten
 
 ###### Art. 15–19 \* …
@@ -143,7 +145,7 @@ beschliesst:
 
 - a. Wo nach diesem Gesetz die Genehmigung oder Zustimmung einer kantonalen Instanz nötig ist, können die kirchlichen Vorschriften vorsehen, dass vorgängig kantonale kirchliche Instanzen mitwirken.
 - b. Der Regierungsrat kann eine Aufsicht gegenüber Kirchgemeinden nur ausüben, wenn die kantonalen Kircheninstanzen diese nicht wahrnehmen oder wenn das staatliche Recht in schwerwiegender Weise verletzt wird.
-- c. Der Rechtsschutz gegenüber den Kirchgemeinden richtet sich nach den Kirchenverfassungen[^3] und dem Verwaltungsrechtspflegegesetz[^4].
+- c. Der Rechtsschutz gegenüber den Kirchgemeinden richtet sich nach den Kirchenverfassungen[^4] und dem Verwaltungsrechtspflegegesetz[^5].
 - d. Die Landeskirchen können im Übrigen in Einzelfragen abweichende Bestimmungen erlassen, sofern die Rechtsstellung der Stimmberechtigten, die Funktionen der Gemeindebehörden und die Rechtsstellung der Gemeindebediensteten nicht beeinträchtigt werden.
 
 # 3. Politische Rechte
@@ -160,7 +162,7 @@ beschliesst:
 - b. die Hauptanliegen von antragstellenden Stimmberechtigten;
 - c. die finanziellen Auswirkungen der Geschäfte von erheblicher Tragweite.
 
-<sup>2</sup> Die Vorsteherschaft orientiert die Öffentlichkeit zudem regelmässig oder bei Bedarf über die für die Gemeindeeinwohner wichtigen Beschlüsse und Vorhaben der Behörden sowie über andere, für die Gemeinde wesentliche Vorkommnisse.
+<sup>2</sup> … \*
 
 ###### Art. 27 Einheit der Materie
 
@@ -548,23 +550,17 @@ beschliesst:
 
 <sup>4</sup> Über wichtige Amtshandlungen oder aufgrund besonderer Vorschriften sind Akten anzulegen.
 
-###### Art. 76 Aufbewahrung, Archivierung
-
-<sup>1</sup> Protokolle und wichtige Akten sind geordnet aufzubewahren und durch angemessene technische und organisatorische Massnahmen vor Zerstörung, Verlust oder unerlaubter Kenntnisnahme zu schützen.
-
-<sup>2</sup> Sie sind längstens nach zehn Jahren, nachdem sie nicht mehr regelmässig benötigt wurden, geordnet und gesichert zu archivieren.
-
-<sup>3</sup> Der Regierungsrat kann Richtlinien über die Aufbewahrung und Archivierung der Gemeindeakten erlassen.
+###### Art. 76 \* …
 
 ###### Art. 77 Amtsgeheimnis
 
-<sup>1</sup> Die Behördenmitglieder, die öffentlichen Bediensteten und die mit öffentlichen Aufgaben betrauten privaten Personen sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheimzuhalten sind. \*
+<sup>1</sup> Die Behördenmitglieder, die öffentlichen Bediensteten und die mit öffentlichen Aufgaben betrauten privaten Personen sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^6] besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht. \*
 
-<sup>2</sup> Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen, über Angelegenheiten der Sozialhilfe, des Kindes- und Erwachsenenschutzwesens und der Gesundheitspflege sowie über Straf- oder Disziplinarverfahren. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus dem Amt bestehen.
 
-<sup>4</sup> Besondere Bestimmungen dieses Gesetzes, des übrigen kantonalen oder des eidgenössischen Rechts, die ausnahmsweise von der Pflicht zur Amtsverschwiegenheit entbinden und zur Herausgabe von Amtsakten ermächtigen, bleiben vorbehalten.
+<sup>4</sup> Besondere Bestimmungen dieses Gesetzes, des übrigen kantonalen oder des eidgenössischen Rechts, die von der Geheimhaltungspflicht entbinden und zur Herausgabe von amtlichen Dokumenten ermächtigen, bleiben vorbehalten. \*
 
 ###### Art. 78 Ausstand
 
@@ -572,7 +568,7 @@ beschliesst:
 
 ###### Art. 79 Haftung für Schaden
 
-<sup>1</sup> Die Haftung der Gemeinden, Zweckverbände und Korporationen für Schaden, den Amtsinhaber Dritten verursachen, richtet sich nach dem Staatshaftungsgesetz[^5].
+<sup>1</sup> Die Haftung der Gemeinden, Zweckverbände und Korporationen für Schaden, den Amtsinhaber Dritten verursachen, richtet sich nach dem Staatshaftungsgesetz[^7].
 
 <sup>2</sup> Die Gemeinden, Zweckverbände und Korporationen können nach dem Staatshaftungsgesetz auf Amtsinhaber, die vorsätzlich oder grobfahrlässig gehandelt haben, Rückgriff nehmen.
 
@@ -808,13 +804,11 @@ beschliesst:
 
 <sup>1</sup> Die Vorsteherschaft regelt die Zeichnungsberechtigung ihrer Mitglieder, der Mitglieder von Kommissionen sowie der leitenden Bediensteten in Verwaltung, Betrieben und Anstalten der Gemeinde oder des Zweckverbands.
 
-###### Art. 104 Publikation der Erlasse und Beschlüsse; Akteneinsicht
+###### Art. 104 Öffentlichkeit \*
 
 <sup>1</sup> Die Verhandlungen und Protokolle der Behörden und Kommissionen sind nicht öffentlich.
 
-<sup>2</sup> Behörden und Kommissionen veröffentlichen alle wichtigen Beschlüsse von allgemeinem Interesse, sofern nicht wesentliche öffentliche oder besonders schutzwürdige private Interessen entgegenstehen.
-
-<sup>3</sup> Wer in seinen schutzwürdigen Interessen berührt ist, kann einen Protokollauszug oder eine Aktenkopie verlangen, sofern nicht wesentliche öffentliche oder besonders schutzwürdige private Interessen entgegenstehen.
+<sup>2–3</sup> … \*
 
 ## 5.6. Organisation der Verwaltung
 
@@ -1430,6 +1424,15 @@ SBE V/3 134
 | 07.05.2017 | 01.01.2018 | Art. 63 | aufgehoben | SBE 2017 25 |
 | 07.05.2017 | 01.01.2018 | Art. 68 | aufgehoben | SBE 2017 25 |
 | 07.05.2017 | 01.01.2018 | Art. 70 | aufgehoben | SBE 2017 25 |
+| 05.09.2021 | 01.01.2023 | Art. 26 Abs. 2 | aufgehoben | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 76 | aufgehoben | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 77 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 77 Abs. 2 | aufgehoben | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 77 Abs. 4 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 104 | Sachüberschrift geänd. | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 104 Abs. 2 | aufgehoben | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 104 Abs. 3 | aufgehoben | SBE 2022 47 |
+| 01.05.2022 | 01.01.2023 | Art. 14 Abs. 6 | eingefügt | SBE 2022 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1461,6 +1464,7 @@ SBE V/3 134
 | Art. 13 Abs. 1 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 497 |
 | Art. 13 Abs. 3 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 497 |
 | Art. 14 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 22 |
+| Art. 14 Abs. 6 | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 30 |
 | Art. 15 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
 | Art. 15 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
 | Art. 16 | 04.05.2008 | 01.01.2011 | aufgehoben | SBE X/7 497 |
@@ -1478,6 +1482,7 @@ SBE V/3 134
 | Art. 24 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 314 |
 | Art. 24 Abs. 3 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
 | Art. 25 | 07.05.2017 | 01.01.2018 | aufgehoben | SBE 2017 25 |
+| Art. 26 Abs. 2 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 47 |
 | Titel 3.2. | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
 | Art. 29 Abs. 1, a. | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
 | Art. 29 Abs. 3 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
@@ -1542,9 +1547,13 @@ SBE V/3 134
 | Art. 74 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
 | Art. 74 Abs. 4 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 258 |
 | Art. 74 Abs. 4 | 04.05.2008 | 01.01.2011 | aufgehoben | SBE X/7 497 |
+| Art. 76 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 47 |
 | Art. 77 Abs. 1 | 05.05.2002 | 01.01.2002 | geändert | SBE VIII/4 258 |
+| Art. 77 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 77 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 314 |
 | Art. 77 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 77 Abs. 2 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 47 |
+| Art. 77 Abs. 4 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 80 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 258 |
 | Art. 81 Abs. 1 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 258 |
 | Art. 81 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
@@ -1572,6 +1581,9 @@ SBE V/3 134
 | Art. 99 | 01.05.2011 | 01.01.2012 | totalrevidiert | SBE XII/2 88 |
 | Art. 99a | 04.05.2008 | 01.01.2010 | eingefügt | SBE X/7 497 |
 | Art. 101 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
+| Art. 104 | 05.09.2021 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 47 |
+| Art. 104 Abs. 2 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 47 |
+| Art. 104 Abs. 3 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 47 |
 | Art. 106 | 04.05.2008 | 01.01.2011 | Sachüberschrift geänd. | SBE X/7 497 |
 | Art. 106 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
 | Art. 109 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 497 |
@@ -1613,6 +1625,8 @@ SBE V/3 134
 
 [^1]: GS I A/1/1
 [^2]: GS II A/2/3
-[^3]: GS IV A/1
-[^4]: GS III G/1
-[^5]: GS II F/2
+[^3]: SR 220
+[^4]: GS IV A/1
+[^5]: GS III G/1
+[^6]: GS I F/1
+[^7]: GS II F/2
