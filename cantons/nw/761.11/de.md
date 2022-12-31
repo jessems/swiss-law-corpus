@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211747/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ format: "pdf"
 Vollzugsverordnung
 zum Gesetz über die Sozialhilfe
 (Sozialhilfeverordnung, SHV)
-vom 16. Dezember 2014 (Stand 1. Januar 2022)
+vom 16. Dezember 2014 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57
 des Gesetzes vom 22. Oktober 2014 über die Sozialhilfe (Sozialhilfegesetz, SHG)1),
 beschliesst:
-
 1 Organisation
 § 1
 
@@ -213,7 +212,8 @@ oder nicht in ausreichendem Masse besondere Mittel zur Verfügung stehen, kann e
 Bemessung
 
 Die Bemessung der wirtschaftlichen Sozialhilfe:
-1. * orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) 10) in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022;
+1. * orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) 10) in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und
+per 1. Januar 2023;
 2.
 richtet sich nach den in Anhang 1 aufgeführten Abweichungen
 von den SKOS-Richtlinien und den in Anhang 2 verbindlich erklärten Richtlinien der kantonalen Sozialkommission.
@@ -526,7 +526,6 @@ Das Handbuch mit den Richtwerten ist bei der Gesundheits- und Sozialdirektion ei
 10
 
 761.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -598,10 +597,19 @@ geändert
 
 A 2021, 2305
 
+10.01.2023
+
+01.01.2023
+
+§ 8 Abs. 1, 1.
+
+geändert
+
+2023-003
+
 11
 
 761.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -672,5 +680,15 @@ A 2021, 24
 geändert
 
 A 2021, 2305
+
+§ 8 Abs. 1, 1.
+
+10.01.2023
+
+01.01.2023
+
+geändert
+
+2023-003
 
 12
