@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20220128/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20220128-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti
 
 (OM)
 
-del 21 settembre 2018 (Stato 28 gennaio 2022)
+del 21 settembre 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -146,9 +146,9 @@ Il richiedente può chiedere a Swissmedic lo svolgimento di una procedura di omo
 
 ###### Art. 9 Omologazione
 
-<sup>1</sup> Swissmedic rilascia l’omologazione se il medicamento adempie i requisiti della legislazione sugli agenti terapeutici e, in caso di medicamenti contenenti OGM, le condizioni dell’ordinanza del 10 settembre 2008[^10] sull’emissione deliberata nell’ambiente; è fatto salvo l’articolo 80.
+<sup>1</sup> Swissmedic rilascia l’omologazione se il medicamento adempie i requisiti della legislazione sugli agenti terapeutici e, in caso di medicamenti contenenti OGM, le condizioni dell’ordinanza del 10 settembre 2008[^10] sull’emissione deliberata nell’ambiente.[^11]
 
-<sup>2</sup> Rilascia l’omologazione per un medicamento il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, soltanto se è stata fornita la prova dell’adempimento dell’obbligo di notifica di cui all’articolo 4 o 8 dell’ordinanza di Nagoya dell’11 dicembre 2015[^11].
+<sup>2</sup> Rilascia l’omologazione per un medicamento il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, soltanto se è stata fornita la prova dell’adempimento dell’obbligo di notifica di cui all’articolo 4 o 8 dell’ordinanza di Nagoya dell’11 dicembre 2015[^12].
 
 <sup>3</sup> Rilascia l’omologazione per medicamenti veterinari destinati al trattamento di animali da reddito soltanto se questi medicamenti sono di natura tale che le derrate prodotte con essi non presentano rischi per la salute umana.
 
@@ -166,7 +166,7 @@ L’omologazione è trasferibile.
 
 <sup>2</sup> Se un medicamento non è più smerciato o se il suo smercio viene interrotto per più di un anno, il titolare dell’omologazione deve darne notifica a Swissmedic. Tale notificazione deve avvenire con almeno due mesi di anticipo, salvo che lo smercio sia cessato o interrotto per circostanze che il titolare dell’omologazione non poteva prevedere per tempo.
 
-<sup>3</sup> Se un medicamento omologato per uso pediatrico non è più smerciato, il titolare dell’omologazione che ha ottenuto la protezione di cui all’articolo 11*b* capoverso 3 o 4 LATer o all’articolo 140*n* o 140*t* della legge del 25 giugno 1954[^12] sui brevetti deve darne notifica a Swissmedic. Tale notificazione deve avvenire con almeno tre mesi di anticipo, salvo che lo smercio sia cessato per circostanze che il titolare dell’omologazione non poteva prevedere per tempo.
+<sup>3</sup> Se un medicamento omologato per uso pediatrico non è più smerciato, il titolare dell’omologazione che ha ottenuto la protezione di cui all’articolo 11*b* capoverso 3 o 4 LATer o all’articolo 140*n* o 140*t* della legge del 25 giugno 1954[^13] sui brevetti deve darne notifica a Swissmedic. Tale notificazione deve avvenire con almeno tre mesi di anticipo, salvo che lo smercio sia cessato per circostanze che il titolare dell’omologazione non poteva prevedere per tempo.
 
 <sup>4</sup> Se un medicamento notificato secondo il capoverso 1 è immesso in commercio successivamente o se il suo smercio viene ripreso dopo un’interruzione, il titolare dell’omologazione deve darne notifica a Swissmedic entro 30 giorni.
 
@@ -263,7 +263,7 @@ Esegue una propria perizia scientifica se:
 
 <sup>2</sup> Swissmedic prosegue la propria perizia scientifica se, in base ai risultati che ha ottenuto fino a quel momento, vi sono seri dubbi in merito ai risultati degli esami dell’autorità estera.
 
-## Sezione 3: Modifiche dell’omologazione dei medicamenti per uso umano[^13]
+## Sezione 3: Modifiche dell’omologazione dei medicamenti per uso umano[^14]
 
 ###### Art. 21 Modifiche minori da notificare successivamente
 
@@ -289,11 +289,11 @@ Le modifiche del medicamento classificate come estensioni dell’omologazione de
 
 ###### Art. 25 Classificazione delle modifiche e procedura
 
-<sup>1</sup> Swissmedic attribuisce le singole modifiche alle diverse categorie e definisce in dettaglio le procedure di cui agli articoli 21–24 nonché la documentazione necessaria. A tal fine tiene conto delle norme e delle direttive riconosciute sul piano internazionale, segnatamente del regolamento (CE) n. 1234/2008<sup>[^14]</sup> nonché delle linee guida della Commissione europea fondate su questo regolamento.[^15]
+<sup>1</sup> Swissmedic attribuisce le singole modifiche alle diverse categorie e definisce in dettaglio le procedure di cui agli articoli 21–24 nonché la documentazione necessaria. A tal fine tiene conto delle norme e delle direttive riconosciute sul piano internazionale, segnatamente del regolamento (CE) n. 1234/2008<sup>[^15]</sup> nonché delle linee guida della Commissione europea fondate su questo regolamento.[^16]
 
 <sup>2</sup> Stabilisce le modalità affinché in un’unica domanda possano essere richieste più modifiche.
 
-## Sezione 3a:[^16] Modifiche dell’omologazione dei medicamenti veterinari
+## Sezione 3a:[^17] Modifiche dell’omologazione dei medicamenti veterinari
 
 ###### Art. 25a Modifiche senza valutazione
 
@@ -305,7 +305,7 @@ Le modifiche del medicamento che richiedono una valutazione poiché possono aver
 
 ###### Art. 25c Classificazione delle modifiche e procedura
 
-<sup>1</sup> Swissmedic attribuisce le singole modifiche alle due categorie e definisce in dettaglio le procedure di cui agli articoli 25*a* e 25*b* nonché la documentazione necessaria. A tal fine tiene conto delle norme e delle direttive riconosciute sul piano internazionale, segnatamente del regolamento (UE) 2019/6[^17] nonché degli atti di esecuzione fondati su questo regolamento.
+<sup>1</sup> Swissmedic attribuisce le singole modifiche alle due categorie e definisce in dettaglio le procedure di cui agli articoli 25*a* e 25*b* nonché la documentazione necessaria. A tal fine tiene conto delle norme e delle direttive riconosciute sul piano internazionale, segnatamente del regolamento (UE) 2019/6[^18] nonché degli atti di esecuzione fondati su questo regolamento.
 
 <sup>2</sup> Stabilisce le modalità affinché in un’unica domanda possano essere richieste più modifiche.
 
@@ -329,7 +329,7 @@ Le modifiche del medicamento che richiedono una valutazione poiché possono aver
 
 <sup>3</sup> Per quanto concerne la caratterizzazione di principi attivi e sostanze ausiliarie ottenuti da OGM, si applicano per analogia le disposizioni della legislazione in materia di caratterizzazione delle derrate alimentari geneticamente modificate.
 
-###### Art. 28[^18] Adeguamento dell’informazione relativa al medicamento
+###### Art. 28[^19] Adeguamento dell’informazione relativa al medicamento
 
 Il titolare dell’omologazione è tenuto ad adeguare costantemente e spontaneamente l’informazione relativa al medicamento allo stato attuale della scienza e della tecnica come pure ai nuovi eventi e alle nuove valutazioni. Gli articoli 21–24, 25*a* e 25*b* sono applicabili.
 
@@ -479,7 +479,7 @@ Nella classificazione tiene conto in particolare dei seguenti aspetti:
 
 <sup>4</sup> Pubblica sulla sua pagina Internet un elenco dei principi attivi contenuti in un medicamento che ha omologato. Nell’elenco figurano anche le categorie di dispensazione di tale medicamento.
 
-<sup>5</sup> Gli stupefacenti e le sostanze psicotrope soggiacciono alle disposizioni speciali dell’ordinanza del 25 maggio 2011[^19] sul controllo degli stupefacenti.
+<sup>5</sup> Gli stupefacenti e le sostanze psicotrope soggiacciono alle disposizioni speciali dell’ordinanza del 25 maggio 2011[^20] sul controllo degli stupefacenti.
 
 ## Sezione 2: Categorie soggette a prescrizione medica
 
@@ -550,7 +550,7 @@ In assenza di prescrizione medica, i farmacisti possono dispensare i seguenti me
 
 ###### Art. 46 Medicamenti prescritti da chiropratici (art. 24 cpv. 1 lett. a n. 1 LATer)
 
-I farmacisti possono dispensare medicamenti prescritti da un chiropratico ai sensi dell’articolo 4 lettera b dell’ordinanza del 29 settembre 1995[^20] sulle prestazioni.
+I farmacisti possono dispensare medicamenti prescritti da un chiropratico ai sensi dell’articolo 4 lettera b dell’ordinanza del 29 settembre 1995[^21] sulle prestazioni.
 
 ###### Art. 47 Dispensazione personale
 
@@ -572,7 +572,7 @@ La documentazione deve contenere le seguenti informazioni:
 - d. data della dispensazione;
 - e. dati che garantiscono la trasparenza della decisione relativa alla dispensazione.
 
-<sup>3</sup> Se la documentazione è integrata nella cartella informatizzata del paziente secondo la legge federale del 19 giugno 2015[^21] sulla cartella informatizzata del paziente (LCIP), devono essere utilizzati i formati di scambio stabiliti dal Dipartimento federale dell’interno (DFI) in virtù dell’articolo 10 capoverso 3 lettera b dell’ordinanza del 22 marzo 2017[^22] sulla cartella informatizzata del paziente (OCIP).
+<sup>3</sup> Se la documentazione è integrata nella cartella informatizzata del paziente secondo la legge federale del 19 giugno 2015[^22] sulla cartella informatizzata del paziente (LCIP), devono essere utilizzati i formati di scambio stabiliti dal Dipartimento federale dell’interno (DFI) in virtù dell’articolo 10 capoverso 3 lettera b dell’ordinanza del 22 marzo 2017[^23] sulla cartella informatizzata del paziente (OCIP).
 
 ###### Art. 49 Dispensazione da parte di specialisti della medicina complementare
 
@@ -590,7 +590,7 @@ Il Cantone può autorizzare consulenti di centri di pianificazione famigliare, c
 
 La prescrizione medica e chiropratica di un medicamento per uso umano deve contenere almeno i seguenti dati:
 
-- a. cognome, nome e indirizzo dello studio della persona che rilascia la prescrizione nonché il suo numero di identificazione univoco (GLN[^23]) iscritto nel registro delle professioni mediche;
+- a. cognome, nome e indirizzo dello studio della persona che rilascia la prescrizione nonché il suo numero di identificazione univoco (GLN[^24]) iscritto nel registro delle professioni mediche;
 - b. la firma legalmente valida della persona che emette la prescrizione;
 - c. il cognome, il nome, la data di nascita e il sesso del paziente;
 - d. la data dell’emissione;
@@ -602,7 +602,7 @@ La prescrizione medica e chiropratica di un medicamento per uso umano deve conte
 
 <sup>3</sup> I capoversi 1 e 2 si applicano per analogia alle prescrizioni di medicamenti per uso umano emesse da altri professionisti della salute.
 
-<sup>4</sup> Se la prescrizione elettronica viene integrata nella cartella informatizzata del paziente ai sensi della LCIP[^24], devono essere utilizzati i formati di scambio stabiliti dal DFI in virtù dell’articolo 10 capoverso 3 lettera b OCIP[^25].
+<sup>4</sup> Se la prescrizione elettronica viene integrata nella cartella informatizzata del paziente ai sensi della LCIP[^25], devono essere utilizzati i formati di scambio stabiliti dal DFI in virtù dell’articolo 10 capoverso 3 lettera b OCIP[^26].
 
 # Capitolo 5: Uso di medicamenti soggetti a prescrizione medica
 
@@ -630,7 +630,7 @@ Il Cantone può autorizzare i dentisti titolari di un’abilitazione cantonale a
 
 # Capitolo 6: Restrizioni relative allo smercio
 
-###### Art. 54[^26]
+###### Art. 54[^27]
 
 Il titolare dell’omologazione può smerciare medicamenti immunologici ad uso veterinario, ad eccezione degli allergeni, soltanto ai veterinari o alle autorità competenti.
 
@@ -652,7 +652,7 @@ Il richiedente deve inoltre assicurare, mediante un sistema di garanzia della qu
 - f. il paziente sia informato del fatto che deve mettersi in contatto con il suo medico curante qualora sorgano problemi relativi alla terapia farmacologica; e
 - g. un professionista sia stato incaricato di prestare una corretta consulenza.
 
-<sup>3</sup> I requisiti validi in materia di prescrizione, dispensazione e uso di medicamenti veterinari conformemente all’ordinanza del 18 agosto 2004[^27] sui medicamenti veterinari devono essere rispettati.
+<sup>3</sup> I requisiti validi in materia di prescrizione, dispensazione e uso di medicamenti veterinari conformemente all’ordinanza del 18 agosto 2004[^28] sui medicamenti veterinari devono essere rispettati.
 
 ###### Art. 56 Elenco delle farmacie titolari di un’autorizzazione
 
@@ -705,7 +705,7 @@ Verifica inoltre periodicamente, conformemente all’articolo 58 capoverso 2 LAT
 
 <sup>1</sup> Swissmedic può effettuare in ogni momento ispezioni riferite a singoli prodotti, qualora lo ritenga necessario.
 
-<sup>2</sup> L’esecuzione di ispezioni all’estero, come pure le competenze degli ispettori sono disciplinate conformemente agli articoli 60 capoversi 2 e 3 e 62 OAMed[^28].
+<sup>2</sup> L’esecuzione di ispezioni all’estero, come pure le competenze degli ispettori sono disciplinate conformemente agli articoli 60 capoversi 2 e 3 e 62 OAMed[^29].
 
 ## Sezione 2: Rapporto periodico sulla sicurezza e sul rapporto rischi-benefici del medicamento
 
@@ -713,9 +713,9 @@ Verifica inoltre periodicamente, conformemente all’articolo 58 capoverso 2 LAT
 
 <sup>1</sup> Il titolare di un’omologazione relativa a un medicamento contenente un nuovo principio attivo o un medicamento biosimilare deve presentare a Swissmedic periodicamente e spontaneamente, durante quattro anni a partire dalla data di omologazione, un rapporto aggiornato sulla sicurezza e sul rapporto rischi-benefici del medicamento.
 
-<sup>1bis</sup> Per i medicamenti veterinari il rapporto aggiornato di cui al capoverso 1 può essere presentato sotto forma di un rapporto annuale, con i risultati e gli esiti del bilancio rischi-benefici insieme ai riferimenti alla pertinente letteratura scientifica registrata nella banca dati di farmacovigilanza dellʼUnione europea come parte del processo di gestione dei segnali.[^29]
+<sup>1bis</sup> Per i medicamenti veterinari il rapporto aggiornato di cui al capoverso 1 può essere presentato sotto forma di un rapporto annuale, con i risultati e gli esiti del bilancio rischi-benefici insieme ai riferimenti alla pertinente letteratura scientifica registrata nella banca dati di farmacovigilanza dellʼUnione europea come parte del processo di gestione dei segnali.[^30]
 
-<sup>2</sup> I rapporti devono essere allestiti secondo le norme riconosciute della buona prassi di vigilanza conformemente all’allegato 3.[^30]
+<sup>2</sup> I rapporti devono essere allestiti secondo le norme riconosciute della buona prassi di vigilanza conformemente all’allegato 3.[^31]
 
 ## Sezione 3: Vigilanza
 
@@ -743,7 +743,7 @@ Il fabbricante o il titolare dell’omologazione deve notificare a Swissmedic:
 - a. i vizi di qualità riscontrati in Svizzera;
 - b. i vizi di qualità riscontrati all’estero che possono interessare partite immesse in commercio in Svizzera.
 
-<sup>7</sup> La notificazione di vizi di qualità è retta, per gli emoderivati labili, dall’articolo 37 OAMed[^31].
+<sup>7</sup> La notificazione di vizi di qualità è retta, per gli emoderivati labili, dall’articolo 37 OAMed[^32].
 
 ###### Art. 62 Termini di notificazione
 
@@ -766,7 +766,7 @@ Una volta constatati, i segnali di sicurezza devono essere notificati:
 
 <sup>3</sup> I vizi di qualità riscontrati in Svizzera o all’estero secondo l’articolo 61 capoverso 6 devono essere notificati a Swissmedic senza indugio ma al più tardi entro 15 giorni dalla constatazione.
 
-###### Art. 62a[^32] Obbligo di notificare ogni sospetto di traffico illegale
+###### Art. 62a[^33] Obbligo di notificare ogni sospetto di traffico illegale
 
 Chi fabbrica o immette in commercio medicamenti deve notificare a Swissmedic, immediatamente o al più tardi entro 5 giorni, ogni sospetto di commercio illegale di medicamenti da parte di terzi che sia in relazione con la sua attività, con uno dei suoi prodotti o con un componente degli stessi.
 
@@ -795,7 +795,7 @@ L’obbligo di notificare gli eventi e gli effetti indesiderati di medicamenti, 
 
 <sup>2</sup> L’organo di notificazione di cui al capoverso 1 deve garantire che le informazioni soggette all’obbligo di notificazione siano trasmesse a Swissmedic conformemente alle prescrizioni. Esso è tenuto a rispondere in modo completo e in tempo utile alle domande di Swissmedic in merito ai rischi di un medicamento.
 
-<sup>3</sup> Il titolare dell’omologazione o il fabbricante designa un responsabile tecnico qualificato, incaricato di adempiere l’obbligo di notificazione degli effetti indesiderati di medicamenti. Quest’ultimo può delegare tale compito a una terza persona competente. I requisiti posti al responsabile tecnico qualificato sono stabiliti dall’articolo 12 capoverso 1 lettera d e 2 OAMed[^33].
+<sup>3</sup> Il titolare dell’omologazione o il fabbricante designa un responsabile tecnico qualificato, incaricato di adempiere l’obbligo di notificazione degli effetti indesiderati di medicamenti. Quest’ultimo può delegare tale compito a una terza persona competente. I requisiti posti al responsabile tecnico qualificato sono stabiliti dall’articolo 12 capoverso 1 lettera d e 2 OAMed[^34].
 
 <sup>4</sup> Gli stabilimenti che utilizzano emoderivati labili istituiscono un sistema di garanzia della qualità per l’uso di emoderivati labili conformemente allo stato attuale della scienza e della tecnica medica. Designano la persona cui compete l’adempimento dell’obbligo di notificazione.
 
@@ -811,7 +811,7 @@ L’obbligo di notificare gli eventi e gli effetti indesiderati di medicamenti, 
 
 <sup>1</sup> Il richiedente deve garantire che le metodiche degli esami, lo svolgimento dei singoli esami e i metodi applicati come pure la valutazione dei risultati degli esami corrispondano allo stato attuale della scienza e della tecnica.
 
-<sup>2</sup> Gli esami non clinici volti a determinare la proprietà o la sicurezza degli oggetti esaminati devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio secondo l’ordinanza del 18 maggio 2005[^34] sulla buona prassi di laboratorio.
+<sup>2</sup> Gli esami non clinici volti a determinare la proprietà o la sicurezza degli oggetti esaminati devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio secondo l’ordinanza del 18 maggio 2005[^35] sulla buona prassi di laboratorio.
 
 <sup>3</sup> Il capoverso 2 non si applica alle ricerche relative all’efficacia.
 
@@ -945,24 +945,19 @@ Swissmedic può specificare i requisiti tecnici e i dettagli necessari all’ese
 
 <sup>2</sup> Procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio, d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca.
 
-<sup>3</sup> Per l’adeguamento dell’allegato 1 riceve la consulenza della Commissione tecnica per i radiofarmaci conformemente all’articolo 32 dell’ordinanza del 22 giugno 1994[^35] sulla radioprotezione.
+<sup>3</sup> Per l’adeguamento dell’allegato 1 riceve la consulenza della Commissione tecnica per i radiofarmaci conformemente all’articolo 32 dell’ordinanza del 22 giugno 1994[^36] sulla radioprotezione.
 
 <sup>4</sup> Per l’adeguamento dell’allegato 2 può far capo alla consulenza di esperti.
 
-###### Art. 80 Autorità competente in ambito veterinario
-
-L’Ufficio federale della sicurezza alimentare e di veterinaria:
-
-- a. esegue le disposizioni della presente ordinanza relative all’omologazione per l’immissione in commercio di medicamenti immunologici per uso veterinario;
-- b. rilascia la liberazione ufficiale delle partite per medicamenti immunologici per uso veterinario di cui all’articolo 17 LATer.
+###### Art. 80[^37]
 
 ###### Art. 81 Collaborazione dell’Ufficio federale dell’ambiente
 
 <sup>1</sup> Prima di omologare per la prima volta un principio attivo quale componente di un medicamento veterinario occorre chiedere il consenso dell’Ufficio federale dell’ambiente (UFAM). Per l’esecuzione delle altre disposizioni, l’UFAM è consultato nei casi che hanno una particolare rilevanza ambientale o su sua richiesta.
 
-<sup>2</sup> Prima di omologare per la prima volta un principio attivo quale componente di un medicamento per uso umano occorre valutare i rischi ambientali. La valutazione si basa sulle linee guida del 1° giugno 2006[^36] per la valutazione del rischio ambientale dei farmaci per uso umano elaborate dall’EMA. L’UFAM è consultato nei casi che hanno una particolare rilevanza ambientale o su sua richiesta.
+<sup>2</sup> Prima di omologare per la prima volta un principio attivo quale componente di un medicamento per uso umano occorre valutare i rischi ambientali. La valutazione si basa sulle linee guida del 1° giugno 2006[^38] per la valutazione del rischio ambientale dei farmaci per uso umano elaborate dall’EMA. L’UFAM è consultato nei casi che hanno una particolare rilevanza ambientale o su sua richiesta.
 
-<sup>3</sup> Per l’esecuzione di disposizioni relative a medicamenti contenenti OGM, la collaborazione è retta dall’ordinanza del 10 settembre 2008[^37] sull’emissione deliberata nell’ambiente.
+<sup>3</sup> Per l’esecuzione di disposizioni relative a medicamenti contenenti OGM, la collaborazione è retta dall’ordinanza del 10 settembre 2008[^39] sull’emissione deliberata nell’ambiente.
 
 ###### Art. 82 Comunicazione di dati
 
@@ -1002,7 +997,7 @@ Una protezione della documentazione di cui all’articolo 11*b* LATer è rilasci
 
 ###### Art. 89 Droghieri senza diploma federale
 
-I droghieri senza diploma federale che al 1° gennaio 2019 erano autorizzati secondo l’articolo 44*c* dell’ordinanza del 17 ottobre 2001[^38] sui medicamenti a dispensare medicamenti nella categoria di vendita D possono continuare a dispensare tali medicamenti fino al 1° gennaio 2024.
+I droghieri senza diploma federale che al 1° gennaio 2019 erano autorizzati secondo l’articolo 44*c* dell’ordinanza del 17 ottobre 2001[^40] sui medicamenti a dispensare medicamenti nella categoria di vendita D possono continuare a dispensare tali medicamenti fino al 1° gennaio 2024.
 
 ## Sezione 3: Entrata in vigore
 
@@ -1060,7 +1055,7 @@ Allegato 2
 
 (art. 45 cpv. 2)
 
-# Indicazioni e medicamenti di cui all’articolo 45 capoverso 1 lettera a[^39]
+# Indicazioni e medicamenti di cui all’articolo 45 capoverso 1 lettera a[^41]
 
 Allegato
 
@@ -1073,9 +1068,9 @@ Allegato
 - 1
 - 2
   Quali norme della buona prassi di vigilanza per i medicamenti per uso veterinario sono applicabili:
-  - a. per il rapporto periodico sulla sicurezza del medicamento: VICH GL29 (Farmacovigilanza) della linea guida della Conferenza internazionale di armonizzazione per i medicinali per uso veterinario (VICH) nella versione del giugno 2006[^40];
-  - a<sup>bis</sup>. per il rapporto periodico sulla sicurezza dei medicamenti veterinari sotto forma di un rapporto annuale: regolamento di esecuzione (UE) 2021/1281[^41];
-  - b. per la farmacovigilanza: VICH GL 24 (Farmacovigilanza) della linea guida della VICH nella versione dell’ottobre 2007[^42].
+  - a. per il rapporto periodico sulla sicurezza del medicamento: VICH GL29 (Farmacovigilanza) della linea guida della Conferenza internazionale di armonizzazione per i medicinali per uso veterinario (VICH) nella versione del giugno 2006[^42];
+  - a<sup>bis</sup>. per il rapporto periodico sulla sicurezza dei medicamenti veterinari sotto forma di un rapporto annuale: regolamento di esecuzione (UE) 2021/1281[^43];
+  - b. per la farmacovigilanza: VICH GL 24 (Farmacovigilanza) della linea guida della VICH nella versione dell’ottobre 2007[^44].
 
 Allegato 4
 
@@ -1139,15 +1134,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 17 ottobre 2001[^43] sui medicamenti;
-- 2. l’ordinanza del 28 settembre 2001[^44] sul personale dell’Istituto svizzero per gli agenti terapeutici;
-- 3. l’ordinanza del 28 settembre 2001[^45] concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+- 1. l’ordinanza del 17 ottobre 2001[^45] sui medicamenti;
+- 2. l’ordinanza del 28 settembre 2001[^46] sul personale dell’Istituto svizzero per gli agenti terapeutici;
+- 3. l’ordinanza del 28 settembre 2001[^47] concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^46]
+...[^48]
 
 [^1]: RS 812.21
 [^2]: RS 814.01
@@ -1159,39 +1154,41 @@ I seguenti atti normativi sono modificati come segue:
 [^8]: RS 451.61
 [^9]: RS 814.911
 [^10]: RS 814.911
-[^11]: RS 451.61
-[^12]: RS 232.14
-[^13]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^14]: Regolamento (CE) n.1234/2008 della Commissione, del 24 novembre 2008, concernente lʼesame delle variazioni dei termini delle autorizzazioni allʼimmissione in commercio di medicinali per uso umano e di medicinali veterinari, GU L 334 del 12.12.2008, pag. 7; modificato da ultimo dal regolamento delegato (UE) 2021/756, GU L 162 del 10.5.2021, pag. 1.
-[^15]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^16]: Introdotta dal n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^17]: Regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, relativo ai medicinali veterinari e che abroga la direttiva 2001/82/CE, versione della GU L 4 del 7.1.2019, pag. 43.
-[^18]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^19]: RS 812.121.1
-[^20]: RS 832.112.31
-[^21]: RS 816.1
-[^22]: RS 816.11
-[^23]: GLN = Global Location Number.
-[^24]: RS 816.1
-[^25]: RS 816.11
-[^26]: Nuovo testo giusta l’all. 8 n. II 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
-[^27]: RS 812.212.27
-[^28]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^29]: Introdotto dal n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^30]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^31]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^32]: Introdotto dall’all. 8 n. II 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
-[^33]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^34]: RS 813.112.1
-[^35]: RS 814.501
-[^36]: Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso l’EMA: www.ema.europa.eu.
-[^37]: RS 814.911
-[^38]: Nel tenore della RU 2004 4037.
-[^39]: Il testo non è pubblicato nella RU (art. 5 della L del 18 giu. 2004 sulle pubblicazioni ufficiali; RS 170.512). Può essere consultato sul sito Internet dell’UFSP all’indirizzo: www.bag.admin.ch > Medicina & ricerca > Medicamenti e dispositivi medici > Dispensazione di medicamenti semplificata.
-[^40]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
-[^41]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
+[^11]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^12]: RS 451.61
+[^13]: RS 232.14
+[^14]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^15]: Regolamento (CE) n.1234/2008 della Commissione, del 24 novembre 2008, concernente lʼesame delle variazioni dei termini delle autorizzazioni allʼimmissione in commercio di medicinali per uso umano e di medicinali veterinari, GU L 334 del 12.12.2008, pag. 7; modificato da ultimo dal regolamento delegato (UE) 2021/756, GU L 162 del 10.5.2021, pag. 1.
+[^16]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^17]: Introdotta dal n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^18]: Regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, relativo ai medicinali veterinari e che abroga la direttiva 2001/82/CE, versione della GU L 4 del 7.1.2019, pag. 43.
+[^19]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^20]: RS 812.121.1
+[^21]: RS 832.112.31
+[^22]: RS 816.1
+[^23]: RS 816.11
+[^24]: GLN = Global Location Number.
+[^25]: RS 816.1
+[^26]: RS 816.11
+[^27]: Nuovo testo giusta l’all. 8 n. II 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^28]: RS 812.212.27
+[^29]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^30]: Introdotto dal n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^31]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^32]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^33]: Introdotto dall’all. 8 n. II 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^34]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^35]: RS 813.112.1
+[^36]: RS 814.501
+[^37]: Abrogato dall’all. n. 2 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
+[^38]: Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso l’EMA: www.ema.europa.eu.
+[^39]: RS 814.911
+[^40]: Nel tenore della RU 2004 4037.
+[^41]: Il testo non è pubblicato nella RU (art. 5 della L del 18 giu. 2004 sulle pubblicazioni ufficiali; RS 170.512). Può essere consultato sul sito Internet dell’UFSP all’indirizzo: www.bag.admin.ch > Medicina & ricerca > Medicamenti e dispositivi medici > Dispensazione di medicamenti semplificata.
 [^42]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
-[^43]: [RU 2001 3420; 2004 4037 n. I 3, 4057 all. 3 n. 1; 2005 2695 n. II 6; 2007 1961 all. 7 n. 2; 2008 4377 all. 5 n. 1; 2009 2643; 2010 1295, 4039; 2016 277 all. n. 1; 1171 n. I 4; 2017 2787 n. II]
-[^44]: [RU 2001 3010, 2006 4705 n. II 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 n. I 3]
-[^45]: [RU 2001 3025]
-[^46]: Le mod. possono essere consultate alla RU 2018 3577.
+[^43]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
+[^44]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
+[^45]: [RU 2001 3420; 2004 4037 n. I 3, 4057 all. 3 n. 1; 2005 2695 n. II 6; 2007 1961 all. 7 n. 2; 2008 4377 all. 5 n. 1; 2009 2643; 2010 1295, 4039; 2016 277 all. n. 1; 1171 n. I 4; 2017 2787 n. II]
+[^46]: [RU 2001 3010, 2006 4705 n. II 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 n. I 3]
+[^47]: [RU 2001 3025]
+[^48]: Le mod. possono essere consultate alla RU 2018 3577.
