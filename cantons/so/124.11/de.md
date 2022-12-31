@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2022-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/5222/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/5262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 15.11.1970 (Stand 01.07.2022)
+Vom 15.11.1970 (Stand 01.01.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -559,7 +559,7 @@ beschliesst:
 
 <sup>2</sup> Richtet sich die Verwaltungsgerichtsbeschwerde gegen Verfügungen und Entscheide von Beamten oder Behörden, die in der Sache als erste und einzige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der Gemeindeautonomie.
 
-<sup>3</sup> Mit Beschwerden gegen Nichtwiederwahlen (§ 200 Gemeindegesetz), Entlassungen aus wichtigen Gründen (§ 200 Gemeindegesetz), Kündigungen definitiver Anstellungsverhältnisse (§ 200 Gemeindegesetz), Kündigungen eines Dienstverhältnisses während und nach Ablauf der Probezeit (§ 18<sup>bis</sup> Absatz 4 und § 27 Gesetz über das Staatspersonal), fristlose Kündigungen eines Dienstverhältnisses aus wichtigen Gründen (§ 28 Gesetz über das Staatspersonal) sowie gegen Entscheide des Kantonsrates und der juristischen Prüfungskommission kann Unangemessenheit nicht geltend gemacht werden. Beschwerden gegen Disziplinarmassnahmen, ausser vom Kantonsrat beschlossene, können auch Unangemessenheit rügen.
+<sup>3</sup> Mit Beschwerden gegen kommunale Nichtwiederwahlen, kommunale Entlassungen aus wichtigen Gründen, kommunale Kündigungen definitiver Anstellungsverhältnisse, Kündigungen eines Dienstverhältnisses während und nach Ablauf der Probezeit (§ 18<sup>bis</sup> Absatz 4 und § 27 Gesetz über das Staatspersonal), fristlose Kündigungen eines Dienstverhältnisses aus wichtigen Gründen (§ 28 Gesetz über das Staatspersonal) sowie gegen Entscheide des Kantonsrates und der juristischen Prüfungskommission kann Unangemessenheit nicht geltend gemacht werden. Beschwerden gegen Disziplinarmassnahmen, ausser vom Kantonsrat beschlossene, können auch Unangemessenheit rügen.\*
 
 <sup>4</sup> Besondere Bestimmungen in der Spezialgesetzgebung bleiben vorbehalten.
 
@@ -886,6 +886,7 @@ GS 85, 244
 | 05.07.2017 | 01.01.2018 | § 57<sup>bis</sup> | eingefügt | GS 2017, 36 |
 | 06.07.2021 | 01.07.2022 | § 21<sup>ter</sup> | eingefügt | GS 2021, 27 |
 | 31.08.2021 | 01.07.2022 | § 67 Abs. 1 | geändert | GS 2021, 38 |
+| 28.06.2022 | 01.01.2023 | § 67<sup>bis</sup> Abs. 3 | geändert | GS 2022, 22 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -970,6 +971,7 @@ GS 85, 244
 | § 63<sup>bis</sup> | 12.06.1994 | 01.08.1994 | eingefügt | - |
 | § 67 Abs. 1 | 31.08.2021 | 01.07.2022 | geändert | GS 2021, 38 |
 | § 67<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
+| § 67<sup>bis</sup> Abs. 3 | 28.06.2022 | 01.01.2023 | geändert | GS 2022, 22 |
 | § 68 | 05.12.2007 | 01.04.2008 | Sachüberschrift geändert | - |
 | § 68 Abs. 2 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 68 Abs. 3 | 05.12.2007 | 01.04.2008 | geändert | - |
