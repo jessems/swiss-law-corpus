@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-10-01"
-source: "https://zh.odat.ch/cc/414.253.711-110.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.711-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -136,7 +136,7 @@ Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Pflicht- u
 
 ###### § 16 Titel
 
-Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZFH in[^3]
+Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZHAW in[^12]
 
 - a. [^4] Aviatik,
 - b. Data Science,
@@ -192,27 +192,27 @@ Studierende, die ihr Studium vor dem Herbstsemester 2010/ 2011 aufgenommen haben
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hochschule Winterthur vom 8. Juni 2006 und die Studienordnung für den Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für Angewandte Wissenschaften vom 4. Juni 2009.
 
-# I. Übergangsbestimmungen zur Änderung vom 18. Oktober 2012[^12]
+# I. Übergangsbestimmungen zur Änderung vom 18. Oktober 2012[^13]
 
-###### § 23[^12] Übergangsbestimmungen
+###### § 23[^13] Übergangsbestimmungen
 
 <sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben, setzen dieses nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 18. Oktober 2012 geltenden Regelung fort.
 
 <sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module mit den Vollzeitstudierenden.
 
-# J. Übergangsbestimmungen zur Änderung vom 30. Oktober 2014[^13]
+# J. Übergangsbestimmungen zur Änderung vom 30. Oktober 2014[^14]
 
-###### § 24[^13] Studiengang Aviatik
+###### § 24[^14] Studiengang Aviatik
 
 Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des Hauptstudiums abgelegt haben, schliessen ihr Studium in der von ihnen gewählten Vertiefung mit dem Titel «Bachelor of Science ZFH in Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering]» ab.
 
-###### § 25[^13] Studiengang Verkehrssysteme
+###### § 25[^14] Studiengang Verkehrssysteme
 
 Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2015/2016 aufgenommen haben, schliessen es mit den Vertiefungen gemäss der vor der Änderung vom 30. Oktober 2014 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in einen Bachelorstudiengang übertreten, in dem keine Vertiefungen mehr angeboten werden.
 
-# K. Übergangsbestimmungen zur Änderung vom 23. August 2018[^14]
+# K. Übergangsbestimmungen zur Änderung vom 23. August 2018[^15]
 
-###### § 26[^14]
+###### § 26[^15]
 
 <sup>1</sup> Es gelten folgende Übergangsbestimmungen:
 
@@ -223,9 +223,9 @@ Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemest
 
 <sup>2</sup> Im Übrigen gilt die Studienordnung gemäss der Änderung vom 23. August 2018.
 
-# L. Übergangsbestimmung zur Änderung vom 22. August 2019[^15]
+# L. Übergangsbestimmung zur Änderung vom 22. August 2019[^16]
 
-###### § 27[^15]
+###### § 27[^16]
 
 <sup>1</sup> Studierende im Studiengang Systemtechnik, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom 22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefung «Robotik und Mechatronik» übertreten.
 
@@ -233,13 +233,13 @@ Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemest
 
 <sup>3</sup> Im Übrigen gilt mit Ausnahme der in den §§ 23–26 festgelegten Regelungen zu den Vertiefungstiteln die Studienordnung gemäss Änderung vom 22. August 2019.
 
-# Anhang[^16] zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^17] zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -260,8 +260,9 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^9]: Eingefügt durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit 1. Oktober 2020.
 [^10]: Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
 [^11]: Aufgehoben durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit 1. Oktober 2020.
-[^12]: Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
-[^13]: Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^14]: Eingefügt durch B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^15]: Eingefügt durch B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft seit 1. Dezember 2019.
-[^16]: Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
+[^12]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 512; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^13]: Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
+[^14]: Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^15]: Eingefügt durch B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^16]: Eingefügt durch B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft seit 1. Dezember 2019.
+[^17]: Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
