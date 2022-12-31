@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2022-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6e4625e8-fd7d-434b-a4a8-71f7acf54a6d/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a5d83117-7dad-40f3-a1df-dc5606d011e1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "portal-html"
 ---
@@ -179,6 +179,8 @@ arrête
 <sup>19</sup> Pour le calcul des tranches 2021, l'indexation se rapportant à la période fiscale 2021 est de 1% pour l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 
 <sup>20</sup> Pour le calcul des tranches 2022, il n'y a pas d'indexation pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
+
+<sup>21</sup> Pour le calcul des tranches 2023, l'indexation se rapportant à la période fiscale 2023 est de 1% pour l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 
 ###### Art. 11 …[^9]
 
