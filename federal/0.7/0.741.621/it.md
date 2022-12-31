@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2022-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220722/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220722-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Traduzione
 
-Accordo<br>relativo al trasporto internazionale su strada <br>delle merci pericolose**[^1]**
+Accordo<br>relativo al trasporto internazionale su strada <br>delle merci pericolose[^1]
 
 (ADR)
 
 Conchiuso a Ginevra, il 30 settembre 1957<br>Approvato dall’Assemblea federale il 4 dicembre 1969[^2]<br>Istrumento di ratificazione depositato il 20 giugno 1972<br>Entrata in vigore per la Svizzera il 20 luglio 1972<br>Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 22 luglio 2022)
+(Stato 1° gennaio 2023)
 
 Le parti contraenti,
 
@@ -250,8 +250,7 @@ Campo d’applicazione il 22 luglio 2022
 | Ucraina | 1° maggio | 2000 A | 1° giugno | 2000 |
 | Ungheria* | 19 luglio | 1979 A | 19 agosto | 1979 |
 | Uzbekistan | 24 gennaio | 2020 A | 24 febbraio | 2020 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1972 1249; FF 1969 II 1
 [^2]: 1 Correzione del 23 feb. 2022 (RU 2022 127). RU 1972 1245
