@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213622/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "pdf"
 ---
@@ -35,16 +35,16 @@ gebotenen Vertiefungen, zur Studienform und den zu belegenden Modulen, werden in
 ment und Recht die Bachelorstudiengänge Angewandtes Recht, Be- und
 triebsökonomie, International Management, Wirtschaftsinformatik und Vertiefungen
 Wirtschaftsrecht an.16
-2 Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:
-a. Accounting, Controlling, Auditing,
-b. Banking and Finance,
-c.17 Behavioral Design,
-d. Economics and Politics,
+2 Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:19
+a. Banking and Finance,
+b.17 Behavioral Design,
+c. Economics and Politics,
+d. Financial Management,
 e. General Management,
 f.
 Marketing,
 g. Risk and Insurance.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -86,17 +86,10 @@ vom 8. September 20142.7
 2 Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
 Endgültige
-Abweisung an
-einer anderen
-Hochschule
+Abweisung
 
-§ 9.7 Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium im inhaltlich entsprechenden Studiengang verweigert. Die Entscheidung liegt bei der Studienleitung.
-
-C. Assessmentstufe
-Umfang
-
-§ 10. 1 Die ersten zwei Semester im Vollzeitstudium und die ersten drei Semester im Teilzeitstudium bilden die Assessmentstufe.
-2 Die Assessmentstufe umfasst 60 ECTS-Credits10.
+§ 9.7 1 Personen, die an einer anderen Hochschule in einem Studiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium im inhaltlich entsprechenden Studiengang verweigert. Die Entscheidung liegt bei der Studienleitung.
+2 Personen, die in den Studiengängen Angewandtes Recht oder Wirtschaftsrecht endgültig abgewiesen wurden, wird die Zulassung zum jeweils anderen Studiengang verweigert.18
 
 2
 
@@ -104,6 +97,10 @@ Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
+C. Assessmentstufe
+§ 10. 1 Die ersten zwei Semester im Vollzeitstudium und die ers- Umfang
+ten drei Semester im Teilzeitstudium bilden die Assessmentstufe.
+2 Die Assessmentstufe umfasst 60 ECTS-Credits10.
 § 11. 1 Die Assessmentstufe bildet eine Modulgruppe. Zur Berech- Modulgruppe
 nung der Modulgruppennote werden die Modulnoten nach ECTS-Credits10 gewichtet.
 2 Nicht bestandene Module der Assessmentstufe können nur nach
@@ -134,19 +131,25 @@ Zur Berechnung der Note des Hauptstudiums werden die Modulnoten
 nach ECTS-Credits gewichtet.
 2 Die Studiengänge können in den Anhängen einzelne Module bestimmen, die nicht zur Modulgruppe gehören und deshalb zwingend
 bestanden sein müssen.
-3 Nicht bestandene Module der Modulgruppe des Hauptstudiums
-können nur nach Nichtbestehen des gesamten Hauptstudiums wiederholt werden.
-§ 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums Wechsel der
-richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Ba- Vertiefung
-chelor- und Masterstudiengänge an der ZHAW vom 29. Januar 20083.
-1. 4. 22 - 116
+
+1. 1. 23 - 119
 
 3
 
 414.253.811
-Abschluss
 
 Bachelorstudiengänge an der ZHAW
+
+3 Nicht bestandene Module der Modulgruppe des Hauptstudiums
+können nur nach Nichtbestehen des gesamten Hauptstudiums wiederholt werden.
+
+Wechsel der
+Vertiefung
+
+§ 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums
+richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 20083.
+
+Abschluss
 
 § 17. 1 Das Hauptstudium ist bestanden, wenn
 die Module gemäss Anhang absolviert sind,
@@ -177,19 +180,19 @@ dritten Semester des Hauptstudiums, im Teilzeitstudium ab dem vierten Semester d
 2 Die Studienleitung kann Ausnahmen bewilligen.
 § 20.11
 
-F. Studienabschluss und Bachelordiplom
-Bestehensvoraussetzungen
-
-§ 21. Das Bachelordiplom wird erteilt, wenn
-a. das Assessment und das Hauptstudium bestanden sind,
-b. die Bachelorarbeit bestanden ist.
-c. . . .14
-
 4
 
 Bachelorstudiengänge an der ZHAW
 
 414.253.811
+
+F. Studienabschluss und Bachelordiplom
+§ 21. Das Bachelordiplom wird erteilt, wenn
+a. das Assessment und das Hauptstudium bestanden sind,
+b. die Bachelorarbeit bestanden ist.
+c. . . .14
+
+Bestehensvoraussetzungen
 
 § 22.10 Die Abschlussnote setzt sich aus den Modulnoten der Abschlussnote
 Pflicht- und der promotionsrelevanten Wahlpflichtmodule im Assessment und im Hauptstudium zusammen. Die Modulnoten werden nach
@@ -203,15 +206,14 @@ a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
 b. wie die Studierenden bei der Wahl der Module bestimmen, welche
 Wahlpflichtmodule überzählig sind.
 3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
-§ 23. Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
+§ 23.19 Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
 geschlossen:
-a.15 Bachelor of Science ZFH in Angewandtem Recht,
-b. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in
+a. Bachelor of Science ZHAW in Angewandtem Recht,
+b. Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in
 [Vertiefungsrichtung],
-c.6 Bachelor of Science ZFH in International Management,
-d.13 Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung
-in [Vertiefungsrichtung],
-e. Bachelor of Science ZFH in Wirtschaftsrecht.
+c. Bachelor of Science ZHAW in International Management,
+d. Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung],
+e. Bachelor of Science ZHAW in Wirtschaftsrecht.
 
 G. Schlussbestimmungen
 § 24. 1 Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
@@ -220,13 +222,7 @@ den Fachhochschulrat am 1. Juni 2009 in Kraft.
 Inkrafttreten
 2 Sie ersetzt die Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006.
 
-H. Übergangsbestimmungen
-§ 25. Studierende, die ihr Studium vor dem Herbstsemester 2009/ Allgemein
-2010 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
-§ 26. 1 Studierende im Vollzeitstudium, die im Herbstsemester Studierende im
-2009/2010 das Assessment einmal nicht bestanden haben, wiederholen Assessment
-das Assessment nach dieser Studienordnung.
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
 
@@ -234,6 +230,18 @@ das Assessment nach dieser Studienordnung.
 
 Bachelorstudiengänge an der ZHAW
 
+H. Übergangsbestimmungen
+Allgemein
+
+§ 25. Studierende, die ihr Studium vor dem Herbstsemester 2009/
+2010 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
+
+Studierende im
+Assessment
+
+§ 26. 1 Studierende im Vollzeitstudium, die im Herbstsemester
+2009/2010 das Assessment einmal nicht bestanden haben, wiederholen
+das Assessment nach dieser Studienordnung.
 2 Studierende im Teilzeitstudium, die im Frühlingssemester 2010 das
 Assessment einmal nicht bestanden haben, wiederholen das Assessment nach dieser Studienordnung. Die Studien- und Prüfungsordnung
 der Zürcher Hochschule Winterthur vom 8. Juni 2006 bleibt im dritten
@@ -264,22 +272,20 @@ Assessment
 bestanden haben, wiederholen das Assessment im Studiengang Wirtschaftsinformatik.
 2 Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
 
-Studierende im
-Hauptstudium
-
-§ 30.4 Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in Business Information Technology schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in Business Information Technology» ab.
-
-J. Übergangsbestimmungen zur Änderung vom 3. November 20166
-Allgemein
-
-§ 31.6 Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in International Management begonnen haben,
-unterstehen den nachfolgenden Übergangsbestimmungen.
 6
 
 Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
+§ 30.4 Studierende im Hauptstudium des Studiengangs Betriebs- Studierende im
+ökonomie mit Vertiefung in Business Information Technology schlies- Hauptstudium
+sen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in Business Information Technology» ab.
+
+J. Übergangsbestimmungen zur Änderung vom 3. November 20166
+§ 31.6 Studierende, die ihr Studium im Studiengang Betriebsöko- Allgemein
+nomie mit Vertiefung in International Management begonnen haben,
+unterstehen den nachfolgenden Übergangsbestimmungen.
 § 32.6 1 Studierende, die das Assessment im Studiengang Betriebs- Studierende
 ökonomie mit Vertiefung in International Management nicht bestan- im Assessment
 den haben, wiederholen das Assessment im Studiengang International
@@ -299,31 +305,46 @@ ment nach der Regelung gemäss der Änderung vom 20. August 2020.
 das Assessment nicht bestanden haben, wiederholen das Assessment
 in einer Vertiefung des Studiengangs Wirtschaftsinformatik.
 3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
-§ 36.16 1 Studierende, die ab dem Frühlingssemester 2022 mit dem Studierende im
+§ 36.19 1 Studierende, die ab dem Frühlingssemester 2022 mit dem Studierende im
 Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie Hauptstudium
-schliessen mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
+schliessen mit dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
+
+1. 1. 23 - 119
+
+7
+
+414.253.811
+
+Bachelorstudiengänge an der ZHAW
+
 2 Die Studierenden, die das Hauptstudium noch ohne Vertiefung
 begonnen haben, schliessen bis Ende des Frühlingssemesters 2024 mit
-dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik» ab. Danach schliessen sie mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in Business Information Systems» ab.
+dem Titel «Bachelor of Science ZHAW in Wirtschaftsinformatik» ab.
+Danach schliessen sie mit dem Titel «Bachelor of Science ZHAW in
+Wirtschaftsinformatik mit Vertiefung in Business Information Systems»
+ab.
+
+L. Übergangsbestimmungen zur Änderung vom 2. Juni 202218
+Studierende
+im Studiengang
+Betriebsökonomie,
+Vertiefung
+Accounting,
+Controlling,
+Auditing
+
+§ 37.18 1 Studierende im Studiengang Betriebsökonomie, Vertiefung
+Accounting, Controlling, Auditing, die das Studium bis Ende Frühlingssemester 2026 erfolgreich beendet haben, schliessen mit dem Titel «Bachelor of Science ZHAW in Betriebsökonomie mit Vertiefung in Accounting, Controlling, Auditing» ab.
+2 Alle anderen Studierenden schliessen mit dem Titel «Bachelor of
+Science ZHAW in Betriebsökonomie mit Vertiefung in Financial Management» ab.
+3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
 1
 
 OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
 LS 413.326.
 3 LS 414.252.3.
-2
-
-1. 4. 22 - 116
-
-7
-
-414.253.811
-
-4
-
-Bachelorstudiengänge an der ZHAW
-
-Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
+4 Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
 19. September 2011.
 5 Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
 19. September 2011.
@@ -337,7 +358,17 @@ Kraft seit 1. April 2017.
 seit 1. April 2020.
 10 Fassung gemäss B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
-11 Aufgehoben durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In
+2
+
+8
+
+Bachelorstudiengänge an der ZHAW
+
+414.253.811
+
+11
+
+Aufgehoben durch B vom 22. August 2019 (OS 75, 37; ABl 2019-11-01). In
 Kraft seit 1. April 2020.
 12 Eingefügt durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In Kraft
 seit 1. Januar 2021.
@@ -351,14 +382,19 @@ seit 1. November 2021.
 seit 1. November 2021.
 17 Eingefügt durch B vom 8. Juli 2021 (OS 77, 14; ABl 2021-10-29). In Kraft seit
 1. Februar 2022.
+18 Eingefügt durch B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+19 Fassung gemäss B vom 2. Juni 2022 (OS 77, 514; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+1. 1. 23 - 119
 
-8
-
-Bachelorstudiengänge an der ZHAW
+9
 
 414.253.811
 
-Anhang16
+Bachelorstudiengänge an der ZHAW
+
+Anhang18
 zur Studienordnung für die Bachelorstudiengänge
 Angewandtes Recht, Betriebsökonomie, International
 Management, Wirtschaftsinformatik und Wirtschaftsrecht
@@ -368,12 +404,10 @@ Der Anhang zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, 
 Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen.
 Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 22 - 116
-
-9
+10
