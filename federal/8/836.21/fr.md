@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam)"
 short: "OAFam"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-52-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-52-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les allocations familiales
 
 (OAFam)
 
-du 31 octobre 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 31 octobre 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -122,22 +122,26 @@ Sont considérées comme succursales les établissements ou installations dans l
 
 Le droit aux allocations familiales subsiste même sans droit légal au salaire:
 
-- a. pendant un congé de maternité de 16 semaines au maximum;
-- b. pendant un congé pour activités de jeunesse en vertu de l’art. 329*e*, al. 1, CO.
+- a. lors d’un congé de maternité: pendant 16 semaines au maximum;
+- b. lors d’une prolongation du congé de maternité en raison d’une hospitalisation du nouveau-né: pendant une durée totale de 22 semaines au maximum;
+- c. lors d’un congé de paternité: pendant 2 semaines au maximum;
+- d. lors d’un congé pour la prise en charge d’un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident: pendant 14 semaines au maximum;
+- e. lors d’un congé d’adoption: pendant 2 semaines au maximum;
+- f. lors d’un congé pour activités de jeunesse en vertu de l’art. 329*e*, al. 1, CO: pendant la durée de ce congé.[^21]
 
 <sup>3</sup> Si le salarié décède, les allocations familiales sont versées pendant le mois en cours et les trois mois suivants.
 
-###### Art. 10a[^21] Durée du droit aux allocations pour les indépendants (art. 13, al. 2<sup>bis</sup>, LAFam)
+###### Art. 10a[^22] Durée du droit aux allocations pour les indépendants (art. 13, al. 2<sup>bis</sup>, LAFam)
 
 <sup>1</sup> Le droit aux allocations familiales pour les indépendants naît le premier jour du mois au cours duquel l’activité indépendante débute et expire le dernier jour du mois au cours duquel l’activité indépendante cesse.
 
 <sup>2</sup> En ce qui concerne le droit aux allocations familiales pour les indépendants en cas d’interruptions de l’activité lucrative ou de décès de la personne indépendante, l’art. 10 est applicable par analogie.
 
-###### Art. 10b[^22] Détermination du revenu en cas d’exercice de plusieurs activités lucratives (art. 13, al. 3, LAFam)
+###### Art. 10b[^23] Détermination du revenu en cas d’exercice de plusieurs activités lucratives (art. 13, al. 3, LAFam)
 
 Si une personne est employée auprès de plusieurs employeurs ou si elle exerce simultanément une activité indépendante et une activité salariée, les différents revenus sont additionnés pour déterminer le revenu.
 
-###### Art. 11 Caisse de compensation pour allocations familiales compétente en cas d’exercice de plusieurs activités lucratives[^23] (art. 13, al. 4, let. b, LAFam)
+###### Art. 11 Caisse de compensation pour allocations familiales compétente en cas d’exercice de plusieurs activités lucratives[^24] (art. 13, al. 4, let. b, LAFam)
 
 <sup>1</sup> Si une personne est employée auprès de plusieurs employeurs, la caisse de compensation pour allocations familiales compétente est celle de l’employeur qui verse le salaire le plus élevé.
 
@@ -146,9 +150,9 @@ Si une personne est employée auprès de plusieurs employeurs ou si elle exerce 
 Si une personne exerce simultanément une activité indépendante et une activité salariée, la caisse de compensation pour allocations familiales de son employeur est compétente à condition:
 
 - a. que le contrat de travail ait été conclu pour plus de six mois ou pour une durée indéterminée, et
-- b. que le revenu minimal visé à l’art. 13, al. 3, LAFam soit atteint dans le cadre du contrat de travail.[^24]
+- b. que le revenu minimal visé à l’art. 13, al. 3, LAFam soit atteint dans le cadre du contrat de travail.[^25]
 
-<sup>2</sup> L’OFAS[^25] édicte des directives sur la désignation de la caisse de compensation pour allocations familiales compétente pour les personnes qui exercent plusieurs activités dépendantes ou indépendantes de courte durée ou irrégulières.[^26]
+<sup>2</sup> L’OFAS[^26] édicte des directives sur la désignation de la caisse de compensation pour allocations familiales compétente pour les personnes qui exercent plusieurs activités dépendantes ou indépendantes de courte durée ou irrégulières.[^27]
 
 ###### Art. 12 Caisses de compensation pour allocations familiales admises (art. 14 LAFam)
 
@@ -172,7 +176,7 @@ L’excédent éventuel résultant de la fusion ou de la dissolution de caisses 
 
 <sup>1</sup> La Caisse fédérale de compensation (CFC) gère pour l’administration fédérale, les tribunaux fédéraux et les établissements fédéraux une caisse de compensation pour allocations familiales. Peuvent également s’y affilier d’autres institutions qui sont soumises à la haute surveillance de la Confédération ou qui ont des relations étroites avec la Confédération.
 
-<sup>2</sup> La caisse de compensation pour allocations familiales de la CFC est un fonds spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances[^27].
+<sup>2</sup> La caisse de compensation pour allocations familiales de la CFC est un fonds spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances[^28].
 
 <sup>3</sup> La Confédération met à la disposition de la caisse de compensation pour allocations familiales de la CFC le personnel, les locaux et les moyens d’exploitation nécessaires moyennant indemnité. L’indemnisation de la Confédération et les autres frais d’administration sont à la charge des employeurs. Ces derniers participent également à la création d’une réserve de couverture des risques de fluctuation.
 
@@ -185,27 +189,27 @@ L’excédent éventuel résultant de la fusion ou de la dissolution de caisses 
 Ne sont pas considérées comme personnes sans activité lucrative au sens de la LAFam:
 
 - a. les personnes qui ont atteint l’âge ordinaire de la retraite et touchent une rente de vieillesse de l’AVS;
-- b.[^28] les personnes non séparées dont le conjoint touche une rente de vieillesse de l’AVS;
-- c. les personnes dont les cotisations à l’AVS sont considérées comme payées au sens de l’art. 3, al. 3, LAVS[^29];
-- d.[^30] les requérants d’asile, les personnes admises à titre provisoire, les personnes à protéger qui ne sont pas titulaires d’une autorisation de séjour et les personnes frappées d’une décision de renvoi qui, en vertu de l’art. 82 de la loi du 26 juin 1998 sur l’asile[^31], ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2<sup>bis</sup> LAVS.
+- b.[^29] les personnes non séparées dont le conjoint touche une rente de vieillesse de l’AVS;
+- c. les personnes dont les cotisations à l’AVS sont considérées comme payées au sens de l’art. 3, al. 3, LAVS[^30];
+- d.[^31] les requérants d’asile, les personnes admises à titre provisoire, les personnes à protéger qui ne sont pas titulaires d’une autorisation de séjour et les personnes frappées d’une décision de renvoi qui, en vertu de l’art. 82 de la loi du 26 juin 1998 sur l’asile[^32], ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2<sup>bis</sup> LAVS.
 
-###### Art. 16a[^32] Mères au chômage (art. 19, al. 1<sup>ter</sup>, LAFam)
+###### Art. 16a[^33] Mères au chômage (art. 19, al. 1<sup>ter</sup>, LAFam)
 
-<sup>1</sup> Sont considérées comme mères au chômage les femmes qui, au moment de la naissance de leur enfant, remplissent les conditions de l’art. 29 du règlement du 24 novembre 2004 sur les allocations pour perte de gain[^33].
+<sup>1</sup> Sont considérées comme mères au chômage les femmes qui, au moment de la naissance de leur enfant, remplissent les conditions de l’art. 29 du règlement du 24 novembre 2004 sur les allocations pour perte de gain[^34].
 
-<sup>2</sup> Est également considérée comme allocation de maternité selon la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (LAPG)[^34] l’allocation de maternité plus longue prévue par les cantons au sens de l’art. 16*h* LAPG.
+<sup>2</sup> Est également considérée comme allocation de maternité selon la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (LAPG)[^35] l’allocation de maternité plus longue prévue par les cantons au sens de l’art. 16*h* LAPG.
 
 <sup>3</sup> Le droit aux allocations familiales pour le nouveau-né commence le premier jour du mois de naissance de l’enfant.
 
 ###### Art. 17 Calcul du revenu des personnes sans activité lucrative (art. 19, al. 2, LAFam)
 
-Pour le calcul du revenu des personnes sans activité lucrative, le revenu imposable selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^35] est déterminant.
+Pour le calcul du revenu des personnes sans activité lucrative, le revenu imposable selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^36] est déterminant.
 
 ###### Art. 18 Réserve en faveur du droit cantonal
 
 Les cantons peuvent édicter des dispositions plus avantageuses pour les bénéficiaires.
 
-# Section 4a[^36] Registre des allocations familiales
+# Section 4a[^37] Registre des allocations familiales
 
 ###### Art. 18a Contenu du registre des allocations familiales
 
@@ -213,8 +217,8 @@ Les cantons peuvent édicter des dispositions plus avantageuses pour les bénéf
 
 Le registre des allocations familiales contient les données suivantes:
 
-- a.[^37] le numéro AVS, le nom de famille, les prénoms, la date de naissance, le sexe et le pays de domicile de l’enfant donnant droit aux allocations familiales;
-- b. le numéro AVS[^38], le nom de famille, les prénoms, la date de naissance et le sexe de l’ayant droit;
+- a.[^38] le numéro AVS, le nom de famille, les prénoms, la date de naissance, le sexe et le pays de domicile de l’enfant donnant droit aux allocations familiales;
+- b. le numéro AVS[^39], le nom de famille, les prénoms, la date de naissance et le sexe de l’ayant droit;
 - c. le lien de l’enfant donnant droit aux allocations familiales avec l’ayant droit;
 - d. le statut professionnel de l’ayant droit;
 - e. le service compétent selon l’art. 21*c* LAFam pour fixer et verser les allocations familiales;
@@ -234,7 +238,7 @@ Les services suivants ont accès au registre des allocations familiales par une 
 - b. les services suisses compétents pour la coordination des allocations familiales dans les relations internationales;
 - c. les autorités cantonales pour l’exercice de leur fonction de surveillance selon l’art. 17, al. 2, LAFam;
 - d. l’OFAS, dans la mesure où il exécute les tâches prévues aux art. 27, al. 2, LAFam et 72, al. 1, première phrase, LAVS;
-- e. le Secrétariat d’état à l’économie, dans la mesure où il exécute les tâches prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 1982[^39].
+- e. le Secrétariat d’état à l’économie, dans la mesure où il exécute les tâches prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 1982[^40].
 
 ###### Art. 18c Exceptions à l’accessibilité au public
 
@@ -276,9 +280,9 @@ Les services suivants ont accès au registre des allocations familiales par une 
 
 La protection des données et la sécurité informatique sont régies par les dispositions suivantes:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^40];
-- b.[^41] l’ordonnance du 27 mai 2020 sur les cyberrisques[^42];
-- c.[^43] …
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^41];
+- b.[^42] l’ordonnance du 27 mai 2020 sur les cyberrisques[^43];
+- c.[^44] …
 
 <sup>2</sup> La Centrale de compensation, les services cités à l’art. 21*c* LAFam et les employeurs prennent les mesures organisationnelles et techniques nécessaires pour sécuriser les données.
 
@@ -300,22 +304,22 @@ La protection des données et la sécurité informatique sont régies par les di
 
 ###### Art. 20
 
-<sup>1</sup> Une statistique sur les allocations familiales est établie pour l’ensemble de la Suisse. Sont collectées des informations sur les prestations versées au sens de la LAFam aux salariés, aux indépendants et aux personnes sans activité lucrative.[^44]
+<sup>1</sup> Une statistique sur les allocations familiales est établie pour l’ensemble de la Suisse. Sont collectées des informations sur les prestations versées au sens de la LAFam aux salariés, aux indépendants et aux personnes sans activité lucrative.[^45]
 
 <sup>2</sup>
 
 La statistique contient en particulier des données concernant:
 
-- a.[^45] les caisses de compensation pour allocations familiales, les employeurs et les indépendants qui leur sont affiliés, ainsi que les revenus soumis à cotisations;
+- a.[^46] les caisses de compensation pour allocations familiales, les employeurs et les indépendants qui leur sont affiliés, ainsi que les revenus soumis à cotisations;
 - b. le financement des allocations familiales et des frais administratifs;
-- c.[^46] le montant des prestations versées;
+- c.[^47] le montant des prestations versées;
 - d. les ayants droit et les enfants.
 
 <sup>3</sup> Les cantons collectent les données auprès des caisses de compensation pour allocations familiales. L’OFAS édicte des directives sur la collecte des données et leur présentation et traitement par canton.
 
 # Section 7 Dispositions finales
 
-###### Art. 21[^47] Exécution et surveillance
+###### Art. 21[^48] Exécution et surveillance
 
 <sup>1</sup> L’OFAS est chargé de l’exécution de la présente ordonnance sous réserve des art. 15 et 23, al. 2.
 
@@ -331,13 +335,13 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> La caisse de compensation pour allocations familiales de la CFC rembourse à la Confédération les coûts engendrés par sa création, rémunérés d’un intérêt conforme à celui du marché, dans un délai de trois ans à partir de l’entrée en vigueur de la présente ordonnance. Elle répercute ces coûts sur les employeurs.
 
-###### Art. 23a[^48] Dispositions transitoires de la modification du 8 septembre 2010
+###### Art. 23a[^49] Dispositions transitoires de la modification du 8 septembre 2010
 
 <sup>1</sup> Le registre des allocations familiales sera mis en service au cours de l’année 2011. L’OFAS en fixe la date en accord avec la Centrale de compensation et informe les services cités à l’art. 21*c* LAFam au moins deux mois à l’avance.
 
 <sup>2</sup> Les services cités à l’art. 21*c* LAFam communiquent à la Centrale de compensation, jusqu’au 15 du mois précédant la mise en service, les données selon l’art. 18*a*, al. 1, pour toutes les allocations familiales versées à compter de la date de la mise en service.
 
-###### Art. 23b[^49] Disposition transitoire de la modification du 19 juin 2020
+###### Art. 23b[^50] Disposition transitoire de la modification du 19 juin 2020
 
 L’attribution des pays de domicile selon l’art. 8, al. 3, est effectuée pour la première fois à la date de l’entrée en vigueur de la présente modification.
 
@@ -353,7 +357,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^50]
+...[^51]
 
 [^1]: RS 836.2
 [^2]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
@@ -375,33 +379,34 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^18]: RS 220
 [^19]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4951).
 [^20]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4951).
-[^21]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^21]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
 [^22]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^24]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^25]: Nouvelle expression selon le ch. I al. 1 de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779). Il a été tenu compte de cette mod. dans tout le texte.
-[^26]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^27]: RS 611.0
-[^28]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^29]: RS 831.10
-[^30]: Introduite par le ch. I de l’O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009 (RO 2009 5367).
-[^31]: RS 142.31
-[^32]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^33]: RS 834.11
-[^34]: RS 834.1
-[^35]: RS 642.11
-[^36]: Introduite par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^38]: La nouvelle expression, selon l’annexe ch. II 40 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022, ne concerne que les textes allemand et italien (RO 2021 800).
-[^39]: RS 837.0
-[^40]: RS 235.11
-[^41]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^42]: RS 120.73
-[^43]: Abrogée par l’annexe ch. 32 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^23]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^25]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^26]: Nouvelle expression selon le ch. I al. 1 de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779). Il a été tenu compte de cette mod. dans tout le texte.
+[^27]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^28]: RS 611.0
+[^29]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^30]: RS 831.10
+[^31]: Introduite par le ch. I de l’O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009 (RO 2009 5367).
+[^32]: RS 142.31
+[^33]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^34]: RS 834.11
+[^35]: RS 834.1
+[^36]: RS 642.11
+[^37]: Introduite par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^39]: La nouvelle expression, selon l’annexe ch. II 40 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022, ne concerne que les textes allemand et italien (RO 2021 800).
+[^40]: RS 837.0
+[^41]: RS 235.11
+[^42]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^43]: RS 120.73
+[^44]: Abrogée par l’annexe ch. 32 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^48]: Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
-[^49]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^50]: Les mod. peuvent être consultées au RO 2008 145.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^49]: Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
+[^50]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^51]: Les mod. peuvent être consultées au RO 2008 145.
