@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/3/1"
 title: "Gesetz über Beurkundung und Beglaubigung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/194014/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7025"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 III B/3/1
 Gesetz über Beurkundung und Beglaubigung
 (Beurkundungsgesetz)
-Vom 6. Mai 2007 (Stand 1. September 2014)
+Vom 6. Mai 2007 (Stand 1. Januar 2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -144,6 +144,9 @@ Pflicht zur Verschwiegenheit
 
 Die Urkundspersonen sowie ihre Mitarbeitenden und Hilfspersonen sind
 zur Verschwiegenheit über jene Tatsachen verpflichtet, die sie im Zusammenhang mit der Vorbereitung und Vornahme von Beurkundungen erfahren.
+Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen
+Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den
+Datenschutz und das Archivwesen1) finden keine Anwendung. *
 2
 Von der Urkundsperson erstellte Urkunden sowie Wiedergaben aller Art
 dürfen nur den dazu Berechtigten herausgegeben werden.
@@ -172,7 +175,15 @@ Erklärung oder bei einer Protokollierung nicht persönlich anwesend war oder we
 d.
 wenn die Identität der Urkundsperson aufgrund der Angaben in
 der Urkunde nicht eindeutig bestimmbar ist;
-e.
+1
+
+1)
+
+GS I F/1
+
+3
+
+III B/3/1
 wenn die Urkunde in einer oder mehreren Sprachen abgefasst ist,
 von denen die Urkundsperson eine nicht versteht und diese nicht
 übersetzt ist;
@@ -180,11 +191,8 @@ f.
 wenn das Datum oder die Unterschrift der Urkundsperson fehlt.
 2
 Vorbehalten bleiben die Vorschriften des Bundes über die öffentliche Beurkundung.
-1
+e.
 
-3
-
-III B/3/1
 Art. 12
 
 Aufbewahrungspflicht
@@ -220,6 +228,9 @@ Die für spezielle Fälle und Urkundsarten vorgeschriebenen besonderen Erfordern
 Die Parteien können die Schriftstücke über die zu beurkundenden Erklärungen entweder selbst schreiben oder deren Abfassung der Urkundsperson übertragen.
 1
 
+4
+
+III B/3/1
 2.2.1. Ordentliches Verfahren
 Art. 14
 
@@ -233,17 +244,13 @@ die Parteien diese unterzeichnen.
 Die öffentliche Beurkundung erfolgt dadurch, dass die Urkundsperson auf
 der Urkunde erklärt, sie enthalte den ihr mitgeteilten Parteiwillen und sei den
 Parteien zur Kenntnis gebracht und von ihnen unterzeichnet worden.
-1
-
-4
-
-III B/3/1
+3
 Die Urkundsperson unterzeichnet die Urkunde unter Angabe des Datums
 der Beurkundung und mit Beisetzung des Siegels oder Stempels.
 4
 Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor
-der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. Dabei ist anzugeben, an welchem Tag die einzelnen Perso nen unterzeichnet haben. Bei der Beurkundung von Verpfründungs-, Eheund Erbverträgen ist dieses Vorgehen nicht zulässig.
-3
+der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. Dabei ist anzugeben, an welchem Tag die einzelnen Personen unterzeichnet haben. Bei der Beurkundung von Verpfründungs-, Eheund Erbverträgen ist dieses Vorgehen nicht zulässig.
+1
 
 Art. 15
 
@@ -276,12 +283,16 @@ Verfahren mit tauber, stummer oder taubstummer Partei
 Ist eine Partei taub, stumm oder taubstumm, so hat sie auf der Urkunde
 unterschriftlich zu bestätigen, dass sie die Urkunde gelesen hat und dass
 diese ihren Willen enthält.
-2
+1
+
+5
+
+III B/3/1
 Kann die Partei nicht selber lesen oder nicht unterschreiben, so ist ein
 Sachverständiger beizuziehen. Dieser hat der Partei den Inhalt der Urkunde
 zur Kenntnis zu bringen und auf der Urkunde unterschriftlich zu bestätigen,
 dass ihm die Partei mitgeteilt hat, die Urkunde enthalte ihren Willen.
-1
+2
 
 Art. 18
 
@@ -289,16 +300,12 @@ Art. 18
 
 Ist eine Partei der Sprache nicht mächtig, in der die Urkunde abgefasst ist,
 so hat die Urkundsperson die Urkunde zu übersetzen.
-1
-
-5
-
-III B/3/1
+2
 Wenn die Urkundsperson die Übersetzung nicht selber vornimmt oder
 wenn eine Partei es verlangt, ist ein Übersetzer beizuziehen. Dieser hat die
 Urkunde und die Erklärung der betreffenden Partei, dass die Urkunde ihren
-Willen enthalte, zu übersetzen; er hat auf der Urkunde unterschriftlich zu be stätigen, dass er den Inhalt der Urkunde und die Willenserklärung der betreffenden Partei gewissenhaft übersetzt hat.
-2
+Willen enthalte, zu übersetzen; er hat auf der Urkunde unterschriftlich zu bestätigen, dass er den Inhalt der Urkunde und die Willenserklärung der betreffenden Partei gewissenhaft übersetzt hat.
+1
 
 Art. 19
 
@@ -335,16 +342,17 @@ der Veranstaltung für die gültige Beschlussfassung erforderlich ist;
 g.
 die Beurkundungserklärung sowie Unterschrift und Siegel oder
 Stempel der Urkundsperson, bei nachträglicher Beurkundung zusätzlich Ort und Datum der Urkundenerstellung;
-h.
-sofern erforderlich die Unterschriften jener Personen, deren Protokollerklärungen erst durch ihre Unterschriftsleistung als rechtswirksam gelten.
-2
-Die Urkundsperson ist berechtigt, die Urkunde erst nach Abschluss der
-Veranstaltung zu verfassen, unterzeichnen zu lassen und selbst zu unterzeichnen.
 1
 
 6
 
 III B/3/1
+sofern erforderlich die Unterschriften jener Personen, deren Protokollerklärungen erst durch ihre Unterschriftsleistung als rechtswirksam gelten.
+2
+Die Urkundsperson ist berechtigt, die Urkunde erst nach Abschluss der
+Veranstaltung zu verfassen, unterzeichnen zu lassen und selbst zu unterzeichnen.
+h.
+
 Art. 21
 
 Gesellschaftsrechtliche Feststellungen im Besonderen
@@ -387,6 +395,9 @@ und von den Gerichten bezeichneten Mitarbeiter.
 Für Überbeglaubigungen und Apostillen sind die von der Staatskanzlei bezeichneten Mitarbeiter zuständig.
 1
 
+7
+
+III B/3/1
 Art. 25
 
 Anwendbarkeit der allgemeinen Bestimmungen
@@ -396,9 +407,6 @@ Die Artikel 6, 7 Absatz 1, 9 und 11 sind sinngemäss auch auf die Beglaubigung a
 Die Ermittlungspflicht bezieht sich nur auf die Unterschrifts- und Übersetzungsbeglaubigungen.
 1
 
-7
-
-III B/3/1
 Art. 26
 
 Beglaubigung einer Unterschrift oder eines Handzeichens
@@ -406,8 +414,7 @@ Beglaubigung einer Unterschrift oder eines Handzeichens
 Eine Unterschrift oder ein Handzeichen darf nur beglaubigt werden, wenn
 in Gegenwart der Beglaubigungsperson die Unterschrift oder das Handzeichen vollzogen oder von der betreffenden Person als echt anerkannt wird.
 2
-Stellvertretung für die Anerkennung einer Unterschrift ist zulässig, wenn
-eine hiefür ausgestellte und beglaubigte Vollmacht vorliegt.
+Stellvertretung für die Anerkennung einer Unterschrift ist zulässig, wenn eine hiefür ausgestellte und beglaubigte Vollmacht vorliegt.
 1
 
 Art. 27
@@ -447,6 +454,9 @@ bezüglich dieser Tätigkeit unter der Aufsicht der Anwaltskommission.
 Die Anwaltskommission regelt die Eignungsprüfung und entscheidet Disziplinarfälle sowie Streitigkeiten betreffend Festsetzung der Höhe von Gebühren, Honoraren und Auslagen.
 1
 
+8
+
+III B/3/1
 Art. 30
 
 Beurkundungs- und Beglaubigungspflicht
@@ -462,9 +472,6 @@ c.
 wenn ein Ausstandsgrund vorliegt.
 1
 
-8
-
-III B/3/1
 Art. 31
 
 Ausstand
@@ -507,6 +514,9 @@ Landrätliche Verordnung
 Der Landrat erlässt einen Beurkundungs- und Beglaubigungstarif und ordnet das weitere Verfahren.
 1
 
+9
+
+III B/3/1
 Art. 34
 
 Disziplinarmassnahmen
@@ -523,17 +533,13 @@ d.
 ein befristetes Verbot als Urkundsperson tätig zu sein für längstens zwei Jahre;
 e.
 ein dauerndes Verbot als Urkundsperson tätig zu sein.
-1
-
-9
-
-III B/3/1
+2
 Eine Busse kann zusätzlich zum Verbot als Urkundsperson tätig zu sein
 angeordnet werden.
 3
 Nötigenfalls kann die Anwaltskommission die Tätigkeit als Urkundsperson
 vorsorglich verbieten.
-2
+1
 
 Art. 35
 
@@ -549,8 +555,8 @@ Art. 36
 
 Aufhebung geltenden Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die Artikel 19–25 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB) 1) und die Artikel 11 und 12 des Gesetzes
-vom 6. Mai 1923 über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus (EG OR)2) aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden die Artikel 19–25 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB)2) und die Artikel 11 und 12 des Gesetzes
+vom 6. Mai 1923 über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus (EG OR)3) aufgehoben.
 1
 
 Art. 37
@@ -566,21 +572,25 @@ Art. 38
 
 Eine vor dem Inkrafttreten dieses Gesetzes von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die
 Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
-2
+1
+
+2)
+3)
+
+GS III B/1/1
+GS III B/2/1
+
+10
+
+III B/3/1
 Rechtsanwälte, welche im Zeitpunkt der Annahme dieses Gesetzes im
 Kanton Glarus zur Beurkundung zugelassen sind, sowie der Grundbuchverwalter und seine Stellvertreter, die vor diesem Datum angestellt wurden, haben keine Eignungsprüfung abzulegen und sind zur Beurkundung weiterhin
 befugt.
 3
 Alle übrigen Urkundspersonen im Sinne von Artikel 4 haben eine Eignungsprüfung abzulegen. Ohne Prüfung erlischt die Beurkundungszulassung spätestens vier Jahre nach Inkrafttreten dieses Gesetzes.
-1
+2
 
-1)
-2)
-
-10
-
-GS III B/1/1
-GS III B/2/1
+11
 
 III B/3/1
 
@@ -605,7 +615,17 @@ geändert
 
 SBE 2014 40
 
-11
+05.09.2021
+
+01.01.2023
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2022 47
+
+12
 
 III B/3/1
 
@@ -630,4 +650,14 @@ geändert
 
 SBE 2014 40
 
-12
+Art. 9 Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
+
+13
