@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/2029/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/2407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz \*
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.07.2018)
+Vom 17.09.2013 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -116,8 +116,8 @@ verordnet:
 
 <sup>1</sup> Die von den Schlachtbetrieben zu entrichtenden Gebühren für die Entsorgung tierischer Abfälle errechnen sich aus den Halte- und den Transportkosten sowie den Entsorgungsgebühren des Extraktionswerkes. Sie betragen pro Stück:
 
-- a. \* Grossvieh
-- b. \* Kalb (jünger als sechs Wochen)
+- a. \* Rindvieh
+- b. \* …
 - c. \* Schwein
 - d. \* Schaf und Ziege
 - e. \* Zicklein, Milchlamm
@@ -453,6 +453,8 @@ SBE 2013 35
 | 26.06.2018 | 01.07.2018 | Art. 23a Abs. 2 | geändert | SBE 2018 17 |
 | 26.06.2018 | 01.07.2018 | Art. 23a Abs. 4 | eingefügt | SBE 2018 17 |
 | 26.06.2018 | 01.07.2018 | Art. A1-1 Abs. 1, 1. | geändert | SBE 2018 17 |
+| 24.01.2023 | 01.01.2023 | Art. 13 Abs. 1, a. | geändert | SBE 2023 06 |
+| 24.01.2023 | 01.01.2023 | Art. 13 Abs. 1, b. | aufgehoben | SBE 2023 06 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -466,7 +468,9 @@ SBE 2013 35
 | Art. 9 Abs. 2 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 11 Abs. 4 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 13 Abs. 1, a. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
+| Art. 13 Abs. 1, a. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
 | Art. 13 Abs. 1, b. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
+| Art. 13 Abs. 1, b. | 24.01.2023 | 01.01.2023 | aufgehoben | SBE 2023 06 |
 | Art. 13 Abs. 1, c. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 1, d. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 1, e. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
