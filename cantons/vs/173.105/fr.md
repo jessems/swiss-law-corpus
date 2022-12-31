@@ -3,27 +3,29 @@ jurisdiction: "VS"
 number: "173.105"
 title: "Reglement betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/1655/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/3075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18996"
 format: "lexwork"
 ---
 
 173.105
 
-Règlement<br>fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public
+Règlement<br>fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public \*
 
-du 21.12.2011 (état 01.01.2012)
+(ReCC)
+
+du 21.12.2011 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 27 alinéa 5 de la Constitution cantonale;
 
-vu l'article 40 de la loi sur l'organisation de la Justice du 11 février 2009;
+vu l'article 40 de la loi sur l'organisation de la Justice du 11 février 2009 (LOJ);
 
-vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+sur proposition du département en charge de la sécurité, \*
 
 ordonne:
 
@@ -36,7 +38,7 @@ ordonne:
 <sup>2</sup> Il ne s'applique pas aux frais d'installation et de fonctionnement:
 
 - a) de la commission de conciliation en matière de baux, du tribunal du travail et de la commission de conciliation pour les litiges relevant de la loi fédérale sur l'égalité, qui sont à la charge du canton;
-- b) du juge de commune, du tribunal de police et de l'autorité de protection de l'enfant et de l'adulte, qui sont à la charge de la commune.
+- b) \* du juge de commune et du tribunal de police, qui sont à la charge de la commune.
 
 ###### Art. 2 Locaux nécessaires - Frais d'installation
 
@@ -125,9 +127,15 @@ RCV BO/Abl. 52/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.12.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 52/2011 |
+| 28.09.2022 | 01.01.2023 | Titre de l'acte législatif | modifié | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Préambule | modifié | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Art. 1 al. 2, b) | modifié | RO/AGS 2022-073 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.12.2011 | 01.01.2012 | première version | BO/Abl. 52/2011 |
+| Titre de l'acte législatif | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-073 |
+| Préambule | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-073 |
+| Art. 1 al. 2, b) | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-073 |
