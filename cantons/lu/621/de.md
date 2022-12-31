@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3860/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2022)
+vom 12.12.2000 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -108,7 +108,7 @@ beschliesst:
 - a. 10 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts von Gebäuden, deren Erstellungsjahr zu Beginn der Steuerperiode nicht mehr als zehn Jahre zurückliegt,
 - b. 20 Prozent des Brutto-Mietertrags oder des steuerbaren Mietwerts der übrigen Gebäude.
 
-<sup>3</sup> Wird der Gebäudeunterhalt zum Teil von der Mieterschaft oder von Dritten getragen, ohne dass eine entsprechende Gegenleistung erbracht wird, ist der Pauschalabzug für Gebäudeunterhalt angemessen zu kürzen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die steuerpflichtige Person kann in jeder Steuerperiode für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen. \*
 
@@ -162,7 +162,7 @@ beschliesst:
 
 ###### § 14b \* Kosten für die Drittbetreuung von Kindern \*
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 2850 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
 
 ###### § 15 Geschäftsjahr
 
@@ -297,7 +297,7 @@ beschliesst:
 
 <sup>1</sup> Vorauszahlungen sind entsprechend ihrem Zahlungseingang, frühestens ab 1. Januar der Steuerperiode, bis zur Fälligkeit der Steuerforderung zu verzinsen. \*
 
-<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird der Veranlagungsperiode gutgeschrieben und ab Eingang der vollständigen Steuererklärung verzinst. \*
+<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird der Steuerperiode, in der die steuerbare Leistung fällig wird, gutgeschrieben und ab Eingang der vollständigen Steuererklärung verzinst. Sie kann auf eine Folgeperiode übertragen werden. \*
 
 <sup>3</sup> … \*
 
@@ -309,11 +309,7 @@ beschliesst:
 
 <sup>1</sup> Soweit der definitive Rechnungsbetrag bei Fälligkeit der Abgabeforderung oder 30 Tage nach Zustellung der Rechnung in den Fällen von § 191 Absatz 2 StG nicht bezahlt ist, ist er ab diesem Zeitpunkt bis zum Eingang der ausstehenden Zahlung oder bis zur früheren Ausstellung der Schlussrechnung zu verzinsen.
 
-###### § 36 Verrechnungssteuergutschriften
-
-<sup>1</sup> Die provisorische oder definitive Verrechnungssteuergutschrift für die laufende Steuerperiode wird mit der Akontorechnung der folgenden Steuerperiode verrechnet.
-
-<sup>2</sup> Die Schlussabrechnung der Verrechnungssteuergutschrift für die laufende Steuerperiode erfolgt mit der Schlussrechnung der folgenden Steuerperiode.
+###### § 36 \* …
 
 ###### § 36a \* Akontorechnungen
 
@@ -489,6 +485,7 @@ G 2000 430
 | § 8a | 28.09.2021 | 01.01.2022 | aufgehoben | G 2021-065 |
 | § 8b | 28.09.2021 | 01.01.2022 | eingefügt | G 2021-065 |
 | § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | G 2012 321 |
+| § 10 Abs. 3 | 02.11.2022 | 01.01.2023 | aufgehoben | G 2022-062 |
 | § 10 Abs. 4 | 27.11.2012 | 01.01.2013 | geändert | G 2012 321 |
 | § 12 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
 | § 12a | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
@@ -504,6 +501,7 @@ G 2000 430
 | § 14b | 08.06.2010 | 01.01.2011 | eingefügt | G 2010 101 |
 | § 14b | 14.03.2017 | 01.01.2018 | Titel geändert | G 2017-051 |
 | § 14b Abs. 1 | 14.03.2017 | 01.01.2018 | geändert | G 2017-051 |
+| § 14b Abs. 1 | 02.11.2022 | 01.01.2023 | geändert | G 2022-062 |
 | § 19 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 20 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | Titel 1.2.4 | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
@@ -522,7 +520,9 @@ G 2000 430
 | § 30 | 27.10.2009 | 01.01.2011 | aufgehoben | G 2009 339 |
 | § 33 Abs. 1 | 15.11.2016 | 01.01.2017 | geändert | G 2016-51 |
 | § 33 Abs. 2 | 15.11.2016 | 01.01.2017 | geändert | G 2016-51 |
+| § 33 Abs. 2 | 02.11.2022 | 01.01.2023 | geändert | G 2022-062 |
 | § 33 Abs. 3 | 15.11.2016 | 01.01.2017 | aufgehoben | G 2016-51 |
+| § 36 | 02.11.2022 | 01.01.2023 | aufgehoben | G 2022-062 |
 | § 36a | 30.04.2013 | 01.07.2013 | eingefügt | G 2013 169 |
 | § 36a Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | G 2018-103 |
 | § 37 Abs. 3 | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
@@ -601,6 +601,10 @@ G 2000 430
 | 28.09.2021 | 01.01.2022 | § 8b | eingefügt | G 2021-065 |
 | 28.09.2021 | 01.01.2022 | § 22 | Titel geändert | G 2021-065 |
 | 28.09.2021 | 01.01.2022 | § 22 Abs. 1 | geändert | G 2021-065 |
+| 02.11.2022 | 01.01.2023 | § 10 Abs. 3 | aufgehoben | G 2022-062 |
+| 02.11.2022 | 01.01.2023 | § 14b Abs. 1 | geändert | G 2022-062 |
+| 02.11.2022 | 01.01.2023 | § 33 Abs. 2 | geändert | G 2022-062 |
+| 02.11.2022 | 01.01.2023 | § 36 | aufgehoben | G 2022-062 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
