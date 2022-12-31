@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.41"
 title: "Verordnung über die selbständigen Anteilrechte und das Alpbuch"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.41/versions/2800/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.41/versions/3408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die selbständigen Anteilrechte und das Alpbuch
 
 (VSAA)
 
-vom 02.07.2019 (Stand 01.01.2020)
+vom 02.07.2019 (Stand 01.01.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -81,7 +81,7 @@ als Verordnung:[^2]
 - b) die Nummer des Alpbuchblatts;
 - c) den Hinweis «Alpbuch nach kantonalem Recht»;
 - d) die Gesamtzahl der selbständigen Anteilrechte;
-- e) die Art des Nutzungsrechts;
+- e)\* …
 - f) den Hinweis auf das für das Alp- oder Weidegrundstück bestehende Hauptbuchblatt;
 - g) den Namen der Alpkorporation sowie der Alp oder der Weide;
 - h) Eigentümerin oder Eigentümer mit Erwerbstitel;
@@ -126,7 +126,7 @@ als Verordnung:[^2]
 
 ###### Art. 13 Errichtung des Alpbuchs
 
-<sup>1</sup> Politische Gemeinden, die das Alpbuch noch nicht eingeführt haben oder noch über ein nach Art. 12 Abs. 2 der Verordnung über das Alpbuch vom 22. März 1951[^10] angelegtes provisorisches Alpbuch verfügen, errichten innert dreier Jahre nach Vollzugsbeginn dieses Erlasses das Alpbuch nach den Vorschriften dieses Erlasses.
+<sup>1</sup> Politische Gemeinden, die das Alpbuch noch nicht eingeführt haben oder noch über ein nach Art. 12 Abs. 2 der Verordnung über das Alpbuch vom 22. März 1951[^10] angelegtes provisorisches Alpbuch verfügen, errichten innert sechs Jahren nach Vollzugsbeginn dieses Erlasses das Alpbuch nach den Vorschriften dieses Erlasses.\*
 
 <sup>2</sup> Sie bereinigen vorgängig die dinglichen Rechte an den selbständigen Anteilrechten, soweit diese nicht den Bestimmungen von Art. 187 und 188 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911[^11] entsprechen.
 
@@ -149,12 +149,16 @@ nGS 2019-053
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2019-053 | 02.07.2019 | 01.01.2020 |
+| Art. 8, Abs. 1, e) | aufgehoben | 2022-056 | 08.11.2022 | 01.01.2023 |
+| Art. 13, Abs. 1 | geändert | 2022-056 | 08.11.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 02.07.2019 | 01.01.2020 | Erlass | Grunderlass | 2019-053 |
+| 08.11.2022 | 01.01.2023 | Art. 8, Abs. 1, e) | aufgehoben | 2022-056 |
+| 08.11.2022 | 01.01.2023 | Art. 13, Abs. 1 | geändert | 2022-056 |
 
 [^1]: sGS 911.1; abgekürzt EG-ZGB.
 [^2]: Abgekürzt VSAA. Vom eidg Justiz- und Polizeidepartement genehmigt am 22. August 2019; in Vollzug ab 1. Januar 2020.
