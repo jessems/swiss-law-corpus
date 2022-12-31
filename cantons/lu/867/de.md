@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867"
 title: "Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867/versions/2963/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867/versions/4019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Betreuungs- und Pflegegesetz \*
 
 (BPG)
 
-vom 13.09.2010 (Stand 01.02.2017)
+vom 13.09.2010 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -210,6 +210,18 @@ beschliesst:
 
 <sup>1</sup> Zur Sicherstellung eines wirtschaftlichen, zweckmässigen und wirksamen Angebots in der Akut- und Übergangspflege kann der Regierungsrat den Kreis der Leistungserbringer auf bestimmte abrechnungsberechtigte Leistungserbringer beschränken. Er hört zuvor die Gemeinden und die Krankenversicherer an.
 
+# 2a Aufenthalt und Betreuung im Pflegeheim \*
+
+###### § 12a \* Sicherstellung der Aufenthaltstaxen
+
+<sup>1</sup> Die Pflegeheime sind berechtigt, von der pflegebedürftigen Person beim Eintritt eine Sicherstellung für allfällige Forderungen aus Leistungen für den Aufenthalt (Hotellerie und Betreuung) zu verlangen.
+
+<sup>2</sup> Kann eine Person die Sicherstellung nachweislich nicht aus eigenen Mitteln bezahlen, kann das Pflegeheim bei ihrer Wohnsitzgemeinde eine subsidiäre Kostengutsprache für maximal ein Monatsbetreffnis der selbst zu tragenden Kosten des Aufenthalts beantragen.
+
+<sup>3</sup> Die Wohnsitzgemeinde übernimmt eine Forderung des Pflegeheimes maximal in der Höhe der Kostengutsprache, wenn diese von der pflegebedürftigen Person oder im Todesfall von deren Erben nicht einbringlich ist. Das Pflegeheim hat den entsprechenden Nachweis zu erbringen.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
 # 3 Förderung der Ausbildung
 
 ###### § 13
@@ -250,7 +262,7 @@ beschliesst:
 
 ###### § 18 Monitoring \*
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement und die Gemeinden sorgen gemeinsam für ein Monitoring der finanziellen Auswirkungen. \*
+<sup>1</sup> Das Gesundheits- und Sozialdepartement und die Gemeinden sorgen gemeinsam für ein Monitoring der Entwicklung des Restfinanzierungsbeitrages der Wohnsitzgemeinden an die Pflegekosten sowie der Aufenthaltskosten (Hotellerie und Betreuung) in den Pflegeheimen. \*
 
 <sup>2</sup> … \*
 
@@ -328,6 +340,8 @@ K 2010 2622 | G 2010 276
 | § 8 Abs. 3 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
 | Titel 1b.3.3 | 07.11.2016 | 01.02.2017 | eingefügt | G 2017-008 |
 | Titel 2.3 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
+| Titel 2a | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-004 |
+| § 12a | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-004 |
 | § 13 Abs. 2 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
 | § 13 Abs. 3 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
 | § 13 Abs. 4 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
@@ -336,6 +350,7 @@ K 2010 2622 | G 2010 276
 | § 17 Abs. 3 | 07.11.2016 | 01.02.2017 | eingefügt | G 2017-008 |
 | § 18 | 07.11.2016 | 01.02.2017 | Titel geändert | G 2017-008 |
 | § 18 Abs. 1 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
+| § 18 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-004 |
 | § 18 Abs. 2 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
 | § 19a | 07.11.2016 | 01.02.2017 | eingefügt | G 2017-008 |
 | § 19b | 07.11.2016 | 01.02.2017 | eingefügt | G 2017-008 |
@@ -398,6 +413,9 @@ K 2010 2622 | G 2010 276
 | 07.11.2016 | 01.02.2017 | § 18 Abs. 2 | aufgehoben | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 19a | eingefügt | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 19b | eingefügt | G 2017-008 |
+| 24.10.2022 | 01.01.2023 | Titel 2a | eingefügt | G 2023-004 |
+| 24.10.2022 | 01.01.2023 | § 12a | eingefügt | G 2023-004 |
+| 24.10.2022 | 01.01.2023 | § 18 Abs. 1 | geändert | G 2023-004 |
 
 [^1]: KR 2010 1363
 [^2]: SR 832.10
