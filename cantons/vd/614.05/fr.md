@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "614.05"
 title: "LOI sur la Cour des comptes"
 lang: "fr"
-version: "2021-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b26dbded-5b66-4d7c-994c-40e62ee4941c/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/614.05?id=7edc09c1-d0c8-42c9-bd55-b891b29a58af"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24149"
 format: "portal-html"
 ---
@@ -40,6 +40,7 @@ décrète
 - a. le Grand Conseil et son Secrétariat général ;
 - b. le Conseil d'Etat et son administration ainsi que les entités qui lui sont rattachées ;
 - c. le Tribunal cantonal ainsi que les tribunaux et autres offices qui lui sont rattachés ;
+- cbis. le Ministère public et les entités qui lui sont rattachées ;
 - d. les communes, ainsi que les ententes, associations, fédérations et agglomérations de communes ;
 - e. les personnes morales de droit public ;
 - f. les personnes physiques et morales auxquelles l'Etat ou une commune délègue l'exécution d'une tâche publique ou accorde, directement ou indirectement, une subvention au sens des articles 7 et 12 de la loi sur les subventions[^2] ou une autre contribution au sens de l'article 8, alinée 1, lettres a, c, d, f, g de la loi sur les subventions.
@@ -88,7 +89,7 @@ décrète
 
 ###### Art. 10 Incompatibilités en fonction de parentés ou d'alliances[^3]
 
-<sup>1</sup> Les conjoints, les partenaires enregistrés, les personnes qui font durablement ménage commun, les conjoints et les partenaires enregistrés de frères et soeurs ainsi que les personnes qui font durablement ménage commun avec un frère ou une soeur, les parents en ligne directe et jusqu'au troisième degré inclus, en ligne collatérale, ainsi que les alliés en ligne directe et jusqu'au troisième degré inclus, en ligne collatérale, ne peuvent siéger ensemble à la Cour des comptes, ou en même temps l'un au Conseil d'Etat ou au Tribunal cantonal, l'autre à la Cour des comptes.
+<sup>1</sup> Les conjoints, les partenaires enregistrés, les personnes qui font durablement ménage commun, les conjoints et les partenaires enregistrés de frères et soeurs ainsi que les personnes qui font durablement ménage commun avec un frère ou une soeur, les parents en ligne directe et jusqu'au troisième degré inclus, en ligne collatérale, ainsi que les alliés en ligne directe et jusqu'au troisième degré inclus, en ligne collatérale, ne peuvent siéger ensemble à la Cour des comptes, ou en même temps l'un au Conseil d'Etat, au Conseil de la magistrature, au Tribunal cantonal ou au Collège des procureurs, l'autre à la Cour des comptes.
 
 ###### Art. 11 Autres activités incompatibles
 
@@ -165,7 +166,7 @@ décrète
 
 <sup>1</sup> La Cour des comptes exerce sa mission dans le respect des principes énoncés par la présente loi ainsi que selon les principes et normes professionnelles en matière d'audit.
 
-<sup>2</sup> La Cour des comptes élabore annuellement son programme de travail qu'elle transmet au Conseil d'Etat, aux Commissions de surveillance, à la Commission de haute surveillance sur le Tribunal cantonal ainsi qu'au Contrôle cantonal des finances.
+<sup>2</sup> La Cour des comptes élabore annuellement son programme de travail qu'elle transmet au Conseil d'Etat, aux Commissions de surveillance, à la Commission chargée de la haute surveillance sur la justice ainsi qu'au Contrôle cantonal des finances.
 
 <sup>3</sup> Deux fois par an au moins, les membres de la Cour des comptes se réunissent avec la direction du Contrôle cantonal des finances, afin de coordonner leurs travaux respectifs.
 
@@ -179,13 +180,13 @@ décrète
 
 ###### Art. 22 Particularités d'un mandat spécial du Grand Conseil[^11]
 
-<sup>1</sup> Les mandats confiés par le Grand Conseil font l'objet d'une décision de ce dernier, sur requête soit de vingt députés, soit de l'une de ses Commissions de surveillance, soit de sa Commission de haute surveillance sur le Tribunal cantonal. Cette décision nécessite la majorité des membres du Grand Conseil.
+<sup>1</sup> Les mandats confiés par le Grand Conseil font l'objet d'une décision de ce dernier, sur requête soit de vingt députés, soit de l'une de ses Commissions de surveillance soit de la Commission chargée de la haute surveillance sur la justice. Cette décision nécessite la majorité des membres du Grand Conseil.
 
 <sup>2</sup> Le Grand Conseil définit le mandat donné à la Cour des comptes, après que le Conseil d'Etat et la Cour des comptes ont été entendus.
 
 <sup>3</sup> Le Grand Conseil ne peut confier simultanément et sur le même objet un mandat à la Cour des comptes et à une commission d'enquête parlementaire.
 
-<sup>4</sup> Dès l'attribution du mandat, les Commissions de surveillance et la Commission de haute surveillance sur le Tribunal cantonal cessent de s'occuper des faits et responsabilités que la Cour des comptes est chargée d'établir.
+<sup>4</sup> Dès l'attribution du mandat, les Commissions de surveillance et la Commission chargée de la haute surveillance sur la justice cessent de s'occuper des faits et responsabilités que la Cour des comptes est chargée d'établir.
 
 ###### Art. 23 Mandats spéciaux sur signalement
 
@@ -207,7 +208,7 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat est l'autorité compétente pour lever le secret fiscal.
 
-<sup>4</sup> La Chancellerie communique à la Cour des comptes toutes les décisions du Grand Conseil et du Conseil d'Etat relatives à leur gestion financière. Il en est de même du Tribunal cantonal.
+<sup>4</sup> La Chancellerie communique à la Cour des comptes toutes les décisions du Grand Conseil et du Conseil d'Etat relatives à leur gestion financière. Il en est de même du Tribunal cantonal et du Ministère public.
 
 ###### Art. 27 Rapport d'activité
 
@@ -229,7 +230,7 @@ décrète
 
 <sup>2</sup> Les rapports de la Cour des comptes peuvent exposer les avis minoritaires.
 
-<sup>3</sup> Si la Cour des comptes découvre ou soupçonne une irrégularité à caractère pénal, elle en informe immédiatement, cumulativement ou alternativement, l'organe dirigeant de l'entité contrôlée et l'autorité de surveillance de l'entité, ainsi que le président du Tribunal cantonal lorsque ce dernier est concerné, afin que toutes mesures utiles soient prises. Lorsqu'elle en décide à l'unanimité, la Cour des comptes peut en outre saisir le Ministère public.
+<sup>3</sup> Si la Cour des comptes découvre ou soupçonne une irrégularité à caractère pénal, elle en informe immédiatement, cumulativement ou alternativement, l'organe dirigeant de l'entité contrôlée et l'autorité de surveillance de l'entité, ainsi que le président du Tribunal cantonal ou le Procureur général lorsque ce dernier est concerné, afin que toutes mesures utiles soient prises. Lorsqu'elle en décide à l'unanimité, la Cour des comptes peut en outre saisir le Ministère public.
 
 ###### Art. 30 Consultation
 
@@ -243,7 +244,7 @@ décrète
 
 <sup>1</sup> Avant de le publier, la Cour des comptes transmet son rapport final au responsable de l'entité contrôlée, aux Commissions de surveillance du Grand Conseil, au Conseil d'Etat ainsi qu'au Contrôle cantonal des finances.
 
-<sup>2</sup> Si le rapport concerne le Tribunal cantonal ou les tribunaux et autres offices qui lui sont rattachés, la Cour des comptes le transmet également à la Commission de haute surveillance sur le Tribunal cantonal ainsi qu'au président du Tribunal cantonal.
+<sup>2</sup> Si le rapport concerne le Tribunal cantonal, les tribunaux et autres offices qui lui sont rattachés ou le Ministère public et les entités qui lui sont rattachées, la Cour des comptes le transmet également à la Commission chargée de la haute surveillance sur la justice, ainsi qu'au président du Tribunal cantonal et au Procureur général.
 
 ###### Art. 32 Publication des rapports
 
@@ -269,18 +270,18 @@ décrète
 
 [^1]: Historique: Modif. 3 du 24.05.2022 (Introduction Al. 1, cbis; entrée en vigueur au 01.01.2023)
 [^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^3]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^3]: Historique: Modif. 3 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^4]: Historique: Modif. 1 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
 [^5]: Voir l'organigramme de l'Etat de Vaud
 [^6]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^7]: Décret du 20.11.2007 fixant le traitement des membres de la Cour des comptes ( BLV 614.055)
 [^8]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 [^9]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^10]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
-[^11]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023)
-[^12]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023)
-[^13]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 3; entrée en vigueur au 01.01.2023)
-[^14]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^10]: Historique: Modif. 3 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^11]: Historique: Modif. 3 du 24.05.2022 (Modification Al. 1,4; entrée en vigueur au 01.01.2023)
+[^12]: Historique: Modif. 3 du 24.05.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^13]: Historique: Modif. 3 du 24.05.2022 (Modification Al. 3; entrée en vigueur au 01.01.2023)
+[^14]: Historique: Modif. 3 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
 [^15]: Historique: Modif. 2 du 08.12.2020 (Modification Al. 3; entrée en vigueur au 01.03.2021)
 [^16]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
 [^17]: Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
