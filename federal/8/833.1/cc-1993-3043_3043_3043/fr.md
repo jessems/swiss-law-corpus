@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Loi fédérale du 19 juin 1992 sur l'assurance militaire (LAM)"
 short: "LAM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’assurance militaire
 
 (LAM)
 
-du 19 juin 1992 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 juin 1992 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -56,10 +56,10 @@ Est assuré auprès de l’assurance militaire:[^9]
   quiconque prend part, en vertu d’un ordre de marche:
   - 1. au recrutement,
   - 2. aux visites sanitaires de l’armée ou de la protection civile,
-  - 3.[^11] ...
+  - 3.[^11] …
   - 4. aux inspections ou estimations d’animaux ou d’objets prévus pour la réquisition en faveur de l’armée ou de la protection civile;
 - e.[^12] quiconque prend part à une séance d’information au sens de l’art. 8 de la loi du 3 février 1995 sur l’armée[^13];
-- f.[^14] ...
+- f.[^14] …
 - g.
   quiconque prend part:
   - 1. à l’instruction technique prémilitaire,
@@ -67,7 +67,7 @@ Est assuré auprès de l’assurance militaire:[^9]
   - 3. à une activité militaire volontaire ou sportive militaire ou à une activité volontaire de protection civile hors du service,
   - 4. comme civil, personnel instructeur ou auxiliaire, à des exercices militaires et à des services d’instruction de la protection civile,
   - 5. comme personnel instructeur ou auxiliaire, à des cours et exercices de défense générale organisés par la Confédération,
-  - 6.[^15] ...
+  - 6.[^15] …
 - h.[^16] tout tiers qui prête son aide à une organisation de protection civile au sens de la loi du 20 décembre 2019 sur la protection de la population et sur la protection civile[^17] lors d’une intervention;
 - i. quiconque séjourne, en qualité de patient, dans un établissement hospitalier, de cure ou de soins ou encore dans un centre de dépistage aux frais de l’assurance militaire;
 - k.
@@ -162,7 +162,7 @@ Les prestations de l’assurance militaire sont:
 
 <sup>1</sup> Les prestations d’assurance sont dues dès le jour où l’affection a été médicalement constatée, le cas échéant où le préjudice pécuniaire s’est produit, même si l’annonce n’a été faite que tardivement.
 
-<sup>2</sup> ...[^32]
+<sup>2</sup> …[^32]
 
 <sup>3</sup> Le Conseil fédéral édicte des prescriptions applicables aux cas particuliers, notamment lorsqu’il s’agit d’établir une délimitation entre la durée des prestations de l’assurance militaire et celle des prestations fournies par la troupe, la protection civile, le service civil et le régime des allocations pour perte de gain.[^33]
 
@@ -176,7 +176,7 @@ Les prestations de l’assurance militaire sont:
 
 ###### Art. 11 Compensation[^36]
 
-<sup>1</sup> ...[^37]
+<sup>1</sup> …[^37]
 
 <sup>2</sup> Les créances fondées sur la présente loi peuvent être compensées par des prestations en cours. Demeure garanti le minimum vital au sens de la législation sur la poursuite pour dettes et la faillite.
 
@@ -184,13 +184,13 @@ Les prestations de l’assurance militaire sont:
 
 ###### Art. 12 Garantie des prestations
 
-<sup>1</sup> ...[^39]
+<sup>1</sup> …[^39]
 
 <sup>2</sup> En dérogation à l’art. 20, al. 1, LPGA[^40], l’assurance militaire peut, même si l’assuré ne bénéficie pas d’une assistance sociale, prendre des mesures afin que ses prestations en espèces soient en premier lieu affectées à l’entretien de l’assuré ou des personnes dont il a la charge.[^41]
 
-<sup>3</sup> ...[^42]
+<sup>3</sup> …[^42]
 
-<sup>4</sup> ...[^43]
+<sup>4</sup> …[^43]
 
 ###### Art. 13[^44] Prestations en espèces en cas de privation de liberté (art. 21, al. 5, LPGA[^45])
 
@@ -206,7 +206,7 @@ Dans les situations où les proches de l’assuré auraient droit à une rente �
 
 <sup>2</sup> Le traitement comprend notamment l’examen et le traitement médicaux ainsi que les soins, lesquels peuvent être administrés ambulatoirement, à domicile ou en milieu hospitalier, y compris les analyses, les médicaments et les autres moyens et appareils servant à la thérapie.[^47] L’examen et le traitement doivent être entrepris à l’aide de moyens et de méthodes dont l’efficacité est prouvée.
 
-<sup>3</sup> ...[^48]
+<sup>3</sup> …[^48]
 
 <sup>4</sup> L’assurance militaire pourvoit au traitement. Elle en ordonne la reprise si celui-ci est médicalement indiqué ou s’il y a lieu d’en attendre une amélioration importante de la capacité de gain de l’assuré.
 
@@ -224,7 +224,7 @@ Dans les situations où les proches de l’assuré auraient droit à une rente �
 
 ###### Art. 18 Obligation de se soumettre à un traitement
 
-<sup>1</sup> ...[^53]
+<sup>1</sup> …[^53]
 
 <sup>2</sup> Des mesures médicales sont raisonnablement exigibles au sens des art. 21, al. 4, et art. 43, al. 2, LPGA[^54] notamment lorsqu’elles sont nécessaires pour établir le diagnostic ou qu’elles permettent d’espérer avec un haut degré de vraisemblance une amélioration notable.[^55]
 
@@ -232,15 +232,15 @@ Dans les situations où les proches de l’assuré auraient droit à une rente �
 
 <sup>4</sup> L’assuré qui refuse de se soumettre à des mesures thérapeutiques médicales raisonnablement exigibles n’a droit qu’aux prestations qui lui seraient revenues si ces mesures avaient été appliquées.
 
-<sup>5</sup> ...[^56]
+<sup>5</sup> …[^56]
 
 <sup>6</sup> L’assurance militaire supporte le risque de toutes les mesures médicales.
 
 ###### Art. 18a[^57] Soins dentaires
 
-<sup>1</sup> En cas de lésions dentaires, l’obligation de l’assurance militaire d’accorder des prestations est régie par l’art. 31, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^58].
+<sup>1</sup> En cas de lésions dentaires, l’obligation de l’assurance militaire d’accorder des prestations est régie par l’art. 31, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^58].[^59]
 
-<sup>2</sup> L’assurance militaire prend également à sa charge les coûts des soins dentaires s’ils sont occasionnés par un accident (art. 4 LPGA<sup>[^59]</sup>) survenu pendant le service.
+<sup>2</sup> L’assurance militaire prend également à sa charge les coûts des soins dentaires s’ils sont occasionnés par un accident (art. 4 LPGA<sup>[^60]</sup>) survenu pendant le service.
 
 ###### Art. 19 Frais de voyage et de sauvetage
 
@@ -250,7 +250,7 @@ Dans les situations où les proches de l’assuré auraient droit à une rente �
 
 ###### Art. 20 Indemnités supplémentaires pour les soins à domicile ou les cures et allocation pour impotent
 
-<sup>1</sup> Lorsque le traitement à domicile ou une cure privée a été autorisé et occasionne à l’assuré, pour le traitement de son affection assurée ou à cause de son impotence (art. 9 LPGA[^60]), des frais supplémentaires de logement, d’alimentation, de soins ou de garde, l’assurance militaire lui alloue des indemnités supplémentaires.[^61]
+<sup>1</sup> Lorsque le traitement à domicile ou une cure privée a été autorisé et occasionne à l’assuré, pour le traitement de son affection assurée ou à cause de son impotence (art. 9 LPGA[^61]), des frais supplémentaires de logement, d’alimentation, de soins ou de garde, l’assurance militaire lui alloue des indemnités supplémentaires.[^62]
 
 <sup>2</sup> Le droit aux indemnités supplémentaires s’éteint lorsqu’il y a lieu d’hospitaliser l’assuré à la charge de l’assurance militaire et que de ce fait les frais supplémentaires sont supprimés.
 
@@ -280,9 +280,9 @@ L’assuré a droit aux moyens auxiliaires dans le but:
 
 ## Section 3 Droit médical et tarifs
 
-###### Art. 22[^62] Qualifications
+###### Art. 22[^63] Qualifications
 
-<sup>1</sup> Sont réputés médecins, dentistes, chiropraticiens et pharmaciens au sens de la présente loi les personnes qui remplissent les conditions fixées dans la loi du 23 juin 2006 sur les professions médicales[^63] pour l’exercice de ces professions à titre d’activité économique privée sous leur propre responsabilité professionnelle. Les médecins autorisés par un canton à dispenser des médicaments sont assimilés aux pharmaciens dans les limites de cette autorisation.
+<sup>1</sup> Sont réputés médecins, dentistes, chiropraticiens et pharmaciens au sens de la présente loi les personnes qui remplissent les conditions fixées dans la loi du 23 juin 2006 sur les professions médicales[^64] pour l’exercice de ces professions à titre d’activité économique privée sous leur propre responsabilité professionnelle. Les médecins autorisés par un canton à dispenser des médicaments sont assimilés aux pharmaciens dans les limites de cette autorisation.
 
 <sup>2</sup> Le Conseil fédéral fixe, par voie d’ordonnance, les conditions auxquelles les hôpitaux et les établissements de cure, le personnel paramédical, les laboratoires, les centres de dépistage ainsi que les entreprises de transport ou de sauvetage peuvent exercer une activité à la charge de l’assurance militaire.
 
@@ -300,17 +300,26 @@ Le personnel médical, les établissements, les centres de dépistage et les lab
 
 <sup>2</sup> L’assurance militaire peut réduire, voire refuser à ces personnes ou à ces institutions les sommes versées au titre de prestations qui dépassent cette limite ou en exiger d’elles la restitution.
 
-###### Art. 25a[^64] Obligation de renseigner du fournisseur de prestations
+###### Art. 25a[^65] Obligation de renseigner du fournisseur de prestations
 
 Le fournisseur de prestations remet à l’assurance militaire une facture détaillée et compréhensible. Il lui transmet aussi toutes les indications dont elle a besoin pour se prononcer sur le droit aux prestations et vérifier le calcul de la rémunération et le caractère économique des prestations.
 
 ###### Art. 26 Collaboration et tarifs
 
-<sup>1</sup> L’assurance militaire peut passer des conventions avec les personnes exerçant une activité dans le domaine médical, le personnel paramédical, les hôpitaux, les centres de dépistage, les laboratoires, les établissements de cure et les entreprises de transport ou de sauvetage afin de régler leur collaboration et de fixer les tarifs.[^65] Elle peut confier le traitement des assurés aux seuls signataires de ces conventions. Quiconque remplit les conditions posées dans le secteur ambulatoire peut adhérer à ces conventions.[^66]
+<sup>1</sup> L’assurance militaire peut passer des conventions avec les personnes exerçant une activité dans le domaine médical, le personnel paramédical, les hôpitaux, les centres de dépistage, les laboratoires, les établissements de cure et les entreprises de transport ou de sauvetage afin de régler leur collaboration et de fixer les tarifs.[^66] Elle peut confier le traitement des assurés aux seuls signataires de ces conventions. Quiconque remplit les conditions posées dans le secteur ambulatoire peut adhérer à ces conventions.[^67]
 
-<sup>2</sup> Le Conseil fédéral veille, par voie d’ordonnance, à la coordination avec les réglementations tarifaires d’autres assurances sociales et peut les déclarer applicables. Il règle le remboursement dû aux assurés qui se rendent dans un hôpital non conventionné.[^67]
+<sup>2</sup> Le Conseil fédéral veille, par voie d’ordonnance, à la coordination avec les réglementations tarifaires d’autres assurances sociales et peut les déclarer applicables. Il règle le remboursement dû aux assurés qui se rendent dans un hôpital non conventionné.[^68]
 
 <sup>3</sup> En l’absence de convention, le Conseil fédéral édicte les prescriptions nécessaires après avoir consulté les parties.
+
+<sup>3bis</sup> Les fournisseurs de prestations au sens des art. 36 à 40 LAMal[^69], les assureurs et leurs fédérations respectives ainsi que l’organisation visée à l’art. 47*a* LAMal sont tenus de communiquer gratuitement au Conseil fédéral, sur demande, les données nécessaires à l’exercice de la tâche visée à l’al. 3. Le Conseil fédéral édicte des dispositions détaillées sur le traitement des données, dans le respect du principe de proportionnalité.[^70]
+
+<sup>3ter</sup>
+
+En cas de manquement à l’obligation de communiquer les données prévue à l’al. 3<sup>bis</sup>, le DFI peut prononcer des sanctions à l’encontre des fournisseurs de prestations, des assureurs et des fédérations concernés ainsi qu’à l’encontre de l’organisation visée à l’art. 47*a* LAMal. Les sanctions sont les suivantes:
+
+- a. l’avertissement;
+- b. une amende de 20 000 francs au plus.[^71]
 
 <sup>4</sup> Les taxes doivent être égales pour tous les assurés de l’assurance militaire.
 
@@ -324,11 +333,11 @@ Le fournisseur de prestations remet à l’assurance militaire une facture déta
 
 <sup>4</sup> Les jugements doivent être motivés, indiquer les voies de droit et être communiqués par écrit aux parties.
 
-<sup>5</sup> Les jugements rendus par le tribunal arbitral peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^68].[^69]
+<sup>5</sup> Les jugements rendus par le tribunal arbitral peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^72].[^73]
 
-###### Art. 27a[^70] Carte d’assuré
+###### Art. 27a[^74] Carte d’assuré
 
-Les assurés à titre professionnel et les personnes assurées auprès de l’assurance de base facultative ont droit à une carte d’assuré au sens de l’art. 42*a* de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^71].
+Les assurés à titre professionnel et les personnes assurées auprès de l’assurance de base facultative ont droit à une carte d’assuré au sens de l’art. 42*a* de la LAMal[^75] [^76].
 
 ## Section 4 Indemnité journalière
 
@@ -336,23 +345,23 @@ Les assurés à titre professionnel et les personnes assurées auprès de l’as
 
 <sup>1</sup> Lorsque l’assuré se trouve dans l’incapacité de travailler par suite de son affection, il a droit à une indemnité journalière.
 
-<sup>2</sup> En cas d’incapacité totale de travail, l’indemnité journalière correspond à 80 % du gain assuré.[^72] En cas d’incapacité partielle de travail, l’indemnité journalière est réduite d’autant.
+<sup>2</sup> En cas d’incapacité totale de travail, l’indemnité journalière correspond à 80 % du gain assuré.[^77] En cas d’incapacité partielle de travail, l’indemnité journalière est réduite d’autant.
 
-<sup>3</sup> En dérogation à l’art. 6 LPGA[^73], le taux de l’incapacité de travail est en règle générale déterminé par le rapport entre le gain que l’assuré peut raisonnablement obtenir et le gain qu’il aurait réalisé dans sa profession ou dans son secteur d’activité, sans l’affection dont il est atteint.[^74] Si une personne accomplit exclusivement ou partiellement des tâches ménagères ou éducatives, le taux d’incapacité est également déterminé en fonction de l’empêchement d’accomplir ces travaux.
+<sup>3</sup> En dérogation à l’art. 6 LPGA[^78], le taux de l’incapacité de travail est en règle générale déterminé par le rapport entre le gain que l’assuré peut raisonnablement obtenir et le gain qu’il aurait réalisé dans sa profession ou dans son secteur d’activité, sans l’affection dont il est atteint.[^79] Si une personne accomplit exclusivement ou partiellement des tâches ménagères ou éducatives, le taux d’incapacité est également déterminé en fonction de l’empêchement d’accomplir ces travaux.
 
-<sup>4</sup> Est assuré le gain que l’assuré aurait pu réaliser sans l’affection assurée pendant la durée de son incapacité de travail. Lors de la fixation du montant annuel maximum du gain assuré (art. 18 LPGA), le Conseil fédéral part du montant maximum valable au moment de l’entrée en vigueur de la présente loi et l’adapte, en même temps que les rentes (art. 43), à l’évolution de l’indice des salaires nominaux déterminé par l’office compétent.[^75]
+<sup>4</sup> Est assuré le gain que l’assuré aurait pu réaliser sans l’affection assurée pendant la durée de son incapacité de travail. Lors de la fixation du montant annuel maximum du gain assuré (art. 18 LPGA), le Conseil fédéral part du montant maximum valable au moment de l’entrée en vigueur de la présente loi et l’adapte, en même temps que les rentes (art. 43), à l’évolution de l’indice des salaires nominaux déterminé par l’office compétent.[^80]
 
 <sup>5</sup> Le Conseil fédéral édicte, par voie d’ordonnance, des prescriptions plus précises sur l’évaluation du gain assuré lorsque la valeur pécuniaire du travail ne peut qu’être estimée.
 
 <sup>6</sup> L’indemnité journalière correspond, en cas de chômage, à l’indemnité de l’assurance-chômage.
 
-<sup>7</sup> Si l’assuré majeur se trouve en période de formation ou de formation continue, il y a lieu de prendre en considération un gain d’au moins 20 % du montant maximum du gain assuré.[^76] Lorsque la formation professionnelle est retardée par une affection assurée et qu’une incapacité de travail subsiste après l’écoulement de la durée habituelle des études ou de l’apprentissage, l’assuré a droit à une indemnité journalière correspondant au gain qu’il aurait réalisé après avoir terminé sa formation.
+<sup>7</sup> Si l’assuré majeur se trouve en période de formation ou de formation continue, il y a lieu de prendre en considération un gain d’au moins 20 % du montant maximum du gain assuré.[^81] Lorsque la formation professionnelle est retardée par une affection assurée et qu’une incapacité de travail subsiste après l’écoulement de la durée habituelle des études ou de l’apprentissage, l’assuré a droit à une indemnité journalière correspondant au gain qu’il aurait réalisé après avoir terminé sa formation.
 
 ###### Art. 29 Versement et cotisations aux assurances sociales
 
 <sup>1</sup> L’indemnité journalière est généralement payée à la fin de chaque mois.
 
-<sup>2</sup> En dérogation à l’art. 19, al. 2, LPGA[^77], l’indemnité journalière peut être versée totalement à l’employeur en faveur de l’employé.[^78] L’indemnité journalière est directement versée aux indépendants, aux personnes sans activité lucrative et aux chômeurs.
+<sup>2</sup> En dérogation à l’art. 19, al. 2, LPGA[^82], l’indemnité journalière peut être versée totalement à l’employeur en faveur de l’employé.[^83] L’indemnité journalière est directement versée aux indépendants, aux personnes sans activité lucrative et aux chômeurs.
 
 <sup>3</sup>
 
@@ -361,9 +370,9 @@ Sont payées sur l’indemnité journalière les cotisations:
 - a. à l’assurance-vieillesse et survivants;
 - b. à l’assurance-invalidité;
 - c. au régime des allocations pour perte de gain;
-- d. à l’assurance-chômage, le cas échéant.[^79]
+- d. à l’assurance-chômage, le cas échéant.[^84]
 
-<sup>3bis</sup> Ces cotisations sont intégralement supportées par l’assurance militaire.[^80]
+<sup>3bis</sup> Ces cotisations sont intégralement supportées par l’assurance militaire.[^85]
 
 <sup>4</sup> Le Conseil fédéral règle, par voie d’ordonnance, les détails et la procédure de perception des cotisations aux assurances sociales. Il peut exempter certaines catégories de personnes de l’obligation de payer des cotisations et prévoir que celles-ci ne seront pas dues pour de courtes périodes. Il peut prévoir une réglementation particulière pour la procédure de versement des indemnités journalières aux agents de la Confédération.
 
@@ -371,7 +380,7 @@ Sont payées sur l’indemnité journalière les cotisations:
 
 Lorsque l’assuré ne peut reprendre sa formation professionnelle qu’après six mois au moins en raison de l’affection assurée, l’assurance lui verse une indemnité pour le retard subi lors de son entrée dans la vie active. Cette indemnité s’élève à 10 % par année du gain annuel maximum assuré. La période durant laquelle les indemnités journalières selon l’art. 28, al. 7, ou les rentes de reclassement, sont versées selon l’art. 37, al. 3, sera déduite.
 
-###### Art. 31[^81] Déduction en cas de frais de nourriture et de logement à la charge de l’assurance militaire
+###### Art. 31[^86] Déduction en cas de frais de nourriture et de logement à la charge de l’assurance militaire
 
 Lorsque l’assuré est nourri et logé aux frais de l’assurance militaire, une retenue peut être opérée suivant l’importance des charges de famille.
 
@@ -387,19 +396,19 @@ Lorsque l’assuré est nourri et logé aux frais de l’assurance militaire, un
 
 ###### Art. 33 Droit
 
-<sup>1</sup> Les assurés invalides ou menacés d’une invalidité imminente (art. 8 LPGA[^82]) ont droit, pour autant qu’elles soient nécessaires et appropriées, aux mesures de réadaptation susceptibles de sauvegarder ou d’améliorer leur capacité de gain restante (art. 7 LPGA) ou leur intégration sociale.[^83] Les mesures de réadaptation sont généralement entreprises en Suisse.
+<sup>1</sup> Les assurés invalides ou menacés d’une invalidité imminente (art. 8 LPGA[^87]) ont droit, pour autant qu’elles soient nécessaires et appropriées, aux mesures de réadaptation susceptibles de sauvegarder ou d’améliorer leur capacité de gain restante (art. 7 LPGA) ou leur intégration sociale.[^88] Les mesures de réadaptation sont généralement entreprises en Suisse.
 
 <sup>2</sup> En cas de mesures de réadaptation destinées au maintien ou à l’amélioration de la capacité de gain, ce droit est déterminé en fonction de toute la durée de travail qu’on peut attendre de l’assuré.
 
-<sup>3</sup> ...[^84]
+<sup>3</sup> …[^89]
 
 ###### Art. 34 Réadaptation et aide sociale ultérieure
 
 <sup>1</sup> Les mesures de réadaptation comprennent, abstraction faite des mesures médicales (art. 16) et de la remise de moyens auxiliaires (art. 21), l’organisation et le financement de mesures d’ordre professionnel (art. 35 à 39) et d’intégration sociale, ainsi que le remboursement d’une perte éventuelle de gain par le versement d’une indemnité journalière (art. 28) ou d’une rente (art. 40 à 42) pendant la durée de ces mesures.
 
-<sup>2</sup> Si l’assuré ne peut, sans qu’il y ait faute de sa part, utiliser sa capacité de travail, une aide sociale ultérieure lui est accordée, notamment sous forme de prestations supplémentaires en espèces jusqu’à concurrence du montant d’une indemnité journalière de six mois selon l’art. 28. Les prestations versées en vertu de la loi du 25 juin 1982 sur l’assurance-chômage[^85] seront déduites.
+<sup>2</sup> Si l’assuré ne peut, sans qu’il y ait faute de sa part, utiliser sa capacité de travail, une aide sociale ultérieure lui est accordée, notamment sous forme de prestations supplémentaires en espèces jusqu’à concurrence du montant d’une indemnité journalière de six mois selon l’art. 28. Les prestations versées en vertu de la loi du 25 juin 1982 sur l’assurance-chômage[^90] seront déduites.
 
-###### Art. 35[^86] Orientation professionnelle
+###### Art. 35[^91] Orientation professionnelle
 
 Lorsque l’assuré, du fait de son invalidité, éprouve des difficultés à choisir une profession ou à exercer son activité antérieure, il a droit à une orientation professionnelle en vue de choisir une activité, de se reclasser ou de suivre une formation continue.
 
@@ -413,13 +422,13 @@ Sont assimilés à la formation professionnelle initiale:
 
 - a. la préparation à un travail auxiliaire ou à une activité en atelier protégé;
 - b. la formation dans une nouvelle profession pour les assurés qui, postérieurement à la survenance de l’invalidité, ont entrepris une activité professionnelle inadéquate qui ne saurait être raisonnablement poursuivie;
-- c.[^87] la formation professionnelle continue si elle peut notablement améliorer la capacité de gain de l’assuré.
+- c.[^92] la formation professionnelle continue si elle peut notablement améliorer la capacité de gain de l’assuré.
 
 ###### Art. 37 Reclassement
 
 <sup>1</sup> L’assuré a droit au reclassement dans une nouvelle activité lucrative si son invalidité le rend nécessaire et si sa capacité de gain peut ainsi, selon toute vraisemblance, être sauvegardée ou améliorée de manière notable.
 
-<sup>2</sup> Sont assimilés au reclassement dans une nouvelle activité lucrative la réintégration dans la profession exercée jusqu’à l’invalidité ainsi que la formation professionnelle continue si l’invalidité de l’assuré l’exige.[^88]
+<sup>2</sup> Sont assimilés au reclassement dans une nouvelle activité lucrative la réintégration dans la profession exercée jusqu’à l’invalidité ainsi que la formation professionnelle continue si l’invalidité de l’assuré l’exige.[^93]
 
 <sup>3</sup> L’assurance militaire prend en charge les frais de reclassement, en particulier les frais d’écolage, de matériel scolaire, d’outillage, de vêtements professionnels, de logement, les repas pris à l’extérieur ainsi que les frais de voyage et la perte de gain. La perte de gain est compensée par une indemnité journalière ou par une rente de reclassement.
 
@@ -447,25 +456,25 @@ Une aide en capital peut être allouée à l’assuré susceptible d’être ré
 
 ###### Art. 40 Droit et calcul
 
-<sup>1</sup> Si la poursuite du traitement médical ne permet pas d’escompter une sensible amélioration de l’état de santé de l’assuré et si l’affection, au terme de la réadaptation exigible, est suivie d’une atteinte de longue durée ou présumée permanente de la capacité de gain (invalidité au sens de l’art. 8 LPGA[^89]), l’indemnité journalière est remplacée par une rente d’invalidité.[^90]
+<sup>1</sup> Si la poursuite du traitement médical ne permet pas d’escompter une sensible amélioration de l’état de santé de l’assuré et si l’affection, au terme de la réadaptation exigible, est suivie d’une atteinte de longue durée ou présumée permanente de la capacité de gain (invalidité au sens de l’art. 8 LPGA[^94]), l’indemnité journalière est remplacée par une rente d’invalidité.[^95]
 
-<sup>2</sup> En cas d’invalidité totale, la rente annuelle d’invalidité correspond à 80 % du gain annuel assuré.[^91] En cas d’invalidité partielle, la rente est réduite d’autant.
+<sup>2</sup> En cas d’invalidité totale, la rente annuelle d’invalidité correspond à 80 % du gain annuel assuré.[^96] En cas d’invalidité partielle, la rente est réduite d’autant.
 
-<sup>3</sup> Est assuré le gain annuel que l’assuré aurait probablement pu réaliser pendant la durée de l’invalidité sans l’affection assurée. Lors de la fixation du montant maximum du gain assuré (art. 18 LPGA), le Conseil fédéral part du montant valable au moment de l’entrée en vigueur de la présente loi et l’adapte, en même temps que les rentes (art. 43), à l’évolution de l’indice des salaires nominaux déterminé par l’office compétent.[^92]
+<sup>3</sup> Est assuré le gain annuel que l’assuré aurait probablement pu réaliser pendant la durée de l’invalidité sans l’affection assurée. Lors de la fixation du montant maximum du gain assuré (art. 18 LPGA), le Conseil fédéral part du montant valable au moment de l’entrée en vigueur de la présente loi et l’adapte, en même temps que les rentes (art. 43), à l’évolution de l’indice des salaires nominaux déterminé par l’office compétent.[^97]
 
-<sup>4</sup> ...[^93]
+<sup>4</sup> …[^98]
 
 <sup>5</sup> Le Conseil fédéral édicte, par voie d’ordonnance, des prescriptions plus précises sur l’évaluation du gain annuel présumable dont l’assuré se trouve privé, lorsque la valeur pécuniaire du travail ne peut qu’être estimée.
 
 ###### Art. 41 Fixation
 
-<sup>1</sup> La rente est allouée pour une durée déterminée ou indéterminée. Le Conseil fédéral désigne, par voie d’ordonnance, les cas dans lesquels l’octroi d’une rente permanente est exclu, notamment lorsque l’assuré a atteint l’âge de la retraite fixé à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^94].[^95]
+<sup>1</sup> La rente est allouée pour une durée déterminée ou indéterminée. Le Conseil fédéral désigne, par voie d’ordonnance, les cas dans lesquels l’octroi d’une rente permanente est exclu, notamment lorsque l’assuré a atteint l’âge de la retraite fixé à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^99].[^100]
 
 <sup>2</sup> Pour l’assuré qui, lorsqu’il commence à percevoir sa rente, n’a pas encore atteint le gain d’un travailleur pleinement compétent de la même catégorie professionnelle, la rente se calcule sur ce gain plus élevé dès l’époque où il l’aurait probablement obtenu s’il n’avait pas été victime de son affection.
 
 <sup>3</sup> Lorsque la rente est fixée rétroactivement, les conditions de gain durant cette période intermédiaire sont déterminantes.
 
-<sup>4</sup> Sous réserve de l’adaptation à l’évolution des salaires et des prix (art. 43), la rente reste, jusqu’à expiration, fondée sur le montant du gain annuel présumable dont l’assuré se trouve privé. De nouvelles possibilités de gain ne peuvent être prises en considération dans le cadre d’une révision de la rente (art. 17 LPGA[^96]) que si elles sont établies avec un haut degré de vraisemblance.[^97]
+<sup>4</sup> Sous réserve de l’adaptation à l’évolution des salaires et des prix (art. 43), la rente reste, jusqu’à expiration, fondée sur le montant du gain annuel présumable dont l’assuré se trouve privé. De nouvelles possibilités de gain ne peuvent être prises en considération dans le cadre d’une révision de la rente (art. 17 LPGA[^101]) que si elles sont établies avec un haut degré de vraisemblance.[^102]
 
 <sup>5</sup> Lorsque l’assuré est logé et nourri aux frais de l’assurance militaire, une déduction, conformément à l’art. 31, peut être opérée sur la rente.
 
@@ -475,7 +484,7 @@ Si la reprise du traitement médical entraîne une incapacité de travail suppl�
 
 ###### Art. 43 Adaptation à l’évolution des salaires et des prix
 
-<sup>1</sup> Par voie d’ordonnance, le Conseil fédéral est tenu d’adapter pleinement à l’indice des salaires nominaux établi par l’Office fédéral de la statistique les rentes de durée indéterminée des assurés qui n’ont pas atteint l’âge de la retraite fixé à l’art. 21 LAVS[^98] et les rentes du conjoint et des orphelins des assurés décédés qui, au moment de l’adaptation, n’auraient pas atteint cet âge.[^99]
+<sup>1</sup> Par voie d’ordonnance, le Conseil fédéral est tenu d’adapter pleinement à l’indice des salaires nominaux établi par l’Office fédéral de la statistique les rentes de durée indéterminée des assurés qui n’ont pas atteint l’âge de la retraite fixé à l’art. 21 LAVS[^103] et les rentes du conjoint et des orphelins des assurés décédés qui, au moment de l’adaptation, n’auraient pas atteint cet âge.[^104]
 
 <sup>2</sup> Toutes les autres rentes allouées pour une durée indéterminée doivent être adaptées pleinement à l’indice suisse des prix à la consommation.
 
@@ -483,7 +492,7 @@ Si la reprise du traitement médical entraîne une incapacité de travail suppl�
 
 <sup>4</sup> Le Conseil fédéral édicte, par voie d’ordonnance, des prescriptions plus détaillées, en particulier sur l’année déterminante et sur l’adaptation des rentes temporaires et des nouvelles rentes.
 
-###### Art. 44 et 45[^100]
+###### Art. 44 et 45[^105]
 
 ###### Art. 46 Rachat
 
@@ -499,15 +508,15 @@ Si la reprise du traitement médical entraîne une incapacité de travail suppl�
 
 ###### Art. 47 Rente de vieillesse pour assurés invalides
 
-<sup>1</sup> Lorsque l’assuré invalide atteint l’âge de la retraite fixé à l’art. 21 LAVS[^101], la rente d’invalidité qui lui était allouée pour une période indéterminée est transformée en rente de vieillesse calculée sur la base de la moitié du gain annuel déterminant pour le calcul de la rente (art. 28, al. 4).[^102]
+<sup>1</sup> Lorsque l’assuré invalide atteint l’âge de la retraite fixé à l’art. 21 LAVS[^106], la rente d’invalidité qui lui était allouée pour une période indéterminée est transformée en rente de vieillesse calculée sur la base de la moitié du gain annuel déterminant pour le calcul de la rente (art. 28, al. 4).[^107]
 
-<sup>2</sup> En dérogation à l’art. 17, al. 1, LPGA[^103], la révision de la rente de vieillesse en raison d’une modification du taux d’invalidité est exclue.[^104]
+<sup>2</sup> En dérogation à l’art. 17, al. 1, LPGA[^108], la révision de la rente de vieillesse en raison d’une modification du taux d’invalidité est exclue.[^109]
 
 ## Section 7 Rente pour atteinte à l’intégrité
 
 ###### Art. 48 Conditions et naissance du droit
 
-<sup>1</sup> Si l’assuré souffre d’une atteinte notable et durable à son intégrité physique, mentale ou psychique, il a droit à une rente pour atteinte à l’intégrité.[^105]
+<sup>1</sup> Si l’assuré souffre d’une atteinte notable et durable à son intégrité physique, mentale ou psychique, il a droit à une rente pour atteinte à l’intégrité.[^110]
 
 <sup>2</sup> La rente pour atteinte à l’intégrité est due dès la fin du traitement médical ou lorsque la poursuite du traitement ne laisse plus prévoir d’amélioration notable de l’état de santé de l’assuré.
 
@@ -519,7 +528,7 @@ Si la reprise du traitement médical entraîne une incapacité de travail suppl�
 
 <sup>3</sup> La rente pour atteinte à l’intégrité est octroyée pour une durée indéterminée. En règle générale, elle est rachetée.
 
-<sup>4</sup> Le montant annuel qui sert de base au calcul des rentes s’élève à 20 000 francs. Le Conseil fédéral l’adapte périodiquement à l’évolution des prix, par voie d’ordonnance.[^106]
+<sup>4</sup> Le montant annuel qui sert de base au calcul des rentes s’élève à 20 000 francs. Le Conseil fédéral l’adapte périodiquement à l’évolution des prix, par voie d’ordonnance.[^111]
 
 ###### Art. 50 Révision
 
@@ -535,7 +544,7 @@ En cas d’augmentation ultérieure notable de l’atteinte à l’intégrité, 
 
 <sup>3</sup> Si le défunt n’avait pas pu atteindre le gain d’un travailleur pleinement compétent de la même catégorie professionnelle, la rente se calcule dès le début sur ce gain plus élevé.
 
-<sup>4</sup> Si l’assuré décède après avoir atteint l’âge de la retraite fixé à l’art. 21 LAVS[^107] et qu’il bénéficiait d’une rente d’invalidité ou de vieillesse de l’assurance militaire, le gain annuel qui servait de base au calcul de la rente d’invalidité est déterminant pour le calcul de la rente de survivant. Si l’assuré décède après avoir atteint l’âge de la retraite fixé à l’art. 21 LAVS et qu’il ne bénéficiait pas d’une rente d’invalidité ou de vieillesse de l’assurance militaire, il n’y a pas de droit à une rente de survivant.[^108]
+<sup>4</sup> Si l’assuré décède après avoir atteint l’âge de la retraite fixé à l’art. 21 LAVS[^112] et qu’il bénéficiait d’une rente d’invalidité ou de vieillesse de l’assurance militaire, le gain annuel qui servait de base au calcul de la rente d’invalidité est déterminant pour le calcul de la rente de survivant. Si l’assuré décède après avoir atteint l’âge de la retraite fixé à l’art. 21 LAVS et qu’il ne bénéficiait pas d’une rente d’invalidité ou de vieillesse de l’assurance militaire, il n’y a pas de droit à une rente de survivant.[^113]
 
 <sup>5</sup> Sous réserve de l’adaptation à l’évolution des salaires et des prix (art. 43), la rente reste, jusqu’à expiration, calculée sur le montant du gain annuel présumable de l’assuré.
 
@@ -609,11 +618,11 @@ Lorsque les père et mère ou le conjoint de l’assuré ont assumé des frais i
 
 <sup>1</sup> L’assurance militaire appuie et soutient les mesures prises pour prévenir les affections.
 
-<sup>2</sup> Elle collabore à cet effet aux travaux des organes concernés, notamment à ceux de l’armée et de la protection civile.[^109]
+<sup>2</sup> Elle collabore à cet effet aux travaux des organes concernés, notamment à ceux de l’armée et de la protection civile.[^114]
 
 <sup>3</sup> Elle peut participer aux dépenses résultant des mesures appuyant la prévention des affections.
 
-###### Art. 63[^110] Examen médical et mesures médicales préventives
+###### Art. 63[^115] Examen médical et mesures médicales préventives
 
 <sup>1</sup> Un examen médical à la charge de l’assurance militaire peut être autorisé avant le recrutement dans la mesure où l’état de santé d’un conscrit semble le justifier.
 
@@ -629,17 +638,17 @@ Lorsque les père et mère ou le conjoint de l’assuré ont assumé des frais i
 
 Les prestations de l’assurance militaire sont réduites équitablement lorsque l’affection assurée n’est due qu’en partie aux atteintes subies pendant le service.
 
-###### Art. 65 Réduction en cas d’affection causée intentionnellement par l’assuré[^111]
+###### Art. 65 Réduction en cas d’affection causée intentionnellement par l’assuré[^116]
 
-<sup>1</sup> En cas de réduction des prestations selon l’art. 21, al. 1, LPGA[^112], l’indemnité journalière ainsi que les rentes d’invalidité et de survivants ne peuvent être réduites, en dérogation à l’art. 21, al. 1 à 3, LPGA, que d’un tiers au maximum lorsque et aussi longtemps que le conjoint ou les enfants ont droit à l’entretien.[^113]
+<sup>1</sup> En cas de réduction des prestations selon l’art. 21, al. 1, LPGA[^117], l’indemnité journalière ainsi que les rentes d’invalidité et de survivants ne peuvent être réduites, en dérogation à l’art. 21, al. 1 à 3, LPGA, que d’un tiers au maximum lorsque et aussi longtemps que le conjoint ou les enfants ont droit à l’entretien.[^118]
 
-<sup>2</sup> ...[^114]
+<sup>2</sup> …[^119]
 
-<sup>3</sup> La décision de réduire ou de refuser des prestations doit tenir compte des circonstances, en particulier de la gravité de la faute de l’ayant droit.[^115]
+<sup>3</sup> La décision de réduire ou de refuser des prestations doit tenir compte des circonstances, en particulier de la gravité de la faute de l’ayant droit.[^120]
 
 ###### Art. 66 Prestations soumises à réduction
 
-La réduction des prestations d’assurance prévue dans la présente loi et à l’art. 21 LPGA[^116] concerne:[^117]
+La réduction des prestations d’assurance prévue dans la présente loi et à l’art. 21 LPGA[^121] concerne:[^122]
 
 - a. l’indemnité journalière (art. 28);
 - b. l’indemnité pour retard dans la formation professionnelle (art. 30);
@@ -654,7 +663,7 @@ La réduction des prestations d’assurance prévue dans la présente loi et à 
 - l. l’indemnité pour frais de formation professionnelle (art. 61);
 - m. le droit au traitement en cas de lésions dentaires.
 
-# Chapitre 2a[^118] Primes des assurés à titre professionnel et des assurés auprès de l’assurance de base facultative
+# Chapitre 2a[^123] Primes des assurés à titre professionnel et des assurés auprès de l’assurance de base facultative
 
 ###### Art. 66a Financement
 
@@ -681,7 +690,7 @@ Les primes que les assurés doivent payer pour les prestations en cas de maladie
 
 <sup>1</sup> Pour les assurés à titre professionnel, la prime pour les accidents non professionnels est identique à la prime que les autres employés de la Confédération versent pour leur assurance-accidents non professionnels.
 
-<sup>2</sup> Pour les personnes assurées auprès de l’assurance de base facultative, la prime pour les prestations en cas d’accident consiste en un supplément à la prime pour les prestations en cas de maladie. Ce supplément est calculé de manière à couvrir les coûts des prestations conformément à l’art. 66*b*, al. 1, en cas d’accident pour cette catégorie d’assurés.[^119]
+<sup>2</sup> Pour les personnes assurées auprès de l’assurance de base facultative, la prime pour les prestations en cas d’accident consiste en un supplément à la prime pour les prestations en cas de maladie. Ce supplément est calculé de manière à couvrir les coûts des prestations conformément à l’art. 66*b*, al. 1, en cas d’accident pour cette catégorie d’assurés.[^124]
 
 ###### Art. 66d Modalités
 
@@ -697,45 +706,45 @@ Le Conseil fédéral règle les modalités, notamment:
 
 ###### Art. 67 Principes
 
-<sup>1</sup> Sont applicables en cas de recours de l’assurance militaire les art. 72 à 75 LPGA[^120].[^121]
+<sup>1</sup> Sont applicables en cas de recours de l’assurance militaire les art. 72 à 75 LPGA[^125].[^126]
 
-<sup>2</sup> Toutefois, en cas de dommage causé lors d’activités de service par des militaires, par des membres du personnel de la Confédération ou par des personnes astreintes au service de protection civile ou au service civil, le recours d’autres organes de la Confédération, en dérogation aux art. 72 à 75 LPGA, est réservé conformément aux dispositions spéciales.[^122]
+<sup>2</sup> Toutefois, en cas de dommage causé lors d’activités de service par des militaires, par des membres du personnel de la Confédération ou par des personnes astreintes au service de protection civile ou au service civil, le recours d’autres organes de la Confédération, en dérogation aux art. 72 à 75 LPGA, est réservé conformément aux dispositions spéciales.[^127]
 
-###### Art. 68 et 69[^123]
+###### Art. 68 et 69[^128]
 
 ###### Art. 70 Organes pairs
 
-Lorsque, en cas de lésion d’organes pairs, le dommage entier va à la charge de l’assurance militaire conformément à l’art. 4, al. 3, celle-ci est subrogée aux prestations qui découlent, pour l’assuré et ses survivants, d’une assurance-accidents ou d’une assurance-maladie pour la lésion du second organe. La réglementation prévue aux art. 72 à 75 LPGA[^124] concernant le recours contre des tiers est réservée.[^125]
+Lorsque, en cas de lésion d’organes pairs, le dommage entier va à la charge de l’assurance militaire conformément à l’art. 4, al. 3, celle-ci est subrogée aux prestations qui découlent, pour l’assuré et ses survivants, d’une assurance-accidents ou d’une assurance-maladie pour la lésion du second organe. La réglementation prévue aux art. 72 à 75 LPGA[^129] concernant le recours contre des tiers est réservée.[^130]
 
 ## Section 2 Rapports avec d’autres assurances
 
-###### Art. 71[^126] Coordination
+###### Art. 71[^131] Coordination
 
-<sup>1</sup> Lorsqu’une affection concerne plusieurs assurances sociales, le traitement ambulatoire et le traitement hospitalier sont à la charge de l’assurance militaire si celle-ci, conformément aux dispositions de la présente loi, est tenue d’accorder directement des prestations à cause d’une maladie ou d’un accident survenus pendant un service assuré (art. 3, al. 1).[^127]
+<sup>1</sup> Lorsqu’une affection concerne plusieurs assurances sociales, le traitement ambulatoire et le traitement hospitalier sont à la charge de l’assurance militaire si celle-ci, conformément aux dispositions de la présente loi, est tenue d’accorder directement des prestations à cause d’une maladie ou d’un accident survenus pendant un service assuré (art. 3, al. 1).[^132]
 
 <sup>2</sup> Cette règle s’applique également aux moyens auxiliaires, aux mesures de réadaptation et au droit aux indemnités journalières en cas d’incapacité de travail.
 
-###### Art. 72 à 74[^128]
+###### Art. 72 à 74[^133]
 
-###### Art. 75[^129] Assurance-maladie
+###### Art. 75[^134] Assurance-maladie
 
-En cas de concours d’indemnités journalières prévues par la présente loi avec celles prévues par la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^130], les indemnités journalières de l’assurance militaire priment.
+En cas de concours d’indemnités journalières prévues par la présente loi avec celles prévues par la LAMal[^135], les indemnités journalières de l’assurance militaire priment.
 
-###### Art. 76[^131] Assurance-accidents
+###### Art. 76[^136] Assurance-accidents
 
-Lorsqu’un assuré a droit à la fois aux prestations de l’assurance militaire et à celles de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité, des indemnités pour impotent et, en dérogation à l’art. 65, let. a, LPGA[^132], des indemnités pour frais funéraires, correspondant à la part du dommage total lui incombant. Pour les autres prestations, seule intervient l’assurance tenue directement à prestations selon la législation applicable.
+Lorsqu’un assuré a droit à la fois aux prestations de l’assurance militaire et à celles de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité, des indemnités pour impotent et, en dérogation à l’art. 65, let. a, LPGA[^137], des indemnités pour frais funéraires, correspondant à la part du dommage total lui incombant. Pour les autres prestations, seule intervient l’assurance tenue directement à prestations selon la législation applicable.
 
-###### Art. 77[^133] Assurance-vieillesse et survivants
+###### Art. 77[^138] Assurance-vieillesse et survivants
 
-En cas de concours d’une rente de vieillesse pour assurés invalides (art. 47) avec une rente de l’AVS, il n’est pas opéré, en dérogation à l’art. 69 LPGA[^134], de réduction pour cause de surindemnisation.
+En cas de concours d’une rente de vieillesse pour assurés invalides (art. 47) avec une rente de l’AVS, il n’est pas opéré, en dérogation à l’art. 69 LPGA[^139], de réduction pour cause de surindemnisation.
 
 ###### Art. 78 Assurance-chômage
 
-En cas de concours de prestations prévues par la présente loi avec des prestations prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^135], la priorité est en principe donnée aux prestations de l’assurance militaire. Est réservée l’imputation de l’indemnité journalière de l’assurance-chômage, conformément à l’art. 34, al. 2.
+En cas de concours de prestations prévues par la présente loi avec des prestations prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^140], la priorité est en principe donnée aux prestations de l’assurance militaire. Est réservée l’imputation de l’indemnité journalière de l’assurance-chômage, conformément à l’art. 34, al. 2.
 
-###### Art. 79[^136] Prévoyance professionnelle
+###### Art. 79[^141] Prévoyance professionnelle
 
-Les rentes du conjoint et des orphelins en cas de prestations de prévoyance insuffisantes au sens de l’art. 54, ne peuvent pas être prises en compte lorsque des prestations sont dues en vertu de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^137].
+Les rentes du conjoint et des orphelins en cas de prestations de prévoyance insuffisantes au sens de l’art. 54, ne peuvent pas être prises en compte lorsque des prestations sont dues en vertu de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^142].
 
 ###### Art. 80 Assurance-maladie et assurance-accidents privées
 
@@ -747,17 +756,17 @@ Les rentes du conjoint et des orphelins en cas de prestations de prévoyance ins
 
 <sup>4</sup> La créance en remboursement est prescrite cinq ans après la fourniture des prestations.
 
-# Chapitre 4 Organisation, administration, ressources financières et responsabilité[^138]
+# Chapitre 4 Organisation, administration, ressources financières et responsabilité[^143]
 
 ###### Art. 81 Organisation et administration
 
-<sup>1</sup> Les tâches de l’assurance militaire sont exécutées par l’Office fédéral de l’assurance militaire[^139].
+<sup>1</sup> Les tâches de l’assurance militaire sont exécutées par l’Office fédéral de l’assurance militaire[^144].
 
-<sup>2</sup> Le Conseil fédéral peut transférer la gestion de l’assurance militaire à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).[^140]
+<sup>2</sup> Le Conseil fédéral peut transférer la gestion de l’assurance militaire à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).[^145]
 
-<sup>3</sup> ...[^141]
+<sup>3</sup> …[^146]
 
-###### Art. 82[^142] Financement
+###### Art. 82[^147] Financement
 
 <sup>1</sup> La Confédération prend à sa charge les frais de l’assurance militaire, pour autant qu’ils ne soient pas couverts par les primes des assurés ou par les recettes provenant d’actions récursoires.
 
@@ -765,15 +774,15 @@ Les rentes du conjoint et des orphelins en cas de prestations de prévoyance ins
 
 <sup>3</sup> Les montants remboursés à la CNA ne sont pas soumis à la TVA.
 
-###### Art. 82a[^143] Responsabilité pour les dommages
+###### Art. 82a[^148] Responsabilité pour les dommages
 
-<sup>1</sup> Les demandes en réparation selon l’art. 78 LPGA[^144] sont présentées à l’assurance militaire, qui statue par décision.
+<sup>1</sup> Les demandes en réparation selon l’art. 78 LPGA[^149] sont présentées à l’assurance militaire, qui statue par décision.
 
-<sup>2</sup> Si l’assurance militaire est gérée par la CNA, les demandes en réparation fondées sur l’art. 78 LPGA sont présentées à la CNA, qui statue par décision.[^145]
+<sup>2</sup> Si l’assurance militaire est gérée par la CNA, les demandes en réparation fondées sur l’art. 78 LPGA sont présentées à la CNA, qui statue par décision.[^150]
 
-# Chapitre 5 Dispositions particulières concernant la procédure et les voies de droit[^146]
+# Chapitre 5 Dispositions particulières concernant la procédure et les voies de droit[^151]
 
-## Section 1 Déclarations obligatoires particulières[^147]
+## Section 1 Déclarations obligatoires particulières[^152]
 
 ###### Art. 83 Déclarations obligatoires des ayants droit
 
@@ -781,82 +790,82 @@ Les rentes du conjoint et des orphelins en cas de prestations de prévoyance ins
 
 <sup>2</sup> Après le service, l’assuré est tenu de déclarer toute affection mise en rapport avec le service à un médecin, à un dentiste ou à un chiropraticien. Aussi longtemps qu’elle n’a pas reçu cette annonce, l’assurance militaire n’est pas tenue d’entrer en matière sur une demande de prestations.
 
-<sup>3</sup> ...[^148]
+<sup>3</sup> …[^153]
 
-<sup>4</sup> Dans la mesure où l’assurance militaire encourt des frais supplémentaires du fait de l’inobservation intentionnelle des obligations prévues aux al. 1 et 2 et à l’art. 31 LPGA[^149], elle peut réduire ses prestations en conséquence.[^150]
+<sup>4</sup> Dans la mesure où l’assurance militaire encourt des frais supplémentaires du fait de l’inobservation intentionnelle des obligations prévues aux al. 1 et 2 et à l’art. 31 LPGA[^154], elle peut réduire ses prestations en conséquence.[^155]
 
 ###### Art. 84 Déclarations obligatoires du médecin, du dentiste ou du chiropraticien
 
 Le médecin, le dentiste ou le chiropraticien consulté est tenu d’annoncer immédiatement le cas à l’assurance militaire lorsqu’il peut y avoir une relation entre l’affection et le service accompli. Il doit en particulier annoncer le cas lorsque le patient ou ses proches le demandent. Le médecin, le dentiste ou le chiropraticien répond des conséquences d’une contravention à l’obligation d’annoncer le cas.
 
-## Section 2 Particularités concernant la procédure[^151]
+## Section 2 Particularités concernant la procédure[^156]
 
-###### Art. 85 à 87[^152]
+###### Art. 85 à 87[^157]
 
-###### Art. 88[^153] Audition de témoins
+###### Art. 88[^158] Audition de témoins
 
-L’assurance militaire peut obliger les tiers tenus de fournir des renseignements à déposer un témoignage formel. Cette règle est également applicable lorsque le requérant a refusé de donner l’autorisation prévue à l’art. 28, al. 3, LPGA[^154].
+L’assurance militaire peut obliger les tiers tenus de fournir des renseignements à déposer un témoignage formel. Cette règle est également applicable lorsque le requérant a refusé de donner l’autorisation prévue à l’art. 28, al. 3, LPGA[^159].
 
-###### Art. 89 à 92[^155]
+###### Art. 89 à 92[^160]
 
-###### Art. 93[^156]
+###### Art. 93[^161]
 
 ###### Art. 94 Mesures provisoires
 
 L’assurance militaire prend, jusqu’à la fin de l’instruction, les mesures provisoires nécessaires au traitement approprié, à l’observation et au contrôle du requérant. Ce faisant, elle tiendra compte dans une mesure raisonnable des désirs de celui-ci, le cas échéant de ses proches, ainsi que de la proposition du médecin traitant.
 
-###### Art. 94a[^157] Traitement de données personnelles
+###### Art. 94a[^162] Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne cette loi, notamment pour:[^158]
+Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que leur assigne cette loi, notamment pour:[^163]
 
 - a. établir le droit aux prestations, les calculer, les allouer et les coordonner avec celles d’autres assurances sociales;
 - b. calculer et percevoir les cotisations;
 - c. faire valoir une prétention récursoire contre le tiers responsable;
 - d. établir des statistiques;
-- e.[^159] attribuer ou vérifier le numéro AVS[^160].
+- e.[^164] attribuer ou vérifier le numéro AVS[^165].
 
-###### Art. 94b[^161]
+###### Art. 94b[^166]
 
-###### Art. 95[^162]
+###### Art. 95[^167]
 
-###### Art. 95a[^163] Communication de données
+###### Art. 95a[^168] Communication de données
 
 <sup>1</sup>
 
-Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^164]:
+Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^169]:
 
 - a. aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32, al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
-- [tab] a<sup>bis</sup>.[^165]aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro AVS;
-- b. aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir[^166], conformément à l’art. 24 de ladite loi;
-- c. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^167];
+- [tab] a<sup>bis</sup>.[^170]aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro AVS;
+- b. aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir[^171], conformément à l’art. 24 de ladite loi;
+- c. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^172];
 - d. au Groupe des affaires sanitaires de l’armée, lorsqu’elles sont nécessaires à l’accomplissement de ses tâches pour le compte de la commission de visite sanitaire;
 - e. aux médecins-conseils de la protection civile et du Corps suisse d’aide humanitaire, lorsqu’elles leur sont nécessaires pour apprécier l’aptitude au service;
 - f. au Service médical de l’administration générale de la Confédération et à l’Institut de médecine aéronautique, lorsqu’elles sont nécessaires à leurs enquêtes concernant les assurés à titre professionnel (art. 1*a*, al. 1, let. b) ou les pilotes militaires;
 - g. à des organismes d’entraide en faveur des militaires et de leur famille, lorsqu’elles leur sont nécessaires pour se déterminer sur les demandes d’aide;
 - h. aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime;
-- [tab] h<sup>bis</sup>.[^168] au SRC ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^169];
+- [tab] h<sup>bis</sup>.[^173] au SRC ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^174];
 - i.
   dans des cas d’espèce et sur demande écrite et motivée:
   - 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus,
   - 2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions,
   - 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur sont nécessaires pour établir les faits en cas de crime ou de délit,
-  - 4. aux tribunaux militaires, conformément à l’art. 18 de la procédure pénale militaire du 23 mars 1979[^170],
-  - 5. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^171];
+  - 4. aux tribunaux militaires, conformément à l’art. 18 de la procédure pénale militaire du 23 mars 1979[^175],
+  - 5. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^176];
   - 6. aux autorités fiscales, lorsqu’elles sont nécessaires à l’application des lois fiscales,
-  - 7.[^172] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^173];
-  - 8.[^174] ...[^175]
+  - 7.[^177] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^178];
+  - 8.[^179] …[^180]
 
-<sup>2</sup> ...[^176]
+<sup>2</sup> …[^181]
 
-<sup>3</sup> En dérogation à l’art. 33 LPGA, des données peuvent également être communiquées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^177].[^178]
+<sup>3</sup> En dérogation à l’art. 33 LPGA, des données peuvent également être communiquées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^182].[^183]
 
-<sup>4</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^179]
+<sup>4</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^184]
 
-<sup>5</sup> Des données personnelles se rapportant à des affections survenues pendant le service peuvent exceptionnellement être communiquées à des tiers, en dérogation à l’art. 33 LPGA, lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.[^180]
+<sup>5</sup> Des données personnelles se rapportant à des affections survenues pendant le service peuvent exceptionnellement être communiquées à des tiers, en dérogation à l’art. 33 LPGA, lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.[^185]
 
 <sup>6</sup>
 
-Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^181]
+Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^186]
 
 - a. s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le justifie;
 - b. s’agissant de données personnelles, lorsque la personne concernée y a, en l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de l’intérêt de l’assuré.
@@ -867,24 +876,24 @@ Dans les autres cas, des données peuvent être communiquées à des tiers, en d
 
 <sup>9</sup> Les données sont communiquées en principe par écrit et gratuitement. Le Conseil fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux particulièrement importants.
 
-###### Art. 95b[^182] Accès en ligne
+###### Art. 95b[^187] Accès en ligne
 
 L’assurance militaire peut accéder en ligne aux données des systèmes d’information ci-après pour accomplir ses tâches légales:
 
 - a. système d’information sur le personnel de l’armée;
 - b. système d’information médicale de l’armée.
 
-###### Art. 96 à 103[^183]
+###### Art. 96 à 103[^188]
 
-## Section 3[^184] ...[^185]
+## Section 3[^189] …[^190]
 
-###### Art. 104[^186]
+###### Art. 104[^191]
 
-###### Art. 105[^187]
+###### Art. 105[^192]
 
-###### Art. 106[^188]
+###### Art. 106[^193]
 
-###### Art. 107[^189]
+###### Art. 107[^194]
 
 # Chapitre 6 Dispositions finales
 
@@ -904,13 +913,13 @@ Les cas en cours au moment de l’entrée en vigueur de la présente loi seront 
 
 Lorsqu’une affection n’était pas couverte selon l’ancien droit, les séquelles tardives et les récidives de cette affection ne sont pas non plus assurées selon le nouveau droit.
 
-###### Art. 111[^190]
+###### Art. 111[^195]
 
 ###### Art. 112 Rentes d’invalidité fixées selon l’ancien droit
 
-<sup>1</sup> Les rentes d’invalidité en cours au moment de l’entrée en vigueur de la présente loi continuent à être allouées selon l’ancien droit. La révision en vertu de l’art. 17 LPGA[^191] est réservée.[^192]
+<sup>1</sup> Les rentes d’invalidité en cours au moment de l’entrée en vigueur de la présente loi continuent à être allouées selon l’ancien droit. La révision en vertu de l’art. 17 LPGA[^196] est réservée.[^197]
 
-<sup>2</sup> ...[^193]
+<sup>2</sup> …[^198]
 
 ###### Art. 113 Rentes pour atteinte à l’intégrité fixées selon l’ancien droit
 
@@ -922,15 +931,15 @@ Lorsqu’une affection n’était pas couverte selon l’ancien droit, les séqu
 
 Les rentes de survivants en cours au moment de l’entrée en vigueur de la présente loi continuent à être allouées selon l’ancien droit.
 
-###### Art. 114a[^194]
+###### Art. 114a[^199]
 
-###### Art. 115[^195]
+###### Art. 115[^200]
 
 ###### Art. 116 Exonération d’impôts
 
-La Confédération, les cantons et les communes ne peuvent grever d’un impôt direct sur le revenu et la fortune les rentes d’invalidité et les rentes de survivants en cours au moment de l’entrée en vigueur de la présente loi. Cette disposition s’applique également aux rentes d’invalidité en cours à ce moment qui seront converties en rentes de vieillesse.[^196]
+La Confédération, les cantons et les communes ne peuvent grever d’un impôt direct sur le revenu et la fortune les rentes d’invalidité et les rentes de survivants en cours au moment de l’entrée en vigueur de la présente loi. Cette disposition s’applique également aux rentes d’invalidité en cours à ce moment qui seront converties en rentes de vieillesse.[^201]
 
-###### Art. 117 et 118[^197]
+###### Art. 117 et 118[^202]
 
 ## Section 3 Entrée en vigueur
 
@@ -940,9 +949,9 @@ La Confédération, les cantons et les communes ne peuvent grever d’un impôt 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1994[^198]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1994[^203]
 
-# Dispositions finales de la modification du 17 juin 2005[^199]
+# Dispositions finales de la modification du 17 juin 2005[^204]
 
 <sup>1</sup> Les rentes d’invalidité, les rentes de reclassement et les rentes pour atteinte à l’intégrité n’ayant pas encore fait l’objet d’une décision à l’entrée en vigueur de la présente modification sont fixées selon le nouveau droit.
 
@@ -952,13 +961,13 @@ Annexe
 
 # Abrogation et modification du droit en vigueur
 
-## 1. Loi fédérale du 20 septembre 1949 sur l’assurance militaire[^200]
+## 1. Loi fédérale du 20 septembre 1949 sur l’assurance militaire[^205]
 
 Abrogée
 
 ## 2. à 8.
 
-...[^201]
+…[^206]
 
 [^1]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
 [^2]: [RS 1 3; RO 1959 942]. Aux disp. mentionnées correspondent actuellement les art. 59, al. 5, 60, al. 1 et 2, 61, al. 5, 68, al. 3, et 117 de la Cst. du 18 avr. 1999 (RS 101).
@@ -1018,146 +1027,151 @@ Abrogée
 [^56]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^57]: Introduit par le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
 [^58]: RS 832.10
-[^59]: RS 830.1
+[^59]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 juin 2021 (Mesure visant à freiner la hausse des coûts, volet 1a), en vigueur depuis le 1er janv. 2023 (RO 2021 837; 2022 808; FF 2019 5765).
 [^60]: RS 830.1
-[^61]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^62]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^63]: RS 811.11
-[^64]: Introduit par l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^65]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^66]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^61]: RS 830.1
+[^62]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^63]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^64]: RS 811.11
+[^65]: Introduit par l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^66]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
 [^67]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^68]: RS 173.110
-[^69]: Introduit par l’annexe ch. 112 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^70]: Introduit par le ch. I 13 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^71]: RS 832.10
-[^72]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^73]: RS 830.1
-[^74]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^75]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^76]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^77]: RS 830.1
-[^78]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^79]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^80]: Introduit par le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^81]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^68]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^69]: RS 832.10
+[^70]: Introduit par l’annexe ch. 1 de la LF du 18 juin 2021 (Mesure visant à freiner la hausse des coûts, volet 1a), en vigueur depuis le 1er janv. 2023 (RO 2021 837; 2022 808; FF 2019 5765).
+[^71]: Introduit par l’annexe ch. 1 de la LF du 18 juin 2021 (Mesure visant à freiner la hausse des coûts, volet 1a), en vigueur depuis le 1er janv. 2023 (RO 2021 837; 2022 808; FF 2019 5765).
+[^72]: RS 173.110
+[^73]: Introduit par l’annexe ch. 112 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^74]: Introduit par le ch. I 13 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^75]: RS 832.10
+[^76]: Nouvelle expression selon l’annexe ch. 1 de la LF du 18 juin 2021 (Mesure visant à freiner la hausse des coûts, volet 1a), en vigueur depuis le 1er janv. 2023 (RO 2021 837; 2022 808; FF 2019 5765). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^77]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^78]: RS 830.1
+[^79]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^80]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^81]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^82]: RS 830.1
 [^83]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^84]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^85]: RS 837.0
-[^86]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^87]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^88]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^89]: RS 830.1
-[^90]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^91]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^92]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^93]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^94]: RS 831.10
-[^95]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^96]: RS 830.1
-[^97]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^98]: RS 831.10
-[^99]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^100]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^101]: RS 831.10
-[^102]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^103]: RS 830.1
-[^104]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^105]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-[^106]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
-[^107]: RS 831.10
-[^108]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^109]: Nouvelle teneur selon le ch. II de la LF du 17 déc. 1993, en vigueur depuis le 1er juil. 1994 (RO 1994 1390; FF 1993 II 577).
-[^110]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
-[^111]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^112]: RS 830.1
-[^113]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^114]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^115]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 mars 2011 (6e révision de l’AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-[^116]: RS 830.1
-[^117]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^118]: Introduit par le ch. I 13 de la LF du 17 mars 2017 sur le programme de stabilisation 2017–2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^119]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^120]: RS 830.1
-[^121]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^122]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^123]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^124]: RS 830.1
-[^125]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^84]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^85]: Introduit par le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^86]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^87]: RS 830.1
+[^88]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^89]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^90]: RS 837.0
+[^91]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^92]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^93]: Nouvelle teneur selon l’annexe ch. 39 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^94]: RS 830.1
+[^95]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^96]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^97]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^98]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^99]: RS 831.10
+[^100]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^101]: RS 830.1
+[^102]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^103]: RS 831.10
+[^104]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^105]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^106]: RS 831.10
+[^107]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^108]: RS 830.1
+[^109]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^110]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
+[^111]: Nouvelle teneur selon le ch. I 4 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
+[^112]: RS 831.10
+[^113]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^114]: Nouvelle teneur selon le ch. II de la LF du 17 déc. 1993, en vigueur depuis le 1er juil. 1994 (RO 1994 1390; FF 1993 II 577).
+[^115]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+[^116]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^117]: RS 830.1
+[^118]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^119]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^120]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 mars 2011 (6e révision de l’AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+[^121]: RS 830.1
+[^122]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^123]: Introduit par le ch. I 13 de la LF du 17 mars 2017 sur le programme de stabilisation 2017–2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^124]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^125]: RS 830.1
 [^126]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^127]: Nouvelle teneur selon le ch. II de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2018 (RO 2017 6717; FF 2016 1).
+[^127]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 [^128]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^129]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^130]: RS 832.10
+[^129]: RS 830.1
+[^130]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^131]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^132]: RS 830.1
-[^133]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^134]: RS 830.1
-[^135]: RS 837.0
+[^132]: Nouvelle teneur selon le ch. II de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2018 (RO 2017 6717; FF 2016 1).
+[^133]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^134]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^135]: RS 832.10
 [^136]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^137]: RS 831.40
+[^137]: RS 830.1
 [^138]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^139]: Suite au transfert à la CNA de l’assurance militaire, cet office a été supprimé.
-[^140]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005 (RO 2005 2881; FF 2004 2659).
-[^141]: Introduit par l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogé par l’annexe ch. 33 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^142]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005 (RO 2005 2881; FF 2004 2659).
-[^143]: Introduit par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^144]: RS 830.1
-[^145]: Introduit par le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005 (RO 2005 2881; FF 2004 2659).
-[^146]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^147]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^148]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^139]: RS 830.1
+[^140]: RS 837.0
+[^141]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^142]: RS 831.40
+[^143]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^144]: Suite au transfert à la CNA de l’assurance militaire, cet office a été supprimé.
+[^145]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005 (RO 2005 2881; FF 2004 2659).
+[^146]: Introduit par l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogé par l’annexe ch. 33 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^147]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005 (RO 2005 2881; FF 2004 2659).
+[^148]: Introduit par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^149]: RS 830.1
-[^150]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^150]: Introduit par le ch. I 1 de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005 (RO 2005 2881; FF 2004 2659).
 [^151]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^152]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^153]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^152]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^153]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^154]: RS 830.1
-[^155]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^156]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020 (Développement continu de l’AI), avec effet au 1er janv. 2022 (RO 2021 705; FF 2017 2363).
-[^157]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2765; FF 2000 219).
-[^158]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^159]: Introduite par l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^160]: Nouvelle expression selon l’annexe ch. 33 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^161]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2765; FF 2000 219). Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^162]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^163]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2765; FF 2000 219).
-[^164]: RS 830.1
-[^165]: Introduite par l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^166]: RS 661
-[^167]: RS 431.01
-[^168]: Introduite par l’annexe ch. 13 de la LF du 23 déc. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 19 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^169]: RS 121
-[^170]: RS 322.1
-[^171]: RS 281.1
-[^172]: Introduit par l’annexe ch. 30 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^173]: RS 210
-[^174]: Introduit par l’annexe ch. 13 de la LF du 23 déc. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147). Abrogé par l’annexe ch. II 19 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^175]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^176]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^177]: RS 642.21
-[^178]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^179]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^155]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^156]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^157]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^158]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^159]: RS 830.1
+[^160]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^161]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020 (Développement continu de l’AI), avec effet au 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^162]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2765; FF 2000 219).
+[^163]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^164]: Introduite par l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^165]: Nouvelle expression selon l’annexe ch. 33 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^166]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2765; FF 2000 219). Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^167]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^168]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2765; FF 2000 219).
+[^169]: RS 830.1
+[^170]: Introduite par l’annexe ch. 13 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^171]: RS 661
+[^172]: RS 431.01
+[^173]: Introduite par l’annexe ch. 13 de la LF du 23 déc. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 19 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^174]: RS 121
+[^175]: RS 322.1
+[^176]: RS 281.1
+[^177]: Introduit par l’annexe ch. 30 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^178]: RS 210
+[^179]: Introduit par l’annexe ch. 13 de la LF du 23 déc. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147). Abrogé par l’annexe ch. II 19 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 [^180]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^181]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^182]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2765; FF 2000 219). Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617; FF 2008 2841).
-[^183]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^184]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^185]: Abrogé par l’annexe ch. 7 de la LF du 21 juin 2019, avec effet au 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^186]: Abrogé par l’annexe ch. 112 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^187]: Abrogé par l’annexe ch. 7 de la LF du 21 juin 2019, avec effet au 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^188]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^189]: Abrogé par l’annexe ch. 112 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^190]: Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^191]: RS 830.1
-[^192]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^193]: Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^194]: Introduit par le ch. II de la LF du 17 déc. 1993 (RO 1994 1390; FF 1993 II 577). Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^181]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^182]: RS 642.21
+[^183]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^184]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^185]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^186]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^187]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2765; FF 2000 219). Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617; FF 2008 2841).
+[^188]: Abrogés par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^189]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^190]: Abrogé par l’annexe ch. 7 de la LF du 21 juin 2019, avec effet au 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^191]: Abrogé par l’annexe ch. 112 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^192]: Abrogé par l’annexe ch. 7 de la LF du 21 juin 2019, avec effet au 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^193]: Abrogé par l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^194]: Abrogé par l’annexe ch. 112 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^195]: Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^196]: Nouvelle teneur de la phrase selon le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^197]: Abrogés par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^198]: ACF du 11 nov. 1993
-[^199]: RO 2005 5427; FF 2005 693
-[^200]: [RO 1949 1775; 1956 815; 1959 316; 1964 245 ch. I, II; 1968 588; 1979 909 art. 15 ch. 1; 1982 1676 annexe ch. 5, 2184 art. 116; 1990 1882 appendice ch. 9; 1991 362 ch. II 414]
-[^201]: Les mod. peuvent être consultées au RO 1993 3043.
+[^196]: RS 830.1
+[^197]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^198]: Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^199]: Introduit par le ch. II de la LF du 17 déc. 1993 (RO 1994 1390; FF 1993 II 577). Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^200]: Abrogé par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^201]: Nouvelle teneur de la phrase selon le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^202]: Abrogés par le ch. II 44 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^203]: ACF du 11 nov. 1993
+[^204]: RO 2005 5427; FF 2005 693
+[^205]: [RO 1949 1775; 1956 815; 1959 316; 1964 245 ch. I, II; 1968 588; 1979 909 art. 15 ch. 1; 1982 1676 annexe ch. 5, 2184 art. 116; 1990 1882 appendice ch. 9; 1991 362 ch. II 414]
+[^206]: Les mod. peuvent être consultées au RO 1993 3043.
