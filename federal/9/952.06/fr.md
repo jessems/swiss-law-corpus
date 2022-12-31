@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordonnance du 30 novembre 2012 sur les liquidités des banques et des maisons de titres (Ordonnance sur les liquidités, OLiq)"
 short: "OLiq"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220701-fr-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-883-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur les liquidités des banques et des maisons de titres
 
-(Ordonnance sur les liquidités, OLiq)**<sup>[^1]</sup>**
+(Ordonnance sur les liquidités, OLiq)<sup>[^1]</sup>
 
-du 30 novembre 2012 (Etat le 1<sup>er</sup> juillet 2022)
+du 30 novembre 2012 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -38,7 +38,7 @@ arrête:
 
 <sup>2</sup> Elle garde en permanence une réserve suffisante de liquidités pour pouvoir faire face à toute détérioration soudaine de ses liquidités et s’assure de la viabilité à moyen et long terme de son financement.[^6]
 
-# Chapitre 2 ...
+# Chapitre 2 …
 
 ###### Art. 3 et 4[^7]
 
@@ -202,7 +202,7 @@ Les actifs de la catégorie 2a comprennent les actifs suivants:
   - 1. un gouvernement central,
   - 2. une banque centrale,
   - 3. une collectivité territoriale subordonnée ou une autre corporation de droit public,
-  - 4. et 5.[^23] ...
+  - 4. et 5.[^23] …
   - 6. des banques multilatérales de développement;
 - a<sup>bis</sup>. titres négociables garantis par des institutions selon liste sous let. a;
 - b. emprunts d’entreprises négociables, y compris les papiers monétaires, à condition qu’ils aient été émis par des sociétés ne constituant pas, seules ou comme entités liées, un établissement financier au sens de l’annexe 1;
@@ -579,19 +579,19 @@ Les banques communiquent à la FINMA, dans le cadre du système d’annonce gén
 - b. des dépôts selon la let. a qui sont privilégiés selon l’art. 37*a* LB;
 - c. des dépôts selon la let. b qui sont garantis par l’art. 37*h* LB.
 
-<sup>2</sup> La FINMA calcule, sur la base des données communiquées selon l’al. 1, let. c, les parts du montant maximal de la garantie des dépôts prévu par l’art. 37*h*, al. 3, let. b, LB et les communique à chaque banque.
+<sup>2</sup> La FINMA calcule, sur la base des données communiquées selon l’al. 1, let. c, les contributions auxquelles chacune des banques est tenue pour assurer la garantie prévue à l’art. 37*h*, al. 3, let. b, LB et les communique à chaque banque.[^64]
 
-<sup>3</sup> Pour le calcul du LCR, les banques prennent en compte leurs parts du montant maximal en tant que «facilités de crédit ou de liquidité confirmées et non utilisées accordées à la garantie des dépôts suisse» selon l’annexe 2, ch. 8.1.5.
+<sup>3</sup> Pour le calcul du LCR, les banques prennent en compte les contributions auxquelles elles sont tenues à titre «d’engagement de versement irrévocable envers l’organisme de garantie aux fins de la levée de fonds» selon l’annexe 2, ch. 8.1.5.[^65]
 
 <sup>4</sup> La FINMA peut exceptionnellement exiger d’une banque qu’elle publie de manière appropriée le montant à annoncer selon l’al. 1, let. c, si cela paraît nécessaire à la protection des créanciers non privilégiés.
 
-## Section 4[^64] Paramètres d’observation
+## Section 4[^66] Paramètres d’observation
 
 ###### Art. 18a
 
 La FINMA peut collecter, parallèlement aux données concernant le LCR et le NSFR, des données concernant d’autres paramètres d’observation, au niveau tant du groupe financier que de l’établissement individuel, en tenant compte de la taille de la banque ainsi que de la nature, de l’ampleur, de la complexité et du degré de risque de ses activités, pour autant que ces données soient nécessaires à la mise en œuvre de la présente ordonnance.
 
-## Section 5[^65] Tâches de la société d’audit
+## Section 5[^67] Tâches de la société d’audit
 
 ###### Art. 18b
 
@@ -608,7 +608,7 @@ La société d’audit vérifie, conformément aux prescriptions du système d�
 
 ## Section 1 Généralités
 
-###### Art. 19[^66] Exigences particulières en matière de liquidités
+###### Art. 19[^68] Exigences particulières en matière de liquidités
 
 <sup>1</sup> Outre les exigences arrêtées dans le chapitre 3, les banques d’importance systémique doivent remplir des exigences particulières en matière de liquidités pour couvrir les risques de liquidité qui ne sont pas ou pas assez couverts par le LCR.
 
@@ -619,7 +619,7 @@ Les exigences particulières en matière de liquidités englobent:
 - a. les exigences de base;
 - b. les exigences supplémentaires de la FINMA qui sont spécifiques à l’établissement.
 
-###### Art. 20[^67] Périmètre de consolidation
+###### Art. 20[^69] Périmètre de consolidation
 
 <sup>1</sup>
 
@@ -632,7 +632,7 @@ Les exigences particulières en matière de liquidités doivent être satisfaite
 
 <sup>2</sup> La FINMA peut, au cas par cas, accorder des dérogations aux entités dont la part directe aux fonctions d’importance systémique du groupe financier au niveau national ne dépasse pas 5 % au total ou dont l’importance pour le maintien des fonctions d’importance systémique du groupe financier au niveau national est de toute autre manière négligeable.
 
-###### Art. 20a[^68] Actifs pris en compte
+###### Art. 20a[^70] Actifs pris en compte
 
 <sup>1</sup>
 
@@ -647,7 +647,7 @@ Sont pris en compte au titre des exigences particulières en matière de liquidi
 
 Une garantie explicite du canton (garantie étatique) ou un mécanisme similaire peut être pris en compte lorsque cette garantie ou ce mécanisme:
 
-- a. est pris en compte en vertu de l’art. 132*a* OFR[^69] au titre des exigences de fonds supplémentaires destinés à absorber les pertes, et
+- a.[^71] est pris en compte en vertu de l’art. 132*b* OFR[^72] au titre des exigences de fonds supplémentaires destinés à absorber les pertes, et
 - b. est utilisé en cas de crise et se traduit à court terme par une entrée de liquidités pouvant être prise en compte; la FINMA décide au cas par cas si cette condition est remplie.
 
 <sup>4</sup>
@@ -662,7 +662,7 @@ Sur le total du calcul ci-après, 30 % peuvent être pris en compte en tant qu�
 
 <sup>6</sup> Les actifs pris en compte ne peuvent pas être comptabilisés simultanément comme entrées de trésorerie.
 
-###### Art. 20b[^70] Respect des exigences particulières en matière de liquidités
+###### Art. 20b[^73] Respect des exigences particulières en matière de liquidités
 
 <sup>1</sup>
 
@@ -673,7 +673,7 @@ La banque respecte les exigences arrêtées dans le présent chapitre lorsque:
 
 <sup>2</sup> La banque doit remplir les exigences relatives à toutes les devises, converties en francs suisses.
 
-## Section 2[^71] Exigences de base
+## Section 2[^74] Exigences de base
 
 ###### Art. 21 Exigences
 
@@ -708,9 +708,9 @@ S’agissant des positions visées à l’al. 1, let. a, les sorties de trésore
 
 Les titres visés à l’annexe 8 peuvent être pris en compte au titre des exigences arrêtées à l’art. 23, à leur valeur actuelle de marché après soustraction de leur décote respective, pour autant qu’ils soient négociables et librement disponibles. Ils peuvent l’être jusqu’à un plafond équivalant à 30 % de la somme des sorties nettes de trésorerie selon l’art. 23, al. 2 et 3.
 
-## Section 2a Exigences supplémentaires spécifiques à l’établissement[^72]
+## Section 2a Exigences supplémentaires spécifiques à l’établissement[^75]
 
-###### Art. 25[^73] Majorations et décotes
+###### Art. 25[^76] Majorations et décotes
 
 <sup>1</sup>
 
@@ -729,7 +729,7 @@ S’agissant des risques de liquidité qui ne sont pas ou pas suffisamment couve
 
 <sup>3</sup> Les décotes ne peuvent pas être supérieures aux majorations. Elles ne sont pas applicables aux risques de liquidité visés à l’al. 1, let. a.
 
-###### Art. 25a[^74] Procédure de fixation des majorations et décotes
+###### Art. 25a[^77] Procédure de fixation des majorations et décotes
 
 <sup>1</sup> Lorsqu’elle fixe les majorations, la FINMA prend en considération les évaluations faites par les banques d’importance systémique des risques de liquidité visés à l’art. 25, al. 1.
 
@@ -739,21 +739,21 @@ S’agissant des risques de liquidité qui ne sont pas ou pas suffisamment couve
 
 ## Section 3 Autres dispositions
 
-###### Art. 26[^75] Non-respect des exigences particulières en matière de liquidités
+###### Art. 26[^78] Non-respect des exigences particulières en matière de liquidités
 
 <sup>1</sup> Un non-respect des exigences particulières en matière de liquidités est admis en cas de circonstances extraordinaires. Les banques avertissent immédiatement la FINMA si le non-respect des exigences se produit ou est à prévoir.
 
 <sup>2</sup> En cas de non-respect des exigences particulières en matière de liquidités, la banque doit indiquer les mesures et le délai prévus pour y répondre de nouveau. La FINMA approuve le délai. Si les exigences particulières en matière de liquidités ne sont pas satisfaites à l’issue du délai, la FINMA peut ordonner les mesures nécessaires.
 
-###### Art. 27[^76]
+###### Art. 27[^79]
 
-###### Art. 28[^77] Obligation de présenter des rapports
+###### Art. 28[^80] Obligation de présenter des rapports
 
 <sup>1</sup> Les banques d’importance systémique doivent présenter mensuellement leur situation en matière de liquidités déterminée conformément au présent chapitre. À cet effet, elles fournissent à la BNS, dans les 15 jours suivant le dernier jour du mois, des informations concernant la situation en matière de liquidités des entités énumérées à l’art. 20.
 
 <sup>2</sup> La FINMA définit la forme des rapports.
 
-###### Art. 28a[^78]
+###### Art. 28a[^81]
 
 ###### Art. 29 Tâches de la société d’audit
 
@@ -767,15 +767,13 @@ La FINMA consulte la BNS aux fins de l’exécution de la présente ordonnance.
 
 # Chapitre 6 Dispositions transitoires et dispositions finales
 
-###### Art. 31[^79]
+###### Art. 31[^82]
 
-###### Art. 31a[^80]
+###### Art. 31a[^83]
 
-###### Art. 31b[^81] Disposition transitoire relative à la modification du 11 septembre 2020
+###### Art. 31b[^84]
 
-Le Département fédéral des finances examine les art. 17*h*, al. 3, et 17*p*, al. 2, let. b, ainsi que les coefficients RSF indiqués à l’annexe 5, ch. 2 et 3.4, sous l’angle de leur comparabilité et de leur degré de mise en œuvre dans les systèmes juridiques des principales places financières étrangères. Dès qu’il dispose d’éléments solides, mais au plus tard en juin 2022, il fait rapport au Conseil fédéral et lui soumet d’éventuelles modifications de la réglementation en vigueur.
-
-###### Art. 31c[^82] Dispositions transitoires relatives à la modification du 3 juin 2022
+###### Art. 31c[^85] Dispositions transitoires relatives à la modification du 3 juin 2022
 
 <sup>1</sup> Les exigences arrêtées dans le chapitre 4 dans la version de la modification du 3 juin 2022 doivent être remplies au plus tard 18 mois après l’entrée en vigueur de la modification du 3 juin 2022. Jusqu’au moment où ces exigences sont remplies, les exigences en matière de liquidités fixées par la FINMA dans le cadre de la surveillance sont déterminantes.
 
@@ -785,7 +783,7 @@ Le Département fédéral des finances examine les art. 17*h*, al. 3, et 17*p*, 
 
 ###### Art. 32 Modification du droit en vigueur
 
-...[^83]
+…[^86]
 
 ###### Art. 33 Entrée en vigueur
 
@@ -824,7 +822,7 @@ A. Sont réputées établissements financiers les entreprises fournissant un ou 
     - 2.6.6 autres instruments et actifs financiers négociables, y compris les métaux précieux
   - 2.7 Participation à des émissions de titres de toutes natures et fourniture de services en rapport avec ces émissions
   - 2.8 Courtage monétaire
-  - 2.9 Conservation et administration de titres[^84]
+  - 2.9 Conservation et administration de titres[^87]
   - 2.10 *Private equity* et véhicules similaires servant à l’acquisition de participations
 
 B. Sont également réputées établissements financiers les structures de holding dont le périmètre de consolidation inclut des prestataires de services visés à la let. A.
@@ -839,12 +837,12 @@ Annexe 2
 
 | Catégories de sorties | Taux de sortie (en pour‑cent) |
 |---|---|
-| **1. Dépôts de détail** |  |
+| 1. Dépôts de détail |  |
 | 1.1 Les dépôts de détail comprennent tous les dépôts à vue ou à terme dont l’échéance résiduelle ou le préavis de retrait ne dépassent pas 30 jours. Les dépôts à terme dont l’échéance résiduelle dépasse 30 jours n’entrent pas en ligne de compte |  |
 | 1.1.1 Dépôts stables | 5 |
 | 1.1.2 Dépôts moins stables | 10 |
 | 1.2 Dépôts de détail supérieurs à 1,5 million de francs suisses. Ils comprennent tous les dépôts à vue ou à terme dont l’échéance résiduelle ou le préavis de retrait ne dépassent pas 30 jours | 20 |
-| **2. Financements****de clients commerciaux ou de gros clients non garantis** |  |
+| 2. Financements de clients commerciaux ou de gros clients non garantis |  |
 | 2.1 Dépôts à vue ou à terme de petites entreprises dont l’échéance résiduelle ou le préavis de retrait ne dépassent pas 30 jours |  |
 | 2.1.1 Dépôts stables | 5 |
 | 2.1.2 Dépôts moins stables | 10 |
@@ -859,7 +857,7 @@ Annexe 2
 | 2.5 Dépôts à vue ou à terme d’établissements financiers au sens de l’annexe 1, y compris les sociétés qui leur sont liées, de toutes les autres personnes morales et de clients commerciaux, tels que les caisses de pensions, dont l’échéance résiduelle ou le préavis de retrait ne dépassent pas 30 jours | 100 |
 | 2.6 Titres de créance non garantis | 100 |
 | 2.7 Dépôts supplémentaires nécessaires dans les réserves de la banque centrale | 100 |
-| **3. Transactions garanties et swaps de sûretés arr****i****vant à échéance dans les 30 jours et dont les garanties ne servent pas à co****u****vrir des positions courtes** |  |
+| 3. Transactions garanties et swaps de sûretés arrivant à échéance dans les 30 jours et dont les garanties ne servent pas à couvrir des positions courtes |  |
 | 3.1 Opérations de financement garanties avec la BNS, couvertes par des actifs de la catégorie 2*b* ou des actifs qui ne sont pas des actifs HQLA («actifs non HQLA»), ainsi que swaps de sûretés incluant l’échange d’actifs de la même catégorie et non dénoués | 0 |
 | 3.2 Opérations de financement garanties par des actifs de la catégorie 2b ou des actifs non HQLA, avec comme contrepartie: |  |
 | – soit le propre gouvernement central ou des banques multilatérales de développement |  |
@@ -869,14 +867,14 @@ Annexe 2
 | 3.5 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2b contre des actifs de la catégorie 1 ou celui d’actifs non HQLA contre des actifs de la catégorie 2b | 50 |
 | 3.6 Swaps de sûretés incluant l’échange d’actifs non HQLA contre des actifs de la catégorie 2a | 85 |
 | 3.7 Toutes les autres opérations de financement garanties par des actifs non HQLA et tous les autres swaps de sûretés incluant l’échange d’actifs non HQLA contre des actifs de la catégorie 1 | 100 |
-| **4. Swaps de sûretés dont les garanties servent à co****u****vrir des positions courtes** |  |
+| 4. Swaps de sûretés dont les garanties servent à couvrir des positions courtes |  |
 | 4.1 Swaps de sûretés incluant l’échange d’actifs de la même catégorie | 0 |
 | 4.2 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2a contre des actifs de la catégorie 1 | 15 |
 | 4.3 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2b contre des actifs de la catégorie 2a | 35 |
 | 4.4 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2b contre des actifs de la catégorie 1 ou celui d’actifs non HQLA contre des actifs de la catégorie 2b | 50 |
 | 4.5 Swaps de sûretés incluant l’échange d’actifs non HQLA contre des actifs de la catégorie 2a | 85 |
 | 4.6 Swaps de sûretés incluant l’échange d’actifs non HQLA contre des actifs de la catégorie 1 | 100 |
-| **5.****Opérations****sur dérivés et autres transactions** |  |
+| 5. Opérations sur dérivés et autres transactions |  |
 | 5.1 Sorties nettes de trésorerie associées à des opérations sur dérivés. | 100 |
 | 5.2 Besoin accru de liquidités en rapport avec des clauses de déclassement incluses dans les opérations de financement, opérations sur dérivés et autres transactions | 100 |
 | 5.3 Besoin accru de liquidités en rapport avec des sûretés excédentaires, en couverture d’opérations sur dérivés et autres transactions, détenues par une banque et pouvant être rappelées contractuellement à tout moment par la contrepartie | 100 |
@@ -884,12 +882,12 @@ Annexe 2
 | 5.5 Besoin accru de liquidités en rapport avec des opérations sur dérivés ou d’autres transactions pour lesquelles la contrepartie peut substituer des actifs non HQLA aux sûreté | 100 |
 | 5.6 Besoin accru de liquidités résultant de variations <br>de la valeur de marché d’opérations sur dérivés et autres transactions | 100 % du principal flux net de sûretés en valeur absolue sur 30 jours enregistré au cours des 24 derniers mois, ou 100 % selon l’approche fondée sur les modèles internes |
 | 5.7 Besoin accru de liquidités résultant de variations de l’évaluation des sûretés constituées d’actifs n’appartenant pas à la catégorie 1 couvrant des opérations sur dérivés et autres transactions | 20 |
-| **6. Perte de financements sur titres adossés à des actifs (*****Asset Backed Securities, ABS*****), titres de créance garantis et autres instruments structurés**(valable pour la totalité des montants arrivant à échéance et des actifs restituables dans les 30 jours) | 100 |
-| **7. Perte de****financements****sur papiers monétaires ado****s****sés à des actifs (*****Asset Backed Commercial Paper*****,*****ABCP*****), sociétés ad hoc (*****Conduits*****), véhicules d’investissement sur titres (*****Securities Investment V******e******hicle*****) et autres facilités de financement an****a****logues** |  |
+| 6. Perte de financements sur titres adossés à des actifs (*Asset Backed Securities, ABS*), titres de créance garantis et autres instruments structurés (valable pour la totalité des montants arrivant à échéance et des actifs restituables dans les 30 jours) | 100 |
+| 7. Perte de financements sur papiers monétaires adossés à des actifs (*Asset Backed Commercial Paper*, *ABCP*), sociétés ad hoc (*Conduits*), véhicules d’investissement sur titres (*Securities Investment Vehicle*) et autres facilités de financement analogues |  |
 | 7.1 Montants arrivant à échéance dans les 30 jours | 100 |
 | 7.2 Autres possibles pertes de financements | 100 |
 | 7.3 Options incorporées dans les accords de financement prévoyant la restitution des actifs ou un apport potentiel de liquidités dans les 30 jours | 100 |
-| **8.****Facilités****de crédit et de liquidité** |  |
+| 8. Facilités de crédit et de liquidité |  |
 | 8.1 Part non utilisée de facilités de crédit et de liquidité révocables sous conditions et irrévocables, et opérations synthétiques comparables concernant les clients suivants: |  |
 | 8.1.1 clients de détail et petites entreprises | 5 |
 | 8.1.2 établissements non financiers, gouvernements centraux, banques centrales, collectivités territoriales subordonnées et autres corporations de droit public ainsi que banques multilatérales de développement |  |
@@ -899,10 +897,10 @@ Annexe 2
 | 8.1.4 tous les autres établissements financiers au sens de l’annexe 1 (y c. les banques étrangères si elles ne sont pas soumises à une réglementation étrangère en matière de LCR, maisons de titres, sociétés d’assurances, sociétés fiduciaires et bénéficiaires) |  |
 | 8.1.4.1 facilités de crédit | 40 |
 | 8.1.4.2 facilités de liquidité | 100 |
-| 8.1.5 garantie des dépôts suisse | 50 |
+| 8.1.5 organisme de garantie, sous la forme d’un engagement de versement irrévocable aux fins de la levée de fonds | 10 |
 | 8.1.6 toutes les autres personnes morales et tous les autres clients commerciaux, y compris les sociétés liées à des établissements financiers | 100 |
 | 8.2 Obligations liées à des facilités de crédit et de liquidité accordées sans engagement, non utilisées et révocables sans conditions | 0 |
-| **9. Autres engagements de financement conditionnels tels que garanties et lettres de crédit** |  |
+| 9. Autres engagements de financement conditionnels tels que garanties et lettres de crédit |  |
 | 9.1 Financement de transactions commerciales (approche rétrospective) | 100 % de la sortie nette moyenne de trésorerie sur 30 jours enregistrée au cours des 24 derniers mois pour l’ensemble du portefeuille, ou 5 % de l’encours nominal |
 | 9.2 Garanties et lettres de crédit sans rapport avec des obligations de financement de transactions commerciales (approche rétrospective) | 100% de la sortie nette moyenne de trésorerie sur 30 jours enregistrée au cours des 24 derniers mois pour l’ensemble du portefeuille, ou 5 % de l’encours nominal |
 | 9.3 Obligations non contractuelles telles que: |  |
@@ -910,16 +908,16 @@ Annexe 2
 | 9.3.2 demande potentielle de rachat des titres de dette émis par la banque | 0 % |
 | 9.3.3 demande potentielle de rachat des titres de dette émis par des sociétés ad hoc, véhicules d’investissement sur titres et autres facilités de financement liés à la banque et lui transférant un risque de liquidité en raison de leur structure | 20 % du montant devant être financé après 30 jours |
 | 9.3.4 produits structurés et produits synthétiques comparables devant satisfaire à des exigences de liquidité particulières, notamment les produits pour lesquels la banque s’est engagée à veiller à ce qu’ils soient aisément négociables. Sont exclus les produits ne contribuant pas au financement de la banque et pouvant être réduits sans incidence sur la liquidité | 5 % du volume émis |
-| 9.3.5 fonds du marché monétaire gérés dans un objectif de préservation de la valeur, comme les fonds à valeur liquidative constante (*Constant Net Asset Value M**o**ney Market Funds)* | 5 % du volume émis |
+| 9.3.5 fonds du marché monétaire gérés dans un objectif de préservation de la valeur, comme les fonds à valeur liquidative constante (*Constant Net Asset Value Money Market Funds)* | 5 % du volume émis |
 | 9.3.6 autres engagements non contractuels | 0 |
-| **10. Demande potentielle de rachat de titres de dette émis par la****banque****elle-même et présentant une d****u****rée (résiduelle) supérieure à 30 jours, par des nég****o****ciants en titres ou teneurs de marché liés** | 0 |
-| **11. Positions à court terme de clients couvertes par des sûretés non HQLA d’autres clients** | 50 |
-| **12. Positions à court terme de la banque couvertes par des opér****a****tions de financement garanties** | 0 |
-| **13. Autres sorties contractuelles de trésorerie à 30 jours (par ex. sorties visant à couvrir les financements de titres non garantis, les positions courtes non couvertes, le versement de dividendes ou les paiements d’intérêts contractuels)** | 100 |
-| **14. Engagements****contractuels****et crédits octroyés à r****e****nouveler (*****rollover*****) si ces engagements contra****c****tuels ne f****i****gurent pas déjà dans d’autres catégories de sorties:** |  |
+| 10. Demande potentielle de rachat de titres de dette émis par la banque elle-même et présentant une durée (résiduelle) supérieure à 30 jours, par des négociants en titres ou teneurs de marché liés | 0 |
+| 11. Positions à court terme de clients couvertes par des sûretés non HQLA d’autres clients | 50 |
+| 12. Positions à court terme de la banque couvertes par des opérations de financement garanties | 0 |
+| 13. Autres sorties contractuelles de trésorerie à 30 jours (par ex. sorties visant à couvrir les financements de titres non garantis, les positions courtes non couvertes, le versement de dividendes ou les paiements d’intérêts contractuels) | 100 |
+| 14. Engagements contractuels et crédits octroyés à renouveler (*rollover*) si ces engagements contractuels ne figurent pas déjà dans d’autres catégories de sorties: |  |
 | 14.1 envers des clients de détail, des petites entreprises, des établissements non financiers et d’autres personnes morales, y compris les sociétés liées à des établissements financiers | 100 % si la différence entre les sorties au sens du ch. 14.1 et la moitié des entrées au sens des ch. 5.1 et 5.2 de l’annexe 3 est positive 0 % si la différence entre les sorties au sens du ch. 14.1 et la moitié des entrées au sens des ch. 5.1 et 5.2 de l’annexe 3, est négative |
 | 14.2 envers des établissements financiers | 100 |
-| **15. Sorties de****trésorerie****internes à un groupe (établiss****e****ment individuel seulement)** | 100 |
+| 15. Sorties de trésorerie internes à un groupe (établissement individuel seulement) | 100 |
 
 Annexe 3
 
@@ -929,17 +927,17 @@ Annexe 3
 
 | Catégories d’entrées | Taux d’entrée (en pour-cent) |
 |---|---|
-| 1**.****Opérations de financement garanties par des sûretés conformes aux****ch****. 1.1 à 1.6 et swaps de sûretés garantis a****r****rivant à échéance dans les 30 jours, pour autant que les g****a****ranties ne servent pas à couvrir des pos****i****tions courtes** |  |
+| 1. Opérations de financement garanties par des sûretés conformes aux ch. 1.1 à 1.6 et swaps de sûretés garantis arrivant à échéance dans les 30 jours, pour autant que les garanties ne servent pas à couvrir des positions courtes |  |
 | 1.1 Swaps de sûretés incluant l’échange d’actifs de la même catégorie et qui ne sont pas dénoués | 0 |
 | 1.2 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2a contre des actifs de la catégorie 2b | 35 |
 | 1.3 Opérations de financement garanties, couvertes par des actifs de la catégorie 2b, et swaps de sûretés incluant l’échange d’actifs de la catégorie 1 contre des actifs de la catégorie 2b ou celui d’actifs de la catégorie 2b contre des actifs non HQLA | 50 |
 | 1.4 Prêts sur marge assortis des sûretés constituées d’actifs non HQLA | 50 |
 | 1.5 Swaps de sûretés incluant l’échange d’actifs de la catégorie 2a contre des actifs non HQLA | 85 |
 | 1.6 Toutes les autres opérations de financement garanties, couvertes par des actifs non HQLA, et tous les autres swaps de sûretés incluant l’échange d’actifs de la catégorie 1 contre des actifs non HQLA | 100 |
-| **2. Opérations****de financement, prêts sur marge et swaps de sûretés garantis arrivant à échéance dans les 30 jours si les garanties se****r****vent à couvrir des positions courtes** | 0 |
-| **3. Facilités****de crédit ou de liquidité accordées à la banque décl****a****rante** | 0 |
-| **4.****Dépôts opérationnels détenus dans d’autres établissements financiers (y c. les dépôts placés à la caisse centrale d’un réseau fina****n****cier)** | 0 |
-| **5. Autres entrées par contrepartie dans les 30 jours** |  |
+| 2. Opérations de financement, prêts sur marge et swaps de sûretés garantis arrivant à échéance dans les 30 jours si les garanties servent à couvrir des positions courtes | 0 |
+| 3. Facilités de crédit ou de liquidité accordées à la banque déclarante | 0 |
+| 4. Dépôts opérationnels détenus dans d’autres établissements financiers (y c. les dépôts placés à la caisse centrale d’un réseau financier) | 0 |
+| 5. Autres entrées par contrepartie dans les 30 jours |  |
 | 5.1 Créances contractuelles sur des clients de détail et des petites entreprises | 50 |
 | 5.2 Créances contractuelles sur des établissements non financiers et toutes les autres personnes morales, hors opérations mentionnées ci-dessus | 50 |
 | 5.3 Créances contractuelles sur des établissements financiers et des banques centrales, hors opérations mentionnées ci-dessus | 100 |
@@ -947,7 +945,7 @@ Annexe 3
 | 6.1 Entrées nettes liées à des opérations sur dérivés | 100 |
 | 6.2 Entrées contractuelles provenant de titres arrivant à échéance dans les 30 jours qui ne sont pas des actifs HQLA et qui ne sont pas déjà prises en compte ailleurs | 100 |
 | 6.3 Entrées contractuelles à 30 jours, irrévocables et n’étant pas déjà prises en compte ailleurs | 100 |
-| **7. Entrées de trésorerie intragroupe dans les 30 jours (établissement individuel seulement)** | 100 |
+| 7. Entrées de trésorerie intragroupe dans les 30 jours (établissement individuel seulement) | 100 |
 
 Annexe 4
 
@@ -957,7 +955,7 @@ Annexe 4
 
 | Catégorie ASF | Coefficient de pondération (en %) |
 |---|---|
-| 1.1 Total des fonds propres de base (fonds propres de base durs et fonds propres de base supplémentaires) et des fonds propres complémentaires pouvant être pris en compte selon les art. 21 à 30 OFR[^85], avant l’application des corrections énumérées aux art. 31 à 40 OFR et sans la part des instruments de fonds propres complémentaires ayant une durée résiduelle inférieure à un an | 100 |
+| 1.1 Total des fonds propres de base (fonds propres de base durs et fonds propres de base supplémentaires) et des fonds propres complémentaires pouvant être pris en compte selon les art. 21 à 30 OFR[^88], avant l’application des corrections énumérées aux art. 31 à 40 OFR et sans la part des instruments de fonds propres complémentaires ayant une durée résiduelle inférieure à un an | 100 |
 | 1.2 Instruments de fonds propres ne figurant pas dans la catégorie ASF 1.1 et ayant une durée résiduelle effective (déterminée conformément aux dispositions de l’art. 17*l*) égale ou supérieure à un an | 100 |
 | 1.3 Engagements, y compris les dépôts à terme et les financements garantis et non *garantis* ayant une durée résiduelle effective égale ou supérieure à un an | 100 |
 | 1.4 Engagements fiscaux latents (*deferred tax liabilities*) susceptibles d’arriver à échéance au plus tôt au bout d’un an | 100 |
@@ -1169,25 +1167,28 @@ Annexe 8
 [^61]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
 [^62]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635).
 [^63]: RS 952.02
-[^64]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^65]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^68]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^69]: RS 952.03
+[^64]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^65]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^66]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^67]: Introduite par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
 [^70]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^72]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^74]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^76]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^78]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 7635). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^71]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 804).
+[^72]: RS 952.03
+[^73]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^75]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^77]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
 [^79]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^80]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2321). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
-[^81]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 3921).
-[^82]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
-[^83]: La mod. peut être consultée au RO 2012 7251.
-[^84]: Nouvelle expression selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635). Il a été tenu compte de cette mod. dans tout le texte.
-[^85]: RS 952.03
+[^80]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^81]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 7635). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^82]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^83]: Introduit par le ch. I de l’O du 25 juin 2014 (RO 2014 2321). Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 359).
+[^84]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3921). Abrogé par l’annexe ch. 3 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 804).
+[^85]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 359).
+[^86]: La mod. peut être consultée au RO 2012 7251.
+[^87]: Nouvelle expression selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7635). Il a été tenu compte de cette mod. dans tout le texte.
+[^88]: RS 952.03
