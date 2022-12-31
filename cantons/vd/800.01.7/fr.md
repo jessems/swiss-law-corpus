@@ -3,167 +3,107 @@ jurisdiction: "VD"
 number: "800.01.7"
 title: "ARRÊTÉ relatif au plan d'action cantonal en cas de concentrations excessives d'ozone"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/183767/fr"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/800.01.7?id=ac533769-69fd-4528-9518-20f1cb268c72"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24267"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-Document généré le : 22.02.2020
-
 ARRÊTÉ
-800.01.7
-relatif au plan d'action cantonal en cas de concentrations
-excessives d'ozone
+
+relatif au plan d'action cantonal en cas de concentrations excessives d'ozone
+
 (AOZONE)
+
 du 20 décembre 2017
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu les articles 11, alinéa 3 et 12 de la loi fédérale du 7 octobre 1983 sur la protection de
-l'environnement (LPE)[A]
-vu les articles 2, 28, 29 et 35 de la loi du 29 mai 1985 sur la santé publique (LSP)[B]
-vu les préavis du Département du territoire et de l'environnement, du Département des
-infrastructures et des ressources humaines et du Département de la santé et de l'action
-sociale
+
+vu les articles 11, alinéa 3 et 12 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE)[^1]
+
+vu les articles 2, 28, 29 et 35 de la loi du 29 mai 1985 sur la santé publique (LSP)[^2]
+
+vu les préavis du Département du territoire et de l'environnement, du Département des infrastructures et des ressources humaines et du Département de la santé et de l'action sociale
 
 arrête
-[A] Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
 
-[B] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+###### Art. 1 But
 
-Art. 1
+<sup>1</sup> Le présent arrêté fixe les dispositions à prendre par les autorités cantonales en cas de concentrations excessives d'ozone dans l'air.
 
-But
+###### Art. 2 Définitions des seuils[^3]
 
-1 Le présent arrêté fixe les dispositions à prendre par les autorités cantonales en cas de concentrations
+<sup>1</sup> Le Conseil d'Etat définit les seuils d'action en fonction des concentrations moyennes horaires d'ozone dans l'air de la manière suivante :
 
-excessives d'ozone dans l'air.
+- Seuil 1 : 180 μg /m³
+- Seuil 2 : 240 μg /m³
 
-Art. 2
+<sup>2</sup> Le département en charge de l'environnement identifie des stations de mesure des polluants atmosphériques de référence, situées dans des lieux représentatifs de la qualité de l'air dans le canton. Les stations de référence sont identifiées sur la base d'une coordination régionale.
 
-Définitions des seuils
+<sup>3</sup> Les seuils seront déclarés atteints lorsque les valeurs fixées ci-dessus sont atteintes aux stations de référence et que les prévisions météorologiques ne laissent pas entrevoir une amélioration de la situation dans les trois jours suivants.
 
-1 Le Conseil d'Etat définit les seuils d'information et d'intervention en fonction des concentrations
+###### Art. 3 Seuil 1[^4]
 
-moyennes horaires d'ozone dans l'air de la manière suivante :
--
+<sup>1</sup> Lorsque le seuil 1 est atteint, les mesures suivantes sont mises en œuvre par les départements concernés :
 
-Seuil d'information : 180 µg/m3
+- Publication de communiqués de presse incluant des informations sur la situation en cours, l'évolution prévue pour les jours qui suivent, des recommandations sanitaires et de prévention, ainsi que des incitations comportementales ;
+- Information sur le réseau autoroutier ;
+- Limitation de la vitesse à 80 km/h sur le réseau autoroutier ;
+- Actions de promotion des transports publics.
 
--
+###### Art. 4 Seuil 2[^5]
 
-Seuil d'intervention : 240 µg/m3
+<sup>1</sup> Lorsque le seuil 2 est atteint, les départements concernés prennent des mesures circonstancielles afin de réduire temporairement les émissions des précurseurs de l'ozone, sur la base d'une coordination régionale.
 
-2 Le département en charge de l'environnement identifie des stations de mesure des polluants
+###### Art. 5 Levée des mesures[^6]
 
-atmosphériques de référence, situées dans des lieux représentatifs de la qualité de l'air dans le canton.
-Les stations de référence sont identifiées sur la base d'une coordination régionale.
-3 Les seuils seront déclarés atteints lorsque les valeurs fixées ci-dessus sont atteintes aux stations de
+<sup>1</sup> Les mesures sont levées lorsque les concentrations moyennes horaires d'ozone aux stations de référence sont inférieures à la valeur limite de 120 µg/m3 fixée par l'Ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair) .
 
-référence et que les prévisions météorologiques ne laissent pas entrevoir une amélioration de la
-situation dans les trois jours suivants.
+###### Art. 6 Evaluation des seuils
 
-1
+<sup>1</sup> Le département en charge de l'environnement est compétent pour le déclenchement et la levée des actions prévues aux différents seuils par le présent arrêté.
 
-Art. 3
+###### Art. 7 Contrôle
 
-Seuil d'information
+<sup>1</sup> Le département en charge de l'environnement et le département en charge des infrastructures contrôlent, en collaboration avec les communes, le respect des mesures mises en oeuvre.
 
-1 Lorsque le seuil d'information est atteint, les mesures suivantes sont mises en œuvre par les
+###### Art. 8 Coordination
 
-départements concernés :
--
+<sup>1</sup> Le département en charge de l'environnement assure la coordination avec le département en charge des infrastructures, le département en charge de la santé, les communes, ainsi que les cantons voisins.
 
-Publication de communiqués de presse incluant des informations sur la situation en cours,
-l'évolution prévue pour les jours qui suivent, des recommandations sanitaires et de prévention, ainsi
-que des incitations comportementales ;
+###### Art. 9 Préparation
 
--
+<sup>1</sup> Le Conseil d'Etat charge les départements compétents d'entreprendre les démarches nécessaires pour préparer les mesures prévues par le présent arrêté.
 
-Information sur le réseau autoroutier ;
+###### Art. 9a Compétences[^7]
 
--
+<sup>1</sup> Le département en charge des infrastructures met en œuvre les mesures liées à l'information sur les autoroutes, à la promotion des transports publics et à la réduction de la vitesse sur le réseau autoroutier. Leur engagement est subordonné aux disponibilités budgétaires.
 
-Actions de promotion des transports publics.
+<sup>2</sup> Le département en charge de l'environnement met en œuvre les autres mesures.
 
-Art. 4
+<sup>3</sup> Le département en charge de la santé formule les messages en lien avec la prévention des risques sanitaires.
 
-Seuil d'intervention
+###### Art. 10 ...[^8]
 
-1 Lorsque le seuil d'intervention est atteint, les départements concernés prennent des mesures
+<sup>1</sup> ...
 
-circonstancielles afin de réduire temporairement les émissions des précurseurs de l'ozone, sur la base
-d'une coordination régionale.
+###### Art. 11 Exécution[^9]
 
-Art. 5
+<sup>1</sup> ...
 
-Levée des mesures d'intervention
+<sup>2</sup> ...
 
-1 Les mesures d'information et d'intervention sont levées lorsque les concentrations moyennes
+<sup>3</sup> ...
 
-horaires d'ozone aux stations de référence sont inférieures à la valeur limite de 120 µg/m3fixée par
-l'Ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair)[C] .
-[C] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
+<sup>4</sup> Le département en charge de l'environnement exécute le présent arrêté qui entre en vigueur le 1er janvier 2023 et échoit le 31 décembre 2027.
 
-Art. 6
-
-Evaluation des seuils
-
-1 Le département en charge de l'environnement est compétent pour le déclenchement et la levée des
-
-actions prévues aux différents seuils par le présent arrêté.
-
-Art. 7
-
-Contrôle
-
-1 Le département en charge de l'environnement et le département en charge des infrastructures
-
-contrôlent, en collaboration avec les communes, le respect des mesures mises en oeuvre.
-
-Art. 8
-
-Coordination
-
-1 Le département en charge de l'environnement assure la coordination avec le département en charge
-
-des infrastructures, le département en charge de la santé, les communes, ainsi que les cantons voisins.
-
-Art. 9
-
-Préparation
-
-1 Le Conseil d'Etat charge les départements compétents d'entreprendre les démarches nécessaires
-
-pour préparer les mesures prévues par le présent arrêté.
-
-Art. 10
-
-Abrogation
-
-1 L'arrêté du 29 mai 2013 sur le même objet est abrogé.
-
-2
-
-Art. 11
-
-Exécution
-
-1 Le département en charge des infrastructures met en œuvre les mesures liées à l'information sur les
-
-autoroutes et à la promotion des transports publics. Leur engagement est subordonné aux
-disponibilités budgétaires.
-
-2 Le département en charge de l'environnement met en oeuvre les autres mesures d'information et
-
-d'intervention.
-
-3 Le département en charge de la santé formule les messages en lien avec la prévention des risques
-
-sanitaires.
-
-4 Le département en charge de l'environnement exécute le présent arrêté qui entre en vigueur le 1er
-
-janvier 2018 et échoit le 31 décembre 2022.
-
-3
+[^1]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
+[^2]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^3]: Historique: Modif. 1 du 18.01.2023 (Modification Al. 1; entrée en vigueur au 01.01.2023; Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2023)
+[^4]: Historique: Modif. 1 du 18.01.2023 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2023)
+[^5]: Historique: Modif. 1 du 18.01.2023 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^6]: Historique: Modif. 1 du 18.01.2023 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^7]: Historique: Modif. 1 du 18.01.2023 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1-3; entrée en vigueur au 01.01.2023; Introduction Art. 9a; entrée en vigueur au 01.01.2023)
+[^8]: Historique: Modif. 1 du 18.01.2023 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^9]: Historique: Modif. 1 du 18.01.2023 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^10]: Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
