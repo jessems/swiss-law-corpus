@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.18"
 title: "Gesetz über die Integrierte Psychiatrie Winterthur – Zürcher Unterland"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/813.18-104.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/813.18-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -170,9 +170,19 @@ Der Spitalrat verabschiedet zuhanden des Regierungsrates den Geschäftsbericht, 
 
 <sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann davon abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-###### § 17 Ärztliche Zusatzhonorare
+<sup>3</sup> Für das ärztliche Personal ab Stufe Oberärztin und Oberarzt (ärztliches Kader) kann das Personalreglement[^5] zudem abweichende Regelungen betreffend Vergütung und Beendigung des Arbeitsverhältnisses vorsehen.[^6]
 
-Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare vom 12. Juni 2006[^5].
+###### § 17[^7] Vergütung des ärztlichen Kaders
+
+<sup>1</sup> Das Personalreglement[^5] legt die höchstens zulässige Gesamtvergütung der Angehörigen des ärztlichen Kaders fest. Die Gesamtvergütung darf 1 Mio. Franken pro Jahr nicht übersteigen.
+
+<sup>2</sup> Die Vergütung kann einen variablen Bestandteil enthalten. Dieser beträgt höchstens 30% der Gesamtvergütung.
+
+<sup>3</sup> Der variable Bestandteil wird durch folgende Faktoren bestimmt, die höchstens zum genannten Anteil berücksichtigt werden können:
+
+- a. Qualität des Spitals und des Versorgungsbereichs bis zu 60%,
+- b. wirtschaftlicher Erfolg des Spitals und des Versorgungsbereichs bis zu 60%,
+- c. individuelle Leistung der oder des Angestellten bis zu 60%.
 
 ###### § 18 Berufliche Vorsorge
 
@@ -188,7 +198,13 @@ Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten s
 
 <sup>2</sup> Der Kantonsrat beschliesst die Erhöhung oder Senkung des Dotationskapitals.
 
-<sup>3</sup> Der Kanton kann der ipw für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Diese gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^6].
+<sup>3</sup> Der Kanton kann der ipw für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Diese gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^8].
+
+###### § 19a[^6] Erträge aus ärztlichen Zusatzleistungen
+
+<sup>1</sup> Erträge aus ärztlichen Zusatzleistungen für Patientinnen und Patienten fliessen in die Betriebsrechnung des Spitals.
+
+<sup>2</sup> 5% bis 10% dieser Erträge werden für Einmalzulagen des nichtärztlichen und des nicht zum ärztlichen Kader gehörenden Personals eingesetzt.
 
 ###### § 20 Fremdmittel
 
@@ -269,9 +285,17 @@ Die zum Zeitpunkt der Einräumung der Baurechte gemäss § 21 auf den betroffene
 
 Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente.
 
+# Übergangsbestimmung zur Änderung vom 5. Juli 2021
+
+(OS 76, 612)
+
+Die ipw führt das neue Anstellungs- und Vergütungssystem gemäss §§ 16 Abs. 3, 17 und 19 a kostenneutral ein.
+
 [^1]: OS 74, 80.
 [^2]: Inkrafttreten: 1. Januar 2019.
 [^3]: ABl 2017-10-06.
 [^4]: LS 813.20.
-[^5]: LS 813.14.
-[^6]: LS 611.
+[^5]: LS 813.182.
+[^6]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^7]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^8]: LS 611.
