@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.053"
 title: "LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/214814/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/250185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24269"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2021 (Actuelle)
-Document généré le : 15.03.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 15.01.2025
 
 LOI
 850.053
@@ -34,30 +34,38 @@ prestations cantonales de la rente-pont.
 
 Art. 1a
 
-Autorités compétentes 3
+Autorités compétentes 3, 10
 
-1 Le département en charge de l'action sociale (ci-après : le département)[A], par le service en charge des
+1 Le département en charge de l'action sociale (ci-après : le département), par la direction en charge de
 
-assurances sociales (ci-après : le service) est l'autorité compétente pour exécuter la loi lorsque celle-ci
-n'en dispose pas autrement.
-[A] Voir l'organigramme de l'Etat de Vaud
+la cohésion sociale est l'autorité compétente pour exécuter la loi lorsque celle-ci n'en dispose pas
+autrement.
 
 Art. 1b
 
-Organisation et délégation 3, 6
+Organisation et délégation 3, 6, 10
 
 1 Le Conseil d'Etat délègue à un ou plusieurs organes décisionnels décentralisés (ci-après : organes
 
 décisionnels) l'exécution des tâches relatives aux prestations régies par la présente loi, à l'exception de
 celles prévues par l'article 27b.
+1bis La direction en charge de la cohésion sociale a la compétence de dénoncer aux autorités pénales
+
+compétentes les infractions à la présente loi ou de porter plainte, avec tous les droits au sens de
+l'article 104, alinéa 2 CPP, contre toute personne responsable de violations à la présente loi. La
+direction en charge de la cohésion sociale peut déléguer cette compétence à l'agence d'assurance
+sociale de Lausanne, par son organe décisionnel.
+
 2 Les organes décisionnels sont rattachés à des collectivités publiques ou à des personnes morales de
 
 droit public.
 
 3
+10
 6
 
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
 
 1
@@ -124,7 +132,7 @@ droit est celle qui dépose la première une demande de prestations complémenta
 
 a.
 
-les enfants avec lesquels existe un lien de filiation en vertu du code civil [B] ;
+les enfants avec lesquels existe un lien de filiation en vertu du code civil [A] ;
 
 b.
 
@@ -134,7 +142,7 @@ durablement ménage commun (ci-après : le concubin) ;
 c.
 
 les enfants recueillis donnant droit à des allocations familiales en application de l'article 4, alinéa 1,
-lettre c de la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam) [C] .
+lettre c de la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam) [B] .
 
 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
 
@@ -148,15 +156,15 @@ home ou dans un internat.
 
 5 Les personnes pouvant prétendre à des prestations en vertu de la loi du 7 mars 2006 sur l'aide aux
 
-requérants d'asile et à certaines catégories d'étrangers (LARA) [D] n'ont pas droit aux prestations
+requérants d'asile et à certaines catégories d'étrangers (LARA) [C] n'ont pas droit aux prestations
 complémentaires cantonales pour familles. Le Conseil d'Etat fixe les conditions d'octroi des
 prestations complémentaires cantonales pour familles aux personnes au bénéfice d'une admission
 provisoire qui ne peuvent pas prétendre aux prestations de la LARA en raison de leur autonomie
 financière.
-[B] Code civil suisse du 10 décembre 1907, RS 210
-[C] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[A] Code civil suisse du 10 décembre 1907, RS 210
+[B] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 
-[D] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
+[C] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
 
 142.21)
 
@@ -167,7 +175,7 @@ Exclusion du cumul 8
 1 Le cumul des prestations complémentaires cantonales pour familles et de la prestation financière du
 
 revenu d'insertion vaudois (RI) au sens des articles 31 et suivants de la loi du 2 décembre 2003 sur
-l'action sociale vaudoise (LASV) [E] est exclu.
+l'action sociale vaudoise (LASV) [D] est exclu.
 
 2 Les prestations complémentaires cantonales pour familles ne sont versées que dans la mesure où le
 
@@ -179,7 +187,7 @@ prestations complémentaires à l'AVS et à l'AI (LPC) exclut le droit à des pr
 cantonales pour familles. Est réservé le droit au remboursement des frais de garde pour enfants au
 sens de l'article 14, lorsque ces frais ne peuvent être reconnus comme dépenses au sens de l'article 10,
 alinéa 3, lettre f LPC.
-[E] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[D] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 5
 
@@ -264,9 +272,9 @@ du remboursement des frais de maladie et d'invalidité.
 2 La prestation complémentaire annuelle, versée mensuellement, est une prestation en espèces au
 
 sens de l'article 15 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances
-sociales (LPGA) [F] . Le remboursement des frais de garde et des frais de maladie est une prestation en
+sociales (LPGA) [E] . Le remboursement des frais de garde et des frais de maladie est une prestation en
 nature, au sens de l'article 14 LPGA .
-[F] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[E] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
 
 Sous-section II
 Art. 9
@@ -324,7 +332,7 @@ Dépenses reconnues 8
 a.
 
 les montants annuels destinés à la couverture des besoins vitaux calculés sur la base des montants
-forfaitaires fixés à l'article 10, alinéa 1, lettre a, chiffres 1 et 2 LPC [G] et adaptés selon l'échelle
+forfaitaires fixés à l'article 10, alinéa 1, lettre a, chiffres 1 et 2 LPC [F] et adaptés selon l'échelle
 d'équivalence du barème du revenu d'insertion vaudois. Le Conseil d'Etat peut réduire ces montants
 de 15 % au plus ;
 
@@ -338,7 +346,7 @@ c.
 les dépenses reconnues au sens de l'article 10, alinéa 3 LPC, à l'exclusion du montant pour
 l'assurance obligatoire des soins au sens de l'article 10, alinéa 3, lettre d et des frais de garde au
 sens de l'article 10, alinéa 3, lettre f, LPC.
-[G] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[F] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Art. 11
 
@@ -396,7 +404,7 @@ les indemnités journalières d'assurance ;
 h.
 
 les prestations versées au sens de la loi fédérale du 25 septembre 1952 sur les allocations pour
-perte de gain en cas de service et de maternité [H] ;
+perte de gain en cas de service et de maternité [G] ;
 
 i.
 
@@ -424,7 +432,7 @@ l'activité lucrative.
 3 Le Conseil d'Etat peut prévoir des dérogations à l'alinéa 1, lettre a, pour les jeunes en formation au
 
 sens de l'article 25, alinéa 5 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et
-survivants (LAVS) [I] .
+survivants (LAVS) [H] .
 
 4 Le Conseil d'Etat peut prévoir des dérogations à l'alinéa 2 afin de tenir compte des cas dans lesquels
 
@@ -433,10 +441,10 @@ période donnée, pour des raisons de santé ou d'autres motifs indépendants de
 
 6
 
-[H] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
+[G] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
 
 maternité (RS 834.1)
-[I] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[H] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 12
 
@@ -454,12 +462,12 @@ Art. 13
 
 Adaptation des prestations
 
-1 Lors d'une adaptation des prestations complémentaires à l'AVS et à l'AI en vertu de l'article 19 LPC [G] ,
+1 Lors d'une adaptation des prestations complémentaires à l'AVS et à l'AI en vertu de l'article 19 LPC [F] ,
 
 le Conseil d'Etat peut adapter de manière analogue les montants prévus aux articles 10 et 11 de la
 présente loi.
 
-[G] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[F] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Sous-section III
 Art. 14
@@ -477,13 +485,13 @@ l'article 3, alinéa 1, lettre b, y compris les frais de devoirs surveillés.
 
 l'incapacité de gain. Le Conseil d'Etat fixe le montant maximum annuel remboursé pour chaque enfant.
 3 Le Conseil d'Etat précise les modalités d'octroi du remboursement.
-4 L'article 20 LPGA [F] est applicable par analogie.
+4 L'article 20 LPGA [E] est applicable par analogie.
 5 En outre, en dérogation à l'article 3, alinéa 1, lettre c, lorsque les dépenses reconnues au sens de
 
 l'article 10 sont égales ou inférieures aux revenus déterminants au sens de l'article 11, la part des frais
 de garde dépassant l'excédent de revenu de la famille peut être remboursée, si les autres conditions
 d'octroi des prestations complémentaires cantonales pour familles sont remplies.
-[F] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[E] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
 
 5
 
@@ -497,7 +505,7 @@ Remboursement des frais de maladie et d'invalidité 1
 
 1 Les bénéficiaires d'une prestation complémentaire annuelle pour familles ont droit au remboursement
 
-des frais de maladie et d'invalidité au sens des articles 14 et 15 LPC [G] en ce qu'ils concernent l'ayant
+des frais de maladie et d'invalidité au sens des articles 14 et 15 LPC [F] en ce qu'ils concernent l'ayant
 droit et tous les membres de la famille au sens de l'article 7 de la loi.
 2 Le Conseil d'Etat précise les modalités d'octroi du remboursement et fixe des limites au
 
@@ -508,7 +516,7 @@ remboursement.
 l'article 10 sont égales ou inférieures aux revenus déterminants au sens de l'article 11, la part des frais
 de maladie et d'invalidité dépassant l'excédent de revenu de la famille peut être remboursée , si les
 autres conditions d'octroi des prestations complémentaires cantonales pour familles sont remplies.
-[G] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[F] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Section III
 Art. 16
@@ -519,7 +527,7 @@ Ayants droit 4, 9
 1 Ont droit aux prestations cantonales de la rente-pont jusqu'à l'âge d'ouverture ordinaire du droit à la
 
 rente de vieillesse prévu par la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants
-(LAVS)[I] , sous réserve de l'alinéa 2, les personnes qui remplissent les conditions cumulatives
+(LAVS)[H] , sous réserve de l'alinéa 2, les personnes qui remplissent les conditions cumulatives
 suivantes :
 a.
 
@@ -548,7 +556,7 @@ d.
 e.
 
 leurs dépenses reconnues et revenus déterminants, y compris les normes de fortunes, sont
-inférieurs aux limites imposées par la LPC[G] pour ouvrir le droit à des prestations complémentaires à
+inférieurs aux limites imposées par la LPC[F] pour ouvrir le droit à des prestations complémentaires à
 l'AVS et à l'AI ;
 
 f.
@@ -568,13 +576,13 @@ Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
 2 Le droit aux prestations cantonales de la rente-pont n'est pas ouvert aux personnes qui atteignent
 
 l'âge de la retraite anticipée au sens de la LAVS, et dont la situation financière est telle que l'autorité
-peut anticiper qu'elles pourront prétendre à des prestations complémentaires au sens de la LPC[G] si
+peut anticiper qu'elles pourront prétendre à des prestations complémentaires au sens de la LPC[F] si
 elles exercent leur droit à une rente de vieillesse à l'âge ordinaire prévu par la LAVS.
 3 Le Conseil d'Etat précise les modalités de la coordination des prestations cantonales de la rente-pont,
 
 de la rente anticipée au sens de la LAVS et des prestations transitoires fédérales pour chômeurs âgés.
-[G] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
-[I] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[F] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[H] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 17
 
@@ -591,12 +599,12 @@ Prestations 4
 
 1 Les prestations cantonales de la rente-pont sont calculées conformément aux critères de la
 
-prestation complémentaire annuelle au sens de la LPC[G] . Le Conseil d'Etat précise les composantes du
+prestation complémentaire annuelle au sens de la LPC[F] . Le Conseil d'Etat précise les composantes du
 calcul de la rente-pont.
 2…
 3 Le Conseil d'Etat fixe les modalités d'octroi par règlement.
 
-[G] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[F] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Art. 19
 
@@ -745,12 +753,12 @@ Art. 22
 
 Obligation de renseigner
 
-1 Les dispositions de la LPGA [F] et celles de la LAVS [I] s'appliquent par analogie à l'obligation de
+1 Les dispositions de la LPGA [E] et celles de la LAVS [H] s'appliquent par analogie à l'obligation de
 
 renseigner des bénéficiaires des prestations prévues par la présente loi et à la communication des
 données entre autorités compétentes.
-[F] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[I] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[E] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[H] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 22a
 
@@ -833,8 +841,8 @@ b.
 
 des cotisations à charge des employeurs assujettis à la loi du 23 septembre 2008 d'application de la
 loi fédérale sur les allocations familiales et sur les prestations cantonales en faveur de la famille
-(LVLAFam) [J] , y compris les employeurs agricoles assujettis au titre de l'article 4 de cette loi, qui
-sont tenus de payer des cotisations au sens de l'article 12 LAVS [I] ;
+(LVLAFam) [I] , y compris les employeurs agricoles assujettis au titre de l'article 4 de cette loi, qui
+sont tenus de payer des cotisations au sens de l'article 12 LAVS [H] ;
 
 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
@@ -849,7 +857,7 @@ payer des cotisations au sens de l'article 6 LAVS ;
 d.
 
 des cotisations à charge des indépendants assujettis à la loi fédérale sur les allocations familiales
-dans l'agriculture [K] ou à la LAFam[C], pour leur revenu provenant d'une activité agricole et nonagricole ;
+dans l'agriculture [J] ou à la LAFam[B], pour leur revenu provenant d'une activité agricole et nonagricole ;
 
 e.
 
@@ -865,12 +873,12 @@ Familles octroyées aux personnes qui exercent une activité lucrative.
 
 exercent une activité lucrative, qui disposent d'un revenu de substitution ou qui n'ont pas d'activité
 lucrative.
-[C] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-[I] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[J] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+[B] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[H] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[I] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
 
 prestations cantonales en faveur de la famille ( BLV 836.01)
-[K] Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
+[J] Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
 
 Art. 24
 
@@ -904,7 +912,7 @@ b.
 
 ...
 
-2 Les cotisations sont perçues par les caisses d'allocations familiales visées par l'article 14 LAFam [C] et
+2 Les cotisations sont perçues par les caisses d'allocations familiales visées par l'article 14 LAFam [B] et
 
 actives dans le Canton de Vaud.
 
@@ -925,7 +933,7 @@ contrôle de l'activité des caisses d'allocations familiales visées par l'arti
 la LAFam.
 5 Le Conseil d'Etat adopte les dispositions d'exécution nécessaires.
 
-[C] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[B] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 
 Art. 26
 
@@ -934,8 +942,8 @@ Répartition des dépenses et des revenus
 1 La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la
 
 présente loi s'effectue selon les principes établis dans la loi du 24 novembre 2003 sur l'organisation et
-le financement de la politique sociale [L] .
-[L] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+le financement de la politique sociale [K] .
+[K] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Art. 27
 
@@ -945,7 +953,7 @@ Evaluation
 2 La Commission est composée de représentants d'associations d'employeurs et d'employés, ainsi que
 
 des collectivités publiques concernées. Elle est présidée par le chef du département en charge de
-l'action sociale[A].
+l'action sociale[L].
 
 3 Le Conseil d'Etat désigne les membres pour la durée d'une législature. Leur mandat est renouvelable.
 4 La Commission :
@@ -970,7 +978,7 @@ loi, puis au moins tous les cinq ans.
 5 Le Conseil d'Etat présente au Grand Conseil les résultats de l'évaluation.
 6 Il règle les modalités d'organisation et de fonctionnement de la Commission.
 
-[A] Voir l'organigramme de l'Etat de Vaud
+[L] Voir l'organigramme de l'Etat de Vaud
 
 Sous-section Ibis Comité pour l'octroi de prestations ponctuelles 6
 Art. 27a
