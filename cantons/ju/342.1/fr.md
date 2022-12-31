@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "342.1"
 title: "Loi sur les établissements de détention"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51128/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9682"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 342.1
 
 Loi
-sur les établissements de détention
+sur les établissements de détention (LED)14)
 du 2 octobre 2013
 
 Le Parlement de la République et Canton du Jura,
@@ -251,24 +251,45 @@ Registre
 
 Art. 18 1 L'agent de détention tient un registre des détenus qui peut être
 informatisé et sur lequel il consigne les indications suivantes :
-a) l'identité de la personne incarcérée;
-b) le motif de sa détention;
-c) l'autorité d'écrou;
-d) la date et l'heure d'admission;
-e) l’inventaire des effets personnels selon l’article 22;
-f) toute blessure visible et toute plainte relative à un mauvais traitement
+a)15)
+b)
+c)
+d)
+e)
+f)
+g)
+
+h)
+
+l'identité de la personne incarcérée, y compris sa photographie;
+le motif de sa détention;
+l'autorité d'écrou;
+la date et l'heure d'admission;
+l’inventaire des effets personnels selon l’article 22;
+toute blessure visible et toute plainte relative à un mauvais traitement
 antérieur;
-g) sous réserve des impératifs liés au secret médical, toute information sur
-l’état de santé du détenu significative pour le bien-être physique et mental
-de ce détenu et des autres;
-h) si une visite médicale d’entrée a lieu.
+sous réserve des impératifs liés au secret médical, toute information
+sur l’état de santé du détenu significative pour le bien-être physique et
+mental de ce détenu et des autres;
+si une visite médicale d’entrée a lieu.
+
 2 Le détenu peut consulter l'extrait le concernant.
 3 L'autorité d’écrou peut consulter l'extrait du registre des détenus dont elle a
 
 la responsabilité.
+4 Dans l'accomplissement de ses tâches, la Police cantonale peut consulter, y
+
+compris en ligne, l'extrait du registre des détenus relatif à l'identité des
+personnes incarcérées (noms et prénoms, dates de naissance et
+photographies).16)
 Information
 
 Art. 19 1 L’agent de détention accueille le détenu.
+
+5
+
+342.1
+
 2 Lors de l’admission et ensuite aussi souvent que nécessaire, il
 
 l’informe,
@@ -277,11 +298,6 @@ dans une langue qu’il comprend, notamment :
 a) de son régime de détention;
 b) de ses droits et obligations;
 c) des règles relatives à la discipline.
-
-5
-
-342.1
-
 Fouille
 
 Art. 20 1 Lors de l'admission du détenu, l'agent de détention opère une fouille
@@ -321,6 +337,11 @@ de correspondance, etc.) sont autorisés sous réserve des alinéas suivants.13)
 
 Les médicaments, les documents d'identité, le permis de conduire, les
 téléphones portables et l'argent sont retirés.
+
+6
+
+342.1
+
 5 Des objets peuvent être retirés pour des motifs liés au but de la détention, à
 
 la sécurité, au calme et à l'ordre, ainsi que pour des raisons de santé et
@@ -328,10 +349,6 @@ d'hygiène.
 6 Les effets retirés sont conservés de manière appropriée et restitués, contre
 
 quittance, lors de la remise en liberté.
-
-6
-
-342.1
 7 Toutefois, l'agent de détention confisque, puis fait réaliser au profit de l'Etat
 
 ou détruire, les objets interdits, dangereux, contraires aux normes d’hygiène
@@ -366,6 +383,11 @@ fondamentaux.
 
 Il peut faire des propositions concernant le fonctionnement des
 établissements.
+
+7
+
+342.1
+
 Logement
 
 Art. 26 1 Le détenu dispose d'une cellule individuelle dans la mesure des
@@ -375,11 +397,6 @@ possibilités.
 est personnellement responsable de ses effets personnels, des objets
 mobiliers et immobiliers à sa disposition, ainsi que du rangement et de la
 propreté de sa cellule.
-
-7
-
-342.1
-
 3 Le détenu a le droit d'aménager sa cellule. Toutefois, le but de la détention,
 
 la sécurité, le calme, l'ordre ainsi que la santé et l'hygiène doivent être
@@ -424,15 +441,14 @@ Vêtements
 
 Art. 31 1 Le détenu porte ses vêtements personnels et doit être habillé
 décemment.
+8
+
+342.1
 2 Il peut faire venir à ses frais des vêtements de rechange.
 
 S’il ne peut disposer de vêtements décents, l’agent de détention les lui
 fournit.
 3
-
-8
-
-342.1
 
 Travail et
 rémunération
@@ -475,16 +491,16 @@ Principes
 Art. 37 1 L'agent de détention veille à la bonne santé physique et psychique
 du détenu.
 2 Celui-ci a droit aux examens et aux traitements thérapeutiques prescrits.
+
+9
+
+342.1
 3 Le libre choix du médecin ou d'autres thérapeutes est exclu. Toutefois si le
 
 rapport de confiance est rompu entre le médecin de la prison et le détenu ou
 si le recours à un spécialiste est judicieux, l’agent de détention fait appel à un
 autre médecin. Le directeur et l'autorité d'écrou sont consultés. En cas
 d'urgence, ils ne sont pas consultés et sont avertis par la suite.
-9
-
-342.1
-
 Examen médical
 
 Art. 38 1 Le Département désigne un médecin de la prison qui effectue des
@@ -508,9 +524,9 @@ Contrainte
 
 Art. 39 1 D'entente avec le médecin, l'agent de détention peut rendre
 obligatoire l'examen médical du détenu dont l'état de santé est déficient.
-2 Le
+2 Le médecin
 
-médecin est compétent pour ordonner les mesures de contrainte aux
+est compétent pour ordonner les mesures de contrainte aux
 conditions des articles 383 et suivants du Code civil suisse4), 28a de la loi
 sanitaire5), 69 et 71a de la loi sur les mesures et le placement à des fins
 d'assistance6).
@@ -524,17 +540,17 @@ boire.
 3 Malgré le refus du détenu, l’agent de détention lui offre les repas au sens de
 
 l’article 29 et un accès permanent à la boisson.
+
+10
+
+342.1
+
 4 Le Département peut ordonner une alimentation forcée sur préavis et sous
 
 la conduite d'un médecin, pour autant que la personne concernée soit en
 danger de mort ou coure un danger grave. Il prend préalablement l'avis de
 l'autorité d'écrou. La mesure doit se conformer au principe de la
 proportionnalité.
-
-10
-
-342.1
-
 Si le détenu atteste par écrit dans un document signé qu’il refuse une
 alimentation forcée, et ce également en cas de perte ultérieure de sa capacité
 de discernement, ce vœu est respecté s’il est possible d'admettre que le
@@ -577,16 +593,16 @@ dispositions sanctionnant la violation de l’obligation de garder le secret
 b) de ne pas communiquer des renseignements ou des documents au
 détenu ou remis par celui-ci dans la mesure où l'autorité d'écrou ne l'y a
 pas autorisé;
+
+11
+
+342.1
 c) de faire preuve de discrétion tant à l’intérieur qu’à l’extérieur de la prison.
 Assistance
 spirituelle
 
 Art. 44 1 Le détenu peut recevoir la visite d'un représentant qualifié de sa
 religion.
-
-11
-
-342.1
 2 Celui-ci visite le détenu individuellement et hors de la présence d'un agent
 
 de détention.
@@ -627,6 +643,11 @@ fournit le matériel de correspondance et assume les frais de port.
 
 liés à l'ordre, à la sécurité et au but de la détention ainsi qu'aux conditions de
 la présente loi.
+
+12
+
+342.1
+
 4 Les relations du détenu avec les autorités de surveillance et les autorités
 
 pénales, en particulier avec le Service juridique et l'autorité d'écrou, ne
@@ -634,10 +655,6 @@ peuvent être soumises à un contrôle.
 L’article 84, alinéa 3, du Code pénal suisse1) et les dispositions
 internationales en matière de relations consulaires sont réservés.
 5
-
-12
-
-342.1
 
 Correspondance
 
@@ -652,9 +669,9 @@ Sur décision du directeur, tout ou partie du courrier peut ne pas être
 transmis lorsqu'il est constitutif d'une infraction ou vise la commission d'une
 infraction, ainsi que pour des motifs liés à l'ordre, à la sécurité et au but de la
 détention.
-4 Le
+4
 
-détenu est informé si un courrier n'est pas transmis, totalement ou
+Le détenu est informé si un courrier n'est pas transmis, totalement ou
 partiellement, à son destinataire.
 5
 
@@ -682,6 +699,10 @@ interlocuteur sont préalablement informés de ces possibilités.
 5 Le Gouvernement fixe, par voie d'ordonnance, les conditions et modalités de
 
 l'écoute et de l'enregistrement.
+
+13
+
+342.1
 6 Les communications avec les avocats, les médecins et les représentants
 
 religieux qualifiés sont gratuites. Les communications avec les avocats ne
@@ -690,11 +711,6 @@ Bibliothèque et
 presse
 
 Art. 50 1 Le responsable gère une bibliothèque à disposition des détenus.
-
-13
-
-342.1
-
 2
 
 A ses frais, le détenu peut s'abonner à des journaux et revues et
@@ -737,8 +753,10 @@ Art. 54 Les mesures d'identification du détenu suivantes sont admises :
 a) la copie d'une pièce d'identité;
 b) la prise de photographies du détenu;
 c) les mensurations et le relevé de caractéristiques physiques;
-d) la prise d'empreintes digitales.
+14
 
+342.1
+d) la prise d'empreintes digitales.
 Fouilles et
 contrôles
 1. Principe
@@ -746,10 +764,6 @@ contrôles
 Art. 55 1 Le détenu peut être fouillé en tout temps dans un local approprié
 (fouille corporelle superficielle), de même que ses effets personnels et sa
 cellule.
-
-14
-
-342.1
 2 Si elle implique de se déshabiller, la fouille s'opère en l'absence d'autres
 
 détenus.
@@ -792,15 +806,15 @@ détention.
 
 n’est utilisée que sur ordre du directeur lorsque le détenu représente un
 risque pour lui-même ou pour les tiers. Celui-ci en est informé.
-3 Une vidéosurveillance n’est pas autorisée dans d’autres lieux, notamment
-
-dans les cellules ordinaires et dans les sanitaires.
-4 La vidéosurveillance est rendue visible, avec référence au présent article.
 
 15
 
 342.1
 
+3 Une vidéosurveillance n’est pas autorisée dans d’autres lieux, notamment
+
+dans les cellules ordinaires et dans les sanitaires.
+4 La vidéosurveillance est rendue visible, avec référence au présent article.
 5 L’agent de détention s’assure du fonctionnement de la vidéosurveillance et
 
 des mesures organisationnelles et techniques propres à assurer l'intégrité, la
@@ -822,6 +836,32 @@ D’éventuelles contestations relatives à la vidéosurveillance peuvent être
 adressées au Service juridique, conformément à la législation relative à la
 protection des données.
 8
+
+Echange
+d'informations
+entre autorités
+
+Art. 57a16) 1 Les établissements de détention du Canton, le Service juridique,
+l’assistance de probation et la Police cantonale peuvent échanger
+mutuellement, ainsi qu’avec la police et les établissements de détention
+d’autres cantons et avec d’autres personnes ou organes intervenant dans le
+cadre de l’exécution des peines et mesures, des renseignements, y compris
+des données sensibles et des profils de la personnalité, dans le but d’assurer
+la sécurité publique ainsi que le placement et le suivi de détenus. Ils sont
+habilités à transmettre le dossier ou des éléments de celui-ci.
+2
+
+Les établissements de détention du Canton, le Service juridique et
+l’assistance de probation peuvent solliciter, en particulier dans le but d’assurer
+la sécurité publique ou d’instruire des dossiers, la collaboration d’autres
+autorités, institutions ou personnes impliquées dans le suivi de la personne
+concernée. Ils peuvent alors échanger avec elles les renseignements et
+documents mentionnés à l’alinéa premier. Ils peuvent également répondre à
+des demandes de collaboration d’autres cantons.
+
+16
+
+342.1
 
 Armes
 
@@ -849,10 +889,6 @@ d'intervention et agit sous sa responsabilité.
 3 L'autorité d'écrou responsable du détenu est tenue informée de l'intervention
 
 de la force publique si elle est ciblée spécifiquement contre ce détenu.
-16
-
-342.1
-
 SECTION 7 : Discipline
 Obligations du
 détenu
@@ -878,6 +914,10 @@ disciplinaires
 
 Art. 62 1 Le détenu est passible de sanctions disciplinaires en cas d’acte
 contraire à la présente loi, au plan d’exécution ou à la discipline.
+
+17
+
+342.1
 2 Constituent notamment une infraction disciplinaire :
 
 a) l’évasion;
@@ -905,10 +945,6 @@ Art. 63 1 Les sanctions disciplinaires sont les suivantes :
 a) l’avertissement;
 b) la privation de la possibilité de faire des achats;
 c) le retrait d’allégements accordés;
-
-17
-
-342.1
 d)
 la privation de la télévision, de l’ordinateur ou d’autres médias;
 e)
@@ -932,6 +968,11 @@ avec un délai d'épreuve de six mois au maximum.
 5 Le sursis à l'exécution est révoqué lorsque la personne détenue s'est rendue
 
 coupable d'une nouvelle infraction disciplinaire durant le délai d'épreuve.
+
+18
+
+342.1
+
 3. Compétence
 et procédure
 
@@ -961,10 +1002,6 @@ civile
 Art. 66 1 En cas de détérioration fautive des biens de l'Etat, le détenu est
 tenu à indemnisation. Au surplus, sa responsabilité civile au sens des articles
 41 et suivants du Code des obligations7) est réservée.
-
-18
-
-342.1
 2 La compensation avec sa rémunération ou son compte est possible.
 3 Les sanctions disciplinaires et pénales sont réservées.
 
@@ -986,6 +1023,9 @@ compétente pour :
 a) ordonner que des effets ne soient pas mis à disposition du détenu (art.
 23);
 b) restreindre le droit à la vie communautaire (art. 27);
+19
+
+342.1
 c) contrôler, limiter ou interdire les contacts au sens des articles 43 et 47;
 d) restreindre le droit au courrier aux conditions de l'article 48, alinéa 3 ainsi
 que le droit au téléphone aux conditions de l'article 49;
@@ -1015,9 +1055,6 @@ Médias
 Art. 71 Pour des motifs liés au but de la détention, l'autorité d'écrou peut
 restreindre le droit du détenu à la télévision, à l’ordinateur et aux autres
 médias (art. 51).
-19
-
-342.1
 
 Visites
 
@@ -1031,14 +1068,18 @@ L'autorité d'écrou peut ordonner la présence d'un interprète pendant les
 visites.
 CHAPITRE V :
 
-Dispositions particulières applicables à la détention à
-l'Orangerie
-
 Champ
 d'application
 
+Dispositions particulières applicables à la détention à
+l'Orangerie
+
 Art. 7313) Les dispositions particulières du présent chapitre s'appliquent au
 détenu en semi-détention et en travail externe.
+
+20
+
+342.1
 
 Semi-détention
 et travail externe
@@ -1059,9 +1100,9 @@ personnels
 Art. 78 1 En dérogation à l'article 22, l'agent de détention décide de
 l'établissement d'un inventaire des objets et des valeurs du détenu. Cas
 échéant, les articles 22 à 24 s'appliquent.
-2 En
+2
 
-dérogation à l'article 23, alinéa 4, les médicaments, les documents
+En dérogation à l'article 23, alinéa 4, les médicaments, les documents
 d'identité, le permis de conduire, les téléphones portables et l'argent peuvent
 être conservés par le détenu, moyennant l'autorisation de l'agent de
 détention.
@@ -1071,10 +1112,6 @@ détenu
 Art. 79 1 En dérogation à l'article 24, un compte n'est pas tenu pour le détenu
 en semi-détention. Une décision contraire de l'autorité d'écrou est réservée.13)
 2 L'article 24 s'applique au détenu en travail externe.
-
-20
-
-342.1
 
 Repas et
 nourriture
@@ -1096,6 +1133,10 @@ Plainte
 Art. 82 1 Tout détenu s’estimant lésé a la faculté d’adresser au directeur une
 plainte écrite, motivée, datée et signée, dans un délai de dix jours dès la
 commission de l’acte.
+
+21
+
+342.1
 2 Le dépôt d'une plainte ne donne pas droit à une décision.
 3 Cependant, le détenu est informé de la suite donnée à sa démarche.
 
@@ -1123,11 +1164,6 @@ jours.
 
 Pour le surplus, la procédure est régie par le Code de procédure
 administrative8).
-
-21
-
-342.1
-
 CHAPITRE VII : Dispositions d’exécution, finales et transitoire
 Dispositions
 d’exécution
@@ -1152,6 +1188,10 @@ droit en vigueur
 Art. 87 Le titre de la section III et les articles 42 à 44 de la loi d'introduction
 du Code de procédure pénale suisse (LiCPP)9) sont abrogés.
 
+22
+
+342.1
+
 Référendum
 facultatif
 
@@ -1169,25 +1209,14 @@ Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
 1)
-2)
-3)
-4)
-5)
 
 RS 311.0
 RS 312.0
-RS 322.1
-RS 210
-RSJU 810.01
-
-22
-
-342.1
-
-6)
-
-RSJU 213.32
-RS 220
+3) RS 322.1
+4) RS 210
+5) RSJU 810.01
+6) RSJU 213.32
+7) RS 220
 8) RSJU 175.1
 9) RSJU 321.1
 10) 1er mai 2014
@@ -1197,7 +1226,12 @@ RS 220
 2018
 13) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2017, en vigueur depuis le
 1er janvier 2018
-7)
+14) Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+1er janvier 2023
+15) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier
+2023
+16) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
+2)
 
 23
 
