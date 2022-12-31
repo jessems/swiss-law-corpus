@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.111"
 title: "Gebührenordnung für die Schifffahrt"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/81605/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16553"
 format: "pdf-layout"
 ---
@@ -23,17 +23,19 @@ beschliesst:
 
 Für die Tätigkeiten des Verkehrsamts werden folgende Gebühren erhoben:
 
-| a) Gebühren für die Schiffsprüfung |  | Fr. |
-|---|---|---|
+| a) Gebühren für die Schiffsprüfung | Fr. |
+|---|---|
+
 | Schiffe ohne Maschinenantrieb (Ruderboote und dergleichen) |  | 40.-- |
+|---|---|---|
 | Segelschiffe bis 6 m Länge |  | 40.-- |
 | bis 7 m Länge |  | 65.-- |
 | bis 8 m Länge |  | 80.-- |
 | bis 9 m Länge |  | 110.-- |
 | bis 10 m Länge |  | 130.-- |
 | über 10 m Länge |  | 140.-- |
-| Zuschlag für Segelschiffe mit Aussenbordmotor |  | 15.- |
-| für Segelschiffe mit Innenbordmotor |  | 30.- |
+| Zuschlag für Segelschiffe mit Aussenbordmotor |  | 15.-- |
+| für Segelschiffe mit Innenbordmotor |  | 30.-- |
 |  | Aussenbord Fr. | Innenbord Fr. |
 | Motorschiffe bis 4 m Länge | 50.-- | 80.-- |
 | bis 6 m Länge | 65.-- | 95.-- |
@@ -48,22 +50,34 @@ Für die Tätigkeiten des Verkehrsamts werden folgende Gebühren erhoben:
 | schwimmende Geräte |  | 80.-- |
 | Nachkontrolle beanstandeter Schiffe |  | 60.-- |
 | Abnahme zusätzlicher Motoren |  | 20.-- |
-| Zuschlag für die erstmalige Zulassung nicht typengeprüfter Schiffe ohne oder mit Maschinenantrieb |  | 50.-- |
-| Zuschlag für die Durchführung einer Geräuschmessung |  | 100.-- |
-| b) Gebühren für Schiffsführerprüfungen |  | Fr. |
-| Theorieprüfung |  | 40.-- |
-| praktische Prüfung Kategorie A, D |  | 120.-- |
-| Kategorie B, C, E |  | 360.-- |
-| c) Ausstellgebühren |  | Fr. |
-| Ausfertigung von Ausweisen |  | 50.-- |
-| Ausstellung von Ausweisen infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von |  | 30.-- |
-| Auflagen oder technischen Daten, Ablauf der Gültigkeitsdauer Erteilung von Wasserungsbewilligungen |  | 40.-- |
-| Erteilung von Ausnahmebewilligungen für Schiffführerprüfungen in einem anderen Kanton |  | 30.-- |
-| Ausfertigung von Bescheinigungen über Schiffsführerprüfungen ausserkantonaler Bewerber |  | 30.-- |
-| Verfügungen (Schiffsausweis- und/oder Schilderentzug) |  | 120.-- |
-| Erteilung Einzugsauftrag von Ausweis und/oder Schildern an die Polizei |  | 120.-- |
-| Administrativmassnahmen (Entzüge, Verweigerungen, Aberkennungen, Fahrverbote, Verwarnungen, Aufhebungen usw.) |  | 50.-- bis 750.-- |
-| besondere Bewilligungen |  | 15.-- bis 300.-- |
+
+| Zuschlag für die erstmalige Zulassung nicht typengeprüfter Schiffe ohne oder mit Maschinenantrieb | 50.-- |
+|---|---|
+| Zuschlag für die Durchführung einer Geräuschmessung | 100.-- |
+| b) Gebühren für Schiffsführerprüfungen | Fr. |
+| Theorieprüfung | 30.-- |
+| praktische Prüfung Kategorie A, D | 120.-- |
+| Kategorie B, C, E | 360.-- |
+| c) Ausstellgebühren | Fr. |
+| Ausfertigung von Ausweisen | 50.-- |
+
+Ausstellung von Ausweisen infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von Auflagen oder technischen Daten, Ablauf der Gültigkeits-
+
+| dauer | 30.-- |
+|---|---|
+| Erteilung von Wasserungsbewilligungen | 40.-- |
+| Erteilung von Ausnahmebewilligungen für Schiffführerprüfungen in einem anderen Kanton | 30.-- |
+| Ausfertigung von Bescheinigungen über Schiffsführerprüfungen ausserkantonaler Bewerber | 30.-- |
+| Verfügungen (Schiffsausweis- und/oder Schilderentzug) | 120.-- |
+
+| Erteilung Einzugsauftrag von Ausweis und/oder Schildern an die Polizei | 120.-- |
+|---|---|
+
+Administrativmassnahmen (Entzüge, Verweigerungen, Aberkennungen, Fahrverbote, Verwarnungen, Aufhebungen
+
+| usw.) | 50.-- bis 750.-- |
+|---|---|
+| besondere Bewilligungen | 15.-- bis 300.-- |
 
 ###### § 2[^4] Besondere Untersuchungen
 
@@ -98,13 +112,13 @@ Schiffshalter und Prüfungskandidaten haben die volle Prüfungsgebühr zu entric
 
 <sup>2</sup> Die Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20-192), vom 16. Dezember 2003 (GS 20-474), vom 19. Dezember 2006 (GS 21-110), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 23. Juni 2015 (GS 24-37) und vom 4. Dezember 2018 (GS 25-39).
+[^1]: GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20-192), vom 16. Dezember 2003 (GS 20-474), vom 19. Dezember 2006 (GS 21-110), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 23. Juni 2015 (GS 24-37), vom 4. Dezember 2018 (GS 25-39) und vom 20. Dezember 2022 (GS 26-97).
 [^2]: SRSZ 784.210.
-[^3]: Bst. a und b in der Fassung vom 17. Dezember 2013; Bst. c in der Fassung vom 23. Juni 2015, Bst. c Al. 3 und 6 in der Fassung vom 4. Dezember 2018.
+[^3]: Bst. a und b in der Fassung vom 19. Dezember 2006; Bst. c in der Fassung vom 23. Juni 2015, Bst. c Al. 3 und 6 in der Fassung vom 4. Dezember 2018; Bst. b Al. 1 in der Fassung vom 20. Dezember 2022.
 [^4]: Fassung vom 19. Dezember 2006.
 [^5]: Fassung vom 17. Dezember 2013.
 [^6]: SRSZ 784.210.
 [^7]: Einleitungssatz, Bst. b in der Fassung vom 23. Juni 2015, Bst. a in der Fassung vom 4. Dezember 2018.
 [^8]: Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 in der Fassung vom 23. Juni 2015.
-[^9]: 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 am 1. Januar 1995 (Abl 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember 2003 am 1. Januar 2004, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1433) und vom 4. Dezember 2018 am 1. Januar 2019 (Abl 2018 2772) in Kraft getreten.
+[^9]: 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 am 1. Januar 1995 (Abl 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember 2003 am 1. Januar 2004, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1433), vom 4. Dezember 2018 am 1. Januar 2019 (Abl 2018 2772) und vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3081) in Kraft getreten.
 [^10]: GS 17-219.
