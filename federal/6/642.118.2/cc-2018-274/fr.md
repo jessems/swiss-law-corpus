@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordonnance du DFF du 11 avril 2018 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur l’imposition à la source dans le cadre<br>de l’imp
 
 (Ordonnance sur l’imposition à la source, OIS)
 
-du 11 avril 2018 (Etat le 1<sup>er</sup> janvier 2021)
+du 11 avril 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral des finances (DFF),
 
@@ -240,17 +240,17 @@ Annexe
 | 0,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 18 000 francs, puis à |
 |---|---|
 | 0,80 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 144,00 francs | pour des revenus bruts annuels de 36 000 francs, puis à |
-| 2,50 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 744,00 francs | pour des revenus bruts annuels de 60 000 francs, puis à |
-| 4,50 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 2 094,00 francs | pour des revenus bruts annuels de 90 000 francs, puis à |
-| 8,00 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 4 494,00 francs | pour des revenus bruts annuels de 120 000 francs, puis à |
-| 11,00 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 11 094,00 francs | pour des revenus bruts annuels de 180 000 francs, puis à |
+| 144,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 36 000 francs, puis à |
+| 2,40 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 720,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 60 000 francs, puis à |
+| 4,30 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 2 010,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 90 000 francs, puis à |
+| 7,60 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 4 290,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 120 000 francs, puis à |
+| 10,50 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 10 590,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 180 000 francs, puis à |
 | 13,00 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 94 164,00 francs | pour des revenus bruts annuels de 819 000 francs, puis à |
+| 90 150,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 792 000 francs, puis à |
 | 11,50 francs | pour chaque tranche de 100 francs supplémentaire. |
 
 - 3. a. Pour les personnes seules, l’impôt à la source perçu sur le montant brut des prestations en capital au sens de l’art. 19, al. 1, s’élève à:
@@ -258,7 +258,7 @@ Annexe
 | 0,00 % | pour les montants allant jusqu’à | 25 000 francs |
 |---|---|---|
 | 0,35 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
-| 0,65 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
+| 0,60 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
 | 1,30 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
 | 1,70 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
 | 2,00 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
@@ -271,9 +271,9 @@ Annexe
 |---|---|---|
 | 0,20 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
 | 0,50 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
-| 0,90 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
-| 1,25 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
-| 2,00 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
+| 0,85 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
+| 1,20 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
+| 1,90 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
 | 2,60 % | pour les montants supérieurs à 150 000 et allant jusqu’à | 900 000 francs |
 | 2,30 % | pour les montants supérieurs à | 900 000 francs |
 
