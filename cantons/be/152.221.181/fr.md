@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215431/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253687/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'instruction publique et
 de la culture * (Ordonnance d'organisation INC, OO INC)
-du 27.11.2002 (état au 01.05.2022)
+du 27.11.2002 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre
-b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
+vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre b
+de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
 sur proposition de la Direction de l'instruction publique, *
 arrête:
 
@@ -37,8 +37,7 @@ germanophone du canton sont prises en considération dans l'organisation et
 l'accomplissement des tâches.
 
 2 Structure
-Art. 2
-Secrétariat général et offices
+Art. 2 Secrétariat général et offices
 1
 La Direction de l'instruction publique et de la culture comprend le Secrétariat
 général (SG INC) et les offices suivants figurant à l'annexe 1: *
@@ -73,16 +72,14 @@ en sections et en autres unités administratives. *
 
 Les règlements du Secrétariat général et des offices régissent l'organisation
 interne.
-Art. 3
-Ecoles et institutions de formation
+Art. 3 Ecoles et institutions de formation
 1
 Les écoles et les institutions de formation cantonales sont des unités administratives partiellement autonomes.
 2
 
 Leur organisation, leurs tâches et leurs compétences sont déterminées par la
 législation.
-Art. 4
-Conférences et commissions
+Art. 4 Conférences et commissions
 1
 Les conférences et les commissions instituées en vertu de la législation relative à la formation et à la culture sont attribuées à la Direction de l'instruction
 publique et de la culture. *
@@ -90,26 +87,24 @@ publique et de la culture. *
 
 Le Conseil-exécutif ou la Direction de l'instruction publique et de la culture
 peuvent instituer d'autres organes consultatifs. *
-Art. 5
-Conférence de coordination francophone
+Art. 5 Conférence de coordination francophone
 1
 La Conférence de coordination francophone est l’organe consultatif pour
 toutes les affaires qui concernent principalement la partie francophone du canton. Elle est l’unité administrative francophone au sens de l’article 48, alinéa 1,
 lettre b de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois
 et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne
-(loi sur le statut particulier, LStP)1). *
+(loi sur le statut particulier, LStP)2). *
 2
 
 Elle se compose de représentants et de représentantes du Secrétariat général et des offices.
 
 3 Conduite
-Art. 6
-Directeur ou directrice
+Art. 6 Directeur ou directrice
 1
 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
 pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation. *
 
-1)
+2)
 
 RSB 102.1
 
@@ -144,8 +139,7 @@ Il ou elle approuve les règlements du Secrétariat général et des offices. *
 Le secrétaire général ou la secrétaire générale et les chefs et cheffes d’office
 sont subordonnés au directeur ou à la directrice, qui édicte le descriptif de leur
 poste. *
-Art. 7
-Secrétaire général ou secrétaire générale, chefs et cheffes d'office
+Art. 7 Secrétaire général ou secrétaire générale, chefs et cheffes d'office
 1
 Le secrétaire général ou la secrétaire générale ainsi que les chefs et les
 cheffes d'office dirigent leur unité administrative et pourvoient à l'accomplissement des tâches relevant de leur domaine d'activité. Ils collaborent avec les
@@ -169,10 +163,8 @@ de section et des autres unités administratives. *
 
 4
 
-Art. 8
-
-Secrétaire général adjoint ou secrétaire générale adjointe de
-langue française
+Art. 8 Secrétaire général adjoint ou secrétaire générale adjointe de langue
+française
 1
 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue
 française est responsable de la coordination francophone et pourvoit à l'accomplissement des tâches dans ce domaine. Il ou elle collabore avec les unités administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci.
@@ -182,8 +174,7 @@ Le secrétaire général adjoint ou la secrétaire générale adjointe de langue
 française dirige la conférence de coordination francophone.
 
 4 Tâches des unités administratives
-Art. 9
-Secrétariat général (SG INC) *
+Art. 9 Secrétariat général (SG INC) *
 1
 Le Secrétariat général
 a * conseille et seconde le directeur ou la directrice dans l'exécution de ses
@@ -201,22 +192,25 @@ surveille la préparation des affaires parlementaires et pourvoit à leur exécu
 e
 assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat et les Directions et s'occupe de l'établissement des corapports en collaboration
 avec les offices;
-f * fournit, en collaboration avec les autres unités administratives compétentes pour l'ensemble du canton, un soutien dans les domaines de la
-communication, de l'égalité, des finances et du controlling, de la gestion
-des ressources humaines, de la planification et de la coordination des
-constructions, de la coordination intercantonale ainsi que dans les questions générales de planification et d'organisation de la Direction de l'instruction publique et de la culture;
-g * ...
-h
-assure le conseil juridique de la Direction et des offices qui ne disposent
-pas de leur propre service juridique;
+f * est responsable, en collaboration avec les autres unités administratives
+compétentes pour l'ensemble du canton,
+1. * du soutien dans les domaines de la communication, de l'égalité, de
+la gestion des ressources humaines, de la planification et de la coordination des constructions, de la coordination intercantonale ainsi
+que dans les questions générales de planification et d'organisation
+de la Direction de l'instruction publique et de la culture;
 
 5
 
 152.221.181
 
-i*
-
-instruit les procédures administratives et de recours à l’intention du
+2. * des finances et de la comptabilité de la Direction de l'instruction publique et de la culture, y compris du controlling de la Direction, de la
+planification, du compte rendu et de la clôture des comptes annuels,
+pour autant que certaines tâches ne soient pas déléguées à un office;
+g * ...
+h
+assure le conseil juridique de la Direction et des offices qui ne disposent
+pas de leur propre service juridique;
+i * instruit les procédures administratives et de recours à l’intention du
 Conseil-exécutif et de la Direction et représente ceux-ci dans les affaires
 relevant de la Direction de l’instruction publique et de la culture devant les
 autorités de justice;
@@ -240,8 +234,7 @@ u–w *
 Il administre les conventions de prestations conclues avec le Centre interrégional de perfectionnement de Tramelan et assure le controlling. Il administre
 la Caisse d'assurance du corps enseignant bernois ainsi que la participation du
 canton dans la société Schulverlag plus AG. *
-Art. 10
-Office de l’école obligatoire et du conseil (OECO) *
+Art. 10 Office de l’école obligatoire et du conseil (OECO) *
 1
 L’Office de l’école obligatoire et du conseil *
 a * est responsable de l'exécution des tâches attribuées à la Direction de
@@ -252,6 +245,11 @@ scolarité obligatoire;
 c
 est responsable de l'élaboration des plans d'études et veille à ce que
 l'éventail de moyens d'enseignement appropriés soit suffisant pour les jardins d'enfants et les établissements de la scolarité obligatoire;
+
+152.221.181
+
+6
+
 d * est responsable de l'exécution des tâches attribuées à la Direction de
 l'instruction publique et de la culture dans le domaine de l'encouragement
 des écoles de musique;
@@ -260,17 +258,10 @@ f–g * …
 2
 Il s'occupe des conventions de prestations conclues avec les institutions cantonales suivantes et pourvoit à leur gestion et à leur exploitation: *
 a * l'Ecole cantonale de langue française,
-
-152.221.181
-
-6
-
 b * le Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee.
 3
 Les inspections scolaires et les services psychologiques pour enfants sont organisés régionalement. *
-Art. 11
-
-Office des écoles moyennes et de la formation professionnelle
+Art. 11 Office des écoles moyennes et de la formation professionnelle
 (OMP) *
 1
 L'Office des écoles moyennes et de la formation professionnelle *
@@ -291,7 +282,13 @@ la Commission gymnase – haute école, de la Commission cantonale de
 maturité, de la Commission cantonale de maturité professionnelle et de la
 Commission cantonale d’examen pour les écoles de culture générale.
 e–f * …
+
+7
+
+152.221.181
+
 2
+
 Il administre les conventions de prestations et les contrats de prestations
 conclus avec les écoles et les institutions qui proposent une formation en école
 moyenne, des formations professionnelles initiales, des formations professionnelles supérieures, une préparation particulière aux hautes écoles ou des formations continues et assure le controlling. *
@@ -299,12 +296,13 @@ moyenne, des formations professionnelles initiales, des formations professionnel
 
 …*
 
-7
+4
 
-152.221.181
-
-Art. 12
-Office de l'enseignement supérieur (OENS)
+Il est responsable de la tenue des comptes dans son domaine d'activité et de
+certaines tâches relatives à la tenue des comptes dans le domaine d'activité de
+l'ensemble de la Direction de l’instruction publique et de la culture, qui lui sont
+attribuées par le Secrétariat général. *
+Art. 12 Office de l'enseignement supérieur (OENS)
 1
 L'Office de l'enseignement supérieur
 a * est responsable de l’exécution des tâches attribuées à la Direction de
@@ -321,8 +319,7 @@ d'obtenir un système d'enseignement supérieur intégré et internationalement 
 2
 Il administre les hautes écoles cantonales et intercantonales et assure le
 controlling. *
-Art. 13 *
-Office de la culture (OC)
+Art. 13 * Office de la culture (OC)
 1
 L'Office de la culture
 a * est responsable de l’exécution des tâches attribuées à la Direction de
@@ -335,23 +332,20 @@ assume les tâches qui lui sont assignées dans le domaine de la sauvegarde du p
 d
 constitue la documentation relative aux biens culturels à protéger en vertu
 des législations fédérale et cantonale.
-2
-Il administre les contrats de prestations conclus avec les institutions culturelles et assure le controlling.
-Art. 14 *
-
-…
-
-Art. 15
-Office des services centralisés (OSC INC) *
-1
-L'Office des services centralisés
-a * est responsable de l'exécution des tâches attribuées à la Direction de
-l'instruction publique et de la culture dans le domaine des subsides de formation;
 
 152.221.181
 
 8
 
+2
+
+Il administre les contrats de prestations conclus avec les institutions culturelles et assure le controlling.
+Art. 14 * …
+Art. 15 Office des services centralisés (OSC INC) *
+1
+L'Office des services centralisés
+a * est responsable de l'exécution des tâches attribuées à la Direction de
+l'instruction publique et de la culture dans le domaine des subsides de formation;
 b * est responsable du traitement des salaires versés au corps enseignant
 des communes ainsi qu'au corps enseignant et au personnel des écoles
 moyennes et des écoles et institutions de la formation professionnelle,
@@ -363,12 +357,10 @@ unité administrative;
 d
 est responsable de la répartition des charges pour les traitements du
 corps enseignant;
-e
-gère les finances et la comptabilité des offices et du Secrétariat général,
-pour autant que cette tâche ne soit pas déléguée à un autre office ou à
-une autre unité administrative;
-f
-coordonne la clôture des comptes annuelle de la Direction et veille à l'établissement correct de la comptabilité;
+e * est responsable de la tenue des comptes de la Direction de l'instruction
+publique et de la culture, pour autant que cette tâche ne soit pas déléguée
+à un autre office;
+f* …
 g * est responsable de l'infrastructure et de la logistique, pour autant que
 cette tâche ne soit pas déléguée à un autre office ou à une autre unité administrative;
 h * fournit des prestations informatiques aux écoles de la scolarité obligatoire.
@@ -385,7 +377,13 @@ le secrétaire général ou la secrétaire générale,
 deux secrétaires généraux adjoints ou secrétaires générales adjointes,
 un secrétaire général adjoint francophone ou une secrétaire générale adjointe francophone,
 d * cinq chefs ou cheffes d'office.
+
+9
+
+152.221.181
+
 2
+
 Le directeur ou la directrice précise les autres postes de cadre, dont au moins
 cinq doivent être occupés par des collaborateurs ou des collaboratrices de
 langue maternelle française. *
@@ -394,153 +392,153 @@ langue maternelle française. *
 …*
 
 6 Dispositions transitoires et dispositions finales
-Art. 17
-Transmission des affaires en suspens
+Art. 17 Transmission des affaires en suspens
 1
 Les affaires en suspens sont prises en charge par la nouvelle unité administrative compétente.
-
-9
-
-152.221.181
-
-Art. 18
-Modification d'actes législatifs
+Art. 18 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+3)
 
 Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Chancellerie d'Etat (Ordonnance d'organisation CHA, OO CHA) 1)
-2. Ordonnance du 26 juin 1996 sur les traitements (OTr) 2)
-3. Ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments; OEmo) 3)
-4. Ordonnance du 6 juillet 1988 concernant l'encouragement des bibliothèques scolaires et des bibliothèques communales4)
-5. Ordonnance du 29 juin 1994 concernant l'organisation de l'Ecole cantonale de langue française de Berne5)
-6. Ordonnance du 23 mai 2001 sur les écolages6)
-7. Ordonnance du 16 septembre 1992 concernant la formation, les examens
-et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum)7)
-8. Ordonnance du 30 avril 1997 sur la constitution du corps enseignant des
-institutions de formation du personnel enseignant et des écoles de maturité implantées dans des écoles normales cantonales8)
-9. Ne concerne que le texte allemand
-10. Ordonnance du 20 décembre 1973 concernant le perfectionnement du
-corps enseignant9)
-11. Ordonnance du 7 janvier 1976 concernant les commissions chargées du
-perfectionnement du corps enseignant et les centres de perfectionnement10)
-12. Ordonnance du 30 janvier 1985 sur les jardins d'enfants 11)
-1)
+Chancellerie d'Etat (Ordonnance d'organisation CHA, OO CHA)3)
+Ordonnance du 26 juin 1996 sur les traitements (OTr)4)
+Ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments; OEmo)5)
+Ordonnance du 6 juillet 1988 concernant l'encouragement des bibliothèques scolaires et des bibliothèques communales6)
+Ordonnance du 29 juin 1994 concernant l'organisation de l'Ecole cantonale de langue française de Berne7)
+Ordonnance du 23 mai 2001 sur les écolages8)
+Ordonnance du 16 septembre 1992 concernant la formation, les examens
+et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum)9)
+Ordonnance du 30 avril 1997 sur la constitution du corps enseignant des
+institutions de formation du personnel enseignant et des écoles de maturité implantées dans des écoles normales cantonales10)
 
 RSB 152.211
 RSB 153.311.1
-3)
+5)
 RSB 154.21
-4)
+6)
 Abrogée par O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC); RSB
 423.411.1
-5)
-Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
-6)
-Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
 7)
+Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
+8)
+Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
+9)
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP); RSB
 436.911
-8)
-Abrogée par O du 30. 6. 2004 sur l'organisation et les tâches de la Direction de l'instruction publique; RSB 152.221.181; ROB 04–55
-9)
-Abrogée par modification du 15. 6. 2005 de l'O sur le statut du personnel enseignant (OSE),
-RSB 430.251.0; ROB 05–61
 10)
-Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP), RSB
-436.911
-11)
-Abrogée par O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
-2)
+Abrogée par O du 30. 6. 2004 sur l'organisation et les tâches de la Direction de l'instruction publique; RSB 152.221.181; ROB 04–55
+4)
 
 152.221.181
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
 
 10
 
-Ordonnance du 4 août 1993 sur l'école obligatoire (OEO)1)
-Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) 2)
-Ordonnance du 19 septembre 1990 sur l'Ecole du degré diplôme 3)
-Ordonnance du 19 août 1992 sur l'aide à la formation des adultes 4)
-Ordonnance du 25 octobre 2000 sur la formation et l'orientation professionnelles (OFOP)5)
-Ordonnance exploratoire du 29 août 2001 sur le bonus et malus dans la
-Nouvelle gestion publique des écoles professionnelles6)
-Ordonnance du 15 janvier 1997 sur la commission de gestion du CIP
-(CG-CIP)7)
-Ordonnance du 6 juillet 1988 concernant l'octroi de subsides de formation
-(Ordonnance sur les bourses)8)
-Règlement du 3 novembre 1931 de la «Fondation de Harries» 9)
-Ordonnance du 22 août 2001 sur la péréquation financière et la compensation des charges (OPFC)10)
-Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) 11)
+9. Ne concerne que le texte allemand
+10. Ordonnance du 20 décembre 1973 concernant le perfectionnement du
+corps enseignant11)
+11. Ordonnance du 7 janvier 1976 concernant les commissions chargées du
+perfectionnement du corps enseignant et les centres de perfectionnement12)
+12. Ordonnance du 30 janvier 1985 sur les jardins d'enfants13)
+13. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO)14)
+14. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa)15)
+15. Ordonnance du 19 septembre 1990 sur l'Ecole du degré diplôme16)
+16. Ordonnance du 19 août 1992 sur l'aide à la formation des adultes17)
+17. Ordonnance du 25 octobre 2000 sur la formation et l'orientation professionnelles (OFOP)18)
+18. Ordonnance exploratoire du 29 août 2001 sur le bonus et malus dans la
+Nouvelle gestion publique des écoles professionnelles19)
+19. Ordonnance du 15 janvier 1997 sur la commission de gestion du CIP
+(CG-CIP)20)
+20. Ordonnance du 6 juillet 1988 concernant l'octroi de subsides de formation
+(Ordonnance sur les bourses)21)
+21. Règlement du 3 novembre 1931 de la «Fondation de Harries»22)
+22. Ordonnance du 22 août 2001 sur la péréquation financière et la compensation des charges (OPFC)23)
+23. Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo)24)
+11)
 
-Art. 19
-Abrogation d'un acte législatif
-1
-L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de l'instruction publique (ordonnance d'organisation INS, OO INS; RSB
-152.221.181) est abrogée.
-Art. 20
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2003.
-2
-
-Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles12) (publication extraordinaire).
-1)
-
+Abrogée par modification du 15. 6. 2005 de l'O sur le statut du personnel enseignant (OSE),
+RSB 430.251.0; ROB 05–61
+12)
+Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP), RSB
+436.911
+13)
+Abrogée par O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
+14)
 Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
+15)
 Abrogée par O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
-3)
+16)
 Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
-4)
+17)
 Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP), RSB 435.111
-5)
+18)
 Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP), RSB 435.111
-6)
+19)
 n'est plus valable (jusqu' au 31. 12. 2005)
-7)
+20)
 Abrogée par L du 9. 4. 2003 sur le Centre interrégional de perfectionnement (LCIP); RSB
 435.311
-8)
+21)
 Abrogée par O du 5. 4. 2006 sur l'octroi de subsides de formation (OSF); RSB 438.312
-9)
+22)
 RSB 438.513; abrogé ROB 10–77
-10)
+23)
 RSB 631.111
-11)
+24)
 RSB 921.111
-12)
-RSB 103.1
-2)
 
 11
 
 152.221.181
 
+Art. 19 Abrogation d'un acte législatif
+1
+L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de l'instruction publique (ordonnance d'organisation INS, OO INS; RSB
+152.221.181) est abrogée.
+Art. 20 Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2003.
+2
+
+Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
+sur les publications officielles25) (publication extraordinaire).
+
 T1 Dispositions transitoires de la modification du 06.04.2022 *
-Art. T1-1 * Transfert et principe
+Art. T1-1 *
+Transfert et principe
 1
 En collaboration avec les services compétents de la Direction de la santé, des
 affaires sociales et de l'intégration, les services compétents de la Direction de
 l'instruction publique et de la culture sont chargés du transfert du Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee
 (CPLEAM) à la Direction de l'instruction publique et de la culture.
-Art. T1-2 * Transfert des rapports de travail au 1er janvier 2023 sans changements
+Art. T1-2 *
+Transfert des rapports de travail au 1er janvier 2023 sans changements
 1
-A partir du 1er janvier 2023, les rapports de travail des collaboratrices et collaborateurs du CPLEAM sont transférés sans modifications sur le fond, pour autant que ni l'autorité d'engagement, ni le descriptif de poste et ni le lieu de tra vail ne changent. Les soldes de l’horaire de travail annualisé, les soldes de vacances et les soldes du compte épargne-temps sont transférés en dérogation
-aux articles 136c, 150 et 160c de l’ordonnance du 18 mai 2005 sur le personnel (OPers)2). Le traitement n'est adapté que sur la base des progressions générale et individuelle du traitement.
-Art. T1-3 * Transfert des rapports de travail au 1er janvier 2023 avec changements
+A partir du 1er janvier 2023, les rapports de travail des collaboratrices et collaborateurs du CPLEAM sont transférés sans modifications sur le fond, pour autant que ni l'autorité d'engagement, ni le descriptif de poste et ni le lieu de travail ne changent. Les soldes de l’horaire de travail annualisé, les soldes de vacances et les soldes du compte épargne-temps sont transférés en dérogation
+aux articles 136c, 150 et 160c de l’ordonnance du 18 mai 2005 sur le personnel (OPers)26). Le traitement n'est adapté que sur la base des progressions générale et individuelle du traitement.
+
+25)
+26)
+
+RSB 103.1
+RSB 153.011.1
+
+152.221.181
+
+12
+
+Art. T1-3 *
+Transfert des rapports de travail au 1er janvier 2023 avec changements
 1
 En cas de changement d'autorité d'engagement, de descriptif de poste ou de
 lieu de travail au 1er janvier 2023, les rapports de travail du CPLEAM sont
@@ -562,32 +560,25 @@ de travail des autres collaboratrices et collaborateurs du CPLEAM.
 3
 Dans le cas où l'adaptation de rapports de travail entraîne l'affectation à une
 classe de traitement supérieure, le traitement est augmenté à cette date.
-
-2)
-
-RSB 153.011.1
-
-152.221.181
-
-12
-
 4
 
 Dans le cas où l'adaptation de rapports de travail entraîne une affectation à
 une classe de traitement inférieure, la procédure est régie selon les principes
 de l'article 43 OPers.
-Art. T1-4 * Transfert des rapports de travail des membres du corps enseignant
+Art. T1-4 *
+Transfert des rapports de travail des membres du corps enseignant
 1
 Le transfert des rapports de travail des membres du corps enseignant du
 CPLEAM dans le régime des rapports de travail conformes à la législation sur
-le statut du corps enseignant est régi par les articles T3-1 et T3-2 de l'ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1).
-Art. T1-5 * Droit applicable
+le statut du corps enseignant est régi par les articles T3-1 et T3-2 de l'ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE)27).
+Art. T1-5 *
+Droit applicable
 1
 La modification de l'article 10, alinéa 2 s'applique à partir du 1er janvier 2023.
 
 Berne, le 27 novembre 2002
 
-1)
+27)
 
 RSB 430.251.0
 
@@ -684,7 +675,7 @@ Entrée en vigueur
 01.06.2011
 01.06.2011
 01.06.2011
-31.07.2015
+01.06.2011
 
 Elément
 
@@ -774,7 +765,7 @@ modifié
 modifié
 modifié
 modifié
-abrogé
+modifié
 
 03-5
 03-88
@@ -846,7 +837,7 @@ Décision
 23.10.2019
 
 Entrée en vigueur
-01.06.2011
+31.07.2015
 01.06.2011
 01.06.2011
 01.06.2011
@@ -964,7 +955,7 @@ Art. 9 al. 1, r
 Art. 9 al. 1, s
 Art. 9 al. 1, t
 
-modifié
+abrogé
 modifié
 abrogé
 abrogé
@@ -1085,6 +1076,12 @@ Décision
 06.04.2022
 06.04.2022
 06.04.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
 
 152.221.181
 Entrée en vigueur
@@ -1117,6 +1114,12 @@ Entrée en vigueur
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -1153,6 +1156,12 @@ Art. T1-2
 Art. T1-3
 Art. T1-4
 Art. T1-5
+Art. 9 al. 1, f
+Art. 9 al. 1, f, 1.
+Art. 9 al. 1, f, 2.
+Art. 11 al. 4
+Art. 15 al. 1, e
+Art. 15 al. 1, f
 
 titre modifié
 modifié
@@ -1183,6 +1192,12 @@ introduit
 introduit
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
 
 19-056
 19-056
@@ -1213,6 +1228,12 @@ introduit
 22-037
 22-037
 22-037
+22-099
+22-099
+22-099
+22-099
+22-099
+22-099
 
 152.221.181
 
@@ -1268,12 +1289,12 @@ Art. 9 al. 1, a
 Art. 9 al. 1, b
 Art. 9 al. 1, f
 Art. 9 al. 1, f
+Art. 9 al. 1, f
+Art. 9 al. 1, f, 1.
+Art. 9 al. 1, f, 2.
 Art. 9 al. 1, g
 Art. 9 al. 1, g
 Art. 9 al. 1, i
-Art. 9 al. 1, i
-Art. 9 al. 1, l
-Art. 9 al. 1, l
 
 première version
 modifié
@@ -1313,12 +1334,12 @@ modifié
 30.06.2004
 25.05.2011
 23.10.2019
+16.11.2022
+16.11.2022
+16.11.2022
 25.05.2011
 25.05.2011
 29.10.2008
-23.10.2019
-25.05.2011
-23.10.2019
 
 01.01.2020
 01.01.2020
@@ -1352,12 +1373,12 @@ modifié
 01.09.2004
 01.06.2011
 01.01.2020
+01.01.2023
+01.01.2023
+01.01.2023
 01.06.2011
 31.07.2015
 01.01.2009
-01.01.2020
-01.06.2011
-01.01.2020
 
 modifié
 modifié
@@ -1392,11 +1413,11 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+modifié
 abrogé
 modifié
-modifié
-modifié
-abrogé
 
 19-056
 19-056
@@ -1430,12 +1451,12 @@ abrogé
 04-55
 11-53
 19-056
+22-099
+22-099
+22-099
 11-53
 11-53
 08-122
-19-056
-11-53
-19-056
 
 17
 
@@ -1445,6 +1466,9 @@ Elément
 
 Décision
 
+Art. 9 al. 1, i
+Art. 9 al. 1, l
+Art. 9 al. 1, l
 Art. 9 al. 1, n
 Art. 9 al. 1, o
 Art. 9 al. 1, q
@@ -1486,10 +1510,10 @@ Art. 11 al. 1, d
 Art. 11 al. 1, d
 Art. 11 al. 1, e
 Art. 11 al. 1, e
-Art. 11 al. 1, f
-Art. 11 al. 2
-Art. 11 al. 2
 
+23.10.2019
+25.05.2011
+23.10.2019
 25.05.2011
 25.05.2011
 30.06.2004
@@ -1531,11 +1555,11 @@ Art. 11 al. 2
 23.10.2019
 25.05.2011
 24.01.2018
-09.11.2005
-25.05.2011
-23.10.2019
 
 Entrée en vigueur
+01.01.2020
+01.06.2011
+01.01.2020
 01.06.2011
 01.06.2011
 01.09.2004
@@ -1577,14 +1601,14 @@ Entrée en vigueur
 01.01.2020
 01.06.2011
 01.03.2018
-01.01.2006
-01.06.2011
-01.01.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
 abrogé
 abrogé
 modifié
@@ -1626,10 +1650,10 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
-modifié
-modifié
 
+19-056
+11-53
+19-056
 11-53
 11-53
 04-55
@@ -1671,9 +1695,6 @@ modifié
 19-056
 11-53
 18-012
-05-136
-11-53
-19-056
 
 152.221.181
 
@@ -1683,7 +1704,11 @@ Elément
 
 Décision
 
+Art. 11 al. 1, f
+Art. 11 al. 2
+Art. 11 al. 2
 Art. 11 al. 3
+Art. 11 al. 4
 Art. 12 al. 1, a
 Art. 12 al. 1, a
 Art. 12 al. 1, b
@@ -1697,6 +1722,8 @@ Art. 14
 Art. 15
 Art. 15 al. 1, a
 Art. 15 al. 1, b
+Art. 15 al. 1, e
+Art. 15 al. 1, f
 Art. 15 al. 1, g
 Art. 15 al. 1, h
 Art. 16 al. 1, c
@@ -1713,7 +1740,11 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+09.11.2005
+25.05.2011
+23.10.2019
 30.06.2004
+16.11.2022
 05.03.2008
 23.10.2019
 05.03.2008
@@ -1727,6 +1758,8 @@ Annexe 1
 23.10.2019
 23.10.2019
 07.11.2007
+16.11.2022
+16.11.2022
 23.10.2019
 23.10.2019
 25.05.2011
@@ -1744,7 +1777,11 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.01.2006
+01.06.2011
+01.01.2020
 01.09.2004
+01.01.2023
 01.05.2008
 01.01.2020
 01.05.2008
@@ -1758,6 +1795,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.08.2008
+01.01.2023
+01.01.2023
 01.01.2020
 01.01.2020
 01.06.2011
@@ -1781,6 +1820,10 @@ Référence ROB
 abrogé
 modifié
 modifié
+abrogé
+introduit
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -1792,6 +1835,8 @@ abrogé
 titre modifié
 modifié
 modifié
+modifié
+abrogé
 modifié
 introduit
 modifié
@@ -1808,7 +1853,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+05-136
+11-53
+19-056
 04-55
+22-099
 08-32
 19-056
 08-32
@@ -1822,6 +1871,8 @@ Contenu modifié
 19-056
 19-056
 08-9
+22-099
+22-099
 19-056
 19-056
 11-53
