@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.2/versions/6679/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.2/versions/7578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Agglomerationen
 
 (AggG)
 
-vom 21.08.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 21.08.2020 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -54,13 +54,7 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen von Artikel 27 Abs. 2 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 bleiben vorbehalten.
 
-###### Art. 4 Voraussetzungen und Modalitäten der staatlichen Unterstützung
-
-<sup>1</sup> Der Staat unterstützt die Studien zur Ausarbeitung von Agglomerationsprogrammen finanziell in der Höhe von 30 % der Gesamtkosten und bis zu einem Betrag von höchstens 300'000 Franken pro Planungsperiode. Die Gesamt-Referenzkosten werden nach Abzug der Bundessubventionen und gegebenenfalls der in anderen Gesetzen vorgesehenen kantonalen Subventionen bestimmt. Der Staatsrat legt die weiteren Kriterien für die Gewährung dieser finanziellen Unterstützung fest.
-
-<sup>2</sup> Der Staat kann den Trägerschaften, die für die Umsetzung der Massnahmen des Agglomerationsprogramms verantwortlich sind, eine zusätzliche finanzielle Unterstützung für die Verkehrsinfrastrukturmassnahmen und die Massnahmen zur Neugestaltung des öffentlichen Raums gewähren, gegebenenfalls nach Abzug der Bundessubventionen und der in anderen Gesetzen vorgesehenen kantonalen Subventionen.
-
-<sup>3</sup> Im Vollzugsreglement werden das Verfahren zur Anerkennung von Massnahmen sowie die Modalitäten für die Gewährung und der Anteil der finanziellen Unterstützung bestimmt. Der Staatsrat legt den Höchstbetrag der finanziellen Unterstützung für jede Generation eines Agglomerationsprogramms fest.
+###### Art. 4 …
 
 ###### Art. 5 Koordination
 
@@ -100,9 +94,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 21.08.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_098 |
+| 05.11.2021 | Art. 4 | aufgehoben | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 4 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
