@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Kinder- und Jugendheimverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211916/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Kinder, Jugendliche und junge
 Erwachsene, die eine ergänzende
 Hilfe zur Erziehung beziehen.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 Begriffe
 
@@ -137,7 +137,7 @@ a. Personalien der Leistungsbeziehenden und von deren Eltern,
 b. Art und Dauer der bezogenen Leistung,
 c. besondere Vorkommnisse,
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 3
 
@@ -226,7 +226,7 @@ gemäss § 18 erforderlichen Betreuungspersonals, unter Berücksichtigung von
 a. Abwesenheiten, insbesondere aufgrund von Ferien, Aus- und Weiterbildungen sowie Krankheit und Unfall,
 b. Zeiten mit besonderem Personalbedarf, insbesondere Schulferien,
 c. Aufwand für Fallarbeit.
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 5
 
@@ -310,7 +310,7 @@ c. Abschluss einer bezüglich Inhalt und Umfang mit lit. a oder b mindestens gle
 § 24. Ausländische Ausbildungen müssen von der zuständigen eid- Ausländische
 genössischen oder kantonalen Stelle als gleichwertig anerkannt sein. Ausbildungsabschlüsse
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 7
 
@@ -393,7 +393,7 @@ hängig von ihrer Höhe.
 für Bauvorhaben und Anschaffungen nach § 20 KJG unabhängig von
 ihrer Höhe.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 9
 
@@ -413,9 +413,9 @@ B. Leistungsabgeltung für Leistungserbringende mit LV
 Abgeltung
 
 § 33. 1 Für die Leistungen gelten folgende Tarife:
-a. Fr. 150 pro Stunde für sozialpädagogische Familienhilfe und Dienstleistungsangebote in der Familienpflege,
+a. Fr. 155 pro Stunde für sozialpädagogische Familienhilfe und Dienstleistungsangebote in der Familienpflege,
 b. Fr. 75 pro Tag und leistungsbeziehende Person für Familienpflege,
-c. Fr. 140 pro Tag und leistungsbeziehende Person für Fachfamilienpflege.
+c.8 Fr. 145 pro Tag und leistungsbeziehende Person für Fachfamilienpflege.
 2 Bei der Heimpflege werden die anrechenbaren Kosten gemäss §§ 39
 und 40 abzüglich der anrechenbaren Erlöse gemäss § 42 abgegolten.
 3 In der LV für Leistungen gemäss §§ 6 und 8 lit. b und c werden
@@ -423,6 +423,7 @@ Höchstwerte für die anrechenbaren Stunden vereinbart für
 a. die Vor- und Nachbereitung von Terminen,
 b. die Führung von standardisierten Gesprächen,
 c. die Erstellung von standardisierten Berichten.
+8
 
 Fachfamilienpflege
 
@@ -438,12 +439,11 @@ im Umfang von 20% einer anderen Erwerbstätigkeit nachgeht.
 Reise- und
 Dolmetschkosten
 
-§ 35. 1 Das Amt richtet den Leistungserbringenden mit LV im Bereich der sozialpädagogischen Familienhilfe und der Dienstleistungsangebote in der Familienpflege für die Reisezeit und die Reisekosten bis
-zum Aufenthaltsort der Leistungsbeziehenden oder bis zum Wohnsitz
-von möglichen Pflegeeltern folgende Wegpauschalen aus:
-a. Fr. 80 bei einer Reisezeit bis 60 Minuten,
-b. Fr. 120 bei einer Reisezeit von mehr als 60 bis 120 Minuten,
-c. Fr. 160 bei einer Reisezeit von mehr als 120 Minuten.
+§ 35. 1 Das Amt richtet den Leistungserbringenden mit LV im Bereich der sozialpädagogischen Familienhilfe und der Dienstleistungsangebote in der Familienpflege für die Reisezeit und die Reisekosten
+bis zum Aufenthaltsort der Leistungsbeziehenden oder bis zum Wohnsitz von möglichen Pflegeeltern folgende Wegpauschalen aus:8
+a. Fr. 85 bei einer Reisezeit bis 60 Minuten,
+b. Fr. 125 bei einer Reisezeit von mehr als 60 bis 120 Minuten,
+c. Fr. 165 bei einer Reisezeit von mehr als 120 Minuten.
 
 10
 
@@ -480,7 +480,7 @@ LV zusätzlich zum Tarif gemäss § 33 Abs. 1 lit. b und c im Umfang der
 gesetzlichen Arbeitgeberbeiträge.
 2 Bei den übrigen Pflegefamilien gilt das Amt als sozialversicherungsrechtliche Arbeitgeberorganisation. Es liefert die gesetzlichen Arbeitgeber- und Arbeitnehmerbeiträge ab und bringt die Arbeitnehmerbeiträge vom Tarif gemäss § 33 Abs. 1 lit. b und c in Abzug.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 11
 
@@ -564,7 +564,7 @@ entfallenden Anteile gemäss § 17 Abs. 1 lit. b KJG bis 30. Juni des Rech- Akon
 und Abrechnungsjahres für das Folgejahr mit.
 nung
 2 Die Gemeinde leistet im Rechnungsjahr Akontozahlungen im Umfang von je 50% dieses Anteils bis 31. März und bis 30. September.
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 13
 
@@ -639,7 +639,7 @@ Phasen Stellung zu den Gesuchen.
 jekts spätestens sechs Monate vor Baubeginn zu stellen. Mit dem Bau
 darf erst nach der Projektgenehmigung begonnen werden.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 15
 
@@ -731,7 +731,7 @@ gemäss § 59 Abs. 1 lit. b und c während des Leistungsbezugs.
 tens sechs Arbeitstage vor Beginn, Änderung oder Verlängerung des
 Leistungsbezugs schriftlich mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 17
 
@@ -816,7 +816,7 @@ Entscheids
 a. den Antragstellenden,
 b. bei minderjährigen antragstellenden Leistungsbeziehenden den sorgeberechtigten Eltern oder dem sorgeberechtigten Elternteil,
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 19
 
@@ -892,9 +892,10 @@ Inkrafttreten: 1. Januar 2022.
 5 LS 412.100.
 6 LS 852.2.
 7 SR 211.222.338.
+8 Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 554; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
 2
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 21
 
@@ -1132,7 +1133,7 @@ Putzraum
 
 6
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 23
 
@@ -1287,7 +1288,7 @@ Aufenthalts- und Pausenraum
 2
 pro Arbeitsplatz
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 25
 
@@ -1376,6 +1377,6 @@ Mehrwertsteuer gemäss BKP 57
 Rückstellungen und Reserven gemäss BKP 58
 Übergangskonten für Honorare gemäss BKP 59
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 27
