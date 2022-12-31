@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.421"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.421/versions/1516/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.421/versions/1803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Zentralschweizer Fachhochschul-Verordnung
 
 (ZFHVo)
 
-vom 14.12.2012 (Stand 01.01.2021)
+vom 14.12.2012 (Stand 01.01.2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -92,6 +92,8 @@ beschliesst:
 
 <sup>1</sup> Mietverträge mit einer Mietzinssumme von über 200 000 Franken pro Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 
+<sup>2</sup> Davon ausgenommen sind Mietverträge für Studierendenwohnungen, welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann. \*
+
 ###### Art. 11 Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
 
 <sup>1</sup> Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung und der Liegenschaftsbewirtschaftung und deren Entschädigung werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung geregelt.
@@ -106,6 +108,15 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
 
+**Informationen zum Erlass:**
+
+Ursprüngliche Fundstelle: OGS 2012, 85
+
+geändert durch
+
+- Nachtrag vom 19. März 2021, in Kraft rückwirkend seit 1. Januar 2021 (OGS 2021, 16),
+- Nachtrag vom 22. Dezember 2022, in Kraft seit 1. Januar 2023 (OGS 2023, 9)
+
 OGS 2012, 85
 
 # Änderungstabelle - Nach Beschluss
@@ -115,6 +126,7 @@ OGS 2012, 85
 | 14.12.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 85 |
 | 19.03.2021 | 01.01.2021 | Art. 4 Abs. 1 | geändert | OGS 2021, 16 |
 | 19.03.2021 | 01.01.2021 | Art. 4 Abs. 2 | eingefügt | OGS 2021, 16 |
+| 22.12.2022 | 01.01.2023 | Art. 10 Abs. 2 | eingefügt | OGS 2023, 9 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -123,6 +135,7 @@ OGS 2012, 85
 | Erlass | 14.12.2012 | 01.01.2013 | Erstfassung | OGS 2012, 85 |
 | Art. 4 Abs. 1 | 19.03.2021 | 01.01.2021 | geändert | OGS 2021, 16 |
 | Art. 4 Abs. 2 | 19.03.2021 | 01.01.2021 | eingefügt | OGS 2021, 16 |
+| Art. 10 Abs. 2 | 22.12.2022 | 01.01.2023 | eingefügt | OGS 2023, 9 |
 
 [^1]: GDB 415.42
 [^2]: GDB 415.42
