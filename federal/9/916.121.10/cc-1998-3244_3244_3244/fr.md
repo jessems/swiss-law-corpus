@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation et l’exportation de légumes, de fruits et d
 
 (OIELFP)
 
-du 7 décembre 1998 (Etat le 1<sup>er</sup> janvier 2022)
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -95,17 +95,17 @@ Sont réputées encore dans le commerce au début de la période administrée au
 
 <sup>1</sup> La personne assujettie à l’obligation de déclarer au sens de l’art. 55 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^31] qui détient des parts de contingent tarifaire peut faire imputer des produits agricoles importés pendant la période non administrée et qui se trouvent encore dans le commerce, chez elle, au début de la période administrée, sur sa part de contingent tarifaire au début de la période correspondante définie à l’art. 7, al. 1.
 
-<sup>2</sup> Le détenteur des parts de contingent tarifaire doit déduire la quantité de marchandise à imputer de sa part de contingent tarifaire via l’accès Internet sécurisé avant la présentation de la déclaration en douane au sens de l’art. 59 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes.
+<sup>2</sup> Le détenteur des parts de contingent tarifaire doit déduire la quantité de marchandise à imputer de sa part de contingent tarifaire via l’application Internet mise à disposition par l’OFAG, avant la présentation de la déclaration en douane au sens de l’art. 59 de l’ordonnance sur les douanes.[^32]
 
-###### Art. 8[^32]
+###### Art. 8[^33]
 
-###### Art. 9[^33] Contrôle de conformité à l’exportation
+###### Art. 9[^34] Contrôle de conformité à l’exportation
 
-<sup>1</sup> Les exportations de marchandises énumérées à l’annexe 1 doivent être conformes aux normes fixées ou reconnues dans le règlement de la Communauté européenne cité dans ladite annexe. Elles sont soumises au contrôle de conformité.[^34]
+<sup>1</sup> Les exportations de marchandises énumérées à l’annexe 1 doivent être conformes aux normes fixées ou reconnues dans le règlement de la Communauté européenne cité dans ladite annexe. Elles sont soumises au contrôle de conformité.[^35]
 
 <sup>2</sup> L’exportateur est tenu de notifier à temps, à l’organisation mandatée selon l’art. 20, le lieu de contrôle, le numéro de tarif et la quantité du produit ainsi que la date d’expédition prévue.
 
-<sup>3</sup> L’OFAG peut adapter l’annexe 1 au règlement en vigueur dans la Communauté européenne et désigner les marchandises concernées.[^35]
+<sup>3</sup> L’OFAG peut adapter l’annexe 1 au règlement en vigueur dans la Communauté européenne et désigner les marchandises concernées.[^36]
 
 ## Section 2 Légumes congelés
 
@@ -113,11 +113,11 @@ Sont réputées encore dans le commerce au début de la période administrée au
 
 L’OFAG peut temporairement augmenter le contingent tarifaire n<sup>o</sup> 16:
 
-- a.[^36] ...
+- a.[^37] …
 - b. s’il est prouvé que les récoltes de légumes suisses destinés à la congélation et à la conservation ont subi des pertes;
 - c. afin d’assurer l’attribution d’une quantité minimale aux nouveaux requérants.
 
-###### Art. 11[^37] Attribution des parts de contingent tarifaire
+###### Art. 11[^38] Attribution des parts de contingent tarifaire
 
 L’OFAG attribue les parts de contingent tarifaire en fonction des critères suivants:
 
@@ -126,13 +126,13 @@ L’OFAG attribue les parts de contingent tarifaire en fonction des critères su
 
 ## Section 3 Fleurs coupées
 
-###### Art. 12[^38] Contingent tarifaire
+###### Art. 12[^39] Contingent tarifaire
 
 <sup>1</sup> La période contingentaire court du 1<sup>er</sup> mai au 25 octobre.
 
 <sup>2</sup> La répartition du contingent tarifaire n<sup>o</sup> 13 n’est pas réglementée.
 
-###### Art. 13 et 14[^39]
+###### Art. 13 et 14[^40]
 
 ## Section 4 Fruits à cidre et produits de fruits
 
@@ -144,19 +144,19 @@ L’OFAG attribue les parts de contingent tarifaire en fonction des critères su
 
 <sup>3</sup> Les quantités supplémentaires sont réparties selon les critères appliqués pour la répartition des contingents tarifaires.
 
-###### Art. 16[^40] Attribution des parts des contingents tarifaires n<sup>os</sup> 20 et 21
+###### Art. 16[^41] Attribution des parts des contingents tarifaires n<sup>os</sup> 20 et 21
 
 Les parts des contingents tarifaires n<sup>os</sup> 20 et 21 sont attribuées dans l’ordre de réception des déclarations en douane.
 
-###### Art. 17[^41]
+###### Art. 17[^42]
 
 ## Section 5 Plants d’arbres fruitiers
 
-###### Art. 18[^42]
+###### Art. 18[^43]
 
-###### Art. 18a[^43] Libération du contingent de plants d’arbres fruitiers
+###### Art. 18a[^44] Libération du contingent de plants d’arbres fruitiers
 
-<sup>1</sup> Le contingent tarifaire n<sup>o</sup> 104 (plants d’arbres fruitiers) figurant à l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^44] est libéré en plusieurs tranches échelonnées dans le temps. L’OFAG peut modifier le début de la période afin qu’il ne tombe pas un jour férié officiel, un samedi ou un dimanche.
+<sup>1</sup> Le contingent tarifaire n<sup>o</sup> 104 (plants d’arbres fruitiers) figurant à l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^45] est libéré en plusieurs tranches échelonnées dans le temps. L’OFAG peut modifier le début de la période afin qu’il ne tombe pas un jour férié officiel, un samedi ou un dimanche.
 
 <sup>2</sup> Le contingent tarifaire est libéré à raison des parties de contingent tarifaire suivantes:
 
@@ -165,21 +165,21 @@ Les parts des contingents tarifaires n<sup>os</sup> 20 et 21 sont attribuées da
 | 20 000 plants | 2 février au 31 décembre |
 | 20 000 plants | 2 mars au 31 décembre |
 | 10 000 plants | 3 novembre au 31 décembre |
-| 10 000 plants | 30 novembre au 31 décembre [^45] |
+| 10 000 plants | 30 novembre au 31 décembre [^46] |
 
 # Chapitre 3 Dispositions d’exécution
 
 ## Section 1 Tâches et compétences
 
-###### Art. 19[^46] OFAG
+###### Art. 19[^47] OFAG
 
 L’OFAG fixe par voie d’ordonnance les dates prévues aux art. 4, al. 1, let. b, 6, al. 1, let. a, et 11, let. b, et les parties des contingents tarifaires prévues aux art. 5, al. 1 et 3, let. b. Il publie le contenu de la présente ordonnance et ses modifications sur sa page Internet. Le texte des modifications de l’ordonnance n’est pas publié dans le Recueil officiel du droit fédéral. Le texte complet des modifications peut être consulté ou obtenu auprès de l’OFAG.
 
 ###### Art. 20 Service du contrôle de conformité
 
-<sup>1</sup> L’OFAG charge une organisation privée de l’exécution du contrôle de conformité aux normes de la Communauté européenne.[^47]
+<sup>1</sup> L’OFAG charge une organisation privée de l’exécution du contrôle de conformité aux normes de la Communauté européenne.[^48]
 
-<sup>2</sup> Le mandat de prestation est attribué par contrat, pour une période maximum de quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de conformité.
+<sup>2</sup> Le mandat de prestation est attribué par contrat. Il n’existe aucun droit à la conclusion d’un mandat de prestation.[^49]
 
 <sup>3</sup> Les frais du contrôle de conformité sont à la charge de l’OFAG et de l’organisation.
 
@@ -189,17 +189,17 @@ L’OFAG fixe par voie d’ordonnance les dates prévues aux art. 4, al. 1, let.
 
 ## Section 2 Données nécessaires
 
-###### Art. 21[^48] Relevé des données
+###### Art. 21[^50] Relevé des données
 
-Les cantons répondent du relevé des données prévues à l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^49].
+Les cantons répondent du relevé des données prévues à l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^51].
 
 ###### Art. 22 Services de coordination
 
 <sup>1</sup> L’OFAG peut charger des services de coordonner les activités des cantons visées à l’art. 21 et d’effectuer d’autres tâches.
 
-<sup>2</sup> Il peut charger les services de coordination de relever les données prévues à l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^50].[^51]
+<sup>2</sup> Il peut charger les services de coordination de relever les données prévues à l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^52].[^53]
 
-<sup>3</sup> Le mandat de prestation est attribué par contrat, pour une période maximum de quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de prestation.
+<sup>3</sup> Le mandat de prestation est attribué par contrat. Il n’existe aucun droit à la conclusion d’un mandat de prestation.[^54]
 
 <sup>4</sup> L’OFAG peut verser des indemnités à cet effet.
 
@@ -207,7 +207,7 @@ Les cantons répondent du relevé des données prévues à l’art. 49 de l’or
 
 ## Section 3 Mesures administratives
 
-###### Art. 23[^52]
+###### Art. 23[^55]
 
 Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2, doit acquitter le THC sur la marchandise importée.
 
@@ -217,11 +217,11 @@ Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6
 
 L’OFAG est chargé de l’exécution de la présente ordonnance.
 
-###### Art. 24a[^53] Disposition transitoire relative à la modification du 11 novembre 2020
+###### Art. 24a[^56] Disposition transitoire relative à la modification du 11 novembre 2020
 
 En dérogation à l’art. 16, l’attribution des parts du contingent tarifaire n<sup>o</sup> 21 est effectuée sous forme de mise en adjudication pour la période contingentaire 2021.
 
-###### Art. 25[^54]
+###### Art. 25[^57]
 
 ###### Art. 26 Entrée en vigueur
 
@@ -233,7 +233,7 @@ Annexe 1
 
 # Légumes et fruits
 
-Les normes de commercialisation communautaires pour les marchandises énumérées ci-après sont fixées dans le règlement d’exécution (UE) n<sup>o</sup> 543/2011[^55].
+Les normes de commercialisation communautaires pour les marchandises énumérées ci-après sont fixées dans le règlement d’exécution (UE) n<sup>o</sup> 543/2011[^58].
 
 | N<sup>o</sup> du tarif | Désignation des marchandises |
 |---|---|
@@ -258,7 +258,7 @@ Les normes de commercialisation communautaires pour les marchandises énumérée
 | 0809 | Abricots, cerises, pêches (y compris les brugnons et nectarines), prunes et prunelles, frais |
 | 0810 | Autres fruits, frais |
 | ex 0910.9900 | Thym, à l’état frais ou réfrigéré |
-| ex 1211.9000 | Basilic, mélisse, menthe, *origanum vulgare <br>*(origan/marjolaine vulgaire), romarin, sauge, à l’état frais ou réfrigéré |
+| ex 1211.9000 | Basilic, mélisse, menthe, *origanum vulgare**<br>*(origan/marjolaine vulgaire), romarin, sauge, à l’état frais ou réfrigéré |
 | ex 1212.9299 | Caroubes, frais |
 
 Annexe 2
@@ -276,55 +276,58 @@ Annexe 2
 [^1]: RS 910.1
 [^2]: RS 631.0
 [^3]: RS 946.201
-[^4]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^5]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^4]: Nouvelle teneur selon l’annexe 4 ch. 51 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^5]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^6]: RS 916.01
-[^7]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^7]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^8]: RS 916.01
 [^9]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
 [^10]: [RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4 ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417. RO 2008 3519 art. 7]. Voir actuellement l’O du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l’UE et de l’AELE (RS 632.421.0).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
 [^12]: RS 632.10 annexe
-[^13]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^13]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^14]: Nouvelle expression selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329). Il a été tenu compte de cette mod. dans tout le texte.
 [^15]: Nouvelle teneur de la phrase selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2527).
-[^16]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^16]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^17]: RS 916.01
 [^18]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^19]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^19]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000 (RO 2000 392).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
-[^26]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^26]: Nouvelle teneur selon l’annexe 4 ch. 51 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^27]: [RO 2000 394; 2001 452; 2004 4393; 2006 3313; 2010 4593; 2011 5403. RO 2016 3331 art. 5]. Voir actuellement l’O de l’OFAG du 16 sept. 2016 (RS 916.121.100).
 [^28]: RS 631.01
 [^29]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6265).
-[^30]: Introduit par le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^30]: Introduit par l’annexe 4 ch. 51 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^31]: RS 631.01
-[^32]: Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6265).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
-[^34]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^35]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^36]: Abrogée par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er oct. 2006 (RO 2006 2527).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
-[^39]: Abrogés par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
-[^41]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5529).
-[^42]: Abrogé par le ch. I de l’O du 26 juin 2002, avec effet au 1er oct. 2002 (RO 2002 2509).
-[^43]: Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er fév. 2010 (RO 2009 6361).
-[^44]: RS 632.421.0
-[^45]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
-[^48]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^49]: RS 916.01
-[^50]: RS 916.01
-[^51]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^52]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^53]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
-[^54]: Abrogé par le ch. IV 65 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^55]: Règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés, version du JO L 157 du 15.6.2011, p. 1.
+[^32]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 734).
+[^33]: Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6265).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
+[^35]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^36]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^37]: Abrogée par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er oct. 2006 (RO 2006 2527).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
+[^40]: Abrogés par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^42]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5529).
+[^43]: Abrogé par le ch. I de l’O du 26 juin 2002, avec effet au 1er oct. 2002 (RO 2002 2509).
+[^44]: Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er fév. 2010 (RO 2009 6361).
+[^45]: RS 632.421.0
+[^46]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 734).
+[^50]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^51]: RS 916.01
+[^52]: RS 916.01
+[^53]: Nouvelle teneur selon l’annexe 7 ch. 7 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 734).
+[^55]: Nouvelle teneur selon l’annexe 4 ch. 51 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^56]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^57]: Abrogé par le ch. IV 65 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^58]: Règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés, version du JO L 157 du 15.6.2011, p. 1.
