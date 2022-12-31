@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-de-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldedienste
 
 (FDV)
 
-vom 9. März 2007 (Stand am 1. Juli 2022)
+vom 9. März 2007 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -599,7 +599,7 @@ Die Anbieterinnen von Fernmeldediensten, die verpflichtet sind, die Nummernporta
 
 <sup>3</sup> Für die Bereitstellung von Mehrwertdiensten mittels SMS oder MMS dürfen nur Kurznummern nach den Artikeln 15*a*–15*f* AEFV verwendet werden.
 
-<sup>3</sup> <sup>bis</sup> Inhaberinnen und Inhaber von Nummern nach den Absätzen 2 und 3 gelten auch dann als Anbieterinnen von Mehrwertdiensten, wenn sie diese nicht selbst anbieten.[^72]
+<sup>3bis</sup> Inhaberinnen und Inhaber von Nummern nach den Absätzen 2 und 3 gelten auch dann als Anbieterinnen von Mehrwertdiensten, wenn sie diese nicht selbst anbieten.[^72]
 
 <sup>4</sup> Mehrwertdienste, die weder über Adressierungselemente des Nummerierungsplans E.164 noch mittels SMS oder MMS bereitgestellt werden, müssen eindeutig und ausdrücklich als Mehrwertdienste gekennzeichnet werden.
 
@@ -1307,13 +1307,60 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>2</sup> Soweit die Einschränkungen nach Artikel 94 den Anbieterinnen keine kommerziellen Vorteile bringen, trägt der Bund die Kosten der Vorbereitungsmassnahmen.
 
-## 3. Abschnitt: Sicherheit[^144]
+## 3. Abschnitt:[^144] Störungsmeldung
 
 ###### Art. 96
 
-<sup>1</sup> Die Anbieterinnen von Fernmeldediensten müssen Störungen im Betrieb ihrer Netze, welche eine relevante Anzahl Kundinnen und Kunden betreffen, unverzüglich dem BAKOM melden.
+<sup>1</sup> Die Anbieterinnen von Fernmeldediensten müssen Störungen im Betrieb ihrer Fernmeldeanlagen und -dienste, die mindestens 10 000 Kundinnen und Kunden betreffen können, unverzüglich der Nationalen Alarmzentrale melden und auf einer frei zugänglichen Internetseite darüber informieren.
 
-<sup>2</sup> Das BAKOM kann technische und administrative Sicherheitsvorschriften erlassen und international harmonisierte technische Sicherheitsnormen für verbindlich erklären.[^145]
+<sup>2</sup> Die Nationale Alarmzentrale informiert das BAKOM über die gemeldeten Störungen.
+
+## 4. Abschnitt:[^145] Unbefugte Manipulation von Fernmeldeanlagen
+
+###### Art. 96a Sicherheitsmassnahmen
+
+<sup>1</sup> Die Anbieterinnen von Internetzugängen sind berechtigt, Internetzugänge oder Adressierungselemente, die das ordnungsgemässe Funktionieren von Fernmeldeanlagen zu beeinträchtigen drohen, zu sperren oder deren Nutzung einzuschränken. Sofern technisch möglich nehmen sie den Zugang zu den Notrufdiensten von diesen Massnahmen aus. Sie informieren ihre Kundinnen und Kunden, die Opfer unbefugter Manipulationen geworden sind oder werden könnten, unverzüglich über solche Sperrungen oder Einschränkungen. Sie können diese Massnahmen aufrechterhalten, solange die Bedrohung anhält.
+
+<sup>2</sup> Sie verhindern mit geeigneten technischen Mitteln, dass ausgehende Verbindungen mit gefälschten Adressierungselementen möglich sind, um Angriffe auf die Verfügbarkeit von Diensten, die durch eine Vielzahl von gezielten Anfragen durch eine grosse Zahl von Quellen verursacht werden (distributed denial-of-service attack), zu bekämpfen.
+
+<sup>3</sup>
+
+Stellen sie ihren Kundinnen und Kunden Fernmeldeanlagen zur Verfügung, so konfigurieren sie deren Sicherheitseigenschaften gemäss den anerkannten Regeln der Technik. Solange sie die technische Kontrolle über diese Anlagen ausüben, haben sie zudem die folgenden Pflichten:
+
+- a. Sie aktualisieren die Sicherheitseigenschaften der Fernmeldeanlagen unverzüglich.
+- b. Sie tauschen die Fernmeldeanlagen aus, sofern Aktualisierungen nicht mehr möglich sind und sich daraus ein Sicherheitsrisiko ergibt.
+
+###### Art. 96b Meldestelle
+
+Die Anbieterinnen von Internetzugängen betreiben eine Stelle, die Meldungen über unbefugte Manipulationen von Fernmeldeanlagen durch fernmeldetechnische Übertragungen entgegennimmt. Sie leiten innert angemessener Frist geeignete Abwehrmassnahmen ein.
+
+###### Art. 96c Vollzug
+
+Das BAKOM vollzieht die Bestimmungen dieses Abschnitts in Zusammenarbeit mit dem Nationalen Zentrum für Cybersicherheit.
+
+## 5. Abschnitt:[^146] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
+
+###### Art. 96d Geltung
+
+Die Artikel 96*e*–96*g* gelten für Mobilfunknetze, die den international festgelegten technischen Spezifikationen für Netze ab der fünften Generation entsprechen.
+
+###### Art. 96e Sicherheitsmanagementsystem
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen müssen auf der Grundlage einer Risikoanalyse und der sich daraus ergebenden Sicherheitsziele ein Managementsystem für die Informationssicherheit entwickeln, umsetzen und kontinuierlich überprüfen.
+
+<sup>2</sup> Im Rahmen dieses Sicherheitsmanagementsystems setzen sie einen Plan für das betriebliche Kontinuitätsmanagement und einen Plan für das Management von Sicherheitsvorfällen um.
+
+###### Art. 96f Betrieb sicherheitskritischer Fernmeldeanlagen
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen müssen sicherstellen, dass die von ihnen betriebenen sicherheitskritischen Fernmeldeanlagen dem Stand der Technik entsprechen. Das BAKOM kann die betroffenen Anlagen festlegen.
+
+<sup>2</sup> Die Mobilfunkkonzessionärinnen betreiben ihre Netzwerkbetriebszentren und ihre Sicherheitsbetriebszentren ausschliesslich in der Schweiz oder in Staaten, deren Gesetzgebung einen angemessenen Datenschutz gewährleistet.
+
+###### Art. 96g Anwendbare Vorschriften, Normen und Aufsicht
+
+<sup>1</sup> Das BAKOM kann zur Konkretisierung der Bestimmungen dieses Abschnitts technische und administrative Vorschriften erlassen und allgemein anerkannte technische Normen für verbindlich erklären.
+
+<sup>2</sup> Besteht ein begründeter Verdacht auf eine Rechtsverletzung und erweist es sich zur Feststellung des Sachverhalts als notwendig, so kann das BAKOM von den Mobilfunkkonzessionärinnen verlangen, sich auf eigene Kosten einem Audit durch eine qualifizierte Stelle zu unterziehen oder ihre Fernmeldeanlagen prüfen zu lassen.
 
 # 11. Kapitel: Amtliche Fernmeldestatistik
 
@@ -1323,7 +1370,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>2</sup> Es stellt die Erhebung und Bearbeitung der Daten sowie sämtliche statistischen Arbeiten im Rahmen von Absatz 1 sicher.
 
-<sup>3</sup> In Anwendung der Verordnung vom 30. Juni 1993[^146] über die Organisation der Bundesstatistik koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+<sup>3</sup> In Anwendung der Verordnung vom 30. Juni 1993[^147] über die Organisation der Bundesstatistik koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
 
 ###### Art. 98 Durch das BAKOM erhobene Daten
 
@@ -1386,9 +1433,9 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 104
 
-<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^147] (ITU-Konvention).
+<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^148] (ITU-Konvention).
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^148]
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^149]
 
 # 13. Kapitel: Schlussbestimmungen
 
@@ -1404,27 +1451,31 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 106 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. Oktober 2001[^149] über Fernmeldedienste wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^150] über Fernmeldedienste wird aufgehoben.
 
-###### Art. 106a[^150] Aufhebung eines anderen Erlasses
+###### Art. 106a[^151] Aufhebung eines anderen Erlasses
 
-Die Verordnung des UVEK vom 15. Dezember 1997[^151] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
+Die Verordnung des UVEK vom 15. Dezember 1997[^152] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
 
 ###### Art. 107 Änderung bisherigen Rechts
 
-…[^152]
+…[^153]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 108[^153]
+###### Art. 108[^154]
 
-###### Art. 108a[^154] Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+###### Art. 108a[^155] Übergangsbestimmung zur Änderung vom 2. Dezember 2016
 
 Die Grundversorgungskonzessionärin muss bis 31. Dezember 2021 auf Ersuchen der Kundinnen und Kunden am Netzabschlusspunkt analoge und ISDN-Schnittstellen (ISDN: Integrated Services Digital Network) bereitstellen. Sie darf dafür keine Kosten in Rechnung stellen.
 
-###### Art. 108b[^155] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### Art. 108b[^156] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dieser Verordnung weder ihren Sitz noch eine Niederlassung in der Schweiz haben, müssen innerhalb von sechs Monaten einen Sitz oder eine Niederlassung in der Schweiz bezeichnen.
+
+###### Art. 108c[^157] Übergangsbestimmung zur Änderung vom 16. November 2022
+
+Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen.
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -1579,15 +1630,17 @@ Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dies
 [^141]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^142]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^143]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^144]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^145]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^146]: SR 431.011
-[^147]: SR 0.784.02
-[^148]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^149]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^150]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^151]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^152]: Die Änderungen können unter AS 2007 945 konsultiert werden.
-[^153]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^154]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^155]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^144]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^145]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^146]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^147]: SR 431.011
+[^148]: SR 0.784.02
+[^149]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^150]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^151]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^152]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^153]: Die Änderungen können unter AS 2007 945 konsultiert werden.
+[^154]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^155]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^156]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^157]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).

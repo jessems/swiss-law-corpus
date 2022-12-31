@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-it-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi di telecomunicazione
 
 (OST)
 
-del 9 marzo 2007 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
+del 9 marzo 2007 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1323,13 +1323,60 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>2</sup> Nella misura in cui le restrizioni di cui all’articolo 94 non comportino vantaggi commerciali per i fornitori, la Confederazione assume i costi dei provvedimenti preparatori.
 
-## Sezione 3: Sicurezza[^146]
+## Sezione 3:[^146] Segnalazione di interferenze
 
 ###### Art. 96
 
-<sup>1</sup> I fornitori di servizi di telecomunicazione sono tenuti a segnalare senza indugio all’UFCOM le interferenze nell’esercizio della loro rete che toccano un numero rilevante di clienti.
+<sup>1</sup> I fornitori di servizi di telecomunicazione sono tenuti a segnalare senza indugio alla Centrale nazionale d’allarme le interferenze nell’esercizio della loro rete che possono toccare almeno 10 000 clienti e a pubblicare le informazioni in merito su un sito Internet liberamente accessibile.
 
-<sup>2</sup> L’UFCOM può emanare prescrizioni tecniche e amministrative sulla sicurezza e può dichiarare applicabili norme tecniche armonizzate a livello internazionale concernenti la sicurezza.[^147]
+<sup>2</sup> La Centrale nazionale d’allarme informa l’UFCOM in merito alle interferenze segnalate.
+
+## Sezione 4:[^147] Manipolazione illecita di impianti di telecomunicazione
+
+###### Art. 96a Misure di sicurezza
+
+<sup>1</sup> I fornitori di servizi di accesso a Internet sono autorizzati a bloccare gli accessi a Internet o gli elementi di indirizzo che minacciano di compromettere il buon funzionamento degli impianti di telecomunicazione o a limitarne l’uso. Ove tecnicamente possibile, escludono da queste misure l’accesso ai servizi di emergenza. Informano immediatamente di tali blocchi o limitazioni i loro clienti che sono o potrebbero diventare vittime di manipolazioni illecite. Possono mantenere queste misure finché tale minaccia perdura.
+
+<sup>2</sup> Essi impediscono tramite mezzi tecnici appropriati che si verifichino comunicazioni in uscita con elementi di indirizzo falsificati al fine di lottare contro gli attacchi alla disponibilità dei servizi causati da numerose richieste mirate provenienti da un gran numero di fonti (*distributed denial of service attack*).
+
+<sup>3</sup>
+
+Se mettono a disposizione dei loro clienti impianti di telecomunicazione, essi devono configurare i loro parametri di sicurezza secondo le regole riconosciute della tecnica. Fintanto che esercitano il controllo tecnico su questi impianti, hanno inoltre i seguenti obblighi:
+
+- a. aggiornano senza indugio i parametri di sicurezza degli impianti di telecomunicazione;
+- b. sostituiscono gli impianti di telecomunicazione, se gli aggiornamenti non sono più possibili e ciò comporta un rischio per la sicurezza.
+
+###### Art. 96b Servizio di segnalazione
+
+I fornitori di servizi di accesso a Internet gestiscono un servizio che riceve le segnalazioni di manipolazioni illecite di impianti di telecomunicazione commesse con trasmissioni di telecomunicazione. Essi avviano le misure difensive appropriate entro un periodo di tempo adeguato.
+
+###### Art. 96c Esecuzione
+
+L’UFCOM esegue le disposizioni della presente sezione in collaborazione con il Centro nazionale per la cibersicurezza.
+
+## Sezione 5:[^148] Sicurezza delle reti e dei servizi dei concessionari di radiocomunicazione mobile
+
+###### Art. 96d Applicazione
+
+Gli articoli 96*e*‒96*g* si applicano alle reti mobili conformi alle specifiche tecniche definite a livello internazionale per reti a partire dalla quinta generazione.
+
+###### Art. 96e Sistema di gestione della sicurezza
+
+<sup>1</sup> I concessionari di radiocomunicazione mobile sviluppano, attuano e verificano costantemente un sistema di gestione della sicurezza delle informazioni basandosi su un’analisi dei rischi e sugli obiettivi di sicurezza che ne conseguono.
+
+<sup>2</sup> Nel quadro di questo sistema di gestione della sicurezza, attuano un piano di gestione della continuità operativa e un piano di gestione degli incidenti legati alla sicurezza.
+
+###### Art. 96f Esercizio degli impianti di telecomunicazione critici dal profilo della sicurezza
+
+<sup>1</sup> I concessionari di radiocomunicazione mobile devono assicurare che gli impianti di telecomunicazione critici dal profilo della sicurezza da loro esercitati corrispondano all’attuale stato della tecnica. L’UFCOM può definire gli impianti interessati.
+
+<sup>2</sup> I concessionari di radiocomunicazione mobile esercitano i loro centri operativi di rete e centri operativi di sicurezza esclusivamente in Svizzera o in Stati la cui legislazione assicura una protezione adeguata dei dati.
+
+###### Art. 96g Prescrizioni applicabili, norme e vigilanza
+
+<sup>1</sup> Al fine di concretizzare le disposizioni della presente sezione, l’UFCOM può emanare prescrizioni tecniche e amministrative e dichiarare vincolanti le norme tecniche generalmente riconosciute.
+
+<sup>2</sup> In caso di sospetto fondato di violazione del diritto e se necessario per accertare i fatti, l’UFCOM può esigere che i concessionari di radiocomunicazione mobile si sottopongano a proprie spese a un audit da parte di un organismo qualificato o facciano verificare i loro impianti di telecomunicazione.
 
 # Capitolo 11: Statistica ufficiale sulle telecomunicazioni
 
@@ -1339,7 +1386,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>2</sup> Garantisce la raccolta e il trattamento dei dati, nonché tutti i lavori statistici nell’ambito del capoverso 1.
 
-<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 giugno 1993[^148] sull’organizzazione della statistica federale.
+<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 giugno 1993[^149] sull’organizzazione della statistica federale.
 
 ###### Art. 98 Dati raccolti dall’UFCOM
 
@@ -1402,9 +1449,9 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 104
 
-<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^149] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
+<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^150] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
 
-<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^150]
+<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^151]
 
 # Capitolo 13: Disposizioni finali
 
@@ -1420,27 +1467,31 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 106 Diritto previgente: abrogazione
 
-L’ordinanza del 31 ottobre 2001[^151] sui servizi di telecomunicazione è abrogata.
+L’ordinanza del 31 ottobre 2001[^152] sui servizi di telecomunicazione è abrogata.
 
-###### Art. 106a[^152] Abrogazione di un altro atto normativo
+###### Art. 106a[^153] Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 15 dicembre 1997[^153] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
+L’ordinanza del DATEC del 15 dicembre 1997[^154] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
 
 ###### Art. 107 Modifica del diritto vigente
 
-...[^154]
+...[^155]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 108[^155]
+###### Art. 108[^156]
 
-###### Art. 108a[^156] Disposizioni transitorie relative alla modifica del 2 dicembre 2016
+###### Art. 108a[^157] Disposizioni transitorie relative alla modifica del 2 dicembre 2016
 
 Sino al 31 dicembre 2021 il concessionario del servizio universale deve fornire ai clienti che lo richiedono un’interfaccia analogica o un’interfaccia ISDN (*Integrated Services Digital Network*) al punto terminale di rete. In tale caso non può addebitare alcun costo.
 
-###### Art. 108b[^157] Disposizione transitoria relativa alla modifica del 18 novembre 2020
+###### Art. 108b[^158] Disposizione transitoria relativa alla modifica del 18 novembre 2020
 
 I fornitori di servizi a valore aggiunto che, all’entrata in vigore della presente ordinanza, non hanno né sede né stabile organizzazione in Svizzera devono indicare entro sei mesi una sede o una stabile organizzazione in Svizzera.
+
+###### Art. 108c[^159] Disposizione transitoria relativa alla modifica del 16 novembre 2022
+
+L’articolo 96*a* capoversi 2 e 3 va attuato al più tardi entro il 1° gennaio 2024.
 
 ## Sezione 4: Entrata in vigore
 
@@ -1597,15 +1648,17 @@ I fornitori di servizi a valore aggiunto che, all’entrata in vigore della pres
 [^143]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^144]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^145]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^146]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^147]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^148]: RS 431.011
-[^149]: RS 0.784.02
-[^150]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^151]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^152]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[^153]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^154]: Le mod. possono essere consultate alla RU 2007 945.
-[^155]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^156]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[^157]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^146]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^147]: Introdotta dal n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^148]: Introdotta dal n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^149]: RS 431.011
+[^150]: RS 0.784.02
+[^151]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^152]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^153]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[^154]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^155]: Le mod. possono essere consultate alla RU 2007 945.
+[^156]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^157]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[^158]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^159]: Introdotto dal n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
