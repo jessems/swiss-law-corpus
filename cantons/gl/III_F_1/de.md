@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/2285/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/2354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.07.2022)
+Vom 02.05.2010 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -219,6 +219,18 @@ Vom 02.05.2010 (Stand 01.07.2022)
 
 <sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen, der Gerichte und der Schlichtungsbehörde sowie gegen Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt. \*
 
+###### Art. 27a \* Aktenaufbewahrung (Art. 103 StPO)
+
+<sup>1</sup> Die Akten sind bei Strafsachen, die sich auf Vergehen oder Verbrechen beziehen, 50 Jahre, in den übrigen Strafsachen sowie in Jugendstrafsachen 30 Jahre aufzubewahren. Vorbehalten bleiben die bundesrechtlichen Minimalfristen.
+
+###### Art. 27b \* Akteneinsicht bei abgeschlossenen Verfahren
+
+<sup>1</sup> Die Akten abgeschlossener Strafverfahren können eingesehen werden, soweit der Akteneinsicht keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen:
+
+- a. von Parteien und anderen Verfahrensbeteiligten, wenn diese ein Interesse glaubhaft machen;
+- b. von anderen Behörden, wenn sie diese für die Bearbeitung hängiger Zivil-, Straf- oder Verwaltungsverfahren benötigen;
+- c. von Dritten, wenn sie dafür ein wissenschaftliches oder ein anderes schützenswertes Interesse geltend machen.
+
 ###### Art. 28 Kaution und Ordnungsbussen
 
 <sup>1</sup> Der Regierungsrat kann die Polizei- oder Kontrollorgane hinsichtlich der kantonalen Übertretungstatbestände ermächtigen, einer fehlbaren Person eine angemessene Kaution abzunehmen oder bei bestimmten Übertretungen im Einverständnis mit der fehlbaren Person auf der Stelle eine Ordnungsbusse zu erheben.
@@ -316,6 +328,8 @@ SBE XI/6 387
 | 05.09.2021 | 01.07.2022 | Art. 28 Abs. 4 | eingefügt | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 29 | aufgehoben | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 33 | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 27a | eingefügt | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 27b | eingefügt | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -337,6 +351,8 @@ SBE XI/6 387
 | Art. 22a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 27 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 27 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 27a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
+| Art. 27b | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 | Art. 28 Abs. 4 | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 28a | 05.09.2021 | 01.01.2022 | eingefügt | SBE 2021 30 |
 | Art. 29 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 10 |
