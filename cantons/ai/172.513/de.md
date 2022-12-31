@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/1983/show_as_json"
+version: "2023-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/2121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GebT)
 
-vom 17.09.2019 (Stand 01.01.2022)
+vom 17.09.2019 (Stand 01.01.2023)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -556,19 +556,27 @@ beschliesst:
 
 <sup>1</sup> Die amtlichen Reiseauslagen werden pauschal entschädigt (Art. 6 EichgebV) bei Eichungen und Kontrollen: \*
 
-- 1. von Tanksäulen und Abgasmessgeräten: pro Betrieb mit
-- 2. von anderen Messmitteln: pro Betrieb mit
+- 1. \* von Tanksäulen
+  -  je Betrieb mit 1 bis 2 Zapfhähnen mit
+  -  je Betrieb mit 3 bis 5 Zapfhähnen mit
+  -  je Betrieb mit 6 bis 9 Zapfhähnen mit
+  -  je Betrieb mit 10 oder mehr Zapfhähnen mit
+- 2. \* von Abgasmessgeräten
+  -  je Betrieb mit 1 Gerät mit
+  -  je Betrieb mit 2 oder mehr Geräten mit
+  -  Graufilterzuschlag
+- 3. \* von anderen Messmitteln: je Betrieb mit
 
 <sup>2</sup> Die amtlichen Auslagen im Eichwesen für die Reise und für den Transport von Gewichten zur Eichung und die Kontrollen von Waagen mit einer Wiegefähigkeit bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb mehrere Waagen zu eichen, wird die Pauschale für die Waage mit der höchsten Wiegefähigkeit erhoben und für jede weitere Waage ein Zuschlag von 10% der für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit: \*
 
-- 1. bis 20 kg
-- 2. 20 kg bis 50 kg
-- 3. 50 kg bis 100 kg
-- 4. 100 kg bis 200 kg
-- 5. 200 kg bis 500 kg
-- 6. 500 kg bis 1000 kg
-- 7. 1000 kg bis 1500 kg
-- 8. 1500 kg bis 2000 kg
+- 1. \* bis 20 kg
+- 2. \* 20 kg bis 50 kg
+- 3. \* 50 kg bis 100 kg
+- 4. \* 100 kg bis 200 kg
+- 5. \* 200 kg bis 500 kg
+- 6. \* 500 kg bis 1000 kg
+- 7. \* 1000 kg bis 1500 kg
+- 8. \* 1500 kg bis 2000 kg
 
 <sup>3</sup> Die übrigen amtlichen Auslagen im Eichwesen werden nach Aufwand erhoben. \*
 
@@ -587,6 +595,24 @@ cGS 2019-23
 | 23.06.2020 | 01.07.2020 | Art. 35 Abs. 2 | geändert | 2020-18 |
 | 23.06.2020 | 01.07.2020 | Art. 35 Abs. 3 | geändert | 2020-18 |
 | 21.12.2021 | 01.01.2022 | Art. 27 Abs. 5 | eingefügt | 2021-48 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 1. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 1., a. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 1., b. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 1., c. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 1., d. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 2. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 2., a. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 2., b. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 2., c. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 1, 3. | eingefügt | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 1. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 2. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 3. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 4. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 5. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 6. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 7. | geändert | 2022-34 |
+| 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 8. | geändert | 2022-34 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -595,5 +621,23 @@ cGS 2019-23
 | Erlass | 17.09.2019 | 01.01.2020 | Erstfassung | 2019-23 |
 | Art. 27 Abs. 5 | 21.12.2021 | 01.01.2022 | eingefügt | 2021-48 |
 | Art. 35 Abs. 1 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
+| Art. 35 Abs. 1, 1. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 1, 1., a. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 1., b. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 1., c. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 1., d. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 2. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 1, 2., a. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 2., b. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 2., c. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
+| Art. 35 Abs. 1, 3. | 13.09.2022 | 01.01.2023 | eingefügt | 2022-34 |
 | Art. 35 Abs. 2 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
+| Art. 35 Abs. 2, 1. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 2. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 3. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 4. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 5. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 6. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 7. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
+| Art. 35 Abs. 2, 8. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
 | Art. 35 Abs. 3 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
