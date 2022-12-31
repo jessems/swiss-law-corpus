@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.125"
 title: "Verordnung über die Innerortsstrecken an Kantonsstrassen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211343/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Innerortsstrecken an Kantonsstrassen
-Vom 10. März 1999 (Stand 1. Januar 2022)
+Vom 10. März 1999 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 3 des Gesetzes über das kantonale Strassenwesen (Strassengesetz, StrG) vom 15. Juni 2021 1), *
@@ -59,8 +59,6 @@ Beschluss
 10.11.2021
 10.11.2021
 
-2
-
 Inkrafttreten
 01.09.2005
 01.09.2011
@@ -75,12 +73,21 @@ Ingress
 § 2 Abs. 2
 Anhang 1
 
+26.10.2022
+
+01.01.2023
+
+Anhang 1
+
+2
+
 Änderung
 geändert
 geändert
 geändert
 aufgehoben
 Name und Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2005 S. 429
@@ -88,6 +95,7 @@ AGS Fundstelle
 2021/18-21
 2021/18-21
 2021/18-21
+2022/18-13
 
 751.125
 
@@ -113,12 +121,19 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 
+Anhang 1
+
+26.10.2022
+
+01.01.2023
+
 Änderung
 geändert
 geändert
 geändert
 aufgehoben
 Name und Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2011/4-02
@@ -126,6 +141,7 @@ AGS Fundstelle
 2005 S. 429
 2021/18-21
 2021/18-21
+2022/18-13
 
 3
 
