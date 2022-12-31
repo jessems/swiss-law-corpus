@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "131.1"
 title: "Règlement d’exécution de la loi sur le droit de cité neuchâtelois"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208637/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10508"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur le droit de cité neuchâtelois
 (RLDCN)1)
 
 État au
-25 mai 2021
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la nationalité (LN), du 20 juin 20142) ;
@@ -83,13 +83,18 @@ Commission
 cantonale des
 naturalisations
 
-Art. 6 1La commission cantonale des naturalisations est nommée par le
-Conseil d'État.
+Art. 67)
+
+1
+
+Abrogé.
+
 2
 
-Elle se compose du–de la chef-fe du service cantonal de la population qui la
-préside, du–de la chef-fe du service des migrations et du–de la chef-fe du
-service de la cohésion multiculturelle.
+La commission cantonale des naturalisations se compose du-de la chef-fe du
+service cantonal de la population qui la préside, du-de la chef-fe du service des
+migrations et du-de la chef-fe du service de la cohésion multiculturelle ou de
+leurs suppléant-e-s.
 3
 
 Le secrétariat est assuré par le service cantonal de la population.
@@ -141,7 +146,7 @@ Documents à
 l'appui de la
 demande
 
-Art. 117) 1La personne qui requiert la naturalisation doit accompagner sa
+Art. 118) 1La personne qui requiert la naturalisation doit accompagner sa
 demande d'autorisation fédérale des documents originaux récents suivants :
 a) formulaire de demande de naturalisation neuchâteloise ;
 b) confirmation des données d'état civil suisse ;
@@ -150,10 +155,12 @@ exigée dans le canton ;
 
 6)
 7)
+8)
 
 2
 
 Anciennement service de la justice
+Teneur selon A du 9 novembre 2022 (FO 2022 N° 45) avec effet au1er janvier 2023
 Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019
 
 131.1
@@ -204,7 +211,7 @@ Les enquêtes relatives aux candidat-e-s de la deuxième génération peuvent
 Perception de
 l'émolument
 
-Art. 138) 1L'émolument cantonal est perçu en totalité au moment du dépôt de
+Art. 139) 1L'émolument cantonal est perçu en totalité au moment du dépôt de
 la demande de naturalisation.
 En cas de classement, en application de l’article 20 LDCN ou suite à un transfert
 de domicile dans un autre canton ou à l’étranger avant que la demande ne soit
@@ -218,7 +225,7 @@ reste dû. Le solde de l’émolument cantonal est restitué.
 Sous réserve du classement visé à l'alinéa 2, l'émolument reste entièrement
 acquis à l'État, quelle que soit l'issue de la procédure.
 
-8)
+9)
 
 Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019
 
@@ -241,7 +248,7 @@ et un rapport permettant la vérification des conditions de l'article 26 LDCN.
 
 TITRE V
 Émoluments
-Art. 169) 1Les émoluments perçus, par demande, par le canton et les
+Art. 1610) 1Les émoluments perçus, par demande, par le Canton et les
 communes sont les suivants :
 Canton
 Fr.
@@ -249,13 +256,23 @@ Fr.
 Commune
 Fr.
 
+Mineur-e à la date du dépôt de la demande
+
 650.-
 
 150.-
 
-1'500.-
+Majeur-e à la date du dépôt de la demande
+
+1’500.-
 
 150.-
+
+Couple au sens de l’alinéa 3
+
+1'900.-
+
+200.-
 
 Agrégation
 
@@ -272,10 +289,6 @@ Libération
 400.-
 
 Naturalisation ordinaire
-Personnes âgées de moins de 18 ans
-Personnes âgées de plus de 18 ans
-(demande individuelle, de couple, avec ou
-sans enfant)
 
 2
 
@@ -284,6 +297,33 @@ Outre les émoluments prévus à l'alinéa 1, les émoluments suivants peuvent
 a) pour l'enquête complémentaire : 100 francs par heure ;
 b) pour la reconsidération d'une décision : 100 francs par heure, mais au
 minimum 200 francs.
+3
+
+Peuvent déposer une demande de couple, les personnes mariées ou liées par
+un partenariat, pour autant qu’elles aient le même domicile, de même que les
+personnes non mariées vivant en concubinage depuis au moins 3 ans.
+En cas de classement partiel d’une demande de couple, en application de
+l’article 20 LDCN, l’émolument pour personnes majeures reste dû par l’autre
+conjoint-e.
+4
+
+10)
+
+4
+
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018 et A du 9 novembre 2022 (FO 2022 N° 45) avec effet au 1 er
+janvier 2023
+
+131.1
+En cas de séparation du couple avant le préavis cantonal prévu à l’article 23,
+alinéa 2 LDCN, l’émolument pour personnes majeures est dû par chaque
+conjoint-e.
+5
+
+Il n’est pas perçu d’émolument pour les enfants mineur-e-s inclus-es dans la
+demande de leur-s parent-s.
+6
 
 TITRE VI
 Dispositions finales et transitoires
@@ -293,19 +333,9 @@ antérieur
 Sont abrogés :
 
 a) l'arrêté fixant la procédure d'enquête en matière de naturalisation d'étrangers
-de la deuxième génération, du 24 février 199910) ;
-
-9)
-
-Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
-dans la FO, soit le 5 mai 2018
-10) FO 1999 N° 18
-
-4
-
-131.1
+de la deuxième génération, du 24 février 199911) ;
 b) l'arrêté fixant les émoluments prévus par la loi sur le droit de cité neuchâtelois
-à percevoir par l'Etat et les communes, du 6 juillet 201511).
+à percevoir par l'Etat et les communes, du 6 juillet 201512).
 Disposition
 transitoire
 
@@ -322,7 +352,9 @@ Art. 20 Le présent règlement est publié dans la Feuille officielle et insér�
 Recueil de la législation neuchâteloise.
 
 11)
+12)
 
+FO 1999 N° 18
 FO 2015 N° 27
 
 5
