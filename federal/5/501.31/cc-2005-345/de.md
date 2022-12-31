@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Verordnung vom 27. April 2005 über den Koordinierten Sanitätsdienst (VKSD)"
 short: "VKSD"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20160201/de/xml/fedlex-data-admin-ch-eli-cc-2005-345-20160201-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über den Koordinierten Sanitätsdienst
 
 (VKSD)
 
-vom 27. April 2005 (Stand am 1. Februar 2016)
+vom 27. April 2005 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1] <br>und Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes <br>vom 4. Oktober 2002[^2],[^3]
+gestützt auf Artikel 6 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dezember 2019[^1],[^2]
 
 verordnet:
 
@@ -40,39 +40,33 @@ Die KSD-Partner planen und bereiten den Einsatz der verfügbaren Mittel für all
 
 # 2. Abschnitt: Organisation des Koordinierten Sanitätsdienstes
 
-###### Art. 3 Beauftragter des Bundesrates für den KSD
+###### Art. 3[^3] Leitung des KSD
 
-<sup>1</sup> Die Leitung des KSD obliegt dem Beauftragten des Bundesrates für den KSD (Beauftragter KSD).
+Die Leitung des KSD obliegt dem Bundesamt für Bevölkerungsschutz (BABS).
 
-<sup>2</sup> Der Bundesrat wählt den Beauftragten KSD. Der Beauftragte KSD ist in dieser Funktion direkt dem Bundesrat unterstellt.
+###### Art. 4 Aufgaben des BABS in Bezug auf den KSD[^4]
 
-<sup>3</sup> Der Beauftragte KSD ist organisatorisch dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport angegliedert.
-
-###### Art. 4 Aufgaben des Beauftragten KSD
-
-Der Beauftragte KSD hat folgende Aufgaben:
+Das BABS hat in Bezug auf den KSD folgende Aufgaben:[^5]
 
 - a. Er erstellt eine konsolidierte Risikoanalyse, informiert die zuständigen Behörden und empfiehlt geeignete Massnahmen zur Prävention, Bewältigung und Begrenzung der Risiken.
 - b. Er leitet die Leitungskonferenz KSD und das sanitätsdienstliche Koordinationsgremium (SANKO).
 - c. Er erarbeitet das Konzept über den Koordinierten Sanitätsdienst sowie weitere Konzepte für spezielle sanitätsdienstliche Fachbereiche und passt sie bei Bedarf an.
 - d. Er kann eine aktualisierte Gesamtübersicht über verfügbare Ressourcen im Gesundheitswesen Schweiz erstellen und stellt sie den KSD-Partnern für die Vorbereitung und den Einsatz zur Verfügung.
-- e.[^4] Er fördert und koordiniert die Aus-, Weiter- und Fortbildung der Kader und Spezialisten der KSD-Partner in den sanitätsdienstlichen Bereichen sowie im Bereich der Tierseuchenbekämpfung.
+- e.[^6] Er fördert und koordiniert die Aus-, Weiter- und Fortbildung der Kader und Spezialisten der KSD-Partner in den sanitätsdienstlichen Bereichen sowie im Bereich der Tierseuchenbekämpfung.
 - f. Er schlägt den Behörden des Bundes und der Kantone rechtliche und organisatorische Massnahmen in bestimmten sanitätsdienstlichen Bereichen vor.
 - g. Er informiert den Bundesrat periodisch über den Stand der Vorbereitung des Koordinierten Sanitätsdienstes.
 - h. Er sorgt für einen ökonomischen Einsatz der Ressourcen des KSD.
-- i.[^5] Er koordiniert die Massnahmen von militärischen Stellen zur Prävention und Bekämpfung der Ausbreitung von Tierseuchen mit den Massnahmen der zivilen Stellen.
+- i.[^7] Er koordiniert die Massnahmen von militärischen Stellen zur Prävention und Bekämpfung der Ausbreitung von Tierseuchen mit den Massnahmen der zivilen Stellen.
 
-###### Art. 5 Kontakt mit Bund und Kantonen
+###### Art. 5[^8]
 
-Der Beauftragte KSD ist ermächtigt, mit den zivilen und militärischen Stellen des Bundes und der Kantone direkt zu verkehren.
+###### Art. 6[^9] Bearbeitung von Daten
 
-###### Art. 6[^6] Bearbeitung von Daten
-
-Der Beauftragte KSD bearbeitet Personendaten für den KSD nach Artikel 35 der Verordnung vom 16. Dezember 2009[^7] über die militärischen Informationssysteme.
+Das BABS[^10] bearbeitet Personendaten für den KSD nach Artikel 35 der Verordnung vom 16. Dezember 2009[^11] über die militärischen Informationssysteme.
 
 ###### Art. 7 Beteiligte Institutionen
 
-Der Beauftragte KSD wird auf Stufe Bund durch folgende Institutionen unterstützt:
+Das BABS wird auf Stufe Bund durch folgende Institutionen unterstützt:
 
 - a. Leitungskonferenz KSD;
 - b. SANKO;
@@ -80,13 +74,13 @@ Der Beauftragte KSD wird auf Stufe Bund durch folgende Institutionen unterstütz
 
 ###### Art. 8 Leitungskonferenz KSD
 
-<sup>1</sup> Die Leitungskonferenz KSD berät den Beauftragten KSD in allen sanitätsdienstlichen Koordinationsbelangen und unterstützt ihn bei der Umsetzung der Koordination.
+<sup>1</sup> Die Leitungskonferenz KSD berät das BABS in allen sanitätsdienstlichen Koordinationsbelangen und unterstützt es bei der Umsetzung der Koordination.
 
-<sup>2</sup> Der Beauftragte KSD ernennt die Mitglieder der Leitungskonferenz KSD auf Vorschlag aller KSD-Partner. Die Mitglieder werden aus den Reihen aller wichtigen KSD-Partner ausgewählt.
+<sup>2</sup> Das BABS ernennt die Mitglieder der Leitungskonferenz KSD auf Vorschlag aller KSD-Partner. Die Mitglieder werden aus den Reihen aller wichtigen KSD-Partner ausgewählt.
 
 ###### Art. 9 SANKO
 
-<sup>1</sup> Das SANKO unterstützt den Beauftragten KSD in allen sanitätsdienstlichen Fragen und Belangen und berät ihn bei Aufgaben von strategischer Bedeutung.
+<sup>1</sup> Das SANKO unterstützt das BABS in allen sanitätsdienstlichen Fragen und Belangen und berät es bei Aufgaben von strategischer Bedeutung.
 
 <sup>2</sup>
 
@@ -98,50 +92,35 @@ Mitglieder des SANKO sind von Amtes wegen:
 - d. ein Vertreter des Bundesamtes für Bevölkerungsschutz;
 - e. ein Vertreter des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen;
 - f. ein Vertreter des Führungsstabes der Armee;
-- g. der Chef Geschäftsstelle.[^8]
+- g. der Chef Geschäftsstelle.[^12]
 
-<sup>2bis</sup> Die übrigen Mitglieder des SANKO werden vom Beauftragten KSD auf Vorschlag und im Einvernehmen mit der Leitungskonferenz KSD aus den Vertretern der KSD-Partner ernannt.[^9]
+<sup>2bis</sup> Die übrigen Mitglieder des SANKO werden vom BABS auf Vorschlag und im Einvernehmen mit der Leitungskonferenz KSD aus den Vertretern der KSD-Partner ernannt.[^13]
 
 <sup>3</sup> Das SANKO übernimmt auf Anordnung des Bundesrates auf Stufe Bund die Koordination bei besonderen und ausserordentlichen Lagen sowie im Fall eines bewaffneten Konflikts. Es verfügt zu diesem Zweck über einen ständigen Kernstab.
 
-<sup>4</sup> Der Beauftragte KSD kann bei Bedarf Expertinnen und Experten zur Mitarbeit im SANKO beiziehen.
+<sup>4</sup> Das BABS kann bei Bedarf Expertinnen und Experten zur Mitarbeit im SANKO beiziehen.
 
 ###### Art. 10 Fachgruppen
 
-Der Beauftragte KSD kann bei Bedarf ständige oder nicht ständige Fachgruppen zur Bearbeitung von bestimmten Fragen aus verschiedenen Fachbereichen schaffen, die ihn in seinen Tätigkeiten unterstützen.
+Das BABS kann bei Bedarf ständige oder nicht ständige Fachgruppen zur Bearbeitung von bestimmten Fragen aus verschiedenen Fachbereichen schaffen, die es in seinen Tätigkeiten unterstützen.
 
-###### Art. 11 Geschäftsstelle KSD
+###### Art. 11[^14] Geschäftsstelle KSD
 
-<sup>1</sup> Der Beauftragte KSD verfügt über eine Geschäftsstelle KSD.
+<sup>1</sup> Das BABS führt die Geschäftsstelle KSD.
 
-<sup>2</sup> Die Geschäftsstelle KSD ist ihm direkt unterstellt.
+<sup>2</sup> Die Geschäftsstelle KSD führt das Sekretariat der Leitungskonferenz KSD, des SANKO und der Fachgruppen.
 
-<sup>3</sup> Sie führt das Sekretariat des Beauftragten KSD, der Leitungskonferenz KSD, des SANKO und der Fachgruppen.
+# 3. Abschnitt:[^15] Notfall- und katastrophenmedizinische Ausbildung
 
-<sup>4</sup> Der Beauftragte KSD verfügt in der Geschäftsstelle KSD über die ihm von der organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
+###### Art. 12
 
-# 3. Abschnitt: Kompetenzzentrum für Militär- und Katastrophenmedizin[^10]
+<sup>1</sup> Das BABS fördert und koordiniert die Zusammenarbeit in der notfall- und katastrophenmedizinischen Ausbildung.
 
-###### Art. 12 Militär- und katastrophenmedizinische Ausbildungszusammenarbeit
+<sup>2</sup> Für die Zusammenarbeit mit Stellen ausserhalb der Bundesverwaltung kann das BABS Leistungsverträge abschliessen.
 
-<sup>1</sup> Der Beauftragte KSD fördert und koordiniert die militär- und katastrophenmedizinische Ausbildungszusammenarbeit.
+###### Art. 13
 
-<sup>2</sup>
-
-Das Kompetenzzentrum für Militär- und Katastrophenmedizin wird unterstützt:[^11]
-
-- a. für die Weiter- und Fortbildung von Angehörigen universitärer Medizinalberufe sowie weiteren Angehörigen von Gesundheitsberufen, welche im Sanitätsdienst der Armee, in einer anderen Partnerorganisation des KSD oder im Schweizerischen Korps für humanitäre Hilfe in einer Kaderfunktion tätig sind;
-- b. für die Förderung der militär- und katastrophenmedizinischen Forschung.
-
-<sup>3</sup> Für die Zusammenarbeit mit Stellen ausserhalb der Bundesverwaltung kann der Beauftragte KSD Leistungsverträge abschliessen.
-
-###### Art. 13[^12] Geschäftsstelle
-
-<sup>1</sup> Dem Beauftragten KSD wird für die Leitung des Kompetenzzentrums für Militär‑ und Katastrophenmedizin eine Geschäftsstelle zur Verfügung gestellt. Die Geschäftsstelle ist ihm direkt unterstellt.
-
-<sup>2</sup> Die Geschäftsstelle erledigt Aufgaben und Arbeiten des Beauftragten KSD und weiterer Stellen des Kompetenzzentrums. Zu diesem Zweck verkehrt sie direkt mit zivilen und militärischen Behörden und Stellen sowie privaten Organisationen und Institutionen.
-
-<sup>3</sup> Der Beauftragte KSD verfügt in der Geschäftsstelle über die ihm von der organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
+Aufgehoben
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -149,29 +128,32 @@ Das Kompetenzzentrum für Militär- und Katastrophenmedizin wird unterstützt:[^
 
 Es werden aufgehoben:
 
-- 1. Verordnung vom 1. September 1976[^13] über die Vorbereitung des Koordinierten Sanitätsdienstes;
-- 2. Verordnung vom 18. Juni 1984[^14] über das Eidgenössische Sanitätsdienstliche Koordinationsorgan.
+- 1. Verordnung vom 1. September 1976[^16] über die Vorbereitung des Koordinierten Sanitätsdienstes;
+- 2. Verordnung vom 18. Juni 1984[^17] über das Eidgenössische Sanitätsdienstliche Koordinationsorgan.
 
 ###### Art. 15 Änderung bisherigen Rechts
 
-…[^15]
+…[^18]
 
 ###### Art. 16 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2005 in Kraft.
 
-[^1]: SR 510.10
-[^2]: SR 520.1
-[^3]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^4]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
-[^5]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
-[^6]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^7]: SR 510.911
-[^8]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
-[^9]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
-[^10]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^11]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^12]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^13]: [AS 1976 1837, 1994 135]
-[^14]: [AS 1984 689]
-[^15]: Die Änderung kann unter AS 2005 2119 konsultiert werden.
+[^1]: SR 520.1
+[^2]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^3]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^4]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^5]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^6]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^7]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^8]: Aufgehoben durch Ziff. I der V vom 23. Sept. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 570).
+[^9]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^10]: Ausdruck gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570). Die Anpassung wurde im ganzen Erlass berücksichtigt.
+[^11]: SR 510.911
+[^12]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^13]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^14]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^15]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^16]: [AS 1976 1837; 1994 135]
+[^17]: [AS 1984 689]
+[^18]: Die Änderung kann unter AS 2005 2119 konsultiert werden.
