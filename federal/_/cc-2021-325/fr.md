@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20221201-fr-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (État le 1<sup>er</sup> décembre 2022)
+du 4 juin 2021 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -560,7 +560,9 @@ Les certificats suivants conservent leur ancienne durée de validité:
 
 ###### Art. 35 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 7 juin 2021 à 0 h 00 et a effet jusqu’au 31 décembre 2022.
+<sup>1</sup> La présente ordonnance entre en vigueur le 7 juin 2021 à 0 h 00 et a effet jusqu’au 31 décembre 2022.
+
+<sup>2</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 août 2023.[^77]
 
 Annexe 1
 
@@ -623,7 +625,7 @@ Annexe 2
   - a.
     l’infection a été confirmée par l’une des analyses suivantes:
     - 1. résultat positif d’une analyse de biologie moléculaire pour le SARS-CoV-2,
-    - 2. résultat positif d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID‑19 du 19 juin 2020[^77],
+    - 2. résultat positif d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID‑19 du 19 juin 2020[^78],
     - 3. résultat positif d’une analyse des anticorps contre le SARS-CoV-2;
   - b. pour les cas visés à la let. a, ch. 1 et 2, l’écart entre le prélèvement de l’échantillon et la vaccination est d’au moins 28 jours.
 - 3.1.3 Les doses de vaccin comptent aussi comme rappel lorsqu’elles sont administrées à des personnes immunosupprimées en dehors des programmes de vaccination visés dans cette ordonnance dans le but d’obtenir une primovaccination efficace.
@@ -692,7 +694,7 @@ Annexe 2
 
 3.5 Combinaison de vaccins (vaccinations hétérologues)
 
-- 3.5.1 Les vaccins qui disposent d’une autorisation en Suisse ou d’une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n° 726/2004<sup>[^78]</sup> peuvent être librement combinés pour la primovaccination.
+- 3.5.1 Les vaccins qui disposent d’une autorisation en Suisse ou d’une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n° 726/2004<sup>[^79]</sup> peuvent être librement combinés pour la primovaccination.
 - 3.5.2 Les vaccins visés aux ch. 3.2 et 3.3 peuvent être combinés, en tant que vaccination de rappel avec chaque primovaccination. Ceci s’applique aussi aux combinaisons de vaccins avec complément de vaccination au sens du ch. 3.4.
 
 3.6 Produits sous licence reconnus
@@ -760,7 +762,7 @@ Annexe 5
 
 ## 1 Certificats reconnus établis par un État membre de l’UE <br>ou de l’AELE
 
-- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^79] et aux actes juridiques de l’UE qui en découlent.
+- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^80] et aux actes juridiques de l’UE qui en découlent.
 - 1.2
   Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour les vaccins suivants:
   - a. les vaccins ayant obtenu une autorisation de l’Agence européenne des médicaments pour l’UE;
@@ -828,15 +830,15 @@ Annexe 6
 
 # Catégories d’accès
 
-- 1. «3G»: accès pour les personnes disposant d’un certificat de vaccination, de guérison ou de test, ou d’un certificat de dérogation au sens de l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^80],
-- 2. «2G»: accès pour les personnes disposant d’un certificat de vaccination ou de guérison, ou d’un certificat de dérogation au sens de l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^81].
+- 1. «3G»: accès pour les personnes disposant d’un certificat de vaccination, de guérison ou de test, ou d’un certificat de dérogation au sens de l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^81],
+- 2. «2G»: accès pour les personnes disposant d’un certificat de vaccination ou de guérison, ou d’un certificat de dérogation au sens de l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^82].
 - 3.
   «2G+»: accès pour les personnes disposant:
   - a. d’un certificat de vaccination ou de guérison, et d’un certificat de test;
   - b. d’un certificat de vaccination dont la date de début de validité ne remonte pas à plus de 120 jours;
-  - c. d’un certificat de guérison dont la date de début de validité ne remonte pas à plus de 120 jours et qui n’a pas été établi sur la base d’un test positif aux anticorps visé à l’art. 16, al. 3, dans la version du 3 novembre 2021[^82], ou
-  - d. d’un certificat de dérogation visé à l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^83].
-- 4. «certificat de test»: accès pour les personnes disposant d’un certificat de test ou d’un certificat de dérogation visé à l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^84].
+  - c. d’un certificat de guérison dont la date de début de validité ne remonte pas à plus de 120 jours et qui n’a pas été établi sur la base d’un test positif aux anticorps visé à l’art. 16, al. 3, dans la version du 3 novembre 2021[^83], ou
+  - d. d’un certificat de dérogation visé à l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^84].
+- 4. «certificat de test»: accès pour les personnes disposant d’un certificat de test ou d’un certificat de dérogation visé à l’art. 1, let. a, ch. 4, dans la version du 3 novembre 2021[^85].
 
 [^1]: RS 818.102
 [^2]: Introduit par le ch. I de l’O du 3 nov. 2021 (RO 2021 653). Abrogé par le ch. I de l’O du 16 fév. 2022 (Expiration des certificats dont la validité est limitée à la Suisse), avec effet au 17 fév. 2022 (RO 2022 99).
@@ -914,11 +916,12 @@ Annexe 6
 [^74]: RO 2022 20
 [^75]: RO 2021 653
 [^76]: RO 2021 653, 813
-[^77]: RS 818.101.24
-[^78]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) 2019/5, JO L 4 du 7.1.2019, p. 24
-[^79]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1; modifié par le Règlement (UE) 2022/1034, JO L 173 du 30.6.2022, p. 37.
-[^80]: RO 2021 653, 813
+[^77]: Introduit par le ch. I de l’O du 21 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 837).
+[^78]: RS 818.101.24
+[^79]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) 2019/5, JO L 4 du 7.1.2019, p. 24
+[^80]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1; modifié par le Règlement (UE) 2022/1034, JO L 173 du 30.6.2022, p. 37.
 [^81]: RO 2021 653, 813
-[^82]: RO 2021 653
-[^83]: RO 2021 653, 813
+[^82]: RO 2021 653, 813
+[^83]: RO 2021 653
 [^84]: RO 2021 653, 813
+[^85]: RO 2021 653, 813
