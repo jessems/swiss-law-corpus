@@ -1,32 +1,33 @@
 ---
 jurisdiction: "TI"
 number: "173.320"
-title: "Decreto esecutivo sull’indennità di rincaro 2022"
+title: "Decreto esecutivo sull’adeguamento degli stipendi al rincaro 2023"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211312/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223634/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20134"
 format: "pdf"
 ---
 
 173.320
-
 Decreto esecutivo
-sull’indennità di rincaro 2022
-(del 7 dicembre 2021)
+sull’adeguamento degli stipendi al rincaro 2023
+del 21 dicembre 2022 (stato 1° gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli articoli 5 cpv. 1 e 44 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 23
-gennaio 2017 (LStip);
-visto l’art. 1 della legge sugli onorari dei magistrati del 14 maggio 1973,
-considerato il seguente dato:
-indice nazionale dei prezzi al consumo del punti
-mese di novembre 2021 (tabella 2010)
-99.7
+visti gli articoli 5 e 44 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio
+2017 (LStip);
+visto l’articolo 1 della legge sugli onorari dei magistrati del 14 maggio 1973;
+considerati i seguenti dati: indice nazionale dei prezzi al consumo del mese
+punti 99.70
+di novembre 2021 (tabella 2010)
+indice nazionale dei prezzi al consumo del mese
+punti 102.70
+di novembre 2022 (tabella 2010)
 decreta:
 Art. 1
 
-Per il 2022 non è riconosciuto alcun rincaro.
+Gli stipendi al 1° gennaio 2022 sono aumentati dal 1° gennaio 2023 del 2.5%.
 
 Art. 2
 Classe
@@ -51,94 +52,32 @@ Classe
 19
 20
 
-Gli stipendi per il 2022 sono così definiti:
+Gli stipendi per il 2023 sono così definiti:
 Minimo
 Massimo
-fr.
-40’610.–
-fr.
-62’133.–
-fr.
-45’963.–
-fr.
-70’692.–
-fr.
-51’213.–
-fr.
-79’175.–
-fr.
-56’369.–
-fr.
-87’598.–
-fr.
-61’446.–
-fr.
-96’278.–
-fr.
-66’454.–
-fr. 104’332.–
-fr.
-71’405.–
-fr. 112’677.–
-fr.
-76’312.–
-fr. 121’031.–
-fr.
-81’187.–
-fr. 129’412.–
-fr.
-86’041.–
-fr. 137’838.–
-fr.
-90’887.–
-fr. 146’328.–
-fr.
-95’737.–
-fr. 154’349.–
-fr. 100’602.–
-fr. 162’416.–
-fr. 105’495.–
-fr. 170’550.–
-fr. 110’427.–
-fr. 178’769.–
-fr. 115’411.–
-fr. 187’095.–
-fr. 120’459.–
-fr. 195’545.–
-fr. 125’583.–
-fr. 204’142.–
-fr. 130’794.–
-fr. 212’902.–
-fr. 136’105.–
-fr. 221’851.–
+fr. 41’625.fr. 63’686.fr. 47’112.fr. 72’459.fr. 52’493.fr. 81’154.fr. 57’779.fr. 89’788.fr. 62’982.fr. 98’685.fr. 68’115.fr. 106’941.fr. 73’190.fr. 115’494.fr. 78’220.fr. 124’057.fr. 83’217.fr. 132’647.fr. 88’192.fr. 141’283.fr. 93’159.fr. 149’986.fr. 98’131.fr. 158’208.fr. 103’117.fr. 166’477.fr. 108’133.fr. 174’814.fr. 113’188.fr. 183’238.fr. 118’296.fr. 191’772.fr. 123’471.fr. 200’433.fr. 128’723.fr. 209’246.fr. 134’064.fr. 218’226.fr. 139’508.fr. 227’397.-
 
 Art. 3
-Gli onorari dei magistrati per il 2022 sono così definiti:
+Gli onorari dei magistrati per il 2023 sono così definiti:
 Giudici del Tribunale di appello
 Procuratore generale
 Procuratori generali sostituti
 Giudici dei provvedimenti coercitivi
 Procuratori pubblici
-Pretori, presidente della Pretura penale, presidente del Tribunale
-di espropriazione e magistrato dei minorenni
+Pretori, presidente della Pretura penale, presidente del Tribunale di
+espropriazione e magistrato dei minorenni
 Sostituto magistrato dei minorenni
 Pretore aggiunto
 
-fr. 214’908.–
-fr. 213’242.–
-fr. 208’244.–
-fr. 208’244.–
-fr. 204’912.–
-fr. 197’415.–
-fr. 166’595.–
-fr. 144’938.–
+fr. 220’281.fr. 218’573.fr. 213'450.fr. 213'450.fr. 210'035.fr. 202’350.fr. 170'760.fr. 148'561.-
 
 Art. 4
-Le pensioni base dei magistrati pensionati entrati in carica prima del 1° gennaio 1986 e dei
-loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro superstiti, acquisite al 31
-dicembre 2021, rimangono invariate.
+
+Gli onorari lordi annui dei Consiglieri di Stato non sono adeguati al rincaro.
+
 Art. 5
-Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore il 1° gennaio 2022.
-Pubblicato nel BU 2021, 366.
+
+Il presente decreto esecutivo entra in vigore il 1° gennaio 2023.
+
+Pubblicato nel BU 2022, 329.
 1
