@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.12"
 title: "Beschluss über die einsprache- und beschwerdeberechtigten kantonalen Vereinigungen, die nicht einer Vereinigung nationaler Bedeutung angehören"
 lang: "fr"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.12/versions/5332/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.12/versions/8693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6381"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté désignant les associations cantonales, non affiliées à une association d'importance nationale, habilitées à former opposition et recours
 
-du 23.02.2010 (version entrée en vigueur le 01.04.2017)
+du 23.02.2010 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,10 +27,11 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Sur la base de leurs statuts, ont qualité pour former opposition et recours, en application de la loi sur l'aménagement du territoire et les constructions, les associations suivantes:
+<sup>1</sup> Sur la base de leurs statuts, ont qualité pour former opposition et recours, en application de la loi sur l'aménagement du territoire et les constructions[^1], les associations suivantes:
 
 - a) Pro Fribourg;
-- b) Kultur Natur Deutschfreiburg.
+- b) Kultur Natur Deutschfreiburg;
+- c) PRO VELO Fribourg/Freiburg.
 
 ###### Art. 2
 
@@ -46,6 +47,8 @@ Arrête:
 |---|---|---|---|---|
 | 23.02.2010 | Acte | acte de base | 01.01.2010 | 2010_029 |
 | 09.10.2017 | Art. 1 | modifié | 01.04.2017 | 2017_080 |
+| 20.12.2022 | Art. 1 al. 1, b) | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 1 al. 1, c) | introduit | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
@@ -53,3 +56,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 23.02.2010 | 01.01.2010 | 2010_029 |
 | Art. 1 | modifié | 09.10.2017 | 01.04.2017 | 2017_080 |
+| Art. 1 al. 1, b) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
+| Art. 1 al. 1, c) | introduit | 20.12.2022 | 01.01.2023 | 2022_147 |
+
+[^1]: RSF 710.1
