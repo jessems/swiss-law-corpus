@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202050/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -15,30 +15,28 @@ format: "pdf"
 
 Verordnung
 über das Grundstückdateninformationssystem (GRUDIS-Verordnung)
-vom 18.12.2002 (Stand 01.01.2020)
+vom 18.12.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 bis 30 der Grundbuchverordnung des Bundesrates vom
 23. September 2011 (GBV1)), die Artikel 25, 34 und 36 der Verordnung des
 Bundesrates vom 18. November 1992 über die amtliche Vermessung (VAV) 2),
 Artikel 46 Absatz 2 Buchstabe c des Gesetzes vom 15. Januar 1996 über die
-amtliche Vermessung (AVG)3), die Artikel 155 und 215 des Steuergesetzes vom
-21. Mai 2000 (StG)4),
+amtliche Vermessung (AVG)3), die Artikel 155 und 215 des Steuergesetzes
+vom 21. Mai 2000 (StG)4),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion, der Finanzdirektion
 und der Bau-, Verkehrs- und Energiedirektion, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Der Kanton betreibt ein Grundstückdateninformationssystem (GRUDIS).
 2
 
 Die Verordnung regelt die Bekanntgabe von Daten aus GRUDIS. *
 
-Art. 2
-Zweck
+Art. 2 Zweck
 1
 GRUDIS dient Behörden des Kantons, der Gemeinden und des Bundes bei
 der Erfüllung ihrer gesetzlichen Aufgaben als Informationssystem im Bereich
@@ -77,12 +75,8 @@ Private, soweit sie in Erfüllung der ihnen übertragenen öffentlich-rechtliche
 d * Verwaltungs- und Justizbehörden des Bundes.
 3
 …*
-Art. 3 *
-
-…
-
-Art. 4
-Dateninhaberinnen
+Art. 3 * …
+Art. 4 Dateninhaberinnen
 1
 Inhaberin der Daten der amtlichen Bewertung und der Zentralen Personenverwaltung ist die Finanzdirektion.
 2
@@ -93,31 +87,29 @@ für Inneres und Justiz. *
 
 Inhaberin der Daten des Grundbuchs ist die Direktion für Inneres und Justiz. *
 
-Art. 5
-Verantwortung
+Art. 5 Verantwortung
 1
 Die Dateninhaberinnen gemäss Artikel 4 sind verantwortlich für ihre Daten.
 2
 
-Die Gesamtverantwortung im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom 19. Februar 19862) trägt der Regierungsrat.
-Art. 6 *
-
-…
+Die Gesamtverantwortung im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom 19. Februar 19866) trägt der Regierungsrat.
+Art. 6 * …
 
 2 Daten des Informationssystems
 Art. 7 *
 1
 GRUDIS bezieht die im Anhang 1 umschriebenen Daten.
-Art. 8–10 * …
+Art. 8–10 *
+
+…
 
 3 Zugriff auf das Informationssystem
-Art. 11
-Datenzugriff
+Art. 11 Datenzugriff
 1
 Die Behörden haben nur auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Der Umfang der Zugriffsrechte richtet
 sich nach den jeweiligen gesetzlichen Grundlagen.
 
-2)
+6)
 
 BSG 152.04
 
@@ -125,74 +117,66 @@ BSG 152.04
 
 215.321.5
 
-Art. 11a * Banken und ihnen gleichgestellte Institutionen *
+Art. 11a *
+Banken und ihnen gleichgestellte Institutionen *
 1
-Banken, die dem schweizerischen Datenschutzrecht unterstehen und über
-eine Bewilligung gemäss Artikel 3 Absatz 1 des Bundesgesetzes vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG 1)) verfügen, können zur Bearbeitung von Kreditgesuchen und -verträgen betreffend
-grundpfandgesicherte Darlehen online auf GRUDIS zugreifen. Das Zugriffsrecht erstreckt sich sinngemäss auf diejenigen Daten, die sich aus einem
-Grundbuchauszug im Sinne von Artikel 31 und 32 GBV ergeben. *
+Banken, die dem schweizerischen Datenschutzrecht unterstehen und über eine Bewilligung gemäss Artikel 3 Absatz 1 des Bundesgesetzes vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG 7)) verfügen,
+können zur Bearbeitung von Kreditgesuchen und -verträgen betreffend grundpfandgesicherte Darlehen online auf GRUDIS zugreifen. Das Zugriffsrecht erstreckt sich sinngemäss auf diejenigen Daten, die sich aus einem Grundbuchauszug im Sinne von Artikel 31 und 32 GBV ergeben. *
 2
 
 Die Pensionskassen und die Versicherungen werden den Banken gleichgestellt. *
-Art. 11b * Forschung und Entwicklung
+Art. 11b *
+Forschung und Entwicklung
 1
 Universitäten, Fachhochschulen und vergleichbaren Bildungseinrichtungen
 kann auf begründetes Gesuch hin zu wissenschaftlichen Forschungszwecken
 ein Zugriffsrecht auf GRUDIS erteilt werden. Das Gesuch muss grundlegende
 Angaben zum wissenschaftlichen Forschungsprojekt, dessen geografischer
 Ausdehnung sowie dessen zeitliche Dauer enthalten. Im Gesuch ist zu begründen, auf welche Daten gemäss Anhang 1 dieser Verordnung ein Zugriff notwendig ist. Artikel 15 des kantonalen Datenschutzgesetzes vom 19. Februar
-1986 (KDSG2)) bleibt vorbehalten.
+1986 (KDSG8)) bleibt vorbehalten.
 2
 
 Für die Weiterentwicklung, den Betrieb und den Support von GRUDIS kann
-auf Gesuch kantonalen Behörden oder Dritten ein Zugriffsrecht auf GRUDIS erteilt werden.
+auf Gesuch kantonalen Behörden oder Dritten ein Zugriffsrecht auf GRUDIS
+erteilt werden.
 3
 
 Die Gesuche sind bei der in Artikel 15 bezeichneten Stelle einzureichen.
 
-Art. 12
-Abrufverfahren
+Art. 12 Abrufverfahren
 1
 Die zuständigen Behörden dürfen im Abrufverfahren auf GRUDIS zugreifen:
-a*
-b*
-c*
-d*
-e*
-f*
-1)
-2)
-
-für die Registerführung, die Veranlagung und den Bezug der Steuern und
+a * für die Registerführung, die Veranlagung und den Bezug der Steuern und
 Abgaben,
-für den Aufbau und Betrieb eines geografischen Informationssystems,
-für die Grundbuchführung und deren Aufsicht,
-für die Ersterhebung, Erneuerung und Nachführung sowie den Unterhalt
+b * für den Aufbau und Betrieb eines geografischen Informationssystems,
+c * für die Grundbuchführung und deren Aufsicht,
+d * für die Ersterhebung, Erneuerung und Nachführung sowie den Unterhalt
 der amtlichen Vermessung und deren Aufsicht,
-für die obligatorische Versicherung der Gebäude,
-für die Kantons-, Regional- und Ortsplanung,
+e * für die obligatorische Versicherung der Gebäude,
+f * für die Kantons-, Regional- und Ortsplanung,
+7)
+8)
 
 SR 952.0
 BSG 152.04
 
 215.321.5
-g*
 
 4
 
-für die Projektierung, den Bau, den Betrieb und die Beaufsichtigung von
+g * für die Projektierung, den Bau, den Betrieb und die Beaufsichtigung von
 Anlagen des privaten und öffentlichen Verkehrs sowie der Versorgungs-,
 der Entsorgungs- und der Schutzanlagen,
 h * für die Gewährung landwirtschaftlicher und ökologischer Beiträge und
 Darlehen,
 i * für die Wahrnehmung von bau- und umweltrechtlichen sowie von naturschützerischen Aufgaben,
 k * für die Wahrung von Polizeiaufgaben nach Artikel 1 Absatz 1 Buchstabe a
-bis e und Absatz 2 des Polizeigesetzes vom 8. Juni 1997 (PolG)1),
+bis e und Absatz 2 des Polizeigesetzes vom 8. Juni 1997 (PolG)9),
 l * zur Erfüllung der Aufgaben gemäss dem Bundesgesetz vom 11. April
-1889 über Schuldbetreibung und Konkurs (SchKG)2) und der Verordnung
+1889 über Schuldbetreibung und Konkurs (SchKG)10) und der Verordnung
 des Bundesgerichtes vom 23. April 1920 über die Zwangsverwertung von
-Grundstücken (VZG)3),
-m * für die Beurteilung von Gesuchen im Zusammenhang mit dem Bundesgesetz vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB) 4),
+Grundstücken (VZG)11),
+m * für die Beurteilung von Gesuchen im Zusammenhang mit dem Bundesgesetz vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)12),
 n * für die Verwaltungs-, Zivil- und Strafjustiz,
 o * für die Handelsregisterführung und deren Aufsicht,
 p * für die Förderung der Wirtschaft,
@@ -201,24 +185,24 @@ r * für die Erfüllung der Aufgaben in der Denkmalpflege, Archäologie und im
 Kulturgüterschutz,
 s * für die Gewährung von grundpfandgesicherten Darlehen und Vorbezügen
 gemäss dem Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-,
-Hinterlassenen und Invalidenvorsorge (BVG5)) durch Vorsorgeeinrichtungen des bernischen öffentlichen Rechts,
+Hinterlassenen und Invalidenvorsorge (BVG13)) durch Vorsorgeeinrichtungen des bernischen öffentlichen Rechts,
 t * für die Festsetzung und Ausrichtung von Leistungen gemäss dem Einführungsgesetz vom 27. November 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(EG ELG)6),
+(EG ELG)14),
 u * für die Errichtung von Urkunden über bernische Grundstücke durch Notarinnen und Notare, die im Notariatsregister des Kantons Bern eingetragen
 sind,
-1)
-2)
-3)
-4)
-5)
-6)
+9)
 
 BSG 551.1
 SR 281.1
 SR 281.42
+12)
 SR 211.412.11
+13)
 SR 831.40
+14)
 BSG 841.31
+10)
+11)
 
 5
 
@@ -228,17 +212,17 @@ v*
 
 für die Erfüllung der Aufgaben der Vermögensverwaltung im Kindes- und
 Erwachsenenschutzrecht gemäss dem Schweizerischen Zivilgesetzbuch
-(ZGB)1), dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)2) und der Verordnung des Bundesrates vom 4.
+(ZGB)15), dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)16) und der Verordnung des Bundesrates vom 4.
 Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft
-oder Vormundschaft (VBVV)3),
-w * für die Erfüllung des Prüf- und Beratungsauftrages der Finanzkontrolle gemäss Artikel 15 bis 17 des Gesetzes vom 1. Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG)4).
-x * für den Vollzug des eidgenössischen Wohnbau- und Eigentumsförderungsgesetzes vom 4. Oktober 1974 (WEG) 5) und des Gesetzes vom 7.
-Februar 1978 über die Verbesserung des Wohnungsangebotes 6).
+oder Vormundschaft (VBVV)17),
+w * für die Erfüllung der Aufgaben der Finanzkontrolle gemäss Artikel 13 bis
+17 des Kantonalen Finanzkontrollgesetzes vom 7. März 2022 (KFKG)18),
+x * für den Vollzug des eidgenössischen Wohnbau- und Eigentumsförderungsgesetzes vom 4. Oktober 1974 (WEG)19) und des Gesetzes vom 7.
+Februar 1978 über die Verbesserung des Wohnungsangebotes20).
 2
 Behörden des Kantons und der Gemeinden, deren Tätigkeit nicht in Absatz 1
 umschrieben ist, können das Benutzerprofil 11 (Anhang 1) beantragen. *
-Art. 13
-Benutzerprofile
+Art. 13 Benutzerprofile
 1
 Die Profile umschreiben die Zugriffsrechte. Sie sind im Anhang 1 (Benutzerprofile) und im Anhang 2 (Zuordnung der Benutzerprofile) aufgeführt. *
 2
@@ -254,24 +238,26 @@ werden. *
 Dritten gemäss Artikel 11b wird ein individuelles Profil errichtet, welches nur
 das Zugriffsrecht auf jene Daten ermöglicht, die für die Erreichung des geltend
 gemachten Zwecks unmittelbar notwendig sind. *
-Art. 13a * Gemeinden
+Art. 13a *
+Gemeinden
 1
 Die Zugriffsrechte der Aufgabenträger auf Stufe Gemeinde erstrecken sich in
 der Regel auf die Daten des Gemeindegebietes. Sofern es für die Erfüllung der
 Aufgabe notwendig ist, kann der Zugriff ausgedehnt werden.
-1)
-2)
-3)
-4)
-5)
-6)
+
+15)
 
 SR 210
 BSG 213.316
 SR 211.223.11
+18)
 BSG 622.1
+19)
 SR 843
+20)
 BSG 854.1
+16)
+17)
 
 215.321.5
 
@@ -282,10 +268,8 @@ BSG 854.1
 Den Gemeinden des Kantons Bern werden die Grundbuchmeldungen in
 GRUDIS zur Verfügung gestellt. Sofern eine Gemeinde nicht Benutzerin von
 GRUDIS gemäss Anhang 2 ist, wird ihr unentgeltlich ein eingeschränktes Zugriffsrecht (Benutzerprofil 18) eingeräumt, welches ihr die Abfrage der Grundbuchmeldung ermöglicht. Das Zugriffsrecht ist auf das jeweilige Gemeindegebiet zu beschränken.
-Art. 14
-
-Erteilung und Verwaltung der Zugriffsrechte der Mitarbeiterinnen
-und Mitarbeiter *
+Art. 14 Erteilung und Verwaltung der Zugriffsrechte der Mitarbeiterinnen und
+Mitarbeiter *
 1
 Behörden nach Artikel 2 Absatz 2 sowie Dritte nach Artikel 11a und 11b beantragen für ihre Mitarbeiterinnen und Mitarbeiter Zugriffsrechte auf GRUDIS
 beim Amt für Geoinformation. Der Antrag ist von den gesuchstellenden Behörden oder Dritten sowie von der Mitarbeiterin oder dem Mitarbeiter zu unterzeichnen. *
@@ -303,13 +287,11 @@ der Benutzerverwaltung erfolgt durch das Amt für Geoinformation. *
 5
 
 Das Amt für Geoinformation führt ein Verzeichnis, aus dem jederzeit ersichtlich ist, welche Benutzer über welches Profil verfügen. Die Angaben über ausgeschiedene Benutzer sind während mindestens zwei Jahren aufzubewahren. *
-Art. 15
-Verfügung
+Art. 15 Verfügung
 1
 Stellen Behörden nach Artikel 2 Absatz 2 Buchstaben b bis d oder Dritte nach
-Artikel 11a und 11b erstmalig einen Antrag zur Erteilung eines Zugriffsrechts für
-ihre Mitarbeiterinnen und Mitarbeiter, erlässt das Amt für Geoinformation eine
-Verfügung. *
+Artikel 11a und 11b erstmalig einen Antrag zur Erteilung eines Zugriffsrechts
+für ihre Mitarbeiterinnen und Mitarbeiter, erlässt das Amt für Geoinformation eine Verfügung. *
 
 7
 
@@ -317,21 +299,22 @@ Verfügung. *
 
 2
 
-Die Verfügung enthält in jedem Fall die Angabe der Rechtsgrundlage, die Umschreibung des Verwendungszwecks der Daten, die Benutzerprofile, die den
-Mitarbeiterinnen und Mitarbeitern der antragstellenden Behörde erteilt werden,
-sowie die Gebühr gemäss Artikel 18. Sie verweist zudem auf die organisatorischen Pflichten und die Folgen der missbräuchlichen Datenbearbeitung. Verfahren und Rechtsschutz richten sich im Übrigen nach dem Gesetz vom 23.
-Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
+Die Verfügung enthält in jedem Fall die Angabe der Rechtsgrundlage, die
+Umschreibung des Verwendungszwecks der Daten, die Benutzerprofile, die
+den Mitarbeiterinnen und Mitarbeitern der antragstellenden Behörde erteilt werden, sowie die Gebühr gemäss Artikel 18. Sie verweist zudem auf die organisatorischen Pflichten und die Folgen der missbräuchlichen Datenbearbeitung.
+Verfahren und Rechtsschutz richten sich im Übrigen nach dem Gesetz vom 23.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG)21). *
 3–4
 
 …*
 
-Art. 15a * Verzicht auf Zugriffsrechte
+Art. 15a *
+Verzicht auf Zugriffsrechte
 1
 Die gesuchstellenden Behörden oder Dritte gemäss Artikel 14 Absatz 1 können jederzeit auf die ihnen erteilten Zugriffsrechte verzichten. Der Verzicht ist
 auf das Ende eines Monats mit einer Frist von drei Monaten schriftlich beim
 Amt für Geoinformation zu erklären. *
-Art. 16
-Aufzeichnung der Zugriffe
+Art. 16 Aufzeichnung der Zugriffe
 1
 Jede Abfrage wird automatisch aufgezeichnet. Nach Ablauf von zwei Jahren
 sind die Aufzeichnungen zu vernichten. *
@@ -348,7 +331,7 @@ Art. 17
 Soweit für die Datensicherheit einlässliche kantonale Vorschriften oder Weisungen fehlen, sind die für die Sicherheit der Informatiksysteme und -anwendungen des Bundes massgeblichen Vorschriften und Weisungen sinngemäss
 anwendbar.
 
-1)
+21)
 
 BSG 155.21
 
@@ -360,7 +343,7 @@ BSG 155.21
 Art. 18
 1
 Für Zugriffe auf GRUDIS wird nach Massgabe der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung;
-GebV)2) eine Gebühr erhoben, soweit die Gesetzgebung nicht etwas anderes
+GebV)22) eine Gebühr erhoben, soweit die Gesetzgebung nicht etwas anderes
 bestimmt.
 
 6 Inkrafttreten
@@ -383,7 +366,7 @@ Der Staatsschreiber: Nuspliger
 
 Vom eidgenössischen Justiz- und Polizeidepartement genehmigt am 14. Februar 2003.
 
-2)
+22)
 
 BSG 154.21
 
@@ -894,6 +877,7 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+16.11.2022
 
 215.321.5
 Inkrafttreten
@@ -940,6 +924,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
 
 Element
 Art. 3
@@ -985,6 +970,7 @@ Art. 15 Abs. 1
 Art. 15a Abs. 1
 Anhang 2
 Anhang 2
+Art. 12 Abs. 1, w
 
 Änderung
 aufgehoben
@@ -1030,6 +1016,7 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 12-22 | 12-25
@@ -1075,6 +1062,7 @@ BAG-Fundstelle
 19-062
 19-062
 19-069
+22-099
 
 215.321.5
 
@@ -1318,6 +1306,7 @@ Art. 12 Abs. 1, u
 Art. 12 Abs. 1, u
 Art. 12 Abs. 1, v
 Art. 12 Abs. 1, w
+Art. 12 Abs. 1, w
 Art. 12 Abs. 1, x
 Art. 12 Abs. 2
 Art. 12 Abs. 2
@@ -1347,7 +1336,6 @@ Art. 14 Abs. 3
 Art. 14 Abs. 3
 Art. 14 Abs. 4
 Art. 14 Abs. 4
-Art. 14 Abs. 4
 
 215.321.5
 Beschluss
@@ -1366,6 +1354,7 @@ Beschluss
 20.06.2007
 23.10.2013
 23.10.2013
+16.11.2022
 21.10.2015
 20.06.2007
 14.10.2009
@@ -1395,7 +1384,6 @@ Beschluss
 17.10.2012
 27.10.2004
 20.06.2007
-21.10.2015
 
 Inkrafttreten
 01.01.2005
@@ -1413,6 +1401,7 @@ Inkrafttreten
 01.09.2007
 01.01.2014
 01.01.2014
+01.01.2023
 01.01.2016
 01.09.2007
 01.01.2010
@@ -1442,7 +1431,6 @@ Inkrafttreten
 01.01.2013
 01.01.2005
 01.09.2007
-01.01.2016
 
 Änderung
 eingefügt
@@ -1460,6 +1448,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1474,7 +1463,6 @@ aufgehoben
 eingefügt
 Titel geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -1507,6 +1495,7 @@ BAG-Fundstelle
 07-75 | 07-94
 13-85 | 14-13
 13-85 | 14-13
+22-099
 15-82
 07-75 | 07-94
 09-118 | 10-14
@@ -1536,10 +1525,10 @@ BAG-Fundstelle
 12-86 | 13-4
 04-93 | 05-51
 07-75 | 07-94
-15-82
 
 215.321.5
 Element
+Art. 14 Abs. 4
 Art. 14 Abs. 4
 Art. 14 Abs. 5
 Art. 14 Abs. 5
@@ -1586,6 +1575,7 @@ Anhang 2
 
 14
 Beschluss
+21.10.2015
 23.10.2019
 20.06.2007
 21.10.2015
@@ -1631,6 +1621,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2016
 01.01.2020
 01.09.2007
 01.01.2016
@@ -1684,6 +1675,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1721,6 +1713,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+15-82
 19-062
 07-75 | 07-94
 15-82
