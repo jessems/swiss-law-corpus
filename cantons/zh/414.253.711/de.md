@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191333/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "pdf"
 ---
@@ -26,23 +26,26 @@ beschliesst:
 A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
-ZHAW vom 29. Januar 2008 (RPO)2 die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering), die in Vertiefungen durchgeführt werden können:15
+Zürcher Hochschule für Angewandte Wissenschaften vom 29. Januar
+2008 (RPO)2 die Bachelorstudiengänge des Departements Technik und
+Informatik (School of Engineering), die in Vertiefungen durchgeführt
+werden können19:
 a.9 Aviatik
 b. Data Science
 c.5 Elektrotechnik
 d.3 Energie- und Umwelttechnik
 e. Informatik
 f.11 Maschinentechnik
-g.13 Systemtechnik mit Vertiefung in
+g.18 Medizininformatik
+h.13 Systemtechnik mit Vertiefung in
 – Robotik und Mechatronik
 – Medizintechnik
-h.9 Verkehrssysteme
-i.11 Wirtschaftsingenieurwesen mit Vertiefung in
+i.9 Verkehrssysteme
+j.11 Wirtschaftsingenieurwesen mit Vertiefung in
 – Wirtschaftsmathematik
 – Industrial Engineering
 – Data & Service Engineering
-
-1. 10. 20 - 110
+1. 1. 23 - 119
 
 1
 
@@ -135,7 +138,7 @@ erworben wurden und
 c. mindestens 60 ECTS-Credits im Hauptstudium an der School of
 Engineering, im gewählten Studiengang, erreicht wurden.
 
-1. 10. 20 - 110
+1. 1. 23 - 119
 
 3
 
@@ -161,17 +164,18 @@ Wahlpflichtmodule überzählig sind.
 
 Titel
 
-§ 16. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZFH in15
+§ 16. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZHAW in17
 a.9 Aviatik,
 b. Data Science,
 c.5 Elektrotechnik,
 d.3 Energie- und Umwelttechnik,
 e. Informatik,
 f.11 Maschinentechnik,
-g.13 Systemtechnik mit Vertiefung in [Robotik und Mechatronik oder
+g.18 Medizininformatik,
+h.13 Systemtechnik mit Vertiefung in [Robotik und Mechatronik oder
 Medizintechnik],
-h.9 Verkehrssysteme,
-i.11 Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Data & Service Engineering].
+i.9 Verkehrssysteme,
+j.11 Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Data & Service Engineering].
 
 G. Übergangsbestimmungen
 Allgemein
@@ -190,13 +194,15 @@ das Assessment nach dieser Studienordnung.
 2 Studierende im Teilzeitstudium, die im Herbstsemester 2009/2010
 das Assessment begonnen haben, werden in diese Studienordnung
 übergeführt.
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
-Leistungen.
+
 4
 
 Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
+
+3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
+Leistungen.
 
 § 19. 1 Studierende, die im Herbstsemester 2010/2011 das Haupt- Studierende im
 studium begonnen oder bereits einen Teil des Hauptstudiums abgelegt Hauptstudium
@@ -237,7 +243,7 @@ schule Winterthur vom 8. Juni 2006 und die Studienordnung für den
 Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für
 Angewandte Wissenschaften vom 4. Juni 2009.
 
-1. 10. 20 - 110
+1. 1. 23 - 119
 
 5
 
@@ -316,7 +322,7 @@ LS 414.252.3.
 1. September 2012.
 2
 
-1. 10. 20 - 110
+1. 1. 23 - 119
 
 7
 
@@ -352,6 +358,12 @@ seit 1. Dezember 2019.
 1. Oktober 2020.
 16 Aufgehoben durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft
 seit 1. Oktober 2020.
+17 Fassung gemäss B vom 2. Juni 2022 (OS 77, 512; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+18 Eingefügt durch B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
+19 Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
 
 8
 
@@ -359,22 +371,22 @@ Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
 
-Anhang6
+Anhang19
 zur Studienordnung für die Bachelorstudiengänge
 des Departements Technik und Informatik
 (School of Engineering) an der Zürcher Hochschule
 für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für die Bachelorstudiengänge des
 Departements Technik und Informatik (School of Engineering) an der
-Zürcher Hochschule für Angewandte Wissenschaften wird weder in
-die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften wird weder in die
+Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 10. 20 - 110
+1. 1. 23 - 119
 
 9
