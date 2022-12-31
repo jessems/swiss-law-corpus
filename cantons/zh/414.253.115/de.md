@@ -3,150 +3,139 @@ jurisdiction: "ZH"
 number: "414.253.115"
 title: "Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/133273/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.115-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23745"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Masterstudiengang Architektur an der ZHAW
+Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.115
+(vom 17. Dezember 2009)[^1]
 
-Studienordnung
-für den Masterstudiengang Architektur
-an der Zürcher Hochschule
-für Angewandte Wissenschaften
-(vom 17. Dezember 2009)1
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang Architektur des Departements Architektur, Gestaltung und Bauingenieurwesen.
-§ 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
-genden Modulen, den Modultypen, Modulkategorien und Modulgruppen, werden im Anhang geregelt.
-§ 3. 1 Der Masterstudiengang Architektur wird als Vollzeit- oder Studienformen
-Teilzeitstudium angeboten.
-2 Einzelheiten zu den Studienformen sowie der Wechsel zwischen
-den Studienformen werden im Anhang geregelt.
-§ 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-grundsätzlich während zehn Jahren ab dem Semester ihres Erwerbs von Credits
-und Studienangerechnet.
-leistungen
-2 Studierenden mit einem Diplom eines vierjährigen Architekturstudiums können gestützt auf § 17 RPO2 Vorkenntnisse im Umfang
-von höchstens 30 Credits angerechnet werden.
-§ 5. Die Belegung von Wahlpflicht- und Wahlmodulen kann men- Beschränkung
-der Belegung
-genmässig beschränkt werden.
+# A. Allgemeine Bestimmungen
 
-von Wahlpflichtund Wahlmodulen
+###### § 1 Gegenstand
 
-1. 4. 10 - 68
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang Architektur des Departements Architektur, Gestaltung und Bauingenieurwesen.
 
-1
+###### § 2 Anhang
 
-414.253.115
-Anmeldefristen
+Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, den Modultypen, Modulkategorien und Modulgruppen, werden im Anhang geregelt.
 
-Masterstudiengang Architektur an der ZHAW
+###### § 3 Studienformen
 
-§ 6. Die Anmeldefristen für Module werden semesterweise durch
-die Studienleitung festgelegt.
+<sup>1</sup> Der Masterstudiengang Architektur wird als Vollzeit- oder Teilzeitstudium angeboten.
 
-B. Zulassung zum Studium
-Voraussetzungen
+<sup>2</sup> Einzelheiten zu den Studienformen sowie der Wechsel zwischen den Studienformen werden im Anhang geregelt.
 
-§ 7. 1 Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie
-a. über einen guten bis sehr guten Bachelorabschluss in Architektur
-mit mindestens 180 Credits oder
-b. über ein HTL-Diplom mit Titelumwandlung, ein Fachhochschuloder Hochschuldiplom mit gutem bis sehr gutem Abschluss verfügen.
-2 Alle Bewerberinnen und Bewerber müssen ausserdem das Aufnahmeverfahren erfolgreich absolvieren.
+###### § 4 Anrechnung von Credits und Studienleistungen
 
-Aufnahmeverfahren
+<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden grundsätzlich während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-§ 8. 1 Bewerberinnen und Bewerber müssen mit ihren Anmeldeunterlagen ein Portfolio einreichen. Das Portfolio enthält die gebündelte, kritisch hinterfragende Darstellung von architektonischen (Projekt-)Arbeiten aus Studium und Praxis.
-2 Die Anmeldeunterlagen und das Portfolio werden durch die Studienleitung, die Departementsleitung und die Leiterinnen oder Leiter
-der Zentren des Instituts Bauwesen beurteilt. Diese bilden die Aufnahmekommission und entscheiden über die Aufnahme.
+<sup>2</sup> Studierenden mit einem Diplom eines vierjährigen Architekturstudiums können gestützt auf § 17 RPO[^2] Vorkenntnisse im Umfang von höchstens 30 Credits angerechnet werden.
 
-C. Leistungsnachweise
-Expertinnen
-und Experten
+###### § 5 Beschränkung der Belegung von Wahlpflicht- und Wahlmodulen
 
-§ 9. 1 Die Studienleitung regelt den Beizug von Expertinnen und
-Experten.
-2 Als Expertinnen und Experten können externe Fachpersonen
-oder Dozierende der ZHAW beigezogen werden.
-3 Die Expertinnen und Experten führen Protokoll. Die Benotung
-erfolgt einvernehmlich mit den prüfenden Dozierenden.
-4 Kommt keine Einigung zustande, steht der Stichentscheid den
-prüfenden Dozierenden zu.
+Die Belegung von Wahlpflicht- und Wahlmodulen kann mengenmässig beschränkt werden.
 
-Wiederholung
-von Modulen
+###### § 6 Anmeldefristen
 
-§ 10. 1 Wer ein Modul nicht besteht, muss alle Leistungsnachweise
-des Moduls wiederholen.
-2 Schriftliche Leistungsnachweise können nicht mündlich wiederholt werden.
+Die Anmeldefristen für Module werden semesterweise durch die Studienleitung festgelegt.
 
-2
+# B. Zulassung zum Studium
 
-Masterstudiengang Architektur an der ZHAW
+###### § 7 Voraussetzungen
 
-414.253.115
+<sup>1</sup> Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie
 
-§ 11. 1 Für einzelne Module gemäss Anhang können Nachprüfun- Nachprüfungen
-gen angeboten werden.
-2 Nachprüfungen sind vor Beginn des nachfolgenden Studienjahres
-abzulegen.
-§ 12. 1 Die Möglichkeiten zur Nachbesserung von Leistungsnach- Nachbesserungen
-weisen sind im Anhang geregelt.
-2 Die Nachbesserung muss im gleichen Semester abgeschlossen
-werden.
-§ 13. Die Zulassung zur Masterarbeit wird im Anhang geregelt.
+- a. über einen guten bis sehr guten Bachelorabschluss in Architektur mit mindestens 180 Credits oder
+- b. über ein HTL-Diplom mit Titelumwandlung, ein Fachhochschul- oder Hochschuldiplom mit gutem bis sehr gutem Abschluss verfügen.
 
-Masterarbeit
+<sup>2</sup> Alle Bewerberinnen und Bewerber müssen ausserdem das Aufnahmeverfahren erfolgreich absolvieren.
 
-D. Studienabschluss und Masterdiplom
-§ 14. Das Masterdiplom wird erteilt, wenn
-Bestehensvoraussetzungen
-a. 120 Credits gemäss Anhang erreicht wurden,
-b. mindestens 60 Credits im Masterstudiengang Architektur der
-ZHAW erreicht wurden.
-§ 15. 1 Die Abschlussnote errechnet sich aus den Modulbewer- Abschlussnote
-tungen des gesamten Studiums. Es werden alle Module berücksichtigt.
-2 Die Modulnoten werden nach Credits gewichtet.
-§ 16. Der Masterstudiengang Architektur wird mit dem Titel Titel
-«Master of Arts ZFH in Architektur» abgeschlossen.
+###### § 8 Aufnahmeverfahren
 
-E. Schluss- und Übergangsbestimmungen
-§ 17. 1 Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
-und
-den Fachhochschulrat am 1. April 2010 in Kraft.
-Inkrafttreten
-2 Sie ersetzt die Studien- und Prüfungsordnung für den Masterstudiengang Architektur der Zürcher Hochschule Winterthur vom
-25. Oktober 2005.
-§ 18. 1 Studierende, die ihr Studium vor dem Herbstsemester 2010/ Übergangs2011 aufgenommen haben, setzen es nach der Studien- und Prüfungs- bestimmungen
-ordnung für den Masterstudiengang Architektur der Zürcher Hochschule Winterthur vom 25. Oktober 2005 fort.
+<sup>1</sup> Bewerberinnen und Bewerber müssen mit ihren Anmeldeunterlagen ein Portfolio einreichen. Das Portfolio enthält die gebündelte, kritisch hinterfragende Darstellung von architektonischen (Projekt-)Arbeiten aus Studium und Praxis.
 
-1. 4. 10 - 68
+<sup>2</sup> Die Anmeldeunterlagen und das Portfolio werden durch die Studienleitung, die Departementsleitung und die Leiterinnen oder Leiter der Zentren des Instituts Bauwesen beurteilt. Diese bilden die Aufnahmekommission und entscheiden über die Aufnahme.
 
-3
+# C. Leistungsnachweise
 
-414.253.115
+###### § 9 Expertinnen und Experten
 
-Masterstudiengang Architektur an der ZHAW
+<sup>1</sup> Die Studienleitung regelt den Beizug von Expertinnen und Experten.
 
-2 Studierende, die bis Ende Frühlingssemester 2012 das Studium
-nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
-3 Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
+<sup>2</sup> Als Expertinnen und Experten können externe Fachpersonen oder Dozierende der ZHAW beigezogen werden.
 
-1
-2
+<sup>3</sup> Die Expertinnen und Experten führen Protokoll. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
 
-4
+<sup>4</sup> Kommt keine Einigung zustande, steht der Stichentscheid den prüfenden Dozierenden zu.
 
-OS 65, 128. Vom Fachhochschulrat genehmigt am 2. Februar 2010.
-LS 414.252.3.
+###### § 10 Wiederholung von Modulen
+
+<sup>1</sup> Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen.
+
+<sup>2</sup> Schriftliche Leistungsnachweise können nicht mündlich wiederholt werden.
+
+###### § 11 Nachprüfungen
+
+<sup>1</sup> Für einzelne Module gemäss Anhang können Nachprüfungen angeboten werden.
+
+<sup>2</sup> Nachprüfungen sind vor Beginn des nachfolgenden Studienjahres abzulegen.
+
+###### § 12 Nachbesserungen
+
+<sup>1</sup> Die Möglichkeiten zur Nachbesserung von Leistungsnachweisen sind im Anhang geregelt.
+
+<sup>2</sup> Die Nachbesserung muss im gleichen Semester abgeschlossen werden.
+
+###### § 13 Masterarbeit
+
+Die Zulassung zur Masterarbeit wird im Anhang geregelt.
+
+# D. Studienabschluss und Masterdiplom
+
+###### § 14 Bestehensvoraussetzungen
+
+Das Masterdiplom wird erteilt, wenn
+
+- a. 120 Credits gemäss Anhang erreicht wurden,
+- b. mindestens 60 Credits im Masterstudiengang Architektur der ZHAW erreicht wurden.
+
+###### § 15 Abschlussnote
+
+<sup>1</sup> Die Abschlussnote errechnet sich aus den Modulbewertungen des gesamten Studiums. Es werden alle Module berücksichtigt.
+
+<sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
+
+###### § 16[^3] Titel
+
+Der Masterstudiengang Architektur wird mit dem Titel «Master of Arts ZHAW in Architektur» abgeschlossen.
+
+# E. Schluss- und Übergangsbestimmungen
+
+###### § 17 Genehmigung und Inkrafttreten
+
+<sup>1</sup> Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. April 2010 in Kraft.
+
+<sup>2</sup> Sie ersetzt die Studien- und Prüfungsordnung für den Masterstudiengang Architektur der Zürcher Hochschule Winterthur vom 25. Oktober 2005.
+
+###### § 18 Übergangsbestimmungen
+
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2010/ 2011 aufgenommen haben, setzen es nach der Studien- und Prüfungsordnung für den Masterstudiengang Architektur der Zürcher Hochschule Winterthur vom 25. Oktober 2005 fort.
+
+<sup>2</sup> Studierende, die bis Ende Frühlingssemester 2012 das Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+
+<sup>3</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+[^1]: OS 65, 128. Vom Fachhochschulrat genehmigt am 2. Februar 2010.
+[^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 491; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
