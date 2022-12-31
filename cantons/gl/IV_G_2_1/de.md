@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/2/1"
 title: "Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/2/1/versions/976/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/2/1/versions/2338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7446"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV G/2/1
 
 Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz \*
 
-Vom 09.12.1991 (Stand 07.05.2006)
+Vom 09.12.1991 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 ###### Art. 5 Beitragszusicherung
 
-<sup>1</sup> Die Zuständigkeiten zur Zusicherung von Beiträgen richten sich nach dem kantonalen Finanzhaushaltgesetz[^2]. \*
+<sup>1</sup> Über Beiträge entscheidet bis 25 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat. \*
 
 <sup>2</sup> Bei Objekten, für welche Bundesbeiträge geleistet werden, erfolgt die Zusicherung, sobald die Höhe des zu erwartenden Bundesbeitrages bekannt ist.
 
@@ -95,6 +95,7 @@ SBE V/2 93
 | 21.03.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/7 352 |
 | 21.03.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE IX/7 352 |
 | 21.03.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE IX/7 352 |
+| 03.05.2022 | 01.01.2023 | Art. 5 Abs. 1 | geändert | SBE 2022 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -104,9 +105,9 @@ SBE V/2 93
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 352 |
 | Art. 4 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 352 |
 | Art. 5 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 352 |
+| Art. 5 Abs. 1 | 03.05.2022 | 01.01.2023 | geändert | SBE 2022 41 |
 | Art. 7 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 352 |
 | Art. 8 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 352 |
 | Art. 9 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 352 |
 
 [^1]: GS IV G/1/2
-[^2]: GS VI A/1/2
