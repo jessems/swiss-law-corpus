@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/2684/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/3209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur les incompatibilités
 
-du 11.02.1998 (état 01.01.2021)
+du 11.02.1998 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -87,7 +87,7 @@ ordonne:
 
 ###### Art. 9 Tribunaux
 
-<sup>1</sup> Ne peuvent être juges permanents ou suppléants: \*
+<sup>1</sup> Ne peuvent être juges permanents, juges suppléants ou juges assesseurs auprès du Tribunal cantonal: \*
 
 - a) les membres du Grand Conseil;
 - b) les membres du Conseil d'Etat;
@@ -95,6 +95,13 @@ ordonne:
 - d) les préfets et leurs substituts;
 - e) \* les membres d'une autorité municipale;
 - f) \* les représentants à plein temps du ministère public.
+
+###### Art. 9a \* Autorité de protection de l'enfant et de l'adulte
+
+<sup>1</sup> A l'exception des membres des assemblées primaires et bourgeoisiales, ne peuvent être membres ou suppléants de l'autorité de protection de l'enfant et de l'adulte ou greffiers de l'autorité:
+
+- a) les membres des autorités législatives, exécutives, administratives et judiciaires communales, bourgeoisiales, cantonales et fédérales;
+- b) les fonctionnaires et employés des communes municipales et bourgeoisiales.
 
 ## 2.2 Incompatibilités tenant à la subordination d'une fonction à une autre fonction
 
@@ -110,7 +117,7 @@ ordonne:
 
 ###### Art. 12
 
-<sup>1</sup> Les conjoints, les parents en ligne directe et collatérale jusqu'au troisième degré, les alliés en ligne directe et collatérale jusqu'au deuxième degré ne peuvent pas être simultanément membres du Conseil d'Etat ou d'un même tribunal.
+<sup>1</sup> Les conjoints, les parents en ligne directe et collatérale jusqu'au troisième degré, les alliés en ligne directe et collatérale jusqu'au deuxième degré ne peuvent pas être simultanément membres du Conseil d'Etat, d'un même tribunal, membres ou suppléants d'une même autorité de protection de l'enfant et de l'adulte. \*
 
 <sup>2</sup> Ils ne peuvent pas non plus occuper en même temps des fonctions administratives ou judiciaires dont l'une est immédiatement subordonnée à l'autre.
 
@@ -243,6 +250,9 @@ RCV RO/AGS 1998 f 21, 338 | d 22, 366
 | 11.09.2014 | 01.07.2016 | Art. 9 al. 1 | modifié | BO/Abl. 40/2014, 27/2016 |
 | 13.09.2019 | 01.01.2021 | Art. 9 al. 1, e) | modifié | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 9 al. 1, f) | introduit | RO/AGS 2020-054 |
+| 17.12.2020 | 01.01.2023 | Art. 9a | introduit | RO/AGS 2021-123, 2021-124 |
+| 17.12.2020 | 01.01.2023 | Art. 12 al. 1 | modifié | RO/AGS 2021-123, 2021-124 |
+| 11.03.2022 | 01.01.2023 | Art. 9 al. 1 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
@@ -256,5 +266,8 @@ RCV RO/AGS 1998 f 21, 338 | d 22, 366
 | Art. 7 al. 1, e) | 11.09.2014 | 01.07.2016 | modifié | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 al. 1, f) | 11.09.2014 | 01.07.2016 | introduit | BO/Abl. 40/2014, 27/2016 |
 | Art. 9 al. 1 | 11.09.2014 | 01.07.2016 | modifié | BO/Abl. 40/2014, 27/2016 |
+| Art. 9 al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 | Art. 9 al. 1, e) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 9 al. 1, f) | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
+| Art. 9a | 17.12.2020 | 01.01.2023 | introduit | RO/AGS 2021-123, 2021-124 |
+| Art. 12 al. 1 | 17.12.2020 | 01.01.2023 | modifié | RO/AGS 2021-123, 2021-124 |
