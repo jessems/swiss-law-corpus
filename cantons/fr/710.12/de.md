@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.12"
 title: "Beschluss über die einsprache- und beschwerdeberechtigten kantonalen Vereinigungen, die nicht einer Vereinigung nationaler Bedeutung angehören"
 lang: "de"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.12/versions/5332/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.12/versions/8693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6381"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die einsprache- und beschwerdeberechtigten kantonalen Vereinigungen, die nicht einer Vereinigung nationaler Bedeutung angehören
 
-vom 23.02.2010 (Fassung in Kraft getreten am 01.04.2017)
+vom 23.02.2010 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,10 +27,11 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Gemäss ihren Statuten sind folgende Vereinigungen zur Einsprache und Beschwerde nach dem Raumplanungs- und Baugesetz berechtigt:
+<sup>1</sup> Gemäss ihren Statuten sind folgende Vereinigungen zur Einsprache und Beschwerde nach dem Raumplanungs- und Baugesetz[^1] berechtigt:
 
 - a) Pro Fribourg;
-- b) Kultur Natur Deutschfreiburg.
+- b) Kultur Natur Deutschfreiburg;
+- c) PRO VELO Fribourg/Freiburg.
 
 ###### Art. 2
 
@@ -46,6 +47,8 @@ beschliesst:
 |---|---|---|---|---|
 | 23.02.2010 | Erlass | Grunderlass | 01.01.2010 | 2010_029 |
 | 09.10.2017 | Art. 1 | geändert | 01.04.2017 | 2017_080 |
+| 20.12.2022 | Art. 1 Abs. 1, b) | geändert | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 1 Abs. 1, c) | eingefügt | 01.01.2023 | 2022_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -53,3 +56,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.02.2010 | 01.01.2010 | 2010_029 |
 | Art. 1 | geändert | 09.10.2017 | 01.04.2017 | 2017_080 |
+| Art. 1 Abs. 1, b) | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
+| Art. 1 Abs. 1, c) | eingefügt | 20.12.2022 | 01.01.2023 | 2022_147 |
+
+[^1]: SGF 710.1
