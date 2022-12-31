@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordonnance du 24 mai 2006 sur le principe de la transparence dans l'administration (Ordonnance sur la transparence, OTrans)"
 short: "OTrans"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20140901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-356-20140901-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le principe de la transparence dans l’administration
 
 (Ordonnance sur la transparence, OTrans)
 
-du 24 mai 2006 (Etat le 1<sup>er</sup> septembre 2014)
+du 24 mai 2006 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -39,9 +39,15 @@ Un document a atteint son stade définitif d’élaboration:
 
 <sup>3</sup> On entend par document destiné à l’usage personnel, toute information établie à des fins professionnelles mais qui est utilisée exclusivement par son auteur ou par un cercle restreint de personnes comme moyen auxiliaire, tel que des notes ou des copies de travail.
 
+# Section 1a[^2] Champ d’application de la LTrans (art. 2 LTrans)
+
+###### Art. 1a
+
+Le Bureau central du contrôle des métaux précieux, en sa qualité d’autorité de surveillance au sens de l’art. 12, let. b<sup>ter</sup>, de la loi du 10 octobre 1997 sur le blanchiment d’argent[^3] en relation avec l’art. 42<sup>ter</sup> de la loi du 20 juin 1933 sur le contrôle des métaux précieux (LCMP)[^4] et de l’art. 36, al. 2, let. g, LCMP, est exclu du champ d’application de la loi sur la transparence.
+
 # Section 2 Droit d’accès aux documents officiels
 
-###### Art. 2 Egalité en matière d’accès (art. 6, al. 1, LTrans)
+###### Art. 2 Égalité en matière d’accès (art. 6, al. 1, LTrans)
 
 L’accès accordé à une personne doit être accordé dans la même mesure à tout autre demandeur.
 
@@ -59,11 +65,11 @@ L’accès accordé à une personne doit être accordé dans la même mesure à 
 
 <sup>2</sup> L’autorité peut se borner à soumettre une copie du document officiel à la consultation.
 
-<sup>3</sup> L’identité du demandeur peut être vérifiée à l’entrée des bâtiments de l’autorité en vertu du droit de domicile de la Confédération (art. 62*f* de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2]).
+<sup>3</sup> L’identité du demandeur peut être vérifiée à l’entrée des bâtiments de l’autorité en vertu du droit de domicile de la Confédération (art. 62*f* de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^5]).
 
 ###### Art. 5 Remise d’une copie (art. 6, al. 2, LTrans)
 
-<sup>1</sup> A la requête du demandeur, l’autorité lui remet une copie du document officiel, sous réserve des restrictions liées à sa conservation.
+<sup>1</sup> À la requête du demandeur, l’autorité lui remet une copie du document officiel, sous réserve des restrictions liées à sa conservation.
 
 <sup>2</sup> Si le document est protégé par le droit d’auteur, l’autorité rend le demandeur attentif aux restrictions d’utilisation.
 
@@ -136,7 +142,7 @@ L’autorité prend position sur les demandes d’accès présentées par les m�
 
 <sup>3</sup> Il constate le résultat de la médiation et le communique par écrit aux parties.
 
-###### Art. 12a[^3] Demandes en médiation nécessitant un surcroît important de travail (art. 10, al. 4, let. c, 13 et 14 LTrans)
+###### Art. 12a[^6] Demandes en médiation nécessitant un surcroît important de travail (art. 10, al. 4, let. c, 13 et 14 LTrans)
 
 <sup>1</sup>
 
@@ -147,7 +153,7 @@ Une demande en médiation nécessite un surcroît important de travail pour le p
 
 <sup>2</sup> Lorsqu’une demande en médiation nécessite un surcroît important de travail pour le préposé, celui-ci peut prolonger d’une durée raisonnable le délai pour mener à terme la médiation ou établir la recommandation.
 
-###### Art. 12b[^4] Obligation de collaborer à la médiation (art. 13 et 20 LTrans)
+###### Art. 12b[^7] Obligation de collaborer à la médiation (art. 13 et 20 LTrans)
 
 <sup>1</sup>
 
@@ -179,15 +185,15 @@ Les parties sont tenues:
 
 <sup>4</sup> Lorsque la protection visée à l’al. 3 ne peut pas être garantie, le préposé renonce à publier sa recommandation.
 
-###### Art. 13a[^5] Information du préposé par l’autorité (art. 15 et 16 LTrans)
+###### Art. 13a[^8] Information du préposé par l’autorité (art. 15 et 16 LTrans)
 
 Les unités de l’administration fédérale centrale communiquent au préposé leur décision et, le cas échéant, celles des autorités de recours.
 
-# Section 5 Emoluments
+# Section 5 Émoluments
 
 ###### Art. 14 Principe
 
-L’ordonnance générale sur les émoluments du 8 septembre 2004[^6] est applicable, sous réserve des dispositions spéciales de la présente ordonnance.
+L’ordonnance générale sur les émoluments du 8 septembre 2004[^9] est applicable, sous réserve des dispositions spéciales de la présente ordonnance.
 
 ###### Art. 15 Remise ou réduction de l’émolument (art. 17, al. 2 et 3 LTrans)
 
@@ -197,7 +203,7 @@ L’ordonnance générale sur les émoluments du 8 septembre 2004[^6] est applic
 
 <sup>3</sup> L’autorité peut remettre ou réduire l’émolument lorsqu’elle refuse l’accès aux documents officiels ou lorsqu’elle ne l’accorde que partiellement.
 
-<sup>4</sup> Lorsqu’un émolument est perçu dans le cas d’une demande d’accès présentée par un média, l’autorité le réduit d’au moins 50 %. Elle peut renoncer à la réduction si la demande d’accès nécessite un surcroît important de travail.[^7]
+<sup>4</sup> Lorsqu’un émolument est perçu dans le cas d’une demande d’accès présentée par un média, l’autorité le réduit d’au moins 50 %. Elle peut renoncer à la réduction si la demande d’accès nécessite un surcroît important de travail.[^10]
 
 ###### Art. 16 Tarif des émoluments et information sur les coûts prévisibles (art. 17, al. 3 LTrans)
 
@@ -209,11 +215,11 @@ L’ordonnance générale sur les émoluments du 8 septembre 2004[^6] est applic
 
 ###### Art. 17 Gestion des documents officiels (art. 21, let. a, LTrans)
 
-La gestion et notamment l’enregistrement des documents officiels sont régis par l’art. 22 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^8] et par les dispositions édictées par le département compétent en application de la législation fédérale relative à l’archivage.
+La gestion et notamment l’enregistrement des documents officiels sont régis par l’art. 22 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^11] et par les dispositions édictées par le département compétent en application de la législation fédérale relative à l’archivage.
 
 ###### Art. 18 Information relative aux documents officiels (art. 21, let. b, LTrans)
 
-A moins qu’une disposition légale ne s’y oppose, les autorités informent le public de la manière suivante:
+À moins qu’une disposition légale ne s’y oppose, les autorités informent le public de la manière suivante:
 
 - a. elles publient sur internet des informations sur les domaines et les affaires importantes qui relèvent de leur compétence;
 - b. elles mettent à la disposition des intéressés d’autres informations susceptibles de faciliter la recherche de documents officiels, pour autant que cela n’occasionne pas des frais disproportionnés.
@@ -222,7 +228,7 @@ A moins qu’une disposition légale ne s’y oppose, les autorités informent l
 
 L’autorité compétente publie aussitôt que possible sur internet les documents officiels importants:
 
-- a. si cela n’occasionne pas des frais disproportionnés; et
+- a. si cela n’occasionne pas des frais disproportionnés, et
 - b. si la publication sur internet ne contrevient à aucune disposition légale.
 
 # Section 7 Conseiller à la transparence
@@ -235,7 +241,7 @@ La Chancellerie fédérale et chaque département désignent au minimum un conse
 - b. de promouvoir l’information et la formation des collaborateurs;
 - c. de concourir à l’application de la législation sur la transparence.
 
-# Section 8 Evaluation (art. 19 LTrans)
+# Section 8 Évaluation (art. 19 LTrans)
 
 ###### Art. 21
 
@@ -251,7 +257,7 @@ Chaque année, les autorités communiquent au préposé les informations suivant
 
 La modification du droit en vigueur est réglée dans l’annexe 2.
 
-###### Art. 22a[^9] Disposition transitoire de la modification du 20 avril 2011
+###### Art. 22a[^12] Disposition transitoire de la modification du 20 avril 2011
 
 L’ancien droit s’applique aux demandes en médiation déposées avant l’entrée en vigueur de la présente modification.
 
@@ -297,15 +303,18 @@ Annexe 2
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^10]
+…[^13]
 
 [^1]: RS 152.3
-[^2]: RS 172.010
-[^3]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^4]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^5]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^6]: RS 172.041.1
-[^7]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er sept. 2014 (RO 2014 2169).
-[^8]: RS 172.010.1
-[^9]: Introduit par le ch. I de l’’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^10]: Les mod. peuvent être consultées au RO 2006 2331.
+[^2]: Introduite par l’annexe ch. 1 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^3]: RS 955.0
+[^4]: RS 941.31
+[^5]: RS 172.010
+[^6]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^7]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^8]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^9]: RS 172.041.1
+[^10]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er sept. 2014 (RO 2014 2169).
+[^11]: RS 172.010.1
+[^12]: Introduit par le ch. I de l’’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^13]: Les mod. peuvent être consultées au RO 2006 2331.

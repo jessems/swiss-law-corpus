@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Verordnung vom 24. Mai 2006 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsverordnung, VBGÖ)"
 short: "VBGÖ"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20140901/de/xml/fedlex-data-admin-ch-eli-cc-2006-356-20140901-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über das Öffentlichkeitsprinzip der Verwaltung
 
 (Öffentlichkeitsverordnung, VBGÖ)
 
-vom 24. Mai 2006 (Stand am 1. September 2014)
+vom 24. Mai 2006 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 2 Absatz 3, 10 Absätze 2 und 4, 17 Absatz 3 und 21<br>des Bundesgesetzes vom 17. Dezember 2004[^1] über das Öffentlichkeitsprinzip <br>der Verwaltung (Öffentlichkeitsgesetz, BGÖ),
+gestützt auf die Artikel 2 Absatz 3, 10 Absätze 2 und 4, 17 Absatz 3 und 21 <br>des Bundesgesetzes vom 17. Dezember 2004[^1] über das Öffentlichkeitsprinzip <br>der Verwaltung (Öffentlichkeitsgesetz, BGÖ),
 
 verordnet:
 
@@ -37,6 +37,12 @@ Als fertig gestellt gilt ein Dokument:
 - a. das von der Behörde, die es erstellt hat, unterzeichnet ist; oder
 - b. das von der Erstellerin oder dem Ersteller der Adressatin oder dem Adressaten definitiv übergeben wurde, namentlich zur Kenntnis- oder Stellungnahme oder als Entscheidgrundlage.
 - [tab] <sup>3</sup> Als zum persönlichen Gebrauch bestimmtes Dokument gilt jede Information, die dienstlichen Zwecken dient, deren Benutzung aber ausschliesslich der Autorin, dem Autoren oder einem eng begrenzten Personenkreis als Arbeitshilfsmittel vorbehalten ist, wie Notizen oder Arbeitskopien von Dokumenten.
+
+# 1a. Abschnitt:[^2] Geltungsbereich des BGÖ (Art. 2 BGÖ)
+
+###### Art. 1a
+
+Das Zentralamt für Edelmetallkontrolle ist als Aufsichtsbehörde im Sinne von Artikel 12 Buchstabe b<sup>ter</sup> des Geldwäschereigesetzes vom 10. Oktober 1997[^3] in Verbindung mit Artikel 42<sup>ter</sup> des Edelmetallkontrollgesetzes vom 20. Juni 1933**[^4]** (EMKG) und von Artikel 36 Absatz 2 Buchstabe g EMKG vom Geltungsbereich des Öffentlichkeitsgesetzes ausgenommen.
 
 # 2. Abschnitt: Recht auf Zugang zu amtlichen Dokumenten
 
@@ -58,7 +64,7 @@ Hat eine Person Zugang zu einem amtlichen Dokument, so steht der Zugang in demse
 
 <sup>2</sup> Die Behörde kann sich darauf beschränken, der Gesuchstellerin oder dem Gesuchsteller Einsicht in eine Kopie des amtlichen Dokuments zu gewähren.
 
-<sup>3</sup> Die Identität der Gesuchstellerin oder des Gesuchstellers kann beim Zutritt zu den Räumlichkeiten der Behörde im Rahmen der Ausübung des Hausrechts des Bundes nach Artikel 62*f* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] kontrolliert werden.
+<sup>3</sup> Die Identität der Gesuchstellerin oder des Gesuchstellers kann beim Zutritt zu den Räumlichkeiten der Behörde im Rahmen der Ausübung des Hausrechts des Bundes nach Artikel 62*f* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^5] kontrolliert werden.
 
 ###### Art. 5 Zustellung einer Kopie (Art. 6 Abs. 2 BGÖ)
 
@@ -107,11 +113,11 @@ Es muss genügend Angaben enthalten, die es der Behörde erlauben, das verlangte
 
 Die Behörde nimmt bei der Bearbeitung von Gesuchen, die von Medienschaffenden gestellt werden, soweit möglich Rücksicht auf die zeitliche Dringlichkeit der Berichterstattung.
 
-###### Art. 10 Gesuche, die eine besonders aufwändige Bearbeitung erfordern (Art. 10 Abs. 4 Bst. c BGÖ)
+###### Art. 10 Gesuche, die eine besonders aufwendige Bearbeitung erfordern (Art. 10 Abs. 4 Bst. c BGÖ)
 
-<sup>1</sup> Ein Gesuch erfordert eine besonders aufwändige Bearbeitung, wenn die Behörde das Gesuch mit ihren verfügbaren Ressourcen nicht behandeln kann, ohne dass die Erfüllung anderer Aufgaben wesentlich beeinträchtigt wird.
+<sup>1</sup> Ein Gesuch erfordert eine besonders aufwendige Bearbeitung, wenn die Behörde das Gesuch mit ihren verfügbaren Ressourcen nicht behandeln kann, ohne dass die Erfüllung anderer Aufgaben wesentlich beeinträchtigt wird.
 
-<sup>2</sup> Gesuche, die eine besonders aufwändige Bearbeitung erfordern, werden innert einer angemessenen Frist behandelt.
+<sup>2</sup> Gesuche, die eine besonders aufwendige Bearbeitung erfordern, werden innert einer angemessenen Frist behandelt.
 
 ###### Art. 11 Zuständigkeit für die Stellungnahme (Art. 12 BGÖ)
 
@@ -135,18 +141,18 @@ Die Behörde nimmt bei der Bearbeitung von Gesuchen, die von Medienschaffenden g
 
 <sup>3</sup> Die oder der Beauftragte stellt das Ergebnis des Schlichtungsverfahrens fest und teilt es den Beteiligten schriftlich mit.
 
-###### Art. 12a[^3] Schlichtungsanträge, die eine besonders aufwändige Bearbeitung erfordern (Art. 10 Abs. 4 Bst. c sowie 13 und 14 BGÖ)
+###### Art. 12a[^6] Schlichtungsanträge, die eine besonders aufwendige Bearbeitung erfordern (Art. 10 Abs. 4 Bst. c sowie 13 und 14 BGÖ)
 
 <sup>1</sup>
 
-Ein Schlichtungsantrag erfordert namentlich eine besonders aufwändige Bearbeitung durch die Beauftragte oder den Beauftragten, wenn er:
+Ein Schlichtungsantrag erfordert namentlich eine besonders aufwendige Bearbeitung durch die Beauftragte oder den Beauftragten, wenn er:
 
 - a. besonders viele oder besonders komplexe Dokumente betrifft;
 - b. besonders schwierige juristische, technische oder politische Fragen aufwirft.
 
-<sup>2</sup> Erfordert ein Schlichtungsantrag eine besonders aufwändige Bearbeitung durch die Beauftragte oder den Beauftragten, so kann diese oder dieser die Frist für das Schlichtungsverfahren oder den Erlass einer Empfehlung angemessen verlängern.
+<sup>2</sup> Erfordert ein Schlichtungsantrag eine besonders aufwendige Bearbeitung durch die Beauftragte oder den Beauftragten, so kann diese oder dieser die Frist für das Schlichtungsverfahren oder den Erlass einer Empfehlung angemessen verlängern.
 
-###### Art. 12b[^4] Pflicht zur Mitwirkung am Schlichtungsverfahren (Art. 13 und 20 BGÖ)
+###### Art. 12b[^7] Pflicht zur Mitwirkung am Schlichtungsverfahren (Art. 13 und 20 BGÖ)
 
 <sup>1</sup>
 
@@ -178,7 +184,7 @@ Die Parteien sind verpflichtet:
 
 <sup>4</sup> Ist der Schutz von Personendaten nicht möglich, so verzichtet die oder der Beauftragte auf die Veröffentlichung der Empfehlung.
 
-###### Art. 13a[^5] Information der oder des Beauftragten durch die Behörde (Art. 15 und 16 BGÖ)
+###### Art. 13a[^8] Information der oder des Beauftragten durch die Behörde (Art. 15 und 16 BGÖ)
 
 Die Verwaltungseinheiten der zentralen Bundesverwaltung stellen der oder dem Beauftragten eine Kopie ihrer Verfügung und allfällige Entscheide der Beschwerdeinstanzen zu.
 
@@ -186,7 +192,7 @@ Die Verwaltungseinheiten der zentralen Bundesverwaltung stellen der oder dem Bea
 
 ###### Art. 14 Grundsatz
 
-Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^6].
+Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^9].
 
 ###### Art. 15 Erlass oder Reduktion der Gebühren (Art. 17 Abs. 2 und 3 BGÖ)
 
@@ -196,7 +202,7 @@ Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die 
 
 <sup>3</sup> Die Behörde kann auf die Gebührenerhebung verzichten oder die Gebühr reduzieren, wenn sie das Zugangsgesuch ablehnt oder den Zugang nur teilweise gewährt.
 
-<sup>4</sup> Erhebt die Behörde bei einem Zugangsgesuch von Medienschaffenden eine Gebühr, so reduziert sie diese um mindestens 50 Prozent. Sie kann auf die Reduktion verzichten, wenn das Zugangsgesuch eine besonders aufwändige Bearbeitung erfordert.[^7]
+<sup>4</sup> Erhebt die Behörde bei einem Zugangsgesuch von Medienschaffenden eine Gebühr, so reduziert sie diese um mindestens 50 Prozent. Sie kann auf die Reduktion verzichten, wenn das Zugangsgesuch eine besonders aufwendige Bearbeitung erfordert.[^10]
 
 ###### Art. 16 Gebührentarif und Information über voraussichtliche Kosten (Art. 17 Abs. 3 BGÖ)
 
@@ -208,7 +214,7 @@ Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die 
 
 ###### Art. 17 Bewirtschaftung amtlicher Dokumente (Art. 21 Bst a BGÖ)
 
-Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^8] sowie den vom zuständigen Departement in Ausführung der Archivierungsgesetzgebung erlassenen Bestimmungen.
+Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^11] sowie den vom zuständigen Departement in Ausführung der Archivierungsgesetzgebung erlassenen Bestimmungen.
 
 ###### Art. 18 Information über amtliche Dokumente (Art. 21 Bst. b BGÖ)
 
@@ -250,7 +256,7 @@ Jede Behörde teilt der oder dem Beauftragten jährlich mit:
 
 Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
 
-###### Art. 22a[^9] Übergangsbestimmung zur Änderung vom 20. April 2011
+###### Art. 22a[^12] Übergangsbestimmung zur Änderung vom 20. April 2011
 
 Für Schlichtungsanträge, die vor dem Inkrafttreten der Änderung vom 20. April 2011 eingereicht wurden, gilt das bisherige Recht.
 
@@ -266,7 +272,7 @@ Anhang 1
 
 ## 1. Reproduktionen
 
-|  | *Fra**n**ken* |
+|  | *Franken* |
 |---|---|
 | Fotokopie im Format A4 oder A3 |  |
 | – ab normaler Einzelblattvorlage bis A3, pro Seite | [tab]–.20 |
@@ -296,15 +302,18 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^10]
+…[^13]
 
 [^1]: SR 152.3
-[^2]: SR 172.010
-[^3]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^4]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^5]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^6]: SR 172.041.1
-[^7]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2169).
-[^8]: SR 172.010.1
-[^9]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^10]: Die Änderungen können unter AS 2006 2331 konsultiert werden.
+[^2]: Eingefügt durch Anhang Ziff. 1 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^3]: SR 955.0
+[^4]: SR 941.31
+[^5]: SR 172.010
+[^6]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^7]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^8]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^9]: SR 172.041.1
+[^10]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2169).
+[^11]: SR 172.010.1
+[^12]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^13]: Die Änderungen können unter AS 2006 2331 konsultiert werden.
