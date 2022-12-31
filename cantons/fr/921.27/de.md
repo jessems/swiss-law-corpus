@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/220319/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.27
 Reglement über die besonderen Entschädigungen für das
 Personal des Amts für Wald und Natur
-vom 09.07.1991 (Fassung in Kraft getreten am 01.04.2019)
+vom 09.07.1991 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal
@@ -219,9 +219,9 @@ dienstliche Zwecke (Büroarbeit) benützen, erhalten eine Entschädigung nach
 Artikel 10b dieses Reglements.
 5
 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher,
-die ihr Privatfahrzeug im Rahmen ihrer Tätigkeit für notwendige Fahrten verwenden, erhalten eine Kilometerentschädigung gemäss der Tabelle im Anhang II des StPR, zuzüglich 10 Rappen. Für Schwertransporte (zum Beispiel:
-Elektrofischfanggeräte, Fischbehälter) oder für Fahrten mit einem Anhänger
-beträgt die Kilometerentschädigung 89 Rappen.
+die ihr Privatfahrzeug zur Erfüllung ihrer Tätigkeit verwenden, erhalten eine
+Kilometerentschädigung von 1 Franken.
+
 5
 
 921.27
@@ -521,6 +521,7 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+17.01.2023
 
 Berührtes Element
 Art. 11a
@@ -528,8 +529,10 @@ Art. 11b
 Erlasstitel
 Art. 1 Abs. 2
 Art. 10b Abs. 1
+Art. 11a Abs. 5
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -542,6 +545,7 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2023
 
 Quelle (ASF seit 2002)
 2010_142
@@ -549,6 +553,7 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2023_006
 
 Inkrafttreten
 01.01.1991
@@ -590,7 +595,6 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 332 / d 338
@@ -632,7 +636,6 @@ BL/AGS 1997 f 40 / d 40
 2004_031
 2004_031
 2004_031
-2019_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -675,7 +678,6 @@ Art. 10
 Abschnitt 5a
 Art. 10a
 Art. 10b
-Art. 10b Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -717,7 +719,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 Beschluss
 09.07.1991
@@ -759,7 +760,6 @@ Beschluss
 17.02.2004
 17.02.2004
 17.02.2004
-02.04.2019
 
 8
 
@@ -767,6 +767,7 @@ Beschluss
 
 Forstpersonal, besondere Entschädigungen – R
 Berührtes Element
+Art. 10b Abs. 1
 Abschnitt 6
 Art. 11
 Art. 11
@@ -780,6 +781,7 @@ Abschnitt 6a
 Art. 11a
 Art. 11a
 Art. 11a
+Art. 11a Abs. 5
 Art. 11b
 Art. 11b
 
@@ -793,14 +795,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
 geändert
 
 Beschluss
+02.04.2019
 10.01.2000
 10.01.2000
 11.09.2001
@@ -814,12 +819,14 @@ Beschluss
 17.02.2004
 08.07.2008
 14.12.2010
+17.01.2023
 17.02.2004
 23.06.2014
 
 9
 
 Inkrafttreten
+01.04.2019
 01.01.2000
 01.01.2000
 01.01.2001
@@ -833,10 +840,12 @@ Inkrafttreten
 01.01.2004
 01.07.2008
 01.01.2011
+01.01.2023
 01.01.2004
 01.07.2014
 
 Quelle (ASF seit 2002)
+2019_023
 BL/AGS 2000 f 10 / d 10
 BL/AGS 2000 f 10 / d 10
 BL/AGS 2001 f 363 / d 367
@@ -850,5 +859,6 @@ BL/AGS 2001 f 363 / d 367
 2004_031
 2008_085
 2010_142
+2023_006
 2004_031
 2014_056

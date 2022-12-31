@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/220319/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.27
 Règlement relatif aux indemnités spéciales versées au
 personnel du Service des forêts et de la nature
-du 09.07.1991 (version entrée en vigueur le 01.04.2019)
+du 09.07.1991 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
@@ -225,20 +225,18 @@ Les gardes-faune qui utilisent dans le cadre de leurs fonctions leur matériel
 informatique personnel pour exercer leur activité (travail de bureau) bénéficient de l'indemnité fixée à l'article 10b du présent règlement.
 5
 Les gardes-faune qui utilisent leur véhicule privé pour effectuer les déplacements nécessaires à l'accomplissement de leur travail touchent une indemnité
-kilométrique calculée selon le barème figurant dans l'annexe 2 du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex. appareils de pêche
-électrique, bacs à poissons) ou lorsque le véhicule tracte une remorque, l'indemnité kilométrique est de 89 centimes.
-
+kilométrique de 1 franc.
+Art. 11b Gardes auxiliaires
+1
+Lorsqu'ils sont appelés à assumer des tâches spéciales ordonnées par le ou la
+garde-faune auquel ou à laquelle ils sont subordonnés, les gardes auxiliaires
+bénéficient des indemnités fixées à l'article 11a al. 1 et 4 du présent règlement.
 5
 
 921.27
 
 Personnel forestier, indemnités spéciales – R
 
-Art. 11b Gardes auxiliaires
-1
-Lorsqu'ils sont appelés à assumer des tâches spéciales ordonnées par le ou la
-garde-faune auquel ou à laquelle ils sont subordonnés, les gardes auxiliaires
-bénéficient des indemnités fixées à l'article 11a al. 1 et 4 du présent règlement.
 7 Entrée en vigueur et publication
 Art. 12
 1
@@ -526,6 +524,7 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+17.01.2023
 
 Art. 11
 Art. 11a
@@ -533,9 +532,11 @@ Art. 11b
 Titre de l'acte
 Art. 1 al. 2
 Art. 10b al. 1
+Art. 11a al. 5
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -551,6 +552,7 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -592,7 +594,6 @@ vigueur
 01.01.2001
 01.01.2002
 01.01.1997
-01.01.2004
 
 Source (ROF depuis 2002)
 
@@ -602,6 +603,7 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2023_006
 
 Tableau des modifications – Par article
 Elément touché
@@ -641,7 +643,6 @@ Art. 8
 Art. 9
 Art. 9
 Art. 10
-Section 5a
 
 Type de
 modification
@@ -681,7 +682,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
 
 Adoption
 09.07.1991
@@ -720,7 +720,6 @@ Adoption
 11.09.2001
 11.12.2001
 21.01.1997
-17.02.2004
 
 8
 
@@ -760,12 +759,12 @@ BL/AGS 2001 f 363 / d 367
 BL/AGS 2001 f 363 / d 367
 2002_008
 BL/AGS 1997 f 40 / d 40
-2004_031
 
 921.27
 
 Personnel forestier, indemnités spéciales – R
 Elément touché
+Section 5a
 Art. 10a
 Art. 10b
 Art. 10b al. 1
@@ -782,6 +781,7 @@ Section 6a
 Art. 11a
 Art. 11a
 Art. 11a
+Art. 11a al. 5
 Art. 11b
 Art. 11b
 
@@ -789,6 +789,7 @@ Type de
 modification
 introduit
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -801,12 +802,14 @@ modifié
 modifié
 introduit
 introduit
+modifié
 modifié
 modifié
 introduit
 modifié
 
 Adoption
+17.02.2004
 17.02.2004
 17.02.2004
 02.04.2019
@@ -823,6 +826,7 @@ Adoption
 17.02.2004
 08.07.2008
 14.12.2010
+17.01.2023
 17.02.2004
 23.06.2014
 
@@ -830,6 +834,7 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2004
 01.01.2004
 01.01.2004
 01.04.2019
@@ -846,10 +851,12 @@ vigueur
 01.01.2004
 01.07.2008
 01.01.2011
+01.01.2023
 01.01.2004
 01.07.2014
 
 Source (ROF depuis 2002)
+2004_031
 2004_031
 2004_031
 2019_023
@@ -866,5 +873,6 @@ BL/AGS 2001 f 363 / d 367
 2004_031
 2008_085
 2010_142
+2023_006
 2004_031
 2014_056
