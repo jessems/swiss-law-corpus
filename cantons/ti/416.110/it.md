@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.110"
 title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2022-07-08"
-source: "https://www.lexfind.ch/tolv/219621/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223623/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.110
 Regolamento
 della formazione professionale e continua
-(del 1° luglio 2014)
+del 1° luglio 2014 (stato 1° gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 decreta:
@@ -1197,6 +1197,25 @@ m) preventivo dettagliato di spesa e d’investimento e piano di finanziamento.
 3Per i corsi interaziendali, con il preventivo l’ente richiedente indica pure i volumi di frequenza
 previsti per la determinazione della quota giornaliera per persona in formazione e per professione
 delle spese residue non coperte da contributi cantonali e federali o da mezzi di terzi.
+In caso di investimenti per immobili
+1Prima di procedere all’acquisto di terreni o edifici destinati alla realizzazione di
+Art. 102a50
+strutture della formazione professionale o all’elaborazione di progetti per la costruzione, la
+ristrutturazione e l’ampliamento delle stesse, OML, aziende o altri enti che intendono chiedere
+contributi al Cantone e alla Confederazione devono inoltrare una domanda preliminare alla Divisione
+corredata dai seguenti documenti:
+a) la descrizione di massima del progetto;
+b) il numero di persone in formazione, personale docente e amministrativo e le professioni
+coinvolte;
+c) il costo stimato;
+d) la lista delle procedure d’appalto previste;
+e) il piano di copertura finanziaria.
+2Se la domanda preliminare viene accolta, il richiedente può poi presentare una domanda definitiva
+di contributi corredata dai seguenti documenti in quattro copie:
+a) il progetto definitivo;
+b) la relazione tecnica;
+c) il preventivo dettagliato;
+d) il piano di finanziamento.
 In caso di attività ricorrenti
 Art. 103 1In caso di attività ricorrenti, come i corsi interaziendali, il preventivo per l’anno civile delle
 spese e dei ricavi, nonché delle uscite e delle entrate per investimenti, deve essere inoltrato entro
@@ -1207,6 +1226,15 @@ Anticipo dei contributi cantonali
 Art. 104 1Allo scopo di evitare oneri d’interesse, l’autorità competente può decidere il versamento
 di anticipi sui contributi presumibilmente riconosciuti in sede di consuntivo.
 2Tali anticipi non possono eccedere i 4/5 dell’importo massimo presumibilmente riconosciuto.
+49
+50
+
+Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
+Art. introdotto dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 303.
+19
+
+416.110
+
 Rendiconto
 Art. 105 1Entro due mesi dalla conclusione dell’attività, l’ente richiedente deve inoltrare alla
 Divisione il rendiconto delle spese e dei ricavi, rispettivamente delle uscite e delle entrate per
@@ -1225,23 +1253,13 @@ nel fondo di cui all’art. 34 cpv. 4 Lorform, è competente:
 a) fino a fr. 20’000.– l’Ufficio amministrativo, delle finanze e del controllo;
 b) fino a fr. 60’000.– la Divisione;
 c) fino a fr. 200’000.– il Dipartimento;
-49
-
-Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
-19
-
-416.110
-d)
-e)
-
-fino a fr. 500’000.– il Consiglio di Stato;
-oltre il Gran Consiglio.
-
+d) fino a fr. 500’000.– il Consiglio di Stato;
+e) oltre il Gran Consiglio.
 Spese e uscite computabili
 Art. 107 Per i contributi cantonali, obbligatori o facoltativi, sono computabili le spese e le uscite
 per:
 a) le retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
-amministrativo, per ogni attività contemplata dalla Lorform;50
+amministrativo, per ogni attività contemplata dalla Lorform;51
 b) le retribuzioni di eventuali supplenti dei formatori;
 c) la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
 informativo;
@@ -1268,15 +1286,28 @@ il costo è assunto totalmente.
 2Esso partecipa nella misura massima del 50% alle singole altre spese di gestione o alle uscite per
 investimenti per le altre attività previste dall’art. 32 cpv. 1 Lorform.
 Entità dei contributi facoltativi
-Art. 10951 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
+Art. 10952 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
 facoltativi è:
 a) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
 computabili delle OML o degli altri enti pubblici e privati d’interesse pubblico per le attività di cui
 all’art. 32 cpv. 2 lett. a) Lorform;
-b) del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti di
+51
+52
+
+20
+
+Lett. modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+
+416.110
+b)
+c)
+
+del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti di
 aziende;
-c) del 30% delle spese computabili delle singole aziende per le attività di cui all’art. 32 cpv. 2 lett.
+del 30% delle spese computabili delle singole aziende per le attività di cui all’art. 32 cpv. 2 lett.
 b) Lorform.
+
 Costi residui dei corsi interaziendali
 Art. 110 1La quota giornaliera per persona in formazione e per professione delle spese residue
 non coperte da contributi cantonali e federali o da mezzi di terzi dei corsi interaziendali va a carico
@@ -1290,15 +1321,6 @@ Gratuità delle infrastrutture e spese rimborsabili
 Art. 111 Per le infrastrutture messe a disposizione gratuitamente, il Cantone o il Comune possono
 chiedere il rimborso delle spese per la presenza del custode, per il materiale di consumo e per le
 pulizie.
-50
-51
-
-20
-
-Lett. modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-
-416.110
 Attività svolte direttamente dal Cantone
 Art. 112 1Se una delle attività di formazione professionale contemplate dalla Lorform è
 organizzata e attuata direttamente dal Cantone, l’autorizzazione è rilasciata dall’autorità cantonale
@@ -1333,7 +1355,11 @@ Art. 117 Richieste da parte di enti terzi non cantonali di contributi federali p
 della formazione professionale e della qualità e per prestazioni particolari di interesse pubblico sono
 inoltrati alla Segreteria di Stato per la formazione, la ricerca e l’innovazione per il tramite della
 Divisione, che può esprimere un parere non vincolante.
-TITOLO IX52
+
+21
+
+416.110
+TITOLO IX53
 Commissione cantonale per la formazione professionale
 Composizione
 Art. 118 1La Commissione cantonale per la formazione professionale è composta da 25 membri
@@ -1351,29 +1377,22 @@ b) della formazione di base;
 c) della formazione continua.
 3Il direttore della Divisione e il capo dell’Ufficio dell’orientamento scolastico e professionale
 partecipano alle riunioni della Commissione con parere consultivo.
-52
-
-Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
-21
-
-416.110
 4La Commissione si riunisce almeno due volte all’anno; può essere ulteriormente riunita per
 iniziativa del presidente o su richiesta di almeno 5 membri.
 5La Divisione e l’Ufficio informano la Commissione mediante periodici rapporti, sulla loro attività e
 su ogni aspetto d’interesse della commissione e le sottopongono in esame un rapporto annuale.
-
-TITOLO X53
+TITOLO X54
 Rimedi giuridici e norme penali
 Reclami e ricorsi
 Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 15 giorni. Contro l’esito
-dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.54
+dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.55
 2Contro le decisioni su reclamo delle sezioni della formazione e della Divisione è dato ricorso al
-Consiglio di Stato nel termine di 15 giorni.55
+Consiglio di Stato nel termine di 15 giorni.56
 Norme penali
-Art. 12056 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
+Art. 12057 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
 alle relative disposizioni esecutive sono perseguite in applicazione della legge di procedura per le
 contravvenzioni del 20 aprile 2010; l’avvertimento o la multa sono pronunciati dalla Divisione.
-TITOLO XI57
+TITOLO XI58
 Disposizioni finali
 Abrogazioni
 Art. 121 I seguenti regolamenti sono abrogati:
@@ -1390,12 +1409,12 @@ Entrata in vigore
 Art. 122 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 del Cantone Ticino ed entra in vigore il 1° agosto 2014.
 Pubblicato nel BU 2014, 344.
-
 Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
-Cpv. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-55 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-56 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-57 Titolo introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
+Titolo modificato dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
+55 Cpv. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+56 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+57 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+58 Titolo introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 172.
 53
 54
 
