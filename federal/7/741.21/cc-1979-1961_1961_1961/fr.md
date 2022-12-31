@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Ordonnance du 5 septembre 1979 sur la signalisation routière (OSR)"
 short: "OSR"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20230101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance sur la signalisation routière
 
 (OSR)
 
-du 5 septembre 1979 (Etat le 1<sup>er</sup> janvier 2021)
+du 5 septembre 1979 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -55,19 +55,21 @@ arrête:
 
 <sup>8</sup> Les routes secondaires sont toutes les routes dont le début n’est pas signalé d’une façon particulière et sur lesquelles sont applicables les règles générales de circulation (p. ex. la priorité de droite selon l’art. 36, al. 2, LCR).
 
-<sup>9</sup> et <sup>10</sup>...[^15]
+<sup>9</sup> Les routes affectées à la circulation générale sont toutes les routes situées à l’intérieur des localités, conçues en premier lieu en fonction des exigences du trafic motorisé et destinées à des transports sûrs, performants et économiques.[^15]
+
+<sup>10</sup> ...[^16]
 
 ###### Art. 2 Validité pour les usagers de la route
 
 <sup>1</sup> Sauf dispositions contraires, les signaux et les marques valent pour tous les usagers de la route.
 
-<sup>1bis</sup> Les signaux et les marques sont définis dans l’annexe 2.[^16]
+<sup>1bis</sup> Les signaux et les marques sont définis dans l’annexe 2.[^17]
 
-<sup>2</sup> Les signaux et les marques qui régissent non pas des catégories déterminées de véhicules mais le trafic en général doivent aussi être observés par les cavaliers et les conducteurs de chevaux ou d’autres gros animaux, à l’exception du signal «Interdiction générale de circuler dans les deux sens» (2.01).[^17]
+<sup>2</sup> Les signaux et les marques qui régissent non pas des catégories déterminées de véhicules mais le trafic en général doivent aussi être observés par les cavaliers et les conducteurs de chevaux ou d’autres gros animaux, à l’exception du signal «Interdiction générale de circuler dans les deux sens» (2.01).[^18]
 
-<sup>3</sup> Les dispositions spéciales concernant la circulation routière militaire sont réservées. L’art. 101, al. 8 et 9, régit les signaux jaunes et noirs s’adressant exclusivement aux usagers militaires de la route ainsi que les indicateurs de direction blancs et orange s’adressant exclusivement au personnel de la protection civile.[^18]
+<sup>3</sup> Les dispositions spéciales concernant la circulation routière militaire sont réservées. L’art. 101, al. 8 et 9, régit les signaux jaunes et noirs s’adressant exclusivement aux usagers militaires de la route ainsi que les indicateurs de direction blancs et orange s’adressant exclusivement au personnel de la protection civile.[^19]
 
-###### Art. 2a[^19] Signalisation par zones
+###### Art. 2a[^20] Signalisation par zones
 
 <sup>1</sup> Les signaux d’indication «Parcage autorisé» (4.17), «Parcage avec disque de stationnement» (4.18) et «Parcage contre paiement» (4.20) ainsi que les signaux de prescription peuvent figurer, à titre de signaux de zone (2.59.1), sur un panneau rectangulaire blanc portant l’inscription «ZONE».
 
@@ -77,9 +79,9 @@ arrête:
 
 <sup>4</sup> Un signal de zone peut indiquer tout au plus trois réglementations du trafic.
 
-<sup>5</sup> Les signaux «Zone 30» (2.59.1), «Zone de rencontre» (2.59.5) et «Zone piétonne» (2.59.3) ne sont admis que sur des routes secondaires présentant un caractère le plus homogène possible.
+<sup>5</sup> Les signaux «Zone 30» (2.59.1), «Zone de rencontre» (2.59.5) et «Zone piétonne» (2.59.3) ne sont admis que sur les routes secondaires non affectées à la circulation générale.[^21]
 
-<sup>6</sup> Lorsque la vitesse est limitée à 30 km/h sur un tronçon de route principale conformément aux exigences de l’art. 108, il est possible d’intégrer exceptionnellement ce tronçon dans une zone 30 en raison de conditions locales particulières (p. ex. dans le centre d’une localité ou dans le centre historique d’une ville).
+<sup>6</sup> Lorsque la vitesse est limitée à 30 km/h sur un tronçon de route affectée à la circulation générale conformément aux exigences de l’art. 108, al. 1, 2 et 4, il est possible d’intégrer ce tronçon dans une zone 30.[^22]
 
 # Chapitre 2 Signaux de danger
 
@@ -87,9 +89,9 @@ arrête:
 
 ###### Art. 3
 
-<sup>1</sup> En règle générale, les signaux de danger ont la forme d’un triangle équilatéral à bordure rouge et portent un symbole noir sur fond blanc. Lorsqu’il s’agit de signaux à matrice, le fond peut être noir et le symbole blanc.[^20]
+<sup>1</sup> En règle générale, les signaux de danger ont la forme d’un triangle équilatéral à bordure rouge et portent un symbole noir sur fond blanc. Lorsqu’il s’agit de signaux à matrice, le fond peut être noir et le symbole blanc.[^23]
 
-<sup>2</sup> Leur mise en place[^21] ne sera ordonnée qu’aux endroits où un conducteur ne connaissant pas les lieux pourrait ne pas s’apercevoir d’un danger ou le remarquer trop tard.
+<sup>2</sup> Leur mise en place[^24] ne sera ordonnée qu’aux endroits où un conducteur ne connaissant pas les lieux pourrait ne pas s’apercevoir d’un danger ou le remarquer trop tard.
 
 <sup>3</sup>
 
@@ -97,7 +99,7 @@ Sous réserve de dispositions dérogatoires applicables à certains d’entre eu
 
 - a. à l’intérieur des localités, peu avant l’endroit dangereux; s’ils sont placés plus de 50 m avant, l’éloignement sera indiqué sur une «Plaque de distance» (5.01);
 - b. à l’extérieur des localités, entre 150 et 250 m avant l’endroit dangereux; s’il est impossible d’observer cette règle, l’éloignement sera indiqué sur une «Plaque de distance»;
-- c.[^22] sur les autoroutes et semi-autoroutes, à l’endroit dangereux ou au maximum 100 m avant; comme signaux avancés, ils seront en outre placés entre 500 et 1000 m avant l’endroit dangereux et seront complétés par une «Plaque de distance».
+- c.[^25] sur les autoroutes et semi-autoroutes, à l’endroit dangereux ou au maximum 100 m avant; comme signaux avancés, ils seront en outre placés entre 500 et 1000 m avant l’endroit dangereux et seront complétés par une «Plaque de distance».
 
 <sup>4</sup> La longueur d’un tronçon présentant un danger peut être indiquée sur une plaque complémentaire «Longueur du tronçon» (5.03). Lorsque cette longueur est assez importante, les signaux de danger seront répétés à des intervalles appropriés, et complétés au besoin par une «Plaque de rappel» (5.04).
 
@@ -123,7 +125,7 @@ Sous réserve de dispositions dérogatoires applicables à certains d’entre eu
 
 <sup>1</sup> Le signal «Cassis» (1.06) annonce des inégalités de la chaussée (p. ex. des renflements, des affaissements) pouvant occasionner des secousses dangereuses aux véhicules ou leur faire perdre la tenue de route.
 
-<sup>2</sup> ...[^23]
+<sup>2</sup> ...[^26]
 
 ###### Art. 7 Rétrécissement de la chaussée
 
@@ -151,23 +153,23 @@ Sous réserve de dispositions dérogatoires applicables à certains d’entre eu
 
 ###### Art. 10 Passages à niveau, voies de tram
 
-<sup>1</sup> Les signaux «Barrières» (1.15) et «Passage à niveau sans barrières» (1.16) servent à annoncer les passages à niveau signalés selon les art. 92 et 93.[^24]
+<sup>1</sup> Les signaux «Barrières» (1.15) et «Passage à niveau sans barrières» (1.16) servent à annoncer les passages à niveau signalés selon les art. 92 et 93.[^27]
 
 <sup>2</sup> Le signal «Barrières» peut aussi annoncer l’enceinte d’un aérodrome, etc.
 
-<sup>3</sup> ...[^25]
+<sup>3</sup> ...[^28]
 
-<sup>4</sup> Le signal «Tramway ou chemin de fer routier» (1.18) annonce la présence de véhicules ferroviaires sur la route, notamment les intersections empruntées par de tels véhicules.[^26]
+<sup>4</sup> Le signal «Tramway ou chemin de fer routier» (1.18) annonce la présence de véhicules ferroviaires sur la route, notamment les intersections empruntées par de tels véhicules.[^29]
 
 ## Section 3 Autres dangers
 
-###### Art. 11 Passages pour piétons, enfants, cyclistes[^27]
+###### Art. 11 Passages pour piétons, enfants, cyclistes[^30]
 
-<sup>1</sup> Le signal «Passage pour piétons» (1.22) annonce les passages qui ne peuvent être aperçus à une distance d’au moins 200 m. Il ne peut être placé qu’en dehors des localités et aux abords des passages pour piétons conformes aux normes reconnues de sécurité routière.[^28]
+<sup>1</sup> Le signal «Passage pour piétons» (1.22) annonce les passages qui ne peuvent être aperçus à une distance d’au moins 200 m. Il ne peut être placé qu’en dehors des localités et aux abords des passages pour piétons conformes aux normes reconnues de sécurité routière.[^31]
 
-<sup>2</sup> Le signal «Enfants» (1.23) indique qu’il faut souvent compter avec la présence d’enfants sur la chaussée. Il sera placé aux abords des écoles, des places de jeux, etc.[^29]
+<sup>2</sup> Le signal «Enfants» (1.23) indique qu’il faut souvent compter avec la présence d’enfants sur la chaussée. Il sera placé aux abords des écoles, des places de jeux, etc.[^32]
 
-<sup>3</sup> Le signal «Cyclistes» (1.32) indique qu’il arrive fréquemment que des cyclistes s’engagent sur la route ou la traversent; il ne doit être placé qu’en dehors des intersections.[^30]
+<sup>3</sup> Le signal «Cyclistes» (1.32) indique qu’il arrive fréquemment que des cyclistes s’engagent sur la route ou la traversent; il ne doit être placé qu’en dehors des intersections.[^33]
 
 ###### Art. 12 Animaux
 
@@ -175,7 +177,7 @@ Sous réserve de dispositions dérogatoires applicables à certains d’entre eu
 
 <sup>2</sup> Le signal «Animaux» (1.25) annonce la présence sur la chaussée d’animaux non surveillés; la silhouette de l’animal indique l’espèce d’animaux dont il s’agit principalement. Ce signal sera placé dans les régions de pâturages qu’aucune prescription n’oblige à clôturer; en outre, lors de la montée à l’alpage ou de la descente, il sera placé aussi longtemps que des troupeaux se déplacent sur la chaussée. Au besoin, il sera placé sur les routes principales qu’empruntent souvent des troupeaux.
 
-<sup>3</sup> L’OFROU[^31] peut autoriser l’emploi d’autres silhouettes d’animaux conformément à l’art. 115, al. 2.
+<sup>3</sup> L’OFROU[^34] peut autoriser l’emploi d’autres silhouettes d’animaux conformément à l’art. 115, al. 2.
 
 ###### Art. 13 Circulation en sens inverse
 
@@ -187,20 +189,20 @@ Le signal «Circulation en sens inverse» sera placé:
 
 - a. sur les autoroutes, lorsqu’une voie de circulation est réservée aux véhicules venant en sens inverse (p. ex. en raison de travaux ou d’accidents sur la chaussée opposée);
 - b. au début des semi-autoroutes, après le signal «Semi-autoroute» (4.03) lorsqu’elles font suite à une autoroute;
-- c.[^32] ...
+- c.[^35] ...
 - d. à la fin des routes à sens unique, dès qu’elles sont suivies d’un tronçon ouvert à la circulation dans les deux sens.
 
-###### Art. 14 Signaux lumineux, ... bouchon[^33]
+###### Art. 14 Signaux lumineux, ... bouchon[^36]
 
-<sup>1</sup> Le signal «Signaux lumineux» (1.27) annonce une installation de signaux lumineux devant laquelle le conducteur doit, le cas échéant, s’arrêter. Il sera placé avant les installations de signaux lumineux situées hors des localités et peut être utilisé comme signal avancé pour annoncer des signaux lumineux servant à fermer temporairement certaines voies de circulation (art. 69, al. 4); à l’intérieur des localités, il peut être placé sur les routes à trafic rapide ou sur d’autres routes lorsque l’installation de signaux lumineux ne peut pas être aperçue à temps.[^34]
+<sup>1</sup> Le signal «Signaux lumineux» (1.27) annonce une installation de signaux lumineux devant laquelle le conducteur doit, le cas échéant, s’arrêter. Il sera placé avant les installations de signaux lumineux situées hors des localités et peut être utilisé comme signal avancé pour annoncer des signaux lumineux servant à fermer temporairement certaines voies de circulation (art. 69, al. 4); à l’intérieur des localités, il peut être placé sur les routes à trafic rapide ou sur d’autres routes lorsque l’installation de signaux lumineux ne peut pas être aperçue à temps.[^37]
 
-<sup>2</sup> et <sup>3</sup> ...[^35]
+<sup>2</sup> et <sup>3</sup> ...[^38]
 
-<sup>4</sup> Le signal «Bouchon» (1.31) met les conducteurs en garde contre la présence de files de véhicules à l’arrêt ou circulant lentement. Il n’est permis de le placer de manière durable qu’aux endroits où les bouchons risquent d’être fréquents.[^36]
+<sup>4</sup> Le signal «Bouchon» (1.31) met les conducteurs en garde contre la présence de files de véhicules à l’arrêt ou circulant lentement. Il n’est permis de le placer de manière durable qu’aux endroits où les bouchons risquent d’être fréquents.[^39]
 
 ###### Art. 15 Autres dangers
 
-<sup>1</sup> Le signal «Autres dangers» (1.30) met les conducteurs en garde contre la présence sur la chaussée de dangers pour lesquels aucun signal particulier n’est prévu. Au besoin, la nature du danger sera indiquée sur une plaque complémentaire ou, s’il s’agit d’une signalisation de courte durée, au moyen de signaux pliables, sous le symbole, à l’intérieur du champ bordé de rouge.[^37]
+<sup>1</sup> Le signal «Autres dangers» (1.30) met les conducteurs en garde contre la présence sur la chaussée de dangers pour lesquels aucun signal particulier n’est prévu. Au besoin, la nature du danger sera indiquée sur une plaque complémentaire ou, s’il s’agit d’une signalisation de courte durée, au moyen de signaux pliables, sous le symbole, à l’intérieur du champ bordé de rouge.[^40]
 
 <sup>2</sup> Le signal «Autres dangers» sera placé, au besoin, avant les postes d’interception de la police (art. 31, al. 2); en outre, hors des localités, il servira à annoncer que la circulation est réglée par la police.
 
@@ -212,9 +214,9 @@ Le signal «Circulation en sens inverse» sera placé:
 
 ###### Art. 16 Principes
 
-<sup>1</sup> Les signaux de prescription annoncent une obligation ou une interdiction; ils ont généralement la forme d’un disque. Les signaux d’interdiction ont habituellement une bordure rouge et portent un symbole noir sur fond blanc; lorsqu’il s’agit de signaux à matrice, le fond peut être noir et le symbole blanc. Les signaux d’obligation ont une étroite bordure blanche et un symbole blanc sur fond bleu. S’il s’agit d’une signalisation de courte durée, les signaux de prescription peuvent être représentés sur un signal pliable blanc, de forme triangulaire.[^38]
+<sup>1</sup> Les signaux de prescription annoncent une obligation ou une interdiction; ils ont généralement la forme d’un disque. Les signaux d’interdiction ont habituellement une bordure rouge et portent un symbole noir sur fond blanc; lorsqu’il s’agit de signaux à matrice, le fond peut être noir et le symbole blanc. Les signaux d’obligation ont une étroite bordure blanche et un symbole blanc sur fond bleu. S’il s’agit d’une signalisation de courte durée, les signaux de prescription peuvent être représentés sur un signal pliable blanc, de forme triangulaire.[^41]
 
-<sup>2</sup> Sous réserve de dispositions dérogatoires concernant certains signaux de prescription, la prescription annoncée vaut à l’endroit ou à partir de l’endroit où le signal est placé, jusqu’à la fin de la prochaine intersection; à cet endroit, le signal sera répété si sa validité doit s’étendre au-delà. Les signaux «Vitesse maximale» (2.30), «Vitesse minimale» (2.31), «Interdiction de dépasser» (2.44), «Interdiction aux camions de dépasser» (2.45), «Interdiction de s’arrêter» (2.49) et «Interdiction de parquer» (2.50) doivent être observés jusqu’au signal correspondant indiquant la fin de la prescription (2.53, 2.54, 2.55, 2.56, 2.58) mais au plus jusqu’à la fin de la prochaine intersection. Le signal «Vitesse maximale 50, Limite générale» (2.30.1) s’applique dans toute la zone bâtie de façon compacte à l’intérieur des localités (art. 22, al. 3; art. 4*a*, al. 2, OCR[^39]).[^40]
+<sup>2</sup> Sous réserve de dispositions dérogatoires concernant certains signaux de prescription, la prescription annoncée vaut à l’endroit ou à partir de l’endroit où le signal est placé, jusqu’à la fin de la prochaine intersection; à cet endroit, le signal sera répété si sa validité doit s’étendre au-delà. Les signaux «Vitesse maximale» (2.30), «Vitesse minimale» (2.31), «Interdiction de dépasser» (2.44), «Interdiction aux camions de dépasser» (2.45), «Interdiction de s’arrêter» (2.49) et «Interdiction de parquer» (2.50) doivent être observés jusqu’au signal correspondant indiquant la fin de la prescription (2.53, 2.54, 2.55, 2.56, 2.58) mais au plus jusqu’à la fin de la prochaine intersection. Le signal «Vitesse maximale 50, Limite générale» (2.30.1) s’applique dans toute la zone bâtie de façon compacte à l’intérieur des localités (art. 22, al. 3; art. 4*a*, al. 2, OCR[^42]).[^43]
 
 <sup>3</sup> Lorsqu’un signal de prescription annonce une prescription qui ne devra être respectée que plus loin, il faut y ajouter une «Plaque de distance» (5.01); lorsqu’une prescription est répétée, il faut ajouter au signal une «Plaque de rappel» (5.04). Les interdictions de circuler ainsi que des limitations du poids et des dimensions seront annoncées assez tôt pour permettre aux conducteurs d’emprunter une déviation.
 
@@ -222,7 +224,7 @@ Le signal «Circulation en sens inverse» sera placé:
 
 ###### Art. 17 Exceptions
 
-<sup>1</sup> Les exceptions aux prescriptions indiquées par des signaux (p. ex. «Riverains autorisés», «Autorisé avec permission spéciale écrite») seront mentionnées sur une plaque complémentaire selon les dispositions des art. 63 à 65.[^41]
+<sup>1</sup> Les exceptions aux prescriptions indiquées par des signaux (p. ex. «Riverains autorisés», «Autorisé avec permission spéciale écrite») seront mentionnées sur une plaque complémentaire selon les dispositions des art. 63 à 65.[^44]
 
 <sup>2</sup> L’usage de plaques complémentaires, qui rendent plus sévères des prescriptions signalées, n’est autorisé que si la réglementation ne peut pas être signalée autrement.
 
@@ -236,44 +238,44 @@ Le signal «Circulation en sens inverse» sera placé:
 
 <sup>2</sup> Lorsque, dans une intersection, l’accès à une route est supprimé par le signal «Interdiction générale de circuler dans les deux sens» mais qu’une sortie est néanmoins possible dans une mesure restreinte (p. ex. pour les riverains), la priorité des véhicules sortants sera annulée par les signaux «Stop» (3.01) ou «Cédez le passage» (3.02).
 
-<sup>3</sup> Le signal «Accès interdit» (2.02) indique qu’aucun véhicule n’a le droit de passer mais qu’en revanche le trafic en sens inverse est autorisé. À l’autre bout de la route sera placé le signal «Sens unique» (4.08).[^42]
+<sup>3</sup> Le signal «Accès interdit» (2.02) indique qu’aucun véhicule n’a le droit de passer mais qu’en revanche le trafic en sens inverse est autorisé. À l’autre bout de la route sera placé le signal «Sens unique» (4.08).[^45]
 
-<sup>4</sup> Les signaux «Interdiction générale de circuler dans les deux sens» et «Accès interdit» ne valent pas pour les voitures à bras d’une largeur maximale de 1 m, les voitures d’enfants, les fauteuils roulants[^43], les cycles poussés, ainsi que les cyclomoteurs et les motocycles à deux roues dont le moteur est arrêté et qui sont poussés par leur conducteur.[^44]
+<sup>4</sup> Les signaux «Interdiction générale de circuler dans les deux sens» et «Accès interdit» ne valent pas pour les voitures à bras d’une largeur maximale de 1 m, les voitures d’enfants, les fauteuils roulants[^46], les cycles poussés, ainsi que les cyclomoteurs et les motocycles à deux roues dont le moteur est arrêté et qui sont poussés par leur conducteur.[^47]
 
-<sup>5</sup> Si l’accès à une route est interdit par le signal «Accès interdit» (2.02), l’autorité prévoit une exception pour les cycles et les cyclomoteurs, à moins que le manque de place ou d’autres raisons ne s’y opposent. Elle peut prévoir d’autres exceptions, notamment pour les véhicules publics en trafic de ligne.[^45]
+<sup>5</sup> Si l’accès à une route est interdit par le signal «Accès interdit» (2.02), l’autorité prévoit une exception pour les cycles et les cyclomoteurs, à moins que le manque de place ou d’autres raisons ne s’y opposent. Elle peut prévoir d’autres exceptions, notamment pour les véhicules publics en trafic de ligne.[^48]
 
 <sup>6</sup> Pour indiquer que la circulation à sens unique est autorisée alternativement dans l’une ou l’autre direction, le signal «Accès interdit» sera accompagné d’une plaque complémentaire mentionnant les heures d’accès autorisées, la longueur du tronçon et le temps qu’il faut généralement aux véhicules pour accomplir ce parcours.
 
-<sup>7</sup> ...[^46]
+<sup>7</sup> ...[^49]
 
 ###### Art. 19 Interdictions partielles de circuler, interdiction aux piétons de circuler
 
 <sup>1</sup>
 
-Les interdictions partielles de circuler interdisent le passage à des véhicules déterminés; elles ont la signification suivante:[^47]
+Les interdictions partielles de circuler interdisent le passage à des véhicules déterminés; elles ont la signification suivante:[^50]
 
-- a.[^48] le signal «Circulation interdite aux voitures automobiles» (2.03) concerne tous les véhicules automobiles à voies multiples, y compris les motocycles avec side-car;
-- b.[^49] le signal «Circulation interdite aux motocycles» (2.04) concerne tous les motocycles;
-- c.[^50] le signal «Circulation interdite aux cycles et cyclomoteurs» (2.05) interdit de circuler avec des cycles ou des cyclomoteurs; quant au signal «Circulation interdite aux cyclomoteurs» (2.06), il interdit l’emploi de cyclomoteurs avec le moteur en marche, excepté les cyclomoteurs dont la vitesse maximale par construction n’excède pas 20 km/h et qui sont éventuellement équipés d’une assistance électrique au pédalage jusqu’à 25 km/h;
-- d.[^51] le signal «Circulation interdite aux camions» (2.07) concerne les voitures automobiles lourdes affectées au transport de choses et les voitures automobiles de travail lourdes;
+- a.[^51] le signal «Circulation interdite aux voitures automobiles» (2.03) concerne tous les véhicules automobiles à voies multiples, y compris les motocycles avec side-car;
+- b.[^52] le signal «Circulation interdite aux motocycles» (2.04) concerne tous les motocycles;
+- c.[^53] le signal «Circulation interdite aux cycles et cyclomoteurs» (2.05) interdit de circuler avec des cycles ou des cyclomoteurs; quant au signal «Circulation interdite aux cyclomoteurs» (2.06), il interdit l’emploi de cyclomoteurs avec le moteur en marche, excepté les cyclomoteurs dont la vitesse maximale par construction n’excède pas 20 km/h et qui sont éventuellement équipés d’une assistance électrique au pédalage jusqu’à 25 km/h;
+- d.[^54] le signal «Circulation interdite aux camions» (2.07) concerne toutes les voitures automobiles lourdes affectées au transport de choses.
 - e. le signal «Circulation interdite aux autocars» (2.08) concerne tous les autocars;
-- f. le signal «Circulation interdite aux remorques» (2.09) concerne tous les véhicules automobiles tirant une remorque, sauf les remorques agricoles.[^52] Le poids indiqué sur une plaque complémentaire signifie que les remorques, dont le poids total inscrit dans le permis de circulation ne dépasse pas le poids indiqué par le signal ne tombent pas sous le coup de l’interdiction;
-- [tab] f<sup>bis</sup>.[^53] le signal «Circulation interdite aux remorques autres que les semi-remorques et les remorques à essieu central» (2.09.1) concerne tous les véhicules automobiles tirant une remorque, à l’exception des semi-remorques et des remorques à essieu central.[^54] Le poids indiqué sur une plaque complémentaire signifie que les remorques dont le poids total inscrit dans le permis de circulation ne dépasse pas le poids indiqué par le signal ne tombent pas sous le coup de l’interdiction[^55];
-- g.[^56] le signal «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1) concerne tous les véhicules qui doivent être signalés conformément à la SDR[^57]; dans les tunnels, il s’applique aussi à toutes les unités de transport que la SDR assimile auxdits véhicules. Pour les tunnels, la catégorie de tunnel selon l’appendice 2 SDR doit être indiquée sur une plaque complémentaire au moyen de la lettre correspondante;
-- h.[^58] le signal «Circulation interdite aux véhicules dont le chargement peut altérer les eaux» (2.11) concerne tous les véhicules transportant des marchandises dangereuses au sens de l’appendice 2, chiffre 2.2[^59] SDR;
+- f. le signal «Circulation interdite aux remorques» (2.09) concerne tous les véhicules automobiles tirant une remorque, sauf les remorques agricoles.[^55] Le poids indiqué sur une plaque complémentaire signifie que les remorques, dont le poids total inscrit dans le permis de circulation ne dépasse pas le poids indiqué par le signal ne tombent pas sous le coup de l’interdiction;
+- f<sup>bis</sup>.[^56] le signal «Circulation interdite aux remorques autres que les semi-remorques et les remorques à essieu central» (2.09.1) concerne tous les véhicules automobiles tirant une remorque, à l’exception des semi-remorques et des remorques à essieu central.[^57] Le poids indiqué sur une plaque complémentaire signifie que les remorques dont le poids total inscrit dans le permis de circulation ne dépasse pas le poids indiqué par le signal ne tombent pas sous le coup de l’interdiction[^58];
+- g.[^59] le signal «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1) concerne tous les véhicules qui doivent être signalés conformément à la SDR[^60]; dans les tunnels, il s’applique aussi à toutes les unités de transport que la SDR assimile auxdits véhicules. Pour les tunnels, la catégorie de tunnel selon l’appendice 2 SDR doit être indiquée sur une plaque complémentaire au moyen de la lettre correspondante;
+- h.[^61] le signal «Circulation interdite aux véhicules dont le chargement peut altérer les eaux» (2.11) concerne tous les véhicules transportant des marchandises dangereuses au sens de l’appendice 2, chiffre 2.2[^62] SDR;
 - i. le signal «Circulation interdite aux animaux» (2.12) défend la circulation des bêtes de trait, de selle et de somme ainsi que la conduite du bétail.
 
 <sup>2</sup> Deux symboles signifiant l’interdiction, voire trois s’il s’agit de routes secondaires peu importantes (art. 22, al. 4) ou de routes à l’intérieur des localités, peuvent figurer sur un signal, par exemple «Circulation interdite aux voitures automobiles et aux motocycles» (2.13) «Circulation interdite aux voitures automobiles, aux motocycles et cyclomoteurs» (2.14).
 
-<sup>3</sup> Le signal «Accès interdit aux piétons» (2.15) interdit l’accès aux piétons et aux utilisateurs d’engins assimilés à des véhicules.[^60]
+<sup>3</sup> Le signal «Accès interdit aux piétons» (2.15) interdit l’accès aux piétons et aux utilisateurs d’engins assimilés à des véhicules.[^63]
 
-<sup>4</sup> Le signal «Interdiction de skier» (2.15.1) interdit le ski sous toutes ses formes et le signal «Interdiction de luger» (2.15.2) interdit la luge sous toutes ses formes. Ces signaux doivent être enlevés à la fin de la saison hivernale.[^61]
+<sup>4</sup> Le signal «Interdiction de skier» (2.15.1) interdit le ski sous toutes ses formes et le signal «Interdiction de luger» (2.15.2) interdit la luge sous toutes ses formes. Ces signaux doivent être enlevés à la fin de la saison hivernale.[^64]
 
-<sup>5</sup> Le signal «Circulation interdite aux engins assimilés à des véhicules» (2.15.3) interdit l’utilisation de tels engins.[^62]
+<sup>5</sup> Le signal «Circulation interdite aux engins assimilés à des véhicules» (2.15.3) interdit l’utilisation de tels engins.[^65]
 
 ###### Art. 20 Poids maximal, charge par essieu
 
-<sup>1</sup> Le signal «Poids maximal» (2.16) interdit la circulation des véhicules et des ensembles de véhicules, dont le poids effectif dépasse le chiffre indiqué. Le poids effectif est le poids réel du véhicule ou de l’ensemble de véhicules avec ses occupants et son chargement au moment du pesage (art. 7, al. 2, OETV[^63]).[^64]
+<sup>1</sup> Le signal «Poids maximal» (2.16) interdit la circulation des véhicules et des ensembles de véhicules, dont le poids effectif dépasse le chiffre indiqué. Le poids effectif est le poids réel du véhicule ou de l’ensemble de véhicules avec ses occupants et son chargement au moment du pesage (art. 7, al. 2, OETV[^66]).[^67]
 
 <sup>2</sup> Lorsqu’une plaque complémentaire ajoutée au signal «Poids maximal» autorise un poids plus élevé, pour les ensembles de véhicules, le poids de chacun des véhicules de l’ensemble ne doit pas excéder le chiffre indiqué sur le signal.
 
@@ -281,9 +283,9 @@ Les interdictions partielles de circuler interdisent le passage à des véhicule
 
 ###### Art. 21 Largeur, hauteur, longueur des véhicules
 
-<sup>1</sup> Le signal «Largeur maximale» (2.18) interdit la circulation des véhicules dont la largeur, compte tenu du chargement, dépasse le chiffre indiqué; l’utilisation, par certains véhicules plus larges, de routes dont la signalisation indique une largeur maximale de 2 m 30 est régie par l’art. 64, al. 2, OCR[^65].[^66]
+<sup>1</sup> Le signal «Largeur maximale» (2.18) interdit la circulation des véhicules dont la largeur, compte tenu du chargement, dépasse le chiffre indiqué; l’utilisation, par certains véhicules plus larges, de routes dont la signalisation indique une largeur maximale de 2 m 30 est régie par l’art. 64, al. 2, OCR[^68].[^69]
 
-<sup>2</sup> Le signal «Hauteur maximale» (2.19) interdit la circulation des véhicules dont la hauteur, compte tenu du chargement, dépasse le chiffre indiqué. Il sera placé près de l’obstacle lui-même avant les passages souterrains, les tunnels, les galeries, les ponts couverts, les constructions qui font saillie sur la chaussée, etc., lorsque les véhicules ayant 4 m de hauteur ne peuvent pas passer sans danger à cet endroit.[^67]
+<sup>2</sup> Le signal «Hauteur maximale» (2.19) interdit la circulation des véhicules dont la hauteur, compte tenu du chargement, dépasse le chiffre indiqué. Il sera placé près de l’obstacle lui-même avant les passages souterrains, les tunnels, les galeries, les ponts couverts, les constructions qui font saillie sur la chaussée, etc., lorsque les véhicules ayant 4 m de hauteur ne peuvent pas passer sans danger à cet endroit.[^70]
 
 <sup>3</sup> Le signal «Longueur maximale» (2.20) interdit la circulation des véhicules et d’ensembles de véhicules dont la longueur, compte tenu du chargement, dépasse le chiffre indiqué.
 
@@ -291,31 +293,31 @@ Les interdictions partielles de circuler interdisent le passage à des véhicule
 
 ###### Art. 22 Vitesse maximale
 
-<sup>1</sup> Les signaux «Vitesse maximale» (2.30) et «Vitesse maximale 50, Limite générale» (2.30.1) indiquent en km/h la vitesse que les véhicules ne doivent pas dépasser même si les conditions de la route, de la circulation et de la visibilité sont bonnes. L’obligation de respecter la vitesse maximale signalée est supprimée par le signal «Fin de la vitesse maximale» (2.53) ou «Fin de la vitesse maximale 50, Limite générale» (2.53.1).[^68]
+<sup>1</sup> Les signaux «Vitesse maximale» (2.30) et «Vitesse maximale 50, Limite générale» (2.30.1) indiquent en km/h la vitesse que les véhicules ne doivent pas dépasser même si les conditions de la route, de la circulation et de la visibilité sont bonnes. L’obligation de respecter la vitesse maximale signalée est supprimée par le signal «Fin de la vitesse maximale» (2.53) ou «Fin de la vitesse maximale 50, Limite générale» (2.53.1).[^71]
 
 <sup>2</sup> Lorsqu’il est nécessaire, sur une route à trafic rapide, de réduire fortement la vitesse des véhicules (art. 108), la limite autorisée de celle-ci sera graduellement abaissée.
 
-<sup>3</sup> Le début de la limitation générale de vitesse à 50 km/h (art. 4*a*, al. 1, let. a, OCR[^69]) sera annoncé par le signal «Vitesse maximale 50, Limite générale» (2.30.1) dès qu’il existe une zone bâtie de façon compacte sur l’un des deux côtés de la route. La fin de la limitation générale de vitesse à 50 km/h sera indiquée par le signal «Fin de la vitesse maximale 50, Limite générale» (2.53.1); ce signal sera placé à partir de l’endroit où ni l’un ni l’autre des côtés de la route n’est bâti d’une façon compacte.[^70]
+<sup>3</sup> Le début de la limitation générale de vitesse à 50 km/h (art. 4*a*, al. 1, let. a, OCR[^72]) sera annoncé par le signal «Vitesse maximale 50, Limite générale» (2.30.1) dès qu’il existe une zone bâtie de façon compacte sur l’un des deux côtés de la route. La fin de la limitation générale de vitesse à 50 km/h sera indiquée par le signal «Fin de la vitesse maximale 50, Limite générale» (2.53.1); ce signal sera placé à partir de l’endroit où ni l’un ni l’autre des côtés de la route n’est bâti d’une façon compacte.[^73]
 
-<sup>4</sup> Les signaux annonçant le début ou la fin de la limitation générale de vitesse à 50 km/h ne sont pas nécessaires sur les routes secondaires peu importantes (telles que routes qui ne relient pas directement entre eux des localités ou des quartiers extérieurs, routes agricoles de desserte, chemins forestiers[^71], etc.; art. 4*a*, al. 2, OCR).[^72]
+<sup>4</sup> Les signaux annonçant le début ou la fin de la limitation générale de vitesse à 50 km/h ne sont pas nécessaires sur les routes secondaires peu importantes (telles que routes qui ne relient pas directement entre eux des localités ou des quartiers extérieurs, routes agricoles de desserte, chemins forestiers[^74], etc.; art. 4*a*, al. 2, OCR).[^75]
 
-<sup>5</sup> Sur les semi-autoroutes, la limitation générale de vitesse (art. 4*a*, al. 1, OCR) sera indiquée par des signaux.[^73]
+<sup>5</sup> Sur les semi-autoroutes, la limitation générale de vitesse (art. 4*a*, al. 1, OCR) sera indiquée par des signaux.[^76]
 
-###### Art. 22a[^74] Zone 30
+###### Art. 22a[^77] Zone 30
 
 Le signal «Zone 30» (2.59.1) désigne des routes, situées dans des quartiers ou des lotissements, sur lesquelles les conducteurs sont tenus de circuler d’une manière particulièrement prudente et prévenante. La vitesse maximale est fixée à 30 km/h.
 
-###### Art. 22b[^75] Zone de rencontre
+###### Art. 22b[^78] Zone de rencontre
 
-<sup>1</sup> Le signal «Zone de rencontre» (2.59.5) désigne des routes situées dans des quartiers résidentiels ou commerciaux, sur lesquelles les piétons et les utilisateurs d’engins assimilés à des véhicules peuvent utiliser toute l’aire de circulation. Ils bénéficient de la priorité mais ne doivent toutefois pas gêner inutilement les véhicules.[^76]
+<sup>1</sup> Le signal «Zone de rencontre» (2.59.5) désigne des routes situées dans des quartiers résidentiels ou commerciaux, sur lesquelles les piétons et les utilisateurs d’engins assimilés à des véhicules peuvent utiliser toute l’aire de circulation. Ils bénéficient de la priorité mais ne doivent toutefois pas gêner inutilement les véhicules.[^79]
 
 <sup>2</sup> La vitesse maximale est fixée à 20 km/h.
 
 <sup>3</sup> Le stationnement n’est autorisé qu’aux endroits désignés par des signaux ou des marques. Les règles régissant le parcage en général s’appliquent au stationnement des cycles.
 
-###### Art. 22c[^77] Zone piétonne
+###### Art. 22c[^80] Zone piétonne
 
-<sup>1</sup> Les «Zones piétonnes» (2.59.3) sont réservées aux piétons et aux utilisateurs d’engins assimilés à des véhicules. Lorsqu’une plaque complémentaire autorise exceptionnellement un trafic restreint de véhicules, ceux-ci peuvent circuler tout au plus à l’allure du pas; les piétons et les utilisateurs d’engins assimilés à des véhicules bénéficient de la priorité.[^78]
+<sup>1</sup> Les «Zones piétonnes» (2.59.3) sont réservées aux piétons et aux utilisateurs d’engins assimilés à des véhicules. Lorsqu’une plaque complémentaire autorise exceptionnellement un trafic restreint de véhicules, ceux-ci peuvent circuler tout au plus à l’allure du pas; les piétons et les utilisateurs d’engins assimilés à des véhicules bénéficient de la priorité.[^81]
 
 <sup>2</sup> Le stationnement n’est autorisé qu’aux endroits désignés par des signaux ou des marques. Les règles régissant le parcage en général s’appliquent au stationnement des cycles.
 
@@ -337,27 +339,27 @@ Pour indiquer aux conducteurs le sens à suivre obligatoirement, on emploiera le
 - c. «Circuler tout droit» (2.36):
 - le conducteur ne peut obliquer ni à droite ni à gauche.
 
-<sup>2</sup> Les signaux «Obliquer à droite» (2.37) et «Obliquer à gauche» (2.38) exigent du conducteur qu’il oblique à droite ou à gauche à l’endroit en question et, sur les autoroutes, qu’il passe sur la chaussée opposée, dans la direction indiquée.[^79]
+<sup>2</sup> Les signaux «Obliquer à droite» (2.37) et «Obliquer à gauche» (2.38) exigent du conducteur qu’il oblique à droite ou à gauche à l’endroit en question et, sur les autoroutes, qu’il passe sur la chaussée opposée, dans la direction indiquée.[^82]
 
-<sup>3</sup> Les signaux «Obliquer à droite ou à gauche» (2.39), «Circuler tout droit ou obliquer à droite» (2.40) ainsi que «Circuler tout droit ou obliquer à gauche» (2.41) exigent du conducteur qu’il prenne, à l’endroit en question, l’une des directions indiquées.[^80]
+<sup>3</sup> Les signaux «Obliquer à droite ou à gauche» (2.39), «Circuler tout droit ou obliquer à droite» (2.40) ainsi que «Circuler tout droit ou obliquer à gauche» (2.41) exigent du conducteur qu’il prenne, à l’endroit en question, l’une des directions indiquées.[^83]
 
-<sup>4</sup> Le signal «Carrefour à sens giratoire» (2.41.1) indique la direction du mouvement giratoire que les véhicules ont l’obligation d’effectuer dans les carrefours à sens giratoire; il est placé avant l’entrée, sous le signal «Cédez le passage» (3.02), et peut être répété sur l’îlot central. Combiné avec le signal «Carrefour à sens giratoire», le signal «Cédez le passage» indique au conducteur qu’il doit accorder la priorité aux véhicules qui, sur sa gauche, surviennent dans le giratoire.[^81]
+<sup>4</sup> Le signal «Carrefour à sens giratoire» (2.41.1) indique la direction du mouvement giratoire que les véhicules ont l’obligation d’effectuer dans les carrefours à sens giratoire; il est placé avant l’entrée, sous le signal «Cédez le passage» (3.02), et peut être répété sur l’îlot central. Combiné avec le signal «Carrefour à sens giratoire», le signal «Cédez le passage» indique au conducteur qu’il doit accorder la priorité aux véhicules qui, sur sa gauche, surviennent dans le giratoire.[^84]
 
-<sup>5</sup> S’il est utilisé avec le signal «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1), le signal «Sens obligatoire pour les véhicules transportant des marchandises dangereuses» (2.41.2) indique la direction que les véhicules soumis à cette interdiction sont obligés de prendre.[^82]
+<sup>5</sup> S’il est utilisé avec le signal «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1), le signal «Sens obligatoire pour les véhicules transportant des marchandises dangereuses» (2.41.2) indique la direction que les véhicules soumis à cette interdiction sont obligés de prendre.[^85]
 
 ###### Art. 25 Interdiction d’obliquer
 
-<sup>1</sup> Les signaux «Interdiction d’obliquer à droite» (2.42) et «Interdiction d’obliquer à gauche» (2.43) signifient qu’il est interdit d’obliquer à droite ou à gauche à l’endroit en question.[^83]
+<sup>1</sup> Les signaux «Interdiction d’obliquer à droite» (2.42) et «Interdiction d’obliquer à gauche» (2.43) signifient qu’il est interdit d’obliquer à droite ou à gauche à l’endroit en question.[^86]
 
 <sup>2</sup> Ces signaux ne seront pas placés lorsque la direction à prendre peut être indiquée sans équivoque par les signaux «Obliquer à droite» (2.37) ou «Obliquer à gauche» (2.38).
 
 ###### Art. 26 Interdictions de dépasser
 
-<sup>1</sup> Le signal «Interdiction de dépasser» (2.44) interdit aux conducteurs de véhicules automobiles de dépasser des véhicules ayant les roues placées l’une à côté de l’autre, les tramways et les chemins de fer routiers, lorsque ces véhicules sont en marche.[^84]
+<sup>1</sup> Le signal «Interdiction de dépasser» (2.44) interdit aux conducteurs de véhicules automobiles de dépasser des véhicules ayant les roues placées l’une à côté de l’autre, les tramways et les chemins de fer routiers, lorsque ces véhicules sont en marche.[^87]
 
-<sup>2</sup> Le signal «Interdiction aux camions de dépasser» (2.45) interdit aux conducteurs de voitures automobiles lourdes affectées au transport de choses et aux voitures automobiles de travail lourdes de dépasser des véhicules automobiles ayant les roues placées l’une à côté de l’autre, les tramways et les chemins de fer routiers, lorsque ces véhicules sont en marche.[^85]
+<sup>2</sup> Le signal «Interdiction aux camions de dépasser» (2.45) interdit aux conducteurs de voitures automobiles lourdes affectées au transport de choses et aux voitures automobiles de travail lourdes de dépasser des véhicules automobiles ayant les roues placées l’une à côté de l’autre, les tramways et les chemins de fer routiers, lorsque ces véhicules sont en marche.[^88]
 
-<sup>3</sup> Ces deux signaux n’empêchent pas les conducteurs de dépasser, s’il n’en résulte aucun danger, des véhicules dont la vitesse maximale est limitée à 30 km/h (monoaxes, voitures à bras équipées d’un moteur, chariots à moteur, chariots de travail, véhicules automobiles agricoles; art. 11, al. 2, let. g, 13, al. 3, let. b, 17 et 161 à 166, OETV[^86]).[^87] Les tramways et chemins de fer routiers en marche peuvent être devancés par la droite.
+<sup>3</sup> Ces deux signaux n’empêchent pas les conducteurs de dépasser, s’il n’en résulte aucun danger, des véhicules dont la vitesse maximale est limitée à 30 km/h (monoaxes, voitures à bras équipées d’un moteur, chariots à moteur, chariots de travail, véhicules automobiles agricoles; art. 11, al. 2, let. g, 13, al. 3, let. b, 17 et 161 à 166, OETV[^89]).[^90] Les tramways et chemins de fer routiers en marche peuvent être devancés par la droite.
 
 <sup>4</sup> Les interdictions de dépasser signalées seront supprimées par les signaux «Fin de l’interdiction de dépasser» (2.55) et «Fin de l’interdiction aux camions de dépasser» (2.56).
 
@@ -371,13 +373,13 @@ Pour indiquer aux conducteurs le sens à suivre obligatoirement, on emploiera le
 
 <sup>1</sup> Le signal «distance minimale» (2.47) oblige les conducteurs de voitures automobiles et de véhicules articulés, dont le poids total indiqué dans le permis de circulation excède 3,5 t, à maintenir entre eux la distance minimale indiquée.
 
-<sup>2</sup> ...[^88]
+<sup>2</sup> ...[^91]
 
 <sup>3</sup> Lorsque la prescription s’applique à un tronçon d’une certaine longueur, le signal sera muni de la plaque complémentaire «Longueur du tronçon» (5.03).
 
 ###### Art. 29 Chaînes à neige obligatoires
 
-<sup>1</sup> Le signal «Chaînes à neige obligatoires» (2.48) signifie que les véhicules automobiles à voies multiples ne peuvent emprunter le tronçon en question que si au moins deux roues motrices du même essieu, ou une par côté s’il s’agit de roues jumelées, sont équipées de chaînes à neige métalliques; cette disposition s’applique, par analogie, aux tricycles à moteur. Sont également admis les dispositifs analogues, faits d’une autre matière, qui sont autorisés par l’OFROU.[^89]
+<sup>1</sup> Le signal «Chaînes à neige obligatoires» (2.48) signifie que les véhicules automobiles à voies multiples ne peuvent emprunter le tronçon en question que si au moins deux roues motrices du même essieu, ou une par côté s’il s’agit de roues jumelées, sont équipées de chaînes à neige métalliques; cette disposition s’applique, par analogie, aux tricycles à moteur. Sont également admis les dispositifs analogues, faits d’une autre matière, qui sont autorisés par l’OFROU.[^92]
 
 <sup>2</sup> Le signal sera enlevé aussitôt que de bons pneus suffisent pour circuler sur le tronçon.
 
@@ -385,9 +387,9 @@ Pour indiquer aux conducteurs le sens à suivre obligatoirement, on emploiera le
 
 ###### Art. 30 Interdiction de s’arrêter, de parquer
 
-<sup>1</sup> Les signaux «Interdiction de s’arrêter» (2.49) et «Interdiction de parquer» (2.50) défendent respectivement l’arrêt volontaire des véhicules ou leur parcage sur le côté de la route muni d’un tel signal. Par parcage d’un véhicule on entend un stationnement qui ne sert pas uniquement à laisser monter ou descendre des passagers ou encore à charger ou décharger des marchandises (art. 19, al. 1 OCR[^90]).
+<sup>1</sup> Les signaux «Interdiction de s’arrêter» (2.49) et «Interdiction de parquer» (2.50) défendent respectivement l’arrêt volontaire des véhicules ou leur parcage sur le côté de la route muni d’un tel signal. Par parcage d’un véhicule on entend un stationnement qui ne sert pas uniquement à laisser monter ou descendre des passagers ou encore à charger ou décharger des marchandises (art. 19, al. 1 OCR[^93]).
 
-<sup>2</sup> Lorsque le signal «Interdiction de s’arrêter» (2.49) se trouve au bord de la chaussée, l’interdiction vaut également pour le trottoir adjacent.[^91]
+<sup>2</sup> Lorsque le signal «Interdiction de s’arrêter» (2.49) se trouve au bord de la chaussée, l’interdiction vaut également pour le trottoir adjacent.[^94]
 
 <sup>3</sup> Le début, le rappel ou la fin de l’interdiction seront indiqués par la «Plaque indiquant le début d’une prescription» (5.05), la «Plaque de rappel» (5.04) ou la «Plaque indiquant la fin d’une prescription» (5.06). Suivant les conditions locales, le champ d’application d’une interdiction peut aussi être indiqué au moyen de la «Plaque de direction» (5.07).
 
@@ -399,31 +401,31 @@ Pour indiquer aux conducteurs le sens à suivre obligatoirement, on emploiera le
 
 <sup>2</sup> Le signal «Police» (2.52) portant l’inscription «Police/Polizei» au lieu de «Douane/Zoll» oblige les conducteurs à s’arrêter. Il est placé par la police; l’art. 15, al. 2, s’applique à la présignalisation au moyen du signal «Autres dangers» (1.30).
 
-<sup>3</sup> ...[^92]
+<sup>3</sup> ...[^95]
 
 ###### Art. 32 Signaux de fin d’interdiction
 
-<sup>1</sup> Les signaux «Fin de la vitesse maximale» (2.53), «Fin de la vitesse maximale 50, Limite générale» (2.53.1), «Fin de la vitesse minimale» (2.54), «Fin de l’interdiction de dépasser» (2.55) et «Fin de l’interdiction aux camions de dépasser» (2.56) indiquent que l’interdiction signalée auparavant est supprimée.[^93]
+<sup>1</sup> Les signaux «Fin de la vitesse maximale» (2.53), «Fin de la vitesse maximale 50, Limite générale» (2.53.1), «Fin de la vitesse minimale» (2.54), «Fin de l’interdiction de dépasser» (2.55) et «Fin de l’interdiction aux camions de dépasser» (2.56) indiquent que l’interdiction signalée auparavant est supprimée.[^96]
 
-<sup>2</sup> Le signal «Libre circulation» (2.58) indique que plusieurs restrictions de circulation signalées auparavant et imposées aux véhicules en mouvement prennent fin et que les règles générales de circulation sont de nouveau valables. Sur les autoroutes, la fin d’un chantier est annoncée par ce signal, pour autant que ne subsiste ou ne débute aucune restriction signalée. Il y a lieu de répéter les restrictions qui restent valables.[^94]
+<sup>2</sup> Le signal «Libre circulation» (2.58) indique que plusieurs restrictions de circulation signalées auparavant et imposées aux véhicules en mouvement prennent fin et que les règles générales de circulation sont de nouveau valables. Sur les autoroutes, la fin d’un chantier est annoncée par ce signal, pour autant que ne subsiste ou ne débute aucune restriction signalée. Il y a lieu de répéter les restrictions qui restent valables.[^97]
 
 <sup>3</sup> Le signal «Fin de l’obligation d’utiliser des chaînes à neige» (2.57) indique que les chaînes à neige ne sont plus prescrites.
 
-<sup>4</sup> Les interdictions partielles de circuler sur certaines voies sont supprimées au moyen des signaux de fin d’interdiction (2.56.1).[^95]
+<sup>4</sup> Les interdictions partielles de circuler sur certaines voies sont supprimées au moyen des signaux de fin d’interdiction (2.56.1).[^98]
 
-<sup>5</sup> ...[^96]
+<sup>5</sup> ...[^99]
 
 ## Section 4 Pistes et chemins particuliers, chaussées ou voies réservées aux bus
 
 ###### Art. 33 Piste cyclable, chemin pour piétons, allée d’équitation
 
-<sup>1</sup> Le signal «Piste cyclable» (2.60) oblige les conducteurs de cycles et de cyclomoteurs à emprunter la piste qui leur est indiquée par ce signal. L’endroit où la piste cyclable prend fin peut être indiqué par le signal «Fin de la piste cyclable» (2.60.1). Les art. 15, al. 3, et 40, OCR régissent les questions de priorité et l’utilisation de la piste cyclable par d’autres usagers de la route.[^97]
+<sup>1</sup> Le signal «Piste cyclable» (2.60) oblige les conducteurs de cycles et de cyclomoteurs à emprunter la piste qui leur est indiquée par ce signal. L’endroit où la piste cyclable prend fin peut être indiqué par le signal «Fin de la piste cyclable» (2.60.1). Les art. 15, al. 3, et 40, OCR régissent les questions de priorité et l’utilisation de la piste cyclable par d’autres usagers de la route.[^100]
 
-<sup>2</sup> Le signal «Chemin pour piétons» (2.61) oblige les piétons à emprunter le chemin qui leur est indiqué par le signal; les art. 43*a*, 50 et 50*a* OCR s’appliquent à l’usage des chemins pour piétons par les conducteurs de fauteuils roulants et les utilisateurs d’engins assimilés à des véhicules. Le signal «Allée d’équitation» (2.62) oblige les cavaliers et les personnes qui conduisent un cheval par la longe à emprunter l’allée qui leur est indiquée par ce signal. Les autres usagers de la route ne sont pas admis sur ces chemins ou allées.[^98]
+<sup>2</sup> Le signal «Chemin pour piétons» (2.61) oblige les piétons à emprunter le chemin qui leur est indiqué par le signal; les art. 43*a*, 50 et 50*a* OCR s’appliquent à l’usage des chemins pour piétons par les conducteurs de fauteuils roulants et les utilisateurs d’engins assimilés à des véhicules. Le signal «Allée d’équitation» (2.62) oblige les cavaliers et les personnes qui conduisent un cheval par la longe à emprunter l’allée qui leur est indiquée par ce signal. Les autres usagers de la route ne sont pas admis sur ces chemins ou allées.[^101]
 
 <sup>3</sup> Pour diriger les usagers de la route vers une piste cyclable, un chemin pour piétons ou une allée d’équitation, qui se trouve de l’autre côté de la route, on placera le signal correspondant muni d’une «Plaque de direction» (5.07) portant une flèche orientée vers ce côté.
 
-<sup>4</sup> Lorsqu’un chemin est destiné à deux catégories d’usagers (p. ex. aux piétons et aux cyclistes ou aux piétons et aux cavaliers) et qu’une ligne discontinue ou une ligne continue (art. 74*a*, al. 5) permet d’attribuer une aire de circulation distincte à chacune des deux catégories d’usagers, les symboles correspondants séparés par un trait vertical sont représentés sur le signal (p. ex. «Piste cyclable et chemin pour piétons, avec partage de l’aire de circulation»; 2.63); chaque catégorie d’usagers est tenue d’utiliser la partie de l’aire de circulation qui lui est attribuée au moyen du symbole correspondant. Lorsqu’un chemin dépourvu d’un marquage de séparation est destiné à être utilisé en commun par deux catégories d’usagers, les symboles correspondants figurent sur le signal (p. ex. «Piste cyclable et chemin pour piétons sans partage de l’aire de circulation»; 2.63.1). Les cyclistes et cyclomotoristes ainsi que les cavaliers doivent avoir égard aux piétons et, lorsque la sécurité l’exige, les avertir, voire s’arrêter.[^99]
+<sup>4</sup> Lorsqu’un chemin est destiné à deux catégories d’usagers (p. ex. aux piétons et aux cyclistes ou aux piétons et aux cavaliers) et qu’une ligne discontinue ou une ligne continue (art. 74*a*, al. 5) permet d’attribuer une aire de circulation distincte à chacune des deux catégories d’usagers, les symboles correspondants séparés par un trait vertical sont représentés sur le signal (p. ex. «Piste cyclable et chemin pour piétons, avec partage de l’aire de circulation»; 2.63); chaque catégorie d’usagers est tenue d’utiliser la partie de l’aire de circulation qui lui est attribuée au moyen du symbole correspondant. Lorsqu’un chemin dépourvu d’un marquage de séparation est destiné à être utilisé en commun par deux catégories d’usagers, les symboles correspondants figurent sur le signal (p. ex. «Piste cyclable et chemin pour piétons sans partage de l’aire de circulation»; 2.63.1). Les cyclistes et cyclomotoristes ainsi que les cavaliers doivent avoir égard aux piétons et, lorsque la sécurité l’exige, les avertir, voire s’arrêter.[^102]
 
 ###### Art. 34 Chaussées et voies réservées aux bus
 
@@ -431,7 +433,7 @@ Pour indiquer aux conducteurs le sens à suivre obligatoirement, on emploiera le
 
 <sup>2</sup>
 
-Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réservée à l’usage des bus publics en trafic de ligne (art. 74*b*), on pourra compléter la signalisation de la manière suivante si, à elles seules, les marques jaunes apposées sur la chaussée ne suffisent pas. On placera:[^100]
+Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réservée à l’usage des bus publics en trafic de ligne (art. 74*b*), on pourra compléter la signalisation de la manière suivante si, à elles seules, les marques jaunes apposées sur la chaussée ne suffisent pas. On placera:[^103]
 
 - a. au-dessus de la voie le signal «Chaussée réservée aux bus» (art. 101, al. 4) ou,
 - b. en bordure de la chaussée, le Panneau «Disposition des voies de circulation annonçant des restrictions» (4.77.1), dont la présentation devra être conforme à l’art. 59; le signal «Chaussée réservée aux bus» figurera au milieu de la flèche indiquant la voie du bus.
@@ -446,27 +448,27 @@ Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réserv
 
 ###### Art. 36 Signaux «Stop» et «Cédez le passage»
 
-<sup>1</sup> Le signal «Stop» (3.01) oblige le conducteur à s’arrêter et à accorder la priorité aux véhicules circulant sur la route dont il s’approche.[^101] L’art. 75, al. 1, 2 et 5 est applicable en ce qui concerne la ligne d’arrêt (6.10) complétant le signal.
+<sup>1</sup> Le signal «Stop» (3.01) oblige le conducteur à s’arrêter et à accorder la priorité aux véhicules circulant sur la route dont il s’approche.[^104] L’art. 75, al. 1, 2 et 5 est applicable en ce qui concerne la ligne d’arrêt (6.10) complétant le signal.
 
 <sup>2</sup> Le signal «Cédez le passage» (3.02) oblige le conducteur à accorder la priorité aux véhicules circulant sur la route dont il s’approche. L’art. 75, al. 3 à 5 est applicable en ce qui concerne la ligne d’attente (6.13) complétant le signal.
 
 <sup>3</sup> Aux intersections munies d’une installation de signaux lumineux, il ne faut observer les signaux «Stop» et «Cédez le passage» que si le trafic n’est pas réglé par des signaux lumineux.
 
-<sup>4</sup> Les signaux seront placés à droite de la chaussée, peu avant les intersections. Sur les routes marquées de plusieurs voies de même sens, les signaux seront généralement répétés à gauche.[^102]
+<sup>4</sup> Les signaux seront placés à droite de la chaussée, peu avant les intersections. Sur les routes marquées de plusieurs voies de même sens, les signaux seront généralement répétés à gauche.[^105]
 
-<sup>5</sup> Si les signaux doivent être placés à plus de 10 m en retrait, l’éloignement sera indiqué par la «Plaque de distance» (5.01). Le placement du signal «Cédez le passage» à l’entrée des autoroutes et semi-autoroutes et régi par l’art. 85, al. 1.
+<sup>5</sup> Si les signaux doivent être placés à plus de 10 m en retrait, l’éloignement sera indiqué par la «Plaque de distance» (5.01). Le placement du signal «Cédez le passage» à l’entrée des autoroutes et semi-autoroutes et régi par l’art. 88, al. 1.
 
-<sup>6</sup> Les signaux peuvent être placés par l’autorité sur les chemins ruraux, les pistes cyclables, aux sorties d’usines, de cours ou de garages, aux sorties de places de stationnement, de stations d’essence, etc., lorsqu’il s’impose de le faire pour clarifier les rapports de priorité (art. 15, al. 3 OCR[^103]).
+<sup>6</sup> Les signaux peuvent être placés par l’autorité sur les chemins ruraux, les pistes cyclables, aux sorties d’usines, de cours ou de garages, aux sorties de places de stationnement, de stations d’essence, etc., lorsqu’il s’impose de le faire pour clarifier les rapports de priorité (art. 15, al. 3 OCR[^106]).
 
 <sup>7</sup> Le signal «Stop» ne doit être placé qu’aux endroits où un arrêt se révèle indispensable en raison du manque de visibilité. Il ne peut être placé avant les passages à niveau sans l’autorisation de l’OFROU.
 
-<sup>8</sup> Sur une route principale qui perd la priorité au profit d’une autre route principale, les signaux «Stop» ou «Cédez le passage» peuvent être placés comme signaux avancés avant l’intersection avec cette route. Les signaux munis d’une «Plaque de distance» (5.01) seront placés sur le bord droit de la chaussée, hors des localités à une distance entre 150 et 250 m de l’intersection et, dans les localités, à 50 m environ. Sur les routes marquées de plusieurs voies de même sens, les signaux seront généralement répétés sur le bord gauche de la chaussée.[^104]
+<sup>8</sup> Sur une route principale qui perd la priorité au profit d’une autre route principale, les signaux «Stop» ou «Cédez le passage» peuvent être placés comme signaux avancés avant l’intersection avec cette route. Les signaux munis d’une «Plaque de distance» (5.01) seront placés sur le bord droit de la chaussée, hors des localités à une distance entre 150 et 250 m de l’intersection et, dans les localités, à 50 m environ. Sur les routes marquées de plusieurs voies de même sens, les signaux seront généralement répétés sur le bord gauche de la chaussée.[^107]
 
 ###### Art. 37 Route principale
 
-<sup>1</sup> Le signal «Route principale» (3.03) désigne les routes prioritaires et indique au conducteur que la priorité de droite prévue par la loi (art. 36, al. 2, LCR) est supprimée aux prochaines intersections. Les règles de circulation concernant spécialement les routes principales (p. ex. l’art. 19 OCR[^105]) sont applicables sur de telles routes.
+<sup>1</sup> Le signal «Route principale» (3.03) désigne les routes prioritaires et indique au conducteur que la priorité de droite prévue par la loi (art. 36, al. 2, LCR) est supprimée aux prochaines intersections. Les règles de circulation concernant spécialement les routes principales (p. ex. l’art. 19 OCR[^108]) sont applicables sur de telles routes.
 
-<sup>2</sup> Le signal «Route principale» sera placé au commencement d’une route de cette catégorie et répété, à l’intérieur des localités immédiatement avant l’intersection, à l’extérieur des localités immédiatement après. Il n’est pas nécessaire de placer ce signal près des intersections sans importance.[^106]
+<sup>2</sup> Le signal «Route principale» sera placé au commencement d’une route de cette catégorie et répété, à l’intérieur des localités immédiatement avant l’intersection, à l’extérieur des localités immédiatement après. Il n’est pas nécessaire de placer ce signal près des intersections sans importance.[^109]
 
 <sup>3</sup> La signalisation des routes principales qui changent de direction est régie par l’art. 65, al. 1.
 
@@ -476,13 +478,13 @@ Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réserv
 
 <sup>1</sup> Le signal «Fin de la route principale» (3.04) indique que la route perd sa priorité et que la priorité de droite prévue par la loi (art. 36, al. 2, LCR) s’applique de nouveau dans les intersections.
 
-<sup>2</sup> Le signal «Fin de la route principale» sera placé sur le bord droit de la chaussée, sur les routes marquées de plusieurs voies de même sens généralement sur le bord droit et le bord gauche de la chaussée, peu avant l’intersection. Muni de la «Plaque de distance» (5.01), il sera placé en outre comme signal avancé, entre 150 et 250 m de l’intersection hors des localités et à 50 m environ dans les localités.[^107]
+<sup>2</sup> Le signal «Fin de la route principale» sera placé sur le bord droit de la chaussée, sur les routes marquées de plusieurs voies de même sens généralement sur le bord droit et le bord gauche de la chaussée, peu avant l’intersection. Muni de la «Plaque de distance» (5.01), il sera placé en outre comme signal avancé, entre 150 et 250 m de l’intersection hors des localités et à 50 m environ dans les localités.[^110]
 
 ###### Art. 39 Intersection avec une route sans priorité
 
 <sup>1</sup> Le signal «Intersection avec une route sans priorité» (3.05) indique au conducteur circulant sur des routes secondaires qu’il bénéficiera de la priorité à la prochaine intersection. Lorsque plusieurs intersections se suivent à de courtes distances, la longueur du tronçon, sur lequel le conducteur bénéfice de la priorité, peut être indiquée par la plaque complémentaire «Longueur du tronçon» (5.03).
 
-<sup>2</sup> À l’intérieur des localités, il n’est pas nécessaire de placer le signal «Intersection avec une route sans priorité» là où le conducteur est en mesure de constater à temps que les véhicules débouchant de droite ne bénéficient pas de la priorité, par exemple, à cause de la présence d’un signal «Stop» (3.01) ou «Cédez le passage» (3.02), d’une ligne d’arrêt (6.10) ou d’une ligne d’attente (6.13).[^108]
+<sup>2</sup> À l’intérieur des localités, il n’est pas nécessaire de placer le signal «Intersection avec une route sans priorité» là où le conducteur est en mesure de constater à temps que les véhicules débouchant de droite ne bénéficient pas de la priorité, par exemple, à cause de la présence d’un signal «Stop» (3.01) ou «Cédez le passage» (3.02), d’une ligne d’arrêt (6.10) ou d’une ligne d’attente (6.13).[^111]
 
 ###### Art. 40 Intersection comportant la priorité de droite
 
@@ -493,7 +495,7 @@ Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réserv
 - a. si le conducteur n’a pas la possibilité d’apercevoir à temps la route qui débouche de droite;
 - b. si une intersection où s’applique la priorité de droite prévue par la loi succède à plusieurs intersections munies du signal «Intersection avec une route sans priorité» (3.05).
 
-###### Art. 41[^109]
+###### Art. 41[^112]
 
 ###### Art. 42 Priorité dans les cas où la chaussée se rétrécit
 
@@ -501,7 +503,7 @@ Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réserv
 
 <sup>2</sup> Le signal «Priorité par rapport aux véhicules venant en sens inverse» (3.10) indique au conducteur circulant dans la direction de la flèche blanche qu’il peut continuer de circuler, là où la chaussée se rétrécit, et que les véhicules dont les roues sont placées l’une à côté de l’autre doivent attendre qu’il ait passé. Si ces véhicules sont déjà engagés dans le passage rétréci, c’est à lui qu’il incombe d’attendre.
 
-###### Art. 43[^110]
+###### Art. 43[^113]
 
 # Chapitre 5 Signaux d’indication
 
@@ -523,37 +525,37 @@ Si des signaux avancés sont nécessaires ou prescrits, ils seront placés, avec
 
 ###### Art. 45 Signalisation de routes particulières
 
-<sup>1</sup> Les signaux «Autoroutes» (4.01) et «Semi-autoroute» (4.03) désignent les routes réservées à la circulation automobile (art. 1, al. 3, OCR[^111]), sur lesquelles sont applicables les règles spécialement prévues pour la circulation sur les autoroutes et les semi-autoroutes (art. 35 et 36 OCR); ces signaux suppriment toutes les restrictions signalées auparavant. Les signaux «Fin de l’autoroute» (4.02) et «Fin de la semi-autoroute» (4.04) indiquent que les règles générales de circulation sont de nouveau applicables. L’art. 85 s’applique à la mise en place des signaux.
+<sup>1</sup> Les signaux «Autoroutes» (4.01) et «Semi-autoroute» (4.03) désignent les routes réservées à la circulation automobile (art. 1, al. 3, OCR[^114]), sur lesquelles sont applicables les règles spécialement prévues pour la circulation sur les autoroutes et les semi-autoroutes (art. 35 et 36 OCR); ces signaux suppriment toutes les restrictions signalées auparavant. Les signaux «Fin de l’autoroute» (4.02) et «Fin de la semi-autoroute» (4.04) indiquent que les règles générales de circulation sont de nouveau applicables. L’art. 85 s’applique à la mise en place des signaux.
 
-<sup>2</sup> Le signal «Route postale de montagne» (4.05) désigne les routes sur lesquelles les conducteurs doivent observer, lorsqu’il est difficile de croiser ou de dépasser, les signes et les indications donnés par les conducteurs des véhicules publics en trafic de ligne (art. 38, al. 3, OCR). Le signal «Fin de la route postale de montagne» (4.06) est placé là où cette obligation prend fin. ...[^112]
+<sup>2</sup> Le signal «Route postale de montagne» (4.05) désigne les routes sur lesquelles les conducteurs doivent observer, lorsqu’il est difficile de croiser ou de dépasser, les signes et les indications donnés par les conducteurs des véhicules publics en trafic de ligne (art. 38, al. 3, OCR). Le signal «Fin de la route postale de montagne» (4.06) est placé là où cette obligation prend fin. ...[^115]
 
-<sup>3</sup> Le signal «Tunnel» (4.07) désigne un tronçon qui passe dans un tunnel et sur lequel sont applicables les règles spécialement prévues pour la circulation dans les tunnels (art. 39 OCR et art. 13, al. 3 SDR[^113]). Le signal sera placé à l’entrée du tunnel et, à titre complémentaire, comme signal avancé (art. 44, al. 3). Sur les autoroutes et les semi-autoroutes, le nom du tunnel sera indiqué à proximité du signal placé à l’entrée dudit ouvrage.[^114]
+<sup>3</sup> Le signal «Tunnel» (4.07) désigne un tronçon qui passe dans un tunnel et sur lequel sont applicables les règles spécialement prévues pour la circulation dans les tunnels (art. 39 OCR et art. 13, al. 3 SDR[^116]). Le signal sera placé à l’entrée du tunnel et, à titre complémentaire, comme signal avancé (art. 44, al. 3). Sur les autoroutes et les semi-autoroutes, le nom du tunnel sera indiqué à proximité du signal placé à l’entrée dudit ouvrage.[^117]
 
 ###### Art. 46 Sens unique, impasse, zone de protection des eaux
 
-<sup>1</sup> Le signal «Sens unique» (4.08) désigne les routes sur lesquelles les véhicules ne peuvent circuler que dans la direction indiquée (art. 37 OCR[^115]). À l’autre bout de la route sera placé le signal «Accès interdit» (2.02).[^116]
+<sup>1</sup> Le signal «Sens unique» (4.08) désigne les routes sur lesquelles les véhicules ne peuvent circuler que dans la direction indiquée (art. 37 OCR[^118]). À l’autre bout de la route sera placé le signal «Accès interdit» (2.02).[^119]
 
-<sup>2</sup> Le signal «Sens unique avec circulation restreinte en sens inverse» désigne les routes à sens unique sur lesquelles certains genres de véhicules sont autorisés à circuler en sens inverse; un symbole ou une inscription indique le genre de véhicule dont il s’agit (p. ex. «Sens unique avec circulation de cyclistes en sens inverse»; 4.08.1).[^117]
+<sup>2</sup> Le signal «Sens unique avec circulation restreinte en sens inverse» désigne les routes à sens unique sur lesquelles certains genres de véhicules sont autorisés à circuler en sens inverse; un symbole ou une inscription indique le genre de véhicule dont il s’agit (p. ex. «Sens unique avec circulation de cyclistes en sens inverse»; 4.08.1).[^120]
 
-<sup>3</sup> Le signal «Impasse» (4.09) désigne les routes sans issue. Si une route débouche à sa fin sur un chemin pour piétons ou une piste cyclable, le signal peut être complété par les symboles ad hoc («Impasse avec exceptions»; 4.09.1).[^118]
+<sup>3</sup> Le signal «Impasse» (4.09) désigne les routes sans issue. Si une route débouche à sa fin sur un chemin pour piétons ou une piste cyclable, le signal peut être complété par les symboles ad hoc («Impasse avec exceptions»; 4.09.1).[^121]
 
 <sup>4</sup> Le signal «Zone de protection des eaux» (4.10) désigne une région dans laquelle le conducteur transportant un chargement pouvant altérer les eaux doit se montrer particulièrement prudent. La longueur du tronçon, sur lequel il faut faire preuve d’une prudence accrue, sera annoncée par la plaque complémentaire «Longueur du tronçon» (5.03).
 
 ###### Art. 47 Autres signaux impliquant des règles de comportement
 
-<sup>1</sup> Le signal «Emplacement d’un passage pour piétons» (4.11) met en évidence la présence d’un passage pour piétons (art. 77). Il sera toujours placé devant les passages situés hors des localités et, dans les localités, devant ceux auxquels on ne s’attend pas ou qui sont difficilement visibles. Un seul signal visible pour les deux sens de circulation suffit s’il est placé sur le refuge, sur les routes qui en sont munies, ou au bord de la chaussée, sur les routes secondaires étroites. L’art. 11 s’applique à la présignalisation au moyen du signal «Passage pour piétons» (1.22).[^119]
+<sup>1</sup> Le signal «Emplacement d’un passage pour piétons» (4.11) met en évidence la présence d’un passage pour piétons (art. 77). Il sera toujours placé devant les passages situés hors des localités et, dans les localités, devant ceux auxquels on ne s’attend pas ou qui sont difficilement visibles. Un seul signal visible pour les deux sens de circulation suffit s’il est placé sur le refuge, sur les routes qui en sont munies, ou au bord de la chaussée, sur les routes secondaires étroites. L’art. 11 s’applique à la présignalisation au moyen du signal «Passage pour piétons» (1.22).[^122]
 
-<sup>2</sup> Les signaux «Passage souterrain pour piétons» (4.12) et «Passerelle pour piétons» (4.13) seront placés avant les passages aménagés au-dessous et au-dessus de la chaussée, que les piétons doivent emprunter (art. 47, al. 1, OCR[^120]) mais qui sont interdits aux véhicules. Les symboles peuvent être inversés latéralement suivant le configuration des lieux. Lorsqu’il n’est pas placé près du passage aménagé au-dessous ou au-dessus de la chaussée, le signal doit indiquer la direction et l’éloignement du passage souterrain ou de la passerelle.
+<sup>2</sup> Les signaux «Passage souterrain pour piétons» (4.12) et «Passerelle pour piétons» (4.13) seront placés avant les passages aménagés au-dessous et au-dessus de la chaussée, que les piétons doivent emprunter (art. 47, al. 1, OCR[^123]) mais qui sont interdits aux véhicules. Les symboles peuvent être inversés latéralement suivant le configuration des lieux. Lorsqu’il n’est pas placé près du passage aménagé au-dessous ou au-dessus de la chaussée, le signal doit indiquer la direction et l’éloignement du passage souterrain ou de la passerelle.
 
 <sup>3</sup> Le signal «Hôpital» (4.14) indique qu’un hôpital, une maison de convalescence ou un établissement analogue se trouve dans le voisinage. Le conducteur doit circuler en faisant preuve d’égards particuliers.
 
-<sup>4</sup> Le signal «Place d’évitement» (4.15) désigne les places sur lesquelles les conducteurs de véhicules lents doivent se ranger pour permettre à des véhicules plus rapides de les dépasser (art. 10, al. 3, OCR); l’arrêt volontaire et le parcage sont interdits.[^121]
+<sup>4</sup> Le signal «Place d’évitement» (4.15) désigne les places sur lesquelles les conducteurs de véhicules lents doivent se ranger pour permettre à des véhicules plus rapides de les dépasser (art. 10, al. 3, OCR); l’arrêt volontaire et le parcage sont interdits.[^124]
 
 <sup>5</sup> Le signal «Place d’arrêt pour véhicules en panne» (4.16) placé sur les autoroutes et semi-autoroutes dépourvues d’une bande d’arrêt d’urgence désigne les places destinées aux arrêts imposés par les circonstances (art. 36, al. 3, OCR); l’arrêt volontaire et le parcage y sont interdits. Le signal sera installé près de la place d’arrêt et, à titre complémentaire, comme signal avancé (art. 44, al. 3).
 
-<sup>6</sup> Le signal «Voie de détresse» (4.24) désigne une voie marquée d’un damier rouge et blanc, suivie d’un lit d’arrêt dans lequel les conducteurs peuvent amener leur véhicule à s’arrêter en cas de défaillance du système de freinage.[^122]
+<sup>6</sup> Le signal «Voie de détresse» (4.24) désigne une voie marquée d’un damier rouge et blanc, suivie d’un lit d’arrêt dans lequel les conducteurs peuvent amener leur véhicule à s’arrêter en cas de défaillance du système de freinage.[^125]
 
-###### Art. 48[^123] Signalisation des parkings
+###### Art. 48[^126] Signalisation des parkings
 
 <sup>1</sup> Les parkings sont signalés par les signaux «Parcage autorisé» (4.17), «Parcage avec disque de stationnement» (4.18) ou «Parcage contre paiement» (4.20).
 
@@ -569,7 +571,7 @@ Si des signaux avancés sont nécessaires ou prescrits, ils seront placés, avec
 
 <sup>7</sup> Si l’emplacement où il est permis de parquer est couvert, le champ bleu du signal de parcage pourra être complété par un toit stylisé (p. ex. signal «Parking couvert», 4.21).
 
-###### Art. 48a[^124] Parcage avec disque de stationnement
+###### Art. 48a[^127] Parcage avec disque de stationnement
 
 <sup>1</sup> Le signal «Parcage avec disque de stationnement» (4.18) désigne les parkings sur lesquels un disque de stationnement selon l’annexe 3, ch. 1, doit être utilisé. Ceux-ci peuvent être utilisés par des voitures automobiles, par d’autres véhicules automobiles à voies multiples, par des motocycles avec side-car et par d’autres véhicules de dimensions analogues.
 
@@ -584,7 +586,7 @@ Le signal a la signification suivante:
 
 <sup>4</sup> Le disque de stationnement devra être placé de manière bien visible sur le véhicule, derrière le pare-brise s’il s’agit d’une voiture automobile.
 
-###### Art. 48b[^125] Parcage contre paiement
+###### Art. 48b[^128] Parcage contre paiement
 
 <sup>1</sup> Le signal «Parcage contre paiement» (4.20) désigne les parkings où les véhicules ne peuvent être garés que contre paiement d’une taxe et selon les prescriptions figurant sur les parcomètres. Celles-ci peuvent prévoir le paiement d’une nouvelle taxe avant la fin du temps autorisé.
 
@@ -596,11 +598,11 @@ Le signal a la signification suivante:
 
 <sup>1</sup> Sur les panneaux de localité, les indicateurs de direction, les indicateurs de direction avancés et les panneaux de présélection (art. 50 à 53), les noms des localités seront inscrits dans la langue parlée dans les localités annoncées; en ce qui concerne les communes où l’on parle deux langues, il faut choisir la langue parlée par la majorité des habitants. Si le nom d’une localité est écrit différemment dans deux langues, l’avers du panneau de localité portera les deux orthographes, dans la mesure où la minorité linguistique représente au moins 30 % des habitants.
 
-<sup>2</sup> Les indicateurs de direction, les indicateurs de direction avancés et les panneaux de présélection mentionneront en premier lieu des localités; au besoin, ils peuvent annoncer des destinations locales importantes (p. ex. la gare, le centre, l’hôpital). L’art. 54, al. 4 s’applique aux indicateurs de direction «Entreprise» et l’al. 9 du même article à la signalisation touristique et aux indicateurs de direction pour hôtels. Les symboles utilisés sur les indicateurs de direction, ainsi que leur signification, figurent à l’annexe 2, ch. 5.[^126]
+<sup>2</sup> Les indicateurs de direction, les indicateurs de direction avancés et les panneaux de présélection mentionneront en premier lieu des localités; au besoin, ils peuvent annoncer des destinations locales importantes (p. ex. la gare, le centre, l’hôpital). L’art. 54, al. 4 s’applique aux indicateurs de direction «Entreprise» et l’al. 9 du même article à la signalisation touristique et aux indicateurs de direction pour hôtels. Les symboles utilisés sur les indicateurs de direction, ainsi que leur signification, figurent à l’annexe 2, ch. 5.[^129]
 
 <sup>3</sup> Les dispositions des art. 84 à 91 s’appliquent aux indicateurs de direction, aux indicateurs de direction avancés et aux panneaux de présélection placés sur les autoroutes et les semi-autoroutes.
 
-<sup>4</sup> Les indicateurs de direction, les indicateurs de direction avancés et les panneaux de présélection des autoroutes et semi-autoroutes ne peuvent mentionner que les localités désignées par le DETEC[^127].[^128]
+<sup>4</sup> Les indicateurs de direction, les indicateurs de direction avancés et les panneaux de présélection des autoroutes et semi-autoroutes ne peuvent mentionner que les localités désignées par le DETEC[^130].[^131]
 
 ###### Art. 50 Panneaux de localité
 
@@ -622,13 +624,13 @@ Le signal a la signification suivante:
 
 <sup>2</sup> Plusieurs localités situées dans la même direction seront mentionnées sur le même bras de l’indicateur; un bras ne peut comprendre que trois lignes au plus.
 
-<sup>3</sup> Il est possible d’ajouter au nom des localités pourvues d’un aérodrome civil ou d’un quai de chargement des véhicules automobiles sur le rail ou sur un bac les symboles correspondants, selon l’annexe 2, ch. 5.[^129]
+<sup>3</sup> Il est possible d’ajouter au nom des localités pourvues d’un aérodrome civil ou d’un quai de chargement des véhicules automobiles sur le rail ou sur un bac les symboles correspondants, selon l’annexe 2, ch. 5.[^132]
 
 <sup>4</sup> Lorsqu’une région n’est desservie que par une seule autoroute ou semi-autoroute, ou bien par une autoroute de contournement, les indicateurs de direction pour autoroutes et semi-autoroutes peuvent être remplacés, là où des routes de desserte forment une intersection avec des routes secondaires, par des indicateurs de direction à fond vert, qui portent le symbole blanc des signaux «Autoroute» (4.01) ou «Semi-autoroute» (4.03) mais n’annoncent pas de lieu de destination.
 
 <sup>5</sup> Lorsque les conditions locales l’exigent, un «Indicateur de direction en forme de tableau» (4.35) peut être mis en place. Aux intersections, il peut être fixé au-dessus de la chaussée et combiné notamment avec une installation de signaux lumineux. Le premier alinéa est applicable en ce qui concerne la couleur de chaque champ du tableau.
 
-<sup>6</sup> ...[^130]
+<sup>6</sup> ...[^133]
 
 ###### Art. 52 Indicateurs de direction avancés
 
@@ -638,45 +640,45 @@ Le signal a la signification suivante:
 
 <sup>3</sup> Un seul indicateur de direction avancé peut suffire pour plusieurs intersections situées à moins de 300 m les unes des autres.
 
-<sup>4</sup> La direction de la route sera représentée par des traits correspondant au tracé des chaussées après l’intersection. Avant les carrefours à sens giratoire, on pourra utiliser le signal «Indicateur de direction avancé pour carrefour à sens giratoire» (4.54).[^131]
+<sup>4</sup> La direction de la route sera représentée par des traits correspondant au tracé des chaussées après l’intersection. Avant les carrefours à sens giratoire, on pourra utiliser le signal «Indicateur de direction avancé pour carrefour à sens giratoire» (4.54).[^134]
 
-<sup>5</sup> L’«Indicateur de direction avancé avec répartition des voies sur route principale» (4.38) ou l’«Indicateur de direction avancé avec répartition des voies sur route secondaire» (4.39) peut être placé au début d’un tronçon servant à la présélection. Chaque voie de circulation sera indiquée par une flèche séparée; le premier alinéa est applicable en ce qui concerne la couleur et la disposition des champs.[^132]
+<sup>5</sup> L’«Indicateur de direction avancé avec répartition des voies sur route principale» (4.38) ou l’«Indicateur de direction avancé avec répartition des voies sur route secondaire» (4.39) peut être placé au début d’un tronçon servant à la présélection. Chaque voie de circulation sera indiquée par une flèche séparée; le premier alinéa est applicable en ce qui concerne la couleur et la disposition des champs.[^135]
 
 <sup>6</sup> Sur les indicateurs de direction avancés, il est possible d’annoncer des restrictions à la circulation valables pour l’un des tronçons indiqués (p. ex. les restrictions de largeur ou de poids), en reproduisant le signal de prescription correspondant («Indicateur de direction avancé annonçant des restrictions»; 4.40).
 
 <sup>7</sup> La silhouette figurant sur le signal «Avions» (1.28) peut être ajoutée au nom des localités pourvues d’un aérodrome civil.
 
-<sup>8</sup> ...[^133]
+<sup>8</sup> ...[^136]
 
 ###### Art. 53 Panneaux de présélection
 
 <sup>1</sup> Les panneaux de présélection placés au-dessus de la chaussée, avant les intersections de routes à plusieurs voies, indiquent à quelle destination déterminée mène chacune des voies («Panneau de présélection au-dessus d’une voie de circulation sur route principale»; 4.41, et «Panneau de présélection au-dessus d’une voie de circulation sur route secondaire»; 4.42). La flèche dirigée vers le bas désigne le milieu de la voie. Les dispositions régissant les indicateurs de direction avancés (art. 52, al. 1) s’appliquent à la couleur des champs, celles de l’art. 56 à la manière de numéroter les routes principales et les routes européennes de grand transit.
 
-<sup>2</sup> ... [^134]
+<sup>2</sup> ... [^137]
 
 ###### Art. 54 Types particuliers d’indicateurs de direction et d’indicateurs de direction avancés
 
-<sup>1</sup> «L’indicateur de direction pour des genres de véhicules déterminés» (4.45) montre la direction que devraient prendre les véhicules représentés par des symboles (p. ex. l’indicateur de direction pour les camions). «L’indicateur de direction avancé pour des genres de véhicules déterminés» (4.23) sera placé, au besoin, comme signal avancé.[^135]
+<sup>1</sup> «L’indicateur de direction pour des genres de véhicules déterminés» (4.45) montre la direction que devraient prendre les véhicules représentés par des symboles (p. ex. l’indicateur de direction pour les camions). «L’indicateur de direction avancé pour des genres de véhicules déterminés» (4.23) sera placé, au besoin, comme signal avancé.[^138]
 
 <sup>2</sup> L’indicateur de direction «Place de stationnement» (4.46) montre la direction des emplacements où il est permis de parquer. Lorsque celle-ci est réservée à certaines catégories de véhicules, les silhouettes correspondant à ces véhicules seront ajoutées sur l’indicateur de direction.
 
-<sup>2bis</sup> L’indicateur de direction «Parking avec accès aux transports publics» (4.46.1) indique la direction d’un tel emplacement de parcage. Le genre de transport public peut être signalé en toutes lettres ou sous forme de symboles.[^136]
+<sup>2bis</sup> L’indicateur de direction «Parking avec accès aux transports publics» (4.46.1) indique la direction d’un tel emplacement de parcage. Le genre de transport public peut être signalé en toutes lettres ou sous forme de symboles.[^139]
 
-<sup>3</sup> Les indicateurs de direction «Place de camping» (4.47) et «Terrain pour caravanes» (4.48) montrent la direction des places réservées aux tentes ou aux caravanes[^137]; le cas échéant, les symboles de ces deux indicateurs peuvent être reproduits sur un panneau.
+<sup>3</sup> Les indicateurs de direction «Place de camping» (4.47) et «Terrain pour caravanes» (4.48) montrent la direction des places réservées aux tentes ou aux caravanes[^140]; le cas échéant, les symboles de ces deux indicateurs peuvent être reproduits sur un panneau.
 
 <sup>4</sup> L’indicateur de direction «Entreprise» (4.49) montre la direction à suivre pour se rendre à des entreprises industrielles, artisanales, commerciales, à des expositions, etc. Il indique l’itinéraire à prendre pour parvenir à des lieux souvent visités, difficiles à repérer sans indicateur de direction, et qui sont situés à l’écart des routes de grand transit (art. 110, al. 1) ou des routes secondaires importantes.
 
-<sup>5</sup> ...[^138]
+<sup>5</sup> ...[^141]
 
 <sup>6</sup> Lorsqu’il est interdit d’obliquer à gauche à la prochaine intersection, le panneau «Guidage du trafic» (4.52) indique au conducteur le détour à faire pour pouvoir, malgré tout, parvenir à gauche.
 
-<sup>7</sup> ...[^139]
+<sup>7</sup> ...[^142]
 
 <sup>8</sup> Le panneau «Route latérale comportant un danger ou une restriction» (4.55) sur lequel figure un signal de danger ou de prescription approprié aux circonstances peut être placé peu avant une intersection, lorsqu’immédiatement après celle-ci la route latérale comporte un endroit dangereux ou fait l’objet d’une restriction de la circulation.
 
 <sup>9</sup> Le DETEC édicte des instructions concernant la signalisation touristique et les indicateurs de direction pour hôtels.
 
-###### Art. 54a[^140] Indicateurs de direction pour cycles et engins assimilés à des véhicules
+###### Art. 54a[^143] Indicateurs de direction pour cycles et engins assimilés à des véhicules
 
 <sup>1</sup> Les indicateurs de direction portant des inscriptions blanches sur fond rouge sont utilisés pour les cycles, les vélos tout terrain et les engins assimilés à des véhicules.
 
@@ -697,25 +699,25 @@ Peuvent en outre figurer sur les indicateurs de direction:
 
 <sup>7</sup> Le panneau de fin de parcours (4.51.4) correspondant peut être placé à l’endroit où se termine un parcours qui se prête à la circulation des cycles, des vélos tout terrain ou des engins assimilés à des véhicules.
 
-###### Art. 55[^141] Indication des déviations
+###### Art. 55[^144] Indication des déviations
 
 <sup>1</sup> Les déviations du trafic sont annoncées au moyen d’indicateurs de direction avancés représentant le tronçon fermé au trafic ainsi que l’itinéraire de déviation avec les principales localités qu’il traverse («Indicateur de direction avance annonçant une déviation»; 4.53).
 
 <sup>2</sup> Les «Indicateurs de direction pour déviation» (4.34), à fond orange, seront utilisés le long de l’itinéraire de déviation; lorsqu’il s’agit de déviations relativement courtes, on peut renoncer à indiquer le lieu de destination (4.34.1).
 
-<sup>2bis</sup> Les itinéraires de déviation pour les cyclistes et les conducteurs de cyclomoteurs peuvent être annoncés au moyen des signaux visés à l’art. 54*a* et dotés d’un fond orange. Ces signaux peuvent également être employés pour annoncer des itinéraires de déviation pour piétons s’ils sont munis du symbole d’un piéton. Les symboles du cycle et du piéton peuvent être représentés ensemble sur un même signal.[^142]
+<sup>2bis</sup> Les itinéraires de déviation pour les cyclistes et les conducteurs de cyclomoteurs peuvent être annoncés au moyen des signaux visés à l’art. 54*a* et dotés d’un fond orange. Ces signaux peuvent également être employés pour annoncer des itinéraires de déviation pour piétons s’ils sont munis du symbole d’un piéton. Les symboles du cycle et du piéton peuvent être représentés ensemble sur un même signal.[^145]
 
 <sup>3</sup> Les lieux de destination accessibles par l’itinéraire de déviation peuvent être indiqués en lettres noires sur fond orange sur tous les panneaux servant à indiquer la direction.
 
-###### Art. 56[^143] Numérotage des routes, jonctions et ramifications[^144]
+###### Art. 56[^146] Numérotage des routes, jonctions et ramifications[^147]
 
-<sup>1</sup> Les «Plaques numérotées pour routes européennes» (4.56) portent la lettre «E» de couleur blanche et un nombre de même couleur sur fond vert; elles désignent des tronçons du réseau des routes européennes de grand transit. Les numéros se fondent sur l’ordonnance du 18 décembre 1991 concernant les routes de grand transit[^145]; leur aspect et leur mise en place doivent être conformes aux instructions du DETEC.
+<sup>1</sup> Les «Plaques numérotées pour routes européennes» (4.56) portent la lettre «E» de couleur blanche et un nombre de même couleur sur fond vert; elles désignent des tronçons du réseau des routes européennes de grand transit. Les numéros se fondent sur l’ordonnance du 18 décembre 1991 concernant les routes de grand transit[^148]; leur aspect et leur mise en place doivent être conformes aux instructions du DETEC.
 
-<sup>2</sup> Les «Plaques numérotées pour autoroutes et semi-autoroutes» (4.58) portent un nombre blanc sur fond rouge; elles désignent le réseau des autoroutes et des semi-autoroutes. Le DETEC fixe le réseau de base et édicte des instructions concernant l’aspect et la mise en place des plaques numérotées.[^146]
+<sup>2</sup> Les «Plaques numérotées pour autoroutes et semi-autoroutes» (4.58) portent un nombre blanc sur fond rouge; elles désignent le réseau des autoroutes et des semi-autoroutes. Le DETEC fixe le réseau de base et édicte des instructions concernant l’aspect et la mise en place des plaques numérotées.[^149]
 
 <sup>3</sup> Les «Plaques numérotées pour routes principales» (4.57) portent un nombre blanc sur fond bleu; elles désignent les routes principales les plus importantes. Les numéros se fondent sur l’ordonnance du 18 décembre 1991 concernant les routes de grand transit; leur aspect et leur mise en place doivent être conformes aux instructions du DETEC.
 
-<sup>4</sup> La «Plaque numérotée pour jonctions» (4.59) et la «Plaque numérotée pour ramifications» (4.59.1) portent un symbole noir et un nombre noir sur fond blanc; elles désignent les jonctions ou les ramifications sur les autoroutes et semi-autoroutes. Le DETEC fixe les numéros en accord avec les cantons et édicte des instructions concernant l’aspect et la mise en place des plaques numérotées.[^147]
+<sup>4</sup> La «Plaque numérotée pour jonctions» (4.59) et la «Plaque numérotée pour ramifications» (4.59.1) portent un symbole noir et un nombre noir sur fond blanc; elles désignent les jonctions ou les ramifications sur les autoroutes et semi-autoroutes. Le DETEC fixe les numéros en accord avec les cantons et édicte des instructions concernant l’aspect et la mise en place des plaques numérotées.[^150]
 
 ## Section 3 Informations
 
@@ -752,7 +754,7 @@ Sur les signaux, les couleurs ont la signification suivante:
 
 <sup>5</sup> Lorsque ces signaux sont utilisés pour annoncer des déviations qui s’étendent sur une vaste région, le fond du signal sera de couleur orange et l’inscription sera faite en noir.
 
-###### Art. 59[^148] Disposition des voies de circulation, ouverture de la bande d’arrêt d’urgence
+###### Art. 59[^151] Disposition des voies de circulation, ouverture de la bande d’arrêt d’urgence
 
 <sup>1</sup> Le signal «Disposition des voies de circulation» (4.77) indique le tracé, le nombre des voies et, le cas échéant, la diminution ou l’augmentation de ce nombre. Les flèches montrent les voies de circulation et sont de couleur noire; le fond du panneau est blanc. Lorsque la signalisation est de courte durée, le symbole du signal 4.77 peut être reproduit sur un signal triangulaire pliable de couleur blanche.
 
@@ -762,15 +764,15 @@ Sur les signaux, les couleurs ont la signification suivante:
 
 <sup>4</sup> L’art. 89, al. 2, s’applique au placement du signal «Disposition des voies de circulation» sur les autoroutes et les semi-autoroutes.
 
-###### Art. 60[^149]
+###### Art. 60[^152]
 
-###### Art. 61[^150] Information sur les limitations générales de vitesse
+###### Art. 61[^153] Information sur les limitations générales de vitesse
 
 Les conducteurs étrangers sont informés des limitations générales de vitesse en vigueur en Suisse par le signal «Information sur les limitations générales de vitesse» (4.93) placé à proximité des postes de douane.
 
 ###### Art. 62 Indications diverses
 
-<sup>1</sup> Les signaux «Place de camping» (4.79), «Terrain pour caravanes» (4.80), «Téléphone» (4.81), «Premiers secours» (4.82), «Poste d’essence» (4.84), «Hôtel-Motel» (4.85), «Restaurant» (4.86), «Rafraîchissements» (4.87), «Poste d’information» (4.88), «Auberge de jeunesse» (4.89), «Bulletin routier radiophonique» (4.90), «Service religieux» (4.91) et «Extincteur» (4.92) indiquent les prestations de services, installations ou bâtiments correspondants.[^151]
+<sup>1</sup> Les signaux «Place de camping» (4.79), «Terrain pour caravanes» (4.80), «Téléphone» (4.81), «Premiers secours» (4.82), «Poste d’essence» (4.84), «Hôtel-Motel» (4.85), «Restaurant» (4.86), «Rafraîchissements» (4.87), «Poste d’information» (4.88), «Auberge de jeunesse» (4.89), «Bulletin routier radiophonique» (4.90), «Service religieux» (4.91) et «Extincteur» (4.92) indiquent les prestations de services, installations ou bâtiments correspondants.[^154]
 
 <sup>2</sup> Le cas échéant, les symboles des signaux «Place de camping» et «Terrain pour caravanes» peuvent figurer dans le champ médian blanc d’un panneau.
 
@@ -778,21 +780,21 @@ Les conducteurs étrangers sont informés des limitations générales de vitesse
 
 <sup>4</sup> Les signaux «Hôtel-Motel», «Restaurant» et «Rafraîchissements» ne seront placés que là où les usagers de la route ne pourraient pas apercevoir les installations ou bâtiments correspondants ou ne les trouveraient que difficilement; le nom des établissements ne doit pas figurer sur ces signaux.
 
-<sup>5</sup> Le signal «Bulletin routier radiophonique» indique l’émetteur diffusant un programme national et la fréquence sur laquelle les conducteurs peuvent recevoir des informations concernant le trafic routier. Sur les routes autres que les autoroutes et les semi-autoroutes (art. 89, al. 3), il sera placé uniquement aux endroits où la gamme de fréquence change.[^152]
+<sup>5</sup> Le signal «Bulletin routier radiophonique» indique l’émetteur diffusant un programme national et la fréquence sur laquelle les conducteurs peuvent recevoir des informations concernant le trafic routier. Sur les routes autres que les autoroutes et les semi-autoroutes (art. 89, al. 3), il sera placé uniquement aux endroits où la gamme de fréquence change.[^155]
 
 <sup>6</sup> L’art. 89, al. 1 et 3, s’applique au placement des signaux sur les autoroutes et les semi-autoroutes.
 
-<sup>7</sup> Le signal «Direction et distance vers l’issue de secours la plus proche» (4.94) informe sur l’issue de secours la plus proche; dans les tunnels, il est posé sur la paroi au moins tous les 50 m à une hauteur de 1 à 1,5 m au-dessus de la chaussée. Le signal «Issue de secours» (4.95) indique l’emplacement d’une issue de secours et est posé à proximité immédiate de celle-ci.[^153]
+<sup>7</sup> Le signal «Direction et distance vers l’issue de secours la plus proche» (4.94) informe sur l’issue de secours la plus proche; dans les tunnels, il est posé sur la paroi au moins tous les 50 m à une hauteur de 1 à 1,5 m au-dessus de la chaussée. Le signal «Issue de secours» (4.95) indique l’emplacement d’une issue de secours et est posé à proximité immédiate de celle-ci.[^156]
 
 # Chapitre 6 Renseignements additionnels concernant les signaux
 
 ###### Art. 63 Principes
 
-<sup>1</sup> Les renseignements additionnels concernant un signal figurent sur une plaque complémentaire de forme rectangulaire. Le fond est blanc, les inscriptions et, le cas échéant, les symboles sont noirs. Lorsqu’il s’agit de signaux à matrice, le fond peut être noir et le symbole blanc. En règle générale, les plaques complémentaires seront placées sous les signaux; l’art. 101, al. 7, est réservé.[^154]
+<sup>1</sup> Les renseignements additionnels concernant un signal figurent sur une plaque complémentaire de forme rectangulaire. Le fond est blanc, les inscriptions et, le cas échéant, les symboles sont noirs. Lorsqu’il s’agit de signaux à matrice, le fond peut être noir et le symbole blanc. En règle générale, les plaques complémentaires seront placées sous les signaux; l’art. 101, al. 7, est réservé.[^157]
 
 <sup>2</sup> Lorsqu’il s’agit de signaux d’indication (chap. 5), à fond bleu, les renseignements additionnels simples (p. ex. au sujet de la distance ou de la direction) sont donnés, au besoin, en caractères blancs ou au moyen d’un symbole blanc.
 
-<sup>3</sup> Les injonctions figurant sur les plaques complémentaires sont impératives au même titre que les signaux ...[^155].
+<sup>3</sup> Les injonctions figurant sur les plaques complémentaires sont impératives au même titre que les signaux ...[^158].
 
 ###### Art. 64 Plaques complémentaires usuelles
 
@@ -814,41 +816,45 @@ La «Plaque de direction» (5.07) portant une flèche dirigée vers la gauche ou
 Le champ d’application de signaux peut être matérialisé au moyen d’une plaque complémentaire. Une plaque complémentaire comprenant:
 
 - a. un symbole ou une inscription correspondante signifie que le signal auquel la plaque a été ajoutée s’applique uniquement au genre de transport représenté; les art. 15, al. 1, et 46, al. 2, sont réservés;
-- b. le mot «Excepté» ou «Autorisé» en relation avec une inscription ou un symbole signifie que le signal auquel la plaque a été ajoutée ne s’applique pas au genre de transport correspondant.[^156]
+- b. le mot «Excepté» ou «Autorisé» en relation avec une inscription ou un symbole signifie que le signal auquel la plaque a été ajoutée ne s’applique pas au genre de transport correspondant.[^159]
 
-<sup>6</sup> L’indication «Cyclistes» mentionnée sur une plaque complémentaire vaut pour les conducteurs de cycles et de cyclomoteurs dont la vitesse maximale par construction n’excède pas 20 km/h et qui sont éventuellement équipés d’une assistance électrique au pédalage jusqu’à 25 km/h ainsi que pour les conducteurs des autres cyclomoteurs dont le moteur est arrêté.[^157]
+<sup>6</sup> L’indication «Cyclistes» mentionnée sur une plaque complémentaire vaut pour les conducteurs de cycles et de cyclomoteurs dont la vitesse maximale par construction n’excède pas 20 km/h et qui sont éventuellement équipés d’une assistance électrique au pédalage jusqu’à 25 km/h ainsi que pour les conducteurs des autres cyclomoteurs dont le moteur est arrêté.[^160]
 
-<sup>7</sup> Les symboles utilisés sur des plaques complémentaires, ainsi que leur signification, figurent à l’annexe 2, ch. 5.[^158]
+<sup>7</sup> Les symboles utilisés sur des plaques complémentaires, ainsi que leur signification, figurent à l’annexe 2, ch. 5.[^161]
 
 ###### Art. 65 Plaques complémentaires pour certains signaux
 
-<sup>1</sup> Ajoutée aux signaux «Stop» (3.01), «Cédez le passage» (3.02) et «Route principale» (3.03), la plaque complémentaire «Direction de la route principale» (5.09) indique le tracé d’une route principale changeant de direction.[^159] En corrélation avec les signaux «Stop» et «Cédez le passage», elle annonce au conducteur circulant sur une route dont la priorité est supprimée, qu’il doit accorder la priorité aux véhicules circulant sur la route principale ou à ceux qui la quittent. Le trait large représente la route principale.
+<sup>1</sup> Ajoutée aux signaux «Stop» (3.01), «Cédez le passage» (3.02) et «Route principale» (3.03), la plaque complémentaire «Direction de la route principale» (5.09) indique le tracé d’une route principale changeant de direction.[^162] En corrélation avec les signaux «Stop» et «Cédez le passage», elle annonce au conducteur circulant sur une route dont la priorité est supprimée, qu’il doit accorder la priorité aux véhicules circulant sur la route principale ou à ceux qui la quittent. Le trait large représente la route principale.
 
 <sup>2</sup> Des dérogations temporaires à l’interdiction de s’arrêter ou de parquer (2.49; 2.50) seront annoncées par la plaque complémentaire «Dérogation à l’interdiction de s’arrêter» (5.10) et «Dérogation à l’interdiction de parquer» (5.11).
 
-<sup>3</sup> Ajoutée aux signaux «Barrières» (1.15) et «Passage à niveau sans barrières» (1.16), la plaque complémentaire «Feux clignotants» (5.12) désigne les passages à niveau munis de signaux à feux clignotants.[^160]
+<sup>3</sup> Ajoutée aux signaux «Barrières» (1.15) et «Passage à niveau sans barrières» (1.16), la plaque complémentaire «Feux clignotants» (5.12) désigne les passages à niveau munis de signaux à feux clignotants.[^163]
 
 <sup>4</sup> La plaque complémentaire «Chaussée verglacée» (5.13) avertit les conducteurs que la chaussée est verglacée ou recouverte de neige glissante. Elle sera notamment ajoutée au signal «Chaussée glissante» (1.05); elle doit être enlevée ou recouverte dès qu’il ne faut plus s’attendre à de la neige glissante ou à la formation de glace.
 
-<sup>5</sup> Pour réserver certaines cases de stationnement aux personnes à mobilité réduite, il faut ajouter, près des cases en question, la plaque complémentaire «Handicapés» (5.14) au signal «Parcage autorisé» (4.17); seul celui qui est handicapé ou qui accompagne une personne à mobilité réduite a le droit de parquer à ces endroits. La «Carte de stationnement pour personnes handicapées» (annexe 3, ch. 2) doit être placée de manière bien visible derrière le pare-brise.[^161]
+<sup>5</sup> Pour réserver certaines cases de stationnement aux personnes à mobilité réduite, il faut ajouter, près des cases en question, la plaque complémentaire «Handicapés» (5.14) au signal «Parcage autorisé» (4.17); seul celui qui est handicapé ou qui accompagne une personne à mobilité réduite a le droit de parquer à ces endroits. La «Carte de stationnement pour personnes handicapées» (annexe 3, ch. 2) doit être placée de manière bien visible derrière le pare-brise.[^164]
 
 <sup>6</sup> Ajoutée au signal «Chaussée rétrécie» (1.07), la plaque complémentaire «Largeur de la chaussée» (5.15) indique la largeur de la chaussée à son endroit le plus étroit.
 
 <sup>7</sup> La plaque complémentaire «Bruit de tirs» (5.16), ajoutée au signal «Autres dangers» (1.30), met le conducteur en garde contre le bruit inattendu occasionné par des pièces d’artillerie.
 
-<sup>8</sup> Pour garantir notamment la sécurité sur le chemin de l’école, la plaque complémentaire «[Bild] autorisés» peut être ajoutée au signal «Chemin pour piétons» (2.61) sur des routes où la circulation est relativement dense, au début d’un trottoir peu fréquenté. Le trottoir peut alors être utilisé par des conducteurs de cycles et de cyclomoteurs dont la vitesse maximale par construction n’excède pas 20 km/h et qui sont éventuellement équipés d’une assistance électrique au pédalage permettant d’atteindre une vitesse maximale de 25 km/h. Les conducteurs des autres cyclomoteurs ne peuvent utiliser le trottoir qu’avec le moteur arrêté. Sont applicables les dispositions relatives à l’utilisation commune selon l’art. 33, al. 4. Au besoin, la fin du tronçon autorisé peut être indiquée par la plaque complémentaire «[Bild] autorisés» ajoutée au signal 2.61 et barrée par trois traits noirs en diagonale partant du bord inférieur gauche vers le bord supérieur droit.[^162]
+<sup>8</sup> Pour garantir notamment la sécurité sur le chemin de l’école, la plaque complémentaire «[Bild] autorisés» peut être ajoutée au signal «Chemin pour piétons» (2.61) sur des routes où la circulation est relativement dense, au début d’un trottoir peu fréquenté. Le trottoir peut alors être utilisé par des conducteurs de cycles et de cyclomoteurs dont la vitesse maximale par construction n’excède pas 20 km/h et qui sont éventuellement équipés d’une assistance électrique au pédalage permettant d’atteindre une vitesse maximale de 25 km/h. Les conducteurs des autres cyclomoteurs ne peuvent utiliser le trottoir qu’avec le moteur arrêté. Sont applicables les dispositions relatives à l’utilisation commune selon l’art. 33, al. 4. Au besoin, la fin du tronçon autorisé peut être indiquée par la plaque complémentaire «[Bild] autorisés» ajoutée au signal 2.61 et barrée par trois traits noirs en diagonale partant du bord inférieur gauche vers le bord supérieur droit.[^165]
 
-<sup>9</sup> La plaque complémentaire «Passage en douane avec dédouanement à vue» (5.54) ajoutée au signal «Interdiction générale de circuler dans les deux sens» (2.01) indique que cette voie ne doit être utilisée que par des conducteurs avec dédouanement à vue.[^163]
+<sup>9</sup> La plaque complémentaire «Passage en douane avec dédouanement à vue» (5.54) ajoutée au signal «Interdiction générale de circuler dans les deux sens» (2.01) indique que cette voie ne doit être utilisée que par des conducteurs avec dédouanement à vue.[^166]
 
-<sup>10</sup> Une plaque complémentaire ajoutée au signal «Circulation interdite aux camions» (2.07), avec la mention «excepté» et le symbole «Trafic S» (5.55) indique que les véhicules et les ensembles de véhicules munis à l’avant et à l’arrière du signe distinctif prévu à l’annexe 4 de l’OETV[^164] ne sont pas soumis à la restriction.[^165]
+<sup>10</sup> Une plaque complémentaire ajoutée au signal «Circulation interdite aux camions» (2.07), avec la mention «excepté» et le symbole «Trafic S» (5.55) indique que les véhicules et les ensembles de véhicules munis à l’avant et à l’arrière du signe distinctif prévu à l’annexe 4 de l’OETV[^167] ne sont pas soumis à la restriction.[^168]
 
-<sup>11</sup> Le symbole «Hôpital avec service d’urgence» (5.56) indique un hôpital pour soins aigus doté d’une permanence d’urgence fonctionnant 24 heures sur 24.[^166]
+<sup>11</sup> Le symbole «Hôpital avec service d’urgence» (5.56) indique un hôpital pour soins aigus doté d’une permanence d’urgence fonctionnant 24 heures sur 24.[^169]
 
-<sup>12</sup> La plaque complémentaire munie du symbole «Téléphone de secours» (5.57) ou du symbole «Extincteur» (5.58) et ajoutée au signal «Place d’arrêt pour véhicules en panne» (4.16) indique que la place d’arrêt est munie des équipements en question.[^167]
+<sup>12</sup> La plaque complémentaire munie du symbole «Téléphone de secours» (5.57) ou du symbole «Extincteur» (5.58) et ajoutée au signal «Place d’arrêt pour véhicules en panne» (4.16) indique que la place d’arrêt est munie des équipements en question.[^170]
 
-<sup>13</sup> La plaque complémentaire constituée du symbole «Station de recharge» (5.42) et ajoutée aux signaux «Parcage autorisé» (4.17), «Parcage avec disque de stationnement» (4.18) et «Parcage contre paiement» (4.20) indique que la surface concernée ne peut être utilisée que pour la recharge de véhicules à propulsion électrique.[^168]
+<sup>13</sup> La plaque complémentaire constituée du symbole «Station de recharge» (5.42) et ajoutée aux signaux «Parcage autorisé» (4.17), «Parcage avec disque de stationnement» (4.18) et «Parcage contre paiement» (4.20) indique que la surface concernée ne peut être utilisée que pour la recharge de véhicules à propulsion électrique.[^171]
 
-<sup>14</sup> La plaque complémentaire « <sub>[Bild]</sub> autorisée» ajoutée au signal «Interdiction de parquer» (2.50) indique que la surface concernée peut être utilisée pour la recharge de véhicules à propulsion électrique.[^169]
+<sup>14</sup> La plaque complémentaire « <sub>[Bild]</sub> autorisée» ajoutée au signal «Interdiction de parquer» (2.50) indique que la surface concernée peut être utilisée pour la recharge de véhicules à propulsion électrique.[^172]
+
+<sup>15</sup> La plaque complémentaire portant la mention «Excepté» et le symbole «Covoiturage» (5.43) ajoutée aux signaux «Interdiction générale de circuler dans les deux sens» (2.01), «Circulation interdite aux voitures automobiles» (2.03) et «Chaussée réservée aux bus» (2.64) indique que la chaussée ou la voie concernée peut être utilisée par des véhicules transportant un nombre de personnes au moins équivalent à celui inscrit sur le symbole.[^173]
+
+<sup>16</sup> La plaque complémentaire avec le symbole «Covoiturage» (5.43) ajoutée aux signaux «Parcage autorisé» (4.17), «Parcage avec disque de stationnement» (4.18) et «Parcage contre paiement» (4.20) indique que la surface concernée ne peut être utilisée que par des véhicules transportant, à l’arrivée, un nombre de personnes au moins équivalent à celui inscrit sur le symbole.[^174]
 
 # Chapitre 7 Signes et instructions de la police
 
@@ -873,15 +879,15 @@ Si la circulation est réglée par la police, les usagers de la route attendront
 
 <sup>3</sup> Pour rendre mieux visibles les signes de la main, la police peut utiliser un bâton blanc et, de nuit ou lorsque les conditions atmosphériques l’exigent, un bâton lumineux blanc ou jaune.
 
-<sup>4</sup> Les signes de la main peuvent aussi servir dans l’accomplissement d’autres tâches de police (p. ex. contrôles de circulation). L’arrêt sera ordonné, de nuit ou lorsque les conditions atmosphériques l’exigent, au moyen d’un bâton lumineux rouge ou d’une palette lumineuse rouge; on peut utiliser les mêmes moyens pour inviter les conducteurs à poursuivre leur route. La palette peut porter l’inscription «Police».[^170]
+<sup>4</sup> Les signes de la main peuvent aussi servir dans l’accomplissement d’autres tâches de police (p. ex. contrôles de circulation). L’arrêt sera ordonné, de nuit ou lorsque les conditions atmosphériques l’exigent, au moyen d’un bâton lumineux rouge ou d’une palette lumineuse rouge; on peut utiliser les mêmes moyens pour inviter les conducteurs à poursuivre leur route. La palette peut porter l’inscription «Police».[^175]
 
 <sup>5</sup>
 
 L’arrêt peut être ordonné en outre:
 
-- a.[^171] par les patrouilleurs scolaires, le personnel des entreprises et les cadets chargés de régler la circulation, au moyen d’une palette réfléchissante ayant la forme et l’aspect du signal «Interdiction générale de circuler dans les deux sens» (2.01) et, de nuit ou lorsque les conditions atmosphériques l’exigent, au moyen d’un bâton lumineux rouge ou d’une palette lumineuse rouge;
-- b. par le personnel d’exploitation[^172] près des voies ferrées, au moyen d’un fanion rouge ou rouge et blanc de nuit ou lorsque les conditions atmosphériques l’exigent, au moyen d’une lumière rouge;
-- c. par le personnel des chantiers de construction des routes, au moyen d’une palette réfléchissante ayant la forme et l’aspect des signaux «Accès interdit» (2.02) et «Interdiction générale de circuler dans les deux sens» (2.01) ou encore[^173] au moyen d’un fanion rouge ou rouge et blanc. L’art. 80, al. 4, s’applique aux palettes à faces alternantes utilisées près des chantiers.
+- a.[^176] par les patrouilleurs scolaires, le personnel des entreprises et les cadets chargés de régler la circulation, au moyen d’une palette réfléchissante ayant la forme et l’aspect du signal «Interdiction générale de circuler dans les deux sens» (2.01) et, de nuit ou lorsque les conditions atmosphériques l’exigent, au moyen d’un bâton lumineux rouge ou d’une palette lumineuse rouge;
+- b. par le personnel d’exploitation[^177] près des voies ferrées, au moyen d’un fanion rouge ou rouge et blanc de nuit ou lorsque les conditions atmosphériques l’exigent, au moyen d’une lumière rouge;
+- c. par le personnel des chantiers de construction des routes, au moyen d’une palette réfléchissante ayant la forme et l’aspect des signaux «Accès interdit» (2.02) et «Interdiction générale de circuler dans les deux sens» (2.01) ou encore[^178] au moyen d’un fanion rouge ou rouge et blanc. L’art. 80, al. 4, s’applique aux palettes à faces alternantes utilisées près des chantiers.
 
 ###### Art. 67 Force obligatoire des signes et instructions
 
@@ -890,30 +896,30 @@ L’arrêt peut être ordonné en outre:
 Les usagers de la route sont tenus de se conformer aux signes et instructions donnés:
 
 - a. par les agents en uniforme de la police et de la police auxiliaire;
-- b.[^174] par les militaires chargés de régler la circulation et par le personnel en uniforme des services du feu et de la protection civile;
+- b.[^179] par les militaires chargés de régler la circulation et par le personnel en uniforme des services du feu et de la protection civile;
 - c. par les patrouilleurs scolaires, le personnel des entreprises et les cadets chargés de régler la circulation lorsqu’ils portent les insignes de leur fonction;
 - d. par le personnel des chantiers de construction des routes;
-- e.[^175] par les douaniers près des bureaux de douane et, pour des contrôles douaniers, dans la zone proche de la frontière, ainsi que par le personnel de vente et de contrôle dûment identifié engagé auprès des bureaux de douane dans le cadre de l’exécution de la loi du 19 mars 2010 sur la vignette autoroutière[^176];
+- e.[^180] par les douaniers près des bureaux de douane et, pour des contrôles douaniers, dans la zone proche de la frontière, ainsi que par le personnel de vente et de contrôle dûment identifié engagé auprès des bureaux de douane dans le cadre de l’exécution de la loi du 19 mars 2010 sur la vignette autoroutière[^181];
 - f. par le personnel d’exploitation près des voies ferrées;
-- g. par les conducteurs des véhicules publics en trafic de ligne sur les routes postales de montagne (art. 38, al. 3, OCR[^177]);
-- [tab] h.[^178] par les membres de services de circulation privés munis de signes distinctifs;
-- i.[^179] par le personnel des véhicules convoyeurs signalés de véhicules spéciaux et de transports spéciaux.
+- g. par les conducteurs des véhicules publics en trafic de ligne sur les routes postales de montagne (art. 38, al. 3, OCR[^182]);
+- [tab] h.[^183] par les membres de services de circulation privés munis de signes distinctifs;
+- i.[^184] par le personnel des véhicules convoyeurs signalés de véhicules spéciaux et de transports spéciaux.
 
 <sup>2</sup> Les signes et instructions donnés par d’autres personnes doivent être observés lorsqu’ils sont destinés à prévenir un danger ou à régler la circulation dans une situation difficile.
 
-<sup>3</sup> Pour faire régler la circulation par des patrouilleurs scolaires, par le personnel d’une entreprise ou par des cadets (al. 1, let. c), par des services de circulation privés (al. 1, let. h) ou par le personnel de véhicules convoyeurs signalés (al. 1, let. i), il est nécessaire d’obtenir l’autorisation de l’autorité cantonale de police. Celle-ci donne les ordres nécessaires; elle peut déléguer sa compétence aux autorités locales de police.[^180]
+<sup>3</sup> Pour faire régler la circulation par des patrouilleurs scolaires, par le personnel d’une entreprise ou par des cadets (al. 1, let. c), par des services de circulation privés (al. 1, let. h) ou par le personnel de véhicules convoyeurs signalés (al. 1, let. i), il est nécessaire d’obtenir l’autorisation de l’autorité cantonale de police. Celle-ci donne les ordres nécessaires; elle peut déléguer sa compétence aux autorités locales de police.[^185]
 
-# Chapitre 8 Signaux lumineux et renseignements additionnels relatifs à ceux-ci[^181]
+# Chapitre 8 Signaux lumineux et renseignements additionnels relatifs à ceux-ci[^186]
 
 ###### Art. 68 Genre et signification des signaux lumineux
 
-<sup>1</sup> Les signaux lumineux priment les règles générales de priorité, les signaux de priorité et les marques routières.[^182]
+<sup>1</sup> Les signaux lumineux priment les règles générales de priorité, les signaux de priorité et les marques routières.[^187]
 
-<sup>1bis</sup> Le feu rouge signifie «Arrêt». Lorsque les contours d’une flèche apparaissent en noir dans le feu rouge, l’ordre de s’arrêter ne vaut que dans le sens indiqué. Le feu clignotant rouge ne sera utilisé qu’à proximité des passages à niveau (art. 93, al. 2).[^183]
+<sup>1bis</sup> Le feu rouge signifie «Arrêt». Lorsque les contours d’une flèche apparaissent en noir dans le feu rouge, l’ordre de s’arrêter ne vaut que dans le sens indiqué. Le feu clignotant rouge ne sera utilisé qu’à proximité des passages à niveau (art. 93, al. 2).[^188]
 
-<sup>2</sup> Le feu vert signifie route libre. Ceux qui obliquent doivent accorder la priorité aux véhicules venant en sens inverse (art. 36, al. 3, LCR) et aux piétons ou aux utilisateurs d’engins assimilés à des véhicules engagés sur la chaussée transversale (art. 6, al. 2, OCR[^184]).[^185]
+<sup>2</sup> Le feu vert signifie route libre. Ceux qui obliquent doivent accorder la priorité aux véhicules venant en sens inverse (art. 36, al. 3, LCR) et aux piétons ou aux utilisateurs d’engins assimilés à des véhicules engagés sur la chaussée transversale (art. 6, al. 2, OCR[^189]).[^190]
 
-<sup>3</sup> Les flèches vertes permettent de circuler dans le sens indiqué. Lorsqu’à côté de celles-ci un feu jaune clignote simultanément, les véhicules qui obliquent doivent accorder la priorité aux véhicules venant en sens inverse (art. 36, al. 3, LCR) et aux piétons ou aux utilisateurs d’engins assimilés à des véhicules engagés sur la chaussée transversale (art. 6, al. 2, OCR).[^186]
+<sup>3</sup> Les flèches vertes permettent de circuler dans le sens indiqué. Lorsqu’à côté de celles-ci un feu jaune clignote simultanément, les véhicules qui obliquent doivent accorder la priorité aux véhicules venant en sens inverse (art. 36, al. 3, LCR) et aux piétons ou aux utilisateurs d’engins assimilés à des véhicules engagés sur la chaussée transversale (art. 6, al. 2, OCR).[^191]
 
 <sup>4</sup>
 
@@ -926,15 +932,15 @@ Le feu jaune signifie:
 
 <sup>6</sup> Le feu jaune clignotant (art. 70, al. 1) incite les conducteurs à faire preuve d’une prudence particulière.
 
-<sup>7</sup> Les feux portant la silhouette d’un piéton sont destinés aux piétons. Ceux-ci ne peuvent emprunter la chaussée ou pénétrer sur la voie que si le feu qui leur est réservé est vert. S’il commence à clignoter ou si un feu intermédiaire jaune apparaît, ou que le feu rouge s’allume sans transition, les piétons se trouvant déjà sur la chaussée ou la voie doivent la quitter sans délai.[^187]
+<sup>7</sup> Les feux portant la silhouette d’un piéton sont destinés aux piétons. Ceux-ci ne peuvent emprunter la chaussée ou pénétrer sur la voie que si le feu qui leur est réservé est vert. S’il commence à clignoter ou si un feu intermédiaire jaune apparaît, ou que le feu rouge s’allume sans transition, les piétons se trouvant déjà sur la chaussée ou la voie doivent la quitter sans délai.[^192]
 
-<sup>8</sup> Les feux portant la silhouette d’un cycle sont destinés aux conducteurs de cycles et cyclomoteurs. La signification des feux est régie par les al. 1 à 4.[^188]
+<sup>8</sup> Les feux portant la silhouette d’un cycle sont destinés aux conducteurs de cycles et cyclomoteurs. La signification des feux est régie par les al. 1 à 4.[^193]
 
 <sup>9</sup> Les flèches noires figurant sur les plaques complémentaires placées sous les signaux lumineux signifient que ceux-ci ne valent que dans le sens indiqué.
 
 ###### Art. 69 Signaux lumineux spéciaux
 
-<sup>1</sup> ...[^189]
+<sup>1</sup> ...[^194]
 
 <sup>2</sup> Les feux blancs disposés d’une façon particulière (art. 70, al. 8) sont destinés exclusivement aux conducteurs des véhicules publics en trafic de ligne; ils ont pour ceux-ci un caractère impératif.
 
@@ -944,11 +950,11 @@ Pour régler la circulation sur les routes à plusieurs voies et pour fermer tem
 
 - a. les flèches vertes dirigées verticalement vers le bas signifient que la circulation est autorisée sur la voie qu’elles indiquent; elles doivent s’éteindre dès que s’allument au même endroit deux barres rouges obliques en forme de croix ou des flèches jaunes clignotantes;
 - b. les flèches jaunes clignotantes, dirigées obliquement vers le bas, signifient que le conducteur doit, dès que possible, quitter la voie où il se trouve et prendre la direction indiquée;
-- c. deux barres rouges obliques en forme de croix signifient que la voie correspondante est fermée à la circulation; le conducteur doit quitter cette voie et poursuivre sa route sur une voie où la circulation est autorisée par une flèche verte.[^190]
+- c. deux barres rouges obliques en forme de croix signifient que la voie correspondante est fermée à la circulation; le conducteur doit quitter cette voie et poursuivre sa route sur une voie où la circulation est autorisée par une flèche verte.[^195]
 
 <sup>4</sup> Le panneau «Signaux lumineux» (1.27) peut être utilisé pour annoncer que l’on s’approche d’un «Système de signaux lumineux pour la fermeture temporaire des voies de circulation».
 
-###### Art. 69a[^191] Plaques complémentaires pour les signaux lumineux
+###### Art. 69a[^196] Plaques complémentaires pour les signaux lumineux
 
 <sup>1</sup> Si le signal «Autorisation d’obliquer à droite pour les cyclistes» (5.18) est placé à côté du feu rouge, les cyclistes et les conducteurs de cyclomoteurs peuvent tourner à droite lorsque le feu est rouge. La combinaison du feu rouge et du signal équivaut à un «Cédez le passage» (art. 36, al. 2) pour les personnes autorisées à obliquer à droite.
 
@@ -966,26 +972,26 @@ Le signal «Autorisation d’obliquer à droite pour les cyclistes» (5.18) ne s
 Le feu jaune clignotant servant d’avertissement aux usagers de la route (art. 68, al. 6) n’est autorisé que dans les cas suivants:
 
 - a. en relation avec une flèche verte (art. 68, al. 3);
-- [tab] b.[^192]lorsque les installations de signaux lumineux sont débranchées;
-- c.[^193] à proximité des chantiers;
+- [tab] b.[^197]lorsque les installations de signaux lumineux sont débranchées;
+- c.[^198] à proximité des chantiers;
 - d. avant des obstacles dangereux se trouvant sur la chaussée;
 - e. aux abords des passages pour piétons (art. 77), aux bornes des îlots, etc.;
 - f. en bordure des autoroutes lors d’accidents, d’embouteillages, de brouillard, de verglas et autres dangers similaires;
-- g.[^194] ...
+- g.[^199] ...
 
 <sup>2</sup> Le feu tournant jaune est interdit.
 
-<sup>3</sup> Ne sont pas admis les feux rouges employés seuls, les flèches rouges, les installations lumineuses sans feu rouge, ainsi que les signaux à feux clignotants, sauf près des passages à niveau (art. 93). Les feux verts employés seuls ne sont autorisés qu’à titre de signaux de répétition.[^195]
+<sup>3</sup> Ne sont pas admis les feux rouges employés seuls, les flèches rouges, les installations lumineuses sans feu rouge, ainsi que les signaux à feux clignotants, sauf près des passages à niveau (art. 93). Les feux verts employés seuls ne sont autorisés qu’à titre de signaux de répétition.[^200]
 
-<sup>4</sup> Les installations lumineuses à feux rouge et jaune, mais dépourvues de feu vert, peuvent être utilisées seulement dans des cas exceptionnels, notamment près des garages du service du feu, près des chantiers, près des boucles terminales des véhicules publics en trafic de ligne, près des aérodromes, à l’entrée et à l’intérieur des tunnels et près des passages à niveau.[^196]
+<sup>4</sup> Les installations lumineuses à feux rouge et jaune, mais dépourvues de feu vert, peuvent être utilisées seulement dans des cas exceptionnels, notamment près des garages du service du feu, près des chantiers, près des boucles terminales des véhicules publics en trafic de ligne, près des aérodromes, à l’entrée et à l’intérieur des tunnels et près des passages à niveau.[^201]
 
-<sup>4bis</sup> Les installations lumineuses à feux rouge et vert, mais dépourvues de feu jaune, peuvent être utilisées seulement dans des cas particuliers et uniquement dans le cadre de la gestion des rampes d’accès aux autoroutes et semi-autoroutes. Le feu vert qui clignote au moment où l’installation s’enclenche signifie que le feu va passer sous peu au rouge.[^197]
+<sup>4bis</sup> Les installations lumineuses à feux rouge et vert, mais dépourvues de feu jaune, peuvent être utilisées seulement dans des cas particuliers et uniquement dans le cadre de la gestion des rampes d’accès aux autoroutes et semi-autoroutes. Le feu vert qui clignote au moment où l’installation s’enclenche signifie que le feu va passer sous peu au rouge.[^202]
 
 <sup>5</sup> Lorsque les feux sont placés les uns au-dessus des autres dans les installations lumineuses, le feu rouge se trouvera en haut, le feu vert en bas et, le cas échéant, le feu jaune au milieu. Les feux auront la forme ronde.
 
 <sup>6</sup> Lorsque les feux sont placés les uns à côté des autres dans les installations lumineuses fixées au-dessus de la chaussée, le feu rouge se trouvera à gauche, le feu vert à droite et, le cas échéant, le feu jaune au milieu. Les feux auront la forme ronde.
 
-<sup>7</sup> Les feux destinés aux piétons portent la silhouette d’un piéton (art. 68, al. 7); ils peuvent être de forme rectangulaire. Les feux destinés aux cyclistes et cyclomotoristes portent la silhouette d’un cycle (art. 68, al. 8), s’ils sont visibles également par d’autres conducteurs de véhicules; combinés à des feux destinés aux piétons, ils peuvent être de forme rectangulaire.[^198]
+<sup>7</sup> Les feux destinés aux piétons portent la silhouette d’un piéton (art. 68, al. 7); ils peuvent être de forme rectangulaire. Les feux destinés aux cyclistes et cyclomotoristes portent la silhouette d’un cycle (art. 68, al. 8), s’ils sont visibles également par d’autres conducteurs de véhicules; combinés à des feux destinés aux piétons, ils peuvent être de forme rectangulaire.[^203]
 
 <sup>8</sup> Seuls des feux blancs disposés d’une façon particulière (art. 69, al. 2) peuvent être utilisés comme signaux spéciaux destinés aux conducteurs de véhicules publics en trafic de ligne.
 
@@ -993,7 +999,7 @@ Le feu jaune clignotant servant d’avertissement aux usagers de la route (art. 
 
 ###### Art. 71 Emplacement et exigences techniques
 
-<sup>1</sup> Les feux sont installés sur le bord droit de la chaussée. Ils peuvent être répétés au-dessus de la voie concernée, sur la partie gauche ou sur la partie opposée de l’intersection.[^199]
+<sup>1</sup> Les feux sont installés sur le bord droit de la chaussée. Ils peuvent être répétés au-dessus de la voie concernée, sur la partie gauche ou sur la partie opposée de l’intersection.[^204]
 
 <sup>1bis</sup>
 
@@ -1002,40 +1008,40 @@ Les feux peuvent être placés:
 - a. sur le côté gauche pour la voie extérieure de gauche exclusivement, lorsque la chaussée comprend plusieurs voies dans la même direction;
 - b. exclusivement au-dessus de la chaussée si cela est opportun;
 - c. dans des cas spéciaux, par exemple près de chemins de fer en site propre longeant la chaussée, en double pour une seule voie, afin de régler divers sens de circulation; il faut à cet effet que la voie ait une largeur d’au moins 4,50 m et que les feux puissent être clairement affectés aux flux des véhicules;
-- d. sur la partie opposée de l’intersection s’ils sont destinés exclusivement aux cyclistes et aux conducteurs de cyclomoteurs.[^200]
+- d. sur la partie opposée de l’intersection s’ils sont destinés exclusivement aux cyclistes et aux conducteurs de cyclomoteurs.[^205]
 
 <sup>2</sup>
 
 La hauteur inférieure du bord des feux est de:
 
 - a. 2,35 m à 3,50 m sur le bord de la chaussée; pour les feux qui concernent exclusivement les piétons ou les cyclistes, elle peut être moins élevée;
-- b. 4,50 m à 5,50 m au-dessus de la chaussée; elle peut être plus élevée lorsqu’il existe des lignes de contact des transports publics.[^201]
+- b. 4,50 m à 5,50 m au-dessus de la chaussée; elle peut être plus élevée lorsqu’il existe des lignes de contact des transports publics.[^206]
 
-<sup>3</sup> Les signaux lumineux doivent empêcher la rencontre de véhicules venant de directions différentes, sauf celle de véhicules obliquant à gauche avec des véhicules venant en sens inverse et celle de cyclistes ou de conducteurs de cyclomoteurs qui obliquent à droite selon l’art. 69*a*, al. 1, avec les bénéficiaires de la priorité. Lorsque des flèches vertes donnent route libre et qu’il n’y a pas de feu jaune clignotant (art. 68, al. 3), toute rencontre doit être également exclue, d’une part entre les véhicules obliquant dans une autre rue et les piétons qui la traversent, d’autre part entre les véhicules obliquant à gauche et ceux qui viennent en sens inverse.[^202]
+<sup>3</sup> Les signaux lumineux doivent empêcher la rencontre de véhicules venant de directions différentes, sauf celle de véhicules obliquant à gauche avec des véhicules venant en sens inverse et celle de cyclistes ou de conducteurs de cyclomoteurs qui obliquent à droite selon l’art. 69*a*, al. 1, avec les bénéficiaires de la priorité. Lorsque des flèches vertes donnent route libre et qu’il n’y a pas de feu jaune clignotant (art. 68, al. 3), toute rencontre doit être également exclue, d’une part entre les véhicules obliquant dans une autre rue et les piétons qui la traversent, d’autre part entre les véhicules obliquant à gauche et ceux qui viennent en sens inverse.[^207]
 
-<sup>4</sup> Des véhicules venant de la droite ne sont autorisés à prendre la même direction que des véhicules qui se dirigent tout droit que si chacun de ces deux groupes de véhicules dispose d’une voie de circulation qui lui est réservée après l’intersection. Font exception les cycles et les cyclomoteurs venant de la droite conformément à l’art. 69*a*, al. 1.[^203]
+<sup>4</sup> Des véhicules venant de la droite ne sont autorisés à prendre la même direction que des véhicules qui se dirigent tout droit que si chacun de ces deux groupes de véhicules dispose d’une voie de circulation qui lui est réservée après l’intersection. Font exception les cycles et les cyclomoteurs venant de la droite conformément à l’art. 69*a*, al. 1.[^208]
 
-<sup>5</sup> La succession des couleurs des signaux lumineux est la suivante: vert – jaune – rouge – rouge et simultanément jaune – vert; les art. 68, al. 7, 69, al. 3, 70, al. 4 et 4<sup>bis</sup>, sont réservés. Le feu rouge ne doit pas être allumé en même temps que le feu vert. Le feu rouge et le feu jaune allumés en même temps ne doivent s’éteindre que lorsque le feu vert s’allume.[^204]
+<sup>5</sup> La succession des couleurs des signaux lumineux est la suivante: vert – jaune – rouge – rouge et simultanément jaune – vert; les art. 68, al. 7, 69, al. 3, 70, al. 4 et 4<sup>bis</sup>, sont réservés. Le feu rouge ne doit pas être allumé en même temps que le feu vert. Le feu rouge et le feu jaune allumés en même temps ne doivent s’éteindre que lorsque le feu vert s’allume.[^209]
 
-<sup>6</sup> Les installations de signaux lumineux peuvent être munies de dispositifs complémentaires destinés à certains usagers de la route, par exemple de poussoirs à l’usage des piétons ou des cyclistes, de dispositifs acoustiques ou tactiles destinés aux aveugles. Les installations de signaux lumineux pour piétons nouvellement mises en place ou remplaçant des équipements doivent toujours être munies d’un dispositif tactile. Font exception les installations temporaires utilisées lors de chantiers.[^205]
+<sup>6</sup> Les installations de signaux lumineux peuvent être munies de dispositifs complémentaires destinés à certains usagers de la route, par exemple de poussoirs à l’usage des piétons ou des cyclistes, de dispositifs acoustiques ou tactiles destinés aux aveugles. Les installations de signaux lumineux pour piétons nouvellement mises en place ou remplaçant des équipements doivent toujours être munies d’un dispositif tactile. Font exception les installations temporaires utilisées lors de chantiers.[^210]
 
 # Chapitre 9 Marques
 
 ###### Art. 72 Principes
 
-<sup>1</sup> Les marques seront peintes, appliquées sur la chaussée ou encore encastrées; elles pourront également être réalisées par d’autres moyens (comme des pavés), pour autant qu’elles respectent les exigences du droit fédéral en matière de couleur, de dimensions et de sécurité des marques. Les marques ne feront pas saillie de façon gênante et seront aussi peu glissantes que possible. Au besoin, elles seront réfléchissantes. Les lignes marquées sur la chaussée pourront être munies de catadioptres.[^206]
+<sup>1</sup> Les marques seront peintes, appliquées sur la chaussée ou encore encastrées; elles pourront également être réalisées par d’autres moyens (comme des pavés), pour autant qu’elles respectent les exigences du droit fédéral en matière de couleur, de dimensions et de sécurité des marques. Les marques ne feront pas saillie de façon gênante et seront aussi peu glissantes que possible. Au besoin, elles seront réfléchissantes. Les lignes marquées sur la chaussée pourront être munies de catadioptres.[^211]
 
-<sup>1bis</sup> Les éléments de construction qui ressemblent à des marques, qui peuvent être confondus avec elles ou compromettre leurs effets ou qui peuvent donner l’impression d’avoir une signification du point de vue de la législation sur la circulation routière sont prohibés.[^207]
+<sup>1bis</sup> Les éléments de construction qui ressemblent à des marques, qui peuvent être confondus avec elles ou compromettre leurs effets ou qui peuvent donner l’impression d’avoir une signification du point de vue de la législation sur la circulation routière sont prohibés.[^212]
 
-<sup>2</sup> Lorsque des marques sur la chaussée doivent être provisoirement déplacées (p. ex. en cas de travaux de construction, de déviation), des disques bombés jaune-orange, munis de réflecteurs jaune-orange, des marques jaune-orange ou des éléments allongés de balisage jaune-orange seront utilisés pour indiquer que les marques blanches existantes ne sont plus valables. Pour mieux indiquer le tracé à suivre, il est possible de compléter les éléments allongés de balisage et les marques par des catadioptres.[^208]
+<sup>2</sup> Lorsque des marques sur la chaussée doivent être provisoirement déplacées (p. ex. en cas de travaux de construction, de déviation), des disques bombés jaune-orange, munis de réflecteurs jaune-orange, des marques jaune-orange ou des éléments allongés de balisage jaune-orange seront utilisés pour indiquer que les marques blanches existantes ne sont plus valables. Pour mieux indiquer le tracé à suivre, il est possible de compléter les éléments allongés de balisage et les marques par des catadioptres.[^213]
 
-<sup>3</sup> Des indications de direction ainsi que les inscriptions prévues par la présente ordonnance peuvent être portées sur la chaussée. Le DETEC peut en outre prévoir des marques particulières, notamment pour clarifier des signaux ou pour attirer l’attention sur des particularités locales.[^209]
+<sup>3</sup> Des indications de direction ainsi que les inscriptions prévues par la présente ordonnance peuvent être portées sur la chaussée. Le DETEC peut en outre prévoir des marques particulières, notamment pour clarifier des signaux ou pour attirer l’attention sur des particularités locales.[^214]
 
 <sup>4</sup> L’art. 90 s’applique en outre aux marques apposées sur les autoroutes et les semi-autoroutes.
 
 <sup>5</sup> Le DETEC édicte des instructions concernant les marques.
 
-###### Art. 72a[^210] Marques tactilo-visuelles
+###### Art. 72a[^215] Marques tactilo-visuelles
 
 <sup>1</sup> Les marques tactilo-visuelles peuvent être utilisées sur des aires de circulation affectées aux piétons (y compris les passages pour piétons) dans le but d’accroître la sécurité des personnes aveugles et malvoyantes et d’améliorer leur orientation.
 
@@ -1047,13 +1053,13 @@ La hauteur inférieure du bord des feux est de:
 
 <sup>1</sup> Les lignes de sécurité (continues, de couleur blanche; 6.01) marquent le milieu de la chaussée ou délimitent les voies de circulation. Les lignes de sécurité servent aussi à délimiter la chaussée ou les voies de circulation par rapport aux voies ferrées. Elles ne doivent pas être plus longues qu’il n’est nécessaire, compte tenu de la visibilité et de la vitesse habituelle des véhicules.
 
-<sup>2</sup> Les chaussées comprenant au moins trois voies de circulation et, si les besoins spécifiques en matière de sécurité l’exigent, les chaussées n’en comprenant que deux, peuvent être marquées d’une double ligne de sécurité (6.02) servant à séparer les deux sens de circulation.[^211]
+<sup>2</sup> Les chaussées comprenant au moins trois voies de circulation et, si les besoins spécifiques en matière de sécurité l’exigent, les chaussées n’en comprenant que deux, peuvent être marquées d’une double ligne de sécurité (6.02) servant à séparer les deux sens de circulation.[^216]
 
 <sup>3</sup> Les lignes de direction (discontinues, de couleur blanche; 6.03) marquent le milieu de la chaussée ou délimitent les voies de circulation.
 
 <sup>4</sup> Les lignes doubles (ligne de direction longeant une ligne de sécurité; 6.04) seront notamment marquées là où les conditions de visibilité n’exigent une restriction de la circulation que dans un sens.
 
-<sup>5</sup> Les lignes d’avertissement (blanches, discontinues; 6.05) servent à annoncer des lignes de sécurité et des lignes doubles.[^212] Leur marquage est obligatoire hors des localités et facultatif à l’intérieur de celles-ci.
+<sup>5</sup> Les lignes d’avertissement (blanches, discontinues; 6.05) servent à annoncer des lignes de sécurité et des lignes doubles.[^217] Leur marquage est obligatoire hors des localités et facultatif à l’intérieur de celles-ci.
 
 <sup>6</sup>
 
@@ -1063,9 +1069,9 @@ Les diverses lignes ont la signification suivante:
 - b. il est permis aux véhicules de franchir, avec la prudence qui s’impose, les lignes de direction et les lignes d’avertissement ou d’empiéter sur elles;
 - c. il est interdit aux véhicules se trouvant du côté de la ligne de sécurité de franchir les lignes doubles ou d’empiéter sur elles.
 
-<sup>7</sup> Lorsqu’une brève ligne (blanche) discontinue est marquée parallèlement à une ligne de sécurité, cette dernière peut être franchie à cet endroit par les véhicules se trouvant du côté de la ligne discontinue. Si la brève ligne discontinue est marquée en jaune, elle est destinée exclusivement aux bus publics en trafic de ligne ainsi qu’aux cyclistes et aux conducteurs de cyclomoteurs.[^213]
+<sup>7</sup> Lorsqu’une brève ligne (blanche) discontinue est marquée parallèlement à une ligne de sécurité, cette dernière peut être franchie à cet endroit par les véhicules se trouvant du côté de la ligne discontinue. Si la brève ligne discontinue est marquée en jaune, elle est destinée exclusivement aux bus publics en trafic de ligne ainsi qu’aux cyclistes et aux conducteurs de cyclomoteurs.[^218]
 
-###### Art. 74[^214] Voies de circulation
+###### Art. 74[^219] Voies de circulation
 
 <sup>1</sup> Les voies de circulation seront délimitées par des lignes de sécurité, des lignes de direction ou des lignes doubles (art. 73). Les art. 74*a* et 74*b* s’appliquent à la délimitation des bandes cyclables et des voies réservées aux bus.
 
@@ -1075,13 +1081,13 @@ Les diverses lignes ont la signification suivante:
 
 <sup>4</sup> Les flèches de direction blanches indiquent la direction que les conducteurs doivent prendre.
 
-###### Art. 74a[^215] Bandes et pistes cyclables, chemins pour piétons et allées d’équitation, symbole du vélo
+###### Art. 74a[^220] Bandes et pistes cyclables, chemins pour piétons et allées d’équitation, symbole du vélo
 
-<sup>1</sup> Les bandes cyclables et les voies de circulation sur des pistes cyclables seront délimitées par une ligne jaune discontinue ou continue (6.09). Les véhicules ne doivent pas empiéter sur la ligne continue ou la franchir. Sur l’aire d’une intersection, le marquage des bandes cyclables n’est autorisé que si la priorité est retirée aux véhicules qui débouchent sur l’intersection.[^216]
+<sup>1</sup> Les bandes cyclables et les voies de circulation sur des pistes cyclables seront délimitées par une ligne jaune discontinue ou continue (6.09). Les véhicules ne doivent pas empiéter sur la ligne continue ou la franchir. Sur l’aire d’une intersection, le marquage des bandes cyclables n’est autorisé que si la priorité est retirée aux véhicules qui débouchent sur l’intersection.[^221]
 
 <sup>2</sup> La mise en place de bandes cyclables des deux côtés de la chaussée n’est admise en dehors des localités que si les deux moitiés de la chaussée sont séparées par une marque.
 
-<sup>3</sup> ...[^217]
+<sup>3</sup> ...[^222]
 
 <sup>4</sup> Lorsqu’une piste cyclable coupe une route secondaire et que, exceptionnellement et par dérogation à l’art. 15, al. 3, OCR, les usagers de cette piste bénéficient de la priorité, la traversée de la route sera indiquée par des lignes jaunes discontinues; il y a lieu de retirer la priorité aux véhicules circulant sur la route secondaire, au moyen des signaux «Stop» (3.01) ou «Cédez le passage» (3.02).
 
@@ -1091,42 +1097,42 @@ Les diverses lignes ont la signification suivante:
 
 <sup>7</sup>
 
-Le symbole du cycle est également admis hors des bandes et des pistes cyclables dans les situations suivantes:[^218]
+Le symbole du cycle est également admis hors des bandes et des pistes cyclables dans les situations suivantes:[^223]
 
 - a. sur les voies réservées aux bus;
-- b.[^219] sur des cases de stationnement réservées aux cycles et aux cyclomoteurs;
+- b.[^224] sur des cases de stationnement réservées aux cycles et aux cyclomoteurs;
 - c. au bord de la chaussée devant les refuges pour piétons et les passages étroits similaires lorsqu’une bande cyclable doit être interrompue;
 - d. pour signaler la circulation de cycles en sens inverse sur les routes à sens unique en l’absence de bande cyclable;
 - e. sur les voies obliquant à droite où les cycles peuvent continuer tout droit contrairement aux véhicules en général. En pareil cas, le symbole est complété par des flèches de direction jaunes;
-- f.[^220] dans les «sas pour cyclistes» (6.26) près des installations de signaux lumineux;
-- g.[^221] sur la chaussée des zones 30, pour autant que la route fasse partie d’un réseau défini de voies cyclables et que la priorité lui ait été conférée.
+- f.[^225] dans les «sas pour cyclistes» (6.26) près des installations de signaux lumineux;
+- g.[^226] sur la chaussée des zones 30, pour autant que la route fasse partie d’un réseau défini de voies cyclables et que la priorité lui ait été conférée.
 
-<sup>8</sup> Sur les chemins destinés à deux catégories d’usagers (art. 33, al. 4, et 65, al. 8), il est possible de peindre en jaune les symboles des signaux concernés en vue de préciser la situation.[^222]
+<sup>8</sup> Sur les chemins destinés à deux catégories d’usagers (art. 33, al. 4, et 65, al. 8), il est possible de peindre en jaune les symboles des signaux concernés en vue de préciser la situation.[^227]
 
-###### Art. 74b[^223] Voies réservées aux bus
+###### Art. 74b[^228] Voies réservées aux bus
 
 Les voies réservées aux bus, qui sont délimitées par des lignes jaunes continues ou discontinues et qui portent l’inscription jaune «BUS» (6.08), ne peuvent être utilisées que par des bus publics en trafic de ligne et, le cas échéant, par des trams ou chemins de fer routiers; est réservée toute dérogation indiquée par une marque ou un signal. Les autres véhicules ne doivent pas emprunter les voies réservées aux bus; au besoin (p. ex. pour obliquer), ils peuvent toutefois les franchir lorsqu’elles sont délimitées par une ligne jaune discontinue.
 
 ###### Art. 75 Lignes d’arrêt et lignes d’attente
 
-<sup>1</sup> La ligne d’arrêt (blanche, continue et perpendiculaire à la chaussée; 6.10) indique l’endroit où les véhicules doivent s’arrêter près d’un signal «Stop» (3.01) et, le cas échéant, près des signaux lumineux, avant un passage à niveau et au bout des voies de circulation destinées aux véhicules qui obliquent (art. 74, al. 2), etc.[^224] La partie frontale du véhicule ne doit pas dépasser la ligne d’arrêt.
+<sup>1</sup> La ligne d’arrêt (blanche, continue et perpendiculaire à la chaussée; 6.10) indique l’endroit où les véhicules doivent s’arrêter près d’un signal «Stop» (3.01) et, le cas échéant, près des signaux lumineux, avant un passage à niveau et au bout des voies de circulation destinées aux véhicules qui obliquent (art. 74, al. 2), etc.[^229] La partie frontale du véhicule ne doit pas dépasser la ligne d’arrêt.
 
 <sup>2</sup> La ligne d’arrêt, de même que l’inscription du mot «Stop» sur la chaussée (6.11) compléteront le signal «Stop», sauf si la route n’a pas de revêtement résistant. Il y a lieu en outre de tracer une ligne longitudinale continue (6.12); celle-ci n’est pas nécessaire sur les routes à sens unique.
 
 <sup>3</sup> La ligne d’attente (série de triangles blancs en travers de la chaussée; 6.13) indique l’endroit où les véhicules doivent s’arrêter, le cas échéant, près d’un signal «Cédez le passage» (3.02), pour accorder la priorité (art. 36, al. 2). La partie frontale du véhicule ne doit pas dépasser la ligne d’attente.
 
-<sup>4</sup> La ligne d’attente complétera toujours le signal «Cédez le passage», sauf sur les routes dépourvues de revêtement résistant, sur les voies d’accès aux autoroutes et semi-autoroutes (art. 88, al. 1) ou sur des aménagements similaires. On tracera en outre une ligne longitudinale continue (6.12) aux endroits où la largeur de la route le permet. Sur les routes principales et sur les routes secondaires importantes, la ligne d’attente peut être annoncée par un triangle blanc peint sur la chaussée, la pointe dirigée vers le conducteur (6.14).[^225]
+<sup>4</sup> La ligne d’attente complétera toujours le signal «Cédez le passage», sauf sur les routes dépourvues de revêtement résistant, sur les voies d’accès aux autoroutes et semi-autoroutes (art. 88, al. 1) ou sur des aménagements similaires. On tracera en outre une ligne longitudinale continue (6.12) aux endroits où la largeur de la route le permet. Sur les routes principales et sur les routes secondaires importantes, la ligne d’attente peut être annoncée par un triangle blanc peint sur la chaussée, la pointe dirigée vers le conducteur (6.14).[^230]
 
 <sup>5</sup> Le marquage des lignes d’arrêt et des lignes d’attente sur les routes principales qui changent de direction dans une intersection est régi par l’art. 76, al. 2, let. b.
 
-<sup>6</sup> Les lignes d’arrêt et les lignes d’attente qui concernent exclusivement les conducteurs de cycles et de cyclomoteurs (p. ex. sur des bandes cyclables, des pistes cyclables) peuvent être jaunes.[^226]
+<sup>6</sup> Les lignes d’arrêt et les lignes d’attente qui concernent exclusivement les conducteurs de cycles et de cyclomoteurs (p. ex. sur des bandes cyclables, des pistes cyclables) peuvent être jaunes.[^231]
 
 <sup>7</sup>
 
 Avant les signaux lumineux, des lignes d’arrêt jaunes peuvent être marquées sur toute la largeur de la voie de circulation pour signaler des sas pour les cyclistes et les conducteurs de cyclomoteurs après les lignes d’arrêt blanches («sas pour cyclistes», 6.26). Dans ce secteur, les cyclistes et les conducteurs de cyclomoteurs sont autorisés à se placer les uns à côté des autres lorsque le feu est rouge. Les autres conducteurs doivent eux s’arrêter avant la première ligne d’arrêt (blanche). Les sas pour cyclistes ne sont admis que lorsqu’une bande cyclable débouche sur les secteurs concernés. La présence de la bande cyclable n’est pas exigée si les conditions suivantes sont réunies:
 
 - a. il n’y a aucune possibilité d’obliquer à droite ou les autres véhicules ne sont pas autorisés à tourner à droite à l’intersection, et
-- b. la voie de circulation présente une largeur suffisante.[^227]
+- b. la voie de circulation présente une largeur suffisante.[^232]
 
 ###### Art. 76 Lignes de bordure et lignes de guidage
 
@@ -1138,24 +1144,24 @@ Les lignes de guidage (discontinues, de couleur blanche; 6.16) servent au guidag
 
 - a. elles délimitent la chaussée en prolongement des lignes d’arrêt et des lignes d’attente (art. 75) dans les larges débouchés (6.16.1);
 - b. elles indiquent le tracé de la route principale qui change de direction dans une intersection (6.16.2). Les débouchés de routes seront marqués d’une ligne d’arrêt ou d’une ligne d’attente. Aux endroits où cela semble opportun, la partie correspondante de la ligne de guidage peut être remplacée par une ligne d’arrêt ou par une ligne d’attente (p. ex. 6.16.3);
-- c. elles constituent une délimitation entre la chaussée et les aires contiguës de circulation qui ne forment pas une intersection avec la chaussée (art. 1, al. 8 et art. 15, al. 3, OCR[^228]);
-- d.[^229] elles délimitent les aires situées au milieu de la chaussée et parallèlement à celle-ci, et qui ne constituent pas des voies de circulation.
+- c. elles constituent une délimitation entre la chaussée et les aires contiguës de circulation qui ne forment pas une intersection avec la chaussée (art. 1, al. 8 et art. 15, al. 3, OCR[^233]);
+- d.[^234] elles délimitent les aires situées au milieu de la chaussée et parallèlement à celle-ci, et qui ne constituent pas des voies de circulation.
 
 <sup>3</sup> Des lignes de guidage ne doivent pas être marquées aux intersections où s’applique la priorité de droite prévue par la loi (art. 36, al. 2, LCR).
 
 ###### Art. 77 Passages pour piétons
 
-<sup>1</sup> Les passages pour piétons sont marqués par une série de bandes jaunes, le cas échéant de bandes blanches lorsqu’il s’agit de pavages, parallèles au bord de la chaussée (6.17).[^230]
+<sup>1</sup> Les passages pour piétons sont marqués par une série de bandes jaunes, le cas échéant de bandes blanches lorsqu’il s’agit de pavages, parallèles au bord de la chaussée (6.17).[^235]
 
-<sup>2</sup> Avant les passages pour piétons, une ligne interdisant l’arrêt (jaune, continue; 6.18), d’une longueur d’au moins 10 m, sera marquée parallèlement au bord droit de la chaussée, à une distance de 50 à 100 cm; elle interdit l’arrêt volontaire sur la chaussée et sur le trottoir adjacent. Sur les routes à sens unique, la ligne interdisant l’arrêt sera tracée sur les bords droit et gauche de la chaussée. Elle ne sera pas tracée sur la superficie des intersections, près des bandes cyclables, ainsi que sur les créneaux de parcage et d’arrêt précédant un passage pour piétons.[^231]
+<sup>2</sup> Avant les passages pour piétons, une ligne interdisant l’arrêt (jaune, continue; 6.18), d’une longueur d’au moins 10 m, sera marquée parallèlement au bord droit de la chaussée, à une distance de 50 à 100 cm; elle interdit l’arrêt volontaire sur la chaussée et sur le trottoir adjacent. Sur les routes à sens unique, la ligne interdisant l’arrêt sera tracée sur les bords droit et gauche de la chaussée. Elle ne sera pas tracée sur la superficie des intersections, près des bandes cyclables, ainsi que sur les créneaux de parcage et d’arrêt précédant un passage pour piétons.[^236]
 
-<sup>3</sup> Les bandes longitudinales pour piétons (art. 41, al. 3, OCR[^232]) seront délimitées sur la chaussée par des lignes jaunes continues; la surface de ces bandes sera striée de lignes obliques (6.19).
+<sup>3</sup> Les bandes longitudinales pour piétons (art. 41, al. 3, OCR[^237]) seront délimitées sur la chaussée par des lignes jaunes continues; la surface de ces bandes sera striée de lignes obliques (6.19).
 
 ###### Art. 78 Surfaces interdites au trafic
 
 Les surfaces interdites au trafic (blanches, hachurées et encadrées; 6.20) servent au guidage optique du trafic en le canalisant; elles ne doivent pas être franchies par les véhicules.
 
-###### Art. 79[^233] Marques régissant les parkings
+###### Art. 79[^238] Marques régissant les parkings
 
 <sup>1</sup> Les cases de stationnement sont indiquées exclusivement par une marque ou marquées en complément de la signalisation.
 
@@ -1170,13 +1176,14 @@ Il est possible de réserver des cases de stationnement aux catégories de véhi
 - a. le symbole «Cycle» (5.31), pour les cycles et les cyclomoteurs;
 - b. le symbole «Motocycle» (5.29), pour les motocycles;
 - c. le symbole «Handicapés» (5.14), pour les personnes qui disposent d’une «carte de stationnement pour personnes handicapées»;
-- d. le symbole «Station de recharge» (5.42), pour les véhicules électriques en cours de recharge.
+- d. le symbole «Station de recharge» (5.42), pour les véhicules électriques en cours de recharge;
+- e.[^239] le symbole «Covoiturage» (5.43), pour les véhicules transportant, à l’arrivée, un nombre de personnes au moins équivalent à celui inscrit sur le symbole.
 
 <sup>5</sup> Les cases de stationnement réservées à certains groupes d’utilisateurs sont marquées en jaune. Celles pour les cycles et les cyclomoteurs peuvent aussi être marquées en jaune.
 
 <sup>6</sup> Là où sont marquées des cases de stationnement, les véhicules doivent stationner uniquement dans les limites de ces cases. Les cases de stationnement ne doivent être utilisées que par les véhicules des catégories pour lesquelles elles ont été dimensionnées. Les cases de stationnement réservées à une catégorie de véhicules ou à un groupe d’utilisateurs ne peuvent être utilisées que par celle-ci ou celui-ci.
 
-###### Art. 79a[^234] Marquage des interdictions de parquer et de s’arrêter
+###### Art. 79a[^240] Marquage des interdictions de parquer et de s’arrêter
 
 <sup>1</sup> Les lignes qui longent le bord de la chaussée (jaunes, interrompues par des x; 6.22) et les cases interdites au parcage (jaunes avec deux diagonales qui se croisent; 6.23) interdisent de parquer à l’endroit marqué. Si la case interdite au parcage porte une inscription telle que «Taxi» ou le numéro d’une plaque de contrôle, ou les symboles «Handicapés» (5.14) ou «Station de recharge» (5.42), l’arrêt servant à laisser monter ou descendre des passagers ainsi qu’à charger ou décharger des marchandises n’est autorisé que si les ayants droit n’en sont pas gênés.
 
@@ -1186,7 +1193,7 @@ Il est possible de réserver des cases de stationnement aux catégories de véhi
 
 # Chapitre 10 Chantiers, dispositifs de balisage, barrages
 
-###### Art. 80[^235] Signalisation des chantiers
+###### Art. 80[^241] Signalisation des chantiers
 
 <sup>1</sup> Les chantiers situés sur la chaussée ou à ses abords immédiats seront annoncés par le signal «Travaux» (1.14) qui sera répété près du chantier même.
 
@@ -1200,11 +1207,11 @@ Il est possible de réserver des cases de stationnement aux catégories de véhi
 
 ###### Art. 81 Mesures à prendre par les entrepreneurs
 
-<sup>1</sup> L’autorité ou l’OFROU donnera des directives aux entrepreneurs pour la signalisation des chantiers et en surveillera l’exécution.[^236]
+<sup>1</sup> L’autorité ou l’OFROU donnera des directives aux entrepreneurs pour la signalisation des chantiers et en surveillera l’exécution.[^242]
 
-<sup>2</sup> Près des chantiers, les entrepreneurs ne peuvent signaliser des réglementations du trafic (p. ex. des interdictions de circuler, des limitations de vitesse, des déviations) que si l’autorité ou l’OFROU a donné son accord et si une décision formelle a été prise (art. 107, al. 1).[^237]
+<sup>2</sup> Près des chantiers, les entrepreneurs ne peuvent signaliser des réglementations du trafic (p. ex. des interdictions de circuler, des limitations de vitesse, des déviations) que si l’autorité ou l’OFROU a donné son accord et si une décision formelle a été prise (art. 107, al. 1).[^243]
 
-<sup>3</sup> Les déviations seront annoncées conformément à l’art. 55.[^238]
+<sup>3</sup> Les déviations seront annoncées conformément à l’art. 55.[^244]
 
 <sup>4</sup> Près des chantiers sur lesquels les travaux sont interrompus pour une assez longue période, les signaux seront recouverts ou enlevés s’ils ne sont pas nécessaires pendant cette interruption des travaux.
 
@@ -1214,28 +1221,28 @@ Il est possible de réserver des cases de stationnement aux catégories de véhi
 
 <sup>2</sup>
 
-Les dispositifs de balisage se présentent comme suit:[^239]
+Les dispositifs de balisage se présentent comme suit:[^245]
 
 - a. les surfaces frontales des obstacles (p. ex. les angles en saillie des maisons, les pieds-droits de tunnels) seront marquées de bandes noires et blanches dirigées obliquement vers la chaussée;
-- b.[^240] les surfaces frontales des obstacles (p. ex. les murs latéraux, les bordures de trottoirs, les parois de tunnels) seront marquées de bandes verticales noires et blanches ou d’une bande horizontale à champs alternés; les pointes des flèches de guidage seront blanches sur fond noir;
+- b.[^246] les surfaces frontales des obstacles (p. ex. les murs latéraux, les bordures de trottoirs, les parois de tunnels) seront marquées de bandes verticales noires et blanches ou d’une bande horizontale à champs alternés; les pointes des flèches de guidage seront blanches sur fond noir;
 - c. les poteaux, les mâts, les arbres, etc. seront munis de bandes horizontales noires et blanches.
 - d. les obstacles se trouvant au-dessus de la chaussée seront marqués par des bandes verticales noires et blanches.
 
-<sup>3</sup> Lorsque les bords de la chaussée sont signalés sur toute leur longueur par des catadioptres, la balise de droite portera un catadioptre blanc de forme rectangulaire, monté verticalement (6.30), la balise de gauche deux catadioptres ronds, de couleur blanche placés l’un au-dessus de l’autre (6.31). Sur les routes dont les deux sens de circulation sont séparés et sur les routes sans circulation en sens inverse, une éventuelle balise de gauche aura un catadioptre blanc vertical.[^241]
+<sup>3</sup> Lorsque les bords de la chaussée sont signalés sur toute leur longueur par des catadioptres, la balise de droite portera un catadioptre blanc de forme rectangulaire, monté verticalement (6.30), la balise de gauche deux catadioptres ronds, de couleur blanche placés l’un au-dessus de l’autre (6.31). Sur les routes dont les deux sens de circulation sont séparés et sur les routes sans circulation en sens inverse, une éventuelle balise de gauche aura un catadioptre blanc vertical.[^247]
 
-<sup>4</sup> Les bornes des îlots seront munies de bandes horizontales ou verticales blanches et noires ou jaunes et noires.[^242]
+<sup>4</sup> Les bornes des îlots seront munies de bandes horizontales ou verticales blanches et noires ou jaunes et noires.[^248]
 
-<sup>5</sup> Des séparateurs de trafic peuvent être utilisés pour diviser la chaussée sur les autoroutes ou les semi-autoroutes.[^243]
+<sup>5</sup> Des séparateurs de trafic peuvent être utilisés pour diviser la chaussée sur les autoroutes ou les semi-autoroutes.[^249]
 
-<sup>5bis</sup> Des flèches de rabattement jaunes en version lumineuse peuvent être utilisées sur des véhicules en mouvement ou à l’arrêt sur la chaussée.[^244]
+<sup>5bis</sup> Des flèches de rabattement jaunes en version lumineuse peuvent être utilisées sur des véhicules en mouvement ou à l’arrêt sur la chaussée.[^250]
 
-<sup>6</sup> Le DETEC édicte des instructions sur le genre, l’exécution et la disposition de dispositifs de balisage.[^245]
+<sup>6</sup> Le DETEC édicte des instructions sur le genre, l’exécution et la disposition de dispositifs de balisage.[^251]
 
 ###### Art. 83 Barrières
 
 <sup>1</sup> Des barrières peuvent être installées là où la circulation doit être temporairement interdite (p. ex. aux passages à niveau, aux postes de douane, près des aérodromes). L’aspect de ces barrières est régi par les dispositions relatives aux barrières de chemins de fer (art. 93, al. 1).
 
-<sup>2</sup> Lorsqu’ils doivent ouvrir eux-mêmes une barrière, les usagers de la route sont tenus de la refermer si elle n’est pas à commande automatique.[^246]
+<sup>2</sup> Lorsqu’ils doivent ouvrir eux-mêmes une barrière, les usagers de la route sont tenus de la refermer si elle n’est pas à commande automatique.[^252]
 
 <sup>3</sup> Des chaînes, des cordes ou d’autres dispositifs semblables peuvent être utilisés aux endroits où le barrage est de courte durée et la circulation peu importante; ils seront rayés rouge et blanc ou signalés par des fanions rouges et blancs.
 
@@ -1249,7 +1256,7 @@ Les dispositifs de balisage se présentent comme suit:[^239]
 
 <sup>3</sup> Lorsqu’un court tronçon d’une route principale est construit comme une semi-autoroute, ce tronçon sera signalé, en règle générale, à la manière d’une route principale (art. 37).
 
-<sup>4</sup> Un court tronçon construit comme une semi-autoroute entre un tronçon d’autoroute et un tronçon de route principale est signalé, en règle générale, à la manière d’une semi-autoroute (art. 45, al. 1). La réunion d’une autoroute ou d’une semi-autoroute avec un court tronçon d’une autre autoroute ou semi-autoroute sera signalée comme une jonction (art. 86), et non pas comme une ramification[^247] (art. 87).
+<sup>4</sup> Un court tronçon construit comme une semi-autoroute entre un tronçon d’autoroute et un tronçon de route principale est signalé, en règle générale, à la manière d’une semi-autoroute (art. 45, al. 1). La réunion d’une autoroute ou d’une semi-autoroute avec un court tronçon d’une autre autoroute ou semi-autoroute sera signalée comme une jonction (art. 86), et non pas comme une ramification[^253] (art. 87).
 
 ###### Art. 85 Emplacement des signaux «Autoroute» et «Semi-autoroute»
 
@@ -1272,7 +1279,7 @@ Il faut placer aux abords des jonctions:
 
 <sup>3</sup> Le «Panneau annonçant la prochaine jonction» porte la dénomination de celle-ci.
 
-<sup>4</sup> L’«Indicateur de direction avancé, destiné aux jonctions» porte sur la partie supérieure du panneau le nom de la jonction succédant à la prochaine sortie et, sur la partie inférieure, les noms qui figurent sur l’«Indicateur de direction destiné aux jonctions». Dans les localités frontière, on indiquera un centre de destination à la place du nom de la jonction succédant à la prochaine sortie et située en territoire étranger. S’il y a une ramification (art. 87, al. 1) après la jonction, il y a lieu d’indiquer, dans la partie supérieure du panneau, uniquement le nom de la ramification.[^248]
+<sup>4</sup> L’«Indicateur de direction avancé, destiné aux jonctions» porte sur la partie supérieure du panneau le nom de la jonction succédant à la prochaine sortie et, sur la partie inférieure, les noms qui figurent sur l’«Indicateur de direction destiné aux jonctions». Dans les localités frontière, on indiquera un centre de destination à la place du nom de la jonction succédant à la prochaine sortie et située en territoire étranger. S’il y a une ramification (art. 87, al. 1) après la jonction, il y a lieu d’indiquer, dans la partie supérieure du panneau, uniquement le nom de la ramification.[^254]
 
 <sup>5</sup> L’«Indicateur de direction destiné aux jonctions» porte le nom de la jonction et, au maximum, celui de deux localités importantes accessibles par cette jonction. En règle générale, une localité est mentionnée uniquement à la jonction qui est la plus rapprochée.
 
@@ -1287,14 +1294,14 @@ Il faut placer aux abords des jonctions:
 - a. un «Panneau de ramification» (4.66), 1500 m avant l’endroit où le nombre des voies augmente;
 - b. un panneau «Premier indicateur de direction avancé, destiné aux ramifications» (4.67), 1000 m avant l’endroit où le nombre des voies augmente;
 - c. un panneau «Deuxième indicateur de direction avancé, destiné aux ramifications» (4.68), 500 m avant l’endroit où le nombre des voies augmente;
-- d.[^249] un panneau «Panneau de présélection au-dessus d’une voie de circulation sur autoroute ou semi-autoroute» (4.69) à l’endroit où le nombre des voies augmente; si la distance jusqu’au sommet de l’angle formé par la ramification est supérieure à 200 m, le panneau sera répété au sommet de cet angle, si la distance est inférieure à 200 m, il sera remplacé, au sommet de cet angle, par un «Panneau de bifurcation» (4.64); sur les tronçons munis d’un système de signaux lumineux destiné à fermer temporairement des voies de circulation (2.65), on renoncera, sur le signal 4.69, à la flèche dirigée vers le bas;
+- d.[^255] un panneau «Panneau de présélection au-dessus d’une voie de circulation sur autoroute ou semi-autoroute» (4.69) à l’endroit où le nombre des voies augmente; si la distance jusqu’au sommet de l’angle formé par la ramification est supérieure à 200 m, le panneau sera répété au sommet de cet angle, si la distance est inférieure à 200 m, il sera remplacé, au sommet de cet angle, par un «Panneau de bifurcation» (4.64); sur les tronçons munis d’un système de signaux lumineux destiné à fermer temporairement des voies de circulation (2.65), on renoncera, sur le signal 4.69, à la flèche dirigée vers le bas;
 - e. un «Panneau des distances en kilomètres» (4.65), 500 m après la ramification, sur chacune des deux branches.
 
-<sup>2</sup> Le nom de la ramification est mentionné sur une plaque complémentaire sous le «Panneau de ramification».[^250]
+<sup>2</sup> Le nom de la ramification est mentionné sur une plaque complémentaire sous le «Panneau de ramification».[^256]
 
 <sup>3</sup> Le panneau «Premier indicateur de direction avancé, destiné aux ramifications» désigne les prochains centres de destination de première importance (art. 49, al. 4) qui peuvent être atteints par chacune des deux branches. Au besoin, il sera remplacé par le «Panneau de présélection au-dessus d’une voie de circulation sur autoroute ou semi-autoroute».
 
-<sup>4</sup> Le panneau «Deuxième indicateur de direction avancé, destiné aux ramifications» désigne les prochains centres de destination de première importance et, le cas échéant, d’autres centres de destination qui se trouvent sur les deux branches. Ce panneau peut être remplacé, au besoin, par le «Panneau de présélection au-dessus d’une voie de circulation sur autoroute ou semi-autoroute».[^251]
+<sup>4</sup> Le panneau «Deuxième indicateur de direction avancé, destiné aux ramifications» désigne les prochains centres de destination de première importance et, le cas échéant, d’autres centres de destination qui se trouvent sur les deux branches. Ce panneau peut être remplacé, au besoin, par le «Panneau de présélection au-dessus d’une voie de circulation sur autoroute ou semi-autoroute».[^257]
 
 <sup>5</sup> Si le nombre des voies n’augmente pas avant une ramification, la distance à laquelle doivent être placés les panneaux sera mesurée à partir d’un endroit situé 200 m avant le point de rencontre formé par le prolongement des lignes de bordures délimitant le triangle de ramification («nez géométrique»).
 
@@ -1302,7 +1309,7 @@ Il faut placer aux abords des jonctions:
 
 <sup>1</sup> Le signal «Cédez le passage» (3.02) sera placé sur la voie d’accès, immédiatement au point d’entrée sur l’autoroute ou la semi-autoroute. Il ne faut pas tracer une ligne d’attente (6.13).
 
-<sup>2</sup> ...[^252]
+<sup>2</sup> ...[^258]
 
 ###### Art. 89 Indications diverses
 
@@ -1327,35 +1334,35 @@ Le signal «Disposition des voies de circulation» (4.77), assorti des flèches 
 
 - a. aux endroits où la gamme de fréquence change;
 - b. après des voies d’accès importantes et avant des tunnels relativement longs;
-- c. à proximité de la frontière nationale.[^253]
+- c. à proximité de la frontière nationale.[^259]
 
 <sup>4</sup> Pour annoncer le prochain téléphone de secours, la «Plaque indiquant un téléphone de secours» (4.70) sera placée à des intervalles de 50 m sur les dispositifs de balisage ou au-dessus.
 
 <sup>5</sup> Pour annoncer des centres de police, le «Panneau indiquant un centre de police» (4.71) sera placé entre 700 et 800 m avant la voie d’accès ou avant la sortie correspondante avec mention de la distance. Le terme «Police» peut être répété sur les panneaux indiquant la direction, au-dessous des autres inscriptions, en caractères noirs sur champ blanc.
 
-<sup>6</sup> Des plaques indiquant le nombre de kilomètres (4.72) et d’hectomètres (4.73) peuvent être placées sur les autoroutes et les semi-autoroutes.[^254]
+<sup>6</sup> Des plaques indiquant le nombre de kilomètres (4.72) et d’hectomètres (4.73) peuvent être placées sur les autoroutes et les semi-autoroutes.[^260]
 
-<sup>7</sup> Pour annoncer le poste d’essence suivant, la plaque complémentaire «Poste d’essence suivant» (5.17) peut être placée sous les panneaux d’indication visés au al. 1, let. a et b.[^255]
+<sup>7</sup> Pour annoncer le poste d’essence suivant, la plaque complémentaire «Poste d’essence suivant» (5.17) peut être placée sous les panneaux d’indication visés au al. 1, let. a et b.[^261]
 
-<sup>8</sup> L’OFROU fixe dans des instructions les indications (p. ex. hôpital, centre ville, quai de chargement des voitures sur le rail ou le bac) pouvant être apposées, à quelles conditions et sous quelle forme.[^256]
+<sup>8</sup> L’OFROU fixe dans des instructions les indications (p. ex. hôpital, centre ville, quai de chargement des voitures sur le rail ou le bac) pouvant être apposées, à quelles conditions et sous quelle forme.[^262]
 
-<sup>9</sup> Sur les autoroutes et semi-autoroutes, il est permis de placer des panneaux qui fournissent des informations sur la circulation, la régulation du trafic sur un large périmètre et l’état des routes, pour autant que cela s’impose pour des raisons de sécurité routière ou de protection de l’environnement.[^257]
+<sup>9</sup> Sur les autoroutes et semi-autoroutes, il est permis de placer des panneaux qui fournissent des informations sur la circulation, la régulation du trafic sur un large périmètre et l’état des routes, pour autant que cela s’impose pour des raisons de sécurité routière ou de protection de l’environnement.[^263]
 
 ###### Art. 90 Marquages
 
 <sup>1</sup> Les voies de circulation des autoroutes et semi-autoroutes seront marquées sans exception (art. 74, al. 1). Elles seront séparées de la bande d’arrêt d’urgence ou du bord de la chaussée par une ligne de bordure (art. 76 al. 1).
 
-<sup>2</sup> Aux abords des jonctions et en prolongement des voies d’accès et de sortie d’installations annexes, il y a lieu de marquer des voies d’accélération ou de décélération en les séparant notamment des voies de circulation par une ligne double.[^258]
+<sup>2</sup> Aux abords des jonctions et en prolongement des voies d’accès et de sortie d’installations annexes, il y a lieu de marquer des voies d’accélération ou de décélération en les séparant notamment des voies de circulation par une ligne double.[^264]
 
 <sup>3</sup> Sur les voies d’accès, la bande d’arrêt d’urgence peut être marquée de traits obliques.
 
-<sup>4</sup> Sur les voies d’accès et de sortie d’autoroutes, de semi-autoroutes et d’installations annexes, la direction à prendre sera précisée par des flèches blanches tracées sur la chaussée.[^259]
+<sup>4</sup> Sur les voies d’accès et de sortie d’autoroutes, de semi-autoroutes et d’installations annexes, la direction à prendre sera précisée par des flèches blanches tracées sur la chaussée.[^265]
 
-###### Art. 91[^260]
+###### Art. 91[^266]
 
 # Chapitre 12 Passages à niveau
 
-###### Art. 92[^261] Signaux avancés
+###### Art. 92[^267] Signaux avancés
 
 <sup>1</sup>
 
@@ -1364,19 +1371,19 @@ Pour annoncer les passages à niveau (art. 93), on utilise les signaux avancés 
 - a. le signal «Barrières» (1.15) avant les passages à niveau munis de barrières, de demi-barrières ou de barrières à ouverture sur demande;
 - b. le signal «Passage à niveau sans barrières» (1.16) devant les passages à niveau munis de signaux à feux clignotants ou de croix de Saint-André;
 - b<sup>bis</sup>. le signal «Tramway ou chemin de fer routier» (1.18) assorti d’une plaque de distance devant les passages à niveau qui, selon le droit ferroviaire, sont indiqués par le signal «Tramway ou chemin de fer routier»;
-- c.[^262] ...
+- c.[^268] ...
 
 <sup>2</sup> Lorsque les passages à niveau sont munis de signaux à feux clignotants, il faut ajouter aux signaux «Barrières» et «Passage à niveau sans barrières» la plaque complémentaire «Feux clignotants» (5.12).
 
 <sup>3</sup> Lorsque les signaux placés au passage à niveau peuvent être reconnus assez tôt, les signaux avancés ne sont pas nécessaires à l’intérieur des localités, sur les chemins ruraux et les chemins réservés aux piétons ainsi que sur les voies d’accès appartenant à des particuliers.
 
-###### Art. 93[^263] Signaux aux passages à niveau
+###### Art. 93[^269] Signaux aux passages à niveau
 
-<sup>1</sup> Pour signaler les passages à niveau, il faut utiliser des barrières, des demi-barrières, des barrières à ouverture sur demande, des signaux à feux clignotants (3.20; 3.21), des croix de Saint-André (3.22; 3.24), des signaux acoustiques, des signaux «Tramway ou chemin de fer routier» (1.18) et des signaux lumineux (art. 68 à 71). L’aspect et la mise en place des signaux aux passages à niveau sont régis par la législation sur les chemins de fer, sauf en ce qui concerne les signaux lumineux et le signal «Tramway ou chemin de fer routier».[^264]
+<sup>1</sup> Pour signaler les passages à niveau, il faut utiliser des barrières, des demi-barrières, des barrières à ouverture sur demande, des signaux à feux clignotants (3.20; 3.21), des croix de Saint-André (3.22; 3.24), des signaux acoustiques, des signaux «Tramway ou chemin de fer routier» (1.18) et des signaux lumineux (art. 68 à 71). L’aspect et la mise en place des signaux aux passages à niveau sont régis par la législation sur les chemins de fer, sauf en ce qui concerne les signaux lumineux et le signal «Tramway ou chemin de fer routier».[^270]
 
 <sup>2</sup> Les barrières, demi-barrières ou barrières à ouverture sur demande qui sont fermées ou qui se ferment, les feux clignotants rouges, les feux rouges, ainsi que les signaux acoustiques signifient «arrêt».
 
-<sup>3</sup> ...[^265]
+<sup>3</sup> ...[^271]
 
 <sup>4</sup>
 
@@ -1384,23 +1391,23 @@ L’usager de la route doit s’assurer par lui-même qu’aucun véhicule ferro
 
 - a. en présence du signal «Tramway ou chemin de fer routier» (1.18);
 - b. si la croix de Saint-André n’est pas assortie d’un signal à feux clignotants ou de signaux lumineux;
-- c. lorsque le feu jaune d’une installation de signaux lumineux clignote.[^266]
+- c. lorsque le feu jaune d’une installation de signaux lumineux clignote.[^272]
 
 <sup>5</sup> Lorsqu’un passage à niveau se trouve dans une intersection où la circulation est réglée par des signaux lumineux (art. 68 à 71), il peut être inclus dans l’installation à signaux lumineux.
 
-<sup>6</sup> ...[^267]
+<sup>6</sup> ...[^273]
 
-###### Art. 94[^268]
+###### Art. 94[^274]
 
 # Chapitre 13 Réclames routières
 
-###### Art. 95[^269] Définitions
+###### Art. 95[^275] Définitions
 
 <sup>1</sup> Sont considérées comme réclames routières toutes les formes de publicité et autres annonces faites par l’écriture, l’image, la lumière, le son, etc., qui sont situées dans le champ de perception des conducteurs lorsqu’ils vouent leur attention à la circulation.
 
 <sup>2</sup> Les enseignes d’entreprises sont des réclames routières contenant le nom de l’entreprise, une ou plusieurs indications de la branche d’activité (p. ex. «Matériaux de construction», «Horticulture») et, le cas échéant, un emblème d’entreprise, qui sont placées directement sur le bâtiment de l’entreprise ou à ses abords immédiats.
 
-###### Art. 96[^270] Principes
+###### Art. 96[^276] Principes
 
 <sup>1</sup>
 
@@ -1417,10 +1424,10 @@ Sont toujours interdites les réclames routières:
 
 - a. si elles sont placées dans le gabarit d’espace libre de la chaussée;
 - b. sur la chaussée, sauf dans les zones piétonnes;
-- c.[^271] dans des tunnels ainsi que dans des passages souterrains dépourvus de trottoirs;
+- c.[^277] dans des tunnels ainsi que dans des passages souterrains dépourvus de trottoirs;
 - d. si elles contiennent des signaux ou des éléments indiquant une direction à suivre.
 
-###### Art. 97[^272] Réclames routières aux abords des signaux
+###### Art. 97[^278] Réclames routières aux abords des signaux
 
 <sup>1</sup> Les réclames routières sont interdites sur les signaux ou à leurs abords immédiats.
 
@@ -1432,7 +1439,7 @@ Sont toutefois autorisées:
 - b. les réclames routières au-dessous du panneau d’indication «Téléphone» (4.81), sur les routes de cols, si leur surface ne mesure pas plus d’un tiers de celle du signal;
 - c. les annonces axées sur l’éducation ou la prévention routières.
 
-###### Art. 98[^273] Réclames routières sur les autoroutes et les semi-autoroutes
+###### Art. 98[^279] Réclames routières sur les autoroutes et les semi-autoroutes
 
 <sup>1</sup> Les réclames routières sont interdites aux abords des autoroutes et des semi-autoroutes.
 
@@ -1449,15 +1456,15 @@ Sont autorisées sur les installations annexes et les aires de repos:
 
 - a. par station-service, une enseigne lumineuse d’entreprise sur le bâtiment et une sur le terre-plein entre la route nationale et l’installation annexe;
 - b. par restaurant et par motel, une enseigne lumineuse d’entreprise sur le bâtiment, une sur son côté long et une son côté court;
-- c. les réclames routières, pour autant qu’elles ne puissent pas être perçues par les conducteurs sur les voies de transit.[^274]
+- c. les réclames routières, pour autant qu’elles ne puissent pas être perçues par les conducteurs sur les voies de transit.[^280]
 
-###### Art. 99[^275] Autorisation requise
+###### Art. 99[^281] Autorisation requise
 
-<sup>1</sup> La mise en place ou la modification de réclames routières requiert l’autorisation de l’autorité compétente en vertu du droit cantonal. L’autorisation des réclames routières sur le domaine des routes nationales de première et de deuxième classes est du ressort de l’OFROU, lorsqu’il s’agit de réclames sur le bien-fonds de la Confédération.[^276]
+<sup>1</sup> La mise en place ou la modification de réclames routières requiert l’autorisation de l’autorité compétente en vertu du droit cantonal. L’autorisation des réclames routières sur le domaine des routes nationales de première et de deuxième classes est du ressort de l’OFROU, lorsqu’il s’agit de réclames sur le bien-fonds de la Confédération.[^282]
 
 <sup>2</sup> Les cantons peuvent établir des dérogations à l’obligation de requérir une autorisation lorsqu’il s’agit de réclames routières qui seront placées dans des localités.
 
-###### Art. 100[^277] Droit complémentaire
+###### Art. 100[^283] Droit complémentaire
 
 Sont réservées les prescriptions complémentaires sur les réclames routières, notamment les prescriptions relatives à la protection des sites et du paysage.
 
@@ -1465,82 +1472,82 @@ Sont réservées les prescriptions complémentaires sur les réclames routières
 
 ###### Art. 101 Principes
 
-<sup>1</sup> Les signaux et les marques non prévus par la présente ordonnance ne sont pas admis; sont réservés les art 54, al. 9, et 115.[^278]
+<sup>1</sup> Les signaux et les marques non prévus par la présente ordonnance ne sont pas admis; sont réservés les art 54, al. 9, et 115.[^284]
 
-<sup>2</sup> Les signaux et les marques ne peuvent être mis en place ou enlevés que si l’autorité ou l’OFROU l’ordonne; il y a lieu de se conformer à la procédure fixée à l’art. 107.[^279]
+<sup>2</sup> Les signaux et les marques ne peuvent être mis en place ou enlevés que si l’autorité ou l’OFROU l’ordonne; il y a lieu de se conformer à la procédure fixée à l’art. 107.[^285]
 
 <sup>3</sup> Les signaux et les marques ne doivent pas être ordonnés et placés sans nécessité ni faire défaut là où ils sont indispensables. Ils seront disposés d’une manière uniforme, particulièrement sur une même artère.
 
-<sup>3bis</sup> ...[^280]
+<sup>3bis</sup> ...[^286]
 
 <sup>4</sup> Les signaux valent pour toute la chaussée, s’il ne ressort pas clairement qu’ils sont destinés uniquement à certaines voies ou à des aires de circulation spéciales, du fait qu’ils sont placés au-dessus de la chaussée ou en raison de certaines dispositions (p. ex. art. 59).
 
 <sup>5</sup> Les signaux ne doivent pas se suivre à peu de distance les uns des autres.
 
-<sup>6</sup> Deux signaux peuvent être installés sur le même support; exceptionnellement et dans des cas impérieux ce nombre peut être porté à trois; ce principe ne s’applique pas aux indicateurs de direction. En règle générale, il y a lieu de placer de haut en bas: les signaux de danger, les signaux de prescription ou de priorité, les signaux d’indication.[^281]
+<sup>6</sup> Deux signaux peuvent être installés sur le même support; exceptionnellement et dans des cas impérieux ce nombre peut être porté à trois; ce principe ne s’applique pas aux indicateurs de direction. En règle générale, il y a lieu de placer de haut en bas: les signaux de danger, les signaux de prescription ou de priorité, les signaux d’indication.[^287]
 
 <sup>7</sup>
 
 Les signaux peuvent figurer sur un panneau rectangulaire blanc:
 
-- a. lorsqu’ils sont placés au-dessus de la chaussée ou au-dessus de certaines votes;
+- a. lorsqu’ils sont placés au-dessus de la chaussée ou au-dessus de certaines voies;
 - b. à l’intérieur des localités lorsque des informations complémentaires sont nécessaires;
 - c. à l’extérieur des localités sur des routes secondaires peu importantes (art. 22, al. 4) lorsque des informations complémentaires sont nécessaires;
-- d.[^282] sur les systèmes à signaux variables.
+- d.[^288] sur les systèmes à signaux variables.
 
 Les informations complémentaires (p. ex. une inscription, une flèche, un symbole) sont de couleur noire et figurent sur le panneau rectangulaire blanc en dessous du signal représenté.
 
-<sup>7bis</sup> Les signaux en version lumineuse peuvent figurer sur des panneaux rectangulaires noirs.[^283]
+<sup>7bis</sup> Les signaux en version lumineuse peuvent figurer sur des panneaux rectangulaires noirs.[^289]
 
-<sup>8</sup> Les signaux jaunes et noirs, à l’exception des signaux «Route principale»(3.03) et «Fin de la route principale» (3.04), sont destinés uniquement aux conducteurs de véhicules militaires.[^284] Les signaux ont un fond jaune; la bordure, l’inscription et le symbole sont noirs. Les dispositions relatives à la protection des signaux (art. 98 LCR) sont applicables.
+<sup>8</sup> Les signaux jaunes et noirs, à l’exception des signaux «Route principale»(3.03) et «Fin de la route principale» (3.04), sont destinés uniquement aux conducteurs de véhicules militaires.[^290] Les signaux ont un fond jaune; la bordure, l’inscription et le symbole sont noirs. Les dispositions relatives à la protection des signaux (art. 98 LCR) sont applicables.
 
-<sup>9</sup> Les indicateurs de direction blancs et orange montrent la direction à suivre pour atteindre des centres de formation, des postes sanitaires de secours ainsi que des abris publics relativement grands de la protection civile, difficiles à repérer sans indicateur de direction. Les indicateurs de direction ont un fond blanc; la bordure est orange et l’inscription noire; le signe distinctif international de la protection civile peut figurer dans un champ complémentaire situé à leur base. Les dispositions relatives à la protection des signaux (art. 98 LCR) sont applicables.[^285]
+<sup>9</sup> Les indicateurs de direction blancs et orange montrent la direction à suivre pour atteindre des centres de formation, des postes sanitaires de secours ainsi que des abris publics relativement grands de la protection civile, difficiles à repérer sans indicateur de direction. Les indicateurs de direction ont un fond blanc; la bordure est orange et l’inscription noire; le signe distinctif international de la protection civile peut figurer dans un champ complémentaire situé à leur base. Les dispositions relatives à la protection des signaux (art. 98 LCR) sont applicables.[^291]
 
 ###### Art. 102 Aspect des signaux
 
 <sup>1</sup> Les dimensions des signaux sont fixées à l’annexe 1.
 
-<sup>2</sup> Le grand format est réservé aux autoroutes; pour les semi-autoroutes et les routes de construction similaire, il y a lieu d’adopter le grand format ou le format intermédiaire, pour les routes principales et les routes secondaires le format normal. Le petit format peut être utilisé sur les chemins ruraux, les sorties, etc. ainsi qu’à l’intérieur des localités. Sur les aires de circulation réservées aux piétons ou aux cyclistes, il est possible, dans des cas particuliers, d’utiliser les signaux de danger ainsi que les signaux de priorité triangulaires de petit format, réduit d’un tiers.[^286]
+<sup>2</sup> Le grand format est réservé aux autoroutes; pour les semi-autoroutes et les routes de construction similaire, il y a lieu d’adopter le grand format ou le format intermédiaire, pour les routes principales et les routes secondaires le format normal. Le petit format peut être utilisé sur les chemins ruraux, les sorties, etc. ainsi qu’à l’intérieur des localités. Sur les aires de circulation réservées aux piétons ou aux cyclistes, il est possible, dans des cas particuliers, d’utiliser les signaux de danger ainsi que les signaux de priorité triangulaires de petit format, réduit d’un tiers.[^292]
 
 <sup>3</sup> Des signaux de format réduit peuvent être fixés là où la place fait défaut pour les dimensions prévues (p. ex. dans les tunnels).
 
-<sup>4</sup> Les signaux doivent être rétroréfléchissants ou, de nuit, éclairés; sont exceptés les indicateurs de direction selon l’art. 54*a*.[^287]
+<sup>4</sup> Les signaux doivent être rétroréfléchissants ou, de nuit, éclairés; sont exceptés les indicateurs de direction selon l’art. 54*a*.[^293]
 
-<sup>5</sup> La police de caractères «ASTRA Frutiger» est appliquée aux inscriptions sur les signaux. Font exception les chiffres ainsi que les indicateurs de direction «Entreprise», la signalisation touristique et les indicateurs de direction pour hôtels.[^288]
+<sup>5</sup> La police de caractères «ASTRA Frutiger» est appliquée aux inscriptions sur les signaux. Font exception les chiffres ainsi que les indicateurs de direction «Entreprise», la signalisation touristique et les indicateurs de direction pour hôtels.[^294]
 
 ###### Art. 103 Emplacement des signaux
 
-<sup>1</sup> Les signaux seront placés sur le bord droit de la route. Ils pourront être répétés sur le côté gauche, suspendus au-dessus de la chaussée, installés sur des îlots ou, en cas de nécessité absolue, placés uniquement à gauche. Les signaux indiquant la fin d’une prescription sur des routes secondaires peuvent être placés uniquement à gauche, au revers du signal opposé.[^289]
+<sup>1</sup> Les signaux seront placés sur le bord droit de la route. Ils pourront être répétés sur le côté gauche, suspendus au-dessus de la chaussée, installés sur des îlots ou, en cas de nécessité absolue, placés uniquement à gauche. Les signaux indiquant la fin d’une prescription sur des routes secondaires peuvent être placés uniquement à gauche, au revers du signal opposé.[^295]
 
 <sup>2</sup> Les signaux seront placés de telle manière qu’ils puissent être aperçus à temps et ne soient pas masqués par des obstacles. Les signaux non éclairés (art. 102, al. 4) doivent être placés de manière à apparaître dans les feux des véhicules.
 
 <sup>3</sup> Le bord inférieur des signaux se trouvera entre 60 cm et 2 m 50 à compter du sommet de la route; cette distance sera d’au moins 1 m 50 s’il s’agit d’autoroutes et de semi-autoroutes et de 4 m 50 au moins lorsque les signaux sont suspendus au-dessus de la chaussée. Pour les signalisations temporaires ou en cas d’urgente nécessité, le bord inférieur des signaux peut se trouver plus bas.
 
-<sup>4</sup> Les signaux ne doivent pas faire saillie dans le gabarit d’espace libre de la chaussée. La distance entre le bord de la chaussée et le côté du signal le plus rapproché sera de 30 cm à 2 m dans les localités et de 50 cm à 2 m hors des localités, dans des cas spéciaux au maximum de 3 m 50; sur les autoroutes et semi-autoroutes, elle ne sera pas inférieure au dégagement latéral prévu par les plans de construction.[^290]
+<sup>4</sup> Les signaux ne doivent pas faire saillie dans le gabarit d’espace libre de la chaussée. La distance entre le bord de la chaussée et le côté du signal le plus rapproché sera de 30 cm à 2 m dans les localités et de 50 cm à 2 m hors des localités, dans des cas spéciaux au maximum de 3 m 50; sur les autoroutes et semi-autoroutes, elle ne sera pas inférieure au dégagement latéral prévu par les plans de construction.[^296]
 
-<sup>5</sup> Pour mettre en garde contre des dangers particuliers, le signal «Autres dangers» (1.30) peut être placé également sur les panneaux à affichage variable de véhicules d’entretien ou de véhicules convoyeurs de véhicules spéciaux et de transports spéciaux en mouvement ou à l’arrêt sur la chaussée.[^291]
+<sup>5</sup> Pour mettre en garde contre des dangers particuliers, le signal «Autres dangers» (1.30) peut être placé également sur les panneaux à affichage variable de véhicules d’entretien ou de véhicules convoyeurs de véhicules spéciaux et de transports spéciaux en mouvement ou à l’arrêt sur la chaussée.[^297]
 
 ###### Art. 104 Compétence
 
-<sup>1</sup> La mise en place et l’enlèvement des signaux et des marques sont du ressort de l’autorité. Demeurent réservées l’obligation des usagers de la route de signaler des obstacles sur la chaussée (art. 4, al. 1, LCR; art. 23 et 54, OCR[^292]), l’habilitation de la police à mettre en place les signaux nécessaires si elle peut prendre des mesures de son propre chef (art. 107, al. 4; art. 3, al. 6, LCR) ainsi que l’habilitation du personnel de véhicules convoyeurs à afficher le signal «Autres dangers» (1.30; art. 103, al. 5) sur des panneaux à affichage variable.[^293]
+<sup>1</sup> La mise en place et l’enlèvement des signaux et des marques sont du ressort de l’autorité. Demeurent réservées l’obligation des usagers de la route de signaler des obstacles sur la chaussée (art. 4, al. 1, LCR; art. 23 et 54, OCR[^298]), l’habilitation de la police à mettre en place les signaux nécessaires si elle peut prendre des mesures de son propre chef (art. 107, al. 4; art. 3, al. 6, LCR) ainsi que l’habilitation du personnel de véhicules convoyeurs à afficher le signal «Autres dangers» (1.30; art. 103, al. 5) sur des panneaux à affichage variable.[^299]
 
 <sup>2</sup> Les cantons peuvent déléguer aux communes les tâches concernant la signalisation mais ils sont tenus d’exercer une surveillance.
 
-<sup>3</sup> La mise en place et l’enlèvement des signaux et des marques sur les routes nationales, y compris aux jonctions avec trajets de liaison, installations annexes et aires de repos selon l’art. 2, let. c à e, ORN sont du ressort de l’OFROU. Les signaux et marques liés à l’achèvement du réseau des routes nationales tel qu’il a été décidé et qui ne sont pas valables plus d’une année peuvent être mis en place par l’autorité conformément aux directives édictées par le DETEC. Les réglementations du trafic sont édictées conformément à l’art. 110, al. 2.[^294]
+<sup>3</sup> La mise en place et l’enlèvement des signaux et des marques sur les routes nationales, y compris aux jonctions avec trajets de liaison, installations annexes et aires de repos selon l’art. 2, let. c à e, ORN sont du ressort de l’OFROU. Les signaux et marques liés à l’achèvement du réseau des routes nationales tel qu’il a été décidé et qui ne sont pas valables plus d’une année peuvent être mis en place par l’autorité conformément aux directives édictées par le DETEC. Les réglementations du trafic sont édictées conformément à l’art. 110, al. 2.[^300]
 
-<sup>4</sup> La Confédération est chargée de la signalisation sur les autres routes et biens-fonds qui lui appartiennent, de celle des postes de douane (art. 31, al. 1) et de celle qui se rapporte aux réglementations militaires du trafic.[^295]
+<sup>4</sup> La Confédération est chargée de la signalisation sur les autres routes et biens-fonds qui lui appartiennent, de celle des postes de douane (art. 31, al. 1) et de celle qui se rapporte aux réglementations militaires du trafic.[^301]
 
 <sup>5</sup>
 
 En outre, les personnes suivantes ont le droit de placer, conformément aux directives de l’autorité, les signaux indiqués ci-après:
 
-- a.[^296] les propriétaires d’une place de stationnement privée:
+- a.[^302] les propriétaires d’une place de stationnement privée:
 - le signal «Parcage autorisé» (4.17), qui peut porter le nom de l’entreprise;
 - b. les propriétaires de routes, chemins ou places privés:
 - les signaux indiquant une interdiction ou une restriction de circuler destinée à protéger leurs biens-fonds (art. 113, al. 3);
 - c. les entrepreneurs: les signaux nécessaires aux abords des chantiers (art. 80 et 81).
 
-<sup>6</sup> Avant de faire placer ou enlever des marques routières près des passages à niveau ainsi que des signaux routiers annonçant des passages à niveau et des véhicules ferroviaires empruntant la route, l’autorité entendra l’autorité de surveillance des chemins de fer ainsi que l’administration des chemins de fer.[^297]
+<sup>6</sup> Avant de faire placer ou enlever des marques routières près des passages à niveau ainsi que des signaux routiers annonçant des passages à niveau et des véhicules ferroviaires empruntant la route, l’autorité entendra l’autorité de surveillance des chemins de fer ainsi que l’administration des chemins de fer.[^303]
 
 ###### Art. 105 Surveillance
 
@@ -1548,18 +1555,18 @@ En outre, les personnes suivantes ont le droit de placer, conformément aux dire
 
 <sup>2</sup> L’autorité fait enlever les signaux inutiles, remplacer ceux qui sont endommagés et veille à faire renouveler à temps les marques. Les signaux placés sans autorisation sont enlevés aux frais de la personne responsable.
 
-<sup>3</sup> L’OFROU exerce la surveillance en matière de signalisation routière sur les routes nationales et l’exerce aux abords de ces dernières pour ce qui est des réclames routières.[^298]
+<sup>3</sup> L’OFROU exerce la surveillance en matière de signalisation routière sur les routes nationales et l’exerce aux abords de ces dernières pour ce qui est des réclames routières.[^304]
 
-###### Art. 106[^299] Requête[^300]
+###### Art. 106[^305] Requête[^306]
 
 <sup>1</sup>
 
 Peuvent faire l’objet d’une requête:
 
 - a. les signalisations et les marques qui ne sont pas conformes aux prescriptions, notamment lorsque des signaux ou des marques non prévus sont utilisés, lorsque des signaux ou des marques ont été placés alors qu’ils n’étaient pas nécessaires ou lorsqu’ils font défaut à un endroit où ils sont nécessaires;
-- b.[^301] les signaux qui, selon l’art. 107, al. 1, 3 et 4, ne doivent faire l’objet ni d’une décision ni d’une publication, ainsi que les marques, dans la mesure où le requérant dénonce une infraction aux exigences légales posées pour leur mise en place. Est exclue toute requête contre des signaux et des marques dont la mise en place a été ordonnée ou admise par la Confédération (art. 104, al. 3 et 4; art. 13, al. 2, SDR[^302] en relation avec l’art. 19, al. 1, let. g et h).
+- b.[^307] les signaux qui, selon l’art. 107, al. 1, 3 et 4, ne doivent faire l’objet ni d’une décision ni d’une publication, ainsi que les marques, dans la mesure où le requérant dénonce une infraction aux exigences légales posées pour leur mise en place. Est exclue toute requête contre des signaux et des marques dont la mise en place a été ordonnée ou admise par la Confédération (art. 104, al. 3 et 4; art. 13, al. 2, SDR[^308] en relation avec l’art. 19, al. 1, let. g et h).
 
-<sup>2</sup> ...[^303]
+<sup>2</sup> ...[^309]
 
 # Chapitre 15 Réglementations et restrictions du trafic
 
@@ -1570,13 +1577,13 @@ Peuvent faire l’objet d’une requête:
 Il incombe à l’autorité ou à l’OFROU d’arrêter et de publier, en indiquant les voies de droit, les réglementations locales du trafic (art. 3, al. 3 et 4, LCR) suivantes:
 
 - a. réglementations indiquées par des signaux de prescription ou de priorité ou par d’autres signaux ayant un caractère de prescription;
-- b. cases de stationnement indiquées exclusivement par une marque.[^304]
+- b. cases de stationnement indiquées exclusivement par une marque.[^310]
 
-<sup>1bis</sup> Les signaux et les marques visés à l’al. 1 ne peuvent être mis en place que lorsque la décision est exécutoire.[^305]
+<sup>1bis</sup> Les signaux et les marques visés à l’al. 1 ne peuvent être mis en place que lorsque la décision est exécutoire.[^311]
 
-<sup>2</sup> Lorsque la sécurité routière l’exige, l’autorité ou l’OFROU peuvent mettre en place des signaux indiquant des réglementations locales du trafic au sens de l’al. 1 avant que la décision n’ait été publiée; ils ne peuvent toutefois le faire que pour 60 jours au plus.[^306]
+<sup>2</sup> Lorsque la sécurité routière l’exige, l’autorité ou l’OFROU peuvent mettre en place des signaux indiquant des réglementations locales du trafic au sens de l’al. 1 avant que la décision n’ait été publiée; ils ne peuvent toutefois le faire que pour 60 jours au plus.[^312]
 
-<sup>2bis</sup> Les réglementations locales du trafic introduites à titre expérimental ne seront pas ordonnées pour une durée supérieure à une année.[^307]
+<sup>2bis</sup> Les réglementations locales du trafic introduites à titre expérimental ne seront pas ordonnées pour une durée supérieure à une année.[^313]
 
 <sup>3</sup>
 
@@ -1589,7 +1596,7 @@ Aucune décision formelle ou publication n’est nécessaire pour:
   - 2. signaux non mentionnés à l’al. 1,
   - 3. «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1),
   - 4. «Circulation interdite aux véhicules dont le chargement peut altérer les eaux» (2.11),
-  - 5. «Largeur maximale» (2.18) sur les routes principales énumérées à l’annexe 2, let. C, de l’ordonnance du 18 décembre 1991 concernant les routes de grand transit[^308],
+  - 5. «Largeur maximale» (2.18) sur les routes principales énumérées à l’annexe 2, let. C, de l’ordonnance du 18 décembre 1991 concernant les routes de grand transit[^314],
   - 6. «Hauteur maximale» (2.19),
   - 7. «Vitesse maximale» (2.30), prescrivant la limitation générale de vitesse sur les semi-autoroutes,
   - 8. «Vitesse maximale 50, Limite générale» (2.30.1),
@@ -1598,52 +1605,54 @@ Aucune décision formelle ou publication n’est nécessaire pour:
   - 11. «Route principale» (3.03),
   - 12. «Autoroute» (4.01),
   - 13. «Semi-autoroute» (4.03);
-- c. les réglementations liées à des chantiers d’une durée maximale de 6 mois.[^309]
+- c. les réglementations liées à des chantiers d’une durée maximale de 6 mois.[^315]
 
-<sup>4</sup> Lorsqu’elles doivent être appliquées pendant plus de huit jours, les mesures temporaires prises par la police (art. 3, al. 6, LCR) doivent faire l’objet d’une décision et d’une publication de l’autorité ou de l’OFROU, selon la procédure ordinaire.[^310]
+<sup>4</sup> Lorsqu’elles doivent être appliquées pendant plus de huit jours, les mesures temporaires prises par la police (art. 3, al. 6, LCR) doivent faire l’objet d’une décision et d’une publication de l’autorité ou de l’OFROU, selon la procédure ordinaire.[^316]
 
 <sup>5</sup> S’il est nécessaire d’ordonner une réglementation locale du trafic, on optera pour la mesure qui atteint son but en restreignant le moins possible la circulation. Lorsque les circonstances qui ont déterminé une réglementation locale du trafic se modifient, cette réglementation sera réexaminée et, le cas échéant, abrogée par l’autorité.
 
 <sup>6</sup> Lorsque la construction ou la réfection d’une route nécessite une réglementation locale du trafic, la construction d’îlots, etc., on prendra l’avis de l’autorité et de la police cantonale de la circulation au moment d’établir les plans.
 
-<sup>7</sup> Si un emplacement réservé à l’arrêt des véhicules publics en trafic de ligne est prévu, la police cantonale de la circulation doit être entendue avant l’approbation des plans.[^311]
+<sup>7</sup> Si un emplacement réservé à l’arrêt des véhicules publics en trafic de ligne est prévu, la police cantonale de la circulation doit être entendue avant l’approbation des plans.[^317]
 
 ###### Art. 108 Dérogations aux limitations générales de vitesse
 
-<sup>1</sup> Pour éviter ou atténuer des dangers particuliers de la circulation routière, pour réduire les atteintes excessives à l’environnement ou pour améliorer la fluidité du trafic, l’autorité ou l’OFROU peuvent ordonner des dérogations aux limitations générales de vitesse (art. 4*a* OCR[^312]) sur certains tronçons de route.[^313]
+<sup>1</sup> Pour éviter ou atténuer des dangers particuliers de la circulation routière, pour réduire les atteintes excessives à l’environnement ou pour améliorer la fluidité du trafic, l’autorité ou l’OFROU peuvent ordonner des dérogations aux limitations générales de vitesse (art. 4*a* OCR[^318]) sur certains tronçons de route.[^319]
 
 <sup>2</sup>
 
 Les limitations générales de vitesse peuvent être abaissées lorsque:
 
 - a. un danger n’est perceptible que difficilement ou n’est pas perceptible à temps et ne peut pas être écarté autrement;
-- b.[^314] certains usagers de la route ont besoin d’une protection spéciale qui ne peut être obtenue d’une autre manière;
+- b.[^320] certains usagers de la route ont besoin d’une protection spéciale qui ne peut être obtenue d’une autre manière;
 - c. cela permet d’améliorer la fluidité du trafic sur des tronçons très fréquentés;
-- d.[^315] de ce fait, il est possible de réduire les atteintes excessives à l’environnement (bruit, polluants) au sens de la législation sur la protection de l’environnement. Il s’agira ce faisant de respecter le principe de la proportionnalité.[^316]
+- d.[^321] de ce fait, il est possible de réduire les atteintes excessives à l’environnement (bruit, polluants) au sens de la législation sur la protection de l’environnement. Il s’agira ce faisant de respecter le principe de la proportionnalité.[^322]
 
-<sup>3</sup> La limitation générale de vitesse peut être relevée, dans les localités, sur les routes prioritaires bien aménagées, si cette mesure permet d’améliorer la fluidité du trafic sans porter préjudice à la sécurité et à l’environnement.[^317]
+<sup>3</sup> La limitation générale de vitesse peut être relevée, dans les localités, sur les routes prioritaires bien aménagées, si cette mesure permet d’améliorer la fluidité du trafic sans porter préjudice à la sécurité et à l’environnement.[^323]
 
-<sup>4</sup> Avant de fixer une dérogation à une limitation générale de vitesse, on procédera à une expertise (art. 32, al. 3, LCR) afin de savoir si cette mesure est nécessaire (al. 2), opportune et si elle respecte le principe de la proportionnalité, ou s’il convient de donner la préférence à d’autres mesures. On examinera notamment s’il est possible de limiter la mesure aux heures de pointe.[^318]
+<sup>4</sup> Avant de fixer une dérogation à une limitation générale de vitesse, on procédera à une expertise (art. 32, al. 3, LCR) afin de savoir si cette mesure est nécessaire (al. 2), opportune et si elle respecte le principe de la proportionnalité, ou s’il convient de donner la préférence à d’autres mesures. On examinera notamment s’il est possible de limiter la mesure aux heures de pointe.[^324]
+
+<sup>4bis</sup> En dérogation aux al. 1, 2 et 4, l’instauration de zones 30 et de zones de rencontre est régie uniquement par l’art. 3, al. 4, LCR.[^325]
 
 <sup>5</sup>
 
 Les dérogations suivantes aux limitations générales de vitesse sont autorisées:
 
-- a.[^319] sur les autoroutes des vitesses inférieures à 120 km/h, jusqu’à 60 km/h, la gradation étant fixée à 10 km/h; dans le périmètre des jonctions et des intersections, d’autres réductions selon le degré d’aménagement, la gradation étant fixée à 10 km/h;
-- b.[^320] sur les semi-autoroutes: des vitesses inférieures à 100 km/h, jusqu’à 60 km/h, la gradation étant fixée à 10 km/h; dans le périmètre des jonctions et des intersections, d’autres réductions selon le degré d’aménagement, la gradation étant fixée à 10 km/h;
-- c.[^321] sur les routes hors des localités, à l’exception des semi-autoroutes et des autoroutes: des vitesses inférieures à 80 km/h, la gradation étant fixée à 10 km/h;
-- d.[^322] sur les routes à l’intérieur des localités: 80/70/60 km/h; pour des vitesses inférieures à 50 km/h, la gradation est fixée à 10 km/h;
-- e.[^323] à l’intérieur des localités, sur les routes désignées au moyen d’une signalisation par zones, 30 km/h selon l’art. 22*a* ou 20 km/h selon l’art. 22*b*.
+- a.[^326] sur les autoroutes des vitesses inférieures à 120 km/h, jusqu’à 60 km/h, la gradation étant fixée à 10 km/h; dans le périmètre des jonctions et des intersections, d’autres réductions selon le degré d’aménagement, la gradation étant fixée à 10 km/h;
+- b.[^327] sur les semi-autoroutes: des vitesses inférieures à 100 km/h, jusqu’à 60 km/h, la gradation étant fixée à 10 km/h; dans le périmètre des jonctions et des intersections, d’autres réductions selon le degré d’aménagement, la gradation étant fixée à 10 km/h;
+- c.[^328] sur les routes hors des localités, à l’exception des semi-autoroutes et des autoroutes: des vitesses inférieures à 80 km/h, la gradation étant fixée à 10 km/h;
+- d.[^329] sur les routes à l’intérieur des localités: 80/70/60 km/h; pour des vitesses inférieures à 50 km/h, la gradation est fixée à 10 km/h;
+- e.[^330] à l’intérieur des localités, sur les routes désignées au moyen d’une signalisation par zones, 30 km/h selon l’art. 22*a* ou 20 km/h selon l’art. 22*b*.
 
-<sup>6</sup> Le DETEC règle les détails quant à la manière de fixer les dérogations aux limitations de vitesse. Il fixe les exigences requises concernant l’aménagement, la signalisation et le marquage des zones 30 et des zones de rencontre.[^324]
+<sup>6</sup> Le DETEC règle les détails quant à la manière de fixer les dérogations aux limitations de vitesse. Il fixe les exigences requises concernant l’aménagement, la signalisation et le marquage des zones 30 et des zones de rencontre.[^331]
 
 ###### Art. 109 Désignation des routes principales; réglementation de la priorité
 
 <sup>1</sup> Les routes principales (art. 57, al. 2, LCR) et leurs numéros sont désignés dans une ordonnance spéciale. Des «Plaques numérotées pour routes principales» (4.57) ne seront placées que sur les routes principales les plus importantes conformément à l’art. 56.
 
-<sup>2</sup> L’autorité détermine le tracé de la route principale dans les localités situées sur le réseau des routes principales selon l’ordonnance citée à l’al. 1; avec l’assentiment de l’OFROU, elle peut, dans les localités d’une certaine importance, désigner d’autres routes principales ou en supprimer.[^325]
+<sup>2</sup> L’autorité détermine le tracé de la route principale dans les localités situées sur le réseau des routes principales selon l’ordonnance citée à l’al. 1; avec l’assentiment de l’OFROU, elle peut, dans les localités d’une certaine importance, désigner d’autres routes principales ou en supprimer.[^332]
 
-<sup>3</sup> Lorsque deux ou plusieurs routes principales se rencontrent, l’autorité supprimera, au profit d’une route, la priorité des autres routes en plaçant le signal «Stop» (3.01) ou le signal «Cédez le passage» (3.02) ou ordonnera un carrefour à sens giratoire ou, dans des cas spéciaux, la priorité de droite prévue par la loi en plaçant le signal «Fin de la route principale» (3.04).[^326]
+<sup>3</sup> Lorsque deux ou plusieurs routes principales se rencontrent, l’autorité supprimera, au profit d’une route, la priorité des autres routes en plaçant le signal «Stop» (3.01) ou le signal «Cédez le passage» (3.02) ou ordonnera un carrefour à sens giratoire ou, dans des cas spéciaux, la priorité de droite prévue par la loi en plaçant le signal «Fin de la route principale» (3.04).[^333]
 
 <sup>4</sup> Lorsque des routes secondaires se rencontrent, l’autorité peut, si les conditions de la route ou de la circulation l’exigent, déroger à la règle de la priorité de droite prévue par la loi en plaçant le signal «Stop» ou «Cédez le passage», notamment là où se rencontrent des routes secondaires de construction ou d’importance différente. L’art. 39 s’applique à la mise en place, sur la route prioritaire, du signal «Intersection avec une route sans priorité» (3.05).
 
@@ -1653,21 +1662,21 @@ Les dérogations suivantes aux limitations générales de vitesse sont autorisé
 
 <sup>1</sup> Sont des routes de grand transit (art. 2, al. 1, let. a et art. 3, al. 3, LCR) les autoroutes et semi-autoroutes ainsi que les routes principales.
 
-<sup>2</sup> L’OFROU édicte les prescriptions locales relatives à la circulation dans les limites des art. 3, al. 4, et 32, al. 3, LCR sur les routes nationales, y compris aux jonctions avec trajets de liaison, installations annexes et aires de repos selon l’art. 2, let. c à e, ORN (art. 2, al. 3<sup>bis</sup>, LCR). Les cantons peuvent prendre ces mesures sur les routes nationales de 1<sup>re</sup> et de 2<sup>e</sup> classes pour autant qu’elles soient liées à l’achèvement du réseau des routes nationales tel qu’il a été décidé et qu’elles ne durent pas plus d’une année.[^327]
+<sup>2</sup> L’OFROU édicte les prescriptions locales relatives à la circulation dans les limites des art. 3, al. 4, et 32, al. 3, LCR sur les routes nationales, y compris aux jonctions avec trajets de liaison, installations annexes et aires de repos selon l’art. 2, let. c à e, ORN (art. 2, al. 3<sup>bis</sup>, LCR). Les cantons peuvent prendre ces mesures sur les routes nationales de 1<sup>re</sup> et de 2<sup>e</sup> classes pour autant qu’elles soient liées à l’achèvement du réseau des routes nationales tel qu’il a été décidé et qu’elles ne durent pas plus d’une année.[^334]
 
-<sup>3</sup> Le Conseil fédéral peut faire examiner le bien-fondé des réglementations locales du trafic en vigueur sur les routes de grand transit et, le cas échéant, les supprimer.[^328]
+<sup>3</sup> Le Conseil fédéral peut faire examiner le bien-fondé des réglementations locales du trafic en vigueur sur les routes de grand transit et, le cas échéant, les supprimer.[^335]
 
-<sup>4</sup> Les cantons détermineront quels sont les poids et dimensions admissibles pour les véhicules spéciaux et les transports exceptionnels sur les routes de grand transit (art. 78 à 85 OCR[^329]).
+<sup>4</sup> Les cantons détermineront quels sont les poids et dimensions admissibles pour les véhicules spéciaux et les transports exceptionnels sur les routes de grand transit (art. 78 à 85 OCR[^336]).
 
-<sup>5</sup> ...[^330]
+<sup>5</sup> ...[^337]
 
-###### Art. 111 Routes appartenant à la Confédération[^331]
+###### Art. 111 Routes appartenant à la Confédération[^338]
 
-<sup>1</sup> ...[^332]
+<sup>1</sup> ...[^339]
 
-<sup>2</sup> Les décisions restreignant ou interdisant la circulation publique sur les routes et biens-fonds qui appartiennent à la Confédération – excepté sur les routes nationales – (art. 2, al. 5, LCR) seront prises par le département fédéral auquel est subordonné l’office ou l’organisme chargé de l’administration de la route ou des biens-fonds.[^333] La Poste Suisse et le Conseil des EPF sont compétents pour leurs bien-fonds.[^334]
+<sup>2</sup> Les décisions restreignant ou interdisant la circulation publique sur les routes et biens-fonds qui appartiennent à la Confédération – excepté sur les routes nationales – (art. 2, al. 5, LCR) seront prises par le département fédéral auquel est subordonné l’office ou l’organisme chargé de l’administration de la route ou des biens-fonds.[^340] La Poste Suisse et le Conseil des EPF sont compétents pour leurs bien-fonds.[^341]
 
-<sup>3</sup> Les décisions seront publiées dans la Feuille fédérale et indiqueront la possibilité de recourir conformément aux dispositions générales de la procédure fédérale.[^335]
+<sup>3</sup> Les décisions seront publiées dans la Feuille fédérale et indiqueront la possibilité de recourir conformément aux dispositions générales de la procédure fédérale.[^342]
 
 ###### Art. 112 Biens-fonds appartenant aux chemins de fer
 
@@ -1675,29 +1684,29 @@ Les interdictions de circuler arrêtées en vertu de la législation sur la poli
 
 ###### Art. 113 Aires de circulation en propriété privée
 
-<sup>1</sup> Sur les aires de circulation publique appartenant à des particuliers, l’autorité peut, après avoir entendu le propriétaire, arrêter des réglementations et restrictions du trafic.[^336]
+<sup>1</sup> Sur les aires de circulation publique appartenant à des particuliers, l’autorité peut, après avoir entendu le propriétaire, arrêter des réglementations et restrictions du trafic.[^343]
 
 <sup>2</sup> Pour assurer la sécurité de la circulation sur les routes publiques, l’autorité peut aussi, au débouché de routes ou de chemins ne servant qu’à l’usage privé, ordonner les mesures qui s’imposent.
 
 <sup>3</sup> Le propriétaire qui a obtenu, pour protéger sa propriété foncière, une interdiction ou une restriction de circuler sur ses routes, chemins ou places peut y installer le signal correspondant avec la plaque complémentaire «Privé», «Chemin privé», etc., selon les directives de l’autorité.
 
-<sup>4</sup> ...[^337]
+<sup>4</sup> ...[^344]
 
 # Chapitre 16 Dispositions pénales et finales
 
-###### Art. 114[^338] Dispositions pénales
+###### Art. 114[^345] Dispositions pénales
 
 <sup>1</sup>
 
-Sera puni de l’amende[^339]:
+Sera puni de l’amende[^346]:
 
 - a. celui qui aura placé des réclames routières de manière contraire aux prescriptions;
-- b.[^340] celui qui aura réglé la circulation sans l’autorisation requise (art. 67, al. 3);
+- b.[^347] celui qui aura réglé la circulation sans l’autorisation requise (art. 67, al. 3);
 - c. celui qui aura fabriqué, remis ou utilisé des disques de stationnement non autorisés.
 
 <sup>2</sup> L’entrepreneur ou la personne responsable de la signalisation d’un chantier qui aura violé les dispositions de la présente ordonnance concernant la signalisation des chantiers sera punie de l’amende.
 
-###### Art. 115[^341] Application de l’ordonnance, exceptions
+###### Art. 115[^348] Application de l’ordonnance, exceptions
 
 <sup>1</sup> Le DETEC peut édicter des instructions concernant l’exécution, l’aspect et la mise en place des signaux, marques, dispositifs de balisage, réclames routières et autres installations similaires et conférer un caractère obligatoire aux normes techniques.
 
@@ -1705,9 +1714,9 @@ Sera puni de l’amende[^339]:
 
 <sup>3</sup> L’OFROU peut confier à des associations d’usagers de la route ou à d’autres organisations le soin d’indiquer par des panneaux le nom des cours d’eau, des chemins réservés au tourisme pédestre, des places de camping, des stations téléphoniques, etc. Ces panneaux ne peuvent être placés que conformément aux directives de l’autorité.
 
-###### Art. 115a[^342] Normes applicables pour une durée déterminée
+###### Art. 115a[^349] Normes applicables pour une durée déterminée
 
-Les normes ci-après[^343] sont applicables jusqu’au 31 décembre 2024:
+Les normes ci-après[^350] sont applicables jusqu’au 31 décembre 2024:
 
 - a. disposition des voies de circulation: norme suisse (SN) 640 814b, édition de mai 1998;
 - b. signalisation des autoroutes et semi-autoroutes, indicateurs de direction, présentation: SN 640 820a, édition de juin 2004;
@@ -1721,9 +1730,9 @@ Les normes ci-après[^343] sont applicables jusqu’au 31 décembre 2024:
 
 ###### Art. 116 Abrogation et modification du droit antérieur
 
-<sup>1.</sup> L’ordonnance du 31 mai 1963 sur la signalisation routière[^344] est abrogée.
+<sup>1.</sup> L’ordonnance du 31 mai 1963 sur la signalisation routière[^351] est abrogée.
 
-<sup>2.</sup> et 3. ...[^345]
+<sup>2.</sup> et 3. ...[^352]
 
 ###### Art. 117 Dispositions transitoires
 
@@ -1731,23 +1740,23 @@ Les normes ci-après[^343] sont applicables jusqu’au 31 décembre 2024:
 
 <sup>2</sup> Les anciennes marques qui ne répondent pas aux exigences de la présente ordonnance seront supprimées ou adaptées dès que possible, mais au plus tard jusqu’au 1<sup>er</sup> janvier 1983. Les lignes de balisage tracées selon l’ancien droit en tant que marques durables, qui délimitent la chaussée des aires contiguës de circulation, seront remplacées jusqu’au 1<sup>er</sup> janvier 1985 au plus tard par des lignes de guidage selon l’art. 76, al. 2, let. c.
 
-<sup>3</sup> Les anciennes réclames routières qui ne répondent pas aux exigences de la présente ordonnance seront supprimées ou adaptées dès que possible; les réclames pour des tiers le seront jusqu’au 1<sup>er</sup> janvier 1983 au plus tard, les réclames pour compte propre et les enseignes d’entreprise jusqu’au 1<sup>er</sup> janvier 1985 au plus tard. Les réclames fixées au support des indicateurs lumineux de direction selon le droit antérieur seront enlevées jusqu’au 1<sup>er</sup> janvier 1993[^346] au plus tard.
+<sup>3</sup> Les anciennes réclames routières qui ne répondent pas aux exigences de la présente ordonnance seront supprimées ou adaptées dès que possible; les réclames pour des tiers le seront jusqu’au 1<sup>er</sup> janvier 1983 au plus tard, les réclames pour compte propre et les enseignes d’entreprise jusqu’au 1<sup>er</sup> janvier 1985 au plus tard. Les réclames fixées au support des indicateurs lumineux de direction selon le droit antérieur seront enlevées jusqu’au 1<sup>er</sup> janvier 1993[^353] au plus tard.
 
 <sup>4</sup> Les anciens disques de stationnement qui ne répondent pas aux exigences de la présente ordonnance peuvent encore être utilisés jusqu’au 1<sup>er</sup> janvier 1982.
 
-###### Art. 117a[^347] Disposition transitoire de la modification du 19 juin 1995
+###### Art. 117a[^354] Disposition transitoire de la modification du 19 juin 1995
 
 Les signaux qui ne répondent pas aux exigences de la présente modification doivent être remplacés dès que possible, mais d’ici au 31 décembre 1998 au plus tard.
 
-###### Art. 117b[^348] Disposition transitoire de la modification du 3 juillet 2003
+###### Art. 117b[^355] Disposition transitoire de la modification du 3 juillet 2003
 
 Les procédures de recours engagées contre des décisions cantonales de dernière instance portant sur des réglementations locales du trafic sont régies par l’ancien droit lorsque lesdites décisions ont été rendues avant le 1<sup>er</sup> janvier 2003.
 
-###### Art. 117c[^349] Disposition transitoire de la modification du 7 novembre 2007
+###### Art. 117c[^356] Disposition transitoire de la modification du 7 novembre 2007
 
 L’ancien droit est applicable aux procédures de recours concernant les mesures relatives à la réglementation locale du trafic sur les routes nationales de 3<sup>e</sup> classe et pendantes au moment de l’entrée en vigueur de la présente modification.
 
-###### Art. 117d[^350] Disposition transitoire de la modification du 24 juin 2015
+###### Art. 117d[^357] Disposition transitoire de la modification du 24 juin 2015
 
 Les signaux et marques qui ne répondent pas aux exigences de la présente modification doivent être enlevés ou remplacés d’ici au 31 décembre 2020 au plus tard.
 
@@ -1755,33 +1764,33 @@ Les signaux et marques qui ne répondent pas aux exigences de la présente modif
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1980.
 
-# Dispositions finales de la modification du 25 janvier 1989[^351]
+# Dispositions finales de la modification du 25 janvier 1989[^358]
 
 <sup>1</sup> Sous réserve des al. 2 à 4, les signaux et marques non conformes à la présente modification doivent être remplacés dès que possible, mais au plus tard d’ici au 31 décembre 1993.
 
-<sup>2</sup> La signalisation actuelle destinée aux cyclistes doit être remplacée d’ici au 31 décembre 1998 au plus tard par des indicateurs de direction conformes à l’art. 54, al. 5[^352].
+<sup>2</sup> La signalisation actuelle destinée aux cyclistes doit être remplacée d’ici au 31 décembre 1998 au plus tard par des indicateurs de direction conformes à l’art. 54, al. 5[^359].
 
 <sup>3</sup> Les marques destinées aux conducteurs de deux-roues, qui ne sont pas conformes à la présente modification, doivent être remplacées d’ici au 31 décembre 1990 au plus tard par les marques prévues à l’art. 74, al. 5 à 7.
 
-<sup>4</sup> Les croix interdisant le parcage (6.24) doivent être enlevées d’ici au 30 juin 1989 au plus tard (art. 79, al. 5[^353]).
+<sup>4</sup> Les croix interdisant le parcage (6.24) doivent être enlevées d’ici au 30 juin 1989 au plus tard (art. 79, al. 5[^360]).
 
-# Disposition finale de la modification du 20 décembre 1989[^354]
+# Disposition finale de la modification du 20 décembre 1989[^361]
 
 Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et plus sur les routes hors des localités (à l’exception des semi-autoroutes), qui avaient été masqués du 1<sup>er</sup> janv. 1985 jusqu’à l’entrée en vigueur de la présente ordonnance, seront enlevés d’ici au 1<sup>er</sup> juin 1990.
 
-# Disposition finale de la modification du 7 mars 1994[^355]
+# Disposition finale de la modification du 7 mars 1994[^362]
 
 <sup>1</sup> Les signaux et marques qui ne correspondent pas à la présente modification doivent être remplacés le plus tôt possible, sous réserve de l’al. 2, mais au plus tard jusqu’au 31 décembre 1998.
 
 <sup>2</sup> Les «Plaques numérotées pour routes européennes» (4.56) ainsi que les «Plaques numérotées pour autoroutes et semi-autoroutes» (4.58) doivent être mises en place au plus tard jusqu’au 31 décembre 1996.
 
-# Dispositions finales de la modification du 1<sup>er</sup> avril 1998[^356]
+# Dispositions finales de la modification du 1<sup>er</sup> avril 1998[^363]
 
 <sup>1</sup> Les signaux et marques qui ne correspondent pas à la présente modification seront remplacés jusqu’au 31 décembre 2002.
 
 <sup>2</sup> Les disques de stationnement qui correspondent au droit actuel peuvent encore être utilisés dans les zones bleues et rouges jusqu’au 31 décembre 2002.
 
-# Dispositions finales de la modification du 28 septembre 2001[^357]
+# Dispositions finales de la modification du 28 septembre 2001[^364]
 
 <sup>1</sup> La «Plaque numérotée pour jonctions» (4.59) et la «Plaque numérotée pour ramifications» (4.59.1) doivent être mises en place au plus tard jusqu’au 31 décembre 2003.
 
@@ -1789,7 +1798,7 @@ Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et 
 
 <sup>3</sup> S’agissant des rues résidentielles signalées selon le droit antérieur, les signaux «Zone de rencontre» (2.59.5) et «Fin de la zone de rencontre» (2.59.6) doivent être mis en place jusqu’au 31 décembre 2003 au plus tard.
 
-# Dispositions finales de la modification du 17 août 2005[^358]
+# Dispositions finales de la modification du 17 août 2005[^365]
 
 <sup>1</sup> Les éléments de construction non autorisés selon l’art. 72, al. 1<sup>bis</sup> doivent être enlevés d’ici fin 2010.
 
@@ -1807,7 +1816,7 @@ Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et 
 
 <sup>8</sup> Les cartes d’autorisation pour personnes handicapées délivrées selon l’ancien droit peuvent être utilisées jusqu’à l’échéance de leur validité, mais jusqu’à fin 2007 au plus tard.
 
-<sup>9</sup> Le délai de remplacement des signaux prévu à l’al. 2 est prolongé jusqu’au 31 décembre 2015.[^359]
+<sup>9</sup> Le délai de remplacement des signaux prévu à l’al. 2 est prolongé jusqu’au 31 décembre 2015.[^366]
 
 Annexe 1
 
@@ -1834,8 +1843,8 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | 5. Système de signaux lumineux pour la fermeture temporaire des voies de circulation (2.65) | La norme SN 640 802 (édition de novembre 1999) s’applique en ce qui concerne l’aspect et les dimensions. |  |  |  |
 | 6. Signaux 2.30.1 et 2.53.1: Hauteur des caractères «Limite générale» 7 cm (format normal) | [tab] | [tab] | [tab] | [tab] |
 | 7. Signaux de zone, notamment 2.59.1, 2.59.3 et 2.59.5 | [tab] | [tab] | [tab] | [tab] |
-| – Largeur |  |  | 50 cm ou 70 cm<sup>[^360]</sup> |  |
-| – Hauteur |  |  | 70 cm ou 50 cm<sup>[^361]</sup> |  |
+| – Largeur |  |  | 50 cm ou 70 cm<sup>[^367]</sup> |  |
+| – Hauteur |  |  | 70 cm ou 50 cm<sup>[^368]</sup> |  |
 | III. Signaux de priorité |  |  |  |  |
 | 1. Signaux triangulaires <br>(3.02, 3.05 à 3.08) | [tab] | [tab] | [tab] | [tab] |
 | – Longueur du côté | 150 cm | 120 cm | 90 cm | 60 cm |
@@ -1884,7 +1893,7 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | – Longueur du bras ou du champ | Selon l’inscription, mais au minimum <br>1 m. Si plusieurs indicateurs de direction en forme de flèche sont placés les uns au-dessus des autres sur le même support, tous ces indicateurs auront la même longueur; le nom de localité le plus long détermine la longueur des autres indicateurs du groupe. Cela vaut aussi par analogie pour les indicateurs de direction en forme de <br>tableau. |  |  |  |
 | – Hauteur du champ ou du bras ayant une<br>seule inscription | min. <br>45 cm | min. <br>45 cm | <br>35 cm | <br>25 cm |
 | 3. Indicateur de direction avancé <br>(4.36 à 4.40, 4.53,4.54) | [tab]– | [tab]– | Le côté le plus long ne doit pas dépasser 160 cm pour le<br>format normal et<br>120 cm pour le petit format; le côté le plus court correspond en général aux ¾ du côté le plus long. La hauteur des caractères sera de 21 cm pour le format normal et de 14 cm pour le petit format |  |
-| 4. Panneaux de présélection placés <br>au-dessus des voies de circulation <br>(4.41, 4.42) | [tab]– | [tab]– | La dimension varie suivant l’inscription; la hauteur des caractères est de 17,5 cm, 21 cm ou 28 cm<sup>[^362]</sup> |  |
+| 4. Panneaux de présélection placés <br>au-dessus des voies de circulation <br>(4.41, 4.42) | [tab]– | [tab]– | La dimension varie suivant l’inscription; la hauteur des caractères est de 17,5 cm, 21 cm ou 28 cm<sup>[^369]</sup> |  |
 | 5. Cas spéciaux | [tab] | [tab] | [tab] |  |
 | a. Indicateur de direction <br>«Entreprise» (4.49) | – | – | La hauteur sera de 25 cm sur les routes principales, de 20 cm sur les routes secondaires et les routes à l’intérieur des localités.<br>La longueur varie suivant l’inscription |  |
 | b. Indicateurs de direction pour cycles, vélos tout terrain et engins assimilés à des<br>véhicules (4.50.1, 4.50.3 à 4.50.6, 4.51.1 à 4.51.4) | Les instructions du DETEC s’appliquent en ce qui concerne l’aspect et les dimensions. |  |  |  |
@@ -1897,7 +1906,7 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | – Largeur | – | – | 120 cm | 80 cm |
 | – Hauteur | – | – | 90 cm | 60 cm |
 | 6. Plaques numérotées |  |  |  |  |
-| a. Plaques numérotées pour routes <br>principales (4.57)<sup>[^363]</sup> |  |  |  |  |
+| a. Plaques numérotées pour routes <br>principales (4.57)<sup>[^370]</sup> |  |  |  |  |
 | – Hauteur | 29 cm | 29 cm | 21 cm, sur les <br>signaux placés <br>au-dessus de la chaussée 29 cm |  |
 | – Hauteur des caractères | 21 cm | 21 cm | 14 cm, sur les <br>signaux placés <br>au-dessus de la chaussée 21 cm |  |
 | – Largeur |  |  |  |  |
@@ -1905,7 +1914,7 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | – à deux chiffres |  |  | 25 cm, sur les<br>signaux placés au-dessus de la chaussée 35 cm |  |
 | b. Plaques numérotées pour routes européennes (4.56), plaques numérotées pour autoroutes et semi-autoroutes (4.58), plaques numérotées pour jonctions (4.59), plaques numérotées pour ramifications (4.59.1) | La norme SN 640 821a (édition de mars 2003) s’applique en ce qui concerne l’aspect et les dimensions. |  |  |  |
 | [tab]*C. Indication de la direction sur les autoroutes et les semi-autoroutes* |  |  |  |  |
-| 1. En général | La dimension varie suivant l’inscription; la hauteur des caractères est de 28, 35 ou 42 cm sur les autoroutes et les semi-autoroutes<sup>[^364]</sup> |  |  |  |
+| 1. En général | La dimension varie suivant l’inscription; la hauteur des caractères est de 28, 35 ou 42 cm sur les autoroutes et les semi-autoroutes<sup>[^371]</sup> |  |  |  |
 | 2. Cas spéciaux | [tab] | [tab] | [tab] | [tab] |
 | a. Panneau indicateur de sortie <br>(4.63) |  |  |  |  |
 | – Largeur | 200 cm | 200 cm | – | – |
@@ -1959,7 +1968,7 @@ Annexe 2
 |---|---|
 | [Bild] **1.24** Passage de gibier<br>(art. 12) | [Bild] **1.25** Animaux<br>(art. 12) |
 | [Bild] **1.26** Circulation en sens inverse<br>(art. 13) | [Bild] **1.27** Signaux lumineux<br>(art. 14) |
-| **1.28** ... | **1.29** ... |
+| **1.28** ... | [tab]**1.29** ... |
 | [Bild] **1.30** Autres dangers<br>(art. 15) | [Bild] **1.31** Bouchon<br>(art. 14) |
 | [Bild] **1.32** Cyclistes<br>(art. 11) |  |
 
@@ -2004,7 +2013,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **2.60** Piste cyclable<br>(art. 33) | [Bild] **2.60.1** Fin de la piste<br>cyclable<br>(art. 33) | [Bild] **2.61** Chemin pour<br>piétons<br>(art. 33) |
 |---|---|---|
 | [Bild] **2.62** Allée d’équitation<br>(art. 33) | [Bild] **2.63** Piste cyclable et chemin pour piétons, avec<br>partage de l’aire de<br>circulation (exemple)<br>(art. 33) | [Bild] **2.63.1** Piste cyclable et<br>chemin pour piétons sans partage de l’aire de circulation<br>(exemple)<br>(art. 33) |
-| [Bild] **2.64** Chaussée réservée<br>aux bus<br>(art. 34) | [Bild] **2.65** Système de signaux lumineux pour la régulation temporaire de voies de circulation |  |
+| [Bild] **2.64** Chaussée réservée<br>aux bus<br>(art. 34) | [Bild] [tab]**2.65** Système de signaux lumineux pour la régulation temporaire de voies de circulation |  |
 
 ## 3. Signaux de priorité (art. 35 à 43, art. 93)
 
@@ -2014,7 +2023,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **3.05** Intersection avec une route<br>sans priorité<br>(art. 39) | [Bild] **3.06** Intersection comportant<br>la priorité de droite<br>(art. 40) |  |
 | **3.07** ... | **3.08** ... |  |
 | [Bild] **3.09** Laissez passer les véhicules<br>en sens inverse<br>(art. 42) | [Bild] [tab]**3.10** Priorité par rapport aux véhicules venant en sens inverse<br>(art. 42) |  |
-| **3.11** ... | **3.12** ... |  |
+| [tab]**3.11** ... | [tab]**3.12** ... |  |
 | [Bild] **3.20** Signal à feux clignotant alternativement<br>(art. 93) | [Bild] **3.21** Signal à feu clignotant simple<br>(art. 93) |  |
 | [Bild] [tab]**3.22** Croix de St-André simple (art. 93) | **3.23** ... |  |
 | [Bild] **3.24** Croix de St-André simple<br>(art. 93) | **3.25** ... |  |
@@ -2030,8 +2039,8 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **4.09** Impasse<br>(art. 46) | [Bild] **4.09.1** Impasse avec exceptions (exemple) <br>(art. 46) | [Bild] [tab]**4.10** Zone de protection<br>des eaux<br>(art. 46) |
 | [Bild] **4.11** Emplacement d’un passage pour piétons<br>(art. 47) | [Bild] **4.12** Passage souterrain<br>pour piétons<br>(art. 47) | [Bild] **4.13** Passerelle pour<br>piétons<br>(art. 47) |
 | [Bild] [tab][tab]**4.14** Hôpital<br>(art. 47) | [Bild] **4.15** Place d’évitement<br>(art. 47) | [Bild] **4.16** Place d’arrêt pour<br>véhicules en panne<br>(art. 47) |
-| [Bild] [tab][tab]**4.17** Parcage autorisé<br>(art. 48) | [Bild] **4.18** Parcage avec disque<br>de stationnement<br>(art. 48) | **4.19** ... |
-| [Bild] **4.20** Parcage contre<br>paiement<br>(art. 48) | [Bild] [tab][tab]**4.21** Parking couvert<br>(art. 48) | **4.22** ... |
+| [Bild] [tab][tab]**4.17** Parcage autorisé<br>(art. 48) | [Bild] **4.18** Parcage avec disque<br>de stationnement<br>(art. 48) | [tab][tab][tab][tab][tab][tab][tab]**4.19** ... |
+| [Bild] **4.20** Parcage contre<br>paiement<br>(art. 48) | [Bild] [tab][tab]**4.21** Parking couvert<br>(art. 48) | [tab][tab][tab][tab][tab][tab][tab]**4.22** ... |
 | [Bild] **4.23** Indicateur de<br>direction avancé <br>pour des genres de <br>véhicules déterminés<br>(exemple camions)<br>(art. 54) | [Bild] **4.24** Voie de détresse<br>(exemple)<br>(art. 47) | [Bild] **4.25** Parking avec accès<br>aux transports publics<br>(exemple)<br>(art. 48) |
 
 ### b. Indication de la direction sur les routes principales et les routes secondaires (art. 49 à 56)
@@ -2043,7 +2052,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **4.33** Indicateur de direction<br>pour routes secondaires<br>(art. 51) | [Bild] **4.34** Indicateur de direction<br>pour déviation<br>(art. 55) |  |
 | [Bild] **4.34.1** Indicateur de direction<br>pour déviation sans mention<br>du lieu de destination<br>(art. 55) |  |  |
 | [Bild] [tab]**4.35** Indicateur de direction<br>en forme de tableau<br>(art. 51) | [Bild] **4.36** Indicateur de direction<br>avancé sur route principale<br>(art. 52) |  |
-| [Bild] **4.37** Indicateur de direction<br>avancé sur route secondaire<br>(art. 52) | [Bild] **4.38** Indicateur de direction<br>avancé avec répartition<br>des voies sur route principale<br>(art. 52) |  |
+| [Bild] [tab]**4.37** Indicateur de direction<br>avancé sur route secondaire<br>(art. 52) | [Bild] **4.38** Indicateur de direction<br>avancé avec répartition<br>des voies sur route principale<br>(art. 52) |  |
 | [Bild] **4.39** Indicateur de direction<br>avancé avec répartition<br>des voies sur route secondaire<br>(art. 52) | [Bild] **4.40** Indicateur de direction<br>avancé annonçant des restrictions<br>(art. 52) |  |
 | [Bild] **4.41** Panneau de présélection au-dessus<br>d’une voie de circulation sur route<br>principale<br>(art. 53) | [Bild] **4.42** Panneau de présélection au-dessus<br>d’une voie de circulation sur route<br>secondaire<br>(art. 53) |  |
 | **4.43** ... |  |  |
@@ -2051,7 +2060,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **4.46.1** Indicateur de direction «Parking<br>avec accès aux transports publics»<br>(exemple)<br>(art. 54) | [Bild] **4.47** Indicateur de direction<br>«Place de camping»<br>(art. 54) |  |
 | [Bild] **4.48** Indicateur de direction<br>«Terrain pour caravanes»<br>(art. 54) | [Bild] [tab]**4.49** Indicateur de direction<br>«Entreprise»<br>(art. 54) |  |
 | **4.50**... |  |  |
-| [Bild] **4.50.1** Indicateur de direction<br>«Itinéraire recommandé aux cyclistes»<br>(art. 54) | **4.50.2** ... |  |
+| [Bild] **4.50.1** Indicateur de direction<br>«Itinéraire recommandé aux cyclistes»<br>(art. 54) | [tab][tab][tab]**4.50.2** ... |  |
 | [Bild] **4.50.3** Indicateur de direction<br>«Itinéraire pour vélos tout terrain»<br>(exemple)<br>(art. 54) | [Bild] **4.50.4** Indicateur de direction «Itinéraire<br>pour engins assimilés<br>à des véhicules» (exemple)<br>(Art. 54*a*) |  |
 | [Bild] **4.50.5** Indicateur de direction en forme<br>de tableau destiné à un seul cercle<br>d’usagers (exemple)<br>(art. 54*a*) | [Bild] **4.50.6** Indicateur de direction en forme de tableau destiné à plusieurs cercles <br>d’usagers (exemple)<br>(art. 54*a*) |  |
 | [tab][tab]**4.51** ... | [Bild] **4.51.1** Indicateur de direction sans<br>destination (exemple)<br>(art. 54*a*) |  |
@@ -2062,7 +2071,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **4.56**Plaque numérotée pour routes européennes <br>(art. 56) | [Bild] **4.57**Plaque numérotée<br>pour routes <br>principales<br>(art. 56) | [Bild] **4.58**Plaque numérotée pour autoroutes et semi-<br>autoroutes<br>(art. 56) |
 | [Bild] **4.59** Plaque numérotée pour jonctions <br>(art. 56) | [Bild] **4.59.1** Plaque numérotée pour<br>ramifications<br>(art. 56) |  |
 
-### [Bild]c. Indication de la direction sur les autoroutes et les semi-autoroutes (art. 84 à 91)
+### c. Indication de la direction sur les autoroutes et les semi-autoroutes (art. 84 à 91)
 
 | [Bild] [tab][tab][tab][tab]**4.60** Panneau annonçant la prochaine<br>jonction<br>(art 86) | [Bild] **4.61** Indicateur de direction avancé,<br>destiné aux jonctions<br>(art 86) |
 |---|---|
@@ -2071,18 +2080,18 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **4.65** Panneau des distances en kilomètres<br>(art. 86 et 87) |  |
 | [Bild] **4.66** Panneau de ramification<br>(art. 87) | [Bild] **4.67** Premier indicateur de direction avancé,<br>destiné aux ramifications<br>(art. 87) |
 | [Bild] **4.68** Deuxième indicateur de direction avancé,<br>destiné aux ramifications<br>(art. 87) | [Bild] [tab][tab][tab][tab]**4.69** Panneau de présélection au-<br>dessus d’une voie de circulation<br>sur autoroute et semi-autoroute<br>(art. 86 et 87) |
-| [Bild] **4.70** Plaque indiquant<br>un téléphone de<br>secours<br>(art. 89) | [Bild] [tab][tab][tab][tab][tab]**4.71** Panneau indiquant un centre de police<br>(art. 89 al. 5) |
+| [Bild] **4.70** Plaque indiquant un téléphone <br>de secours (art. 89) | [Bild] [tab][tab][tab][tab][tab]**4.71** Panneau indiquant un centre de police<br>(art. 89 al. 5) |
 | [Bild] **4.72** Plaque indiquant le nombre de kilomètres<br>(art. 89) | [Bild] [tab][tab][tab]**4.73** Plaque indiquant le nombre <br>d’hectomètres<br>(art. 89) |
 
 ### d. Informations (art. 57 à 62)
 
 | [Bild] **4.75** État de la route<br>(art. 58) | [Bild] [tab][tab][tab]**4.76** Préavis sur l’état de la route<br>(art. 58) |  |
 |---|---|---|
-| [Bild] **4.77** Disposition des voies de circulation (exemples)<br>(art. 59) |  |  |
-| [Bild] **4.77.1** Disposition des voies<br>de circulation annonçant<br>des restrictions<br>(exemple)<br>(art. 59)<sup>[^365]</sup> | [tab] |  |
+| [Bild] **4.77** Disposition des voies de circulation (exemples) <br>(art. 59) |  |  |
+| [Bild] **4.77.1** Disposition des voies<br>de circulation annonçant<br>des restrictions<br>(exemple)<br>(art. 59)<sup>[^372]</sup> | [tab] |  |
 | [Bild] | [Bild] | [Bild] |
 | **4.77.2**Ouverture de la bande d’arrêt d’urgence (exemples) (art 59) |  |  |
-| **4.78**... | [Bild] **4.79**Place de camping<br>(art. 62) | [Bild] **4.80** Terrain pour caravanes<br>(art. 62) |
+| [tab][tab][tab][tab][tab][tab][tab]**4.78**... | [Bild] **4.79**Place de camping<br>(art. 62) | [Bild] **4.80** Terrain pour caravanes<br>(art. 62) |
 | [Bild] **4.81** Téléphone<br>(art. 62) | [Bild] **4.82** Premiers secours<br>(art. 62) | [Bild] **4.83** Poste de dépannage<br>(art. 62) |
 | [Bild] **4.84** Poste d’essence<br>(art. 62) | [Bild] **4.85** Hôtel-Môtel<br>(art. 62) | [Bild] **4.86** Restaurant<br>(art. 62) |
 | [Bild] **4.87** Rafraîchissement<br>(art. 62) | [Bild] **4.88** Poste d’information<br>(art. 62) | [Bild] **4.89** Auberge de jeunesse<br>(art. 62) |
@@ -2090,7 +2099,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] [tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab]**4.92** Extincteur <br>(art. 62) | [Bild] **4.93** Information sur les limitations<br>générales de vitesse<br>(art. 61) |  |
 | [Bild] **4.94** Direction et distance vers l’issue <br>de secours la plus proche<br>(art. 62) | [Bild] **4.95** Issue de secours<br>(art. 62) |  |
 
-## 5. Indications complétant les signaux (art. 63 à 65)
+## 5. Indications complétant les signaux (art. 63 à 65 et 69a)
 
 | [Bild] [tab][tab]**5.01** Plaque de distance<br>(art. 64) | [Bild] **5.02** Plaque indiquant ladistance et la direction<br>(art. 64) | [Bild] [tab][tab]**5.03** Longueur du<br>tronçon<br>(art. 64) |  |
 |---|---|---|---|
@@ -2106,9 +2115,10 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **5.34** Piéton<br>(art. 64) | [Bild] **5.35** Tramway ou chemin<br>de fer routier<br>(art. 64) | [Bild] **5.36** Tracteur<br>(art. 64) |  |
 | [Bild] **5.37** Char<br>(art. 64) | [Bild] **5.38** Dameuse de pistes<br>(art. 64) | [Bild] **5.39** Ski de fond<br>(art. 64) |  |
 | [Bild] **5.40** Skier<br>(art. 64) | [Bild] **5.41** Luger<br>(art. 64) | [Bild] **5.42** Station de recharge (art. 65) |  |
-| [Bild] **5.50** Avion/Aérodrome<br>(art. 64) | [Bild] **5.51** Quai de chargement pour le transport<br>sur rail (art. 64) | [Bild] **5.52** Quai de chargement<br>pour le transport<br>sur un bac<br>(art. 64) |  |
-| [Bild] **5.53** Zone industrielle et<br>artisanale<br>(art. 64) | [Bild] **5.54** Passage en douane avec dédouanement<br>à vue<br>(art. 64) | [Bild] **5.55** Trafic S<br>(art. 65) |  |
-| [Bild] **5.56** Hôpital avec service <br> d’urgence<br> (art. 65) | [Bild] **5.57** Téléphone de secours<br> art. 65) | [Bild] **5.58** Extincteur<br> (art. 65) |  |
+| [Bild] **5.43** Covoiturage<br>(art. 65) | [Bild] **5.50** Avion/Aérodrome<br>(art. 64) | [Bild] **5.51** Quai de chargement pour le transport<br>sur rail (art. 64) |  |
+| [Bild] **5.52** Quai de chargement<br>pour le transport<br>sur un bac<br>(art. 64) | [Bild] **5.53** Zone industrielle et<br>artisanale<br>(art. 64) | [Bild] **5.54** Passage en douane avec dédouanement<br>à vue<br>(art. 64) |  |
+| [Bild] **5.55** Trafic S<br>(art. 65) | [Bild] **5.56** Hôpital avec service <br>d’urgence<br>(art. 65) | [Bild] **5.57** Téléphone de secours<br>(art. 65) |  |
+| [Bild] **5.58** Extincteur<br> (art. 65) |  |  |  |
 
 ## 6. Marques et dispositifs de balisage (art. 72 à 79 et art. 82)
 
@@ -2119,7 +2129,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **6.08** Voie réservée aux bus (art. 74*b*) | [Bild] **6.09** Bande cyclable (art. 74*a*) |
 | [Bild] **6.10** Ligne d’arrêt**6.11** Stop**6.12** Ligne longitudinale continue<br>(art. 75) | [Bild] **6.12** Ligne longitudinale continue**6.13** Ligne d’attente**6.14** Présignalisation de la ligne d’attente<br>(art. 75) |
 | [Bild] **6.15** Ligne de bordure**6.16** Ligne de guidage<br>(art. 76) | [Bild] [tab]**6.16.1** Ligne de guidage prolongeant<br>une ligne d’attente<br>(art. 76) |
-| [Bild] [tab]**6.16.2**Ligne de guidage sur route principale <br>changeant de direction<br>(art. 76) | [Bild] **6.16.3**[^366] Ligne de guidage sur routeprincipale changeant de direction<br>(art. 76) |
+| [Bild] [tab]**6.16.2**Ligne de guidage sur route principale <br>changeant de direction<br>(art. 76) | [Bild] **6.16.3**[^373] Ligne de guidage sur routeprincipale changeant de direction<br>(art. 76) |
 | [Bild] **6.17** Passage pour piétons**6.18** Ligne interdisant l’arrêt<br>(art. 77) | [Bild] **6.19** Bande longitudinale pour piétons<br>(art. 77) |
 | [Bild] **6.20** Surfaces interdites au trafic<br>(art. 78) | [Bild] **6.21** Ligne en zigzag<br>(art. 79) |
 | [Bild] **6.22** Ligne interdisant le parcage<br>(art. 79) | [Bild] **6.23** Case interdite au parcage<br>(art. 79) |
@@ -2180,355 +2190,362 @@ La carte de stationnement mesure 14,8 cm de large et 10,6 cm de haut. Le fond de
 [^12]: RS 741.621
 [^13]: Introduite par l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
 [^14]: RS 725.111
-[^15]: Abrogés par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
-[^16]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 1862).
-[^18]: Nouvelle teneur selon le ch. IV de l’O du 7 avr. 1982, en vigueur depuis le 1er mai 1982 (RO 1982 531).
-[^19]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^21]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438). Il a été tenu compte de cette mod. dans tout le texte.
-[^22]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^23]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^25]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^26]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^30]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^31]: Nouvelle expression selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459). Il a été tenu compte de cette mod. dans tout le texte.
-[^32]: Abrogée par le ch. I de l’O du 25 janv. 1989, avec effet au 1er mai 1989 (RO 1989 438).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^35]: Abrogés par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^36]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^16]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
+[^17]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 1862).
+[^19]: Nouvelle teneur selon le ch. IV de l’O du 7 avr. 1982, en vigueur depuis le 1er mai 1982 (RO 1982 531).
+[^20]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^24]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^26]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^28]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^29]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^33]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^34]: Nouvelle expression selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459). Il a été tenu compte de cette mod. dans tout le texte.
+[^35]: Abrogée par le ch. I de l’O du 25 janv. 1989, avec effet au 1er mai 1989 (RO 1989 438).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^39]: RS 741.11
-[^40]: Nouvelle teneur de la dernière phrase selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^43]: Nouvelle expression selon le ch. I de l’O du 15 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1317). Il a été tenu compte de cette mod. dans tout le texte.
-[^44]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^46]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^48]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^49]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^38]: Abrogés par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^39]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^42]: RS 741.11
+[^43]: Nouvelle teneur de la dernière phrase selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^46]: Nouvelle expression selon le ch. I de l’O du 15 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1317). Il a été tenu compte de cette mod. dans tout le texte.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^49]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^51]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
 [^52]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^53]: Introduite par l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2105).
-[^55]: Nouvelle teneur de la phrase selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4241).
-[^57]: RS 741.621
-[^58]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^59]: Le renvoi a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
-[^61]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^62]: Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
-[^63]: RS 741.41
-[^64]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^65]: RS 741.11
-[^66]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^68]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
-[^69]: RS 741.11
-[^70]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
-[^71]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^72]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
-[^73]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^74]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^75]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^55]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^56]: Introduite par l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2105).
+[^58]: Nouvelle teneur de la phrase selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4241).
+[^60]: RS 741.621
+[^61]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^62]: Le renvoi a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^64]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^65]: Introduit par le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^66]: RS 741.41
+[^67]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^68]: RS 741.11
+[^69]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^71]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
+[^72]: RS 741.11
+[^73]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
+[^74]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^75]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 1651).
+[^76]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
 [^77]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^81]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^82]: Introduit par le ch. I de l’O du 19 août 2009 (RO 2009 4241). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4623).
+[^78]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^80]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
 [^83]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^84]: RO 1980 449
-[^85]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^86]: RS 741.41
-[^87]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^88]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^89]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^90]: RS 741.11
-[^91]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^92]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^84]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^85]: Introduit par le ch. I de l’O du 19 août 2009 (RO 2009 4241). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4623).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^87]: RO 1980 449
+[^88]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^89]: RS 741.41
+[^90]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^91]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^92]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^93]: RS 741.11
 [^94]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^95]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^96]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Abrogé par le ch. I de l’O du 28 sept. 2001 (RO 2001 2719).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^101]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^103]: RS 741.11
-[^104]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^105]: RS 741.11
-[^106]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^108]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^109]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^110]: Abrogé par le ch. I de l’O du 28 sept. 2001, avec effet au 1er janv. 2002 (RO 2001 2719).
-[^111]: RS 741.11
-[^112]: Dernière phrase abrogée par le ch. I de l’O du 12 fév. 1992, avec effet au 15 mars 1992 (RO 1992 514).
-[^113]: RS 741.621
-[^114]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^115]: RS 741.11
-[^116]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^95]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^98]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^99]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Abrogé par le ch. I de l’O du 28 sept. 2001 (RO 2001 2719).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^104]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^106]: RS 741.11
+[^107]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^108]: RS 741.11
+[^109]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^111]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^112]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^113]: Abrogé par le ch. I de l’O du 28 sept. 2001, avec effet au 1er janv. 2002 (RO 2001 2719).
+[^114]: RS 741.11
+[^115]: Dernière phrase abrogée par le ch. I de l’O du 12 fév. 1992, avec effet au 15 mars 1992 (RO 1992 514).
+[^116]: RS 741.621
 [^117]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^118]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^120]: RS 741.11
-[^121]: Erratum du 9 juin 2020, ne concerne que le texte italien (RO 2020 2095).
-[^122]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^124]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^125]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^126]: Phrase introduite par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^127]: Transfert de la compétence du DFJP au DETEC selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440). Il a été tenu compte de cette mod. dans tout le texte.
-[^128]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^130]: Abrogé par le ch. I de l’O du 7 mars 1994, avec effet au 1er avr. 1994 (RO 1994 1103).
-[^131]: Phrase introduite par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^118]: RS 741.11
+[^119]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^122]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^123]: RS 741.11
+[^124]: Erratum du 9 juin 2020, ne concerne que le texte italien (RO 2020 2095).
+[^125]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^126]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^127]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^128]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^129]: Phrase introduite par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^130]: Transfert de la compétence du DFJP au DETEC selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440). Il a été tenu compte de cette mod. dans tout le texte.
+[^131]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
 [^133]: Abrogé par le ch. I de l’O du 7 mars 1994, avec effet au 1er avr. 1994 (RO 1994 1103).
-[^134]: Abrogé par le ch. I de l’O du 17 août 2005, avec effet au 1er mars 2006 (RO 2005 4495).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^136]: Introduit par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^137]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^138]: Abrogé par le ch. I de l’O du 17 août 2005, avec effet au 1er mars 2006 (RO 2005 4495).
-[^139]: Abrogé par le ch. I de l’O du 25 janv. 1989, avec effet au 1er mai 1989 (RO 1989 438).
-[^140]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^142]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^144]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^145]: RS 741.272
-[^146]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^147]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^149]: Abrogé par le ch. I de l’O du 25 janv. 1989, avec effet au 1er mai 1989 (RO 1989 438).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^134]: Phrase introduite par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^136]: Abrogé par le ch. I de l’O du 7 mars 1994, avec effet au 1er avr. 1994 (RO 1994 1103).
+[^137]: Abrogé par le ch. I de l’O du 17 août 2005, avec effet au 1er mars 2006 (RO 2005 4495).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^139]: Introduit par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^140]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^141]: Abrogé par le ch. I de l’O du 17 août 2005, avec effet au 1er mars 2006 (RO 2005 4495).
+[^142]: Abrogé par le ch. I de l’O du 25 janv. 1989, avec effet au 1er mai 1989 (RO 1989 438).
+[^143]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^145]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^148]: RS 741.272
+[^149]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^150]: Introduit par le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
 [^151]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^153]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^154]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^155]: Phrase abrogée par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
-[^156]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^157]: Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
-[^158]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^159]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^160]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^161]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^162]: Introduit par le ch. I de l’O du 1er avr. 1998 (RO 1998 1440). Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^163]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^164]: RS 741.41
-[^165]: Introduit par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 23 sept. 2002 (RO 2002 3174).
-[^166]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^167]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^168]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^169]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^170]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^171]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992 (RO 1992 514).
-[^172]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^173]: RO 1980 449
-[^174]: Nouvelle teneur selon le ch. IV de l’O du 7 avr. 1982, en vigueur depuis le 1er mai 1982 (RO 1982 531).
-[^175]: Nouvelle teneur selon l’art. 11 ch. 2 de l’O du 24 août 2011 sur la vignette autoroutière, en vigueur depuis le 1er déc. 2011 (RO 2011 4111).
-[^176]: RS 741.71
-[^177]: RS 741.11
-[^178]: Introduite par le ch. I de l’O du 17 août 2005 (RO 2005 4495). Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2105).
-[^179]: Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
-[^180]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
-[^181]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^182]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^183]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^184]: RS 741.11
-[^185]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
-[^186]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
-[^187]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^188]: Phrase introduite par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^189]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^190]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^191]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^192]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^193]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^194]: Abrogée par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
-[^195]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^196]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^197]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^198]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^199]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^200]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^201]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^202]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^203]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^204]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^205]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^206]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^207]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495). Voir aussi l’al. 1 des disp. fin. de cette modification, avant l’annexe 1.
-[^208]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^209]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^210]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^152]: Abrogé par le ch. I de l’O du 25 janv. 1989, avec effet au 1er mai 1989 (RO 1989 438).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^156]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^157]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^158]: Phrase abrogée par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
+[^161]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^162]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^163]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^164]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^165]: Introduit par le ch. I de l’O du 1er avr. 1998 (RO 1998 1440). Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^166]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^167]: RS 741.41
+[^168]: Introduit par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 23 sept. 2002 (RO 2002 3174).
+[^169]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^170]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^171]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^172]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^173]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^174]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^175]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^176]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992 (RO 1992 514).
+[^177]: Nouvelle expression selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^178]: RO 1980 449
+[^179]: Nouvelle teneur selon le ch. IV de l’O du 7 avr. 1982, en vigueur depuis le 1er mai 1982 (RO 1982 531).
+[^180]: Nouvelle teneur selon l’art. 11 ch. 2 de l’O du 24 août 2011 sur la vignette autoroutière, en vigueur depuis le 1er déc. 2011 (RO 2011 4111).
+[^181]: RS 741.71
+[^182]: RS 741.11
+[^183]: Introduite par le ch. I de l’O du 17 août 2005 (RO 2005 4495). Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2105).
+[^184]: Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
+[^185]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
+[^186]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^187]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^188]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^189]: RS 741.11
+[^190]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^191]: Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1935).
+[^192]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^193]: Phrase introduite par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^194]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^196]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^197]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^198]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^199]: Abrogée par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
+[^200]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^202]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^203]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^204]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^205]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^206]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^207]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^208]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^209]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^210]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
 [^211]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^212]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^213]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^214]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^215]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^217]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
-[^218]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^219]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^220]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^221]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^222]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^223]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^224]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^225]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^226]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^227]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^228]: RS 741.11
-[^229]: Introduite par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^230]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^231]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^232]: RS 741.11
-[^233]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^234]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^212]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495). Voir aussi l’al. 1 des disp. fin. de cette modification, avant l’annexe 1.
+[^213]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^214]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^215]: Introduit par le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^216]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^217]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^218]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^219]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^220]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^222]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er janv. 2021 (RO 2020 2145).
+[^223]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^224]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^225]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^226]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^228]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^229]: Nouvelle teneur selon l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^230]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^231]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^232]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^233]: RS 741.11
+[^234]: Introduite par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
 [^235]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^236]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^237]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^238]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^239]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^240]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^236]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^237]: RS 741.11
+[^238]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^239]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^240]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
 [^241]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^242]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^243]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^244]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
-[^245]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^246]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^247]: RO 1980 449
-[^248]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^249]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^250]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^251]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^252]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^242]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^243]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^244]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^245]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^246]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^247]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^248]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^249]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^250]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
+[^251]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^252]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^253]: RO 1980 449
 [^254]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^255]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^256]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^257]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^258]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^255]: Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^256]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^258]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
 [^259]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^260]: Abrogé par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
-[^261]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^262]: Abrogée par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^263]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^260]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^261]: Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^262]: Introduit par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^263]: Introduit par le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
 [^264]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^265]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^266]: Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5971).
-[^267]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^268]: Abrogé par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
-[^269]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^270]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^271]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^272]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^273]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^274]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^266]: Abrogé par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
+[^267]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^268]: Abrogée par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^269]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^270]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^271]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^272]: Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5971).
+[^273]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^274]: Abrogé par le ch. I de l’O du 1er avr. 1998, avec effet au 1er juin 1998 (RO 1998 1440).
 [^275]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^276]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^277]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^278]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^279]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^280]: Introduit par le ch. I de l’O du 17 août 2005 (RO 2005 4495). Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^281]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^282]: Introduite par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^283]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^284]: Nouvelle teneur selon l’art. 90 ch. 1 de l’O du 11 fév. 2004 sur la circulation militaire, en vigueur depuis le 1er mars 2004 (RO 2004 945).
-[^285]: Introduit par le ch. IV de l’O du 7 avr. 1982 (RO 1982 531). Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^286]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^288]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^289]: Phrase introduite par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^290]: Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
-[^291]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
-[^292]: RS 741.11
-[^293]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
-[^294]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^295]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^296]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^297]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^298]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^299]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^300]: Nouvelle teneur selon le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^301]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^302]: RS 741.621
-[^303]: Abrogé par le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^304]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^305]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^306]: Nouvelle teneur selon le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
-[^307]: Introduit par le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992 (RO 1992 514).
-[^308]: RS 741.272
-[^309]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^310]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^311]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^312]: RS 741.11
-[^313]: Nouvelle teneur selon le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
-[^314]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
-[^315]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
-[^316]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^317]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
-[^318]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^319]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
+[^276]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^277]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^278]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^279]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^280]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^281]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^282]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^283]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^284]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^285]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^286]: Introduit par le ch. I de l’O du 17 août 2005 (RO 2005 4495). Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^287]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^288]: Introduite par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^289]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^290]: Nouvelle teneur selon l’art. 90 ch. 1 de l’O du 11 fév. 2004 sur la circulation militaire, en vigueur depuis le 1er mars 2004 (RO 2004 945).
+[^291]: Introduit par le ch. IV de l’O du 7 avr. 1982 (RO 1982 531). Nouvelle teneur selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^292]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^293]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^294]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^295]: Phrase introduite par le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^296]: Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 1994, en vigueur depuis le 1er avr. 1994 (RO 1994 1103).
+[^297]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
+[^298]: RS 741.11
+[^299]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5131).
+[^300]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^301]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^302]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^303]: Nouvelle teneur selon l’annexe ch. II 1 de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^304]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^305]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^306]: Nouvelle teneur selon le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^307]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^308]: RS 741.621
+[^309]: Abrogé par le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^310]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^311]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^312]: Nouvelle teneur selon le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
+[^313]: Introduit par le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992 (RO 1992 514).
+[^314]: RS 741.272
+[^315]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^316]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^317]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^318]: RS 741.11
+[^319]: Nouvelle teneur selon le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
 [^320]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
-[^321]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
-[^322]: Introduite par le ch. II de l’O du 1er oct. 1984, en vigueur depuis le 1er janv. 1985 (RO 1984 1119).
-[^323]: Introduite par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^324]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
-[^325]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^326]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^327]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^328]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^329]: RS 741.11
-[^330]: Abrogé par le ch. I de l’O du 3 juil. 2002, avec effet au 1er janv. 2003 (RO 2002 3213).
-[^331]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^332]: Abrogé par le ch. I de l’O du 12 fév. 1992, avec effet au 15 mars 1992 (RO 1992 514).
-[^333]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^334]: Nouvelle teneur selon le ch. II 21 de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 704).
-[^335]: Nouvelle teneur selon le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^336]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992 (RO 1992 514).
-[^337]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
-[^338]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
-[^339]: Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2105).
-[^340]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
-[^341]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 6 déc. 1999 sur l’organisation du DETEC, en vigueur depuis le 1er janv. 2000 (RO 2000 243).
-[^342]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
-[^343]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse des professionnels de la route et des transports (VSS), Sihlquai 255, 8005 Zurich, www.vss.ch.
-[^344]: [RO 1963 537, 1967 263 art. 23 al. 2 let. c, 1969 813 art. 36 ch. 3, 1971 1882, 1975 1216]
-[^345]: Les mod. peuvent être consultées au RO 1979 1961.
-[^346]: RO 1980 316
-[^347]: Introduit par l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^348]: Introduit par le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
-[^349]: Introduit par l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^350]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^351]: RO 1989 438
-[^352]: Cet al. est abrogé.
-[^353]: Cet al. a est abrogé.
-[^354]: RO 1990 66
-[^355]: RO 1994 1103
-[^356]: RO 1998 1440
-[^357]: RO 2001 2719
-[^358]: RO 2005 4495
-[^359]: Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
-[^360]: Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou 100/70.
-[^361]: Dans des cas spéciaux, ou pourra placer le signal de format 70/100 cm.
-[^362]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
-[^363]: Pour les indicateurs de direction et les indicateurs de direction avancés, on n’utilisera pas pour le numérotage des routes des caractères plus grands que ceux en usage sur les autres indicateurs; le cas échéant, l’encadrement du numéro sera réduit en conséquence.
-[^364]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
-[^365]: RO 1980 449
-[^366]: RO 1980 449
+[^321]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 1998, en vigueur depuis le 1er juin 1998 (RO 1998 1440).
+[^322]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^323]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
+[^324]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^325]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 498).
+[^326]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
+[^327]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989, en vigueur depuis le 1er janv. 1990 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
+[^328]: Nouvelle teneur selon le ch. II de l’O du 20 déc. 1989 (RO 1990 66). Voir aussi la disp. fin. de cette mod., avant l’annexe 1.
+[^329]: Introduite par le ch. II de l’O du 1er oct. 1984, en vigueur depuis le 1er janv. 1985 (RO 1984 1119).
+[^330]: Introduite par le ch. I de l’O du 25 janv. 1989 (RO 1989 438). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^331]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2719).
+[^332]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^333]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^334]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^335]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^336]: RS 741.11
+[^337]: Abrogé par le ch. I de l’O du 3 juil. 2002, avec effet au 1er janv. 2003 (RO 2002 3213).
+[^338]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^339]: Abrogé par le ch. I de l’O du 12 fév. 1992, avec effet au 15 mars 1992 (RO 1992 514).
+[^340]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^341]: Nouvelle teneur selon le ch. II 21 de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 704).
+[^342]: Nouvelle teneur selon le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^343]: Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992 (RO 1992 514).
+[^344]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2459).
+[^345]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 438).
+[^346]: Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2105).
+[^347]: Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006 (RO 2005 4495).
+[^348]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 6 déc. 1999 sur l’organisation du DETEC, en vigueur depuis le 1er janv. 2000 (RO 2000 243).
+[^349]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
+[^350]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse des professionnels de la route et des transports (VSS), Sihlquai 255, 8005 Zurich, www.vss.ch.
+[^351]: [RO 1963 537, 1967 263 art. 23 al. 2 let. c, 1969 813 art. 36 ch. 3, 1971 1882, 1975 1216]
+[^352]: Les mod. peuvent être consultées au RO 1979 1961.
+[^353]: RO 1980 316
+[^354]: Introduit par l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^355]: Introduit par le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
+[^356]: Introduit par l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^357]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^358]: RO 1989 438
+[^359]: Cet al. est abrogé.
+[^360]: Cet al. a est abrogé.
+[^361]: RO 1990 66
+[^362]: RO 1994 1103
+[^363]: RO 1998 1440
+[^364]: RO 2001 2719
+[^365]: RO 2005 4495
+[^366]: Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
+[^367]: Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou 100/70.
+[^368]: Dans des cas spéciaux, ou pourra placer le signal de format 70/100 cm.
+[^369]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
+[^370]: Pour les indicateurs de direction et les indicateurs de direction avancés, on n’utilisera pas pour le numérotage des routes des caractères plus grands que ceux en usage sur les autres indicateurs; le cas échéant, l’encadrement du numéro sera réduit en conséquence.
+[^371]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
+[^372]: RO 1980 449
+[^373]: RO 1980 449
