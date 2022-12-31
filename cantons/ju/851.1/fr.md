@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.1"
 title: "Loi sur l’aide au recouvrement, l’avance et le versement provisionnel de contributions d’entretien"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49826/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9411"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 sur l’aide au recouvrement, l’avance et le versement
-provisionnel de contributions d’entretien
+provisionnel de contributions d’entretien (LARPA)11)
 du 21 juin 2000
 
 Le Parlement de la République et Canton du Jura,
@@ -27,12 +27,12 @@ a) Aide au
 recouvrement
 
 Article premier 1 Lorsque le débiteur d’une contribution d’entretien
-néglige son obligation, le Service de l’action sociale3) apporte une aide
+néglige son obligation, le Service de l’action sociale 3) apporte une aide
 adéquate et gratuite au créancier en vue du recouvrement de sa créance.
 2 Cette aide s’applique également aux allocations pour enfants résultant de
 
 la législation fédérale sur les allocations familiales dans l’agriculture et aux
-allocations de la loi du 20 avril 1989 sur les allocations familiales 4).
+allocations de la loi du 20 avril 1989 sur les allocations familiales4).
 3 L’aide au recouvrement s’étend en outre aux indemnités uniques versées
 
 en vertu de l'article 295 du Code civil suisse.
@@ -102,19 +102,25 @@ Art. 8 1 Le Service de l’action sociale établit d’office les faits.
 3 Sauf disposition légale contraire, il peut se renseigner directement auprès
 
 d’autres services communaux, cantonaux et fédéraux.
+4
+
+Le Service de l'action sociale a accès, y compris le cas échéant par
+communication en ligne, aux données fiscales permettant de déterminer le
+revenu et la fortune des débiteurs et des bénéficiaires de pensions
+alimentaires. Le Gouvernement règle, par voie d'ordonnance, en particulier
+les catégories de données que le Service de l'action sociale est habilité à
+obtenir et à traiter. Il fixe également les limites d'accès.12)
 Décision
 
 Art. 9 1 Le Service de l’action sociale statue dès qu’il dispose de tous les
 éléments nécessaires.
+2
+
+851.1
 2 En cas d’octroi d’avance ou de versement provisionnel, la décision est
 
 revue de manière approfondie dès l’apparition d’un fait nouveau, mais au
 moins une fois par année.
-
-2
-
-851.1
-
 Notification
 
 Art. 10 La décision est notifiée au requérant et à son représentant légal,
@@ -157,19 +163,18 @@ Mandataire
 Art. 14 Le Service de l’action sociale agit en qualité de mandataire du
 requérant ou de son représentant légal. Il entreprend les démarches
 nécessaires en vue du recouvrement des contributions dues.
-SECTION 3 : Avance et versement provisionnel
 
+3
+
+851.1
+
+SECTION 3 : Avance et versement provisionnel
 Limites de
 revenu et de
 fortune
 
 Art. 15 1 Le Gouvernement fixe les limites de revenu et de fortune
 permettant d’obtenir des avances ou des versements provisionnels.
-
-3
-
-851.1
-
 2 Il peut s'inspirer de la législation relative aux prestations complémentaires
 
 à l'assurance-vieillesse, survivants et invalidité.
@@ -218,31 +223,32 @@ est déposée.
 
 Les prestations sont versées mensuellement au créancier ou à son
 représentant légal.
-Fin du droit aux
-prestations
-
-Art. 20 Le droit aux prestations cesse :
-a) lorsque s'éteint le droit à la contribution d’entretien;
-b) lorsque le créancier sort des limites de revenu et de fortune;
-c) dès la fin de la formation de l’enfant pour autant qu’elle soit achevée
-dans des délais normaux;
 
 4
 
 851.1
-d)
-e)9)
+
+Fin du droit aux
+prestations
+
+Art. 20 Le droit aux prestations cesse :
 
 Restitution
 
+Art. 21 1 Le créancier est tenu de restituer les avances et les versements
+provisionnels qu’il a perçus indûment.
+
+a) lorsque s'éteint le droit à la contribution d’entretien;
+b) lorsque le créancier sort des limites de revenu et de fortune;
+c) dès la fin de la formation de l’enfant pour autant qu’elle soit achevée
+dans des délais normaux;
+d)
 après le versement de douze mensualités si le conjoint n’a pas la
 garde des enfants;
-après le versement de douze mensualités si le créancier a droit à
+e)9) après le versement de douze mensualités si le créancier a droit à
 une contribution pécuniaire fondée sur la loi sur le partenariat
 enregistré entre personnes du même sexe (LPart)10).
 
-Art. 21 1 Le créancier est tenu de restituer les avances et les versements
-provisionnels qu’il a perçus indûment.
 2 Sauf cas de rigueur manifeste, le Service de l’action sociale peut imputer,
 
 dans une mesure raisonnable, les montants touchés indûment sur les
@@ -260,7 +266,7 @@ satisfaction du droit du créancier.
 Adaptation des
 limites
 
-Art. 23 1 Le Gouvernement adapte, au plus une fois par année au 1 er
+Art. 23 1 Le Gouvernement adapte, au plus une fois par année au 1er
 janvier, les limites de revenu et de fortune ainsi que le montant maximal
 des prestations.
 2 Lorsque les limites sont fixées sur la base de la législation relative aux
@@ -274,6 +280,11 @@ et
 
 au moins de l'indice suisse des prix à la consommation par rapport à
 l'indice du 1er janvier 2000 ou de la dernière adaptation.
+
+5
+
+851.1
+
 SECTION 4 : Organe d’exécution et financement
 Service de
 l’action sociale
@@ -281,11 +292,6 @@ l’action sociale
 Art. 24 1 Le Service de l’action sociale est l’organe chargé d’appliquer la
 présente loi. Il reçoit les requêtes, dirige la procédure et prend les
 décisions.
-
-5
-
-851.1
-
 2 Il informe le public et remet aux communes ainsi qu'aux services sociaux
 
 régionaux la documentation nécessaire en matière d’aide au
@@ -324,23 +330,23 @@ a) Principe
 Art. 28 1 Le créancier ou son représentant légal peut recourir, auprès du
 juge administratif dans les 30 jours dès la notification de la décision du
 Service de l’action sociale.
-2 Toute action ou tout recours en rapport avec la présente loi est de la
+2 Toute action ou tout recours en
 
+rapport avec la présente loi est de la
 compétence du juge administratif en première instance.
 b) Procédure,
 audience
 
 Art. 29 1 Le juge donne connaissance du recours au Service de l'action
 sociale.
-2 En règle générale, le juge convoque les parties à une audience.
-3 Le juge peut renoncer à l’audience, notamment lorsque le litige ne porte
-
-que sur des questions de droit.
 
 6
 
 851.1
+2 En règle générale, le juge convoque les parties à une audience.
+3 Le juge peut renoncer à l’audience, notamment lorsque le litige ne porte
 
+que sur des questions de droit.
 c) Défaut à
 l’audience
 
@@ -400,6 +406,11 @@ jugement du juge administratif.
 
 Le juge administratif ou le président de la Cour administrative peut
 accorder l’effet suspensif à un recours.
+
+7
+
+851.1
+
 b) Qualité de
 partie
 
@@ -410,10 +421,6 @@ c) Assistance
 d’un avocat
 
 Art. 37 Les parties peuvent se faire assister par un avocat.
-
-7
-
-851.1
 
 d) Renvoi
 
@@ -448,10 +455,17 @@ La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
+2)
 
 RS 210
 RSJU 101
-3) Nouvelle dénomination selon l'article 78 de la loi du 15 décembre 2000 sur l'action
+
+8
+
+851.1
+3)
+
+Nouvelle dénomination selon l'article 78 de la loi du 15 décembre 2000 sur l'action
 sociale, en vigueur depuis le 1er janvier 2002 (RSJU 850.1). Il a été tenu compte de
 cette modification dans toute la présente loi.
 4) RSJU 836.1
@@ -466,6 +480,12 @@ sexe, en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, en
 vigueur depuis le 1er janvier 2007 (RSJU 211.2)
 10) RS 211.231
-2)
+11) Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+1er janvier 2023
+12) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
 
-8
+9
+
+851.1
+
+10
