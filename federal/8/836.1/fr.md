@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210701-fr-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230101-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur les allocations familiales dans l’agriculture
 
-(LFA)**[^1]**
+(LFA)[^1]
 
-du 20 juin 1952 (Etat le 1<sup>er</sup> juillet 2021)
+du 20 juin 1952 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -127,9 +127,9 @@ Les dispositions suivantes de la LAFam sont applicables par analogie, même si e
 
 <sup>3</sup> Les agriculteurs indépendants qui exercent leur activité à titre accessoire ainsi que les exploitants d’alpages n’ont droit aux allocations familiales que pour le temps qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.[^35]
 
-<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité au sens de l’art. 329*f* du code des obligations (CO)[^36], le congé de paternité au sens de l’art. 329*g* CO et le congé de prise en charge au sens de l’art. 329*i* CO.[^37]
+<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité prévu à l’art. 329*f*du code des obligations (CO)[^36], de paternité au sens de l’art. 329*g* CO, de prise en charge prévu à l’art. 329*i* CO et durant le congé d’adoption prévu à l’art. 329*j*CO.[^37]
 
-###### Art. 11et 12[^38]
+###### Art. 11 et 12[^38]
 
 # II. Organisation
 
@@ -249,64 +249,64 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 [^2]: [RS 1 3; RO 1996 2502]. Aux disp. mentionnées correspondent actuellement les art. 104 et 123 de la Cst. du 18 avr. 1999 (RS 101).
 [^3]: Nouvelle teneur selon le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
 [^4]: FF 1952 I 208
-[^5]: Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^5]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^6]: RS 830.1
-[^7]: Introduit par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^8]: Introduit par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^7]: Introduit par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^8]: Introduit par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^9]: RS 830.1
 [^10]: RS 836.2
-[^11]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^12]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^11]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^12]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^13]: RS 836.2
-[^14]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^14]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis le 1er avr. 1974 (RO 1974 689; FF 1973 I 1370).
-[^16]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^17]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 350; FF 1983 IV 213). Abrogé par ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^16]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^17]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 350; FF 1983 IV 213). Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^18]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
 [^19]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er avr. 1984 (RO 1984 350 352; FF 1983 IV 213).
-[^20]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^21]: Introduit par le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^20]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^21]: Introduit par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^22]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^23]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 323 324; FF 2006 6027).
-[^24]: Nouvelle teneur selon le ch. 114 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^25]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^24]: Nouvelle teneur selon l’annexe ch. 114 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^25]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^26]: RS 836.2
 [^27]: RS 831.10
-[^28]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^28]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^29]: RS 836.2
 [^30]: RS 830.1
 [^31]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
-[^32]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^32]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^33]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 323 324; FF 2006 6027).
-[^34]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^35]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^34]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^35]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^36]: RS 220
-[^37]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon le ch. II 5 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
-[^38]: Abrogés par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^37]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon l’annexe ch. 4 de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
+[^38]: Abrogés par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^39]: RS 831.10
 [^40]: RS 830.1
-[^41]: Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^42]: Abrogé par le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^41]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^42]: Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^43]: RS 831.10
 [^44]: RS 831.10
-[^45]: Abrogé par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^45]: Abrogé par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^46]: RS 831.10
 [^47]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
 [^48]: RS 830.1
-[^49]: Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^49]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^50]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
 [^51]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
 [^52]: [RS 5 851; RO 1954 578. RO 2008 3455 ch. I 14]
 [^53]: Nouvelle teneur selon le ch. I 14 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 [^54]: Abrogé par le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641)
 [^55]: Nouvelle teneur selon le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-[^56]: Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^56]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^57]: RS 830.1
 [^58]: RS 831.10
-[^59]: Nouvelle teneur selon le ch. 114 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^59]: Nouvelle teneur selon l’annexe ch. 114 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 [^60]: RS 831.10
 [^61]: Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-[^62]: Nouvelle teneur selon le ch. 9 de l’annexe à l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^62]: Nouvelle teneur selon l’annexe ch. 9 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
 [^63]: RS 0.142.112.681
 [^64]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
 [^65]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
@@ -314,11 +314,11 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 [^67]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
 [^68]: RS 0.632.31
 [^69]: Anciennement V.
-[^70]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^70]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^71]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 [^72]: RS 836.2
 [^73]: RS 831.10
-[^74]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^74]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^75]: RS 830.1
-[^76]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^76]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^77]: Voir actuellement l’art. 49b.
