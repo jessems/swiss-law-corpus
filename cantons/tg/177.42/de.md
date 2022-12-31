@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.42"
 title: "Pensionskassenreglement"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219544/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/231223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18123"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 177.42
 
 Pensionskassenreglement (R PKTG)
-vom 12. Juni 2019 (Stand 1. Juli 2022)
+vom 12. Juni 2019 (Stand 1. Januar 2023)
 
 Erlassen von der Pensionskassenkommission der Pensionskasse Thurgau.
 
@@ -352,9 +352,10 @@ wieder einbringen.
 Sonderleistungen des Arbeitgebers
 1 Allfällige Sonderleistungen des Arbeitgebers werden zwingend als Rente ausgerichtet.
 2 Angehörige des Polizeikorps erhalten ab dem vollendeten 62. Altersjahres bis zum
-Erreichen des AHV-Alters eine Arbeitgeberrente, die durch den Arbeitgeber finanziert wird. Die Arbeitgeberrente wird entsprechend dem durchschnittlichen Beschäftigungsgrad zwischen dem 54. und 57. Altersjahr berechnet. Bei einem Eintritt nach
-dem 54. Altersjahr erfolgt die Berechnung aufgrund der 3 Jahre nach dem Eintritt.
-Die Kürzungsbedingungen gemäss § 30 Abs. 3 bis Abs. 5 gelten sinngemäss, vorbehalten bleibt § 78.
+Erreichen des AHV-Referenzalters eine Arbeitgeberrente, die durch den Arbeitgeber
+finanziert wird. Die Arbeitgeberrente wird entsprechend dem durchschnittlichen Beschäftigungsgrad zwischen dem 54. und 57. Altersjahr berechnet. Bei einem Eintritt
+nach dem 54. Altersjahr erfolgt die Berechnung aufgrund der 3 Jahre nach dem Eintritt. Die Kürzungsbedingungen gemäss § 30 Abs. 3 bis Abs. 5 gelten sinngemäss,
+vorbehalten bleibt § 78. *
 
 5. Leistungen
 § 18
@@ -432,30 +433,35 @@ Anspruch auf Altersrente
 1 Die versicherte Person hat die Möglichkeit, sich zwischen dem 58. und dem 70. Altersjahr pensionieren zu lassen.
 2 Der Anspruch auf die Altersrente beginnt am Monatsersten nach Erreichen des
 Pensionierungsalters. Der Anspruch auf die Altersrente erlischt am Ende des Sterbemonats.
-3 Beendet eine versicherte Person das Arbeitsverhältnis beim Arbeitgeber nach Erreichen des AHV-Alters ohne eine neue Stelle anzutreten oder sich arbeitslos zu
-melden, erfolgt die Pensionierung. Vorbehalten bleiben § 21 und § 45 bis § 47.
+3 Beendet eine versicherte Person das Arbeitsverhältnis beim Arbeitgeber nach Erreichen des AHV-Referenzalters ohne eine neue Stelle anzutreten oder sich arbeits los zu melden, erfolgt die Pensionierung. Vorbehalten bleiben § 21 und § 45 bis
+§ 47. *
 § 20
 Höhe der Altersrente
 1 Die Höhe der Altersrente ergibt sich aus der Multiplikation des im Zeitpunkt der
 Pensionierung vorhandenen Sparguthabens mit dem reglementarisch festgelegten
 Umwandlungssatz zum Zeitpunkt des Rentenbezuges.
+1bis Die maximale Höhe der jährlichen Altersrente gemäss Abs. 1 ist auf die 10fache
+maximale, jährliche AHV-Rente begrenzt. Wird für die Finanzierung der Altersrente
+nicht das gesamte Sparguthaben benötigt, ist der überschiessende Teil des Sparguthabens zwingend in Kapitalform gemäss § 23 zu beziehen. *
 2 Bezieht eine versicherte Person beim Erreichen des ordentlichen Pensionierungsalters eine Invalidenrente, wird diese durch eine Altersrente gemäss Abs. 1 ersetzt.
-§ 21
-Rentenaufschub
-1 Falls keine Austrittsleistung gemäss § 45 Abs. 1 an eine neue Vorsorgeeinrichtung
-überwiesen wird, kann die versicherte Person die Ausrichtung der Altersrente aufschieben, sofern eine weitere Erwerbstätigkeit ausgeübt wird. Der Aufschub kann
-längstens bis zum vollendeten 70. Altersjahr erfolgen. Das Sparguthaben wird bis
-zum Bezug verzinst. *
 
 10
 
-R PKTG
-
 177.42
 
-Bei einem Aufschub kann kein Anspruch auf eine Invalidenrente entstehen. Für die
+R PKTG
+
+§ 21
+
+Rentenaufschub
+
+Falls keine Austrittsleistung gemäss § 45 Abs. 1 an eine neue Vorsorgeeinrichtung
+überwiesen wird, kann die versicherte Person die Ausrichtung der Altersrente aufschieben, sofern eine weitere Erwerbstätigkeit ausgeübt wird. Der Aufschub kann
+längstens bis zum vollendeten 70. Altersjahr erfolgen. Das Sparguthaben wird bis
+zum Bezug verzinst. *
+2 Bei einem Aufschub kann kein Anspruch auf eine Invalidenrente entstehen. Für die
 Bemessung der Hinterlassenenleistungen gilt die versicherte Person als Altersrentenbezüger.
-2
+1
 
 § 22
 Teilpensionierung
@@ -481,10 +487,6 @@ Zeitpunkt unwiderruflich. Wenn die Kapitalauszahlung das Doppelte der maximalen
 AHV-Rente nicht überschreitet, muss die Erklärung spätestens vor Rentenbeginn abgegeben werden. *
 3 Erfolgt die vorzeitige Pensionierung aufgrund einer Kündigung durch den Arbeitgeber und ist keine schriftliche Erklärung vorhanden, so wird die Kapitalabfindung
 trotzdem gewährt, wenn innerhalb der Kündigungsfrist eine solche Erklärung abgegeben wird.
-4 Bei verheirateten, in eingetragener Partnerschaft oder bei der PKTG angemeldeter
-Lebensgemeinschaft lebenden versicherten Personen ist die Kapitalauszahlung nur
-zulässig, wenn die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder
-der Partner schriftlich zustimmt.
 
 11
 
@@ -492,23 +494,27 @@ der Partner schriftlich zustimmt.
 
 R PKTG
 
-Wird unmittelbar vor der Pensionierung eine Invalidenrente ausgerichtet, ist der
+Bei verheirateten, in eingetragener Partnerschaft oder bei der PKTG angemeldeter
+Lebensgemeinschaft lebenden versicherten Personen ist die Kapitalauszahlung nur
+zulässig, wenn die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder
+der Partner schriftlich zustimmt.
+5 Wird unmittelbar vor der Pensionierung eine Invalidenrente ausgerichtet, ist der
 Kapitalbezug nur möglich, falls die Bezügerin oder der Bezüger der Invalidenrente
-die Erklärung für den Kapitalbezug mindestens sechs Monate vor dem ordentlichen
-Pensionierungsalter abgegeben hat.
+die Erklärung für den Kapitalbezug mindestens drei Monate vor dem ordentlichen
+Pensionierungsalter abgegeben hat. *
 6 Die versicherten anwartschaftlichen Leistungen bemessen sich an der gekürzten
 Altersrente.
-5
+4
 
 5.2. Überbrückungsrente
 § 24
 Anspruch auf Überbrückungsrente
-1 Bei einer vorzeitigen Pensionierung kann die versicherte Person eine Überbrückungsrente beziehen, die ihr längstens bis zum ordentlichen AHV-Rentenalter
-ausbezahlt wird.
+1 Bei einer vorzeitigen Pensionierung kann die versicherte Person eine Überbrückungsrente beziehen, die ihr längstens bis zum ordentlichen AHV-Referenzalter
+ausbezahlt wird. *
 2 Die Überbrückungsrente endet spätestens mit dem Erreichen des ordentlichen
-AHV-Rentenalters.
-3 Beim Tod der Altersrentenbezügerin oder des Altersrentenbezügers vor dem ordentlichen AHV-Rentenalter wird die Überbrückungsrente bis zum Ende des Monats, in dem die verstorbene versicherte Person die Auszahlung verlangt hat, an die
-Hinterlassenen ausgerichtet. Anspruch haben die Hinterlassenen gemäss der Rangfolge in § 41 Abs. 1 Ziff. 1 bis Ziff. 6.
+AHV-Referenzalter. *
+3 Beim Tod der Altersrentenbezügerin oder des Altersrentenbezügers vor dem ordentlichen AHV-Referenzalter wird die Überbrückungsrente bis zum Ende des Monats, in dem die verstorbene versicherte Person die Auszahlung verlangt hat, an die
+Hinterlassenen ausgerichtet. Anspruch haben die Hinterlassenen gemäss der Rangfolge in § 41 Abs. 1 Ziff. 1 bis Ziff. 6. *
 4 Bei einer vorzeitigen Pensionierung können Angehörige des Polizeikorps eine
 Überbrückungsrente beziehen, die ihnen längstens bis zum vollendeten 62. Altersjahr ausbezahlt wird.
 § 25
@@ -553,7 +559,7 @@ Anspruch auf Zusatzrente
 auf die Zusatzrente.
 2 Eine Zusatzrente wird ab dem Monatsersten nach Vollendung des 63. Altersjahres
 ausgerichtet, die entsprechenden Voraussetzungen erfüllt sind und Antrag auf Bezug
-einer Zusatzrente gestellt wurde. Die Zusatzrente wird bis zum Erreichen des ordentlichen AHV-Rentenalters ausbezahlt, sofern keine Renten der IV ausgerichtet werden. *
+einer Zusatzrente gestellt wurde. Die Zusatzrente wird bis zum Erreichen des ordentlichen AHV-Referenzalters ausbezahlt, sofern keine Renten der IV ausgerichtet werden. *
 § 30
 Höhe der Zusatzrente
 1 Die Höhe der ungekürzten Zusatzrente richtet sich nach den entsprechenden Berechnungstabellen.
@@ -642,6 +648,9 @@ R PKTG
 Der Anspruch auf eine Ehegattenrente beginnt am ersten Tag desjenigen Monats,
 für den die arbeitsvertragliche Lohnfortzahlung oder Lohnersatzleistung des Arbeitgebers beziehungsweise die Alters- oder Invalidenrente der PKTG entfällt. Der Anspruch auf Ehegattenrente erlischt spätestens am Ende des Monats, in dessen Ver lauf der überlebende Ehegatte stirbt.
 5 Heiratet der überlebende Ehegatte wieder, erlischt der Anspruch auf eine Ehegat tenrente. Er erhält eine einmalige Abfindung in Höhe der dreifachen jährlichen Ehegattenrente gemäss BVG.
+6 Meldet der überlebende Ehegatte eine Lebenspartnerschaft an, so reduziert sich die
+Höhe der Ehegattenrente auf die Mindestleistungen nach BVG. Es besteht der Anspruch auf eine einmalige Abfindung in der Höhe der dreifachen wegfallenden
+Jahresrente. *
 4
 
 § 36
@@ -666,7 +675,6 @@ Beide Lebenspartner sind unverheiratet
 2.
 die beiden Lebenspartner sind nicht im Sinne von Art. 95 ZGB1) miteinander
 verwandt
-
 1)
 
 16
@@ -1108,6 +1116,7 @@ Sanierungs- und Beteiligungsmechanismus
 1 Die Pensionskassenkommission entscheidet über die Höhe der Verzinsung der
 Sparguthaben und der Sanierungsbeiträge. Der Sanierungs- und Beteiligungsplan
 wird regelmässig überprüft.
+2 Die Pensionskassenkommission kann bei einer Überdeckung vom Beteiligungskonzept gemäss Anhang 8 abweichen, wenn regulatorische oder ökonomische Gründe dies erfordern. *
 § 66
 Verteilung nach verschiedenen Gruppen
 1 Abhängig vom Alter und dem Pensionierungszeitpunkt sind Versicherte unterschiedlich von den getroffenen Massnahmen betroffen oder haben unterschiedlich
@@ -1481,33 +1490,35 @@ Erlass
 § 16 Abs. 4, 3.
 § 16 Abs. 6
 § 16 Abs. 7
+§ 17 Abs. 2
+§ 19 Abs. 3
+§ 20 Abs. 1bis
 § 21 Abs. 1
 § 23 Abs. 1
 § 23 Abs. 2
+§ 23 Abs. 5
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
 § 26 Abs. 2
+§ 29 Abs. 2
 § 29 Abs. 2
 § 31 Abs. 3
 § 32 Abs. 1
+§ 35 Abs. 6
 § 37 Abs. 1, 3.
 § 44 Abs. 1
 § 46 Abs. 1bis
 § 50 Abs. 3
 § 50 Abs. 3bis
 § 63 Abs. 3
+§ 65 Abs. 2
 § 80
+Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
-Anhang 3
-Anhang 3
-Anhang 4
-Anhang 5
-Anhang 6
-Anhang 7
-Anhang 8
-Anhang 9
-
-34
+Anhang 2
 
 Beschluss
 12.06.2019
@@ -1523,31 +1534,35 @@ Beschluss
 09.12.2020
 09.12.2020
 09.12.2020
+07.11.2022
+07.11.2022
+07.11.2022
 09.06.2021
 08.06.2022
 08.06.2022
+07.11.2022
+07.11.2022
+07.11.2022
+07.11.2022
 08.06.2022
 08.06.2022
+07.11.2022
 09.06.2021
 09.06.2021
+31.05.2023
 08.06.2022
 09.12.2020
 09.12.2020
 09.12.2020
 09.12.2020
 09.12.2020
+31.05.2023
 09.06.2021
 12.06.2019
+07.11.2022
 12.06.2019
 09.12.2020
-12.06.2019
-12.06.2019
-12.06.2019
-12.06.2019
-12.06.2019
-12.06.2019
-12.06.2019
-09.06.2021
+07.11.2022
 
 Inkrafttreten
 01.01.2020
@@ -1563,31 +1578,43 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
 01.07.2022
 01.07.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.07.2022
 01.07.2022
+01.01.2023
 01.01.2022
 01.01.2022
+01.01.2023
 01.07.2022
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
 01.01.2022
 01.01.2020
+01.01.2023
 01.01.2020
 01.01.2021
+01.01.2023
+
+Anhang 3
+
+12.06.2019
+
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
+
+34
 
 Änderung
 Erstfassung
@@ -1605,12 +1632,21 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1622,11 +1658,8 @@ eingefügt
 Inhalt geändert
 eingefügt
 Inhalt geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+Name und Inhalt
+geändert
 eingefügt
 
 Amtsblatt
@@ -1643,24 +1676,78 @@ Amtsblatt
 53/2020
 53/2020
 53/2020
+45/2022
+45/2022
+45/2022
 50/2021
 25/2022
 25/2022
+45/2022
+45/2022
+45/2022
+45/2022
 25/2022
 25/2022
+45/2022
 50/2021
 50/2021
+25/2023
 25/2022
 53/2020
 53/2020
 53/2020
 53/2020
 53/2020
+25/2023
 50/2021
 41/2019
+45/2022
 41/2019
 53/2020
+45/2022
 41/2019
+
+177.42
+
+R PKTG
+
+Element
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
+Anhang 9
+
+Beschluss
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+09.06.2021
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2022
+
+Änderung
+Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
 51/2019
 41/2019
 41/2019
@@ -1669,6 +1756,8 @@ Amtsblatt
 41/2019
 50/2021
 
+35
+
 177.42
 
 R PKTG
@@ -1676,7 +1765,8 @@ R PKTG
 Anhang 1: Verwendete Begriffe
 AHV
 AHVG
-AHV-Rentenalter
+AHV-Referenzalter
+
 ATSG
 BVG
 BVV2
@@ -1699,6 +1789,8 @@ Bundesgesetz über die Alters- und Hinterlassenenversicherung
 Alter, ab welchem Personen gemäss AHVG Anspruch auf
 eine Altersrente haben. Dies entspricht aktuell dem Alter 65
 für Männer und 64 für Frauen.
+Ab dem 1. Januar 2025 steigt das AHV-Referenzalter der
+Frauen in vier Schritten von 64 auf 65 Jahre.
 Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts
 Bundesgesetz über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge
 Verordnung über die berufliche Alters-, Hinterlassenen- und
@@ -1721,23 +1813,34 @@ Verordnung über die Wohneigentumsförderung
 
 R PKTG
 
-Anhang 2: Massgebende Beträge (Stand 01.01.2021)
+Anhang 2: Massgebende Beträge
+(Stand 01.01.2023)
 Maximale AHV-Altersrente
+
+Fr. 29'400
+
 Minimale AHV-Altersrente
+
+Fr. 14'700
+
 Mindestlohn gemäss BVG (3/4 der max. AHV-Altersrente)
+
+Fr. 22'050
+
 Maximum des Koordinationsabzugs (3/4 der max. AHV-Altersrente)
+
+Fr. 22'050
+
 Maximum des versicherten Jahreslohns
-(12fache der max. AHV-Altersrente)
+(BVG-Obergrenze abzüglich Koordinationsabzug)
+
+Fr. 859'950
+
 Mindestzinssatz gemäss BVG
 
 1
 
-Fr. 28'680
-Fr. 14'340
-Fr. 21'510
-Fr. 21'510
-Fr. 344'160
-1.00%
+1.0%
 
 177.42
 
