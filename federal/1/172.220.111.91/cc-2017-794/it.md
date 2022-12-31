@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/794"
 title: "Ordinanza del DDPS del 30 novembre 2017 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA-DDPS)"
 short: "OPers-PRA-DDPS"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/794/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-794-20180101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/794/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-794-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DDPS<br>sul personale impiegato per la promozione della pace, <br>
 
 (OPers-PRA-DDPS)
 
-del 30 novembre 2017 (Stato 1° gennaio 2018)
+del 30 novembre 2017 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale della difesa, della protezione della popolazione <br>e dello sport (DDPS),
 
@@ -65,7 +65,7 @@ I candidati sono sottoposti nell’ambito:
 
 - a.
   dell’esame d’idoneità di base a esami, accertamenti e valutazioni riguardanti:
-  - 1. il loro stato di salute,
+  - 1.[^2] il loro stato di salute e il loro stato vaccinale,
   - 2. le loro attitudini fisiche: resistenza, forza, velocità e capacità di coordinamento,
   - 3. le loro attitudini intellettuali e la loro personalità: attitudini intellettuali generali, capacità di risolvere problemi, capacità di concentrazione, attenzione, flessibilità, scrupolosità, autoconsapevolezza e inclinazioni personali,
   - 4. la loro psiche: salute psichica, assenza di disturbi ansiosi, autoconsapevolezza, resistenza allo stress, stabilità emotiva e capacità di socializzare,
@@ -74,7 +74,7 @@ I candidati sono sottoposti nell’ambito:
   - 7. le loro conoscenze linguistiche;
 - b.
   dell’esame d’idoneità specifico alla funzione a esami e valutazioni riguardanti:
-  - 1. la presenza di circostanze personali particolari secondo l’ordinanza del 22 novembre 2017[^2] concernente l’obbligo di prestare servizio militare (OOPSM),
+  - 1. la presenza di circostanze personali particolari secondo l’ordinanza del 22 novembre 2017[^3] concernente l’obbligo di prestare servizio militare (OOPSM),
   - 2. la loro idoneità all’esercizio di determinate funzioni di truppa o di quadro, nella misura in cui non risultino dal profilo dei requisiti generali secondo la lettera a.
 
 ###### Art. 4 Definizione dei profili dei requisiti
@@ -92,9 +92,7 @@ Il Centro di competenza SWISSINT:
 
 <sup>3</sup> Per il personale aeronavigante e i paracadutisti nonché per gli specialisti delle Forze aeree l’esame d’idoneità medico si svolge presso l’Istituto di medicina aeronautica e dura due giorni al massimo.
 
-###### Art. 6 Computabilità
-
-Nella misura in cui il totale obbligatorio di giorni di servizio d’istruzione non è adempiuto, tutti i giorni necessari per l’esame d’idoneità a favore del servizio di promovimento della pace secondo l’OOPSM[^3] sono computati sul totale obbligatorio di giorni di servizio d’istruzione.
+###### Art. 6[^4]
 
 # Sezione 3: Istruzione del personale
 
@@ -109,13 +107,13 @@ Dopo l’esame d’idoneità, a seconda della funzione, il personale destinato a
 
 <sup>2</sup> L’istruzione specifica all’impiego può essere svolta interamente o in parte al di fuori del Centro di competenza SWISSINT.
 
-###### Art. 8 Computabilità
+###### Art. 8[^5]
 
-Nella misura in cui il totale obbligatorio di giorni di servizio d’istruzione non è ancora adempiuto, l’istruzione specifica all’impiego secondo l’articolo 43 capoverso 1 della legge militare del 3 febbraio 1995[^4] (LM) dà diritto al soldo ed è computata sul totale obbligatorio di giorni di servizio d’istruzione.
+###### Art. 9[^6] Servizi d’istruzione secondo l’OOPSM
 
-###### Art. 9 Servizi d’istruzione secondo l’OOPSM
+<sup>1</sup> Se il totale obbligatorio di giorni di servizio d’istruzione secondo l’OOPSM[^7] coincide totalmente o in parte con un impiego, il Comando Operazioni ordina un differimento del servizio per motivi militari.
 
-Se un servizio d’istruzione secondo l’OOPSM[^5] coincide totalmente o in parte con un impiego, l’organo incaricato ordina un differimento del servizio per motivi militari.
+<sup>2</sup> In casi eccezionali motivati il Comando Operazioni può autorizzare servizi d’istruzione secondo l’OOPSM durante il periodo di un impiego.
 
 # Sezione 4: Rapporto di lavoro e competenze
 
@@ -125,19 +123,29 @@ Se un servizio d’istruzione secondo l’OOPSM[^5] coincide totalmente o in par
 
 <sup>2</sup> Dall’istruzione assolta non è desumibile alcun diritto a un’assunzione per un impiego.
 
-<sup>3</sup> Eccettuati i militari di professione ai sensi dell’articolo 47 capoverso 1 LM[^6], per la durata del rapporto di lavoro il personale è equiparato ai militari a contratto temporaneo ai sensi dell’articolo 47 capoverso 3 LM. Esso non è sottoposto all’ordinanza del DDPS del 9 dicembre 2003[^7] concernente il personale militare.
+<sup>3</sup> Eccettuati i militari di professione ai sensi dell’articolo 47 capoverso 1 LM[^8], per la durata del rapporto di lavoro il personale è equiparato ai militari a contratto temporaneo ai sensi dell’articolo 47 capoverso 3 LM. Esso non è sottoposto all’ordinanza del DDPS del 9 dicembre 2003[^9] concernente il personale militare.
 
 ###### Art. 11 Durata del contratto di lavoro
 
 <sup>1</sup> Il contratto di lavoro per l’istruzione è limitato alla durata di detta istruzione.
 
-<sup>2</sup> Il contratto di lavoro per l’impiego concreto è limitato alla durata di detto impiego. Se la durata dell’impiego è indeterminata, il contratto di lavoro è limitato a un anno al massimo.
+<sup>2</sup> Il contratto di lavoro per l’impiego concreto è limitato alla durata di detto impiego. Se la durata dell’impiego è indeterminata, il contratto di lavoro è, di norma, limitato a un anno.[^10]
 
-<sup>3</sup> Se l’istruzione o l’impiego sono effettuati in parte come servizio militare computato sul totale obbligatorio dei giorni di servizio d’istruzione, il contratto di lavoro è concluso per il resto del periodo d’istruzione o d’impiego.
+<sup>3</sup> *...*[^11]
 
-<sup>4</sup> Il contratto di lavoro per l’impiego può essere prorogato un’unica volta, di comune intesa. In casi particolari motivati il Comando Operazioni dell’Aggruppamento Difesa può autorizzare un’ulteriore proroga.
+<sup>4</sup> Il contratto di lavoro per l’impiego può essere prorogato di comune intesa. Dopo due proroghe dell’impiego, per un’ulteriore proroga è necessaria l’autorizzazione del Comando Operazioni dell’Aggruppamento Difesa.[^12]
 
 <sup>5</sup> Un singolo contratto di lavoro o contratti di lavoro successivi senza interruzioni non possono avere complessivamente una durata superiore a dieci anni.
+
+###### Art. 11a[^13] Contratti di lavoro per specialisti
+
+<sup>1</sup> Per gli specialisti possono essere allestiti contratti di lavoro con una durata massima di cinque anni. La durata massima e la possibilità di disdetta sono specificate nel contratto di lavoro.
+
+<sup>2</sup> I contratti di lavoro disciplinano sia l’istruzione specifica all’impiego sia l’impiego.
+
+<sup>3</sup> Tra gli impieghi gli specialisti sono impiegati all’interno dell’Aggruppamen-to Difesa sulla base del contratto di lavoro. Il servizio competente mette a disposizione le riserve di posti necessarie.
+
+<sup>4</sup> Il contratto di lavoro per l’impiego può essere prorogato di comune intesa. Dopo una proroga dell’impiego, per un’ulteriore proroga è necessaria l’autorizzazione del Comando Operazioni dell’Aggruppamento Difesa.
 
 ###### Art. 12 Grado militare
 
@@ -153,18 +161,18 @@ Nell’ambito dell’istruzione e dell’impiego il personale riveste di princip
 
 Sono fatti salvi:
 
-- a. la nomina a ufficiale specialista giusta l’articolo 104 LM[^8];
-- b. il conferimento a tempo determinato di un altro grado giusta l’articolo 75 capoverso 2 lettera c OOPSM[^9].
+- a. la nomina a ufficiale specialista giusta l’articolo 104 LM[^14];
+- b. il conferimento a tempo determinato di un altro grado giusta l’articolo 75 capoverso 2 lettera c OOPSM[^15].
 
 ###### Art. 13 Competenze relative alle decisioni del datore di lavoro e all’assistenza del personale
 
-<sup>1</sup> Per le decisioni del datore di lavoro sono competenti le autorità secondo l’articolo 2 dell’ordinanza del 3 luglio 2001[^10] sul personale federale e i disciplinamenti emanati in virtù della stessa.
+<sup>1</sup> Per le decisioni del datore di lavoro sono competenti le autorità secondo l’articolo 2 dell’ordinanza del 3 luglio 2001[^16] sul personale federale e i disciplinamenti emanati in virtù della stessa.
 
-<sup>2</sup> Il Comando Operazioni dell’Aggruppamento Difesa secondo l’allegato 1 dell’ordinanza del 25 novembre 1998[^11] sull’organizzazione del Governo e dell’Amministrazione è competente per l’assistenza del personale.
+<sup>2</sup> Il Comando Operazioni dell’Aggruppamento Difesa secondo l’allegato 1 dell’ordinanza del 25 novembre 1998[^17] sull’organizzazione del Governo e dell’Amministrazione è competente per l’assistenza del personale.
 
 ###### Art. 14 Qualificazione e proposta
 
-Per la qualificazione e la proposta di personale nell’istruzione e nell’impiego si applicano per analogia gli articoli 73 e 74 OOPSM[^12].
+Per la qualificazione e la proposta di personale nell’istruzione e nell’impiego si applicano per analogia gli articoli 73 e 74 OOPSM[^18].
 
 ###### Art. 15 Annuncio all’amministrazione competente per la tassa d’esenzione dall’obbligo militare del personale soggetto all’obbligo di prestare servizio militare
 
@@ -206,22 +214,28 @@ Per fare e disfare i bagagli, sia all’inizio che al temine dell’impiego il p
 
 ###### Art. 19 Abrogazione di un altro atto normativo
 
-L’ordinanza del DDPS del 25 agosto 2009[^13] sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario è abrogata.
+L’ordinanza del DDPS del 25 agosto 2009[^19] sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario è abrogata.
 
 ###### Art. 20 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
 [^1]: RS 172.220.111.9
-[^2]: RS 512.21
+[^2]: Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 795).
 [^3]: RS 512.21
-[^4]: RS 510.10
-[^5]: RS 512.21
-[^6]: RS 510.10
-[^7]: RS 172.220.111.310.2
+[^4]: Abrogato dal n. I dell’O del DDPS del 5 dic. 2022, con effetto dal 1° gen. 2023 (RU 2022 795).
+[^5]: Abrogato dal n. I dell’O del DDPS del 5 dic. 2022, con effetto dal 1° gen. 2023 (RU 2022 795).
+[^6]: Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 795).
+[^7]: RS 512.21
 [^8]: RS 510.10
-[^9]: RS 512.21
-[^10]: RS 172.220.111.3
-[^11]: RS 172.010.1
-[^12]: RS 512.21
-[^13]: [RU 2009 4773, 2010 6099 n. I 3]
+[^9]: RS 172.220.111.310.2
+[^10]: Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 795).
+[^11]: Abrogato dal n. I dell’O del DDPS del 5 dic. 2022, con effetto dal 1° gen. 2023 (RU 2022 795).
+[^12]: Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 795).
+[^13]: Introdotto dal n. I dell’O del DDPS del 5 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 795).
+[^14]: RS 510.10
+[^15]: RS 512.21
+[^16]: RS 172.220.111.3
+[^17]: RS 172.010.1
+[^18]: RS 512.21
+[^19]: [RU 2009 4773, 2010 6099 n. I 3]
