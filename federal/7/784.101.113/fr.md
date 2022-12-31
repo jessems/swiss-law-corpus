@@ -4,16 +4,16 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20220701-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 784.101.113
 
-Ordonnance de l’OFCOM<br>sur les services de télécommunication et <br>les ressources d’adressage**[^1]**
+Ordonnance de l’OFCOM<br>sur les services de télécommunication et <br>les ressources d’adressage[^1]
 
-du 9 décembre 1997 (Etat le 1<sup>er</sup> juillet 2022)
+du 9 décembre 1997 (État le 1<sup>er</sup> janvier 2023)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -43,13 +43,15 @@ Annexe 1
 - 2. Prescriptions techniques et administratives concernant la qualité du service universel (9<sup>e</sup> édition)
 - 3. Prescriptions techniques et administratives concernant l’acheminement et la localisation des appels d’urgence (16<sup>e</sup> édition)
 - 4. Prescriptions techniques et administratives concernant les interfaces de réseaux et de services de télécommunication (7<sup>e</sup> édition)
-- 5. ...
+- 5. …
 - 6. Prescriptions techniques et administratives concernant les caractéristiques d’interface du service universel (7<sup>e</sup> édition)
 - 7. Prescriptions techniques et administratives concernant l’identification de la ligne appelante (3<sup>e</sup> édition)
-- 8. Prescriptions techniques et administratives concernant l’annonce des perturbations des réseaux (1<sup>re</sup> édition)
+- 8. Prescriptions techniques et administratives concernant le signalement des perturbations des réseaux (2<sup>e</sup> édition)
 - 9. Prescriptions techniques et administratives concernant la publication des informations relatives à la qualité des services de télécommunication (1<sup>re</sup> édition)
 - 10. Prescriptions techniques et administratives concernant la portabilité des numéros entre fournisseurs de services de télécommunication (1<sup>re</sup> édition)
 - 11. Prescriptions techniques et administratives concernant le libre choix du fournisseur des liaisons nationales et internationales (1<sup>re</sup> édition)
+- 12. Prescriptions techniques et administratives concernant la manipulation non autorisée d’installations de télécommunication au moyen de techniques de transmission des télécommunications (1<sup>re</sup> édition)
+- 13. Prescriptions techniques et administratives concernant la sécurité des réseaux et des services exploités par les concessionnaires de radiocommunication mobile (1<sup>re</sup> édition)
 
 Annexe 2
 
@@ -57,17 +59,17 @@ Annexe 2
 
 # Plans nationaux de numérotation et prescriptions techniques et administratives relatives aux ressources d’adressage<sup>[^8]</sup>
 
-- 1. ...
+- 1. …
 - 2. Prescriptions techniques et administratives concernant le plan de numérotation et la répartition des numéros E.164 (7<sup>e</sup> édition)
 - 3. Prescriptions techniques et administratives concernant le plan de numérotation télex F.69 (3<sup>e</sup> édition)
 - 4. Prescriptions techniques et administratives concernant le plan de numérotation X.121 (2<sup>e</sup> édition)
-- 5. ...
-- 6. ...
+- 5. …
+- 6. …
 - 7. Prescriptions techniques et administratives concernant la gestion des paramètres de communication (8<sup>e</sup> édition)
-- 8. ...
-- 9. *...*
+- 8. …
+- 9. …
 - 10. Prescriptions techniques et administratives concernant l’attribution de numéros individuels (9<sup>e</sup> édition)
-- 11. *...*
+- 11. …
 - 12. Prescriptions techniques et administratives concernant les numéros courts des services de renseignements sur les annuaires (9<sup>e</sup> édition)
 - 13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine «.ch» (8<sup>e</sup> édition)
 - 14. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine «.swiss» (3<sup>e</sup> édition)
@@ -79,5 +81,5 @@ Annexe 2
 [^4]: RS 784.104
 [^5]: RS 784.104.2
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 12 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 19).
-[^7]: Le texte de ces prescriptions n’est pas publié au RO (RO 2001 3130; 2002 2673, 4226; 2003 3246, 4769; 2005 673, 2327, 5033; 2007 989; 2009 715, 5831; 2012 369; 2013 1095; 2014 535; 2017 19). Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.
+[^7]: Le texte des prescriptions no1 à 4, 6, 7, 9 à 11 n’est pas publié au RO. Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication. Le contenu des prescriptions techniques et administratives no 8, 12 et 13 est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/740 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^8]: Le texte de ces plans et prescriptions n’est pas publié au RO. Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.
