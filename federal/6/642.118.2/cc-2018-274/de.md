@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Verordnung des EFD vom 11. April 2018 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-274-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-274-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
 642.118.2
 
-Verordnung des EFD<br>über die Quellensteuer bei der direkten Bundessteuer
+Verordnung des EFD <br>über die Quellensteuer bei der direkten Bundessteuer
 
 (Quellensteuerverordnung, QStV)
 
-vom 11. April 2018 (Stand am 1. Januar 2021)
+vom 11. April 2018 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -222,7 +222,7 @@ Die Quellensteuerverordnung vom 19. Oktober 1993[^8] wird aufgehoben.
 
 ###### Art. 26 Änderung eines anderen Erlasses
 
-<sup>…</sup> [^9]
+…[^9]
 
 ###### Art. 27 Inkrafttreten
 
@@ -239,20 +239,20 @@ Anhang
 
 |  | Franken |
 |---|---|
-| bis 18 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 0.00 0.80; |
-| für 36 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 144.00 2.50 mehr; |
-| für 60 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 744.00 4.50 mehr; |
-| für 90 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 2 094.00 8.00 mehr; |
-| für 120 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 4 494.00 11.00 mehr; |
-| für 180 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 11 094.00 13.00 mehr; |
-| für 819 000 Franken jährliche Bruttoeinkünfte und für je weitere 100 Franken jährliche Bruttoeinkünfte | 94 164.00 11.50 mehr. |
+| bis 18 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 0.00<br> 0.80; |
+| für 36 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 144.00<br> 2.40 mehr; |
+| für 60 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 720.00<br> 4.30 mehr; |
+| für 90 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 2 010.00<br> 7.60 mehr; |
+| für 120 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 4 290.00<br> 10.50 mehr; |
+| für 180 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 10 590.00<br> 13.00 mehr; |
+| für 792 000 Franken jährliche Bruttoeinkünfte und für <br>je weitere 100 Franken jährliche Bruttoeinkünfte | 90 150.00<br> 11.50 mehr. |
 
 - 3. a. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 19 Absatz 1 beträgt für alleinstehende Personen:
 
 | – auf dem Betrag bis | 25 000 Franken | 0,00 % |
 |---|---|---|
 | – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,35 % |
-| – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,65 % |
+| – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,60 % |
 | – auf dem Betrag über 75 000 bis | 100 000 Franken | 1,30 % |
 | – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,70 % |
 | – auf dem Betrag über 125 000 bis | 150 000 Franken | 2,00 % |
@@ -265,9 +265,9 @@ Anhang
 |---|---|---|
 | – auf dem Betrag über 25 000 bis | 50 000 Franken | 0,20 % |
 | – auf dem Betrag über 50 000 bis | 75 000 Franken | 0,50 % |
-| – auf dem Betrag über 75 000 bis | 100 000 Franken | 0,90 % |
-| – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,25 % |
-| – auf dem Betrag über 125 000 bis | 150 000 Franken | 2,00 % |
+| – auf dem Betrag über 75 000 bis | 100 000 Franken | 0,85 % |
+| – auf dem Betrag über 100 000 bis | 125 000 Franken | 1,20 % |
+| – auf dem Betrag über 125 000 bis | 150 000 Franken | 1,90 % |
 | – auf dem Betrag über 150 000 bis | 900 000 Franken | 2,60 % |
 | – auf dem Betrag über | 900 000 Franken | 2,30 % |
 
@@ -286,5 +286,5 @@ Anhang
 [^5]: SR 0.672.913.62
 [^6]: SR 823.11
 [^7]: SR 831.101
-[^8]: [AS 1993 3324, 1994 1788, 2001 1055, 2007 373 Anhang Ziff. 1, 2010 4481, 2011 4329, 2013 783]
+[^8]: [AS 1993 3324; 1994 1788; 2001 1055; 2007 373 Anhang Ziff. 1; 2010 4481; 2011 4329; 2013 783]
 [^9]: Die Änderung kann unter AS 2018 1829 konsultiert werden.

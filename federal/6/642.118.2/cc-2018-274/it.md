@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordinanza del DFF dell' 11 aprile 2018 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sull’imposta alla fonte nel quadro dell’imposta federal
 
 (Ordinanza sull’imposta alla fonte, OIFo)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2021)
+dell’11 aprile 2018 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -239,20 +239,20 @@ Allegato
 
 |  | franchi |
 |---|---|
-| fino a 18 000 franchi di proventi lordi annuie per ogni 100 franchi in più | 0.00 0.80; |
-| per 36 000 franchi di proventi lordi annuie per ogni 100 franchi in più | 144.00 2.50 in più; |
-| per 60 000 franchi di proventi lordi annuie per ogni 100 franchi in più | 744.00 4.50 in più; |
-| per 90 000 franchi di proventi lordi annuie per ogni 100 franchi in più | 2 094.00 8.00 in più; |
-| per 120 000 franchi di proventi lordi annuie per ogni 100 franchi in più | 4 494.00 11.00 in più; |
-| per 180 000 franchi di proventi lordi annuie per ogni 100 in più | 11 094.00 13.00 in più; |
-| per 819 000 franchi di proventi lordi annuie per ogni 100 franchi in più | 94 164.00 11.50 in più. |
+| fino a 18 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 0.00<br> 0.80; |
+| fino a 36 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 144.00<br> 2.40 in più; |
+| fino a 60 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 720.00<br> 4.30 in più; |
+| fino a 90 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 2 010.00<br> 7.60 in più; |
+| fino a 120 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 4 290.00<br> 10.50 in più; |
+| fino a 180 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 10 590.00<br> 13.00 in più; |
+| fino a 792 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 90 150.00<br> 11.50 in più. |
 
 - 3. a. Per le persone sole l’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 19 capoverso 1 è fissata come segue:
 
 | – per un importo fino a | 25 000 franchi | 0,00 % |
 |---|---|---|
 | – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,35 % |
-| – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,65 % |
+| – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,60 % |
 | – per un importo superiore a 75 000 e fino a | 100 000 franchi | 1,30 % |
 | – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,70 % |
 | – per un importo superiore a 125 000 e fino a | 150 000 franchi | 2,00 % |
@@ -265,9 +265,9 @@ Allegato
 |---|---|---|
 | – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,20 % |
 | – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,50 % |
-| – per un importo superiore a 75 000 e fino a | 100 000 franchi | 0,90 % |
-| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,25 % |
-| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 2,00 % |
+| – per un importo superiore a 75 000 e fino a | 100 000 franchi | 0,85 % |
+| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,20 % |
+| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 1,90 % |
 | – per un importo superiore a 150 000 e fino a | 900 000 franchi | 2,60 % |
 | – per un importo superiore a | 900 000 franchi | 2,30 % |
 
@@ -286,5 +286,5 @@ Allegato
 [^5]: RS 0.672.913.62
 [^6]: RS 823.11
 [^7]: RS 831.101
-[^8]: [RU 1993 3324, 1994 394 1788, 2001 1055, 2007 373 all. n. 1, 2010 4481, 2011 4329, 2013 783]
+[^8]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
 [^9]: La mod. può essere consultata alla RU 2018 1829.
