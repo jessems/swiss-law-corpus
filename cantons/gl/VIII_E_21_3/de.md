@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/3/versions/1782/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/3/versions/2377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die öffentliche Sozialhilfe
 
 (Sozialhilfegesetz)
 
-Vom 07.05.1995 (Stand 01.01.2016)
+Vom 07.05.1995 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -63,15 +63,19 @@ beschliesst:
 
 <sup>5</sup> Die Ursachen der Notlage sind abzuklären und nach Möglichkeit zu beseitigen oder zu vermindern.
 
-###### Art. 5 Amtsgeheimnis; Auskunftsrecht
+###### Art. 5 Schweigepflicht; Auskunftsrecht \*
 
-<sup>1</sup> Das im Sozialwesen tätige Personal ist zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. \*
+<sup>1</sup> Das im Sozialwesen tätige Personal ist zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet. Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^2] finden keine Anwendung. \*
 
-<sup>2</sup> Keine Schweigepflicht im Einzelfall besteht gegenüber den Sozialhilfestellen des Bundes im Rahmen des gegenseitigen Geschäftsverkehrs. Im Weiteren bleiben die Vorschriften über Amts- und Rechtshilfe sowie über Auskünfte von Behörden gemäss den Artikeln 24, 25 und 50 des Verwaltungsrechtspflegegesetzes[^2] vorbehalten. In jedem Fall dürfen aber nur jene Daten und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle erforderlich ist. \*
+<sup>2</sup> Keine Schweigepflicht im Einzelfall besteht gegenüber den Sozialhilfestellen des Bundes im Rahmen des gegenseitigen Geschäftsverkehrs. Im Weiteren bleiben die Vorschriften über Amts- und Rechtshilfe sowie über Auskünfte von Behörden gemäss den Artikeln 24, 25 und 50 des Verwaltungsrechtspflegegesetzes[^3] vorbehalten. In jedem Fall dürfen aber nur jene Daten und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle erforderlich ist. \*
 
 <sup>2a</sup> Der Vorbehalt in Absatz 2 über Auskünfte von Behörden gilt auch für Gemeindebehörden, die gemäss Artikel 29 Absatz 1 der Kantonsverfassung die zuständigen Behörden des Kantons in der Wahrnehmung der öffentlichen Sozialhilfe zu unterstützen haben sowie für die kantonalen Steuerbehörden in Bezug auf die zentral verwalteten, von den Gemeindebehörden bezogenen Personendaten. \*
 
 <sup>3</sup> Das zuständige Departement ist in den übrigen Fällen befugt, gegenüber in- und ausländischen Gerichts- und Verwaltungsbehörden Auskünfte aus den Sozialhilfeakten zu erteilen oder eine nachgeordnete Vollzugsbehörde dazu zu ermächtigen, soweit ein überwiegendes öffentliches Interesse besteht. \*
+
+###### Art. 5a \* Datenbearbeitung
+
+<sup>1</sup> Das im Sozialwesen tägige Personal ist berechtigt, die für die Erfüllung seiner Aufgaben erforderlichen Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten und Profiling zu betreiben.
 
 ###### Art. 6 \* Zuständigkeit
 
@@ -79,15 +83,15 @@ beschliesst:
 
 ###### Art. 6a \* Kostentragung bei stationärer Betreuung in Alters- und Pflegeheimen \*
 
-<sup>1</sup> Die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen trägt diejenige Gemeinde, in der die unterstützte Person ihren Unterstützungswohnsitz im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger hat, sofern eine aktuelle Ergänzungsleistungsverfügung vorliegt. Soweit der unterstützten Person dort fiktive Einnahmen angerechnet wurden, trägt die pflichtige Gemeinde diese Kosten nach Massgabe dieses Gesetzes. \*
+<sup>1</sup> Die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen trägt der Kanton nach Massgabe dieses Gesetzes. Liegt eine aktuelle Ergänzungsleistungsverfügung ohne Anrechnung fiktiver Einnahmen vor, trägt er diese Kosten voraussetzungslos. \*
 
-<sup>2</sup> Als Kosten der stationären Betreuung in Alters- und Pflegeheimen gelten die Pensions- und Betreuungskosten unter Ausschluss der Pflegekostenbeteiligung der unterstützten Person nach Artikel 33b des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung[^3]. \*
+<sup>2</sup> Als Kosten der stationären Betreuung in Alters- und Pflegeheimen gelten die Pensions- und Betreuungskosten unter Ausschluss der Pflegekostenbeteiligung der unterstützten Person nach Artikel 22 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung[^4]. \*
 
 ###### Art. 6b \* Verwendung der Einnahmen
 
 <sup>1</sup> Unterstützte Personen haben Forderungen in folgender Reihenfolge zu tilgen, für:
 
-- 1. \* persönliche Auslagen, bis zum Höchstbetrag nach Artikel 4 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^4];
+- 1. \* persönliche Auslagen, bis zum Höchstbetrag nach Artikel 4 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^5];
 - 1a. \* die Pflegekostenbeteiligung der versicherten Person (Art. 25a Abs. 5 KVG);
 - 2. \* Kosten der stationären Betreuung in Alters- und Pflegeheimen (Art. 6a);
 - 3. persönliche Auslagen, soweit diese den Höchstbetrag (Ziff. 1) übersteigen und andere Ausgaben.
@@ -348,7 +352,7 @@ beschliesst:
 
 <sup>3</sup> Sie richtet auf begründetes Gesuch hin der erziehungsberechtigten Person Vorschüsse für den Unterhalt des Kindes aus, wenn Vater oder Mutter oder beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB). \*
 
-<sup>4</sup> Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen[^5]. Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
+<sup>4</sup> Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen[^6]. Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 
 ###### Art. 37 Offene Jugendarbeit \*
 
@@ -356,17 +360,13 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-## 4.2. Betagten- und Behindertenhilfe
+## 4.2. Behindertenhilfe \*
 
-###### Art. 38 Aufgaben der Gemeinden
-
-<sup>1</sup> Die Gemeinden sorgen für ein genügendes Angebot an Einrichtungen der ambulanten und stationären Betagtenhilfe mit dem Ziel, die Selbstständigkeit und Eigenverantwortung so lange als möglich zu erhalten. Sie koordinieren die Angebote innerhalb der Gemeinde. Sie können mit anderen Gemeinden zur Erfüllung dieser Aufgaben zusammenarbeiten und Aufgaben der Betagtenhilfe anderen öffentlichen oder privaten gemeinnützigen Institutionen übertragen.
-
-<sup>2</sup> Sie können Baubeiträge an die Einrichtungen der Betagtenhilfe gewähren.
+###### Art. 38 \* …
 
 ###### Art. 39 \* Aufgaben des Kantons; Kantonsbeiträge an Behinderteneinrichtungen
 
-<sup>1</sup> Der Kanton koordiniert die kommunale Aufgabenerfüllung in der Betagten- und in der Behindertenhilfe.
+<sup>1</sup> Der Kanton koordiniert die Aufgabenerfüllung in der Behindertenhilfe. \*
 
 <sup>2</sup> Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen Beiträge oder zinslose Darlehen. Sie betragen 55 Prozent der anerkannten Kosten, die nach Abzug allfälliger Drittleistungen verbleiben. \*
 
@@ -396,7 +396,7 @@ beschliesst:
 
 ###### Art. 39d \* Haftung
 
-<sup>1</sup> Von Kanton oder Gemeinde mit stationärer Betagten- oder Behindertenhilfe beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Für jeden Leistungserbringer ist eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz) bei der medizinischen Untersuchung, Behandlung und Pflege ausgeschlossen.
+<sup>1</sup> Vom Kanton mit stationärer Behindertenhilfe beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen. Eine Haftung aus rechtmässigem Verhalten (Art. 7 Staatshaftungsgesetz[^7]) bei der medizinischen Untersuchung, Behandlung und Pflege ist ausgeschlossen. \*
 
 <sup>2</sup> Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
 
@@ -430,7 +430,7 @@ beschliesst:
 
 ###### Art. 43 Grundsatz
 
-<sup>1</sup> Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Erwachsene zuständig.
+<sup>1</sup> Der Kanton ist für die Aufsicht über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Erwachsene zuständig. \*
 
 <sup>2</sup> Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
 
@@ -466,11 +466,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten für Unterstützungen von ausländischen Staatsangehörigen ohne Niederlassungsbewilligung. Vorbehalten bleiben die speziellen Bestimmungen des Bundes für die Unterstützung von Asylsuchenden und Flüchtlingen.
 
-###### Art. 50–51 \* …
-
-###### Art. 51a \* Tarifgenehmigung
-
-<sup>1</sup> Die Tarife innerkantonaler Alters- und Pflegeheime bedürfen der Genehmigung des zuständigen Departements.
+###### Art. 50–51a \* …
 
 # 8. Verfahren und Rechtsschutz \*
 
@@ -504,7 +500,7 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle damit im Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben, insbesondere das Gesetz vom 1. Mai 1966 über die öffentliche Fürsorge.
 
-<sup>2</sup> Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^6] werden aufgehoben: Artikel 50 Absatz 3, Artikel 50a und Artikel 53b.
+<sup>2</sup> Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^8] werden aufgehoben: Artikel 50 Absatz 3, Artikel 50a und Artikel 53b.
 
 ###### Art. 57–58 \* …
 
@@ -526,7 +522,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton tritt auf den 1. Januar 2008 anstelle der Fürsorgegemeinden in alle Rechte und Pflichten ein, soweit diese nicht einem Dritten zustehen oder von einem Dritten zu erfüllen sind. Insbesondere bleiben die Verpflichtungen der Orts- und Schulgemeinden aus der gegenseitigen Unterstützungspflicht und aus der Pflicht zur teilweisen Übernahme eines Defizits der Fürsorgegemeinde für das Amtsjahr 2007 vorbehalten.
 
-<sup>3</sup> Die Bestimmungen des Gemeindegesetzes[^7] über die Vereinigung von Gemeinden sind sinngemäss anwendbar.
+<sup>3</sup> Die Bestimmungen des Gemeindegesetzes[^9] über die Vereinigung von Gemeinden sind sinngemäss anwendbar.
 
 ###### Art. 61–64 \* …
 
@@ -672,24 +668,40 @@ SBE VI/1 59
 | 03.05.2015 | 01.01.2016 | Art. 31 Abs. 2 | geändert | SBE 2015 21 |
 | 03.05.2015 | 01.01.2016 | Art. 51 | aufgehoben | SBE 2015 21 |
 | 03.05.2015 | 01.01.2016 | Art. 51a | eingefügt | SBE 2015 21 |
+| 05.09.2021 | 01.01.2023 | Art. 5 | Sachüberschrift geänd. | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 5a | eingefügt | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 6a Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 6a Abs. 2 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Titel 4.2. | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 38 | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 39 Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 39d Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 43 Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 51a | aufgehoben | SBE 2022 53 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1995 | 01.01.1996 | Erstfassung | SBE VI/1 59 |
+| Art. 5 | 05.09.2021 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 47 |
 | Art. 5 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
+| Art. 5 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 5 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 5 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 5 Abs. 2a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 294 |
 | Art. 5 Abs. 2a | 03.05.2009 | 01.01.2011 | geändert | SBE XI/3 210 |
 | Art. 5 Abs. 3 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
+| Art. 5a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 | Art. 6 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 6a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 332 |
 | Art. 6a | 01.05.2011 | 01.05.2011 | totalrevidiert | SBE XII/2 97 |
 | Art. 6a | 03.05.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 21 |
 | Art. 6a Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 21 |
+| Art. 6a Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 6a Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 21 |
+| Art. 6a Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 6b | 01.05.2011 | 01.05.2011 | eingefügt | SBE XII/2 97 |
 | Art. 6b Abs. 1, 1. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 21 |
 | Art. 6b Abs. 1, 1a. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 21 |
@@ -751,8 +763,11 @@ SBE VI/1 59
 | Art. 37 | 06.05.2012 | 01.08.2013 | Sachüberschrift geänd. | SBE XII/4 287 |
 | Art. 37 Abs. 1 | 06.05.2012 | 01.08.2013 | geändert | SBE XII/4 287 |
 | Art. 37 Abs. 2 | 06.05.2012 | 01.08.2013 | aufgehoben | SBE XII/4 287 |
+| Titel 4.2. | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 38 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
 | Art. 39 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 39 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 332 |
+| Art. 39 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 39 Abs. 2 | 02.05.2004 | 01.06.2004 | geändert | SBE IX/2 90 |
 | Art. 39 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 39 Abs. 3 | 02.05.2004 | 01.06.2004 | geändert | SBE IX/2 90 |
@@ -764,10 +779,12 @@ SBE VI/1 59
 | Art. 39b Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 39c | 02.05.2010 | 02.05.2010 | eingefügt | SBE XI/5 326 |
 | Art. 39d | 04.05.2014 | 01.07.2014 | eingefügt | SBE 2014 29 |
+| Art. 39d Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 40 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 41 | 06.05.2007 | 01.01.2008 | Sachüberschrift geänd. | SBE X/5 294 |
 | Art. 41 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 41 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
+| Art. 43 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 44 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 46 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
 | Art. 47 Abs. 2 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
@@ -778,6 +795,7 @@ SBE VI/1 59
 | Art. 50 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
 | Art. 51 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 21 |
 | Art. 51a | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 21 |
+| Art. 51a | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
 | Titel 8. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 53 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 54 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
@@ -805,9 +823,11 @@ SBE VI/1 59
 | Art. 67 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 283 |
 
 [^1]: GS I A/1/1
-[^2]: GS III G/1
-[^3]: GS VIII D/21/1
-[^4]: GS VIII D/13/1
-[^5]: GS VIII E/21/10
-[^6]: GS III B/1/1
-[^7]: GS II E/2
+[^2]: GS I F/1
+[^3]: GS III G/1
+[^4]: GS VIII D/21/1
+[^5]: GS VIII D/13/1
+[^6]: GS VIII E/21/10
+[^7]: GS II F/2
+[^8]: GS III B/1/1
+[^9]: GS II E/2
