@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.815"
 title: "Studienordnung für den Masterstudiengang Business Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/414.253.815-116.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.815-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -134,9 +134,9 @@ Mit der Masterarbeit kann begonnen werden, wenn 50 ECTS-Credits[^5] erreicht sin
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 17 Titel
+###### § 17[^13] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
 ###### § 18[^5] Abschluss des Studiums
 
@@ -176,7 +176,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Business Administration
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -200,7 +200,8 @@ www.zhaw.ch ) eingesehen werden.
 [^10]: Aufgehoben durch B vom 22. August 2019 (OS 75, 39; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^11]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^12]: Eingefügt durch B vom 3. November 2016 (OS 72, 115; ABl 2017-01-13). In Kraft seit 1. April 2017.
-[^13]: Fassung gemäss B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
-[^14]: Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
-[^15]: Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft seit 1. November 2015.
-[^16]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 52; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
+[^13]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 517; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^14]: Fassung gemäss B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
+[^15]: Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
+[^16]: Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft seit 1. November 2015.
+[^17]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 52; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
