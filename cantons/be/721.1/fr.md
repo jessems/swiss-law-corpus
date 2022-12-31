@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222610/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les constructions (OC)
-du 06.03.1985 (état au 01.11.2022)
+du 06.03.1985 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC) 1), 54 du
@@ -1621,6 +1621,34 @@ L'organe de la commune compétent en matière financière décide de cas en
 cas de l'affectation du produit de la taxe.
 3
 
+Art. 56a *
+
+Niveau d'équipement des infrastructures de recharge des véhicules électriques
+1
+Les exigences relatives aux niveaux d'équipement pour les véhicules électriques dans les nouvelles constructions au sens de l'article 1, alinéa 2 de l'ordonnance cantonale du 26 octobre 2011 sur l'énergie (OCEn) 1) sont régies par
+le cahier technique SIA 2060 «Infrastructure pour véhicules électriques dans
+les bâtiments» (édition 2020).2)
+2
+
+Le dimensionnement de la puissance de raccordement indiqué dans le cahier
+technique SIA 2060 pour les différents niveaux d'équipement ne revêt pas de
+caractère contraignant.
+3
+
+Lors de la construction de nouvelles habitations, il faut prévoir
+
+a
+
+le niveau d'équipement A pour toutes les places de stationnement des habitations individuelles,
+b
+le niveau d'équipement C1 pour toutes les places de stationnement des
+habitations collectives.
+4
+Lors de la construction de nouveaux bâtiments de la catégorie «Autres affectations» selon l'article 52 ainsi que pour les parkings couverts publics, il faut
+prévoir des bornes de recharge prêtes à fonctionner conformément au niveau
+d'équipement D pour au moins 20 pour cent des places de stationnement, mais
+pour au minimum une place de stationnement. Pour les autres places de stationnement, il faut prévoir le niveau d’équipement A.
+
 9 Sécurité
 Art. 57
 Généralités
@@ -1629,45 +1657,52 @@ Les règles de l'art reconnues doivent être observées lors de la construction
 des bâtiments et installations. Ni les travaux de construction, ni la présence ou
 l'exploitation de bâtiments et d'installations ne doivent constituer un danger
 pour les personnes et les choses.
-2
+
+1)
+2)
+
+RSB 741.111
+SN 292 2060
+
+721.1
+
+32
 
 Les dispositions de la présente ordonnance, les prescriptions de la législation
 spéciale ainsi que les prescriptions et directives de la Caisse nationale suisse
 d'assurance en cas d'accidents (Suva) sont applicables pour les questions de
 détail. Les normes et recommandations des associations professionnelles
 doivent être observées à titre supplétif. *
-Les exigences imposées pour les bâtiments et installations en matière de prévention et de lutte contre l'incendie sont régies par la législation sur la protection contre le feu et sur les sapeurs-pompiers. *
+2
+
 3
 
+Les exigences imposées pour les bâtiments et installations en matière de prévention et de lutte contre l'incendie sont régies par la législation sur la protection contre le feu et sur les sapeurs-pompiers. *
+Les compétences dévolues en matière de surveillance à l'Office de l'économie sont réservées. *
 4
 
-Les compétences dévolues en matière de surveillance à l'Office de l'économie sont réservées. *
 Art. 58
 Dispositifs de sécurité
 1
 Les escaliers, galeries, balcons, parapets et autres surfaces accessibles
 doivent, s'il existe un risque de chute pour les personnes, être pourvus de balustrades ou d'autres dispositifs de sécurité appropriés.
-Des dispositifs doivent être placés sur les toits afin d'empêcher la chute de la
-neige et de la glace sur les installations du trafic, les voies internes de circula tion, les aires de loisirs et les places de jeu ainsi que sur les places de stationnement pour voitures.
 2
 
-3
-
+Des dispositifs doivent être placés sur les toits afin d'empêcher la chute de la
+neige et de la glace sur les installations du trafic, les voies internes de circula tion, les aires de loisirs et les places de jeu ainsi que sur les places de stationnement pour voitures.
 Les chéneaux des façades donnant sur rue doivent être pourvus de tuyaux
 d'écoulement allant jusqu'à terre.
+3
+
 Art. 59
 Escaliers, ascenseurs
 1
 Les locaux doivent pouvoir être évacués rapidement et sans danger.
+2
+
 Dans les immeubles à plusieurs logements au sens de l'article 43, alinéa 3 et
 dans les immeubles commerciaux, les escaliers et paliers, escaliers menant
 aux combles exceptés, doivent avoir 120 cm de largeur utile au moins. *
-2
-
-721.1
-
-32
-
 L'obligation d'installer des ascenseurs est régie par l'article 22, 3 e et 4e alinéas
 de la loi sur les constructions.
 3
@@ -1680,6 +1715,11 @@ Art. 60
 Eclairage
 1
 Tous les locaux accessibles doivent pouvoir être équipés d'un éclairage artificiel suffisant.
+
+33
+
+721.1
+
 Les maisons-tours et les autres bâtiments présentant des dangers d'exploitation particuliers (art. 61) doivent être pourvus d'un générateur de courant électrique de secours indépendant du réseau et s'enclenchant automatiquement en
 cas de panne du réseau; cette installation doit permettre l'éclairage des couloirs importants, des cages d'escalier, des abris de protection civile, des sorties, et le fonctionnement des installations de ventilation éventuellement nécessaires. Elle doit en tout temps être en état de fonctionner.
 2
@@ -1706,17 +1746,17 @@ des écarts pour préserver le caractère digne de protection de bâtiments de
 quartiers de vieille ville, de centres de village et d'autres parties du milieu bâti.
 2
 
-33
+3
+
+Les communes peuvent imposer des exigences plus sévères dans leurs prescriptions.
+Les prescriptions relatives à la police de la santé contenues dans la législation spéciale et les compétences des autorités chargées de les exécuter sont
+réservées.
+4
 
 721.1
 
-Les communes peuvent imposer des exigences plus sévères dans leurs prescriptions.
-3
+34
 
-4
-
-Les prescriptions relatives à la police de la santé contenues dans la législation spéciale et les compétences des autorités chargées de les exécuter sont
-réservées.
 Art. 63
 Définitions
 1
@@ -1724,10 +1764,10 @@ Sont réputés locaux d'habitation toutes les pièces destinées en permanence
 au séjour des personnes, tels que les salons et les salles à manger, les
 chambres à coucher, les salles de jeu pour les enfants, les pièces destinées
 aux travaux ménagers.
-Sont réputés locaux de travail tous les locaux auxquels sont attachés des emplois fixes, tels que les bureaux, les cabinets, les études, les locaux de vente,
-les ateliers, les salles de fabrication.
 2
 
+Sont réputés locaux de travail tous les locaux auxquels sont attachés des emplois fixes, tels que les bureaux, les cabinets, les études, les locaux de vente,
+les ateliers, les salles de fabrication.
 Art. 64
 
 Prescriptions applicables aux locaux d'habitation et aux locaux de
@@ -1737,46 +1777,46 @@ travail
 Les locaux d'habitation et de travail doivent recevoir suffisamment d'air et de
 lumière directement de l'extérieur. La surface des fenêtres doit représenter au
 minimum un dixième de celle du plancher et une partie suffisamment importante doit pouvoir en être ouverte en toute saison.
+Les principales pièces de séjour diurne des logements familiaux (salle de séjour et salle de jeu pour les enfants) ne doivent pas être orientées au nord.
 2
 
-Les principales pièces de séjour diurne des logements familiaux (salle de séjour et salle de jeu pour les enfants) ne doivent pas être orientées au nord.
+3
+
 L'éclairage et l'aération ne peuvent être exclusivement artificiels que pour les
 locaux situés dans les bâtiments industriels, les grands magasins, les hôpitaux
 et autres où l'éclairage et l'aération naturels ne sont pas possibles ou seulement au prix de dépenses excessives.
-3
-
-4
-
 Les locaux de débit des établissements d’hôtellerie et de restauration et les
 fumoirs seront équipés d’une installation mécanique suffisante d’aération et
 d’évacuation de l’air. *
-Pour les locaux sans installation mécanique d’aération, un épurateur d’air
-avec filtre haute efficacité pour les particules de l’air (HEPA) suffit. *
+4
+
 5
 
-721.1
-
-34
-
+Pour les locaux sans installation mécanique d’aération, un épurateur d’air
+avec filtre haute efficacité pour les particules de l’air (HEPA) suffit. *
 Art. 65
 2 Chauffage et isolation thermique
 1
 Les locaux d'habitation et de travail doivent être pourvus d'une installation de
 chauffage ou offrir la possibilité d'en aménager une. Ils doivent être isolés
 contre les déperditions de chaleur.
-2
-
 Les prescriptions de la législation sur l'énergie sont applicables pour le chauffage et l'isolation; celles de la législation sur la protection de l'environnement
 sont en outre applicables pour le chauffage.
+2
+
+35
+
+721.1
+
 Art. 66
 3 Protection contre l'humidité
 1
 Les locaux d'habitation et de travail doivent être construits sur un sous-sol ou
 être suffisamment isolés contre l'humidité.
-Sur terrain plat, les planchers des locaux d'habitation ne doivent pas être situés au-dessous du niveau du sol; les buttes artificielles partant des bâtiments
-ne doivent pas avoir une pente de plus de 10 pour cent.
 2
 
+Sur terrain plat, les planchers des locaux d'habitation ne doivent pas être situés au-dessous du niveau du sol; les buttes artificielles partant des bâtiments
+ne doivent pas avoir une pente de plus de 10 pour cent.
 3
 
 a
@@ -1791,28 +1831,24 @@ Art. 67
 1
 Les locaux d'habitation et de travail doivent avoir au minimum une hauteur
 libre de 2,3 m.
+2
+
 Les pièces mansardées doivent avoir la hauteur minimale sur deux tiers au
 moins de la surface au plancher imputable (3 e al.) et sur la moitié au moins
 pour les maisons familiales.
-2
-
-3
-
 La surface au plancher des locaux d'habitation, pièces réservées aux travaux
 ménagers exceptées, doit être de 8 m² au moins; les parties des pièces ayant
 une hauteur libre inférieure à 1,5 m ne sont pas imputables.
+3
+
 Art. 68
 Cuisines
 1
 Les appartements de deux pièces et plus doivent être équipés de leur propre
 cuisine. Les appartements avec cuisine commune sont réservés.
-Les articles 64, 1er alinéa, 65, 66 et 67, 1 er et 2e alinéas s'appliquent également aux cuisines. Le 3e alinéa ci-après est réservé.
 2
 
-35
-
-721.1
-
+Les articles 64, 1er alinéa, 65, 66 et 67, 1 er et 2e alinéas s'appliquent également aux cuisines. Le 3e alinéa ci-après est réservé.
 Les cuisines ne doivent pas être aménagées dans une pièce borgne. Les
 coins-cuisines doivent recevoir suffisamment de lumière naturelle du reste de
 la pièce et être équipés d'une bonne aération artificielle; leur surface au plancher doit être ajoutée à celle de la pièce voisine pour le calcul des dimensions
@@ -1823,21 +1859,26 @@ Art. 69
 Installations sanitaires
 1
 Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
-2
+
+721.1
+
+36
 
 Tout appartement et tout lieu de travail doit être équipé d’un local de toilettes
 au moins satisfaisant aux conditions d’hygiène; il en est de même pour les
 pièces indépendantes situées dans les immeubles à plusieurs logements,
 lorsque leur nombre est supérieur à deux. *
+2
+
 3
 
 …*
 
-4
-
 Les salles de bains et les toilettes peuvent être équipées d’un éclairage et
 d’une aération exclusivement artificiels. Les dispositions relatives au chauffage,
 à l’isolation thermique et à la protection contre l’humidité dans les locaux d’ha bitation sont applicables. *
+4
+
 Art. 69a * Boîtes de nuit
 1
 Les boîtes de nuit doivent disposer de vestiaires avec toilettes et douches séparées pour hommes et femmes et réservés aux artistes de variétés.
@@ -1853,18 +1894,13 @@ Généralités
 Les dispositions suivantes, ainsi que les prescriptions de la Confédération et
 de la Suva sont applicables aux logements d'ouvriers, aux cantines, aux installations de chantier ainsi qu'au déroulement des travaux dans leur ensemble.
 Les normes de la SIA doivent être observées à titre supplétif. *
+2
+
 L'autorité de police des constructions et les organes de police peuvent, de
 cas en cas, ordonner les mesures requises, si l'hygiène ou la prévention des
 accidents l'exigent.
-2
-
-3
-
 Les compétences dévolues en matière de surveillance à l'Office de l'économie sont réservées. *
-
-721.1
-
-36
+3
 
 Art. 71
 
@@ -1872,33 +1908,38 @@ Logements d'ouvriers sur les chantiers
 1 Exigences générales
 1
 Les logements d'ouvriers sur les chantiers (baraquements) doivent être suffisamment isolés contre l'humidité, le froid et le bruit; ils doivent pouvoir être aérés convenablement et être parfaitement éclairés et chauffés.
-2
+
+37
+
+721.1
 
 Au lieu de l'hébergement dans les baraquements, les ouvriers peuvent être
 logés dans des locaux offrant au moins le même confort, dans des bâtiments
 existants ou dans des bâtiments neufs et secs. L'utilisation de caravanes ou
 autres abris mobiles est également autorisée, s'ils satisfont aux mêmes exigences que les baraquements.
+2
+
+3
+
 Si des circonstances particulières le justifient (p. ex. travaux de génie civil
 avec chantier itinérant, construction d'ouvrages de protection contre les avalanches et les chutes de pierres, endiguement de torrents), l'autorité de police
 des constructions peut accorder des dérogations aux dispositions relatives aux
 logements d'ouvriers sur les chantiers.
-3
-
-4
-
 Les logements d'ouvriers sur les chantiers doivent être tenus constamment
 propres. Ils ne doivent pas être utilisés comme dépôts de matériaux, d'outils et
 autres. Les objets personnels qu'ils renferment doivent être assurés contre l'incendie.
+4
+
 Art. 72
 2 Locaux de séjour
 1
 Lorsque les travaux de construction (bâtiments et génie civil) durent plus de
 15 journées de travail, des baraquements ou des locaux de séjour doivent être
 mis à la disposition des ouvriers près du chantier.
-Les baraquements et les locaux de séjour doivent satisfaire aux exigences
-générales (art. 71) et aux prescriptions ci-après:
 2
 
+Les baraquements et les locaux de séjour doivent satisfaire aux exigences
+générales (art. 71) et aux prescriptions ci-après:
 a * le vide d'étage des locaux doit être au minimum de 2,2 m et la surface au
 plancher de 1,5 m² par ouvrier;
 b
@@ -1909,19 +1950,19 @@ sécher les habits mouillés et de réchauffer les aliments;
 d
 à défaut de cantine, il faut prévoir pour chaque ouvrier une place assise à
 table.
-
-37
-
-721.1
-
 Art. 73
 3 Dortoirs
 1
 Lorsque les ouvriers sont logés sur le chantier, il faut prévoir, en plus d'un local de séjour au sens de l'article 72, des dortoirs et des installations sanitaires
 supplémentaires.
-2
+
+721.1
+
+38
 
 Les dortoirs doivent satisfaire aux exigences générales (art. 71) et aux prescriptions ci-après:
+2
+
 a * chaque dortoir doit avoir au minimum une surface au plancher de 5 m² et
 un volume d'air de 12 m³ par personne;
 b
@@ -1950,27 +1991,18 @@ Repas pris sur le lieu de travail
 1
 Les ouvriers doivent se voir offrir la possibilité de prendre leurs repas sur le
 lieu de travail, avec suffisamment de temps pour cela.
-2
-
 Quiconque met en vente sur les chantiers, pour son propre compte ou pour le
 compte d'autrui, des boissons alcooliques, doit en même temps offrir un choix
 de boissons sans alcool à un prix qui ne dépasse pas, à quantité égale, celui
 de la boisson alcoolique la moins chère (art. 39 de la loi sur l'hôtellerie et la
 restauration1)).
-Les dispositions relatives aux baraquements de séjour s'appliquent par analogie aux cantines de chantier.
+2
+
 3
 
-4
-
+Les dispositions relatives aux baraquements de séjour s'appliquent par analogie aux cantines de chantier.
 Les dispositions de la législation sur l'hôtellerie et la restauration sont réservées.
-
-1)
-
-RSB 935.11
-
-721.1
-
-38
+4
 
 Art. 75
 
@@ -1980,24 +2012,32 @@ Equipement du chantier
 Les chantiers et les dépôts de matériaux ainsi que les lieux de décharge et
 d'extraction de matériaux jouxtant les rues, les chemins, les places, les cours
 ou tout autre lieu accessible au public doivent être clôturés.
-2
+1)
+
+RSB 935.11
+
+39
+
+721.1
 
 Lorsque l'échafaudage ou l'équipement du chantier touchent la voie publique,
 le chantier doit être clôturé par une palissade de 2 m de haut, à la demande de
 l'autorité de police des constructions. Si nécessaire, un toit de 1,2 m de large
 au moins, incliné vers le chantier, doit être installé à 4,2 m au moins au-dessus
 de cette palissade pour retenir les objets qui pourraient tomber sur la voie publique.
-L'accès des chantiers est interdit aux personnes non autorisées. Cette interdiction doit être signalée par l'apposition de panneaux en nombre voulu.
+2
+
 3
 
+L'accès des chantiers est interdit aux personnes non autorisées. Cette interdiction doit être signalée par l'apposition de panneaux en nombre voulu.
 Art. 76
 2 Empiétement sur la voie publique
 1
 Si l'échafaudage, l'équipement du chantier, les dépôts de matériaux, les machines pivotantes et autres empiètent sur la voie publique et l'espace sus-jacent, l'autorisation du propriétaire de la route est requise.
-2
-
 L'autorisation doit être accordée uniquement si la sécurité de tous les usagers
 du trafic reste assurée et que le trafic ne soit pas trop fortement entravé.
+2
+
 3
 
 Lorsque l'autorisation est accordée, les règles suivantes sont applicables:
@@ -2018,25 +2058,27 @@ Art. 77
 3 Installations sanitaires
 1
 Tout chantier doit être pourvu en permanence d'eau potable fraîche en quantité suffisante.
-2
-
 Les ouvriers doivent disposer d'un nombre suffisant de lavabos sur le chantier
 ou à une distance raisonnable de celui-ci.
+2
+
+3
+
+Des toilettes en nombre suffisant avec des urinoirs doivent être mises à disposition. Elles doivent être conformes aux dispositions suivantes:
+a
+
 1)
+
+chaque groupe de 15 ouvriers doit disposer d'un WC;
 
 Abrogée par OC du 20.10.2004 sur la circulation routière (OCCR); RSB 761.111
 
-39
-
 721.1
 
-Des toilettes en nombre suffisant avec des urinoirs doivent être mises à disposition. Elles doivent être conformes aux dispositions suivantes:
-3
+40
 
-a
 b
 
-chaque groupe de 15 ouvriers doit disposer d'un WC;
 les toilettes doivent être raccordées à une canalisation conformément aux
 prescriptions sur les eaux usées; si cela n'est pas possible, des WC chimiques doivent être installés. Les eaux usées ne doivent pas s'infiltrer
 dans le sol ou se déverser dans un cours d'eau;
@@ -2056,14 +2098,14 @@ Protection des ouvriers
 1
 L'installation des chantiers, les différentes étapes des travaux et les ouvrages
 en construction doivent faire l'objet de toutes les mesures requises pour la sécurité et l'hygiène des ouvriers. Les articles 57 et 62 sont applicables par analogie. En outre, les dispositions ci-après doivent être respectées.
-Les personnes qui sont visiblement sous l'influence de l'alcool ou de narcotiques et qui de ce fait s'exposent ou exposent autrui à des dangers ne peuvent
-être employées sur les chantiers ou ne peuvent continuer d'y travailler.
 2
 
-3
-
+Les personnes qui sont visiblement sous l'influence de l'alcool ou de narcotiques et qui de ce fait s'exposent ou exposent autrui à des dangers ne peuvent
+être employées sur les chantiers ou ne peuvent continuer d'y travailler.
 Les ouvriers qui doivent effectuer des travaux particulièrement dangereux
 (travaux à l'explosif, maniement de grues et autres) ne doivent absorber aucune boisson alcoolique avant et pendant ces travaux.
+3
+
 Art. 79
 2 Utilisation de machines de chantier
 1
@@ -2071,17 +2113,18 @@ Lorsque des grues, des engins de levage et d'autres machines de chantier
 sont utilisés, il faut veiller autant que possible à ce que personne ne se tienne
 sous des charges suspendues. Il est interdit à quiconque de passer ou de stationner dans la zone de rotation des godets de pelles mécaniques et d'autres
 machines analogues.
+2
+
 Lorsque des travaux tels que nettoyage ou réparation doivent être effectués
 sous les godets, pelles, bennes et autres relevés, ceux-ci doivent être étayés
 pour empêcher qu'ils ne tombent.
-2
-
-721.1
 3
 
-40
-
 Il est interdit de monter sur une machine en mouvement ou d'en descendre.
+
+41
+
+721.1
 
 Art. 80
 3 Echafaudages, coffrages, garde-corps
@@ -2122,14 +2165,14 @@ Art. 82
 1
 Si, parce qu'elles exécutent des travaux au bord ou au-dessus de l'eau, des
 personnes courent un danger de noyade, elles doivent porter un gilet de sauvetage; en outre, le matériel de sauvetage nécessaire doit être tenu à disposition.
-
-41
-
-721.1
+2
 
 L'autorité de police des constructions peut dispenser les ouvriers de l'obligation de porter un gilet de sauvetage si un garde équipé d'un canot de sauve tage et une personne formée pour donner les premiers secours sont disponibles en permanence. L'autorité de police des constructions peut ordonner
 des mesures plus sévères.
-2
+
+721.1
+
+42
 
 Art. 83
 6 Travaux de démolition et d'excavation
@@ -2169,22 +2212,20 @@ et rénovés de manière à répondre aux besoins des personnes handicapées sel
 En cas de rénovation de bâtiments ou d’installations, le respect des principes
 de la construction sans obstacle ne peut être exigé que si la dépense qui en résulterait ne dépasse pas *
 a
-b
 
 cinq pour cent de la valeur d’assurance du bâtiment avant la rénovation
 ou de la valeur à neuf de l’installation, ou
+b
 20 pour cent des frais de rénovation.
-
-721.1
-
-42
-
-Par frais de rénovation sont entendus les frais qui ont été projetés indépendamment des mesures à prendre spécialement pour les personnes handicapées. Ces frais sont compris sans les travaux préparatoires, les travaux extérieurs, les frais accessoires et l’équipement. *
 3
-
+Par frais de rénovation sont entendus les frais qui ont été projetés indépendamment des mesures à prendre spécialement pour les personnes handicapées. Ces frais sont compris sans les travaux préparatoires, les travaux extérieurs, les frais accessoires et l’équipement. *
 Art. 86–87 *
 
 …
+
+43
+
+721.1
 
 Art. 88
 Routes et parkings publics *
@@ -2207,11 +2248,12 @@ c
 des mesures doivent être prises au niveau de la signalisation en collaboration avec l'autorité compétente.
 3
 …*
+4
+
 La voie publique ne doit comporter aucune installation dangereuse pour les
 aveugles et les mal-voyants, telle que vitrines aux arêtes aiguës, distributeurs
 automatiques, poteaux et panneaux indicateurs. Aucun matériau souple
 (chaîne ou autre) ne peut être utilisé pour les garde-corps et les barrières.
-4
 
 13 Protection contre les nuisances
 Art. 89
@@ -2220,23 +2262,30 @@ Généralités
 Les bâtiments et installations ne doivent pas produire sur le voisinage des effets qui seraient en contradiction avec le réglement de zone. Les dispositions
 ci-après et les prescriptions communales supplétives ou plus restrictives sont
 applicables.
+Les effets liés à une affectation conforme à la zone doivent être tolérés. L'article 90 est réservé.
 2
 
-Les effets liés à une affectation conforme à la zone doivent être tolérés. L'article 90 est réservé.
-
-43
-
-721.1
+3
 
 Les cas pour lesquels l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air (OPair) 1) ne fixe pas la hauteur minimale des cheminées doivent
 satisfaire aux recommandations de la Confédération (Recommandations sur la
 hauteur minimale des cheminées, version 2018)2). *
-3
-
-4
-
 La législation sur la protection de l'environnement et la protection contre les
 nuisances dans les rapports de voisinage (art. 684 CCS 3)) sont réservées.
+4
+
+1)
+2)
+3)
+
+RS 814.318.142.1
+Office fédéral de l'environnement (OFEV)
+RS 210
+
+721.1
+
+44
+
 Art. 90
 
 Protection de la zone d'habitation et des bâtiments dont les usagers sont sensibles aux nuisances
@@ -2246,12 +2295,12 @@ Dans les zones d'habitation et dans le voisinage des hôpitaux, foyers, écoles
 et autres, les entreprises artisanales silencieuses peuvent être autorisées si
 elles s'agencent correctement parmi les constructions et si leur exploitation (effets liés au bruit, à la fumée, à la poussière, aux odeurs, aux gaz d'échappement, à la lumière, aux vibrations et autres) et la circulation qu'elles entraînent
 ne sont pas susceptibles de causer des perturbations.
+2
+
 Il est interdit d'installer et d'agrandir des entreprises d'élevage et d'engraissement, ainsi que de détenir des animaux à titre professionnel. Font exception les
 bâtiments d'exploitation de ce type en milieu rural, dans la mesure où ils sont
 nécessaires à une exploitation agricole conventionnelle et où ils ne nuisent pas
 notablement à l'habitation.
-2
-
 3
 
 a
@@ -2269,21 +2318,10 @@ Seules peuvent être implantées ou agrandies dans le secteur jouxtant les
 zones d'habitation les entreprises qui ne sont pas susceptibles de produire sur
 la zone d'habitation des effets plus amples que ceux devant être tolérés dans
 une zone mixte habitation/artisanat.
-Les communes peuvent déterminer ce secteur (espace de transition au sens
-de l'art. 87 de la loi sur les constructions) et édicter des prescriptions plus sévères le régissant.
 2
 
-1)
-2)
-3)
-
-RS 814.318.142.1
-Office fédéral de l'environnement (OFEV)
-RS 210
-
-721.1
-
-44
+Les communes peuvent déterminer ce secteur (espace de transition au sens
+de l'art. 87 de la loi sur les constructions) et édicter des prescriptions plus sévères le régissant.
 
 13a Projets de construction générant une importante
 fréquentation *
@@ -2293,6 +2331,11 @@ Les projets de construction générant une importante fréquentation sont ceux
 qui occasionnent 2000 trajets ou plus par jour en moyenne annuelle. Est réputé
 trajet chaque aller et chaque retour effectué avec une voiture de tourisme, à
 l’exclusion des trajets générés par les livraisons ou liés à la présence d’habitations. *
+
+45
+
+721.1
+
 Art. 91b * Obligation d’édicter un plan *
 1
 Les sites destinés à des projets générant une importante fréquentation
@@ -2322,33 +2365,33 @@ Art. 91e * Organe spécialisé
 1
 Un organe spécialisé conseille les autorités et assure l’unité de la pratique
 cantonale.
-2
-
 Il se compose de spécialistes des services compétents de la Direction des
 travaux publics et des transports, de la Direction de l’intérieur et de la justice et
 de la Direction de l’économie, de l’énergie et de l’environnement. *
+2
+
 3
 
 …*
-
-45
-
-721.1
 
 Art. 91f * Controlling *
 1
 Les exploitants d’installations générant une importante fréquentation sont tenus de procéder au recensement technique des trajets au sens de l’article
 91a. *
-2
-
 Des installations qui ne génèrent pas une importante fréquentation au sens
 de l’article 91a peuvent également être soumises à une telle obligation, laquelle est le cas échéant prévue dans le permis de construire. *
+2
+
+3
+
 Le nombre de trajets recensés est communiqué chaque année aux autorités
 de police des constructions et à l’organe spécialisé conformément à l’article
 91e. *
-3
 
+721.1
 4
+
+46
 
 …*
 
@@ -2363,10 +2406,10 @@ Le degré de l'affectation autorisée en matière de construction est détermin�
 défaut de prescriptions spéciales au sens du 2 e alinéa, par les mesures de police des constructions (distances, dimensions des bâtiments) en vigueur pour le
 terrain à bâtir. Les dispositions s'opposant dans tous les cas à cette affectation,
 en particulier l’article 10b de la loi sur les constructions, sont réservées.
-2
-
 Les communes peuvent définir le degré de l’affectation autorisée en matière
 de construction par
+2
+
 a
 b*
 c
@@ -2378,9 +2421,10 @@ l’indice d’occupation du sol,
 l’indice de surface verte.
 
 Art. 93–99 *
-Art. 100
 
 …
+
+Art. 100
 
 Projets de construction liés à l'affectation
 de la zone au sens de l'article 86, 3e alinéa LC; définition et importance
@@ -2388,28 +2432,28 @@ de la zone au sens de l'article 86, 3e alinéa LC; définition et importance
 Par projets de construction liés à l'affectation de la zone au sens de l'article
 86 de la loi sur les constructions, on entend les bâtiments et installations qui
 sont nécessaires et liés à un emplacement dans la zone à protéger.
-
-721.1
-
-46
-
 Les projets de construction au sens du 1 er alinéa, qui ne correspondent pas
 aux prescriptions de la zone à protéger, nécessitent
 2
 
 a
+b
 
 dans la zone à bâtir, une dérogation au sens de l'article 26 de la loi sur les
 constructions;
-b
 hors de la zone à bâtir,
 aa une dérogation au sens de l'article 26 de la loi sur les constructions,
 s'ils sont conformes à la zone;
 bb de plus, une dérogation au sens de l'article 24 de la loi sur l'aménagement du territoire (ou art. 81 à 84 LC), s'ils ne sont pas conformes
 aux prescriptions régissant l'affectation.
-3
+
+47
+
+721.1
+
 L'octroi de la dérogation est exclu si la zone à protéger devait en subir préjudice et si aucun intérêt public l'emportant sur le but visé par les mesures de
 protection ne justifie le projet de construction.
+3
 
 15 Procédure d'octroi du permis de construire et de recours, police
 des constructions
@@ -2419,14 +2463,14 @@ Art. 101
 Compétence pour les lacs et les rivières sans souveraineté communale
 1
 La compétence d'autoriser les projets de construction sur les lacs et les rivières qui ne sont soumis à la souveraineté d'aucune commune échoit à la préfecture. *
-Dans le cadre de la procédure de police des constructions, la compétence revient à la commune à la limite de laquelle les eaux concernées sont attenantes. *
 2
 
-3
-
+Dans le cadre de la procédure de police des constructions, la compétence revient à la commune à la limite de laquelle les eaux concernées sont attenantes. *
 Lorsque l'attribution de la compétence est litigieuse, la préfecture. tranche
 entre les communes d'un même arrondissement administratif; si plusieurs arrondissements administratifs sont concernés, l'Office des affaires communales
 et de l'organisation du territoire tranche. *
+3
+
 4
 
 …*
@@ -2435,11 +2479,6 @@ Art. 101a * Approbation d'octroi du permis de construire dans une zone réservé
 1
 Dans les zones réservées cantonales, l'octroi du permis de construire nécessite l'approbation de l'office cantonal qui a créé une telle zone (art. 62, 2 e al.
 LC).
-
-47
-
-721.1
-
 Art. 102 *
 
 Compétence de l'Office des affaires communales et de l'organisation du territoire
@@ -2447,11 +2486,14 @@ Compétence de l'Office des affaires communales et de l'organisation du territoi
 L'Office des affaires communales et de l'organisation du territoire accorde la
 pleine compétence d'octroi du permis de construire aux communes de moins
 de 10'000 habitants (art. 33, 3e al. LC).
-2
-
 Il donne son accord à l'octroi anticipé du permis de construire (art. 37, al. 1,
 lit. c LC). *
+2
+
+721.1
 3
+
+48
 
 Il est le service compétent de la Direction de l’intérieur et de la justice *
 
@@ -2478,14 +2520,6 @@ ou d'entente avec lui (art. 123, 1er al. LC);
 e
 prend toutes les autres dispositions nécessaires à l'exécution d'office du
 remaniement parcellaire (art. 123, 3e al. LC).
-1)
-
-RSB 728.1
-
-721.1
-
-48
-
 Art. 104 *
 
 5. Communication de données à l’Office des affaires communales
@@ -2495,17 +2529,25 @@ La Direction des travaux publics et des transports accorde aux services compéte
 droit de consulter par une procédure d’appel électronique la banque de données de ses décisions sur recours pour l’accomplissement des tâches prévues
 à l’article 49 du décret concernant la procédure d’octroi du permis de
 construire. *
-2
+1)
+
+RSB 728.1
+
+49
+
+721.1
 
 L’utilisation des données est régie par la législation sur la protection des données.
+2
+
+Art. 105
+
 Validité du permis de construire pour les ayants cause (art. 42, 1er
 al.
 LC)
 1
 Sont accordés, eu égard à des conditions prouvées au sens de l’article 42,
 alinéa1 LC, les permis de construire et les dérogations qui concernent *
-Art. 105
-
 a
 
 la construction dans la zone agricole et dans la zone de fermes au sens
@@ -2513,29 +2555,21 @@ des articles 80 et 85 de la loi sur les constructions;
 b * la construction hors de la zone à bâtir au sens des articles 81ss de la loi
 sur les constructions, si l'octroi de la dérogation est justifié par des circonstances touchant à la personne ou à l'entreprise du requérant;
 c * la construction en vertu d'une autre dérogation (art. 26 LC, art. 81 de la loi
-du 4 juin 2008 sur les routes (LR)2), si les circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important déterminant.
+du 4 juin 2008 sur les routes (LR)1), si les circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important déterminant.
 2
 Les ayants cause du requérant ne peuvent utiliser le permis ou la dérogation
 que s'ils remplissent également les mêmes conditions.
-3
-
 Dans les cas cités au 1er alinéa, les ayants cause doivent aviser l'autorité
 chargée de l'octroi du permis de construire compétente pour le projet de
 construction de l'usage prévu du permis ou de la dérogation. La construction
 ne peut débuter que si l'autorité compétente (4 e al.) a donné son consentement.
+3
+
+4
+
 L'autorité d'octroi du permis de construire autorise le début des travaux si les
 conditions légales sont remplies pour les ayants cause également; au besoin,
 elle entend préalablement les éventuels intéressés. *
-4
-
-2)
-
-RSB 732.11
-
-49
-
-721.1
-
 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même
 titre que celles qui portent sur l'octroi du permis de construire. *
 5
@@ -2550,6 +2584,14 @@ Police des constructions
 Dans leur demande de permis de construire, les requérants doivent fournir
 toutes les indications nécessaires aux organes de police des constructions
 pour contrôler si les prescriptions de la présente ordonnance sont respectées.
+1)
+
+RSB 732.11
+
+721.1
+
+50
+
 Les organes communaux de police des constructions et le préfet sont tenus
 de veiller au respect des dispositions de la présente ordonnance, et le cas
 échéant, de les faire exécuter (mesures au sens des art. 46 ss de la loi sur les
@@ -2587,25 +2629,26 @@ la population, doivent être remis au moyen de l'application de l'Office des af 
 préalable et de leur approbation. *
 1a
 
-721.1
-
-50
-
-Les plans de quartier peuvent être remis au format PDF au moyen de l'application de l'Office des affaires communales et de l'organisation du territoire. *
 1b
 
+Les plans de quartier peuvent être remis au format PDF au moyen de l'application de l'Office des affaires communales et de l'organisation du territoire. *
 2
 
-Dans leurs prescriptions, les communes peuvent
-
 a
+b
 
+Dans leurs prescriptions, les communes peuvent
 réglementer plus en détail la procédure interne pour l'élaboration de plans
 et prescriptions de la commune;
-b
 prévoir une participation plus large de la population à l'élaboration de
 plans et prescriptions de la commune;
+
+51
+
+721.1
+
 c
+
 déléguer au législatif communal ou à l'assemblée communale la compétence d'arrêter les plans directeurs.
 3
 Le service compétent de la Direction de l’intérieur et de la justice est l'Office
@@ -2636,16 +2679,16 @@ publication doit mentionner la date d’entrée en vigueur des plans et prescrip
 
 L'entrée en vigueur des plans d'affectation numériques doit être portée à la
 connaissance de l'Office des affaires communales et de l'organisation du territoire en vue de leur publication dans l'infrastructure cantonale de géodonnées. *
-
-51
-
-721.1
-
 Les plans et prescriptions en vigueur doivent pouvoir être consultés par quiconque auprès des services suivants: *
 2
 
 a * pour les plans et prescriptions de la commune, auprès du service communal compétent, de la préfecture compétente et de l'Office des affaires
 communales et de l'organisation du territoire;
+
+721.1
+
+52
+
 b * pour les plans et prescriptions de la région, auprès du secrétariat de la région d’aménagement ou de la conférence régionale, des communes de la
 région et de l’Office des affaires communales et de l’organisation du territoire;
 c * pour les plans et prescriptions du canton ainsi que le plan directeur au
@@ -2682,14 +2725,13 @@ la gestion future des finances (plan directeur financier, plan d'amortissement).
 Des rapports techniques doivent être joints aux plans directeurs. Ils doivent
 notamment donner des indications sur les études de base déterminantes pour
 le contenu des plans directeurs et sur les buts poursuivis en matière d'aménagement.
-
-721.1
-
-52
-
 Les plans directeurs et les rapports techniques doivent en outre être élaborés
 conformément aux prescriptions spéciales et aux instructions de la Confédération et du canton.
 3
+
+53
+
+721.1
 
 Art. 112
 1.2 Procédure
@@ -2732,13 +2774,13 @@ procédure au sens des articles 112 ou 113.
 
 …*
 
-53
-
-721.1
-
 Art. 116 *
 
 …
+
+721.1
+
+54
 
 Art. 117
 
@@ -2747,14 +2789,14 @@ jour *
 1
 La Direction de l’intérieur et de la justice introduit la procédure de réexamen
 intégral et de remaniement du plan directeur cantonal (art. 9, al. 3 LAT). L'article 104 LC est applicable au remaniement. *
+2
+
 Les adaptations du plan directeur cantonal (art. 9, al. 2 LAT) sont effectuées
 selon la procédure prévue à l’article 104 LC. La Direction de l’intérieur et de la
 justice requiert l’approbation du Conseil fédéral. *
-2
-
+Les mises à jour du plan directeur cantonal (art. 11, al. 3 OAT) sont effectuées et rendues publiques par la Direction de l’intérieur et de la justice. *
 3
 
-Les mises à jour du plan directeur cantonal (art. 11, al. 3 OAT) sont effectuées et rendues publiques par la Direction de l’intérieur et de la justice. *
 Art. 118
 
 Plans d'affectation
@@ -2765,36 +2807,36 @@ Les règlements de construction, les plans de zone et les plans de quartier,
 accompagnés des explications requises ou des rapports techniques ainsi que
 du rapport sur l’information et la participation de la population, doivent être remis à l’Office des affaires communales et de l’organisation du territoire. Un avis
 est transmis à la préfecture. *
+2
+
 Pour les bâtiments et installations de nature particulière (art. 19 et 20 LC) et
 pour les plans de quartier pour les zones à planification obligatoire (art. 72, 3 e
 al. et 92 ss. LC), des indications doivent en général être également données
 sur l'équipement technique et, le cas échéant, sur l'ombragement et l'utilisation.
-2
-
+L'Office des affaires communales et de l'organisation du territoire peut renon cer à certains documents ou en exiger d'autres (p. ex. maquettes ou montagesphoto) et prescrire la pose de profils. *
 3
 
-L'Office des affaires communales et de l'organisation du territoire peut renon cer à certains documents ou en exiger d'autres (p. ex. maquettes ou montagesphoto) et prescrire la pose de profils. *
 4
 
 a
-b
-c
 
 Il examine
+
 si les projets sont conformes aux prescriptions en vigueur (examen de la
 légalité);
+b
 si l'intérêt public aux mesures d'aménagement que fait valoir la commune
 justifie les atteintes à la propriété;
+c
 si les projets sont propres à atteindre le but visé par la commune (examen
 de l'opportunité).
-
-721.1
-
-54
-
+5
 L'organe communal compétent ne peut être invité à prendre sa décision sur
 les plans et prescriptions qu'après la clôture de la procédure d'examen préalable.
-5
+
+55
+
+721.1
 
 Art. 119
 1.2 Pose des gabarits; piquetage *
@@ -2837,63 +2879,62 @@ préavis motivé.
 4–5
 …*
 Art. 120a * …
-
-55
-
-721.1
-
 Art. 120b * Compensation d’avantages dus à l’aménagement
 1
 La commune notifie toutes les décisions et tous les arrêtés relatifs à la compensation d’avantages dus à l’aménagement à l’Office des affaires communales et de l’organisation du territoire.
-2
+
+721.1
+
+56
 
 La commune communique toutes les décisions de non-perception prononcées en faveur de tiers accomplissant des tâches de droit public à eux confiées
 et ainsi exemptés de la taxe sur la plus-value (art. 142, al. 2 LC) à l’office fédé ral compétent.
+2
+
+3
+
 La commune porte à la connaissance de l’Office des affaires communales et
 de l’organisation du territoire, directement après leur signature, tous les
 contrats relatifs à la compensation d’avantages dus à l’aménagement qui ont
 été conclus dans le cas de classement de terrain dans une zone d’extraction
 ou de décharge.
-3
-
-4
-
 Pour ce qui concerne la plus-value résultant de mesures d’aménagement,
 dont le montant est évalué d’après une méthode éprouvée, et la taxe perçue
 sur cette base, aucune déduction ne peut être octroyée. Les déductions prévues à l’article 142b, alinéa 2 LC ainsi que les réglementations contractuelles
 en cas de classement de terrain dans une zone d’extraction ou de décharge
 qui en disposent autrement sont réservées.
+4
+
+5
+
 Le conseil communal fixe par voie d’arrêté le montant de la taxe perçue pour
 une plus-value résultant de mesures d’aménagement sur un terrain communal
 qui ne sert pas directement des fins publiques ainsi que la part revenant au
 canton.
-5
-
-6
-
 La non-perception de la taxe sur la plus-value dans les cas prévus aux articles 142, alinéa 2 et 142a, alinéas 4 et 5 LC fait l'objet d'une décision rendue
 par le conseil communal. Dans le cas où la plus-value est réalisée sur un terrain communal, le conseil communal établit la non-perception par voie d’arrêté.
+6
+
 Art. 120c * …
 Art. 121
 2 Plans de quartier cantonaux
 1
 L'Office des affaires communales et de l'organisation du territoire mène la
 procédure de participation conformément à l'article 58 de la loi sur les constructions. *
-2
-
 Il dépose publiquement, dans les communes de la région concernée, les projets de plans de quartier cantonaux mis au point à l'issue de la procédure de
 participation et mène les pourparlers sur les oppositions.
+2
 
-721.1
-
-56
-
-La Direction de l’intérieur et de la justice statue en matière de plan de quartier. Dans sa décision, elle traite les oppositions non vidées. *
 3
 
+La Direction de l’intérieur et de la justice statue en matière de plan de quartier. Dans sa décision, elle traite les oppositions non vidées. *
 4–5
 
 …*
+
+57
+
+721.1
 
 Si des plans sectoriels doivent être édictés, en vertu de la législation spéciale,
 en procédure d'élaboration du plan de quartier cantonal, les directions ou services déterminants d'après la législation spéciale restent compétents.
@@ -2938,64 +2979,63 @@ communales et de l'organisation du territoire pour qu'il les approuve et qu'il s
 
 Les dispositions précédentes sont applicables par analogie à la modification
 mineure de plans de quartier cantonaux. L’article 102 de la loi sur les constructions règle les questions de compétence et de voies de recours. *
-
-57
-
-721.1
-
 L’assemblée régionale arrête souverainement les modifications mineures de
 plans de quartier régionaux. Au surplus, les alinéas 1 à 4 sont applicables par
 analogie. *
 5
 
-6
-
-La réunion de plusieurs plans d’affectation en vigueur et leurs modifications
-dans un nouveau plan d’affectation peut être entreprise selon la procédure applicable pour la modification mineure de plans d’affectation. *
-S'il est douteux qu'une modification projetée puisse être considérée comme
-mineure, la procédure d'opposition au sens de l'article 60 de la loi sur les
-constructions doit être menée, avec mention de la volonté de procéder à la modification selon la procédure applicable pour la modification mineure de plans
-d'affectation.
-7
-
-8
-
-La décision relative à la modification mineure de plans et prescriptions doit
-être rendue publique. *
-Art. 122a * Renonciation à un plan de quartier *
-1
-Le Conseil-exécutif fixe par voie d’arrêté des règles de procédure garantissant la haute qualité du résultat des concours de projets. *
-Le programme du concours mentionnera l'intention de renoncer à l'édiction du
-plan de quartier. Il indiquera les paramètres contraignants en matière de droit
-et d'aménagement du territoire.
-2
-
-3
-
-Avant la publication du concours, il sera soumis à l'approbation du conseil
-communal ou de l'autorité désignée par la commune. En l'approuvant, l'autorité
-communale déclare renoncer provisoirement à l'édiction du plan de quartier,
-sous réserve du 4e alinéa.
-Dans la publication de la demande de permis de construire, il y a lieu d'indiquer l'intention de renoncer à l'édiction d'un plan de quartier.
-4
-
-5
-
-Dans le cadre de la procédure d'octroi du permis de construire, l'autorité communale au sens de l'alinéa 3 statue, en connaissance des oppositions, sur la
-renonciation définitive à l'édiction du plan de quartier. *
-Elle ne peut exiger un plan de quartier, en dérogation à la renonciation provisoire au sens du 1er alinéa, que si le résultat du concours est contraire aux
-conditions-cadres légales, à des dispositions de droit supérieur ou aux intérêts
-prépondérants de voisins, ou si le projet de construction n'est pas conforme au
-résultat du concours.
-6
-
 721.1
 
 58
 
+La réunion de plusieurs plans d’affectation en vigueur et leurs modifications
+dans un nouveau plan d’affectation peut être entreprise selon la procédure applicable pour la modification mineure de plans d’affectation. *
+6
+
+7
+
+S'il est douteux qu'une modification projetée puisse être considérée comme
+mineure, la procédure d'opposition au sens de l'article 60 de la loi sur les
+constructions doit être menée, avec mention de la volonté de procéder à la modification selon la procédure applicable pour la modification mineure de plans
+d'affectation.
+La décision relative à la modification mineure de plans et prescriptions doit
+être rendue publique. *
+8
+
+Art. 122a * Renonciation à un plan de quartier *
+1
+Le Conseil-exécutif fixe par voie d’arrêté des règles de procédure garantissant la haute qualité du résultat des concours de projets. *
+2
+
+Le programme du concours mentionnera l'intention de renoncer à l'édiction du
+plan de quartier. Il indiquera les paramètres contraignants en matière de droit
+et d'aménagement du territoire.
+Avant la publication du concours, il sera soumis à l'approbation du conseil
+communal ou de l'autorité désignée par la commune. En l'approuvant, l'autorité
+communale déclare renoncer provisoirement à l'édiction du plan de quartier,
+sous réserve du 4e alinéa.
+3
+
+4
+
+Dans la publication de la demande de permis de construire, il y a lieu d'indiquer l'intention de renoncer à l'édiction d'un plan de quartier.
+Dans le cadre de la procédure d'octroi du permis de construire, l'autorité communale au sens de l'alinéa 3 statue, en connaissance des oppositions, sur la
+renonciation définitive à l'édiction du plan de quartier. *
+5
+
+6
+
+Elle ne peut exiger un plan de quartier, en dérogation à la renonciation provisoire au sens du 1er alinéa, que si le résultat du concours est contraire aux
+conditions-cadres légales, à des dispositions de droit supérieur ou aux intérêts
+prépondérants de voisins, ou si le projet de construction n'est pas conforme au
+résultat du concours.
 La décision relative à la renonciation définitive est notifiée en même temps
 que celle qui concerne le permis de construire et peut être attaquée conjointement avec cette dernière par voie de recours.
 7
+
+59
+
+721.1
 
 Art. 122b * Plan de quartier ayant valeur de permis de construire
 1
@@ -3029,15 +3069,15 @@ mise à l'enquête publique, les modifications mineures du plan de quartier
 ou des prescriptions en la matière qui sont dues à des changements du
 projet des propriétaires fonciers. Auparavant, il convient toutefois d'impartir un délai d'opposition aux anciens opposants et aux tiers touchés par
 ces modifications. Au surplus, l'article 122, 3e alinéa est applicable.
+
 1)
 
 RSB 725.1
 
-59
-
 721.1
-
 g
+
+60
 
 L'autorité d'octroi du permis de construire applique la procédure prévue à
 l'article 43 du décret concernant la procédure d'octroi du permis de
@@ -3084,9 +3124,9 @@ sens de l'article 24 de la loi fédérale sur l'aménagement du territoire;
 le chapitre I intitulé «Délégations générales de compétences» de la décision de la Direction des travaux publics du 11 février 1975 portant délégation de compétences en procédure d'octroi du permis de construire.
 1. 1. 1986
 
-721.1
+61
 
-60
+721.1
 
 Art. 124
 
@@ -3110,7 +3150,7 @@ avant le 1er janvier 1995 peuvent être reconnus par le service spécialisé à 
 d'inventaires au sens de l'article 10, 2 e alinéa de la loi sur les constructions
 après examen préalable par ce même service cantonal spécialisé et après leur
 publication, qui mentionnera également la qualité pour faire opposition au sens
-de l'article 13a, 2e alinéa de la présente ordonnance. Les 3e, 4e et 5e alinéas de
+de l'article 13a, 2e alinéa de la présente ordonnance. Les 3 e, 4e et 5e alinéas de
 l'article 13a de la présente ordonnance sont applicables à la procédure d'approbation et à la procédure de recours.
 Art. T1-2 * Programmes d'équipement des zones à bâtir existantes
 1
@@ -3128,9 +3168,9 @@ RSB 871.11, nouveau titre du 25.3.2002: L sur la protection contre le feu et sur
 Abrogé; actuellement O du 11. 5. 1994 sur la protection contre le feu et les services de défense;
 RSB 871.111, nouveau titre du 18.9.2002: O sur la protection contre le feu et sur les sapeurspompiers (OPFSP); ROB 02–64
 
-61
-
 721.1
+
+62
 
 T2 Dispositions transitoires de la modification du 22.12.1999 *
 Art. T2-1 *
@@ -3164,9 +3204,9 @@ désignent des monuments historiques, des objets archéologiques et des objets
 relevant de la protection particulière des paysages (art. 64a LC) s'appliquent en
 principe aussi au-delà de 2004. Ils peuvent être complétés par de nouveaux inventaires qui seront intégrés aux plans et prescriptions lors de la prochaine révision de ces derniers.
 
-721.1
+63
 
-62
+721.1
 
 Art. T4-3 * Clôture des inventaires
 1
@@ -3205,11 +3245,10 @@ que du rapport sur l'information et la participation de la population, doivent
 de l’organisation du territoire en vue de leur examen préalable, le nombre
 d'exemplaires étant fixé au cas par cas, d'entente avec ledit office;
 
-63
-
 721.1
-
 b
+
+64
 
 les plans directeurs et les rapports techniques doivent être adressés sous
 forme imprimée à l'Office des affaires communales et de l'organisation du
@@ -3245,9 +3284,9 @@ Au nom du Conseil-exécutif,
 le président: Krähenbühl
 le chancelier: Josi
 
-721.1
+65
 
-64
+721.1
 
 Tableau des modifications par date de décision
 Décision
@@ -3424,7 +3463,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
+titre modifié
 
 1985 d 106 | f 112
 1987 d 81 | f 83
@@ -3468,7 +3507,7 @@ modifié
 94-127
 94-127
 
-65
+721.1
 Décision
 26.10.1994
 26.10.1994
@@ -3515,7 +3554,7 @@ Décision
 29.10.1997
 29.10.1997
 
-721.1
+66
 Entrée en vigueur
 01.01.1995
 01.01.1995
@@ -3613,7 +3652,7 @@ Art. 102
 Art. 103
 Art. 108a
 
-titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -3703,7 +3742,7 @@ introduit
 97-100
 97-96
 
-721.1
+67
 Décision
 29.10.1997
 29.10.1997
@@ -3750,7 +3789,7 @@ Décision
 25.10.2000
 25.10.2000
 
-66
+721.1
 Entrée en vigueur
 01.01.1998
 01.01.1998
@@ -3854,12 +3893,12 @@ introduit
 modifié
 modifié
 modifié
-titre modifié
-modifié
 modifié
 titre modifié
+titre modifié
 modifié
 titre modifié
+modifié
 titre modifié
 modifié
 titre modifié
@@ -3938,7 +3977,7 @@ titre modifié
 00-113
 00-113
 
-67
+721.1
 Décision
 25.10.2000
 25.10.2000
@@ -3985,7 +4024,7 @@ Décision
 25.05.2005
 25.05.2005
 
-721.1
+68
 Entrée en vigueur
 01.01.2001
 01.01.2001
@@ -4173,7 +4212,7 @@ modifié
 05-59
 05-59
 
-721.1
+69
 Décision
 26.10.2005
 24.10.2007
@@ -4220,7 +4259,7 @@ Décision
 24.06.2009
 24.06.2009
 
-68
+721.1
 Entrée en vigueur
 01.01.2006
 01.01.2008
@@ -4408,7 +4447,7 @@ modifié
 09-71
 09-71
 
-69
+721.1
 Décision
 24.06.2009
 24.06.2009
@@ -4455,7 +4494,7 @@ Décision
 25.05.2011
 25.05.2011
 
-721.1
+70
 Entrée en vigueur
 01.09.2009
 01.09.2009
@@ -4643,7 +4682,7 @@ modifié
 11-55
 11-55
 
-721.1
+71
 Décision
 25.05.2011
 25.05.2011
@@ -4690,7 +4729,7 @@ Décision
 09.12.2015
 09.12.2015
 
-70
+721.1
 Entrée en vigueur
 01.08.2011
 01.08.2011
@@ -4878,7 +4917,7 @@ modifié
 16-002
 16-002
 
-71
+721.1
 Décision
 09.12.2015
 09.12.2015
@@ -4925,7 +4964,7 @@ Décision
 08.02.2017
 08.02.2017
 
-721.1
+72
 Entrée en vigueur
 01.02.2016
 01.02.2016
@@ -5113,7 +5152,7 @@ modifié
 17-006
 17-006
 
-721.1
+73
 Décision
 08.02.2017
 08.02.2017
@@ -5160,7 +5199,7 @@ Décision
 08.02.2017
 08.02.2017
 
-72
+721.1
 Entrée en vigueur
 01.04.2017
 01.04.2017
@@ -5348,7 +5387,7 @@ modifié
 17-006
 17-006
 
-73
+721.1
 Décision
 08.02.2017
 08.02.2017
@@ -5395,7 +5434,7 @@ Décision
 22.09.2021
 22.09.2021
 
-721.1
+74
 Entrée en vigueur
 01.04.2017
 01.04.2017
@@ -5583,7 +5622,7 @@ introduit
 21-080
 21-080
 
-721.1
+75
 Décision
 22.09.2021
 22.09.2021
@@ -5601,8 +5640,9 @@ Décision
 22.09.2021
 22.09.2021
 14.09.2022
+16.11.2022
 
-74
+721.1
 Entrée en vigueur
 01.03.2022
 01.03.2022
@@ -5620,6 +5660,7 @@ Entrée en vigueur
 01.03.2022
 01.03.2022
 01.11.2022
+01.01.2023
 
 Elément
 
@@ -5643,6 +5684,7 @@ Titre T8
 Art. T8-1
 Art. T8-2
 Art. 69 al. 3
+Art. 56a
 
 modifié
 modifié
@@ -5660,6 +5702,7 @@ introduit
 introduit
 introduit
 abrogé
+introduit
 
 21-080
 21-080
@@ -5677,10 +5720,11 @@ abrogé
 21-080
 21-080
 22-081
-
-75
+22-097
 
 721.1
+
+76
 
 Tableau des modifications par disposition
 Elément
@@ -5902,9 +5946,9 @@ modifié
 94-127
 00-113
 
-721.1
+77
 
-76
+721.1
 
 Elément
 
@@ -6140,9 +6184,9 @@ introduit
 1993 d 682 | f 725
 17-006
 
-77
-
 721.1
+
+78
 
 Elément
 
@@ -6378,9 +6422,9 @@ modifié
 00-82
 09-71
 
-721.1
+79
 
-78
+721.1
 
 Elément
 
@@ -6616,9 +6660,9 @@ modifié
 00-12
 00-12
 
-79
-
 721.1
+
+80
 
 Elément
 
@@ -6650,6 +6694,7 @@ Art. 54b
 Art. 54c
 Art. 55
 Art. 56
+Art. 56a
 Art. 57 al. 2
 Art. 57 al. 3
 Art. 57 al. 3
@@ -6667,7 +6712,6 @@ Art. 69 al. 3
 Art. 69 al. 4
 Art. 69a
 Art. 70 al. 1
-Art. 70 al. 3
 
 22.12.1999
 22.12.1999
@@ -6695,6 +6739,7 @@ Art. 70 al. 3
 07.05.2014
 22.12.1999
 22.12.1999
+16.11.2022
 22.01.2020
 26.10.1994
 25.05.2005
@@ -6712,7 +6757,6 @@ Art. 70 al. 3
 09.04.2008
 09.04.2008
 22.01.2020
-26.02.2003
 
 Entrée en vigueur
 01.03.2000
@@ -6741,6 +6785,7 @@ Entrée en vigueur
 01.08.2014
 01.03.2000
 01.03.2000
+01.01.2023
 01.03.2020
 01.01.1995
 01.08.2005
@@ -6758,7 +6803,6 @@ Entrée en vigueur
 01.07.2008
 01.07.2008
 01.03.2020
-01.05.2003
 
 Modification
 
@@ -6774,7 +6818,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
 modifié
 modifié
@@ -6782,6 +6825,7 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 introduit
 modifié
@@ -6790,6 +6834,7 @@ introduit
 introduit
 titre modifié
 titre modifié
+introduit
 modifié
 modifié
 modifié
@@ -6806,7 +6851,6 @@ modifié
 abrogé
 introduit
 introduit
-modifié
 modifié
 
 00-12
@@ -6835,6 +6879,7 @@ modifié
 14-48
 00-12
 00-12
+22-097
 20-012
 94-127
 05-59
@@ -6852,16 +6897,16 @@ modifié
 08-42
 08-42
 20-012
-03-31
+
+81
 
 721.1
-
-80
 
 Elément
 
 Décision
 
+Art. 70 al. 3
 Art. 70 al. 3
 Art. 72 al. 2, a
 Art. 73 al. 2, a
@@ -6905,8 +6950,8 @@ Art. 91f
 Art. 91f al. 1
 Art. 91f al. 2
 Art. 91f al. 3
-Art. 91f al. 4
 
+26.02.2003
 22.01.2020
 25.05.2011
 24.06.2009
@@ -6950,9 +6995,9 @@ Art. 91f al. 4
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
 
 Entrée en vigueur
+01.05.2003
 01.03.2020
 01.08.2011
 01.09.2009
@@ -6996,7 +7041,6 @@ Entrée en vigueur
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
 
 Modification
 
@@ -7007,6 +7051,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
 abrogé
@@ -7045,8 +7090,8 @@ titre modifié
 modifié
 modifié
 modifié
-abrogé
 
+03-31
 20-012
 11-55
 09-71
@@ -7090,16 +7135,16 @@ abrogé
 16-002
 16-002
 16-002
-16-002
-
-81
 
 721.1
+
+82
 
 Elément
 
 Décision
 
+Art. 91f al. 4
 Art. 92
 Art. 92 al. 2, b
 Art. 93
@@ -7143,8 +7188,8 @@ Art. 104 al. 1
 Art. 105 al. 1
 Art. 105 al. 1, b
 Art. 105 al. 1, b
-Art. 105 al. 1, c
 
+09.12.2015
 25.05.2011
 24.06.2009
 24.06.2009
@@ -7188,9 +7233,9 @@ Art. 105 al. 1, c
 24.06.2009
 26.10.1994
 25.05.2005
-24.06.2009
 
 Entrée en vigueur
+01.02.2016
 01.08.2011
 01.09.2009
 01.09.2009
@@ -7234,12 +7279,12 @@ Entrée en vigueur
 01.09.2009
 01.01.1995
 01.08.2005
-01.09.2009
 
 Modification
 
 Référence ROB
 
+abrogé
 modifié
 modifié
 modifié
@@ -7283,8 +7328,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
+16-002
 11-55
 09-71
 09-71
@@ -7328,16 +7373,16 @@ modifié
 09-71
 94-127
 05-59
-09-71
+
+83
 
 721.1
-
-82
 
 Elément
 
 Décision
 
+Art. 105 al. 1, c
 Art. 105 al. 4
 Art. 105 al. 5
 Art. 106
@@ -7381,8 +7426,8 @@ Art. 113 al. 1
 Art. 113 al. 1
 Art. 113 al. 2
 Art. 113 al. 2
-Art. 113 al. 2
 
+24.06.2009
 26.10.1994
 26.10.1994
 26.10.1994
@@ -7426,9 +7471,9 @@ Art. 113 al. 2
 22.09.2021
 10.11.1993
 25.05.2005
-24.10.2007
 
 Entrée en vigueur
+01.09.2009
 01.01.1995
 01.01.1995
 01.01.1995
@@ -7472,7 +7517,6 @@ Entrée en vigueur
 01.03.2022
 01.01.1994
 01.08.2005
-01.01.2008
 
 Modification
 
@@ -7480,35 +7524,35 @@ Référence ROB
 
 modifié
 modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
 introduit
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
 modifié
 modifié
 modifié
@@ -7523,6 +7567,7 @@ modifié
 modifié
 modifié
 
+09-71
 94-127
 94-127
 94-127
@@ -7566,16 +7611,16 @@ modifié
 21-080
 1993 d 682 | f 725
 05-59
-07-119
-
-83
 
 721.1
+
+84
 
 Elément
 
 Décision
 
+Art. 113 al. 2
 Art. 113 al. 2
 Art. 114
 Art. 114
@@ -7619,8 +7664,8 @@ Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 5
 Art. 120 al. 5
-Art. 120a
 
+24.10.2007
 22.09.2021
 10.11.1993
 25.05.2005
@@ -7664,9 +7709,9 @@ Art. 120a
 08.02.2017
 08.02.2017
 22.01.2020
-24.06.2009
 
 Entrée en vigueur
+01.01.2008
 01.03.2022
 01.01.1994
 01.08.2005
@@ -7710,7 +7755,6 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.03.2020
-01.09.2009
 
 Modification
 
@@ -7718,6 +7762,7 @@ Référence ROB
 
 modifié
 modifié
+modifié
 abrogé
 titre modifié
 modifié
@@ -7759,8 +7804,8 @@ modifié
 abrogé
 introduit
 abrogé
-introduit
 
+07-119
 21-080
 1993 d 682 | f 725
 05-59
@@ -7804,16 +7849,16 @@ introduit
 17-006
 17-006
 20-012
-09-71
+
+85
 
 721.1
-
-84
 
 Elément
 
 Décision
 
+Art. 120a
 Art. 120a
 Art. 120a al. 1
 Art. 120a al. 2
@@ -7857,8 +7902,8 @@ Art. 122c al. 2
 Titre T1
 Art. T1-1
 Art. T1-2
-Titre T2
 
+24.06.2009
 22.01.2020
 11.11.2015
 11.11.2015
@@ -7902,9 +7947,9 @@ Titre T2
 26.10.1994
 26.10.1994
 26.10.1994
-22.12.1999
 
 Entrée en vigueur
+01.09.2009
 01.03.2020
 01.01.2016
 01.01.2016
@@ -7948,12 +7993,12 @@ Entrée en vigueur
 01.01.1995
 01.01.1995
 01.01.1995
-01.03.2000
 
 Modification
 
 Référence ROB
 
+introduit
 abrogé
 abrogé
 abrogé
@@ -7994,11 +8039,11 @@ modifié
 introduit
 titre modifié
 modifié
-introduit
 introduit
 introduit
 introduit
 
+09-71
 20-012
 15-95
 15-95
@@ -8042,16 +8087,16 @@ introduit
 94-127
 94-127
 94-127
-00-12
-
-85
 
 721.1
+
+86
 
 Elément
 
 Décision
 
+Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
@@ -8070,6 +8115,7 @@ Art. T8-1
 Art. T8-2
 
 22.12.1999
+22.12.1999
 20.09.2000
 20.09.2000
 25.10.2000
@@ -8087,6 +8133,7 @@ Art. T8-2
 22.09.2021
 
 Entrée en vigueur
+01.03.2000
 01.03.2000
 01.12.2000
 01.12.2000
@@ -8124,7 +8171,9 @@ introduit
 introduit
 introduit
 introduit
+introduit
 
+00-12
 00-12
 00-82
 00-82
