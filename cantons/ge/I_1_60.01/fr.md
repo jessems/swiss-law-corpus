@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222514/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Règlement d’application de la loi
 sur le tourisme
@@ -238,11 +238,10 @@ etc.)
 750 fr.
 20° Chocolateries et confiseries
 750 fr.
-21° Coutelleries, ménage, arts de la table, broderies
-750 fr.
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
+21°
 22°
 23°
 24°
@@ -252,6 +251,8 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 28°
 29°
 
+Coutelleries, ménage, arts de la table, broderies
+750 fr.
 Pharmacies-parfumeries
 750 fr.
 Supermarchés et hypermarchés
@@ -267,8 +268,8 @@ Appareils audiovisuels et photographie
 Horlogerie, bijouterie et orfèvrerie, de luxe
 3 000 fr.
 Habillement, chaussures et maroquinerie, de luxe
-(grandes marques)
 3 000 fr.
+(grandes marques)
 3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique : (11)
 30° Eventaires et forains
 100 fr.
@@ -279,19 +280,19 @@ Habillement, chaussures et maroquinerie, de luxe
 33° Taxis (indépendants)
 200 fr.
 34° Location de véhicules (avec ou sans
-200 fr.
 chauffeur)
-35° Louages de bateaux, d'embarcations de loisir
-et de cycles
 200 fr.
+35° Louages de bateaux, d'embarcations de loisir
+200 fr.
+et de cycles
 36° Musées privés
 200 fr.
 37° Galeries de tableaux, antiquaires et objets
 d'art
 400 fr.
 38° Organisation de spectacles, manifestations et
-concerts
 400 fr.(30)
+concerts
 39° Stations-service (sans magasins)
 400 fr.
 40° Campings et auberges de jeunesse
@@ -299,8 +300,8 @@ concerts
 41° Taxis (garages, sociétés)
 500 fr.
 42° Agences de voyage (tourisme réceptif
-uniquement)
 600 fr.
+uniquement)
 43° Cinémas (complexes multi-salles)
 750 fr.
 44° Stations-service (avec magasins)
@@ -312,8 +313,8 @@ uniquement)
 47° Enseignement supérieur et écoles privées
 pratiquant l’internat, les cours de vacances
 ou l’enseignement dans le domaine du
-tourisme
 1 000 fr.
+tourisme
 48° Cabarets et dancings
 1 500 fr.
 49° Tour-opérateurs et organisation d'excursions
@@ -323,13 +324,13 @@ tourisme
 51° Cliniques privées
 2 000 fr.
 52° Sociétés de location de véhicules et
-autocaristes
 2 000 fr.
+autocaristes
 53° Exploitation de parkings
 2 000 fr.
 54° Exploitation d'un centre d'expositions et/ou
-de congrès
 2 000 fr.(30)
+de congrès
 55° Transport aérien et compagnies aériennes
 2 000 fr.(30)
 56° Banques
@@ -367,17 +368,17 @@ Taille de l’entreprise ou de la succursale
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel
 de l'entreprise ou de la succursale concernée :
 a) de 1 à 5 personnes :
-0,25(30)
+0,5(31)
 b) de 6 à 10 personnes :
-0,5(30)
+1(31)
 c) de 11 à 20 personnes :
-1(30)
+2(31)
 d) de 21 à 30 personnes :
-1,5(30)
+3(31)
 e) de 31 à 50 personnes :
-2(30)
+4(31)
 f) de 51 à 100 personnes :
-2,5(30)
+5(31)
 g) plus de 100 personnes :
 6
 Art. 27A(11) Etablissements d'hébergement
@@ -387,18 +388,18 @@ Société des cafetiers, restaurateurs et hôteliers de Genève, ainsi que l'ass
 Etablissement non classé
 3 L’autorité de perception détermine la catégorie de l’établissement d’hébergement qui n’est pas classé ou qui
 conteste sa classification.(24)
-4 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation est
+4 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation, est
 fixée comme suit :
 a) 1 étoile :
-10 fr.
-b) 2 étoiles :
 20 fr.
-c) 3 étoiles :
-30 fr.
-d) 4 étoiles :
+b) 2 étoiles :
 40 fr.
+c) 3 étoiles :
+60 fr.
+d) 4 étoiles :
+80 fr.
 e) 5 étoiles :
-65 fr.(30)
+130 fr.(31)
 Art. 27B(11) Activités conjointes
 Lorsque plusieurs activités économiques sont pratiquées conjointement, le montant de la taxe la plus élevée
 est retenu.
@@ -406,7 +407,7 @@ Art. 28
 Effectif du personnel
 1 L’effectif du personnel comprend les chefs d’entreprises et les membres de leur famille qui y exercent une
 activité, l’ensemble du personnel salarié à plein temps, à temps partiel et temporaire, à l’exclusion des apprentis
-sous contrat et du personnel affecté exclusivement à des tâches de production industrielle ou artisanale. (4)
+sous contrat et du personnel affecté exclusivement à des tâches de production industrielle ou artisanale.(4)
 2 Les temps de travail du personnel à temps partiel et temporaire sont cumulés afin d’être exprimés en postes
 de travail à temps complet.
 Art. 29
@@ -427,7 +428,7 @@ rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 des motifs et production des pièces justificatives utiles, que lui ou son entreprise n’entretiennent aucune relation
 commerciale, directe ou indirecte, avec des personnes résidant hors du canton de Genève. (19)
-4 L’autorité de perception rend une décision après avoir recueilli le préavis du département. (19)
+4 L’autorité de perception rend une décision après avoir recueilli le préavis du département.(19)
 Irrecevabilité
 5 Les réclamations non motivées ou non accompagnées de pièces justificatives sont déclarées irrecevables. (11)
 Frais administratifs
@@ -629,6 +630,8 @@ a. : 9
 30. n.t. : 26/3 38°, 26/3 54°, 26/3 55°, 26/3
 61°, 26/3 62°, 27/a, 27/b, 27/c, 27/d,
 27/e, 27/f, 27A/4
+31. n.t. : 27/a, 27/b, 27/c, 27/d, 27/e, 27/f,
+27A/4
 
 31.08.2010
 
@@ -681,5 +684,9 @@ a. : 9
 
 31.08.2021
 01.01.2022
+
+02.11.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 8
