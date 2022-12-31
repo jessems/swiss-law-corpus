@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "413.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209026/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15771"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Zivilschutz
-vom 1. Oktober 1996 (Stand 1. Oktober 2021)
+vom 1. Oktober 1996 (Stand 1. Januar 2023)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
-in Ausführung der Bundesgesetzgebung über den Zivilschutz 1 sowie des Einführungsgesetzes zur Bundesgesetzgebung über den Zivilschutz vom 20. Juni 19962
+in Ausführung der Bundesgesetzgebung über den Zivilschutz1 sowie des Einführungsgesetzes zur Bundesgesetzgebung über den Zivilschutz vom 20. Juni 19962
 als Verordnung:3
 
 I. Organisation und Zuständigkeit
@@ -225,12 +225,13 @@ Art. 9*
 
 (1.4.)
 
-Vertrauensarzt
+Vertrauensärztin oder Vertrauensarzt*
 
-Der Kanton und die regionalen Zivilschutzorganisationen wählen für die Schutzdienstpflichtigen ihres Zuständigkeitsbereichs einen oder mehrere Vertrauensärzte.*
+Der Kanton und die regionalen Zivilschutzorganisationen wählen für die Schutzdienstpflichtigen ihres Zuständigkeitsbereichs eine oder mehrere Personen als
+Vertrauensärztinnen oder Vertrauensärzte.*
 1
 
-Der Vertrauensarzt:
+Die Vertrauensärztin oder der Vertrauensarzt:*
 a) beurteilt die Dienstfähigkeit von Schutzdienstpflichtigen;
 b) sorgt für die ärztliche Betreuung während Dienstleistungen.
 2
@@ -239,13 +240,14 @@ Art. 10*
 
 Vertrauensärztliche Kommission
 
-Das Sicherheits- und Justizdepartement wählt im Einvernehmen mit dem Gesundheitsdepartement eine vertrauensärztliche Kommission von drei Ärzten.
+Das Sicherheits- und Justizdepartement wählt im Einvernehmen mit dem Gesundheitsdepartement eine vertrauensärztliche Kommission von drei Ärztinnen
+oder Ärzten.*
 1
 
 4
 
 413.11
-Die vertrauensärztliche Kommission entscheidet über Einsprachen gegen Entscheide des Vertrauensarztes.
+Die vertrauensärztliche Kommission entscheidet über Einsprachen gegen Entscheide der Vertrauensärztin oder des Vertrauensarztes.*
 2
 
 Art. 11*
@@ -260,7 +262,7 @@ Art. 12*
 
 Kostentragung
 
-Die politische Gemeinde trägt die Kosten der Beurteilung durch den Vertrauensarzt und der von diesem veranlassten fachärztlichen Untersuchung nach den Weisungen des Amtes für Militär und Zivilschutz.
+Die politische Gemeinde trägt die Kosten der Beurteilung durch die Vertrauensärztin oder den Vertrauensarzt und der von dieser Person veranlassten fachärztlichen Untersuchung nach den Weisungen des Amtes für Militär und Zivilschutz.*
 1
 
 5. Regionale Zivilschutzorganisationen*
@@ -328,11 +330,12 @@ Art. 15bis*
 
 Einsätze auf kantonaler, regionaler und kommunaler Ebene*
 
-Das Amt für Militär und Zivilschutz, bei Kostenfolgen für den Kanton die Regie rung, bewilligt Einsätze zu Gunsten der Gemeinschaft auf kantonaler, regionaler
+Das Amt für Militär und Zivilschutz, bei Kostenfolgen für den Kanton die Regierung, bewilligt Einsätze zu Gunsten der Gemeinschaft auf kantonaler, regionaler
 und kommunaler Ebene, wenn sie:*
 a) mit Zweck und Aufgaben des Zivilschutzes übereinstimmen;
-b) die Privatwirtschaft die Leistung nicht anbietet oder der Veranstalter nachweist, dass kein Angebot zum Abschluss eines auf die Leistung ausgerichteten
-Vertrages eingegangen ist.
+b)* die Privatwirtschaft die Leistung nicht anbietet oder die Veranstalterin oder
+der Veranstalter nachweist, dass kein Angebot zum Abschluss eines auf die
+Leistung ausgerichteten Vertrages eingegangen ist.
 1
 
 Wer um einen Einsatz zu Gunsten der Gemeinschaft nachsucht, reicht das Gesuch spätestens ein Jahr vor Beginn der Veranstaltung dem Amt für Militär und
@@ -355,8 +358,7 @@ Art. 16*
 
 Zivilschutzstelle
 
-Die zuständige Abteilung des Amtes für Militär und Zivilschutz kann den Zivil schutzstellenleiter zu Rapporten und Weiterbildungskursen aufbieten. Der Staat
-trägt die Kosten der Durchführung.
+Die zuständige Abteilung des Amtes für Militär und Zivilschutz kann die Zivilschutzstellenleiterin oder den Zivilschutzstellenleiter zu Rapporten und Weiterbildungskursen aufbieten. Der Staat trägt die Kosten der Durchführung.*
 1
 
 5
@@ -646,8 +648,9 @@ Gemeindestelle für baulichen Zivilschutz
 Die politische Gemeinde bezeichnet eine Gemeindestelle für den baulichen Zivilschutz.
 1
 
-Die zuständige Abteilung des Amtes für Militär und Zivilschutz kann den Leiter
-der Gemeindestelle für den baulichen Zivilschutz zu Rapporten und Weiterbildungskursen aufbieten. Der Staat trägt die Kosten der Durchführung.
+Die zuständige Abteilung des Amtes für Militär und Zivilschutz kann die Leiterin
+oder den Leiter der Gemeindestelle für den baulichen Zivilschutz zu Rapporten
+und Weiterbildungskursen aufbieten. Der Staat trägt die Kosten der Durchführung.*
 2
 
 Die Gemeindestelle für den baulichen Zivilschutz stellt der zuständigen Abteilung des Amtes für Militär und Zivilschutz die für die Kontrollführung notwendigen Daten zur Verfügung.
@@ -794,10 +797,9 @@ Art. 8, Abs. 2
 Art. 8, Abs. 2, d)
 Art. 8, Abs. 3
 Art. 9
+Art. 9
 Art. 9, Abs. 1
-Art. 10
-Art. 11
-Art. 12
+Art. 9, Abs. 1
 
 14
 
@@ -837,8 +839,7 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
+Artikeltitel geändert
 geändert
 geändert
 
@@ -935,41 +936,48 @@ keine Angabe
 2019-011
 2019-011
 42–17
+2022-061
+
+20.11.2018
+20.11.2018
+20.11.2018
+26.06.2001
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+14.11.2006
+06.12.2022
+
+01.01.2019
+01.01.2019
+01.01.2019
+keine Angabe
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+keine Angabe
+01.01.2023
+
 2019-011
-42–101
-42–17
-36–69
+2022-061
 
 20.11.2018
-20.11.2018
-20.11.2018
-26.06.2001
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-14.11.2006
-20.11.2018
-30.10.2007
-14.11.2006
-26.06.2001
+06.12.2022
 
 01.01.2019
-01.01.2019
-01.01.2019
-keine Angabe
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-keine Angabe
-01.01.2019
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2023
 
 413.11
 Bestimmung
+Art. 9, Abs. 2
+Art. 10
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 11
+Art. 12
+Art. 12, Abs. 1
 Gliederungstitel 1.5.
 Gliederungstitel 1.5.
 Art. 13
@@ -981,11 +989,13 @@ Gliederungstitel 1.6bis.
 Art. 15bis
 Art. 15bis
 Art. 15bis, Abs. 1
+Art. 15bis, Abs. 1, b)
 Art. 15bis, Abs. 2
 Art. 15ter
 Art. 15ter
 Art. 15ter, Abs. 1
 Art. 16
+Art. 16, Abs. 1
 Art. 16bis
 Art. 17
 Art. 17, Abs. 1
@@ -1003,19 +1013,18 @@ Art. 24, Abs. 1, b)
 Art. 24, Abs. 1, c)
 Art. 24, Abs. 1, d)
 Art. 24, Abs. 1bis
-Art. 25
-Art. 25, Abs. 1, c)
-Art. 26
-Art. 26, Abs. 1
-Art. 27
-Art. 28
-Art. 29
-Art. 30
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1026,36 +1035,37 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
 geändert
 Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
-geändert
-geändert
+aufgehoben
+eingefügt
 
 nGS-Fundstelle
+2022-061
+42–101
+2022-061
+2022-061
+42–17
+36–69
+2022-061
 42–17
 2019-011
 42–17
@@ -1068,6 +1078,13 @@ nGS-Fundstelle
 2019-011
 
 Erlassdatum
+06.12.2022
+30.10.2007
+06.12.2022
+06.12.2022
+14.11.2006
+26.06.2001
+06.12.2022
 14.11.2006
 20.11.2018
 14.11.2006
@@ -1080,6 +1097,13 @@ Erlassdatum
 20.11.2018
 
 Vollzugsbeginn
+01.01.2023
+keine Angabe
+01.01.2023
+01.01.2023
+keine Angabe
+keine Angabe
+01.01.2023
 keine Angabe
 01.01.2019
 keine Angabe
@@ -1092,22 +1116,26 @@ keine Angabe
 01.01.2019
 
 2019-011
+2022-061
 2019-011
 42–101
 2019-011
 
 20.11.2018
+06.12.2022
 20.11.2018
 30.10.2007
 20.11.2018
 
 01.01.2019
+01.01.2023
 01.01.2019
 keine Angabe
 01.01.2019
 
 2019-011
 36–69
+2022-061
 42–17
 42-17
 2019-011
@@ -1125,14 +1153,10 @@ keine Angabe
 2019-011
 2019-011
 2019-011
-47–56
-2019-011
-42–17
-2021-066
-42–17
 
 20.11.2018
 26.06.2001
+06.12.2022
 14.11.2006
 14.11.2006
 20.11.2018
@@ -1150,14 +1174,10 @@ keine Angabe
 20.11.2018
 20.11.2018
 20.11.2018
-06.03.2012
-20.11.2018
-14.11.2006
-29.06.2021
-14.11.2006
 
 01.01.2019
 keine Angabe
+01.01.2023
 keine Angabe
 keine Angabe
 01.01.2019
@@ -1175,28 +1195,19 @@ keine Angabe
 01.01.2019
 01.01.2019
 01.01.2019
-keine Angabe
-01.01.2019
-keine Angabe
-01.10.2021
-keine Angabe
-
-42–17
-42–17
-42–17
-
-14.11.2006
-14.11.2006
-14.11.2006
-
-keine Angabe
-keine Angabe
-keine Angabe
 
 15
 
 413.11
 Bestimmung
+Art. 25
+Art. 25, Abs. 1, c)
+Art. 26
+Art. 26, Abs. 1
+Art. 27
+Art. 28
+Art. 29
+Art. 30
 Art. 30, Abs. 2
 Art. 31
 Art. 32
@@ -1216,6 +1227,7 @@ Art. 39, Abs. 1, c)
 Art. 39, Abs. 1, d)
 Art. 39, Abs. 1, f)
 Art. 40
+Art. 40, Abs. 2
 Art. 40bis
 Art. 40bis, Abs. 1
 Art. 40bis, Abs. 1, b)
@@ -1231,54 +1243,78 @@ Gliederungstitel 3bis.
 Art. 41bis
 Art. 41bis, Abs. 1, a)
 Art. 41ter
-Art. 41ter
-Art. 41ter, Abs. 1
-Anhang 2
-Anhang 3
 
 16
 
 Änderungstyp
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 Artikeltitel geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
+47–56
+2019-011
+42–17
+2021-066
+42–17
+
+Erlassdatum
+06.03.2012
+20.11.2018
+14.11.2006
+29.06.2021
+14.11.2006
+
+Vollzugsbeginn
+keine Angabe
+01.01.2019
+keine Angabe
+01.10.2021
+keine Angabe
+
+42–17
+42–17
+42–17
 2019-011
 42–17
 42–17
@@ -1298,6 +1334,7 @@ nGS-Fundstelle
 2019-011
 2019-011
 36–69
+2022-061
 47–56
 2019-011
 2019-011
@@ -1313,9 +1350,10 @@ nGS-Fundstelle
 47–56
 2019-011
 47–56
-2019-011
 
-Erlassdatum
+14.11.2006
+14.11.2006
+14.11.2006
 20.11.2018
 14.11.2006
 14.11.2006
@@ -1335,6 +1373,7 @@ Erlassdatum
 20.11.2018
 20.11.2018
 26.06.2001
+06.12.2022
 06.03.2012
 20.11.2018
 20.11.2018
@@ -1350,9 +1389,10 @@ Erlassdatum
 06.03.2012
 20.11.2018
 06.03.2012
-20.11.2018
 
-Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2019
 keine Angabe
 keine Angabe
@@ -1372,6 +1412,7 @@ keine Angabe
 01.01.2020
 01.01.2019
 keine Angabe
+01.01.2023
 keine Angabe
 01.01.2019
 01.01.2019
@@ -1387,21 +1428,49 @@ keine Angabe
 keine Angabe
 01.01.2019
 keine Angabe
-01.01.2019
-
-2019-011
-2019-011
-2019-011
-
-20.11.2018
-20.11.2018
-20.11.2018
-
-01.01.2019
-01.01.2019
-01.01.2019
 
 413.11
+Bestimmung
+Art. 41ter
+Art. 41ter, Abs. 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 3
+
+Änderungstyp
+Artikeltitel geändert
+geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
+
+nGS-Fundstelle
+2019-011
+
+Erlassdatum Vollzugsbeginn
+20.11.2018
+01.01.2019
+
+2019-011
+2022-061
+2019-011
+2022-061
+2019-011
+
+20.11.2018
+06.12.2022
+20.11.2018
+06.12.2022
+20.11.2018
+
+01.01.2019
+01.01.2023
+01.01.2019
+01.01.2023
+01.01.2019
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 01.10.1996
@@ -1436,11 +1505,9 @@ Erlassdatum
 14.11.2006
 14.11.2006
 14.11.2006
-14.11.2006
 
 Vollzugsbeginn
 01.01.1997
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1506,34 +1573,6 @@ Art. 19
 Art. 20
 Art. 20bis
 Art. 26
-Art. 27
-
-14.11.2006
-14.11.2006
-14.11.2006
-14.11.2006
-14.11.2006
-14.11.2006
-14.11.2006
-14.11.2006
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 34
-Art. 35
 
 Änderungstyp
 Grunderlass
@@ -1568,15 +1607,6 @@ geändert
 geändert
 eingefügt
 geändert
-Artikeltitel geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 44–83
@@ -1611,20 +1641,22 @@ nGS-Fundstelle
 42–17
 42–17
 42–17
-42–17
-42–17
-42–17
-42–17
-42–17
-42–17
-42–17
-42–17
-42–17
 
 17
 
 413.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+14.11.2006
+keine Angabe
+Art. 27
+14.11.2006
+14.11.2006
+14.11.2006
+14.11.2006
+14.11.2006
+14.11.2006
+14.11.2006
+14.11.2006
 14.11.2006
 30.10.2007
 30.10.2007
@@ -1654,7 +1686,14 @@ Erlassdatum
 20.11.2018
 20.11.2018
 
-Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1684,7 +1723,14 @@ keine Angabe
 01.01.2019
 01.01.2019
 
-Bestimmung
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 35
 Art. 41
 Art. 2
 Art. 10
@@ -1719,21 +1765,7 @@ Art. 7
 20.11.2018
 20.11.2018
 20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
-20.11.2018
 
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1745,26 +1777,19 @@ Art. 7, Abs. 2
 Art. 7, Abs. 2, a)
 Art. 8, Abs. 1
 Art. 8, Abs. 2
-Art. 8, Abs. 2, d)
-Art. 8, Abs. 3
-Art. 9, Abs. 1
-Gliederungstitel 1.5.
-Art. 13
-Art. 13a
-Art. 15bis
-
-20.11.2018
-20.11.2018
-
-01.01.2019
-01.01.2019
-
-Art. 15bis, Abs. 1
-Art. 15bis, Abs. 2
 
 18
 
 Änderungstyp
+Artikeltitel geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1796,19 +1821,19 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-Artikeltitel geändert
 geändert
 geändert
 
 nGS-Fundstelle
+42–17
+42–17
+42–17
+42–17
+42–17
+42–17
+42–17
+42–17
+42–17
 42–17
 42–101
 42–101
@@ -1842,21 +1867,47 @@ nGS-Fundstelle
 2019-011
 2019-011
 2019-011
-2019-011
-2019-011
-2019-011
-2019-011
-2019-011
-2019-011
-2019-011
-2019-011
-2019-011
 
 413.11
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+
+Vollzugsbeginn
 01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Bestimmung
+Art. 8, Abs. 2, d)
+Art. 8, Abs. 3
+Art. 9, Abs. 1
+Gliederungstitel 1.5.
+Art. 13
+Art. 13a
+Art. 15bis
+
+20.11.2018
+20.11.2018
+20.11.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 15bis, Abs. 1
+Art. 15bis, Abs. 2
 Art. 15ter
+
 20.11.2018
 20.11.2018
 20.11.2018
@@ -1949,23 +2000,23 @@ Art. 41ter
 
 20.11.2018
 20.11.2018
-20.11.2018
-24.03.2020
-29.06.2021
 
 01.01.2019
 01.01.2019
-01.01.2019
-01.06.2020
-01.10.2021
 
 Art. 41ter, Abs. 1
 Anhang 2
-Anhang 3
-Art. 41, Abs. 1
-Art. 26, Abs. 1
 
 Änderungstyp
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1998,9 +2049,6 @@ geändert
 Artikeltitel geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 2019-011
@@ -2036,10 +2084,102 @@ nGS-Fundstelle
 2019-011
 2019-011
 2019-011
-2020-017
-2021-066
+2019-011
+2019-011
+2019-011
+2019-011
+2019-011
+2019-011
+2019-011
+2019-011
 
 19
+
+413.11
+Erlassdatum
+20.11.2018
+24.03.2020
+29.06.2021
+06.12.2022
+
+Vollzugsbeginn
+01.01.2019
+01.06.2020
+01.10.2021
+01.01.2023
+
+Bestimmung
+Anhang 3
+Art. 41, Abs. 1
+Art. 26, Abs. 1
+Art. 9
+
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Art. 9, Abs. 1
+Art. 9, Abs. 2
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 12, Abs. 1
+Art. 15bis, Abs. 1, b)
+Art. 16, Abs. 1
+Art. 40, Abs. 2
+Anhang 1
+Anhang 2
+
+20
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2019-011
+2020-017
+2021-066
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
 
 413.11
 Anhang1
@@ -2103,7 +2243,7 @@ Oberriet
 Bad Ragaz
 Kaltbrunn
 Uznach
-Rapperswil
+Rapperswil-Jona2
 Wattwil
 Uzwil
 Flawil
@@ -2122,14 +2262,15 @@ Pflegeheim Sonnmatt
 Enzenbüel
 
 1
-
 Fassung gemäss II. Nachtrag.
+2	Geändert durch Abschnitt II Ziff. 2 des V. Nachtrags zur Strafprozessverordnung vom 6. Dezember 2022, nGS 2022-061 (sGS 962.11).
 
-413.11
+413.11
 Anhang 21
 
 Regionale Zivilschutzorganisationen
-Region I – Toggenburg Bütschwil-Ganterschwil, Ebnat-Kappel, Hemberg, Kirchberg, Lichtensteig, Lütisburg, Mosnang, Neckertal, Nesslau, Oberhelfenschwil, Wattwil, Wildhaus-Alt St.Johann
+Region I – Toggenburg 2 Bütschwil-Ganterschwil, Ebnat-Kappel, Kirchberg, Lichtensteig, Lütisburg, Mosnang, Neckertal, Nesslau, Wattwil,
+Wildhaus-Alt St.Johann
 Region II – Wil Uze
 
 Jonschwil, Niederhelfenschwil, Oberbüren, Oberuzwil,
@@ -2167,6 +2308,9 @@ Amden, Benken, Eschenbach, Gommiswald, Kaltbrunn,
 Rapperswil-Jona, Schänis, Schmerikon, Uznach, Weesen
 
 1	Eingefügt durch IV. Nachtrag vom 20. November 2018, nGS 2019-011.
+2	Geändert durch Abschnitt II Ziff. 2 des V. Nachtrags zur Strafprozessverordnung vom 6. Dezember 2022, nGS 2022-061 (sGS 962.11).
+
+21
 
 450 AdZS
 
