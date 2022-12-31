@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2327/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und L
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.07.2022)
+Vom 28.06.2017 (Stand 01.01.2023)
 
 Der Landrat,
 
@@ -75,7 +75,7 @@ erlässt:
 
 <sup>3</sup> Die Differenz vom Minimum eines Lohnbands zum Minimum des nächsthöheren Lohnbands beträgt zwischen den Lohnbändern 1 und 12 je 7,3 Prozent und zwischen den Lohnbändern 12 und 16 je 6,6 Prozent.
 
-<sup>4</sup> Der minimale Jahreslohn des Lohnbands 1 beträgt mindestens 49 028 Franken.
+<sup>4</sup> Der minimale Jahreslohn des Lohnbands 1 beträgt mindestens 50 989 Franken. \*
 
 <sup>5</sup> Der Landrat passt das betragsmässige Minimum jedes Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 
@@ -85,11 +85,11 @@ erlässt:
 
 <sup>1</sup> Die Lohnskala für die Lehrpersonen umfasst drei Lohnbänder.
 
-<sup>2</sup> Im ersten Lohnband beträgt der Jahreslohn mindestens 76 500 Franken und maximal 117 000 Franken.
+<sup>2</sup> Im ersten Lohnband beträgt der Jahreslohn mindestens 79 560 Franken und maximal 121 680 Franken. \*
 
-<sup>3</sup> Im zweiten Lohnband beträgt der Jahreslohn mindestens 88 900 Franken und maximal 142 000 Franken.
+<sup>3</sup> Im zweiten Lohnband beträgt der Jahreslohn mindestens 92 456 Franken und maximal 147 680 Franken. \*
 
-<sup>4</sup> Im dritten Lohnband beträgt der Jahreslohn mindestens 98 000 Franken und maximal 153 000 Franken.
+<sup>4</sup> Im dritten Lohnband beträgt der Jahreslohn mindestens 101 920 Franken und maximal 159 120 Franken. \*
 
 <sup>5</sup> Der Landrat passt das betragsmässige Minimum und Maximum jedes Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 
@@ -262,7 +262,7 @@ erlässt:
 
 ###### Art. 22 Präsidium \*
 
-<sup>1</sup> Der Jahreslohn für die vollamtlichen Präsidien beträgt 206 000 Franken. \*
+<sup>1</sup> Der Jahreslohn für die vollamtlichen Präsidien beträgt 210 120 Franken. \*
 
 <sup>2</sup> Das Pensum des Obergerichtspräsidiums umfasst mindestens 50 Prozent. \*
 
@@ -314,7 +314,7 @@ erlässt:
 
 <sup>2</sup> Die Vergütung beträgt:
 
-- a. für das Landratspräsidium:
+- a. \* für das Landratspräsidium:
 - b. für das Präsidium ständiger Kommissionen:
 
 ###### Art. 27 Ausserordentliche Vergütung
@@ -373,22 +373,22 @@ erlässt:
 
 | Lohnband | LB Minimum | LB Maximum |
 |---|---|---|
-| Lohnband 1 | 49 028 | 71 091 |
-| Lohnband 2 | 52 630 | 76 314 |
-| Lohnband 3 | 56 495 | 81 918 |
-| Lohnband 4 | 60 646 | 87 936 |
-| Lohnband 5 | 65 100 | 94 395 |
-| Lohnband 6 | 69 881 | 101 328 |
-| Lohnband 7 | 75 015 | 108 772 |
-| Lohnband 8 | 80 525 | 116 761 |
-| Lohnband 9 | 86 439 | 125 337 |
-| Lohnband 10 | 92 789 | 134 544 |
-| Lohnband 11 | 99 605 | 144 427 |
-| Lohnband 12 | 106 921 | 155 036 |
-| Lohnband 13 | 113 950 | 165 227 |
-| Lohnband 14 | 121 440 | 176 089 |
-| Lohnband 15 | 129 423 | 187 664 |
-| Lohnband 16 | 137 931 | 200 000 |
+| Lohnband 1 | 50 989 \* | 73 934 \* |
+| Lohnband 2 | 54 735 \* | 79 366 \* |
+| Lohnband 3 | 58 755 \* | 85 194 \* |
+| Lohnband 4 | 63 072 \* | 91 454 \* |
+| Lohnband 5 | 67 704 \* | 98 171 \* |
+| Lohnband 6 | 72 676 \* | 105 381 \* |
+| Lohnband 7 | 78 016 \* | 113 123 \* |
+| Lohnband 8 | 83 746 \* | 121 432 \* |
+| Lohnband 9 | 89 897 \* | 130 350 \* |
+| Lohnband 10 | 96 501 \* | 139 926 \* |
+| Lohnband 11 | 103 589 \* | 150 204 \* |
+| Lohnband 12 | 111 198 \* | 161 237 \* |
+| Lohnband 13 | 118 508 \* | 171 837 \* |
+| Lohnband 14 | 126 298 \* | 183 132 \* |
+| Lohnband 15 | 134 600 \* | 195 170 \* |
+| Lohnband 16 | 143 448 \* | 208 000 \* |
 
 # A2. Anhang 2: Einreihungsplan
 
@@ -456,20 +456,96 @@ SBE 2018 14
 | 29.06.2022 | 01.07.2022 | Art. 23 Abs. 2 | geändert | SBE 2022 34 |
 | 29.06.2022 | 01.07.2022 | Art. 23 Abs. 4 | aufgehoben | SBE 2022 34 |
 | 29.06.2022 | 01.07.2022 | Art. 23a | eingefügt | SBE 2022 34 |
+| 23.11.2022 | 01.01.2023 | Art. 4 Abs. 4 | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. 5 Abs. 2 | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. 5 Abs. 3 | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. 5 Abs. 4 | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. 22 Abs. 1 | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. 26 Abs. 2, a. | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 1" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 1" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 2" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 2" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 3" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 3" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 4" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 4" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 5" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 5" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 6" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 6" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 7" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 7" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 8" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 8" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 9" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 9" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 10" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 10" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 11" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 11" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 12" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 12" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 13" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 13" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 14" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 14" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 15" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 15" / "LB Maximum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 16" / "LB Minimum" | geändert | SBE 2022 51 |
+| 23.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, Tabelle, "Lohnband 16" / "LB Maximum" | geändert | SBE 2022 51 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2017 | 01.07.2018 | Erstfassung | SBE 2018 14 |
+| Art. 4 Abs. 4 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. 5 Abs. 2 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. 5 Abs. 3 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. 5 Abs. 4 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
 | Art. 22 | 29.06.2022 | 01.07.2022 | Sachüberschrift geänd. | SBE 2022 34 |
 | Art. 22 Abs. 1 | 29.06.2022 | 01.07.2022 | geändert | SBE 2022 34 |
+| Art. 22 Abs. 1 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
 | Art. 22 Abs. 2 | 29.06.2022 | 01.07.2022 | geändert | SBE 2022 34 |
 | Art. 22a | 29.06.2022 | 01.07.2022 | eingefügt | SBE 2022 34 |
 | Art. 23 Abs. 1 | 29.06.2022 | 01.07.2022 | geändert | SBE 2022 34 |
 | Art. 23 Abs. 2 | 29.06.2022 | 01.07.2022 | geändert | SBE 2022 34 |
 | Art. 23 Abs. 4 | 29.06.2022 | 01.07.2022 | aufgehoben | SBE 2022 34 |
 | Art. 23a | 29.06.2022 | 01.07.2022 | eingefügt | SBE 2022 34 |
+| Art. 26 Abs. 2, a. | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 1" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 1" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 2" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 2" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 3" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 3" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 4" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 4" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 5" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 5" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 6" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 6" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 7" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 7" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 8" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 8" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 9" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 9" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 10" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 10" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 11" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 11" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 12" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 12" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 13" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 13" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 14" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 14" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 15" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 15" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 16" / "LB Minimum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
+| Art. A1-1 Abs. 1, Tabelle, "Lohnband 16" / "LB Maximum" | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
 
 [^1]: GS I A/1/1
 [^2]: GS II A/6/1
