@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/3192/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/3749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.01.2022)
+Vom 17.03.2009 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Bildungsgesetz vom 6. Juni 2002[^2],
 
 beschliesst:
 
@@ -134,7 +134,7 @@ beschliesst:
 
 <sup>1</sup> Die Verlängerung der Probezeit zu Beginn der beruflichen Grundbildung über 3 Monate hinaus sowie die Verlängerung oder Verkürzung der Lehrzeit bedürfen der Genehmigung der Hauptabteilung Berufsbildung der Dienststelle BMH. \*
 
-###### § 8 Auflösung des Lehrvertrages
+###### § 8 Auflösung des Lehrvertrags
 
 <sup>1</sup> Beabsichtigt eine Vertragspartei, den Lehrvertrag einseitig aufzulösen, versucht die Hauptabteilung Berufsbildung der Dienststelle BMH zu vermitteln. \*
 
@@ -315,7 +315,7 @@ beschliesst:
   -  Berufsattest anderer Richtung: 14;
 - c. Stützkurse und Freikurse: 12;
 - d. \* Brückenangebote:
-  -  schulisches Profil: 18;
+  -  schulisches Profil: 14;
   -  kombiniertes Profil: 14;
   -  integratives Profil: 14.
 
@@ -477,7 +477,7 @@ beschliesst:
 
 ###### § 40 Unterrichtsbesuche
 
-<sup>1</sup> Erziehungsberechtigte können - in der Regel nach vorheriger Absprache mit der Lehrerin oder dem Lehrer - den Schulunterricht besuchen.
+<sup>1</sup> Erziehungsberechtigte können – in der Regel nach vorheriger Absprache mit der Lehrerin oder dem Lehrer – den Schulunterricht besuchen.
 
 ###### § 41 Informationspflicht
 
@@ -873,6 +873,7 @@ GS 36.1022
 | 14.12.2021 | 01.01.2022 | § 64 Abs. 1 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 69 Abs. 1 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 72 Abs. 2 | geändert | GS 2021.118 |
+| 15.11.2022 | 01.01.2023 | § 25 Abs. 2, Bst. d., 1. | geändert | GS 2022.087 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -923,6 +924,7 @@ GS 36.1022
 | § 25 Abs. 2 | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 1. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. d., 1. | 15.11.2022 | 01.01.2023 | geändert | GS 2022.087 |
 | § 25 Abs. 2, Bst. d., 2. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 3. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
