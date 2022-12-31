@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/815"
 title: "Ordonnance du 22 novembre 2017 sur la mobilisation de l'armée pour des services d'appui et des services actifs (OMob)"
 short: "OMob"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-815-20180101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-815-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la mobilisation de l’armée pour des services d’appui et d
 
 (OMob)
 
-du 22 novembre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 79, al. 1, et 150, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)[^1],
+vu les art. 72, 79, al. 1, et 150, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)[^1],[^2]
 
 arrête:
 
@@ -56,7 +56,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 
 <sup>2</sup> Le commandement des Opérations fixe leur lieu d’entrée au service, leur équipement et leur engagement.
 
-<sup>3</sup> Ne sont pas convoqués les Suisses de l’étranger s’ils ont la nationalité de l’Etat où ils résident et si cet Etat empêche l’entrée au service. Les accords interétatiques sont réservés.
+<sup>3</sup> Ne sont pas convoqués les Suisses de l’étranger s’ils ont la nationalité de l’État où ils résident et si cet État empêche l’entrée au service. Les accords interétatiques sont réservés.
 
 ###### Art. 6 Obligations et données relatives à l’entrée au service
 
@@ -66,7 +66,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 
 Pour les militaires des formations soumises à des obligations de disponibilité permanente, le livret de service indique:
 
-- a. le numéro de la formation dans le cadre d’une mobilisation;
+- a.[^3] la désignation de la formation dans le cadre d’une mobilisation;
 - b. le lieu d’entrée en service;
 - c. le comportement à adopter lors de l’entrée au service.
 
@@ -88,7 +88,7 @@ Une dispense n’est accordée que:
 - a. si on peut s’attendre à ce qu’une tâche importante doive être accomplie durant tout le service, et
 - b. si une mise en congé pendant certaines parties du service ne suffit pas ou est inopportune.
 
-<sup>4</sup> Une mise en congé n’est accordée que lorsque la marche du service le permet. Au reste, les dispositions du règlement de service de l’armée suisse du 22 juin 1994[^2] relatives au congé personnel s’appliquent.
+<sup>4</sup> Une mise en congé n’est accordée que lorsque la marche du service le permet. Au reste, les dispositions du règlement de service de l’armée suisse du 22 juin 1994[^4] relatives au congé personnel s’appliquent.
 
 <sup>5</sup> L’octroi d’une dispense ou d’une mise en congé générale à certains groupes de personnes devant accomplir des tâches importantes dans les domaines civils du RNS pour mettre fin à des situations d’urgence ou de pénurie est possible.
 
@@ -124,9 +124,9 @@ Sont des tâches importantes dans les domaines civils du RNS les activités:
 
 Le commandement des Opérations peut annuler la dispense du service d’appui ou du service actif lorsque des circonstances particulières survenant lors de la mise sur pied, notamment le faible nombre de personnes convoquées, justifient cette mesure.
 
-###### Art. 12 Mobilisation pour le service actif: obligation générale d’exécution et de tolérance des cantons, des communes et des particuliers
+###### Art. 12 Mobilisation pour le service d’appui ou le service actif: obligation générale d’exécution et de tolérance des cantons, des communes et des personnes privées[^5]
 
-<sup>1</sup> Les cantons et les communes ainsi que les personnes physiques et morales exécutent les tâches qui leur sont confiées en rapport avec la préparation et la concrétisation de la mobilisation pour le service actif, et acceptent leur exécution.
+<sup>1</sup> Les cantons et les communes ainsi que les personnes physiques et morales privées exécutent les tâches qui leur sont confiées en rapport avec la préparation et la concrétisation de la mobilisation pour le service d’appui ou le service actif, et acceptent leur exécution.[^6]
 
 <sup>2</sup>
 
@@ -136,25 +136,25 @@ Ces tâches comprennent notamment:
 - b. l’appui lors d’une réquisition;
 - c. les contrôles des préparatifs en vue d’une mise sur pied.
 
-###### Art. 13 Mobilisation pour le service actif: obligations spécifiques des cantons
+###### Art. 13 Mobilisation pour le service d’appui ou le service actif: obligations spécifiques des cantons[^7]
 
-<sup>1</sup> En cas de mobilisation pour le service actif, les cantons mettent à disposition des militaires convoqués un service d’information dans les six heures qui suivent la décision de la mise sur pied.
+<sup>1</sup> En cas de mobilisation pour le service d’appui ou le service actif, les cantons mettent à disposition des militaires convoqués un service d’information dans les six heures qui suivent la décision de la mise sur pied.[^8]
 
 <sup>2</sup> Le service d’information renseigne sur l’heure et le lieu d’entrée au service ainsi que sur les moyens de transport disponibles.
 
-###### Art. 14 Mobilisation pour le service actif: obligations spécifiques des communes
+###### Art. 14 Mobilisation pour le service d’appui ou le service actif: obligations spécifiques des communes[^9]
 
-<sup>1</sup> En cas de mobilisation pour le service actif, les communes placardent au besoin les affiches relatives à la mise sur pied.
+<sup>1</sup> En cas de mobilisation pour le service d’appui ou le service actif, les communes placardent au besoin les affiches relatives à la mise sur pied.[^10]
 
 <sup>2</sup> En outre, les communes disposant d’un lieu d’entrée au service ou d’un centre logistique de l’armée garantissent leur libre accès en cas de mobilisation pour le service actif. Elles détournent la circulation civile au besoin. Elles assurent le service d’hiver sur les voies d’accès.
 
-<sup>3</sup> En cas de mobilisation pour le service actif, les communes fournissent à l’armée, sur réquisition, les locaux et emplacements nécessaires, appropriés et disponibles avec les installations et appareils indispensables pour abriter la troupe, les animaux de l’armée, les véhicules et le matériel d’accompagnement.
+<sup>3</sup> En cas de mobilisation pour le service d’appui ou le service actif, les communes fournissent à l’armée, sur réquisition, les locaux et emplacements nécessaires, appropriés et disponibles avec les installations et appareils indispensables pour abriter la troupe, les animaux de l’armée, les véhicules et le matériel d’accompagnement.[^11]
 
 <sup>4</sup> Les obligations visées à l’al. 3 s’appliquent également en cas de mobilisation pour le service d’appui.
 
 ###### Art. 15 Obligations des entreprises de transport titulaires d’une concession
 
-<sup>1</sup> En cas de mobilisation pour le service actif, les entreprises de transport titulaires d’une concession ont l’obligation de transporter tout militaire en uniforme jusqu’au lieu de son entrée au service, sur présentation d’une convocation personnelle ou du livret de service.
+<sup>1</sup> En cas de mobilisation pour le service d’appui ou le service actif, les entreprises de transport titulaires d’une concession ont l’obligation de transporter tout militaire en uniforme jusqu’au lieu de son entrée en service, sur présentation d’une convocation personnelle ou du livret de service.[^12]
 
 <sup>2</sup> Les frais de transport sont pris en charge par la Confédération.
 
@@ -162,12 +162,22 @@ Ces tâches comprennent notamment:
 
 ###### Art. 16 Modification d’un autre acte
 
-…[^3]
+…[^13]
 
 ###### Art. 17 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
 [^1]: RS 510.10
-[^2]: RS 510.107.0
-[^3]: La mod. peut être consultée au RO 2017 7525.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^4]: RS 510.107.0
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^13]: La mod. peut être consultée au RO 2017 7525.
