@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219846/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,28 +15,24 @@ format: "pdf"
 
 Direktionsverordnung
 über die Anstellung der Lehrkräfte (LADV)
-vom 15.06.2007 (Stand 01.08.2022)
+vom 15.06.2007 (Stand 01.01.2023)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 27 Absatz 3 des Gesetzes vom 20. Januar 1993 über die
 Anstellung der Lehrkräfte (LAG)1), Artikel 11a, Artikel 18 Absatz 4, Artikel 29
 Absatz 5, Artikel 39, Artikel 42 Absatz 3, Artikel 43 Absatz 6, Artikel 45a Absatz
-3, Artikel 47 Absatz 2, Artikel 48 Absatz 5 und Artikel 51 Absatz 3 der Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV) 2), *
+3, Artikel 47 Absatz 2, Artikel 48 Absatz 5 und Artikel 51 Absatz 3 der Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV)2), *
 beschliesst:
 
 1 Anstellungsverhältnis
 1.1 … *
-Art. 1 *
-
-…
+Art. 1 * …
 
 1.2 Anstellung für Stellvertretungen *
-Art. 2
-Grundsatz
+Art. 2 Grundsatz
 1
 Die Schulleitung prüft, ob der Ausfall einer Lehrkraft schulintern geregelt werden kann. Sie stellt sicher, dass der Unterricht stattfindet.
-Art. 3
-Anstellungsbehörde
+Art. 3 Anstellungsbehörde
 1
 Die Anstellungsbehörde stellt Stellvertreterinnen und Stellvertreter an, deren
 Anstellungsverhältnis für mehr als einen Monat eingegangen wird. Sie kann
@@ -44,8 +40,7 @@ diese Kompetenz an die Schulleitung delegieren, falls diese nicht Anstellungsbeh
 2
 
 Die Schulleitung stellt Stellvertreterinnen und Stellvertreter an, deren Anstellungsverhältnis für bis zu einem Monat eingegangen wird. *
-Art. 4
-Probezeit
+Art. 4 Probezeit
 1
 Bei Anstellungen für Stellvertretungen gibt es keine Probezeit. *
 1)
@@ -60,8 +55,7 @@ BSG 430.251.0
 
 2
 
-Art. 5
-Entschädigung und Gehalt *
+Art. 5 Entschädigung und Gehalt *
 1
 Stellvertreterinnen und Stellvertreter, deren Anstellungsverhältnis für bis zu
 einem Monat eingegangen wird, werden im Einzellektionenansatz gemäss den
@@ -86,9 +80,7 @@ Art. 6–7 *
 
 …
 
-Art. 8
-
-Stellvertretung für Schulleitungsfunktionen und für Personen, die
+Art. 8 Stellvertretung für Schulleitungsfunktionen und für Personen, die
 Spezialaufgaben im Interesse der Schule wahrnehmen *
 1
 Die Anstellungsbehörde kann bei Abwesenheiten von Inhaberinnen und Inhabern von Schulleitungsfunktionen ab dem ersten Abwesenheitstag eine Stellvertretung anstellen, wenn die Abwesenheit länger als eine Woche dauert. Unabhängig von der Abwesenheitsdauer kann die Anstellungsbehörde eine Stellvertretung anstellen, wenn die Abwesenheit mit einem bezahlten Urlaub für das
@@ -98,8 +90,7 @@ Stillen oder Abpumpen von Milch begründet ist. *
 Bei Abwesenheiten von Personen, die Spezialaufgaben im Interesse der
 Schule wahrnehmen, kann frühestens ab einer Abwesenheitsdauer von einem
 Monat eine Stellvertretung eingesetzt werden. *
-Art. 9
-Auflösung
+Art. 9 Auflösung
 1
 Anstellungsverhältnisse von Stellvertreterinnen und Stellvertretern enden zum
 Zeitpunkt, wenn die Stelleninhaberin oder der Stelleninhaber die Stelle wieder
@@ -121,22 +112,18 @@ Anstellungsbehörde aufgelöst werden. Vom zweiten Monat an beträgt die Frist
 einen Monat auf das Ende eines Monats.
 
 1.2a Anstellung für Fachreferentinnen und Fachreferenten *
-Art. 9a *
-Begriff
+Art. 9a * Begriff
 1
 Eine Fachreferentin oder ein Fachreferent ist eine von extern hinzugezogene
 Person, die Spezialkenntnisse eines bestimmten Sach- oder Aufgabengebiets
 vermittelt. Sie übernimmt keine Stellvertretungsfunktion.
-Art. 9b *
-Anstellungsbehörde
+Art. 9b * Anstellungsbehörde
 1
 Die Schulleitung stellt Fachreferentinnen und Fachreferenten an.
-Art. 9c *
-Probezeit
+Art. 9c * Probezeit
 1
 Bei Anstellungen für Fachreferentinnen und Fachreferenten gibt es keine Probezeit.
-Art. 9d *
-Entschädigung und Gehalt
+Art. 9d * Entschädigung und Gehalt
 1
 Fachreferentinnen und Fachreferenten, die weniger als 320 Lektionen pro
 Schuljahr unterrichten, werden in der Regel im Einzellektionenansatz gemäss
@@ -162,47 +149,37 @@ das Gehalt rückwirkend auf Anstellungsbeginn hin demjenigen der im Monatsgehalt
 
 …*
 
-Art. 9e *
-Auflösung
+Art. 9e * Auflösung
 1
 Anstellungsverhältnisse von Fachreferentinnen und Fachreferenten können
 im ersten Monat auf den nächsten Tag durch die Lehrkraft oder durch die
-Schulleitung aufgelöst werden. Ab dem zweiten Monat beträgt die Kündigungsfrist sieben Tage. Ab dem sechsten Monat beträgt sie einen Monat auf das
-Ende eines Monats.
+Schulleitung aufgelöst werden. Ab dem zweiten Monat beträgt die Kündigungsfrist sieben Tage. Ab dem sechsten Monat beträgt sie einen Monat auf das Ende eines Monats.
 
 1.2b Anstellung von Klassenhilfen *
-Art. 9f *
-Begriff
+Art. 9f * Begriff
 1
 Eine Klassenhilfe unterstützt die Lehrkraft während des Unterrichts in alltäglichen, nicht direkt unterrichtsrelevanten Handlungen.
-Art. 9g *
-Einsatzmöglichkeiten und Pflichtenheft
+Art. 9g * Einsatzmöglichkeiten und Pflichtenheft
 1
 Die Anstellungsbehörde legt die Einsatzmöglichkeiten und das Pflichtenheft
 von Klassenhilfen fest.
-Art. 9h *
-Probezeit
+Art. 9h * Probezeit
 1
 Bei Anstellungen von Klassenhilfen gibt es keine Probezeit.
-Art. 9i *
-Entschädigung
+Art. 9i * Entschädigung
 1
 Klassenhilfen werden im Einzellektionenansatz gemäss dem Ansatz im Anhang 1 entschädigt. Im Ansatz sind die Ferien- und Feiertagsentschädigung
 sowie das 13. Monatsgehalt anteilsmässig enthalten. Es besteht kein Anspruch
 auf Betreuungszulagen und Gehaltsausrichtung bei Mutterschaft, während des
 Militär-, Zivilschutz- und Zivildienstes sowie bei Krankheit und Unfall.
-Art. 9k *
-Auflösung
+Art. 9k * Auflösung
 1
 Anstellungsverhältnisse von Klassenhilfen können im ersten Monat auf den
 nächsten Tag durch die Klassenhilfe oder durch die Anstellungsbehörde aufgelöst werden. Ab dem zweiten Monat beträgt die Kündigungsfrist sieben Tage.
 Ab dem sechsten Monat beträgt sie einen Monat auf das Ende eines Monats.
 
-1.2c Ferienanteil *
-Art. 9l *
-1
-Dauert ein Anstellungsverhältnis mehr als einen Monat, aber weniger als ein
-Semester, wird ein Ferienanteil an das Gehalt angerechnet. *
+1.2c … *
+Art. 9l * …
 
 5
 
@@ -224,7 +201,7 @@ Es besteht kein Anspruch auf Bewilligung eines Gesuchs um Weiterbildung.
 
 4
 
-Für die Ausrichtung der Beiträge gilt Artikel 174 Absatz 1 der Personalverordnung vom 18. Mai 2005 (PV1)).
+Für die Ausrichtung der Beiträge gilt Artikel 174 Absatz 1 der Personalverordnung vom 18. Mai 2005 (PV3)).
 
 1a Sondereinstufung *
 Art. 10a *
@@ -248,7 +225,7 @@ Die für die Einstufung zuständigen Stellen verfügen mit Zustimmung der Abteil
 
 Die Sondereinstufung gilt bis zu einem Stellenwechsel, maximal aber zwei
 Jahre. Auf Gesuch hin kann sie einmal um maximal zwei Jahre verlängert werden.
-1)
+3)
 
 BSG 153.011.1
 
@@ -263,8 +240,7 @@ sichergestellt wird.
 
 2 Besondere Leistungen
 2.1 Fahrkosten
-Art. 11
-Grundsatz
+Art. 11 Grundsatz
 1
 Lehrkräfte haben Anspruch auf Entschädigung von Fahrkosten, soweit sie für
 dieselbe Anstellungsbehörde am gleichen Tag zwischen verschiedenen Schulund Arbeitsorten eine Wegstrecke von mehr als 20 Kilometern zurücklegen
@@ -287,8 +263,7 @@ Die Entschädigungsansätze richten sich nach Artikel 111 und 113 PV.
 Nicht entschädigt wird die Fahrt vom Wohnort zum ersten Schul- und Arbeitsort und vom letzten Schul- und Arbeitsort zum Wohnort. Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste kann auf Antrag des zuständigen Instituts der Pädagogischen Hochschule Bern Ausnahmen bewilligen
 für Studierende, die wegen Lehrermangel am Projekt «Einsatz von Studierenden im Schuldienst» der Bildungs- und Kulturdirektion und der Pädagogischen
 Hochschule Bern teilnehmen. *
-Art. 12
-Lehrkräfte für Spezialunterricht
+Art. 12 Lehrkräfte für Spezialunterricht
 1
 Für Lehrkräfte, die Spezialunterricht erteilen, wird auf die Mindestwegstrecke
 von 20 Kilometern verzichtet.
@@ -304,8 +279,7 @@ Fahrkosten werden auch ausgerichtet, wenn diese Lehrkräfte von verschiedenen An
 
 Der Standort des Büros wird für die Lehrkräfte für den Spezialunterricht einem
 Schul- und Arbeitsort gleichgesetzt, falls er innerhalb des Bereichs der Schulund Arbeitsorte liegt.
-Art. 13
-Abweichungen
+Art. 13 Abweichungen
 1
 Auf Antrag der Lehrkraft können die Schulinspektorinnen und Schulinspektoren sowie die Schulleitungen der Sekundarstufe II und der höheren Fachschulen Abweichungen von Artikel 11 Absätze 1 und 2 bewilligen. *
 
@@ -318,10 +292,38 @@ b * allfällige Entschädigungen für Leistungen ausserhalb des Berufsauftrages
 und der Jahresarbeitszeit.
 
 3 Arbeitszeit und Beschäftigungsgrad
-3.1 Beschäftigungsgrad
-Art. 15 *
+3.1 Ausgleich der unterrichtsfreien Zeit *
+Art. 14a *
+1
+Bei der Berechnung des Gehalts wird ein über- oder unterdurchschnittlicher
+Anteil an unterrichtsfreier Zeit berücksichtigt. Vorbehalten bleibt Absatz 5.
+2
 
-Erhöhung des Pflichtpensums bei Einzelunterricht und Kleingruppen *
+Der über- oder unterdurchschnittliche Anteil an unterrichtsfreier Zeit wird anhand des durchschnittlichen Anteils an unterrichtsfreier Zeit in einem Schuljahr
+ermittelt.
+3
+
+Bei einem Stellenantritt während des laufenden Schuljahres erfolgt die Berücksichtigung beim ersten Gehalt.
+4
+
+Bei einer Beendigung des Anstellungsverhältnisses während des laufenden
+Schuljahres erfolgt die Berücksichtigung beim letzten Gehalt.
+5
+
+Nicht berücksichtigt wird ein über- oder unterdurchschnittlicher Anteil an unterrichtsfreier Zeit
+a
+b
+
+bei der Berechnung des Gehalts für Anstellungsverhältnisse von bis zu einem Monat,
+bei der Berechnung des Gehalts für Anstellungsverhältnisse, die am 1.
+August beginnen und am 31. Juli enden.
+
+430.251.1
+
+8
+
+3.1a Beschäftigungsgrad *
+Art. 15 * Erhöhung des Pflichtpensums bei Einzelunterricht und Kleingruppen *
 1
 Unterrichten Lehrkräfte Einzelpersonen (Einzelunterricht), so wird ihr Pflichtpensum wie folgt erhöht:
 a
@@ -337,15 +339,11 @@ b
 auf der Sekundarstufe II um zwei Wochenlektionen,
 in der höheren Berufsbildung oder der Weiterbildung um 76 Jahreslektionen.
 
-430.251.1
-
-8
-
-Art. 16
-Maximaler Beschäftigungsgrad
+Art. 16 Maximaler Beschäftigungsgrad
 1
-Übersteigt der gemeldete Gesamtbeschäftigungsgrad aller vom Kanton entschädigten Anstellungen den maximal entlöhnten Beschäftigungsgrad nach Artikel 47 LAV, wird das Gehalt nur bis zum maximal zulässigen Beschäftigungsgrad ausgerichtet. Eine allfällige Gehaltskürzung wird auf der am tiefsten ein gestuften Teilanstellung vorgenommen. *
-Art. 16a * Entlastung für Lehrkräfte wegen Gesprächen mit Fachpersonen
+Übersteigt der gemeldete Gesamtbeschäftigungsgrad aller vom Kanton entschädigten Anstellungen den maximal entlöhnten Beschäftigungsgrad nach Artikel 47 LAV, wird das Gehalt nur bis zum maximal zulässigen Beschäftigungsgrad ausgerichtet. Eine allfällige Gehaltskürzung wird auf der am tiefsten eingestuften Teilanstellung vorgenommen. *
+Art. 16a *
+Entlastung für Lehrkräfte wegen Gesprächen mit Fachpersonen
 1
 Lehrkräfte der Volksschule und des Kindergartens nach Artikel 45a LAV sind
 durch Gespräche mit Fachpersonen ausserordentlich belastet bei
@@ -356,10 +354,18 @@ Schülers mit einer Behinderung in eine Regelklasse oder in eine besondere Klass
 b * schwierigen Klassenzusammensetzungen,
 c * der Koordination, Organisation, Durchführung und Auswertung des Unterrichts in den Intensivkursen Deutsch bzw. Französisch als Zweitsprache
 nach Artikel 7 der Direktionsverordnung vom 30. August 2008 über die
-einfachen sonderpädagogischen und unterstützenden Massnahmen Regelschulangebot (MRDV)1).
+einfachen sonderpädagogischen und unterstützenden Massnahmen Regelschulangebot (MRDV)4).
 2
 In Fällen gemäss Absatz 1 können die Lehrkräfte mit einer Lektion pro Woche
 entlastet werden.
+4)
+
+BSG 432.271.11
+
+9
+
+430.251.1
+
 3
 
 Für die gleichzeitige Integration mehrerer Schülerinnen und Schüler mit einer
@@ -373,19 +379,9 @@ auf die Lehrkräfte aufgeteilt werden.
 
 Von der Entlastung ausgenommen sind Lehrkräfte, die Spezialunterricht nach
 Artikel 6 und 7 der Verordnung vom 19. September 2007 über die einfachen
-sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)2) erteilen. *
-
-1)
-2)
-
-BSG 432.271.11
-BSG 432.271.1
-
-9
-
-430.251.1
-
-Art. 16b * Entlastung für Lehrkräfte wegen Anfahrtszeiten
+sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)5) erteilen. *
+Art. 16b *
+Entlastung für Lehrkräfte wegen Anfahrtszeiten
 1
 Lehrkräfte der Volksschule und des Kindergartens nach Artikel 45a LAV, die
 durch Anfahrtszeiten zwischen den verschiedenen Schulorten im Rahmen einer Anstellung ausserordentlich belastet sind, werden für die zurückgelegte
@@ -401,12 +397,10 @@ eineinhalb Lektionen für 2501 bis 3500 Kilometer pro Semester,
 zwei Lektionen ab 3501 Kilometern pro Semester.
 
 3.2 Individuelle Pensenbuchhaltung und Altersentlastung
-Art. 17
-Äufnung der Altersentlastung
+Art. 17 Äufnung der Altersentlastung
 1
 Der Entscheid zur Äufnung der Altersentlastung ist je auf Beginn des folgenden Schuljahres zu fällen. Ein Wechsel während des Schuljahres ist nicht möglich.
-Art. 18
-Führung
+Art. 18 Führung
 1
 Für das in der individuellen Pensenbuchhaltung gesammelte Guthaben und
 die geäufnete Altersentlastung ist für jede Teilanstellung ein separates Konto
@@ -416,27 +410,44 @@ zu führen. Zur Ermittlung des gesamten Saldos sind die einzelnen Teilanstellung
 Die Konti werden jährlich abgerechnet und durch die Schulleitung und die
 Lehrkraft visiert.
 
-3.3 Unbezahlter Urlaub
-Art. 19
-1
-Bei unbezahlten Urlauben mit einer Dauer von weniger als einem Semester
-wird das Gehalt einschliesslich eines entsprechenden Ferienanteils sistiert.
-2
+5)
 
-Bei unbezahlten Urlauben bis zu einer Woche wird kein Ferienanteil berechnet.
-
-4…*
-Art. 20 *
-
-…
+BSG 432.271.1
 
 430.251.1
 
 10
 
+3.3 Unbezahlter Urlaub
+Art. 19
+1
+Wird ein unbezahlter Urlaub bezogen, so wird bei der Berechnung des Gehalts ein über- oder unterdurchschnittlicher Anteil an unterrichtsfreier Zeit berücksichtigt. Vorbehalten bleibt Absatz 5. *
+2
+
+Der über- oder unterdurchschnittliche Anteil an unterrichtsfreier Zeit wird anhand des durchschnittlichen Anteils an unterrichtsfreier Zeit in einem Schuljahr
+ermittelt. *
+3
+
+Bei einem Antritt des unbezahlten Urlaubs während des laufenden Schuljahrs
+erfolgt die Berücksichtigung beim letzten Gehalt vor dem Urlaub. *
+4
+
+Bei einer Beendigung des unbezahlten Urlaubs während des laufenden
+Schuljahrs erfolgt die Berücksichtigung beim ersten Gehalt nach dem Urlaub. *
+5
+
+Nicht berücksichtigt wird ein über- oder unterdurchschnittlicher Anteil an unterrichtsfreier Zeit bei der Berechnung des Gehalts, *
+a
+b
+
+wenn der unbezahlte Urlaub eine Woche oder weniger dauert,
+wenn der unbezahlte Urlaub am 1. August beginnt und am 31. Juli endet.
+
+4…*
+Art. 20 * …
+
 5 Schlussbestimmungen
-Art. 21
-Aufhebung von Erlassen
+Art. 21 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -453,10 +464,27 @@ Weisungen vom 31. März 1998 über die Voraussetzungen für die unbefristete Ans
 Weisungen vom 27. Juni 1997 zum Beschäftigungsgrad von Lehrkräften
 des Spezialunterrichts am Kindergarten und an der Volksschule.
 
-Art. 22
-Inkrafttreten
+11
+
+430.251.1
+
+Art. 22 Inkrafttreten
 1
 Diese Direktionsverordnung tritt am 1. August 2007 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 23.11.2022 *
+Art. T1-1 *
+1
+Führt der Ausgleich der unterrichtsfreien Zeit nach dieser Änderung (Art. 14a
+oder Art. 19) zu einem geringeren Gehalt als die Ferienanteilsberechnung nach
+dem bisherigen Recht (Art. 9l oder Art. 19 in der bis am 31. Dezember 2022
+geltenden Fassung), so wird das Gehalt nach dem bisherigen Recht berechnet
+und ausbezahlt.
+2
+
+Diese Regelung gilt für Anstellungsverhältnisse und unbezahlte Urlaube, die
+vor dem 1. Januar 2023 begonnen haben und zwischen dem 1. Januar 2023
+und dem 31. Juli 2023 enden.
 
 A1 … *
 Art. A1-1 *
@@ -465,9 +493,9 @@ Bern, 15. Juni 2007
 
 Der Erziehungsdirektor: Pulver
 
-11
-
 430.251.1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -690,7 +718,7 @@ BAG-Fundstelle
 14-46
 14-46
 
-430.251.1
+13
 Beschluss
 28.04.2014
 28.04.2014
@@ -724,8 +752,20 @@ Beschluss
 30.05.2022
 22.06.2022
 22.06.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
-12
+430.251.1
 Inkrafttreten
 01.08.2014
 01.08.2014
@@ -759,6 +799,18 @@ Inkrafttreten
 01.03.2022
 01.08.2022
 01.08.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 9h
@@ -793,6 +845,18 @@ Anhang 1
 Anhang 1
 Art. 16a Abs. 1, c
 Art. 16a Abs. 5
+Titel 1.2c
+Art. 9l
+Titel 3.1
+Art. 14a
+Titel 3.1a
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 19 Abs. 5
+Titel T1
+Art. T1-1
 
 Änderung
 eingefügt
@@ -808,9 +872,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
-geändert
 eingefügt
 geändert
 eingefügt
@@ -827,6 +891,18 @@ Inhalt geändert
 Inhalt geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 14-46
@@ -861,10 +937,22 @@ BAG-Fundstelle
 22-046
 22-052
 22-052
-
-13
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
+22-111
 
 430.251.1
+
+14
 
 Änderungstabelle - nach Artikel
 Element
@@ -905,11 +993,11 @@ Art. 9i
 Art. 9k
 Titel 1.2c
 Titel 1.2c
+Titel 1.2c
+Art. 9l
 Art. 9l
 Art. 9l Abs. 1
 Titel 1a
-Art. 10a
-Art. 10a Abs. 1
 
 Beschluss
 15.06.2007
@@ -949,11 +1037,11 @@ Beschluss
 28.04.2014
 28.04.2014
 03.07.2020
+23.11.2022
 28.04.2014
+23.11.2022
 03.07.2020
 17.06.2010
-17.06.2010
-28.04.2014
 
 Inkrafttreten
 01.08.2007
@@ -993,11 +1081,11 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2020
+01.01.2023
 01.08.2014
+01.01.2023
 01.08.2020
 01.08.2010
-01.08.2010
-01.08.2015
 
 Änderung
 Erstfassung
@@ -1037,11 +1125,11 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
 07-70
@@ -1081,14 +1169,16 @@ BAG-Fundstelle
 14-46
 14-46
 20-067
+22-111
 14-46
+22-111
 20-067
 10-52
-10-52
-14-46
 
-430.251.1
+15
 Element
+Art. 10a
+Art. 10a Abs. 1
 Art. 10a Abs. 3
 Art. 10b
 Art. 11 Abs. 1
@@ -1100,6 +1190,9 @@ Art. 13 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
+Titel 3.1
+Art. 14a
+Titel 3.1a
 Art. 15
 Art. 15
 Art. 16 Abs. 1
@@ -1110,9 +1203,16 @@ Art. 16a Abs. 1, c
 Art. 16a Abs. 5
 Art. 16a Abs. 5
 Art. 16b
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 19 Abs. 5
 Titel 4
 Art. 20
 Art. 20
+Titel T1
+Art. T1-1
 Titel A1
 Art. A1-1
 Art. A1-1
@@ -1122,8 +1222,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 
-14
+430.251.1
 Beschluss
+17.06.2010
+28.04.2014
 03.07.2020
 01.04.2015
 28.04.2014
@@ -1135,6 +1237,9 @@ Beschluss
 28.04.2014
 28.04.2014
 28.04.2014
+23.11.2022
+23.11.2022
+23.11.2022
 28.04.2014
 28.04.2014
 27.06.2008
@@ -1145,9 +1250,16 @@ Beschluss
 02.05.2018
 22.06.2022
 27.06.2008
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 17.06.2010
 27.06.2008
 17.06.2010
+23.11.2022
+23.11.2022
 02.05.2018
 27.06.2008
 17.06.2010
@@ -1158,6 +1270,8 @@ Beschluss
 30.05.2022
 
 Inkrafttreten
+01.08.2010
+01.08.2015
 01.08.2020
 01.08.2015
 01.08.2014
@@ -1169,6 +1283,9 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2023
+01.01.2023
+01.01.2023
 01.08.2014
 01.08.2014
 01.08.2008
@@ -1179,9 +1296,16 @@ Inkrafttreten
 01.08.2018
 01.08.2022
 01.08.2008
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.08.2010
 01.08.2008
 01.08.2010
+01.01.2023
+01.01.2023
 01.08.2018
 01.08.2008
 01.08.2010
@@ -1192,6 +1316,8 @@ Inkrafttreten
 01.03.2022
 
 Änderung
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1200,6 +1326,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1213,9 +1342,16 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 geändert
 aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1226,6 +1362,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-52
+14-46
 20-067
 15-32
 14-46
@@ -1237,6 +1375,9 @@ BAG-Fundstelle
 14-46
 14-46
 14-46
+22-111
+22-111
+22-111
 14-46
 14-46
 08-72
@@ -1247,9 +1388,16 @@ BAG-Fundstelle
 18-038
 22-052
 08-72
+22-111
+22-111
+22-111
+22-111
+22-111
 10-52
 08-72
 10-52
+22-111
+22-111
 18-038
 08-72
 10-52
