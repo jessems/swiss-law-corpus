@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "782"
 title: "Gesetz über den Gewässerschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/782/versions/213/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/782/versions/3531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3587"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ format: "lexwork"
 
 Gesetz<br>über den Gewässerschutz
 
-Vom 05.06.2003 (Stand 01.01.2014)
+Vom 05.06.2003 (Stand 01.01.2023)
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 112 und 113 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:[^2]
+Der Landrat des Kantons Basel-Landschaft,
+
+gestützt auf die §§ 63 Abs. 1, 112 und 113 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+
+beschliesst:[^2]
 
 # 1 Allgemeine Bestimmungen
 
@@ -31,9 +35,9 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 ###### § 3 Entwässerungsplanung
 
-<sup>1</sup> Der Kanton erstellt in Zusammenarbeit mit den Gemeinden soweit notwendig Regionale Entwässerungspläne (REP). Die REP dienen als Grundlage und Rahmen für die Generellen Entwässerungspläne (GEP) der Gemeinden sowie für die Abwasseranlagen der Kläranlagenbetreiber. Die REP sind behördenverbindlich.
+<sup>1</sup> Der Kanton erstellt in Zusammenarbeit mit den Gemeinden, soweit notwendig, Regionale Entwässerungspläne (REP). Die REP dienen als Grundlage und Rahmen für die Generellen Entwässerungspläne (GEP) der Gemeinden sowie für die Abwasseranlagen der Kläranlagenbetreiber. Die REP sind behördenverbindlich.
 
-<sup>2</sup> Die Gemeinden erstellen - abgestimmt auf den REP - einen Generellen Entwässerungsplan (GEP) auf der Stufe eines Entwässerungskonzepts. Der Landrat regelt im Dekret die Anforderungen an den GEP.
+<sup>2</sup> Die Gemeinden erstellen – abgestimmt auf den REP – einen Generellen Entwässerungsplan (GEP) auf der Stufe eines Entwässerungskonzepts. Der Landrat regelt im Dekret die Anforderungen an den GEP.
 
 <sup>3</sup> Für grössere Industrie- und Gewerbezonen können die Gemeinden ihre Kompetenz zur Erstellung des GEP den betroffenen Unternehmen übertragen. Dazu ist die Zustimmung des Kantons erforderlich.
 
@@ -53,7 +57,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 - a. zur Einleitung von nicht verschmutztem Abwasser in ein oberirdisches Gewässer, soweit nicht die kantonale Fachstelle für Wasserbau zuständig ist;
 - b. für Versickerungen;
-- c. für die ausnahmsweise Zuleitung von stetig anfallendem, nicht verschmutztem Abwasser (Fremdwasser) in eine Abwasserreinigungsanlage gemäss Artikel 12 Absatz 3 GSchG[^3].
+- c. für die ausnahmsweise Zuleitung von stetig anfallendem, nicht verschmutztem Abwasser (Fremdwasser) in eine Abwasserreinigungsanlage gemäss Art. 12 Abs. 3 GSchG[^3].
 
 <sup>4</sup> Der Regierungsrat legt in der Verordnung die Rahmenbedingungen für die Bewilligung von Versickerungen fest.
 
@@ -67,13 +71,13 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 <sup>3</sup> Die Grundeigentümerinnen und -eigentümer erstellen, betreiben und erneuern die Ableitungen zur öffentlichen Kanalisation. Sie sorgen dafür, dass diese dicht sind.
 
-<sup>4</sup> Hat eine Gemeinde die Kompetenz zur Erstellung des GEP nach § 3 Absatz 3 den betroffenen Unternehmen übertragen, kann sie diese auch mit der Sammlung und Ableitung des Abwassers beauftragen.
+<sup>4</sup> Hat eine Gemeinde die Kompetenz zur Erstellung des GEP nach § 3 Abs. 3 den betroffenen Unternehmen übertragen, kann sie diese auch mit der Sammlung und Ableitung des Abwassers beauftragen.
 
 ###### § 6 Verschmutztes Abwasser: Reinigung
 
-<sup>1</sup> Die Kläranlagenbetreiber sorgen für die Ableitung des verschmutzten Abwassers in ihren Kanälen zu den Abwasserreinigungsanlagen, für die Reinigung des Abwassers sowie für die Verwertung oder Entsorgung der Rückstände. Bau-, Betrieb und Unterhalt künftiger Mischwasserbehandlungsanlagen (Mischwasserbecken) im gesamten Abwassernetz sind Sache der Kläranlagenbetreiber.
+<sup>1</sup> Die Kläranlagenbetreiber sorgen für die Ableitung des verschmutzten Abwassers in ihren Kanälen zu den Abwasserreinigungsanlagen, für die Reinigung des Abwassers sowie für die Verwertung oder Entsorgung der Rückstände. Bau, Betrieb und Unterhalt künftiger Mischwasserbehandlungsanlagen (Mischwasserbecken) im gesamten Abwassernetz sind Sache der Kläranlagenbetreiber.
 
-<sup>2</sup> Der Kanton sorgt dafür, dass Abwasser den Anforderungen des Bundesrechtes für die Einleitung in die öffentliche Kanalisation oder in ein Gewässer entspricht.
+<sup>2</sup> Der Kanton sorgt dafür, dass Abwasser den Anforderungen des Bundesrechts für die Einleitung in die öffentliche Kanalisation oder in ein Gewässer entspricht.
 
 <sup>3</sup> Der Kanton sorgt dafür, dass Abwasser, das ausserhalb des Bereichs öffentlicher Kanalisationen anfällt, auf umweltverträgliche Art behandelt wird.
 
@@ -85,7 +89,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 <sup>1</sup> Die Gemeinden erteilen die Bewilligungen zum Anschluss an die Ableitsysteme für Abwasser. Sie legen darin die bautechnischen Auflagen und Bedingungen fest. Vorbehalten bleiben Auflagen und Bedingungen des Kantons zur Sicherstellung der erforderlichen Abwasserqualität.
 
-<sup>2</sup> Hat eine Gemeinde die Sammlung und Ableitung des Abwassers nach § 3 Absatz 3 den betroffenen Unternehmen übertragen, so erteilt der Kanton die Bewilligungen zum Anschluss.
+<sup>2</sup> Hat eine Gemeinde die Sammlung und Ableitung des Abwassers nach § 3 Abs. 3 den betroffenen Unternehmen übertragen, so erteilt der Kanton die Bewilligungen zum Anschluss.
 
 ###### § 8 Betriebe mit Nutztierhaltung
 
@@ -115,7 +119,9 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 <sup>2</sup> Die Verursacher und Verursacherinnen müssen die erforderlichen Massnahmen zur Vermeidung, Eindämmung und Behebung des Schadens treffen.
 
-<sup>3</sup> Wenn nötig kann die kantonale Behörde die erforderlichen Massnahmen selber treffen oder von Dritten durchführen lassen. Sie überbindet die Kosten dem Verursacher oder der Verursacherin.
+<sup>3</sup> Wenn nötig, kann die kantonale Behörde die erforderlichen Massnahmen selber treffen oder von Dritten durchführen lassen. Sie überbindet die Kosten dem Verursacher oder der Verursacherin.
+
+<sup>4</sup> Die Feuerwehren des Kantons, der Gemeinden und der Betriebe gelten in Ausübung ihres gesetzlichen Auftrags nicht als Verursacherinnen gemäss den Abs. 2 und 3. \*
 
 # 4 Kosten
 
@@ -129,16 +135,16 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 <sup>4</sup> Die Kläranlagenbetreiber überbinden einen Teil ihrer Kosten direkt den Industrie- und Gewerbebetrieben, welche Abwasser mit einer wesentlich höheren Schmutzstoffbelastung als jener des kommunalen Abwassers verursachen.
 
-<sup>5</sup> Der Regierungsrat regelt die Details der Absätze 3 und 4.
+<sup>5</sup> Der Regierungsrat regelt die Details der Abs. 3 und 4.
 
 ###### § 13 Gebühren der Abwasserbeseitigung (Gemeinden)
 
-<sup>1</sup> Die Gemeinden übertragen die ihnen beim Vollzug dieses Gesetzes entstehenden Kosten sowie die ihnen gemäss § 12 überbundenen Kosten auf die Abwasserlieferantinnen- und lieferanten in Form einer Gebühr.
+<sup>1</sup> Die Gemeinden übertragen die ihnen beim Vollzug dieses Gesetzes entstehenden Kosten sowie die ihnen gemäss § 12 überbundenen Kosten auf die Abwasserlieferantinnen und -lieferanten in Form einer Gebühr.
 
-<sup>2</sup> Die Gebühren richten sich nach der Menge des in die Kanalisation eingeleiteten Abwassers. Diese richtet sich nach dem Wasserverbrauch. Regen- und Fremdwasser können dabei mitberücksichtigt werden. Weiter ist zu berücksichtigen,
+<sup>2</sup> Die Gebühren richten sich nach der Menge des in die Kanalisation eingeleiteten Abwassers. Diese richtet sich nach dem Wasserverbrauch. Regen- und Fremdwasser können dabei mitberücksichtigt werden. Weiter ist zu berücksichtigen, dass:
 
-- a. dass erhebliche Frischwassermengen, die nachweislich nicht in die Schmutzwasserkanalisation eingeleiteten werden, bei der Gebührenerhebung abgezogen werden müssen;
-- b. das erhebliche Wassermengen, die nicht bezogen, aber nachweislich in die Schmutzwasserkanalisation eingeleitet werden, bei der Gebührenberechnung berücksichtigt werden müssen.
+- a. erhebliche Frischwassermengen, die nachweislich nicht in die Schmutzwasserkanalisation eingeleiteten werden, bei der Gebührenerhebung abgezogen werden müssen;
+- b. erhebliche Wassermengen, die nicht bezogen, aber nachweislich in die Schmutzwasserkanalisation eingeleitet werden, bei der Gebührenberechnung berücksichtigt werden müssen.
 
 <sup>3</sup> Eine Grundgebühr zur Finanzierung der laufenden Infrastrukturkosten kann bei der Gebührengestaltung eingeführt werden.
 
@@ -177,12 +183,12 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 ###### § 16
 
-<sup>1</sup> Mit Busse oder in schweren Fällen mit Busse bis 100'000 Fr. wird bestraft: \*
+<sup>1</sup> Mit Busse oder in schweren Fällen mit Busse bis CHF 100'000.– wird bestraft: \*
 
-- a. wer Abwasser, das einer Vorbehandlung unterzogen werden muss, ohne Bewilligung in die öffentliche Kanalisation (§ 9 Buchstabe b), in eine Kläranlage (§ 9 Buchstabe c) oder in ein Gewässer (§ 9 Buchstabe d) einleitet oder versickern lässt;
+- a. wer Abwasser, das einer Vorbehandlung unterzogen werden muss, ohne Bewilligung in die öffentliche Kanalisation (§ 9 Bst. b), in eine Kläranlage (§ 9 Bst. c) oder in ein Gewässer (§ 9 Bst. d) einleitet oder versickern lässt;
 - b. wer gegen die Pflicht zur Alarmierung und Schadenbekämpfung verstösst (§ 11).
 
-<sup>2</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^4] gelten für strafbare Handlungen nach diesem Gesetz.
+<sup>2</sup> Die Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^4] gelten für strafbare Handlungen nach diesem Gesetz.
 
 # 7 Schlussbestimmungen
 
@@ -196,11 +202,11 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 <sup>2</sup> Die Gemeinden sorgen dafür, dass nicht verschmutztes Abwasser spätestens bei der Erneuerung der bestehenden Abwasseranlagen und bei Neuerschliessungen im Sinne des Gesetzes beseitigt wird.
 
-<sup>3</sup> Die Kläranlagenbetreiber erheben innert zwei Jahren nach Inkrafttreten dieser Revision die Grundlagen für die eingeleiteten Schmutz- und Fremdwassermengen. Die Gemeinden liefern die Angaben für die Schmutzwassermengen.
+<sup>3</sup> Die Kläranlagenbetreiber erheben innert 2 Jahren nach Inkrafttreten dieser Revision die Grundlagen für die eingeleiteten Schmutz- und Fremdwassermengen. Die Gemeinden liefern die Angaben für die Schmutzwassermengen.
 
-<sup>4</sup> Die Überwälzung der Kosten gemäss § 12 erfolgt spätestens nach Ablauf der Frist gemäss Absatz 3 der Übergangsbestimmungen.
+<sup>4</sup> Die Überwälzung der Kosten gemäss § 12 erfolgt spätestens nach Ablauf der Frist gemäss Abs. 3 der Übergangsbestimmungen.
 
-<sup>5</sup> Der Kanton erstellt innert fünf Jahren nach Inkraftsetzung der Revision soweit notwendig Regionale Entwässerungspläne (REP).
+<sup>5</sup> Der Kanton erstellt innert 5 Jahren nach Inkraftsetzung der Revision, soweit notwendig, Regionale Entwässerungspläne (REP).
 
 ###### § 19 Aufhebung bisherigen Rechts
 
@@ -208,13 +214,13 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 63 Absatz 1, 11
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^8].
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^8]
 
 GS 35.0375
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/198)
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/15151)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -225,6 +231,8 @@ GS 35.0375
 | 23.06.2005 | 01.01.2006 | § 12 Abs. 1 | geändert | GS 35.687 |
 | 23.06.2005 | 01.01.2006 | § 12 Abs. 2 | geändert | GS 35.687 |
 | 07.02.2013 | 01.01.2014 | § 10 | totalrevidiert | GS 38.247 |
+| 24.03.2022 | 01.01.2023 | § 11 Abs. 4 | eingefügt | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -232,15 +240,17 @@ GS 35.0375
 |---|---|---|---|---|
 | Erlass | 05.06.2003 | 01.01.2005 | Erstfassung | GS 35.0375 |
 | § 10 | 07.02.2013 | 01.01.2014 | totalrevidiert | GS 38.247 |
+| § 11 Abs. 4 | 24.03.2022 | 01.01.2023 | eingefügt | GS 2022.106 |
 | § 12 Abs. 1 | 23.06.2005 | 01.01.2006 | geändert | GS 35.687 |
 | § 12 Abs. 2 | 23.06.2005 | 01.01.2006 | geändert | GS 35.687 |
 | § 16 Abs. 1 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1089 |
+| Anhang 1 | 24.03.2022 | 01.01.2023 | Inhalt geändert | GS 2022.106 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: In der Volksabstimmung vom 30. November 2003 angenommen.
 [^3]: SR 814.20
 [^4]: SR 313.0
 [^5]: GS 25.653, SGS 445
 [^6]: GS 35.380
-[^7]: GS 31.770, SGS 782
+[^7]: GS 31.770
 [^8]: Vom Regierungsrat am 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
