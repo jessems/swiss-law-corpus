@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "435.141"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/435.141/versions/3690/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/435.141/versions/5281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15950"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Natur- und Heimatschutz
 
-Vom 14.11.1980 (Stand 01.01.2010)
+Vom 14.11.1980 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>1</sup> Die Schutzverfügung ist zu begründen und den Betroffenen schriftlich zu eröffnen. Berührt die Verfügung einen grösseren Interessentenkreis, so ist sie überdies im Amtsblatt und im Publikationsorgan der betreffenden Gemeinde zu publizieren.
 
-<sup>2</sup> Schutzverfügungen des Gemeinderates sind mit der Rechtsmittelbelehrung zu versehen, wonach innert 10 Tagen seit Zustellung beim Regierungsrat Beschwerde geführt werden kann (§ 199 Gemeindegesetz[^13]).
+<sup>2</sup> Schutzverfügungen des Gemeinderates sind mit der Rechtsmittelbelehrung zu versehen, wonach innert 10 Tagen seit Zustellung beim Regierungsrat Beschwerde geführt werden kann.\*
 
 ###### § 11 c) Inhalt
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 13\* G. Interessenabwägung
 
-<sup>1</sup> In Fällen, in welchen zusammen mit den Interessen des Natur- und Heimatschutzes auch andere Interessen abzuwägen sind, ist die Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung[^14] anzuwenden.
+<sup>1</sup> In Fällen, in welchen zusammen mit den Interessen des Natur- und Heimatschutzes auch andere Interessen abzuwägen sind, ist die Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung[^13] anzuwenden.
 
 ###### § 14\* H. Inventar
 
@@ -118,7 +118,7 @@ beschliesst:
 
 ###### § 15\* I. Fonds
 
-<sup>1</sup> Zur Finanzierung der mit Massnahmen des Natur- und Heimatschutzes verbundenen Aufwendungen dient der Natur- und Heimatschutzfonds (§ 128 Planungs- und Baugesetz[^15]).
+<sup>1</sup> Zur Finanzierung der mit Massnahmen des Natur- und Heimatschutzes verbundenen Aufwendungen dient der Natur- und Heimatschutzfonds (§ 128 Planungs- und Baugesetz[^14]).
 
 # 2. Allgemeine Schutzbestimmungen
 
@@ -162,7 +162,7 @@ beschliesst:
 
 <sup>6</sup> Das Abbrennen von Stoppelfeldern, Wiesen und Borden ist untersagt.
 
-<sup>7</sup> Im Sinne des ökologischen Ausgleiches nach § 119 Absatz 1 und 2 des Planungs- und Baugesetzes[^16] sorgen Kanton und Gemeinden dafür, dass ihre Liegenschaften naturnah gestaltet, bewirtschaftet und gepflegt werden.\*
+<sup>7</sup> Im Sinne des ökologischen Ausgleiches nach § 119 Absatz 1 und 2 des Planungs- und Baugesetzes[^15] sorgen Kanton und Gemeinden dafür, dass ihre Liegenschaften naturnah gestaltet, bewirtschaftet und gepflegt werden.\*
 
 ###### § 21\* 4. Strukturverbesserungen
 
@@ -259,7 +259,7 @@ beschliesst:
 
 ###### § 41\* Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach § 2 der kantonalen Bauverordnung[^17].
+<sup>1</sup> Der Rechtsschutz richtet sich nach § 2 der kantonalen Bauverordnung[^16].
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -281,10 +281,10 @@ beschliesst:
 
 <sup>2</sup> Aufgehoben sind insbesondere:
 
-- a) die Verordnung über den Natur- und Heimatschutz vom 20. Oktober 1961[^18];
-- b) die Verordnung über den Schutz des Juras, des Engelbergs, des Borns und des Bucheggberges gegen das Erstellen von verunstaltenden Bauten vom 20. Februar 1962[^19];
-- c) die Verordnung über den Schutz der Bach-, Fluss- und Seeufer gegen die Verbauung und über den Schutz der Schilf-, Baum- und Gebüschbestände vom 20. Oktober 19[^20];
-- d) die Verordnung über die Errichtung und Erweiterung von Lagerungsplätzen für Abbruchautos sowie Alt- und Neumaterialien vom 20. Oktober 1961[^21].
+- a) die Verordnung über den Natur- und Heimatschutz vom 20. Oktober 1961[^17];
+- b) die Verordnung über den Schutz des Juras, des Engelbergs, des Borns und des Bucheggberges gegen das Erstellen von verunstaltenden Bauten vom 20. Februar 1962[^18];
+- c) die Verordnung über den Schutz der Bach-, Fluss- und Seeufer gegen die Verbauung und über den Schutz der Schilf-, Baum- und Gebüschbestände vom 20. Oktober 19[^19];
+- d) die Verordnung über die Errichtung und Erweiterung von Lagerungsplätzen für Abbruchautos sowie Alt- und Neumaterialien vom 20. Oktober 1961[^20].
 
 ###### § 46 5. Inkrafttreten
 
@@ -335,6 +335,8 @@ GS 88, 476
 | 22.12.2009 | 01.01.2010 | § 37 | aufgehoben | - |
 | 22.12.2009 | 01.01.2010 | § 38 | aufgehoben | - |
 | 22.12.2009 | 01.01.2010 | § 39 | aufgehoben | - |
+| 13.09.2022 | 01.01.2023 | § 10 Abs. 2 | geändert | GS 2022, 34 |
+| 13.09.2022 | 01.01.2023 | § 20 Abs. 7 | geändert | GS 2022, 34 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -349,6 +351,7 @@ GS 88, 476
 | § 7 Abs. 2 | 22.12.2009 | 01.01.2010 | geändert | - |
 | § 7 Abs. 3 | 22.12.2009 | 01.01.2010 | aufgehoben | - |
 | § 8 Abs. 2 | 22.12.2009 | 01.01.2010 | geändert | - |
+| § 10 Abs. 2 | 13.09.2022 | 01.01.2023 | geändert | GS 2022, 34 |
 | § 13 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
 | § 14 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
 | § 15 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
@@ -360,6 +363,7 @@ GS 88, 476
 | § 20 Abs. 2 | 22.11.2005 | 01.04.2006 | geändert | - |
 | § 20 Abs. 3 | 22.11.2003 | 01.04.2006 | geändert | - |
 | § 20 Abs. 7 | 22.11.2005 | 01.04.2006 | eingefügt | - |
+| § 20 Abs. 7 | 13.09.2022 | 01.01.2023 | geändert | GS 2022, 34 |
 | § 21 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
 | § 28 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
 | § 31 | 22.12.2009 | 01.01.2010 | aufgehoben | - |
@@ -388,12 +392,11 @@ GS 88, 476
 [^10]: BGS 812 ff.
 [^11]: BGS 92 ff.
 [^12]: BGS 93 ff.
-[^13]: BGS 131.1.
-[^14]: BGS 711.15.
+[^13]: BGS 711.15.
+[^14]: BGS 711.1.
 [^15]: BGS 711.1.
-[^16]: BGS BGS 711.1.
-[^17]: BGS 711.61.
-[^18]: GS 82, 127.
-[^19]: GS 82, 214.
-[^20]: GS 82, 132.
-[^21]: GS 82, 129.
+[^16]: BGS 711.61.
+[^17]: GS 82, 127.
+[^18]: GS 82, 214.
+[^19]: GS 82, 132.
+[^20]: GS 82, 129.
