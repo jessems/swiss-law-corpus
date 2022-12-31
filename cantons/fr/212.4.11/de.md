@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.4.11"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220591/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33760"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 212.4.11
 Verordnung über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen (IHBUV)
-vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 2, 6, 8 und 19 des Gesetzes vom 8. September 2021
@@ -300,7 +300,7 @@ bis Fr. 6320
 
 bis Fr. 7230
 
-Fr. 820
+Fr. 840
 
 bis Fr. 4605
 
@@ -310,7 +310,7 @@ bis Fr. 6425
 
 bis Fr. 7350
 
-Fr. 684
+Fr. 700
 
 bis Fr. 4680
 
@@ -320,7 +320,7 @@ bis Fr. 6530
 
 bis Fr. 7470
 
-Fr. 548
+Fr. 560
 
 bis Fr. 4755
 
@@ -330,7 +330,7 @@ bis Fr. 6635
 
 bis Fr. 7590
 
-Fr. 412
+Fr. 420
 
 bis Fr. 4830
 
@@ -340,7 +340,7 @@ bis Fr. 6740
 
 bis Fr. 7710
 
-Fr. 276
+Fr. 280
 
 bis Fr. 4905
 
@@ -418,7 +418,7 @@ bis Fr. 7240
 
 bis Fr. 8150
 
-Fr. 820
+Fr. 840
 
 bis Fr. 5565
 
@@ -428,7 +428,7 @@ bis Fr. 7360
 
 bis Fr. 8280
 
-Fr. 684
+Fr. 700
 
 bis Fr. 5650
 
@@ -438,7 +438,7 @@ bis Fr. 7480
 
 bis Fr. 8410
 
-Fr. 548
+Fr. 560
 
 bis Fr. 5735
 
@@ -448,7 +448,7 @@ bis Fr. 7600
 
 bis Fr. 8540
 
-Fr. 412
+Fr. 420
 
 bis Fr. 5820
 
@@ -458,7 +458,7 @@ bis Fr. 7720
 
 bis Fr. 8670
 
-Fr. 276
+Fr. 280
 
 bis Fr. 5905
 
@@ -517,23 +517,23 @@ Höchstbetrag gemäss Art. 9 Abs. 1 Bst. a IHBUG
 
 bis Fr. 1300
 
-Fr. 820
+Fr. 840
 
 bis Fr. 1400
 
-Fr. 684
+Fr. 700
 
 bis Fr. 1500
 
-Fr. 548
+Fr. 560
 
 bis Fr. 1600
 
-Fr. 412
+Fr. 420
 
 bis Fr. 1700
 
-Fr. 276
+Fr. 280
 8
 
 Unterhaltsbeiträgen, Inkassohilfe und Bevorschussung – V
@@ -781,10 +781,9 @@ Alle Entscheide des KSA sind unentgeltlich.
 
 13
 
-Unterhaltsbeiträgen, Inkassohilfe und Bevorschussung – V
-
 212.4.11
 
+Unterhaltsbeiträgen, Inkassohilfe und Bevorschussung – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.12.2021
@@ -802,6 +801,21 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 
 Berührtes Element
 Erlass
@@ -819,6 +833,26 @@ Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 10 Abs. 2, Tabelle, "Fr. 840"
+Art. 10 Abs. 2, Tabelle, "Fr. 700"
+Art. 10 Abs. 2, Tabelle, "Fr. 560"
+Art. 10 Abs. 2, Tabelle, "Fr. 420"
+Art. 10 Abs. 2, Tabelle, "Fr. 280"
+Art. 10 Abs. 4, Tabelle, "Fr. 840"
+Art. 10 Abs. 4, Tabelle, "Fr. 700"
+Art. 10 Abs. 4, Tabelle, "Fr. 560"
+Art. 10 Abs. 4, Tabelle, "Fr. 420"
+Art. 10 Abs. 4, Tabelle, "Fr. 280"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" /
+"Bevorschussung"
 
 Änderungstyp
 Grunderlass
@@ -836,6 +870,7 @@ totalrevidiert
 totalrevidiert
 geändert
 geändert
+umbenannt
 
 Inkrafttreten
 01.01.2022
@@ -853,6 +888,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Quelle (ASF seit 2002)
 2021_184
@@ -870,51 +906,127 @@ Quelle (ASF seit 2002)
 2022_006
 2022_006
 2022_006
+2022_145
 
-Inkrafttreten
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
+umbenannt
 
-Quelle (ASF seit 2002)
-2021_184
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
+01.01.2023
 
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+01.01.2023
+
+2022_145
+
+geändert
+
+01.01.2023
+
+2022_145
+
+geändert
+
+01.01.2023
+
+2022_145
+
+geändert
+
+01.01.2023
+
+2022_145
+
+geändert
+
+01.01.2023
+
+2022_145
+
+geändert
+
+01.01.2023
+
+2022_145
+
+14
+
+212.4.11
+
+Unterhaltsbeiträgen, Inkassohilfe und Bevorschussung – V
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 10 Abs. 2, Tabelle, "Fr. 840"
+Art. 10 Abs. 2, Tabelle, "Fr. 700"
+Art. 10 Abs. 2, Tabelle, "Fr. 560"
+Art. 10 Abs. 2, Tabelle, "Fr. 420"
+Art. 10 Abs. 2, Tabelle, "Fr. 280"
 Art. 10 Abs. 3
 Art. 10 Abs. 4
+Art. 10 Abs. 4, Tabelle, "Fr. 840"
+Art. 10 Abs. 4, Tabelle, "Fr. 700"
+Art. 10 Abs. 4, Tabelle, "Fr. 560"
+Art. 10 Abs. 4, Tabelle, "Fr. 420"
+Art. 10 Abs. 4, Tabelle, "Fr. 280"
 Art. 10 Abs. 5
 Art. 10 Abs. 6
 Art. 10 Abs. 7
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1300" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1400" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1500" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1600" /
+"Bevorschussung"
+Art. 10 Abs. 7, Tabelle, "bis Fr. 1700" /
+"Bevorschussung"
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -927,28 +1039,166 @@ Art. 13 Abs. 2
 Grunderlass
 geändert
 totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
+umbenannt
 
 Beschluss
 14.12.2021
 31.01.2022
 31.01.2022
+20.12.2022
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+
+Quelle (ASF seit 2002)
+2021_184
+2022_006
+2022_006
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+totalrevidiert
+totalrevidiert
+umbenannt
+
+31.01.2022
+31.01.2022
+20.12.2022
+
+01.01.2022
+01.01.2022
+01.01.2023
+
+2022_006
+2022_006
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+umbenannt
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+
 31.01.2022
 31.01.2022
 31.01.2022
-31.01.2022
-31.01.2022
+20.12.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+
+2022_006
+2022_006
+2022_006
+2022_145
+
+geändert
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+geändert
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+geändert
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+geändert
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+
 31.01.2022
 31.01.2022
 31.01.2022
@@ -957,4 +1207,20 @@ Beschluss
 31.01.2022
 31.01.2022
 
-14
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2022_006
+2022_006
+2022_006
+2022_006
+2022_006
+2022_006
+2022_006
+
+15

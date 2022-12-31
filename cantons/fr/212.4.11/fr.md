@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.4.11"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220591/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33760"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 212.4.11
 Ordonnance sur l'aide au recouvrement et l'avance de
 contributions d'entretien (OARACE)
-du 14.12.2021 (version entrée en vigueur le 01.01.2022)
+du 14.12.2021 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 2, 6, 8 et 19 de la loi du 8 septembre 2021 sur l'aide au recouvrement et l'avance de contributions d'entretien (LARACE);
@@ -296,7 +296,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 7230
 
-Fr. 820
+Fr. 840
 
 jusqu'à Fr.
 4605
@@ -310,7 +310,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 7350
 
-Fr. 684
+Fr. 700
 
 jusqu'à Fr.
 4680
@@ -324,7 +324,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 7470
 
-Fr. 548
+Fr. 560
 
 jusqu'à Fr.
 4755
@@ -338,7 +338,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 7590
 
-Fr. 412
+Fr. 420
 
 jusqu'à Fr.
 4830
@@ -373,7 +373,7 @@ adulte 3 enfants)
 Revenus (1
 adulte 4 enfants)
 
-Fr. 276
+Fr. 280
 
 jusqu'à Fr.
 4905
@@ -458,7 +458,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 8150
 
-Fr. 820
+Fr. 840
 
 jusqu'à Fr.
 5565
@@ -472,7 +472,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 8280
 
-Fr. 684
+Fr. 700
 
 jusqu'à Fr.
 5650
@@ -486,7 +486,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 8410
 
-Fr. 548
+Fr. 560
 
 jusqu'à Fr.
 5735
@@ -500,7 +500,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 8540
 
-Fr. 412
+Fr. 420
 
 jusqu'à Fr.
 5820
@@ -514,7 +514,7 @@ jusqu'à Fr.
 jusqu'à Fr.
 8670
 
-Fr. 276
+Fr. 280
 
 jusqu'à Fr.
 5905
@@ -604,23 +604,23 @@ Montant maximal selon art. 9 al. 1 let. a LARACE
 
 Jusqu'à Fr. 1300
 
-Fr. 820
+Fr. 840
 
 Jusqu'à Fr. 1400
 
-Fr. 684
+Fr. 700
 
 Jusqu'à Fr. 1500
 
-Fr. 548
+Fr. 560
 
 Jusqu'à Fr. 1600
 
-Fr. 412
+Fr. 420
 
 Jusqu'à Fr. 1700
 
-Fr. 276
+Fr. 280
 
 Jusqu'à Fr. 1800
 
@@ -860,9 +860,6 @@ Toutes les décisions du SASoc sont rendues sans frais.
 Contributions d'entretien, aide au recouvrement et avance – O
 Tableau des modifications – Par date d'adoption
 Adoption
-
-Elément touché
-
 14.12.2021
 31.01.2022
 31.01.2022
@@ -878,152 +875,171 @@ Elément touché
 31.01.2022
 31.01.2022
 31.01.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 
-Acte
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 4
-Art. 10 al. 5
-Art. 10 al. 6
-Art. 10 al. 7
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 13 al. 1
-Art. 13 al. 2
-
-Type de
-modification
-acte de base
-modifié
-révisé totalement
-révisé totalement
-révisé totalement
-révisé totalement
-révisé totalement
-révisé totalement
-modifié
-révisé totalement
-révisé totalement
-révisé totalement
-révisé totalement
-modifié
-modifié
-
-Entrée en
-vigueur
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Source (ROF depuis 2002)
-
-2021_184
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-2022_006
-
-Tableau des modifications – Par article
 Elément touché
-Acte
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 4
-Art. 10 al. 5
-Art. 10 al. 6
-Art. 10 al. 7
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 13 al. 1
-Art. 13 al. 2
 
 Type de
 modification
+Acte
 acte de base
+Art. 10 al. 1
 modifié
+Art. 10 al. 2
 révisé totalement
+Art. 10 al. 3
 révisé totalement
+Art. 10 al. 4
 révisé totalement
+Art. 10 al. 5
 révisé totalement
+Art. 10 al. 6
 révisé totalement
+Art. 10 al. 7
 révisé totalement
+Art. 11 al. 1
 modifié
+Art. 11 al. 2
 révisé totalement
+Art. 11 al. 3
 révisé totalement
+Art. 12 al. 3
 révisé totalement
+Art. 12 al. 4
 révisé totalement
+Art. 13 al. 1
 modifié
+Art. 13 al. 2
 modifié
-
-Adoption
-14.12.2021
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
-31.01.2022
+Art. 10 al. 2, Tableau, renommé
+"Fr. 840"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 700"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 560"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 420"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 280"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 840"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 700"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 560"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 420"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 280"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1300" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1400" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1500" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1600" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1700" /
+"Montant de l'avance"
 
 13
 
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+
+Source (ROF depuis 2002)
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
+01.01.2023
+
+2022_145
+
 2021_184
 2022_006
 2022_006
@@ -1039,3 +1055,224 @@ Adoption
 2022_006
 2022_006
 2022_006
+2022_145
+
+212.4.11
+
+Contributions d'entretien, aide au recouvrement et avance – O
+Tableau des modifications – Par article
+Elément touché
+
+Type de
+modification
+Acte
+acte de base
+Art. 10 al. 1
+modifié
+Art. 10 al. 2
+révisé totalement
+Art. 10 al. 2, Tableau, renommé
+"Fr. 840"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 700"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 560"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 420"
+Art. 10 al. 2, Tableau, renommé
+"Fr. 280"
+Art. 10 al. 3
+révisé totalement
+Art. 10 al. 4
+révisé totalement
+Art. 10 al. 4, Tableau, renommé
+"Fr. 840"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 700"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 560"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 420"
+Art. 10 al. 4, Tableau, renommé
+"Fr. 280"
+Art. 10 al. 5
+révisé totalement
+Art. 10 al. 6
+révisé totalement
+Art. 10 al. 7
+révisé totalement
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1300" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1400" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1500" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1600" /
+"Montant de l'avance"
+Art. 10 al. 7, Tableau, modifié
+"Jusqu'à Fr. 1700" /
+"Montant de l'avance"
+Art. 11 al. 1
+modifié
+Art. 11 al. 2
+révisé totalement
+Art. 11 al. 3
+révisé totalement
+Art. 12 al. 3
+révisé totalement
+Art. 12 al. 4
+révisé totalement
+Art. 13 al. 1
+modifié
+Art. 13 al. 2
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+14.12.2021
+31.01.2022
+31.01.2022
+20.12.2022
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+31.01.2022
+31.01.2022
+20.12.2022
+
+01.01.2022
+01.01.2022
+01.01.2023
+
+2022_006
+2022_006
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+31.01.2022
+31.01.2022
+31.01.2022
+20.12.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+
+2022_006
+2022_006
+2022_006
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+20.12.2022
+
+01.01.2023
+
+2022_145
+
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2022_006
+2022_006
+2022_006
+2022_006
+2022_006
+2022_006
+2022_006
+
+14
+
+2021_184
+2022_006
+2022_006
+2022_145
