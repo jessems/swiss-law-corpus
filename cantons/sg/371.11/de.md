@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/185121/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14554"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über die
 Familienzulagen
-vom 5. Dezember 2017 (Stand 1. Januar 2018)
+vom 5. Dezember 2017 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -89,11 +89,14 @@ Personalamt geführt.
 
 Der Familienausgleichskasse für das Staatspersonal gehören an:
 a) der Kanton als Arbeitgeber der Mitarbeiterinnen und Mitarbeiter von Departementen und Staatskanzlei sowie von Gerichten und anderen Justizbehörden;
-b) Arbeitgeberinnen und Arbeitgeber, soweit diese am 27. Juni 2017 die Lohnverwaltung und die Lohnauszahlung dem Kanton übertragen haben. Wird die
-Lohnverwaltung und die Lohnauszahlung nicht mehr durch den Kanton
-wahrgenommen, richtet sich die Kassenzugehörigkeit nach Art. 8 des Einführungsgesetzes zur Bundesgesetzgebung über die Familienzulagen vom 27. Juni
-20176.
+b)* weitere Arbeitgeberinnen und Arbeitgeber nach Art. 2 und Art. 9 des Personalgesetzes vom 25. Januar 20116, soweit diese ihr am 27. Juni 2017 bereits
+angeschlossen waren.
 3
+
+Selbständige öffentlich-rechtliche Anstalten, die Nachfolgeorganisationen von
+Arbeitgeberinnen oder Arbeitgebern nach Abs. 3 Bst. b dieser Bestimmung sind,
+können sich der Familienausgleichskasse für das Staatspersonal anschliessen.*
+4
 
 Art. 4
 
@@ -117,7 +120,7 @@ welche die betroffenen Arbeitnehmerinnen und Arbeitnehmer übernehmen, übertrag
 
 Art. 4 EG-FamZG.
 sGS 371.1.
-sGS 371.1.
+sGS 143.1.
 Art. 14 der eidgV über die Familienzulagen vom 31. Oktober 2007, SR 836.21.
 
 371.11
@@ -251,27 +254,53 @@ sGS 371.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3, Abs. 3, b)
+Art. 3, Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
 nGS-Fundstelle
 2018-011
+2022-052
+2022-052
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 05.12.2017
+27.09.2022
+27.09.2022
+
+Vollzugsbeginn
 01.01.2018
+01.01.2023
+01.01.2023
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+
+nGS-Fundstelle
+2018-011
+2022-052
+2022-052
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 05.12.2017
-01.01.2018
-Erlass
+27.09.2022
+27.09.2022
 
 6
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+01.01.2018
+01.01.2023
+01.01.2023
 
-nGS-Fundstelle
-2018-011
+Bestimmung
+Erlass
+Art. 3, Abs. 3, b)
+Art. 3, Abs. 4
