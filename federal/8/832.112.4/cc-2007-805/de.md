@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/805"
 title: "Verordnung vom 7. November 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung (VPVK)"
 short: "VPVK"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/805/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2007-805-20160101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/805/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-805-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Bundesbeitrag zur Prämien-<br>verbilligung in der Krank
 
 (VPVK)
 
-vom 7. November 2007 (Stand am 1. Januar 2016)
+vom 7. November 2007 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -52,7 +52,7 @@ Der Versichertenbestand (V) entspricht dem durchschnittlichen Bestand der folgen
 - a. Versicherte mit Wohnsitz oder Aufenthalt in der Schweiz; und
 - b. Versicherte mit Wohnsitz oder Aufenthalt im Ausland nach den Artikeln 4 und 5 der Verordnung vom 27. Juni 1995[^2] über die Krankenversicherung.
 
-<sup>4</sup> In den Versichertenbestand nach Absatz 3 werden die Versicherungspflichtigen mit Wohnsitz in einem EU- oder EFTA-Staat nicht eingerechnet.
+<sup>4</sup> In den Versichertenbestand nach Absatz 3 werden die Versicherungspflichtigen mit Wohnsitz in einem Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelsassoziation oder im Vereinigten Königreich nicht eingerechnet.[^3]
 
 <sup>5</sup> Der Versichertenbestand für das Jahr x wird geschätzt (Vestx), indem der aktuellste bekannte Versichertenbestand mit der Entwicklungsrate der zwei letzten Jahre nach folgender Formel um zwei Jahre hochgerechnet wird:
 
@@ -89,7 +89,7 @@ Der Anteil der einzelnen Kantone am Bundesbeitrag wird aufgrund folgender Massza
 
 <sub>[Bild]</sub>
 
-<sup>4bis</sup> Im Fall eines Ausgleichs von zu hohen Prämieneinnahmen nach Artikel 17 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^3] zieht es 7,5 Prozent vom nach Absatz 4 berechneten Kantonsanteil ab. Das Eidgenössische Departement des Innern kann festlegen, wie der Abzug zu berechnen ist.[^4]
+<sup>4bis</sup> Im Fall eines Ausgleichs von zu hohen Prämieneinnahmen nach Artikel 17 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^4] zieht es 7,5 Prozent vom nach Absatz 4 berechneten Kantonsanteil ab. Das Eidgenössische Departement des Innern kann festlegen, wie der Abzug zu berechnen ist.[^5]
 
 <sup>5</sup> Es veröffentlicht jeweils im Oktober die Aufteilung des Bundesbeitrags auf die Kantone für das folgende Jahr.
 
@@ -109,11 +109,11 @@ Der Bundesbeitrag wird im laufenden Jahr in drei Raten ausbezahlt.
 
 <sup>1</sup> Die Kantone haben mit der Abrechnung einen Bericht einzureichen, der Auskunft gibt über Zeitpunkt und Umfang der Revision, die Feststellungen, zu denen die Revision geführt hat, und die daraus zu ziehenden Schlüsse.
 
-<sup>2</sup> Das BAG prüft im Sinne von Artikel 25 des Subventionsgesetzes vom 5. Oktober 1990[^5] (SuG), ob der Bundesbeitrag gesetzeskonform verwendet wird.
+<sup>2</sup> Das BAG prüft im Sinne von Artikel 25 des Subventionsgesetzes vom 5. Oktober 1990[^6] (SuG), ob der Bundesbeitrag gesetzeskonform verwendet wird.
 
 ###### Art. 7 Rückerstattung, Kürzung und Aufschub von Beitragszahlungen
 
-<sup>1</sup> Zu Unrecht ausbezahlte Beiträge sind nach den Artikeln 28 und 30 SuG[^6] zurückzuerstatten.
+<sup>1</sup> Zu Unrecht ausbezahlte Beiträge sind nach den Artikeln 28 und 30 SuG[^7] zurückzuerstatten.
 
 <sup>2</sup> Ist eine Abrechnung unvollständig oder fehlerhaft oder wurden die Vorschriften des KVG, dieser Verordnung oder der darauf gestützten Weisungen nicht beachtet, so können bis zur Behebung der Mängel Beiträge nach Artikel 28 Absatz 2 SuG gekürzt oder teilweise zurückgefordert werden.
 
@@ -125,13 +125,13 @@ Der Bundesbeitrag wird im laufenden Jahr in drei Raten ausbezahlt.
 
 ###### Art. 9 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 12. April 1995[^7] über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 12. April 1995[^8] über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung wird aufgehoben.
 
-<sup>2</sup> …[^8]
+<sup>2</sup> …[^9]
 
 ###### Art. 10 Übergangsbestimmungen
 
-<sup>1</sup> Kantone, die im letzten Jahr vor dem Inkrafttreten dieser Verordnung das Maximum der Bundesbeiträge beantragt haben, können Differenzen zwischen den nach Artikel 5 der Verordnung vom 12. April 1995[^9] über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung (altVPVK) beantragten und den tatsächlich ausbezahlten Beiträgen auf das folgende Jahr übertragen.
+<sup>1</sup> Kantone, die im letzten Jahr vor dem Inkrafttreten dieser Verordnung das Maximum der Bundesbeiträge beantragt haben, können Differenzen zwischen den nach Artikel 5 der Verordnung vom 12. April 1995[^10] über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung (altVPVK) beantragten und den tatsächlich ausbezahlten Beiträgen auf das folgende Jahr übertragen.
 
 <sup>2</sup> Es dürfen nur Differenzbeträge übertragen werden, die sich aufgrund von Abweichungen zwischen den beantragten und den tatsächlich ausbezahlten Beiträgen ergeben. Es dürfen höchstens 10 Prozent der beantragten Bundesbeiträge übertragen werden. Übertragene Beträge, die nicht innerhalb des Jahres nach dem Inkrafttreten dieser Verordnung verwendet werden, müssen zurückerstattet werden.
 
@@ -143,10 +143,11 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 [^1]: SR 832.10
 [^2]: SR 832.102
-[^3]: SR 832.12
-[^4]: Eingefügt durch Anhang Ziff. 5 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^5]: SR 616.1
+[^3]: Fassung gemäss Ziff. I 4 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^4]: SR 832.12
+[^5]: Eingefügt durch Anhang Ziff. 5 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 [^6]: SR 616.1
-[^7]: [AS 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 Anhang 3 Ziff. 13]
-[^8]: Die Änderung kann unter AS 2007 6071 konsultiert werden.
-[^9]: [AS 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 Anhang 3 Ziff. 13]
+[^7]: SR 616.1
+[^8]: [AS 1995 1377; 1996 1978; 2001 141, 2314; 2002 927, 3913; 2006 1945 Anhang 3 Ziff. 13]
+[^9]: Die Änderung kann unter AS 2007 6071 konsultiert werden.
+[^10]: [AS 1995 1377; 1996 1978; 2001 141, 2314; 2002 927, 3913; 2006 1945 Anhang 3 Ziff. 13]
