@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.28.56"
 title: "Verordnung über die Gebühren des Tiefbauamts"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/220161/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4478"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.28.56
 Ordonnance fixant les émoluments du Service des ponts et
 chaussées
-du 16.12.2003 (version entrée en vigueur le 01.05.2016)
+du 16.12.2003 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu le tarif du 9 janvier 1968 des émoluments administratifs;
@@ -27,7 +27,7 @@ La présente ordonnance fixe les émoluments du Service des ponts et chaussées 
 a) demande de permis de construire, plan d'aménagement local, plan
 d'aménagement de détail, remaniements parcellaires, plans généraux
 d'évacuation des eaux;
-b) plan de route (aménagement de routes communales, trottoirs, etc.);
+b) plan d'infrastructure de mobilité
 c) signalisation routière;
 d) réclames routières;
 e) autorisation d'utilisation du domaine public des routes ou de ses dépendances;
@@ -63,7 +63,8 @@ l'administration générale de l'activité ainsi que le traitement du dossier ne
 2
 L'émolument de base est fixé comme il suit (par cas):
 a) plan d'aménagement local, plan d'aménagement de détail, remaniements
-parcellaires, plans généraux d'évacuation des eaux, plan de route (aménagement de routes communales, trottoirs, etc.): Fr. 300
+parcellaires, plans généraux d'évacuation des eaux, plan d'infrastructure
+de mobilité: Fr. 300
 b) demande de permis de construire, pour un dossier supérieur à 20'000
 francs: Fr. 300
 c) demande de permis de construire, pour un dossier inférieur à 20'000
@@ -127,14 +128,20 @@ Elément touché
 16.12.2003
 12.09.2016
 12.09.2016
+20.12.2022
+20.12.2022
 
 Acte
 Art. 1
 Art. 4
+Art. 1 al. 1, b)
+Art. 4 al. 2, a)
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 modifié
 
@@ -143,6 +150,8 @@ vigueur
 01.01.2004
 01.05.2016
 01.05.2016
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -150,33 +159,45 @@ Entrée en
 vigueur
 01.01.2004
 01.05.2016
+01.01.2023
 01.05.2016
+01.01.2023
 
 Source (ROF depuis 2002)
 
 2003_192
 2016_111
 2016_111
+2022_147
+2022_147
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1
+Art. 1 al. 1, b)
 Art. 4
+Art. 4 al. 2, a)
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 modifié
 
 Adoption
 16.12.2003
 12.09.2016
+20.12.2022
 12.09.2016
+20.12.2022
 
 4
 
 2003_192
 2016_111
+2022_147
 2016_111
+2022_147

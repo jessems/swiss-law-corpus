@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.28.56"
 title: "Verordnung über die Gebühren des Tiefbauamts"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/220161/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4478"
 format: "pdf"
 ---
 
 122.28.56
 Verordnung über die Gebühren des Tiefbauamts
-vom 16.12.2003 (Fassung in Kraft getreten am 01.05.2016)
+vom 16.12.2003 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Tarif vom 9. Januar 1986 der Verwaltungsgebühren;
@@ -24,7 +24,7 @@ Art. 1
 Diese Verordnung regelt die Gebühren des Tiefbauamts (TBA) für folgende
 Verrichtungen:
 a) Baubewilligungsgesuch, Ortsplanung, Detailbebauungsplan, Güterumlegung, genereller Entwässerungsplan;
-b) Strassenplan (Ausbau von Gemeindestrassen, Trottoirs usw.);
+b) Mobilitätsinfrastrukturplan;
 c) Strassensignalisation;
 d) Strassenreklamen;
 e) Nutzungsbewilligung für öffentliche Strassen oder deren Zubehör;
@@ -59,8 +59,7 @@ Art. 4
 Die Grundgebühr umfasst die Kosten für die Dossiereröffnung, für die allgemeine Verwaltung der Angelegenheit sowie für die Ausführung der erforderlichen Arbeiten zur Bearbeitung des Dossiers während nicht mehr als einer Arbeitsstunde.
 2
 Die Grundgebühr beträgt für (pro Fall):
-a) Ortsplanungen, Detailbebauungspläne, Güterumlegungen, generelle
-Entwässerungspläne, Strassenplanungen (Ausbau von Gemeindestrassen, Trottoirs usw.): Fr. 300
+a) Ortsplanung, Detailbebauungsplan, Güterumlegung, genereller Entwässerungsplan, Mobilitätsinfrastrukturplan: Fr. 300
 b) Baubewilligungsgesuche für Dossiers, deren projektierte Arbeiten über
 20'000 Franken liegen: Fr. 300
 c) Baubewilligungsgesuche für Dossiers, deren projektierte Arbeiten unter
@@ -85,16 +84,15 @@ Grundlage der tatsächlich aufgewendeten Zeit berechnet und auf die nächste
 halbe Stunde aufgerundet.
 2
 Je Stunde werden 75 Franken berechnet.
-
+Art. 6
+1
+Die Kosten einer Inspektion vor Ort betragen pro Mitarbeiter und Ortsbesichtigung 75 Franken.
 2
 
 122.28.56
 
 Tiefbauamt, Gebühren – V
 
-Art. 6
-1
-Die Kosten einer Inspektion vor Ort betragen pro Mitarbeiter und Ortsbesichtigung 75 Franken.
 Art. 7
 1
 Für die Ausarbeitung besonderer Dokumente, wie Eintragungen von Abweichungsbestimmungen ins Grundbuch oder Veröffentlichungen im Amtsblatt
@@ -121,51 +119,71 @@ Beschluss
 16.12.2003
 12.09.2016
 12.09.2016
+20.12.2022
+20.12.2022
 
 Berührtes Element
 Erlass
 Art. 1
 Art. 4
+Art. 1 Abs. 1, b)
+Art. 4 Abs. 2, a)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2004
 01.05.2016
 01.05.2016
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2003_192
 2016_111
 2016_111
+2022_147
+2022_147
 
 Inkrafttreten
 01.01.2004
 01.05.2016
+01.01.2023
 01.05.2016
+01.01.2023
 
 Quelle (ASF seit 2002)
 2003_192
 2016_111
+2022_147
 2016_111
+2022_147
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
+Art. 1 Abs. 1, b)
 Art. 4
+Art. 4 Abs. 2, a)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 geändert
 
 Beschluss
 16.12.2003
 12.09.2016
+20.12.2022
 12.09.2016
+20.12.2022
 
 4
