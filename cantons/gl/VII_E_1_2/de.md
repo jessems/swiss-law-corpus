@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII E/1/2"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/194173/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7227"
 format: "pdf"
 ---
 
 VII E/1/2
 Verordnung zum Energiegesetz
-Vom 27. Juni 2001 (Stand 1. Januar 2010)
+Vom 27. Juni 2001 (Stand 1. Januar 2023)
 
 Der Landrat erlässt,
 gestützt auf die Artikel 3 (neu nummeriert: 5) Absatz 5, 6 (8) Absatz 3 (aufgehoben), 12 Absatz 3, 18 Absatz 4 (aufgehoben), 25 (51) und 29 Absatz 2(aufgehoben) des Energiegesetzes vom 7. Mai 20001),
@@ -27,43 +27,40 @@ Die Anforderungen dieser Verordnung gelten bei:
 a. *
 Neubauten, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
 b. *
-Umbauten und Umnutzungen von bestehenden Bauten, welche
+Umbauten und Umnutzungen von bestehenden Gebäuden, welche
 beheizt, belüftet, gekühlt oder befeuchtet werden, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind;
-c.
-Neuinstallationen haustechnischer Anlagen zur Aufbereitung und
-Verteilung von Wärme, Kälte, Warmwasser und Raumluft, auch
-wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig
-sind;
-d.
-Erneuerung, Umbau oder Änderung haustechnischer Anlagen,
+c. *
+Neuinstallationen gebäudetechnischer Anlagen, auch wenn diese
+Massnahmen baurechtlich nicht bewilligungspflichtig sind;
+d. *
+Erneuerung, Umbau oder Änderung gebäudetechnischer Anlagen,
 auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind.
 2
 Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen, gelten, ausser in Bagatellfällen, als Neubauten und haben die Anforderungen für Neubauten zu erfüllen.
 3
-Die Baubewilligungsbehörde beziehungsweise, bei Massnahmen ohne
-Baubewilligungspflicht, die zuständige kantonale Verwaltungsbehörde kann
-die Anforderungen in den Fällen von Absatz 1 Buchstaben b–d reduzieren,
-wenn dadurch ein öffentliches Interesse besser geschützt werden kann. *
+Die zuständige Behörde kann die Anforderungen in den Fällen von Absatz 1 Buchstaben b–d reduzieren, wenn dadurch ein öffentliches Interesse
+besser geschützt werden kann. *
+1
+
+Art. 2
+
+Begriffe
+
+Der Regierungsrat umschreibt die Begriffe Baute/Gebäude, Anlage, Ausstattungen und Ausrüstungen/Gebäudetechnische Anlagen, vom Umbau
+oder von der Umnutzung betroffene Bauteile sowie weitere Begriffe in seinen Ausführungsbestimmungen2). *
 1
 
 1)
+2)
 
 GS VII E/1/1
+GS VII E/1/2/1
 
 SBE IX/6 309
 
 1
 
 VII E/1/2
-Art. 2
-
-Begriffe
-
-Der Regierungsrat umschreibt die Begriffe Baute/Gebäude, Anlage, Ausstattungen und Ausrüstungen/Haustechnische Anlagen, vom Umbau oder
-von der Umnutzung betroffene Bauteile sowie weitere Begriffe in seinen
-Ausführungsbestimmungen2).
-1
-
 Art. 3
 
 Stand der Technik
@@ -71,10 +68,9 @@ Stand der Technik
 Die gemäss dieser Verordnung notwendigen energetischen und raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu planen und
 auszuführen. Soweit Gesetz und Verordnung nichts anderes bestimmen,
 gelten als Stand der Technik die Anforderungen und Rechenmethoden der
-geltenden Normen und Empfehlungen der Fachorganisationen und der Konferenz Kantonaler Energiedirektoren/Energiefachstellenkonferenz (EnDK/
-EnFK). Diese werden regelmässig vom Regierungsrat bezeichnet und öffentlich publiziert. *
+geltenden Normen, Merkblätter, Vollzugshilfen und Empfehlungen der Fachorganisationen und der Konferenz Kantonaler Energiedirektoren/Energiefachstellenkonferenz (EnDK/EnFK). Diese werden regelmässig von der zuständigen Behörde bezeichnet und öffentlich bekannt gemacht. *
 2
-Er kann diese Aufgabe dem zuständigen Departement übertragen. *
+…*
 1
 
 Art. 4
@@ -84,7 +80,7 @@ Ausnahmen
 Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der
 Bestimmungen des Gesetzes oder seiner Ausführungsbestimmungen eine
 unverhältnismässige Härte, so kann die für eine energierechtliche Bewilligung zuständige Behörde beziehungsweise die Baubewilligungsbehörde
-Ausnahmen von einzelnen Vorschriften gewähren, wenn dadurch keine öffentlichen Interessen verletzt werden. *
+Ausnahmen von einzelnen Vorschriften gewähren, wenn dadurch keine öffentlichen Interessen oder überwiegenden privaten Interessen verletzt werden. *
 2
 Vorbehältlich ausdrücklicher anderweitiger Regelung besteht kein Anspruch auf Gewährung von Ausnahmen.
 3
@@ -101,17 +97,25 @@ Art. 5
 
 Anforderungen und Nachweis
 
-Der Regierungsrat regelt in seinen Ausführungsbestimmungen die Anforderungen und den Nachweis für den Wärmeschutz von Gebäuden.
+Der Regierungsrat regelt die Anforderungen und den Nachweis für den
+sommerlichen und winterlichen Wärmeschutz von Gebäuden. *
+1
+
+Art. 5a *
+
+Wärmebedarf von Neubauten
+
+Der Regierungsrat bestimmt die Anforderungen, die Berechnungsregeln
+sowie die möglichen Standardlösungskombinationen an den Energieeinsatz.
+2
+Er berücksichtigt dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Beschattung und Quartiersituationen.
 1
 
 Art. 6 *
-2)
 
 2
 
-……
-
-GS VII E/1/2/1
+…
 
 VII E/1/2
 Art. 7
@@ -121,51 +125,111 @@ Kühlräume
 Der Regierungsrat erlässt die erforderlichen Bestimmungen für Kühl- und
 Tiefkühlräume über den mittleren Wärmezufluss durch umschliessende Bauteile, über die Berechnung der Auslegungstemperatur sowie über die Umgebungstemperaturen.
 2
-Er kann für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen
-geringere Anforderungen vorsehen.
+Er kann für Kühl- und Tiefkühlräume mit weniger als 30 Kubikmeter Nutzvolumen geringere Anforderungen vorsehen. *
 1
 
 Art. 8
 
-Gewächshäuser
+Gewächshäuser und beheizte Traglufthallen *
 
-Der Regierungsrat bestimmt die Anforderungen an gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder
-Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht
-erhalten werden müssen.
+Der Regierungsrat bestimmt die Anforderungen an gewerbliche und landwirtschaftliche Gewächshäuser sowie für beheizte Traglufthallen. *
 1
 
-1.3. Anforderungen an haustechnische Anlagen
-Art. 9 *
+1.3. Gebäudetechnische Anlagen *
+Art. 9–9a * …
+Art. 9b *
 
-Wassererwärmer und Wärmespeicher
+Eigenstromerzeugung von Neubauten
 
-Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
-Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 1 nicht
-unterschreiten.
+Der Regierungsrat bestimmt die Anforderungen und die Berechnungsregeln für die Eigenstromerzeugung von Neubauten.
+1
+
+Art. 9c *
+
+Elektrizitätsbedarf
+
+Der Regierungsrat regelt die Anforderungen und den Nachweis für den
+Elektrizitätsbedarf der Beleuchtung bei Neubauten, Umbauten und Umnutzungen. Davon ausgenommen sind Wohnbauten oder Teile davon.
+1
+
+Art. 9d *
+
+Ortsfeste elektrische Widerstandsheizungen
+
+Eine Heizung gilt als Zusatzheizung, wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann.
 2
-Der Neueinbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers ist in Wohnbauten nur erlaubt, wenn
-a.
-das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird
-oder
-b.
-das Brauchwarmwasser primär mittels erneuerbarer Energie oder
-nicht anders nutzbarer Abwärme erwärmt wird.
+Notheizungen bei Wärmepumpen dürfen insbesondere für Aussentemperaturen unter der Auslegetemperatur eingesetzt werden.
 3
-Der Ersatz einzelner bestehender Wassererwärmer gilt nicht als Neueinbau.
+Notheizungen bei handbeschickten Holzheizungen sind bis zu einer Leistung von 50 Prozent des Leistungsbedarfs zulässig.
+4
+Der Regierungsrat legt die Übergangsfrist fest und regelt die Befreiungen.
 1
 
-Art. 9a *
+Art. 9e *
+
+Wärmeerzeugerersatz
+
+Der Ersatz des Wärmeerzeugers in bestehenden Gebäuden mit Wohnnutzung benötigt eine Bewilligung der zuständigen Behörde.
+2
+Nach dem Ersatz des Wärmeerzeugers in bestehenden Bauten mit Wohnnutzung dürfen durch die Wärmeerzeugung keine CO₂-Emissionen aus fossilen Brennstoffen abgegeben werden, falls dies aufgrund der Lage und
+Konstruktion sowie technisch möglich ist.
+1
+
+3
+
+VII E/1/2
+Die Anforderung gemäss Artikel 14d des Gesetzes gilt als erfüllt, wenn eine
+(oder eine Kombination) der folgenden Standardlösungen als Hauptwärmeerzeuger fachgerecht ausgeführt wird:
+a.
+Holzfeuerung (Stückholz, Schnitzel, Pellets);
+b.
+Wärmepumpe mit Erdsonde, Wasser oder Aussenluft;
+c.
+Anschluss an ein Fern- oder Nahwärmenetz, sofern mit dem Netz
+Wärme aus KVA, Abwärme oder erneuerbaren Energien verteilt
+wird; der Mindestanteil an erneuerbaren Energien muss im fünfjährigen Durchschnitt 75 Prozent betragen;
+d.
+Heizung, die mit erneuerbaren oder synthetisch – mittels erneuerbaren Stroms – hergestellten flüssigen oder gasförmigen Brennstoffen betrieben wird. Beim Verbrennen darf kein fossiles CO₂
+freigesetzt werden;
+e.
+thermische Sonnenkollektoren.
+4
+Ist der Ersatz durch eine fossilfrei betriebene Heizung technisch nicht möglich, so müssen gebäudetechnische Ersatzmassnahmen zur Erhöhung der
+Energieeffizienz realisiert werden.
+5
+Der Regierungsrat regelt die Details der Standardlösungen sowie die Ausnahmen und legt die Kriterien für Ersatzmassnahmen fest.
+6
+Ist ein Anschluss an ein Fern- oder Nahwärmenetz innert 20 Jahren absehbar, so können für den befristeten Ersatz des Wärmeerzeugers Übergangslösungen gewährt werden. Die Anschlussabsicht ist durch einen Vertrag
+oder Vorvertrag mit dem Wärmenetzbetreiber nachzuweisen. Der Anschluss
+muss zwingend erfolgen, sobald er möglich ist.
+7
+Die Übergangslösung ist umgehend stillzulegen und auszubauen.
+8
+Ist innert 20 Jahren kein Anschluss erfolgt, ist eine Standardlösung gemäss Absatz 3 umzusetzen.
+3
+
+Art. 9f *
+
+Elektro-Wassererwärmer
+
+Wassererwärmer sind für eine Betriebstemperatur von maximal 60 Grad
+Celsius auszulegen.
+2
+Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen
+oder aus hygienischen Gründen höher sein muss.
+3
+Der Regierungsrat regelt die Befreiungen.
+1
+
+Art. 9g *
 
 Wärmeerzeugung
 
-Mit fossilen Brennstoffen betriebene Heizkessel bei Neubauten mit einer
-Absicherungstemperatur von weniger als 110 °C müssen die Kondensationswärme ausnützen können.
-2
-Die gleiche Anforderung gilt beim Ersatz einer Wärmeerzeugungsanlage,
-soweit es technisch möglich und der Aufwand verhältnismässig ist.
+Mit fossilen Brennstoffen betriebene Heizkessel mit einer Absicherungstemperatur von weniger als 110 Grad Celsius müssen beim Ersatz der Wärmeerzeugungsanlage die Kondensationswärme ausnützen können, sofern
+es technisch möglich ist.
 1
 
-3
+4
 
 VII E/1/2
 Art. 10
@@ -173,11 +237,12 @@ Art. 10
 Wärmeverteilung und -abgabe
 
 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
-dürfen bei der massgebenden Auslegetemperatur höchstens 50 °C, bei
-Fussbodenheizungen höchstens 35 °C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen. *
+dürfen bei der massgebenden Auslegetemperatur höchstens 50 Grad Celsius, bei Fussbodenheizungen höchstens 35 Grad Celsius betragen. Ausgenommen sind Hallenheizungen mit Bandstrahler sowie Heizungssysteme für
+Gewächshäuser und dergleichen, sofern diese nachgewiesenermassen eine
+höhere Vorlauftemperatur benötigen. *
 2
 Der Regierungsrat erlässt die weiteren Bestimmungen, insbesondere über
-die Dämmstärken von Leitungen, Armaturen und Pumpen bei der Wärmeverteilung und -abgabe.
+die Dämmstärken von Leitungen, Armaturen und Pumpen bei der Wärmeverteilung und -abgabe und den Regeleinrichtungen. *
 1
 
 Art. 11
@@ -196,43 +261,37 @@ Lüftungstechnische Anlagen
 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad
 nach dem Stand der Technik aufweist. *
 2
-Der Regierungsrat erlässt insbesondere Bestimmungen über
-a.
-die kontrollierte Zuführung der Ersatzluft, die Wärmerückgewinnung und die Nutzung der Wärme der Abluft sowie
-b.
-über die Luftgeschwindigkeiten in lüftungstechnischen Anlagen.
+Der Regierungsrat erlässt insbesondere Bestimmungen über: *
+a. *
+die kontrollierte Zuführung der Ersatzluft, die Wärmerückgewinnung und die Nutzung der Wärme der Abluft;
+b. *
+die Luftgeschwindigkeiten in lüftungstechnischen Anlagen;
+c. *
+die Wärmedämmung von lüftungstechnischen Anlagen.
 1
 
 Art. 13
 
-Bedarfsnachweis für Anlagen zur Kühlung und/oder Befeuchtung
+Kühlen, Be- und Entfeuchten *
 
-Der Bedarf für eine Kühlung oder Befeuchtung bestimmter Räume ist gegeben, wenn trotz baulicher Massnahmen angemessene Komfortbedingungen oder die einem allfälligen speziellen Verwendungszweck entsprechenden Raumklimabedingungen nicht sichergestellt werden können. Die
-massgebenden baulichen Massnahmen, die durch den Regierungsrat bestimmt werden, sind bei bestehenden Gebäuden zu realisieren, soweit sie
-technisch möglich sind, der Aufwand wirtschaftlich tragbar ist und keine
-überwiegenden Interessen des Denkmalschutzes entgegenstehen.
+Klimaanlagen für die Aufrechterhaltung des Komforts sind in bestehenden
+Bauten so zu erstellen, dass entweder: *
+a. *
+der elektrische Leistungsbedarf für die Medienförderung und die
+Medienaufbereitung inklusive allfälliger Kühlung, Befeuchtung,
+Entfeuchtung und Wasseraufbereitung zwölf Watt pro Quadratmeter nicht überschreitet; oder
+b. *
+die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung nach dem Stand der Technik ausgelegt sind sowie
+die Planung und der Betrieb einer allfälligen Befeuchtung nach
+dem Stand der Technik erfolgen.
 2
-Kein Bedarfsnachweis ist erforderlich für:
-a.
-die Kühlung, wenn die gesamte Kälteleistung eines Gebäudes
-20 kW nicht übersteigt;
-b.
-die Kühlung, wenn die Kälteleistung mit erneuerbaren Energien
-bereitgestellt wird;
-c.
-die Kühlung, wenn die spezifische elektrische Leistung für Kälteerzeugung und Medienförderung zusammen 5 Watt pro Quadratmeter gekühlter Nutzfläche nicht übersteigt;
+…*
 1
 
-4
+5
 
 VII E/1/2
-d.
-e.
-
-die Befeuchtung, wenn die dafür notwendige gesamte Heizleistung 20 kW nicht übersteigt;
-Bauten, die den Minergie-Standard erfüllen.
-
-1.4. Verbrauchsabhängige Heizkostenabrechnung
+1.4. Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung *
 Art. 14
 
 Abrechnung
@@ -252,11 +311,7 @@ Art. 15 *
 Befreiung bei Neubauten und bei wesentlichen Erneuerungen
 
 Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmeverbrauchs
-befreit sind Bauten und Gebäudegruppen:
-a.
-deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger als 20 Watt pro m² Energiebezugsfläche beträgt; oder
-b.
-die den Minergie-Standard einhalten.
+sind Gebäude und Gebäudegruppen befreit, deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger als 20 Watt pro Quadratmeter Energiebezugsfläche beträgt. *
 1
 
 Art. 16
@@ -288,7 +343,12 @@ Für Gebäude, die innert fünf Jahren abgebrochen werden, die selber oder
 deren Wärmeverteilung erheblich umgebaut werden, kann die Übergangsfrist um fünf Jahre verlängert werden. *
 1
 
-5
+Art. 16a * Wärmedämmung bei Flächenheizungen
+Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und
+der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 Watt pro Quadratmeter und Kelvin einzuhalten.
+1
+
+6
 
 VII E/1/2
 Art. 17 *
@@ -297,62 +357,76 @@ Art. 17 *
 
 Art. 18 *
 
-……
+…
 
-1.5. Dachrinnenheizungen *
-Art. 19
-1
+1.5. … *
+Art. 19 *
 
-Keiner Bewilligung bedarf die Installation von Dachrinnenheizungen.
+…
 
-1.6. Höchstanteil an nicht erneuerbaren Energien, Grossverbraucher *
-Art. 19a * Höchstanteil an nicht erneuerbaren Energien
-Der Regierungsrat erlässt in seiner Verordnung die Detailbestimmungen
-zur Berechnung des zulässigen Energiebedarfes und zum Nachweis mittels
-Standardlösungen.
-1
-
-Art. 19b * Grossverbraucher
-Der Regierungsrat erlässt in seiner Verordnung genauere Bestimmungen
-zur Zumutbarkeit von Massnahmen.
+1.6. Grossverbraucher *
+Art. 19a * …
+Art. 19b * Zumutbare Massnahmen/Vereinbarungen, Gruppen *
+Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind
+für Grossverbraucher tragbar, wenn sie dem Stand der Technik entsprechen
+sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit
+wesentlichen betrieblichen Nachteilen verbunden sind. *
 2
 Die zuständige Behörde kann im Rahmen der vorgegebenen Ziele im Sinne
 von Artikel 29 Absatz 2 des Gesetzes mit einzelnen oder mit Gruppen von
 Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinbaren. Dabei werden die Effizienz des Energieeinsatzes zum Zeitpunkt der Zielfestlegung und die absehbare technische und wirtschaftliche Entwicklung der
-Verbraucher mitberücksichtigt. Für die Dauer der Vereinbarung sind diese
-Grossverbraucher von der Einhaltung der Artikel 9, 10, 11, 12 dieser Verordnung bzw. der Artikel 9, 15, 21, 24 und 25 des Gesetzes sowie der Vorschriften über die Wärmedämmung bei lüftungstechnischen Anlagen, über Kühlen, Be- und Entfeuchten und die Grenzwerte des Elektrizitätsbedarfes der
-regierungsrätlichen Verordnung entbunden. Die zuständige Behörde kann
-die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+Verbraucher mitberücksichtigt. *
+2a
+Für die Dauer der Vereinbarung sind diese Grossverbraucher von der Einhaltung des Artikels 5a sowie der Artikel 9b–16a dieser Verordnung bzw. der
+Artikel 9, 14–14d, 17a–21a, 24, 25 und 28 des Gesetzes entbunden. Die zuständige Behörde kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden. *
 3
 Grossverbraucher können sich zu Gruppen zusammenschliessen. Sie organisieren sich selber und regeln die Aufnahme und den Ausschluss von Mitgliedern.
 1
 
 Art. 20 *
 
-6
+…
 
-……
+2. … *
+2a. Automation *
+Art. 21 *
+
+…
+
+7
 
 VII E/1/2
-2. …… *
-Art. 21
-Finanzhilfen können gewährt werden für Massnahmen betreffend:
-a.
-rationeller Energienutzung;
-b.
-Nutzung erneuerbarer Energien und Abwärme;
-c.
-Aus- und Weiterbildung im Energiebereich, insbesondere von
-Fachleuten;
-d.
-Information, Beratung und Marketing im Energiebereich.
+Art. 21a * Gebäudeautomation
+Neubauten der Kategorien III bis XII (SIA 380/1) ab einer bestimmten Energiebezugsfläche (EBF) sind mit Einrichtungen zur Gebäudeautomation auszurüsten.
 2
-Finanzhilfen zur rationellen Energieerzeugung sowie zur Nutzung von erneuerbaren Energien und Abwärme richten sich nach der eingesparten beziehungsweise nach der absetzbaren Energiemenge.
+Der Regierungsrat regelt in seinen Ausführungsbestimmungen die massgebende Energiebezugsfläche und die notwendigen Überwachungsfunktionen.
+1
+
+Art. 21b * Kantonale Energieplanung
+Der Regierungsrat erstattet dem Landrat alle zwei Jahre Bericht über den
+Stand der Energieplanung.
+2
+Gestützt auf die Ziele der langfristig anzustrebenden Entwicklung werden
+Entscheidungsgrundlagen für den Einsatz und die Förderung einzelner Energieträger, die überkommunale Energieversorgung, die Projektierung von Anlagen und für die sparsame Energieverwendung erarbeitet.
+1
+
+Art. 21c * Kommunale Energieplanung
+Die Gemeinden führen eine auf ihre Verhältnisse abgestimmte Energieplanung durch und prüfen allfällige Massnahmen.
+1
+
+Art. 21d * Vorbildfunktion öffentliche Hand, Gebäudestandard
+Bauten, die im Eigentum von Kanton und Gemeinden sind, haben die folgenden energetischen Standards zu erfüllen:
+a.
+Neubauten: Minergie-P-ECO oder vergleichbar;
+b.
+Umbauten/Sanierungen: Minergie oder vergleichbar, sofern dies
+technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
+2
+Abweichungen vom Standard oder der externen Zertifizierung sind in begründeten Ausnahmefällen möglich. Darüber befindet der Regierungsrat.
 3
-Die Beitragshöhe kann zur Vereinfachung aufgrund von Fläche oder installierter Leistungen bestimmt werden.
-4
-Die Zuständigkeit zur Gewährung von Finanzhilfen richtet sich nach dem
-Finanzhaushaltgesetz1). *
+Der Stromverbrauch von Bauten, die im Eigentum von Kanton und Gemeinden sind, wird im Vergleich des 5-Jahres-Mittelwerts 2011–2015 mit dem
+Zeitraum 2026–2030 um 20 Prozent gesenkt oder durch seit 2011 erstellte
+Stromerzeuger aus erneuerbaren Quellen gedeckt.
 1
 
 3. Weitere Bestimmungen *
@@ -363,14 +437,18 @@ Projektnachweis
 Für jede geplante energierelevante Massnahme ist der für eine energierechtliche Bewilligung zuständigen Behörde beziehungsweise der Baubewilligungsbehörde ein Projektnachweis einzureichen, mit dem belegt wird,
 dass die energierelevanten Vorschriften von Bund und Kanton eingehalten
 sind. Ein Minergie-Label gilt als Projektnachweis. *
-2
-Der Projektnachweis ist sowohl vom Bauherrn als auch vom Projektverantwortlichen zu unterzeichnen.
 1
+
+8
+
+VII E/1/2
+Der Projektnachweis ist sowohl vom Bauherrn als auch vom Projektverantwortlichen zu unterzeichnen.
+2
 
 Art. 23–24 *
 Art. 25
 
-……
+…
 
 Kommission für Energiefragen
 
@@ -382,23 +460,17 @@ Art. 25a * Erhebung der Wasserwerksteuer
 1
 2
 
-1)
-
 Die Wasserwerksteuer wird jeweils pro Kalenderjahr erhoben.
 Die Bemessung erfolgt anhand der Produktion.
 
-GS VI A/1/2
-
-7
-
-VII E/1/2
 Art. 26
 
 Bewilligungsgebühren
 
 Die Bewilligungsgebühren nach Artikel 5 Absatz 5 des Gesetzes betragen
 für Anlagen zur Gewinnung von Energie mit einer elektrischen Leistung von
-mehr als 200 kW oder einer thermischen Leistung von mehr als 1000 kW:
+mehr als 200 Kilowatt oder einer thermischen Leistung von mehr als
+1000 Kilowatt: *
 1.
 bis 1000 kW: 20 Franken/kW;
 2.
@@ -410,8 +482,10 @@ bis 1000 kW: 20 Franken/kW;
 2
 Bei Blockheizkraftwerken (Wärme-Kraftkoppelungsanlagen) ist die elektrische Leistung massgebend.
 3
-Für Anlagen, die vorwiegend der Selbstversorgung dienen, ermässigen
-sich die Ansätze um die Hälfte. Notstromgruppen sind gebührenfrei.
+Für Fotovoltaikanlagen, Wärme-Kraft-Koppelungsanlagen, Anlagen zur
+Nutzung der Abwärme der Kehrichtverbrennungsanlagen oder zur Nutzung
+von Wind ermässigen sich die Gebühren auf einen Viertel. Notstromgruppen
+sind gebührenfrei. *
 4
 Für die Berechnung der Gebühren ist die theoretische elektrische oder
 thermische Leistung, ohne Berücksichtigung von Wirkungsgraden, massgebend. Bei der Erweiterung einer bestehenden Anlage ist für die Berechnung
@@ -429,9 +503,14 @@ die weiteren erforderlichen Bestimmungen. Er folgt grundsätzlich den Mustervors
 Kantonaler Energiedirektoren.
 2
 Er regelt die Zuständigkeiten und bezeichnet die kantonale Energiefachstelle. *
-3–4
-…… *
 1
+
+9
+
+VII E/1/2
+3–4
+
+…*
 
 Art. 28
 
@@ -454,31 +533,26 @@ Minimale Dämmstärken bei Wassererwärmern sowie Warmwasser- und
 Wärmespeichern (Art. 9)
 1
 
-8
-
-VII E/1/2
-Speicherinhalt in Liter Dämmstärke bei λ > 0,03 W/
-mK bis λ ≤ 0,05 W/mK
+Speicherinhalt in Liter Dämmstärke bei λ > 0,03 W/mK Dämmstärke bei λ ≤
+bis λ ≤ 0,05 W/mK
+0,03 W/mK
 Bis 400
 110 mm
+90 mm
 > 400 bis 2000
 130 mm
+100 mm
 > 2000
 160 mm
-
-Dämmstärke bei λ ≤
-0,03 W/mK
-90 mm
-100 mm
 120 mm
 
-Datum des Inkrafttretens: 1. Juli 2001 1).
+Datum des Inkrafttretens: 1. Juli 20013).
 
-1)
+3)
 
 B des RR vom 12. Juli 2001
 
-9
+10
 
 VII E/1/2
 
@@ -863,7 +937,7 @@ eingefügt
 
 SBE XI/4 268
 
-10
+11
 
 VII E/1/2
 Beschluss
@@ -906,7 +980,570 @@ totalrevidiert
 
 SBE XI/4 268
 
-11
+31.08.2022
+
+01.01.2023
+
+Art. 21 Abs. 4
+
+geändert
+
+SBE 2022 39
+
+23.11.2022
+
+01.01.2023
+
+Art. 1 Abs. 1, b.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 1 Abs. 1, c.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 1 Abs. 1, d.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 1 Abs. 3
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 3 Abs. 2
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 5a
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 8
+
+Sachüberschrift geänd.
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Titel 1.3.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9a
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9b
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9c
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9d
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9e
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9f
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 9g
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 10 Abs. 2
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 12 Abs. 2
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 12 Abs. 2, a.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 12 Abs. 2, b.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 12 Abs. 2, c.
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 13
+
+Sachüberschrift geänd.
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 13 Abs. 1, a.
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 13 Abs. 1, b.
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 13 Abs. 2
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Titel 1.4.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 15 Abs. 1, a.
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 15 Abs. 1, b.
+
+aufgehoben
+
+SBE 2022 59
+
+12
+
+VII E/1/2
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+23.11.2022
+
+01.01.2023
+
+Art. 16a
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Titel 1.5.
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 19
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Titel 1.6.
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 19a
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 19b
+
+Sachüberschrift geänd.
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 19b Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 19b Abs. 2
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 19b Abs. 2a
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Titel 2a.
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 21
+
+aufgehoben
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 21a
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 21b
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 21c
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 21d
+
+eingefügt
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 26 Abs. 1
+
+geändert
+
+SBE 2022 59
+
+23.11.2022
+
+01.01.2023
+
+Art. 26 Abs. 3
+
+geändert
+
+SBE 2022 59
+
+13
 
 VII E/1/2
 
@@ -941,6 +1578,36 @@ geändert
 
 SBE XI/4 268
 
+Art. 1 Abs. 1, b.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 1 Abs. 1, c.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 1 Abs. 1, d.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
 Art. 1 Abs. 3
 
 15.02.2006
@@ -950,6 +1617,26 @@ Art. 1 Abs. 3
 geändert
 
 SBE IX/6 309
+
+Art. 1 Abs. 3
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 2 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
 
 Art. 3 Abs. 1
 
@@ -961,6 +1648,16 @@ geändert
 
 SBE XI/4 268
 
+Art. 3 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
 Art. 3 Abs. 2
 
 15.02.2006
@@ -970,6 +1667,16 @@ Art. 3 Abs. 2
 geändert
 
 SBE IX/6 309
+
+Art. 3 Abs. 2
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
 
 Art. 4 Abs. 1
 
@@ -981,6 +1688,16 @@ geändert
 
 SBE IX/6 309
 
+Art. 4 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
 Art. 4 Abs. 4
 
 15.02.2006
@@ -990,6 +1707,26 @@ Art. 4 Abs. 4
 geändert
 
 SBE IX/6 309
+
+Art. 5 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 5a
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
 
 Art. 6
 
@@ -1011,6 +1748,46 @@ geändert
 
 SBE IX/6 309
 
+Art. 7 Abs. 2
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 8
+
+23.11.2022
+
+01.01.2023
+
+Sachüberschrift geänd.
+
+SBE 2022 59
+
+Art. 8 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Titel 1.3.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
 Art. 9
 
 23.09.2009
@@ -1020,6 +1797,16 @@ Art. 9
 totalrevidiert
 
 SBE XI/4 268
+
+Art. 9
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
 
 Art. 9a
 
@@ -1031,6 +1818,76 @@ eingefügt
 
 SBE XI/4 268
 
+Art. 9a
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
+Art. 9b
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 9c
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 9d
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 9e
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 9f
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 9g
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
 Art. 10 Abs. 1
 
 23.09.2009
@@ -1041,6 +1898,26 @@ geändert
 
 SBE XI/4 268
 
+Art. 10 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 10 Abs. 2
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
 Art. 12 Abs. 1
 
 23.09.2009
@@ -1050,6 +1927,119 @@ Art. 12 Abs. 1
 geändert
 
 SBE XI/4 268
+
+14
+
+VII E/1/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 12 Abs. 2
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 12 Abs. 2, a.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 12 Abs. 2, b.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 12 Abs. 2, c.
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 13
+
+23.11.2022
+
+01.01.2023
+
+Sachüberschrift geänd.
+
+SBE 2022 59
+
+Art. 13 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 13 Abs. 1, a.
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 13 Abs. 1, b.
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 13 Abs. 2
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
+Titel 1.4.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
 
 Art. 14 Abs. 1
 
@@ -1080,6 +2070,36 @@ Art. 15
 totalrevidiert
 
 SBE XI/4 268
+
+Art. 15 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 15 Abs. 1, a.
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
+Art. 15 Abs. 1, b.
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
 
 Art. 16 Abs. 1
 
@@ -1121,6 +2141,16 @@ eingefügt
 
 SBE XI/4 268
 
+Art. 16a
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
 Art. 17
 
 15.02.2006
@@ -1151,6 +2181,26 @@ geändert
 
 SBE XI/4 268
 
+Titel 1.5.
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
+Art. 19
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
 Titel 1.6.
 
 23.09.2009
@@ -1160,6 +2210,16 @@ Titel 1.6.
 eingefügt
 
 SBE XI/4 268
+
+Titel 1.6.
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
 
 Art. 19a
 
@@ -1171,6 +2231,16 @@ eingefügt
 
 SBE XI/4 268
 
+Art. 19a
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
 Art. 19b
 
 23.09.2009
@@ -1180,6 +2250,46 @@ Art. 19b
 eingefügt
 
 SBE XI/4 268
+
+Art. 19b
+
+23.11.2022
+
+01.01.2023
+
+Sachüberschrift geänd.
+
+SBE 2022 59
+
+Art. 19b Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 19b Abs. 2
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 19b Abs. 2a
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
 
 Art. 20
 
@@ -1201,6 +2311,26 @@ geändert
 
 SBE XI/4 268
 
+Titel 2a.
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 21
+
+23.11.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 59
+
 Art. 21 Abs. 4
 
 15.02.2006
@@ -1210,6 +2340,69 @@ Art. 21 Abs. 4
 eingefügt
 
 SBE IX/6 309
+
+Art. 21 Abs. 4
+
+31.08.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 39
+
+15
+
+VII E/1/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 21a
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 21b
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 21c
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
+
+Art. 21d
+
+23.11.2022
+
+01.01.2023
+
+eingefügt
+
+SBE 2022 59
 
 Titel 3.
 
@@ -1271,6 +2464,26 @@ eingefügt
 
 SBE XI/4 268
 
+Art. 26 Abs. 1
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
+Art. 26 Abs. 3
+
+23.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 59
+
 Art. 27 Abs. 2
 
 15.02.2006
@@ -1290,19 +2503,6 @@ Art. 27 Abs. 3
 aufgehoben
 
 SBE XI/4 268
-
-12
-
-VII E/1/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 27 Abs. 4
 
@@ -1334,4 +2534,4 @@ totalrevidiert
 
 SBE XI/4 268
 
-13
+16
