@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/1/versions/2197/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/1/versions/2373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gesundheitswesen \*
 
 (Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.01.2021)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -62,8 +62,7 @@ Vom 06.05.2007 (Stand 01.01.2021)
 <sup>1</sup> Die Gemeinden sind zuständig für: \*
 
 - a. das Bestattungswesen,
-- b. die Sicherstellung der stationären Langzeitpflege,
-- c. \* die Sicherstellung der ambulanten Langzeitpflege.
+- b.–c. \* …
 
 <sup>2</sup> Sie können in Absprache mit dem Kanton einzelne Grundversorgungsangebote von kommunalem Interesse fördern. \*
 
@@ -201,13 +200,7 @@ Vom 06.05.2007 (Stand 01.01.2021)
 
 <sup>1</sup> Der Kanton sorgt für die vom Bundesrecht verlangten Beratungsdienste. Das Departement kann diese Aufgaben Dritten übertragen.
 
-###### Art. 19 Ambulante Langzeitpflege \*
-
-<sup>1</sup> Die Gemeinden sorgen für die spitalexterne Grundversorgung, bestehend aus der Hilfe und Pflege zu Hause sowie Leistungen der Hauswirtschaft. Sie können diese Aufgabe auf Dritte übertragen. Beauftragte Organisationen des Privatrechts haften wie das Gemeinwesen nach dem Staatshaftungsgesetz. \*
-
-<sup>2</sup> Der Kanton kann Beiträge an die ergänzenden Dienstleistungen der ambulanten spitalexternen Kranken- und Gesundheitspflege leisten. \*
-
-<sup>3</sup> Der Landrat regelt die Angebote der spitalexternen Grundversorgung im Einzelnen, die Finanzierung, die Beitragsleistungen von Kanton und Gemeinden an ergänzende Dienstleistungen, den Zugang zu den Leistungen, die Abgeltung durch die Leistungsempfänger und das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts. \*
+###### Art. 19 \* … \*
 
 ###### Art. 20 Ausschluss der Haftung für rechtmässiges Verhalten \*
 
@@ -302,11 +295,24 @@ Vom 06.05.2007 (Stand 01.01.2021)
 
 <sup>3a</sup> Der Betrieb bezeichnet pro Fachbereich eine fachverantwortliche Person, welche über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügt. Sie übernimmt die fachliche Verantwortung und Aufsicht für die ihr unterstellten Personen. Die Bestimmungen von Artikel 30a und Artikel 31 gelten sinngemäss. \*
 
+<sup>3b</sup> Die Bewilligung und Aufsicht über Einrichtungen gemäss Absatz 1 Buchstaben b und c richtet sich nach dem Pflege- und Betreuungsgesetz[^2]. \*
+
 <sup>4</sup> Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Einrichtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und Weiterbildungen zur Verfügung stellt.
 
 <sup>5</sup> Die Betriebsbewilligung wird entzogen, wenn eine der Bedingungen gemäss Absatz 3 nicht mehr erfüllt ist.
 
-<sup>6</sup> Der Regierungsrat regelt die Einzelheiten[^2]. Er kann weitere Einrichtungen der Gesundheitspflege der Bewilligungspflicht unterstellen, wenn dies zum Schutz der Benutzer erforderlich ist. Er legt für Einrichtungen, die neu unter die Bewilligungspflicht fallen, eine angemessene Übergangsordnung fest, welche namentlich die Dauer des Bestandes der Einrichtung berücksichtigt.
+<sup>6</sup> Der Regierungsrat regelt die Einzelheiten[^3]. Er kann weitere Einrichtungen der Gesundheitspflege der Bewilligungspflicht unterstellen, wenn dies zum Schutz der Benutzer erforderlich ist. Er legt für Einrichtungen, die neu unter die Bewilligungspflicht fallen, eine angemessene Übergangsordnung fest, welche namentlich die Dauer des Bestandes der Einrichtung berücksichtigt.
+
+###### Art. 23a \* Aus- und Weiterbildungsverpflichtung
+
+<sup>1</sup> Bewilligungspflichtige Einrichtungen sind verpflichtet, eine angemessene Anzahl Aus- und Weiterbildungsplätze für Pflegeberufe anzubieten.
+
+<sup>2</sup> Sofern die angebotenen Aus- und Weiterbildungsplätze für Pflegeberufe nicht dem prognostizierten künftigen Bedarf entsprechen, kann der Regierungsrat:
+
+- a. eine verbindliche Anzahl Aus- bzw. Weiterbildungsplätze für jeden Betrieb festlegen;
+- b. Kompensationszahlungen vorsehen, wenn die vorgegebene Anzahl der Aus- bzw. Weiterbildungsplätze nicht erreicht wird. Diese sind zweckgebunden für die Nachwuchsförderung der Pflegeberufe zu verwenden oder an die Betriebe auszurichten, welche die vorgegebene Zahl der Aus- bzw. Weiterbildungsplätze überschreiten.
+
+<sup>3</sup> Die Betriebe können die verbindliche Anzahl Aus- bzw. Weiterbildungsplätze auch gemeinsam bereitstellen.
 
 ###### Art. 24 Betriebsführung
 
@@ -340,7 +346,7 @@ Vom 06.05.2007 (Stand 01.01.2021)
 
 ###### Art. 26 Bewilligungspflichtige Gesundheitsberufe
 
-<sup>1</sup> Der Regierungsrat erlässt ein Verzeichnis der unter die Bewilligungspflicht gemäss diesem Gesetz fallenden Gesundheitsberufe und legt die besonderen Bedingungen fest, unter denen sie ausgeübt werden dürfen. Er umschreibt insbesondere die für die Berufsausübung erforderlichen Fähigkeitsausweise und Ausbildungsgänge[^3].
+<sup>1</sup> Der Regierungsrat erlässt ein Verzeichnis der unter die Bewilligungspflicht gemäss diesem Gesetz fallenden Gesundheitsberufe und legt die besonderen Bedingungen fest, unter denen sie ausgeübt werden dürfen. Er umschreibt insbesondere die für die Berufsausübung erforderlichen Fähigkeitsausweise und Ausbildungsgänge[^4].
 
 <sup>2</sup> Er kann Regelungen schweizerischer oder kantonaler Behörden und Fachorganisationen allgemeinverbindlich erklären.
 
@@ -516,7 +522,11 @@ Vom 06.05.2007 (Stand 01.01.2021)
 
 ###### Art. 40 \* Geltungsbereich
 
-<sup>1</sup> Die in diesem Gesetz aufgeführten Patientenrechte und -pflichten gelten für die Untersuchung und Behandlung von Patienten in Einrichtungen der Gesundheitspflege gemäss Artikel 23 und in Heimen im Sinne des Sozialhilfegesetzes[^4], sowie für die Untersuchung und Behandlung durch Personen, welche eine Tätigkeit gemäss Artikel 25 ausüben. \*
+<sup>1</sup> Die in diesem Gesetz aufgeführten Patientenrechte und -pflichten gelten für die Untersuchung und Behandlung von Patienten: \*
+
+- a. \* in Einrichtungen der Gesundheitspflege gemäss Artikel 23;
+- b. \* in Einrichtungen im Sinne des Pflege- und Betreuungsgesetzes;
+- c. \* durch Personen, die eine Tätigkeit gemäss Artikel 25 ausüben.
 
 ###### Art. 41 Grundsatz
 
@@ -680,7 +690,7 @@ Es ist jeweils die mildeste der geeigneten Zwangsmassnahmen zu wählen.
 - e. \* eine nicht bewilligungspflichtige Tätigkeit nach Artikel 37 Absatz 1 in einer Weise bekannt macht, die zu Täuschungen Anlass geben könnte;
 - f. \* eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder einer Einschränkung ausübt.
 
-<sup>2</sup> In Fällen, in denen Verfehlungen eines Betriebs keiner natürlichen Person innerhalb des Betriebs zugerechnet werden können, ist subsidiär der Betrieb strafbar. \*
+<sup>2</sup> An Stelle einer juristischen Person, einer Gesellschaft oder einer Einzelfirma sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Aufwand festgestellt werden, wird die juristische Person, die Gesellschaft oder die Einzelfirma zur Bezahlung der Busse verurteilt. \*
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar. \*
 
@@ -899,6 +909,16 @@ SBE X/4 212
 | 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, f. | eingefügt | SBE 2020 01 |
 | 05.05.2019 | 01.02.2020 | Art. 61 Abs. 2 | eingefügt | SBE 2020 01 |
 | 05.05.2019 | 01.02.2020 | Art. 61 Abs. 3 | eingefügt | SBE 2020 01 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1, b. | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1, c. | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 19 | aufgehoben | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 23 Abs. 3b | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 23a | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 40 Abs. 1 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 40 Abs. 1, a. | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 40 Abs. 1, b. | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 40 Abs. 1, c. | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 61 Abs. 2 | geändert | SBE 2022 53 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -913,7 +933,9 @@ SBE X/4 212
 | Art. 4 Abs. 1, g. | 06.05.2012 | 01.09.2013 | eingefügt | SBE XII/4 281 |
 | Art. 4 Abs. 1, g. | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
 | Art. 5 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 17 |
+| Art. 5 Abs. 1, b. | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
 | Art. 5 Abs. 1, c. | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
+| Art. 5 Abs. 1, c. | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
 | Art. 5 Abs. 2 | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 17 |
 | Art. 6 | 03.05.2009 | 03.05.2009 | totalrevidiert | SBE XI/3 185 |
 | Art. 6 | 06.05.2012 | 01.09.2013 | aufgehoben | SBE XII/4 281 |
@@ -940,6 +962,7 @@ SBE X/4 212
 | Art. 16b | 03.05.2009 | 03.05.2009 | eingefügt | SBE XI/3 185 |
 | Art. 16b Abs. 1 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
 | Art. 19 | 04.05.2014 | 01.07.2014 | Sachüberschrift geänd. | SBE 2014 28 |
+| Art. 19 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
 | Art. 19 Abs. 1 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
 | Art. 19 Abs. 2 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
 | Art. 19 Abs. 3 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
@@ -961,6 +984,8 @@ SBE X/4 212
 | Art. 23 Abs. 1, c. | 05.05.2019 | 01.02.2020 | geändert | SBE 2020 01 |
 | Art. 23 Abs. 3 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
 | Art. 23 Abs. 3a | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
+| Art. 23 Abs. 3b | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 23a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
 | Art. 24a | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
 | Art. 25 Abs. 1 | 04.05.2014 | 01.01.2018 | geändert | SBE 2017 33 |
 | Art. 25 Abs. 1 | 05.05.2019 | 01.02.2020 | geändert | SBE 2020 01 |
@@ -1034,6 +1059,10 @@ SBE X/4 212
 | Art. 39b | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
 | Art. 40 | 03.05.2009 | 03.05.2009 | totalrevidiert | SBE XI/3 185 |
 | Art. 40 Abs. 1 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
+| Art. 40 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 40 Abs. 1, a. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 40 Abs. 1, b. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 40 Abs. 1, c. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
 | Art. 44 Abs. 3 | 04.05.2014 | 01.07.2014 | geändert | SBE 2014 28 |
 | Art. 46 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 | Art. 47 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
@@ -1067,6 +1096,7 @@ SBE X/4 212
 | Art. 61 Abs. 1, e. | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
 | Art. 61 Abs. 1, f. | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
 | Art. 61 Abs. 2 | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
+| Art. 61 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 61 Abs. 3 | 05.05.2019 | 01.02.2020 | eingefügt | SBE 2020 01 |
 | Art. 63 Abs. 2 | 03.05.2009 | 03.05.2009 | geändert | SBE XI/3 185 |
 | Art. 63 Abs. 3 | 03.05.2009 | 03.05.2009 | geändert | SBE XI/3 185 |
@@ -1079,9 +1109,9 @@ SBE X/4 212
 | Art. 63 Abs. 5 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 17 |
 
 [^1]: GS V G/1
-[^2]: GS VIII A/3/1
+[^2]: GS VIII A/1/5
 [^3]: GS VIII A/3/1
-[^4]: GS VIII E/21/3
+[^4]: GS VIII A/3/1
 [^5]: GS VIII A/4/1
 [^6]: GS III G/1
 [^7]: B des RR vom 18. Dezember 2007
