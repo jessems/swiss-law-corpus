@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Loi fédérale du 25 mars 1977 sur les explosifs (LExpl)"
 short: "LExpl"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20230101-fr-xml-8.xml"
 format: "akn"
 ---
 
 941.41
 
-Loi fédérale<br>sur les substances explosibles
+Loi fédérale<br>sur les explosifs
 
-(Loi sur les explosifs, LExpl**[^1]**)
+(LExpl)[^1]
 
-du 25 mars 1977 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 mars 1977 (Etat le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 20, al. 1, 31<sup>bis</sup>, al. 2, 32, al. 3, 34<sup>ter</sup>, 40<sup>bis</sup>, 64<sup>bis</sup>, 69<sup>bis</sup> et 85, ch. 7, de la constitution[^2],[^3]<br>vu le message du Conseil fédéral du 20 août 1975[^4],
+vu les art. 60, al. 1, 95, al. 1, 107, 110, al. 1, let. a, 118, al. 2, let. a, 173, al. 2, et 178, al. 3, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 20 août 1975[^4],
 
 arrête:
 
@@ -28,35 +28,35 @@ arrête:
 
 ###### Art. 1 Champ d’application
 
-<sup>1</sup> La présente loi règle le commerce des matières explosives, des engins pyrotechniques et de la poudre de guerre. Ses dispositions concernant les engins pyrotechniques s’appliquent également à la poudre de guerre, à l’exception des art. 12, al. 5, 14, ainsi que 24, al. 3, et sous réserve de prescriptions particulières.[^5]
+<sup>1</sup> La présente loi règle toute opération impliquant des matières explosives fabriquées à titre professionnel, des engins pyrotechniques et de la poudre de guerre.[^5] Ses dispositions concernant les engins pyrotechniques s’appliquent également à la poudre de guerre, à l’exception des art. 12, al. 5, 14, ainsi que 24, al. 3, et sous réserve de prescriptions particulières.[^6]
 
 <sup>2</sup> En ce qui concerne les engins pyrotechniques de divertissement, la loi ne s’applique qu’au fabricant, à l’importateur et au vendeur, ainsi qu’à leurs employés et auxiliaires.
 
-<sup>3</sup> La poudre utilisée comme charge propulsive dans les munitions pour armes à feu est soumise à la législation sur les armes.[^6]
+<sup>3</sup> La poudre utilisée comme charge propulsive dans les munitions pour armes à feu est soumise à la législation sur les armes.[^7]
 
-<sup>4</sup> La législation fédérale sur le matériel de guerre et sur la protection contre les substances et les préparations dangereuses est réservée, à moins que la présente loi ou une ordonnance d’exécution n’en dispose autrement.[^7]
+<sup>4</sup> La législation fédérale sur le matériel de guerre et sur la protection contre les substances et les préparations dangereuses est réservée, à moins que la présente loi ou une ordonnance d’exécution n’en dispose autrement.[^8]
 
-<sup>5</sup> Le droit cantonal en matière de police du feu et des constructions est réservé.[^8]
+<sup>5</sup> Le droit cantonal en matière de police du feu et des constructions est réservé.[^9]
 
 ###### Art. 2 Armée et administrations militaires
 
-<sup>1</sup> L’armée, les administrations militaires fédérales et cantonales et leurs entreprises ne sont soumises aux dispositions de la présente loi que si elles fournissent des matières explosives à des offices civils ou à des particuliers.
+<sup>1</sup> L’armée, les administrations militaires fédérales et cantonales et leurs entreprises ne sont soumises aux dispositions de la présente loi que si elles fournissent des matières explosives ou des engins pyrotechniques à des offices civils ou à des particuliers.[^10]
 
-<sup>2</sup> Le Conseil fédéral édicte des prescriptions sur le commerce des matières explosives dans l’armée, les administrations militaires et leurs entreprises. Ces prescriptions ne peuvent s’écarter des dispositions de la présente loi que si les intérêts de la défense nationale l’exigent.
+<sup>2</sup> Le Conseil fédéral édicte des prescriptions sur les opérations impliquant des matières explosives dans l’armée, les administrations militaires et leurs entreprises.[^11] Ces prescriptions ne peuvent s’écarter des dispositions de la présente loi que si les intérêts de la défense nationale l’exigent.
 
-<sup>3</sup> Le Conseil fédéral peut déléguer sa compétence au Département fédéral de la défense, de la protection de la population et des sports[^9] et aux services qui en dépendent.
+<sup>3</sup> Le Conseil fédéral peut déléguer sa compétence au Département fédéral de la défense, de la protection de la population et des sports[^12] et aux services qui en dépendent.
 
-###### Art. 2a[^10] Police et pompiers
+###### Art. 2a[^13] Police et pompiers
 
 <sup>1</sup> Le Conseil fédéral peut exclure entièrement ou partiellement du champ d’application de la présente loi la police et les pompiers.
 
 <sup>2</sup> Il peut prévoir des dispositions spéciales.
 
-###### Art. 3 Commerce
+###### Art. 3[^14] Opération
 
-<sup>1</sup> Par commerce, il faut entendre toutes les opérations touchant les matières explosives et les engins pyrotechniques, en particulier le fait d’en fabriquer, entreposer, détenir, importer, fournir, acquérir, utiliser et détruire.
+<sup>1</sup> Par opération, on entend toutes les activités en rapport avec des matières explosives et des engins pyrotechniques, en particulier le fait d’en fabriquer, d’en entreposer, d’en détenir, d’en importer, d’en fournir, d’en acquérir, d’en utiliser et d’en détruire.
 
-<sup>2</sup> Leur acheminement à l’intérieur du pays par voie postale, ferroviaire, routière, aérienne, lacustre et fluviale n’est pas considéré comme commerce au sens de la présente loi; il est réglé par les prescriptions particulières de la législation fédérale et des accords internationaux.
+<sup>2</sup> Leur acheminement à l’intérieur du pays par voie postale, ferroviaire, routière, aérienne, lacustre et fluviale n’est pas considéré comme une opération au sens de la présente loi; il est réglé par les prescriptions particulières de la législation fédérale et des accords internationaux.
 
 ###### Art. 4 Matières explosives
 
@@ -68,11 +68,11 @@ Par matières explosives, il faut entendre les explosifs et les moyens d’allum
 
 <sup>2</sup>
 
-Ne sont pas considérés comme explosifs:
+Ne sont pas considérés comme des explosifs au sens de la présente loi:[^15]
 
 - a. les gaz explosibles, les vapeurs de combustibles liquides et les autres substances qui n’explosent qu’après avoir été mélangées avec de l’air;
 - b. les adjuvants utilisés dans la fabrication des produits chimiques ou les produits en cours d’élaboration présentant un risque d’explosion, qui est toutefois éliminé avant l’achèvement de la fabrication;
-- c. les produits et les préparations explosibles fabriqués et mis dans le commerce à d’autres fins qu’à des tirs de mines.
+- c.[^16] les produits et les préparations explosibles fabriqués à des fins autres qu’à des tirs de mines.
 
 ###### Art. 6 Moyens d’allumage
 
@@ -80,12 +80,12 @@ Les moyens d’allumage contiennent des substances explosives et servent à la m
 
 ###### Art. 7 Engins pyrotechniques
 
-Les engins pyrotechniques sont des produits prêts à l’emploi, comprenant un élément explosif ou un dispositif d’allumage, qui
+Les engins pyrotechniques sont des produits prêts à l’emploi, comprenant un élément explosif ou un dispositif d’allumage, qui:
 
 - a. ne servent pas à des fins de destruction, mais à d’autres fins d’ordre industriel, technique ou agricole, tels que moyens de signalisation, fusées météorologiques, cartouches servant à la soudure ou à la trempe des métaux, ou
 - b. sont destinés au simple divertissement comme les pièces d’artifice.
 
-###### Art. 7a[^11] Poudre de guerre
+###### Art. 7a[^17] Poudre de guerre
 
 <sup>1</sup>
 
@@ -98,32 +98,32 @@ Est réputé poudre de guerre:
 
 # Section 2 ...
 
-###### Art. 8[^12]
+###### Art. 8[^18]
 
-# Section 3 Droit de se livrer au commerce des matières explosives et des engins pyrotechniques
+# Section 3 Droit de se livrer à des opérations impliquant des matières explosives et des engins pyrotechniques[^19]
 
-###### Art. 8a[^13] Principe
+###### Art. 8a[^20] Principe
 
-Les matières explosives et les engins pyrotechniques ne peuvent être commercialisés qu’à condition de ne pas mettre en danger la vie et la santé des utilisateurs ni des tiers lorsqu’ils sont utilisés conformément aux prescriptions et avec précaution. Le Conseil fédéral fixe les exigences de base en matière de sécurité et règle les procédures de conformité et d’autorisation; il tient compte du droit international y relatif.
+Les opérations impliquant des matières explosives ou des engins pyrotechniques ne sont autorisées qu’à condition que ceux-ci ne mettent pas en danger la vie et la santé des utilisateurs ni des tiers lorsqu’ils sont utilisés conformément aux prescriptions et avec précaution.[^21] Le Conseil fédéral fixe les exigences de base en matière de sécurité et règle les procédures de conformité et d’autorisation; il tient compte du droit international y relatif.
 
-###### Art. 9 Fabrication, importation, exportation et transit[^14]
+###### Art. 9 Fabrication, préparation, possession, importation, exportation et transit[^22]
 
-<sup>1</sup> La fabrication en Suisse de matières explosives et de poudre de guerre ainsi que leur importation sont soumises à l’autorisation de la Confédération. L’autorisation de fabriquer des matières explosives ou de la poudre de guerre inclut le droit de les vendre sur le territoire suisse. L’autorisation d’importer de la poudre de guerre accordée en vertu de la législation sur les armes vaut également autorisation d’importer au sens de la présente loi.[^15]
+<sup>1</sup> La fabrication en Suisse de matières explosives et de poudre de guerre ainsi que leur importation sont soumises à l’autorisation de la Confédération. L’autorisation de fabriquer des matières explosives ou de la poudre de guerre inclut le droit de les vendre sur le territoire suisse. L’autorisation d’importer de la poudre de guerre accordée en vertu de la législation sur les armes vaut également autorisation d’importer au sens de la présente loi.[^23]
 
 <sup>1bis</sup>
 
 L’exportation et le transit de matières explosives et de poudre de guerre sont réglés:
 
 - a. par la législation sur le matériel de guerre si la matière explosive ou la poudre de guerre sont aussi soumises à cette dernière;
-- b. par la législation sur le contrôle des biens si la matière explosive ou la poudre de guerre ne sont pas aussi soumises à la législation sur le matériel de guerre.[^16]
+- b. par la législation sur le contrôle des biens si la matière explosive ou la poudre de guerre ne sont pas aussi soumises à la législation sur le matériel de guerre.[^24]
 
-<sup>2</sup> Des engins pyrotechniques ne peuvent être fabriqués ou importés qu’avec l’autorisation de la Confédération. Le Conseil fédéral fixe le régime applicable à la délivrance, au retrait et à l’expiration des autorisations. Il peut dispenser du régime de l’autorisation certains produits ou groupes de produits, pour autant que la sécurité soit garantie par d’autres moyens.[^17]
+<sup>2</sup> Des engins pyrotechniques ne peuvent être fabriqués ou importés qu’avec l’autorisation de la Confédération. Le Conseil fédéral fixe le régime applicable à la délivrance, au retrait et à l’expiration des autorisations. Il peut dispenser du régime de l’autorisation certains produits ou groupes de produits, pour autant que la sécurité soit garantie par d’autres moyens.[^25]
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> Les dispositions de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^26] relatives à la préparation de substances explosibles par des utilisateurs privés et à l’acquisition et à la possession de substances explosibles préparées par des utilisateurs privés sont réservées.[^27]
 
 ###### Art. 10 Autorisation de vendre sur territoire suisse
 
-<sup>1</sup> Quiconque, en Suisse, fait le commerce de matières explosives ou d’engins pyrotechniques doit avoir une autorisation. Le Conseil fédéral fixe le régime applicable à la délivrance, au retrait et à l’expiration des autorisations. Il peut dispenser du régime de l’autorisation certains produits ou groupes de produits, pour autant que la sécurité soit garantie par d’autres moyens.[^19]
+<sup>1</sup> Quiconque, en Suisse, fait le commerce de matières explosives ou d’engins pyrotechniques doit avoir une autorisation. Le Conseil fédéral fixe le régime applicable à la délivrance, au retrait et à l’expiration des autorisations. Il peut dispenser du régime de l’autorisation certains produits ou groupes de produits, pour autant que la sécurité soit garantie par d’autres moyens.[^28]
 
 <sup>2</sup> L’autorisation est délivrée par le canton où le requérant a son siège commercial; s’il a des succursales dans plusieurs cantons, ceux-ci se concerteront au préalable.
 
@@ -131,7 +131,7 @@ L’exportation et le transit de matières explosives et de poudre de guerre son
 
 <sup>4</sup> L’autorisation n’est accordée qu’aux entreprises dignes de confiance et aux personnes de bonne réputation qui ont les connaissances techniques nécessaires et qui disposent des entrepôts prescrits.
 
-<sup>5</sup> Il appartient à la Confédération d’autoriser l’armée, les administrations militaires fédérales et cantonales ou leurs entreprises à fournir des matières explosives à des offices civils et à des particuliers.
+<sup>5</sup> La fourniture de matières explosives ou d’engins pyrotechniques par l’armée, les administrations militaires fédérales et cantonales ou leurs entreprises à des offices civils ou à des particuliers se fait en accord avec l’office central.[^29]
 
 ###### Art. 11 Limitation et répartition des entrepôts
 
@@ -149,7 +149,7 @@ L’exportation et le transit de matières explosives et de poudre de guerre son
 
 <sup>4</sup> Celui qui veut utiliser lui-même des matières explosives qu’il a fabriquées ou importées doit donner les indications prévues à l’al. 2 aux autorités compétentes du lieu d’emploi.
 
-<sup>5</sup> Le Conseil fédéral édicte les prescriptions relatives à l’acquisition d’engins pyrotechniques nécessitant un permis d’emploi au sens de l’art. 14, al. 2.[^20] Il peut alléger les conditions d’acquisition ou les supprimer si la sécurité est garantie par d’autres moyens.[^21]
+<sup>5</sup> Le Conseil fédéral édicte les prescriptions relatives à l’acquisition d’engins pyrotechniques nécessitant un permis d’emploi au sens de l’art. 14, al. 2.[^30] Il peut alléger les conditions d’acquisition ou les supprimer si la sécurité est garantie par d’autres moyens.[^31]
 
 ###### Art. 13 Petit utilisateur
 
@@ -163,7 +163,7 @@ L’exportation et le transit de matières explosives et de poudre de guerre son
 
 <sup>1</sup> Les charges explosives ne peuvent être préparées et mises à feu que par des personnes titulaires d’un permis d’emploi, ou sous leur surveillance.
 
-<sup>2</sup> La même règle s’applique à l’emploi d’engins pyrotechniques servant à des fins industrielles, techniques ou agricoles. Le Conseil fédéral peut limiter cette exigence à des engins pyrotechniques d’un genre déterminé ou l’étendre à certains types d’engins pyrotechniques servant à des fins de divertissement.[^22]
+<sup>2</sup> La même règle s’applique à l’emploi d’engins pyrotechniques servant à des fins industrielles, techniques ou agricoles. Le Conseil fédéral peut limiter cette exigence à des engins pyrotechniques d’un genre déterminé ou l’étendre à certains types d’engins pyrotechniques servant à des fins de divertissement.[^32]
 
 <sup>3</sup>
 
@@ -172,35 +172,48 @@ Après avoir entendu les cantons, la Caisse nationale suisse d’assurance en ca
 - a. les catégories de permis;
 - b. les exigences requises en matière de formation et d’examens.
 
-<sup>3bis</sup> Le Conseil fédéral peut déléguer à des associations professionnelles la compétence d’édicter des exigences au sens de l’al. 3, let. b, pour autant que la surveillance par un organe fédéral soit prévue.[^23]
+<sup>3bis</sup> Le Conseil fédéral peut déléguer à des associations professionnelles la compétence d’édicter des exigences au sens de l’al. 3, let. b, pour autant que la surveillance par un organe fédéral soit prévue.[^33]
 
 <sup>4</sup> Les cantons organisent les examens lorsque les milieux économiques ne peuvent en être chargés.
 
-<sup>5</sup> Le Département fédéral de l’économie, de la formation et de la recherche [^24] surveille les examens.
+<sup>5</sup> Le Département fédéral de l’économie, de la formation et de la recherche [^34] surveille les examens.
 
-<sup>6</sup> …[^25]
+<sup>6</sup> …[^35]
+
+###### Art. 14a[^36] Refus d’autorisation, de permis d’acquisition et de permis d’emploi
+
+<sup>1</sup>
+
+L’autorité compétente peut refuser ou retirer à une personne l’autorisation de fabrication ou d’importation, le permis d’acquisition ou le permis d’emploi pour l’un des motifs suivants:
+
+- a. la personne est protégée par une curatelle de portée générale ou un mandat pour cause d’inaptitude;
+- b. des indices laissent penser que la personne pourrait utiliser, manipuler ou conserver les matières explosives ou les engins pyrotechniques d’une manière dangereuse pour elle-même ou pour autrui;
+- c. la personne est inscrite au casier judiciaire pour une infraction qui laisse craindre qu’elle commette des infractions contre la vie et l’intégrité corporelle de personnes ou contre des biens matériels ou qu’elle contribue à la commission de telles infractions;
+- d. d’autres indices laissent penser que la personne pourrait commettre des infractions contre la vie et l’intégrité corporelle de personnes ou contre des biens matériels ou pourrait contribuer à la commission de telles infractions.
+
+<sup>2</sup> Les autorités compétentes peuvent demander à l’Office fédéral de la police (fedpol) des renseignements sur des personnes afin de déterminer l’existence d’un des motifs visés à l’al. 1. Si fedpol a connaissance de l’existence d’un tel motif, il peut en informer d’office les autorités compétentes.
 
 ###### Art. 15 Commerce prohibé
 
-<sup>1</sup> Les matières explosives et les engins pyrotechniques peu stables ou particulièrement sensibles aux influences extérieures ne peuvent être ni fabriqués ni importés. En cas de doute, un échantillon sera soumis au préalable à l’office central de l’Office fédéral de la police[^26].
+<sup>1</sup> Les matières explosives et les engins pyrotechniques peu stables ou particulièrement sensibles aux influences extérieures ne peuvent être ni fabriqués ni importés. En cas de doute, un échantillon sera soumis au préalable à l’office central de l’Office fédéral de la police[^37].
 
 <sup>2</sup> Il est interdit aux marchands ambulants ou forains de vendre des matières explosives ou des engins pyrotechniques.
 
 <sup>3</sup> Il est interdit de remettre des matières explosives et des pièces d’artifice dangereuses aux personnes de moins de 18 ans.
 
-<sup>4</sup> Celui qui acquiert pour son propre usage des matières explosives ou des engins pyrotechniques nécessitant un permis d’emploi au sens de l’art. 14, al. 2, n’est pas autorisé à les remettre à des tiers.[^27]
+<sup>4</sup> Celui qui acquiert pour son propre usage des matières explosives ou des engins pyrotechniques nécessitant un permis d’emploi au sens de l’art. 14, al. 2, n’est pas autorisé à les remettre à des tiers.[^38]
 
 <sup>5</sup> Il est interdit d’utiliser à des fins de divertissement des matières explosives et des engins pyrotechniques destinés à d’autres buts. Les cantons peuvent autoriser exceptionnellement l’emploi de poudre de guerre pour la commémoration d’événements historiques ou à l’occasion de manifestations analogues, s’il est garanti que son usage sera conforme aux règles de l’art.
 
-###### Art. 16 Cas particuliers
+###### Art. 16[^39] Cas particuliers
 
-Lorsque des matières explosives doivent servir en Suisse à des fins scientifiques, de recherche ou de formation, le Conseil fédéral peut en faciliter le commerce et, s’il y va de quantités insignifiantes, l’affranchir du régime de l’autorisation.
+Lorsque des matières explosives doivent servir en Suisse à des fins scientifiques, de recherche ou de formation, le Conseil fédéral peut faciliter les opérations impliquant ces matières et, s’il y va de quantités insignifiantes, les affranchir du régime de l’autorisation.
 
 # Section 4 Protection et sécurité
 
-###### Art. 17 Principe
+###### Art. 17[^40] Principe
 
-Celui que se livre au commerce de matières explosives ou d’engins pyrotechniques est tenu, pour en assurer la préservation et pour protéger les biens et les personnes, de prendre toutes les mesures qui peuvent raisonnablement être exigées compte tenu des circonstances.
+Celui qui se livre à des opérations impliquant des matières explosives ou des engins pyrotechniques est tenu, pour en assurer la préservation et pour protéger les biens et les personnes, de prendre toutes les mesures qui peuvent raisonnablement être exigées compte tenu des circonstances.
 
 ###### Art. 18 Responsabilité dans les fabriques
 
@@ -246,7 +259,7 @@ Le Conseil fédéral peut alléger les conditions relatives à l’entreposage e
 
 <sup>1</sup> Les propriétaires des exploitations et des entreprises qui se livrent à des opérations touchant les matières explosives ou les engins pyrotechniques sont en outre tenus de prendre, à l’égard des travailleurs, toutes les autres mesures de protection dont l’expérience a démontré la nécessité, que l’état de la technique permet d’appliquer et qui sont adaptées aux conditions de l’exploitation ou de l’entreprise.
 
-<sup>2</sup> Les dispositions sur la prévention des accidents selon la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^28] sont réservées.[^29]
+<sup>2</sup> Les dispositions sur la prévention des accidents selon la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^41] sont réservées.[^42]
 
 ###### Art. 24 Transport
 
@@ -270,31 +283,31 @@ Après avoir entendu les cantons, la Caisse nationale suisse d’assurance en ca
 
 ###### Art. 27 Responsabilité
 
-<sup>1</sup> L’exploitant d’une entreprise ou d’une installation où sont fabriqués, entreposés ou utilisés des matières explosives ou des engins pyrotechniques répond des dommages occasionnés par leur explosion. Les dispositions générales du code des obligations[^30] traitant des actes illicites sont au surplus applicables.
+<sup>1</sup> L’exploitant d’une entreprise ou d’une installation où sont fabriqués, entreposés ou utilisés des matières explosives ou des engins pyrotechniques répond des dommages occasionnés par leur explosion. Les dispositions générales du code des obligations[^43] traitant des actes illicites sont au surplus applicables.
 
 <sup>2</sup> Celui qui prouve que le dommage est dû à la force majeure ou à la faute grave du lésé ou d’un tiers, est libéré de sa responsabilité.
 
 <sup>3</sup> La responsabilité de la Confédération, des cantons et des communes est également soumise à ces dispositions.
 
-# Section 6 Surveillance du commerce des matières explosives et des engins pyrotechniques
+# Section 6 Surveillance des opérations impliquant des matières explosives et des engins pyrotechniques[^44]
 
 ###### Art. 28 Compétence
 
-<sup>1</sup> Les cantons surveillent le commerce des matières explosives et des engins pyrotechniques. L’art. 33, al. 3, est réservé.[^31]
+<sup>1</sup> Les cantons surveillent les opérations impliquant des matières explosives et des engins pyrotechniques.[^45] L’art. 33, al. 3, est réservé.[^46]
 
-<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières surveille l’importation des matières explosives et des engins pyrotechniques.[^32]
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières surveille l’importation des matières explosives et des engins pyrotechniques.[^47]
 
-<sup>3</sup> La surveillance du commerce des matières explosives dans l’armée et les administrations militaires fédérales et cantonales est du ressort de la Confédération.
+<sup>3</sup> La surveillance des opérations impliquant des matières explosives dans l’armée et les administrations militaires fédérales et cantonales est du ressort de la Confédération.[^48]
 
 ###### Art. 29 Registres
 
-<sup>1</sup> Les titulaires d’autorisations de fabriquer, d’importer et de vendre des matières explosives tiendront un registre séparé de leurs opérations, suivant qu’elles se rapportent aux explosifs ou aux moyens d’allumage.
+<sup>1</sup> Les titulaires d’autorisations de fabriquer, d’importer et de vendre des matières explosives tiendront un registre séparé de leurs transactions commerciales, suivant qu’elles se rapportent aux explosifs ou aux moyens d’allumage.[^49]
 
 <sup>2</sup> Les gros utilisateurs de matières explosives ont également l’obligation de tenir des registres.
 
 <sup>3</sup> Ces registres indiqueront avec précision dans chaque cas le genre et la quantité de matières explosives, leur provenance et leur livraison ou utilisation.
 
-<sup>4</sup> Les inventaires seront conservés en bon ordre pendant cinq ans, avec pièces à l’appui. Le Conseil fédéral peut prévoir une période de conservation plus longue.[^33]
+<sup>4</sup> Les inventaires seront conservés en bon ordre pendant cinq ans, avec pièces à l’appui. Le Conseil fédéral peut prévoir une période de conservation plus longue.[^50]
 
 <sup>5</sup> Le Conseil fédéral édicte les dispositions sur la tenue des registres pour les engins pyrotechniques. Il peut limiter l’obligation de tenir le registre à des catégories déterminées d’engins.
 
@@ -304,7 +317,7 @@ Après avoir entendu les cantons, la Caisse nationale suisse d’assurance en ca
 
 <sup>2</sup> Lorsqu’une explosion provoquée par des matières explosives ou des engins pyrotechniques entraîne, dans une exploitation ou une entreprise des atteintes à l’intégrité corporelle ou d’importants dégâts, les chefs responsables aviseront la police sans délai.
 
-<sup>3</sup> L’obligation de déclarer l’accident conformément à l’art. 45 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^34] est réservée.[^35]
+<sup>3</sup> L’obligation de déclarer l’accident conformément à l’art. 45 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^51] est réservée.[^52]
 
 ###### Art. 31 Obligation de renseigner
 
@@ -314,19 +327,19 @@ Celui qui se livre à des opérations en rapport avec des matières explosives o
 
 Les organes d’exécution sont autorisés, durant les heures de travail, à pénétrer sans avertissement préalable dans les locaux d’exploitation et les entrepôts et à les inspecter, à examiner les registres et les documents y relatifs, ainsi qu’à demander ou prélever des échantillons. Ils séquestreront le matériel pouvant servir de pièce à conviction.
 
-###### Art. 33[^36] Office central, liste des explosifs
+###### Art. 33[^53] Office central, liste des explosifs
 
 <sup>1</sup> Un office central pour la répression des infractions perpétrées au moyen d’explosifs est créé auprès de l’unité administrative désignée par le Conseil fédéral.
 
 <sup>2</sup> L’office central établit une liste des matières explosives. Celle-ci a un caractère informatif et doit être communiquée périodiquement aux cantons et à la Caisse nationale suisse d’assurance en cas d’accidents.
 
-<sup>3</sup> En collaboration avec les autorités cantonales compétentes, l’office central contrôle par sondage la conformité aux dispositions légales des matières explosives et des engins pyrotechniques mis sur le marché.[^37]
+<sup>3</sup> En collaboration avec les autorités cantonales compétentes, l’office central contrôle par sondage la conformité des matières explosives et des engins pyrotechniques aux prescriptions légales. Les contrôles s’effectuent notamment auprès des fabricants, des importateurs et des commerçants.[^54]
 
-###### Art. 34[^38] Loi sur l’assurance-accidents
+###### Art. 34[^55] Loi sur l’assurance-accidents
 
-Les mesures qui assurent la protection des travailleurs sont régies par la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^39].
+Les mesures qui assurent la protection des travailleurs sont régies par la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^56].
 
-# Section 6a[^40] Émoluments
+# Section 6a[^57] Émoluments
 
 ###### Art. 34a
 
@@ -340,35 +353,37 @@ Des émoluments sont perçus pour les autorisations prévues par la présente lo
 
 <sup>2</sup> Elle peut en particulier prescrire des mesures visant à assurer la protection des tiers et en cas de violation grave des mesures de protection ou de sécurité séquestrer les matières explosives et les engins pyrotechniques, retirer les autorisations et faire interrompre la fabrication.
 
-###### Art. 36[^41] Voies de recours
+###### Art. 36[^58] Voies de recours
 
-Les décisions relatives aux permis d’emploi au sens de l’art. 14 peuvent faire l’objet d’un recours auprès du Secrétariat d’État à la formation, à la recherche et à l’innovation[^42].
+Les décisions relatives aux permis d’emploi au sens de l’art. 14 peuvent faire l’objet d’un recours auprès du Secrétariat d’État à la formation, à la recherche et à l’innovation[^59].
 
-# Section 8 Dispositions pénales[^43]
+# Section 8 Dispositions pénales[^60]
 
-###### Art. 37 Commerce non autorisé
+###### Art. 37[^61] Opérations non autorisées
 
-<sup>1.</sup> Celui qui, sans autorisation ou au mépris des interdictions instituées par la présente loi, se sera livré au commerce des matières explosives ou des engins pyrotechniques et qui, notamment, en aura fabriqué, entreposé, détenu, importé, fourni, acquis, utilisé ou détruit,
+<sup>1</sup>
 
-celui qui aura donné des indications fausses ou incomplètes, déterminantes pour l’octroi d’une autorisation prévue par la présente loi,
+Est puni, s’il agit intentionnellement, d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-celui qui aura fait usage d’une autorisation obtenue au moyen de telles indications,
+- a. sans autorisation ou au mépris des interdictions instituées par la présente loi, se livre à des opérations impliquant des matières explosives ou des engins pyrotechniques et, notamment, en fabrique, entrepose, détient, importe, fournit, acquiert, utilise ou détruit;
+- b. donne des indications fausses ou incomplètes, déterminantes pour l’octroi d’une autorisation prévue par la présente loi;
+- c. fait usage d’une autorisation obtenue au moyen de telles indications.
 
-sera passible, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende. Si le délinquant a agi par négligence, il est passible des arrêts ou de l’amende.
+<sup>2</sup> L’auteur qui agit par négligence est puni de l’amende.
 
-2.[^44] Celui qui, sans autorisation, aura fabriqué, importé ou fait le commerce de poudre de guerre ou de produits finis ou semi-finis contenant de la poudre de guerre sera puni de l’amende.
+<sup>3</sup> Quiconque, sans autorisation, fabrique, importe ou fait le commerce de poudre de guerre ou de produits finis ou semi-finis contenant de la poudre de guerre est puni de l’amende.
 
-###### Art. 38 Autres infractions
+###### Art. 38[^62] Autres infractions
 
-<sup>1.</sup> Celui qui ne se sera pas conformé aux mesures de protection ou de sécurité prescrites par la présente loi (art. 17 à 26) ou par une ordonnance d’exécution rendue en vertu de celle-ci,
+<sup>1</sup>
 
-celui qui, au mépris des devoirs que lui imposent la présente loi ou ses dispositions d’exécution, aura violé son obligation de tenir des registres, de déclarer ou de renseigner,
+Est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:
 
-celui qui, de toute autre manière, aura contrevenu intentionnellement aux prescriptions de la présente loi ou aux dispositions d’exécution y relatives, ou à une décision à lui signifiée (art. 35) sous la menace de la peine prévue au présent article,
+- a. ignore les mesures de protection ou de sécurité prescrites par la présente loi (art. 17 à 26) ou par une ordonnance d’exécution rendue en vertu de celle-ci;
+- b. viole son obligation de tenir des registres, de déclarer ou de renseigner, au mépris des devoirs que lui imposent la présente loi ou ses dispositions d’exécution;
+- c. de toute autre manière, contrevient aux prescriptions de la présente loi ou aux dispositions d’exécution y relatives, ou à une décision à lui signifiée (art. 35) sous la menace de la peine prévue au présent article.
 
-sera passible des arrêts ou de l’amende.
-
-<sup>2.</sup> Si le délinquant a agi par négligence, il est passible de l’amende.
+<sup>2</sup> L’auteur qui agit par négligence est puni d’une amende.
 
 ###### Art. 39 Infractions commises dans une entreprise, par des mandataires, etc.
 
@@ -380,17 +395,17 @@ sera passible des arrêts ou de l’amende.
 
 ###### Art. 40 Rapport avec d’autres dispositions pénales
 
-<sup>1</sup> L’application des art. 224 à 226 du code pénal suisse[^45] n’exclut celle des dispositions pénales de la présente loi que lorsqu’ils saisissent l’acte sous tous ses aspects, tant sur le plan de l’illicéité que sur celui de la culpabilité.
+<sup>1</sup> L’application des art. 224 à 226 du code pénal suisse[^63] n’exclut celle des dispositions pénales de la présente loi que lorsqu’ils saisissent l’acte sous tous ses aspects, tant sur le plan de l’illicéité que sur celui de la culpabilité.
 
-<sup>2</sup> et <sup>3</sup> ...[^46]
+<sup>2 et <sup>3</sup></sup> ...[^64]
 
-<sup>4</sup> Les dispositions pénales de la présente loi priment les art. 49 et 50 de la loi du 15 décembre 2000 sur les produits chimiques[^47] et les art. 112 et 113 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^48].[^49]
+<sup>4</sup> Les dispositions pénales de la présente loi priment les art. 49 et 50 de la loi du 15 décembre 2000 sur les produits chimiques[^65] et les art. 112 et 113 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^66].[^67]
 
 ###### Art. 41 Poursuite pénale
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> ...[^50]
+<sup>2</sup> ...[^68]
 
 # Section 9 Dispositions finales
 
@@ -398,7 +413,7 @@ sera passible des arrêts ou de l’amende.
 
 <sup>1</sup> Le Conseil fédéral arrête les dispositions d’exécution.
 
-<sup>2</sup> Les cantons désignent les autorités d’exécution compétentes et édictent les dispositions que requiert leur organisation; ...[^51]
+<sup>2</sup> Les cantons désignent les autorités d’exécution compétentes et édictent les dispositions que requiert leur organisation; ...[^69]
 
 <sup>3</sup> Dans la mesure où elle n’est pas expressément attribuée à la Confédération, l’exécution de la présente loi est du ressort des cantons. Ceux-ci peuvent, dans les limites que fixera le Conseil fédéral, prélever des émoluments pour l’octroi des autorisations et pour des contrôles particuliers.
 
@@ -418,7 +433,7 @@ sera passible des arrêts ou de l’amende.
 
 <sup>6</sup> Pour les gros utilisateurs, ce délai est de cinq ans. Par la suite, l’effectif de leurs ouvriers titulaires d’un permis d’emploi devra correspondre aux commandes à exécuter.
 
-<sup>7</sup> Jusqu’à l’entrée en vigueur de la législation de la Confédération sur les armes, les art. 9, 10, 15, 17, 27 à 32 et 34 à 41 sont également applicables aux munitions qui ne sont pas soumises à la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^52]; le Conseil fédéral fixe les modalités d’application.[^53]
+<sup>7</sup> Jusqu’à l’entrée en vigueur de la législation de la Confédération sur les armes, les art. 9, 10, 15, 17, 27 à 32 et 34 à 41 sont également applicables aux munitions qui ne sont pas soumises à la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^70]; le Conseil fédéral fixe les modalités d’application.[^71]
 
 ###### Art. 44 Réserves en faveur des cantons
 
@@ -426,7 +441,7 @@ Les cantons peuvent limiter le commerce de détail des engins pyrotechniques de 
 
 ###### Art. 45 Abrogation du droit en vigueur
 
-La loi fédérale du 30 avril 1849 sur le droit régalien de la poudre à canon[^54] est abrogée.
+La loi fédérale du 30 avril 1849 sur le droit régalien de la poudre à canon[^72] est abrogée.
 
 ###### Art. 46 Référendum et entrée en vigueur
 
@@ -434,60 +449,78 @@ La loi fédérale du 30 avril 1849 sur le droit régalien de la poudre à canon[
 
 <sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 1980[^55]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 1980[^73]
 
-[^1]: Sigle introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^2]: [RS 1 3; RO 1976 2001, 1985 659, 1993 3040]. Aux disp. mentionnées correspondent actuellement les art. 60 al. 1, 95 al. 1, 107, 110, 118, 123 al. 1 et 173 al. 1 let. b de la Cst. du 18 avr. 1999 (RS 101).
-[^3]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
 [^4]: FF 1975 II 1301
-[^5]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^6]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
+[^5]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
 [^7]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-[^8]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
-[^9]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-[^10]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^11]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^12]: Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^13]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^14]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^15]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^16]: Introduit par le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^18]: Introduit par le ch. I de la LF du 13 déc. 1996 (RO 1998 990; FF 1996 II 1023). Abrogé par le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, avec effet au 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^20]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^22]: Nouvelle teneur de la phrase selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^23]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^24]: Nouvelle expression selon le ch. I 32 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^25]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009 (RO 2010 2617; FF 2008 6643). Abrogé par l’annexe ch. 37 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^26]: La désignation de l’unité administrative a été adaptée en aplication de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
-[^27]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^28]: RS 832.20
-[^29]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
-[^30]: RS 220
-[^31]: Phrase introduite par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^32]: Nouvelle teneur selon le ch. I 37 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^33]: Phrase introduite par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^34]: RS 832.20
-[^35]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
-[^36]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^37]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^38]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
-[^39]: RS 832.20
-[^40]: Introduite par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^41]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^42]: Nouvelle expression selon le ch. I 32 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^43]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^44]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^45]: RS 311.0
-[^46]: Abrogés par l’art. 45 de la LF du 13 déc. 1996 sur le matériel de guerre, avec effet au 1er avr. 1998 (RO 1998 794; FF 1995 II 988).
-[^47]: RS 813.1
-[^48]: RS 832.20
-[^49]: Nouvelle teneur selon l’annexe ch. II 5 de la loi du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
-[^50]: Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^51]: 2e membre de la phrase abrogé par le ch. II 54 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^52]: RS 514.51
-[^53]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
-[^54]: [RS 5 696; RO 1974 1857 annexe ch. 5]
-[^55]: ACF du 26 mars 1980
+[^8]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
+[^9]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d; FF 2006 2643).
+[^10]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^11]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^12]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+[^13]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^14]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^15]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^16]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^17]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^18]: Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^19]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^20]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^21]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^22]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^23]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^24]: Introduit par le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^26]: RS 941.42
+[^27]: Introduit par le ch. I de la LF du 13 déc. 1996 (RO 1998 990; FF 1996 II 1023). Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^28]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^29]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^30]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^32]: Nouvelle teneur de la phrase selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^33]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^34]: Nouvelle expression selon le ch. I 32 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^35]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009 (RO 2010 2617; FF 2008 6643). Abrogé par l’annexe ch. 37 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^36]: Introduit par l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^37]: La désignation de l’unité administrative a été adaptée en aplication de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^38]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^39]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^40]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^41]: RS 832.20
+[^42]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
+[^43]: RS 220
+[^44]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^45]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^46]: Phrase introduite par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^47]: Nouvelle teneur selon le ch. I 37 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^48]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^49]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^50]: Phrase introduite par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^51]: RS 832.20
+[^52]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
+[^53]: Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^54]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009 (RO 2010 2617; FF 2008 6643). Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^55]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
+[^56]: RS 832.20
+[^57]: Introduite par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^58]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^59]: Nouvelle expression selon le ch. I 32 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^60]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^61]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^62]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^63]: RS 311.0
+[^64]: Abrogés par l’art. 45 de la LF du 13 déc. 1996 sur le matériel de guerre, avec effet au 1er avr. 1998 (RO 1998 794; FF 1995 II 988).
+[^65]: RS 813.1
+[^66]: RS 832.20
+[^67]: Nouvelle teneur selon l’annexe ch. II 5 de la loi du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
+[^68]: Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^69]: 2e membre de la phrase abrogé par le ch. II 54 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^70]: RS 514.51
+[^71]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
+[^72]: [RS 5 696; RO 1974 1857 annexe ch. 5]
+[^73]: ACF du 26 mars 1980
