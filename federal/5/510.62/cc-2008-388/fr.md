@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/388"
 title: "Loi fédérale du 5 octobre 2007 sur la géoinformation (Loi sur la géoinformation, LGéo)"
 short: "LGéo"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20091001/fr/xml/fedlex-data-admin-ch-eli-cc-2008-388-20091001-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 Loi fédérale <br>sur la géoinformation
 
-(Loi sur la géoinformation, LGéo)<sup>[^1]∗</sup>
+(Loi sur la géoinformation, LGéo)<sup>[^1]</sup>
 
-du 5 octobre 2007 (Etat le 1<sup>er</sup> octobre 2009)
+du 5 octobre 2007 (Etat le 1<sup>er</sup> janvier 2023)
 
-*L’Assemblée fédérale de la Confédération suisse,*
+L’Assemblée fédérale de la Confédération suisse,
 
 vu les art. 60, al. 1, 63, 64, 75*a* et 122, al. 1, de la Constitution[^2],<br>vu le message du Conseil fédéral du 6 septembre 2006[^3],
 
@@ -172,7 +172,7 @@ Le Conseil fédéral édicte des dispositions détaillées concernant:
 
 <sup>5</sup> La mise en place et l’exploitation de ces géoservices relèvent de la compétence du service chargé de la saisie, de la mise à jour et de la gestion des géodonnées de base.
 
-###### Art. 14 Echange entre autorités
+###### Art. 14 Échange entre autorités
 
 <sup>1</sup> Les autorités fédérales et cantonales s’accordent mutuellement un accès simple et direct aux géodonnées de base.
 
@@ -180,7 +180,7 @@ Le Conseil fédéral édicte des dispositions détaillées concernant:
 
 <sup>3</sup> L’échange fait l’objet d’une indemnisation forfaitaire. La Confédération et les cantons fixent les modalités et le calcul des soultes dans un contrat de droit public.
 
-###### Art. 15 Emoluments
+###### Art. 15 Émoluments
 
 <sup>1</sup> La Confédération et les cantons peuvent percevoir des émoluments pour l’accès aux géodonnées de base et pour leur utilisation.
 
@@ -413,9 +413,9 @@ Lors de l’élaboration d’actes législatifs fédéraux relevant du champ d�
 
 ###### Art. 36 Collaboration internationale
 
-<sup>1</sup> La Confédération encourage, en collaboration avec d’autres Etats, la coordination, l’harmonisation et la standardisation dans le domaine de la géoinformation.
+<sup>1</sup> La Confédération encourage, en collaboration avec d’autres États, la coordination, l’harmonisation et la standardisation dans le domaine de la géoinformation.
 
-<sup>2</sup> La collaboration avec d’autres Etats dans le domaine des géodonnées de base relevant du droit fédéral relève de la compétence de la Confédération.
+<sup>2</sup> La collaboration avec d’autres États dans le domaine des géodonnées de base relevant du droit fédéral relève de la compétence de la Confédération.
 
 <sup>3</sup> Dans les limites de leur domaine de compétence, les cantons peuvent collaborer directement avec les services locaux et régionaux des pays limitrophes, notamment échanger des géodonnées avec eux et coordonner la saisie, la mise à jour et la gestion des géodonnées.
 
@@ -427,13 +427,29 @@ Le financement des tâches visées à l’art. 34, al. 1, est assuré par la Con
 
 ###### Art. 38 Mensuration officielle
 
-<sup>1</sup> La Confédération et les cantons assument en commun le financement de la mensuration officielle. L’Assemblée fédérale règle les modalités dans une ordonnance. Celle-ci constitue la base des contributions globales de la Confédération définies dans des conventions-programmes.
+<sup>1</sup>
+
+La Confédération et les cantons assument en commun le financement de la mensuration officielle. La Confédération alloue des contributions aux cantons sur la base de conventions-programmes pour les mesures et les projets suivants:
+
+- a. premiers relevés et nouveaux relevés;
+- b. renouvellements;
+- c. abornements;
+- d. mesures prises par suite de phénomènes naturels;
+- e. mises à jour périodiques;
+- f. adaptations particulières présentant un intérêt national exceptionnellement élevé;
+- g. projets innovants visant à poursuivre le développement de la mensuration officielle et à tester de nouvelles technologies.[^9]
+
+<sup>1bis</sup> Le montant des contributions est déterminé en fonction de l’importance des mesures et des projets pour la couverture territoriale, l’homogénéité et l’harmonisation des données de la mensuration officielle de la Suisse.[^10]
+
+<sup>1ter</sup> Si la mise en œuvre d’une mesure ou d’un projet présente un intérêt national exceptionnellement élevé, la contribution peut couvrir jusqu’à 80 % du coût total. Elle peut être plus élevée pour financer un projet innovant visant à poursuivre le développement de la mensuration officielle ou à tester de nouvelles technologies.[^11]
+
+<sup>1quater</sup> Le Conseil fédéral édicte des dispositions sur la façon de déterminer les contributions.[^12]
 
 <sup>2</sup> Les coûts qu’entraîne la mise à jour des données de la mensuration officielle sont supportés par la personne morale ou physique qui en est à l’origine, pour autant qu’elle soit identifiable.
 
-<sup>3</sup> Les cantons supportent les coûts qui ne sont couverts ni par des contributions globales de la Confédération ni par des émoluments. Ils peuvent régler la prise en charge des coûts restants.
+<sup>3</sup> Les cantons supportent les coûts qui ne sont couverts ni par des contributions de la Confédération ni par des émoluments. Ils peuvent régler la prise en charge des coûts restants.[^13]
 
-<sup>4</sup> La Confédération finance l’exécution par substitution (art. 34, al. 3). Elle exige le paiement des coûts restants par le canton défaillant, après déduction des contributions globales convenues.
+<sup>4</sup> La Confédération finance l’exécution par substitution (art. 34, al. 3). Elle exige le paiement des coûts restants par le canton défaillant, après déduction des contributions convenues.[^14]
 
 ###### Art. 39 Cadastre des restrictions de droit public à la propriété foncière
 
@@ -453,7 +469,7 @@ Le financement des tâches visées à l’art. 34, al. 1, est assuré par la Con
 
 ###### Art. 41 Ingénieur géomètre
 
-<sup>1</sup> Quiconque a réussi l’examen d’Etat et est inscrit au registre des ingénieurs géomètres est en droit de procéder à l’exécution indépendante de travaux de la mensuration officielle.
+<sup>1</sup> Quiconque a réussi l’examen d’État et est inscrit au registre des ingénieurs géomètres est en droit de procéder à l’exécution indépendante de travaux de la mensuration officielle.
 
 <sup>2</sup>
 
@@ -482,7 +498,7 @@ La Confédération et les cantons encouragent la recherche dans le domaine de la
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 43 Evaluation
+###### Art. 43 Évaluation
 
 <sup>1</sup> Le Conseil fédéral examine, dans un délai de six ans à compter de l’introduction du cadastre des restrictions de droit public à la propriété foncière, la nécessité de ce dernier, son opportunité, son efficacité et son efficience économique.
 
@@ -494,7 +510,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 45 Coordination avec la RPT
 
-Quel que soit l’ordre dans lequel la présente loi et la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT)[^9], entrent en vigueur, le ch. II/1, de la RPT (tit. fin., art. 39, CC[^10]) devient sans objet.
+Quel que soit l’ordre dans lequel la présente loi et la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT)[^15], entrent en vigueur, le ch. II/1, de la RPT (tit. fin., art. 39, CC[^16]) devient sans objet.
 
 ###### Art. 46 Dispositions transitoires
 
@@ -517,9 +533,9 @@ Les cantons adaptent leur législation sur la géoinformation à la présente lo
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral met en vigueur les art. 16 à 18, 34, al. 1, let. e et f, ainsi que 39 en même temps que l’ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière[^11]. Il fixe la date de l’entrée en vigueur des autres dispositions de la présente loi.
+<sup>2</sup> Le Conseil fédéral met en vigueur les art. 16 à 18, 34, al. 1, let. e et f, ainsi que 39 en même temps que l’ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière[^17]. Il fixe la date de l’entrée en vigueur des autres dispositions de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2008[^12]<br>Art. 16 à 18, 34, al. 1, let. e et f, et 39: 1<sup>er</sup> octobre 2009[^13]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2008[^18]<br>Art. 16 à 18, 34, al. 1, let. e et f, et 39: 1<sup>er</sup> octobre 2009[^19]
 
 Annexe
 
@@ -529,13 +545,13 @@ Annexe
 
 I
 
-La loi fédérale du 21 juin 1935 concernant l’établissement de nouvelles cartes nationales[^14] est abrogée.
+La loi fédérale du 21 juin 1935 concernant l’établissement de nouvelles cartes nationales[^20] est abrogée.
 
 II
 
-Le code civil[^15] est modifié comme suit:
+Le code civil[^21] est modifié comme suit:
 
-…*[^16]*
+…[^22]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -545,11 +561,17 @@ Le code civil[^15] est modifié comme suit:
 [^6]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^7]: RS 210
 [^8]: RS 210
-[^9]: RO 2007 5779. La RPT entre en vigueur le 1er janv. 2008.
-[^10]: RS 210
-[^11]: RS 510.622.4
-[^12]: ACF du 21 mai 2008
-[^13]: O du 2 sept. 2009 (RO 2009 4721)
-[^14]: [RS 5 675; RO 1977 2249 ch. I 131]
-[^15]: RS 210
-[^16]: La mod. peut être consultée au RO 2008 2793.
+[^9]: Nouvelle teneur selon le ch. I 3 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2023 (RO 2021 654; FF 2020 6767).
+[^10]: Introduit par le ch. I 3 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2023 (RO 2021 654; FF 2020 6767).
+[^11]: Introduit par le ch. I 3 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2023 (RO 2021 654; FF 2020 6767).
+[^12]: Introduit par le ch. I 3 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2023 (RO 2021 654; FF 2020 6767).
+[^13]: Nouvelle teneur selon le ch. I 3 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2023 (RO 2021 654; FF 2020 6767).
+[^14]: Nouvelle teneur selon le ch. I 3 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2023 (RO 2021 654; FF 2020 6767).
+[^15]: RO 2007 5779. La RPT entre en vigueur le 1er janv. 2008.
+[^16]: RS 210
+[^17]: RS 510.622.4
+[^18]: ACF du 21 mai 2008
+[^19]: O du 2 sept. 2009 (RO 2009 4721)
+[^20]: [RS 5 675; RO 1977 2249 ch. I 131]
+[^21]: RS 210
+[^22]: La mod. peut être consultée au RO 2008 2793.
