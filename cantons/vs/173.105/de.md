@@ -3,27 +3,29 @@ jurisdiction: "VS"
 number: "173.105"
 title: "Reglement betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/1655/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/3075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18996"
 format: "lexwork"
 ---
 
 173.105
 
-Reglement<br>betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft
+Reglement<br>betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft \*
 
-vom 21.12.2011 (Stand 01.01.2012)
+(ReBG)
+
+vom 21.12.2011 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen den Artikel 27 Absatz 5 der Kantonsverfassung;
 
-eingesehen den Artikel 40 des Gesetzes über die Rechtspflege vom 11. Februar 2009;
+eingesehen den Artikel 40 des Gesetzes über die Rechtspflege vom 11. Februar 2009 (RPflG);
 
-eingesehen den Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
+eingesehen den Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
-auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+auf Antrag des für die Sicherheit zuständigen Departements, \*
 
 verordnet:
 
@@ -36,7 +38,7 @@ verordnet:
 <sup>2</sup> Es gilt nicht für die Einrichtungs- und Betriebskosten:
 
 - a) der Schlichtungskommission für Mietverhältnisse, des Arbeitsgerichtes und der Schlichtungskommission für Streitfälle im Zusammenhang mit dem Bundesgesetz über die Gleichstellung, welche zu Lasten des Kantons gehen;
-- b) des Gemeinderichters, des Polizeigerichtes und der Kindes- und Erwachsenenschutzbehörde, welche zu Lasten der Gemeinde gehen.
+- b) \* des Gemeinderichters und des Polizeigerichtes, welche zu Lasten der Gemeinde gehen.
 
 ###### Art. 2 Notwendige Lokale - Einrichtungskosten
 
@@ -125,9 +127,15 @@ CSW BO/Abl. 52/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 21.12.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 52/2011 |
+| 28.09.2022 | 01.01.2023 | Erlasstitel | geändert | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Ingress | geändert | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Art. 1 Abs. 2, b) | geändert | RO/AGS 2022-073 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 21.12.2011 | 01.01.2012 | Erstfassung | BO/Abl. 52/2011 |
+| Erlasstitel | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-073 |
+| Ingress | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-073 |
+| Art. 1 Abs. 2, b) | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-073 |
