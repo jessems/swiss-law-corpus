@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.06"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur de l'assistance au sol aux compagnies aériennes"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/219065/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33930"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Nouveau CTT
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -71,18 +71,20 @@ Obligations de l’employeur
 
 Art. 4
 Salaires (art. 322 et 360a CO)
-1 Les salaires minimaux bruts, pour une durée hebdomadaire de travail de 41 heures 15 minutes, sont les
-suivants :
+1 Les salaires minimaux bruts sont les suivants :
+Services passagers
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
-Services passagers
 Fonctions
+
 Salaire mensuel
 
 heure
 
 Annuité
+
+fr.x12
 
 fr.x13
 
@@ -92,328 +94,357 @@ fr.x12 fr.x13
 
 fr./h.
 
-4 271,31 3 942,75
+4 407,98 4 068,90
 
-23,90
+24,66
 
-35,42
+36,55
 
-32,70
+33,74
 
 0,20
 
-4 009,54
+Agent d'escale
+« enregistrement » 4 483,05 4 138,20
 
-24,30
+25,08
 
-37,44
+38,64
 
-34,56
-
-0,21
-
-4 211,94
-
-25,53
-
-39,47
-
-36,43
+35,67
 
 0,22
 
-4 151,22
+Agent d'escale
+« enregistrement
+gate »
 
-25,16
+4 708,28 4 346,10
 
-40,48
+26,34
 
-37,37
+40,73
 
-0,23
-
-4 364,76
-
-26,45
-
-40,48
-
-37,37
+37,60
 
 0,23
 
-4 009,54
+Agent d'escale
+« litigesbagages »
 
-24,30
+4 640,35 4 283,40
 
-37,44
+25,96
 
-34,56
+41,78
 
-0,21
+38,56
 
-3 997,40
+0,23
 
-24,23
+Agent d'escale
+« ticketing »
 
-45,54
+4 879,88 4 504,50
 
-42,04
+27,30
 
-0,25
+41,78
 
-4 174,50
+38,56
 
-25,30
+0,23
 
-45,54
+Agent d'escale
+« salons »
 
-42,04
+4 483,05 4 138,20
 
-0,25
+25,08
 
-4 174,50
+38,64
 
-25,30
+35,67
 
-45,54
+0,22
 
-42,04
+Agent d'escale
+« passagers à
+mobilité réduite
+(PMR) »
 
-0,25
+4 468,75 4 125,00
 
-3 839,55
+25,00
 
-23,27
+47,00
 
-34,41
+43,38
 
-31,76
+0,26
 
-0,19
+Agent d'escale
+« ambulancier »
+
+4 667,16 4 308,15
+
+26,11
+
+47,00
+
+43,38
+
+0,26
+
+Coordinateur
+« PMR »
+
+4 667,16 4 308,15
+
+26,11
+
+47,00
+
+43,38
+
+0,26
+
+Bagagiste
+
+4 290,00 3 960,00
+
+24,00
+
+35,51
+
+32,78
+
+0,20
 
 Superviseur
 « check-in/gate »
 et/ou « litigesbagages »
 
-5 165,92 4 768,54
-
-28,90
-
-45,54
-
-42,04
-
-0,25
-
-Superviseur
-« ticketing »
-
-5 331,47 4 921,36
+5 332,11 4 921,95
 
 29,83
 
-45,54
+47,00
 
-42,04
+43,38
 
-0,25
+0,26
+
+Superviseur
+« ticketing »
+
+5 501,93 5 078,70
+
+30,78
+
+47,00
+
+43,38
+
+0,26
 
 Superviseur
 « litigesbagages »
 
-5 100,14 4 707,82
+5 264,19 4 859,25
 
-28,53
+29,45
 
-45,54
+47,00
 
-42,04
+43,38
 
-0,25
+0,26
 
 Superviseur
 « salons »
 
-5 100,14 4 707,82
+5 264,19 4 859,25
 
-28,53
+29,45
 
-45,54
+47,00
 
-42,04
+43,38
 
-0,25
+0,26
 
-4 933,50 4 554,00 27,60
-Chargement
-Fonctions
-Salaire mensuel heure
+Superviseur
+« PMR »
 
-45,54
+5 090,80 4 699,20
 
-42,04
+28,48
 
-0,25
+47,00
 
-fr.x12
+43,38
+
+0,26
+
 Agent d'escale
 « floor walker »
 
-Agent d'escale
-« enregistrement » 4 343,67
-Agent d'escale
-« enregistrement
-gate »
-4 562,94
-Agent d'escale
-« litigesbagages »
-4 497,16
-Agent d'escale
-« ticketing »
-4 728,49
-Agent d'escale
-« salons »
-4 343,67
-Agent d'escale
-« passagers à
-mobilité réduite
-(PMR) »
-4 330,52
-Agent d'escale
-« ambulancier »
-4 522,38
-Coordinateur
-« PMR »
-4 522,38
-Bagagiste
-4 159,51
-
-Superviseur
-« PMR »
-
-fr.x12
-
-fr.x13
-
-Chargeur –
-manutentionnaire 4 271,31 3 942,75
-Chargeur –
-machiniste
-(roulage)
-4 508,12 4 161,34
-Chef d'équipe
-4 760,28 4 394,10
-Disposant /
-dispatcher
-5 089,18 4 697,70
-Superviseur
-« chargement »
-5 363,26 4 950,70
-
-Annuité
-
-fr./h.
-
-fr.x12 fr.x13
-
-fr./h.
-
-23,90
-
-35,42
-
-32,70
-
-0,20
-
-25,22
-
-37,44
-
-34,56
-
-0,21
-
-26,63
-
-39,47
-
-36,43
-
-0,22
-
-28,47
-
-43,52
-
-40,17
-
-0,24
-
-30,00
-
-45,54
-
-42,04
-
-0,25
-Source SILGENEVE PUBLIC, 2
-
-rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
-Tri-bagages
+Chargement
 Fonctions
 Salaire mensuel
-fr.x12
-
-fr.x13
 
 heure
 
 Annuité
 
+fr.x13
+
 fr./h.
 
 fr.x12 fr.x13
 
 fr./h.
 
-35,42
+Chargeur –
+manutentionnaire 4 407,98 4 068,90
 
-32,70
+24,66
+
+36,55
+
+33,74
 
 0,20
 
-37,44
+Chargeur –
+machiniste
+(roulage)
 
-34,56
+4 652,86 4 294,95
 
-0,21
+26,03
 
-41,49
+38,64
 
-38,30
+35,67
+
+0,22
+
+Chef d'équipe
+
+4 912,05 4 534,20
+
+27,48
+
+40,73
+
+37,60
 
 0,23
 
-45,54
+Disposant /
+dispatcher
 
-42,04
+5 251,68 4 847,70
+
+29,38
+
+44,91
+
+41,45
 
 0,25
 
-Manutentionnaire 4 271,31 3 942,75 23,90
+Superviseur
+« chargement »
+
+5 534,10 5 108,40
+
+30,96
+
+47,00
+
+43,38
+
+0,26
+
+fr.x12
+
+Tri-bagages
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
+Fonctions
+
+Salaire mensuel
+
+heure
+
+Annuité
+
+fr.x12
+
+fr.x13
+
+fr./h.
+
+fr.x12 fr.x13
+
+fr./h.
+
+Manutentionnaire 4 407,98 4 068,90
+
+24,66
+
+36,55
+
+33,74
+
+0,20
+
 Chargeur –
 machiniste
-4 453,31 4 110,74 24,91
+
+4 595,66 4 242,15
+
+25,71
+
+38,64
+
+35,67
+
+0,22
+
 Chef d'équipe
-4 672,57 4 313,14 26,14
+
+4 822,68 4 451,70
+
+26,98
+
+42,82
+
+39,53
+
+0,24
+
 Superviseur « tribagages »
-5 275,56 4 869,74 29,51
+
+5 444,73 5 025,90
+
+30,46
+
+47,00
+
+43,38
+
+0,26
+
 Opérations & Trafic
 Fonctions
-Salaire mensuel heure
-fr.x12
+Salaire mensuel
+
+heure
 
 Annuité
 
@@ -428,42 +459,42 @@ fr./h.
 Agent d'escale
 « trafic »
 
-4 827,16 4 455,84
+4 981,76 4 598,55
 
-27,01
+27,87
 
-42,50
+43,86
 
-39,23
+40,49
 
-0,24
+0,25
 
 Coordinateur
 « opérations
 (OPS) »
 
-5 046,42 4 658,24
+5 208,78 4 808,10
 
-28,23
+29,14
 
-43,52
+44,91
 
-40,17
+41,45
 
-0,24
+0,25
 
 Superviseur
 « OPS »
 
-5 320,51 4 911,24
+5 491,20 5 068,80
 
-29,77
+30,72
 
-45,54
+47,00
 
-42,04
+43,38
 
-0,25
+0,26
 
 Fret
 Fonctions
@@ -486,51 +517,51 @@ fr./h.
 
 Manutentionnaire
 
-4 271,31 3 942,75
+4 407,98 4 068,90
 
-23,90
+24,66
 
-35,42
+36,55
 
-32,70
+33,74
 
 0,20
 
 Rouleur
 
-4 508,12 4 161,34
+4 652,86 4 294,95
 
-25,22
+26,03
 
-38,46
+39,69
 
-35,50
+36,63
 
 0,22
 
 Chef d'équipe
 
-4 911,57 4 533,76
+5 069,35 4 679,40
 
-27,48
+28,36
 
-41,49
+42,82
 
-38,30
+39,53
 
-0,23
+0,24
 
 Agent de sécurité
 « cargo
 screener »
 
-4 508,12 4 161,34
+4 652,86 4 294,95
 
-25,22
+26,03
 
-40,48
+41,78
 
-37,37
+38,56
 
 0,23
 
@@ -538,13 +569,13 @@ Agent fret
 administration
 (DGR)
 
-4 508,12 4 161,34
+4 652,86 4 294,95
 
-25,22
+26,03
 
-40,48
+41,78
 
-37,37
+38,56
 
 0,23
 
@@ -552,18 +583,33 @@ Superviseur
 « warehouse
 (halle dépôt) »
 
-5 295,29 4 887,96
+5 464,39 5 044,05
 
-29,62
+30,57
 
-45,54
+47,00
 
-42,04
+43,38
 
-0,25
+0,26
 
 Superviseur
-« administration » 5 295,29 4 887,96 29,62 45,54 42,04 0,25
+« administration » 5 464,39 5 044,05
+
+30,57
+
+47,00
+
+43,38
+
+0,26(1)
+
+fr.x12
+
+1bis Les
+
+salaires minimaux mensualisés sont calculés pour une durée hebdomadaire de travail de
+41 heures 15 minutes.(1)
 2 Les salaires minimaux prévus à l'alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
 3 Les salaires évoluent chaque année selon l'annuité correspondant à la fonction, sous réserve des alinéas 4
 et 5.
@@ -572,17 +618,18 @@ la prise d'emploi.
 5 L'annuité n'est pas due lorsqu'une baisse de plus de 5% du trafic passager global de la plateforme
 aéroportuaire est constatée pour l'année précédente.
 6 Le caractère impératif des salaires s'étend aux articles 5 à 8 du présent contrat-type de travail; il est valable
-jusqu’au 31 décembre 2024.
+jusqu’au 31 décembre 2023.(1)
 Art. 5
 Frais d'équipement et d'entretien
 1 Lorsque l'employeur ne prend pas en charge les chaussures d'uniforme ou l'entretien de l'uniforme, il verse
 les montants mensuels forfaitaires suivants :
 a) 12,50 fr. pour les chaussures d'uniforme;
 b) 35,00 fr. pour les frais de nettoyage de l'uniforme.
-2 Ces montants sont versés aux employés quel que soit leur taux d'activité.
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
+2 Ces montants sont versés aux employés quel que soit leur taux d'activité.
+
 Art. 6
 
 Suppléments salariaux
@@ -643,16 +690,16 @@ g) Jeûne genevois;
 h) Noël;
 i) 31 Décembre.
 2 Les jours fériés n’entraînent aucune réduction du salaire des travailleurs payés au mois.
-Art. 12
-
-Absences justifiées (art. 329, al. 3, CO)
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
-1 En plus des jours fériés, l’employeur accorde à l'employé, sans réduction du salaire :
 
+Art. 12
+Absences justifiées (art. 329, al. 3, CO)
+1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(1)
 a) 3 jours de congé en cas de mariage de l'employé ou d’enregistrement de partenariat;
-b) 3 jours de congé lors de la naissance d’un enfant;
+b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
+paternité ou adoption au sens de l'alinéa 3 ne sont pas réalisées; (1)
 c) 3 jours de congé en cas de décès du conjoint, d'un partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
@@ -661,11 +708,11 @@ e) 1 jour de congé en cas de décès d’un oncle ou d’une tante.
 2 Lorsque le mariage, l’enregistrement de partenariat, la naissance ou les obsèques ont lieu à l’étranger et que
 le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde un jour de congé payé
 supplémentaire.
-3 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
-4 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
-(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
-(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
-maternité et d'adoption, du 21 avril 2005.
+3 Sont réservés les congés payés prévus par le droit fédéral en cas d'adoption, de maternité (art. 329f CO), de
+paternité (art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans
+sa santé (art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas
+de maternité et d'adoption, du 21 avril 2005.(1)
+4 Les absences justifiées qui tombent sur un jour non travaillé ou pendant les vacances sont compensées. (1)
 Art. 13
 Vacances (art. 329a et 329d CO)
 1 La durée des vacances annuelles est de :
@@ -709,12 +756,12 @@ Agent d'escale « enregistrement gate » : la fonction comprend les activités d
 drop, l'enregistrement, l'accueil, la fermeture de vols et l'acceptation de liste d’attente
 Agent d'escale « litiges-bagages » : la fonction comprend le traitement des bagages perdus,
 respectivement trouvés
-Agent d'escale « ticketing » : la fonction comprend les activités du comptoir de vente ainsi que la gestion
-d’irrégularités
-Agent d'escale « salons » : la fonction comprend les activités en lien avec les salons et l'accueil
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
+Agent d'escale « ticketing » : la fonction comprend les activités du comptoir de vente ainsi que la gestion
+d’irrégularités
+Agent d'escale « salons » : la fonction comprend les activités en lien avec les salons et l'accueil
 Agent d'escale « passagers à mobilité réduite (PMR) » : la fonction comprend les activités d'assistance
 aux PMR, usagers mineurs et familles ainsi que la conduite de bus et véhicules électriques
 Agent d'escale « ambulancier » : la fonction comprend les activités d'Agent d'escale « passagers à
@@ -763,12 +810,12 @@ Superviseur « OPS » : voir cahier des charges Superviseur « check-in/gate » 
 Fonctions des services FRET
 Manutentionnaire : la fonction comprend la construction des unités, la réception et le triage du fret import
 et transfert, la distribution et mise en travées des marchandises ainsi que la livraison du fret import aux clients
-Rouleur : la fonction comprend la construction des unités et la palettisation, la réception et le triage du fret
-import et transfert, la distribution et la mise en travées des marchandises, le transport des marchandises et
-des documents fret/poste de et vers l’avion
 Source SILGENEVE PUBLIC, 6
 
 rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour le secteur de ...
+Rouleur : la fonction comprend la construction des unités et la palettisation, la réception et le triage du fret
+import et transfert, la distribution et la mise en travées des marchandises, le transport des marchandises et
+des documents fret/poste de et vers l’avion
 Chef d'équipe : la fonction comprend les activités susmentionnées du « rouleur », la coordination et
 l'attribution des tâches au personnel « hall fret » ainsi que la conduite opérationnelle d’une équipe
 Agent de sécurité « cargo screener » : la fonction comprend l'acceptation du fret non sécurisé selon les
@@ -783,8 +830,6 @@ l'établissement des factures port dû, le tracing (Licence DGR)
 Superviseur « warehouse (halle dépôt) » : voir cahier des charges Superviseur « check-in/gate » et/ou
 « litiges-bagages »
 Superviseur « administration » : voir cahier des charges Superviseur « check-in/gate » et/ou « litigesbagages »
-Le présent CTT peut être téléchargé sur le site Internet du canton de Genève, à l'adresse suivante :
-https://www.ge.ch/contrats-types-travail-ctt/ctt-vigueur-geneve
 
 RSG
 
@@ -796,7 +841,10 @@ l'assistance au sol aux
 compagnies aériennes
 a. contrat-type édicté par la Chambre des
 relations collectives de travail
-Modification : néant
+Modifications :
+1. n. : 4/1bis;
+n.t. : 4/1, 4/6, 12/1 phr. 1, 12/1b, 12/3,
+12/4
 
 Date
 d'adoption
@@ -807,5 +855,9 @@ vigueur
 01.03.2022
 
 01.06.2022
+
+15.12.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 7
