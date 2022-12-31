@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/12/2"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/12/2/versions/1979/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/12/2/versions/2345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7117"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Kantonales Bürgerrechtsgesetz, KBüG)
 
-Vom 01.05.2016 (Stand 01.01.2018)
+Vom 01.05.2016 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -121,7 +121,7 @@ erlässt:
 
 ###### Art. 12 Bearbeitung von Personendaten
 
-<sup>1</sup> Die Einbürgerungsbehörden von Kanton und Gemeinden sind berechtigt, die zur Erfüllung ihrer Aufgaben nach diesem Gesetz und dem Bundesrecht notwendigen Personendaten zu bearbeiten, einschliesslich Persönlichkeitsprofilen und besonders schützenswerten Personendaten.
+<sup>1</sup> Die Einbürgerungsbehörden von Kanton und Gemeinden sind berechtigt, die zur Erfüllung ihrer Aufgaben nach diesem Gesetz und dem Bundesrecht notwendigen Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten und Profiling zu betreiben. \*
 
 <sup>2</sup> Sie dürfen zu diesem Zweck bei den sachlich zuständigen Behörden sowie bei vertrauenswürdigen Dritten die notwendigen Auskünfte einholen über:
 
@@ -236,12 +236,14 @@ SBE 2017 28
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.05.2016 | 01.01.2018 | Erlass | Erstfassung | SBE 2017 28 |
+| 05.09.2021 | 01.01.2023 | Art. 12 Abs. 1 | geändert | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.05.2016 | 01.01.2018 | Erstfassung | SBE 2017 28 |
+| Art. 12 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 
 [^1]: GS I A/1/1
 [^2]: SR 210
