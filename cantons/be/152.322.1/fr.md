@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211436/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et le pilotage de l'administration décentralisée de la
 Direction de l'intérieur et de la justice * (OOPAD)
-du 09.09.2009 (état au 01.01.2022)
+du 09.09.2009 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14, alinéa 1 et 17, alinéa 6 de la loi du 1 er février 2012 sur la protection de l’enfant et de l’adulte (LPEA) 1), 6a, alinéa 4 et 6b de la loi du 28 mars
@@ -41,8 +41,6 @@ des faillites, de celui des autorités de protection de l’enfant et de l’adu
 de la justice d’autre part, dans leurs relations mutuelles selon le modèle de la
 Nouvelle gestion publique. *
 
-1)
-
 RSB 213.316
 RSB 152.321
 RSB 211.1
@@ -54,6 +52,7 @@ RSB 153.01
 RSB 620.0
 * Tableaux des modifications à la fin du document
 09-102
+1)
 2)
 3)
 
@@ -61,11 +60,11 @@ RSB 620.0
 
 2
 
-3
-
 Elle fixe les droits et les devoirs du directeur exécutif ou de la directrice exécutive du bureau cantonal du registre foncier d’une part, et de la Direction de
 l'intérieur et de la justice d’autre part, dans leurs relations mutuelles selon le
 modèle de la Nouvelle gestion publique. *
+3
+
 Art. 2
 
 Définition générale des compétences
@@ -94,10 +93,10 @@ d'un organe compétent dans le domaine du notariat.
 
 Le directeur exécutif ou la directrice exécutive a la responsabilité de représenter les bureaux du registre foncier et d’assurer les relations avec les tiers. Il
 lui appartient notamment d’attribuer de manière judicieuse les ressources financières et les ressources humaines disponibles aux différentes unités.
-3
-
 Le bureau cantonal du registre foncier soutient l'Office juridique pour les
 questions législatives. Au surplus, l'organisation et les compétences de chacune des unités sont régies par le règlement des bureaux du registre foncier.
+3
+
 Art. 3
 2. Direction de l'intérieur et de la justice *
 1
@@ -113,19 +112,18 @@ RSB 152.221.131
 
 152.322.1
 
-2
-
 La Direction de l'intérieur et de la justice conclut des conventions de presta tions avec les offices et bureaux mentionnés à l’alinéa 1, les préfectures et les
 APEA en vue de leur pilotage. *
+2
+
 3
 
 Elle assume les tâches de surveillance et de contrôle prescrites aux cantons
 par le droit fédéral à l'égard des offices des poursuites et des faillites et des bureaux du registre foncier dans le cadre de conventions de prestations en application de l’alinéa 2. *
-4
-
 Au niveau de la Direction, les tâches décrites aux alinéas 1 et 2 ressortissent
 au directeur ou à la directrice de l'intérieur et de la justice et peuvent être déléguées. Au niveau des offices, les tâches énoncées à l’alinéa 1 relèvent de la
 présidence des directoires ou de sa suppléance ainsi que de la direction exécutive du bureau cantonal du registre foncier. *
+4
 
 2 Organisation
 Art. 4
@@ -139,20 +137,20 @@ une seule d’entre elles peut être membre ordinaire du directoire. *
 Le directoire des offices des poursuites et des faillites nomme des suppléants
 ou suppléantes à leurs membres ordinaires. La Direction de l'intérieur et de la
 justice confirme ces nominations. *
-2a
-
 Le directoire des bureaux du registre foncier est composé du directeur exécutif ou de la directrice exécutive du bureau cantonal du registre foncier, ainsi
 que des conservateurs et conservatrices en chef des bureaux régionaux du registre foncier. Les tâches, les compétences et l'organisation du directoire sont
 régies par le règlement des bureaux du registre foncier. Il convient de tenir un
 procès-verbal des résultats des séances. *
+2a
+
 3
 
 …*
 
-4
-
 Les dispositions de l’article 16 LPEA s’appliquent au directoire des APEA et
 celles de l’article 6 LPr au directoire des préfectures. *
+4
+
 5
 
 Les directoires peuvent inviter d’autres personnes à participer aux séances
@@ -166,20 +164,20 @@ Un président ou une présidente est à la tête de chaque directoire.
 
 4
 
-2
-
 La Direction de l'intérieur et de la justice nomme pour une période de deux
 ans le président ou la présidente du directoire des offices des poursuites et des
 faillites ainsi que ses suppléants ou suppléantes. Le mandat est renouvelable.
 Le directoire a un droit de proposition. *
+2
+
 2a
 
 Le directeur exécutif ou la directrice exécutive du bureau cantonal du registre
 foncier fait office de président ou présidente du directoire des bureaux du registre foncier. *
-3
-
 Les dispositions de l’article 17 LPEA s’appliquent à la présidence du directoire des APEA et celles de l’article 6a LPr à la présidence du directoire des
 préfectures. *
+3
+
 4
 
 Sous réserve d'une autre réglementation, le président ou la présidente a la
@@ -198,10 +196,10 @@ moins huit membres sont présents. Le quorum de leur comité est atteint lorsqu�
 
 Le quorum du directoire des offices des poursuites et des faillites est atteint
 lorsqu’au moins quatre membres ou membres suppléants sont présents. *
-3
-
 Les membres des directoires et des comités ont chacun une voix. En cas
 d’égalité, le président ou la présidente a voix prépondérante.
+3
+
 4
 
 Il convient de tenir un procès-verbal des résultats des séances.
@@ -243,12 +241,12 @@ soutenir l’administration centrale, les tribunaux et le Ministère public en
 cas de besoin.
 2
 Ils peuvent édicter des directives dans leur domaine de compétences. *
-3
-
 La Direction de l'intérieur et de la justice définit de manière détaillée les
 tâches et les responsabilités qui en découlent pour les différents groupes de
 produits dans des règlements et dans les conventions de prestations, après
 consultation des directoires. *
+3
+
 4
 
 L'alinéa 3 s'applique par analogie au directeur exécutif ou à la directrice exécutive du bureau cantonal du registre foncier, qui fixe les dispositions appropriées dans le règlement des bureaux du registre foncier. *
@@ -256,9 +254,8 @@ Art. 9a *
 Notariat
 1
 Le bureau cantonal du registre foncier encadre le domaine du notariat et prépare la législation qui s'y rapporte.
-2
-
 L'organe compétent dans le domaine du notariat est autonome dans son travail de surveillance.
+2
 
 152.322.1
 
@@ -304,11 +301,10 @@ d * des conservateurs et conservatrices en chef des bureaux régionaux du
 registre foncier pour les collaborateurs et les collaboratrices de ces unités.
 2
 …*
-3
-
 Les autorités d’engagement répartissent le personnel de manière optimale
 entre les unités administratives, en tenant compte en particulier des périodes
 de surcharge.
+3
 
 7
 
@@ -340,10 +336,10 @@ de perfectionnement externe (art. 157, al. 1 et art. 175, al. 2, lit. b OPers).
 Les services compétents peuvent déléguer les attributions prévues à l’alinéa
 1, lettres d à f, d’une manière générale ou au cas par cas, à des cadres des
 unités administratives des régions. *
-3
-
 Les autorisations relevant du droit du personnel que l’OPers octroie aux chefs
 et cheffes d’office sont de la compétence des chefs et cheffes des unités administratives régionales ainsi que du directeur exécutif ou de la directrice exécutive du bureau cantonal du registre foncier. Ils peuvent déléguer cette compétence à des cadres, d’une manière générale ou au cas par cas. *
+3
+
 4
 
 Si le membre d’un directoire, le directeur exécutif ou la directrice exécutive du
@@ -372,20 +368,20 @@ les préfets et les préfètes. *
 
 Il ou elle mène l’entretien d’évaluation périodique avec le président ou la pré sidente du directoire des offices des poursuites et des faillites et le directeur
 exécutif ou la directrice exécutive du bureau cantonal du registre foncier. *
-2
-
 Le chef ou la cheffe de l’OM ou une personne qu’il ou elle aura désignée
 mène l’entretien d’évaluation périodique avec les présidents et présidentes des
 APEA.
+2
+
 3
 
 …*
 
-4
-
 Le président ou la présidente du directoire des offices des poursuites et des
 faillites mène l’entretien d’évaluation périodique avec les membres ordinaires
 du directoire. *
+4
+
 5
 
 Le directeur exécutif ou la directrice exécutive du bureau cantonal du registre
@@ -399,12 +395,11 @@ Processus cantonaux
 1
 Les directoires et le directeur exécutif ou la directrice exécutive du bureau
 cantonal du registre foncier sont responsables de la mise en œuvre des processus cantonaux dans leur domaine d’activité. *
-2
-
 Les directoires et le directeur exécutif ou la directrice exécutive du bureau
 cantonal du registre foncier sont notamment responsables de l’établissement,
 de la gestion et du respect de leur enveloppe budgétaire et prennent les mesures adéquates en cas d’écarts. Ils attribuent à chaque domaine les ressources nécessaires et disponibles. Ils procèdent au controlling et établissent
 les rapports requis. *
+2
 
 9
 
@@ -424,11 +419,10 @@ c * dépenses liées uniques n’excédant pas 500'000 francs,
 d * dépenses liées périodiques n’excédant pas 100'000 francs.
 2
 Les dépenses qui dépassent les montants fixés à l’alinéa 1 doivent être soumises à l’organe compétent en matière d’autorisation.
-3
-
 Les directoires et les comités ainsi que le directeur exécutif ou la directrice
 exécutive du bureau cantonal du registre foncier peuvent déléguer les compétences énumérées à l’alinéa 1 à des cadres des régions ou des arrondissements administratifs, d’une manière générale ou au cas par cas. La Direction
 de l'intérieur et de la justice doit être informée de telles délégations de compétences. *
+3
 
 3.3 Informatique
 Art. 16
@@ -440,9 +434,8 @@ applications spécialisées requises. *
 
 Ils peuvent faire appel pour ces questions aux conseils du Secrétariat général
 (SG DIJ) ou lui confier certaines tâches dans une convention de prestations. *
-3
-
 Ils attribuent à chaque domaine les moyens informatiques nécessaires et disponibles. Ils procèdent au controlling et établissent les rapports requis. *
+3
 
 3.4 Infrastructure et logistique
 Art. 17
@@ -455,10 +448,9 @@ cantonal du registre foncier sont responsables de l’infrastructure et de la lo
 
 10
 
-2
-
 Les directoires ainsi que les conservateurs et conservatrices en chef des bureaux régionaux du registre foncier sont représentés dans les différentes commissions d’exploitation. Ils s’engagent en faveur d’une utilisation optimale des
 locaux et des infrastructures disponibles. *
+2
 
 3.4a Règlement de gestion et règlement des bureaux du registre
 foncier *
@@ -467,18 +459,17 @@ Art. 18
 1
 Le directoire des offices des poursuites et des faillites règle les détails relatifs
 à sa composition et à son activité dans un règlement de gestion. *
-1a
-
 Le directeur exécutif ou la directrice exécutive du bureau cantonal du registre
 foncier règle les détails relatifs à son activité dans un règlement. *
+1a
+
 2
 
 …*
 
-3
-
 La Direction de l'intérieur et de la justice approuve le règlement de gestion et
 le règlement des bureaux du registre foncier. *
+3
 
 3.5 Formation *
 Art. 18a * Organisation
@@ -493,10 +484,10 @@ inscrits au budget. *
 Art. 18b * Financement
 1
 L’article 10 de l’ordonnance du 20 décembre 2006 sur la formation des préposés et préposées aux poursuites et faillites (OFPr) 1) régit par analogie les indemnités des personnes chargées de la formation.
-2
-
 Les articles 9 et 10a OFPr s’appliquent par analogie aux émoluments des
 participants. Les montants dépendent de la durée de la formation.
+2
+
 3
 
 La commission de la formation compétente décide des montants mentionnés
@@ -529,10 +520,10 @@ Le SG DIJ est compétent pour les questions de gestion du personnel et doit
 s’entendre à cet égard avec les autres Directions, notamment avec la Direction
 des finances et la Chancellerie d’Etat. Cela vaut en particulier pour les engagements effectués en dehors de l’état des postes d’un groupe de produits, pour le
 reclassement de postes prévus dans l’état des postes, ainsi que pour des dispositions de la convention de prestations en la matière. *
-3
-
 Le SG DIJ assure la communication et la mise en œuvre uniforme des
 consignes dans le domaine du personnel. *
+3
+
 4
 
 Il est l’interlocuteur des directoires et de leur comité ainsi que du directeur
@@ -545,10 +536,9 @@ Le SG DIJ fixe les principes de base pour toutes les unités administratives
 décentralisées dans le domaine des finances et de la comptabilité. Il édicte des
 directives en la matière et est responsable du déroulement correct des affaires
 dans ce domaine. *
-2
-
 Il coordonne l’établissement du budget, du plan intégré «mission-financement», du plan des investissements, de l’extrapolation, de la clôture des
-comptes ainsi que du calcul des coûts, des prestations et des rentrées financières. Il édicte des directives techniques et veille à ce qu’une formation spécifique à la Direction soit disponible.
+comptes ainsi que du calcul des coûts, des prestations et des rentrées financières. Il édicte des directives techniques et veille à ce qu’une formation spécifique à la Direction soit disponible. *
+2
 
 152.322.1
 
@@ -563,12 +553,12 @@ Ces derniers doivent être concrétisés dans les conventions de prestations. *
 
 Le SG DIJ est responsable des applications spécialisées et des applications
 de groupe de la Direction de l'intérieur et de la justice. *
-3
-
 Il effectue les tâches TIC devant être centralisées et veille à leur mise en
 œuvre, en collaboration avec les directoires et avec le directeur exécutif ou la
 directrice exécutive du bureau cantonal du registre foncier. Il assure en outre la
 communication, le conseil et le pilotage dans ce domaine. *
+3
+
 Art. 23 *
 Infrastructure et logistique
 1
@@ -1321,6 +1311,7 @@ Décision
 24.11.2021
 24.11.2021
 24.11.2021
+16.11.2022
 
 16
 Entrée en vigueur
@@ -1353,6 +1344,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -1389,6 +1381,7 @@ Art. 20 al. 3
 Art. 21 al. 1
 Art. 22 al. 2
 Art. 23 al. 1
+Art. 21 al. 2
 
 modifié
 modifié
@@ -1419,6 +1412,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 21-028
 21-028
@@ -1449,6 +1443,7 @@ modifié
 21-119
 21-119
 21-119
+22-099
 
 17
 
@@ -2171,6 +2166,7 @@ Art. 20 al. 4
 Art. 21 al. 1
 Art. 21 al. 1
 Art. 21 al. 1
+Art. 21 al. 2
 Art. 22 al. 1
 Art. 22 al. 1
 Art. 22 al. 2
@@ -2201,6 +2197,7 @@ Art. 24 al. 1
 29.08.2012
 23.10.2019
 24.11.2021
+16.11.2022
 24.01.2018
 23.10.2019
 29.08.2012
@@ -2232,6 +2229,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2020
 01.01.2022
+01.01.2023
 01.03.2018
 01.01.2020
 01.01.2013
@@ -2279,6 +2277,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 
@@ -2296,6 +2295,7 @@ modifié
 12-64
 19-062
 21-119
+22-099
 18-012
 19-062
 12-64
