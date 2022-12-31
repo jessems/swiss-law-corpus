@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890/versions/3341/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890/versions/4047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10975"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
 (AVAHG)
 
-vom 18.01.2000 (Stand 01.01.2019)
+vom 18.01.2000 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -43,6 +43,8 @@ beschliesst:
 
 <sup>1</sup> Die regionalen Arbeitsvermittlungszentren (RAV) sorgen für die Wiedereingliederung der Arbeitslosen und die Besetzung offener Stellen. Sie stehen zu diesem Zweck in engem Kontakt mit der Arbeitgeberschaft.
 
+<sup>1<sup>bis</sup></sup> Sie sind die zuständigen Behörden für die Bearbeitung der Anmeldung zur Arbeitsvermittlung gemäss Artikel 10 Absatz 3 des Bundesgesetzes. Sie prüfen die Anmeldung auf Vollständigkeit. Sie dürfen mittels Abrufverfahren auf die kantonale Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^10] zugreifen, um den Wohnort der versicherten Personen zu überprüfen. Sie leiten die Unterlagen für die Bezugsberechtigung an die zuständige Arbeitslosenkasse weiter. \*
+
 <sup>2</sup> Sie führen mit den Arbeitslosen im Sinn einer Standortbestimmung Beratungs- und Vermittlungsgespräche durch und leisten Bewerbungshilfe. Sie arbeiten dabei namentlich mit der zuständigen Arbeitslosenkasse, den für die Berufsbildung und die Weiterbildung zuständigen Stellen, der Invalidenversicherung, den Sozialämtern und anderen Sozialeinrichtungen sowie Vertrauensärzten zusammen.
 
 <sup>3</sup> Als Informations- und Koordinationsstellen für die Beratung, Betreuung, Beschäftigung, Weiterbildung und Vermittlung weisen sie die Arbeitslosen nach der Standortbestimmung wenn nötig an die zuständigen Stellen und Einrichtungen oder an die privaten Stellenvermittlungen, mit denen Verträge über die Zusammenarbeit bestehen.
@@ -57,21 +59,13 @@ beschliesst:
 
 <sup>3</sup> Der Verwaltungsrat des Sozialversicherungszentrums erlässt das Kassenreglement gemäss Artikel 79 Absatz 1 des Bundesgesetzes. \*
 
-###### § 5 Arbeitsämter der Gemeinden
-
-<sup>1</sup> Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 (AVIV)[^10] sind die Arbeitsämter der Gemeinden.
-
-<sup>2</sup> Die Arbeitsämter der Gemeinden erbringen gegenüber den Versicherten administrative Hilfestellungen bei der Anmeldung zur Arbeitsvermittlung und bei der Datenerhebung für die Bezugsberechtigung. Sie leiten die erforderlichen Unterlagen nach den Anordnungen des Geschäftsfeldes Wirtschaft und Arbeit an die zuständige Arbeitslosenkasse oder das zuständige regionale Arbeitsvermittlungszentrum weiter. \*
-
-<sup>3</sup> Die Arbeitsämter der Gemeinden informieren im Rahmen von Artikel 125 AVIV das zuständige regionale Arbeitsvermittlungszentrum und die zuständige Arbeitslosenkasse über alle Tatsachen, die für die Beurteilung der Anspruchsberechtigung erheblich sind.
-
-<sup>4</sup> Die Arbeitsämter der Gemeinden melden ihnen bekannte offene Stellen dem zuständigen regionalen Arbeitsvermittlungszentrum zur Aufnahme in das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik.
+###### § 5 \* …
 
 ###### § 6 Tripartite Kommission
 
 <sup>1</sup> Der Regierungsrat wählt die tripartite Kommission und ihren Präsidenten oder ihre Präsidentin.
 
-<sup>2</sup> Die tripartite Kommission setzt sich zu gleichen Teilen aus Vertreterinnen und Vertretern der Arbeitgeber- und der Arbeitnehmerschaft sowie der kantonalen und der kommunalen Arbeitsmarktbehörden zusammen.
+<sup>2</sup> Die tripartite Kommission setzt sich zu gleichen Teilen aus Vertreterinnen und Vertretern der Arbeitgeber- und der Arbeitnehmerschaft und der kantonalen Arbeitsmarktbehörde sowie aus Vertreterinnen und Vertretern der Gemeinden zusammen. \*
 
 <sup>3</sup> Die kantonale Arbeitslosenkasse ist mit beratender Stimme durch ein Mitglied vertreten.
 
@@ -79,9 +73,7 @@ beschliesst:
 
 ## 1.2 Entschädigungsanspruch für Feiertage
 
-###### § 7
-
-<sup>1</sup> Zusätzlich zu den in Artikel 19 des Bundesgesetzes genannten Feiertagen besteht ein Entschädigungsanspruch an folgenden Feiertagen: Karfreitag, Fronleichnam, Mariä Himmelfahrt, Allerheiligen und Stefanstag.
+###### § 7 \* …
 
 ## 1.3 … \*
 
@@ -143,13 +135,17 @@ beschliesst:
 
 ###### § 16 Rechtsschutz
 
-<sup>1</sup> Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden.
+<sup>1</sup> Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden. Bei Verfügungen der regionalen Arbeitsvermittlungszentren ist die Einsprache bei der kantonalen Amtsstelle gemäss § 2 zu erheben. \*
 
 <sup>2</sup> Die Einspracheentscheide sind innert 30 Tagen beim Kantonsgericht[^13] mit Verwaltungsgerichtsbeschwerde anfechtbar.
 
 ###### § 17 Aufhebung eines Erlasses
 
 <sup>1</sup> Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988[^14] wird aufgehoben.
+
+###### § 17a \* Übergangsbestimmung zur Änderung vom 24. Oktober 2022
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der Änderung dieses Gesetzes vom 24. Oktober 2022 hängigen Einsprachen gegen Verfügungen, die von den regionalen Arbeitsvermittlungszentren erlassen wurden, werden von der kantonalen Amtsstelle gemäss § 2 entschieden.
 
 ###### § 18 Inkrafttreten
 
@@ -171,12 +167,16 @@ K 2000 153 | G 2000 144
 | § 2 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 2 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 3 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
+| § 3 Abs. 1<sup>bis</sup> | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-005 |
 | § 3 Abs. 4 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 4 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
 | § 4 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 4 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 5 | 24.10.2022 | 01.01.2023 | aufgehoben | G 2023-005 |
 | § 5 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
 | § 5 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 6 Abs. 2 | 24.10.2022 | 01.01.2023 | geändert | G 2023-005 |
+| § 7 | 24.10.2022 | 01.01.2023 | aufgehoben | G 2023-005 |
 | Titel 1.3 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 8 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 9 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
@@ -186,6 +186,8 @@ K 2000 153 | G 2000 144
 | § 13 | 26.05.2014 | 01.01.2015 | aufgehoben | G 2014 325 |
 | § 14 | 26.05.2014 | 01.01.2015 | geändert | G 2014 325 |
 | § 14 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 16 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-005 |
+| § 17a | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-005 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -214,6 +216,12 @@ K 2000 153 | G 2000 144
 | 10.09.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | G 2018-066 |
+| 24.10.2022 | 01.01.2023 | § 3 Abs. 1<sup>bis</sup> | eingefügt | G 2023-005 |
+| 24.10.2022 | 01.01.2023 | § 5 | aufgehoben | G 2023-005 |
+| 24.10.2022 | 01.01.2023 | § 6 Abs. 2 | geändert | G 2023-005 |
+| 24.10.2022 | 01.01.2023 | § 7 | aufgehoben | G 2023-005 |
+| 24.10.2022 | 01.01.2023 | § 16 Abs. 1 | geändert | G 2023-005 |
+| 24.10.2022 | 01.01.2023 | § 17a | eingefügt | G 2023-005 |
 
 [^1]: GR 1999 1574
 [^2]: SRL Nr. 880
@@ -224,7 +232,7 @@ K 2000 153 | G 2000 144
 [^7]: SR 823.20
 [^8]: SR 822.41
 [^9]: SR 832.20
-[^10]: SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^10]: SRL-Nr. 25
 [^11]: SRL Nr. 885
 [^12]: SR 836.1
 [^13]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
