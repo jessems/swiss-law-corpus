@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "640.11"
-title: "Verordnung zum Gesetz über die Staats- und Gemeindesteuern"
+title: "Steuerverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219568/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
 
 640.11
 
-Verordnung zum Gesetz über die Staats- und
-Gemeindesteuern * (StV)
-vom 10. November 1992 (Stand 1. Juli 2022)
+Steuerverordnung * (StV)
+vom 10. November 1992 (Stand 1. Januar 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -38,24 +37,23 @@ die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit di
 § 1c *
 Ausschluss der Sozialabzüge
 1 Sozialabzüge gemäss § 36 und § 53 des Gesetzes sind nicht zulässig.
+§ 1d *
+Anwendbare Tarife; Satzbestimmung
+1 Die jährliche Steuer nach dem Aufwand wird nach dem ordentlichen Einkommenssteuertarif gemäss § 37 beziehungsweise Vermögenssteuertarif § 54 des Gesetzes
+berechnet.
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 640.11
-§ 1d *
 
 StV
 
-Anwendbare Tarife; Satzbestimmung
-
-Die jährliche Steuer nach dem Aufwand wird nach dem ordentlichen Einkommenssteuertarif gemäss § 37 beziehungsweise Vermögenssteuertarif § 54 des Gesetzes
-berechnet.
-2 Das nicht unter § 17a Abs. 6 Ziff. 1 bis Ziff. 6 des Gesetzes fallende Einkommen
+Das nicht unter § 17a Abs. 6 Ziff. 1 bis Ziff. 6 des Gesetzes fallende Einkommen
 und Vermögen des Steuerpflichtigen bleibt in Abweichung von § 10 Abs. 1 des Gesetzes auch für die Festsetzung des Steuersatzes ausser Betracht. *
 3 Steuergutschriften gemäss § 188a Abs. 2 des Gesetzes sind im geschuldeten Steuerbetrag eingeschlossen. *
-1
+2
 
 § 1e *
 Modifizierte Besteuerung
@@ -68,9 +66,8 @@ Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteile aus 
 2 Der Steuersatz für diese Einkünfte bestimmt sich nach dem Grundsatz der Vollprogression gemäss § 10 Abs. 1 des Gesetzes.
 § 1f *
 Widerruf des Steuerstatus
-1 Haben unrichtige oder unvollständige Angaben gegenüber den Steuerbehörden
-dazu geführt, dass ein Steuerpflichtiger nach § 17a des Gesetzes besteuert worden
-ist, kann die entsprechende Besteuerung widerrufen und durch eine ordentliche Besteuerung ersetzt werden.
+1 Haben unrichtige oder unvollständige Angaben gegenüber den Steuerbehörden dazu geführt, dass ein Steuerpflichtiger nach § 17a des Gesetzes besteuert worden ist,
+kann die entsprechende Besteuerung widerrufen und durch eine ordentliche Besteuerung ersetzt werden.
 2 Dabei gelten die Bestimmungen über das Nachsteuer- und Steuerstrafverfahren
 sinngemäss.
 § 1g *
@@ -81,17 +78,15 @@ sinngemäss.
 § 2
 Mietwert
 1 Der Mietwert der vom Steuerpflichtigen selbstgenutzten Teile seiner Liegenschaften ist zum Marktwert zu bemessen.
+2 Zu berücksichtigen sind insbesondere das ortsübliche Mietzinsniveau sowie die
+Gesamtheit aller wertbildenden Faktoren wie Lage, Grösse, Beschaffenheit, Ausbaustandard und Umschwung der Liegenschaft sowie die darauf einwirkenden Immissionen.
+3 Grundlage bildet der durch den Liegenschaftenschätzer ermittelte Mietwert, welcher jährlich zu indexieren ist. *
 
 2
 
 StV
 
 640.11
-
-Zu berücksichtigen sind insbesondere das ortsübliche Mietzinsniveau sowie die
-Gesamtheit aller wertbildenden Faktoren wie Lage, Grösse, Beschaffenheit, Ausbaustandard und Umschwung der Liegenschaft sowie die darauf einwirkenden Immissionen.
-3 Grundlage bildet der durch den Liegenschaftenschätzer ermittelte Mietwert, welcher jährlich zu indexieren ist. *
-2
 
 § 2a–3 * …
 § 3a *
@@ -118,6 +113,12 @@ definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV) 1) sinngemäss a
 Vorsorge nach § 38b Abs. 1 des Gesetzes steht unter dem Vorbehalt von
 Art. 79b Abs. 3 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und
 Invalidenvorsorge (BVG)2).
+§ 6*
+Geschäftsmässig begründeter Aufwand
+1 Die Prämien für ein angemessenes Krankentaggeld des Unternehmers gelten als
+geschäftsmässig begründeter Aufwand.
+2 Abschreibungen und Rückstellungen können nur auf Bestandteilen des Geschäftsvermögens vorgenommen werden. Dabei ist mindestens eine Abschreibungstabelle
+zu führen.
 1)
 2)
 
@@ -127,17 +128,8 @@ SR 831.40
 3
 
 640.11
-§ 6*
 
 StV
-
-Geschäftsmässig begründeter Aufwand
-
-Die Prämien für ein angemessenes Krankentaggeld des Unternehmers gelten als
-geschäftsmässig begründeter Aufwand.
-2 Abschreibungen und Rückstellungen können nur auf Bestandteilen des Geschäftsvermögens vorgenommen werden. Dabei ist mindestens eine Abschreibungstabelle
-zu führen.
-1
 
 § 7
 Unterhaltskosten von Liegenschaften
@@ -168,28 +160,28 @@ steuerpflichtige Person vorgenommen wird.
 Ersatzneubau
 1 Als Ersatzneubau gilt ein Bau, der nach Abschluss des Rückbaus eines Wohngebäudes oder eines gemischt genutzten Gebäudes innert angemessener Frist auf dem
 gleichen Grundstück errichtet wird und eine gleichartige Nutzung aufweist.
+§ 7c *
+Auf die beiden nachfolgenden Steuerperioden übertragbare Kosten
+1 Können die dem Energiesparen und dem Umweltschutz dienenden Investitionskosten oder die Rückbaukosten im Hinblick auf den Ersatzneubau im Jahr der angefallenen Aufwendungen nicht vollständig steuerlich berücksichtigt werden, so können
+die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
+2 Können die übertragenen Kosten auch in dieser Steuerperiode nicht vollständig
+steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
 
 4
 
 StV
 
-§ 7c *
-
 640.11
-Auf die beiden nachfolgenden Steuerperioden übertragbare Kosten
 
-Können die dem Energiesparen und dem Umweltschutz dienenden Investitionskosten oder die Rückbaukosten im Hinblick auf den Ersatzneubau im Jahr der angefallenen Aufwendungen nicht vollständig steuerlich berücksichtigt werden, so können
-die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
-2 Können die übertragenen Kosten auch in dieser Steuerperiode nicht vollständig
-steuerlich berücksichtigt werden, so können die verbleibenden Kosten auf die folgende Steuerperiode übertragen werden.
-3 Der Übertrag erfolgt, sofern das Reineinkommen negativ ist.
-4 Werden Kosten auf eine folgende Steuerperiode übertragen, so kann auch in dieser
+Der Übertrag erfolgt, sofern das Reineinkommen negativ ist.
+Werden Kosten auf eine folgende Steuerperiode übertragen, so kann auch in dieser
 Steuerperiode kein Pauschalabzug geltend gemacht werden.
 5 Erfolgt nach Vornahme des Ersatzneubaus ein Wohnsitzwechsel innerhalb der
 Schweiz oder eine Eigentumsübertragung der Liegenschaft, so behält die steuerpflichtige Person das Recht, die verbleibenden übertragbaren Kosten abzuziehen.
 Dies gilt auch bei Wegzug ins Ausland, wenn die Liegenschaft im Eigentum der
 steuerpflichtigen Person verbleibt.
-1
+3
+4
 
 § 8*
 Liegenschaftenaufwand nach Erwerb
@@ -209,23 +201,20 @@ für mehr als zehn Jahre alte Gebäude 20 Prozent des Bruttomietertrages beziehu
 erworbenen Liegenschaften, die Verwaltung durch Dritte, die Investitionen, die dem
 Energiesparen und dem Umweltschutz dienen, die Rückbaukosten im Hinblick auf
 den Ersatzneubau, die Versicherungsprämien, die Denkmalpflege sowie die Liegenschaftensteuer inbegriffen. *
-
-5
-
-640.11
 § 10
-
-StV
-
 Ausschluss der Pauschalierung
-
-Nur die tatsächlichen Unterhaltskosten können abgezogen werden:
+1 Nur die tatsächlichen Unterhaltskosten können abgezogen werden:
 1.
 bei Liegenschaften des Geschäftsvermögens
 2.
 bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden
 3. * …
-1
+
+5
+
+640.11
+
+StV
 
 § 10a * Vermögensverwaltungskosten
 1 Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Abs. 2 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2 Promille des Steuerwertes der
@@ -248,22 +237,18 @@ des Gesetzes abzugsfähig.
 private Lebenshaltungskosten. Die darüber hinausgehenden Beträge werden als behinderungsbedingte Kosten anerkannt. *
 4 Hilflosenentschädigungen der AHV und IV sind von den behinderungsbedingten
 Kosten abzuziehen. *
-
-6
-
-640.11
-
-StV
-
 § 11c *
-
 Kinderbetreuungskosten
-
-Für die Drittbetreuung von Kindern nach § 34 Abs. 1 Ziff. 13 des Gesetzes können
+1 Für die Drittbetreuung von Kindern nach § 34 Abs. 1 Ziff. 13 des Gesetzes können
 pro Kind in der Regel 75 Prozent der nachgewiesenen Kosten, maximal jedoch
 Fr. 10'100 in Abzug gebracht werden. *
 2 Die betreuende Person muss das 16. Altersjahr vollendet haben.
-1
+
+6
+
+StV
+
+640.11
 
 § 12
 Unterstützungsabzug
@@ -292,6 +277,11 @@ entsprechend aufgeteilt. *
 Nicht kotierte Wertpapiere
 1 Für die Berechnung des Ertragswertes ist in der Regel der Durchschnitt der letzten
 drei Geschäftsjahre massgebend. Der Kapitalisierungszinssatz wird durch den Regierungsrat festgelegt. *
+2 Der Unternehmenswert entspricht bei der Mittelwertmethode dem Durchschnitt des
+je einfach gewichteten Ertrags- und Substanzwertes.
+§ 13a * Vermögenssteuer bei Mitarbeiterbeteiligungen
+1 Mitarbeiterbeteiligungen nach § 19b Abs. 1 des Gesetzes sind zum Verkehrswert
+einzusetzen. Allfällige Sperrfristen sind angemessen zu berücksichtigen.
 
 7
 
@@ -299,14 +289,9 @@ drei Geschäftsjahre massgebend. Der Kapitalisierungszinssatz wird durch den Reg
 
 StV
 
-Der Unternehmenswert entspricht bei der Mittelwertmethode dem Durchschnitt des
-je einfach gewichteten Ertrags- und Substanzwertes.
+Mitarbeiterbeteiligungen nach § 19b Abs. 3 und § 19c des Gesetzes sind bei Zuteilung ohne Steuerwert zu deklarieren.
 2
 
-§ 13a * Vermögenssteuer bei Mitarbeiterbeteiligungen
-1 Mitarbeiterbeteiligungen nach § 19b Abs. 1 des Gesetzes sind zum Verkehrswert
-einzusetzen. Allfällige Sperrfristen sind angemessen zu berücksichtigen.
-2 Mitarbeiterbeteiligungen nach § 19b Abs. 3 und § 19c des Gesetzes sind bei Zuteilung ohne Steuerwert zu deklarieren.
 § 13b *
 
 …
@@ -318,7 +303,7 @@ Steuerperiode
 beträgt.
 § 15 *
 Bemessung des Einkommens
-1 Massgeblich für die Bemessung des steuerbaren Einkommens sind die in der Steu erperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch wenn die Steuerpflicht
+1 Massgeblich für die Bemessung des steuerbaren Einkommens sind die in der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch wenn die Steuerpflicht
 nur während eines Teils der Steuerperiode bestanden hat.
 2 Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig
 fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach
@@ -332,6 +317,10 @@ bei Aufnahme oder Aufgabe der Erwerbstätigkeit oder bei einer Änderung des Zei
 mehr oder weniger als zwölf Monate umfasst.
 2 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für
 die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
+3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung heranzuziehen. Bei unterjähriger Steuerpflicht
+und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die Satzbestimmung auf zwölf Monate umgerechnet; die Umrechnung erfolgt aufgrund der
+Dauer der Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für die
+Satzbestimmung nur aufgrund der Dauer des Geschäftsjahres auf zwölf Monate umgerechnet werden.
 
 8
 
@@ -339,13 +328,9 @@ die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
 
 StV
 
-Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung heranzuziehen. Bei unterjähriger Steuerpflicht
-und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die Satzbestimmung auf zwölf Monate umgerechnet; die Umrechnung erfolgt aufgrund der
-Dauer der Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für die
-Satzbestimmung nur aufgrund der Dauer des Geschäftsjahres auf zwölf Monate umgerechnet werden.
-4 Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
+Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
 5 Bei Aufgabe der selbständigen Erwerbstätigkeit bleiben bei der Bemessung des Erwerbseinkommens die Bestimmungen nach § 38b des Gesetzes vorbehalten. *
-3
+4
 
 3. Steuern der juristischen Personen
 § 17 *
@@ -366,19 +351,20 @@ Kapitalsteuer für Kapitalgesellschaften und Genossenschaften
 
 …
 
-9
-
-640.11
-
-StV
-
 4. Quellensteuer für natürliche und juristische Personen
 4.1. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt im Kanton *
 § 22 *
 Steuerabzug und Neuberechnung *
 1 Der Steuerabzug umfasst die direkte Bundessteuer, die Staats- und Gemeindesteuern sowie die Feuerwehrersatzabgabe. *
-2 Jede quellensteuerpflichtige Person – unabhängig von ihrer Ansässigkeit – kann bis
+
+9
+
+640.11
+
+StV
+
+Jede quellensteuerpflichtige Person – unabhängig von ihrer Ansässigkeit – kann bis
 zum 31. März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres eine Neuberechnung der Quellensteuer beantragen, und zwar in den nachfolgend abschliessend angeführten Fällen: *
 1. * Falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohns
 2. * falsche Ermittlung des satzbestimmenden Einkommens
@@ -388,9 +374,11 @@ Abs. 3 des Gesetzes
 3 Die Bestimmungen der Verordnung des Eidgenössischen Finanzdepartements über
 die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV) 1)
 gelten sinngemäss auch für die Belange der Staats- und Gemeindesteuern. *
+2
+
 § 22a * Tarifmitteilung *
 1–2 … *
-3 Das Gemeindesteueramt teilt dem Schuldner der steuerbaren Leistung den anwendbaren Tarif mit. *
+3 Die Steuerverwaltung teilt dem Schuldner der steuerbaren Leistung den anwendbaren Tarif mit. *
 4 … *
 § 22b *
 
@@ -404,17 +392,6 @@ bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlich
 Verfahren für das gesamte Einkommen und Vermögen durchgeführt. *
 2 Die ordentliche Veranlagung wird beibehalten, auch wenn der Grenzbetrag gemäss
 Abs. 1 vorübergehend oder dauernd wieder unterschritten wird.
-
-1)
-
-10
-
-SR 642.118.2
-
-640.11
-
-StV
-
 § 23a–24 *
 
 …
@@ -423,7 +400,17 @@ StV
 Wohnsitz oder Aufenthalt in der Schweiz *
 § 24a *
 
+1)
+
+10
+
 …
+
+SR 642.118.2
+
+640.11
+
+StV
 
 § 24b * Grundsatz
 1 Die Bestimmungen der Quellensteuerverordnung gelten sinngemäss auch für die
@@ -435,9 +422,11 @@ Belange der Staats- und Gemeindesteuern.
 4.3. Allgemeine Bestimmungen *
 § 26 *
 Abrechnungsperiode, Ablieferung
-1 Der Schuldner der steuerbaren Leistung hat in der Regel monatlich mit der Bezugsbehörde abzurechnen. Auf Antrag kann die Bezugsbehörde Schuldnern der steuerbaren Leistung mit bis zu zehn Quellensteuerpflichtigen die vierteljährliche Abrechnung gestatten. *
+1 Der Schuldner der steuerbaren Leistung hat in der Regel monatlich mit der Steuerverwaltung abzurechnen. Auf Antrag kann die Steuerverwaltung Schuldnern der
+steuerbaren Leistung mit bis zu zehn Quellensteuerpflichtigen die vierteljährliche
+Abrechnung gestatten. *
 2 Der Schuldner der steuerbaren Leistung hat die Quellensteuern innert 20 Tagen
-nach Beginn des auf die Fälligkeit folgenden Monats oder bei vierteljährlicher Ab rechnung innert 20 Tagen nach Quartalsende mit der Bezugsbehörde abzurechnen. *
+nach Beginn des auf die Fälligkeit folgenden Monats oder bei vierteljährlicher Abrechnung innert 20 Tagen nach Quartalsende mit der Steuerverwaltung abzurechnen. *
 3 Für verspätet abgelieferte Quellensteuerabrechnungen werden Ausgleichszinsen erhoben. *
 § 26a *
 
@@ -516,9 +505,11 @@ der Grundstückgewinn- und Handänderungssteuer nach § 204 bis § 206 des Geset
 6. Steuerbehörden
 § 32
 Bezugsbehörde
-1 Die Einkommens- und Vermögenssteuer natürlicher Personen sowie die Quellensteuer werden durch die Politische Gemeinde bezogen. *
+1 Die Einkommens- und Vermögenssteuer werden durch die Politische Gemeinde
+bezogen. *
 2 Der Bezug der Gewinn- und Kapitalsteuer beziehungsweise der Minimalsteuer
-vom Grundeigentum juristischer Personen, der Quellensteuer auf Renten und Kapitalabfindungen, der Liegenschaftensteuer, der Grundstückgewinnsteuer sowie sämtlicher Bussen und Gebühren obliegt der Steuerverwaltung. *
+vom Grundeigentum juristischer Personen, der Quellensteuer, der Liegenschaftensteuer, der Grundstückgewinnsteuer sowie sämtlicher Bussen und Gebühren obliegt
+der Steuerverwaltung. *
 3 Der Bezug der Handänderungssteuer erfolgt durch das Grundbuchamt.
 § 33
 Kontrolle des Steuerbezugs, Revision
@@ -531,18 +522,15 @@ gewähren.
 13
 
 640.11
-§ 34
 
 StV
 
+§ 34
 Revisionstabelle
-
-Die Gemeindesteuerämter erstellen jedes Kalenderjahr eine Steuerrevisionstabelle
+1 Die Gemeindesteuerämter erstellen jedes Kalenderjahr eine Steuerrevisionstabelle
 nach den Weisungen der Steuerverwaltung. *
 2 Die eingeforderten Revisionsunterlagen sind der Steuerverwaltung zusammen mit
 der Steuerrevisionstabelle bis spätestens am 31. Januar des folgenden Jahres einzureichen.
-1
-
 § 34a * Körperschaftsabrechnung
 1 Die Steuerverwaltung prüft insbesondere, ob die Politischen Gemeinden den
 Staatssteueranteil vollständig und fristgerecht abliefern.
@@ -571,14 +559,9 @@ Einwilligung der steuerpflichtigen Person vor, kann die Veranlagungs- oder Bezug
 
 StV
 
-§ 35b *
-
-Geheimhaltung von beigezogenen Dritten
-
-Dritte und deren Personal, die für das Datenscanning beigezogen werden, unterliegen für sämtliche in Ausübung ihrer Tätigkeit zur Kenntnis erlangten Informationen
+§ 35b * Geheimhaltung von beigezogenen Dritten
+1 Dritte und deren Personal, die für das Datenscanning beigezogen werden, unterliegen für sämtliche in Ausübung ihrer Tätigkeit zur Kenntnis erlangten Informationen
 der Geheimhaltung. Sie verpflichten sich gegenüber der kantonalen Steuerverwaltung schriftlich, die Datenschutzvorgaben einzuhalten und zu gewährleisten.
-1
-
 § 35c *
 Datenweitergabe an Amt für Geoinformation
 1 Für das Zusammenführen von Grundbuch- und Grundsteueradressdaten der gleichen Parzelle können nebst der Adressinformation weitere Identifikationsmerkmale
@@ -663,8 +646,7 @@ provisorischen Steuerrechnung für diese Steuerperiode geleistet hat, bis zur Sc
 Periodische Steuern, Verfalltag für natürliche Personen
 1 Als Verfalltag im Sinne von § 189 Ziff. 2 des Gesetzes gilt für die Einkommensund Vermögenssteuern:
 1.
-bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor dem
-1. Juni, der 31. August der Steuerperiode
+bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor dem 1. Juni, der 31. August der Steuerperiode
 2.
 bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach Beginn der
 Steuerpflicht, spätestens der 31. Dezember der Steuerperiode
@@ -739,7 +721,7 @@ Sinne von § 192 Abs. 4 des Gesetzes.
 2 Bei Beginn und Ende der unbeschränkten Steuerpflicht während der Steuerperiode
 wird die Steuergutschrift im Verhältnis der Dauer der Steuerpflicht gewährt. Im interkantonalen Verhältnis richtet sich die Anspruchsgewährung sinngemäss nach der
 Einheit der Steuerperiode.
-3 Quellensteuerpflichtige mit Wohnsitz im Thurgau haben ihren Anspruch auf Steuergutschriften bis Ende März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres, oder bei Wegzug innerhalb von 30 Tagen nach Ende der Steuerpflicht, bei der Bezugsbehörde geltend zu machen. Bei einer allfälligen nachträgli chen ordentlichen Veranlagung erfolgt die Steuergutschrift auf diesem Weg.
+3 Quellensteuerpflichtige mit Wohnsitz im Thurgau haben ihren Anspruch auf Steuergutschriften bis Ende März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres oder bei Wegzug innerhalb von 30 Tagen nach Ende der Steuerpflicht bei der Steuerverwaltung geltend zu machen. Bei einer allfälligen nachträglichen ordentlichen Veranlagung erfolgt die Steuergutschrift auf diesem Weg. *
 4 Bei gemeinsamer elterlicher Sorge von getrennt besteuerten Elternteilen ohne
 gemeinsamen Haushalt gilt § 12a Abs. 2 sinngemäss. Die Steuergutschriften werden
 diesfalls je hälftig beiden Elternteilen zugesprochen.
@@ -789,15 +771,12 @@ Verfahren bei Stundung und Erlass
 
 20
 
-640.11
-
 StV
 
-§ 50a *
+640.11
 
-Erlass
-
-Der Erlass soll zu einer langfristigen und dauernden Sanierung der wirtschaftlichen
+§ 50a * Erlass
+1 Der Erlass soll zu einer langfristigen und dauernden Sanierung der wirtschaftlichen
 Lage der steuerpflichtigen Person beitragen. Er hat dabei bestimmungsgemäss der
 steuerpflichtigen Person selbst und nicht ihren Gläubigern zugute zu kommen.
 2 Die Erlassbehörde berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen Verhältnisse der steuerpflichtigen Person. Massgebend ist dabei in erster Linie
@@ -813,8 +792,6 @@ Lebenshaltungskosten übersteigen.
 5 Ein Erlass kann an Auflagen und Bedingungen geknüpft werden. Werden diese
 nicht erfüllt, geht die Erlassforderung nicht unter. *
 6 Die Gebühren im Zusammenhang mit Bussen und Steuern können im selben Erlassverfahren erlassen werden. *
-1
-
 § 50b * Erlassvoraussetzungen
 1 Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis
 zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in
@@ -856,7 +833,7 @@ Fr. 17 je Fall
 Gesetzes sind damit sämtliche Leistungen der Gemeinde im Zusammenhang mit der
 Veranlagung, dem Bezug und der Ablieferung der Steuern abgegolten.
 4 Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung von Fr. 5 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Abs. 1 des Gesetzes verrechnet wird. *
-5 Für die Beschaffung und den Betrieb des Quellensteuerprogrammes hat jede Politische Gemeinde jährlich einen festen Betrag von Fr. 800 sowie pro quellensteuerpflichtige Person Fr. 9.50 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Abs. 1 des Gesetzes verrechnet werden. *
+5 … *
 § 53
 Ablieferung
 1 Die im Laufe eines Monats eingegangenen Hauptsteuern sind bis zum Ende des
@@ -865,19 +842,14 @@ folgenden Monats an den Kanton sowie die beteiligten Gemeinden abzuliefern.
 Kürzung oder Verweigerung der Mitwirkungsentschädigung
 1 Das Departement für Finanzen und Soziales entscheidet über die Kürzung oder
 Verweigerung der Mitwirkungsentschädigung gemäss § 201 Abs. 3 des Gesetzes.
+§ 54a * Aufteilung der Zinsen
+1 Die von der Bezugsbehörde erhobenen Ausgleichs- und Verzugszinsen sowie ausgerichteten Rückerstattungszinsen sind im Verhältnis der Anteile an den Gesamtsteuern auf die beteiligten Körperschaften zu verteilen.
 
 22
 
-640.11
-
 StV
 
-§ 54a *
-
-Aufteilung der Zinsen
-
-Die von der Bezugsbehörde erhobenen Ausgleichs- und Verzugszinsen sowie ausgerichteten Rückerstattungszinsen sind im Verhältnis der Anteile an den Gesamtsteuern auf die beteiligten Körperschaften zu verteilen.
-1
+640.11
 
 9. Gemeindesteuern
 § 54b * Wechsel der Steuerpflicht
@@ -902,17 +874,18 @@ Kirchensteuern juristischer Personen
 des Bundesamtes für Statistik massgebend. Das Verhältnis wird alle fünf Jahre neu
 berechnet. *
 
+10. Elektronische Erfassung und Aufbewahrung *
+§ 59 *
+Elektronische Erfassung
+1 Die Steuerverwaltung kann für die elektronische Erfassung im Sinn von § 153b des
+Gesetzes Dritte betrauen.
+
 23
 
 640.11
 
 StV
 
-10. Elektronische Erfassung und Aufbewahrung *
-§ 59 *
-Elektronische Erfassung
-1 Die Steuerverwaltung kann für die elektronische Erfassung im Sinn von § 153b des
-Gesetzes Dritte betrauen.
 § 60 *
 Informationssicherheit
 1 Die elektronisch erfassten Daten und Informationen werden bei der Erfassung mit
@@ -953,6 +926,7 @@ StV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 Titel 2.1.
 § 1a
@@ -995,10 +969,10 @@ Titel 2.2.
 § 9 Abs. 3
 § 10 Abs. 1, 3.
 § 10a
-§ 10a Abs. 1
 
 Beschluss
 10.11.1992
+16.11.2021
 28.06.2022
 18.08.1998
 18.08.1998
@@ -1041,10 +1015,10 @@ Beschluss
 19.11.2019
 28.06.2022
 02.12.2008
-02.12.2014
 
 Inkrafttreten
 01.01.1993
+01.01.2023
 01.07.2022
 01.01.1999
 01.01.1999
@@ -1087,26 +1061,26 @@ Inkrafttreten
 01.01.2020
 01.07.2022
 01.01.2009
-01.01.2015
 
 Änderung
 Erstfassung
 geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1133,10 +1107,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
 
 Amtsblatt
 ABl. 51/1992
+ABl. 46/2021
 ABl. 26/2022
 ABl. 33/1998
 ABl. 33/1998
@@ -1179,12 +1153,12 @@ ABl. 48/2000
 ABl. 47/2019
 ABl. 26/2022
 ABl. 49/2008
-ABl. 49/2014
 
 25
 
 640.11
 Element
+§ 10a Abs. 1
 § 10a Abs. 1
 § 11a
 § 11a
@@ -1230,13 +1204,13 @@ Titel 2.4.
 Titel 4.1.
 § 22
 § 22
-§ 22 Abs. 1
 
 26
 
 StV
 
 Beschluss
+02.12.2014
 28.11.2017
 18.08.1998
 07.12.2004
@@ -1282,9 +1256,9 @@ Beschluss
 18.10.1994
 18.10.1994
 01.09.2020
-01.09.2020
 
 Inkrafttreten
+01.01.2015
 01.01.2018
 01.01.1999
 01.01.2005
@@ -1330,9 +1304,9 @@ Inkrafttreten
 01.01.1995
 01.01.1995
 01.01.2021
-01.01.2021
 
 Änderung
+geändert
 geändert
 eingefügt
 geändert
@@ -1378,9 +1352,9 @@ aufgehoben
 eingefügt
 geändert
 Titel geändert
-geändert
 
 Amtsblatt
+ABl. 49/2014
 ABl. 48/2017
 ABl. 33/1998
 ABl. 49/2004
@@ -1426,13 +1400,13 @@ ABl. 47/2019
 ABl. 42/1994
 ABl. 42/1994
 ABl. 36/2020
-ABl. 36/2020
 
 640.11
 
 StV
 
 Element
+§ 22 Abs. 1
 § 22 Abs. 2
 § 22 Abs. 2, 1.
 § 22 Abs. 2, 2.
@@ -1462,6 +1436,7 @@ b.
 § 22a Abs. 2
 § 22a Abs. 2
 § 22a Abs. 3
+§ 22a Abs. 3
 § 22a Abs. 4
 § 22b
 § 22b
@@ -1477,10 +1452,9 @@ Titel 4.2.
 § 24a
 § 24a
 § 24b
-§ 25
-§ 25
 
 Beschluss
+01.09.2020
 01.09.2020
 01.09.2020
 01.09.2020
@@ -1505,6 +1479,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
 01.01.1995
 01.01.2021
 01.01.2014
@@ -1517,6 +1492,7 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1541,6 +1517,7 @@ ABl. 36/2020
 ABl. 36/2020
 ABl. 36/2020
 ABl. 36/2020
+ABl. 36/2020
 ABl. 42/1994
 ABl. 36/2020
 ABl. 48/2013
@@ -1570,6 +1547,7 @@ ABl. 48/2013
 26.11.2013
 01.09.2020
 01.09.2020
+16.11.2021
 01.09.2020
 18.10.1994
 01.09.2020
@@ -1585,8 +1563,6 @@ ABl. 48/2013
 18.08.1998
 01.09.2020
 01.09.2020
-18.10.1994
-01.09.2020
 
 01.01.2014
 01.01.2014
@@ -1598,6 +1574,7 @@ ABl. 48/2013
 01.01.2014
 01.01.2021
 01.01.2021
+01.01.2023
 01.01.2021
 01.01.1995
 01.01.2021
@@ -1613,8 +1590,6 @@ ABl. 48/2013
 01.01.1999
 01.01.2021
 01.01.2021
-01.01.1995
-01.01.2021
 
 eingefügt
 eingefügt
@@ -1626,6 +1601,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -1641,8 +1617,6 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-geändert
-aufgehoben
 
 ABl. 48/2013
 ABl. 48/2013
@@ -1654,6 +1628,7 @@ ABl. 48/2013
 ABl. 48/2013
 ABl. 36/2020
 ABl. 36/2020
+ABl. 46/2021
 ABl. 36/2020
 ABl. 42/1994
 ABl. 36/2020
@@ -1669,13 +1644,13 @@ ABl. 42/1994
 ABl. 33/1998
 ABl. 36/2020
 ABl. 36/2020
-ABl. 42/1994
-ABl. 36/2020
 
 27
 
 640.11
 Element
+§ 25
+§ 25
 § 25a
 § 25a
 § 25b
@@ -1683,6 +1658,8 @@ Element
 Titel 4.3.
 § 26
 § 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 2
 § 26 Abs. 2
 § 26 Abs. 3
 § 26a
@@ -1710,18 +1687,14 @@ Titel 4.3.
 § 31b
 § 32 Abs. 1
 § 32 Abs. 1
+§ 32 Abs. 1
+§ 32 Abs. 2
 § 32 Abs. 2
 § 32 Abs. 2
 § 33 Abs. 1
 § 34 Abs. 1
 § 34a
 § 35
-§ 35a
-§ 35b
-§ 35c
-§ 39a
-§ 39a
-§ 39b
 
 28
 
@@ -1733,9 +1706,13 @@ Beschluss
 18.10.1994
 01.09.2020
 18.10.1994
+01.09.2020
+18.10.1994
 18.10.1994
 18.08.1998
+16.11.2021
 11.11.2003
+16.11.2021
 11.11.2003
 18.10.1994
 01.09.2020
@@ -1762,18 +1739,14 @@ Beschluss
 26.11.2013
 18.08.1998
 19.11.2019
+16.11.2021
 04.12.2007
 19.11.2019
+16.11.2021
 08.12.2020
 18.08.1998
 08.12.2020
 22.09.2009
-22.09.2009
-30.11.2010
-29.11.2011
-11.11.2003
-08.12.2020
-27.11.2012
 
 Inkrafttreten
 01.01.1995
@@ -1781,9 +1754,13 @@ Inkrafttreten
 01.01.1995
 01.01.2021
 01.01.1995
+01.01.2021
+01.01.1995
 01.01.1995
 01.01.1999
+01.01.2023
 01.01.2004
+01.01.2023
 01.01.2004
 01.01.1995
 01.01.2021
@@ -1810,25 +1787,25 @@ Inkrafttreten
 01.01.2014
 01.01.1999
 01.01.2020
+01.01.2023
 01.01.2008
 01.01.2020
+01.01.2023
 01.01.2021
 01.01.1999
 01.01.2021
 01.10.2009
-01.10.2009
-01.01.2011
-01.01.2012
-01.01.2004
-01.01.2021
-01.01.2013
 
 Änderung
-eingefügt
+geändert
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1862,14 +1839,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-Titel geändert
-aufgehoben
-eingefügt
+geändert
 
 Amtsblatt
 ABl. 42/1994
@@ -1877,9 +1850,13 @@ ABl. 36/2020
 ABl. 42/1994
 ABl. 36/2020
 ABl. 42/1994
+ABl. 36/2020
+ABl. 42/1994
 ABl. 42/1994
 ABl. 33/1998
+ABl. 46/2021
 ABl. 45/2003
+ABl. 46/2021
 ABl. 45/2003
 ABl. 42/1994
 ABl. 36/2020
@@ -1906,24 +1883,26 @@ ABl. 48/2013
 ABl. 48/2013
 ABl. 33/1998
 ABl. 47/2019
+ABl. 46/2021
 ABl. 49/2007
 ABl. 47/2019
+ABl. 46/2021
 ABl. 50/2020
 ABl. 33/1998
 ABl. 50/2020
 ABl. 39/2009
-ABl. 39/2009
-ABl. 48/2010
-ABl. 48/2011
-ABl. 45/2003
-ABl. 50/2020
-ABl. 48/2012
 
 640.11
 
 StV
 
 Element
+§ 35a
+§ 35b
+§ 35c
+§ 39a
+§ 39a
+§ 39b
 § 39b Abs. 4
 § 39b Abs. 5
 § 39c
@@ -1948,6 +1927,7 @@ Element
 § 46a
 § 46a Abs. 1
 § 46b
+§ 46b Abs. 3
 § 46c
 § 47
 § 48
@@ -1963,15 +1943,14 @@ Element
 § 50b
 § 51 Abs. 1
 § 52 Abs. 1
-§ 52 Abs. 1
-§ 52 Abs. 1
-§ 52 Abs. 2
-§ 52 Abs. 2
-§ 52 Abs. 2
-§ 52 Abs. 2
-§ 52 Abs. 4
 
 Beschluss
+22.09.2009
+30.11.2010
+29.11.2011
+11.11.2003
+08.12.2020
+27.11.2012
 26.11.2013
 19.11.2019
 27.11.2012
@@ -1996,6 +1975,7 @@ Beschluss
 27.11.2012
 08.12.2020
 18.02.2020
+16.11.2021
 18.02.2020
 28.11.2000
 18.08.1998
@@ -2011,15 +1991,14 @@ Beschluss
 27.11.2012
 19.11.2019
 23.10.2001
-05.12.2006
-13.05.2008
-18.08.1998
-05.12.2006
-13.05.2008
-30.11.2010
-30.11.2010
 
 Inkrafttreten
+01.10.2009
+01.01.2011
+01.01.2012
+01.01.2004
+01.01.2021
+01.01.2013
 01.01.2014
 01.01.2020
 01.01.2013
@@ -2044,6 +2023,7 @@ Inkrafttreten
 01.01.2013
 01.01.2021
 01.01.2020
+01.01.2023
 01.01.2020
 01.01.2001
 01.01.1999
@@ -2059,15 +2039,14 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2002
-01.01.2007
-01.01.2008
-01.01.1999
-01.01.2007
-01.01.2008
-01.01.2011
-01.01.2011
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2092,6 +2071,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -2107,15 +2087,14 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
 
 Amtsblatt
+ABl. 39/2009
+ABl. 48/2010
+ABl. 48/2011
+ABl. 45/2003
+ABl. 50/2020
+ABl. 48/2012
 ABl. 48/2013
 ABl. 47/2019
 ABl. 48/2012
@@ -2140,6 +2119,7 @@ ABl. 45/2003
 ABl. 48/2012
 ABl. 50/2020
 ABl. 8/2020
+ABl. 46/2021
 ABl. 8/2020
 ABl. 48/2000
 ABl. 33/1998
@@ -2155,18 +2135,19 @@ ABl. 26/2022
 ABl. 48/2012
 ABl. 47/2019
 ABl. 44/2001
-ABl. 49/2006
-ABl. 49/2008
-ABl. 33/1998
-ABl. 49/2006
-ABl. 49/2008
-ABl. 48/2010
-ABl. 48/2010
 
 29
 
 640.11
 Element
+§ 52 Abs. 1
+§ 52 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 2
+§ 52 Abs. 2
+§ 52 Abs. 2
+§ 52 Abs. 4
+§ 52 Abs. 5
 § 52 Abs. 5
 § 54a
 § 54b
@@ -2211,7 +2192,15 @@ Titel 11.
 StV
 
 Beschluss
+05.12.2006
+13.05.2008
+18.08.1998
+05.12.2006
+13.05.2008
+30.11.2010
+30.11.2010
 06.12.2016
+16.11.2021
 28.11.2000
 28.11.2000
 18.08.1998
@@ -2251,7 +2240,15 @@ Beschluss
 01.09.2020
 
 Inkrafttreten
+01.01.2007
+01.01.2008
+01.01.1999
+01.01.2007
+01.01.2008
+01.01.2011
+01.01.2011
 01.01.2017
+01.01.2023
 01.01.2001
 01.01.2001
 01.01.1999
@@ -2291,7 +2288,15 @@ Inkrafttreten
 01.01.2021
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 Titel geändert
@@ -2331,7 +2336,15 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+ABl. 49/2006
+ABl. 49/2008
+ABl. 33/1998
+ABl. 49/2006
+ABl. 49/2008
+ABl. 48/2010
+ABl. 48/2010
 ABl. 49/2016
+ABl. 46/2021
 ABl. 48/2000
 ABl. 48/2000
 ABl. 33/1998
@@ -2369,3 +2382,9 @@ ABl. 49/2007
 ABl. 48/2012
 ABl. 50/2018
 ABl. 36/2020
+
+StV
+
+640.11
+
+31
