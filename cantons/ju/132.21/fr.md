@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "132.21"
 title: "Loi concernant la circonscription de la République et Canton du Jura en trois districts"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/45259/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8435"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ comprenant les communes suivantes :
 17. Commune mixte
 18. Commune municipale
 19. Commune mixte
-2.2)
+2.2)6)
 
 de Boécourt
 de Bourrignon
@@ -69,17 +69,15 @@ Le district des Franches-Montagnes, ayant pour chef-lieu
 Saignelégier et comprenant les communes suivantes :
 1. Commune municipale
 2. Commune municipale
-3. Commune municipale
-4. Commune mixte
-5. Commune municipale
-6. Commune mixte
-7. Commune municipale
-8. Commune mixte
+3. Commune mixte
+4. Commune municipale
+5. Commune mixte
+6. Commune municipale
+7. Commune mixte
 
 du Bémont
 des Bois
 des Breuleux
-de la Chaux-des-Breuleux
 des Enfers
 des Genevez
 de Lajoux
@@ -87,11 +85,11 @@ de Montfaucon
 1
 
 132.21
-9. Commune mixte
-10. Commune municipale
-11. Commune mixte
+8. Commune mixte
+9. Commune municipale
+10. Commune mixte
+11. Commune municipale
 12. Commune municipale
-13. Commune municipale
 
 de Muriaux
 du Noirmont
@@ -99,7 +97,7 @@ de Saignelégier
 de Saint-Brais
 de Soubey
 
-3.2)3)4) Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
+3.2)3)4)7) Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
 comprenant les communes suivantes :
 1. Commune mixte
 2. Commune mixte
@@ -119,13 +117,12 @@ comprenant les communes suivantes :
 16. Commune mixte
 17. Commune mixte
 18. Commune mixte
-19. Commune mixte
-20. Commune municipale
-21. Commune mixte
+19. Commune municipale
+20. Commune mixte
 
 d'Alle
 de La Baroche
-de Basse Allaine
+de Basse-Allaine
 de Beurnevésin
 de Boncourt
 de Bonfol
@@ -136,12 +133,11 @@ de Cornol
 de Courchavon
 de Courgenay
 de Courtedoux
-de Damphreux
+de Damphreux-Lugnez
 de Fahy
 de Fontenais
 de Grandfontaine
 de Haute-Ajoie
-de Lugnez
 de Porrentruy
 de Vendlincourt
 
@@ -172,6 +168,10 @@ Le vice-chancelier : Jean-Claude Montavon
 
 5)
 
+6)
+
+7)
+
 RSJU 101
 Nouvelle teneur selon le ch. l de la loi du 17 septembre 2008, en vigueur depuis le
 1er janvier 2009
@@ -181,6 +181,10 @@ Nouvelle teneur selon le ch. I de la loi du 6 septembre 2017, en vigueur depuis 
 1er janvier 2018
 Nouvelle teneur selon le ch. I de la loi du 5 septembre 2018, en vigueur depuis le
 1er janvier 2019
+Nouvelle teneur selon le ch. I de la loi du 9 décembre 2020, en vigueur depuis le
+1er janvier 2023
+Nouvelle teneur selon le ch. I de la loi du 18 mai 2022, en vigueur depuis le
+1er janvier 2023
 
 3
 
