@@ -3,250 +3,150 @@ jurisdiction: "GR"
 number: "710.400"
 title: "Verordnung zur Umsetzung der Public Corporate Governance für den Kanton Graubünden"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/52296/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263349/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9846"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-710.400
+Ordinaziun davart la realisaziun da la public corporate governance per il chantun Grischun
 
-Ordinaziun davart la realisaziun da la public corporate
-governance per il chantun Grischun
-dals 21-12-2010 (versiun dals 01-01-2014)
+dals 21-12-2010 (versiun dals 01-01-2023)
 
-sa basond sin l'art. 45 al. 1 e sin l'art. 47 cifra 5 da la constituziun chantunala1)
+sa basond sin l'art. 45 al. 1 e sin l'art. 47 cifra 5 da la constituziun chantunala[^1]
+
 relaschada da la regenza ils 21 da december 2010
 
-1. Disposiziuns generalas
-Art. 1
-Intent e finamiras
-1
-L'ordinaziun davart la realisaziun da la public corporate governance per il chantun
-Grischun ha l'intent d'etablir ina relaziun equilibrada tranter la gestiun e la controlla
-per las participaziuns dal chantun Grischun.
-2
-Per quest intent vegnan resguardadas – ultra dals princips da la gestiun da las
-finanzas – las suandantas finamiras:
-a)
-tegnair quint dals interess dal chantun;
-b)
-stgaffir transparenza;
-c)
-coordinar tranter las finamiras politicas, ils interess da las proprietarias e dals
-proprietaris e las finamiras da l'interpresa;
-d)
-stimar e minimalisar las ristgas finanzialas e politicas;
-e)
-rapportar en moda standardisada,
-f)
-examinar regularmain la necessitad ed il concept dals engaschaments dal
-chantun.
-3
-Per tractar las participaziuns sco er cur ch'i vegnan adattads relaschs chantunals e
-cunvegnas da prestaziun concernent las participaziuns, ston vegnir resguardadas las
-finamiras tenor l'alinea 2.
-Art. 2
-Definiziuns
-1
-Sco participaziun valan ils instituts autonoms da dretg public dal chantun.
-Plinavant tutgan tiers ils engaschaments vi d'ina societad dal dretg d'obligaziuns
-svizzer che fan part da la facultad administrativa.
-1)
+# 1. Disposiziuns generalas
 
-DG 110.100
+###### Art. 1 Intent e finamiras
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> L'ordinaziun davart la realisaziun da la public corporate governance per il chantun Grischun ha l'intent d'etablir ina relaziun equilibrada tranter la gestiun e la controlla per las participaziuns dal chantun Grischun.
 
-1
+<sup>2</sup> Per quest intent vegnan resguardadas – ultra dals princips da la gestiun da las finanzas – las suandantas finamiras:
 
-710.400
-2
+- a) tegnair quint dals interess dal chantun;
+- b) stgaffir transparenza;
+- c) coordinar tranter las finamiras politicas, ils interess da las proprietarias e dals proprietaris e las finamiras da l'interpresa;
+- d) stimar e minimalisar las ristgas finanzialas e politicas;
+- e) rapportar en moda standardisada,
+- f) examinar regularmain la necessitad ed il concept dals engaschaments dal chantun.
 
-Ils interess dal chantun da furnir la prestaziun d'ina participaziun vegnan designads
-sco funcziun d'incarica da prestaziun, ils interess da las proprietarias e dals
-proprietaris, da las finanzas e da la gestiun sco funcziun da participaziun finanziala.
-3
-Las represchentanzas dal chantun èn commembras e commembers ch'èn vegnids
-delegads dal chantun respectivamain commembras e commembers che pon sa
-participar d'uffizi a l'organ strategic-directiv da participaziuns, d'uniuns e da
-fundaziuns ubain d'investiziuns da la facultad finanziala.
+<sup>3</sup> Per tractar las participaziuns sco er cur ch'i vegnan adattads relaschs chantunals e cunvegnas da prestaziun concernent las participaziuns, ston vegnir resguardadas las finamiras tenor l'alinea 2.
 
-2. Organisaziun
-Art. 3
-Regenza
-1
-La regenza ha la surveglianza da las participaziuns.
-Art. 4
-Separaziun da las rollas dal chantun
-1
-Las differentas rollas dal chantun areguard ina participaziun vegnan separadas
-organisatoricamain, uschenavant che quai è raschunaivel.
-2
-Ils departaments respectivs adempleschan la funcziun d'incarica da prestaziun, il
-departament da finanzas e vischnancas la funcziun da participaziun finanziala.
-Art. 5
-Post da coordinaziun
-1
-L'administraziun da finanzas è il post da coordinaziun per las participaziuns. Ella
-communitgescha directamain cun ils departaments respectivs.
+###### Art. 2 Definiziuns
 
-3. Regulaziun da las participaziuns
-Art. 6
-Finamiras da las proprietarias e dals proprietaris
-1
-Per mintga participaziun fixescha la regenza finamiras individualas da las
-proprietarias e dals proprietaris, nun che talas vegnian gia prescrittas suffizientamain
-d'ina lescha.
-Art. 7
-Examinaziun
-1
-En il rom da la verificaziun da las incumbensas examinescha la regenza mintga 4
-onns la necessitad e l'utilitad da sias participaziuns sco er las finamiras da las
-proprietarias e dals proprietaris e fa – tenor basegn – la valitaziun da las ristgas.
-2
-Ils resultats da l'examinaziun vegnan communitgads al cussegl grond per
-enconuschientscha.
+<sup>1</sup> Sco participaziun valan ils instituts autonoms da dretg public dal chantun. Plinavant tutgan tiers ils engaschaments vi d'ina societad dal dretg d'obligaziuns svizzer che fan part da la facultad administrativa.
 
-2
+<sup>2</sup> Ils interess dal chantun da furnir la prestaziun d'ina participaziun vegnan designads sco funcziun d'incarica da prestaziun, ils interess da las proprietarias e dals proprietaris, da las finanzas e da la gestiun sco funcziun da participaziun finanziala.
 
-710.400
-Art. 8
-Represchentanzas dal chantun
-1
-La regenza è cumpetenta per nominar e per relaschar las represchentanzas dal
-chantun. Il departament respectiv fa la proposta, integrond il departament da
-finanzas e vischnancas. Il departament da finanzas e vischnancas propona conclus
-collectivs. *
-2
-Il temp d'uffizi maximal è 12 onns, en cas excepziunals motivads 16 onns. *
-Art. 9
-Criteris per la tscherna
-1
-La basa per la tscherna èn ils profils d'exigenzas che la regenza ha concludì:
-a)
-il profil d'exigenzas individual che cuntegna pretensiuns ch'èn valaivlas
-generalmain e ch'èn specificas per la branscha;
-b)
-il profil d'exigenzas per l'organ strategic-directiv sco tal.
-2
-Il profil d'exigenzas individual definescha pretensiuns d'elegibladad ch'èn la
-premissa per la tscherna e per l'exercizi da l'uffizi.
-3
-Conflicts d'interess ston vegnir evitads sche pussaivel. Las represchentanzas dal
-chantun ston communitgar eventuals conflicts d'interess e da rolla a la regenza.
-Art. 10
-Obligaziuns da las represchentanzas dal chantun
-1
-Las represchentanzas dal chantun èn obligadas:
-a)
-da far lur lavur tenor las finamiras da las proprietarias e dals proprietaris;
-b)
-da communitgar al post da coordinaziun per las participaziuns las
-indemnisaziuns ch'ellas han survegnì da la participaziun, nun che talas sajan
-vegnidas fixadas u approvadas da la regenza;
-c)
-da rapportar immediatamain al departament respectiv davart eveniments e
-davart svilups spezials ed impurtants areguard las finanzas u areguard las
-ristgas. Il departament respectiv infurmescha la regenza ed il post da
-coordinaziun per las participaziuns.
-2
-Per reglar las obligaziuns po la regenza far contracts da mandat cun las
-represchentanzas dal chantun.
-3
-Las represchentanzas dal chantun ch'èn suttamessas a la lescha dal persunal n'han
-nagin dretg da survegnir indemnisaziuns sco pauschalas, diarias u daners da sesida.
-Il temp che vegn impundì per exequir la represchentanza dal chantun vala sco temp
-da lavur. *
-Art. 11
-Rapportaziun e communicaziun da las indemnisaziuns
-1
-En il rom da sia cumpetenza fixescha la regenza las prescripziuns per la
-rapportaziun annuala da las participaziuns e regla en quest connex er la
-communicaziun da las indemnisaziuns dals organs strategic-directivs ed operativs.
+<sup>3</sup> Las represchentanzas dal chantun èn commembras e commembers ch'èn vegnids delegads dal chantun respectivamain commembras e commembers che pon sa participar d'uffizi a l'organ strategic-directiv da participaziuns, d'uniuns e da fundaziuns ubain d'investiziuns da la facultad finanziala.
 
-3
+# 2. Organisaziun
 
-710.400
-Art. 12
-Radunanzas annualas
-1
-Il departament da finanzas e vischnancas nominescha – en accordanza cun il
-departament respectiv – las persunas che vegnan incumbensadas d'exequir il dretg
-da votar e d'eleger a las radunanzas annualas.
-2
-Il chantun sustegna per regla las propostas da l'organ strategic-directiv. Sch'i vegn
-devià da quellas, sto quai vegnir discutà ordavant cun il departament da finanzas e
-vischnancas e cun il departament respectiv.
+###### Art. 3 Regenza
 
-4. Disposiziun finala
-Art. 13
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2011.
+<sup>1</sup> La regenza ha la surveglianza da las participaziuns.
 
-4
+###### Art. 4 Separaziun da las rollas dal chantun
 
-710.400
+<sup>1</sup> Las differentas rollas dal chantun areguard ina participaziun vegnan separadas organisatoricamain, uschenavant che quai è raschunaivel.
+
+<sup>2</sup> Ils departaments respectivs adempleschan la funcziun d'incarica da prestaziun, il departament da finanzas e vischnancas la funcziun da participaziun finanziala.
+
+###### Art. 5 Post da coordinaziun
+
+<sup>1</sup> L'administraziun da finanzas è il post da coordinaziun per las participaziuns. Ella communitgescha directamain cun ils departaments respectivs.
+
+# 3. Regulaziun da las participaziuns
+
+###### Art. 6 Finamiras da las proprietarias e dals proprietaris
+
+<sup>1</sup> Per mintga participaziun fixescha la regenza finamiras individualas da las proprietarias e dals proprietaris, nun che talas vegnian gia prescrittas suffizientamain d'ina lescha.
+
+###### Art. 7 Examinaziun
+
+<sup>1</sup> En il rom da la verificaziun da las incumbensas examinescha la regenza mintga 4 onns la necessitad e l'utilitad da sias participaziuns sco er las finamiras da las proprietarias e dals proprietaris e fa – tenor basegn – la valitaziun da las ristgas.
+
+<sup>2</sup> Ils resultats da l'examinaziun vegnan communitgads al cussegl grond per enconuschientscha.
+
+###### Art. 8 Represchentanzas dal chantun
+
+<sup>1</sup> La regenza è cumpetenta per nominar e per relaschar las represchentanzas dal chantun. Il departament respectiv fa la proposta, integrond il departament da finanzas e vischnancas. Il departament da finanzas e vischnancas propona conclus collectivs. \*
+
+<sup>2</sup> Il temp d'uffizi maximal è 12 onns, en cas excepziunals motivads 16 onns. \*
+
+<sup>3</sup> Durant ses temp d'uffizi na po ina commembra u in commember da la Regenza betg vegnir proponì u nominà sco represchentanza dal chantun, nun ch'ella u el occupia d'uffizi il post. \*
+
+###### Art. 9 Criteris per la tscherna
+
+<sup>1</sup> La basa per la tscherna èn ils profils d'exigenzas che la regenza ha concludì:
+
+- a) il profil d'exigenzas individual che cuntegna pretensiuns ch'èn valaivlas generalmain e ch'èn specificas per la branscha;
+- b) il profil d'exigenzas per l'organ strategic-directiv sco tal.
+
+<sup>2</sup> Il profil d'exigenzas individual definescha pretensiuns d'elegibladad ch'èn la premissa per la tscherna e per l'exercizi da l'uffizi.
+
+<sup>3</sup> Conflicts d'interess ston vegnir evitads sche pussaivel. Las represchentanzas dal chantun ston communitgar eventuals conflicts d'interess e da rolla a la regenza.
+
+###### Art. 9a \* Procedura da recrutaziun e da selecziun
+
+<sup>1</sup> En in mussavia definescha il departament spezialisà las pretensiuns a nominaziuns ed a propostas per l'elecziun da las represchentanzas chantunalas.
+
+<sup>2</sup> El fa ina procedura da selecziun averta e transparenta. En spezial:
+
+- a) publitgescha el ils posts vacants inditgond las pretensiuns las pli impurtantas;
+- b) consultescha el, en cas da posts vacants impurtants, ina persuna spezialisada per intents da cussegliaziun;
+- c) garantescha el la publicaziun da las nominaziuns e da las elecziuns ch'èn vegnidas fatgas sin basa da propostas.
+
+###### Art. 10 Obligaziuns da las represchentanzas dal chantun
+
+<sup>1</sup> Las represchentanzas dal chantun èn obligadas:
+
+- a) da far lur lavur tenor las finamiras da las proprietarias e dals proprietaris;
+- b) da communitgar al post da coordinaziun per las participaziuns las indemnisaziuns ch'ellas han survegnì da la participaziun, nun che talas sajan vegnidas fixadas u approvadas da la regenza;
+- c) da rapportar immediatamain al departament respectiv davart eveniments e davart svilups spezials ed impurtants areguard las finanzas u areguard las ristgas. Il departament respectiv infurmescha la regenza ed il post da coordinaziun per las participaziuns.
+
+<sup>2</sup> Per reglar las obligaziuns po la regenza far contracts da mandat cun las represchentanzas dal chantun.
+
+<sup>3</sup> Las represchentanzas dal chantun ch'èn suttamessas a la lescha dal persunal n'han nagin dretg da survegnir indemnisaziuns sco pauschalas, diarias u daners da sesida. Il temp che vegn impundì per exequir la represchentanza dal chantun vala sco temp da lavur. \*
+
+###### Art. 11 Rapportaziun e communicaziun da las indemnisaziuns
+
+<sup>1</sup> En il rom da sia cumpetenza fixescha la regenza las prescripziuns per la rapportaziun annuala da las participaziuns e regla en quest connex er la communicaziun da las indemnisaziuns dals organs strategic-directivs ed operativs.
+
+###### Art. 12 Radunanzas annualas
+
+<sup>1</sup> Il departament da finanzas e vischnancas nominescha – en accordanza cun il departament respectiv – las persunas che vegnan incumbensadas d'exequir il dretg da votar e d'eleger a las radunanzas annualas.
+
+<sup>2</sup> Il chantun sustegna per regla las propostas da l'organ strategic-directiv. Sch'i vegn devià da quellas, sto quai vegnir discutà ordavant cun il departament da finanzas e vischnancas e cun il departament respectiv.
+
+# 4. Disposiziun finala
+
+###### Art. 13 Entrada en vigur
+
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2011.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-21-12-2010
-10-12-2013
-10-12-2013
-10-12-2013
 
-Entrada en vigur
-01-01-2011
-01-01-2014
-01-01-2014
-01-01-2014
-
-Element
-relasch
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 10 al. 3
-
-Modificaziun
-emprima versiun
-midada
-integraziun
-integraziun
-
-Publicaziun en la CUL
--
-
-5
-
-710.400
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 21-12-2010 | 01-01-2011 | relasch | emprima versiun | - |
+| 10-12-2013 | 01-01-2014 | Art. 8 al. 1 | midada | - |
+| 10-12-2013 | 01-01-2014 | Art. 8 al. 2 | integraziun | - |
+| 10-12-2013 | 01-01-2014 | Art. 10 al. 3 | integraziun | - |
+| 20-12-2022 | 01-01-2023 | Art. 8 al. 3 | integraziun | 2022-051 |
+| 20-12-2022 | 01-01-2023 | Art. 9a | integraziun | 2022-051 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 10 al. 3
 
-6
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 21-12-2010 | 01-01-2011 | emprima versiun | - |
+| Art. 8 al. 1 | 10-12-2013 | 01-01-2014 | midada | - |
+| Art. 8 al. 2 | 10-12-2013 | 01-01-2014 | integraziun | - |
+| Art. 8 al. 3 | 20-12-2022 | 01-01-2023 | integraziun | 2022-051 |
+| Art. 9a | 20-12-2022 | 01-01-2023 | integraziun | 2022-051 |
+| Art. 10 al. 3 | 10-12-2013 | 01-01-2014 | integraziun | - |
 
-Conclus
-21-12-2010
-10-12-2013
-10-12-2013
-10-12-2013
-
-Entrada en vigur
-01-01-2011
-01-01-2014
-01-01-2014
-01-01-2014
-
-Modificaziun
-emprima versiun
-midada
-integraziun
-integraziun
-
-Publicaziun en la CUL
--
+[^1]: DG 110.100
