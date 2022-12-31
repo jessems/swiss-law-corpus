@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/222366/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4180"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Volkswirtschafts- und
 Gesundheitsdirektion
-Vom 24. Januar 2018 (Stand 1. März 2021)
+Vom 24. Januar 2018 (Stand 1. Januar 2023)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG),
 beschliesst:
@@ -104,7 +104,8 @@ d.
 die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
 *
 e.
-die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus.
+Kantonsbeiträge, Investitionskredite und Betriebshilfedarlehen in Kompetenz der Investitionshilfekommission gemäss § 4 der Verordnung über die
+Investitionshilfen in der Landwirtschaft3).
 § 4*
 
 …
@@ -113,17 +114,29 @@ die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus.
 Aufbewahrung und Nachweisbarkeit
 1
 Das Generalsekretariat und die Dienststellen sorgen für die zentrale Aufbewahrung der Ausgabenbewilligungen, die für ihre Bereiche ergehen.
+
+3) SGS 514.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.015
+
+3
+
+143.121
+
 § 6
 Abrechnung
 1
 Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.015
 
 143.121
 
-3
+4
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -376,13 +389,23 @@ Inhalt geändert
 
 GS 2021.016
 
+20.12.2022
+
+01.01.2023
+
+§ 3 Abs. 1, lit. e.
+
+geändert
+
+GS 2022.110
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.015
 
 143.121
 
-4
+5
 
 Änderungstabelle - Nach Artikel
 Element
@@ -594,6 +617,16 @@ GS 2020.041
 eingefügt
 
 GS 2020.041
+
+§ 3 Abs. 1, lit. e.
+
+20.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.110
 
 §4
 
