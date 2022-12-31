@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV)"
 short: "AMBV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2018-786-20220701-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-786-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bewilligungen im Arzneimittelbereich
 
 (Arzneimittel-Bewilligungsverordnung; AMBV)
 
-vom 14. November 2018 (Stand am 1. Juli 2022)
+vom 14. November 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -616,13 +616,7 @@ Eine Person, die eine Bewilligung nach Artikel 44 Absatz 1 beantragt, muss nachw
 
 <sup>5</sup> Sendungen von Arzneimitteln ohne Bewilligung für die Einzeleinfuhr nach Artikel 44 Absatz 1 werden an der Grenze zurückgewiesen und der Swissmedic gemeldet.
 
-###### Art. 47 Einzeleinfuhr immunologischer Arzneimittel für den tierärztlichen Gebrauch
-
-<sup>1</sup> Für die Einzeleinfuhr immunologischer Arzneimittel für den tierärztlichen Gebrauch ist das Gesuch nach Artikel 46 Absatz 1 an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen zu richten. Für die Einzeleinfuhr von Allergenen ist keine Bewilligung erforderlich.
-
-<sup>2</sup> Die Gesuchstellerin muss dafür sorgen, dass die Bewilligung bei der Einfuhr der Zollstelle vorgelegt wird.
-
-<sup>3</sup> Bei der Zollveranlagung löscht die Zollstelle die Bewilligung und stellt sie dem Institut für Virologie und Immunologie des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen zu.
+###### Art. 47[^12]
 
 ###### Art. 48 Einfuhr nicht zugelassener verwendungsfertiger Arzneimittel durch Einzelpersonen
 
@@ -631,7 +625,7 @@ Eine Einzelperson darf verwendungsfertige Arzneimittel, die in der Schweiz nicht
 - a. Arzneimittel, die gentechnisch veränderte Organismen enthalten;
 - b. Arzneimittel, die zur Anwendung an Nutztieren bestimmt sind;
 - c. Impfstoffe, Toxine und Seren für den tierärztlichen Gebrauch;
-- d. Transplantatprodukte im Sinne der Transplantationsverordnung vom 16. März 2007[^12], die gentechnisch verändert worden sind.
+- d. Transplantatprodukte im Sinne der Transplantationsverordnung vom 16. März 2007[^13], die gentechnisch verändert worden sind.
 
 ###### Art. 49 Einfuhr nicht zugelassener verwendungsfertiger Arzneimittel durch Fachpersonen
 
@@ -665,7 +659,7 @@ Behandelnde Ärztinnen oder Ärzte mit einer kantonalen Berufsausübungsbewillig
 
 <sup>6</sup> Sie führt über die Prüfung nach Absatz 5 und über den Zeitpunkt der Prüfung und der Einfuhr, die Art, Anzahl und den Verwendungszweck der eingeführten Humanarzneimittel Buch.
 
-<sup>7</sup> Die Einfuhr von Arzneimitteln für Tiere durch Tierärztinnen und Tierärzte richtet sich nach den Artikeln 7‒7*d* der Tierarzneimittelverordnung vom 18. August 2004[^13].[^14]
+<sup>7</sup> Die Einfuhr von Arzneimitteln für Tiere durch Tierärztinnen und Tierärzte richtet sich nach den Artikeln 7‒7*d* der Tierarzneimittelverordnung vom 18. August 2004[^14].[^15]
 
 ###### Art. 50 Für die Hinrichtung von Menschen verwendbare Arzneimittel
 
@@ -680,7 +674,7 @@ Eine Bewilligung nach den Absätzen 1 und 2 kann erteilt werden, sofern die Gesu
 - a. der Swissmedic bestätigt, dass aufgrund der getätigten Abklärungen keine Hinweise für eine Verwendung der fraglichen Arzneimittel für die Hinrichtung von Menschen vorliegen; und
 - b. eine Erklärung des Empfängers beibringt, in der dieser sich verpflichtet, die Arzneimittel nicht selbst oder durch Dritte zum Zweck der Hinrichtung von Menschen einzusetzen.
 
-<sup>4</sup> Die Swissmedic veröffentlicht eine Liste der für die Hinrichtung von Menschen verwendbaren Arzneimittel. Es berücksichtigt dabei das in der EU geltende Recht, insbesondere die von der Europäischen Kommission gestützt auf die Verordnung (EG) Nr. 1236/2005[^15] erlassenen delegierten Rechtsakte oder Durchführungsrechtsakte.
+<sup>4</sup> Die Swissmedic veröffentlicht eine Liste der für die Hinrichtung von Menschen verwendbaren Arzneimittel. Es berücksichtigt dabei das in der EU geltende Recht, insbesondere die von der Europäischen Kommission gestützt auf die Verordnung (EG) Nr. 1236/2005[^16] erlassenen delegierten Rechtsakte oder Durchführungsrechtsakte.
 
 ###### Art. 51 Durchfuhr
 
@@ -718,7 +712,7 @@ Eine befristete Bewilligung zur Anwendung von Arzneimitteln gemäss Artikel 9*b*
 
 ###### Art. 54 Auflagen
 
-<sup>1</sup> Der Sponsor meldet der Swissmedic alle wesentlichen Änderungen, die sich auf das Arzneimittel oder dessen Verwendung auswirken, sinngemäss nach Artikel 34 Absatz 3 der Verordnung vom 20. September 2013[^16] über klinische Versuche.
+<sup>1</sup> Der Sponsor meldet der Swissmedic alle wesentlichen Änderungen, die sich auf das Arzneimittel oder dessen Verwendung auswirken, sinngemäss nach Artikel 34 Absatz 3 der Verordnung vom 20. September 2013[^17] über klinische Versuche.
 
 <sup>2</sup> Er meldet der Swissmedic alle unerwünschten Wirkungen und Vorkommnisse nach Artikel 59 HMG.
 
@@ -873,12 +867,12 @@ Anhang 1
 
 - 1.
   Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice; GMP) sind folgende Bestimmungen anwendbar:
-  - a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 2003[^17] zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate;
-  - b. Richtlinie 91/412/EWG der Kommission vom 23. Juli 1991[^18] zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für zur Anwendung beim Tier bestimmte Arzneimittel;
-  - c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)[^19];
-  - d. Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 1970[^20] zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte.
-- 2. *Besondere Bestimmungen für Fütterungsarzneimittel:* Richtlinie 90/167/EWG des Rates vom 26. März 1990[^21] zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
-- 3. *Besondere Bestimmungen für Blut und labile Blutprodukte*: Die Leitlinien der Guten Praxis gemäss Anhang der Empfehlung R (95) 15 des Europarats vom 12. Oktober 1995[^22] für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
+  - a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 2003[^18] zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate;
+  - b. Richtlinie 91/412/EWG der Kommission vom 23. Juli 1991[^19] zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für zur Anwendung beim Tier bestimmte Arzneimittel;
+  - c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)[^20];
+  - d. Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 1970[^21] zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte.
+- 2. *Besondere Bestimmungen für Fütterungsarzneimittel:* Richtlinie 90/167/EWG des Rates vom 26. März 1990[^22] zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
+- 3. *Besondere Bestimmungen für Blut und labile Blutprodukte*: Die Leitlinien der Guten Praxis gemäss Anhang der Empfehlung R (95) 15 des Europarats vom 12. Oktober 1995[^23] für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
 
 Anhang 2
 
@@ -886,7 +880,7 @@ Anhang 2
 
 # Regeln der Guten Herstellungspraxis für Arzneimittel in kleinen Mengen
 
-Als Regeln der Guten Herstellungspraxis für Arzneimittel in kleinen Mengen sind die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica[^23] (Ph. Helv.) anwendbar.
+Als Regeln der Guten Herstellungspraxis für Arzneimittel in kleinen Mengen sind die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica[^24] (Ph. Helv.) anwendbar.
 
 Anhang 3
 
@@ -902,7 +896,7 @@ Der Risikofaktor ist jeweils für ein bestimmtes Arzneimittel zu berechnen. Ergi
 
 |  | Faktor |
 |---|---|
-| *1. Anwendungsart:* |  |
+| 1. Anwendungsart: |  |
 | a. parenterale Anwendung | 5 |
 | b. ophthalmologische Anwendung in der Chirurgie oder bei traumatischen Verletzungen | 4 |
 | c. inhalative Anwendung | 4 |
@@ -910,7 +904,7 @@ Der Risikofaktor ist jeweils für ein bestimmtes Arzneimittel zu berechnen. Ergi
 | e. enterale Anwendung | 3 |
 | f. ophthalmologische Anwendung am unverletzten Auge | 1 |
 | g. topische Anwendung | 1 |
-| *2. Jährliche Produktionsmenge:* |  |
+| 2. Jährliche Produktionsmenge: |  |
 | a. flüssige Arzneiformen in üblichen Packungseinheiten oder Applikationseinheiten in Liter |  |
 | 1. mehr als 2000 | 5 |
 | 2. 1000–2000 | 4 |
@@ -941,18 +935,18 @@ Der Risikofaktor ist jeweils für ein bestimmtes Arzneimittel zu berechnen. Ergi
 | 3. 50–99 | 3 |
 | 4. 10–49 | 2 |
 | 5. weniger als 10 | 1 |
-| *3. Inhärente Risiken des Wirkstoffs:* |  |
+| 3. Inhärente Risiken des Wirkstoffs: |  |
 | a. hohes Risiko | 5 |
 | b. mittleres Risiko | 3 |
 | c. geringes Risiko | 1 |
 | Bei der Einstufung des Risikos eines Wirkstoffs werden mindestens folgende <br>Kriterien beurteilt: Kanzerogenität, Mutagenität, Umwelttoxizität, Allergierisiko, therapeutische Breite, Dosierungseinheit, Stabilität bei Licht- oder Sauerstoffexposition, Temperaturschwankungen und pH-Wert-Änderungen, pharmazeutische Qualität, Pharmakopöekonformität. |  |
-| *4. Herstellungsprozess:* |  |
+| 4. Herstellungsprozess: |  |
 | a. aseptische Herstellung | 5 |
 | b. Herstellung mit Endsterilisation | 4 |
 | c. lösen und mischen | 3 |
 | d. verdünnen | 2 |
 | e. abfüllen nicht steriler Arzneiformen | 1 |
-| *5. Mengenverhältnis: im Lohnauftrag hergestellte Arzneimittel – für die Abgabe an die eigene Kundschaft hergestellte Arzneimittel:* |  |
+| 5. Mengenverhältnis: im Lohnauftrag hergestellte Arzneimittel – für die Abgabe an die eigene Kundschaft hergestellte Arzneimittel: |  |
 | a. ausschliesslich im Lohnauftrag | 5 |
 | b. hauptsächlich im Lohnauftrag (Verhältnis: rund 2:1) | 4 |
 | c. ausgeglichen (Verhältnis: rund 1:1) | 3 |
@@ -967,13 +961,13 @@ Anhang 4
 
 Als Regeln der Guten Vertriebspraxis (Good Distribution Practice; GDP) sind folgende Bestimmungen anwendbar:
 
-- a. Leitlinien der Europäischen Kommission vom 5. November 2013[^24] für die Gute Vertriebspraxis von Humanarzneimitteln;
-- b. Durchführungsverordnung (EU) 2021/1248[^25];
+- a. Leitlinien der Europäischen Kommission vom 5. November 2013[^25] für die Gute Vertriebspraxis von Humanarzneimitteln;
+- b. Durchführungsverordnung (EU) 2021/1248[^26];
 - c.
   besondere Bestimmungen für pharmazeutische Wirkstoffe:
-  - 1. Leitlinien der Europäischen Kommission vom 19. März 2015[^26] zu den Grundsätzen der Guten Vertriebspraxis für Wirkstoffe von Humanarzneimitteln,
-  - 2. Durchführungsverordnung (EU) 2021/1280[^27];
-- d. besondere Bestimmungen für Fütterungsarzneimittel: sinngemäss Verordnung (EU) 2019/4[^28].
+  - 1. Leitlinien der Europäischen Kommission vom 19. März 2015[^27] zu den Grundsätzen der Guten Vertriebspraxis für Wirkstoffe von Humanarzneimitteln,
+  - 2. Durchführungsverordnung (EU) 2021/1280[^28];
+- d. besondere Bestimmungen für Fütterungsarzneimittel: sinngemäss Verordnung (EU) 2019/4[^29].
 - [tab]
 
 Anhang 5
@@ -984,7 +978,7 @@ Anhang 5
 
 ## 1 Beurteilung der Spendetauglichkeit
 
-Empfehlung R (95) 15 des Europarats vom 12. Oktober 1995[^29] für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten einschliesslich Anhänge.
+Empfehlung R (95) 15 des Europarats vom 12. Oktober 1995[^30] für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten einschliesslich Anhänge.
 
 ## 2 Anforderungen an das Testverfahren
 
@@ -1063,13 +1057,13 @@ Anhang 8
 
 I
 
-Die Arzneimittel-Bewilligungsverordnung vom 17. Oktober 2001[^30] wird aufgehoben.
+Die Arzneimittel-Bewilligungsverordnung vom 17. Oktober 2001[^31] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^31]
+…[^32]
 
 [^1]: SR 812.21
 [^2]: SR 810.211
@@ -1082,23 +1076,24 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^9]: SR 818.101.32
 [^10]: SR 818.101.32
 [^11]: SR 812.121
-[^12]: SR 810.211
-[^13]: SR 812.212.27
-[^14]: Fassung gemäss Ziff. III 2 der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
-[^15]: Verordnung (EG) Nr. 1236/2005 des Rates vom 27. Juni 2005 betreffend den Handel mit bestimmten Gütern, die zur Vollstreckung der Todesstrafe, zu Folter oder zu anderer grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe verwendet werden könnten; Fassung gemäss ABl. L 200 vom 30.7.2005, S. 1.
-[^16]: SR 810.305
-[^17]: Fassung gemäss ABl. L 262 vom 14.10.2003, S. 22.
-[^18]: Fassung gemäss ABl. L 228 vom 17.8.1991, S. 70.
-[^19]: Der Text des Leitfadens kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder abgerufen werden unter: https://ec.europa.eu/health/documents/eudralex/vol-4_en
-[^20]: SR 0.812.101. Der Text dieser Grundsätze und Leitlinien kann beim PIC/S-Secrétariat, case postale 5695, CH-1211 Genève 11, bezogen oder unter www.picscheme.org abgerufen werden.
-[^21]: Fassung gemäss ABl. L 92 vom 7.4.1990, S. 42.
-[^22]: Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int) bezogen oder unter /www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
-[^23]: Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden (SR 172.041.11).
-[^24]: Mitteilung der Europäischen Kommission, ABl. C 343 vom 23.11.2013, S. 1.
-[^25]: Durchführungsverordnung (EU) 2021/1248 der Kommission vom 29. Juli 2021 über Massnahmen zur guten Vertriebspraxis für Tierarzneimittel gemäss der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates; Fassung gemäss ABl. L 272 vom 30.7.2021, S. 46.
-[^26]: Mitteilung der Europäischen Kommission, ABl. C 95 vom 21.3.2015, S. 1.
-[^27]: Durchführungsverordnung (EU) 2021/1280 der Kommission vom 2. August 2021 über Massnahmen zur guten Vertriebspraxis für Wirkstoffe, die als Ausgangsstoffe für Tierarzneimittel verwendet werden, gemäss der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates; Fassung gemäss ABl. L 279 vom 3.8.2021, S. 1.
-[^28]: Verordnung (EU) 2019/4 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über die Herstellung, das Inverkehrbringen und die Verwendung von Arzneifuttermitteln, zur Änderung der Verordnung (EG) Nr. 183/2005 des Europäischen Parlaments und des Rates sowie zur Aufhebung der Richtlinie 90/167/EWG des Rates; Fassung gemäss ABl. L 4 vom 7.1.2019, S. 1.
-[^29]: Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int) bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
-[^30]: [AS 2001 3399; 2004 4037 Ziff. I 2; 2006 2945; 2007 1469 Anhang 4 Ziff. 40, 1847 Anhang 3 Ziff. 2, 1961 Anhang 7 Ziff. 1, 5651 Ziff. II 2; 2010 4031; 2015 1497 Art. 27 Ziff. 2, 1901 Ziff. II; 2016 1171 Ziff. I 3; 2017 2785, 5935 Anhang Ziff. 2; 2018 3577 Anhang 6 Ziff. II 3]
-[^31]: Die Änderungen können unter AS 2018 5029 konsultiert werden.
+[^12]: Aufgehoben durch Anhang Ziff. 1 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^13]: SR 810.211
+[^14]: SR 812.212.27
+[^15]: Fassung gemäss Ziff. III 2 der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^16]: Verordnung (EG) Nr. 1236/2005 des Rates vom 27. Juni 2005 betreffend den Handel mit bestimmten Gütern, die zur Vollstreckung der Todesstrafe, zu Folter oder zu anderer grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe verwendet werden könnten; Fassung gemäss ABl. L 200 vom 30.7.2005, S. 1.
+[^17]: SR 810.305
+[^18]: Fassung gemäss ABl. L 262 vom 14.10.2003, S. 22.
+[^19]: Fassung gemäss ABl. L 228 vom 17.8.1991, S. 70.
+[^20]: Der Text des Leitfadens kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder abgerufen werden unter: https://ec.europa.eu/health/documents/eudralex/vol-4_en
+[^21]: SR 0.812.101. Der Text dieser Grundsätze und Leitlinien kann beim PIC/S-Secrétariat, case postale 5695, CH-1211 Genève 11, bezogen oder unter www.picscheme.org abgerufen werden.
+[^22]: Fassung gemäss ABl. L 92 vom 7.4.1990, S. 42.
+[^23]: Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int) bezogen oder unter /www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
+[^24]: Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden (SR 172.041.11).
+[^25]: Mitteilung der Europäischen Kommission, ABl. C 343 vom 23.11.2013, S. 1.
+[^26]: Durchführungsverordnung (EU) 2021/1248 der Kommission vom 29. Juli 2021 über Massnahmen zur guten Vertriebspraxis für Tierarzneimittel gemäss der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates; Fassung gemäss ABl. L 272 vom 30.7.2021, S. 46.
+[^27]: Mitteilung der Europäischen Kommission, ABl. C 95 vom 21.3.2015, S. 1.
+[^28]: Durchführungsverordnung (EU) 2021/1280 der Kommission vom 2. August 2021 über Massnahmen zur guten Vertriebspraxis für Wirkstoffe, die als Ausgangsstoffe für Tierarzneimittel verwendet werden, gemäss der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates; Fassung gemäss ABl. L 279 vom 3.8.2021, S. 1.
+[^29]: Verordnung (EU) 2019/4 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über die Herstellung, das Inverkehrbringen und die Verwendung von Arzneifuttermitteln, zur Änderung der Verordnung (EG) Nr. 183/2005 des Europäischen Parlaments und des Rates sowie zur Aufhebung der Richtlinie 90/167/EWG des Rates; Fassung gemäss ABl. L 4 vom 7.1.2019, S. 1.
+[^30]: Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int) bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
+[^31]: [AS 2001 3399; 2004 4037 Ziff. I 2; 2006 2945; 2007 1469 Anhang 4 Ziff. 40, 1847 Anhang 3 Ziff. 2, 1961 Anhang 7 Ziff. 1, 5651 Ziff. II 2; 2010 4031; 2015 1497 Art. 27 Ziff. 2, 1901 Ziff. II; 2016 1171 Ziff. I 3; 2017 2785, 5935 Anhang Ziff. 2; 2018 3577 Anhang 6 Ziff. II 3]
+[^32]: Die Änderungen können unter AS 2018 5029 konsultiert werden.
