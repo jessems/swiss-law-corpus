@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2018-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/2585/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/3256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.05.2018)
+Vom 19.06.1990 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>2</sup> Die Gelöbnisformel lautet: «Ich gelobe, als Mitglied des Grossen Rates meine Verantwortung gegenüber Mensch, Gemeinschaft und Umwelt wahrzunehmen, die Wohlfahrt des Kantons Aargau und der Schweizerischen Eidgenossenschaft zu fördern und der Verfassung und den Gesetzen gemäss nach bestem Wissen und Gewissen zu handeln.»
 
-<sup>3</sup> Das gleiche Gelöbnis leisten jene Mitglieder, die nach der konstituierenden Sitzung in den Rat eintreten.
+<sup>3</sup> Das gleiche Gelöbnis leisten jene Mitglieder, die nach der konstituierenden Sitzung in den Rat eintreten, sowie die Vertretungen gemäss § 7a. \*
 
 ###### § 6 Immunität
 
@@ -74,6 +74,18 @@ beschliesst:
 
 <sup>3</sup> Das Register über die Interessenbindungen ist öffentlich.
 
+###### § 7a \* Vertretung
+
+<sup>1</sup> Die Mitglieder des Grossen Rates können sich bei Verhinderung infolge Mutterschaft, Krankheit oder Unfall jeweils während drei bis zwölf Monaten vertreten lassen. Eine entsprechende Vertretung für die als Vertretung bestimmte Person ist ausgeschlossen.
+
+<sup>2</sup> Der Wille, sich vertreten zu lassen, ist dem Präsidium des Grossen Rates möglichst vorgängig zur Verhinderung und unter Einreichung der entsprechenden Belege zur Kenntnis zu bringen. Das Präsidium prüft die Belege und bestimmt die Vertretung.
+
+<sup>3</sup> Die Bestimmung der Vertretung erfolgt in der Regel nach den Grundsätzen über das Nachrücken gemäss § 18 des Gesetzes über die Wahl des Grossen Rates (Grossratswahlgesetz) vom 8. März 1988[^1]. Der Grosse Rat kann Ausnahmen durch Dekret regeln.
+
+<sup>4</sup> Der Vertretung kommen dieselben Rechte und Pflichten wie dem vertretenen Mitglied zu.
+
+<sup>5</sup> Während der Vertretung ruhen die Rechte und Pflichten des vertretenen Mitglieds. Es erhält Zugang zu den allgemeinen Informationen für Mitglieder des Grossen Rates.
+
 ###### § 8 Geschäftsführung
 
 <sup>1</sup> Der Grosse Rat regelt die weiteren Bestimmungen über seine Geschäftsführung durch Dekret (Geschäftsordnung).
@@ -91,7 +103,15 @@ beschliesst:
 
 ## 2.1. Das Präsidium
 
-###### § 10 Vorsitz
+###### § 9a \* Wahl
+
+<sup>1</sup> Der Präsident sowie der erste und zweite Vizepräsident werden in der konstituierenden Sitzung nach der Inpflichtnahme des Grossen Rates und dann jeweils zu Beginn der ersten Sitzung des neuen Amtsjahres für ein Jahr gewählt.
+
+###### § 9b \* Eröffnung des Amtsjahres
+
+<sup>1</sup> Der Präsident des vorangehenden Amtsjahres eröffnet die erste Sitzung des neuen Amtsjahres und sorgt für die Durchführung der Präsidiumswahlen. Nach Abschluss des Wahlgeschäfts obliegt die Sitzungsleitung dem neu gewählten Präsidium.
+
+###### § 10 Zusammensetzung und Zuständigkeit \*
 
 <sup>1</sup> Der Präsident bereitet die Sitzungen des Grossen Rates und des Büros vor, leitet sie und sorgt für ihren geordneten Verlauf.
 
@@ -105,13 +125,13 @@ beschliesst:
 
 ## 2.2. Das Büro
 
-###### § 11 Zusammensetzung, Wahl und Zuständigkeit
+###### § 11 Zusammensetzung und Zuständigkeit \*
 
 <sup>1</sup> Das Büro des Grossen Rates besteht aus Präsident, beiden Vizepräsidenten und je einem Vertreter der Fraktionen. Die Gewichtung der Stimmen der Fraktionsvertreter erfolgt grundsätzlich im Verhältnis der Mitgliederzahlen der Fraktionen. \*
 
-<sup>2</sup> Der Präsident, der erste und der zweite Vizepräsident werden in der konstituierenden Sitzung nach der Inpflichtnahme des Rates und dann jeweils zu Beginn der ersten Sitzung des Amtsjahrs für ein Jahr gewählt. \*
+<sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Der Präsident des vorangehenden Amtsjahrs eröffnet die erste Sitzung des neuen Amtsjahrs und sorgt für die Durchführung der Präsidiumswahlen. Nach Abschluss des Wahlgeschäfts obliegt die Sitzungsleitung dem neu gewählten Präsidium. \*
+<sup>2<sup>bis</sup></sup> … \*
 
 <sup>3</sup> Die Fraktionen bestimmen ihren Vertreter selber.
 
@@ -397,7 +417,7 @@ beschliesst:
 
 <sup>4</sup> … \*
 
-###### § 42 Behandlung und Erledigung
+###### § 42 Behandlung, Erledigung und Fristwahrung \*
 
 <sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat innert drei Monaten nach Einreichung Bericht und Antrag zu Motionen und Postulaten. Lehnt er ihre Entgegennahme ab, hat er dies schriftlich zu begründen. Innert der gleichen Frist beantwortet er Interpellationen. \*
 
@@ -405,9 +425,14 @@ beschliesst:
 
 <sup>2</sup> Wird ein hängiger parlamentarischer Vorstoss vom Erstunterzeichnenden zurückgezogen, ist das Geschäft erledigt. Scheidet der Erstunterzeichnende aus dem Rat aus, ist das Geschäft erledigt, wenn nicht ein Ratsmitglied innert vier Wochen den Vorstoss übernimmt. \*
 
-<sup>3</sup> Überwiesene Motionen und Postulate, für die der Grosse Rat keine besondere Frist angesetzt hat, erledigt der Regierungsrat innert drei Jahren. \*
+<sup>3</sup> Hat der Grosse Rat für überwiesene Motionen und Postulate keine besonderen Fristen angesetzt, hat der Regierungsrat innert folgender Fristen die entsprechenden Vorlagen zu unterbreiten beziehungsweise die entsprechenden Massnahmen zu treffen: \*
 
-<sup>4</sup> Kann der Regierungsrat diese Fristen nicht einhalten, so hat er dies zu begründen und neue Fristen für die Erledigung vorzuschlagen. \*
+- a) \* drei Jahre, sofern zur Umsetzung eine Verfassungs- oder Gesetzesänderung erforderlich ist,
+- b) \* zwei Jahre in allen übrigen Fällen.
+
+<sup>3<sup>bis</sup></sup> Bei überwiesenen parlamentarischen Vorstössen, die zur Umsetzung eine Verfassungs-, Gesetzes- oder Dekretsänderung erfordern, gelten die jeweiligen Fristen mit der Vorlage der Botschaft zur ersten Beratung im Grossen Rat als gewahrt. \*
+
+<sup>4</sup> Kann der Regierungsrat die Fristen nicht wahren, hat er dies zu begründen und dem Grossen Rat mit dem Jahresbericht oder einer anderen Vorlage neue Fristen zu beantragen. \*
 
 ###### § 43 Antrag auf Direktbeschluss
 
@@ -520,7 +545,7 @@ beschliesst:
 
 <sup>3</sup> Ein Mitglied der Justizleitung ist bei den Beratungen des Rats über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Es ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. \*
 
-<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^1]. \*
+<sup>4</sup> Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^2]. \*
 
 # 6<sup>bis</sup>. Entschädigungen der Mitglieder des Grossen Rates \*
 
@@ -540,11 +565,11 @@ beschliesst:
 
 ###### § 59 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^2].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^3].
 
 ###### § 60 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^3] in Kraft.
+<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^4] in Kraft.
 
 Aarau, den 19. Juni 1990
 
@@ -675,6 +700,20 @@ Bd. 13 S. 531
 | 26.08.2014 | 01.03.2015 | § 57 Abs. 4 | eingefügt | 2015/1-03 |
 | 12.12.2017 | 01.05.2018 | § 40 Abs. 2 | aufgehoben | 2018/3-02 |
 | 12.12.2017 | 01.05.2018 | § 40a | eingefügt | 2018/3-02 |
+| 18.01.2022 | 01.01.2023 | § 5 Abs. 3 | geändert | 2022/18-03 |
+| 18.01.2022 | 01.01.2023 | § 7a | eingefügt | 2022/18-03 |
+| 18.01.2022 | 01.01.2023 | § 9a | eingefügt | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 9b | eingefügt | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 10 | Titel geändert | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 11 | Titel geändert | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 11 Abs. 2 | aufgehoben | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 11 Abs. 2<sup>bis</sup> | aufgehoben | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 42 | Titel geändert | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 42 Abs. 3 | geändert | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 42 Abs. 3, lit. a) | eingefügt | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 42 Abs. 3, lit. b) | eingefügt | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 42 Abs. 3<sup>bis</sup> | eingefügt | 2022/18-04 |
+| 18.01.2022 | 01.01.2023 | § 42 Abs. 4 | geändert | 2022/18-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -685,15 +724,23 @@ Bd. 13 S. 531
 | § 2 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 2 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 3 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 5 Abs. 3 | 18.01.2022 | 01.01.2023 | geändert | 2022/18-03 |
+| § 7a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-03 |
+| § 9a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
+| § 9b | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
+| § 10 | 18.01.2022 | 01.01.2023 | Titel geändert | 2022/18-04 |
 | § 10 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 10 Abs. 3 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 10 Abs. 4 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 10 Abs. 5 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 11 | 18.01.2022 | 01.01.2023 | Titel geändert | 2022/18-04 |
 | § 11 Abs. 1 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 11 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 11 Abs. 2 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 11 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 11 Abs. 2 | 18.01.2022 | 01.01.2023 | aufgehoben | 2022/18-04 |
 | § 11 Abs. 2<sup>bis</sup> | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
+| § 11 Abs. 2<sup>bis</sup> | 18.01.2022 | 01.01.2023 | aufgehoben | 2022/18-04 |
 | § 11 Abs. 4 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 12 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 12 Abs. 3<sup>bis</sup> | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
@@ -751,13 +798,19 @@ Bd. 13 S. 531
 | § 41 Abs. 3 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | § 41 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 41 Abs. 4 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
+| § 42 | 18.01.2022 | 01.01.2023 | Titel geändert | 2022/18-04 |
 | § 42 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 42 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 42 Abs. 1<sup>bis</sup> | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 42 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 42 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 42 Abs. 3 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
+| § 42 Abs. 3 | 18.01.2022 | 01.01.2023 | geändert | 2022/18-04 |
+| § 42 Abs. 3, lit. a) | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
+| § 42 Abs. 3, lit. b) | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
+| § 42 Abs. 3<sup>bis</sup> | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-04 |
 | § 42 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 42 Abs. 4 | 18.01.2022 | 01.01.2023 | geändert | 2022/18-04 |
 | § 44 Abs. 2 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 44 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 45 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
@@ -790,6 +843,7 @@ Bd. 13 S. 531
 | § 58a | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 | § 58b | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 
-[^1]: SAR 155.200
-[^2]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
-[^3]: AGS Bd. 13 S. 570
+[^1]: SAR 152.100
+[^2]: SAR 155.200
+[^3]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
+[^4]: AGS Bd. 13 S. 570
