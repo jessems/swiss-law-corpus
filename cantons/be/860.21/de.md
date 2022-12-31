@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.21"
 title: "Verordnung über die sozialen Leistungsangebote"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211468/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die sozialen Leistungsangebote (SLV)
-vom 24.11.2021 (Stand 01.01.2022)
+vom 24.11.2021 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 8 Absatz 3, Artikel 16 Absatz 2, Artikel 19 Absatz 3, Artikel 20 Absatz 3, Artikel 29 Absatz 2, Artikel 80 Absatz 3, Artikel 83 Absatz 4,
@@ -48,13 +48,12 @@ Geltungsbereich
 Diese Verordnung regelt
 a
 
-1)
-
 die Grundsätze und Modalitäten der Finanzierung der sozialen Leistungsangebote für Personen mit Betreuungs- und Pflegebedarf, der Gesundheitsförderung und Suchthilfe sowie der beruflichen und sozialen Integration,
 
 BSG 860.2
 * Änderungstabellen am Schluss des Erlasses
 21-122
+1)
 
 860.21
 b
@@ -72,10 +71,10 @@ Gewährung von Beiträgen
 1
 Die sozialen Leistungsangebote, die von den Leistungserbringern erbracht
 werden, werden vom Kanton oder von den Gemeinden mit Beiträgen abgegolten.
-2
-
 Die Beiträge können durch Leistungsvertrag oder durch Verfügung gewährt
 werden.
+2
+
 Art. 4
 Subsidiarität
 1
@@ -128,10 +127,10 @@ Festsetzung der Beiträge
 1
 Die Beiträge an die Leistungserbringer werden leistungsorientiert, nach Möglichkeit prospektiv und soweit fachlich zielführend aufgrund von Pauschalen
 oder Normkosten festgesetzt.
-2
-
 Bei Fehlen von Normkosten können die Beiträge unter Berücksichtigung der
 effektiven Betriebs- oder Investitionskosten festgesetzt werden.
+2
+
 3
 
 Die Gesundheits-, Sozial- und Integrationsdirektion (GSI) wird ermächtigt, die
@@ -157,12 +156,12 @@ Rechnungsführung
 1
 Die Leistungserbringer haben nach einheitlichen Vorgaben Rechnung zu führen.
 2
-3
 
 Die GSI erlässt entsprechende Vorschriften.
 
 Für Heime und Spitex-Organisationen gelten die besonderen Vorschriften
 nach Artikel 68 und 69.
+3
 
 860.21
 
@@ -187,12 +186,12 @@ sind.
 2
 Ein Investitionsbeitrag nach Absatz 1 wird nur gewährt, wenn weder eine
 Bürgschaft noch ein Darlehen nach Artikel 20 SLG gewährt werden kann.
-3
-
 Das Gesundheitsamt oder das Amt für Integration und Soziales können den
 Investitionsbeitrag widerrufen oder zurückfordern, wenn der Leistungserbringer
 innerhalb von 25 Jahren ab dem Zeitpunkt der Ausrichtung des Beitrags das
 Angebot einstellt, einschränkt oder den Zweck ändert.
+3
+
 4
 
 Die Höhe einer allfälligen Rückforderung bemisst sich nach dem Verhältnis
@@ -204,10 +203,10 @@ Zinssatz
 1
 Der Basiszinssatz von Darlehen entspricht der Höhe des Referenzzinssatzes
 des Bundesamtes für Wohnungswesen zum Zeitpunkt der Darlehensgewährung.
-2
-
 Der Zinssatz erhöht sich aufgrund der Laufzeit des Darlehens und aufgrund
 der übrigen Risikobeurteilung in der Regel um 0,25 Prozent pro Jahr der verfügten Laufzeit des Darlehens.
+2
+
 3
 
 Er ist insbesondere angemessen zu reduzieren, wenn das Darlehen durch ein
@@ -231,9 +230,8 @@ Dauer der Darlehensgewährung im Voraus fest.
 2
 
 Sie berücksichtigt die finanziellen Möglichkeiten des Leistungserbringers sowie die Art des finanzierten Vorhabens.
-3
-
 Vorzeitige Rückzahlungen des gesamten Darlehens oder der jährlichen Rückerstattungsrate sind zulässig.
+3
 
 2.4 Ambulante und stationäre Pflegeleistungen
 2.4.1 Grundsatz
@@ -245,10 +243,11 @@ Anspruchsberechtigt für den Bezug von pflegerischen Leistungen sind Personen mi
 Der Pflegebedarf bestimmt sich aufgrund der nach ärztlicher Anordnung erforderlichen Leistungen nach der anwendbaren Sozialversicherungsgesetzgebung.
 3
 
+Das Gesundheitsamt
+
 a
 b
 
-Das Gesundheitsamt
 kann weitere Leistungen finanzieren und mit den jeweiligen Leistungserbringern Leistungsverträge abschliessen,
 berücksichtigt dabei insbesondere die spezifischen Anliegen von Kindern
 sowie von älteren, chronisch kranken oder sterbenden Menschen.
@@ -266,7 +265,7 @@ Die jährlich aufgrund von Normkosten festgesetzten Tageshöchstansätze pro
 Pflegestufe nach Krankenversicherungsgesetzgebung betragen:
 a
 b
-c
+c*
 
 bei Pflegestufe 1
 bei Pflegestufe 2
@@ -274,38 +273,30 @@ bei Pflegestufe 3
 
 CHF 0.00 pro Tag
 CHF 0.00 pro Tag
-CHF 3.45 pro Tag
+CHF 4.20 pro Tag
 
 860.21
 
 6
 
-d
-bei Pflegestufe 4
-CHF 15.95 pro Tag
-e
-bei Pflegestufe 5
-CHF 28.45 pro Tag
-f
-bei Pflegestufe 6
-CHF 40.95 pro Tag
-g
-bei Pflegestufe 7
-CHF 53.45 pro Tag
-h
-bei Pflegestufe 8
-CHF 65.95 pro Tag
-j
-bei Pflegestufe 9
-CHF 78.45 pro Tag
-k
-bei Pflegestufe 10
-CHF 90.95 pro Tag
-l
-bei Pflegestufe 11
-CHF 103.45 pro Tag
-m bei Pflegestufe 12
-CHF 115.95 pro Tag
+d * bei Pflegestufe 4
+CHF 17.00 pro Tag
+e * bei Pflegestufe 5
+CHF 29.80 pro Tag
+f * bei Pflegestufe 6
+CHF 42.60 pro Tag
+g * bei Pflegestufe 7
+CHF 55.40 pro Tag
+h * bei Pflegestufe 8
+CHF 68.20 pro Tag
+j * bei Pflegestufe 9
+CHF 81.00 pro Tag
+k * bei Pflegestufe 10
+CHF 93.80 pro Tag
+l * bei Pflegestufe 11
+CHF 106.60 pro Tag
+m * bei Pflegestufe 12
+CHF 119.40 pro Tag
 3
 Werden ausserkantonale Leistungen der stationären Pflege in Anspruch genommen, vergütet das Gesundheitsamt die Pflegekosten nach Artikel 25a Absatz 5 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
 (KVG)1).
@@ -387,11 +378,11 @@ Art. 19
 Koordination und Kriterien
 1
 Das Gesundheitsamt koordiniert die Art und den Umfang der Leistungserbringung innerhalb des Kantonsgebiets und, soweit sachgerecht oder durch Bundesrecht vorgeschrieben, mit Leistungserbringern ausserhalb des Kantons.
-2
-
 Es gewährleistet die Versorgung der Bevölkerung mit stationären Pflegeleistungen, indem es den Leistungserbringern gestützt auf die Versorgungsplanung Pflegeheimplätze auf der Pflegeheimliste nach Artikel 39 Absatz 3 KVG
 zuteilt. Bei der Beurteilung und der Auswahl der Pflegeheime berücksichtigt es
 insbesondere die Kriterien der Krankenversicherungsgesetzgebung.
+2
+
 Art. 20
 Pflegeheimliste
 1
@@ -420,9 +411,9 @@ Beurteilung der Versorgungslage pro Perimeter
 1
 Das Gesundheitsamt beurteilt die Versorgungslage in jedem Perimeter in der
 Regel anhand der Angebotsdichte und anhand der Versorgungsdichte.
+Die Angebotsdichte bildet die Anzahl der versorgten Leistungsempfängerinnen und Leistungsempfänger pro Leistungserbringer ab.
 2
 
-Die Angebotsdichte bildet die Anzahl der versorgten Leistungsempfängerinnen und Leistungsempfänger pro Leistungserbringer ab.
 3
 
 Die Versorgungsdichte bildet die Vollzeitäquivalente in der ambulanten Pflege
@@ -447,10 +438,9 @@ Art. 24
 Grundsatz
 1
 Zugelassen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung sind nach Artikel 35 Absatz 2 Buchstabe e KVG Personen, die auf Anordnung oder im Auftrag einer Ärztin oder eines Arztes Pflegeleistungen erbrin gen, und Organisationen, die solche Personen beschäftigen.
-2
-
 Die Zulassung setzt bei freiberuflichen Pflegefachpersonen eine Berufsausübungsbewilligung und bei Spitex-Organisationen eine Betriebsbewilligung
 nach Artikel 89 Absatz 1 Buchstabe b SLG voraus.
+2
 
 9
 
@@ -470,10 +460,10 @@ kann Leistungen der ambulanten Pflege zur Sicherstellung der Versorgung öffentl
 2
 Es besteht für Leistungserbringer kein Anspruch auf einen Leistungsvertrag
 mit dem Gesundheitsamt.
-3
-
 Beim Entscheid, mit welchem versorgungsrelevanten Leistungserbringer ein
 Leistungsvertrag abgeschlossen wird, berücksichtigt das Gesundheitsamt insbesondere
+3
+
 a
 b
 c
@@ -512,9 +502,9 @@ Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) 1) anbieten, 
 2
 
 Sie dürfen Leistungsempfängerinnen und Leistungsempfänger ihres Perimeters mit Betreuungs- und Pflegebedarf nicht abweisen.
+Weitere Aufgaben und Pflichten können sich aus dem spezifischen Bedarf eines Perimeters oder aus den Entwicklungszielen der Spitex-Organisation ergeben.
 3
 
-Weitere Aufgaben und Pflichten können sich aus dem spezifischen Bedarf eines Perimeters oder aus den Entwicklungszielen der Spitex-Organisation ergeben.
 Art. 28
 Information der Bevölkerung
 1
@@ -556,26 +546,26 @@ c
 
 Die Normkosten betragen vor Abzug der Patientenbeteiligung für:
 Versorgungsrelevante Spitex-Organisationen:
-1. Abklärung, Beratung und Koordination:
-CHF 34.50 pro Stunde
-2. Untersuchung und Behandlung:
-CHF 35.20 pro Stunde
-3. Grundpflege:
-CHF 37.80 pro Stunde
+1. * Abklärung, Beratung und Koordination:
+CHF 35.10 pro Stunde
+2. * Untersuchung und Behandlung:
+CHF 35.70 pro Stunde
+3. * Grundpflege:
+CHF 38.30 pro Stunde
 Freiberufliche Pflegefachpersonen:
-1. Abklärung, Beratung und Koordination:
-CHF 28.00 pro Stunde
-2. Untersuchung und Behandlung:
-CHF 29.40 pro Stunde
-3. Grundpflege:
-CHF 32.50 pro Stunde
+1. * Abklärung, Beratung und Koordination:
+CHF 28.50 pro Stunde
+2. * Untersuchung und Behandlung:
+CHF 29.90 pro Stunde
+3. * Grundpflege:
+CHF 33.00 pro Stunde
 Anbieterinnen und Anbieter des Wohnens mit Dienstleistungen:
-1. Abklärung, Beratung und Koordination:
-CHF 22.30 pro Stunde
-2. Untersuchung und Behandlung:
+1. * Abklärung, Beratung und Koordination:
 CHF 22.90 pro Stunde
-3. Grundpflege:
-CHF 25.60 pro Stunde
+2. * Untersuchung und Behandlung:
+CHF 23.50 pro Stunde
+3. * Grundpflege:
+CHF 26.10 pro Stunde
 
 Art. 30
 Weitere Abgeltungen
@@ -590,20 +580,20 @@ für die weiteren Leistungen, die sich aus dem Leistungsvertrag ergeben.
 2
 Die zusätzlichen Normkosten der Pflege für das Bereitstellen des gesamten
 Leistungsspektrums nach Artikel 27 betragen vor Abzug der Patientenbeteiligung:
-1. Abklärung, Beratung und Koordination:
-CHF 5.30 pro Stunde
-2. Untersuchung und Behandlung:
-CHF 2.90 pro Stunde
-3. Grundpflege:
-CHF 1.60 pro Stunde
+1. * Abklärung, Beratung und Koordination:
+CHF 5.40 pro Stunde
+2. * Untersuchung und Behandlung:
+CHF 3.10 pro Stunde
+3. * Grundpflege:
+CHF 1.70 pro Stunde
 3
 Spitex-Organisationen mit Leistungsvertrag werden somit für die Pflege insgesamt entschädigt mit:
-1. Abklärung, Beratung und Koordination:
-CHF 39.80 pro Stunde
-2. Untersuchung und Behandlung:
-CHF 38.10 pro Stunde
-3. Grundpflege:
-CHF 39.40 pro Stunde
+1. * Abklärung, Beratung und Koordination:
+CHF 40.50 pro Stunde
+2. * Untersuchung und Behandlung:
+CHF 38.80 pro Stunde
+3. * Grundpflege:
+CHF 40.00 pro Stunde
 4
 Die Normkosten für die Wegentschädigung der Leistungsvertragspartnerinnen und Leistungsvertragspartner betragen:
 a
@@ -804,9 +794,9 @@ Buchstaben a und e enthalten.
 
 Das Fachkonzept für eine Spitex-Organisation muss die Inhalte nach Absatz
 1 Buchstabe a bis c und f in analoger Form enthalten.
+Die GSI erlässt die Vorschriften zum Umfang und Inhalt der einzelnen Konzeptteile.
 4
 
-Die GSI erlässt die Vorschriften zum Umfang und Inhalt der einzelnen Konzeptteile.
 Art. 40
 Ärztliche Betreuung
 1
@@ -831,10 +821,10 @@ Die pharmazeutische Versorgung in einem Heim kann durch eine betriebsinterne Pri
 Das Verfahren betreffend die Bewilligung zur Führung einer Privatapotheke
 ist in das Verfahren betreffend die Betriebsbewilligung zur Führung des Heims
 einzubeziehen.
-3
-
 Die Zuständigkeit für die Bewilligungserteilung sowie der Vollzug richten sich
 nach den Bestimmungen der Gesundheitsgesetzgebung.
+3
+
 Art. 42
 Verwaltung von Arzneimitteln für aufgenommene Personen
 1
@@ -845,9 +835,8 @@ verantwortliche Fachperson.
 2
 
 Für die periodische Überprüfung des Umgangs mit Arzneimitteln wird die Zusammenarbeit mit einer Medizinalperson mit Berufsausübungsbewilligung vertraglich geregelt.
-3
-
 Die GSI kann die Anforderungen an die pharmazeutische Versorgung in Heimen durch Verordnung regeln.
+3
 
 3.4.2 Bedarfsgerechte Infrastruktur
 Art. 43
@@ -860,10 +849,10 @@ deren Bedarf.
 
 In privaten Haushalten müssen Standort, Raumangebot, Raumnutzung und
 Einrichtung zur Umsetzung des Angebots geeignet sein.
-3
-
 Bei Spitex-Organisationen müssen Räumlichkeiten und Einrichtungen so beschaffen sein, dass der Schutz der Personendaten sowie die fachgerechte Lagerung und Anwendung von Arzneimitteln und Medizinprodukten gewährleistet
 werden.
+3
+
 4
 
 Erbringt eine Spitex-Organisation in ihren Räumlichkeiten bewilligungspflichtige Leistungen, müssen dort Standort, Räumlichkeiten zur Leistungserbringung
@@ -944,11 +933,11 @@ bei Heimen und Spitex-Organisationen
 1
 Die GSI kann Vorgaben zum minimalen Umfang des Stellenplans und zu den
 beruflichen Kompetenzen machen.
-2
-
 Bei Heimen im Behinderten- oder Suchtbereich zählen auch Personen zu
 Fachpersonen, die von der Fachleitung als qualifiziert eingeschätzt werden und
 die
+2
+
 a
 b
 
@@ -968,10 +957,10 @@ anschliessend mindestens alle fünf Jahre überprüfen und dokumentieren.
 
 860.21
 
-2
-
 Heime im Behinderten- und Suchtbereich müssen hierzu von allen Mitarbeiterinnen und Mitarbeitern, private Haushalte und Spitex-Organisationen von den
 für die Leitung und Fachleitung verantwortlichen Personen einen aktuellen Privat- und einen Sonderprivatauszug aus dem Strafregister einholen lassen.
+2
+
 3
 
 a
@@ -1036,10 +1025,10 @@ angibt, mit welcher Familienplatzorganisation der private Haushalt zusammenarbei
 3
 Spitex-Organisationen verfügen über ein Betriebskonzept, das die Inhalte
 nach Absatz 1 Buchstabe a und b, g sowie i bis l in analoger Form aufzeigt.
-4
-
 Die zuständige Stelle der GSI kann präzisierende Erläuterungen zum Umfang
 und Inhalt der einzelnen Konzeptteile zur Verfügung stellen.
+4
+
 Art. 54
 Betreuungsverträge
 1
@@ -1103,9 +1092,9 @@ Gesuch
 1
 Das Gesuch um Erteilung einer Betriebsbewilligung ist auf dem amtlichen
 Formular, das von der zuständigen Behörde zur Verfügung gestellt wird, einzureichen.
+Für Betriebsbewilligungen, die das Gesundheitsamt oder das Amt für Integration und Soziales erteilt, ist das Gesuch elektronisch einzureichen.
 2
 
-Für Betriebsbewilligungen, die das Gesundheitsamt oder das Amt für Integration und Soziales erteilt, ist das Gesuch elektronisch einzureichen.
 Art. 57
 Erforderliche Unterlagen
 1
@@ -1369,11 +1358,11 @@ Sucht, erfolgt die Rechnungslegung nach den Standards der Stiftung für Fachempf
 Pflegeheime führen eine Kostenrechnung nach der eidgenössischen Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung
 durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung
 (VKL)1).
-3
-
 Pflegeheime, die auf der Pflegeheimliste des Kantons aufgeführt sind, führen
 ihre Kostenrechnung nach den folgenden Vorgaben in den jeweils aktuellen
 Fassungen von:
+3
+
 a
 
 Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime, CURAVIVA Schweiz,
@@ -1391,11 +1380,11 @@ Rechnungslegung und Kostenrechnung in Spitex-Organisationen
 In Spitex-Organisationen erfolgt die Rechnungslegung nach den Standards
 der Swiss GAAP FER, sofern in den Leistungsverträgen keine abweichenden
 Regelungen getroffen werden.
-2
-
 Die Führung der Kostenrechnung in Spitex-Organisationen erfolgt nach den
 Vorgaben der aktuellen Fassung des Handbuches zum Rechnungswesen für
 Spitex-Organisationen des Branchenverbandes Spitex-Schweiz (Finanzmanual).
+2
+
 3
 
 Wird eine Spitex-Organisation in Pflegeheimen geführt (Wohnen mit Dienstleistung), richten sich die Vorgaben zur Führung der Kostenrechnung nach Artikel 68 Absatz 3. Für diesen Nebenbetrieb ist ein entsprechender Kostenträger
@@ -1527,9 +1516,9 @@ Art. 75
 Nichtuniversitäre Gesundheitsberufe
 1
 Die Pflegeheime sowie die Spitex-Organisationen beteiligen sich an der Ausund Weiterbildung in den nichtuniversitären Gesundheitsberufen.
+Die GSI regelt durch Verordnung, an welchen nichtuniversitären Gesundheitsberufen sich die Leistungserbringer nach Absatz 1 beteiligen.
 2
 
-Die GSI regelt durch Verordnung, an welchen nichtuniversitären Gesundheitsberufen sich die Leistungserbringer nach Absatz 1 beteiligen.
 Art. 76
 Ausbildungspotenzial
 1
@@ -1538,17 +1527,16 @@ Standard nach Absatz 2 und 3 festgelegt.
 2
 
 Der Standard bei Pflegeheimen legt fest, wie viele Aus- oder Weiterbildungswochen das Pflegeheim pro Vollzeitstelle nach Richtstellenplan pro Jahr erbringen muss.
-3
-
 Der Standard bei Spitex-Organisationen legt fest, wie viele Aus- oder Weiterbildungswochen eine Spitex-Organisation pro 1000 Leistungsstunden nach Artikel 7 KLV pro Jahr erbringen muss.
+3
 
 860.21
 
 30
 
+Die GSI regelt die Standards für die einzelnen Gesundheitsberufe durch Verordnung.
 4
 
-Die GSI regelt die Standards für die einzelnen Gesundheitsberufe durch Verordnung.
 Art. 77
 Gewichtung der Aus- und Weiterbildungen
 1
@@ -1561,10 +1549,10 @@ Art. 78
 Abgeltung der einzelnen Aus- und Weiterbildungen
 1
 Die Abgeltung an die Leistungserbringer für die einzelnen Aus- und Weiterbildungsplätze erfolgt in Form von Pauschalen.
-2
-
 Sie entspricht dem Aus- und Weiterbildungsaufwand, den die in Aus- oder
 Weiterbildung stehende Person verursacht.
+2
+
 3
 
 Die GSI regelt die Abgeltungen für die einzelnen Aus- und Weiterbildungen
@@ -1579,10 +1567,10 @@ Aus- und Weiterbildung in Form von Punkten
 1
 Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der Summe der Aus- und Weiterbildungspunkte nach
 Absatz 2 und 3.
-2
-
 Sie ergibt sich für die einzelnen von einem Pflegeheim erbrachten Aus- oder
 Weiterbildungen aus der Multiplikation von
+2
+
 a
 b
 c
@@ -1642,10 +1630,10 @@ Das Gesundheitsamt entrichtet die Abgeltung für die durch den Leistungserbringe
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
 Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 81 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt der Leistungserbringer die Differenz an das Gesundheitsamt.
-3
-
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
 Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 81 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das Gesundheitsamt die Differenz an den Leistungserbringer.
+3
+
 Art. 83
 Ausgleichszahlung
 1
@@ -1683,28 +1671,30 @@ Aufwand der Gemeinde
 Die Beiträge der Gemeinden an die Leistungserbringer im Bereich der sozialen Leistungsangebote sind lastenausgleichsberechtigt, soweit sie im Rahmen
 der vorstehenden Bestimmungen über die Leistungsfinanzierung (Art. 3 ff.) und
 der Ermächtigung der GSI gewährt werden.
-2
-
 Die Aufwendungen der Gemeinden für die Planung der sozialen Leistungsangebote sind lastenausgleichsberechtigt, sofern die Planung im Auftrag oder mit
 Zustimmung der GSI erfolgt.
+2
+
 3
 
 Bei der Erteilung von Ermächtigungen für soziale Leistungsangebote sind die
 Besoldungsaufwendungen für Personen, die in der entsprechenden Institution
 für die Erlangung einer Fachausbildung Praktika absolvieren, zu berücksichtigen.
-
-33
-
-860.21
-
 Art. 86
 Abrechnung mit der zuständigen Stelle
 1
 Jede Gemeinde rechnet mit der zuständigen Stelle der GSI den lastenausgleichsberechtigten Aufwand separat ab.
-2
-
 Artikel 42 und 43 der Verordnung vom 24. Oktober 2001 über die öffentliche
 Sozialhilfe (Sozialhilfeverordnung, SHV)1) gelten sinngemäss.
+2
+
+1)
+
+BSG 860.111
+
+33
+
+860.21
 
 6 Art, Umfang und Zeitpunkt der Datenlieferung
 Art. 87
@@ -1727,7 +1717,7 @@ Geschäftsbericht einschliesslich Bilanz und Erfolgsrechnung,
 Vergütungsbericht,
 Bestätigung der Revisionsstelle betreffend IKS (falls IKS erforderlich),
 Selbstdeklarationsblatt zur Gewährleistung der Lohngleichheit zwischen
-Frau und Mann nach Artikel 7a des Staatsbeitragsgesetzes vom 16. September 1992 (StBG)2) und
+Frau und Mann nach Artikel 7a des Staatsbeitragsgesetzes vom 16. September 1992 (StBG)1) und
 i
 Jahres-Reporting zur Zielerreichung.
 2
@@ -1746,25 +1736,27 @@ Art. 88
 1
 Folgende Erlasse werden geändert:
 a
-1)
-2)
-3)
-
-Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im
-Gesundheitswesen (Gesundheitsverordnung, GesV)3),
-BSG 860.111
-BSG 641.1
-BSG 811.111
-
-860.21
 b
 c
 
-34
+1)
+2)
+3)
+4)
 
+Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im
+Gesundheitswesen (Gesundheitsverordnung, GesV)2),
 Einführungsverordnung vom 16. September 2009 zum Bundesgesetz
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)1),
-Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)2).
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)3),
+Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)4).
+BSG 641.1
+BSG 811.111
+BSG 841.311
+BSG 860.111
+
+860.21
+
+34
 
 Art. 89
 Aufhebung eines Erlasses
@@ -1779,12 +1771,8 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 
 Bern, 24. November 2021
 
-1)
-2)
 3)
 
-BSG 841.311
-BSG 860.111
 BSG 862.51
 
 Im Namen des Regierungsrates
@@ -1798,18 +1786,188 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 24.11.2021
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+
+01.01.2023
+
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2, d
+Art. 15 Abs. 2, e
+Art. 15 Abs. 2, f
+Art. 15 Abs. 2, g
+Art. 15 Abs. 2, h
+Art. 15 Abs. 2, j
+Art. 15 Abs. 2, k
+Art. 15 Abs. 2, l
+Art. 15 Abs. 2, m
+Art. 29 Abs. 3, a,
+1.
+Art. 29 Abs. 3, a,
+2.
+Art. 29 Abs. 3, a,
+3.
+Art. 29 Abs. 3, b,
+1.
+Art. 29 Abs. 3, b,
+2.
+Art. 29 Abs. 3, b,
+3.
+Art. 29 Abs. 3, c,
+1.
+Art. 29 Abs. 3, c,
+2.
+Art. 29 Abs. 3, c,
+3.
+Art. 30 Abs. 2, 1.
+Art. 30 Abs. 2, 2.
+Art. 30 Abs. 2, 3.
+Art. 30 Abs. 3, 1.
+Art. 30 Abs. 3, 2.
+Art. 30 Abs. 3, 3.
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 21-122
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+
+22-087
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
 
 860.21
 
@@ -1818,15 +1976,185 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2, d
+Art. 15 Abs. 2, e
+Art. 15 Abs. 2, f
+Art. 15 Abs. 2, g
+Art. 15 Abs. 2, h
+Art. 15 Abs. 2, j
+Art. 15 Abs. 2, k
+Art. 15 Abs. 2, l
+Art. 15 Abs. 2, m
+Art. 29 Abs. 3, a,
+1.
+Art. 29 Abs. 3, a,
+2.
+Art. 29 Abs. 3, a,
+3.
+Art. 29 Abs. 3, b,
+1.
+Art. 29 Abs. 3, b,
+2.
+Art. 29 Abs. 3, b,
+3.
+Art. 29 Abs. 3, c,
+1.
+Art. 29 Abs. 3, c,
+2.
+Art. 29 Abs. 3, c,
+3.
+Art. 30 Abs. 2, 1.
+Art. 30 Abs. 2, 2.
+Art. 30 Abs. 2, 3.
+Art. 30 Abs. 3, 1.
+Art. 30 Abs. 3, 2.
+Art. 30 Abs. 3, 3.
 
 Beschluss
 24.11.2021
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 21-122
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+
+01.01.2023
+
+geändert
+
+22-087
+
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
