@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2022-01-25"
-source: "https://bgs.zg.ch/api/de/texts_of_law/740.11/versions/2305/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/740.11/versions/2381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Energiegesetz
 
-Vom 12. Juli 2005 (Stand 25. Januar 2022)
+Vom 12. Juli 2005 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -42,11 +42,21 @@ beschliesst:
 
 <sup>2</sup> Ergänzend gilt, dass bei Neubauten, Erweiterungen oder wesentlichen Umbauten von bestehenden Bauten der Anteil der nicht erneuerbaren Energie den zulässigen Wärmebedarf für Heizung und Warmwasser zu höchstens 60 % decken darf.
 
+###### § 1b \* Eigenstromerzeugung bei Neubauten
+
+<sup>1</sup> Neue Bauten erzeugen einen Teil der von ihnen benötigten Elektrizität selber.
+
+<sup>2</sup> Die Art der Eigenstromerzeugung ist bei Neubauten frei wählbar, soweit sie im, am, auf dem Gebäude oder dem dazugehörigen Grundstück erfolgt. Die zu installierende Leistung bemisst sich nach der Energiebezugsfläche.
+
+<sup>3</sup> Die im, am, auf dem Gebäude oder dem dazugehörigen Grundstück installierte Elektrizitätserzeugungsanlage bei Neubauten muss mindestens 10 W pro m² Energiebezugsfläche betragen, wobei nie 30 kW oder mehr verlangt werden.
+
+<sup>4</sup> Der Nachweis der minimal zu installierenden Leistung gemäss Abs. 3 ist im Rahmen des Baubewilligungsverfahrens mittels Formular zu erbringen.
+
 ###### § 2 Heizungen im Freien
 
 <sup>1</sup> Die Beheizung von Anlagen im Freien ist nur dann gestattet, wenn wenigstens zwei Drittel der benötigten Energie aus erneuerbaren Quellen stammen und die Energieverwendung bedarfsabhängig gesteuert ist.
 
-<sup>1a</sup> Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche sind befristet bis 31. März 2022 von den Vorgaben gemäss Abs. 1 befreit. \*
+<sup>1a</sup> … \*
 
 <sup>2</sup> Vorbehalten bleiben Erleichterungen aus Sicherheitsgründen.
 
@@ -126,6 +136,8 @@ GS 28, 383
 | 22.04.2021 | 01.05.2021 | § 2 Abs. 1a | geändert | GS 2021/020 |
 | 19.10.2021 | 23.10.2021 | § 2 Abs. 1a | geändert | GS 2021/051 |
 | 25.01.2022 | 25.01.2022 | § 2 Abs. 1a | geändert | GS 2022/003 |
+| 29.11.2022 | 01.01.2023 | § 1b | eingefügt | GS 2022/054 |
+| 29.11.2022 | 01.01.2023 | § 2 Abs. 1a | aufgehoben | GS 2022/054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -135,10 +147,12 @@ GS 28, 383
 | § 1 | 11.11.2008 | 01.01.2009 | totalrevidiert | GS 29, 967 |
 | § 1 | 19.06.2012 | 01.07.2012 | Titel geändert | GS 29, 539 |
 | § 1a | 19.06.2012 | 01.07.2012 | eingefügt | GS 29, 539 |
+| § 1b | 29.11.2022 | 01.01.2023 | eingefügt | GS 2022/054 |
 | § 2 Abs. 1a | 01.12.2020 | 05.12.2020 | eingefügt | GS 2020/085 |
 | § 2 Abs. 1a | 22.04.2021 | 01.05.2021 | geändert | GS 2021/020 |
 | § 2 Abs. 1a | 19.10.2021 | 23.10.2021 | geändert | GS 2021/051 |
 | § 2 Abs. 1a | 25.01.2022 | 25.01.2022 | geändert | GS 2022/003 |
+| § 2 Abs. 1a | 29.11.2022 | 01.01.2023 | aufgehoben | GS 2022/054 |
 | § 5 | 11.11.2008 | 01.01.2009 | Titel geändert | GS 29, 967 |
 | § 5 Abs. 2 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 967 |
 | § 11 | 11.11.2008 | 01.01.2009 | totalrevidiert | GS 29, 967 |
