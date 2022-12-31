@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2021-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6967/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/7655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'exercice des droits politiques
 
 (LEDP)
 
-du 06.04.2001 (version entrée en vigueur le 01.12.2021)
+du 06.04.2001 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -1231,6 +1231,8 @@ Décrète:
 
 <sup>5</sup> L'inobservation de ces formalités entraîne la nullité des signatures.
 
+<sup>6</sup> Les alinéas 2 let. c, 3 let. a, et 4 ne sont pas applicables aux demandes de referendum parlementaire financier facultatif.
+
 ###### Art. 107 Dépôt des listes
 
 <sup>1</sup> Les listes de signatures doivent parvenir à la Chancellerie d'Etat au plus tard à l'échéance du délai prévu pour la récolte des signatures.
@@ -1253,6 +1255,12 @@ Décrète:
 
 <sup>3</sup> L'attestation doit être datée, indiquer le nombre de signatures valables pour l'objet concerné et porter la signature de la personne responsable du registre électoral. Elle ne peut faire l'objet d'aucun émolument.
 
+###### Art. 109a Vérification des signatures – Referendum parlementaire financier facultatif
+
+<sup>1</sup> Dans les cinq jours dès le dépôt d'une demande de referendum parlementaire financier facultatif, la Chancellerie transmet les listes de signatures au Secrétariat du Grand Conseil pour vérification.
+
+<sup>2</sup> Le Secrétariat du Grand Conseil dispose d'un délai de cinq jours pour vérifier et attester les listes de signatures et les renvoyer à la Chancellerie en vue de leur dénombrement.
+
 ###### Art. 110 Dénombrement des signatures
 
 <sup>1</sup> La Chancellerie d'Etat arrête le nombre de signatures valables.
@@ -1260,7 +1268,7 @@ Décrète:
 <sup>2</sup> Sont nulles et n'entrent pas en ligne de compte dans le dénombrement des signatures valables:
 
 - a) les signatures figurant sur une liste non conforme à l'article 106;
-- b) les signatures qui n'ont pas été attestées par la personne responsable du registre électoral;
+- b) les signatures qui n'ont pas été attestées conformément à l'article 109 ou 109a;
 - c) les signatures qui n'ont pas été déposées dans le délai légal;
 - d) les signatures qui n'ont pas été écrites entièrement de la main de la personne signataire;
 - e) les signatures qui ne sont pas accompagnées des indications relatives à la personne signataire;
@@ -1271,7 +1279,7 @@ Décrète:
 
 ###### Art. 110a Publicité des listes de signatures
 
-<sup>1</sup> Les listes de signatures ne sont pas publiques.
+<sup>1</sup> Les listes de signatures ne sont pas publiques. Font exception les listes de signatures à l'appui d'une demande de referendum parlementaire financier facultatif.
 
 ###### Art. 111 Publication du résultat du dénombrement
 
@@ -2000,6 +2008,10 @@ BL/AGS 2001 f 138 / d 141
 | 21.08.2020 | Art. 10 al. 3 | modifié | 01.01.2021 | 2020_098 |
 | 16.12.2020 | Art. 1 al. 3 | introduit | 01.01.2021 | 2020_193 |
 | 07.09.2021 | Art. 94 al. 5 | modifié | 01.12.2021 | 2021_107 |
+| 13.10.2022 | Art. 106 al. 6 | introduit | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 109a | introduit | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 110 al. 2, b) | modifié | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 110a al. 1 | modifié | 01.01.2023 | 2022_110 |
 
 # Tableau des modifications – Par article
 
@@ -2100,10 +2112,14 @@ BL/AGS 2001 f 138 / d 141
 | Art. 104 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Section 4.2 | modifié | 07.09.2006 | 01.01.2007 | 2006_085 |
 | Art. 106 | modifié | 07.09.2006 | 01.01.2007 | 2006_087 |
+| Art. 106 al. 6 | introduit | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 109 | modifié | 07.09.2006 | 01.01.2007 | 2006_087 |
 | Art. 109 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 109a | introduit | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 110 | modifié | 07.09.2006 | 01.01.2007 | 2006_087 |
+| Art. 110 al. 2, b) | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 110a | introduit | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 110a al. 1 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 111 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 112 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 117 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
