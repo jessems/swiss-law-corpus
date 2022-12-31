@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 745.1
 
-Loi<br>sur le transport de voyageurs**<sup>[^1]∗</sup>**
+Loi<br>sur le transport de voyageurs<sup>[^1]</sup>
 
 (LTV)
 
-du 20 mars 2009[^2] (Etat le 1<sup>er</sup> janvier 2022)
+du 20 mars 2009[^2] (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -439,11 +439,11 @@ Il incombe à l’expéditeur:
 
 <sup>1</sup> Pour la prestation du transport régional de voyageurs qu’ils commandent conjointe-ment, la Confédération et les cantons (commanditaires) indemnisent les entreprises pour les coûts non couverts selon les comptes planifiés.[^33]
 
-<sup>1bis</sup> Pour les années 2020 et 2021, ils indemnisent en outre, dans la proportion des parts fixées conformément à l’art. 30, les entreprises pour les pertes qui subsistent après dissolution de la réserve spéciale visée à l’art. 36, al. 2. Les autres réserves des entreprises ne sont pas prises en considération. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^34]
+<sup>1bis</sup> …[^34]
 
 <sup>2</sup> Le trafic local et les lignes sans fonction de desserte sont exclus des prestations fédérales.
 
-<sup>2bis</sup> Pour les années 2020 et 2021, en dérogation à l’al. 2, la Confédération verse des indemnités au titre du trafic local à hauteur du tiers des pertes financières dues au COVID-19. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^35]
+<sup>2bis</sup> …[^35]
 
 <sup>3</sup> La Confédération prend intégralement en charge les coûts non couverts planifiés des prestations d’importance nationale qu’elle commande. Elle peut indemniser les coûts de prestations relatives à l’offre de transport lorsque celles-ci servent à toutes les entreprises ou sont à leur disposition.[^36]
 
@@ -451,18 +451,7 @@ Il incombe à l’expéditeur:
 
 <sup>5</sup> …[^37]
 
-###### Art. 28a[^38] Offres touristiques
-
-<sup>1</sup> Si un canton soutient des offres touristiques soumises à concession de transport de voyageurs ou à autorisation cantonale permettant d’exploiter des installations de transport à câbles, la Confédération peut participer au financement.
-
-<sup>2</sup>
-
-Les aides financières de la Confédération présupposent que:
-
-- a. les pertes financières dues au COVID-19 subies pendant la période du 1<sup>er</sup> mars 2020 au 31 décembre 2021 sont supérieures à un tiers des réserves constituées au cours des exercices 2017 à 2019;
-- b. l’entreprise ne verse pas de dividendes pour les exercices 2020, 2021 et 2022.
-
-<sup>3</sup> L’aide financière fédérale s’élève à 80 % du soutien cantonal.
+###### Art. 28a[^38]
 
 ###### Art. 28b[^39]
 
@@ -719,7 +708,7 @@ Après avoir consulté les cantons, l’OFT peut ordonner des mesures afin d’a
 
 <sup>2</sup> Lorsque les recettes et les prestations financières fournies par la Confédération et les cantons dépassent les dépenses globales d’un secteur de transport bénéficiant d’indemnités, l’entreprise affecte au moins deux tiers de cet excédent à une réserve spéciale destinée à couvrir les futurs déficits des secteurs indemnisés. Si cette réserve spéciale atteint 25 % du chiffre d’affaires annuel des secteurs bénéficiant d’indemnités ou si elle atteint 12 millions de francs, le bénéfice est à la libre disposition de l’entreprise.
 
-<sup>2bis</sup> En dérogation à l’al. 2, l’excédent est attribué dans sa totalité à la réserve spéciale en 2020 et en 2021. Les entreprises qui reçoivent une indemnité supplémentaire pour les années 2020 et 2021 au titre de l’art. 28, al. 1<sup>bis</sup> ou 2<sup>bis</sup>, ne peuvent pas distribuer de dividendes au titre des exercices 2020, 2021 et 2022.[^68]
+<sup>2bis</sup> …[^68]
 
 <sup>3</sup> Si l’entreprise cesse son activité dans les secteurs de transport bénéficiant d’indemnités, elle doit dissoudre la réserve spéciale.
 
