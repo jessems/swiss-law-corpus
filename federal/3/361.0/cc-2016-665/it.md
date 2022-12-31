@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20221122/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20221122-it-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema di ricerca informatizzato di polizia
 
 (Ordinanza RIPOL)
 
-del 26 ottobre 2016 (Stato 22 novembre 2022)
+del 26 ottobre 2016 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -88,15 +88,17 @@ Le autorità seguenti possono notificare a fedpol le segnalazioni in vista del l
 - k.[^11] il Servizio delle attività informative della Confederazione (SIC) per gli scopi di cui all’articolo 15 capoverso 1 lettera k LSIP;
 - l. l’organo federale incaricato dell’esecuzione del servizio civile[^12] per gli scopi di cui all’articolo 15 capoverso 1 lettera a LSIP;
 - m.[^13] ...
+- n.[^14] fedpol, in qualità di autorità penale amministrativa, per gli scopi di cui all’articolo 15 capoverso 1 lettere a e g LSIP.
 
 <sup>2</sup>
 
 Nell’ambito dei loro compiti legali, anche le seguenti autorità partecipanti al RIPOL possono inserire le segnalazioni direttamente nel RIPOL:
 
 - a. fedpol per la lotta contro la criminalità organizzata, per le misure di allontanamento nei confronti degli stranieri che mettono in pericolo la sicurezza interna o esterna della Svizzera nonché su richiesta di un’autorità estera o di un’autorità federale o cantonale per gli scopi di cui all’articolo 15 capoverso 1 LSIP;
+- a<sup>bis</sup>.[^15] fedpol, in qualità di autorità penale amministrativa, per gli scopi di cui all’articolo 15 capoverso 1 lettere a e g LSIP;
 - b. le autorità di polizia dei Cantoni in virtù dell’articolo 15 capoverso 1 LSIP;
 - c. gli uffici della circolazione stradale per le targhe di controllo;
-- d.[^14] ...
+- d.[^16] le autorità competenti per l’esecuzione dell’espulsione giudiziaria per gli scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
 
 ###### Art. 5 Obbligo d’informazione degli uffici dello stato civile
 
@@ -110,30 +112,34 @@ Gli uffici dello stato civile sono tenuti a fornire a fedpol e alle autorità pr
 
 Per svolgere i loro compiti legali, le autorità seguenti possono consultare direttamente i dati mediante procedura di richiamo:
 
-- a. fedpol, il Ministero pubblico della Confederazione, l’Ufficio federale della dogana e della sicurezza dei confini nonché le autorità di polizia dei Cantoni: in relazione a segnalazioni di persone e di reati non chiariti;
+- a.[^17] il Ministero pubblico della Confederazione, l’Ufficio federale della dogana e della sicurezza dei confini nonché le autorità di polizia dei Cantoni: in relazione a segnalazioni di persone e di reati non chiariti;
+- a<sup>bis</sup>.[^18]
+  fedpol:
+  - 1. in qualità di autorità penale amministrativa: in relazione a segnalazioni di persone e di reati non chiariti,
+  - 2. per trattare domande di autorizzazione di acquisto e di autorizzazione eccezionale concernenti i precursori di sostanze esplodenti, per verificare tali autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la legge federale del 25 settembre 2020[^19] sui precursori di sostanze esplodenti: in relazione a segnalazioni di persone e di documenti d’identità;
 - b. le rappresentanze svizzere all’estero che adempiono compiti consolari: in relazione a segnalazioni di persone e di documenti d’identità;
 - c. l’Ufficio federale di giustizia, il Servizio dei ricorsi del Dipartimento federale di giustizia e polizia (DFGP) e le autorità della giustizia militare: in relazione a segnalazioni di persone e di documenti d’identità;
 - d. la Segreteria di Stato della migrazione: in relazione a segnalazioni di persone e di documenti d’identità;
 - e. la Segreteria di Stato dell’economia (SECO), le autorità cantonali e comunali preposte al mercato del lavoro nonché le autorità cantonali e comunali che adempiono compiti in materia di diritto degli stranieri: in relazione a segnalazioni di documenti d’identità e di persone straniere;
-- f.[^15] gli uffici della circolazione stradale e della navigazione: in relazione a segnalazioni di veicoli, di oggetti e di documenti d’identità;
+- f.[^20] gli uffici della circolazione stradale e della navigazione: in relazione a segnalazioni di veicoli, di oggetti e di documenti d’identità;
 - g. il Segretariato generale Interpol e i servizi esteri Interpol: in relazione a segnalazioni di veicoli, di oggetti e di documenti d’identità, ad eccezione dei dati relativi alle persone;
-- h. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^16] sulle misure per la salvaguardia della sicurezza interna: in relazione a segnalazioni di persone e di documenti d’identità;
-- i. le autorità di rilascio secondo la legge del 22 giugno 2001[^17] sui documenti d’identità: in relazione a segnalazioni di persone e di documenti d’identità per verificare eventuali motivi di rifiuto;
-- j.[^18] il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la ricerca del luogo di dimora di persone e per la ricerca di veicoli nonché per procedere alla sorveglianza discreta, al controllo d’indagine o al controllo mirato di persone e veicoli al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 2015[^19] sulle attività informative;
+- h. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^21] sulle misure per la salvaguardia della sicurezza interna: in relazione a segnalazioni di persone e di documenti d’identità;
+- i. le autorità di rilascio secondo la legge del 22 giugno 2001[^22] sui documenti d’identità: in relazione a segnalazioni di persone e di documenti d’identità per verificare eventuali motivi di rifiuto;
+- j.[^23] il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la ricerca del luogo di dimora di persone e per la ricerca di veicoli nonché per procedere alla sorveglianza discreta, al controllo d’indagine o al controllo mirato di persone e veicoli al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 2015[^24] sulle attività informative;
 - k. le autorità preposte all’esecuzione delle pene e delle misure: in relazione a segnalazioni di persone e di reati non chiariti;
-- l. l’organo federale incaricato dell’esecuzione del servizio civile[^20]: in relazione a segnalazioni di persone;
+- l. l’organo federale incaricato dell’esecuzione del servizio civile[^25]: in relazione a segnalazioni di persone;
 - m. la Commissione federale delle case da gioco: in relazione a segnalazioni di persone e di reati non chiariti;
 - n. il Servizio centrale d’incasso dell’Amministrazione delle finanze: in relazione a segnalazioni di persone e di documenti d’identità per valutare l’impossibilità di recuperare crediti e attestati di carenza di beni;
 - o. la Sicurezza militare (Sic mil) durante l’adempimento di attività di polizia giudiziaria e di controlli della circolazione stradale: in relazione a segnalazioni di reati non chiariti;
 - p. la Direzione consolare: in relazione a segnalazioni di persone;
 - q. Swissmedic, Divisione Diritto penale: in relazione a segnalazioni di persone e di documenti d’identità;
-- r.[^21] le autorità competenti per l’esecuzione dell’espulsione secondo l’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale[^22] oppure 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^23]: in relazione a segnalazioni di persone;
-- s.[^24] il Protocollo DFAE: in relazione a segnalazioni di persone;
-- t.[^25] la Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e le altre organizzazioni internazionali a Ginevra: in relazione a segnalazioni di persone;
-- u.[^26] a polizia dei trasporti: in relazione a segnalazioni di persone e di reati non chiariti;
-- v.[^27] l’Ufficio federale dell’aviazione civile (UFAC): in relazione a segnalazioni di veicoli e di oggetti;
-- w.[^28] la SECO, l’Ufficio centrale Armi di fedpol e gli uffici cantonali delle armi: in relazione a segnalazioni di oggetti e di persone;
-- x.[^29] le autorità cantonali in materia di naturalizzazione e migrazione: in relazione a segnalazioni di persone.
+- r.[^26] le autorità competenti per l’esecuzione dell’espulsione secondo l’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale[^27] oppure 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^28]: in relazione a segnalazioni di persone;
+- s.[^29] il Protocollo DFAE: in relazione a segnalazioni di persone;
+- t.[^30] la Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e le altre organizzazioni internazionali a Ginevra: in relazione a segnalazioni di persone;
+- u.[^31] a polizia dei trasporti: in relazione a segnalazioni di persone e di reati non chiariti;
+- v.[^32] l’Ufficio federale dell’aviazione civile (UFAC): in relazione a segnalazioni di veicoli e di oggetti;
+- w.[^33] la SECO, l’Ufficio centrale Armi di fedpol e gli uffici cantonali delle armi: in relazione a segnalazioni di oggetti e di persone;
+- x.[^34] le autorità cantonali in materia di naturalizzazione e migrazione: in relazione a segnalazioni di persone.
 
 <sup>2</sup> In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la consultazione tutte le informazioni correlate alla persona o al reato non chiarito.
 
@@ -151,18 +157,18 @@ Per svolgere i loro compiti legali, le autorità seguenti possono consultare dir
 
 Gli allarmi seguenti sono applicabili a tutte le segnalazioni:
 
-- a.[^30] T per coinvolgimento in attività terroristiche;
+- a.[^35] T per coinvolgimento in attività terroristiche;
 - b. W per armato;
 - c. G per violento;
 - d. N per sostanza pericolosa;
 - e. B per trafficante di stupefacenti;
-- f.[^31] F per pericolo di fuga o fuga;
+- f.[^36] F per pericolo di fuga o fuga;
 - g. S per rischio di suicidio;
 - h. L per malattie mortali;
 - i. A per bisogno di medicamenti;
 - j. R per radiazioni ionizzanti (radioattività);
 - k. > per attenzione;
-- l.[^32] X per pericolo per la salute pubblica.
+- l.[^37] X per pericolo per la salute pubblica.
 
 <sup>2</sup>
 
@@ -175,7 +181,7 @@ Le indicazioni seguenti sono applicabili a tutte le segnalazioni:
 - e. X per decisione non notificata;
 - f. Y per arresto commutato o multa;
 - g. Q per delitto perseguibile su querela;
-- h.[^33] Z per persone scomparse, bisognose di protezione, malate, sotto curatela generale, tossicodipendenti, in stato di abbandono o ricercate per questioni di carattere civile;
+- h.[^38] Z per persone scomparse, bisognose di protezione, malate, sotto curatela generale, tossicodipendenti, in stato di abbandono o ricercate per questioni di carattere civile;
 - i. § per informazioni via telefono o fax;
 - j. D per telefonare immediatamente all’ufficio SIRENE.
 
@@ -197,9 +203,9 @@ Tali dati possono essere comunicati alle autorità seguenti per l’adempimento 
 
 <sup>3</sup> Fedpol, l’Ufficio federale della dogana e della sicurezza dei confini e le autorità di polizia dei Cantoni possono, in singoli casi, comunicare per iscritto o verbalmente dati del RIPOL alle autorità di cui all’articolo 6, nella misura in cui tali dati servano all’adempimento dei loro compiti legali.
 
-<sup>4</sup> Su richiesta, fedpol può comunicare per iscritto o verbalmente dati del RIPOL all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3 dell’accordo del 24 settembre 2004[^34] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>4</sup> Su richiesta, fedpol può comunicare per iscritto o verbalmente dati del RIPOL all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3 dell’accordo del 24 settembre 2004[^39] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>5</sup> La comunicazione dei dati deve essere corredata da un’indicazione dalla quale risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio 2007[^35] sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
+<sup>5</sup> La comunicazione dei dati deve essere corredata da un’indicazione dalla quale risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio 2007[^40] sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -214,8 +220,8 @@ Tali dati possono essere comunicati alle autorità seguenti per l’adempimento 
 Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguenti:
 
 - a. il sistema d’informazione centrale sulla migrazione (SIMIC);
-- b.[^36] il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione alla circolazione (SIAC Veicoli);
-- c.[^37] il sottosistema SIAC Persone del sistema d’informazione sull’ammissione alla circolazione (SIAC Persone);
+- b.[^41] il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione alla circolazione (SIAC Veicoli);
+- c.[^42] il sottosistema SIAC Persone del sistema d’informazione sull’ammissione alla circolazione (SIAC Persone);
 - d. la banca dati Automated Search Facility di Interpol (ASF);
 - e. la parte nazionale del Sistema d’informazione di Schengen (N-SIS);
 - f. il sistema d’informazione sui documenti d’identità (ISA);
@@ -228,8 +234,8 @@ Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguen
 Il RIPOL può inoltre scambiare elettronicamente dati con i sistemi d’informazione seguenti:
 
 - a. SIMIC;
-- b.[^38] SIAC Veicoli;
-- c.[^39] SIAC Persone;
+- b.[^43] SIAC Veicoli;
+- c.[^44] SIAC Persone;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -237,8 +243,8 @@ Il RIPOL può inoltre scambiare elettronicamente dati con i sistemi d’informaz
 - h. Infostar;
 - i. il sistema d’informazione eVERA del Dipartimento federale degli affari esteri;
 - j. i sistemi d’informazione cantonali di polizia nonché degli uffici della circolazione stradale e della navigazione;
-- k.[^40] il sistema d’informazione Ordipro del DFAE;
-- l.[^41] il sistema automatico d’identificazione delle impronte digitali (AFIS).
+- k.[^45] il sistema d’informazione Ordipro del DFAE;
+- l.[^46] il sistema automatico d’identificazione delle impronte digitali (AFIS).
 
 ###### Art. 12 Segnalazioni
 
@@ -248,7 +254,7 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 ###### Art. 13 Diritti degli interessati
 
-<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno 1992[^42] sulla protezione dei dati.
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno 1992[^47] sulla protezione dei dati.
 
 <sup>2</sup> La persona interessata che volesse far valere i propri diritti deve comprovare la sua identità e presentare una domanda scritta a fedpol o a un’autorità di polizia del Cantone. Se la domanda concerne anche informazioni su segnalazioni effettuate sulla base di una richiesta estera, essa deve contenere il consenso a consultare l’autorità estera.
 
@@ -262,8 +268,8 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 La sicurezza dei dati è disciplinata:
 
-- a. dall’ordinanza del 14 giugno 1993[^43] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^44] sui ciber-rischi.[^45]
+- a. dall’ordinanza del 14 giugno 1993[^48] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^49] sui ciber-rischi.[^50]
 
 <sup>3</sup> Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine organizzativo e tecnico in virtù delle disposizioni in materia di protezione dei dati.
 
@@ -287,7 +293,7 @@ Le disposizioni seguenti si applicano alle segnalazioni di persone:
 - b. i dati concernenti le misure di allontanamento e le misure coercitive nei confronti degli stranieri di cui all’articolo 15 capoverso 1 lettera d LSIP sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni;
 - c. i dati concernenti gli avvisi di scomparsa sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni;
 - d. i dati relativi a bambini che presentano un rischio elevato di essere rapiti o a possibili autori di un tale rapimento sono conservati al massimo per un anno dal loro inserimento;
-- e.[^46] i dati relativi ad adulti capaci di discernimento bisognosi di protezione sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni.
+- e.[^51] i dati relativi ad adulti capaci di discernimento bisognosi di protezione sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni.
 
 <sup>3</sup>
 
@@ -581,11 +587,11 @@ Allegato 2
 
 I
 
-L’ordinanza RIPOL del 15 ottobre 2008[^47] è abrogata.
+L’ordinanza RIPOL del 15 ottobre 2008[^52] è abrogata.
 
 II
 
-...[^48]
+...[^53]
 
 [^1]: RS 361
 [^2]: RS 235.11
@@ -600,38 +606,43 @@ II
 [^11]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
 [^12]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
 [^13]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Abrogata dal n. I dell’O del 19 ott. 2022, con effetto dal 22 nov. 2022 (RU 2022 649).
-[^14]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Abrogata dal n. I dell’O del 19 ott. 2022, con effetto dal 22 nov. 2022 (RU 2022 649).
-[^15]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^16]: RS 120
-[^17]: RS 143.1
-[^18]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^19]: RS 121
-[^20]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^21]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^22]: RS 311.0
-[^23]: RS 321.0
-[^24]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^25]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^26]: Introdotta dal n. I 10 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^27]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649, 675).
-[^28]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649, 675).
-[^29]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649, 675).
-[^30]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^31]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^32]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^33]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^34]: RS 0.362.2
-[^35]: RS 510.411
-[^36]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^37]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^38]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^39]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^40]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^41]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^42]: RS 235.1
-[^43]: RS 235.11
-[^44]: RS 120.73
-[^45]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^14]: Introdotta dall’all. 2 n. 6 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^15]: Introdotta dall’all. 2 n. 6 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^16]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^17]: Nuovo testo giusta l’all. 2 n. 6 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^18]: Introdotta dall’all. 2 n. 6 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^19]: RS 941.42
+[^20]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^21]: RS 120
+[^22]: RS 143.1
+[^23]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^24]: RS 121
+[^25]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^26]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^27]: RS 311.0
+[^28]: RS 321.0
+[^29]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^30]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^31]: Introdotta dal n. I 10 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^32]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649, 675).
+[^33]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649, 675).
+[^34]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649, 675).
+[^35]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^36]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^37]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^38]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^39]: RS 0.362.2
+[^40]: RS 510.411
+[^41]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^42]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^43]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^44]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^45]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
 [^46]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^47]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
-[^48]: La mod. può essere consultata alla RU 2016 3931.
+[^47]: RS 235.1
+[^48]: RS 235.11
+[^49]: RS 120.73
+[^50]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^51]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^52]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
+[^53]: La mod. può essere consultata alla RU 2016 3931.
