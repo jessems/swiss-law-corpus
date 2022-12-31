@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.28.56"
 title: "Verordnung über die Gebühren des Tiefbauamts"
 lang: "de"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.28.56/versions/5012/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.28.56/versions/7690/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4478"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren des Tiefbauamts
 
-vom 16.12.2003 (Fassung in Kraft getreten am 01.05.2016)
+vom 16.12.2003 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -30,7 +30,7 @@ beschliesst:
 <sup>1</sup> Diese Verordnung regelt die Gebühren des Tiefbauamts (TBA) für folgende Verrichtungen:
 
 - a) Baubewilligungsgesuch, Ortsplanung, Detailbebauungsplan, Güterumlegung, genereller Entwässerungsplan;
-- b) Strassenplan (Ausbau von Gemeindestrassen, Trottoirs usw.);
+- b) Mobilitätsinfrastrukturplan;
 - c) Strassensignalisation;
 - d) Strassenreklamen;
 - e) Nutzungsbewilligung für öffentliche Strassen oder deren Zubehör;
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>2</sup> Die Grundgebühr beträgt für (pro Fall):
 
-- a) Ortsplanungen, Detailbebauungspläne, Güterumlegungen, generelle Entwässerungspläne, Strassenplanungen (Ausbau von Gemeindestrassen, Trottoirs usw.): Fr. 300
+- a) Ortsplanung, Detailbebauungsplan, Güterumlegung, genereller Entwässerungsplan, Mobilitätsinfrastrukturplan: Fr. 300
 - b) Baubewilligungsgesuche für Dossiers, deren projektierte Arbeiten über 20'000 Franken liegen: Fr. 300
 - c) Baubewilligungsgesuche für Dossiers, deren projektierte Arbeiten unter 20'000 Franken liegen: Fr. 100
 - d) Strassensignalisationen: Fr. 100
@@ -109,6 +109,8 @@ beschliesst:
 | 16.12.2003 | Erlass | Grunderlass | 01.01.2004 | 2003_192 |
 | 12.09.2016 | Art. 1 | geändert | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 4 | geändert | 01.05.2016 | 2016_111 |
+| 20.12.2022 | Art. 1 Abs. 1, b) | geändert | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 4 Abs. 2, a) | geändert | 01.01.2023 | 2022_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -116,4 +118,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.12.2003 | 01.01.2004 | 2003_192 |
 | Art. 1 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 1 Abs. 1, b) | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 4 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 4 Abs. 2, a) | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
