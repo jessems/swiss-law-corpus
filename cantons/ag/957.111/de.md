@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "957.111"
 title: "Verordnung zur Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/193770/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1699"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zur Bundesgesetzgebung über das Messwesen
-Vom 30. Oktober 2013 (Stand 1. Januar 2014)
+Vom 30. Oktober 2013 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 16 Abs. 1 und 17 des Bundesgesetzes über das Messwesen
@@ -46,7 +46,6 @@ SR 941.206
 SAR 271.200
 
 * Änderungstabellen am Schluss des Erlasses
-2013/7-20
 
 1
 
@@ -59,7 +58,7 @@ Eichmeisters.
 2
 Aufsichtsbehörde ist das AVS.
 3
-Für die Kontrolle der Einhaltung der Mengenangabeverordnung ist das AVS zuständig.
+…*
 § 4
 Aufgaben der Eichmeisterinnen und Eichmeister
 1
@@ -72,8 +71,7 @@ Das gemäss Art. 4 Abs. 3 der ZMessV zu führende Verzeichnis wird dem AVS unent
 4
 Die Eichmeisterinnen und Eichmeister vertreten sich gegenseitig.
 5
-Sie haben dem AVS vor Aufnahme der Eichmeistertätigkeit den Nachweis über
-eine ausreichende Haftpflichtversicherung zu erbringen.
+Sie haben dem AVS vor Aufnahme der Eichmeistertätigkeit den Nachweis über eine ausreichende Haftpflichtversicherung zu erbringen.
 § 5
 Ausrüstung und Eichlokal
 1
@@ -86,16 +84,18 @@ Fachstelle.
 Gebühren und Auslagenersatz
 1
 Den Eichmeisterinnen und Eichmeistern steht der Ertrag der in der eidgenössischen
-Verordnung über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) vom 23. November 2005 1) festgelegten Gebühren und Auslagen zu.
+Verordnung über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) vom 23. November 2005 5) festgelegten Gebühren und Auslagen zu.
 2
-Die Auslagen richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 2).
+Die Auslagen richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 6).
+3
+Abweichend von Absatz 2 gelten die Ansätze gemäss Anhang 1. *
 § 7
 Entschädigungen durch den Kanton
 1
 Die vom AVS angeordneten Aus- und Weiterbildungen werden vom Kanton finanziert. Die zudem vom Kanton getragenen Auslagen für Aus- und Weiterbildungen
 richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen.
-1)
-2)
+5)
+6)
 
 2
 
@@ -107,24 +107,27 @@ SAR 165.171
 
 Für Prüfungen betreffend Nachschau und Marktüberwachung, für die keine Gebühren erhoben werden können, haben die Eichmeisterinnen und Eichmeister Anspruch
 auf eine jährliche pauschale Entschädigung des Kantons.
+2bis
+Für Prüfungen gemäss der Mengenangabeverordnung werden die Eichmeisterinnen und Eichmeister vom AVS nach Zeitaufwand entschädigt. Die Höhe der Entschädigung richtet sich nach den Vorgaben der EichGebV. *
 3
-Die Einzelheiten dieser Entschädigung werden in den zwischen dem AVS und den
-Eichmeisterinnen und Eichmeistern getroffenen Leistungsverträgen geregelt.
+Die Einzelheiten dieser Entschädigungen werden in den zwischen dem AVS und
+den Eichmeisterinnen und Eichmeistern getroffenen Leistungsverträgen geregelt. *
 § 8
 Strafverfahren
 1
 Eichmeisterinnen und Eichmeister melden Widerhandlungen gemäss den Artikeln
 20–23 MessG dem AVS, das über das weitere Vorgehen entscheidet und allenfalls
 die Einreichung einer entsprechenden Strafanzeige vornimmt. Vorbehalten bleiben
-das Anzeigerecht gemäss Art. 301 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie die Anzeigepflicht gemäss
+das Anzeigerecht gemäss Art. 301 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 7) sowie die Anzeigepflicht gemäss
 § 34 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO)
-vom 16. März 2010 2).
+vom 16. März 2010 8).
 § 9
 Rechtsschutz
 1
-Auf Antrag der Eichmeisterin oder des Eichmeisters erlässt das AVS eine Verfü gung. Gegen diese kann innert zehn Tagen Einsprache geführt werden.
+Auf Antrag der Eichmeisterin oder des Eichmeisters erlässt das AVS eine Verfügung. Gegen diese kann innert zehn Tagen Einsprache geführt werden.
 2
-Der Entscheid des AVS kann mit Beschwerde beim DGS angefochten werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
+Der Entscheid des AVS kann mit Beschwerde beim DGS angefochten werden.
+Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
 3
 Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege.
 § 10
@@ -140,10 +143,158 @@ HÜRZELER
 Staatsschreiber
 GRÜNENFELDER
 
-1)
-2)
+7)
+8)
 
 SR 312.0
 SAR 251.200
 
 3
+
+957.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.10.2013
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+
+4
+
+Inkrafttreten
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+Erlass
+§ 3 Abs. 3
+§ 6 Abs. 3
+§ 7 Abs. 2bis
+§ 7 Abs. 3
+Anhang 01
+
+Änderung
+Erstfassung
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+2013/7-20
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+
+957.111
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 3 Abs. 3
+§ 6 Abs. 3
+§ 7 Abs. 2bis
+§ 7 Abs. 3
+Anhang 01
+
+Beschluss
+30.10.2013
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+
+Inkrafttreten
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Änderung
+Erstfassung
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+2013/7-20
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+
+5
+
+957.111
+Anhang 1 1 (Stand 1. Januar 2023)
+
+Ansätze gemäss § 6 Abs. 2 und 3
+Die Verwenderin oder der Verwender des Messmittels entschädigt die Eichmeisterin
+oder den Eichmeister gemäss Art. 6 Abs. 2 EichGebV mit den folgenden Auslagen:
+Wiegegeräte mit einer maximalen Wiegefähigkeit von
+< 20 kg
+1 bis 5 Waagen
+6 bis 10 Waagen
+11 und mehr Waagen
+20-50 kg
+50-100 kg
+100-200 kg
+200-500 kg
+500-1'000 kg
+
+Fr. 22.–
+Fr. 44.–
+Fr. 66.–
+Fr. 37.–
+Fr. 51.–
+Fr. 78.–
+Fr. 90.–
+Fr. 116.–
+
+Abgasmessmittel
+Filtermessgerät
+Referenzgas
+Transport
+
+Fr. 44.–
+Fr. 55.–
+Fr. 56.–
+
+Messmittel für Tanksäulen
+1 bis 2 Zapfpistolen
+3 bis 6 Zapfpistolen
+7 und mehr Zapfpistolen
+
+Fr. 56.–
+Fr. 67.–
+Fr. 91.–
+
+Andere Messmittel und Eichung nach Absprache
+Reisekosten gemäss EichGebV
+Transport und Miete benötigter Mess- und Hilfsmittel
+
+1
+
+Fr. 110.70/Stunde
+nach Aufwand
+
+Anhang 1 zur Verordnung zur Bundesgesetzgebung über das Messwesen vom 30. Oktober
+2013 (SAR 957.111)
+
+1
