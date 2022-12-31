@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/219547/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 962.11
 
 Strafprozessverordnung
-vom 23. November 2010 (Stand 1. Oktober 2021)
+vom 23. November 2010 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -41,6 +41,10 @@ St.Gallen;
 c) das Untersuchungsamt Altstätten für die Gemeinden Rheineck,
 St.Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet, Rüthi, Sennwald, Gams, Grabs, Buchs,
 Sevelen und Wartau mit Amtssitz in Altstätten;
+d)* das Untersuchungsamt Uznach für die Gemeinden Sargans, Vilters-Wangs,
+Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten, Amden, Weesen, Schänis, Benken, Kaltbrunn, Gommiswald, Uznach, Schmerikon, Rapperswil-Jona,
+Eschenbach, Wildhaus-Alt St.Johann, Nesslau, Ebnat-Kappel, Wattwil und
+Lichtensteig mit Amtssitz in Uznach und einer Zweigstelle in Flums;
 2
 
 1
@@ -53,13 +57,9 @@ Vollzug ab 1. Januar 2011.
 nGS 46–46
 
 962.11
-d) das Untersuchungsamt Uznach für die Gemeinden Sargans, Vilters-Wangs,
-Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten, Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, Rapperswil-Jona, Eschenbach, Goldingen, St.Gallenkappel, Wildhaus-Alt
-St.Johann, Stein, Nesslau-Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig,
-Oberhelfenschwil, Hemberg und Krinau mit Amtssitz in Uznach und einer
-Zweigstelle in Flums;
-e) das Untersuchungsamt Gossau für die Gemeinden Bütschwil, Lütisburg, Mosnang, Kirchberg, Wil, Bronschhofen, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil, Neckertal, Ganterschwil, Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Gossau, Andwil, Waldkirch und Gaiserwald mit Amtssitz in
-Gossau.
+e)* das Untersuchungsamt Gossau für die Gemeinden Bütschwil-Ganterschwil,
+Lütisburg, Mosnang, Kirchberg, Wil, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil, Neckertal, Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim,
+Gossau, Andwil, Waldkirch und Gaiserwald mit Amtssitz in Gossau.
 Die Jugendanwaltschaft besteht aus den regionalen Ämtern in St.Gallen, Altstätten, Uznach und Wil. Die Zuständigkeit richtet sich nach Abs. 2 Bst. b bis e dieser
 Bestimmung.
 3
@@ -86,14 +86,26 @@ Stabsdienste
 Die Stabsdienste unterstehen der Ersten Staatsanwältin oder dem Ersten Staatsanwalt.
 1
 
-2
-
-962.11
 Sie betreiben die Koordinationsstelle für das automatisierte Strafregister nach
 Art. 367 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 19373
 sowie die kantonalen zentralen Stellen für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen 4 und von biometrischen erkennungsdienstlichen Daten, die im Rahmen eines Strafverfahrens erfasst
 wurden5.*
 2
+
+3
+4
+5
+
+2
+
+SR 311.0.
+Art. 12 Abs. 1 eidgV über die Verwendung von DNA-Profilen im Strafverfahren und zur
+Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) vom
+3. Dezember 2004, SR 363.1.
+Art. 22 Abs. 3 der eidgV über die Bearbeitung biometrischer erkennungsdienstlicher Daten
+vom 6. Dezember 2013, SR 361.3.
+
+962.11
 
 II. Opferhilfe
 Art. 4
@@ -138,27 +150,6 @@ Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung
 vom 3. August 2010.8
 3
 
-3
-4
-5
-6
-7
-8
-
-SR 311.0.
-Art. 12 Abs. 1 eidgV über die Verwendung von DNA-Profilen im Strafverfahren und zur
-Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) vom
-3. Dezember 2004, SR 363.1.
-Art. 22 Abs. 3 der eidgV über die Bearbeitung biometrischer erkennungsdienstlicher Daten
-vom 6. Dezember 2013, SR 361.3.
-BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
-BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
-sGS 962.1.
-
-3
-
-962.11
-
 III. Amtliche und notwendige Verteidigung
 Art. 7
 
@@ -171,6 +162,17 @@ Rechtsanwälte, die bereit sind, notwendige und amtliche Verteidigungen auch als
 Anwältinnen und Anwälte der ersten Stunde zu führen.
 1
 
+6
+7
+8
+
+BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
+BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
+sGS 962.1.
+
+3
+
+962.11
 Bestimmt die beschuldigte Person selber keine Verteidigung, überträgt die Verfahrensleitung die notwendige oder amtliche Verteidigung in der Regel der
 Rechtsanwältin oder dem Rechtsanwalt, die oder der Pikettdienst leistet.
 2
@@ -192,7 +194,7 @@ Reisenden;
 5. die Arbeit in Industrie, Gewerbe und Handel;
 6. die Arbeitsvermittlung und den Personalverleih;
 7. die Beschäftigung von ausländischen Arbeitnehmenden;
-8. die Meldepflichten von Arbeitgebern und selbständigen Dienstleistungserbringern;
+8.* die Meldepflichten von Arbeitgeberinnen und Arbeitgebern sowie selbständigen Dienstleistungserbringerinnen und Dienstleistungserbringern;
 9. die eidgenössische Entsendegesetzgebung;
 10.* den Wald;
 11.* die Geldspielgesetzgebung.
@@ -202,6 +204,13 @@ einer solchen tätig ist, angeschuldigt ist wegen eines strafbaren Verhaltens, d
 2.* bei Widerhandlungen gegen Bestimmungen über die Sozialversicherung;
 3.* bei Widerhandlungen gegen Bestimmungen über den Heimatschutz;
 4.* bei Widerhandlungen gegen Bestimmungen über das Kulturerbe.
+c) dem Bildungsdepartement und dem zuständigen Schulratspräsidium:
+1. wenn eine Lehrperson angeschuldigt ist wegen eines strafbaren Verhaltens, das ihre Lehrtätigkeit beeinträchtigen könnte;
+2. bei Widerhandlungen von Schülerinnen und Schülern, durch welche die
+physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt
+oder gefährdet wird;
+3. bei Widerhandlungen von Drittpersonen, durch welche ein geordneter
+Schulbetrieb erheblich beeinträchtigt oder gefährdet wird.
 1
 
 9
@@ -211,15 +220,6 @@ einer solchen tätig ist, angeschuldigt ist wegen eines strafbaren Verhaltens, d
 sGS 962.1.
 
 962.11
-c)
-
-dem Bildungsdepartement und dem zuständigen Schulratspräsidium:
-1. wenn eine Lehrperson angeschuldigt ist wegen eines strafbaren Verhaltens, das ihre Lehrtätigkeit beeinträchtigen könnte;
-2. bei Widerhandlungen von Schülerinnen und Schülern, durch welche die
-physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt
-oder gefährdet wird;
-3. bei Widerhandlungen von Drittpersonen, durch welche ein geordneter
-Schulbetrieb erheblich beeinträchtigt oder gefährdet wird.
 d) dem Finanzdepartement bei Widerhandlungen gegen Bestimmungen:
 1.* …
 2. des Steuerrechts.
@@ -249,20 +249,16 @@ der Hundepolizei, des Gastwirtschaftswesens, des Bau- und Strassenwesens
 und des Umwelt- und Gewässerschutzes;
 i) der zuständigen Kindes- und Erwachsenenschutzbehörde:
 1. wenn Kindes- und Erwachsenenschutzmassnahmen notwendig erscheinen;
-
-5
-
-962.11
-2.
-
-wenn eine Person, die als Beiständin oder Beistand ernannt wurde, angeschuldigt ist wegen eines strafbaren Verhaltens, das die verbeiständete
+2. wenn eine Person, die als Beiständin oder Beistand ernannt wurde, angeschuldigt ist wegen eines strafbaren Verhaltens, das die verbeiständete
 Person beeinträchtigen könnte.
-
 Wird eine solche Widerhandlung durch Bussenerhebung auf der Stelle geahndet
 und erscheinen nichtstrafrechtliche Massnahmen als notwendig, macht die Polizei
 dem zuständigen Departement, Gemeinde- oder Schulratspräsidium Mitteilung.
 2
 
+5
+
+962.11
 Mitteilungen an eine unzuständige Stelle werden von dieser unverzüglich an die
 zuständige Stelle übermittelt. Sind mehrere Stellen beteiligt, orientieren sie sich gegenseitig, soweit sie die Mitteilung für die Erfüllung ihrer gesetzlichen Aufgaben
 benötigen.
@@ -297,6 +293,8 @@ a)* nach den eidgenössischen Vorschriften über die Ordnungsbussen bei Übertre
 b)* nach den eidgenössischen Vorschriften über die Ordnungsbussen bei Übertretungen übriger Erlasse14 und nach dem Anhang zu diesem Erlass die Organe des Staates sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs.
 1
 
+Art. 11*
+
 10
 11
 12
@@ -305,6 +303,8 @@ b)* nach den eidgenössischen Vorschriften über die Ordnungsbussen bei Übertre
 
 6
 
+…
+
 Eidg Ordnungsbussengesetz vom 18. März 2016, SR 314.1.
 sGS 962.1.
 Eidg Ordnungsbussengesetz vom 18. März 2016, SR 314.1.
@@ -312,9 +312,6 @@ Eidg Ordnungsbussenverordnung vom 16. Januar 2019, SR 314.11 (Bussenliste 1).
 Eidg Ordnungsbussenverordnung vom 16. Januar 2019, SR 314.11 (Bussenliste 2).
 
 962.11
-Art. 11*
-
-…
 
 VI. Vollzug
 
@@ -363,6 +360,14 @@ meldet sie nach Eintritt der Rechtskraft umgehend dem Strassenverkehrs- und
 Schifffahrtsamt.16
 2
 
+Art. 15
+
+Meldung an andere Kantone
+
+Das Amt für Justizvollzug macht der für den Vollzug zuständigen ausserkantonalen Behörde Mitteilung, wenn eine durch die Strafbehörde des anderen Kantons
+ausgesprochene Strafe vollziehbar erklärt wird.
+1
+
 15
 16
 
@@ -374,14 +379,6 @@ SR 311.01.
 7
 
 962.11
-Art. 15
-
-Meldung an andere Kantone
-
-Das Amt für Justizvollzug macht der für den Vollzug zuständigen ausserkantonalen Behörde Mitteilung, wenn eine durch die Strafbehörde des anderen Kantons
-ausgesprochene Strafe vollziehbar erklärt wird.
-1
-
 Es tritt die Vollzugskompetenzen ab und stellt das Gesuch um rechtshilfeweisen
 Vollzug einer Strafe.17
 2
@@ -409,17 +406,6 @@ Straftaten als ausreichend erscheinen;
 b) in einer geschlossenen Vollzugseinrichtung oder -abteilung 18, solange Fluchtgefahr besteht oder die öffentliche Sicherheit gefährdet ist.
 3
 
-17
-18
-
-8
-
-Art. 13 ff. der eidgV zum Strafgesetzbuch und zum Militärstrafgesetz vom 19. September
-2006, SR 311.01.
-Vgl. Art. 76 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937,
-SR 311.0; als geschlossen gelten Einrichtungen, die baulich und betrieblich darauf ausgerichtet sind, Fluchten und Gefahren für Dritte zu verhindern.
-
-962.11
 Art. 17
 
 Vollzugsbefehl
@@ -431,6 +417,20 @@ durch die Staatsanwaltschaft sowie der sofortige Vollzug der Sanktion bei Flucht
 Massnahmenzwecks anders nicht gewährleistet werden kann. 19
 1
 
+17
+18
+19
+
+8
+
+Art. 13 ff. der eidgV zum Strafgesetzbuch und zum Militärstrafgesetz vom 19. September
+2006, SR 311.01.
+Vgl. Art. 76 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937,
+SR 311.0; als geschlossen gelten Einrichtungen, die baulich und betrieblich darauf ausgerichtet sind, Fluchten und Gefahren für Dritte zu verhindern.
+Art. 439 Abs. 3 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+
+962.11
 Leistet die verurteilte Person der Aufforderung keine Folge, beauftragt es die Polizei mit der Festnahme und Zuführung. Die Polizei darf Häuser, Wohnungen und
 nicht allgemein zugängliche Räume durchsuchen, wenn zu vermuten ist, dass die
 gesuchte Person in diesen Räumen anwesend ist.20
@@ -466,25 +466,15 @@ Richtlinien der Ostschweizerischen Strafvollzugskommission.*
 
 3. Besondere Vollzugsformen*
 Art. 20*
-19
-20
-
-(6.3.)
 
 …
 
-Art. 439 Abs. 3 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Vgl. Art. 244 Abs. 2 Bst. a der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
-(SR 312.0; abgekürzt StPO).
-
-9
-
-962.11
 Art. 21
 
 Voraussetzungen
 a) Halbgefangenschaft*
+
+(6.3.)
 
 Freiheitsstrafen von nicht mehr als zwölf Monaten und nach Anrechnung der
 Untersuchungshaft verbleibende Reststrafen von nicht mehr als sechs Monaten
@@ -492,6 +482,16 @@ werden auf Gesuch der verurteilten Person in Form der Halbgefangenschaft vollzog
 a) keine Fluchtgefahr besteht;
 b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
 Straftaten begeht;
+1
+
+20
+
+Vgl. Art. 244 Abs. 2 Bst. a der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
+(SR 312.0; abgekürzt StPO).
+
+9
+
+962.11
 c)* die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
 Landesverweisung gegen sie angeordnet wurde; 21
 d)* die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
@@ -500,10 +500,8 @@ wenigstens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit sowie 
 e)* die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen dieser
 Vollzugsform und die Hausordnung der Vollzugseinrichtung einhält;
 f) dem Vollzug in dieser Form keine betrieblichen Gründe entgegenstehen.
-1
-
-Für die Zulassung ist die Dauer der vom Richter ausgesprochenen Gesamtstrafe,
-bei teilbedingten Strafen der unbedingte Teil massgebend. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.*
+Für die Zulassung ist die Dauer der von der Richterin oder dem Richter ausgesprochenen Gesamtstrafe, bei teilbedingten Strafen der unbedingte Teil massgebend. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren
+Dauer zusammengerechnet.*
 2
 
 3
@@ -523,6 +521,15 @@ Landesverweisung gegen sie angeordnet wurde; 22
 d) die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
 oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von
 mindestens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
+e) die verurteilte Person eine geeignete, dauerhafte Unterkunft nachweisen kann,
+welche die elektronische Datenübertragung des Überwachungsgeräts mittels
+Festnetzanschluss oder Mobilfunkempfang zulässt;
+f) die in derselben Unterkunft lebenden erwachsenen Personen dem Vollzug in
+dieser Form zustimmen;
+g) die verurteilte Person dem Vollzugs- und Wochenplan zustimmt;
+h) die verurteilte Person eine Privathaftpflichtversicherung nachweisen kann;
+i) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen dieser
+Vollzugsform einhält, und dem Vollzug in dieser Form keine beruflichen, familiären oder anderen wichtigen Gründe entgegenstehen.
 1
 
 21
@@ -534,19 +541,8 @@ Art. 66a und Art. 66abis des Schweizerischen Strafgesetzbuches, SR 311.0.
 Art. 66a und Art. 66abis des Schweizerischen Strafgesetzbuches, SR 311.0.
 
 962.11
-e)
-
-die verurteilte Person eine geeignete, dauerhafte Unterkunft nachweisen kann,
-welche die elektronische Datenübertragung des Überwachungsgeräts mittels
-Festnetzanschluss oder Mobilfunkempfang zulässt;
-f) die in derselben Unterkunft lebenden erwachsenen Personen dem Vollzug in
-dieser Form zustimmen;
-g) die verurteilte Person dem Vollzugs- und Wochenplan zustimmt;
-h) die verurteilte Person eine Privathaftpflichtversicherung nachweisen kann;
-i) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen dieser
-Vollzugsform einhält, und dem Vollzug in dieser Form keine beruflichen, familiären oder anderen wichtigen Gründe entgegenstehen.
-Für die Zulassung ist die Dauer der vom Richter ausgesprochenen Gesamtstrafe
-massgebend. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
+Für die Zulassung ist die Dauer der von der Richterin oder dem Richter ausgesprochenen Gesamtstrafe massgebend. Verschiedene Freiheitsstrafen werden
+gemeinsam vollzogen und deren Dauer zusammengerechnet.*
 2
 
 Die Zustimmung nach Abs. 1 Bst. f und g dieser Bestimmung beinhaltet das Einverständnis, dass der Vollzugsbehörde oder der von ihr beauftragten Stelle während der elektronischen Überwachung jederzeit auch ohne Voranmeldung Zutritt
@@ -570,17 +566,10 @@ e) die verurteilte Person zustimmt, dass dem Einsatzbetrieb die Straftatbeständ
 die zur Verurteilung führten, bekanntgegeben werden können.
 1
 
-Für die Zulassung ist die Dauer der vom Richter ausgesprochenen Gesamtstrafe
-massgebend. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
+Für die Zulassung ist die Dauer der von der Richterin oder dem Richter ausgesprochenen Gesamtstrafe massgebend. Verschiedene Freiheitsstrafen werden
+gemeinsam vollzogen und deren Dauer zusammengerechnet.*
 2
 
-23
-
-Art. 66a und Art. 66abis des Schweizerischen Strafgesetzbuches, SR 311.0.
-
-11
-
-962.11
 Bei Geldstrafen und Bussen ergibt sich die Dauer der gemeinnützigen Arbeit aufgrund der Ersatzfreiheitsstrafe, die an die Stelle der Geldstrafe oder Busse tritt,
 wenn diese nicht bezahlt wird. Für den Vollzug einer Ersatzfreiheitsstrafe ist die
 gemeinnützige Arbeit ausgeschlossen.
@@ -595,6 +584,13 @@ Das Sicherheits- und Justizdepartement entscheidet über die Bewilligung einer
 besonderen Vollzugsform. Es legt den Vollzugsbeginn und die Rahmenbedingungen des Vollzugs fest. Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden.*
 1
 
+23
+
+Art. 66a und Art. 66abis des Schweizerischen Strafgesetzbuches, SR 311.0.
+
+11
+
+962.11
 Das Amt für Justizvollzug stellt die Information der verurteilten Person über die
 verschiedenen Vollzugsformen sicher. Es setzt dieser eine Frist zur Einreichung eines begründeten Gesuchs und der nötigen Unterlagen an und weist auf die
 Rechtsfolgen hin, wenn die Frist nicht eingehalten wird.*
@@ -632,9 +628,6 @@ Das Amt für Justizvollzug kann weitere Unterlagen einfordern.
 Bei der Bestimmung des Vollzugsorts berücksichtigt das Sicherheits- und Justizdepartement den Wohn- und Arbeitsort der verurteilten Person.
 4
 
-12
-
-962.11
 Art. 22b*
 
 c) elektronische Überwachung
@@ -648,14 +641,19 @@ Arbeitsort und Arbeitszeiten sowie eine aktuelle Lohnabrechnung;
 Erwerbstätigkeit sowie Angaben über Arbeitsort und Arbeitszeiten;
 3. wenn sie sich in Ausbildung befindet: eine Ausbildungsbescheinigung mit
 Angaben zur Ausbildungsstätte und zu den Unterrichtszeiten;
-4. wenn sie sich in einem Arbeitsloseneinsatzprogramm befindet: eine Bescheinigung der durchführenden Stelle mit den Einsatzzeiten;
+1
+
+12
+
+962.11
+4.
+
+wenn sie sich in einem Arbeitsloseneinsatzprogramm befindet: eine Bescheinigung der durchführenden Stelle mit den Einsatzzeiten;
 5. bei Haus- und Erziehungsarbeit: ein Wochenprogramm;
 b) den Nachweis über eine dauerhafte Unterkunft;
 c) den Nachweis über einen Festnetzanschluss oder Mobilfunkempfang;
 d) die Zustimmung aller erwachsenen Personen im gleichen Haushalt;
 e) den Nachweis einer Privathaftpflichtversicherung.
-1
-
 Personen mit ausländischer Staatsangehörigkeit reichen zusätzlich einen Nachweis für ihr Aufenthaltsrecht in der Schweiz und die Berechtigung für eine Erwerbstätigkeit oder Ausbildung ein.
 2
 
@@ -682,9 +680,6 @@ e) die Erklärung der verantwortlichen Leitung der Institution, die gemeinnützi
 Arbeit zu überwachen sowie die Verletzung der Arbeitspflicht und den Abschluss des Arbeitseinsatzes der Vollzugsbehörde zu melden.
 1
 
-13
-
-962.11
 Ersucht die verurteilte Person bei der Staatsanwaltschaft um Verbüssung einer
 Geldstrafe oder Busse in Form der gemeinnützigen Arbeit, leitet diese die Unterlagen an das Amt für Justizvollzug weiter. Gleichzeitig gibt sie den offenen Geldstrafen- oder Bussenbetrag an.
 2
@@ -698,6 +693,9 @@ a) Halbgefangenschaft
 Die Halbgefangenschaft wird in einem Gefängnis oder einer anerkannten öffentlich oder privat geführten Einrichtung vollzogen, welche die notwendige Betreuung und Überwachung der verurteilten Person gewährleistet.
 1
 
+13
+
+962.11
 Die Vollzugseinrichtung erstellt mit der verurteilten Person einen Vollzugsplan.
 Dieser enthält insbesondere die auf die Arbeitszeit abgestimmte Aus- und Einrückungszeit.
 2
@@ -729,23 +727,26 @@ Art. 24
 
 Das Sicherheits- und Justizdepartement widerruft die Bewilligung der Halbgefangenschaft, wenn:*
 a) die Bewilligungsvoraussetzungen bei Strafantritt oder während des Strafvollzugs nicht mehr erfüllt sind;
-1
-
-14
-
-962.11
 b)* die verurteilte Person die besondere Vollzugsform missbraucht, insbesondere
 die Zeit ausserhalb der Vollzugseinrichtung zu unerlaubten Zwecken verwendet, nicht oder trotz Ermahnung verspätet einrückt, gegen allfällige Auflagen,
 namentlich zur Absolvierung einer Therapie oder zur Alkoholabstinenz, verstösst, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in
 der Vollzugseinrichtung Alkohol oder Drogen besitzt, konsumiert oder weitergibt;
 c) die verurteilte Person die Leistung des Barvorschusses oder die Zahlung des
 Kostenbeitrags verweigert.
+1
+
 Von einem Widerruf der Bewilligung kann Umgang genommen werden:
 1.* bei leichtem Verschulden. Stattdessen kann die Vollzugseinrichtung mit der
 disziplinarischen Ahndung des Missbrauchs beauftragt werden;
-2. wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung
-während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Arbeit findet und die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
 2
+
+14
+
+962.11
+2.
+
+wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung
+während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Arbeit findet und die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
 
 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der
 Vollzug der Halbgefangenschaft unterbrochen und bei einer Verurteilung abgebrochen werden.
@@ -775,15 +776,6 @@ für Arbeit oder Ausbildung, Freizeit, Einkäufe, Arztbesuche und Behördengäng
 Das Feldgerät wird in der Unterkunft der verurteilten Person installiert. Die zuständige Stelle25 kontrolliert die Einhaltung des Wochenprogramms.
 2
 
-24
-25
-
-Art. 4 Abs. 1 Bst. abis der Verordnung über die Bewährungshilfe, sGS 962.17.
-Art. 4 Abs. 1 Bst. abis der Verordnung über die Bewährungshilfe, sGS 962.17.
-
-15
-
-962.11
 Art. 24b*
 
 2. Vollzugskosten
@@ -797,6 +789,15 @@ Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtig
 würde.
 2
 
+24
+25
+
+Art. 4 Abs. 1 Bst. abis der Verordnung über die Bewährungshilfe, sGS 962.17.
+Art. 4 Abs. 1 Bst. abis der Verordnung über die Bewährungshilfe, sGS 962.17.
+
+15
+
+962.11
 Art. 24c*
 
 3. Widerruf
@@ -828,9 +829,6 @@ Halbgefangenschaft vollzogen. Bei freiwilligem Verzicht auf die elektronische
 Überwachung ist Halbgefangenschaft ausgeschlossen.
 4
 
-16
-
-962.11
 …*
 
 (6.4.)
@@ -852,6 +850,9 @@ Die verurteilte Person leistet je Woche in der Regel wenigstens acht Stunden
 gemeinnützige Arbeit.*
 1
 
+16
+
+962.11
 Sie trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen
 Arbeit selber, namentlich die Auslagen für Arbeitsweg und Verpflegung.
 2
@@ -881,20 +882,13 @@ abis)* die Bewilligungsvoraussetzungen bei Vollzugsbeginn oder während der
 Arbeitsleistung nicht mehr erfüllt sind;
 b)* die verurteilte Person den Einsatzplan mit der Institution trotz Mahnung
 nicht einhält;
-1
-
-26
-
-Art. 62 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung, sGS 962.1.
-
-17
-
-962.11
 c)* die verurteilte Person die festgelegten Bedingungen und Auflagen trotz Mahnung nicht einhält, namentlich wenn sie zu Einsätzen unter Alkohol- oder
 Drogeneinfluss erscheint, anvertraute Gegenstände nicht sorgfältig behandelt,
 Sachen mutwillig beschädigt, Anordnungen missachtet oder sich gegenüber
 Personal des Einsatzbetriebs oder Drittpersonen ungebührlich verhält, sodass
 eine weitere Zusammenarbeit nicht mehr zumutbar ist.
+1
+
 2
 
 …*
@@ -905,6 +899,13 @@ Verhaltens der verurteilten Person ein ordentlicher Abschluss des Vollzugs der
 gemeinnützigen Arbeit nicht erwartet werden kann.*
 3
 
+26
+
+Art. 62 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung, sGS 962.1.
+
+17
+
+962.11
 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der
 Vollzug der gemeinnützigen Arbeit unterbrochen und bei einer Verurteilung abgebrochen werden.*
 4
@@ -930,19 +931,19 @@ Art. 30
 Mediation
 a) Grundsatz
 
-Die Jugendanwaltschaft holt das Einverständnis der Parteien und ihrer gesetzlichen Vertreter zur Einleitung des Mediationsverfahrens ein, wenn:
+Die Jugendanwaltschaft holt das Einverständnis der Parteien und ihrer gesetzlichen Vertretungen zur Einleitung des Mediationsverfahrens ein, wenn:*
 a) begründete Aussicht auf eine erfolgreiche Konfliktlösung besteht;
 b) der Stand der Untersuchung es erlaubt.
 1
 
-Liegt das Einverständnis der Parteien und ihrer gesetzlichen Vertreter vor, beauftragt die Jugendanwaltschaft eine geeignete Organisation oder Person mit der
-Durchführung des Mediationsverfahrens. Die Jugendanwaltschaft führt eine Liste
-mit Mediatorinnen und Mediatoren, die hinsichtlich Ausbildung, Rechtskenntnissen und Unparteilichkeit Gewähr für einen fairen Verfahrensablauf bieten.
+Liegt das Einverständnis der Parteien und ihrer gesetzlichen Vertretungen vor,
+beauftragt die Jugendanwaltschaft eine geeignete Organisation oder Person mit
+der Durchführung des Mediationsverfahrens. Die Jugendanwaltschaft führt eine
+Liste mit Mediatorinnen und Mediatoren, die hinsichtlich Ausbildung,
+Rechtskenntnissen und Unparteilichkeit Gewähr für einen fairen Verfahrensablauf
+bieten.*
 2
 
-18
-
-962.11
 Anstelle einer Mediation kann die Jugendanwaltschaft mit den Parteien eine Vermittlungsverhandlung durchführen, wenn eine Vereinbarung zwischen den Parteien voraussichtlich auch auf diesem Weg erreicht werden kann.
 3
 
@@ -957,6 +958,9 @@ b) bewahrt über Tatsachen, die sie oder er in dieser Funktion wahrgenommen
 hat, Stillschweigen und gibt ohne Zustimmung der Parteien keine Informationen oder Akten weiter.
 1
 
+18
+
+962.11
 Art. 32
 
 c) Verfahren
@@ -987,9 +991,6 @@ Abschluss des Verfahrens. Die Jugendanwaltschaft wird auf Anfrage jederzeit übe
 den Stand der Mediation orientiert. Die Jugendanwaltschaft behält die Verfahrensleitung auch während des Mediationsverfahrens. Sie sorgt für den Vollzug der Mediationsvereinbarung.
 2
 
-19
-
-962.11
 Art. 34
 
 Persönliche Leistung
@@ -1009,6 +1010,9 @@ Freiheitsentzug
 
 Der Freiheitsentzug wird in einer geeigneten Einrichtung vollzogen.
 
+19
+
+962.11
 Der Vollzug in einem st.gallischen Gefängnis ist bei Fluchtgefahr oder wenn die
 öffentliche Sicherheit gefährdet ist, ausnahmsweise zulässig, sofern die oder der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.
 2
@@ -1040,15 +1044,6 @@ Verkehr mit dem automatisierten Strafregister
 Die Koordinationsstelle trägt eintragungspflichtige Entscheide im automatisierten Strafregister ein. Sie kann andere Stellen zur direkten Eintragung ermächtigen.
 1
 
-27
-28
-
-20
-
-Siehe Art. 3 Abs. 2 dieses Erlasses.
-SR 331.
-
-962.11
 Zur Erfüllung ihrer gesetzlichen Aufgaben können Daten aus dem automatisierten Register direkt abfragen:
 a) die Koordinationsstelle;
 b) die Untersuchungsämter und die Jugendanwaltschaft;
@@ -1062,6 +1057,18 @@ Die Gerichte und die nach Art. 21 der eidgenössischen Verordnung über das
 Strafregister vom 29. September 200629 berechtigten Verwaltungsbehörden des
 Staates können über die Koordinationsstelle Auszüge aus dem Strafregister einholen.
 3
+
+27
+28
+29
+
+20
+
+Siehe Art. 3 Abs. 2 dieses Erlasses.
+SR 331.
+SR 331.
+
+962.11
 
 IX. DNA-Profil-Informationssystem
 Art. 38
@@ -1087,33 +1094,9 @@ für die Löschung massgeblichen Ereignisses. 33
 
 X. Schlussbestimmungen
 Art. 39
-29
-30
-31
-
-32
-33
-34
-
-(10.)
 
 34
 
-SR 331.
-Siehe Art. 3 Abs. 2 dieses Erlasses.
-Art. 16 bis 19 des BG über die Verwendung von DNA-Profilen im Strafverfahren und zur
-Identifizierung von unbekannten und vermissten Personen (DNA-Profil-Gesetz) vom
-20. Juni 2003, SR 363; Art. 12 Abs. 1 der eidgV über die Verwendung von DNA-Profilen im
-Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Verordnung) vom 3. Dezember 2004, SR 363.1.
-SR 363.
-Art. 12 Abs. 2 eidgV über die Verwendung von DNA-Profilen im Strafverfahren und zur
-Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) vom
-3. Dezember 2004, SR 363.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-21
-
-962.11
 Art. 40
 
 35
@@ -1130,10 +1113,38 @@ Art. 43
 
 38
 
+30
+31
+
+32
+33
+34
+35
+36
+37
+38
+
+(10.)
+
+Siehe Art. 3 Abs. 2 dieses Erlasses.
+Art. 16 bis 19 des BG über die Verwendung von DNA-Profilen im Strafverfahren und zur
+Identifizierung von unbekannten und vermissten Personen (DNA-Profil-Gesetz) vom
+20. Juni 2003, SR 363; Art. 12 Abs. 1 der eidgV über die Verwendung von DNA-Profilen im
+Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Verordnung) vom 3. Dezember 2004, SR 363.1.
+SR 363.
+Art. 12 Abs. 2 eidgV über die Verwendung von DNA-Profilen im Strafverfahren und zur
+Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) vom
+3. Dezember 2004, SR 363.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+21
+
+962.11
 Art. 44
-
-Aufhebung bisherigen Rechts
-
 1
 
 Die Strafprozessverordnung vom 13. Juni 200039 wird aufgehoben.
@@ -1141,22 +1152,16 @@ Die Strafprozessverordnung vom 13. Juni 200039 wird aufgehoben.
 Art. 45
 1
 
+Aufhebung bisherigen Rechts
+
 Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-35
-36
-37
-38
 39
 
 22
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 43–161 (nGS 962.11).
 
 962.11
@@ -1164,9 +1169,12 @@ nGS 43–161 (nGS 962.11).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 2, d)
+Art. 1, Abs. 2, e)
 Art. 3, Abs. 2
 Art. 8
 Art. 8, Abs. 1, a), 3.
+Art. 8, Abs. 1, a), 8.
 Art. 8, Abs. 1, a), 10.
 Art. 8, Abs. 1, a), 11.
 Art. 8, Abs. 1, a), 11.
@@ -1197,10 +1205,8 @@ Art. 21, Abs. 1, c)
 Art. 21, Abs. 1, d)
 Art. 21, Abs. 1, e)
 Art. 21, Abs. 2
+Art. 21, Abs. 2
 Art. 21, Abs. 3
-Art. 21a
-Art. 21b
-Art. 22
 
 Änderungstyp
 Grunderlass
@@ -1208,6 +1214,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1237,16 +1246,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
-eingefügt
-eingefügt
-Artikeltitel geändert
 
 nGS-Fundstelle
 46–46
+2022-061
+2022-061
 2018-029
 48–47
 2019-048
+2022-061
 2018-029
 2018-029
 2020-067
@@ -1275,9 +1285,12 @@ nGS-Fundstelle
 
 Erlassdatum
 23.11.2010
+06.12.2022
+06.12.2022
 06.02.2018
 11.12.2012
 18.06.2019
+06.12.2022
 06.02.2018
 06.02.2018
 25.08.2020
@@ -1306,9 +1319,12 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2011
+01.01.2023
+01.01.2023
 30.01.2018
 01.01.2013
 01.08.2019
+01.01.2023
 30.01.2018
 30.01.2018
 01.11.2020
@@ -1340,9 +1356,7 @@ Vollzugsbeginn
 2018-029
 2018-029
 2018-029
-2018-029
-2018-029
-2018-029
+2022-061
 2018-029
 
 06.02.2018
@@ -1350,9 +1364,7 @@ Vollzugsbeginn
 06.02.2018
 06.02.2018
 06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
+06.12.2022
 06.02.2018
 
 01.01.2018
@@ -1360,15 +1372,18 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
+01.01.2023
 01.01.2018
 
 23
 
 962.11
 Bestimmung
+Art. 21a
+Art. 21a, Abs. 2
+Art. 21b
+Art. 21b, Abs. 2
+Art. 22
 Art. 22, Abs. 1
 Art. 22, Abs. 2
 Art. 22, Abs. 3
@@ -1403,15 +1418,15 @@ Art. 29, Abs. 2
 Art. 29, Abs. 3
 Art. 29, Abs. 4
 Art. 29, Abs. 5
-Art. 29a
-Art. 37
-Art. 38, Abs. 1
-Anhang 1
-Anhang 1
 
 24
 
 Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
 geändert
 geändert
 aufgehoben
@@ -1446,36 +1461,49 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 2018-029
+2022-061
 2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
+2022-061
 2018-029
 
 Erlassdatum
 06.02.2018
+06.12.2022
 06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
+06.12.2022
 06.02.2018
 
 Vollzugsbeginn
 01.01.2018
+01.01.2023
+01.01.2018
+01.01.2023
+01.01.2018
+
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1554,55 +1582,126 @@ Vollzugsbeginn
 2018-029
 2018-029
 2018-029
+
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+962.11
+Bestimmung
+Art. 29a
+Art. 30, Abs. 1
+Art. 30, Abs. 2
+Art. 37
+Art. 38, Abs. 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+
+nGS-Fundstelle
 2018-029
+2022-061
+2022-061
 46–60
 2018-029
 2013-010
 2013-016
+2019-101
 
+Erlassdatum
 06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
+06.12.2022
+06.12.2022
 11.01.2011
 06.02.2018
 20.08.2013
 08.10.2013
+10.12.2019
 
+Vollzugsbeginn
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
+01.01.2023
+01.01.2023
 keine Angabe
 01.01.2018
 01.10.2013
 01.11.2013
-
-962.11
-Bestimmung
-Anhang 1
+01.01.2020
 
 Änderungstyp
-Name und Inhalt geändert
+Grunderlass
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
-2019-101
-
-Erlassdatum Vollzugsbeginn
-10.12.2019
-01.01.2020
+46–46
+46–60
+48–47
+2013-010
+2013-016
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1694,96 +1793,13 @@ Art. 22
 
 06.02.2018
 06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
-06.02.2018
 
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
 01.01.2018
 01.01.2018
 
 Art. 22, Abs. 1
 Art. 22, Abs. 2
-Art. 22, Abs. 3
-Art. 22, Abs. 4
-Art. 22a
-Art. 22b
-Art. 22c
-Art. 22d
-Art. 23
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-
-nGS-Fundstelle
-46–46
-46–60
-48–47
-2013-010
-2013-016
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
 2018-029
 2018-029
 2018-029
@@ -1799,10 +1815,39 @@ nGS-Fundstelle
 25
 
 962.11
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+06.02.2018
+
+Vollzugsbeginn
 01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Bestimmung
+Art. 22, Abs. 3
+Art. 22, Abs. 4
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 23
+
+06.02.2018
+
+01.01.2018
+
 Art. 24
+
 06.02.2018
 06.02.2018
 06.02.2018
@@ -1874,13 +1919,6 @@ Art. 29
 18.06.2019
 10.12.2019
 10.12.2019
-10.12.2019
-10.12.2019
-10.12.2019
-10.12.2019
-10.12.2019
-10.12.2019
-10.12.2019
 
 01.01.2018
 01.01.2018
@@ -1897,13 +1935,6 @@ Art. 29
 01.08.2019
 01.08.2019
 01.08.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 01.01.2020
 01.01.2020
 
@@ -1924,6 +1955,115 @@ Art. 8, Abs. 1, b), 3.
 Art. 8, Abs. 1, b), 4.
 Gliederungstitel 5.
 Art. 9, Abs. 1
+
+26
+
+Änderungstyp
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+nGS-Fundstelle
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2018-029
+2019-048
+2019-048
+2019-048
+2019-048
+2019-101
+2019-101
+
+962.11
+Erlassdatum
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+
+Vollzugsbeginn
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Bestimmung
 Art. 9, Abs. 2
 Art. 10, Abs. 1
 Art. 10, Abs. 1, a)
@@ -1931,116 +2071,80 @@ Art. 10, Abs. 1, a), 1.
 Art. 10, Abs. 1, a), 2.
 Art. 10, Abs. 1, b)
 Art. 11
-
-26
-
-Änderungstyp
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-nGS-Fundstelle
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2018-029
-2019-048
-2019-048
-2019-048
-2019-048
-2019-101
-2019-101
-2019-101
-2019-101
-2019-101
-2019-101
-2019-101
-2019-101
-2019-101
-
-962.11
-Erlassdatum Vollzugsbeginn Bestimmung
-10.12.2019
-01.01.2020
 Anhang 1
+
 25.08.2020
 29.06.2021
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 01.11.2020
 01.10.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Art. 8, Abs. 1, a), 11.
 Art. 8, Abs. 1, e)
+Art. 1, Abs. 2, d)
+Art. 1, Abs. 2, e)
+Art. 8, Abs. 1, a), 8.
+Art. 21, Abs. 2
+Art. 21a, Abs. 2
+Art. 21b, Abs. 2
+Art. 30, Abs. 1
+Art. 30, Abs. 2
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 Name und Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 nGS-Fundstelle
 2019-101
+2019-101
+2019-101
+2019-101
+2019-101
+2019-101
+2019-101
+2019-101
 2020-067
 2021-066
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
 
 27
 
