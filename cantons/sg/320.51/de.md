@@ -1,448 +1,210 @@
 ---
 jurisdiction: "SG"
 number: "320.51"
-title: "Taxordnung der Psychiatrieverbunde des Kantons St.Gallen"
+title: "Taxordnung des Psychiatrieverbundes"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/219559/de"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.51/versions/3489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17283"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 320.51
 
-Taxordnung
-der Psychiatrieverbunde des Kantons St.Gallen
-vom 20. Mai 2016 (Stand 1. Januar 2021)
+Taxordnung<br>des Psychiatrieverbundes
 
-Der Verwaltungsrat der Psychiatrieverbunde
+vom 14.02.2023 (Stand 01.01.2023)
+
+Der Verwaltungsrat des Psychiatrieverbundes
+
 erlässt
-in Ausführung von Art. 7 Bst. d des Gesetzes über die Psychiatrieverbunde vom
-25. Januar 20111
-als Taxordnung:2
 
-I. Allgemeine Bestimmungen
-Art. 1
-1
+in Anwendung von Art. 7 Abs. 1 Bst. d des Gesetzes über den Psychiatrieverbund vom 25. Januar 2011[^1]
 
-(1.)
+als Taxordnung:[^2]
 
-Geltungsbereich
+# (1.) I. Allgemeine Bestimmungen
 
-Dieser Erlass gilt für die Psychiatrieverbunde.
+###### Art. 1 Geltungsbereich
 
-Art. 2
+<sup>1</sup> Dieser Erlass gilt für den Psychiatrieverbund «Psychiatrie St.Gallen».
 
-Taxtarif
+###### Art. 2 Taxtarif
 
-Der Verwaltungsrat erlässt gestützt auf diesen Erlass Taxtarife für die
-Psychiatrieverbunde und die weiteren Leistungserbringer, der die jeweils gültigen
-betragsmässigen Preise und Abrechnungsregeln enthält.*
-1
+<sup>1</sup> Der Verwaltungsrat erlässt gestützt auf diesen Erlass Taxtarife für den Psychiatrieverbund und die weiteren Leistungserbringer, der die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthält.
 
-Art. 3
+###### Art. 3 Vereinbarungen
 
-Vereinbarungen
+<sup>1</sup> Die Taxen für stationäre Patientinnen und Patienten der Allgemeinen Abteilung, für tagesklinische und für ambulante Patientinnen und Patienten, die bei folgenden Versicherern versichert sind, werden durch Vereinbarung geregelt:
 
-Die Taxen für stationäre Patientinnen und Patienten der Allgemeinen Abteilung,
-für tagesklinische und für ambulante Patientinnen und Patienten, die bei folgenden Versicherern versichert sind, werden durch Vereinbarung geregelt:
-a) Krankenversicherer nach Art. 11 des Bundesgesetzes über die Krankenversicherung vom 18. März 19943;
-b) Unfallversicherer nach Art. 58 und 61 ff. des Bundesgesetzes über die Unfallversicherung vom 20. März 19814;
-1
+- a) Krankenversicherer nach Art. 11 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^3];
+- b) Unfallversicherer nach Art. 58 und Art. 61 ff. des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^4];
+- c) eidgenössische Militärversicherung nach dem Bundesgesetz über die Militärversicherung vom 19. Juni 1992[^5];
+- d) eidgenössische Invalidenversicherung nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^6].
 
-1
-2
-3
-4
+###### Art. 4 Behörden und private Fürsorgeeinrichtungen
 
-sGS 320.5.
-In Vollzug ab 1. Juni 2016.
-SR 832.10.
-SR 832.20.
+<sup>1</sup> Den Krankenversicherern nach Art. 3 Abs. 1 Bst. a dieses Erlasses sind Behörden und private Fürsorgeeinrichtungen gleichgestellt.
 
-nGS 2016-061
+###### Art. 5 Patientinnen und Patienten a) steuerlicher Wohnsitz[^7] 1. Grundsatz
 
-320.51
-c)
+<sup>1</sup> Für die Taxen werden unterschieden:
 
-eidgenössische Militärversicherung nach dem Bundesgesetz über die Militärversicherung vom 19. Juni 19925;
-d) eidgenössische Invalidenversicherung nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 19596.
-Art. 4
+- a) Personen mit steuerlichem Wohnsitz im Kanton St.Gallen;
+- b) Personen mit steuerlichem Wohnsitz in einem anderen Kanton;
+- c) Personen mit steuerlichem Wohnsitz im Fürstentum Liechtenstein[^8];
+- d) Personen mit steuerlichem Wohnsitz im weiteren Ausland.
 
-Behörden und private Fürsorgeeinrichtungen
+###### Art. 6 2. Ausnahmen
 
-Den Krankenversicherern nach Art. 3 Abs. 1 Bst. a dieses Erlasses sind Behörden
-und private Fürsorgeeinrichtungen gleichgestellt.
-1
+<sup>1</sup> Den Personen mit steuerlichem Wohnsitz im Kanton St.Gallen gleichgestellt sind Personen ohne steuerlichen Wohnsitz im Kanton St.Gallen, wenn diese einer unaufschiebbaren Behandlung bedürfen, für welche die Kosten von einer politischen Gemeinde des Kantons St.Gallen als Notfallgemeinde übernommen werden.
 
-Art. 5
+###### Art. 7 b) stationäre, tagesklinische und ambulante Patientinnen und Patienten
 
-Patientinnen und Patienten
-a) steuerlicher Wohnsitz7
-1. Grundsatz
+<sup>1</sup> Als stationäre Behandlung[^9] gelten Aufenthalte im Psychiatrieverbund zur Untersuchung, Behandlung und Pflege:
 
-Für die Taxen werden unterschieden:
-a) Personen mit steuerlichem Wohnsitz im Kanton St.Gallen;
-b) Personen mit steuerlichem Wohnsitz in einem anderen Kanton;
-c) Personen mit steuerlichem Wohnsitz im Fürstentum Liechtenstein 8;
-d) Personen mit steuerlichem Wohnsitz im weiteren Ausland.
-1
+- a) von mindestens 24 Stunden;
+- b) von weniger als 24 Stunden, bei denen während einer Nacht ein Bett belegt wird;
+- c) bei Überweisung in eine andere stationäre Einrichtung;
+- d) bei Todesfällen.
 
-Art. 6
+<sup>2</sup> Als tagesklinische Patientin oder tagesklinischer Patient gilt, wer in einer Tagesklinik behandelt wird.
 
-2. Ausnahmen
+<sup>3</sup> Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen und Patienten.
 
-Den Personen mit steuerlichem Wohnsitz im Kanton St.Gallen gleichgestellt sind
-Personen ohne steuerlichen Wohnsitz im Kanton St.Gallen, wenn diese einer unaufschiebbaren Behandlung bedürfen, für welche die Kosten von einer politischen
-Gemeinde des Kantons St.Gallen als Notfallgemeinde übernommen werden.
-1
+###### Art. 8 Selbstkosten
 
-Art. 7
+<sup>1</sup> Selbstkosten zuzüglich eines angemessenen Zuschlags von höchstens zehn Prozent werden für Leistungen erhoben, die weder in einem der genannten Tarifdokumente noch im Taxtarif aufgeführt sind.
 
-b) Stationäre, tagesklinische und ambulante Patientinnen
-und Patienten
+<sup>2</sup> Die Selbstkosten können nach pauschalen Ansätzen erhoben werden.
 
-Als stationäre Behandlung9 gelten Aufenthalte in einem Psychiatrieverbund zur
-Untersuchung, Behandlung und Pflege:
-a) von mindestens 24 Stunden;
-b) von weniger als 24 Stunden, bei denen während einer Nacht ein Bett belegt
-wird;
-c) bei Überweisung in eine andere stationäre Einrichtung;
-1
+###### Art. 9 Zahlungsfrist und Mahnwesen
 
-5
-6
-7
-8
-9
+<sup>1</sup> Die Rechnung wird innert 30 Tagen beglichen, sofern nicht eine andere Zahlungsfrist vereinbart wurde.
 
-2
+<sup>2</sup> Nach Ablauf dieser Frist werden ein Verzugszins von 5 Prozent und der Ersatz der Selbstkosten für die Zahlungsaufforderung verrechnet.
 
-SR 833.1.
-SR 831.20.
-Vgl. Art. 13 des Steuergesetzes, sGS 811.1.
-Vgl. Art. 2 Abs. 2 der Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum
-Liechtenstein in den st.gallischen Heil- und Pflegeanstalten St.Pirminsberg und Wil, sGS
-322.51.
-Vgl. Art. 3der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002, SR
-832.104.
+<sup>3</sup> Wird eine Rechnung trotz zweimaliger Aufforderung nicht bezahlt, wird ein Betreibungsverfahren nach dem Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 1889[^10] eingeleitet.
 
-320.51
-d) bei Todesfällen.
-Als tagesklinische Patientin oder tagesklinischer Patient gilt, wer in einer Tagesklinik behandelt wird.
-2
+<sup>4</sup> Bei unverschuldeten Zahlungsschwierigkeiten kann der Psychiatrieverbund Zahlungserleichterungen gewähren.
 
-Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen und
-Patienten.
-3
+# (2.) II. Kostengutsprache und Vorschuss
 
-Art. 8
+###### Art. 10 Stationäre und tagesklinische Patientinnen und Patienten a) Kostengutsprache
 
-Selbstkosten
+<sup>1</sup> Der Psychiatrieverbund meldet dem Krankenversicherer umgehend den Eintritt von stationären und tagesklinischen Patientinnen und Patienten auf der Allgemeinen Abteilung. Besteht aus Sicht des Krankenversicherers kein Leistungsanspruch, meldet er dies umgehend dem Psychiatrieverbund.
 
-Selbstkosten zuzüglich eines angemessenen Zuschlags von höchstens zehn Prozent werden für Leistungen erhoben, die weder in einem der genannten Tarifdokumente noch im Taxtarif aufgeführt sind.
-1
+<sup>2</sup> Stationäre und tagesklinische Patientinnen und Patienten, für deren Kosten ein anderer Garant aufkommt, bringen beim Eintritt, spätestens aber bis zum fünften Aufenthaltstag, eine Kostengutsprache bei.
 
-2
+<sup>3</sup> Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der Kostenträger nachträglich eine Übernahme der Kosten ab, wird die Patientin oder der Patient als Selbstzahler betrachtet.
 
-Die Selbstkosten können nach pauschalen Ansätzen erhoben werden.
+<sup>4</sup> Der Psychiatrieverbund teilt dem Krankenversicherer vor Ablauf von 40 Tagen Aufenthalt unaufgefordert und begründet mit, ob und wie lange die Spitalbedürftigkeit einer Patientin oder eines Patienten voraussichtlich andauern wird.
 
-Art. 9
+###### Art. 11 b) Vorschuss
 
-Zahlungsfrist und Mahnwesen
+<sup>1</sup> Selbstzahlerinnen und Selbstzahler leisten den vom Psychiatrieverbund festgesetzten Kostenvorschuss, der die voraussichtlichen Kosten deckt.
 
-Die Rechnung wird innert 30 Tagen beglichen, sofern nicht eine andere Zahlungsfrist vereinbart wurde.
-1
+<sup>2</sup> Bei Wahleintritt wird der Kostenvorschuss spätestens am Eintrittstag geleistet.
 
-Nach Ablauf dieser Frist werden ein Verzugszins von 5 Prozent und der Ersatz
-der Selbstkosten für die Zahlungsaufforderung verrechnet.
-2
+###### Art. 12 Ambulante Patientinnen und Patienten
 
-Wird eine Rechnung trotz zweimaliger Aufforderung nicht bezahlt, wird ein Betreibungsverfahren nach dem Bundesgesetz über Schuldbetreibung und Konkurs
-vom 11. April 188910 eingeleitet.
-3
+<sup>1</sup> Ambulante Patientinnen und Patienten bringen auf Verlangen des Psychiatrieverbundes eine Kostengutsprache bei.
 
-Bei unverschuldeten Zahlungsschwierigkeiten kann der Psychiatrieverbund Zahlungserleichterungen gewähren.
-4
+# (3.) III. Preise
 
-II. Kostengutsprache und Vorschuss
-Art. 10
+## (3.1.) 1. Stationäre Patientinnen und Patienten
 
-(2.)
+###### Art. 13 Grundsatz
 
-Stationäre und tagesklinische Patientinnen und Patienten
-a) Kostengutsprache
+<sup>1</sup> Für stationäre Patientinnen und Patienten erhebt der Psychiatrieverbund Tagestaxen und Taxen für besondere Leistungen.
 
-Die Psychiatrieverbunde melden dem Krankenversicherer umgehend den Eintritt
-von stationären und tagesklinischen Patientinnen und Patienten auf der Allgemeinen Abteilung. Besteht aus Sicht des Krankenversicherers kein Leistungsanspruch,
-meldet er dies umgehend dem Psychiatrieverbund.
-1
+<sup>2</sup> Die Taxen werden nach den in den entsprechenden Taxtarifen des Psychiatrieverbundes festgesetzten Ansätzen erhoben.
 
-Stationäre und tagesklinische Patientinnen und Patienten, für deren Kosten ein
-anderer Garant aufkommt, bringen beim Eintritt, spätestens aber bis zum fünften
-Aufenthaltstag, eine Kostengutsprache bei.
-2
+<sup>3</sup> Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton St.Gallen werden der einweisenden Behörde diejenigen Kosten in Rechnung gestellt, die nach Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^11] nicht von einem Versicherer übernommen werden.
 
-10
+###### Art. 14 Tagestaxen a) Ein- und Austritt sowie interne Verlegung
 
-SR 281.1.
+<sup>1</sup> Für den Ein- und den Austrittstag wird die volle Tagestaxe entrichtet.
 
-3
+<sup>2</sup> Bei interner Verlegung wird am Verlegungstag die Tagestaxe der aufnehmenden Abteilung entrichtet.
 
-320.51
-Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der Kostenträger nachträglich eine Übernahme der Kosten ab, wird die Patientin oder der Patient als Selbstzahler betrachtet.
-3
+###### Art. 15 b) Urlaub
 
-Die Psychiatrieverbunde teilen dem Krankenversicherer vor Ablauf von 40 Tagen
-Aufenthalt unaufgefordert und begründet mit, ob und wie lange die Spitalbedürftigkeit einer Patientin oder eines Patienten voraussichtlich andauern wird.
-4
+<sup>1</sup> Wird der Patientin oder dem Patienten von der Ärztin oder vom Arzt ein Urlaub bewilligt, wird für den Tag des Weggangs und für den Tag der Rückkehr die volle Tagestaxe erhoben.
 
-Art. 11
+###### Art. 16 Taxen für besondere Leistungen a) Vergütung durch Versicherer
 
-b) Vorschuss
+<sup>1</sup> Dem Versicherer werden in Rechnung gestellt:
 
-Selbstzahlerinnen und Selbstzahler leisten den von den Psychiatrieverbunden
-festgesetzten Kostenvorschuss, der die voraussichtlichen Kosten deckt.
-1
+- a) kassenpflichtige Leistungen, Medikamente und Hilfsmittel, die in keinem direkten Zusammenhang mit dem Aufenthalt und der psychiatrischen Behandlung stehen;
+- b) kassenpflichtige Medikamente und Materialien, die beim Austritt abgegeben werden;
+- c) vom Versicherer in Auftrag gegebene Zeugnisse, Berichte und Gutachten.
 
-2
+###### Art. 17 b) Vergütung durch Patientin oder Patient
 
-Bei Wahleintritt wird der Kostenvorschuss spätestens am Eintrittstag geleistet.
+<sup>1</sup> Der Patientin oder dem Patienten werden insbesondere in Rechnung gestellt:
 
-Art. 12
+- a) Leistungen, die nicht der Leistungspflicht nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^12] unterliegen;
+- b) Kosten für auf Wunsch der Patientin oder des Patienten bzw. von Angehörigen oder der gesetzlichen Vertretung zugezogene externe Ärztinnen oder Ärzte;
+- c) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche, Schuhen, Toilettengegenständen und dergleichen;
+- d) Aufwendungen des Psychiatrieverbundes bei Urlaub oder Flucht;
+- e) Kosten für Begleitungen;
+- f) Kosten für Coiffeur, Telefon und private Porti, Zulagen zur ordentlichen Verpflegung auf persönlichen Wunsch sowie weitere private Aufwendungen oder durch besondere Wünsche der Patientin oder des Patienten bedingte Mehrleistungen;
+- g) Kosten für Einweisungs- und Entlassungstransporte, vorbehältlich medizinisch notwendiger Verlegungstransporte in andere Spitäler und Kliniken;
+- h) Kosten für Transporte privater Natur und die Beförderung privater Begleitpersonen;
+- i) Sachbeschädigungen;
+- j) Mittel und Gegenstände der Mittel- und Gegenstände-Liste (MiGeL)[^13] sowie andere Utensilien, die beim Austritt abgegeben werden;
+- k) besondere Leistungen im Todesfall.
 
-Ambulante Patientinnen und Patienten
+## (3.2.) 2. Tagesklinische Patientinnen und Patienten
 
-Ambulante Patientinnen und Patienten bringen auf Verlangen der Psychiatrieverbunde eine Kostengutsprache bei.
-1
+###### Art. 18 Grundsatz
 
-III. Preise
+<sup>1</sup> Für tagesklinische Patientinnen und Patienten erhebt der Psychiatrieverbund Tagestaxen.
 
-(3.)
+<sup>2</sup> Die Taxen werden nach den in den entsprechenden Taxtarifen des Psychiatrieverbundes festgesetzten Ansätzen erhoben.
 
-1. Stationäre Patientinnen und Patienten
-Art. 13
+## (3.3.) 3. Ambulante Patientinnen und Patienten
 
-(3.1.)
+###### Art. 19 Grundsatz
 
-Grundsatz
+<sup>1</sup> Für ambulante Patientinnen und Patienten gilt die Einzelleistungsverrechnung.
 
-Für stationäre Patientinnen und Patienten erheben die Psychiatrieverbunde Tagestaxen und Taxen für besondere Leistungen.
-1
+# (4.) IV. Schlussbestimmungen
 
-Die Taxen werden nach den in den entsprechenden Taxtarifen der Psychiatrieverbunde festgesetzten Ansätzen erhoben.*
-2
+###### Art. 20 Publikation
 
-Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
-St.Gallen werden der einweisenden Behörde diejenigen Kosten in Rechnung gestellt, die nach Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung
-vom 18. März 199411 nicht von einem Versicherer übernommen werden.
-3
+<sup>1</sup> Dieser Erlass wird in der Gesetzessammlung des Kantons St.Gallen sowie auf der Internetseite des Psychiatrieverbundes[^14] publiziert.[^15]
 
-Art. 14
-1
+<sup>2</sup> Die Taxtarife des Psychiatrieverbundes werden auf den Internetseiten des Psychiatrieverbundes[^16] publiziert.
 
-Tagestaxen
-a) Ein- und Austritt sowie interne Verlegung
+nGS 2023-025
 
-Für den Ein- und den Austrittstag wird die volle Tagestaxe entrichtet.
+# \* Änderungstabelle - Nach Bestimmung
 
-Bei interner Verlegung wird am Verlegungstag die Tagestaxe der aufnehmenden
-Abteilung entrichtet.
-2
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2023-025 | 14.02.2023 | 01.01.2023 |
 
-11
+# \* Änderungstabelle - Nach Erlassdatum
 
-4
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 14.02.2023 | 01.01.2023 | Erlass | Grunderlass | 2023-025 |
 
-SR 832.10.
-
-320.51
-Art. 15
-
-b) Urlaub
-
-Wird der Patientin oder dem Patienten von der Ärztin oder vom Arzt ein Urlaub
-bewilligt, wird für den Tag des Weggangs und für den Tag der Rückkehr die volle
-Tagestaxe erhoben.
-1
-
-Art. 16
-
-Taxen für besondere Leistungen
-a) Vergütung durch Versicherer
-
-Dem Versicherer werden in Rechnung gestellt:
-a) kassenpflichtige Leistungen, Medikamente und Hilfsmittel, die in keinem direkten Zusammenhang mit dem Aufenthalt und der psychiatrischen Behandlung stehen;
-b) kassenpflichtige Medikamente und Materialien, die beim Austritt abgegeben
-werden;
-c) vom Versicherer in Auftrag gegebene Zeugnisse, Berichte und Gutachten.
-1
-
-Art. 17
-
-b) Vergütung durch Patientin oder Patient
-
-Der Patientin oder dem Patienten werden insbesondere in Rechnung gestellt:*
-a) Leistungen, die nicht der Leistungspflicht nach dem Bundesgesetz über die
-Krankenversicherung vom 18. März 199412 unterliegen;
-b)* Kosten für auf Wunsch der Patientin oder des Patienten bzw. von Angehörigen oder der gesetzlichen Vertretung zugezogenen externen Ärztinnen oder
-Ärzten;
-c) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche, Schuhen,
-Toilettengegenständen und dergleichen;
-d) Aufwendungen der Psychiatrieverbunde bei Urlaub oder Flucht;
-e) Kosten für Begleitungen;
-f) Kosten für Coiffeur, Telefon und private Porti, Zulagen zur ordentlichen Verpflegung auf persönlichen Wunsch sowie weitere private Aufwendungen oder
-durch besondere Wünsche der Patientin oder des Patienten bedingte Mehrleistungen;
-g) Kosten für Einweisungs- und Entlassungstransporte, vorbehältlich medizinisch notwendiger Verlegungstransporte in andere Spitäler und Kliniken;
-h) Kosten für Transporte privater Natur und die Beförderung privater Begleitpersonen;
-i) Sachbeschädigungen;
-j) Mittel und Gegenstände der Mittel- und Gegenstände-Liste (MiGeL) 13 sowie
-andere Utensilien, die beim Austritt abgegeben werden;
-k) besondere Leistungen im Todesfall.
-1
-
-12
-13
-
-SR 832.10.
-Art. 20a der Verordnung des EDI über Leistungen in der obligatorischen Krankenversicherung, SR 832.112.31.
-
-5
-
-320.51
-2. Tagesklinische Patientinnen und Patienten
-Art. 18
-
-(3.2.)
-
-Grundsatz
-
-Für tagesklinische Patientinnen und Patienten erheben die Psychiatrieverbunde
-Tagestaxen.
-1
-
-Die Taxen werden nach den in den entsprechenden Taxtarifen der Psychiatrieverbunde festgesetzten Ansätzen erhoben.*
-2
-
-3. Ambulante Patientinnen und Patienten
-Art. 19
-1
-
-(3.3.)
-
-Grundsatz
-
-Für ambulante Patientinnen und Patienten gilt die Einzelleistungsverrechnung.
-
-IV. Schlussbestimmungen
-Art. 20
-
-(4.)
-
-Publikation
-
-Dieser Erlass wird in der Gesetzessammlung des Kantons St.Gallen sowie auf den
-Internetseiten der beiden Psychiatrieverbunde 14 publiziert.15
-1
-
-Der Taxtarif der Psychiatrieverbunde wird auf den Internetseiten der beiden
-Psychiatrieverbunde publiziert.16
-2
-
-14
-15
-16
-
-6
-
-PV Nord: www.psychiatrie-nord.sg.ch; PV Süd: www.psych.ch.
-Art. 23 Bst. b des Statuts der Psychiatrieverbunde des Kantons St.Gallen, sGS 320.50.
-PV Nord: www.psychiatrie-nord.sg.ch; PV Süd: www.psych.ch.
-
-320.51
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 2, Abs. 1
-Art. 13, Abs. 2
-Art. 17, Abs. 1
-Art. 17, Abs. 1, b)
-Art. 18, Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2016-061
-2020-120
-2020-120
-2020-120
-2020-120
-2020-120
-
-Erlassdatum
-20.05.2016
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-
-Vollzugsbeginn
-01.06.2016
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2016-061
-2020-120
-2020-120
-2020-120
-2020-120
-2020-120
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-20.05.2016
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-
-Vollzugsbeginn
-01.06.2016
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Bestimmung
-Erlass
-Art. 2, Abs. 1
-Art. 13, Abs. 2
-Art. 17, Abs. 1
-Art. 17, Abs. 1, b)
-Art. 18, Abs. 2
-
-7
+[^1]: sGS 320.5.
+[^2]: Rückwirkend in Vollzug ab 1. Januar 2023.
+[^3]: SR 832.10.
+[^4]: SR 832.20.
+[^5]: SR 833.1.
+[^6]: SR 831.20.
+[^7]: Vgl. Art. 13 des Steuergesetzes, sGS 811.1.
+[^8]: Vgl. Art. 2 Abs. 2 der Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum Liechtenstein in den st.gallischen Heil- und Pflegeanstalten St.Pirminsberg und Wil, sGS 322.51.
+[^9]: Vgl. Art. 3 der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002, SR 832.104.
+[^10]: SR 281.1.
+[^11]: SR 832.10.
+[^12]: SR 832.10.
+[^13]: Art. 20a der Verordnung des EDI über Leistungen in der obligatorischen Krankenversicherung, SR 832.112.31.
+[^14]: www.psychiatrie-sg.ch.
+[^15]: Art. 18 Bst. b des Statuts des Psychiatrieverbundes, sGS 320.50.
+[^16]: www.psychiatrie-sg.ch.
