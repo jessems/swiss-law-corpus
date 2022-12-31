@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Loi fédérale du 25 septembre 2015 sur le transport de marchandises par des entreprises de chemin de fer ou de navigation (Loi sur le transport de marchandises, LTM)"
 short: "LTM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-328-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-328-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le transport de marchandises par des entreprises<br>de che
 
 (Loi sur le transport de marchandises, LTM)
 
-du 25 septembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 septembre 2015 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -131,16 +131,7 @@ La responsabilité extracontractuelle des entreprises est régie par les art. 40
 
 <sup>2</sup> La Confédération peut encourager de nouvelles offres de transport ferroviaire de marchandises jusqu’à ce qu’elles puissent être autofinancées, mais pour une durée maximale de trois ans.
 
-###### Art. 9a[^10] Contributions destinées à atténuer les effets de la crise du COVID-19
-
-<sup>1</sup> ...[^11]
-
-<sup>2</sup>
-
-Les aides financières de la Confédération présupposent que:
-
-- a.[^12] ...
-- b.[^13] l’entreprise ne verse pas de dividendes pour les exercices 2020, 2021 et 2022.
+###### Art. 9a[^10]
 
 ###### Art. 10 Innovations techniques
 
@@ -150,7 +141,7 @@ La Confédération peut encourager l’investissement dans des innovations techn
 
 ###### Art. 11
 
-<sup>1</sup> La construction et la modification d’ITTC qui revêtent une importance nationale sur le plan de la politique des transports sont régies par la LCdF[^14].
+<sup>1</sup> La construction et la modification d’ITTC qui revêtent une importance nationale sur le plan de la politique des transports sont régies par la LCdF[^11].
 
 <sup>2</sup> La Confédération définit, dans la conception visée à l’art. 3, les ITTC qui revêtent une importance nationale sur le plan de la politique des transports.
 
@@ -166,7 +157,7 @@ Les cantons et les communes prennent les mesures d’aménagement du territoire 
 
 <sup>2</sup> Avant de statuer, l’autorité compétente pour délivrer l’autorisation de construire (autorité dirigeante) soumet la demande à l’Office fédéral des transports (OFT) pour vérification du respect des dispositions relevant du droit ferroviaire.
 
-<sup>3</sup> L’OFT demande au gestionnaire d’infrastructure une prise de position sous l’angle du droit ferroviaire. Il rend son avis en se fondant sur cette prise de position et y précise notamment si une autorisation d’exploiter au sens de l’art. 18*w* LCdF[^15] est requise ou non.
+<sup>3</sup> L’OFT demande au gestionnaire d’infrastructure une prise de position sous l’angle du droit ferroviaire. Il rend son avis en se fondant sur cette prise de position et y précise notamment si une autorisation d’exploiter au sens de l’art. 18*w* LCdF[^12] est requise ou non.
 
 <sup>4</sup> L’avis de l’OFT revêt un caractère contraignant pour l’autorité dirigeante.
 
@@ -240,7 +231,7 @@ Il peut faire adapter ou enlever des dispositifs de raccordement:
 
 <sup>1</sup> Le contrat d’utilisation de wagons règle l’utilisation de wagons de chemin de fer pour le transport au sens de la présente loi.
 
-<sup>2</sup> Dans le cadre du transport national comme du transport international, le contrat d’utilisation de wagons est régi par l’appendice D (règles uniformes concernant les contrats d’utilisation de véhicules en trafic international ferroviaire – CUV) de la Convention relative aux transports internationaux ferroviaires (COTIF) dans sa teneur du Protocole de modification du 3 juin 1999[^16].
+<sup>2</sup> Dans le cadre du transport national comme du transport international, le contrat d’utilisation de wagons est régi par l’appendice D (règles uniformes concernant les contrats d’utilisation de véhicules en trafic international ferroviaire – CUV) de la Convention relative aux transports internationaux ferroviaires (COTIF) dans sa teneur du Protocole de modification du 3 juin 1999[^13].
 
 <sup>3</sup> Le Conseil fédéral peut édicter des dispositions dérogatoires pour le transport national.
 
@@ -250,7 +241,7 @@ Il peut faire adapter ou enlever des dispositifs de raccordement:
 
 <sup>2</sup> Le contrat de transport ne nécessite aucune forme particulière pour être valable.
 
-<sup>3</sup> Dans le cadre du transport national comme du transport international, le contrat de transport est régi pour le reste par l’appendice B (règles uniformes concernant le contrat de transport international ferroviaire des marchandises – CIM) de la COTIF dans sa teneur du Protocole de modification du 3 juin 1999[^17].
+<sup>3</sup> Dans le cadre du transport national comme du transport international, le contrat de transport est régi pour le reste par l’appendice B (règles uniformes concernant le contrat de transport international ferroviaire des marchandises – CIM) de la COTIF dans sa teneur du Protocole de modification du 3 juin 1999[^14].
 
 <sup>4</sup> Le Conseil fédéral peut édicter des dispositions dérogatoires pour le transport national.
 
@@ -273,7 +264,7 @@ Il peut faire adapter ou enlever des dispositifs de raccordement:
 L’OFT statue sur les litiges qui concernent:
 
 - a. l’obligation de consentir au raccordement (art. 15) et les conditions imposées au raccordé;
-- b. l’application de la LCdF[^18], notamment à la construction et à l’exploitation des voies de raccordement, à leurs croisements avec des routes et d’autres installations ainsi qu’aux véhicules;
+- b. l’application de la LCdF[^15], notamment à la construction et à l’exploitation des voies de raccordement, à leurs croisements avec des routes et d’autres installations ainsi qu’aux véhicules;
 - c. les exigences de sécurité en matière de construction, d’exploitation, de maintenance et de réfection des voies de raccordement.
 
 <sup>2</sup> La procédure devant l’OFT est régie par les dispositions générales de l’organisation judiciaire fédérale.
@@ -322,7 +313,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>3</sup> L’art. 9 a effet jusqu’au 31 décembre 2027.
 
-Date de l’entrée en vigueur[^19]: 1<sup>er</sup> juillet 2016
+Date de l’entrée en vigueur[^16]: 1<sup>er</sup> juillet 2016
 
 Annexe
 
@@ -334,14 +325,14 @@ I
 
 Sont abrogées:
 
-- 1. la loi du 19 décembre 2008 sur le transport de marchandises[^20];
-- 2. la loi fédérale du 5 octobre 1990 sur les voies de raccordement ferroviaires[^21].
+- 1. la loi du 19 décembre 2008 sur le transport de marchandises[^17];
+- 2. la loi fédérale du 5 octobre 1990 sur les voies de raccordement ferroviaires[^18].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^22]
+…[^19]
 
 [^1]: RS 101
 [^2]: FF 2014 3687
@@ -352,16 +343,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^7]: RS 510.10
 [^8]: RS 742.101
 [^9]: Nouvelle expression selon l’annexe ch. 7 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
-[^10]: Introduit par le ch. I 3 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur depuis le 26 sept. 2020 (RO 2020 3825; FF 2020 6493).
-[^11]: En vigueur jusqu’au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
-[^12]: En vigueur jusqu’au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
-[^13]: Nouvelle teneur selon le ch. II de la LF du 17 déc. 2021 (Prolongation du soutien aux transports publics durant la crise du COVID-19), en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 877; FF 2021 2614).
-[^14]: RS 742.101
+[^10]: Introduit par le ch. I 3 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493), sauf l’al. 2, let. b, prolongé jusqu’au 31 déc. 2022 par le ch. II de la LF du 17 déc. 2021 (Prolongation du soutien aux transports publics durant la crise du COVID-19) (RO 2021 877; FF 2021 2614).
+[^11]: RS 742.101
+[^12]: RS 742.101
+[^13]: RS 0.742.403.12
+[^14]: RS 0.742.403.12
 [^15]: RS 742.101
-[^16]: RS 0.742.403.12
-[^17]: RS 0.742.403.12
-[^18]: RS 742.101
-[^19]: ACF du 25 mai 2016.
-[^20]: [RO 2009 5597 ch. II 23 6019, 2012 5619 ch. I 5, 2013 1603 art. unique al. 1 let. a]
-[^21]: [RO 1992 565, 1995 3517 ch. I 13, 2000 2355 annexe ch. 9, 2006 2197 annexe ch. 76, 2007 5779 ch. II 20, 2009 5597 ch. II 16 5973 ch. II 2]
-[^22]: Les mod. peuvent être consultées au RO 2016 1845.
+[^16]: ACF du 25 mai 2016.
+[^17]: [RO 2009 5597 ch. II 23 6019, 2012 5619 ch. I 5, 2013 1603 art. unique al. 1 let. a]
+[^18]: [RO 1992 565, 1995 3517 ch. I 13, 2000 2355 annexe ch. 9, 2006 2197 annexe ch. 76, 2007 5779 ch. II 20, 2009 5597 ch. II 16 5973 ch. II 2]
+[^19]: Les mod. peuvent être consultées au RO 2016 1845.
