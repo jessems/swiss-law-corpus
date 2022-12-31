@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "742.117"
-title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2022 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
+title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2023 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/956/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/1057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32152"
 format: "lexwork"
 ---
 
 742.117
 
-Regierungsratsbeschluss<br>betreffend die Festlegung der Höhe der Pflegetaxen 2022 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen
+Regierungsratsbeschluss<br>betreffend die Festlegung der Höhe der Pflegetaxen 2023 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen
 
-vom 28.09.2021 (Stand 01.01.2022)
+vom 27.09.2022 (Stand 01.01.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Ziff. 1
 
-<sup>1</sup> Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG[^2] betragen für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2022 je Stunde:
+<sup>1</sup> Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG[^2] betragen für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2023 je Stunde:
 
 - a) für Massnahmen der Abklärung und der Beratung (Art. 7 Abs. 2 lit. a der Krankenpflege-Leistungsverordnung, KLV[^3]):
 - b) für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Ziff. 2
 
-<sup>1</sup> Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die gemäss Art. 28f Abs. 3 Ziff. 3 kKVG[^4] als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2022 je Stunde:
+<sup>1</sup> Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die gemäss Art. 28f Abs. 3 Ziff. 3 kKVG[^4] als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2023 je Stunde:
 
 - a) für Massnahmen der Abklärung und der Beratung (Art. 7 Abs. 2 lit. a KLV[^5]):
 - b) für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
@@ -51,25 +51,21 @@ beschliesst:
 
 ###### Ziff. 5
 
-<sup>1</sup> Der Regierungsratsbeschluss vom 22. September 2020 betreffend die Festlegung der Höhe der Pflegetaxen 2021 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen[^8] wird aufgehoben.
+<sup>1</sup> Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Publikation beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1 kKVG[^8]).
 
-###### Ziff. 6
-
-<sup>1</sup> Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Publikation beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1 kKVG[^9]).
-
-A 2021, 1794
+2022-026
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 28.09.2021 | 01.01.2022 | Erlass | Erstfassung | A 2021, 1794 |
+| 27.09.2022 | 01.01.2023 | Erlass | Erstfassung | 2022-026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 28.09.2021 | 01.01.2022 | Erstfassung | A 2021, 1794 |
+| Erlass | 27.09.2022 | 01.01.2023 | Erstfassung | 2022-026 |
 
 [^1]: NG 742.1
 [^2]: NG 742.1
@@ -78,5 +74,4 @@ A 2021, 1794
 [^5]: SR 832.112.31
 [^6]: SR 832.112.31
 [^7]: SR 831.20
-[^8]: A 2020, 1935
-[^9]: NG 742.1
+[^8]: NG 742.1
