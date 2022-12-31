@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "741.11"
 title: "Strassenverkehrsabgabenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/214309/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18247"
 format: "pdf"
 ---
@@ -12,12 +12,15 @@ format: "pdf"
 741.11
 
 Strassenverkehrsabgabenverordnung * (SVAV)
-vom 7. Dezember 2010 (Stand 1. Januar 2020)
+vom 7. Dezember 2010 (Stand 1. Januar 2023)
 
 1. Allgemeines
 § 1
 Grundsatz
-1 Die Gebühren des Strassenverkehrsamtes decken die Kosten für die amtlichen Verrichtungen im Zusammenhang mit dem Strassenverkehr.
+1 Die Gebühreneinnahmen gemäss dieser Verordnung decken die Kosten für die
+amtlichen Verrichtungen und Kontrolltätigkeiten des Strassenverkehrsamtes, der
+Kantonspolizei und des Departementes für Justiz und Sicherheit im Zusammenhang
+mit dem Strassenverkehr. *
 2 Gebühren, die im elektronischen Zahlungsverkehr im Voraus bezahlt werden, kann
 das Strassenverkehrsamt um maximal Fr. 15 reduzieren.
 3 Im Rahmen der gesetzlichen Bestimmungen kann das Strassenverkehrsamt die Erhebung der Gebühren an Dritte delegieren. *
@@ -34,25 +37,22 @@ Zahlungsverzug
 2 Weitere Dienstleistungen des Strassenverkehrsamtes werden erst nach Begleichung
 der offenen Rechnungen und nur gegen Sofortzahlung erbracht. *
 3 Die Halterin oder der Halter schuldet nebst der verfallenen Abgabe auch die entsprechenden Bearbeitungs-, Entzugs- und Betreibungsgebühren.
-§ 4
-Verrechnung, Rückerstattung
-1 Es kann davon abgesehen werden, Abgaben und Gebühren zu erheben oder zurückzuerstatten, wenn der Betrag niedriger als Fr. 5 ist. Dies gilt nicht, wenn die Rückzahlung beantragt wird. *
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 741.11
-§ 5
 
 SVAV
 
+§ 4
+Verrechnung, Rückerstattung
+1 Es kann davon abgesehen werden, Abgaben und Gebühren zu erheben oder zurückzuerstatten, wenn der Betrag niedriger als Fr. 5 ist. Dies gilt nicht, wenn die Rückzahlung beantragt wird. *
+§ 5
 Verjährung
-
-Forderungen und Guthaben verjähren fünf Jahre nach Ablauf des Kalenderjahres,
+1 Forderungen und Guthaben verjähren fünf Jahre nach Ablauf des Kalenderjahres,
 in dem sie fällig wurden.
-1
-
 § 6
 Barauslagen, Kostenvorschuss
 1 Dem Strassenverkehrsamt belastete Kosten für medizinische oder verkehrspsychologische Gutachten, Strafregisterauszüge usw. werden den Kundinnen und Kunden
@@ -62,8 +62,7 @@ weiterverrechnet. Es kann ein angemessener Kostenvorschuss erhoben werden.
 § 7
 Führerausweise
 1 Für Führerausweise werden Gebühren wie folgt erhoben:
-1.
-Führerausweis
+1. * Führerausweis
 2. * Lernfahrausweis
 3. * Änderung, Duplikat und Ersatz eines Ausweises gemäss
 Ziff. 1 und Ziff. 2
@@ -90,24 +89,16 @@ Kategorie A1, A
 Kategorie B, B1, F, BE, C1E, D1E, DE, BPT
 2.3.
 Kategorie C, C1, CE, D1
-2.4.
-Kategorie D
-2.5.
-Kategorie M, G
-2.6.
-Kontrollfahrten für alle Kategorien
-3. * Bewilligung für ausserkantonale Prüfung
-4. * Bestätigung über abgelegte Führerprüfung
 
 2
 
-Fr. 50
 Fr. 40
-Fr. 35
 Fr. 30
-Fr. 80
+Fr. 30
+Fr. 30
+Fr. 60
 Fr. 40
-Fr. 35
+Fr. 30
 
 Fr. 35
 Fr. 120
@@ -115,22 +106,31 @@ Fr. 70
 Fr. 90
 Fr. 120
 Fr. 180
+
+SVAV
+
+3. *
+4. *
+5. *
+6. *
+
+2.4.
+Kategorie D
+2.5.
+Kategorie M, G
+2.6.
+Kontrollfahrten für alle Kategorien
+Bewilligung für ausserkantonale Prüfung
+Bestätigung über abgelegte Führerprüfung
+Erfassung des Prüfungsgesuchs von ausserkantonalen Kandidatinnen oder Kandidaten
+Bearbeitung ausserkantonale Prüfungsbestätigung
+
+741.11
 Fr. 240
 Fr. 60
 Fr. 180
 Fr. 25
 Fr. 30
-
-741.11
-
-SVAV
-
-5. *
-6. *
-
-Erfassung des Prüfungsgesuchs von ausserkantonalen Kandidatinnen oder Kandidaten
-Bearbeitung ausserkantonale Prüfungsbestätigung
-
 Fr. 30
 Fr. 30
 
@@ -160,8 +160,7 @@ Fr. 300
 Fr. 100
 10. * Verkehrsunterricht zur Nachschulung
 Fr. 200 bis Fr. 300
-11. * Aufgebot zur ärztlichen Kontrolluntersuchung
-Fr. 20
+11. * …
 12. * Mahnung wegen Verzugs eines Arztzeugnisses
 Fr. 40
 § 10
@@ -173,68 +172,57 @@ Fr. 120
 2. * Ausstellen und Verlängerung der Bewilligung für die Moderatorentätigkeit
 Fr. 80
 
-3. Verkehrszulassung von Fahrzeugen
-§ 11
-1
-
-Fahrzeugausweise
-
-Für Fahrzeugausweise werden Gebühren wie folgt erhoben:
-
 3
 
 741.11
-1.
-2. *
+
+SVAV
+
+3. Verkehrszulassung von Fahrzeugen
+§ 11
+Fahrzeugausweise
+1 Für Fahrzeugausweise werden Gebühren wie folgt erhoben:
+1. * Fahrzeugausweis
+Fr. 40
+2. * Ersatzfahrzeugausweis
+Fr. 40
 3.
-4. *
-5.
-6.
-7.
-
-8.
-9.
-
-Fahrzeugausweis
-Fr. 50
-Ersatzfahrzeugausweis
-Fr. 50
 Tageszulassung:
-3.1.
-Ausweis
-Fr. 50
+3.1. * Ausweis
+Fr. 40
 3.2.
 Versicherungsprämie
 Tarif
-…
+4. * …
+5.
 Grüne Versicherungskarte
 Fr. 30
-Kollektiv-Fahrzeugausweis
-Fr. 50
+6. * Kollektiv-Fahrzeugausweis
+Fr. 40
+7.
 Änderung (ohne Adressmutation), Duplikat, Ersatz, Verlängerung, Aufforderung:
 7.1. * Einzelausweis
 Fr. 30
-7.2.
-bei Wechsel des Firmennamens oder der Rechtsform
+7.2. * bei Wechsel des Firmennamens oder der Rechtsform
 bis 10 Fahrzeuge pro Fahrzeug inklusive Kontrollschilderübertragung
-Fr. 50
+Fr. 40
 7.3.
 bei Wechsel des Firmennamens oder der Rechtsform
 ab dem 11. Fahrzeug pro Fahrzeug inklusive Kontrollschilderübertragung
 Fr. 10
+8.
 Eintrag von Code 178 (Halterwechsel verboten)
 Fr. 30
+9.
 Mofa:
-9.1.
-Fahrzeugausweis
-Fr. 40
+9.1. * Fahrzeugausweis
+Fr. 30
 9.2.
 Blanko-Ausweis
 Fr. 5
 9.3.
 Änderung, Duplikat, Ersatz
 Fr. 20
-
 § 12
 Fahrzeugprüfungen
 1 Für Fahrzeugprüfungen werden Gebühren wie folgt erhoben:
@@ -258,20 +246,8 @@ Zugfahrzeug, Zuschlag
 Anhänger, Zuschlag
 6.
 Motoreinachser
-7.
-Motorkarren, Traktor
-8.
-Anhänger nach Gesamtgewicht:
-8.1.
-bis 750 kg
-8.2.
-751 bis 3 500 kg
-8.3.
-über 3 500 kg
 
 4
-
-SVAV
 
 Fr. 30
 Fr. 55
@@ -282,17 +258,27 @@ Fr. 200
 Fr. 80
 Fr. 40
 Fr. 40
-Fr. 65
-Fr. 40
-Fr. 60
-Fr. 110
 
 SVAV
 
 741.11
 
-9.
+7.
+8.
 
+Motorkarren, Traktor
+Fr. 65
+Anhänger nach Gesamtgewicht:
+8.1.
+bis 750 kg
+Fr. 40
+8.2.
+751 bis 3 500 kg
+Fr. 60
+8.3.
+über 3 500 kg
+Fr. 110
+9.
 Nachkontrolle und Nachprüfungen:
 9.1.
 von Fahrzeugen gemäss Ziff. 2, Ziff. 3, Ziff. 6 bis
@@ -316,22 +302,17 @@ Kontrollschilder
 1 Kontrollschilder dürfen nur vom Strassenverkehrsamt bezogen werden und bleiben
 Eigentum des Staates, ausgenommen befristete Schilder. *
 2 Für Kontrollschilder werden Gebühren wie folgt erhoben: *
-1.
-Schilderpaar
-Fr. 40
-2.
-Einzelschild
-Fr. 25
-3.
-Reservationsgebühr im ersten Jahr
-Fr. 40
-4.
-Reservationsgebühr für jedes weitere Jahr
-Fr. 60
-5.
-Schilderübertragung (exkl. Wechsel des Firmennamens oder
+1. * Schilderpaar
+Fr. 30
+2. * Einzelschild
+Fr. 20
+3. * Reservationsgebühr im ersten Jahr
+Fr. 30
+4. * Reservationsgebühr für jedes weitere Jahr
+Fr. 50
+5. * Schilderübertragung (exkl. Wechsel des Firmennamens oder
 der Rechtsform)
-Fr. 120
+Fr. 60
 6.
 Kaution für Tagesschilder
 Fr. 100
@@ -356,19 +337,20 @@ Fr. 10
 4 Das Strassenverkehrsamt kann frei verfügbare Kontrollschilder der meistbietenden
 Person und besondere Schilder durch eine spezielle Preisgestaltung den Kundinnen
 und Kunden zum Gebrauch überlassen. *
-5 Kontrollschilder können zum ordentlichen Gebührenansatz an Dritte übertragen
-werden. *
 
 5
 
 741.11
-§ 14
 
 SVAV
 
-Entscheide
+Kontrollschilder können zum ordentlichen Gebührenansatz an Dritte übertragen
+werden. *
+5
 
-Für Entscheide im Zusammenhang mit der Verkehrszulassung von Fahrzeugen
+§ 14
+Entscheide
+1 Für Entscheide im Zusammenhang mit der Verkehrszulassung von Fahrzeugen
 werden Gebühren wie folgt erhoben:
 1. * Verweigerung der Verkehrszulassung
 Fr. 180
@@ -376,8 +358,7 @@ Fr. 180
 Fr. 180
 3. * …
 4. * Entzug von Ausweisen und Kontrollschildern
-Fr. 180
-1
+Fr. 130
 
 4. Sonderbewilligungen, verschiedene Gebühren
 § 15
@@ -430,12 +411,6 @@ Fr. 120 bis Fr. 360
 9.
 Ausweis zur Befreiung von der Gurtenpflicht
 Fr. 30
-§ 16
-Nichterscheinen, Abmeldung, Rückzug
-1 Bei Nichterscheinen oder Abmeldung später als vier volle Arbeitstage vor einer
-Prüfung oder einem Verkehrsunterricht ist die ganze Gebühr zu entrichten. *
-2 Bei Rückzug von Anträgen auf eine Dienstleistung wird die erbrachte Leistung
-nach Zeitaufwand berechnet.
 
 6
 
@@ -443,11 +418,15 @@ nach Zeitaufwand berechnet.
 
 SVAV
 
+§ 16
+Nichterscheinen, Abmeldung, Rückzug
+1 Bei Nichterscheinen oder Abmeldung später als vier volle Arbeitstage vor einer
+Prüfung oder einem Verkehrsunterricht ist die ganze Gebühr zu entrichten. *
+2 Bei Rückzug von Anträgen auf eine Dienstleistung wird die erbrachte Leistung
+nach Zeitaufwand berechnet.
 § 17
-
 Verschiedene Dienstleistungen
-
-Ausserordentliche Prüfungen, Einzelprüfungen, Kontrollen, Bescheinigungen, Abklärungen, Auskünfte, Aufforderungen usw. sowie Dienstleistungen ausserhalb der
+1 Ausserordentliche Prüfungen, Einzelprüfungen, Kontrollen, Bescheinigungen, Abklärungen, Auskünfte, Aufforderungen usw. sowie Dienstleistungen ausserhalb der
 Standorte des Strassenverkehrsamtes werden nach Zeitaufwand verrechnet. Der
 Stundensatz beträgt Fr. 160. *
 2 Technische Auskünfte und Beratungen werden wie folgt verrechnet: *
@@ -467,8 +446,6 @@ Fr. 5
 3.
 Halterauskunft im Internet oder per SMS
 Fr. 1
-1
-
 § 18
 Kanzleigebühren
 1 Die Kanzleigebühren betragen für:
@@ -503,6 +480,12 @@ Selbstkosten
 
 …
 
+7
+
+741.11
+
+SVAV
+
 6. Verkehrssteuer
 § 20
 Fälligkeit
@@ -511,16 +494,7 @@ Jahresbeginn mit entsprechender Zahlungsfrist in Rechnung gestellt und ist in ei
 Betrag zu bezahlen.
 2 Die Verkehrssteuer für ein Fahrzeug ist vom ersten Tag der Verkehrszulassung bis
 Ende des Kalenderjahres zu entrichten.
-
-7
-
-741.11
-3
-
-SVAV
-
-Verkehrssteuern können nicht gestundet und nicht in Raten beglichen werden.
-
+3 Verkehrssteuern können nicht gestundet und nicht in Raten beglichen werden.
 § 21
 Beendigung der Abgabepflicht
 1 Wird das Fahrzeug ausser Verkehr gesetzt, ist die Verkehrssteuer noch für den Tag
@@ -545,31 +519,10 @@ Rabatt Eurokategorien
 1 Der Rabatt entfällt im Folgejahr, wenn im Kanton Thurgau mehr als 20 Fahrzeuge
 der höheren Kategorie im laufenden Jahr immatrikuliert wurden.
 
-7. Schlussbestimmungen
-§ 24
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates über die Gebühren des Strassenverkehrsamtes
-vom 18. November 1997, die Verordnung des Regierungsrates über die Reduktion
-der Strassenverkehrsabgaben für emissionsarme Fahrzeuge vom 23. September 2008
-und der Regierungsratsbeschluss betreffend Strassenverkehrsabgaben von Invaliden
-vom 2. Juni 1975 werden aufgehoben.
+7. … *
+§ 24–25 * …
 
 8
-
-741.11
-
-SVAV
-
-§ 25
-
-Inkrafttreten
-
-Diese Verordnung tritt zusammen mit dem Gesetz vom 7. Juli 2010 betreffend die
-Änderung des Gesetzes über die Strassenverkehrsabgaben vom 16. August 2006 auf
-den 1. Januar 2011 in Kraft.
-1
-
-9
 
 741.11
 
@@ -579,6 +532,7 @@ SVAV
 Element
 Erlass
 Erlasstitel
+§ 1 Abs. 1
 § 1 Abs. 3
 § 2 Abs. 1
 § 2 Abs. 2
@@ -586,11 +540,16 @@ Erlasstitel
 § 2 Abs. 4
 § 3 Abs. 2
 § 4 Abs. 1
+§ 7 Abs. 1, 1.
 § 7 Abs. 1, 2.
+§ 7 Abs. 1, 2.
+§ 7 Abs. 1, 3.
 § 7 Abs. 1, 3.
 § 7 Abs. 1, 4.
 § 7 Abs. 1, 5.
+§ 7 Abs. 1, 5.
 § 7 Abs. 1, 6.
+§ 7 Abs. 1, 7.
 § 7 Abs. 1, 7.
 § 8 Abs. 1, 3.
 § 8 Abs. 1, 4.
@@ -607,27 +566,36 @@ Erlasstitel
 § 9 Abs. 1, 9.
 § 9 Abs. 1, 10.
 § 9 Abs. 1, 11.
+§ 9 Abs. 1, 11.
 § 9 Abs. 1, 12.
 § 10 Abs. 1, 1.
 § 10 Abs. 1, 2.
+§ 11 Abs. 1, 1.
 § 11 Abs. 1, 2.
-§ 11 Abs. 1, 2.,
-2.1.
-§ 11 Abs. 1, 2.,
-2.2.
-§ 11 Abs. 1, 4.
-§ 11 Abs. 1, 7.,
-7.1.
-§ 12 Abs. 1, 3.
-§ 12 Abs. 1, 5.
-§ 12 Abs. 1, 10.
-§ 12 Abs. 1, 11.
-
-10
+§ 11 Abs. 1, 2.
 
 Beschluss
 07.12.2010
 01.10.2019
+27.09.2022
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+27.09.2022
+01.10.2019
+27.09.2022
+01.10.2019
+27.09.2022
+01.10.2019
+01.10.2019
+27.09.2022
+01.10.2019
+01.10.2019
+27.09.2022
 01.10.2019
 01.10.2019
 01.10.2019
@@ -643,28 +611,36 @@ Beschluss
 01.10.2019
 01.10.2019
 01.10.2019
+27.09.2022
 01.10.2019
 01.10.2019
 01.10.2019
+27.09.2022
 01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
+27.09.2022
 
 Inkrafttreten
 01.01.2011
 01.01.2020
+01.01.2023
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2023
+01.01.2020
+01.01.2023
+01.01.2020
+01.01.2023
+01.01.2020
+01.01.2020
+01.01.2023
+01.01.2020
+01.01.2020
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2020
@@ -680,24 +656,13 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.01.2023
 
 Änderung
 Erstfassung
@@ -706,39 +671,66 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Amtsblatt
 ABl. 49/2010
 40/2019
+39/2022
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+39/2022
+40/2019
+39/2022
+40/2019
+39/2022
+40/2019
+40/2019
+39/2022
+40/2019
+40/2019
+39/2022
 40/2019
 40/2019
 40/2019
@@ -754,70 +746,36 @@ ABl. 49/2010
 40/2019
 40/2019
 40/2019
+39/2022
 40/2019
 40/2019
 40/2019
+39/2022
 40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
+39/2022
 
-01.10.2019
-
-01.01.2020
-
-aufgehoben
-
-40/2019
-
-01.10.2019
-01.10.2019
-
-01.01.2020
-01.01.2020
-
-aufgehoben
-geändert
-
-40/2019
-40/2019
-
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-geändert
-geändert
-
-40/2019
-40/2019
-40/2019
-40/2019
+9
 
 741.11
-
-SVAV
-
 Element
+§ 11 Abs. 1, 2.,
+2.1.
+§ 11 Abs. 1, 2.,
+2.2.
+§ 11 Abs. 1, 3.,
+3.1.
+§ 11 Abs. 1, 4.
+§ 11 Abs. 1, 6.
+§ 11 Abs. 1, 7.,
+7.1.
+§ 11 Abs. 1, 7.,
+7.2.
+§ 11 Abs. 1, 9.,
+9.1.
+§ 12 Abs. 1, 3.
+§ 12 Abs. 1, 5.
+§ 12 Abs. 1, 10.
+§ 12 Abs. 1, 11.
 § 12 Abs. 1, 12.
 § 13 Abs. 1
 § 13 Abs. 1, 1.
@@ -829,6 +787,11 @@ Element
 § 13 Abs. 1, 7.
 § 13 Abs. 1, 8.
 § 13 Abs. 2
+§ 13 Abs. 2, 1.
+§ 13 Abs. 2, 2.
+§ 13 Abs. 2, 3.
+§ 13 Abs. 2, 4.
+§ 13 Abs. 2, 5.
 § 13 Abs. 3
 § 13 Abs. 4
 § 13 Abs. 5
@@ -836,10 +799,209 @@ Element
 § 14 Abs. 1, 2.
 § 14 Abs. 1, 3.
 § 14 Abs. 1, 4.
+§ 14 Abs. 1, 4.
 § 15 Abs. 1, 1.,
 1.1.
 § 15 Abs. 1, 1.,
 1.2.
+
+10
+
+SVAV
+
+Beschluss
+01.10.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+aufgehoben
+
+Amtsblatt
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+aufgehoben
+
+40/2019
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+39/2022
+
+01.10.2019
+27.09.2022
+01.10.2019
+
+01.01.2020
+01.01.2023
+01.01.2020
+
+aufgehoben
+geändert
+geändert
+
+40/2019
+39/2022
+40/2019
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+39/2022
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+39/2022
+
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+27.09.2022
+27.09.2022
+27.09.2022
+27.09.2022
+27.09.2022
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+27.09.2022
+01.10.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2023
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+39/2022
+39/2022
+39/2022
+39/2022
+39/2022
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+39/2022
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+geändert
+
+40/2019
+
+741.11
+
+SVAV
+
+Element
 § 15 Abs. 1, 1.,
 1.3.
 § 15 Abs. 1, 2.,
@@ -865,241 +1027,153 @@ Element
 § 17 Abs. 2
 § 17 Abs. 3
 § 18 Abs. 1, 2.
-
-Beschluss
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-
-Inkrafttreten
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Änderung
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-Amtsblatt
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-geändert
-
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-geändert
-
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-geändert
-
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-geändert
-
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-geändert
-
-40/2019
-
-01.10.2019
-01.10.2019
-
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-
-40/2019
-40/2019
-
-01.10.2019
-01.10.2019
-01.10.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-aufgehoben
-
-40/2019
-40/2019
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-aufgehoben
-
-40/2019
-
-01.10.2019
-
-01.01.2020
-
-aufgehoben
-
-40/2019
-
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-40/2019
-
-11
-
-741.11
-Element
 § 18 Abs. 1, 3.
 § 18 Abs. 1, 4.
 § 18 Abs. 1, 6.
 Titel 5.
 § 19
-
-12
-
-SVAV
+Titel 7.
+§ 24
+§ 25
 
 Beschluss
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
 01.10.2019
 
 Inkrafttreten
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 
 Änderung
 geändert
+
+Amtsblatt
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+geändert
+
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+geändert
+
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+geändert
+
+40/2019
+
+01.10.2019
+01.10.2019
+
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+
+40/2019
+40/2019
+
+01.10.2019
+01.10.2019
+01.10.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+aufgehoben
+
+40/2019
+40/2019
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+aufgehoben
+
+40/2019
+
+01.10.2019
+
+01.01.2020
+
+aufgehoben
+
+40/2019
+
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+27.09.2022
+27.09.2022
+27.09.2022
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2023
+01.01.2023
+01.01.2023
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
-Amtsblatt
 40/2019
 40/2019
 40/2019
 40/2019
 40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+40/2019
+39/2022
+39/2022
+39/2022
+
+11
