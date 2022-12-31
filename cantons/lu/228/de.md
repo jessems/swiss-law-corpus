@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "228"
 title: "Verordnung über die Grundbuchgebühren"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/184690/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10515"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 228
 Verordnung
 über die Grundbuchgebühren
 (Grundbuchgebührentarif, GBGT)
-vom 18. Mai 2015 (Stand 1. Oktober 2016)
+vom 18. Mai 2015 (Stand 1. Januar 2023)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
@@ -66,10 +66,9 @@ für jede Namensänderung Fr. 20.– erhoben. Bei Namensänderungen und Sitzverl
 beträgt die Gebühr Fr. 20.–.
 Bei der Änderung im Personenbestand von Gesamthandverhältnissen ist die Gebühr gemäss Ziffer 1 anteilmässig zu beziehen, mindestens aber Fr. 100.–.
 Bei der Umwandlung von Gesamteigentum in ein anderes Gesamthandverhältnis
-oder in Miteigentum oder von Miteigentum in Gesamteigentum ohne Veränderung
-im Personenbestand ist ein Zehntel gemäss Ziffer 1 zu beziehen, mindestens aber
-Fr. 100.–.
-Bei jeder Eigentumsübertragung infolge Umstrukturierung im Sinn von § 26 Absatz 1 und § 75 Absätze 1 und 3 des Steuergesetzes vom 22. November 1999 4 beträgt die Gebühr für das erste Grundstück Fr. 200.–. Für jedes weitere Grundstück
+oder in Miteigentum oder von Miteigentum in Gesamteigentum ohne Veränderung im Personenbestand ist ein Zehntel gemäss Ziffer 1 zu beziehen, mindestens
+aber Fr. 100.–.
+Bei jeder Eigentumsübertragung infolge Umstrukturierung im Sinn von § 26 Absatz 1 und § 75 Absätze 1 und 3 des Steuergesetzes vom 22. November 19994 beträgt die Gebühr für das erste Grundstück Fr. 200.–. Für jedes weitere Grundstück
 beträgt die Gebühr Fr. 10.–.
 
 3.
@@ -140,7 +139,8 @@ Für die Löschung eines solchen Rechtes beträgt die Gebühr Fr. 100.–
 Dienstbarkeiten und Grundlasten
 Es werden die folgenden Gebühren erhoben:
 1.
-Für die Eintragung einer Grunddienstbarkeit beträgt die Gebühr pro Recht Fr. 50.–
+Für die Eintragung einer Grunddienstbarkeit beträgt die Gebühr pro Recht Fr.
+50.–
 2.
 Für die Eintragung einer Personaldienstbarkeit beträgt die Gebühr pro Grundstück
 Fr. 50.–
@@ -164,8 +164,6 @@ vom zwanzigfachen Betrag einer Jahresleistung berechnet.
 Wird ein Gebäude durch den Baurechtgeber oder die Baurechtgeberin mitveräussert, so ist zusätzlich die Gebühr für die Eigentumsänderung gemäss § 2 geschuldet, soweit diese nicht nach Ziffer 1 erhoben wurde.
 3.
 Für die Verlängerung eines Baurechts wird die Gebühr analog den obigen Ansätzen berechnet.
-4.
-Für die Löschung oder Änderung eines Baurechts beträgt die Gebühr Fr. 200.–.
 1
 
 5
@@ -173,8 +171,10 @@ Für die Löschung oder Änderung eines Baurechts beträgt die Gebühr Fr. 200.�
 SR 211.432.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 4
+4.
 
 Nr. 228
+Für die Löschung oder Änderung eines Baurechts beträgt die Gebühr Fr. 200.–.
 
 § 8
 
@@ -192,7 +192,8 @@ Bei der Umwandlung einer Pfandart in eine andere, bei der Auswechslung der
 Pfandforderung und bei der Pfandrechtserneuerung beträgt die Gebühr 0,25 ‰ der
 Pfandsumme, mindestens aber Fr. 50.–.
 5.
-Bei der Umwandlung eines Papier-Schuldbriefes in einen Register-Schuldbrief beträgt die Gebühr pro Schuldbrief Fr. 50.–.
+Bei der Umwandlung eines Papier-Schuldbriefes in einen Register-Schuldbrief
+beträgt die Gebühr pro Schuldbrief Fr. 50.–.
 1
 
 § 9
@@ -264,7 +265,8 @@ Es werden die folgenden Gebühren erhoben:
 Für die Vormerkung eines Kaufs- oder Rückkaufsrechts beträgt die Gebühr
 Fr. 200.–.
 2.
-Für die Vormerkung einer Verfügungsbeschränkung oder einer vorläufigen Eintragung (Art. 960 und 961 ZGB) sowie deren Änderung beträgt die Gebühr Fr. 20.–.
+Für die Vormerkung einer Verfügungsbeschränkung oder einer vorläufigen Eintragung (Art. 960 und 961 ZGB) sowie deren Änderung beträgt die Gebühr Fr.
+20.–.
 3.
 Für die Eintragung der übrigen Vormerkungen und die Änderung aller Vormerkungen (mit Ausnahme jener nach Ziff. 2) beträgt die Gebühr Fr. 50.–. Für jedes
 weitere Grundstück wird ein Zuschlag von Fr. 10.– erhoben; die Gebühr beträgt
@@ -317,20 +319,26 @@ Fr. 5.–.
 
 Auskunftserteilung und sonstige Verrichtungen
 Es werden die folgenden Gebühren erhoben:
-1.
-Für eine Auskunftserteilung und sonstige Verrichtungen, die in diesem Tarif nicht
-aufgeführt sind, z.B. Vorprüfungen, Abweisungen, Nachforschungen, beträgt die
-Gebühr je nach zeitlichem Aufwand Fr. 20.– bis Fr. 1000.–.
-2.
-Bei Grundbuchauszügen beträgt die Gebühr inkl. Porto Fr. 45.–. Wird der Auszug
-für mehr als ein Grundstück ausgestellt, ist für jedes weitere Grundstück ein Zuschlag von Fr. 10.– zu entrichten. Für Teilauszüge beträgt die Gebühr inkl. Porto
-Fr. 25.– für das erste Grundstück. Für jedes weitere Grundstück Fr. 5.–. Für
-Eigentümerverzeichnisse beträgt die Gebühr inkl. Porto Fr. 15.– für das erste
-Grundstück. Für jedes weitere Grundstück Fr. 2.50.
-3.
-Für Schreiben, Bescheinigungen und Kopien beträgt die Gebühr je nach Zeit- und
-Materialaufwand Fr. 10.– bis Fr. 500.–. Mitteilungen und Auskünfte, welche die
-kantonalen Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.
+1. * Für telefonische, mündliche, schriftliche und elektronische Auskünfte und sonstige Verrichtungen, die in diesem Tarif nicht aufgeführt sind, z.B. Vorprüfungen,
+Abweisungen, Nachforschungen, je nach Zeitaufwand Fr. 20.– bis Fr. 1000.–.
+1a. * Für Zugriffe auf Informationssysteme, welche Grundbuchdaten anbieten, pro Benutzer oder Benutzerin zwischen Fr. 0.10 und Fr. 100.– für Einrichtungskosten,
+Lizenzen und einzelne Datenabfragen.
+1b. * Für Zugriffe auf das Grundstückdateninformationssystem Gravis gemäss Anhang
+1 dieser Verordnung.
+1c. * Für Zugriffe auf das Grundstückdateninformationssystem Terravis gemäss Anhang 2 dieser Verordnung.
+2. * Für Grundbuchauszüge Fr. 45.– inkl. Porto. Wird der Auszug für mehr als ein
+Grundstück ausgestellt, ist für jedes weitere Grundstück ein Zuschlag von Fr. 10.–
+zu entrichten. Für Teilauszüge beträgt die Gebühr inkl. Porto Fr. 25.– für das erste
+Grundstück. Für jedes weitere Grundstück Fr. 5.–. Für Eigentümerverzeichnisse
+beträgt die Gebühr inkl. Porto Fr. 15.– für das erste Grundstück. Für jedes weitere
+Grundstück Fr. 2.50.
+2a. * Für elektronische Datenblätter Fr. 30.–. Wird das Datenblatt für mehr als ein
+Grundstück ausgestellt, ist für jedes weitere Grundstück ein Zuschlag von Fr. 10.–
+zu entrichten. Für ein Teildatenblatt zum Eigentum beträgt die Gebühr Fr. 10.– für
+das erste Grundstück. Für jedes weitere Grundstück Fr. 5.–. Für alle übrigen Teildatenblätter beträgt die Gebühr Fr. 20.– für das erste Grundstück. Für jedes weitere Grundstück Fr. 5.–.
+2b. * Für die Erstellung eines Protokollauszugs pro Auszug Fr. 35.– inkl. Porto.
+3. * Für Schreiben, Bescheinigungen und Kopien je nach Zeit- und Materialaufwand
+Fr. 10.– bis Fr. 500.–. Mitteilungen und Auskünfte, welche die kantonalen Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.
 1
 
 § 15
@@ -340,6 +348,10 @@ Für den Einzug oder die Aufbewahrung eines Pfandtitels oder einer Inhaberobliga
 beträgt die Gebühr je Fr. 5.–. Bei Titelkassation entfällt die Gebühr.
 1
 
+Nr. 228
+
+7
+
 § 16
 1
 
@@ -348,8 +360,8 @@ Direkte Auslagen, wie Porto, Telefon und Ähnliches, sind besonders zu vergüten
 
 2
 
-Bei amtlichen Verrichtungen ausserhalb des Büros werden den Parteien die Auslagen in
-Rechnung gestellt.
+Bei amtlichen Verrichtungen ausserhalb des Büros werden den Parteien die Auslagen
+in Rechnung gestellt.
 3
 
 Ab der zweiten Mahnung wird eine Gebühr von Fr. 40.– erhoben.
@@ -360,10 +372,6 @@ Grundstücke in mehreren Grundbuchkreisen *
 Befinden sich Grundstücke in mehreren Grundbuchkreisen, werden alle Gebühren
 durch jenes Grundbuchamt bezogen, bei dem die Anmeldung vollzogen wird. *
 1
-
-Nr. 228
-
-7
 
 § 18
 
@@ -406,28 +414,78 @@ Nr. 228
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 14 Abs. 1, 1.
+§ 14 Abs. 1, 1a.
+§ 14 Abs. 1, 1b.
+§ 14 Abs. 1, 1c.
+§ 14 Abs. 1, 2.
+§ 14 Abs. 1, 2a.
+§ 14 Abs. 1, 2b.
+§ 14 Abs. 1, 3.
 § 17
 § 17 Abs. 1
+Anhang 1
+Anhang 2
 
 Beschlussdatum
 18.05.2015
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
 19.09.2016
 19.09.2016
+08.02.2022
+08.02.2022
 
 Inkrafttreten
 01.06.2015
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.10.2016
 01.10.2016
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 Titel geändert
 geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2015 174
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
 G 2016-44
 G 2016-44
+G 2023-016
+G 2023-016
 
 Nr. 228
 
@@ -438,23 +496,196 @@ Beschlussdatum
 18.05.2015
 19.09.2016
 19.09.2016
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
+08.02.2022
 
 Inkrafttreten
 01.06.2015
 01.10.2016
 01.10.2016
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
 § 17
 § 17 Abs. 1
+§ 14 Abs. 1, 1.
+§ 14 Abs. 1, 1a.
+§ 14 Abs. 1, 1b.
+§ 14 Abs. 1, 1c.
+§ 14 Abs. 1, 2.
+§ 14 Abs. 1, 2a.
+§ 14 Abs. 1, 2b.
+§ 14 Abs. 1, 3.
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
 Titel geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2015 174
 G 2016-44
 G 2016-44
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+G 2023-016
+
+Nr. 228-A1
+
+1
+Anhang 1
+(Stand 01.01.2023)
+
+Gebühren für den Zugriff auf das elektronische
+Grundstückdateninformationssystem Gravis
+(§ 14 Absatz 1)
+A1-1
+
+Leistungen, Zugangsgebühren und individuelle Benutzergebühren
+
+Die Gebühren des Grundbuchs für den Zugriff auf das Grundstückdateninformationssystem Gravis bestehen aus
+a)
+b)
+c)
+A1-2
+
+Einrichtungskosten pro Benutzer
+Lizenzkosten pro Benutzer
+Kosten für einzelne Abfragen
+Gebührenansätze
+
+Die Gebühren für die Leistungen im Sinne von A1-1 betragen inklusive Mehrwertsteuer:
+a)
+
+Für die Einrichtung pro Benutzer einmalig
+Diese Gebühr wird bei Inbetriebnahme
+des Zugangs in Rechnung gestellt.
+
+Fr.
+
+50. –
+
+b)
+
+Für die Lizenz pro Benutzer jährlich
+Die Benutzerlizenz wird jährlich im Voraus
+in Rechnung gestellt
+(im ersten und letzten Jahr je anteilsmässig).
+
+Fr.
+
+25. –
+
+c)
+
+Für den Zugang zu Gravis pro Abfrage, je nach
+Umfang Zugriffsberechtigung
+− Basisabfrage
+− Basisabfrage und Daten der erweiterten
+Abfrage
+− Basisabfrage, Daten der erweiterten Abfrage
+und Belegzugriff
+
+Fr.
+
+0.10
+
+Fr.
+
+0.20
+
+Fr.
+
+0.40
+
+2
+
+Nr. 228-A1
+Als Abfrage gilt der Aufruf eines Grundstücks in der Arbeitsliste. Die Gebühr
+bezieht sich auf sämtliche Daten des aufgerufenen Grundstücks im Umfang
+der bewilligten Zugriffsberechtigung und unabhängig der konkreten Datenabfrage.
+Grundstücksabfragen, welche von einem Benutzer innerhalb eines Kalendermonats mehrmals getätigt werden, werden nur einmal verrechnet.
+Die Basisabfrage beinhaltet folgende Daten: Eigentum, Erwerbsart, Bodenbedeckung, Gebäude, Grundstückbeschreibung und offene Geschäfte.
+Die erweiterte Abfrage beinhaltet maximal folgende Daten: Dienstbarkeiten,
+Anmerkungen, Vormerkungen, Grundstückschatzungen, Gebäudewert und
+Pfandrechte.
+Die Gebühren gemäss Buchstabe c) werden monatlich in Rechnung gestellt.
+
+A1-3
+Das Grundbuch kann auf die Veranlagung von Gebühren ganz oder teilweise verzichten,
+wenn und insoweit Behörden oder Gemeinwesen als Datenlieferanten angemessene
+Gegenleistung zur Nutzung des Grundstückinformationssystems entrichten oder Daten
+beziehungsweise Meldungen, die ihnen von Gesetzes wegen kostenlos zur Verfügung
+stehen, ausschliesslich via Gravis beziehen.
+
+Nr. 228-A2
+
+1
+Anhang 2
+(Stand 01.01.2023)
+
+Gebühren für den Zugriff auf das
+Grundstückdateninformationssystem Terravis
+(§ 14 Absatz 1)
+
+A2-1
+
+Leistungen, Zugangsgebühren und individuelle Benutzergebühren
+
+Die kantonalen Gebühren für den Zugriff auf das Grundstückdateninformationssystem
+Terravis betragen inklusive Mehrwertsteuer:
+−
+−
+
+pro Basis-Auszug
+pro Erweiterter Auszug
+
+Fr.
+Fr.
+
+2. –
+5. –
+
+Als Auszug im Sinne von Terravis gilt die Erstellung eines Dokuments im Umfang der
+Abfrageberechtigung (Basis oder Erweitert). Dieses stellt ein reines Informationsmittel
+dar und ist den Grundbuchauszügen und Gravis-Datenblättern nicht gleichgestellt.
+Der Basis-Auszug beinhaltet die öffentlichen Daten (Eigentum, Dienstbarkeiten, Grundlasten, Anmerkungen und Korrespondenzadresse).
+Der Erweiterte Auszug beinhaltet zusätzlich im Rahmen der jeweiligen Berechtigung
+die Vormerkungen, Grundpfandrechte, pendenten Tagebucheinträge und Grundbuchbelege.
