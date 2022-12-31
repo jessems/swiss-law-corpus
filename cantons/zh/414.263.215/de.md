@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.215"
 title: "Besondere Studienordnung für den Master of Arts in Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.263.215-104.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.215-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23755"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -362,7 +362,7 @@ Für die fachliche Eignungsabklärung sind insbesondere folgende Bewertungskrite
 
 <sup>1</sup> Der Mastertitel wird verliehen, wenn 90 ECTS-Punkte erreicht und beide Teile der Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
 
-<sup>2</sup> Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH in Design mit Vertiefung in [gewählter Vertiefung]» abgeschlossen.
+<sup>2</sup> Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK in Design mit Vertiefung in [gewählter Vertiefung]» abgeschlossen.[^4]
 
 # H. Schlussbestimmungen
 
@@ -382,4 +382,5 @@ Diese Studienordnung ersetzt die Besondere Studienordnung für den Master of Art
 
 [^1]: OS 73, 454; Begründung siehe ABl 2018-09-21. Vom Fachhochschulrat genehmigt am 4. September 2018.
 [^2]: Inkrafttreten: 1. Februar 2019.
-[^3]: LS 414.262.
+[^3]: Obsolet.
+[^4]: Fassung gemäss B vom 24. August 2022 (OS 77, 578; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
