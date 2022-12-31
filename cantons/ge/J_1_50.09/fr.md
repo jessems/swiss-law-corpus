@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail de l’agriculture"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213048/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail de
 l’agriculture
@@ -130,35 +130,33 @@ fr. x 13
 
 fr./h.
 
-Porteur d’un CFC ou d’un
-titre équivalent
+Personnel qualifié porteur
+d’un CFC ou d’un titre
+équivalent
 
-3 872,70
+3 997,50
 
-3 574,80
+3 690,00
 
-19,86
+20,50
 
-Porteur d’un AFP ou d’un
-titre équivalent
+Personnel qualifié porteur
+d’une AFP ou d'un titre
+équivalent
 
-3 539,25
+3 652,35
 
-3 267,00
+3 371,40
 
-18,15
+18,73
 
 Personnel sans qualification
 
-3 334,50
+3 439,80
 
-3 078,00
+3 175,20
 
-17,10
-
-Personnel engagé à l’heure
-
-17,69(4)
+17,64(5)
 
 2 La pause du matin est incluse dans le salaire mensuel; la pause de midi et la pause de l’après-midi ne sont
 
@@ -261,9 +259,10 @@ vigueur.
 5 L'après-midi du 1er mai est chômé.
 Art. 17
 Absences justifiées
-1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
+1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(5)
 a) 3 jours de congé en cas de mariage du travailleur ou d'enregistrement de partenariat;
-b) 3 jours de congé lors de la naissance d’un enfant;
+b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
+paternité ou adoption au sens de l'alinéa 4 ne sont pas réalisées;(5)
 c) 3 jours de congé en cas de décès du conjoint, du partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
@@ -275,11 +274,11 @@ le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde 
 supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
 vigueur.
-4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
-5 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
-(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
-(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
-maternité et d'adoption, du 21 avril 2005.(4)
+4 Sont réservés les congés payés prévus par le droit fédéral en cas d'adoption, de maternité (art. 329f CO), de
+paternité (art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans
+sa santé (art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas
+de maternité et d'adoption, du 21 avril 2005.(5)
+5 Les absences justifiées qui tombent sur un jour non travaillé ou pendant les vacances sont compensées. (5)
 Art. 18
 Vacances (art. 329a CO)
 1 La durée des vacances annuelles payées obligatoires est de :
@@ -341,8 +340,6 @@ Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante : https://silgeneve.ch/legis
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1er janvier 2013, les montants sont les suivants :
 Par jour
@@ -352,16 +349,6 @@ Par jour
 – repas du soir
 logement
 Total journalier
-
-3,50 fr.
-10,00 fr.
-8,00 fr.
-11,50 fr.
-33,00 fr.
-
-Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des
-relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/ (suivre le lien « Contrats-types de
-travail »).
 
 RSG
 
@@ -373,6 +360,18 @@ relations collectives de travail
 b. ad 16/1g : le Jeûne genevois est fixé au
 jeudi qui suit le premier dimanche du
 mois de septembre (loi additionnelle à la
+loi du 28.12.1821 sur les jours de fête
+légale et les jours fériés du 10.05.1844)
+Modifications :
+1. n.t. : 5/1, 5/2, 18/1d
+2. n. : (d. : 8/9 >> 8/10) 8/9
+3. n.t. : 8/1c
+
+3,50 fr.
+10,00 fr.
+8,00 fr.
+11,50 fr.
+33,00 fr.
 
 Date
 d'adoption
@@ -384,25 +383,23 @@ vigueur
 
 01.01.2012
 
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
-loi du 28.12.1821 sur les jours de fête
-légale et les jours fériés du 10.05.1844)
-Modifications :
-1. n.t. : 5/1, 5/2, 18/1d
-2. n. : (d. : 8/9 >> 8/10) 8/9
-3. n.t. : 8/1c
-4. n. : 1A, 17/5, 23/2; n.t. : 1, 5/1, 6, 8/1
-
 18.12.2012
 13.05.2016
 15.12.2020
-17.12.2021
 
 01.01.2013
 01.06.2016
 01.01.2021
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
+4. n. : 1A, 17/5, 23/2; n.t. : 1, 5/1, 6, 8/1
+5. n.t. : 8/1, 17/1 phr. 1, 17/1b, 17/4, 17/5
+
+17.12.2021
+15.12.2022
+
 01.01.2022
+01.01.2023
 
 Source SILGENEVE PUBLIC, 6
