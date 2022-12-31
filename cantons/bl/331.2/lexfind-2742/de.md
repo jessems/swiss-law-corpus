@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.2"
 title: "Dekret über den Steuerfuss"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222262/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2742"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über den Steuerfuss (Steuerfussdekret BL)
-Vom 16. Dezember 2021 (Stand 1. Januar 2022)
+Vom 16. Dezember 2021 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 19bis Abs. 1 des Gesetzes vom 7. Februar 19741) über die Staatsund Gemeindesteuern (Steuergesetz),
 beschliesst:
@@ -90,6 +90,11 @@ Steuerfuss 2022
 1
 Der kantonale Einkommenssteuerfuss für das Steuerjahr 2022 beträgt 100 %
 der normalen Staatssteuer vom Einkommen der natürlichen Personen.
+§ 15 *
+Steuerfuss 2023
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2023 beträgt 100 %
+der normalen Staatsteuer vom Einkommen der natürlichen Personen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,6 +125,26 @@ Erstfassung
 
 GS 2022.001
 
+15.12.2022
+
+01.01.2023
+
+§ 15
+
+eingefügt
+
+GS 2022.116
+
+15.12.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.116
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.001
@@ -148,6 +173,26 @@ Erlass
 Erstfassung
 
 GS 2022.001
+
+§ 15
+
+15.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.116
+
+Anhang 1
+
+15.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.116
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -184,7 +229,13 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+15.12.2022
+
+2022.116
+
+01.01.2023 2022/475, Aufgaben- und Finanzplan 20232026
 
 Vorgängerversionen
 17.12.2020
