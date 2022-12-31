@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/173.1-103.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/173.1-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -136,9 +136,9 @@ Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma, Fehraltorf, Hittnau, Illnau-E
 
 Hauptort Winterthur. Zugehörige Gemeinden: Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
 
-## Bezirk Andelfingen:[^20]
+## Bezirk Andelfingen:[^20][^21]
 
-Hauptort Andelfingen. Zugehörige Gemeinden: Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim a. d. Th., Trüllikon, Truttikon und Volken.
+Hauptort Andelfingen. Zugehörige Gemeinden: Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim a. d. Th., Trüllikon, Truttikon und Volken.
 
 ## Bezirk Bülach:
 
@@ -172,5 +172,6 @@ Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldsw
 [^18]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
 [^19]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 [^20]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^21]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^22]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^21]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+[^22]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^23]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
