@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/207"
 title: "Ordonnance du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/207/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-207-20220401-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/207/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-207-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations
 
-du 30 mars 2022 (Etat le 1<sup>er</sup> avril 2022)
+du 30 mars 2022 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -74,6 +74,8 @@ Sont abrogées:
 
 <sup>2</sup> La durée de validité des art. 5 et 6 est illimitée.
 
+<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2024.[^10]
+
 [^1]: RS 818.101
 [^2]: RS 818.102
 [^3]: RO 2020 2553,4733;2021 144
@@ -83,3 +85,4 @@ Sont abrogées:
 [^7]: [RO 2020 2553,4733;2021 144 ]
 [^8]: [RO 2021 411]
 [^9]: La mod. peut être consultée au RO 2022 207
+[^10]: Introduit par le ch. I de l’O du 21 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 839).
