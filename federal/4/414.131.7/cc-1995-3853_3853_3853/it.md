@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordinanza del Consiglio dei PF del 31 maggio 1995 sulle tasse riscosse nel settore dei Politecnici federali (Ordinanza sulle tasse nel settore dei PF)"
 lang: "it"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20180901/it/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20180901-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordinanza del Consiglio dei PF<br>sulle tasse riscosse nel settore dei Politecnici federali
 
-(Ordinanza sulle tasse nel settore dei PF)**[^1]**
+(Ordinanza sulle tasse nel settore dei PF)[^1]
 
-del 31 maggio 1995 (Stato 1° settembre 2018) (Stato 1° settembre 2018)
+del 31 maggio 1995 (Stato 1° gennaio 2023)
 
 Il Consiglio dei Politecnici federali (Consiglio dei PF),
 
@@ -303,19 +303,19 @@ Allegato
 |---|---|---|
 | 1. Tassa d’iscrizione |  |  |
 | 1.1 Tassa d’iscrizione per semestre |  |  |
-| *1.1.1**Studenti* che seguono studi di bachelor e master | 730 | 730 |
-| *1.1.2**Studenti* in congedo che seguono materie separate, studenti ospiti e uditori |  |  |
+| *1.1.1* *Studenti* che seguono studi di bachelor e master | 730 | 730 |
+| *1.1.2* *Studenti* in congedo che seguono materie separate, studenti ospiti e uditori |  |  |
 | – per ora settimanale di corso (PFZ) | 60 | – |
 | – oppure per unità di crediti formativi (PFL)(al massimo l’importo corrispondente per il semestre) | – | 60 |
 | 1.2 Tassa d’iscrizione unica |  |  |
-| *1.2.1**Dottorandi* (prima dell’esame di dottorato) | 1500 | 1500 |
-| *1.2.2**Programma**master di formazione postuniversit**a**ria (MAS, MBA, EM)* |  |  |
+| *1.2.1* *Dottorandi* (prima dell’esame di dottorato) | 1500 | 1500 |
+| *1.2.2* *Programma**master di formazione postuniversitaria (MAS, MBA, EM)* |  |  |
 | – tassa d’iscrizione (da pagare metà nel primo e metà nel secondo semestre) | 1460 | 1460 |
 | – contributo ai costi variabile secondo il ciclo di studi |  |  |
-| *1.2.3**Certificato**o diploma di formazione continua (DAS, CAS)* |  |  |
+| *1.2.3* *Certificato**o diploma di formazione continua (DAS, CAS)* |  |  |
 | – tassa d’iscrizione (nel primo semestre) | 730 | 730 |
 | – contributo ai costi variabile secondo il corso |  |  |
-| *1.2.4**Programmi**di postformazione secondo l’art. 6 cpv. 2**<sup>bis</sup>* | 730 | 730 |
+| *1.2.4* *Programmi**di postformazione secondo l’art. 6 cpv. 2**<sup>bis</sup>* | 730 | 730 |
 
 ## 1<sup>bis</sup>. Tassa d’iscrizione nel semestre autunnale 2018 e nel semestre primaverile 2019
 
@@ -323,19 +323,19 @@ Allegato
 |---|---|---|
 | 1. Tassa d’iscrizione |  |  |
 | 1.1 Tassa d’iscrizione per semestre |  |  |
-| *1.1.1**Studenti* che seguono studi di bachelor e master | 580 | 580 |
-| *1.1.2**Studenti* in congedo che seguono materie separate, studenti ospiti e uditori |  |  |
+| *1.1.1* *Studenti* che seguono studi di bachelor e master | 580 | 580 |
+| *1.1.2* *Studenti* in congedo che seguono materie separate, studenti ospiti e uditori |  |  |
 | – per ora settimanale di corso (PFZ) | 50 | – |
 | – oppure per unità di crediti formativi (PFL)(al massimo l’importo corrispondente per il semestre) | – | 50 |
 | 1.2 Tassa d’iscrizione unica |  |  |
-| *1.2.1**Dottorandi* (prima dell’esame di dottorato) | 1200 | 1200 |
-| *1.2.2**Programma**master di formazione postuniversit**a**ria (MAS, MBA, EM)* |  |  |
+| *1.2.1* *Dottorandi* (prima dell’esame di dottorato) | 1200 | 1200 |
+| *1.2.2* *Programma**master di formazione postuniversitaria (MAS, MBA, EM)* |  |  |
 | – tassa d’iscrizione (da pagare metà nel primo e metà nel secondo semestre) | 1160 | 1160 |
 | – contributo ai costi variabile secondo il ciclo di studi |  |  |
-| *1.2.3**Certificato**o diploma di formazione continua (DAS, CAS)* |  |  |
+| *1.2.3* *Certificato**o diploma di formazione continua (DAS, CAS)* |  |  |
 | – tassa d’iscrizione (nel primo semestre) | 580 | 580 |
 | – contributo ai costi variabile secondo il corso |  |  |
-| *1.2.4**Programmi**di postformazione secondo l’art. 6 cpv. 2**<sup>bis</sup>* | 580 | 580 |
+| *1.2.4* *Programmi**di postformazione secondo l’art. 6 cpv. 2**<sup>bis</sup>* | 580 | 580 |
 
 ## 1<sup>ter</sup>. Tassa d’iscrizione nel semestre autunnale 2019 e nel semestre primaverile 2020
 
@@ -343,19 +343,19 @@ Allegato
 |---|---|---|
 | 1. Tassa d’iscrizione |  |  |
 | 1.1 Tassa d’iscrizione per semestre |  |  |
-| *1.1.1**Studenti* che seguono studi di bachelor e master | 660 | 660 |
-| *1.1.2**Studenti* in congedo che seguono materie separate, studenti ospiti e uditori |  |  |
+| *1.1.1* *Studenti* che seguono studi di bachelor e master | 660 | 660 |
+| *1.1.2* *Studenti* in congedo che seguono materie separate, studenti ospiti e uditori |  |  |
 | – per ora settimanale di corso (PFZ) | 50 | – |
 | – oppure per unità di crediti formativi (PFL)(al massimo l’importo corrispondente per il semestre) | – | 50 |
 | 1.2 Tassa d’iscrizione unica |  |  |
-| *1.2.1**Dottorandi* (prima dell’esame di dottorato) | 1350 | 1350 |
-| *1.2.2**Programma**master di formazione postuniversit**a**ria (MAS, MBA, EM)* |  |  |
+| *1.2.1* *Dottorandi* (prima dell’esame di dottorato) | 1350 | 1350 |
+| *1.2.2* *Programma**master di formazione postuniversitaria (MAS, MBA, EM)* |  |  |
 | – tassa d’iscrizione (da pagare metà nel primo e metà nel secondo semestre) | 1320 | 1320 |
 | – contributo ai costi variabile secondo il ciclo di studi |  |  |
-| *1.2.3**Certificato**o diploma di formazione continua (DAS, CAS)* |  |  |
+| *1.2.3* *Certificato**o diploma di formazione continua (DAS, CAS)* |  |  |
 | – tassa d’iscrizione (nel primo semestre) | 660 | 660 |
 | – contributo ai costi variabile secondo il corso |  |  |
-| *1.2.4**Programmi**di postformazione secondo l’art. 6 cpv. 2**<sup>bis</sup>* | 660 | 660 |
+| *1.2.4* *Programmi**di postformazione secondo l’art. 6 cpv. 2**<sup>bis</sup>* | 660 | 660 |
 
 ## 2. Altre tasse di utilizzazione e amministrative
 
@@ -371,10 +371,10 @@ Allegato
 | – Dottorandi con diplomi di università svizzere | 50 | 50 |
 | – Dottorandi con diplomi di università straniere | 150 | 150 |
 | – Supplemento per domande presentate in ritardo (nella misura in cui possono ancora essere trattate) | 200 | 150 |
-| *2.2.1a**Iscrizione a un PF come candidato all’esame di ammissione* |  |  |
+| *2.2.1a* *Iscrizione a un PF come candidato all’esame di ammissione* |  |  |
 | – candidati provenienti dal sistema formativo svizzero | – | 50 |
 | – candidati provenienti da un sistema formativo estero | – | 150 |
-| *2.2.2* *Esame**d’ammissione<br>*(tali tasse sono da pagare prima dell’esame) |  |  |
+| *2.2.2* *Esame**d’ammissione**<br>*(tali tasse sono da pagare prima dell’esame) |  |  |
 | – Esame d’ammissione completo | 800 | 800 |
 | – Esame d’ammissione ridotto | 550 | 550 |
 | – Unicamente verifica delle conoscenze di tedesco | 250 | – |
@@ -386,7 +386,7 @@ Allegato
 | – Riammissione dopo un’exmatricolazione | 50 | 50 |
 | – Richiesta di esonero dalle verifiche delle prestazioni (riconoscimento di crediti formativi acquisiti) | 50 | – |
 | – Disbrigo di domande di riesame di una decisione | – | 100 |
-| *2.2.5* *Tassa per la partecipazione al test di idoneità agli studi di bachelor in medicina umana:* | 200 | – |
+| *2.2.5* *Tassa per la partecipazione al test di idoneità agli studi di bachelor in medicina umana:* | 300 | – |
 
 Allegato 2
 
