@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/221685/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/252221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ format: "pdf"
 Gesetz
 über die Organisation und die Geschäftsführung des
 Landrats (Landratsgesetz)
-Vom 21. November 1994 (Stand 1. April 2022)
+Vom 21. November 1994 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 1 der Kantonsverfassung1),
 beschliesst2):
+
 1 Beginn der Amtsperiode, Eröffnung und Anlobung
 § 1
 Beginn der Amtsperiode
@@ -361,7 +362,7 @@ c. * unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mitarbeiteri
 Auskünfte und Aktenherausgabe
 1
 Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte
-zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufga ben benötigen.
+zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben benötigen.
 2
 Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidien des Kantonsgerichts. *
 3
@@ -724,7 +725,7 @@ abwegigem Inhalt abschliessend beantworten. *
 Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter
 Benachrichtigung des Petenten oder der Petentin unmittelbar der Ombudsperson unterbreiten. *
 5
-Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen ge mäss Abs. 1, 3 und 4 Kenntnis. *
+Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen gemäss Abs. 1, 3 und 4 Kenntnis. *
 2
 
 5 Sitzungen des Landrats
@@ -906,16 +907,16 @@ und in jedem weiteren Wahlgang das relative Mehr.
 § 59
 Publikationspflichtige Landratsbeschlüsse
 1
-In die chronologische Gesetzessammlung (GS) und in die systematische Gesetzessammlung (SGS) sind aufzunehmen:
+…*
+2
+Folgende Beschlüsse des Landrats sind im kantonalen Amtsblatt zu publizieren: *
 a.
-die Verfassung und die Verfassungsänderungen;
+Wahlen;
 b.
-die Gesetze und die Gesetzesänderungen;
+Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen Volksabstimmung unterstellt sind (§ 31 Abs. 1 KV);
 c.
-die Staatsverträge und die Staatsvertragsänderungen;
-d.
-die Dekrete und die Dekretsänderungen.
-
+Resolutionen;
+d. * Beschlüsse über die Gültigkeit oder Ungültigkeit von Volksinitiativen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -924,19 +925,9 @@ GS 32.58
 
 18
 
-Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizieren:
-a.
-Wahlen;
-b.
-Ausgabenbeschlüsse und Planungsbeschlüsse, soweit sie der fakultativen Volksabstimmung unterstellt sind (§ 31 Abs. 1 KV);
-c.
-Resolutionen;
-d.
-Beschlüsse über die Gültigkeit oder Ungültigkeit von Volksinitiativen.
+e. * Erlasse und Erlassänderungen.
 3
-Der Landrat kann die Publikation weiterer Beschlüsse von grosser Tragweite
-im kantonalen Amtsblatt anordnen.
-2
+Der Landrat kann die Publikation weiterer Beschlüsse von öffentlichem Interesse im kantonalen Amtsblatt veranlassen. *
 
 7 Parlamentarische Oberaufsicht
 7.1 Organe der Oberaufsicht
@@ -946,7 +937,8 @@ Organe der Oberaufsicht
 Organe der Oberaufsicht sind:
 a.
 die Geschäftsprüfungskommission;
-abis. * die Interparlamentarischen Geschäftsprüfungskommissionen;
+bis *
+a . die Interparlamentarischen Geschäftsprüfungskommissionen;
 b.
 die Finanzkommission;
 c.
@@ -963,14 +955,17 @@ Geschäftsprüfungskommission
 Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 a. * Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der
 Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie die Ombudsperson und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht;
-*
-b.
-sie prüft die Jahresberichte des Regierungsrats, der Gerichte und der
+b. * sie prüft die Jahresberichte des Regierungsrats, der Gerichte und der
 Ombudsperson;
 c.
 Sie führt Untersuchungen durch und berichtet dem Landrat über ihre
 Feststellungen.
-
+d.
+Sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
+2
+Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
+3
+Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -979,18 +974,12 @@ GS 32.58
 
 131
 
-d.
-
-Sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
-2
-Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
-3
-Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern. *
-4
 Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und
 Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
 5
 Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
+4
+
 § 61a * Interparlamentarische Geschäftsprüfungskommissionen
 1
 Soweit in den Staatsverträgen nichts anders vorgesehen, haben die eingesetzten Interparlamentarischen Geschäftsprüfungskommissionen folgende Aufgaben:
@@ -1018,18 +1007,7 @@ b. * die Jahresrechnung;
 c. * …
 d.
 das Investitionsprogramm;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-20
-
-131
-
-e. *
-
-alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
+e. * alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
 Institutionen vorsehen oder Kreditbegehren enthalten, soweit sie durch
 die Geschäftsordnung nicht ständigen Kommissionen zugewiesen werden;
 f. * den Beteiligungsbericht.
@@ -1039,7 +1017,17 @@ a.
 den Vollzug der Ausgaben;
 b.
 die Verwaltung des Staatsvermögens;
-c. * die Aufnahme der Anleihen;
+*
+c.
+die Aufnahme der Anleihen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+20
+
+131
+
 d.
 die Liquiditätsplanung.
 3
@@ -1071,20 +1059,10 @@ die Geschäftsprüfungskommission mit den Befugnissen der PUK ausstatten.
 Die PUK kann:
 a.
 mündliche oder schriftliche Auskünfte von den Behörden, den Behördemitgliedern, den Mitarbeitern und Mitarbeiterinnen der kantonalen Verwaltung und der Gerichte sowie von Privatpersonen einholen;
-*
-b.
-vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von
+b. * vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von
 der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
 c.
 Zeugen und Zeuginnen einvernehmen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-21
-
-131
-
 d.
 Sachverständige beiziehen;
 e.
@@ -1093,6 +1071,15 @@ Augenscheine durchführen.
 Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die
 sie kraft ihres Amts oder in Ausübung ihres Dienstes gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der
 Untersuchung betreffen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+21
+
+131
+
 § 65
 
 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, der Ombudsperson und der
@@ -1103,13 +1090,11 @@ beizuwohnen, Ergänzungsfragen zu stellen sowie in die Akten der PUK Einsicht zu
 2
 Die gleichen Rechte stehen auch:
 a. * den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
-b. * den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
 *
-c.
-der Ombudsperson zu, sofern es um Vorkommnisse innerhalb der Ombudsstelle geht;
-*
-d.
-der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse
+b.
+den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
+c. * der Ombudsperson zu, sofern es um Vorkommnisse innerhalb der Ombudsstelle geht;
+d. * der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse
 innerhalb der Aufsichtsstelle geht.
 3
 Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
@@ -1121,14 +1106,21 @@ Stellungnahme ist dem Schlussbericht beizufügen.
 Einvernahme von Zeugen und Zeuginnen
 1
 Für die Einvernahme von Zeugen und Zeuginnen gelten die Bestimmungen
-der Schweizerischen Strafprozessordnung (StPO 7)) sinngemäss. *
+der Schweizerischen Strafprozessordnung (StPO7)) sinngemäss. *
 2
 Behördemitglieder, Beamte, Beamtinnen und Angestellte können durch die
 zuständige Behörde von der Zeugnispflicht entbunden werden, wenn sie über
 Amtsgeheimnisse des Bundes auszusagen hätten, deren Bewahrung ihnen zur
 Pflicht gemacht worden ist.
+§ 67 *
+
+Beizug von Sachverständigen und Durchführung des Augenscheins
+1
+Für Sachverständige und für die Durchführung des Augenscheins gelten die
+Bestimmungen der Schweizerischen Strafprozessordnung (StPO8)) sinngemäss.
 
 7) SR 312.0
+8) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1138,12 +1130,6 @@ GS 32.58
 
 131
 
-§ 67 *
-
-Beizug von Sachverständigen und Durchführung des Augenscheins
-1
-Für Sachverständige und für die Durchführung des Augenscheins gelten die
-Bestimmungen der Schweizerischen Strafprozessordnung (StPO 8)) sinngemäss.
 § 68
 Schweigepflicht
 1
@@ -1176,13 +1162,20 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Geschäftsordnung des Landrates vom 5. September 1977 9),
+die Geschäftsordnung des Landrates vom 5. September 19779),
 b.
 das Dekret vom 16. Dezember 197610) über die Entschädigungen an die
 Mitglieder des Landrates.
-8) SR 312.0
+§ 71a
+Änderung des Gesetzes über die politischen Rechte
+1
+Das Gesetz vom 7. September 1981 11) über die politischen Rechte wird wie
+folgt geändert: ...12)
+
 9) GS 26.498
 10) GS 26.272
+11) SGS 210
+12) GS 32.75
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1192,11 +1185,6 @@ GS 32.58
 
 131
 
-§ 71a
-Änderung des Gesetzes über die politischen Rechte
-1
-Das Gesetz vom 7. September 1981 11) über die politischen Rechte wird wie
-folgt geändert: ...12)
 § 71b
 Änderung des Verwaltungsorganisationsgesetzes
 1
@@ -1206,15 +1194,13 @@ folgt geändert: ...14)
 § 71c
 Änderung des EG StGB
 1
-Das Gesetz vom 30. Oktober 1941 15) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ... 16)
+Das Gesetz vom 30. Oktober 1941 15) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...16)
 § 72
 Inkrafttreten
 1
 Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1.
 Juli in Kraft17).
 
-11) SGS 210
-12) GS 32.75
 13) GS 28.436, SGS 140
 14) GS 32.75
 15) GS 18.592, SGS 241
@@ -1264,7 +1250,7 @@ GS 33.207
 
 01.04.2002
 
-§ 20 Abs. 1, lit. c.
+§ 20 Abs. 1, Bst. c.
 
 geändert
 
@@ -1334,7 +1320,7 @@ GS 34.181
 
 01.04.2002
 
-§ 65 Abs. 2, lit. b.
+§ 65 Abs. 2, Bst. b.
 
 geändert
 
@@ -1474,7 +1460,7 @@ GS 37.382
 
 01.07.2011
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 geändert
 
@@ -1484,7 +1470,7 @@ GS 37.382
 
 01.07.2011
 
-§ 62 Abs. 1, lit. a.
+§ 62 Abs. 1, Bst. a.
 
 geändert
 
@@ -1494,7 +1480,7 @@ GS 37.382
 
 01.07.2011
 
-§ 62 Abs. 1, lit. b.
+§ 62 Abs. 1, Bst. b.
 
 geändert
 
@@ -1504,7 +1490,7 @@ GS 37.382
 
 01.01.2013
 
-§ 64 Abs. 2, lit. b.
+§ 64 Abs. 2, Bst. b.
 
 geändert
 
@@ -1514,7 +1500,7 @@ GS 37.1165
 
 01.01.2013
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 geändert
 
@@ -1524,7 +1510,7 @@ wg. GS 37.1165
 
 01.01.2013
 
-§ 61 Abs. 1, lit. a.
+§ 61 Abs. 1, Bst. a.
 
 geändert
 
@@ -1554,7 +1540,7 @@ wg. GS 37.1165
 
 01.01.2013
 
-§ 65 Abs. 2, lit. d.
+§ 65 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -1594,7 +1580,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 6 Abs. 3, lit. a.
+§ 6 Abs. 3, Bst. a.
 
 geändert
 
@@ -1651,7 +1637,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 geändert
 
@@ -1661,7 +1647,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 geändert
 
@@ -1671,7 +1657,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 12 Abs. 1, lit. c.
+§ 12 Abs. 1, Bst. c.
 
 geändert
 
@@ -1681,7 +1667,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 12 Abs. 1, lit. d.
+§ 12 Abs. 1, Bst. d.
 
 geändert
 
@@ -1691,7 +1677,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 12 Abs. 1, lit. e.
+§ 12 Abs. 1, Bst. e.
 
 geändert
 
@@ -1701,7 +1687,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 12 Abs. 1, lit. f.
+§ 12 Abs. 1, Bst. f.
 
 aufgehoben
 
@@ -1731,7 +1717,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 geändert
 
@@ -1741,7 +1727,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 geändert
 
@@ -1751,7 +1737,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 geändert
 
@@ -1791,7 +1777,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 14 Abs. 1, lit. a.
+§ 14 Abs. 1, Bst. a.
 
 geändert
 
@@ -1801,7 +1787,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 14 Abs. 1, lit. b.
+§ 14 Abs. 1, Bst. b.
 
 geändert
 
@@ -1921,7 +1907,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 geändert
 
@@ -1931,7 +1917,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 27 Abs. 1, lit. b.
+§ 27 Abs. 1, Bst. b.
 
 geändert
 
@@ -1961,7 +1947,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 29 Abs. 1, lit. b.
+§ 29 Abs. 1, Bst. b.
 
 geändert
 
@@ -1971,7 +1957,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 30 Abs. 1, lit. a.
+§ 30 Abs. 1, Bst. a.
 
 geändert
 
@@ -1981,7 +1967,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 30 Abs. 1, lit. b.
+§ 30 Abs. 1, Bst. b.
 
 geändert
 
@@ -1991,7 +1977,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 30 Abs. 1, lit. e.
+§ 30 Abs. 1, Bst. e.
 
 geändert
 
@@ -2118,7 +2104,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 48 Abs. 2, lit. a.
+§ 48 Abs. 2, Bst. a.
 
 geändert
 
@@ -2128,7 +2114,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 48 Abs. 2, lit. b.
+§ 48 Abs. 2, Bst. b.
 
 geändert
 
@@ -2198,7 +2184,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 51 Abs. 2, lit. a.
+§ 51 Abs. 2, Bst. a.
 
 geändert
 
@@ -2328,7 +2314,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 58 Abs. 3, lit. a.
+§ 58 Abs. 3, Bst. a.
 
 geändert
 
@@ -2338,7 +2324,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 58 Abs. 3, lit. b.
+§ 58 Abs. 3, Bst. b.
 
 geändert
 
@@ -2348,7 +2334,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 60 Abs. 1, lit. abis.
+§ 60 Abs. 1, Bst. abis.
 
 eingefügt
 
@@ -2368,7 +2354,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 geändert
 
@@ -2388,7 +2374,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 65 Abs. 2, lit. a.
+§ 65 Abs. 2, Bst. a.
 
 geändert
 
@@ -2398,7 +2384,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 65 Abs. 2, lit. b.
+§ 65 Abs. 2, Bst. b.
 
 geändert
 
@@ -2408,7 +2394,7 @@ GS 2014.099
 
 01.07.2015
 
-§ 65 Abs. 2, lit. c.
+§ 65 Abs. 2, Bst. c.
 
 geändert
 
@@ -2448,7 +2434,7 @@ GS 2014.099
 
 01.01.2018
 
-§ 16a Abs. 3, lit. f.bis
+§ 16a Abs. 3, Bst. f.bis
 
 eingefügt
 
@@ -2495,7 +2481,7 @@ Publiziert mit
 
 01.01.2018
 
-§ 44 Abs. 3, lit. c.
+§ 44 Abs. 3, Bst. c.
 
 aufgehoben
 
@@ -2585,7 +2571,7 @@ GS 2017.063
 
 01.01.2018
 
-§ 62 Abs. 1, lit. a.
+§ 62 Abs. 1, Bst. a.
 
 geändert
 
@@ -2595,7 +2581,7 @@ GS 2017.063
 
 01.01.2018
 
-§ 62 Abs. 1, lit. b.
+§ 62 Abs. 1, Bst. b.
 
 geändert
 
@@ -2605,7 +2591,7 @@ GS 2017.063
 
 01.01.2018
 
-§ 62 Abs. 1, lit. c.
+§ 62 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -2615,7 +2601,7 @@ GS 2017.063
 
 01.01.2018
 
-§ 62 Abs. 2, lit. c.
+§ 62 Abs. 2, Bst. c.
 
 geändert
 
@@ -2655,7 +2641,7 @@ GS 2017.077
 
 01.01.2018
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 geändert
 
@@ -2665,7 +2651,7 @@ GS 2017.077
 
 01.01.2018
 
-§ 62 Abs. 1, lit. e.
+§ 62 Abs. 1, Bst. e.
 
 geändert
 
@@ -2675,7 +2661,7 @@ GS 2017.077
 
 01.01.2018
 
-§ 62 Abs. 1, lit. f.
+§ 62 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -2705,7 +2691,7 @@ GS 2017.083
 
 01.01.2018
 
-§ 17 Abs. 5, lit. f.
+§ 17 Abs. 5, Bst. f.
 
 geändert
 
@@ -2715,7 +2701,7 @@ GS 2017.083
 
 01.01.2018
 
-§ 17 Abs. 5, lit. g.
+§ 17 Abs. 5, Bst. g.
 
 eingefügt
 
@@ -2735,7 +2721,7 @@ GS 2017.083
 
 01.01.2021
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -2785,7 +2771,7 @@ GS 2021.067
 
 01.04.2022
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 geändert
 
@@ -2855,7 +2841,7 @@ GS 2022.043
 
 01.04.2022
 
-§ 61 Abs. 1, lit. a.
+§ 61 Abs. 1, Bst. a.
 
 geändert
 
@@ -2865,7 +2851,7 @@ GS 2022.043
 
 01.04.2022
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 geändert
 
@@ -2885,7 +2871,7 @@ GS 2022.043
 
 01.04.2022
 
-§ 64 Abs. 2, lit. b.
+§ 64 Abs. 2, Bst. b.
 
 geändert
 
@@ -2922,7 +2908,7 @@ Publiziert mit
 
 01.04.2022
 
-§ 65 Abs. 2, lit. c.
+§ 65 Abs. 2, Bst. c.
 
 geändert
 
@@ -2938,6 +2924,66 @@ Inhalt geändert
 
 GS 2022.043
 
+30.06.2022
+
+01.01.2023
+
+§ 59 Abs. 1
+
+aufgehoben
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+§ 59 Abs. 2
+
+geändert
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+§ 59 Abs. 2, Bst. d.
+
+geändert
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+§ 59 Abs. 2, Bst. e.
+
+eingefügt
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+§ 59 Abs. 3
+
+geändert
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -2946,7 +2992,7 @@ GS 32.58
 
 29
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -2987,7 +3033,7 @@ geändert
 
 GS 2014.099
 
-§ 6 Abs. 3, lit. a.
+§ 6 Abs. 3, Bst. a.
 
 10.04.2014
 
@@ -3037,7 +3083,7 @@ geändert
 
 GS 2014.099
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -3047,7 +3093,7 @@ geändert
 
 GS 2014.099
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -3057,7 +3103,7 @@ geändert
 
 GS 2014.099
 
-§ 12 Abs. 1, lit. c.
+§ 12 Abs. 1, Bst. c.
 
 10.04.2014
 
@@ -3067,7 +3113,7 @@ geändert
 
 GS 2014.099
 
-§ 12 Abs. 1, lit. d.
+§ 12 Abs. 1, Bst. d.
 
 10.04.2014
 
@@ -3077,7 +3123,7 @@ geändert
 
 GS 2014.099
 
-§ 12 Abs. 1, lit. e.
+§ 12 Abs. 1, Bst. e.
 
 10.04.2014
 
@@ -3087,7 +3133,7 @@ geändert
 
 GS 2014.099
 
-§ 12 Abs. 1, lit. f.
+§ 12 Abs. 1, Bst. f.
 
 10.04.2014
 
@@ -3117,7 +3163,7 @@ geändert
 
 GS 2014.099
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -3127,7 +3173,7 @@ geändert
 
 GS 2014.099
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -3137,7 +3183,7 @@ geändert
 
 GS 2014.099
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 10.04.2014
 
@@ -3177,7 +3223,7 @@ geändert
 
 GS 2014.099
 
-§ 14 Abs. 1, lit. a.
+§ 14 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -3187,7 +3233,7 @@ geändert
 
 GS 2014.099
 
-§ 14 Abs. 1, lit. b.
+§ 14 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -3237,7 +3283,7 @@ eingefügt
 
 GS 2014.099
 
-§ 16a Abs. 3, lit. f.bis
+§ 16a Abs. 3, Bst. f.bis
 
 01.06.2017
 
@@ -3277,7 +3323,7 @@ geändert
 
 GS 2017.083
 
-§ 17 Abs. 5, lit. f.
+§ 17 Abs. 5, Bst. f.
 
 28.09.2017
 
@@ -3287,7 +3333,7 @@ geändert
 
 GS 2017.083
 
-§ 17 Abs. 5, lit. g.
+§ 17 Abs. 5, Bst. g.
 
 28.09.2017
 
@@ -3307,7 +3353,7 @@ geändert
 
 GS 2014.099
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 10.02.2011
 
@@ -3317,7 +3363,7 @@ geändert
 
 wg. GS 37.1165
 
-§ 20 Abs. 1, lit. a.
+§ 20 Abs. 1, Bst. a.
 
 13.01.2022
 
@@ -3327,7 +3373,7 @@ geändert
 
 GS 2022.043
 
-§ 20 Abs. 1, lit. c.
+§ 20 Abs. 1, Bst. c.
 
 22.02.2001
 
@@ -3414,7 +3460,7 @@ geändert
 
 GS 2014.099
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -3424,7 +3470,7 @@ geändert
 
 GS 2014.099
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 22.10.2020
 
@@ -3434,7 +3480,7 @@ aufgehoben
 
 GS 2021.001
 
-§ 27 Abs. 1, lit. b.
+§ 27 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -3464,7 +3510,7 @@ geändert
 
 GS 2014.099
 
-§ 29 Abs. 1, lit. b.
+§ 29 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -3474,7 +3520,7 @@ geändert
 
 GS 2014.099
 
-§ 30 Abs. 1, lit. a.
+§ 30 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -3484,7 +3530,7 @@ geändert
 
 GS 2014.099
 
-§ 30 Abs. 1, lit. b.
+§ 30 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -3494,7 +3540,7 @@ geändert
 
 GS 2014.099
 
-§ 30 Abs. 1, lit. e.
+§ 30 Abs. 1, Bst. e.
 
 10.04.2014
 
@@ -3684,7 +3730,7 @@ geändert
 
 GS 37.382
 
-§ 44 Abs. 3, lit. c.
+§ 44 Abs. 3, Bst. c.
 
 01.06.2017
 
@@ -3871,7 +3917,7 @@ geändert
 
 GS 2014.099
 
-§ 48 Abs. 2, lit. a.
+§ 48 Abs. 2, Bst. a.
 
 10.04.2014
 
@@ -3881,7 +3927,7 @@ geändert
 
 GS 2014.099
 
-§ 48 Abs. 2, lit. b.
+§ 48 Abs. 2, Bst. b.
 
 10.04.2014
 
@@ -3971,7 +4017,7 @@ geändert
 
 GS 2014.099
 
-§ 51 Abs. 2, lit. a.
+§ 51 Abs. 2, Bst. a.
 
 10.04.2014
 
@@ -4181,7 +4227,7 @@ geändert
 
 GS 2014.099
 
-§ 58 Abs. 3, lit. a.
+§ 58 Abs. 3, Bst. a.
 
 10.04.2014
 
@@ -4208,7 +4254,7 @@ Wirkung
 
 Publiziert mit
 
-§ 58 Abs. 3, lit. b.
+§ 58 Abs. 3, Bst. b.
 
 10.04.2014
 
@@ -4218,7 +4264,57 @@ geändert
 
 GS 2014.099
 
-§ 60 Abs. 1, lit. abis.
+§ 59 Abs. 1
+
+30.06.2022
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.088
+
+§ 59 Abs. 2
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.088
+
+§ 59 Abs. 2, Bst. d.
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.088
+
+§ 59 Abs. 2, Bst. e.
+
+30.06.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.088
+
+§ 59 Abs. 3
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.088
+
+§ 60 Abs. 1, Bst. abis.
 
 10.04.2014
 
@@ -4238,7 +4334,7 @@ geändert
 
 GS 2014.099
 
-§ 61 Abs. 1, lit. a.
+§ 61 Abs. 1, Bst. a.
 
 10.02.2011
 
@@ -4248,7 +4344,7 @@ geändert
 
 wg. GS 37.1165
 
-§ 61 Abs. 1, lit. a.
+§ 61 Abs. 1, Bst. a.
 
 13.01.2022
 
@@ -4258,7 +4354,7 @@ geändert
 
 GS 2022.043
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 28.10.2010
 
@@ -4268,7 +4364,7 @@ geändert
 
 GS 37.382
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -4278,7 +4374,7 @@ geändert
 
 GS 2014.099
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 15.06.2017
 
@@ -4288,7 +4384,7 @@ geändert
 
 GS 2017.077
 
-§ 61 Abs. 1, lit. b.
+§ 61 Abs. 1, Bst. b.
 
 13.01.2022
 
@@ -4328,7 +4424,7 @@ eingefügt
 
 GS 2014.099
 
-§ 62 Abs. 1, lit. a.
+§ 62 Abs. 1, Bst. a.
 
 28.10.2010
 
@@ -4338,7 +4434,7 @@ geändert
 
 GS 37.382
 
-§ 62 Abs. 1, lit. a.
+§ 62 Abs. 1, Bst. a.
 
 01.06.2017
 
@@ -4348,7 +4444,7 @@ geändert
 
 GS 2017.063
 
-§ 62 Abs. 1, lit. b.
+§ 62 Abs. 1, Bst. b.
 
 28.10.2010
 
@@ -4358,7 +4454,7 @@ geändert
 
 GS 37.382
 
-§ 62 Abs. 1, lit. b.
+§ 62 Abs. 1, Bst. b.
 
 01.06.2017
 
@@ -4368,7 +4464,7 @@ geändert
 
 GS 2017.063
 
-§ 62 Abs. 1, lit. c.
+§ 62 Abs. 1, Bst. c.
 
 01.06.2017
 
@@ -4378,7 +4474,7 @@ aufgehoben
 
 GS 2017.063
 
-§ 62 Abs. 1, lit. e.
+§ 62 Abs. 1, Bst. e.
 
 15.06.2017
 
@@ -4388,7 +4484,7 @@ geändert
 
 GS 2017.077
 
-§ 62 Abs. 1, lit. f.
+§ 62 Abs. 1, Bst. f.
 
 15.06.2017
 
@@ -4398,7 +4494,7 @@ eingefügt
 
 GS 2017.077
 
-§ 62 Abs. 2, lit. c.
+§ 62 Abs. 2, Bst. c.
 
 01.06.2017
 
@@ -4418,7 +4514,7 @@ geändert
 
 GS 34.181
 
-§ 64 Abs. 2, lit. b.
+§ 64 Abs. 2, Bst. b.
 
 10.02.2011
 
@@ -4428,7 +4524,7 @@ geändert
 
 GS 37.1165
 
-§ 64 Abs. 2, lit. b.
+§ 64 Abs. 2, Bst. b.
 
 13.01.2022
 
@@ -4458,7 +4554,7 @@ Titel geändert
 
 GS 2022.043
 
-§ 65 Abs. 2, lit. a.
+§ 65 Abs. 2, Bst. a.
 
 10.04.2014
 
@@ -4468,7 +4564,7 @@ geändert
 
 GS 2014.099
 
-§ 65 Abs. 2, lit. b.
+§ 65 Abs. 2, Bst. b.
 
 22.02.2001
 
@@ -4478,7 +4574,7 @@ geändert
 
 GS 34.181
 
-§ 65 Abs. 2, lit. b.
+§ 65 Abs. 2, Bst. b.
 
 10.04.2014
 
@@ -4488,7 +4584,7 @@ geändert
 
 GS 2014.099
 
-§ 65 Abs. 2, lit. c.
+§ 65 Abs. 2, Bst. c.
 
 10.04.2014
 
@@ -4498,7 +4594,7 @@ geändert
 
 GS 2014.099
 
-§ 65 Abs. 2, lit. c.
+§ 65 Abs. 2, Bst. c.
 
 13.01.2022
 
@@ -4508,7 +4604,7 @@ geändert
 
 GS 2022.043
 
-§ 65 Abs. 2, lit. d.
+§ 65 Abs. 2, Bst. d.
 
 10.02.2011
 
@@ -4568,6 +4664,23 @@ geändert
 
 GS 2014.099
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+33
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 10.04.2014
@@ -4618,23 +4731,6 @@ Inhalt geändert
 
 GS 2021.001
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-33
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 20.05.2021
@@ -4655,6 +4751,16 @@ Inhalt geändert
 
 GS 2022.043
 
+Anhang 1
+
+30.06.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -4674,7 +4780,10 @@ GS-Nr.
 
 32.58
 
-Erlassdatum 21.11.1994 (91/294, Erlass Landratsgesetz)
+Erlassdatum
+
+21.11.1994 (91/294, Erlass Landratsgesetz)
+
 In Kraft seit
 
 01.07.1995
@@ -4688,18 +4797,44 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-13.01.2022 2022.043 01.04.2022 2018/158, Einführung des Jobsharing-Modells
+30.06.2022 2022.088
+
+01.01.2023 2022/198, Publikationsgesetz für den Kanton
+Basel-Landschaft
+
+13.01.2022 2022.043
+
+01.04.2022 2018/158, Einführung des Jobsharing-Modells
 Ombudsperson
-20.05.2021 2021.067 23.07.2021 2021/159, Abstimmungen in Abwesenheit bei
+
+20.05.2021 2021.067
+
+23.07.2021 2021/159, Abstimmungen in Abwesenheit bei
 Krisensituationen
-22.10.2020 2021.001 01.01.2021 2015/203, Streichung Proporz
-28.09.2017 2017.083 01.01.2018 2017/007, RVOG
-15.06.2017 2017.077 01.01.2018 2016/212, Gesetz über die Beteiligungen
-01.06.2017 2017.063 01.01.2018 2015/435, Stärkung finanzielle Steuerung
-10.04.2014 2014.099 01.07.2015 2012/018, Parlamentsreform und
+
+22.10.2020 2021.001
+
+01.01.2021 2015/203, Streichung Proporz
+
+28.09.2017 2017.083
+
+01.01.2018 2017/007, RVOG
+
+15.06.2017 2017.077
+
+01.01.2018 2016/212, Gesetz über die Beteiligungen
+
+01.06.2017 2017.063
+
+01.01.2018 2015/435, Stärkung finanzielle Steuerung
+
+10.04.2014 2014.099
+
+01.07.2015 2012/018, Parlamentsreform und
 Beteiligungssteuerung
+
 03.11.2011
 
 37.819
@@ -4726,6 +4861,10 @@ Planungsinstrumente/Berichtswesen
 
 01.01.2011 2008/148, EG StPO
 
+1/2
+
+Vademecum SGS 131
+
 10.12.2008
 
 36.1124
@@ -4737,9 +4876,6 @@ Planungsinstrumente/Berichtswesen
 34.514
 
 01.07.2002 2001/295, Mitwirkungsrechte Kanton
-1/2
-
-Vademecum SGS 131
 
 20.09.2001
 
