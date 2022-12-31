@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
 title: "Ordinanza del 23 settembre 2011 sul registro fondiario (ORF)"
 short: "ORF"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2011-667-20200701-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2011-667-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sul registro fondiario
 
 (ORF)
 
-del 23 settembre 2011 (Stato 1° luglio 2020)
+del 23 settembre 2011 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 943 capoverso 2, 945 capoverso 2, 949 capoverso 1,<br>949*a* capoverso 2, 962 capoverso 3, 967 capoverso 3, 970 capoverso 3, <br>977 capoverso 3 e l’articolo 18 capoverso 2 del titolo finale del Codice civile[^1] (CC);<br>visto l’articolo 102 lettera b della legge del 3 ottobre 2003[^2] sulla fusione (LFus);<br>visti gli articoli 5, 6, 13 capoversi 1–4 e 24 capoverso 2 della legge del 5 ottobre 2007[^3] sulla geoinformazione (LGI),
+visti gli articoli 943 capoverso 2, 945 capoverso 2, 949 capoverso 1, 949*a* capoverso 2, 949*c*, 962 capoverso 3, 967 capoverso 3, 970 capoverso 3, 977 capoverso 3 e l’articolo 18 capoverso 2 del titolo finale del Codice civile (CC)[^1]; <br>visto l’articolo 102 lettera b della legge del 3 ottobre 2003[^2] sulla fusione (LFus); <br>visti gli articoli 5, 6, 13 capoversi 1–4 e 24 capoverso 2 della legge del 5 ottobre 2007[^3] sulla geoinformazione (LGI),[^4]
 
 ordina:
 
@@ -36,7 +36,9 @@ La presente ordinanza disciplina:
 - b. la struttura, il contenuto e gli effetti giuridici del registro fondiario;
 - c. la comunicazione elettronica con l’ufficio del registro fondiario;
 - d. la procedura d’iscrizione, modifica e cancellazione di diritti reali immobiliari, nonché di annotazioni e menzioni;
-- e. il rilascio di informazioni e la consultazione del registro fondiario.
+- e. il rilascio di informazioni e la consultazione del registro fondiario;
+- f.[^5] l’identificazione in base al numero AVS di persone fisiche titolari di diritti immobiliari;
+- g.[^6] la ricerca di fondi su scala nazionale da parte delle autorità abilitate.
 
 ###### Art. 2 Definizioni
 
@@ -47,7 +49,7 @@ Nella presente ordinanza si intende per:
 - c. *libro mastro*: insieme di tutti i dati relativi ai diritti reali giuridicamente efficaci e a quelli cancellati, alle annotazioni e alle menzioni inerenti i fondi iscritti nel registro fondiario;
 - d. *foglio del libro mastro*: raccolta di tutti i dati concernenti i diritti reali giuridicamente efficaci e quelli cancellati, le annotazioni e le menzioni relative a un determinato fondo del libro mastro;
 - e. *libro giornale*: protocollo cronologico concernente il trattamento delle operazioni, segnatamente le notificazioni per l’iscrizione, la modifica e la cancellazione nel registro fondiario, nonché l’intavolazione di un fondo nel registro fondiario, la cancellazione dal registro fondiario, la modifica dei confini di un fondo e l’iscrizione di creditori in caso di diritti di pegno;
-- f. *piano per il registro fondiario*: estratto allestito sulla base dei dati della misurazione ufficiale conformemente all’articolo 7 dell’ordinanza del 18 novembre 1992[^4] concernente la misurazione ufficiale (OMU);
+- f. *piano per il registro fondiario*: estratto allestito sulla base dei dati della misurazione ufficiale conformemente all’articolo 7 dell’ordinanza del 18 novembre 1992[^7] concernente la misurazione ufficiale (OMU);
 - g. *documenti giustificativi*: termine collettivo per documenti quali la notificazione per l’iscrizione nel registro fondiario, l’attestazione del titolo giuridico nonché i documenti allegati, in particolare le procure, le dichiarazioni attestanti il consenso e le autorizzazioni.
 
 ###### Art. 3 Equivalenza delle forme
@@ -59,11 +61,11 @@ Qualora la presente ordinanza non disponga altrimenti, le seguenti forme cartace
 - a.
   forma scritta:
   - 1. documento cartaceo provvisto di firma autografa,
-  - 2. documento elettronico provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> del Codice delle obbligazioni[^5] (CO);
+  - 2. documento elettronico provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> del Codice delle obbligazioni[^8] (CO);
 - b.
   atto pubblico:
   - 1. documento cartaceo redatto secondo il diritto cantonale,
-  - 2.[^6] documento elettronico redatto secondo l’ordinanza del 8 dicembre 2017[^7] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE);
+  - 2.[^9] documento elettronico redatto secondo l’ordinanza del 8 dicembre 2017[^10] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE);
 - c.
   autenticazione:
   - 1. autenticazione su carta allestita in base al diritto cantonale,
@@ -93,7 +95,7 @@ L’organizzazione degli uffici del registro fondiario e la tenuta di quest’ul
 
 ###### Art. 6 Alta vigilanza della Confederazione
 
-<sup>1</sup> L’Ufficio federale per il diritto del registro fondiario e del diritto fondiario (UFRF), presso l’Ufficio federale di giustizia, esercita l’alta vigilanza sulla tenuta del registro fondiario nei Cantoni e sulle organizzazioni private incaricate di realizzare compiti di cui all’articolo 949*d* CC.[^8]
+<sup>1</sup> L’Ufficio federale per il diritto del registro fondiario e del diritto fondiario (UFRF), presso l’Ufficio federale di giustizia, esercita l’alta vigilanza sulla tenuta del registro fondiario nei Cantoni e sulle organizzazioni private incaricate di realizzare compiti di cui all’articolo 949*d* CC.[^11]
 
 <sup>2</sup> Elabora il catalogo dei dati per il registro fondiario e prepara l’allestimento di modelli di dati e di interfacce uniformi per la tenuta del registro fondiario.
 
@@ -116,7 +118,7 @@ Può in particolare:
 
 Tutte le autorità cantonali notificano all’UFRF immediatamente e gratuitamente le proprie decisioni riguardanti i ricorsi in materia di registro fondiario.
 
-## Capitolo 3: Tenuta, contenuto ed effetti giuridici del registro fondiario
+## Capitolo 3: Tenuta e contenuto del registro fondiario[^12]
 
 ###### Art. 8 Tenuta del registro fondiario
 
@@ -151,11 +153,11 @@ I dati del foglio del libro mastro, assieme alle rispettive osservazioni giuridi
 
 <sup>2</sup> La tenuta del giornale può essere collegata a un controllo delle pratiche.
 
-###### Art. 11 Registro dei proprietari
+###### Art. 11 Registro dei proprietari del registro fondiario cartaceo[^13]
 
 Il registro dei proprietari del registro fondiario cartaceo contiene i nomi dei proprietari in ordine alfabetico e la designazione dei fondi di loro proprietà.
 
-###### Art. 12 Registro dei creditori
+###### Art. 12 Registro dei creditori del registro fondiario cartaceo[^14]
 
 <sup>1</sup>
 
@@ -166,7 +168,11 @@ Su richiesta dell’avente diritto, nel registro dei creditori del registro fond
 
 <sup>2</sup> Invece che nel registro dei creditori, tali creditori possono essere iscritti sul foglio del libro mastro alla rubrica «Diritti di pegno».
 
-###### Art. 13 Registri ausiliari
+###### Art. 12a[^15] Registro degli identificatori di persone del registro fondiario informatizzato
+
+Il registro degli identificatori di persone del registro fondiario informatizzato è disciplinato nel capitolo 4*a*.
+
+###### Art. 13 Altri registri ausiliari[^16]
 
 <sup>1</sup> L’ufficio del registro fondiario può tenere elenchi relativi agli indirizzi degli aventi diritto e altri registri ausiliari quali elenchi stradali e registri di edifici.
 
@@ -255,7 +261,7 @@ I seguenti diritti sono intavolati come fondi nel registro fondiario su richiest
 - a.
   diritti per sé stanti e permanenti relativi a fondi:
   - 1. servitù come diritti di superficie e diritti di sorgente costituiti per trent’anni almeno o per un tempo indeterminato e trasferibili (art. 943 cpv. 1 n. 2 CC),
-  - 2. diritti d’acqua sopra acque pubbliche concessi per trent’anni almeno (art. 59 della L del 22 dic. 1916[^9] sulle forze idriche);
+  - 2. diritti d’acqua sopra acque pubbliche concessi per trent’anni almeno (art. 59 della L del 22 dic. 1916[^17] sulle forze idriche);
 - b. miniere.
 
 <sup>2</sup> L’intavolazione avviene mediante apertura di un foglio nel libro mastro e descrizione del fondo, con l’indicazione della designazione del fondo serviente ed eventualmente la durata di tale diritto.
@@ -295,6 +301,67 @@ Il foglio del libro mastro della quota da intavolare contiene i seguenti dati:
 - b. in caso di comproprietà: la quota del fondo di base;
 - c. in caso di proprietà per piani: la designazione della proprietà come proprietà per piani e la quota di valore.
 
+## Capitolo 4a:[^18] Identificazione in base al numero AVS di persone fisiche titolari di diritti immobiliari
+
+###### Art. 23a Registro degli identificatori di persone
+
+<sup>1</sup> Ogni persona fisica titolare di un diritto immobiliare che risulta dal libro mastro è iscritta con il proprio numero AVS nel registro degli identificatori di persone del registro fondiario informatizzato. Il numero AVS non figura né nel libro mastro né nel libro giornale né nei registri ausiliari di cui all’articolo 13.
+
+<sup>2</sup> Le iscrizioni del registro degli identificatori di persone sono collegate con le corrispondenti iscrizioni del libro mastro. A scopo d’identificazione possono essere collegate con le iscrizioni dei registri ausiliari di cui all’articolo 13.
+
+<sup>3</sup>
+
+Il registro degli identificatori di persone contiene, per ogni persona iscritta:
+
+- a. il cognome e, se divergente, il cognome da nubile o celibe, i nomi, la data di nascita, il luogo di nascita, il sesso e la cittadinanza;
+- b. il numero AVS;
+- c. lo stato dell’attribuzione del numero AVS;
+- d. la referenza tecnica necessaria al collegamento con il libro mastro, i registri ausiliari di cui all’articolo 13 e le fonti di dati.
+
+###### Art. 23b Fonti di dati
+
+L’ufficio del registro fondiario estrae i dati necessari per l’attribuzione del numero AVS e i dati di cui all’articolo 23*a* capoverso 3 lettere a e b:
+
+- a. dal registro degli assicurati tenuto dall'Ufficio centrale di compensazione (UCC), secondo una delle procedure di cui all’articolo 134<sup>quarter</sup> capoversi 2–4 dell’ordinanza del 31 ottobre 1947[^19] sull’assicurazione per la vecchiaia e i superstiti (OAVS);
+- b. dai sistemi cantonali che confrontano periodicamente i loro dati con l’UCC.
+
+###### Art. 23c Attribuzione del numero AVS nella procedura di trattamento
+
+<sup>1</sup> Nella procedura di trattamento l’ufficio del registro fondiario attribuisce a una persona il suo numero AVS nel registro degli identificatori di persone non appena ha identificato tale persona in modo sufficientemente sicuro.
+
+<sup>2</sup> A tal fine interroga le fonti di dati inserendo i dati di cui all’articolo 51 capoverso 1 lettera a di cui dispone.
+
+<sup>3</sup>
+
+Se, interrogando le fonti di dati, non può identificare l’interessato in modo sufficientemente sicuro, effettua ulteriori accertamenti. Può:
+
+- a. chiedere all’interessato di fornire informazioni su tutti i fatti e di produrre i documenti giustificativi idonei e necessari per attribuire il numero AVS in modo univoco;
+- b. verificare individualmente il numero AVS in collaborazione con l’UCC (art. 134<sup>quarter</sup> cpv. 4 e 5 OAVS[^20]).
+
+<sup>4</sup> Se constata che l’UCC non ha ancora assegnato un numero AVS alla persona interessata, gli chiede di farlo.
+
+<sup>5</sup> Se non può identificare la persona interessata in modo sufficientemente sicuro o attribuirle un numero AVS, lo annota nel registro degli identificatori di persone. L’attribuzione successiva del numero AVS è possibile in qualsiasi momento.
+
+<sup>6</sup> La prosecuzione e la conclusione della procedura di trattamento sono indipendenti dall’attribuzione del numero AVS.
+
+###### Art. 23d Verifica periodica
+
+<sup>1</sup> L’ufficio del registro fondiario riprende nel registro degli identificatori di persone i risultati delle verifiche periodiche della correttezza dei numeri AVS effettuate dall’UCC (art. 134<sup>quinquies</sup> cpv. 3 OAVS[^21]).
+
+<sup>2</sup> Eccettuata la cancellazione dei numeri AVS annullati dall’UCC, l’aggiornamento dei dati del registro degli identificatori di persone è effettuato automaticamente.
+
+<sup>3</sup> Se l’UCC annulla un numero AVS, l’ufficio del registro fondiario cancella la relativa attribuzione del numero AVS nel registro degli identificatori di persone e procede a una nuova attribuzione.
+
+<sup>4</sup> In caso di nuova attribuzione o di incertezze l’ufficio del registro fondiario procede conformemente all’articolo 23*c* capoversi 3–5.
+
+###### Art. 23e Dettagli tecnici
+
+Il DFGP e il DDPS definiscono di comune accordo i dettagli tecnici, in particolare:
+
+- a. le interfacce con l’UCC;
+- b. le procedure di ripresa e aggiornamento dei dati;
+- c. la protocollazione della ripresa e dell’aggiornamento dei dati.
+
 ## Capitolo 5: Trascrizione e chiusura di un foglio del libro mastro
 
 ###### Art. 24 Trascrizione nel registro fondiario cartaceo
@@ -320,40 +387,42 @@ Anche senza far valere un interesse, ognuno ha diritto di ottenere informazioni 
 - c.
   le menzioni, eccezion fatta per:
   - 1. i blocchi del registro fondiario di cui agli articoli 55 capoverso 1 e 56,
-  - 2. le restrizioni del diritto di alienazione destinate a garantire lo scopo di previdenza di cui all’articolo 30*e* capoverso 2 della legge federale del 25 giugno 1982[^10] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),
+  - 2. le restrizioni del diritto di alienazione destinate a garantire lo scopo di previdenza di cui all’articolo 30*e* capoverso 2 della legge federale del 25 giugno 1982[^22] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),
   - 3. le restrizioni della proprietà miranti a conservare la destinazione previste dalle norme federali e cantonali che promuovono la costruzione di abitazioni e le abitazioni in proprietà,
   - 4. le restrizioni della proprietà aventi carattere di diritto di pegno e basate sul diritto cantonale.
 
 <sup>2</sup> Le informazioni e gli estratti possono essere rilasciati soltanto in relazione con un fondo determinato.
 
-###### Art. 27 Accesso elettronico[^11]
+###### Art. 27 Accesso elettronico[^23]
 
-<sup>1</sup> I Cantoni possono prevedere di rendere pubblico l’accesso per via elettronica ai dati del libro mastro consultabili senza far valere un interesse secondo l’articolo 26 capoverso 1 lettera a.[^12]
+<sup>1</sup> I Cantoni possono prevedere di rendere pubblico l’accesso per via elettronica ai dati del libro mastro consultabili senza far valere un interesse secondo l’articolo 26 capoverso 1 lettera a.[^24]
 
 <sup>2</sup> Essi garantiscono che i dati possano essere richiamati soltanto in relazione con un fondo determinato e che i sistemi d’informazione siano protetti dalle interrogazioni in serie.
 
-<sup>3</sup> ... [^13]
+<sup>3</sup> ...[^25]
 
 <sup>4</sup> I Cantoni mettono a disposizione i dati per il tramite dell’interfaccia di cui all’articolo 949*a* capoverso 3 CC.
 
-###### Art. 28[^14] Accesso elettronico ampliato: diritto d’accesso
+###### Art. 28[^26] Accesso elettronico ampliato: diritto d’accesso
 
 <sup>1</sup>
 
 I Cantoni possono prevedere di consentire l’accesso per via elettronica ai dati del libro mastro, del libro giornale e dei registri ausiliari alle persone e autorità seguenti senza che nel singolo caso debbano far valere un interesse:
 
 - a. i pubblici ufficiali e i loro ausiliari, gli ingegneri geometri iscritti nel registro dei geometri e i loro ausiliari, le autorità fiscali e altre autorità federali, cantonali e comunali, ai dati necessari per l’adempimento dei loro compiti legali;
-- b. le banche, le casse pensioni, le assicurazioni e le istituzioni riconosciute dalla Confederazione ai sensi dell’articolo 76 capoverso 1 lettera a della legge federale del 4 ottobre 1991[^15] sul diritto fondiario rurale (LDFR) nonché la Società svizzera di credito alberghiero secondo la legge federale del 20 giugno 2003[^16] sulla promozione del credito alberghiero, ai dati necessari per l’adempimento dei loro compiti in materia di ipoteche;
+- b.[^27] le banche, gli istituti di previdenza, le assicurazioni e le istituzioni riconosciute dalla Confederazione ai sensi dell’articolo 76 capoverso 1 lettera a della legge federale del 4 ottobre 1991[^28] sul diritto fondiario rurale (LDFR) nonché la Società svizzera di credito alberghiero secondo la legge federale del 20 giugno 2003[^29] sulla promozione del credito alberghiero, ai dati necessari per l’adempimento dei loro compiti in materia di ipoteche;
+- b<sup>bis</sup>.[^30] gli istituti di previdenza, ai dati necessari per la garanzia dello scopo di previdenza di cui all’articolo 30*e* capoverso 2 LPP[^31];
 - c. gli avvocati iscritti nel registro degli avvocati, ai dati necessari all’esercizio della loro attività professionale in riferimento ad affari riguardanti fondi;
 - d.
   altre persone, ai dati dei fondi:
   - 1. loro appartenenti,
   - 2. sui quali hanno diritti, se tali dati sono necessari all’esercizio della loro attività o dei loro diritti;
 - e. gli amministratori immobiliari autorizzati all’accesso dalle persone di cui alla lettera d, in quanto ausiliari di questi ultimi.
+- [tab] <sup>2</sup> I Cantoni possono concedere l’accesso ai documenti giustificativi soltanto agli aventi diritto di cui al capoverso 1 lettere a e d numero 1. Adottano misure volte a garantire il rispetto dell’articolo 949*b* capoverso 2 CC e la confidenzialità dei documenti giustificativi.[^32]
 
-<sup>2</sup> I Cantoni possono concedere l’accesso ai documenti giustificativi soltanto agli aventi diritto di cui al capoverso 1 lettera a e lettera d numero 1. Adottano misure a tutela della confidenzialità dei documenti giustificativi.
+<sup>3</sup> Sono esclusi dall’accesso i documenti allegati per l’identificazione secondo l’articolo 51 capoverso 1 lettera a.[^33]
 
-###### Art. 29[^17] Accesso elettronico ampliato: modalità
+###### Art. 29[^34] Accesso elettronico ampliato: modalità
 
 <sup>1</sup>
 
@@ -368,7 +437,7 @@ I Cantoni disciplinano le modalità dell’accesso elettronico ampliato, in part
 
 <sup>2</sup> Pubblicano i diritti d’accesso in una forma adeguata.
 
-###### Art. 30[^18] Accesso elettronico ampliato: protocollo, revoca del diritto d’accesso in caso di abuso
+###### Art. 30[^35] Accesso elettronico ampliato: protocollo, revoca del diritto d’accesso in caso di abuso
 
 <sup>1</sup> Gli accessi elettronici ampliati sono protocollati automaticamente dal sistema. I protocolli contengono almeno le seguenti indicazioni: l’identità e la funzione della persona o dell’autorità che accede al sistema nonché il numero del fondo e il momento dell’accesso. I protocolli sono conservati per due anni.
 
@@ -378,9 +447,9 @@ I Cantoni disciplinano le modalità dell’accesso elettronico ampliato, in part
 
 <sup>4</sup> Il Cantone o l’organizzazione privata incaricata che constata un trattamento illecito di dati, in particolare un accesso non autorizzato ai dati, revoca senza indugio il diritto d’accesso.
 
-###### Art. 30a[^19] Rilevazione dei dati a scopo statistico
+###### Art. 30a[^36] Rilevazione dei dati a scopo statistico
 
-Gli obblighi di collaborare da parte degli uffici del registro fondiario in occasione delle rilevazioni dell’Ufficio federale di statistica sono retti dalla legge del 9 ottobre 1992[^20] sulla statistica federale e dalle pertinenti disposizioni esecutive.
+Gli obblighi di collaborare da parte degli uffici del registro fondiario in occasione delle rilevazioni dell’Ufficio federale di statistica sono retti dalla legge del 9 ottobre 1992[^37] sulla statistica federale e dalle pertinenti disposizioni esecutive.
 
 ###### Art. 31 Contenuto degli estratti del registro fondiario
 
@@ -403,13 +472,13 @@ L’estratto contiene inoltre:
 
 <sup>5</sup> Possono essere allestiti estratti anche dal libro giornale, dai registri ausiliari e dai documenti giustificativi.
 
-###### Art. 32[^21] Allestimento di estratti ufficiali
+###### Art. 32[^38] Allestimento di estratti ufficiali
 
 <sup>1</sup> Gli estratti cartacei del registro fondiario informatizzato sono stampe dei dati presenti nel sistema e sono autenticati dalla persona competente dell’ufficio del registro fondiario mediante l’apposizione di data e firma.
 
 <sup>2</sup> Gli estratti cartacei dal registro fondiario cartaceo sono allestiti sotto forma di copie o trascrizioni e sono autenticati dalla persona competente dell’ufficio del registro fondiario mediante l’apposizione di data e firma. Se la situazione non richiede altrimenti, gli estratti allestiti come copie di un foglio del libro mastro possono riportare anche dati cancellati.
 
-<sup>3</sup> L’allestimento di estratti ufficiali elettronici del registro fondiario informatizzato è retto dall’OAPuE[^22].
+<sup>3</sup> L’allestimento di estratti ufficiali elettronici del registro fondiario informatizzato è retto dall’OAPuE[^39].
 
 <sup>4</sup> I Cantoni possono offrire estratti ufficiali elettronici del registro fondiario cartaceo. L’allestimento è retto dall’OAPuE.
 
@@ -420,6 +489,162 @@ L’ufficio del registro fondiario può rilasciare a scopo informativo stampe no
 ###### Art. 34 Pubblicazione elettronica dei trapassi di proprietà
 
 I Cantoni possono rendere accessibili al pubblico in forma elettronica i dati destinati alla pubblicazione secondo l’articolo 970*a* capoverso 1 CC.
+
+## Capitolo 6a:[^40] Ricerca di fondi su scala nazionale da parte delle autorità abilitate
+
+###### Art. 34a Principio
+
+La ricerca di fondi su scala nazionale serve alle autorità federali, cantonali e comunali che ne hanno bisogno per adempiere i loro compiti (autorità abilitate) per reperire i fondi su cui una persona designata secondo l’articolo 90 capoverso 1 vanta diritti in virtù del libro mastro del registro fondiario informatizzato.
+
+###### Art. 34b Servizio di ricerca di fondi su scala nazionale
+
+<sup>1</sup> L’UFRF gestisce un servizio di ricerca di fondi su scala nazionale (servizio di ricerca di fondi).
+
+<sup>2</sup> Il servizio di ricerca di fondi riceve le interrogazioni delle autorità abilitate mediante una maschera di ricerca elettronica o un’interfaccia. Confronta le interrogazioni con i dati giuridicamente efficaci del libro mastro disponibili elettronicamente al momento dell’interrogazione nonché con i dati del registro degli identificatori di persone in tutti i Cantoni e fornisce i risultati della ricerca.
+
+<sup>3</sup> Per utilizzare l’interfaccia di cui al capoverso 2, le autorità abilitate necessitano dell’autorizzazione dell’UFRF.
+
+<sup>4</sup> Il servizio di ricerca di fondi non tiene dati del registro fondiario.
+
+<sup>5</sup>
+
+Per sgravare i server dei Cantoni da interrogazioni ridondanti, il servizio di ricerca di fondi tiene un indice di ricerca. Quest’ultimo contiene:
+
+- a. le informazioni necessarie per identificare l’ufficio del registro fondiario competente;
+- b.
+  in una forma che consenta al servizio di ricerca di constatare se in un sistema di registro fondiario vi siano risposte positive a un’interrogazione, ma che non permetta di stabilire un ulteriore riferimento a una persona (forma pseudonimizzata):
+  - 1. i dati di cui all’articolo 90 capoverso 1,
+  - 2. per le persone fisiche, inoltre il numero AVS.
+
+<sup>6</sup> Per permettere di tenere la statistica delle attribuzioni, l’indice di ricerca contiene lo stato dell’attribuzione del numero AVS secondo l’articolo 23*c* capoverso 5.
+
+<sup>7</sup>
+
+Il DFGP e il DDPS definiscono di comune accordo i dettagli per l’uso dell’interfaccia; stabiliscono in particolare:
+
+- a. i requisiti tecnici che devono essere soddisfatti;
+- b. le informazioni da allegare alla domanda.
+
+###### Art. 34c Accesso del servizio di ricerca di fondi ai dati giuridicamente efficaci iscritti nel libro mastro e ai dati del registro degli identificatori di persone nonché trasmissione dei dati all’indice di ricerca
+
+<sup>1</sup> I Cantoni consentono al servizio di ricerca di fondi di accedere ai loro dati giuridicamente efficaci iscritti nel libro mastro e ai dati del registro degli identificatori di persone per il tramite di un’interfaccia ai sensi dell’articolo 949*a* capoverso 3 CC.
+
+<sup>2</sup> Provvedono affinché tali dati siano consultabili immediatamente. Assicurano l’operatività e la disponibilità dell’interfaccia durante gli orari di apertura dei loro uffici del registro fondiario.
+
+<sup>3</sup> Su richiesta dell’UFRF, trasmettono all’indice di ricerca del servizio di ricerca di fondi i dati di cui all’articolo 34*b* capoversi 5 e 6. Trasmettono almeno una volta al giorno le modifiche di tali dati.
+
+<sup>4</sup> Comunicano all’UFRF se i dati di cui all’articolo 34*b* capoverso 5 lettera b sono trasmessi in forma pseudonimizzata o se devono ancora essere pseudonimizzati dal servizio di ricerca di fondi.
+
+<sup>5</sup>
+
+Il DFGP e il DDPS definiscono di comune accordo i dettagli tecnici, in particolare:
+
+- a. l’interfaccia per l’accesso del servizio di ricerca di fondi ai dati giuridicamente efficaci del libro mastro e ai dati del registro degli identificatori di persone;
+- b. l’interfaccia con l’indice di ricerca.
+
+<sup>6</sup> Possono mettere a disposizione dei Cantoni un’implementazione dell’interfaccia di cui al capoverso 5 lettera b.
+
+###### Art. 34d Accesso delle autorità abilitate in generale
+
+<sup>1</sup> L’UFRF assegna ai collaboratori delle autorità abilitate, su domanda motivata di quest’ultime, i diritti d’accesso al servizio di ricerca di fondi di cui necessitano per adempiere i loro compiti legali.
+
+<sup>2</sup>
+
+La domanda contiene:
+
+- a. i nomi di tutti i collaboratori che devono ottenere il diritto d’accesso;
+- b. l’indicazione del compito legale dell’autorità che i collaboratori devono adempiere nonché le disposizioni di legge applicabili;
+- c. la giustificazione riguardante i dati del libro mastro di cui all’articolo 34*e* capoverso 3 lettera d per i quali è necessario l’accesso al servizio di ricerca di fondi per l’adempimento dei compiti legali;
+- d. il parere dell’autorità cantonale di vigilanza sul registro fondiario competente nel luogo dell’autorità richiedente in merito alla richiesta d’accesso al servizio di ricerca di fondi;
+- e. la conferma dell’UCC della liceità dell’uso sistematico del numero AVS.
+
+<sup>3</sup> I cambiamenti che si ripercuotono sui diritti d’accesso devono essere comunicati spontaneamente e senza indugio all’UFRF.
+
+<sup>4</sup>
+
+L’UFRF mette a disposizione delle autorità cantonali di vigilanza sul registro fondiario l’elenco delle autorità abilitate con le seguenti informazioni:
+
+- a. designazione dell’autorità;
+- b. delimitazione dell’accesso secondo l’articolo 34*e* capoverso 3 lettera d.
+
+###### Art. 34e Criteri di ricerca ammessi e delimitazione dei risultati della ricerca
+
+<sup>1</sup> Le persone abilitate possono effettuare una ricerca in base ai dati di cui all’articolo 90 capoverso 1.
+
+<sup>2</sup>
+
+Su domanda motivata dell’autorità, l’UFRF concede alle persone un accesso che permette loro di:
+
+- a. effettuare una ricerca in base al numero AVS e ottenere il numero AVS nei risultati della ricerca;
+- b. ottenere dati giuridicamente efficaci iscritti nel libro mastro di cui hanno bisogno per adempiere i loro compiti legali.
+
+<sup>3</sup>
+
+Le persone abilitate ricevono al massimo i seguenti risultati della ricerca:
+
+- a. i dati di cui all’articolo 90 capoverso 1 relativi alla persona;
+- b. per una persona fisica: l’indicazione se l’ufficio del registro fondiario le abbia attribuito il numero AVS;
+- c. la designazione del fondo;
+- d.
+  per la descrizione del diritto, una delle seguenti indicazioni:
+  - 1. proprietà di un fondo,
+  - 2. servitù,
+  - 3. onere fondiario,
+  - 4. diritto di pegno,
+  - 5. diritto annotato.
+
+###### Art. 34f Protocollazione delle interrogazioni da parte del servizio di ricerca di fondi
+
+<sup>1</sup> Le interrogazioni sono protocollate automaticamente dal servizio di ricerca di fondi e servono all’UFRF per controllare gli accessi e per riscuotere gli emolumenti.
+
+<sup>2</sup>
+
+I protocolli contengono i seguenti dati:
+
+- a. la designazione, l’identificazione e la funzione dell’autorità;
+- b. il numero d’identificazione del collaboratore dell’autorità;
+- c. i criteri di ricerca inseriti;
+- d. il momento dell’accesso;
+- e. i risultati della ricerca.
+
+<sup>3</sup> I protocolli sono conservati per due anni.
+
+<sup>4</sup> La consultazione dei protocolli è retta dalla legge federale del 19 giugno 1992[^41] sulla protezione dei dati.
+
+###### Art. 34g Controllo dell’accesso da parte dei Cantoni, diritto dei proprietari di fondi di ottenere informazioni
+
+<sup>1</sup> Il sistema cantonale interrogato protocolla automaticamente le interrogazioni effettuate mediante il servizio di ricerca di fondi. Se il sistema cantonale non è in grado di farlo, il servizio di ricerca di fondi mette a disposizione, su richiesta, gli estratti del protocollo di cui all’articolo 34*f* concernenti il Cantone interessato.
+
+<sup>2</sup> Se constata che l’interrogazione effettuata da un’autorità solleva dubbi circa l’uso della ricerca di fondi per l’adempimento dei compiti legali, il Cantone informa senza indugio l’UFRF.
+
+<sup>3</sup> Il diritto dei proprietari di fondi di ottenere informazioni è retto dall’articolo 30 capoverso 2.
+
+###### Art. 34h Revoca del diritto d’accesso
+
+<sup>1</sup> Se non sono più soddisfatte le relative condizioni, l’UFRF revoca il diritto d’accesso al collaboratore dell’autorità interessata.
+
+<sup>2</sup>
+
+Può revocare il diritto d’accesso se:
+
+- a. i cambiamenti di cui all’articolo 34*d* capoverso 3 non sono comunicati;
+- b. il servizio di ricerca di fondi è utilizzato in modo abusivo.
+
+###### Art. 34i Emolumenti
+
+<sup>1</sup> L’UFRF riscuote dalle autorità cantonali e comunali abilitate emolumenti annuali per l’utilizzazione del servizio di ricerca di fondi.
+
+<sup>2</sup> L’importo degli emolumenti di un’autorità è calcolato in base alla seguente formula:
+
+[Bild]
+
+<sup>3</sup> L’importo ammonta tuttavia al massimo a due franchi per interrogazione.
+
+<sup>4</sup> Sono determinanti i costi e le cifre sulzl’utilizzazione dell’anno precedente.
+
+<sup>5</sup> Per le autorizzazioni di cui all’articolo 34*b* capoverso 3 l’UFRF riscuote un emolumento in funzione del tempo impiegato. La tariffa oraria ammonta a 250 franchi.
+
+<sup>6</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^42] sugli emolumenti.
 
 ## Capitolo 7: Sicurezza dei dati e obbligo di conservazione
 
@@ -478,16 +703,16 @@ La comunicazione con l’ufficio del registro fondiario comprende:
 
 <sup>1</sup> I Cantoni possono autorizzare la comunicazione elettronica per i propri uffici del registro fondiario.
 
-<sup>2</sup> Se non previsto altrimenti dal diritto del registro fondiario, la comunicazione elettronica è disciplinata per analogia dall’ordinanza del 18 giugno 2010[^23] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e fallimento.
+<sup>2</sup> Se non previsto altrimenti dal diritto del registro fondiario, la comunicazione elettronica è disciplinata per analogia dall’ordinanza del 18 giugno 2010[^43] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e fallimento.
 
 ###### Art. 40 Trasmissione
 
 <sup>1</sup>
 
-Le richieste in forma elettronica possono essere fatte pervenire agli uffici del registro fondiario mediante le piattaforme di trasmissione di cui agli articoli 2 e 4 dell’ordinanza del 18 giugno 2010[^24] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e fallimento oppure mediante le pagine Internet della Confederazione o dei Cantoni, se queste ultime:
+Le richieste in forma elettronica possono essere fatte pervenire agli uffici del registro fondiario mediante le piattaforme di trasmissione di cui agli articoli 2 e 4 dell’ordinanza del 18 giugno 2010[^44] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e fallimento oppure mediante le pagine Internet della Confederazione o dei Cantoni, se queste ultime:
 
 - a. garantiscono la riservatezza (criptaggio) dei dati; e
-- b.[^25] rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una marca temporale elettronica ai sensi dell’articolo 2 lettera d e i della legge del 18 marzo 2016[^26] sulla firma elettronica (FiEle).
+- b.[^45] rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una marca temporale elettronica ai sensi dell’articolo 2 lettera d e i della legge del 18 marzo 2016[^46] sulla firma elettronica (FiEle).
 
 <sup>2</sup> Il DFGP può disciplinare lo svolgimento e l’automazione della comunicazione elettronica, segnatamente in riferimento a moduli, formato e struttura dei dati, processi operativi e procedure di trasmissione alternative.
 
@@ -507,13 +732,13 @@ Le richieste risultano consegnate all’ufficio del registro fondiario nel momen
 
 ###### Art. 44 Notifiche dell’ufficio del registro fondiario
 
-<sup>1</sup> Le notifiche dell’ufficio del registro fondiario devono essere provviste di una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle[^27].[^28]
+<sup>1</sup> Le notifiche dell’ufficio del registro fondiario devono essere provviste di una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle[^47].[^48]
 
-<sup>1bis</sup> Se il documento da notificare è un atto pubblico o un’autenticazione in forma elettronica secondo l’OAPuE[^29], si applicano le corrispondenti disposizioni.[^30]
+<sup>1bis</sup> Se il documento da notificare è un atto pubblico o un’autenticazione in forma elettronica secondo l’OAPuE[^49], si applicano le corrispondenti disposizioni.[^50]
 
 <sup>2</sup>
 
-I certificati devono contenere i seguenti attributi:[^31]
+I certificati devono contenere i seguenti attributi:[^51]
 
 - a. il cognome, il nome e la designazione ufficiale della funzione del titolare del certificato;
 - b. la designazione dell’organizzazione e il nome del Cantone.
@@ -592,7 +817,11 @@ Chiunque, mediante un’attestazione dell’autorità competente, si identifichi
 
 I documenti giustificativi devono contenere i seguenti dati sul disponente e sull’acquirente:
 
-- a. per le persone fisiche: il cognome, i nomi, la data di nascita, il sesso, il domicilio, l’attinenza o la cittadinanza; ai documenti giustificativi va allegata una copia del passaporto o della carta di identità; una volta rilevati i dati personali, la copia viene distrutta;
+- a.[^52]
+  per le persone fisiche: il cognome, i nomi, la data di nascita, il sesso, il domicilio, l’attinenza o la cittadinanza; ai fini dell’identificazione, ai documenti giustificativi vanno allegati una copia del passaporto o della carta d’identità e uno dei seguenti documenti:
+  - 1. una copia del certificato di assicurazione di cui all’articolo 135<sup>bis</sup> OAVS<sup>[^53]</sup>,
+  - 2. una copia della tessera d’assicurato di cui all’articolo 1 dell’ordinanza del 14 febbraio 2007[^54] sulla tessera d’assicurato per l’assicurazione obbligatoria delle cure medico-sanitarie,
+  - 3. una dichiarazione scritta della persona recante il suo luogo di nascita, il suo cognome, il suo numero AVS, i nomi dei genitori e, se è sposata, il suo cognome da celibe o da nubile;
 - b. per le persone giuridiche e le società in nome collettivo e in accomandita: la ragione sociale o il nome, la sede, la forma giuridica ove questa non risulti dalla ragione sociale o dal nome, il numero d’identificazione dell’impresa (IDI);
 - c. per le altre società e comunioni i cui membri sono vincolati tra loro per legge o contratto e sono proprietari in comune: i dati menzionati alle lettere a o b per ciascun membro.
 
@@ -642,32 +871,32 @@ Le restrizioni della proprietà di diritto pubblico e gli altri obblighi di diri
 
 <sup>4</sup> Le persone con facoltà di rappresentanza e le autorità possono notificare la menzione di una rappresentanza secondo l’articolo 962*a* CC.
 
-<sup>5</sup> I discendenti di un locatore di un’azienda agricola possono notificare la menzione di un diritto preferenziale di affitto (art. 5 della LF del 4 ott. 1985[^32] sull’affitto agricolo).
+<sup>5</sup> I discendenti di un locatore di un’azienda agricola possono notificare la menzione di un diritto preferenziale di affitto (art. 5 della LF del 4 ott. 1985[^55] sull’affitto agricolo).
 
 ###### Art. 55 Restrizioni della facoltà di disporre in virtù del diritto federale
 
-<sup>1</sup> L’autorità giudiziaria competente oppure, sulla base di una sua disposizione esecutiva, il coniuge o il partner registrato possono notificare la menzione della restrizione della facoltà di disporre su un fondo come previsto dall’articolo 178 capoverso 3 CC o dall’articolo 22 capoverso 2 della legge del 18 giugno 2004[^33] sull’unione domestica registrata.
+<sup>1</sup> L’autorità giudiziaria competente oppure, sulla base di una sua disposizione esecutiva, il coniuge o il partner registrato possono notificare la menzione della restrizione della facoltà di disporre su un fondo come previsto dall’articolo 178 capoverso 3 CC o dall’articolo 22 capoverso 2 della legge del 18 giugno 2004[^56] sull’unione domestica registrata.
 
-<sup>2</sup> Gli istituti di previdenza possono notificare la menzione di una restrizione del diritto di alienazione destinata a garantire lo scopo di previdenza secondo l’articolo 30*e* capoverso 2 LPP[^34] soltanto con il consenso del proprietario.
+<sup>2</sup> Gli istituti di previdenza possono notificare la menzione di una restrizione del diritto di alienazione destinata a garantire lo scopo di previdenza secondo l’articolo 30*e* capoverso 2 LPP[^57] soltanto con il consenso del proprietario.
 
-<sup>3</sup> Il giudice del fallimento o del concordato e l’ufficio d’esecuzione e fallimenti competente possono notificare l’iscrizione delle menzioni previste dagli articoli 176 capoverso 2, 296, 319 e 345 della legge federale dell’11 aprile 1889[^35] sulla esecuzione e sul fallimento e dall’articolo 23*a* del regolamento del Tribunale federale del 23 aprile 1920[^36] concernente la realizzazione forzata di fondi.
+<sup>3</sup> Il giudice del fallimento o del concordato e l’ufficio d’esecuzione e fallimenti competente possono notificare l’iscrizione delle menzioni previste dagli articoli 176 capoverso 2, 296, 319 e 345 della legge federale dell’11 aprile 1889[^58] sulla esecuzione e sul fallimento e dall’articolo 23*a* del regolamento del Tribunale federale del 23 aprile 1920[^59] concernente la realizzazione forzata di fondi.
 
 ###### Art. 56 Blocco del registro fondiario
 
 Il proprietario o l’autorità competente può notificare la menzione di un blocco del registro fondiario se è stata pronunciata una decisione esecutiva riguardante:
 
-- a. un sequestro nell’ambito della procedura penale (art. 266 cpv. 3 Codice di procedura penale[^37]) e della procedura penale amministrativa (art. 46 della LF del 22 mar. 1974[^38] sul diritto penale amministrativo);
-- b. un provvedimento cautelare in un processo civile (art. 262 lett. c Codice di procedura civile[^39]), fatti salvi i casi per cui il Codice civile prevede un’annotazione (art. 960 e 961 CC);
-- c. provvedimenti cautelari ordinati dall’autorità competente in applicazione della legge federale del 16 dicembre 1983[^40] sull’acquisto di fondi da parte di persone all’estero;
+- a. un sequestro nell’ambito della procedura penale (art. 266 cpv. 3 Codice di procedura penale[^60]) e della procedura penale amministrativa (art. 46 della LF del 22 mar. 1974[^61] sul diritto penale amministrativo);
+- b. un provvedimento cautelare in un processo civile (art. 262 lett. c Codice di procedura civile[^62]), fatti salvi i casi per cui il Codice civile prevede un’annotazione (art. 960 e 961 CC);
+- c. provvedimenti cautelari ordinati dall’autorità competente in applicazione della legge federale del 16 dicembre 1983[^63] sull’acquisto di fondi da parte di persone all’estero;
 - d. provvedimenti cautelari ordinati dall’autorità competente in applicazione del diritto cantonale, se la procedura è retta dal diritto cantonale.
 
 ###### Art. 57 Diritto fondiario rurale
 
-L’autorità competente secondo l’articolo 80 LDFR[^41] notifica la menzione dell’assoggettamento o dell’esenzione dall’assoggettamento di un fondo al diritto fondiario rurale (art. 86 LDFR, art. 3 dell’O del 4 ott. 1993[^42] sul diritto fondiario rurale).
+L’autorità competente secondo l’articolo 80 LDFR[^64] notifica la menzione dell’assoggettamento o dell’esenzione dall’assoggettamento di un fondo al diritto fondiario rurale (art. 86 LDFR, art. 3 dell’O del 4 ott. 1993[^65] sul diritto fondiario rurale).
 
 ###### Art. 58 Rapporto di trust
 
-La menzione di un rapporto di trust (art. 149*d*della LF del 18 dic. 1987[^43] sul diritto internazionale privato) è iscritta sulla base di:
+La menzione di un rapporto di trust (art. 149*d*della LF del 18 dic. 1987[^66] sul diritto internazionale privato) è iscritta sulla base di:
 
 - a. una notificazione del fondatore iscritto nel registro fondiario legata all’apporto del fondo nel trust;
 - b. una notificazione di trustee iscritti nel registro fondiario;
@@ -682,7 +911,7 @@ L’avvenuto pagamento di un’indennità per l’espropriazione di diritti di v
 
 ###### Art. 60 Modifiche dei confini nazionali
 
-<sup>1</sup> Se i confini nazionali devono essere modificati, il servizio cantonale di vigilanza sulle misurazioni giusta l’articolo 42 capoverso 1 OMU[^44] notifica per la menzione la modifica all’ufficio del registro fondiario del circondario interessato.
+<sup>1</sup> Se i confini nazionali devono essere modificati, il servizio cantonale di vigilanza sulle misurazioni giusta l’articolo 42 capoverso 1 OMU[^67] notifica per la menzione la modifica all’ufficio del registro fondiario del circondario interessato.
 
 <sup>2</sup> L’ufficio del registro fondiario iscrive la menzione nei fogli del libro mastro dei fondi interessati.
 
@@ -722,7 +951,7 @@ Se l’iscrizione nel registro fondiario è costitutiva ai fini dell’acquisto 
 - a. in caso di contratto di diritto privato: un atto pubblico o un contratto nella forma prevista dal diritto federale;
 - b. in caso di divisione d’eredità: una dichiarazione scritta attestante l’unanime consenso dei coeredi oppure un contratto di divisione in forma scritta;
 - c. in caso di legato: una copia autenticata della disposizione a causa di morte e una dichiarazione attestante l’accettazione da parte del legatario;
-- d. in caso d’esercizio di un diritto di prelazione: il contratto d’acquisto e la dichiarazione con cui il titolare del diritto di prelazione esercita il proprio diritto; in caso di diritto di prelazione contrattuale che non sia già stato annotato, anche il patto di prelazione (art. 216 cpv. 2 e 3 CO[^45]);
+- d. in caso d’esercizio di un diritto di prelazione: il contratto d’acquisto e la dichiarazione con cui il titolare del diritto di prelazione esercita il proprio diritto; in caso di diritto di prelazione contrattuale che non sia già stato annotato, anche il patto di prelazione (art. 216 cpv. 2 e 3 CO[^68]);
 - e. in caso di esercizio di un diritto di acquisto e di ricupera: la dichiarazione con cui l’avente diritto esercita il proprio diritto; in caso di diritto di acquisto e di ricupera contrattuale che non sia già stato annotato, anche il contratto di acquisto e di ricupera;
 - f. in caso di trattato internazionale o di contratto di diritto amministrativo tra enti di diritto pubblico con personalità giuridica sul trasferimento di fondi del patrimonio amministrativo: una copia autenticata del trattato o del contratto;
 - g. in caso di decisione di un’autorità amministrativa: la decisione passata in giudicato;
@@ -886,10 +1115,10 @@ Nei casi seguenti l’attestazione del titolo giuridico consiste in una prova sc
 L’attestazione del titolo giuridico per l’annotazione di diritti personali convenuti contrattualmente richiede un atto pubblico in caso di:
 
 - a. diritti di acquisto e di ricupera;
-- b. diritti di prelazione con prezzo fissato anticipatamente (art. 216 cpv. 2 CO[^46], art. 712*c* cpv. 1 CC);
+- b. diritti di prelazione con prezzo fissato anticipatamente (art. 216 cpv. 2 CO[^69], art. 712*c* cpv. 1 CC);
 - c. diritti di riversione in caso di donazioni (art. 247 CO);
 - d. scioglimento della comproprietà (art. 650 cpv. 2 CC);
-- e. soppressione o modifica del diritto all’attribuzione nel diritto fondiario rurale (art. 39 LDFR[^47]);
+- e. soppressione o modifica del diritto all’attribuzione nel diritto fondiario rurale (art. 39 LDFR[^70]);
 - f. esclusione o modifica di diritti di prelazione legali relativi a fondi (art. 681*b* CC);
 - g. diritti di subentrare di creditori pignoratizi (art. 814 cpv. 3 CC);
 - h. annotazioni connesse a servitù (art. 740*a*, 779*a* cpv. 2 CC).
@@ -963,7 +1192,7 @@ L’ufficio del registro fondiario verifica:
 
 <sup>1</sup> Se la notificazione è presentata dal proprietario iscritto, l’ufficio del registro fondiario verifica se il richiedente e la persona iscritta coincidono.
 
-<sup>2</sup> Se la notificazione è presentata da una persona che ha acquisito un diritto già prima dell’iscrizione (art. 656 cpv. 2, 665 cpv. 2 e 3, 836, 963 cpv. 2 CC, art. 34 cpv. 3 LDFR[^48], art. 22 cpv. 1, 52 e 73 cpv. 2 LFus), l’ufficio del registro fondiario verifica se il richiedente e l’avente diritto coincidono.
+<sup>2</sup> Se la notificazione è presentata da una persona che ha acquisito un diritto già prima dell’iscrizione (art. 656 cpv. 2, 665 cpv. 2 e 3, 836, 963 cpv. 2 CC, art. 34 cpv. 3 LDFR[^71], art. 22 cpv. 1, 52 e 73 cpv. 2 LFus), l’ufficio del registro fondiario verifica se il richiedente e l’avente diritto coincidono.
 
 <sup>3</sup> Se la notificazione è presentata dall’avente diritto in base all’iscrizione (art. 964 cpv. 1 CC), l’ufficio del registro fondiario verifica se il richiedente e l’avente diritto coincidono.
 
@@ -977,7 +1206,7 @@ Se la notificazione è presentata da un’autorità o da una persona con compiti
 
 <sup>2</sup> Se è già contenuta in un atto pubblico, l’autenticazione della firma del richiedente non è necessaria.
 
-<sup>3</sup> L’autenticazione elettronica di una firma elettronica è retta dall’OAPuE[^49], in particolare dall’articolo 16 OAPuE.[^50]
+<sup>3</sup> L’autenticazione elettronica di una firma elettronica è retta dall’OAPuE[^72], in particolare dall’articolo 16 OAPuE.[^73]
 
 ###### Art. 87 Richieste incomplete
 
@@ -1291,7 +1520,7 @@ L’articolo 110 si applica per analogia se, conformemente all’articolo 798 ca
 
 ###### Art. 114 Trasferimento per legge dei diritti del creditore di un credito parziale
 
-<sup>1</sup> Se i diritti del creditore di un credito parziale sono trasferiti per legge a un nuovo creditore (art. 110 CO[^51]), su richiesta dei creditori interessati e adeguatamente ridotto del pegno precedente, è iscritto un pegno parziale per tale importo e con lo stesso posto del pegno.
+<sup>1</sup> Se i diritti del creditore di un credito parziale sono trasferiti per legge a un nuovo creditore (art. 110 CO[^74]), su richiesta dei creditori interessati e adeguatamente ridotto del pegno precedente, è iscritto un pegno parziale per tale importo e con lo stesso posto del pegno.
 
 <sup>2</sup> Se il pegno parziale è di rango posteriore rispetto al pegno attuale, il posto del pegno è diviso.
 
@@ -1747,13 +1976,19 @@ Il DFGP autorizza il Cantone a tenere il registro fondiario informatizzato se:
 
 <sup>2</sup> Con l’autorizzazione, il DFGP approva le disposizioni cantonali d’esecuzione se queste devono ancora essere approvate.
 
-<sup>3</sup> Per il rimanente la procedura è retta dagli articoli 27*k*–27*n* dell’ordinanza del 25 novembre 1998[^52] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>3</sup> Per il rimanente la procedura è retta dagli articoli 27*k*–27*n* dell’ordinanza del 25 novembre 1998[^75] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>4</sup> Se il sistema non soddisfa i requisiti legali o se le disposizioni cantonali d’esecuzione non possono essere approvate senza riserva, il DFGP respinge la domanda.
 
+###### Art. 160a[^76] Sostituzione, rinnovo completo e modifiche rilevanti del sistema
+
+<sup>1</sup> Se, dopo aver ottenuto l’autorizzazione a tenere il registro fondiario informatizzato, un Cantone sostituisce o rinnova completamente il sistema o vi apporta modifiche rilevanti (art. 15), gli articoli 159 e 160 si applicano per analogia.
+
+<sup>2</sup> Il rinnovo del sistema è considerato completo se la portata dei relativi lavori equivale a una sostituzione del sistema.
+
 ###### Art. 161 Diritto previgente: abrogazione
 
-Il regolamento del 22 febbraio 1910[^53] per il registro fondiario è abrogato.
+Il regolamento del 22 febbraio 1910[^77] per il registro fondiario è abrogato.
 
 ###### Art. 162 Modifica del diritto vigente
 
@@ -1767,6 +2002,38 @@ I diritti di pegno immobiliare iscritti nel registro fondiario prima del 1° gen
 
 Le restrizioni di diritto pubblico della proprietà ordinate con decisione passata in giudicato prima del 1° gennaio 2012, non devono essere iscritte nel registro fondiario.
 
+###### Art. 164a[^78] Disposizioni transitorie della modifica del 10 dicembre 2021: attribuzione del numero AVS a persone già iscritte nel libro mastro
+
+<sup>1</sup> L’ufficio del registro fondiario attribuisce i rispettivi numeri AVS alle persone fisiche titolari di un diritto immobiliare già iscritte nel libro mastro al momento dell’entrata in vigore della modifica del 10 dicembre 2021 secondo la procedura standard per interi complessi di dati di cui all’articolo 134<sup>quarter</sup> capoverso 2 OAVS[^79].
+
+<sup>2</sup> A tal fine trasmette all’UCC il complesso di dati di cui all’articolo 90 capoverso 1 lettera a relativo a tali persone. La prima trasmissione deve essere effettuata entro due anni dall’entrata in vigore della modifica del 10 dicembre 2021.
+
+<sup>3</sup> L’ufficio del registro fondiario riprende nel registro degli identificatori di persone, senza ulteriori controlli, i dati verificati dall’UCC.
+
+<sup>4</sup> In caso di dubbi procede secondo l’articolo 23*c* capoversi 3–5.
+
+<sup>5</sup>
+
+I Cantoni provvedono affinché alle persone fisiche già iscritte nel libro mastro sia attribuito il loro numero AVS entro i seguenti termini:
+
+- a. per le persone iscritte nel libro mastro dal 1° gennaio 2012: entro tre anni dall’entrata in vigore della modifica del 10 dicembre 2021;
+- b. per le persone iscritte nel libro mastro tra il 1° gennaio 1948 e il 31 dicembre 2011: entro cinque anni dall’entrata in vigore della modifica del 10 dicembre 2021;
+- c. per le persone iscritte nel libro mastro prima del 1° gennaio 1948: entro sette anni dall’entrata in vigore della modifica del 10 dicembre 2021.
+
+###### Art. 164b[^80] Disposizioni transitorie della modifica del 10 dicembre 2021: accesso del servizio di ricerca di fondi ai dati giuridicamente efficaci iscritti nel libro mastro e trasmissione dei dati all’indice di ricerca
+
+<sup>1</sup> I Cantoni assicurano entro un anno dall’entrata in vigore della modifica del 10 dicembre 2021 l’operatività dell’interfaccia che permette al servizio di ricerca di fondi di accedere ai dati (art. 34*c*cpv. 1).
+
+<sup>2</sup> Effettuano entro lo stesso termine la trasmissione iniziale dell’intero complesso di dati di cui all’articolo 34*b* capoversi 5 e 6 all’indice di ricerca del servizio di ricerca di fondi.
+
+###### Art. 164c[^81] Disposizioni transitorie della modifica del 10 dicembre 2021: emolumenti
+
+Gli emolumenti per l’utilizzo del servizio di ricerca di fondi non sono riscossi durante il primo anno dall’entrata in vigore della modifica del 10 dicembre 2021.
+
+###### Art. 164d[^82] Disposizioni transitorie della modifica del 10 dicembre 2021: proroga del termine in caso di sostituzione o rinnovo completo dei sistemi
+
+Se, nei due anni prima dell’entrata in vigore della modifica del 10 dicembre 2021, ha sostituito o rinnovato completamente il sistema utilizzato per il registro fondiario informatizzato o ha deciso di sostituirlo o rinnovarlo, il Cantone può prevedere nella propria legislazione una proroga ragionevole dei termini stabiliti negli articoli 164*a* capoversi 2 e 5 nonché 164*b*.
+
 ###### Art. 165 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
@@ -1777,59 +2044,88 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^54]
+…[^83]
 
 [^1]: RS 210
 [^2]: RS 221.301
 [^3]: RS 510.62
-[^4]: RS 211.432.2
-[^5]: RS 220
-[^6]: Nuovo testo giusta l’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^7]: RS 211.435.1
-[^8]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^9]: RS 721.80
-[^10]: RS 831.40
+[^4]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^5]: Introdotta dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^6]: Introdotta dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^7]: RS 211.432.2
+[^8]: RS 220
+[^9]: Nuovo testo giusta l’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^10]: RS 211.435.1
 [^11]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^12]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^13]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° lug. 2020 (RU 2019 3049).
-[^14]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^15]: RS 211.412.11
-[^16]: RS 935.12
-[^17]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^18]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^19]: Introdotto dal n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
-[^20]: RS 431.01
-[^21]: Nuovo testo giusta l’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^22]: RS 211.435.1
-[^23]: RS 272.1
-[^24]: RS 272.1
-[^25]: Nuovo testo giusta l’all. n. II 3 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^26]: RS 943.03
-[^27]: RS 943.03
-[^28]: Nuovo testo giusta l’all. n. II 3 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^29]: RS 211.435.1
-[^30]: Introdotto dall’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^31]: Nuovo testo giusta l’all. n. II 3 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^32]: RS 221.213.2
-[^33]: RS 211.231
-[^34]: RS 841.40
-[^35]: RS 281.1
-[^36]: RS 281.42
-[^37]: RS 312.0
-[^38]: RS 313.0
-[^39]: RS 272
-[^40]: RS 211.412.41
-[^41]: RS 211.412.11
-[^42]: RS 211.412.110
-[^43]: RS 291
-[^44]: RS 211.432.2
-[^45]: RS 220
-[^46]: RS 220
-[^47]: RS 211.412.11
-[^48]: RS 211.412.11
+[^12]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^13]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^14]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^15]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^16]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^17]: RS 721.80
+[^18]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^19]: RS 831.101
+[^20]: RS 831.101
+[^21]: RS 831.101
+[^22]: RS 831.40
+[^23]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
+[^24]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
+[^25]: Abrogato dal n. I dell’O del 20 set. 2019, con effetto dal 1° lug. 2020 (RU 2019 3049).
+[^26]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
+[^27]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^28]: RS 211.412.11
+[^29]: RS 935.12
+[^30]: Introdotta dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^31]: RS 831.40
+[^32]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^33]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^34]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
+[^35]: Nuovo testo giusta il n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
+[^36]: Introdotto dal n. I dell’O del 20 set. 2019, in vigore dal 1° lug. 2020 (RU 2019 3049).
+[^37]: RS 431.01
+[^38]: Nuovo testo giusta l’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^39]: RS 211.435.1
+[^40]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^41]: RS 235.1
+[^42]: RS 172.041.1
+[^43]: RS 272.1
+[^44]: RS 272.1
+[^45]: Nuovo testo giusta l’all. n. II 3 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^46]: RS 943.03
+[^47]: RS 943.03
+[^48]: Nuovo testo giusta l’all. n. II 3 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^49]: RS 211.435.1
-[^50]: Nuovo testo giusta l’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^51]: RS 220
-[^52]: RS 172.010.1
-[^53]: [CS 2 516; RU 1964 409, 1965 465 1256, 1987 1600, 1988 876, 1993 2904 art. 7 n. 1, 1995 14, 1996 3106, 2004 2669 all. n. 2, 2005 1343, 2006 2923 all. 2 n. 3 4705 n. II 19, 2008 2745 all. n. I, 2009 4723 all. n. I]
-[^54]: Le mod. possono essere consultate alla RU 2011 4659.
+[^50]: Introdotto dall’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^51]: Nuovo testo giusta l’all. n. II 3 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^52]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^53]: RS 831.101
+[^54]: RS 832.105
+[^55]: RS 221.213.2
+[^56]: RS 211.231
+[^57]: RS 841.40
+[^58]: RS 281.1
+[^59]: RS 281.42
+[^60]: RS 312.0
+[^61]: RS 313.0
+[^62]: RS 272
+[^63]: RS 211.412.41
+[^64]: RS 211.412.11
+[^65]: RS 211.412.110
+[^66]: RS 291
+[^67]: RS 211.432.2
+[^68]: RS 220
+[^69]: RS 220
+[^70]: RS 211.412.11
+[^71]: RS 211.412.11
+[^72]: RS 211.435.1
+[^73]: Nuovo testo giusta l’all. n. II 3 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^74]: RS 220
+[^75]: RS 172.010.1
+[^76]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^77]: [CS 2 516; RU 1964 409; 1965 465, 1256; 1987 1600; 1988 876; 1993 2904 art. 7 n. 1; 1995 14; 1996 3106; 2004 2669 all. n. 2; 2005 1343; 2006 2923 all. 2 n. 3, 4705 n. II 19; 2008 2745 all. n. I; 2009 4723 all. n. I]
+[^78]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^79]: RS 831.101
+[^80]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^81]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^82]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 918).
+[^83]: Le mod. possono essere consultate alla RU 2011 4659.
