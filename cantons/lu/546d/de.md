@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546d"
 title: "Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182574/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32224"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Zuteilung der Studienplätze im
 Masterstudiengang Joint Medical Master der
 Universitäten Luzern und Zürich
-vom 21. Januar 2020 (Stand 1. Februar 2020)
+vom 21. Januar 2020 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 22 Absatz 1 des Gesetzes über die universitäre Hochschulbildung (Universitätsgesetz) vom 17. Januar 20001,
@@ -27,10 +27,9 @@ Geltungsbereich
 Diese Verordnung gilt für den Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich (im Folgenden: JMM-UniLU/UZH), der an der Universität Luzern durchgeführt wird.
 1
 
-2
-
 Sie regelt die Anzahl Studienplätze im Masterstudiengang JMM-UniLU/UZH und die
 Zuteilung der Studienplätze an Studienanwärterinnen und -anwärter ohne Bachelordiplom des Luzerner Tracks der Medizinischen Fakultät der Universität Zürich.
+2
 
 § 2
 
@@ -58,8 +57,6 @@ G 2020-006
 
 Nr. 546d
 
-2
-
 Verbleibende Studienplätze werden weiteren Studienanwärterinnen und -anwärtern in
 nachstehender Reihenfolge zugeteilt:
 1.
@@ -75,6 +72,7 @@ Diploms als Ärztin oder Arzt.
 3
 Innerhalb einer Gruppe werden die Studienplätze nach der Höhe der Abschlussnoten
 zugeteilt. Bei gleich hohen Abschlussnoten entscheidet die weitere Eignung der Studienanwärterinnen und -anwärter über die Zuteilung der Studienplätze. Die Universität Luzern legt die Kriterien fest.
+2
 
 § 4
 
@@ -97,12 +95,11 @@ Studienanwärterinnen und -anwärter bestätigen die Annahme des Studienplatzes 
 zehn Tagen nach Erhalt des Entscheides.
 1
 
+Bleibt die Bestätigung innert Frist aus, verfällt der Anspruch auf den zugeteilten Studienplatz.
 2
 
-Bleibt die Bestätigung innert Frist aus, verfällt der Anspruch auf den zugeteilten Studienplatz.
-3
-
 Die frei gewordenen Studienplätze werden in der Reihenfolge gemäss § 3 den Studienanwärterinnen und -anwärtern zugeteilt, die noch keinen Studienplatz erhalten haben.
+3
 
 2
 
@@ -126,7 +123,7 @@ Verwaltungsrechtspflege (VRG)3 vom 3. Juli 1972 beim Bildungs- und Kulturdeparte
 3
 
 Befristung
-Die Verordnung ist bis zum 31. Januar 2023 befristet.
+Die Verordnung ist bis zum 31. Januar 2024 befristet. *
 
 SRL Nr. 40
 
@@ -137,18 +134,23 @@ Nr. 546d
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 8 Abs. 1
 
 Beschlussdatum
 21.01.2020
+13.12.2022
 
 Inkrafttreten
 01.02.2020
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2020-006
+G 2022-082
 
 Nr. 546d
 
@@ -157,15 +159,20 @@ Nr. 546d
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 21.01.2020
+13.12.2022
 
 Inkrafttreten
 01.02.2020
+01.01.2023
 
 Element
 Erlass
+§ 8 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2020-006
+G 2022-082
