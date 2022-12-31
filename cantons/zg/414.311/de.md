@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.311"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206153/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21567"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 414.311
 
 Zentralschweizer Fachhochschul-Verordnung
-Vom 14. Dezember 2012 (Stand 1. Januar 2021)
+Vom 14. Dezember 2012 (Stand 1. Januar 2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Art. 19 Abs. 1 Bst. b der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
@@ -24,7 +24,7 @@ A. Allgemeines
 Art. 1
 Zweck
 1
-Diese Verordnung regelt den Vollzug der Zentralschweizer FachhochschulVereinbarung vom 15. September 20112).
+Diese Verordnung regelt den Vollzug der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20112).
 Art. 2
 Name
 1
@@ -95,9 +95,9 @@ Die Pauschale für die Finanzierung der Aufwendungen des Konkordatsrates und der
 414.311
 2
 
-Den Trägerkantonen wird für die Beiträge pro studierende Person nach den
-Vorgaben der Interkantonalen Fachhochschulvereinbarung (FHV) vom
-12. Juni 20031) Rechnung gestellt. Für die übrigen Beiträge werden zwei
+Den Trägerkantonen wird für die Beiträge pro studierende Person nach
+den Vorgaben der Interkantonalen Fachhochschulvereinbarung (FHV) vom
+12. Juni 20033) Rechnung gestellt. Für die übrigen Beiträge werden zwei
 Teilrechnungen - zahlbar per 31. März und per 31. Oktober - erstellt. Das
 Rechnungsjahr ist das Kalenderjahr.
 Art. 7
@@ -130,13 +130,16 @@ Kompetenzen für den Abschluss von Mietverträgen
 Mietverträge mit einer Mietzinssumme von über 200 000 Franken pro Jahr
 bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 
-1)
+3)
 
 BGS 414.302
 
 3
 
 414.311
+2
+
+Davon ausgenommen sind Mietverträge für Studierendenwohnungen, welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann. *
 Art. 11
 
 Infrastrukturplanung und Liegenschaftenbewirtschaftung durch
@@ -172,26 +175,31 @@ Beschluss
 14.12.2012
 19.03.2021
 19.03.2021
+22.12.2022
 
 Inkrafttreten
 01.01.2013
 01.01.2021
 01.01.2021
+01.01.2023
 
 Element
 Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 10 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2014/026
 GS 2021/019
 GS 2021/019
+GS 2023/015
 
 5
 
@@ -202,6 +210,7 @@ Element
 Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 10 Abs. 2
 
 6
 
@@ -209,18 +218,22 @@ Beschluss
 14.12.2012
 19.03.2021
 19.03.2021
+22.12.2022
 
 Inkrafttreten
 01.01.2013
 01.01.2021
 01.01.2021
+01.01.2023
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2014/026
 GS 2021/019
 GS 2021/019
+GS 2023/015
