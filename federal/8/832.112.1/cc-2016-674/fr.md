@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/674"
 title: "Ordonnance du 19 octobre 2016 sur la compensation des risques dans l'assurance-maladie (OCoR)"
 short: "OCoR"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/674/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-674-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/674/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-674-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la compensation des risques dans l’assurance-maladie
 
 (OCoR)
 
-du 19 octobre 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 octobre 2016 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -150,10 +150,10 @@ Pour le regroupement des données et le calcul de la compensation des risques, l
 Ne sont pas comptabilisés dans les effectifs:
 
 - a. les personnes résidant à l’étranger qui sont assurées sur une base contractuelle conformément aux art. 7*a* et 132, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^13];
-- b. les assurés visés à l’art. 1, al. 2, let. d et e, OAMal;
+- b.[^14] les assurés visés à l’art. 1, al. 2, let. d à e<sup>bis</sup>, OAMal;
 - c. les requérants d’asile, les personnes admises à titre provisoire et les personnes à protéger sans autorisation de séjour qui résident en Suisse et qui bénéficient de l’aide sociale;
 - d. les assurés visés aux art. 4 et 5 OAMal, pour autant qu’ils n’acquittent pas une prime pour les assurés domiciliés en Suisse;
-- e. les assurés qui sont soumis à l’assurance-maladie suisse en vertu de l’Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans[^14];
+- e. les assurés qui sont soumis à l’assurance-maladie suisse en vertu de l’Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans[^15];
 - f. les assurés qui ont moins de 19 ans le 31 décembre de l’année considérée.
 
 ###### Art. 10 Rassemblement des ensembles de données et regroupement des données
@@ -167,7 +167,7 @@ Ne sont pas comptabilisés dans les effectifs:
 Si elle constate, sur la base des données rassemblées, qu’un assuré est affilié pendant 13 mois ou plus pour la même année civile, elle communique à chaque assureur concerné:
 
 - a. le numéro de ligne correspondant de la livraison des données par les assureurs concernés;
-- b. les nom et numéro d’identification de l’autre assureur ou des autres assureurs.[^15]
+- b. les nom et numéro d’identification de l’autre assureur ou des autres assureurs.[^16]
 
 ###### Art. 11 Répartition des assurés en groupes de risque
 
@@ -177,7 +177,7 @@ L’institution commune répartit les assurés en groupes de risque, par canton,
 
 <sup>1</sup> L’institution commune répartit les assurés entre les différents PCG, s’ils remplissent les conditions définies à l’art. 5, al. 2, sur la base des données livrées par les assureurs concernant les médicaments remis.
 
-<sup>2</sup> Elle répartit les assurés dans un PCG combiné si ceux-ci sont attribués aux deux PCG qui forment le PCG combiné.[^16]
+<sup>2</sup> Elle répartit les assurés dans un PCG combiné si ceux-ci sont attribués aux deux PCG qui forment le PCG combiné.[^17]
 
 ###### Art. 13 Calcul de la moyenne de groupe
 
@@ -206,13 +206,13 @@ Durant l’année qui suit l’année de compensation, le total des prestations 
 
 ###### Art. 15 Suppléments pour PCG
 
-<sup>1</sup> Les assureurs obtiennent des suppléments pour PCG pour leurs assurés qui présentent un risque élevé de maladie sur la base de l’indicateur « PCG ». Ils ne reçoivent aucun supplément pour les PCG non autonomes.[^17]
+<sup>1</sup> Les assureurs obtiennent des suppléments pour PCG pour leurs assurés qui présentent un risque élevé de maladie sur la base de l’indicateur « PCG ». Ils ne reçoivent aucun supplément pour les PCG non autonomes.[^18]
 
 <sup>2</sup> Si l’assuré est attribué à plusieurs PCG soumis à une hiérarchisation, l’assureur n’obtient un supplément que pour le PCG classé le plus haut dans la hiérarchie.
 
 <sup>3</sup> Si l’assuré est attribué à plusieurs PCG qui ne sont pas soumis à une hiérarchisation, l’assureur obtient un supplément pour tous les PCG auxquels l’assuré est attribué.
 
-<sup>4</sup> Si l’assuré est attribué à un PCG combiné, l’assureur n’obtient un supplément que pour le PCG combiné, et non pour les différents PCG qui forment le PCG combiné.[^18]
+<sup>4</sup> Si l’assuré est attribué à un PCG combiné, l’assureur n’obtient un supplément que pour le PCG combiné, et non pour les différents PCG qui forment le PCG combiné.[^19]
 
 ###### Art. 16 Fixationdes suppléments pour PCG
 
@@ -239,7 +239,7 @@ Les suppléments pour PCG sont financés au moyen d’une adaptation du taux de 
 
 <sup>3</sup> Ils reçoivent, pour tous les assurés d’un groupe de risque dont la moyenne de groupe modifiée se situe au-dessus de la moyenne générale au sens de l’art. 14, un taux de contributions de compensation qui correspond à la différence entre les deux moyennes.
 
-###### Art. 18a[^19] Calcul de l’allégement pour les jeunes adultes
+###### Art. 18a[^20] Calcul de l’allégement pour les jeunes adultes
 
 <sup>1</sup> L’allégement prévu à l’art. 16*a*LAMal s’élève, par canton, à 50 % de la différence entre la somme des redevances de risque versées par l’ensemble des assureurs pour les jeunes assurés et la somme des contributions de compensation et des suppléments pour PCG reçues par l’ensemble des assureurs pour les jeunes assurés.
 
@@ -252,7 +252,7 @@ Les suppléments pour PCG sont financés au moyen d’une adaptation du taux de 
 L’institution commune calcule par canton:
 
 - a. l’allégement et la part de chaque assureur à l’allégement;
-- b. la part qui incombe à l’assureur pour le financement de l’allégement.[^20]
+- b. la part qui incombe à l’assureur pour le financement de l’allégement.[^21]
 
 # Section 4 Paiements au titre de la compensation des risques
 
@@ -263,7 +263,7 @@ L’institution commune calcule par canton:
 Pour la compensation des risques de chaque année de compensation, chaque assureur paie ou reçoit:
 
 - a. un acompte qui correspond à la moitié de la redevance de risque qu’il a payée ou de la contribution de compensation qu’il a obtenue pour la compensation des risques de l’avant-dernière année civile précédant l’année de compensation;
-- b.[^21] un paiement final qui résulte du calcul défini aux art. 9 à 18*a*, déduction faite de l’acompte versé.
+- b.[^22] un paiement final qui résulte du calcul défini aux art. 9 à 18*a*, déduction faite de l’acompte versé.
 
 <sup>2</sup>
 
@@ -288,13 +288,13 @@ Ne sont pas autorisées:
 - a. la compensation des créances et des dettes des assureurs entre les compensations des risques de différentes années, de même qu’entre acomptes et paiements finals;
 - b. la compensation des créances et des dettes entre différents assureurs, sauf en cas de fusion ultérieure de ceux-ci.
 
-<sup>6</sup> Dans le cadre du paiement de l’acompte, un intérêt est dû sur les montants versés en trop ou en moins au regard du calcul résultant des art. 9 à 18*a*. Les intérêts sont calculés en fonction des délais de versement des acomptes et des paiements finals et en fonction des montants effectivement versés ou perçus. Le taux d’intérêt correspond au rendement des obligations de la Confédération, si celui-ci est positif. L’institution commune verse et réclame les intérêts au plus tard le 31 décembre de l’année qui suit l’année de compensation.[^22]
+<sup>6</sup> Dans le cadre du paiement de l’acompte, un intérêt est dû sur les montants versés en trop ou en moins au regard du calcul résultant des art. 9 à 18*a*. Les intérêts sont calculés en fonction des délais de versement des acomptes et des paiements finals et en fonction des montants effectivement versés ou perçus. Le taux d’intérêt correspond au rendement des obligations de la Confédération, si celui-ci est positif. L’institution commune verse et réclame les intérêts au plus tard le 31 décembre de l’année qui suit l’année de compensation.[^23]
 
 <sup>7</sup> Les assureurs qui n’acquittent pas à temps les montants dus doivent verser à l’institution commune un intérêt moratoire au taux annuel de 5 %.
 
 # Section 5 Décompte de soldes, information et corrections
 
-###### Art. 20[^23] Décompte de soldes et information
+###### Art. 20[^24] Décompte de soldes et information
 
 <sup>1</sup>
 
@@ -347,11 +347,11 @@ Elle établit, après chaque calcul de la compensation des risques, une statisti
 - c. des taux de redevance et de contribution dans les groupes de risque, par canton;
 - d. des suppléments pour PCG;
 - e. de l’allégement des assureurs par jeune adulte, par canton;
-- f. de la charge financière des assureurs par assuré âgé de 26 ans et plus, découlant de la répercussion des parts qui incombent aux assureurs pour le financement de l’allégement, par canton.[^24]
+- f. de la charge financière des assureurs par assuré âgé de 26 ans et plus, découlant de la répercussion des parts qui incombent aux assureurs pour le financement de l’allégement, par canton.[^25]
 
 <sup>3</sup> Elle établit chaque année un rapport sur la gestion de la compensation des risques.
 
-<sup>4</sup> La statistique et le rapport sont publiés chaque année, le 10 juin au plus tard.[^25]
+<sup>4</sup> La statistique et le rapport sont publiés chaque année, le 10 juin au plus tard.[^26]
 
 <sup>5</sup> L’institution commune et l’OFSP déterminent conjointement le contenu de la statistique et du rapport.
 
@@ -361,7 +361,7 @@ Pour les besoins du calcul des primes des jeunes adultes, l’institution commun
 
 - a. mois d’assurance, par canton et pour l’ensemble de la Suisse;
 - b. prestations brutes, par canton et pour l’ensemble de la Suisse;
-- c. participations aux coûts, par canton et pour l’ensemble de la Suisse .[^26]
+- c. participations aux coûts, par canton et pour l’ensemble de la Suisse .[^27]
 
 # Section 7 Financement
 
@@ -400,13 +400,13 @@ Les assureurs sont tenus de prévoir chaque année les comptes de régularisatio
 
 <sup>1</sup> L’institution commune est tenue, sauf à l’égard de l’OFSP et de ses propres organes de révision, de garder le secret sur les données qui permettent d’identifier l’assureur. Les tiers chargés de traiter les données sont également tenus de garder le secret sur celles-ci.
 
-<sup>2</sup> L’institution commune ne peut utiliser les données récoltées auprès des assureurs que pour procéder à la compensation des risques, pour établir la statistique, pour contrôler les données et pour communiquer les données visées à l’art. 10, al. 3.[^27]
+<sup>2</sup> L’institution commune ne peut utiliser les données récoltées auprès des assureurs que pour procéder à la compensation des risques, pour établir la statistique, pour contrôler les données et pour communiquer les données visées à l’art. 10, al. 3.[^28]
 
 <sup>3</sup> À chaque fois qu’ils utilisent des données, l’institution commune et l’OFSP sont responsables de garantir l’anonymat des assurés.
 
 ###### Art. 27 Procédure et voies de droit
 
-En cas de litige sur l’exécution de la compensation des risques entre un assureur et l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^28].
+En cas de litige sur l’exécution de la compensation des risques entre un assureur et l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^29].
 
 ###### Art. 28 Facturation des frais supplémentaires et mesures d’ordre
 
@@ -432,11 +432,11 @@ L’OFSP procède à une étude scientifique en parallèle. Celle-ci examine not
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du 12 avril 1995 sur la compensation des risques dans l’assurance-maladie[^29] est abrogée.
+L’ordonnance du 12 avril 1995 sur la compensation des risques dans l’assurance-maladie[^30] est abrogée.
 
 ###### Art. 31 Modification d’un autre acte
 
-<sup>…</sup> [^30]
+<sup>…</sup> [^31]
 
 ###### Art. 32 Dispositions transitoires
 
@@ -463,20 +463,21 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^11]: RS 832.12
 [^12]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
 [^13]: RS 832.102
-[^14]: RS 0.831.107
-[^15]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
-[^16]: Introduit par le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
-[^18]: Introduit par le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
+[^14]: Nouvelle teneur selon le ch. I 3 de l’O du 26 oct. 2022 concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
+[^15]: RS 0.831.107
+[^16]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
+[^17]: Introduit par le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
 [^19]: Introduit par le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
+[^20]: Introduit par le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 1847).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
-[^26]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
-[^28]: RS 172.021
-[^29]: [RO 1995 1371, 1998 1841, 2001 140, 2002 925, 2004 5079, 2005 5643, 2006 4705 ch. II 96 4739 ch. I 6, 2007 4477 ch. IV 52, 2009 4761, 2010 6163, 2011 5291, 2013 789, 2014 3481]
-[^30]: La mod. peut être consultée au RO 2016 4059.
+[^26]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
+[^27]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3917).
+[^29]: RS 172.021
+[^30]: [RO 1995 1371, 1998 1841, 2001 140, 2002 925, 2004 5079, 2005 5643, 2006 4705 ch. II 96 4739 ch. I 6, 2007 4477 ch. IV 52, 2009 4761, 2010 6163, 2011 5291, 2013 789, 2014 3481]
+[^31]: La mod. peut être consultée au RO 2016 4059.
