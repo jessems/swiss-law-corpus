@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6941/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/7658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2022)
+vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -77,9 +77,9 @@ beschliesst:
 
 <sup>1</sup> Das Recht der Begnadigung wird in den Fällen, die von den kantonalen Behörden in Anwendung des Strafgesetzbuches, eines anderen Bundesgesetzes oder des kantonalen Rechts abgeurteilt werden, vom Grossen Rat ausgeübt.
 
-<sup>2</sup> Das begründete Begnadigungsgesuch ist beim Staatsrat einzureichen.
+<sup>2</sup> Das begründete Begnadigungsgesuch ist beim Grossen Rat einzureichen.
 
-<sup>3</sup> Nachdem das für den Vollzug der Strafsanktionen zuständige Amt die nötigen Auskünfte eingeholt hat, übermittelt der Staatsrat das Gesuch dem Grossen Rat.
+<sup>3</sup> Die Begnadigungs-, Petitions- und Volksmotionskommission verlangt von der Behörde, die mit dem Vollzug der strafrechtlichen Sanktionen beauftragt ist, die für die Prüfung des Gesuchs nützlichen Informationen.
 
 <sup>4</sup> Das für den Vollzug der Strafsanktionen zuständige Amt kann den Vollzug der ausgefällten Strafe bis zum Entscheid über das Gesuch vorläufig aussetzen, namentlich dann, wenn die Begnadigung ohne diese Massnahme illusorisch würde.
 
@@ -271,6 +271,8 @@ beschliesst:
 | 06.10.2021 | Art. 9 Abs. 2 | geändert | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 10 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 10 Abs. 3 | geändert | 01.01.2022 | 2021_120 |
+| 13.10.2022 | Art. 7 Abs. 2 | geändert | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 7 Abs. 3 | geändert | 01.01.2023 | 2022_110 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -282,6 +284,8 @@ beschliesst:
 | Art. 3 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 4 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 5 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 7 Abs. 2 | geändert | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 7 Abs. 3 | geändert | 13.10.2022 | 01.01.2023 | 2022_110 |
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 8a | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 8b | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
