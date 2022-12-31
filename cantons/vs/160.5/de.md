@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/2684/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/3209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Unvereinbarkeiten
 
-vom 11.02.1998 (Stand 01.01.2021)
+vom 11.02.1998 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -87,7 +87,7 @@ verordnet:
 
 ###### Art. 9 Gerichte
 
-<sup>1</sup> Es können nicht voll- oder nebenamtliche Richter sein: \*
+<sup>1</sup> Es können nicht voll- oder nebenamtliche Richter oder Beisitzer am Kantonsgericht sein: \*
 
 - a) die Mitglieder des Grossen Rates;
 - b) die Mitglieder des Staatsrates;
@@ -95,6 +95,13 @@ verordnet:
 - d) die Regierungsstatthalter und ihre Substitute;
 - e) \* die Mitglieder einer Gemeindebehörde;
 - f) \* die vollamtlichen Vertreter der Staatsanwaltschaft.
+
+###### Art. 9a \* Kindes- und Erwachsenenschutzbehörde
+
+<sup>1</sup> Mit Ausnahme der Mitglieder der Ur- und Burgerversammlungen können nicht Mitglieder oder Stellvertreter der Kindes- und Erwachsenenschutzbehörde oder Schreiber der Behörde sein:
+
+- a) die Mitglieder der Legislativ-, Exekutiv-, Verwaltungs- und Gerichtsbehörden auf Gemeinde-, Burger-, Kantons- und Bundesebene;
+- b) die Beamten und Angestellten der Einwohner- und Burgergemeinden.
 
 ## 2.2 Unvereinbarkeiten aufgrund der Unterordnung eines Amtes unter ein anderes Amt
 
@@ -110,7 +117,7 @@ verordnet:
 
 ###### Art. 12
 
-<sup>1</sup> Die Ehegatten, Verwandten in gerader und in der Seitenlinie bis zum dritten Grad sowie die Verschwägerten bis zum zweiten Grad können nicht gleichzeitig Mitglieder des Staatsrates oder des gleichen Gerichtes sein.
+<sup>1</sup> Die Ehegatten, Verwandte in gerader und in der Seitenlinie bis zum dritten Grad sowie die Verschwägerten bis zum zweiten Grad können nicht gleichzeitig Mitglieder des Staatsrates, des gleichen Gerichts, Mitglieder oder Stellvertreter der gleichen Kindes- und Erwachsenenschutzbehörde sein. \*
 
 <sup>2</sup> Sie können auch nicht gleichzeitig administrative oder richterliche Ämter besetzen, deren eines dem anderen unmittelbar untergeordnet ist.
 
@@ -243,6 +250,9 @@ CSW RO/AGS 1998 f 21, 338 | d 22, 366
 | 11.09.2014 | 01.07.2016 | Art. 9 Abs. 1 | geändert | BO/Abl. 40/2014, 27/2016 |
 | 13.09.2019 | 01.01.2021 | Art. 9 Abs. 1, e) | geändert | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 9 Abs. 1, f) | eingefügt | RO/AGS 2020-054 |
+| 17.12.2020 | 01.01.2023 | Art. 9a | eingefügt | RO/AGS 2021-123, 2021-124 |
+| 17.12.2020 | 01.01.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-123, 2021-124 |
+| 11.03.2022 | 01.01.2023 | Art. 9 Abs. 1 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,5 +266,8 @@ CSW RO/AGS 1998 f 21, 338 | d 22, 366
 | Art. 7 Abs. 1, e) | 11.09.2014 | 01.07.2016 | geändert | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 Abs. 1, f) | 11.09.2014 | 01.07.2016 | eingefügt | BO/Abl. 40/2014, 27/2016 |
 | Art. 9 Abs. 1 | 11.09.2014 | 01.07.2016 | geändert | BO/Abl. 40/2014, 27/2016 |
+| Art. 9 Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 9 Abs. 1, e) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 9 Abs. 1, f) | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
+| Art. 9a | 17.12.2020 | 01.01.2023 | eingefügt | RO/AGS 2021-123, 2021-124 |
+| Art. 12 Abs. 1 | 17.12.2020 | 01.01.2023 | geändert | RO/AGS 2021-123, 2021-124 |
