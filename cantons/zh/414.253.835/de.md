@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/414.253.835-116.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.835-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -137,9 +137,9 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsre
 
 <sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-###### § 16 Titel
+###### § 16[^6] Titel
 
-Der Masterstudiengang wird mit folgendem Titel abgeschlossen: «Master of Science ZFH in Wirtschaftsinformatik».
+Der Masterstudiengang wird mit folgendem Titel abgeschlossen: «Master of Science ZHAW in Wirtschaftsinformatik».
 
 # F. Schlussbestimmungen
 
@@ -157,7 +157,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Wirtschaftsinformatik a
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -174,3 +174,4 @@ www.zhaw.ch ) eingesehen werden.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^5]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 519; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
