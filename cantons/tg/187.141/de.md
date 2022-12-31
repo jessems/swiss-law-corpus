@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.141"
 title: "Geschäftsreglement des Evangelischen Kirchenrates des Kantons Thurgau"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/189353/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32725"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Geschäftsreglement des Evangelischen Kirchenrates des
 Kantons Thurgau
-vom 12. März 2008 (Stand 1. Juni 2008)
+vom 12. März 2008 (Stand 1. Januar 2023)
 
 Gestützt auf § 71 der Verfassung der Evangelischen Landeskirche des Kantons
 Thurgau vom 27. November 20001) gibt sich der Evangelische Kirchenrat des
@@ -28,14 +28,16 @@ Präsidium
 des Kirchenrates an seine Stelle.
 § 2
 Kollegialbehörde
-1 Der Kirchenrat besteht aus fünf Mitgliedern. Er vertritt seine Beschlüsse als Kollegialbehörde. Die Ratsmitglieder sind grundsätzlich dem Mehrheitsbeschluss verpflichtet. Der Kirchenrat kann auf Antrag mit Mehrheitsbeschluss für einzelne Geschäfte die Aufhebung der Kollegialitätspflicht beschliessen und damit die Vertretung einer abweichenden Meinung der Minderheit nach aussen zulassen.
+1 Der Kirchenrat vertritt seine Beschlüsse als Kollegialbehörde. Die Ratsmitglieder
+sind grundsätzlich dem Mehrheitsbeschluss verpflichtet. Der Kirchenrat kann auf
+Antrag mit Mehrheitsbeschluss für einzelne Geschäfte die Aufhebung der Kollegialitätspflicht beschliessen und damit die Vertretung einer abweichenden Meinung der
+Minderheit nach aussen zulassen. *
 § 3
 Unfall- und Haftpflichtversicherung
 1 Die Mitglieder des Kirchenrates werden durch die Landeskirche gegen Unfall und
 gegen Haftpflichtansprüche versichert. Die Prämien gehen mit Ausnahme allfälliger
 Beiträge für die Nichtbetriebsunfallversicherung zulasten der Landeskirche. Für die
 NBU-Prämien gelten die gleichen Bestimmungen wie für das übrige landeskirchliche Personal2).
-
 1)
 2)
 
@@ -70,15 +72,15 @@ eine Nominationskommission bestehend aus zwei Kirchenratsmitgliedern und gegeben
 Kirchenrates einen oder mehrere Vorschläge. Der Kirchenrat ist daran nicht gebunden.
 § 6
 Beschlussfassung
-1 Der Kirchenrat ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
-Anträge aus einem Ressort werden in der Regel nur in Anwesenheit des Ressortzuständigen behandelt. In dringenden Fällen oder nach Absprache kann auch das Kirchenratspräsidium ein Geschäft vertreten.
+1 Der Kirchenrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+Anträge aus einem Ressort werden in der Regel nur in Anwesenheit des Ressortzuständigen behandelt. In dringenden Fällen oder nach Absprache kann auch das Kirchenratspräsidium ein Geschäft vertreten. *
 2 Bei Abstimmungen entscheidet die Mehrheit der Stimmenden. Bei Stimmengleichheit gilt derjenige Antrag als angenommen, für den das Präsidium gestimmt hat. Es
 wird offen abgestimmt.
 § 7
 Zirkulationsbeschlüsse
 1 In dringenden Fällen erfolgt die Beschlussfassung auf dem Weg der Zirkulation.
-Der Beschluss kommt zustande, wenn mindestens drei Mitglieder dem Antrag
-schriftlich zugestimmt haben.
+Der Beschluss kommt zustande, wenn die Mehrheit der Mitglieder dem Antrag
+schriftlich zugestimmt hat. *
 § 8
 Präsidialbeschluss
 1 Kann der Kirchenrat in Angelegenheiten, die keinen Aufschub zulassen, nicht
@@ -102,7 +104,8 @@ Ressort Recht übertragen.
 
 § 10
 Ausstand
-1 Es gilt die Ausstandsregel gemäss Verwaltungsrechtspflegegesetz 1).
+1 Es gilt die Ausstandsregel gemäss dem Gesetz über die Verwaltungsrechtspflege
+(VRG)1).
 2 Hat ein Mitglied aus persönlichen Gründen den Ausstand zu wahren, verlässt es die
 Sitzung. In den übrigen Fällen bleibt es anwesend, nimmt jedoch an der Beratung
 oder Abstimmung nicht teil.
@@ -114,7 +117,7 @@ Amtsgeheimnis
 III. Sitzungen
 § 12
 Termine und Teilnahme
-1 Es finden in der Regel monatlich zwei bis vier Sitzungen statt. Eine ausserordentli che Sitzung findet statt auf Einladung des Kirchenratspräsidiums aufgrund anstehender Geschäfte oder auf Begehren von mindestens drei Mitgliedern.
+1 Es finden in der Regel monatlich zwei bis vier Sitzungen statt. Eine ausserordentli che Sitzung findet statt auf Einladung des Kirchenratspräsidiums aufgrund anstehender Geschäfte oder auf Begehren der Mehrheit der Mitglieder. *
 2 Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet. Im Verhinderungsfall ist das Präsidium rechtzeitig zu informieren.
 3 Zur Beratung einzelner Traktanden können Kommissionsmitglieder oder andere
 Sachverständige beigezogen werden. Über die Teilnahme entscheidet das Präsidium
@@ -124,7 +127,6 @@ Traktandenliste aufzuführen.
 Einladung und Unterlagen
 1 Einladung und Sitzungsunterlagen sind rechtzeitig zuzustellen, so dass sie in der
 Regel zwei Tage vor der Sitzung im Besitz der Ratsmitglieder sind.
-
 1)
 
 RB 170.1
@@ -188,32 +190,32 @@ IV. Ressorts
 § 20
 Aufteilung und Stellvertretung
 1 Die Aufgaben des Kirchenrates werden Ressorts zugeordnet, für die mindestens je
-ein Mitglied des Kirchenrates zuständig ist. Die Stellvertretung für alle Ressorts erfolgt durch das Kirchenratspräsidium.
+ein Mitglied des Kirchenrates zuständig ist. Es besteht eine Stellvertretungsregelung. *
 2 Die aktuelle Gliederung und Abgrenzung der Ressorts wird jeweils im Jahresbericht festgehalten.
 § 21
 Aufgaben
 1 Die Zuständigkeit für ein Ressort umfasst hauptsächlich folgende Aufgaben:
 1.
 Formulierung der kurz- und mittelfristigen Zielsetzungen und Aufzeigen der
-künftigen Aufgaben;
+künftigen Aufgaben
 2.
-Erarbeitung eines Budgetentwurfs zuhanden des Kirchenrates in Zusammenarbeit mit dem Amt oder den Ämtern;
+Erarbeitung eines Budgetentwurfs zuhanden des Kirchenrates in Zusammenarbeit mit dem Amt oder den Ämtern
 3.
 Vorbereitung von Anträgen aus dem Ressort an den Kirchenrat allenfalls in
-Zusammenarbeit mit den Kommissionen oder den landeskirchlichen Angestellten;
+Zusammenarbeit mit den Kommissionen oder den landeskirchlichen Angestellten
 4.
 Vertretung des Budgets und der Anträge im Kirchenrat und gegebenenfalls
-gegenüber der Synode;
+gegenüber der Synode
 5.
 Begleitung von Projekten, die zu Kirchenratsbeschlüssen führen oder solche
-vollziehen;
+vollziehen
 6.
-Führung oder Vertretung in den zugeordneten Kommissionen;
+Führung oder Vertretung in den zugeordneten Kommissionen
 7.
-Wahrnehmung von Delegationen;
+Wahrnehmung von Delegationen
 8.
 Operative Führung des Ressorts: Überwachung der Aufgabenerfüllung und
-Verantwortung für den Vollzug der Beschlüsse und die Einhaltung des Budgets.
+Verantwortung für den Vollzug der Beschlüsse und die Einhaltung des Budgets
 
 5
 
@@ -234,24 +236,24 @@ Mitarbeitenden und dem Kirchenrat.
 Präsidium
 1 Das Präsidium umfasst insbesondere folgende Aufgaben:
 1.
-Kirchenratssitzungen vorbereiten und leiten;
+Kirchenratssitzungen vorbereiten und leiten
 2.
-Die eingehenden Geschäfte prüfen und über deren Erledigungsart entscheiden;
+Die eingehenden Geschäfte prüfen und über deren Erledigungsart entscheiden
 3.
 Entscheiden über Geschäfte, deren Behandlung durch Reglemente, Erlasse
 oder langjährige Übung gegeben sind und diese in Protokollen festhalten, die
-der Gesamtbehörde zur Kenntnisnahme unterbreitet werden;
+der Gesamtbehörde zur Kenntnisnahme unterbreitet werden
 4.
-Den Geschäftsgang überwachen und die Zusammenarbeit zwischen den Ressorts und ressortunabhängigen Sachgebieten, den Ausschüssen, der Verwaltung und den Arbeitsstellen organisieren;
+Den Geschäftsgang überwachen und die Zusammenarbeit zwischen den Ressorts und ressortunabhängigen Sachgebieten, den Ausschüssen, der Verwaltung und den Arbeitsstellen organisieren
 5.
 Die Gesamtbehörde gegen aussen und gegenüber den Kirchgemeinden sowie
 der Verwaltung, den Dienststellen, den Inhabern gesamtkirchlicher Ämter und
-Kommissionen repräsentieren und vertreten, soweit diese Aufgabe nicht delegiert wird;
+Kommissionen repräsentieren und vertreten, soweit diese Aufgabe nicht delegiert wird
 6.
 Das landeskirchliche Personal gegebenenfalls in Zusammenarbeit mit den
-Ressortverantwortlichen führen;
+Ressortverantwortlichen führen
 7.
-Die Öffentlichkeit im Namen der Gesamtbehörde informieren.
+Die Öffentlichkeit im Namen der Gesamtbehörde informieren
 
 V. Kirchenrätliche Kommissionen
 § 24
@@ -388,11 +390,10 @@ Zeichnungsbefugnis
 1 Es zeichnen zu zweien das Kirchenratspräsidium und das Aktuariat, bei Stellvertretung das Quästorat, für die Gesamtbehörde.
 2 Es zeichnen zu zweien das Kirchenratspräsidium und das Quästorat für Kapitalanlagen und bei finanziellen Entscheidungen des Kirchenrates oder der Finanzkommission.
 
-5. Schlussbestimmungen
-§ 35
-Inkrafttreten
-1 Das Reglement mit Anhang 1 als Bestandteil des Reglements tritt auf den 1. Juni
-2008 in Kraft.
+5. … *
+§ 35 *
+
+…
 
 9
 
@@ -403,24 +404,59 @@ Geschäftsreglement des Evangelischen Kirchenrates
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 2 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 12 Abs. 1
+§ 20 Abs. 1
+Titel 5.
+§ 35
 
 10
 
 Beschluss
 12.03.2008
+29.06.2022
+29.06.2022
+29.06.2022
+29.06.2022
+29.06.2022
+29.06.2022
+29.06.2022
 
 Inkrafttreten
 01.06.2008
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 Amtsblatt
 18/2008
+51/2022
+51/2022
+51/2022
+51/2022
+51/2022
+51/2022
+51/2022
 
 187.141
 
-Geschäftsreglement Evangelischer Kirchenrat
+Geschäftsreglement des Evangelischen Kirchenrates
 
 Anhang 1: Kirchenrätliche Kommissionen
 Kommission Grundlage / Aufgabe
@@ -432,16 +468,13 @@ KR
 
 Finanzkommission
 
-§ 29 des Geschäftsreglements des
+§ 29 des Geschäftsreglements des Präsidi- 3
 Kirchenrates
+alressort
 – Vorbereitung von Finanzentscheiden zu Handen des Kirchenrates
 – Unterstützung der Tätigkeit
 des Quästorats
 – Antrag betr. Stipendiengewährung
-
-Präsidialressort
-
-3
 
 2
 
@@ -451,8 +484,9 @@ Kommission
 kirchliche
 Bauten
 
+Präsidi- 3
 KR-Beschluss vom 06.05.1964
-Präsidi– Unterstützung der Kirchenvor- alressort
+– Unterstützung der Kirchenvor- alressort
 steherschaften bei der Aufgabe
 des Erhalts von bestehenden
 Bauten und bei der Planung
@@ -461,8 +495,6 @@ und Ausführung von Neubauten
 Entscheiden betr. Anerkennung des Aufwands in Finanzausgleichsgemeinden
 – Verbindung zur kant. Denkmalpflege sicherstellen
 
-3
-
 –
 
 1 Pfarrer
@@ -470,9 +502,6 @@ Entscheiden betr. Anerkennung des Aufwands in Finanzausgleichsgemeinden
 1 Mitglied
 der kant.
 Denkmalpflege*
-
-Kommission
-für Diakonie
 
 Synodebeschlüsse vom
 28.06.1993/23.06.1997
@@ -487,11 +516,9 @@ Werke
 
 1
 
-Kommission
-für Frauenanliegen
-
-KR-Beschluss vom 09.12.1998
-aus Arbeitsgruppe Dekade «Kirche in Solidarität mit den Frauen»
+Kommission KR-Beschluss vom 09.12.1998
+für Frauenan- aus Arbeitsgruppe Dekade «Kirliegen
+che in Solidarität mit den Frauen»
 hervorgegangen
 
 Diakonie und
@@ -501,10 +528,6 @@ Werke
 
 1
 
-Kommission
-HEKS/Brot
-für alle
-
 In Überarbeitung (Vorlage «Mis- Diakosion und Diakonie» in Behandlung nie und
 durch Synode)
 Werke
@@ -513,16 +536,23 @@ Werke
 
 1
 
+Kommission
+für Diakonie
+
+Kommission
+HEKS/Brot
+für alle
+
 * mit je 1
 Stellvertreter
 1 Vertretung
-HEKSRegionalstelle
+HEKS-Regionalstelle
 
 1
 
 187.141
 
-Geschäftsreglement Evangelischer Kirchenrat
+Geschäftsreglement des Evangelischen Kirchenrates
 
 Kommission Grundlage / Aufgabe
 
@@ -533,11 +563,11 @@ KR
 
 Missionskommission
 
-In Überarbeitung (Vorlage «Mis- Seelsorsion und Diakonie» in Behandlung ge, Misdurch Synode)
-sion,
+In Überarbeitung (Vorlage «Mis- Seel5
+sion und Diakonie» in Behandlung sorge,
+durch Synode)
+Mission,
 Theologie
-
-5
 
 1
 
@@ -556,11 +586,8 @@ Kommission
 kirchliches
 Feiern
 
-§ 32 ff. Verordnung KKJ und
-Synodebeschluss vom 26. Nov.
-2001
-
-KKJ
+§ 32 ff. Verordnung KKJ und Sy- KKJ
+nodebeschluss vom 26. Nov. 2001
 
 5-7
 
@@ -588,9 +615,7 @@ Werke
 
 2
 
-KRMitglied
-Ressort
-KKJ
+KR-Mitglied Ressort KKJ
 
 Kommission
 Erwachsenenbildung
@@ -604,8 +629,7 @@ Erwachsenenbildung
 – Begleitung der in der EB Tätigen
 – Vergabe von projektbezogenen Aufträgen
 
-Theologie/
-Erwachsenenbildung/
+Theologie/ Erwachsenenbildung/
 Medien
 
 5-6
@@ -613,9 +637,8 @@ Medien
 1-2
 
 Je 2 aus
-dem Bereich gemeindebezogene
-EB und
-tecum
+dem Bereich gemeindebezogene EB
+und tecum
 
 ArbeitsVertrag ELK mit Heimstättenvergruppe tecum ein (bzw. Verein tecum) vom
 13.08.1980 und Gesamtkonzept
@@ -623,8 +646,7 @@ der Synode über die Erwachsenenbildung vom 25.11.1996
 – Programmgestaltung tecum
 – Aufsicht über tecum-Leitung
 
-Theologie/
-Erwachsenenbildung/
+Theologie/ Erwachsenenbildung/
 Medien
 
 5-7
@@ -635,7 +657,7 @@ Medien
 
 187.141
 
-Geschäftsreglement Evangelischer Kirchenrat
+Geschäftsreglement des Evangelischen Kirchenrates
 
 Kommission Grundlage / Aufgabe
 
@@ -651,10 +673,9 @@ die Erwachsenenbildung vom
 25.11.1996
 – Begleitung der Beauftragten
 für die Theologiekurse
-– Verbindung KatechetikAusbildung/ Theologiekurs
+– Verbindung Katechetik-Ausbildung/ Theologiekurs
 
-Theologie/
-Erwachsenenbildung/
+Theologie/ Erwachsenenbildung/
 Medien
 sowie
 KKJ
@@ -663,7 +684,7 @@ KKJ
 
 2
 
-KRMitglied
+KR-Mitglied
 Ressort
 KKJ
 
@@ -676,8 +697,7 @@ vom 14.05.1986
 – Begleitung der Verantwortlichen für die kirchlichen Sendungen bei Radio Top
 – Verbindung Kirche/Medien
 
-Theologie/
-Erwachsenenbildung/
+Theologie/ Erwachsenenbildung/
 Medien
 
 7
@@ -719,8 +739,7 @@ befristet 2004-2008
 
 1
 
-Theologie/
-Erwachsenenbildung/
+Theologie/ Erwachsenenbildung/
 Medien
 
 3
