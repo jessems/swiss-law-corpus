@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "341.1"
 title: "Loi sur l'exécution des peines et mesures"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199253/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9677"
 format: "pdf"
 ---
@@ -575,35 +575,57 @@ l'exécution de peines et mesures et l’agent de probation sont tenus
 réciproquement de se communiquer tous les renseignements, y compris les
 données sensibles et les profils de la personnalité, nécessaires à
 l’accomplissement de leurs tâches.12)
-2 Les autorités judiciaires, la police, les autorités en charge de l’asile et des
+2 Les autorités judiciaires, les autorités migratoires cantonales et tout autre
 
-migrants et tout autre service désigné par le Gouvernement fournissent au
-Service juridique ainsi qu’à l’autorité de probation tous les renseignements, y
-compris les données sensibles et les profils de la personnalité, nécessaires à
-l’accomplissement de leurs tâches.
-3 Le Service juridique avise l’autorité compétente en matière de police des
+service désigné par le Gouvernement fournissent au Service juridique ainsi
+qu’à l’agent de probation tous les renseignements, y compris les données
+sensibles et les profils de la personnalité, nécessaires à l’accomplissement de
+leurs tâches.23)
+2bis Le Service juridique, l’agent de probation, les établissements de détention
 
-étrangers de la date de libération, conditionnelle ou définitive, de l’exécution
-d’une peine privative de liberté ou d’une mesure en milieu fermé subie par
-une personne étrangère.
-4
+du canton et la Police cantonale peuvent échanger mutuellement, ainsi
+qu’avec la police et les établissements de détention d’autres cantons et avec
+d’autres personnes ou organes intervenant dans le cadre de l’exécution des
+peines et mesures, des renseignements, y compris des données sensibles et
+des profils de la personnalité, dans le but d’assurer la sécurité publique ainsi
+que le placement et le suivi de personnes condamnées. Ils sont habilités à
+transmettre le dossier ou des éléments de celui-ci.24)
+Le Service juridique, l’agent de probation et les établissements de
+détention du canton peuvent solliciter, en particulier dans le but d’assurer la
+sécurité publique ou d’instruire des dossiers, la collaboration d’autres
+autorités, institutions ou personnes impliquées dans le suivi de la personne
+concernée. Ils peuvent alors échanger avec elles les renseignements et
+documents mentionnés à l’alinéa 2bis. Ils peuvent également répondre à des
+demandes de collaboration d’autres cantons.24)
+2ter
 
-Dans la mesure où cela est nécessaire, le Service juridique et les
-établissements de détention du Canton sont habilités à transmettre le dossier
-ou des éléments de celui-ci, y compris les données sensibles et les profils de
-la personnalité, à la direction d’un établissement pénitentiaire ou à d’autres
-personnes ou organes intervenant dans le cadre de l’exécution des peines et
-mesures.
+2quater
+
+Le Service juridique et l'agent de probation peuvent informer des
+autorités ou des personnes de la mise en œuvre d’une mesure, d’une règle
+de conduite ou d’une condition posée à l’exécution d’une sanction qui les
+concerne directement.24)
+
+10
+
+341.1
+3 Le Service juridique avise l’autorité migratoire cantonale compétente de la
+
+date de libération, conditionnelle ou définitive, de l’exécution d’une peine ou
+d’une mesure privative de liberté subie par une personne étrangère.23)
+4 …25)
 5
 
 Dans la mesure où cela est nécessaire, les autorités compétentes
 communiquent aux offices des poursuites et faillites le lieu de détention des
 personnes prévenues ou soumises à une sanction pénale.
+6 L’agent de probation communique régulièrement à la Police cantonale ainsi
 
-10
-
-341.1
-
+qu’au Ministère public le nom, le prénom, l’adresse et la date de naissance
+des personnes condamnées dont il assure le suivi ainsi que les éventuelles
+règles de conduite qui leur sont imposées. La Police cantonale et le Ministère
+public signalent à l’agent de probation les événements particuliers pouvant
+nécessiter une intervention de sa part.24)
 Libération du
 secret médical
 et de fonction
@@ -636,6 +658,10 @@ forensique.
 par un médecin.
 3 Elle est exécutée par du personnel médical.
 
+11
+
+341.1
+
 SECTION 3 : Travail d'intérêt général
 Principe
 
@@ -658,11 +684,6 @@ convention
 Art. 23 1 Le Service juridique détermine le travail d'intérêt général à accomplir
 par le biais d'une décision ou d'une convention passée avec le bénéficiaire et
 la personne condamnée.
-
-11
-
-341.1
-
 2
 
 La décision ou la convention peut notamment comporter les éléments
@@ -694,6 +715,11 @@ du travail à accomplir.
 2 Si la personne condamnée manque à son travail, les heures perdues doivent
 
 être rattrapées, même si l’absence a été excusée.
+
+12
+
+341.1
+
 Devoirs de
 la personne
 condamnée
@@ -719,10 +745,6 @@ et de repas
 
 Art. 27 Les frais de déplacement entre le domicile et le lieu de travail ainsi
 que les frais de repas sont à la charge de la personne condamnée.
-
-12
-
-341.1
 
 Changement
 de travail
@@ -757,8 +779,12 @@ travail
 Art. 31 Lorsque la personne condamnée a accompli la totalité du travail
 d'intérêt général, le bénéficiaire l'atteste par écrit à l'adresse du Service
 juridique.
-SECTION 4 : Surveillance électronique18)
 
+13
+
+341.1
+
+SECTION 4 : Surveillance électronique18)
 Principe
 
 Art. 31a18) 1 Le Service juridique est compétent pour ordonner la surveillance
@@ -774,11 +800,6 @@ Modalités
 
 Art. 31b18) 1 Le Gouvernement définit, par voie d’ordonnance, les modalités
 applicables à l’exécution par surveillance électronique.
-
-13
-
-341.1
-
 2 Il désigne en particulier les autorités compétentes pour installer l’appareil
 
 électronique, recevoir les données et en prendre connaissance, ainsi que
@@ -812,8 +833,13 @@ surveillance électronique. L’autorité d’exécution peut extraire et enregi
 données sur un support indépendant en cas de contestation liée à l’exécution
 de la sanction. Il en va de même si une autorité judiciaire l’exige dans le cadre
 d’une procédure pénale.
+
+14
+
+341.1
+
 SECTION 5 : Semi-détention18)
-Art. 31d18) 1 Le Service juridique est compétent pour autoriser la semidétention au sens de l’article 77b du Code pénal suisse 1) ainsi que pour fixer
+Art. 31d18) 1 Le Service juridique est compétent pour autoriser la semidétention au sens de l’article 77b du Code pénal suisse1) ainsi que pour fixer
 les conditions et charges y relatives. Il met fin à la semi-détention si les
 conditions ne sont plus réunies (art. 77b, al. 4, CP).
 2 Au surplus, les dispositions concordataires relatives à la semi-détention sont
@@ -821,11 +847,6 @@ conditions ne sont plus réunies (art. 77b, al. 4, CP).
 applicables.
 CHAPITRE IV : …14)
 Art. 32 et 3314)
-
-14
-
-341.1
-
 CHAPITRE V : Sort des frais découlant de l'exécution
 
 Participation
@@ -856,6 +877,11 @@ privative de liberté suspendue au profit de la mesure. Au-delà de cette durée
 les frais sont avancés par l’Etat et admis à la répartition des charges entre
 l’Etat et les communes conformément à la législation sur l’action sociale au
 titre de l’aide matérielle.
+
+15
+
+341.1
+
 2 Les frais de traitement ambulatoire sont avancés par l'Etat et admis à la
 
 répartition des charges entre l’Etat et les communes au titre de l'action
@@ -880,10 +906,6 @@ frais
 Art. 38 1 En tenant compte de l’ensemble des circonstances, en particulier du
 rapport entre les frais à engager et le recouvrement que l’on peut escompter,
 le Service juridique décide s’il y a lieu de procéder à ce recouvrement.
-
-15
-
-341.1
 2 Il peut, par voie de décision, fixer le montant des frais mis à la charge de la
 
 personne condamnée.
@@ -903,6 +925,11 @@ Procédure
 Art. 40 1 Le droit de recourir en grâce est régi par l'article 382 du Code pénal
 suisse1).
 2 Le recours en grâce doit être formé par écrit devant le Gouvernement.
+
+16
+
+341.1
+
 3
 
 S'il l'estime nécessaire, celui-ci peut notamment se faire présenter un
@@ -930,11 +957,6 @@ grâce
 
 Art. 42 1 Aucun condamné ne peut décliner la grâce légalement prononcée à
 son égard.
-
-16
-
-341.1
-
 2 En revanche, il peut refuser une commutation de la peine.
 
 CHAPITRE VII : Dispositions de procédure, transitoires et finales
@@ -956,6 +978,11 @@ provisionnelles.
 
 Pour le surplus, la procédure est régie par le Code de procédure
 administrative6).
+
+17
+
+341.1
+
 Concordat
 
 Art. 44 L'Etat peut adhérer à des concordats intercantonaux en matière
@@ -983,10 +1010,6 @@ facultatif
 
 Art. 48 La présente loi est soumise au référendum facultatif.
 
-17
-
-341.1
-
 Entrée en
 vigueur
 
@@ -1011,8 +1034,16 @@ RS 312.0
 9) Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
 10) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril
 2015
-11) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
-12) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier
+2)
+
+18
+
+341.1
+
+11)
+
+Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
+Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier
 2017
 13) Introduit(e) par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
 14) Abrogés par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
@@ -1028,6 +1059,14 @@ RS 312.0
 20) Introduit par le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1 er septembre 2020
 21) RS 780.1
 22) Introduit par le ch. I de la loi du 29 janvier 2020, en vigueur depuis le 1er janvier 2021
-2)
+23) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier
+2023
+24) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
+25) Abrogé par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
+12)
 
-18
+19
+
+341.1
+
+20
