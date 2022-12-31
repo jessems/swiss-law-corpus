@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci nel traffico <br>con gli Stati
 
 (Ordinanza sul libero scambio 1)
 
-del 18 giugno 2008 (Stato 1° gennaio 2022)
+del 18 giugno 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -45,45 +45,37 @@ decreta:
 
 ###### Art. 3 e 4[^10]
 
-###### Art. 5 Disposizioni in materia d’origine
+###### Art. 5[^11] Disposizioni in materia d’origine
 
-<sup>1</sup> Fatto salvo il capoverso 2, le aliquote di dazio fissate nell’allegato 2 della presente ordinanza sono applicabili solo alle merci che adempiono le condizioni d’origine stabilite nelle convenzioni, negli accordi e negli scambi di lettere menzionati nell’allegato 1.
-
-<sup>2</sup>
-
-L’«aliquota preferenziale UE» di cui all’allegato 2 è applicabile alle merci delle voci di tariffa 2309.1021 e 2309.1029, qualora la domanda di attribuzione di una quota del contingente doganale n. 32 sia corredata del rispettivo titolo d’esportazione UE AGREX, fornendo la prova che:
-
-- a. tutte le materie prime utilizzate sono state prodotte interamente nell’UE; e
-- b. l’UE non ha accordato sovvenzioni per l’esportazione delle merci in questione.
+Le aliquote di dazio fissate nell’allegato 2 della presente ordinanza sono applicabili solo alle merci che adempiono le condizioni d’origine stabilite nelle convenzioni, negli accordi e negli scambi di lettere menzionati nell’allegato 1.
 
 ###### Art. 6 Preferenza doganale in base all’utilizzo della merce
 
-Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^11] sulle dogane.
+Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^12] sulle dogane.
 
 ###### Art. 7 Diritto previgente: abrogazione
 
-L’ordinanza del 8 marzo 2002[^12] sulle aliquote di dazio per le merci nel traffico con l’AELS e la CE è abrogata.
+L’ordinanza del 8 marzo 2002[^13] sulle aliquote di dazio per le merci nel traffico con l’AELS e la CE è abrogata.
 
 ###### Art. 8 Modifica del diritto vigente
 
-…[^13]
+…[^14]
 
 ###### Art. 9 Entrata in vigore
 
-# La presente ordinanza entra in vigore il 1° agosto 2008.
+La presente ordinanza entra in vigore il 1° agosto 2008.
 
 Allegato 1
 
-(art. 1 cpv. 1, 5 cpv. 1)
+(art. 1 cpv. 1 e art. 5)
 
 # Elenco delle convenzioni, degli accordi e degli scambi di lettere
 
 - 1.
   Accordi e scambi di lettere con l’Unione europea (UE):
-  - a. Accordo del 22 luglio 1972[^14] tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
-  - b. Scambio di lettere del 14 luglio 1986[^15] tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
-  - c. Scambio di lettere del 30 giugno 1996[^16] tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la Comunità europea nel quadro dell’OMC;
-  - d. Accordo del 21 giugno 1999[^17] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e Atto finale).
+  - a. Accordo del 22 luglio 1972[^15] tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
+  - b. Scambio di lettere del 14 luglio 1986[^16] tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
+  - c. Accordo del 21 giugno 1999[^17] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e Atto finale).
 - 2. Convenzione del 4 gennaio 1960[^18] istitutiva dell’Associazione europea di libero scambio (con allegati, atto finale e dichiarazioni) incluso l’emendamento del 21 giugno 2001.
 
 Allegato 2
@@ -925,7 +917,7 @@ Allegato 3
 
 | N. del <br>contingente doganale | Voce di tariffa[^19] | Designazione della merce | Volume del<br>contingente doganale |
 |---|---|---|---|
-| 32 | 2309.1021/1029 | Alimenti per cani o gatti condizionati per la vendita al minuto, in recipienti ermeticamente chiusi | 6 000 t lorde |
+| 32 | 2309.1021/1029 | Alimenti per cani e gatti condizionati per la vendita al minuto, in recipienti ermeticamente chiusi | 6 000 t nette |
 | 101 | ex 0210.1191 | Prosciutti e loro pezzi, non disossati, di animali della specie suina, escluso il cinghiale, salati o in salamoia, secchi o affumicati | 1 000 t nette |
 |  | ex 0210.1991 | Prosciutti e loro pezzi, disossati, di animali della specie suina, escluso il cinghiale, salati o in salamoia, secchi o affumicati |  |
 | 102 | ex 0210.2010 | Carni di animali della specie bovina, secche | 200 t nette |
@@ -948,9 +940,11 @@ Allegato 3
 | 105 | 0603.1210 | Garofani, recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre | 1 000 t nette |
 |  | 0603.1110 | Rose, recise, per mazzi o per ornamento, fresche, dal 1° maggio al 25 ottobre |  |
 |  |  | Fiori e boccioli di fiori (esclusi garofani e rose), recisi, per mazzi o per ornamento dal 1° maggio al 25 ottobre: |  |
+
+| N. del <br>contingente doganale | Voce di tariffa | Designazione della merce | Volume del<br>contingente doganale |
+|---|---|---|---|
 |  | 0603.1911 | – legnosi |  |
 |  | 0603.1310 | – diversi dai legnosi |  |
-| N. del <br>contingente doganale | Voce di tariffa | Designazione della merce | Volume del<br>contingente doganale |
 |  | 0603.1410 |  |  |
 |  | 0603.1510 |  |  |
 |  | 0603.1918 |  |  |
@@ -1037,12 +1031,12 @@ Allegato 4
 [^8]: RS 916.01
 [^9]: Nuovo testo giusta l’all. 7 n. 5 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
 [^10]: Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 607).
-[^11]: RS 631.01
-[^12]: [RU 2002 1158,2004 45994971,2005 569,2006 867 all. n. 329012995 all. 4 n. II 84659,2007 1469 all. 4 n. 2222733417]
-[^13]: Le mod. possono essere consultate alla RU 2008 3519
-[^14]: RS 0.632.401
-[^15]: RS 0.632.401.813
-[^16]: FF 1997 II 592
+[^11]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 841).
+[^12]: RS 631.01
+[^13]: [RU 2002 1158;2004 4599,4971;2005 569;2006 867 all. n. 3,2901,2995 all. 4 n. II 8,4659;2007 1469 all. 4 n. 22,2273,3417]
+[^14]: Le mod. possono essere consultate alla RU 2008 3519
+[^15]: RS 0.632.401
+[^16]: RS 0.632.401.813
 [^17]: RS 0.916.026.81
 [^18]: RS 0.632.31
 [^19]: RS 632.10 all.
