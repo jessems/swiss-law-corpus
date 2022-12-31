@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "523"
 title: "Verordnung über geschützte zivile sanitätsdienstliche Anlagen (Basisspitäler)"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/523-103.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/523-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22552"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -80,7 +80,7 @@ In folgenden Gemeinden müssen je eine oder mehrere Sanitätshilfsstellen als No
 
 ###### § 6[^1]
 
-Die Gemeinden[^6][^7][^8][^9][^10][^11][^12] müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
+Die Gemeinden[^6][^7][^8][^9][^10][^11][^12][^13] müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
 
 | Geschützte Operationsstellen | Gemeinden | Notspital |
 |---|---|---|
@@ -112,7 +112,7 @@ Die Gemeinden[^6][^7][^8][^9][^10][^11][^12] müssen sich an den Kosten für die
 | – | Richterswil Wädenswil | Wädenswil |
 | Affoltern a. A. Bezirksspital | Affoltern a. A. Adliswil Aeugst Bonstetten Hausen a. A. Hedingen Kappel Knonau Langnau a. A. Maschwanden | Hausen a. A. |
 |  | Mettmenstetten Obfelden Ottenbach Rifferswil Rüschlikon Stallikon Wettswil |  |
-| – | Adlikon Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Humlikon Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken | Andelfingen |
+|  | Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken | Andelfingen |
 
 ###### § 7
 
@@ -124,7 +124,7 @@ Die Gemeinden[^6][^7][^8][^9][^10][^11][^12] müssen sich an den Kosten für die
 
 <sup>1</sup> Die Kostenbeteiligung gemäss § 6 bezieht sich bei den Notspitälern ausschliesslich auf die Mehrkosten für den Ausbau der Sanitätshilfsstellen zu Notspitälern, bei den geschützten Operationsstellen auf die gesamten Erstellungskosten.
 
-<sup>2</sup> Der Kostenverteiler richtet sich in beiden Fällen je zur Hälfte nach der Einwohnerzahl sowie der um einen allfälligen Steuerkraftausgleich berichtigten Steuerkraft. Die beteiligten Gemeinden können einstimmig einen anderen Verteiler festlegen. Dieser bedarf der Genehmigung des Regierungsrates.[^13]
+<sup>2</sup> Der Kostenverteiler richtet sich in beiden Fällen je zur Hälfte nach der Einwohnerzahl sowie der um einen allfälligen Steuerkraftausgleich berichtigten Steuerkraft. Die beteiligten Gemeinden können einstimmig einen anderen Verteiler festlegen. Dieser bedarf der Genehmigung des Regierungsrates.[^14]
 
 ###### § 9
 
@@ -157,7 +157,7 @@ Die Aufstellung mobiler sanitätsdienstlicher Einsatzgruppen mit Ärzten, Pflege
 
 ###### § 13
 
-Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt[^14] in Kraft.
+Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt[^15] in Kraft.
 
 [^1]: Fassung gemäss RRB vom 21. Juli 1982 (OS 48, 498). In Kraft seit 1. Oktober 1982.
 [^2]: OS 43, 553 und GS IV, 54. Vom Regierungsrat erlassen.
@@ -171,5 +171,6 @@ Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt[^14] in
 [^10]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
 [^11]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
 [^12]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^13]: Fassung gemäss RRB 19. Dezember 1990 (OS 51, 382). In Kraft seit 1. Januar 1991.
-[^14]: 7. August 1970.
+[^13]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+[^14]: Fassung gemäss RRB 19. Dezember 1990 (OS 51, 382). In Kraft seit 1. Januar 1991.
+[^15]: 7. August 1970.
