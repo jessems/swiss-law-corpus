@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Loi fédérale du 4 décembre 1947 de procédure civile fédérale"
 short: "PCF"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20130501/fr/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20130501-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Loi fédérale <br>de procédure civile fédérale
 
-du 4 décembre 1947 (Etat le 1<sup>er</sup> mai 2013)
+du 4 décembre 1947 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -130,7 +130,7 @@ Le juge fixe les délais qui ne sont pas prévus par la loi et procède aux cita
 
 ###### Art. 12
 
-<sup>1</sup> A moins que la loi n’y attache d’autres effets, l’omission d’un acte de procédure a pour seule conséquence que l’instance suit son cours sans l’acte omis.
+<sup>1</sup> À moins que la loi n’y attache d’autres effets, l’omission d’un acte de procédure a pour seule conséquence que l’instance suit son cours sans l’acte omis.
 
 <sup>2</sup> Lorsqu’une partie fait défaut à une audience, celle-ci a néanmoins lieu. Les conclusions et moyens présentés jusqu’alors par la partie défaillante restent acquis.
 
@@ -200,7 +200,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>3</sup> Le juge annule d’office les actes de procédure faits par un mandataire sans pouvoirs et qui n’ont pas été ratifiés par le représenté. Les frais de l’instance sont mis à la charge du mandataire.
 
-# Titre cinquième: Echange des écritures
+# Titre cinquième: Échange des écritures
 
 ## Production <br>des moyens <br>de demande <br>et de défense
 
@@ -321,7 +321,7 @@ La réponse à la demande doit contenir:
 
 <sup>2</sup> La demande reconventionnelle demeure pendante même lorsque la demande principale devient caduque.
 
-## Echange<br>ultérieur d’écritures
+## Échange<br>ultérieur d’écritures
 
 ###### Art. 32
 
@@ -426,7 +426,7 @@ Peuvent refuser de déposer:
 
 <sup>2</sup> Le juge peut dispenser le témoin de révéler d’autres secrets professionnels, ainsi qu’un secret d’affaires, lorsque, malgré les mesures de précaution de l’art. 38, l’intérêt du témoin à garder le secret l’emporte sur l’intérêt d’une partie à le révéler.
 
-<sup>3</sup> Les fonctionnaires ne sont tenus de témoigner sur des faits dont ils ont eu connaissance dans l’exercice de leurs fonctions que dans les limites du droit administratif fédéral ou cantonal.
+<sup>3</sup> Les fonctionnaires et leurs auxiliaires ne sont tenus de témoigner sur des faits dont ils ont eu connaissance dans l’exercice de leurs fonctions ou de leur activité auxiliaire que dans les limites du droit administratif fédéral ou cantonal.[^21]
 
 #### Citation <br>du témoin
 
@@ -442,7 +442,7 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 <sup>2</sup> Le témoin qui, sans excuse suffisante, ne comparaît pas est condamné aux frais occasionnés par son absence. Il peut être amené de force à l’audience.
 
-<sup>3</sup> Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou d’une amende de 300 francs au plus.[^21]
+<sup>3</sup> Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou d’une amende de 300 francs au plus.[^22]
 
 <sup>4</sup> Le juge délégué statue sur le droit de refuser de témoigner et prononce la peine pour insoumission; aux débats, ces pouvoirs appartiennent au tribunal.
 
@@ -452,7 +452,7 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 <sup>1</sup> Chaque témoin est entendu hors de la présence des témoins qui restent à entendre. Si ses déclarations sont en contradiction avec celles d’autres témoins, il peut être confronté avec eux.
 
-<sup>2</sup> Le témoin est avisé, le cas échéant, de son droit de refuser de déposer; il est invité à dire la vérité et rendu attentif aux sanctions pénales que l’art. 307 du code pénal suisse[^22] attache au faux témoignage.
+<sup>2</sup> Le témoin est avisé, le cas échéant, de son droit de refuser de déposer; il est invité à dire la vérité et rendu attentif aux sanctions pénales que l’art. 307 du code pénal suisse[^23] attache au faux témoignage.
 
 #### Droit d’interroger
 
@@ -502,15 +502,15 @@ Le juge peut recueillir des renseignements écrits auprès d’autorités et, ex
 
 #### Correspondance d'avocat
 
-###### Art. 51a[^23]
+###### Art. 51a[^24]
 
-L’obligation de produire des titres ne s’étend pas aux documents concernant des contacts entre une partie ou un tiers et son avocat si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^24].
+L’obligation de produire des titres ne s’étend pas aux documents concernant des contacts entre une partie ou un tiers et son avocat si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^25].
 
 #### Mode de <br>procéder
 
 ###### Art. 52
 
-<sup>1</sup> Le titre est produit en original, en copie vidimée, en copie photographique ou en copie électronique. Le juge peut ordonner la production de l’original.[^25]
+<sup>1</sup> Le titre est produit en original, en copie vidimée, en copie photographique ou en copie électronique. Le juge peut ordonner la production de l’original.[^26]
 
 <sup>2</sup> Avec l’autorisation du juge, les passages qui ne servent pas à la preuve peuvent être, par l’apposition de scellés ou d’une autre manière, soustraits à la vue du juge et des parties.
 
@@ -564,7 +564,7 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 ###### Art. 58
 
-<sup>1</sup> Les cas de récusation prévus à l’art. 34 LTF[^26] s’appliquent par analogie à la récusation des experts.[^27]
+<sup>1</sup> Les cas de récusation prévus à l’art. 34 LTF[^27] s’appliquent par analogie à la récusation des experts.[^28]
 
 <sup>2</sup> Le juge donne aux parties l’occasion de faire leurs objections contre les personnes qu’il se propose de désigner comme experts.
 
@@ -574,7 +574,7 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 <sup>1</sup> L’expert doit exécuter son mandat en toute conscience et garder une parfaite impartialité. Il est rendu attentif à ce devoir au moment de sa nomination.
 
-<sup>2</sup> L’expert qui s’acquitte négligemment de sa mission est passible d’une amende d’ordre conformément à l’art. 33, al. 1, LTF[^28].[^29]
+<sup>2</sup> L’expert qui s’acquitte négligemment de sa mission est passible d’une amende d’ordre conformément à l’art. 33, al. 1, LTF[^29].[^30]
 
 #### Rapport
 
@@ -616,7 +616,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>1</sup> Lorsque le juge l’estime nécessaire d’après le résultat de l’interrogatoire des parties, il peut inviter l’une d’elles, sous les peines de droit, à renouveler ses déclarations sur des faits déterminés.
 
-<sup>2</sup> Avant de l’entendre, le juge l’exhorte derechef à dire la vérité et l’informe des sanctions pénales que l’art. 306 du code pénal suisse[^30] attache à la fausse déclaration d’une partie en justice.
+<sup>2</sup> Avant de l’entendre, le juge l’exhorte derechef à dire la vérité et l’informe des sanctions pénales que l’art. 306 du code pénal suisse[^31] attache à la fausse déclaration d’une partie en justice.
 
 #### Appréciation
 
@@ -662,7 +662,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 ###### Art. 69
 
-<sup>1</sup> Le tribunal statue d’office sur les frais du procès conformément aux art. 65, 66 et 68 LTF[^31].[^32]
+<sup>1</sup> Le tribunal statue d’office sur les frais du procès conformément aux art. 65, 66 et 68 LTF[^32].[^33]
 
 <sup>2</sup> Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribunal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur<br><br><br>participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de la partie qu’il soutient, ou peut se faire rembourser par lui ses propres frais.
 
@@ -720,15 +720,15 @@ Lorsqu’un procès devient sans objet ou que les parties cessent d’y avoir un
 
 ###### Art. 75
 
-Le jugement qui condamne une partie au paiement d’une somme d’argent ou à la prestation d’une sûreté pécuniaire est exécuté d’après les règles de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^33].
+Le jugement qui condamne une partie au paiement d’une somme d’argent ou à la prestation d’une sûreté pécuniaire est exécuté d’après les règles de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^34].
 
 ## Condamnation <br>à faire ou<br> à s’abstenir
 
 ###### Art. 76
 
-<sup>1</sup> Le jugement qui condamne des personnes relevant du droit privé à accomplir un acte contient d’office l’avis qu’en cas d’inaccomplissement dans le délai fixé, l’obligé encourt les peines prévues pour l’insoumission par l’art. 292 du code pénal suisse[^34]. Le jugement prescrivant à une partie de s’abstenir d’un acte porte menace des mêmes peines pour chaque contravention à la défense.
+<sup>1</sup> Le jugement qui condamne des personnes relevant du droit privé à accomplir un acte contient d’office l’avis qu’en cas d’inaccomplissement dans le délai fixé, l’obligé encourt les peines prévues pour l’insoumission par l’art. 292 du code pénal suisse[^35]. Le jugement prescrivant à une partie de s’abstenir d’un acte porte menace des mêmes peines pour chaque contravention à la défense.
 
-<sup>2</sup> La poursuite pénale a lieu sur plainte de l’ayant droit conformément aux art. 28 à 31 du code pénal suisse[^35]. Elle laisse intact le droit d’obtenir l’exécution du jugement.
+<sup>2</sup> La poursuite pénale a lieu sur plainte de l’ayant droit conformément aux art. 28 à 31 du code pénal suisse[^36]. Elle laisse intact le droit d’obtenir l’exécution du jugement.
 
 <sup>3</sup> Au lieu de poursuivre de force l’exécution ou après y avoir échoué, l’ayant droit peut réclamer des dommages-intérêts pour inexécution.
 
@@ -748,7 +748,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>1</sup> Lorsque le défendeur est condamné à faire une déclaration de volonté, le jugement tient lieu de la déclaration. Si celle-ci dépend d’une condition ou d’une contre-prestation, le jugement produit effet dès que le tribunal a fait la constatation prévue par l’art. 74, al. 2.
 
-<sup>2</sup> Lorsque la déclaration de volonté concerne un droit qui doit être inscrit au registre foncier, le juge délivre dans le jugement l’autorisation d’opérer l’inscription, conformément aux art. 18 et 19 de l’ordonnance du 22 février 1910 sur le registre foncier[^36].
+<sup>2</sup> Lorsque la déclaration de volonté concerne un droit qui doit être inscrit au registre foncier, le juge délivre dans le jugement l’autorisation d’opérer l’inscription, conformément aux art. 18 et 19 de l’ordonnance du 22 février 1910 sur le registre foncier[^37].
 
 # Titre onzième: Mesures provisionnelles
 
@@ -761,7 +761,7 @@ Le juge peut ordonner des mesures provisionnelles:
 - a. pour protéger le possesseur contre tout acte d’usurpation ou de trouble et faire rentrer une partie en possession d’une chose indûment retenue;
 - b. pour écarter la menace d’un dommage difficile à réparer, notamment le dommage résultant de la modification, avant l’introduction de la demande ou en cours d’instance, de l’état de choses existant.
 
-<sup>2</sup> Il ne peut être pris de mesures provisionnelles pour la sûreté de créances soumises à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^37].
+<sup>2</sup> Il ne peut être pris de mesures provisionnelles pour la sûreté de créances soumises à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^38].
 
 ## Compétence
 
@@ -819,11 +819,11 @@ Sont réservées les dispositions spéciales d’autres lois fédérales en mati
 
 # Titre douzième: Dispositions finales et transitoires
 
-## Revision
+## Révision
 
 ###### Art. 86
 
-L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^38] est abrogé dans la mesure où il concerne la revision des arrêts du Tribunal fédéral statuant comme juridiction unique en matière civile.
+L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^39] est abrogé dans la mesure où il concerne la revision des arrêts du Tribunal fédéral statuant comme juridiction unique en matière civile.
 
 ## Entrée en <br>vigueur
 
@@ -831,49 +831,50 @@ L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre 19
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Est abrogée dès cette date la loi fédérale provisoire du 22 novembre 1850 sur la procédure à suivre par-devant le Tribunal fédéral en matière civile[^39].
+<sup>2</sup> Est abrogée dès cette date la loi fédérale provisoire du 22 novembre 1850 sur la procédure à suivre par-devant le Tribunal fédéral en matière civile[^40].
 
 <sup>3</sup> Les procès en cours seront terminés dans les formes de la loi ancienne. Les art. 3, 19 et 26 de la nouvelle loi s’appliquent toutefois par analogie.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1948[^40]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1948[^41]
 
 [^1]: [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 143 à 145, 168, al. 1, et 188 à 191 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice [FF 1999 7831]: les art. 188 à 191c de la Constitution du 18 avril 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. II 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2719; FF 1999 8857 8940).
 [^3]: FF 1947 I 1001
-[^4]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^4]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^5]: RS 173.110
 [^6]: RS 291
-[^7]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 18 déc. 1987 sur le droit international privé, en vigueur depuis le 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
-[^8]: Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 5 oct. 2007 sur les langues, en vigueur depuis le 1er janv. 2010 (RO 2009 6605; FF 2006 8505 8575).
+[^7]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 18 déc. 1987 sur le droit international privé, en vigueur depuis le 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
+[^8]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 5 oct. 2007 sur les langues, en vigueur depuis le 1er janv. 2010 (RO 2009 6605; FF 2006 8505 8575).
 [^9]: RS 173.110
-[^10]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^10]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^11]: RS 173.110
-[^12]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^12]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^13]: RS 220
-[^14]: Abrogé par le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^14]: Abrogé par l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^15]: RS 173.110
-[^16]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^17]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^18]: Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^16]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^17]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^18]: Nouvelle teneur selon l’annexe ch. 15 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^19]: Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001 118; FF 1999 7145).
-[^20]: RS 311.0. Actuellement "l’art. 28a".
-[^21]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^22]: RS 311.0
-[^23]: Introduit par le ch. I 5 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^24]: RS 935.61
-[^25]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^26]: RS 173.110
-[^27]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^28]: RS 173.110
-[^29]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^30]: RS 311.0
-[^31]: RS 173.110
-[^32]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
-[^33]: RS 281.1
-[^34]: RS 311.0
-[^35]: Actuellement les art. 30 à 33.
-[^36]: RS 211.432.1
-[^37]: RS 281.1
-[^38]: [RS 3 521; RO 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
-[^39]: [RO II 73, III 182 art. 2 ch. 10, 28 113 art. 227 al. 1 ch. 5; RS 3 521 art. 165]
-[^40]: ACF du 1er mai 1948
+[^20]: RS 311.0. Actuellement «l’art. 28a».
+[^21]: Nouvelle teneur selon l’annexe 1 ch. 6 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2023 (RO 2022 232, 750; FF 2017 2765).
+[^22]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^23]: RS 311.0
+[^24]: Introduit par le ch. I 5 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^25]: RS 935.61
+[^26]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^27]: RS 173.110
+[^28]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^29]: RS 173.110
+[^30]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^31]: RS 311.0
+[^32]: RS 173.110
+[^33]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+[^34]: RS 281.1
+[^35]: RS 311.0
+[^36]: Actuellement les art. 30 à 33.
+[^37]: RS 211.432.1
+[^38]: RS 281.1
+[^39]: [RS 3 521; RO 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
+[^40]: [RO II 73, III 182 art. 2 ch. 10, 28 113 art. 227 al. 1 ch. 5; RS 3 521 art. 165]
+[^41]: ACF du 1er mai 1948

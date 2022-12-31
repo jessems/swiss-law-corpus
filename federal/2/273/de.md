@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20130501/de/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20130501-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Bundesgesetz <br>über den Bundeszivilprozess
 
-vom 4. Dezember 1947 (Stand am 1. Mai 2013)
+vom 4. Dezember 1947 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -426,7 +426,7 @@ Das Zeugnis kann verweigert werden:
 
 <sup>2</sup> Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäftsgeheimnisses kann der Richter dem Zeugen erlassen, wenn dessen Interesse an der Geheimhaltung auch bei Berücksichtigung der Sicherungsmassnahmen gemäss Artikel 38 das Interesse des Beweisführers an der Preisgabe überwiegt.
 
-<sup>3</sup> Für die Zeugnispflicht von Beamten über Wahrnehmungen in Ausübung ihres Amtes sind die einschränkenden Vorschriften des Verwaltungsrechtes des Bundes und der Kantone massgebend.
+<sup>3</sup> Für die Zeugnispflicht von Beamten und deren Hilfspersonen über Wahrnehmungen in Ausübung ihres Amtes oder ihrer Hilfstätigkeit sind die einschränkenden Vorschriften des Verwaltungsrechtes des Bundes und der Kantone massgebend.[^21]
 
 #### Zeugenvorladung
 
@@ -442,7 +442,7 @@ In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichn
 
 <sup>2</sup> Der ohne genügende Entschuldigung ausbleibende Zeuge ist zu den durch sein Ausbleiben entstehenden Kosten zu verurteilen. Er kann zwangsweise vorgeführt werden.
 
-<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Haft bis zu zehn Tagen oder mit Busse bis zu 300 Franken zu bestrafen.[^21]
+<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Haft bis zu zehn Tagen oder mit Busse bis zu 300 Franken zu bestrafen.[^22]
 
 <sup>4</sup> Über das Recht zur Verweigerung des Zeugnisses und die Ungehorsamsstrafe befindet der Instruktionsrichter, in der Hauptverhandlung das Gericht.
 
@@ -452,7 +452,7 @@ In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichn
 
 <sup>1</sup> Jeder Zeuge wird in Abwesenheit der später abzuhörenden einvernommen. Bei Widerspruch der Aussagen kann er andern Zeugen gegenübergestellt werden.
 
-<sup>2</sup> Der Zeuge soll gegebenenfalls auf das Recht der Zeugnisverweigerung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches[^22] hingewiesen werden.
+<sup>2</sup> Der Zeuge soll gegebenenfalls auf das Recht der Zeugnisverweigerung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches[^23] hingewiesen werden.
 
 #### Fragerecht
 
@@ -502,15 +502,15 @@ Der Richter kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schri
 
 #### Anwaltliche Korrespondenz
 
-###### Art. 51a[^23]
+###### Art. 51a[^24]
 
-Die Editionspflicht erstreckt sich nicht auf die Herausgabe von Unterlagen aus dem Verkehr der Partei oder einer Drittperson mit ihrem Anwalt, wenn dieser nach dem Anwaltsgesetz vom 23. Juni 2000[^24] zur Vertretung vor schweizerischen Gerichten berechtigt ist.
+Die Editionspflicht erstreckt sich nicht auf die Herausgabe von Unterlagen aus dem Verkehr der Partei oder einer Drittperson mit ihrem Anwalt, wenn dieser nach dem Anwaltsgesetz vom 23. Juni 2000[^25] zur Vertretung vor schweizerischen Gerichten berechtigt ist.
 
 #### Art und Weise <br>der Edition
 
 ###### Art. 52
 
-<sup>1</sup> Die Urkunde ist im Original, in beglaubigter Abschrift, in Fotokopie oder elektronischer Kopie vorzulegen. Der Richter kann das Original verlangen.[^25]
+<sup>1</sup> Die Urkunde ist im Original, in beglaubigter Abschrift, in Fotokopie oder elektronischer Kopie vorzulegen. Der Richter kann das Original verlangen.[^26]
 
 <sup>2</sup> Die Teile, die nicht dem Beweise dienen, können mit Ermächtigung des Richters durch Versiegeln oder auf andere Weise der Einsicht des Richters und der Parteien entzogen werden.
 
@@ -564,7 +564,7 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 ###### Art. 58
 
-<sup>1</sup> Für Sachverständige gelten die Ausstandsgründe nach Artikel 34 BGG[^26] sinngemäss.[^27]
+<sup>1</sup> Für Sachverständige gelten die Ausstandsgründe nach Artikel 34 BGG[^27] sinngemäss.[^28]
 
 <sup>2</sup> Die Parteien erhalten Gelegenheit, vor der Ernennung von Sachverständigen Einwendungen gegen die in Aussicht Genommenen vorzubringen.
 
@@ -574,7 +574,7 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 <sup>1</sup> Der Sachverständige hat nach bestem Wissen und Gewissen zu amten und sich der strengsten Unparteilichkeit zu befleissen. Auf diese Pflicht ist er bei der Ernennung aufmerksam zu machen.
 
-<sup>2</sup> Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungsbusse gemäss Artikel 33 Absatz 1 BGG[^28] nach sich.[^29]
+<sup>2</sup> Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungsbusse gemäss Artikel 33 Absatz 1 BGG[^29] nach sich.[^30]
 
 #### Gutachten
 
@@ -616,7 +616,7 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie auf ein H
 
 <sup>1</sup> Der Richter kann eine Partei zur Beweisaussage unter Straffolge über bestimmte Tatsachen verhalten, wenn er es nach dem Ergebnis des einfachen Parteiverhörs für geboten erachtet.
 
-<sup>2</sup> Vor dem nochmaligen Verhör ist die Partei neuerdings zur Wahrheit zu ermahnen. Die Straffolgen der falschen Aussage gemäss Artikel 306 des Strafgesetzbuches[^30] sind ihr bekanntzugeben.
+<sup>2</sup> Vor dem nochmaligen Verhör ist die Partei neuerdings zur Wahrheit zu ermahnen. Die Straffolgen der falschen Aussage gemäss Artikel 306 des Strafgesetzbuches[^31] sind ihr bekanntzugeben.
 
 #### Würdigung
 
@@ -662,7 +662,7 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie auf ein H
 
 ###### Art. 69
 
-<sup>1</sup> Über die Prozesskosten entscheidet das Gericht von Amtes wegen nach den Artikeln 65, 66 und 68 BGG[^31].[^32]
+<sup>1</sup> Über die Prozesskosten entscheidet das Gericht von Amtes wegen nach den Artikeln 65, 66 und 68 BGG[^32].[^33]
 
 <sup>2</sup> Es bestimmt nach seinem Ermessen, ob mehrere Kläger oder Beklagte solidarisch und in welchem Verhältnis unter sich oder ob sie nach Kopfteilen oder entsprechend ihrer Beteiligung am Rechtsstreit kostenpflichtig oder ersatzberechtigt sind. Ebenso bestimmt es, inwieweit der Intervenient am die Gerichtskosten und die Entschädigung des Gegners der unterstützten Partei beitragspflichtig oder diesem gegenüber ersatzberechtigt ist.
 
@@ -720,15 +720,15 @@ Wird ein Rechtsstreit gegenstandslos oder fällt er mangels rechtlichen Interess
 
 ###### Art. 75
 
-Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld verpflichten, werden nach dem Bundesgesetz vom 11. April 1889[^33] über Schuldbetreibung- und Konkurs vollstreckt.
+Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld verpflichten, werden nach dem Bundesgesetz vom 11. April 1889[^34] über Schuldbetreibung- und Konkurs vollstreckt.
 
 ## Urteile auf <br>Tun und <br>Unterlassen
 
 ###### Art. 76
 
-<sup>1</sup> In Urteilen, die Private zur Vornahme einer Handlung verpflichten, sind für den Fall der Nichtvornahme innert zu bestimmender Frist und in Urteilen, die sie zum Unterlassen einer Handlung verpflichten, für jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des Strafgesetzbuches[^34] von Amtes wegen anzudrohen.
+<sup>1</sup> In Urteilen, die Private zur Vornahme einer Handlung verpflichten, sind für den Fall der Nichtvornahme innert zu bestimmender Frist und in Urteilen, die sie zum Unterlassen einer Handlung verpflichten, für jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des Strafgesetzbuches[^35] von Amtes wegen anzudrohen.
 
-<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31[^35] des Strafgesetzbuches statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
+<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31[^36] des Strafgesetzbuches statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
 
 <sup>3</sup> Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
 
@@ -748,7 +748,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>1</sup> Ist der Beklagte zur Abgabe einer Willenserklärung verurteilt, so wird die Erklärung durch das Urteil ersetzt. Ist sie von einer Bedingung oder Gegenleistung abhängig, so tritt diese Wirkung mit der Feststellung gemäss Artikel 74 Absatz 2 ein.
 
-<sup>2</sup> Betrifft die Willenserklärung ein im Grundbuch einzutragendes Recht, so erteilt der Richter im Urteil die Ermächtigung zur Eintragung im Sinne der Artikel 18 und 19 der Verordnung vom 22. Februar 1910[^36] betreffend das Grundbuch.
+<sup>2</sup> Betrifft die Willenserklärung ein im Grundbuch einzutragendes Recht, so erteilt der Richter im Urteil die Ermächtigung zur Eintragung im Sinne der Artikel 18 und 19 der Verordnung vom 22. Februar 1910[^37] betreffend das Grundbuch.
 
 # Elfter Titel: Vorsorgliche Verfügungen
 
@@ -763,7 +763,7 @@ Vorsorgliche Verfügungen können getroffen werden:
 - a. zum Schutze des Besitzes gegen verbotene Eigenmacht und widerrechtliche Vorenthaltung;
 - b. zur Abwehr eines drohenden, nicht leicht wieder gutzumachenden Nachteils, insbesondere durch Veränderung des bestehenden Zustandes vor oder während der Rechtshängigkeit des Anspruchs.
 
-<sup>2</sup> Ausgeschlossen ist die vorsorgliche Verfügung zur Sicherung von Forderungen, die dem Bundesgesetz vom 11. April 1889[^37] über Schuldbetreibung- und Konkurs unterliegen.
+<sup>2</sup> Ausgeschlossen ist die vorsorgliche Verfügung zur Sicherung von Forderungen, die dem Bundesgesetz vom 11. April 1889[^38] über Schuldbetreibung- und Konkurs unterliegen.
 
 ## Zuständigkeit
 
@@ -825,7 +825,7 @@ Die besondern Vorschriften anderer Bundesgesetze über vorsorgliche Verfügungen
 
 ###### Art. 86
 
-Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^38] ist aufgehoben, soweit er die Revision von Zivilurteilen des Bundesgerichts als einziger Instanz betrifft.
+Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^39] ist aufgehoben, soweit er die Revision von Zivilurteilen des Bundesgerichts als einziger Instanz betrifft.
 
 ## Inkrafttreten
 
@@ -833,11 +833,11 @@ Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^38] ist aufgeh
 
 <sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-<sup>2</sup> Mit seinem Inkrafttreten ist das provisorische Bundesgesetz vom 22. November 1850[^39] über das Verfahren bei dem Bundesgerichte in bürgerlichen Rechtsstreitigkeiten aufgehoben.
+<sup>2</sup> Mit seinem Inkrafttreten ist das provisorische Bundesgesetz vom 22. November 1850[^40] über das Verfahren bei dem Bundesgerichte in bürgerlichen Rechtsstreitigkeiten aufgehoben.
 
 <sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung.
 
-Datum des Inkrafttretens: 1. Juli 1948[^40]
+Datum des Inkrafttretens: 1. Juli 1948[^41]
 
 [^1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719; BBl 1999 9518 9606).
@@ -859,23 +859,24 @@ Datum des Inkrafttretens: 1. Juli 1948[^40]
 [^18]: Fassung gemäss Anhang Ziff. 15 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^19]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118; BBl 1999 7966).
 [^20]: SR 311.0. Heute: nach Art. 28a.
-[^21]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^22]: SR 311.0
-[^23]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
-[^24]: SR 935.61
-[^25]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-[^26]: SR 173.110
-[^27]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-[^28]: SR 173.110
-[^29]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-[^30]: SR 311.0
-[^31]: SR 173.110
-[^32]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-[^33]: SR 281.1
-[^34]: SR 311.0
-[^35]: Heute: gemäss den Art. 30–33.
-[^36]: SR 211.432.1
-[^37]: SR 281.1
-[^38]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-[^39]: [AS II 77, III 183 Art. 2 Ziff. 10, 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165]
-[^40]: BRB vom 1. Mai 1947
+[^21]: Fassung gemäss Anhang 1 Ziff. 6 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
+[^22]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^23]: SR 311.0
+[^24]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
+[^25]: SR 935.61
+[^26]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^27]: SR 173.110
+[^28]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^29]: SR 173.110
+[^30]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^31]: SR 311.0
+[^32]: SR 173.110
+[^33]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^34]: SR 281.1
+[^35]: SR 311.0
+[^36]: Heute: gemäss den Art. 30–33.
+[^37]: SR 211.432.1
+[^38]: SR 281.1
+[^39]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
+[^40]: [AS II 77; III 183 Art. 2 Ziff. 10; 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165]
+[^41]: BRB vom 1. Mai 1947
