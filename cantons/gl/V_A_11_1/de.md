@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219396/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/251183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 V A/11/1
 Polizeigesetz *
 (PolG)
-Vom 6. Mai 2007 (Stand 1. Juli 2022)
+Vom 6. Mai 2007 (Stand 1. Januar 2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -55,11 +55,11 @@ g.
 Sie trifft bereits vor der Aufnahme der Tätigkeit im Rahmen der
 Strafverfolgung oder zur Gefahrenabwehr die notwendigen Abklärungen.
 h.
-Sie stellt die Einsatzleitung sicher, wenn ein Unfall oder Notfaller eignis den Einsatz von Polizei, Feuerwehr und weiteren Organisationen erfordert.
+Sie stellt die Einsatzleitung sicher, wenn ein Unfall oder Notfallereignis den Einsatz von Polizei, Feuerwehr und weiteren Organisationen erfordert.
 i.
 Sie erfüllt weitere ihr durch die Gesetzgebung übertragene Aufgaben.
 2
-Der Schutz privater Rechte obliegt der Kantonspolizei nur dann, wenn de ren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung des
+Der Schutz privater Rechte obliegt der Kantonspolizei nur dann, wenn deren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung des
 Rechts vereitelt oder wesentlich erschwert werden könnte.
 1
 
@@ -307,13 +307,10 @@ die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen
 Die Polizei informiert die weggewiesene Person über den räumlichen Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und über
 die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die gefährdete Person über den unmittelbaren Fortgang des Verfahrens und über geeignete Beratungsstellen aufzuklären.
 4
-……
+…*
 2
 
-Art. 16a
-
-Verfahren in Fällen häuslicher Gewalt
-
+Art. 16a * Verfahren in Fällen häuslicher Gewalt
 Jede weggewiesene Person ist innert fünf Tagen nach der polizeilichen
 Wegweisung vom Zwangsmassnahmengericht einzuvernehmen, welches bis
 zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung der
@@ -338,11 +335,8 @@ aufschiebende Wirkung zu.
 6
 
 V A/11/1
-Art. 16b
-
-Verlängerung der Wegweisung und des Zutrittsverbotes bei
+Art. 16b * Verlängerung der Wegweisung und des Zutrittsverbotes bei
 häuslicher Gewalt
-
 Ersucht die gefährdete Person vor Ablauf der vom Zwangsmassnahmengericht angesetzten Wegweisungsdauer, längstens jedoch innert fünf Tagen
 nach Zustellung der Wegweisungsverfügung des Zwangsmassnahmengerichts, auf dem zivilrechtlichen Weg um Anordnung von Schutzmassnahmen
 nach den Artikeln 28 ff., 137 oder 175 ff. ZGB, verlängern sich die Wegweisung und das Zutrittsverbot bis zum zivilrichterlichen Entscheid, längstens
@@ -352,10 +346,7 @@ Der Zivilrichter teilt den Betroffenen, dem Zwangsmassnahmengericht und
 der Kantonspolizei unverzüglich den Eingang des Gesuches und die Verlängerung der Wegweisung mit.
 1
 
-Art. 16c
-
-Anwendbares Verfahrensrecht
-
+Art. 16c * Anwendbares Verfahrensrecht
 Für das Verfahren bei der Wegweisung kommen im Übrigen die Bestimmungen der StPO sinngemäss zur Anwendung.
 1
 
@@ -607,10 +598,7 @@ ausdrücklichem Auftrag der ersuchenden Stelle befragt.
 Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und Meinungsäusserungen.
 1
 
-Art. 26a
-
-Observation
-
+Art. 26a * Observation
 Die Observation dient der Erkennung der Vorbereitung und der Verhinderung von Verbrechen und Vergehen durch die Kantonspolizei mittels verdeckter Beobachtung von Personen und Sachen an allgemein zugänglichen
 Orten sowie der Erstellung von Bild- oder Tonaufzeichnungen in diesem Zusammenhang.
 2
@@ -628,10 +616,7 @@ schriftlichen Genehmigung durch den Polizeikommandanten.
 11
 
 V A/11/1
-Art. 26b
-
-Verdeckte Fahndung
-
+Art. 26b * Verdeckte Fahndung
 Die verdeckte Fahndung dient im Rahmen kurzer Einsätze der Erkennung
 der Vorbereitung und der Verhinderung von Verbrechen und Vergehen durch
 Angehörige der Kantonspolizei, deren wahre Identität und Funktion nicht erkennbar sind. Eine durch Urkunden abgesicherte falsche Identität wird dabei
@@ -650,10 +635,7 @@ Personen), 291–294 (Aufgaben der verdeckten Fahnder und Führungspersonen) sow
 Hat eine verdeckte Fahndung zehn Tage gedauert, so bedarf ihre Fortsetzung der schriftlichen Genehmigung durch den Polizeikommandanten.
 1
 
-Art. 26c
-
-Verdeckte Ermittlung
-
+Art. 26c * Verdeckte Ermittlung
 Die verdeckten Ermittlung dient der Erkennung der Vorbereitung und der
 Verhinderung von Verbrechen und Vergehen durch Angehörige der Kantonspolizei oder vorübergehend dort angestellte Personen, deren wahre Identität
 und Funktion nicht erkennbar sind, unter Verwendung einer auf Dauer angelegten, durch Urkunden abgesicherten falschen Identität.
@@ -753,17 +735,18 @@ Art. 30
 Grundsatz
 
 Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des
-Datenschutzgesetzes1). *
+Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das
+Archivwesen (IDAG)2). *
 2–3
-…… *
+…*
 1
 
 Art. 30a * Datenbearbeitung
 Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer
-Geschäftskontrolle Personendaten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
+Geschäftskontrolle Personendaten bearbeiten, Profiling betreiben und dazu
+geeignete Datenbearbeitungssysteme führen. *
 2
-Die Bearbeitung von besonders schützenswerten Personendaten und Persönlichkeitsprofilen ist erlaubt, soweit es für die Aufgabenerfüllung geeignet
-und notwendig ist.
+Die Bearbeitung von besonders schützenswerten Personendaten und Profiling ist erlaubt, soweit es für die Aufgabenerfüllung geeignet und notwendig ist. *
 1
 
 Art. 31
@@ -779,15 +762,15 @@ wenn das anfragende öffentliche Organ glaubhaft macht, diese zur
 Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 1
 
-1)
-
-14
+2)
 
 GS I F/1
 
+14
+
 V A/11/1
-Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes
-dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die Kantonspolizei weitergeben: *
+Öffentliche Organe gemäss Artikel 4 IDAG dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die
+Kantonspolizei weitergeben: *
 a. *
 wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib
 und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
@@ -795,17 +778,14 @@ b. *
 wenn die Kantonspolizei glaubhaft macht, diese zur Erfüllung einer
 ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 3
-Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 10 des Datenschutzgesetzes erfolgen. *
+Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 22–25 IDAG erfolgen. *
 2
 
 Art. 32 *
 
-……
+…
 
-Art. 32a
-
-ViCLAS-Konkordat
-
+Art. 32a * ViCLAS-Konkordat
 Die Kantonspolizei vollzieht die Interkantonale Vereinbarung vom 2. April
 2009 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat).
 2
@@ -815,10 +795,7 @@ das Zwangsmassnahmengericht.
 1
 
 Art. 32b * Datenbearbeitung von gewaltbereiten Personen
-Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes
-dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine
-Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für
-Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz.
+Öffentliche Organe gemäss Artikel 4 IDAG dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz3). *
 2
 Die Kantonspolizei prüft die bei ihr eingehenden Meldungen. Hierzu dürfen,
 soweit notwendig, Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeitet und mit weiteren Stellen zur fachübergreifenden Konsultation ausgetauscht werden.
@@ -832,13 +809,16 @@ Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte fehlt, werden die
 über sie erhobenen Personendaten gelöscht.
 1
 
-Art. 32c * Datenschutzberatung
-Die Kantonspolizei bezeichnet eine für die Datenschutzberatung zuständige Person.
-1
+3)
+
+GS VIII A/1/1
 
 15
 
 V A/11/1
+Art. 32c * Datenschutzberatung
+Die Kantonspolizei bezeichnet eine für die Datenschutzberatung zuständige Person.
+2
 Diese hat folgende Aufgaben:
 a.
 sie berät und unterstützt die Mitarbeitenden der Kantonspolizei
@@ -848,7 +828,7 @@ sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrec
 c.
 sie ist Ansprechperson der oder des Beauftragten für Datenschutz
 und arbeitet mit dieser oder diesem zusammen.
-2
+1
 
 Art. 33
 
@@ -859,7 +839,7 @@ zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer
 und Löschung von Daten und Aufzeichnungen. Die Kantonspolizei führt ein
 Register über ihre Datenbearbeitungstätigkeiten. *
 2
-…… *
+…*
 1
 
 6. Organisation
@@ -883,19 +863,16 @@ Soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Bestimm
 kantonale Personalrecht, wobei das Schweizer Bürgerrecht für die Aufnahme in das Korps Voraussetzung bildet.
 2
 Für Angehörige der Kantonspolizei besteht eine Wohnsitz- und Versetzungspflicht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und Ausnahmen in der Verordnung.
-3
-Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen
-die in Artikel 50 Absatz 1 Personalgesetz1) aufgeführten Sanktionen in
-Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
 1
-
-1)
 
 16
 
-GS II A/6/1
-
 V A/11/1
+Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen
+die in Artikel 50 Absatz 1 Personalgesetz4) aufgeführten Sanktionen in
+Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
+3
+
 7. Ortsgemeinden
 Art. 36
 
@@ -909,7 +886,7 @@ Art. 37
 
 Kontrolle und Überwachung des ruhenden Verkehrs
 
-Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr 1) durch das zuständige Departement
+Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr5) durch das zuständige Departement
 die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf
 ihrem Gemeindegebiet erteilt werden.
 1
@@ -934,24 +911,27 @@ Art. 39
 Schadenersatz
 
 Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung
-der Gemeinwesen und ihrer Amtsträger 2) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
+der Gemeinwesen und ihrer Amtsträger6) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
 2
 Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser
 Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder grobfahrlässig verursachen.
-3
-Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf
-Dritte, die für den Schaden haften.
 1
 
-1)
-2)
+4)
+5)
+6)
 
+GS II A/6/1
 GS VII D/11/1
 GS II F/2
 
 17
 
 V A/11/1
+Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf
+Dritte, die für den Schaden haften.
+3
+
 9. Private Sicherheitsdienstleistungen *
 Art. 40
 
@@ -994,7 +974,8 @@ in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40
 verstossen hat;
 b. *
 wegen eines Verbrechens oder Vergehens im Strafregister verzeichnet ist.
-c.–d. * ……
+c.–d. *
+…
 2
 Eine Bewilligung wird durch die zuständige Verwaltungsbehörde entzogen,
 insbesondere wenn: *
@@ -1006,13 +987,14 @@ gegen die mit einer Bewilligung verbundenen Pflichten verstossen
 wird.
 2a
 In leichteren Fällen kann ein Verweis ausgesprochen werden. *
-3
-Gerichts- und Verwaltungsbehörden melden der zuständigen Verwaltungsbehörde den Eintritt von Verbotsgründen. *
 1
 
 18
 
 V A/11/1
+Gerichts- und Verwaltungsbehörden melden der zuständigen Verwaltungsbehörde den Eintritt von Verbotsgründen. *
+3
+
 Art. 43
 
 Aufsicht *
@@ -1020,7 +1002,7 @@ Aufsicht *
 Die privaten Erbringer von Sicherheitsdienstleistungen unterliegen der Aufsicht der Kantonspolizei. Sie kann in Räumlichkeiten des privaten Sicherheitsdienstleisters oder an den Einsatzorten Kontrollen durchführen oder
 durchführen lassen. *
 2
-…… *
+…*
 1
 
 Art. 43a * Strafbestimmung
@@ -1032,7 +1014,7 @@ bestraft. Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar.
 10. Rechtsschutz
 Art. 44
 Wer ein schutzwürdiges Interesse hat, kann gegen die Anordnung und
-Durchführung polizeilicher Massnahmen und von polizeilichem Zwang, welche Rechte und Pflichten begründen oder aufheben, eine Verfügung verlangen, wonach
+Durchführung polizeilicher Massnahmen und von polizeilichem Zwang, welche Rechte und Pflichten begründen oder aufheben, eine Verfügung verlangen, wonach *
 a.
 die Widerrechtlichkeit der Handlungen festzustellen,
 b.
@@ -1043,45 +1025,45 @@ die Folgen widerrechtlicher Handlungen zu beseitigen seien.
 2
 Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und
 den Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt
-anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden.
+anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden. *
 3
 Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende
 Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird
-und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
+und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege7). *
 1
 
 11. Schlussbestimmungen
 Art. 45 *
+7)
 
-……
-
-Art. 46
-
-Änderung bisherigen Rechts2)
-
-1)
-2)
+…
 
 GS III G/1
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 
 19
 
 V A/11/1
+Art. 46
+
+Änderung bisherigen Rechts8)
+
 Art. 47
-1
 
 Inkrafttreten
 
+1
+
 Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 20083)
+Datum des Inkrafttretens: 1. Mai 20089)
 
-3)
+8)
+9)
+
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+B des RR vom 29. April 2008
 
 20
-
-B des RR vom 29. April 2008
 
 V A/11/1
 
@@ -1095,6 +1077,126 @@ Element
 Änderung
 
 SBE Fundstelle
+
+04.05.2008
+
+01.01.2009
+
+Art. 44 Abs. 1
+
+geändert
+
+SBE X/7 516
+
+03.05.2009
+
+01.01.2010
+
+Art. 44 Abs. 2
+
+geändert
+
+SBE XI/2 143
+
+03.05.2009
+
+01.01.2010
+
+Art. 44 Abs. 3
+
+eingefügt
+
+SBE XI/2 143
+
+02.05.2010
+
+01.01.2011
+
+Art. 16 Abs. 4
+
+aufgehoben
+
+SBE XI/6 404
+
+02.05.2010
+
+01.01.2011
+
+Art. 16a
+
+eingefügt
+
+SBE XI/6 404
+
+02.05.2010
+
+01.01.2011
+
+Art. 16b
+
+eingefügt
+
+SBE XI/6 404
+
+02.05.2010
+
+01.01.2011
+
+Art. 16c
+
+eingefügt
+
+SBE XI/6 404
+
+01.05.2011
+
+01.07.2011
+
+Art. 32a
+
+eingefügt
+
+SBE XII/2 96
+
+01.05.2011
+
+01.07.2011
+
+Art. 33 Abs. 2
+
+eingefügt
+
+SBE XII/2 96
+
+06.05.2012
+
+01.07.2012
+
+Art. 26a
+
+eingefügt
+
+SBE XII/4 252
+
+06.05.2012
+
+01.07.2012
+
+Art. 26b
+
+eingefügt
+
+SBE XII/4 252
+
+06.05.2012
+
+01.07.2012
+
+Art. 26c
+
+eingefügt
+
+SBE XII/4 252
 
 06.05.2012
 
@@ -1346,6 +1448,19 @@ eingefügt
 
 SBE 2014 41
 
+21
+
+V A/11/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
 04.05.2014
 
 01.09.2014
@@ -1465,19 +1580,6 @@ Art. 14a
 eingefügt
 
 SBE 2016 14
-
-21
-
-V A/11/1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
 
 01.05.2016
 
@@ -1719,7 +1821,80 @@ eingefügt
 
 SBE 2022 10
 
+05.09.2021
+
+01.01.2023
+
+Art. 30 Abs. 1
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 30a Abs. 1
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 30a Abs. 2
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 31 Abs. 2
+
+geändert
+
+SBE 2022 47
+
+05.09.2021
+
+01.01.2023
+
+Art. 31 Abs. 3
+
+geändert
+
+SBE 2022 47
+
 22
+
+V A/11/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+05.09.2021
+
+01.01.2023
+
+Art. 32b Abs. 1
+
+geändert
+
+SBE 2022 47
+
+23
 
 V A/11/1
 
@@ -1794,6 +1969,26 @@ eingefügt
 
 SBE 2016 14
 
+Art. 16 Abs. 4
+
+02.05.2010
+
+01.01.2011
+
+aufgehoben
+
+SBE XI/6 404
+
+Art. 16a
+
+02.05.2010
+
+01.01.2011
+
+eingefügt
+
+SBE XI/6 404
+
 Art. 16a Abs. 2
 
 06.05.2012
@@ -1813,6 +2008,26 @@ Art. 16a Abs. 3a
 eingefügt
 
 SBE 2022 10
+
+Art. 16b
+
+02.05.2010
+
+01.01.2011
+
+eingefügt
+
+SBE XI/6 404
+
+Art. 16c
+
+02.05.2010
+
+01.01.2011
+
+eingefügt
+
+SBE XI/6 404
 
 Art. 17 Abs. 2a
 
@@ -1914,6 +2129,36 @@ eingefügt
 
 SBE 2016 14
 
+Art. 26a
+
+06.05.2012
+
+01.07.2012
+
+eingefügt
+
+SBE XII/4 252
+
+Art. 26b
+
+06.05.2012
+
+01.07.2012
+
+eingefügt
+
+SBE XII/4 252
+
+Art. 26c
+
+06.05.2012
+
+01.07.2012
+
+eingefügt
+
+SBE XII/4 252
+
 Art. 30 Abs. 1
 
 01.05.2016
@@ -1923,6 +2168,16 @@ Art. 30 Abs. 1
 geändert
 
 SBE 2016 14
+
+Art. 30 Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 30 Abs. 2
 
@@ -1953,6 +2208,26 @@ Art. 30a
 eingefügt
 
 SBE 2016 14
+
+Art. 30a Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
+
+Art. 30a Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 31 Abs. 1
 
@@ -1994,6 +2269,29 @@ geändert
 
 SBE 2016 14
 
+Art. 31 Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
+
+24
+
+V A/11/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 31 Abs. 2, a.
 
 01.05.2016
@@ -2024,6 +2322,16 @@ geändert
 
 SBE 2016 14
 
+Art. 31 Abs. 3
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
+
 Art. 32
 
 01.05.2016
@@ -2034,6 +2342,16 @@ aufgehoben
 
 SBE 2016 14
 
+Art. 32a
+
+01.05.2011
+
+01.07.2011
+
+eingefügt
+
+SBE XII/2 96
+
 Art. 32b
 
 01.05.2016
@@ -2043,6 +2361,16 @@ Art. 32b
 eingefügt
 
 SBE 2016 14
+
+Art. 32b Abs. 1
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 32c
 
@@ -2086,6 +2414,16 @@ SBE 2021 31
 
 Art. 33 Abs. 2
 
+01.05.2011
+
+01.07.2011
+
+eingefügt
+
+SBE XII/2 96
+
+Art. 33 Abs. 2
+
 01.05.2016
 
 01.01.2017
@@ -2103,19 +2441,6 @@ Art. 34a
 eingefügt
 
 SBE 2016 14
-
-23
-
-V A/11/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Titel 9.
 
@@ -2347,6 +2672,49 @@ eingefügt
 
 SBE 2014 41
 
+Art. 44 Abs. 1
+
+04.05.2008
+
+01.01.2009
+
+geändert
+
+SBE X/7 516
+
+Art. 44 Abs. 2
+
+03.05.2009
+
+01.01.2010
+
+geändert
+
+SBE XI/2 143
+
+Art. 44 Abs. 3
+
+03.05.2009
+
+01.01.2010
+
+eingefügt
+
+SBE XI/2 143
+
+25
+
+V A/11/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 45
 
 04.05.2014
@@ -2357,4 +2725,4 @@ aufgehoben
 
 SBE 2014 41
 
-24
+26
