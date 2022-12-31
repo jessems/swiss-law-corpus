@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2991/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur la profession d'avocat
 
 (RLPAv)
 
-du 20.02.2002 (état 01.01.2022)
+du 20.02.2002 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -128,8 +128,8 @@ arrête:
 
 <sup>1</sup> Les membres de la commission d'examen perçoivent les indemnités suivantes: \*
 
-- a) \* 300 francs pour la préparation des thèmes;
-- b) \* 150 francs par candidat, pour la correction des épreuves écrites;
+- a) \* 600 francs pour la préparation des thèmes;
+- b) \* 300 francs par candidat, pour la correction des épreuves écrites;
 - c) \* 450 francs par candidat, pour les épreuves orales;
 - d) \* 150 francs pour la surveillance des épreuves écrites.
 
@@ -354,6 +354,8 @@ RCV BO/Abl. 19/2002
 | 01.12.2021 | 01.01.2022 | Art. 10 al. 4 | modifié | RO/AGS 2021-163 |
 | 01.12.2021 | 01.01.2022 | Titre T3 | introduit | RO/AGS 2021-163 |
 | 01.12.2021 | 01.01.2022 | Art. T3-1 | introduit | RO/AGS 2021-163 |
+| 21.12.2022 | 01.01.2023 | Art. 12 al. 1, a) | modifié | RO/AGS 2022-107 |
+| 21.12.2022 | 01.01.2023 | Art. 12 al. 1, b) | modifié | RO/AGS 2022-107 |
 
 # Tableau des modifications par disposition
 
@@ -383,7 +385,9 @@ RCV BO/Abl. 19/2002
 | Art. 10 al. 4 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-163 |
 | Art. 12 al. 1 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, a) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, a) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-107 |
 | Art. 12 al. 1, b) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
+| Art. 12 al. 1, b) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-107 |
 | Art. 12 al. 1, c) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, c) | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-005 |
 | Art. 12 al. 1, d) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
