@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218334/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er janvier 2023
 
 Loi sur la formation
 professionnelle
@@ -69,6 +69,7 @@ intellectuelles ainsi que professionnelles.
 a) offrir à tous les jeunes ainsi qu’aux adultes la possibilité de se former et d’accéder à une qualification
 professionnelle certifiée;
 b) promouvoir et valoriser la formation professionnelle;
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
@@ -246,7 +247,7 @@ d’accompagnement validées par les autorités fédérales en matière de prote
 travail, en particulier lorsque la formation comporte des travaux dangereux au sens de l’article 4 de l’ordonnance
 5 relative à la loi sur le travail, du 28 septembre 2007.(17)
 6 Ne sont pas soumis à l’approbation de l’office les contrats conclus pour une durée égale ou inférieure à 6 mois
-avec une entreprise prestataire de stages pratiques au sens de l’article 11, lettre a, de la présente loi. (17)
+avec une entreprise prestataire de stages pratiques au sens de l’article 11, lettre a, de la présente loi.(17)
 Art. 18(17) Examen médical
 1 Le département désigne les formations pour lesquelles la production d’un certificat médical est exigée, en
 conformité avec les prescriptions fédérales et les ordonnances sur les métiers. Le certificat atteste que l’apprenti
@@ -435,8 +436,9 @@ ultérieurement à une formation avec certificat.
 à une haute école spécialisée.
 3 Le département veille à ce que les filières de maturité professionnelle puissent être suivies selon la voie duale
 (entreprise et école professionnelle) ou à plein temps dans une école de métiers.
-4 Les filières de maturité professionnelle fédérale sont organisées conformément à l’ordonnance fédérale sur la
-maturité professionnelle et aux prescriptions cantonales en matière de maturité professionnelle.
+4 Les filières de maturité professionnelle fédérale sont organisées conformément à l’ordonnance sur la maturité
+professionnelle fédérale, du 24 juin 2009, et aux prescriptions cantonales en matière de maturité
+professionnelle.(22)
 5 L’enseignement menant à la maturité professionnelle dispensé dans un établissement public d’enseignement
 professionnel est gratuit.
 Art. 36
@@ -470,15 +472,14 @@ exigences minimales définies dans l’ordonnance fédérale y relative.
 de qualifications professionnelles et de formation pédagogique. Il précise au besoin ces exigences.
 
 Titre V
-Art. 39
 
 Examens et procédures de qualification équivalentes
-Principe général
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+Art. 39
+Principe général
 1 Les qualifications professionnelles sont attestées par un examen global final, par une combinaison d’examens
-
 partiels ou par des procédures équivalentes permettant de vérifier les qualifications acquises en dehors des
 filières de formation réglementées.
 2 Les procédures de qualification sont définies dans les ordonnances fédérales sur la formation professionnelle
@@ -537,10 +538,11 @@ Experts et expertes
 commission de formation professionnelle conformément à l’article 79, lettre c, de la présente loi. Pour les
 experts et expertes des branches générales, la désignation s’effectue sur la base des propositions des
 établissements publics d’enseignement professionnel.
-2 Les experts et expertes sont choisis parmi :
 Source SILGENEVE PUBLIC, 8
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+2 Les experts et expertes sont choisis parmi :
+
 a) les professionnels des branches considérées qui détiennent au moins un certificat fédéral de capacité dans
 le domaine de formation concerné ou possèdent une qualification jugée équivalente;
 b) les enseignants et enseignantes des établissements publics d’enseignement professionnel dans les
@@ -687,7 +689,10 @@ et faciliter la formation continue;
 c) l’Etat, les collectivités publiques qui en dépendent et les établissements de droit public en faveur de leur
 personnel;
 d) les entreprises privées à titre individuel, dont le secteur d’activité n’est pas couvert par une ou plusieurs
-associations professionnelles, pour autant qu'elles passent par une organisation paritaire.
+associations professionnelles, pour autant qu'elles passent par une organisation paritaire;
+e) en matière de formation continue, les entreprises privées ou autres organisations privées domiciliées dans
+le canton, pour leur personnel employé dans le canton, et destinées à pallier une pénurie de qualifications
+constatée dans un secteur économique particulier.(22)
 3 La participation financière prévue à l’alinéa 2, lettre d, n’intervient qu’à titre exceptionnel et sous les conditions
 définies par voie réglementaire, pour autant que l’entreprise privée soit astreinte au paiement de la cotisation à
 la fondation(5) en qualité d’employeur ou d'employeuse au sens de l’article 62 de la présente loi.
@@ -698,59 +703,57 @@ définis par le conseil interprofessionnel pour la formation, non couverts par l
 cantonales;
 b) organisation de stages interentreprises;
 c) mesures d’appui n’étant pas prises en charge par les établissements d’enseignement professionnel;
-d) frais de formation des membres des commissions de formation professionnelle;
-e) frais de matériel pour les procédures de qualification;
-f) mesures d’aide à la formation continue à des fins professionnelles ou à la préparation d’examens
-supérieurs n’étant pas pris en charge par les subventions cantonales ou fédérales;
-g) information paritaire donnée aux personnes en formation;
-h) actions de promotion pour la formation professionnelle et continue;
-i) mesures incitatives visant à une qualification professionnelle.
+d) frais de matériel pour les procédures de qualification;(22)
+e) mesures d’aide à la formation continue à des fins professionnelles ou à la préparation d’examens
+supérieurs n’étant pas pris en charge par les subventions cantonales ou fédérales; (22)
+f) information paritaire donnée aux personnes en formation;(22)
+g) actions de promotion pour la formation professionnelle et continue;(22)
+h) mesures incitatives visant à une qualification professionnelle.(22)
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de
 l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin
 2005, d'une sanction en force prononcée par le département de l’économie et de l'emploi (21).
 Art. 61
 Ressources de la fondation(5)
-1 Les ressources de la fondation(5) sont constituées par :
-a) une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
-b) des subventions annuelles de fonctionnement allouées par l'Etat.(13)
-2 Les ressources de la fondation(5) sont fixées chaque année en fonction des besoins réels définis par la direction
-de la fondation(5). Le montant des ressources ainsi arrêté ne doit pas dépasser 5‰ de la masse salariale
-générale.
-3 La subvention est fixée par le Conseil d’Etat selon le taux suivant :
-a) 30% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation(5) est inférieur
-ou égal à 2‰ de la masse salariale générale;
-b) 40% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation(5) se situe
-entre 2 et 5‰ de la masse salariale générale.
-4 La cotisation est fixée par le Conseil d’Etat, conformément à l’article 63, après déduction de la subvention telle
-qu’elle est déterminée à l’alinéa 3.
-5 En cas d’excédent des ressources, le montant de la subvention dépassant les taux prévus à l’alinéa 3 est
-rétrocédé à l’Etat. Il est tenu compte du solde de cet excédent pour la fixation de la cotisation de l’exercice
-suivant.
-6 Le versement à la fondation(5) libère les employeurs et les employeuses des prestations aux fonds fédéraux
-de branches dans le respect des dispositions de la loi fédérale.
-Art. 62
-Affiliation
-Sont astreints à la cotisation, au sens de l’article 61, alinéa 1, lettre a, les employeurs et les employeuses tenus
-de s’affilier à une caisse d’allocations familiales et astreints au paiement de contributions, conformément aux
-articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1 er mars 1996 (ci-après : la loi sur les
-allocations familiales).
-Art. 63
-Fixation de la cotisation
-1 La cotisation est fixée chaque année par le Conseil d’Etat en francs par salarié et salariée.
-2 Sont considérées comme personnes salariées, au sens de l’alinéa 1, toutes les personnes occupées par un
-employeur ou une employeuse visé à l’article 62 au mois de décembre de l’année précédant la fixation de la
-cotisation par le Conseil d’Etat.
-3 Les modalités nécessaires pour la détermination de l’effectif des salariés et des salariées occupés par les
-employeurs ou les employeuses astreints au paiement de la cotisation sont fixées par le règlement.
+1 Les ressources de la fondation sont constituées par :
+a) une cotisation, fixée par le Conseil d’Etat, conformément à l’article 63, à la charge des employeuses et
+employeurs définis à l’article 62;
+b) d’éventuels dons, legs ou autres contributions.(22)
+2 Le versement à la fondation(5) libère les employeurs et les employeuses des prestations aux fonds fédéraux
+de branches dans le respect des dispositions de la loi fédérale. (22)
+Art. 62(22) Employeuses et employeurs assujettis
+Sont astreints au paiement de la cotisation, au sens de l’article 61, alinéa 1, lettre a, les employeuses et
+employeurs tenus de s’affilier à une caisse d’allocations familiales et qui sont astreints au paiement de
+contributions, en application des articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1 er mars
+1996.
+Art. 63(22) Cotisation et budget
+1 Les employeuses et employeurs visés à l’article 62 paient la cotisation fixée en pour mille des salaires soumis
+à cotisations prévues dans la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, versés
+aux personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton (ci-après : masse
+salariale).
+2 Les employeuses et employeurs sont répartis en 4 catégories en fonction du volume de leur masse salariale
+soumise à cotisations. Les seuils définissant ces catégories sont les suivants :
+a) catégorie 1 : jusqu’à 2,5 millions de francs de masse salariale;
+b) catégorie 2 : à partir de 2,5 millions de francs jusqu’à 10 millions de francs de masse salariale;
+c) catégorie 3 : à partir de 10 millions de francs jusqu’à 50 millions de francs de masse salariale;
+d) catégorie 4 : dès 50 millions de francs de masse salariale.
+3 Le taux de cotisation, pour chaque catégorie visée à l’alinéa 2, est fixé par le Conseil d’Etat en octobre, sur
+proposition du conseil de fondation, de manière à couvrir les frais découlant de l’application de la présente loi.
+Les taux de cotisation de chacune des catégories sont au minimum de 0,3‰ et au maximum de 1,5‰. Le taux
+de cotisation moyen sur la masse salariale cantonale est d’au minimum 0,5‰.
+4 Les cotisations versées au titre de la présente loi sont affectées exclusivement :
+a) au financement des activités prévues par la présente loi;
 Source SILGENEVE PUBLIC, 11
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
-Art. 64
-Organes chargés de la perception
-1 La cotisation est perçue par les caisses d’allocations familiales regroupant les employeurs et employeuses
-visés à l’article 62.
-2 Le règlement fixe les modalités de la perception et du transfert des montants prélevés à la direction de la
-fondation(5).
+b) à la couverture des frais de gestion des caisses pour la perception des cotisations, dont le taux est fixé par
+le Conseil d’Etat, sur proposition du conseil de fondation.
+5 Le budget annuel de la fondation est établi chaque année par le conseil de fondation.
+6 Les éventuels excédents de ressources peuvent être reportés sur les exercices suivants.
+Art. 64(22) Organes chargés de la perception
+1 Les caisses d’allocations familiales regroupant les employeuses et employeurs visés à l’article 62 sont
+chargées de la perception de la cotisation.
+2 Le Conseil d’Etat fixe par voie réglementaire les modalités de la perception et du transfert à la fondation des
+montants prélevés.
 Art. 65
 Compétences relatives à la procédure
 Les caisses d’allocations familiales, fonctionnant en tant qu’organes chargés de la perception en vertu de
@@ -775,38 +778,37 @@ d’un recours dans les 30 jours suivant leur notification.
 Art. 67
 Couverture des frais de perception
 1 Les frais administratifs de perception sont inclus dans la cotisation.
-2 Les organes chargés de la perception facturent les frais effectifs à l’administration de la fondation(5).
-Art. 68
-Obligation de renseigner de l’employeur ou l'employeuse
-L’employeur ou l'employeuse doit fournir tous les renseignements nécessaires notamment à l’assujettissement,
+2 Les organes chargés de la perception au sens de l’article 64 déduisent les frais de gestion lors du transfert de
+la cotisation à la fondation.(22)
+Art. 68(22) Obligation de renseigner de l’employeuse ou de l’employeur
+L’employeuse ou l’employeur doit fournir tous les renseignements nécessaires notamment à l’assujettissement,
 à la fixation et à la perception de la cotisation.
 Art. 69
-Direction de la fondation(5)
-1 La fondation(5) est gérée par un organe tripartite formé de personnes représentant l’Etat, les associations
-professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et de travailleuses.
+Conseil de la fondation(22)
+1 La fondation est gérée par un conseil tripartite formé de personnes représentant l’Etat, les associations
+professionnelles d’employeuses et d’employeurs ainsi que de travailleuses et de travailleurs. (22)
 2 Un règlement fixe les conditions de constitution et de fonctionnement de cet organe.
 3 Les articles 10 à 12, 14 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du
 22 septembre 2017, sont applicables.(18)
-Art. 70
-Conditions de prise en charge des mesures
-1 La direction de la fondation(5) reçoit les demandes en vue des participations financières prévues à l’article 60,
-alinéa 2.
-2 L’unanimité des parties est requise pour l’acceptation par la direction de la fondation(5) des requêtes
-présentées.
-3 La direction de la fondation(5) établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil
+Art. 70(22) Conditions de prise en charge des mesures
+1 La fondation reçoit les demandes en vue des participations financières prévues à l’article 60, alinéa 2.
+2 Les requêtes sont acceptées à l’unanimité du conseil de fondation sous réserve des éventuelles abstentions.
+3 La fondation établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil
 interprofessionnel pour la formation.
-Art. 71
-Recours
-Les décisions de la direction de la fondation(5) peuvent faire l’objet d’un recours auprès de la chambre
-administrative de la Cour de justice(11).
+Art. 71(22) Recours
+1 Les décisions du conseil de fondation peuvent faire l’objet d’une réclamation auprès du conseil de fondation.
+2 Les décisions rendues sur réclamation au sens de l’alinéa 1 peuvent faire l’objet d’un recours auprès de la
+chambre administrative de la Cour de justice.
 Art. 71A(15) Approbation des statuts
-1 Les statuts de la fondation, tels qu’ils ont été adoptés par les membres du conseil de la fondation le
-1er septembre 2013, sont approuvés et remplacent les statuts adoptés par les membres du conseil de fondation
-le 7 octobre 2008.
-2 Le Conseil d’Etat a la compétence d’approuver les modifications ultérieures des statuts de la fondation.
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+1 Les
+
+statuts de la fondation, tels qu’ils ont été adoptés par les membres du conseil de la fondation le
+1er septembre 2013, sont approuvés et remplacent les statuts adoptés par les membres du conseil de fondation
+le 7 octobre 2008.
+2 Le Conseil d’Etat a la compétence d’approuver les modifications ultérieures des statuts de la fondation.
 
 Titre VIII
 
@@ -867,13 +869,14 @@ vice-présidente.(16)
 3 L’office assure le secrétariat du conseil, lequel est chargé notamment d’assurer :
 a) le bon fonctionnement du conseil, de son bureau et des commissions constituées;
 b) la conduite des études en concertation étroite avec les services et les institutions concernés.
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+
 Art. 76
 Attributions du conseil interprofessionnel pour la formation
 1 Le conseil interprofessionnel pour la formation a notamment pour attributions :
 a) d’étudier les problèmes généraux découlant des lois et de faire toutes propositions utiles;
-Source SILGENEVE PUBLIC, 13
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 b) de donner son avis lors de l’élaboration des règlements d’exécution relatifs à l’orientation, à la formation
 professionnelle ainsi qu’à la formation continue des adultes;
 c) de donner son avis lorsqu’il est consulté;
@@ -889,7 +892,7 @@ L’organisation du conseil interprofessionnel pour la formation est précisée 
 Art. 78
 Commissions de formation professionnelle
 1 Après consultation du conseil interprofessionnel pour la formation, il est institué une commission de formation
-professionnelle par profession ou champ professionnel, dont les membres sont nommés par le Conseil d'Etat.(9)
+professionnelle par profession ou champ professionnel, dont les membres sont nommés par le Conseil d'Etat. (9)
 2 Les commissions de formation professionnelle ont pour tâche de veiller au bon fonctionnement de la formation
 professionnelle, dans l’ensemble des filières aux niveaux secondaire et tertiaire non universitaire, et de faire
 toutes les propositions nécessaires à son développement et à son amélioration.
@@ -929,15 +932,16 @@ proposés par les associations professionnelles intéressées.
 4 En cas de désaccord, l’office demande au conseil interprofessionnel pour la formation de donner son préavis
 sur la répartition des sièges en tenant compte de la représentativité des associations professionnelles.
 Art. 81
+
 Membres des commissions de formation professionnelle
-1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les
-conditions posées par la loi sur les commissions officielles, du 18 septembre 2009, et en outre présenter toute
-garantie de moralité.(9)
-2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (9)
 Source SILGENEVE PUBLIC, 14
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+1 Les membres des commissions de formation professionnelle (ci-après : commissions) doivent remplir les
 
+conditions posées par la loi sur les commissions officielles, du 18 septembre 2009, et en outre présenter toute
+garantie de moralité.(9)
+2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (9)
 Art. 82
 Commission de validation des acquis
 1 Selon les besoins, l’office constitue pour chaque domaine de formation une commission de validation des
@@ -956,8 +960,7 @@ reconnaissance et la validation de ses acquis.
 5 Les participants aux séances de la commission de validation des acquis reçoivent un jeton de présence dont
 le montant est fixé par le Conseil d'Etat.
 6 Les décisions prises par la commission de validation des acquis peuvent faire l’objet d’une opposition auprès
-de l’office dans un délai de 30 jours à compter de la notification de la décision. Pour le surplus, la procédure est
-régie par l’article 48, alinéas 2 et 3, de la présente loi.
+de l’office dans un délai de 30 jours à compter de la notification de la décision. (22)
 
 Titre IX
 
@@ -1002,15 +1005,16 @@ Art. 86(12) Compétences pénales
 cette compétence à l'un de ses services.
 2 L'article 357 du code de procédure pénale suisse, du 5 octobre 2007, s'applique.
 Art. 87
+
 Compétence disciplinaire
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 Demeure réservée la compétence disciplinaire des autorités scolaires et des autorités préposées aux examens.
 
 Chapitre III
 
 Dispositions finales et transitoires
-Source SILGENEVE PUBLIC, 15
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 
 Art. 88
 Règlements d’exécution
@@ -1066,6 +1070,8 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 (60/5)
 21. n.t. : rectification selon 7C/1, B 2 05
 (60/5)
+22. n. : 60/2e;
+n.t. : 35/4, 61/1, 62, 63, 64, 67/2, 68, 69
 
 Date
 d'adoption
@@ -1133,4 +1139,14 @@ vigueur
 
 31.08.2021
 
+02.09.2022
+
+01.01.2023
 Source SILGENEVE PUBLIC, 16
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+(note), 69/1, 70, 71, 82/6;
+a. : 60/4d (d. : 60/4e-i >> 60/4d-h), 61/2,
+61/3, 61/4, 61/5 (d. : 61/6 >> 61/2)
+
+Source SILGENEVE PUBLIC, 17
