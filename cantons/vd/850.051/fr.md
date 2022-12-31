@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214809/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227584/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 (Actuelle)
-Document généré le : 15.03.2022
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 21.03.2023
 
 LOI
 sur l'action sociale vaudoise
@@ -197,7 +197,7 @@ Compétences des autorités cantonales
 
 Art. 7
 
-Compétences générales 11, 12
+Compétences générales 11, 12, 15
 
 1 Le département :
 
@@ -245,8 +245,9 @@ l'article 43 de la présente loi ;
 
 j.
 
-avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales compétentes les
-infractions à la présente loi ;
+avalise la dénonciation, dénonce aux autorités pénales compétentes les infractions à la présente loi
+ou, le cas échéant, porte plainte contre toute personne responsable de violations à la présente loi ; le
+département a qualité de partie avec tous les droits, au sens de l'article 104, alinéa 2 CPP ;
 
 k.
 
@@ -272,17 +273,17 @@ o.
 
 traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux Confédérés ;
 
-p.
-
-désigne le médecin-conseil compétent pour conseiller et renseigner les autorités d'application ;
-
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+15 Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
 11
 12
 
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
 4
+
+p.
+
+désigne le médecin-conseil compétent pour conseiller et renseigner les autorités d'application ;
 
 q.
 
