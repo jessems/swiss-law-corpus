@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7107/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Amtsblatt
 
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Die Preise für das Amtsblatt sind:
 
-- a) Jahresabonnement Papier: 87 Franken
+- a) Jahresabonnement Papier: 97 Franken
 - b) Jahresabonnement digital (elektronische Version + E-Paper): 78 Franken
 - c) kombiniertes Jahresabonnement (Papier + digital): 97 Franken
 - d) Einzelnummer Papier: 2 Franken
@@ -106,6 +106,7 @@ beschliesst:
 | 27.11.2018 | Art. 4b | eingefügt | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 4c | eingefügt | 01.01.2019 | 2018_110 |
 | 31.01.2022 | Art. 4c Abs. 1, b) | geändert | 01.01.2022 | 2022_010 |
+| 14.11.2022 | Art. 4b Abs. 1, a) | geändert | 01.01.2023 | 2022_115 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -114,5 +115,6 @@ beschliesst:
 | Erlass | Grunderlass | 21.12.2010 | 01.01.2011 | 2010_163 |
 | Art. 4a | eingefügt | 30.11.2015 | 01.01.2016 | 2015_124 |
 | Art. 4b | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4b Abs. 1, a) | geändert | 14.11.2022 | 01.01.2023 | 2022_115 |
 | Art. 4c | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 4c Abs. 1, b) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
