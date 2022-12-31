@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.345"
 title: "Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-09-01"
-source: "https://zh.odat.ch/cc/414.253.345-114.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.345-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,13 +52,12 @@ Einzelheiten zum Studiengang, insbesondere zu Modulen, Modulgruppen, Modultypen 
 
 <sup>3</sup> Im Standortgespräch setzen sich die Studienanwärterinnen und -anwärter mit den Zielen und Anforderungen des Studiengangs auseinander. Einzelheiten zum Standortgespräch werden im Anhang geregelt.
 
-###### § 6 Eignungsabklärung
+###### § 6[^4] Eignungsabklärung
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen gemäss § 5 müssen eine Eignungsabklärung bestehen:
 
-- a. Bachelorabschluss oder gleichwertiger Hochschulabschluss in einem Fachgebiet gemäss Anhang, dessen Abschlussnote weniger als 4,75 beträgt,
-- b. Bachelorabschluss oder gleichwertiger Hochschulabschluss ausserhalb der Fachgebiete gemäss Anhang,
-- c. ausländischer Bachelorabschluss oder gleichwertiger ausländischer Hochschulabschluss.
+- a. Bachelorabschluss oder gleichwertiger Hochschulabschluss in einem Fachgebiet gemäss Anhang, dessen Abschlussnote weniger als 4,75 gemäss Schweizer Notensystem (6–1) beträgt,
+- b. Bachelorabschluss oder gleichwertiger Hochschulabschluss ausserhalb der Fachgebiete gemäss Anhang.
 
 <sup>2</sup> Details zu Inhalt, Bewertung und Ablauf der Eignungsabklärung sind im Anhang geregelt.
 
@@ -68,7 +67,7 @@ Einzelheiten zum Studiengang, insbesondere zu Modulen, Modulgruppen, Modultypen 
 
 <sup>1</sup> Für Studienanwärterinnen und -anwärter, welche die Zulassungsbedingungen nicht vollständig erfüllen, kann die Studiengangleitung zusätzliche Auflagen in der Form von abgestimmten Kompetenznachweisen oder Ergänzungsleistungen im Rahmen von höchstens 20 ECTS-Credits vorsehen. Diese müssen spätestens im Verlauf des ersten Studienjahres des Masterstudiums erbracht werden.
 
-<sup>2</sup> Bei fachfremden Abschlüssen gemäss § 6 Abs. 1 lit. b und c kann Arbeitserfahrung im Bereich Agro Food von höchstens zwölf Monaten verlangt werden. Die Studiengangleitung entscheidet über den Umfang.
+<sup>2</sup> Bei fachfremden Abschlüssen gemäss § 6 Abs. 1 lit. b kann Arbeitserfahrung im Bereich Agro Food von höchstens zwölf Monaten verlangt werden. Die Studiengangleitung entscheidet über den Umfang.[^4]
 
 # C. Module
 
@@ -159,17 +158,17 @@ Das Masterstudium ist erfolgreich abgeschlossen, wenn
 
 <sup>2</sup> Der Bericht wird von der Studiengangleitung bewilligt.
 
-###### § 19 Titel
+###### § 19[^4] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Preneurship for Regenerative Food Systems» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Preneurship for Regenerative Food Systems» abgeschlossen.
 
-# Anhang zur Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^4] zur Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -177,10 +176,9 @@ Postfach
 
 8400 Winterthur
 
-bezogen oder unter (
-
-www.zhaw.ch ) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
 [^1]: OS 76, 275; Begründung siehe ABl 2021-06-25.
 [^2]: Inkrafttreten: 1. September 2021.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
