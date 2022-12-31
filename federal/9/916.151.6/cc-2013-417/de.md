@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Verordnung des BLW vom 12. Juni 2013 über Sortenkataloge und Sortenlisten landwirtschaftlich genutzter Pflanzenarten (Sortenverordnung)"
 lang: "de"
-version: "2022-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20220115/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20220115-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW <br>über Sortenkataloge und Sortenlisten landwirtschaftlich 
 
 (Sortenverordnung)
 
-vom 12. Juni 2013 (Stand am 15. Januar 2022)
+vom 12. Juni 2013 (Stand am 1. Januar 2023)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -81,7 +81,6 @@ Anhang 1
 | Arpille | 2021 | Sommerform | 41 |
 | Ataro | 2004 | Winterform | 56 |
 | Axen | 2020 | Winterform | 41 |
-| Bardan | 2014 | Winterform | 41 |
 | Baretta | 2016 | Winterform | 41 |
 | Bimis | 2021 | Winterform | 41 |
 | Bishorn | 2021 | Winterform | 41 |
@@ -89,9 +88,9 @@ Anhang 1
 | Bonavau | 2020 | Winterform | 41 |
 | Cadlimo | 2018 | Winterform | 41 |
 | Cambrena | 2009 | Winterform | 41 |
+| Caminada | 2022 | Winterform | 41 |
 | Campanile | 2019 | Winterform | 41 |
 | Campello | 2016 | Winterform | 41 |
-| Caral | 2014 | Sommerform | 41 |
 | Carasso | 2005 | Sommerform | 41 |
 | Caroti | 2010 | Winterform | 266 |
 | Cassagno | 2019 | Sommerform | 41 |
@@ -101,15 +100,15 @@ Anhang 1
 | CH Combin | 2007 | Winterform | 41 |
 | CH Nara | 2007 | Winterform | 41 |
 | CH Rubli | 2007 | Sommerform | 41 |
-| Chaumont | 2012 | Winterform | 41 |
 | Chilly | 2018 | Winterform | 131 |
-| Ciavena | 2013 | Sommerform | 41 |
+| Cian | 2022 | Winterform | 56 |
 | Colinta | 2021 | Winterform | 41 |
-| Colmetta | 2015 | Winterform | 41 |
 | Diavel | 2018 | Sommer- und Winterform | 41 |
 | Digana | 2011 | Sommerform | 41 |
 | Dilago | 2017 | Winterform | 41 |
+| Diribia | 2022 | Winterform | 41 |
 | Falotta | 2020 | Winterform | 41 |
+| Federis | 2022 | Winterform | 41 |
 | Fiorina | 2001 | Sommerform | 41 |
 | Forel | 2007 | Winterform | 41 |
 | Forteresse | 2020 | Winterform | 41 |
@@ -118,9 +117,8 @@ Anhang 1
 | Gibloux | 2021 | Sommerform | 41 |
 | Glaruna | 2017 | Sommerform | 41 |
 | Hanswin | 2013 | Winterform | 41 |
-| Harry | 2014 | Winterform | 61 |
+| Haruki | 2022 | Sommerform | 56 |
 | Lagalp | 2016 | Winterform | 41 |
-| Lambro | 2013 | Sommerform | 41 |
 | Lamotta | 2016 | Sommerform | 41 |
 | Levis | 1997 | Winterform | 41 |
 | Linard | 2017 | Winterform | 41 |
@@ -128,16 +126,14 @@ Anhang 1
 | Lorenzo | 2011 | Winterform | 41 |
 | Luteus | 2010 | Winterform | 266 |
 | Mayen | 2007 | Winterform | 41 |
-| Moiry | 2013 | Winterform | 41 |
 | Molinera | 2010 | Winterform | 41 |
 | Montalbano | 2016 | Winterform | 41 |
 | Montalto | 2014 | Winterform | 41 |
 | Montdor | 2015 | Winterform | 41 |
 | Mossette | 2020 | Winterform | 41 |
-| Muveran | 2004 | Winterform | 41 |
-| Nendaz | 2014 | Winterform | 41 |
 | Nufenen | 2018 | Sommerform | 41 |
 | Paradisin | 2016 | Winterform | 41 |
+| Pilatus | 2022 | Winterform | 41 |
 | Piznair | 2018 | Winterform | 41 |
 | Pizza | 2013 | Winterform | 56 |
 | Poesie | 2015 | Winterform | 56 |
@@ -161,6 +157,7 @@ Anhang 1
 | Spigolo | 2017 | Winterform | 41 |
 | Spluga | 2017 | Winterform | 41 |
 | Stanga | 2011 | Sommerform | 41 |
+| SU Hymonta | 2022 | Winterform, Hybride | 987 |
 | Suretta | 2009 | Winterform | 41 |
 | Tamborello | 2020 | Winterform | 41 |
 | Tenca | 2017 | Sommerform | 41 |
@@ -173,7 +170,6 @@ Anhang 1
 | Varappe | 2018 | Winterform | 41 |
 | Wital | 2018 | Winterform | 56 |
 | Wiwa | 2005 | Winterform | 56 |
-| Zinal | 2003 | Winterform | 41 |
 | 5. Dinkel/*Triticum aestivum*L. subsp.*spelta*(L.) Thell. |  |  |  |
 | Alkor | 2002 |  | 56 |
 | Copper | 2018 |  | 56 |
@@ -193,7 +189,6 @@ Anhang 1
 | Zürcher Oberländer Rotkorn | <br>2012 |  | <br> 56 |
 | 6. Triticale/*X Triticosecale* Wittm. |  |  |  |
 | Balino | 2018 | Winterform | 41 |
-| Bedretto | 2003 | Winterform | 41 |
 | Larossa | 2014 | Winterform | 41 |
 | Lerma | 2021 | Winterform | 41 |
 | Prader | 1997 | Winterform | 41 |
@@ -206,8 +201,6 @@ Anhang 1
 |---|---|---|---|---|---|
 | 7. Mais/*Zea mays* L. |  |  |  |  |  |
 | Delcampo | 2011 | K.M. | N | mittelspät | 41 |
-| Farmgold | 2012 | K.M. | N | früh | 255 |
-| Fox | 2013 | S.M. | N | früh | 41 |
 | Gottardo KWS | 2014 | K.M./S.M. | N | früh | 78 |
 | Poya | 2010 | S.M. | N | früh | 41 |
 | Pralinia | 2008 | S.M. | N | früh | 41 |
@@ -311,7 +304,6 @@ Anhang 3
 | Calibra | 2001 | spät | 192 |
 | Koala | 2018 | spät, diploid | 162 |
 | Lacerta | 1996 | früh | 162 |
-| Premium | 2001 | spät | 21 |
 | Salamandra | 2001 | früh | 162 |
 | Salmo | 2013 | früh | 162 |
 | Soraya | 2012 | spät | 162 |
@@ -323,6 +315,7 @@ Anhang 3
 | Bobak | 2016 |  | 162 |
 | Daboya | 2010 |  | 162 |
 | Dorcas | 1995 |  | 162 |
+| Galaxias | 2022 |  | 162 |
 | Ibex | 2000 |  | 162 |
 | Leonis | 2005 |  | 162 |
 | Marmota | 2001 |  | 162 |
@@ -331,6 +324,7 @@ Anhang 3
 | Palmata | 2011 |  | 162 |
 | Pereneia | 2017 |  | 162 |
 | Rusa | 2000 |  | 162 |
+| Salaria | 2022 |  | 162 |
 | Sorex | 2011 |  | 162 |
 | Timothe/*Phleum pratense* L. |  |  |  |
 | Anjo | 2005 |  | 263 |
@@ -408,7 +402,6 @@ Anhang 4
 | Bagera | 2007 | 41 |
 | Cataline | 2007 | 41 |
 | Coraline | 2014 | 41 |
-| Falbala | 2013 | 41 |
 | Galice | 2015 | 41 |
 | Gallec | 2000 | 41 |
 | Kalinka | 2017 | 41 |
@@ -419,7 +412,7 @@ Anhang 4
 | Paradis | 2000 | 41 |
 | Pollux | 2012 | 41 |
 | Protéix | 2009 | 41 |
-| Protibus | 2013 | 41 |
+| Tamarix | 2022 | 41 |
 | Tequila | 2014 | 41 |
 | Tourmaline | 2013 | 41 |
 | Toutatis | 2015 | 41 |
@@ -440,13 +433,18 @@ Anhang 5
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
 | BTS 2725 | 2020 | 992 |
+| BTS Smart 4825 | 2022 | 992 |
 | Caroll | 2020 | 990 |
 | Chevrolet | 2021 | 990 |
 | Dunant | 2021 | 990 |
 | Escadia KWS | 2021 | 78 |
+| Interessa KWS | 2022 | 78 |
 | Novalina KWS | 2020 | 78 |
+| Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
+| Smart Dilarta KWS | 2022 | 78 |
 | Smart Manja KWS | 2020 | 78 |
+| Smart Sunnita KWS | 2022 | 78 |
 | Tesla | 2020 | 990 |
 
 Anhang 6
@@ -797,6 +795,7 @@ Anhang 8
 |  | RAC 44 |  |
 |  | RAC 45 |  |
 |  | RAC 46 |  |
+|  | RAC 91 |  |
 | Bondoletta N |  |  |
 |  | RAC 81 |  |
 | Cabernello |  |  |
@@ -890,6 +889,8 @@ Anhang 8
 | Pinot blanc B |  | Weissburgunder/Weisser Burgunder/<br>Pinot bianco |
 |  | FR 70 |  |
 |  | RAC 28 |  |
+|  | RAC 87 |  |
+|  | RAC 88 |  |
 | Pinot gris G |  | Grauburgunder/Pinot grigio/Malvoisie/Ruländer |
 |  | RAC 18 |  |
 |  | RAC 56 |  |
@@ -921,6 +922,8 @@ Anhang 8
 |  | RAC 85 |  |
 | Savagnin blanc B |  | Heida/Païen/Weisser Traminer |
 |  | RAC 34 |  |
+|  | RAC 89 |  |
+|  | RAC 90 |  |
 | Solaris B |  |  |
 |  | FR 240-75 |  |
 | Sylvaner B |  | Gros Rhin/Grüner Sylvaner/<br>Johannisberg/Rhin/Silvaner |
@@ -1055,19 +1058,16 @@ Anhang 9
 |---|---|
 | Alexandrinerklee*/Trifolium alexandrinum* L. |  |
 | Tabor | 30. Juni 2023 |
-| Bastard-Raigras/*Lolium x hybridum* Hausskn. |  |
-| Delicial | 30. Juni 2022 |
 | Englisches Raigras/*Lolium perenne* L. |  |
 | Lipresso | 30. Juni 2023 |
-| Italiensiches Raigras, Westerwoldisches Raigras/*Lolium multiflorum*Lam*.* |  |
-| Gemini | 30. Juni 2022 |
-| Lipurus | 30. Juni 2022 |
+| Premium | 31. Dezember 2024 |
 | Luzerne*/Medicago sativa* L. |  |
 | Filla | 30. Juni 2023 |
 | Fraver | 30. Juni 2023 |
-| Weissklee/*Trifolium repens*L*.* |  |
-| Hebe | 30. Juni 2022 |
-| Vysocan | 30. Juni 2022 |
+| Mais/*Zea mays* L. |  |
+| Farmgold | 31. Dezember 2024 |
+| Weichweizen (Weizen)/*Triticum aestivum*L. |  |
+| Chaumont | 31. Dezember 2024 |
 
 Anhang 10
 
@@ -1080,7 +1080,6 @@ Anhang 10
 | 21 | DLF B.V., Kapelle, NL |
 | 41 | Delley Samen und Pflanzen AG, Delley, CH |
 | 56 | Getreidezüchtung Peter Kunz, Feldbach, CH |
-| 61 | Saatzucht Schmidt, Landau, DE |
 | 78 | KWS SAAT SE & Co. KGaA, Einbeck, DE |
 | 93 | Nordsaat Saatzuchtgesellschaft mbH, Böhnshausen, DE |
 | 116 | RAGT 2n, Rodez Cedex 09, FR |
@@ -1096,6 +1095,7 @@ Anhang 10
 | 262 | Barenbrug Research, Wolfheze, NL |
 | 263 | Institute for Agricultural and Fisheries Research (ILVO), Melle, BE |
 | 266 | Saaten-Zentrum Schöndorf, Weimar/Thür., DE |
+| 987 | ASUR Plant Breeding s.a.s., Estrées-Saint-Denis, FR |
 | 990 | Strube D&S GmbH, Söllingen, DE |
 | 992 | Betaseed GmbH, Frankfurt/Main, DE |
 
