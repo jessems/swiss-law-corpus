@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/40_40_40"
 title: "Verordnung vom 26. Oktober 1994 über die Polizeibefugnisse der Armee (VPA)"
 short: "VPA"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/40_40_40/20090101/de/xml/fedlex-data-admin-ch-eli-cc-1995-40_40_40-20090101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/40_40_40/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1995-40_40_40-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Polizeibefugnisse der Armee
 
 (VPA)
 
-vom 26. Oktober 1994 (Stand am 1. Januar 2009) (Stand am 1. Januar 2009)
+vom 26. Oktober 1994 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 92 Absatz 4 des Militärgesetzes (MG)[^1],[^2]
+gestützt auf Artikel 92 Absatz 4 Buchstabe a des Militärgesetzes vom 3. Februar 1995[^1],[^2]
 
 verordnet:
 
@@ -28,44 +28,32 @@ verordnet:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Befugnisse der militärischen Polizeiorgane. Vorbehalten bleiben weitere Befugnisse von militärischen Polizeiorganen aufgrund anderer Erlasse.
+<sup>1</sup> Diese Verordnung regelt die Polizeibefugnisse und den Waffengebrauch durch Angehörige der Armee. Vorbehalten bleiben weitere Befugnisse aufgrund anderer Erlasse.[^3]
 
-<sup>2</sup> Sie gilt im Ausbildungsdienst und, soweit nichts anderes verordnet ist, auch im Assistenz- und Aktivdienst.[^3]
+<sup>2</sup> Sie gilt im Ausbildungsdienst und, soweit nichts anderes verordnet ist, auch im Assistenz- und Aktivdienst.[^4]
 
-<sup>3</sup> Sie gilt auch für kantonale Aufgebote zum Ordnungsdienst; der Kanton kann abweichende Bestimmungen erlassen.[^4]
+<sup>3</sup> Sie gilt auch für kantonale Aufgebote zum Ordnungsdienst; der Kanton kann abweichende Bestimmungen erlassen.[^5]
 
 <sup>4</sup>
 
 Sie gilt nicht für:
 
 - a. die Anwendung militärischer Gewalt gegen feindliche Militärpersonen und Truppenverbände;
-- b. die Wahrung der Lufthoheit.[^5]
+- b. die Wahrung der Lufthoheit;
+- c.[^6] Ausbildungen der Truppe bei polizeilichen Einsätzen;
+- d.[^7] Angehörige der Armee, die auf Dauer zivilen Behörden zur Koordination zur Verfügung gestellt werden.[^8]
 
-###### Art. 2 Militärische Polizeiorgane
+###### Art. 2[^9]
 
-Militärische Polizeiorgane sind:
+###### Art. 3[^10] Zweck
 
-- a.
-  die Polizeiorgane der Truppe:
-  - 1. Wachen,
-  - 2. Truppendetachemente und Verbände mit polizeilichen Aufgaben;
-- b. die Angehörigen der Militärischen Sicherheit, namentlich die Organe der Militärpolizeizonen;
-- c. das Festungswachtkorps;
-- d. Zivilpersonen mit militärischen Polizeiaufgaben.
-
-###### Art. 3[^6] Zweck
-
-<sup>1</sup>
-
-Im Ausbildungs-, Assistenz- und Aktivdienst dürfen polizeiliche Zwangsmassnahmen eingesetzt werden, um:
+Die Truppe im Dienst darf polizeiliche Zwangsmassnahmen einsetzen, um:
 
 - a. Gefahren für die Sicherheit der Armee abzuwehren;
 - b. Störungen der militärischen Ordnung zu beseitigen;
 - c. bei der Verfolgung von Straftaten gegen die Armee oder ihre Angehörigen bis zum Eintreffen der zuständigen Strafverfolgungsorgane die unaufschiebbaren Massnahmen zu treffen.
 
-<sup>2</sup> Im Assistenz- und Aktivdienst dürfen polizeiliche Zwangsmassnahmen auch zur Erfüllung der jeweiligen Aufträge der Armee, ihrer Verbände und Organe eingesetzt werden, soweit der Einsatzbefehl dies ausdrücklich vorsieht.
-
-###### Art. 4[^7] Polizeiliche Zwangsmassnahmen
+###### Art. 4[^11] Polizeiliche Zwangsmassnahmen
 
 <sup>1</sup>
 
@@ -97,7 +85,7 @@ Beim Waffengebrauch darf folgende Munition eingesetzt werden:
 - b. Hilfsmunition;
 - c. Munition mit kontrollierter Expansionswirkung.
 
-<sup>4</sup> Destabilisierungsgeräte und Munition mit kontrollierter Expansionswirkung dürfen nur vom militärischen Personal und Angehörigen der militärischen Sicherheit sowie von weiteren Angehörigen der Armee, die speziell dafür ausgebildet sind, eingesetzt werden.
+<sup>4</sup> Waffen und Munition dürfen nur von speziell dafür ausgebildeten Angehörigen der Armee eingesetzt werden.[^12]
 
 ###### Art. 5 Verhältnismässigkeit
 
@@ -107,17 +95,17 @@ Beim Waffengebrauch darf folgende Munition eingesetzt werden:
 
 <sup>3</sup> Sie darf nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
 
-###### Art. 6 Zusammenarbeit mit zivilen Polizeiorganen
-
-<sup>1</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport[^8] kann anordnen, dass für militärische Polizeiorgane und Truppen, die zur Unterstützung ziviler Behörden eingesetzt sind, anstelle der Vorschriften des zweiten Abschnittes die zivilen Vorschriften über polizeiliche Zwangsmassnahmen gelten.
-
-<sup>2</sup> ...[^9]
+###### Art. 6[^13]
 
 # 2. Abschnitt: Die Voraussetzungen der einzelnen polizeilichen Zwangsmassnahmen
 
-###### Art. 7 Grundsatz
+###### Art. 7[^14] Grundsatz
 
-Polizeiliche Zwangsmassnahmen können im Rahmen der Befugnisse nach Artikel 3 angewendet werden, soweit es zur Erfüllung des Auftrags notwendig ist.
+Polizeiliche Zwangsmassnahmen können zu den Zwecken nach Artikel 3 angewendet werden, soweit:
+
+- a. der Angehörige der Armee einen entsprechenden Auftrag erhalten hat;
+- b. es zur Erfüllung des Auftrages notwendig ist; und
+- c. der Angehörige der Armee zur Anwendung polizeilicher Zwangsmassnahmen ausgebildet wurde.
 
 ###### Art. 8 Wegweisung und Fernhaltung
 
@@ -191,7 +179,7 @@ Gegenstände können beschlagnahmt werden, wenn:
 Personen können vorläufig festgenommen werden, wenn:
 
 - a. sie die Sicherheit der Armee, ihrer Angehörigen, ihres Materials, ihrer oder von ihr bewachter Objekte oder von wichtigen Informationen gefährden oder die militärische Ordnung stören, sofern eine Wegweisung und Fernhaltung nicht genügt;
-- b. sie eine Straftat gegen die Armee oder ihre Angehörigen begangen oder versucht haben und von einem militärischen Polizeiorgan oder der Truppe unmittelbar verfolgt werden;
+- b.[^15] sie eine Straftat gegen die Armee oder ihre Angehörigen begangen oder zu begehen versucht haben und von diesen unmittelbar verfolgt werden;
 - c. sie sich oder andere ernsthaft gefährden;
 - d. sie wegen ihres Zustandes oder Verhaltens in schwerwiegender Weise öffentliches Ärgernis erregen oder die öffentliche Sicherheit und Ordnung ernsthaft stören;
 - e. nach ihnen gefahndet wird.
@@ -214,25 +202,25 @@ Körperlicher Zwang darf nur angewendet werden, wenn er unmittelbar geboten ist 
 
 Wenn andere verfügbare Mittel nicht ausreichen, ist in einer den Umständen angemessenen Weise von der Schusswaffe Gebrauch zu machen:
 
-- a. wenn die militärischen Polizeiorgane mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
-- b. wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
+- a.[^16] Angehörige der Armee oder andere Personen ohne Recht angegriffen oder unmittelbar mit einem Angriff bedroht werden;
+- b.[^17] …
 - c.
   wenn die dienstlichen Aufgaben nicht anders als durch Schusswaffengebrauch ausgeführt werden können, insbesondere:
   - 1. wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
-  - 2. wenn die militärischen Polizeiorgane aufgrund erhaltener Informationen oder aufgrund persönlicher Feststellungen annehmen dürfen oder müssen, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
+  - 2.[^18] wenn Angehörige der Armee aufgrund erhaltener Informationen oder aufgrund persönlicher Feststellungen annehmen dürfen oder müssen, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
   - 3. zur Befreiung von Geiseln,
   - 4. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden,
   - 5. wenn die widerrechtliche Wegnahme von Material, das eine schwere Gefahr für die Allgemeinheit bilden kann, verhindert werden muss,
-  - 6. wenn eine militärische Anlage, die wichtig für die Auftragserfüllung der Armee oder wesentlicher Teile davon ist, unmittelbar bedroht oder gefährlich angegriffen wird,
+  - 6.[^19] wenn eine militärische Anlage, die wichtig für die Auftragserfüllung der Armee oder wesentlicher Teile davon ist, ohne Recht angegriffen oder unmittelbar mit einem Angriff bedroht wird,
   - 7. wenn eine schwere Verletzung des militärischen Geheimnisses verhindert werden muss.
 
-<sup>3</sup> Die Befugnis zum Schusswaffengebrauch kann auf einzelne der in Absatz 2 genannten Fälle beschränkt, oder es kann deren Anwendungsbereich eingeschränkt und präzisiert werden. Solche Anordnungen berücksichtigen, neben Lage und Auftrag, insbesondere den Ausbildungsstand der betroffenen Angehörigen der militärischen Polizeiorgane.
+<sup>3</sup> Die Befugnis zum Schusswaffengebrauch kann auf einzelne der in Absatz 2 genannten Fälle beschränkt, oder es kann deren Anwendungsbereich eingeschränkt und präzisiert werden. Solche Anordnungen berücksichtigen, neben Lage und Auftrag, insbesondere den Ausbildungsstand der betroffenen Angehörigen der Armee.[^20]
 
 <sup>4</sup> Im Aktivdienst kann das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport oder der General die Befugnis zum Waffengebrauch erweitern.
 
 ###### Art. 17 Allgemeine Grundsätze zum Waffengebrauch
 
-<sup>1</sup> Jeder Angehörige der militärischen Polizeiorgane ist für den Einsatz seiner Waffe persönlich verantwortlich.
+<sup>1</sup> Jeder Angehörige der Armee ist für den Einsatz seiner Waffe persönlich verantwortlich.[^21]
 
 <sup>2</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf, wenn nötig verstärkt durch ein deutliches Zeichen, vorauszugehen, sofern der Zweck und die Umstände es zulassen. Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung eines Warnrufes vereiteln.
 
@@ -242,7 +230,7 @@ Wenn andere verfügbare Mittel nicht ausreichen, ist in einer den Umständen ang
 
 <sup>5</sup> Dem durch Waffengebrauch Verletzten ist der nötige Beistand zu leisten.
 
-<sup>6</sup> Der Angehörige der militärischen Polizeiorgane, der von der Waffe Gebrauch gemacht hat, ist zu betreuen.
+<sup>6</sup> Der Angehörige der Armee, der von der Waffe Gebrauch gemacht hat, ist zu betreuen.[^22]
 
 <sup>7</sup> In jedem Fall von Waffengebrauch ist dem Vorgesetzten unverzüglich Meldung zu erstatten.
 
@@ -256,23 +244,32 @@ Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 ###### Art. 19 Änderung bisherigen Rechts
 
-Die Anlageschutzverordnung vom 2. Mai 1990[^10] wird wie folgt geändert:
-
-### Art. 7
-
-...
+…[^23]
 
 ###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
 [^1]: SR 510.10
-[^2]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
-[^3]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^2]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^3]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
 [^4]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
-[^5]: Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
-[^6]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
-[^7]: Fassung gemäss Anhang Ziff. 1 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (SR 364.3).
-[^8]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^9]: Aufgehoben durch Art. 10 der V vom 14. April 1999 über die Ausbildung der Truppe bei polizeilichen Einsätzen (SR 512.26).
-[^10]: SR 510.518.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[^5]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^6]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^7]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^8]: Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^9]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 791).
+[^10]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^11]: Fassung gemäss Anhang Ziff. 1 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
+[^12]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^13]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 791).
+[^14]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^15]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^16]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^17]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 791).
+[^18]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^19]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^20]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^21]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^22]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^23]: Die Änderung kann unter AS 1995 40 konsultiert werden.
