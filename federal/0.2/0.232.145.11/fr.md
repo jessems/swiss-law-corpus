@@ -4,28 +4,28 @@ sr: "0.232.145.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1275_1275_1275"
 title: "Règlement d'exécution du 28 avril 1977 du Traité de Budapest sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2002-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1275_1275_1275/20021002/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1275_1275_1275-20021002-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1275_1275_1275/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1275_1275_1275-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
-(Etat le 9 mars 2004)0.232.145.11Nicht löschen bitte "[^1] " !!
-
 0.232.145.11
+
+<sup></sup>RO **1981** 1275; FF **1980** III 317
 
 Texte original
 
 Règlement d’exécution<br>du Traité de Budapest sur la reconnaissance<br>internationale du dépôt des micro‑organismes<br>aux fins de la procédure en matière de brevets
 
-Conclu à Budapest le 28 avril 1977<br>Approuvé par l’Assemblée fédérale le 10 mars 1981[^2]<br>Instrument de ratification déposé par la Suisse le 19 mai 1981<br>Modifié le 20 janvier 1981 et entré en vigueur le 31 janvier 1981
+Conclu à Budapest le 28 avril 1977<br>Approuvé par l’Assemblée fédérale le 10 mars 1981[^1]<br>Instrument de ratification déposé par la Suisse le 19 mai 1981<br>Modifié le 20 janvier 1981 et entré en vigueur le 31 janvier 1981
 
-(Etat le 9 mars 2004)
+(État le 1<sup>er</sup> janvier 2023)
 
 ###### Règle 1 Expressions abrégées et interprétation du mot «signature»
 
 ## 1 «Traité»
 
-Au sens du présent Règlement d’exécution, il faut entendre par «Traité» le Traité de Budapest sur la reconnaissance internationale du dépôt des microorganismes aux fins de la procédure en matière de brevets[^3].
+Au sens du présent Règlement d’exécution, il faut entendre par «Traité» le Traité de Budapest sur la reconnaissance internationale du dépôt des microorganismes aux fins de la procédure en matière de brevets[^2].
 
 ## 1.2 «Article»
 
@@ -33,7 +33,7 @@ Au sens du présent Règlement d’exécution, il faut entendre par «article» 
 
 ## 1.3 «Signature»
 
-Au sens du présent Règlement d’exécution, lorsque le droit de l’Etat sur le territoire duquel est située une autorité de dépôt internationale requiert l’utilisation d’un sceau au lieu d’une signature, il est entendu que le terme «signature» signifie «sceau» aux fins de cette autorité.
+Au sens du présent Règlement d’exécution, lorsque le droit de l’État sur le territoire duquel est située une autorité de dépôt internationale requiert l’utilisation d’un sceau au lieu d’une signature, il est entendu que le terme «signature» signifie «sceau» aux fins de cette autorité.
 
 ###### Règle 2 Autorités de dépôt internationales
 
@@ -56,24 +56,24 @@ Les conditions visées à l’article 6.2) viii) comprennent notamment la condit
 
 ## 3.1 Communication
 
-a) La communication visée à l’article 7.1) est adressée au Directeur général, dans le cas d’un Etat contractant, par la voie diplomatique ou, dans le cas d’une organisation intergouvernementale de propriété industrielle, par son plus haut fonctionnaire.
+a) La communication visée à l’article 7.1) est adressée au Directeur général, dans le cas d’un État contractant, par la voie diplomatique ou, dans le cas d’une organisation intergouvernementale de propriété industrielle, par son plus haut fonctionnaire.
 
 b) La communication
 
 - i) indique le nom et l’adresse de l’institution de dépôt à laquelle se rapporte la communication;
 - ii) contient des renseignements détaillés sur la capacité de ladite institution de remplir les conditions énumérées à l’article 6.2), y compris des renseignements sur son statut juridique, son niveau scientifique, son personnel et ses installations;
 - iii) lorsque ladite institution a l’intention de n’accepter en dépôt que certains types de micro‑organismes, précise ces types;
-- iv) indique le montant des taxes que ladite institution percevra, lorsqu’elle acquerra le statut d’autorité de dépôt internationale, pour la conservation, les déclarations sur la viabilité et la remise d’échantillons de micro‑organismes ;
+- iv) indique le montant des taxes que ladite institution percevra, lorsqu’elle acquerra le statut d’autorité de dépôt internationale, pour la conservation, les déclarations sur la viabilité et la remise d’échantillons de micro‑organismes;
 - v) indique la langue officielle ou les langues officielles de ladite institution;
 - vi) le cas échéant, indique la date visée à l’article 7.1) b).
 
 ## 3.2 Traitement de la communication
 
-Si la communication est conforme à l’article 7. 1) et à la règle 3. 1, le Directeur général la notifie à bref délai à tous les Etats contractants et à toutes les organisations intergouvernementales de propriété industrielle et elle est publiée à bref délai par le Bureau international.
+Si la communication est conforme à l’article 7. 1) et à la règle 3. 1, le Directeur général la notifie à bref délai à tous les États contractants et à toutes les organisations intergouvernementales de propriété industrielle et elle est publiée à bref délai par le Bureau international.
 
 ## 3.3 Extension de la liste des types de micro‑organismes acceptés
 
-L’Etat contractant ou l’organisation intergouvernementale de propriété industrielle qui a fait la communication visée à l’article 7.1) peut ultérieurement, en tout temps, notifier au Directeur général que ses assurances s’étendent à des types spécifiés de micro‑organismes auxquels les assurances ne s’étendaient pas jusqu’alors. Dans un tel cas, et en ce qui concerne les types supplémentaires de micro‑organismes, l’article 7 et les règles 3.1 et 3.2 s’appliquent par analogie.
+L’État contractant ou l’organisation intergouvernementale de propriété industrielle qui a fait la communication visée à l’article 7.1) peut ultérieurement, en tout temps, notifier au Directeur général que ses assurances s’étendent à des types spécifiés de micro‑organismes auxquels les assurances ne s’étendaient pas jusqu’alors. Dans un tel cas, et en ce qui concerne les types supplémentaires de micro‑organismes, l’article 7 et les règles 3.1 et 3.2 s’appliquent par analogie.
 
 ###### Règle 4 Cessation ou limitation du statut d’autorité de dépôt internationale
 
@@ -87,7 +87,7 @@ b) La requête
 - ii) lorsqu’elle ne se rapporte qu’à certains types de micro‑organismes, précise ces types;
 - iii) indique en détail les faits qui la fondent.
 
-c) Si la requête est conforme aux alinéas a) et b), le Directeur général la notifie à bref délai à tous les Etats contractants et à toutes les organisations intergouvernementales de propriété industrielle.
+c) Si la requête est conforme aux alinéas a) et b), le Directeur général la notifie à bref délai à tous les États contractants et à toutes les organisations intergouvernementales de propriété industrielle.
 
 d) Sous réserve de l’alinéa e), l’Assemblée examine la proposition au plus tôt six mois et au plus tard huit mois à compter de la notification de la requête.
 
@@ -103,11 +103,11 @@ b) La communication
 
 - i) indique le nom et l’adresse de l’autorité de dépôt internationale concernée;
 - ii) lorsqu’elle ne se rapporte qu’à certains types de micro‑organismes, précise ces types;
-- iii) lorsque l’Etat contractant ou l’organisation intergouvernementale de propriété industrielle qui fait la communication souhaite que les effets prévus à l’article 8.2) b) se produisent à une date postérieure à l’expiration d’un délai de trois mois à compter de la date de la communication, indique cette date postérieure.
+- iii) lorsque l’État contractant ou l’organisation intergouvernementale de propriété industrielle qui fait la communication souhaite que les effets prévus à l’article 8.2) b) se produisent à une date postérieure à l’expiration d’un délai de trois mois à compter de la date de la communication, indique cette date postérieure.
 
 c) En cas d’application de l’alinéa b) iii), les effets prévus à l’article 8.2) b) se produisent à la date indiquée en vertu de cet alinéa dans la communication; en cas contraire, ils se produisent à l’expiration d’un délai de trois mois à compter de la date de la communication.
 
-d) Le Directeur général notifie à bref délai à tous les Etats contractants et à toutes les organisations intergouvernementales de propriété industrielle toute communication reçue en vertu de l’article 8.2) ainsi que sa date effective en vertu de l’alinéa c). Un avis correspondant est publié à bref délai par le Bureau international.
+d) Le Directeur général notifie à bref délai à tous les États contractants et à toutes les organisations intergouvernementales de propriété industrielle toute communication reçue en vertu de l’article 8.2) ainsi que sa date effective en vertu de l’alinéa c). Un avis correspondant est publié à bref délai par le Bureau international.
 
 ## 4.3 Conséquences pour les dépôts
 
@@ -117,14 +117,14 @@ En cas de cessation ou de limitation du statut d’autorité de dépôt internat
 
 ## 5.1 Arrêt de l’exercice des fonctions à l’égard de micro‑organismes déposés
 
-a) Si une autorité de dépôt internationale cesse, temporairement ou définitivement, d’accomplir les tâches qui lui incombent en vertu du Traité et du présent Règlement d’exécution à l’égard de micro‑organismes déposés auprès d’elle, l’Etat contractant ou l’organisation intergouvernementale de propriété industrielle qui, à l’égard de cette autorité, a fourni les assurances en vertu de l’article 6.1)
+a) Si une autorité de dépôt internationale cesse, temporairement ou définitivement, d’accomplir les tâches qui lui incombent en vertu du Traité et du présent Règlement d’exécution à l’égard de micro‑organismes déposés auprès d’elle, l’État contractant ou l’organisation intergouvernementale de propriété industrielle qui, à l’égard de cette autorité, a fourni les assurances en vertu de l’article 6.1)
 
 - i) assure, dans toute la mesure du possible, le transfert à bref délai et sans détérioration ni contamination, de ladite autorité («l’autorité défaillante») à une autre autorité de dépôt internationale («l’autorité de remplacement»), d’échantillons de tous ces micro‑organismes;
 - ii) assure, dans toute la mesure du possible, la transmission à l’autorité de remplacement, à bref délai, de tout le courrier ou de toute autre communication adressés à l’autorité défaillante, ainsi que de tous les dossiers et de toutes les autres informations pertinentes que possède cette autorité, à l’égard desdits micro‑organismes;
 - iii) assure, dans toute la mesure du possible, la notification à bref délai, par l’autorité défaillante, de l’arrêt de l’exercice des fonctions et des transferts effectués à tous les déposants concernés;
-- iv) notifie à bref délai au Directeur général l’arrêt de l’exercice des fonctions et son étendue ainsi que les mesures prises par ledit Etat contractant ou ladite organisation intergouvernementale de propriété industrielle en vertu des points i) à iii).
+- iv) notifie à bref délai au Directeur général l’arrêt de l’exercice des fonctions et son étendue ainsi que les mesures prises par ledit État contractant ou ladite organisation intergouvernementale de propriété industrielle en vertu des points i) à iii).
 
-b) Le Directeur général notifie à bref délai aux Etats contractants et aux organisations intergouvernementales de propriété industrielle ainsi qu’aux offices de propriété industrielle la notification reçue en vertu de l’alinéa a) iv); la notification faite par le Directeur général et la notification qu’il a reçue sont publiées à bref délai par le Bureau international.
+b) Le Directeur général notifie à bref délai aux États contractants et aux organisations intergouvernementales de propriété industrielle ainsi qu’aux offices de propriété industrielle la notification reçue en vertu de l’alinéa a) iv); la notification faite par le Directeur général et la notification qu’il a reçue sont publiées à bref délai par le Bureau international.
 
 c) En vertu de la procédure en matière de brevets qui est applicable, il peut être exigé que le déposant, lorsqu’il reçoit le récépissé visé à la règle 7.5, notifie à bref délai à tout office de propriété industrielle auprès duquel une demande de brevet a été présentée et faisait état du dépôt initial le nouveau numéro d’ordre attribué au dépôt par l’autorité de remplacement.
 
@@ -136,9 +136,9 @@ f) Sur requête de tout déposant concerné, l’autorité défaillante garde,
 
 ## 5.2 Refus d’accepter certains types de micro‑organismes
 
-a) Si une autorité de dépôt internationale refuse d’accepter en dépôt l’un quelconque des types de micro‑organismes qu’elle devrait accepter en vertu des assurances fournies, l’Etat contractant ou l’organisation intergouvernementale de propriété industrielle qui a fait à l’égard de cette autorité la déclaration visée à l’article 7.1) a) notifie à bref délai au Directeur général les faits en question et les mesures qui ont été prises.
+a) Si une autorité de dépôt internationale refuse d’accepter en dépôt l’un quelconque des types de micro‑organismes qu’elle devrait accepter en vertu des assurances fournies, l’État contractant ou l’organisation intergouvernementale de propriété industrielle qui a fait à l’égard de cette autorité la déclaration visée à l’article 7.1) a) notifie à bref délai au Directeur général les faits en question et les mesures qui ont été prises.
 
-b) Le Directeur général notifie à bref délai aux autres Etats contractants et organisations intergouvernementales de propriété industrielle la notification reçue en vertu de l’alinéa a) ; la notification faite par le Directeur général et la notification qu’il a reçue sont publiées à bref délai par le Bureau international.
+b) Le Directeur général notifie à bref délai aux autres États contractants et organisations intergouvernementales de propriété industrielle la notification reçue en vertu de l’alinéa a); la notification faite par le Directeur général et la notification qu’il a reçue sont publiées à bref délai par le Bureau international.
 
 ###### Règle 6 Modalités du dépôt initial ou du nouveau dépôt
 
@@ -159,7 +159,7 @@ b) Il est vivement recommandé que la déclaration écrite visée à l’alin�
 a) Sous réserve de l’alinéa b), en cas de nouveau dépôt effectué en vertu de l’article 4, le micro‑organisme transmis par le déposant à l’autorité de dépôt internationale est accompagné d’une copie du récépissé relatif au dépôt antérieur, d’une copie de la plus récente déclaration concernant la viabilité du micro‑organisme qui faisait l’objet du dépôt antérieur et indiquant que le micro‑organisme est viable, et d’une déclaration écrite portant la signature du déposant et contenant
 
 - i) les indications visées à la règle 6.1.a)i) à v);
-- ii) une déclaration mentionnant la raison applicable en vertu de l’article 4.1)a) pour laquelle le nouveau dépôt est effectué, une déclaration affirmant que le micro‑organisme qui fait l’objet du nouveau dépôt est le même que celui qui faisait l’objet du dépôt antérieur, et l’indication de la date à laquelle le déposant a reçu la notification visée à l’article 4.1)a) ou, selon le cas, de la date de la publication visée à l’article 4.1)e) ;
+- ii) une déclaration mentionnant la raison applicable en vertu de l’article 4.1)a) pour laquelle le nouveau dépôt est effectué, une déclaration affirmant que le micro‑organisme qui fait l’objet du nouveau dépôt est le même que celui qui faisait l’objet du dépôt antérieur, et l’indication de la date à laquelle le déposant a reçu la notification visée à l’article 4.1)a) ou, selon le cas, de la date de la publication visée à l’article 4.1)e);
 - iii) lorsqu’une description scientifique et/ou une désignation taxonomique proposée ont été indiquées en rapport avec le dépôt antérieur, la plus récente description scientifique et/ou désignation taxonomique proposée telles que communiquées à l’autorité de dépôt internationale auprès de laquelle le dépôt antérieur a été effectué.
 
 b) Lorsque le nouveau dépôt est effectué auprès de l’autorité Cie dépôt internationale auprès de laquelle le dépôt antérieur a été effectué, l’alinéa a)i) ne s’applique pas.
@@ -176,7 +176,7 @@ a) Toute autorité de dépôt internationale peut exiger
 - i) que le micro‑organisme soit déposé sous la forme et dans la quantité qui sont nécessaires aux fins du Traité et du présent Règlement d’exécution;
 - ii) qu’une formule établie par cette autorité, et dûment remplie par le déposant, aux fins des procédures administratives de cette autorité soit fournie;
 - iii) que la déclaration écrite visée à la règle 6.1.a) ou 6.2.a) soit rédigée dans la langue ou dans l’une des langues désignées par cette autorité, étant entendu que cette désignation doit en tout cas inclure la ou les langues officielles indiquées en vertu de la règle 3.1.b)v);
-- iv) que la taxe de conservation visée à la règle 12.1.a)i) soit payée; et
+- iv) que la taxe de conservation visée à la règle 12.1.a)i) soit payée, et
 - v) que, dans la mesure où le droit applicable le permet, le déposant conclue avec cette autorité un contrat définissant les responsabilités du déposant et de ladite autorité.
 
 b) Toute autorité de dépôt internationale communique, le cas échéant, ces exigences et toutes modifications de celles‑ci au Bureau international.
@@ -186,7 +186,7 @@ b) Toute autorité de dépôt internationale communique, le cas échéant, ces
 a) L’autorité de dépôt internationale refuse d’accepter le micro‑organisme et notifie immédiatement par écrit le refus au déposant, en indiquant les motifs du refus,
 
 - i) si le micro‑organisme n’appartient pas à un type de micro‑organisme auquel s’étendent les assurances fournies en vertu de la règle 3.1.b)iii) ou 3.3;
-- ii) si le micro‑organisme a des propriétés si exceptionnelles que l’autorité de dépôt internationale n’est techniquement pas en mesure d’accomplir à son égard les tâches qui lui incombent en vertu du Traité et du présent Règlement d’exécution; ou
+- ii) si le micro‑organisme a des propriétés si exceptionnelles que l’autorité de dépôt internationale n’est techniquement pas en mesure d’accomplir à son égard les tâches qui lui incombent en vertu du Traité et du présent Règlement d’exécution, ou
 - iii) si le dépôt est reçu dans un état qui indique clairement que le micro‑organisme manque ou qui exclut pour des raisons scientifiques que le microorganisme soit accepté.
 
 b) Sous réserve de l’alinéa a), l’autorité de dépôt internationale accepte le micro‑organisme lorsqu’il est satisfait à toutes les exigences de la règle 6.1.a) ou 6.2.a) et de la règle 6.3.a). S’il n’est pas satisfait à ces exigences, l’autorité de dépôt internationale notifie immédiatement par écrit ce fait au déposant, en l’invitant à satisfaire à ces exigences.
@@ -199,7 +199,7 @@ d) L’autorité de dépôt internationale, sur requête du déposant et pour 
 
 ## 7.1 Délivrance du récépissé
 
-A l’égard de chaque dépôt de micro‑organisme qui est effectué auprès d’elle ou qui lui est transféré, l’autorité de dépôt internationale délivre au déposant un récépissé attestant la réception et l’acceptation du micro‑organisme.
+À l’égard de chaque dépôt de micro‑organisme qui est effectué auprès d’elle ou qui lui est transféré, l’autorité de dépôt internationale délivre au déposant un récépissé attestant la réception et l’acceptation du micro‑organisme.
 
 ## 7.2 Forme; langues; signature
 
@@ -246,10 +246,9 @@ L’autorité de dépôt internationale à laquelle des échantillons de micro�
 - vii) le numéro d’ordre attribué par l’autorité de dépôt internationale à partir de laquelle le transfert a été effectué;
 - viii) lorsque la déclaration écrite visée à la règle 6.1.a) ou 6.2.a) comportait la description scientifique et/ou la désignation taxonomique proposée du micro‑organisme, ou lorsque cette description scientifique et/ou cette désignation taxonomique proposée ont été indiquées ou modifiées ultérieurement en vertu de la règle 8.1, une mention de ce fait.
 
-| 7.6 | Communication de la description scientifique et/ou de la désignation<br> taxonomique proposée |
-|---|---|
+## 7.6 Communication de la description scientifique et/ou de la désignation<br> taxonomique proposée
 
-A la demande de toute partie qui a droit à la remise d’un échantillon du micro
+À la demande de toute partie qui a droit à la remise d’un échantillon du micro
 
 organisme en vertu des règles 11.1, 11.2 ou 11.3, l’autorité de dépôt internationale communique à cette partie la plus récente description scientifique et/ou la plus récente désignation taxonomique proposée, visées aux règles 6.1.b), 6.2.a)iii) ou 8.1.b)iii).
 
@@ -317,11 +316,11 @@ e) La déclaration sur la viabilité est délivrée gratuitement dans le cas v
 
 ## 11.1 Remise d’échantillons aux offices de la propriété industrielle intéressés
 
-L’autorité de dépôt internationale remet un échantillon de tout micro‑organisme déposé à l’office de la propriété industrielle de tout Etat contractant ou de toute organisation intergouvernementale de propriété industrielle, sur requête de cet office, pour autant que la requête soit accompagnée d’une déclaration aux termes de laquelle
+L’autorité de dépôt internationale remet un échantillon de tout micro‑organisme déposé à l’office de la propriété industrielle de tout État contractant ou de toute organisation intergouvernementale de propriété industrielle, sur requête de cet office, pour autant que la requête soit accompagnée d’une déclaration aux termes de laquelle
 
 - i) une demande faisant état du dépôt du micro‑organisme a été présentée auprès de cet office en vue de la délivrance d’un brevet et son objet se rapporte au micro‑organisme ou à son utilisation;
 - ii) cette demande est pendante devant cet office ou a abouti à la délivrance d’un brevet;
-- iii) l’échantillon est nécessaire aux fins d’une procédure en matière de brevets ayant effet dans cet Etat contractant ou dans cette organisation ou ses Etats membres;
+- iii) l’échantillon est nécessaire aux fins d’une procédure en matière de brevets ayant effet dans cet État contractant ou dans cette organisation ou ses États membres;
 - iv) l’échantillon et toute information l’accompagnant ou en découlant seront utilisés aux seules fins de ladite procédure en matière de brevets.
 
 ## 11.2 Remise d’échantillons au déposant ou avec son autorisation
@@ -339,16 +338,16 @@ a) L’autorité de dépôt internationale remet un échantillon de tout micro
 - ii) que, sauf en cas d’application de la deuxième phrase du point iii), une publication aux fins de la procédure en matière de brevets a été faite par cet office;
 - iii) soit que la partie certifiée a droit à un échantillon du micro‑organisme en vertu du droit régissant la procédure en matière de brevets devant cet office et que, si ce droit fait dépendre le droit à l’échantillon de certaines conditions, cet office s’est assuré que ces conditions ont été effectivement remplies, soit que la partie certifiée a apposé sa signature sur une formule devant cet office et que, de par la signature de cette formule, les conditions de remise d’un échantillon à la partie certifiée sont réputées remplies conformément au droit qui régit la procédure en matière de brevets devant cet office; si la partie certifiée a droit à l’échantillon en vertu dudit droit avant une publication aux fins de la procédure en matière de brevets par ledit office et si une telle publication n’a pas encore été effectuée, la certification l’indique expressément et mentionne, en la citant de la manière usuelle, la disposition applicable dudit droit, y compris toute décision judiciaire.
 
-b) En ce qui concerne les brevets délivrés et publiés par tout office de propriété industrielle, cet office peut communiquer périodiquement à toute autorité de dépôt internationale des listes des numéros d’ordre attribués par cette autorité aux dépôts des micro‑organismes dont il est fait état dans lesdits brevets. A la requête de toute autorité ou de toute personne physique ou morale (ci‑après «la partie requérante»), l’autorité de dépôt internationale remet à celle‑ci un échantillon de tout micro‑organisme dont le numéro d’ordre a été ainsi communiqué. A l’égard des micro‑organismes déposés dont les numéros d’ordre ont été ainsi communiqués, cet office n’est pas tenu de fournir la certification visée à la règle 11.3 a).
+b) En ce qui concerne les brevets délivrés et publiés par tout office de propriété industrielle, cet office peut communiquer périodiquement à toute autorité de dépôt internationale des listes des numéros d’ordre attribués par cette autorité aux dépôts des micro‑organismes dont il est fait état dans lesdits brevets. À la requête de toute autorité ou de toute personne physique ou morale (ci‑après «la partie requérante»), l’autorité de dépôt internationale remet à celle‑ci un échantillon de tout micro‑organisme dont le numéro d’ordre a été ainsi communiqué. À l’égard des micro‑organismes déposés dont les numéros d’ordre ont été ainsi communiqués, cet office n’est pas tenu de fournir la certification visée à la règle 11.3 a).
 
 ## 11.4 Règles communes
 
-a) Toute requête, déclaration, certification ou communication visée aux règles 11.1, 11.2 et 11.3
+a)[^3] Toute requête, déclaration, certification ou communication visée aux règles 11.1, 11.2 et 11.3
 
-- i) est rédigée en français, en anglais, en espagnol ou en russe si elle est adressée à une autorité de dépôt internationale dont la langue officielle est ou dont les langues officielles comprennent le français, l’anglais, l’espagnol ou le russe, respectivement; toutefois, lorsqu’elle doit être rédigée en espagnol ou en russe, elle peut être présentée en français ou en anglais au lieu de l’être en espagnol ou en russe et, si elle est ainsi présentée, le Bureau international établit à bref délai et gratuitement, à la demande de la partie intéressée visée dans lesdites règles ou de l’autorité de dépôt internationale, une traduction en espagnol ou en russe certifiée conforme;
+- i) est rédigée en français, en anglais, en arabe, en chinois, en espagnol ou en russe si elle est adressée à une autorité de dépôt internationale dont la langue officielle est ou dont les langues officielles comprennent le français, l’anglais, l’arabe, le chinois, l’espagnol ou le russe, respectivement; toutefois, lorsqu’elle doit être rédigée en arabe, en chinois, en espagnol ou en russe, elle peut être présentée en français ou en anglais au lieu de l’être en arabe, en chinois, en espagnol ou en russe et, si elle est ainsi présentée, le Bureau international établit à bref délai et gratuitement, à la demande de la partie intéressée visée dans lesdites règles ou de l’autorité de dépôt internationale, une traduction en arabe, en chinois, en espagnol ou en russe certifiée conforme;
 - ii) est rédigée, dans tous les autres cas, en français ou en anglais; toutefois, elle peut être rédigée dans la langue officielle ou dans l’une des langues officielles de l’autorité de dépôt internationale au lieu de l’être en français ou en anglais.
 
-b) Nonobstant l’alinéa a), lorsque la requête visée à la règle 11. 1 est faite par un office de propriété industrielle dont la langue officielle est l’espagnol ou le russe, cette requête peut être rédigée en espagnol ou en russe, respectivement, et le Bureau international établit à bref délai et gratuitement, à la demande de cet office ou de l’autorité de dépôt internationale qui a reçu ladite requête, une traduction en français ou en anglais certifiée conforme.
+b) Nonobstant l’alinéa a), lorsque la requête visée à la règle 11.1 est faite par un office de propriété industrielle dont la langue officielle est l’arabe, le chinois, l’espagnol ou le russe, cette requête peut être rédigée en arabe, en chinois, en espagnol ou en russe, respectivement, et le Bureau international établit à bref délai et gratuitement, à la demande de cet office ou de l’autorité de dépôt internationale qui a reçu ladite requête, une traduction en français ou en anglais certifiée conforme.[^4]
 
 c) Toute requête, déclaration, certification ou communication visée aux règles 11.1, 11.2 et 11.3 est écrite, porte une signature et est datée.
 
@@ -370,10 +369,9 @@ g) L’autorité de dépôt internationale qui a remis un échantillon à tout
 
 h) La remise d’échantillons visée à la règle 11. 1 est gratuite. En cas de remise d’échantillons en vertu de la règle 11.2 ou 11.3, la taxe due en vertu de la règle 12.1 a) iv) est à la charge du déposant, de la partie autorisée, de la partie certifiée ou de la partie requérante, selon le cas, et doit être payée avant la présentation de la requête ou au moment de cette présentation.
 
-| 11.5 | Modification des règles 11.1 et 11.3 lorsqu’elles s’appliquent<br>à des demandes internationales |
-|---|---|
+## 11.5 Modification des règles 11.1 et 11.3 lorsqu’elles s’appliquent<br>à des demandes internationales
 
-Lorsqu’une demande a été déposée en tant que demande internationale selon le Traité de coopération en matière de brevet, la référence, aux règles 11.1.i) et 11.3.a)i), à la présentation de la demande auprès de l’office de la propriété industrielle est considérée comme une référence à la désignation, dans la demande internationale, de l’Etat contractant pour lequel l’office de la propriété industrielle est l’«office désigné» au sens dudit Traité, et la certification d’une publication qui est requise par la règle 11.3.a)ii) est, au choix de l’office de la propriété industrielle, soit une certification de la publication internationale faite en vertu dudit Traité soit la certification d’une publication faite par l’office de la propriété industrielle.
+Lorsqu’une demande a été déposée en tant que demande internationale selon le Traité de coopération en matière de brevet, la référence, aux règles 11.1.i) et 11.3.a)i), à la présentation de la demande auprès de l’office de la propriété industrielle est considérée comme une référence à la désignation, dans la demande internationale, de l’État contractant pour lequel l’office de la propriété industrielle est l’«office désigné» au sens dudit Traité, et la certification d’une publication qui est requise par la règle 11.3.a)ii) est, au choix de l’office de la propriété industrielle, soit une certification de la publication internationale faite en vertu dudit Traité soit la certification d’une publication faite par l’office de la propriété industrielle.
 
 ###### Règle 12 Taxes
 
@@ -393,9 +391,9 @@ c) Le montant de toute taxe ne doit pas dépendre de la nationalité ou du dom
 
 ## 12.2 Modification des montants
 
-a) Toute modification du montant des taxes perçues par l’autorité de dépôt internationale est notifiée au Directeur général par l’Etat contractant ou l’organisation intergouvernementale de propriété industrielle qui a fait la déclaration visée à l’article 7.1) à l’égard de cette autorité. Sous réserve de l’alinéa c), la notification peut contenir l’indication de la date à partir de laquelle les nouvelles taxes sont applicables.
+a) Toute modification du montant des taxes perçues par l’autorité de dépôt internationale est notifiée au Directeur général par l’État contractant ou l’organisation intergouvernementale de propriété industrielle qui a fait la déclaration visée à l’article 7.1) à l’égard de cette autorité. Sous réserve de l’alinéa c), la notification peut contenir l’indication de la date à partir de laquelle les nouvelles taxes sont applicables.
 
-b) Le Directeur général notifie à bref délai à tous les Etats contractants et à toutes les organisations intergouvernementales de propriété industrielle toute notification reçue en vertu de l’alinéa a) ainsi que sa date effective en vertu de l’alinéa c); la notification faite par le Directeur général et la notification qu’il a reçue sont publiées à bref délai par le Bureau international.
+b) Le Directeur général notifie à bref délai à tous les États contractants et à toutes les organisations intergouvernementales de propriété industrielle toute notification reçue en vertu de l’alinéa a) ainsi que sa date effective en vertu de l’alinéa c); la notification faite par le Directeur général et la notification qu’il a reçue sont publiées à bref délai par le Bureau international.
 
 c) Les nouvelles taxes sont applicables à partir de la date indiquée en vertu de l’alinéa a); toutefois, lorsque la modification consiste en une augmentation des montants des taxes ou lorsque aucune date n’est indiquée, les nouvelles taxes sont applicables dès le trentième jour à compter de la publication de la modification par le Bureau international.
 
@@ -413,7 +411,7 @@ Lorsqu’un délai est exprimé en un ou plusieurs mois, il part du jour suivant
 
 Lorsqu’un délai est exprimé en un certain nombre de jours, il part du jour suivant celui où l’événement considéré a eu lieu et expire le jour où l’on atteint le dernier jour du compte.
 
-###### Règle 13[^4] Publication par le Bureau international
+###### Règle 13[^5] Publication par le Bureau international
 
 ## 13.1 Forme de la publication
 
@@ -435,20 +433,20 @@ b) Des renseignements complets sur chacun des faits suivants sont publiés une
 
 ## 14.1 Couverture des dépenses
 
-Les dépenses de chaque délégation participant à une réunion de l’Assemblée ou à un comité, un groupe de travail ou une autre réunion traitant de questions de la compétence de l’Union sont supportées par l’Etat ou l’organisation qui l’a désignée.
+Les dépenses de chaque délégation participant à une réunion de l’Assemblée ou à un comité, un groupe de travail ou une autre réunion traitant de questions de la compétence de l’Union sont supportées par l’État ou l’organisation qui l’a désignée.
 
 ###### Règle 15 Quorum non atteint au sein de l’Assemblée
 
 ## 15.1 Vote par correspondance
 
-a) Dans le cas prévu à l’article 10.5) b), le Directeur général communique les décisions de l’Assemblée, autres que celles qui concernent la procédure de l’Assemblée, aux Etats contractants qui n’étaient pas représentés lors de l’adoption de la décision, en les invitant à exprimer par écrit, dans un délai de trois mois à compter de la date de ladite communication, leur vote ou leur abstention.
+a) Dans le cas prévu à l’article 10.5) b), le Directeur général communique les décisions de l’Assemblée, autres que celles qui concernent la procédure de l’Assemblée, aux États contractants qui n’étaient pas représentés lors de l’adoption de la décision, en les invitant à exprimer par écrit, dans un délai de trois mois à compter de la date de ladite communication, leur vote ou leur abstention.
 
-b) Si, à l’expiration de ce délai, le nombre des Etats contractants ayant ainsi exprimé leur vote ou leur abstention atteint le nombre d’Etats contractants qui faisait défaut pour que le quorum fût atteint lors de l’adoption de la décision, cette dernière devient exécutoire, pourvu qu’en même temps la majorité nécessaire reste acquise.
+b) Si, à l’expiration de ce délai, le nombre des États contractants ayant ainsi exprimé leur vote ou leur abstention atteint le nombre d’États contractants qui faisait défaut pour que le quorum fût atteint lors de l’adoption de la décision, cette dernière devient exécutoire, pourvu qu’en même temps la majorité nécessaire reste acquise.
 
-# Champ d’application du règlement d’exécution[^5]
+Champ d’application du règlement d’exécution
 
-[^1]: RO 1981 1275; FF 1980 III 317
-[^2]: RO 1981 1261
-[^3]: RS 0.232.145.1
-[^4]: Nouvelle teneur selon la modification du 1er oct. 2002 (RO 2004 1297).
-[^5]: Voir le champ d’application du traité de Budapest (RS 0.232.145.1).
+[^1]: RO 1981 1261
+[^2]: RS 0.232.145.1
+[^3]: Nouvelle teneur selon la D de l’Ass. de l’Union de Budapest du 22 juillet 2022, en vigueur pour la Suisse depuis le 1er jan. 2023 (RO 2023 77).
+[^4]: Nouvelle teneur selon la D de l’Ass. de l’Union de Budapest du 22 juillet 2022, en vigueur pour la Suisse depuis le 1er jan. 2023 (RO 2023 77).
+[^5]: Nouvelle teneur selon la D de l’Ass. de l’Union de Budapest du 1er oct. 2002, en vigueur pour la Suisse depuis le 2 oct. 2010 (RO 2004 1297).
