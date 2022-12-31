@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.22"
 title: "Reglement über die Agglomerationen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.22/versions/7249/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.22/versions/7692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33575"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les agglomérations
 
 (RAgg)
 
-du 17.08.2021 (version entrée en vigueur le 01.02.2022)
+du 17.08.2021 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,21 +33,9 @@ Arrête:
 
 <sup>3</sup> L'article 19 du règlement du 1<sup>er</sup> décembre 2009 d'exécution de la loi sur l'aménagement du territoire et les constructions est applicable par analogie. Les tâches exercées par la Direction sont attribuées à l'organe chargé par les statuts d'élaborer le projet d'agglomération et de mener la procédure de consultation.
 
-###### Art. 2 Soutien de l'Etat – Etudes d'élaboration des projets d'agglomération
+###### Art. 2 …
 
-<sup>1</sup> Lorsque l'Etat accorde un soutien financier pour les études d'élaboration des projets d'agglomération, celui-ci est versé l'année qui suit le dépôt du projet d'agglomération auprès de la Confédération.
-
-<sup>2</sup> Lorsque ce soutien est accordé, l'étude concernée ne peut plus faire l'objet d'un financement au sens de la législation sur l'aménagement du territoire et les constructions.
-
-<sup>3</sup> En dérogation à l'article 24 al. 1 de la loi du 17 novembre 1999 sur les subventions, le Conseil d'Etat peut accorder un soutien financier en application de l'article 4 al. 1 LAgg pour les études d'élaboration des projets d'agglomération déjà en cours mais non encore déposés auprès de la Confédération avant l'entrée en vigueur de cette même loi.
-
-###### Art. 3 Soutien de l'Etat – Mesures d'infrastructures de transports et de requalification des espaces publics
-
-<sup>1</sup> Les mesures d'infrastructures de transports et de requalification des espaces publics, prévues dans les mesures d'un projet d'agglomération, peuvent faire l'objet d'une contribution financière représentant au maximum 50 % du solde des dépenses totales, après déduction des subventions fédérales et, le cas échéant, des subventions cantonales prévues par d'autres lois.
-
-<sup>2</sup> La Direction élabore, à l'intention du Conseil d'Etat, les projets de décrets et de messages relatifs aux crédits cadre, conformément aux législations fédérale et cantonale ainsi qu'aux exigences fixées par le projet d'agglomération.
-
-<sup>3</sup> Les montants considérés ne sont versés que si l'objet est intégré dans un crédit cadre accepté par le Grand Conseil et dans une convention de financement. Ces montants sont inscrits dans les budgets de l'Etat et de l'organisme chargé d'élaborer et de mettre en œuvre le projet d'agglomération.
+###### Art. 3 …
 
 2021_093
 
@@ -57,6 +45,8 @@ Arrête:
 |---|---|---|---|---|
 | 17.08.2021 | Acte | acte de base | 01.09.2021 | 2021_093 |
 | 18.02.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_018 |
+| 20.12.2022 | Art. 2 | abrogé | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 3 | abrogé | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
@@ -64,3 +54,5 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 17.08.2021 | 01.09.2021 | 2021_093 |
 | Art. 1 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 2 | abrogé | 20.12.2022 | 01.01.2023 | 2022_147 |
+| Art. 3 | abrogé | 20.12.2022 | 01.01.2023 | 2022_147 |
