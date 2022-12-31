@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Verordnung vom 21. November 2018 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20220101-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die persönliche Ausrüstung der Armeeangehörigen
 
 (VPAA)
 
-vom 21. November 2018 (Stand am 1. Januar 2022)
+vom 21. November 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -324,7 +324,7 @@ Angehörige der Armee erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn 
 - b. nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum; oder
 - c. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^9] zum Zivildienst zugelassen sind.
 
-<sup>2</sup> Wer nach den Ziffern NM IV (R) oder NM 2460-2550, 2580-2621, 2691, 2700-2733, 2750, 2770, 2800-2902, 2940-2970, 3060-3074, 3910, 3920 und 3930 der *N**o**sologia Militaris* (NM), Dokumentation 59.10, für dienstuntauglich erklärt worden ist, kann nicht Eigentümer oder Eigentümerin einer persönlichen Waffe werden.
+<sup>2</sup> Wer nach den Ziffern NM IV (R) oder NM 2460-2550, 2580-2621, 2691, 2700-2733, 2750, 2770, 2800-2902, 2940-2970, 3060-3074, 3910, 3920 und 3930 der *Nosologia Militaris* (NM), Dokumentation 59.10, für dienstuntauglich erklärt worden ist, kann nicht Eigentümer oder Eigentümerin einer persönlichen Waffe werden.
 
 ###### Art. 29 Überlassung des Sturmgewehrs
 
@@ -333,14 +333,14 @@ Angehörige der Armee erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn 
 Angehörige der Armee erhalten beim Ausscheiden aus der Armee ein Sturmgewehr zu Eigentum, wenn:
 
 - a. sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben (Art. 26 und 28);
-- b. sie in den letzten drei Jahren zweimal das obligatorische Programm 300 m und zweimal das Feldschiessen 300 m absolviert haben und dies im Schiessbüchlein oder im militärischen Leistungsausweis eingetragen ist; und
-- c. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^10] (WG) für das Sturmgewehr vorlegen.
+- b.[^10] sie in den letzten drei Kalenderjahren vier Bundesübungen mit der entsprechenden Waffe absolviert haben und diese im Schiessbüchlein oder im militärischen Leistungsausweis eingetragen sind; und
+- c. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^11] (WG) für das Sturmgewehr vorlegen.
 
 <sup>2</sup> Das Sturmgewehr wird den Angehörigen der Armee gegen eine Entschädigung von 100 Franken zu Eigentum überlassen.
 
 <sup>3</sup> Vor der Überlassung wird das Sturmgewehr durch die LBA zu einer halbautomatischen Feuerwaffe mit Einzelfeuer abgeändert.
 
-<sup>4</sup> Welche Waffentypen zu Eigentum überlassen werden können, richtet sich nach den Waffenbeständen der Armee, der Ausbildung der Angehörigen der Armee sowie den Beständen der verschiedenen Waffentypen.
+<sup>4</sup> Im Grundsatz geht die zugeteilte persönliche Waffe ins Eigentum über. In Ausnahmefällen kann aus Bestandesgründen eine Waffe eines anderen Typs abgegeben werden.[^12]
 
 ###### Art. 30 Überlassung der Pistole
 
@@ -349,11 +349,11 @@ Angehörige der Armee erhalten beim Ausscheiden aus der Armee ein Sturmgewehr zu
 Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole ohne Schiessnachweis zu Eigentum, wenn:
 
 - a. sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben (Art. 26 und 28); und
-- b. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 WG[^11] für die Pistole vorlegen.
+- b. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 WG[^13] für die Pistole vorlegen.
 
 <sup>2</sup> Die Pistole wird den Angehörigen der Armee gegen eine Entschädigung von 30 Franken zu Eigentum überlassen.
 
-<sup>3</sup> Welche Waffentypen zu Eigentum überlassen werden können, richtet sich nach den Waffenbeständen der Armee, der Ausbildung der Angehörigen der Armee sowie den Beständen der verschiedenen Waffentypen.
+<sup>3</sup> Im Grundsatz geht die zugeteilte persönliche Waffe ins Eigentum über. In Ausnahmefällen kann aus Bestandesgründen eine Waffe eines anderen Typs abgegeben werden.[^14]
 
 ###### Art. 31 Registrierung
 
@@ -362,7 +362,7 @@ Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole ohne 
 Die LBA erfasst bei der Überlassung des Sturmgewehres oder der Pistole zu Eigentum:
 
 - a. den Namen und den Vornamen des oder der Berechtigten;
-- b. die AHV-Nummer[^12];
+- b. die AHV-Nummer[^15];
 - c. die Adresse;
 - d. die Waffennummer; und
 - e. das Überlassungsjahr.
@@ -406,8 +406,8 @@ Schutzdienstpflichtige Personen können das durch die LBA definierte Ordonnanzsc
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Die Verordnung vom 5. Dezember 2003[^13] über die persönliche Ausrüstung der Armeeangehörigen;
-- 2. Die Verordnung des VBS vom 9. Dezember 2003[^14] über die persönliche Ausrüstung der Armeeangehörigen.
+- 1. Die Verordnung vom 5. Dezember 2003[^16] über die persönliche Ausrüstung der Armeeangehörigen;
+- 2. Die Verordnung des VBS vom 9. Dezember 2003[^17] über die persönliche Ausrüstung der Armeeangehörigen.
 
 ###### Art. 38 Übergangsbestimmung
 
@@ -426,8 +426,11 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^7]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6075).
 [^8]: SR 321.0
 [^9]: SR 824.0
-[^10]: SR 514.54
+[^10]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
 [^11]: SR 514.54
-[^12]: Ausdruck gemäss Anhang Ziff. II 20 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^13]: [AS 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 Ziff. I 12; 2014 4493; 2017 7405 Anhang 7 Ziff. II 5]
-[^14]: [AS 2004 69; 2005 1479; 2006 4795; 2007 6801 Art. 36; 2008 69; 2009 6735; 2014 4495]
+[^12]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
+[^13]: SR 514.54
+[^14]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
+[^15]: Ausdruck gemäss Anhang Ziff. II 20 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^16]: [AS 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 Ziff. I 12; 2014 4493; 2017 7405 Anhang 7 Ziff. II 5]
+[^17]: [AS 2004 69; 2005 1479; 2006 4795; 2007 6801 Art. 36; 2008 69; 2009 6735; 2014 4495]

@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordinanza del 21 novembre 2018 sull'equipaggiamento personale dei militari (OEPM)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20220101-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’equipaggiamento personale dei militari
 
 (OEPM)
 
-del 21 novembre 2018 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 21 novembre 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -333,14 +333,14 @@ I militari non ricevono in proprietà alcun oggetto d’equipaggiamento se:
 Quando lasciano l’esercito, i militari ricevono in proprietà il fucile d’assalto se:
 
 - a. hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28);
-- b. negli ultimi tre anni hanno effettuato due volte il programma obbligatorio a 300 m e due volte il tiro in campagna a 300 m e li hanno fatti iscrivere nel libretto di tiro o nel libretto delle prestazioni militari; e
-- c. presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^10] sulle armi (LArm).
+- b.[^10] negli ultimi tre anni civili hanno effettuato quattro esercizi federali con la relativa arma e li hanno fatti iscrivere nel libretto di tiro o nel libretto delle prestazioni militari; e
+- c. presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^11] sulle armi (LArm).
 
 <sup>2</sup> Il fucile d’assalto è ceduto in proprietà ai militari contro pagamento di un contributo di 100 franchi.
 
 <sup>3</sup> Prima della cessione, il fucile d’assalto è trasformato dalla BLEs in un’arma da fuoco semiautomatica per il tiro colpo per colpo.
 
-<sup>4</sup> Quali tipi di arma possano essere ceduti in proprietà dipende dalle scorte di armi dell’esercito, dall’istruzione del militare nonché dalle scorte dei diversi tipi di arma.
+<sup>4</sup> In linea di principio l’arma personale ceduta in proprietà è quella che era stata assegnata. In funzione delle scorte di armi e in via eccezionale può essere ceduta in proprietà un’arma di un altro tipo.[^12]
 
 ###### Art. 30 Cessione della pistola
 
@@ -349,11 +349,11 @@ Quando lasciano l’esercito, i militari ricevono in proprietà il fucile d’as
 Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, senza attestato di tiro, se:
 
 - a. hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28); e
-- b. presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 LArm[^11].
+- b. presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 LArm[^13].
 
 <sup>2</sup> La pistola è ceduta in proprietà ai militari contro pagamento di un contributo di 30 franchi.
 
-<sup>3</sup> Quali tipi di arma possano essere ceduti in proprietà dipende dalle scorte di armi dell’esercito, dall’istruzione del militare nonché dalle scorte dei diversi tipi di arma.
+<sup>3</sup> In linea di principio l’arma personale ceduta in proprietà è quella che era stata assegnata. In funzione delle scorte di armi e in via eccezionale può essere ceduta in proprietà un’arma di un altro tipo.[^14]
 
 ###### Art. 31 Registrazione
 
@@ -362,7 +362,7 @@ Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, sen
 In caso di cessione in proprietà del fucile d’assalto o della pistola, la BLEs rileva i seguenti dati:
 
 - a. cognome e nome dell’avente diritto;
-- b. numero AVS[^12];
+- b. numero AVS[^15];
 - c. indirizzo;
 - d. numero dell’arma; e
 - e. anno della cessione.
@@ -406,8 +406,8 @@ Le persone tenute a prestare servizio di protezione civile possono ottenere, nel
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^13] sull’equipaggiamento personale dei militari,
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^14] sull’equipaggiamento personale dei militari.
+- 1. l’ordinanza del 5 dicembre 2003[^16] sull’equipaggiamento personale dei militari,
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^17] sull’equipaggiamento personale dei militari.
 
 ###### Art. 38 Disposizione transitoria
 
@@ -426,8 +426,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^7]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6075).
 [^8]: RS 321.0
 [^9]: RS 824.0
-[^10]: RS 514.54
+[^10]: Nuovo testo giusta il n. II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
 [^11]: RS 514.54
-[^12]: Nuova espr. giusta l’all. n. II 20 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^13]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493, 2017 7405 all. 7 n. II 5]
-[^14]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
+[^12]: Nuovo testo giusta il n. II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
+[^13]: RS 514.54
+[^14]: Nuovo testo giusta il n. II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
+[^15]: Nuova espr. giusta l’all. n. II 20 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^16]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493, 2017 7405 all. 7 n. II 5]
+[^17]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
