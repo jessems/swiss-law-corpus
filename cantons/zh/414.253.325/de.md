@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.325"
 title: "Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210033/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23821"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ rechnet.
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 § 6. Die Module werden in deutscher oder englischer Sprache Unterrichtssprache
 durchgeführt.
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 1
 
@@ -129,11 +129,11 @@ Bestehensvoraussetzungen
 Modulnoten aller besuchten oder angerechneten Pflicht- und Wahlpflichtmodule gemäss Anhang.
 2 Die Modulnoten werden nach der Anzahl der ECTS-Credits eines
 Moduls gewichtet.
-§ 17. Der Masterstudiengang wird mit dem Titel «Master of Sci- Titel
-ence ZFH in Real Estate & Facility Management mit Vertiefung in
+§ 17.4 Der Masterstudiengang wird mit dem Titel «Master of Sci- Titel
+ence ZHAW in Real Estate & Facility Management mit Vertiefung in
 [gewählten Vertiefungsrichtung]» abgeschlossen.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 3
 
@@ -160,6 +160,8 @@ für Angewandte Wissenschaften vom 24. März 2011.
 OS 76, 379; Begründung siehe ABl 2021-07-23.
 Inkrafttreten: 1. November 2021.
 3 LS 414.252.3.
+4 Fassung gemäss B vom 2. Juni 2022 (OS 77, 500; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 2
 
 4
@@ -177,12 +179,12 @@ Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS)
 noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann
 bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 22 - 115
+1. 1. 23 - 119
 
 5
