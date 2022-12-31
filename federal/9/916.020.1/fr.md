@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Ordonnance du DEFR du 23 novembre 2005 concernant l'hygiène dans la production primaire (OHyPPr)"
 short: "OHyPPr"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20150701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-821-20150701-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-821-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance du DEFR<br>concernant l’hygiène dans la production primaire
 
 (OHyPPr)
 
-du 23 novembre 2005 (Etat le 1<sup>er</sup> juillet 2015)
+du 23 novembre 2005 (État le 1<sup>er</sup> janvier 2023)
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)*[^1]*,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
 vu les art. 4, al. 4, et 5, al. 1, de l’ordonnance du 23 novembre 2005 <br>sur la production primaire[^2],<br>vu l’art. 42, al. 6, de l’ordonnance du 26 octobre 2011 sur les aliments <br>pour animaux[^3],[^4]
 
@@ -27,6 +27,8 @@ arrête:
 ###### Art. 1 Exigences en matière de production végétale
 
 <sup>1</sup> Les installations, les équipements, les conteneurs, les caisses et les moyens de transport utilisés dans le cadre de la production végétale doivent être nettoyés régulièrement.
+
+<sup>1bis</sup> Les équipements, les conteneurs, les caisses et les moyens de transport utilisés pour la récolte, le transport ou l’entreposage de l’un des produits pouvant provoquer des allergies ou d’autres réactions indésirables visés à l’annexe 6 de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^5] ne peuvent pas être utilisés pour la récolte, le transport ou l’entreposage de denrées alimentaires ne contenant pas le produit en question, à moins qu’ils n’aient été nettoyés et contrôlés au moins pour vérifier l’absence de débris visibles de ce produit.[^6]
 
 <sup>2</sup> Les légumes et les fruits frais ne peuvent être lavés qu’à l’eau potable.
 
@@ -39,6 +41,8 @@ arrête:
 ###### Art. 2 Exigences en matière de production animale
 
 <sup>1</sup> Les installations, y compris les installations servant à entreposer et manipuler les aliments pour animaux, les locaux servant à l’élevage, les équipements, notamment ceux servant à l’alimentation des animaux, les conteneurs, les caisses et les moyens de transport doivent être nettoyés régulièrement et, au besoin, désinfectés de manière appropriée après le nettoyage.
+
+<sup>1bis</sup> Les équipements, les conteneurs, les caisses et les moyens de transport utilisés pour la récolte, le transport ou l’entreposage de l’un des produits pouvant provoquer des allergies ou d’autres réactions indésirables visés à l’annexe 6 OIDAl[^7] ne peuvent pas être utilisés pour le transport ou l’entreposage de denrées alimentaires ne contenant pas le produit en question, à moins qu’ils n’aient été nettoyés et contrôlés au moins pour vérifier l’absence de débris visibles de ce produit.[^8]
 
 <sup>2</sup> Les animaux de rente doivent être propres.
 
@@ -56,17 +60,17 @@ arrête:
 
 ###### Art. 3 Production laitière
 
-La production laitière est régie par les dispositions de l’ordonnance du DFI*[^5]* du 23 novembre 2005 sur l’hygiène dans la production laitière[^6].
+La production laitière est régie par les dispositions de l’ordonnance du DFI*[^9]* du 23 novembre 2005 sur l’hygiène dans la production laitière[^10].
 
 ###### Art. 4 Production d’œufs
 
 Les œufs doivent être conservés dans l’exploitation, au propre, au sec et à l’abri de toutes odeurs étrangères; ils doivent être protégés efficacement des chocs et du rayonnement solaire.
 
-###### Art. 5 Registre
+###### Art. 5 Traçabilité et registre dans la production végétale[^11]
 
 <sup>1</sup>
 
-Les exploitations actives dans la production primaire tiennent à la disposition de l’autorité compétente un registre concernant:
+Les exploitations actives dans la production végétale tiennent à la disposition de l’autorité compétente un registre concernant:[^12]
 
 - a. l’utilisation des produits phytosanitaires et des biocides;
 - b. l’utilisation de semences génétiquement modifiées.
@@ -75,11 +79,11 @@ Les exploitations actives dans la production primaire tiennent à la disposition
 
 <sup>3</sup> Elles conservent les résultats des analyses d’échantillons sur des végétaux qui revêtent une importance pour la santé humaine et que les exploitations reçoivent dans le cadre d’autres dispositions.
 
-###### Art. 6 Traçabilité et registre
+###### Art. 6 Traçabilité et registre dans la production animale[^13]
 
 <sup>1</sup> Les exploitations actives dans la production animale doivent à tout moment être en mesure de renseigner, par des documents écrits, sur le type et la provenance des aliments pour animaux utilisés.
 
-<sup>2</sup> Lors de l’utilisation de médicaments vétérinaires, les dispositions de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^7] sont applicables.
+<sup>2</sup> Lors de l’utilisation de médicaments vétérinaires, les dispositions de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^14] sont applicables.
 
 <sup>3</sup> Les exploitations tiennent à la disposition de l’autorité compétente les résultats des analyses d’échantillons et les rapports d’examen sur des animaux ou des produits d’origine animale qui revêtent une importance pour la santé humaine et que les exploitations reçoivent dans le cadre d’autres dispositions.
 
@@ -91,6 +95,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2006.
 [^2]: RS 916.020
 [^3]: RS 916.307
 [^4]: Nouvelle teneur selon le ch. III de l’O du DEFR du 20 mai 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1793).
-[^5]: La dénomination de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^6]: RS 916.351.021.1
-[^7]: RS 812.212.27
+[^5]: RS 817.022.16
+[^6]: Introduit par le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^7]: RS 817.022.16
+[^8]: Introduit par le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^9]: La dénomination de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^10]: RS 916.351.021.1
+[^11]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^14]: RS 812.212.27

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Ordinanza del DEFR del 23 novembre 2005 concernente l'igiene nella produzione primaria (OIPPrim)"
 short: "OIPPrim"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20150701/it/xml/fedlex-data-admin-ch-eli-cc-2005-821-20150701-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-821-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordinanza del DEFR<br>concernente l’igiene nella produzione primaria
 
 (OIPPrim)
 
-del 23 novembre 2005 (Stato 1° luglio 2015)
+del 23 novembre 2005 (Stato 1° gennaio 2023)
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)*[^1]*,
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
 
 visti gli articoli 4 capoverso 4 e 5 capoverso 1 dell’ordinanza del 23 novembre 2005[^2] concernente la produzione primaria; <br>visto l’articolo 42 capoverso 6 dell’ordinanza del 26 ottobre 2011[^3] sugli alimenti per animali,[^4]
 
@@ -27,6 +27,8 @@ ordina:
 ###### Art. 1 Esigenze relative alla produzione vegetale
 
 <sup>1</sup> Gli impianti, le attrezzature, i contenitori, le casse e i mezzi di trasporto, utilizzati per la produzione vegetale, devono essere regolarmente puliti.
+
+<sup>1bis</sup> Le attrezzature, i contenitori, le casse e i mezzi di trasporto utilizzati per la raccolta, il trasporto o l’immagazzinamento di uno dei prodotti che possono provocare allergie o altre reazioni indesiderabili riportati nell’allegato 6 dell’ordinanza del DFI del 16 dicembre 2016[^5] concernente le informazioni sulle derrate alimentari (OID) non possono essere utilizzati per la raccolta, il trasporto o l’immagazzinamento di derrate alimentari che non contengono il prodotto in questione, sempre che non siano stati puliti e controllati almeno per verificare l’assenza di scarti visibili di tale prodotto.[^6]
 
 <sup>2</sup> La verdura fresca e la frutta fresca devono essere lavate soltanto con acqua potabile.
 
@@ -39,6 +41,8 @@ ordina:
 ###### Art. 2 Esigenze relative alla produzione animale
 
 <sup>1</sup> Gli impianti, compresi quelli utilizzati per immagazzinare e manipolare gli alimenti per animali, le stalle, le attrezzature, in particolare quelle utilizzate per il foraggiamento degli animali, i contenitori, le casse e i mezzi di trasporto devono essere regolarmente puliti e, ove necessario dopo la pulizia, disinfettati in modo adeguato.
+
+<sup>1bis</sup> Le attrezzature, i contenitori, le casse e i mezzi di trasporto utilizzati per la raccolta, il trasporto o l’immagazzinamento di uno dei prodotti che possono provocare allergie o altre reazioni indesiderabili riportati nell’allegato 6 OID[^7] non possono essere utilizzati per il trasporto o l’immagazzinamento di derrate alimentari che non contengono il prodotto in questione, sempre che non siano stati puliti e controllati almeno per verificare l’assenza di scarti visibili di tale prodotto.[^8]
 
 <sup>2</sup> Gli animali da reddito devono essere puliti.
 
@@ -56,17 +60,17 @@ ordina:
 
 ###### Art. 3 Produzione lattiera
 
-Per la produzione lattiera si applicano le prescrizioni dell’ordinanza del DFI*[^5]* del 23 novembre 2005[^6] concernente l’igiene nella produzione lattiera.
+Per la produzione lattiera si applicano le prescrizioni dell’ordinanza del DFI*[^9]* del 23 novembre 2005[^10] concernente l’igiene nella produzione lattiera.
 
 ###### Art. 4 Produzione di uova
 
 Le uova devono essere conservate nell’azienda di produzione, in un luogo pulito, asciutto e in assenza di odori estranei; devono essere protette efficacemente contro gli urti e l’irraggiamento solare.
 
-###### Art. 5 Registro
+###### Art. 5 Tracciabilità e registro nella produzione vegetale[^11]
 
 <sup>1</sup>
 
-Le aziende dedite alla produzione primaria devono tenere a disposizione della competente autorità un registro riguardante:
+Le aziende dedite alla produzione vegetale devono tenere a disposizione della competente autorità un registro riguardante:[^12]
 
 - a. l’utilizzazione di prodotti fitosanitari e biocidi;
 - b. l’utilizzazione di sementi geneticamente modificate;
@@ -75,11 +79,11 @@ Le aziende dedite alla produzione primaria devono tenere a disposizione della co
 
 <sup>3</sup> Esse conservano i risultati delle analisi effettuate su campioni vegetali che abbiano rilevanza per la salute umana e che le aziende ricevono nel quadro di altre disposizioni.
 
-###### Art. 6 Tracciabilità e registro
+###### Art. 6 Tracciabilità e registro nella produzione animale[^13]
 
 <sup>1</sup> Le aziende dedite alla produzione animale devono essere in grado di indicare, in qualsiasi momento e sulla scorta di documenti scritti, il tipo e l’origine degli alimenti somministrati agli animali.
 
-<sup>2</sup> In caso di utilizzazione di medicamenti per uso veterinario, si applicano le disposizioni dell’ordinanza del 18 agosto 2004[^7] sui medicamenti per uso veterinario.
+<sup>2</sup> In caso di utilizzazione di medicamenti per uso veterinario, si applicano le disposizioni dell’ordinanza del 18 agosto 2004[^14] sui medicamenti per uso veterinario.
 
 <sup>3</sup> Le aziende tengono a disposizione della competente autorità i risultati di analisi effettuate su campioni e i rapporti pertinenti alle analisi effettuate su animali o prodotti di origine animale che abbiano rilevanza per la salute umana e che le aziende ricevono nel quadro di altre disposizioni.
 
@@ -91,6 +95,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 [^2]: RS 916.020
 [^3]: RS 916.307
 [^4]: Nuovo testo giusta il n. III dell’O del DEFR del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1793).
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^6]: RS 916.351.021.1
-[^7]: RS 812.212.27
+[^5]: RS 817.022.16
+[^6]: Introdotto dal n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^7]: RS 817.022.16
+[^8]: Introdotto dal n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^10]: RS 916.351.021.1
+[^11]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^12]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^13]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^14]: RS 812.212.27
