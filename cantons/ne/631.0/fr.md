@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.0"
 title: "Loi sur les contributions directes"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/221275/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10823"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les contributions directes (LCdir)
 
 Etat au
-1er janvier 2021
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 août 1999, et d'une commission
@@ -154,7 +154,7 @@ ou séjournent dans le canton.
 2
 
 Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-Introduit par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et modifié
+Introduit par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014 et modifié
 par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
 
 631.0
@@ -222,8 +222,8 @@ ou d'une caisse de prévoyance qui a son siège dans le canton;
 6)
 
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
-et L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
+Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1er janvier 2013
+et L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 
 3
 
@@ -461,7 +461,7 @@ part de l'impôt total;
 
 6
 
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 631.0
@@ -677,9 +677,9 @@ moins le prix d'exercice.
 
 16)
 
-Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1er janvier 2013
+Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 et L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
-17) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+17) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1er janvier 2013
 18) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 
 9
@@ -761,7 +761,7 @@ Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 
 Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 21) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
 modifié par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2013
-22) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011
+22) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
 20)
 
 10
@@ -975,7 +975,7 @@ vendeur est, le cas échéant, imposé ultérieurement en procédure de rappel
 d’impôt au sens des article 221, alinéa 1, 222 et 223;
 28)
 
-Introduit par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008 et modifié
+Introduit par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et modifié
 par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
 
 13
@@ -1055,7 +1055,7 @@ dommages corporels permanents ou d'atteinte durable à la santé;
 
 14
 
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
 
 631.0
 c) les indemnités obtenues lors de la cessation d'une activité ou de la
@@ -1089,7 +1089,7 @@ l'autorité parentale;
 f) la solde du service militaire et l'indemnité de fonction du service de protection
 civile, ainsi que l'argent de poche des personnes astreintes au service civil;
 fbis) la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant
-annuel de 8.000 francs, pour les activités liées à l'accomplissement de leurs
+annuel de 8'200 francs, pour les activités liées à l'accomplissement de leurs
 tâches essentielles (exercices, service de piquet, cours, inspections et
 interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte
 contre les sinistres en général et la lutte contre les sinistres causés par les
@@ -1100,22 +1100,23 @@ volontairement ne sont pas exonérées;
 g) les versements à titre de réparation du tort moral;
 h) les revenus perçus en vertu de la législation fédérale sur les prestations
 complémentaires à l'assurance-vieillesse, survivants et invalidité;
-i) les gains provenant des jeux de casino exploités dans les maisons de jeu et
-autorisés par la loi fédérale du 29 septembre 201731) sur les jeux d’argent
+
 30)
 
-Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2015 et
-L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-31) RS 935.51
+Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2015, L
+du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020 et L du 7 décembre
+2022 (FO 2022 N° 49) avec effet au 1er janvier 2023
 
 15
 
 631.0
+i) les gains provenant des jeux de casino exploités dans les maisons de jeu et
+autorisés par la loi fédérale du 29 septembre 201731) sur les jeux d’argent
 (LJAr), pour autant que ces gains ne soient pas issus d’une activité lucrative
 indépendante;
-ibis) les gains unitaires jusqu’à concurrence d’un montant d’un million de francs
-provenant de la participation à un jeu de grande envergure autorisé par la
-LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr;
+ibis) les gains unitaires jusqu’à concurrence de 1'030'000 francs provenant de la
+participation à un jeu de grande envergure autorisé par la LJAr et de la
+participation en ligne à des jeux de casino autorisés par la LJAr;
 iter) les gains provenant d’un jeu de petite envergure autorisé par la LJAr;
 j) les gains unitaires jusqu’à concurrence de 1.000 francs provenant d’un jeu
 d’adresse ou d’une loterie destinés à promouvoir les ventes qui ne sont pas
@@ -1169,18 +1170,21 @@ d) les intérêts des dettes commerciales ainsi que les intérêts versés sur l
 participations visées à l'article 21, alinéa 3;
 e) les frais de formation et perfectionnement à des fins professionnelles du
 personnel de l'entreprise, frais de reconversion compris.
-b) amortissements
+31)
 
+RS 935.51
+Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
+33) Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
 32)
-33)
 
 16
 
-Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
-Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
-
 631.0
-Art. 3134) 1Les amortissements des actifs justifiés par l'usage commercial sont
+b) amortissements Art. 3134)
+
+1
+
+Les amortissements des actifs justifiés par l'usage commercial sont
 autorisés, à condition qu'ils soient comptabilisés ou, en cas de tenue d'une
 comptabilité simplifiée en vertu de l'article 957, alinéa 2, du code des obligations
 (CO), qu'ils apparaissent dans un plan spécial d'amortissements.
@@ -1241,7 +1245,6 @@ précédentes.
 Les pertes des exercices antérieurs qui n'ont pas encore pu être déduites du
 revenu peuvent être soustraites des prestations de tiers destinées à équilibrer
 un bilan déficitaire dans le cadre d'un assainissement.
-
 34)
 35)
 
@@ -1317,21 +1320,22 @@ part importante de son capital et dont les conditions diffèrent de façon
 importante des clauses habituellement convenues dans les relations
 d'affaires entre tiers, ne sont pas déductibles;
 b) les charges durables et 40% des rentes viagères versées par le débirentier;
-c) la pension alimentaire versée au conjoint divorcé, séparé judiciairement ou
-de fait, ainsi que les contributions d'entretien versées à l'un des parents pour
+
 36)
 
 Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011 et
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
 L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-38) Teneur selon L du 30 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, L du 23 février
-2016 (FO 2016 N° 10) avec effet rétroactif au 1er janvier 2016 et L du 24 juin 2020 (FO 2020
-N° 28) avec effet rétroactif au 1er janvier 2020
+38) Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016, L
+du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020 et L du 7 décembre
+2022 (FO 2022 N° 49) avec effet au 1er janvier 2023
 37)
 
 18
 
 631.0
+c) la pension alimentaire versée au conjoint divorcé, séparé judiciairement ou
+de fait, ainsi que les contributions d'entretien versées à l'un des parents pour
 les enfants sur lesquels il a l'autorité parentale, à l'exclusion toutefois des
 autres prestations versées en exécution d'une obligation d'entretien ou
 d'assistance fondée sur le droit de la famille;
@@ -1346,13 +1350,13 @@ dans une institution reconnue de prévoyance individuelle liée au sens et dans
 les limites du droit fédéral;
 g) les primes d'assurance-vie, d'assurance-maladie, ainsi que les intérêts des
 capitaux d'épargne au profit du contribuable, le cas échéant de son conjoint
-et des personnes à sa charge au sens de l'article 39, jusqu'à concurrence
-d'un montant global de 4.800 francs pour les contribuables mariés vivant en
-ménage commun et d'un montant de 2.400 francs pour les autres
+et des personnes à sa charge au sens de l'article 39d, jusqu'à concurrence
+d'un montant global de 4'900 francs pour les contribuables mariés vivant en
+ménage commun et d'un montant de 2'500 francs pour les autres
 contribuables; ces montants sont augmentés de 25% pour les contribuables
 qui ne versent pas de cotisations selon les lettres e et f. Ils sont augmentés
 de 800 francs pour chaque personne pour laquelle le contribuable peut faire
-valoir une déduction au sens de l'article 39, alinéas 1 et 2;
+valoir une déduction au sens de l'article 39d, alinéas 1 et 2;
 h) les frais provoqués par la maladie et les accidents du contribuable, le cas
 échéant de son conjoint, ou d'une personne à sa charge au sens de l'article
 39, lorsque le contribuable supporte lui-même ces frais et pour la part qui
@@ -1372,23 +1376,22 @@ et de leurs établissements (art. 81, al. 1, let. a à c), jusqu’à concurrenc
 5% du revenu net calculé selon l'article 28, mais sans la déduction
 mentionnée au présent alinéa, à condition que ces dons s’élèvent au moins
 à 100 francs par année fiscale;
-j) les cotisations et les versements à concurrence d'un montant de 5.000 francs
+j) les cotisations et les versements à concurrence d'un montant de 5'200 francs
 en faveur d'un parti politique, à l'une des conditions suivantes:
 1. être inscrit au registre des partis conformément à l'article 76a de la loi
 fédérale sur les droits politiques (LDP), du 17 décembre 197639);
 2. être représenté dans un parlement cantonal;
 3. avoir obtenu au moins 3% des voix lors des dernières élections au
-parlement d'un canton;
-
+parlement d'un canton.
 39)
 
-RS 161.1
+RSN 141
 
 19
 
 631.0
 k) les frais de formation et de perfectionnement à des fins professionnelles, frais
-de reconversion compris, jusqu'à concurrence de 12.000 francs pour autant
+de reconversion compris, jusqu'à concurrence de 12'400 francs pour autant
 que le contribuable remplisse l'une des conditions suivantes:
 1. il est titulaire d'un diplôme du degré secondaire II;
 2. il a atteint l'âge de 20 ans et suit une formation visant à l'obtention d'un
@@ -1412,10 +1415,10 @@ assurant son entretien et si les frais de garde, documentés, ont un lien de
 causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du
 contribuable.
 Sont déduits des gains unitaires provenant des jeux d’argent non exonérés de
-l’impôt selon l’article 27, lettres ibis à j, 5% à titre de mise, mais au plus 5.000
+l’impôt selon l’article 27, lettres ibis à j, 5% à titre de mise, mais au plus 5'200
 francs. Sont déduits des gains unitaires provenant de la participation en ligne à
 des jeux de casino visés à l’article 27, lettre ibis, les mises prélevées du compte
-en ligne du joueur au cours de l’année fiscale, mais au plus 25.000 francs.
+en ligne du joueur au cours de l’année fiscale, mais au plus 25'800 francs.
 4
 
 Frais et dépenses
@@ -1458,14 +1461,14 @@ personne seule
 Art. 3842) 1Les époux vivant en ménage commun, ainsi que les contribuables
 veufs, séparés, divorcés ou célibataires qui vivent en ménage commun avec des
 enfants ou des personnes nécessiteuses, dont ils assument pour l’essentiel
-l’entretien, peuvent déduire de leur revenu net un montant de 3.600 francs. Cette
-déduction est diminuée de 200 francs pour chaque tranche de 1.000 francs de
-revenu net dépassant 48.000 francs.
+l’entretien, peuvent déduire de leur revenu net un montant de 3'800 francs. Cette
+déduction est diminuée de 200 francs pour chaque tranche de 1'000 francs de
+revenu net dépassant 48'000 francs.
 2
 
 Les autres contribuables peuvent déduire de leur revenu net un montant de
-2.000 francs. Cette déduction est diminuée de 100 francs pour chaque tranche
-de 1.000 francs de revenu net dépassant 26.000 francs.
+2'100 francs. Cette déduction est diminuée de 100 francs pour chaque tranche
+de 1'000 francs de revenu net dépassant 26'000 francs.
 Charges de famille Art. 3943) 1Pour ses enfants mineurs, ou ses enfants majeurs poursuivant un
 Périodes fiscales apprentissage ou des études, dont il assume pour l'essentiel l'entretien, le
 2008 - 2012
@@ -1511,9 +1514,9 @@ sociale au sens du présent article.
 
 42)
 
-Teneur selon L du 31 août 2005 (FO 2005 N° 70), L du 5 septembre 2007 (FO 2007 N° 68)
-avec effet au 1er janvier 2008 et L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au
-1er janvier 2011
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008, L du 21
+février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et L du 7 décembre 2022
+(FO 2022 N° 49) avec effet au 1er janvier 2023
 43) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
 30 mai 2012 (FO 2012 N° 23) avec effet au 1er janvier 2013
 
@@ -1582,7 +1585,7 @@ sociale au sens du présent article.
 proportionnellement lorsque la charge est assurée par plusieurs contribuables.
 Charges de famille
 Période fiscale
-2016 et suivantes
+2016-2022
 
 44)
 45)
@@ -1613,6 +1616,30 @@ sociale au sens du présent article.
 4Le montant de la déduction pour enfants et personnes à charge est réparti
 
 proportionnellement lorsque la charge est assurée par plusieurs contribuables.
+Charges de famille Art. 39d47) 1Sont déduits du revenu net pour chaque enfant mineur ou majeur
+Périodes fiscales poursuivant un apprentissage ou des études, dont le contribuable assume pour
+2023 et suivantes
+
+l'essentiel l'entretien :
+
+a) un montant de 6'200 francs pour chaque enfant âgé de 0 à 4 ans ;
+b) un montant de 6'700 francs pour chaque enfant âgé de 4 ans à 14 ans ;
+c) un montant de 8'200 francs pour chaque enfant âgé de plus de 14 ans.
+En outre, un montant de 3’100 francs est déduit pour chaque personne qui est
+sans fortune et incapable de gagner sa vie par suite de maladie, d'invalidité ou
+de vieillesse, à l'entretien de laquelle le contribuable pourvoit, à condition que
+son aide atteigne au moins le montant de la déduction.
+2
+
+3
+
+Lorsqu'une prestation versée à un tiers est déductible du revenu du
+contribuable, ce dernier ne peut prétendre bénéficier de surcroît d'une déduction
+sociale au sens du présent article.
+4
+
+Le montant de la déduction pour enfants et personnes à charge est réparti
+proportionnellement lorsque la charge est assurée par plusieurs contribuables.
 
 CHAPITRE 5
 Calcul de l'impôt
@@ -1620,8 +1647,22 @@ Catégories et taux
 Périodes fiscales
 2008-2012
 
-Art. 4047) 1L'impôt de base sur le revenu est déterminé d'après le système
+Art. 4048) 1L'impôt de base sur le revenu est déterminé d'après le système
 progressif par catégories, selon le barème suivant:
+
+46)
+
+Teneur selon L du 1er décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016, par L du
+30 mai 2012 (art. 2, al. 2) avec effet au 1er janvier 2017 et L du 7 décembre 2022 (FO 2022 N°
+49) avec effet au 1er janvier 2023
+47) Introduit par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023
+48) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008, L du 21
+février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011 et L du 30 mai 2012 (FO
+2012 N° 23) avec effet au 1er janvier 2013
+
+23
+
+631.0
 Catégories
 
 Fr.
@@ -1637,18 +1678,6 @@ Fr.
 110.001.–
 150.001.–
 
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
 Fr.
 5.000.–
 10.000.–
@@ -1661,6 +1690,18 @@ Fr.
 110.000.–
 150.000.–
 180.000.–
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
 
 Taux de
 chaque
@@ -1686,6 +1727,12 @@ la catégorie
 18,00
 
 Fr.
+
+Taux réel du
+maximum de
+chaque
+catégorie
+
 0.–
 100.–
 300.–
@@ -1697,11 +1744,6 @@ Fr.
 13.900.–
 20.700.–
 26.100.–
-
-Taux réel du
-maximum de
-chaque
-catégorie
 
 %
 0,000
@@ -1730,27 +1772,19 @@ l'entretien, le revenu est frappé du taux correspondant au 55% de son montant.
 
 Le revenu net imposable est arrondi à la centaine de francs inférieure.
 
-46)
-
-Introduit par L du 30 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, modifié par L
-du 1er décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016 et par L du 30 mai 2012
-(art. 2, al. 2) avec effet au 1er janvier 2017
-47) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008, L du 21
-février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011 et L du 30 mai 2012 (FO
-2012 N° 23) avec effet au 1er janvier 2013
-
-23
-
-631.0
 Catégories et taux
 Périodes fiscales
 2013-2016
 
-Art. 40a48) 1L'impôt sur le revenu est déterminé d'après le système progressif
+Art. 40a49) 1L'impôt sur le revenu est déterminé d'après le système progressif
 par catégorie, selon le barème suivant:
 Catégories
 
 Fr.
+
+49)
+
+24
 
 Taux de
 chaque
@@ -1920,6 +1954,11 @@ Fr.
 
 11,700
 
+Teneur selon L du 30 mai 2012 (art. 2, al. 2) avec effet au 1er janvier 2017, L du 7 décembre
+2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 20 février 2018 (FO 2018 N° 10)
+avec effet rétroactif au 1er janvier 2018
+
+631.0
 100.001.–
 
 à
@@ -1971,11 +2010,9 @@ Catégories et taux
 Périodes fiscales
 2017-2019
 
-Art. 40b49) 1L'impôt de base sur le revenu est déterminé d'après le système
+Art. 40b50) 1L'impôt de base sur le revenu est déterminé d'après le système
 progressif par catégorie, selon le barème suivant:
 Catégories
-
-48)
 
 Taux de
 chaque
@@ -2013,15 +2050,6 @@ Fr.
 
 0,000
 
-Teneur selon L du 30 mai 2012 (art. 2, al. 2) avec effet au 1 er janvier 2017, L du 7 décembre
-2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 20 février 2018 (FO 2018 N° 10)
-avec effet rétroactif au 1er janvier 2018
-49) Introduit par L du 20 février 2018 (FO 2018 N° 10) avec effet rétroactif au 1 er janvier 2018 et
-modifié par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-
-24
-
-631.0
 5.001.00
 
 à
@@ -2232,13 +2260,21 @@ modifié par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
 veufs, séparés, divorcés et célibataires qui vivent en ménage commun avec des
 enfants, dont ils assument pour l'essentiel l'entretien, le revenu est frappé du
 taux correspondant au 55% de son montant.
+50)
+
+Introduit par L du 20 février 2018 (FO 2018 N° 10) avec effet rétroactif au 1 er janvier 2018 et
+modifié par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+
+25
+
+631.0
 4Le revenu net imposable est arrondi à la centaine de francs inférieure.
 
 Catégories et taux
 Périodes fiscales
-2020 et suivantes
+2020-2022
 
-Art. 40bbis50) 1L'impôt de base sur le revenu est déterminé d'après le système
+Art. 40bbis51) 1L'impôt de base sur le revenu est déterminé d'après le système
 progressif par catégories, selon le barème suivant:
 Taux de
 chaque
@@ -2260,8 +2296,29 @@ Fr.
 80.001.–
 90.001.–
 100.001.–
-50)
+110.001.–
+120.001.–
+130.001.–
+140.001.–
+150.001.–
+160.001.–
+170.001.–
+180.001.–
+190.001.–
+200.001.–
+300.001.–
 
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
 à
 à
 à
@@ -2290,6 +2347,17 @@ Fr.
 90.000.–
 100.000.–
 110.000.–
+120.000.–
+130.000.–
+140.000.–
+150.000.–
+160.000.–
+170.000.–
+180.000.–
+190.000.–
+200.000.–
+300.000.–
+400.000.–
 
 %
 0,00
@@ -2305,6 +2373,17 @@ Fr.
 14,20
 14,50
 14,80
+15,10
+15,40
+15,50
+15,60
+15,70
+15,90
+16,10
+16,20
+16,20
+13,50
+13,75
 
 Impôt dû
 Taux réel du
@@ -2343,24 +2422,114 @@ Fr.
 11,090
 12.570.–
 11,430
+14.080.–
+11,730
+15.620.–
+12,020
+17.170.–
+12,260
+18.730.–
+12,490
+20.300.–
+12,690
+21.890.–
+12,880
+23.500.–
+13,060
+25.120.–
+13,220
+26.740.–
+13,370
+40.240.–
+13,420
+53.990.–
+13,500
 
-Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2021
+2
 
-25
+Le revenu supérieur à 400.000 francs est imposé à 14%.
+
+3
+
+Pour les époux vivant en ménage commun, ainsi que pour les contribuables
+veufs, séparés, divorcés et célibataires qui vivent en ménage commun avec des
+enfants, dont ils assument pour l'essentiel l'entretien, le revenu est frappé du
+taux correspondant au 52% de son montant.
+4
+
+Le revenu net imposable est arrondi à la centaine de francs inférieure.
+
+Catégories et taux
+Périodes fiscales
+2023 et suivantes
+
+Art. 40bter52) 1L'impôt de base sur le revenu est déterminé d'après le système
+progressif par catégories, selon le barème suivant:
+Catégories
+
+51)
+
+Taux de
+chaque
+catégorie
+
+Impôt dû
+Taux réel du
+pour le
+maximum
+revenu
+de chaque
+maximal de
+catégorie
+la catégorie
+
+Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2021 et modifié par
+L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1er janvier 2023
+52) Introduit par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023
+
+26
 
 631.0
-110.001.–
-120.001.–
-130.001.–
-140.001.–
-150.001.–
-160.001.–
-170.001.–
-180.001.–
-190.001.–
-200.001.–
-300.001.–
+Fr.
+0.–
+7'701.–
+10'301.–
+15'501.–
+20'601.–
+30'901.–
+41'201.–
+51'501.–
+61'801.–
+72'101.–
+82'401.–
+92'701.–
+103'001.–
+113'301.–
+123'601.–
+133'901.–
+144’201.–
+154'501.–
+164'801.–
+175'101.–
+185'401.–
+195'701.–
+206'001.–
+309'001.–
 
+Fr.
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
 à
 à
 à
@@ -2373,18 +2542,48 @@ Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2021
 à
 à
 
-120.000.–
-130.000.–
-140.000.–
-150.000.–
-160.000.–
-170.000.–
-180.000.–
-190.000.–
-200.000.–
-300.000.–
-400.000.–
+7'700.–
+10'300.–
+15'500.–
+20'600.–
+30’900.–
+41'200.–
+51'500.–
+61'800.–
+72'100.–
+82'400.–
+92'700.–
+103'000.–
+113'300.–
+123'600.–
+133'900.–
+144'200.–
+154'500.–
+164'800.–
+175'100.–
+185'400.–
+195'700.–
+206'000.–
+309'000.–
+412'000.–
 
+%
+
+Fr.
+
+0,00
+2,00
+4,00
+8,00
+11,60
+11,90
+12,30
+12,80
+13,30
+13,80
+14,20
+14,50
+14,80
 15,10
 15,40
 15,50
@@ -2397,33 +2596,60 @@ Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2021
 13,50
 13,75
 
-14.080.–
-15.620.–
-17.170.–
-18.730.–
-20.300.–
-21.890.–
-23.500.–
-25.120.–
-26.740.–
-40.240.–
-53.990.–
+0.–
+52.–
+260.–
+668.–
+1'863.–
+3'089.–
+4'355.–
+5'674.–
+7'044.–
+8'465.–
+9'928.–
+11'421.–
+12'946.–
+14'501.–
+16'087.–
+17'684.–
+19'290.–
+20'908.–
+22'545.–
+24'204.–
+25'872.–
+27'541.–
+41'446.–
+55'608.–
 
-11,730
-12,020
-12,260
-12,490
-12,690
-12,880
-13,060
+%
+0,000
+0,505
+1,677
+3,243
+6,028
+7,496
+8,457
+9,181
+9,769
+10,273
+10,709
+11,089
+11,426
+11,732
+12,014
+12,263
+12,486
+12,687
+12,876
+13,055
 13,220
-13,370
-13,420
-13,500
+13,369
+13,413
+13,497
 
 2
 
-Le revenu supérieur à 400.000 francs est imposé à 14%.
+Le revenu supérieur à 412'000 francs est imposé à 14%.
 
 3
 
@@ -2441,7 +2667,7 @@ cantonal
 Périodes fiscales
 2014 et suivantes
 
-Art. 40c51) 1Pour chaque enfant mineur ou majeur poursuivant un
+Art. 40c53) 1Pour chaque enfant mineur ou majeur poursuivant un
 apprentissage ou des études dont le contribuable assume pour l'essentiel
 l'entretien, il est déduit de l'impôt cantonal sur le revenu le montant de 200
 francs. Ce montant est déduit de l'impôt direct cantonal dû déterminé
@@ -2459,6 +2685,14 @@ Si l'impôt cantonal devait être inférieur à ce montant, la différence ne do
 
 Ce montant n'est pas appliqué à l'impôt cantonal calculé selon les articles 42 et
 42a.
+
+53)
+
+Introduit par L du 30 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013
+
+27
+
+631.0
 Cas particuliers
 a) versements de
 capitaux
@@ -2475,28 +2709,16 @@ en lieu et place de la prestation unique.
 b) procédure
 simplifiée
 
-Art. 41a52) 1Pour les petites rémunérations provenant d’une activité lucrative
+Art. 41a54) 1Pour les petites rémunérations provenant d’une activité lucrative
 salariée, l’impôt est prélevé au taux de 4.5% sans tenir compte des autres
 revenus, ni d’éventuels frais professionnels ou déductions sociales, à la
 condition que l’employeur paie l’impôt dans le cadre de la procédure simplifiée
 prévue aux articles 2 et 3 de la loi fédérale sur le travail au noir (LTN), du 17 juin
-200553). L’impôt direct cantonal et communal sur le revenu est ainsi acquitté.
+200555). L’impôt direct cantonal et communal sur le revenu est ainsi acquitté.
 L’article 142, alinéa 1, lettre b, est applicable par analogie.
 
 2
 
-51)
-
-Introduit par L du 30 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) et modifié par L du 30 mai 2012 (art. 2,
-al. 2) avec effet au 1er janvier 2017 et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif
-au 1er janvier 2021
-53) RS 822.41
-52)
-
-26
-
-631.0
 Le débiteur de la prestation imposable a l’obligation de verser périodiquement
 les impôts à la caisse de compensation compétente.
 3
@@ -2517,7 +2739,7 @@ Le Conseil d’Etat règle les modalités en tenant compte des articles 142 et 2
 c) bénéfices de
 liquidation
 
-Art. 41b54) 1Le total des réserves latentes réalisées au cours des deux derniers
+Art. 41b56) 1Le total des réserves latentes réalisées au cours des deux derniers
 exercices commerciaux est imposable séparément des autres revenus si le
 contribuable âgé de 55 ans révolus cesse définitivement d’exercer son activité
 lucrative indépendante ou s’il est incapable de poursuivre cette activité pour
@@ -2540,21 +2762,34 @@ capital
 provenant de la
 prévoyance
 
-Art. 4255) Les prestations en capital provenant de la prévoyance selon l'article
+Art. 4257) Les prestations en capital provenant de la prévoyance selon l'article
 25, ainsi que les sommes versées ensuite de décès, de dommages corporels
 permanents ou d'atteinte durable à la santé sont imposées séparément et
 soumises à un impôt annuel entier calculé sur la base d'un taux représentant le
+54)
+
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) et modifié par L du 30 mai 2012 (art. 2,
+al. 2) avec effet au 1er janvier 2017 et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif
+au 1er janvier 2021
+55) RS 822.41
+56) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011
+57) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008, L du 4
+novembre 2008 (FO 2008 N° 52) et L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif
+au 1er janvier 2011
+
+28
+
+631.0
 quart du barème déterminant pour l'impôt sur le revenu, cela sous les trois
 réserves suivantes:
 a) le taux de l'impôt de base ne peut être inférieur à 2,5%;
 b) les déductions générales et les déductions sociales ne sont pas accordées;
 c) aucune réduction supplémentaire du taux n'est accordée.
-
 e) gains réalisés à
 des jeux
 d’argent
 
-Art. 42a56) 1Les gains réalisés à des jeux d’argent au sens de la LJAr ainsi qu’à
+Art. 42a58) 1Les gains réalisés à des jeux d’argent au sens de la LJAr ainsi qu’à
 des loteries ou à des jeux d’adresse destinés à promouvoir les ventes qui ne
 sont pas soumis à la LJAr sont imposés séparément des autres revenus et
 soumis ensemble à un taux de l’impôt de base de 10%, pour autant qu’ils ne
@@ -2563,20 +2798,6 @@ soient pas exonérés d’impôt au sens de l’article 27, lettres i à j.
 
 Les déductions générales et les déductions sociales ne sont pas accordées.
 
-54)
-
-Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008, L du 4
-novembre 2008 (FO 2008 N° 52) et L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif
-au 1er janvier 2011
-56) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52), L du 23 février 2016 (FO 2016 N° 10)
-avec effet rétroactif au 1er janvier 2016 et L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif
-au 1er janvier 2020
-55)
-
-27
-
-631.0
 3
 
 Une perte provenant des autres éléments de revenus est imputée sur le gain
@@ -2602,7 +2823,7 @@ internationale
 
 CHAPITRE 6
 Compensation des effets de la progression à froid
-Art. 4557) 1Les effets de la progression à froid sur l’impôt frappant le revenu des
+Art. 4559) 1Les effets de la progression à froid sur l’impôt frappant le revenu des
 personnes physiques sont, en principe, compensés par une adaptation
 équivalente des barèmes et des déductions en francs opérées sur le revenu.
 Les montants doivent être arrondis aux 100 francs supérieurs ou inférieurs.
@@ -2613,6 +2834,16 @@ de la présente loi ou depuis la dernière adaptation. Est déterminant le nivea
 l’indice une année avant le début de la période fiscale.
 2
 
+58)
+
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52), L du 23 février 2016 (FO 2016 N° 10)
+avec effet rétroactif au 1er janvier 2016 et L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif
+au 1er janvier 2020
+59) Teneur selon L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
+
+29
+
+631.0
 TITRE III
 Impôt sur la fortune
 CHAPITRE PREMIER
@@ -2626,21 +2857,11 @@ CHAPITRE 2
 Actifs
 En général
 
-Art. 4758) Sont notamment considérés comme des éléments de fortune:
+Art. 4760) Sont notamment considérés comme des éléments de fortune:
 a) les immeubles;
 b) les droits, les actions, les obligations, les titres, les options et les valeurs
 mobilières de toute nature;
 c) les créances hypothécaires et toutes autres créances;
-
-57)
-58)
-
-28
-
-Teneur selon L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
-
-631.0
 d) l'argent comptant, les avoirs en compte courant, les dépôts et tous titres
 représentant une somme d'argent;
 e) les parts de placements collectifs qui possèdent des immeubles en propriété
@@ -2670,7 +2891,7 @@ Art. 48 La fortune est estimée en général à la valeur vénale.
 b) fortune
 mobilière
 
-Art. 4959) 1Les biens immatériels et la fortune mobilière qui font partie de la
+Art. 4961) 1Les biens immatériels et la fortune mobilière qui font partie de la
 fortune commerciale du contribuable sont estimés à la valeur comptable
 déterminante pour l'impôt sur le revenu. Toutefois, pour le patrimoine afférent
 aux droits visés à l’article 21c, une réduction de 75% est accordée.
@@ -2682,6 +2903,17 @@ marchande si celle-ci est inférieure au coût de revient.
 
 Abrogé.
 
+60)
+61)
+
+30
+
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011, L
+du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016 et L du 27 mars
+2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+
+631.0
 4
 
 Les actions, parts sociales des sociétés coopératives et autres droits de
@@ -2701,24 +2933,13 @@ recouvrement.
 
 Les assurances-vie ne sont imposables que si elles ont une valeur de rachat
 déterminée selon une méthode d'approximation.
-c) évaluation des Art. 49a60) 1Les participations de collaborateur au sens de l'article 20b, alinéa
+c) évaluation des Art. 49a62) 1Les participations de collaborateur au sens de l'article 20b, alinéa
 participations
 1, sont évaluées à leur valeur vénale. Il est tenu compte des délais de blocage
 de collaborateur
 
 par un escompte de 6% sur la valeur vénale des actions par année de blocage.
 L'escompte est limité à dix ans.
-
-59)
-
-Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011, L
-du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1er janvier 2016 et L du 27 mars
-2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-60) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
-
-29
-
-631.0
 2
 
 Les participations de collaborateur au sens des articles 20b, alinéa 3, et 20c,
@@ -2764,12 +2985,33 @@ le débiteur principal; les autres dettes, découlant notamment de la solidarit�
 du cautionnement, ne le sont que dans la mesure où le contribuable doit en
 répondre.
 
+62)
+
+Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+
+31
+
+631.0
 CHAPITRE 5
 Calcul de l'impôt
 Catégories et taux
 
-Art. 5361) 1L'impôt de base sur la fortune est déterminé d'après le système
+Art. 5363) 1L'impôt de base sur la fortune est déterminé d'après le système
 progressif par catégories, selon le barème suivant:
+Catégories
+
+Fr.
+
+0.–
+50.001.–
+200.001.–
+350.001.–
+
+à
+à
+à
+à
+
 Taux de
 chaque
 catégorie
@@ -2808,20 +3050,6 @@ Fr.
 1.050.–
 1.800.–
 
-Catégories
-
-Fr.
-
-0.–
-50.001.–
-200.001.–
-350.001.–
-
-à
-à
-à
-à
-
 0,000
 2,250
 3,000
@@ -2830,16 +3058,6 @@ Fr.
 La fortune supérieure à 500.000 francs est imposée à 3,6‰.
 
 2
-
-61)
-
-30
-
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008, L du 21
-février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et L du 27 mars 2019
-(FO 2019 N° 15) avec effet au 1er janvier 2021
-
-631.0
 3
 
 La fortune des époux qui vivent en ménage commun, ainsi que des
@@ -2881,6 +3099,16 @@ a) lors de l'aliénation de tout ou partie d'un immeuble, y compris ses
 accessoires, faisant partie de la fortune privée du contribuable;
 b) lors de l'aliénation de tout ou partie d'un immeuble agricole ou sylvicole, à
 condition que le gain soit supérieur à la valeur totale des investissements;
+
+63)
+
+32
+
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008, L du 21
+février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et L du 27 mars 2019
+(FO 2019 N° 15) avec effet au 1er janvier 2021
+
+631.0
 c) lors de l'aliénation de tout ou partie d'un immeuble d'une personne morale
 exonérée au sens de l'article 81, alinéa 1, lettres d à h.
 2
@@ -2909,10 +3137,6 @@ c) la constitution de servitudes de droit privé sur un immeuble ou les restrict
 de droit public à la propriété foncière, lorsque celles-ci limitent l'exploitation
 ou diminuent la valeur vénale de l'immeuble de manière durable et essentielle
 et qu'elles donnent lieu à une indemnité;
-
-31
-
-631.0
 d) le transfert d'un ou de plusieurs titres de participations au capital d'une
 société immobilière.
 3
@@ -2924,7 +3148,7 @@ Aliénations dont
 l'imposition est
 différée
 
-Art. 5862)
+Art. 5864)
 
 1
 
@@ -2949,6 +3173,13 @@ d'immeubles agricoles ou sylvicoles sis en Suisse appartenant au
 contribuable, et exploités par lui-même;
 e) en cas d'aliénation de l'habitation (maison ou appartement) ayant
 durablement et exclusivement servi au propre usage de l'aliénateur, dans la
+64)
+
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+
+33
+
+631.0
 mesure où le produit ainsi obtenu est affecté, dans un délai approprié, à
 l'acquisition ou à la construction en Suisse d'une habitation servant au même
 usage.
@@ -2975,13 +3206,6 @@ de son siège.
 Le conjoint et les enfants sont imposés séparément sur leurs gains immobiliers.
 Toutefois, lorsqu'ils vivent en ménage commun, ils sont solidairement
 responsables du paiement de l'impôt.
-62)
-
-32
-
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
-
-631.0
 3
 
 La personne qui, en vertu de la loi ou d'un contrat, participe au gain réalisé lors
@@ -3027,6 +3251,9 @@ calcul de l'impôt direct cantonal, de biens immobiliers sis hors du canton.
 L'impôt n'est pas perçu si l'actif brut constitué par l'ensemble des biens
 immobiliers sis sur territoire neuchâtelois et appartenant à la société immobilière
 émettrice du titre représente moins de 25% de l'actif brut total.
+34
+
+631.0
 4
 
 Pour les contribuables domiciliés dans un autre canton, l'impôt n'est dû que si
@@ -3048,12 +3275,11 @@ commerciale
 laquelle ce bien est porté à l'actif du bilan de l'entreprise, pour autant qu'elle ne
 soit pas supérieure à la valeur vénale.
 
-c) transfert dans la Art. 64 En cas d'aliénation
+c) transfert dans la Art. 64
 fortune privée
-précédemment fait partie de
 
-de tout ou partie d'un immeuble ayant
-la fortune commerciale, le prix d'acquisition
+En cas d'aliénation de tout ou partie d'un immeuble ayant
+précédemment fait partie de la fortune commerciale, le prix d'acquisition
 correspond à la valeur de transfert retenue pour l'impôt sur le revenu.
 
 d) immeubles
@@ -3064,10 +3290,6 @@ différée
 Art. 65 1En cas d'aliénation d'immeubles précédemment acquis par des
 transferts justifiant une imposition différée, le prix d'acquisition est celui du
 dernier transfert imposable.
-
-33
-
-631.0
 2
 
 Lors de l'aliénation sans réinvestissement entraînant un différé d'impôt d'un
@@ -3113,6 +3335,10 @@ l'immeuble ou la valeur d'une indemnité reçue pour la renonciation à une tell
 servitude, charge ou restriction de droit public créée antérieurement en faveur
 de l'immeuble ne peut être établie, elle est censée correspondre à la mesure
 dans laquelle la valeur cadastrale de l'immeuble a été augmentée à l'époque.
+
+35
+
+631.0
 4
 
 Si le prix d'acquisition des participations à des sociétés immobilières au sens
@@ -3138,12 +3364,8 @@ l'immeuble, pour autant qu'elle a été imposée au titre de l'impôt sur le rev
 e) les frais de constitution de servitudes ou de charges foncières en faveur de
 l'immeuble;
 f) les frais de rachat de servitudes ou de charges foncières grevant l'immeuble;
-
-34
-
-631.0
 g) la contribution de plus-value versée le cas échéant en vertu de la loi sur
-l'aménagement du territoire, du 2 octobre 199163).
+l'aménagement du territoire, du 2 octobre 199165).
 3
 
 Les prestations d'assurances, les indemnités versées par la Confédération, le
@@ -3166,7 +3388,14 @@ réduction selon la durée de propriété.
 Taux
 a) catégories
 
-Art. 7164) 1L'impôt de base est déterminé d'après le système progressif par
+65)
+
+36
+
+RSN 701.0
+
+631.0
+Art. 7166) 1L'impôt de base est déterminé d'après le système progressif par
 catégories, selon le barème suivant:
 Taux de
 chaque
@@ -3271,39 +3500,28 @@ inférieure à quatre années
 
 Art. 73
 de:
-
-1
-
-L'impôt calculé selon l'article 71 est réduit pour une durée de propriété
-
-– plus de 5 ans .........................................................................
-– plus de 6 ans .........................................................................
-63)
-64)
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 de 60%
 de 45%
 de 30%
 de 15%
 
-de 6%
-de 12%
+1
 
-RSN 701.0
-Teneur selon L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+L'impôt calculé selon l'article 71 est réduit pour une durée de propriété
 
-35
-
-631.0
-–
-–
-–
-–
-–
-–
-–
-–
-
+plus de 5 ans .........................................................................
+plus de 6 ans .........................................................................
 plus de 7 ans .........................................................................
 plus de 8 ans .........................................................................
 plus de 9 ans .........................................................................
@@ -3313,6 +3531,8 @@ plus de 12 ans .................................................................
 plus de 13 ans .......................................................................
 plus de 14 ans .......................................................................
 
+de 6%
+de 12%
 de 18%
 de 24%
 de 30%
@@ -3340,6 +3560,14 @@ l'immeuble est transféré lors de son acquisition ou de son aliénation;
 b) si l'immeuble a été acquis ou aliéné en exécution d'une promesse de vente,
 d'un pacte d'emption, d'un pacte de préemption fixant le prix de l'aliénation
 ou d'un acte similaire, la date de cet acte;
+
+66)
+
+Teneur selon L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+
+37
+
+631.0
 c) si, lors de l'acquisition de l'immeuble, l'imposition a été différée, la date de la
 précédente aliénation imposable;
 d) si l'immeuble aliéné provient de plusieurs acquisitions, la date de chaque acte
@@ -3364,7 +3592,7 @@ TITRE PREMIER
 Assujettissement à l'impôt
 CHAPITRE PREMIER
 Définition de la personne morale
-Art. 7565)
+Art. 7567)
 
 1
 
@@ -3377,16 +3605,7 @@ b) les associations, fondations et autres personnes morales.
 
 Les placements collectifs qui possèdent des immeubles en propriété directe, au
 sens de l'art. 58 de la loi fédérale sur les placements collectifs de capitaux
-(LPCC), du 23 juin 200666), sont assimilés aux autres personnes morales. Les
-65)
-66)
-
-36
-
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
-RS 951.31
-
-631.0
+(LPCC), du 23 juin 200668), sont assimilés aux autres personnes morales. Les
 sociétés d'investissement à capital fixe, au sens de l'article 110 LPCC sont
 imposées comme des sociétés de capitaux.
 3
@@ -3408,8 +3627,16 @@ effective dans le canton.
 
 Rattachement
 économique
+67)
+68)
 
-Art. 7767) 1Les personnes morales qui n'ont ni leur siège, ni leur administration
+38
+
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+RS 951.31
+
+631.0
+Art. 7769) 1Les personnes morales qui n'ont ni leur siège, ni leur administration
 effective dans le canton sont assujetties à l'impôt à raison de leur rattachement
 économique, lorsque:
 a) elles sont associées à une entreprise établie dans le canton;
@@ -3451,13 +3678,6 @@ ou un immeuble est définie, dans les relations intercantonales et international
 conformément aux règles du droit fédéral concernant l'interdiction de la double
 imposition intercantonale. Si une entreprise ayant son siège ou son
 administration effective dans le canton compense les pertes subies à l'étranger
-67)
-
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
-
-37
-
-631.0
 par un établissement stable avec des revenus obtenus en Suisse et que cet
 établissement stable réalise des bénéfices au cours des sept années qui
 suivent, l'impôt sera récupéré pendant ces exercices dans la mesure où les
@@ -3476,6 +3696,13 @@ Les contribuables qui ont leur siège et leur administration effective à l'étr
 doivent l'impôt au moins sur le bénéfice réalisé en Suisse et sur le capital qui y
 est investi.
 
+69)
+
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+
+39
+
+631.0
 CHAPITRE 3
 Début, modification et fin d'assujettissement
 Art. 79 1L'assujettissement débute le jour de la fondation de la personne
@@ -3519,9 +3746,6 @@ qu'elles ont pris tous les soins commandés par les circonstances.
 Sont solidairement responsables des impôts dus par une personne morale
 assujettie à l'impôt en raison d'un rattachement économique, jusqu'à
 concurrence du produit net réalisé, les personnes chargées:
-38
-
-631.0
 a) de la liquidation d'une entreprise ou d'un établissement stable dans le canton;
 b) de l'aliénation ou de la réalisation d'un immeuble sis dans le canton ou de
 créances garanties par un tel immeuble.
@@ -3538,9 +3762,12 @@ Les membres de sociétés commerciales et d'autres communautés de
 personnes de droit étranger sans personnalité juridique répondent solidairement
 des impôts dus par ces sociétés et communautés.
 
+40
+
+631.0
 CHAPITRE 5
 Exonération
-Art. 8168)
+Art. 8170)
 
 1
 
@@ -3575,14 +3802,6 @@ plan suisse, sur le bénéfice et le capital exclusivement et irrévocablement
 affectés à ces buts;
 h) les entreprises de transport et d'infrastructure titulaires d'une concession de
 la Confédération qui reçoivent des indemnités pour cette activité ou qui
-68)
-
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
-21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
-
-39
-
-631.0
 doivent, du fait de leur concession, maintenir toute l'année un service
 d'importance nationale; les gains qui sont issus d'une activité soumise à
 concession et sont disponibles librement sont également exonérés de l'impôt;
@@ -3596,6 +3815,15 @@ les bénéficiaires institutionnels d'exemptions fiscales visés à l'article 2,
 les aides financières accordés en tant qu'Etat hôte (loi sur l'Etat hôte, LEH),
 du 22 juin 2007, pour les immeubles dont ils sont propriétaires et qui sont
 occupés par leurs services;
+
+70)
+
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
+21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+
+41
+
+631.0
 j) les placements collectifs qui possèdent des immeubles en propriété directe,
 dans la mesure où les investisseurs sont exclusivement des institutions de
 prévoyance professionnelle au sens de la lettre d ou des caisses suisses
@@ -3608,15 +3836,15 @@ cependant soumises dans tous les cas à l'impôt sur les gains immobiliers.
 
 CHAPITRE 6
 Allégements fiscaux
-Art. 8269) 1Des allégements fiscaux peuvent être accordés dans des cas
+Art. 8271) 1Des allégements fiscaux peuvent être accordés dans des cas
 particuliers à des entreprises nouvellement créées qui servent les intérêts
 économiques du canton, pour l'année de fondation de l'entreprise et pour les
 neuf années suivantes. L'extension et la diversification importantes de l'activité
 de l'entreprise sont assimilées à une fondation nouvelle.
 2
 
-Le Conseil communal donne son préavis.
-
+Le Conseil communal est informé sur demande, à des fins statistiques, de
+l’évolution du nombre d’allégements fiscaux accordés.
 3
 
 Le Conseil d'Etat arrête les dispositions d'application.
@@ -3624,7 +3852,8 @@ Le Conseil d'Etat arrête les dispositions d'application.
 4
 
 La commission de gestion et la commission des finances sont informées
-régulièrement des éventuels allégements fiscaux accordés.
+régulièrement, à des fins de statistique, de l’évolution du nombre d’allégements
+fiscaux accordés.
 
 TITRE II
 Impôt sur le bénéfice
@@ -3638,7 +3867,7 @@ Détermination du
 bénéfice net
 a) en général
 
-Art. 8470)
+Art. 8472)
 
 1
 
@@ -3646,16 +3875,6 @@ Le bénéfice net imposable comprend:
 
 a) le solde du compte de résultats, compte tenu du solde reporté de l'exercice
 précédent;
-
-69)
-
-Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011 et L du
-30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-70) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-
-40
-
-631.0
 b) tous les prélèvements opérés sur le résultat commercial avant le calcul du
 solde du compte de résultats, qui ne servent pas à couvrir des dépenses
 justifiées par l'usage commercial, tels que:
@@ -3665,6 +3884,16 @@ commercial;
 – les commissions occultes, au sens du droit pénal suisse, qui ont été
 versées à des agents publics suisses ou étrangers;
 – les versements aux fonds de réserve;
+71)
+
+Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011, L du 30
+octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 et L du 6 septembre
+2022 (FO 2022 N° 38) avec effet rétroactif au 1er décembre 2022
+72) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+
+42
+
+631.0
 – la libération du capital propre au moyen de fonds appartenant à la
 personne morale, à condition qu'ils proviennent de réserves constituées
 par des bénéfices qui n'ont pas été imposés;
@@ -3691,7 +3920,7 @@ justifiées par
 l'usage
 commercial
 
-Art. 8571) Les charges justifiées par l'usage commercial comprennent
+Art. 8573) Les charges justifiées par l'usage commercial comprennent
 également:
 a) les impôts fédéraux, cantonaux et communaux, ainsi que les contributions
 ecclésiastiques des Eglises reconnues par l'Etat, mais non les amendes
@@ -3708,14 +3937,7 @@ d) les rabais, escomptes, bonifications et ristournes accordés sur la contreval
 compagnies d'assurances destinées à être réparties entre les assurés;
 e) les frais de formation et de perfectionnement à des fins professionnelles du
 personnel de l'entreprise, frais de reconversion compris.
-71)
 
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008 et L du
-23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
-
-41
-
-631.0
 c) déduction
 supplémentaire
 des dépenses
@@ -3723,7 +3945,7 @@ de recherche et
 de
 développement
 
-Art. 85a72) 1Sur demande avec justificatif fondé, le contribuable peut faire valoir
+Art. 85a74) 1Sur demande avec justificatif fondé, le contribuable peut faire valoir
 la déduction des dépenses de recherche et développement engagées en
 Suisse, directement ou par l’intermédiaire de tiers, à raison d’un montant
 dépassant de 50% au plus les dépenses de recherche et de développement
@@ -3732,7 +3954,17 @@ justifiées par l’usage commercial.
 
 Sont réputées recherche et développement la recherche scientifique et
 l’innovation fondée sur la science au sens de l’article 2 de la loi fédérale du 14
-décembre 2012 sur l’encouragement de la recherche et de l’innovation (LERI)73).
+décembre 2012 sur l’encouragement de la recherche et de l’innovation (LERI)75).
+73)
+
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
+23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
+74) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+75) RS 420.1
+
+43
+
+631.0
 3
 
 Une déduction augmentée est admissible pour:
@@ -3750,7 +3982,7 @@ d) éléments sans
 influence sur le
 résultat
 
-Art. 8674) Ne constituent pas de bénéfice imposable:
+Art. 8676) Ne constituent pas de bénéfice imposable:
 a) les apports des membres de sociétés de capitaux et de sociétés
 coopératives, y compris l'agio et les prestations à fonds perdu;
 b) les réserves latentes qui n'ont pas été imposées antérieurement lors du
@@ -3760,9 +3992,8 @@ qu'il n'y ait ni aliénation, ni réévaluation comptable;
 c) les augmentations de fortune provenant d'une succession, d'un legs ou d'une
 donation.
 
-e) transformations, Art. 8775) 1Les réserves latentes d’une personne morale ne sont pas imposées
-concentrations,
-lors de restructurations, notamment lors d’une fusion, d’une scission ou d’une
+e) transformations, Art. 8777) 1Les réserves latentes d’une personne morale ne sont pas imposées
+concentrations, lors de restructurations, notamment lors d’une fusion, d’une scission ou d’une
 scissions
 
 transformation, pour autant que la personne morale reste assujettie à l’impôt en
@@ -3777,19 +4008,6 @@ scission poursuivent une exploitation ou partie distincte d’exploitation;
 c) en cas d’échange de droits de participation ou de droits de sociétariat suite à
 une restructuration ou à une concentration équivalant économiquement à une
 fusion;
-
-72)
-
-Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-RS 420.1
-74) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-75) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
-27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-73)
-
-42
-
-631.0
 d) en cas de transfert à une société fille suisse d’exploitations ou de parties
 distinctes d’exploitations ainsi que d’éléments qui font partie des biens
 immobilisés de l’exploitation; on entend par société fille une société de
@@ -3803,9 +4021,20 @@ participation à une société du même groupe sise à l’étranger, l’imposi
 la différence entre la valeur déterminante pour l’impôt sur le bénéfice et la
 valeur vénale de la participation est différée. Le report de l’imposition prend
 fin si la participation transférée est vendue à un tiers étranger au groupe ou
+
+76)
+
+Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
+27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+
+77)
+
+44
+
+631.0
 si la société dont les droits de participation ont été transférés aliène une part
 importante de ses actifs et passifs ou encore si elle est liquidée.
-
 En cas de transfert à une société fille au sens de l’alinéa 1, lettre d, les réserves
 latentes transférées sont imposées ultérieurement selon la procédure prévue
 aux articles 221 à 223, dans la mesure où, durant les cinq ans qui suivent la
@@ -3856,10 +4085,7 @@ capitaux ou d'une société coopérative, subit une perte comptable sur la
 participation qu'elle détient dans cette société, ne peut déduire cette perte sur le
 plan fiscal; la déduction d'une perte effective est réservée; tout bénéfice
 comptable sur la participation est imposable.
-43
-
-631.0
-f) brevets et droits Art. 87a76) 1Sont réputés brevets:
+f) brevets et droits Art. 87a78) 1Sont réputés brevets:
 comparables:
 définitions
 a) les brevets au sens de la Convention du 5 octobre 1973 sur le brevet
@@ -3867,6 +4093,15 @@ a) les brevets au sens de la Convention du 5 octobre 1973 sur le brevet
 européen dans sa version révisée du 29 novembre 2000 désignant la Suisse;
 b) les brevets au sens de la loi du 25 juin 1954 sur les brevets;
 c) les brevets étrangers correspondant aux brevets visés aux lettres a ou b.
+
+78)
+
+Introduit par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008 et modifié
+par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
+
+45
+
+631.0
 2
 
 Sont réputés droits comparables:
@@ -3882,7 +4117,7 @@ produits thérapeutiques;
 e) les rapports protégés en vertu d’une disposition d’exécution de la loi du 29
 avril 1998 sur l’agriculture;
 f) les droits étrangers correspondant aux droits visés aux lettres a à e.
-g) brevets et droits Art. 87b77) 1Sur demande, le bénéfice net provenant de brevets et de droits
+g) brevets et droits Art. 87b79) 1Sur demande, le bénéfice net provenant de brevets et de droits
 comparables:
 comparables est pris en compte dans le calcul du bénéfice net imposable en
 imposition
@@ -3915,26 +4150,27 @@ faibles différences entre eux et se fondent sur les mêmes brevets et droits
 comparables;
 c) les obligations en matière de documentation;
 d) le début et la fin de l’imposition réduite, et
-76)
-
-Introduit par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008 et modifié
-par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
-77) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
-
-44
-
-631.0
 e) le traitement des pertes provenant de brevets et de droits comparables.
 h) déclaration de
 réserves latentes
 au début de
 l’assujettissement
 
-Art. 87c78) 1Si le contribuable déclare des réserves latentes au début de
+Art. 87c80) 1Si le contribuable déclare des réserves latentes au début de
 l’assujettissement, y compris la plus-value qu’il a créée lui-même, ces réserves
 ne sont pas soumises à l’impôt sur le bénéfice. Ne peuvent pas être déclarées
 les réserves latentes d’une société de capitaux ou d’une société coopérative
 provenant de la possession de 10% au moins du capital-actions ou du capital
+
+79)
+80)
+
+46
+
+Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
+Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
+
+631.0
 social d’une autre société, ou d’une participation de 10% au moins au bénéfice
 et aux réserves d’une autre société.
 Sont considérés comme début de l’assujettissement le transfert de valeurs
@@ -3958,7 +4194,7 @@ réserves latentes
 à la fin de
 l’assujettissement
 
-Art. 87d79) 1Lorsque l’assujettissement prend fin, les réserves latentes qui n’ont
+Art. 87d81) 1Lorsque l’assujettissement prend fin, les réserves latentes qui n’ont
 pas été imposées et qui existent alors, y compris la plus-value créée par le
 contribuable lui-même, sont imposées.
 Sont considérés comme fin de l’assujettissement le transfert de valeurs
@@ -3972,7 +4208,7 @@ j) limitation de la
 réduction
 fiscale
 
-Art. 87e80) 1La réduction fiscale fondée sur les articles 85a et 87b, alinéas 1 et
+Art. 87e82) 1La réduction fiscale fondée sur les articles 85a et 87b, alinéas 1 et
 2 ne doit pas dépasser 40% du bénéfice imposable avant compensation des
 pertes, à l’exclusion du rendement net des participations au sens des articles 95
 et 96, et avant déduction des réductions effectuées.
@@ -3980,7 +4216,7 @@ et 96, et avant déduction des réductions effectuées.
 
 Ni les diverses réductions ni la réduction fiscale totale ne doivent entraîner de
 reports de pertes.
-k) amortissements Art. 8881)
+k) amortissements Art. 8883)
 
 1
 
@@ -3993,20 +4229,6 @@ comptabilité simplifiée en vertu de l'article 957, alinéa 2, du code des obli
 En général, les amortissements sont calculés sur la base de la valeur effective
 des différents éléments de fortune ou doivent être répartis en fonction de la
 durée probable d'utilisation de chacun de ces éléments.
-
-78)
-
-Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
-Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
-80) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
-81) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011, L
-du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016 et L du 27 mars
-2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
-79)
-
-45
-
-631.0
 3
 
 Les amortissements opérés sur des actifs qui ont été réévalués afin de
@@ -4019,9 +4241,22 @@ Les corrections de valeur et les amortissements effectués sur le coût
 d'investissement des participations qui remplissent les conditions prévues à
 l'article 96, alinéa 4, lettre b, sont ajoutés au bénéfice imposable dans la mesure
 où ils ne sont plus justifiés.
+
+81)
+
+Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
+Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1 er janvier 2020
+83) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011, L
+du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016 et L du 27 mars
+2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
+82)
+
+47
+
+631.0
 l) provisions
 
-Art. 8982) 1Des provisions peuvent être constituées à la charge du compte de
+Art. 8984) 1Des provisions peuvent être constituées à la charge du compte de
 résultats pour:
 a) les engagements de l'exercice dont le montant est encore indéterminé;
 b) les risques de pertes sur des actifs circulants, notamment sur les
@@ -4034,7 +4269,7 @@ Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
 
 m) remploi
 
-Art. 9083) 1Lorsque des biens immobilisés nécessaires à l’exploitation sont
+Art. 9085) 1Lorsque des biens immobilisés nécessaires à l’exploitation sont
 remplacés, les réserves latentes de ces biens peuvent être reportées sur les
 biens immobilisés acquis en remploi, si ces biens sont également nécessaires
 à l’exploitation et se trouvent en Suisse. L’imposition en cas de remplacement
@@ -4062,21 +4297,10 @@ n) intérêt sur le
 capital propre
 dissimulé
 
-Art. 9184) Les intérêts passifs dus sur la part du capital étranger qui doit être
+Art. 9186) Les intérêts passifs dus sur la part du capital étranger qui doit être
 ajoutée au capital propre en application de l'article 105 font partie du bénéfice
 imposable des sociétés de capitaux et des sociétés coopératives.
 
-82)
-
-Teneur selon L 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
-Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
-L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
-84) Teneur selon L 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-83)
-
-46
-
-631.0
 o) règles
 particulières
 pour les
@@ -4089,7 +4313,7 @@ placements
 collectifs de
 capitaux
 
-Art. 9285) 1Les cotisations versées aux associations par leurs membres et les
+Art. 9287) 1Les cotisations versées aux associations par leurs membres et les
 apports à la fortune des fondations ne font pas partie du bénéfice imposable.
 2
 
@@ -4101,14 +4325,27 @@ membres.
 
 Abrogé.
 
+84)
+
+Teneur selon L 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
+L du 27 mars 2019 (FO 2019 N° 15) avec effet du 1er janvier 2020
+86) Teneur selon L 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
+87) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du
+27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020 et L du 24 juin 2020 (FO 2020
+N° 28) avec effet rétroactif au 1er janvier 2020
+85)
+
+48
+
+631.0
 4
 
 Les placements collectifs de capitaux qui possèdent des immeubles en
 propriété directe sont soumis à l’impôt sur le bénéfice pour le rendement de ces
 immeubles.
-
 p) personnes
-Art. 92a86) Sont exonérés de l’impôt les bénéfices des personnes morales qui
+Art. 92a88) Sont exonérés de l’impôt les bénéfices des personnes morales qui
 morales
 poursuivent des buts idéaux pour autant qu’ils n’excèdent pas 20.000 francs et
 poursuivant des
@@ -4117,7 +4354,7 @@ buts idéaux
 q) déductions des
 pertes
 
-Art. 9387) 1Les pertes des sept exercices précédant la période fiscale peuvent
+Art. 9389) 1Les pertes des sept exercices précédant la période fiscale peuvent
 être déduites du bénéfice net de cette période, à condition qu'elles n'aient pas
 été prises en considération lors du calcul du bénéfice net imposable de ces
 années.
@@ -4135,37 +4372,83 @@ capitaux et
 coopératives.
 En général
 
-Art. 9488) 1L’impôt de base sur le bénéfice des sociétés de capitaux et des
-sociétés coopératives est calculé au taux de 3,6% du bénéfice imposable.
+Art. 9490) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
+coopératives est déterminé d'après le système progressif par catégories, selon
+le barème suivant :
 2
 
-Le bénéfice imposable est arrondi à la centaine de francs inférieure.
+Le bénéfice supérieur à 40 millions de francs est imposé à 4,5%.
 
 3
 
-Abrogé.
+Le bénéfice imposable est arrondi à la centaine de francs inférieure.
+Taux de
+Impôt dû
+Taux réel du
+chaque pour le gain maximum de
+catégorie maximal de la catégorie
+la catégorie
+
+Catégories
+
+Fr.
+
+Fr.
+0.–
 
 2. Période fiscale
 2011
 
-Art. 94a89) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
+à
+
+%
+
+Fr.
+
+%
+
+5'000'000.–
+
+3,60
+
+180'000.–
+
+3,60
+
+5'000'001.–
+
+à 25’000'000.–
+
+3,75
+
+930'000.–
+
+3,72
+
+25’000'001.–
+
+à 40’000'000.–
+
+4,00 1’530'000.–
+
+3,825
+
+Art. 94a91) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
 coopératives est déterminé d'après le système progressif par catégories, selon
 le barème suivant:
 
-85)
+88)
 
-Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008 et L du
-27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020 et L du 24 juin 2020 (FO 2020
-N° 28) avec effet rétroactif au 1er janvier 2020
-86) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
-87) Teneur selon L 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020 et L du 24 juin
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+Teneur selon L 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020 et L du 24 juin
 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
-88) Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011, L du 2
-décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014 et L du 27 mars 2019 (FO 2019
-N° 15) avec effet au 1er janvier 2020
-89) Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1 er janvier 2011
+90) Teneur selon L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014, L du 27
+mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020 et L du 7 décembre 2022 (FO 2022
+N° 49) avec effet au 1er janvier 2023
+91) Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011
+89)
 
-47
+49
 
 631.0
 
@@ -4196,9 +4479,11 @@ pour le gain
 maximal de
 la catégorie
 
-Taux réel du
-maximum de
-la catégorie
+Taux réel
+du
+maximum
+de la
+catégorie
 
 %
 
@@ -4229,7 +4514,7 @@ Le bénéfice imposable est arrondi à la centaine de francs inférieure.
 3. Période
 fiscale 2012
 
-Art. 94b90) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
+Art. 94b92) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
 coopératives est déterminé d'après le système progressif par catégories, selon
 le barème suivant:
 Catégories
@@ -4292,7 +4577,7 @@ Le bénéfice imposable est arrondi à la centaine de francs inférieure.
 4. Période fiscale
 2013
 
-Art. 94c91) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
+Art. 94c93) 1L'impôt sur le bénéfice des sociétés de capitaux et des sociétés
 coopératives est déterminé d'après le système progressif par catégories, selon
 le barème suivant:
 Taux de
@@ -4348,19 +4633,19 @@ Le bénéfice imposable est arrondi à la centaine de francs inférieure.
 5. Période fiscale
 2014
 
-Art. 94d92) 1L'impôt de base sur le bénéfice des sociétés de capitaux et des
+Art. 94d94) 1L'impôt de base sur le bénéfice des sociétés de capitaux et des
 sociétés coopératives est déterminé d'après le système progressif par
 catégories, selon le barème suivant:
 
-90)
+92)
 
 Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1 er janvier 2011
 Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1 er janvier 2011
-92) Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011 et modifié
+94) Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011 et modifié
 par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
-91)
+93)
 
-48
+50
 
 631.0
 Taux de
@@ -4416,7 +4701,7 @@ Le bénéfice imposable est arrondi à la centaine de francs inférieure.
 6. Période fiscale
 2015
 
-Art. 94e93) 1L'impôt de base sur le bénéfice des sociétés de capitaux et des
+Art. 94e95) 1L'impôt de base sur le bénéfice des sociétés de capitaux et des
 sociétés coopératives est de 6% du bénéfice imposable.
 2
 
@@ -4426,8 +4711,18 @@ Le bénéfice imposable est arrondi à la centaine de francs inférieure.
 fiscales 2016 à
 2019
 
-Art. 94f94) 1L’impôt de base sur le bénéfice des sociétés de capitaux et des
+Art. 94f96) 1L’impôt de base sur le bénéfice des sociétés de capitaux et des
 sociétés coopératives est calculé au taux de 5% du bénéfice imposable.
+2
+
+Le bénéfice imposable est arrondi à la centaine de francs inférieure.
+
+8. Périodes
+fiscales 2020 à
+2022
+
+Art. 94g97) 1L’impôt de base sur le bénéfice des sociétés de capitaux et des
+sociétés coopératives est calculé au taux de 3,6% du bénéfice imposable.
 2
 
 Le bénéfice imposable est arrondi à la centaine de francs inférieure.
@@ -4436,7 +4731,7 @@ Sociétés de
 participation
 a) réduction
 
-Art. 9595) Dans les cas suivants, l'impôt sur le bénéfice d'une société de
+Art. 9598) Dans les cas suivants, l'impôt sur le bénéfice d'une société de
 capitaux ou d'une société coopérative est réduit proportionnellement au rapport
 entre le rendement net des droits de participation et le bénéfice net total:
 a) la société possède 10% au moins du capital-actions ou du capital social d'une
@@ -4450,7 +4745,7 @@ b) rendement net
 des
 participations
 
-Art. 9696) 1Le rendement net des participations au sens de l'article 95
+Art. 9699) 1Le rendement net des participations au sens de l'article 95
 correspond au revenu de ces participations diminué des frais de financement y
 relatifs et d'une contribution de 5% destinée à la couverture des frais
 d'administration, sous réserve de la preuve de frais d'administration effectifs
@@ -4459,6 +4754,19 @@ passifs ainsi que les autres frais qui sont économiquement assimilables à des
 intérêts passifs. Font également partie du revenu des participations les
 bénéfices en capital provenant de participations ainsi que le produit de la vente
 de droits de souscription y relatifs. L'article 288 est réservé.
+95)
+
+Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011 et modifié
+par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
+96) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+97) Introduit par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023
+98) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+99) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
+L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
+
+51
+
+631.0
 2
 
 Ne font pas partie du rendement des participations:
@@ -4466,19 +4774,6 @@ Ne font pas partie du rendement des participations:
 a) les recettes qui représentent des charges justifiées par l'usage commercial
 pour la société de capitaux ou la société coopérative qui les verse;
 b) les bénéfices de réévaluation provenant de participations.
-
-93)
-
-Introduit par L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011 et modifié
-par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
-94) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-95) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
-96) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011 et
-L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-
-49
-
-631.0
 3
 
 Le rendement d'une participation n'entre dans le calcul de la réduction que dans
@@ -4507,7 +4802,7 @@ capital et les pertes en capital ou les amortissements relatifs à des participa
 au sens des articles 88, 95 et 96 sont en relation de cause à effet.
 En ce qui concerne les sociétés mères de banques d’importance systémique
 au sens de l’article 7, alinéa 1, de la loi du 8 novembre 1934 sur les banques
-(LB)97), ne sont pas pris en compte pour le calcul du rendement net au sens de
+(LB)100), ne sont pas pris en compte pour le calcul du rendement net au sens de
 l’alinéa 1 les frais de financement relatifs aux emprunts suivants et la créance
 inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant
 des emprunts suivants:
@@ -4517,32 +4812,30 @@ a) emprunts à conversion obligatoire et emprunts assortis d’un abandon de
 créances visés à l’article 11, alinéa 4, LB, et
 b) instruments de dette destinés à absorber les pertes en présence de mesures
 en cas d’insolvabilité au sens des articles 28 à 32 LB.
-Art. 97 à 9998)
+Art. 97 à 99101)
 Associations,
 fondations et
 autres personnes
 morales
 
-Art. 10099) L'impôt sur le bénéfice des associations, fondations et autres
+Art. 100102) L'impôt sur le bénéfice des associations, fondations et autres
 personnes morales est calculé conformément à l'article 94 et suivants.
 
 Placements
 collectifs de
 capitaux
 
-Art. 101100) L’impôt sur le bénéfice des placements collectifs de capitaux qui
+Art. 101103) L’impôt sur le bénéfice des placements collectifs de capitaux qui
 possèdent des immeubles en propriété directe est de 4% du bénéfice net.
 
-97)
+100) RS 952.0
+101) Abrogés par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+102) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+103) Teneur selon L du 28 septembre 2004 (FO 2004 N° 80) et L du 5 septembre 2007 (FO 2007
 
-RS 952.0
-Abrogés par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-99) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
-100) Teneur selon L du 28 septembre 2004 (FO 2004 N° 80) et L du 5 septembre 2007 (FO 2007
 N° 68) avec effet au 1er janvier 2008
-98)
 
-50
+52
 
 631.0
 TITRE III
@@ -4562,7 +4855,7 @@ Art. 103 Le capital propre imposable des sociétés de capitaux et des société
 coopératives comprend le capital-actions ou le capital social libéré, les réserves
 ouvertes et les réserves latentes constituées au moyen de bénéfices imposés,
 déduction faite des pertes comptabilisées.
-Art. 104101)
+Art. 104104)
 
 c) capital propre
 dissimulé
@@ -4590,7 +4883,7 @@ placements
 collectifs de
 capitaux
 
-Art. 107102) 1Le capital propre imposable des associations, fondations et autres
+Art. 107105) 1Le capital propre imposable des associations, fondations et autres
 personnes morales correspond à leur fortune nette, déterminée conformément
 aux dispositions applicables à la fortune commerciale des personnes physiques.
 2
@@ -4610,21 +4903,21 @@ Sociétés de
 capitaux et
 coopératives
 
-Art. 108103) 1L'impôt de base sur le capital des sociétés de capitaux et des
+Art. 108106) 1L'impôt de base sur le capital des sociétés de capitaux et des
 sociétés coopératives est de 2,5‰ du capital propre imposable.
 L’impôt de base est de 0,005‰ pour le capital propre afférent aux droits de
 participations visés à l’article 95, aux droits visés à l’article 87a ainsi qu’aux prêts
 consentis à des sociétés de groupe.
 2
 
-101) Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-102) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
-103) Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1 er janvier 2011 (alinéas
+104) Abrogé par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+105) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+106) Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1 er janvier 2011 (alinéas
 
 3 et 4), L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et L du 27 mars
 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020
 
-51
+53
 
 631.0
 L’impôt sur le bénéfice est imputé à l’impôt sur le capital.
@@ -4639,7 +4932,7 @@ fondations et
 autres personnes
 morales
 
-Art. 109104) L'impôt sur le capital des associations, fondations et autres
+Art. 109107) L'impôt sur le capital des associations, fondations et autres
 personnes morales est calculé conformément à l'article 108 à l’exception de
 l’alinéa 3.
 
@@ -4647,7 +4940,7 @@ Placements
 collectifs de
 capitaux
 
-Art. 110105) L'impôt sur le capital des placements collectifs de capitaux qui
+Art. 110108) L'impôt sur le capital des placements collectifs de capitaux qui
 possèdent des immeubles en propriété directe est de 1‰ du capital propre
 imposable.
 
@@ -4656,8 +4949,8 @@ Impôt foncier
 CHAPITRE PREMIER
 Impôt foncier sur les immeubles de placement des personnes
 morales et des placements collectifs de capitaux (fonds
-immobiliers)106)
-Art. 111107) 1Les personnes morales quel que soit leur type ainsi que les fonds
+immobiliers)109)
+Art. 111110) 1Les personnes morales quel que soit leur type ainsi que les fonds
 immobiliers au sens de l’article 58 LPCC sont astreints à un impôt foncier calculé
 sur la valeur cadastrale des immeubles de placement dont elles sont
 propriétaires, sans aucune déduction des dettes.
@@ -4675,7 +4968,7 @@ de placement.
 
 CHAPITRE 2
 Impôt foncier sur les immeubles des institutions de prévoyance
-Art. 112108) 1L'Etat prélève chaque année un impôt sur les immeubles ou parts
+Art. 112111) 1L'Etat prélève chaque année un impôt sur les immeubles ou parts
 d'immeubles sis dans le canton estimés à leur valeur cadastrale, sans aucune
 déduction des dettes, et qui appartiennent aux institutions de prévoyance
 mentionnées à l'article 81, alinéa 1, lettre d.
@@ -4684,20 +4977,20 @@ mentionnées à l'article 81, alinéa 1, lettre d.
 L'impôt est dû par les institutions de prévoyance propriétaires de l'immeuble au
 début de l'année, pour l'année civile entière.
 
-104) Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011
-105) Teneur selon L du 28 septembre 2004 (FO 2004 N° 80) et L du 5 septembre 2007 (FO 2007
+107) Teneur selon L du 1er septembre 2010 (FO 2010 N° 36) avec effet au 1er janvier 2011
+108) Teneur selon L du 28 septembre 2004 (FO 2004 N° 80) et L du 5 septembre 2007 (FO 2007
 
 N° 68) avec effet au 1er janvier 2008
-106) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-107) Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015, L du 7
+109) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+110) Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015, L du 7
 
 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 27 mars 2019 (FO 2019
 N° 15) avec effet au 1er janvier 2020
-108) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 2 décembre 2014 (FO 2014 N° 51)
+111) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 2 décembre 2014 (FO 2014 N° 51)
 avec effet au 1er janvier 2015 et L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 er
 janvier 2017
 
-52
+54
 
 631.0
 3
@@ -4710,8 +5003,8 @@ ou parts d'immeubles.
 
 CHAPITRE 3
 Impôt foncier sur les immeubles de placement des personnes
-physiques109)
-Art. 112a110) 1Les personnes physiques sont astreintes à un impôt foncier
+physiques112)
+Art. 112a113) 1Les personnes physiques sont astreintes à un impôt foncier
 calculé sur la valeur cadastrale des immeubles de placement dont elles sont
 propriétaires ou usufruitières, sans aucune déduction des dettes.
 L’impôt est dû par les personnes physiques propriétaires ou usufruitières de
@@ -4754,10 +5047,10 @@ intégrante de l'immeuble.
 Le Conseil d'Etat arrête au surplus les dispositions d'application du présent
 article.
 
-109) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-110) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+112) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+113) Introduit par L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
 
-53
+55
 
 631.0
 CINQUIEME PARTIE
@@ -4837,7 +5130,7 @@ contribuable renonce à l'exercice de son activité lucrative indépendante, tou
 les réserves latentes touchées par cet état de fait, qui n'ont pas été soumises à
 l'impôt auparavant, doivent être imposées avec le bénéfice net obtenu au cours
 de l'exercice commercial correspondant.
-54
+56
 
 631.0
 Déductions
@@ -4883,7 +5176,7 @@ Art. 121 L'impôt sur les gains immobiliers est fixé et prélevé à la suite d
 réalisation du fait générateur de l'impôt.
 
 CHAPITRE 3
-Impôt foncier111)
+Impôt foncier114)
 Art. 122
 
 1
@@ -4912,9 +5205,9 @@ prélevés pour chaque période fiscale.
 
 La période fiscale correspond à l'exercice commercial.
 
-111) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
+114) Teneur selon L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
 
-55
+57
 
 631.0
 3
@@ -4962,7 +5255,7 @@ Travailleurs
 soumis à l'impôt à
 la source
 
-Art. 127112) 1Les travailleurs sans permis d’établissement, qui sont domiciliés
+Art. 127115) 1Les travailleurs sans permis d’établissement, qui sont domiciliés
 ou en séjour dans le canton au regard du droit fiscal, sont soumis à un impôt à
 la source sur le revenu de leur activité lucrative dépendante. En sont exclus les
 revenus soumis à l’imposition selon la procédure simplifiée de l’article 41a.
@@ -4974,7 +5267,7 @@ d’établissement.
 Prestations
 imposables
 
-Art. 128113)
+Art. 128116)
 
 1
 
@@ -4989,14 +5282,14 @@ a) les revenus provenant d’une activité lucrative dépendante au sens de l’
 en argent dérivant de participations de collaborateur, ainsi que les prestations
 en nature, à l’exception des frais de formation et de formation continue à des
 
-112) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 28 juin 2022 (FO 2022 N° 27)
+115) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 28 juin 2022 (FO 2022 N° 27)
 
 avec effet rétroactif au 1er janvier 2021
-113) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+116) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 
-et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-56
+58
 
 631.0
 fins professionnelles assumés par l’employeur au sens de l’article 20
@@ -5010,7 +5303,7 @@ Calcul de la
 retenue de l’impôt
 à la source
 
-Art. 129114) 1Les retenues d’impôt à la source sont fixées sur la base des
+Art. 129117) 1Les retenues d’impôt à la source sont fixées sur la base des
 barèmes de l’impôt sur le revenu des personnes physiques. Il comprend les
 impôts fédéral, cantonal et communal.
 2
@@ -5045,12 +5338,12 @@ ou de correction rétroactive des salaires ainsi que de prestations fournies ava
 ou après l’engagement ou après son terme.
 6
 
-Art. 130 à 137115)
+Art. 130 à 137118)
 Taxation ordinaire
 ultérieure
 obligatoire
 
-Art. 138116) 1Les personnes imposées à la source en vertu de l’article 127,
+Art. 138119) 1Les personnes imposées à la source en vertu de l’article 127,
 alinéa 1, sont soumises à une taxation ordinaire ultérieure:
 a) si leurs revenus bruts atteignent ou dépassent un certain montant durant une
 année fiscale, ou
@@ -5061,11 +5354,11 @@ finances (DFF) en collaboration avec les cantons et est repris par le Conseil
 d’Etat.
 2
 
-114) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-115) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-116) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+117) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+118) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+119) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-57
+59
 
 631.0
 3
@@ -5090,7 +5383,7 @@ Taxation ordinaire
 ultérieure sur
 demande
 
-Art. 138a117) 1Les personnes imposées à la source en vertu de l’article 127,
+Art. 138a120) 1Les personnes imposées à la source en vertu de l’article 127,
 alinéa 1, qui ne remplissent aucune des conditions fixées à l’article 138, alinéa
 1, peuvent si elles en font la demande, être soumises à une taxation ultérieure
 selon la procédure ordinaire.
@@ -5114,14 +5407,14 @@ L’article 138, alinéas 5 et 6, est applicable.
 
 5
 
-Art. 139 à 141118)
+Art. 139 à 141121)
 Obligations du
 débiteur de la
 prestation
 imposable
 a) en général
 
-Art. 142119) 1Le débiteur de la prestation imposable a l'obligation de prendre
+Art. 142122) 1Le débiteur de la prestation imposable a l'obligation de prendre
 toutes les mesures nécessaires à une perception correcte de l'impôt,
 notamment:
 a) de déterminer l'assujettissement à l'impôt à la source et le barème applicable
@@ -5137,11 +5430,11 @@ e) de délivrer au contribuable une attestation ou un décompte sur le montant d
 l'impôt perçu à la source;
 f) abrogée.
 
-117) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-118) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-119) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+120) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+121) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+122) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-58
+60
 
 631.0
 2
@@ -5153,7 +5446,7 @@ demanderait.
 b) responsabilité;
 commission
 
-Art. 143120) 1Le débiteur de la prestation imposable est responsable du
+Art. 143123) 1Le débiteur de la prestation imposable est responsable du
 paiement de l'impôt à la source.
 Il reçoit une commission de perception dont le Conseil d’Etat fixe le taux et les
 modalités dans les limites de l’article 37, alinéa 3, LHID. Pour les prestations en
@@ -5168,24 +5461,24 @@ Si le débiteur de la prestation imposable ne remplit pas ses obligations,
 l'autorité compétente peut réduire le montant de la commission de perception.
 Si, à défaut de la remise d'un décompte, l'autorité compétente doit procéder à
 une taxation par estimation, la commission de perception est supprimée.
-Art. 144 et 145121)
+Art. 144 et 145124)
 Dispositions
 d’exécution
 
-Art. 146122) Le Conseil d’Etat arrête pour le surplus les dispositions
+Art. 146125) Le Conseil d’Etat arrête pour le surplus les dispositions
 d’exécution nécessaires pour le présent chapitre en se fondant notamment sur
 l’ordonnance du DFF sur l’imposition à la source dans le cadre de l’impôt fédéral
-direct (Ordonnance sur l’imposition à la source, OIS), du 11 avril 2018123).
+direct (Ordonnance sur l’imposition à la source, OIS), du 11 avril 2018126).
 
 CHAPITRE 2
 Personnes physiques qui ne sont ni domiciliées ni en séjour en
 Suisse au regard du droit fiscal et personnes morales qui n’ont ni
-leur siège ni leur administration effective en Suisse124)
+leur siège ni leur administration effective en Suisse127)
 Travailleurs
 soumis à l’impôt à
 la source
 
-Art. 147125) 1Les frontaliers, les résidents à la semaine et les résidents de
+Art. 147128) 1Les frontaliers, les résidents à la semaine et les résidents de
 courte durée domiciliés à l’étranger qui exercent une activité lucrative
 dépendante dans le canton sont soumis à l’impôt à la source sur le revenu de
 leur activité conformément aux articles 128 et 129. En sont exclus les revenus
@@ -5198,23 +5491,23 @@ ou un établissement stable dans le canton; les marins travaillant à bord de
 navires de haute mer sont exemptés de cet impôt.
 2
 
-Art. 148126)
+Art. 148129)
 
-120) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-121) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-122) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-123) RS 642.118.2
-124) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-125) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
-126) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+123) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+124) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+125) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+126) RS 642.118.2
+127) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+128) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+129) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-59
+61
 
 631.0
 Artistes, sportifs et
 conférenciers
 
-Art. 149127) 1S'ils sont domiciliés à l'étranger, les artistes tels que les artistes
+Art. 149130) 1S'ils sont domiciliés à l'étranger, les artistes tels que les artistes
 de théâtre, de cinéma, de radio, de télévision, de spectacles de variétés et les
 musiciens, ainsi que les sportifs et conférenciers, sont soumis à l'impôt à la
 source sur les revenus de leur activité personnelle dans le canton. Il en va de
@@ -5253,12 +5546,12 @@ Si les revenus imposables n’atteignent pas un montant fixé par le Conseil
 d’Etat, l’impôt n’est pas perçu.
 5
 
-Art. 150 et 151128)
+Art. 150 et 151131)
 Organes de
 personnes
 morales
 
-Art. 152129) 1Les personnes domiciliées à l’étranger qui sont membres de
+Art. 152132) 1Les personnes domiciliées à l’étranger qui sont membres de
 l’administration ou de la direction de personnes morales ayant leur siège ou leur
 administration effective dans le canton doivent l’impôt sur les tantièmes, les
 jetons de présence, les indemnités fixes, les participations de collaborateurs et
@@ -5287,13 +5580,13 @@ usufruitières de créances garanties par un gage immobilier ou un nantissement
 sur un immeuble sis dans le canton sont soumises à l'impôt à la source sur les
 intérêts qui leur sont versés.
 
-127) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-128) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
-129) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+130) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+131) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+132) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 
 et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-60
+62
 
 631.0
 2
@@ -5313,7 +5606,7 @@ Bénéficiaires de
 prestations de
 prévoyance
 
-Art. 154130)
+Art. 154133)
 
 1
 
@@ -5350,7 +5643,7 @@ Bénéficiaires de
 participations de
 collaborateur
 
-Art. 154a131) 1Les personnes qui sont domiciliées à l'étranger lorsqu'elles
+Art. 154a134) 1Les personnes qui sont domiciliées à l'étranger lorsqu'elles
 perçoivent des avantages appréciables en argent dérivant d'options de
 collaborateur non négociables (art. 20b, al. 3) sont imposées
 proportionnellement sur cet avantage conformément à l'article 20d.
@@ -5358,11 +5651,11 @@ proportionnellement sur cet avantage conformément à l'article 20d.
 
 Le taux global des impôts cantonal et communal s'élève à 20% de l'avantage
 appréciable en argent.
-Art. 155132)
+Art. 155135)
 Impôts pris en
 considération
 
-Art. 156133) 1L’impôt à la source se substitue aux impôts fédéral, cantonal et
+Art. 156136) 1L’impôt à la source se substitue aux impôts fédéral, cantonal et
 communal sur le revenu de l’activité lucrative perçu selon la procédure ordinaire.
 Aucune déduction ultérieure supplémentaire n’est accordée.
 2
@@ -5370,21 +5663,21 @@ Aucune déduction ultérieure supplémentaire n’est accordée.
 Pour les couples mariés à deux revenus, il est possible de prévoir une
 correction du revenu déterminant pour le taux d’imposition du conjoint.
 
-130) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+133) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 
-et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-131) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
-132) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-133) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+134) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+135) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+136) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-61
+63
 
 631.0
 Taxation ordinaire
 ultérieure sur
 demande
 
-Art. 156a134) 1Les personnes imposées à la source en vertu de l’article 147
+Art. 156a137) 1Les personnes imposées à la source en vertu de l’article 147
 peuvent demander, au plus tard le 31 mars de l’année suivant l’année fiscale
 concernée, une taxation ordinaire ultérieure pour chaque période fiscale dans
 un des cas suivants:
@@ -5406,7 +5699,7 @@ par le DFF en collaboration avec les cantons.
 Taxation ordinaire
 ultérieure d’office
 
-Art. 156b135) 1En cas de situation problématique manifeste, notamment en ce
+Art. 156b138) 1En cas de situation problématique manifeste, notamment en ce
 qui concerne les déductions forfaitaires calculées dans le taux d’imposition à la
 source, l’autorité fiscale peut demander d’office une taxation ordinaire ultérieure
 en faveur ou en défaveur du contribuable.
@@ -5414,13 +5707,13 @@ Le Conseil d’Etat édicte les dispositions d’exécution en se fondant sur le
 conditions telles que définies par le DFF en collaboration avec les cantons.
 2
 
-Art. 157136)
+Art. 157139)
 Obligations du
 débiteur de la
 prestation
 imposable
 
-Art. 158137) 1Le débiteur des prestations imposables a les obligations prévues
+Art. 158140) 1Le débiteur des prestations imposables a les obligations prévues
 à l’article 142, alinéa 1, et reçoit une commission de perception dont le taux et
 les modalités sont fixées par le Conseil d’Etat. L’article 143, alinéa 3, est
 applicable par analogie.
@@ -5430,26 +5723,26 @@ proportionnelle de l’impôt, même si l’avantage appréciable en argent est 
 par une société du groupe à l’étranger.
 2
 
-Art. 159 et 160138)
+Art. 159 et 160141)
 Dispositions
 d’exécution
 
-Art. 161139) Le Conseil d’Etat arrête pour le surplus les dispositions d’exécution
+Art. 161142) Le Conseil d’Etat arrête pour le surplus les dispositions d’exécution
 nécessaires pour le présent chapitre en se fondant notamment sur l’ordonnance
 du DFF sur l’imposition à la source dans le cadre de l’impôt fédéral direct
 (Ordonnance sur l’imposition à la source, OIS), du 11 avril 2018.
-Art. 162 et 163140)
-134) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-135) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-136) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-137) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+Art. 162 et 163143)
+137) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+138) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+139) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+140) Teneur selon L du 4 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
 
-et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-138) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-139) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-140) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+et L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+141) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+142) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+143) Abrogés par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-62
+64
 
 631.0
 CHAPITRE 3
@@ -5472,7 +5765,7 @@ les
 
 relations
 
-Art. 164141) 1Le débiteur de la prestation imposable calcule et prélève l’impôt à
+Art. 164144) 1Le débiteur de la prestation imposable calcule et prélève l’impôt à
 la source comme suit:
 a) pour les travailleurs définis à l’article 127: selon le droit du canton dans lequel
 le travailleur est domicilié ou en séjour au regard du droit fiscal à l’échéance
@@ -5512,7 +5805,7 @@ l’assujettissement.
 Relations
 intercantonales
 
-Art. 165142) 1Le canton compétent pour la taxation selon l’article 164, alinéa 4,
+Art. 165145) 1Le canton compétent pour la taxation selon l’article 164, alinéa 4,
 a droit aux montants d’impôt à la source retenus par d’autres cantons au cours
 de l’année civile. Si le montant d’impôt perçu est trop élevé, la différence est
 remboursée au travailleur; s’il est insuffisant, la différence est réclamée a
@@ -5525,13 +5818,13 @@ judiciaire pour le prélèvement de l’impôt à la source.
 
 Abrogé.
 
-141) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-142) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+144) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+145) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-63
+65
 
 631.0
-Art. 166143)
+Art. 166146)
 
 SEPTIEME PARTIE
 ORGANISATION ET PROCEDURE
@@ -5589,7 +5882,7 @@ réclamation
 Art. 170 L'autorité compétente pour se saisir d'une réclamation est l'autorité
 dont la décision est contestée.
 
-Autorité de recours Art. 171144)
+Autorité de recours Art. 171147)
 
 L'autorité compétente pour se saisir d'un recours est le Tribunal
 
@@ -5597,7 +5890,7 @@ cantonal.
 Autorités en
 matière pénale
 
-Art. 172145) 1Les amendes en matière de soustraction d'impôt et de violation
+Art. 172148) 1Les amendes en matière de soustraction d'impôt et de violation
 des obligations de procédure sont prononcées par l'autorité fiscale.
 2
 
@@ -5609,13 +5902,13 @@ d'impôt
 Art. 173 Le Conseil d'Etat désigne le département chargé d'accorder la remise
 des impôts prévus par la présente loi.
 
-143) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-144) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 27 janvier 2010 (FO 2010 N° 5)
+146) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+147) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 27 janvier 2010 (FO 2010 N° 5)
 
 avec effet au 1er janvier 2011
-145) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+148) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
-64
+66
 
 631.0
 TITRE II
@@ -5623,13 +5916,13 @@ Principes généraux de procédure
 CHAPITRE PREMIER
 Renvoi
 Art. 174 Sous réserve des dispositions qui suivent, la loi sur la procédure et la
-juridiction administratives, du 27 juin 1979146), est applicable.
+juridiction administratives, du 27 juin 1979149), est applicable.
 
 CHAPITRE 2
 Devoirs des autorités
 Récusation
 
-Art. 175147) 1Toute personne appelée à prendre une décision ou à participer de
+Art. 175150) 1Toute personne appelée à prendre une décision ou à participer de
 manière déterminante à l'élaboration d'une décision ou d'un prononcé, en
 application de la présente loi, est tenue de se récuser:
 a) si elle a un intérêt personnel dans l'affaire;
@@ -5660,7 +5953,7 @@ légale fédérale ou cantonale le prévoit expressément.
 3
 
 Au surplus, les articles 20 à 23 de la loi sur le statut de la fonction publique, du
-28 juin 1995148), sont applicables, notamment en ce qui concerne la levée du
+28 juin 1995151), sont applicables, notamment en ce qui concerne la levée du
 secret imposé aux personnes visées à l'alinéa 1.
 4
 
@@ -5672,11 +5965,11 @@ communication est autorisée aux conditions fixées par le Conseil d'Etat.
 Au surplus, le département désigné par le Conseil d'Etat est compétent pour
 établir à quelles conditions la consultation par informatique de données fiscales
 peut être autorisée.
-146) RSN 152.130
-147) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-148) RSN 152.510
+149) RSN 152.130
+150) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+151) RSN 152.510
 
-65
+67
 
 631.0
 Collaboration entre Art. 177 1Les autorités chargées de l'application de la présente loi se prêtent
@@ -5697,7 +5990,7 @@ connaissance des autorités fiscales de l'autre canton.
 Collaboration
 d'autres autorités
 
-Art. 178149) 1Les autorités du canton et des communes communiquent
+Art. 178152) 1Les autorités du canton et des communes communiquent
 gratuitement, sur demande, tous renseignements nécessaires à l'application de
 la présente loi aux autorités chargées de son exécution. Elles peuvent signaler
 spontanément à celles-ci les cas qui pourraient avoir fait l'objet d'une imposition
@@ -5717,8 +6010,8 @@ garder le secret en vertu de dispositions légales spéciales.
 
 L'autorité qui refuse de collaborer est tenue de rendre une décision formelle
 susceptible de recours au sens des articles 26 et suivants de la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 1979150).
-Collaboration avec Art. 178a151)
+procédure et la juridiction administratives (LPJA), du 27 juin 1979153).
+Collaboration avec Art. 178a154)
 d’autres instances
 
 1
@@ -5744,11 +6037,11 @@ a) récolter les informations nécessaires à l'examen du droit aux prestations;
 b) statuer sur le droit aux prestations;
 c) verser des prestations;
 
-149) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-150) RSN 152.130
-151) Introduit par L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+152) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+153) RSN 152.130
+154) Introduit par L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
-66
+68
 
 631.0
 d) statuer sur le remboursement des prestations;
@@ -5758,7 +6051,7 @@ e) procéder au recouvrement des prestations remboursables.
 La communication est simultanément adressée à l'autorité cantonale de
 surveillance de l'instance concernée.
 Transmission de
-Art. 178b152) 1Les autorités chargées de l'application de la présente loi et
+Art. 178b155) 1Les autorités chargées de l'application de la présente loi et
 documents fiscaux l'entité de l'administration cantonale chargée de procéder au recouvrement des
 aux fins de
 créances de l'Etat sont autorisées à transmettre à une tierce entité, publique ou
@@ -5815,9 +6108,9 @@ contribuable que si elle lui a donné connaissance, oralement ou par écrit, du
 contenu essentiel de la pièce et qu'elle lui a au surplus permis de s'exprimer et
 d'apporter ses propres moyens de preuve.
 
-152) Introduit par L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+155) Introduit par L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
 
-67
+69
 
 631.0
 4
@@ -5861,7 +6154,7 @@ autorisée à recevoir le courrier, toute notification doit être adressée aux 
 
 Les notifications doivent être adressées à chaque époux lorsqu'ils vivent
 séparés de fait ou de droit.
-Art. 184153)
+Art. 184156)
 
 CHAPITRE 5
 Délais
@@ -5890,9 +6183,9 @@ La prescription ne commence pas à courir ou est suspendue:
 
 a) pendant les procédures de réclamation et de recours;
 
-153) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+156) Abrogé par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-68
+70
 
 631.0
 b) aussi longtemps que la créance d'impôt est garantie par des sûretés ou que
@@ -5970,7 +6263,7 @@ Art. 190 1Les contribuables sont invités, par publication officielle ou par l'e
 d'un formulaire, à remplir et à déposer une déclaration d'impôt. Les
 contribuables qui n'ont pas reçu de formulaire doivent en demander un à
 l'autorité fiscale.
-69
+71
 
 631.0
 2
@@ -6005,7 +6298,7 @@ restructuration au sens de l'article 88, sont aussi tenus de déposer une
 déclaration d'impôt.
 b) annexes
 
-Art. 191154) 1Les personnes physiques doivent joindre à leur déclaration
+Art. 191157) 1Les personnes physiques doivent joindre à leur déclaration
 notamment:
 a) les certificats de salaire signés par l'employeur concernant tous les revenus
 provenant d'une activité lucrative dépendante;
@@ -6038,9 +6331,9 @@ Sur demande de l'autorité de taxation, il doit notamment fournir des
 renseignements oraux ou écrits, présenter ses livres comptables, les pièces
 justificatives et autres attestations, ainsi que les pièces concernant ses relations
 d'affaires.
-154) Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1 er janvier 2016
+157) Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet rétroactif au 1er janvier 2016
 
-70
+72
 
 631.0
 3
@@ -6051,7 +6344,7 @@ pièces justificatives en relation avec leur activité.
 d) représentation
 obligatoire
 
-Art. 192a155) 1L’autorité fiscale peut exiger du contribuable qui a son domicile
+Art. 192a158) 1L’autorité fiscale peut exiger du contribuable qui a son domicile
 ou son siège à l’étranger, ainsi que de celui qui est absent de son domicile suisse
 pour une longue durée, qu’il désigne un représentant en Suisse.
 L’hoirie considérée comme contribuable doit désigner un représentant en
@@ -6097,7 +6390,7 @@ sa part, ses droits et ses revenus.
 Informations de
 tiers
 
-Art. 195156) 1Pour chaque période fiscale, une attestation doit être remise
+Art. 195159) 1Pour chaque période fiscale, une attestation doit être remise
 gratuitement à l'autorité fiscale par:
 a) les personnes morales, sur les prestations versées aux membres de
 l'administration ou d'autres organes; les fondations, en outre, sur les
@@ -6106,12 +6399,12 @@ b) les institutions de prévoyance professionnelle et de la prévoyance individu
 liée, sur les prestations fournies à leurs preneurs de prévoyance ou
 bénéficiaires (art. 25, al. 2) au plus tard trente jours avant le paiement;
 
-155) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-156) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008 et L du 4
+158) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+159) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008 et L du 4
 
-novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er janvier 2013
+novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1er janvier 2013
 
-71
+73
 
 631.0
 c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui
@@ -6123,7 +6416,7 @@ les membres de son personnel pendant l'année de calcul; ils doivent indiquer
 sur ces documents les cotisations versées pour leurs travailleurs à des
 institutions de prévoyance professionnelle régies par la loi fédérale sur la
 prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin
-1982157), ou selon des formes de prévoyance assimilées par le Conseil
+1982160), ou selon des formes de prévoyance assimilées par le Conseil
 fédéral à cette prévoyance professionnelle, dans la mesure où elles ont été
 déduites du salaire;
 e) les employeurs qui accordent des participations de collaborateur à leurs
@@ -6158,7 +6451,7 @@ contenu.
 Expertise et
 inspection
 
-Art. 197158) 1L'autorité fiscale peut ordonner des expertises, procéder à des
+Art. 197161) 1L'autorité fiscale peut ordonner des expertises, procéder à des
 inspections et examiner sur place les comptes et les pièces justificatives.
 2
 
@@ -6190,10 +6483,10 @@ Transmission
 électronique de
 données
 
-157) RS 831.40
-158) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+160) RS 831.40
+161) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
 
-72
+74
 
 631.0
 Art. 198 L'autorité fiscale veille à ce que l'échange électronique de données
@@ -6230,7 +6523,7 @@ CHAPITRE 3
 Réclamation
 Conditions
 
-Art. 201159) 1Le contribuable peut adresser à l'autorité fiscale une réclamation
+Art. 201162) 1Le contribuable peut adresser à l'autorité fiscale une réclamation
 écrite contre la décision de taxation définitive dans les trente jours qui suivent
 sa notification.
 2
@@ -6260,9 +6553,9 @@ Passé le délai de trente jours, une réclamation tardive n'est recevable que s
 contribuable établit qu'ensuite de service militaire, de service civil, de maladie,
 d'absence du pays ou d'autres motifs sérieux, il a été empêché de présenter sa
 
-159) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1er janvier 2008
+162) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
 
-73
+75
 
 631.0
 réclamation en temps utile et qu'il l'a déposée dans les trente jours après la fin
@@ -6334,13 +6627,13 @@ et requérir les services d'un ou plusieurs experts.
 
 Si une vision locale est jugée nécessaire, le propriétaire est avisé au moins dix
 jours à l'avance de la date à laquelle cette vision aura lieu.
-74
+76
 
 631.0
 Révision
 intermédiaire
 
-Art. 209160) 1L'autorité fiscale procède chaque année, conformément à l'article
+Art. 209163) 1L'autorité fiscale procède chaque année, conformément à l'article
 208, à la révision de l'estimation cadastrale des immeubles qui ont changé de
 valeur par suite de construction nouvelle, de transformation, de rénovation, de
 démolition ou de réalisation à une valeur qui s'écarte de plus de 20% de
@@ -6395,23 +6688,23 @@ Le fichier immobilier est public; les renseignements et la délivrance d'extrait
 sont soumis à un émolument fixé par le Conseil d'Etat.
 
 TITRE VI
-Procédure en cas de perception de l'impôt à la source161)
+Procédure en cas de perception de l'impôt à la source164)
 Obligations de
 procédure
-160) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
-161) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+163) Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+164) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-75
+77
 
 631.0
-Art. 212162) Le contribuable et le débiteur des prestations imposables doivent,
+Art. 212165) Le contribuable et le débiteur des prestations imposables doivent,
 sur demande de l’autorité fiscale, donner tous renseignements oraux et écrits
 sur les éléments déterminants pour la perception de l’impôt à la source. Les
 articles 190 à 198 s’appliquent par analogie.
 Représentation
 obligatoire
 
-Art. 212a163) 1Le contribuable qui a son domicile ou son siège à l’étranger doit
+Art. 212a166) 1Le contribuable qui a son domicile ou son siège à l’étranger doit
 désigner un représentant en Suisse.
 2
 
@@ -6426,7 +6719,7 @@ perçu selon la procédure ordinaire. L’article 202, alinéa 3 est applicable 
 analogie.
 Décision
 
-Art. 212b164) 1Le contribuable peut, jusqu’au 31 mars de l’année fiscale qui suit
+Art. 212b167) 1Le contribuable peut, jusqu’au 31 mars de l’année fiscale qui suit
 l’échéance de la prestation, exiger que l’autorité fiscale rende une décision
 relative à l’existence et l’étendue de l’assujettissement:
 a) s’il conteste l’impôt à la source indiqué sur l’attestation mentionnée à l’article
@@ -6446,7 +6739,7 @@ Paiement
 complémentaire et
 restitution d'impôt
 
-Art. 213165) 1Lorsque le débiteur de la prestation imposable a opéré une
+Art. 213168) 1Lorsque le débiteur de la prestation imposable a opéré une
 retenue insuffisante ou n'en a effectué aucune, l'autorité de taxation l'oblige à
 s'acquitter de l'impôt qui n'a pas été retenu. Le droit du débiteur de se retourner
 contre le contribuable est réservé.
@@ -6464,16 +6757,16 @@ contribuable à acquitter l’impôt à la source dû.
 Répartition et
 décompte
 
-Art. 214166) 1L’autorité fiscale répartit périodiquement le produit de l’impôt à la
+Art. 214169) 1L’autorité fiscale répartit périodiquement le produit de l’impôt à la
 source entre la Confédération, les cantons et les communes concernées.
 
-162) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
-163) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-164) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 165) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-166) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+166) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+167) Introduit par L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+168) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1er janvier 2021
+169) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
 
-76
+78
 
 631.0
 Le Conseil d’Etat fixe la clé de répartition de l’impôt perçu à la source compte
@@ -6482,7 +6775,7 @@ tenu des coefficients applicables à l’impôt cantonal et aux impôts communau
 
 Décision et renvoi
 
-Art. 215167) 1L’intéressé peut s’opposer à une décision en matière d’imposition
+Art. 215170) 1L’intéressé peut s’opposer à une décision en matière d’imposition
 à la source par la voie de la réclamation.
 Pour le surplus, les dispositions relatives à la taxation ordinaire s’appliquent par
 analogie.
@@ -6495,10 +6788,10 @@ l’impôt à la source repose aussi bien sur le droit fédéral que cantonal.
 TITRE VII
 Procédure de recours
 CHAPITRE PREMIER
-Recours devant le Tribunal cantonal168)
+Recours devant le Tribunal cantonal171)
 Principe
 
-Art. 216169) 1Sous réserve de l'article 242, le contribuable peut interjeter
+Art. 216172) 1Sous réserve de l'article 242, le contribuable peut interjeter
 recours contre les décisions sur réclamation et les autres décisions prises par
 l'autorité fiscale auprès du Tribunal cantonal.
 2
@@ -6507,7 +6800,7 @@ Le délai de recours est de trente jours à compter de la notification de la dé
 
 Médiation
 
-Art. 216a170) 1En tout état de cause, d'office ou sur demande, le juge chargé
+Art. 216a173) 1En tout état de cause, d'office ou sur demande, le juge chargé
 de l'instruction de l'affaire peut citer le contribuable et l'autorité fiscale dont la
 décision est contestée ainsi que leurs mandataires pour tenter d'aboutir à un
 accord entre parties.
@@ -6517,7 +6810,7 @@ En cas d'accord, le procès-verbal d'audience vaut jugement.
 
 Jugement
 
-Art. 216b171) 1Le Tribunal cantonal rend un jugement motivé et le notifie au
+Art. 216b174) 1Le Tribunal cantonal rend un jugement motivé et le notifie au
 contribuable et à l'autorité fiscale dont la décision est contestée.
 2
 
@@ -6527,36 +6820,36 @@ cause devant l'autorité fiscale dont la décision est attaquée.
 
 L'autorité fiscale dont la décision a été annulée est liée par les considérants et
 le dispositif du jugement.
-Art. 216c172)
-Autres dispositions Art. 216d173)
+Art. 216c175)
+Autres dispositions Art. 216d176)
 légales
 
 Au surplus, la procédure de recours est régie par la loi sur la
 procédure et la juridiction administratives (LPJA), du 27 juin 1979.
 
-167) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
-168) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-169) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 4 novembre 2008 (FO 2008 N°52)
+170) Teneur selon L du 28 juin 2022 (FO 2022 N° 27) avec effet rétroactif au 1 er janvier 2021
+171) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+172) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 4 novembre 2008 (FO 2008 N°52)
 
 et L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-170) Introduit par L du 3 octobre 2000 (FO 2000 N° 77) et modifié par L du 27 janvier 2010 (FO
+173) Introduit par L du 3 octobre 2000 (FO 2000 N° 77) et modifié par L du 27 janvier 2010 (FO
 
 2010 N° 5) avec effet au 1er janvier 2011
-171) Introduit par L du 3 octobre 2000 (FO 2000 N° 77) et modifié par L du 27 janvier 2010 (FO
+174) Introduit par L du 3 octobre 2000 (FO 2000 N° 77) et modifié par L du 27 janvier 2010 (FO
 
 2010 N° 5) avec effet au 1er janvier 2011
-172) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-173) Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
+175) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+176) Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
 
-77
+79
 
 631.0
-CHAPITRE 2174)
-Art. 216e175)
+CHAPITRE 2177)
+Art. 216e178)
 
 CHAPITRE 3
 Recours devant le Tribunal fédéral
-Art. 216f176) 1Dans les limites du droit fédéral, le contribuable et l'autorité fiscale
+Art. 216f179) 1Dans les limites du droit fédéral, le contribuable et l'autorité fiscale
 dont la décision est contestée peuvent interjeter recours au Tribunal fédéral
 contre le jugement du Tribunal cantonal.
 
@@ -6603,13 +6896,13 @@ le prononcé antérieur.
 Au surplus, les dispositions relatives à la procédure suivie lors de la décision
 ou du prononcé antérieur sont applicables.
 
-174) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-175) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-176) Introduit par L du 3 octobre 2000 (FO 2000 N° 77) et modifié par L du 27 janvier 2010 (FO
+177) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+178) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+179) Introduit par L du 3 octobre 2000 (FO 2000 N° 77) et modifié par L du 27 janvier 2010 (FO
 
 2010 N° 5) avec effet au 1er janvier 2011
 
-78
+80
 
 631.0
 CHAPITRE 2
@@ -6627,7 +6920,7 @@ Rappel d'impôt
 Rappel d'impôt
 ordinaire
 
-Art. 221177) 1Lorsque des moyens de preuve ou des faits inconnus jusque-là de
+Art. 221180) 1Lorsque des moyens de preuve ou des faits inconnus jusque-là de
 l'autorité fiscale lui permettent d'établir qu'une taxation n'a pas été effectuée,
 alors qu'elle aurait dû l'être, ou qu'une taxation entrée en force est incomplète
 ou qu'une taxation non effectuée ou incomplète est due à un crime ou à un délit
@@ -6656,7 +6949,7 @@ Le droit de procéder au rappel de l'impôt s'éteint quinze ans après la fin d
 période fiscale à laquelle il se rapporte.
 Procédure
 
-Art. 223178) 1Le contribuable doit être avisé par écrit de l'ouverture d'une
+Art. 223181) 1Le contribuable doit être avisé par écrit de l'ouverture d'une
 procédure en rappel d'impôt.
 1bis
 
@@ -6674,17 +6967,17 @@ héritiers.
 Au surplus, les dispositions concernant les principes généraux de procédure,
 les procédures de taxation et de recours s'appliquent par analogie.
 
-177) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011
-178) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+180) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+181) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
 
-79
+81
 
 631.0
 Rappel d'impôt
 simplifié pour les
 héritiers
 
-Art. 223a179) 1Chacun des héritiers a droit, indépendamment des autres, au
+Art. 223a182) 1Chacun des héritiers a droit, indépendamment des autres, au
 rappel d’impôt simplifié sur les éléments de la fortune et du revenu soustraits
 par le défunt, à condition:
 a) qu’aucune autorité fiscale n’ait connaissance de la soustraction d’impôt;
@@ -6710,7 +7003,7 @@ CHAPITRE PREMIER
 Échéances
 Termes
 
-Art. 224180) 1Les impôts périodiques ordinaires des personnes physiques sont
+Art. 224183) 1Les impôts périodiques ordinaires des personnes physiques sont
 échus au cours de la période fiscale; ceux des personnes morales sont échus
 l'année au cours de laquelle la période fiscale prend fin.
 2
@@ -6740,12 +7033,12 @@ dispositions en vue de son départ;
 b) lors de la réquisition de la radiation du registre du commerce d'une personne
 morale assujettie à l'impôt;
 
-179) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
-180) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 27 mars 2019 (FO 2019 N° 15)
+182) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+183) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 27 mars 2019 (FO 2019 N° 15)
 
 avec effet au 1er janvier 2020
 
-80
+82
 
 631.0
 c) dès qu'un contribuable étranger cesse d'avoir une entreprise ou une
@@ -6818,7 +7111,7 @@ intermédiaire
 Art. 230 1Il peut être établi un décompte intermédiaire pour les impôts
 périodiques ordinaires lors de chaque période fiscale.
 
-81
+83
 
 631.0
 2
@@ -6906,7 +7199,7 @@ compensés avec des décomptes intermédiaires ou finaux.
 Lorsque des montants d'impôt perçus auprès de contribuables mariés faisant
 ménage commun doivent être remboursés après leur divorce ou leur séparation
 de droit ou de fait, le remboursement est effectué par moitié à chacun d'eux. Les
-82
+84
 
 631.0
 montants remboursés peuvent être compensés soit avec des décomptes
@@ -6929,7 +7222,7 @@ Les montants payés en trop sont restitués avec un intérêt rémunératoire.
 
 Taux d'intérêt
 
-Art. 239181) 1Le Conseil d'Etat fixe pour chaque année les taux d'intérêts
+Art. 239184) 1Le Conseil d'Etat fixe pour chaque année les taux d'intérêts
 compensatoires et rémunératoires.
 1bis
 
@@ -6976,20 +7269,20 @@ introduite sans sommation préalable.
 Dans la procédure de poursuite, les décisions et prononcés de taxation des
 autorités chargées de l'application de la présente loi, qui sont entrés en force,
 sont assimilés aux jugements exécutoires au sens de l'article 80 de la loi
-fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889182).
+fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889185).
 5
 
 Les frais de perception sont à la charge du débiteur.
 
-181) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
-182) RS 281.1
+184) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
+185) RS 281.1
 
-83
+85
 
 631.0
 CHAPITRE 3
 Remise de l'impôt
-Art. 242183) 1Le contribuable peut se voir remettre tout ou partie de l'impôt dû,
+Art. 242186) 1Le contribuable peut se voir remettre tout ou partie de l'impôt dû,
 des intérêts ou des frais de poursuite si, par suite de circonstances
 indépendantes de sa volonté, il est tombé dans le dénuement et ne pourrait les
 payer sans que cela entraîne pour lui des conséquences très dures.
@@ -7026,7 +7319,7 @@ CHAPITRE 5
 Garanties
 Sûretés
 
-Art. 244184) 1Si le contribuable n'a pas de domicile en Suisse ou que les droits
+Art. 244187) 1Si le contribuable n'a pas de domicile en Suisse ou que les droits
 du fisc paraissent menacés, l'autorité fiscale peut exiger des sûretés en tout
 temps et avant même que le montant de l'impôt ne soit fixé par une décision
 entrée en force: la demande de sûretés indique le montant à garantir; elle est
@@ -7048,12 +7341,12 @@ La demande de sûretés peut faire l'objet d'un recours auprès du Tribunal
 cantonal, au sens de la LPJA, lequel ne suspend pas l'exécution de la demande
 de sûretés.
 
-183) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N° 5)
+186) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N° 5)
 
 avec effet au 1er janvier 2011
-184) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+187) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
-84
+86
 
 631.0
 Séquestre
@@ -7089,7 +7382,7 @@ retirée dès que l'impôt est acquitté, que des sûretés sont fournies, ou qu
 décision définitive et exécutoire de l'autorité compétente établit que la créance
 fiscale contestée n'est pas fondée. Un recours peut être interjeté contre le refus
 de l'autorité fiscale cantonale de retirer son opposition.
-Hypothèque légale Art. 247185)
+Hypothèque légale Art. 247188)
 
 1
 
@@ -7097,7 +7390,7 @@ La part des impôts sur le revenu et la fortune, sur le bénéfice et le
 capital, qui se rapporte à des immeubles, de même que l'impôt foncier et l'impôt
 sur les gains immobiliers, peuvent être garantis par une hypothèque légale
 inscrite au registre foncier au sens des articles 836 du code civil suisse et 99 de
-la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars 1910186).
+la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars 1910189).
 2
 
 En cas d'aliénation d'un immeuble, les parties à la transaction peuvent
@@ -7126,10 +7419,10 @@ vendeurs ou des acheteurs le versement de 3% du prix d'achat au titre de
 sûretés garantissant le paiement des impôts dus en raison de l'activité
 d'intermédiaire.
 
-185) Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
-186) RSN 211.1
+188) Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
+189) RSN 211.1
 
-85
+87
 
 631.0
 HUITIEME PARTIE
@@ -7161,7 +7454,7 @@ Soustraction d'impôt
 Soustraction
 consommée
 
-Art. 250187) 1Le contribuable qui, intentionnellement ou par négligence, fait en
+Art. 250190) 1Le contribuable qui, intentionnellement ou par négligence, fait en
 sorte qu'une taxation ne soit pas effectuée alors qu'elle devrait l'être, ou qu'une
 taxation entrée en force soit incomplète,
 celui qui, tenu de percevoir un impôt à la source, ne le retient pas ou ne retient
@@ -7184,9 +7477,9 @@ b) qu’il collabore sans réserve avec l’administration pour déterminer les
 éléments de la fortune et du revenu soustraits;
 c) qu’il s’efforce d’acquitter le rappel d’impôt dû.
 
-187) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011
+190) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
 
-86
+88
 
 631.0
 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au
@@ -7211,7 +7504,7 @@ Instigation,
 complicité,
 participation
 
-Art. 252188) 1Celui qui, intentionnellement, incite à une soustraction d'impôt, y
+Art. 252191) 1Celui qui, intentionnellement, incite à une soustraction d'impôt, y
 prête son assistance, la commet en qualité de représentant du contribuable ou
 y participe sera puni d'une amende fixée indépendamment de la peine encourue
 par le contribuable. En outre, il répond solidairement de l'impôt soustrait.
@@ -7225,8 +7518,8 @@ et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilit
 solidaire est supprimée.
 3
 
-Art. 253189)
-Responsabilité des Art. 254190) 1Le contribuable marié qui vit en ménage commun avec son
+Art. 253192)
+Responsabilité des Art. 254193) 1Le contribuable marié qui vit en ménage commun avec son
 époux en cas de
 conjoint ne répond que de la soustraction des éléments imposables qui lui sont
 soustraction
@@ -7241,7 +7534,7 @@ Personnes
 morales
 a) en général
 
-Art. 255191) 1Lorsque des obligations de procédure ont été violées, qu'une
+Art. 255194) 1Lorsque des obligations de procédure ont été violées, qu'une
 soustraction ou une tentative de soustraction d'impôt a été commise au profit
 d'une personne morale, celle-ci est passible d'une amende.
 2
@@ -7261,18 +7554,18 @@ personnalité juridique.
 b) dénonciation
 spontanée
 
-Art. 255a192) 1Lorsqu’une personne morale assujettie à l’impôt dénonce
+Art. 255a195) 1Lorsqu’une personne morale assujettie à l’impôt dénonce
 spontanément et pour la première fois une soustraction d’impôt commise dans
 son exploitation commerciale, il est renoncé à la poursuite pénale (dénonciation
 spontanée non punissable), à condition:
 
-188) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
-189) Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
-190) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011
 191) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
-192) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+192) Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 er janvier 2008
+193) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+194) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+195) Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
 
-87
+89
 
 631.0
 a) qu’aucune autorité fiscale n’en ait connaissance;
@@ -7318,7 +7611,7 @@ CHAPITRE 3
 Procédure
 En général
 
-Art. 256193) 1L'instruction terminée, l'autorité fiscale rend une décision, qui est
+Art. 256196) 1L'instruction terminée, l'autorité fiscale rend une décision, qui est
 notifiée par écrit à l'intéressé.
 2
 
@@ -7336,18 +7629,18 @@ Art. 257 Les amendes prononcées pour des violations d'obligations de
 procédure peuvent être communiquées avec la décision de taxation et sans que
 le contribuable ait été entendu au préalable.
 
-193) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
+196) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
 
 L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 
-88
+90
 
 631.0
 En cas de
 soustraction
 d'impôt
 
-Art. 258194) 1L'ouverture d'une procédure pénale pour soustraction d'impôt est
+Art. 258197) 1L'ouverture d'une procédure pénale pour soustraction d'impôt est
 communiquée par écrit à la personne concernée. Celle-ci est invitée à
 s'exprimer sur les griefs retenus à son encontre et informée de son droit de
 refuser de déposer et de collaborer.
@@ -7374,7 +7667,7 @@ pénale ou qu'elle a considérablement compliqué ou ralenti l'instruction.
 
 CHAPITRE 4
 Prescription de la poursuite pénale
-Art. 259195)
+Art. 259198)
 
 1
 
@@ -7397,7 +7690,7 @@ La prescription ne court plus si une décision a été rendue par l’autorité 
 
 CHAPITRE 5
 Perception et prescription des amendes et des frais
-Art. 260196) 1Les amendes et les frais résultant de la procédure pénale sont
+Art. 260199) 1Les amendes et les frais résultant de la procédure pénale sont
 perçus selon les articles 232, alinéa 3, 235 et 240 à 246.
 S’agissant des amendes, l’article 242 demeure réservé.
 
@@ -7406,11 +7699,11 @@ S’agissant des amendes, l’article 242 demeure réservé.
 
 La perception des amendes et des frais se prescrit par cinq ans à compter de
 l’entrée en force de la taxation.
-194) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
-195) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-196) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+197) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
+198) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
+199) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 
-89
+91
 
 631.0
 La suspension et l’interruption de la prescription sont régies par l’article 186,
@@ -7425,7 +7718,7 @@ TITRE II
 Délits
 Usage de faux
 
-Art. 261197) 1Celui qui, dans le but de commettre une soustraction d’impôt au
+Art. 261200) 1Celui qui, dans le but de commettre une soustraction d’impôt au
 sens des articles 250 à 252, fait usage de titres faux, falsifiés ou inexacts quant
 à leur contenu, tels que des livres comptables, des bilans, des comptes de
 résultat ou des certificats de salaire et autres attestations de tiers dans le
@@ -7446,7 +7739,7 @@ disposition s'applique également aux cas visés aux articles 252, alinéa 3, et
 Détournement de
 l'impôt à la source
 
-Art. 262198) 1Celui qui, tenu de percevoir l’impôt à la source, détourne les
+Art. 262201) 1Celui qui, tenu de percevoir l’impôt à la source, détourne les
 montants reçus à son profit ou à celui d’un tiers est puni d’une peine privative
 de liberté de trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis
 peut être assortie d’une amende de 10.000 francs au plus.
@@ -7466,7 +7759,7 @@ articles 252, alinéa 3, et 255a, alinéas 3 et 4.
 Procédure et
 exécution
 
-Art. 263199)
+Art. 263202)
 
 1
 
@@ -7475,24 +7768,24 @@ L'autorité fiscale dénonce le délit fiscal au ministère public.
 2
 
 Pour le surplus, les dispositions du code de procédure pénale suisse (CPP), du
-5 octobre 2007200), sont applicables.
+5 octobre 2007203), sont applicables.
 Prescription de la
 poursuite pénale
 
-Art. 264201) 1La poursuite pénale des délits fiscaux se prescrit par quinze ans
+Art. 264204) 1La poursuite pénale des délits fiscaux se prescrit par quinze ans
 à compter du jour où l’auteur a commis sa dernière infraction.
 
-197) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1er janvier 2011 et
+200) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
 
 L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-198) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
+201) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011 et
 
-L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
-199) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-200) RS 312.0
-201) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+202) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+203) RS 312.0
+204) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 
-90
+92
 
 631.0
 2
@@ -7502,7 +7795,7 @@ avant l’échéance du délai de prescription.
 Code pénal
 neuchâtelois
 
-Art. 265 Les dispositions générales du code pénal neuchâtelois202) sont
+Art. 265 Les dispositions générales du code pénal neuchâtelois205) sont
 applicables, sous réserve des prescriptions contraires de la présente loi.
 
 NEUVIEME PARTIE
@@ -7520,7 +7813,7 @@ CHAPITRE 2
 Impôts ordinaires
 Bases de taxation
 
-Art. 267203) 1Les impôts communaux sur le revenu et la fortune ainsi que sur le
+Art. 267206) 1Les impôts communaux sur le revenu et la fortune ainsi que sur le
 bénéfice et le capital sont prélevés sur les mêmes bases que les impôts
 cantonaux.
 2
@@ -7540,7 +7833,7 @@ communal.
 b) personnes
 morales
 
-Art. 269204)
+Art. 269207)
 
 Relations
 intercommunales
@@ -7548,7 +7841,7 @@ a) répartition de la
 matière
 imposable
 
-Art. 270205) 1Lorsqu'un contribuable remplit simultanément les conditions
+Art. 270208) 1Lorsqu'un contribuable remplit simultanément les conditions
 d'assujettissement dans plusieurs communes, ses éléments de revenu et de
 fortune ou de bénéfice et de capital sont répartis selon les règles du droit fédéral
 tendant à éviter la double imposition intercantonale.
@@ -7560,14 +7853,14 @@ résidant dans le canton sont toutefois imposables:
 a) au lieu de leur dernier domicile, si elles sont placées dans un établissement
 d'éducation, un hospice, un hôpital ou une maison de détention;
 
-202) RSN 312.0
-203) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
-204) Abrogé par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
-205) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 6 novembre 2012 (RSN 213.32;
+205) RSN 312.0
+206) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
+207) Abrogé par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014
+208) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 6 novembre 2012 (RSN 213.32;
 
 FO 2012 N° 46) avec effet au 1er janvier 2013
 
-91
+93
 
 631.0
 b) au lieu de leur résidence, dans les autres cas.
@@ -7602,7 +7895,7 @@ CHAPITRE 3
 Impôts extraordinaires
 Impôt foncier
 
-Art. 273206) 1Les communes peuvent prélever chaque année un impôt sur les
+Art. 273209) 1Les communes peuvent prélever chaque année un impôt sur les
 immeubles ou parts d'immeubles estimés à la valeur cadastrale, sans aucune
 déduction des dettes, et qui appartiennent:
 a) aux institutions de prévoyance mentionnées à l’article 81, alinéa 1, lettre d,
@@ -7636,12 +7929,12 @@ plusieurs tranches.
 
 La perception incombe à l'autorité fiscale cantonale.
 
-206) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 7 décembre 2016 (FO 2016 N° 51)
+209) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 7 décembre 2016 (FO 2016 N° 51)
 
 avec effet au 1er janvier 2017 et L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier
 2020
 
-92
+94
 
 631.0
 3
@@ -7677,7 +7970,7 @@ désigné par le Conseil d'Etat, après consultation de la commune.
 Infractions fiscales
 et dénonciation
 
-Art. 280207) 1L'autorité fiscale cantonale est compétente pour prononcer des
+Art. 280210) 1L'autorité fiscale cantonale est compétente pour prononcer des
 amendes en matière de soustraction d'impôts communaux.
 2
 
@@ -7716,18 +8009,18 @@ l'adaptation des tranches d'impôt.
 Les revenus extraordinaires réalisés durant l'année civile 2000 ou lors d'un
 exercice clos au cours de cette année sont soumis à un impôt annuel entier, au
 taux applicable à ces seuls revenus, mais au minimum au taux déterminant pour
-207) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2012
+210) Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2012
 
-93
+95
 
 631.0
 la dernière taxation ordinaire de la période 2000; l'article 46 de la loi sur les
-contributions directes, du 9 juin 1964208), est réservé. Les charges qui sont en
+contributions directes, du 9 juin 1964211), est réservé. Les charges qui sont en
 rapport immédiat avec l'acquisition des revenus extraordinaires peuvent être
 déduites; il en va de même des pertes encore reportables, à condition qu'elles
 soient supérieures aux autres revenus réalisés en 2000. Les déductions sociales
 prévues aux articles 29 et 29a de la loi sur les contributions directes, du 9 juin
-1964209), ne sont pas octroyées.
+1964212), ne sont pas octroyées.
 4
 
 Sont en particulier considérés comme revenus extraordinaires:
@@ -7778,10 +8071,10 @@ professionnelle
 
 le 1er janvier 2002, sont imposables comme il suit:
 
-208) RLN III 407
-209) RLN III 407
+211) RLN III 407
+212) RLN III 407
 
-94
+96
 
 631.0
 a) à raison de trois cinquièmes, si les prestations (telles que dépôts, cotisations,
@@ -7852,7 +8145,7 @@ fondée avant le 1er janvier 1995 sont réduits de 75% si la société est disso
 
 Les impôts cantonal et communal sur l'excédent de liquidation obtenu par
 l'actionnaire sont réduits dans la même proportion.
-95
+97
 
 631.0
 3
@@ -7910,7 +8203,7 @@ droit, dans la mesure où le nouveau droit n'est pas plus favorable.
 
 CHAPITRE 5
 Taxe foncière communale
-Art. 290210) 1Durant les années 2001, 2002, 2003 et 2004, les communes
+Art. 290213) 1Durant les années 2001, 2002, 2003 et 2004, les communes
 peuvent prélever une taxe foncière annuelle auprès des personnes physiques
 et des personnes morales.
 2
@@ -7918,9 +8211,9 @@ et des personnes morales.
 La taxe ne peut être prélevée que si le coefficient de l'impôt communal est égal
 ou supérieur au coefficient de l'impôt cantonal dû par les personnes physiques.
 
-210) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
+213) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
 
-96
+98
 
 631.0
 3
@@ -7947,50 +8240,50 @@ Procédure
 
 Art. 292 Les règles de procédure s'appliquent dès l'entrée en vigueur de la
 présente loi aux instances encore pendantes.
-Art. 293211)
+Art. 293214)
 
 TITRE II
 Abrogation et modification du droit en vigueur
 Abrogation
 
-Art. 294212) Sont abrogés:
+Art. 294215) Sont abrogés:
 a) la loi sur les contributions directes, du 9 juin 1964, à l'exception des articles
 46, 166, 167, 168 et 169 qui seront abrogés avec effet au 1er janvier 2005;
-b) la loi instituant un impôt sur les gains immobiliers, du 20 novembre 1991213);
+b) la loi instituant un impôt sur les gains immobiliers, du 20 novembre 1991216);
 c) la loi sur les contributions directes dues par les personnes morales et
 instituant un impôt à la source, du 3 octobre 1994, à l'exception des articles
 57 et 107 qui sont abrogés avec effet au 1er janvier 2005.
-d) l'article 20 de la loi sur l'aide aux institutions de santé, du 25 mars 1996214);
+d) l'article 20 de la loi sur l'aide aux institutions de santé, du 25 mars 1996217);
 e) le décret portant non-compensation de la progression à froid, du 23 juin
-1999215);
+1999218);
 f) la loi instaurant un barème unique de référence en matière d'impôt sur le
-revenu et la fortune des personnes physiques, du 23 juin 1999216).
+revenu et la fortune des personnes physiques, du 23 juin 1999219).
 
 Modification
 
 Art. 295 Les articles des lois suivantes sont modifiés:
 a) loi concernant la perception de droits de mutation sur les transferts
-immobiliers, du 20 novembre 1991217):
+immobiliers, du 20 novembre 1991220):
 
-211) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-212) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
-213) RLN XVI 196
-214) RSN 802.10
-215) FO 1999 N° 50
-216) FO 1999 N° 50
-217) RSN 635.0
+214) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+215) Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
+216) RLN XVI 196
+217) RSN 802.10
+218) FO 1999 N° 50
+219) FO 1999 N° 50
+220) RSN 635.0
 
-97
+99
 
 631.0
 Art. 2, al. 2, abrogé.
-Art. 24218)
-b) loi concernant l'introduction du code civil suisse, du 22 mars 1910219):
-Art. 99, al. 1220)
+Art. 24221)
+b) loi concernant l'introduction du code civil suisse, du 22 mars 1910222):
+Art. 99, al. 1223)
 c) loi d'introduction de la loi fédérale sur la constitution de réserves de crise
-bénéficiant d'allégements fiscaux, du 25 janvier 1988221):
-Art. 5222)
-Art. 6223)
+bénéficiant d'allégements fiscaux, du 25 janvier 1988224):
+Art. 5225)
+Art. 6226)
 
 TITRE III
 Entrée en vigueur et exécution
@@ -8011,30 +8304,30 @@ Le Conseil d'Etat pourvoit à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 15 mai 2000.
 L'entrée en vigueur est fixée au 1er janvier 2001.
 
-Disposition transitoire à la modification du 26 juin 2007224)
+Disposition transitoire à la modification du 26 juin 2007227)
 Le niveau de l’indice suisse des prix à la consommation (IPC) au 30 juin 2007
 détermine la nécessité d'adapter les barèmes et les déductions, en application
 de l'article 45, pour la période fiscale 2008.
 
-Disposition transitoire à la modification du 5 septembre 2007225)
+Disposition transitoire à la modification du 5 septembre 2007228)
 La prochaine adaptation des barèmes et des déductions sur le revenu
 interviendra dès que l’indice suisse des prix à la consommation (IPC) aura
 augmenté d’au moins 5% depuis l’entrée en vigueur de la modification du 5
 septembre 2007. Est déterminant le niveau de l’indice tel que défini à l’article 45,
 alinéa 2, de la présente loi.
 
-I. Disposition transitoire à la modification du 1er septembre 2010226)
-218) Texte inséré dans ladite L
-219) RSN 211.1
-220) Texte inséré dans ladite L
-221) RSN 631.1
-222) Texte inséré dans ladite L
+I. Disposition transitoire à la modification du 1er septembre 2010229)
+221) Texte inséré dans ladite L
+222) RSN 211.1
 223) Texte inséré dans ladite L
-224) FO 2007 N° 49
-225) FO 2007 N° 68
-226) FO 2010 N° 36
+224) RSN 631.1
+225) Texte inséré dans ladite L
+226) Texte inséré dans ladite L
+227) FO 2007 N° 49
+228) FO 2007 N° 68
+229) FO 2010 N° 36
 
-98
+100
 
 631.0
 En même temps qu'il lui soumet son rapport sur les comptes pour l'exercice
@@ -8042,7 +8335,7 @@ En même temps qu'il lui soumet son rapport sur les comptes pour l'exercice
 de la présente réforme sur les recettes du canton et des communes et, si
 nécessaire, il accompagne ce bilan de nouvelles propositions.
 
-II. Dispositions transitoires à la modification du 1er septembre 2010227)
+II. Dispositions transitoires à la modification du 1er septembre 2010230)
 1
 
 Durant chacune des années fiscales 2011, 2012 et 2013, les communes dont
@@ -8067,12 +8360,12 @@ après contribution au fonds, respectivement après versement par le fonds, est
 ensuite pris en considération pour le calcul de la péréquation financière
 intercommunale.
 
-Disposition transitoire relative à la modification du 23 février 2016228)
+Disposition transitoire relative à la modification du 23 février 2016231)
 Pour les personnes physiques qui sont imposées d'après la dépense au 1er
 janvier 2016, les articles 16 et 17 tels qu'en vigueur jusque-là sont encore
 applicables jusqu'au 31 décembre 2020.
 
-Disposition transitoire à la modification du 20 février 2018229)
+Disposition transitoire à la modification du 20 février 2018232)
 1
 
 Les modifications introduites par la loi du 20 février 2018 entrent en vigueur
@@ -8084,7 +8377,7 @@ remplacent la loi portant modification de la loi sur les contributions directes
 (LCDir) (modification barème et taux) votée par le Grand Conseil le 19 décembre
 2017.
 
-Disposition transitoire à la modification du 27 mars 2019230)
+Disposition transitoire à la modification du 27 mars 2019233)
 1
 
 Si des personnes morales ont été imposées sur la base des articles 97 et 98
@@ -8092,12 +8385,12 @@ de l’ancien droit, les réserves latentes existant à la fin de cette impositi
 compris la plus-value créée par le contribuable lui-même, doivent, lors de leur
 réalisation, être imposées séparément dans les cinq ans qui suivent, dans la
 mesure où elles n’ont pas été imposables jusqu’alors. L’impôt de base sur le
-227) FO 2010 N° 36
-228) FO 2016 N° 10
-229) FO 2018 N° 10
-230) FO 2019 N° 15
+230) FO 2010 N° 36
+231) FO 2016 N° 10
+232) FO 2018 N° 10
+233) FO 2019 N° 15
 
-99
+101
 
 631.0
 bénéfice est calculé au taux de 2,5%. L’article 3a, alinéas 2 à 4, est applicable
@@ -8108,14 +8401,14 @@ Le montant des réserves latentes que le contribuable fait valoir, y compris la
 plus-value qu’il a créée lui-même, est fixé par une décision de l’autorité de
 taxation.
 
-Disposition transitoire relative à la modification du 24 juin 2020231)
+Disposition transitoire relative à la modification du 24 juin 2020234)
 Les articles 259 et 264 nouveaux sont applicables au jugement des infractions
 commises au cours des périodes fiscales précédant le 1er janvier 2017, s’ils sont
 plus favorables que le droit en vigueur au cours de ces périodes fiscales.
 
-231) FO 2020 N° 28
+234) FO 2020 N° 28
 
-100
+102
 
 631.0
 TABLE DES MATIERES
@@ -8207,7 +8500,7 @@ b) faits justifiant un différé ...............................................
 20d
 21
 21a
-101
+103
 
 631.0
 c) imposition partielle des revenus produits par les participations de
@@ -8265,19 +8558,22 @@ Déduction pour couple et personne seule .......................................
 Charges de famille – Périodes fiscales 2008 – 2012 ........................
 Charges de famille – Périodes fiscales 2013 – 2014 ........................
 Charges de famille – Période fiscale 2015 ........................................
-Charges de famille – Période fiscale 2016 et suivantes ....................
+Charges de famille – Périodes fiscales 2016 - 2022 .........................
+Charges de famille – Périodes fiscales 2023 et suivantes.................
 
 38
 39
 39a
 39b
 39c
+39d
 
 CHAPITRE 5 – Calcul de l'impôt
 Catégories et taux – Périodes fiscales 2008 - 2012 ..........................
 Catégories et taux – Périodes fiscales 2013 - 2016 ..........................
 Catégories et taux – Périodes fiscales 2017 - 2019 ..........................
-Catégories et taux – Périodes fiscales 2020 et suivantes .................
+Catégories et taux – Périodes fiscales 2020 - 2022 ..........................
+Catégories et taux – Périodes fiscales 2023 et suivantes .................
 Rabais d’impôt pour l’impôt cantonal – Périodes fiscales 2014 et
 suivantes ..........................................................................................
 Cas particuliers
@@ -8291,14 +8587,14 @@ Revenu imposable en cas de répartition intercantonale ou
 internationale ...................................................................................
 CHAPITRE 6 – Compensation des effets de la progression à
 froid ................................................................................................
-TITRE III – Impôt sur la fortune
 
-102
+104
 
 40
 40a
 40b
 40bbis
+40bter
 40c
 41
 41a
@@ -8311,6 +8607,7 @@ TITRE III – Impôt sur la fortune
 45
 
 631.0
+TITRE III – Impôt sur la fortune
 CHAPITRE PREMIER – Fortune imposable
 Notion ..............................................................................................
 
@@ -8408,11 +8705,11 @@ Calcul de la durée de la propriété ..........................................
 74
 
 TROISIEME PARTIE – IMPOSITION DES PERSONNES MORALES
-TITRE PREMIER – Assujettissement à l'impôt
 
-103
+105
 
 631.0
+TITRE PREMIER – Assujettissement à l'impôt
 CHAPITRE PREMIER – Définition de la personne morale ..........
 
 75
@@ -8494,6 +8791,7 @@ CHAPITRE 2 – Calcul de l'impôt
 5. Période fiscale 2014 .....................................................................
 6. Période fiscale 2015 .....................................................................
 7. Périodes fiscales 2016 à 2019 ......................................................
+8. Périodes fiscales 2020 à 2022 ......................................................
 Sociétés de participation ..................................................................
 a) réduction .....................................................................................
 b) rendement net des participations ................................................
@@ -8501,10 +8799,8 @@ Abrogé ........................................................................
 Abrogé .............................................................................................
 Abrogé .............................................................................................
 Associations, fondations et autres personnes morales ....................
-Placements collectifs de capitaux ....................................................
-TITRE III – Impôt sur le capital
 
-104
+106
 
 94
 94a
@@ -8513,6 +8809,7 @@ TITRE III – Impôt sur le capital
 94d
 94e
 94f
+94g
 95
 95
 96
@@ -8520,9 +8817,13 @@ TITRE III – Impôt sur le capital
 98
 99
 100
-101
 
 631.0
+Placements collectifs de capitaux ....................................................
+
+101
+
+TITRE III – Impôt sur le capital
 CHAPITRE PREMIER – Objet de l'impôt
 Principe ...........................................................................................
 Sociétés de capitaux et coopératives ...............................................
@@ -8615,17 +8916,14 @@ PERSONNES PHYSIQUES ET MORALES
 CHAPITRE PREMIER – Personnes physiques domiciliées ou en
 séjour dans le canton, au regard du droit fiscal
 Travailleurs soumis à l'impôt à la source ..........................................
+
+127
+107
+
+631.0
 Prestations imposables ....................................................................
 Calcul de la retenue de l’impôt à la source ......................................
 Abrogé .............................................................................................
-
-127
-128
-129
-130
-105
-
-631.0
 Abrogé .............................................................................................
 Abrogé ..............................................................................................
 Abrogé ..............................................................................................
@@ -8647,6 +8945,9 @@ Abrogé ........................................................................
 Abrogé ..............................................................................................
 Dispositions d’exécution ..................................................................
 
+128
+129
+130
 131
 132
 132
@@ -8721,15 +9022,15 @@ relations intercantonales
 Compétence territoriale ....................................................................
 Relations intercantonales .................................................................
 Abrogé .............................................................................................
-SEPTIEME PARTIE – ORGANISATION ET PROCEDURE
-TITRE PREMIER – Autorités
-106
+108
 
 164
 165
 166
 
 631.0
+SEPTIEME PARTIE – ORGANISATION ET PROCEDURE
+TITRE PREMIER – Autorités
 Autorités de surveillance et d'exécution ...........................................
 Département et autorités subordonnées ..........................................
 Communes ......................................................................................
@@ -8826,15 +9127,16 @@ Transmission électronique de données .........................................
 198
 
 CHAPITRE 2 – Taxation
+
+109
+
+631.0
 Taxation ordinaire ............................................................................
 Taxation d'office ...............................................................................
 
 199
 200
 
-107
-
-631.0
 CHAPITRE 3 – Réclamation
 Conditions .......................................................................................
 Délais ..............................................................................................
@@ -8926,17 +9228,14 @@ TITRE IX – Perception des impôts et garanties
 CHAPITRE PREMIER – Echéances
 Termes ............................................................................................
 
+110
+
 224
 
+631.0
 CHAPITRE 2 – Perception de l'impôt
 Principe ...........................................................................................
 Perception des impôts périodiques ..................................................
-108
-
-225
-226
-
-631.0
 a) tranches ......................................................................................
 b) bases de calcul ...........................................................................
 c) adaptation ...................................................................................
@@ -8954,6 +9253,8 @@ Taux d'intérêt ...............................................................
 Facilités de paiement .......................................................................
 Exécution forcée ..............................................................................
 
+225
+226
 226
 227
 228
@@ -9037,19 +9338,18 @@ frais ..........................................................................
 
 260
 
+111
+
+631.0
 TITRE II – Délits
 Usage de faux .................................................................................
 Détournement de l'impôt à la source ................................................
-
-261
-262
-109
-
-631.0
 Procédure et exécution ....................................................................
 Prescription de la poursuite pénale ..................................................
 Code pénal neuchâtelois .................................................................
 
+261
+262
 263
 264
 265
@@ -9133,22 +9433,21 @@ l'étranger ....................................................................
 CHAPITRE 4 – Dispositions pénales
 Sanctions pénales ...........................................................................
 
+112
+
 289
 
+631.0
 CHAPITRE 5 – Taxe foncière communale ....................................
 
 290
 
 CHAPITRE 5 – Exécution
 Compétences ..................................................................................
-110
-
-291
-
-631.0
 Procédure ........................................................................................
 TITRE II – Abrogation et modification du droit en vigueur
 
+291
 292
 
 Abrogation .......................................................................................
@@ -9161,4 +9460,4 @@ TITRE III – Entrée en vigueur et exécution .................................
 
 296
 
-111
+113
