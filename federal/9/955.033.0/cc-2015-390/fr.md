@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/390"
 title: "Ordonnance du 3 juin 2015 de l'Autorité fédérale de surveillance des marchés financiers sur la lutte contre le blanchiment d'argent et le financement du terrorisme dans le secteur financier (Ordonnance de la FINMA sur le blanchiment d'argent, OBA-FINMA)"
 short: "OBA-FINMA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-390-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-390-20230101-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Autorité fédérale de surveillance des marchés <br>finan
 
 (Ordonnance de la FINMA sur le blanchiment d’argent, OBA-FINMA)
 
-du 3 juin 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 3 juin 2015 (État le 1<sup>er</sup> janvier 2023)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -56,7 +56,7 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 3 Champ d’application
 
-<sup>1</sup> La présente ordonnance s’applique aux intermédiaires financiers au sens de l’art. 2, al. 2, let. a à d, LBA.[^7]
+<sup>1</sup> La présente ordonnance s’applique aux intermédiaires financiers au sens de l’art. 2, al. 2, let. a à d et d<sup>quater</sup>, LBA.[^7]
 
 <sup>2</sup> Dans l’application de la présente ordonnance, la FINMA peut tenir compte des particularités liées aux activités des intermédiaires financiers en accordant des allègements ou en ordonnant des mesures de renforcement, notamment en fonction du risque de blanchiment d’argent de l’activité ou de la taille de l’entreprise. Elle peut également tenir compte du développement de nouvelles technologies qui offrent une sécurité équivalente concernant la mise en œuvre des obligations de diligence.
 
@@ -333,27 +333,33 @@ La direction à son plus haut niveau ou l’un de ses membres au moins décide:
 
 <sup>4</sup> Les banques et maisons de titres ayant peu de cocontractants et d’ayants droit économiques ou effectuant peu de transactions peuvent renoncer à l’usage d’un système de surveillance informatisé.[^28]
 
-<sup>5</sup> La FINMA peut exiger d’une institution d’assurance, d’une direction de fonds, d’une société d’investissement au sens de la LPCC, d’un gestionnaire de fortune collective, d’une personne au sens de l’art. 1*b* LB[^29] ou d’un intermédiaire financier selon l’art. 2, al. 2, let. a<sup>bis</sup>, LBA qu’ils introduisent un système de surveillance informatisé des transactions lorsque cela s’avère nécessaire pour l’efficacité de la surveillance.[^30]
+<sup>5</sup> La FINMA peut exiger d’une institution d’assurance, d’une direction de fonds, d’une société d’investissement au sens de la LPCC, d’un gestionnaire de fortune collective, d’une personne au sens de l’art. 1*b* de la loi du 8 novembre 1934 sur les banques (LB)[^29] ou d’un intermédiaire financier selon l’art. 2, al. 2, let. a<sup>bis</sup> ou d<sup>quater</sup>, LBA qu’ils introduisent un système de surveillance informatisé des transactions lorsque cela se révèle nécessaire pour l’efficacité de la surveillance.[^30]
 
 ###### Art. 21 Délit fiscal qualifié
 
 Pour fixer les critères permettant d’identifier des nouvelles relations d’affaires ainsi que des relations d’affaires existantes comportant des risques accrus en relation avec un délit fiscal qualifié ou pour déterminer de telles relations d’affaires, les intermédiaires financiers peuvent s’appuyer sur le taux d’imposition maximal du pays du domicile fiscal du client pour déterminer si les impôts soustraits ont atteint le seuil de 300 000 francs fixé par l’art. 305<sup>bis</sup>, ch. 1<sup>bis</sup>, du code pénal (CP)[^31]. Ils ne sont pas tenus de déterminer les éléments imposables individuels pour la relation d’affaires.
 
-## Chapitre 6 Obligation d’établir et de conserver des documents
+## Chapitre 6 Obligation d’établir et de conserver des documents, et information des autorités[^32]
 
-###### Art. 22
+###### Art. 22 Obligation d’établir et de conserver des documents[^33]
 
 <sup>1</sup>
 
 L’intermédiaire financier établit, organise et conserve sa documentation de manière à ce que l’une des autorités ou personnes suivantes puisse se faire dans un délai raisonnable une opinion fiable sur le respect des obligations en matière de lutte contre le blanchiment d’argent et le financement du terrorisme:
 
 - a. la FINMA;
-- b. un chargé d’audit désigné par elle conformément à l’art. 25 LFINMA[^32];
+- b. un chargé d’audit désigné par elle conformément à l’art. 25 LFINMA[^34];
 - c. un chargé d’enquête nommé par elle conformément à l’art. 36 LFINMA;
 - d. une société d’audit agréée par l’autorité de surveillance en matière de révision;
-- e.[^33] l’organisme de surveillance.
+- e.[^35] l’organisme de surveillance.
 
 <sup>2</sup> Il établit, organise et conserve sa documentation de manière à pouvoir donner suite dans un délai raisonnable, documents à l’appui, aux demandes d’information et de séquestre des autorités de poursuite pénale ou d’autres autorités habilitées.
+
+###### Art. 22a[^36] Information des autorités et documentation
+
+<sup>1</sup> L’intermédiaire financier informe la FINMA ou l’organisme de surveillance des communications adressées au bureau de communication en matière de blanchiment d’argent qui concernent des relations d’affaires comportant d’importantes valeurs patrimoniales. En particulier, il informe la FINMA ou l’organisme de surveillance lorsqu’il y a lieu de penser, au vu des circonstances, que l’affaire ayant entraîné la communication aura des conséquences sur la réputation de l’intermédiaire financier ou de la place financière.
+
+<sup>2</sup> Si l’intermédiaire financier n’effectue pas de communication parce qu’il a pu lui-même écarter tout soupçon après avoir effectué des clarifications supplémentaires au sens de l’art. 6 LBA, il doit en documenter les raisons.
 
 ## Chapitre 7 Mesures organisationnelles
 
@@ -390,9 +396,9 @@ L’intermédiaire financier peut également, sous sa responsabilité, confier �
 - a. si, en raison de sa taille ou de son organisation, il n’est pas en mesure de mettre sur pied son propre service spécialisé, ou
 - b. si la création d’un tel service serait disproportionnée.
 
-###### Art. 25a[^34] Compétence décisionnelle en cas de communications
+###### Art. 25a[^37] Compétence décisionnelle en cas de communications
 
-La direction à son plus haut niveau décide d’effectuer des communications selon l’art. 9 LBA et l’art. 305<sup>ter</sup>, al. 2, CP[^35]. Elle peut déléguer cette tâche à un ou plusieurs de ses membres n’ayant pas la responsabilité directe de la relation d’affaires, au service spécialisé de lutte contre le blanchiment ou à un service majoritairement indépendant.
+La direction à son plus haut niveau décide d’effectuer des communications selon l’art. 9 LBA et l’art. 305<sup>ter</sup>, al. 2, CP[^38]. Elle peut déléguer cette tâche à un ou plusieurs de ses membres n’ayant pas la responsabilité directe de la relation d’affaires, au service spécialisé de lutte contre le blanchiment ou à un service majoritairement indépendant.
 
 ###### Art. 26 Directives internes
 
@@ -412,7 +418,8 @@ Les directives internes doivent en particulier régler:
 - h. les modalités selon lesquelles l’intermédiaire financier détermine, limite et contrôle les risques accrus;
 - i. les montants limites selon l’art. 13, al. 2, let. e et f, et 14, al. 2, let. a;
 - j. les critères en fonction desquels il peut être fait appel à des tiers selon l’art. 28;
-- k. la répartition des autres tâches et des compétences à l’interne de l’entreprise entre le service spécialisé de lutte contre le blanchiment et les autres unités d’affaires chargées d’appliquer les obligations de diligence.
+- k. la répartition des autres tâches et des compétences à l’interne de l’entreprise entre le service spécialisé de lutte contre le blanchiment et les autres unités d’affaires chargées d’appliquer les obligations de diligence;
+- l.[^39] l’actualisation des documents relatifs aux clients.
 
 ###### Art. 27 Intégrité et formation
 
@@ -451,52 +458,15 @@ Il peut confier, sans convention écrite, les tâches liées à ces obligations 
 
 <sup>3</sup> Il examine lui-même la plausibilité des résultats des clarifications complémentaires.
 
-## Chapitre 9 Poursuite de la relation d’affaires et communication
+## Chapitre 9 …
 
-###### Art. 30 Comportement après communication
-
-<sup>1</sup>
-
-L’intermédiaire financier peut décider de son propre chef de la poursuite de la relation d’affaires:
-
-- a.
-  si, dans un délai de vingt jours ouvrables suivant une communication selon l’art. 9, al. 1, let. a, LBA, le bureau de communication:
-  - 1. ne l’informe pas,
-  - 2. l’informe que la communication ne sera pas transmise aux autorités de poursuite pénale,
-  - 3. l’informe que la communication sera transmise à une autorité de poursuite pénale et qu’à partir de ce moment il ne reçoit aucune décision de l’autorité de poursuite pénale dans un délai de cinq jours ouvrables;
-- b. si, après une communication selon l’art. 9, al. 1, let. c, LBA, il ne reçoit aucune décision de l’autorité de poursuite pénale dans un délai de cinq jours ouvrables;
-- c. si, après une communication selon l’art. 305<sup>ter</sup>, al. 2, CP[^36], il reçoit une communication du bureau de communication selon laquelle la communication ne sera pas transmise à une autorité de poursuite pénale, ou
-- d. si, après un blocage ordonné par l’autorité de poursuite pénale sur la base d’une communication selon l’art. 9 LBA respectivement sur la base de l’art. 305<sup>ter</sup>, al. 2, CP, il est informé de sa levée, sous réserve d’autres communications de l’autorité de poursuite pénale.
-
-<sup>2</sup> L’intermédiaire financier qui ne veut pas poursuivre la relation d’affaires ne peut autoriser le retrait d’importantes valeurs patrimoniales que sous une forme permettant aux autorités de poursuite pénale d’en suivre la trace (*paper trail*).
-
-###### Art. 31[^37] Doutes portant sur la relation d’affaires et droit de communication
-
-Si l’intermédiaire financier n’exerce pas le droit de communication qui lui est conféré à l’art. 305<sup>ter</sup>, al. 2, CP[^38] alors qu’il a des doutes concernant une relation d’affaires comportant d’importantes valeurs patrimoniales, il en documente les raisons.
-
-###### Art. 32 Rupture de la relation d’affaires
-
-<sup>1</sup> Lorsque l’intermédiaire financier met un terme à une relation d’affaires douteuse sans procéder à une communication faute de disposer de soupçons fondés de blanchiment d’argent ou de financement du terrorisme, il ne peut autoriser le retrait d’importantes valeurs patrimoniales que sous une forme qui permette aux autorités de poursuite pénale, le cas échéant, de suivre la trace de la transaction (*paper trail*).
-
-<sup>2</sup> L’intermédiaire financier ne peut pas rompre une relation d’affaires douteuse ni autoriser le retrait de montants importants lorsqu’il existe des signes concrets de l’imminence de mesures de sûreté d’une autorité.
-
-<sup>3</sup> Lorsque les conditions d’une communication au sens de l’art. 9 LBA au bureau de communication sont remplies ou que l’intermédiaire financier exerce son droit de communication selon l’art. 305<sup>ter</sup>, al. 2, CP[^39], celui-ci ne peut pas rompre de lui-même la relation d’affaires avec le cocontractant.[^40]
-
-###### Art. 33 Exécution des ordres du client
-
-Conformément à l’art. 9*a* LBA, l’intermédiaire financier n’exécute les ordres du client, qui portent sur d’importantes valeurs patrimoniales, que sous une forme qui permette de suivre la trace de la transaction (*p**a**per trail*).
-
-###### Art. 34 Information
-
-<sup>1</sup> L’intermédiaire financier informe la FINMA ou l’organisme de surveillance des communications adressées au bureau de communication qui concernent des relations d’affaires comportant d’importantes valeurs patrimoniales. En particulier, il informe la FINMA ou l’organisme de surveillance lorsqu’il y a lieu de penser, au vu des circonstances, que l’affaire ayant entraîné la communication aura des conséquences sur la réputation de l’intermédiaire financier ou sur celle de la place financière.[^41]
-
-<sup>2</sup> Lorsqu’il informe un autre intermédiaire financier en vertu de l’art. 10*a* LBA, il consigne ce fait sous une forme appropriée.
+###### Art. 30 à 34[^40]
 
 # Titre 2 Dispositions spéciales applicables aux banques et maisons de titres
 
-###### Art. 35[^42] Obligation de vérifier l’identité du cocontractant, d’identifier le détenteur du contrôle et l’ayant droit économique des valeurs patrimoniales
+###### Art. 35[^41] Obligation de vérifier l’identité du cocontractant, d’identifier le détenteur du contrôle et l’ayant droit économique des valeurs patrimoniales
 
-Pour la vérification de l’identité du cocontractant ainsi que l’identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales, les banques et les maisons de titres sont soumises aux dispositions de la Convention du 13 juin 2018 relative à l’obligation de diligence des banques (CDB 20)[^43].
+Pour la vérification de l’identité du cocontractant ainsi que l’identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales, les banques et les maisons de titres sont soumises aux dispositions de la Convention du 13 juin 2018 relative à l’obligation de diligence des banques (CDB 20)[^42].
 
 ###### Art. 36 Commerce professionnel de billets de banque
 
@@ -516,7 +486,7 @@ Pour la vérification de l’identité du cocontractant ainsi que l’identifica
 
 <sup>3</sup> Outre les clarifications visées à l’art. 15, il doit aussi, selon les circonstances, clarifier les contrôles effectués par la partie cocontractante en matière de lutte contre le blanchiment d’argent et le financement du terrorisme. En ce qui concerne l’étendue des clarifications, il doit examiner si le cocontractant est soumis à une réglementation en matière de lutte contre le blanchiment d’argent et le financement du terrorisme et à une surveillance adéquates.
 
-<sup>4</sup> Il garantit l’exhaustivité et la transmission de toutes les indications reçues qui sont nécessaires pour les ordres de virement. Il règle la procédure à suivre s’il reçoit de manière répétée des ordres de virement contenant manifestement des informations incomplètes. Il suit dans ce cadre une approche fondée sur les risques.[^44]
+<sup>4</sup> Il garantit l’exhaustivité et la transmission de toutes les indications reçues qui sont nécessaires pour les ordres de virement. Il règle la procédure à suivre s’il reçoit de manière répétée des ordres de virement contenant manifestement des informations incomplètes. Il suit dans ce cadre une approche fondée sur les risques.[^43]
 
 ###### Art. 38 Critères des transactions comportant des risques accrus
 
@@ -530,21 +500,21 @@ En application de l’art. 22, l’intermédiaire financier organise sa document
 
 - a. est le cocontractant, le détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales;
 - b. a effectué une opération de caisse exigeant la vérification de l’identité des personnes concernées;
-- c.[^45] dispose d’une procuration durable sur un compte ou un dépôt, dans la mesure où le cocontractant n’est pas une personne morale ou une société de personnes notoirement connues, une banque, une maison de titres ou une autorité.
+- c.[^44] dispose d’une procuration durable sur un compte ou un dépôt, dans la mesure où le cocontractant n’est pas une personne morale ou une société de personnes notoirement connues, une banque, une maison de titres ou une autorité.
 
-<sup>2</sup> Le cocontractant est réputé notoirement connu notamment lorsqu’il est une société ouverte au public ou lorsqu’il est lié directement ou indirectement à une telle société.[^46]
+<sup>2</sup> Le cocontractant est réputé notoirement connu notamment lorsqu’il est une société ouverte au public ou lorsqu’il est lié directement ou indirectement à une telle société.[^45]
 
-# Titre 3 Dispositions spéciales applicables aux directions de fonds, sociétés d’investissement au sens de la LPCC et gestionnaires de fortune collective[^47]
+# Titre 3 Dispositions spéciales applicables aux directions de fonds, sociétés d’investissement au sens de la LPCC et gestionnaires de fortune collective[^46]
 
 ###### Art. 40 Directions de fonds et sociétés d’investissement au sens de la LPCC
 
-<sup>1</sup> Les directions de fonds selon l’art. 2, al. 2, let. b, LBA et les sociétés d’investissement au sens de la LPCC doivent vérifier l’identité du souscripteur lors de la souscription de placements collectifs de capitaux suisses non cotés en bourse et identifier le détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales, si la souscription excède le montant de 15 000 francs.[^48]
+<sup>1</sup> Les directions de fonds selon l’art. 2, al. 2, let. b, LBA et les sociétés d’investissement au sens de la LPCC doivent vérifier l’identité du souscripteur lors de la souscription de placements collectifs de capitaux suisses non cotés en bourse et identifier le détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales, si la souscription excède le montant de 15 000 francs.[^47]
 
 <sup>2</sup> Elles ne sont pas tenues d’exiger des explications relatives au détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales lors de la souscription, si le souscripteur est un intermédiaire financier selon l’art. 2, al. 2, let. a à d, LBA ou un intermédiaire financier étranger soumis à une réglementation en matière de lutte contre le blanchiment d’argent et le financement du terrorisme et à une surveillance prudentielle adéquates.
 
-<sup>3</sup> Lorsqu’une direction de fonds, une SICAV ou une SICAF confie l’exécution des obligations de diligence et de documentation du placement collectif de capitaux à la banque dépositaire ou lorsqu’une SCPC[^49] en confie l’exécution à une banque autorisée en Suisse, elles ne sont pas tenues de respecter les conditions selon l’art. 28, al. 3 et les modalités selon l’art. 29, al. 2. La banque dépositaire ou la banque ne peut recourir à des sous-délégataires que si elle respecte les conditions selon l’art. 28, al. 1 ou 2 et les modalités selon l’art. 29, al. 2 et 3. La direction de fonds et les sociétés d’investissement au sens de la LPCC répondent du respect de ces obligations au regard du droit de la surveillance.
+<sup>3</sup> Lorsqu’une direction de fonds, une SICAV ou une SICAF confie l’exécution des obligations de diligence et de documentation du placement collectif de capitaux à la banque dépositaire ou lorsqu’une SCPC[^48] en confie l’exécution à une banque autorisée en Suisse, elles ne sont pas tenues de respecter les conditions selon l’art. 28, al. 3 et les modalités selon l’art. 29, al. 2. La banque dépositaire ou la banque ne peut recourir à des sous-délégataires que si elle respecte les conditions selon l’art. 28, al. 1 ou 2 et les modalités selon l’art. 29, al. 2 et 3. La direction de fonds et les sociétés d’investissement au sens de la LPCC répondent du respect de ces obligations au regard du droit de la surveillance.
 
-<sup>4</sup> La CDB 20[^50] s’applique aux méthodes utilisées pour l’identification du cocontractant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles de la direction de fonds déterminantes au regard de la LBA.[^51]
+<sup>4</sup> La CDB 20[^49] s’applique aux méthodes utilisées pour l’identification du cocontractant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles de la direction de fonds déterminantes au regard de la LBA.[^50]
 
 ###### Art. 41 Gestionnaires de fortune collective de placements collectifs de capitaux étrangers
 
@@ -554,17 +524,17 @@ Les gestionnaires de fortune collective de placements collectifs de capitaux ét
 
 - a. si ni le placement collectif de capitaux étranger ni sa société de gestion de fortune ne sont soumis à une réglementation en matière de lutte contre le blanchiment d’argent et le financement du terrorisme et à une surveillance prudentielle adéquate;
 - b. s’ils n’apportent pas la preuve de l’application d’une réglementation adéquate en matière de lutte contre le blanchiment d’argent et le financement du terrorisme par un autre intermédiaire financier soumis à une surveillance prudentielle adéquate, et
-- c.[^52] si le montant investi excède 15 000 francs.
+- c.[^51] si le montant investi excède 15 000 francs.
 
 <sup>2</sup> Ils ne sont pas tenus d’obtenir de déclarations concernant le détenteur du contrôle ou l’ayant droit économique des valeurs patrimoniales, si le souscripteur est un intermédiaire financier selon l’art. 2, al. 2, let. a à d, LBA ou un intermédiaire financier étranger soumis à une réglementation en matière de lutte contre le blanchiment d’argent et le financement du terrorisme et à une surveillance prudentielle adéquates.
 
-<sup>3</sup> La CDB 20[^53] s’applique aux méthodes utilisées pour l’identification du cocontractant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles du gestionnaire de fortune déterminantes au regard de la LBA.[^54]
+<sup>3</sup> La CDB 20[^52] s’applique aux méthodes utilisées pour l’identification du cocontractant, du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales ainsi qu’aux autres activités éventuelles du gestionnaire de fortune déterminantes au regard de la LBA.[^53]
 
 # Titre 4 Dispositions spéciales applicables aux institutions d’assurance
 
-###### Art. 42 Règlement de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent
+###### Art. 42 Règlement de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent et le financement du terrorisme[^54]
 
-<sup>1</sup> Les obligations de diligence des institutions d’assurance sont régies par les dispositions du Règlement du 22 juin 2018 de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent[^55].[^56]
+<sup>1</sup> Dans les domaines de l’assurance-vie et de l’octroi de crédits hypothécaires, les obligations de diligence des institutions d’assurance sont régies par les dispositions du Règlement du 25 octobre 2022[^55] de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent et le financement du terrorisme.[^56]
 
 <sup>2</sup> Sont réservés les art. 6 et 20, al. 5.
 
@@ -572,24 +542,21 @@ Les gestionnaires de fortune collective de placements collectifs de capitaux ét
 
 Ne relèvent pas des obligations de diligence selon la LBA les contrats d’assurance des piliers 2 et 3a ni les assurances de risque pur.
 
-# Titre 5 Dispositions spéciales applicables aux intermédiaires financiers selon l’art. 2, al. 2, let. abis, LBA et aux personnes au sens de l’art. 1b LB [^57]
+# Titre 5 Dispositions spéciales applicables aux personnes au sens de l’art. 1b LB[^57] et aux intermédiaires financiers selon l’art. 2, al. 2, let. a<sup>bis</sup> et d<sup>quater</sup>LBA [^58]
 
-## Chapitre 1 Champ d’application[^58]
+## Chapitre 1 Champ d’application[^59]
 
-###### Art. 43a[^59]
+###### Art. 43a[^60]
 
-Le présent titre s’applique aux intermédiaires financiers suivants:
+Le présent titre s’applique aux personnes au sens de l’art. 1*b* LB[^61] et aux intermédiaires financiers au sens de l’art. 2, al. 2, let. a<sup>bis</sup> et d<sup>quarter</sup>, LBA.
 
-- a. aux intermédiaires financiers mentionnés à l’art. 2, al. 2, let. a<sup>bis</sup>;
-- b. aux personnes mentionnées à l’art. 1*b* LB.
-
-## Chapitre 1a.[^60] Vérification de l’identité du cocontractant (art. 3 LBA)
+## Chapitre 1a.[^62] Vérification de l’identité du cocontractant (art. 3 LBA)
 
 ###### Art. 44 Informations requises
 
 <sup>1</sup>
 
-Lors de l’établissement d’une relation d’affaires, l’intermédiaire financier[^61] requiert de son cocontractant les informations suivantes:
+Lors de l’établissement d’une relation d’affaires, l’intermédiaire financier[^63] requiert de son cocontractant les informations suivantes:
 
 - a. pour les personnes physiques et les titulaires de raisons individuelles: le nom, le prénom, la date de naissance, l’adresse de domicile et la nationalité;
 - b. pour les personnes morales et les sociétés de personnes: la raison sociale et l’adresse du siège.
@@ -598,9 +565,9 @@ Lors de l’établissement d’une relation d’affaires, l’intermédiaire fin
 
 <sup>3</sup> Si le cocontractant est une personne morale ou une société de personnes, l’intermédiaire financier prend connaissance des pouvoirs de représentation du cocontractant relatifs à cette personne, les documente et vérifie l’identité des personnes qui établissent la relation d’affaires au nom de la personne morale ou de la société de personnes.
 
-<sup>4</sup> En cas de relations d’affaires avec des *trusts*, il convient de vérifier l’identité du *trustee*. En outre le *trustee* doit confirmer par écrit qu’il est autorisé à ouvrir pour le *trust* une relation d’affaires avec l’intermédiaire financier.[^62]
+<sup>4</sup> En cas de relations d’affaires avec des *trusts*, il convient de vérifier l’identité du *trustee*. En outre le *trustee* doit confirmer par écrit qu’il est autorisé à ouvrir pour le *trust* une relation d’affaires avec l’intermédiaire financier.[^64]
 
-<sup>5</sup> Lors de l’ouverture de relations d’affaires au nom d’un mineur par un tiers majeur, l’identité de la personne majeure à l’origine de l’ouverture de la relation d’affaires doit être vérifiée. Si un mineur capable de discernement ouvre lui-même une relation d’affaires, son identité doit être vérifiée.[^63]
+<sup>5</sup> Lors de l’ouverture de relations d’affaires au nom d’un mineur par un tiers majeur, l’identité de la personne majeure à l’origine de l’ouverture de la relation d’affaires doit être vérifiée. Si un mineur capable de discernement ouvre lui-même une relation d’affaires, son identité doit être vérifiée.[^65]
 
 ###### Art. 45 Personnes physiques et titulaires de raisons individuelles
 
@@ -661,7 +628,7 @@ L’attestation d’authenticité de la copie du document d’identification peu
 - c. un avocat autorisé en Suisse;
 - d. un intermédiaire financier qui exerce une activité mentionnée à l’art. 2, al. 2 ou 3, LBA, dont le domicile ou le siège est à l’étranger, s’il est assujetti à une surveillance et à une réglementation équivalentes en matière de lutte contre le blanchiment d’argent et le financement du terrorisme.
 
-<sup>2</sup> Une copie de la pièce d’identité figurant dans la banque de données d’un fournisseur de services de certification reconnu conformément à la loi du 19 décembre 2003 sur la signature électronique[^64] combinée à une authentification électronique correspondante par le cocontractant constitue une attestation d’authenticité valable. Cette copie de la pièce d’identité doit être demandée lors de l’établissement d’un certificat qualifié.
+<sup>2</sup> Une copie de la pièce d’identité figurant dans la banque de données d’un fournisseur de services de certification reconnu conformément à la loi du 19 décembre 2003 sur la signature électronique[^66] combinée à une authentification électronique correspondante par le cocontractant constitue une attestation d’authenticité valable. Cette copie de la pièce d’identité doit être demandée lors de l’établissement d’un certificat qualifié.
 
 ###### Art. 50 Renonciation à l’attestation d’authenticité et absence de documents d’identification
 
@@ -676,15 +643,17 @@ L’attestation d’authenticité de la copie du document d’identification peu
 Lorsqu’une ou plusieurs transactions paraissant liées entre elles atteignent ou excèdent les sommes suivantes, l’intermédiaire financier doit vérifier l’identité du cocontractant:
 
 - a. 5000 francs lors d’une opération de change;
-- b.[^65] 15 000 francs lors de toute autre opération de caisse.
+- b.[^67] 15 000 francs lors de toute autre opération de caisse.
 
 <sup>2</sup> Lorsque d’autres opérations au sens de l’al. 1 et de l’art. 52 sont effectuées avec un même cocontractant, l’intermédiaire financier peut renoncer à vérifier l’identité de ce dernier après s’être assuré que le cocontractant est la personne dont l’identité a été vérifiée lors de la première opération.
 
 <sup>3</sup> Il doit dans tous les cas vérifier l’identité du cocontractant en présence d’indices de blanchiment d’argent ou de financement du terrorisme.
 
-###### Art. 51a[^66] Opérations avec des monnaies virtuelles
+###### Art. 51a[^68] Opérations avec des monnaies virtuelles
 
 <sup>1</sup> L’intermédiaire financier doit vérifier l’identité du cocontractant lorsqu’une transaction en monnaie virtuelle ou plusieurs transactions en monnaies virtuelles paraissant liées entre elles atteignent ou excèdent la somme de 1000 francs, pour autant que ces transactions ne constituent pas de transmission de fonds ou de valeurs et qu’aucune relation d’affaires durable ne soit liée à ces opérations.
+
+<sup>1bis</sup> En cas de paiements en espèces ou d’acceptation d’autres instruments de paiement anonymes pour la vente ou l’achat de monnaies virtuelles, il prend des mesures techniques pour éviter que le seuil selon l’al. 1 ne soit dépassé dans les 30 jours par des transactions liées entre elles.[^69]
 
 <sup>2</sup> Il peut renoncer à vérifier l’identité du cocontractant s’il a déjà exécuté pour le même cocontractant d’autres opérations au sens de l’al. 1 et d’après l’art. 52 et s’il s’est assuré que le cocontractant est la même personne que celle dont l’identité a été vérifiée pour la première transaction.
 
@@ -702,13 +671,13 @@ Lorsqu’une ou plusieurs transactions paraissant liées entre elles atteignent 
 
 <sup>2</sup> Si l’intermédiaire financier renonce à vérifier l’identité du cocontractant, il en indique le motif dans le dossier.
 
-###### Art. 54[^67]
+###### Art. 54[^70]
 
 ###### Art. 55 Échec de la vérification de l’identité du cocontractant
 
 <sup>1</sup> Aucune transaction ne peut être exécutée avant l’obtention intégrale dans le cadre d’une relation d’affaires, des documents et informations exigés pour la vérification de l’identité du cocontractant.
 
-<sup>2</sup> Lorsque l’identité du cocontractant n’a pas pu être vérifiée, l’intermédiaire financier refuse d’établir une relation d’affaires ou la rompt conformément aux dispositions du titre 1, chap. 9.
+<sup>2</sup> Lorsque l’identité du cocontractant n’a pas pu être vérifiée, l’intermédiaire financier refuse d’établir une relation d’affaires ou la rompt dans le respect des art. 9*b* LBA et 12*a* et 12*b* de l’ordonnance du 11 novembre 2015 sur le blanchiment d’argent (OBA)[^71].[^72]
 
 ## Chapitre 2 Identification de l’ayant droit économique d’une entreprise et des valeurs patrimoniales (art. 4 LBA)
 
@@ -724,7 +693,7 @@ Lorsqu’une ou plusieurs transactions paraissant liées entre elles atteignent 
 
 <sup>4</sup> Les al. 1 à 3 s’appliquent à l’admission de relations d’affaires durables et dans tous les cas aux transmissions de fonds et de valeurs de Suisse vers l’étranger.
 
-<sup>5</sup> Les al. 1 à 3 s’appliquent aux opérations de caisse si une ou plusieurs transactions qui semblent liées entre elles excèdent le montant de 15 000 francs. L’intermédiaire financier demande la déclaration écrite au plus tard immédiatement après l’exécution de la transaction.[^68]
+<sup>5</sup> Les al. 1 à 3 s’appliquent aux opérations de caisse si une ou plusieurs transactions qui semblent liées entre elles excèdent le montant de 15 000 francs. L’intermédiaire financier demande la déclaration écrite au plus tard immédiatement après l’exécution de la transaction.[^73]
 
 ###### Art. 57 Informations requises
 
@@ -738,7 +707,7 @@ L’intermédiaire financier ne doit pas demander de déclaration écrite sur le
 
 - a. des sociétés cotées en bourse ou une filiale majoritairement contrôlée par une telle société;
 - b. des autorités;
-- c.[^69] des intermédiaires financiers au sens de l’art. 2, al. 2, let. a à d<sup>ter</sup>, LBA ou des institutions de prévoyance professionnelle exonérées d’impôts qui ont leur siège en Suisse;
+- c.[^74] des intermédiaires financiers au sens de l’art. 2, al. 2, let. a à d<sup>ter</sup>, LBA ou des institutions de prévoyance professionnelle exonérées d’impôts qui ont leur siège en Suisse;
 - d. des banques, des maisons de titres, des directions de fonds, les sociétés d’investissement au sens de la LPCC, des gestionnaires de fortune collective, des sociétés d’assurance vie qui ont leur siège ou leur domicile à l’étranger, pour autant qu’ils soient soumis à une surveillance équivalente au droit suisse;
 - e. d’autres intermédiaires financiers qui ont leur siège ou leur domicile à l’étranger, s’ils sont soumis à une réglementation en matière de lutte contre le blanchiment d’argent et le financement du terrorisme et une surveillance prudentielle adéquates;
 - f. des sociétés simples.
@@ -772,7 +741,7 @@ L’intermédiaire financier requiert du cocontractant une déclaration écrite 
 
 ###### Art. 61 Opérations de caisse
 
-<sup>1</sup> Lorsqu’une ou plusieurs transactions paraissant liées entre elles atteignent ou excèdent le montant de 15 000 francs, l’intermédiaire financier requiert du cocontractant une déclaration écrite indiquant l’identité de l’ayant droit économique des valeurs patrimoniales.[^70]
+<sup>1</sup> Lorsqu’une ou plusieurs transactions paraissant liées entre elles atteignent ou excèdent le montant de 15 000 francs, l’intermédiaire financier requiert du cocontractant une déclaration écrite indiquant l’identité de l’ayant droit économique des valeurs patrimoniales.[^75]
 
 <sup>2</sup>
 
@@ -825,10 +794,10 @@ Dans le cas des groupes organisés de personnes, trusts et autres patrimoines or
 Il n’est pas nécessaire de demander une déclaration relative à l’ayant droit économique lorsque le cocontractant est:
 
 - a. un intermédiaire financier au sens de l’art. 2, al. 2, let. a ou b à c, LBA dont le domicile ou le siège est en Suisse;
-- b une maison de titres au sens de l’art. 2, al. 2, let. d, LBA dont le siège est en Suisse et qui administre elle-même des comptes conformément à l’art. 44, al. 1, let. a, LEFin;
-- c un intermédiaire financier qui exerce une activité mentionnée à l’art. 2, al. 2, let. a ou b à c, LBA et dont le domicile ou le siège est à l’étranger, s’il est assujetti à une surveillance et à une réglementation équivalentes;
-- d un intermédiaire financier dont le siège est à l’étranger, qui exerce une activité selon l’art. 2, al. 2, let. d, LBA et qui administre lui-même des comptes;
-- e.[^71] une institution de prévoyance professionnelle exemptée d’impôts au sens de l’art. 2, al. 4, let. b, LBA.[^72]
+- b. une maison de titres au sens de l’art. 2, al. 2, let. d, LBA dont le siège est en Suisse et qui administre elle-même des comptes conformément à l’art. 44, al. 1, let. a, LEFin;
+- c. un intermédiaire financier qui exerce une activité mentionnée à l’art. 2, al. 2, let. a ou b à c, LBA et dont le domicile ou le siège est à l’étranger, s’il est assujetti à une surveillance et à une réglementation équivalentes;
+- d.[^76] un intermédiaire financier dont le siège est à l’étranger, qui exerce une activité selon l’art. 2, al. 2, let. d, LBA, qui administre lui-même des comptes et qui est assujetti à une surveillance et à une réglementation équivalentes;
+- e.[^77] une institution de prévoyance professionnelle exemptée d’impôts au sens de l’art. 2, al. 4, let. b, LBA.[^78]
 
 <sup>2</sup>
 
@@ -838,7 +807,7 @@ Une déclaration relative à l’ayant droit économique doit toujours être dem
 - b. si la FINMA a mis en garde contre des abus généralisés ou contre un certain cocontractant;
 - c. si la FINMA a mis en garde de manière générale contre les établissements du pays où le cocontractant a son domicile ou son siège.
 
-###### Art. 65a[^73] Assurance-vie avec gestion séparée du compte ou du dépôt (insurance wrapper)
+###### Art. 65a[^79] Assurance-vie avec gestion séparée du compte ou du dépôt (insurance wrapper)
 
 <sup>1</sup>
 
@@ -876,7 +845,7 @@ Si lors d’une relation d’affaires avec les associés d’une société simpl
 
 <sup>1</sup> Aucune transaction ne peut être exécutée avant l’obtention intégrale des documents et informations exigés pour l’identification du détenteur du contrôle ou de l’ayant droit économique des valeurs patrimoniales.
 
-<sup>2</sup> Lorsque des doutes persistent quant à l’exactitude de la déclaration du cocontractant et qu’ils ne peuvent être levés par d’autres clarifications, l’intermédiaire financier refuse d’établir une relation d’affaires ou la rompt conformément aux dispositions du titre 1, chapitre 9.
+<sup>2</sup> Lorsque des doutes persistent quant à l’exactitude de la déclaration du cocontractant et qu’ils ne peuvent être levés par d’autres clarifications, l’intermédiaire financier refuse d’établir une relation d’affaires ou la rompt dans le respect des art. 9*b* LBA et 12*a*et 12*b*OBA[^80].[^81]
 
 ## Chapitre 3 Renouvellement de la vérification de l’identité du cocontractant ou de l’identification de l’ayant droit économique des valeurs patrimoniales (art. 5 LBA)
 
@@ -890,7 +859,7 @@ La vérification de l’identité du cocontractant ou l’identification du dét
 
 ###### Art. 70 Rupture de la relation d’affaires
 
-L’intermédiaire financier rompt la relation d’affaires le plus rapidement possible, et ce conformément aux dispositions du titre 1, chapitre 9, lorsque:
+Dans le respect des art. 9*b* LBA et 12*a*et 12*b* OBA[^82], l’intermédiaire financier rompt la relation d’affaires le plus rapidement possible, lorsque:[^83]
 
 - a. les doutes sur les indications fournies par le cocontractant ou le détenteur du contrôle subsistent au terme de la procédure décrite à l’art. 69;
 - b. les soupçons se confirment que des indications erronées sur l’identité du cocontractant, du détenteur du contrôle ou de l’ayant droit économique des valeurs patrimoniales lui ont été sciemment fournies.
@@ -907,7 +876,7 @@ L’intermédiaire financier rompt la relation d’affaires le plus rapidement p
 
 <sup>1</sup> L’intermédiaire financier qui a jusqu’à 20 relations d’affaires durables n’a pas besoin d’établir de critères conformément à l’art. 13 permettant de détecter les relations comportant un risque accru.
 
-<sup>2</sup> Les personnes au sens de l’art. 1*b* LB[^74] fixent en tous les cas des critères conformément à l’art. 13.[^75]
+<sup>2</sup> Les personnes au sens de l’art. 1*b* LB[^84] et les intermédiaires financiers selon l’art. 2, al. 2, let. d<sup>quater</sup>, LBA fixent en tous les cas des critères au sens de l’art. 13.[^85]
 
 ###### Art. 73 Transmission de fonds et de valeurs
 
@@ -934,18 +903,18 @@ L’intermédiaire financier doit en particulier conserver les documents suivant
 - c. une note écrite relative aux résultats de l’application des critères énoncés à l’art. 13;
 - d. une note écrite ou les documents relatifs aux résultats des clarifications prévues à l’art. 15;
 - e. les documents relatifs aux transactions effectuées;
-- f. une copie des communications au sens des art. 9, al. 1, LBA et 305<sup>ter</sup>, al. 2, CP[^76];
+- f. une copie des communications au sens des art. 9, al. 1, LBA et 305<sup>ter</sup>, al. 2, CP[^86];
 - g. une liste de ses relations d’affaires soumises à la LBA.
 
 <sup>2</sup> Les documents doivent permettre de reconstituer chaque transaction.
 
 <sup>3</sup> Les documents et pièces justificatives doivent être conservés en Suisse, en un lieu sûr et accessible en tout temps.
 
-<sup>4</sup> La conservation de documents sous forme électronique doit respecter les exigences prévues aux art. 9 et 10 de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^77]. Si le serveur utilisé n’est pas situé en Suisse, l’intermédiaire financier doit disposer en Suisse d’une copie physique ou électronique actuelle des documents pertinents.
+<sup>4</sup> La conservation de documents sous forme électronique doit respecter les exigences prévues aux art. 9 et 10 de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^87]. Si le serveur utilisé n’est pas situé en Suisse, l’intermédiaire financier doit disposer en Suisse d’une copie physique ou électronique actuelle des documents pertinents.
 
 ## Chapitre 6 Mesures organisationnelles
 
-###### Art. 75[^78] Service spécialisé de lutte contre le blanchiment d’argent<br>pour les intermédiaires financiers
+###### Art. 75[^88] Service spécialisé de lutte contre le blanchiment d’argent<br>pour les intermédiaires financiers
 
 <sup>1</sup>
 
@@ -958,19 +927,19 @@ Le service spécialisé de lutte contre le blanchiment d’argent d’un interm�
 
 <sup>3</sup> Les seuils de l’al. 1, let. a, doivent être atteints durant deux des trois exercices précédents ou être prévus dans le plan d’affaires.
 
-###### Art. 75a[^79] Service spécialisé de lutte contre le blanchiment pour les personnes au sens de l’art. 1b LB
+###### Art. 75a[^89] Service spécialisé de lutte contre le blanchiment pour les personnes au sens de l’art. 1b LB
 
-<sup>1</sup> Pour les personnes au sens de l’art. 1*b* LB[^80] qui remplissent les conditions pour obtenir des allègements concernant la gestion des risques et la *compliance* selon l’art. 14*e,* al. 5, de l’ordonnance du 30 avril 2014 sur les banques[^81], le service spécialisé de lutte contre le blanchiment ne doit s’acquitter que des tâches mentionnées à l’art. 24. Ces tâches peuvent alors aussi être remplies par la direction ou un membre de la direction. Les activités à contrôler ne peuvent pas l’être par une personne qui est directement responsable de la relation d’affaires concernée.
+<sup>1</sup> Pour les personnes au sens de l’art. 1*b* LB[^90] qui remplissent les conditions pour obtenir des allègements concernant la gestion des risques et la *compliance* selonl’art. 14*e*, al. 5, de l’ordonnance du 30 avril 2014 sur les banques[^91], le service spécialisé de lutte contre le blanchiment d’argent ne doit s’acquitter que des tâches mentionnées à l’art. 24. Le cas échéant, ces tâches peuvent aussi être remplies par la direction ou un membre de la direction. Les activités à contrôler ne peuvent pas l’être par une personne qui est directement responsable de la relation d’affaires concernée.[^92]
 
 <sup>2</sup> La FINMA peut dans tous les cas exiger que les tâches mentionnées à l’art. 25 soient remplies lorsque cela s’avère nécessaire pour lutter contre le blanchiment d’argent et le financement du terrorisme.
 
-###### Art. 76[^82]
+###### Art. 76[^93]
 
 # Titre 6 Dispositions finales et transitoires
 
 ###### Art. 77 Abrogation d’un autre acte
 
-L’ordonnance de la FINMA du 8 décembre 2010 sur le blanchiment d’argent[^83] est abrogée.
+L’ordonnance de la FINMA du 8 décembre 2010 sur le blanchiment d’argent[^94] est abrogée.
 
 ###### Art. 78 Dispositions transitoires
 
@@ -980,11 +949,15 @@ L’ordonnance de la FINMA du 8 décembre 2010 sur le blanchiment d’argent[^83
 
 <sup>3</sup> Les dispositions relatives à l’identification du détenteur du contrôle sont applicables aux relations d’affaires nouvellement engagées à compter du 1<sup>er</sup> janvier 2016. Elles sont applicables aux relations d’affaires qui existaient le 1<sup>er</sup> janvier 2016, si une nouvelle vérification de l’identité du cocontractant ou identification de l’ayant droit économique des valeurs patrimoniales est nécessaire au cours de la relation d’affaires.
 
-###### Art. 78a[^84] Dispositions transitoires concernant la modification<br>du 4 novembre 2020
+###### Art. 78a[^95] Dispositions transitoires concernant la modification<br>du 4 novembre 2020
 
-<sup>1</sup> Pour les intermédiaires financiers selon l’art. 2, al. 2, let. a<sup>bis</sup>, LBA, la présente ordonnance s’applique à partir du moment où l’autorisation selon l’art. 74, al. 2, LEFin[^85] leur a été octroyée.
+<sup>1</sup> Pour les intermédiaires financiers selon l’art. 2, al. 2, let. a<sup>bis</sup>, LBA, la présente ordonnance s’applique à partir du moment où l’autorisation selon l’art. 74, al. 2, LEFin[^96] leur a été octroyée.
 
 <sup>2</sup> L’art. 65*a* s’applique pour les relations d’affaires qui ont été nouvellement contractées à partir de l’octroi de l’autorisation selon l’art. 74, al. 2, LEFin.
+
+###### Art. 78b[^97] Disposition transitoire relative à la modification du 27 octobre 2022
+
+L’intermédiaire financier est tenu de mettre en œuvre les mesures techniques selon l’art. 51*a,*al. 1<sup>bis</sup>, dans les six mois suivant l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 79 Entrée en vigueur
 
@@ -1068,7 +1041,7 @@ Annexe
 [^4]: Depuis le 1er juil. 2016 «SCmPC».
 [^5]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^6]: RS 954.1
-[^7]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^7]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
 [^8]: Abrogé par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
 [^9]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
 [^10]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
@@ -1091,59 +1064,71 @@ Annexe
 [^27]: Nouvelle expression selon l’annexe ch. 4 al. 3 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
 [^28]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
 [^29]: RS 952.0
-[^30]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^30]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
 [^31]: RS 311.0
-[^32]: RS 956.1
-[^33]: Introduite par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^34]: Introduit par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^35]: RS 311.0
-[^36]: RS 311.0
-[^37]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^32]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^33]: Introduit par le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^34]: RS 956.1
+[^35]: Introduite par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^36]: Introduit par le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^37]: Introduit par le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
 [^38]: RS 311.0
-[^39]: RS 311.0
-[^40]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^41]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^42]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^43]: La convention peut être consultée gratuitement sur le site de l’Association suisse des banquiers: www.swissbanking.org.
-[^44]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^45]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^46]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^47]: Nouvelle expression selon l’annexe ch. 4 al. 1 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
-[^48]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^49]: Depuis le 1er juil. 2016 «SCmPC».
-[^50]: La convention peut être consultée gratuitement sur le site de l’Association suisse des banquiers: www.swissbanking.org.
+[^39]: Introduite par le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^40]: Abrogés par le ch. I de l’O de la FINMA du 27 oct. 2022, avec effet au 1er janv. 2023 (RO 2022 703).
+[^41]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^42]: La convention peut être consultée gratuitement sur le site de l’Association suisse des banquiers: www.swissbanking.org.
+[^43]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^44]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^45]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^46]: Nouvelle expression selon l’annexe ch. 4 al. 1 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
+[^47]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^48]: Depuis le 1er juil. 2016 «SCmPC».
+[^49]: La convention peut être consultée gratuitement sur le site de l’Association suisse des banquiers: www.swissbanking.org.
+[^50]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
 [^51]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^52]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^53]: La convention peut être consultée gratuitement sur le site de l’Association suisse des banquiers: www.swissbanking.org
-[^54]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^55]: Le règlement peut être consulté gratuitement sur le site de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent: www.sro-svv.ch
-[^56]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^57]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^58]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^59]: Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018 (RO 2018 5333). Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^60]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^61]: Nouvelle expression selon l’annexe ch. 4 al. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
+[^52]: La convention peut être consultée gratuitement sur le site de l’Association suisse des banquiers: www.swissbanking.org
+[^53]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^54]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^55]: Le règlement peut être consulté gratuitement sur le site de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent: www.sro-svv.ch.
+[^56]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^57]: RS 952.0
+[^58]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^59]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^60]: Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018 (RO 2018 5333). Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^61]: RS 952.0
 [^62]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^63]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^64]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
-[^65]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^66]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^67]: Abrogé par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
-[^68]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^69]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^70]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
-[^71]: Introduite par le ch. I de l’O de la FINMA du 10 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6355).
-[^72]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^73]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^74]: RS 952.0
-[^75]: Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5333).
-[^76]: RS 311.0
-[^77]: RS 221.431
+[^63]: Nouvelle expression selon l’annexe ch. 4 al. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
+[^64]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^65]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^66]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
+[^67]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^68]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^69]: Introduit par le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^70]: Abrogé par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^71]: RS 955.01
+[^72]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^73]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^74]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^75]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 20 juin 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2691).
+[^76]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^77]: Introduite par le ch. I de l’O de la FINMA du 10 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6355).
 [^78]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^79]: Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5333).
-[^80]: RS 952.0
-[^81]: RS 952.02
-[^82]: Abrogé par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
-[^83]: [RO 2010 6295]
-[^84]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^85]: RS 954.1
+[^79]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^80]: RS 955.01
+[^81]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^82]: RS 955.01
+[^83]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^84]: RS 952.0
+[^85]: Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018 (RO 2018 5333). Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^86]: RS 311.0
+[^87]: RS 221.431
+[^88]: Nouvelle teneur selon l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^89]: Introduit par le ch. I de l’O de la FINMA du 5 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5333).
+[^90]: RS 952.0
+[^91]: RS 952.02
+[^92]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
+[^93]: Abrogé par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^94]: [RO 2010 6295]
+[^95]: Introduit par l’annexe ch. 4 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^96]: RS 954.1
+[^97]: Introduit par le ch. I de l’O de la FINMA du 27 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 703).
