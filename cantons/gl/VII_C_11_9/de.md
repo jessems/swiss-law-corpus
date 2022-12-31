@@ -3,133 +3,95 @@ jurisdiction: "GL"
 number: "VII C/11/9"
 title: "Verordnung über die Fuss- und Wanderwege"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34113/de"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/9/versions/2334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6913"
-format: "pdf"
+format: "lexwork"
 ---
 
 VII C/11/9
+
 Verordnung über die Fuss- und Wanderwege
-Vom 15. Februar 2006 (Stand 7. Mai 2006)
+
+Vom 15.02.2006 (Stand 01.01.2023)
 
 Der Landrat,
-gestützt auf Artikel 89 Buchstabe d der Kantonsverfassung 1) und das Bundesgesetz über Fuss- und Wanderwege vom 4. Oktober 1985,
+
+gestützt auf Artikel 89 Buchstabe d der Kantonsverfassung[^1] und das Bundesgesetz über Fuss- und Wanderwege vom 4. Oktober 1985,
+
 verordnet:
-Art. 1
 
-Kantonale Fachstelle, Fachorganisationen
+###### Art. 1 Kantonale Fachstelle, Fachorganisationen
 
-Der Regierungsrat bezeichnet die kantonale Fachstelle für Fuss- und Wanderwege.
-2
-Die Fachstelle kann einzelne Aufgaben geeigneten Fachorganisationen
-übertragen.
-1
+<sup>1</sup> Der Regierungsrat bezeichnet die kantonale Fachstelle für Fuss- und Wanderwege.
 
-Art. 2
+<sup>2</sup> Die Fachstelle kann einzelne Aufgaben geeigneten Fachorganisationen übertragen.
 
-Netzpläne
+###### Art. 2 Netzpläne
 
-Die Fuss- und Wanderwege werden in Wegnetzplänen festgehalten. Diese
-Pläne enthalten einerseits die erstellten und anderseits die vorgesehenen
-Wege.
-2
-Die Wegnetzpläne sind mindestens alle zehn Jahre der Entwicklung anzupassen.
-1
+<sup>1</sup> Die Fuss- und Wanderwege werden in Wegnetzplänen festgehalten. Diese Pläne enthalten einerseits die erstellten und anderseits die vorgesehenen Wege.
 
-Art. 3
+<sup>2</sup> Die Wegnetzpläne sind mindestens alle zehn Jahre der Entwicklung anzupassen.
 
-Fusswegnetzpläne
+###### Art. 3 Fusswegnetzpläne
 
-Im Rahmen der Nutzungsplanung gemäss den Bestimmungen des kantonalen Raumplanungs- und Baugesetzes 2) erstellen die Gemeinden Pläne
-über die Fusswegnetze innerhalb der geschlossenen Ortslage.
-1
+<sup>1</sup> Im Rahmen der Nutzungsplanung gemäss den Bestimmungen des kantonalen Raumplanungs- und Baugesetzes[^2] erstellen die Gemeinden Pläne über die Fusswegnetze innerhalb der geschlossenen Ortslage.
 
-Art. 4
+###### Art. 4 Wanderwegnetzpläne
 
-Wanderwegnetzpläne
+<sup>1</sup> Die kantonale Fachstelle erarbeitet zusammen mit den Gemeinden und den Fachorganisationen die Entwürfe für die Wanderwegnetzpläne.
 
-Die kantonale Fachstelle erarbeitet zusammen mit den Gemeinden und den
-Fachorganisationen die Entwürfe für die Wanderwegnetzpläne.
-2
-Der Regierungsrat genehmigt die Entwürfe und eröffnet das Mitwirkungsverfahren, in das die Öffentlichkeit einbezogen ist.
-3
-Nach Abschluss des Mitwirkungsverfahrens überarbeitet die kantonale
-Fachstelle die Entwürfe zuhanden des Regierungsrates. Der Regierungsrat
-erlässt die Wanderwegnetzpläne; diese sind für die Behörden verbindlich.
-1
+<sup>2</sup> Der Regierungsrat genehmigt die Entwürfe und eröffnet das Mitwirkungsverfahren, in das die Öffentlichkeit einbezogen ist.
 
-Art. 5
+<sup>3</sup> Nach Abschluss des Mitwirkungsverfahrens überarbeitet die kantonale Fachstelle die Entwürfe zuhanden des Regierungsrates. Der Regierungsrat erlässt die Wanderwegnetzpläne; diese sind für die Behörden verbindlich.
 
-Fuss- und Wanderwege
+###### Art. 5 Fuss- und Wanderwege
 
-Fuss- und Wanderwege sind öffentlich begangene Strassen im Sinne des
-Strassengesetzes.
-1
+<sup>1</sup> Fuss- und Wanderwege sind öffentlich begangene Strassen im Sinne des Strassengesetzes.
 
-1)
-2)
+<sup>2</sup> In den Netzplänen aufgenommene, bestehende Fuss- und Wanderwege stehen unter der unmittelbaren Aufsicht der Gemeinderäte. Diese sorgen dafür, dass der Gemeingebrauch im Rahmen des Strassengesetzes sowie die Markierung gewährleistet sind.
 
-GS I A/1/1
-GS VII B/1/1
+<sup>3</sup> Bei der Erfüllung ihrer übrigen Aufgaben nehmen die Gemeinden auf die Fuss- und Wanderwege Rücksicht.
+
+<sup>4</sup> Erhebliche Änderungen der Linienführung, die Änderung der Belagsart sowie die Aufhebung von Wanderwegen, die im Netzplan enthalten sind, bedürfen der Genehmigung des zuständigen Departements.
+
+<sup>5</sup> Der Ersatz eines in den Netzplänen enthaltenen Fuss- und Wanderweges ist Sache des Verursachers des Ersatzgrundes.
+
+###### Art. 6 Kantonsbeiträge
+
+<sup>1</sup> Der Kanton kann Beiträge bis 45 Prozent an die Erstellungs-, Markierungs- und Unterhaltskosten von Wanderwegen leisten, die im Netzplan enthalten sind.
+
+<sup>2</sup> Er kann Beiträge an private Fachorganisationen ausrichten, sofern diesen Aufgaben gemäss Artikel 1 Absatz 2 übertragen werden.
+
+<sup>3</sup> Über die Zusprechung von Beiträgen entscheidet bis 25 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat. \*
+
+###### Art. 7 Beschwerderecht
+
+<sup>1</sup> Soweit gegen Verfügungen oder Erlasse von Behörden des Kantons oder der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch den kantonalen Organisationen zu, welche sich statutengemäss mit Fuss- und Wanderwegen befassen.
+
+###### Art. 8 Kantonale Aufsicht
+
+<sup>1</sup> Die kantonale Aufsicht über die in den Netzplänen enthaltenen Wanderwege obliegt dem zuständigen Departement.
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 SBE IX/6 305
 
-1
+# Änderungstabelle - Nach Beschluss
 
-VII C/11/9
-In den Netzplänen aufgenommene, bestehende Fuss- und Wanderwege
-stehen unter der unmittelbaren Aufsicht der Gemeinderäte. Diese sorgen dafür, dass der Gemeingebrauch im Rahmen des Strassengesetzes sowie die
-Markierung gewährleistet sind.
-3
-Bei der Erfüllung ihrer übrigen Aufgaben nehmen die Gemeinden auf die
-Fuss- und Wanderwege Rücksicht.
-4
-Erhebliche Änderungen der Linienführung, die Änderung der Belagsart sowie die Aufhebung von Wanderwegen, die im Netzplan enthalten sind, bedürfen der Genehmigung des zuständigen Departements.
-5
-Der Ersatz eines in den Netzplänen enthaltenen Fuss- und Wanderweges
-ist Sache des Verursachers des Ersatzgrundes.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 15.02.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/6 305 |
+| 31.08.2022 | 01.01.2023 | Art. 6 Abs. 3 | geändert | SBE 2022 39 |
 
-Art. 6
+# Änderungstabelle - Nach Artikel
 
-Kantonsbeiträge
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.02.2006 | 07.05.2006 | Erstfassung | SBE IX/6 305 |
+| Art. 6 Abs. 3 | 31.08.2022 | 01.01.2023 | geändert | SBE 2022 39 |
 
-Der Kanton kann Beiträge bis 45 Prozent an die Erstellungs-, Markierungsund Unterhaltskosten von Wanderwegen leisten, die im Netzplan enthalten
-sind.
-2
-Er kann Beiträge an private Fachorganisationen ausrichten, sofern diesen
-Aufgaben gemäss Artikel 1 Absatz 2 übertragen werden.
-3
-Die Zuständigkeit für die Zusprechung von Beiträgen richtet sich nach dem
-Finanzhaushaltgesetz 2).
-1
-
-Art. 7
-
-Beschwerderecht
-
-Soweit gegen Verfügungen oder Erlasse von Behörden des Kantons oder
-der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch
-den kantonalen Organisationen zu, welche sich statutengemäss mit Fussund Wanderwegen befassen.
-1
-
-Art. 8
-
-Kantonale Aufsicht
-
-Die kantonale Aufsicht über die in den Netzplänen enthaltenen Wanderwege obliegt dem zuständigen Departement.
-1
-
-Art. 9
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
-
-2)
-
-2
-
-GS VI A/1/2
+[^1]: GS I A/1/1
+[^2]: GS VII B/1/1
