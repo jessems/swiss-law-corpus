@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordonnance du 29 mars 2017 sur les structures de l'armée (OStrA)"
 short: "OStrA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-218-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-218-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les structures de l’armée
 
 (OStrA)
 
-du 29 mars 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 29 mars 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -68,7 +68,8 @@ Les Grandes Unités de l’armée sont les suivantes:
 - e. les brigades mécanisées;
 - f. la brigade logistique;
 - g. la brigade d’aide au commandement;
-- h. la brigade d’instruction et d’entraînement des Forces aériennes.
+- h.[^4] la brigade d’aviation;
+- i.[^5] la brigade de défense sol-air.
 
 ###### Art. 5 Formations professionnelles
 
@@ -77,8 +78,9 @@ Les formations professionnelles de l’armée sont les suivantes:
 - a. le commandement d’engagement de la police militaire;
 - b. le commandement d’engagement de la police militaire - service de sécurité;
 - c. le détachement spécial de la police militaire;
-- d. le détachement d’engagement d’élimination des munitions non explosées et du déminage;
-- e. le détachement de reconnaissance de l’armée.
+- d.[^6] le commandement du déminage et de l’élimination des munitions non explosées;
+- e. le détachement de reconnaissance de l’armée;
+- f.[^7] le Service de protection préventive de l’armée.
 
 ###### Art. 6 Militaires non incorporés dans une formation
 
@@ -87,23 +89,15 @@ Ne sont pas incorporés dans une formation:
 - a. les personnes affectées à l’armée au sens de l’art. 6 LAAM;
 - b. les militaires astreints au service qui ont obtenu un congé pour l’étranger;
 - c. les militaires astreints au service qui sont dispensés du service d’appui ou du service actif;
-- d.[^4] les militaires astreints au service pour lesquels une situation personnelle particulière au sens de l’art. 33, al. 2, de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^5] a été constatée et qui, par conséquent, ne peuvent momentanément pas être affectés à une fonction au sein de la troupe;
+- d.[^8] les militaires astreints au service pour lesquels une situation personnelle particulière au sens de l’art. 33, al. 2, de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^9] a été constatée et qui, par conséquent, ne peuvent momentanément pas être affectés à une fonction au sein de la troupe;
 - e. les militaires qui n’ont pas encore accompli leur service d’instruction mais qui ne peuvent pas être incorporés dans une formation pour des raisons d’effectif;
-- e<sup>bis</sup>.[^6] les militaires en formation de sous-officier, de sous-officier supérieur ou d’officier;
+- e<sup>bis</sup>.[^10] les militaires en formation de sous-officier, de sous-officier supérieur ou d’officier;
 - f. les attachés de défense accrédités;
 - g. les militaires en service long qui ont accompli leur service d’instruction;
 - h. le personnel militaire qui a accompli ses services d’instruction;
 - i. les militaires qui sont libérés des obligations militaires en cours d’année.
 
-###### Art. 7 Dispositions transitoires
-
-Pendant au plus la période transitoire fixée à l’art. 6, let. c, OOrgA:
-
-- a. en dérogation à l’art. 2, let. b, ch. 2, OOrgA, le commandement des Forces spéciales est subordonné directement au commandement des Opérations;
-- b. en dérogation à l’art. 2, let. b, ch. 5, OOrgA, aucun commandement de l’Engagement des Forces aériennes n’est créé;
-- c. en dérogation à l’art. 2, let. c, OOrgA, aucun commandement du Soutien n’est créé;
-- d. en dérogation à l’art. 2, let. d, ch. 2, OOrgA, la Formation d’application de défense contre avions est subordonnée directement aux Forces aériennes;
-- e. en dérogation à l’art. 2, let. d, ch. 2, OOrgA, six formations d’application sont créées.
+###### Art. 7[^11]
 
 ###### Art. 8 Abrogation et modification d’autres actes
 
@@ -126,6 +120,7 @@ Annexe 1
 |  |  |  | Instruction opérative |
 | Commandement des Opérations |  |  |  |
 |  | Renseignement militaire |  |  |
+|  |  |  | Service de protection préventive de l’armée |
 |  | Forces terrestres |  |  |
 |  |  |  | Centre de compétences des systèmes techniques et de conduite |
 |  |  |  | Bataillon d’état-major des Forces terrestres 20 |
@@ -201,26 +196,23 @@ Annexe 1
 |  |  |  | Bataillon de police militaire 3 |
 |  |  |  | Bataillon de police militaire 4 |
 |  | Forces aériennes |  |  |
-|  |  |  | Centrale des opérations des Forces aériennes, y compris: Escadre de transport aérien 4 |
-|  |  |  | Commandement de la base aérienne 2, y compris:– escadre de transport aérien 2 – groupe de transport aérien 2– escadre de transport aérien 3– groupe de transport aérien 3 |
+|  |  |  | Centrale des opérations des Forces aériennes, y compris: escadre de transport aérien 4 |
+|  |  |  | Commandement de la base aérienne 2, y compris:– escadre de transport aérien 2– groupe de transport aérien 2– escadre de transport aérien 3– groupe de transport aérien 3 |
 |  |  |  | Commandement de la base aérienne 4 |
-|  |  |  | Commandement de la base aérienne 7 |
+|  |  |  | Commandement de la base aérienne 7, y compris: commandement de drones 84 |
 |  |  |  | Commandement de la base aérienne 11, y compris:– escadre d’aviation 11– groupe d’aérodrome 11– escadre d’aviation 14– groupe d’aérodrome 14– escadre de transport aérien 1– groupe de transport aérien 1 |
 |  |  |  | Commandement de la base aérienne 13, y compris:– escadre d’aviation 13– groupe d’aérodrome 13 |
-|  |  | Brigade d’instruction et d’entraînement des Forces aériennes |  |
-|  |  |  | Commandement de drones 84 |
+|  |  | Brigade d’aviation 31 |  |
 |  |  |  | Groupe radar mobile des Forces aériennes 2 |
 |  |  |  | Groupe de renseignement des Forces aériennes 1 |
 |  |  |  | Groupe de renseignement des Forces aériennes 2 |
-|  |  | Formation d’application de la défense contre avions 33 |  |
+|  |  | Brigade de défense sol-air 33 |  |
 |  |  |  | Groupe de défense contre avions moyenne 32 |
 |  |  |  | Groupe de défense contre avions moyenne 34 |
 |  |  |  | Groupe de défense contre avions moyenne 45 |
 |  |  |  | Groupe d’engins guidés légers de défense contre avions 1 |
 |  |  |  | Groupe d’engins guidés légers de défense contre avions 5 |
 |  |  |  | Groupe d’engins guidés légers de défense contre avions 7 |
-|  |  |  | Groupe mobile d’engins guidés de défense contre avions 4 |
-|  |  |  | Groupe mobile d’engins guidés de défense contre avions 11 |
 |  | Centre de compétences SWISSINT |  |  |
 |  | Commandement des Forces spéciales |  |  |
 |  |  |  | Bataillon d’état-major du commandement des Forces spéciales |
@@ -248,8 +240,8 @@ Annexe 1
 |  | État-major des Affaires sanitaires |  |  |
 | Base d’aide au commandement |  |  |  |
 |  | Brigade d’aide au commandement 41 |  |  |
-|  |  |  | Commandement Systèmes/Instruction des cadres/Support |
-|  |  |  | Bataillon d’aide au commandement 41 |
+|  |  |  | Commandement d’aide au commandement système/instruction/support |
+|  |  |  | Brigade d’aide au commandement <br>Bataillon d’état-major 41 |
 |  |  |  | Bataillon de quartier général 11 |
 |  |  |  | Bataillon de quartier général 22 |
 |  |  |  | Bataillon de quartier général 25 |
@@ -276,9 +268,9 @@ Annexe 1
 |  | Formation d’application des blindés et de l’artillerie |  |  |
 |  | Formation d’application du génie/du sauvetage/NBC |  |  |
 |  |  |  | Bataillon d’intervention d’aide en cas de catastrophe 104 (204) |
-|  |  |  | Centre de compétences NBC/DEMUNEX, y compris: – laboratoire de défense NBC 1– bataillon de défense NBC 10 |
+|  |  |  | Centre de compétences NBC/DEMUNEX, y compris: – commandement DEMUNEX– bataillon de défense NBC 10– bataillon de défense NBC 20 |
 |  |  |  | Centre de compétences du sport de l’armée |
-|  | Formation d’application de la défense contre avions et de l’aide au commandement |  |  |
+|  | Formation d’application d’aide au commandement |  |  |
 |  | Formation d’application de la logistique |  |  |
 |  |  |  | Centre de compétences du service vétérinaire et des animaux de l’armée, y compris groupe vétérinaire et animaux de l’armée 13 |
 |  | Personnel de l’armée |  |  |
@@ -294,21 +286,26 @@ I
 
 Les actes mentionnés ci-après sont abrogés:
 
-- 1. l’ordonnance du 26 novembre 2003 sur l’organisation de l’armée[^7];
-- 2. l’ordonnance du 29 mars 1995 sur le Service psycho-pédagogique de l’armée[^8].
+- 1. l’ordonnance du 26 novembre 2003 sur l’organisation de l’armée[^12];
+- 2. l’ordonnance du 29 mars 1995 sur le Service psycho-pédagogique de l’armée[^13].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^9]
+…[^14]
 
 [^1]: RS 510.10
 [^2]: RS 513.1
 [^3]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4319).
-[^4]: Nouvelle teneur selon l’annexe 7 ch. II 4 de l’O du 22 nov. 2017 sur les obligations militaires, en vigueur le 1er janv. 2018 (RO 2017 7405). Erratum du 29 janv. 2019, ne concerne que le texte allemand (RO 2019 421).
-[^5]: RS 512.21
-[^6]: Introduite par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4319).
-[^7]: [RO 2003 4731, 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195, 2012 3415 ch. III 6985, 2013 4465]
-[^8]: [RO 1995 3514, 2009 6667 annexe 36 ch. 6]
-[^9]: Les mod. peuvent être consultées au RO 2017 2307.
+[^4]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 826).
+[^5]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 826).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 826).
+[^7]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 826).
+[^8]: Nouvelle teneur selon l’annexe 7 ch. II 4 de l’O du 22 nov. 2017 sur les obligations militaires, en vigueur le 1er janv. 2018 (RO 2017 7405). Erratum du 29 janv. 2019, ne concerne que le texte allemand (RO 2019 421).
+[^9]: RS 512.21
+[^10]: Introduite par le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4319).
+[^11]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 826).
+[^12]: [RO 2003 4731, 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195, 2012 3415 ch. III 6985, 2013 4465]
+[^13]: [RO 1995 3514, 2009 6667 annexe 36 ch. 6]
+[^14]: Les mod. peuvent être consultées au RO 2017 2307.
