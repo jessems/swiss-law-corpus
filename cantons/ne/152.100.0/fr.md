@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213456/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-1er janvier 2022
+1er janvier 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -166,7 +166,7 @@ d'Etat.
 Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat
 Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017 et A du 25 mai
 2021 (FO 2021 N° 21) avec effet immédiat
-Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1er juin 2017 et A du 25 mai
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017 et A du 25 mai
 2021 (FO 2021 N° 21) avec effet immédiat
 Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1er mars 2015 et A du 25 mai
 2021 (FO 2021 N° 21) avec effet immédiat
@@ -322,15 +322,16 @@ Etablissements de détention La Promenade
 Police neuchâteloise
 Service de la sécurité civile et militaire
 Service de la culture
-Office du patrimoine et de l'archéologie
 25)
 
-Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat et A du 6 décembre 2021
-(FO 2021 N° 49) avec effet au 1er janvier 2022
+Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat, A du 6 décembre 2021
+(FO 2021 N° 49) avec effet au 1er janvier 2022 et A du 21 décembre 2022 (FO 2022 N° 51)
+avec effet au 1er janvier 2023
 
 5
 
 152.100.0
+Office du patrimoine et de l'archéologie
 Office des archives de l'Etat
 Service des ressources humaines
 Service juridique
@@ -374,10 +375,10 @@ Service de la faune, des forêts et de la nature
 Service de l'agriculture
 Office des améliorations structurelles
 Office des paiements directs
-Office de la viticulture et de l’agroécologie
 6
 
 152.100.0
+Office de la viticulture et de l’agroécologie
 Evologia
 Service de la consommation et des affaires vétérinaires
 Service de la géomatique et du registre foncier
@@ -392,12 +393,11 @@ Direction
 Office du marché du travail
 Office des relations et des conditions de travail
 Service des migrations
-Direction juridique
 Direction finances et administration
-Office du séjour et de l'établissement
+Office des conditions de séjour
 Office de la main-d'œuvre
-Office de l'asile en premier accueil
-Office de l'asile en second accueil
+Office social de l'asile en premier accueil
+Office social de l'asile en second accueil
 Office de l’intégration et de la formation du domaine de l’asile
 Service de la cohésion multiculturelle
 Service de l'action sociale
