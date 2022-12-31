@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.10"
 title: "Verordnung über die Rechnungslegung der Einwohnergemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/221680/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/248276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2952"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ format: "pdf"
 Verordnung
 über die Rechnungslegung der Einwohnergemeinden
 (Gemeinderechnungsverordnung)
-Vom 14. Februar 2012 (Stand 1. Januar 2021)
+Vom 14. Februar 2012 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) sowie auf
-die §§ 100 Abs. 4 und 165 Abs. 2 Satz 2 des Gesetzes vom 28. Mai 19702)
-über die Organisation und Verwaltung der Gemeinden (Gemeindegesetz,
-GemG),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) sowie auf die §§ 100 Abs. 4 und 165 Abs. 2 Satz 2 des Gesetzes vom 28. Mai 19702) über die Organisation und Verwaltung der Gemeinden
+(Gemeindegesetz, GemG),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -46,8 +45,8 @@ Periode erfasst, in der sie verursacht werden. Die Bilanz wird als Stichtagsrech
 e.
 Wesentlichkeit: Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden
 offen gelegt.
-1) GS 29.276, SGS 100
-2) GS 24.293,SGS 180
+1) SGS 100
+2) SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -501,18 +500,13 @@ Sie enthält die sinngemässen Angaben gemäss § 29 Abs. 2 und 3 ohne deren Bst
 § 30
 Auflistung der Finanzkennzahlen
 1
-Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt
-(kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
+Die Auflistung der Finanzkennzahlen umfasst die vom Amt für Daten und Statistik (kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
 § 31
 Erläuterungen des Gemeinderats (§ 158 Abs. 3 GemG)
 1
 Die Erläuterungen des Gemeinderats zum Budget umfassen Erklärungen
 zum Rechnungsmodell sowie Aussagen zur finanzpolitischen Tragbarkeit.
-§ 32
-Passation des Budgets (§ 168a Abs. 1 GemG)
-1
-Das Budget ist spätestens 2 Wochen nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrates in Papier- sowie in elektronischer Form
-dem Amt einzureichen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -521,6 +515,11 @@ GS 37.0836
 
 180.10
 
+§ 32
+Passation des Budgets (§ 168a Abs. 1 GemG)
+1
+Das Budget ist spätestens 2 Wochen nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrats in elektronischer Form via Webplattform sowie im PDF-Format dem Amt einzureichen. *
+2
 Zusätzlich ist einzureichen:
 a.
 der Gemeindeversammlungs- oder Einwohnerratsbeschluss,
@@ -531,10 +530,8 @@ der Bericht der Rechnungsprüfungskommission.
 3
 Fristgerecht eingereichte Budgets, zu denen die Direktion den Gemeinden bis
 zum 31. März keinen Bericht erstattet hat, haben passiert.
-2
-
 § 33
-Verspäteter Beschluss des Budgets (§ 158 Absatz 1 GemG)
+Verspäteter Beschluss des Budgets (§ 158 Abs. 1 GemG)
 1
 Unterlässt es die Gemeindeversammlung oder der Einwohnerrat, das Budget
 bis zum 31. Dezember zu beschliessen, so sind die zuständigen Gemeindebehörden ermächtigt, die für ihre Verwaltungstätigkeit unerlässlichen Ausgaben
@@ -570,7 +567,15 @@ k.
 die Detaildarstellung der Bilanz.
 3
 Jeder Betrag gemäss Abs. 2 Bst. a und c–h ist mit den entsprechenden Beträgen des Budgets sowie der letzten Jahresrechnung zu ergänzen.
-4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+11
+
+180.10
+
 Der Jahresrechnung sind beizulegen:
 a.
 der Eigenkapitalnachweis,
@@ -580,23 +585,13 @@ c.
 die Auflistung der Anlagen des Finanzvermögens,
 d.
 die Auflistung der kurz- und langfristigen Finanzverbindlichkeiten,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-11
-
-180.10
-
 e.
 die Auflistung der Rückstellungen,
 f.
 die Auflistung der Eventualverpflichtungen und -guthaben,
 g.
 die Auflistung der privatrechtlichen Zweckbindungen,
-*
-h.
-die Auflistung der Investitionen ins Verwaltungsvermögen,
+h. * die Auflistung der Investitionen ins Verwaltungsvermögen,
 hbis. * die Auflistung der Investitionen ins Finanzvermögen,
 i.
 die Auflistung der Finanzkennzahlen,
@@ -604,6 +599,8 @@ k.
 die Auflistung der Gemeindebeteiligungen,
 l.
 die Auflistung der interkommunalen Zusammenarbeit.
+4
+
 § 35
 Ergebnisübersicht
 1
@@ -635,12 +632,6 @@ Zusammenzug und Detaildarstellung der Bilanz
 1
 Die Bilanz umfasst die Jahresanfangsbestände, die Zugänge, die Abgänge
 und die Jahresendbestände.
-§ 39
-Eigenkapitalnachweis
-1
-Der Eigenkapitalnachweis zeigt die Veränderung des Eigenkapitals detailliert
-auf.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -649,6 +640,11 @@ GS 37.0836
 
 180.10
 
+§ 39
+Eigenkapitalnachweis
+1
+Der Eigenkapitalnachweis zeigt die Veränderung des Eigenkapitals detailliert
+auf.
 § 40
 
 Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens
@@ -698,6 +694,15 @@ d.
 den Anschaffungswert;
 e.
 den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+13
+
+180.10
+
 § 42
 Auflistung der kurz- und langfristigen Finanzverbindlichkeiten
 1
@@ -707,22 +712,12 @@ a.
 das Bilanzkonto;
 b.
 die Gläubigerschaft;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-13
-
-180.10
-
 c.
-d.
-e.
-
 der Beginn und die Fälligkeit;
+d.
 den Zinssatz und den Zinsaufwand im Rechnungsjahr;
+e.
 den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
-
 § 43
 Auflistung der Rückstellungen
 1
@@ -764,14 +759,6 @@ d.
 der beschlossene Ausgabenbetrag;
 e.
 der kumulierte, getätigte Ausgabenbetrag am Ende des letzten abgeschlossenen Rechnungsjahres;
-f.
-der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
-Rechnungsjahres;
-g.
-der getätigte Ausgabenbetrag im Rechnungsjahr;
-h.
-der verbleibende Ausgabenbetrag am Ende des Rechnungsjahres;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -780,11 +767,19 @@ GS 37.0836
 
 180.10
 
-i.
+f.
 
+der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
+Rechnungsjahres;
+der getätigte Ausgabenbetrag im Rechnungsjahr;
+der verbleibende Ausgabenbetrag am Ende des Rechnungsjahres;
 bei Investitionen, die im Rechnungsjahr abgeschlossenen worden sind,
 das Datum der Genehmigung der Schlussabrechnung durch den
 Gemeinderat.
+
+g.
+h.
+i.
 
 § 46a * Auflistung der Investitionen ins Finanzvermögen
 1
@@ -795,8 +790,7 @@ Bst. a.
 § 47
 Auflistung der Finanzkennzahlen
 1
-Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt
-(kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
+Die Auflistung der Finanzkennzahlen umfasst die vom Amt für Daten und Statistik (kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
 § 48
 Auflistung der Gemeindebeteiligungen
 1
@@ -825,6 +819,15 @@ Haftungsumfang der Gemeinde;
 d.
 Namen der Vertreterinnen und Vertreter der Gemeinde in der juristischen
 Person.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+15
+
+180.10
+
 § 49
 Auflistung der interkommunalen Zusammenarbeit
 1
@@ -835,14 +838,6 @@ b.
 gemeinsame Amtsstellen,
 c.
 gemeinsame Kommissionen,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-15
-
-180.10
-
 d.
 gemeinsame Behörden,
 e.
@@ -875,8 +870,8 @@ Passation der Jahresrechnung (§ 168a Abs. 1 GemG)
 1
 Die Jahresrechnung ist mit sämtlichen Beilagen spätestens 2 Wochen nach
 dem Beschluss der Gemeindeversammlung oder des Einwohnerrats dem Amt
-einzureichen. Sie ist zusätzlich in elektronischer Form einzureichen, wenn Änderungen gegenüber dem gemeinderätlichen Entwurf beschlossen worden
-sind.
+im PDF-Format einzureichen. Sie ist zusätzlich in elektronischer Form via
+Webplattform einzureichen, wenn Änderungen gegenüber dem gemeinderätlichen Entwurf beschlossen worden sind. *
 2
 Zusätzlich sind einzureichen:
 a.
@@ -887,6 +882,14 @@ der Bericht der Rechnungsprüfungskommission.
 Fristgerecht eingereichte Jahresrechnungen, zu denen die Direktion den
 Gemeinden bis zum 30. September keinen Bericht erstattet hat, haben passiert.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+16
+
+180.10
+
 8 Globalbudgetierung
 § 52
 Globalbudgetierung
@@ -896,28 +899,16 @@ Die Gemeinden können durch Reglement die Globalbudgetierung einführen.
 Die Globalbudgetierung beinhaltet:
 a.
 die Beschreibung aller oder einiger kommunaler Aufgaben als Produkte;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-16
-
-180.10
-
 b.
-
 die Zusammenfassung verwandter Produkte zu Produktegruppen, welche
 einem oder mehreren Konten der funktionalen Gliederung der Erfolgsrechnung entsprechen müssen;
+c.
 die Verbindung der Produktegruppen mit einem Leistungsauftrag sowie
 mit einem Globalbudget;
-die Befugnis des Gemeinderates, die Beträge der einzelnen Konten innerhalb des Globalbudgets zu verschieben oder auf das neue Rechnungsjahr zu übertragen;
-die Vornahme von Wirksamkeitsprüfungen.
-
-c.
 d.
+die Befugnis des Gemeinderats, die Beträge der einzelnen Konten innerhalb des Globalbudgets zu verschieben oder auf das neue Rechnungsjahr zu übertragen;
 e.
-
+die Vornahme von Wirksamkeitsprüfungen.
 § 53
 Zuständigkeiten
 1
@@ -947,12 +938,6 @@ beschliessen.
 Die Gemeinde reicht dem Kanton das Budget und die Jahresrechnung in der
 Form gemäss Abs. 1 ein. Zudem reicht sie sie vollständig in der konventionellen Form ein.
 
-9 Rechnungsprüfungskommission
-§ 55
-Aufgaben (§ 99, § 158 Abs. 1 und § 164 Abs. 2 GemG)
-1
-Die Rechnungsprüfungskommission prüft die Rechnungslegung, berät gegebenenfalls finanzielle Einzelgeschäfte vor, begutachtet das Budget und prüft
-die Jahresrechnung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -961,6 +946,13 @@ GS 37.0836
 
 180.10
 
+9 Rechnungsprüfungskommission
+§ 55
+Aufgaben (§ 99, § 158 Abs. 1 und § 164 Abs. 2 GemG)
+1
+Die Rechnungsprüfungskommission prüft die Rechnungslegung, berät gegebenenfalls finanzielle Einzelgeschäfte vor, begutachtet das Budget und prüft
+die Jahresrechnung.
+2
 Sie prüft insbesondere die Buchführung, den Rechnungsabschluss sowie die
 Einhaltung der Gesetzes- und Verordnungsvorschriften.
 3
@@ -979,8 +971,6 @@ b.
 Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
 5
 Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.
-2
-
 § 56
 Berichterstattung, Anzeige (§ 99 Abs. 2 GemG)
 1
@@ -997,12 +987,6 @@ Auf den 1. Januar 2014 hin:
 a.
 sind die bisherigen, freiwilligen Spezialfinanzierungen und Fonds, für die
 keine Reglementsgrundlage besteht, aufzulösen und in der Eröffnungsbilanz 2014 mit dem Bilanzüberschuss resp. dem Bilanzfehlbetrag zu verrechnen;
-b. * sind die Sach- und Finanzanlagen des Finanzvermögens sowie die Rückstellungen nach den neuen Bewertungsgrundsätzen neu zu bewerten.
-2
-Das bisherige Verwaltungsvermögen ohne der Darlehen und Beteiligungen
-sowie ohne der unbebauten Grundstücke ist pauschal zum Buchwert vom
-31. Dezember 2013 gemäss den Abschreibungssätzen von Anhang II
-abzuschreiben.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1012,6 +996,15 @@ GS 37.0836
 
 180.10
 
+b. *
+
+sind die Sach- und Finanzanlagen des Finanzvermögens sowie die Rückstellungen nach den neuen Bewertungsgrundsätzen neu zu bewerten.
+2
+Das bisherige Verwaltungsvermögen ohne der Darlehen und Beteiligungen
+sowie ohne der unbebauten Grundstücke ist pauschal zum Buchwert vom
+31. Dezember 2013 gemäss den Abschreibungssätzen von Anhang II
+abzuschreiben.
+3
 Der Regierungsrat kann im Einzelfall und auf Gesuch hin Abschreibungssätze
 auf dem bestehenden Verwaltungsvermögen bewilligen, die von dieser Verordnung abweichen. Das Gesuch ist spätestens bis 30. Juni 2014 dem Amt einzureichen.
 4
@@ -1022,8 +1015,6 @@ dem Amt bis am 31. Oktober 2014 einzureichen. *
 5
 Die Nachführung der Jahresrechnungen 2012 und 2013 für die §§ 26 Abs. 2
 und § 34 Abs. 3 ist fakultativ.
-3
-
 § 57a * Ausfinanzierung der BLPK
 1
 Für die Ausfinanzierung der Basellandschaftlichen Pensionskasse sind per
@@ -1044,6 +1035,15 @@ Aufwertungsgewinne gemäss § 8 Abs. 2, die nach dem 1. Januar 2014 eintreten, s
 § 57b * Auflösung der Neubewertungsreserve
 1
 Die Neubewertungsreserve gemäss altrechtlichem § 9 ist im Rechnungsjahr 2017 erfolgswirksam aufzulösen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+19
+
+180.10
+
 § 58
 Spätere Anwendung des neuen Rechts
 1
@@ -1051,15 +1051,6 @@ Die Zweckverbände und Anstalten wenden das neue Recht spätestens ab
 1. Januar 2017 an.
 2
 Auf den Zeitpunkt der Anwendung hin gilt § 57 sinngemäss.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-180.10
-
-19
-
 § 59
 Änderung der Finanzausgleichsverordnung
 1
@@ -1069,7 +1060,7 @@ Die Finanzausgleichsverordnung vom 15. Dezember 2009 3) wird wie folgt geändert
 Änderung der Verordnung über Sprachentwicklung und Kommunikation
 1
 Die Verordnung vom 9. November 2004 5) über den Förderunterricht in
-Sprachentwicklung und Kommunikation wird wie folgt geändert: ... 6)
+Sprachentwicklung und Kommunikation wird wie folgt geändert: ...6)
 § 61
 Aufhebung bisherigen Rechts
 1
@@ -1101,8 +1092,8 @@ GS 37.0836
 
 20
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1146,7 +1137,7 @@ GS 2014.046
 
 01.01.2014
 
-§ 57 Abs. 1, lit. b.
+§ 57 Abs. 1, Bst. b.
 
 geändert
 
@@ -1226,7 +1217,7 @@ GS 2014.049
 
 01.01.2015
 
-§ 26 Abs. 3, lit. a.
+§ 26 Abs. 3, Bst. a.
 
 aufgehoben
 
@@ -1266,7 +1257,7 @@ GS 2014.049
 
 01.01.2015
 
-§ 34 Abs. 4, lit. h.
+§ 34 Abs. 4, Bst. h.
 
 geändert
 
@@ -1276,7 +1267,7 @@ GS 2014.049
 
 01.01.2015
 
-§ 34 Abs. 4, lit. hbis.
+§ 34 Abs. 4, Bst. hbis.
 
 eingefügt
 
@@ -1336,7 +1327,7 @@ GS 2017.067
 
 31.12.2017
 
-§ 14 Abs. 1, lit. d.
+§ 14 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -1356,7 +1347,7 @@ GS 2017.067
 
 31.12.2019
 
-§ 14 Abs. 1, lit. e.
+§ 14 Abs. 1, Bst. e.
 
 geändert
 
@@ -1366,7 +1357,7 @@ GS 2020.004
 
 31.12.2019
 
-§ 14 Abs. 1, lit. f.
+§ 14 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -1386,7 +1377,7 @@ GS 2020.004
 
 31.12.2019
 
-§ 22 Abs. 2, lit. b.
+§ 22 Abs. 2, Bst. b.
 
 geändert
 
@@ -1396,7 +1387,7 @@ GS 2020.004
 
 31.12.2019
 
-§ 22 Abs. 2, lit. c.
+§ 22 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -1446,7 +1437,7 @@ GS 2020.004
 
 01.01.2021
 
-§ 22 Abs. 2, lit. c.
+§ 22 Abs. 2, Bst. c.
 
 geändert
 
@@ -1456,11 +1447,31 @@ GS 2020.090
 
 01.01.2021
 
-§ 22 Abs. 2, lit. d.
+§ 22 Abs. 2, Bst. d.
 
 eingefügt
 
 GS 2020.090
+
+27.09.2022
+
+01.01.2023
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 51 Abs. 1
+
+geändert
+
+GS 2022.076
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1473,7 +1484,7 @@ GS 37.0836
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1521,7 +1532,7 @@ eingefügt
 
 GS 2014.046
 
-§ 14 Abs. 1, lit. d.
+§ 14 Abs. 1, Bst. d.
 
 28.11.2017
 
@@ -1531,7 +1542,7 @@ aufgehoben
 
 GS 2017.067
 
-§ 14 Abs. 1, lit. e.
+§ 14 Abs. 1, Bst. e.
 
 14.01.2020
 
@@ -1541,7 +1552,7 @@ geändert
 
 GS 2020.004
 
-§ 14 Abs. 1, lit. f.
+§ 14 Abs. 1, Bst. f.
 
 14.01.2020
 
@@ -1561,7 +1572,7 @@ eingefügt
 
 GS 2020.004
 
-§ 22 Abs. 2, lit. b.
+§ 22 Abs. 2, Bst. b.
 
 14.01.2020
 
@@ -1571,7 +1582,7 @@ geändert
 
 GS 2020.004
 
-§ 22 Abs. 2, lit. c.
+§ 22 Abs. 2, Bst. c.
 
 14.01.2020
 
@@ -1581,7 +1592,7 @@ eingefügt
 
 GS 2020.004
 
-§ 22 Abs. 2, lit. c.
+§ 22 Abs. 2, Bst. c.
 
 17.11.2020
 
@@ -1591,7 +1602,7 @@ geändert
 
 GS 2020.090
 
-§ 22 Abs. 2, lit. d.
+§ 22 Abs. 2, Bst. d.
 
 17.11.2020
 
@@ -1691,7 +1702,7 @@ eingefügt
 
 GS 2014.049
 
-§ 26 Abs. 3, lit. a.
+§ 26 Abs. 3, Bst. a.
 
 27.05.2014
 
@@ -1731,7 +1742,17 @@ eingefügt
 
 GS 2014.049
 
-§ 34 Abs. 4, lit. h.
+§ 32 Abs. 1
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.076
+
+§ 34 Abs. 4, Bst. h.
 
 27.05.2014
 
@@ -1741,7 +1762,7 @@ geändert
 
 GS 2014.049
 
-§ 34 Abs. 4, lit. hbis.
+§ 34 Abs. 4, Bst. hbis.
 
 27.05.2014
 
@@ -1791,7 +1812,17 @@ geändert
 
 GS 2014.049
 
-§ 57 Abs. 1, lit. b.
+§ 51 Abs. 1
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.076
+
+§ 57 Abs. 1, Bst. b.
 
 20.05.2014
 
