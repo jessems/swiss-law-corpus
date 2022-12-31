@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.262"
 title: "Allgemeine Studienordnung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2008-02-01"
-source: "https://zh.odat.ch/cc/414.262-060.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.262-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23529"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -219,9 +219,9 @@ Die Hochschulleitung legt die Wochen- und Tagesstrukturen in einer Richtlinie fe
 - b. die Leistungskontrollen erfolgreich absolviert und
 - c. die erforderlichen ECTS-Punkte nachgewiesen wurden.
 
-<sup>2</sup> Die Departementsleitung teilt den Studierenden die Bewertung der erbrachten Studienleistungen schriftlich mit. Auf Gesuch hin ist die Bewertung zu begründen. Die ZHdK kann die Studierenden vorab darüber orientieren, ob sie das Studium erfolgreich abgeschlossen haben.
+<sup>2</sup> Die Departementsleitung teilt den Studierenden die Bewertung der erbrachten Studienleistungen schriftlich mit. Auf Gesuch hin ist die Bewertung zu begründen. Die ZHdK kann die Studierenden vorab darüber orientieren, ob sie das Studiusm erfolgreich abgeschlossen haben.
 
-<sup>3</sup> Bei einem erfolgreichen Studienabschluss wird eine Diplomurkunde der Zürcher Fachhochschule für ein Bachelor-Diplom des entsprechenden Studienganges und dessen Vertiefung oder ein Master-Diplom des entsprechenden Studienganges und dessen Vertiefung erteilt.
+<sup>3</sup> Bei einem erfolgreichen Studienabschluss wird eine Diplomurkunde der Zürcher Hochschule der Künste für ein Bachelor-Diplom des entsprechenden Studiengangs und dessen Vertiefung oder ein Master-Diplom des entsprechenden Studiengangs und dessen Vertiefung erteilt.[^3]
 
 <sup>4</sup> Ist das Studium nicht erfolgreich abgeschlossen worden, stellt die ZHdK eine Bestätigung über die erbrachten Studienleistungen aus.
 
@@ -287,3 +287,4 @@ klar nicht bestanden Abstufungen: 3 = ungenügend, 2 = schwach, 1 = sehr schwach
 
 [^1]: OS 63, 21.
 [^2]: LS 414.10.
+[^3]: Fassung gemäss B vom 27. September 2022 (OS 77, 572; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
