@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/1654/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/2357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Brandschutz und die Feuerwehr
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.09.2014)
+Vom 07.05.1995 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -46,6 +46,10 @@ Vom 07.05.1995 (Stand 01.09.2014)
 ###### Art. 6 Zuständigkeit der Gemeinden
 
 <sup>1</sup> Im Rahmen dieses Gesetzes obliegen den Gemeinden alle Massnahmen, die nicht vom Kanton wahrgenommen werden.
+
+###### Art. 6a \* Datenbearbeitung
+
+<sup>1</sup> Die Glarnersach und die Gemeinden sind befugt, die zur Erfüllung ihrer Aufgaben geeigneten und erforderlichen Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten. Sie dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten, an Dritte bekanntgeben, sofern dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
 ###### Art. 7 Sorgfaltspflicht
 
@@ -605,6 +609,7 @@ SBE VI/1 48
 | 05.05.2013 | 01.01.2014 | Art. 49 Abs. 3 | aufgehoben | SBE 2013 22 |
 | 05.05.2013 | 01.01.2014 | Art. 49a | eingefügt | SBE 2013 22 |
 | 04.05.2014 | 01.09.2014 | Art. 45 Abs. 4 | geändert | SBE 2014 41 |
+| 05.09.2021 | 01.01.2023 | Art. 6a | eingefügt | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -619,6 +624,7 @@ SBE VI/1 48
 | Art. 3 Abs. 2 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 4 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 5 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 44 |
+| Art. 6a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 | Art. 8 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
 | Art. 8 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 8 Abs. 2 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
