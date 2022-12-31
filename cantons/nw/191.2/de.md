@@ -3,498 +3,257 @@ jurisdiction: "NW"
 number: "191.2"
 title: "Verfassung der Evangelisch-Reformierten Kirche Nidwalden"
 lang: "de"
-version: "2002-09-18"
-source: "https://www.lexfind.ch/tolv/210728/de"
+version: "2023-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/191.2/versions/1100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13130"
-format: "pdf"
+format: "lexwork"
 ---
 
 191.2
-Verfassung
-der Evangelisch-Reformierten Kirche Nidwalden
-vom 22. Mai 2002 (Stand 18. September 2002)
+
+Verfassung<br>der Evangelisch-Reformierten Kirche Nidwalden
+
+vom 23.05.2022 (Stand 01.01.2023)
 
 Das evangelisch-reformierte Kirchenvolk von Nidwalden,
+
 gestützt auf Art. 35 der Kantonsverfassung,
+
 beschliesst:
 
-1 Grundsatz und Aufgabe
-Art. 1
+PRÄAMBEL
 
-Grundsatz
+Inspiriert durch die biblischen Schriften, Jesus Christus folgend, den wir auch als innere Stimme wahrnehmen, geben wir uns als Evangelisch-Reformierte Kirche Nidwalden die nachfolgende Verfassung und verpflichten uns zu einer offenen, integrativen und ökumenischen Haltung.
 
-Die Evangelisch-Reformierte Kirche Nidwalden ist Teil der weltweiten
-Christenheit. Sie unterstellt sich dem Worte Gottes und sieht ihren Auftrag darin, das Evangelium von Jesus Christus den Menschen nahezubringen.
-1
+.
 
-Art. 2
+# 1 Grundsatz und Aufgabe
 
-Aufgabe
+###### Art. 1 Grundsatz
 
-Sie sorgt für die bibelgemässe Verkündigung des Wortes Gottes in
-Predigt und Unterricht, Taufe und Abendmahl, Seelsorge und Diakonie.
-Sie tritt ein für die Geltung des Evangeliums im täglichen Leben. Sie unterstützt Werke zwischenkirchlicher Hilfe und fördert die ökumenische
-Zusammenarbeit mit den christlichen Kirchen.
-1
+<sup>1</sup> Die Evangelisch-Reformierte Kirche Nidwalden ist Teil der weltweiten Christenheit. Sie unterstellt sich dem Worte Gottes und sieht ihren Auftrag darin, das Evangelium von Jesus Christus den Menschen nahezubringen.
 
-2 Grundlagen und Mitgliedschaft
-Art. 3
+###### Art. 2 Aufgabe
 
-Rechtspersönlichkeit
+<sup>1</sup> Sie sorgt für die bibelgemässe Verkündigung des Wortes Gottes in Predigt und Unterricht, Taufe und Abendmahl, Seelsorge und Diakonie. Sie tritt ein für die Geltung des Evangeliums im täglichen Leben. Sie unterstützt Werke zwischenkirchlicher Hilfe und fördert die ökumenische Zusammenarbeit mit den christlichen Kirchen.
 
-Die Evangelisch-Reformierte Kirche Nidwalden ist eine öffentlich-rechtlich anerkannte Körperschaft gemäss der Kantonsverfassung.
-1
+# 2 Grundlagen und Mitgliedschaft
 
-Sie ordnet ihre Angelegenheiten frei und selbstständig im Rahmen der
-staatlichen Verfassung und Gesetze sowie gemäss ihrer Kirchenverfassung.
-2
+###### Art. 3 Rechtspersönlichkeit
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Evangelisch-Reformierte Kirche Nidwalden ist eine öffentlich-rechtlich anerkannte Körperschaft gemäss der Kantonsverfassung.
 
-1
+<sup>2</sup> Sie ordnet ihre Angelegenheiten frei und selbstständig im Rahmen der staatlichen Verfassung und Gesetze sowie gemäss ihrer Kirchenverfassung.
 
-191.2
-Art. 4
+###### Art. 4 Evangelisch-Reformierte Kirche Schweiz
 
-Schweizerischer Evangelischer Kirchenbund
+<sup>1</sup> Die Evangelisch-Reformierte Kirche Nidwalden ist Mitglied der Evangelisch-Reformierten Kirche Schweiz und durch diese mit den Kirchen der Leuenberger Kirchengemeinschaft, des Reformierten Weltbundes und des Ökumenischen Rates verbunden.
 
-Die Evangelisch-Reformierte Kirche Nidwalden ist Mitglied des
-Schweizerischen Evangelischen Kirchenbundes und durch diesen mit
-den Kirchen der Leuenberger Kirchengemeinschaft, des Reformierten
-Weltbundes und des Ökumenischen Rates verbunden.
-1
+###### Art. 5 Kirchengebiet
 
-Art. 5
+<sup>1</sup> Die Evangelisch-Reformierte Kirche Nidwalden bildet eine einzige, in mehrere Kreise gegliederte Kirchgemeinde, die das ganze Kantonsgebiet umfasst. Die Umschreibung dieser Kreise wird in der Kirchenordnung vorgenommen.
 
-Kirchengebiet
+###### Art. 6 Mitgliedschaft
 
-Die Evangelisch-Reformierte Kirche Nidwalden bildet eine einzige, in
-mehrere Kreise gegliederte Kirchgemeinde, die das ganze Kantonsgebiet umfasst. Die Umschreibung dieser Kreise wird in der Kirchenordnung vorgenommen.
-1
+<sup>1</sup> Mitglieder der Evangelisch-Reformierten Kirche Nidwalden sind:
 
-Art. 6
+- a. Die evangelisch-reformierten Einwohnerinnen und Einwohner des Gebiets der Kirchgemeinde, die nicht ausdrücklich ihren Austritt erklärt haben;
+- b. Personen, die das 16. Lebensjahr vollendet haben und aufgrund ihres Gesuches in die Kirchgemeinde aufgenommen worden sind;
+- c. Kinder, die das 16. Lebensjahr noch nicht vollendet haben, wenn wenigstens ein Elternteil der Landeskirche angehört und die Inhaber der elterlichen Sorge nicht ausdrücklich etwas anderes erklärt haben;
+- d. Personen, welche ihren Wohnsitz in die Kirchgemeinde verlegt haben und Mitglied einer Kirche der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) sind, sofern sie nicht ausdrücklich ihre Nichtzugehörigkeit zur Landeskirche erklärt haben.
 
-Mitgliedschaft
+###### Art. 7 Austritt
 
-Mitglieder der Evangelisch-Reformierten Kirche Nidwalden sind alle
-Kantonseinwohnerinnen und Kantonseinwohner, die als Kinder evangelischer Eltern geboren, nach dem Willen der Eltern im evangelischen
-Glauben unterrichtet wurden, auf Gesuch hin aufgenommen oder als
-Mitglied einer ausserkantonalen oder ausländischen evangelischen Kirche im Kanton Nidwalden zugezogen sind, ohne gegenüber der Evangelisch-Reformierten Kirche ihre Nichtzugehörigkeit schriftlich zu erklären.
-1
+<sup>1</sup> Der Austritt aus der Kirche ist dem Kirchenrat schriftlich zu erklären.
 
-Art. 7
-1
+###### Art. 8 Stimmrecht und Wahlrecht
 
-Austritt
+<sup>1</sup> Die Kirchgemeindemitglieder, welche das 16. Altersjahr zurückgelegt haben, sind in Angelegenheiten der Evangelisch-Reformierten Kirche Nidwalden stimmfähig und haben das aktive wie das passive Wahlrecht.
 
-Der Austritt aus der Kirche ist dem Kirchenrat schriftlich zu erklären.
+# 3 Aufbau der Kirchgemeinde
 
-Art. 8
+###### Art. 9 Organe
 
-Stimmrecht und Wahlrecht
+<sup>1</sup> Die Kirchgemeinde übt ihre Befugnisse aus durch:
 
-Die Kirchgemeindemitglieder, welche das 16. Altersjahr zurückgelegt
-haben, sind in Angelegenheiten der Evangelisch-Reformierten Kirche
-des Kantons Nidwalden stimmfähig und haben das aktive wie das passive Wahlrecht.
-1
+- 1. die Kirchgemeindeversammlung;
+- 2. den Kirchenrat;
+- 3. den Pfarrkonvent;
+- 4. die Finanzkommission.
 
-3 Aufbau der Kirchgemeinde
-Art. 9
+## 3.1 Kirchgemeindeversammlung
 
-Organe
+###### Art. 10 Zusammensetzung und Einberufung
 
-Die Kirchgemeinde übt ihre Befugnisse aus durch:
-1.
-die Kirchgemeindeversammlung;
-2.
-den Kirchenrat;
-3.
-den Pfarrkonvent;
-1
+<sup>1</sup> Die Kirchgemeindeversammlung besteht aus den stimmberechtigten Mitgliedern und tritt ordentlicherweise zweimal im Jahr zusammen. Sie kann ausserdem jederzeit durch den Kirchenrat einberufen werden.
 
-2
+<sup>2</sup> Verlangt ein Zwanzigstel der Stimmberechtigten unter Nennung der zu behandelnden Gegenstände schriftlich eine Kirchgemeindeversammlung, so muss diese innert dreier Monate stattfinden.
 
-191.2
-4.
-5.
-6.
+###### Art. 11 Aufgaben
 
-die Finanzkommission;
-die Gemeindekreisversammlung;
-die Kirchenpflege des jeweiligen Gemeindekreises.
-
-3.1 Kirchgemeindeversammlung
-Art. 10
-
-Zusammensetzung und Einberufung
-
-Die Kirchgemeindeversammlung besteht aus den stimmberechtigten
-Mitgliedern und tritt ordentlicherweise zweimal im Jahr zusammen. Sie
-kann ausserdem jederzeit durch den Kirchenrat einberufen werden. Verlangt eine Gemeindekreisversammlung oder ein Zwanzigstel der Stimmberechtigten unter Angabe der Gründe eine Kirchgemeindeversammlung, so muss diese innert dreier Monate stattfinden.
-1
-
-Art. 11
-
-Aufgaben
-
-Die Kirchgemeindeversammlung hat folgende Befugnisse und Pflichten:
-1.
-Behandlung aller Fragen des kirchlichen Lebens in der Gemeinde, soweit diese nach Kirchenverfassung oder Kirchenordnung
-nicht einem anderen Organ zugewiesen sind;
-2.
-Erlass und Abänderung der Kirchenverfassung und Kirchenordnung;
-3.
-Beschlussfassung über die Mitgliedschaft in Kirchenverbänden
-sowie die Genehmigung von Vereinbarungen oder Beschlüssen
-über die Beteiligung an zwischenkirchlichen Abkommen;
-4.
-Wahl der Mitglieder des Kirchenrates sowie dessen Präsidentin
-oder dessen Präsidenten, der Vizepräsidentin bzw. des Vizepräsidenten und der Kirchengutsverwalterin oder des Kirchengutsverwalters;
-5.
-Wahl der Pfarrerinnen und Pfarrer;
-6.
-Wahl der Mitglieder der Finanzkommission;
-7.
-Kenntnisnahme des Jahresberichtes des Kirchenrates, Genehmigung der Jahresrechnung und des Voranschlages sowie Festsetzung des Steuerfusses;
-8.
-Beschlussfassung über einmalige Ausgaben von mehr als
-Fr. 50'000.– und jährlich wiederkehrende Ausgaben von mehr als
-Fr. 10'000.–;
-9.
-Festsetzung der Entschädigung an Behördenmitglieder.
-1
-
-Es können nur Beschlüsse gefasst werden über Geschäfte, die auf der
-Traktandenliste stehen.
-2
-
-3
-
-191.2
-Die Einladung zur Kirchgemeindeversammlung hat spätestens
-20 Tage vor dem festgesetzten Termin unter Angabe der Traktanden
-durch einmalige Veröffentlichung im kantonalen Amtsblatt zu erfolgen.
-3
-
-Art. 12
-
-Abstimmungen und Wahlen
-
-Bei Abstimmungen entscheidet das einfache Mehr der anwesenden
-Stimmberechtigten. Stimmengleichheit gilt als Ablehnung.
-1
-
-2
-
-Für die Wahlen gelten Art. 58 ff. des Gemeindegesetzes1).
-
-Art. 13
-
-Urnenabstimmung
-
-Die Erlasse, Sachgeschäfte und die Wahlen sind der Urnenabstimmung in der Versammlung zu unterbreiten, wenn dies vom Kirchenrat
-angeordnet oder von einem Zwanzigstel der Stimmberechtigten spätestens 8 Tage vor der Kirchgemeindeversammlung, auf deren Geschäftsordnung der zu behandelnde Gegenstand steht, schriftlich verlangt wird.
-1
-
-Die Urnenabstimmung richtet sich im Übrigen nach den Art. 74 ff. des
-Gemeindegesetzes2).
-2
-
-3.2 Kirchenrat
-Art. 14
+<sup>1</sup> Die Kirchgemeindeversammlung hat folgende Befugnisse und Pflichten:
 
-Zusammensetzung
-
-Der Kirchenrat setzt sich zusammen aus:
-1.
-der Präsidentin oder dem Präsidenten;
-2.
-der Vizepräsidentin oder dem Vizepräsidenten;
-3.
-der oder dem Vorsitzenden des Pfarrkonvents;
-4.
-der Kirchengutsverwalterin oder dem Kirchengutsverwalter;
-5.
-fünf weiteren Mitgliedern.
-1
+- 1. Behandlung aller Fragen des kirchlichen Lebens in der Gemeinde, soweit diese nach Kirchenverfassung oder Kirchenordnung nicht einem anderen Organ zugewiesen sind;
+- 2. Erlass und Abänderung der Kirchenverfassung und der Kirchenordnung;
+- 3. Beschlussfassung über die Mitgliedschaft in Kirchenverbänden sowie die Genehmigung von Vereinbarungen oder Beschlüssen über die Beteiligung an zwischenkirchlichen Abkommen;
+- 4. Wahl der Mitglieder des Kirchenrates sowie dessen Präsidentin oder Präsidenten und dessen Vizepräsidentin oder Vizepräsidenten;
+- 5. Wahl der Mitglieder der Finanzkommission;
+- 6. Kenntnisnahme des Jahresberichtes des Kirchenrates, Genehmigung der Jahresrechnung und des Budgets sowie Festsetzung des Steuerfusses;
+- 7. Beschlussfassung über einmalige Ausgaben von mehr als CHF 50’000 und jährlich wiederkehrende Ausgaben von mehr als CHF 10’000;
+- 8. Erlass und Änderung von Reglementen.
 
-Art. 15
+<sup>2</sup> Es können nur Beschlüsse gefasst werden über Geschäfte, die auf der Traktandenliste stehen.
 
-Aufgaben
+<sup>3</sup> Die Einladung zur Kirchgemeindeversammlung hat spätestens 20 Tage vor dem festgesetzten Termin unter Angabe der Traktanden durch einmalige Veröffentlichung im kantonalen Amtsblatt zu erfolgen.
 
-Der Kirchenrat ist das vollziehende Organ der Kirchgemeinde und vertritt sie nach innen und aussen. Er hat insbesondere folgende Aufgaben:
-1.
-Vorbereitung der Kirchgemeindeversammlung und der von dieser
-zu behandelnden Angelegenheiten;
-2.
-Antragstellung bezüglich der Wahl und der periodischen Wiederwahl der Pfarrerinnen und Pfarrer;
-3.
-Vollzug der kirchlichen Erlasse und Beschlüsse;
-1
+###### Art. 12 Abstimmungen und Wahlen
 
-1)
-2)
+<sup>1</sup> Bei Abstimmungen entscheidet das einfache Mehr der anwesenden Stimmberechtigten. Stimmengleichheit gilt als Ablehnung.
 
-4
+<sup>2</sup> Für die Wahlen gelten Art. 58 ff. des Gemeindegesetzes[^1].
 
-NG 171.1
-NG 171.1
+###### Art. 13 Urnenabstimmung
 
-191.2
-4.
-5.
-6.
-7.
+<sup>1</sup> Die Erlasse, Sachgeschäfte und die Wahlen sind der Urnenabstimmung in der Versammlung zu unterbreiten, wenn dies vom Kirchenrat angeordnet oder von einem Zwanzigstel der Stimmberechtigten spätestens 8 Tage vor der Kirchgemeindeversammlung, auf deren Geschäftsordnung der zu behandelnde Gegenstand steht, schriftlich verlangt wird.
 
-Abschluss und Auflösung aller Arbeitsverträge unter Vorbehalt
-der Wahl der Pfarrerinnen und der Pfarrer durch die Kirchgemeindeversammlung;
-Genehmigung des Gottesdienst- und Kollektenplanes;
-Beschlussfassung über einmalige Ausgaben bis zu Fr. 50'000.–
-und jährlich wiederkehrende von weniger als Fr. 10'000.–;
-Vollzug der ihm durch die Kirchenordnung zugewiesenen Aufgaben.
+<sup>2</sup> Die Urnenabstimmung richtet sich im Übrigen nach den Art. 74 ff. des Gemeindegesetzes[^2].
 
-Art. 16
+## 3.2 Kirchenrat
 
-Geschäftsordnung und Kommissionen
+###### Art. 14 Zusammensetzung
 
-Der Kirchenrat gibt sich eine Geschäftsordnung, durch die er Ressorts
-bilden und diesen Geschäfte zur selbstständigen Erledigung zuweisen
-kann.
-1
+<sup>1</sup> Der Kirchenrat setzt sich zusammen aus:
 
-Für besondere Sachgeschäfte kann er Fachleute beiziehen und Kommissionen ernennen. In den Kommissionen führt ein Mitglied des Kirchenrates den Vorsitz.
-2
+- 1. der Präsidentin oder dem Präsidenten;
+- 2. der Vizepräsidentin oder dem Vizepräsidenten;
+- 3. einer Vertretung des Pfarrkonvents von Amtes wegen;
+- 4. und zwei weiteren Mitgliedern.
 
-3.3 Pfarrkonvent
-Art. 17
+<sup>2</sup> Für die Zusammensetzung im Kirchenrat ist auf eine angemessene Vertretung der Gemeindekreise zu achten.
 
-Zusammensetzung
+###### Art. 15 Aufgaben
 
-Der Pfarrkonvent setzt sich zusammen aus den in der Kirchgemeinde
-wirkenden Pfarrerinnen und Pfarrern.
-1
+<sup>1</sup> Der Kirchenrat ist das vollziehende Organ der Kirchgemeinde. Er hat insbesondere folgende Aufgaben:
 
-Der Pfarrkonvent konstituiert sich selbst, wählt eine Vorsitzende oder
-einen Vorsitzenden und gibt sich eine Geschäftsordnung, welche der
-Genehmigung durch den Kirchenrat bedarf.
-2
+- 1. Vertretung der Kirchgemeinde nach innen und aussen;
+- 2. Vorbereitung der Kirchgemeindeversammlung und der von dieser zu behandelnden Angelegenheiten;
+- 3. Abschluss und Auflösung sämtlicher Arbeitsverträge;
+- 4. Anstellung der Pfarrpersonen sowie sämtlicher Angestellten der Evangelisch-Reformierten Kirche und der Gemeindekreise;
+- 5. Vollzug der kirchlichen Erlasse und Beschlüsse;
+- 6. Sicherstellung des Religionsunterrichts;
+- 7. Vollzug der ihm durch die Kirchenordnung zugewiesenen Aufgaben;
+- 8. Beschlussfassung über einmalige Ausgaben bis zu CHF 50'000 und jährlich wiederkehrende von weniger als CHF 10'000.
 
-Art. 18
+<sup>2</sup> Für den Vollzug der Aufgaben kann der Kirchenrat die Geschäftsstelle beiziehen.
 
-Aufgaben
+###### Art. 16 Geschäftsordnung und Kommissionen
 
-Der Pfarrkonvent dient der Kirchgemeinde durch theologische Arbeit,
-insbesondere durch Besprechung kirchlicher Fragen. Ferner fördert und
-koordiniert er die praktische Amtstätigkeit der Pfarrerinnen und Pfarrer
-und behandelt Fragen des öffentlichen Lebens.
-1
+<sup>1</sup> Der Kirchenrat gibt sich eine Geschäftsordnung.
 
-Der Kirchenrat übergibt dem Pfarrkonvent die religiösen, kirchlichen
-oder theologischen Fragen zur Prüfung und zur Stellungnahme.
-2
+<sup>2</sup> Für besondere Sachgeschäfte kann er Fachleute beiziehen und Kommissionen ernennen. In den Kommissionen führt ein Mitglied des Kirchenrates den Vorsitz.
 
-5
+## 3.3 Pfarrkonvent
 
-191.2
-3.4 Finanzkommission
-Art. 19
+###### Art. 17 Zusammensetzung
 
-Zusammensetzung
+<sup>1</sup> Der Pfarrkonvent setzt sich zusammen aus den in der Kirchgemeinde wirkenden Pfarrpersonen.
 
-Die Finanzkommission besteht aus drei Mitgliedern und konstituiert
-sich selbst.
-1
+<sup>2</sup> Der Pfarrkonvent konstituiert sich selbst, wählt eine Vorsitzende oder einen Vorsitzenden und gibt sich eine Geschäftsordnung, welche der Genehmigung durch den Kirchenrat bedarf.
 
-Die Mitgliedschaft in der Finanzkommission ist mit der Mitgliedschaft
-im Kirchenrat oder einer Kirchenpflege unvereinbar. Arbeitnehmende
-der Kirchgemeinde dürfen ebenfalls nicht der Finanzkommission angehören.
-2
+<sup>3</sup> Der Pfarrkonvent wählt seine Vertreterin oder seinen Vertreter im Kirchenrat.
 
-Art. 20
+###### Art. 18 Aufgaben
 
-Aufgaben
+<sup>1</sup> Der Pfarrkonvent dient der Kirchgemeinde durch theologische Arbeit, insbesondere durch Besprechung kirchlicher Fragen. Ferner fördert und koordiniert er die praktische Amtstätigkeit der Pfarrpersonen und behandelt Fragen des öffentlichen Lebens.
 
-Die Rechte und Pflichten der Finanzkommission richten sich nach den
-Art. 105 ff. des Gemeindegesetzes3).
-1
+<sup>2</sup> Der Kirchenrat übergibt dem Pfarrkonvent die religiösen, kirchlichen oder theologischen Fragen zur Prüfung und zur Stellungnahme.
 
-3.5 Gemeindekreisversammlung
-Art. 21
+## 3.4 Finanzkommission
 
-Zusammensetzung
+###### Art. 19 Zusammensetzung
 
-Die Gemeindekreisversammlung besteht aus den Stimmberechtigten
-des jeweiligen Gemeindekreises und tritt ordentlicherweise einmal im
-Jahr zusammen.
-1
+<sup>1</sup> Die Finanzkommission besteht aus drei Mitgliedern und konstituiert sich selbst. Sie wählt eine Vorsitzende oder einen Vorsitzenden und gibt sich eine Geschäftsordnung.
 
-Art. 22
+<sup>2</sup> Die Mitgliedschaft in der Finanzkommission ist mit der Mitgliedschaft im Kirchenrat oder in einem Gemeindekreis-Team unvereinbar. Arbeitnehmende der Kirchgemeinde dürfen ebenfalls nicht der Finanzkommission angehören.
 
-Aufgaben
+###### Art. 20 Aufgaben
 
-Die Gemeindekreisversammlung wählt die Mitglieder der örtlichen Kirchenpflege sowie deren Präsidentin oder deren Präsidenten. Ausserdem steht ihr das Recht zu, zuhanden der Kirchgemeindeversammlung
-je eine Kandidatin oder einen Kandidaten zur Wahl in den Kirchenrat zu
-nominieren. Im weiteren nimmt sie die Aufgaben und Befugnisse wahr,
-welche ihr durch die Kirchenordnung zugewiesen werden.
-1
+<sup>1</sup> Die Rechte und Pflichten der Finanzkommission richten sich nach den Art. 105 ff. des Gesetzes über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)[^3].
 
-3)
+## 3.5 Gemeindekreise
 
-6
+###### Art. 21 Gemeindekreis-Team
 
-NG 171.1
+<sup>1</sup> Jeder Gemeindekreis hat ein Gemeindekreis-Team.
 
-191.2
-3.6 Kirchenpflege des jeweiligen Gemeindekreises
-Art. 23
+<sup>2</sup> Die Gemeindekreis-Teams unterliegen nicht dem Gesetz über die kantonalen und kommunalen Behörden (Behördengesetz, BehG)[^4]. Die Wahl, die Zusammensetzung, die Organisation und die Aufgaben der Gemeindekreis-Teams werden in der Kirchenordnung geregelt.
 
-Zusammensetzung
+# 4 Kirchliche Behörden und Mitarbeitende
 
-Jeder Gemeindekreis hat eine Kirchenpflege, welche fünf bis neun Mitglieder zählt. Die vom Kirchenrat als zuständig bezeichneten Pfarrerinnen und Pfarrer sind von Amtes wegen Mitglieder der Kirchenpflege,
-wobei sie weder das Präsidium noch die Vertretung im Kirchenrat ausüben können.
-1
+###### Art. 22 Amtsdauer
 
-Art. 24
+<sup>1</sup> Die Amtsdauer der Behördenmitglieder beträgt vier Jahre.
 
-Aufgabe
+###### Art. 23 Amts- und Berufsgeheimnis
 
-Die Kirchenpflege vertritt die Interessen der Evangelisch-Reformierten
-Kirche Nidwalden gegenüber den Behörden der im Gemeindekreis gelegenen politischen Gemeinden und Schulgemeinden sowie den Gemeinden der römisch-katholischen Kirche.
-1
+<sup>1</sup> Mitglieder der kirchlichen Behörden, Kommissionen und kirchliche Mitarbeitende haben bei Wahrnehmungen, die sie in Ausübung ihrer Tätigkeit gemacht haben und die sich auf die amtlichen sowie beruflichen Obliegenheiten beziehen, Verschwiegenheit zu bewahren.
 
-Sie nimmt die Aufgaben und Befugnisse wahr, welche ihr durch die
-Kirchenordnung und den Kirchenrat zugewiesen werden, und konstituiert sich unter Vorbehalt von Art. 23 selbst.
-2
+<sup>2</sup> Das Amts- und Berufsgeheimnis bleibt auch nach Beendigung des Amts- und Dienstverhältnisses bestehen.
 
-4 Kirchliche Behörden und Mitarbeitende
-Art. 25
-1
+# 5 Finanzhaushalt
 
-Amtsdauer
+###### Art. 24 Grundsatz
 
-Die Amtsdauer der Behördenmitglieder beträgt 4 Jahre.
+<sup>1</sup> Der Finanzhaushalt ist nach den Grundsätzen der Gesetzmässigkeit, der Dringlichkeit, der Wirtschaftlichkeit und der Sparsamkeit zu führen.
 
-Art. 26
+###### Art. 25 Mittelbeschaffung
 
-Amts- und Berufsgeheimnis
+<sup>1</sup> Die Kirchgemeinde erhebt bei ihren Mitgliedern eine Kirchensteuer, deren Bezug nach den Grundsätzen des staatlichen Steuerverfahrens durch das kantonale Steueramt erfolgt. Im Weiteren verfügt sie über den ihr gemäss der kantonalen Gesetzgebung zustehenden Zuschlag zu den Ertrags- und Kapitalsteuern der juristischen Personen.
 
-Mitglieder der kirchlichen Behörden, Kommissionen und kirchliche Mitarbeitende haben bei Wahrnehmungen, die sie in Ausübung ihrer Tätigkeit gemacht haben und die sich auf die amtlichen sowie beruflichen
-Obliegenheiten beziehen, Verschwiegenheit zu bewahren.
-1
+###### Art. 26 Mittelverwendung
 
-Das Amts- und Berufsgeheimnis bleibt auch nach Beendigung des
-Amts- und Dienstverhältnisses bestehen.
-2
+<sup>1</sup> Die Mittel der Kirchgemeinde sind in Beachtung ihrer Zweckbestimmung für die Erfüllung ihrer Aufgaben im Kanton sowie für die Verpflichtungen, die ihr aus der Mitgliedschaft in regionalen und überregionalen kirchlichen Institutionen erwachsen, zu verwenden.
 
-5 Finanzhaushalt
-Art. 27
+<sup>2</sup> Der Kirchenrat ist ferner befugt, im Rahmen der an der Kirchgemeindeversammlung bewilligten Kredite weitere Werke der Seelsorge, der Hilfstätigkeit sowie der christlichen Bildung und Kultur mit Beiträgen zu unterstützen, auch wenn diese Aufgaben den Bereich örtlicher oder kantonaler kirchlicher Dienste und Einrichtungen überschreiten.
 
-Grundsatz
+# 6 Übergangs- und Schlussbestimmungen
 
-Der Finanzhaushalt ist nach den Grundsätzen der Gesetzmässigkeit,
-der Dringlichkeit, der Wirtschaftlichkeit und der Sparsamkeit zu führen.
-1
+###### Art. 27 Aufhebung bisherigen Rechts
 
-7
+<sup>1</sup> Die Kirchenverfassung vom 22. Mai 2002 wird aufgehoben.
 
-191.2
-Art. 28
+###### Art. 28 Inkrafttreten
 
-Mittelbeschaffung
+<sup>1</sup> Diese Kirchenverfassung tritt nach der Verabschiedung durch die Kirchgemeindeversammlung und der Genehmigung durch den Landrat am 1. Januar 2023 in Kraft.[^5]
 
-Die Kirchgemeinde erhebt bei ihren Mitgliedern eine Kirchensteuer,
-deren Bezug nach den Grundsätzen des staatlichen Steuerverfahrens
-durch das kantonale Steueramt erfolgt. Im weiteren verfügt sie über den
-gemäss der kantonalen Gesetzgebung ihr zustehenden Zuschlag zu
-den Ertrags- und Kapitalsteuern der juristischen Personen.
-1
+###### Art. 29 Übergangsbestimmungen
 
-Art. 29
+<sup>1</sup> Die ersten Gesamterneuerungswahlen des Kirchenrates und der Finanzkommission nach dieser Verfassung finden an der Frühjahrsversammlung 2023 statt. Amtsantritt ist der 1. Juli 2023.
 
-Mittelverwendung
+<sup>2</sup> Die Amtsdauer der nach der Verfassung vom 22. Mai 2002 und der Kirchenordnung vom 1. September 2011 gewählten Mitglieder des Kirchenrates, der Finanzkommission und der Kirchenpflegen endet am 30. Juni 2023.
 
-Die Mittel der Kirchgemeinde sind in Beachtung ihrer Zweckbestimmung für die Erfüllung ihrer Aufgaben im Kanton sowie für die Verpflichtungen, die ihr aus der Mitgliedschaft in regionalen und überregionalen
-kirchlichen Institutionen erwachsen, zu verwenden. Der Kirchenrat ist
-ferner befugt, im Rahmen der an der Kirchgemeindeversammlung bewilligten Kredite weitere Werke der Seelsorge, der Hilfstätigkeit sowie der
-christlichen Bildung und Kultur mit Beiträgen zu unterstützen, auch
-wenn diese Aufgaben den Bereich örtlicher oder kantonaler kirchlicher
-Dienste und Einrichtungen überschreiten.
-1
+<sup>3</sup> Die nach bisherigem Recht gewählten Pfarrpersonen werden per 1. Januar 2023 mit Vertrag angestellt.
 
-6 Schlussbestimmungen
-Art. 30
+###### Art. 30 Revision
 
-Inkrafttreten, Aufhebung der Verfassung vom
-14.12.1988
+<sup>1</sup> Jede ganze oder teilweise Änderung dieser Kirchenverfassung bedarf der Annahme durch die Kirchgemeindeversammlung und der Genehmigung durch den Landrat.
 
-Die Kirchenverfassung tritt nach Gutheissung durch die Kirchgemeindeversammlung mit der Genehmigung durch den Landrat sofort in
-Kraft4).
-1
+2023-004
 
-Mit dem Inkrafttreten dieser Verfassung wird die Verfassung vom
-14. Dezember 1988 aufgehoben.
-2
+# Änderungstabelle - Nach Beschluss
 
-Art. 31
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.05.2022 | 01.01.2023 | Erlass | Erstfassung | 2023-004 |
 
-Revision
+# Änderungstabelle - Nach Artikel
 
-Jede ganze oder teilweise Änderung dieser Kirchenverfassung bedarf
-der Annahme durch die Kirchgemeindeversammlung und der Genehmigung durch den Landrat.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.05.2022 | 01.01.2023 | Erstfassung | 2023-004 |
 
-4)
-
-8
-
-Vom Landrat genehmigt am 18. September 2002
-
-191.2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.05.2002
-
-18.09.2002
-
-Erlass
-
-Erstfassung
-
-A 2002, 1496, 1497
-
-9
-
-191.2
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-22.05.2002
-
-18.09.2002
-
-Erstfassung
-
-A 2002, 1496, 1497
-
-10
+[^1]: NG 171.1
+[^2]: NG 171.1
+[^3]: NG 171.1
+[^4]: NG 161.1
+[^5]: Vom Landrat genehmigt am [Datum]
