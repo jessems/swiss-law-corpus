@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.192"
 title: "Promotionsordnung für die Fachmittelschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.192/versions/2119/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.192/versions/2379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20927"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Promotionsordnung für die Fachmittelschule
 
-Vom 16. März 2005 (Stand 1. August 2020)
+Vom 16. März 2005 (Stand 1. Januar 2023)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 
@@ -26,6 +26,8 @@ beschliesst:
 <sup>1</sup> Die Leistungsbeurteilungen erfolgen auf einer Notenskala von 1 bis 6. \*
 
 <sup>2</sup> Die Fachnoten ergeben sich aus dem arithmetischen Mittel der einzelnen Beurteilungen und werden auf halbe Noten gerundet. \*
+
+<sup>2a</sup> Der Durchschnitt der Fachnoten wird auf die Dezimalstelle gerundet. \*
 
 <sup>3</sup> Die Lernenden erhalten am Ende des ersten Semesters jedes Schuljahres ein Notenzeugnis mit informativem Charakter; es ist nicht promotionswirksam. Das Zeugnis enthält Angaben über die Leistungen in den einzelnen Fächern für das abgelaufene Semester und bestätigt den Besuch des Unterrichts in weiteren Fächern.
 
@@ -45,11 +47,11 @@ beschliesst:
 
 ###### § 3 \* Promotionsfächer
 
-<sup>1</sup> Promotionsfächer in der 1. Klasse sind Deutsch, zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), das Mittel der Einzelwertungen aus Informatik/Medienkunde, Mathematik, Integrierte Naturwissenschaften, Physik, Geschichte, Gesellschaftskunde, Psychologie, Sport sowie das Mittel der Einzelwertungen aus Gestalten/Musik/Kunstgeschichte. \*
+<sup>1</sup> Promotionsfächer in der 1. Klasse sind Deutsch, zwei Fremdsprachen (aus Englisch, Französisch und Italienisch), Mathematik, Biologie, Physik, das Mittel der Einzelwertungen aus Informatik und Medienkunde, das Mittel der Einzelwertungen aus Geschichte, Geographie sowie Staat und Gesellschaft, Sozialwissenschaften (Psychologie), das Mittel der Einzelwertungen aus Bildnerischem Gestalten/Kunstgeschichte/Musik und Sport. \*
 
-<sup>2</sup> Promotionsfächer in der 2. Klasse im Berufsfeld Gesundheit sind Deutsch, zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), Mathematik, Integrierte Naturwissenschaften, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, das Mittel der Einzelwertungen aus Gestalten/Musik/Kunstgeschichte, Sport, sowie die folgenden berufsfeldbezogenen Fächer: Chemie, Gesellschaftskunde und Psychologie. \*
+<sup>2</sup> Promotionsfächer in der 2. Klasse im Berufsfeld Gesundheit sind Deutsch, zwei Fremdsprachen (aus Englisch, Französisch und Italienisch), Mathematik, das Mittel der Einzelwertungen aus Biologie und Gesundheitslehre, Chemie, das Mittel der Einzelwertungen aus Geschichte und Geographie, das Mittel der Einzelwertungen aus Psychologie und Philosophie, das Mittel der Einzelwertungen aus Wirtschaft und Recht sowie Staat und Gesellschaft, das Mittel der Einzelwertungen aus Bildnerischem Gestalten/Musik/Kunstgeschichte und Sport. \*
 
-<sup>3</sup> Promotionsfächer in der 2. Klasse im Berufsfeld Pädagogik und Soziale Arbeit sind Deutsch, zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), Mathematik, Integrierte Naturwissenschaften, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, Sport, sowie die folgenden berufsfeldbezogenen Fächer: das Mittel der Einzelwertungen Gestalten/Musik/Kunstgeschichte, Gesellschaftskunde, Psychologie, Chemie. \*
+<sup>3</sup> Promotionsfächer in der 2. Klasse im Berufsfeld Pädagogik und Soziale Arbeit sind Deutsch, zwei Fremdsprachen (aus Englisch, Französisch und Italienisch), Mathematik, Biologie, Chemie, das Mittel der Einzelwertungen aus Geschichte und Geografie, das Mittel der Einzelwertungen aus Psychologie und Philosophie, das Mittel der Einzelwertungen aus Wirtschaft und Recht sowie Staat und Gesellschaft, das Mittel der Einzelwertungen aus Bildnerischem Gestalten/Musik/Kunstgeschichte und Sport. \*
 
 ###### § 4 Promotionsbedingungen
 
@@ -66,6 +68,8 @@ beschliesst:
 <sup>1</sup> Schülerinnen und Schüler, die nicht befördert werden, haben die Möglichkeit, die 2. und 3. Klasse zu repetieren.
 
 <sup>2</sup> Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Die Promotionskonferenz kann aber auf Antrag und in Einzelfällen eine Wiederholung bewilligen.
+
+<sup>3</sup> Die freiwillige Repetition gilt als Nichtpromotion. \*
 
 ###### § 6 Wegweisung
 
@@ -85,11 +89,11 @@ beschliesst:
 
 ###### § 8 \* …
 
-###### § 9 Inkrafttreten
+###### § 8a \* Rechtsmittel
 
-<sup>1</sup> Diese Promotionsordnung tritt auf den 1. August 2005 in Kraft.
+<sup>1</sup> Der Rechtsschutz gegen Entscheide gestützt auf die vorliegende Promotionsordnung richtet sich nach den Bestimmungen der Rechtspflege des Schulgesetzes vom 27. September 1990[^2].
 
-<sup>2</sup> Die Promotionsordnung für die Diplommittelschule vom 28. Januar 2002[^2] wird auf den 31. Juli 2005 aufgehoben.
+###### § 9 \* …
 
 GS 28, 401
 
@@ -109,6 +113,13 @@ GS 28, 401
 | 10.04.2020 | 01.08.2020 | § 3 Abs. 1 | geändert | GS 2020/039 |
 | 10.04.2020 | 01.08.2020 | § 3 Abs. 2 | geändert | GS 2020/039 |
 | 10.04.2020 | 01.08.2020 | § 3 Abs. 3 | geändert | GS 2020/039 |
+| 07.11.2022 | 01.01.2023 | § 1 Abs. 2a | eingefügt | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 3 Abs. 1 | geändert | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 3 Abs. 2 | geändert | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 3 Abs. 3 | geändert | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 5 Abs. 3 | eingefügt | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 8a | eingefügt | GS 2022/053 |
+| 07.11.2022 | 01.01.2023 | § 9 | aufgehoben | GS 2022/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -119,13 +130,20 @@ GS 28, 401
 | § 1 | 26.09.2007 | 06.10.2007 | totalrevidiert | GS 29, 347 |
 | § 1 Abs. 1 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
 | § 1 Abs. 2 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 1 Abs. 2a | 07.11.2022 | 01.01.2023 | eingefügt | GS 2022/053 |
 | § 1 Abs. 5 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
 | § 2 a.F. | 26.09.2007 | 06.10.2007 | aufgehoben | GS 29, 347 |
 | § 3 | 17.09.2010 | 01.08.2010 | totalrevidiert | GS 30, 611 |
 | § 3 Abs. 1 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 3 Abs. 1 | 07.11.2022 | 01.01.2023 | geändert | GS 2022/053 |
 | § 3 Abs. 2 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 3 Abs. 2 | 07.11.2022 | 01.01.2023 | geändert | GS 2022/053 |
 | § 3 Abs. 3 | 10.04.2020 | 01.08.2020 | geändert | GS 2020/039 |
+| § 3 Abs. 3 | 07.11.2022 | 01.01.2023 | geändert | GS 2022/053 |
+| § 5 Abs. 3 | 07.11.2022 | 01.01.2023 | eingefügt | GS 2022/053 |
 | § 8 | 22.12.2008 | 01.01.2009 | aufgehoben | GS 29, 1065 |
+| § 8a | 07.11.2022 | 01.01.2023 | eingefügt | GS 2022/053 |
+| § 9 | 07.11.2022 | 01.01.2023 | aufgehoben | GS 2022/053 |
 
 [^1]: BGS 414.11
-[^2]: GS 27, 505
+[^2]: BGS 412.11
