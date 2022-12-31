@@ -1,1461 +1,840 @@
 ---
 jurisdiction: "VD"
 number: "450.11"
-title: "LOI sur la protection de la nature et des sites"
+title: "LOI sur la protection du patrimoine naturel et paysager"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/223459/fr"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2090907/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.06.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 01.12.2022
-
 LOI
-sur la protection de la nature et des sites
-(LPNS)
 
-450.11
+sur la protection du patrimoine naturel et paysager
 
-du 10 décembre 1969
+(LPrPNP)
+
+du 30 août 2022
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-Art. 1
+# Titre I Dispositions générales
 
-Dispositions générales
-But 14, 16, 19
+## Chapitre I Buts et définitions
 
-1 La présente loi a pour but, dans l'intérêt de la communauté ou de la science :
+###### Art. 1 Buts
 
-a.
+<sup>1</sup> La présente loi a pour but de préserver et de promouvoir la qualité et la diversité du patrimoine naturel et paysager.
 
-d'assurer la protection et le développement de la diversité du patrimoine naturel et paysager du
-Canton, en ménageant l'espace vital nécessaire à la flore et à la faune et en maintenant les milieux
-naturels caractéristiques ;
+<sup>2</sup> Elle vise notamment à:
 
-b.
+- a. renforcer les efforts pour la biodiversité et la géodiversité;
+- b. augmenter la résilience des milieux naturels pour faire face aux changements environnementaux et climatiques;
+- c. encourager et soutenir les efforts en faveur du développement de la qualité des paysages;
+- d. prévenir les atteintes aux paysages remarquables et à la biodiversité, les réduire et les réparer;
+- e. garantir une infrastructure écologique fonctionnelle et pérenne;
+- f. assurer la conservation ainsi que la promotion des milieux naturels, de la flore et de la faune indigènes;
+- g. sauvegarder et développer le patrimoine arboré;
+- h. préserver l'aspect caractéristique des géotopes;
+- i. assurer le suivi de la biodiversité et des mesures prises en faveur du patrimoine naturel et paysager;
+- j. encourager la formation et la recherche, ainsi que la sensibilisation et l'information de la population.
 
-de ménager l'aspect caractéristique du paysage et les beautés naturelles ;
+###### Art. 2 Principes
 
-c.
+<sup>1</sup> Chacun est tenu d'intégrer la protection du patrimoine naturel et paysager dans ses activités.
 
-...
+<sup>2</sup> Dans l'accomplissement de leurs tâches publiques, le canton et les communes sont tenus de ménager le plus possible le patrimoine naturel et paysager et d'en préserver ou d'en améliorer la qualité. Lors de l'application de la présente loi, il est tenu compte des intérêts dignes de protection de l'agriculture et de la sylviculture.
 
-d.
+###### Art. 3 Définitions
 
-de promouvoir toutes mesures éducatives en faveur de la protection de la nature ;
+<sup>1</sup> Par paysages remarquables, on entend les paysages d'importance nationale, ainsi que les paysages dignes de protection d'importance régionale ou locale.
 
-e.
+<sup>2</sup> Par qualité du paysage, on entend l'expression de la richesse des éléments qui confèrent son identité à un paysage et de la capacité de celui-ci de répondre aux exigences multiples de la population et de l'environnement.
 
-de permettre et faciliter la recherche scientifique dans les domaines intéressés ;
+<sup>3</sup> Par biodiversité, on entend la diversité du monde vivant, de la diversité des écosystèmes à celle des espèces, de leur patrimoine génétique et de leurs services écosystémiques. La biodiversité est un élément qualitatif important du paysage, raison pour laquelle le terme «nature» ou « patrimoine naturel » est également utilisé lorsque la dimension territoriale d'une biodiversité fonctionnelle est évoquée.
 
-f.
+<sup>4</sup> Par géodiversité, on entend la diversité des espèces minérales, des géotopes et des paysages géomorphologiques. Comme la biodiversité, la géodiversité est un élément qualitatif important du paysage.
 
-de soutenir et encourager les efforts entrepris dans le même sens par les communes, les personnes
-physiques ou morales ;
+<sup>5</sup> Par géotopes, on entend les portions de la géosphère délimitées dans l'espace et d'une importance géologique ou géomorphologique particulière.
 
-g.
+<sup>6</sup> Par infrastructure écologique, on entend le réseau de milieux naturels qui participent au maintien durable de la biodiversité et au déplacement des espèces. Il est composé d'aires centrales, reliées entre elles par des aires de mise en réseau réparties sur l'entier du territoire.
 
-de favoriser l'interconnexion des biotopes ;
+<sup>7</sup> Par aires centrales, on entend les milieux naturels d'importance nationale ou régionale permettant aux espèces de se maintenir dans leur habitat d'origine et aux écosystèmes de remplir leurs fonctions.
 
-h.
+<sup>8</sup> Par aires de mise en réseau, on entend les milieux permettant le déplacement des espèces entre les aires centrales et offrant des sites relais pour la flore et la faune.
 
-de définir les zones et régions protégées.
+<sup>9</sup> Par arbres remarquables, on entend les arbres qui notamment par leur âge, circonférence, intérêt dendrologique, valeur paysagère, historique ou culturelle sont remarquables.
 
-Art. 2
+<sup>10</sup> Par patrimoine arboré, on entend les arbres, les allées d'arbres, les cordons boisés, les bosquets, les haies vives, les buissons, les vergers et fruitiers haute tige non soumis à la législation forestière.
 
-Nature des restrictions à la propriété foncière
+<sup>11</sup> Par éléments relevant de l'agroforesterie, on entend les éléments ligneux pluriannuels, plantés dans la surface agricole utile et exploités partiellement ou totalement.
 
-1 Les restrictions à la propriété foncière résultant de la présente loi sont de droit public.
+## Chapitre II Organisation
 
-Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-14
-16
+###### Art. 4 Collaboration et coordination
 
-1
+<sup>1</sup> Le Conseil d'Etat travaille de concert avec la Confédération et la France voisine afin de préserver le patrimoine naturel et paysager.
 
-Art. 3
+<sup>2</sup> Le département en charge de la protection du patrimoine naturel et paysager[^1] (le département) coordonne son action avec les autres départements concernés, en particulier pour l'élaboration des plans sectoriels et des conceptions au sens de l'article 6, alinéa 1, lettre a. Il collabore aussi avec les communes et les cantons limitrophes.
 
-Corporations de droit public
+<sup>3</sup> Le service en charge de la protection du patrimoine naturel et paysager[^1] (le service) collabore avec les autres services de l'Etat concernés et les communes. Une importance particulière est notamment accordée à la conservation et à la valorisation d'une exploitation agricole et sylvicole durable et adaptée.
 
-1 Les corporations de droit public sont soumises à toutes les prescriptions de la présente loi et de ses
+<sup>4</sup> Les communes collaborent entre elles à l'accomplissement des tâches qui leur incombent en vertu de la présente loi.
 
-règlements d'application [A] .
+<sup>5</sup> Le Conseil d'Etat et le département encouragent les partenariats avec les acteurs tiers, privés ou publics.
 
-[A] Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
+<sup>6</sup> Le Conseil d'Etat et le département peuvent déléguer l'exécution de certaines tâches qui leur incombent en vertu de la présente loi. En outre, ils peuvent confier des mandats de prestations à des personnes et des organisations privées ou publiques. Ils supervisent l'exécution des tâches déléguées.
 
-monuments et des sites (BLV 450.11.1)
+###### Art. 5 Compétences du Conseil d'Etat
 
-Chapitre II
-Art. 4
+<sup>1</sup> Le Conseil d'Etat exerce la haute surveillance en matière de protection du patrimoine naturel et paysager. En outre, il assume notamment les tâches suivantes:
 
-Protection générale de la nature et des sites
+- a. définir les lignes directrices de la politique cantonale de protection du patrimoine naturel et paysager;
+- b. assurer la coordination interdépartementale en créant une plateforme d'échanges interne à l'administration cantonale afin de faciliter la mise en oeuvre des plans sectoriels et des conceptions;
+- c. instaurer la commission consultative pour la protection de la nature et du paysage;
+- d. arrêter les dispositions d'application de la présente loi;
+- e. veiller à l'adhésion du canton aux conventions intercantonales et internationales destinées à protéger le patrimoine naturel et paysager et garantir leur mise en œuvre;
+- f. veiller à ce que l'efficacité des politiques publiques en matière de protection du patrimoine naturel et paysager fasse l'objet d'une évaluation;
+- g. approuver les plans sectoriels et les conceptions.
 
-Définition 16, 19
+###### Art. 6 Compétences du département en charge de la protection du patrimoine naturel et paysager
 
-1 Sont protégés conformément à la présente loi tous les territoires et paysages qui méritent d'être
+<sup>1</sup> Le département assume notamment les tâches suivantes:
 
-sauvegardés en raison de l'intérêt général, notamment esthétique, scientifique ou éducatif qu'ils
-présentent.
-2 Aucune atteinte ne peut leur être portée qui en altère le caractère.
+- a. élaborer des plans sectoriels et des conceptions, notamment pour l'infrastructure écologique et la protection du paysage. Ce faisant , il assure une coordination avec les autres départements concernés;
+- b. approuver les règlements communaux pour la protection du patrimoine arboré;
+- c. adopter les inventaires cantonaux des objets prévus à l'article 20, alinéas 1 et 2;
+- d. procéder au classement d'un objet inscrit dans un inventaire fédéral ou cantonal, respectivement d'un ensemble d'objets, pour assurer leur protection.
 
-Art. 4a
+###### Art. 7 Compétences du service en charge de la protection du patrimoine naturel et paysager
 
-Protection des biotopes 11, 14, 19
+<sup>1</sup> Le service est chargé de l'application du droit fédéral et cantonal régissant la protection du patrimoine naturel et paysager. Il exerce notamment les tâches suivantes:
 
-1 Sont protégés les biotopes au sens des articles 18 et suivants de la loi fédérale sur la protection de la
+- a. établir les inventaires cantonaux;
+- b. élaborer des directives ou principes d'entretien pour le patrimoine arboré et les objets portés aux inventaires selon l'article 29, alinéa 4;
+- c. délivrer les dérogations et autorisations prévues aux articles 13, 15, 17, 23 et 36;
+- d. établir la liste cantonale des organismes exotiques envahissants selon l'article 37;
+- e. proposer des dispositions-type de protection pour les plans d'affectation communaux;
+- f. effectuer un monitorage de la biodiversité et du paysage et un contrôle de l'effet des mesures mises en oeuvre;
+- g. accorder des subventions pour la mise en oeuvre de la présente loi;
+- h. prendre les mesures nécessaires si la commune n'accomplit pas les tâches qui lui incombent en vertu de la présente loi.
+- i. exercer les compétences qui ne sont pas attribuées expressément à une autre autorité par la présente loi ou ses dispositions d'application.
 
-nature [B] .
+<sup>2</sup> Dans l'exercice de ses tâches, il tient compte des objectifs des autres lois applicables.
 
-2 Toute construction ou installation portant atteinte à un biotope doit faire l'objet d'une autorisation
+<sup>3</sup> Il peut déléguer l'exécution de certaines tâches qui lui incombent en vertu de la présente loi. Il supervise l'exécution des tâches déléguées.
 
-spéciale du Département en charge de la protection de la nature et des paysages (ci-après : le
-département).
-2bis L'obligation de fournir une mesure de compensation ou de remplacement découlant d'une
+###### Art. 8 Compétences des communes
 
-autorisation spéciale prise en vertu de l' alinéa 2 fait l'objet d'une mention au registre foncier sur
-demande du département.
-3 Le Conseil d'Etat peut déléguer ces autorisations aux communes avec ou sans condition. La
+<sup>1</sup> Les communes exercent notamment les tâches suivantes:
 
-délégation ne concerne que les biotopes sis en zone à bâtir au sens de la loi fédérale sur
-l'aménagement du territoire [C] qui ne sont ni dans un inventaire fédéral, au sens de la loi fédérale sur la
-protection de la nature, ni dans un inventaire cantonal au sens des articles 12 et suivants de la
-présente loi et qui n'ont pas fait l'objet d'une mesure de classement au sens des articles 20 et suivants
-de la présente loi.
-4 La délégation fait l'objet d'une décision qui sera publiée dans la Feuille des avis officiels.
+- a. recenser les arbres remarquables;
+- b. dresser, en complément aux inventaires cantonaux, les inventaires communaux qu'elles jugent nécessaires;
+- c. ordonner des mesures conservatoires pour prévenir, écarter ou empêcher une atteinte imminente au patrimoine naturel et paysager d'importance locale;
+- d. réglementer et assurer la protection du patrimoine arboré;
+- e. délivrer les dérogations et autorisations prévues aux articles 15 et 23, alinéa 3;
+- f. informer le service des atteintes aux objets portés aux inventaires;
+- g. participer à la protection des objets d'importance nationale et régionale, ainsi qu'à la mise en oeuvre des conceptions et plans sectoriels cantonaux;
+- h. intégrer dans leurs plans d'aménagement les objets des inventaires fédéraux des articles 5 et 18a LPN[^2], des inventaires cantonaux et communaux, ainsi que les éléments de l'infrastructure écologique figurant dans le plan sectoriel dès son adoption par le Conseil d'Etat;
+- i. assurer l'entretien et la surveillance des objets d'importance locale et des arbres remarquables;
+- j. assurer la remise en état des objets d'importance locale, chaque fois que l'occasion se présente;
+- k. améliorer la biodiversité et la qualité du paysage dans l'espace bâti et les zones à bâtir;
+- l. encourager les actions citoyennes en faveur de la biodiversité;
+- m. mettre à disposition des établissements scolaires les espaces extérieurs nécessaires à la découverte et à la promotion de la biodiversité;
+- n. prendre toute autre mesure qu'elles jugent utile au maintien et à la valorisation du patrimoine naturel et paysager local.
 
-[B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
-[C] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+###### Art. 9 Compétences et organisation de la commission consultative pour la protection de la nature et du paysage
 
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-16
-19
+<sup>1</sup> Le Conseil d'Etat instaure une commission consultative pour la protection de la nature et du paysage (la commission); celle-ci est présidée par le chef du département.
 
-2
+<sup>2</sup> La commission est constituée de 9 à 11 membres, nommés pour une durée de 5 ans par le Conseil d'Etat.
 
-Art. 4b
+<sup>3</sup> Les membres de la commission sont des personnes actives dans le domaine de la protection du patrimoine naturel et paysager. Ils sont externes à l'Etat et représentent notamment:
 
-Recours du département 11
+- a. les communes;
+- b. les associations de protection de la nature et du paysage;
+- c. les professionnels de l'environnement et du paysage;
+- d. les milieux économiques;
+- e. les milieux agricoles et sylvicoles;
+- f. les scientifiques en sciences de l'environnement, en sciences agronomiques et en sciences sociales.
 
-1 Le département peut recourir dans les délais légaux contre une décision municipale autorisant une
+<sup>4</sup> Le représentant du corps préfectoral et les représentants des services concernés de l'administration et du muséum des sciences naturelles sont des invités permanents de la commission. Ils participent aux séances sans droit de vote.
 
-construction portant atteinte à un biotope.
+<sup>5</sup> La commission exerce notamment les tâches suivantes:
 
-Art. 5
+- a. donner son avis sur les plans sectoriels, conceptions et inventaires cantonaux au sens de la présente loi, ainsi que sur la modification ou l'abrogation d'un inventaire cantonal;
+- b. examiner les projets des décisions de classement et des plans d'affectation cantonaux ayant pour objet la protection du patrimoine naturel ou paysager et se prononcer sur leur abrogation;
+- c. se prononcer sur les dispositions légales touchant à la protection du patrimoine naturel et paysager;
+- d. se déterminer sur tout projet susceptible de causer une atteinte à un objet d'importance régionale inscrit à l'inventaire, à l'infrastructure écologique cantonale ou aux paysages remarquables;
+- e. se prononcer sur tout objet que ses membres lui soumettent;
+- f. proposer toutes mesures propres à concourir aux buts de la présente loi.
 
-Arbres 3
+<sup>6</sup> Elle se prononce par le biais de préavis.
 
-1 Sont protégés les arbres, cordons boisés, boqueteaux et haies vives:
+<sup>7</sup> Le Conseil d'Etat précise les règles de fonctionnement de la commission.
 
-a.
+# Titre II Dispositions spéciales
 
-qui sont compris dans un plan de classement cantonal ou qui font l'objet d'une décision de
-classement au sens de l'article 20 de la présente loi;
+## Chapitre I Plans sectoriels et conceptions
 
-b.
+###### Art. 10 Principes
 
-que désignent les communes par voie de classement ou de règlement communal, et qui doivent être
-maintenus soit en raison de leur valeur esthétique, soit en raison des fonctions biologiques qu'ils
-assurent.
+<sup>1</sup> Le département élabore des plans sectoriels et des conceptions, notamment pour l'infrastructure écologique et la protection du paysage.
 
-Art. 6
+<sup>2</sup> Le plan sectoriel a pour fonction de coordonner concrètement les activités cantonales entre elles.
 
-Abattage des arbres protégés 3
+<sup>3</sup> La conception établit un système d'objectifs et de mesures appelé à organiser et à coordonner l'action globale du canton dans le domaine concerné ; elle définit les conditions-cadres de l'exécution des tâches cantonales et communales.
 
-1 L'autorisation d'abattre des arbres ou arbustes protégés devra être notamment accordée pour les
+###### Art. 11 Consultation publique et effets
 
-arbres dont l'état sanitaire n'est pas satisfaisant et pour les arbres, les haies et boqueteaux lorsqu'ils
-empêchent une exploitation agricole rationnelle ou lorsque des impératifs techniques ou économiques
-l'imposent (création de routes, chemins, canalisation de ruisseau, etc.).
-2 L'autorité communale peut exiger des plantations de compensation ou, si les circonstances ne le
+<sup>1</sup> Les plans sectoriels et les conceptions font l'objet d'une consultation publique pendant trente jours, après examen préalable par les départements cantonaux concernés.
 
-permettent pas, percevoir une contribution aux frais d'arborisation. Un règlement communal en fixe les
-modalités et le montant.
-3 Le règlement d'application [A] fixe au surplus les conditions dans lesquelles les communes pourront
+<sup>2</sup> Pendant la consultation publique, tout intéressé peut formuler des observations auprès du service.
 
-donner l'autorisation d'abattage.
+<sup>3</sup> Dès leur adoption par le Conseil d'Etat, ils ont force obligatoire pour les autorités cantonales et communales.
 
-[A] Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
+## Chapitre II Mesures générales de protection
 
-monuments et des sites (BLV 450.11.1)
+### Section I Espèces
 
-Art. 7
+###### Art. 12 Espèces animales et végétales
 
-Cours d'eau, lacs et marais 8, 19
+<sup>1</sup> Les dispositions d'application de la présente loi précisent les mesures nécessaires au maintien d'une flore et d'une faune diversifiées indigènes. Elles prévoient notamment:
 
-1 Le cours naturel des cours d'eau, les rives des lacs, les marais et les roselières ne peuvent être
+- a. la liste des espèces protégées au niveau cantonal, notamment sur la base de l'annexe 4 de l'ordonnance fédérale du 16 janvier 1991 sur la protection de la nature et du paysage[^3] (OPN);
+- b. les mesures de protection et de gestion des espèces mentionnées à la lettre a, conformément à l'article 20, alinéa 2 LPN[^2];
+- c. les mesures nécessaires au déplacement des espèces;
+- d. les mesures de préservation de la flore et de la faune indigènes;
+- e. les conditions de récolte ou de prélèvement des champignons et des espèces non protégées.
 
-modifiés sans autorisation du département. Celui-ci est compétent pour appliquer les dispositions de
-la loi cantonale sur la police des eaux dépendant du domaine public.
+<sup>2</sup> Toute atteinte aux espèces protégées par la législation fédérale et cantonale est proscrite. Des dérogations sont possibles aux conditions de l'article 20, alinéa 3 OPN[^3].
 
-Art. 7a
+###### Art. 13 Espèces minérales et fossiles
 
-Suivi de la biodiversité 14
+<sup>1</sup> Le service délivre une autorisation pour la recherche, le prélèvement et l'appropriation de minéraux et de fossiles lorsque ces activités sont exercées à des fins lucratives.
 
-1 Le département réalise un suivi de la biodiversité et du paysage dans le canton permettant d'évaluer
+<sup>2</sup> La personne qui découvre des minéraux ou des fossiles rares doit les annoncer au service. Celui-ci peut les acquérir contre indemnité.
 
-les mesures de préservation à prendre.
+<sup>3</sup> Les minéraux et fossiles qui présentent un intérêt scientifique sont la propriété du canton, conformément à l'article 724 du code civil suisse[^4] (CC). L'auteur de la découverte a droit à une indemnité équitable.
 
-2 Les musées cantonaux de botanique, de zoologie et de géologie participent à ce suivi.
+### Section II Patrimoine arboré
 
-Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
-8
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-11
-3
+###### Art. 14 Conservation et entretien
 
-3
+<sup>1</sup> Le patrimoine arboré est conservé, exception faite des haies monospécifiques ou non indigènes, des éléments de l'agroforesterie, ainsi que des buissons en zone à bâtir.
 
-3 Les autorités compétentes rendent compte au département de la réalisation des mesures de
+<sup>2</sup> Les communes adoptent un règlement pour la protection du patrimoine arboré visant notamment à assurer son développement. Il est soumis à l'approbation du chef du département.
 
-compensation.
+<sup>3</sup> L'entretien du patrimoine arboré est possible dans les limites du droit fédéral et cantonal. Il incombe au propriétaire du bien-fonds concerné qui peut le confier à un tiers exploitant.
 
-Art. 8
+<sup>4</sup> Le service établit une directive d'entretien.
 
-Abandon de matériaux et de déchets
+###### Art. 15 Dérogations[^5]
 
-1 L'abandon de matériaux et de déchets de toute nature hors des lieux destinés à cet effet est interdit.
+<sup>1</sup> Les dérogations à l'article 14, alinéa 1 peuvent être octroyées pour la suppression et l'élagage excédant l'entretien courant en présence:
 
-Art. 9
+- a. de risques sécuritaires ou phytosanitaires avérés;
+- b. d'une entrave avérée à l'exploitation agricole;
+- c. ou d'impératifs de construction ou d'aménagement.
 
-Produits
+<sup>2</sup> Les dérogations sont soumises à l'autorisation de la commune, à l'exception de celles concernant les arbres remarquables qui nécessitent une autorisation du service. L'article 23, alinéa 2 de la présente loi est réservé.
 
-1 Les produits chimiques (engrais, pesticides, insecticides, herbicides, etc.) ne peuvent être utilisés
+<sup>3</sup> La demande de dérogation est mise à l'enquête publique durant trente jours et publiée dans la Feuille des avis officiels du Canton de Vaud. Pendant le délai d'enquête, tout intéressé peut déposer une opposition écrite et motivée au greffe municipal.
 
-dans la nature que de façon pondérée et spécifique, de manière à ne pas nuire aux équilibres
-biologiques.
+<sup>4</sup> Le règlement précise le contenu de la demande de dérogation.
 
-Art. 10
+###### Art. 16 Remplacement du patrimoine arboré
 
-Mesures conservatoires 8, 19
+<sup>1</sup> L'autorisation de supprimer un élément du patrimoine arboré est assortie de l'obligation de réaliser une plantation compensatoire.
 
-1 En présence d'un danger imminent, le département prend les mesures de sauvegarde nécessaires.
-2 Les municipalités sont tenues de lui signaler immédiatement de tels dangers.
-3 Il peut notamment ordonner l'arrêt immédiat des travaux qui porteraient atteinte à l'objet, le cas
+<sup>2</sup> Dans les cas où la suppression est requise pour des motifs d'aménagement et de construction, ou raison impérieuse dûment motivée, et que la compensation en nature est impossible, une taxe est due à la commune. Pour les arbres, elle est basée sur la valeur de remplacement, correspondant au moins aux directives de l'Union Suisse des Services des Parcs et Promenades.
 
-échéant le rétablissement de son état antérieur.
+<sup>3</sup> Le produit de la taxe est affecté par la commune au développement du patrimoine arboré.
 
-Art. 11
+### Section III Végétation des rives et des grèves
 
-11, 16, 19
+###### Art. 17 Végétation des rives
 
-1 Si aucune enquête en vue du classement de l'objet n'a été ouverte dans un délai de six mois dès la
+<sup>1</sup> La végétation des rives au sens de l'article 21 LPN[^2] est protégée.
 
-date des mesures conservatoires, celles-ci deviennent caduques. En cas de nécessité, le département
-peut prolonger ce délai de six mois au plus.
+<sup>2</sup> Le service établit en collaboration avec les services concernés un guide des bonnes pratiques d'entretien.
 
-Art. 11bis
+<sup>3</sup> Dans les limites du droit fédéral, le service peut autoriser la suppression ou l'essartage de la végétation riveraine. Les dispositions de la législation forestière et des eaux sont réservées.
 
-1
+<sup>4</sup> La demande de suppression est mise à l'enquête publique durant trente jours et publiée dans la Feuille des avis officiels du Canton de Vaud. Pendant le délai d'enquête, tout intéressé peut déposer une opposition écrite et motivée au greffe municipal.
 
-1 Des agents privés peuvent être chargés de veiller à ce que le public se conforme aux dispositions de
+<sup>5</sup> La demande d'essartage est dispensée d'enquête publique.
 
-la présente loi, des arrêtés d'exécution et des décisions de classement et, le cas échéant, de constater
-les contraventions à ces dispositions. Ils peuvent être dotés à cet effet de compétences de police.
+<sup>6</sup> Les dispositions d'application de la présente loi précisent les mesures destinées à favoriser la conservation et le développement de la végétation riveraine.
 
-Chapitre III
+###### Art. 18 Végétation pionnière des grèves
 
-Protection spéciale de la nature et des sites
+<sup>1</sup> La végétation temporaire, basse et clairsemée, se développant sur les grèves des plans d'eau, dans la zone de battement des eaux, est protégée.
 
-Section I
+<sup>2</sup> Les dispositions d'application de la présente loi précisent les mesures destinées à favoriser la conservation et le développement de la végétation pionnière des grèves.
 
-Inventaire
+## Chapitre III Inventaires
 
-Art. 12
+###### Art. 19 Principe
 
-Inventaire des monuments naturels et des sites 14, 16, 19
+<sup>1</sup> Le service établit les inventaires des objets prévus à l'article 20, alinéas 1 et 2 qui nécessitent une surveillance renforcée. Il distingue les objets d'importance régionale et locale.
 
-1 Un inventaire sera dressé des territoires, paysages, monuments naturels, sites, arbres, situés dans le
+<sup>2</sup> Il n'introduit pas dans ses inventaires les objets déjà inventoriés sur la base du droit fédéral.
 
-canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique ou éducatif qu'ils
-présentent, méritent d'être sauvegardés.
+<sup>3</sup> En complément aux inventaires cantonaux, les communes peuvent établir des inventaires communaux d'autres objets d'importance locale.
 
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-1
-Modifié par la loi du 21.09.1971 entrée en vigueur le 08.10.1971
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-8
+###### Art. 20 Inventaires cantonaux
 
-19
+<sup>1</sup> Les objets dignes de protection à inventorier par le service sont notamment:
 
-4
+- a. les biotopes d'importance régionale ou locale;
+- b. les éléments de mise en réseau des biotopes d'importance nationale, régionale ou locale;
+- c. les paysages remarquables d'importance régionale ou locale;
+- d. les géotopes;
+- e. les habitats des espèces animales et végétales prioritaires selon la Confédération pour lesquels le canton a une responsabilité de conservation et méritant protection;
+- f. les corridors à faune.
 
-1bis Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments
+<sup>2</sup> Les communes recensent les arbres remarquables à inscrire dans l'inventaire cantonal.
 
-relèvent de la protection de la nature et des sites, des inventaires spécifiques peuvent être réalisés.
-2 Dans tous les cas, la ou les communes concernées seront consultées.
+<sup>3</sup> Les inventaires sont établis dans un délai de 5 ans à compter de l'entrée en vigueur de la présente loi. Lorsque les circonstances le justifient, ils font l'objet des adaptations nécessaires.
 
-Art. 13
+###### Art. 21 Procédure d'adoption et de modification des inventaires
 
-Contenu de l'inventaire
+<sup>1</sup> Les inventaires font l'objet d'une consultation publique pendant 30 jours après examen préalable par les services cantonaux concernés. Le service informe préalablement les titulaires de droits réels, les organisations de protection de la nature et du paysage et les communes concernées.
 
-1 L'inventaire comprend:
+<sup>2</sup> Pendant la consultation publique, tout intéressé peut formuler des observations auprès du service.
 
-a.
+<sup>3</sup> Dès l'ouverture de la consultation, le titulaire de droits réels sur l'objet concerné ne peut procéder à des travaux sans autorisation.
 
-la description de l'objet inscrit, le cas échéant de ses abords, de l'intérêt qu'il présente et des dangers
-qui le menacent;
+<sup>4</sup> Le département adopte les inventaires cantonaux. La commune adopte les inventaires communaux.
 
-b.
+<sup>5</sup> L'adoption d'un inventaire ou l'inscription d'un objet à l'inventaire est publiée dans la Feuille des avis officiels du canton de Vaud. Les associations d'importance cantonale qui, aux termes de leurs statuts se vouent à la protection du patrimoine naturel et paysager en sont informées.
 
-le cas échéant, des photographies récentes;
+###### Art. 22 Contenu des inventaires
 
-c.
+<sup>1</sup> L'inventaire comprend:
 
-les mesures de protection déjà prises;
+- a. la description des objets;
+- b. les raisons leur conférant une importance régionale, respectivement locale;
+- c. les objectifs de protection;
+- d. le périmètre de l'objet;
+- e. la liste des éventuelles atteintes et les propositions d'amélioration à apporter.
 
-d.
+###### Art. 23 Effets des inventaires
 
-la protection à assurer;
+<sup>1</sup> Est soumise à autorisation préalable du service toute intervention:
 
-e.
+- a. dans un objet inscrit à l'inventaire fédéral en vertu de l'article 18a LPN[^2];
+- b. dans un objet d'importance régionale;
+- c. sur les arbres remarquables, y compris leur système racinaire.
 
-les mesures d'aménagement ou d'amélioration à apporter.
+<sup>2</sup> S'agissant des arbres remarquables, le service peut déléguer la compétence à la commune si celle-ci dispose d'un service spécialisé en la matière.
 
-Art. 14
+<sup>3</sup> Est soumise à autorisation préalable de la commune toute intervention dans un objet inscrit à l'inventaire communal au sens de l'article 19, alinéa 3 de la présente loi.
 
-Caractère de l'inventaire
+<sup>4</sup> L'entretien courant des constructions et des bien-fonds ne nécessite pas d'autorisation; il doit néanmoins être entrepris de sorte à ne pas porter atteinte au patrimoine naturel et paysager, du moins à lui assurer la meilleure protection possible.
 
-1 L'inventaire n'est pas exhaustif. Il sera tenu à jour.
+<sup>5</sup> Les communes informent le service des atteintes aux objets portés aux inventaires.
 
-Art. 15
+## Chapitre IV Mesures spéciales de protection
 
-Avis aux propriétaires
+### Section I Classement, plan d'affectation, acquisition et propriété publique
 
-1 L'inventaire est public. L'inscription d'un objet à l'inventaire est publiée dans la «Feuille des avis
+###### Art. 24 Classement
 
-officiels du Canton de Vaud».
+<sup>1</sup> Pour assurer la protection d'un objet inscrit dans un inventaire fédéral ou cantonal, respectivement d'un ensemble d'objets, le département peut procéder en tout temps à son classement.
 
-Art. 16
+<sup>2</sup> Le classement s'étend autant que possible à la surface entière de la parcelle et dans tous les cas à la surface nécessaire au maintien des objets recensés. La protection des arbres isolés inclut au minimum la surface de la couronne.
 
-Obligation du propriétaire 8, 16, 19
+<sup>3</sup> Le classement est assuré par un plan et un règlement qui définissent en particulier les éléments suivants:
 
-1 Le propriétaire ou autre titulaire d'un droit réel sur un objet ou ses abords figurant à l'inventaire a
+- a. le périmètre de l'objet incluant, pour les biotopes, les zones tampon suffisantes d'un point de vue écologique;
+- b. l'importance que présente l'objet et l'état de sa protection;
+- c. les zones et secteurs de protection;
+- d. les mesures de protection et d'entretien prévues pour la sauvegarde des objets, leur restauration et leur développement;
+- e. les restrictions de droit public à la propriété foncière;
+- f. les restrictions d'usage.
 
-l'obligation d'annoncer au département tous travaux qu'il envisage d'y apporter.
+<sup>4</sup> L'autorité compétente peut refuser un permis de construire lorsqu'un projet de construction, bien que conforme à la législation, compromet un classement non encore soumis à l'enquête publique. Pour le surplus l'article 48 de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^6] (LATC) est applicable par analogie.
 
-Art. 17
+###### Art. 25 Procédure de classement
 
-Effet de l'inventaire 8, 16, 19
+<sup>1</sup> Après consultation des communes concernées, le département met le projet de classement à l'enquête publique durant trente jours auprès desdites communes. Il l'annonce par le biais d'un avis dans la Feuille des avis officiels du Canton de Vaud.
 
-1 Le département peut, soit autoriser les travaux annoncés, soit ouvrir une enquête en vue de
+<sup>2</sup> Pendant le délai de l'enquête publique, tout intéressé peut déposer une opposition écrite et motivée au greffe municipal.
 
-classement.
+<sup>3</sup> Le département entend les opposants, à leur demande, au cours d'une séance de conciliation. Il peut également les entendre d'office.
 
-2 Aucune atteinte ne peut être portée à l'objet durant l'enquête.
+<sup>4</sup> Le département approuve le classement et statue sur les oppositions.
 
-Art. 18
-1 L'enquête doit être ouverte dans les trois mois suivant l'annonce des travaux projetés par le
+<sup>5</sup> La décision de classement est notifiée aux parties à la procédure.
 
-propriétaire. A ce défaut, les travaux sont réputés autorisés.
+<sup>6</sup> Le département publie dans la Feuille des avis officiels la décision de classement dès son entrée en vigueur.
 
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-8
+###### Art. 26 Durée et effets du classement
 
-16
+<sup>1</sup> Le classement a une durée illimitée.
 
-5
+<sup>2</sup> Il est mis à jour lorsque les circonstances se sont sensiblement modifiées.
 
-Art. 19
+<sup>3</sup> Toute modification ou abrogation d'un classement est soumise aux règles de l'article 25.
 
-Inventaires fédéraux
+<sup>4</sup> L'article 23, alinéas 1 à 3 ne s'applique pas aux objets classés.
 
-1 Les dispositions de la loi fédérale sur la protection de la nature et du paysage [B] régissant les
+###### Art. 27 Plans d'affectation
 
-inventaires fédéraux sont réservées.
+<sup>1</sup> Les plans d'affectation au sens des articles 11 et suivants et 22 et suivants de la LATC[^6] assurent la protection des objets inscrits dans un inventaire.
 
-[B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
+<sup>2</sup> Ils contiennent les éléments mentionnés à l'article 24, alinéas 2 et 3, lettres a, c, d et e.
 
-Section II
-Art. 20
+<sup>3</sup> Le service élabore des dispositions-type de protection à l'attention des communes.
 
-Classement
-Décision de classement
+###### Art. 28 Acquisition et expropriation
 
-1 Pour assurer la protection d'un objet digne d'intérêt au sens de l'article 4 de la présente loi, il peut être
+<sup>1</sup> Le service et les communes peuvent acquérir par voie contractuelle des parcelles abritant des objets inscrits dans les inventaires.
 
-procédé à son classement, par voie de décision, assorti au besoin d'un plan de classement.
-2 Dans tous les cas, la ou les communes concernées seront consultées.
+<sup>2</sup> Le service dispose, sous réserve des dispositions de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^7] (LDFR), d'un droit de préemption légal sur les objets d'importance nationale ou régionale.
 
-Art. 21
+<sup>3</sup> Le service et les communes peuvent recourir à l'expropriation si elle est nécessaire à la réalisation des buts de protection ou à la mise en œuvre de la présente loi.
 
-Contenu de la décision de classement
+### Section II Mesures d'entretien
 
-1 La décision de classement définit:
+###### Art. 29 Principes
 
-a.
+<sup>1</sup> Les objets mentionnés aux articles 19, alinéa 2, 20 alinéa 1, lettres a, b, e, f et 20, alinéa 2 de la présente loi ou au bénéfice d'une mesure spéciale de protection au sens des articles 24 à 27 doivent être entretenus conformément à leurs buts de protection.
 
-l'objet classé et l'intérêt qu'il présente;
+<sup>2</sup> L'entretien incombe au propriétaire foncier qui peut la confier à un tiers exploitant.
 
-b.
+<sup>3</sup> Au besoin, un délai est fixé pour effectuer les mesures d'entretien nécessaires.
 
-les mesures de protection déjà prises;
+<sup>4</sup> Le service définit les principes d'entretien applicables aux différents objets visés par l'alinéa 1.
 
-c.
+###### Art. 30 Contrats
 
-les mesures de protection prévues pour sa sauvegarde, sa restauration, son développement et son
-entretien.
+<sup>1</sup> L'entretien des objets mentionnés aux articles 19, alinéa 2 et 20 alinéa 1, lettre a, b e et f fait, si possible, l'objet de contrats conclus entre le service et les propriétaires fonciers ou les exploitants.
 
-Art. 22
+<sup>2</sup> En forêt, l'entretien conforme aux objectifs de protection des objets visés à l'alinéa 1 et de leurs zones tampon est garanti par le biais de plans de gestion au sens des articles 45 et suivants LVLFo[^8].
 
-Plan de classement
+<sup>3</sup> En zone agricole, l'entretien conforme aux objectifs de protection des objets visés à l'alinéa 1 et de leurs zones tampon est garanti par le biais de conventions d'exploitation au sens de l'article 65 LVLAgr[^9].
 
-1 Le plan de classement délimite l'aire géographique d'application de la décision.
+### Section III Mesures spécifiques pour la Venoge
 
-Art. 23
+###### Art. 31 Principes
 
-Effet du classement 8, 16, 19
+<sup>1</sup> Les cours d'eau, les rives et les abords de la Venoge sont protégés.
 
-1 Aucune atteinte ne peut être portée à un objet classé sans autorisation préalable du département.
+<sup>2</sup> La protection est assurée par un plan d'affectation cantonal (PAC) qui en précise l'étendue.
 
-Art. 24
+<sup>3</sup> Le PAC et les dispositions accessoires ont notamment les objectifs suivants :
 
-Procédure d'enquête publique 7, 9, 10, 11
+- a. assurer l'assainissement des eaux;
+- b. maintenir et restaurer les milieux naturels favorables à la flore et à la faune, notamment la végétation riveraine;
+- c. classer les milieux naturels les plus intéressants;
+- d. interdire toute construction, équipement, installation ou intervention dont la réalisation irait à l'encontre des objectifs précités.
 
-1 Le projet de décision de classement, le cas échéant, le plan de classement sont soumis par le Service
+###### Art. 32 Établissement et adoption du plan
 
-des forêts, de la faune et de la nature [D] à une enquête publique. Ils sont déposés, avec les pièces
-annexées, pendant trente jours au greffe municipal de la commune sur le territoire de laquelle se trouve
-l'objet à classer, où le public peut en prendre connaissance. L'article 73 LATC [E] est applicable par
-analogie.
+<sup>1</sup> L'élaboration du plan est conduite par le service en charge de l'aménagement du territoire, en collaboration avec le service.
 
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-7
-Modifié par la loi du 09.02.1994 entrée en vigueur le 09.02.1994
-9
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-8
+<sup>2</sup> Les articles 12 à 14 LATC[^6] s'appliquent à la procédure d'établissement et de modification du PAC.
 
-16
+<sup>3</sup> Le Conseil d'Etat statue sur le plan et sur les oppositions par une décision motivée.
 
-6
+<sup>4</sup> La décision du Conseil d'Etat est susceptible d'un recours auprès du Tribunal cantonal avec libre pouvoir d'examen.
 
-[D] Direction générale de l'environnement
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+###### Art. 33 Financement
 
-Art. 25
+<sup>1</sup> Le financement des mesures d'entretien des tronçons de cours d'eau corrigés et ensuite renaturés, le long du Vallon de la Venoge, peut faire l'objet d'un subventionnement jusqu'à 80% à la charge du canton.
 
-… 7, 9
+<sup>2</sup> La subvention est calculée conformément à la loi du 3 décembre 1957 sur la police des eaux dépendant du domaine public[^10] (LPDP).
 
-Art. 26
+## Chapitre V Prévention, réduction et réparation des atteintes
 
-Procédure de décision 7, 9, 10, 13, 19
+### Section I Prévention des atteintes
 
-1 Le département rend la décision de classement et la publie.
-2 Il informe par avis recommandé les propriétaires, les opposants et les communes de sa décision.
-3 Pour le surplus, la loi sur la procédure administrative [F] est applicable à la décision.
-4…
+###### Art. 34 Mesures conservatoires
 
-[F] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+<sup>1</sup> Pour prévenir, écarter ou empêcher une atteinte imminente au patrimoine naturel et paysager, le service peut ordonner l'arrêt immédiat de travaux ou exiger la mise en œuvre de mesures de gestion ou de protection. La compétence incombe à la commune pour les objets d'importance locale.
 
-Art. 27
+<sup>2</sup> Les mesures conservatoires sont caduques six mois après leur notification, à moins qu'une mesure de protection spéciale au sens des articles 24 et suivants de la présente loi ait été prise. Ce délai peut être prolongé de six mois au plus.
 
-Classement 10, 19
+<sup>3</sup> Les agents chargés de prévenir ou faire cesser les actes illicites selon l'article 61, alinéa 1 ont accès aux biens-fonds privés.
 
-1 La décision de classement a une durée illimitée.
-2 Il ne peut être modifié ou abrogé que pour des motifs impérieux d'intérêt public ou si l'objet qu'il
+###### Art. 35 Interventions et aménagements portant atteinte au patrimoine naturel et paysager
 
-protège ne présente plus d'intérêt du point de vue de la présente loi. Le préavis de la Commission pour
-la protection de la nature est nécessaire.
+<sup>1</sup> L'usage de produits phytosanitaires et d'engrais est soumis aux restrictions de l'Ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^11] (ORRChim).
 
-Art. 28
+<sup>2</sup> Les opérations mécaniques lourdes susceptibles d'entraîner une modification de la nature et de la structure du sol ou de porter atteinte au système racinaire sont interdites dans:
 
-Modification ou abrogation de la décision de classement 7, 9
+- a. les objets mentionnés aux articles 19, alinéas 2 et 3, et 20, alinéa 1, lettres a, b, e et f;
+- b. les prairies extensives et peu intensives constituant des surfaces de promotion de la biodiversité au sens de l'ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture[^12] (OPD), quel que soit leur niveau de qualité, dans la surface agricole utile et dans la zone d'estivage;
+- c. les pâturages constituant des surfaces de promotion de la biodiversité au sens de l'OPD[^12], quel que soit leur niveau de qualité;
+- d. les zones d'estivage, à moins que celles-ci soient au bénéfice d'une dérogation accordée après une pesée complète des intérêts.
 
-1 Toute modification ou abrogation d'une décision de classement est soumise aux règles des articles
+<sup>3</sup> Des dérogations peuvent être accordées par le service pour le réensemencement des surfaces mentionnées à l'alinéa 2, lettres b, c et d, après préavis du service en charge de l'agriculture
 
-24 et 26 de la présente loi.
+<sup>4</sup> La navigation d'aéronefs civils sans occupants est en principe interdite au-dessus des objets portés aux inventaires mentionnés aux articles 19 alinéa 2 et 20 alinéa 1 lettres a, b, c, e et f et bénéficiant d'une mesure spéciale de protection au sens des articles 24 à 27. Le Conseil d'Etat précise le régime dérogatoire.
 
-Section III
-Art. 29
+<sup>5</sup> L'éclairage public et publicitaire est conçu, aménagé et utilisé de sorte à limiter les impacts sur la faune et favoriser le paysage nocturne naturel. Le Conseil d'Etat règle l'utilisation de dispositifs lumineux dirigés vers le ciel.
 
-Entretien des objets classés
-Obligations du propriétaire 8, 13, 16, 19
+<sup>6</sup> Des mesures sont prises pour réduire les risques de collision, de dommages, de destruction ou de dérangement de nids ou d'habitats d'espèces protégées ou prioritaires selon l'article 20, alinéa 1, lettre e.
 
-1 Sous réserve des dispositions découlant des articles 32 à 34 ci-après, l'entretien d'un objet classé
+###### Art. 36 Introduction d'espèces indigènes
 
-incombe à son propriétaire.
+<sup>1</sup> Le service peut autoriser l'introduction, la transplantation ou la délocalisation d'espèces indigènes menacées.
 
-2 Si besoin est, le département lui fixe un délai convenable pour effectuer les travaux d'entretien
+<sup>2</sup> L'usage de mélanges commerciaux de semences indigènes tient compte des spécificités régionales et ne met pas en péril la diversité de la flore locale. Le service délivre une autorisation pour les objets portés aux inventaires.
 
-nécessaires.
-3…
+###### Art. 37 Prévention et lutte contre les organismes exotiques envahissants
 
-Modifié par la loi du 09.02.1994 entrée en vigueur le 09.02.1994
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-13 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-8
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-7
-9
+<sup>1</sup> Le service établit une liste cantonale des organismes exotiques envahissants nécessitant des mesures pour les combattre ou éviter leur réapparition. Il la met régulièrement à jour.
 
-7
+<sup>2</sup> Dans le but de préserver la biodiversité de la flore et de la faune indigène, le service prévoit des mesures de prévention ou d'éradication à charge des propriétaires et exploitants.
 
-Art. 30
+<sup>3</sup> La vente et la plantation d'organismes exotiques envahissants sont interdites.
 
-8, 13, 16, 19
+<sup>4</sup> La lutte contre les organismes exotiques envahissants doit être réalisée par les méthodes les plus sélectives possibles. Le service responsable édicte des directives techniques spécifiques aux espèces concernées.
 
-1 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir
+<sup>5</sup> Les communes prennent des mesures de lutte si celles-ci n'incombent pas au propriétaire et assurent la mise en place d'infrastructures en vue de leur élimination.
 
-dans son état antérieur. Le Département lui fixe un délai convenable à cet effet.
-2…
+### Section II Réduction des atteintes, remplacement et réparation
 
-Art. 31
+###### Art. 38 Principes
 
-8, 15, 16, 19
+<sup>1</sup> Toute atteinte aux objets mentionnés aux articles 19, alinéa 2 et 20 alinéa 1, lettres a, b, e et f n'est admissible que dans les limites du droit fédéral et cantonal, en particulier de l'article 18 LPN[^2].
 
-1 ...
-2 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition
+<sup>2</sup> S'il subsiste une atteinte, l'objet doit être reconstitué ou, à défaut, remplacé de manière adéquate.
 
-Département indiquant le nom du débiteur et les immeubles grevés. La réquisition est accompagnée
-d'une copie de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des
-décisions prises par l'autorité de recours.
+###### Art. 39 Mesures de remplacement
 
-Art. 32
+<sup>1</sup> Les mesures de remplacement au sens de l'article 18, alinéa 1ter LPN[^2] sont mises en œuvre en priorité sur le site sur lequel l'atteinte a eu lieu ou à proximité de celui-ci.
 
-Entretien des réserves
+<sup>2</sup> Lorsque des mesures de reconstitution ou de remplacement sont mises en œuvre sur un terrain n'appartenant pas à la personne soumise à l'obligation de les réaliser, un contrat est conclu par celle-ci avec le propriétaire. Le contrat définit la nature des mesures de reconstitution ou de remplacement, ainsi que le délai et les modalités de mise en œuvre.
 
-1 L'Etat assume dans toute la mesure du possible l'entretien des réserves naturelles.
+<sup>3</sup> L'exécution des mesures de remplacement est garantie juridiquement et matériellement au plus tard lorsque l'autorisation admettant l'atteinte d'ordre technique est rendue.
 
-Art. 33
+###### Art. 40 Ensemble de mesures
 
-Entretien des autres objets
+<sup>1</sup> Afin de faciliter la réalisation de mesures de remplacement judicieuses et cohérentes par les personnes qui y sont assujetties, le canton et les communes peuvent mettre à leur disposition un choix de projets qui n'ont pas pu être réalisés auparavant ou des terrains qui se prêtent à l'exécution des mesures ordonnées.
 
-1 L'Etat peut participer à l'entretien d'autres objets classés, par exemple des sites et des monuments
+###### Art. 41 Réparation
 
-naturels, dans la mesure où il s'agit de travaux qui ont pour objet de conserver son caractère au site.
+<sup>1</sup> Celui qui porte atteinte de manière illicite à un objet porté à un inventaire fédéral, cantonal ou communal est tenu de réparer le dommage ou, s'il ne peut être réparé, de fournir une mesure de remplacement appropriée. La mesure s'exécute en principe en nature.
 
-Art. 34
+<sup>2</sup> Les frais occasionnées par la réparation ou le remplacement sont à la charge de l'auteur de l'atteinte.
 
-Délégation de compétence
+###### Art. 42 Remise en état
 
-1 L'Etat peut confier l'entretien d'objets classés aux communes, à des personnes physiques ou morales
+<sup>1</sup> Les objets déjà atteints, inscrits à un inventaire fédéral, cantonal ou communal, sont remis en état chaque fois que l'occasion se présente.
 
-poursuivant les buts définis à l'article premier.
+<sup>2</sup> S'agissant des marais et sites marécageux d'importance nationale, le service désigne les installations, bâtiments et les modifications de la configuration de terrain réalisées après le 1<sup>er</sup>juin 1983 visés à l'article 25 b LPN et ordonne le rétablissement de l'état initial.
 
-2 Il peut accorder des subventions pour couvrir les frais découlant de cette tâche.
+## Chapitre VI Amélioration de la biodiversité et du paysage
 
-Art. 35
+###### Art. 43 Compensation écologique
 
-Participation de l'Etat
+<sup>1</sup> Conformément à l'article 18b, alinéa 2 LPN[^2], le canton encourage une compensation écologique sous forme de bosquets champêtres, de haies, d'arbres, de rives boisées ou de tout autre type de végétation naturelle adaptée à la station dans les régions où l'exploitation du sol est intensive à l'intérieur ou à l'extérieur des localités. Les besoins de l'agriculture sont pris en compte.
 
-1 Le règlement d'application [A] fixe les conditions de la participation de l'Etat dans les cas prévus aux
+<sup>2</sup> La compensation écologique sur les surfaces agricoles complète les mesures prises en vue de l'obtention des paiements directs et des contributions écologiques prévus par la législation sur l'agriculture. Elle est destinée en particulier à compléter et consolider l'infrastructure écologique dans les zones déficitaires. Les mesures sont établies avec l'accord des exploitants concernés et en concertation avec le service en charge de l'agriculture.
 
-articles 33 et 34.
+###### Art. 44 Nature et paysage dans l'espace bâti et les zones à bâtir
 
-[A] Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
+<sup>1</sup> Les communes définissent au niveau local ou régional des objectifs et programmes d'action dans l'espace bâti et les zones à bâtir afin d'améliorer la biodiversité et la qualité du paysage. Elles en tiennent compte dans les règlements et plans d'aménagement, dans la police des constructions ainsi que dans les plans directeurs intercommunaux.
 
-monuments et des sites (BLV 450.11.1)
+<sup>2</sup> Le programme d'action en faveur de la biodiversité précise les mesures à prendre pour:
 
-Art. 36
+- a. palier la raréfaction des habitats pour la faune et la flore;
+- b. renforcer le patrimoine arboré et les surfaces vertes afin d'atténuer les effets du changement climatique;
+- c. promouvoir la biodiversité, notamment sur les talus de route, espaces verts et jardins familiaux communaux, ainsi que sur les sites d'établissements scolaires;
+- d. garantir la mise en place d'une part minimale de surfaces dévolues à la nature dans les projets de construction, dans les zones industrielles, artisanales, du tertiaire ou fortement bâties.
 
-Dispositions spéciales
+<sup>3</sup> Le programme en faveur du paysage détermine, sur la base de la conception cantonale, les mesures d'entretien, d'aménagement et de développement des qualités du paysage local. Il assure la coordination avec les mesures et les instruments relatifs à la protection du paysage bâti.
 
-1 Les dispositions spéciales pouvant figurer à la décision de classement sont réservées.
+<sup>4</sup> Le canton et les communes veillent à ce que des mesures en faveur de la biodiversité et du paysage soient également prises dans les sites d'activités stratégiques de développement.
 
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-15 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-8
+###### Art. 45 Nature temporaire
 
-13
+<sup>1</sup> Les surfaces industrielles, temporairement inutilisées ou inexploitées sont, en accord avec l'exploitant ou le propriétaire, aménagées et entretenues de sorte qu'elles puissent accueillir une faune et une flore diversifiées durant la période de disponibilité.
 
-8
+<sup>2</sup> Lors du réaménagement des friches urbaines et industrielles, des corridors de déplacement sont maintenus pour la faune.
 
-Section IV
-Art. 37
+## Chapitre VII Mise en réseau des milieux et des espèces
 
-Fonds cantonal pour la protection de la nature
-Fonds
+###### Art. 46 Infrastructure écologique
 
-1 Pour assurer le financement des tâches incombant à l'Etat, en matière de protection de la nature et
+<sup>1</sup> Le canton veille à mettre en place un réseau représentatif d'aires centrales reliées entre elles par des aires de mise en réseau. Il pourvoit à la protection et l'entretien de cette infrastructure écologique.
 
-des sites, il est créé un «Fonds cantonal pour la protection de la nature».
+<sup>2</sup> Les objets portés aux inventaires participent à la création de l'infrastructure écologique.
 
-Art. 38
+<sup>3</sup> Le service identifie les obstacles au déplacement des espèces et les lacunes de l'infrastructure écologique. Il met en évidence les installations à assainir, les liaisons à maintenir, à restaurer ou à créer.
 
-Financement du fonds 8, 19
+###### Art. 47 Corridors à faune
 
-1 Ce fonds est alimenté:
+<sup>1</sup> Le canton assure la garantie territoriale et l'état fonctionnel des corridors à faune d'importance suprarégionale et régionale.
 
-a.
+<sup>2</sup> Il assure le rétablissement des corridors à faune d'importance suprarégionale et régionale perturbés ou interrompus par des routes cantonales. Il en assure le financement dans les cinq ans suivant l'entrée en force de la présente loi.
 
-par un crédit annuel prévu au budget de l'Etat;
+<sup>3</sup> Les communes veillent à rétablir les corridors à faune d'importance locale perturbés ou interrompus.
 
-b.
+## Chapitre VIII Suivi
 
-par des libéralités et autres prestations.
+###### Art. 48 Principe
 
-2 Il est géré par le département.
+<sup>1</sup> Le service gère un système d'information lui permettant d'assurer un suivi des mesures prises dans le domaine de la protection du patrimoine naturel et paysager et de leurs effets.
 
-Section V
-Art. 39
+<sup>2</sup> Il adapte les mesures si les buts ne sont pas atteints.
 
-Dispositions diverses
-Mention du classement au registre foncier
+<sup>3</sup> Les données et géodonnées en relation avec la zone agricole sont traitées dans le système d'information agricole.
 
-1 Le classement d'un immeuble est mentionné au registre foncier conformément à l'article 962 CCS [G] .
+###### Art. 49 Monitorage de la biodiversité et du paysage et contrôle des effets
 
-[G] Code civil suisse du 10 décembre 1907, RS 210
+<sup>1</sup> Le service effectue un monitorage de la biodiversité et du paysage.
 
-Art. 40
+<sup>2</sup> Le service met en place un suivi des objets inventoriés qui vise à contrôler le respect des objectifs de protection.
 
-…4
+<sup>3</sup> Le service met également en place un contrôle de l'effet des mesures mises en oeuvre.
 
-Art. 41
+<sup>4</sup> Le monitorage et le contrôle des effets s'appuient autant que possible sur les programmes de surveillance nationaux ou cantonaux existants.
 
-…4
+<sup>5</sup> Les plans sectoriels et les conceptions sont adaptés si le suivi révèle des lacunes. Il en est de même des dispositions d'application de la présente loi, lorsque cela s'avère nécessaire.
 
-Art. 42
+###### Art. 50 Suivi de la mise en œuvre
 
-…4
+<sup>1</sup> Le service documente les mesures de conservation des espèces, des milieux naturels et de mise en réseau.
 
-Art. 43
+<sup>2</sup> La réalisation des mesures de reconstitution et de remplacement imposées par les décisions cantonales ou communales fait l'objet d'un suivi par l'autorité qui les a ordonnées.
 
-…4
+## Chapitre IX Promotion du patrimoine naturel et paysager
 
-Art. 44
+###### Art. 51 Information, conseil et sensibilisation
 
-Acquisitions par l'Etat 9
+<sup>1</sup> Le canton et les communes encouragent la connaissance et le respect du patrimoine naturel et paysager par l'information, le conseil et la sensibilisation. Ils exercent notamment les tâches suivantes:
 
-1 L'Etat peut procéder par voie contractuelle ou par voie d'expropriation pour créer ou étendre des
+- a. publier les résultats des suivis prévus aux articles 48 à 50 de la présente loi;
+- b. inciter la population et les acteurs économiques et touristiques à participer activement à la préservation du patrimoine naturel et paysager;
+- c. garantir dans les espaces publics et sur les sites d'enseignement des surfaces permettant la découverte et la promotion de la biodiversité;
+- d. garantir la visibilité et l'information des objets protégés par une signalisation et des aménagements adéquats;
+- e. déployer des projets innovants afin d'améliorer la connaissance du patrimoine naturel et paysager;
+- f. élaborer des dispositions d'entretien pour les espaces verts et la conservation des espèces et des milieux naturels.
 
-réserves naturelles ou pour sauvegarder des sites.
+###### Art. 52 Recherche
 
-2 La loi cantonale sur l'expropriation [H] est applicable.
+<sup>1</sup> Le canton encourage une recherche scientifique appliquée dans le but de renforcer les connaissances sur la conservation à long terme des espèces, les milieux naturels et les services écosystémiques.
 
-[H] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+###### Art. 53 Formation
 
-8
-19
-4
-9
+<sup>1</sup> Le canton et les communes veillent à la formation continue de leurs employés afin qu'ils prennent connaissance des enjeux de la conservation de la biodiversité et du paysage et les intègrent dans leurs activités respectives.
 
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-Modifié par la loi du 25.11.1974 entrée en vigueur le 01.01.1975
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
+<sup>2</sup> Ils soutiennent, dans les limites de leurs moyens, les actions de sensibilisation de la population et les actions concrètes de valorisation du patrimoine naturel et paysager sur les sites d'enseignement.
 
-9
+## Chapitre X Subventions
 
-Art. 45
+### Section I Octroi des subventions
 
-Droit de préemption
+###### Art. 54 Principes
 
-1 L'Etat a un droit de préemption légal sur les fonds et immeubles classés au sens des articles 20 et
+<sup>1</sup> Le service accorde des subventions à des personnes morales de droit public ou de droit privé, ainsi qu'à des personnes physiques pour des activités ou des actions concrètes d'intérêt public prévues par la présente loi.
 
-suivants de la présente loi.
+<sup>2</sup> Le service veille à ce que les propriétaires fonciers ou les exploitants qui, par souci de garantir la protection visée, prennent des mesures allant au-delà des exigences légales ou assurent une prestation sans avantage lucratif correspondant aient droit à une juste indemnité.
 
-2 Ce droit doit s'exercer dans un délai de trois mois.
+<sup>3</sup> La gestion et le suivi des subventions sont assurés conformément aux dispositions de la législation sur les subventions[^13][^14].
 
-Section VI
-Art. 45a
+###### Art. 55 Conditions d'octroi
 
-Sites particuliers 14
-Lavaux 14
+<sup>1</sup> L'octroi d'une subvention peut être assorti de charges ou de conditions.
 
-1 Le site de Lavaux entre la Lutryve et Corsier est protégé par une loi spéciale.
+<sup>2</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à cent mille francs soumet ses comptes au contrôle d'un organe de révision selon les prescriptions du code des obligations[^15] (CO).
 
-Art. 45b
+###### Art. 56 Mesures subventionnées
 
-La Venoge 14
+<sup>1</sup> Une subvention peut être octroyée pour:
 
-1 Les cours, les rives et les abords de la Venoge sont protégés.
-2 Cette protection est assurée par un Plan d'affectation cantonal (PAC) qui en précise l'étendue.
-3 Le Plan d'affectation cantonal et les dispositions accessoires ont notamment pour objectifs :
+- a. le recensement des arbres remarquables;
+- b. l'établissement des inventaires communaux et la surveillance des objets d'importance locale;
+- c. l'exécution des mesures d'entretien d'objets portés aux inventaires d'importance nationale, régionale ou locale;
+- d. la restauration d'atteintes anciennes à des objets portés aux inventaires;
+- e. les mesures de renforcement des populations d'espèces protégées ou pour lesquelles le canton a une responsabilité de conservation;
+- f. les mesures d'amélioration de la biodiversité et du paysage conformément aux articles 43 à 45 de la présente loi;
+- g. la mise en réseau des milieux et des espèces;
+- h. l'entretien des arbres remarquables;
+- i. les mesures de sensibilisation ou de lutte contre les organismes exotiques envahissants si celles-ci n'incombent pas aux propriétaires;
+- j. les activités d'information, de formation, de sensibilisation et de recherche mentionnées aux articles 51 à 53;
+- k. toute autre action d'intérêt public visant la protection du patrimoine naturel et paysager.
 
-a.
+###### Art. 57 Modalités et bases de calcul des subventions
 
-d'assurer l'assainissement des eaux ;
+<sup>1</sup> La subvention est versée selon un régime forfaitaire ou en pourcentage des coûts effectifs qui prend en compte notamment l'importance nationale, respectivement régionale ou locale de l'objet.
 
-b.
+<sup>2</sup> Les bases et les modalités de calcul des subventions sont fixées dans un règlement d'application. Elles tiennent notamment compte des subventions accordées par la Confédération, des subventions cantonales allouées en vertu d'autres lois cantonales et des montants versés par des tiers.
 
-de maintenir et de restaurer les milieux naturels favorables à la flore et à la faune, notamment la
-végétation riveraine ;
+<sup>3</sup> La durée de la subvention peut être annuelle ou de cinq ans au maximum, exception faite des prestations subventionnées en zone agricole.
 
-c.
+### Section II Fonds cantonal pour la protection de la nature
 
-de classer les milieux naturels les plus intéressants ;
+###### Art. 58 Fonds
 
-d.
+<sup>1</sup> Le financement des tâches incombant au canton en matière de protection du patrimoine naturel et paysager est notamment assuré par le « Fonds cantonal pour la protection de la nature ».
 
-d'interdire toute construction, équipement, installation ou intervention dont la réalisation irait à
-l'encontre des objectifs ci-dessus.
+###### Art. 59 Financement du fonds
 
-Art. 45c
+<sup>1</sup> Le fonds est alimenté par:
 
-Compétence d'approbation 17
+- a. un crédit annuel prévu au budget du canton;
+- b. les crédits d'investissement accordés pour le financement de projets en faveur de la protection du patrimoine naturel et paysager;
+- c. les émoluments perçus pour les autorisations accordées par le service;
+- d. les subventions de la Confédération dans le domaine de la nature et du paysage;
+- e. le produit des amendes et des amendes d'ordre pour les infractions à la présente loi et au droit fédéral;
+- f. des libéralités et autres prestations.
 
-1 Toute modification du plan d'affectation prévu à l'article 45b, alinéa 3 de la présente loi fait l'objet d'un
+<sup>2</sup> Des dispositions d'application de la présente loi précisent les modalités d'utilisation du fonds.
 
-décret du Grand Conseil.
+## Chapitre XI Contrôle de la mise en oeuvre
 
-Art. 45d
+### Section I Surveillance
 
-Procédure d'approbation 17
+###### Art. 60 Principes
 
-1 La procédure d'enquête relative au plan d'affectation cantonal de La Venoge est conduite
+<sup>1</sup> La surveillance du patrimoine naturel et paysager est assurée par le canton, à l'exception des objets d'importance locale et du patrimoine arboré qui sont de la responsabilité des communes.
 
-conformément à l'article 73, alinéas 1 à 2bis de la loi du 4 décembre 1985 sur l'aménagement du
-territoire et les constructions (LATC) [E] .
-2 Le Conseil d'Etat soumet au Grand Conseil le projet de plan, les observations et oppositions ainsi que
+###### Art. 61 Surveillance du canton
 
-des propositions de réponses à ces dernières.
+<sup>1</sup> La surveillance par le canton au sens de l'article 60, alinéa 1 de la présente loi est assurée par les agents de la police faune-nature.
 
-3 Le Grand Conseil statue sur le plan et sur les oppositions.
-4 Le décret adopté par le Grand Conseil est, à une même date, publié dans la Feuille des avis officiels du
+<sup>2</sup> Ces agents sont soumis à la législation sur le personnel de l'Etat de Vaud[^16][^17].
 
-Canton de Vaud, dans un journal au moins diffusé sur le territoire concerné, et affiché au pilier public
-des communes dont le territoire est en tout ou partie concerné par le plan.
-14
-17
+<sup>3</sup> Ils sont dotés de compétences de police et peuvent délivrer des amendes d'ordre de droit fédéral et de droit cantonal. Pour le surplus, les articles 68 à 74 et 76 LFaune[^18] leur sont applicables par analogie.
 
-Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-Modifié par la loi du 11.11.2014 entrée en vigueur le 01.02.2015
+### Section II Dispositions pénales
 
-10
+###### Art. 62 Contraventions
 
-5 Ces publications et avis comprendront un rappel exprès de la voie et de délai de recours prévus par
+<sup>1</sup> Celui qui contre-vient à la présente loi, à ses dispositions d'application ou à ses décisions d'exécution est passible d'une amende. Les articles 24 à 24d LPN[^2] demeurent réservés.
 
-l'alinéa 7.
+<sup>2</sup> La tentative et la complicité sont punissables.
 
-6 Les avis affichés aux piliers publics des communes y demeurent au moins jusqu'à l'échéance du délai
+<sup>3</sup> La poursuite s'exerce conformément à la loi du 19 mai 2009 sur les contraventions[^19] (LContr), sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
 
-de recours prévu à l'alinéa 7.
+<sup>4</sup> Lors de l'adoption de dispositions d'application et de mesures de protection, l'autorité compétente veille à ce que la violation des dispositions mentionnées à l'article 24a, alinéa 1, lettre b LPN[^2] soit déclarée punissable.
 
-7 Le décret est susceptible de recours au Tribunal cantonal dans les trente jours dès la date des
+###### Art. 63 Qualité de partie du canton
 
-publications prévues à l'alinéa 4. La loi du 28 octobre 2008 sur la procédure administrative [I] est
-applicable pour le surplus à la procédure de recours.
-8 Si le décret a fait l'objet d'une demande de référendum, le vote populaire ne peut avoir lieu avant que
+<sup>1</sup> Le canton a qualité de partie dans les procédures pénales ouvertes pour une infraction à la législation fédérale ou cantonale relative à la protection du patrimoine naturel ou paysager.
 
-le Tribunal cantonal n'ait statué.
+###### Art. 64 Amendes d'ordre
 
-9 Le recours suspend l'entrée en vigueur du décret, sauf décision contraire du Tribunal cantonal.
+<sup>1</sup> Le règlement d'application énumère les infractions à la présente loi et aux dispositions d'exécution qui peuvent être sanctionnées par une amende d'ordre.
 
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+<sup>2</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre[^20] (LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
 
-Art. 45e
+### Section III Voies de droit
 
-Financement 17
+###### Art. 65 Principe
 
-1 Le financement des mesures d'entretien des tronçons de cours d'eau corrigés et ensuite renaturés, le
+<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément à la loi du 28 octobre 2008 sur la procédure administrative[^21] (LPA-VD).
 
-long du Vallon de la Venoge, peut faire l'objet d'un subventionnement jusqu'à 80% à la charge de l'Etat.
-2 La subvention est calculée conformément à la loi sur la police des eaux dépendant du domaine
+<sup>2</sup> L'autorité publie ses décisions dans la Feuille des avis officiels du canton de Vaud. Elle les notifie au surplus aux communes concernées et aux organisations visées à l'article 66 alinéa 2 de la présente loi.
 
-public.
+###### Art. 66 Qualité pour agir
 
-Chapitre IV
-Art. 46
+<sup>1</sup> La qualité pour agir des communes et des organisations de protection de la nature et du paysage d'importance nationale est réglée par le droit fédéral.
 
-... 19
+<sup>2</sup> Les organisations de protection de la nature et du paysage d'importance cantonale qui, aux termes de leurs statuts, se vouent à la protection du patrimoine naturel et paysager ont qualité pour recourir contre les décisions des autorités cantonales et communales aux conditions suivantes:
 
-... 16, 19
+- a. l'organisation est active au niveau cantonal;
+- b. elle poursuit un but non lucratif; les éventuelles activités économiques servent uniquement le but non lucratif.
 
-1 ...
-2 ...
-3 ...
+<sup>3</sup> L'organisation ne peut recourir que dans les domaines du droit visés par ses statuts et inscrits depuis dix ans au moins.
 
-Art. 47
+<sup>4</sup> L'organisation ne peut former recours si elle n'a pas participé à la procédure d'opposition, lorsque celle-ci est prévue par le droit cantonal ou fédéral. Si elle n'a pas formé recours, elle ne peut intervenir comme partie dans la suite de la procédure que si une modification de la décision lui porte atteinte.
 
-... 16, 19
+<sup>5</sup> Le département a qualité pour recourir contre les décisions communales de permis de construire lorsqu'il s'agit d'assurer la protection du patrimoine naturel et paysager.
 
-1 ...
-2 ...
+# Titre III Dispositions finales et transitoires
 
-Art. 48
+###### Art. 67 Exécution par substitution
 
-... 19
+<sup>1</sup> Lorsque les mesures ordonnées conformément à la présente loi et à ses dispositions d'exécution ne sont pas réalisées dans le délai imparti, le service peut y pourvoir d'office aux frais du responsable.
 
-1 ...
+<sup>2</sup> En cas d'urgence, le service peut procéder sans mise en demeure.
 
-Modifié par la loi du 11.11.2014 entrée en vigueur le 01.02.2015
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-17
-19
+<sup>3</sup> Les frais de l'intervention sont arrêtés par décision du service.
 
-11
+###### Art. 68 Hypothèque légale
 
-Chapitre V
+<sup>1</sup> Les créances résultant de la présente loi ainsi que le remboursement des frais assumés par le canton pour l'exécution des décisions par substitution sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois du 12 janvier 2010[^22] (CDPJ).
 
-Protection spéciale des monuments historiques et des
-antiquités
+<sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur réquisition du service indiquant le nom du débiteur, les immeubles grevés et la durée de l'hypothèque.
 
-Section I
+<sup>3</sup> La durée de l'hypothèque légale est de 20 ans après la première décision fixant le montant de la créance.
 
-Inventaire
+###### Art. 69 Géodonnées de base relevant du droit cantonal
 
-Art. 49
+<sup>1</sup> Sont des géodonnées de base au sens de la loi cantonale du 8 mai 2012 sur la géoinformation[^23] (LGéo-VD):
 
-... 14, 16, 19
+- a. L'inventaire des éléments de mise en réseau des biotopes d'importance nationale, régionale ou locale;
+- b. L'inventaire des arbres remarquables;
+- c. L'inventaire des géotopes;
+- d. L'inventaire des habitats des espèces animales et végétales prioritaires selon la Confédération;
+- e. L'inventaire des corridors à faune;
+- f. Les objets classés en vertu de l'article 24 de la présente loi;
+- g. Le plan sectoriel de l'infrastructure écologique;
+- h. La conception cantonale du paysage.
 
-1 ...
-1bis ...
-2 ...
+<sup>2</sup> Les géodonnées sont accessibles au public et consultables électroniquement.
 
-Art. 50
+###### Art. 70 Émoluments
 
-... 19
+<sup>1</sup> Le service perçoit un émolument qui s'élève au maximum à mille francs par acte administratif ou décision rendue en application de la présente loi.
 
-1 ...
+<sup>2</sup> Le règlement précise les modalités de la fixation de l'émolument.
 
-a.
+###### Art. 71 Dispositions transitoires
 
-...
+<sup>1</sup> Les plans d'affectation communaux qui ont déjà été soumis à l'examen préalable au sens de l'article 37 LATC[^6] lors de l'entrée en vigueur de la présente loi, ne sont pas soumis aux obligations de l'article 27, alinéa 1. Pour le surplus, les dispositions de la présente loi sont applicables aux procédures pendantes à son entrée en vigueur.
 
-b.
+<sup>2</sup> Les objets du patrimoine naturel et paysager inscrits dans un inventaire cantonal avant l'entrée en vigueur de la présente loi sont repris d'office dans les inventaires cantonaux visés aux articles 19 et suivants. Ils sont inscrits au CRDPPF, au plus tard dans un délai de quatre ans suivant l'entrée en vigueur de la présente loi.
 
-...
+<sup>3</sup> Sont et demeurent protégés en vertu de la présente loi les objets du patrimoine naturel et paysager classés selon la loi du 10 décembre 1969 sur la protection de la nature, des monuments et des sites[^24] (LPNMS). Les contrats ou autres mesures de protection ou de gestion prises en application de ladite loi subsistent également.
 
-c.
+<sup>4</sup> Jusqu'à l'adoption des inventaires prévus aux articles 19 et suivants, toute intervention susceptible de porter atteinte à un biotope digne de protection au sens de l'article 14, alinéa 3 de l'ordonnance fédérale du 16 janvier 1991 sur la protection de la nature et du paysage[^3] (OPN) ou à une espèce protégée au sens de l'article 20 OPN est soumise à une autorisation spéciale du service.
 
-...
+<sup>5</sup> Jusqu'à l'adoption de l'inventaire des arbres remarquables, les règlements communaux de protection des arbres s'appliquent, à l'exception des dispositions traitant de la compensation. Lorsqu'une taxe est due pour la suppression d'un arbre remarquable, la valeur de remplacement est calculée conformément aux directives de l'Union Suisse des Services des Parcs et Promenades.
 
-d.
+###### Art. 72 Abrogation
 
-...
+<sup>1</sup> La loi du 10 décembre 1969 sur la protection de la nature et des sites[^25] (LPNS) est abrogée.
 
-Art. 51
+###### Art. 73 Exécution
 
-... 11, 19
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publie le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-1 ...
-
-Section II
-Art. 52
-
-Classement
-... 19
-
-1 ...
-2 ...
-
-Art. 53
-
-... 19
-
-1 ...
-
-a.
-
-...
-
-b.
-
-...
-
-c.
-
-...
-
-Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-14
-16
-
-12
-
-Art. 54
-
-... 11, 19
-
-1 ...
-
-Section III
-Art. 55
-
-... 19
-... 11, 13, 19
-
-1 ...
-2 ...
-
-Art. 56
-
-... 19
-
-1 ...
-
-Art. 57
-
-... 16, 19
-
-1 ...
-
-Art. 58
-
-... 19
-
-1 ...
-2 ...
-
-Art. 59
-
-... 19
-
-1 ...
-
-Section IV
-Art. 60
-
-... 19
-... 19
-
-1 ...
-
-Art. 61
-
-... 16, 19
-
-1 ...
-
-a.
-
-...
-
-b.
-
-...
-
-2 ...
-
-Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-13 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-11
-19
-
-13
-
-Section V
-Art. 62
-
-... 19
-... 19
-
-1 ...
-
-Art. 63
-
-…4
-
-Art. 64
-
-... 9, 19
-
-1 ...
-2 ...
-
-Art. 65
-
-... 16, 19
-
-1 ...
-2…
-3 ...
-
-Art. 66
-
-… 16
-
-Chapitre VI
-Art. 67
-
-Trouvailles et fouilles
-
-... 16, 19
-
-1 ...
-
-Art. 68
-
-Signalement des trouvailles 8, 16, 19
-
-1 Toute découverte de curiosité naturelle doit être immédiatement signalée au département,
-
-conformément à l'article 27 de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (LPMI).
-
-Art. 69
-
-Suspension des travaux 8
-
-1 Des travaux ne peuvent être poursuivis, sur les lieux de la découverte, que moyennant l'accord du
-
-département concerné.
-
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-Modifié par la loi du 25.11.1974 entrée en vigueur le 01.01.1975
-9
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-8
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-19
-4
-
-14
-
-Art. 70
-
-… 8, 16
-
-Art. 71
-
-… 16
-
-Art. 72
-
-... 16, 19
-
-1 ...
-
-Art. 73
-
-19
-
-1 Le propriétaire d'un fonds dans lequel se trouvent des curiosités naturelles ou offrant un intérêt
-
-scientifique est tenu de permettre les fouilles nécessaires.
-
-2 De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, al. 2 CCS [G] .
-
-[G] Code civil suisse du 10 décembre 1907, RS 210
-
-Chapitre VII
-Art. 74
-
-… 16
-
-Art. 75
-
-… 16
-
-Art. 76
-
-… 16
-
-Musées cantonaux et musées locaux
-
-Chapitre VIII
-
-Autorités diverses
-
-Section I
-
-Conseil d'Etat
-
-Art. 77
-
-Haute surveillance 19
-
-1 Le Conseil d'Etat exerce la haute surveillance en matière de protection de la nature.
-
-Art. 78
-
-Compétences spéciales 2, 6, 8, 9, 14, 16, 19
-
-1 Indépendamment des autres compétences qui peuvent lui être attribuées par la présente loi ou ses
-
-règlements d'application, le Conseil d'Etat :
-1.
-
-arrête les règlements d'application de la présente loi ;
-
-2.
-
-approuve les inventaires ;
-
-3.
-
-...
-
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-2
-Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
-6
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-9
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-8
-
-16
-
-15
-
-4.
-
-tranche les conflits de compétence que pourrait soulever l'application de la présente loi et de ses
-règlements d'application ;
-
-5.
-
-prend toutes mesures utiles pour assurer la collaboration avec les autorités des autres cantons en
-matière de protection de la nature ;
-
-6.
-
-statue sur les demandes de subventions supérieures à Fr. 200'000.-.
-
-Section II
-Art. 79
-
-Commission pour la protection de la nature
-Composition 3, 8, 10
-
-1 La Commission pour la protection de la nature est composée de onze à treize membres, nommés par
-
-le Conseil d'Etat.
-
-2 Présidée par le chef du Département de la sécurité et de l'environnement [J] , elle comprend
-
-notamment le chef du Service des forêts, de la faune et de la nature , le chef du Service de
-l'aménagement du territoire [K] , le chef du Service des améliorations foncières , le chef du Service des
-eaux, sols et assainissement , ainsi que quatre membres au moins d'associations privées poursuivant
-les buts définis à l'article premier.
-[J] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
-
-des monuments et des sites (R 2002 128)
-[K] Service du développement territorial
-
-Art. 80
-
-Compétences
-
-1 La commission a un caractère consultatif.
-2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
-3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
-
-Art. 81
-
-8, 11
-
-1 Elle donne son préavis, en matière de protection de la nature et des sites, notamment :
-
-1.
-
-sur l'inscription d'un objet à l'inventaire ;
-
-2.
-
-sur les décisions de classement et sur leurs modifications ;
-
-3.
-
-sur des projets de travaux affectant des objets protégés (art. 10, 17, 23) ;
-
-4.
-
-sur les achats ou expropriations envisagés ;
-
-5.
-
-...
-
-Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-3
-8
-
-16
-
-Section III
-Art. 82
-
-... 19
-... 10, 16, 19
-
-1 ...
-2 ...
-3 ...
-
-Art. 83
-
-... 19
-
-1 ...
-2 ...
-3 ...
-
-Art. 84
-
-... 11, 16, 19
-
-1 ...
-
-1.
-
-...
-
-2.
-
-...
-
-3.
-
-...
-
-4.
-
-...
-
-5.
-
-...
-
-6.
-
-...
-
-Section IV
-Art. 85
-
-Commissions spéciales
-Commissions spéciales 19
-
-1 Le Conseil d'Etat peut nommer des commissions spéciales pour l'exécution de missions déterminées
-
-relatives à la protection de la nature.
-
-Art. 86
-
-19
-
-1 La commission pour la protection de la nature peut désigner dans les diverses régions du canton des
-
-correspondants ayant mission d'informateurs.
-
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-19
-10
-
-17
-
-Section V
-Art. 87
-
-Départements
-Compétences 2, 8, 10, 14, 16, 19
-
-1 L'exécution de la présente loi relève du département.
-2…
-3…
-4 Le département peut confier à des spécialistes, notamment au conservateur de la nature, certaines
-
-tâches qui lui incombent.
-5…
-
-Art. 87a
-
-... 18, 19
-
-1 ...
-2 ...
-
-Art. 88
-
-… 16
-
-Section VI
-
-…8
-
-Chapitre IX
-
-Voies de recours
-
-Art. 89
-
-…6
-
-Art. 90
-
-Droit de recours 19
-
-1 Outre les propriétaires touchés, les communes, de même que les associations d'importance
-
-cantonale, qui, aux termes de leurs statuts, se vouent à la protection de la nature, ont qualité pour
-recourir contre les décisions prises en application de la présente loi et susceptibles de recours.
-
-Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-18 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-6
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-2
-8
-
-18
-
-Art. 91
-
-…6
-
-Chapitre X
-
-Contraventions
-
-Art. 92
-1 Celui qui contrevient à la présente loi ou à ses règlements d'application, ainsi qu'aux mesures prises
-
-en exécution de ces lois et règlements, est passible d'une amende pouvant s'élever jusqu'à vingt mille
-francs. La poursuite a lieu conformément à la loi sur les contraventions [L] .
-[L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-Art. 93
-1 La poursuite a lieu sans préjudice du droit de l'Etat d'exiger, selon les circonstances, la suppression
-
-ou la modification des travaux portant atteinte à l'objet protégé, ainsi que la remise des trouvailles.
-
-Art. 94
-1 Toutes autres dispositions pénales, tant fédérales que cantonales, demeurent réservées.
-
-Chapitre XI
-
-Dispositions transitoires et finales
-
-Art. 95
-1 Tous les plans d'extension cantonaux édictés en application de l'article 53, chiffre 3, et 56 ter de la loi
-
-du 5 février 1941 sur les constructions et l'aménagement du territoire [E] demeurent en vigueur aussi
-longtemps que leur objet n'aura pas été classé conformément aux articles 20 et suivants de la présente
-loi.
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-
-Art. 96
-
-19
-
-1 Sont et demeurent classés en vertu de la présente loi les sites ou curiosités naturelles classés en
-
-vertu de la loi du 4 juin 1951 sur la conservation des antiquités et des monuments historiques.
-2 Sont et demeurent reconnus les musées locaux reconnus en vertu de l'article 26 de ladite loi.
-3 ...
-
-Art. 97
-1 La loi du 4 juin 1951 sur la conservation des antiquités et des monuments historiques et son arrêté
-
-d'application du 13 juin 1952 sont abrogés.
-
-6
-19
-
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
-
-19
-
-Art. 98
-
-3, 8, 12
-
-1 Dès l'adoption de la présente loi, les communes disposent d'un délai de trois ans pour désigner par
-
-voie de plan de classement ou de règlement les arbres, cordons boisés, boqueteaux et haies vives qui
-doivent être protégés. Plan ou règlement seront soumis à l'approbation du chef de département
-concerné. A défaut de mise sur pied d'un tel plan ou règlement dans les délais, le département
-concerné déterminera lui-même les objets qui doivent être maintenus.
-2 Jusqu'au moment où une commune a fait approuver un plan ou un règlement, les dispositions
-
-suivantes sont applicables:
--
-
-Seront protégés et ne peuvent être abattus qu'aux conditions posées par l'article 6 de la présente loi,
-les arbres dont le diamètre est supérieur à 30 cm, les cordons boisés, les boqueteaux non soumis au
-régime forestier et les haies vives. Les arbres faisant partie des vergers sont exclus de cette
-protection.
-
-Art. 99
-
-5
-
-1 La présente loi est applicable aux plantations ne respectant pas la limite au fonds voisin, sauf
-
-disposition contraire du code rural et foncier [M] .
-
-2 Les plantations ne respectant pas les distances prescrites par la législation sur les routes [N] alors
-
-qu'elles sont classées ou protégées peuvent néanmoins être écimées, le cas échéant abattues, outre
-les cas prévus par la présente loi, si elles présentent un danger pour la circulation.
-3 De même, les plantations classées ou protégées peuvent néanmoins être écimées, le cas échéant
-
-abattues, outre les cas prévus par la présente loi, si elles compromettent la stabilité des rives et des
-coteaux bordant un cours d'eau dépendant du domaine public, au sens de la législation sur la police
-des eaux [O] .
-4 Seules les autorités désignées par ces législations spéciales sont compétentes pour statuer sur
-
-l'écimage ou l'abattage de la plantation classée ou protégée, le code rural et foncier demeurant réservé.
-[M] Code rural et foncier du 08.12.1987 (BLV 211.41)
-[N] Loi du 10.12.1991 sur les routes (BLV 725.01); Règlement du 19.01.1994 d'application de la loi
-
-du 10.12.1991 sur les routes (BLV 725.01.1)
-[O] Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
-
-Art. 99a
-
-Dispositions transitoires de la loi du 11.02.2003[P]
-
-1 Les modifications liées à la procédure d'adoption des décisions et plans de classement ne sont pas
-
-applicables aux décisions et plans sur lesquels le Département de la sécurité et de l'environnement et
-le Département des infrastructures se sont déjà prononcés au moment de l'entrée en vigueur de la
-présente loi.
-[P] Correspond à l'article 2 de la loi modifiante du 11.02.2003
-
-Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-12 Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
-5
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.05.1988
-3
-8
-
-20
-
-Art. 100
-1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
-
-21
+[^1]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage, RS 451
+[^3]: Ordonnance du 16.01.1991 sur la protection de la nature et du paysage, RS 451.1
+[^4]: Code civil suisse du 10 décembre 1907, RS 210
+[^5]: Historique: Modif. 1 du 26.03.2024 (Modification Al. 3; entrée en vigueur au 01.07.2024; Introduction Al. 3bis,3ter; entrée en vigueur au 01.07.2024; Modification Al. 4; entrée en vigueur au 01.07.2024)
+[^6]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^7]: Loi fédérale du 04.10.1991 sur le droit foncier rural, RS 211.412.11
+[^8]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^9]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
+[^10]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
+[^11]: Ordonnance du 18.05.2005 sur la réduction des risques liés à l’utilisation de substances, de préparations et d’objets particulièrement dangereux, RS 814.81
+[^12]: Ordonnance du 23.10.2013 sur les paiements directs versés dans l'agriculture, RS 910.13
+[^13]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^14]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^15]: Code des obligations du 30 mars 1911, RS 220
+[^16]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^17]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^18]: Loi du 28.02.1989 sur la faune (BLV 922.03)
+[^19]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^20]: Loi fédérale du 18.03.2016 sur les amendes d’ordre, RS 314.1
+[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^22]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^23]: Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
+[^24]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^25]: Loi du 10.12.1969 sur la protection de la nature et des sites (BLV 450.11)
