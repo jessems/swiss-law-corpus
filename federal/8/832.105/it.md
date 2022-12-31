@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA)"
 short: "OTeA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-101-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-101-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza <br>sulla tessera d’assicurato per l’assicurazione obbligatoria delle cure medico-sanitarie
 
-(OTeA)**[^1]**
+(OTeA)[^1]
 
-del 14 febbraio 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 14 febbraio 2007 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -30,7 +30,7 @@ ordina:
 
 <sup>1</sup> Gli assicuratori rilasciano una tessera d’assicurato a tutte le persone tenute ad assicurarsi conformemente all’ordinanza del 27 giugno 1995[^3] sull’assicurazione malattie (OAMal).
 
-<sup>2</sup> La tessera d’assicurato non è rilasciata alle persone tenute ad assicurarsi secondo l’articolo 1 capoverso 2 lettere d ed e OAMal che possono fruire di prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie sul territorio svizzero unicamente per mezzo dell’assistenza reciproca internazionale in materia di prestazioni.
+<sup>2</sup> La tessera d’assicurato non è rilasciata alle persone tenute ad assicurarsi secondo l’articolo 1 capoverso 2 lettere d–e<sup>bis</sup> OAMal che possono fruire di prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie sul territorio svizzero unicamente per mezzo dell’assistenza reciproca internazionale in materia di prestazioni.[^4]
 
 # Sezione 2: Requisiti tecnici
 
@@ -55,7 +55,7 @@ La tessera d’assicurato contiene un microprocessore che consenta le operazioni
 L’assicuratore indica i dati seguenti sulla tessera d’assicurato:
 
 - a. cognome e nome dell’assicurato;
-- b.[^4] numero AVS;
+- b.[^5] numero AVS;
 - c. data di nascita dell’assicurato;
 - d. sesso dell’assicurato;
 - e. nome e numero d’identificazione dell’assicuratore (numero UFSP);
@@ -82,13 +82,13 @@ L’assicuratore può inoltre memorizzare sulla tessera d’assicurato, sotto fo
 - f. dati della tessera europea d’assicurazione malattia.
 - [tab] <sup>3</sup> L’assicuratore non può influenzare la decisione dell’assicurato di memorizzare o meno le indicazioni sulle assicurazioni complementari secondo il capoverso 2 lettera e concedendogli vantaggi né penalizzandolo.
 
-###### Art. 5[^5] Numero AVS
+###### Art. 5[^6] Numero AVS
 
 <sup>1</sup> Prima di rilasciare la tessera d’assicurato, l’assicuratore verifica il numero AVS presso il servizio competente e, se del caso, ne dispone l’attribuzione.
 
-<sup>2</sup> Adotta le misure tecniche e organizzative di cui all’articolo 153*d* della legge federale del 20 dicembre 1946[^6] sull’assicurazione per la vecchiaia e i superstiti al fine di proteggere il numero AVS.
+<sup>2</sup> Adotta le misure tecniche e organizzative di cui all’articolo 153*d* della legge federale del 20 dicembre 1946[^7] sull’assicurazione per la vecchiaia e i superstiti al fine di proteggere il numero AVS.
 
-<sup>3</sup> I fornitori di prestazioni annunciano all’Ufficio centrale di compensazione dell’AVS l’utilizzazione sistematica del numero AVS conformemente all’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^7] sull’assicurazione per la vecchiaia e per i superstiti. Possono designare un servizio incaricato di procedere a un annuncio collettivo.
+<sup>3</sup> I fornitori di prestazioni annunciano all’Ufficio centrale di compensazione dell’AVS l’utilizzazione sistematica del numero AVS conformemente all’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^8] sull’assicurazione per la vecchiaia e per i superstiti. Possono designare un servizio incaricato di procedere a un annuncio collettivo.
 
 # Sezione 4: Dati ai sensi dell’articolo 42a capoverso 4 LAMal
 
@@ -229,11 +229,11 @@ Il Dipartimento federale dell’interno determina, con il concorso delle cerchie
 
 ###### Art. 18 Modifica del diritto vigente
 
-…[^8]
+…[^9]
 
-###### Art. 19[^9]
+###### Art. 19[^10]
 
-###### Art. 19a[^10] Disposizioni transitorie della modifica del 26 novembre 2008
+###### Art. 19a[^11] Disposizioni transitorie della modifica del 26 novembre 2008
 
 <sup>1</sup> Gli assicuratori rilasciano la tessera d’assicurato entro il 1° gennaio 2010.
 
@@ -245,9 +245,9 @@ Il Dipartimento federale dell’interno determina, con il concorso delle cerchie
 
 <sup>1</sup> Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° marzo 2007.
 
-<sup>2</sup> L’articolo 5 entra in vigore contemporaneamente alla modifica del 23 giugno 2006[^11] della legge federale sull’assicurazione per la vecchiaia e per i superstiti (Nuovo numero d’assicurato dell’AVS).
+<sup>2</sup> L’articolo 5 entra in vigore contemporaneamente alla modifica del 23 giugno 2006[^12] della legge federale sull’assicurazione per la vecchiaia e per i superstiti (Nuovo numero d’assicurato dell’AVS).
 
-<sup>3</sup> L’articolo 18 entra in vigore il 1° gennaio 2010.[^12]
+<sup>3</sup> L’articolo 18 entra in vigore il 1° gennaio 2010.[^13]
 
 Allegato
 
@@ -271,12 +271,13 @@ Allegato
 [^1]: RU 2007 1069
 [^2]: RS 832.10
 [^3]: RS 832.102
-[^4]: Nuovo testo giusta l’all. n. II 37 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^4]: Nuovo testo giusta il n. I 2 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
 [^5]: Nuovo testo giusta l’all. n. II 37 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^6]: RS 831.10
-[^7]: RS 831.101
-[^8]: La mod. può essere consultata alla RU 2007 497.
-[^9]: Abrogato dal n. I dell’O del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6145).
-[^10]: Introdotto dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6145).
-[^11]: RU 2007 5259
-[^12]: Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6145).
+[^6]: Nuovo testo giusta l’all. n. II 37 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^7]: RS 831.10
+[^8]: RS 831.101
+[^9]: La mod. può essere consultata alla RU 2007 497.
+[^10]: Abrogato dal n. I dell’O del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6145).
+[^11]: Introdotto dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6145).
+[^12]: RU 2007 5259
+[^13]: Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6145).
