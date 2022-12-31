@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "fr"
-version: "2012-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.1/versions/8559/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.1/versions/8561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le domaine public
 
 (LDP)
 
-du 04.02.1972 (version entrée en vigueur le 01.07.2012)
+du 04.02.1972 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -33,7 +33,7 @@ Décrète:
 
 <sup>2</sup> La présente loi ne s'applique, sauf disposition contraire, qu'aux biens immobiliers.
 
-<sup>3.</sup> Est réservée la législation spéciale, en particulier la loi sur les routes, la loi sur les eaux et les lois relatives à la régale de la chasse, de la pêche et des mines (loi sur l'exploitation des mines, loi sur la recherche et l'exploitation des hydrocarbures) et aux forêts.
+<sup>3.</sup> Est réservée la législation spéciale, en particulier la loi sur la mobilité, la loi sur les eaux et les lois relatives à la régale de la chasse, de la pêche et des mines (loi sur l'exploitation des mines, loi sur la recherche et l'exploitation des hydrocarbures) et aux forêts.
 
 ###### Art. 2 Titulaire du domaine public – Haute police
 
@@ -45,13 +45,15 @@ Décrète:
 
 - 1. des immeubles affectés à l'administration publique;
 - 2. des choses destinées par nature à l'usage commun, en particulier des eaux publiques;
-- 3. des choses affectées, par le fait ou par décision, à l'usage commun et aménagées à cette fin, tels les routes, places, ponts, ports, de manière générale les voies de communication et ouvrages annexes;
-- 4. des choses sans maître au sens du droit civil, sous réserve des règles relatives à leur acquisition par occupation.
+- 3. des choses affectées, par le fait ou par décision, à l'usage commun et aménagées à cette fin, telles que les infrastructures de mobilité;
+- 3a. de tout ce que la loi y rattache.
+- 4. …
 
 <sup>2</sup> La commune est propriétaire au titre du domaine public communal:
 
 - 1. des immeubles affectés à l'administration communale;
-- 2. des choses sises sur le territoire de la commune, affectées, par le fait ou par décision de la commune, à l'usage commun et aménagées par la commune à cette fin, tels les routes communales, rues, places, ponts, de manière générale les voies de communication empruntant le territoire communal et leurs ouvrages annexes;
+- 2. des choses sises sur le territoire de la commune, affectées, par le fait ou par décision de la commune, à l'usage commun et aménagées par la commune à cette fin, telles que les infrastructures de mobilité dont le plan d'infrastructure de mobilité relève de la compétence communale;
+- 2a. des choses sans maître au sens du droit civil, sous réserve des règles relatives à leur acquisition par occupation;
 - 3. de tout ce que la loi y rattache.
 
 ###### Art. 4 Eaux publiques – En général
@@ -125,7 +127,7 @@ Décrète:
 
 <sup>1</sup> La corporation publique doit pouvoir disposer, comme propriétaire ou titulaire d'une servitude, de la chose qu'elle entend affecter à l'usage commun.
 
-<sup>2</sup> Sont réservées les dispositions de la loi sur les routes relatives à l'affectation des routes privées à l'usage commun (art. 17ss de la loi sur les routes).
+<sup>2</sup> Sont réservées les dispositions de la loi sur la mobilité relatives aux routes privées à usage public.
 
 ###### Art. 16 Désaffectation
 
@@ -447,6 +449,13 @@ BL/AGS 1972 f 32 / d 32
 | 06.10.2011 | Art. 12 | modifié | 01.07.2012 | 2011_102 |
 | 06.10.2011 | Art. 24 | modifié | 01.07.2012 | 2011_102 |
 | 06.10.2011 | Art. 41 | modifié | 01.07.2012 | 2011_102 |
+| 05.11.2021 | Art. 1 al. 3. | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 al. 1, 3. | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 al. 1, 3a. | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 al. 1, 4. | abrogé | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 al. 2, 2. | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 al. 2, 2a. | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 15 al. 2 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -455,9 +464,16 @@ BL/AGS 1972 f 32 / d 32
 | Acte | acte de base | 04.02.1972 | 04.02.1972 | BL/AGS 1972 f 32 / d 32 |
 | Art. 1 | modifié | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
 | Art. 1 | modifié | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 1 al. 3. | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 al. 1, 3. | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 al. 1, 3a. | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 al. 1, 4. | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 al. 2, 2. | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 al. 2, 2a. | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 10 | modifié | 28.02.1986 | 01.01.1987 | BL/AGS 1986 f 83 / d 84 |
 | Art. 12 | modifié | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 12 | modifié | 06.10.2011 | 01.07.2012 | 2011_102 |
+| Art. 15 al. 2 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 21 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | modifié | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 23 | modifié | 17.03.2006 | 01.07.2006 | 2006_023 |

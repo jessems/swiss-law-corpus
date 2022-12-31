@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "de"
-version: "2012-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.1/versions/8559/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.1/versions/8561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die öffentlichen Sachen
 
 (ÖSG)
 
-vom 04.02.1972 (Fassung in Kraft getreten am 01.07.2012)
+vom 04.02.1972 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Dieses Gesetz bezieht sich vorbehältlich gegenteiliger Bestimmungen ausschliesslich auf die Liegenschaften.
 
-<sup>3.</sup> Vorbehalten bleibt die Spezialgesetzgebung, namentlich das Strassengesetz, das Gewässergesetz sowie die Gesetze über die Ausübung der Jagd, der Fischerei, über die Ausbeutung von Bodenschätzen (Gesetz über den Betrieb der Minen, Gesetz über die Schürfung und Ausbeutung von Kohlenwasserstoffen) und über den Wald.
+<sup>3.</sup> Vorbehalten bleibt die Spezialgesetzgebung, namentlich das Mobilitätsgesetz, das Gewässergesetz sowie die Gesetze über die Ausübung der Jagd, der Fischerei, über die Ausbeutung von Bodenschätzen (Gesetz über den Betrieb der Minen, Gesetz über die Schürfung und Ausbeutung von Kohlenwasserstoffen) und über den Wald.
 
 ###### Art. 2 Hoheit und Eigentum – Hoheit des Staates
 
@@ -45,13 +45,15 @@ beschliesst:
 
 - 1. der der öffentlichen Verwaltung gewidmeten Grundstücke;
 - 2. der Sachen, die naturgemäss dem öffentlichen Gebrauch dienen, namentlich der öffentlichen Gewässer;
-- 3. der Sachen, die tatsächlich oder durch rechtliche Verfügung dem Gemeingebrauch zugewiesen und zu diesem Zwecke hergerichtet sind, wie Strassen, Plätze, Brücken, Häfen, ganz allgemein der öffentlichen Verkehrswege und der dazugehörigen Bauten;
-- 4. der herrenlosen Sachen im Sinne des Privatrechtes, vorbehältlich der Bestimmungen über die Aneignung.
+- 3. der Sachen, die tatsächlich oder durch rechtliche Verfügung dem Gemeingebrauch zugewiesen und zu diesem Zwecke hergerichtet sind, wie Mobilitätsinfrastrukturen;
+- 3a. von allem, was das Gesetz ihm zuschlägt.
+- 4. …
 
 <sup>2</sup> Die Gemeinde ist Eigentümerin der kommunalen öffentlichen Sachen, nämlich:
 
 - 1. der der Gemeindeverwaltung gewidmeten Grundstücke;
-- 2. der auf Gemeindegebiet gelegenen Sachen, die tatsächlich oder durch Gemeindeverfügung dem Gemeingebrauch gewidmet sind und von der Gemeinde zu diesem Zwecke hergerichtet wurden, wie Gemeindestrassen, Wege, Plätze, Brücken, ganz allgemein der auf Gemeindegebiet gelegenen öffentlichen Verkehrswege und der dazugehörigen Bauten;
+- 2. der auf Gemeindegebiet gelegenen Sachen, die tatsächlich oder durch Gemeindeverfügung dem Gemeingebrauch gewidmet sind und von der Gemeinde zu diesem Zwecke hergerichtet wurden, wie Mobilitätsinfrastrukturen, für die von der Gemeinde ein Mobilitätsinfrastrukturplan erstellt wurde;
+- 2a. der herrenlosen Sachen im Sinne des Zivilrechts; die Vorschriften über die Aneignung bleiben vorbehalten;
 - 3. von allem, was das Gesetz ihr zuschlägt.
 
 ###### Art. 4 Öffentliche Gewässer – Im Allgemeinen
@@ -125,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Das Gemeinwesen muss als Eigentümer oder Dienstbarkeitsberechtigter die Verfügungsgewalt über eine Sache haben, welche es dem Gemeingebrauch widmen will.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Strassengesetzes betreffend die Widmung von Privatstrassen für den Gemeingebrauch (Art. 17ff des Strassengesetzes).
+<sup>2</sup> Die Bestimmungen des Mobilitätsgesetzes betreffend die Privatstrassen in öffentlicher Nutzung bleiben vorbehalten.
 
 ###### Art. 16 Entwidmung
 
@@ -447,6 +449,13 @@ BL/AGS 1972 f 32 / d 32
 | 06.10.2011 | Art. 12 | geändert | 01.07.2012 | 2011_102 |
 | 06.10.2011 | Art. 24 | geändert | 01.07.2012 | 2011_102 |
 | 06.10.2011 | Art. 41 | geändert | 01.07.2012 | 2011_102 |
+| 05.11.2021 | Art. 1 Abs. 3. | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 Abs. 1, 3. | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 Abs. 1, 3a. | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 Abs. 1, 4. | aufgehoben | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 Abs. 2, 2. | geändert | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 3 Abs. 2, 2a. | eingefügt | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 15 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -455,9 +464,16 @@ BL/AGS 1972 f 32 / d 32
 | Erlass | Grunderlass | 04.02.1972 | 04.02.1972 | BL/AGS 1972 f 32 / d 32 |
 | Art. 1 | geändert | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
 | Art. 1 | geändert | 18.12.2009 | 01.01.2011 | 2010_004 |
+| Art. 1 Abs. 3. | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 Abs. 1, 3. | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 Abs. 1, 3a. | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 Abs. 1, 4. | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 Abs. 2, 2. | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 3 Abs. 2, 2a. | eingefügt | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 10 | geändert | 28.02.1986 | 01.01.1987 | BL/AGS 1986 f 83 / d 84 |
 | Art. 12 | geändert | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 12 | geändert | 06.10.2011 | 01.07.2012 | 2011_102 |
+| Art. 15 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 21 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | geändert | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 23 | geändert | 17.03.2006 | 01.07.2006 | 2006_023 |
