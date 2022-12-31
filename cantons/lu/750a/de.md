@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/59780/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 750a
 Gebäudeversicherungsverordnung
 (GVV)
-vom 10. September 1976 (Stand 1. Januar 2019)
+vom 10. September 1976 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976 1,
@@ -26,19 +26,18 @@ Mitwirkung staatlicher Institutionen und der Gemeinden
 Die Gemeinden haben darüber zu wachen, dass alle Gebäude auf ihrem Gebiet versichert sind. Sie können zur Mitwirkung bei der Auszahlung von Entschädigungen verpflichtet werden. *
 1
 
-2
-
 Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern. *
-3
+2
 
 Die Polizei oder die Feuerwehr haben der Gebäudeversicherung Schäden unverzüglich
 zu melden. *
-4
+3
 
 Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften. *
-5
+4
 
 Die Gebäudeversicherung hat dem Kanton und den Gemeinden eine der Inanspruchnahme entsprechende Entschädigung auszurichten.
+5
 
 1
 
@@ -62,8 +61,6 @@ zur Aufnahme von Menschen, Tieren oder Sachen geeignet und einem bleibenden
 Zweck zu dienen bestimmt ist.
 1
 
-2
-
 Nicht als Gebäude im Sinne des Gesetzes gelten:
 a.
 Fahrnisbauten;
@@ -71,6 +68,7 @@ b.
 Bauten mit einem Versicherungswert unter 5000 Franken (vgl. § 7);
 c.
 Bauten mit einem Versicherungswert unter 20 000 Franken, wenn sie ohne Baurecht auf fremdem Boden erstellt worden sind (vgl. § 7).
+2
 
 § 3
 
@@ -99,35 +97,32 @@ Beginn und Ende der Versicherung
 Die Baubewilligungsbehörden haben der Gebäudeversicherung eine Kopie der Baubewilligung oder der Bauanzeige zuzustellen.
 1
 
-2
-
 Gestützt darauf sendet die Gebäudeversicherung dem Eigentümer die Versicherungsbestätigung für die Bauversicherung (Versicherung zum steigenden Wert).
-3
+2
 
 In der Bauversicherung sind Gebäudeteile und -einrichtungen von dem Zeitpunkt an
 mit dem Gebäude versichert, wo sie eingebaut oder sonst wie mit dem Gebäude dauernd
 verbunden sind.
-4
+3
 
 Die Vollendung des Gebäudes hat der Eigentümer der Gebäudeversicherung zu melden
 (vgl. § 12). Als vollendet gilt ein Gebäude, wenn es bezogen ist oder beziehbar wäre.
+4
 
 Nr. 750a
 
 3
 
-5
-
 Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung
 vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen. *
+5
 
 § 5a *
 
 Vertretung des Eigentümers
 Sind mehrere Personen Eigentümer eines Gebäudes oder hat der Eigentümer Wohnsitz
 oder Sitz im Ausland oder hält er sich für länger als ein Jahr nicht an seinem Domizil in
-der Schweiz auf, ist für den Geschäftsverkehr mit der Gebäudeversicherung ein Vertreter
-mit Wohnsitz oder Sitz in der Schweiz zu bevollmächtigen.
+der Schweiz auf, ist für den Geschäftsverkehr mit der Gebäudeversicherung ein Vertreter mit Wohnsitz oder Sitz in der Schweiz zu bevollmächtigen.
 1
 
 § 6
@@ -140,10 +135,10 @@ Der Ausschluss eines Gebäudes darf erst verfügt werden, wenn der Eigentümer e
 
 In besondern Fällen kann der Ausschluss sofort verfügt werden.
 
-3
-
 Sobald der Eigentümer den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt
 ist, hat die Gebäudeversicherung das Gebäude wieder in die Versicherung aufzunehmen.
+3
+
 4
 
 Der Ausschluss und die Wiederaufnahme sind im Kantonsblatt zu veröffentlichen.
@@ -205,11 +200,10 @@ zu melden (vgl. § 5 Abs. 4), sondern auch von allen sonstigen wertvermehrenden 
 geeigneter Form auf diese Meldepflicht hinzuweisen.
 1
 
-2
-
 Ab dem Zeitpunkt der Übergabe der schriftlichen Meldung des Eigentümers an die
 Post, die Gebäudeversicherung oder die Gemeinde oder ab dem Zeitpunkt der Sendung
 der elektronischen Meldung an die Gebäudeversicherung gelten die gemeldeten Mehrwerte als versichert. *
+2
 
 § 13
 
@@ -224,10 +218,9 @@ Wenn die Akten hiefür ausreichen, kann die Direktion die Versicherungswerte auf
 Grund der Akten festsetzen.
 1
 
-2
-
 Fälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Ermittlung der
 Versicherungswerte an die zuständigen Gebäudeschätzer.
+2
 
 § 15
 
@@ -248,40 +241,42 @@ Nr. 750a
 
 4 Finanzierung
 § 17
+
+Prämien *
+
 1
 
-Prämien und Prämienrückerstattung *
-Die Gebäude werden nach der Bauart eingeteilt in massive und nichtmassive.
+…*
 
 2
 
-Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als
-Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
+…*
+
 3
 
-Die Prämie beträgt für massive Gebäude 0,55 ‰ des Versicherungswertes, für nichtmassive 0,68 ‰. *
+Die Prämie für Gebäude beträgt 0,55 ‰ des Versicherungswertes. *
+
 4
 
-Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen. *
+…*
 
 § 18
 
 Erhöhte Schadengefahr – Prämienzuschläge
 Gebäude, welche die Anforderungen der Schweizerischen Brandschutzvorschriften der
-Vereinigung Kantonaler Feuerversicherungen (VKF)2 nicht erfüllen, stellen Gebäude mit
-erhöhter Schadengefahr dar und werden mit Prämienzuschlägen belastet. *
+Vereinigung Kantonaler Feuerversicherungen (VKF)2 nicht erfüllen, stellen Gebäude
+mit erhöhter Schadengefahr dar und werden mit Prämienzuschlägen belastet. *
 1
-
-2
 
 Bei bestehenden Gebäuden kann auf Prämienzuschläge verzichtet werden, *
 a. * solange keine baulichen Veränderungen vorgenommen werden oder
 b. * wenn die Behebung der feuerpolizeilichen Mängel unverhältnismässig wäre.
 3
 Der Prämienzuschlag beträgt maximal 2 ‰ des Versicherungswertes. *
-4
+2
 
 Die Gebäudeversicherung erlässt ein Reglement über die Festlegung der Prämienzuschläge. *
+4
 
 § 19
 
@@ -302,9 +297,16 @@ Für die Berechnung der Prämien der Bau- und der freiwilligen Versicherung gelt
 Prämienbezug
 Die Prämien werden von der Direktion erhoben.
 
+Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
 2
 
-Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
+Wird die Prämie nicht fristgerecht bezahlt, so ist der Eigentümer zu mahnen. Wenn die
+Umstände es erfordern, erlässt die Direktion einen Prämienentscheid.
+3
+
+Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
+4
+
 2
 
 https://www.bsvonline.ch
@@ -313,14 +315,6 @@ https://www.bsvonline.ch
 
 Nr. 750a
 
-3
-
-Wird die Prämie nicht fristgerecht bezahlt, so ist der Eigentümer zu mahnen. Wenn die
-Umstände es erfordern, erlässt die Direktion einen Prämienentscheid.
-4
-
-Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
-
 § 22
 
 Reservefonds, risikotragendes Kapital *
@@ -328,18 +322,20 @@ Der Reservefonds bildet zusammen mit den Rückstellungen das risikotragende Kapi
 der Gebäudeversicherung. *
 1
 
+Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die maximale Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode
+und publiziert diese Werte im Geschäftsbericht. *
 2
 
-Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die angestrebte Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode
-und publiziert diese Werte im Geschäftsbericht. *
+Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Sicherung und zur Erhöhung des Kapitals zu ergreifen. Liegt das risikotragende
+Kapital zwischen der Mindesthöhe und der maximalen Höhe, kann die Verwaltungskommission, unter dem Vorbehalt der Genehmigung durch den Regierungsrat, je nach
+zu erwartendem Jahresergebnis einen Prämienrabatt gewähren. Wird die maximale Höhe
+überschritten, hat die Verwaltungskommission dem Regierungsrat eine Prämiensenkung
+zu beantragen oder ihm ist darzulegen, inwiefern andere Massnahmen, wie beispielsweise die Gewährung eines Prämienrabatts, angezeigt sind. *
 3
-
-Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Erhöhung des Kapitals zu ergreifen. Wird die angestrebte Höhe überschritten,
-sind Prämienrabatte oder Prämiensenkungen zu prüfen. *
-4
 
 Die Berechnungsmethode und die Werte des risikotragenden Kapitals sind regelmässig
 durch eine externe Stelle überprüfen zu lassen. *
+4
 
 5 Versicherte Gefahren
 § 23
@@ -353,23 +349,23 @@ des Gebäudes durch Rückstau aus Abwasserkanalisationen oder durch Grundwasser 
 § 24
 
 Wiederherstellung
-Ein Gebäude ist wiederhergestellt, wenn es vom Eigentümer oder von einer ihm gleichzustellenden Person am alten Ort oder in der Umgebung, zum gleichen Zweck, in wenigstens gleicher Grösse und wenigstens in gleichwertigem Ausbau wiederhergestellt
+Ein Gebäude ist wiederhergestellt, wenn es vom Eigentümer oder von einer ihm
+gleichzustellenden Person am alten Ort oder in der Umgebung, zum gleichen Zweck, in
+wenigstens gleicher Grösse und wenigstens in gleichwertigem Ausbau wiederhergestellt
 worden ist.
 1
 
-2
-
 Erfolgt der Wiederaufbau an einem andern Ort oder zu einem andern Zweck und erwachsen dem Geschädigten daraus wesentliche wirtschaftliche Vorteile, sind ihm diese
 bei der Festsetzung der Entschädigung angemessen anzurechnen.
+2
 
 Nr. 750a
 
 7
 
-3
-
 Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlich-rechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden
 darf oder eine Verlegung im öffentlichen Interesse liegt.
+3
 
 § 25
 
@@ -392,10 +388,9 @@ Entschädigungen über Fr. 10 000.– sind dem Eigentümer in dem Umfang zu verz
 als er die Wiederaufbaukosten bevorschusst hat, längstens jedoch drei Jahre.
 1
 
-2
-
 Massgebend für die Verzinsung ist der Zinssatz für erste Hypotheken der Luzerner
 Kantonalbank.
+2
 
 7 Verfahren im Schadenfall
 § 28
@@ -405,9 +400,8 @@ Wenn die Akten hiefür ausreichen, kann die Direktion die Schadensumme auf Grund
 der Akten festsetzen.
 1
 
-2
-
 Schadenfälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Festsetzung der Schadensumme an die zuständigen Gebäudeschätzer.
+2
 
 § 29
 
@@ -439,10 +433,9 @@ Feuerschäden versichern, entrichten Präventionsbeiträge zur Förderung des Fe
 sind der Gebäudeversicherung zu bezahlen. *
 1
 
-3
-
 Die Gebäudeversicherung hat über die Präventionsbeiträge gesondert Rechnung zu
 führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten. *
+3
 
 § 32
 
@@ -458,9 +451,8 @@ Mindestens 30 Prozent der Präventionsbeiträge gemäss § 31 Absatz 1 sind für
 Über die Mitfinanzierung einzelner Massnahmen entscheidet die Verwaltungskommission auf Gesuch des Bau-, Umwelt- und Wirtschaftsdepartementes. *
 1
 
-3
-
 Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Präventionsbeiträge. *
+3
 
 9 Schlussbestimmungen *
 § 33
@@ -479,7 +471,7 @@ G X 415. Änderung: V XIII 530.
 Nr. 750a
 b.
 
-die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die ZusatzNeuwertversicherung vom 6. März 19634;
+die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz-Neuwertversicherung vom 6. März 19634;
 die Verordnung über die Bauversicherung vom 12. Juli 19265;
 der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 19346;
 das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
@@ -523,8 +515,13 @@ Erlass
 § 5a
 § 12 Abs. 2
 § 17
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 17 Abs. 3
 § 17 Abs. 3
+§ 17 Abs. 3
+§ 17 Abs. 4
 § 17 Abs. 4
 § 18 Abs. 1
 § 18 Abs. 2
@@ -535,6 +532,8 @@ Erlass
 § 22
 § 22 Abs. 1
 § 22 Abs. 2
+§ 22 Abs. 2
+§ 22 Abs. 3
 § 22 Abs. 3
 § 22 Abs. 4
 Titel 8
@@ -555,6 +554,7 @@ Titel 8
 § 32 Abs. 3
 Titel 9
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 10.09.1976
@@ -567,9 +567,14 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 21.09.2010
+02.11.2022
+02.11.2022
+02.11.2022
 21.09.2010
 06.09.2016
+02.11.2022
 21.09.2010
+02.11.2022
 04.09.2018
 04.09.2018
 04.09.2018
@@ -579,7 +584,9 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 04.09.2018
+02.11.2022
 04.09.2018
+02.11.2022
 04.09.2018
 17.02.2017
 17.02.2017
@@ -599,6 +606,7 @@ Beschlussdatum
 17.02.2017
 17.02.2017
 04.09.2018
+02.11.2022
 
 Inkrafttreten
 01.01.1977
@@ -611,9 +619,14 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2011
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2017
+01.01.2023
 01.01.2011
+01.01.2023
 01.01.2019
 01.01.2019
 01.01.2019
@@ -623,7 +636,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2023
 01.01.2019
+01.01.2023
 01.01.2019
 01.03.2017
 01.03.2017
@@ -643,6 +658,7 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.01.2019
+01.01.2023
 
 Änderung
 Erstfassung
@@ -655,9 +671,14 @@ geändert
 eingefügt
 geändert
 Titel geändert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -667,7 +688,9 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -687,6 +710,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 
 Fundstelle G
 G 1976 179
@@ -699,9 +723,14 @@ G 2007 445
 G 2018-050
 G 2018-050
 G 2010 228
+G 2022-061
+G 2022-061
+G 2022-061
 G 2010 228
 G 2016-41
+G 2022-061
 G 2010 228
+G 2022-061
 G 2018-050
 G 2018-050
 G 2018-050
@@ -711,7 +740,9 @@ G 2018-050
 G 2018-050
 G 2018-050
 G 2018-050
+G 2022-061
 G 2018-050
+G 2022-061
 G 2018-050
 G 2017-042
 G 2017-042
@@ -731,6 +762,7 @@ G 2017-042
 G 2017-042
 G 2017-042
 G 2018-050
+G 2022-061
 
 Nr. 750a
 
@@ -780,6 +812,14 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 04.09.2018
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
+02.11.2022
 
 Inkrafttreten
 01.01.1977
@@ -824,6 +864,14 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -867,6 +915,14 @@ Titel 9
 § 22 Abs. 2
 § 22 Abs. 3
 § 22 Abs. 4
+Anhang 1
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 22 Abs. 2
+§ 22 Abs. 3
 Anhang 1
 
 Änderung
@@ -912,6 +968,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+Inhalt geändert
 
 Fundstelle G
 G 1976 179
@@ -956,13 +1020,23 @@ G 2018-050
 G 2018-050
 G 2018-050
 G 2018-050
+G 2022-061
+G 2022-061
+G 2022-061
+G 2022-061
+G 2022-061
+G 2022-061
+G 2022-061
+G 2022-061
 
 Nr. 750a-A1
 
 1
+Anhang 1
 
-(Stand 01.01.2019)
+(Stand 01.01.2023)
 
+Risikotragendes Kapital (§ 22 Abs. 2)
 Das Risikomass wird nach dem sogenannten «Expected Shortfall zum Sicherheitsniveau
 99,5 %» (ExSf99,5%) bestimmt, wobei unter «Expected Shortfall» ein erwartetes negatives Jahresergebnis zu verstehen ist. Das Risikomass ExSf99,5% bemisst sich nach dem
 Mittelwert von 0,5 Prozent der negativsten Jahresergebnisse. Das bedeutet, dass es in
@@ -970,5 +1044,5 @@ Mittelwert von 0,5 Prozent der negativsten Jahresergebnisse. Das bedeutet, dass 
 Berechnungsbeispiel: Die Jahresergebnisse aufgrund von 300 000 Simulationen werden
 nach ihrer Höhe sortiert. Die negativsten 0,5 Prozent der Jahresergebnisse umfassen
 1500 Simulationen. Das Risikomass ExSf99,5% ist der Mittelwert dieser 1500 Simulationen.
-Die Mindesthöhe des risikotragenden Kapitals beträgt zweimal die Summe des Risikomasses ExSf99,5%. Die angestrebte Höhe des risikotragenden Kapitals beträgt dreimal die
+Die Mindesthöhe des risikotragenden Kapitals beträgt zweimal die Summe des Risikomasses ExSf99,5%. Die maximale Höhe des risikotragenden Kapitals beträgt dreimal die
 Summe des Risikomasses ExSf99,5%.
