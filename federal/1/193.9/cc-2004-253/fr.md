@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la paix et de renforcement des droits de l'homme"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-253-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-253-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,17 @@ format: "akn"
 
 Loi fédérale <br>sur des mesures de promotion civile de la paix et de renforcement des droits de l’homme
 
-du 19 décembre 2003 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 décembre 2003 (Etat le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 54, al. 1, de la Constitution[^1],<br>vu le message du Conseil fédéral du 23 octobre 2002[^2],
+vu les art. 54, al. 1, et 173, al. 2, de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 23 octobre 2002[^3],
 
 arrête:
 
-###### Art. 1 Objet
+# Section 1 Objet[^4]
+
+###### Art. 1 …[^5]
 
 <sup>1</sup> La présente loi porte sur des mesures de politique extérieure de la Confédération visant à promouvoir la paix par des moyens civils et à renforcer les droits de l’homme.
 
@@ -29,23 +31,27 @@ arrête:
 
 Sont réservées les mesures prévues par:
 
-- a. la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^3];
-- b.[^4] la loi fédérale du 30 septembre 2016 sur la coopération avec les États d’Europe de l’Est[^5];
-- c. la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^6].
+- a. la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^6];
+- b.[^7] la loi fédérale du 30 septembre 2016 sur la coopération avec les États d’Europe de l’Est[^8];
+- c. la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^9].
+
+<sup>3</sup> La présente loi règle en outre le statut, le financement, les tâches et l’organisation de l’institution nationale des droits de l’homme (INDH) de la Suisse.[^10]
+
+# Section 2 Promotion civile de la paix et renforcement des droits de l’homme <br>dans le domaine de la politique extérieure[^11]
 
 ###### Art. 2 Buts
 
-Par la présente loi, la Confédération entend contribuer à:
+Par les mesures de politique extérieure prévues à l’art. 3, la Confédération poursuit les objectifs suivants:[^12]
 
 - a. prévenir, apaiser ou résoudre des conflits armés, notamment par la promotion de la confiance, la médiation et les mesures de consolidation de la paix prises au terme des hostilités et par l’engagement en faveur du droit international humanitaire;
 - b. renforcer les droits de l’homme par la promotion des droits civils, politiques, économiques, sociaux et culturels de personnes ou de groupes de personnes;
 - c. promouvoir les processus démocratiques.
 
-###### Art. 3 Mesures
+###### Art. 3 Mesures de politique extérieure[^13]
 
 <sup>1</sup>
 
-La Confédération peut accorder des aides financières et prendre d’autres mesures, telles que:
+La Confédération peut accorder des aides financières dans le domaine de la politique extérieure et adopter d’autres mesures, telles que:[^14]
 
 - a. accorder des contributions uniques ou périodiques;
 - b. fournir des prestations en nature;
@@ -57,23 +63,23 @@ La Confédération peut accorder des aides financières et prendre d’autres me
 
 <sup>3</sup> Ces mesures peuvent être mises en œuvre soit dans un cadre bilatéral ou multilatéral, soit de manière autonome.
 
-###### Art. 4 Financement
+###### Art. 4[^15] Financement
 
-Les moyens nécessaires au financement des mesures prévues par la présente loi sont accordés sous la forme de crédits d’engagement[^7] pluriannuels.
+Les moyens nécessaires au financement des mesures prévues à l’art. 3 sont accordés sous la forme de crédits d’engagement pluriannuels.
 
 ###### Art. 5 Évaluation
 
-Le Conseil fédéral veille à une utilisation efficace des moyens accordés. Il fait procéder à des évaluations à intervalles réguliers et remet un rapport à l’Assemblée fédérale pour chaque période de crédit.
+Le Conseil fédéral veille à une utilisation efficace des moyens accordés. Il commande à intervalles réguliers des évaluations des mesures prévues à l’art. 3 et remet un rapport à l’Assemblée fédérale pour chaque période de crédit.[^16]
 
 ###### Art. 6 Compétence
 
-<sup>1</sup> Le Conseil fédéral détermine les mesures à prendre en vertu de la présente loi.
+<sup>1</sup> Le Conseil fédéral détermine les mesures à prendre en vertu de l’art. 3.[^17]
 
 <sup>2</sup> Il peut déléguer des tâches d’exécution à des personnes morales de droit privé ou public ou à des personnes physiques.
 
 ###### Art. 7 Coordination
 
-<sup>1</sup> La Confédération coordonne les mesures qu’elle prend avec les efforts de ses partenaires et, si possible, avec les mesures similaires d’autres acteurs suisses ou étrangers.
+<sup>1</sup> La Confédération coordonne les mesures prises en vertu de l’art. 3 avec les efforts de ses partenaires et, si possible, avec les mesures similaires d’autres prestataires suisses ou étrangers.[^18]
 
 <sup>2</sup> Le Conseil fédéral veille à ce que les mesures de la Confédération visant la promotion civile de la paix ou le renforcement des droits de l’homme soient conformes aux buts définis à l’art. 2.
 
@@ -81,21 +87,64 @@ Le Conseil fédéral veille à une utilisation efficace des moyens accordés. Il
 
 Le Conseil fédéral peut conclure des traités internationaux portant sur:
 
-- a. l’utilisation des fonds prélevés sur les crédits d’engagement;
+- a. l’utilisation des fonds prélevés sur les crédits d’engagement[^19];
 - b. la participation à des missions civiles de promotion de la paix;
 - c. l’envoi d’experts.
 
-###### Art. 9[^8] Traitement des données
+###### Art. 9[^20] Traitement des données
 
-Les art. 18 à 20 de la loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^9] s’appliquent au traitement de données en rapport avec les mesures prévues par la présente loi.
+Les art. 18 à 20 de loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^21] s’appliquent par analogie au traitement de données en rapport avec les mesures prises en vertu de l’art. 3.
 
-###### Art. 10 Rapport
+###### Art. 10[^22] Rapport
 
-Le Conseil fédéral présente annuellement un rapport aux commissions compétentes de l’Assemblée fédérale sur les mesures prévues par la présente loi.
+Le Conseil fédéral présente annuellement un rapport aux commissions compétentes de l’Assemblée fédérale sur les mesures prises et prévues en vertu de l’art. 3.
+
+# Section 3[^23] Institution nationale des droits de l’homme
+
+###### Art. 10a Forme et financement
+
+<sup>1</sup> L’INDH constitue l’institution nationale des droits de l’homme de la Suisse au sens de l’annexe de la résolution 48/134 de l’Assemblée générale de l’Organisation des Nations Unies du 20 décembre 1993 sur les Institutions nationales pour la promotion et la protection des droits de l’homme (Principes de Paris). Elle prend la forme d’une corporation de droit public.
+
+<sup>2</sup> Le Conseil fédéral propose tous les quatre ans à l’Assemblée fédérale, après audition des cantons, un plafond de dépenses destiné au financement de l’organisation et des activités de l’INDH. L’objectif visé est que les cantons prennent en charge les coûts d’infrastructure et que l’INDH soit implantée dans une ou plusieurs universités.
+
+<sup>3</sup> L’INDH publie chaque année un rapport d’activité. Celui-ci est transmis au Conseil fédéral et à l’Assemblée fédérale.
+
+###### Art. 10b Tâches
+
+<sup>1</sup>
+
+Dans le but de promouvoir et de protéger les droits de l’homme en Suisse, l’INDH assume les tâches suivantes:
+
+- a. information et documentation;
+- b. recherche;
+- c. conseil;
+- d. promotion du dialogue et de la coopération;
+- e. éducation aux droits de l’homme et sensibilisation;
+- f. échanges au niveau international.
+
+<sup>2</sup> Elle peut fournir des prestations de services à des autorités et à des acteurs privés, en règle générale contre rémunération.
+
+<sup>3</sup> Elle est indépendante dans l’exécution de ses tâches. Elle n’assume aucune tâche relevant de l’administration. Elle n’enregistre notamment aucune plainte individuelle et n’exerce aucune fonction de surveillance ou de médiation. Dans le cadre de ses attributions, elle décide elle-même de l’utilisation de ses ressources.
+
+<sup>4</sup> Les membres de l’INDH sont soumis à l’obligation de garder le secret. Les informations reçues de tiers et les sources ne peuvent être divulguées publiquement ou transmises à des autorités, dans la mesure où la garantie de confidentialité a été donnée par l’INDH.
+
+###### Art. 10c Organisation
+
+<sup>1</sup> Les organes de l’INDH sont l’assemblée des membres, le comité et l’organe de révision.
+
+<sup>2</sup> L’assemblée des membres délibère sur l’orientation des activités de l’INDH. Ce faisant, elle tient compte des Principes de Paris.
+
+<sup>3</sup> Les membres peuvent être des personnes physiques ou morales dont les activités sont liées à la protection et à la promotion des droits de l’homme. L’assemblée des membres décide des admissions sur recommandation du comité. La Confédération et les cantons peuvent être représentés à l’assemblée des membres, sans droit de vote.
+
+<sup>4</sup> L’assemblée des membres nomme les membres du comité. Ceux-ci sont choisis de manière à garantir une représentation pluraliste des forces sociales engagées dans la protection et la promotion des droits de l’homme, et une représentation équilibrée des femmes et des hommes ainsi que des communautés linguistiques. La Confédération et les cantons peuvent être représentés au comité, sans droit de vote.
+
+<sup>5</sup> À moins que la présente loi n’en dispose autrement, les dispositions pertinentes du code civil[^24], et en particulier les art. 60 à 79, s’appliquent par analogie à l’INDH.
+
+# Section 4 Dispositions finales[^25]
 
 ###### Art. 11 Abrogation du droit en vigueur.
 
-La loi fédérale du 15 décembre 2000 concernant la participation et l’octroi d’une aide financière de la Confédération au Centre Henry-Dunant pour le Dialogue humanitaire[^10] est abrogée.
+La loi fédérale du 15 décembre 2000 concernant la participation et l’octroi d’une aide financière de la Confédération au Centre Henry-Dunant pour le Dialogue humanitaire[^26] est abrogée.
 
 ###### Art. 12 Référendum et entrée en vigueur
 
@@ -103,16 +152,32 @@ La loi fédérale du 15 décembre 2000 concernant la participation et l’octroi
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mai 2004[^11]
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 2004[^27]
 
 [^1]: RS 101
-[^2]: FF 2002 7063
-[^3]: RS 974.0
-[^4]: Nouvelle teneur selon l’art. 19 ch. 1 de la LF du 30 sept. 2016 sur la coopération avec les États d’Europe de l’Est, en vigueur du 1er juin 2017 au 31 déc. 2024 (RO 2017 3219; FF 2016 2179).
-[^5]: RS 974.1
-[^6]: RS 510.10
-[^7]: Nouvelle expression selon l’annexe ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^8]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 déc. 2020 sur le traitement des données par le DFAE, en vigueur depuis le 1er déc. 2021 (RO 2021 650; FF 2020 1279).
-[^9]: RS 235.2
-[^10]: [RO 2002 1896]
-[^11]: ACF du 13 avril 2004
+[^2]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^3]: FF 2002 7063
+[^4]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^5]: Abrogé par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^6]: RS 974.0
+[^7]: Nouvelle teneur selon l’art. 19 ch. 1 de la LF du 30 sept. 2016 sur la coopération avec les États d’Europe de l’Est, en vigueur du 1er juin 2017 au 31 déc. 2024 (RO 2017 3219; FF 2016 2179).
+[^8]: RS 974.1
+[^9]: RS 510.10
+[^10]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^11]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^15]: Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^16]: Nouvelle teneur de la phrase selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^19]: Nouvelle expression selon l’annexe ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^20]: Nouvelle teneur selon le ch. III de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^21]: RS 235.2
+[^22]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^23]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^24]: RS 210
+[^25]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 317; FF 2020 493).
+[^26]: [RO 2002 1896]
+[^27]: ACF du 13 avril 2004
