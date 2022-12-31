@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Polizeigesetz"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222685/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "pdf"
 ---
@@ -1015,10 +1015,10 @@ Polizeigesetz
 1. Januar 2017 (Amtsblatt 2016, S. 1307, S. 1899).
 16) Fassung gemäss RRB vom 5. Dezember 2017, in Kraft getreten am
 1. Januar 2018 (Amtsblatt 2017, S. 1934).
-17) Fassung gemäss RRB vom 23. Oktober 2018, in Kraft getreten am
-1. Januar 2019 (Amtsblatt 2018, S. 1787).
 18) Fassung gemäss G vom 4. Juli 2022, in Kraft getreten am 1. November 2022 (Amtsblatt 2022, S. 1266, S. 1933).
 19) Eingefügt durch G vom 4. Juli 2022, in Kraft getreten am 1. November 2022 (Amtsblatt 2022, S. 1266, S. 1933).
+20) Fassung gemäss RRB vom 25. Oktober 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 1934).
 
 22
 
@@ -1027,7 +1027,7 @@ Schaffhauser Rechtsbuch 1997
 354.100
 
 Polizeigesetz
-Gesetzesanhang 17)
+Gesetzesanhang 20)
 Beiträge der Schaffhauser Gemeinden für Leistungen der Schaffhauser Polizei gemäss Art. 29 des Polizeigesetzes
 Gemeinde
 Stadt Schaffhausen
@@ -1060,32 +1060,32 @@ Wilchingen
 Schaffhauser Rechtsbuch 1997
 
 Beitrag in Franken
-3'726'084
-277'011
-1'108
-2'482
-32'444
-1'108
-3'666
-1'517
-3'666
-4'344
-16'777
-1'517
-3'047
-6'705
-3'047
-12'921
-1'972
-7'602
-2'482
-12'921
-3'666
-31'336
-3'666
-55'924
-2'482
-10'073
+3'861'737
+286'861
+1'147
+2'570
+33'598
+1'147
+3'796
+1'571
+3'796
+4'498
+17'374
+1'571
+3'155
+6'943
+3'155
+13'380
+2'042
+7'872
+2'570
+13'380
+3'796
+32'450
+3'796
+57'913
+2'570
+10'431
 
 1/2023
 
