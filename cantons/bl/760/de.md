@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "760"
 title: "Gesetz über die Feuerwehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/222077/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/252598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3897"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Feuerwehr (FWG)
-Vom 7. Februar 2013 (Stand 1. Januar 2014)
+Vom 7. Februar 2013 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
 Kantonsverfassung vom 17. Mai 19841), beschliesst:2)
 
@@ -204,12 +204,14 @@ Sie retten Menschen und Tiere und begrenzen den Schaden. Dabei richten
 sie sich nach den schweizerisch anerkannten Grundsätzen.
 3
 Sie können andere Feuerwehren zur notwendigen Hilfe bei der Ereignisbewältigung anfordern.
+4
+Die BGV kann die Feuerwehren zur Begrenzung eingetretener Schäden an
+Gebäuden und Grundstücken sowie zur Abwehr potentiell drohender Gefahren
+für Gebäude und Grundstücke einsetzen. *
 § 16
 Befugnisse
 1
 Die Feuerwehren sind im Einsatz berechtigt, Grundstücke, Anlagen und Gebäude zu betreten.
-2
-Sie sind im Einsatz berechtigt, alle erforderlichen Massnahmen zu treffen sowie Anordnungen gegenüber Personen zu erteilen. Diese haben den Anordnungen Folge zu leisten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -219,9 +221,11 @@ GS 38.0237
 
 760
 
+Sie sind im Einsatz berechtigt, alle erforderlichen Massnahmen zu treffen sowie Anordnungen gegenüber Personen zu erteilen. Diese haben den Anordnungen Folge zu leisten.
+3
 Sie können ausserhalb von Einsätzen oder Übungen Privaten entgeltliche,
 technische und personelle Hilfe leisten. Dabei muss der Einsatz für die Ereignisbewältigung jederzeit gewährleistet sein.
-3
+2
 
 3.2 Feuerwehrdienst
 § 17
@@ -261,7 +265,6 @@ Arbeitsleistung verhindert sind, haben Anspruch auf Lohnfortzahlung.
 2
 Der Anspruch gegenüber privatrechtlichen Arbeitgebenden richtet sich nach
 den Bestimmungen über die Ausübung eines öffentlichen Amts (Artikel 324a Absatz 1 OR3)). Derjenige gegenüber öffentlich-rechtlichen Arbeitgebenden des kantonalen Rechts ist unbeschränkt.
-
 3) SR 220
 
 * Änderungstabellen am Schluss des Erlasses
@@ -323,7 +326,7 @@ GS 38.0237
 760
 
 Der Kanton leistet Beiträge an die Beschaffungskosten des Korpsmaterials,
-das für die Bewältigung der Ereignisse, für die die Einwohnergemeinden zu ständig sind, erforderlich ist.
+das für die Bewältigung der Ereignisse, für die die Einwohnergemeinden zuständig sind, erforderlich ist.
 4
 Der Verkauf von Korpsmaterial, an das der Kanton Beiträge geleistet hat, bedarf dessen Zustimmung. Die Beiträge sind im Verhältnis zur restlichen Nutzungsdauer zurückzuerstatten.
 3
@@ -352,8 +355,7 @@ Der Kanton leistet Beiträge an die Jugendfeuerwehr.
 Betriebsfeuerwehr
 1
 Der Kanton verpflichtet Betriebe, von denen das Risiko eines erheblichen
-Schadens durch ein Brand- oder ABC-Ereignis ausgeht, auf eigene Kosten
-eine Feuerwehr zu betreiben (kurz: Betriebsfeuerwehr).
+Schadens durch ein Brand- oder ABC-Ereignis ausgeht, auf eigene Kosten eine Feuerwehr zu betreiben (kurz: Betriebsfeuerwehr).
 2
 Er kann geeignete Organisationen in Betrieben als Betriebsfeuerwehr anerkennen.
 3
@@ -491,7 +493,8 @@ Die Staatskasse ersetzt der BGV im Falle von § 37 Absatz 2 Buchstabe c deren Au
 § 39
 Beschwerde
 1
-Gegen Beitragsverfügungen kann innert 10 Tagen bei der Verwaltungskommission der BGV Beschwerde erhoben werden.
+Gegen Beitragsverfügungen kann innert 10 Tagen beim Verwaltungsrat der
+BGV Beschwerde erhoben werden. *
 2
 Gegen die übrigen Verfügungen kann innert 10 Tagen Beschwerde beim Regierungrat erhoben werden.
 3
@@ -523,7 +526,7 @@ Anordnungen der Feuerwehr keine Folge leistet (§ 16 Absatz 2), wird mit Busse b
 Änderung des Haftungsgesetzes
 1
 Das Gesetz vom 24. April 2008 5) über die Haftung des Kantons und der
-Gemeinden (Haftungsgesetz) wird wie folgt geändert: ... 6)
+Gemeinden (Haftungsgesetz) wird wie folgt geändert: ...6)
 4) SR 311.0
 5) GS 36.732, SGS 105
 6) GS 38.246
@@ -548,7 +551,7 @@ folgt geändert: ...10)
 § 45
 Änderung des Gewässerschutzgesetzes
 1
-Das Gesetz vom 5. Juni 2003 11) über den Gewässerschutz wird wie folgt geändert: ...12)
+Das Gesetz vom 5. Juni 200311) über den Gewässerschutz wird wie folgt geändert: ...12)
 § 46
 Inkrafttreten
 1
@@ -590,6 +593,36 @@ Erstfassung
 
 GS 38.0237
 
+24.03.2022
+
+01.01.2023
+
+§ 15 Abs. 4
+
+eingefügt
+
+GS 2022.106
+
+24.03.2022
+
+01.01.2023
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2022.106
+
+24.03.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.106
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0237
@@ -598,7 +631,7 @@ GS 38.0237
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -619,9 +652,41 @@ Erstfassung
 
 GS 38.0237
 
+§ 15 Abs. 4
+
+24.03.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.106
+
+§ 39 Abs. 1
+
+24.03.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.106
+
+Anhang 1
+
+24.03.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.106
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0237
+
+Vademecum SGS 760
 
 Erlasstitel:
 
@@ -635,16 +700,13 @@ GS-Nr.
 
 38.0237
 
-Erlassdatum 7. Februar 2013 (LRV 2012-175)
-In Kraft seit
-
-1. Januar 2014
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+Erlassdatum 07.02.2013 (2012/175)
+In Kraft seit 01.01.2014
+> Übersicht Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -652,4 +714,10 @@ GS-Nr.
 
 In Kraft seit
 
-Bemerkungen
+Dazugehörige Landratsvorlage/Bemerkungen
+
+24.03.2022
+
+2022.106
+
+01.01.2023 2021/701, Totalrevision Sachversicherungsgesetz bzw. Erlass Gebäudeversicherungsgesetz Basel-Landschaft
