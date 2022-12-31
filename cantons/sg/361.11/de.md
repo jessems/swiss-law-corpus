@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "361.11"
 title: "Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/220798/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15518"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Arbeitslosenversicherung und Arbeitsvermittlung
-vom 29. September 2009 (Stand 1. September 2022)
+vom 29. September 2009 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -45,7 +45,7 @@ Art. 2*
 
 1
 
-Die öffentliche Arbeitslosenkasse vollzieht die Aufgaben nach dem Bundesrecht. 6
+Die öffentliche Arbeitslosenkasse vollzieht die Aufgaben nach dem Bundesrecht.6
 
 1
 2
@@ -133,9 +133,9 @@ Kommission.7
 1
 
 Der Kommission gehören an:
-a)* vier Vertreter der Arbeitgeberorganisationen;
-b)* vier Vertreter der Arbeitnehmerorganisationen;
-c)* vier Vertreter des Kantons;
+a)* vier Vertreterinnen oder Vertreter der Arbeitgeberorganisationen;
+b)* vier Vertreterinnen oder Vertreter der Arbeitnehmerorganisationen;
+c)* vier Vertreterinnen oder Vertreter des Kantons;
 2
 
 7
@@ -145,7 +145,8 @@ c)* vier Vertreter des Kantons;
 Art. 85 d AVIG.
 
 361.11
-d) je ein Vertreter der öffentlichen Arbeitslosenkasse und der kantonalen Berufsbildungsbehörde mit beratender Stimme.
+d)* je eine Vertreterin oder ein Vertreter der öffentlichen Arbeitslosenkasse und
+der kantonalen Berufsbildungsbehörde mit beratender Stimme.
 Die Leiterin oder der Leiter des Amtes für Wirtschaft und Arbeit übt den Vorsitz
 aus.*
 3
@@ -283,8 +284,12 @@ Art. 4, Abs. 2
 Art. 4, Abs. 3
 Art. 4, Abs. 4
 Art. 5, Abs. 2, a)
+Art. 5, Abs. 2, a)
+Art. 5, Abs. 2, b)
 Art. 5, Abs. 2, b)
 Art. 5, Abs. 2, c)
+Art. 5, Abs. 2, c)
+Art. 5, Abs. 2, d)
 Art. 5, Abs. 3
 Art. 6
 Art. 9
@@ -318,6 +323,10 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -374,8 +383,12 @@ Vollzugsbeginn
 2022-041
 2022-041
 2016-067
+2022-061
 2016-067
+2022-061
 2016-067
+2022-061
+2022-061
 48–60
 48–60
 48–60
@@ -400,8 +413,12 @@ Vollzugsbeginn
 28.06.2022
 28.06.2022
 03.05.2016
+06.12.2022
 03.05.2016
+06.12.2022
 03.05.2016
+06.12.2022
+06.12.2022
 22.01.2013
 22.01.2013
 22.01.2013
@@ -426,8 +443,12 @@ Vollzugsbeginn
 01.09.2022
 01.09.2022
 01.06.2016
+01.01.2023
 01.06.2016
+01.01.2023
 01.06.2016
+01.01.2023
+01.01.2023
 01.01.2013
 01.01.2013
 01.01.2013
@@ -445,6 +466,16 @@ Vollzugsbeginn
 5
 
 361.11
+Bestimmung
+Anhang 1
+
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2022-061
+
+Erlassdatum Vollzugsbeginn
+06.12.2022
+01.01.2023
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 29.09.2009
@@ -523,6 +554,8 @@ Art. 3
 28.06.2022
 28.06.2022
 28.06.2022
+06.12.2022
+06.12.2022
 
 01.09.2022
 01.09.2022
@@ -541,6 +574,8 @@ Art. 3
 01.09.2022
 01.09.2022
 01.09.2022
+01.01.2023
+01.01.2023
 
 Art. 3, Abs. 1
 Art. 3, Abs. 2
@@ -559,6 +594,8 @@ Art. 4, Abs. 2
 Art. 4, Abs. 3
 Art. 4, Abs. 4
 Anhang 1
+Art. 5, Abs. 2, a)
+Art. 5, Abs. 2, b)
 
 6
 
@@ -597,6 +634,8 @@ aufgehoben
 eingefügt
 eingefügt
 Inhalt geändert
+geändert
+geändert
 
 nGS-Fundstelle
 44–110
@@ -633,6 +672,36 @@ nGS-Fundstelle
 2022-041
 2022-041
 2022-041
+2022-061
+2022-061
+
+361.11
+Erlassdatum
+06.12.2022
+06.12.2022
+06.12.2022
+
+Vollzugsbeginn
+01.01.2023
+01.01.2023
+01.01.2023
+
+Bestimmung
+Art. 5, Abs. 2, c)
+Art. 5, Abs. 2, d)
+Anhang 1
+
+Änderungstyp
+geändert
+geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2022-061
+2022-061
+2022-061
+
+7
 
 361.11
 Anhang
@@ -668,9 +737,11 @@ Wil
 
 Kirchberg, Jonschwil, Oberuzwil, Uzwil, Flawil, Wil, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil
 
-Wattwil
+Wattwil 2
 
 Wildhaus-Alt St.Johann, Nesslau, Ebnat-Kappel, Wattwil,
-Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg, Bütschwil-Ganterschwil, Lütisburg, Mosnang, Degersheim
+Lichtensteig, Neckertal, Bütschwil-Ganterschwil, Lütisburg,
+Mosnang, Degersheim
 
 1	Geändert durch IV. Nachtrag vom 28. Juni 2022, nGS 2022-041.
+2	Geändert durch Abschnitt II Ziff. 1 des V. Nachtrags zur Strafprozessverordnung vom 6. Dezember 2022, nGS 2022-061 (sGS 962.11).
