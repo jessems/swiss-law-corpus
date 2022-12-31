@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/272"
 title: "Ordinanza del 27 aprile 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare (O-SIFA)"
 short: "O-SIFA"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2022-272-20220601-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-272-20230101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente i sistemi d’informazione dell’USAV <br>per la fili
 
 (O-SIFA)
 
-del 27 aprile 2022 (Stato 1° giugno 2022)
+del 27 aprile 2022 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -261,9 +261,27 @@ Esso svolge i compiti seguenti:
 
 <sup>4</sup> Esso può assegnare incarichi ai servizi specializzati e obbligarli a istituire per determinate questioni specifiche uno o più comitati di esperti composti da rappresentanti dei Cantoni e di altri uffici federali. Può ricorrere inoltre a esperti esterni.
 
-# Sezione 5: ...
+# Sezione 5: Finanziamento
 
-###### Art. 21 e 22[^21]
+###### Art. 21 Finanziamento dei sistemi d’informazione
+
+<sup>1</sup> I costi di gestione totali di ASAN, ARES e Fleko sono sostenuti in ragione di un terzo dalla Confederazione e di due terzi dai Cantoni.
+
+<sup>2</sup> I contributi dei singoli Cantoni sono calcolati in base al numero di licenze assegnate loro per l’accesso ai sistemi d’informazione.
+
+<sup>3</sup> Una licenza permette di accedere a tutti e tre i sistemi d’informazione.
+
+<sup>4</sup> Ciascun Cantone si assume il pagamento di almeno tre licenze di accesso. Se più Cantoni hanno un’autorità di esecuzione comune, il numero minimo di tre licenze si applica a questi Cantoni complessivamente ed essi si assumono congiuntamente il pagamento degli importi.
+
+<sup>5</sup> Per le licenze supplementari sono previsti importi ridotti.
+
+<sup>6</sup> Il pagamento degli importi per le licenze è disciplinato nell’accordo di utilizzazione concluso tra l’USAV e il Cantone.
+
+<sup>7</sup> Se il pagamento degli importi per le licenze non copre la quota dovuta dai Cantoni per i costi di gestione del sistema, l’importo restante viene suddiviso tra i singoli Cantoni in proporzione alle licenze di cui dispongono.
+
+###### Art. 22 Cofinanziamento dei servizi specializzati
+
+I Cantoni partecipano ai costi per i servizi specializzati con un importo annuo totale di 350 000 franchi.
 
 # Sezione 6: Valutazione e analisi dei dati
 
@@ -275,12 +293,12 @@ L’USAV gestisce il sistema di valutazione e di analisi della sicurezza aliment
 
 - a. di ASAN, ARES e Fleko;
 - b. dei sistemi d’informazione di cui all’articolo 17 lettere a–d e g;
-- c. del sistema d’informazione animex-ch secondo l’ordinanza animex-ch del <br> 1° settembre 2010[^22];
+- c. del sistema d’informazione animex-ch secondo l’ordinanza animex-ch del <br> 1° settembre 2010[^21];
 - d. del sistema d’informazione per il riconoscimento precoce dell’infestazione degli apiari con il piccolo coleottero dell’alveare (*Aethina tumida*);
 - e. del sistema d’informazione per la campionatura dei bovini nei macelli;
 - f. della piattaforma utenti per la protezione dei consumatori;
-- g. del sistema «Trade Control and Expert System» (TRACES)» integrato nel sistema per il trattamento delle informazioni per i controlli ufficiali dell’Unione europea di cui agli articoli 131–136 del regolamento (UE) 2017/625[^23];
-- h. del sistema d’informazione per il confronto elettronico dei dati tra il sistema per la dichiarazione doganale dell’UDSC e TRACES che consente la verifica automatizzata delle partite importate in merito alle autorizzazioni valide e ai documenti veterinari di cui all’articolo 79*a* dell’ordinanza del 18 novembre 2015[^24] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
+- g. del sistema «Trade Control and Expert System» (TRACES)» integrato nel sistema per il trattamento delle informazioni per i controlli ufficiali dell’Unione europea di cui agli articoli 131–136 del regolamento (UE) 2017/625[^22];
+- h. del sistema d’informazione per il confronto elettronico dei dati tra il sistema per la dichiarazione doganale dell’UDSC e TRACES che consente la verifica automatizzata delle partite importate in merito alle autorizzazioni valide e ai documenti veterinari di cui all’articolo 79*a* dell’ordinanza del 18 novembre 2015[^23] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
 
 <sup>2</sup> I diritti di accesso ai dati in ALVPH sono retti dalle disposizioni legali che si applicano singolarmente ai sistemi d’informazione. I diritti di accesso ai dati che vengono trasmessi dai sistemi d’informazione dei Cantoni ad ALPHV tramite l’interfaccia in ARES (art. 3 cpv. 3) sono retti dagli articoli 9 e 10.
 
@@ -300,14 +318,14 @@ L’USAV gestisce il sistema di valutazione e di analisi della sicurezza aliment
 
 I diritti delle persone i cui dati sono trattati in ASAN, in ARES o in Fleko, in particolare i diritti in materia di comunicazione dei loro dati, di rettifica e distruzione di dati nonché di acquisizione degli stessi, sono retti:
 
-- a. dalla legge del 19 giugno 1992[^25] sulla protezione dei dati se fanno valere i loro diritti nei confronti dell’USAV;
+- a. dalla legge del 19 giugno 1992[^24] sulla protezione dei dati se fanno valere i loro diritti nei confronti dell’USAV;
 - b. dalla rispettiva legge cantonale sulla protezione dei dati se fanno valere i loro diritti nei confronti di un’autorità cantonale di esecuzione.
 
 ###### Art. 26 Conservazione e archiviazione dei dati
 
 <sup>1</sup> I dati di ASAN, ARES e Fleko possono essere conservati per un massimo di 30 anni nei sistemi d’informazione.
 
-<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^26] sull’archiviazione. L’USAV informa i Cantoni dell’imminente archiviazione e, se necessario, li sostiene nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
+<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^25] sull’archiviazione. L’USAV informa i Cantoni dell’imminente archiviazione e, se necessario, li sostiene nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
 
 <sup>3</sup> I dati resi anonimi possono essere conservati nei sistemi d’informazione oltre il termine di cui al capoverso 1.
 
@@ -329,7 +347,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 29 Disposizione transitoria della modifica del 27 aprile 2022
 
-Per il finanziamento dei sistemi d’informazione si applica fino al 31 dicembre 2022 l’articolo 29*a* dell’ordinanza del 6 giugno 2014[^27] concernente i sistemi d’informazione per il servizio veterinario pubblico nella sua versione attuale.
+Per il finanziamento dei sistemi d’informazione si applica fino al 31 dicembre 2022 l’articolo 29*a* dell’ordinanza del 6 giugno 2014[^26] concernente i sistemi d’informazione per il servizio veterinario pubblico nella sua versione attuale.
 
 ###### Art. 30 Entrata in vigore
 
@@ -381,7 +399,7 @@ Allegato
 - 2.2.3 Sicurezza alimentare
 - 2.2.4 Medicamenti veterinari
 - **2.3** **Controlli**
-- 2.3.1 Controlli per i quali i dati sono registrati o caricati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 OSIAgr[^28]
+- 2.3.1 Controlli per i quali i dati sono registrati o caricati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 OSIAgr[^27]
 - 2.3.2 Altri controlli
 - **2.4** **Decisioni, misure e procedure relative alle misure**
 
@@ -458,7 +476,7 @@ Allegato 3
 ## 1 Dati di base
 
 - 1.1 Identificazione, nome e indirizzo del macello
-- 1.2 Notifiche dalla banca dati sul traffico di animali relative alla macellazione di animali secondo l’allegato 1 numero 1 lettera e, numero 2 lettera e, numero 3 lettera c e numero 4 lettera j OIBDTA[^29]
+- 1.2 Notifiche dalla banca dati sul traffico di animali relative alla macellazione di animali secondo l’allegato 1 numero 1 lettera e, numero 2 lettera e, numero 3 lettera c e numero 4 lettera j OIBDTA[^28]
 - 1.3 Identificazione e nome delle persone responsabili del controllo delle carni
 
 ## 2 Dati raccolti nell’ambito dell’esecuzione
@@ -490,13 +508,13 @@ Allegato 4
 
 I
 
-L’ordinanza del 6 giugno 2014[^30] concernente i sistemi d’informazione per il servizio veterinario pubblico è abrogata.
+L’ordinanza del 6 giugno 2014[^29] concernente i sistemi d’informazione per il servizio veterinario pubblico è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^31]
+...[^30]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -518,14 +536,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^18]: RS 431.903
 [^19]: RS 812.214.4
 [^20]: RS 916.350.2
-[^21]: In vigore il 1° gen. 2023 (art. 30 cpv. 2).
-[^22]: RS 455.61
-[^23]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/ 2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/429 e (UE) 2016/2031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/ 2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/ CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali) GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
-[^24]: RS 916.443.10
-[^25]: RS 235.1
-[^26]: RS 152.1
-[^27]: RU 2014 1691; 2018 4543
-[^28]: RS 919.117.71
-[^29]: RS 916.404.1
-[^30]: [RU 2014 1691; 2015 4269; 2018 4353 art. 20 n. 3, 4543; 2021 132 all. n. 34, 751 all. 3 n. II 11]
-[^31]: Le mod. possono essere consultate alla RU 2022 272.
+[^21]: RS 455.61
+[^22]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/ 2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/429 e (UE) 2016/2031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/ 2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/ CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali) GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
+[^23]: RS 916.443.10
+[^24]: RS 235.1
+[^25]: RS 152.1
+[^26]: RU 2014 1691; 2018 4543
+[^27]: RS 919.117.71
+[^28]: RS 916.404.1
+[^29]: [RU 2014 1691; 2015 4269; 2018 4353 art. 20 n. 3, 4543; 2021 132 all. n. 34, 751 all. 3 n. II 11]
+[^30]: Le mod. possono essere consultate alla RU 2022 272.
