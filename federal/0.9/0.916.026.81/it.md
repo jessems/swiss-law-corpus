@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2002-323-20201101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-323-20230101-it-xml-28.xml"
 format: "akn"
 ---
 
@@ -15,23 +15,17 @@ RU **2002** 2147; FF **1999** 5092
 
 Testo originale
 
-Accordo<br>tra la Confederazione Svizzera e la Comunità europea <br>sul commercio di prodotti agricoli
+Accordo<br>tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli
 
-Concluso il 21 giugno 1999
+Concluso il 21 giugno 1999<br>Approvato dall’Assemblea federale l’8 ottobre 1999[^1]<br>Ratificato con strumenti depositati il 16 ottobre 2000<br>Entrato in vigore il 1° giugno 2002
 
-Approvato dall’Assemblea federale l’8 ottobre 1999[^1]
-
-Ratificato con strumenti depositati il 16 ottobre 2000
-
-Entrato in vigore il 1° giugno 2002
-
-(Stato 1° novembre 2020)
+(Stato 1° gennaio 2023)
 
 La Confederazione Svizzera,
 
 di seguito denominata «la Svizzera», da un lato, e
 
-La Comunità europea*<sup>[^2]</sup>*,
+La Comunità europea<sup>[^2]</sup>,
 
 di seguito denominata «la Comunità», dall’altro,
 
@@ -192,15 +186,15 @@ Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice e
 | Per la<br>Confederazione Svizzera: Pascal Couchepin <br>Joseph Deiss | Per la<br>Comunità europea: Joschka Fischer <br>Hans van den Broek |
 |---|---|
 
-# 1. Indice
+# Indice
 
-*Allegato 1*Concessioni della Svizzera
+*Allegato 1* Concessioni della Svizzera
 
-*Allegato 2* Concessioni della Comunità
+*Allegato 2* Concessioni dell’Unione europea
 
 *Allegato 3*
 
-*Allegato 4*Relativo al settore fitosanitario
+*Allegato 4* Relativo al settore fitosanitario
 
 Appendice 1 Vegetali, prodotti vegetali ed altri oggetti
 
@@ -218,7 +212,7 @@ Appendice 1 Disposizioni della Comunità
 
 Appendice 2 Elenco delle disposizioni legislative di cui all’articolo 9
 
-*Allegato 6*Relativo al settore delle sementi
+*Allegato 6* Relativo al settore delle sementi
 
 Appendice 1 Legislazioni
 
@@ -228,7 +222,7 @@ Appendice 3 Deroghe
 
 Appendice 4 Elenco dei paesi terzi
 
-*Allegato* *7*Relativo al commercio dei prodotti vitivinicoli
+*Allegato* *7* Relativo al commercio dei prodotti vitivinicoli
 
 Appendice 1 Prodotti vitivinicoli di cui all’articolo 2
 
@@ -240,7 +234,7 @@ Appendice 4 Denominazioni protette di cui all’articolo 5
 
 Appendice 5 Condizioni e modalità di cui all’articolo 8, paragrafo 9, e all’articolo 25, paragrafo 1, lettera b)
 
-*Allegato* *8*Concernente il riconoscimento reciproco e la protezione delle denominazioni nel settore delle bevande spiritose e delle bevande aromatizzate a base di vino
+*Allegato* *8* Concernente il riconoscimento reciproco e la protezione delle denominazioni nel settore delle bevande spiritose e delle bevande aromatizzate a base di vino
 
 Appendice 1 Indicazioni geografiche relative alle bevande spiritose originarie dell’Unione europea
 
@@ -252,17 +246,17 @@ Appendice 4 Denominazioni protette per le bevande aromatizzate originarie della 
 
 Appendice 5 Elenco degli atti di cui all’articolo 2, relativi alle bevande spiritose, ai vini aromatizzati e alle bevande aromatizzate
 
-*Allegato* *9*Relativo ai prodotti agricoli e alimentari ottenuti con il metodo di produzione biologico
+*Allegato* *9* Relativo ai prodotti agricoli e alimentari ottenuti con il metodo di produzione biologico
 
 Appendice 1 Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli e derrate alimentari ottenuti con il metodo di produzione biologico
 
 Appendice 2 Modalità di applicazione
 
-*Allegato* *10*Relativo al riconoscimento dei controlli di conformità alle norme di commer cializzazione per i prodotti ortofrutticoli freschi
+*Allegato* *10* Relativo al riconoscimento dei controlli di conformità alle norme di commer cializzazione per i prodotti ortofrutticoli freschi
 
 Appendice Organismi di controllo svizzeri autorizzati a rilasciare il certificato di controllo di cui all’articolo 3 dell’Allegato 10
 
-*Allegato* *11*Relativo alle misure sanitarie e zootecniche applicabili agli scambi di animali vivi e di prodotti di origine animale
+*Allegato* *11* Relativo alle misure sanitarie e zootecniche applicabili agli scambi di animali vivi e di prodotti di origine animale
 
 Appendice 1 Misura di lotta/notifica delle malattie
 
@@ -286,13 +280,13 @@ Appendice 10 Prodotti animali: controlli alle frontiere e canoni
 
 Appendice 11 Punti di contatto
 
-*Allegato* *12*Relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari
+*Allegato* *12* Relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari
 
 Appendice 1 Elenchi delle rispettive ig oggetto di protezione dall’altra Parte
 
 Appendice 2 Legislazione delle Parti
 
-*Atto finale*Dichiarazioni comuni
+*Atto finale* Dichiarazioni comuni
 
 Appendice A Vegetali, prodotti vegetali e altri oggetti per i quali le Parti si adoperano per trovare una soluzione conforme alle disposizioni dell’allegato 4
 
@@ -312,255 +306,273 @@ Allegato 1
 
 # Concessioni della Svizzera
 
-La Svizzera accorda, per i prodotti originari della Comunità sotto indicati, le seguenti concessioni tariffarie, eventualmente entro i limiti di un quantitativo annuo stabilito:
+La Svizzera accorda, per i prodotti originari dell’Unione europea sotto indicati, le seguenti concessioni tariffarie, eventualmente entro i limiti di un quantitativo annuo stabilito:
 
-| Voce della tariffa svizzera | Designazione della merce | Dazio doganale applicabile (fr./100 kg peso lordo) | Quantitativo annuo in peso netto (tonnellate) |
+| Voce della tariffa svizzera | Designazione della merce | Dazio doganale applicabile (CHF/100 kg peso lordo) | Quantitativo annuo in peso netto (t) |
 |---|---|---|---|
-| 0101 90 95 | Cavalli vivi (esclusi i riproduttori di razza pura e gli animali destinati alla macellazione) (in numero di capi) | 0.00 | 100 capi |
-| 0204 50 10 | Carni caprine, fresche, refrigerate o congelate | 40.— | 100 |
-| 0207 14 81 | Petti di galli e di galline, congelati | 15.— | 2 100 |
-| 0207 14 91 | Pezzi e frattaglie commestibili di galli e di galline, compresi i fegati (esclusi i petti), congelati | 15.— | 1 200 |
-| 0207 27 81 | Petti di tacchini e di tacchine, congelati | 15.— | 800 |
-| 0207 27 91 | Pezzi e frattaglie commestibili di tacchini e di tacchine, compresi i fegati (esclusi i petti), congelati | 15.— | 600 |
-| 0207 33 11 | Anatre, intere, congelate | 15.— | 700 |
-| 0207 34 00 | Fegati grassi di anatre, di oche o di faraone, freschi o refrigerati | 9.5 | 20 |
-| 0207 36 91 | Pezzi e frattaglie commestibili di anatre, di oche o di faraone, congelati (esclusi i fegati grassi) | 15.— | 100 |
-| 0208 10 00 | Carni e frattaglie commestibili di conigli o di lepri, fresche, refrigerate o congelate | 11.— | 1 700 |
+| 0101 29 91 | Cavalli vivi (esclusi i riproduttori di razza pura e gli animali destinati alla macellazione) (in numero di capi) | 0.00 | 100 capi |
+| 0204 50 10 | Carni caprine, fresche, refrigerate o congelate | 40.00 | 100 |
+| 0207 14 81 | Petti di galli e di galline delle specie domestiche, congelati | 15.00 | 2 100 |
+| 0207 14 91 | Pezzi e frattaglie commestibili di galli e di galline delle specie domestiche, compresi i fegati (esclusi i petti), congelati | 15.00 | 1 200 |
+| 0207 27 81 | Petti di tacchini e di tacchine delle specie domestiche, congelati | 15.00 | 800 |
+| 0207 27 91 | Pezzi e frattaglie commestibili di tacchini e di tacchine delle specie domestiche, compresi i fegati (esclusi i petti), congelati | 15.00 | 600 |
+| 0207 42 10 | Anatre delle specie domestiche, intere, congelate | 15.00 | 700 |
+|  | Fegati grassi di anatre o di oche delle specie domestiche, freschi o refrigerati |  |  |
+| 0207 43 00 | – di anatre |  |  |
+| 0207 53 00 | – di oche | [tab] 9.50 | [tab] 20 |
+|  | Pezzi e frattaglie commestibili di anatre, di oche o di faraone delle specie domestiche, congelati (esclusi i fegati grassi) |  |  |
+| 0207 45 91 | – di anatre |  |  |
+| 0207 55 91 | – di oche |  |  |
+| 0207 60 91 | – di faraone | [tab]15.00 | [tab] 100 |
+| 0208 10 00 | Carni e frattaglie commestibili di conigli o lepri, fresche, refrigerate o congelate | 11.00 | 1 700 |
 | 0208 90 10 | Carni e frattaglie commestibili di selvaggina, fresche, refrigerate o congelate (escluse quelle di lepri e di cinghiali) | 0.00 | 100 |
-| ex 0210 11 91 | Prosciutti e loro pezzi, non disossati, della specie suina (non di cinghiale), salati o in salamoia, secchi o affumicati | esente | 1 000<sup>1</sup> |
-| ex 0210 19 91 | Pezzo di cotoletta disossato, in salamoia e affumicato | esente |  |
-| 0210 20 10 | Carni secche della specie bovina | esente | 200<sup>2</sup> |
-| ex 0407 00 10 | Uova di volatili, in guscio, fresche, conservate o cotte | 47.— | 150 |
-| ex 0409 00 00 | Miele naturale di acacia | 8.— | 200 |
-| ex 0409 00 00 | Miele naturale diverso da quello di acacia | 26.— | 50 |
-| 0602 10 00 | Talee senza radici e marze | esente | illimitato |
-|  | Piantimi in forma di portinnesto di frutta a granella (ottenuti da semi o da moltipliScazione vegetativa): | esente | <sup>3</sup> |
+| ex 0210 11 91 | Prosciutti e loro pezzi, non disossati, della specie suina (non di cinghiale), salati o in salamoia, secchi o affumicati |  |  |
+| ex 0210 19 91 | Prosciutti e loro pezzi, disossati, della specie suina (non di cinghiale), salati o in salamoia, secchi o affumicati | 0.00 | 1 000 (1) |
+| 0210 20 10 | Carni secche della specie bovina | 0.00 | 200 (2) |
+|  | Uova di volatili, da consumo, in guscio |  |  |
+| ex 0407 21 10 | – di galline della specie Gallus domesticus, fresche |  |  |
+| ex 0407 29 10 | – altre, fresche |  |  |
+| ex 0407 90 10 | – altre, conservate o cotte | 47.00 | 150 |
+| ex 0409 00 00 | Miele naturale di acacia | 8.00 | 200 |
+| ex 0409 00 00 | Miele naturale diverso da quello di acacia | 26.00 | 50 |
+| 0602 10 00 | Talee senza radici e marze | 0.00 | illimitato |
+|  | Piantimi in forma di portinnesto di frutta a granella (ottenuti da semi o da moltiplicazione vegetativa): |  |  |
 | 0602 20 11 | – innestati, con radici nude |  |  |
 | 0602 20 19 | – innestati, con zolla |  |  |
 | 0602 20 21 | – non innestati, con radici nude |  |  |
-| 0602 20 29 | – non innestati, con zolla |  |  |
-|  | Piantimi in forma di portinnesto di frutta a nocciolo (ottenuti da semi o da moltiplicazione vegetativa): | esente | <sup>3</sup> |
+| 0602 20 29 | – non innestati, con zolla | 0.00 | (3) |
+|  | Piantimi in forma di portinnesto di frutta a nocciolo (ottenuti da semi o da moltiplicazione vegetativa): |  |  |
 | 0602 20 31 | – innestati, con radici nude |  |  |
 | 0602 20 39 | – innestati, con zolla |  |  |
 | 0602 20 41 | – non innestati, con radici nude |  |  |
-| 0602 20 49 | – non innestati, con zolla |  |  |
-|  | Piantimi diversi da quelli in forma di portin-nesto di frutta a granella o a nocciolo (ottenuti da semi o da moltiplicazione vegetativa), da frutta commestibile: | esente | illimitato |
+| 0602 20 49 | – non innestati, con zolla | 0.00 | (3) |
+|  | Piantimi diversi da quelli in forma di portinnesto di frutta a granella o a nocciolo (ottenuti da semi o da moltiplicazione vegetativa), da frutta commestibile: |  |  |
 | 0602 20 51 | – con radici nude |  |  |
-| 0602 20 59 | – altri |  |  |
-|  | Alberi, arbusti, arboscelli e cespugli, da frutta commestibile, con radici nude: | esente | <sup>3</sup> |
+| 0602 20 59 | – altri | 0.00 | illimitato |
+|  | Alberi, arbusti, arboscelli e cespugli, da frutta commestibile, con radici nude: |  |  |
 | 0602 20 71 | – di frutta a granella |  |  |
-| 0602 20 72 | – di frutta a nocciolo |  |  |
-| 0602 20 79 | – altri | esente | illimitato |
-|  | Alberi, arbusti, arboscelli e cespugli, da frutta commestibile, con zolla: | esente | <sup>3</sup> |
+| 0602 20 72 | – di frutta a nocciolo | 0.00 | (3) |
+| 0602 20 79 | – altri | 0.00 | illimitato |
+|  | Alberi, arbusti, arboscelli e cespugli, da frutta commestibile, con zolla: |  |  |
 | 0602 20 81 | – di frutta a granella |  |  |
-| 0602 20 82 | – di frutta a nocciolo |  |  |
-| 0602 20 89 | – altri | esente | illimitato |
-| 0602 30 00 | Rododendri e azalee, anche innestati | esente | illimitato |
-|  | Rosai, anche innestati: | esente | illimitato |
+| 0602 20 82 | – di frutta a nocciolo | 0.00 | (3) |
+| 0602 20 89 | – altri | 0.00 | illimitato |
+| 0602 30 00 | Rododendri e azalee, anche innestati | 0.00 | illimitato |
+|  | Rosai, anche innestati: |  |  |
 | 0602 40 10 | – rosai silvestri e alberetti di rosai selvatici |  |  |
 |  | – altri: |  |  |
 | 0602 40 91 | – con radici nude |  |  |
-| 0602 40 99 | – altri, con zolla |  |  |
-|  | Piantimi (ottenuti da semi o da moltiplicazione vegetativa) di vegetali d’utilità; bianco di funghi (micelio): | esente | illimitato |
+| 0602 40 99 | – altri, con zolla | 0.00 | illimitato |
+|  | Piantimi (ottenuti da semi o da moltiplicazione vegetativa) di vegetali d’utilità; bianco di funghi (micelio): |  |  |
 | 0602 90 11 | – piantimi di ortaggi e manti erbosi in rotoli |  |  |
 | 0602 90 12 | – bianco di funghi (micelio) |  |  |
-| 0602 90 19 | – altri |  |  |
-|  | Altre piante vive (comprese le loro radici): | esente | illimitato |
+| 0602 90 19 | – altri | 0.00 | illimitato |
+|  | Altre piante vive (comprese le loro radici): |  |  |
 | 0602 90 91 | – con radici nude |  |  |
-| 0602 90 99 | – altre, con zolla |  |  |
-| 0603 11 10 | Rose, recise, per mazzi o per ornamento, fresche, dal 1° maggio al 25 ottobre | esente | 1 000 |
+| 0602 90 99 | – altre, con zolla | 0.00 | illimitato |
+| 0603 11 10 | Rose, recise, per mazzi o per ornamento, fresche, dal 1° maggio al 25 ottobre |  |  |
 | 0603 12 10 | Garofani, recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre |  |  |
 | 0603 13 10 | Orchidee, recise, per mazzi o per ornamento, fresche, dal 1° maggio al 25 ottobre |  |  |
 | 0603 14 10 | Crisantemi, recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre |  |  |
-|  | Fiori e boccioli di fiori (diversi da garofani, rose, orchidee e crisantemi), recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre: |  |  |
+| 0603 15 10 | Gigli (Lilium spp.), recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre |  |  |
+|  | Altri fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre: |  |  |
 | 0603 19 11 | – legnosi |  |  |
-| 0603 19 19 | – altri |  |  |
-| 0603 12 30 | Garofani, recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile | esente | illimitato |
+| 0603 19 18 | – – altri | 0.00 | 1 000 |
+| 0603 12 30 | Garofani, recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile | 0.00 | illimitato |
 | 0603 13 30 | Orchidee, recise, per mazzi o per ornamento, fresche, dal 26 ottobre al 30 aprile |  |  |
 | 0603 14 30 | Crisantemi, recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile |  |  |
+| 0603 15 30 | Gigli (Lilium spp.), recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile |  |  |
 | 0603 19 30 | Tulipani, recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile |  |  |
-|  | Fiori e boccioli di fiori (diversi da garofani, rose, orchidee e crisantemi), recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile: | esente | illimitato |
+|  | Altri fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi, dal 26 ottobre al 30 aprile: |  |  |
 | 0603 19 31 | – legnosi |  |  |
-| 0603 19 39 | – altri |  |  |
-|  | Pomodori, freschi o refrigerati: | esente | 10 000 |
-| 0702 00 10 | – pomodori ciliegia (cherry):– dal 21 ottobre al 30 aprile |  |  |
-| [tab]0702 00 20 | – pomodori peretti (di forma allungata):– dal 21 ottobre al 30 aprile |  |  |
-| [tab][tab]0702 00 30 | – altri pomodori, con diametro di 80 mm o più (pomodori carnosi):– dal 21 ottobre al 30 aprile |  |  |
-| 0702 00 90 | – altri:– dal 21 ottobre al 30 aprile |  |  |
-|  | Lattuga iceberg, senza corona: | esente | 2 000 |
-| 0705 11 11 | – dal 1° gennaio alla fine di febbraio |  |  |
-|  | [tab]Cicorie Witloofs, fresche o refrigerate: | esente | 2 000 |
-| 0705 21 10 | – dal 21 maggio al 30 settembre |  |  |
-| 0707 00 10 | Cetrioli per insalata, dal 21 ottobre al 14 aprile | 5.— | 200 |
-| 0707 00 30 | Cetrioli per conserva, di lunghezza superiore a 6 cm ma non eccedente 12 cm, freschi o refrigerati, dal 21 ottobre al 14 aprile | 5.— | 100 |
-| 0707 00 31 | Cetrioli per conserva, di lunghezza superiore a 6 cm ma non eccedente 12 cm, freschi o refrigerati, dal 15 aprile al 20 ottobre | 5.— | 2 100 |
+| 0603 19 38 | – altri | 0.00 | illimitato |
+|  | Pomodori, freschi o refrigerati: |  |  |
+| 0702 00 10 | pomodori ciliegia:– dal 21 ottobre al 30 aprile |  |  |
+| 0702 00 20 | pomodori Peretti (di forma allungata):– dal 21 ottobre al 30 aprile |  |  |
+| 0702 00 30 | altri pomodori, con diametro di 80 mm o più (pomodori carnosi):[tab]dal 21 ottobre al 30 aprile |  |  |
+| 0702 00 90 | altri:[tab]dal 21 ottobre al 30 aprile | 0.00 | 10 000 |
+|  | Lattuga iceberg, senza corona: |  |  |
+| 0705 11 11 | – dal 1° gennaio alla fine di febbraio | 0.00 | 2 000 |
+|  | Cicorie Witloofs, fresche o refrigerate: |  |  |
+| 0705 21 10 | – dal 21 maggio al 30 settembre | 0.00 | 2 000 |
+| 0707 00 10 | Cetrioli e cetriolini, dal 21 ottobre al 14 aprile | 5.00 | 200 |
+| 0707 00 30 | Cetrioli per conserva, di lunghezza > 6 cm ma ≤ 12 cm, freschi o refrigerati, dal 21 ottobre al 14 aprile | 5.00 | 100 |
+| 0707 00 31 | Cetrioli per conserva, di lunghezza > 6 cm ma ≤ 12 cm, freschi o refrigerati, dal 15 aprile al 20 ottobre | 5.00 | 2 100 |
 | 0707 00 50 | Cetriolini, freschi o refrigerati | 3.50 | 800 |
-|  | Melanzane, fresche o refrigerate: | esente | 1 000 |
-| 0709 30 10 | – dal 16 ottobre al 31 maggio |  |  |
-| 0709 51 000709 59 00 | Funghi, freschi o refrigerati, del genere *Agaricus*o altri, esclusi i tartufi | esente | illimitato |
-|  | Peperoni, freschi o refrigerati: | 2.50 | illimitato |
-| 0709 60 11 | – dal 1° novembre al 31 marzo |  |  |
-| 0709 60 12 | Peperoni, freschi o refrigerati, dal 1° aprile al 31 ottobre | 5.— | 1 300 |
-|  | Zucchine (incluse le zucchine con fiore), fresche o refrigerate: | esente | 2 000 |
-| 0709 90 50 | – dal 31 ottobre al 19 aprile |  |  |
-| ex 0710 80 90 | Funghi, anche cotti in acqua o al vapore, congelati | esente | illimitato |
-| 0711 90 90 | Ortaggi o legumi e miscele di ortaggi o di legumi, temporaneamente conservati (p. es. con anidride solforosa o in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione), ma non atti per l’alimentazione nello stato in cui sono presentati | 0.00 | 150 |
+|  | Melanzane, fresche o refrigerate: |  |  |
+| 0709 30 10 | – dal 16 ottobre al 31 maggio | 0.00 | 1 000 |
+| 0709 51 000709 59 00 | Funghi, freschi o refrigerati, del genere Agaricus o altri, esclusi i tartufi | 0.00 | illimitato |
+|  | Peperoni, freschi o refrigerati: |  |  |
+| 0709 60 11 | – dal 1° novembre al 31 marzo | 2.50 | illimitato |
+| 0709 60 12 | Peperoni, freschi o refrigerati, dal 1° aprile al 31 ottobre | 5.00 | 1 300 |
+|  | Zucchine (incluse le zucchine con fiore), fresche o refrigerate: |  |  |
+| 0709 99 50 | – dal 31 ottobre al 19 aprile | 0.00 | 2 000 |
+| ex 0710 80 90 | Funghi, anche cotti in acqua o al vapore, congelati | 0.00 | illimitato |
+| 0711 90 90 | Ortaggi o legumi e miscele di ortaggi o di legumi, temporaneamente conservati (per esempio, con anidride solforosa o in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione), ma non atti per l’alimentazione nello stato in cui sono presentati | 0.00 | 150 |
 | 0712 20 00 | Cipolle, secche, anche tagliate in pezzi o a fette oppure tritate o polverizzate, ma non altrimenti preparate | 0.00 | 100 |
-| 0713 10 11 | Piselli (*Pisum sativum*), secchi, sgranati, in grani interi, non lavorati, per l’alimentazione di animali | Riduzione di 0.90 sul dazio applicato | 1 000 |
-| 0713 10 19 | Piselli (*Pisum sativum*), secchi, sgranati, in grani interi, non lavorati (esclusi quelli per l’alimentazione di animali, per usi tecnici o per la fabbricazione della birra) | 0.00 | 1 000 |
-|  | Nocciole (*Corylus*spp.), fresche o secche: | esente | illimitato |
+| 0713 10 11 | Piselli (Pisum sativum), secchi, sgranati, in grani interi, non lavorati, per l’alimentazione di animali | Riduzione di 0.90 CHF sul dazio applicato | 1 000 |
+| 0713 10 19 | Piselli (Pisum sativum), secchi, sgranati, in grani interi, non lavorati (esclusi quelli per l’alimentazione di animali, per usi tecnici o per la fabbricazione della birra) | 0.00 | 1 000 |
+|  | Nocciole (Corylus spp.), fresche o secche: |  |  |
 | 0802 21 90 | – con guscio, diverse da quelle per l’alimentazione di animali o per la fabbricazione di oli |  |  |
-| 0802 22 90 | – con guscio, diverse da quelle per l’alimentazione di animali o per la fabbricazione di oli |  |  |
-| 0802 32 90 | Noci | esente | 100 |
-| ex 0802 90 90 | Pinoli, freschi o secchi | esente | illimitato |
-| 0805 10 00 | Arance, fresche o secche | esente | illimitato |
-| 0805 20 00 | Mandarini (compresi i tangerini e i satsuma); clementine, wilkings e simili ibridi di agrumi, freschi o secchi | esente | illimitato |
-| 0807 11 00 | Cocomeri, freschi | esente | illimitato |
-| 0807 19 00 | Meloni, freschi, diversi dai cocomeri | esente | illimitato |
-|  | Albicocche, fresche, in imballaggio aperto: | esente | 2 100 |
+| 0802 22 90 | – senza guscio, diverse da quelle per l’alimentazione di animali o per la fabbricazione di oli | 0.00 | illimitato |
+| 0802 32 90 | Frutta a guscio | 0.00 | 100 |
+| ex 0802 90 90 | Pinoli, freschi o secchi | 0.00 | illimitato |
+| 0805 10 00 | Arance, fresche o secche | 0.00 | illimitato |
+|  | Mandarini (compresi i tangerini e i satsuma); clementine, wilkings e simili ibridi di agrumi, freschi o secchi |  |  |
+| 0805 21 00 | mandarini (compresi i tangerini e i satsuma) | 0.00 | illimitato |
+| 0805 22 00 | clementine | 0.00 | illimitato |
+| 0805 29 00 | altri | 0.00 | illimitato |
+| 0807 11 00 | Cocomeri, freschi | 0.00 | illimitato |
+| 0807 19 00 | Meloni, freschi, diversi dai cocomeri | 0.00 | illimitato |
+|  | Albicocche, fresche, in imballaggio aperto: |  |  |
 | 0809 10 11 | – dal 1° settembre al 30 giugno |  |  |
-| [tab]0809 10 91 | in altro imballaggio:– dal 1° settembre al 30 giugno |  |  |
+| 0809 10 91 | in altro imballaggio:– dal 1° settembre al 30 giugno | 0.00 | 2 100 |
 | 0809 40 13 | Prugne fresche, in imballaggio aperto, dal 1° luglio al 30 settembre | 0.00 | 600 |
-| 0810 10 10 | Fragole, fresche, dal 1° settembre al 14 maggio | esente | 10 000 |
+| 0810 10 10 | Fragole, fresche, dal 1° settembre al 14 maggio | 0.00 | 10 000 |
 | 0810 10 11 | Fragole, fresche, dal 15 maggio al 31 agosto | 0.00 | 200 |
 | 0810 20 11 | Lamponi, freschi, dal 1° giugno al 14 settembre | 0.00 | 250 |
-| 0810 50 00 | Kiwi, freschi | esente | illimitato |
-| ex 0811 10 00 | Fragole, anche cotte in acqua o al vapore, congelate, senza aggiunta di zuccheri o di altri dolcificanti, all’ingrosso, destinate alla lavorazione industriale | 10.— | 1 000 |
-| ex 0811 20 90 | Lamponi, more di rovo o di gelso, more‑lamponi, ribes a grappoli e uva spina, anche cotti in acqua o al vapore, congelati, senza aggiunta di zuccheri o di altri dolcificanti, all’ingrosso, destinati alla lavorazione industriale | 10.— | 1 200 |
+| 0810 50 00 | Kiwi, freschi | 0.00 | illimitato |
+| ex 0811 10 00 | Fragole, anche cotte in acqua o al vapore, congelate, senza aggiunta di zuccheri o di altri dolcificanti, non presentate in imballaggi per la vendita al minuto, destinate alla lavorazione industriale | 10.00 | 1 000 |
+| ex 0811 20 90 | Lamponi, more di rovo o di gelso, more-lamponi, ribes a grappoli e uva spina, anche cotti in acqua o al vapore, congelati, senza aggiunta di zuccheri o di altri dolcificanti, non presentati in imballaggi per la vendita al minuto, destinati alla lavorazione industriale | 10.00 | 1 200 |
 | 0811 90 10 | Mirtilli, anche cotti in acqua o al vapore, congelati, anche con aggiunta di zuccheri o di altri dolcificanti | 0.00 | 200 |
-| 0811 90 90 | Frutta commestibili, anche cotte in acqua o al vapore, congelate, anche con aggiunta di zuccheri o di altri dolcificanti (esclusi fragole, lamponi, more di rovo o di gelso, more‑lamponi, ribes a grappoli, uva spina, mirtilli e frutta tropicali) | 0.00 | 1 000 |
-| 0904 20 90 | Pimenti del genere *Capsicum*o del genere *Pimenta*, essiccati, tritati o polverizzati, lavorati | 0.00 | 150 |
-| 0910 20 00 | Zafferano | esente | illimitato |
-| 1001 90 60 | Frumento e frumento segalato (escluso il frumento duro), denaturati, per l’alimentazione animale | Riduzione di 0.60 sul dazio applicato | 50 000 |
-| 1005 90 30 | Granturco per l’alimentazione animale | Riduzione di 0.50 sul dazio applicato | 13 000 |
+| 0811 90 90 | Frutta commestibile, anche cotta in acqua o al vapore, congelata, anche con aggiunta di zuccheri o di altri dolcificanti (esclusi fragole, lamponi, more di rovo o di gelso, more-lamponi, ribes a grappoli, uva spina, mirtilli e frutta tropicale) | 0.00 | 1 000 |
+| 0904 22 00 | Pimenti del genere *Capsicum* o del genere *Pimenta*, essiccati, tritati o polverizzati | 0.00 | 150 |
+| 0910 20 00 | Zafferano | 0.00 | illimitato |
+|  | Frumento e frumento segalato (escluso il frumento duro), per l’alimentazione animale |  |  |
+| 1001 99 31 | – contenenti altri cereali del capitolo 10 |  |  |
+| 1001 99 39 | – altri | Riduzione di 0.60 CHF sul dazio applicato | 50 000 |
+|  | Granturco per l’alimentazione animale |  |  |
+| 1005 90 31 | – contenente altri cereali del capitolo 10 |  |  |
+| 1005 90 39 | – altri | Riduzione di 0.50 CHF sul dazio applicato | 13 000 |
 |  | Olio d’oliva, vergine, non per l’alimentazione animale: |  |  |
-| 1509 10 91 | – in recipienti di vetro di capacità non eccedente 2 l | 60.60<sup>4</sup> | illimitato |
-| 1509 10 99 | – in recipienti di vetro di capacità eccedente 2 l, o in altri recipienti | 86.70<sup>4</sup> | illimitato |
+| 1509 10 91 | – in recipienti di vetro di capacità non eccedente 2 l | 60.60 (4) | illimitato |
+| 1509 10 99 | – in recipienti di vetro di capacità eccedente 2 l, o in altri recipienti | 86.70 (4) | illimitato |
 |  | Olio di oliva e sue frazioni, anche raffinati, ma non modificati chimicamente, non per l’alimentazione animale: |  |  |
-| 1509 90 91 | – in recipienti di vetro di capacità non eccedente 2 l | 60.60<sup>4</sup> | illimitato |
-| 1509 90 99 | – in recipienti di vetro di capacità eccedente 2 l, o in altri recipienti | 86.70<sup>4</sup> | illimitato |
-| ex 0210 19 91 | Prosciutti, in salamoia, disossati, insaccati in vescica o in budello artificiale | esente | 3 715 |
-| ex 0210 19 91 | Pezzo di cotoletta disossato, affumicato |  |  |
-| 1601 00 111601 00 21 | Salsicce, salami e prodotti simili, di carne, di frattaglie o di sangue; preparazioni alimentari a base di tali prodotti di animali delle rubriche da 0101 a 0104, esclusi i cinghiali |  |  |
-| ex 0210 19 91ex 1602 49 10 | Collo di maiale, seccato all’aria, insaporito o non, intero, in pezzi o a fette sottili |  |  |
+| 1509 90 91 | – in recipienti di vetro di capacità non eccedente 2 l | 60.60 (4) | illimitato |
+| 1509 90 99 | – in recipienti di vetro di capacità eccedente 2 l, o in altri recipienti | 86.70 (4) | illimitato |
+| ex 0210 19 91 | Prosciutti, in salamoia, disossati, insaccati in vescica o in budello artificiale («jambon en vessie») |  |  |
+| ex 0210 19 91 | Pezzo di cotoletta disossato, affumicato («jambon saumoné») |  |  |
+| ex 0210 19 91ex 1602 49 10 | Collo di maiale, seccato all’aria, insaporito o non, intero, in pezzi o a fette sottili («coppa») |  |  |
+| 1601 00 111601 00 21 | Salsicce, salami e prodotti simili, di carne, di frattaglie o di sangue; preparazioni alimentari a base di tali prodotti di animali delle rubriche da 0101 a 0104, esclusi i cinghiali | 0.00 | 3 715 |
 |  | Pomodori, interi o in pezzi, preparati o conservati, ma non nell’aceto o nell’acido acetico: |  |  |
-| 2002 10 102002 10 20 | – in recipienti eccedenti 5 kg– in recipienti non eccedenti 5 kg | 2.50 4.50 | illimitato illimitato |
-|  | Pomodori preparati o conservati, ma non nell’aceto o nell’acido acetico, diversi da quelli interi o in pezzi: | esente | illimitato |
-| 2002 90 10 | – in recipienti eccedenti 5 kg |  |  |
-| 2002 90 21 | Polpe, puree e concentrati di pomodori, in recipienti ermeticamente chiusi, aventi tenore, in peso, di estratto secco di 25 % o più, composti di pomodori e acqua, con o senza aggiunta di sale o altre sostanze di condimento, in recipienti non eccedenti 5 kg | esente | illimitato |
-| 2002 90 29 | Pomodori preparati o conservati, ma non nell’aceto o nell’acido acetico, diversi da quelli interi o in pezzi e diversi da polpe, puree e concentrati di pomodori: | esente | illimitato |
-|  | – in recipienti non eccedenti 5 kg |  |  |
-| 2003 10 00 | Funghi del genere *Agaricus*, preparati o conservati ma non nell’aceto o acido acetico | 0.00 | 1 700 |
+| 2002 10 102002 10 20 | in recipienti eccedenti 5 kg in recipienti non eccedenti 5 kg | 2.50 4.50 | illimitato illimitato |
+|  | Pomodori preparati o conservati, ma non nell’aceto o nell’acido acetico, diversi da quelli interi o in pezzi: |  |  |
+| 2002 90 10 | – in recipienti eccedenti 5 kg | 0.00 | illimitato |
+| 2002 90 21 | Polpe, puree e concentrati di pomodori, in recipienti ermeticamente chiusi, aventi tenore, in peso, di estratto secco di 25 % o più, composti di pomodori e acqua, con o senza aggiunta di sale o altre sostanze di condimento, in recipienti non eccedenti 5 kg | 0.00 | illimitato |
+| 2002 90 29 | Pomodori preparati o conservati, ma non nell’aceto o nell’acido acetico, diversi da quelli interi o in pezzi e diversi da polpe, puree e concentrati di pomodori: |  |  |
+|  | – in recipienti non eccedenti 5 kg | 0.00 | illimitato |
+| 2003 10 00 | Funghi del genere Agaricus, preparati o conservati ma non nell’aceto o acido acetico | 0.00 | 1 700 |
 |  | Carciofi preparati o conservati, ma non nell’aceto o nell’acido acetico, congelati, diversi dai prodotti della voce 2006: |  |  |
 | ex 2004 90 18 | – in recipienti eccedenti 5 kg | 17.50 | illimitato |
 | ex 2004 90 49 | – in recipienti non eccedenti 5 kg | 24.50 | illimitato |
-|  | Asparagi preparati o conservati, ma non nell’aceto o nell’acido acetico, non congelati, diversi dai prodotti della voce 2006: | esente | illimitato |
-| 2005 60 10 | – in recipienti eccedenti 5 kg |  |  |
-| 2005 60 90 | – in recipienti non eccedenti 5 kg |  |  |
-|  | Olive preparate o conservate, ma non nell’aceto o nell’acido acetico, non congelate, diverse dai prodotti della voce 2006: | esente | illimitato |
+|  | Asparagi preparati o conservati, ma non nell’aceto o nell’acido acetico, non congelati, diversi dai prodotti della voce 2006: |  |  |
+| 2005 60 10 | [tab]– in recipienti eccedenti 5 kg |  |  |
+| 2005 60 90 | [tab]– in recipienti non eccedenti 5 kg | 0.00 | illimitato |
+|  | Olive preparate o conservate, ma non nell’aceto o nell’acido acetico, non congelate, diverse dai prodotti della voce 2006: |  |  |
 | 2005 70 10 | – in recipienti eccedenti 5 kg |  |  |
-| 2005 70 90 | – in recipienti non eccedenti 5 kg |  |  |
-|  | Capperi e carciofi preparati o conservati, ma non nell’aceto o nell’acido acetico, non congelati, diversi dai prodotti della voce 2006: |  |  |
+| 2005 70 90 | – in recipienti non eccedenti 5 kg | 0.00 | illimitato |
+|  | Capperi e carciofi preparati o conservati, ma non nell’aceto o nell’acido acetico, non congelati, diversi dai prodotti della voce 2006 |  |  |
 | ex 2005 99 11 | – in recipienti eccedenti 5 kg | 17.50 | illimitato |
 | ex 2005 99 41 | – in recipienti non eccedenti 5 kg | 24.50 | illimitato |
-| 2008 30 90 | Agrumi, altrimenti preparati o conservati, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominati né compresi altrove | esente | illimitato |
-| 2008 50 10 | Polpe di albicocche, altrimenti preparate o conservate, senza aggiunta di zuccheri o di altri dolcificanti, non nominate né comprese altrove | 10.— | illimitato |
-| 2008 50 90 | Albicocche, altrimenti preparate o conservate, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né comprese altrove | 15.— | illimitato |
-| 2008 70 10 | Polpe di pesche, altrimenti preparate o conservate, senza aggiunta di zuccheri o di altri dolcificanti, non nominate né comprese altrove | esente | illimitato |
-| 2008 70 90 | Pesche, altrimenti preparate o conservate, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né comprese altrove | esente | illimitato |
+| 2008 30 90 | Agrumi, altrimenti preparati o conservati, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominati né compresi altrove | 0.00 | illimitato |
+| 2008 50 10 | Polpe di albicocche, altrimenti preparate o conservate, senza aggiunta di zuccheri o di altri dolcificanti, non nominate né comprese altrove | 10.00 | illimitato |
+| 2008 50 90 | Albicocche, altrimenti preparate o conservate, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né comprese altrove | 15.00 | illimitato |
+| 2008 70 10 | Polpe di pesche, altrimenti preparate o conservate, senza aggiunta di zuccheri o di altri dolcificanti, non nominate né comprese altrove | 0.00 | illimitato |
+| 2008 70 90 | Pesche, altrimenti preparate o conservate, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né comprese altrove | 0.00 | illimitato |
 |  | Succhi di agrumi diversi dall’arancia e dal pompelmo o dal pomelo, non fermentati, senza aggiunta di alcole: |  |  |
-| ex 2009 39 19 | – senza aggiunta di zuccheri o di altri dolcificanti, concentrati | 6.— | illimitato |
-| ex 2009 39 20 | – con aggiunta di zuccheri o di altri dolcificanti, concentrati | 14.— | illimitato |
+| ex 2009 39 19 | – senza aggiunta di zuccheri o di altri dolcificanti, concentrati | 6.00 | illimitato |
+| ex 2009 39 20 | – con aggiunta di zuccheri o di altri dolcificanti, concentrati | 14.00 | illimitato |
 |  | Vini dolci, specialità e mistelle, in recipienti di capacità: |  |  |
-| 2204 21 50 | – non eccedente 2 l<sup>5</sup> | 8.50 | illimitato |
-| 2204 29 50 | – eccedente 2 l<sup>5</sup> | 8.50 | illimitato |
-| ex 2204 21 50 | Vino di Porto, in recipienti di capacità non eccedente 2 l, secondo la descrizione<sup>6</sup> | esente | 1 000 hl |
-| ex 2204 21 21 | Retsina (vino bianco greco), in recipienti di capacità non eccedente 2 l, secondo la descrizione<sup>7</sup> | esente | 500 hl |
-|  | Retsina (vino bianco greco), in recipienti di capacità eccedente 2 l, secondo la descrizione<sup>7</sup>, con titolo alcolometrico volumico: |  |  |
-| ex 2204 29 21 | – eccedente 13 % vol. |  |  |
-| ex 2204 29 22 | – non eccedente 13 % vol. |  |  |
-| <sup>1</sup> Ivi comprese 480 t per i prosciutti di Parma e di San Daniele, in base allo scambio di lettere tra la Svizzera e la CE del 25 gennaio 1972. |  |  |  |
-| <sup>2</sup> Ivi comprese 170 t di Bresaola, in base allo scambio di lettere tra la Svizzera e la CE del 25 gennaio 1972. |  |  |  |
-| <sup>3</sup> Entro i limiti di un contingente annuo globale di 60 000 piante. |  |  |  |
-| <sup>4</sup> Ivi compreso il contributo al fondo di garanzia per lo stoccaggio obbligatorio. |  |  |  |
-| <sup>5</sup> Riguarda solo i prodotti ai sensi dell’allegato 7 dell’Accordo. |  |  |  |
-| <sup>6</sup> Descrizione: per «vino di Porto» si intende un vino di qualità prodotto nella regione determinata portoghese che reca tale nome ai sensi del regolamento (CE) n. 1493/1999. |  |  |  |
-| 7 Descrizione: per «retsina» si intende un vino da tavola ai sensi delle disposizioni comunitarie di cui all’allegato VII, sezione A, punto 2, del regolamento (CE) n. 1493/1999. |  |  |  |
+| 2204 21 50 | – non eccedente 2 l (5) | 8.50 | illimitato |
+| 2204 22 50 | – eccedente 2 l ma non eccedente 10 l (5) | 8.50 | illimitato |
+| 2204 29 60 | – eccedente 10 l (5) | 8.50 | illimitato |
+| ex 2204 21 50 | Vino di Porto, in recipienti di capacità non eccedente 2 l, secondo la descrizione (6) | 0.00 | 1 000 hl |
+|  | Retsina (vino bianco greco) secondo la descrizione (7) |  |  |
+| ex 2204 21 21 | – in recipienti di capacità non eccedente 2 l |  |  |
+|  | – in recipienti di capacità eccedente 2 l ma non eccedente 10 l, con titolo alcolometrico volumico: |  |  |
+| ex 2204 22 21 | – – eccedente 13 % vol. |  |  |
+| ex 2204 22 22 | – – non eccedente 13 % vol. |  |  |
+|  | – in recipienti di capacità eccedente 10 l, con titolo alcolometrico volumico: |  |  |
+| ex 2204 29 23 | – – eccedente 13 % vol. |  |  |
+| ex 2204 29 24 | – – non eccedente 13 % vol. | 0.00 | 500 hl |
+|  | Alimenti per cani e gatti destinati alla vendita al minuto in recipienti chiusi ermeticamente; |  |  |
+| 2309 10 21 | – contenenti latte in polvere o siero di latte |  |  |
+| 2309 10 29 | – altri | 0.00 | 6 000 (8) |
+| (1) Ivi comprese 480 t per i prosciutti di Parma e di San Daniele, in base allo scambio di lettere tra la Svizzera e la CE del 25 gennaio 1972.(2) Ivi comprese 170 t di Bresaola, in base allo scambio di lettere tra la Svizzera e la CE del 25 gennaio 1972.(3) Entro i limiti di un contingente annuo globale di 60 000 piante.(4) Ivi compreso il contributo al fondo di garanzia per lo stoccaggio obbligatorio.(5) Riguarda solo i prodotti ai sensi dell’allegato 7 dell’Accordo.(6) Descrizione: per «vino di Porto» si intende un vino di qualità prodotto nella regione determinata portoghese che reca tale nome ai sensi del regolamento (CE) n. 1493/1999.(7) Descrizione: per «Retsina» si intende un vino da tavola ai sensi delle disposizioni comunitarie di cui all’allegato VII, sezione A, punto 2, del regolamento (CE) n. 1493/1999.(8) Concessione accordata dalla Svizzera alla Comunità europea in base allo scambio di lettere del 30 giugno 1996. |  |  |  |
 
 Allegato 2
 
-# Concessioni della Comunità
+# Concessioni dell’Unione europea
 
-La Comunità accorda, per i prodotti originari della Svizzera sotto indicati, le seguenti concessioni tariffarie, eventualmente entro i limiti di un quantitativo annuo stabilito:
+L’Unione europea accorda, per i prodotti originari della Svizzera sotto indicati, le seguenti concessioni tariffarie, eventualmente entro i limiti di un quantitativo annuo stabilito:
 
-| Codice NC | Designazione della merce | Dazio doganale applicabile (euro/100 kg peso netto) | Quantitativo annuo in peso netto (tonnellate) |
+| Codice NC | Designazione della merce | Dazio doganale applicabile (EUR/100 kg peso netto) | Quantitativo annuo in peso netto (t) |
 |---|---|---|---|
-| 0102 90 410102 90 490102 90 510102 90 590102 90 610102 90 690102 90 710102 90 79 | Animali vivi della specie bovina di peso superiore a 160 kg | 0.00 | 4 600 capi |
-| ex 0210 20 90 | Carni della specie bovina, disossate, secche | esente | 1 200 |
-| ex 0401 30 | Crema di latte, avente tenore, in peso, di materie grasse superiore a 6 % | esente | 2 000 |
+| 0102 29 410102 29 490102 29 510102 29 590102 29 610102 29 690102 29 910102 29 99ex 0102 39 10ex 0102 90 91 | Animali vivi della specie bovina di peso superiore a 160 kg | 0.00 | 4 600 capi |
+| ex 0210 20 90 | Carni della specie bovina, disossate, secche | 0.00 | 1 200 |
+| [tab]ex 0401 40 100401 40 900401 50 110401 50 190401 50 310401 50 390401 50 910401 50 99 | Crema di latte, avente tenore, in peso, di materie grasse superiore a 6 % | 0.00 | 2 000 |
 | 0403 10 | Iogurt |  |  |
-| 0402 29 11ex 0404 90 83 | Latte speciale, detto «per l’alimentazione dei bambini lattanti», in recipienti ermeticamente chiusi di contenuto netto inferiore o uguale a 500 g, avente tenore, in peso, di materie grasse superiore a 10 %<sup>1</sup> | 43.80 | illimitato |
-| 0602 | Altre piante vive (comprese le loro radici), talee e marze; bianco di funghi (micelio) | esente | illimitato |
-| 0603 11 000603 12 000603 13 000603 14 000603 19 | Fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi | esente | illimitato |
-| 0701 10 00 | Patate da semina, fresche o refrigerate | esente | 4 000 |
-| 0702 00 00 | Pomodori, freschi o refrigerati | esente<sup>2</sup> | 1 000 |
-| 0703 10 190703 90 00 | Cipolle, non da semina, porri e altri ortaggi agliacei, freschi o refrigerati | esente | 5 000 |
-| 0704 10 000704 90 | Cavoli, cavolfiori, cavoli ricci, cavoli rapa e simili prodotti commestibili, ad eccezione dei cavoletti di Bruxelles, freschi o refrigerati | esente | 5 500 |
-| 0705 | Lattughe (*Latuca sativa*) e cicorie (*Cich**o**rium*spp.), fresche o refrigerate | esente | 3 000 |
-| 0706 10 00 | Carote e navoni, freschi o refrigerati | esente | 5 000 |
-| 0706 90 100706 90 90 | Barbabietola da insalata, salsefrica o barba di becco, sedani-rapa, ravanelli e simili radici commestibili, ad eccezione del rafano (*Cochlearia armoracia*), freschi o refrigerati | esente | 3 000 |
-| 0707 00 05 | Cetrioli, freschi o refrigerati | esente<sup>2</sup> | 1 000 |
-| 0708 20 00 | Fagioli (*Vigna*spp., *Phaseolus*spp.), freschi o refrigerati | esente | 1 000 |
-| 0709 30 00 | Melanzane, fresche o refrigerate | esente | 500 |
-| 0709 40 00 | Sedani, esclusi i sedani-rapa, freschi o refrigerati | esente | 500 |
-| 0709 51 000709 59 | Funghi e tartufi, freschi o refrigerati | esente | illimitato |
-| 0709 70 00 | Spinaci, tetragonie (spinaci della Nuova Zelanda) e atreplici (bietoloni rossi o dei giardini), freschi o refrigerati | esente | 1 000 |
-| 0709 90 10 | Insalate, fresche o refrigerate, diverse dalle lattughe (*Lactuca sativa*) e dalle cicorie (*C**i**chorium*spp.) | esente | 1 000 |
-| 0709 90 20 | Bietole da costa e cardi | esente | 300 |
-| 0709 90 50 | Finocchi, freschi o refrigerati | esente | 1 000 |
-| 0709 90 70 | Zucchine, fresche o refrigerate | esente<sup>2</sup> | 1 000 |
-| 0709 90 90 | Altri ortaggi, freschi o refrigerati | esente | 1 000 |
-| 0710 80 610710 80 69 | Funghi, anche cotti in acqua o al vapore, congelati | esente | illimitato |
-| 0712 90 | Ortaggi o legumi, secchi, anche tagliati in pezzi o a fette, oppure tritati o polverizzati, anche ottenuti da ortaggi o legumi precedentemente cotti, ma non altrimenti preparati, esclusi cipolle, funghi e tartufi | esente | illimitato |
-| ex 0808 10 80 | Mele, diverse dalle mele da sidro, fresche | esente<sup>2</sup> | 3 000 |
-| 0808 20 | Pere e cotogne, fresche | esente<sup>2</sup> | 3 000 |
-| 0809 10 00 | Albicocche, fresche | esente<sup>2</sup> | 500 |
-| 0809 20 95 | Ciliegie, diverse dalle ciliegie acide (*Prunus cerasus*), fresche | esente<sup>2</sup> | 1 500<sup>3</sup> |
-| 0809 40 | Prugne e prugnole, fresche | esente<sup>2</sup> | 1 000 |
-| 0810 10 00 | Fragole | esente | 200 |
-| 0810 20 10 | Lamponi, freschi | esente | 100 |
-| 0810 20 90 | More di rovo o di gelso e more-lamponi, fresche | esente | 100 |
-| 1106 30 10 | Farine, semolini e polveri di banane | esente | 5 |
-| 1106 30 90 | Farine, semolini e polveri di altre frutta del capitolo 8 | esente | illimitato |
-| ex 0210 19 50 | Prosciutti, in salamoia, disossati, insaccati in vescica o in budello artificiale | esente | 1 900 |
+| 0402 29 11ex 0404 90 83 | Latte speciale, detto «per l’alimentazione dei bambini lattanti», in recipienti ermeticamente chiusi di contenuto netto inferiore o uguale a 500 g, avente tenore, in peso, di materie grasse superiore a 10 % (1) | 43.80 | illimitato |
+| 0602 | Altre piante vive (comprese le loro radici), talee e marze; bianco di funghi (micelio) | 0.00 | illimitato |
+| 0603 11 000603 12 000603 13 000603 14 000603 15 000603 19 | Fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi | 0.00 | illimitato |
+| 0701 10 00 | Patate, da semina, fresche o refrigerate | 0.00 | 4 000 |
+| 0702 00 00 | Pomodori, freschi o refrigerati | 0.00 (2) | 1 000 |
+| 0703 10 190703 90 00 | Cipolle, non da semina Porri ed altri ortaggi agliacei, freschi o refrigerati | 0.00 | 5 000 |
+| 0704 10 000704 90 | Cavoli, cavolfiori, cavoli ricci, cavoli rapa e simili prodotti commestibili, ad eccezione dei cavoletti di Bruxelles, freschi o refrigerati | 0.00 | 5 500 |
+| 0705 | Lattughe (Latuca sativa) e cicorie (Cichorium spp.), fresche o refrigerate | 0.00 | 3 000 |
+| 0706 10 00 | Carote e navoni, freschi o refrigerati | 0.00 | 5 000 |
+| 0706 90 100706 90 90 | Barbabietola da insalata, salsefrica o barba di becco, sedani-rapa, ravanelli e simili radici commestibili, ad eccezione del rafano (Cochlearia armoracia), freschi o refrigerati | 0.00 | 3 000 |
+| 0707 00 05 | Cetrioli, freschi o refrigerati | 0.00 (2) | 1 000 |
+| 0708 20 00 | Fagioli (Vigna spp., Phaseolus spp.), freschi o refrigerati | 0.00 | 1 000 |
+| 0709 30 00 | Melanzane, fresche o refrigerate | 0.00 | 500 |
+| 0709 40 00 | Sedani, esclusi i sedani-rapa, freschi o refrigerati | 0.00 | 500 |
+| 0709 51 000709 59 | Funghi e tartufi, freschi o refrigerati | 0.00 | illimitato |
+| 0709 70 00 | Spinaci, tetragonie (spinaci della Nuova Zelanda) e atreplici (bietoloni rossi o dei giardini), freschi o refrigerati | 0.00 | 1 000 |
+| 0709 99 10 | Insalate, diverse dalle lattughe (Lactuca sativa) e dalle cicorie (Cichorium spp.), fresche o refrigerate | 0.00 | 1 000 |
+| 0709 99 20 | Bietole da costa e cardi, freschi o refrigerati | 0.00 | 300 |
+| 0709 99 50 | Finocchi, freschi o refrigerati | 0.00 | 1 000 |
+| 0709 93 10 | Zucchine, fresche o refrigerate | 0.00 (2) | 1 000 |
+| 0709 93 900709 99 90 | Altri ortaggi, freschi o refrigerati | 0.00 | 1 000 |
+| 0710 80 610710 80 69 | Funghi, anche cotti in acqua o al vapore, congelati | 0.00 | illimitato |
+| 0712 90 | Ortaggi o legumi, secchi, anche tagliati in pezzi o a fette, oppure tritati o polverizzati, anche ottenuti da ortaggi o legumi precedentemente cotti, ma non altrimenti preparati, esclusi cipolle, funghi e tartufi | 0.00 | illimitato |
+| ex 0808 10 80 | Mele, diverse dalle mele da sidro, fresche | 0.00 (2) | 3 000 |
+| 0808 300808 40 | Pere, fresche, e cotogne, fresche | 0.00 (2) | 3 000 |
+| 0809 10 00 | Albicocche, fresche | 0.00 (2) | 500 |
+| 0809 29 00 | Ciliegie, diverse dalle ciliegie acide (Prunus cerasus), fresche | 0.00 (2) | 1 500 (3) |
+| 0809 40 | Prugne e prugnole, fresche | 0.00 (2) | 1 000 |
+| 0810 10 00 | Fragole | 0.00 | 200 |
+| 0810 20 10 | Lamponi, freschi | 0.00 | 100 |
+| 0810 20 90 | More di rovo o di gelso e more-lamponi, fresche | 0.00 | 100 |
+| 1106 30 10 | Farine, semolini e polveri di banane | 0.00 | 5 |
+| 1106 30 90 | Farine, semolini e polveri di altra frutta del capitolo 8 | 0.00 | illimitato |
+| ex 0210 19 50 | Prosciutti, in salamoia, disossati, insaccati in vescica o in budello artificiale | 0.00 | 1 900 |
 | ex 0210 19 81 | Pezzo di cotoletta disossato, affumicato |  |  |
-| ex 1601 00 | Salsicce, salami e prodotti simili, di carne, di frattaglie o di sangue; preparazioni alimentari a base di tali prodotti di animali delle rubriche da 0101 a 0104, esclusi i cinghiali |  |  |
 | ex 0210 19 81ex 1602 49 19 | Collo di maiale, seccato all’aria, insaporito o non, intero, in pezzi o a fette sottili |  |  |
-| ex 2002 90 91ex 2002 90 99 | Polveri di pomodori, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| 2003 90 00 | Funghi, esclusi quelli del genere *Agaricus*, preparati o conservati ma non nell’aceto o acido acetico | esente | illimitato |
-| 0710 10 00 | Patate, anche cotte in acqua o al vapore, congelate | esente | 3 000 |
-| 2004 10 102004 10 99 | Patate preparate o conservate ma non nell’aceto o acido acetico, congelate, diverse dai prodotti della voce 2006, ad eccezione della farina, semolino o fiocchi |  |  |
-| 2005 20 80 | Patate preparate o conservate, ma non nell’aceto o nell’acido acetico, non congelate, diverse dai prodotti della voce 2006, escluse le preparazioni sotto forma di farina, semolino o fiocchi e le preparazioni sotto forma di fette sottili, fritte, anche salate o aromatizzate, in imballaggi ermeticamente chiusi, atte per l’alimentazione nello stato in cui sono presentate |  |  |
-| ex 2005 91 00ex 2005 99 | Polveri preparate di ortaggi e legumi e delle relative miscele, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| ex 2008 30 | Fiocchi e polveri di agrumi, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| ex 2008 40 | Fiocchi e polveri di pere, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| ex 2008 50 | Fiocchi e polveri di albicocche, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| 2008 60 | Ciliegie, diversamente preparate o conservate, anche con aggiunta di zuccheri o altri dolcificanti o di alcole, non nominate né comprese altrove | esente | 500 |
+| ex 1601 00 | Salsicce, salami e prodotti simili, di carne, di frattaglie o di sangue; preparazioni alimentari a base di tali prodotti, di animali delle rubriche da 0101 a 0104, esclusi i cinghiali |  |  |
+| ex 2002 90 91ex 2002 90 99 | Polveri di pomodori, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| 2003 90 90 | Funghi, esclusi quelli del genere Agaricus, preparati o conservati ma non nell’aceto o acido acetico | 0.00 | illimitato |
+| 0710 10 00 | Patate, anche cotte in acqua o al vapore, congelate |  |  |
+| 2004 10 102004 10 99 | Patate preparate o conservate ma non nell’aceto o nell’acido acetico, congelate, diverse dai prodotti della voce 2006: ad eccezione di farina, semolino o fiocchi |  |  |
+| 2005 20 80 | Patate preparate o conservate, ma non nell’aceto o nell’acido acetico, non congelate, diverse dai prodotti della voce 2006, escluse le preparazioni sotto forma di farina, semolino o fiocchi e le preparazioni sotto forma di fette sottili, fritte, anche salate o aromatizzate, in imballaggi ermeticamente chiusi, atte per l’alimentazione nello stato in cui sono presentate | 0.00 | 3 000 |
+| ex 2005 91 00ex 2005 99 | Polveri preparate di ortaggi e legumi e delle relative miscele, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| ex 2008 30 | Fiocchi e polveri di agrumi, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| ex 2008 40 | Fiocchi e polveri di pere, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| ex 2008 50 | Fiocchi e polveri di albicocche, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| 2008 60 | Ciliegie, diversamente preparate o conservate, anche con aggiunta di zuccheri o altri dolcificanti o di alcole, non nominate né comprese altrove | 0.00 | 500 |
 | ex 0811 90 19ex 0811 90 39 | Ciliegie, anche cotte in acqua o al vapore, congelate, con aggiunta di zuccheri o altri dolcificanti |  |  |
-| 0811 90 80 | Ciliegie dolci, anche cotte in acqua o al vapore, congelate, senza aggiunta di zuccheri o altri dolcificanti |  |  |
-| ex 2008 70 | Fiocchi e polveri di pesche, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| ex 2008 80 | Fiocchi e polveri di fragole, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| ex 2008 99 | Fiocchi e polveri di altre frutta, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido<sup>4</sup> | esente | illimitato |
-| ex 2009 19 | Polveri di succhi d’arancia, con o senza aggiunta di zuccheri o di altri dolcificanti | esente | illimitato |
-| ex 2009 21 00ex 2009 29 | Polveri di succhi di pompelmo, con o senza aggiunta di zuccheri o di altri dolcificanti | esente | illimitato |
-| ex 2009 31ex 2009 39 | Polveri di succhi di altri agrumi, con o senza aggiunta di zuccheri o di altri dolcificanti | esente | illimitato |
-| ex 2009 41ex 2009 49 | Polveri di succhi di ananasso, con o senza aggiunta di zuccheri o di altri dolcificanti | esente | illimitato |
-| ex 2009 71ex 2009 79 | Polveri di succhi di mela, con o senza aggiunta di zuccheri o di altri dolcificanti | esente | illimitato |
-| ex 2009 80 | Polveri di succhi di altre frutta od ortaggi o legumi, con o senza aggiunta di zuccheri o di altri dolcificanti | esente | illimitato |
-| <sup>1</sup> Ai fini dell’applicazione di questa sottovoce, per latte speciale detto «per l’alimentazione dei bambini lattanti» si intendono i prodotti esenti da germi patogeni e tossicogeni e che contengono meno di 10 000 batteri aerobi aventi la possibilità di riprendere la loro attività biologica e meno di 2 batteri coliformi per grammo. |  |  |  |
-| <sup>2</sup> Se del caso, si applica il dazio specifico diverso dal dazio minimo. |  |  |  |
-| <sup>3</sup>Comprese le 1000 t previste dallo scambio di lettere del 14 luglio 1986. |  |  |  |
-| <sup>4</sup> Si veda la dichiarazione comune relativa alla classificazione tariffaria delle polveri di ortaggi e delle polveri di frutta. |  |  |  |
+| 0811 90 80 | Ciliegie dolci, anche cotte in acqua o al vapore, congelate, con aggiunta di zuccheri o altri dolcificanti |  |  |
+| ex 2008 70 | Fiocchi e polveri di pesche, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| ex 2008 80 | Fiocchi e polveri di fragole, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| ex 2008 99 | Fiocchi e polveri di altra frutta, con o senza aggiunta di zuccheri, di altri dolcificanti o di amido (4) | 0.00 | illimitato |
+| ex 2009 19 | Polveri di succhi d’arancia, con o senza aggiunta di zuccheri o di altri dolcificanti | 0.00 | illimitato |
+| ex 2009 21 00ex 2009 29 | Polveri di succhi di pompelmo, con o senza aggiunta di zuccheri o di altri dolcificanti | 0.00 | illimitato |
+| ex 2009 31ex 2009 39 | Polveri di succhi di altri agrumi, con o senza aggiunta di zuccheri o di altri dolcificanti | 0.00 | illimitato |
+| ex 2009 41ex 2009 49 | Polveri di succhi di ananasso, con o senza aggiunta di zuccheri o di altri dolcificanti | 0.00 | illimitato |
+| ex 2009 71ex 2009 79 | Polveri di succhi di mela, con o senza aggiunta di zuccheri o di altri dolcificanti | 0.00 | illimitato |
+| ex 2009 81ex 2009 89 | Polveri di succhi di altra frutta od ortaggi o legumi, con o senza aggiunta di zuccheri o di altri dolcificanti | 0.00 | illimitato |
+
+| (1) Ai fini dell’applicazione di questa sottovoce, per latte speciale detto «per l’alimentazione dei bambini lattanti» si intendono i prodotti esenti da germi patogeni e tossicogeni e che contengono meno di 10 000 batteri aerobi aventi la possibilità di riprendere la loro attività biologica e meno di 2 batteri coliformi per grammo.(2) Se del caso, si applica il dazio specifico diverso dal dazio minimo.(3) Comprese le 1 000 t previste dallo scambio di lettere del 14 luglio 1986.(4) Si veda la dichiarazione comune relativa alla classificazione tariffaria delle polveri di ortaggi e delle polveri di frutta. |
+|---|
 
 Allegato 3
 
@@ -2602,13 +2614,11 @@ Vlaamse landwijn
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-appellation d’origine contrôlée DOP francese
-
-gecontroleerde oorsprongsbenaming DOP olandese
-
-Vin de pays IGP francese
-
-Landwijn IGP olandese
+| appellation d’origine contrôlée | DOP | francese |
+|---|---|---|
+| gecontroleerde oorsprongsbenaming | DOP | olandese |
+| Vin de pays | IGP | francese |
+| Landwijn | IGP | olandese |
 
 ### Bulgaria
 
@@ -2630,7 +2640,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Varna
 
-Велики Преслав seguita *o no**dal nome della sottoregione e/o di un’unità geografica più piccola*
+Велики Преслав seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Veliki Preslav
 
@@ -2638,7 +2648,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Vidin
 
-Враца seguita *o no dal nome della sott**oregione e/o di un’unità geografica più piccola*
+Враца seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Vratsa
 
@@ -2646,7 +2656,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Varbitsa
 
-Долината на Струма seguita *o no dal nome della sottoregione**e/o di un’unità geografica più piccola*
+Долината на Струма seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Struma valley
 
@@ -2654,7 +2664,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Dragoevo
 
-Евксиноград seguita *o no dal nome della sottoregione e/o di**un’unità geografica più piccola*
+Евксиноград seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Evksinograd
 
@@ -2662,7 +2672,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Ivaylovgrad
 
-Карлово seguita *o no dal nome della sottoregione e/o di un’unità**geografica più piccola*
+Карлово seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Karlovo
 
@@ -2670,7 +2680,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Karnobat
 
-Ловеч seguita *o no dal nome della sottoregione e/o di un’unità geografica più picc**ola*
+Ловеч seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Lovech
 
@@ -2698,7 +2708,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Montana
 
-Нова Загора seguita *o no dal nom**e della sottoregione e/o di un’unità geografica più piccola*
+Нова Загора seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Nova Zagora
 
@@ -2706,7 +2716,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Novi Pazar
 
-Ново село seguita *o no dal nome della**sottoregione e/o di un’unità geografica più piccola*
+Ново село seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Novo Selo
 
@@ -2714,7 +2724,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Oryahovitsa
 
-Павликени seguita *o no dal nome della sottoregio**ne e/o di un’unità geografica più piccola*
+Павликени seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Pavlikeni
 
@@ -2722,7 +2732,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Pazardjik
 
-Перущица seguita *o no dal nome della sottoregione e/o di un’**unità geografica più piccola*
+Перущица seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Perushtitsa
 
@@ -2730,7 +2740,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Pleven
 
-Пловдив seguita *o no dal nome della sottoregione e/o di un’unità geografica p**iù piccola*
+Пловдив seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Plovdiv
 
@@ -2740,7 +2750,7 @@ Landwijn IGP olandese
 
 Русе seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
-*Termine equi**valente:* Ruse
+*Termine equivalente:* Ruse
 
 Сакар seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
@@ -2758,7 +2768,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Septemvri
 
-Славянци seguita *o no**dal nome della sottoregione e/o di un’unità geografica più piccola*
+Славянци seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Slavyantsi
 
@@ -2766,7 +2776,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Sliven
 
-Стамболово seguita *o no dal nome della**sottoregione e/o di un’unità geografica più piccola*
+Стамболово seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Stambolovo
 
@@ -2774,7 +2784,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Stara Zagora
 
-Сунгурларе seguita *o no dal nome della sott**oregione e/o di un’unità geografica più piccola*
+Сунгурларе seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Sungurlare
 
@@ -2782,7 +2792,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Suhindol
 
-Търговище seguita *o no dal nome della sottoregione e/o**di un’unità geografica più piccola*
+Търговище seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Targovishte
 
@@ -2790,7 +2800,7 @@ Landwijn IGP olandese
 
 *Termine equivalente:* Han Krum
 
-Хасково seguita *o no dal nome della sottoregione e/o di un’unità ge**ografica più piccola*
+Хасково seguita *o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 *Termine equivalente:* Haskovo
 
@@ -2834,57 +2844,24 @@ Landwijn IGP olandese
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Благородно сладко вино (БСВ) DOP bulgaro
-
-Гарантирано и контролирано
-
-наименование за произход (ГКНП) DOP bulgaro
-
-Гарантирано наименование за
-
-произход (ГНП) DOP bulgaro
-
-Pегионално вино
-
-(Regional wine) IGP bulgaro
+| Благородно сладко вино (БСВ) | DOP | bulgaro |
+|---|---|---|
+| Гарантирано и контролирано наименование <br>за произход (ГКНП) | DOP | bulgaro |
+| Гарантирано наименование за произход (ГНП) | DOP | bulgaro |
+| Pегионално вино (Regional wine) | IGP | bulgaro |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Колекционно
-
-(collection) DOP bulgaro
-
-Ново
-
-(young) DOP/IGP bulgaro
-
-Премиум
-
-(premium) IGP bulgaro
-
-Премиум оук, или първо зареждане
-
-в бъчва (premium oak) DOP bulgaro
-
-Премиум резерва
-
-(premium reserve) IGP bulgaro
-
-Резерва
-
-(reserve) DOP/IGP bulgaro
-
-Розенталер
-
-(Rosenthaler) DOP bulgaro
-
-Специална селекция
-
-(special selection) DOP bulgaro
-
-Специална резерва
-
-(special reserve) DOP bulgaro
+| Колекционно<br>(collection) | DOP | bulgaro |
+|---|---|---|
+| Ново<br>(young) | DOP/IGP | bulgaro |
+| Премиум<br>(premium) | IGP | bulgaro |
+| Премиум оук, или първо зареждане в бъчва <br>(premium oak) | DOP | bulgaro |
+| Премиум резерв<br>(premium reserve) | IGP | bulgaro |
+| Резерва<br>(reserve) | DOP/IGP | bulgaro |
+| Розенталер<br>(Rosenthaler) | DOP | bulgaro |
+| Специална селекция<br>(special selection) | DOP | bulgaro |
+| Специална резерва<br>(special reserve) | DOP | bulgaro |
 
 ### Repubblica Ceca
 
@@ -2910,87 +2887,51 @@ Moravské
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-aromatické jakostní šumivé víno
-
-stanovené oblasti DOP ceco
-
-aromatický sekt s.o. DOP ceco
-
-jakostní likérové víno DOP ceco
-
-jakostní perlivé víno DOP ceco
-
-jakostní šumivé víno stanovené oblasti DOP ceco
-
-jakostní víno DOP ceco
-
-jakostní víno odrůdové DOP ceco
-
-jakostní víno s přívlastkem DOP ceco
-
-jakostní víno známkové DOP ceco
-
-V.O.C DOP ceco
-
-víno originální certifikace DOP ceco
-
-víno s přívlastkem kabinetní víno DOP ceco
-
-víno s přívlastkem ledové víno DOP ceco
-
-víno s přívlastkem pozdní sběr DOP ceco
-
-víno s přívlastkem slámové víno DOP ceco
-
-víno s přívlastkem výběr z bobulí DOP ceco
-
-víno s přívlastkem výběr z cibéb DOP ceco
-
-víno s přívlastkem výběr z hroznů DOP ceco
-
-Víno origininální certifikace (VOC or
-
-V.O.C.) IGP ceco
-
-zemské víno IGP ceco
+| aromatické jakostní šumivé víno stanovené oblasti | DOP | ceco |
+|---|---|---|
+| aromatický sekt s.o. | DOP | ceco |
+| jakostní likérové víno | DOP | ceco |
+| jakostní perlivé víno | DOP | ceco |
+| jakostní šumivé víno stanovené oblasti | DOP | ceco |
+| jakostní víno | DOP | ceco |
+| jakostní víno odrůdové | DOP | ceco |
+| jakostní víno s přívlastkem | DOP | ceco |
+| jakostní víno známkové | DOP | ceco |
+| V.O.C | DOP | ceco |
+| víno originální certifikace | DOP | ceco |
+| víno s přívlastkem kabinetní víno | DOP | ceco |
+| víno s přívlastkem ledové víno | DOP | ceco |
+| víno s přívlastkem pozdní sběr | DOP | ceco |
+| víno s přívlastkem slámové víno | DOP | ceco |
+| víno s přívlastkem výběr z bobulí | DOP | ceco |
+| víno s přívlastkem výběr z cibéb | DOP | ceco |
+| víno s přívlastkem výběr z hroznů | DOP | ceco |
+| Víno origininální certifikace <br>(VOC *o* V.O.C.) | IGP | ceco |
+| zemské víno | IGP | ceco |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Archivní víno DOP ceco
-
-Burčák DOP ceco
-
-Klaret DOP ceco
-
-Košer, Košer víno DOP ceco
-
-Labín DOP ceco
-
-Mladé víno DOP ceco
-
-Mešní víno DOP ceco
-
-Panenské víno, Panenská sklizeň DOP ceco
-
-Pěstitelský sekt (*) DOP ceco
-
-Pozdní sběr DOP ceco
-
-Premium DOP ceco
-
-Rezerva DOP ceco
-
-Růžák, Ryšák DOP ceco
-
-Zrálo na kvasnicích, Krášleno na
-
-kvasnicích, Školeno na kvasnicích DOP ceco
+| Archivní víno | DOP | ceco |
+|---|---|---|
+| Burčák | DOP | ceco |
+| Klaret | DOP | ceco |
+| Košer, Košer víno | DOP | ceco |
+| Labín | DOP | ceco |
+| Mladé víno | DOP | ceco |
+| Mešní víno | DOP | ceco |
+| Panenské víno, Panenská sklizeň | DOP | ceco |
+| Pěstitelský sekt (*) | DOP | ceco |
+| Pozdní sběr | DOP | ceco |
+| Premium | DOP | ceco |
+| Rezerva | DOP | ceco |
+| Růžák, Ryšák | DOP | ceco |
+| Zrálo na kvasnicích, Krášleno na kvasnicích, <br>Školeno na kvasnicích | DOP | ceco |
 
 ### Germania
 
 #### Vini a denominazione di origine protetta
 
-Ahr *seguita o no dal nome**di un’unità geografica più piccola*
+Ahr *seguita o no dal nome di un’unità geografica più piccola*
 
 Baden *seguita o no dal nome di un’unità geografica più piccola*
 
@@ -3072,52 +3013,27 @@ Taubertäler
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Prädikatswein (Qualitätswein mit Prädikat(*)),seguita da:
-
-- – Kabinett
-- – Spätlese
-- – Auslese
-- – Beerenauslese
-- – Trockenbeerenauslese
-- – Eiswein DOP tedesco
-
-Qualitätswein, *suivi ou non de* b.A.
-
-(Qualitätswein bestimmter Anbaugebiete) DOP tedesco
-
-Qualitätslikörwein, *suivi ou non de* b.A.
-
-(Qualitätslikörwein bestimmter Anbaugebiete) DOP tedesco
-
-Qualitätsperlwein, *suivi ou non de* b.A.
-
-(Qualitätsperlwein bestimmter Anbaugebiete) DOP tedesco
-
-Sekt b.A. (Sekt bestimmter Anbaugebiete) DOP tedesco
-
-Landwein IGP tedesco
-
-Winzersekt DOP tedesco
+| Prädikatswein (Qualitätswein mit Prädikat(*)), seguita da:– Kabinett – Spätlese– Auslese– Beerenauslese– Trockenbeerenauslese– Eiswein | DOP | tedesco |
+|---|---|---|
+| Qualitätswein, *seguita o no da* b.A.<br>(Qualitätswein bestimmter Anbaugebiete) | DOP | tedesco |
+| Qualitätslikörwein, *seguita o no da* b.A. <br>(Qualitätslikörwein bestimmter Anbaugebiete) | DOP | tedesco |
+| Qualitätsperlwein, *seguita o no da* b.A. <br>(Qualitätsperlwein bestimmter Anbaugebiete) | DOP | tedesco |
+| Sekt b.A. (Sekt bestimmter Anbaugebiete) | DOP | tedesco |
+| Landwein | IGP | tedesco |
+| Winzersekt | DOP | tedesco |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Affentaler DOP tedesco
-
-Badisch Rotgold DOP tedesco
-
-Ehrentrudis DOP tedesco
-
-Hock DOP tedesco
-
-Klassik/Classic DOP tedesco
-
-Liebfrau(en)milch DOP tedesco
-
-Riesling-Hochgewächs DOP tedesco
-
-Schillerwein DOP tedesco
-
-Weissherbst DOP tedesco
+| Affentaler | DOP | tedesco |
+|---|---|---|
+| Badisch Rotgold | DOP | tedesco |
+| Ehrentrudis | DOP | tedesco |
+| Hock | DOP | tedesco |
+| Klassik/Classic | DOP | tedesco |
+| Liebfrau(en)milch | DOP | tedesco |
+| Riesling-Hochgewächs | DOP | tedesco |
+| Schillerwein | DOP | tedesco |
+| Weissherbst | DOP | tedesco |
 
 ### Grecia
 
@@ -3153,7 +3069,7 @@ Weissherbst DOP tedesco
 
 Μαντινεία
 
-*Termine e**quivalente:* Mantinia
+*Termine equivalente:* Mantinia
 
 Μαυροδάφνη Κεφαλληνίας
 
@@ -3189,7 +3105,7 @@ Weissherbst DOP tedesco
 
 Νάουσα
 
-*Termine eq**uivalente:* Naoussa
+*Termine equivalente:* Naoussa
 
 Νεμέα
 
@@ -3251,7 +3167,7 @@ Toπικός Οίνος Μαγνησίας
 
 Αττικός Τοπικός Οίνος
 
-*Termine equivalente**:* Regional wine of Attiki-Attikos
+*Termine equivalente:* Regional wine of Attiki-Attikos
 
 Αχαϊκός Tοπικός Οίνος
 
@@ -3275,7 +3191,7 @@ Toπικός Οίνος Μαγνησίας
 
 Θηβαϊκός Τοπικός Οίνος
 
-*Termine equivalent**e:* Regional wine of Thebes-Thivaikos
+*Termine equivalente:* Regional wine of Thebes-Thivaikos
 
 Θρακικός Τοπικός Οίνος *oppure* Τοπικός Οίνος Θράκης
 
@@ -3329,7 +3245,7 @@ Toπικός Οίνος Μαγνησίας
 
 *Termine equivalente:* Regional wine of Peloponnese-Peloponnesiakos
 
-Ρετσίνα Αττικής *può essere accompagnata dal nome di un’unità geografica pi**ù piccola*
+Ρετσίνα Αττικής *può essere accompagnata dal nome di un’unità geografica più piccola*
 
 *Termine equivalente:* Retsina of Attiki
 
@@ -3419,7 +3335,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Αρκαδίας
 
-*Termine equiva**lente:* Regional wine of Arkadia
+*Termine equivalente:* Regional wine of Arkadia
 
 Τοπικός Οίνος Βελβεντού
 
@@ -3463,7 +3379,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Θαψανών
 
-*Termi**ne equivalente:* Regional wine of Thapsana
+*Termine equivalente:* Regional wine of Thapsana
 
 Τοπικός Οίνος Θεσσαλονίκης
 
@@ -3491,7 +3407,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Καστοριάς
 
-*Termine equ**ivalente:* Regional wine of Kastoria
+*Termine equivalente:* Regional wine of Kastoria
 
 Τοπικός Οίνος Κέρκυρας
 
@@ -3519,7 +3435,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Κρανιάς
 
-*Termine e**quivalente:* Regional wine of Krania
+*Termine equivalente:* Regional wine of Krania
 
 Τοπικός Οίνος Κραννώνος
 
@@ -3547,7 +3463,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Μαντζαβινάτων
 
-*T**ermine equivalente:* Regional wine of Mantzavinata
+*Termine equivalente:* Regional wine of Mantzavinata
 
 Τοπικός Οίνος Μαρκόπουλου
 
@@ -3611,7 +3527,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Πλαγιών Κιθαιρώνα
 
-*Termine equivalente**:* Regional wine of Slopes of Kitherona
+*Termine equivalente:* Regional wine of Slopes of Kitherona
 
 Τοπικός Οίνος Πλαγιών Κνημίδος
 
@@ -3623,7 +3539,7 @@ Toπικός Οίνος Μαγνησίας
 
 Τοπικός Οίνος Πλαγιών Πεντελικού
 
-*Ter**mine equivalente:* Regional wine of Slopes of Pendeliko
+*Termine equivalente:* Regional wine of Slopes of Pendeliko
 
 Τοπικός Οίνος Πλαγιών Πετρωτού
 
@@ -3683,117 +3599,38 @@ Toπικός Οίνος Μαγνησίας
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Ονομασία Προέλευσης Ανωτέρας
-
-Ποιότητας (ΟΠΑΠ)
-
-(*denominazione di origine di qualità*
-
-*sup**e**r**iore*) DOP greco
-
-Ονομασία Προέλευσης Ελεγχόμενη (ΟΠΕ)
-
-*(denominazione di origine controll**a**ta)*DOP greco
-
-Οίνος γλυκός φυσικός
-
-*(vin doux naturel)*DOP greco
-
-Οίνος φυσικώς γλυκύς
-
-*(vin naturellement doux)*DOP greco
-
-ονομασία κατά παράδοση
-
-*(appell**a**tion traditionne**l**le)*IGP greco
-
-τοπικός οίνος
-
-*(vin de pays)*IGP greco
+| Ονομασία Προέλευσης Ανωτέρας Ποιότητας (ΟΠΑΠ)<br>(*denominazione di origine di qualità superiore*) | DOP | greco |
+|---|---|---|
+| Ονομασία Προέλευσης Ελεγχόμενη (ΟΠΕ)<br>*(denominazione di origine controllata)* | DOP | greco |
+| Οίνος γλυκός φυσικός<br>*(vin doux naturel)* | DOP | greco |
+| Οίνος φυσικώς γλυκύς<br>*(vin naturellement doux)* | DOP | greco |
+| ονομασία κατά παράδοση<br>*(appellation traditionnelle)* | IGP | greco |
+| τοπικός οίνος<br>*(vin de pays)* | IGP | greco |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Αγρέπαυλη
-
-(Agrepavlis) DOP/IGP greco
-
-Αμπέλι
-
-(Ampeli) DOP/IGP greco
-
-Αμπελώνας(ες)
-
-(Ampelonas (-ès)) DOP/IGP greco
-
-Αρχοντικό
-
-(Archontiko) DOP/IGP greco
-
-Κάβα
-
-(Cava) IGP greco
-
-Από διαλεκτούς αμπελώνες
-
-(Grand Cru) DOP greco
-
-Ειδικά Επιλεγμένος
-
-(Grande réserve) DOP greco
-
-Κάστρο
-
-(Kastro) DOP/IGP greco
-
-Κτήμα
-
-(Ktima) DOP/IGP greco
-
-Λιαστός
-
-(Liastos) DOP/IGP greco
-
-Μετόχι
-
-(Metochi) DOP/IGP greco
-
-Μοναστήρι
-
-(Monastiri) DOP/IGP greco
-
-Νάμα
-
-(Nama) DOP/IGP greco
-
-Νυχτέρι
-
-(Nychteri) DOP greco
-
-Ορεινό κτήμα
-
-(Orino Ktima) DOP/IGP greco
-
-Ορεινός αμπελώνας
-
-(Orinos Ampelonas) DOP/IGP greco
-
-Πύργος
-
-(Pyrgos) DOP/IGP greco
-
-Επιλογή ή Επιλεγμένος
-
-(Réserve) DOP greco
-
-Παλαιωθείς επιλεγμένος
-
-(Vieille réserve) DOP greco
-
-Βερντέα
-
-(Verntea) IGP greco
-
-Vinsanto DOP latino
+| Αγρέπαυλη<br>(Agrepavlis) | DOP/IGP | greco |
+|---|---|---|
+| Αμπέλι<br>(Ampeli) | DOP/IGP | greco |
+| Αμπελώνας(ες)<br>(Ampelonas (-ès)) | DOP/IGP | greco |
+| Αρχοντικό<br>(Archontiko) | DOP/IGP | greco |
+| Κάβα<br>(Cava) | IGP | greco |
+| Από διαλεκτούς αμπελώνες <br>(Grand Cru) | DOP | greco |
+| Ειδικά Επιλεγμένος<br>(Grande réserve) | DOP | greco |
+| Κάστρο<br>(Kastro) | DOP/IGP | greco |
+| Κτήμα<br>(Ktima) | DOP/IGP | greco |
+| Λιαστός<br>(Liastos) | DOP/IGP | greco |
+| Μετόχι<br>(Metochi) | DOP/IGP | greco |
+| Μοναστήρι<br>(Monastiri) | DOP/IGP | greco |
+| Νάμα<br>(Nama) | DOP/IGP | greco |
+| Νυχτέρι<br>(Nychteri) | DOP | greco |
+| Ορεινό κτήμα<br>(Orino Ktima) | DOP/IGP | greco |
+| Ορεινός αμπελώνας<br>(Orinos Ampelonas) | DOP/IGP | greco |
+| Πύργος<br>(Pyrgos) | DOP/IGP | greco |
+| Επιλογή ή Επιλεγμένος<br>(Réserve) | DOP | greco |
+| Παλαιωθείς επιλεγμένος<br>(Vieille réserve) | DOP | greco |
+| Βερντέα<br>(Verntea) | IGP | greco |
+| Vinsanto | DOP | latino |
 
 ### Spagna
 
@@ -4139,89 +3976,52 @@ Villaviciosa de Córdoba
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-D.O DOP spagnolo
-
-D.O.Ca DOP spagnolo
-
-Denominacion de origen DOP spagnolo
-
-Denominacion de origen calificada DOP spagnolo
-
-vino de calidad con indicación geográfica DOP spagnolo
-
-vino de pago DOP spagnolo
-
-vino de pago calificado DOP spagnolo
-
-Vino dulce natural DOP spagnolo
-
-Vino generoso DOP spagnolo
-
-Vino generoso de licor DOP spagnolo
-
-Vino de la Tierra IGP spagnolo
+| D.O | DOP | spagnolo |
+|---|---|---|
+| D.O.Ca | DOP | spagnolo |
+| Denominacion de origen | DOP | spagnolo |
+| Denominacion de origen calificada | DOP | spagnolo |
+| vino de calidad con indicación geográfica | DOP | spagnolo |
+| vino de pago | DOP | spagnolo |
+| vino de pago calificado | DOP | spagnolo |
+| Vino dulce natural | DOP | spagnolo |
+| Vino generoso | DOP | spagnolo |
+| Vino generoso de licor | DOP | spagnolo |
+| Vino de la Tierra | IGP | spagnolo |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Amontillado DOP spagnolo
-
-Añejo DOP/IGP spagnolo
-
-Chacolí-Txakolina DOP spagnolo
-
-Clásico DOP spagnolo
-
-Cream DOP spagnolo
-
-Criadera DOP spagnolo
-
-Criaderas y Soleras DOP spagnolo
-
-Crianza DOP spagnolo
-
-Dorado DOP spagnolo
-
-Fino DOP spagnolo
-
-Fondillón DOP spagnolo
-
-Gran reserva DOP spagnolo
-
-Lágrima DOP spagnolo
-
-Noble DOP/IGP spagnolo
-
-Oloroso DOP spagnolo
-
-Pajarete DOP spagnolo
-
-Pálido DOP spagnolo
-
-Palo Cortado DOP spagnolo
-
-Primero de Cosecha DOP spagnolo
-
-Rancio DOP spagnolo
-
-Raya DOP spagnolo
-
-Reserva DOP spagnolo
-
-Sobremadre DOP spagnolo
-
-Solera DOP spagnolo
-
-Superior DOP spagnolo
-
-Trasañejo DOP spagnolo
-
-Vino Maestro DOP spagnolo
-
-Vendimia Inicial DOP spagnolo
-
-Viejo DOP/IGP spagnolo
-
-Vino de Tea DOP spagnolo
+| Amontillado | DOP | spagnolo |
+|---|---|---|
+| Añejo | DOP/IGP | spagnolo |
+| Chacolí-Txakolina | DOP | spagnolo |
+| Clásico | DOP | spagnolo |
+| Cream | DOP | spagnolo |
+| Criadera | DOP | spagnolo |
+| Criaderas y Soleras | DOP | spagnolo |
+| Crianza | DOP | spagnolo |
+| Dorado | DOP | spagnolo |
+| Fino | DOP | spagnolo |
+| Fondillón | DOP | spagnolo |
+| Gran reserva | DOP | spagnolo |
+| Lágrima | DOP | spagnolo |
+| Noble | DOP/IGP | spagnolo |
+| Oloroso | DOP | spagnolo |
+| Pajarete | DOP | spagnolo |
+| Pálido | DOP | spagnolo |
+| Palo Cortado | DOP | spagnolo |
+| Primero de Cosecha | DOP | spagnolo |
+| Rancio | DOP | spagnolo |
+| Raya | DOP | spagnolo |
+| Reserva | DOP | spagnolo |
+| Sobremadre | DOP | spagnolo |
+| Solera | DOP | spagnolo |
+| Superior | DOP | spagnolo |
+| Trasañejo | DOP | spagnolo |
+| Vino Maestro | DOP | spagnolo |
+| Vendimia Inicial | DOP | spagnolo |
+| Viejo | DOP/IGP | spagnolo |
+| Vino de Tea | DOP | spagnolo |
 
 ### Francia
 
@@ -4231,7 +4031,7 @@ Ajaccio
 
 Aloxe-Corton
 
-Alsace*seguita o no dal nome di una varietà di vite e/o dal nome di un’unità geogr**a**fica più piccola*
+Alsace*seguita o no dal nome di una varietà di vite e/o dal nome di un’unità geografica più piccola*
 
 *Termine equivalente:* Vin d’Alsace
 
@@ -5487,67 +5287,38 @@ Yonne
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Appellation contrôlée DOP francese
-
-Appellation d’origine contrôlée DOP francese
-
-Appellation d’origine Vin Délimité de
-
-qualité supérieure DOP francese
-
-Vin doux naturel DOP francese
-
-Vin de pays IGP francese
+| Appellation contrôlée | DOP | francese |
+|---|---|---|
+| Appellation d’origine contrôlée | DOP | francese |
+| Appellation d’origine<br>Vin Délimité de qualité supérieure | DOP | francese |
+| Vin doux naturel | DOP | francese |
+| Vin de pays | IGP | francese |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Ambré DOP francese
-
-Clairet DOP francese
-
-Claret DOP francese
-
-Tuilé DOP francese
-
-Vin jaune DOP francese
-
-Château DOP francese
-
-Clos DOP francese
-
-Cru artisan DOP francese
-
-Cru bourgeois DOP francese
-
-Cru classé, *seguita o no da*Grand,
-
-Premier Grand, Deuxième, Troisième,
-
-Quatrième, Cinquième DOP francese
-
-Edelzwicker DOP francese
-
-Grand cru DOP francese
-
-Hors d’âge DOP francese
-
-Passe-tout-grains DOP francese
-
-Premier Cru DOP francese
-
-Primeur DOP/IGP francese
-
-Rancio DOP francese
-
-Sélection de grains nobles DOP francese
-
-Sur lie DOP/IGP francese
-
-Vendanges tardives DOP francese
-
-Villages DOP francese
-
-Vin de paille DOP francese
+| Ambré | DOP | francese |
+|---|---|---|
+| Clairet | DOP | francese |
+| Claret | DOP | francese |
+| Tuilé | DOP | francese |
+| Vin jaune | DOP | francese |
+| Château | DOP | francese |
+| Clos | DOP | francese |
+| Cru artisan | DOP | francese |
+| Cru bourgeois | DOP | francese |
+| Cru classé, *seguita o no da* Grand, <br>Premier Grand, Deuxième, Troisième, <br>Quatrième, Cinquième | DOP | francese |
+| Edelzwicker | DOP | francese |
+| Grand cru | DOP | francese |
+| Hors d’âge | DOP | francese |
+| Passe-tout-grains | DOP | francese |
+| Premier Cru | DOP | francese |
+| Primeur | DOP/IGP | francese |
+| Rancio | DOP | francese |
+| Sélection de grains nobles | DOP | francese |
+| Sur lie | DOP/IGP | francese |
+| Vendanges tardives | DOP | francese |
+| Villages | DOP | francese |
+| Vin de paille | DOP | francese |
 
 ### Italia
 
@@ -6777,147 +6548,78 @@ Vigneti delle Dolomiti
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-D.O.C DOP italiano
-
-D.O.C.G. DOP italiano
-
-Denominazione di Origine Controllata e
-
-Garantita DOP italiano
-
-Denominazione di Origine Controllata DOP italiano
-
-Kontrollierte und garantierte
-
-Ursprungsbezeichnung DOP tedesco
-
-Kontrollierte Ursprungsbezeichnung DOP tedesco
-
-Vino Dolce Naturale DOP italiano
-
-Indicazione geografica tipica (IGT) IGP italiano
-
-Landwein IGP tedesco
-
-Vin de pays IGP francese
+| D.O.C | DOP | italiano |
+|---|---|---|
+| D.O.C.G. | DOP | italiano |
+| Denominazione di Origine Controllata e Garantita | DOP | italiano |
+| Denominazione di Origine Controllata | DOP | italiano |
+| Kontrollierte und garantierte Ursprungsbezeichnung | DOP | tedesco |
+| Kontrollierte Ursprungsbezeichnung | DOP | tedesco |
+| Vino Dolce Naturale | DOP | italiano |
+| Inticazione geografica tipica (IGT) | IGP | italiano |
+| Landwein | IGP | tedesco |
+| Vin de pays | IGP | francese |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Alberata *o* vigneti ad alberata DOP italiano
-
-Amarone DOP italiano
-
-Ambra DOP italiano
-
-Ambrato DOP italiano
-
-Annoso DOP italiano
-
-Apianum DOP italiano
-
-Auslese DOP italiano
-
-Buttafuoco DOP italiano
-
-Cannellino DOP italiano
-
-Cerasuolo DOP italiano
-
-Chiaretto DOP/IGP italiano
-
-Ciaret DOP italiano
-
-Château DOP francese
-
-Classico DOP italiano
-
-Dunkel DOP tedesco
-
-Fine DOP italiano
-
-Fior d’Arancio DOP italiano
-
-Flétri DOP francese
-
-Garibaldi Dolce (*o* GD) DOP italiano
-
-Governo all’uso toscano DOP/IGP italiano
-
-Gutturnio DOP italiano
-
-Italia Particolare (*o* IP) DOP italiano
-
-Klassisch/Klassisches Ursprungsgebiet DOP tedesco
-
-Kretzer DOP tedesco
-
-Lacrima DOP italiano
-
-Lacryma Christi DOP italiano
-
-Lambiccato DOP italiano
-
-London Particolar (*o* LP *o*Inghilterra) DOP italiano
-
-Occhio di Pernice DOP italiano
-
-Oro DOP italiano
-
-Passito *o* Vino passito *o* Vino Passito
-
-Liquoroso DOP/IGP italiano
-
-Ramie DOP italiano
-
-Rebola DOP italiano
-
-Recioto DOP italiano
-
-Riserva DOP italiano
-
-Rubino DOP italiano
-
-Sangue di Giuda DOP italiano
-
-Scelto DOP italiano
-
-Sciacchetrà DOP italiano
-
-Sciac-trà DOP italiano
-
-Spätlese DOP/IGP tedesco
-
-Soleras DOP italiano
-
-Stravecchio DOP italiano
-
-Strohwein DOP/IGP tedesco
-
-Superiore DOP italiano
-
-Superiore Old Marsala DOP italiano
-
-Torchiato DOP italiano
-
-Torcolato DOP italiano
-
-Vecchio DOP italiano
-
-Vendemmia Tardiva DOP/IGP italiano
-
-Verdolino DOP italiano
-
-Vergine DOP italiano
-
-Vermiglio DOP italiano
-
-Vino Fiore DOP italiano
-
-Vino Novello *o* Novello DOP/IGP italiano
-
-Vin Santo *o* Vino Santo *o* Vinsanto DOP italiano
-
-Vivace DOP/IGP italiano
+| Alberata *o* vigneti ad alberata | DOP | italiano |
+|---|---|---|
+| Amarone | DOP | italiano |
+| Ambra | DOP | italiano |
+| Ambrato | DOP | italiano |
+| Annoso | DOP | italiano |
+| Apianum | DOP | italiano |
+| Auslese | DOP | italiano |
+| Buttafuoco | DOP | italiano |
+| Cannellino | DOP | italiano |
+| Cerasuolo | DOP | italiano |
+| Chiaretto | DOP/IGP | italiano |
+| Ciaret | DOP | italiano |
+| Château | DOP | francese |
+| Classico | DOP | italiano |
+| Dunkel | DOP | tedesco |
+| Fine | DOP | italiano |
+| Fior d’Arancio | DOP | italiano |
+| Flétri | DOP | francese |
+| Garibaldi Dolce (*o* GD) | DOP | italiano |
+| Governo all’uso toscano | DOP/IGP | italiano |
+| Gutturnio | DOP | italiano |
+| Italia Particolare (*o* IP) | DOP | italiano |
+| Klassisch/Klassisches Ursprungsgebiet | DOP | tedesco |
+| Kretzer | DOP | tedesco |
+| Lacrima | DOP | italiano |
+| Lacryma Christi | DOP | italiano |
+| Lambiccato | DOP | italiano |
+| London Particolar (*o* LP *o* Inghilterra) | DOP | italiano |
+| Occhio di Pernice | DOP | italiano |
+| Oro | DOP | italiano |
+| Passito *o* Vino passito *o**<br>*Vino Passito Liquoroso | DOP/IGP | italiano |
+| Ramie | DOP | italiano |
+| Rebola | DOP | italiano |
+| Recioto | DOP | italiano |
+| Riserva | DOP | italiano |
+| Rubino | DOP | italiano |
+| Sangue di Giuda | DOP | italiano |
+| Scelto | DOP | italiano |
+| Sciacchetrà | DOP | italiano |
+| Sciac-trà | DOP | italiano |
+| Spätlese | DOP/IGP | tedesco |
+| Soleras | DOP | italiano |
+| Stravecchio | DOP | italiano |
+| Strohwein | DOP/IGP | tedesco |
+| Superiore | DOP | italiano |
+| Superiore Old Marsala | DOP | italiano |
+| Torchiato | DOP | italiano |
+| Torcolato | DOP | italiano |
+| Vecchio | DOP | italiano |
+| Vendemmia Tardiva | DOP/IGP | italiano |
+| Verdolino | DOP | italiano |
+| Vergine | DOP | italiano |
+| Vermiglio | DOP | italiano |
+| Vino Fiore | DOP | italiano |
+| Vino Novello *o* Novello | DOP/IGP | italiano |
+| Vin Santo *o* Vino Santo *o* Vinsanto | DOP | italiano |
+| Vivace | DOP/IGP | italiano |
 
 ### Cipro
 
@@ -6967,39 +6669,17 @@ Vivace DOP/IGP italiano
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Οίνος γλυκύς φυσικός DOP greco
-
-Οίνος Ελεγχόμενης Ονομασίας
-
-Προέλευσης (ΟΕΟΠ) DOP greco
-
-Τοπικός Οίνος IGP greco
+| Οίνος γλυκύς φυσικός | DOP | greco |
+|---|---|---|
+| Οίνος Ελεγχόμενης Ονομασίας Προέλευσης (ΟΕΟΠ) | DOP | greco |
+| Τοπικός Οίνος | IGP | greco |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Αμπελώνας (-ες)
-
-*(Ampelonas (-es))*
-
-(Vineyard(-s)) DOP/IGP greco
-
-Κτήμα
-
-(Ktima)
-
-(Domain) DOP/IGP greco
-
-Μοναστήρι
-
-(Monastiri)
-
-(Monastery) DOP/IGP greco
-
-Μονή
-
-(Moni)
-
-(Monastery) DOP/IGP greco
+| Αμπελώνας (-ες)<br>(Ampelonas (-es))<br>(Vineyard(-s)) | DOP/IGP | greco |
+|---|---|---|
+| Κτήμα<br>(Ktima)<br>(Domain) | DOP/IGP | greco |
+| Μοναστήρι<br>(Monastiri)<br>(Monastery) | DOP/IGP | greco |
 
 ### Lussemburgo
 
@@ -7017,28 +6697,18 @@ Moselle Luxembourgeoise *seguita dal nome della varietà di vite* *seguita da*Ap
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Crémant de Luxembourg DOP francese
-
-Marque nationale, *seguita da:*
-
-- – appellation contrôlée
-- – appellation d’origine contrôlée DOP francese
+| Crémant de Luxembourg | DOP | francese |
+|---|---|---|
+| Marque nationale, seguita da:– appellation contrôlée– appellation d’origine contrôlée | DOP | francese |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Château DOP francese
-
-Grand premier cru DOP francese
-
-Premier cru
-
-Vin classé
-
-Vendanges tardives DOP francese
-
-Vin de glace DOP francese
-
-Vin de paille DOP francese
+| Château | DOP | francese |
+|---|---|---|
+| Grand premier cru<br>Premier cru<br>Vin classé | DOP | francese |
+| Vendanges tardives | DOP | francese |
+| Vin de glace | DOP | francese |
+| Vin de paille | DOP | francese |
 
 ### Ungheria
 
@@ -7056,7 +6726,7 @@ Balatonfüred-Csopak *seguita o no dal nome della sottoregione, del comune o del
 
 Balatoni
 
-Bükk *seguita o no dal nome de**lla sottoregione, del comune o della località*
+Bükk *seguita o no dal nome della sottoregione, del comune o della località*
 
 Csongrád *seguita o no dal nome della sottoregione, del comune o della località*
 
@@ -7108,7 +6778,7 @@ Szekszárd *seguita o no dal nome della sottoregione, del comune o della localit
 
 Tihany
 
-Tokaj *seguita o no dal nom**e della sottoregione, del comune o della località*
+Tokaj *seguita o no dal nome della sottoregione, del comune o della località*
 
 Tolna *seguita o no dal nome della sottoregione, del comune o della località*
 
@@ -7116,7 +6786,7 @@ Villány *seguita o no dal nome della sottoregione, del comune o della località
 
 Villányi védett eredetű classicus
 
-Zala *seguita o**no dal nome della sottoregione, del comune o della località*
+Zala *seguita o no dal nome della sottoregione, del comune o della località*
 
 #### Vini a indicazione geografica protetta
 
@@ -7148,35 +6818,25 @@ Zempléni
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-minőségi bor DOP ungherese
-
-védett eredetű bor DOP ungherese
-
-Tájbor IGP ungherese
+| minőségi bor | DOP | ungherese |
+|---|---|---|
+| védett eredetű bor | DOP | ungherese |
+| Tájbor | IGP | ungherese |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Aszú (3)(4)(5)(6) puttonyos DOP ungherese
-
-Aszúeszencia DOP ungherese
-
-Bikavér DOP ungherese
-
-Eszencia DOP ungherese
-
-Fordítás DOP ungherese
-
-Máslás DOP ungherese
-
-Késői szüretelésű bor DOP/IGP ungherese
-
-Válogatott szüretelésű bor DOP/IGP ungherese
-
-Muzeális bor DOP/IGP ungherese
-
-Siller DOP/IGP ungherese
-
-Szamorodni DOP ungherese
+| Aszú (3)(4)(5)(6) puttonyos | DOP | ungherese |
+|---|---|---|
+| Aszúeszencia | DOP | ungherese |
+| Bikavér | DOP | ungherese |
+| Eszencia | DOP | ungherese |
+| Fordítás | DOP | ungherese |
+| Máslás | DOP | ungherese |
+| Késői szüretelésű bor | DOP/IGP | ungherese |
+| Válogatott szüretelésű bor | DOP/IGP | ungherese |
+| Muzeális bor | DOP/IGP | ungherese |
+| Siller | DOP/IGP | ungherese |
+| Szamorodni | DOP | ungherese |
 
 ### Malta
 
@@ -7192,11 +6852,9 @@ Maltese Islands
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Denominazzjoni ta’ Oriġini Kontrollata
-
-(D.O.K.) DOP maltese
-
-Indikazzjoni Ġeografika Tipika (I.Ġ.T.) IGP maltese
+| Denominazzjoni ta’ Oriġini Kontrollata (D.O.K.) | DOP | maltese |
+|---|---|---|
+| Indikazzjoni Ġeografika Tipika (I.Ġ.T.) | IGP | maltese |
 
 ### Paesi Bassi
 
@@ -7228,7 +6886,8 @@ Zuid Holland
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Landwijn IGP Olandese
+| Landwijn | IGP | Olandese |
+|---|---|---|
 
 ### Austria
 
@@ -7296,53 +6955,26 @@ Wien
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Prädikatswein o Qualitätswein DOP tedesco
-
-besonderer Reife und Leseart,
-
-*seguita o no da*:
-
-- – Ausbruch/Ausbruchwein
-- – Auslese/Auslesewein
-- – Beerenauslese/Beerenauslesewein
-- – Kabinett/Kabinettwein
-- – Schilfwein
-- – Spätlese/Spätlesewein
-- – Strohwein
-- – Trockenbeerenauslese
-- – Eiswein
-
-DAC DOP latino
-
-Districtus Austriae Controllatus DOP latino
-
-Qualitätswein ou Qualitätswein mit
-
-staatlicher Prüfnummer DOP tedesco
-
-Landwein IGP tedesco
+| Prädikatswein o Qualitätswein<br>besonderer Reife und Leseart, *seguita o no da*:– Ausbruch/Ausbruchwein– Auslese/Auslesewein– Beerenauslese/Beerenauslesewein– Kabinett/Kabinettwein– Schilfwein– Spätlese/Spätlesewein– Strohwein– Trockenbeerenauslese– Eiswein | DOP | tedesco |
+|---|---|---|
+| DAC | DOP | latino |
+| Districtus Austriae Controllatus | DOP | latino |
+| Qualitätswein *o* Qualitätswein mit staatlicher Prüfnummer | DOP | tedesco |
+| Landwein | IGP | tedesco |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Ausstich DOP/IGP tedesco
-
-Auswahl DOP/IGP tedesco
-
-Bergwein DOP/IGP tedesco
-
-Klassik/Classic DOP tedesco
-
-Heuriger DOP/IGP tedesco
-
-Gemischter Satz DOP/IGP tedesco
-
-Jubiläumswein DOP/IGP tedesco
-
-Reserve DOP tedesco
-
-Schilcher DOP/IGP tedesco
-
-Sturm IGP tedesco
+| Ausstich | DOP/IGP | tedesco |
+|---|---|---|
+| Auswahl | DOP/IGP | tedesco |
+| Bergwein | DOP/IGP | tedesco |
+| Klassik/Classic | DOP | tedesco |
+| Heuriger | DOP/IGP | tedesco |
+| Gemischter Satz | DOP/IGP | tedesco |
+| Jubiläumswein | DOP/IGP | tedesco |
+| Reserve | DOP | tedesco |
+| Schilcher | DOP/IGP | tedesco |
+| Sturm | IGP | tedesco |
 
 ### Portogallo
 
@@ -7548,67 +7180,40 @@ Vinho Regional Transmontano
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Denominação de origem DOP portoghese
-
-Denominação de origem controlada DOP portoghese
-
-DO DOP portoghese
-
-DOC DOP portoghese
-
-Indicação de proveniência regulamentada IGP portoghese
-
-IPR IGP portoghese
-
-Vinho doce natural DOP portoghese
-
-Vinho generoso DOP portoghese
-
-Vinho regional IGP portoghese
+| Denominação de origem | DOP | portoghese |
+|---|---|---|
+| Denominação de origem controlada | DOP | portoghese |
+| DO | DOP | portoghese |
+| DOC | DOP | portoghese |
+| Indicação de proveniência regulamentada | IGP | portoghese |
+| IPR | IGP | portoghese |
+| Vinho doce natural | DOP | portoghese |
+| Vinho generoso | DOP | portoghese |
+| Vinho regional | IGP | portoghese |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Canteiro DOP portoghese
-
-Colheita Seleccionada DOP portoghese
-
-Crusted/Crusting DOP inglese
-
-Escolha DOP portoghese
-
-Escuro DOP portoghese
-
-Fino DOP portoghese
-
-Frasqueira DOP portoghese
-
-Garrafeira DOP/IGP portoghese
-
-Lágrima DOP portoghese
-
-Leve DOP portoghese
-
-Nobre DOP portoghese
-
-Reserva DOP portoghese
-
-Velha reserva (*o* grande reserva) DOP portoghese
-
-Ruby DOP inglese
-
-Solera DOP portoghese
-
-Super reserva DOP portoghese
-
-Superior DOP portoghese
-
-Tawny DOP inglese
-
-Vintage, *seguita o no da*Late Bottle
-
-(LBV) *o* Character DOP inglese
-
-Vintage DOP inglese
+| Canteiro | DOP | portoghese |
+|---|---|---|
+| Colheita Seleccionada | DOP | portoghese |
+| Crusted/Crusting | DOP | inglese |
+| Escolha | DOP | portoghese |
+| Escuro | DOP | portoghese |
+| Fino | DOP | portoghese |
+| Frasqueira | DOP | portoghese |
+| Garrafeira | DOP/IGP | portoghese |
+| Lágrima | DOP | portoghese |
+| Leve | DOP | portoghese |
+| Nobre | DOP | portoghese |
+| Reserva | DOP | portoghese |
+| Velha reserva (*o* grande reserva) | DOP | portoghese |
+| Ruby | DOP | portoghese |
+| Solera | DOP | portoghese |
+| Super reserva | DOP | portoghese |
+| Superior | DOP | portoghese |
+| Tawny | DOP | inglese |
+| Vintage, *seguita o no da*Late Bottle (LBV) <br>*o* Character | DOP | inglese |
+| Vintage | DOP | inglese |
 
 ### Romania
 
@@ -7632,7 +7237,7 @@ Bohotin *seguita o no dal nome della sottoregione*
 
 Cernăteşti – Podgoria *seguita o no dal nome della sottoregione*
 
-Coteşti *seguita o no dal nome della sott**oregione*
+Coteşti *seguita o no dal nome della sottoregione*
 
 Cotnari
 
@@ -7660,7 +7265,7 @@ Dealu Mare *seguita o no da* Valea Călugărească
 
 Dealu Mare *seguita o no da* Zoreşti
 
-Drăgăşani *seguita o no dal nome d**ella sottoregione*
+Drăgăşani *seguita o no dal nome della sottoregione*
 
 Huşi *seguita o no da* Vutcani
 
@@ -7674,7 +7279,7 @@ Iaşi *seguita o no da* Uricani
 
 Lechinţa *seguita o no dal nome della sottoregione*
 
-Mehedinţi *seguita o no**da* Corcova
+Mehedinţi *seguita o no da* Corcova
 
 Mehedinţi *seguita o no da* Golul Drâncei
 
@@ -7698,7 +7303,7 @@ Oltina *seguita o no dal nome della sottoregione*
 
 Panciu *seguita o no dal nome della sottoregione*
 
-Pietroasa *seguita o no dal n**ome della sottoregione*
+Pietroasa *seguita o no dal nome della sottoregione*
 
 Recaş *seguita o no dal nome della sottoregione*
 
@@ -7708,7 +7313,7 @@ Sarica Niculiţel *seguita o no da* Tulcea
 
 Sebeş – Apold *seguita o no dal nome della sottoregione*
 
-Segarcea *seguita o no dal nome del**la sottoregione*
+Segarcea *seguita o no dal nome della sottoregione*
 
 Ştefăneşti *seguita o no da* Costeşti
 
@@ -7730,7 +7335,7 @@ Dealurile Moldovei *o, secondo il caso,* Dealurile Hârlăului
 
 Dealurile Moldovei *o, secondo il caso,* Dealurile Huşilor
 
-Dealurile Moldovei *o,**secondo il caso,* Dealurile Iaşilor
+Dealurile Moldovei *o, secondo il caso,* Dealurile Iaşilor
 
 Dealurile Moldovei *o, secondo il caso,* Dealurile Tutovei
 
@@ -7758,43 +7363,34 @@ Viile Timişului
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Vin cu denumire de origine controlată DOP rumeno
-
-(D.O.C.), *seguito da*:
-
-- – Cules la maturitate deplină – C.M.D.
-- – Cules târziu – C.T.
-- – Cules la înnobilarea boabelor – C.I.B.
-
-Vin spumant cu denumire de origine DOP rumeno
-
-controlată – D.O.C.
-
-Vin cu indicaţie geografică IGP rumeno
+| Vin cu denumire de origine controlată (D.O.C.), *seguito da*:– Cules la maturitate deplină – C.M.D.– Cules târziu – C.T.– Cules la înnobilarea boabelor – C.I.B. | DOP | rumeno |
+|---|---|---|
+| Vin spumant cu denumire de origine controlată – D.O.C. | DOP | rumeno |
+| Vin cu indicaţie geografică | IGP | rumeno |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Rezervă DOP/IGP rumeno
-
-Vin de vinotecă DOP rumeno
+| Rezervă | DOP/IGP | rumeno |
+|---|---|---|
+| Vin de vinotecă | DOP | rumeno |
 
 ### Slovenia
 
 #### Vini a denominazione di origine protetta
 
-Bela krajina *seguita o no dal nome di un’unità geografica più picco**la e/o dal nome di un vigneto*
+Bela krajina *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
 Belokranjec *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
 Bizeljčan *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
-Bizeljsko-Sremič *seguita o no dal**nome di un’unità geografica più piccola e/o dal nome di un vigneto*
+Bizeljsko-Sremič *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
 *Termine equivalente*: Sremič-Bizeljsko
 
 Cviček, Dolenjska *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
-Dolenjska *seguita o no dal nome di un’unità ge**ografica più piccola e/o dal nome di un vigneto*
+Dolenjska *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
 Goriška Brda *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
@@ -7808,7 +7404,7 @@ Prekmurje *seguita o no dal nome di un’unità geografica più piccola e/o dal 
 
 *Termine equivalente*: Prekmurčan
 
-Slovenska Istra *seguita o no dal no**me di un’unità geografica più piccola e/o dal nome di un vigneto*
+Slovenska Istra *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
 Štajerska Slovenija *seguita o no dal nome di un’unità geografica più piccola e/o dal nome di un vigneto*
 
@@ -7828,45 +7424,14 @@ Primorska eventualmente seguita dall’espressione «mlado vino», le denominazi
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Kakovostno vino z zaščitenim DOP sloveno
-
-geografskim poreklom (kakovostno vino
-
-ZGP), *seguita o no da*Mlado vino
-
-Kakovostno peneče vino z zaščitenim DOP sloveno
-
-geografskim poreklom (Kakovostno
-
-vino ZGP)
-
-Penina DOP sloveno
-
-Vino s priznanim tradicionalnim DOP sloveno
-
-poimenovanjem (vino PTP)
-
-Renome DOP sloveno
-
-Vrhunsko vino z zaščitenim geografskim DOP sloveno
-
-poreklom (vrhunsko vino ZGP), *seguita*
-
-*o no da**:*
-
-- – Pozna trgatev
-- – Izbor
-- – Jagodni izbor
-- – Suhi jagodni izbor
-- – Ledeno vino
-- – Arhivsko vino (Arhiva)
-- – Slamnovino (vino iz sušenega grozdja)
-
-Vrhunsko peneče vino z zaščitenim IGP sloveno
-
-geografskim poreklom (Vrhunsko
-
-peneče vino ZGP)
+| Kakovostno vino z zaščitenim geografskim poreklom (kakovostno vino ZGP), *seguita o no da* Mlado vino | DOP | sloveno |
+|---|---|---|
+| Kakovostno peneče vino z zaščitenim geografskim poreklom (Kakovostno vino ZGP) | DOP | sloveno |
+| Penina | DOP | sloveno |
+| Vino s priznanim tradicionalnim poimenovanjem (vino PTP) | DOP | sloveno |
+| Renome | DOP | sloveno |
+| Vrhunsko vino z zaščitenim geografskim poreklom (vrhunsko vino ZGP), *seguita o no da*:– Pozna trgatev– Izbor– Jagodni izbor– Suhi jagodni izbor– Ledeno vino– Arhivsko vino (Arhiva)– Slamnovino (vino iz sušenega grozdja) | DOP | sloveno |
+| Vrhunsko peneče vino z zaščitenim geografskim poreklom (Vrhunsko peneče vino ZGP) | IGP | sloveno |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
@@ -7896,13 +7461,13 @@ Južnoslovenská vinohradnícka oblasť *seguita o no da* Štúrovský vinohradn
 
 Malokarpatská vinohradnícka oblasť *seguita o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
-Malokarpatská vinohradnícka oblasť *seguit**a o no da* Bratislavský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť *seguita o no da* Bratislavský vinohradnícky rajón
 
 Malokarpatská vinohradnícka oblasť *seguita o no da* Doľanský vinohradnícky rajón
 
 Malokarpatská vinohradnícka oblasť *seguita o no da* Hlohovecký vinohradnícky rajón
 
-Malokarpatská vinohradnícka oblasť *seguita o no**da* Modranský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť *seguita o no da* Modranský vinohradnícky rajón
 
 Malokarpatská vinohradnícka oblasť *seguita o no da* Orešanský vinohradnícky rajón
 
@@ -7920,7 +7485,7 @@ Malokarpatská vinohradnícka oblasť *seguita o no da* Vrbovský vinohradnícky
 
 Malokarpatská vinohradnícka oblasť *seguita o no da* Záhorský vinohradnícky rajón
 
-Nitrianska vinohradnícka oblasť *seguita o no dal nome della sottoregione e/o di un’un**ità geografica più piccola*
+Nitrianska vinohradnícka oblasť *seguita o no dal nome della sottoregione e/o di un’unità geografica più piccola*
 
 Nitrianska vinohradnícka oblasť *seguita o no da* Nitriansky vinohradnícky rajón
 
@@ -7966,7 +7531,7 @@ Východoslovenská vinohradnícka oblasť *seguita o no da* Michalovský vinohra
 
 Východoslovenská vinohradnícka oblasť *seguita o no da* Moldavský vinohradnícky rajón
 
-Východoslovenská vinohradnícka oblasť *seguita**o no da* Sobranecký vinohradnícky rajón
+Východoslovenská vinohradnícka oblasť *seguita o no da* Sobranecký vinohradnícky rajón
 
 #### Vini a indicazione geografica protetta
 
@@ -7978,46 +7543,28 @@ Nitrianska vinohradnícka oblasť *eventualmente accompagnata dall’espressione
 
 Stredoslovenská vinohradnícka oblasť *eventualmente accompagnata dall’espressione*«oblastné vino»
 
-Východoslovenská vinohradnícka oblasť *eventualme**nte accompagnata dall’espressione*«oblastné vino»
+Východoslovenská vinohradnícka oblasť *eventualmente accompagnata dall’espressione*«oblastné vino»
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Akostné víno DOP slovacco
-
-Akostné víno s prívlastkom, *seguita da*: DOP slovacco
-
-- – Kabinetné
-- – Neskorý zber
-- – Výber z hrozna
-- – Bobuľovývýber
-- – Hrozienkový výber
-- – Cibébový výber
-- – L’adový zber
-- – Slamové víno
-
-Esencia DOP slovacco
-
-Forditáš DOP slovacco
-
-Mášláš DOP slovacco
-
-Pestovateľský sekt DOP slovacco
-
-Samorodné DOP slovacco
-
-Sekt vinohradníckej oblasti DOP slovacco
-
-Výber (3)(4)(5)(6) putňový DOP slovacco
-
-Výberová esencia DOP slovacco
+| Akostné víno | DOP | slovacco |
+|---|---|---|
+| Akostné víno s prívlastkom, *seguita da*:– Kabinetné– Neskorý zber– Výber z hrozna– Bobuľovývýber– Hrozienkový výber– Cibébový výber– L’adový zber– Slamové víno | DOP | slovacco |
+| Esencia | DOP | slovacco |
+| Forditáš | DOP | slovacco |
+| Mášláš | DOP | slovacco |
+| Pestovateľský sekt | DOP | slovacco |
+| Samorodné | DOP | slovacco |
+| Sekt vinohradníckej oblasti | DOP | slovacco |
+| Výber (3)(4)(5)(6) putňový | DOP | slovacco |
+| Výberová esencia | DOP | slovacco |
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. b), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-Mladé víno DOP slovacco
-
-Archívne víno DOP slovacco
-
-Panenská úroda DOP slovacco
+| Mladé víno | DOP | slovacco |
+|---|---|---|
+| Archívne víno | DOP | slovacco |
+| Panenská úroda | DOP | slovacco |
 
 ### Regno Unito
 
@@ -8117,9 +7664,9 @@ Wales *sostituita o no da*Wrexham
 
 #### Menzioni tradizionali (art. 118 duovicies, par. 1, lett. a), del regolamento (CE) n. 1234/2007 del Consiglio)
 
-quality (sparkling) wine DOP inglese
-
-Regional vine IGP inglese
+| quality (sparkling) wine | DOP | inglese |
+|---|---|---|
+| Regional vine | IGP | inglese |
 
 - NB: i termini in corsivo sono indicati solo a titolo informativo o esplicativo e non sono quindi soggetti alle disposizioni in materia di protezione di cui al presente Allegato.
 
@@ -8593,15 +8140,15 @@ Appendice 1
 |  | Eau-de-vie de Jura | Francia |
 |  | Cognac | Francia |
 |  | (La denominazione «*Cognac*» può essere completata da una delle seguenti menzioni: |  |
-|  | *–**Fine* | Francia |
-|  | *–**Grande Fine Champagne* | Francia |
-|  | *–**Grande Champagne* | Francia |
-|  | *–**Petite Fine Champagne* | Francia |
-|  | *–**Petite Champagne* | Francia |
-|  | *–**Fine Champagne* | Francia |
-|  | *–**Borderies* | Francia |
-|  | *–**Fins Bois* | Francia |
-|  | *–**Bons Bois)* | Francia |
+|  | *–* *Fine* | Francia |
+|  | *–* *Grande Fine Champagne* | Francia |
+|  | *–* *Grande Champagne* | Francia |
+|  | *–* *Petite Fine Champagne* | Francia |
+|  | *–* *Petite Champagne* | Francia |
+|  | *–* *Fine Champagne* | Francia |
+|  | *–* *Borderies* | Francia |
+|  | *–* *Fins Bois* | Francia |
+|  | *–* *Bons Bois)* | Francia |
 |  | Fine Bordeaux | Francia |
 |  | Fine de Bourgogne | Francia |
 |  | Armagnac | Francia |
@@ -8628,7 +8175,7 @@ Appendice 1
 |  | Aguardente de Vinho da Região dos Vinhos Verdes de Alvarinho | Portogallo |
 |  | Aguardente de Vinho Lourinhã | Portogallo |
 |  | *Сунгурларска гроздова ракия/Гроздова ракия от Сунгурларе/Sungurlarska grozdova rakiya/Grozdova rakiya* di Sungurlare | Bulgaria |
-|  | *Сливенска перла (Сливенска гроздова ракия/Гроздова ракия от Сливен)/ Slivenska perla (Slivenska grozdova rak**i**ya/Grozdova rakiya* di Sliven) | Bulgaria |
+|  | *Сливенска перла (Сливенска гроздова ракия/Гроздова ракия от Сливен)/ Slivenska perla (Slivenska grozdova rakiya/Grozdova rakiya* di Sliven) | Bulgaria |
 |  | *Стралджанска Мускатова ракия/Мускатова ракия от Стралджа/Straldjanska Muscatova rakiya/Muscatova rakiya* di Straldja | Bulgaria |
 |  | *Поморийска гроздова ракия/Гроздова ракия от Поморие/Pomoriyska grozdova rakiya/Grozdova rakiya*di Pomorie | Bulgaria |
 |  | *Русенска бисерна гроздова ракия/Бисерна гроздова ракия от Русе/Russenska biserna grozdova rakiya/Biserna grozdova rakiya* di Ruse | Bulgaria |
@@ -8749,7 +8296,7 @@ Appendice 1
 |  | Dolenjski sadjevec | Slovenia |
 |  | *Троянска сливова ракия/Сливова ракия от Троян/Troyanska slivova rakiya/Slivova rakiya* di Troyan, | Bulgaria |
 |  | *Силистренска кайсиева ракия/Кайсиева ракия от Силистра/Silistrenska kayssieva rakiya/Kayssieva rakiya* di Silistra, | Bulgaria |
-|  | *Тервелска кайсиева ракия/Кайсиева ракия от Тервел/Tervelska kayssieva rak**i**ya/Kayssieva rakiya* di Tervel, | Bulgaria |
+|  | *Тервелска кайсиева ракия/Кайсиева ракия от Тервел/Tervelska kayssieva rakiya/Kayssieva rakiya* di Tervel, | Bulgaria |
 |  | *Ловешка сливова ракия/Сливова ракия от Ловеч/Loveshka slivova rakiya/Slivova rakiya* di Lovech | Bulgaria |
 |  | Pălincă | Romania |
 |  | Țuică Zetea de Medieșu Aurit | Romania |
@@ -8782,7 +8329,7 @@ Appendice 1
 |  | Polska Wódka/Polish Vodka | Polonia |
 |  | Laugarício Vodka | Slovacchia |
 |  | Originali Lietuviška degtinė/Original Lithuanian vodka | Lituania |
-|  | Vodka di erbe della pianura del Podlasie settentrionale aromatizzata con un estratto di erba di bisonte/*Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstra**k**tem z trawy żubrowej* | Polonia |
+|  | Vodka di erbe della pianura del Podlasie settentrionale aromatizzata con un estratto di erba di bisonte/*Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polonia |
 |  | Latvijas Dzidrais | Lettonia |
 |  | Rīgas Degvīns | Lettonia |
 |  | Estonian vodka | Estonia |
@@ -10451,9 +9998,7 @@ Appendice 6
 
 # Prodotti di origine animale
 
-## Capitolo I
-
-## Settori in cui l’equivalenza è reciprocamente riconosciuta
+## Capitolo I: Settori in cui l’equivalenza è reciprocamente riconosciuta
 
 ### «Prodotti d’origine animale destinati al consumo umano»
 
@@ -10601,8 +10146,6 @@ La Svizzera si fa carico delle spese a essa imputabili per le operazioni che ris
 | Condizioni commerciali | Equivalenza |  |
 | Unione europea**<sup>[^119]∗</sup>** | Svizzera<sup>**<sup>*</sup>**</sup> |  |
 | 1. Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili (GU L 147 del 31.5.2001, pag. 1).2. Regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano e che abroga il regolamento (CE) n. 1774/2002 (regolamento sui sottoprodotti di origine animale) (GU L 300 del 14.11.2009, pag. 1).3. Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera (GU L 54 del 26.2.2011, pag. 1). | 1. Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC; RS *817.190)*2. Ordinanza del DFI del 23 novembre 2005 concernente l’igiene nella macellazione (OIgM; RS *817.190.1*)3. Ordinanza del 27 giugno 1995 sulle epizoozie (OFE, RS *916.401*).4. Ordinanza del 18 aprile 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali (OITE; RS *916.443.10*)5. Ordinanza del 25 maggio 2011 concernente l’eliminazione dei sottoprodotti di origine animale (OESA; RS *916.441.22*) | Sì con condizioni speciali |
-
-- [tab]
 
 Condizioni speciali
 
@@ -11111,14 +10654,14 @@ Le Parti adottano tutti i provvedimenti necessari per permettere alle rispettive
 
 Appendice 1
 
-# Elenchi delle rispettive ig oggetto di protezione dall’altra Parte
+# Elenco delle rispettive IG oggetto di protezione dall’altra parte
 
 ## 1. Elenco delle IG svizzere
 
 | Tipo di prodotto | Nome | Protezione (1) |
 |---|---|---|
 | Spezie: | Munder Safran | DOP |
-| Formaggi: | Berner Alpkäse/Berner Hobelkäse | DOP |
+| Formaggi: | Berner Alpkäse / Berner Hobelkäse | DOP |
 |  | Formaggio d’alpe ticinese | DOP |
 |  | Glarner Alpkäse | DOP |
 |  | L’Etivaz | DOP |
@@ -11131,1325 +10674,1332 @@ Appendice 1
 |  | Werdenberger Sauerkäse / Liechtensteiner Sauerkäse / Bloderkäse | DOP |
 | Frutta: | Poire à Botzi | DOP |
 | Ortaggi o legumi: | Cardon épineux genevois | DOP |
-| Prodotti carnei e di salumeria: | Glarner Kalberwurst | IGP |
+| Prodotti carnei e di salumeria: | Appenzeller Mostbröckli | IGP |
+|  | Appenzeller Pantli | IGP |
+|  | Appenzeller Siedwurst | IGP |
+|  | Berner Zungenwurst | IGP |
+|  | Bündnerfleisch | IGP |
+|  | Glarner Kalberwurst | IGP |
 |  | Jambon cru du Valais | IGP |
 |  | Lard sec du Valais | IGP |
 |  | Longeole | IGP |
-|  | Saucisse d’Ajoie | IGP |
-|  | Saucisson neuchâtelois/Saucisse neuchâteloise | IGP |
-|  | Saucisson vaudois | IGP |
 |  | Saucisse aux choux vaudoise | IGP |
-|  | St. Galler Bratwurst/St. Galler Kalbsbratwurst | IGP |
-|  | Bündnerfleisch | IGP |
+|  | Saucisse d’Ajoie | IGP |
+|  | Saucisson neuchâtelois / Saucisse neuchâteloise | IGP |
+|  | Saucisson vaudois | IGP |
+|  | St. Galler Bratwurst / St. Galler Kalbsbratwurst | IGP |
 |  | Viande séchée du Valais | IGP |
-| Prodotti di panetteria: | Zuger Kirschtorte[^127] | IGP |
-|  | Pain de seigle valaisan/Walliser Roggenbrot | DOP |
+| Prodotti di panetteria: | Cuchaule / Freiburger Safranbrot | DOP |
+|  | Zuger Kirschtorte | IGP |
+|  | Pain de seigle valaisan / Walliser Roggenbrot | DOP |
 | Prodotti della molitura: | Rheintaler Ribel/Türggen Ribel | DOP |
-| [tab](1) Conformemente alla legislazione svizzera vigente, come contenuto nell’appendice 2. |  |  |
+| (1) Conformemente alla legislazione svizzera vigente, come contenuto nell’appendice 2. |  |  |
 
 ## 2. Elenco delle IG dell’Unione
 
-Le classi di prodotti figurano all’allegato II del regolamento di esecuzione (UE) n. 668/2014 della Commissione (GU L 179 del 19.6.2014, pag. 36)
+Le classi di prodotti figurano all’allegato XI del regolamento di esecuzione (UE) n. 668/2014 della Commissione (GU L 179 del 19.6.2014, pag. 36)
 
-| Nome | Traslitterazione in caratteri <br>latini | Protezione (1) | Tipo di prodotto |
-|---|---|---|---|
-| Gailtaler Almkäse |  | DOP | Formaggi |
-| Gailtaler Speck |  | IGP | Prodotti a base di carne |
-| Marchfeldspargel |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pöllauer Hirschbirne |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Steirische Käferbohne |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Steirischer Kren |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Steirisches Kürbiskernöl |  | IGP | Oli e grassi |
-| Tiroler Almkäse / <br>Tiroler Alpkäse |  | DOP | Formaggi |
-| Tiroler Bergkäse |  | DOP | Formaggi |
-| Tiroler Graukäse |  | DOP | Formaggi |
-| Tiroler Speck |  | IGP | Prodotti a base di carne |
-| Vorarlberger Alpkäse |  | DOP | Formaggi |
-| Vorarlberger Bergkäse |  | DOP | Formaggi |
-| Wachauer Marille |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Waldviertler Graumohn |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Beurre d’Ardenne |  | DOP | Oli e grassi |
-| Brussels grondwitloof |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fromage de Herve |  | DOP | Formaggi |
-| Gentse azalea |  | IGP | Fiori e piante ornamentali |
-| Geraardsbergse Mattentaart |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria |
-| Jambon d’Ardenne |  | IGP | Prodotti a base di carne |
-| Liers vlaaike |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria |
-| Pâté gaumais |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Plate de Florenville |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Poperingse hopscheuten / Poperingse hoppescheuten |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Potjesvlees uit de Westhoek |  | IGP | Prodotti a base di carne |
-| Vlaams – Brabantse <br>Tafeldruif |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Vlaamse laurier |  | IGP | Fiori e piante ornamentali |
-| Bulgarsko rozovo maslo |  | IGP | Oli essenziali |
-| Горнооряховски суджук | Gornooryahovski sudzhuk | IGP | Prodotti a base di carne |
-| Γλυκό Τριαντάφυλλο Αγρού | Glyko Triantafyllo Agrou | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Κολοκάσι Σωτήρας / Κολοκάσι-Πούλλες Σωτήρας | Kolokasi Sotiras / <br>Kolokasi-Poulles Sotiras | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κουφέτα Αμυγδάλου Γεροσκήπου | Koufeta Amygdalou Geroskipou | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Λουκούμι Γεροσκήπου | Loukoumi Geroskipou | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Παφίτικο Λουκάνικο | Pafitiko Loukaniko | IGP | Prodotti a base di carne |
-| Březnický ležák |  | IGP | Birre |
-| Brněnské pivo/Starobrněnské pivo |  | IGP | Birre |
-| Budějovické pivo |  | IGP | Birre |
-| Budějovický měšťanský var |  | IGP | Birre |
-| Černá Hora |  | IGP | Birre |
-| České pivo |  | IGP | Birre |
-| Českobudějovické pivo |  | IGP | Birre |
-| Český kmín |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Chamomilla bohemica |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Chelčicko — Lhenické ovoce |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Chodské pivo |  | IGP | Birre |
-| Hořické trubičky |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Jihočeská Niva |  | IGP | Formaggi |
-| Jihočeská Zlatá Niva |  | IGP | Formaggi |
-| Karlovarské oplatky |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Karlovarské trojhránky |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Karlovarský suchar |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Lomnické suchary |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Mariánskolázeňské oplatky |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Nošovické kysané zelí |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olomoucké tvarůžky |  | IGP | Formaggi |
-| Pardubický perník |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pohořelický kapr |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Štramberské uši |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Třeboňský kapr |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Valašský frgál |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Všestarská cibule |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Žatecký chmel |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Znojemské pivo |  | IGP | Birre |
-| Aachener Printen |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Aachener Weihnachts-Leberwurst / Oecher Weihnachtsleberwurst |  | IGP | Prodotti a base di carne |
-| Abensberger Spargel / Abensberger Qualitäts-spargel |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Aischgründer Karpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Allgäuer Bergkäse |  | DOP | Formaggi |
-| Allgäuer Sennalpkäse |  | DOP | Formaggi |
-| Altenburger Ziegenkäse |  | DOP | Formaggi |
-| Ammerländer Dielenrauchschinken / Ammerländer Katenschinken |  | IGP | Prodotti a base di carne |
-| Ammerländer Schinken / Ammerländer Knochenschinken |  | IGP | Prodotti a base di carne |
-| Bamberger Hörnla / Bamberger Hörnle / Bamberger Hörnchen |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Bayerische Breze / Bayerische Brezn / Bayerische Brez’n / Bayerische Brezel |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Bayerischer Meerrettich / Bayerischer Kren |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Bayerisches Bier |  | IGP | Birre |
-| Bayerisches Rindfleisch / Rindfleisch aus Bayern |  | IGP | Carni fresche (e frattaglie) |
-| Bornheimer Spargel /<br>Spargel aus dem Anbaugebiet Bornheim |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Bremer Bier |  | IGP | Birre |
-| Bremer Klaben |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Diepholzer Moorschnucke |  | DOP | Carni fresche (e frattaglie) |
-| Dithmarscher Kohl |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Dortmunder Bier |  | IGP | Birre |
-| Dresdner Christstollen / Dresdner Stollen/ Dresdner Weihnachtsstollen |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Düsseldorfer Mostert / Düsseldorfer Senf Mostert / Düsseldorfer Urtyp Mostert / Aechter Düsseldorfer Mostert |  | IGP | Pasta di mostarda |
-| Elbe-Saale Hopfen |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Eichsfelder Feldgieker / Eichsfelder Feldkieker |  | IGP | Prodotti a base di carne |
-| Feldsalat von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Filderkraut / <br>Filderspitzkraut |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| IGP |  |  |  |
-| Flönz |  | IGP | Prodotti a base di carne |
-| Frankfurter Grüne Sosse / Frankfurter Grie Soss |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fränkischer Grünkern |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fränkischer Karpfen / Frankenkarpfen / Karpfen aus Franken |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Glückstädter Matjes |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Göttinger Feldkieker |  | IGP | Prodotti a base di carne |
-| Göttinger Stracke |  | IGP | Prodotti a base di carne |
-| Greussener Salami |  | IGP | Prodotti a base di carne |
-| Gurken von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Halberstädter Würstchen |  | IGP | Prodotti a base di carne |
-| Hessischer Apfelwein |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Hessischer Handkäse / Hessischer Handkäs |  | IGP | Formaggi |
-| Hofer Bier |  | IGP | Birre |
-| Hofer Rindfleischwurst |  | IGP | Prodotti a base di carne |
-| Holsteiner Karpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Holsteiner Katenschinken / Holsteiner Schinken/ Holsteiner Katenrauchschinken/ Holsteiner Knochenschinken |  | IGP | Prodotti a base di carne |
-| Hopfen aus der Hallertau |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Höri Bülle |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Kölsch |  | IGP | Birre |
-| Kulmbacher Bier |  | IGP | Birre |
-| Lausitzer Leinöl |  | IGP | Oli e grassi |
-| Lübecker Marzipan |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Lüneburger <br>Heidekartoffeln |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Lüneburger Heidschnucke |  | DOP | Carni fresche (e frattaglie) |
-| Mainfranken Bier |  | IGP | Birre |
-| Meissner Fummel |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Münchener Bier |  | IGP | Birre |
-| Nieheimer Käse |  | IGP | Formaggi |
-| Nürnberger Bratwürste / Nürnberger Rostbratwürste |  | IGP | Prodotti a base di carne |
-| Nürnberger Lebkuchen |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Obazda / Obatzter |  | IGP | Altri prodotti di origine animale |
-| Oberlausitzer Biokarpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Oberpfälzer Karpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Odenwälder <br>Frühstückskäse |  | DOP | Formaggi |
-| Oecher Puttes / <br>Aachener Puttes |  | IGP | Prodotti a base di carne |
-| Reuther Bier |  | IGP | Birre |
-| Rheinisches Apfelkraut |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Rheinisches Zuckerrübenkraut / Rheinischer <br>Zuckerrübensirup / <br>Rheinisches Rübenkraut |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Salate von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Salzwedeler Baumkuchen |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Schrobenhausener Sparge l / Spargel aus dem Schrobenhausener Land / Spargel aus dem Anbaugebiet Schrobenhausen |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Schwäbische Maultaschen / Schwäbische Suppenmaultaschen |  | IGP | Paste alimentari |
-| Schwäbische Spätzle / Schwäbische Knöpfle |  | IGP | Paste alimentari |
-| Schwäbisch-Hällisches Qualitätsschweinefleisch |  | IGP | Carni fresche (e frattaglie) |
-| Schwarzwälder Schinken |  | IGP | Prodotti a base di carne |
-| Schwarzwaldforelle |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Spalt Spalter |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Spargel aus Franken / Fränkischer Spargel /Franken-Spargel |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Spreewälder Gurken |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Spreewälder Meerrettich |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Stromberger Pflaume |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Tettnanger Hopfen |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Thüringer Leberwurst |  | IGP | Prodotti a base di carne |
-| Thüringer Rostbratwurst |  | IGP | Prodotti a base di carne |
-| Thüringer Rotwurst |  | IGP | Prodotti a base di carne |
-| Tomaten von der Insel <br>Reichenau |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Walbecker Spargel |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Weideochse <br>vom Limpurger Rind |  | DOP | Carni fresche (e frattaglie) |
-| Weisslacker / Allgäuer Weisslacker |  | DOP | Formaggi |
-| Westfälischer <br>Knochenschinken |  | IGP | Prodotti a base di carne |
-| Westfälischer <br>Pumpernickel |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Danablu |  | IGP | Formaggi |
-| Esrom |  | IGP | Formaggi |
-| Lammefjordsgulerod |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Lammefjordskartofler |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Vadehavslam |  | IGP | Carni fresche (e frattaglie) |
-| Vadehavsstude |  | IGP | Carni fresche (e frattaglie) |
-| Άγιος Ματθαίος Κέρκυρας | Agios Mattheos Kerkyras | IGP | Oli e grassi |
-| Αγουρέλαιο Χαλκιδικής | Agoureleo Chalkidikis | DOP | Oli e grassi |
-| Ακτινίδιο Πιερίας | Aktinidio Pierias | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ακτινίδιο Σπερχειού | Aktinidio Sperchiou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ανεβατό | Anevato | DOP | Formaggi |
-| Αποκορώνας Χανίων Κρήτης | Apokoronas Chanion <br>Kritis | DOP | Oli e grassi |
-| Αρνάκι Ελασσόνας | Arnaki Elassonas | DOP | Carni fresche (e frattaglie) |
-| Αρχάνες Ηρακλείου Κρήτης | Arxanes Irakliou Kritis | DOP | Oli e grassi |
-| Αυγοτάραχο <br>Μεσολογγίου | Avgotaracho <br>Messolongiou | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Βιάννος Ηρακλείου Κρήτης | Viannos Irakliou Kritis | DOP | Oli e grassi |
-| Βόρειος Μυλοπόταμος Ρεθύμνης Κρήτης | Vorios Mylopotamos Rethymnis Kritis | DOP | Oli e grassi |
-| Γαλανό Μεταγγιτσίου Χαλκιδικής | Galano Metaggitsiou Chalkidikis | DOP | Oli e grassi |
-| Γαλοτύρι | Galotyri | DOP | Formaggi |
-| Γραβιέρα Αγράφων | Graviera Agrafon | DOP | Formaggi |
-| Γραβιέρα Κρήτης | Graviera Kritis | DOP | Formaggi |
-| Γραβιέρα Νάξου | Graviera Naxou | DOP | Formaggi |
-| Ελιά Καλαμάτας | Elia Kalamatas | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Εξαιρετικό παρθένο ελαιόλαδο «Τροιζηνία» | Exeretiko partheno <br>eleolado «Trizinia» | DOP | Oli e grassi |
-| Εξαιρετικό παρθένο ελαιόλαδο Θραψανό | Exeretiko partheno <br>eleolado Thrapsano | DOP | Oli e grassi |
-| Εξαιρετικό Παρθένο Ελαιόλαδο Σέλινο Κρήτης | Exeretiko Partheno <br>Eleolado Selino Kritis | DOP | Oli e grassi |
-| Ζάκυνθος | Zakynthos | IGP | Oli e grassi |
-| Θάσος | Thassos | IGP | Oli e grassi |
-| Θρούμπα Αμπαδιάς Ρεθύμνης Κρήτης | Throumpa Ampadias Rethymnis Kritis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Θρούμπα Θάσου | Throumpa Thassou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Θρούμπα Χίου | Throumpa Chiou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Καλαθάκι Λήμνου | Kalathaki Limnou | DOP | Formaggi |
-| Καλαμάτα | Kalamata | DOP | Oli e grassi |
-| Κασέρι | Kasseri | DOP | Formaggi |
-| Κατίκι Δομοκού | Katiki Domokou | DOP | Formaggi |
-| Κατσικάκι Ελασσόνας | Katsikaki Elassonas | DOP | Carni fresche (e frattaglie) |
-| Κελυφωτό φυστίκι Φθιώτιδας | Kelifoto fystiki Fthiotidas | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κεράσια τραγανά Ροδοχωρίου | Kerassia Tragana <br>Rodochoriou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κεφαλογραβιέρα | Kefalograviera | DOP | Formaggi |
-| Κεφαλονιά | Kefalonia | IGP | Oli e grassi |
-| Κολυμβάρι Χανίων Κρήτης | Kolymvari Chanion Kritis | DOP | Oli e grassi |
-| Κονσερβολιά Αμφίσσης | Konservolia Amfissis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κονσερβολιά Αρτας | Konservolia Artas | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κονσερβολιά Αταλάντης | Konservolia Atalantis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κονσερβολιά Πηλίου Βόλου | Konservolia Piliou Volou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κονσερβολιά Ροβίων | Konservolia Rovion | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κονσερβολιά Στυλίδας | Konservolia Stylidas | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κοπανιστή | Kopanisti | DOP | Formaggi |
-| Κορινθιακή Σταφίδα Βοστίτσα | Korinthiaki Stafida <br>Vostitsa | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κουμ Κουάτ Κέρκυρας | Koum kouat Kerkyras | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Κρανίδι Αργολίδας | Kranidi Argolidas | DOP | Oli e grassi |
-| Κρητικό παξιμάδι | Kritiko paximadi | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Κροκεές Λακωνίας | Krokees Lakonias | DOP | Oli e grassi |
-| Κρόκος Κοζάνης | Krokos Kozanis | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Λαδοτύρι Μυτιλήνης | Ladotyri Mytilinis | DOP | Formaggi |
-| Λακωνία | Lakonia | IGP | Oli e grassi |
-| Λέσβος / Μυτιλήνη | Lesvos / Mytilini | IGP | Oli e grassi |
-| Λυγουριό Ασκληπιείου | Lygourio Asklipiiou | DOP | Oli e grassi |
-| Μανούρι | Manouri | DOP | Formaggi |
-| Μανταρίνι Χίου | Mandarini Chiou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Μαστίχα Χίου | Masticha Chiou | DOP | Gomme e resine naturali |
-| Μαστιχέλαιο Χίου | Mastichelaio Chiou | DOP | Oli essenziali |
-| Μέλι Ελάτης Μαινάλου Βανίλια | Meli Elatis Menalou Vanilia | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Μεσσαρά | Messara | DOP | Oli e grassi |
-| Μετσοβόνε | Metsovone | DOP | Formaggi |
-| Μήλα Ζαγοράς Πηλίου | Mila Zagoras Piliou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Μήλα Ντελίσιους Πιλαφά Τριπόλεως | Mila Delicious Pilafa Tripoleos | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Μήλο Καστοριάς | Milo Kastorias | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Μπάτζος | Batzos | DOP | Formaggi |
-| Ξερά σύκα Κύμης | Xera syka Kymis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ξύγαλο Σητείας / Ξίγαλο Σητείας | Xygalo Siteias / Xigalo Siteias | DOP | Formaggi |
-| Ξηρά Σύκα Ταξιάρχη | Xira Syka Taxiarchi | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ξυνομυζήθρα Κρήτης | Xynomyzithra Kritis | DOP | Formaggi |
-| Ολυμπία | Olympia | IGP | Oli e grassi |
-| Πατάτα Κάτω Νευροκοπίου | Patata Kato Nevrokopiou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Πατάτα Νάξου | Patata Naxou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Πεζά Ηρακλείου Κρήτης | Peza Irakliou Kritis | DOP | Oli e grassi |
-| Πέτρινα Λακωνίας | Petrina Lakonias | DOP | Oli e grassi |
-| Πηχτόγαλο Χανίων | Pichtogalo Chanion | DOP | Formaggi |
-| Πορτοκάλια Μάλεμε Χανίων Κρήτης | Portokalia Maleme <br>Chanion Kritis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Πράσινες Ελιές <br>Χαλκιδικής | Prasines Elies Chalkidikis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Πρέβεζα | Preveza | IGP | Oli e grassi |
-| Ροδάκινα Νάουσας | Rodakina Naoussas | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ρόδος | Rodos | IGP | Oli e grassi |
-| Σάμος | Samos | IGP | Oli e grassi |
-| Σαν Μιχάλη | San Michali | DOP | Formaggi |
-| Σητεία Λασιθίου Κρήτης | Sitia Lasithiou Kritis | DOP | Oli e grassi |
-| Σταφίδα Ζακύνθου | Stafida Zakynthou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Σταφίδα Ηλείας | Stafida Ilias | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Σταφίδα Σουλτανίνα Κρήτης | Stafida Soultanina Kritis | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Σύκα Βραβρώνας Μαρκοπούλου <br>Μεσογείων | Syka Vavronas Markopoulou Messongion | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Σφέλα | Sfela | DOP | Formaggi |
-| Τοματάκι Σαντορίνης | Tomataki Santorinis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Τσακώνικη μελιτζάνα Λεωνιδίου | Tsakoniki Melitzana Leonidiou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Τσίχλα Χίου | Tsikla Chiou | DOP | Gomme e resine naturali |
-| Φάβα Σαντορίνης | Fava Santorinis | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φάβα Φενεού | Fava Feneou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φασόλια Βανίλιες <br>Φενεού | Fasolia Vanilies Feneou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φασόλια (Γίγαντες Ελέφαντες) Πρεσπών Φλώρινας | Fassolia Gigantes Elefantes Prespon Florinas | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φασόλια (πλακέ μεγαλόσπερμα) Πρεσπών Φλώρινας | Fassolia (plake megalosperma) Prespon Florinas | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φασόλια γίγαντες – ελέφαντες Καστοριάς | Fassolia Gigantes-<br>Elefantes Kastorias | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φασόλια γίγαντες ελέφαντες Κάτω Νευροκοπίου | Fassolia Gigantes <br>Elefantes Kato Nevrokopiou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φασόλια κοινά μεσόσπερμα Κάτω Νευροκοπίου | Fassolia kina <br>Messosperma Kato Nevrokopiou | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φέτα | Feta | DOP | Formaggi |
-| Φιρίκι Πηλίου | Firiki Piliou | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φοινίκι Λακωνίας | Finiki Lakonias | DOP | Oli e grassi |
-| Φορμαέλλα Αράχωβας Παρνασσού | Formaella Arachovas Parnassou | DOP | Formaggi |
-| Φυστίκι Αίγινας | Fystiki Eginas | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Φυστίκι Μεγάρων | Fystiki Megaron | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Χανιά Κρήτης | Chania Kritis | IGP | Oli e grassi |
-| Aceite Campo de Calatrava |  | DOP | Oli e grassi |
-| Aceite Campo de Montiel |  | DOP | Oli e grassi |
-| Aceite de La Alcarria |  | DOP | Oli e grassi |
-| Aceite de la Rioja |  | DOP | Oli e grassi |
-| Aceite de la Comunitat Valenciana |  | DOP | Oli e grassi |
-| Aceite de Mallorca / <br>Aceite mallorquín / Oli <br>de Mallorca / Oli mallorquí |  | DOP | Oli e grassi |
-| Aceite de Terra Alta / <br>Oli de Terra Alta |  | DOP | Oli e grassi |
-| Aceite del Baix Ebre-Montsià / Oli del Baix Ebre-Montsià |  | DOP | Oli e grassi |
-| Aceite del Bajo Aragón |  | DOP | Oli e grassi |
-| Aceite de Lucena |  | DOP | Oli e grassi |
-| Aceite de Navarra |  | DOP | Oli e grassi |
-| Aceite Monterrubio |  | DOP | Oli e grassi |
-| Aceite Sierra del Moncayo |  | DOP | Oli e grassi |
-| Aceituna Aloreña de Málaga |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Aceituna de Mallorca/Aceituna Mallorquina/Oliva de Mallorca/Oliva Mallorquina |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Afuega’l Pitu |  | DOP | Formaggi |
-| Ajo Morado de las Pedroñeras |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Alcachofa de Benicarló / Carxofa de Benicarló |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Alcachofa de Tudela |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Alfajor de Medina Sidonia |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Almendra de Mallorca / Almendra Mallorquina / Ametlla de Mallorca / Ametlla Mallorquina |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Alubia de La Bãneza-León |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Antequera |  | DOP | Oli e grassi |
-| Arroz de Valencia / Arròs de València |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Arroz del Delta del Ebro / Arròs del Delta de l’Ebre |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Arzùa-Ulloa |  | DOP | Formaggi |
-| Avellana de Reus |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Azafrán de la Mancha |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Baena |  | DOP | Oli e grassi |
-| Berenjena de Almagro |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Botillo del Bierzo |  | IGP | Prodotti a base di carne |
-| Caballa de Andalucia |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Cabrales |  | DOP | Formaggi |
-| Calasparra |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Calçot de Valls |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carne de Ávila |  | IGP | Carni fresche (e frattaglie) |
-| Carne de Cantabria |  | IGP | Carni fresche (e frattaglie) |
-| Carne de la Sierra <br>de Guadarrama |  | IGP | Carni fresche (e frattaglie) |
-| Carne de Morucha <br>de Salamanca |  | IGP | Carni fresche (e frattaglie) |
-| Carne de Vacuno del País Vasco / Euskal Okela |  | IGP | Carni fresche (e frattaglie) |
-| Castaña de Galicia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cebolla Fuentes de Ebro |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cebreiro |  | DOP | Formaggi |
-| Cecina de León |  | IGP | Prodotti a base di carne |
-| Cereza del Jerte |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cerezas de la Montaña <br>de Alicante |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Chirimoya de la Costa tropical de Granada-Málaga |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Chorizo de Cantimpalos |  | IGP | Prodotti a base di carne |
-| Chorizo Riojano |  | IGP | Prodotti a base di carne |
-| Chosco de Tineo |  | IGP | Prodotti a base di carne |
-| Chufa de Valencia |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Cítricos Valencianos / Cítrics Valencians |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Clementinas de las Tierras del Ebro / Clementines <br>de les Terres de l’Ebre |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Coliflor de Calahorra |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cordero de Extremadura |  | IGP | Carni fresche (e frattaglie) |
-| Cordero de Navarra / Nafarroako Arkumea |  | IGP | Carni fresche (e frattaglie) |
-| Cordero Manchego |  | IGP | Carni fresche (e frattaglie) |
-| Cordero Segureño |  | IGP | Prodotti a base di carne |
-| Dehesa de Extremadura |  | DOP | Prodotti a base di carne |
-| Ensaimada de Mallorca / Ensaimada mallorquina |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Espárrago de Huétor-Tájar |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Espárrago de Navarra |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Estepa |  | DOP | Oli e grassi |
-| Faba Asturiana |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Faba de Lourenzá |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fesols de Santa Pau |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Gall del Penedès |  | IGP | Carni fresche (e frattaglie) |
-| Gamoneu / Gamonedo |  | DOP | Formaggi |
-| Garbanzo de Escacena |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Garbanzo de Fuentesaúco |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Gata-Hurdes |  | DOP | Oli e grassi |
-| Gofio Canario |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Granada Mollar de Elche / Granada de Elche |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Grelos de Galicia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Guijuelo |  | DOP | Prodotti a base di carne |
-| Idiazabal |  | DOP | Formaggi |
-| Jamón de Huelva |  | DOP | Prodotti a base di carne |
-| Jamón de Serón |  | IGP | Prodotti a base di carne |
-| Jamón de Teruel / <br>Paleta de Teruel |  | DOP | Prodotti a base di carne |
-| Jamón de Trevélez |  | IGP | Prodotti a base di carne |
-| Jijona |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Judías de El Barco <br>de Ávila |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Kaki Ribera del Xúquer |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Lacón Gallego |  | IGP | Carni fresche (e frattaglie) |
-| Lechazo de Castilla y León |  | IGP | Carni fresche (e frattaglie) |
-| Lenteja de La Armuña |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Lenteja de Tierra <br>de Campos |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Les Garrigues |  | DOP | Oli e grassi |
-| Los Pedroches |  | DOP | Prodotti a base di carne |
-| Mahón-Menorca |  | DOP | Formaggi |
-| Mantecadas de Astorga |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Mantecados de Estepa |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Mantequilla de l’Alt Urgell y la Cerdanya / Mantega de l’Alt Urgell i la Cerdanya |  | DOP | Oli e grassi |
-| Mantequilla de Soria |  | DOP | Oli e grassi |
-| Manzana de Girona / <br>Poma de Girona |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Manzana Reineta <br>del Bierzo |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mazapán de Toledo |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Mejillón de Galicia / Mexillón de Galicia |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Melocotón de Calanda |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melón de la Mancha |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melón de Torre <br>Pacheco-Murcia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melva de Andalucia |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Miel de Galicia / <br>Mel de Galicia |  | IGP | Altri prodotti di origine animale |
-| Miel de Granada |  | DOP | Altri prodotti di origine animale |
-| Miel de La Alcarria |  | DOP | Altri prodotti di origine animale |
-| Miel de Liébana |  | DOP | Altri prodotti di origine animale |
-| Miel de Tenerife |  | DOP | Altri prodotti di origine animale |
-| Mojama de Barbate |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Mojama de Isla Cristina |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Mongeta del Ganxet |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Montes de Granada |  | DOP | Oli e grassi |
-| Montes de Toledo |  | DOP | Oli e grassi |
-| Montoro-Adamuz |  | DOP | Oli e grassi |
-| Nísperos Callos <br>d’En Sarriá |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Oli de l’Empordà / <br>Aceite de L’Empordà |  | DOP | Oli e grassi |
-| Pa de Pagès Català |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Pan de Alfacar |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Pan de Cea |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Pan de Cruz de Ciudad Real |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Papas Antiguas de Canarias |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pasas de Málaga |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pataca de Galicia / Patata de Galicia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Patatas de Prades / Patates de Prades |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pemento da Arnoia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pemento de Herbón |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pemento de Mougán |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pemento de Oímbra |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pemento do Couto |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pera de Jumilla |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pera de Lleida |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Peras de Rincón de Soto |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Picón Bejes-Tresviso |  | DOP | Formaggi |
-| Pimentón de la Vera |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Pimentón de Murcia |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Pimiento Asado <br>del Bierzo |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pimiento <br>de Fresno-Benavente |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pimiento de Gernika <br>or Gernikako Piperra |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pimiento Riojano |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pimientos del Piquillo <br>de Lodosa |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Plátano de Canarias |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Polvorones de Estepa |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Pollo y Capón del Prat |  | IGP | Carni fresche (e frattaglie) |
-| Poniente de Granada |  | DOP | Oli e grassi |
-| Priego de Córdoba |  | DOP | Oli e grassi |
-| Queso Camerano |  | DOP | Formaggi |
-| Queso Casin |  | DOP | Formaggi |
-| Queso de Flor de Guía / Queso de Media Flor de Guía / Queso de Guía |  | DOP | Formaggi |
-| Queso de La Serena |  | DOP | Formaggi |
-| Queso de l’Alt Urgell <br>y la Cerdanya |  | DOP | Formaggi |
-| Queso de Murcia |  | DOP | Formaggi |
-| Queso de Murcia al vino |  | DOP | Formaggi |
-| Queso de Valdeón |  | IGP | Formaggi |
-| Queso Ibores |  | DOP | Formaggi |
-| Queso Los Beyos |  | IGP | Formaggi |
-| Queso Majorero |  | DOP | Formaggi |
-| Queso Manchego |  | DOP | Formaggi |
-| Queso Nata de Cantabria |  | DOP | Formaggi |
-| Queso Palmero / <br>Queso de la Palma |  | DOP | Formaggi |
-| Queso Tetilla / <br>Queixo Tetilla |  | DOP | Formaggi |
-| Queso Zamorano |  | DOP | Formaggi |
-| Quesucos de Liébana |  | DOP | Formaggi |
-| Roncal |  | DOP | Formaggi |
-| Rosée des Pyrénées <br>Catalanes |  | IGP | Carni fresche (e frattaglie) |
-| Salchichón de Vic / <br>Llonganissa de Vic |  | IGP | Prodotti a base di carne |
-| San Simón da Costa |  | DOP | Formaggi |
-| Sidra de Asturias / Sidra d’Asturies |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Sierra de Cadiz |  | DOP | Oli e grassi |
-| Sierra de Cazorla |  | DOP | Oli e grassi |
-| Sierra de Segura |  | DOP | Oli e grassi |
-| Sierra Mágina |  | DOP | Oli e grassi |
-| Siurana |  | DOP | Oli e grassi |
-| Sobao Pasiego |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Sobrasada de Mallorca |  | IGP | Prodotti a base di carne |
-| Tarta de Santiago |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Ternasco de Aragón |  | IGP | Carni fresche (e frattaglie) |
-| Ternera Asturiana |  | IGP | Carni fresche (e frattaglie) |
-| Ternera de Aliste |  | IGP | Carni fresche (e frattaglie) |
-| Ternera de Extremadura |  | IGP | Carni fresche (e frattaglie) |
-| Ternera de los Pirineos Catalanes / Vedella dels Pirineus Catalans / Vedell des Pyrénées Catalanes |  | IGP | Carni fresche (e frattaglie) |
-| Ternera de Navarra / Nafarroako Aratxea |  | IGP | Carni fresche (e frattaglie) |
-| Ternera Gallega |  | IGP | Carni fresche (e frattaglie) |
-| Tomate La Cañada |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Torta del Casar |  | DOP | Formaggi |
-| Turrón de Agramunt / Torró d’Agramunt |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Turrón de Alicante |  | IGP | Prodotti di panetteria <br>pasticceria, confetteri <br>o biscotteria |
-| Uva de mesa embolsada "Vinalopó" |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Vinagre de Jerez |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Vinagre del Condado de Huelva |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Vinagre de Montilla-Moriles |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Kainuun rönttönen |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria |
-| Kitkan viisas |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Lapin Poron kuivaliha |  | DOP | Prodotti a base di carne |
-| Lapin Poron kylmäsavuliha |  | DOP | Prodotti a base di carne |
-| Lapin Poron liha |  | DOP | Carni fresche (e frattaglie) |
-| Lapin Puikula |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Puruveden muikku |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Abondance |  | DOP | Formaggi |
-| Abricots rouges <br>du Roussillon |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Agneau de lait des Pyrénées |  | IGP | Carni fresche (e frattaglie) |
-| Agneau de l’Aveyron |  | IGP | Carni fresche (e frattaglie) |
-| Agneau de Lozère |  | IGP | Carni fresche (e frattaglie) |
-| Agneau de Pauillac |  | IGP | Carni fresche (e frattaglie) |
-| Agneau du Périgord |  | IGP | Carni fresche (e frattaglie) |
-| Agneau de Sisteron |  | IGP | Carni fresche (e frattaglie) |
-| Agneau du Bourbonnais |  | IGP | Carni fresche (e frattaglie) |
-| Agneau du Limousin |  | IGP | Carni fresche (e frattaglie) |
-| Agneau du Poitou-Charentes |  | IGP | Carni fresche (e frattaglie) |
-| Agneau du Quercy |  | IGP | Carni fresche (e frattaglie) |
-| Ail blanc de Lomagne |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ail de la Drôme |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ail fumé d’Arleux |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ail rose de Lautrec |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Anchois de Collioure |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Artichaut du Rousillon |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asperge des sables <br>des Landes |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asperges du Blayais |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Banon |  | DOP | Formaggi |
-| Barèges-Gavarnie |  | DOP | Carni fresche (e frattaglie) |
-| Béa du Roussillon |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Beaufort | – | DOP | Formaggi |
-| Bergamote(s) de Nancy |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Beurre Charentes-Poitou / Beurre des Charentes / <br>Beurre des Deux-Sèvres |  | DOP | Oli e grassi |
-| Beurre de Bresse |  | DOP | Oli e grassi |
-| Beurre d’Isigny |  | DOP | Oli e grassi |
-| Bleu d’Auvergne |  | DOP | Formaggi |
-| Bleu de Gex Haut-Jura / Bleu de Septmoncel |  | DOP | Formaggi |
-| Bleu des Causses |  | DOP | Formaggi |
-| Bleu du Vercors-Sassenage |  | DOP | Formaggi |
-| Bœuf charolais du Bourbonnais |  | IGP | Carni fresche (e frattaglie) |
-| Bœuf de Bazas |  | IGP | Carni fresche (e frattaglie) |
-| Bœuf de Chalosse |  | IGP | Carni fresche (e frattaglie) |
-| Bœuf de Charolles |  | DOP | Carni fresche (e frattaglie) |
-| Bœuf de Vendée |  | IGP | Carni fresche (e frattaglie) |
-| Bœuf du Maine |  | IGP | Carni fresche (e frattaglie) |
-| Boudin blanc de Rethel |  | IGP | Prodotti a base di carne |
-| Brie de Meaux |  | DOP | Formaggi |
-| Brie de Melun |  | DOP | Formaggi |
-| Brioche vendéenne |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Brocciu Corse / Brocciu |  | DOP | Formaggi |
-| Camembert de Normandie |  | DOP | Formaggi |
-| Canard à foie gras du Sud-Ouest (Chalosse, Gascogne, Gers, Landes, Périgord, Quercy) |  | IGP | Prodotti a base di carne |
-| Cantal / Fourme de Cantal / Cantalet |  | DOP | Formaggi |
-| Chabichou du Poitou |  | DOP | Formaggi |
-| Chaource |  | DOP | Formaggi |
-| Chapon du Périgord |  | IGP | Carni fresche (e frattaglie) |
-| Charolais |  | DOP | Formaggi |
-| Chasselas de Moissac |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Châtaigne d’Ardèche |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Chevrotin |  | DOP | Formaggi |
-| Cidre de Bretagne / Cidre Breton |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Cidre de Normandie / <br>Cidre Normand |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Citron de Menton |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Clémentine de Corse |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Coco de Paimpol |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Comté |  | DOP | Formaggi |
-| Coppa de Corse / Coppa de Corse – Coppa di Corsica |  | DOP | Prodotti a base di carne |
-| Coquille Saint-Jacques des Côtes d’Armor |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Cornouaille |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Crème de Bresse |  | DOP | Altri prodotti di origine animale |
-| Crème d’Isigny |  | DOP | Altri prodotti di origine animale |
-| Crème fraîche fluide d’Alsace |  | IGP | Altri prodotti di origine animale |
-| Crottin de Chavignol / Chavignol |  | DOP | Formaggi |
-| Dinde de Bresse |  | DOP | Carni fresche (e frattaglie) |
-| Domfront |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Echalote d’Anjou |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Époisses |  | DOP | Formaggi |
-| Farine de blé noir de Bretagne / Farine de blé noir de Bretagne – Gwinizh du Breizh |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Farine de châtaigne corse / Farina castagnina corsa |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Farine de Petit Epeautre de Haute Provence |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Figue de Solliès |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fin Gras / Fin Gras du Mézenc |  | DOP | Carni fresche (e frattaglie) |
-| Foin de Crau |  | DOP | Fieno |
-| Fourme d’Ambert |  | DOP | Formaggi |
-| Fourme de Montbrison |  | DOP | Formaggi |
-| Fraise du Périgord |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fraises de Nîmes |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Gâche vendéenne |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Génisse Fleur d’Aubrac |  | IGP | Carni fresche (e frattaglie) |
-| Gruyère[^128] |  | IGP | Formaggi |
-| Haricot tarbais |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Huile d’olive d’Aix-en-Provence |  | DOP | Oli e grassi |
-| Huile d’olive de Corse / Huile d’olive de Corse-Oliu di Corsica |  | DOP | Oli e grassi |
-| Huile d’olive <br>de Haute-Provence |  | DOP | Oli e grassi |
-| Huile d’olive de la Vallée des Baux-de-Provence |  | DOP | Oli e grassi |
-| Huile d’olive de Nice |  | DOP | Oli e grassi |
-| Huile d’olive de Nîmes |  | DOP | Oli e grassi |
-| Huile d’olive de Nyons |  | DOP | Oli e grassi |
-| Huile essentielle de lavande de Haute-Provence / Essence de lavande de Haute-Provence |  | DOP | Oli e grassi |
-| Huîtres Marennes Oléron |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Jambon d’Auvergne |  | IGP | Prodotti a base di carne |
-| Jambon de Bayonne |  | IGP | Prodotti a base di carne |
-| Jambon sec de Corse / Jambon sec de Corse – <br>Prisuttu |  | DOP | Prodotti a base di carne |
-| Jambon de Lacaune |  | IGP | Prodotti a base di carne |
-| Jambon de l’Ardèche |  | IGP | Prodotti a base di carne |
-| Jambon de Vendée |  | IGP | Prodotti a base di carne |
-| Jambon sec des Ardennes/ Noix de Jambon sec des Ardennes |  | IGP | Prodotti a base di carne |
-| Kiwi de l’Adour |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Laguiole |  | DOP | Formaggi |
-| Langres |  | DOP | Formaggi |
-| Lentille verte du Puy |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Lentilles vertes du Berry |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Lingot du Nord |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Livarot |  | DOP | Formaggi |
-| Lonzo de Corse / <br>Lonzo de Corse – Lonzu |  | DOP | Prodotti a base di carne |
-| Mâche nantaise |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mâconnais |  | DOP | Formaggi |
-| Maine – Anjou |  | DOP | Carni fresche (e frattaglie) |
-| Maroilles / Marolles |  | DOP | Formaggi |
-| Melon de Guadeloupe |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melon du Haut-Poitou |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melon du Quercy |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Miel d’Alsace |  | IGP | Altri prodotti di origine animale |
-| Miel de Cévennes |  | IGP | Altri prodotti di origine animale |
-| Miel de Corse / <br>Mele di Corsica |  | DOP | Altri prodotti di origine animale |
-| Miel de Provence |  | IGP | Altri prodotti di origine animale |
-| Miel de sapin des Vosges |  | DOP | Altri prodotti di origine animale |
-| Mirabelles de Lorraine |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mogette de Vendée |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mont d’or / Vacherin <br>du Haut-Doubs |  | DOP | Formaggi |
-| Morbier |  | DOP | Formaggi |
-| Moules de Bouchot de la Baie du Mont-Saint-Michel |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Moutarde de Bourgogne |  | IGP | Pasta di mostarda |
-| Munster / Munster-Géromé |  | DOP | Formaggi |
-| Muscat du Ventoux |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Neufchâtel |  | DOP | Formaggi |
-| Noisette de Cervione – Nuciola di Cervioni |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Noix de Grenoble |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Noix du Périgord |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Œufs de Loué |  | IGP | Altri prodotti di origine animale |
-| Oie d’Anjou |  | IGP | Carni fresche (e frattaglie) |
-| Oignon de Roscoff |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Oignon doux des Cévennes |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olive de Nice |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olive de Nîmes |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olives cassées de la Vallée des Baux-de-Provence |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olives noires de la Vallée des Baux-de-Provence |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olives noires de Nyons |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ossau-Iraty |  | DOP | Formaggi |
-| Pâté de Campagne Breton |  | IGP | Prodotti a base di carne |
-| Pâtes d’Alsace |  | IGP | Paste alimentari |
-| Pays d’Auge / <br>Pays d’Auge-Cambremer |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Pélardon |  | DOP | Formaggi |
-| Petit Épeautre de Haute-Provence |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Picodon |  | DOP | Formaggi |
-| Piment d’Espelette / <br>Piment d’Espelette – <br>Ezpeletako Biperra |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Pintadeau de la Drôme |  | IGP | Carni fresche (e frattaglie) |
-| Pintade de l’Ardèche |  | IGP | Carni fresche (e frattaglie) |
-| Poireaux de Créances |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pomelo de Corse |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pomme de terre de <br>l’Île de Ré |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pomme du Limousin |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pommes des Alpes <br>de Haute Durance |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pommes de terre <br>de Merville |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pommes et poires <br>de Savoie / Pommes de <br>Savoie / Poires de Savoie |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pont-l’Évêque |  | DOP | Formaggi |
-| Porc d’Auvergne |  | IGP | Carni fresche (e frattaglie) |
-| Porc de Franche-Comté |  | IGP | Carni fresche (e frattaglie) |
-| Porc de la Sarthe |  | IGP | Carni fresche (e frattaglie) |
-| Porc de Normandie |  | IGP | Carni fresche (e frattaglie) |
-| Porc de Vendée |  | IGP | Carni fresche (e frattaglie) |
-| Porc du Limousin |  | IGP | Carni fresche (e frattaglie) |
-| Porc du Sud-Ouest |  | IGP | Carni fresche (e frattaglie) |
-| Poularde du Périgord |  | IGP | Carni fresche (e frattaglie) |
-| Poulet de l’Ardèche / <br>Chapon de l’Ardèche |  | IGP | Carni fresche (e frattaglie) |
-| Poulet des Cévennes / <br>Chapon des Cévennes |  | IGP | Carni fresche (e frattaglie) |
-| Poulet du Périgord |  | IGP | Carni fresche (e frattaglie) |
-| Pouligny-Saint-Pierre |  | DOP | Formaggi |
-| Prés-salés de la baie <br>de Somme |  | DOP | Carni fresche (e frattaglie) |
-| Prés-salés du Mont-Saint-Michel |  | DOP | Carni fresche (e frattaglie) |
-| Pruneaux d’Agen / <br>Pruneaux d’Agen mi-cuits |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Raviole du Dauphiné |  | IGP | Paste alimentari |
-| Reblochon / Reblochon <br>de Savoie |  | DOP | Formaggi |
-| Rigotte de Condrieu |  | DOP | Formaggi |
-| Rillettes de Tours |  | IGP | Prodotti a base di carne |
-| Riz de Camargue |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Rocamadour |  | DOP | Formaggi |
-| Roquefort |  | DOP | Formaggi |
-| Sainte-Maure de Touraine |  | DOP | Formaggi |
-| Saint-Marcellin |  | IGP | Formaggi |
-| Saint-Nectaire |  | DOP | Formaggi |
-| Salers |  | DOP | Formaggi |
-| Saucisse de Montbéliard |  | IGP | Prodotti a base di carne |
-| Saucisse de Morteau / Jésus de Morteau |  | IGP | Prodotti a base di carne |
-| Saucisson de Lacaune / Saucisse de Lacaune |  | IGP | Prodotti a base di carne |
-| Saucisson de l’Ardèche |  | IGP | Prodotti a base di carne |
-| Saucisson sec d’Auvergne / Saucisse sèche d’Auvergne |  | IGP | Prodotti a base di carne |
-| Selles-sur-Cher |  | DOP | Formaggi |
-| Soumaintrain |  | IGP | Formaggi |
-| Taureau de Camargue |  | DOP | Carni fresche (e frattaglie) |
-| Tome des Bauges |  | DOP | Formaggi |
-| Tomme de Savoie |  | IGP | Formaggi |
-| Tomme des Pyrénées |  | IGP | Formaggi |
-| Valençay |  | DOP | Formaggi |
-| Veau d’Aveyron <br>et du Ségala |  | IGP | Carni fresche (e frattaglie) |
-| Veau du Limousin |  | IGP | Carni fresche (e frattaglie) |
-| Volailles d’Alsace |  | IGP | Carni fresche (e frattaglie) |
-| Volailles d’Ancenis |  | IGP | Carni fresche (e frattaglie) |
-| Volailles d’Auvergne |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Bourgogne |  | IGP | Carni fresche (e frattaglie) |
-| Volaille de Bresse/Poulet de Bresse/Poularde de Bresse/Chapon de Bresse |  | DOP | Carni fresche (e frattaglie) |
-| Volailles de Bretagne |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Challans |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Cholet |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Gascogne |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Houdan |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Janzé |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de la Champagne |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de la Drôme |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de l’Ain |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Licques |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de l’Orléanais |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Loué |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Normandie |  | IGP | Carni fresche (e frattaglie) |
-| Volailles de Vendée |  | IGP | Carni fresche (e frattaglie) |
-| Volailles des Landes |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Béarn |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Berry |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Charolais |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Forez |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Gatinais |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Gers |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Languedoc |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Lauragais |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Maine |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du plateau <br>de Langres |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Val de Sèvres |  | IGP | Carni fresche (e frattaglie) |
-| Volailles du Velay |  | IGP | Carni fresche (e frattaglie) |
-| Baranjski kulen |  | IGP | Prodotti a base di carne |
-| Dalmatinski pršut |  | IGP | Prodotti a base di carne |
-| Drniški pršut |  | IGP | Prodotti a base di carne |
-| Ekstra djevičansko maslinovo ulje Cres |  | DOP | Oli e grassi |
-| Istarski pršut / Istrski pršut |  | DOP | Prodotti a base di carne |
-| Korčulansko maslinovo ulje |  | DOP | Oli e grassi |
-| Krčki pršut |  | IGP | Prodotti a base di carne |
-| Krčko maslinovo ulje |  | DOP | Oli e grassi |
-| Lički krumpir |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Neretvanska mandarina |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ogulinski kiseli kupus / Ogulinsko kiselo zelje |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Paška janjetina |  | DOP | Carni fresche (e frattaglie) |
-| Poljički soparnik / Poljički zeljanik / Poljički uljenjak |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Šoltansko maslinovo ulje |  | DOP | Oli e grassi |
-| Zagorski puran |  | IGP | Carni fresche (e frattaglie) |
-| Alföldi kamillavirágzat |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Budapesti szalámi / <br>Budapesti téliszalámi |  | IGP | Prodotti a base di carne |
-| Csabai kolbász / Csabai vastagkolbász |  | IGP | Prodotti a base di carne |
-| Gönci kajszibarack |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Gyulai kolbász / <br>Gyulai pároskolbász |  | IGP | Prodotti a base di carne |
-| Hajdúsági torma |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Kalocsai fűszerpaprika örlemény |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Magyar szürkemarha hús |  | IGP | Carni fresche (e frattaglie) |
-| Makói vöröshagyma / Makói hagyma |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Szegedi fűszerpaprika-őrlemény / Szegedi paprika |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Szegedi szalámi / <br>Szegedi téliszalámi |  | DOP | Prodotti a base di carne |
-| Szentesi paprika |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Szőregi rózsatő |  | IGP | Fiori e piante ornamentali |
-| Clare Island Salmon |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Connemara Hill lamb / Uain Sléibhe Chonamara |  | IGP | Carni fresche (e frattaglie) |
-| Imokilly Regato |  | DOP | Formaggi |
-| Timoleague Brown Pudding |  | IGP | Prodotti a base di carne |
-| Waterford Blaa / Blaa |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria |
-| Abbacchio Romano |  | IGP | Carni fresche (e frattaglie) |
-| Acciughe Sotto Sale <br>del Mar Ligure |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Aceto balsamico <br>di Modena |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Aceto balsamico <br>tradizionale di Modena |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Aceto balsamico tradizionale di Reggio Emilia |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Aglio Bianco Polesano |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Aglio di Voghiera |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Agnello del Centro Italia |  | IGP | Carni fresche (e frattaglie) |
-| Agnello di Sardegna |  | IGP | Carni fresche (e frattaglie) |
-| Alto Crotonese |  | DOP | Oli e grassi |
-| Amarene Brusche <br>di Modena |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Anguria Reggiana |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Aprutino Pescarese |  | DOP | Oli e grassi |
-| Arancia del Gargano |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Arancia di Ribera |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Arancia Rossa di Sicilia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asiago |  | DOP | Formaggi |
-| Asparago Bianco <br>di Bassano |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asparago bianco <br>di Cimadolmo |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asparago di Badoere |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asparago di Cantello |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Asparago verde di Altedo |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Basilico Genovese |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Bergamotto di Reggio <br>Calabria – Olio essenziale |  | DOP | Oli essenziali |
-| Bitto |  | DOP | Formaggi |
-| Bra |  | DOP | Formaggi |
-| Bresaola della Valtellina |  | IGP | Prodotti a base di carne |
-| Brisighella |  | DOP | Oli e grassi |
-| Brovada |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Bruzio |  | DOP | Oli e grassi |
-| Burrata di Andria |  | IGP | Formaggi |
-| Caciocavallo Silano |  | DOP | Formaggi |
-| Canestrato di Moliterno |  | IGP | Formaggi |
-| Canestrato Pugliese |  | DOP | Formaggi |
-| Canino |  | DOP | Oli e grassi |
-| Cantuccini Toscani / Cantucci Toscani |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Cappellacci di zucca <br>ferraresi |  | IGP | Paste alimentari |
-| Capocollo di Calabria |  | DOP | Prodotti a base di carne |
-| Cappero di Pantelleria |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carciofo Brindisino |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carciofo di Paestum |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carciofo Romanesco <br>del Lazio |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carciofo Spinoso <br>di Sardegna |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carota dell’Altopiano <br>del Fucino | – | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Carota Novella di Ispica |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cartoceto |  | DOP | Oli e grassi |
-| Casatella Trevigiana |  | DOP | Formaggi |
-| Casciotta d’Urbino |  | DOP | Formaggi |
-| Castagna Cuneo | – | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castagna del Monte Amiata |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castagna di Montella |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castagna di Vallerano |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castelmagno |  | DOP | Formaggi |
-| Chianti Classico |  | DOP | Oli e grassi |
-| Ciauscolo |  | IGP | Prodotti a base di carne |
-| Cilento |  | DOP | Oli e grassi |
-| Ciliegia dell’Etna |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ciliegia di Marostica |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ciliegia di Vignola |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cinta Senese |  | DOP | Carni fresche (e frattaglie) |
-| Cipolla bianca <br>di Margherita |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cipolla Rossa di Tropea Calabria |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cipollotto Nocerino |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Clementine del Golfo <br>di Taranto |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Clementine di Calabria |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Collina di Brindisi |  | DOP | Oli e grassi |
-| Colline di Romagna |  | DOP | Oli e grassi |
-| Colline Pontine |  | DOP | Oli e grassi |
-| Colline Salernitane | – | DOP | Oli e grassi |
-| Colline Teatine |  | DOP | Oli e grassi |
-| Coppa di Parma |  | IGP | Prodotti a base di carne |
-| Coppa Piacentina |  | DOP | Prodotti a base di carne |
-| Coppia Ferrarese |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Cotechino Modena |  | IGP | Prodotti a base di carne |
-| Cozza di Scardovari |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Crudo di Cuneo |  | DOP | Prodotti a base di carne |
-| Culatello di Zibello |  | DOP | Prodotti a base di carne |
-| Culurgionis d’Ogliastra |  | IGP | Paste alimentari |
-| Dauno |  | DOP | Oli e grassi |
-| Fagioli Bianchi <br>di Rotonda |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fagiolo Cannellino <br>di Atina |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fagiolo Cuneo |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fagiolo di Lamon <br>della Vallata Bellunese |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fagiolo di Sarconi |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fagiolo di Sorana |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Farina di castagne <br>della Lunigiana |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Farina di Neccio <br>della Garfagnana |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Farro di Monteleone <br>di Spoleto |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Farro della Garfagnana |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fichi di Cosenza |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fico Bianco del Cilento |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ficodindia dell’Etna |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ficodindia di San Cono |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Finocchiona |  | IGP | Prodotti a base di carne |
-| Fiore Sardo |  | DOP | Formaggi |
-| Focaccia di Recco <br>col formaggio |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Fontina |  | DOP | Formaggi |
-| Formaggella del Luinese |  | DOP | Formaggi |
-| Formaggio di Fossa <br>di Sogliano |  | DOP | Formaggi |
-| Formai de Mut dell’Alta Valle Brembana |  | DOP | Formaggi |
-| Fungo di Borgotaro |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Garda |  | DOP | Oli e grassi |
-| Gorgonzola |  | DOP | Formaggi |
-| Grana Padano |  | DOP | Formaggi |
-| Insalata di Lusia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Irpinia – Colline dell’Ufita |  | DOP | Oli e grassi |
-| Kiwi Latina |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| La Bella della Daunia | – | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Laghi Lombardi | – | DOP | Oli e grassi |
-| Lametia |  | DOP | Oli e grassi |
-| Lardo di Colonnata |  | IGP | Prodotti a base di carne |
-| Lenticchia di Castelluccio di Norcia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Limone Costa d’Amalfi |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Limone di Rocca Imperiale |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Limone di Siracusa |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Limone di Sorrento |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Limone Femminello del Gargano |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Limone Interdonato Messina |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Liquirizia di Calabria |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Lucca |  | DOP | Oli e grassi |
-| Maccheroncini <br>di Campofilone |  | IGP | Paste alimentari |
-| Marrone della Valle <br>di Susa |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marrone del Mugello |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marrone di Caprese <br>Michelangelo |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marrone di Castel del Rio |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marrone di Combai |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marrone di Roccadaspide |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marrone di San Zeno |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Marroni del Monfenera |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mela Alto Adige / <br>Südtiroler Apfel |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mela di Valtellina |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mela Rossa Cuneo |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mela Val di Non |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melannurca Campana |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melanzana Rossa <br>di Rotonda |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Melone Mantovano |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Miele della Lunigiana |  | DOP | Altri prodotti di origine animale |
-| Miele delle Dolomiti Bellunesi |  | DOP | Altri prodotti di origine animale |
-| Miele Varesino |  | DOP | Altri prodotti di origine animale |
-| Molise |  | DOP | Oli e grassi |
-| Montasio |  | DOP | Formaggi |
-| Monte Etna |  | DOP | Oli e grassi |
-| Monte Veronese |  | DOP | Formaggi |
-| Monti Iblei |  | DOP | Oli e grassi |
-| Mortadella Bologna |  | IGP | Prodotti a base di carne |
-| Mortadella di Prato |  | IGP | Prodotti a base di carne |
-| Mozzarella di Bufala <br>Campana |  | DOP | Formaggi |
-| Murazzano |  | DOP | Formaggi |
-| Nocciola del Piemonte / Nocciola Piemonte |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Nocciola di Giffoni |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Nocciola Romana |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Nocellara del Belice |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Nostrano Valtrompia |  | DOP | Formaggi |
-| Oliva Ascolana <br>del Piceno |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Olio di Calabria |  | IGP | Oli e grassi |
-| Oliva di Gaeta |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pagnotta del Dittaino |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pampapato di Ferrara/Pampepato di Ferrara |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pancetta di Calabria |  | DOP | Prodotti a base di carne |
-| Pancetta Piacentina |  | DOP | Prodotti a base di carne |
-| Pane casareccio <br>di Genzano | – | IGP | Prodotti di panetteria,<br> pasticceria, confetteria <br>o biscotteria |
-| Pane di Altamura | – | DOP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pane di Matera |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pane Toscano |  | DOP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Panforte di Siena |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Parmigiano Reggiano | – | DOP | Formaggi |
-| Pasta di Gragnano |  | IGP | Paste alimentari |
-| Patata del Fucino |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Patata dell’Alto Viterbese |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Patata della Sila |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Patata di Bologna |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Patata novella di Galatina |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Patata Rossa di Colfiorito |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pecorino Crotonese |  | DOP | Formaggi |
-| Pecorino delle Balze Volterrane |  | DOP | Formaggi |
-| Pecorino di Filiano |  | DOP | Formaggi |
-| Pecorino di Picinisco |  | DOP | Formaggi |
-| Pecorino Romano |  | DOP | Formaggi |
-| Pecorino Sardo |  | DOP | Formaggi |
-| Pecorino Siciliano |  | DOP | Formaggi |
-| Pecorino Toscano |  | DOP | Formaggi |
-| Penisola Sorrentina |  | DOP | Oli e grassi |
-| Peperone di Pontecorvo |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Peperone di Senise |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pera dell’Emilia Romagna |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pera mantovana |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pescabivona |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pesca di Leonforte |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pesca di Verona |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pesca e nettarina <br>di Romagna |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Piacentinu Ennese |  | DOP | Formaggi |
-| Piadina Romagnola / <br>Piada Romagnola |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Piave |  | DOP | Formaggi |
-| Pistacchio verde di Bronte |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pizzoccheri della Valtellina |  | IGP | Paste alimentari |
-| Pomodorino del Piennolo del Vesuvio |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pomodoro di Pachino |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pomodoro S. Marzano dell’Agro Sarnese-Nocerino |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Porchetta di Ariccia |  | IGP | Prodotti a base di carne |
-| Pretuziano delle Colline Teramane |  | DOP | Oli e grassi |
-| Prosciutto Amatriciano |  | IGP | Prodotti a base di carne |
-| Prosciutto di Carpegna |  | DOP | Prodotti a base di carne |
-| Prosciutto di Modena |  | DOP | Prodotti a base di carne |
-| Prosciutto di Norcia |  | IGP | Prodotti a base di carne |
-| Prosciutto di Parma |  | DOP | Prodotti a base di carne |
-| Prosciutto di Sauris |  | IGP | Prodotti a base di carne |
-| Prosciutto di San Daniele |  | DOP | Carni fresche (e frattaglie) |
-| Prosciutto Toscano |  | DOP | Prodotti a base di carne |
-| Prosciutto Veneto <br>Berico-Euganeo |  | DOP | Prodotti a base di carne |
-| Provolone del Monaco |  | DOP | Formaggi |
-| Provolone Valpadana |  | DOP | Formaggi |
-| Puzzone di Moena / <br>Spretz Tzaorì |  | DOP | Formaggi |
-| Quartirolo Lombardo |  | DOP | Formaggi |
-| Radicchio di Chioggia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Radicchio di Verona |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Radicchio Rosso <br>di Treviso |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Radicchio Variegato <br>di Castelfranco |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ragusano |  | DOP | Formaggi |
-| Raschera |  | DOP | Formaggi |
-| Ricciarelli di Siena |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Ricotta di Bufala Campana |  | DOP | Altri prodotti di origine animale |
-| Ricotta Romana |  | DOP | Formaggi |
-| Riso del Delta del Po |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Riso di Baraggia Biellese <br>e Vercellese |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Riso Nano Vialone <br>Veronese |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Riviera Ligure |  | DOP | Oli e grassi |
-| Robiola di Roccaverano |  | DOP | Formaggi |
-| Sabina |  | DOP | Oli e grassi |
-| Salama da sugo |  | IGP | Prodotti a base di carne |
-| Salame Brianza |  | DOP | Prodotti a base di carne |
-| Salame Cremona |  | IGP | Prodotti a base di carne |
-| Salame di Varzi |  | IGP | Prodotti a base di carne |
-| Salame d’oca di Mortara |  | IGP | Prodotti a base di carne |
-| Salame Felino |  | IGP | Prodotti a base di carne |
-| Salame Piacentino |  | DOP | Prodotti a base di carne |
-| Salame Piemonte |  | IGP | Prodotti a base di carne |
-| Salame S. Angelo |  | IGP | Prodotti a base di carne |
-| Salamini italiani alla cacciatora |  | DOP | Prodotti a base di carne |
-| Salmerino del Trentino |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Salsiccia di Calabria |  | DOP | Prodotti a base di carne |
-| Salva Cremasco |  | DOP | Formaggi |
-| Sardegna |  | DOP | Oli e grassi |
-| Scalogno di Romagna |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Sedano Bianco <br>di Sperlonga |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Seggiano |  | DOP | Oli e grassi |
-| Sicilia |  | IGP | Oli e grassi |
-| Silter |  | DOP | Formaggi |
-| Soppressata di Calabria |  | DOP | Prodotti a base di carne |
-| Soprèssa Vicentina |  | DOP | Prodotti a base di carne |
-| Speck dell’Alto Adige / Südtiroler Markenspeck / Südtiroler Speck |  | IGP | Prodotti a base di carne |
-| Spressa delle Giudicarie |  | DOP | Formaggi |
-| Squacquerone di Romagna |  | DOP | Formaggi |
-| Stelvio / Stilfser |  | DOP | Formaggi |
-| Strachitunt |  | DOP | Formaggi |
-| Susina di Dro |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Taleggio |  | DOP | Formaggi |
-| Tergeste |  | DOP | Oli e grassi |
-| Terra di Bari |  | DOP | Oli e grassi |
-| Terra d’Otranto |  | DOP | Oli e grassi |
-| Terre Aurunche |  | DOP | Oli e grassi |
-| Terre di Siena |  | DOP | Oli e grassi |
-| Terre Tarentine |  | DOP | Oli e grassi |
-| Tinca Gobba Dorata <br>del Pianalto di Poirino |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Toma Piemontese |  | DOP | Formaggi |
-| Torrone di Bagnara |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Toscano |  | IGP | Oli e grassi |
-| Trote del Trentino |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Tuscia |  | DOP | Oli e grassi |
-| Umbria |  | DOP | Oli e grassi |
-| Uva da tavola <br>di Canicattì |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Uva da tavola <br>di Mazzarrone |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Uva di Puglia |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Val di Mazara |  | DOP | Oli e grassi |
-| Valdemone |  | DOP | Oli e grassi |
-| Valle d’Aosta Fromadzo |  | DOP | Formaggi |
-| Valle d’Aosta Jambon de Bosses |  | DOP | Prodotti a base di carne |
-| Valle d’Aosta Lard d’Arnad |  | DOP | Prodotti a base di carne |
-| Valle del Belice |  | DOP | Oli e grassi |
-| Valli Trapanesi |  | DOP | Oli e grassi |
-| Valtellina Casera |  | DOP | Formaggi |
-| Vastedda della valle <br>del Belìce |  | DOP | Formaggi |
-| Veneto Valpolicella, <br>Veneto Euganei e Berici, Veneto del Grappa |  | DOP | Oli e grassi |
-| Vitellone bianco dell’Appennino Centrale |  | IGP | Carni fresche (e frattaglie) |
-| Vulture |  | DOP | Oli e grassi |
-| Zafferano dell’Aquila |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Zafferano <br>di San Gimignano |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Zafferano di Sardegna |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Zampone Modena |  | IGP | Prodotti a base di carne |
-| Daujėnų naminė duona |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Lietuviškas varškės sūris |  | IGP | Formaggi |
-| Liliputas |  | IGP | Formaggi |
-| Seinų / <br>Lazdijų krašto medus / Miód z Sejneńszczyny / Łoździejszczyzny |  | DOP | Altri prodotti di origine animale |
-| Stakliškės |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Beurre rose – Marque nationale du Grand-Duché de Luxembourg |  | DOP | Oli e grassi |
-| Miel – Marque nationale <br>du Grand-Duché <br>de Luxembourg |  | DOP | Altri prodotti di origine animale |
-| Salaisons fumées, marque nationale du Grand-Duché de Luxembourg |  | IGP | Prodotti a base di carne |
-| Viande de porc, marque nationale du Grand-Duché de Luxembourg |  | IGP | Carni fresche (e frattaglie) |
-| Carnikavas nēģi |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Latvijas lielie pelēkie zirņi |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Boeren-Leidse met sleutels |  | DOP | Formaggi |
-| Brabantse Wal asperges |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| De Meerlander |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Edam Holland |  | IGP | Formaggi |
-| Gouda Holland |  | IGP | Formaggi |
-| Hollandse geitenkaas |  | IGP | Formaggi |
-| Kanterkaas / Kanternagelkaas / Kanterkomijnekaas |  | DOP | Formaggi |
-| Noord-Hollandse Edammer |  | DOP | Formaggi |
-| Noord-Hollandse Gouda |  | DOP | Formaggi |
-| Opperdoezer Ronde |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Westlandse druif |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Andruty Kaliskie |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Bryndza Podhalańska |  | DOP | Formaggi |
-| Cebularz lubelski |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Chleb prądnicki |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Fasola korczyńska |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fasola Piękny Jaś z Doliny Dunajca / Fasola z Doliny Dunajca |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Fasola Wrzawska |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Jabłka grójeckie |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Jabłka łąckie |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Jagnięcina podhalańska |  | IGP | Carni fresche (e frattaglie) |
-| Karp zatorski |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Kiełbasa lisiecka |  | IGP | Prodotti a base di carne |
-| Kołocz śląski/kołacz śląski |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria |
-| Krupnioki śląskie |  | IGP | Prodotti a base di carne |
-| Miód drahimski |  | IGP | Altri prodotti di origine animale |
-| Miód kurpiowski |  | IGP | Altri prodotti di origine animale |
-| Miód wrzosowy z Borów Dolnośląskich |  | IGP | Altri prodotti di origine animale |
-| Obwarzanek krakowski |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Oscypek |  | DOP | Formaggi |
-| Podkarpacki miód <br>spadziowy |  | DOP | Altri prodotti di origine animale |
-| Redykołka |  | DOP | Formaggi |
-| Rogal świętomarciński |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Ser koryciński swojski |  | IGP | Formaggi |
-| Śliwka szydłowska |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Suska sechlońska |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Truskawka kaszubska lub Kaszëbskô malëna |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Wielkopolski ser smażony |  | IGP | Formaggi |
-| Wiśnia nadwiślanka |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Alheira <br>de Barroso-Montalegre |  | IGP | Prodotti a base di carne |
-| Alheira de Mirandela |  | IGP | Prodotti a base di carne |
-| Alheira de Vinhais |  | IGP | Prodotti a base di carne |
-| Ameixa d’Elvas |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Amêndoa Douro |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Ananás dos Açores/São Miguel |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Anona da Madeira |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Arroz Carolino do Baixo Mondego |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Arroz Carolino Lezírias <br>Ribatejanas |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Azeite de Moura |  | DOP | Oli e grassi |
-| Azeite de Trás-os-Montes |  | DOP | Oli e grassi |
-| Azeite do Alentejo Interior |  | DOP | Altri prodotti di origine animale |
-| Azeites da Beira Interior (Azeite da Beira Alta, <br>Azeite da Beira Baixa) |  | DOP | Oli e grassi |
-| Azeites do Norte Alentejano |  | DOP | Oli e grassi |
-| Azeites do Ribatejo |  | DOP | Oli e grassi |
-| Azeitona de conserva <br>Negrinha de Freixo |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Azeitonas de Conserva <br>de Elvas e Campo Maior |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Batata de Trás-os-montes |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Batata doce de Aljezur |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Borrego da Beira |  | IGP | Carni fresche (e frattaglie) |
-| Borrego de Montemor-o-Novo |  | IGP | Carni fresche (e frattaglie) |
-| Borrego do Baixo Alentejo |  | IGP | Carni fresche (e frattaglie) |
-| Borrego do Nordeste <br>Alentejano |  | IGP | Carni fresche (e frattaglie) |
-| Borrego Serra da Estrela |  | DOP | Carni fresche (e frattaglie) |
-| Borrego Terrincho |  | DOP | Carni fresche (e frattaglie) |
-| Butelo de Vinhais /Bucho de Vinhais / Chouriço <br>de Ossos de Vinhais |  | IGP | Prodotti a base di carne |
-| Cabrito da Beira |  | IGP | Carni fresche (e frattaglie) |
-| Cabrito da Gralheira |  | IGP | Carni fresche (e frattaglie) |
-| Cabrito das Terras Altas <br>do Minho |  | IGP | Carni fresche (e frattaglie) |
-| Cabrito de Barroso |  | IGP | Carni fresche (e frattaglie) |
-| Cabrito do Alentejo |  | IGP | Carni fresche (e frattaglie) |
-| Cabrito Transmontano |  | DOP | Carni fresche (e frattaglie) |
-| Cacholeira Branca <br>de Portalegre |  | IGP | Prodotti a base di carne |
-| Capão de Freamunde |  | IGP | Carni fresche (e frattaglie) |
-| Carnalentejana |  | DOP | Carni fresche (e frattaglie) |
-| Carne Arouquesa |  | DOP | Carni fresche (e frattaglie) |
-| Carne Barrosã |  | DOP | Carni fresche (e frattaglie) |
-| Carne Cachena da Peneda |  | DOP | Carni fresche (e frattaglie) |
-| Carne da Charneca |  | DOP | Carni fresche (e frattaglie) |
-| Carne de Bísaro Transmonano / Carne de Porco Transmontano |  | DOP | Carni fresche (e frattaglie) |
-| Carne de Bovino Cruzado dos Lameiros do Barroso |  | IGP | Carni fresche (e frattaglie) |
-| Carne de Bravo do Ribatejo |  | DOP | Carni fresche (e frattaglie) |
-| Carne de Porco Alentejano |  | DOP | Carni fresche (e frattaglie) |
-| Carne dos Açores |  | IGP | Carni fresche (e frattaglie) |
-| Carne Marinhoa |  | DOP | Carni fresche (e frattaglie) |
-| Carne Maronesa |  | DOP | Carni fresche (e frattaglie) |
-| Carne Mertolenga |  | DOP | Carni fresche (e frattaglie) |
-| Carne Mirandesa |  | DOP | Carni fresche (e frattaglie) |
-| Castanha da Terra Fria |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castanha de Padrela |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castanha dos Soutos <br>da Lapa |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Castanha Marvão-Portalegre |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cereja da Cova da Beira |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cereja de São Julião-Portalegre |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Chouriça de carne <br>de Barroso-Montalegre |  | IGP | Prodotti a base di carne |
-| Chouriça de carne <br>de Melgaço |  | IGP | Prodotti a base di carne |
-| Chouriça de Carne <br>de Vinhais / Linguiça <br>de Vinhais |  | IGP | Prodotti a base di carne |
-| Chouriça de sangue <br>de Melgaço |  | IGP | Prodotti a base di carne |
-| Chouriça doce de Vinhais |  | IGP | Prodotti a base di carne |
-| Chouriço azedo de Vinhais / Azedo de Vinhais / Chouriço de Pão de Vinhais |  | IGP | Prodotti a base di carne |
-| Chouriço de Abóbora <br>de Barroso-Montalegre |  | IGP | Prodotti a base di carne |
-| Chouriço de Carne de Estremoz e Borba |  | IGP | Prodotti a base di carne |
-| Chouriço de Portalegre |  | IGP | Prodotti a base di carne |
-| Chouriço grosso de Estremoz e Borba |  | IGP | Prodotti a base di carne |
-| Chouriço Mouro de <br>Portalegre |  | IGP | Prodotti a base di carne |
-| Citrinos do Algarve |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Cordeiro Bragançano |  | DOP | Carni fresche (e frattaglie) |
-| Cordeiro de Barroso / <br>Anho de Barroso / Cordeiro de leite de Barroso |  | IGP | Carni fresche (e frattaglie) |
-| Cordeiro Mirandês / <br>Canhono Mirandês |  | DOP | Carni fresche (e frattaglie) |
-| Farinheira de Estremoz <br>e Borba |  | IGP | Prodotti a base di carne |
-| Farinheira de Portalegre |  | IGP | Prodotti a base di carne |
-| Fogaça da Feira |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Ginja de Óbidos <br>e Alcobaça |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Linguiça de Portalegre |  | IGP | Prodotti a base di carne |
-| Linguiça do Baixo Alentejo / Chouriço de carne <br>do Baixo Alentejo |  | IGP | Prodotti a base di carne |
-| Lombo Branco <br>de Portalegre |  | IGP | Prodotti a base di carne |
-| Lombo Enguitado <br>de Portalegre |  | IGP | Prodotti a base di carne |
-| Maçã Bravo de Esmolfe |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Maçã da Beira Alta |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Maçã da Cova da Beira |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Maçã de Alcobaça |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Maçã de Portalegre |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Maçã Riscadinha <br>de Palmela |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Maracujá dos Açores / <br>S. Miguel |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Mel da Serra da Lousã |  | DOP | Altri prodotti di origine animale |
-| Mel da Serra de Monchique |  | DOP | Altri prodotti di origine animale |
-| Mel da Terra Quente |  | DOP | Altri prodotti di origine animale |
-| Mel das Terras Altas <br>do Minho |  | DOP | Altri prodotti di origine animale |
-| Mel de Barroso |  | DOP | Altri prodotti di origine animale |
-| Mel do Alentejo |  | DOP | Altri prodotti di origine animale |
-| Mel do Parque <br>de Montezinho |  | DOP | Altri prodotti di origine animale |
-| Mel do Ribatejo Norte <br>(Serra d’Aire, Albufeira <br>de Castelo de Bode, Bairro, Alto Nabão) |  | DOP | Altri prodotti di origine animale |
-| Mel dos Açores |  | DOP | Altri prodotti di origine animale |
-| Meloa de Santa Maria – Açores |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Morcela de Assar <br>de Portalegre |  | IGP | Prodotti a base di carne |
-| Morcela de Cozer <br>de Portalegre |  | IGP | Prodotti a base di carne |
-| Morcela de Estremoz <br>e Borba |  | IGP | Prodotti a base di carne |
-| Ovos moles de Aveiro |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Paio de Estremoz e Borba |  | IGP | Prodotti a base di carne |
-| Paia de Lombo de Estremoz e Borba |  | IGP | Prodotti a base di carne |
-| Paia de Toucinho de <br>Estremoz e Borba |  | IGP | Prodotti a base di carne |
-| Painho de Portalegre |  | IGP | Prodotti a base di carne |
-| Paio de Beja |  | IGP | Prodotti a base di carne |
-| Pão de Ló de Ovar |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pastel de Chaves |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pastel de Tentúgal |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Pêra Rocha do Oeste |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Pêssego da Cova da Beira |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Presunto de Barrancos / <br>Paleta de Barrancos |  | DOP | Prodotti a base di carne |
-| Presunto de Barroso |  | IGP | Prodotti a base di carne |
-| Presunto de Camp Maior <br>e Elvas / Paleta de Campo Maior e Elvas |  | IGP | Prodotti a base di carne |
-| Presunto de Melgaço |  | IGP | Prodotti a base di carne |
-| Presunto de Santana da <br>Serra / Paleta de Santana <br>da Serra |  | IGP | Prodotti a base di carne |
-| Presunto de Vinhais / <br>Presunto Bísaro de Vinhais |  | IGP | Prodotti a base di carne |
-| Presunto do Alentejo / <br>Paleta do Alentejo |  | DOP | Prodotti a base di carne |
-| Queijo de Azeitão |  | DOP | Formaggi |
-| Queijo de cabra <br>Transmontano |  | DOP | Formaggi |
-| Queijo de Évora |  | DOP | Oli e grassi |
-| Queijo de Nisa |  | DOP | Formaggi |
-| Queijo do Pico |  | DOP | Formaggi |
-| Queijo mestiço de Tolosa |  | IGP | Formaggi |
-| Queijo Rabaçal |  | DOP | Formaggi |
-| Queijo São Jorge |  | DOP | Formaggi |
-| Queijo Serpa |  | DOP | Formaggi |
-| Queijo Serra da Estrela |  | DOP | Formaggi |
-| Queijo Terrincho |  | DOP | Formaggi |
-| Queijos da Beira Baixa (Queijo de Castelo Branco, Queijo Amarelo da Beira Baixa, Queijo Picante da Beira Baixa) |  | DOP | Formaggi |
-| Requeijão da Beira Baixa |  | DOP | Altri prodotti di origine animale |
-| Requeijão Serra da Estrela |  | DOP | Altri prodotti di origine animale |
-| Salpicão <br>de Barroso-Montalegre |  | IGP | Prodotti a base di carne |
-| Salpicão de Melgaço |  | IGP | Prodotti a base di carne |
-| Salpicão de Vinhais |  | IGP | Prodotti a base di carne |
-| Sangueira <br>de Barroso-Montalegre |  | IGP | Prodotti a base di carne |
-| Travia da Beira Baixa |  | DOP | Altri prodotti di origine animale |
-| Vitela de Lafões |  | IGP | Carni fresche (e frattaglie) |
-| Magiun de prune <br>Topoloveni |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Salam de Sibiu |  | IGP | Prodotti a base di carne |
-| Telemea de Ibăneşti |  | DOP | Formaggi |
-| Bruna bönor från Öland |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Hånnlamb |  | DOP | Carni fresche (e frattaglie) |
-| Kalix Löjrom |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Skånsk spettkaka |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Svecia |  | IGP | Formaggi |
-| Upplandskubb |  | DOP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Bovški sir |  | DOP | Formaggi |
-| Ekstra deviško oljčno olje Slovenske Istre |  | DOP | Oli e grassi |
-| Kočevski gozdni med |  | DOP | Altri prodotti di origine animale |
-| Kranjska klobasa |  | IGP | Prodotti a base di carne |
-| Kraška panceta |  | IGP | Prodotti a base di carne |
-| Kraški med |  | DOP | Altri prodotti di origine animale |
-| Kraški pršut |  | IGP | Prodotti a base di carne |
-| Kraški zašink |  | IGP | Prodotti a base di carne |
-| Mohant |  | DOP | Formaggi |
-| Nanoški sir |  | DOP | Formaggi |
-| Prekmurska šunka |  | IGP | Carni fresche (e frattaglie) |
-| Prleška tünka |  | IGP | Prodotti a base di carne |
-| Ptujski lük |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Šebreljski želodec |  | IGP | Prodotti a base di carne |
-| Slovenski med |  | IGP | Altri prodotti di origine animale |
-| Štajersko prekmursko bučno olje |  | IGP | Oli e grassi |
-| Tolminc |  | DOP | Formaggi |
-| Zgornjesavinjski želodec |  | IGP | Prodotti a base di carne |
-| Klenovecký syrec |  | IGP | Formaggi |
-| Levický Slad |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Oravský korbáčik |  | IGP | Formaggi |
-| Paprika Žitava / <br>Žitavská paprika |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Skalický trdelnik |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Slovenská bryndza |  | IGP | Formaggi |
-| Slovenská parenica |  | IGP | Formaggi |
-| Slovenský oštiepok |  | IGP | Formaggi |
-| Tekovský salámový syr |  | IGP | Formaggi |
-| Zázrivské vojky |  | IGP | Formaggi |
-| Zázrivský korbáčik |  | IGP | Formaggi |
-| Arbroath Smokies |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Armagh Bramley Apples |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Beacon Fell traditional Lancashire cheese |  | DOP | Formaggi |
-| Bonchester cheese |  | DOP | Formaggi |
-| Buxton blue |  | DOP | Formaggi |
-| Carmarthen Ham |  | IGP | Prodotti a base di carne |
-| Cornish Clotted Cream |  | DOP | Altri prodotti di origine animale |
-| Cornish Pasty |  | IGP | Prodotti di panetteria, <br>pasticceria, confetteria <br>o biscotteria |
-| Cornish Sardines |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Conwy Mussels |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Dorset Blue Cheese |  | IGP | Formaggi |
-| Dovedale cheese |  | DOP | Formaggi |
-| East Kent Goldings |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Exmoor Blue Cheese |  | IGP | Formaggi |
-| Fal Oyster |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Fenland Celery |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Gloucestershire cider/perry |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Herefordshire cider/perry |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Isle of Man Manx <br>Loaghtan Lamb | – | DOP | Carni fresche (e frattaglie) |
-| Jersey Royal potatoes | – | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Isle of Man Queenies |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Kentish ale and Kentish strong ale | – | IGP | Birre |
-| Lakeland Herdwick |  | DOP | Carni fresche (e frattaglie) |
-| Lough Neagh Eel |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Melton Mowbray Pork Pie |  | IGP | Prodotti a base di carne |
-| Native Shetland Wool |  | DOP | Lana |
-| Newmarket Sausage |  | IGP | Prodotti a base di carne |
-| New Season Comber Potatoes / Comber Earlies |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Orkney beef | – | DOP | Carni fresche (e frattaglie) |
-| Orkney lamb | – | DOP | Carni fresche (e frattaglie) |
-| Orkney Scottish Island Cheddar |  | IGP | Formaggi |
-| Pembrokeshire Earlies / Pembrokeshire Early <br>Potatoes |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Rutland Bitter | – | IGP | Birre |
-| Scotch Beef | – | IGP | Carni fresche (e frattaglie) |
-| Scotch Lamb | – | IGP | Carni fresche (e frattaglie) |
-| Scottish Farmed Salmon | – | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Scottish Wild Salmon |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Shetland Lamb | – | DOP | Carni fresche (e frattaglie) |
-| Single Gloucester | – | DOP | Formaggi |
-| Staffordshire Cheese | – | DOP | Formaggi |
-| Stornoway Black Pudding |  | IGP | Prodotti a base di carne |
-| Swaledale cheese / <br>Swaledale ewes’ cheese | – | DOP | Formaggi |
-| Teviotdale Cheese |  | IGP | Formaggi |
-| Traditional Ayrshire Dunlop |  | IGP | Formaggi |
-| Traditional Cumberland Sausage |  | IGP | Prodotti a base di carne |
-| Traditional Grimsby Smoked Fish |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Vale of Evesham <br>Asparagus |  | IGP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Welsh Beef |  | IGP | Carni fresche (e frattaglie) |
-| Welsh lamb |  | IGP | Carni fresche (e frattaglie) |
-| West Country Beef |  | IGP | Carni fresche (e frattaglie) |
-| West Country farmhouse Cheddar cheese |  | DOP | Formaggi |
-| West Country Lamb |  | IGP | Carni fresche (e frattaglie) |
-| White Stilton cheese / <br>Blue Stilton cheese |  | DOP | Formaggi |
-| Whitstable oysters |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati |
-| Worcestershire cider/perry |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) |
-| Yorkshire Forced Rhubarb |  | DOP | Ortofrutticoli e cereali allo stato naturale o trasformati |
-| Yorkshire Wensleydale |  | IGP | Formaggi |
-| [tab](1) Conformemente alla legislazione dell’Unione vigente, come contenuto nell’appendice 2. |  |  |  |
+| Nome | Traslitterazione in caratteri latini | Protezione (1) | Tipo di prodotto | Origine |
+|---|---|---|---|---|
+| Gailtaler Almkäse |  | DOP | Formaggi | Austria |
+| Gailtaler Speck |  | IGP | Prodotti a base di carne | Austria |
+| Marchfeldspargel |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Austria |
+| Pöllauer Hirschbirne |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Austria |
+| Steirische Käferbohne |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Austria |
+| Steirischer Kren |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Austria |
+| Steirisches Kürbiskernöl |  | IGP | Oli e grassi | Austria |
+| Tiroler Almkäse / Tiroler Alpkäse |  | DOP | Formaggi | Austria |
+| Tiroler Bergkäse |  | DOP | Formaggi | Austria |
+| Tiroler Graukäse |  | DOP | Formaggi | Austria |
+| Tiroler Speck |  | IGP | Prodotti a base di carne | Austria |
+| Vorarlberger Alpkäse |  | DOP | Formaggi | Austria |
+| Vorarlberger Bergkäse |  | DOP | Formaggi | Austria |
+| Wachauer Marille |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Austria |
+| Waldviertler Graumohn |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Austria |
+| Beurre d’Ardenne |  | DOP | Oli e grassi | Belgio |
+| Brussels grondwitloof |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Belgio |
+| Fromage de Herve |  | DOP | Formaggi | Belgio |
+| Gentse azalea |  | IGP | Fiori e piante ornamentali | Belgio |
+| Geraardsbergse Mattentaart |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Belgio |
+| Jambon d’Ardenne |  | IGP | Prodotti a base di carne | Belgio |
+| Liers vlaaike |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Belgio |
+| Pâté gaumais |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Belgio |
+| Plate de Florenville |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Belgio |
+| Poperingse hopscheuten / Poperingse hoppescheuten |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Belgio |
+| Potjesvlees uit de Westhoek |  | IGP | Prodotti a base di carne | Belgio |
+| Saucisson d’Ardenne / Collier d’Ardenne / Pipe d’Ardenne |  | IGP | Prodotti a base di carne | Belgio |
+| Vlaams - Brabantse Tafeldruif |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Belgio |
+| Vlaamse laurier |  | IGP | Fiori e piante ornamentali | Belgio |
+| Vlees van het rood ras van West-Vlaanderen |  | DOP | Carni fresche (e rattaglie) | Belgio |
+| Българско розово масло | Bulgarsko rozovo maslo | IGP | Oli essenziali | Bulgaria |
+| Горнооряховски суджук | Gornooryahovski sudzhuk | IGP | Prodotti a base di carne | Bulgaria |
+| Странджански манов мед / Maнов мед от Странджа | Strandzhanski manov med / Manov med ot Strandzha | DOP | Altri prodotti di origine animale | Bulgaria |
+| Γλυκό Τριαντάφυλλο Αγρού | Glyko Triantafyllo Agrou | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Cipro |
+| Κολοκάσι Σωτήρας / Κολοκάσι-Πούλλες Σωτήρας | Kolokasi Sotiras / Kolokasi-Poulles Sotiras | DOP | Ortofrutticoli e cereali, freschi o trasformati | Cipro |
+| Κουφέτα Αμυγδάλου Γεροσκήπου | Koufeta Amygdalou Geroskipou | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Cipro |
+| Λουκούμι Γεροσκήπου | Loukoumi Geroskipou | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Cipro |
+| Παφίτικο Λουκάνικο | Pafitiko Loukaniko | IGP | Prodotti a base di carne | Cipro |
+| Březnický ležák |  | IGP | Birra | Repubblica ceca |
+| Brněnské pivo /<br>Starobrněnské pivo |  | IGP | Birra | Repubblica ceca |
+| Budějovické pivo |  | IGP | Birra | Repubblica ceca |
+| Budějovický měšťanský var |  | IGP | Birra | Repubblica ceca |
+| Černá Hora |  | IGP | Birra | Repubblica ceca |
+| České pivo |  | IGP | Birra | Repubblica ceca |
+| Českobudějovické pivo |  | IGP | Birra | Repubblica ceca |
+| Český kmín |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Repubblica ceca |
+| Chamomilla bohemica |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Repubblica ceca |
+| Chelčicko – Lhenické ovoce |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Repubblica ceca |
+| Chodské pivo |  | IGP | Birra | Repubblica ceca |
+| Hořické trubičky |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Jihočeská Niva |  | IGP | Formaggi | Repubblica ceca |
+| Jihočeská Zlatá Niva |  | IGP | Formaggi | Repubblica ceca |
+| Karlovarské oplatky |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Karlovarské trojhránky |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Karlovarský suchar |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Lomnické suchary |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Mariánskolázeňské oplatky |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Nošovické kysané zelí |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Repubblica ceca |
+| Olomoucké tvarůžky |  | IGP | Formaggi | Repubblica ceca |
+| Pardubický perník |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Pohořelický kapr |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Repubblica ceca |
+| Štramberské uši |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Třeboňský kapr |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Repubblica ceca |
+| Valašský frgál |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Repubblica ceca |
+| Všestarská cibule |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Repubblica ceca |
+| Žatecký chmel |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Repubblica ceca |
+| Znojemské pivo |  | IGP | Birra | Repubblica ceca |
+| Aachener Printen |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Aachener Weihnachts-Leberwurst / Oecher Weihnachtsleberwurst |  | IGP | Prodotti a base di carne | Germania |
+| Abensberger Spargel / Abensberger Qualitätsspargel |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Aischgründer Karpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Allgäuer Bergkäse |  | DOP | Formaggi | Germania |
+| Allgäuer Sennalpkäse |  | DOP | Formaggi | Germania |
+| Altenburger Ziegenkäse |  | DOP | Formaggi | Germania |
+| Ammerländer Dielenrauchschinken / Ammerländer Katenschinken |  | IGP | Prodotti a base di carne | Germania |
+| Ammerländer Schinken / Ammerländer Knochenschinken |  | IGP | Prodotti a base di carne | Germania |
+| Bamberger Hörnla / Bamberger Hörnle / Bamberger Hörnchen |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Bayerische Breze / Bayerische Brezn / Bayerische Brez’n / Bayerische Brezel |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Bayerischer Meerrettich / Bayerischer Kren |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Bayerisches Bier |  | IGP | Birra | Germania |
+| Bayerisches Rindfleisch / Rindfleisch aus Bayern |  | IGP | Carni fresche (e frattaglie) | Germania |
+| Bayrisch Blockmalz / Bayrischer Blockmalz / Echt Bayrisch Blockmalz / Aecht Bayrischer Blockmalz |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Beelitzer Spargel |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Bornheimer Spargel /<br>Spargel aus dem Anbaugebiet Bornheim |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Bremer Bier |  | IGP | Birra | Germania |
+| Bremer Klaben |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Diepholzer Moorschnucke |  | DOP | Carni fresche (e frattaglie) | Germania |
+| Dithmarscher Kohl |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Dortmunder Bier |  | IGP | Birra | Germania |
+| Dresdner Christstollen / Dresdner Stollen / Dresdner Weihnachtsstollen |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Düsseldorfer Mostert / Düsseldorfer Senf Mostert / Düsseldorfer Urtyp Mostert / Aechter Düsseldorfer Mostert |  | IGP | Pasta di mostarda | Germania |
+| Elbe-Saale Hopfen |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Germania |
+| Eichsfelder Feldgieker / Eichsfelder Feldkieker |  | IGP | Prodotti a base di carne | Germania |
+| Feldsalat von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Filderkraut / Filderspitzkraut |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Flönz |  | IGP | Prodotti a base di carne | Germania |
+| Frankfurter Grüne Sosse / Frankfurter Grie Soss |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Fränkischer Grünkern |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Fränkischer Karpfen / Frankenkarpfen / Karpfen aus Franken |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Glückstädter Matjes |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Göttinger Feldkieker |  | IGP | Prodotti a base di carne | Germania |
+| Göttinger Stracke |  | IGP | Prodotti a base di carne | Germania |
+| Greussener Salami |  | IGP | Prodotti a base di carne | Germania |
+| Gurken von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Halberstädter Würstchen |  | IGP | Prodotti a base di carne | Germania |
+| Hessischer Apfelwein |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Germania |
+| Hessischer Handkäse / Hessischer Handkäs |  | IGP | Formaggi | Germania |
+| Hofer Bier |  | IGP | Birra | Germania |
+| Hofer Rindfleischwurst |  | IGP | Prodotti a base di carne | Germania |
+| Holsteiner Karpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Holsteiner Katenschinken / Holsteiner Schinken / Holsteiner Katenrauchschinken / Holsteiner Knochenschinken |  | IGP | Prodotti a base di carne | Germania |
+| Hopfen aus der Hallertau |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Germania |
+| Höri Bülle |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Kölsch |  | IGP | Birra | Germania |
+| Kulmbacher Bier |  | IGP | Birra | Germania |
+| Lausitzer Leinöl |  | IGP | Oli e grassi | Germania |
+| Lübecker Marzipan |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Lüneburger Heidekartoffeln |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Lüneburger Heidschnucke |  | DOP | Carni fresche (e frattaglie) | Germania |
+| Mainfranken Bier |  | IGP | Birra | Germania |
+| Meissner Fummel |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Münchener Bier |  | IGP | Birra | Germania |
+| Nieheimer Käse |  | IGP | Formaggi | Germania |
+| Nürnberger Bratwürste / Nürnberger Rostbratwürste |  | IGP | Prodotti a base di carne | Germania |
+| Nürnberger Lebkuchen |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Obazda / Obatzter |  | IGP | Altri prodotti di origine animale | Germania |
+| Oberlausitzer Biokarpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Oberpfälzer Karpfen |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Odenwälder Frühstückskäse |  | DOP | Formaggi | Germania |
+| Oecher Puttes / Aachener Puttes |  | IGP | Prodotti a base di carne | Germania |
+| Reuther Bier |  | IGP | Birra | Germania |
+| Rheinisches Apfelkraut |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Rheinisches Zuckerrübenkraut / Rheinischer Zuckerrübensirup / Rheinisches Rübenkraut |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Salate von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Salzwedeler Baumkuchen |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Schrobenhausener Spargel / Spargel aus dem Schrobenhausener Land / Spargel aus dem Anbaugebiet Schrobenhausen |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Schwäbische Maultaschen / Schwäbische Suppenmaultaschen |  | IGP | Paste alimentari | Germania |
+| Schwäbische Spätzle / Schwäbische Knöpfle |  | IGP | Paste alimentari | Germania |
+| Schwäbisch-Hällisches Qualitätsschweinefleisch |  | IGP | Carni fresche (e frattaglie) | Germania |
+| Schwarzwälder Schinken |  | IGP | Prodotti a base di carne | Germania |
+| Schwarzwaldforelle |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Germania |
+| Spalt Spalter |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Germania |
+| Spargel aus Franken / Fränkischer Spargel /<br>Franken-Spargel |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Spreewälder Gurken |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Spreewälder Meerrettich |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Stromberger Pflaume |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Tettnanger Hopfen |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Germania |
+| Thüringer Leberwurst |  | IGP | Prodotti a base di carne | Germania |
+| Thüringer Rostbratwurst |  | IGP | Prodotti a base di carne | Germania |
+| Thüringer Rotwurst |  | IGP | Prodotti a base di carne | Germania |
+| Tomaten von der Insel Reichenau |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Walbecker Spargel |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Germania |
+| Weideochse vom Limpurger Rind |  | DOP | Carni fresche (e frattaglie) | Germania |
+| Weisslacker / Allgäuer Weisslacker |  | DOP | Formaggi | Germania |
+| Westfälischer Knochenschinken |  | IGP | Prodotti a base di carne | Germania |
+| Westfälischer Pumpernickel |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Germania |
+| Danablu |  | IGP | Formaggi | Danimarca |
+| Esrom |  | IGP | Formaggi | Danimarca |
+| Lammefjordsgulerod |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Danimarca |
+| Lammefjordskartofler |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Danimarca |
+| Vadehavslam |  | IGP | Carni fresche (e frattaglie) | Danimarca |
+| Vadehavsstude |  | IGP | Carni fresche (e frattaglie) | Danimarca |
+| Άγιος Ματθαίος Κέρκυρας | Agios Mattheos Kerkyras | IGP | Oli e grassi | Grecia |
+| Αγκινάρα Ιρίων | Agkinara Irion | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Αγουρέλαιο Χαλκιδικής | Agoureleo Chalkidikis | DOP | Oli e grassi | Grecia |
+| Ακτινίδιο Πιερίας | Aktinidio Pierias | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Ακτινίδιο Σπερχειού | Aktinidio Sperchiou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Ανεβατό | Anevato | DOP | Formaggi | Grecia |
+| Αποκορώνας Χανίων Κρήτης | Apokoronas Chanion Kritis | DOP | Oli e grassi | Grecia |
+| Αρνάκι Ελασσόνας | Arnaki Elassonas | DOP | Carni fresche (e frattaglie) | Grecia |
+| Αρχάνες Ηρακλείου Κρήτης | Arxanes Irakliou Kritis | DOP | Oli e grassi | Grecia |
+| Αυγοτάραχο Μεσολογγίου | Avgotaracho Messolongiou | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Grecia |
+| Βιάννος Ηρακλείου Κρήτης | Viannos Irakliou Kritis | DOP | Oli e grassi | Grecia |
+| Βόρειος Μυλοπόταμος Ρεθύμνης Κρήτης | Vorios Mylopotamos Rethymnis Kritis | DOP | Oli e grassi | Grecia |
+| Γαλανό Μεταγγιτσίου Χαλκιδικής | Galano Metaggitsiou Chalkidikis | DOP | Oli e grassi | Grecia |
+| Γαλοτύρι | Galotyri | DOP | Formaggi | Grecia |
+| Γραβιέρα Αγράφων | Graviera Agrafon | DOP | Formaggi | Grecia |
+| Γραβιέρα Κρήτης | Graviera Kritis | DOP | Formaggi | Grecia |
+| Γραβιέρα Νάξου | Graviera Naxou | DOP | Formaggi | Grecia |
+| Ελιά Καλαμάτας | Elia Kalamatas | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Εξαιρετικό παρθένο ελαιόλαδο «Τροιζηνία» | Exeretiko partheno eleolado «Trizinia» | DOP | Oli e grassi | Grecia |
+| Εξαιρετικό παρθένο ελαιόλαδο Θραψανό | Exeretiko partheno eleolado Thrapsano | DOP | Oli e grassi | Grecia |
+| Εξαιρετικό Παρθένο Ελαιόλαδο Σέλινο Κρήτης | Exeretiko Partheno Eleolado Selino Kritis | DOP | Oli e grassi | Grecia |
+| Ζάκυνθος | Zakynthos | IGP | Oli e grassi | Grecia |
+| Θάσος | Thassos | IGP | Oli e grassi | Grecia |
+| Θρούμπα Αμπαδιάς Ρεθύμνης Κρήτης | Throumpa Ampadias Rethymnis Kritis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Θρούμπα Θάσου | Throumpa Thassou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Θρούμπα Χίου | Throumpa Chiou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Καλαθάκι Λήμνου | Kalathaki Limnou | DOP | Formaggi | Grecia |
+| Καλαμάτα | Kalamata | DOP | Oli e grassi | Grecia |
+| Κασέρι | Kasseri | DOP | Formaggi | Grecia |
+| Κατίκι Δομοκού | Katiki Domokou | DOP | Formaggi | Grecia |
+| Κατσικάκι Ελασσόνας | Katsikaki Elassonas | DOP | Carni fresche (e frattaglie) | Grecia |
+| Κελυφωτό φυστίκι <br>Φθιώτιδας | Kelifoto <br>fystiki Fthiotidas | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κεράσια τραγανά <br>Ροδοχωρίου | Kerassia Tragana Rodochoriou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κεφαλογραβιέρα | Kefalograviera | DOP | Formaggi | Grecia |
+| Κεφαλονιά | Kefalonia | IGP | Oli e grassi | Grecia |
+| Κολυμβάρι Χανίων Κρήτης | Kolymvari Chanion Kritis | DOP | Oli e grassi | Grecia |
+| Κονσερβολιά Αμφίσσης | Konservolia Amfissis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κονσερβολιά Αρτας | Konservolia Artas | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κονσερβολιά Αταλάντης | Konservolia Atalantis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κονσερβολιά Πηλίου Βόλου | Konservolia Piliou Volou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κονσερβολιά Ροβίων | Konservolia Rovion | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κονσερβολιά Στυλίδας | Konservolia Stylidas | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κοπανιστή | Kopanisti | DOP | Formaggi | Grecia |
+| Κορινθιακή Σταφίδα <br>Βοστίτσα | Korinthiaki Stafida Vostitsa | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κουμ Κουάτ Κέρκυρας | Koum kouat Kerkyras | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Κρανίδι Αργολίδας | Kranidi Argol das | DOP | Oli e grassi | Grecia |
+| Κρασοτύρι Κω / Τυρί της Πόσιας | Krasotiri Ko – Tiri tis Possias | IGP | Formaggi | Grecia |
+| Κρητικό παξιμάδι | Kritiko paximadi | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Grecia |
+| Κριτσά | Kritsa | IGP | Oli e grassi | Grecia |
+| Κροκεές Λακωνίας | Krokees Lakonias | DOP | Oli e grassi | Grecia |
+| Κρόκος Κοζάνης | Krokos Kozanis | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Grecia |
+| Λαδοτύρι Μυτιλήνης | Ladotyri Mytilinis | DOP | Formaggi | Grecia |
+| Λακωνία | Lakonia | IGP | Oli e grassi | Grecia |
+| Λέσβος / Μυτιλήνη | Lesvos / Mytilini | IGP | Oli e grassi | Grecia |
+| Λυγουριό Ασκληπιείου | Lygourio Asklipiiou | DOP | Oli e grassi | Grecia |
+| Μανούρι | Manouri | DOP | Formaggi | Grecia |
+| Μανταρίνι Χίου | Mandarini Chiou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Μαστίχα Χίου | Masticha Chiou | DOP | Gomme e resine naturali | Grecia |
+| Μαστιχέλαιο Χίου | Mastichelaio Chiou | DOP | Oli essenziali | Grecia |
+| Μελεκούνι | Melekouni | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Grecia |
+| Μέλι Ελάτης Μαινάλου Βανίλια | Meli Elatis Menalou Vanilia | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Grecia |
+| Μεσσαρά | Messara | DOP | Oli e grassi | Grecia |
+| Μετσοβόνε | Metsovone | DOP | Formaggi | Grecia |
+| Μήλα Ζαγοράς Πηλίου | Mila Zagoras Piliou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Μήλα Ντελίσιους Πιλαφά Τριπόλεως | Mila Delicious Pilafa Tripoleos | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Μήλο Καστοριάς | Milo Kastorias | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Μπάτζος | Batzos | DOP | Formaggi | Grecia |
+| Ξερά σύκα Κύμης | Xera syka Kymis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Ξύγαλο Σητείας / Ξίγαλο Σητείας | Xygalo Siteias / Xigalo Siteias | DOP | Formaggi | Grecia |
+| Ξηρά Σύκα Ταξιάρχη | Xira Syka Taxiarchi | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Ξυνομυζήθρα Κρήτης | Xynomyzithra Kritis | DOP | Formaggi | Grecia |
+| Ολυμπία | Olympia | IGP | Oli e grassi | Grecia |
+| Πατάτα Κάτω Νευροκοπίου | Patata Kato Nevrokopiou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Πατάτα Νάξου | Patata Naxou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Πευκοθυμαρόμελο Κρήτης | Pefkothymaromelo Kritis | DOP | Altri prodotti di origine animale | Grecia |
+| Πεζά Ηρακλείου Κρήτης | Peza Irakliou Kritis | DOP | Oli e grassi | Grecia |
+| Πέτρινα Λακωνίας | Petrina Lakonias | DOP | Oli e grassi | Grecia |
+| Πηχτόγαλο Χανίων | Pichtogalo Chanion | DOP | Formaggi | Grecia |
+| Πορτοκάλια Μάλεμε Χανίων Κρήτης | Portokalia Maleme Chanion Kritis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Πράσινες Ελιές Χαλκιδικής | Prasines Elies Chalkidikis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Πρέβεζα | Preveza | IGP | Oli e grassi | Grecia |
+| Ροδάκινα Νάουσας | Rodakina Naoussas | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Ρόδος | Rodos | IGP | Oli e grassi | Grecia |
+| Σάμος | Samos | IGP | Oli e grassi | Grecia |
+| Σαν Μιχάλη | San Michali | DOP | Formaggi | Grecia |
+| Σητεία Λασιθίου Κρήτης | Sitia Lasithiou Kritis | DOP | Oli e grassi | Grecia |
+| Σταφίδα Ζακύνθου | Stafida Zakynthou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Σταφίδα Ηλείας | Stafida Ilias | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Σταφίδα Σουλτανίνα Κρήτης | Stafida Soultanina Kritis | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Σύκα Βραβρώνας Μαρκοπούλου Μεσογείων | Syka Vavronas Markopoulou Messongion | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Σφέλα | Sfela | DOP | Formaggi | Grecia |
+| Τοματάκι Σαντορίνης | Tomataki Santorinis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Τσακώνικη μελιτζάνα Λεωνιδίου | Tsakoniki Melitzana Leonidiou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Τσίχλα Χίου | Tsikla Chiou | DOP | Gomme e resine naturali | Grecia |
+| Φάβα Σαντορίνης | Fava Santorinis | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φάβα Φενεού | Fava Feneou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φασόλια Βανίλιες Φενεού | Fasolia Vanilies Feneou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φασόλια <br>(Γίγαντες Ελέφαντες) Πρεσπών Φλώρινας | Fassolia Gigantes Elefantes Prespon Florinas | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φασόλια <br>(πλακέ μεγαλόσπερμα) Πρεσπών Φλώρινας | Fassolia (plake megalosperma) Prespon Florinas | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φασόλια γίγαντες – ελέφαντες Καστοριάς | Fassolia Gigantes Elefantes Kastorias | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φασόλια γίγαντες ελέφαντες Κάτω Νευροκοπίου | Fassolia Gigantes Elefantes Kato Nevrokopiou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φασόλια κοινά μεσόσπερμα Κάτω Νευροκοπίου | Fassolia kina Messosperma Kato Nevrokopiou | IGP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φέτα | Feta | DOP | Formaggi | Grecia |
+| Φιρίκι Πηλίου | Firiki Piliou | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φοινίκι Λακωνίας | Finiki Lakonias | DOP | Oli e grassi | Grecia |
+| Φορμαέλλα Αράχωβας Παρνασσού | Formaella Arachovas Parnassou | DOP | Formaggi | Grecia |
+| Φυστίκι Αίγινας | Fystiki Eginas | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Φυστίκι Μεγάρων | Fystiki Megaron | DOP | Ortofrutticoli e cereali, freschi o trasformati | Grecia |
+| Χανιά Κρήτης | Chania Kritis | IGP | Oli e grassi | Grecia |
+| Aceite Campo de Calatrava |  | DOP | Oli e grassi | Spagna |
+| Aceite Campo de Montiel |  | DOP | Oli e grassi | Spagna |
+| Aceite de La Alcarria |  | DOP | Oli e grassi | Spagna |
+| Aceite de la Rioja |  | DOP | Oli e grassi | Spagna |
+| Aceite de la Comunitat Valenciana |  | DOP | Oli e grassi | Spagna |
+| Aceite de Mallorca / Aceite mallorquín / Oli de Mallorca / Oli mallorquí |  | DOP | Oli e grassi | Spagna |
+| Aceite de Terra Alta / Oli de Terra Alta |  | DOP | Oli e grassi | Spagna |
+| Aceite del Baix Ebre-Montsià / Oli del Baix Ebre-Montsià |  | DOP | Oli e grassi | Spagna |
+| Aceite del Bajo Aragón |  | DOP | Oli e grassi | Spagna |
+| Aceite de Lucena |  | DOP | Oli e grassi | Spagna |
+| Aceite de Navarra |  | DOP | Oli e grassi | Spagna |
+| Aceite Monterrubio |  | DOP | Oli e grassi | Spagna |
+| Aceite Sierra del Moncayo |  | DOP | Oli e grassi | Spagna |
+| Aceituna Aloreña de Málaga |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Aceituna de Mallorca / Aceituna Mallorquina / Oliva de Mallorca / Oliva Mallorquina |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Afuega’l Pitu |  | DOP | Formaggi | Spagna |
+| Ajo Morado de las Pedroñeras |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Alcachofa de Benicarló / Carxofa de Benicarló |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Alcachofa de Tudela |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Alfajor de Medina Sidonia |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Almendra de Mallorca / Almendra Mallorquina / Ametlla de Mallorca / Ametlla Mallorquina |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Alubia de La Bãneza-León |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Antequera |  | DOP | Oli e grassi | Spagna |
+| Arroz de Valencia / Arròs de València |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Arroz del Delta del Ebro / Arròs del Delta de l’Ebre |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Arzùa-Ulloa |  | DOP | Formaggi | Spagna |
+| Avellana de Reus |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Azafrán de la Mancha |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Baena |  | DOP | Oli e grassi | Spagna |
+| Berenjena de Almagro |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Botillo del Bierzo |  | IGP | Prodotti a base di carne | Spagna |
+| Caballa de Andalucia |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Spagna |
+| Cabrales |  | DOP | Formaggi | Spagna |
+| Calasparra |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Calçot de Valls |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Capón de Vilalba |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Carne de Ávila |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Carne de Cantabria |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Carne de la Sierra de Guadarrama |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Carne de Salamanca |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Carne de Vacuno del País Vasco / Euskal Okela |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Castaña de Galicia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Cebolla Fuentes de Ebro |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Cebreiro |  | DOP | Formaggi | Spagna |
+| Cecina de León |  | IGP | Prodotti a base di carne | Spagna |
+| Cereza del Jerte |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Cerezas de la Montaña de Alicante |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Chirimoya de la Costa tropical de Granada-Málaga |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Chorizo de Cantimpalos |  | IGP | Prodotti a base di carne | Spagna |
+| Chorizo Riojano |  | IGP | Prodotti a base di carne | Spagna |
+| Chosco de Tineo |  | IGP | Prodotti a base di carne | Spagna |
+| Chufa de Valencia |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Cítricos Valencianos / Cítrics Valencians |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Clementinas de las Tierras del Ebro / Clementines de les Terres de l’Ebre |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Coliflor de Calahorra |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Cordero de Extremadura |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Cordero de Navarra / Nafarroako Arkumea |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Cordero Manchego |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Cordero Segureño |  | IGP | Prodotti a base di carne | Spagna |
+| Dehesa de Extremadura |  | DOP | Prodotti a base di carne | Spagna |
+| Ensaimada de Mallorca / Ensaimada mallorquina |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Espárrago de Huétor-Tájar |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Espárrago de Navarra |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Estepa |  | DOP | Oli e grassi | Spagna |
+| Faba Asturiana |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Faba de Lourenzá |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Fesols de Santa Pau |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Gall del Penedès |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Gamoneu / Gamonedo |  | DOP | Formaggi | Spagna |
+| Garbanzo de Escacena |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Garbanzo de Fuentesaúco |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Gata-Hurdes |  | DOP | Oli e grassi | Spagna |
+| Gofio Canario |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Granada Mollar de Elche / Granada de Elche |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Grelos de Galicia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Guijuelo |  | DOP | Prodotti a base di carne | Spagna |
+| Idiazabal |  | DOP | Formaggi | Spagna |
+| Jabugo |  | DOP | Prodotti a base di carne | Spagna |
+| Jamón de Serón |  | IGP | Prodotti a base di carne | Spagna |
+| Jamón de Teruel / Paleta de Teruel |  | DOP | Prodotti a base di carne | Spagna |
+| Jamón de Trevélez |  | IGP | Prodotti a base di carne | Spagna |
+| Jijona |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Judías de El Barco de Ávila |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Kaki Ribera del Xúquer |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Lacón Gallego |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Lechazo de Castilla y León |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Lenteja de La Armuña |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Lenteja de Tierra de Campos |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Les Garrigues |  | DOP | Oli e grassi | Spagna |
+| Los Pedroches |  | DOP | Prodotti a base di carne | Spagna |
+| Mahón-Menorca |  | DOP | Formaggi | Spagna |
+| Mantecadas de Astorga |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Mantecados de Estepa |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Mantequilla de l’Alt Urgell y la Cerdanya / Mantega de l’Alt Urgell i la Cerdanya |  | DOP | Oli e grassi | Spagna |
+| Mantequilla de Soria |  | DOP | Oli e grassi | Spagna |
+| Manzana de Girona / Poma de Girona |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Manzana Reineta del Bierzo |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Mazapán de Toledo |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Mejillón de Galicia / Mexillón de Galicia |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Spagna |
+| Melocotón de Calanda |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Melón de la Mancha |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Melón de Torre Pacheco-Murcia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Melva de Andalucia |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Spagna |
+| Miel de Galicia / Mel de Galicia |  | IGP | Altri prodotti di origine animale | Spagna |
+| Miel de Granada |  | DOP | Altri prodotti di origine animale | Spagna |
+| Miel de La Alcarria |  | DOP | Altri prodotti di origine animale | Spagna |
+| Miel de Liébana |  | DOP | Altri prodotti di origine animale | Spagna |
+| Miel de Tenerife |  | DOP | Altri prodotti di origine animale | Spagna |
+| Miel Villuercas-Ibores |  | DOP | Altri prodotti di origine animale | Spagna |
+| Mojama de Barbate |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Spagna |
+| Mojama de Isla Cristina |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Spagna |
+| Mongeta del Ganxet |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Montes de Granada |  | DOP | Oli e grassi | Spagna |
+| Montes de Toledo |  | DOP | Oli e grassi | Spagna |
+| Montoro-Adamuz |  | DOP | Oli e grassi | Spagna |
+| Morcilla de Burgos |  | IGP | Prodotti a base di carne | Spagna |
+| Nísperos Callosa d’En Sarriá |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Oli de l’Empordà /<br>Aceite de L’Empordà |  | DOP | Oli e grassi | Spagna |
+| Pa de Pagès Català |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Pan Galego / Pan Gallego |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Pan de Alfacar |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Pan de Cea |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Pan de Cruz de Ciudad Real |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Papas Antiguas de Canarias |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pasas de Málaga |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pataca de Galicia / Patata de Galicia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Patatas de Prades / Patates de Prades |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pemento da Arnoia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pemento de Herbón |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pemento de Mougán |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pemento de Oímbra |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pemento do Couto |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pera de Jumilla |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pera de Lleida |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Peras de Rincón de Soto |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Picón Bejes-Tresviso |  | DOP | Formaggi | Spagna |
+| Pimentón de la Vera |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Pimentón de Murcia |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Pimiento Asado del Bierzo |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pimiento de Fresno-Benavente |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pimiento de Gernika / Gernikako Piperra |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pimiento Riojano |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Pimientos del Piquillo de Lodosa |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Plátano de Canarias |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Polvorones de Estepa |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Pollo y Capón del Prat |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Poniente de Granada |  | DOP | Oli e grassi | Spagna |
+| Priego de Córdoba |  | DOP | Oli e grassi | Spagna |
+| Queso Camerano |  | DOP | Formaggi | Spagna |
+| Queso Casin |  | DOP | Formaggi | Spagna |
+| Queso de Flor de Guía / Queso de Media Flor de Guía / Queso de Guía |  | DOP | Formaggi | Spagna |
+| Queso de La Serena |  | DOP | Formaggi | Spagna |
+| Queso de l’Alt Urgell y la Cerdanya |  | DOP | Formaggi | Spagna |
+| Queso de Murcia |  | DOP | Formaggi | Spagna |
+| Queso de Murcia al vino |  | DOP | Formaggi | Spagna |
+| Queso de Valdeón |  | IGP | Formaggi | Spagna |
+| Queso Ibores |  | DOP | Formaggi | Spagna |
+| Queso Los Beyos |  | IGP | Formaggi | Spagna |
+| Queso Majorero |  | DOP | Formaggi | Spagna |
+| Queso Manchego |  | DOP | Formaggi | Spagna |
+| Queso Nata de Cantabria |  | DOP | Formaggi | Spagna |
+| Queso Palmero / Queso de la Palma |  | DOP | Formaggi | Spagna |
+| Queso Tetilla / Queixo Tetilla |  | DOP | Formaggi | Spagna |
+| Queso Zamorano |  | DOP | Formaggi | Spagna |
+| Quesucos de Liébana |  | DOP | Formaggi | Spagna |
+| Roncal |  | DOP | Formaggi | Spagna |
+| Rosée des Pyrénées Catalanes |  | IGP | Carni fresche (e frattaglie) | Spagna, Francia |
+| Salchichón de Vic / Llonganissa de Vic |  | IGP | Prodotti a base di carne | Spagna |
+| San Simón da Costa |  | DOP | Formaggi | Spagna |
+| Sidra de Asturias / Sidra d’Asturies |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Sierra de Cadiz |  | DOP | Oli e grassi | Spagna |
+| Sierra de Cazorla |  | DOP | Oli e grassi | Spagna |
+| Sierra de Segura |  | DOP | Oli e grassi | Spagna |
+| Sierra Mágina |  | DOP | Oli e grassi | Spagna |
+| Siurana |  | DOP | Oli e grassi | Spagna |
+| Sobao Pasiego |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Sobrasada de Mallorca |  | IGP | Prodotti a base di carne | Spagna |
+| Tarta de Santiago |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Ternasco de Aragón |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Ternera Asturiana |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Ternera de Aliste |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Ternera de Extremadura |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Ternera de los Pirineos Catalanes / Vedella dels Pirineus Catalans / Vedell des Pyrénées Catalanes |  | IGP | Carni fresche (e frattaglie) | Spagna, Francia |
+| Ternera de Navarra / Nafarroako Aratxea |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Ternera Gallega |  | IGP | Carni fresche (e frattaglie) | Spagna |
+| Tomate La Cañada |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Torta del Casar |  | DOP | Formaggi | Spagna |
+| Turrón de Agramunt / Torró d’Agramunt |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Turrón de Alicante |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Spagna |
+| Uva de mesa embolsada «Vinalopó» |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Spagna |
+| Vinagre de Jerez |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Vinagre del Condado de Huelva |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Vinagre de Montilla-Moriles |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Spagna |
+| Kainuun rönttönen |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Finlandia |
+| Kitkan viisas |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Finlandia |
+| Lapin Poron kuivaliha |  | DOP | Prodotti a base di carne | Finlandia |
+| Lapin Poron kylmäsavuliha |  | DOP | Prodotti a base di carne | Finlandia |
+| Lapin Poron liha |  | DOP | Carni fresche (e frattaglie) | Finlandia |
+| Lapin Puikula |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Finlandia |
+| Puruveden muikku |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Finlandia |
+| Abondance |  | DOP | Formaggi | Francia |
+| Abricots rouges du Roussillon |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Agneau de lait des Pyrénées |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau de l’Aveyron |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau de Lozère |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau de Pauillac |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau du Périgord |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau de Sisteron |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau du Bourbonnais |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau du Limousin |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau du Poitou-Charentes |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Agneau du Quercy |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Ail blanc de Lomagne |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Ail de la Drôme |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Ail fumé d’Arleux |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Ail rose de Lautrec |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Ail violet de Cadours |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Anchois de Collioure |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Francia |
+| Artichaut du Rousillon |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Asperge des sables des Landes |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Asperges du Blayais |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Banon |  | DOP | Formaggi | Francia |
+| Barèges-Gavarnie |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Béa du Roussillon |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Beaufort | – | DOP | Formaggi | Francia |
+| Bergamote(s) de Nancy |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Francia |
+| Beurre Charentes-Poitou / Beurre des Charentes / Beurre des Deux-Sèvres |  | DOP | Oli e grassi | Francia |
+| Beurre de Bresse |  | DOP | Oli e grassi | Francia |
+| Beurre d’Isigny |  | DOP | Oli e grassi | Francia |
+| Bleu d’Auvergne |  | DOP | Formaggi | Francia |
+| Bleu de Gex Haut-Jura / Bleu de Septmoncel |  | DOP | Formaggi | Francia |
+| Bleu des Causses |  | DOP | Formaggi | Francia |
+| Bleu du Vercors-Sassenage |  | DOP | Formaggi | Francia |
+| Bœuf charolais du Bourbonnais |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Bœuf de Bazas |  | IGP | Carni fresche (e frattaglie)) | Francia |
+| Bœuf de Chalosse |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Bœuf de Charolles |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Bœuf de Vendée |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Bœuf du Maine |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Boudin blanc de Rethel |  | IGP | Prodotti a base di carne | Francia |
+| Brie de Meaux |  | DOP | Formaggi | Francia |
+| Brie de Melun |  | DOP | Formaggi | Francia |
+| Brillat-Savarin |  | IGP | Formaggi | Francia |
+| Brioche vendéenne |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Francia |
+| Brocciu Corse / Brocciu |  | DOP | Formaggi | Francia |
+| Bulot de la Baie de Granville |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Francia |
+| Camembert de Normandie |  | DOP | Formaggi | Francia |
+| Canard à foie gras du Sud-Ouest (Chalosse, Gascogne, Gers, Landes, Périgord, Quercy) |  | IGP | Prodotti a base di carne | Francia |
+| Cantal / Fourme de Cantal |  | DOP | Formaggi | Francia |
+| Chabichou du Poitou |  | DOP | Formaggi | Francia |
+| Chaource |  | DOP | Formaggi | Francia |
+| Chapon du Périgord |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Charolais |  | DOP | Formaggi | Francia |
+| Charolais de Bourgogne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Chasselas de Moissac |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Châtaigne d’Ardèche |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Chevrotin |  | DOP | Formaggi | Francia |
+| Choucroute d’Alsace |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Cidre Cotentin / Cotentin |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Cidre de Bretagne / Cidre breton |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Cidre de Normandie / Cidre normand |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Citron de Menton |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Clémentine de Corse |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Coco de Paimpol |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Comté |  | DOP | Formaggi | Francia |
+| Coppa de Corse / Coppa de Corse – Coppa di Corsica |  | DOP | Prodotti a base di carne | Francia |
+| Coquille Saint-Jacques des Côtes d’Armor |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Francia |
+| Cornouaille |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Crème de Bresse |  | DOP | Altri prodotti di origine animale | Francia |
+| Crème d’Isigny / Crème fraîche d’Isigny |  | DOP | Altri prodotti di origine animale | Francia |
+| Crème fraîche fluide d’Alsace |  | IGP | Altri prodotti di origine animale | Francia |
+| Crottin de Chavignol / Chavignol |  | DOP | Formaggi | Francia |
+| Dinde de Bresse |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Domfront |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Echalote d’Anjou |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Époisses |  | DOP | Formaggi | Francia |
+| Farine de blé noir de Bretagne / Farine de blé noir de Bretagne – Gwinizh du Breizh |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Farine de châtaigne corse / Farina castagnina corsa |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Farine de Petit Epeautre de Haute Provence |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Figue de Solliès |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Fin Gras / Fin Gras du Mézenc |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Foin de Crau |  | DOP | Foin | Francia |
+| Fourme d’Ambert |  | DOP | Formaggi | Francia |
+| Fourme de Montbrison |  | DOP | Formaggi | Francia |
+| Fraise du Périgord |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Fraises de Nîmes |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Gâche vendéenne |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Francia |
+| Génisse Fleur d’Aubrac |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Gruyère[^127] |  | IGP | Formaggi | Francia |
+| Haricot tarbais |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Huile d’olive d’Aix-en-Provence |  | DOP | Oli e grassi | Francia |
+| Huile d’olive de Corse / Huile d’olive de Corse-Oliu di Corsica |  | DOP | Oli e grassi | Francia |
+| Huile d’olive de Haute-Provence |  | DOP | Oli e grassi | Francia |
+| Huile d’olive de la Vallée des Baux-de-Provence |  | DOP | Oli e grassi | Francia |
+| Huile d’olive de Nice |  | DOP | Oli e grassi | Francia |
+| Huile d’olive de Nîmes |  | DOP | Oli e grassi | Francia |
+| Huile d’olive de Nyons |  | DOP | Oli e grassi | Francia |
+| Huile essentielle de lavande de Haute-Provence / Essence de lavande de Haute-Provence |  | DOP | Oli e grassi | Francia |
+| Huîtres Marennes Oléron |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Jambon d’Auvergne |  | IGP | Prodotti a base di carne | Francia |
+| Jambon de Bayonne |  | IGP | Prodotti a base di carne | Francia |
+| Jambon noir de Bigorre |  | DOP | Prodotti a base di carne | Francia |
+| Jambon sec de Corse / Jambon sec de Corse – Prisuttu |  | DOP | Prodotti a base di carne | Francia |
+| Jambon de Lacaune |  | IGP | Prodotti a base di carne | Francia |
+| Jambon de l’Ardèche |  | IGP | Prodotti a base di carne | Francia |
+| Jambon de Vendée |  | IGP | Prodotti a base di carne | Francia |
+| Jambon sec des Ardennes / Noix de Jambon sec des Ardennes |  | IGP | Prodotti a base di carne | Francia |
+| Jambon du Kintoa |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Kintoa |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Kiwi de l’Adour |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Laguiole |  | DOP | Formaggi | Francia |
+| Langres |  | DOP | Formaggi | Francia |
+| Lentille verte du Puy |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Lentilles vertes du Berry |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Lingot du Nord |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Livarot |  | DOP | Formaggi | Francia |
+| Lonzo de Corse / Lonzo de Corse – Lonzu |  | DOP | Prodotti a base di carne | Francia |
+| Lucques de Languedoc |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Mâche nantaise |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Mâconnais |  | DOP | Formaggi | Francia |
+| Maine – Anjou |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Maroilles / Marolles |  | DOP | Formaggi | Francia |
+| Melon de Guadeloupe |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Melon du Haut-Poitou |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Melon du Quercy |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Miel d’Alsace |  | IGP | Altri prodotti di origine animale | Francia |
+| Miel des Cévennes |  | IGP | Altri prodotti di origine animale | Francia |
+| Miel de Corse – Mele di Corsica |  | DOP | Altri prodotti di origine animale | Francia |
+| Miel de Provence |  | IGP | Altri prodotti di origine animale | Francia |
+| Miel de sapin des Vosges |  | DOP | Altri prodotti di origine animale | Francia |
+| Mirabelles de Lorraine |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Mogette de Vendée |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Mont d’Or / <br>Vacherin du Haut-Doubs |  | DOP | Formaggi | Francia |
+| Morbier |  | DOP | Formaggi | Francia |
+| Moules de Bouchot de la Baie du Mont-Saint-Michel |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Francia |
+| Moutarde de Bourgogne |  | IGP | Pasta di mostarda | Francia |
+| Munster / Munster-Géromé |  | DOP | Formaggi | Francia |
+| Muscat du Ventoux |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Neufchâtel |  | DOP | Formaggi | Francia |
+| Noisette de Cervione – Nuciola di Cervioni |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Noix de Grenoble |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Noix du Périgord |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Œufs de Loué |  | IGP | Altri prodotti di origine animale | Francia |
+| Oie d’Anjou |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Oignon de Roscoff |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Oignon doux des Cévennes |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Olive de Nice |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Olive de Nîmes |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Olives cassées de la Vallée des Baux-de-Provence |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Olives noires de la Vallée des Baux-de-Provence |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Olives noires de Nyons |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Ossau-Iraty |  | DOP | Formaggi | Francia |
+| Pâté de Campagne Breton |  | IGP | Prodotti a base di carne | Francia |
+| Pâtes d’Alsace |  | IGP | Paste alimentari | Francia |
+| Pays d’Auge / Pays d’Auge-Cambremer |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Pélardon |  | DOP | Formaggi | Francia |
+| Petit Épeautre de Haute-Provence |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Picodon |  | DOP | Formaggi | Francia |
+| Piment d’Espelette / Piment d’Espelette – Ezpeletako Biperra |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Pintadeau de la Drôme |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Pintade de l’Ardèche |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Poireaux de Créances |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pomelo de Corse |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pomme de terre de l’Île de Ré |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pomme du Limousin |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pommes des Alpes de Haute Durance |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pommes de terre de Merville |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pommes et poires de Savoie / Pommes de Savoie / Poires de Savoie |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Pont-l’Évêque |  | DOP | Formaggi | Francia |
+| Porc d’Auvergne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc de Franche-Comté |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc de la Sarthe |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc de Normandie |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc de Vendée |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc du Limousin |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc du Sud-Ouest |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Porc noir de Bigorre |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Poularde du Périgord |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Poulet de l’Ardèche / Chapon de l’Ardèche |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Poulet des Cévennes / Chapon des Cévennes |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Poulet du Périgord |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Pouligny-Saint-Pierre |  | DOP | Formaggi | Francia |
+| Prés-salés de la baie de Somme |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Prés-salés du Mont-Saint-Michel |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Pruneaux d’Agen / Pruneaux d’Agen mi-cuits |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Raclette de Savoie |  | IGP | Formaggi | Francia |
+| Raviole du Dauphiné |  | IGP | Paste alimentari | Francia |
+| Reblochon / Reblochon de Savoie |  | DOP | Formaggi | Francia |
+| Rigotte de Condrieu |  | DOP | Formaggi | Francia |
+| Rillettes de Tours |  | IGP | Prodotti a base di carne | Francia |
+| Riz de Camargue |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Francia |
+| Rocamadour |  | DOP | Formaggi | Francia |
+| Roquefort |  | DOP | Formaggi | Francia |
+| Sainte-Maure de Touraine |  | DOP | Formaggi | Francia |
+| Saint-Marcellin |  | IGP | Formaggi | Francia |
+| Saint-Nectaire |  | DOP | Formaggi | Francia |
+| Salers |  | DOP | Formaggi | Francia |
+| Saucisse de Montbéliard |  | IGP | Prodotti a base di carne | Francia |
+| Saucisse de Morteau / Jésus de Morteau |  | IGP | Prodotti a base di carne | Francia |
+| Saucisson de Lacaune / Saucisse de Lacaune |  | IGP | Prodotti a base di carne | Francia |
+| Saucisson de l’Ardèche |  | IGP | Prodotti a base di carne | Francia |
+| Saucisson sec d’Auvergne / Saucisse sèche d’Auvergne |  | IGP | Prodotti a base di carne | Francia |
+| Selles-sur-Cher |  | DOP | Formaggi | Francia |
+| Soumaintrain |  | IGP | Formaggi | Francia |
+| Taureau de Camargue |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Thym de Provence |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Francia |
+| Tome des Bauges |  | DOP | Formaggi | Francia |
+| Tomme de Savoie |  | IGP | Formaggi | Francia |
+| Tomme des Pyrénées |  | IGP | Formaggi | Francia |
+| Valençay |  | DOP | Formaggi | Francia |
+| Veau d’Aveyron et du Ségala |  | IGP | Carni fresche (e frattaglie)) | Francia |
+| Veau du Limousin |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles d’Alsace |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles d’Ancenis |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles d’Auvergne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Bourgogne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volaille de Bresse / Poulet de Bresse / Poularde de Bresse / Chapon de Bresse |  | DOP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Bretagne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Challans |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Cholet |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Gascogne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Houdan |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Janzé |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de la Champagne |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de la Drôme |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de l’Ain |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Licques |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de l’Orléanais |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Normandie |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles de Vendée |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles des Landes |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Béarn |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Berry |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Charolais |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Forez |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Gatinais |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Gers |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Languedoc |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Lauragais |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Maine |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du plateau de Langres |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Val de Sèvres |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Volailles du Velay |  | IGP | Carni fresche (e frattaglie) | Francia |
+| Baranjski kulen |  | IGP | Prodotti a base di carne | Croazia |
+| Dalmatinski pršut |  | IGP | Prodotti a base di carne | Croazia |
+| Drniški pršut |  | IGP | Prodotti a base di carne | Croazia |
+| Ekstra djevičansko maslinovo ulje Cres |  | DOP | Oli e grassi | Croazia |
+| Istarski pršut / Istrski pršut |  | DOP | Prodotti a base di carne | Croazia, Slovenia |
+| Istra |  | DOP | Oli e grassi | Croazia, Slovenia |
+| Korčulansko maslinovo ulje |  | DOP | Oli e grassi | Croazia |
+| Krčki pršut |  | IGP | Prodotti a base di carne | Croazia |
+| Krčko maslinovo ulje |  | DOP | Oli e grassi | Croazia |
+| Lička janjetina |  | IGP | Carni fresche (e frattaglie) | Croazia |
+| Lički krumpir |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Croazia |
+| Međimursko meso ’z tiblice |  | IGP | Prodotti a base di carne | Croazia |
+| Neretvanska mandarina |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Croazia |
+| Ogulinski kiseli kupus / Ogulinsko kiselo zelje |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Croazia |
+| Paška janjetina |  | DOP | Carni fresche (e frattaglie) | Croazia |
+| Paški sir |  | DOP | Formaggi | Croazia |
+| Poljički soparnik / Poljički zeljanik / Poljički uljenjak |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Croazia |
+| Slavonski kulen / Slavonski kulin |  | IGP | Prodotti a base di carne | Croazia |
+| Slavonski med |  | DOP | Altri prodotti di origine animale | Croazia |
+| Šoltansko maslinovo ulje |  | DOP | Oli e grassi | Croazia |
+| Varaždinsko zelje |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Croazia |
+| Zagorski mlinci |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Croazia |
+| Zagorski puran |  | IGP | Carni fresche (e frattaglie) | Croazia |
+| Alföldi kamillavirágzat |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Ungheria |
+| Budapesti szalámi / Budapesti téliszalámi |  | IGP | Prodotti a base di carne | Ungheria |
+| Csabai kolbász / Csabai vastagkolbász |  | IGP | Prodotti a base di carne | Ungheria |
+| Gönci kajszibarack |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Ungheria |
+| Gyulai kolbász / Gyulai pároskolbász |  | IGP | Prodotti a base di carne | Ungheria |
+| Hajdúsági torma |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Ungheria |
+| Kalocsai fűszerpaprika örlemény |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Ungheria |
+| Magyar szürkemarha hús |  | IGP | Carni fresche (e frattaglie) | Ungheria |
+| Makói petrezselyemgyökér |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Ungheria |
+| Makói vöröshagyma / Makói hagyma |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Ungheria |
+| Szegedi fűszerpaprika-őrlemény / Szegedi paprika |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Ungheria |
+| Szegedi szalámi / Szegedi téliszalámi |  | DOP | Prodotti a base di carne | Ungheria |
+| Szentesi paprika |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Ungheria |
+| Szőregi rózsatő |  | IGP | Fiori e piante ornamentali | Ungheria |
+| Clare Island Salmon |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Irlanda |
+| Connemara Hill lamb / Uain Sléibhe Chonamara |  | IGP | Carni fresche (e frattaglie) | Irlanda |
+| Imokilly Regato |  | DOP | Formaggi | Irlanda |
+| Sneem Black Pudding |  | IGP | Prodotti a base di carne | Irlanda |
+| Timoleague Brown Pudding |  | IGP | Prodotti a base di carne | Irlanda |
+| Waterford Blaa / Blaa |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Irlanda |
+| Abbacchio Romano |  | IGP | Carni fresche (e frattaglie) | Italia |
+| Acciughe Sotto Sale del Mar Ligure |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Italia |
+| Aceto balsamico di Modena |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Aceto balsamico tradizionale di Modena |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Aceto balsamico tradizionale di Reggio Emilia |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Aglio Bianco Polesano |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Aglio di Voghiera |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Agnello del Centro Italia |  | IGP | Carni fresche (e frattaglie) | Italia |
+| Agnello di Sardegna |  | IGP | Carni fresche (e frattaglie) | Italia |
+| Alto Crotonese |  | DOP | Oli e grassi | Italia |
+| Amarene Brusche di Modena |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Anguria Reggiana |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Aprutino Pescarese |  | DOP | Oli e grassi | Italia |
+| Arancia del Gargano |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Arancia di Ribera |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Arancia Rossa di Sicilia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Asiago |  | DOP | Formaggi | Italia |
+| Asparago Bianco di Bassano |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Asparago bianco di Cimadolmo |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Asparago di Badoere |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Asparago di Cantello |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Asparago verde di Altedo |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Basilico Genovese |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Bergamotto di Reggio Calabria – Olio essenziale |  | DOP | Oli essenziali | Italia |
+| Bitto |  | DOP | Formaggi | Italia |
+| Bra |  | DOP | Formaggi | Italia |
+| Bresaola della Valtellina |  | IGP | Prodotti a base di carne | Italia |
+| Brisighella |  | DOP | Oli e grassi | Italia |
+| Brovada |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Bruzio |  | DOP | Oli e grassi | Italia |
+| Burrata di Andria |  | IGP | Formaggi | Italia |
+| Caciocavallo Silano |  | DOP | Formaggi | Italia |
+| Canestrato di Moliterno |  | IGP | Formaggi | Italia |
+| Canestrato Pugliese |  | DOP | Formaggi | Italia |
+| Canino |  | DOP | Oli e grassi | Italia |
+| Cantuccini Toscani / Cantucci Toscani |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Cappellacci di zucca ferraresi |  | IGP | Paste alimentari | Italia |
+| Capocollo di Calabria |  | DOP | Prodotti a base di carne | Italia |
+| Cappero di Pantelleria |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Carciofo Brindisino |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Carciofo di Paestum |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Carciofo Romanesco del Lazio |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Carciofo Spinoso di Sardegna |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Carota dell’Altopiano del Fucino | – | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Carota Novella di Ispica |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Cartoceto |  | DOP | Oli e grassi | Italia |
+| Casatella Trevigiana |  | DOP | Formaggi | Italia |
+| Casciotta d’Urbino |  | DOP | Formaggi | Italia |
+| Castagna Cuneo | – | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Castagna del Monte Amiata |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Castagna di Montella |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Castagna di Vallerano |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Castelmagno |  | DOP | Formaggi | Italia |
+| Chianti Classico |  | DOP | Oli e grassi | Italia |
+| Ciauscolo |  | IGP | Prodotti a base di carne | Italia |
+| Cilento |  | DOP | Oli e grassi | Italia |
+| Ciliegia dell’Etna |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Ciliegia di Marostica |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Ciliegia di Vignola |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Cinta Senese |  | DOP | Carni fresche (e frattaglie) | Italia |
+| Cioccolato di Modica |  | IGP | Cioccolato e prodotti derivati | Italia |
+| Cipolla bianca di Margherita |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Cipolla Rossa di Tropea Calabria |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Cipollotto Nocerino |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Clementine del Golfo di Taranto |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Clementine di Calabria |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Collina di Brindisi |  | DOP | Oli e grassi | Italia |
+| Colline di Romagna |  | DOP | Oli e grassi | Italia |
+| Colline Pontine |  | DOP | Oli e grassi | Italia |
+| Colline Salernitane | – | DOP | Oli e grassi | Italia |
+| Colline Teatine |  | DOP | Oli e grassi | Italia |
+| Coppa di Parma |  | IGP | Prodotti a base di carne | Italia |
+| Coppa Piacentina |  | DOP | Prodotti a base di carne | Italia |
+| Coppia Ferrarese |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Cotechino Modena |  | IGP | Prodotti a base di carne | Italia |
+| Cozza di Scardovari |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Italia |
+| Crudo di Cuneo |  | DOP | Prodotti a base di carne | Italia |
+| Culatello di Zibello |  | DOP | Prodotti a base di carne | Italia |
+| Culurgionis d’Ogliastra |  | IGP | Paste alimentari | Italia |
+| Dauno |  | DOP | Oli e grassi | Italia |
+| Fagioli Bianchi di Rotonda |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fagiolo Cannellino di Atina |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fagiolo Cuneo |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fagiolo di Lamon della Vallata Bellunese |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fagiolo di Sarconi |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fagiolo di Sorana |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Farina di castagne della Lunigiana |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Farina di Neccio della Garfagnana |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Farro di Monteleone di Spoleto |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Farro della Garfagnana |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fichi di Cosenza |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Fico Bianco del Cilento |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Ficodindia dell’Etna |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Ficodindia di San Cono |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Finocchiona |  | IGP | Prodotti a base di carne | Italia |
+| Fiore Sardo |  | DOP | Formaggi | Italia |
+| Focaccia di Recco col formaggio |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Fontina |  | DOP | Formaggi | Italia |
+| Formaggella del Luinese |  | DOP | Formaggi | Italia |
+| Formaggio di Fossa di Sogliano |  | DOP | Formaggi | Italia |
+| Formai de Mut dell’Alta Valle Brembana |  | DOP | Formaggi | Italia |
+| Fungo di Borgotaro |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Garda |  | DOP | Oli e grassi | Italia |
+| Gorgonzola |  | DOP | Formaggi | Italia |
+| Grana Padano |  | DOP | Formaggi | Italia |
+| Insalata di Lusia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Irpinia – Colline dell’Ufita |  | DOP | Oli e grassi | Italia |
+| Kiwi Latina |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| La Bella della Daunia | – | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Laghi Lombardi | – | DOP | Oli e grassi | Italia |
+| Lametia |  | DOP | Oli e grassi | Italia |
+| Lardo di Colonnata |  | IGP | Prodotti a base di carne | Italia |
+| Lenticchia di Altamura |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Lenticchia di Castelluccio di Norcia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Limone Costa d’Amalfi |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Limone di Rocca Imperiale |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Limone di Siracusa |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Limone di Sorrento |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Limone Femminello del Gargano |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Limone Interdonato Messina |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Liquirizia di Calabria |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Lucanica di Picerno |  | IGP | Prodotti a base di carne | Italia |
+| Lucca |  | DOP | Oli e grassi | Italia |
+| Maccheroncini di Campofilone |  | IGP | Paste alimentari | Italia |
+| Marche |  | IGP | Oli e grassi | Italia |
+| Marrone della Valle di Susa |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone del Mugello |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone di Caprese Michelangelo |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone di Castel del Rio |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone di Combai |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone di Roccadaspide |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone di San Zeno |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marrone di Serino / Castagna di Serino |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Marroni del Monfenera |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Mela Alto Adige / Südtiroler Apfel |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Mela di Valtellina |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Mela Rossa Cuneo |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Mela Val di Non |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Melannurca Campana |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Melanzana Rossa di Rotonda |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Melone Mantovano |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Miele della Lunigiana |  | DOP | Altri prodotti di origine animale | Italia |
+| Miele delle Dolomiti Bellunesi |  | DOP | Altri prodotti di origine animale | Italia |
+| Miele Varesino |  | DOP | Altri prodotti di origine animale | Italia |
+| Molise |  | DOP | Oli e grassi | Italia |
+| Montasio |  | DOP | Formaggi | Italia |
+| Monte Etna |  | DOP | Oli e grassi | Italia |
+| Monte Veronese |  | DOP | Formaggi | Italia |
+| Monti Iblei |  | DOP | Oli e grassi | Italia |
+| Mortadella Bologna |  | IGP | Prodotti a base di carne | Italia |
+| Mortadella di Prato |  | IGP | Prodotti a base di carne | Italia |
+| Mozzarella di Bufala Campana |  | DOP | Formaggi | Italia |
+| Murazzano |  | DOP | Formaggi | Italia |
+| Nocciola del Piemonte / Nocciola Piemonte |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Nocciola di Giffoni |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Nocciola Romana |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Nocellara del Belice |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Nostrano Valtrompia |  | DOP | Formaggi | Italia |
+| Oliva Ascolana del Piceno |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Olio di Calabria |  | IGP | Oli e grassi | Italia |
+| Olio di Puglia |  | IGP | Oli e grassi | Italia |
+| Oliva di Gaeta |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Ossolano |  | DOP | Formaggi | Italia |
+| Pagnotta del Dittaino |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pampapato di Ferrara /<br>Pampepato di Ferrara |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Pancetta di Calabria |  | DOP | Prodotti a base di carne | Italia |
+| Pancetta Piacentina |  | DOP | Prodotti a base di carne | Italia |
+| Pane casareccio di Genzano | – | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Pane di Altamura | – | DOP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Pane di Matera |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Pane Toscano |  | DOP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Panforte di Siena |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Parmigiano Reggiano | – | DOP | Formaggi | Italia |
+| Pasta di Gragnano |  | IGP | Paste alimentari | Italia |
+| Patata del Fucino |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Patata dell’Alto Viterbese |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Patata della Sila |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Patata di Bologna |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Patata novella di Galatina |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Patata Rossa di Colfiorito |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pecorino Crotonese |  | DOP | Formaggi | Italia |
+| Pecorino delle Balze Volterrane |  | DOP | Formaggi | Italia |
+| Pecorino di Filiano |  | DOP | Formaggi | Italia |
+| Pecorino di Picinisco |  | DOP | Formaggi | Italia |
+| Pecorino Romano |  | DOP | Formaggi | Italia |
+| Pecorino Sardo |  | DOP | Formaggi | Italia |
+| Pecorino Siciliano |  | DOP | Formaggi | Italia |
+| Pecorino Toscano |  | DOP | Formaggi | Italia |
+| Penisola Sorrentina |  | DOP | Oli e grassi | Italia |
+| Peperone di Pontecorvo |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Peperone di Senise |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pera dell’Emilia Romagna |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pera mantovana |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pescabivona |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pesca di Leonforte |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pesca di Verona |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pesca e nettarina di Romagna |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Piacentinu Ennese |  | DOP | Formaggi | Italia |
+| Piadina Romagnola / Piada Romagnola |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Piave |  | DOP | Formaggi | Italia |
+| Pistacchio verde di Bronte |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pitina |  | IGP | Prodotti a base di carne | Italia |
+| Pizzoccheri della Valtellina |  | IGP | Paste alimentari | Italia |
+| Pomodorino del Piennolo del Vesuvio |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pomodoro di Pachino |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Pomodoro S. Marzano dell’Agro Sarnese-Nocerino |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Porchetta di Ariccia |  | IGP | Prodotti a base di carne | Italia |
+| Pretuziano delle Colline Teramane |  | DOP | Oli e grassi | Italia |
+| Prosciutto Amatriciano |  | IGP | Prodotti a base di carne | Italia |
+| Prosciutto di Carpegna |  | DOP | Prodotti a base di carne | Italia |
+| Prosciutto di Modena |  | DOP | Prodotti a base di carne | Italia |
+| Prosciutto di Norcia |  | IGP | Prodotti a base di carne | Italia |
+| Prosciutto di Parma |  | DOP | Prodotti a base di carne | Italia |
+| Prosciutto di Sauris |  | IGP | Prodotti a base di carne | Italia |
+| Prosciutto di San Daniele |  | DOP | Carni fresche (e frattaglie) | Italia |
+| Prosciutto Toscano |  | DOP | Prodotti a base di carne | Italia |
+| Prosciutto Veneto Berico-Euganeo |  | DOP | Prodotti a base di carne | Italia |
+| Provolone del Monaco |  | DOP | Formaggi | Italia |
+| Provolone Valpadana |  | DOP | Formaggi | Italia |
+| Puzzone di Moena / Spretz Tzaorì |  | DOP | Formaggi | Italia |
+| Quartirolo Lombardo |  | DOP | Formaggi | Italia |
+| Radicchio di Chioggia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Radicchio di Verona |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Radicchio Rosso di Treviso |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Radicchio Variegato di Castelfranco |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Ragusano |  | DOP | Formaggi | Italia |
+| Raschera |  | DOP | Formaggi | Italia |
+| Ricciarelli di Siena |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Ricotta di Bufala Campana |  | DOP | Altri prodotti di origine animale | Italia |
+| Ricotta Romana |  | DOP | Formaggi | Italia |
+| Riso del Delta del Po |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Riso di Baraggia Biellese e Vercellese |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Riso Nano Vialone Veronese |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Riviera Ligure |  | DOP | Oli e grassi | Italia |
+| Robiola di Roccaverano |  | DOP | Formaggi | Italia |
+| Sabina |  | DOP | Oli e grassi | Italia |
+| Salama da sugo |  | IGP | Prodotti a base di carne | Italia |
+| Salame Brianza |  | DOP | Prodotti a base di carne | Italia |
+| Salame Cremona |  | IGP | Prodotti a base di carne | Italia |
+| Salame di Varzi |  | IGP | Prodotti a base di carne | Italia |
+| Salame d’oca di Mortara |  | IGP | Prodotti a base di carne | Italia |
+| Salame Felino |  | IGP | Prodotti a base di carne | Italia |
+| Salame Piacentino |  | DOP | Prodotti a base di carne | Italia |
+| Salame Piemonte |  | IGP | Prodotti a base di carne | Italia |
+| Salame S. Angelo |  | IGP | Prodotti a base di carne | Italia |
+| Salamini italiani alla cacciatora |  | DOP | Prodotti a base di carne | Italia |
+| Salmerino del Trentino |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Italia |
+| Salsiccia di Calabria |  | DOP | Prodotti a base di carne | Italia |
+| Salva Cremasco |  | DOP | Formaggi | Italia |
+| Sardegna |  | DOP | Oli e grassi | Italia |
+| Scalogno di Romagna |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Sedano Bianco di Sperlonga |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Seggiano |  | DOP | Oli e grassi | Italia |
+| Sicilia |  | IGP | Oli e grassi | Italia |
+| Silter |  | DOP | Formaggi | Italia |
+| Soppressata di Calabria |  | DOP | Prodotti a base di carne | Italia |
+| Soprèssa Vicentina |  | DOP | Prodotti a base di carne | Italia |
+| Speck dell’Alto Adige / Südtiroler Markenspeck / Südtiroler Speck |  | IGP | Prodotti a base di carne | Italia |
+| Spressa delle Giudicarie |  | DOP | Formaggi | Italia |
+| Squacquerone di Romagna |  | DOP | Formaggi | Italia |
+| Stelvio / Stilfser |  | DOP | Formaggi | Italia |
+| Strachitunt |  | DOP | Formaggi | Italia |
+| Susina di Dro |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Taleggio |  | DOP | Formaggi | Italia |
+| Tergeste |  | DOP | Oli e grassi | Italia |
+| Terra di Bari |  | DOP | Oli e grassi | Italia |
+| Terra d’Otranto |  | DOP | Oli e grassi | Italia |
+| Terre Aurunche |  | DOP | Oli e grassi | Italia |
+| Terre di Siena |  | DOP | Oli e grassi | Italia |
+| Terre Tarentine |  | DOP | Oli e grassi | Italia |
+| Tinca Gobba Dorata del Pianalto di Poirino |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Italia |
+| Toma Piemontese |  | DOP | Formaggi | Italia |
+| Torrone di Bagnara |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Italia |
+| Toscano |  | IGP | Oli e grassi | Italia |
+| Trote del Trentino |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Italia |
+| Tuscia |  | DOP | Oli e grassi | Italia |
+| Umbria |  | DOP | Oli e grassi | Italia |
+| Uva da tavola di Canicattì |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Uva da tavola di Mazzarrone |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Uva di Puglia |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Italia |
+| Val di Mazara |  | DOP | Oli e grassi | Italia |
+| Valdemone |  | DOP | Oli e grassi | Italia |
+| Valle d’Aosta Fromadzo |  | DOP | Formaggi | Italia |
+| Valle d’Aosta Jambon de Bosses |  | DOP | Prodotti a base di carne | Italia |
+| Valle d’Aosta Lard d’Arnad |  | DOP | Prodotti a base di carne | Italia |
+| Valle del Belice |  | DOP | Oli e grassi | Italia |
+| Valli Trapanesi |  | DOP | Oli e grassi | Italia |
+| Valtellina Casera |  | DOP | Formaggi | Italia |
+| Vastedda della valle del Belìce |  | DOP | Formaggi | Italia |
+| Veneto Valpolicella, Veneto Euganei e Berici, Veneto del Grappa |  | DOP | Oli e grassi | Italia |
+| Vitellone bianco dell’Appennino Centrale |  | IGP | Carni fresche (e frattaglie) | Italia |
+| Vitelloni Piemontesi della coscia |  | IGP | Carni fresche (e frattaglie) | Italia |
+| Vulture |  | DOP | Oli e grassi | Italia |
+| Zafferano dell’Aquila |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Zafferano di San Gimignano |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Zafferano di Sardegna |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Italia |
+| Zampone Modena |  | IGP | Prodotti a base di carne | Italia |
+| Daujėnų naminė duona |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Lituania |
+| Džiugas |  | IGP | Formaggi | Lituania |
+| Kaimiškas Jovarų alus |  | IGP | Birra | Lituania |
+| Lietuviškas varškės sūris |  | IGP | Formaggi | Lituania |
+| Liliputas |  | IGP | Formaggi | Lituania |
+| Seinų / Lazdijų krašto medus / Miód z Sejneńszczyny / Łoździejszczyzny |  | DOP | Altri prodotti di origine animale | Lituania, Polonia |
+| Stakliškės |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Lituania |
+| Beurre rose – Marque nationale du Grand-Duché de Luxembourg |  | DOP | Oli e grassi | Lussemburgo |
+| Miel – Marque nationale du Grand-Duché de Luxembourg |  | DOP | Altri prodotti di origine animale | Lussemburgo |
+| Salaisons fumées, marque nationale du Grand-Duché de Luxembourg |  | IGP | Prodotti a base di carne | Lussemburgo |
+| Viande de porc, marque nationale du Grand-Duché de Luxembourg |  | IGP | Carni fresche (e frattaglie) | Lussemburgo |
+| Carnikavas nēģi |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Lettonia |
+| Latvijas lielie pelēkie zirņi |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Lettonia |
+| Rucavas baltais sviests |  | IGP | Oli e grassi | Lettonia |
+| Boeren-Leidse met sleutels |  | DOP | Formaggi | Paesi Bassi |
+| Brabantse Wal asperges |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Paesi Bassi |
+| De Meerlander |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Paesi Bassi |
+| Edam Holland |  | IGP | Formaggi | Paesi Bassi |
+| Gouda Holland |  | IGP | Formaggi | Paesi Bassi |
+| Hollandse geitenkaas |  | IGP | Formaggi | Paesi Bassi |
+| Kanterkaas / Kanternagelkaas / Kanterkomijnekaas |  | DOP | Formaggi | Paesi Bassi |
+| Noord-Hollandse Edammer |  | DOP | Formaggi | Paesi Bassi |
+| Noord-Hollandse Gouda |  | DOP | Formaggi | Paesi Bassi |
+| Opperdoezer Ronde |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Paesi Bassi |
+| Westlandse druif |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Paesi Bassi |
+| Andruty Kaliskie |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Polonia |
+| Bryndza Podhalańska |  | DOP | Formaggi | Polonia |
+| Cebularz lubelski |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Polonia |
+| Chleb prądnicki |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Polonia |
+| Czosnek galicyjski |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Fasola korczyńska |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Fasola Piękny Jaś z Doliny Dunajca / Fasola z Doliny Dunajca |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Fasola Wrzawska |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Jabłka grójeckie |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Jabłka łąckie |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Jagnięcina podhalańska |  | IGP | Carni fresche (e frattaglie) | Polonia |
+| Karp zatorski |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Polonia |
+| Kiełbasa biała parzona wielkopolska |  | IGP | Prodotti a base di carne | Polonia |
+| Kiełbasa lisiecka |  | IGP | Prodotti a base di carne | Polonia |
+| Kiełbasa piaszczańska |  | IGP | Prodotti a base di carne | Polonia |
+| Kołocz śląski/kołacz śląski |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Polonia |
+| Krupnioki śląskie |  | IGP | Prodotti a base di carne | Polonia |
+| Miód drahimski |  | IGP | Altri prodotti di origine animale | Polonia |
+| Miód kurpiowski |  | IGP | Altri prodotti di origine animale | Polonia |
+| Miód wrzosowy z Borów Dolnośląskich |  | IGP | Altri prodotti di origine animale | Polonia |
+| Obwarzanek krakowski |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Polonia |
+| Oscypek |  | DOP | Formaggi | Polonia |
+| Podkarpacki miód spadziowy |  | DOP | Altri prodotti di origine animale | Polonia |
+| Redykołka |  | DOP | Formaggi | Polonia |
+| Rogal świętomarciński |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Polonia |
+| Ser koryciński swojski |  | IGP | Formaggi | Polonia |
+| Śliwka szydłowska |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Suska sechlońska |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Truskawka kaszubska / Kaszëbskô malëna |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Wielkopolski ser smażony |  | IGP | Formaggi | Polonia |
+| Wiśnia nadwiślanka |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Polonia |
+| Alheira de Barroso-Montalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Alheira de Mirandela |  | IGP | Prodotti a base di carne | Portogallo |
+| Alheira de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Ameixa d’Elvas |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Amêndoa Coberta de Moncorvo |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Amêndoa Douro |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Ananás dos Açores / São Miguel |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Anona da Madeira |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Arroz Carolino do Baixo Mondego |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Arroz Carolino Lezírias Ribatejanas |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Azeite de Moura |  | DOP | Oli e grassi | Portogallo |
+| Azeite de Trás-os-Montes |  | DOP | Oli e grassi | Portogallo |
+| Azeite do Alentejo Interior |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Azeites da Beira Interior (Azeite da Beira Alta, Azeite da Beira Baixa) |  | DOP | Oli e grassi | Portogallo |
+| Azeites do Norte Alentejano |  | DOP | Oli e grassi | Portogallo |
+| Azeites do Ribatejo |  | DOP | Oli e grassi | Portogallo |
+| Azeitona de conserva Negrinha de Freixo |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Azeitonas de Conserva de Elvas e Campo Maior |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Batata de Trás-os-montes |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Batata doce de Aljezur |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Borrego da Beira |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Borrego de Montemor-o-Novo |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Borrego do Baixo Alentejo |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Borrego do Nordeste Alentejano |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Borrego Serra da Estrela |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Borrego Terrincho |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Butelo de Vinhais / Bucho de Vinhais / Chouriço de Ossos de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Cabrito da Beira |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cabrito da Gralheira |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cabrito das Terras Altas do Minho |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cabrito de Barroso |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cabrito do Alentejo |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cabrito Transmontano |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Cacholeira Branca de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Capão de Freamunde |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Carnalentejana |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Arouquesa |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Barrosã |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Cachena da Peneda |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne da Charneca |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne de Bísaro Transmonano / Carne de Porco Transmontano |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne de Bovino Cruzado dos Lameiros do Barroso |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Carne de Bravo do Ribatejo |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne de Porco Alentejano |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne dos Açores |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Marinhoa |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Maronesa |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Mertolenga |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Carne Mirandesa |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Castanha da Terra Fria |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Castanha de Padrela |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Castanha dos Soutos da Lapa |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Castanha Marvão-Portalegre |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Cereja da Cova da Beira |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Cereja de São Julião-Portalegre |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Chouriça de carne de Barroso-Montalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriça de carne de Melgaço |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriça de Carne de Vinhais / Linguiça de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriça de sangue de Melgaço |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriça doce de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriço azedo de Vinhais / Azedo de Vinhais / Chouriço de Pão de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriço de Abóbora de Barroso-Montalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriço de Carne de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriço de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriço grosso de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Chouriço Mouro de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Citrinos do Algarve |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Cordeiro Bragançano |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Cordeiro de Barroso / Anho de Barroso / Cordeiro de leite de Barroso |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cordeiro Mirandês / Canhono Mirandês |  | DOP | Carni fresche (e frattaglie) | Portogallo |
+| Farinheira de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Farinheira de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Fogaça da Feira |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Folar de Valpaços |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Ginja de Óbidos e Alcobaça |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Linguiça de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Linguiça do Baixo Alentejo / Chouriço de carne do Baixo Alentejo |  | IGP | Prodotti a base di carne | Portogallo |
+| Lombo Branco de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Lombo Enguitado de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Maçã Bravo de Esmolfe |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Maçã da Beira Alta |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Maçã da Cova da Beira |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Maçã de Alcobaça |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Maçã de Portalegre |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Maçã Riscadinha de Palmela |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Maracujá dos Açores /<br>S. Miguel |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Mel da Serra da Lousã |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel da Serra de Monchique |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel da Terra Quente |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel das Terras Altas do Minho |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel de Barroso |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel do Alentejo |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel do Parque de Montezinho |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel do Ribatejo Norte (Serra d’Aire, Albufeira de Castelo de Bode, Bairro, Alto Nabão) |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Mel dos Açores |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Meloa de Santa Maria – Açores |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Morcela de Assar de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Morcela de Cozer de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Morcela de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Ovos moles de Aveiro |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Paio de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Paia de Lombo de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Paia de Toucinho de Estremoz e Borba |  | IGP | Prodotti a base di carne | Portogallo |
+| Painho de Portalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Paio de Beja |  | IGP | Prodotti a base di carne | Portogallo |
+| Pão de Ló de Ovar |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Pastel de Chaves |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Pastel de Tentúgal |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Portogallo |
+| Pêra Rocha do Oeste |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Pêssego da Cova da Beira |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Portogallo |
+| Presunto de Barrancos / Paleta de Barrancos |  | DOP | Prodotti a base di carne | Portogallo |
+| Presunto de Barroso |  | IGP | Prodotti a base di carne | Portogallo |
+| Presunto de Camp Maior e Elvas / Paleta de Campo Maior e Elvas |  | IGP | Prodotti a base di carne | Portogallo |
+| Presunto de Melgaço |  | IGP | Prodotti a base di carne | Portogallo |
+| Presunto de Santana da Serra / Paleta de Santana da Serra |  | IGP | Prodotti a base di carne | Portogallo |
+| Presunto de Vinhais / Presunto Bísaro de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Presunto do Alentejo / Paleta do Alentejo |  | DOP | Prodotti a base di carne | Portogallo |
+| Queijo de Azeitão |  | DOP | Formaggi | Portogallo |
+| Queijo de cabra Transmontano |  | DOP | Formaggi | Portogallo |
+| Queijo de Évora |  | DOP | Formaggi | Portogallo |
+| Queijo de Nisa |  | DOP | Formaggi | Portogallo |
+| Queijo do Pico |  | DOP | Formaggi | Portogallo |
+| Queijo mestiço de Tolosa |  | IGP | Formaggi | Portogallo |
+| Queijo Rabaçal |  | DOP | Formaggi | Portogallo |
+| Queijo São Jorge |  | DOP | Formaggi | Portogallo |
+| Queijo Serpa |  | DOP | Formaggi | Portogallo |
+| Queijo Serra da Estrela |  | DOP | Formaggi | Portogallo |
+| Queijo Terrincho |  | DOP | Formaggi | Portogallo |
+| Queijos da Beira Baixa (Queijo de Castelo Branco, Queijo Amarelo da Beira Baixa, Queijo Picante da Beira Baixa) |  | DOP | Formaggi | Portogallo |
+| Requeijão da Beira Baixa |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Requeijão Serra da Estrela |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Salpicão de Barroso-Montalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Salpicão de Melgaço |  | IGP | Prodotti a base di carne | Portogallo |
+| Salpicão de Vinhais |  | IGP | Prodotti a base di carne | Portogallo |
+| Sangueira de Barroso-Montalegre |  | IGP | Prodotti a base di carne | Portogallo |
+| Travia da Beira Baixa |  | DOP | Altri prodotti di origine animale | Portogallo |
+| Vitela de Lafões |  | IGP | Carni fresche (e frattaglie) | Portogallo |
+| Cârnaţi de Pleşcoi |  | IGP | Prodotti a base di carne | Romania |
+| Magiun de prune Topoloveni |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Romania |
+| Novac afumat din Ţara Bârsei |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Romania |
+| Salam de Sibiu |  | IGP | Prodotti a base di carne | Romania |
+| Scrumbie de Dunăre afumată |  | IGP | Pesci, molluschi, crostacei freschi e prodotti derivati | Romania |
+| Telemea de Ibăneşti |  | DOP | Formaggi | Romania |
+| Telemea de Sibiu |  | IGP | Formaggi | Romania |
+| Bruna bönor från Öland |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Svezia |
+| Hånnlamb |  | DOP | Carni fresche (e frattaglie) | Svezia |
+| Kalix Löjrom |  | DOP | Pesci, molluschi, crostacei freschi e prodotti derivati | Svezia |
+| Skånsk spettkaka |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Svezia |
+| Svecia |  | IGP | Formaggi | Svezia |
+| Upplandskubb |  | DOP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Svezia |
+| Bovški sir |  | DOP | Formaggi | Slovenia |
+| Ekstra deviško oljčno olje Slovenske Istre |  | DOP | Oli e grassi | Slovenia |
+| Jajca izpod Kamniških planin |  | IGP | Altri prodotti di origine animale | Slovenia |
+| Kočevski gozdni med |  | DOP | Altri prodotti di origine animale | Slovenia |
+| Kranjska klobasa |  | IGP | Prodotti a base di carne | Slovenia |
+| Kraška panceta |  | IGP | Prodotti a base di carne | Slovenia |
+| Kraški med |  | DOP | Altri prodotti di origine animale | Slovenia |
+| Kraški pršut |  | IGP | Prodotti a base di carne | Slovenia |
+| Kraški zašink |  | IGP | Prodotti a base di carne | Slovenia |
+| Mohant |  | DOP | Formaggi | Slovenia |
+| Nanoški sir |  | DOP | Formaggi | Slovenia |
+| Prekmurska šunka |  | IGP | Carni fresche (e frattaglie) | Slovenia |
+| Prleška tünka |  | IGP | Prodotti a base di carne | Slovenia |
+| Ptujski lük |  | IGP | Ortofrutticoli e cereali, freschi o trasformati | Slovenia |
+| Šebreljski želodec |  | IGP | Prodotti a base di carne | Slovenia |
+| Slovenski med |  | IGP | Altri prodotti di origine animale | Slovenia |
+| Štajerski hmelj |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Slovenia |
+| Štajersko prekmursko bučno olje |  | IGP | Oli e grassi | Slovenia |
+| Tolminc |  | DOP | Formaggi | Slovenia |
+| Zgornjesavinjski želodec |  | IGP | Prodotti a base di carne | Slovenia |
+| Klenovecký syrec |  | IGP | Formaggi | Slovacchia |
+| Levický Slad |  | IGP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Slovacchia |
+| Oravský korbáčik |  | IGP | Formaggi | Slovacchia |
+| Paprika Žitava / Žitavská paprika |  | DOP | Altri prodotti dell’allegato I del trattato (spezie, ecc.) | Slovacchia |
+| Skalický trdelnik |  | IGP | Prodotti di panetteria, pasticceria, confetteria o biscotteria | Slovacchia |
+| Slovenská bryndza |  | IGP | Formaggi | Slovacchia |
+| Slovenská parenica |  | IGP | Formaggi | Slovacchia |
+| Slovenský oštiepok |  | IGP | Formaggi | Slovacchia |
+| Stupavské zelé |  | DOP | Ortofrutticoli e cereali, freschi o trasformati | Slovacchia |
+| Tekovský salámový syr |  | IGP | Formaggi | Slovacchia |
+| Zázrivské vojky |  | IGP | Formaggi | Slovacchia |
+| Zázrivský korbáčik |  | IGP | Formaggi | Slovacchia |
+| (1) Conformemente alla legislazione dell’Unione vigente, come contenuto nell’appendice 2. |  |  |  |  |
 
 Appendice 2
 
-# Legislazione delle Parti
+# Legislazione delle parti
 
-## Legislazione dell’Unione europea
+Legislazione dell’Unione europea
 
 Regolamento (UE) n. 1151/2012 del Parlamento europeo e del Consiglio, del 21 novembre 2012, sui regimi di qualità dei prodotti agricoli e alimentari (GU L 343 del 14.12.2012, pag. 1).
 
@@ -12457,11 +12007,11 @@ Regolamento delegato (UE) n. 664/2014 della Commissione, del 18 dicembre 2013, c
 
 Regolamento di esecuzione (UE) n. 668/2014 della Commissione, del 13 giugno 2014, recante modalità di applicazione del regolamento (UE) n. 1151/2012 del Parlamento europeo e del Consiglio sui regimi di qualità dei prodotti agricoli e alimentari (GU L 179 del 19.6.2014, pag. 36).
 
-## Legislazione della Confederazione Svizzera
+Legislazione della Confederazione Svizzera
 
-Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati, modificata da ultimo il 1° gennaio 2017 (RU *2016* 3281).
+Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati, modificata da ultimo il 1° dicembre 2018 (RS *910.12*, RU *2020*5445
 
-# 2. Atto finale
+# Atto finale
 
 I plenipotenziari<br>della Confederazione Svizzera,<br>e<br>della Comunità europea,
 
@@ -12502,17 +12052,17 @@ Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
 | Per la<br>Confederazione Svizzera: Pascal Couchepin<br>Joseph Deiss | Per la Comunità europea: Joschka Fischer<br>Hans van den Broek |
 |---|---|
 
-## 2.1. Dichiarazione comune sugli accordi bilaterali tra gli Stati membri dell’Unione europea e la Svizzera
+## Dichiarazione comune sugli accordi bilaterali tra gli Stati membri dell’Unione europea e la Svizzera
 
 La Comunità europea e la Svizzera riconoscono che le disposizioni degli accordi bilaterali tra gli Stati membri dell’Unione europea e la Svizzera si applicano fatti salvi gli obblighi conseguenti all’appartenenza degli Stati che sono Parte di detti accordi all’Unione europea o all’Organizzazione mondiale del commercio.
 
 È inoltre inteso che le disposizioni degli accordi in parola sono mantenute soltanto nella misura in cui sono compatibili con il diritto comunitario, compresi gli accordi internazionali conclusi dalla Comunità.
 
-## 2.2. Dichiarazione comune relativa alla classificazione tariffaria delle polveri di ortaggi e delle polveri di frutta
+## Dichiarazione comune relativa alla classificazione tariffaria delle polveri di ortaggi e delle polveri di frutta
 
 Al fine di garantire il rilascio e di salvaguardare il valore delle concessioni accordate dalla Comunità alla Svizzera per talune polveri di ortaggi e polveri di frutta di cui all’allegato 2 dell’Accordo sul commercio di prodotti agricoli, le autorità doganali delle Parti convengono di esaminare l’aggiornamento della classificazione tariffaria delle polveri di ortaggi e delle polveri di frutta alla luce dell’esperienza acquisita nell’applicazione delle concessioni tariffarie.
 
-## 2.3. Dichiarazione comune concernente il settore delle carni
+## Dichiarazione comune concernente il settore delle carni
 
 A decorrere dal 1° luglio 1999, in considerazione della crisi della dell’encefalopatia spongiforme bovina e delle misure adottate da taluni Stati membri nei confronti delle esportazioni svizzere, e in via eccezionale, la Comunità aprirà per le carni bovine essiccate un contingente annuale autonomo di 700 tonnellate/peso netto soggetto al dazio ad valorem ed esente da dazio specifico, per un periodo di un anno dall’entrata in vigore dell’Accordo. La situazione verrà riesaminata se a quella data non saranno state abolite le misure restrittive adottate da taluni Stati membri nei confronti delle importazioni dalla Svizzera.
 
@@ -12520,11 +12070,11 @@ In contropartita la Svizzera manterrà per lo stesso periodo, e a condizioni ide
 
 Sono applicabili le regole di origine del regime non preferenziale.
 
-## 2.4. Dichiarazione comune relativa alle modalità di gestione da parte della Svizzera dei propri contingenti tariffari nel settore delle carni
+## Dichiarazione comune relativa alle modalità di gestione da parte della Svizzera dei propri contingenti tariffari nel settore delle carni
 
 La Comunità europea e la Svizzera dichiarano che intendono riesaminare congiuntamente, in particolare alla luce delle disposizioni dell’OMC, il metodo di gestione da parte della Svizzera dei propri contingenti tariffari nel settore delle carni, al fine di definire un metodo di gestione che frapponga minori ostacoli al commercio.
 
-## 2.5. Dichiarazione comune relativa all’attuazione dell’allegato 4 relativo al settore fitosanitario
+## Dichiarazione comune relativa all’attuazione dell’allegato 4 relativo al settore fitosanitario
 
 La Svizzera e la Comunità europea, di seguito denominate «le Parti», si impegnano ad attuare nel più breve termine l’allegato 4 relativo al settore fitosanitario. Tale allegato è attuato via via che, relativamente ai vegetali, prodotti vegetali e altri oggetti elencati nell’appendice A della presente dichiarazione, la legislazione svizzera è resa equivalente alla legislazione della Comunità europea figurante nell’appendice B della presente dichiarazione, secondo una procedura intesa ad integrare i vegetali, prodotti vegetali e altri oggetti nell’appendice 1 dell’allegato 4 e le legislazioni delle Parti nell’appendice 2 di detto allegato. La procedura è inoltre intesa a completare le appendici 3 e 4 di tale allegato sulla base delle appendici C e D della presente dichiarazione per quanto riguarda la Comunità e, per quanto riguarda la Svizzera, in base alle relative disposizioni.
 
@@ -12548,7 +12098,7 @@ Appendice A
 
 *Humulus* *lupulus* L.
 
-*Prunus* L.[^129]
+*Prunus* L.[^128]
 
 #### 1.2 Parti di vegetali diverse dai frutti e dalle sementi, contenenti polline vivo destinato all’impollinazione
 
@@ -13157,9 +12707,9 @@ Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di
 
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 
-Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’Accordo SEE[^130].
+Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’Accordo SEE[^129].
 
-# 3. Atto finale della modifica del 23 dicembre 2008<sup>[^131]</sup>
+# Atto finale della modifica del 23 dicembre 2008<sup>[^130]</sup>
 
 I plenipotenziari <br>della Comunità europea
 
@@ -13180,11 +12730,11 @@ Fatto a Parigi, addì 23 di dicembre duemilaotto
 | Per la <br>Confederazione Svizzera: Hans Wyss | Per la Comunità europea: Paul Van Geldorp |
 |---|---|
 
-## 3.1. Dichiarazione della Svizzera relativa all’importazione di carni che sono state oggetto dell’utilizzo di ormoni quali stimolatori delle prestazioni degli animali
+## Dichiarazione della Svizzera relativa all’importazione di carni che sono state oggetto dell’utilizzo di ormoni quali stimolatori delle prestazioni degli animali
 
 La Svizzera dichiara che terrà in debito conto la decisione definitiva che sarà resa dall’Organizzazione mondiale del commercio (OMC) circa la possibilità di vietare l’importazione di carni prodotte utilizzando gli ormoni quali stimolatori delle prestazioni degli animali e che riesaminerà di conseguenza le proprie norme relative all’importazione di carni provenienti da paesi che non vietano l’utilizzo di ormoni quali stimolatori delle prestazioni degli animali, allineandosi se del caso alle norme comunitarie in materia.
 
-# 4. Atto finale della modifica del 14 maggio 2009<sup>[^132]</sup>
+# Atto finale della modifica del 14 maggio 2009<sup>[^131]</sup>
 
 I rappresentanti <br>della Confederazione Svizzera
 
@@ -13206,11 +12756,11 @@ hanno preso atto delle dichiarazioni elencate in appresso e accluse al presente 
 | Per la <br>Confederazione Svizzera: Jacques de Watteville | Per la Comunità europea: Milena Vicenová |
 |---|---|
 
-## 4.1. Dichiarazione comune sull’aggiornamento degli allegati 7 e 8 dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli
+## Dichiarazione comune sull’aggiornamento degli allegati 7 e 8 dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli
 
 Tenuto conto dell’evoluzione della legislazione delle Parti dalla preparazione e dall’adozione dell’Accordo tra la Confederazione Svizzera e la Comunità europea recante modifica dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli, le Parti si impegnano, secondo le procedure previste dall’Accordo, a proseguire rapidamente con l’aggiornamento dell’allegato 7, relativo al commercio dei prodotti vitivinicoli, e dell’allegato 8 concernente il riconoscimento reciproco e la protezione delle denominazioni nel settore delle bevande spiritose e delle bevande aromatizzate a base di vino; ciò per tener conto dell’evoluzione dell’acquis comunitario a seguito dell’adozione, da parte del Parlamento europeo e del Consiglio, del regolamento (CE) n. 479/2008 del 29 aprile 2008 relativo all’organizzazione comune del mercato vitivinicolo (GU L 148, del 6.6.2008, pag. 1) e del regolamento (CE) n. 110/2008 del 15 gennaio 2008 relativo alla definizione, alla designazione, alla presentazione, all’’etichettatura e alla protezione delle indicazioni geografiche delle bevande spiritose (GU L 39 del 13.2.2008, pag. 16)
 
-## 4.2. Dichiarazione della Comunità sui metodi di gestione da parte della Svizzera dei propri contingenti tariffari
+## Dichiarazione della Comunità sui metodi di gestione da parte della Svizzera dei propri contingenti tariffari
 
 L’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (in appresso denominato «l’Accordo»), entrato in vigore il 1° giugno 2002, apre, tra l’altro, contingenti tariffari per facilitare gli scambi commerciali di prodotti agricoli tra le Parti. Nella «dichiarazione comune relativa alle modalità di gestione da parte della Svizzera dei propri contingenti nel settore delle carni», allegata all’Accordo, le Parti dichiaravano che intendevano riesaminare congiuntamente il metodo di gestione da parte della Svizzera dei propri contingenti nel settore delle carni, al fine di definire un metodo di gestione che frapponesse minori ostacoli al commercio. Dal 2002 tale riesame non ha tuttavia avuto luogo.
 
@@ -13218,7 +12768,7 @@ La questione del metodo di gestione tramite gara d’appalto utilizzato dalla Sv
 
 La Comunità si compiace dell’apertura di negoziati bilaterali in vista della totale liberalizzazione degli scambi bilaterali nel settore agroalimentare che, a termine, risolverà la questione. Tuttavia, tenuto conto della prevedibile durata di tali negoziati e della relativa attuazione, la Comunità chiede che nel frattempo i metodi di gestione dei contingenti tariffari della Svizzera possano essere adattati in modo da limitare gli ostacoli agli scambi.
 
-# 5. Atto finale della modifica del 17 maggio 2011[^133]
+# Atto finale della modifica del 17 maggio 2011[^132]
 
 I plenipotenziari<br>della Confederazione svizzera
 
@@ -13233,7 +12783,7 @@ riuniti il 17 maggio 2011 a Bruxelles per la firma dell’Accordo tra l’Unione
 | Per la<br>Confederazione Svizzera: Johann N. Schneider-Ammann | Per l’Unione europea: Sánder Fazekas Dacian Ciolos |
 |---|---|
 
-## 5.1. Dichiarazione comune sulle denominazioni omonime
+## Dichiarazione comune sulle denominazioni omonime
 
 Le Parti riconoscono che le procedure relative alle domande di registrazione delle IG depositate prima della firma della dichiarazione d’intenti dell’11 dicembre 2009 ai sensi delle loro rispettive legislazioni possono proseguire nonostante le disposizioni del presente Accordo e, in particolare, dell’articolo 7 dell’allegato 12.
 
@@ -13248,7 +12798,7 @@ Se necessario, e secondo le procedure di cui all’articolo 16 dell’allegato 1
 [^5]: RS 0.632.401.2
 [^6]: RS 0.632.401.3
 [^7]: Nuovo testo giusta l’art. 1 n. 1 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
-[^8]: Nuovo testo giusta l’art. 1 n. 1 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
+[^8]: Introdotto dall’art. 1 n. 1 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
 [^9]: Introdotto dall’art. 1 n. 2 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
 [^10]: Nuovo testo giusta l’art. 1 n. 1 dell’Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la CE, in vigore dal 1° giu. 2009 (RU 2009 4925).
 [^11]: RS 0.142.112.681
@@ -13282,7 +12832,7 @@ Se necessario, e secondo le procedure di cui all’articolo 16 dell’allegato 1
 [^39]: Ora: Dipartimento federale dell’economia, della formazione e della ricerca, DEFR (RU 2012 3631).
 [^40]: Qualunque riferimento a un atto si intende, salvo diversa indicazione, come un riferimento a tale atto quale modificato prima del 31.7.2010.
 [^41]: Il riconoscimento si basa, per quanto riguarda le ispezioni in campo delle colture di sementi e le sementi prodotte, sulla decisione 2003/17/CE del Consiglio (GU L 8 del 14.1.2003, pag. 10) e, per quanto riguarda i controlli delle selezioni conservatrici, sulla decisione 2005/834/CE del Consiglio (GU L 312 del 29.11.2005, pag. 51). Nel caso della Norvegia si applica l’accordo sullo Spazio economico europeo.
-[^42]: RS 0.632.20, Allegato 1.C
+[^42]: RS 0.632.20, Allegato 1C
 [^43]: GU L 193 del 24.7.2009, pagg. 60–139
 [^44]: RS 910.1
 [^45]: RU 1984 1317
@@ -13311,7 +12861,7 @@ Se necessario, e secondo le procedure di cui all’articolo 16 dell’allegato 1
 [^68]: Trattino introdotto dall’art. 1 n. 1 dell’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 [^69]: Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 [^70]: Nuovo testo giusta l’art. 1 n. 3 dell’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
-[^71]: RS 0.632.20, All. 1A.4
+[^71]: RS 0.632.20, Allegato 1A.4
 [^72]: Nuovo testo giusta l’art. 1 n. 4 dell’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 [^73]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
 [^74]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
@@ -13362,15 +12912,14 @@ Se necessario, e secondo le procedure di cui all’articolo 16 dell’allegato 1
 [^119]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
 [^120]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
 [^121]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
-[^122]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
+[^122]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto così come da ultimo modificato.
 [^123]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
 [^124]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
 [^125]: ∗ Ogni riferimento a un atto si intende, salvo indicazione contraria, come un riferimento a tale atto quale modificato prima del 31 dicembre 2014.
 [^126]: RS 0.632.20
-[^127]: Giusta l’art. 2 della Dec. n. 1/2020, tale denominazione continua ad essere utilizzata sul territorio dell’Unione, per un periodo transitorio di due anni a far data dal 1° nov. 2020, per designare e presentare taluni prodotti comparabili non originari della Svizzera (RU 2020 4849).
-[^128]: Le modalità di utilizzo dell’IGP Gruyère sono descritte nei considerando 8 e 9 del regolamento di esecuzione (UE) n. 110/2013 della Commissione, del 6 febbraio 2013, recante iscrizione di una denominazione nel registro delle denominazioni di origine protette e delle indicazioni geografiche protette [Gruyère (IGP)] (GU L 36 del 7.2.2013, pag. 1).
-[^129]: Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
-[^130]: FF 1992 IV 481
-[^131]: Introdotto dall’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
-[^132]: Introdotto dall’Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la CE, in vigore dal 1° giu. 2009 (RU 2009 4925).
-[^133]: Introdotto dall’art. 1 n. 3 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
+[^127]: Le modalità di utilizzo dell’IGP Gruyère sono descritte nei considerando 8 e 9 del regolamento di esecuzione (UE) n. 110/2013 della Commissione, del 6 febbraio 2013, recante iscrizione di una denominazione nel registro delle denominazioni di origine protette e delle indicazioni geografiche protette [Gruyère (IGP)] (GU L 36 del 7.2.2013, pag. 1).
+[^128]: Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
+[^129]: FF 1992 IV 481
+[^130]: Introdotto dall’Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
+[^131]: Introdotto dall’Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la CE, in vigore dal 1° giu. 2009 (RU 2009 4925).
+[^132]: Introdotto dall’art. 1 n. 3 dell’Acc. del 17 mag. 2011 tra la Confederazione Svizzera e l’UE relativo alla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e alimentari, in vigore dal 1° dic. 2011 (RU 2011 5149).
