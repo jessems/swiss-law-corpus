@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Bundesgesetz vom 23. Juni 2006 über die kollektiven Kapitalanlagen (Kollektivanlagengesetz, KAG)"
 short: "KAG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2006-822-20200101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-822-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die kollektiven Kapitalanlagen
 
 (Kollektivanlagengesetz, KAG)
 
-vom 23. Juni 2006 (Stand am 1. Januar 2020)
+vom 23. Juni 2006 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -40,7 +40,7 @@ Diesem Gesetz unterstellt sind, unabhängig von der Rechtsform:
 
 - a.[^3] kollektive Kapitalanlagen und Personen, die diese aufbewahren;
 - b.[^4] ausländische kollektive Kapitalanlagen, die in der Schweiz angeboten werden;
-- c.–e.[^5] ...
+- c.–e.[^5] …
 - f. Personen, die in der Schweiz ausländische kollektive Kapitalanlagen vertreten.[^6]
 
 <sup>2</sup>
@@ -54,9 +54,9 @@ Diesem Gesetz nicht unterstellt sind insbesondere:
 - e. Gesellschaften, die durch Stimmenmehrheit oder auf andere Weise eine oder mehrere Gesellschaften in einem Konzern unter einheitlicher Leitung zusammenfassen (Holdinggesellschaften);
 - f. Investmentclubs, sofern deren Mitglieder in der Lage sind, ihre Vermögensinteressen selber wahrzunehmen;
 - g. Vereine und Stiftungen im Sinne des Zivilgesetzbuches[^7];
-- h.[^8] ...
+- h.[^8] …
 
-<sup>2bis</sup> ...[^9]
+<sup>2bis</sup> …[^9]
 
 <sup>3</sup>
 
@@ -65,7 +65,7 @@ Investmentgesellschaften in der Form einer schweizerischen Aktiengesellschaft un
 - a.[^11] ausschliesslich Aktionärinnen und Aktionäre im Sinne von Artikel 10 Absätze 3 und 3<sup>ter</sup> beteiligt sein dürfen; und
 - b. die Aktien auf Namen lauten.[^12]
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> …[^13]
 
 ###### Art. 3–6[^14]
 
@@ -109,18 +109,18 @@ Investmentgesellschaften in der Form einer schweizerischen Aktiengesellschaft un
 
 <sup>3</sup> Als qualifizierte Anlegerinnen und Anleger im Sinne dieses Gesetzes gelten professionelle Kundinnen und Kunden nach Artikel 4 Absätze 3–5 oder nach Artikel 5 Absätze 1 und 4 FIDLEG[^20].[^21]
 
-<sup>3bis</sup> ...[^22]
+<sup>3bis</sup> …[^22]
 
 <sup>3ter</sup> Als qualifizierte Anlegerinnen und Anleger gelten auch Privatkundinnen und ‑kunden, für die ein Finanzintermediär nach Artikel 4 Absatz 3 Buchstabe a FIDLEG oder ein ausländischer Finanzintermediär, der einer gleichwertigen prudenziellen Aufsicht untersteht, im Rahmen eines auf Dauer angelegten Vermögensverwaltungs- oder Anlageberatungsverhältnisses Vermögensverwaltung oder Anlageberatung im Sinne von Artikel 3 Buchstabe c Ziffern 3 und 4 FIDLEG erbringt, sofern sie nicht erklärt haben, nicht als solche gelten zu wollen. Die Erklärung muss schriftlich oder in anderer durch Text nachweisbarer Form vorliegen.[^23]
 
-<sup>4</sup> ...[^24]
+<sup>4</sup> …[^24]
 
 <sup>5</sup>
 
 Die FINMA kann kollektive Kapitalanlagen ganz oder teilweise von bestimmten Vorschriften der Finanzmarktgesetze im Sinne von Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^25] (FINMAG) befreien, sofern sie ausschliesslich qualifizierten Anlegerinnen und Anlegern offenstehen und der Schutzzweck dieses Gesetzes dadurch nicht beeinträchtigt wird, namentlich von den Vorschriften über:[^26]
 
-- a.[^27] ...
-- b.[^28] ...
+- a.[^27] …
+- b.[^28] …
 - c. die Pflicht zur Erstellung eines Halbjahresberichtes;
 - d. die Pflicht, den Anlegerinnen und Anlegern das Recht auf jederzeitige Kündigung einzuräumen;
 - e. die Pflicht zur Ausgabe und Rücknahme der Anteile in bar;
@@ -148,17 +148,17 @@ Anteile sind Forderungen gegen die Fondsleitung auf Beteiligung an Vermögen und
 
 Eine Bewilligung beantragen müssen:
 
-- a.[^31] ...
+- a.[^31] …
 - b. die SICAV;
 - c. die Kommanditgesellschaft für kollektive Kapitalanlagen;
 - d. die SICAF;
 - e.[^32] die Depotbank;
-- f. und g.[^33] ...
+- f. und g.[^33] …
 - h. der Vertreter ausländischer kollektiver Kapitalanlagen.
 
 <sup>3</sup> Der Bundesrat kann Vertreter, die bereits einer anderen gleichwertigen staatlichen Aufsicht unterstehen, von der Bewilligungspflicht befreien.[^34]
 
-<sup>4</sup> ...[^35]
+<sup>4</sup> …[^35]
 
 <sup>5</sup> Die Personen nach Absatz 2 Buchstaben b–d dürfen erst nach Erteilung der Bewilligung durch die FINMA in das Handelsregister eingetragen werden.[^36]
 
@@ -179,7 +179,7 @@ Die Bewilligung wird erteilt, wenn:
 
 <sup>1ter</sup> Der Bundesrat kann zusätzliche Bewilligungsvoraussetzungen festlegen, wenn dies anerkannten internationalen Standards entspricht.[^41]
 
-<sup>2</sup> ...[^42]
+<sup>2</sup> …[^42]
 
 <sup>3</sup>
 
@@ -211,11 +211,11 @@ Der Genehmigung der FINMA bedürfen folgende Dokumente:
 
 Der Bundesrat kann für kollektive Kapitalanlagen ein vereinfachtes Bewilligungs- und Genehmigungsverfahren vorsehen.
 
-### 2. Abschnitt: ...
+### 2. Abschnitt: …
 
 ###### Art. 18–18c[^45]
 
-### 3. Abschnitt: ...
+### 3. Abschnitt: …
 
 ###### Art. 19[^46]
 
@@ -231,7 +231,7 @@ Personen, die kollektive Kapitalanlagen verwalten, aufbewahren oder vertreten, s
 - b. Sorgfaltspflicht: Sie treffen die organisatorischen Massnahmen, die für eine einwandfreie Geschäftsführung erforderlich sind;
 - c.[^49] Informationspflicht: Sie legen Rechenschaft ab über die von ihnen verwalteten, aufbewahrten und vertretenen kollektiven Kapitalanlagen und informieren über sämtliche den Anlegerinnen und Anlegern direkt oder indirekt belasteten Gebühren und Kosten sowie über von Dritten zugeflossene Entschädigungen, insbesondere Provisionen, Rabatte oder sonstige vermögenswerte Vorteile.
 
-<sup>2</sup> ...[^50]
+<sup>2</sup> …[^50]
 
 <sup>3</sup> Personen, die kollektive Kapitalanlagen verwalten, aufbewahren oder vertreten, sowie ihre Beauftragten treffen für ihre gesamte Geschäftstätigkeit alle zur Erfüllung dieser Pflichten notwendigen Massnahmen.[^51]
 
@@ -296,7 +296,7 @@ Der vertragliche Anlagefonds (Anlagefonds) basiert auf einem Kollektivanlagevert
 
 <sup>4</sup> Die FINMA veröffentlicht ihren Entscheid in den Publikationsorganen.
 
-### 3. Abschnitt: ...
+### 3. Abschnitt: …
 
 ###### Art. 28–35[^61]
 
@@ -325,7 +325,7 @@ Die SICAV ist eine Gesellschaft:
 
 <sup>2</sup> Der Bundesrat legt fest, wie hoch die Mindesteinlage im Zeitpunkt der Gründung einer SICAV sein muss.[^66]
 
-<sup>3</sup> ...[^67]
+<sup>3</sup> …[^67]
 
 ###### Art. 38 Firma
 
@@ -576,7 +576,7 @@ Die Genehmigung wird erteilt, wenn die Schätzungsexpertinnen und Schätzungsexp
 
 - a. die erforderlichen Qualifikationen aufweisen;
 - b. unabhängig sind;
-- c.[^93] ...
+- c.[^93] …
 
 <sup>3</sup> Die Schätzungsexpertinnen und Schätzungsexperten haben die Schätzungen mit der Sorgfalt einer ordentlichen und sachkundigen Schätzungsexpertin oder eines ordentlichen und sachkundigen Schätzungsexperten durchzuführen.[^94]
 
@@ -635,7 +635,7 @@ Für diese Fonds können insbesondere Anlagen getätigt werden:
 
 <sup>3</sup> Auf die besonderen Risiken, die mit alternativen Anlagen verbunden sind, ist in der Bezeichnung, im Prospekt und im Basisinformationsblatt nach dem 3. Titel des FIDLEG[^97] sowie in der Werbung hinzuweisen.[^98]
 
-<sup>4</sup> ...[^99]
+<sup>4</sup> …[^99]
 
 <sup>5</sup> Die FINMA kann gestatten, dass die mit der Abwicklung der Transaktionen verbundenen Dienstleistungen eines direkt anlegenden übrigen Fonds für alternative Anlagen durch ein beaufsichtigtes Institut, das für solche Transaktionen spezialisiert ist («Prime Broker»), erbracht werden. Sie kann festlegen, welche Kontrollaufgaben die Fondsleitung und die SICAV wahrnehmen müssen.
 
@@ -675,7 +675,7 @@ Die Depotbank sorgt dafür, dass die Fondsleitung oder die SICAV das Gesetz und 
 
 <sup>3</sup> Die FINMA veröffentlicht den Entscheid in den Publikationsorganen.
 
-### 2. Abschnitt: ...
+### 2. Abschnitt: …
 
 ###### Art. 75–77[^110]
 
@@ -929,7 +929,7 @@ Der Gesellschaftsvertrag muss Bestimmungen enthalten über:
 
 <sup>2</sup> Der Gesellschaftsvertrag bedarf der Schriftform.
 
-<sup>3</sup> ...[^123]
+<sup>3</sup> …[^123]
 
 ###### Art. 103 Anlagen
 
@@ -1117,16 +1117,16 @@ Folgende Personen müssen eine von der Eidgenössischen Revisionsaufsichtsbehör
 - b. die SICAV;
 - c. die Kommanditgesellschaft für kollektive Kapitalanlagen;
 - d. die SICAF;
-- e.[^151] ...
+- e.[^151] …
 - f. der Vertreter ausländischer kollektiver Kapitalanlagen.
 
-<sup>2</sup> ...[^152]
+<sup>2</sup> …[^152]
 
 <sup>3</sup> Die SICAV und die gegebenenfalls von ihr nach Artikel 51 Absatz 5 beauftragte Fondsleitung sind von der gleichen Prüfgesellschaft zu prüfen. Die FINMA kann Ausnahmen gestatten.[^153]
 
-<sup>4</sup> ...[^154]
+<sup>4</sup> …[^154]
 
-<sup>5</sup> Die in Absatz 1 genannten Personen, verwaltete Anlagefonds sowie jede zu den Immobilienfonds oder zu den Immobilieninvestmentgesellschaften gehörenden Immobiliengesellschaften müssen ihre Jahresrechnung und gegebenenfalls Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts[^155] prüfen lassen.[^156]
+<sup>5</sup> Die in Absatz 1 genannten Personen, verwaltete Anlagefonds sowie jede zu den Immobilienfonds oder zu den Immobilieninvestmentgesellschaften gehörende Immobiliengesellschaften müssen ihre Jahresrechnung und gegebenenfalls Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts[^155] prüfen lassen.[^156]
 
 <sup>6</sup> Der Bundesrat regelt die Einzelheiten. Er kann die FINMA ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^157]
 
@@ -1178,19 +1178,19 @@ Bewilligungsträger, denen die Bewilligung entzogen wurde, oder kollektive Kapit
 
 <sup>1</sup> Besteht begründete Besorgnis, dass ein Bewilligungsträger nach Artikel 13 Absatz 2 Buchstaben b–d überschuldet ist oder ernsthafte Liquiditätsprobleme hat, und besteht keine Aussicht auf Sanierung oder ist diese gescheitert, so entzieht die FINMA dem Bewilligungsträger die Bewilligung, eröffnet den Konkurs und macht diesen öffentlich bekannt.[^167]
 
-<sup>2</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des BG vom <br>11. April 1889[^168] über Schuldbetreibung und Konkurs, SchKG), über das aktienrechtliche Moratorium (Art. 725 und 725*a* des Obligationenrechts[^169]) und über die Benachrichtigung des Gerichts (Art. 728*c* Abs. 3 des Obligationenrechts) sind auf die von Absatz 1 erfassten Bewilligungsträger nicht anwendbar.
+<sup>2</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des BG vom 11. April 1889[^168] über Schuldbetreibung und Konkurs, SchKG) und über die Benachrichtigung des Gerichts (Art. 716*a* Abs. 1 Ziff. 8, 725*a* Abs. 3, 725*b* Abs. 3 und 728*c* Abs. 3 des Obligationenrechts[^169]) sind auf die von Absatz 1 erfassten Bewilligungsträger nicht anwendbar.[^170]
 
-<sup>3</sup> Die FINMA ernennt eine oder mehrere Konkursliquidatorinnen oder einen oder mehrere Konkursliquidatoren. Diese unterstehen der Aufsicht der FINMA und erstatten ihr auf Verlangen Bericht.[^170]
+<sup>3</sup> Die FINMA ernennt eine oder mehrere Konkursliquidatorinnen oder einen oder mehrere Konkursliquidatoren. Diese unterstehen der Aufsicht der FINMA und erstatten ihr auf Verlangen Bericht.[^171]
 
-###### Art. 138[^171] Durchführung des Konkurses
+###### Art. 138[^172] Durchführung des Konkurses
 
-<sup>1</sup> Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197–220 SchKG[^172].
+<sup>1</sup> Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197–220 SchKG[^173].
 
 <sup>2</sup> Der Konkurs ist unter Vorbehalt der Artikel 138*a*–138*c* nach den Artikeln 221–270 SchKG durchzuführen.
 
 <sup>3</sup> Die FINMA kann abweichende Verfügungen und Anordnungen treffen.
 
-###### Art. 138a[^173] Gläubigerversammlung und Gläubigerausschuss
+###### Art. 138a[^174] Gläubigerversammlung und Gläubigerausschuss
 
 <sup>1</sup>
 
@@ -1203,47 +1203,47 @@ Die Konkursliquidatorin oder der Konkursliquidator kann der FINMA beantragen:
 
 <sup>3</sup> Die FINMA ist nicht an die Anträge der Konkursliquidatorin oder des Konkursliquidators gebunden.
 
-###### Art. 138b[^174] Verteilung und Schluss des Verfahrens
+###### Art. 138b[^175] Verteilung und Schluss des Verfahrens
 
-<sup>1</sup> Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatorinnen oder Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten diese der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG[^175] bleiben unberücksichtigt.[^176]
+<sup>1</sup> Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatorinnen oder Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten diese der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG[^176] bleiben unberücksichtigt.[^177]
 
-<sup>2</sup> Die Genehmigungsverfügung wird mit der Verteilungsliste und der Schlussrechnung während 30 Tagen zur Einsicht aufgelegt. Die Auflegung wird im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert und den Gläubigerinnen und Gläubigern unter Mitteilung ihres Anteils sowie gegebenenfalls den Eignerinnen und Eignern vorgängig angezeigt.[^177]
+<sup>2</sup> Die Genehmigungsverfügung wird mit der Verteilungsliste und der Schlussrechnung während 30 Tagen zur Einsicht aufgelegt. Die Auflegung wird im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert und den Gläubigerinnen und Gläubigern unter Mitteilung ihres Anteils sowie gegebenenfalls den Eignerinnen und Eignern vorgängig angezeigt.[^178]
 
 <sup>3</sup> Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt.
 
-###### Art. 138c[^178] Ausländische Insolvenzverfahren
+###### Art. 138c[^179] Ausländische Insolvenzverfahren
 
-Für die Anerkennung ausländischer Konkursdekrete und Insolvenzmassnahmen sowie für die Koordination mit ausländischen Insolvenzverfahren gelten die Artikel 37*f* und 37*g* des BankG[^179] sinngemäss.
+Für die Anerkennung ausländischer Konkursdekrete und Insolvenzmassnahmen sowie für die Koordination mit ausländischen Insolvenzverfahren gelten die Artikel 37*f* und 37*g* des BankG[^180] sinngemäss.
 
-###### Art. 138d[^180] Beschwerde
+###### Art. 138d[^181] Beschwerde
 
-<sup>1</sup> Im Konkursverfahren können die Gläubigerinnen und Gläubiger sowie die Eignerinnen und Eigner eines von Artikel 137 Absatz 1 erfassten Bewilligungsträgers lediglich gegen Verwertungshandlungen sowie gegen die Genehmigung der Verteilungsliste und der Schlussrechnung Beschwerde führen. Die Beschwerde nach Artikel 17 SchKG[^181] über Schuldbetreibung und Konkurs ist ausgeschlossen.
+<sup>1</sup> Im Konkursverfahren können die Gläubigerinnen und Gläubiger sowie die Eignerinnen und Eigner eines von Artikel 137 Absatz 1 erfassten Bewilligungsträgers lediglich gegen Verwertungshandlungen sowie gegen die Genehmigung der Verteilungsliste und der Schlussrechnung Beschwerde führen. Die Beschwerde nach Artikel 17 SchKG[^182] über Schuldbetreibung und Konkurs ist ausgeschlossen.
 
 <sup>2</sup> Die Frist für eine Beschwerde gegen die Genehmigung der Verteilungsliste und der Schlussrechnung beginnt am Tag nach deren Auflegung zur Einsicht.
 
 <sup>3</sup> Beschwerden im Konkursverfahren haben keine aufschiebende Wirkung. Die Instruktionsrichterin oder der Instruktionsrichter kann die aufschiebende Wirkung auf Gesuch hin erteilen.
 
-###### Art. 139[^182] Auskunftspflicht
+###### Art. 139[^183] Auskunftspflicht
 
 <sup>1</sup> Personen, die eine Funktion im Rahmen dieses Gesetzes ausüben, müssen der FINMA alle Auskünfte und Unterlagen erteilen, die diese zur Erfüllung ihrer Aufgabe benötigt.
 
-<sup>2</sup> Die FINMA kann Bewilligungsträger verpflichten, ihr die Informationen zu liefern, die sie zur Erfüllung ihrer Aufgabe benötigt.[^183]
+<sup>2</sup> Die FINMA kann Bewilligungsträger verpflichten, ihr die Informationen zu liefern, die sie zur Erfüllung ihrer Aufgabe benötigt.[^184]
 
-###### Art. 140[^184]
+###### Art. 140[^185]
 
-###### Art. 141[^185]
+###### Art. 141[^186]
 
-###### Art. 142[^186]
+###### Art. 142[^187]
 
-###### Art. 143[^187]
+###### Art. 143[^188]
 
-###### Art. 144 Erhebung und Meldung von Daten[^188]
+###### Art. 144 Erhebung und Meldung von Daten[^189]
 
-<sup>1</sup> Die FINMA ist befugt, von den Bewilligungsträgern die Daten über ihre Geschäftstätigkeit und über die Entwicklung der von ihnen verwalteten oder vertretenen kollektiven Kapitalanlagen zu erheben, die sie benötigt, um die Transparenz im Markt der kollektiven Kapitalanlagen zu gewährleisten oder ihre Aufsichtstätigkeit auszuüben. Sie kann diese Daten durch Dritte erheben lassen oder die Bewilligungsträger verpflichten, ihr diese zu melden.[^189]
+<sup>1</sup> Die FINMA ist befugt, von den Bewilligungsträgern die Daten über ihre Geschäftstätigkeit und über die Entwicklung der von ihnen verwalteten oder vertretenen kollektiven Kapitalanlagen zu erheben, die sie benötigt, um die Transparenz im Markt der kollektiven Kapitalanlagen zu gewährleisten oder ihre Aufsichtstätigkeit auszuüben. Sie kann diese Daten durch Dritte erheben lassen oder die Bewilligungsträger verpflichten, ihr diese zu melden.[^190]
 
 <sup>2</sup> Beauftragte Dritte haben über die erhobenen Daten das Geheimnis zu bewahren.
 
-<sup>3</sup> Die statistischen Meldepflichten gegenüber der Schweizerischen Nationalbank, die das Nationalbankgesetz vom 3. Oktober 2003[^190] vorschreibt, sowie die Befugnis der FINMA und der Schweizerischen Nationalbank, Daten auszutauschen, bleiben vorbehalten.
+<sup>3</sup> Die statistischen Meldepflichten gegenüber der Schweizerischen Nationalbank, die das Nationalbankgesetz vom 3. Oktober 2003[^191] vorschreibt, sowie die Befugnis der FINMA und der Schweizerischen Nationalbank, Daten auszutauschen, bleiben vorbehalten.
 
 # 6. Titel: Verantwortlichkeit und Strafbestimmungen
 
@@ -1253,23 +1253,23 @@ Für die Anerkennung ausländischer Konkursdekrete und Insolvenzmassnahmen sowie
 
 <sup>1</sup>
 
-Wer Pflichten verletzt, haftet der Gesellschaft, den einzelnen Anlegerinnen und Anlegern sowie den Gesellschaftsgläubigern für den daraus entstandenen Schaden, sofern er nicht beweist, dass ihn kein Verschulden trifft. Haftbar gemacht werden können alle mit der Gründung, der Geschäftsführung, der Vermögensverwaltung, der Prüfung oder der Liquidation befassten Personen:[^191]
+Wer Pflichten verletzt, haftet der Gesellschaft, den einzelnen Anlegerinnen und Anlegern sowie den Gesellschaftsgläubigern für den daraus entstandenen Schaden, sofern er nicht beweist, dass ihn kein Verschulden trifft. Haftbar gemacht werden können alle mit der Gründung, der Geschäftsführung, der Vermögensverwaltung, der Prüfung oder der Liquidation befassten Personen:[^192]
 
 - a. der Fondsleitung,
 - b. der SICAV,
 - c. der Kommanditgesellschaft für kollektive Kapitalanlagen,
 - d. der SICAF,
 - e. der Depotbank,
-- f.[^192] der Verwalter von Kollektivvermögen;
+- f.[^193] der Verwalter von Kollektivvermögen;
 - g. des Vertreters ausländischer kollektiver Kapitalanlagen,
 - h. der Prüfgesellschaft,
 - i. des Liquidators.
 
-<sup>2</sup> Die Verantwortlichkeit nach Absatz 1 gilt auch für den Schätzungsexperten und den Vertreter der Anlegergemeinschaft.[^193]
+<sup>2</sup> Die Verantwortlichkeit nach Absatz 1 gilt auch für den Schätzungsexperten und den Vertreter der Anlegergemeinschaft.[^194]
 
-<sup>3</sup> Wer die Erfüllung einer Aufgabe einem Dritten überträgt, haftet für den von diesem verursachten Schaden, sofern er nicht nachweist, dass er bei der Auswahl, Instruktion und Überwachung die nach den Umständen gebotene Sorgfalt angewendet hat. Der Bundesrat kann die Anforderungen an die Überwachung regeln. Vorbehalten bleibt Artikel 68 Absatz 3 FINIG[^194].[^195] [^196]
+<sup>3</sup> Wer die Erfüllung einer Aufgabe einem Dritten überträgt, haftet für den von diesem verursachten Schaden, sofern er nicht nachweist, dass er bei der Auswahl, Instruktion und Überwachung die nach den Umständen gebotene Sorgfalt angewendet hat. Der Bundesrat kann die Anforderungen an die Überwachung regeln. Vorbehalten bleibt Artikel 68 Absatz 3 FINIG[^195].[^196] [^197]
 
-<sup>4</sup> Die Verantwortlichkeit der Organe der Fondsleitung, der SICAV und SICAF richtet sich nach den Bestimmungen des Obligationenrechts[^197] über die Aktiengesellschaft.
+<sup>4</sup> Die Verantwortlichkeit der Organe der Fondsleitung, der SICAV und SICAF richtet sich nach den Bestimmungen des Obligationenrechts[^198] über die Aktiengesellschaft.
 
 <sup>5</sup> Die Verantwortlichkeit der Kommanditgesellschaft für kollektive Kapitalanlagen richtet sich nach den Bestimmungen des Obligationenrechts über die Kommanditgesellschaft.
 
@@ -1281,7 +1281,7 @@ Wer Pflichten verletzt, haftet der Gesellschaft, den einzelnen Anlegerinnen und 
 
 <sup>3</sup> Das Gericht bestimmt unter Würdigung aller Umstände den Rückgriff auf die Beteiligten.
 
-###### Art. 147[^198] Verjährung
+###### Art. 147[^199] Verjährung
 
 <sup>1</sup> Der Anspruch auf Schadenersatz verjährt fünf Jahre nach dem Tage, an dem die geschädigte Person Kenntnis vom Schaden und von der ersatzpflichtigen Person erlangt hat, spätestens aber drei Jahre nach der Rückzahlung eines Anteils und jedenfalls mit Ablauf von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
@@ -1289,36 +1289,36 @@ Wer Pflichten verletzt, haftet der Gesellschaft, den einzelnen Anlegerinnen und 
 
 ## 2. Kapitel: Strafbestimmungen
 
-###### Art. 148 Verbrechen und Vergehen[^199]
+###### Art. 148 Verbrechen und Vergehen[^200]
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vorsätzlich:[^200]
+Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vorsätzlich:[^201]
 
-- a.[^201] ...
+- a.[^202] …
 - b. ohne Bewilligung beziehungsweise Genehmigung eine kollektive Kapitalanlage bildet;
-- c.[^202] ...
-- d.[^203] in- und ausländische kollektive Kapitalanlagen, die nicht genehmigt sind, nicht qualifizierten Anlegerinnen und Anlegern anbietet;
+- c.[^203] …
+- d.[^204] in- und ausländische kollektive Kapitalanlagen, die nicht genehmigt sind, nicht qualifizierten Anlegerinnen und Anlegern anbietet;
 - e. die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt;
-- f.[^204]
+- f.[^205]
   im Jahresbericht oder Halbjahresbericht:
   - 1. falsche Angaben macht oder wesentliche Tatsachen verschweigt,
   - 2. nicht alle vorgeschriebenen Angaben aufnimmt;
-- g.[^205]
+- g.[^206]
   den Jahresbericht oder Halbjahresbericht:
   - 1. nicht oder nicht ordnungsgemäss erstellt,
   - 2. nicht oder nicht innerhalb der vorgeschriebenen Fristen veröffentlicht;
 - h. der Prüfgesellschaft, dem Untersuchungsbeauftragten, dem Sachwalter, dem Liquidator oder der FINMA falsche Auskünfte erteilt oder die verlangten Auskünfte verweigert;
-- i.[^206] ...
+- i.[^207] …
 - j. als Schätzungsexperte die ihm auferlegten Pflichten grob verletzt;
-- k.[^207] ...
-- l.[^208] ...
+- k.[^208] …
+- l.[^209] …
 
-<sup>1bis</sup> ...[^209]
+<sup>1bis</sup> …[^210]
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> ...[^210]
+<sup>3</sup> …[^211]
 
 ###### Art. 149 Übertretungen
 
@@ -1328,26 +1328,26 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 - a. gegen die Bestimmung über den Schutz vor Verwechslung oder Täuschung (Art. 12) verstösst;
 - b. in der Werbung für eine kollektive Kapitalanlage unzulässige, falsche oder irreführende Angaben macht;
-- c.[^211] ...
+- c.[^212] …
 - d. die vorgeschriebenen Meldungen an die FINMA, die Schweizerische Nationalbank oder die Anlegerinnen und Anleger unterlässt oder darin falsche Angaben macht;
-- e.[^212] ...
-- f.[^213] das Aktienbuch im Sinne von Artikel 46 Absatz 3 nicht korrekt führt.
+- e.[^213] …
+- f.[^214] das Aktienbuch im Sinne von Artikel 46 Absatz 3 nicht korrekt führt.
 
-<sup>2</sup> ...[^214]
+<sup>2</sup> …[^215]
 
-<sup>3</sup> ...[^215]
+<sup>3</sup> …[^216]
 
-<sup>4</sup> ...[^216]
+<sup>4</sup> …[^217]
 
-###### Art. 150[^217]
+###### Art. 150[^218]
 
-###### Art. 151[^218]
+###### Art. 151[^219]
 
-# 7. Titel: Schlussbestimmungen[^219]
+# 7. Titel: Schlussbestimmungen[^220]
 
-## 1. Kapitel: Vollzug; Aufhebung und Änderung bisherigen Rechts[^220]
+## 1. Kapitel: Vollzug; Aufhebung und Änderung bisherigen Rechts[^221]
 
-###### Art. 152[^221] Vollzug
+###### Art. 152[^222] Vollzug
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
@@ -1357,23 +1357,23 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
-## 2. Kapitel: ...
+## 2. Kapitel: …
 
-###### Art. 154–158[^222]
+###### Art. 154–158[^223]
 
-## 3. Kapitel: ...
+## 3. Kapitel: …
 
-###### Art. 158a–158e[^223]
+###### Art. 158a–158e[^224]
 
-## 4. Kapitel: Referendum und Inkrafttreten[^224]
+## 4. Kapitel: Referendum und Inkrafttreten[^225]
 
-###### Art. 159 ...[^225]
+###### Art. 159 …[^226]
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^226]
+Datum des Inkrafttretens: 1. Januar 2007[^227]
 
 Anhang
 
@@ -1383,15 +1383,15 @@ Anhang
 
 I
 
-Das Anlagefondsgesetz vom 18. März 1994[^227] wird aufgehoben.
+Das Anlagefondsgesetz vom 18. März 1994[^228] wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^228]
+…[^229]
 
-[^1]: AS 2006 5379 SR 101
+[^1]: SR 101
 [^2]: BBl 2005 6395
 [^3]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^4]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
@@ -1560,62 +1560,63 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^167]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^168]: SR 281.1
 [^169]: SR 220
-[^170]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^170]: Fassung gemäss Anhang Ziff. 11 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^171]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^172]: SR 281.1
-[^173]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^172]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^173]: SR 281.1
 [^174]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^175]: SR 281.1
-[^176]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^175]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^176]: SR 281.1
 [^177]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^178]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^179]: SR 952.0
-[^180]: Eingefügt durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^181]: SR 281.1
-[^182]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^183]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^184]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^185]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^186]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^187]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^188]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^178]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^179]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^180]: SR 952.0
+[^181]: Eingefügt durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^182]: SR 281.1
+[^183]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^184]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^185]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^186]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^187]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^188]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^189]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^190]: SR 951.11
-[^191]: Fassung des zweiten Satzes gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^192]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^193]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^194]: SR 954.1
-[^195]: Fassung des dritten Satzes gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^196]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^197]: SR 220
-[^198]: Fassung gemäss Anhang Ziff. 28 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^199]: Fassung gemäss Ziff. I 1 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535; BBl 2014 6231 6241).
+[^190]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^191]: SR 951.11
+[^192]: Fassung des zweiten Satzes gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^193]: Fassung gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^194]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^195]: SR 954.1
+[^196]: Fassung des dritten Satzes gemäss Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^197]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^198]: SR 220
+[^199]: Fassung gemäss Anhang Ziff. 28 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^200]: Fassung gemäss Ziff. I 1 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535; BBl 2014 6231 6241).
-[^201]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^201]: Fassung gemäss Ziff. I 1 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535; BBl 2014 6231 6241).
 [^202]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^203]: Fassung gemäss Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^203]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^204]: Fassung gemäss Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 [^205]: Fassung gemäss Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^206]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^207]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^208]: Eingefügt durch Ziff. I 1 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses (AS 2015 1535; BBl 2014 6231 6241). Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^206]: Fassung gemäss Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^207]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^208]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^209]: Eingefügt durch Ziff. I 1 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses (AS 2015 1535; BBl 2014 6231 6241). Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^210]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^211]: Aufgehoben durch Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^210]: Eingefügt durch Ziff. I 1 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses (AS 2015 1535; BBl 2014 6231 6241). Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^211]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^212]: Aufgehoben durch Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^213]: Eingefügt durch Ziff. I 6 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d'action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
-[^214]: Aufgehoben durch Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^215]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^216]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^217]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^218]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^219]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^220]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^221]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^222]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^223]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (AS 2013 585; BBl 2012 3639). Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^224]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^225]: Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
-[^226]: BRB vom 22. Nov. 2006
-[^227]: [AS 1994 2523, 2000 2355 Anhang Ziff. 27, 2004 1985 Anhang Ziff. II 4]
-[^228]: Die Änderungen können unter AS 2006 5379 konsultiert werden.
+[^213]: Aufgehoben durch Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^214]: Eingefügt durch Ziff. I 6 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d'action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+[^215]: Aufgehoben durch Anhang Ziff. 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^216]: Aufgehoben durch Anhang Ziff. 9 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^217]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^218]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^219]: Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^220]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^221]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^222]: Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^223]: Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^224]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (AS 2013 585; BBl 2012 3639). Aufgehoben durch Anhang Ziff. II 13 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^225]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^226]: Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013 (AS 2013 585; BBl 2012 3639).
+[^227]: BRB vom 22. Nov. 2006
+[^228]: [AS 1994 2523; 2000 2355 Anhang Ziff. 27; 2004 1985 Anhang Ziff. II 4]
+[^229]: Die Änderungen können unter AS 2006 5379 konsultiert werden.

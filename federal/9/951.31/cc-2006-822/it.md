@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Legge federale del 23 giugno 2006 sugli investimenti collettivi di capitale (Legge sugli investimenti collettivi, LICol)"
 short: "LICol"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2006-822-20200101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-822-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli investimenti collettivi di capitale
 
 (Legge sugli investimenti collettivi, LICol)
 
-del 23 giugno 2006 (Stato 1° gennaio 2020)
+del 23 giugno 2006 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera;
 
@@ -1174,19 +1174,19 @@ La FINMA può disporre la liquidazione di titolari dell’autorizzazione ai qual
 
 <sup>1</sup> Ove vi sia il timore fondato che il titolare dell’autorizzazione di cui all’articolo 13 capoverso 2 lettere b–d sia eccessivamente indebitato o abbia seri problemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è fallito, la FINMA revoca all’istituto finanziario l’autorizzazione, dichiara il fallimento e lo rende pubblico.[^164]
 
-<sup>2</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della LF dell’11 apr. 1889 sulla esecuzione e sul fallimento, LEF[^165]), alla moratoria del diritto della società anonima (art. 725 e 725*a* del Codice delle obbligazioni[^166]) e all’avviso al giudice (art. 728*c* cpv. 3 del Codice delle obbligazioni) non si applicano al titolare dell’autorizzazione di cui al capoverso 1.
+<sup>2</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della legge federale dell’11 aprile 1889[^165] sulla esecuzione e sul fallimento, LEF) e all’avviso al giudice (art. 716*a* cpv. 1 n. 8, 725*a* cpv. 3, 725*b*cpv. 3 e 728*c* cpv. 3 del Codice delle obbligazioni[^166]) non si applicano al titolare dell’autorizzazione di cui al capoverso 1.[^167]
 
-<sup>3</sup> La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua vigilanza e su richiesta le fanno rapporto.[^167]
+<sup>3</sup> La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua vigilanza e su richiesta le fanno rapporto.[^168]
 
-###### Art. 138[^168] Effetti e svolgimento
+###### Art. 138[^169] Effetti e svolgimento
 
-<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^169].
+<sup>1</sup> Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli articoli 197–220 LEF[^170].
 
 <sup>2</sup> Fatti salvi gli articoli 138*a*–138*c*, il fallimento deve essere liquidato conformemente agli articoli 221–270 LEF.
 
 <sup>3</sup> La FINMA può prendere decisioni e disposizioni derogatorie.
 
-###### Art. 138a[^170] Assemblea dei creditori e comitato dei creditori
+###### Art. 138a[^171] Assemblea dei creditori e comitato dei creditori
 
 <sup>1</sup>
 
@@ -1199,47 +1199,47 @@ Il liquidatore del fallimento può proporre alla FINMA di:
 
 <sup>3</sup> La FINMA non è vincolata alle proposte del liquidatore del fallimento.
 
-###### Art. 138b[^171] Ripartizione e chiusura della procedura
+###### Art. 138b[^172] Ripartizione e chiusura della procedura
 
-<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^172] non sono considerati.[^173]
+<sup>1</sup> Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. I processi derivanti dalla cessione dei diritti ai sensi dell’articolo 260 LEF[^173] non sono considerati.[^174]
 
-<sup>2</sup> La decisione di approvazione, lo stato di ripartizione e il conto finale sono depositati per 30 giorni per consultazione. L’avviso del deposito è pubblicato nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA; il deposito è notificato previamente a ciascun creditore con indicazione del suo riparto e, se del caso, ai proprietari.[^174]
+<sup>2</sup> La decisione di approvazione, lo stato di ripartizione e il conto finale sono depositati per 30 giorni per consultazione. L’avviso del deposito è pubblicato nel Foglio ufficiale svizzero di commercio e nel sito Internet della FINMA; il deposito è notificato previamente a ciascun creditore con indicazione del suo riparto e, se del caso, ai proprietari.[^175]
 
 <sup>3</sup> La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende pubblica la chiusura.
 
-###### Art. 138c[^175] Procedure estere di insolvenza
+###### Art. 138c[^176] Procedure estere di insolvenza
 
-Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^176] sulle banche si applicano per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di insolvenza nonché al coordinamento con la procedura estera di insolvenza.
+Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^177] sulle banche si applicano per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di insolvenza nonché al coordinamento con la procedura estera di insolvenza.
 
-###### Art. 138d[^177] Ricorso
+###### Art. 138d[^178] Ricorso
 
-<sup>1</sup> Nella procedura di fallimento i creditori e i proprietari di un titolare dell’autorizzazione contemplato dall’articolo 137 capoverso 1 possono interporre ricorso soltanto contro gli atti di realizzazione e contro l’approvazione dello stato di ripartizione e del conto finale. È escluso il ricorso secondo l’articolo 17 LEF[^178].
+<sup>1</sup> Nella procedura di fallimento i creditori e i proprietari di un titolare dell’autorizzazione contemplato dall’articolo 137 capoverso 1 possono interporre ricorso soltanto contro gli atti di realizzazione e contro l’approvazione dello stato di ripartizione e del conto finale. È escluso il ricorso secondo l’articolo 17 LEF[^179].
 
 <sup>2</sup> Il termine per interporre ricorso contro l’approvazione dello stato di ripartizione e del conto finale decorre dal giorno successivo al loro deposito.
 
 <sup>3</sup> I ricorsi nella procedura di fallimento non hanno effetto sospensivo. Su domanda, il giudice dell’istruzione può accordare l’effetto sospensivo.
 
-###### Art. 139[^179] Obbligo di informazione
+###### Art. 139[^180] Obbligo di informazione
 
 <sup>1</sup> Le persone che esercitano una funzione nell’ambito della presente legge devono mettere a disposizione della FINMA tutte le informazioni e i documenti necessari all’adempimento del suo compito.
 
-<sup>2</sup> La FINMA può obbligare i titolari dell’autorizzazione a fornirle le informazioni necessarie all’adempimento del suo compito.[^180]
+<sup>2</sup> La FINMA può obbligare i titolari dell’autorizzazione a fornirle le informazioni necessarie all’adempimento del suo compito.[^181]
 
-###### Art. 140[^181]
+###### Art. 140[^182]
 
-###### Art. 141[^182]
+###### Art. 141[^183]
 
-###### Art. 142[^183]
+###### Art. 142[^184]
 
-###### Art. 143[^184]
+###### Art. 143[^185]
 
-###### Art. 144 Rilevamento e notifica di dati[^185]
+###### Art. 144 Rilevamento e notifica di dati[^186]
 
-<sup>1</sup> Per garantire la trasparenza del mercato degli investimenti collettivi di capitale o esercitare la sua attività di vigilanza, la FINMA è autorizzata a rilevare dati relativi all’attività commerciale dei titolari dell’autorizzazione e all’evoluzione degli investimenti collettivi di capitale da essi amministrati o rappresentati. Essa può incaricare terzi del rilevamento di questi dati oppure obbligare i titolari dell’autorizzazione a notificarglieli.[^186]
+<sup>1</sup> Per garantire la trasparenza del mercato degli investimenti collettivi di capitale o esercitare la sua attività di vigilanza, la FINMA è autorizzata a rilevare dati relativi all’attività commerciale dei titolari dell’autorizzazione e all’evoluzione degli investimenti collettivi di capitale da essi amministrati o rappresentati. Essa può incaricare terzi del rilevamento di questi dati oppure obbligare i titolari dell’autorizzazione a notificarglieli.[^187]
 
 <sup>2</sup> I terzi incaricati devono serbare il segreto sui dati rilevati.
 
-<sup>3</sup> Sono fatti salvi gli obblighi di fornire informazioni statistiche alla Banca nazionale svizzera sanciti dalla legge federale del 3 ottobre 2003<sup>[^187]</sup> sulla Banca nazionale e la competenza della FINMA e della Banca nazionale di scambiarsi dati.
+<sup>3</sup> Sono fatti salvi gli obblighi di fornire informazioni statistiche alla Banca nazionale svizzera sanciti dalla legge federale del 3 ottobre 2003<sup>[^188]</sup> sulla Banca nazionale e la competenza della FINMA e della Banca nazionale di scambiarsi dati.
 
 # Titolo sesto: Responsabilità e disposizioni penali
 
@@ -1249,23 +1249,23 @@ Gli articoli 37*f* e 37*g* della legge dell’8 novembre 1934[^176] sulle banche
 
 <sup>1</sup>
 
-Chiunque viola i suoi obblighi risponde del danno causato alla società, ai singoli investitori e ai creditori della società, sempreché non provi che nessuna colpa gli è imputabile. Possono essere rese responsabili tutte le persone che si occupano della costituzione, della gestione, dell’amministrazione patrimoniale, della verifica o della liquidazione appartenenti:[^188]
+Chiunque viola i suoi obblighi risponde del danno causato alla società, ai singoli investitori e ai creditori della società, sempreché non provi che nessuna colpa gli è imputabile. Possono essere rese responsabili tutte le persone che si occupano della costituzione, della gestione, dell’amministrazione patrimoniale, della verifica o della liquidazione appartenenti:[^189]
 
 - a. alla direzione del fondo;
 - b. alla SICAV;
 - c. alla società in accomandita per investimenti collettivi di capitale;
 - d. alla SICAF;
 - e. alla banca depositaria;
-- f.[^189] al gestore di patrimoni collettivi;
+- f.[^190] al gestore di patrimoni collettivi;
 - g. al rappresentante di investimenti collettivi di capitale esteri;
 - h. alla società di audit;
 - i. al liquidatore.
 
-<sup>2</sup> La responsabilità ai sensi del capoverso 1 si applica anche ai periti incaricati delle stime e al rappresentante della comunità degli investitori.[^190]
+<sup>2</sup> La responsabilità ai sensi del capoverso 1 si applica anche ai periti incaricati delle stime e al rappresentante della comunità degli investitori.[^191]
 
-<sup>3</sup> Chiunque delega a un terzo l’esecuzione di un compito risponde del danno causato da costui, sempreché non provi di aver usato la diligenza richiesta dalle circostanze in materia di scelta, di istruzione e di sorveglianza. Il Consiglio federale può stabilire le esigenze relative alla sorveglianza. È fatto salvo l’articolo 68 capoverso 3 LIsFi[^191].[^192] [^193]
+<sup>3</sup> Chiunque delega a un terzo l’esecuzione di un compito risponde del danno causato da costui, sempreché non provi di aver usato la diligenza richiesta dalle circostanze in materia di scelta, di istruzione e di sorveglianza. Il Consiglio federale può stabilire le esigenze relative alla sorveglianza. È fatto salvo l’articolo 68 capoverso 3 LIsFi[^192].[^193] [^194]
 
-<sup>4</sup> La responsabilità degli organi della direzione del fondo, della SICAV e della SICAF è retta dalle disposizioni del Codice delle obbligazioni[^194] relative alla società anonima.
+<sup>4</sup> La responsabilità degli organi della direzione del fondo, della SICAV e della SICAF è retta dalle disposizioni del Codice delle obbligazioni[^195] relative alla società anonima.
 
 <sup>5</sup> La responsabilità della società in accomandita per investimenti collettivi di capitale è retta dalle disposizioni del Codice delle obbligazioni relative alla società in accomandita.
 
@@ -1277,7 +1277,7 @@ Chiunque viola i suoi obblighi risponde del danno causato alla società, ai sing
 
 <sup>3</sup> Il giudice disciplina il regresso sui responsabili tenendo conto di tutte le circostanze.
 
-###### Art. 147[^195] Prescrizione
+###### Art. 147[^196] Prescrizione
 
 <sup>1</sup> L’azione di risarcimento si prescrive in cinque anni a contare dal giorno in cui la parte lesa ha avuto conoscenza del danno e della persona tenuta al risarcimento, ma al più tardi in tre anni dopo il rimborso di una quota e in tutti i casi in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
@@ -1285,36 +1285,36 @@ Chiunque viola i suoi obblighi risponde del danno causato alla società, ai sing
 
 ## Capitolo 2: Disposizioni penali
 
-###### Art. 148 Crimini e delitti[^196]
+###### Art. 148 Crimini e delitti[^197]
 
 <sup>1</sup>
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:
 
-- a.[^197] ...
+- a.[^198] ...
 - b. costituisce senza autorizzazione o senza approvazione un investimento collettivo di capitale;
-- c.[^198] ...
-- d.[^199] offre a investitori non qualificati investimenti collettivi di capitale svizzeri o esteri non approvati;
+- c.[^199] ...
+- d.[^200] offre a investitori non qualificati investimenti collettivi di capitale svizzeri o esteri non approvati;
 - e. non tiene una contabilità regolare o non conserva conformemente alle prescrizioni i libri, i giustificativi e i documenti;
-- f.[^200]
+- f.[^201]
   nel rapporto annuale o nel rapporto semestrale:
   - 1. fornisce indicazioni false o tace fatti importanti,
   - 2. non fornisce tutte le indicazioni prescritte;
-- g.[^201]
+- g.[^202]
   quanto al rapporto annuale o al rapporto semestrale:
   - 1. non li allestisce o non li allestisce in modo regolare,
   - 2. non li pubblica o non li pubblica entro il termine prescritto;
 - h. fornisce indicazioni false o rifiuta di fornire indicazioni alla società di audit, all’incaricato dell’inchiesta, all’amministratore, al liquidatore o alla FINMA;
-- i.[^202] ...
+- i.[^203] ...
 - j. in quanto perito incaricato delle stime, viola gravemente gli obblighi che gli incombono;
-- k.[^203] ...
-- l.[^204] ...
+- k.[^204] ...
+- l.[^205] ...
 
-<sup>1bis</sup> ...[^205]
+<sup>1bis</sup> ...[^206]
 
 <sup>2</sup> È punito con la multa sino a 250 000 franchi chi ha agito per negligenza.
 
-<sup>3</sup> ...[^206]
+<sup>3</sup> ...[^207]
 
 ###### Art. 149 Contravvenzioni
 
@@ -1324,26 +1324,26 @@ Chiunque viola i suoi obblighi risponde del danno causato alla società, ai sing
 
 - a. viola le disposizioni sulla protezione contro le confusioni e gli inganni (art. 12);
 - b. fornisce indicazioni non ammesse, false o fallaci nella pubblicità su un investimento collettivo di capitale;
-- c.[^207] ...
+- c.[^208] ...
 - d. non effettua le comunicazioni prescritte alla FINMA, alla Banca nazionale svizzera o agli investitori o vi inserisce false indicazioni;
-- e.[^208] ...
-- f.[^209] non tiene in modo corretto il registro delle azioni di cui all’articolo 46 capoverso 3.
+- e.[^209] ...
+- f.[^210] non tiene in modo corretto il registro delle azioni di cui all’articolo 46 capoverso 3.
 
-<sup>2</sup> ...[^210]
+<sup>2</sup> ...[^211]
 
-<sup>3</sup> ...[^211]
+<sup>3</sup> ...[^212]
 
-<sup>4</sup> ...[^212]
+<sup>4</sup> ...[^213]
 
-###### Art. 150[^213]
+###### Art. 150[^214]
 
-###### Art. 151[^214]
+###### Art. 151[^215]
 
-# Titolo settimo: Disposizioni finali[^215]
+# Titolo settimo: Disposizioni finali[^216]
 
-## Capitolo 1: Esecuzione; abrogazione e modifica del diritto vigente[^216]
+## Capitolo 1: Esecuzione; abrogazione e modifica del diritto vigente[^217]
 
-###### Art. 152[^217] Esecuzione
+###### Art. 152[^218] Esecuzione
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni di esecuzione.
 
@@ -1355,21 +1355,21 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ## Capitolo 2: ...
 
-###### Art. 154 a 158[^218]
+###### Art. 154 a 158[^219]
 
 ## Capitolo 3: ...
 
-###### Art. 158a a 158e[^219]
+###### Art. 158a a 158e[^220]
 
-## Capitolo 4: Referendum ed entrata in vigore[^220]
+## Capitolo 4: Referendum ed entrata in vigore[^221]
 
-###### Art. 159 ...[^221]
+###### Art. 159 ...[^222]
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007[^222]
+Data dell’entrata in vigore: 1° gennaio 2007[^223]
 
 Allegato
 
@@ -1379,13 +1379,13 @@ Allegato
 
 I
 
-La legge federale del 18 marzo 1994[^223] sui fondi di investimento è abrogata.
+La legge federale del 18 marzo 1994[^224] sui fondi di investimento è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^224]
+…[^225]
 
 [^1]: RS 101
 [^2]: FF 2005 5701
@@ -1553,61 +1553,62 @@ Le leggi federali qui appresso sono modificate come segue:
 [^164]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^165]: RS 281.1
 [^166]: RS 220
-[^167]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^167]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
 [^168]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^169]: RS 281.1
-[^170]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^169]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^170]: RS 281.1
 [^171]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^172]: RS 281.1
-[^173]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^172]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^173]: RS 281.1
 [^174]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^175]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^176]: RS 952.0
-[^177]: Introdotto dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^178]: RS 281.1
-[^179]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^180]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^181]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^182]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^183]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^184]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^185]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^175]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^176]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^177]: RS 952.0
+[^178]: Introdotto dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^179]: RS 281.1
+[^180]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^181]: Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^182]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^183]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^184]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^185]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^186]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^187]: RS 951.11
-[^188]: Nuovo testo della seconda frase giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^189]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^190]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^191]: RS 954.1
-[^192]: Nuovo testo del terzo per. giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^193]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^194]: RS 220
-[^195]: Nuovo testo giusta l’all. n. 28 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^196]: Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 53475357).
-[^197]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^187]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^188]: RS 951.11
+[^189]: Nuovo testo della seconda frase giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^190]: Nuovo testo giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^191]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^192]: RS 954.1
+[^193]: Nuovo testo del terzo per. giusta l’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^194]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^195]: RS 220
+[^196]: Nuovo testo giusta l’all. n. 28 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^197]: Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 53475357).
 [^198]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^199]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^199]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 [^200]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
 [^201]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^202]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^203]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^204]: Introdotta dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^205]: Introdotto dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^206]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^207]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^202]: Nuovo testo giusta l’all. n. 3 della L del 15 giu. 2918 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^203]: Abrogata dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^204]: Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^205]: Introdotta dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogata dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^206]: Introdotto dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale (RU 2015 1535; FF 2014 53475357). Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^207]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^208]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^209]: Introdotta dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^210]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^211]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^212]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^213]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^214]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^215]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^216]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^217]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-[^218]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^219]: Introdotti dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^220]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^221]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^222]: DCF del 22 nov. 2006
-[^223]: [RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4]
-[^224]: Le mod. possono essere consultate alla RU 2006 5379.
+[^209]: Abrogata dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^210]: Introdotta dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
+[^211]: Abrogato dall’all. n. 3 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^212]: Abrogato dall’all. n. 9 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^213]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^214]: Abrogato dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^215]: Abrogato dall’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^216]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^217]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^218]: Nuovo testo giusta l’all. n. 14 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+[^219]: Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^220]: Introdotti dal n. I della LF del 28 set. 2012 (RU 2013 585; FF 2012 3229). Abrogati dall’all. n. II 13 della L del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^221]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^222]: Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^223]: DCF del 22 nov. 2006
+[^224]: [RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4]
+[^225]: Le mod. possono essere consultate alla RU 2006 5379.
