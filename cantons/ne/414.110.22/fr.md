@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.22"
 title: "Règlement concernant les filières CFC à plein temps en quatre ans du pôle Arts Appliqués"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221259/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12147"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières CFC à plein temps en quatre ans du
 pôle Arts Appliqués
 
 État au
-1er août 2022
+1er janvier 2023
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -124,7 +124,7 @@ d'études est possible conformément la législation en vigueur.
 Section 3 : Système de notation
 Notation
 
-Art. 7 1Toutes les branches qui figurent au plan d'études cadre font l'objet
+Art. 75) 1Toutes les branches qui figurent au plan d'études cadre font l'objet
 d'une évaluation continue et notée au moyen d'épreuves écrites, d'interrogations
 orales ou de travaux personnels.
 2
@@ -134,8 +134,8 @@ qui figurent sur les bulletins scolaires, mais qui n'interviennent pas dans la
 promotion.
 3
 
-En première et deuxième année, la branche "Atelier" du plan d'études cadre fait
-obligatoirement l'objet d'un examen en fin d'année.
+En première, deuxième et troisième année, la branche "Atelier" du plan
+d'études cadre fait obligatoirement l'objet d'un examen en fin d'année.
 4
 
 Les épreuves écrites, les interrogations orales et les travaux personnels ont un
@@ -150,15 +150,19 @@ peuvent être prises (avertissement, suspension, exclusion).
 
 Art. 8
 
+5)
+
+2
+
 1
 
 L'échelle des notes est la suivante :
 
-6 = très bon, qualitativement et quantitativement ;
-5 = bon, répondant bien aux objectifs ;
-2
+Teneur selon A du 25 janvier 2023 (FO 2023 N° 5) avec effet rétroactif au 1 er janvier 2023
 
 414.110.22
+6 = très bon, qualitativement et quantitativement ;
+5 = bon, répondant bien aux objectifs ;
 4 = satisfaisant aux exigences minimales ;
 3 = faible, incomplet ;
 2 = très faible ;
@@ -222,15 +226,16 @@ annuelle de toutes de toutes les branches est calculée sur la base des moyennes
 les branches
 
 branche.
+
+3
+
+414.110.22
 2
 
 La moyenne générale annuelle de toutes les branches s'obtient en calculant la
 moyenne de toutes les moyennes annuelles de branche.
 Bulletin scolaire
 
-3
-
-414.110.22
 Art. 14 1Un bulletin scolaire est délivré au terme de chaque premier semestre
 et de chaque année scolaire.
 2
@@ -293,19 +298,19 @@ semestre, la personne en formation doit retourner au degré inférieur ou rompre
 son contrat de formation.
 Répétition
 
+4
+
 Art. 18
-2
 
 1
 
 La répétition de la première année n'est pas possible.
 
+414.110.22
+2
+
 À partir de la deuxième année, en cas de non-promotion, la personne en
 formation peut répéter l'année ou rompre son contrat de formation. La répétition
-
-4
-
-414.110.22
 successive de deux années consécutives n'est pas autorisée, sous réserve d'un
 échec à l'examen de fin de formation.
 3
@@ -337,9 +342,10 @@ Section 6 : Diplômes du CPNE-AA
 Conditions
 d’obtention
 
-Art. 21 1Pour obtenir le diplôme du CPNE-AA au terme de sa formation, la
-personne en formation doit satisfaire, à l'issue de la dernière année, aux
-conditions cumulatives suivantes :
+Art. 216) 1Pour obtenir un diplôme du CPNE-AA (appelé diplôme N'mod dans
+la formation de créatrice ou de créateur de vêtements N’mod) au terme de sa
+formation, la personne en formation doit satisfaire, à l'issue de la dernière année,
+aux conditions cumulatives suivantes :
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
 moins ;
 b) obtenir une moyenne annuelle dans la branche "Atelier" de 4.0 au moins ;
@@ -352,9 +358,9 @@ f) obtenir une moyenne au travail de diplôme de 4.0 au moins.
 
 Les modalités du travail de diplôme pour les formations concernées sont fixées
 dans des directives du pôle.
-Articulation avec le Art. 22 En cas d'échec au CFC mais réussite du diplôme du CPNE-AA, ce
+Articulation avec le Art. 227) En cas d'échec au CFC mais réussite du diplôme du CPNE-AA, ce
 CFC
-dernier est remis avec le CFC.
+dernier est remis au moment où le CFC est acquis.
 
 Section 7 : Dispositions finales
 Recours
@@ -362,18 +368,24 @@ Recours
 Art. 23 1Les décisions rendues en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un recours
 auprès de la directrice ou du directeur général-e du CPNE.
+
+6)
+7)
+
+Teneur selon A du 25 janvier 2023 (FO 2023 N° 5) avec effet rétroactif au 1er janvier 2023
+Teneur selon A du 25 janvier 2023 (FO 2023 N° 5) avec effet rétroactif au 1 er janvier 2023
+
+5
+
+414.110.22
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
 faire l'objet d'un recours auprès du Département de la formation, de la
 digitalisation et des sports.
-
-5
-
-414.110.22
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798),
 s'applique pour le surplus.
 Abrogation
 
@@ -395,7 +407,7 @@ Le présent règlement entre en vigueur le 1er août 2022.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+8)
 
 6
 
