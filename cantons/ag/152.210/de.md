@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/2874/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/3262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Geschäftsführung des Grossen Rates
 
 (Geschäftsordnung, GO)
 
-Vom 04.06.1991 (Stand 01.08.2020)
+Vom 04.06.1991 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -41,6 +41,14 @@ beschliesst:
 
 <sup>1</sup> Funktionsbezeichnungen in diesem Dekret beziehen sich auf beide Geschlechter.
 
+###### § 3a \* Vertretung
+
+<sup>1</sup> Hat eine nichtgewählte Kandidatin oder ein nichtgewählter Kandidat eine Vertretung gemäss § 7a GVG abgelehnt, bleibt die Übernahme einer anderen Vertretung durch diese Kandidatin oder diesen Kandidaten nach wie vor möglich.
+
+<sup>2</sup> Rückt für ein aus dem Grossen Rat ausscheidendes Mitglied eine bereits für ein anderes Mitglied als Vertretung bestimmte Person nach, kann für das bisher vertretene andere Mitglied unter Berücksichtigung einer verbleibenden Mindestdauer von drei Monaten eine neue Vertretung bestimmt werden.
+
+<sup>3</sup> Kann gemäss § 7a Abs. 3 GVG keine Bestimmung der Vertretung erfolgen, ist eine Ergänzungswahl ausgeschlossen.
+
 # 2. Organisation
 
 ## 2.1. Das Präsidium
@@ -63,7 +71,8 @@ beschliesst:
 - l) er vertritt den Grossen Rat nach aussen;
 - m) \* er regelt die Arbeitsteilung mit seinen Vizepräsidenten von Fall zu Fall;
 - n) \* er entscheidet in dringenden Fällen anstelle des Büros über die Gesuche betreffend Einholung von Rechtsauskünften beim Rechtsdienst des Regierungsrates;
-- o) \* er bestellt das Wahlbüro zur Durchführung von Wahlen.
+- o) \* er bestellt das Wahlbüro zur Durchführung von Wahlen;
+- p) \* er prüft, ob die Voraussetzungen zur Vertretung eines längerfristig verhinderten Mitglieds erfüllt sind und stellt das Zustandekommen der Vertretung fest.
 
 ## 2.2. Das Büro
 
@@ -205,7 +214,7 @@ beschliesst:
 
 <sup>3</sup> Den Kommissionen sind ein oder mehrere Aufgabenbereiche zur laufenden Behandlung zu übertragen. Die Aufgabenbereiche und die jeweils verantwortliche Kommission sind in Anhang 1 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^5] festgelegt. \*
 
-<sup>4</sup> Die Aufgaben der Geschäftsprüfungskommission werden durch das Büro bestimmt. \*
+<sup>4</sup> … \*
 
 ###### § 18 \* Grundsätze der Zuständigkeit, Mitberichte \*
 
@@ -260,6 +269,20 @@ beschliesst:
 ###### § 20b \* Kommission für öffentliche Sicherheit
 
 <sup>1</sup> Die Kommission für öffentliche Sicherheit (SIK) ist für die Oberaufsicht über den Vollzug des Bundesgesetzes über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) vom 25. September 2015[^6] im Kanton Aargau zuständig. Sie bildet dazu eine besondere Subkommission.
+
+###### § 20c \* Geschäftsprüfungskommission
+
+<sup>1</sup> Die Geschäftsprüfungskommission beziehungsweise der Grosse Rat prüft die Geschäftsführung des Regierungsrats, der Verwaltung, des Obergerichts und weiterer Trägerinnen und Träger von kantonalen Aufgaben mittels Inspektionen, Abklärungen und Untersuchungen insbesondere im Hinblick auf deren Rechtmässigkeit, Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit.
+
+<sup>2</sup> Sie ist in der Wahl der Prüfthemen frei und kann Empfehlungen an die geprüften Stellen abgeben.
+
+<sup>3</sup> Sie erstattet dem Grossen Rat jährlich sowie zusätzlich nach Bedarf Bericht über ihre Tätigkeiten.
+
+<sup>4</sup> Sie koordiniert ihre Tätigkeiten namentlich mit den Fachkommissionen und der Finanzkontrolle.
+
+<sup>5</sup> Sie organisiert sich in Subkommissionen und Arbeitsgruppen.
+
+<sup>6</sup> Für ihre Tätigkeiten erlässt sie ein durch das Büro zu genehmigendes Reglement.
 
 ###### § 21 \* …
 
@@ -436,7 +459,7 @@ beschliesst:
 
 <sup>3</sup> Anträge auf Nichteintreten oder Rückweisung sind unmittelbar nach den Ausführungen des Kommissionsberichterstatters zu stellen und zu begründen.
 
-<sup>4</sup> Ist das Eintreten auf die Vorlage nicht bestritten, findet keine Eintretensdebatte statt, sofern der Rat nicht anders beschliesst. Der Präsident stellt in diesem Falle fest, dass der Rat stillschweigend mit der Behandlung einverstanden ist.
+<sup>4</sup> Ist das Eintreten auf die Vorlage nicht bestritten, kann auf eine Eintretensdebatte verzichtet werden. Der Präsident stellt in diesem Fall fest, dass der Rat stillschweigend mit der Behandlung einverstanden ist. \*
 
 ###### § 49 Nichteintreten
 
@@ -695,6 +718,12 @@ beschliesst:
 ###### § 83 Aufrechterhaltung, Abschreibung
 
 <sup>1</sup> Der Regierungsrat hat im Jahresbericht begründete Anträge zu stellen über die Aufrechterhaltung oder Abschreibung von überwiesenen Motionen und Postulaten. \*
+
+###### § 83a \* Fristwahrung
+
+<sup>1</sup> Der Zeitpunkt des jeweiligen Fristablaufs von überwiesenen Motionen und Postulaten ist in der öffentlich zugänglichen Datenbank für die Geschäfte des Grossen Rates entsprechend auszuweisen.
+
+<sup>2</sup> Überwiesene Motionen und Postulate, bei denen die jeweiligen Fristen gemäss § 42 Abs. 3 GVG nicht gewahrt wurden, sind in der öffentlich zugänglichen Datenbank für die Geschäfte des Grossen Rates gesondert zu kennzeichnen.
 
 ### 4.3.5. Interpellationen
 
@@ -957,6 +986,13 @@ Bd. 13 S. 547
 | 12.05.2020 | 01.08.2020 | § 36 Abs. 1, lit. d) | aufgehoben | 2020/11-02 |
 | 12.05.2020 | 01.08.2020 | § 72 Abs. 1<sup>bis</sup> | eingefügt | 2020/11-02 |
 | 12.05.2020 | 01.08.2020 | § 72 Abs. 3 | eingefügt | 2020/11-02 |
+| 18.01.2022 | 01.01.2023 | § 3a | eingefügt | 2022/18-05 |
+| 18.01.2022 | 01.01.2023 | § 4 Abs. 1, lit. o) | geändert | 2022/18-05 |
+| 18.01.2022 | 01.01.2023 | § 4 Abs. 1, lit. p) | eingefügt | 2022/18-05 |
+| 18.01.2022 | 01.01.2023 | § 48 Abs. 4 | geändert | 2022/18-06 |
+| 18.01.2022 | 01.01.2023 | § 83a | eingefügt | 2022/18-06 |
+| 20.09.2022 | 01.01.2023 | § 17 Abs. 4 | aufgehoben | 2022/18-09 |
+| 20.09.2022 | 01.01.2023 | § 20c | eingefügt | 2022/18-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -966,6 +1002,7 @@ Bd. 13 S. 547
 | Ingress | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | Ingress | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 1 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 3a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-05 |
 | § 4 Abs. 1, lit. e) | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 4 Abs. 1, lit. e) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 4 Abs. 1, lit. e<sup>bis</sup>) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
@@ -976,6 +1013,8 @@ Bd. 13 S. 547
 | § 4 Abs. 1, lit. n) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
 | § 4 Abs. 1, lit. n) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 4 Abs. 1, lit. o) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 4 Abs. 1, lit. o) | 18.01.2022 | 01.01.2023 | geändert | 2022/18-05 |
+| § 4 Abs. 1, lit. p) | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-05 |
 | § 5 Abs. 4 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 6 Abs. 1, lit. e) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 6 Abs. 1, lit. e) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
@@ -1006,6 +1045,7 @@ Bd. 13 S. 547
 | § 17 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 17 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-12 |
 | § 17 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 82 |
+| § 17 Abs. 4 | 20.09.2022 | 01.01.2023 | aufgehoben | 2022/18-09 |
 | § 18 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
 | § 18 | 26.08.2014 | 01.03.2015 | Titel geändert | 2015/1-04 |
 | § 18 Abs. 3 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
@@ -1027,6 +1067,7 @@ Bd. 13 S. 547
 | § 20 Abs. 3 | 12.03.2013 | 01.01.2014 | geändert | 2013/7-05 |
 | § 20a | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-05 |
 | § 20b | 12.05.2020 | 01.08.2020 | eingefügt | 2020/11-01 |
+| § 20c | 20.09.2022 | 01.01.2023 | eingefügt | 2022/18-09 |
 | § 21 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 22 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 23 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
@@ -1067,6 +1108,7 @@ Bd. 13 S. 547
 | § 46 | 18.03.1997 | 28.04.1997 | totalrevidiert | 1997 S. 83 |
 | § 46 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 47 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 48 Abs. 4 | 18.01.2022 | 01.01.2023 | geändert | 2022/18-06 |
 | § 50 Abs. 1 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 52 Abs. 1 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 52 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
@@ -1111,6 +1153,7 @@ Bd. 13 S. 547
 | § 82a | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
 | § 83 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 83 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
+| § 83a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-06 |
 | § 85 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
 | § 87 Abs. 1 | 08.01.2008 | 01.04.2008 | geändert | 2008 S. 97 |
 | § 87 Abs. 2 | 20.11.2001 | 01.01.2002 | eingefügt | 2001 S. 266 |
