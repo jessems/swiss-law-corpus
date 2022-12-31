@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "fr"
-version: "2019-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/2696/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le traitement, les frais et indemnités des membres du 
 
 (OTraPol)
 
-du 20.12.2017 (état 01.10.2019)
+du 20.12.2017 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -57,24 +57,11 @@ ordonne:[^1]
 
 <sup>3</sup> Chaque catégorie de fonction s'inscrit dans un cadre salarial comprenant plusieurs classes de traitement.
 
-###### Art. 4 Chaînes de fonctions
+###### Art. 4 \* …
 
-<sup>1</sup> Dans le cadre valant pour sa catégorie, chaque fonction est rangée, selon son niveau de difficulté, dans une chaîne de classes de traitement, comprenant deux degrés, à savoir:
+###### Art. 5 \* …
 
-- a) la classe de formation;
-- b) la classe de fonction.
-
-###### Art. 5 Classe de formation
-
-<sup>1</sup> Sous réserve de l'exception prévue à l'alinéa 3, une classe directement inférieure à la classe ordinaire de fonction est appliquée pour tout employé nouvellement engagé.
-
-<sup>2</sup> La classe de formation est attribuée lors de la première année dans le cadre de la nouvelle fonction concernée.
-
-<sup>3</sup> Il n'est pas fait application de la classe de formation lorsqu'est retenue la solution des paliers d'attente, ou lorsque le traitement de base n'augmente pas de plus d'une classe entre l'ancienne et la nouvelle fonction.
-
-###### Art. 6 Classe de fonction
-
-<sup>1</sup> La classe de fonction est attribuée lors de la première année de service qui suit la classe de formation.
+###### Art. 6 \* …
 
 # 3 Frais et indemnités
 
@@ -182,12 +169,18 @@ RCV BO/Abl. 52/2017
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
 | 02.09.2020 | 01.10.2019 | Art. 14a | introduit | RO/AGS 2020-063 |
+| 30.11.2022 | 01.01.2023 | Art. 4 | abrogé | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 5 | abrogé | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 6 | abrogé | RO/AGS 2022-090 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Art. 4 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
+| Art. 5 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
+| Art. 6 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
 | Art. 14a | 02.09.2020 | 01.10.2019 | introduit | RO/AGS 2020-063 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
