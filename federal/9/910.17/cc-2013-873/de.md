@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Verordnung vom 23. Oktober 2013 über Einzelkulturbeiträge im Pflanzenbau und die Zulage für Getreide (Einzelkulturbeitragsverordnung, EKBV)"
 short: "EKBV"
 lang: "de"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2013-873-20220301-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-873-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
 910.17
 
-Verordnung<br>über Einzelkulturbeiträge im Pflanzenbau <br>und die Zulage für Getreide**<sup>[^1]</sup>**
+Verordnung<br>über Einzelkulturbeiträge im Pflanzenbau <br>und die Zulage für Getreide<sup>[^1]</sup>
 
 (Einzelkulturbeitragsverordnung, EKBV)
 
-vom 23. Oktober 2013 (Stand am 1. März 2022)
+vom 23. Oktober 2013 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -35,17 +35,17 @@ Einzelkulturbeiträge werden für Flächen mit den folgenden Kulturen ausgericht
 - a. Raps, Sonnenblumen, Ölkürbisse, Öllein, Mohn und Saflor;
 - b. Saatgut von Kartoffeln, Mais, Futtergräsern und Futterleguminosen;
 - c. Soja;
-- d. Ackerbohnen, Eiweisserbsen und Lupinen zu Futterzwecken;
+- d.[^5] Bohnen (*Phaseolus*), Erbsen (*Pisum*), Lupinen (*Lupinus*), Wicken (*Vicia*), Kichererbsen (*Cicer*) und Linsen (*Lens*);
 - e. Zuckerrüben zur Zuckerherstellung.
 
-<sup>2</sup> Einzelkulturbeiträge werden auch für angestammte Flächen in der ausländischen Grenzzone nach Artikel 17 Absatz 2 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^5] (LBV) ausgerichtet.
+<sup>2</sup> Einzelkulturbeiträge werden auch für angestammte Flächen in der ausländischen Grenzzone nach Artikel 17 Absatz 2 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^6] (LBV) ausgerichtet.
 
 <sup>2bis</sup>
 
 Der Zusatzbeitrag für Zuckerrüben zur Zuckerherstellung wird ausgerichtet, wenn auch einer der folgenden Beiträge ausgerichtet wird:
 
-- a. Beitrag für biologische Landwirtschaft nach Artikel 66 der Direktzahlungsverordnung vom 23. Oktober 2013[^6] (DZV);
-- b. Beitrag für den Verzicht auf Fungizide und Insektizide nach Anhang 6*a* Ziffer 3.2 DZV.[^7]
+- a. Beitrag für biologische Landwirtschaft nach Artikel 66 der Direktzahlungsverordnung vom 23. Oktober 2013[^7] (DZV);
+- b. Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau nach Artikel 68 DZV.[^8]
 
 <sup>3</sup>
 
@@ -53,9 +53,9 @@ Keine Beiträge werden ausgerichtet für:
 
 - a. Flächen ausserhalb der landwirtschaftlichen Nutzfläche;
 - b. Parzellen oder Parzellenteile mit hohem Besatz an Problempflanzen, insbesondere Blacken, Ackerkratzdisteln, Quecken, Flughafer, Jakobs-Kreuzkraut und invasive Neophyten;
-- c. Flächen mit Raps, Sonnenblumen, Ölkürbissen, Öllein, Mohn, Saflor, Soja, Ackerbohnen, Eiweisserbsen und Lupinen, die vor ihrem Reifezustand oder nicht zur Körnergewinnung geerntet werden;
+- c.[^9] Flächen mit Raps, Sonnenblumen, Ölkürbissen, Öllein, Mohn, Saflor, Soja, Bohnen (*Phaseolus*), Erbsen (*Pisum*), Lupinen (*Lupinus*), Wicken (*Vicia*), Kichererbsen (*Cicer*) und Linsen (*Lens*), die vor ihrem druschreifen Zustand oder nicht zur Körnergewinnung geerntet werden;
 - d. Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden;
-- e.[^8] Ackerschonstreifen nach Artikel 55 Absatz 1 Buchstabe j DZV.
+- e.[^10] Ackerschonstreifen nach Artikel 55 Absatz 1 Buchstabe j DZV.
 
 ###### Art. 2 Höhe der Beiträge
 
@@ -67,23 +67,23 @@ Der Einzelkulturbeitrag beträgt pro Hektare und Jahr für:
 | b. Saatgut von Kartoffeln und Mais | 700 |
 | c. Saatgut von Futtergräsern und Futterleguminosen | 1000 |
 | d. Soja | 1000 |
-| e. Ackerbohnen, Eiweisserbsen und Lupinen zu Futterzwecken sowie Mischungen nach Artikel 6*b* Absatz 2 | 1000 |
-| f.[^9] Zuckerrüben zur Zuckerherstellung | 2100 |
-| g.[^10] Zusatzbeitrag für Zuckerrüben zur Zuckerherstellung | 200 |
+| e.[^11] Bohnen (*Phaseolus*), Erbsen (*Pisum*), Lupinen (*Lupinus*), Wicken (*Vicia*), Kichererbsen (*Cicer*) und Linsen (*Lens*) sowie Mischungen nach Artikel 6*b* Absatz 2 | 1000 |
+| f.[^12] Zuckerrüben zur Zuckerherstellung | 2100 |
+| g.[^13] Zusatzbeitrag für Zuckerrüben zur Zuckerherstellung | 200 |
 
 ###### Art. 3 Koordination mit Direktzahlungen der Europäischen Union
 
-<sup>1</sup> Können einem Bewirtschafter oder einer Bewirtschafterin die Direktzahlungen der Europäischen Union (EU) für angestammte Flächen in der ausländischen Grenzzone nicht nach Artikel 54 Absatz 1 DZV[^11] von den Direktzahlungen abgezogen werden, so werden sie von den Einzelkulturbeiträgen abgezogen.
+<sup>1</sup> Können einem Bewirtschafter oder einer Bewirtschafterin die Direktzahlungen der Europäischen Union (EU) für angestammte Flächen in der ausländischen Grenzzone nicht nach Artikel 54 Absatz 1 DZV[^14] von den Direktzahlungen abgezogen werden, so werden sie von den Einzelkulturbeiträgen abgezogen.
 
 <sup>2</sup> Für die Berechnung der Abzüge sind die Direktzahlungen der EU massgebend, die für das Vorjahr ausgerichtet wurden.
 
-# 2. Abschnitt:[^12] Getreidezulage
+# 2. Abschnitt:[^15] Getreidezulage
 
 ###### Art. 4 Zur Zulage berechtigende Flächen
 
 <sup>1</sup> Die Getreidezulage wird ausgerichtet für Flächen mit den Kulturen Weizen, Dinkel, Roggen, Emmer, Einkorn, Gerste, Hafer, Triticale, Reis, Hirse, Sorghum sowie Mischungen dieser Getreidearten.
 
-<sup>2</sup> Sie wird auch für angestammte Flächen in der ausländischen Grenzzone nach Artikel 17 Absatz 2 LBV[^13] ausgerichtet.
+<sup>2</sup> Sie wird auch für angestammte Flächen in der ausländischen Grenzzone nach Artikel 17 Absatz 2 LBV[^16] ausgerichtet.
 
 <sup>3</sup>
 
@@ -93,15 +93,15 @@ Keine Zulage wird ausgerichtet für:
 - b. Parzellen oder Parzellenteile mit hohem Besatz an Problempflanzen, insbesondere Blacken, Ackerkratzdisteln, Quecken, Flughafer, Jakobs-Kreuzkraut und invasive Neophyten;
 - c. Getreide, die vor ihrem Reifezustand oder nicht zur Körnergewinnung geerntet werden;
 - d. Getreide in Mischungen nach Artikel 6*b* Absatz 2;
-- e. Ackerschonstreifen nach Artikel 55 Absatz 1 Buchstabe j DZV[^14].
+- e. Ackerschonstreifen nach Artikel 55 Absatz 1 Buchstabe j DZV[^17].
 
 ###### Art. 5 Höhe der Getreidezulage
 
 Die Getreidezulage pro Hektare und Jahr errechnet sich aus den für die Zulage bewilligten Mitteln und der zur Zulage berechtigenden Getreidefläche. Das Resultat wird auf ganze Franken abgerundet.
 
-# 2a. Abschnitt: Voraussetzungen[^15]
+# 2a. Abschnitt: Voraussetzungen[^18]
 
-###### Art. 6[^16] Beitragsberechtigte Bewirtschafter und Bewirtschafterinnen
+###### Art. 6[^19] Beitragsberechtigte Bewirtschafter und Bewirtschafterinnen
 
 <sup>1</sup>
 
@@ -114,23 +114,23 @@ Bewirtschafter oder Bewirtschafterinnen von Betrieben sind beitrags- oder zulage
 
 <sup>3</sup> Bei Personengesellschaften sind nur die Personen beitrags- oder zulagenberechtigt, die vor dem 1. Januar des Beitragsjahres das 65. Altersjahr noch nicht vollendet haben. Die Beiträge und die Zulage werden im Verhältnis der beitragsberechtigten Personen ausgerichtet.
 
-###### Art. 6a[^17] Allgemeine Voraussetzungen
+###### Art. 6a[^20] Allgemeine Voraussetzungen
 
 <sup>1</sup>
 
 Einzelkulturbeiträge und die Getreidezulage werden ausgerichtet, wenn:
 
-- a. der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach den Artikeln 11–25 DZV[^18] erbringt;
-- b. auf dem Betrieb ein Arbeitsbedarf von mindestens 0,20 Standardarbeitskräften nach Artikel 3 Absatz 2 LBV[^19] besteht; und
+- a. der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach den Artikeln 11–25 DZV[^21] erbringt;
+- b. auf dem Betrieb ein Arbeitsbedarf von mindestens 0,20 Standardarbeitskräften nach Artikel 3 Absatz 2 LBV[^22] besteht; und
 - c. mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des Betriebs erforderlich sind, mit betriebseigenen Arbeitskräften ausgeführt werden.
 
-<sup>2</sup> Der Arbeitsaufwand nach Absatz 1 Buchstabe c berechnet sich nach dem «ART-Arbeitsvoranschlag 2009» von Agroscope, Version 2013[^20].
+<sup>2</sup> Der Arbeitsaufwand nach Absatz 1 Buchstabe c berechnet sich nach dem «ART-Arbeitsvoranschlag 2009» von Agroscope, Version 2013[^23].
 
-###### Art. 6b[^21] Besondere Voraussetzungen für Einzelkulturbeiträge
+###### Art. 6b[^24] Besondere Voraussetzungen für Einzelkulturbeiträge
 
-<sup>1</sup> Voraussetzung für die Gewährung des Beitrags für Saatgut von Kartoffeln, Mais, Futtergräsern und Futterleguminosen ist die schriftliche Festlegung einer bestimmten Fläche zwischen dem Bewirtschafter oder der Bewirtschafterin und einer zugelassenen Saatgutvermehrungsorganisation. Die Fläche muss die gestützt auf Artikel 23 Absatz 1 der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^22] festgelegten Anforderungen erfüllen.
+<sup>1</sup> Voraussetzung für die Gewährung des Beitrags für Saatgut von Kartoffeln, Mais, Futtergräsern und Futterleguminosen ist die schriftliche Festlegung einer bestimmten Fläche zwischen dem Bewirtschafter oder der Bewirtschafterin und einer zugelassenen Saatgutvermehrungsorganisation. Die Fläche muss die gestützt auf Artikel 23 Absatz 1 der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^25] festgelegten Anforderungen erfüllen.
 
-<sup>2</sup> Voraussetzung für die Gewährung des Beitrags für Mischungen von Ackerbohnen, Eiweisserbsen und Lupinen zu Futterzwecken mit Getreide ist ein Gewichtsanteil der zu Beiträgen berechtigenden Kulturen von mindestens 30 Prozent im Erntegut.
+<sup>2</sup> Voraussetzung für die Gewährung des Beitrags für Mischungen von Bohnen (*Phaseolus*), Erbsen (*Pisum*), Lupinen (*Lupinus*), Wicken (*Vicia*), Kichererbsen (*Cicer*) und Linsen (*Lens*) mit Getreide oder Leindotter ist ein Gewichtsanteil der zu Beiträgen berechtigenden Kulturen von mindestens 30 Prozent im Erntegut.[^26]
 
 <sup>3</sup> Voraussetzung für die Gewährung des Beitrags für Zuckerrüben ist die Festlegung einer bestimmten Liefermenge in einem schriftlichen Vertrag zwischen der Zuckerfabrik einerseits und dem Bewirtschafter oder der Bewirtschafterin oder den Mitgliedern einer Betriebszweiggemeinschaft oder einer Produzentengemeinschaft andererseits.
 
@@ -138,16 +138,16 @@ Einzelkulturbeiträge und die Getreidezulage werden ausgerichtet, wenn:
 
 ###### Art. 7 Gesuche
 
-<sup>1</sup> Einzelkulturbeiträge und die Getreidezulage werden nur auf Gesuch hin ausgerichtet.[^23]
+<sup>1</sup> Einzelkulturbeiträge und die Getreidezulage werden nur auf Gesuch hin ausgerichtet.[^27]
 
-<sup>2</sup> Das Gesuch muss durch den Bewirtschafter oder die Bewirtschafterin eines Betriebs nach Artikel 6 LBV[^24] oder einer Betriebsgemeinschaft nach Artikel 10 LBV, der oder die den Betrieb am 31. Januar bewirtschaftet an die vom Wohnsitzkanton oder bei juristischen Personen an die vom Sitzkanton bezeichnete Behörde eingereicht werden.
+<sup>2</sup> Das Gesuch muss durch den Bewirtschafter oder die Bewirtschafterin eines Betriebs nach Artikel 6 LBV[^28] oder einer Betriebsgemeinschaft nach Artikel 10 LBV, der oder die den Betrieb am 31. Januar bewirtschaftet an die vom Wohnsitzkanton oder bei juristischen Personen an die vom Sitzkanton bezeichnete Behörde eingereicht werden.
 
 <sup>3</sup>
 
 Das Gesuch muss insbesondere folgende Angaben enthalten:
 
-- a.[^25] die Kulturen nach Artikel 1 oder 4, für die Beiträge oder die Zulage beantragt werden;
-- b. die voraussichtlichen Betriebs- und Strukturdaten am 1. Mai nach der Verordnung vom vom 23. Oktober 2013[^26] über Informationssysteme im Bereich der Landwirtschaft;
+- a.[^29] die Kulturen nach Artikel 1 oder 4, für die Beiträge oder die Zulage beantragt werden;
+- b. die voraussichtlichen Betriebs- und Strukturdaten am 1. Mai nach der Verordnung vom vom 23. Oktober 2013[^30] über Informationssysteme im Bereich der Landwirtschaft;
 - c. Flächenänderungen, die Adresse der davon betroffenen Betriebe sowie die bisherigen und die neuen Bewirtschafter und Bewirtschafterinnen;
 - d. die für angestammte Flächen in der ausländischen Grenzzone für das Vorjahr erhaltenen Direktzahlungen der EU.
 
@@ -160,36 +160,36 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 Der Kanton bestimmt:
 
 - a. ob das Gesuch in Papierform oder elektronisch einzureichen ist;
-- b.[^27] ob Gesuche, die elektronisch eingereicht werden, mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^28] über die elektronische Signatur versehen werden können.
+- b.[^31] ob Gesuche, die elektronisch eingereicht werden, mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^32] über die elektronische Signatur versehen werden können.
 
-###### Art. 8[^29] Gesuchstermine und Fristen
+###### Art. 8[^33] Gesuchstermine und Fristen
 
-<sup>1</sup> Das Gesuch für Einzelkulturbeiträge und die Getreidezulage ist bei der vom zuständigen Kanton bezeichneten Behörde zwischen dem 15. Januar und dem 15. März einzureichen. Der Kanton kann die Frist bei Anpassungen der Informatiksysteme oder in anderen besonderen Situationen bis zum 1. Mai verlängern.[^30]
+<sup>1</sup> Das Gesuch für Einzelkulturbeiträge und die Getreidezulage ist bei der vom zuständigen Kanton bezeichneten Behörde zwischen dem 15. Januar und dem 15. März einzureichen. Der Kanton kann die Frist bei Anpassungen der Informatiksysteme oder in anderen besonderen Situationen bis zum 1. Mai verlängern.[^34]
 
 <sup>2</sup> Der Kanton kann innerhalb der Frist nach Absatz 1 einen Gesuchstermin festlegen.
 
-###### Art. 9 Änderungen des Gesuchs[^31]
+###### Art. 9 Änderungen des Gesuchs[^35]
 
 <sup>1</sup> Der Bewirtschafter oder die Bewirtschafterin hat der vom zuständigen Kanton bezeichneten Behörde schriftlich zu melden, wenn sich nach der Gesuchseinreichung herausstellt, dass die Angaben im Gesuch geändert werden müssen. Die Meldung hat vor den Anpassungen der Bewirtschaftung zu erfolgen.
 
-<sup>1bis</sup> …[^32]
+<sup>1bis</sup> …[^36]
 
-<sup>2</sup> Nachträgliche Veränderungen von Flächen und Hauptkulturen sowie Bewirtschafterwechsel sind bis zum 1. Mai zu melden.[^33]
+<sup>2</sup> Nachträgliche Veränderungen von Flächen und Hauptkulturen sowie Bewirtschafterwechsel sind bis zum 1. Mai zu melden.[^37]
 
 <sup>3</sup>
 
 Kann der Bewirtschafter oder die Bewirtschafterin die Anforderungen für Einzelkulturbeiträge und die Getreidezulage, die er oder sie im Gesuch beantragt hat, nicht erfüllen, so hat er oder sie dies umgehend der zuständigen kantonalen Stelle zu melden. Die Meldung wird berücksichtigt, wenn sie spätestens erfolgt:
 
 - a. am Tag vor Erhalt der Ankündigung einer Kontrolle;
-- b. am Tag vor der Kontrolle bei unangekündigten Kontrollen.[^34]
+- b. am Tag vor der Kontrolle bei unangekündigten Kontrollen.[^38]
 
 ###### Art. 10 Festsetzung der Beiträge
 
-<sup>1</sup> Der Kanton überprüft die Beitrags- oder Zulagenberechtigung und setzt die Beiträge oder die Zulage aufgrund der erhobenen Daten fest.[^35]
+<sup>1</sup> Der Kanton überprüft die Beitrags- oder Zulagenberechtigung und setzt die Beiträge oder die Zulage aufgrund der erhobenen Daten fest.[^39]
 
 <sup>2</sup> Der Kanton erfasst die Angaben zu Betrieb, Bewirtschafter und Bewirtschafterinnen, Flächen und Kulturen zwischen dem 15. Januar und 28. Februar. Die Kantone erfassen Änderungen bis zum 1. Mai.
 
-###### Art. 11[^36] Auszahlung der Beiträge und der Zulage an die Bewirtschafter und Bewirtschafterinnen
+###### Art. 11[^40] Auszahlung der Beiträge und der Zulage an die Bewirtschafter und Bewirtschafterinnen
 
 <sup>1</sup>
 
@@ -200,7 +200,7 @@ Der Kanton zahlt die Beiträge und die Zulage wie folgt aus:
 
 <sup>2</sup> Beiträge und Zulagen, die nicht zugestellt werden können, verfallen nach fünf Jahren. Der Kanton muss sie dem Bundesamt für Landwirtschaft (BLW) zurückerstatten.
 
-###### Art. 12[^37] Überweisung der Beiträge und der Zulage an den Kanton
+###### Art. 12[^41] Überweisung der Beiträge und der Zulage an den Kanton
 
 <sup>1</sup> Der Kanton übermittelt dem BLW die für die Zulage berechtigte Fläche bis am 15. Oktober.
 
@@ -236,11 +236,11 @@ Er fordert den entsprechenden Gesamtbetrag beim BLW an:
 
 <sup>1</sup> Der Kanton überprüft die Angaben der Bewirtschafter und Bewirtschafterinnen, kontrolliert die Bewirtschaftungsart und beurteilt vor der Ernte den Stand der Kulturen.
 
-<sup>2</sup> Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verordnung vom 31. Oktober 2018[^38] über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.[^39]
+<sup>2</sup> Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verordnung vom 31. Oktober 2018[^42] über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.[^43]
 
 <sup>3</sup> Die Kontrollen werden teilweise ohne Voranmeldung durchgeführt.
 
-###### Art. 15[^40] Beizug Dritter
+###### Art. 15[^44] Beizug Dritter
 
 Der Kanton kann die nach Artikel 14 erforderlichen Arbeiten delegieren. Er regelt die Abgeltung der delegierten Arbeiten und überwacht die Kontrolltätigkeit stichprobenmässig.
 
@@ -248,23 +248,23 @@ Der Kanton kann die nach Artikel 14 erforderlichen Arbeiten delegieren. Er regel
 
 <sup>1</sup> Stellt die Kontrollstelle bei der Kontrolle falsche Flächenangaben, einen unbefriedigenden Stand der Kulturen oder das Nichteinhalten der gemeldeten Bewirtschaftungs- oder Verwendungsart fest oder werden ihr entsprechende Tatbestände von den Abnehmern gemeldet, so gibt sie dem Bewirtschafter oder der Bewirtschafterin unverzüglich davon Kenntnis.
 
-<sup>2</sup> und <sup>3</sup> …[^41]
+<sup>2</sup> und <sup>3</sup> …[^45]
 
 ###### Art. 17 Erfassung und Bericht
 
 <sup>1</sup> Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im zentralen Informationssystem nach Artikel 165*d* des Landwirtschaftsgesetzes vom 29. April 1998 erfasst oder dahin übermittelt werden.
 
-<sup>2</sup> Der Kanton erstellt jährlich nach Vorgabe des BLW einen Bericht über seine Überwachungstätigkeit nach Artikel 15.[^42]
+<sup>2</sup> Der Kanton erstellt jährlich nach Vorgabe des BLW einen Bericht über seine Überwachungstätigkeit nach Artikel 15.[^46]
 
 # 5. Abschnitt: Verwaltungssanktionen
 
-###### Art. 18[^43] Kürzung und Verweigerung der Beiträge oder der Zulage
+###### Art. 18[^47] Kürzung und Verweigerung der Beiträge oder der Zulage
 
 <sup>1</sup> Die Kantone kürzen oder verweigern die Beiträge oder die Zulage gemäss Anhang.
 
 <sup>2</sup> Sie erstellen jährlich einen Bericht über die von ihnen verfügten Kürzungen und Verweigerungen von Beiträgen oder Zulagen. Die vollständige Erfassung im zentralen Informationssystem für Kontrolldaten nach Artikel 165*d* des Landwirtschaftsgesetzes vom 29. April 1998 gilt als Bericht.
 
-###### Art. 19[^44] Höhere Gewalt
+###### Art. 19[^48] Höhere Gewalt
 
 <sup>1</sup> Werden aufgrund höherer Gewalt Anforderungen des ökologischen Leistungsnachweises nicht erfüllt oder wird das Gesuch aufgrund höherer Gewalt verspätet eingereicht, so kann der Kanton auf die Kürzung oder Verweigerung der Einzelkulturbeiträge verzichten.
 
@@ -280,7 +280,7 @@ Als höhere Gewalt gelten insbesondere:
 
 <sup>4</sup> Die Kantone regeln das Verfahren.
 
-###### Art. 20–24[^45]
+###### Art. 20–24[^49]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -292,11 +292,11 @@ Als höhere Gewalt gelten insbesondere:
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Ackerbaubeitragsverordnung vom 7. Dezember 1998[^46] wird aufgehoben.
+Die Ackerbaubeitragsverordnung vom 7. Dezember 1998[^50] wird aufgehoben.
 
 ###### Art. 27 Übergangsbestimmungen
 
-<sup>1</sup> Für die Fristen der Datenerhebung und die Stichtage im Jahr 2014 gelten die Bestimmungen der Ackerbaubeitragsverordnung vom 7. Dezember 1998[^47].
+<sup>1</sup> Für die Fristen der Datenerhebung und die Stichtage im Jahr 2014 gelten die Bestimmungen der Ackerbaubeitragsverordnung vom 7. Dezember 1998[^51].
 
 <sup>2</sup> Bei Personengesellschaften, die im Jahr 2013 Beiträge nach der Ackerbaubeitragsverordnung vom 7. Dezember 1998 erhalten haben, ist bis Ende 2015 das Alter des jüngsten Bewirtschafters oder der jüngsten Bewirtschafterin massgebend.
 
@@ -325,7 +325,7 @@ Anhang
 
 ## 2 Kürzungen der Beiträge und der Zulage
 
-- 2.1 Die Bestimmungen nach Anhang 8 Ziffern 2.2.1–2.2.6 DZV[^48] sind anwendbar, soweit die Kürzungen nicht oder nicht vollständig bei den Direktzahlungen vorgenommen werden können. Betragen die Punkte aus Wiederholungsfällen nach Anhang 8 Ziffer 2.2 oder 2.3 DZV 110 oder mehr, so werden im Beitragsjahr keine Einzelkulturbeiträge und keine Getreidezulage ausgerichtet.
+- 2.1 Die Bestimmungen nach Anhang 8 Ziffern 2.2.1–2.2.6 DZV[^52] sind anwendbar, soweit die Kürzungen nicht oder nicht vollständig bei den Direktzahlungen vorgenommen werden können. Betragen die Punkte aus Wiederholungsfällen nach Anhang 8 Ziffer 2.2 oder 2.3 DZV 110 oder mehr, so werden im Beitragsjahr keine Einzelkulturbeiträge und keine Getreidezulage ausgerichtet.
 - 2.2 Die Bestimmungen nach Anhang 8 Ziffern 2.11.1, 2.11.2 und 2.11.4 DZV sind anwendbar. Die Kürzung beträgt beim erstmaligen Verstoss 500 Franken. Ab dem ersten Wiederholungsfall beträgt die Kürzung 25 Prozent der gesamten Einzelkultur-beiträge und Zulagen, jedoch maximal 3000 Franken.
 - 2.3 Die Kürzungen nach den Ziffern 2.4–2.8 erfolgen mit Abzügen von Pauschalbeträgen, von Beträgen pro Einheit, eines Prozentsatzes der betreffenden Einzelkulturbeiträge oder der Getreidezulage oder eines Prozentsatzes aller Einzelkulturbeiträge und Zulagen. Werden Angaben nach den Ziffern 2.5, 2.6 und 2.8 korrigiert, so erfolgt die Auszahlung der Beiträge oder der Zulage nach den richtigen Angaben.
 - 2.4 Gesuchseinreichung
@@ -361,55 +361,59 @@ Anhang
 
 | Mangel beim Kontrollpunkt |  | Kürzung |
 |---|---|---|
-| a. Fläche wird nicht vom Betrieb bewirtschaftet. Rechnung und Gefahr für die Fläche liegt nicht beim Betrieb <br>(Art. 16 LBV[^49]) | Betrieb hat Fläche einem anderen Bewirtschafter zur Verfügung gestellt (entgeltlich oder unentgeltlich) | Korrektur auf richtige Angabe und zusätzlich 500 Fr./ha der betroffenen Fläche |
+| a. Fläche wird nicht vom Betrieb bewirtschaftet. Rechnung und Gefahr für die Fläche liegt nicht beim Betrieb <br>(Art. 16 LBV[^53]) | Betrieb hat Fläche einem anderen Bewirtschafter zur Verfügung gestellt (entgeltlich oder unentgeltlich) | Korrektur auf richtige Angabe und zusätzlich 500 Fr./ha der betroffenen Fläche |
 | b. Flächen sind nicht sachgerecht bewirtschaftet (Art. 16 LBV) | Fläche ist nicht bewirtschaftet, stark verunkrautet oder vergandet | Ausschluss der Fläche aus der LN, keine Beiträge oder keine Zulage auf dieser Fläche |
 
 [^1]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
 [^2]: SR 910.1
 [^3]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
 [^4]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^5]: SR 910.91
-[^6]: SR 910.13
-[^7]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
-[^8]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
-[^9]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
-[^10]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
-[^11]: SR 910.13
-[^12]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^13]: SR 910.91
+[^5]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 752).
+[^6]: SR 910.91
+[^7]: SR 910.13
+[^8]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022 (AS 2022 86). Fassung gemäss Anhang Ziff. 2 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^9]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 752).
+[^10]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
+[^11]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 752).
+[^12]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
+[^13]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022, in Kraft vom 1. März 2022 bis zum 31. Dez. 2026 (AS 2022 86).
 [^14]: SR 910.13
-[^15]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^16]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^17]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^18]: SR 910.13
-[^19]: SR 910.91
-[^20]: Die Software für die landwirtschaftliche Betriebsplanung «ART-Arbeitsvoranschlag» ist abrufbar unter www.arbeitsvoranschlag.ch.
-[^21]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^22]: SR 916.151.1
-[^23]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^24]: SR 910.91
-[^25]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^26]: SR 919.117.71
-[^27]: Fassung gemäss Anhang Ziff. II 10 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^28]: SR 943.03
-[^29]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
-[^30]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
-[^32]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3963). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6079).
+[^15]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^16]: SR 910.91
+[^17]: SR 910.13
+[^18]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^19]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^20]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^21]: SR 910.13
+[^22]: SR 910.91
+[^23]: Die Software für die landwirtschaftliche Betriebsplanung «ART-Arbeitsvoranschlag» ist abrufbar unter www.arbeitsvoranschlag.ch.
+[^24]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^25]: SR 916.151.1
+[^26]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 752).
+[^27]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^28]: SR 910.91
+[^29]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^30]: SR 919.117.71
+[^31]: Fassung gemäss Anhang Ziff. II 10 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^32]: SR 943.03
 [^33]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
-[^34]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6079). Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^35]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^36]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^37]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^38]: SR 910.15
-[^39]: Fassung gemäss Anhang 2 Ziff. 3 der V vom 31. Okt. 2018 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2020 (AS 2018 4171).
-[^40]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
-[^41]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6079).
-[^42]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
-[^43]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
-[^44]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3963).
-[^45]: Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3963).
-[^46]: [AS 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175, 2008 3809 5821, 2009 2575 Ziff. II 2, 2010 5855 Ziff. II 2, 2011 5297 Anhang 2 Ziff. 5]
-[^47]: [AS 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175, 2008 3809 5821, 2009 2575 Ziff. II 2, 2010 5855 Ziff. II 2, 2011 5297 Anhang 2 Ziff. 5]
-[^48]: SR 910.13
-[^49]: SR 910.91
+[^34]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^35]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
+[^36]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3963). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6079).
+[^37]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
+[^38]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6079). Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^39]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^40]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^41]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^42]: SR 910.15
+[^43]: Fassung gemäss Anhang 2 Ziff. 3 der V vom 31. Okt. 2018 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2020 (AS 2018 4171).
+[^44]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
+[^45]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6079).
+[^46]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6079).
+[^47]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3943).
+[^48]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3963).
+[^49]: Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3963).
+[^50]: [AS 1999 393, 1698; 2001 250, 2507; 2003 5345; 2006 885, 4829; 2007 6175; 2008 3809, 5821; 2009 2575 Ziff. II 2; 2010 5855 Ziff. II 2; 2011 5297 Anhang 2 Ziff. 5]
+[^51]: [AS 1999 393, 1698; 2001 250, 2507; 2003 5345; 2006 885, 4829; 2007 6175; 2008 3809, 5821; 2009 2575 Ziff. II 2; 2010 5855 Ziff. II 2; 2011 5297 Anhang 2 Ziff. 5]
+[^52]: SR 910.13
+[^53]: SR 910.91
