@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.04"
 title: "Règlement relatif aux prestations complémentaires familiales"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218731/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31906"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 1er janvier 2023
 
 Règlement relatif aux prestations
 complémentaires familiales
@@ -67,19 +67,18 @@ d'enfants et de soutien scolaire est une prestation en nature au sens de la loi 
 droit des assurances sociales, du 6 octobre 2000.
 
 Chapitre II
-Art. 5
 
 Conditions personnelles
 
+Art. 5
 Principe
-
+1 Dans une famille monoparentale, les conditions personnelles doivent être remplies par le parent qui demande
+les prestations.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
-1 Dans une famille monoparentale, les conditions personnelles doivent être remplies par le parent qui demande
-
-les prestations.
 2 Dans une famille biparentale, les conditions personnelles doivent être remplies par l'un ou l'autre des parents
+
 du groupe familial.
 3 Lorsque deux parents exercent la garde partagée au sens de l'article 36C, alinéa 4, de la loi, les prestations
 doivent être demandées individuellement par chacun des parents, qui est traité comme une famille
@@ -136,15 +135,14 @@ Taux d'activité
 40 heures de travail par semaine.
 2 Pour un contrat de travail de durée indéterminée, le taux d'activité en vigueur au moment du dépôt de la
 demande de prestations est déterminant.
-
+3 Pour un contrat de travail de durée déterminée, lorsque les taux d'activité lucrative prévus à l'article 36A, alinéa
+4, de la loi ne sont pas réalisés au moment du dépôt de la demande, le taux d'activité annualisé réalisé au cours
+des 6 mois qui précèdent la demande de prestations est pris en compte.
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
-3 Pour un contrat de travail de durée déterminée, lorsque les taux d'activité lucrative prévus à l'article 36A, alinéa
-
-4, de la loi ne sont pas réalisés au moment du dépôt de la demande, le taux d'activité annualisé réalisé au cours
-des 6 mois qui précèdent la demande de prestations est pris en compte.
 4 Le taux d'activité déterminé en vertu de l'alinéa 3 est valable jusqu'à l'échéance fixée dans le contrat de travail
+
 en vigueur au moment du dépôt de la demande. Dès l'entrée en vigueur d'un nouveau contrat de travail de
 durée déterminée, le taux est recalculé en application de l'alinéa 3.
 Art. 12
@@ -204,13 +202,13 @@ b) le père seul faisant ménage commun avec un enfant de moins d'un an qui aura
 l'article 4 de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005.
 3 Si les conditions de l'alinéa 2 ne sont pas remplies, le service détermine si la condition du taux d'activité de
 l'article 36A, alinéa 4, de la loi est remplie, en se fondant sur les 6 mois qui précèdent la naissance de l'enfant.
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
 Art. 17
 
 Gain hypothétique en cas d'augmentation du revenu de l'activité lucrative sans modification
 du taux d'activité
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
 En application de l'article 36E, alinéa 4, de la loi, en cas d'augmentation du revenu de l'activité lucrative d'un
 bénéficiaire de prestations, sans modification du taux d'activité, le gain hypothétique est déterminé sur la base
 du salaire avant ladite augmentation, pour une durée de 12 mois.
@@ -243,7 +241,7 @@ b) un montant équivalent aux allocations de formation professionnelle lorsqu'un
 Art. 20
 Montants destinés à couvrir les besoins vitaux
 1 En application de l’article 36B de la loi, le revenu minimum cantonal d’aide sociale garanti s’élève à
-26 087 francs par année.(6)
+26 739 francs par année.(7)
 2 Ce montant est multiplié par :
 a) 1,53 pour 2 personnes;
 b) 1,86 pour 3 personnes;
@@ -271,10 +269,10 @@ dans les structures d'accueil reconnues, tels que :
 a) les familles d'accueil à la journée;
 b) les garderies ou jardins d'enfants;
 c) les crèches familiales;
+d) les crèches et autres lieux d'accueil agréés;
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
-d) les crèches et autres lieux d'accueil agréés;
 e) les frais d'animation parascolaire, y compris les repas, après réception de la décision de réduction accordée
 par l'organisme chargé du parascolaire;
 f) les camps de vacances, à concurrence de 500 francs par année et par enfant.
@@ -393,6 +391,7 @@ Modifications :
 4. n.t. : 20/1
 5. n.t. : 27/1
 6. n.t. : 20/1
+7. n.t. : 20/1
 
 Date
 d'adoption
@@ -414,10 +413,12 @@ vigueur
 21.11.2018
 04.12.2019
 09.12.2020
+07.12.2022
 
 01.01.2015
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2023
 
 Source SILGENEVE PUBLIC, 6
