@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 18 novembre 2020 (Stato 1° gennaio 2023)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -69,9 +69,9 @@ Le gamme di frequenze a disposizione dei titolari di un certificato di capacità
 | Ubicazione | Aggiunta per<br>radiotelefonia | Aggiunta per<br>telegrafia Morse |
 |---|---|---|
 | Veicolo terrestre o battello <br>della navigazione interna | «mobile» | «/M» |
-| Nave | ««maritime mobile» | «/MM» |
-| Aeromobile | ««aeronautical mobile» | «/AM» |
-| Altro luogo | ««portable» | «/P» |
+| Nave | «maritime mobile» | «/MM» |
+| Aeromobile | «aeronautical mobile» | «/AM» |
+| Altro luogo | «portable» | «/P» |
 
 <sup>2</sup> Il titolare può utilizzare altre aggiunte se sono necessarie per l’esercizio e se sono separate dall’indicativo di chiamata con un trattino o una barra.
 
@@ -79,8 +79,8 @@ Le gamme di frequenze a disposizione dei titolari di un certificato di capacità
 
 Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenstein, il titolare di uno dei seguenti certificati di capacità deve anteporre al suo indicativo di chiamata l’aggiunta seguente:
 
-- a. certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numeri 1–3 OUS: «HBØ/» (HB zero barra);
-- b. certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numero 4 OUS: «HBØ/» (HB zero Yankee barra).
+- a. certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numeri 1–3 OUS: «HBØ/» (HB zero barra obliqua);
+- b. certificati di capacità di cui all’articolo 44 capoverso 1 lettera a numero 4 OUS: «HBØY/» (HB zero Yankee barra obliqua).
 
 # Sezione 4: Esami per operatori delle radiocomunicazioni
 
@@ -92,7 +92,7 @@ Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenste
 
 <sup>3</sup> All’esame è necessario portare con sé un documento personale ufficiale e una foto passaporto per il certificato di capacità di cui all’articolo 51 capoverso 1 lettere a–e OUS.
 
-<sup>4</sup> Gli apparecchi e i simulatori per effettuare gli esami pratici per l’ottenimento dei certificati di capacità di cui all’articolo 51 capoverso 1 lettere a e b OUS sono messi a disposizione dall’UFCOM.
+<sup>4</sup> Gli apparecchi e i simulatori per effettuare gli esami pratici per l’ottenimento dei certificati di capacità di cui all’articolo 1 capoverso 1 lettere a e b OUS sono messi a disposizione dall’UFCOM.
 
 <sup>5</sup> Gli esami non sono pubblici.
 
@@ -140,9 +140,9 @@ Allegato 1
 
 (art. 1 cpv. 1)
 
-# Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS[^6]
+# Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS<sup>[^6]</sup>
 
-Versione 4 dell’11 novembre 2021
+Versione 5 dell’8 novembre 2022
 
 Allegato 2
 
@@ -210,6 +210,8 @@ Allegato 4
 | 24890,000 | – | 24990,000 kHz | primaria | primaria | 1000 W |
 | 28000,000 | – | 29700,000 kHz | primaria | primaria | 1000 W |
 | 50,000 | – | 52,000 MHz | secondaria<sup>b</sup> | non ammessa | 100 W |
+| 70,000 | – | 70,0375 MHz | secondaria<sup>b</sup> | non ammessa | 25 W ERP<sup>e</sup> |
+| 70,1125 | – | 70,500 MHz | secondaria<sup>b</sup> | non ammessa | 25 W ERP<sup>e</sup> |
 | 144,000 | – | 146,000 MHz | primaria | primaria | 1000 W |
 | 430,000 | – | 435,000 MHz | secondaria<sup>b</sup> | non ammessa | 1000 W |
 | 435,000 | – | 438,000 MHz | primaria | secondaria<sup>b</sup> | 1000 W |
@@ -251,7 +253,7 @@ Allegato 4
 | 3500,000 | – | 3800,000 kHz | secondaria<sup>b</sup> | non ammessa | 100 W |
 | 21000,000 | – | 21450,000 kHz | primaria | primaria | 100 W |
 | 28000,000 | – | 29700,000 kHz | primaria | primaria | 100 W |
-| a La potenza massima è la potenza media che un trasmettitore può erogare al massimo durante un periodo di oscillazione ad alta frequenza nel picco più elevato dell’inviluppo della modulazione (PEP).b Gamma di frequenze a disposizione anche di altri utenti che possono utilizzarla con priorità.c Gamma di frequenze che può essere utilizzata solo dopo la notifica all’UFCOM secondo l’art. 33 cpv. 1 lett. d OUS.d Solo per collegamenti dalla Terra ai satelliti.e Effective Radiated Power.f Effective Isotropically Radiated Power. |  |  |  |  |  |
+| a La potenza massima è la potenza media che un trasmettitore può erogare al massimo durante un periodo di oscillazione ad alta frequenza nel picco più elevato dell’inviluppo della modulazione (PEP). b Gamma di frequenze a disposizione anche di altri utenti che possono utilizzarla con <br>priorità. c Gamma di frequenze che può essere utilizzata solo dopo la notifica all’UFCOM secondo l’art. 33 cpv. 1 lett. d OUS. d Solo per collegamenti dalla Terra ai satelliti. e Effective Radiated Power. f Effective Isotropically Radiated Power. |  |  |  |  |  |
 
 Allegato 5
 
@@ -271,5 +273,5 @@ Allegato 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RU 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Il testo dell’all. 1 è pubblicato nella RU e nella RS mediante rimando (art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali [RS 170.512]). Può essere ordinato gratuitamente presso l’Ufficio federale delle comunicazioni (UFCOM), Sezione KF-FK, rue de l’Avenir 44, casella postale 256, 2501 Bienne oppure consultato all’indirizzo www.ufcom.admin.ch > Frequenze & antenne > Utilizzo delle frequenze con o senza concessioni.
+[^6]: Il contenuto del presente allegato è pubblicato nella RU e nella RS unicamente sotto forma di rinvio. È possibile consultarlo su: https://fedlex.data.admin.ch/eli/oc/2022/671 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di un testo sotto forma di rinvio. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
 [^7]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
