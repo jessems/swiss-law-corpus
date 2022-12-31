@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.211"
 title: "Besondere Studienordnung für den Studiengang Bachelor of Arts in Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/132921/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23682"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ oder auf ein Masterstudium. Es ist durch die Analyse, Entwicklung
 und Anwendung gestalterischer Verfahren zur Umsetzung von Designaufgaben in unterschiedlichen wirtschaftlichen und gesellschaftlichen
 Bereichen geprägt.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 1
 
@@ -121,7 +121,7 @@ bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder
 Krankheit kann eine ausgeschriebene Lehrveranstaltung abgesagt
 werden. Es besteht kein Anspruch auf Ersatz.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 3
 
@@ -209,7 +209,7 @@ der Regel von externen Mentorinnen und Mentoren betreut.
 7 Die Vertiefungsleitung bestimmt für die Durchführung und Bewertung des Diploms eine Prüfungskommission, die nach § 15 Abs. 2
 zusammengesetzt ist.4
 8 Die Diplomarbeiten sind zu dokumentieren und der Vertiefungsleitung einzureichen.
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 5
 
@@ -293,7 +293,7 @@ durchgeführt werden, können durch gleichwertige Module oder durch
 gleichwertige Leistungsnachweise ersetzt werden. Über die Gleichwertigkeit von Ersatzleistungsnachweisen entscheidet die Studiengangsleitung.
 4 Nachbesserungen müssen in Absprache mit der Vertiefungsleitung bis spätestens Ende des nachfolgenden Semesters vorgelegt werden.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 7
 
@@ -374,13 +374,13 @@ G. Diplom
 nachgewiesen und beide Teile der Diplomarbeit mindestens mit dem
 Buchstaben E bewertet wurden.
 2 Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts
-ZFH in Design mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.3
+ZHdK in Design mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.5
 
 H. Schlussbestimmungen
 § 28. 1 Die BSO tritt nach der Genehmigung durch den Fach- Inkrafttreten
 hochschulrat am 1. August 2009 in Kraft.
 
-1. 7. 18 - 101
+1. 1. 23 - 119
 
 9
 
@@ -395,11 +395,13 @@ aufgehoben.
 1
 
 OS 64, 454. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
-LS 414.262.
+Obsolet.
 3 Eingefügt durch B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft
 seit 1. August 2018.
 4 Fassung gemäss B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft
 seit 1. August 2018.
+5 Fassung gemäss B vom 24. August 2022 (OS 77, 577; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
 2
 
 10
