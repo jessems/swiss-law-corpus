@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192723/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Bevorschussung von
 Unterhaltsbeiträgen für unterhaltsberechtigte Kinder *
-Vom 31. Mai 1986 (Stand 1. Januar 2021)
+Vom 31. Mai 1986 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) 1) und
 Art. 51b2) des kantonalen Einführungsgesetzes zum ZGB3)
@@ -40,7 +40,7 @@ Art. 3 *
 Begrenzung
 1. Leistungen
 1
-Die Unterhaltsbeiträge werden höchstens bis zum Betrag von 730 Franken je Kind
+Die Unterhaltsbeiträge werden höchstens bis zum Betrag von 764 Franken je Kind
 und Monat bevorschusst. *
 1)
 2)
@@ -65,15 +65,16 @@ Art. 4
 Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht nur soweit, als
 zusammen mit den bevorschussten Unterhaltsbeiträgen folgende Einkommensgrenzen nicht überschritten werden: *
 a) * beim nicht verpflichteten alleinstehenden Elternteil ein jährliches Einkommen
-von 43 823 Franken zuzüglich 7304 Franken für jedes weitere unterhaltsberechtigte Kind;
-b) * beim nicht verpflichteten verheirateten oder in eheähnlichem Verhältnis lebenden Elternteil ein unter Einschluss des Einkommens des Partners jährliches
-Nettoeinkommen von 58 430 Franken zuzüglich 7304 Franken für jedes weitere unterhaltsberechtigte Kind;
-c) * beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 608 Franken.
+von 45 817 Franken zuzüglich 7636 Franken für jedes weitere unterhaltsberechtigte Kind;
+b) * beim nicht verpflichteten verheirateten oder in eheähnlichem Verhältnis
+lebenden Elternteil ein unter Einschluss des Einkommens des Partners jährliches Nettoeinkommen von 61 090 Franken zuzüglich 7636 Franken für jedes
+weitere unterhaltsberechtigte Kind;
+c) * beim Halbwaisenkind ein jährliches Nettoeinkommen von 15 272 Franken.
 2
 Hat der nichtverpflichtete Elternteil oder sein Partner den Unterhalt für Kinder zu
 erbringen, die sich nicht unter seiner Obhut befinden, so erhöht sich die Einkommensgrenze um den Betrag der effektiven Unterhaltszahlungen.
 3
-Der den Freibetrag von 73 038 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet. *
+Der den Freibetrag von 76 362 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet. *
 Art. 5 *
 3. Bemessungsgrundlagen
 1
@@ -81,7 +82,7 @@ Als massgebendes Nettoeinkommen gelten sämtliche einmaligen und wiederkehrenden
 Liegenschaft, vermindert um die Aufwendungen, die mit der Einkommenserzielung
 in direktem Zusammenhang stehen (Gewinnungskosten, Kinderbetreuungskosten,
 Berufsauslagen im Rahmen des Steuerrechts etc.) sowie um alle gemäss kantonalem
-Steuerrecht1) abzugsfähigen Leistungen an Sozialversicherungen.
+Steuerrecht6) abzugsfähigen Leistungen an Sozialversicherungen.
 2
 Als massgebendes Nettovermögen gilt das gesamte bewegliche und unbewegliche
 Vermögen nach Abzug der Schulden.
@@ -96,7 +97,7 @@ Art. 6
 Die Ansätze gemäss Artikel 3 und 4 sind von der Regierung alle zwei Jahre auf
 Jahresbeginn der Veränderung des Landesindexes der Konsumentenpreise anzupassen.
 
-1)
+6)
 
 2
 
@@ -116,7 +117,8 @@ die erforderlichen Auskünfte vorenthalten werden;
 d)
 das Kind sich dauernd im Ausland aufhält;
 e)
-der Alimentenschuldner sich dauernd im Ausland aufhält, sofern das Kind keine Niederlassungsbewilligung besitzt.
+der Alimentenschuldner sich dauernd im Ausland aufhält, sofern das Kind
+keine Niederlassungsbewilligung besitzt.
 Art. 8
 
 Gesuch
@@ -177,9 +179,9 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1987 in Kraft.
 2
-Auf diesen Zeitpunkt wird die Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unmündige Kinder vom 27. September 19771) aufgehoben.
+Auf diesen Zeitpunkt wird die Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unmündige Kinder vom 27. September 19777) aufgehoben.
 
-1)
+7)
 
 4
 
@@ -217,6 +219,11 @@ Beschluss
 15.12.2020
 15.12.2020
 15.12.2020
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 
 Inkrafttreten
 01.01.1987
@@ -247,6 +254,11 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -277,6 +289,11 @@ Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, c)
 Art. 4 Abs. 3
+Art. 3 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 3
 
 Änderung
 Erstfassung
@@ -288,6 +305,11 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -326,6 +348,11 @@ AGS Fundstelle
 2020-068
 2020-068
 2020-068
+2022-050
+2022-050
+2022-050
+2022-050
+2022-050
 
 5
 
@@ -340,11 +367,14 @@ Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
@@ -353,6 +383,8 @@ Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
@@ -372,23 +404,28 @@ Beschluss
 22.12.2016
 18.12.2018
 15.12.2020
+20.12.2022
 21.12.2010
 15.01.2013
 22.12.2016
 18.12.2018
 15.12.2020
+20.12.2022
 15.01.2013
 22.12.2016
 18.12.2018
 15.12.2020
+20.12.2022
 15.01.2013
 22.12.2016
 18.12.2018
 15.12.2020
+20.12.2022
 15.01.2013
 22.12.2016
 18.12.2018
 15.12.2020
+20.12.2022
 29.11.1995
 29.11.1995
 06.12.2006
@@ -402,23 +439,28 @@ Inkrafttreten
 01.01.2017
 01.01.2019
 01.01.2021
+01.01.2023
 01.01.2011
 01.01.2013
 01.01.2017
 01.01.2019
 01.01.2021
+01.01.2023
 01.01.2013
 01.01.2017
 01.01.2019
 01.01.2021
+01.01.2023
 01.01.2013
 01.01.2017
 01.01.2019
 01.01.2021
+01.01.2023
 01.01.2013
 01.01.2017
 01.01.2019
 01.01.2021
+01.01.2023
 01.01.1996
 01.01.1996
 01.04.2007
@@ -449,6 +491,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -458,17 +505,22 @@ AGS Fundstelle
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2007, 1028
 2006, 4266
