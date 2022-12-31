@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/222254/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. April 2022)
+Vom 8. Juni 2000 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -48,8 +48,8 @@ Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft *
 1
 Für die Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft bestimmt deren Anstellungsbehörde den Inhalt und das Verfahren der Anlobung. *
 
-1) GS 29.276, SGS 100
-2) GS 32.1008, SGS 150
+1) SGS 100
+2) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -486,7 +486,7 @@ auf eine Erziehungszulage, maximal in der Höhe von zusammen einer Zulage
 für ein 100-%-Pensum. Details der Aufteilung regelt die Verordnung.
 4
 
-§ 29a * Meldepflicht3)
+§ 29a * Meldepflicht
 1
 Tatsachen, die einen Anspruch auf Familien- oder Erziehungszulagen begründen, verändern oder erlöschen lassen, sind der Anstellungsbehörde unverzüglich zu melden.
 2.4.4 Weitere Zulagen
@@ -520,8 +520,6 @@ a.
 Flugreisen ins Ausland: effektive Kosten der günstigsten Flugverbindung;
 b.
 Bahnreisen ins Ausland: effektive Kosten für Fahrten der 1. Klasse;
-
-3) Ergänzung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -729,7 +727,7 @@ C 6 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für jede
 weitere Stunde.
 1bis
 Die Einzelrichterinnen und Einzelrichter gemäss § 3 Abs. 2 des kantonalen
-Gesetzes vom 20. Mai 19964) über die Zwangsmassnahmen im Ausländerrecht
+Gesetzes vom 20. Mai 19963) über die Zwangsmassnahmen im Ausländerrecht
 erhalten pro Fall eine pauschale Vergütung gemäss Anhang II Ziff. 2 Ansatz
 C 3. *
 2
@@ -758,7 +756,7 @@ Sitzung, besteht ein Anspruch auf einen Zuschlag von 200 % des Sitzungsgeldes. *
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme aufzuteilen.
 
-4) GS 32.581, SGS 112
+3) SGS 112
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -948,7 +946,7 @@ Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter fi
 Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 1
 Die Sicherung der Mitarbeiterinnen und Mitarbeiter gegen die wirtschaftlichen
-Folgen von Alter, Invalidität und Tod wird im Dekret vom 16. Mai 2013 5) über
+Folgen von Alter, Invalidität und Tod wird im Dekret vom 16. Mai 2013 4) über
 die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (Pensionskassendekret) und im entsprechenden Vorsorgereglement der Basellandschaftlichen Pensionskasse geregelt. *
 § 50a *
 
@@ -959,7 +957,7 @@ Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 …*
 1
 
-5) GS 38.0281, SGS 834.1
+4) SGS 834.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1198,8 +1196,8 @@ Der Besitzstand bezüglich Lohnklasse und Dienstalterszulage (Erfahrungszulage) 
 Regelung einen tieferen Lohn erhalten, gewahrt.
 2
 Vorbehalten bleibt die richtige Einreihung gemäss den Bestimmungen des
-Dekrets vom 5. Februar 19986) zum Personalgesetz.
-6) GS 33.17
+Dekrets vom 5. Februar 19985) zum Personalgesetz.
+5) GS 33.17
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1276,14 +1274,14 @@ das bisherige Lohnsystem. Für ihren Verweis auf das am 14. Februar 2019 geände
 § 78
 Aufhebung bisherigen Rechtes
 1
-Das Dekret vom 5. Februar 1998 7) zum Personalgesetz (Personaldekret) wird
+Das Dekret vom 5. Februar 1998 6) zum Personalgesetz (Personaldekret) wird
 unter Vorbehalt von § 78 Abs. 2 aufgehoben.
 2
 Für Lehrpersonen bleiben die folgenden Paragraphen des Personaldekrets
 bis zum Schuljahresbeginn 2001/2002 in Kraft: § 8 Abs. 2 und 4, § 9, § 10,
 § 11 und § 15.
 3
-§ 32 Abs. 1–3 des Dekrets vom 3. Dezember 19798) zum Schulgesetz werden
+§ 32 Abs. 1–3 des Dekrets vom 3. Dezember 19797) zum Schulgesetz werden
 per Schuljahresbeginn 2001/2002 unter dem Vorbehalt von § 79 Abs 2–4 aufgehoben
 § 79
 Inkrafttreten
@@ -1301,8 +1299,8 @@ Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt. *
 5
 Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 § 78 Abs. 3 angeführten Bestimmungen wieder in Kraft.
-7) GS 33.17, SGS 150.1
-8) GS 27.245, SGS 640.1
+6) GS 33.17
+7) GS 27.245
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1325,8 +1323,8 @@ GS 33.1248
 
 27
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1723,7 +1721,7 @@ GS 33.1248
 150.1
 
 28
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2150,7 +2148,7 @@ GS 33.1248
 150.1
 
 29
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2577,7 +2575,7 @@ GS 33.1248
 150.1
 
 30
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3004,7 +3002,7 @@ GS 33.1248
 150.1
 
 31
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3114,6 +3112,36 @@ Inhalt geändert
 
 GS 2022.010
 
+01.12.2022
+
+01.01.2023
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2023.004
+
+01.12.2022
+
+01.01.2023
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2023.004
+
+01.12.2022
+
+01.01.2023
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2023.031
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -3125,7 +3153,7 @@ GS 33.1248
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3522,7 +3550,7 @@ GS 33.1248
 33
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3949,7 +3977,7 @@ GS 33.1248
 34
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4376,7 +4404,7 @@ GS 33.1248
 35
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4724,6 +4752,26 @@ Name und Inhalt geändert
 
 GS 2022.011
 
+Anhang 2
+
+01.12.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+GS 2023.004
+
+Anhang 2
+
+01.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2023.031
+
 Anhang 3
 
 17.06.2010
@@ -4774,6 +4822,23 @@ Inhalt geändert
 
 GS 2014.127
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 3
 
 22.10.2015
@@ -4793,23 +4858,6 @@ Anhang 3
 Inhalt geändert
 
 GS 2016.017
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-36
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang 3
 
@@ -4910,6 +4958,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2022.010
+
+Anhang 3
+
+01.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2023.004
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -5588,7 +5646,7 @@ LB von bis
 
 1
 
-Lohntabelle 2022
+Lohntabelle 2023
 Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
@@ -5606,6 +5664,7 @@ Gewährter Teuerungsausgleich
 2020
 2021
 2022
+2023
 
 (interner Lohnindex, 2015 = 100)
 
@@ -5617,6 +5676,7 @@ Gewährter Teuerungsausgleich
 0.50%
 0.00%
 0.05%
+2.50%
 
 100.00
 100.00
@@ -5626,6 +5686,7 @@ Gewährter Teuerungsausgleich
 101.91
 101.91
 101.96
+104.51
 
 Berechnungsgrundlage
 Jahresstunden
@@ -5639,17 +5700,11 @@ x
 
 2'192.4 Stunden
 
-2'192.4 Jahresstunden
-
-:
+2'192.4 Jahresstunden :
 
 12 Monate
 
 182.7 Stunden
-
-8.4 Stunden
-
-x
 
 5 Tage
 
@@ -5659,9 +5714,15 @@ Stunden pro Woche
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2022
+8.4 Stunden
 
-Lohntabelle 2022
+x
+
+Seite 1
+
+Januar 2023
+
+Lohntabelle 2023
 
 (Jahreslohn inkl. 13. Monatslohn)
 
@@ -5669,283 +5730,288 @@ Lohnband
 
 Minimum
 
-Funktionslohn Maximum
-Erfahrungswert 1
+Funktionslohn
 
-Erfahrungswert 27
+Maximum
 
 1
 
-172'114.15
+177'277.75
 
-195'915.20
+201'792.50
 
-264'734.60
+272'676.95
 
 2
 
-162'820.45
+167'705.20
 
-185'290.30
+190'849.10
 
-251'005.30
+258'535.55
 
 3
 
-153'522.20
+158'128.10
 
-174'666.05
+179'906.35
 
-237'280.55
+244'398.70
 
 4
 
-144'227.85
+148'554.90
 
-164'039.85
+168'961.00
 
-223'557.75
+230'264.45
 
 5
 
-134'925.70
+138'973.25
 
-153'413.00
+158'015.65
 
-209'833.00
+216'128.25
 
 6
 
-125'630.05
+129'398.75
 
-142'788.10
+147'071.60
 
-196'112.80
+201'995.95
 
 7
 
-116'232.35
+119'719.60
 
-132'163.85
+136'128.85
 
-182'381.55
+187'853.25
 
 8
 
-107'667.30
+110'897.15
 
-122'580.25
+126'257.95
 
-168'704.25
+173'765.15
 
 9
 
-100'029.15
+103'030.20
 
-113'889.10
+117'305.50
 
-156'358.15
+161'049.20
 
 10
 
-93'347.15
+96'147.35
 
-106'257.45
+109'445.05
 
-145'370.55
+149'731.40
 
 11
 
-87'150.70
+89'765.00
 
-99'178.95
+102'154.00
 
-135'752.50
+139'825.40
 
 12
 
-81'437.20
+83'880.55
 
-92'645.80
+95'425.20
 
-126'833.85
+130'638.95
 
 13
 
-76'172.20
+78'457.60
 
-86'631.35
+89'230.05
 
-118'549.60
+122'106.40
 
 14
 
-71'426.55
+73'569.60
 
-81'201.25
+83'637.45
 
-110'809.40
+114'133.50
 
 15
 
-67'125.50
+69'139.20
 
-76'284.65
+78'573.30
 
-103'805.00
+106'919.15
 
 16
 
-63'304.15
+65'203.45
 
-71'919.90
+74'077.25
 
-97'475.30
+100'399.65
 
 17
 
-59'955.35
+61'753.90
 
-68'105.05
+70'148.00
 
-91'868.40
+94'624.40
 
 18
 
-57'047.90
+58'759.35
 
-64'840.75
+66'786.20
 
-86'958.95
+89'567.40
 
 19
 
-54'481.70
+56'116.45
 
-61'978.80
+63'838.45
 
-82'763.20
+85'246.20
 
 20
 
-51'962.95
+53'521.65
 
-59'133.75
+60'907.60
 
-79'066.00
+81'437.85
 
 21
 
-49'754.25
+51'246.65
 
-56'667.00
+58'366.75
 
-75'452.00
+77'715.30
 
 22
 
-47'724.95
+49'156.90
 
-54'400.45
+56'032.60
 
-72'450.95
+74'624.55
 
 23
 
-45'875.70
+47'251.75
 
-52'334.10
+53'903.85
 
-69'693.65
+71'784.70
 
 24
 
-44'196.75
+45'522.75
 
-50'465.35
+51'979.20
 
-67'193.10
+69'208.75
 
 25
 
-42'691.35
+43'971.85
 
-48'796.15
+50'259.95
 
-64'939.55
+66'887.60
 
 26
 
-41'399.80
+42'641.95
 
-47'349.90
+48'770.15
 
-62'931.05
+64'819.30
 
 27
 
-40'208.35
+41'414.75
 
-46'053.80
+47'435.70
 
-61'174.75
+63'009.70
 
 28
 
-39'232.05
+40'409.20
 
-44'981.95
+46'331.35
 
-59'656.35
+61'445.80
 
 Erfahrungswert C
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2022
+Erfahrungswert 1
 
-Familien- und Erziehungszulagen 2022
+Seite 2
 
-in Fr.
+Erfahrungswert 27
+
+Januar 2023
+
+Familien- und Erziehungszulagen 2023
+
+in CHF
 
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
 
-5'873.85
+6'050.05
 
 =
 
-432.40
+445.35
 
 b. von
 
-5'873.90
+6'050.10
 
 bis
 
-7'284.80
+7'503.35
 
 =
 
-399.10
+411.05
 
 c. von
 
-7'284.85
+7'503.40
 
 bis
 
-8'695.65
+8'956.50
 
 =
 
-366.00
+377.00
 
-8'695.70
+8'956.55
 
 =
 
-332.50
+342.50
 
 d. über
 
@@ -5965,11 +6031,13 @@ Die monatliche Ausbildungszulage beträgt pro Kind
 
 Familien- und Erziehungszulagen
 
-Januar 2022
+Seite 3
+
+Januar 2023
 
 Ausnahmen vom System der Lohnbänder
 
-(Ansätze mit Verweis auf Anhang II, Ziffer 2, alle Werte in Fr.)
+(Ansätze mit Verweis auf Anhang II (SGS 150.1), Ziffer 2, alle Werte in CHF)
 
 Gruppe A:
 Ansatz A 1
@@ -5983,46 +6051,48 @@ Ansatz B 1
 Ansatz B 2
 Ansatz B 3
 
-25'741.15
-24'603.50
-24'034.50
-22'912.75
-22'478.25
-22'043.60
+26'513.40
+25'341.60
+24'755.55
+23'600.15
+23'152.60
+22'704.90
 Minimallohn Maximallohn
-14'507.00
-22'790.85
-25'552.15
+14'942.20
+23'474.60
+26'318.70
 
-17'777.60
-26'309.70
-29'153.70
+18'310.95
+27'099.00
+30'028.30
 
 Gruppe C: (Sitzungsgelder und Pauschalentschädigungen)
 Ansatz C 2
-45.00
 Ansatz C 3
-50.00
 Ansatz C 4
-200.00
 Ansatz C 5.1
-180.00
 Ansatz C 5.2
-210.00
 Ansatz C 6
-200.00
 Ansatz C 7
-250.00
 Ansatz C 8
-1'000.00
 Ansatz C 9
-150.00 bis 400.00
 Ansatz C 10
-100.00 bis 300.00
 Ansatz C 13.1
-3'300.00
 Ansatz C 13.2
+
+45.00
+50.00
+200.00
+180.00
+210.00
+200.00
+250.00
+1'000.00
+150.00 bis 400.00
+100.00 bis 300.00
+3'300.00
 3'000.00
+
 Gruppe D:
 
 Minimum
@@ -6040,33 +6110,33 @@ Ansatz D 4
 Ansatz D 5
 Ansatz D 6
 
-15'534.40
-12'082.35
-15'140.75
-13'458.45
-11'776.20
-13'670.05
+16'000.45
+12'444.80
+15'594.95
+13'862.20
+12'129.50
+14'080.15
 
-18'123.45
-14'671.40
-17'453.90
-15'561.40
-13'879.05
-16'721.70
+18'667.15
+15'111.55
+17'977.50
+16'028.25
+14'295.40
+17'223.35
 
-19'676.95
-16'224.85
-18'841.80
-16'823.05
-15'140.75
-18'552.70
+20'267.25
+16'711.60
+19'407.05
+17'327.75
+15'594.95
+19'109.30
 
-20'712.55
-17'260.50
-19'767.15
-17'664.25
-15'981.90
-19'773.45
+21'333.95
+17'778.30
+20'360.15
+18'194.20
+16'461.35
+20'366.65
 
 Hinweise:
 Die Ansätze für die Ausbildungs- und Praktikalöhne sind in der Verordnung über die Vergütungen während der
@@ -6077,9 +6147,12 @@ Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen
 Die Ansätze für die Vergütung von unselbständig Erwerbenden, die für den Kanton Basel-Landschaft Mandate
 übernehmen und nicht Mitarbeitende im Sinne des Personalgesetzes sind, sind in der Verordnung über die
 Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
+
 Ausnahmen
 
-Januar 2022
+Seite 4
+
+Januar 2023
 
 Vademecum SGS 150.1
 
@@ -6112,96 +6185,77 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-13.01.2022
+14.12.2022 2023.004
 
-2022.010
+01.01.2023 2022/475, Aufgaben- und Finanzplan 20232026
+
+01.12.2022 2023.004
+
+01.01.2023 2022/597, Teuerungsausgleich 2023
+
+13.01.2022 2022.010
 
 01.04.2022 2018/158, Änderung des Gesetzes über den
 Ombudsman – Einführung des JobsharingModells
 
-02.12.2021
-
-2022.011
+02.12.2021 2022.011
 
 01.01.2022 2021/663, Teuerungsausgleich 2022
 
-03.12.2020
-
-2020.122
+03.12.2020 2020.122
 
 01.01.2021 2020/561, Teuerungsausgleich 2021
 
-16.01.2020
-
-2020.006
+16.01.2020 2020.006
 
 01.01.2020 2019/545, Erstinstanzliche Gerichtspräsidien
 
-12.12.2019
-
-2019.078
+12.12.2019 2019.078
 
 01.01.2020 2019/712, Teuerungsausgleich 2020
 
-14.02.2019
-
-2019.008
+14.02.2019 2019.008
 
 01.01.2021 2018/811, Teilrevision Lohnsystem
 
-12.12.2018
-
-2018.090
+12.12.2018 2018.090
 
 01.01.2019 2018/898, Teuerungsausgleich 2019
 
-14.12.2016
-
-2016.086
+14.12.2016 2016.086
 
 01.01.2017 2016/373, Teuerungsausgleich 2017
 
-08.09.2016
-
-2016.042
+08.09.2016 2016.042
 
 01.08.2017 2015/429, Aufhebung Unterrichtsentlastung
 
-16.06.2016
-
-2016.022
+16.06.2016 2016.022
 
 01.01.2017 2016/085, Vergütung aus Abordnung etc.
 
-02.06.2016
-
-2016.017
+02.06.2016 2016.017
 
 01.08.2016 2015/430, Weiterführung Pensenerhöhung
 
-22.10.2015
-
-2015.059
+22.10.2015 2015.059
 
 01.01.2016 2015/355, Lohnanpassungen
 
-17.06.2010
-
-2015.035
+17.06.2010 2015.035
 
 01.08.2015 2009/351, Harmonisierung Bildungswesen
+1/3
 
-10.12.2014
+Vademecum SGS 150.1
 
-2014.127
+10.12.2014 2014.127
 
 01.01.2015 2014/390, Teuerungsausgleich 2015
 
-16.01.2014
-
-2014.048
+16.01.2014 2014.048
 
 01.01.2015 2012/227, Revision Polizeigesetz
 
@@ -6210,9 +6264,6 @@ Ombudsman – Einführung des JobsharingModells
 38.315
 
 01.01.2014 2013/291, Jahresarbeitszeit, Lohnwesen etc.
-1/3
-
-Vademecum SGS 150.1
 
 16.05.2013
 
@@ -6237,7 +6288,7 @@ durch BLPK
 
 37.885
 
-01.08.2013 wg. Entlastungspaket
+01.08.2013 2011/296, Entlastungspaket 12/15
 
 22.03.2012
 
@@ -6358,6 +6409,9 @@ durch BLPK
 35.882
 
 01.01.2006 $
+2/3
+
+Vademecum SGS 150.1
 
 23.06.2005
 
@@ -6376,9 +6430,6 @@ durch BLPK
 35.168
 
 01.08.2004 2004-098, Landratsvorlage
-2/3
-
-Vademecum SGS 150.1
 
 05.02.2004
 
