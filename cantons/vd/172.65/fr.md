@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.65"
 title: "LOI sur la protection des données personnelles"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/221548/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/231642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21923"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.10.2018 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 11.10.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.08.2023 (Actuelle)
+Document généré le : 22.08.2023
 
 LOI
 sur la protection des données personnelles
@@ -43,7 +43,7 @@ Terminologie
 
 Art. 3
 
-Champ d'application 4
+Champ d'application 4, 5
 
 1 La présente loi s'applique à tout traitement de données des personnes physiques ou morales.
 2 Sont soumis à la présente loi les entités suivantes :
@@ -64,11 +64,13 @@ cbis. la Cour des comptes ;
 d.
 
 4
+5
 
 les communes, ainsi que les ententes, associations, fédérations, fractions et agglomérations de
 communes ;
 
 Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
 
 1
 
@@ -76,6 +78,14 @@ e.
 
 les personnes physiques et morales auxquelles le canton ou une commune confie des tâches
 publiques, dans l'exécution desdites tâches.
+
+f.
+
+le Ministère public ;
+
+g.
+
+le Conseil de la magistrature.
 
 3 La présente loi ne s'applique pas :
 
@@ -151,6 +161,8 @@ autoriser leur consultation ou fournir des renseignements ;
 Fichier, tout ensemble structuré de données personnelles accessibles selon des critères déterminés,
 que cet ensemble soit centralisé, décentralisé ou réparti de manière fonctionnelle ou géographique ;
 
+2
+
 8.
 
 Responsable du traitement, personne physique ou morale, l'autorité publique, le service ou tout autre
@@ -161,8 +173,6 @@ fichier ;
 
 Sous-traitant, personne physique ou morale, autorité publique ou tout autre organisme qui traite des
 données personnelles pour le compte du responsable du traitement ;
-
-2
 
 10.
 
@@ -241,6 +251,8 @@ Proportionnalité
 
 1 Le traitement des données personnelles doit être conforme au principe de la proportionnalité.
 
+3
+
 Art. 8
 
 Transparence
@@ -252,8 +264,6 @@ Art. 9
 Exactitude
 
 1 Les entités soumises à la présente loi s'assurent que les données personnelles traitées sont exactes.
-
-3
 
 Art. 10
 
@@ -319,6 +329,8 @@ e.
 
 la possibilité de refuser de fournir les données requises et les conséquences d'un tel refus.
 
+4
+
 3 Si les données ne sont pas collectées auprès de la personne concernée, le responsable du traitement
 
 doit fournir par écrit à cette dernière les informations énumérées à l'alinéa précédent, au plus tard lors
@@ -335,8 +347,6 @@ Restriction du devoir d'information
 a.
 
 la loi le prévoit expressément ;
-
-4
 
 b.
 
@@ -403,6 +413,8 @@ l'information au public, en vertu de la loi sur l'information [C] , à condition
 à un intérêt public ou privé prévalant sur celui de la personne concernée.
 [C] Loi du 24.09.2002 sur l'information (BLV 170.21)
 
+5
+
 Art. 16
 
 Procédure d'appel 4
@@ -412,13 +424,6 @@ Procédure d'appel 4
 soumise à la loi aux conditions de l'article 15. Les données sensibles ou les profils de la personnalité
 ne peuvent être rendus accessibles au moyen d'une procédure d'appel que si une loi au sens formel ou
 un règlement le prévoit.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-5
-
 2 Les données ne peuvent être rendues accessibles à des personnes privées au moyen d'une procédure
 
 d'appel que si une loi au sens formel ou un règlement le prévoit. Les données sensibles ou les profils de
@@ -478,6 +483,8 @@ Traitement des données par un tiers
 
 1 Le traitement de données peut être confié à un tiers aux conditions cumulatives suivantes :
 
+4
+
 a.
 
 le traitement par un tiers est prévu par la loi ou par un contrat ;
@@ -489,6 +496,10 @@ le responsable du traitement est légitimé à traiter lui-même les données co
 c.
 
 aucune obligation légale ou contractuelle de garder le secret ne l'interdit.
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+6
 
 2 Le tiers est responsable de la sécurité des données qu'il traite.
 
@@ -502,8 +513,6 @@ Registre des fichiers
 1 Le Préposé cantonal à la protection des données et à l'information (ci-après : le Préposé) tient un
 
 registre des fichiers, qui est public et accessible en ligne.
-
-6
 
 2 Le Conseil d'Etat édicte les règles applicables à la tenue du registre [D] .
 
@@ -566,6 +575,13 @@ Principes 4
 
 avec ou sans système d'enregistrement, sur le domaine public ou leur patrimoine affecté à la
 réalisation d'une tâche publique, moyennant le respect des principes et prescriptions de la présente loi.
+
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+7
+
 1bis Les buts d'un système de vidéosurveillance dissuasive sont de garantir la sécurité des personnes et
 
 des biens, d'éviter la perpétration d'infractions sur un certain lieu et de contribuer à la poursuite et à la
@@ -577,12 +593,6 @@ répression d'infractions.
 
 le but poursuivi. Toutes les mesures doivent être prises pour limiter les atteintes aux personnes
 concernées.
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-7
-
 5…
 6…
 7 Le Conseil d'Etat précise les conditions précitées.
@@ -627,6 +637,12 @@ Recours 4
 
 auprès du Tribunal cantonal.
 
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+8
+
 Art. 23
 
 Indications
@@ -638,12 +654,6 @@ vidéosurveillance aux abords directs de ce dernier.
 2 Cette information inclut les coordonnées du responsable du traitement et mentionne le droit d'accès
 
 aux images concernées.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-8
 
 Art. 23a
 
@@ -697,6 +707,12 @@ Il limite notamment l'accès aux données et aux locaux qui les contiennent.
 
 accès aux images.
 
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+9
+
 Art. 23e
 
 Traitement des données 4
@@ -713,13 +729,6 @@ des systèmes et des données informatiques liées à la vidéosurveillance.
 
 dénonciation pénale, de plainte pénale ou d'indices concrets de la commission d'un acte pénalement
 punissable.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-9
-
 4 Le responsable du traitement ne peut transmettre les images enregistrées qu'aux autorités chargées
 
 de poursuivre l'infraction pénale.
@@ -761,6 +770,12 @@ vidéosurveillance de sécurité.
 
 établissements pénitentiaires.
 
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+10
+
 Chapitre V
 
 Statistiques, planification et recherche
@@ -785,12 +800,6 @@ concernées.
 
 2 Les articles 5, 6, 15 de la présente loi ne sont pas applicables.
 3 La loi sur la statistique cantonale [E] est pour le surplus applicable.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-10
 
 [E] Loi du 15.09.1999 sur la statistique cantonale (BLV 431.01)
 
@@ -822,6 +831,8 @@ concernée.
 4 La communication des données est, en règle générale, gratuite.
 5 Le responsable du traitement qui répond à la demande peut percevoir un émolument :
 
+4
+
 a.
 
 lorsque la communication requiert un travail important ;
@@ -829,6 +840,10 @@ lorsque la communication requiert un travail important ;
 b.
 
 en cas de demandes répétitives ;
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+11
 
 c.
 
@@ -850,8 +865,6 @@ Restrictions
 
 1 Le responsable du traitement peut restreindre la consultation, voire refuser celle-ci, si :
 
-4
-
 a.
 
 la loi le prévoit expressément ;
@@ -859,10 +872,6 @@ la loi le prévoit expressément ;
 b.
 
 un intérêt public ou privé prépondérant l'exige ;
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-11
 
 c.
 
@@ -918,6 +927,12 @@ répare les conséquences d'un traitement illicite de données.
 
 2 Le cas échéant, elles peuvent demander au responsable du traitement de :
 
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+12
+
 a.
 
 rectifier, détruire les données ou les rendre anonymes ;
@@ -941,8 +956,6 @@ Décision du responsable du traitement
 
 traitement rend une décision comprenant les motifs l'ayant conduit à ne pas y donner suite.
 2 Le responsable du traitement adresse une copie de sa décision au Préposé.
-
-12
 
 Art. 31
 
@@ -983,6 +996,18 @@ Gratuité 3
 2 Un émolument peut être perçu en cas de demande abusive.
 3…
 
+3
+1
+2
+4
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+13
+
 Chapitre VIII
 Art. 34
 
@@ -1000,19 +1025,6 @@ Statut et rattachement 4
 
 1 Le Préposé exerce son activité de manière indépendante.
 2 Le Conseil d'Etat décide de son rattachement administratif.
-
-3
-1
-2
-4
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-13
-
 3 Le Préposé est tenu au secret de fonction.
 
 Art. 36
@@ -1047,6 +1059,8 @@ Art. 37
 
 1 Outre la surveillance mentionnée ci-dessus, le Préposé :
 
+4
+
 a.
 
 promeut la protection des données dans le canton ;
@@ -1059,6 +1073,10 @@ données ;
 c.
 
 renseigne les personnes concernées sur les droits découlant de la présente loi ;
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+14
 
 d.
 
@@ -1086,12 +1104,6 @@ collabore avec les autres autorités compétentes en matière de protection des 
 cantons, de la Confédération ou de l'étranger.
 
 2 En outre, le Préposé connaît des recours prévus à l'article 31 de la présente loi.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-14
 
 Art. 38
 
@@ -1137,6 +1149,12 @@ application de l'article 36, alinéas 4 et 5.
 
 ou du Conseil d'Etat.
 
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+15
+
 Chapitre IX
 Art. 41
 
@@ -1159,13 +1177,6 @@ exerce pour le compte de personnes soumises à l'obligation de garder le secret.
 
 l'autorisation ou qui exploite une installation de vidéosurveillance sans en respecter les conditions
 légales sera puni de l'amende.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-15
-
 4 Le droit pénal fédéral est réservé.
 
 Chapitre X
@@ -1206,6 +1217,13 @@ Dispositions transitoires de la loi du 05.06.2018[H]
 présente loi, et pour lesquelles une décision d'autorisation n'a pas encore été rendue, sont soumises à
 la procédure des articles 22 et suivants de la loi du 11 septembre 2007 sur la protection des données
 personnelles.
+
+4
+
+Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+
+16
+
 [H] Correspond à l'article 2 de la loi modifiante du 05.06.2018
 
 Art. 44
@@ -1219,8 +1237,4 @@ Art. 45
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-16
+17
