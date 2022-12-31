@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "411.114"
-title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
+title: "Verordnung über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211820/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
 
 411.114
 
-Verordnung des Regierungsrates über die Rechtsstellung
-der Lehrpersonen an den Volksschulen * (RSV VS)
-vom 25. Januar 2005 (Stand 1. Januar 2022)
+Verordnung über die Rechtsstellung der Lehrpersonen an
+den Volksschulen * (RSV VS)
+vom 25. Januar 2005 (Stand 1. Januar 2023)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -240,7 +240,8 @@ auf Semesterende zu beachten. Im Übrigen sind die Bestimmungen von § 16 anwend
 Folgen einer ungerechtfertigten oder diskriminierenden Kündigung
 1 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen Kündigungen
 gelten für die Folgen und die Verwirkung der Ansprüche die Bestimmungen des
-Schweizerischen Obligationenrechts1) über die missbräuchliche Kündigung sinngemäss.
+Schweizerischen Obligationenrechts (OR)1) über die missbräuchliche Kündigung
+sinngemäss.
 2 Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten
 sich nach den Bestimmungen des Gleichstellungsgesetzes 2), wobei auch eine Entschädigung geltend gemacht werden kann.
 § 20
@@ -338,7 +339,7 @@ Pensionierung
 1 Bei einvernehmlicher Versetzung in den Ruhestand kann unter der Voraussetzung,
 dass die Lehrperson bei Beendigung des Arbeitsverhältnisses das 60. Altersjahr
 vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassensparguthaben oder – alternativ oder kumulativ – eine Vorzusatzrente in der Höhe
-der Zusatzrente mit Alter 63 gemäss den Bestimmungen des Reglements der Pensionskasse Thurgau1) gewährt werden.
+der Zusatzrente mit Alter 63 gemäss den Bestimmungen des Reglements der Pensionskasse Thurgau (R-PKTG)1) gewährt werden.
 2 Der Regierungsrat regelt die Einzelheiten. Er kann insbesondere vorsehen, dass die
 Regelung gemäss Abs. 1 in Ausnahmefällen ab vollendetem 58. Altersjahr gewährt
 wird.
@@ -386,8 +387,8 @@ Arbeitsverhältnis notwendig sind. Sie führt für jede Lehrperson Personalakten
 
 RSV VS
 
-Im Übrigen gilt das kantonale Gesetz über den Datenschutz 1) und die zugehörige
-Verordnung2).
+Im Übrigen gilt das kantonale Gesetz über den Datenschutz (TG DSG)1) und die
+zugehörige Verordnung (TG DSV)2).
 4
 
 § 27
@@ -397,7 +398,8 @@ richtet sich nach dem Reglement der Pensionskasse.
 § 28
 Unfallversicherung
 1 Die Lehrpersonen sind gemäss den Bestimmungen des Bundesgesetzes über die
-Unfallversicherung3) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert. *
+Unfallversicherung (UVG)3) gegen Berufs- und Nichtberufsunfall sowie gegen
+Berufskrankheit versichert. *
 2 Für die Versicherung gegen Nichtberufsunfälle leisten sie den gleichen Prämienanteil wie das Staatspersonal.
 § 29 *
 Beratung
@@ -419,7 +421,6 @@ Bewilligung
 § 32
 Unbezahlter Urlaub
 1 Unbezahlter Urlaub kann bis längstens 12 Monate bewilligt werden, wenn der ordentliche Schulbetrieb gewährleistet ist.
-
 1)
 2)
 3)
@@ -435,7 +436,7 @@ RSV VS
 411.114
 
 Bei unbezahltem Urlaub leistet die Schulgemeinde ihren Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet sie bis längstens
-12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlen den Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
+12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
 2
 
 § 33
@@ -571,8 +572,7 @@ Niederkunftstermin.
 Schulgemeinde im Einverständnis mit der Lehrerin den Beginn des Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende um höchstens
 zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
 3 Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
-4 Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
-zur Besoldungsverordnung2).
+4 Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates (BesVO)1) und der Verordnung des Regierungsrates zur Besoldungsverordnung (RRV BesVO)2).
 § 37b * Vaterschaftsurlaub
 1 Der Vaterschaftsurlaub entspricht dem doppelten wöchentlichem Pensum des Lehrers zum Zeitpunkt der Geburt.
 2 Der Vaterschaftsurlaub wird nach Rücksprache mit der Schulleitung bezogen.
@@ -607,7 +607,7 @@ dem folgenden Semester eine Altersentlastung ohne Besoldungsreduktion, sofern si
 mit einem Pensum von mindestens 15 Lektionen unterrichten. Diese umfasst je nach
 Pensum bis zu drei Lektionen pro Woche. *
 2 Das Departement erlässt Richtlinien zur Festlegung des Anspruchs und zur Anrechnung verschiedener Tätigkeiten. *
-3 Ab Einräumung einer Altersentlastung dürfen Zusatzlektionen, die nicht kompensiert werden können, nicht mehr erteilt werden. *
+3 … *
 § 39
 Arbeitszeugnis
 1 Jede Lehrperson hat Anspruch auf Ausstellung eines Arbeitszeugnisses, das sich
@@ -645,7 +645,8 @@ personalrechtlicher Bestimmungen stellen.
 § 42
 Einreihung
 1 Die Einreihung der Lehrpersonen richtet sich nach der Verordnung des Grossen
-Rates über die Besoldung der Lehrpersonen 1) und dem Anhang. Der Anhang unterscheidet nach Stufenlehrdiplom, Fachlehrdiplom und Diplom in Schulischer
+Rates über die Besoldung der Lehrpersonen (LBV) 1) und dem Anhang. Der Anhang
+unterscheidet nach Stufenlehrdiplom, Fachlehrdiplom und Diplom in Schulischer
 Heilpädagogik. Als Stufenlehrdiplom gilt ein ordentlicher, EDK-anerkannter Abschluss für die Vorschulstufe, Primarstufe, Sekundarstufe I oder II. Als Stufenlehrdiplom gilt auch das Lehrdiplom Textilarbeit/Werken oder Hauswirtschaft. Als Fachlehrdiplom gilt ein Lehrdiplom in einem Fach. Für Personen mit nicht aufgeführten
 Abschlüssen sowie für Personen in Ausbildung zu EDK-anerkannten Stufendiplomen regelt das Departement die Besoldung durch Richtlinie. *
 2 Lehrpersonen mit Abschlüssen, welche zum Unterricht auf einer höheren Stufe berechtigen, werden nach der für den Einsatzbereich erforderlichen Ausbildung eingereiht. *
@@ -720,11 +721,11 @@ Entschädigung für vorübergehende Pensenabweichung *
 1 Lektionen infolge einer vorübergehenden Pensenabweichung sind innerhalb der
 zwei folgenden Semester zu kompensieren. Ist dies nicht möglich, sind Lektionen
 bis zum Pflichtpensum zu 100 %, darüber hinaus gehende Lektionen (Zusatzlektionen) zu 85 % zu entschädigen. *
-§ 45a * Besoldung bei befristeter Anstellung
-1 Befristet angestellte Lehrpersonen erhalten bei einer Anstellungsdauer bis und mit
-acht Unterrichtswochen 85 %, darüber hinaus 100 % der ordentlichen Besoldung.
-2 Der Lohnanspruch bei Verhinderung der Arbeitsleistung richtet sich nach jenem
-von Personen, die beim Kanton befristet angestellt sind.
+§ 45a * Besoldung bei Arbeitsverhinderung bei befristeter Anstellung *
+1 … *
+2 Bei einer befristeten Anstellung richtet sich der Lohnanspruch bei Verhinderung
+der Arbeitsleistung wegen Krankheit, Unfall, schweizerischem obligatorischen Militär-, Schutz- oder Zivildienst nach jenem von Personen, die beim Kanton befristet
+angestellt sind. *
 § 46
 Beginn und Ende des Besoldungsanspruchs
 1 Bei Antritt der Stelle zu Beginn des Herbstsemesters entsteht der Besoldungsanspruch ab 1. August, bei Antritt zu Beginn des Frühlingssemesters ab 1. Februar.
@@ -735,7 +736,7 @@ Frühlingssemesters verlässt. *
 sich der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Eine Unterrichtswoche
 entspricht dem Jahreslohn dividiert durch 39.2. *
 4 Für unbezahlte Urlaube sowie für Pensenwechsel während des Semesters gilt die
-Regelung gemäss Abs. 3 analog. Bei unbezahlten Urlauben bis und mit acht Unterrichtswochen erfolgt der Abzug nur zu 85 %. *
+Regelung gemäss Abs. 3 analog. *
 § 46a * Grundlagen flexibles Besoldungssystem
 1 Die Lohnbänder werden in vier Abschnitte geteilt:
 1.
@@ -753,24 +754,24 @@ Vierter Abschnitt: Lohnposition 19 und höher
 
 RSV VS
 
-Mitarbeiterbeurteilungen erfolgen gemäss § 8 der Verordnung des Regierungsrates
-über die Volksschule1). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten
-Lohnposition des ersten, zweiten und dritten Abschnitts durchzuführen. *
+Mitarbeiterbeurteilungen erfolgen gemäss § 8 der Volksschulverordnung (VSV)1).
+Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten Lohnposition des ersten,
+zweiten und dritten Abschnitts durchzuführen. *
 3 Es gibt zwei Beurteilungsstufen:
 1.
-Prädikat „gut“: Wesentliche Leistungs- und Verhaltensanforderungen wurden
+Prädikat «gut»: Wesentliche Leistungs- und Verhaltensanforderungen wurden
 erfüllt
 2.
-Prädikat „ungenügend“: Wesentliche Leistungs- und Verhaltensanforderungen
-wurden nicht oder ungenügend erfüllt
+Prädikat «ungenügend»: Wesentliche Leistungs- und Verhaltensanforderungen wurden nicht oder ungenügend erfüllt
 2
 
 § 46b * Anstieg auf nächste Lohnposition
 1 Nach der letzten Lohnposition des ersten, zweiten und dritten Abschnitts wird die
-nächste Lohnposition mit einer Beurteilung „gut“ erreicht. Fällt die Beurteilung „ungenügend“ aus, wird der Anstieg auf die nächste Lohnposition ausgesetzt. *
+nächste Lohnposition mit einer Beurteilung «gut» erreicht. Fällt die Beurteilung
+«ungenügend» aus, wird der Anstieg auf die nächste Lohnposition ausgesetzt. *
 2 Frühestens ein Jahr nach Aussetzung des Anstiegs auf die nächste Lohnposition
 wird auf Begehren der Lehrperson erneut eine Mitarbeiterbeurteilung durchgeführt.
-Bei der Beurteilung „gut“ wird im folgenden Jahr die übernächste Lohnposition er reicht. Ohne neue Mitarbeiterbeurteilung und bei der Beurteilung „ungenügend“
+Bei der Beurteilung «gut» wird im folgenden Jahr die übernächste Lohnposition erreicht. Ohne neue Mitarbeiterbeurteilung und bei der Beurteilung «ungenügend»
 bleibt der Anstieg auf die übernächste Lohnposition ausgesetzt. *
 3 In den Jahren, welche nicht die letzte Lohnposition eines Abschnitts betreffen, erfolgt der Anstieg in die nächste Lohnposition in der Regel automatisch.
 4 Nach erfolglos durchgeführten Massnahmen zur Verbesserung der Leistung und
@@ -943,11 +944,14 @@ sind. *
 3 Die Einsichtnahme in amtliche Akten, deren Weitergabe oder die Weiterleitung geheim zu haltender Informationen ist nur gestattet, soweit es der Geschäftsgang be dingt oder ein Gesetz dazu ermächtigt und im Falle der Weitergabe als Partei, Zeuge
 oder Zeugin, gerichtliche Sachverständige oder Auskunftsperson, soweit die Anstellungsinstanz dazu ermächtigt hat.
 § 60
-Geschenkannahmeverbot
-1 Lehrpersonen ist es untersagt, für sich oder andere Personen im Zusammenhang
-mit ihrer beruflichen Stellung Geschenke oder andere unentgeltliche Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu lassen. *
-2 Von diesem Verbot ausgenommen ist die Annahme von Höflichkeitsgeschenken
-von geringem Wert nach erbrachter Dienstleistung.
+
+Verbot zur Annahme von Geschenken, Einladungen und anderen Vorteilen *
+1 Lehrpersonen ist es untersagt, Geschenke, Einladungen oder andere Vorteile, die
+im Zusammenhang mit ihrer Diensterfüllung stehen oder stehen könnten, für sich
+oder andere Personen zu beanspruchen, anzunehmen oder sich versprechen zu lassen. *
+2 Von diesem Verbot ausgenommen sind: *
+1 * die Annahme von Höflichkeitsgeschenken bis zu einem Wert von Fr. 100
+nach erbrachter Dienstleistung
 
 22
 
@@ -955,15 +959,26 @@ von geringem Wert nach erbrachter Dienstleistung.
 
 RSV VS
 
+2*
+
+die Annahme von Einladungen, wenn sie im dienstlichen Interesse sind und
+Informations-, Weiterbildungs- oder Vernetzungszwecken dienen
+3 Lehrpersonen, die an einem Vergabeverfahren mitwirken, ist die Annahme von
+Einladungen untersagt, wenn *
+1.
+sie von einer effektiven oder potenziellen Anbieterin oder einem effektiven
+oder potenziellen Anbieter offeriert werden,
+2.
+sie von einer Person, die am Verfahren beteiligt oder davon betroffen ist, offeriert werden, oder
+3.
+ein Zusammenhang zwischen der Einladung einerseits und dem Vergabeverfahren andererseits nicht ausgeschlossen werden kann.
+4 Im Zweifelsfall entscheidet das Präsidium über die Zulässigkeit der Annahme von
+Geschenken, Einladungen oder anderen Vorteilen. *
 § 61
-
 Meldepflicht
-
-Die Lehrpersonen haben Veränderungen in den persönlichen Verhältnissen, die für
+1 Die Lehrpersonen haben Veränderungen in den persönlichen Verhältnissen, die für
 das Arbeitsverhältnis von Bedeutung sind, umgehend der zuständigen Personalstelle
 mitzuteilen. *
-1
-
 § 62
 Urheberrecht
 1 Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden, steht der
@@ -976,49 +991,40 @@ Verantwortlichkeit
 
 7. Übergangs- und Schlussbestimmungen
 § 64 *
-Übergangsrecht
-1 Lehrpersonen, die im ersten Semester des Schuljahres 2018/19 das 58. Altersjahr
-vollenden, haben bis zum 31. Januar 2020 Anspruch auf Altersentlastung gemäss
-bisheriger Regelung. *
-2 Der Besitzstand gemäss Abs. 1 gilt nur bei unverändertem Beschäftigungsgrad und
-ununterbrochener Anstellung im Thurgauer Schuldienst. *
-§ 65 *
-Übergangsbestimmung Einreihung, Einstufung und Pflichtlektionenzahl
-1 Führen die Anwendung der Verordnung des Grossen Rates über die Besoldung der
-Lehrpersonen2) sowie die Änderung dieser Verordnung zu einer tieferen Besoldung
-als im Vormonat, wird in diejenige Lohnposition des massgebenden Lohnbandes
-eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung
-erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes,
-wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition
-weitergeführt. *
 
 1)
-2)
+
+…
 
 RB 170.3
-RB 177.250
 
 23
 
 411.114
+§ 65 *
 
 RSV VS
 
-Die Besitzstandswahrung nach Abs. 1 gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst. *
-3 Die Anhebung der Pflichtlektionenzahl für Lehrpersonen für Textilarbeit/Werken
-und Hauswirtschaft gemäss § 52 gilt ab 1. August 2015. *
-2
+Übergangsbestimmung Einreihung, Einstufung und Pflichtlektionenzahl
+
+Führen die Anwendung der Verordnung des Grossen Rates über die Besoldung der
+Lehrpersonen (LBV)1) sowie die Änderung dieser Verordnung zu einer tieferen Besoldung als im Vormonat, wird in diejenige Lohnposition des massgebenden Lohnbandes eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition
+weitergeführt. *
+2 Die Besitzstandswahrung nach Abs. 1 gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst. *
+3 … *
+1
 
 § 66
+
 Übergangsrecht
-1 Unter Vorbehalt nachstehender Bestimmungen gilt nach Inkrafttreten dieser Verordnung für alle bisherigen Arbeitsverhältnisse neues Recht.
-2 Unbefristete Anstellungen bleiben unbefristet.
-3–6 … *
-7 Bestehende Jobsharingverträge mit der Absprache der Auflösung der Arbeitsverhältnisse bei Kündigung von oder gegenüber einer Lehrperson gelten als Vereinbarungen im Sinne von § 18. *
-8 … *
+
 § 66a–67 *
 
+1)
+
 24
+
+RB 177.250
 
 …
 
@@ -1029,6 +1035,7 @@ RSV VS
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 §1
 § 3 Abs. 3
@@ -1071,11 +1078,11 @@ Erlasstitel
 § 16 Abs. 3
 § 16 Abs. 4
 § 16 Abs. 4
-§ 17 Abs. 2, 5.
 
 Beschluss
 25.01.2005
 17.11.2009
+13.12.2022
 01.11.2011
 17.11.2009
 01.11.2011
@@ -1117,11 +1124,11 @@ Beschluss
 03.10.2017
 28.06.2005
 01.11.2011
-01.11.2011
 
 Inkrafttreten
 01.08.2005
 21.11.2009
+01.01.2023
 01.01.2012
 21.11.2009
 01.01.2012
@@ -1163,7 +1170,6 @@ Inkrafttreten
 01.01.2018
 01.07.2005
 01.01.2012
-01.01.2012
 
 Änderung
 Erstfassung
@@ -1171,6 +1177,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1209,11 +1216,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 Amtsblatt
 ABl. 5/2005
 47/2009
+50/2022
 44/2011
 47/2009
 44/2011
@@ -1255,12 +1262,12 @@ ABl. 48/2021
 40/2017
 26/2005
 44/2011
-44/2011
 
 25
 
 411.114
 Element
+§ 17 Abs. 2, 5.
 § 18 Abs. 1
 § 18 Abs. 1
 § 21 Abs. 1
@@ -1306,13 +1313,13 @@ Titel 4.
 § 35 Abs. 4
 § 36 Abs. 1
 § 36 Abs. 1
-§ 37 Abs. 1
 
 26
 
 RSV VS
 
 Beschluss
+01.11.2011
 16.09.2014
 03.10.2017
 17.11.2009
@@ -1358,9 +1365,9 @@ Beschluss
 01.11.2011
 01.11.2011
 03.10.2017
-17.11.2009
 
 Inkrafttreten
+01.01.2012
 01.01.2015
 01.01.2018
 21.11.2009
@@ -1406,9 +1413,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2018
-21.11.2009
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -1454,9 +1461,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Amtsblatt
+44/2011
 38/2014
 40/2017
 47/2009
@@ -1502,13 +1509,13 @@ ABl. 48/2021
 44/2011
 44/2011
 40/2017
-47/2009
 
 411.114
 
 RSV VS
 
 Element
+§ 37 Abs. 1
 § 37 Abs. 2
 § 37 Abs. 2
 § 37 Abs. 2, 3.
@@ -1522,6 +1529,7 @@ Element
 § 38 Abs. 1
 § 38 Abs. 1
 § 38 Abs. 2
+§ 38 Abs. 3
 § 38 Abs. 3
 § 38 Abs. 3, 1.
 § 38 Abs. 3, 1.
@@ -1553,10 +1561,9 @@ Element
 § 45
 § 45 Abs. 1
 § 45a
-§ 46 Abs. 2
-§ 46 Abs. 3
 
 Beschluss
+17.11.2009
 17.11.2009
 30.11.2021
 25.09.2018
@@ -1571,6 +1578,7 @@ Beschluss
 03.10.2017
 03.10.2017
 03.10.2017
+13.12.2022
 17.11.2009
 03.10.2017
 03.10.2017
@@ -1601,10 +1609,9 @@ Beschluss
 16.09.2014
 16.09.2014
 03.10.2017
-17.11.2009
-16.05.2006
 
 Inkrafttreten
+21.11.2009
 21.11.2009
 01.01.2022
 01.01.2019
@@ -1619,6 +1626,7 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2023
 21.11.2009
 01.08.2019
 01.08.2019
@@ -1649,10 +1657,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2018
-21.11.2009
-01.08.2006
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1667,6 +1674,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1697,10 +1705,9 @@ geändert
 Titel geändert
 geändert
 eingefügt
-geändert
-geändert
 
 Amtsblatt
+47/2009
 47/2009
 ABl. 48/2021
 39/2018
@@ -1715,6 +1722,7 @@ ABl. 48/2021
 40/2017
 40/2017
 40/2017
+50/2022
 47/2009
 40/2017
 40/2017
@@ -1745,17 +1753,22 @@ ABl. 48/2021
 38/2014
 38/2014
 40/2017
-47/2009
-22/2006
 
 27
 
 411.114
 Element
+§ 45a
+§ 45a Abs. 1
+§ 45a Abs. 2
+§ 46 Abs. 2
+§ 46 Abs. 3
 § 46 Abs. 3
 § 46 Abs. 3
 § 46 Abs. 4
+§ 46 Abs. 4
 § 46a
+§ 46a Abs. 2
 § 46a Abs. 2
 § 46b
 § 46b Abs. 1
@@ -1791,24 +1804,24 @@ Titel 6.
 § 55 Abs. 1
 § 55 Abs. 2
 § 56 Abs. 1
-§ 58 Abs. 1
-§ 58 Abs. 2
-§ 59 Abs. 1
-§ 60 Abs. 1
-§ 61 Abs. 1
-§ 64
-§ 64 Abs. 1
 
 28
 
 RSV VS
 
 Beschluss
+13.12.2022
+13.12.2022
+13.12.2022
+17.11.2009
+16.05.2006
 16.09.2014
 03.10.2017
 03.10.2017
+13.12.2022
 17.11.2009
 01.11.2011
+13.12.2022
 17.11.2009
 01.11.2011
 01.11.2011
@@ -1843,20 +1856,20 @@ Beschluss
 17.11.2009
 17.11.2009
 17.11.2009
-17.11.2009
-01.11.2011
-17.11.2009
-17.11.2009
-17.11.2009
-27.11.2007
-03.10.2017
 
 Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+21.11.2009
+01.08.2006
 01.01.2015
 01.01.2018
 01.01.2018
+01.01.2023
 21.09.2009
 01.01.2012
+01.01.2023
 21.11.2009
 01.01.2012
 01.01.2012
@@ -1891,19 +1904,19 @@ Inkrafttreten
 21.11.2009
 21.11.2009
 21.11.2009
-21.11.2009
-01.01.2012
-21.11.2009
-21.11.2009
-21.11.2009
-01.01.2008
-01.01.2018
 
 Änderung
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1939,20 +1952,20 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Amtsblatt
+50/2022
+50/2022
+50/2022
+47/2009
+22/2006
 38/2014
 40/2017
 40/2017
+50/2022
 47/2009
 44/2011
+50/2022
 47/2009
 44/2011
 44/2011
@@ -1987,29 +2000,41 @@ ABl. 48/2021
 47/2009
 47/2009
 47/2009
-47/2009
-44/2011
-47/2009
-47/2009
-47/2009
-48/2007
-40/2017
 
 411.114
 
 RSV VS
 
 Element
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 59 Abs. 1
+§ 60
+§ 60 Abs. 1
+§ 60 Abs. 1
+§ 60 Abs. 2
+§ 60 Abs. 2, 1
+§ 60 Abs. 2, 2
+§ 60 Abs. 3
+§ 60 Abs. 4
+§ 61 Abs. 1
+§ 64
+§ 64
+§ 64 Abs. 1
 § 64 Abs. 2
 § 65
 § 65
 § 65 Abs. 1
 § 65 Abs. 2
 § 65 Abs. 3
+§ 65 Abs. 3
+§ 66 Abs. 1
+§ 66 Abs. 2
 § 66 Abs. 3
 § 66 Abs. 4
 § 66 Abs. 5
 § 66 Abs. 6
+§ 66 Abs. 7
 § 66 Abs. 7
 § 66 Abs. 8
 § 66a
@@ -2021,17 +2046,36 @@ Element
 Anhang 1
 
 Beschluss
+17.11.2009
+01.11.2011
+17.11.2009
+06.12.2022
+17.11.2009
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+17.11.2009
+27.11.2007
+06.12.2022
+03.10.2017
 03.10.2017
 16.05.2006
 01.11.2011
 16.09.2014
 16.09.2014
 16.09.2014
+06.12.2022
+06.12.2022
+06.12.2022
 01.11.2011
 01.11.2011
 01.11.2011
 01.11.2011
 17.11.2009
+06.12.2022
 01.11.2011
 16.01.2006
 17.11.2009
@@ -2042,17 +2086,36 @@ Beschluss
 28.05.2013
 
 Inkrafttreten
+21.11.2009
+01.01.2012
+21.11.2009
+01.01.2023
+21.11.2009
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+21.11.2009
+01.01.2008
+01.01.2023
+01.01.2018
 01.01.2018
 01.08.2006
 01.01.2012
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 21.11.2009
+01.01.2023
 01.01.2012
 01.01.2006
 21.11.2009
@@ -2075,6 +2138,21 @@ Anhang 1
 01.01.2017
 
 Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2085,7 +2163,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
 aufgehoben
 eingefügt
 geändert
@@ -2100,17 +2182,36 @@ geändert
 Inhalt geändert
 
 Amtsblatt
+47/2009
+44/2011
+47/2009
+49/2022
+47/2009
+49/2022
+49/2022
+49/2022
+49/2022
+49/2022
+49/2022
+47/2009
+48/2007
+49/2022
+40/2017
 40/2017
 22/2006
 44/2011
 38/2014
 38/2014
 38/2014
+49/2022
+49/2022
+49/2022
 44/2011
 44/2011
 44/2011
 44/2011
 47/2009
+49/2022
 44/2011
 3/2006
 47/2009
@@ -2125,7 +2226,10 @@ Amtsblatt
 29
 
 411.114
-Anhang1)
+
+RSV VS
+
+Anhang
 Einreihung Lehrpersonen und Schulische
 Heilpädagoginnen oder Schulische Heilpädagogen
 Einsatzbereich
@@ -2159,20 +2263,15 @@ Lohnband
 Diplom Schulische Heilpädagogik
 
 2
-
 4
-
 5
 2
 3
 4
-
 5
 3
 
 3
-
-1) Fassung gemäss RRB vom 16. August 2016, in Kraft gesetzt auf den 1. Januar 2017.
 
 1
 
@@ -2184,26 +2283,26 @@ Ausbildung
 Primarstufe
 
 altrechtliches Lehrdiplom
-Sport, Schulmusik oder
-Musik ohne EDKAnerkennung
-altrechtliches, EDKanerkanntes Lehrdiplom
-Sport, Schulmusik oder
-Musik
+Sport, Schulmusik oder Musik ohne EDK-Anerkennung
+altrechtliches, EDK-anerkanntes Lehrdiplom Sport,
+Schulmusik oder Musik
 vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom für die Primarstufe
-vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
-EDK-anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom für die Primarstufe
-vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
 EDK-anerkannter Abschluss für Schulische Heilpädagogik
 
 Einschulungsklasse
 
-Sonderklassen auf
-Primarstufe
+Sonderklassen auf Primar-stufe
 
 2
+
+RSV VS
+
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
 
 Lohnband
 Stufenlehrdiplom
@@ -2215,24 +2314,23 @@ Lohnband
 Diplom Schulische Heilpädagogik
 
 2
-
 3
 
 4
-
 5
 3
 
 4
-
 5
 4
 
 4
-
 5
 
 411.114
+
+RSV VS
+
 Einsatzbereich
 
 Ausbildung
@@ -2257,7 +2355,7 @@ Fächer mit Lehrbefähigung
 altrechtliches Lehrdiplom
 für Sport oder Schulmusik
 ohne EDK-Anerkennung
-altrechtliches, EDKanerkanntes Lehrdiplom für
+altrechtliches, EDK-anerkanntes Lehrdiplom für
 Sport oder Schulmusik
 mit zusätzlich zwei und
 mehr anerkannten Facherweiterungen Sek I, für alle
@@ -2270,7 +2368,6 @@ Diplom Schulische Heilpädagogik
 
 6
 4
-
 4
 
 mit zusätzlich einer anerkannten Facherweiterung
@@ -2296,7 +2393,6 @@ Fachlehrdiplom
 6
 
 3
-
 5
 
 6
@@ -2328,6 +2424,8 @@ Stufe Sek I
 
 4
 
+RSV VS
+
 Lohnband
 Stufenlehrdiplom
 
@@ -2338,14 +2436,11 @@ Lohnband
 Diplom Schulische Heilpädagogik
 
 5
-
 5
-
 6
 
 6
 4
 
 5
-
 6
