@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213601/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz (GG)
-Vom 16. Februar 1992 (Stand 1. Januar 2022)
+Vom 16. Februar 1992 (Stand 1. Januar 2023)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -32,8 +32,8 @@ den Finanzhaushalt;
 d)
 die Zusammenarbeit der Gemeinden und die Veränderung im
 Gemeindebestand;
-e)
-das Beschwerderecht und die Staatsaufsicht.
+e)*
+den Rechtsschutz und die Staatsaufsicht.
 § 2
 II. Organisation
 1
@@ -116,8 +116,10 @@ Erwerb und Verlust des Gemeindebürgerrechts richten sich nach der eidgenössisc
 
 2
 
-131.1
 3. Organisation der Gemeinden
+
+131.1
+
 3.1. Allgemeine Organisation
 3.1.1. Organe, Einberufung, Sitzungsleitung, Protokoll,
 Öffentlichkeit der Verhandlungen
@@ -840,7 +842,6 @@ Das Gemeindeparlament kann der Initiative einen Gegenvorschlag gegenüberstellen
 Über Initiative und Gegenvorschlag ist gleichzeitig abzustimmen.
 3
 Die Stimmberechtigten können beide Vorlagen annehmen oder ablehnen.
-
 14
 
 131.1
@@ -1026,7 +1027,6 @@ III. Geschäftsvorbereitung
 1
 Das Gemeindeparlament kann die Geschäfte von einzelnen Mitgliedern
 oder Kommissionen vorbereiten lassen.
-
 17
 
 131.1
@@ -1093,8 +1093,10 @@ In der Gemeindeordnung ist zu regeln, ob das Gemeindeparlament oder
 der Gemeinderat die Ressorts den einzelnen Mitgliedern des Gemeinderates zuweist.
 18
 
-131.1
 4. Kommissionen
+
+131.1
+
 4.1. Allgemeines
 § 99
 I. Zusammensetzung
@@ -1241,7 +1243,6 @@ a)*
 wenn sie selbst, ihre Ehegatten, eingetragenen Partner oder Partnerinnen, durch faktische Lebensgemeinschaft verbundenen Personen,
 Eltern, Kinder und Geschwister oder ihre unmittelbaren Vorgesetzten an der zu behandelnden Angelegenheit ein persönliches oder
 materielles Interesse besitzen;
-
 21
 
 131.1
@@ -2135,8 +2136,8 @@ die ordentliche oder ausserordentliche Gemeindeorganisation auszugestalten und z
 2
 Die Bestimmungen über die politischen Rechte der Stimmberechtigten,
 die Gemeindeorganisation, die Dienstverhältnisse, den Finanzhaushalt, das
-Gemeindearchiv, das Beschwerderecht und die Staatsaufsicht sind auf den
-Zweckverband sinngemäss anwendbar.
+Gemeindearchiv, den Rechtsschutz und die Staatsaufsicht sind auf den
+Zweckverband sinngemäss anwendbar.*
 
 37
 
@@ -2248,32 +2249,36 @@ Das Trennungsverfahren ist vom Regierungsrat anzuordnen, wenn die
 Stimmberechtigten der Einwohnergemeinde oder der Bürgergemeinde es
 in einer Urnenabstimmung verlangen und dafür wichtige Gründe vorliegen.
 
-10. Beschwerderecht
-10.1. Gemeindeinternes Beschwerderecht
+10. Rechtsschutz*
+10.1. Gemeindeinterner Rechtsschutz*
 § 197* I. Beschwerdeorgan
 1
-Gegen Verfügungen und Beschlüsse von Angestellten, Beamten oder Beamtinnen, Kommissionen, gemeindeeigenen Unternehmung oder Anstalt
-kann beim Gemeinderat Beschwerde erhoben werden.
+Gegen Verfügungen und Beschlüsse von Angestellten, Beamten oder Beamtinnen, Kommissionen, gemeindeeigenen Unternehmungen oder Anstalten kann beim Gemeinderat Beschwerde erhoben werden.*
 2
 In der Gemeindeordnung kann anstelle des Gemeinderates die Gemeinderatskommission oder eine besondere Kommission als letzte Beschwerdeinstanz der Gemeinde eingesetzt werden.
 3
 Wo es das übergeordnete Recht nicht verlangt, kann in der Gemeindeordnung oder in einem anderen rechtsetzenden Reglement auf ein
 gemeindeinternes Verfahren ganz verzichtet werden.
-§ 198* II. Legitimation
+§ 198* II. Beschwerderecht*
 1
-Zur Beschwerde berechtigt ist, wer von einer Verfügung oder einem Beschluss berührt wird und ein schutzwürdiges eigenes Interesse nachweist.
+Zur Beschwerde ist berechtigt, wer durch eine Verfügung oder einen Beschluss besonders berührt wird und ein schutzwürdiges Interesse an deren
+oder dessen Aufhebung oder Änderung hat.*
 2
 Die Beschwerde ist auch zulässig wegen Rechtsverzögerung und Rechtsverweigerung.
 
-10.2. Beschwerden an den Regierungsrat und an das
-Departement
-§ 199* I. Beschwerden gegen Beschlüsse
+10.2. Beschwerden an das Departement*
+§ 199* I. Grundsatz*
 1
-Wer stimmberechtigt ist, oder wer von einem Beschluss besonders berührt wird und ein schutzwürdiges eigenes Interesse hat, kann beim Regierungsrat Beschwerde erheben gegen die von den Stimmberechtigten an
-der Gemeindeversammlung oder an der Urne gefassten Beschlüsse.*
+Das Departement beurteilt Beschwerden gegen Beschlüsse, welche:*
+a)*
+von den Stimmberechtigten an der Gemeindeversammlung oder an
+der Urne gefasst wurden;
+b)*
+letztinstanzlich von Gemeindebehörden gefasst wurden;
+c)*
+die politischen Rechte der Stimmberechtigten verletzen können.
 2
-Gegen letztinstanzliche Beschlüsse der Gemeindebehörden kann nur Beschwerde erheben, wer von einem Beschluss besonders berührt wird und
-ein schutzwürdiges eigenes Interesse hat.*
+…*
 3
 Die Beschwerde ist auch zulässig wegen Rechtsverzögerung und Rechtsverweigerung.
 4
@@ -2282,63 +2287,72 @@ anfechten. In diesem Falle vertritt ein Stimmberechtigter oder eine Stimmberecht
 40
 
 131.1
-§ 200 II. Beschwerden in besonderen Fällen*
+§ 199bis* II. Ausnahmen
 1
-Beim Departement kann Beschwerde geführt werden gegen*
+Die Beschwerde ist unzulässig:
 a)
-Beschlüsse über Nichtwiederwahlen, die nicht von der Gemeindeversammlung, vom Gemeindeparlament oder an der Urne gefasst werden;
+gegen kommunale Erlasse;
 b)
-gegen die Kündigung definitiver Anstellungsverhältnisse und die
-Entlassung aus wichtigen Gründen;
+gegen kommunale Volkswahlen oder -abstimmungen an der Urne,
+soweit die Verletzung der politischen Rechte der Stimmberechtigten
+geltend gemacht wird;
 c)
-gegen Beschlüsse über Rechtsansprüche aus dem Bundesgesetz über
-die Gleichstellung von Frau und Mann vom 24. März 1995;
-d)
-gegen Beschlüsse über Einreihung und Beförderung in Besoldungsklassen und -stufen;
-e)
-gegen Disziplinarmassnahmen;
-f)*
-Beschlüsse, welche im Einzelfall gestützt auf öffentliches Recht Rechte oder Pflichten einer Person hoheitlich, einseitig und verbindlich
-festlegen;
-g)* Beschlüsse, welche die politischen Rechte der Stimmberechtigten
-verletzen können.
+bei rein vermögensrechtlichen Streitigkeiten öffentlich-rechtlicher
+Natur.
 2
-Gegen die Verfügung des Departementes ist die Verwaltungsgerichtsbeschwerde zulässig.
-3
 Der Rechtsschutz der Lehrkräfte an den Volksschulen richtet sich nach der
-Gesetzgebung über das Staatspersonal.*
-§ 201 III. Beschwerden gegen interkommunale Organisationen
+Gesetzgebung über das Staatspersonal.
+§ 199ter*III. Beschwerderecht
+1
+Zur Beschwerde ist berechtigt, wer durch einen Beschluss besonders berührt wird und ein schutzwürdiges Interesse an dessen Aufhebung oder
+Änderung hat.
+2
+Bei Beschlüssen, die von den Stimmberechtigten an der Gemeindeversammlung oder an der Urne gefasst wurden (§ 199 Abs. 1 Bst. a) oder welche die politischen Rechte der Stimmberechtigten verletzen können (§ 199
+Abs. 1 Bst. c) steht das Beschwerderecht ausserdem jeder Person zu, die in
+der betreffenden Angelegenheit stimmberechtigt ist.
+§ 200 IV. Verwaltungsgerichtsbeschwerde*
+1
+…*
+2
+Gegen den Beschwerdeentscheid des Departements ist die Verwaltungsgerichtsbeschwerde zulässig.*
+3
+Zur Beschwerde ist berechtigt, wer durch einen Beschwerdeentscheid des
+Departements besonders berührt wird und ein schutzwürdiges Interesse an
+dessen Aufhebung oder Änderung hat.*
+4
+Bei Beschwerdeentscheiden des Departements über Beschlüsse, welche
+die politischen Rechte der Stimmberechtigten verletzen können (§ 199 Abs.
+1 Bst. c), steht das Beschwerderecht ausserdem jeder Person zu, die in der
+betreffenden Angelegenheit stimmberechtigt ist.*
+§ 201 V. Beschwerden gegen interkommunale Organisationen*
 1
 Die Beschlüsse der Zweckverbände und der übrigen der Zusammenarbeit
 der Gemeinden dienenden öffentlich-rechtlichen Organisationen sind nach
 den Vorschriften dieses Abschnittes anfechtbar und überprüfbar.
 
 10.3. Beschwerdeverfahren
-§ 202 1. Beschwerdefrist
+§ 202 I. Beschwerdefrist*
 1
-Beschwerden sind innert 10 Tagen, seit der anzufechtende Beschluss öffentlich bekanntgemacht oder schriftlich mitgeteilt wurde, einzureichen.
+Beschwerden sind innert 10 Tagen, seit die anzufechtende Verfügung
+oder der anzufechtende Beschluss öffentlich bekanntgemacht oder schriftlich mitgeteilt wurde, einzureichen.*
 2
 Will ein Stimmberechtigter oder eine Stimmberechtigte, der Gemeinderat
 oder der Vorstand des Zweckverbandes gegen einen Beschluss der Gesamtheit der Stimmberechtigten Beschwerde erheben, beginnt die Beschwerdefrist an dem der Gemeindeversammlung, Zweckverbandsversammlung
 oder Urnenabstimmung folgenden Tag.
-3
-Absatz 2 ist sinngemäss anzuwenden, wenn ein Behördemitglied gegen
-den Beschluss der eigenen Behörde Beschwerde erhebt.
-§ 203 II. Beschwerdegründe und Verfahren
-1
-Die Beschwerdegründe und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz1).
-
-1)
-
-BGS 124.11.
-
 41
 
 131.1
+Absatz 2 ist sinngemäss anzuwenden, wenn ein Behördemitglied gegen
+den Beschluss der eigenen Behörde Beschwerde erhebt.
+3
+
+§ 203 II. Verfahren*
+1
+Soweit nichts anderes bestimmt ist, finden auf das Verfahren die Bestimmungen des Verwaltungsrechtspflegegesetzes1) Anwendung.*
 § 204 III. Entscheid
 1
-Ist die Beschwerde begründet, so hebt die Beschwerdeinstanz den angefochtenen Beschluss auf und weist die Sache zurück oder entscheidet
-selbst.
+Ist die Beschwerde begründet, so hebt die Beschwerdeinstanz die angefochtene Verfügung oder den angefochtenen Beschluss auf und weist die
+Sache zurück oder entscheidet selbst.*
 2
 Wurden nur Vorschriften formeller Art verletzt, wird der angefochtene
 Beschluss nur aufgehoben, wenn:
@@ -2347,7 +2361,9 @@ die verletzten Vorschriften eingehalten werden müssen, damit gesetzlich gültig
 b)
 mit der Verletzung der Vorschriften die Beschlussfassung wesentlich
 beeinflusst wurde oder im betreffenden Fall wesentlich hätte beeinflusst werden können.
-§ 205 IV. Vorbehaltenes Recht
+
+10.4. Spezialgesetzgebung*
+§ 205 Vorbehaltenes Recht*
 1
 Die Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
 
@@ -2376,17 +2392,23 @@ Der Regierungsrat setzt das Departement, das Gemeindeamt oder das
 Oberamt insbesondere ein, um
 a)
 die Gemeinden in rechtlichen und organisatorischen Fragen zu beraten;
-b)
-bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
-c)
-bei Missständen die Untersuchung zu führen.
-§ 208bis*Leistungsvereinbarungen und Controlling
-1
-Der Regierungsrat kann Leistungsvereinbarungen mit Dritten abschliessen, wenn sie die geforderten Leistungen nach diesem Gesetz besser erfüllen können als die Verwaltung.
+
+1)
 
 42
 
+BGS 124.11.
+
 131.1
+b)
+c)
+
+bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
+bei Missständen die Untersuchung zu führen.
+
+§ 208bis* Leistungsvereinbarungen und Controlling
+1
+Der Regierungsrat kann Leistungsvereinbarungen mit Dritten abschliessen, wenn sie die geforderten Leistungen nach diesem Gesetz besser erfüllen können als die Verwaltung.
 § 209* III. Reglementsgenehmigung
 1. Zuständigkeit
 1
@@ -2425,7 +2447,11 @@ die erforderlichen Anordnungen treffen oder die entsprechenden Massnahmen durchf
 3
 Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf
 Kosten der Gemeinde durch.*
-§ 212bis* 2a. Sanierungsbeitrag
+
+43
+
+131.1
+§ 212bis*2a. Sanierungsbeitrag
 1
 An sanierungsbedürftige Gemeinden kann ein einmaliger Unterstützungsbeitrag zum Abbau des Bilanzfehlbetrages ausgerichtet werden.
 2
@@ -2435,10 +2461,6 @@ ein Bilanzfehlbetrag im steuerfinanzierten Haushalt vorliegt;
 b)
 sie bereit sind, eigene Anstrengungen zur Gesundung ihrer Finanzen
 einzuleiten und einen Sanierungsvertrag mit dem Kanton zu unterzeichnen, welcher die Auflagen an die Gemeinde regelt.
-
-43
-
-131.1
 § 213
 
 3. Entzug der Selbstverwaltung
@@ -2471,12 +2493,6 @@ Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 Mit dem Inkrafttreten dieses Gesetzes ist das Gemeindegesetz vom 27.
 März 19491) aufgehoben.
 
-12.2. Übergangsbestimmung zur Teilrevision vom 28.
-Juni 2006*
-§ 217bis*Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
-1
-Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 28. Juni 2006 an.
-
 1)
 
 44
@@ -2484,6 +2500,14 @@ Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der
 GS 78 Beilage nach 67; GS 85, 1090.
 
 131.1
+
+12.2. Übergangsbestimmung zur Teilrevision vom 28.
+Juni 2006*
+
+§ 217bis* Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
+1
+Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 28. Juni 2006 an.
+
 12.3. Übergangsbestimmungen zur Teilrevision vom 5.
 November 2014*
 § 217ter*I. Neubewertung Finanzvermögen
@@ -2523,18 +2547,21 @@ Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der
 1
 Für die Bürger- und Kirchgemeinden gelten die bisherigen Bestimmungen
 (Stand 1. Januar 2010) des sechsten Titels dieses Gesetzes weiterhin.
-2
-Der Regierungsrat bestimmt den Zeitpunkt, ab welchem die neuen Bestimmungen des sechsten Titels dieses Gesetzes auch für die Bürger- und
-Kirchgemeinden gelten.1)
-
-1)
-
-Gemäss RRB Nr. 2021/679 vom 18. Mai 2021, Ziffer 2.1 gelten die neuen Bestimmungen des sechsten Titels des Gemeindegesetzes (KRB Nr. RG 084/2024 vom
-5. November 2014) ab 1. Januar 2022 auch für die Bürger- und Kirchgemeinden.
-
 45
 
 131.1
+Der Regierungsrat bestimmt den Zeitpunkt, ab welchem die neuen Bestimmungen des sechsten Titels dieses Gesetzes auch für die Bürger- und
+Kirchgemeinden gelten.1)
+2
+
+12.3.bis Übergangsbestimmungen zur Teilrevision vom 28.
+Juni 2022*
+§ 217octies* Zuständigkeit für die Beschwerdebeurteilung
+1
+Die Zuständigkeit für die Beurteilung von Beschwerden, welche vor dem
+Inkrafttreten der Teilrevision vom 28. Juni 2022 erhoben wurden, aber erst
+nach dem Inkrafttreten der Teilrevision vom 28. Juni 2022 beurteilt werden, richtet sich nach dem bisherigen Recht.
+
 12.4. Vollzug*
 § 218 Vollzugsverordnungen*
 1
@@ -2551,7 +2578,12 @@ in ihrem Amt, bis die verfassungsmässige Amtsdauer abgelaufen ist. Neuwahlen un
 Inkrafttreten am 1. Juli 1992.
 Publiziert als Beilage zum Amtsblatt vom 10. April 1992.
 
+1)
+
 46
+
+Gemäss RRB Nr. 2021/679 vom 18. Mai 2021, Ziffer 2.1 gelten die neuen Bestimmungen des sechsten Titels des Gemeindegesetzes (KRB Nr. RG 084/2024 vom
+5. November 2014) ab 1. Januar 2022 auch für die Bürger- und Kirchgemeinden.
 
 131.1
 * Änderungstabelle - Nach Beschluss
@@ -3567,15 +3599,18 @@ Beschluss
 Inkrafttreten
 01.01.2016
 
-Element
-§ 219
-
 30.11.2014
 11.05.2016
 12.09.2018
 01.07.2020
 27.09.2020
 27.09.2020
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 01.01.2016
 01.01.2017
@@ -3583,22 +3618,161 @@ Element
 01.01.2022
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
-§ 190bis Abs. 3
-§ 31bis
-§ 175 Abs. 4
-§ 148 Abs. 3
-§ 90 Abs. 2
-§ 93bis
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+28.06.2022
+
+01.01.2023
+
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+
+Element
+§ 219
 
 Änderung
 Sachüberschrift
 geändert
+§ 190bis Abs. 3
 geändert
+§ 31bis
 eingefügt
+§ 175 Abs. 4
 eingefügt
+§ 148 Abs. 3
 eingefügt
+§ 90 Abs. 2
 geändert
+bis
+§ 93
+eingefügt
+§ 1 Abs. 1, e)
+geändert
+§ 185 Abs. 2
+geändert
+Titel 10.
+geändert
+Titel 10.1.
+geändert
+§ 197 Abs. 1
+geändert
+§ 198
+Sachüberschrift
+geändert
+§ 198 Abs. 1
+geändert
+Titel 10.2.
+geändert
+§ 199
+Sachüberschrift
+geändert
+§ 199 Abs. 1
+geändert
+§ 199 Abs. 1, a) eingefügt
+§ 199 Abs. 1, b) eingefügt
+§ 199 Abs. 1, c) eingefügt
+§ 199 Abs. 2
+aufgehoben
+§ 199bis
+eingefügt
+§ 199ter
+eingefügt
+§ 200
+Sachüberschrift
+geändert
+§ 200 Abs. 1
+aufgehoben
+§ 200 Abs. 2
+geändert
+§ 200 Abs. 3
+geändert
+§ 200 Abs. 4
+eingefügt
+§ 201
+Sachüberschrift
+geändert
+§ 202
+Sachüberschrift
+geändert
+§ 202 Abs. 1
+geändert
+§ 203
+Sachüberschrift
+geändert
+§ 203 Abs. 1
+geändert
+§ 204 Abs. 1
+geändert
+Titel 10.4.
+eingefügt
+§ 205
+Sachüberschrift
+geändert
+Titel 12.3.bis
+eingefügt
+§ 217octies
 eingefügt
 
 GS Fundstelle
@@ -3609,12 +3783,44 @@ GS 2018, 20
 GS 2020, 41
 GS 2020, 57
 GS 2020, 57
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
 
 51
 
 131.1
 * Änderungstabelle - Nach Artikel
 Element
+§ 1 Abs. 1, e)
 §4
 §6
 §7
@@ -3648,6 +3854,7 @@ Element
 § 71
 
 Beschluss
+28.06.2022
 26.01.2005
 21.02.2001
 21.02.2001
@@ -3674,6 +3881,7 @@ Beschluss
 05.11.2014
 
 Inkrafttreten
+01.01.2023
 01.06.2005
 01.01.2003
 01.01.2003
@@ -3700,6 +3908,7 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+geändert
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -3726,6 +3935,7 @@ aufgehoben
 geändert
 
 GS Fundstelle
+GS 2022, 22
 GS 2014, 61
 GS 2014, 61
 GS 2016, 17
@@ -3767,7 +3977,6 @@ GS 2014, 61
 § 105
 § 106
 § 107
-§ 112 Abs. 1, b)
 
 26.01.2005
 26.01.2005
@@ -3785,7 +3994,6 @@ GS 2014, 61
 26.01.2005
 26.01.2005
 26.01.2005
-28.06.2006
 
 01.06.2005
 01.06.2005
@@ -3803,7 +4011,6 @@ GS 2014, 61
 01.06.2005
 01.06.2005
 01.06.2005
-01.01.2007
 
 eingefügt
 geändert
@@ -3826,7 +4033,6 @@ totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 52
 
@@ -3839,6 +4045,7 @@ GS 2014, 61
 
 131.1
 Element
+§ 112 Abs. 1, b)
 § 113 Abs. 1, a)
 § 114
 § 117 Abs. 1, a)
@@ -3855,6 +4062,7 @@ Beschluss
 28.06.2006
 28.06.2006
 28.06.2006
+28.06.2006
 26.01.2005
 26.01.2005
 26.01.2005
@@ -3865,6 +4073,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2007
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3872,6 +4081,7 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+geändert
 geändert
 totalrevidiert
 geändert
@@ -4001,7 +4211,6 @@ Titel 6.3.
 § 146bis Abs. 2
 § 147 Abs. 1
 § 147 Abs. 3
-§ 147 Abs. 4
 
 05.11.2014
 05.11.2014
@@ -4010,13 +4219,11 @@ Titel 6.3.
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
 01.01.2016
 01.01.2016
 01.01.2016
 01.06.2005
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4065,9 +4272,7 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
 
-GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -4110,6 +4315,7 @@ GS 2014, 61
 
 131.1
 Element
+§ 147 Abs. 4
 § 148 Abs. 1
 § 148 Abs. 1, a)
 § 148 Abs. 1, b)
@@ -4128,10 +4334,12 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+05.11.2014
 01.07.2020
 05.11.2014
 
 Inkrafttreten
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4262,14 +4470,11 @@ m)
 § 154 Abs. 1
 § 154 Abs. 2
 § 154 Abs. 3
-§ 154 Abs. 4
 
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4277,6 +4482,7 @@ m)
 54
 
 Änderung
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -4309,6 +4515,7 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -4340,7 +4547,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 GS 2014, 61
 GS 2014, 61
@@ -4372,7 +4578,6 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 
-GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -4385,6 +4590,7 @@ GS 2014, 61
 
 131.1
 Element
+§ 154 Abs. 4
 § 154bis
 § 156
 Titel 7.1.
@@ -4406,6 +4612,7 @@ b), 3.
 § 181
 § 183 Abs. 2
 § 185
+§ 185 Abs. 2
 § 190bis
 § 190bis Abs. 1
 § 190bis Abs. 3
@@ -4413,14 +4620,15 @@ b), 3.
 § 190bis Abs. 3
 § 193
 § 194 Abs. 1
+Titel 10.
+Titel 10.1.
 § 197
+§ 197 Abs. 1
 § 198
-§ 199
-§ 199 Abs. 1
-§ 199 Abs. 2
-§ 200
+§ 198
 
 Beschluss
+05.11.2014
 05.11.2014
 26.01.2005
 26.01.2005
@@ -4437,6 +4645,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2016
+01.01.2016
 01.06.2005
 01.06.2005
 01.06.2005
@@ -4451,6 +4660,7 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+aufgehoben
 eingefügt
 totalrevidiert
 aufgehoben
@@ -4468,6 +4678,7 @@ geändert
 GS Fundstelle
 GS 2014, 61
 GS 2014, 61
+GS 2014, 61
 
 26.01.2005
 12.09.2018
@@ -4476,6 +4687,7 @@ GS 2014, 61
 26.01.2005
 26.01.2005
 26.01.2005
+28.06.2022
 26.01.2005
 05.11.2014
 09.03.2010
@@ -4483,12 +4695,12 @@ GS 2014, 61
 30.11.2014
 26.01.2005
 26.01.2005
+28.06.2022
+28.06.2022
 26.01.2005
+28.06.2022
 26.01.2005
-26.01.2005
-29.10.2008
-29.10.2008
-04.05.1997
+28.06.2022
 
 01.06.2005
 01.01.2019
@@ -4497,6 +4709,7 @@ GS 2014, 61
 01.06.2005
 01.06.2005
 01.06.2005
+01.01.2023
 01.06.2005
 01.01.2015
 01.01.2010
@@ -4504,24 +4717,195 @@ GS 2014, 61
 01.01.2016
 01.06.2005
 01.06.2005
+01.01.2023
+01.01.2023
 01.06.2005
+01.01.2023
 01.06.2005
-01.06.2005
-01.01.2009
-01.01.2009
-01.07.1997
+01.01.2023
 
 GS 2018, 20
 GS 2014, 61
+GS 2022, 22
 GS 2014, 62
 GS 2014, 62
 GS 2014, 67
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+
+§ 198 Abs. 1
+Titel 10.2.
+§ 199
+§ 199
+
+28.06.2022
+28.06.2022
+26.01.2005
+28.06.2022
+
+01.01.2023
+01.01.2023
+01.06.2005
+01.01.2023
+
+§ 199 Abs. 1
+§ 199 Abs. 1
+§ 199 Abs. 1, a)
+§ 199 Abs. 1, b)
+§ 199 Abs. 1, c)
+§ 199 Abs. 2
+§ 199 Abs. 2
+§ 199bis
+§ 199ter
+§ 200
+
+29.10.2008
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+29.10.2008
+28.06.2022
+28.06.2022
+28.06.2022
+04.05.1997
+
+01.01.2009
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2009
+01.01.2023
+01.01.2023
+01.01.2023
+01.07.1997
+
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
 -
 
+55
+
+131.1
+Element
+§ 200
+
+Beschluss
+28.06.2022
+
+Inkrafttreten
+01.01.2023
+
+§ 200 Abs. 1
 § 200 Abs. 1
 § 200 Abs. 1, f)
 § 200 Abs. 1, g)
+§ 200 Abs. 2
 § 200 Abs. 3
+§ 200 Abs. 3
+§ 200 Abs. 4
+§ 201
+
+26.01.2005
+28.06.2022
+29.10.2008
+29.10.2008
+28.06.2022
+08.11.2000
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.06.2005
+01.01.2023
+01.01.2009
+01.01.2009
+01.01.2023
+01.08.2001
+01.01.2023
+01.01.2023
+01.01.2023
+
+§ 202
+
+28.06.2022
+
+01.01.2023
+
+§ 202 Abs. 1
+§ 203
+
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+
+§ 203 Abs. 1
+§ 204 Abs. 1
+Titel 10.4.
+§ 205
+
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
 § 208bis
 § 209
 § 209 Abs. 3
@@ -4533,10 +4917,6 @@ Titel 12.2.
 § 217bis
 § 217bis
 
-26.01.2005
-29.10.2008
-29.10.2008
-08.11.2000
 03.09.2003
 26.01.2005
 29.10.2008
@@ -4548,10 +4928,6 @@ Titel 12.2.
 28.06.2006
 05.11.2014
 
-01.06.2005
-01.01.2009
-01.01.2009
-01.08.2001
 01.01.2005
 01.06.2005
 01.01.2009
@@ -4567,84 +4943,32 @@ Titel 12.3.
 § 217ter
 § 217quater
 § 217quinquies
-
-05.11.2014
-05.11.2014
-05.11.2014
-05.11.2014
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
-55
-
-131.1
-Element
 § 217sexies
 § 217septies
+Titel 12.3.bis
+§ 217octies
 Titel 12.4.
 § 218
 
-Beschluss
 05.11.2014
 05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+28.06.2022
+28.06.2022
 05.11.2014
 05.11.2014
 
-Inkrafttreten
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2023
+01.01.2023
 01.01.2016
 01.01.2016
 
@@ -4660,6 +4984,45 @@ Titel 12.5.
 56
 
 Änderung
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4670,8 +5033,30 @@ Sachüberschrift
 geändert
 
 GS Fundstelle
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
+GS 2022, 22
 GS 2014, 61
 GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2022, 22
+GS 2022, 22
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
