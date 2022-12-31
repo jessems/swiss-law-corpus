@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.0"
 title: "Loi sur l'action sociale"
 lang: "fr"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221271/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10370"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'action sociale (LASoc)1)
 
 Etat au
-1er septembre 2022
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes dans
@@ -228,15 +228,18 @@ h) allocations familiales versées aux personnes sans activité lucrative;
 
 8)
 
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015, modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021 et A du 28 juin 2022 (FO
-2022 N° 27) avec effet au 1er septembre 2022
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021, A du 28 juin
+2022 (FO 2022 N° 27) avec effet au 1er septembre 2022 et L du 7 décembre 2022 (FO 2022
+N° 51) avec effet au 1er janvier 2023
 
 3
 
 831.0
 i) frais d’exécution selon la loi fédérale sur les prestations transitoires pour les
-chômeurs âgés (LPtra), du 19 juin 20209).
+chômeurs âgés (LPtra), du 19 juin 20209);
+j) lutte contre le surendettement, pour les axes et compétences qui relèvent du
+
+département en charge de l’action sociale.
 2. Composition
 
 Art. 12b10) 1Le conseil des autorités d'action sociale est composé de la cheffe
@@ -295,17 +298,11 @@ Les regroupements comprenant au moins une commune dotée d’un exécutif
 professionnel peuvent être dispensés de cette obligation par le Conseil d'Etat.
 2
 
-3
-
-Les conseillers communaux et conseillères communales responsables des
-affaires sociales se réunissent en assemblée pour désigner les membres de la
-commission. Ceux-ci sont choisis en son sein.
-
 9)
 
 RS 837.2
 Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
-L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 11) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
 L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 12) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
@@ -318,6 +315,11 @@ modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 4
 
 831.0
+3
+
+Les conseillers communaux et conseillères communales responsables des
+affaires sociales se réunissent en assemblée pour désigner les membres de la
+commission. Ceux-ci sont choisis en son sein.
 4
 
 Participent à titre consultatif aux séances de la commission:
@@ -374,11 +376,6 @@ Personnes
 Art. 20 1L'aide sociale aux personnes dans le besoin, domiciliées dans le
 domiciliées dans le canton, incombe à la commune de domicile.
 canton
-2
-
-Par domicile, on entend le domicile d'assistance au sens de la loi fédérale sur
-la compétence en matière d'assistance des personnes dans le besoin (loi
-fédérale en matière d'assistance, LAS), du 24 juin 1977.
 
 15)
 
@@ -387,6 +384,11 @@ Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 e
 5
 
 831.0
+2
+
+Par domicile, on entend le domicile d'assistance au sens de la loi fédérale sur
+la compétence en matière d'assistance des personnes dans le besoin (loi
+fédérale en matière d'assistance, LAS), du 24 juin 1977.
 Personnes sans
 domicile
 d'assistance
@@ -453,16 +455,9 @@ gestion du dossier à un tiers.
 Biens du
 bénéficiaire
 
-Art. 27 1Les membres des autorités et les personnes chargées de l'aide sociale
-ne peuvent disposer du revenu et de la fortune du bénéficiaire d'une aide sans
-le consentement de l'intéressé ou de son représentant légal.
-2
-
-Ils ne peuvent disposer de sa succession sans le consentement des héritiers.
-
 16)
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
 modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 17) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 18) RSN 831.4
@@ -471,6 +466,13 @@ modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 6
 
 831.0
+Art. 27 1Les membres des autorités et les personnes chargées de l'aide sociale
+ne peuvent disposer du revenu et de la fortune du bénéficiaire d'une aide sans
+le consentement de l'intéressé ou de son représentant légal.
+2
+
+Ils ne peuvent disposer de sa succession sans le consentement des héritiers.
+
 3
 
 Demeurent réservées les dispositions relatives aux prestations d'assurances
@@ -540,19 +542,12 @@ gratuitement aux autorités d'aide sociale les renseignements nécessaires.
 
 Abrogé
 
-Décision
-
-Art. 34 Lorsque l'instruction est terminée, l'autorité statue sur la demande
-d'aide sociale et prend les mesures commandées par les circonstances.
-
-Modification de
-l'aide
 20)
 
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
-22) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014 et L du 24
+22) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014 et L du 24
 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 23) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 21)
@@ -560,8 +555,17 @@ juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 7
 
 831.0
+Décision
+
+Art. 34 Lorsque l'instruction est terminée, l'autorité statue sur la demande
+d'aide sociale et prend les mesures commandées par les circonstances.
+
+Modification de
+l'aide
+
 Art. 35 L'autorité d'aide sociale ne peut réduire ou supprimer l'aide ou en
 modifier la nature sans avoir entendu le bénéficiaire.
+
 Gratuité
 
 Art. 36 La procédure d'aide sociale est gratuite.
@@ -632,23 +636,24 @@ bénéficiaire
 Art. 4228) 1Le bénéficiaire est tenu de signaler sans retard à l'autorité d'aide
 sociale, respectivement au guichet social régional, tout changement dans sa
 situation pouvant entraîner la modification de l'aide.
-2
-
-Il doit également signaler tout changement de lieu de séjour ou de domicile.
-
-Contrôles
 24)
 
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 26) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-27) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
+27) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 25)
 
 8
 
 831.0
+2
+
+Il doit également signaler tout changement de lieu de séjour ou de domicile.
+
+Contrôles
+
 Art. 42a29) 1Les autorités d’aide sociale, par le service, peuvent charger le
 service désigné par le Conseil d'Etat d'effectuer des contrôles portant sur les
 conditions d'octroi de l’aide matérielle, sur la conformité de l'utilisation des
@@ -716,7 +721,6 @@ a reçu l'aide.
 
 Les modalités de restitution sont fixées en tenant compte des capacités
 économiques du bénéficiaire.
-Avances
 
 29)
 
@@ -728,9 +732,12 @@ Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 9
 
 831.0
+Avances
+
 Art. 43a32) L'aide matérielle versée à titre d'avances dans l'attente de
 prestations d'assurances sociales ou d’autres prestations financières est
 remboursable dès que celles-ci sont accordées.
+
 Intérêt
 
 Art. 44 La dette à rembourser ne produit pas d'intérêts, sauf si l'aide a été
@@ -886,7 +893,7 @@ L'autorité d'aide sociale peut prendre en considération des projets d'insertio
 particuliers proposés par les bénéficiaires.
 37)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 6
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 6
 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
 38) RS 210
 39) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
@@ -961,10 +968,10 @@ critères d'organisation définis par la loi et les dispositions d'application;
 
 40)
 
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
 du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 41) Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-42) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
+42) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
 du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
 43) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 
@@ -1120,7 +1127,7 @@ données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDTJU
 
 14
 
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 
 831.0
 CHAPITRE 750)
@@ -1201,7 +1208,7 @@ RSN 152.130
 45) avec effet au 1er janvier 2011
 54) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 55) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-56) Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+56) Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
 51)
 
 15
