@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/414.253.855-116.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.855-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -103,9 +103,9 @@ Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgab
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 12 Titel
+###### § 12[^9] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in International Business» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in International Business» abgeschlossen.
 
 ###### § 13[^5] Bestehensvoraussetzungen
 
@@ -118,7 +118,7 @@ Der Mastertitel wird vergeben, wenn
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 15[^9] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 15[^10] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -135,7 +135,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang International Business 
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -153,5 +153,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^6]: Fassung gemäss B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^7]: Aufgehoben durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^8]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
-[^9]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^10]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^9]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 521; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^10]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^11]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
