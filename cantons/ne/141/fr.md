@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219710/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les droits politiques (LDP)
 
 Etat au
-1er juillet 2022
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -68,7 +68,7 @@ RLN XI 90
 1) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002, L du 4
 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 3 novembre 2009 (FO
 2009 N° 45) avec effet au 1er mai 2011
-2) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+2) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 3) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002, et L du 25 mars
 2003 (FO 2003 No 27)
 
@@ -151,7 +151,7 @@ Le registre peut être consulté par les électrices et électeurs.
 2
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 6
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
+novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, L du 31
 octobre 2006 (FO 2006 N° 85) et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
 effet au 1er janvier 2013
@@ -223,7 +223,7 @@ Délai d'envoi
 
 9)
 
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et modifié
 par L du 25 mars 2003 (FO 2003 No 27)
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
@@ -304,7 +304,7 @@ Matériel de vote
 10)
 
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 12) Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 13) Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 14) Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68)
@@ -327,6 +327,10 @@ Art. 9a16) 1La chancellerie d'Etat, pour le compte des communes et de manière
 individualisée, fait parvenir simultanément aux électrices et électeurs de
 chacune d'entre elles, le matériel de vote nécessaire pour exercer leur droit de
 vote au bureau de vote ou par correspondance.
+1bis
+
+Le matériel de vote des électrices et électeurs protégés par une mesure de
+protection de l’adulte est adressé directement à leur domicile.
 2
 
 Le matériel de vote doit parvenir aux électrices et électeurs des communes:
@@ -377,24 +381,22 @@ c) du syndicat intercommunal, pour les scrutins du syndicat.
 Convocation des
 électeurs
 
-Art. 1118) 1Huit semaines au moins avant chaque scrutin, l'autorité compétente
-convoque les électrices et électeurs par arrêté publié dans la Feuille officielle et
-sur le site Internet de l'Etat.
 15)
 
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, modifié par
-L du 4 septembre 2007 (FO 2007 N° 68) et L du 23 juin 2015 (FO 2015 N° 27) avec effet au
-1er novembre 2015
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
+Teneur selon L du 4 septembre 2007 (FO 2007 N° 68), L du 23 juin 2015 (FO 2015 N° 27)
+avec effet au 1er novembre 2015 et L du 27 septembre 2022 (FO 2022 N° 42) avec effet au 1 er
+janvier 2023
 17) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 30
-mai 2006 (FO 2006 N° 42)
-18) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 30
 mai 2006 (FO 2006 N° 42)
 16)
 
 5
 
 141
+Art. 1118) 1Huit semaines au moins avant chaque scrutin, l'autorité compétente
+convoque les électrices et électeurs par arrêté publié dans la Feuille officielle et
+sur le site Internet de l'Etat.
 2
 
 Lors de scrutins communaux, les communes peuvent également, à leurs frais,
@@ -464,6 +466,19 @@ le peuple.
 
 En matière de scrutins communaux, cette compétence appartient au Conseil
 communal.
+
+18)
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30
+mai 2006 (FO 2006 N° 42)
+19) Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 26 juin 2019 (FO 2019 N° 28)
+avec effet dès le 1er janvier 2020
+20) Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+21) Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+
+6
+
+141
 Indemnisation des
 membres des
 bureaux
@@ -473,16 +488,7 @@ dont elle arrête le montant.
 
 Locaux de vote et
 de dépouillement
-19)
 
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 26 juin 2019 (FO 2019 N° 28)
-avec effet dès le 1er janvier 2020
-20) Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-21) Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-
-6
-
-141
 Art. 16 1La commune met à la disposition des électeurs les locaux de vote et
 de dépouillement.
 2
@@ -561,7 +567,6 @@ de l'enveloppe de vote dans l'urne.
 
 Vote par
 correspondance
-
 22)
 
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
@@ -642,7 +647,7 @@ c) ceux qui n'expriment pas clairement la volonté de l'électeur;
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 30 mai 2006 (FO 2006 N° 42) et
 L du 4 septembre 2007 (FO 2007 N° 68)
 28) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-29) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
+29) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 30) Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 4 septembre 2002 (FO 2002 N° 68)
 avec effet au 1er mars 2003 et L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre
 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014.
@@ -1615,7 +1620,7 @@ Internet de l'Etat les listes définitives pourvues de leur dénomination et du
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 72) Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
-73) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 23
+73) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 74) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
@@ -1878,7 +1883,7 @@ pendant la
 législature:
 83)
 
-Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
+Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 85) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
@@ -1963,7 +1968,7 @@ général. Celui-ci doit se prononcer. Sa décision est soumise au référendum
 89)
 
 Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 91) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 92) Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
 93) Teneur selon L du 28 septembre 1999 (FO 1999 N° 80), L du 31 janvier 2000 (FO 2000 N° 10)
@@ -2130,8 +2135,8 @@ Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30
 99) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et teneur selon
 L du 4 novembre 2003 (FO 2003 N° 87)
 100) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
-du 21 mars 2016 (FO 2016 N° 14) avec effet au 1 er juin 2016
-101) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+du 21 mars 2016 (FO 2016 N° 14) avec effet au 1er juin 2016
+101) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 102) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 
 26
@@ -2525,7 +2530,7 @@ Le retrait est décidé par le comité d'initiative.
 
 La déclaration de retrait doit être signée par la majorité des membres du comité.
 
-113) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 24 mai
+113) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 24 mai
 
 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022
 114) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 24 mai
@@ -2675,13 +2680,13 @@ Art. 117b123) Les listes de signatures de la motion populaire doivent indiquer:
 
 2006 (FO 2006 N° 26)
 119) Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
-120) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
+120) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 121) Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
 122) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002; modifié par L
 
 du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec
 effet au 28 mai 2013
-123) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+123) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 
 33
 
@@ -2742,17 +2747,17 @@ accompagné d'un projet de règlement ou d'arrêté.
 2
 
 124) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
-125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
+125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
 
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 126) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
 
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-127) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
+127) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
 
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 128) Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
-129) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+129) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
 
 34
 
@@ -2832,9 +2837,9 @@ Délai
 
 130) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
 131) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-132) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+132) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
 133) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-134) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+134) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 
 35
 
@@ -2897,7 +2902,7 @@ La demande doit être déposée dans le même délai lorsque le texte de l'acte
 n'est pas susceptible d'une publication intégrale. Dans cette éventualité, seul
 l'intitulé est publié dans la Feuille officielle, accompagné de la mention indiquant
 
-135) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+135) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 136) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 21
 
 février 2017 (FO 2017 N° 14); s’applique pour la première fois dès l’ouverture de la législature
@@ -3532,7 +3537,7 @@ par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
 174) RS 312.0
 175) RSN 312.0
 176) Texte inséré dans ledit code
-177) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
+177) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
 178) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
 179) RSN 171.1
 180) Texte inséré dans ladite loi
