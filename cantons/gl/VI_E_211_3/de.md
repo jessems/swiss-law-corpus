@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/3"
 title: "Verordnung über die Verhütung und Vergütung von Wildschäden"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/3/versions/1057/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/3/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7473"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Verhütung und Vergütung von Wildschäden
 
 (Wildschadenverordnung)
 
-Vom 09.12.1992 (Stand 01.01.2011)
+Vom 09.12.1992 (Stand 01.01.2023)
 
 Der Landrat,
 
@@ -44,7 +44,7 @@ verordnet:
 
 <sup>4</sup> Für Massnahmen, die im Rahmen von forstlich subventionierten Projekten zur Durchführung gelangen, sowie für Einzäunungen und Einfriedungen privat- und landwirtschaftlicher Nutzung werden keine Beiträge ausgerichtet.
 
-<sup>5</sup> Über Beiträge zur Schadenverhütung entscheidet die nach dem Finanzhaushaltgesetz zuständige Behörde. \*
+<sup>5</sup> Über Beiträge zur Schadenverhütung entscheidet bis 25 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat. \*
 
 ###### Art. 3 \* Abschuss schadenstiftender Tiere
 
@@ -202,6 +202,7 @@ SBE V/4 222
 | 15.02.2006 | 07.05.2006 | Art. 17 | totalrevidiert | SBE IX/6 301 |
 | 15.02.2006 | 07.05.2006 | Art. 18 | totalrevidiert | SBE IX/6 301 |
 | 24.11.2010 | 01.01.2011 | Art. 2 Abs. 2 | geändert | SBE XI/7 491 |
+| 31.08.2022 | 01.01.2023 | Art. 2 Abs. 5 | geändert | SBE 2022 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -211,6 +212,7 @@ SBE V/4 222
 | Art. 2 Abs. 2 | 24.11.2010 | 01.01.2011 | geändert | SBE XI/7 491 |
 | Art. 2 Abs. 3 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 301 |
 | Art. 2 Abs. 5 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 301 |
+| Art. 2 Abs. 5 | 31.08.2022 | 01.01.2023 | geändert | SBE 2022 39 |
 | Art. 3 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 301 |
 | Art. 5 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 301 |
 | Art. 6 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 301 |
