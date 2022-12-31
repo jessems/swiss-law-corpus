@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.211"
 title: "Energieverordnung"
 lang: "de"
-version: "2014-06-30"
-source: "https://www.lexfind.ch/tolv/215621/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1580"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 773.211
 
 Energieverordnung (EnergieV)
-Vom 4. Juli 2012 (Stand 30. Juni 2014)
+Vom 4. Juli 2012 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 9 Abs. 3 des Energiegesetzes (EnG) vom 26. Juni 1998 1), Art. 52
@@ -73,9 +73,9 @@ lit. b–d reduzieren, wenn dadurch ein öffentliches Interesse besser geschütz
 kann.
 § 2
 Begriffe
-1 Die Begriffsdefinitionen in Art. 1 der bundesrätlichen Energieverordnung (EnV)
-vom 7. Dezember 1998 1) und in Ziff. 1 der Norm des Schweizerischen Ingenieur- und
-Architektenvereins (SIA) 380/1 «Thermische Energie im Hochbau» (Anhang 1) gelten ebenfalls für die in dieser Verordnung verwendeten Begriffe.
+1 Die Begriffsdefinitionen in Ziff. 1 der Norm des Schweizerischen Ingenieur- und
+Architektenvereins (SIA) 380/1 «Heizwärmebedarf» (Anhang 1) gelten ebenfalls für
+die in dieser Verordnung verwendeten Begriffe. *
 2 Darüber hinaus bedeuten:
 a)
 Baute: im Erdboden eingelassene oder darauf stehende, künstlich geschaffene,
@@ -84,25 +84,18 @@ Menschen, Tieren und Sachen gegen äussere, namentlich atmosphärische Einflüss
 b)
 Anlage: künstlich geschaffene und auf Dauer angelegte Einrichtung, die in fester Beziehung zum Erdboden steht und keine Baute darstellt, wie beispielsweise
 Rampen, Parkplätze, Sportplätze, Schiessplätze, Seilbahnen usw.,
-
-1)
-
-2
-
-SR 730.01
-
-773.211
 c)
-d)
-
-e)
-
 Ausstattung und Ausrüstung, haustechnische Anlagen: energierelevante Installationen, die im Zusammenhang mit einer Baute oder Anlage stehen,
+d)
 vom Umbau betroffen: ein Bauteil gilt als «vom Umbau betroffen», wenn an
 ihm mehr als blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden,
+e)
 von der Umnutzung betroffen: ein Bauteil gilt als «von der Umnutzung betroffen», wenn daran durch die Umnutzung die Temperaturdifferenz aufgrund der
 Standardnutzung verändert wird.
 
+2
+
+773.211
 § 3
 Stand der Technik
 1 Die gemäss dieser Verordnung notwendigen energetischen und raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu planen und auszuführen.
@@ -114,16 +107,17 @@ Umwelt (BVU) einsehbar.
 1.2. Lufthygiene, Wärme- und Kälteschutz
 § 4
 Raumlufthygiene
-1 Die Bauten müssen gemäss der Norm SIA 180 «Wärme- und Feuchteschutz im
-Hochbau» (Anhang 1) mit Aussenluft genügend belüftet werden, so dass eine Anreicherung von Schad- und Geruchsstoffen und Bauschäden durch zu hohe Raumfeuchte
-vermieden wird.
+1 Die Bauten müssen gemäss der Norm SIA 180 «Wärmeschutz, Feuchteschutz und
+Raumklima in Gebäuden» (Anhang 1) mit Aussenluft genügend belüftet werden, so
+dass eine Anreicherung von Schad- und Geruchsstoffen und Bauschäden durch zu
+hohe Raumfeuchte vermieden wird. *
 § 5
 Winterlicher Wärmeschutz
 1 Die Anforderungen an den Wärmeschutz von Bauten und Anlagen richten sich –
 ausser bei Kühlräumen, Gewächshäusern, Traglufthallen und Geflügelställen – nach
 den Absätzen 2–6.
 2 Für den Nachweis eines ausreichenden Wärmeschutzes gilt die Norm SIA 380/1
-«Thermische Energie im Hochbau» (Anhang 1).
+«Heizwärmebedarf» (Anhang 1). *
 3 Der Nachweis, dass Einzelanforderungen an die Wärmedämmung der einzelnen
 Teile der Gebäudehülle erfüllt sind, erfolgt
 a)
@@ -133,17 +127,19 @@ b)
 für alle vom Umbau oder von der Umnutzung betroffenen Bauteile nach den
 Anforderungen gemäss Anhang 3.
 4 Der Nachweis, dass die Systemanforderung erfüllt ist, erfolgt aufgrund einer spezifischen Berechnung des Heizwärmebedarfs gemäss den Werten in Anhang 4.
-3
-
-773.211
 5 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu erfassen,
-
 die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen werden.
 Die vom Umbau oder der Umnutzung nicht betroffenen Räume können ebenfalls in
 den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf den in früher
 erteilten Baubewilligungen direkt oder indirekt über Einzelanforderungen geforderten
 Grenzwert nicht überschreiten.
-6 Der Systemnachweis für die Bezirke Rheinfelden und Laufenburg sowie die Gemeinden Mandach, Möhnthal, Elfingen 1), Bözen 2), Effingen 3) und Densbüren stützt
+
+3
+
+773.211
+6 Der Systemnachweis für die Bezirke Rheinfelden und Laufenburg sowie die Ge-
+
+meinden Mandach, Möhnthal, Elfingen 1), Bözen 2), Effingen 3) und Densbüren stützt
 sich auf die Daten der Klimastation Basel-Binningen und für den restlichen Kanton
 auf die Daten der Klimastation Buchs-Aarau.
 § 6
@@ -173,6 +169,12 @@ Umnutzungen, wenn damit keine Räume neu unter § 6 fallen,
 c)
 Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird,
 dass kein erhöhter Energieverbrauch auftreten wird.
+§ 8
+Höchstanteil an nichterneuerbaren Energien
+1 Neubauten und Erweiterungen von bestehenden Bauten (Aufstockungen, Anbauten
+usw.) müssen so gebaut und ausgerüstet werden, dass höchstens 80 % des zulässigen
+Wärmebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt
+werden.
 1)
 
 2)
@@ -189,13 +191,9 @@ Zusammenschluss der Gemeinden Bözen, Effingen, Elfingen und Hornussen zur Gemei
 Böztal per 1. Januar 2022 (GRB 2020-1958)
 
 773.211
-§ 8
-Höchstanteil an nichterneuerbaren Energien
-1 Neubauten und Erweiterungen von bestehenden Bauten (Aufstockungen, Anbauten
-usw.) müssen so gebaut und ausgerüstet werden, dass höchstens 80 % des zulässigen
-Wärmebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt
-werden.
-2 Diese Anforderung gilt als erbracht, wenn eine der Standardlösungen gemäss Anhang 9 fachgerecht ausgeführt wird.
+2 Diese Anforderung gilt als erbracht, wenn eine der Standardlösungen gemäss An-
+
+hang 9 fachgerecht ausgeführt wird.
 3 Von den Anforderungen gemäss den Absätzen 1 und 2 sind Erweiterungen von bestehenden Bauten befreit, wenn die neu geschaffene Energiebezugsfläche kleiner ist
 als 50 m² oder höchstens 20 % der Energiebezugsfläche des bestehenden Teils der
 Baute und nicht mehr als 1'000 m² beträgt.
@@ -204,13 +202,13 @@ Berechnungsregeln
 1 Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert für den
 Heizwärmebedarf gemäss § 5 und dem Wärmebedarf für Warmwasser entsprechend
 der Standardnutzung gemäss Norm SIA 380/1 (Anhang 1).
-2 Elektrizität wird mit dem Faktor 2 gewichtet.
+2
+Elektrizität wird mit dem Faktor 2 gewichtet.
 3 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung des Heizwärmebedarfs der effektive Energiebedarf für Lüftung inklusive Energiebedarf für
 Luftförderung eingesetzt werden. Der hygienisch notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten.
 § 10
 Kühl- und Tiefkühlräume
-1
-Bei Kühl- und Tiefkühlräumen, die auf weniger als 8 °C gekühlt werden, darf der
+1 Bei Kühl- und Tiefkühlräumen, die auf weniger als 8 °C gekühlt werden, darf der
 mittlere Wärmezufluss durch die umschliessenden Bauteile pro Temperaturzone
 5 W/m² nicht überschreiten. Für die entsprechende Berechnung ist von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
 a)
@@ -266,8 +264,7 @@ Warmwasserleitungen vom Speicher bis zum Verteiler (inklusive Verteiler).
 3 In begründeten Fällen wie beispielsweise bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 °C und bei Armaturen, Pumpen
 usw. können die Dämmstärken reduziert werden. Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90 °C; bei höheren Betriebstemperaturen sind die
 Dämmstärken angemessen zu erhöhen.
-4 Bei erdverlegten Leitungen dürfen die U -Werte gemäss Anhang 7 nicht überschritR
-ten werden.
+4 Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 7 nicht überschritten werden.
 
 6
 
@@ -333,37 +330,40 @@ die Kälteerzeugung nach dem Stand der Technik ausgelegt und betrieben werden.
 § 18
 Grenzwerte für den Elektrizitätsbedarf
 1 Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche (EBF)
-von mehr als 1'000 m² muss nach der Norm SIA 380/4 «Elektrische Energie im Hochbau» (Anhang 1) nachgewiesen werden, dass der jährliche Elektrizitätsbedarf die
-Grenzwerte für die Beleuchtung E’Li und entweder für die Lüftung E’V oder für die
-Lüftung/Klimatisierung E’VCH nicht überschreitet. Davon ausgenommen sind Wohnbauten oder Teile davon.
+von mehr als 1'000 m² muss nach der Norm SIA 387/4 «Elektrizität in Gebäuden –
+Beleuchtung: Berechnung und Anforderungen» (Anhang 1) nachgewiesen werden,
+dass der jährliche Elektrizitätsbedarf die Grenzwerte für die Beleuchtung E’Li nicht
+überschreitet. Der Nachweis für die Einhaltung der Grenzwerte des jährlichen Elektrizitätsbedarfs für die Lüftung E’V oder für die Lüftung/Klimatisierung E’VCH ist weiterhin entsprechend der Norm SIA 380/4 «Elektrische Energie im Hochbau», Ausgabe
+2006, zu erbringen. Davon ausgenommen sind Wohnbauten oder Teile davon sowie
+Bauten, für die das Minergie-Label zugesichert und erteilt wurde. *
 2 Auf den Nachweis der Einhaltung des jeweiligen Grenzwerts für den jährlichen
 Elektrizitätsbedarf kann verzichtet werden:
 a)
-bei der Beleuchtung, wenn der Zielwert für die spezifische Leistung p Li eingehalten ist,
+bei der Beleuchtung, wenn der Zielwert für die spezifische Leistung pLi eingehalten ist,
 b)
-bei der Lüftung, wenn der Grenzwert für die spezifische Leistung p V eingehalten oder die mechanisch belüftete Nettofläche kleiner ist als 500 m²,
+bei der Lüftung, wenn der Grenzwert für die spezifische Leistung pV eingehalten oder die mechanisch belüftete Nettofläche kleiner ist als 500 m²,
 c)
 bei der Lüftung/Klimatisierung, wenn der elektrische Leistungsbedarf bei
 neuen Anlagen nicht mehr als 7 W/m², bei Erneuerung, Umbau oder Änderung
 haustechnischer Anlagen nicht mehr als 12 W/m² beträgt.
+
+8
+
+773.211
 § 19
 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 1 Sind bei Neubauten Geräte zur Erfassung des Wärmeverbrauchs für die Heizung zu
 installieren, muss bei Flächenheizungen für den Bauteil zwischen der Wärmeabgabe
 und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/m²K eingehalten
 werden.
-
-8
-
-773.211
 2 Bestehende Gruppen von Bauten mit zentraler Wärmeversorgung sind mit Geräten
-
 zur Erfassung des Wärmeverbrauchs für die Heizung pro Baute auszurüsten, wenn an
 einer oder mehreren Bauten die Gebäudehülle zu über 75 % energetisch verbessert
 wird.
 § 20
 Abrechnung
-1 In Bauten, für die eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und eventuell Warmwasser) zum überwiegenden Teil anhand
+1
+In Bauten, für die eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und eventuell Warmwasser) zum überwiegenden Teil anhand
 des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
 2 Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, welche
 die Anforderungen gemäss der Verordnung des EJPD über Messgeräte für thermische
@@ -434,8 +434,7 @@ als Komfortheizungen für eng begrenzte Heizzwecke, wie zum Beispiel Handtuchrad
 c) * wenn der Heizleistungsbedarf weniger als 5 Watt pro Quadratmeter Energiebezugsfläche beträgt,
 d)
 in einzelnen Kellerräumen von bestehenden Gebäuden, um zusätzliche Nutzungen im Sinne des verdichteten Bauens zu ermöglichen.
-2
-Das BVU kann besonders sparsame ortsfeste elektrische Widerstandsheizungen als
+2 Das BVU kann besonders sparsame ortsfeste elektrische Widerstandsheizungen als
 Hauptheizungen ausnahmsweise bewilligen, wenn sie gegenüber herkömmlichen Widerstandsheizungen einen Energiebedarf von höchstens 40 % haben und ein unabhängiges Gutachten den Energieverbrauch bestätigt.
 
 10
@@ -456,7 +455,37 @@ im Aussenbereich eines Restaurants, bedarfsabhängig während des Kurzaufenthalt
 § 26
 Beheizte Freiluftbäder
 1 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
+§ 26a * Pflicht zur Nutzung der Sonnenenergie bei Gebäuden 1)
+1 Beim Bau neuer Gebäude, ausgenommen Traglufthallen, Gewächshäuser mit verglastem Dach und Folientunnel, ist auf den Dächern oder an den Fassaden eine Photovoltaik- oder eine Solarthermieanlage zu erstellen, wenn die anrechenbare Gebäudefläche 2) gesamthaft mehr als 300 m² beträgt.
+2 Die Anlage muss wenigstens so gross sein, dass die Photovoltaikmodule und die
+verglasten, selektiv beschichteten Absorber der thermischen Solarkollektoren eine
+Fläche von gesamthaft 20 % der anrechenbaren Gebäudefläche ergeben.
+3 Die Bauherrschaft wird von dieser Pflicht befreit, soweit eine Erstellung
+a)
+gemäss fachlicher Beurteilung aus Ortsbild- oder Landschaftsschutzgründen in
+Zonen mit erhöhten Anforderungen an das Orts- und Landschaftsbild unzulässig ist oder
+b)
+wirtschaftlich unverhältnismässig ist; sie ist dafür nachweispflichtig.
+4 Wirtschaftlich unverhältnismässig ist die Erstellung, wenn
+a)
+die Photovoltaikanlage gemäss der durch das Departement Bau, Verkehr und
+Umwelt zur Verfügung gestellten Berechnungshilfe innert 25 Jahren nicht
+amortisiert werden kann oder
+b)
+ein jährlicher Energieertrag mit Photovoltaik von wenigstens 70 kWh/m² und
+mit Solarthermie von wenigstens 200 kWh/m² nicht erreicht werden kann.
 
+1)
+
+2)
+
+Gemäss dem Energiegesetz des Bundes (EnG), Änderung vom 30. September 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), ist die Vorschrift bis 31. Dezember 2025 befristet.
+Die Begriffe «Gebäude» und «anrechenbare Gebäudefläche» sind in Anhang 1 und 2 der
+Bauverordnung vom 25. Mai 2011 (BauV) definiert.
+
+11
+
+773.211
 1.4. Grossverbraucher
 § 27
 Grossverbraucher
@@ -478,12 +507,7 @@ das wirtschaftlich tragbare Potenzial zur Abwärmenutzung.
 Minimaler energetischer Nutzen von Energieerzeugungsanlagen
 1 Neue Energieerzeugungsanlagen müssen zum Zeitpunkt der Bewilligung, nichtbewilligungspflichtige Anlagen zum Zeitpunkt der Erstellung dem Stand der Technik
 entsprechen.
-
-11
-
-773.211
 2 Der minimale energetische Nutzen für neue *
-
 a) * freistehende Fotovoltaikanlagen beträgt 60 kWh pro Jahr und pro Quadratmeter
 Bodenfläche, die für die Anlage benötigt wird,
 b) * Windkraftanlagen mit mehr als 30 m Gesamthöhe wird durch den Richtplan
@@ -500,7 +524,12 @@ c)
 Windkraftanlagen ab 0,5 MW elektrischer Nettoleistung,
 d)
 freistehende Solaranlagen ab 0,5 MW elektrischer Nettoleistung.
+
+12
+
+773.211
 2 Grundnahrungsmittel, die in der Nahrungskette verwendbar sind, dürfen nicht für
+
 die Energieproduktion eingesetzt werden. Für Wasser gilt diese Einschränkung nicht.
 3 Für die Bearbeitung des Gesuchs um Erteilung einer Betriebsbewilligung erhebt das
 BVU eine Gebühr nach Aufwand von Fr. 200.– bis Fr. 20'000.–.
@@ -531,10 +560,6 @@ Gasleitungen mit einem Betriebsdruck unter 1 bar,
 b)
 Elektrizitätsleitungen der Netzebene 7.
 3 Die Information hat in der in der Gesetzgebung über die Geoinformation vorgeschriebenen Form zu erfolgen.
-
-12
-
-773.211
 § 32
 Bewilligung
 1 Der Bau und Betrieb von Rohrleitungsanlagen, die gemäss Art. 42 des Rohrleitungsgesetzes unter der Aufsicht des Kantons stehen und einen Betriebsdruck von 1 bar
@@ -552,7 +577,12 @@ b)
 zusätzlich für jeden angefangenen Leitungskilometer Fr. 600.–,
 c)
 Maximalbetrag Fr. 20'000.–.
+
+13
+
+773.211
 2 Bei Vorentscheiden, ungewöhnlich geringem Aufwand sowie Rückzug des Gesuchs
+
 kann die Gebühr reduziert oder erlassen werden. Bei ausserordentlichem Mehraufwand, etwa infolge mangelhafter Unterlagen, kann die Gebühr unter Beachtung des
 Höchstbetrags bis auf das Doppelte erhöht werden.
 3 Auslagen für die Publikation des Gesuchs und besondere Auslagen, insbesondere
@@ -570,14 +600,6 @@ Generelle Bewilligung
 beim BVU für Rohrleitungsanlagen mit einem Betriebsdruck unter 100'000 Pa (1 bar)
 eine befristete generelle Bau- und Betriebsbewilligung beantragen.
 2 Die Gebühr für die Bearbeitung des Gesuchs wird nach Aufwand berechnet und beträgt Fr. 2'000.– bis Fr. 5'000.–.
-
-1)
-
-SAR 661.139
-
-13
-
-773.211
 § 35
 Technische Aufsicht
 1 Rohrleitungsanlagen (0–5 bar) sind periodisch, in der Regel alle 3 bis 5 Jahre, auf
@@ -591,6 +613,13 @@ BVU auf Antrag einer Partei einen Gebührenentscheid.
 Netzgebiete (§ 23 EnergieG)
 1 Für die Zuweisung der Netzgebiete gilt die Karte 1:50'000 «Netzgebiete der Elektrizitätsversorgung im Kanton Aargau» vom 27. Juni 2012. Sie ist beim BVU einsehbar.
 
+1)
+
+14
+
+SAR 661.139
+
+773.211
 5. Zuständige Behörde und Rechtsschutz
 § 37
 Zuständigkeit des Gemeinderats
@@ -614,9 +643,6 @@ zur Verfügung gestellten Globalbeiträge (Art. 15 Abs. 4 EnG).
 dem Energiegesetz des Bundes betraut sind (Art. 13 Abs. 1 und 2 EnV) und informiert
 das Bundesamt regelmässig über die Vollzugsmassnahmen und Auswirkungen
 (Art. 19 Abs. 2 EnG und Art. 26 Abs. 3 EnV).
-14
-
-773.211
 § 39
 Rechtsschutz
 1 Gegen Entscheide des Gemeinderats in Anwendung energierechtlicher Vorschriften
@@ -630,6 +656,9 @@ der Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Dep
 Übergangsrecht
 1 Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Gesuche werden
 nach dem bisherigen Recht beurteilt.
+15
+
+773.211
 § 41
 Inkrafttreten
 1 Diese Verordnung tritt am 1. September 2012 in Kraft.
@@ -642,62 +671,22 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-15
-
-773.211
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-
 16
 
-Inkrafttreten
-30.06.2014
-30.06.2014
-30.06.2014
-30.06.2014
-30.06.2014
-
-Element
-§ 24 Abs. 1, lit. c)
-§ 29 Abs. 2
-§ 29 Abs. 2, lit. a)
-§ 29 Abs. 2, lit. b)
-Anhang 01
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-
-AGS Fundstelle
-2014/3-20
-2014/3-20
-2014/3-20
-2014/3-20
-2014/3-20
-
 773.211
-Änderungstabelle - Nach Paragraph
-Element
-§ 24 Abs. 1, lit. c)
-§ 29 Abs. 2
-§ 29 Abs. 2, lit. a)
-§ 29 Abs. 2, lit. b)
-Anhang 01
-
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 14.05.2014
 14.05.2014
 14.05.2014
 14.05.2014
 14.05.2014
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
 
 Inkrafttreten
 30.06.2014
@@ -705,12 +694,37 @@ Inkrafttreten
 30.06.2014
 30.06.2014
 30.06.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+§ 24 Abs. 1, lit. c)
+§ 29 Abs. 2
+§ 29 Abs. 2, lit. a)
+§ 29 Abs. 2, lit. b)
+Anhang 01
+§ 2 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 2
+§ 18 Abs. 1
+§ 26a
+Anhang 01
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 Inhalt geändert
 
 AGS Fundstelle
@@ -719,35 +733,112 @@ AGS Fundstelle
 2014/3-20
 2014/3-20
 2014/3-20
+2022/18-22
+2022/18-22
+2022/18-22
+2022/18-22
+2022/18-22
+2022/18-22
 
 17
 
 773.211
-Anhang 1 1 (Stand 30. Juni 2014) 2
+Änderungstabelle - Nach Paragraph
+Element
+§ 2 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 2
+§ 18 Abs. 1
+§ 24 Abs. 1, lit. c)
+§ 26a
+§ 29 Abs. 2
+§ 29 Abs. 2, lit. a)
+§ 29 Abs. 2, lit. b)
+Anhang 01
+Anhang 01
+
+18
+
+Beschlussdatum
+21.12.2022
+21.12.2022
+21.12.2022
+21.12.2022
+14.05.2014
+21.12.2022
+14.05.2014
+14.05.2014
+14.05.2014
+14.05.2014
+21.12.2022
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+30.06.2014
+01.01.2023
+30.06.2014
+30.06.2014
+30.06.2014
+30.06.2014
+01.01.2023
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+2022/18-22
+2022/18-22
+2022/18-22
+2022/18-22
+2014/3-20
+2022/18-22
+2014/3-20
+2014/3-20
+2014/3-20
+2014/3-20
+2022/18-22
+
+773.211
+Anhang 1 1 (Stand 1. Januar 2023)
 Normen und Empfehlungen der Fachverbände
 § 3 Abs. 3
-A. Normen des Schweizerischen Ingenieur- und Architektenvereins (SIA) 3:
+A. Normen des Schweizerischen Ingenieur- und Architektenvereins (SIA) 2:
 –
-Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe 1999
+Norm SIA 180 «Wärmeschutz, Feuchteschutz und Raumklima in Gebäuden»,
+Ausgabe 2014
 –
-Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009
+Norm SIA 380/1 «Heizwärmebedarf», Ausgabe 2016
 –
-Norm SIA 380/4 «Elektrische Energie im Hochbau», Ausgabe 2006
+Norm SIA 387/4 «Elektrizität in Gebäuden – Beleuchtung: Berechnung und
+Anforderungen», Ausgabe 2017
 –
 Norm SIA 382/1 «Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und
-Anforderungen», Ausgabe 2007
+Anforderungen», Ausgabe 2014
 –
 Norm SIA 384/1 «Heizungsanlagen in Gebäuden – Grundlagen und
 Anforderungen», Ausgabe 2009
 –
-Norm SIA 384.201 «Heizungsanlagen in Gebäuden – Verfahren zur
-Berechnung der Norm-Heizlast», Ausgabe 2003
+Norm SIA 384/2 «Heizungsanlagen in Gebäuden – Leistungsbedarf»,
+Ausgabe 2020
 –
-SIA-Merkblatt 2024 «Standard-Nutzungsbedingungen für Energie- und
-Gebäudetechnik», Ausgabe 2006
+SIA-Merkblatt 2024 «Raumnutzungsdaten für Energie- und Gebäudetechnik»,
+Ausgabe 2021
 –
 Merkblatt SIA 2028 «Klimadaten für Bauphysik, Energie- und Gebäudetechnik», Ausgabe 2010
-B. Vollzugshilfen der Konferenz Kantonaler Energiedirektoren (EnDK) 4:
+B. Vollzugshilfen der Konferenz Kantonaler Energiedirektoren (EnDK) 3:
 –
 EN-1
 Höchstanteil an nichterneuerbaren Energien bei Neubauten
@@ -786,16 +877,12 @@ EN-12 Elektrische Energie, SIA 380/4: Teil Beleuchtung (Juni 2011)
 –
 EN-13 Elektrische Energie, SIA 380/4: Teil Lüftung/Klimatisierung
 (Sept 2012)
-–
-EN-14 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-(Jan 2010)
+
 1
 2
 3
-4
 
 Anhang 1 zur Energieverordnung (EnergieV) vom 4. Juli 2012 (SAR 773.211)
-AGS 2014/3-20
 Die SIA-Normen können bezogen werden unter www.webnorm.ch
 Die Vollzugshilfen der EnDK können heruntergeladen werden unter
 www.endk.ch/fachleute/vollzugshilfen
@@ -803,6 +890,10 @@ www.endk.ch/fachleute/vollzugshilfen
 1
 
 773.211
+–
+
+EN-14
+
 –
 
 EN-15
@@ -813,15 +904,12 @@ EN-16
 
 2
 
-–
-–
-–
-–
-
-Grossverbraucher (Juli 2009)
-Leitfaden zur Unterstützung der Kantone
-Ferienhäuser «Zeitweise belegte Gebäude» (Jan 2010)
-Empfehlung «Zeitweise belegte Gebäude»
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+(Jan 2010)
+– Grossverbraucher (Juli 2009)
+– Leitfaden zur Unterstützung der Kantone
+– Ferienhäuser «Zeitweise belegte Gebäude» (Jan 2010)
+– Empfehlung «Zeitweise belegte Gebäude»
 
 773.211
 Anhang 2 1 (Stand 1. September 2012)
