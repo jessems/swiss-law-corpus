@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/805"
 title: "Ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction des primes dans l'assurance maladie (ORPM)"
 short: "ORPM"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/805/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-805-20160101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/805/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-805-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les subsides fédéraux destinés à la réduction<br>des prim
 
 (ORPM)
 
-du 7 novembre 2007 (Etat le 1<sup>er</sup> janvier 2016)
+du 7 novembre 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -52,7 +52,7 @@ L’effectif des assurés (EA) correspond à l’effectif moyen pendant l’ann�
 - a. les assurés domiciliés ou séjournant en Suisse, et
 - b. les assurés domiciliés ou séjournant à l’étranger selon les art. 4 et 5 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^2].
 
-<sup>4</sup> Les personnes tenues de s’assurer, domiciliées dans un Etat membre de la Communauté européenne ou de l’Asssociation européenne de libre échange, ne sont pas comprises dans l’effectif visé à l’al. 3.
+<sup>4</sup> Les personnes tenues de s’assurer, domiciliées dans un État membre de l’Union européenne ou de l’Association européenne de libre échange ou au Royaume-Uni, ne sont pas comprises dans l’effectif visé à l’al. 3.[^3]
 
 <sup>5</sup> L’effectif des assurés est estimé (EAest) pour l’année x en extrapolant sur deux années le plus récent effectif connu avec le taux de développement des deux dernières années, selon la formule suivante:
 
@@ -89,7 +89,7 @@ La part de chaque canton aux subsides fédéraux est calculée en fonction des i
 
 <sub>[Bild]</sub>
 
-<sup>4bis</sup> En cas de compensation de primes encaissées en trop au sens de l’art. 17 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^3], il déduit 7,5 % de la part qui revient à chaque canton au sens de l’al. 4. Le Département fédéral de l’intérieur peut définir comment la déduction est calculée.[^4]
+<sup>4bis</sup> En cas de compensation de primes encaissées en trop au sens de l’art. 17 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^4], il déduit 7,5 % de la part qui revient à chaque canton au sens de l’al. 4. Le Département fédéral de l’intérieur peut définir comment la déduction est calculée.[^5]
 
 <sup>5</sup> Il publie, chaque année en octobre, la répartition des subsides fédéraux entre les cantons pour l’année suivante.
 
@@ -109,11 +109,11 @@ Les subsides fédéraux sont versés en trois tranches durant l’année en cour
 
 <sup>1</sup> Les cantons joignent au décompte un rapport qui renseigne sur la date et l’étendue de la révision entreprise, les constatations faites à l’issue de la révision et les conclusions à en tirer.
 
-<sup>2</sup> L’OFSP s’assure, au sens de l’art. 25 de la loi du 5 octobre 1990 sur les subventions (LSu)[^5], que les subsides fédéraux sont utilisés conformément à la loi.
+<sup>2</sup> L’OFSP s’assure, au sens de l’art. 25 de la loi du 5 octobre 1990 sur les subventions (LSu)[^6], que les subsides fédéraux sont utilisés conformément à la loi.
 
 ###### Art. 7 Restitution, réduction et ajournement des versements de subsides
 
-<sup>1</sup> Les subsides versés à tort doivent être restitués conformément aux art. 28 et 30 de la LSu[^6].
+<sup>1</sup> Les subsides versés à tort doivent être restitués conformément aux art. 28 et 30 de la LSu[^7].
 
 <sup>2</sup> Si un décompte est incomplet ou présente des inexactitudes, ou si les dispositions de la LAMal, de la présente ordonnance ou des instructions y relatives n’ont pas été respectées, la restitution d’une partie des subsides peut être exigée ou ceux-ci peuvent être réduits selon l’art. 28, al. 2, LSu jusqu’à ce que la situation soit régularisée.
 
@@ -125,13 +125,13 @@ Les subsides fédéraux sont versés en trois tranches durant l’année en cour
 
 ###### Art. 9 Abrogation et modification du droit actuel
 
-<sup>1</sup> L’ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^7] est abrogée.
+<sup>1</sup> L’ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^8] est abrogée.
 
-<sup>2</sup> …[^8]
+<sup>2</sup> …[^9]
 
 ###### Art. 10 Dispositions transitoires
 
-<sup>1</sup> Les cantons qui ont requis, durant l’année précédant l’entrée en vigueur de la présente ordonnance, le maximum des subsides fédéraux, peuvent demander de reporter sur l’année suivante les différences entre les subsides demandés selon l’art. 5 de l’ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^9] (ancienne ORPM) et les subsides effectivement versés.
+<sup>1</sup> Les cantons qui ont requis, durant l’année précédant l’entrée en vigueur de la présente ordonnance, le maximum des subsides fédéraux, peuvent demander de reporter sur l’année suivante les différences entre les subsides demandés selon l’art. 5 de l’ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^10] (ancienne ORPM) et les subsides effectivement versés.
 
 <sup>2</sup> Seules les différences de montant dues aux écarts entre les subsides demandés et ceux effectivement versés peuvent être reportées. Ces différences peuvent s’élever au maximum à 10 % des subsides fédéraux demandés. Les montants reportés qui n’ont pas été utilisés dans l’année suivant l’entrée en vigueur de la présente ordonnance doivent être restitués.
 
@@ -143,10 +143,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 
 [^1]: RS 832.10
 [^2]: RS 832.102
-[^3]: RS 832.12
-[^4]: Introduit par le ch. 5 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-[^5]: RS 616.1
+[^3]: Nouvelle teneur selon le ch. I 4 de l’O du 26 oct. 2022 sur les modifications d’ordonnances en matière d’assurance-maladie concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
+[^4]: RS 832.12
+[^5]: Introduit par l’annexe ch. 5 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 [^6]: RS 616.1
-[^7]: [RO 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 annexe 3 ch. 13].
-[^8]: La mod. peut être consultée au RO 2007 6071.
-[^9]: [RO 1995 1377, 1996 1978; 2001 141 2314, 2002 9273913, 2006 1945 annexe 3 ch. 13].
+[^7]: RS 616.1
+[^8]: [RO 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 annexe 3 ch. 13].
+[^9]: La mod. peut être consultée au RO 2007 6071.
+[^10]: [RO 1995 1377, 1996 1978; 2001 141 2314, 2002 9273913, 2006 1945 annexe 3 ch. 13].
