@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/3662/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/4273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.01.2021)
+vom 29.10.2013 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^1], Artikel 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 2000[^2] sowie die §§ 3 Absatz 2, 10a, 29, 35 Absatz 2, 38 Absatz 6, 54 Absatz 4, 61 Absatz 2, 65 Absatz 5, 77 Absatz 4, 100, 105h Absatz 1, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^3],
+gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^1], Artikel 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 2000[^2] sowie die §§ 3 Absatz 2, 10a, 29, 35 Absatz 2, 38 Absatz 6, 39c Absatz 7, 39d Absatz 4, 54 Absatz 4, 61 Absätze 1 und 2, 65 Absatz 5, 77 Absatz 4, 100, 105h Absatz 1, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^3],
 
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, \*
 
@@ -31,9 +31,11 @@ beschliesst:
 
 ###### § 1 Verfahren
 
-<sup>1</sup> Die genehmigten Richt- und Nutzungspläne sind nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates der Dienststelle Raum und Wirtschaft in Papierform und digital einzureichen. Diese legt in Richtlinien die Modalitäten fest.
+<sup>1</sup> Die Richt- und Nutzungspläne (bestehend aus Plan und Vorschriften) sind der Dienststelle Raum und Wirtschaft zur Vorprüfung, beim Beginn der öffentlichen Auflage, zur Genehmigung und nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates in elektronischer Form als Datei einzureichen. Die Richtplantexte und die Vorschriften sind so aufzubereiten, dass die Verbindung und Verlinkung der Textinhalte mit den Plandaten gewährleistet ist. Die Dienststelle Raum und Wirtschaft legt die Modalitäten sowie die zu nutzenden Datenmodelle, Transferformate und Standards fest. \*
 
-<sup>2</sup> Werden Richt- und Nutzungspläne oder Bau- und Zonenreglemente geändert, gilt Absatz 1 sinngemäss.
+<sup>1<sup>bis</sup></sup> Die genehmigten Richt- und Nutzungspläne sind der Dienststelle Raum und Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates zusätzlich in Papierform einzureichen. Diese legt in Richtlinien die Modalitäten fest. \*
+
+<sup>2</sup> Werden Richt- und Nutzungspläne oder Bau- und Zonenreglemente geändert, gelten die Absätze 1 und 1<sup>bis</sup> sinngemäss. \*
 
 ###### § 2 Kantonaler Nutzungsplan
 
@@ -41,23 +43,28 @@ beschliesst:
 
 ###### § 3 Fruchtfolgeflächen
 
-<sup>1</sup> Fruchtfolgeflächen sind zu erhalten.
+<sup>1</sup> Der Dienststelle Umwelt und Energie obliegt die Kartierung der Fruchtfolgeflächen. Sie kann dafür andere Dienststellen sowie verwaltungsexterne Fachpersonen beiziehen und diesen Aufgaben übertragen. \*
 
-<sup>2</sup> Sollen sie einer anderen als der Landwirtschaftszone zugewiesen werden, muss dies durch überwiegende Interessen gerechtfertigt sein. Im Weiteren gilt, dass solche Zonenfestlegungen
+<sup>2</sup> Die Dienststelle Raum und Wirtschaft stellt sicher, dass beanspruchte Fruchtfolgeflächen vollständig kompensiert werden. Sie kann dafür andere Dienststellen sowie verwaltungsexterne Fachpersonen beiziehen und diesen Aufgaben übertragen. \*
 
-- a. den Vorgaben im kantonalen Richtplan zu entsprechen haben; insbesondere ist die Konzentration der Besiedlung auf die Hauptentwicklungsachsen und Zentren, die Begrenzung des Siedlungsflächenwachstums und die optimale Nutzung der Bauzonen zu beachten,
-- b. im Einklang mit einer geordneten Siedlungsentwicklung, abgestimmt auf ein kommunales Siedlungsleitbild, zu stehen haben; hinzuwirken ist auf eine Konzentration der Besiedlung und auf eine Entwicklung von innen nach aussen; Siedlungslücken sind zu füllen, bestehende Siedlungsteile zu arrondieren sowie neue Siedlungsansätze und -fortsätze zu vermeiden,
-- c. nur bei Nachweis des konkreten Bedarfs zulässig sind; dabei sind die inneren Reserven, wie Baulücken, unternutzte Parzellen, Umnutzungsgebiete, Erneuerungsgebiete, Möglichkeiten zur Erhöhung der baulichen Dichte, zu berücksichtigen.
-
-<sup>3</sup> Ist die Zuweisung von Fruchtfolgeflächen zu einer anderen als der Landwirtschaftszone auch nach der Prüfung von Varianten und Alternativen und allenfalls unter Inkaufnahme von vertretbaren qualitativen Einbussen bezüglich Orts- und Landschaftsbild oder Wohngebieten unausweichlich, sind flächengleiche Ersatzmassnahmen zu leisten.
-
-<sup>4</sup> Ist für Fruchtfolgeflächen Ersatz zu leisten, sind folgende Massnahmen möglich:
-
-- a. Rückzonung von nicht überbautem Land mit der Qualität von Fruchtfolgeflächen in die Landwirtschaftszone,
-- b. Schaffung neuer Fruchtfolgeflächen durch Verbesserung von degradierten Böden, namentlich durch die Wiederverwertung des Bodenmaterials aus den beanspruchten Fruchtfolgeflächen,
+- a. \* …
+- b. \* …
 - c. \* …
 
-<sup>5</sup> Die gewählten Ersatzmassnahmen sind nach den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes auszuarbeiten und dem Kanton im Vorprüfungsverfahren zusammen mit den übrigen Unterlagen zur Ortsplanungsrevision einzureichen.
+<sup>3</sup> Die Sicherstellung der vollständigen Kompensation erfolgt insbesondere durch \*
+
+- a. \* die Bilanzierung und ein Monitoring sämtlicher Fruchtfolgeflächen,
+- b. \* die Begleitung der Kompensationsprojekte während ihrer gesamten Dauer einschliesslich der Folgebewirtschaftung,
+- c. \* die Schlussabnahme von Kompensationsprojekten und
+- d. \* ein Monitoring der laufenden Kompensationsprojekte und der gehandelten Kompensationsflächen.
+
+<sup>4</sup> Die gewählten Kompensationsmassnahmen sind nach den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes auszuarbeiten und dem Kanton im Vorprüfungsverfahren zusammen mit den übrigen Unterlagen einzureichen. \*
+
+- a. \* …
+- b. \* …
+- c. \* …
+
+<sup>5</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement kann Richtlinien erlassen. \*
 
 ###### § 4 Gemischte Nutzungen
 
@@ -95,6 +102,12 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinde kann auf die Zustellung verzichten, wenn sie die Unterlagen gemäss Absatz 1 im Internet zur Einsicht bereitstellt. Die betroffenen Grundeigentümerinnen und -eigentümer und Haushaltungen sind darüber mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zu orientieren. Die Gemeinde ist verpflichtet, diesen auf Verlangen ein Exemplar der Unterlagen zuzustellen.
 
+<sup>3</sup> Namentlich folgende öffentliche Auflagen sind im Kantonsblatt zu publizieren: \*
+
+- a. Gesamtrevisionen der Ortsplanung,
+- b. Teilrevisionen der Ortsplanung im Anwendungsbereich des Verbandsbeschwerderechts,
+- c. Bebauungspläne im Anwendungsbereich des Verbandsbeschwerderechts.
+
 ###### § 6a \* Kaufrecht der Gemeinde
 
 <sup>1</sup> Das Kaufrecht der Gemeinde gemäss § 38 Absatz 3 PBG ist von der Gemeinde in ihrem Entscheid betreffend bestimmungsgemässe Nutzung der Bauzone auf zehn Jahre ab Entscheiddatum zu befristen und zusammen mit der Frist zur Überbauung im Grundbuch anzumerken.
@@ -106,6 +119,14 @@ beschliesst:
 <sup>4</sup> Im Verfahren vor der Schätzungskommission kommen die Bestimmungen des Enteignungsgesetzes vom 29. Juni 1970[^6] sinngemäss zur Anwendung. Die Gemeinde ist sofort nach der Zahlung des ermittelten Kaufpreises und der allenfalls nötigen Vermessung des Grundstücks zur Anmeldung des Rechtserwerbes beim Grundbuchamt ermächtigt.
 
 <sup>5</sup> Die Gemeinde lässt im Grundbuch die Anmerkung der Frist zur Überbauung und ihres befristeten Kaufrechts löschen, wenn die Voraussetzungen dahingefallen sind.
+
+###### § 6b \* Aufhebung privatrechtlicher Baubeschränkungen
+
+<sup>1</sup> Die Gemeinde leitet das Verfahren nach § 39 Absatz 5 PBG von sich aus oder auf Gesuch eines interessierten Grundeigentümers oder einer interessierten Grundeigentümerin ein. Letztere haben der Gemeinde die zur Beurteilung der Aufhebung der privatrechtlichen Baubeschränkung erforderlichen Unterlagen zur Verfügung zu stellen.
+
+<sup>2</sup> Kann keine gütliche Einigung erzielt werden, ersucht die Gemeinde das Bau-, Umwelt- und Wirtschaftsdepartement um Vorprüfung der Rechtmässigkeit der beabsichtigen Enteignung. Sie hat dabei darzulegen, ob die Enteignung aus ihrer Sicht, insbesondere bezüglich der von der Gemeinde geplanten räumlichen Entwicklung, im öffentlichen Interessen liegt.
+
+<sup>3</sup> Nach der Vorprüfung kann die Gemeinde oder der interessierte Grundeigentümer oder die interessierte Grundeigentümerin das Gesuch um Enteignung gemäss den §§ 26 ff. des Enteignungsgesetzes stellen.
 
 ## 1.2 Sondernutzungspläne
 
@@ -128,6 +149,10 @@ beschliesst:
 - l. Massnahmen zum Schutz vor Lärm, Naturgefahren und Störfallrisiken,
 
 <sup>2</sup> Die Gemeinde kann verlangen, dass mehrere Entwürfe vorgelegt werden und insbesondere die zweckmässige Dimensionierung und Anordnung der Aussengeschoss- und Umgebungsflächen nachgewiesen wird. \*
+
+<sup>3</sup> Der Bebauungsplan (bestehend aus Plan und Vorschriften) ist der Dienststelle Raum und Wirtschaft zur Vorprüfung, beim Beginn der öffentlichen Auflage, zur Genehmigung und nach seiner Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates in elektronischer Form als Datei einzureichen. Die Vorschriften sind so aufzubereiten, dass die Verbindung und Verlinkung der Textinhalte mit den Plandaten gewährleistet ist. Die Dienststelle Raum und Wirtschaft legt die Modalitäten sowie die zu nutzenden Datenmodelle, Transferformate und Standards fest. \*
+
+<sup>4</sup> Werden Bebauungspläne geändert, gilt Absatz 3 sinngemäss. \*
 
 ###### § 8 Modell und Profile
 
@@ -561,9 +586,11 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 ## 4.7 Bauvorhaben ausserhalb der Bauzonen
 
-###### § 51 Zuständige Behörde
+###### § 51 Zuständige Behörden \*
 
 <sup>1</sup> Die Dienststelle Raum und Wirtschaft entscheidet bei allen Bauvorhaben ausserhalb der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung gemäss den §§ 180 oder 181 PBG erteilt werden kann. Vorbehalten bleibt § 192a Absätze 3 und 4 PBG.
+
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald ist zuständig für die Umsetzung der Vorgaben zur Biodiversität. Vorbehalten bleiben abweichende Zuständigkeiten nach der jeweils massgebenden Spezialgesetzgebung. \*
 
 ###### § 52 Schützenswerte Bauten und Anlagen
 
@@ -571,7 +598,7 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 - a. sie im kantonalen Denkmalverzeichnis eingetragen sind,
 - b. sie im Zonenplan, im Bau- und Zonenreglement oder in einem Bebauungsplan als schützenswerte Kulturobjekte angeführt sind,
-- c. dies die Gemeinde auf Gesuch hin gestützt auf einen zustimmenden Entscheid der Dienststelle Raum und Wirtschaft im Einzelfall so verfügt; die Dienststelle Raum und Wirtschaft holt dazu die Stellungnahme der Dienststelle Hochschulbildung und Kultur ein.
+- c. dies die Gemeinde auf Gesuch hin gestützt auf einen zustimmenden Entscheid der Dienststelle Raum und Wirtschaft im Einzelfall so verfügt; die Dienststelle Raum und Wirtschaft holt dazu die Stellungnahme der Dienststelle Kultur[^27] ein.
 
 <sup>2</sup> Über das Gesuch nach Absatz 1c entscheiden die Gemeinde und die Dienststelle Raum und Wirtschaft im Baubewilligungsverfahren. Sie können vorweg auch nur über das Gesuch befinden.
 
@@ -627,37 +654,37 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 - j. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m² Grundfläche, Werkzeugtruhen, einzelne Automaten,
 - k. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat,
 - l. \* das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden,
-- m. \* das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Absätze 1d und e sowie 2 der Reklameverordnung vom 3. Juni 1997[^27] keiner Bewilligung bedürfen.
+- m. \* das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Absätze 1d und e sowie 2 der Reklameverordnung vom 3. Juni 1997[^28] keiner Bewilligung bedürfen.
 
 ## 5.2 Baubewilligungsverfahren
 
 ###### § 55 Baugesuch und Beilagen
 
-<sup>1</sup> Das Baugesuch ist mit dem kantonalen Formular dreifach einzureichen. Die Gemeinde kann weitere Exemplare verlangen, soweit dies für die Beurteilung des Bauvorhabens erforderlich ist. Das Baugesuch kann zusätzlich elektronisch eingereicht werden, sofern die Gemeinde über die nötige Infrastruktur verfügt.
+<sup>1</sup> Das Baugesuch ist unter Verwendung des kantonalen elektronischen Formulars digital einzureichen. Zusätzlich ist ein Exemplar in Papierform einzureichen. Die Gemeinde kann weitere Exemplare verlangen. \*
 
 <sup>2</sup> Mit dem Baugesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen, mindestens jedoch
 
 - a. ein aktueller Situationsplan, in der Regel im Massstab 1:500, in dem das geplante Vorhaben, die Nachbargebäude, die massgebenden Abstände (Grenz-, Gebäude-, Strassen-, Gewässer- und Waldabstände), die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind,
 - b. die Grundrisspläne aller Geschosse, die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden- und Gesamthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten,
 - c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich die Abstellflächen für Fahrzeuge, die interne Erschliessung, die vorhandenen und geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und vermasst sind,
-- d. \* der Nachweis der energetischen Massnahmen gemäss den §§ 11–18 des Kantonalen Energiegesetzes vom 14. Dezember 2017[^28] (Energienachweis); liegen diese Unterlagen, die den Vorgaben der Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,
+- d. \* der Nachweis der energetischen Massnahmen gemäss den §§ 11–18 des Kantonalen Energiegesetzes vom 14. Dezember 2017[^29] (Energienachweis); liegen diese Unterlagen, die den Vorgaben der Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,
 - e. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Angaben zum Gefälle und dem verwendeten Material,
 - f. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern,
 - g. die «Deklaration Erdbebensicherheit Kanton Luzern» mit den darin geforderten Beilagen,
 - h. \* Brandschutzpläne für Bauten, die infolge ihrer Nutzung ein erhöhtes Risiko aufweisen, nach den Vorgaben der Gebäudeversicherung,
 - i. \* detaillierte Berechnungen zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern,
-- j. \* Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung[^29],
+- j. \* Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung[^30],
 - k. \* Angaben über die Art, die Qualität und die Menge der anfallenden Abfälle und über die vorgesehene Verwertung und Entsorgung nach den Vorgaben der Dienststelle Umwelt und Energie.
 
 <sup>3</sup> Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen.
 
 <sup>4</sup> Bei Um-, An- und Ausbauten oder anderen Änderungen sind bestehende Bauteile schwarz oder grau, neue rot und abzubrechende gelb zu kennzeichnen.
 
-<sup>5</sup> Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen und Pläne sind von der Bauherrschaft, den Verfasserinnen und Verfassern sowie den Grundeigentümerinnen und -eigentümern zu unterzeichnen.
+<sup>5</sup> Die Pläne und Beilagen sind mit einer Nummer und dem Datum der Version zu versehen. Sie sind im Beilagenverzeichnis aufzuführen. \*
 
 ###### § 56 Unterzeichnung des Baugesuchs
 
-<sup>1</sup> Das Baugesuch ist eigenhändig zu unterzeichnen. Das allenfalls zusätzlich elektronisch eingereichte Baugesuch ist mit elektronischer Unterschrift nach Artikel 14 Absatz 2<sup>bis</sup> des Schweizerischen Obligationenrechts vom 30. März 1911[^30] zu versehen.
+<sup>1</sup> Das elektronische Baugesuch ist mit einem eigenhändig unterzeichneten Unterschriftenblatt zum Baugesuch im PDF-Format digital einzureichen. Alternativ kann das Baugesuch mit einer elektronischen Signatur nach Artikel 14 Absatz 2<sup>bis</sup> des Schweizerischen Obligationenrechts vom 30. März 1911[^31] versehen digital eingereicht werden. \*
 
 <sup>2</sup> Bei gemeinschaftlichem Eigentum ist die nach Massgabe des Zivilrechts erforderliche Zustimmung der Gesamt-, Mit- oder Stockwerkeigentümerschaft nachzuweisen.
 
@@ -675,7 +702,13 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Die Gemeinde hat Baugesuche gleichzeitig ortsüblich, im Internet und – falls erforderlich – in anderer Form, insbesondere im Kantonsblatt, öffentlich bekannt zu machen.
 
-<sup>2</sup> Wird das Baugesuch zusätzlich elektronisch eingereicht, hat die Gemeinde das Gesuchsformular mit sämtlichen Beilagen während der öffentlichen Auflage im Internet zur Einsicht bereitzustellen, sofern sie über die nötige Infrastruktur verfügt.
+<sup>1<sup>bis</sup></sup> Im Kantonsblatt sind namentlich Baugesuche zu publizieren: \*
+
+- a. im Anwendungsbereich des Verbandsbeschwerderechts,
+- b. für Bauvorhaben ausserhalb der Bauzonen mit Ausnahme derjenigen nach § 53 Abs. 2 PBV,
+- c. für Bauvorhaben mit unmittelbar gemeindeübergreifenden Auswirkungen.
+
+<sup>2</sup> Das Baugesuchsformular ist mit sämtlichen Plänen und Beilagen während der öffentlichen Auflage passwortgeschützt im Internet zur Einsicht bereitzustellen. Die Gemeinde hat das Passwort auf individuelle Anfrage hin bekannt zu geben. \*
 
 <sup>3</sup> In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
 
@@ -710,7 +743,7 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 ###### § 62 Entscheid
 
-<sup>1</sup> Der Entscheid über das Baugesuch und die Einsprachen oder, wenn in der gleichen Sache weitere Bewilligungen und Verfügungen erforderlich sind, alle Entscheide gleichzeitig und gemeinsam sind der Dienststelle Raum und Wirtschaft in der jeweils verlangten Anzahl, mindestens aber dreifach zuzustellen.
+<sup>1</sup> Der Entscheid über das Baugesuch und die Einsprachen sowie allenfalls weitere in der gleichen Sache erforderliche Bewilligungen und Verfügungen sind der Dienststelle Raum und Wirtschaft gleichzeitig und gemeinsam digital zuzustellen. \*
 
 <sup>2</sup> Die Gemeinde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen Einsprachen an den Zivilrichter.
 
@@ -732,33 +765,43 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>2</sup> Die amtlichen Kosten können erlassen oder angemessen reduziert werden, wenn die Einsprache zurückgezogen wird.
 
-<sup>3</sup> Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^31].
+<sup>3</sup> Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^32].
 
 ###### § 65 Gebühren
 
-<sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^32].
+<sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^33].
 
 <sup>1<sup>bis</sup></sup> Für Vorprüfungen von Richtplänen, Bau- und Zonenordnungen sowie Bebauungsplänen wird eine Gebühr von 1000 bis 5000 Franken erhoben. Innerhalb des Gebührenrahmens bemessen sich die Gebühren nach dem Zeitaufwand. Bei besonders aufwendigen Vorprüfungen kann die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht werden. Bei besonders geringem Zeitaufwand wird die Gebühr reduziert. \*
 
 <sup>2</sup> Für Vorprüfungen von Änderungen der Bau- und Zonenordnungen sowie von Bebauungsplänen, die der Realisierung bestimmter, vorwiegend im privaten Interesse liegender Vorhaben dienen, und für weitere, nicht durch Entscheid abzuschliessende Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 55 bis 275 Franken. \*
 
+###### § 65a \* Gebühren im koordinierten Baubewilligungsverfahren
+
+<sup>1</sup> Die Dienststelle Raum und Wirtschaft stellt der Gemeinde im koordinierten Baubewilligungsverfahren 180 Tage nach Zustellung des kantonalen Entscheids an die Gemeinde ihre Gebühren in Rechnung, sofern die Gemeinde das Verfahren nicht mit Entscheid unter Miteröffnung des kantonalen Entscheids abgeschlossen hat.
+
+<sup>2</sup> Auf begründeten Antrag der Gemeinde kann die Rechnungsstellung aufgeschoben werden.
+
+<sup>3</sup> Die Gemeinde stellt dem Gesuchsteller oder der Gesuchstellerin die Gebühren für den kantonalen Entscheid im Rahmen des kommunalen Entscheids zum Abschluss des Baubewilligungsverfahrens in Rechnung.
+
+<sup>4</sup> Entsteht der Gemeinde aus der Rechnungstellung für Gebühren des kantonalen Entscheids infolge eines Gerichtsurteils oder der Nichteinbringlichkeit der Kosten ein Ausfall, hat sie gegenüber der Dienststelle Raum und Wirtschaft Anspruch auf Rückerstattung.
+
 # 7 Schlussbestimmungen
 
 ###### § 66 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Planungs- und Bauverordnung vom 27. November 2001[^33] wird aufgehoben.
+<sup>1</sup> Die Planungs- und Bauverordnung vom 27. November 2001[^34] wird aufgehoben.
 
 ###### § 67 Änderung von Erlassen
 
-<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^34] zu dieser Totalrevision geändert:
+<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^35] zu dieser Totalrevision geändert:
 
-- a. Umweltschutzverordnung vom 15. Dezember 1998[^35],
-- b. Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962[^36],
-- c. Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969[^37],
-- d. Strassenverordnung vom 19. Januar 1996[^38],
-- e. Reglement über die Wasserversorgung in St. Urban vom 15. Juni 2012[^39],
-- f. Energieverordnung vom 11. Dezember 1990[^40],
-- g. Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998[^41].
+- a. Umweltschutzverordnung vom 15. Dezember 1998[^36],
+- b. Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962[^37],
+- c. Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969[^38],
+- d. Strassenverordnung vom 19. Januar 1996[^39],
+- e. Reglement über die Wasserversorgung in St. Urban vom 15. Juni 2012[^40],
+- f. Energieverordnung vom 11. Dezember 1990[^41],
+- g. Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998[^42].
 
 ###### § 68 Übergangsbestimmung
 
@@ -775,13 +818,17 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
   -  der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
   -  eine Zertifizierung des Labels Minergie erreicht wird.
 
+###### § 68a \* Übergangsbestimmung der Änderung vom 18. Oktober 2022
+
+<sup>1</sup> Die Gemeinden haben sicherzustellen, dass die Baugesuche bis spätestens 1. Januar 2024 nach den Vorgaben der §§ 55 Absätze 1 und 5 und 56 Absatz 1 elektronisch eingereicht und gemäss den Vorgaben von § 58 Absatz 2 öffentlich aufgelegt werden können. Bis dahin gelten für die Einreichung und die öffentliche Auflage die Vorgaben gemäss den bisherigen Bestimmungen.
+
 ###### § 69 Inkrafttreten
 
 <sup>1</sup> Die Verordnung tritt mit Ausnahme der in Absatz 2 angeführten Paragrafen am 1. Januar 2014 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>2</sup> Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft gesetzt.[^42]
+<sup>2</sup> Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft gesetzt.[^43]
 
-# Anhang 1: Weiter geltende Bestimmungen der aufgehobenen Planungs- und Bauverordnung gemäss § 68[^43]
+# Anhang 1: Weiter geltende Bestimmungen der aufgehobenen Planungs- und Bauverordnung gemäss § 68[^44]
 
 ###### § A1-8 Berechnung
 
@@ -860,7 +907,7 @@ Ausnützungsziffer = anrechenbare Geschossflächen / anrechenbare Grundstücksfl
 
 ###### § A1-16 Bestehende anrechenbare Geschossflächen
 
-<sup>1</sup> Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995[^44] anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
+<sup>1</sup> Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995[^45] anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
 
 ###### § A1-17 Berechnung
 
@@ -928,10 +975,32 @@ G 2013 523
 | Erlass | 29.10.2013 | 01.01.2014 | Erstfassung | G 2013 523 |
 | Ingress | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
 | Ingress | 13.10.2020 | 01.01.2021 | geändert | G 2020-073 |
+| Ingress | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 1 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 1 Abs. 1<sup>bis</sup> | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 1 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 3 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 3 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 3 Abs. 2, a. | 18.10.2022 | 01.01.2023 | aufgehoben | G 2022-060 |
+| § 3 Abs. 2, b. | 18.10.2022 | 01.01.2023 | aufgehoben | G 2022-060 |
+| § 3 Abs. 2, c. | 18.10.2022 | 01.01.2023 | aufgehoben | G 2022-060 |
+| § 3 Abs. 3 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 3 Abs. 3, a. | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 3 Abs. 3, b. | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 3 Abs. 3, c. | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 3 Abs. 3, d. | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 3 Abs. 4 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 3 Abs. 4, a. | 18.10.2022 | 01.01.2023 | aufgehoben | G 2022-060 |
+| § 3 Abs. 4, b. | 18.10.2022 | 01.01.2023 | aufgehoben | G 2022-060 |
 | § 3 Abs. 4, c. | 12.02.2019 | 01.03.2019 | aufgehoben | G 2019-008 |
+| § 3 Abs. 5 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 6 Abs. 3 | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 6a | 13.10.2020 | 01.01.2021 | eingefügt | G 2020-073 |
+| § 6b | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 7 Abs. 1, f<sup>bis</sup>. | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 | § 7 Abs. 2 | 28.06.2016 | 01.08.2016 | geändert | G 2016 120 |
+| § 7 Abs. 3 | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 7 Abs. 4 | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 13 | 28.06.2016 | 01.08.2016 | Titel geändert | G 2016 120 |
 | § 13 Abs. 1 | 28.06.2016 | 01.08.2016 | geändert | G 2016 120 |
 | § 13 Abs. 1, a. | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
@@ -969,21 +1038,31 @@ G 2013 523
 | § 41a | 12.02.2019 | 01.03.2019 | eingefügt | G 2019-008 |
 | § 42 Abs. 2 | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 42a | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
+| § 51 | 18.10.2022 | 01.01.2023 | Titel geändert | G 2022-060 |
+| § 51 Abs. 2 | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 54 Abs. 2, b. | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
 | § 54 Abs. 2, i. | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
 | § 54 Abs. 2, i<sup>bis</sup>. | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 54 Abs. 2, l. | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
 | § 54 Abs. 2, m. | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
+| § 55 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
 | § 55 Abs. 2, d. | 25.09.2018 | 01.01.2019 | geändert | G 2018-056 |
 | § 55 Abs. 2, h. | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
 | § 55 Abs. 2, i. | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 55 Abs. 2, j. | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 55 Abs. 2, k. | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
+| § 55 Abs. 5 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 56 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 58 Abs. 1<sup>bis</sup> | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
+| § 58 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| § 62 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
 | § 65 Abs. 1<sup>bis</sup> | 17.02.2017 | 01.03.2017 | eingefügt | G 2017-044 |
 | § 65 Abs. 2 | 17.02.2017 | 01.03.2017 | geändert | G 2017-044 |
+| § 65a | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 68 Abs. 1 | 25.09.2018 | 01.01.2019 | geändert | G 2018-056 |
 | § 68 Abs. 2 | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 | § 68 Abs. 3 | 25.09.2018 | 01.01.2019 | eingefügt | G 2018-056 |
+| § 68a | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § A1-10 Abs. 2 | 25.09.2018 | 01.01.2019 | aufgehoben | G 2018-056 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -1050,6 +1129,38 @@ G 2013 523
 | 13.10.2020 | 01.01.2021 | § 31b | Titel geändert | G 2020-073 |
 | 13.10.2020 | 01.01.2021 | § 31b Abs. 2 | geändert | G 2020-073 |
 | 13.10.2020 | 01.01.2021 | § 34 Abs. 2 | eingefügt | G 2020-073 |
+| 18.10.2022 | 01.01.2023 | Ingress | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 1 Abs. 1 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 1 Abs. 1<sup>bis</sup> | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 1 Abs. 2 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 1 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 2 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 2, a. | aufgehoben | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 2, b. | aufgehoben | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 2, c. | aufgehoben | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 3 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 3, a. | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 3, b. | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 3, c. | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 3, d. | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 4 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 4, a. | aufgehoben | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 4, b. | aufgehoben | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 3 Abs. 5 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 6 Abs. 3 | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 6b | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 7 Abs. 3 | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 7 Abs. 4 | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 51 | Titel geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 51 Abs. 2 | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 55 Abs. 1 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 55 Abs. 5 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 56 Abs. 1 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 58 Abs. 1<sup>bis</sup> | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 58 Abs. 2 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 62 Abs. 1 | geändert | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 65a | eingefügt | G 2022-060 |
+| 18.10.2022 | 01.01.2023 | § 68a | eingefügt | G 2022-060 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
@@ -1077,21 +1188,22 @@ G 2013 523
 [^24]: SR 746.11
 [^25]: SR 814.600
 [^26]: SR 814.501
-[^27]: SRL Nr. 739
-[^28]: SRL Nr. 773
-[^29]: SR 814.600
-[^30]: SR 220
-[^31]: SRL Nr. 40
-[^32]: SRL Nr. 681
-[^33]: G 2001 385 (SRL Nr. 736)
-[^34]: Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungs- und Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^35]: SRL Nr. 701
-[^36]: SRL Nr. 711b
-[^37]: SRL Nr. 732
-[^38]: SRL Nr. 756
-[^39]: SRL Nr. 771a
-[^40]: SRL Nr. 774
-[^41]: SRL Nr. 981
-[^42]: Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
-[^43]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr. 736a) weiter.
-[^44]: G 1995 540
+[^27]: Gemäss Änderung vom 15. November 2022, in Kraft seit dem 1. November 2023 (G 2022 254), wurde die Bezeichnung «Dienststelle Hochschulbildung und Kultur» durch «Dienststelle Kultur» ersetzt.
+[^28]: SRL Nr. 739
+[^29]: SRL Nr. 773
+[^30]: SR 814.600
+[^31]: SR 220
+[^32]: SRL Nr. 40
+[^33]: SRL Nr. 681
+[^34]: G 2001 385 (SRL Nr. 736)
+[^35]: Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungs- und Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^36]: SRL Nr. 701
+[^37]: SRL Nr. 711b
+[^38]: SRL Nr. 732
+[^39]: SRL Nr. 756
+[^40]: SRL Nr. 771a
+[^41]: SRL Nr. 774
+[^42]: SRL Nr. 981
+[^43]: Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+[^44]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr. 736a) weiter.
+[^45]: G 1995 540
