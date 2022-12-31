@@ -3,191 +3,171 @@ jurisdiction: "ZH"
 number: "414.253.235"
 title: "Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/134294/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.235-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24043"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Masterstudiengang Hebamme an der ZHAW
+Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.235
+(vom 3. November 2016)[^1][^2]
 
-Studienordnung
-für den Masterstudiengang Hebamme an der Zürcher
-Hochschule für Angewandte Wissenschaften
-(vom 3. November 2016)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
-ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang Hebamme
-des Departements Gesundheit.
-2 . . .5
-§ 2. Einzelheiten zu den Studiengängen, insbesondere zum Zulas- Anhang
-sungsverfahren, zur Eignungsabklärung, zu den zu belegenden Modulen und den zu erreichenden Credits sowie zur Masterthesis werden in
-einem Anhang geregelt.
-§ 3. 1 Der Masterstudiengang Hebamme kann als Vollzeit- und Studienform
-und
-als Teilzeitstudium angeboten werden.
-Studiendauer
-2 Der Studiengang umfasst Studienleistungen von 90 Credits.
-3 Studierende im Teilzeitstudium sollen in der Regel Module im
-Umfang von durchschnittlich 15 Credits pro Semester belegen.
-§ 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-während sieben Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
-2 Die Studienleitung entscheidet über Ausnahmen.
+# A. Allgemeine Bestimmungen
 
-1. 4. 19 - 104
+###### § 1 Gegenstand
 
-1
+<sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Masterstudiengang Hebamme des Departements Gesundheit.
 
-414.253.235
+<sup>2</sup> ...[^4]
 
-Masterstudiengang Hebamme an der ZHAW
+###### § 2 Anhang
 
-B. Zulassung zum Studium
-Zulassungsbedingungen
-a. Allgemein
+Einzelheiten zu den Studiengängen, insbesondere zum Zulassungsverfahren, zur Eignungsabklärung, zu den zu belegenden Modulen und den zu erreichenden Credits sowie zur Masterthesis werden in einem Anhang geregelt.
 
-§ 5. 1 Zugelassen werden können Bewerberinnen und Bewerber
-mit einem Abschluss Bachelor Hebamme und Berufsbefähigung Hebamme mit einer Note von mindestens 5 gemäss Schweizer Notensystem (6–1); über Ausnahmen entscheidet die Studienleitung.
-2 Bewerberinnen und Bewerber, die keine dieser Voraussetzungen
-erfüllen, können in einem Äquivalenzverfahren geprüft werden.
+###### § 3 Studienform und Studiendauer
 
-b. Besondere
-Zulassung
+<sup>1</sup> Der Masterstudiengang Hebamme kann als Vollzeit- und als Teilzeitstudium angeboten werden.
 
-§ 6. Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen im Besitz eines anerkannten Abschlusses als diplomierte Hebamme sein und zusätzlich eine im Umfang und
-Inhalt dem Bachelor Hebamme vergleichbare Fortbildung erfolgreich
-abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches
-Arbeiten, klinisches Assessment und Englischkenntnisse ein.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
 
-c. Aufnahmeprüfung fachliche Eignung
+<sup>3</sup> Studierende im Teilzeitstudium sollen in der Regel Module im Umfang von durchschnittlich 15 Credits pro Semester belegen.
 
-§ 7.4 1 Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
-2 Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung
-fachliche Eignung werden im Anhang festgelegt.
-3 Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
-§ 8.5
+###### § 4 Anrechnung von Credits
 
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
+<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden während sieben Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-§ 9. Personen, die an einer anderen Fachhochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, werden nicht zum Studium zugelassen.
+<sup>2</sup> Die Studienleitung entscheidet über Ausnahmen.
 
-C. Studium
-Module
+# B. Zulassung zum Studium
 
-§ 10. Die zu besuchenden Module für den Masterstudiengang
-werden im Anhang geregelt.
+###### § 5 Zulassungsbedingungen – a. Allgemein
 
-Überzählige
-Credits aus
-Wahl- oder
-Wahlpflichtmodulen
+<sup>1</sup> Zugelassen werden können Bewerberinnen und Bewerber mit einem Abschluss Bachelor Hebamme und Berufsbefähigung Hebamme mit einer Note von mindestens 5 gemäss Schweizer Notensystem (6–1); über Ausnahmen entscheidet die Studienleitung.
 
-§ 11. 1 Überzählige Module bzw. Credits werden nicht berücksichtigt. Massgebend sind die zuerst absolvierten Module.
-2 Bei Modulen, die im gleichen Semester abgelegt wurden, fallen
-jene mit den schlechteren Noten als überzählig weg.
+<sup>2</sup> Bewerberinnen und Bewerber, die keine dieser Voraussetzungen erfüllen, können in einem Äquivalenzverfahren geprüft werden.
 
-2
+###### § 6 b. Besondere Zulassung
 
-Masterstudiengang Hebamme an der ZHAW
+Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen im Besitz eines anerkannten Abschlusses als diplomierte Hebamme sein und zusätzlich eine im Umfang und Inhalt dem Bachelor Hebamme vergleichbare Fortbildung erfolgreich abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches Assessment und Englischkenntnisse ein.
 
-414.253.235
+###### § 7[^5] c. Aufnahmeprüfung fachliche Eignung
 
-D. Leistungsnachweise
-§ 12. 1 Für Leistungsnachweise in Form von schriftlichen Arbei- Nachbesserung
-ten kann eine Nachbesserung erbracht werden, wenn
-a. der Leistungsnachweis mit einer Note zwischen 3,50 und 3,99 bewertet wurde und
-b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
-2 Eine erfolgreiche Nachbesserung wird mit der Note 4,00 bewertet.
-§ 13. 1 Für einzelne Leistungsnachweise können Nachprüfungen Nachprüfungen
-angeboten werden.
-2 Folgende Leistungsnachweise können einmal nachgeprüft werden,
-wenn es die Modulbeschreibung vorsieht:
-a. Leistungsnachweise von ungenügenden Einzelmodulen,
-b. Leistungsnachweise von ungenügenden Modulen in nicht bestandenen Modulgruppen.
-§ 14. 1 Mündliche und praktische Nachprüfungen finden unter Expertinnen
-und Experten
-Beizug von Expertinnen und Experten statt.
-2 Die Expertinnen und Experten führen Protokoll. Die Benotung
-erfolgt einvernehmlich mit den prüfenden Dozierenden.
-3 Kommt keine Einigung zustande, steht der Stichentscheid der
-prüfenden Dozentin oder dem prüfenden Dozenten zu.
-§ 15. 1 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
-Leistungsnachweise des Moduls wiederholen.
-2 Die Noten der bestandenen Leistungsnachweise werden für die
-Beurteilung des Moduls übernommen.
+<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
 
-E. Masterthesis
-§ 16. 1 Mit der Masterthesis kann frühestens nach Abschluss von Masterthesis
-Lernleistungen im Umfang von 30 Credits begonnen werden.
-2 Kriterien für die Zulassung und Einzelheiten zur Masterthesis
-werden im Anhang und in der Modulbeschreibung geregelt.
-3 Die Masterthesis darf sich über zwei Semester erstrecken. Über
-Ausnahmen entscheidet die Studienleitung.
+<sup>2</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung fachliche Eignung werden im Anhang festgelegt.
 
-1. 4. 19 - 104
+<sup>3</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
 
-3
+###### § 8[^4]
 
-414.253.235
+###### § 9 Endgültige Abweisung an einer anderen Hochschule
 
-Masterstudiengang Hebamme an der ZHAW
+Personen, die an einer anderen Fachhochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, werden nicht zum Studium zugelassen.
 
-F. Studienabschluss und Masterdiplom
-Bestehensvoraussetzungen
+# C. Studium
 
-§ 17. Das Studium gilt als bestanden, wenn
-a. alle im Anhang vorgeschriebenen Module bestanden sind,
-b. 90 Credits erreicht sind.
+###### § 10 Module
 
-Titel
+Die zu besuchenden Module für den Masterstudiengang werden im Anhang geregelt.
 
-§ 18. Der Masterstudiengang Hebamme wird mit dem Titel «Master of Science ZFH Hebamme» abgeschlossen.
+###### § 11 Überzählige Credits aus Wahl- oder Wahlpflichtmodulen
 
-Abschlussnote
+<sup>1</sup> Überzählige Module bzw. Credits werden nicht berücksichtigt. Massgebend sind die zuerst absolvierten Module.
 
-§ 19. 1 Die Abschlussnote setzt sich aus den Bewertungen aller
-Module zusammen.
-2 Die Noten werden nach der Anzahl Credits eines Moduls gewichtet.
+<sup>2</sup> Bei Modulen, die im gleichen Semester abgelegt wurden, fallen jene mit den schlechteren Noten als überzählig weg.
 
-1
+# D. Leistungsnachweise
 
-OS 72, 152; Begründung siehe ABl 2017-02-17. Vom Fachhochschulrat genehmigt am 7. Februar 2017.
-2 Inkrafttreten: 1. April 2017.
-3 LS 414.252.3.
-4 Fassung gemäss B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-5 Aufgehoben durch B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In
-Kraft seit 1. Februar 2019.
+###### § 12 Nachbesserung
 
-4
+<sup>1</sup> Für Leistungsnachweise in Form von schriftlichen Arbeiten kann eine Nachbesserung erbracht werden, wenn
 
-Masterstudiengang Hebamme an der ZHAW
+- a. der Leistungsnachweis mit einer Note zwischen 3,50 und 3,99 bewertet wurde und
+- b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
 
-414.253.235
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,00 bewertet.
 
-Anhang
-zur Studienordnung für den Masterstudiengang Hebamme
-an der Zürcher Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Masterstudiengang Hebamme
-an der Zürcher Hochschule für Angewandte Wissenschaften wird weder
-in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+###### § 13 Nachprüfungen
+
+<sup>1</sup> Für einzelne Leistungsnachweise können Nachprüfungen angeboten werden.
+
+<sup>2</sup> Folgende Leistungsnachweise können einmal nachgeprüft werden, wenn es die Modulbeschreibung vorsieht:
+
+- a. Leistungsnachweise von ungenügenden Einzelmodulen,
+- b. Leistungsnachweise von ungenügenden Modulen in nicht bestandenen Modulgruppen.
+
+###### § 14 Expertinnen und Experten
+
+<sup>1</sup> Mündliche und praktische Nachprüfungen finden unter Beizug von Expertinnen und Experten statt.
+
+<sup>2</sup> Die Expertinnen und Experten führen Protokoll. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
+
+<sup>3</sup> Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
+
+###### § 15 Wiederholung
+
+<sup>1</sup> Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen.
+
+<sup>2</sup> Die Noten der bestandenen Leistungsnachweise werden für die Beurteilung des Moduls übernommen.
+
+# E. Masterthesis
+
+###### § 16 Masterthesis
+
+<sup>1</sup> Mit der Masterthesis kann frühestens nach Abschluss von Lernleistungen im Umfang von 30 Credits begonnen werden.
+
+<sup>2</sup> Kriterien für die Zulassung und Einzelheiten zur Masterthesis werden im Anhang und in der Modulbeschreibung geregelt.
+
+<sup>3</sup> Die Masterthesis darf sich über zwei Semester erstrecken. Über Ausnahmen entscheidet die Studienleitung.
+
+# F. Studienabschluss und Masterdiplom
+
+###### § 17 Bestehensvoraussetzungen
+
+Das Studium gilt als bestanden, wenn
+
+- a. alle im Anhang vorgeschriebenen Module bestanden sind,
+- b. 90 Credits erreicht sind.
+
+###### § 18[^6] Titel
+
+Der Masterstudiengang Hebamme wird mit dem Titel «Master of Science ZHAW Hebamme» abgeschlossen.
+
+###### § 19 Abschlussnote
+
+<sup>1</sup> Die Abschlussnote setzt sich aus den Bewertungen aller Module zusammen.
+
+<sup>2</sup> Die Noten werden nach der Anzahl Credits eines Moduls gewichtet.
+
+# Anhang zur Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+
+Ressort Bildung
+
 Gertrudstrasse 15
+
 Postfach
+
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 19 - 104
+bezogen oder unter (
 
-5
+www.zhaw.ch ) eingesehen werden.
+
+[^1]: OS 72, 152; Begründung siehe ABl 2017-02-17. Vom Fachhochschulrat genehmigt am 7. Februar 2017.
+[^2]: Inkrafttreten: 1. April 2017.
+[^3]: LS 414.252.3.
+[^4]: Aufgehoben durch B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 495; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
