@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/225149/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgergemeinderat: Geschäftsordnung
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. März 2022)
+Vom 9. September 1986 (Stand 1. Januar 2023)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung:
