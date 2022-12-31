@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219350/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17040"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.11
 
 Personalverordnung
-vom 13. Dezember 2011 (Stand 1. Juli 2022)
+vom 13. Dezember 2011 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -2028,14 +2028,9 @@ c) …
 d) …
 2
 
-Die Treueprämie wird anteilmässig ausgerichtet, wenn die Mitarbeiterin oder der
-Mitarbeiter nach mehr als zehn Dienstjahren aus dem Arbeitsverhältnis mit dem
-Kanton ausscheidet wegen:
-a) Alter oder Invalidität;
-b) Tod;
-c) unverschuldeter Kündigung seitens der Arbeitgeberin oder des Arbeitgebers;
-d) unverschuldeter Nichtwiederwahl.
 3
+
+…*
 
 Art. 115
 
@@ -2060,23 +2055,27 @@ vorliegt;
 c) die Beendigung des Arbeitsverhältnisses eine Kürzung der Rente aus der
 beruflichen Vorsorge zur Folge hat;
 d) keine Leistungen nach Massgabe eines nach Art. 55 des Personalgesetzes 37 erlassenen Sozialplans ausgerichtet werden.
+e)* die Lohnfortzahlung infolge Krankheit nach Art. 47 des Personalgesetzes 38
+oder infolge Unfall nach Art. 48 des Personalgesetzes 39 nicht ausgeschöpft
+wurde.
 1
 
 a)
 
 36
 37
+38
+39
 
 34
 
 Bei der Datenmigration im September 2013 wurden Abs. 2 und Abs. 3 irrtümlicherweise zusammengefasst. Der Fehler wurde im Zusammenhang mit dem Nachtrag (nGS2014-046)
 korrigiert. Aus technischen Gründen lässt sich die Aufzählung nicht mehr entfernen.
 sGS 143.1.
+sGS 143.1.
+sGS 143.1.
 
 143.11
-e)* die Lohnfortzahlung infolge Krankheit nach Art. 47 des Personalgesetzes 38
-oder infolge Unfall nach Art. 48 des Personalgesetzes 39 nicht ausgeschöpft
-wurde.
 Art. 117
 
 Höhe
@@ -2117,18 +2116,6 @@ Anrechenbarer Lohn
 Der für den Lohnnachgenuss anrechenbare Lohn bemisst sich nach dem Beschäftigungsgrad im Zeitpunkt des Todes einschliesslich 13. Monatslohn, Inkonvenienzentschädigung sowie Sozial-, Funktions- und Marktzulagen.
 1
 
-38
-39
-40
-
-sGS 143.1.
-sGS 143.1.
-sGS 143.1.
-
-35
-
-143.11
-
 Vbis. Ablieferung finanzieller Abgeltungen*
 
 (5bis.)
@@ -2140,6 +2127,13 @@ an die Arbeitgeberin oder den Arbeitgeber ab. Ausgenommen sind Abgeltungen
 für öffentliche Ämter nach Art. 67a Abs. 1 dieses Erlasses.
 1
 
+40
+
+sGS 143.1.
+
+35
+
+143.11
 Die Bestimmungen der Verordnung über die Höhe, Ausrichtung und Ablieferung von Vergütungen im Zusammenhang mit der Einsitznahme in Organe von
 Organisationen mit kantonaler Beteiligung (Vergütungsverordnung) vom 6. Oktober 201541 sowie der Besoldungsverordnung für Magistratspersonen vom 3. September 201342 bleiben vorbehalten.*
 2
@@ -2171,15 +2165,6 @@ In begründeten Fällen können das Departement, die Staatskanzlei, das Gericht
 und das zuständige Organ der selbständigen öffentlich-rechtlichen Anstalt im Einvernehmen mit dem Personalamt pauschale Vergütungen festlegen.
 2
 
-41
-42
-
-36
-
-sGS 145.2.
-sGS 143.210.
-
-143.11
 2. Verpflegung
 Art. 122
 
@@ -2200,10 +2185,19 @@ Ansätze
 Die Vergütung beträgt höchstens:
 a) für das Morgenessen: Fr. 8.–
 b) für das Mittagessen: Fr. 25.–
-c) für das Abendessen: Fr. 25.–
-d) für übrige Konsumationen: Fr. 6.–43
 1
 
+41
+42
+
+36
+
+sGS 145.2.
+sGS 143.210.
+
+143.11
+c) für das Abendessen: Fr. 25.–
+d) für übrige Konsumationen: Fr. 6.–43
 Sind aus besonderen Gründen höhere Auslagen für die Verpflegung entstanden,
 können diese mit Zustimmung der oder des Vorgesetzten vollumfänglich vergütet
 werden.
@@ -2238,14 +2232,6 @@ Die Arbeitgeberin oder der Arbeitgeber rechnet den Mitarbeiterinnen und Mitarbei
 Spesen an.
 2
 
-43
-
-In der gedruckten Fassung des Erlasses vom April 2012 (nGS 47–32) ist irrtümlicherweise
-ein Ansatz von Fr. 8.– aufgeführt.
-
-37
-
-143.11
 Art. 125a* Geschäftsfahrzeuge
 Als Geschäftsfahrzeuge gelten die von der Arbeitgeberin oder dem Arbeitgeber
 für Dienstfahrten zur Verfügung gestellten oder vermittelten Fahrzeuge.
@@ -2255,6 +2241,14 @@ Stehen für Dienstfahrten keine geeigneten öffentlichen Verkehrsmittel zur Verf
 nicht zumutbar, werden grundsätzlich Geschäftsfahrzeuge verwendet.
 2
 
+43
+
+In der gedruckten Fassung des Erlasses vom April 2012 (nGS 47–32) ist irrtümlicherweise
+ein Ansatz von Fr. 8.– aufgeführt.
+
+37
+
+143.11
 Art. 125b* Privatfahrzeuge
 a) Verwendung
 Die Benützung von Privatfahrzeugen für Dienstfahrten ist in Ausnahmefällen zulässig, insbesondere wenn keine geeigneten öffentlichen Verkehrsmittel oder Geschäftsfahrzeuge zur Verfügung stehen oder deren Benützung aus betrieblichen
@@ -2298,9 +2292,6 @@ a) für Motorfahrräder: Rp. 20
 b) für Motorräder und Roller: Rp. 30
 1
 
-38
-
-143.11
 Art. 129
 
 Flugzeug
@@ -2312,6 +2303,9 @@ Die Mitarbeiterin oder der Mitarbeiter informiert die Vorgesetzte oder den Vorge
 Wert wird im Rahmen der Spesenvergütung angerechnet.
 2
 
+38
+
+143.11
 Art. 130
 
 Weitere Auslagen
@@ -2355,6 +2349,13 @@ a) in der Staatskanzlei von:
 1. Vizestaatssekretärin oder Vizestaatssekretär;
 2. Mitarbeiterin oder Mitarbeiter der Regierungspräsidentin oder des Regierungspräsidenten;
 3. Leiterin oder Leiter Recht und Legistik;
+4. Leiterin oder Leiter Kommunikation;
+5. Leiterin oder Leiter Koordinationsstelle für Aussenbeziehungen;
+b)* …
+c) im Finanzdepartement der Leiterin oder des Leiters Personal- und Organisationsentwicklung;
+d)* …
+e) im Gesundheitsdepartement von:
+1. Kantonsärztin oder Kantonsarzt;
 1
 
 44
@@ -2364,18 +2365,14 @@ sGS 143.1.
 39
 
 143.11
-4. Leiterin oder Leiter Kommunikation;
-5. Leiterin oder Leiter Koordinationsstelle für Aussenbeziehungen;
-b)* …
-c) im Finanzdepartement der Leiterin oder des Leiters Personal- und Organisationsentwicklung;
-d)* …
-e) im Gesundheitsdepartement von:
-1. Kantonsärztin oder Kantonsarzt;
-2. Kantonstierärztin oder Kantonstierarzt;
-3. Kantonschemikerin oder Kantonschemiker;
-4. Kantonsapothekerin oder Kantonsapotheker.
+2.
+3.
+4.
 Art. 133
 
+Kantonstierärztin oder Kantonstierarzt;
+Kantonschemikerin oder Kantonschemiker;
+Kantonsapothekerin oder Kantonsapotheker.
 Übertragung von Aufgaben
 
 Anstelle der Begründung eines neuen Arbeitsverhältnisses kann die Regierung
@@ -2413,13 +2410,6 @@ handelt45 oder eine besondere Vertretung bezeichnet.
 
 Das Personalamt führt die Geschäfte der Sozialpartnerschaft.
 
-45
-
-40
-
-Art. 69 Abs. 2 der Kantonsverfassung, sGS 111.1.
-
-143.11
 b) Zusammenarbeit
 Art. 136
 
@@ -2430,6 +2420,13 @@ Verhandlungen
 Verhandlungen über Gegenstände, die mehrere Personalverbände betreffen, werden in der Regel mit der Personalverbändekonferenz geführt.
 1
 
+45
+
+40
+
+Art. 69 Abs. 2 der Kantonsverfassung, sGS 111.1.
+
+143.11
 Das Departement oder das strategische Leitungsorgan der selbständigen öffentlich-rechtlichen Anstalt kann Verhandlungen mit einzelnen Personalverbänden
 über Gegenstände führen, die das Personal nach Massgabe des Geschäftskreises
 dieses Departementes46 oder dieser Anstalt betreffen, soweit die Regierung keine
@@ -3731,6 +3728,7 @@ Art. 108, Abs. 2
 Art. 108a
 Art. 111a
 Art. 114, Abs. 2
+Art. 114, Abs. 3
 Art. 116, Abs. 1
 Art. 116, Abs. 1, e)
 Gliederungstitel 5bis.
@@ -3754,7 +3752,6 @@ Art. 159a
 Art. 171
 Art. 172
 Art. 173
-Art. 174
 
 54
 
@@ -3776,6 +3773,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -3794,7 +3792,6 @@ aufgehoben
 geändert
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3834,6 +3831,7 @@ Vollzugsbeginn
 2018-050
 2019-060
 2014-059
+2022-033
 2021-064
 2021-064
 2018-050
@@ -3856,6 +3854,7 @@ Vollzugsbeginn
 14.08.2018
 03.09.2019
 07.10.2014
+24.05.2022
 22.06.2021
 22.06.2021
 14.08.2018
@@ -3878,6 +3877,7 @@ Vollzugsbeginn
 01.01.2019
 01.10.2019
 01.01.2015
+01.01.2023
 01.08.2021
 01.08.2021
 01.01.2019
@@ -3907,7 +3907,6 @@ Vollzugsbeginn
 2014-059
 2017-055
 2017-055
-2017-055
 
 10.09.2019
 10.09.2019
@@ -3920,7 +3919,6 @@ Vollzugsbeginn
 04.07.2017
 14.08.2018
 07.10.2014
-04.07.2017
 04.07.2017
 04.07.2017
 
@@ -3937,10 +3935,10 @@ Vollzugsbeginn
 01.01.2015
 01.01.2019
 01.01.2019
-01.01.2018
 
 143.11
 Bestimmung
+Art. 174
 Art. 175
 Art. 176
 Art. 177
@@ -3955,6 +3953,7 @@ Anhang 4
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3963,6 +3962,7 @@ Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
+2017-055
 2017-055
 2018-050
 2019-061
@@ -3975,6 +3975,7 @@ nGS-Fundstelle
 
 Erlassdatum
 04.07.2017
+04.07.2017
 14.08.2018
 10.09.2019
 04.07.2017
@@ -3985,6 +3986,7 @@ Erlassdatum
 24.05.2022
 
 Vollzugsbeginn
+01.01.2018
 01.01.2018
 01.01.2019
 01.01.2020
@@ -4009,8 +4011,8 @@ aufgehoben
 aufgehoben
 Artikeltitel geändert
 eingefügt
-geändert
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -4024,7 +4026,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 47–32
@@ -4099,10 +4100,8 @@ Art. 89
 07.10.2014
 07.10.2014
 07.10.2014
-07.10.2014
 
 01.01.2014
-01.01.2015
 01.01.2014
 01.01.2015
 01.01.2015
@@ -4135,10 +4134,8 @@ Art. 87, Abs. 2, b)
 Art. 87, Abs. 3
 Art. 91, Abs. 1
 Art. 94, Abs. 1
-Art. 96, Abs. 2
 
 2014-046
-2014-059
 2014-059
 2014-059
 2014-059
@@ -4159,6 +4156,7 @@ Art. 96, Abs. 2
 
 143.11
 Erlassdatum
+07.10.2014
 07.10.2014
 07.10.2014
 07.10.2014
@@ -4186,6 +4184,7 @@ Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4201,6 +4200,7 @@ Vollzugsbeginn
 01.01.2019
 
 Bestimmung
+Art. 96, Abs. 2
 Art. 104, Abs. 1
 Art. 104, Abs. 2
 Art. 114, Abs. 2
@@ -4281,9 +4281,7 @@ Art. 10
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4291,11 +4289,11 @@ Art. 10
 Art. 10, Abs. 1
 Art. 10, Abs. 1bis
 Art. 10, Abs. 2, a)
-Art. 11
 
 56
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 geändert
@@ -4335,7 +4333,6 @@ Artikeltitel geändert
 geändert
 eingefügt
 geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
 2014-059
@@ -4344,6 +4341,7 @@ nGS-Fundstelle
 2014-059
 2014-059
 2014-059
+2014-059
 2017-055
 2017-055
 2017-055
@@ -4368,7 +4366,6 @@ nGS-Fundstelle
 2017-055
 2017-055
 2017-055
-2018-050
 2018-050
 2018-050
 2018-050
@@ -4380,19 +4377,20 @@ nGS-Fundstelle
 2018-050
 
 143.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+14.08.2018
+01.01.2019
+Art. 11
 14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
 
-Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 
-Bestimmung
 Art. 11, Abs. 1bis
 Art. 11, Abs. 2, b)
 Art. 11, Abs. 2, c)
@@ -4453,11 +4451,7 @@ Art. 41
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
 
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4515,10 +4509,9 @@ Art. 84, Abs. 2
 Art. 105, Abs. 2
 Art. 108, Abs. 2
 Art. 108a
-Gliederungstitel 5bis.
-Art. 119a
 
 Änderungstyp
+Artikeltitel geändert
 eingefügt
 geändert
 eingefügt
@@ -4556,14 +4549,11 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
-2018-050
 2018-050
 2018-050
 2018-050
@@ -4614,14 +4604,20 @@ Erlassdatum
 14.08.2018
 14.08.2018
 14.08.2018
+14.08.2018
+14.08.2018
 
 Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
 
 Bestimmung
+Gliederungstitel 5bis.
+Art. 119a
 Art. 125, Abs. 1
 Art. 125a
 Art. 125b
@@ -4736,20 +4732,16 @@ Art. 96, Abs. 1, a)
 Art. 97
 
 22.06.2021
-22.06.2021
-22.06.2021
 
-01.08.2021
-01.08.2021
 01.08.2021
 
 Art. 97, Abs. 3
-Art. 100, Abs. 3
-Art. 105, Abs. 2
 
 58
 
 Änderungstyp
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -4789,10 +4781,10 @@ geändert
 geändert
 Artikeltitel geändert
 eingefügt
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
+2018-050
+2018-050
 2018-050
 2018-050
 2018-050
@@ -4832,8 +4824,6 @@ nGS-Fundstelle
 2021-064
 2021-064
 2021-064
-2021-064
-2021-064
 
 143.11
 Erlassdatum
@@ -4841,7 +4831,10 @@ Erlassdatum
 22.06.2021
 22.06.2021
 22.06.2021
+22.06.2021
+22.06.2021
 29.06.2021
+24.05.2022
 24.05.2022
 24.05.2022
 24.05.2022
@@ -4862,6 +4855,8 @@ Vollzugsbeginn
 01.08.2021
 01.08.2021
 01.08.2021
+01.08.2021
+01.08.2021
 01.10.2021
 01.09.2020
 01.07.2022
@@ -4876,9 +4871,12 @@ Vollzugsbeginn
 01.07.2022
 01.07.2022
 01.07.2022
+01.01.2023
 01.09.2020
 
 Bestimmung
+Art. 100, Abs. 3
+Art. 105, Abs. 2
 Art. 106a
 Art. 116, Abs. 1
 Art. 116, Abs. 1, e)
@@ -4897,10 +4895,13 @@ Art. 86, Abs. 1
 Art. 94, Abs. 1, d)
 Art. 94, Abs. 1, e)
 Art. 97, Abs. 2
+Art. 114, Abs. 3
 Anhang 4
 
 Änderungstyp
 eingefügt
+aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
@@ -4918,6 +4919,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 eingefügt
 
 nGS-Fundstelle
@@ -4925,7 +4927,10 @@ nGS-Fundstelle
 2021-064
 2021-064
 2021-064
+2021-064
+2021-064
 2021-066
+2022-033
 2022-033
 2022-033
 2022-033
