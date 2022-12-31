@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Bundesgesetz vom 17. Juni 2016 über die Schweizerische Agentur für Innovationsförderung (Innosuisse-Gesetz, SAFIG)"
 short: "SAFIG"
 lang: "de"
-version: "2022-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/de/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-712-20230101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Schweizerische Agentur <br>für Innovationsförderung
 
 (Innosuisse-Gesetz, SAFIG)
 
-vom 17. Juni 2016 (Stand am 15. April 2022)
+vom 17. Juni 2016 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -52,11 +52,11 @@ beschliesst:
 
 <sup>1</sup> Die Innosuisse ist das Förderorgan des Bundes für die wissenschaftsbasierte Innovation in allen Disziplinen, die an Hochschulforschungsstätten nach Artikel 4 Buchstabe c FIFG[^4] vertreten sind.
 
-<sup>2</sup> Sie erfüllt die Aufgaben nach den Artikeln 18 Absätze 1 und 2 sowie 19–24 FIFG.
+<sup>2</sup> Sie betreibt die Innovationsförderung nach den Artikeln 18 Absätze 1 und 2 sowie 19–23 FIFG.[^5]
 
 <sup>3</sup> Sie vertritt den Bund in internationalen Organisationen und Gremien im Bereich der Innovationsförderung nach Artikel 28 Absatz 2 Buchstabe c FIFG, soweit sie vom Bundesrat, dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) oder dem Staatssekretariat für Bildung, Forschung und Innovation (SBFI) dazu ermächtigt wird, und trifft im Rahmen der Mitwirkung des Bundes in diesen Organisationen und Gremien Massnahmen und Entscheide.
 
-<sup>4</sup> Sie fördert in ihrem Zuständigkeitsbereich die Information über nationale und internationale Programme und über die Einreichung von Gesuchen.
+<sup>4</sup> Sie informiert in ihrem Zuständigkeitsbereich über nationale und internationale Programme und über die Einreichung von Gesuchen. Sie kann dafür gemeinsam mit Dritten Informationsangebote erarbeiten.[^6]
 
 <sup>5</sup> Sie wirkt bei der Vorbereitung der Erlasse des Bundes über die Innovationsförderung mit, soweit ihre Aufgaben nach den Absätzen 2 und 3 betroffen sind.
 
@@ -64,11 +64,9 @@ beschliesst:
 
 <sup>7</sup> Sie koordiniert ihre Tätigkeiten mit regionalen und kantonalen Massnahmen namentlich zur Unterstützung der Gründung und des Aufbaus wissenschaftsbasierter Unternehmen sowie zur Beratung im Bereich des Wissens- und Technologietransfers.
 
-###### Art. 4 Kooperationen undBeteiligung an Rechtsträgern
+###### Art. 4[^7] Beteiligung an Rechtsträgern
 
-<sup>1</sup> Die Innosuisse kann mit ausländischen Förderorganisationen oder Förderstellen Kooperationen bei grenzüberschreitenden Innovationsprojekten eingehen.
-
-<sup>2</sup> Sie kann sich im Rahmen der Vorgaben der strategischen Ziele des Bundesrates an nicht gewinnorientierten privatrechtlichen oder öffentlich-rechtlichen Rechtsträgern beteiligen.
+Die Innosuisse kann sich im Rahmen der Vorgaben der strategischen Ziele des Bundesrates an nicht gewinnorientierten privatrechtlichen oder öffentlich-rechtlichen Rechtsträgern beteiligen.
 
 # 3. Abschnitt: Organisation
 
@@ -85,7 +83,7 @@ Die Organe der Innosuisse sind:
 
 <sup>1</sup> Der Verwaltungsrat ist das oberste Leitungsorgan. Er besteht aus 5–7 in Belangen der Innovationsförderung fachkundigen Mitgliedern aus der Wissenschaft und der Wirtschaft.
 
-<sup>2</sup> Der Bundesrat wählt die Mitglieder des Verwaltungsrats und bestimmt die Präsidentin oder den Präsidenten. Er wählt sie für eine Amtsdauer von 4 Jahren. Er kann die Präsidentin oder den Präsidenten zweimal, die übrigen Mitglieder einmal wieder wählen. Er kann Mitglieder des Verwaltungsrats aus wichtigen Gründen abberufen.
+<sup>2</sup> Der Bundesrat wählt die Mitglieder des Verwaltungsrats und bestimmt die Präsidentin oder den Präsidenten. Er wählt sie periodisch für eine Amtsdauer von 4 Jahren und kann sie wiederwählen. Die Amtszeit eines Mitglieds des Verwaltungsrats beträgt höchstens 8 Jahre, jene der Präsidentin oder des Präsidenten höchstens 12 Jahre, unter Anrechnung seiner allfälligen Amtszeit als Mitglied des Verwaltungsrats. Der Bundesrat kann Mitglieder des Verwaltungsrats aus wichtigen Gründen abberufen.[^8]
 
 <sup>3</sup> Kandidatinnen und Kandidaten für die Wahl in den Verwaltungsrat müssen gegenüber dem Bundesrat ihre Interessenbindungen offenlegen.
 
@@ -106,12 +104,12 @@ Die Organe der Innosuisse sind:
 Der Verwaltungsrat hat folgende Aufgaben:
 
 - a. Er erlässt das Organisationsreglement.
-- b. Er verabschiedet auf Vorschlag des Innovationsrats das Mehrjahresprogramm nach Artikel 45 FIFG[^5].
+- b. Er verabschiedet auf Vorschlag des Innovationsrats das Mehrjahresprogramm nach Artikel 45 FIFG[^9].
 - c. Er sorgt für die Umsetzung der strategischen Ziele des Bundesrats und erstattet diesem jährlich Bericht über deren Erreichung.
 - d. Er erlässt ein Reglement über die Entgegennahme und die Verwaltung von Drittmitteln.
 - e. Er erlässt die Beitragsverordnung nach Artikel 23 und unterbreitet sie dem Bundesrat zur Genehmigung.
 - f. Er erlässt die Personalverordnung und unterbreitet sie dem Bundesrat zur Genehmigung.
-- g. Er vertritt die Innosuisse als Vertragspartei im Sinne von Artikel 32*d* Absatz 2 des Bundespersonalgesetzes vom 24. März 2000[^6] (BPG).
+- g. Er vertritt die Innosuisse als Vertragspartei im Sinne von Artikel 32*d* Absatz 2 des Bundespersonalgesetzes vom 24. März 2000[^10] (BPG).
 - h. Er entscheidet über die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses mit der Direktorin oder dem Direktor; die Begründung und die Beendigung des Arbeitsverhältnisses unterbreitet er dem Bundesrat zur Genehmigung.
 - i. Er entscheidet auf Antrag der Direktorin oder des Direktors über die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses der weiteren Mitglieder der Geschäftsleitung.
 - j.
@@ -137,8 +135,9 @@ Der Verwaltungsrat hat folgende Aufgaben:
 Sie hat insbesondere folgende Aufgaben:
 
 - a. Sie führt die Geschäfte und leitet die Geschäftsstelle.
-- b. Sie trifft Entscheide im Bereich von Artikel 3 Absatz 4.
-- c. Sie bereitet für den Innovationsrat die Entscheidgrundlagen im Bereich von Artikel 10 Absatz 1 vor und stellt ihm Anträge in Bezug auf die formellen Fördervoraussetzungen und die zur Verfügung stehenden Mittel; entscheidet der Innovationsrat abweichend vom Antrag der Geschäftsleitung, so sucht diese mit dem Innovationsrat eine Einigung; kommt keine solche zustande, so unterbreitet sie die Differenzen dem Verwaltungsrat.
+- b.[^11] Sie trifft Entscheide im Bereich von Artikel 3 Absatz 4 dieses Gesetzes sowie von Artikel 21 Absatz 1 Buchstaben b und c und Absatz 3 FIFG[^12].
+- b<sup>bis</sup>.[^13] Sie entscheidet über das Eintreten auf Fördergesuche im Bereich von Artikel 3 Absätze 2 und 3; auf formell nicht zulässige oder offensichtlich ungenügende Gesuche tritt sie nicht ein und eröffnet ihren Entscheid durch Verfügung.
+- c.[^14] Sie bereitet für den Innovationsrat die Grundlagen für seine Entscheide nach Artikel 10 Absatz 1 vor und stellt ihm bei Gesuchen, auf die eingetreten wird, Antrag unter Berücksichtigung der zur Verfügung stehenden Mittel; folgt der Innovationsrat ihrem Antrag nicht und kommt keine Einigung zustande, so unterbreitet sie die Differenzen dem Verwaltungsrat.
 - d. Gestützt auf die Entscheide des Innovationsrats erlässt sie Verfügungen und schliesst Verträge ab.
 - e. Sie überwacht das Budget der Innosuisse und den Stand der eingegangenen und der geplanten Verpflichtungen; sie ist verantwortlich für die Verwaltung der Finanzen, das Reporting und das Controlling der geförderten Tätigkeiten.
 - f. Sie unterstützt den Verwaltungsrat und den Innovationsrat bei der Vorbereitung ihrer Geschäfte.
@@ -154,7 +153,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>3</sup> Die Kriterien für die Wahl von Kandidatinnen und Kandidaten in den Innovationsrat sind der Leistungsausweis in wissenschaftsbasierter Innovation sowie der Bezug zur Praxis in Wirtschaft und Gesellschaft.
 
-<sup>4</sup> Die Mitglieder werden für 4 Jahre gewählt. Sie können einmal wiedergewählt werden.
+<sup>4</sup> Die Mitglieder werden für 4 Jahre gewählt und können wiedergewählt werden. Die Amtszeit eines Mitglieds des Innovationsrats beträgt höchstens 8 Jahre.[^15]
 
 <sup>5</sup> Kandidatinnen und Kandidaten für die Wahl in den Innovationsrat müssen gegenüber dem Verwaltungsrat ihre Interessenbindungen offenlegen.
 
@@ -170,9 +169,9 @@ Sie hat insbesondere folgende Aufgaben:
 
 Der Innovationsrat hat die folgenden Aufgaben:
 
-- a. Er entscheidet über Fördergesuche in den Bereichen nach Artikel 3 Absätze 2 und 3; weicht er bei seinen Entscheiden von Anträgen der Geschäftsleitung nach Artikel 8 Absatz 2 Buchstabe c ab, so reicht er ihr eine Begründung ein.
+- a.[^16] Er entscheidet über Fördergesuche in den Bereichen nach Artikel 3 Absätze 2 und 3, soweit der Entscheid nicht einem anderen Organ zugewiesen ist; weicht er bei seinen Entscheiden von Anträgen der Geschäftsleitung nach Artikel 8 Absatz 2 Buchstabe c ab, so reicht er ihr eine Begründung ein.
 - b. Er begleitet in wissenschaftlicher und innovationsbezogener Hinsicht den Vollzug der geförderten Tätigkeiten nach Buchstabe a.
-- c. Er trifft Entscheide im Auswahlverfahren von Leistungserbringerinnen und ‑erbringern nach Artikel 21 Absatz 1 FIFG[^7].
+- c.[^17] Er wählt die Leistungserbringerinnen und -erbringer nach den Artikeln 20 Absatz 3 und 21 Absatz 2 FIFG[^18] aus.
 - d. Er entwickelt zuhanden des Verwaltungsrats Vorschläge für die Förderstrategie und für Förderinstrumente.
 - e. Er erarbeitet die Mehrjahresprogramme zuhanden des Verwaltungsrats.
 - f. Er legt für jedes einzelne Förderinstrument Vollzugsbestimmungen über die anrechenbaren Kosten für die Beitragsbemessung und über die Anforderungen für die Gesuchseinreichung fest.
@@ -201,7 +200,7 @@ Der Innovationsrat hat die folgenden Aufgaben:
 
 Die Geschäftsleitung und das übrige Personal unterstehen:
 
-- a. dem BPG[^8]; und
+- a. dem BPG[^19]; und
 - b. den Ausführungsbestimmungen zum BPG, soweit die Regelungen des Verwaltungsrats nach Absatz 2 nichts anderes bestimmen.
 
 <sup>2</sup> Der Verwaltungsrat erlässt soweit erforderlich weitere Ausführungsbestimmungen über die Anstellungsverhältnisse des Personals; diese bedürfen der Genehmigung durch den Bundesrat.
@@ -210,7 +209,7 @@ Die Geschäftsleitung und das übrige Personal unterstehen:
 
 ###### Art. 13 Pensionskasse
 
-<sup>1</sup> Die Geschäftsleitung und das übrige Personal sind bei der Pensionskasse des Bundes (PUBLICA) nach den Artikeln 32*a*–32*m* BPG[^9] versichert.
+<sup>1</sup> Die Geschäftsleitung und das übrige Personal sind bei der Pensionskasse des Bundes (PUBLICA) nach den Artikeln 32*a*–32*m* BPG[^20] versichert.
 
 <sup>2</sup> Die Innosuisse ist Arbeitgeberin nach Artikel 32*b* Absatz 2 BPG. Sie gehört zum Vorsorgewerk Bund. Artikel 32*d* Absatz 3 BPG ist anwendbar.
 
@@ -222,7 +221,7 @@ Die Innosuisse finanziert ihre Tätigkeiten aus:
 
 - a. Abgeltungen des Bundes (Art. 15);
 - b. Drittmitteln (Art. 16);
-- c. Rückforderungen nach dem Subventionsgesetz vom 5. Oktober 1990[^10].
+- c. Rückforderungen nach dem Subventionsgesetz vom 5. Oktober 1990[^21].
 
 ###### Art. 15 Abgeltungen des Bundes
 
@@ -260,7 +259,9 @@ Der Bund gewährt der Innosuisse jährlich Beiträge zur Abgeltung der Aufwendun
 
 <sup>1</sup> Die Innosuisse kann Reserven bilden. Drittmittel nach Artikel 16 Absatz 2 können den Reserven zugewiesen werden.
 
-<sup>2</sup> Die Reserven dürfen 10 Prozent des jeweiligen Jahresbudgets nicht übersteigen. Die Drittmittel werden nicht eingerechnet.
+<sup>2</sup> Die Reserven dürfen 15 Prozent des jeweiligen Jahresbudgets nicht übersteigen.[^22] Die Drittmittel werden nicht eingerechnet.
+
+<sup>3</sup> Der Bundesrat kann beschliessen, dass der Höchstsatz nach Absatz 2 in Ausnahmefällen und befristet überschritten werden kann, wenn die nicht bilanzierten Verpflichtungen der Innosuisse für Innovationsförderungsbeiträge diese Massnahme rechtfertigen.[^23]
 
 ###### Art. 20 Tresorerie
 
@@ -302,9 +303,9 @@ Der Verwaltungsrat legt in der Beitragsverordnung namentlich fest:
 
 - a. die Förderinstrumente der Innosuisse;
 - b. die Voraussetzungen der Förderung und Unterstützung;
-- b<sup>bis</sup>.[^11] …
-- b<sup>ter</sup>.[^12] die Kriterien für die Bestimmung der Höhe der Eigenleistungen der Jungunternehmen und kleinen und mittleren Unternehmen nach Artikel 19 Absätze 3<sup>bis</sup>[^13] und 3<sup>ter</sup> FIFG;
-- c. das Auswahlverfahren für Leistungserbringerinnen und -erbringer nach Artikel 21 Absatz 1 FIFG[^14];
+- b<sup>bis</sup>.[^24] die Fälle, in denen nach Artikel 19 Absatz 1<sup>bis</sup> FIFG[^25] Beiträge an Umsetzungspartner geleistet werden können;
+- b<sup>ter</sup>.[^26] die Kriterien für die Bestimmung der Höhe der Eigenleistungen der Jungunternehmen und kleinen und mittleren Unternehmen nach Artikel 19 Absätze 3<sup>bis</sup>und 3<sup>ter</sup> FIFG;
+- c.[^27] das Verfahren zur Auswahl von Leistungserbringerinnen und -erbringern nach den Artikeln 20 Absatz 3 und 21 Absatz 2 FIFG;
 - d. die Voraussetzungen und die Modalitäten der Gewährung von Beiträgen an ausländische Forschungspartner bei grenzüberschreitenden Innovationsprojekten;
 - e. die Beitragsberechnung und die Auszahlungsmodalitäten.
 
@@ -354,7 +355,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>5</sup> Der Übergang der Rechte, Pflichten und Werte sowie die Eintragungen in das Handelsregister und in andere öffentliche Register im Zusammenhang mit der Errichtung der Innosuisse erfolgen steuer- und gebührenfrei.
 
-<sup>6</sup> Auf die Gründung der Innosuisse ist das Fusionsgesetz vom 3. Oktober 2003[^15] nicht anwendbar.
+<sup>6</sup> Auf die Gründung der Innosuisse ist das Fusionsgesetz vom 3. Oktober 2003[^28] nicht anwendbar.
 
 ###### Art. 28 Übergang der Arbeitsverhältnisse
 
@@ -387,7 +388,7 @@ Das WBF kann Registereintragungen, die gestützt auf Artikel 27 Absatz 5 erfolge
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:[^16] 1. Januar 2018 <br>Art. 1 Abs. 5, 5–13, 18, 20 Abs. 3, 22–26, 27 Abs. 2–6 und 28: 1. Jan. 2017
+Inkrafttreten:[^29] 1. Januar 2018 <br>Art. 1 Abs. 5, 5–13, 18, 20 Abs. 3, 22–26, 27 Abs. 2–6 und 28: 1. Jan. 2017
 
 Anhang
 
@@ -397,22 +398,35 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^17]
+…[^30]
 
 [^1]: SR 101
 [^2]: BBl 2015 9487
 [^3]: SR 420.1
 [^4]: SR 420.1
-[^5]: SR 420.1
-[^6]: SR 172.220.1
-[^7]: SR 420.1
-[^8]: SR 172.220.1
-[^9]: SR 172.220.1
-[^10]: SR 616.1
-[^11]: Tritt am 1. Jan. 2023 in Kraft (AS 2022 221; BBl 2021 480).
-[^12]: Eingefügt durch Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 15. April 2022 (AS 2022 221; BBl 2021 480).
-[^13]: Tritt am 1. Jan. 2023 in Kraft (AS 2022 221; BBl 2021 480).
-[^14]: SR 420.1
-[^15]: SR 221.301
-[^16]: BRB vom 16. Nov. 2016
-[^17]: Die Änd. können unter AS 2016 4259 konsultiert werden.
+[^5]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^6]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^7]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^8]: Fassung des zweiten, dritten und vierten Satzes gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^9]: SR 420.1
+[^10]: SR 172.220.1
+[^11]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^12]: SR 420.1
+[^13]: Eingefügt durch Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^14]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^15]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^16]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^17]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^18]: SR 420.1
+[^19]: SR 172.220.1
+[^20]: SR 172.220.1
+[^21]: SR 616.1
+[^22]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^23]: Eingefügt durch Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^24]: Eingefügt durch Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^25]: SR 420.1
+[^26]: Eingefügt durch Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 15. April 2022 (AS 2022 221; BBl 2021 480).
+[^27]: Fassung gemäss Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 1. Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^28]: SR 221.301
+[^29]: BRB vom 16. Nov. 2016
+[^30]: Die Änd. können unter AS 2016 4259 konsultiert werden.

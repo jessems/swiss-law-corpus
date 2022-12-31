@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Legge federale del 17 giugno 2016 sull'Agenzia svizzera per la promozione dell'innovazione (Legge su Innosuisse, LASPI)"
 short: "LASPI"
 lang: "it"
-version: "2022-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/it/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-712-20230101-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’Agenzia svizzera per la promozione dell’innovazione
 
 (Legge su Innosuisse, LASPI)
 
-del 17 giugno 2016 (Stato 15 aprile 2022)
+del 17 giugno 2016 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -52,11 +52,11 @@ decreta:
 
 <sup>1</sup> Innosuisse è l’organo della Confederazione incaricato di promuovere l’innovazione fondata sulla scienza in tutte le discipline presenti nei centri di ricerca universitari di cui all’articolo 4 lettera c LPRI[^4].
 
-<sup>2</sup> Essa adempie i compiti di cui agli articoli 18 capoversi 1 e 2 nonché 19–24 LPRI.
+<sup>2</sup> Essa gestisce la promozione dell’innovazione secondo gli articoli 18 capoversi 1 e 2 nonché 19–23 LPRI.[^5]
 
 <sup>3</sup> Essa rappresenta la Confederazione presso organizzazioni e organi internazionali operanti nel settore della promozione dell’innovazione secondo l’articolo 28 capoverso 2 lettera c LPRI, nella misura in cui vi sia autorizzata dal Consiglio federale, dal Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) o dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), e prende provvedimenti e decisioni nell’ambito della partecipazione della Confederazione a tali organizzazioni e organi.
 
-<sup>4</sup> Nel suo ambito di competenza, essa promuove l’informazione sui programmi nazionali e internazionali e sulla presentazione di domande di sussidio.
+<sup>4</sup> Nel suo ambito di competenza, essa fornisce informazioni sui programmi nazionali e internazionali e sulla presentazione di domande di sussidio. A tal fine può elaborare offerte di informazione insieme a terzi.[^6]
 
 <sup>5</sup> Essa partecipa alla preparazione degli atti normativi della Confederazione relativi alla promozione dell’innovazione, per quanto riguardino i compiti di cui ai capoversi 2 e 3.
 
@@ -64,11 +64,9 @@ decreta:
 
 <sup>7</sup> Essa coordina le proprie attività con i provvedimenti adottati a livello regionale e cantonale, in particolare per sostenere la costituzione e lo sviluppo di imprese la cui attività è fondata sulla scienza nonché per assicurare la consulenza in materia di trasferimento di sapere e tecnologie.
 
-###### Art. 4 Cooperazioni e partecipazione a soggetti giuridici
+###### Art. 4[^7] Partecipazione a soggetti giuridici
 
-<sup>1</sup> Innosuisse può avviare cooperazioni con organizzazioni od organismi di promozione esteri nell’ambito di progetti d’innovazione transfrontalieri.
-
-<sup>2</sup> Nei limiti fissati dagli obiettivi strategici del Consiglio federale, può partecipare a soggetti giuridici di diritto pubblico o di diritto privato a scopo non lucrativo.
+Nei limiti fissati dagli obiettivi strategici del Consiglio federale, Innosuisse può partecipare a soggetti giuridici di diritto pubblico o di diritto privato a scopo non lucrativo.
 
 # Sezione 3: Organizzazione
 
@@ -85,7 +83,7 @@ Gli organi di Innosuisse sono:
 
 <sup>1</sup> Il consiglio d’amministrazione è l’organo direttivo supremo di Innosuisse. Si compone di 5–7 membri del mondo scientifico ed economico esperti in materia di promozione dell’innovazione.
 
-<sup>2</sup> Il Consiglio federale nomina i membri del consiglio d’amministrazione e ne designa il presidente. Esso li nomina per una durata di quattro anni. Può rinnovare due volte il mandato del presidente e una volta quello degli altri membri. Può revocare i membri del consiglio d’amministrazione per gravi motivi.
+<sup>2</sup> Il Consiglio federale nomina i membri del consiglio d’amministrazione e ne designa il presidente. Esso li nomina periodicamente per un mandato di quattro anni, rinnovabile. La durata del mandato di un membro del consiglio d’amministrazione è limitata a otto anni, quello del presidente a 12 anni, tenuto conto di un eventuale mandato svolto in quanto membro del consiglio d’amministrazione. Il Consiglio federale può revocare il mandato a membri del consiglio d’amministrazione per gravi motivi.[^8]
 
 <sup>3</sup> I candidati alla nomina nel consiglio d’amministrazione devono dichiarare al Consiglio federale le loro relazioni d’interesse.
 
@@ -106,12 +104,12 @@ Gli organi di Innosuisse sono:
 Il consiglio d’amministrazione:
 
 - a. emana il regolamento di organizzazione;
-- b. adotta, su proposta del Consiglio dell’innovazione, il programma pluriennale di cui all’articolo 45 LPRI[^5];
+- b. adotta, su proposta del Consiglio dell’innovazione, il programma pluriennale di cui all’articolo 45 LPRI[^9];
 - c. provvede all’attuazione degli obiettivi strategici del Consiglio federale, al quale riferisce annualmente sul loro adempimento;
 - d. emana un regolamento sull’accettazione e sulla gestione di mezzi finanziari di terzi;
 - e. emana l’ordinanza sui sussidi di cui all’articolo 23 e la sottopone per approvazione al Consiglio federale;
 - f. emana l’ordinanza sul personale e la sottopone per approvazione al Consiglio federale;
-- g. rappresenta Innosuisse quale parte contraente ai sensi dell’articolo 32*d* capoverso 2 della legge del 24 marzo 2000[^6] sul personale federale (LPers);
+- g. rappresenta Innosuisse quale parte contraente ai sensi dell’articolo 32*d* capoverso 2 della legge del 24 marzo 2000[^10] sul personale federale (LPers);
 - h. decide in merito alla costituzione, alla modifica e alla risoluzione del rapporto di lavoro del direttore; sottopone per approvazione al Consiglio federale la costituzione e la risoluzione del rapporto di lavoro;
 - i. decide, su proposta del direttore, in merito alla costituzione, alla modifica e alla risoluzione dei rapporti di lavoro degli altri membri della direzione;
 - j.
@@ -134,11 +132,12 @@ Il consiglio d’amministrazione:
 
 <sup>2</sup>
 
-Essa ha in particolare i seguenti compiti:
+Ha in particolare i seguenti compiti:[^11]
 
 - a. gestisce gli affari e dirige la segreteria;
-- b. prende decisioni nell’ambito di cui all’articolo 3 capoverso 4;
-- c. prepara le basi decisionali del Consiglio dell’innovazione nell’ambito di cui all’articolo 10 capoverso 1 e gli sottopone proposte relative alle condizioni formali della promozione e ai mezzi finanziari disponibili; se le decisioni del Consiglio dell’innovazione differiscono dalla proposta della direzione, i due organi cercano di trovare un accordo; se non vi riescono, la direzione sottopone le divergenze al consiglio d’amministrazione;
+- b.[^12] prende decisioni nell’ambito di cui all’articolo 3 capoverso 4 della presente legge nonché nell’ambito di cui all’articolo 21 capoversi 1 lettere b–c e 3 LPRI[^13];
+- b<sup>bis</sup>.[^14] decide sull’entrata nel merito delle domande di promozione nei settori di cui all’articolo 3 capoversi 2 e 3; se le domande sono formalmente inammissibili o manifestamente incomplete non entra nel merito e notifica l’esito mediante decisione;
+- c.[^15] prepara le basi per le decisioni del Consiglio dell’innovazione secondo l’articolo 10 capoverso 1 e, nel caso delle domande per le quali è decisa l’entrata nel merito, gli sottopone una proposta tenendo conto dei mezzi finanziari disponibili; se il Consiglio dell’innovazione non si allinea alla proposta e non si raggiunge un accordo, la direzione sottopone le divergenze al consiglio d’amministrazione;
 - d. emana decisioni e stipula contratti in base alle decisioni del Consiglio dell’innovazione;
 - e. esercita la vigilanza sul budget di Innosuisse e sullo stato degli impegni assunti e previsti; è responsabile della gestione finanziaria, del reporting e del controlling delle attività promosse;
 - f. assiste il consiglio d’amministrazione e il Consiglio dell’innovazione nella preparazione degli affari;
@@ -154,7 +153,7 @@ Essa ha in particolare i seguenti compiti:
 
 <sup>3</sup> I candidati alla nomina nel Consiglio dell’innovazione sono scelti in funzione delle loro competenze in materia di innovazione fondata sulla scienza e del loro rapporto con la pratica nell’economia e nella società.
 
-<sup>4</sup> I membri sono nominati per una durata di quattro anni. Il loro mandato può essere rinnovato una volta.
+<sup>4</sup> I membri sono nominati per un mandato di quattro anni, rinnovabile. La durata del mandato di un membro del Consiglio dell’innovazione è limitata a otto anni.[^16]
 
 <sup>5</sup> I candidati alla nomina nel Consiglio dell’innovazione devono dichiarare al consiglio d’amministrazione le loro relazioni d’interesse.
 
@@ -170,9 +169,9 @@ Essa ha in particolare i seguenti compiti:
 
 Il Consiglio dell’innovazione:
 
-- a. decide in merito alle domande di promozione nei settori di cui all’articolo 3 capoversi 2 e 3; se le sue decisioni differiscono dalle proposte della direzione di cui all’articolo 8 capoverso 2 lettera c, gliene presenta la motivazione;
+- a.[^17] decide in merito alle domande di promozione nei settori di cui all’articolo 3 capoversi 2 e 3, salvo che la decisione sia affidata a un altro organo; se le sue decisioni differiscono dalle proposte della direzione di cui all’articolo 8 capoverso 2 lettera c, gliene presenta la motivazione;
 - b. segue, dal punto di vista scientifico e dell’innovazione, l’esecuzione delle attività promosse secondo la lettera a;
-- c. prende le decisioni nella procedura di selezione dei fornitori di prestazioni di cui all’articolo 21 capoverso 1 LPRI[^7];
+- c.[^18] seleziona i fornitori di prestazioni di cui agli articoli 20 capoverso 3 e 21 capoverso 2 LPRI[^19];
 - d. elabora e sottopone al consiglio d’amministrazione proposte concernenti la strategia e gli strumenti di promozione;
 - e. elabora e sottopone al consiglio d’amministrazione i programmi pluriennali;
 - f. per ogni strumento di promozione, emana le disposizioni d’esecuzione concernenti i costi computabili per il calcolo dei sussidi e i requisiti relativi alla presentazione delle domande.
@@ -201,7 +200,7 @@ Il Consiglio dell’innovazione:
 
 I membri della direzione e il rimanente personale sottostanno:
 
-- a. alla LPers[^8]; e
+- a. alla LPers[^20]; e
 - b. alle disposizioni d’esecuzione della LPers, salvo disposizione contraria emanata dal consiglio d’amministrazione secondo il capoverso 2.
 
 <sup>2</sup> Il consiglio d’amministrazione emana se necessario ulteriori disposizioni d’esecuzione sulle condizioni di assunzione; tali disposizioni necessitano dell’approvazione del Consiglio federale.
@@ -210,7 +209,7 @@ I membri della direzione e il rimanente personale sottostanno:
 
 ###### Art. 13 Cassa pensioni
 
-<sup>1</sup> I membri della direzione e il rimanente personale sono assicurati presso la Cassa pensioni della Confederazione (PUBLICA) conformemente agli articoli 32*a*–32*m* LPers[^9].
+<sup>1</sup> I membri della direzione e il rimanente personale sono assicurati presso la Cassa pensioni della Confederazione (PUBLICA) conformemente agli articoli 32*a*–32*m* LPers[^21].
 
 <sup>2</sup> Innosuisse è il datore di lavoro ai sensi dell’articolo 32*b* capoverso 2 LPers. Fa parte della cassa di previdenza della Confederazione. È applicabile l’articolo 32*d* capoverso 3 LPers.
 
@@ -222,7 +221,7 @@ Innosuisse finanzia le sue attività mediante:
 
 - a. le indennità versate dalla Confederazione (art. 15);
 - b. i mezzi finanziari di terzi (art. 16);
-- c. le restituzioni secondo la legge del 5 ottobre 1990[^10] sui sussidi.
+- c. le restituzioni secondo la legge del 5 ottobre 1990[^22] sui sussidi.
 
 ###### Art. 15 Indennità della Confederazione
 
@@ -260,7 +259,9 @@ La Confederazione accorda annualmente a Innosuisse indennità per le spese deriv
 
 <sup>1</sup> Innosuisse può costituire riserve. I mezzi finanziari di terzi di cui all’articolo 16 capoverso 2 possono essere destinati alle riserve.
 
-<sup>2</sup> Le riserve non possono superare il 10 per cento del budget annuale. I mezzi finanziari di terzi non sono compresi.
+<sup>2</sup> Le riserve non possono superare il 15 per cento del budget annuale.[^23] I mezzi finanziari di terzi non sono compresi.
+
+<sup>3</sup> In casi eccezionali il Consiglio federale può autorizzare il superamento temporaneo dell’aliquota massima di cui al capoverso 2 qualora gli oneri non iscritti nel bilancio di Innosuisse per i sussidi di promozione dell’innovazione giustifichino questa misura.[^24]
 
 ###### Art. 20 Tesoreria
 
@@ -302,9 +303,9 @@ Il consiglio d’amministrazione stabilisce nell’ordinanza sui sussidi in part
 
 - a. gli strumenti di promozione di Innosuisse;
 - b. le condizioni della promozione e del sostegno;
-- b<sup>bis</sup>.[^11] ...
-- b<sup>ter</sup>.[^12] i criteri per determinare l’importo delle prestazioni proprie delle giovani imprese e delle piccole e medie imprese di cui all’articolo 19 capoversi 3<sup>bis</sup>[^13] e 3<sup>ter</sup>LPRI;
-- c. la procedura di selezione dei fornitori di prestazioni di cui all’articolo 21 capoverso 1 LPRI[^14];
+- b<sup>bis</sup>.[^25] i casi in cui ai partner attuatori possono essere versati sussidi in virtù dell’articolo 19 capoverso 1<sup>bis</sup> LPRI[^26];
+- b<sup>ter</sup>.[^27] i criteri per determinare l’importo delle prestazioni proprie delle giovani imprese e delle piccole e medie imprese di cui all’articolo 19 capoversi 3<sup>bis</sup>[^28] e 3<sup>ter</sup>LPRI;
+- c.[^29] la procedura di selezione dei fornitori di prestazioni secondo gli articoli 20 capoverso 3 e 21 capoverso 2 LPRI;
 - d. le condizioni e le modalità di concessione dei sussidi a partner di ricerca esteri nell’ambito di progetti d’innovazione transfrontalieri;
 - e. le modalità di calcolo dei sussidi e del loro versamento.
 
@@ -354,7 +355,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>5</sup> Il trasferimento di diritti, obblighi e valori e le iscrizioni nel registro di commercio e in altri registri pubblici in relazione all’istituzione di Innosuisse sono esenti da tasse e imposte.
 
-<sup>6</sup> La legge del 3 ottobre 2003[^15] sulle fusioni non è applicabile all’istituzione di Innosuisse.
+<sup>6</sup> La legge del 3 ottobre 2003[^30] sulle fusioni non è applicabile all’istituzione di Innosuisse.
 
 ###### Art. 28 Trasferimento dei rapporti di lavoro
 
@@ -387,7 +388,7 @@ Nei cinque anni successivi all’acquisizione della personalità giuridica da pa
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^16] 1° gennaio 2018 <br>Art. 1 cpv. 5, 5 a 13, 18, 20 cpv. 3, 22 a 26, 27 cpv. 2 a 6, e 28: 1° gennaio 2017.
+Data dell’entrata in vigore:[^31] 1° gennaio 2018 <br>Art. 1 cpv. 5, 5 a 13, 18, 20 cpv. 3, 22 a 26, 27 cpv. 2 a 6, e 28: 1° gennaio 2017.
 
 Allegato
 
@@ -397,22 +398,37 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^17]
+...[^32]
 
 [^1]: RS 101
 [^2]: FF 2015 7833
 [^3]: RS 420.1
 [^4]: RS 420.1
-[^5]: RS 420.1
-[^6]: RS 172.220.1
-[^7]: RS 420.1
-[^8]: RS 172.220.1
-[^9]: RS 172.220.1
-[^10]: RS 616.1
-[^11]: In vigore dal 1° gen. 2022 (RU 2022 221; FF 2021 480).
-[^12]: Introdotta dall’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
-[^13]: In vigore il 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^14]: RS 420.1
-[^15]: RS 221.301
-[^16]: DCF del 16 nov. 2016.
-[^17]: Le mod. possono essere consultate alla RU 2016 4259.
+[^5]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^6]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^7]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^8]: Nuovo testo del secondo, terzo e quarto per. giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^9]: RS 420.1
+[^10]: RS 172.220.1
+[^11]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^12]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^13]: RS 420.1
+[^14]: Introdotta dall’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^15]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^16]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^17]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^18]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^19]: RS 420.1
+[^20]: RS 172.220.1
+[^21]: RS 172.220.1
+[^22]: RS 616.1
+[^23]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^24]: Introdotto dall’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^25]: Introdotta dall’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^26]: RS 420.1
+[^27]: Introdotta dall’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
+[^28]: In vigore il 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^29]: Nuovo testo giusta l’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^30]: RS 221.301
+[^31]: DCF del 16 nov. 2016.
+[^32]: Le mod. possono essere consultate alla RU 2016 4259.
