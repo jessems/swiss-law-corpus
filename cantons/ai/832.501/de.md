@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2022-07-05"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2074/show_as_json"
+version: "2023-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2169/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der K
 
 (StKB IPV)
 
-vom 02.04.1996 (Stand 05.07.2022)
+vom 02.04.1996 (Stand 01.01.2023)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>4</sup> Für die Berechnung eines Gesamtanspruchs werden die massgebenden Gesamteinkommen zusammengezählt. \*
 
-<sup>5</sup> Die individuelle Prämienverbilligung wird für Kinder auf 80% und für junge Erwachsene in Ausbildung auf 50% der Richtprämien angehoben, sofern das massgebende Gesamteinkommen Fr. 67'000.-- nicht übersteigt. \*
+<sup>5</sup> Die individuelle Prämienverbilligung wird für Kinder auf 80% und für junge Erwachsene in Ausbildung auf 50% der Richtprämien angehoben, sofern das massgebende Gesamteinkommen Fr. 70'000.-- nicht übersteigt. \*
 
 - a) \* …
 - b) \* …
@@ -220,12 +220,12 @@ Die Ausgleichskasse meldet dem Gesundheits- und Sozialdepartement monatlich die 
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2022 gilt: \*
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2023 gilt: \*
 
-- 1. \* Die Richtprämien betragen für das Jahr 2022:
-  -  für Kinder (Jahrgang 2004 und jünger) Fr. 810.--;
-  -  für junge Erwachsene (Jahrgang 1997 bis 2003) Fr. 2'688.--;
-  -  für Erwachsene (Jahrgang 1996 und älter) Fr. 3'654.--.
+- 1. \* Die Richtprämien betragen für das Jahr 2023:
+  -  für Kinder (Jahrgang 2005 und jünger) Fr. 870.--;
+  -  für junge Erwachsene (Jahrgang 1998 bis 2004) Fr. 2'883.--;
+  -  für Erwachsene (Jahrgang 1997 und älter) Fr. 3'948.--.
 - 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
   -  7% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
   -  12% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
@@ -369,6 +369,12 @@ cGS -
 | 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2, a | aufgehoben | 2022-26 |
 | 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2, b | aufgehoben | 2022-26 |
 | 05.07.2022 | 05.07.2022 | Art. 6 Abs. 2, c | aufgehoben | 2022-26 |
+| 08.11.2022 | 01.01.2023 | Art. 5 Abs. 5 | geändert | 2022-39 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1 | geändert | 2022-39 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, 1. | geändert | 2022-39 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, 1., a) | geändert | 2022-39 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, 1., b) | geändert | 2022-39 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, 1., c) | geändert | 2022-39 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -406,6 +412,7 @@ cGS -
 | Art. 5 Abs. 5 | 01.12.2015 | 01.01.2016 | geändert | - |
 | Art. 5 Abs. 5 | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. 5 Abs. 5 | 16.04.2019 | 01.01.2019 | geändert | 2019-4 |
+| Art. 5 Abs. 5 | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. 5 Abs. 5, a) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
 | Art. 5 Abs. 5, b) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
 | Art. 5 Abs. 5, c) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
@@ -484,22 +491,27 @@ cGS -
 | Art. A1-1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. A1-1 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1. | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1. | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1. | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. A1-1 Abs. 1, 1. | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., a) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1., a) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. A1-1 Abs. 1, 1., a) | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., b) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1., b) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. A1-1 Abs. 1, 1., b) | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 1., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., c) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 1., c) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. A1-1 Abs. 1, 1., c) | 08.11.2022 | 01.01.2023 | geändert | 2022-39 |
 | Art. A1-1 Abs. 1, 2., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 2., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 2., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
