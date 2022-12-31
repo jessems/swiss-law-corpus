@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA)"
 short: "OCA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-101-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-101-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la carte d’assuré pour l’assurance obligatoire des soins
 
 (OCA)
 
-du 14 février 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 14 février 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup> Les assureurs doivent délivrer une carte d’assuré à toutes les personnes tenues de s’assurer en vertu de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^2].
 
-<sup>2</sup> Les personnes qui sont tenues de s’assurer en vertu de l’art. 1, al. 2, let. d et e, OAMal, mais qui ne peuvent pas recevoir de prestations prises en charge par l’assurance obligatoire des soins sur le territoire suisse, excepté par le biais de l’entraide internationale, ne se voient pas délivrer de carte d’assuré.
+<sup>2</sup> Les personnes qui sont tenues de s’assurer en vertu de l’art. 1, al. 2, let. d à e<sup>bis</sup>, OAMal, mais qui ne peuvent pas recevoir de prestations prises en charge par l’assurance obligatoire des soins sur le territoire suisse, excepté par le biais de l’entraide internationale, ne se voient pas délivrer de carte d’assuré.[^3]
 
 # Section 2 Exigences techniques
 
@@ -55,7 +55,7 @@ La carte d’assuré doit contenir un microprocesseur autorisant les application
 L’assureur doit imprimer les données suivantes sur la carte d’assuré:
 
 - a. nom et prénom de la personne assurée;
-- b.[^3] numéro AVS;
+- b.[^4] numéro AVS;
 - c. date de naissance de la personne assurée;
 - d. sexe de la personne assurée;
 - e. nom et numéro d’identification de l’assureur (numéro OFSP);
@@ -82,13 +82,13 @@ Il peut également enregistrer électroniquement sur la carte d’assuré les in
 - f. données de la carte européenne d’assurance-maladie.
 - [tab] <sup>3</sup> L’assureur ne peut pas influencer la décision de la personne assurée d’inscrire ou non les indications relatives aux assurances complémentaires visées à l’al. 2, let. e, en accordant à cette personne des avantages ou en la défavorisant.
 
-###### Art. 5[^4] Numéro AVS
+###### Art. 5[^5] Numéro AVS
 
 <sup>1</sup> Avant de délivrer la carte d’assuré, l’assureur est tenu de vérifier le numéro AVS auprès du service compétent et, le cas échéant, d’en demander l’attribution.
 
-<sup>2</sup> Il doit prendre les mesures techniques et organisationnelles définies à l’art. 153*d* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^5] afin de protéger le numéro AVS.
+<sup>2</sup> Il doit prendre les mesures techniques et organisationnelles définies à l’art. 153*d* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^6] afin de protéger le numéro AVS.
 
-<sup>3</sup> Les fournisseurs de prestations annoncent à la Centrale de compensation de l’assurance-vieillesse, survivants et invalidité l’utilisation systématique du numéro AVS au sens de l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^6]. Ils peuvent désigner un service chargé de procéder à une annonce collective.
+<sup>3</sup> Les fournisseurs de prestations annoncent à la Centrale de compensation de l’assurance-vieillesse, survivants et invalidité l’utilisation systématique du numéro AVS au sens de l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^7]. Ils peuvent désigner un service chargé de procéder à une annonce collective.
 
 # Section 4 Données au sens de l’art. 42a, al. 4, LAMal
 
@@ -227,11 +227,11 @@ Le Département fédéral de l’intérieur règle, avec le concours des milieux
 
 ###### Art. 18 Modification du droit en vigueur
 
-...[^7]
+...[^8]
 
-###### Art. 19[^8]
+###### Art. 19[^9]
 
-###### Art. 19a[^9] Disposition transitoire relative à la modification du 26 novembre 2008
+###### Art. 19a[^10] Disposition transitoire relative à la modification du 26 novembre 2008
 
 <sup>1</sup> Les assureurs délivrent la carte d’assuré le 1<sup>er</sup> janvier 2010 au plus tard.
 
@@ -243,9 +243,9 @@ Le Département fédéral de l’intérieur règle, avec le concours des milieux
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2007, sous réserve des al. 2 et 3.
 
-<sup>2</sup> L’art. 5 entre en vigueur en même temps que la modification du 23 juin 2006 de la loi fédérale sur l’assurance-vieillesse et survivants (nouveau numéro d’assuré AVS)[^10].
+<sup>2</sup> L’art. 5 entre en vigueur en même temps que la modification du 23 juin 2006 de la loi fédérale sur l’assurance-vieillesse et survivants (nouveau numéro d’assuré AVS)[^11].
 
-<sup>3</sup> L’art. 18 entre en vigueur le 1<sup>er</sup> janvier 2010.[^11]
+<sup>3</sup> L’art. 18 entre en vigueur le 1<sup>er</sup> janvier 2010.[^12]
 
 Annexe
 
@@ -268,12 +268,13 @@ Annexe
 
 [^1]: RS 832.10
 [^2]: RS 832.102
-[^3]: Nouvelle teneur selon l’annexe ch. II 37 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^3]: Nouvelle teneur selon le ch. I 2 de l’O du 26 oct. 2022 concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
 [^4]: Nouvelle teneur selon l’annexe ch. II 37 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^5]: RS 831.10
-[^6]: RS 831.101
-[^7]: La mod. peut être consultée au RO 2007 497.
-[^8]: Abrogé par le ch. I de l’O du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6145).
-[^9]: Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6145).
-[^10]: RO 2007 5259
-[^11]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6145).
+[^5]: Nouvelle teneur selon l’annexe ch. II 37 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^6]: RS 831.10
+[^7]: RS 831.101
+[^8]: La mod. peut être consultée au RO 2007 497.
+[^9]: Abrogé par le ch. I de l’O du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6145).
+[^10]: Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6145).
+[^11]: RO 2007 5259
+[^12]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6145).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK)"
 short: "VVK"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-101-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-101-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Versichertenkarte für die <br>obligatorische Krankenpf
 
 (VVK)
 
-vom 14. Februar 2007 (Stand am 1. Januar 2022)
+vom 14. Februar 2007 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ verordnet:
 
 <sup>1</sup> Die Versicherer müssen allen nach der Verordnung vom 27. Juni 1995[^2] über die Krankenversicherung (KVV) versicherungspflichtigen Personen eine Versichertenkarte ausstellen.
 
-<sup>2</sup> Personen, die nach Artikel 1 Absatz 2 Buchstaben d und e KVV in der Schweiz versicherungspflichtig sind, aber ausser über die internationale Leistungsaushilfe keine Leistungen zulasten der obligatorischen Krankenpflegeversicherung im Gebiet der Schweiz beziehen können, wird keine Versichertenkarte ausgestellt.
+<sup>2</sup> Personen, die nach Artikel 1 Absatz 2 Buchstaben d–e<sup>bis</sup> KVV in der Schweiz versicherungspflichtig sind, aber ausser über die internationale Leistungsaushilfe keine Leistungen zulasten der obligatorischen Krankenpflegeversicherung im Gebiet der Schweiz beziehen können, wird keine Versichertenkarte ausgestellt.[^3]
 
 # 2. Abschnitt: Technische Anforderungen
 
@@ -56,7 +56,7 @@ Die Versichertenkarte muss einen Mikroprozessor enthalten, der folgende Anwendun
 Der Versicherer muss auf der Versichertenkarte folgende Daten aufdrucken:
 
 - a. Name und Vorname der versicherten Person;
-- b.[^3] AHV-Nummer;
+- b.[^4] AHV-Nummer;
 - c. Geburtsdatum der versicherten Person;
 - d. Geschlecht der versicherten Person;
 - e. Name und Kennnummer des Versicherers (BAG-Nummer);
@@ -84,13 +84,13 @@ Er kann zusätzlich folgende Angaben elektronisch auf der Versichertenkarte absp
 
 <sup>3</sup> Der Versicherer darf den Entscheid der versicherten Person über die Aufnahme oder die Nichtaufnahme von Angaben über Zusatzversicherungen nach Absatz 2 Buchstabe e weder mit Vorteilen noch mit Nachteilen beeinflussen.
 
-###### Art. 5[^4] AHV-Nummer
+###### Art. 5[^5] AHV-Nummer
 
 <sup>1</sup> Vor der Ausstellung der Versichertenkarte muss der Versicherer die AHV-Nummer bei der zuständigen Stelle verifizieren und nötigenfalls deren Zuweisung veranlassen.
 
-<sup>2</sup> Er muss zum Schutz der AHV-Nummer die technischen und organisatorischen Massnahmen nach Artikel 153*d* des Bundesgesetzes vom 20. Dezember 1946[^5] über die Alters- und Hinterlassenenversicherung treffen.
+<sup>2</sup> Er muss zum Schutz der AHV-Nummer die technischen und organisatorischen Massnahmen nach Artikel 153*d* des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung treffen.
 
-<sup>3</sup> Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die systematische Verwendung der AHV-Nummer gemäss Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^6] über die Alters- und Hinterlassenenversicherung. Sie können eine Stelle bezeichnen, welche eine Sammelmeldung macht.
+<sup>3</sup> Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die systematische Verwendung der AHV-Nummer gemäss Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^7] über die Alters- und Hinterlassenenversicherung. Sie können eine Stelle bezeichnen, welche eine Sammelmeldung macht.
 
 # 4. Abschnitt: Daten nach Artikel 42a Absatz 4 KVG
 
@@ -229,11 +229,11 @@ Das Eidgenössische Departement des Inneren legt unter Einbezug der interessiert
 
 ###### Art. 18 Änderung bisherigen Rechts
 
-…[^7]
+…[^8]
 
-###### Art. 19[^8]
+###### Art. 19[^9]
 
-###### Art. 19a[^9] Übergangsbestimmungen zur Änderung vom 26. November 2008
+###### Art. 19a[^10] Übergangsbestimmungen zur Änderung vom 26. November 2008
 
 <sup>1</sup> Die Versicherer müssen die Versichertenkarte bis zum 1. Januar 2010 ausstellen.
 
@@ -245,9 +245,9 @@ Das Eidgenössische Departement des Inneren legt unter Einbezug der interessiert
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. März 2007 in Kraft.
 
-<sup>2</sup> Artikel 5 tritt zusammen mit der Änderung vom 23. Juni 2006[^10] des Bundesgesetzes über die Alters- und Hinterlassenenversicherung («Neue AHV-Versichertennummer») in Kraft.
+<sup>2</sup> Artikel 5 tritt zusammen mit der Änderung vom 23. Juni 2006[^11] des Bundesgesetzes über die Alters- und Hinterlassenenversicherung («Neue AHV-Versichertennummer») in Kraft.
 
-<sup>3</sup> Artikel 18 tritt am 1. Januar 2010 in Kraft.[^11]
+<sup>3</sup> Artikel 18 tritt am 1. Januar 2010 in Kraft.[^12]
 
 Anhang
 
@@ -270,12 +270,13 @@ Anhang
 
 [^1]: SR 832.10
 [^2]: SR 832.102
-[^3]: Fassung gemäss Anhang Ziff. II 37 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^3]: Fassung gemäss Ziff. I 2 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
 [^4]: Fassung gemäss Anhang Ziff. II 37 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^5]: SR 831.10
-[^6]: SR 831.101
-[^7]: Die Änderung kann unter AS 2007 497 konsultiert werden.
-[^8]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6145).
-[^9]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
-[^10]: AS 2007 5259
-[^11]: Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
+[^5]: Fassung gemäss Anhang Ziff. II 37 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^6]: SR 831.10
+[^7]: SR 831.101
+[^8]: Die Änderung kann unter AS 2007 497 konsultiert werden.
+[^9]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6145).
+[^10]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
+[^11]: AS 2007 5259
+[^12]: Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
