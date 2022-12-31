@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/223583/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/248929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 21.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 24.12.2024
 
 LOI
 forestière
@@ -268,22 +268,30 @@ de leur lieu d'activité lors de leur entrée en fonction.
 
 Art. 14
 
-Compétences
+Compétences 4
 
 1 Le règlement [C] fixe les compétences de l'inspecteur cantonal des forêts, des inspecteurs des forêts
 
 et des gardes forestiers de triage pour l'exécution de la législation fédérale[A] et cantonale.
-[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
+2 Les inspecteurs des forêts et les gardes forestiers de triage sont compétents pour percevoir, en
+
+matière de forêt, chasse, pêche et protection de la nature, les amendes d'ordre de droit fédéral et
+cantonal.
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 [C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
+
+4
+
+Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
+
+4
 
 Art. 15
 
 Domaines cantonaux
 
 1 Le département administre les biens-fonds propriétés de l'Etat soumis à la législation forestière.
-
-4
 
 Chapitre II
 
@@ -349,11 +357,12 @@ Art. 19
 Frais de compensation (LFo, art. 7 ; OFo, art. 7)
 
 1 Les frais des compensations résultant d'un défrichement sont en principe à charge du requérant.
+
+5
+
 2 Le requérant d'un défrichement peut être astreint par le service à fournir une caution pour garantir
 
 l'exécution des travaux de compensation.
-
-5
 
 Art. 20
 
@@ -392,7 +401,7 @@ mesure d'aménagement du territoire au sens de l'article 5 LAT[F].
 
 Art. 22
 
-Fonds cantonal de conservation des forêts
+Fonds cantonal de conservation des forêts 4
 
 1 Le Fonds cantonal de conservation des forêts, inscrit au bilan de l'Etat, est alimenté par :
 
@@ -408,7 +417,14 @@ c.
 
 les recettes liées à l'exécution de mesures de conservation des forêts.
 
+d.
+
+le produit des amendes et des amendes d'ordre.
+
 2 Il est affecté au financement :
+
+1
+4
 
 a.
 
@@ -420,6 +436,11 @@ b.
 de mesures de reboisement, de conservation et d'amélioration des forêts, notamment l'achat et la
 récolte de semences sélectionnées ou issues de peuplement semenciers ;
 
+Modifié par la loi du 24.04.2018 entrée en vigueur le 01.09.2018
+Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
+
+6
+
 c.
 
 des travaux d'amélioration des biotopes et des mesures visant à protéger et à développer la diversité
@@ -428,12 +449,6 @@ du patrimoine naturel et paysager en forêt.
 3 Le règlement [C] fixe les compétences pour le financement des opérations décrites aux lettres a) à c)
 
 de l'alinéa 2.
-
-1
-
-Modifié par la loi du 24.04.2018 entrée en vigueur le 01.09.2018
-
-6
 
 [C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
 
@@ -1912,19 +1927,41 @@ l'autorisation spéciale requise.
 
 Art. 99
 
-Infractions (LFo, art. 42 à 45)
+Infractions (LFo, art. 42 à 45) 4
 
 1 Celui qui intentionnellement ou par négligence contrevient à la présente loi ou à ses dispositions
 
 d'application sera puni de l'amende, sans préjudice de l'obligation de réparer le dommage causé.
 2 La tentative et la complicité sont punissables.
 3 Les dispositions pénales de la loi fédérale sur les forêts [A] sont réservées.
-4 La poursuite se déroule selon la procédure prévue par la loi sur les contraventions [M] .
 
-[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-[M] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+4 La poursuite se déroule selon la procédure prévue par la loi sur les contraventions, sous réserve de la
+
+procédure d'amendes d'ordre prévue par la présente loi.
+
+4
+
+Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
 
 26
+
+[A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
+
+Art. 99a
+
+Amendes d'ordre - procédure 4
+
+1 La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre
+
+(LAO; RS 314.1) est directement applicable aux contraventions au droit cantonal.
+
+Art. 99b
+
+Amendes d'ordre - définition et montants 4
+
+1 Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des
+
+amendes d'ordre et détermine le montant forfaitaire de ces dernières.
 
 Art. 100
 
@@ -1937,9 +1974,9 @@ ne sont pas exécutées, le service y pourvoira d'office aux frais du responsabl
 
 3 Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de la loi fédérale sur la
 
-poursuite pour dettes et la faillite [N] .
+poursuite pour dettes et la faillite [M] .
 
-[N] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[M] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 101
 
@@ -1969,15 +2006,21 @@ judiciaire vaudois [L] .
 
 [L] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
+4
+
+Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
+
+27
+
 Art. 103
 
 Voies de recours (LFo, art. 46)
 
-1 La loi sur la procédure administrative [O] est applicable aux recours contre les décisions prises en
+1 La loi sur la procédure administrative [N] est applicable aux recours contre les décisions prises en
 
 application de la présente loi.
 
-[O] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[N] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Chapitre VIII
 Art. 104
@@ -1987,8 +2030,6 @@ Dispositions finales
 Abrogation
 
 1 La loi forestière du 19 juin 1996 est abrogée.
-
-27
 
 Art. 105
 
