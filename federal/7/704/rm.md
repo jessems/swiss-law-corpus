@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506"
 title: "Lescha federala dals 4 d'october 1985 davart vias e sendas da viandar (LVS)"
 short: "LVS"
 lang: "rm"
-version: "1996-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/19960201/rm/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-19960201-rm-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-20230101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,25 +18,29 @@ Lescha federala <br>davart vias e sendas da viandar
 
 (LVS)
 
-dals 4 d’october 1985 (Versiun dal 1. da favrer 1996)
+dals 4 d’october 1985 (versiun dal 1. da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin l’art. 37<sup>quater</sup> da la Constituziun federala[^1],<br>suenter avair gì invista d’ina missiva dal Cussegl federal dals 26 da settember 1983[^2],
+sa basond sin l’artitgel 75*a* alinea 3 ed 88 da la Constituziun federala[^1],[^2]<br>suenter avair gì invista da la missiva dal Cussegl federal dals 26 da settember 1983[^3],
 
 concluda:
 
-# 1. secziun: Intent e noziuns
+# 1. secziun Intent e noziuns
 
-###### Art. 1 Intent
+###### Art. 1[^4] Object
 
-Questa lescha ha l’intent da planisar, da stabilir e da mantegnair ina rait da vias e sendas da viandar ch’èn colliadas ina cun l’autra.
+Questa lescha:
+
+- a. fixescha ils princips ch’ils chantuns e las vischnancas ston resguardar per planisar, per stabilir e per mantegnair raits da vias e sendas da viandar;
+- b. regla il sustegn che la Confederaziun porscha als chantuns ed a las vischnancas per planisar, per stabilir e per mantegnair raits da vias e sendas da viandar e per infurmar la publicitad davart questas raits;
+- c. regla las incumbensas da la Confederaziun en il sectur da las raits da vias e sendas da viandar.
 
 ###### Art. 2 Raits da vias per peduns
 
 <sup>1</sup> Las raits da vias per peduns èn colliaziuns da traffic per ils peduns ed èn situadas per regla entaifer il territori d’abitadi.
 
-<sup>2</sup> Ellas cumpiglian sendas, zonas da peduns, vias abitablas e stabiliments sumegliants ch’èn colliads in cun l’auter en moda cunvegnenta. Ils passapes e las strivlas melnas pon servir sco elements da colliaziun.
+<sup>2</sup> Ellas cumpiglian sendas, zonas da peduns, zonas d’inscunter ed infrastructuras sumegliantas ch’èn colliadas ina cun l’autra en moda cunvegnenta. Ils passapes e las strivlas melnas pon servir sco elements da colliaziun.[^5]
 
 <sup>3</sup> Las raits da vias per peduns rendan accessibels e collian spezialmain zonas d’abitar, plazzas da lavur, scolinas e scolas, fermadas dal traffic public, stabiliments publics, stabiliments da recreaziun sco er negozis.
 
@@ -48,7 +52,7 @@ Questa lescha ha l’intent da planisar, da stabilir e da mantegnair ina rait da
 
 <sup>3</sup> Las raits da sendas da viandar rendan accessibels en spezial territoris ch’èn adattads per la recreaziun, bellas cuntradas (puncts da vista, rivas e.u.v.), attracziuns culturalas, fermadas dal traffic public sco er indrizs turistics.
 
-# 2. secziun: Planisaziun, stabiliment e mantegniment
+# 2. secziun Planisaziun, stabiliment e mantegniment
 
 ###### Art. 4 Planisaziun
 
@@ -59,7 +63,7 @@ Ils chantuns procuran che:
 - a. las raits da vias e sendas da viandar existentas e previsas vegnian determinadas en plans;
 - b. ils plans vegnian controllads periodicamain ed adattads, sche quai è necessari.
 
-<sup>2</sup> Els fixeschan ils effects giuridics dals plans e reglan la procedura per relaschar e per midar tals.
+<sup>2</sup> Els fixeschan ils effects giuridics dals plans e reglan la procedura per decretar e per midar tals.
 
 <sup>3</sup> Las persunas pertutgadas sco er las organisaziuns ed ils servetschs federals interessads ston vegnir integrads en la planisaziun.
 
@@ -104,7 +108,13 @@ Vias e sendas da viandar ston vegnir remplazzadas en spezial, sch’ellas:
 
 La Confederaziun ed ils chantuns resguardan er ils interess da l’agricultura, da l’economia forestala, da la protecziun da la natira e da la patria sco er da la defensiun naziunala.
 
-# 3. secziun: Incumbensas spezialas da la Confederaziun
+###### Art. 9a[^6] Metter a disposiziun geodatas da basa
+
+<sup>1</sup> Ils chantuns mettan a disposiziun a la Confederaziun las geodatas da basa actualas davart lur raits da vias e sendas da viandar.
+
+<sup>2</sup> Il post spezialisà da la Confederaziun ch’è responsabel per las vias e sendas da viandar po fixar prescripziuns davart las pretensiuns qualitativas e tecnicas a questas geodatas da basa.
+
+# 3. secziun Incumbensas spezialas da la Confederaziun
 
 ###### Art. 10 En l’agen champ da cumpetenza
 
@@ -122,11 +132,41 @@ Cun ademplir lur incumbensas resguardan ils servetschs federals las raits da via
 
 La Confederaziun po gidar ils chantuns a planisar, a stabilir ed a mantegnair sco er a remplazzar raits da vias e sendas da viandar, e quai cun ina cussegliaziun professiunala e cun procurar la documentaziun correspundenta.
 
-###### Art. 12 Sustegn per las organisaziuns spezialisadas privatas
+###### Art. 11a[^7] Infurmaziun da la publicitad
 
-La Confederaziun po pajar contribuziuns ad organisaziuns spezialisadas privatas d’impurtanza naziunala per lur activitads tenor l’artitgel 8.
+<sup>1</sup>
 
-# 4. secziun: Organisaziun e protecziun giuridica
+La Confederaziun infurmescha la publicitad davart:
+
+- a. l’impurtanza da las raits da vias e sendas da viandar per il transport da persunas sco er per il temp liber ed il turissem;
+- b. las enconuschientschas da basa areguard la planisaziun, areguard il stabiliment ed areguard il mantegniment da las raits da vias e sendas da viandar.
+
+<sup>2</sup> Ella po sustegnair ils chantuns e terzs, sch’els infurmeschan la publicitad davart ils temas tenor l’alinea 1.
+
+<sup>3</sup> Ella publitgescha geodatas da basa armonisadas davart la qualitad e davart l’utilisabladad da las raits da vias e sendas da viandar.
+
+<sup>4</sup> A maun da las geodatas da basa da la mesiraziun naziunala topografica e cartografica preschenta l’Uffizi federal da topografia las raits da vias e sendas da viandar en ils models da la cuntrada ed en las cartas naziunalas.
+
+###### Art. 12[^8] Collavuraziun cun organisaziuns privatas spezialisadas
+
+<sup>1</sup>
+
+La Confederaziun po consultar organisaziuns privatas spezialisadas ch’èn activas sin plaun naziunal en il sectur da las vias e sendas da viandar per las suandantas incumbensas:
+
+- a. cussegliar ils chantuns, las vischnancas e terzs;
+- b. metter a disposiziun documentaziuns per ils chantuns, per las vischnancas e per terzs;
+- c. infurmar la publicitad.
+
+<sup>2</sup> Ella po pajar agids finanzials a las organisaziuns privatas spezialisadas per lur activitads tenor l’alinea 1. Per quest intent fa ella contracts da dretg public cun questas organisaziuns.
+
+<sup>3</sup>
+
+Il dretg da survegnir agids finanzials han las organisaziuns privatas spezialisadas che:
+
+- a. èn activas sin plaun naziunal en il sectur da las vias e sendas da viandar; e
+- b. persequiteschan tenor lur statuts dapi almain 3 onns intents ideals en il sectur da las vias e sendas da viandar; eventualas activitads economicas ston servir a cuntanscher tals intents ideals.
+
+# 4. secziun Organisaziun e protecziun giuridica
 
 ###### Art. 13 Posts spezialisads
 
@@ -139,17 +179,17 @@ Ils chantuns designeschan lur posts spezialisads per vias e sendas da viandar.
 En proceduras federalas e chantunalas èn – independentamain da las ulteriuras disposiziuns processualas – autorisadas da far recurs er:
 
 - a. las vischnancas, sche lur territori è pertutgà;
-- b. las organisaziuns spezialisadas d’impurtanza naziunala ch’èn renconuschidas dal Departament federal per ambient, traffic, energia e communicaziun[^3] [^4].
+- b. las organisaziuns spezialisadas d’impurtanza naziunala ch’èn renconuschidas dal Departament federal per ambient, traffic, energia e communicaziun[^9] [^10].
 
 <sup>2</sup> Il dretg da far recurs cunter disposiziuns d’autoritads federalas han er ils chantuns.
 
-<sup>3</sup> Sch’igl exista en ina procedura in dretg da far recurs tenor l’alinea 1, communitgescha l’autoritad sia disposiziun a las vischnancas ed a las organisaziuns spezialisadas en scrit u tras la publicaziun en il Fegl uffizial federal ubain en l’organ da publicaziun chantunal. Las vischnancas e las organisaziuns che n’han betg fatg recurs pon sa participar a l’ulteriur andament da la procedura mo pli sco partida, sche la disposiziun vegn midada a favur d’ina autra partida, uschia ch’ella chaschuna in pregiudizi per talas.[^5]
+<sup>3</sup> Sch’igl exista en ina procedura in dretg da far recurs tenor l’alinea 1, communitgescha l’autoritad sia disposiziun a las vischnancas ed a las organisaziuns spezialisadas en scrit u tras la publicaziun en il Fegl uffizial federal ubain en l’organ da publicaziun chantunal. Las vischnancas e las organisaziuns che n’han betg fatg recurs pon sa participar a l’ulteriur andament da la procedura mo pli sco partida, sche la disposiziun vegn midada a favur d’ina autra partida, uschia ch’ella chaschuna in pregiudizi per talas.[^11]
 
-<sup>4</sup> Sch’il dretg federal u il dretg chantunal prevesa ch’i vegnia realisada ina procedura da protesta avant che relaschar la disposiziun, han las vischnancas e las organisaziuns il dretg da far recurs mo, sch’ellas èn sa participadas sco partida a questa procedura da protesta. En quest cas sto la dumonda vegnir publitgada tenor las prescripziuns da l’alinea 3.[^6]
+<sup>4</sup> Sch’il dretg federal u il dretg chantunal prevesa ch’i vegnia realisada ina procedura da protesta avant che decretar la disposiziun, han las vischnancas e las organisaziuns il dretg da far recurs mo, sch’ellas èn sa participadas sco partida a questa procedura da protesta. En quest cas sto la dumonda vegnir publitgada tenor las prescripziuns da l’alinea 3.[^12]
 
-<sup>5</sup> Sch’il project vegn tractà en la procedura tenor la Lescha federala dal 20 da zer. 1930[^7] davart l’expropriaziun, n’è l’alinea 3 betg applitgabel.[^8]
+<sup>5</sup> Sch’il project vegn tractà en la procedura tenor la Lescha federala dals 20 da zercladur 1930[^13] davart l’expropriaziun, n’è l’alinea 3 betg applitgabel.[^14]
 
-# 5. secziun: Disposiziuns finalas
+# 5. secziun Disposiziuns finalas
 
 ###### Art. 15 Termin per far ils plans
 
@@ -169,14 +209,20 @@ En proceduras federalas e chantunalas èn – independentamain da las ulteriuras
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 1987[^9]
+Data da l’entrada en vigur: 1. da schaner 1987[^15]
 
-[^1]: [AS 1979 678]
-[^2]: BBl 1983 IV 1
-[^3]: La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 4a da la O dals 15 da zer. 1998 davart las publicaziuns uffizialas (SR 170.512.1).
-[^4]: Guardar l’art. 1 da la O dal DFI dals 16 d’avr. 1993 (SR 704.5).
-[^5]: Integrà tras la cifra II 2 da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
-[^6]: Integrà tras la cifra II 2 da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
-[^7]: SR 711
-[^8]: Integrà tras la cifra II 2 da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
-[^9]: COCF dals 26 da nov. 1986.
+[^1]: SR 101
+[^2]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da mars 2022 davart las vias ciclablas, en vigur dapi il 1. da schan. 2023 (AS 2022 790; BBl 2021 1260).
+[^3]: BBl 1983 IV 1
+[^4]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da mars 2022 davart las vias ciclablas, en vigur dapi il 1. da schan. 2023 (AS 2022 790; BBl 2021 1260).
+[^5]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da mars 2022 davart las vias ciclablas, en vigur dapi il 1. da schan. 2023 (AS 2022 790; BBl 2021 1260).
+[^6]: Integrà tras la cifra 1 da l’agiunta da la LF dals 18 da mars 2022 davart las vias ciclablas, en vigur dapi il 1. da schan. 2023 (AS 2022 790; BBl 2021 1260).
+[^7]: Integrà tras la cifra 1 da l’agiunta da la LF dals 18 da mars 2022 davart las vias ciclablas, en vigur dapi il 1. da schan. 2023 (AS 2022 790; BBl 2021 1260).
+[^8]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da mars 2022 davart las vias ciclablas, en vigur dapi il 1. da schan. 2023 (AS 2022 790; BBl 2021 1260).
+[^9]: La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 4a da l’O dals 15 da zer. 1998 davart las publicaziuns uffizialas (SR 170.512.1).
+[^10]: Guardar l’art. 1 da l’O dal DATEC dals 16 d’avr. 1993 (SR 704.5).
+[^11]: Integrà tras la cifra II 2 da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
+[^12]: Integrà tras la cifra II 2 da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
+[^13]: SR 711
+[^14]: Integrà tras la cifra II 2 da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
+[^15]: COCF dals 26 da nov. 1986.
