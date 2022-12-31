@@ -4,8 +4,8 @@ sr: "311.039.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/800"
 title: "Ordonnance du 18 novembre 2015 sur les mesures de prévention des infractions liées à la prostitution"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/800/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-800-20160101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/800/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-800-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les mesures de prévention des infractions <br>liées à la prostitution
 
-du 18 novembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 18 novembre 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -93,7 +93,9 @@ Aucune aide financière n’est octroyée pour les mesures qui:
 
 ###### Art. 6 Taux maximal
 
-Les aides financières couvrent au maximum 50 % des coûts imputables de chaque mesure. Sont imputables les coûts directement liées à la préparation, à la réalisation et à l’évaluation de la mesure.
+<sup>1</sup> Les aides financières couvrent au maximum 50 % des coûts imputables de chaque mesure. Sont imputables les coûts directement liées à la préparation, à la réalisation et à l’évaluation de la mesure.
+
+<sup>2</sup> S’il s’agit d’un soutien à la réalisation de mesures récurrentes, la proportion des aides financières atteint au maximum 25 % des coûts de ces mesures.[^3]
 
 ###### Art. 7 Calcul
 
@@ -111,7 +113,7 @@ Fedpol peut verser les aides financières par tranches, en fonction de l’avanc
 
 ###### Art. 9 Base et forme juridique
 
-<sup>1</sup> La procédure d’octroi des aides financières est régie par la LSu[^3].
+<sup>1</sup> La procédure d’octroi des aides financières est régie par la LSu[^4].
 
 <sup>2</sup>
 
@@ -133,7 +135,7 @@ La décision ou le contrat fixe notamment:
 
 ###### Art. 10 Demandes
 
-<sup>1</sup> Les demandes d’aides financières sont déposées auprès de fedpol jusqu’au 31 juillet de l’année précédant la période où l’aide financière est planifiée.
+<sup>1</sup> Les demandes d’aides financières concernant des mesures planifiées pour l’année civile à venir doivent être déposées auprès de fedpol jusqu’au 31 juillet. Si le coût total d’un projet est inférieur à 10 000 francs, la demande peut être déposée à tout moment.[^5]
 
 <sup>2</sup>
 
@@ -168,7 +170,7 @@ L’octroi d’aides financières peut être assorti de conditions et d’obliga
 
 Les bénéficiaires d’aides financières sont tenus de mentionner les aides financières octroyées par fedpol dans leur rapport annuel et dans les documents de projet destinés au grand public.
 
-# Section 5 Evaluation
+# Section 5 Évaluation
 
 ###### Art. 15
 
@@ -186,4 +188,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 
 [^1]: RS 311.0
 [^2]: RS 616.1
-[^3]: RS 616.1
+[^3]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 773).
+[^4]: RS 616.1
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 773).

@@ -4,8 +4,8 @@ sr: "311.039.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/800"
 title: "Ordinanza del 18 novembre 2015 sulle misure di prevenzione dei reati in materia di prostituzione"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/800/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-800-20160101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/800/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-800-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulle misure di prevenzione dei reati <br>in materia di prostituzione
 
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -93,7 +93,9 @@ Non sono concessi aiuti finanziari a misure che:
 
 ###### Art. 6 Aliquota massima
 
-Gli aiuti finanziari ammontano al massimo al 50 per cento dei costi computabili della relativa misura. Sono computabili i costi direttamente connessi alla preparazione, all’attuazione e alla valutazione della misura.
+<sup>1</sup> Gli aiuti finanziari ammontano al massimo al 50 per cento dei costi computabili della relativa misura. Sono computabili i costi direttamente connessi alla preparazione, all’attuazione e alla valutazione della misura.
+
+<sup>2</sup> Gli aiuti finanziari per il sostegno a misure ricorrenti ammontano al massimo al 25 per cento dei costi di tali misure.[^3]
 
 ###### Art. 7 Calcolo
 
@@ -111,7 +113,7 @@ Fedpol può versare gli aiuti finanziari scaglionandoli in funzione del grado di
 
 ###### Art. 9 Base legale e forma giuridica
 
-<sup>1</sup> La procedura per la concessione di aiuti finanziari è retta dalle disposizioni della LSu[^3].
+<sup>1</sup> La procedura per la concessione di aiuti finanziari è retta dalle disposizioni della LSu[^4].
 
 <sup>2</sup>
 
@@ -133,7 +135,7 @@ La decisione formale o il contratto definiscono segnatamente:
 
 ###### Art. 10 Richieste
 
-<sup>1</sup> Le richieste di aiuti finanziari devono essere presentate a fedpol entro il 31 luglio dell’anno precedente l’inizio del periodo per cui è pianificato l’aiuto finanziario.
+<sup>1</sup> Le richieste di aiuti finanziari per misure la cui realizzazione è prevista l’anno successivo devono essere presentate a fedpol entro il 31 luglio. Una richiesta di aiuti finanziari per un progetto i cui costi complessivi non superano i 10 000 franchi può essere presentata in qualsiasi momento.[^5]
 
 <sup>2</sup>
 
@@ -186,4 +188,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 
 [^1]: RS 311.0
 [^2]: RS 616.1
-[^3]: RS 616.1
+[^3]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 773).
+[^4]: RS 616.1
+[^5]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 773).
