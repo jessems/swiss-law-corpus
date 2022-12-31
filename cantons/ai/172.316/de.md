@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2021-08-16"
-source: "https://www.lexfind.ch/tolv/208707/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Reglement über Spesen und weitere
 Vergütungen
-vom 21. November 2017 (Stand 16. August 2021)
+vom 21. November 2017 (Stand 1. Januar 2023)
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 gestützt auf Art. 64 Abs. 2 des Standeskommissionsbeschlusses zur Personalverordnung vom 13. April 1999,
 beschliesst:
@@ -56,8 +56,9 @@ Für auswärtige Übernachtungen einschliesslich Morgenessen werden die
 tatsächlichen Kosten vergütet.
 1
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 172.316
 
@@ -147,17 +148,17 @@ Art. 10
 
 Abrechnung von Spesen
 
-Die Spesenabrechnung erfolgt monatlich auf dem vorgegebenen Formular.
-Die Originalbelege sind beizulegen.
+Die Spesenabrechnung ist dem Personalamt innert eines Monats seit dem
+Eintritt des Spesengrundes oder der Ausgabe einzureichen. *
 1
 
-Sie ist vom oder von der Vorgesetzten und vom Departementsvorsteher
-oder von der Departementsvorsteherin zu visieren.
+Die Spesenabrechnung samt allen erforderlichen Belegen ist elektronisch
+einzureichen. Das Personalamt kann ausnahmsweise die physische Einreichung bewilligen. *
 2
 
+Spesenabrechnungen sind von der vorgesetzten Person und zusätzlich
+vom Departementssekretär oder der Departementssekretärin, in der Ratskanzlei vom Ratschreiber oder von der Ratschreiberin, zu visieren. *
 3
-
-Spesenabrechnungen sind dem Personalamt einzureichen.
 
 Art. 11
 
@@ -314,6 +315,36 @@ eingefügt
 
 2021-24
 
+06.12.2022
+
+01.01.2023
+
+Art. 10 Abs. 1
+
+geändert
+
+2022-47
+
+06.12.2022
+
+01.01.2023
+
+Art. 10 Abs. 2
+
+geändert
+
+2022-47
+
+06.12.2022
+
+01.01.2023
+
+Art. 10 Abs. 3
+
+geändert
+
+2022-47
+
 6
 
 172.316
@@ -350,6 +381,36 @@ Art. 7 Abs. 3
 eingefügt
 
 2021-24
+
+Art. 10 Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-47
+
+Art. 10 Abs. 2
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-47
+
+Art. 10 Abs. 3
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-47
 
 Art. 15a
 
