@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.510"
 title: "Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/223154/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3028"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Mietzinsbeitragsverordnung
 Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an
 Familien mit Kindern
 (Mietbeitragsverordnung, MIVO)
-Vom 25. November 2008 (Stand 1. Oktober 2020)
+Vom 25. November 2008 (Stand 1. Januar 2023)
 Der Regierungsrat,
 gestützt auf das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern
 (Mietbeitragsgesetz, MBG) vom 21. November 1990 1) sowie das Gesetz über die Harmonisierung und
@@ -31,16 +31,16 @@ Familien mit Kindern
 Familien mit Kindern im Sinne des Mietbeitragsgesetzes umfassen mindestens einen Elternteil mit
 einem Kind.
 2
-Mindestens ein Kind muss sich überwiegend in der elterlichen Wohnung aufhalten. 3)
+Mindestens ein Kind muss sich überwiegend in der elterlichen Wohnung aufhalten. *
 3
-Ein Kind kann nur einer Haushaltseinheit gemäss § 5 SoHaG zugeordnet werden. 4)
+Ein Kind kann nur einer Haushaltseinheit gemäss § 5 SoHaG zugeordnet werden. *
 4
 Bei gemeinsamer Sorge mit alternierender Obhut gemäss Art. 298 Abs. 2 ter und Art. 298b Abs. 3ter des
 Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 teilen die Eltern dem Amt für
-Sozialbeiträge gemeinsam mit, welcher Haushaltseinheit gemäss § 5 SoHaG das Kind zugeordnet wer den soll. 5)
+Sozialbeiträge gemeinsam mit, welcher Haushaltseinheit gemäss § 5 SoHaG das Kind zugeordnet werden soll. *
 5
 Bei einer Fremdplatzierung des einzigen Kindes oder aller Kinder besteht während zwölf Monaten ab
-Datum der erstmaligen Platzierung ein Anspruch auf den Mietzinsbeitrag, falls die übrigen Voraussetzungen erfüllt sind. 6)
+Datum der erstmaligen Platzierung ein Anspruch auf den Mietzinsbeitrag, falls die übrigen Voraussetzungen erfüllt sind. *
 1
 
 § 2
@@ -65,21 +65,17 @@ Wohnungsbelegung
 
 In Wohnungen mit mehr als zwei Zimmern besteht ein Anspruch auf Mietzinsbeiträge, wenn die Zahl
 der Zimmer die Zahl der Mitglieder der Haushaltseinheit gemäss § 5 SoHaG nicht übersteigt.
+2
+Besteht die Haushaltseinheit gemäss § 5 SoHaG aus einem Elternteil mit einem Kind oder mehreren
+Kindern, wird der Mietzinsbeitrag auch gewährt, wenn die Zahl der Zimmer die Zahl der Mitglieder
+der Haushaltseinheit um ein Zimmer übersteigt.
 1
 
 1)
 2)
-3)
-4)
-5)
-6)
 
 SG 890.500.
 SG 890.700.
-Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
-Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
-Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
-Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
 
 1
 
@@ -87,13 +83,9 @@ Mietzinsbeitragsverordnung
 
 890.510
 
-Besteht die Haushaltseinheit gemäss § 5 SoHaG aus einem Elternteil mit einem Kind oder mehreren
-Kindern, wird der Mietzinsbeitrag auch gewährt, wenn die Zahl der Zimmer die Zahl der Mitglieder
-der Haushaltseinheit um ein Zimmer übersteigt.
-3
 Besteht bei einer Wohnung, für die Mietzinsbeiträge ausgerichtet werden, ein erhebliches Missverhältnis zwischen Quadratmeterzahl und Anzahl Zimmer, kann das Amt für Sozialbeiträge der Beitragsberechnung eine von der effektiven Zimmerzahl abweichende Anzahl Zimmer zugrunde legen.
 Das Amt für Sozialbeiträge regelt die Einzelheiten mittels Weisung.
-2
+3
 
 § 5
 
@@ -124,12 +116,12 @@ kann der Mietzinsbeitragstabelle im Anhang dieser Verordnung entnommen werden.
 Zwischenwerte werden linear interpoliert (ermittelt) und gerundet.
 1
 
-§ 8 7)
+§ 8*
 1
 
 Maximaler jährlicher Mietzinsbeitrag
 
-Der Mietzinsbeitrag beträgt höchstens CHF 12'000 pro Jahr.
+Der Mietzinsbeitrag beträgt höchstens CHF 12'720 pro Jahr. *
 
 § 9
 
@@ -146,16 +138,6 @@ höchstens in der Höhe der Differenz zwischen den massgeblichen Mietzinsgrenzen
 Abs. 1 lit. b ELG und dem massgeblichen Mietzins gemäss § 11 dieser Verordnung ausgerichtet.
 1
 
-7)
-
-§ 8 in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
-
-2
-
-890.510
-
-Mietzinsbeitragsverordnung
-
 § 10
 
 Änderungen in den massgeblichen Verhältnissen
@@ -168,11 +150,19 @@ b)
 Wohnungskündigungen,
 c)
 Wohnungswechsel,
-d)
-Wegzug,
-e)
-Unterstützung durch die öffentliche Sozialhilfe.
 1
+
+2
+
+890.510
+
+Mietzinsbeitragsverordnung
+
+d)
+e)
+
+Wegzug,
+Unterstützung durch die öffentliche Sozialhilfe.
 
 Die Meldung gemäss Abs. 1 hat innerhalb eines Monats nach Eintritt der Veränderung an das Amt
 für Sozialbeiträge zu erfolgen.
@@ -194,22 +184,22 @@ Als Mietzins ist der vertraglich festgelegte Jahresmietzins massgebend, zuzügli
 Wohnungsgrösse abhängigen Pauschale für die Nebenkosten.
 2
 Für die Nebenkosten werden folgende Pauschalen berücksichtigt:
-a)
-Wohnungen mit einem Zimmer: CHF 1'080 pro Jahr bzw. CHF 90 pro Monat
-b)
-Wohnungen mit zwei Zimmern: CHF 1'440 pro Jahr bzw. CHF 120 pro Monat
-c)
-Wohnungen mit drei Zimmern: CHF 1'800 pro Jahr bzw. CHF 150 pro Monat
-d)
-Wohnungen mit vier Zimmern: CHF 2'160 pro Jahr bzw. CHF 180 pro Monat
-e)
-Wohnungen mit fünf und mehr Zimmern: CHF 2'520 pro Jahr bzw. CHF 210 pro Monat.
+a) *
+Wohnungen mit einem Zimmer: CHF 1'800 pro Jahr bzw. CHF 150 pro Monat;
+b) *
+Wohnungen mit zwei Zimmern: CHF 2'160 pro Jahr bzw. CHF 180 pro Monat;
+c) *
+Wohnungen mit drei Zimmern: CHF 2'520 pro Jahr bzw. CHF 210 pro Monat;
+d) *
+Wohnungen mit vier Zimmern: CHF 2'880 pro Jahr bzw. CHF 240 pro Monat;
+e) *
+Wohnungen mit fünf und mehr Zimmern: CHF 3'240 pro Jahr bzw. CHF 270 pro Monat.
 1
 
 Sind Nebenkosten im vertraglich festgelegten Jahresmietzins eingeschlossen, werden 85% desselben,
 zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 2, als massgebend anerkannt.
 4
-Bei möblierten Wohnungen werden, sofern die Nebenkosten im vertraglich festgelegten Jahresmiet zins eingeschlossen sind, 65% desselben, zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 2,
+Bei möblierten Wohnungen werden, sofern die Nebenkosten im vertraglich festgelegten Jahresmietzins eingeschlossen sind, 65% desselben, zuzüglich einer Pauschale für Nebenkosten gemäss Abs. 2,
 als massgebend anerkannt.
 3
 
@@ -223,7 +213,7 @@ besteht kein Anspruch auf Mietzinsbeiträge.
 Liegt der vertraglich festgelegte Jahresmietzins gemäss § 12 dieser Verordnung (inkl. Nebenkostenpauschale) oberhalb dem je Wohnungseinheit festgelegten jährlichen Höchstmietzins gemäss Abs. 3,
 gilt letzterer als massgebender Mietzins gemäss § 11 dieser Verordnung.
 3
-Es gelten folgende Mindestmietzins- bzw. Höchstmietzinsgrenzen: 8)
+Es gelten folgende Mindestmietzins- bzw. Höchstmietzinsgrenzen: *
 1
 
 Anzahl Zimmer pro Wohnung
@@ -234,48 +224,39 @@ Höchstmietzins pro Jahr in CHF
 
 1
 
-4'800
+5'520 *
 
-10'800
+11'520 *
 
 2
 
-6'000
+6'720 *
 
-14'400
+15'120 *
 
 3
 
-7'200
+7'920 *
 
-19'200
+19'920 *
 
 4
 
-8'400
+9'120 *
 
-22'800
-
-8)
-
-§ 13 Abs. 3 in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
-
-3
-
-890.510
-
-Mietzinsbeitragsverordnung
-Anzahl Zimmer pro Wohnung
-
-Mindestmietzins pro Jahr in CHF
-
-Höchstmietzins pro Jahr in CHF
+23'520 *
 
 5 und mehr
 
-9'600
+10'320 *
 
-27'600
+28'320 *
+
+3
+
+Mietzinsbeitragsverordnung
+
+890.510
 
 IV. Antragsstellung, Anspruchsbeginn, Auszahlungsmodus, Vollzug,
 Rechtsmittelverfahren
@@ -347,25 +328,433 @@ Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2009 wirksam.
 
 4
 
+890.510
+
+Mietzinsbeitragsverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+25.11.2008 01.01.2009
+
+Erlass
+
+Erstfassung
+
+KB 29.11.2008
+
+17.04.2012 01.01.2013
+
+§8
+
+totalrevidiert
+
+-
+
+17.04.2012 01.01.2013
+
+§ 13 Abs. 3
+
+geändert
+
+-
+
+17.04.2012 01.01.2013
+
+Anhang 890.510
+
+Inhalt geändert KB 25.04.2012
+
+01.09.2020 01.10.2020
+
+§ 1 Abs. 2
+
+eingefügt
+
+KB 05.09.2020
+
+01.09.2020 01.10.2020
+
+§ 1 Abs. 3
+
+eingefügt
+
+KB 05.09.2020
+
+01.09.2020 01.10.2020
+
+§ 1 Abs. 4
+
+eingefügt
+
+KB 05.09.2020
+
+01.09.2020 01.10.2020
+
+§ 1 Abs. 5
+
+eingefügt
+
+KB 05.09.2020
+
+06.12.2022 01.01.2023
+
+§ 8 Abs. 1
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 12 Abs. 2, lit. a)
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 12 Abs. 2, lit. b)
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 12 Abs. 2, lit. c)
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 12 Abs. 2, lit. d)
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 12 Abs. 2, lit. e)
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "1" / "Mindestmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "1" / "Höchstmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "2" / "Mindestmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "2" / "Höchstmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "3" / "Mindestmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "3" / "Höchstmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "4" / "Mindestmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "4" / "Höchstmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "5 und mehr" / "Mindestmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+§ 13 Abs. 3, Tabelle, "5 und mehr" / "Höchstmietzins pro Jahr in CHF"
+
+geändert
+
+KB 10.12.2022
+
+06.12.2022 01.01.2023
+
+Anhang 890.510
+
+Inhalt geändert KB 10.12.2022
+
+5
+
+890.510
+
+Mietzinsbeitragsverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten Änderung
+
+Fundstelle
+
+Erlass
+
+25.11.2008 01.01.2009
+
+Erstfassung
+
+KB 29.11.2008
+
+§ 1 Abs. 2
+
+01.09.2020 01.10.2020
+
+eingefügt
+
+KB 05.09.2020
+
+§ 1 Abs. 3
+
+01.09.2020 01.10.2020
+
+eingefügt
+
+KB 05.09.2020
+
+§ 1 Abs. 4
+
+01.09.2020 01.10.2020
+
+eingefügt
+
+KB 05.09.2020
+
+§ 1 Abs. 5
+
+01.09.2020 01.10.2020
+
+eingefügt
+
+KB 05.09.2020
+
+§8
+
+17.04.2012 01.01.2013
+
+totalrevidiert
+
+-
+
+§ 8 Abs. 1
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 12 Abs. 2, lit. a)
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 12 Abs. 2, lit. b)
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 12 Abs. 2, lit. c)
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 12 Abs. 2, lit. d)
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 12 Abs. 2, lit. e)
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3
+
+17.04.2012 01.01.2013
+
+geändert
+
+-
+
+§ 13 Abs. 3, Tabelle, "1" / "Mindestmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "1" / "Höchstmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "2" / "Mindestmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "2" / "Höchstmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "3" / "Mindestmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "3" / "Höchstmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "4" / "Mindestmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "4" / "Höchstmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "5 und mehr" / "Mindestmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+§ 13 Abs. 3, Tabelle, "5 und mehr" / "Höchstmietzins pro Jahr in CHF"
+
+06.12.2022 01.01.2023
+
+geändert
+
+KB 10.12.2022
+
+Anhang 890.510
+
+17.04.2012 01.01.2013
+
+Inhalt geändert KB 25.04.2012
+
+Anhang 890.510
+
+06.12.2022 01.01.2023
+
+Inhalt geändert KB 10.12.2022
+
+6
+
 Anhang 890.510
 
 Mietzinsbeitragsverordnung
 
-Anhang 1)
-Mietzinsbeitragstabelle
-Anzahl
-Zimmer
-15'600 16'800 18'000 19'200 20'400 21'600 22'800 24'000 25'200 26'400 27'600
-5
-14'400 15'600 16'800 18'000 19'200 20'400 21'600 22'800
-4
-13'200 14'400 15'600 16'800 18'000 19'200
-3
-12'000 13'200 14'400
-2
-10'800
-1
-
+Mietzinsbeitragstabelle1)
 Massgebender Mietzins gemäss § 11 dieser Verordnung pro Jahr in CHF
 (inkl. Nebenkostenpauschale)
 Massgebliches Einkommen
@@ -384,120 +773,21 @@ pro Jahr in CHF
 
 7 PH
 
-30'000
-31'200
-32'400
-33'600
-34'800
-36'000
-37'200
-38'400
-39'600
-40'800
-42'000
-43'200
-44'400
-45'600
-46'800
-48'000
-
-40'000
-41'200
-42'400
-43'600
-44'800
-46'000
-47'200
-48'400
-49'600
-50'800
-52'000
-53'200
-54'400
-55'600
-56'800
-58'000
-
-48'000
-49'200
-50'400
-51'600
-52'800
-54'000
-55'200
-56'400
-57'600
-58'800
-60'000
-61'200
-62'400
-63'600
-64'800
-66'000
-
-54'000
-55'200
-56'400
-57'600
-58'800
-60'000
-61'200
-62'400
-63'600
-64'800
-66'000
-67'200
-68'400
-69'600
-70'800
-72'000
-
-58'000
-59'200
-60'400
-61'600
-62'800
-64'000
-65'200
-66'400
-67'600
-68'800
-70'000
-71'200
-72'400
-73'600
-74'800
-76'000
-
-62'000
-63'200
-64'400
-65'600
-66'800
-68'000
-69'200
-70'400
-71'600
-72'800
-74'000
-75'200
-76'400
-77'600
-78'800
-80'000
-
-Für jede weitere Person plus CHF 4'000.- ausgehend
-vom 7 PH gemäss Berechnungsmodus von § 11 Abs.
-2 SoHaV
-
-*
-
-9'600
-8'400
-7'200
-6'000
-4'800
-
+31'200 41'200 49'200 55'200 59'200 63'200
+32'400 42'400 50'400 56'400 60'400 64'400
+33'600 43'600 51'600 57'600 61'600 65'600
+34'800 44'800 52'800 58'800 62'800 66'800
+36'000 46'000 54'000 60'000 64'000 68'000
+37'200 47'200 55'200 61'200 65'200 69'200
+38'400 48'400 56'400 62'400 66'400 70'400
+39'600 49'600 57'600 63'600 67'600 71'600
+40'800 50'800 58'800 64'800 68'800 72'800
+42'000 52'000 60'000 66'000 70'000 74'000
+43'200 53'200 61'200 67'200 71'200 75'200
+44'400 54'400 62'400 68'400 72'400 76'400
+45'600 55'600 63'600 69'600 73'600 77'600
+46'800 56'800 64'800 70'800 74'800 78'800
+48'000 58'000 66'000 72'000 76'000 80'000
 2 PH*
 
 3 PH
@@ -510,279 +800,506 @@ vom 7 PH gemäss Berechnungsmodus von § 11 Abs.
 
 7 PH
 
-8+ PH
+11520
 
-10'800 12'000 13'200 14'400
-9'600 10'800 12'000 13'200
-8'400 9'600 10'800 12'000
-7'200 8'400 9'600 10'800
-6'000 7'200 8'400 9'600
+12720
 
-8+ PH
+13920
 
-Individueller Mietzinsbeitrag pro Jahr in CHF
+15120
+
+16320
+
+17520
+
+18720
+
+19920
+
+21120
+
+22320
+
+23520
+
+24720
+
+25920
+
+27120
+
+9120
+7920
+
+10320
+9120
+
+11520
+10320
+
+12720
+11520
+
+13920
+12720
+
+15120
+13920
+
+16320
+15120
+
+17520
+16320
+
+18720
+17520
+
+19920
+18720
+
+21120
+19920
+
+22320
 -
 
-1'020
-986
-952
-918
-884
-850
-816
-782
-748
-714
-680
-646
+23520
+-
+
+-
+
+-
+
+6720
+5520
+
+7920
+6720
+
+9120
+7920
+
+10320
+9120
+
+11520
+10320
+
+12720
+11520
+
+13920
+-
+
+15120
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+8+ PH
+Für jede weitere Person plus CHF 4'000.- ausgehend
+vom 7 PH gemäss Berechnungsmodus von § 11 Abs. 2
+SoHaV
+
+30'000 40'000 48'000 54'000 58'000 62'000
+
+10320
+
+Anzahl
+Zimmer
+28320
+5
+4
+3
+2
+1
+-
+
+Individueller Mietzinsbeitrag pro Jahr in CHF
 612
 -
 
-2'040
-1'972
-1'904
-1'836
-1'768
-1'700
-1'632
-1'564
-1'496
-1'428
-1'360
-1'292
-1'224
-1'156
-1'088
-1'020
+1632
+1578
 
-3'060
-2'958
-2'856
-2'754
-2'652
-2'550
-2'448
-2'346
-2'244
-2'142
-2'040
-1'938
-1'836
-1'734
-1'632
-1'530
+2652
+2564
 
-4'080
-3'944
-3'808
-3'672
-3'536
-3'400
-3'264
-3'128
-2'992
-2'856
-2'720
-2'584
-2'448
-2'312
-2'176
-2'040
+3672
+3550
 
-5'100
-4'930
-4'760
-4'590
-4'420
-4'250
-4'080
-3'910
-3'740
-3'570
-3'400
-3'230
-3'060
-2'890
-2'720
-2'550
+4692
+4536
 
-6'120
-5'916
-5'712
-5'508
-5'304
-5'100
-4'896
-4'692
-4'488
-4'284
-4'080
-3'876
-3'672
-3'468
-3'264
-3'060
+5712
+5522
 
-7'140
-6'902
-6'664
-6'426
-6'188
-5'950
-5'712
-5'474
-5'236
-4'998
-4'760
-4'522
-4'284
-4'046
-3'808
-3'570
+6732
+6508
 
-8'160
-7'888
-7'616
-7'344
-7'072
-6'800
-6'528
-6'256
-5'984
-5'712
-5'440
-5'168
-4'896
-4'624
-4'352
-4'080
+7752
+7494
 
-9'180
-8'874
-8'568
-8'262
-7'956
-7'650
-7'344
-7'038
-6'732
-6'426
-6'120
-5'814
-5'508
-5'202
-4'896
-4'590
+8772
+8480
 
-10'200
-9'860
-9'520
-9'180
-8'840
-8'500
-8'160
-7'820
-7'480
-7'140
-6'800
-6'460
-6'120
-5'780
-5'440
-5'100
+9792
+9466
 
-11'220
-10'846
-10'472
-10'098
-9'724
-9'350
-8'976
-8'602
-8'228
-7'854
-7'480
-7'106
-6'732
-6'358
-5'984
-5'610
+10812
+10452
 
-12'000
-11'832
-11'424
-11'016
-10'608
-10'200
-9'792
-9'384
-8'976
-8'568
-8'160
-7'752
-7'344
-6'936
-6'528
-6'120
+11832
+11438
 
-12'000
-12'000
-12'000
-11'934
-11'492
-11'050
-10'608
-10'166
-9'724
-9'282
-8'840
-8'398
-7'956
-7'514
-7'072
-6'630
+12720
+12424
 
-12'000
-12'000
-12'000
-12'000
-12'000
-11'900
-11'424
-10'948
-10'472
-9'996
-9'520
-9'044
-8'568
-8'092
-7'616
-7'140
+12720
+12720
 
-12'000
-12'000
-12'000
-12'000
-12'000
-12'000
-12'000
-11'730
-11'220
-10'710
-10'200
-9'690
-9'180
-8'670
-8'160
-7'650
+12720
+12720
 
-Individueller Mietzinsbeitrag pro Jahr in CHF
+12720
+12720
+
+-
+
+1523
+1469
+
+2475
+2387
+
+3427
+3305
+
+4379
+4223
+
+5331
+5141
+
+6283
+6059
+
+7235
+6977
+
+8187
+7895
+
+9139
+8813
+
+10091
+9731
+
+11043
+10649
+
+11995
+11567
+
+12720
+12485
+
+12720
+12720
+
+12720
+12720
+
+-
+
+1414
+1360
+
+2298
+2210
+
+3182
+3060
+
+4066
+3910
+
+4950
+4760
+
+5834
+5610
+
+6718
+6460
+
+7602
+7310
+
+8486
+8160
+
+9370
+9010
+
+10254
+9860
+
+11138
+10710
+
+12022
+11560
+
+12720
+12410
+
+12720
+12720
+
+-
+
+1306
+1251
+1197
+
+2122
+2033
+1945
+
+2938
+2815
+2693
+
+3754
+3597
+3441
+
+4570
+4379
+4189
+
+5386
+5161
+4937
+
+6202
+5943
+5685
+
+7018
+6725
+6433
+
+7834
+7507
+7181
+
+8650
+8289
+7929
+
+9466
+9071
+8677
+
+10282
+9853
+9425
+
+11098
+10635
+10173
+
+11914
+11417
+10921
+
+12720
+12199
+11669
+
+-
+
+1142
+1088
+
+1856
+1768
+
+2570
+2448
+
+3284
+3128
+
+3998
+3808
+
+4712
+4488
+
+5426
+5168
+
+6140
+5848
+
+6854
+6528
+
+7568
+7208
+
+8282
+7888
+
+8996
+8568
+
+9710
+9248
+
+10424
+9928
+
+11138
+10608
+
+-
+
+1034
+979
+925
+
+1680
+1591
+1503
+
+2326
+2203
+2081
+
+2972
+2815
+2659
+
+3618
+3427
+3237
+
+4264
+4039
+3815
+
+4910
+4651
+4393
+
+5556
+5263
+4971
+
+6202
+5875
+5549
+
+6848
+6487
+6127
+
+7494
+7099
+6705
+
+8140
+7711
+7283
+
+8786
+8323
+7861
+
+9432
+8935
+8439
+
+10078
+9547
+9017
+
+-
+
+870
+816
+
+1414
+1326
+
+1958
+1836
+
+2502
+2346
+
+3046
+2856
+
+3590
+3366
+
+4134
+3876
+
+4678
+4386
+
+5222
+4896
+
+5766
+5406
+
+6310
+5916
+
+6854
+6426
+
+7398
+6936
+
+7942
+7446
+
+8486
+7956
+
+8+ PH
+
+*
 
 PH = Personenhaushalt
 
-1)
+1
 
-Beide Tabellen im Anhang in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 10.12.2022)
+
+Individueller Mietzinsbeitrag pro Jahr in CHF
 
 1
 
@@ -791,19 +1308,6 @@ Anhang 890.510
 Mietzinsbeitragsverordnung
 
 Fortsetzung Mietzinsbeitragstabelle
-Anzahl
-Zimmer
-15'600 16'800 18'000 19'200 20'400 21'600 22'800 24'000 25'200 26'400 27'600
-5
-14'400 15'600 16'800 18'000 19'200 20'400 21'600 22'800
-4
-13'200 14'400 15'600 16'800 18'000 19'200
-3
-12'000 13'200 14'400
-2
-10'800
-1
-
 Massgebender Mietzins gemäss § 11 dieser Verordnung pro Jahr in CHF
 (inkl. Nebenkostenpauschale)
 Massgebliches Einkommen
@@ -822,101 +1326,21 @@ pro Jahr in CHF
 
 7 PH
 
-49'200
-50'400
-51'600
-52'800
-54'000
-55'200
-56'400
-57'600
-58'800
-60'000
-61'200
-62'400
-63'600
-
-59'200
-60'400
-61'600
-62'800
-64'000
-65'200
-66'400
-67'600
-68'800
-70'000
-71'200
-72'400
-73'600
-
-67'200
-68'400
-69'600
-70'800
-72'000
-73'200
-74'400
-75'600
-76'800
-78'000
-79'200
-80'400
-81'600
-
-73'200
-74'400
-75'600
-76'800
-78'000
-79'200
-80'400
-81'600
-82'800
-84'000
-85'200
-86'400
-87'600
-
-77'200
-78'400
-79'600
-80'800
-82'000
-83'200
-84'400
-85'600
-86'800
-88'000
-89'200
-90'400
-91'600
-
-81'200
-82'400
-83'600
-84'800
-86'000
-87'200
-88'400
-89'600
-90'800
-92'000
-93'200
-94'400
-95'600
-
-Für jede weitere Person plus CHF 4'000.ausgehend vom 7 PH gemäss Berechnungsmodus von § 11 Abs. 2 SoHaV
-
+51'600 61'600 69'600 75'600 79'600 83'600
+52'800 62'800 70'800 76'800 80'800 84'800
+54'000 64'000 72'000 78'000 82'000 86'000
+55'200 65'200 73'200 79'200 83'200 87'200
+56'400 66'400 74'400 80'400 84'400 88'400
+57'600 67'600 75'600 81'600 85'600 89'600
+58'800 68'800 76'800 82'800 86'800 90'800
+60'000 70'000 78'000 84'000 88'000 92'000
+61'200 71'200 79'200 85'200 89'200 93'200
+62'400 72'400 80'400 86'400 90'400 94'400
+63'600 73'600 81'600 87'600 91'600 95'600
 *
 
-9'600
-8'400
-7'200
-6'000
-4'800
-
-2 PH*
+2 PH
+*
 
 3 PH
 
@@ -928,204 +1352,430 @@ Für jede weitere Person plus CHF 4'000.ausgehend vom 7 PH gemäss Berechnungsmo
 
 7 PH
 
+10320
+
+11520
+
+12720
+
+13920
+
+15120
+
+16320
+
+17520
+
+18720
+
+19920
+
+21120
+
+22320
+
+23520
+
+24720
+
+25920
+
+27120
+
+9120
+7920
+6720
+
+10320
+9120
+7920
+
+11520
+10320
+9120
+
+12720
+11520
+10320
+
+13920
+12720
+11520
+
+15120
+13920
+12720
+
+16320
+15120
+13920
+
+17520
+16320
+15120
+
+18720
+17520
+-
+
+19920
+18720
+-
+
+21120
+19920
+-
+
+22320
+-
+
+23520
+-
+
+-
+
+-
+
+5520
+
+6720
+
+7920
+
+9120
+
+10320
+
+11520
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+8+ PH
+Für jede weitere Person plus CHF 4'000.ausgehend vom 7 PH gemäss Berechnungsmodus von § 11 Abs. 2 SoHaV
+
+49'200 59'200 67'200 73'200 77'200 81'200
+50'400 60'400 68'400 74'400 78'400 82'400
+
 8+ PH
 
-10'800 12'000 13'200 14'400
-9'600 10'800 12'000 13'200
-8'400 9'600 10'800 12'000
-7'200 8'400 9'600 10'800
-6'000 7'200 8'400 9'600
+Anzahl
+Zimmer
+5
+28320
+4
+3
+-
 
-8+ PH
+2
+1
 
 Individueller Mietzinsbeitrag pro Jahr in CHF
 -
 
+762
+707
+653
+
+1238
+1149
+1061
+
+1714
+1591
+1469
+
+2190
+2033
+1877
+
+2666
+2475
+2285
+
+3142
+2917
+2693
+
+3618
+3359
+3101
+
+4094
+3801
+3509
+
+4570
+4243
+3917
+
+5046
+4685
+4325
+
+5522
+5127
+4733
+
+5998
+5569
+5141
+
+6474
+6011
+5549
+
+6950
+6453
+5957
+
+7426
+6895
+6365
+
 -
 
-952
-884
-816
-748
-680
-612
 -
 
-1'428
-1'326
-1'224
-1'122
-1'020
-918
-816
-714
-612
--
-
-1'904
-1'768
-1'632
-1'496
-1'360
-1'224
-1'088
-952
-816
-680
--
-
-2'380
-2'210
-2'040
-1'870
-1'700
-1'530
-1'360
-1'190
-1'020
-850
-680
--
-
-2'856
-2'652
-2'448
-2'244
-2'040
-1'836
-1'632
-1'428
-1'224
-1'020
-816
-612
--
-
-3'332
-3'094
-2'856
-2'618
-2'380
-2'142
-1'904
-1'666
-1'428
-1'190
-952
-714
--
-
-3'808
-3'536
-3'264
-2'992
-2'720
-2'448
-2'176
-1'904
-1'632
-1'360
-1'088
-816
--
-
-4'284
-3'978
-3'672
-3'366
-3'060
-2'754
-2'448
-2'142
-1'836
-1'530
-1'124
-918
-612
-
-4'760
-4'420
-4'080
-3'740
-3'400
-3'060
-2'720
-2'380
-2'040
-1'700
-1'360
-1'020
-680
-
-5'236
-4'862
-4'488
-4'114
-3'740
-3'366
-2'992
-2'618
-2'244
-1'870
-1'496
-1'122
-748
-
-5'712
-5'304
-4'896
-4'488
-4'080
-3'672
-3'264
-2'856
-2'448
-2'040
-1'632
-1'224
-816
-
-6'188
-5'746
-5'304
-4'862
-4'420
-3'978
-3'536
-3'094
-2'652
-2'210
-1'768
-1'326
+972
 884
 
-6'664
-6'188
-5'712
-5'236
-4'760
-4'284
-3'808
-3'332
-2'856
-2'380
-1'904
-1'428
+1346
+1224
+
+1720
+1564
+
+2094
+1904
+
+2468
+2244
+
+2842
+2584
+
+3216
+2924
+
+3590
+3264
+
+3964
+3604
+
+4338
+3944
+
+4712
+4284
+
+5086
+4624
+
+5460
+4964
+
+5834
+5304
+
+-
+
+-
+
+796
+707
+
+1102
+979
+
+1408
+1251
+
+1714
+1523
+
+2020
+1795
+
+2326
+2067
+
+2632
+2339
+
+2938
+2611
+
+3244
+2883
+
+3550
+3155
+
+3856
+3427
+
+4162
+3699
+
+4468
+3971
+
+4774
+4243
+
+-
+
+-
+
+619
+-
+
+857
+734
+612
+
+1095
+938
+782
+
+1333
+1142
 952
 
-7'140
-6'630
-6'120
-5'610
-5'100
-4'590
-4'080
-3'570
-3'060
-2'550
-2'040
-1'530
-1'020
+1571
+1346
+1122
+
+1809
+1550
+1292
+
+2047
+1754
+1462
+
+2285
+1958
+1632
+
+2523
+2162
+1802
+
+2761
+2366
+1972
+
+2999
+2570
+2142
+
+3237
+2774
+2312
+
+3475
+2978
+2482
+
+3713
+3182
+2652
+
+-
+
+-
+
+-
+
+-
+
+626
+-
+
+762
+-
+
+898
+673
+
+1034
+775
+
+1170
+877
+
+1306
+979
+
+1442
+1081
+
+1578
+1183
+
+1714
+1285
+
+1850
+1387
+
+1986
+1489
+
+2122
+1591
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+653
+
+721
+
+789
+
+857
+
+925
+
+993
+
+1061
 
 Individueller Mietzinsbeitrag pro Jahr in CHF
 
