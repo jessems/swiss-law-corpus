@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214414/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de la nature (OPN)
-du 10.11.1993 (état au 01.03.2022)
+du 10.11.1993 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 62 de la loi du 15 septembre 1992 sur la protection de la nature 1) et
@@ -31,8 +31,7 @@ Les notions les plus importantes de la loi sur la protection de la nature 3), ut
 
 2 Protection des biotopes et des objets
 2.1 Généralités
-Art. 2
-Objets dignes de protection et classification
+Art. 2 Objets dignes de protection et classification
 1
 Les biotopes et les objets sont réputés dignes de protection
 a
@@ -69,11 +68,10 @@ g
 
 de leur intégrité relative.
 D'autres critères, tels que la valeur scientifique, la particularité géologique, la
-beauté du paysage ou certaines atteintes en cours peuvent être pris en consi dération pour estimer si un biotope ou un objet est digne de protection.
+beauté du paysage ou certaines atteintes en cours peuvent être pris en considération pour estimer si un biotope ou un objet est digne de protection.
 2
 
-Art. 3
-Buts de la protection
+Art. 3 Buts de la protection
 1
 La protection de zones et d'objets poursuit notamment les buts suivants:
 a
@@ -91,8 +89,7 @@ la création de zones à l'abri des perturbations,
 l'information et l'éducation et
 la recherche scientifique.
 
-Art. 4
-Mesures de protection
+Art. 4 Mesures de protection
 1
 Entrent particulièrement en considération comme mesures de protection
 a
@@ -108,8 +105,7 @@ d'entretien»).
 2
 Les mesures de protection sont choisies de telle sorte que les droits des propriétaires et de tierces personnes éventuellement concernées ne soient pas
 restreints plus qu'il n'est nécessaire.
-Art. 5
-Limitations de circulation
+Art. 5 Limitations de circulation
 1
 Sur proposition du SPN, l'autorité compétente ordonne, en accord avec
 d'autres services concernés, les limitations de la circulation publique sur les
@@ -117,14 +113,13 @@ routes et les eaux. *
 2
 
 La compétence est réglée conformément à l'ordonnance sur la police des
-routes1) ou à la loi sur la navigation2).
-Art. 6
-Marquage
+routes4) ou à la loi sur la navigation5).
+Art. 6 Marquage
 1
 Les zones protégées sont marquées en tant que telles.
 2
-1)
-2)
+4)
+5)
 
 Le SPN édicte les directives nécessaires. *
 Abrogée par OC du 20. 10. 2004 sur la circulation routière (OCCR); RSB 761.111
@@ -135,8 +130,7 @@ RSB 767.1
 426.111
 
 2.2 Mise sous protection
-Art. 7
-Contrats et décisions de mise sous protection; contenu
+Art. 7 Contrats et décisions de mise sous protection; contenu
 1
 Les contrats concernant la protection de zones ou d'objets, ainsi que les décisions de mise sous protection contiendront au moins
 a
@@ -163,8 +157,7 @@ leur durée et les possibilités de résiliation,
 les dispositions concernant une résiliation anticipée et
 les règles concernant la succession juridique.
 
-Art. 8
-Participation des personnes concernées
+Art. 8 Participation des personnes concernées
 1
 Le SPN veille à ce que les propriétaires fonciers et les propriétaires foncières,
 les exploitants et les exploitantes les autres personnes touchées dans leurs
@@ -195,8 +188,7 @@ Les procès-verbaux des entretiens ne sont pas publics. *
 
 Les tractations concernant l'approbation de la mise sous protection ou la
 conclusion d'un contrat, ainsi que les éventuels dédommagements et indemnités, sont réservés.
-Art. 9
-Publications *
+Art. 9 Publications *
 1
 La publication du projet de plan et des prescriptions selon l'article 37 de la loi
 indique *
@@ -210,11 +202,10 @@ le début et la fin du délai de mise à l'enquête ainsi que
 d
 la possibilité de former opposition et les personnes habilitées à le faire.
 2
-La publication dans la Feuille officielle cantonale et dans la feuille officielle
-d’avis faisant référence à la décision de mise sous protection au sens de l’article 40 de la loi doit indiquer la désignation de la zone ou le numéro des parcelles concernées. La décision est publiée dans son intégralité en ligne sur le
-site du SPN. *
-Art. 10
-Liste des réserves naturelles et des objets naturels protégés
+La publication dans la Feuille officielle cantonale et dans l'organe de publication officiel de la commune faisant référence à la décision de mise sous protection au sens de l’article 40 de la loi doit indiquer la désignation de la zone ou le
+numéro des parcelles concernées. La décision est publiée dans son intégralité
+en ligne sur le site du SPN. *
+Art. 10 Liste des réserves naturelles et des objets naturels protégés
 1
 Le SPN tient une liste, accessible au public, des réserves naturelles d'importance nationale, régionale ou locale, ainsi que des objets d'importance nationale ou régionale. *
 2
@@ -223,8 +214,7 @@ Les communes annoncent leurs mises sous protection au SPN et mettent à la
 disposition de celui-ci les documents demandés. *
 
 2.3 Zones de protection particulières
-Art. 11
-Zones de protection d'espèces
+Art. 11 Zones de protection d'espèces
 1
 En plus des réserves naturelles, la Direction de l’économie, de l’énergie et de
 l’environnement peut arrêter des prescriptions particulières visant la protection
@@ -232,8 +222,7 @@ d'espèces animales et végétales dans certaines zones. *
 2
 
 Les dispositions particulières de la législation sur la chasse et sur la protection du gibier et des oiseaux, ainsi que sur la pêche, sont réservées.
-Art. 12
-Voies d'eau
+Art. 12 Voies d'eau
 1
 Les cours d'eau ne doivent pas être canalisés ou recouverts; dans la mesure
 du possible, leurs rives naturelles doivent être conservées et les cours d'eau
@@ -249,10 +238,9 @@ Les endiguements et les corrections de voies d'eau doivent être exécutés de
 la manière la plus écologique possible.
 3
 
-Les détails sont réglés dans la loi fédérale sur la protection des eaux 1), la loi
-fédérale sur la pêche2) et la loi sur l'aménagement des eaux3).
-Art. 13
-Haies, bosquets, végétation des rives
+Les détails sont réglés dans la loi fédérale sur la protection des eaux 6), la loi
+fédérale sur la pêche7) et la loi sur l'aménagement des eaux8).
+Art. 13 Haies, bosquets, végétation des rives
 1
 Conformément à l'article 27 de la loi, le préfet ou la préfète peut octroyer une
 dérogation pour la suppression d'une haie ou d'un bosquet
@@ -270,29 +258,26 @@ compensation écologique.
 
 Le SPN décide des dérogations à l'interdiction d'éliminer la végétation des
 rives. Les 1er et 2e alinéas sont applicables par analogie. *
-Art. 14
-Forêt
+Art. 14 Forêt
 1
 En tant qu'association biologique proche de l'état naturel, la forêt est protégée
 dans son étendue et dans sa répartition géographique par les législations fédérale et cantonale sur les forêts.
 
 2.4 Entretien des zones ou des objets protégés
-Art. 15
-Plan d'entretien
+Art. 15 Plan d'entretien
 1
 Pour atteindre les objectifs de protection conformes aux décisions de mise
 sous protection ou aux contrats sur la protection d'une zone ou d'un objet, les
 mesures d'entretien et d'aménagement nécessaires sont fixées dans un plan
 d'entretien. *
-Art. 16
-Entretien des haies et des bosquets
+Art. 16 Entretien des haies et des bosquets
 1
 Un entretien et une utilisation des haies et des bosquets en rapport avec le
 but de la protection, en particulier l'éclaircissage périodique, sont autorisés.
 
-1)
-2)
-3)
+6)
+7)
+8)
 
 RS 814.20
 RS 923.0
@@ -308,21 +293,18 @@ Le recépage d'au maximum la moitié d'une haie ou d'un bosquet est autorisé
 dans une période de trois ans, mais il ne peut être entrepris une nouvelle fois
 qu'au plus tôt cinq ans après. Les arbres de plus grande taille doivent être
 conservés le plus longtemps possible.
-Art. 17
-Entretien de la végétation des rives
+Art. 17 Entretien de la végétation des rives
 1
 Les prescriptions régissant l'entretien des haies et des bosquets sont applicables par analogie à l'entretien des bosquets le long des berges. Le reste de
 la végétation des rives, y compris les zones alluviales, sera entretenu de sorte
 qu'il soit maintenu en tant que biotope et qu'il conserve sa richesse variétale.
-Art. 18
-Incendie du couvert végétal
+Art. 18 Incendie du couvert végétal
 1
-Il est interdit de mettre le feu aux talus, aux lisières des champs et aux pâtu rages.
+Il est interdit de mettre le feu aux talus, aux lisières des champs et aux pâturages.
 
 3 Diversité des espèces *
 3.1 Protection de la flore indigène
-Art. 19
-Plantes phanérogames et cryptogames totalement protégées
+Art. 19 Plantes phanérogames et cryptogames totalement protégées
 1
 Les plantes phanérogames et cryptogames mentionnées dans l'appendice
 1.1 sont totalement protégées.
@@ -335,16 +317,14 @@ Pour ces plantes ou des parties de celles-ci, il est interdit
 de cueillir, de déraciner, d'arracher ou d'endommager de quelqu'autre manière que ce soit,
 d'emporter, d'expédier, de mettre en vente, de vendre ou de s'approprier.
 
-Art. 20
-Plantes phanérogames partiellement protégées
+Art. 20 Plantes phanérogames partiellement protégées
 1
 Il est interdit de déraciner, d'arracher ou d'endommager les plantes des espèces mentionnées dans l'appendice 1.2.
 2
 
 Pour autant que l'espèce soit abondante à l'endroit de la cueillette et dans les
 alentours immédiats, il est permis d'en cueillir soigneusement cinq tiges florales, cinq rameaux fruitiers ou cinq rameaux.
-Art. 21
-Autres plantes phanérogames
+Art. 21 Autres plantes phanérogames
 1
 Il est interdit de cueillir en grande quantité toutes les autres espèces de
 plantes phanérogames. La cueillette est limitée à un bouquet de moyenne
@@ -357,8 +337,7 @@ grandeur.
 Les articles 22 et 24 sont réservés. *
 
 3.2 Récolte de plantes
-Art. 22
-Récolte de plantes conformément à l'usage local
+Art. 22 Récolte de plantes conformément à l'usage local
 1
 La récolte conforme à l'usage local de baies sauvages, d'herbes à tisanes et
 médicinales, de lichens, de mousses et de champignons est autorisée sous réserve de l'article 23, s'il ne s'agit pas d'espèces protégées et si l'espèce est fréquente à l'endroit même ou dans les abords immédiats. *
@@ -367,12 +346,9 @@ médicinales, de lichens, de mousses et de champignons est autorisée sous rése
 Les plantes sont cueillies avec soin, en respectant les espèces et les plantes
 voisines. Il est interdit d'arracher la terre en surface, de déraciner inutilement
 ou d'utiliser des instruments comme le peigne à myrtilles. *
-Art. 23
+Art. 23 Récolte de champignons *
 1
 …*
-
-Récolte de champignons *
-
 2
 
 La récolte est limitée à deux kilogrammes de champignons par jour et par
@@ -380,8 +356,7 @@ personne. *
 3
 
 Les récoltes organisées de champignons sont interdites, sauf s'il s'agit d'excursions guidées ayant un but éducatif. *
-Art. 24
-Autorisations spéciales
+Art. 24 Autorisations spéciales
 1
 La récolte de plantes sauvages à des fins lucratives nécessite une autorisation du SPN conformément à l'article 33 de la loi. *
 2
@@ -405,12 +380,10 @@ personne et par saison est possible sans autorisation spéciale.
 8
 
 3.3 Protection de la faune indigène
-Art. 25
-Espèces animales protégées
+Art. 25 Espèces animales protégées
 1
 Les espèces citées dans l’appendice 2 sont considérées comme protégées. *
-Art. 26
-Dispositions de protection
+Art. 26 Dispositions de protection
 1
 Il est interdit
 a
@@ -424,8 +397,7 @@ ou leurs aires de repos préférées;
 d * d'emporter, d'expédier, d'offrir, d'exporter, de remettre à des tiers, d'acquérir, de prendre en garde ces animaux, qu'ils soient morts ou vifs, ou de
 participer à de tels actes; les présentes dispositions sont aussi valables
 pour les œufs, les larves, les pupes et les nids de ces animaux.
-Art. 27
-Dérogation
+Art. 27 Dérogation
 1
 Le SPN peut autoriser, exceptionnellement et pour des motifs importants, la
 capture, la garde, la mise à mort et l'empaillage d'animaux protégés à des fins
@@ -450,10 +422,9 @@ protection des animaux, du gibier et des oiseaux sont réservées. *
 
 426.111
 
-Art. 28
-Autorisation pour le corps enseignant
+Art. 28 Autorisation pour le corps enseignant
 1
-Sans autorisation spéciale, mais sous les conditions mentionnées au 2 e alinéa, le corps enseignant des écoles publiques et privées ainsi que les étu diants et les étudiantes en biologie peuvent, à des fins d'enseignement ou
+Sans autorisation spéciale, mais sous les conditions mentionnées au 2 e alinéa, le corps enseignant des écoles publiques et privées ainsi que les étudiants et les étudiantes en biologie peuvent, à des fins d'enseignement ou
 d'études,
 a
 
@@ -472,8 +443,7 @@ c
 si les animaux sont relâchés à l'endroit où ils ont été capturés.
 3
 Les prescriptions de la protection des animaux sont réservées.
-Art. 29
-Animaux d'élevage ou importés
+Art. 29 Animaux d'élevage ou importés
 1
 Les dispositions de protection de l'article 26 ne sont pas applicables aux animaux, aux œufs, aux larves ni aux pupes dont il est prouvé qu'ils proviennent
 d'élevages ou de régions dans lesquelles ils ne sont pas protégés.
@@ -488,8 +458,7 @@ Il prend ce faisant en compte les observations qui sous-tendent la Liste des
 espèces prioritaires au niveau national.
 
 4 Dispositions diverses
-Art. 30
-Surveillance de la protection de la nature
+Art. 30 Surveillance de la protection de la nature
 1
 La surveillance de la protection de la nature est exercée par
 a * les surveillants et les surveillantes volontaires de la protection de la nature,
@@ -504,10 +473,9 @@ Les membres de la surveillance de la protection de la nature sont des organes de
 
 10
 
-Art. 31
-Constatation
+Art. 31 Constatation
 1
-La personne désirant entreprendre une intervention technique dans un biotope, la collectivité ou les personnes habilitées à recourir peuvent faire constater par l'autorité compétente (art. 43 de la loi) si le biotope est digne de protec tion.
+La personne désirant entreprendre une intervention technique dans un biotope, la collectivité ou les personnes habilitées à recourir peuvent faire constater par l'autorité compétente (art. 43 de la loi) si le biotope est digne de protection.
 2
 
 Si le biotope s'avère digne de protection, et si, pour cette raison, la personne
@@ -518,8 +486,7 @@ défaut d'une telle procédure.
 3
 
 Si nécessaire, l'autorité compétente décide des mesures provisoires de sauvegarde et de conservation et engage la procédure de mise sous protection.
-Art. 32
-Observation des intérêts de la protection de la nature
+Art. 32 Observation des intérêts de la protection de la nature
 1
 Tous les services de l'administration publique exerçant ou encourageant des
 activités qui ont un effet sur le paysage portent une responsabilité commune
@@ -533,8 +500,7 @@ Ils observent notamment les intérêts de la protection de la nature lors de l'o
 
 En tant que service cantonal spécialisé, le SPN conseille et seconde les
 autres services de l'administration, attire leur attention sur les intérêts de la protection de la nature et se charge de fournir les informations nécessaires. *
-Art. 33
-Encouragement de la protection de la nature
+Art. 33 Encouragement de la protection de la nature
 1
 L'Office de l'agriculture et de la nature ainsi que le SPN peuvent encourager
 notamment *
@@ -545,15 +511,14 @@ c
 
 l'information du public,
 l'enseignement de la protection de la nature dans les écoles de tous les
-niveaux, par des leçons visant à renforcer la relation avec la nature, à dé velopper la prise de conscience des menaces subies par la nature et à afficher un comportement responsable,
+niveaux, par des leçons visant à renforcer la relation avec la nature, à développer la prise de conscience des menaces subies par la nature et à afficher un comportement responsable,
 la recherche scientifique en vue de l'acquisition de données de base.
 
 11
 
 426.111
 
-Art. 34
-Conseils aux communes
+Art. 34 Conseils aux communes
 1
 Le SPN, en collaboration avec l'Office des affaires communales et de l'organisation du territoire, assure un service de conseils pour les communes dans le
 domaine de la protection de la nature. *
@@ -562,8 +527,7 @@ domaine de la protection de la nature. *
 En plus de modèles d'inventaires, ces deux services mettent à la disposition
 des communes des guides pour les relevés afin d'encourager l'établissement
 d'inventaires de zones et d'objets dignes de protection d'importance locale.
-Art. 35
-Commission spécialisée de la biodiversité *
+Art. 35 Commission spécialisée de la biodiversité *
 1
 La Direction de l’économie, de l’énergie et de l’environnement nomme onze
 membres au plus qui forment la Commission spécialisée de la biodiversité pour
@@ -592,9 +556,9 @@ Le SPN assure le secrétariat. *
 
 L’indemnisation des membres de la commission est réglée par l’ordonnance
 du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
-membres des commissions cantonales1). *
+membres des commissions cantonales9). *
 
-1)
+9)
 
 RSB 152.256
 
@@ -602,8 +566,7 @@ RSB 152.256
 
 12
 
-Art. 36
-Contributions en faveur d'organisations
+Art. 36 Contributions en faveur d'organisations
 1
 Les subventions pour le soutien d'organisations exerçant des activités dans
 l'intérêt de la protection de la nature peuvent être octroyées dans le cadre des
@@ -623,18 +586,18 @@ A la demande de subvention adressée au SPN seront annexés les statuts de
 l'organisation, le nom des personnes de la direction, ainsi qu'un résumé des
 activités entreprises dans l'intérêt de la protection de la nature durant les deux
 dernières années. *
-Art. 36a * Traitement d’objets découverts
+Art. 36a *
+Traitement d’objets découverts
 1
 Les objets découverts importants au plan des sciences naturelles sont présentés au Musée d’histoire naturelle de la commune bourgeoise de Berne afin
 d’être documentés. La décision définitive quant au traitement de ces objets incombe au SPN.
 2
 
 Dans le cas de météorites, une indemnité équitable au sens de l’article 724
-du Code civil suisse du 10 décembre 1907 (CC) 2) dépend en particulier de la
+du Code civil suisse du 10 décembre 1907 (CC) 10) dépend en particulier de la
 grandeur de l’objet découvert et peut consister, en cas d’entente, en la remise
 d’une partie de l’objet à la personne qui l’a trouvé.
-Art. 37
-Effets à long terme et contrôle d'efficacité
+Art. 37 Effets à long terme et contrôle d'efficacité
 1
 La protection de la nature vise à déceler le plus tôt possible les menaces et à
 prolonger dans toute la mesure du possible l'efficacité des mesures à prendre.
@@ -643,11 +606,10 @@ prolonger dans toute la mesure du possible l'efficacité des mesures à prendre.
 Les buts et les effets de la protection de la nature sont vérifiés périodiquement; si nécessaire, ils sont adaptés aux nouvelles circonstances et à l'évolution des connaissances.
 
 5 Dispositions finales
-Art. 38
-Abrogation d'un texte législatif
+Art. 38 Abrogation d'un texte législatif
 1
 L'ordonnance du 8 février 1972 sur la protection de la nature est abrogée.
-2)
+10)
 
 RS 210
 
@@ -655,8 +617,7 @@ RS 210
 
 426.111
 
-Art. 39
-Entrée en vigueur
+Art. 39 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
@@ -912,6 +873,7 @@ Décision
 17.02.2021
 17.02.2021
 02.02.2022
+19.10.2022
 
 426.111
 Entrée en vigueur
@@ -936,6 +898,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.03.2022
+01.01.2023
 
 Elément
 
@@ -964,6 +927,7 @@ Art. 26 al. 1, d
 Art. 35 al. 1
 Art. 35 al. 1a
 Art. 35 al. 1a
+Art. 9 al. 2
 
 modifié
 introduit
@@ -978,6 +942,7 @@ introduit
 Contenu modifié
 Contenu modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1008,6 +973,7 @@ modifié
 21-016
 21-016
 22-010
+22-088
 
 426.111
 
@@ -1029,6 +995,7 @@ Art. 8 al. 3
 Art. 8 al. 3
 Art. 9
 Art. 9 al. 1
+Art. 9 al. 2
 Art. 9 al. 2
 Art. 9 al. 2
 Art. 9 al. 2
@@ -1058,7 +1025,6 @@ Art. 27 al. 4
 Titre 3.4
 Art. 29a
 Art. 30 al. 1, a
-Art. 32 al. 3
 
 10.11.1993
 06.06.2012
@@ -1074,6 +1040,7 @@ Art. 32 al. 3
 24.01.1996
 25.08.2010
 11.11.2015
+19.10.2022
 06.06.2012
 06.06.2012
 17.02.2021
@@ -1100,7 +1067,6 @@ Art. 32 al. 3
 11.11.2015
 11.11.2015
 26.02.2003
-06.06.2012
 
 Entrée en vigueur
 01.01.1994
@@ -1117,6 +1083,7 @@ Entrée en vigueur
 01.04.1996
 01.11.2010
 01.01.2016
+01.01.2023
 01.07.2012
 01.07.2012
 01.04.2021
@@ -1143,7 +1110,6 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.05.2003
-01.07.2012
 
 Modification
 
@@ -1161,6 +1127,7 @@ modifié
 titre modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1189,7 +1156,6 @@ modifié
 introduit
 introduit
 modifié
-modifié
 
 1993 d 653 | f 684
 12-50
@@ -1205,6 +1171,7 @@ modifié
 96-23
 10-68
 15-97
+22-088
 12-50
 12-50
 21-016
@@ -1231,7 +1198,6 @@ modifié
 15-97
 15-97
 03-29
-12-50
 
 17
 
@@ -1241,6 +1207,7 @@ Elément
 
 Décision
 
+Art. 32 al. 3
 Art. 33 al. 1
 Art. 33 al. 1
 Art. 33 al. 1
@@ -1263,6 +1230,7 @@ Annexe 1
 Annexe 1
 Annexe 2
 
+06.06.2012
 11.12.1996
 29.10.1997
 22.11.2003
@@ -1286,6 +1254,7 @@ Annexe 2
 11.11.2015
 
 Entrée en vigueur
+01.07.2012
 01.01.1998
 01.01.1998
 01.01.2004
@@ -1317,6 +1286,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -1334,6 +1304,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+12-50
 97-11
 97-94
 03-97
