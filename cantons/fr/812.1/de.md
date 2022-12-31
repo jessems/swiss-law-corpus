@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223494/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Gewässergesetz (GewG)
-vom 18.12.2009 (Fassung in Kraft getreten am 01.12.2022)
+vom 18.12.2009 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der
@@ -317,9 +317,13 @@ Die vom Staat getragenen Kosten für die Erstellung des Plans und die allfällig
 4
 In einem Grundwasserschutzareal dürfen keine neuen Arbeitszonen ausgeschieden werden.
 Art. 21
-Schadendienst und Gewässerschutzpolizei (Art. 49 GSchG)
+
+Einsätze bei Umweltverschmutzung und Gewässerschutzpolizei
+(Art. 49 GSchG)
 1
-Das Ausführungsreglement bezeichnet die Stellen, die für die Gewässerschutzpolizei sowie für die Einsätze bei einem Unfall mit Kohlenwasserstoffen oder anderen Schadstoffen verantwortlich sind. Das Ausführungsreglement legt ferner die Modalitäten des Einsatzes fest.
+Das Ausführungsreglement bezeichnet die Stellen, die für die Gewässerschutzpolizei und für Einsätze bei einer Umweltverschmutzung verantwortlich sind. Die Gesetzgebung über die Brandbekämpfung und die Hilfeleistungen bleibt vorbehalten.
+2
+Die Einsätze umfassen die nachteiligen Einwirkungen im Sinne des Bundesgesetzes über den Schutz der Gewässer. Sie umfassen ausserdem alle Umwelteinwirkungen im Sinne des Bundesgesetzes über den Umweltschutz.
 4
 4.1
 
@@ -338,21 +342,23 @@ Art. 23
 Revitalisierung
 1
 Revitalisieren heisst im Besondern:
-a) Bei natürlichen oder naturnahen Gewässerverläufen wird auf Eingriffe
-verzichtet.
-b) Fliessgewässerabschnitte mit natürlichem oder naturnahem Verlauf
-werden geschützt.
+a)
 
+Bei natürlichen oder naturnahen Gewässerverläufen wird auf Eingriffe
+verzichtet.
 7
 
 812.1
 
 Gewässergesetz
 
+b)
 c)
 
 d)
 
+Fliessgewässerabschnitte mit natürlichem oder naturnahem Verlauf
+werden geschützt.
 Wo immer es technisch möglich und wirtschaftlich tragbar ist, werden
 die Voraussetzungen für einen natürlichen Verlauf der Fliessgewässer
 und für naturnahe Biotope wiederhergestellt, indem namentlich eingedolte Wasserläufe offen gelegt werden.
@@ -386,11 +392,6 @@ Wanderwege und Zufahrten für die Landwirtschaft sind innerhalb des minimalen Ra
 7
 Zwischen der Grenzlinie des minimalen Raumbedarfs und dem Bauabstand
 sind leichte Umgebungsarbeiten erlaubt, sofern der Durchgang nicht behindert wird.
-Art. 26
-Frühwarndienst
-1
-Die Gemeinden, die einer Gefahr ausgesetzt sind, organisieren einen Frühwarndienst, um den Schutz der Personen und wichtiger Sachwerte vor den
-Gefahren des Wassers sicherzustellen (Art. 24 WBV).
 
 8
 
@@ -398,6 +399,11 @@ Gefahren des Wassers sicherzustellen (Art. 24 WBV).
 
 Gewässergesetz
 
+Art. 26
+Frühwarndienst
+1
+Die Gemeinden, die einer Gefahr ausgesetzt sind, organisieren einen Frühwarndienst, um den Schutz der Personen und wichtiger Sachwerte vor den
+Gefahren des Wassers sicherzustellen (Art. 24 WBV).
 Art. 27
 Arbeiten – Ausführung
 1
@@ -435,20 +441,19 @@ Die Eigentümerinnen und Eigentümer von anstossenden Grundstücken und
 andere Betroffene müssen ihre Grundstücke für die erforderlichen Arbeiten
 zur Verfügung stellen, namentlich wenn Material herbeigeführt, entfernt oder
 vorübergehend gelagert werden soll.
-2
-Im Streitfall entscheidet die Direktion nach Anhörung der Parteien.
-3
-Nach Abschluss der Arbeiten muss der ursprüngliche Zustand der Örtlichkeiten so weit möglich wiederhergestellt werden.
-
 9
 
 812.1
 
 Gewässergesetz
 
+Im Streitfall entscheidet die Direktion nach Anhörung der Parteien.
+Nach Abschluss der Arbeiten muss der ursprüngliche Zustand der Örtlichkeiten so weit möglich wiederhergestellt werden.
+4
 Die geschädigten Personen können innerhalb von sechs Monaten nach Beendigung der Arbeiten auf dem betroffenen Grundstück Schadenersatz beantragen. Kommt keine Einigung zustande, so legt der Enteignungsrichter die
 Entschädigung fest.
-4
+2
+3
 
 Art. 32
 Landerwerb – Form
@@ -484,14 +489,17 @@ zu beschädigen;
 c) die Ufer zu beschädigen oder die Ufervegetation zu beeinträchtigen;
 d) das Ufer oder das Bett des Fliessgewässers zu befahren, es sei denn,
 dies sei für Ausbau- und Unterhaltsarbeiten unabdingbar;
-e) die Schifffahrt oder den freien Durchgang auf den öffentlichen Sachen
-durch Arbeiten oder sonst wie zu behindern.
 
 10
 
 812.1
 
 Gewässergesetz
+
+e)
+
+die Schifffahrt oder den freien Durchgang auf den öffentlichen Sachen
+durch Arbeiten oder sonst wie zu behindern.
 
 Art. 35
 Massnahmen
@@ -527,11 +535,6 @@ machbar und wirtschaftlich tragbar ist.
 6
 Der Staatsrat setzt die Abgabe für die Materialgewinnung aus öffentlichen
 Gewässern fest.
-7
-Die Erträge aus Materialverkäufen werden nach Abzug der Abgaben und
-der Gewinnungskosten für die im betreffenden Richtplan des Einzugsgebiets
-vorgesehenen Wasserbau-, Revitalisierungs- und Unterhaltsarbeiten an
-Wasserläufen verwendet.
 
 11
 
@@ -539,21 +542,20 @@ Wasserläufen verwendet.
 
 Gewässergesetz
 
-4.3 Bauwerke für die konzessionierte Schifffahrt
+Die Erträge aus Materialverkäufen werden nach Abzug der Abgaben und
+der Gewinnungskosten für die im betreffenden Richtplan des Einzugsgebiets
+vorgesehenen Wasserbau-, Revitalisierungs- und Unterhaltsarbeiten an
+Wasserläufen verwendet.
+7
+
+4.3
+
+…
+
 Art. 37
-Bau- und Erhaltungspflicht
-1
-Die Häfen und Anlegestellen, die von Schiffen eines konzessionierten
-Schifffahrtsunternehmens benützt werden, werden von der Standortgemeinde
-gebaut, instand gestellt und unterhalten.
-2
-Die Molen, Dämme, Bauwerke und Arbeiten zur Sicherung der Schiffbarkeit der Wasserwege sind den Häfen gleichgestellt.
-3
-Die interkantonalen Vereinbarungen über die Erneuerung und die Erhaltung
-der Bauwerke der II. Juragewässerkorrektion bleiben vorbehalten.
-4
-Das Bundesrecht über die Binnenschifffahrt bleibt vorbehalten.
 5
+
+…
 
 Finanzierung
 
@@ -580,6 +582,8 @@ Einzugsgebiets nötig sind;
 c) die Schulung der Personen, die auf interkommunaler, kommunaler oder
 betrieblicher Ebene für die Gewässerbewirtschaftung verantwortlich
 sind;
+d) die Messkampagnen, mit denen in Gewässern die Wirksamkeit der
+Massnahmen bestimmt wird, die gemäss dem Richtplan des Einzugsgebiets getroffen wurden.
 
 12
 
@@ -587,16 +591,13 @@ sind;
 
 Gewässergesetz
 
-d)
-
-die Messkampagnen, mit denen in Gewässern die Wirksamkeit der
-Massnahmen bestimmt wird, die gemäss dem Richtplan des Einzugsgebiets getroffen wurden.
-2
 Hierfür können sie einen Fonds einrichten, der durch eine Abwasserabgabe
 von höchstens 5 Rappen pro Kubikmeter konsumiertes Wasser gespeist wird.
 3
 Die Abgabe wird bei den Trinkwasserverbraucherinnen und -verbrauchern
 eingezogen.
+2
+
 Art. 40
 Gemeindegebühren – Grundsatz
 1
@@ -631,16 +632,14 @@ Gemeindegebühren – Jährliche Grundgebühr
 Die jährliche Grundgebühr dient der Finanzierung:
 a) der Fixkosten für den Werterhalt der Abwasseranlagen (Abschreibung,
 Zinsen und Spezialfinanzierung);
+b) der Kosten für die im GEP vorgesehenen Abwasseranlagen (Groberschliessung).
+
 13
 
 812.1
 
 Gewässergesetz
 
-b)
-
-der Kosten für die im GEP vorgesehenen Abwasseranlagen (Groberschliessung).
-2
 Bei bestehenden Abwasseranlagen wird die Gebühr aufgrund ihrer Lebensdauer und des aktuellen Ersatzwertes gemäss GEP berechnet.
 3
 Für die Abwasseranlagen, die noch gebaut werden müssen, wird die Gebühr
@@ -650,6 +649,8 @@ werden, dass die Baukosten gedeckt werden können.
 Die Gebühr dient ausschliesslich der Finanzierung der Aufwendungen nach
 Absatz 1; die Beträge nach den Absätzen 2 und 3 müssen zu mindestens
 60 % gedeckt sein.
+2
+
 Art. 43
 Gemeindegebühren – Betriebsgebühr
 1
@@ -681,6 +682,8 @@ Von einer Drittperson kann eine finanzielle Beteiligung verlangt werden,
 wenn die Ausbau-, Instandsetzungs- und Unterhaltsarbeiten:
 a) ihr einen besonderen Vorteil verschaffen, oder
 b) erforderlich oder teurer werden, weil sich Bauten oder Anlagen in einem ordnungswidrigen Abstand von einem Fliessgewässer oder See befinden, oder
+c) wegen einer Änderung der Abflussverhältnisse im Zusammenhang mit
+einem Grundstück, einer Baute oder einer Anlage erforderlich werden.
 
 14
 
@@ -688,12 +691,9 @@ b) erforderlich oder teurer werden, weil sich Bauten oder Anlagen in einem ordnu
 
 Gewässergesetz
 
-c)
-
-wegen einer Änderung der Abflussverhältnisse im Zusammenhang mit
-einem Grundstück, einer Baute oder einer Anlage erforderlich werden.
-2
 Das in den Artikeln 102 und 103 RPBG festgelegte Verfahren gilt sinngemäss.
+2
+
 Art. 47
 Subventionen: Grundsätze
 1
@@ -727,13 +727,6 @@ der für die Festlegung der Zuständigkeit berücksichtigte Subventionsbetrag
 den Anteil des Staates und die Beträge, die er vom Bund erhält. Bei
 Projekten, die nicht Bestandteil einer Programmvereinbarung sind, ist allein
 die Höhe der staatlichen Subventionen massgebend.
-
-15
-
-812.1
-
-Gewässergesetz
-
 Art. 48
 
 Zusätzliche Subventionen – Wild- und Gebirgsbäche sowie Bodenverbesserungsarbeiten
@@ -741,7 +734,17 @@ Zusätzliche Subventionen – Wild- und Gebirgsbäche sowie Bodenverbesserungsar
 Für Ausbau- und Instandsetzungsarbeiten kann eine zusätzliche Subvention
 gewährt werden:
 a) bei Wild- oder Gebirgsbächen;
-b) beim Erwerb und Aufteilen von Grundstücken im Rahmen eines Bodenverbesserungsprojekts.
+
+15
+
+812.1
+
+Gewässergesetz
+
+b)
+
+beim Erwerb und Aufteilen von Grundstücken im Rahmen eines Bodenverbesserungsprojekts.
+
 Art. 49
 
 Zusätzliche Subventionen – Revitalisierungs- und Unterhaltsarbeiten
@@ -769,6 +772,17 @@ In Fällen höherer Gewalt kann der Staatsrat für die Finanzierung der dringlic
 2
 Der Vorschuss darf den voraussichtlichen Betrag der kantonalen Subvention
 nicht überschreiten.
+5.3
+
+…
+
+Art. 53
+
+…
+
+Art. 54
+
+…
 
 16
 
@@ -776,56 +790,34 @@ nicht überschreiten.
 
 Gewässergesetz
 
-5.3 Bauwerke für die konzessionierte Schifffahrt
-Art. 53
-Kosten
-1
-Die Erstellungskosten der Bauwerke für die konzessionierte Schifffahrt
-(Art. 37) werden von der Gemeinde getragen.
-2
-Stellt ein Hafen oder ein Anlegeplatz für andere Gemeinden oder Dritte
-einen besonderen Vorteil dar, so wird eine finanzielle Beteiligung verlangt.
-Diese Beteiligung wird aufgrund der entstehenden Vorteile festgelegt. Der
-Perimeter und die anwendbaren Kriterien werden im Ausführungsreglement
-geregelt.
-Art. 54
-Subventionen
-1
-Der Staat kann die Bau-, Erneuerungs- und Instandsetzungsarbeiten subventionieren. Der Beitragssatz wird durch das Ausführungsreglement festgesetzt.
 6
 
 Vollzug
 
 Art. 55
-
-Interventionskosten im Fall einer nachteiligen Einwirkung auf
-die Gewässer
+Einsatzkosten bei nachteiliger Einwirkung
 1
-Die Kosten für eine Massnahme, die wegen einer nachteiligen Einwirkung
-nötig wurde, werden von der Verursacherin oder vom Verursacher getragen
-(Art. 59 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz).
+Die Kosten von Einsätzen, die aufgrund einer nachteiligen Einwirkung erfolgen (Art. 59 des Bundesgesetzes über den Umweltschutz und Art. 54 des
+Bundesgesetzes über den Schutz der Gewässer), werden der Person auferlegt,
+die den Einsatz verursacht hat (die Störerin oder der Störer).
 2
 Bei mehreren Verursacherinnen und Verursachern werden die Kosten im
 Verhältnis ihrer Verantwortung aufgeteilt.
 3
-Sind die Verursacherinnen und Verursacher unbekannt oder zahlungsunfähig, so werden die Kosten je zur Hälfte vom Staat und von der Gemeinde getragen, auf deren Gebiet der Schaden verursacht wurde.
+…
 4
 Das Vorschuss- und Inkassoverfahren wird im Ausführungsreglement näher
 geregelt.
 5
 Die Kosten werden auf der Basis des vom Staatsrat festgelegten Tarifs berechnet.
+6
+Die Einsatzkosten der Feuerwehr werden in der Gesetzgebung über die
+Brandbekämpfung und die Hilfeleistungen geregelt.
 Art. 56
 Gesetzliches Grundpfandrecht
 1
 Die in diesem Gesetz oder einem Gemeindereglement vorgesehenen Gebühren, Abgaben, Steuern, Beiträge und Kosten werden durch ein gesetzliches
 Grundpfandrecht sichergestellt (Art. 73 EGZGB).
-
-17
-
-812.1
-
-Gewässergesetz
-
 Art. 57
 Gebühren
 1
@@ -842,6 +834,13 @@ der zuständigen Dienststelle zur Verfügung gestellt. Werden diese Daten
 elektronisch verarbeitet, so können sie über ein elektronisches Abrufverfahren zur Verfügung gestellt werden.
 2
 Im Ausführungsreglement wird festgelegt, welche Daten zur Verfügung gestellt und welche Instanzen mit der Übermittlung beauftragt werden.
+
+17
+
+812.1
+
+Gewässergesetz
+
 Art. 59
 Enteignung
 1
@@ -863,13 +862,6 @@ a) der Verband Schweizer Abwasser- und Gewässerschutzfachleute
 b) der Schweizerische Ingenieur- und Architektenverein (SIA).
 3
 Es kann die Ausarbeitung von Richtlinien und Empfehlungen der zuständigen Dienststelle übertragen.
-
-18
-
-812.1
-
-Gewässergesetz
-
 7 Strafbestimmungen
 Art. 61
 1
@@ -882,7 +874,15 @@ oder Seen nötig sind, nicht ausführt (Art. 27 Abs. 4);
 d) gegen Verbote der Wasserbaupolizei verstösst (Art. 34);
 e) ohne Bewilligung Material aus öffentlichen Gewässern gewinnt (Art.
 36 Abs. 1);
+
+18
+
+812.1
+
+Gewässergesetz
+
 f)
+
 einer Verfügung, in der er oder sie unter Hinweis auf die Strafandrohung dieses Artikels zur Umsetzung dieses Gesetzes aufgefordert wird,
 zuwiderhandelt.
 2
@@ -894,9 +894,8 @@ Die Strafbestimmungen des Bundesrechts bleiben vorbehalten.
 Übergangs- und Schlussbestimmungen
 
 Art. 62
-
 Fristen
-
+1
 Die kantonale Planung (Art. 3) muss innert 4 Jahren nach dem Inkrafttreten
 dieses Gesetzes erstellt werden; innerhalb derselben Frist legt der Staatsrat
 die Perimeter der Einzugsgebiete fest und müssen sich die Gemeinden gemäss Artikel 9 Abs. 2 zusammenschliessen.
@@ -913,14 +912,6 @@ Der Plan und das Reglement der Grundwasserschutzzonen (Art. 17) müssen
 innert 3 Jahren nach dem Inkrafttreten dieses Gesetzes erstellt werden. Im
 Unterlassungsfall lässt die Direktion diese Arbeiten auf Kosten der Inhaberin
 oder des Inhabers ausführen.
-1
-
-19
-
-812.1
-
-Gewässergesetz
-
 Art. 63
 Subventionen
 1
@@ -936,7 +927,13 @@ Wasserbauunternehmen
 Die nach bisherigem Recht bestehenden Wasserbauunternehmen müssen
 aufgelöst oder in Gemeindeverbände umgewandelt werden. Ihre Rechte und
 Pflichten werden von den betroffenen Gemeinden übernommen.
-2
+
+19
+
+812.1
+
+Gewässergesetz
+
 Wasserbauunternehmen, die wichtige Wasserbauarbeiten durchführen, werden nach Abschluss dieser Arbeiten aufgelöst.
 3
 In jedem Fall werden die Wasserbauunternehmen 10 Jahre nach dem Inkrafttreten dieses Gesetzes aufgelöst.
@@ -944,6 +941,8 @@ In jedem Fall werden die Wasserbauunternehmen 10 Jahre nach dem Inkrafttreten di
 Der Staatsrat kann nach Anhörung der betroffenen Gemeinden die Auflösung von Wasserbauunternehmen aus wichtigen Gründen und für einen begrenzten Zeitraum aufschieben. Der Staatsrat kann seinen Entscheid rückwirkend auf den 1. Januar 2021 gelten lassen.
 4
 Die Gemeinden können diese Aufgaben im Rahmen eines Gemeindeverbands übernehmen, wenn das Wasserbauunternehmen für ein gemeindeübergreifendes Gebiet zuständig war. Die Tabelle der Beitragssätze des Wasserbauunternehmens bleibt auch für den Gemeindeverband gültig. Das Reglement regelt die Beiträge der Eigentümerschaft.
+2
+
 Art. 65
 Änderung bisherigen Rechts – Anwendung des Zivilgesetzbuchs
 1
@@ -955,13 +954,6 @@ Art. 66
 Das Raumplanungs- und Baugesetz vom 2. Dezember 2008 (RPBG) (SGF
 710.1) wird wie folgt geändert:
 ...
-
-20
-
-812.1
-
-Gewässergesetz
-
 Art. 67
 Änderung bisherigen Rechts – Öffentliche Sachen
 1
@@ -981,11 +973,21 @@ Folgende Erlasse werden aufgehoben:
 a) das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom 8.
 Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung
 (SGF 812.1);
-b) das Gesetz vom 26. November 1975 über den Wasserbau (SGF
+20
+
+812.1
+
+Gewässergesetz
+
+b)
+c)
+
+das Gesetz vom 26. November 1975 über den Wasserbau (SGF
 743.0.1);
-c) das Dekret vom 4. November 1976 über die Anwendung von Artikel 42
+das Dekret vom 4. November 1976 über die Anwendung von Artikel 42
 des Gesetzes vom 26. November 1975 über den Wasserbau (SGF
 743.0.14).
+
 Art. 70
 Inkrafttreten und Referendum
 1
@@ -1013,6 +1015,18 @@ Beschluss
 08.09.2011
 10.02.2012
 04.02.2020
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 14.10.2022
 14.10.2022
 14.10.2022
@@ -1025,6 +1039,18 @@ Art. 61
 Art. 56
 Art. 56
 Art. 42 Abs. 1, a)
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 3
+Art. 55 Abs. 6
+Abschnitt 4.3
+Art. 37
+Abschnitt 5.3
+Art. 53
+Art. 54
 Art. 45 Abs. 3
 Art. 47 Abs. 3a
 Art. 47 Abs. 4
@@ -1037,6 +1063,18 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -1049,6 +1087,18 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.03.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.12.2022
 01.12.2022
 01.12.2022
@@ -1061,6 +1111,18 @@ Quelle (ASF seit 2002)
 2011_107
 2012_016
 2020_015
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 2022_109
 2022_109
 2022_109
@@ -1069,63 +1131,136 @@ Quelle (ASF seit 2002)
 
 Inkrafttreten
 01.01.2011
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.03.2020
 01.12.2022
 01.12.2022
 01.12.2022
 01.12.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2012
 01.01.2013
 01.01.2011
-01.12.2022
 
 Quelle (ASF seit 2002)
 2010_004
+2021_044
+2021_044
+2021_044
+2021_147
+2021_147
 2020_015
 2022_109
 2022_109
 2022_109
 2022_109
+2021_147
+2021_147
+2021_147
+2021_044
+2021_044
+2021_044
+2021_044
 2011_107
 2012_016
 2010_066
-2022_109
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Abschnitt 4.3
+Art. 37
 Art. 42 Abs. 1, a)
 Art. 45 Abs. 3
 Art. 47 Abs. 3a
 Art. 47 Abs. 4
 Art. 47a
+Abschnitt 5.3
+Art. 53
+Art. 54
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 3
+Art. 55 Abs. 6
 Art. 56
 Art. 56
 Art. 61
-Art. 64 Abs. 3a
 
 Änderungstyp
 Grunderlass
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
 geändert
-geändert
-geändert
+aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 
 Beschluss
 18.12.2009
+26.03.2021
+26.03.2021
+26.03.2021
+05.11.2021
+05.11.2021
 04.02.2020
 14.10.2022
 14.10.2022
 14.10.2022
 14.10.2022
+05.11.2021
+05.11.2021
+05.11.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 08.09.2011
 10.02.2012
 31.05.2010
-14.10.2022
 
 22
+
+812.1
+
+Gewässergesetz
+Berührtes Element
+Art. 64 Abs. 3a
+
+Änderungstyp
+eingefügt
+
+Beschluss
+14.10.2022
+
+23
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.12.2022
+2022_109

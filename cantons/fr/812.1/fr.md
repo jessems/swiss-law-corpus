@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223494/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Loi sur les eaux (LCEaux)
-du 18.12.2009 (version entrée en vigueur le 01.12.2022)
+du 18.12.2009 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
@@ -322,11 +322,14 @@ LEaux).
 Aucune nouvelle zone d'activité ne peut être créée dans un périmètre de protection des eaux souterraines.
 Art. 21
 
-Intervention en cas d'accident et police de la protection des eaux
-(art. 49 LEaux)
+Intervention en cas de pollution environnementale et police de la
+protection des eaux (art. 49 LEaux)
 1
-L'intervention en cas d'accident par hydrocarbures ou autres substances polluantes et la police de la protection des eaux sont assurées par les organismes
-désignés par le règlement d'exécution. Celui-ci fixe les modalités d'intervention.
+L'intervention en cas de pollution environnementale et la police de la protection des eaux sont assurées par les organismes désignés par le règlement
+d'exécution. La législation sur la défense incendie et les secours est réservée.
+2
+L'intervention couvre les atteintes nuisibles au sens de la loi fédérale sur la
+protection des eaux. Elle couvre en outre toutes les atteintes à l'environnement au sens de la loi fédérale sur la protection de l'environnement.
 4
 4.1
 
@@ -345,12 +348,10 @@ Art. 23
 Revitalisation
 1
 Les mesures de revitalisation consistent notamment à:
-a) laisser libre de toute intervention le tracé encore naturel ou proche de
-l'état naturel des cours d'eau;
-b)
+a)
 
-protéger les tronçons de cours d'eau dont le tracé est encore naturel ou
-proche de l'état naturel;
+laisser libre de toute intervention le tracé encore naturel ou proche de
+l'état naturel des cours d'eau;
 
 7
 
@@ -358,10 +359,13 @@ proche de l'état naturel;
 
 Eaux – L
 
+b)
 c)
 
 d)
 
+protéger les tronçons de cours d'eau dont le tracé est encore naturel ou
+proche de l'état naturel;
 reconstituer les conditions permettant aux cours d'eau de s'écouler dans
 un tracé naturel et de retrouver des biotopes proches de l'état naturel,
 chaque fois que cela est techniquement possible et économiquement
@@ -400,11 +404,6 @@ dans l'espace minimal nécessaire.
 7
 Des aménagements extérieurs légers sont permis entre l'espace minimal nécessaire et la distance de construction à la condition que la circulation puisse
 s'y effectuer librement.
-Art. 26
-Service d'alerte
-1
-Les communes exposées à un danger organisent un service d'alerte pour assurer la sécurité des personnes et des biens importants face aux dangers de
-l'eau (art. 24 OACE).
 
 8
 
@@ -412,6 +411,11 @@ l'eau (art. 24 OACE).
 
 Eaux – L
 
+Art. 26
+Service d'alerte
+1
+Les communes exposées à un danger organisent un service d'alerte pour assurer la sécurité des personnes et des biens importants face aux dangers de
+l'eau (art. 24 OACE).
 Art. 27
 Travaux – Exécution
 1
@@ -449,20 +453,19 @@ Travaux – Utilisation du fonds d'autrui
 1
 Les propriétaires des fonds riverains et autres personnes intéressées sont tenus de laisser leur fonds disponible, dans la mesure où les travaux l'exigent,
 notamment pour l'acheminement, l'enlèvement et le dépôt provisoire de matériaux.
-2
-En cas de litige, la Direction statue, après avoir entendu les parties.
-3
-A la fin des travaux, les lieux sont rétablis autant que possible dans leur état
-primitif.
-
 9
 
 812.1
 
 Eaux – L
 
-Les personnes lésées peuvent requérir, dans les six mois dès la fin des travaux sur le fonds concerné, la réparation de leur dommage. A défaut d'entente, l'indemnité est fixée par le ou la juge de l'expropriation.
+En cas de litige, la Direction statue, après avoir entendu les parties.
+A la fin des travaux, les lieux sont rétablis autant que possible dans leur état
+primitif.
 4
+Les personnes lésées peuvent requérir, dans les six mois dès la fin des travaux sur le fonds concerné, la réparation de leur dommage. A défaut d'entente, l'indemnité est fixée par le ou la juge de l'expropriation.
+2
+3
 
 Art. 32
 Acquisition de terrain – Forme
@@ -499,14 +502,17 @@ c) de dégrader les rives et de nuire à la végétation riveraine;
 d) de circuler au moyen d'un véhicule sur la berge ou dans le lit d'un cours
 d'eau lorsque ce fait n'est pas nécessaire à son aménagement ou à son
 entretien;
-e) d'entraver ou de gêner la navigation et le libre passage sur le domaine
-public par des travaux ou de quelque façon que ce soit.
 
 10
 
 812.1
 
 Eaux – L
+
+e)
+
+d'entraver ou de gêner la navigation et le libre passage sur le domaine
+public par des travaux ou de quelque façon que ce soit.
 
 Art. 35
 Mesures d'intervention
@@ -551,22 +557,13 @@ Eaux – L
 
 4.3
 
-Ouvrages pour la navigation concessionnée
+…
 
 Art. 37
-Obligation de construire et de conserver
-1
-L'obligation de construire, de reconstruire et de conserver les ports et débarcadères utilisés par les bateaux d'une entreprise de navigation concessionnée
-incombe à la commune du lieu de situation du port.
-2
-Les môles, digues, ouvrages et travaux destinés à assurer le maintien de la
-navigabilité des voies d'eau sont assimilés aux ports.
-3
-Les conventions intercantonales concernant la reconstruction et la conservation des ouvrages de la IIe correction des eaux du Jura sont réservées.
-4
-La législation fédérale sur la navigation intérieure est réservée.
 5
 5.1
+
+…
 
 Financement
 Protection des eaux et ressources en eau
@@ -591,16 +588,7 @@ b) la constitution des structures nécessaires à la gestion du plan directeur
 de bassin versant;
 c) la formation de personnel spécialisé chargé de la gestion des eaux (au
 niveau intercommunal, communal ou industriel);
-
-12
-
-812.1
-
-Eaux – L
-
-d)
-
-les campagnes de mesures destinées à vérifier dans les eaux l'efficacité
+d) les campagnes de mesures destinées à vérifier dans les eaux l'efficacité
 des mesures de protection réalisées selon le plan directeur de bassin
 versant.
 2
@@ -608,6 +596,13 @@ Elles peuvent créer à cet effet un fonds alimenté par une redevance maximale 
 3
 La redevance est prélevée auprès des consommateurs et consommatrices
 d'eau potable.
+
+12
+
+812.1
+
+Eaux – L
+
 Art. 40
 Taxes communales – Principe
 1
@@ -636,13 +631,6 @@ charge financière excessive.
 4
 Pour les fonds non construits mais raccordables, une charge de préférence,
 correspondant au maximum à 70 % de la taxe de raccordement, est perçue.
-
-13
-
-812.1
-
-Eaux – L
-
 Art. 42
 Taxes communales – Taxe de base annuelle
 1
@@ -654,13 +642,21 @@ b) les coûts pour les installations d'évacuation et d'épuration des eaux
 2
 Pour les installations d'évacuation et d'épuration des eaux existantes, elle est
 calculée en fonction de leur durée de vie et de leur valeur actuelle de remplacement fondées sur le PGEE.
-3
+
+13
+
+812.1
+
+Eaux – L
+
 Pour les installations d'évacuation et d'épuration des eaux à réaliser, elle est
 calculée sur la base de la planification prévue par le PGEE, de manière à permettre une couverture des coûts de construction.
 4
 Elle est destinée exclusivement à couvrir les charges prévues à l'alinéa 1 et
 correspond au moins à 60 % de la somme des valeurs définies aux alinéas 2
 et 3.
+3
+
 Art. 43
 Taxes communales – Taxe d'exploitation
 1
@@ -687,13 +683,6 @@ aux tiers concernés.
 3
 Le coût des travaux prévus à l'article 27 al. 3 et 4 est à la charge de ceux à
 qui en incombe l'exécution.
-
-14
-
-812.1
-
-Eaux – L
-
 Art. 46
 Participation de tiers
 1
@@ -706,6 +695,13 @@ c) sont nécessités par une modification du régime d'écoulement résultant
 d'un terrain, d'une construction ou d'une installation.
 2
 La procédure fixée aux articles 102 et 103 LATeC est applicable par analogie.
+
+14
+
+812.1
+
+Eaux – L
+
 Art. 47
 Subventions: principes
 1
@@ -733,18 +729,10 @@ l'Etat, les décisions sur l'octroi et le montant des subventions sont de la com
 2
 Le Conseil d'Etat peut déléguer à la Direction la compétence d'octroyer des
 subventions jusqu'à 500'000 francs.
-
-15
-
-812.1
-
-Eaux – L
-
+3
 Pour les projets intégrés aux conventions-programmes, le montant de la subvention considéré pour définir les compétences d'octroi comprend la part de
 l'Etat et les montants qu'il reçoit de la Confédération. Pour les projets hors
 conventions-programmes, seul le montant de la subvention de l'Etat est considéré.
-3
-
 Art. 48
 
 Subventions complémentaires – en montagne ou lors de travaux
@@ -754,6 +742,13 @@ Une subvention complémentaire peut être accordée pour les travaux d'aménagem
 a) lorsqu'ils concernent des torrents ou des cours d'eau en montagne;
 b) lorsque les terrains sont acquis et répartis dans le cadre d'un projet
 d'améliorations foncières.
+
+15
+
+812.1
+
+Eaux – L
+
 Art. 49
 
 Subventions complémentaires – pour les travaux de revitalisation
@@ -782,6 +777,19 @@ Travaux urgents
 1
 En cas de force majeure, le Conseil d'Etat peut octroyer une avance de fonds
 pour le financement des travaux urgents.
+2
+Cette aide financière ne doit pas excéder le montant de la subvention cantonale prévisible.
+5.3
+
+…
+
+Art. 53
+
+…
+
+Art. 54
+
+…
 
 16
 
@@ -789,58 +797,31 @@ pour le financement des travaux urgents.
 
 Eaux – L
 
-Cette aide financière ne doit pas excéder le montant de la subvention cantonale prévisible.
-2
-
-5.3
-
-Ouvrages pour la navigation concessionnée
-
-Art. 53
-Coût
-1
-Le coût des travaux des ouvrages pour la navigation concessionnée (art. 37)
-est à la charge de la commune.
-2
-Lorsqu'un port ou débarcadère représente un avantage particulier pour
-d'autres communes ou des tiers, une participation financière est exigée. Cette
-participation est fixée selon le degré d'intérêt. Le règlement d'exécution définit le périmètre et les critères applicables.
-Art. 54
-Subvention
-1
-L'Etat peut subventionner les travaux de construction, de reconstruction et
-de réfection. Le taux est fixé par le règlement d'exécution.
 6 Exécution
 Art. 55
-Frais d'intervention en cas d'atteinte nuisible aux eaux
+Frais d'intervention en cas d'atteinte nuisible
 1
-Les frais d'intervention résultant d'une atteinte nuisible (art. 59 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement) sont mis à la
-charge de celui ou celle qui a provoqué l'intervention (le perturbateur ou la
-perturbatrice).
+Les frais d'intervention résultant d'une atteinte nuisible (art. 59 de la loi fédérale sur la protection de l'environnement et art. 54 de la loi fédérale sur la
+protection des eaux) sont mis à la charge de celui ou celle qui a provoqué l'intervention (le perturbateur ou la perturbatrice).
 2
 Lorsqu'il y a plusieurs perturbateurs ou perturbatrices, les frais sont répartis
 dans une proportion correspondant à la part de responsabilité de chacun ou
 chacune.
 3
-Lorsque le perturbateur ou la perturbatrice est inconnu-e ou insolvable, les
-frais sont pris en charge à parts égales par l'Etat et par la commune sur le territoire de laquelle l'atteinte a été causée.
+…
 4
 La procédure d'avance de frais et de recouvrement est précisée dans le règlement d'exécution.
 5
 Les frais sont calculés sur la base du tarif fixé par le Conseil d'Etat.
+6
+Les frais d'intervention des sapeurs-pompiers sont réglés dans la législation
+sur la défense incendie et les secours.
 Art. 56
 Hypothèque légale
 1
 Les taxes, redevances, impôts, contributions et frais prévus par la présente
 loi ou par un règlement communal sont garantis par une hypothèque légale
 (art. 73 LACC).
-
-17
-
-812.1
-
-Eaux – L
-
 Art. 57
 Emoluments
 1
@@ -859,6 +840,13 @@ moyen d'une procédure d'appel électronique.
 2
 Le règlement d'exécution précise notamment les données accessibles ainsi
 que les instances chargées de leur transmission.
+
+17
+
+812.1
+
+Eaux – L
+
 Art. 59
 Expropriation
 1
@@ -880,13 +868,6 @@ b) la Société suisse des ingénieurs et architectes (SIA).
 3
 Il peut déléguer l'édiction de directives ou recommandations au service
 compétent.
-
-18
-
-812.1
-
-Eaux – L
-
 7
 
 Dispositions pénales
@@ -907,10 +888,16 @@ communiquée sous commination des peines prévues par le présent article.
 2
 La poursuite et le jugement des infractions ont lieu conformément à la loi
 sur la justice.
+18
+
+812.1
+
+Eaux – L
 3
-Les dispositions pénales fédérales sont réservées.
+
 8
 
+Les dispositions pénales fédérales sont réservées.
 Dispositions transitoires et finales
 
 Art. 62
@@ -933,13 +920,6 @@ Le plan et le règlement des zones de protection des eaux souterraines (art.
 17) doivent être établis dans le délai de trois ans dès l'entrée en vigueur de la
 présente loi. Passé ce délai, la Direction les établit aux frais du détenteur ou
 de la détentrice.
-
-19
-
-812.1
-
-Eaux – L
-
 Art. 63
 Subventions
 1
@@ -961,7 +941,13 @@ Les entreprises d'endiguement qui mènent d'importants travaux d'aménagement se
 3
 Dans tous les cas, les entreprises d'endiguement sont dissoutes de plein droit
 dix ans après l'entrée en vigueur de la présente loi.
-3a
+
+19
+
+812.1
+
+Eaux – L
+
 Après consultation des communes concernées, le Conseil d'Etat peut prolonger l'existence des entreprises d'endiguement pour de justes motifs et pour
 une période limitée. Le Conseil d'Etat peut donner à sa décision un effet rétroactif au 1er janvier 2021.
 4
@@ -969,6 +955,8 @@ Les communes peuvent reprendre ces tâches dans le cadre d'une association
 intercommunale lorsque l'entreprise d'endiguement concernait un périmètre
 intercommunal. Le tableau des taux de contributions de l'entreprise d'endiguement reste valable pour l'association intercommunale. Le règlement fixe
 les modalités concernant les contributions des propriétaires.
+3a
+
 Art. 65
 Modifications – Application du code civil
 1
@@ -979,13 +967,6 @@ Modifications – Aménagement du territoire et constructions
 1
 La loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC) (RSF 710.1) est modifiée comme il suit:
 ...
-
-20
-
-812.1
-
-Eaux – L
-
 Art. 67
 Modifications – Domaine public
 1
@@ -1006,6 +987,13 @@ sur la protection des eaux contre la pollution (RSF 812.1);
 b) la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.1);
 c) le décret du 4 novembre 1976 relatif à l'application de l'article 42 de la
 loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.14).
+
+20
+
+812.1
+
+Eaux – L
+
 Art. 70
 Entrée en vigueur et referendum
 1
@@ -1037,6 +1025,18 @@ Elément touché
 08.09.2011
 10.02.2012
 04.02.2020
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 14.10.2022
 14.10.2022
 14.10.2022
@@ -1048,6 +1048,18 @@ Art. 61
 Art. 56
 Art. 56
 Art. 42 al. 1, a)
+Art. 21
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 55
+Art. 55 al. 1
+Art. 55 al. 3
+Art. 55 al. 6
+Section 4.3
+Art. 37
+Section 5.3
+Art. 53
+Art. 54
 Art. 45 al. 3
 Art. 47 al. 3a
 Art. 47 al. 4
@@ -1061,6 +1073,18 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 introduit
 abrogé
@@ -1074,6 +1098,18 @@ vigueur
 01.01.2012
 01.01.2013
 01.03.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.12.2022
 01.12.2022
 01.12.2022
@@ -1085,15 +1121,24 @@ Source (ROF depuis 2002)
 Entrée en
 vigueur
 01.01.2011
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.03.2020
 01.12.2022
 01.12.2022
 01.12.2022
 01.12.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2012
-01.01.2013
-01.01.2011
-01.12.2022
 
 Source (ROF depuis 2002)
 
@@ -1102,6 +1147,18 @@ Source (ROF depuis 2002)
 2011_107
 2012_016
 2020_015
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 2022_109
 2022_109
 2022_109
@@ -1111,50 +1168,118 @@ Source (ROF depuis 2002)
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 21
+Art. 21 al. 1
+Art. 21 al. 2
+Section 4.3
+Art. 37
 Art. 42 al. 1, a)
 Art. 45 al. 3
 Art. 47 al. 3a
 Art. 47 al. 4
 Art. 47a
+Section 5.3
+Art. 53
+Art. 54
+Art. 55
+Art. 55 al. 1
+Art. 55 al. 3
+Art. 55 al. 6
 Art. 56
+
+Type de
+modification
+acte de base
+titre modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+introduit
+modifié
+
+Adoption
+18.12.2009
+26.03.2021
+26.03.2021
+26.03.2021
+05.11.2021
+05.11.2021
+04.02.2020
+14.10.2022
+14.10.2022
+14.10.2022
+14.10.2022
+05.11.2021
+05.11.2021
+05.11.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+08.09.2011
+
+22
+
+2010_004
+2021_044
+2021_044
+2021_044
+2021_147
+2021_147
+2020_015
+2022_109
+2022_109
+2022_109
+2022_109
+2021_147
+2021_147
+2021_147
+2021_044
+2021_044
+2021_044
+2021_044
+2011_107
+
+812.1
+
+Eaux – L
+Elément touché
 Art. 56
 Art. 61
 Art. 64 al. 3a
 
 Type de
 modification
-acte de base
-modifié
-modifié
-introduit
-abrogé
-introduit
-modifié
 modifié
 modifié
 introduit
 
 Adoption
-18.12.2009
-04.02.2020
-14.10.2022
-14.10.2022
-14.10.2022
-14.10.2022
-08.09.2011
 10.02.2012
 31.05.2010
 14.10.2022
 
-22
+23
 
-2010_004
-2020_015
-2022_109
-2022_109
-2022_109
-2022_109
-2011_107
+Entrée en
+vigueur
+01.01.2013
+01.01.2011
+01.12.2022
+
+Source (ROF depuis 2002)
 2012_016
 2010_066
 2022_109
