@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/3071/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/3265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schulung von Kindern und Jugendlichen mit Behinderungen 
 
 (VSBF)
 
-Vom 08.11.2006 (Stand 01.01.2022)
+Vom 08.11.2006 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### § 7 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung, einer tiefgreifenden Entwicklungsstörung oder einer erheblichen kognitiven Beeinträchtigung erfolgt die Unterstützung durch behinderungsspezifische Beratung und Begleitung gemäss den §§ 27 und 35. \*
+<sup>1</sup> Für Kinder und Jugendliche mit einer Behinderung gemäss § 2a erfolgt die Unterstützung durch behinderungsspezifische Beratung und Begleitung gemäss den §§ 27 und 35. \*
 
 <sup>2</sup> … \*
 
@@ -266,11 +266,11 @@ beschliesst:
 
 ###### § 27 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung, einer tiefgreifenden Entwicklungsstörung oder einer erheblichen kognitiven Beeinträchtigung umfasst \*
+<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer Behinderung gemäss § 2a umfasst \*
 
 - a) Abklärungen und Kontrollen,
 - b) fachliche Beratung und Begleitung der Kinder und Jugendlichen,
-- c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern,
+- c) \* fachliche Beratung und Anleitung von Lehrpersonen, Assistenzpersonen der Volksschule, Fachpersonen und Eltern,
 - d) \* Betreuung während des Unterrichts.
 
 ## 4.2. Aufnahme, Zuweisung und Durchführung
@@ -592,6 +592,9 @@ Dr. Grünenfelder
 | 07.04.2021 | 01.01.2022 | § 37 Abs. 1 | geändert | 2021/12-18 |
 | 07.04.2021 | 01.01.2022 | § 37 Abs. 2 | geändert | 2021/12-18 |
 | 07.04.2021 | 01.01.2022 | § 37 Abs. 3 | geändert | 2021/12-18 |
+| 26.10.2022 | 01.01.2023 | § 7 Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 27 Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 27 Abs. 1, lit. c) | geändert | 2022/18-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -675,6 +678,7 @@ Dr. Grünenfelder
 | § 6a | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
 | § 7 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 7 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 7 Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 7 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 7 Abs. 2 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 8 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
@@ -728,6 +732,8 @@ Dr. Grünenfelder
 | § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 27 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 27 Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 27 Abs. 1, lit. c) | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 27 Abs. 1, lit. d) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 28 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 28 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
