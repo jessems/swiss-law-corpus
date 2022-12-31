@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinance of 12 November 1997 on the Incentive Tax on Volatile Organic Compounds (OVOC)"
 short: "OVOC"
 lang: "en"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-en-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20230101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Incentive Tax on Volatile Organic Compounds
 
 (OVOC)
 
-of 12 November 1997 (Status as of 1 June 2022)
+of 12 November 1997 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -37,7 +37,7 @@ For the purpose of this Ordinance, volatile organic compounds (VOCs) are organic
 The following are liable for tax:
 
 - a. VOCs on the positive list of substances (Annex 1);
-- b. VOCs according to letter a that are contained in products mentioned in the positive list of products (Annex 2).
+- b. VOCs in accordance with letter a that are contained in imported mixtures and products mentioned in the positive list of products (Annex 2).
 
 ###### Art. 3 Application of customs legislation
 
@@ -54,39 +54,40 @@ Customs legislation applies by analogy to the levying and refund of the tax, and
 The FOEN:
 
 - a. implements the provisions on the distribution of the tax revenue (Art. 23–23*b*);
-- b. supports the Directorate General of Customs in implementing the tax exemption provisions in cases of measures taken to reduce emissions (Art. 9–9*h*);
+- b.[^3] …
 - c. evaluates the effect on air quality of the tax and the exemption from tax in cases of measures taken to reduce emissions and publishes the results regularly.
 
-<sup>3</sup> The Federal Office for Customs and Border Security[^3] shall provide the FOEN with the required documents.
+<sup>3</sup> The Federal Office for Customs and Border Security (FOCBS) shall provide the FOEN with the required documents.[^4]
 
 <sup>4</sup>
 
-The cantons shall support the implementing authorities, unless the Confederation is liable to the tax. In particular, they shall review:
+The cantons shall support the federal implementing authorities, unless the Confederation is liable to the tax. In particular, they shall review:
 
-- a. the measures plans in accordance with Article 9*d* and revisions made to the same (Art. 9*f* and 9*g*);
-- b. the proof in accordance with Article 9*h*;
-- c. the VOC balance sheets in accordance with Article 10;
-- d.[^4] the request for an extension of the deadline in accordance with Article 9*i.*
+- a. *Repealed*
+- b. the verification of the proof in accordance with Article 9*h*;
+- c. the verification of the VOC balance sheets in accordance with Article 10;
+- d. *Repealed*
+- e. the confirmation of the reduction of diffuse emissions in accordance with Article 9*k.*[^5]
 
-<sup>5</sup> The implementing authorities shall together receive 1.5 per cent of the total revenues (gross proceeds) in compensation for the costs they incur.
+<sup>5</sup> The costs incurred by the federal implementing authorities shall be compensated for annually at 4.9 per cent of the revenue (gross revenue less refunds). The amount of the compensation for implementation shall be verified and modified if required.[^6]
 
 <sup>6</sup> In consultation with the Federal Department of Finance, the Federal Department of Environment, Transport, Energy and Communications (DETEC) shall issue regulations on compensatory payments to the cantons for their support in implementing this Ordinance.
 
-###### Art. 5[^5] Commission of experts for the incentive tax on VOCs
+###### Art. 5[^7] Commission of experts for the incentive tax on VOCs
 
-<sup>1</sup> The Federal Council shall establish a commission of experts, on which the Confederation, the cantons and other interested parties are represented, and shall appoint a representative of the FOEN[^6] as president. The commission of experts shall consist of a maximum of twelve members.
+<sup>1</sup> The Federal Council shall establish a commission of experts, on which the Confederation, the cantons and other interested parties are represented, and shall appoint a representative of the FOEN[^8] as president. The commission of experts shall consist of a maximum of twelve members.
 
-<sup>2</sup> The commission of experts shall advise the Confederation and the cantons on matters relating to the incentive tax on VOCs, in particular on the amendment of the Annexes and on the implementation of the exemption from tax in cases of measures taken to reduce emissions.[^7]
+<sup>2</sup> The commission of experts shall advise the Confederation and the cantons on matters relating to the incentive tax on VOCs, in particular on the amendment of the Annexes and on the implementation of the exemption from tax in cases of measures taken to reduce emissions.[^9]
 
 ###### Art. 6 Audits
 
-<sup>1</sup> The implementing authorities may, without prior notice, carry out audits, in particular of persons who are required to pay the tax, and of persons required to prepare a VOC balance sheet or who submit a request for refund.
+<sup>1</sup> The implementing authorities may, without prior notice, carry out audits, in particular of persons who are required to pay the tax, and of persons required to prepare a VOC balance sheet or who submit a request for a refund[^10].
 
 <sup>2</sup> All information and documents necessary for the implementation of this Ordinance must be submitted to the implementing authorities on request.
 
 # Section 3 Tax rate
 
-###### Art. 7[^8]
+###### Art. 7[^11]
 
 The tax rate amounts to 3 Swiss francs per kilogram of VOCs.
 
@@ -98,43 +99,45 @@ The tax rate amounts to 3 Swiss francs per kilogram of VOCs.
 
 VOCs in the following mixtures and products are exempt from tax:
 
-- a. mixtures and products in which the VOC content does not exceed 3 per cent (per cent by weight);
-- b. mixtures and products manufactured in Switzerland that are not on the positive list of products.
+- a. mixtures and products in which the VOC content does not exceed 3 per cent (% by weight);
+- b.[^12] mixtures and products that are not on the positive list of products.
 
-<sup>2</sup> If mixtures and products under paragraph 1 letter a are imported, the tax is not levied.
+<sup>2</sup> …[^13]
 
-<sup>3</sup> If mixtures and products according to paragraph 1 letters a and b are manufactured in Switzerland, the VOCs contained therein are exempted from tax at the request of the manufacturer.
+<sup>3</sup> If mixtures and products in accordance with paragraph 1 letters a and b are manufactured in Switzerland, the VOCs contained therein are exempted from tax at the request[^14] of the manufacturer.
 
-###### Art. 9[^9] Exemption from tax in cases of measures taken to reduce emissions
+###### Art. 9[^15] Exemption from tax in cases of measures taken to reduce emissions
 
-VOCs that are used in stationary installations in terms of Article 2 paragraph 1 and Annex 1 Number 32 of the Ordinance on Air Pollution Control of 16 December 1985[^10] (OAPC) are exempt from the tax if:
+VOCs that are used in stationary installations in terms of Article 2 paragraph 1 and Annex 1 Number 32 of the Ordinance on Air Pollution Control of 16 December 1985[^16] (OAPC) are exempt from the tax if:
 
 - a. the measures taken have resulted in the annual quantity of VOC emissions from these installations being reduced by at least 50 per cent of the VOC emissions quantity allowed for the same rate of production while complying with the preventive emission limits set by Articles 3 and 4 of the OAPC;
 - b. the air purification plant (APP) used therefor is in a good technical condition and is operational for 95 per cent of the operating time; and
 - c. the VOC emissions of the stationary installation that are not processed by the APP (diffuse VOC emissions) are reduced in accordance with Annex 3.
 
-###### Art. 9a[^11] Installation groups
+###### Art. 9a[^17] Installation groups
 
 <sup>1</sup>
 
 Two or more stationary installations may on application be combined as an installation group if:
 
 - a. they are operated by the same person; and
-- b. each installation meets the requirements of the OAPC.[^12]
+- b. each installation meets the requirements of the OAPC.[^18]
 
 <sup>2</sup> An installation group is treated in the same way as a single stationary installation with regard to meeting the exemption requirements set out in Article 9.
 
 <sup>3</sup>
 
-The composition of an installation group may not be changed during the period mentioned in Article 9*c* paragraph 1 letter b. Exempted therefrom are:
+The composition of an installation group may not be changed in the following cases. Exempted therefrom are:
 
 - a. the exclusion of decommissioned stationary installations;
-- b. the subsequent inclusion of newly commissioned stationary installations;
-- c. the subsequent inclusion of stationary installations that already meet the requirements set out in Annex 3.[^13]
+- b. *Repealed*
+- c. the subsequent inclusion of stationary installations that already meet the requirements set out in Annex 3;
+- d. the sale of stationary installations;
+- e. the amendment of Annex 3; only from the date on which the amendment comes into force.[^19]
 
-<sup>4</sup> If laboratories whose VOC emissions are not processed by an APP are included in an installation group, they must meet the requirements set out in Annex 3 from the time of their inclusion.[^14]
+<sup>4</sup> …[^20]
 
-###### Art. 9b[^15] Exceptional events and replacement of the APP
+###### Art. 9b[^21] Exceptional events and replacement of the APP
 
 <sup>1</sup>
 
@@ -152,93 +155,43 @@ If the operational targets for the APP required under Article 9 paragraph 1 lett
 - b. the cantonal authority is informed in advance of the planned downtime of the APP; and
 - c. the replacement work is carried out during the company holidays or at times of low production.
 
-###### Art. 9c[^16] Reduction of diffuse VOC emissions
+###### Art. 9c[^22] Modifications in line with the state of the art
 
-<sup>1</sup>
+<sup>1</sup> DETEC shall modify Annex 3 in line with technical developments after consulting the industries and cantons concerned.
 
-Article 9 paragraph 1 letter c is fulfilled, if:
+<sup>2</sup> The VOC emissions from stationary installations that are no longer reduced in accordance with the requirements of Annex 3 because of modifications pursuant to paragraph 1 remain exempt from the tax provided the installation meets the requirements of Annex 3 once again within three years of the date on which the modification comes into force.
 
-- a. the stationary installation already meets the requirements set out in Annex 3; or
-- b.[^17] the diffuse VOC emissions are reduced in accordance with the measures plan approved by the Directorate General of Customs to the extent that the stationary installation fulfils the requirements set out in Annex 3 by 31 December 2022 (the operating period) at the latest.
+###### Art. 9d–9f [^23]
 
-<sup>2</sup> The DETEC shall revise Annex 3 and the operating period under paragraph 1 letter b every five years after consulting the industries and cantons concerned. In doing so, it shall take account of technical developments.
+###### Art. 9g[^24] Modifications of the stationary installation[^25]
 
-###### Art. 9d[^18] Measures plan
+<sup>1</sup> Modifications of the stationary installation that affect the diffuse VOC emissions must be reported to the cantonal authority immediately.
 
-<sup>1</sup>
+<sup>2</sup> …[^26]
 
-The measures plan under Article 9*c* paragraph 1 letter b shall comprise:
+###### Art. 9h[^27] Proof required for the tax exemption[^28]
 
-- a. information on the extent to which the requirements set out in Annex 3 (target-versus-actual analysis) have been met;
-- b. the planned measures;
-- c. the planned schedule for implementing the measures;
-- d. the emissions reduction potential of each measure.
-
-<sup>2</sup> It must provide that a minimum of half of the planned emissions reductions are met in the first three years of its duration.
-
-###### Art. 9e[^19] Application for approval of the measures plan
-
-<sup>1</sup> The application for approval of the measures plan for an existing stationary installation must be submitted to the cantonal authority by 30 April of the year before the beginning of the tax exemption at the latest.
-
-<sup>2</sup> For a new stationary installation, the application for approval of the measures plan may be submitted to the cantonal authority at any time.
-
-<sup>3</sup> The application must include the measures plan.
-
-<sup>4</sup> Operators of existing stationary installations who must submit a VOC balance sheet under Article 10 must include this with the measures plan.
-
-###### Art. 9f[^20] Revision of the measures plan in the case of measures with equivalent effect
-
-<sup>1</sup> The approved measures plan may be revised on application if one or more measures can be replaced by other measures with at least the equivalent effect.
-
-<sup>2</sup> The application for revision must be submitted to the cantonal authority six months at the latest before the beginning of the financial year in which it is planned to implement the revised measures plan.
-
-###### Art. 9g[^21] Revision of the measures plan in the event of modifications to the stationary installation
-
-<sup>1</sup> Modifications to the stationary installation that affect the diffuse VOC emissions must be reported to the cantonal authority immediately.
-
-<sup>2</sup> If necessary, the measures plan shall be revised.
-
-###### Art. 9h[^22] Proof required for the tax exemption in cases of measures taken to reduce emissions
-
-<sup>1</sup>
-
-Any person who claims a tax exemption under Article 35*a* paragraph 4 EPA must prove each year that the exemption requirements set out in Article 9 have been met. In particular, it must be shown that:
-
-- a. the stationary installation satisfies the requirements set out in Annex 3; or
-- b.[^23] the measures contained in the approved measures plan for the financial year concerned have been implemented on schedule and the stationary installation fulfils the other requirements set out in Annex 3.
+<sup>1</sup> Any person who claims a tax exemption under Article 35*a* paragraph 4 EPA must prove each year that the exemption requirements set out in Article 9 have been met.[^29]
 
 <sup>2</sup> The proof must be submitted at the same time as the VOC balance sheet.
 
 <sup>3</sup> If the proof cannot be provided, the tax exemption ceases to apply to the VOCs used in the stationary installation during the relevant financial year.
 
-###### Art. 9i[^24] Extension of the deadline in hardship cases
+###### Art. 9i[^30]
 
-<sup>1</sup> In response to a request, the Directorate General of Customs may extend the deadlines for implementing the measures in the measures plan in accordance with Article 9*d* until no later than the end of the operating period if the viability of the undertaking in which the installation is operated would through no fault of its own be jeopardised by implementing the measures within the deadline.
+###### Art. 9j[^31] Date of exemption
 
-<sup>2</sup>
+Stationary installations become exempt from the tax from the date that they meet the requirements for an exemption under Article 9.
 
-The request for an extension of the deadline must contain the following information in particular:
+###### Art. 9k[^32] Confirmation of the reduction in diffuse emissions
 
-- a. the fundamental change that has occurred since approval of the measures plan that would jeopardise viability if the measures are implemented within the deadline, and its effects on the undertaking;
-- b. proof that the fundamental change in terms of letter a has occurred through no fault of the undertaking;
-- c. all measures already taken to reduce diffuse VOC emissions in the stationary installation concerned;
-- d. the anticipated costs of each measure to be postponed;
-- e. the schedule for implementing the measures to be postponed.
+<sup>1</sup> In the case of stationary installations, the cantons shall confirm compliance with the requirements of Annex 3 if so requested by the operator.
 
-<sup>3</sup> The Directorate General of Customs may require further information to be provided.
-
-<sup>4</sup> The request must be submitted to the cantonal authority no later than four months before the end of the financial year concerned.
-
-###### Art. 9j[^25] Date of exemption in the case of new stationary installations
-
-New stationary installations that meet the requirements for an exemption under Article 9 become exempt from the tax from the following dates:
-
-- a. if the stationary installation already satisfies the requirements of Annex 3: on coming into operation;
-- b. if the stationary installation does not yet satisfy the requirements of Annex 3: from the financial year following the year in which the application for approval of the measures plan is submitted.
+<sup>2</sup> They shall review the confirmations at least every five years and shall conduct inspections in order to do so.
 
 ###### Art. 10 VOC balance sheet
 
-<sup>1</sup> Any person who claims an exemption from the tax in accordance with Article 35*a* paragraph 3 letter c or paragraph 4 of the EPA or an authorisation to obtain VOCs provisionally exempted from the tax (Art. 21) shall keep VOC accounts and prepare a VOC balance sheet.[^26]
+<sup>1</sup> Any person who claims an exemption from the tax in accordance with Article 35*a* paragraph 3 letter c or paragraph 4 of the EPA or an authorisation to obtain VOCs provisionally exempted from the tax (Art. 21) shall keep VOC accounts and prepare a VOC balance sheet.[^33]
 
 <sup>2</sup>
 
@@ -250,7 +203,7 @@ A VOC balance sheet shall contain:
 - d. quantities eliminated in the enterprise or through an external enterprise, or quantities transformed;
 - e. remaining emissions.
 
-<sup>3</sup> The Directorate General of Customs may request further information.
+<sup>3</sup> The implementing authorities may request further information.[^34]
 
 <sup>4</sup> The VOC balance sheet must be prepared on an official form. The Directorate General of Customs may accept other manners of presentation.
 
@@ -271,7 +224,7 @@ A tax demand is made:
 
 ###### Art. 13 Tax declaration
 
-<sup>1</sup> Manufacturers who place VOCs on the market or use them themselves, as well as persons who supply VOCs wholesale and possess an authorisation to obtain VOCs provisionally exempted from the tax (Art. 21 para. 2) must submit a tax declaration to the Directorate General of Customs by the 25th day of the month following the origin of the tax demand.[^27]
+<sup>1</sup> Manufacturers who place VOCs on the market or use them themselves, as well as persons who supply VOCs wholesale and possess an authorisation to obtain VOCs provisionally exempted from the tax (Art. 21 para. 2) must submit a tax declaration to the Directorate General of Customs by the 25th day of the month following the origin of the tax demand.[^35]
 
 <sup>2</sup> Persons who are required to pay the tax subsequently in accordance with Article 22 paragraph 2 must submit a tax declaration to the cantonal authorities within six months of the end of their financial year.
 
@@ -279,7 +232,7 @@ A tax demand is made:
 
 <sup>4</sup> The declaration serves as a basis for assessing the tax. The relevant authorities reserve the right of review.
 
-<sup>5</sup> Any person who fails to complete the tax declaration in full or to submit it on time shall pay interest on the tax due.[^28]
+<sup>5</sup> Any person who fails to complete the tax declaration in full or to submit it on time shall pay interest on the tax due.[^36]
 
 ###### Art. 14 Calculation of tax
 
@@ -316,53 +269,55 @@ The prescriptive period shall be interrupted:
 
 ###### Art. 18 Requirements for refund
 
-<sup>1</sup> Tax is refunded only if the entitled persons prove that they have used the VOCs in such a way that these are exempt from the tax.[^29]
+<sup>1</sup> Tax is refunded only if the entitled persons prove that they have used the VOCs in such a way that these are exempt from the tax.[^37]
 
-<sup>2</sup> Entitled persons must retain all documents necessary for the justification of a refund for five years after submitting a refund request.
+<sup>2</sup> Entitled persons must retain all documents necessary for the justification of a refund for five years after submitting a request for a refund.
 
-<sup>3</sup> If the refund requested is less than 3000 Swiss francs, it will not be paid. The foregoing does not apply to refunds of at least 300 Swiss francs for the export of VOCs.
+<sup>3</sup> If the requested refund is less than 3000 Swiss francs, it shall not be paid. The foregoing does not apply to refunds of at least 300 Swiss francs for the export of VOCs.
 
-<sup>3bis</sup> Two or more entitled persons may form a group and submit a joint refund request. The payment of the refund shall be made to the representative designated by the group.[^30]
+<sup>3bis</sup> Two or more entitled persons may form a group and submit a joint request for a refund. The payment of the refund shall be made to the representative designated by the group.[^38]
 
-<sup>4</sup> Entitled persons must prove that the tax has been paid.[^31]
+<sup>4</sup> Entitled persons must prove that the tax has been paid.[^39]
 
 <sup>5</sup> Requests for refund may be made only after the end of the financial year unless they concern an export.
 
 ###### Art. 19 Forfeiture of the right to a refund
 
-<sup>1</sup> The right to a refund, unless it concerns an export, shall be forfeited if not claimed within six months of the end of the financial year.
+<sup>1</sup> The right to a refund, unless it concerns an export, must be claimed within six months of the end of the financial year. The FOCBS may on request extend this deadline by 30 days in justified cases.[^40]
 
 <sup>2</sup> The right to a refund expires in all cases two years after the grounds for a refund originated.
 
-###### Art. 20 Application for a refund
+###### Art. 20 Request for a refund
 
 <sup>1</sup>
 
-The application for a refund must be made on an official form and be submitted to:
+The request for a refund must be made on an official form and be submitted to:
 
 - a. the cantonal authorities;
 - b. the Directorate General of Customs, in the case of exported VOCs.
 
 <sup>2</sup>
 
-In the case of exported VOCs, the application must contain:
+In the case of exported VOCs, the request must contain:
 
 - a. the quantity of VOCs exported over a maximum period of twelve months, as declared on the export documents;
 - b. reports on manufacture, samples contained in their original packaging, or other documentation required to assess the quantity of VOCs exported;
-- c. any further information required for the calculation of the refund requested by the Directorate General of Customs.
+- c. any further information required for the calculation of the request for a refunded by the Directorate General of Customs.
 
-# Section 7 Obtaining VOCs provisionally exempt from Tax (Procedure for Formal Commitment)[^32]
+# Section 7 Obtaining VOCs provisionally exempt from Tax (Procedure for Formal Commitment)[^41]
 
-###### Art. 21[^33] Authorisation
+###### Art. 21[^42] Authorisation
 
 <sup>1</sup>
 
-The Directorate General of Customs may authorise persons to acquire VOCs provisionally exempt from tax provided that they undertake:
+The FOCBS may authorise persons to acquire VOCs provisionally exempt from tax provided that they undertake: [^43]
 
-- a. to use or handle at least 50 t of VOCs per annum in such a way that they are not released to the environment; or
-- b. to export at least 50 t of VOCs per annum.[^34]
+- a. to use or handle at least 25t of VOCs per annum in such a way that they are not released to the environment;
+- b. to export at least 25t of VOCs per annum;
+- c.[^44] to process at least 25t of VOCs per annum into mixtures or products in which content does not exceed 3 per cent (% by weight); or
+- d.[^45] to process at least 25t of VOCs per annum into mixtures or products that are not listed on the positive list of products.[^46]
 
-<sup>1a</sup> …[^35]
+<sup>1a</sup> …[^47]
 
 <sup>1bis</sup>
 
@@ -370,13 +325,13 @@ It may also grant this authorisation to persons who use a substance listed in An
 
 - a. this substance amounts to at least 55 per cent of their entire consumption of VOCs;
 - b. they use at least 1 tonne of this substance each year; and
-- c. due to chemical transformation caused by the process for using the substance, on average no more than 2 per cent of the substance is released to the environment.[^36]
+- c. due to chemical transformation caused by the process for using the substance, on average no more than 2 per cent of the substance is released to the environment.[^48]
 
-<sup>2</sup> Authorisation may also be granted to persons who deal wholesale in VOCs and prove average stocks of at least 25 t of VOCs or an annual minimum turnover of 50 t of VOCs.[^37]
+<sup>2</sup> Authorisation may also be granted to persons who deal wholesale in VOCs and prove average stocks of at least 10t of VOCs or an annual minimum turnover of 25 t of VOCs.[^49]
 
 <sup>3</sup> The formal commitment or the proof must be submitted to the Directorate General of Customs.
 
-<sup>4</sup> The Directorate General of Customs shall maintain a public register of persons who have been authorised to acquire provisionally exempted VOCs.[^38]
+<sup>4</sup> The Directorate General of Customs shall maintain a public register of persons who have been authorised to acquire provisionally exempted VOCs.[^50]
 
 ###### Art. 22 Account
 
@@ -384,29 +339,46 @@ It may also grant this authorisation to persons who use a substance listed in An
 
 <sup>2</sup> For VOCs used in such a way that they are not exempt from tax, payments of the tax must be made subsequently.
 
-<sup>3</sup> .…[^39]
+<sup>3</sup> .…[^51]
 
-<sup>4</sup> Documents relating to the procedure for obtaining VOC provisionally exempt from tax must be retained for five years after submission of the VOC balance sheet.[^40]
+<sup>4</sup> Documents relating to the procedure for obtaining VOC provisionally exempt from tax must be retained for five years after submission of the VOC balance sheet.[^52]
 
-###### Art. 22a[^41] Correcting the customs declaration
+###### Art. 22a[^53] Correcting the customs declaration
 
-Any person required to make a customs declaration who applies for a new customs assessment in accordance with Article 34 paragraph 3 of the Customs Act of 18 March 2005[^42] must prove that an authorisation to obtain VOCs provisionally exempt from tax existed at the time of the original customs declaration.
+Any person required to make a customs declaration who applies for a new customs assessment in accordance with Article 34 paragraph 3 of the Customs Act of 18 March 2005[^54] must prove that an authorisation to obtain VOCs provisionally exempt from tax existed at the time of the original customs declaration.
 
-###### Art. 22b[^43] Errors in the submission of VOC balance sheet
+###### Art. 22b[^55] Errors in the submission of VOC balance sheet
 
-<sup>1</sup> If the VOC balance sheet is incomplete or has not been submitted on time, authorisation in accordance with Article 21 shall be suspended for three years from the beginning of the next financial year.
+<sup>1</sup> …[^56]
 
-<sup>2</sup> The Directorate General of Customs shall allow a grace period within which to resubmit a complete VOC balance sheet.
+<sup>2</sup> If the VOC balance sheet is incomplete or has not been submitted on time, the FOCBS shall allow a grace period within which to submit a proper balance sheet.[^57]
 
 <sup>3</sup> Interest shall be charged on the taxes due in accordance with Art. 22 paragraph 2 on the basis of the balance sheet submitted during the grace period. The charging of interest begins on expiry of the submission deadline in accordance with Art. 22 paragraph 1.
 
 <sup>4</sup> If the resubmission deadline in accordance with paragraph 2 expires without resubmission being made, the Directorate General of Customs shall assess the tax due in accordance with due discretion and taking account of outgoings taxed in previous years.
 
+###### Art. 22c[^58] Suspension
+
+<sup>1</sup>
+
+The FOCBS shall suspend authorisation for the procedure for formal commitment, if:
+
+- a. obligations to cooperate are breached, in particular if the VOC balance sheet is not submitted by the extended deadline; or
+- b. the subsequent payment of the tax for the provisionally exempted VOCs appears to be jeopardised.
+
+<sup>2</sup>
+
+Payment shall in particular appear to be jeopardised if:
+
+- a. a credit check indicates that the solvency of the holder of the authorisation is questionable;
+- b. the holder of the authorisation has defaulted in making payment; or
+- c. the holder of the authorisation is not domiciled in Switzerland or is arranging to give up their domicile or place of business or permanent establishment in Switzerland or to be deleted from the Swiss Commercial Register.
+
 # Section 8 Distribution of Revenue from the Tax
 
-###### Art. 23[^44] Principle
+###### Art. 23[^59] Principle
 
-<sup>1</sup> The insurers shall distribute the revenue from the tax to the population as instructed by and under the supervision of the Federal Office.
+<sup>1</sup> The insurers shall, on behalf and under the supervision of the Federal Office, distribute the revenue from the tax under deduction of the implementation costs to the population as instructed.[^60]
 
 <sup>2</sup> The distribution shall be carried out in the next year but one (the year of distribution) based on the annual revenue from the tax obtained in the year of collection.
 
@@ -416,8 +388,8 @@ Any person required to make a customs declaration who applies for a new customs 
 
 The insurers are as follows:
 
-- a. insurers providing mandatory health insurance in accordance with the Federal Act of 18 March 1994[^45] on Health Insurance (HIA);
-- b. the military insurance fund in accordance with the Federal Act of 19 June 1992[^46] on Military Insurance (MIA).
+- a. insurers providing mandatory health insurance in accordance with the Federal Act of 18 March 1994[^61] on Health Insurance (HIA);
+- b. the military insurance fund in accordance with the Federal Act of 19 June 1992[^62] on Military Insurance (MIA).
 
 <sup>5</sup>
 
@@ -426,11 +398,11 @@ The insurers shall distribute the annual revenue in equal parts to all those who
 - a. are required to insure themselves in terms of the HIA or of Article 2 paragraph 1 or 2 MIA; and
 - b. are domiciled or habitually resident in Switzerland.
 
-<sup>6</sup> Persons who are insured for only part of the distribution year shall be entitled to a deduction pro rata temporis.[^47]
+<sup>6</sup> Persons who are insured for only part of the distribution year shall be entitled to a deduction pro rata temporis.[^63]
 
-<sup>7</sup> The insurers shall offset the amounts against the premiums due in the distribution year.[^48]
+<sup>7</sup> The insurers shall offset the amounts against the premiums due in the distribution year.[^64]
 
-###### Art. 23a[^49] Disbursement to the insurers
+###### Art. 23a[^65] Disbursement to the insurers
 
 <sup>1</sup> The annual revenue shall be disbursed to the insurers proportionately by 30 June of each distribution year.
 
@@ -438,7 +410,7 @@ The insurers shall distribute the annual revenue in equal parts to all those who
 
 <sup>3</sup> The difference between the share disbursed and the sum of the amounts actually distributed will in each case be settled in the following year.
 
-###### Art. 23b[^50] Organisation
+###### Art. 23b[^66] Organisation
 
 <sup>1</sup>
 
@@ -447,11 +419,11 @@ Each insurer shall report the following to the Federal Office of Public Health b
 - a. the number of persons that it insures that meet the requirements of Article 23 paragraph 5 as of 1 January of the distribution year;
 - b. the sum actually distributed in the previous year.
 
-<sup>2</sup> The insurers shall inform the insured persons of the amount to be distributed when notifying them of the new premium for the distribution year. In addition, they must send the insured person a factsheet written by the FOEN on the procedure for redistribution.[^51]
+<sup>2</sup> The insurers shall inform the insured persons of the amount to be distributed when notifying them of the new premium for the distribution year. In addition, they must provide the insured persons with a factsheet prepared by the FOEN on the redistribution procedure.[^67]
 
-###### Art. 23c[^52] Compensation for the insurers
+###### Art. 23c[^68] Compensation for the insurers
 
-- [tab] Compensation for the insurers is governed by Article 123 of the CO<sub>2</sub>Ordinance of 30 November 2012[^53].
+- [tab] Compensation for the insurers is governed by Article 123 of the CO<sub>2</sub>Ordinance of 30 November 2012[^69].
 
 # Section 9 Final Provisions
 
@@ -463,9 +435,9 @@ Manufacturers of VOCs must report to the Directorate General of Customs within t
 
 <sup>1</sup> This Ordinance comes into force on 1 January 1998.
 
-<sup>2</sup> The incentive tax shall be levied for the first time on 1 January 2000.[^54]
+<sup>2</sup> The incentive tax shall be levied for the first time on 1 January 2000.[^70]
 
-# Transitional Provision to the Amendment of 27 June 2012[^55]
+# Transitional Provision to the Amendment of 27 June 2012[^71]
 
 Applications for the approval of a measures plan with a view to obtaining a tax exemption for 2013 must be submitted by 30 April 2013 at the latest.
 
@@ -475,11 +447,11 @@ Annex 1
 
 # Positive List of Substances (Volatile Organic Compounds (VOCs) subject to the Tax)
 
-| Customs Tariff No<sup>[^56]</sup> | Substance(s) | CAS No |
+| Customs Tariff No<sup>[^72]</sup> | Substance(s) | CAS No |
 |---|---|---|
 | 2914.1100 | acetone | 67-64-1 |
 | 2707.1090 + 2902.2090 | benzene | 71-43-2 |
-| ex[^57] 2915.3980 | benzyl acetate | 140-11-4 |
+| ex[^73] 2915.3980 | benzyl acetate | 140-11-4 |
 | 2906.2100 | benzyl alcohol (phenylmethanol) | 100-51-6 |
 | ex 2909.1999 | **bis(2-ethoxyethyl) ether** (diethylene glycol diethyl ether, diethyl diglycol) | 112-36-7 |
 | ex 2909.1999 | **bis(2-methoxyethyl) ether** (diethylene glycol dimethyl ether, (dimethyl diglycol) | 111-96-6 |
@@ -497,9 +469,6 @@ Annex 1
 | 2902.1190 | cyclohexane | 110-82-7 |
 | ex 2914.2200 | cyclohexanone | 108-94-1 |
 | ex 2902.1999 | cyclopentane | 287-92-3 |
-
-| Customs Tariff No | Substance(s) | CAS No |
-|---|---|---|
 | ex 2902.9099 + ex 3805.9000 | p-cymene | 99-87-6 |
 | 2903.1200 | **dichloromethane**(methylene chloride) | 75-09-2 |
 | ex 2909.1999 | **1****,2-diethoxyethane** (ethylene glycol diethyl ether, diethyl glycol) | 629-14-1 |
@@ -511,7 +480,7 @@ Annex 1
 | ex 2909.1999 | **di****-n-****propyl ether**(propyl ether) | 111-43-3 |
 | 2915.2100 | acetic acid | 64-19-7 |
 | 2915.2400 | acetic anhydride | 108-24-7 |
-|  | **ethanol,** other than distilled liquids that are not for drinking or consumption (Art. 31 Alcohol Act) | 64-17-5 |
+|  | **ethanol,** other than distilled liquids for drinking or consumption (Art. 31 Alcohol Act) | 64-17-5 |
 | ex 2909. 4480 | **2-****ethoxyethanol** (ethylene glycol monoethyl ether, ethyl glycol) | 110-80-5 |
 | ex 2909.4999 | **1-ethoxypropan-2-ol** (propylene glycolmonoethyl ether) | 1569-02-4 |
 | 2915.3100 | ethyl acetate | 141-78-6 |
@@ -561,7 +530,7 @@ Annex 1
 
 ## 2 Groups of Substances
 
-| Custom Tariff No<sup>[^58]</sup> | Group(s) of Substances | CAS No |
+| Custom Tariff No<sup>[^74]</sup> | Group(s) of Substances | CAS No |
 |---|---|---|
 | 2707.5090 | **aromatic hydrocarbon mixtures** (including solvent naphtha)* | various |
 | ex 2909.4999 | butoxypropanols (mixture of isomers) | various |
@@ -580,7 +549,7 @@ Annex 2
 
 # Positive List of Products (Volatile Organic Compounds (VOCs) subject to the Tax)
 
-| Customs Tariff No<sup>[^59]</sup> | Product(s)/Group(s) of Products |
+| Customs Tariff No<sup>[^75]</sup> | Product(s)/Group(s) of Products |
 |---|---|
 | ex 2207. | Undenatured ethyl alcohol of an alcoholic content of 80 % vol or higher; ethyl alcohol or other spirits, denatured of any strength; not for consumption |
 | 1000 | [tab]– undenatured ethyl alcohol of an alcoholic strength of 80 % vol or higher |
@@ -589,20 +558,17 @@ Annex 2
 |  | [tab]– other: |
 | 9010 | [tab]– – undenatured ethyl alcohol of an alcoholic strength by volume of less than 80 % vol. |
 | ex 2209.0000 | Vinegar and substitutes for vinegar obtained from acetic acid, not for consumption |
-| 2710. | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, other than those that contain biodiesel and other than waste oils: |
+| 2710. | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, other than those that contain biodiesel and other than waste oils: |
 |  | [tab]– for other uses: |
 | 1994 | [tab]– – mixed mineral oil distillates of which at least 20 % vol distils at under 300°C |
 | 1999 | [tab]– – other distillates and substances |
-|  | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations and containing biodiesel, other than waste oils: |
+|  | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations and containing biodiesel, other than waste oils: |
 | 2090 | [tab]– for other uses: |
 | 2711 | Petroleum gases and other gaseous hydrocarbons: |
 |  | [tab]– liquified: |
 |  | [tab]– – other |
 | 1990 | [tab]– – – other |
 | 2715.0000 | Bituminous mixtures based on natural asphalt, on natural bitumen, on petroleum bitumen, on mineral tar or on mineral tar pitch (e.g. asphalt mix, cutback bitumen) |
-
-| Customs Tariff No | Product(s)/Group(s) of Products |
-|---|---|
 | 3201. | Tanning extracts of vegetable origin; tannins and their salts, ether, ester and other derivatives: |
 | 1000 | [tab]– Quebracho extract |
 | 2000 | [tab]– Mimosa extract |
@@ -1052,10 +1018,7 @@ Containers for VOCs must be fitted with suitable caps.
 
 #### 115 Documentation
 
-<sup>1</sup> An up-to-date inventory of the sources of diffuse VOC emissions and the intake and exhaust air flows must be provided. This contains in particular:
-
-- a. a ventilation plan;
-- b. a quantitative estimate of the emissions from each source.
+<sup>1</sup> An up-to-date inventory of the sources of diffuse VOC emissions and the intake and exhaust air flows must be provided. This contains in particular a quantitative estimate of the emissions from each source.
 
 <sup>2</sup> Diffuse VOC emissions must be justified.
 
@@ -1079,66 +1042,82 @@ The requirements in terms of this Annex may on request be replaced by other requ
 
 <sup>1</sup> The FOEN shall issue industry-specific guidelines in order to specify the requirements in terms of this Annex. These may lay down additional industry-specific requirements.
 
-<sup>2</sup> It shall review the guidelines every five years.
+<sup>2</sup> It shall review the guidelines in line with technical developments.
 
-<sup>3</sup> When issuing or reviewing the guidelines, it shall consult the industries and cantons concerned and take account of technical developments.
+<sup>3</sup> When issuing or reviewing the guidelines, it shall consult the industries and cantons concerned beforehand.
 
 [^1]: SR 814.01
 [^2]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^3]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (AS 2015 3989).
-[^4]: Inserted by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
-[^5]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
-[^6]: Expr. in accordance with No I of the O of 27 June 2012, in force 1 Jan. 2013 (AS 2012 3785). This amendment has been made throughout the text.
-[^7]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^8]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
+[^3]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^4]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^5]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^6]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^7]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
+[^8]: Expression in accordance with No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785). This amendment has been made throughout the text.
 [^9]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^10]: SR 814.318.142.1
-[^11]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^12]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 573).
-[^13]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 573).
-[^14]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 573).
-[^15]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^16]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^17]: Amended by No I of the DETEC Ordinance of 28 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4923).
-[^18]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^19]: Inserted by No I of the O of 27 June 2012 (AS 2012 3785). Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
-[^20]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^10]: Term in accordance with No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160). This change has been made throughout the text.
+[^11]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
+[^12]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^13]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^14]: Term in accordance with No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160). This change has been made throughout the text.
+[^15]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^16]: SR 814.318.142.1
+[^17]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^18]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 573).
+[^19]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^20]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
 [^21]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^22]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^23]: Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
-[^24]: Inserted by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
-[^25]: Inserted by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
-[^26]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^27]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^28]: Inserted by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^29]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
-[^30]: Inserted by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
-[^31]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
-[^32]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^22]: Inserted by No I of the O of 27 June 2012 (AS 2012 3785). Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^23]: Inserted by No I of the O of 27 June 2012 (AS 2012 3785). Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^24]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^25]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^26]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^27]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^28]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^29]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^30]: Inserted by No I of the O of 25 Oct. 2017 (AS 2017 5953). Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^31]: Inserted by No I of the O of 25 Oct. 2017 (AS 2017 5953). Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^32]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
 [^33]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^34]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117).
-[^35]: Inserted by No I of the O of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of the O of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
-[^36]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^37]: Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
-[^38]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^39]: Repealed by No I of the O of 2 April 2008, with effect from 1 June 2008 (AS 2008 1765).
-[^40]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^41]: Inserted by Annex 4 No 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^42]: SR 631.0
-[^43]: Inserted by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
-[^44]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012, with the exception of para. 7 first sentence, in force since 1 Jan. 2011 (AS 2011 1951).
-[^45]: SR 832.10
-[^46]: SR 833.1
-[^47]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^48]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^49]: Inserted by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^50]: Originally Art. 23a. Inserted by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
-[^51]: Amended by No III 2 of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^52]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^53]: SR 641.711
-[^54]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^55]: AS 2012 3785
-[^56]: SR 632.10 Annex
-[^57]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
-[^58]: SR 632.10 Annex
-[^59]: SR 632.10, Annex
+[^34]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^35]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^36]: Inserted by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^37]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
+[^38]: Inserted by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
+[^39]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
+[^40]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^41]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^42]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^43]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^44]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^45]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^46]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117).
+[^47]: Inserted by No I of the O of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of the O of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
+[^48]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^49]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^50]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^51]: Repealed by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
+[^52]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^53]: Inserted by Annex 4 No 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^54]: SR 631.0
+[^55]: Inserted by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
+[^56]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^57]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^58]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^59]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012, with the exception of para. 7 first sentence, in force since 1 Jan. 2011 (AS 2011 1951).
+[^60]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^61]: SR 832.10
+[^62]: SR 833.1
+[^63]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^64]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^65]: Inserted by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^66]: Originally Art. 23a. Inserted by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
+[^67]: Amended by No III 2 of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^68]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^69]: SR 641.711
+[^70]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^71]: AS 2012 3785
+[^72]: SR 632.10 Annex
+[^73]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
+[^74]: SR 632.10 Annex
+[^75]: SR 632.10, Annex

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla tassa d’incentivazione sui composti <br>organici vo
 
 (OCOV)
 
-del 12 novembre 1997 (Stato 1° giugno 2022)
+del 12 novembre 1997 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -52,29 +52,30 @@ La legislazione doganale è applicabile per analogia alla riscossione e alla res
 L’UFAM:
 
 - a. esegue le disposizioni sulla distribuzione del prodotto della tassa (art. 23 a 23*b*);
-- b. aiuta la Direzione generale delle dogane nell’esecuzione delle disposizioni sull’esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni (art. 9–9*h*);
+- b.[^3] …
 - c. esamina l’effetto sulla qualità dell’aria della tassa e dell’esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni e pubblica a intervalli regolari i risultati.
 
-<sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^3] mette a disposizione dell’UFAM i dati necessari.
+<sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) mette a disposizione dell’UFAM i documenti necessari.[^4]
 
 <sup>4</sup>
 
-I Cantoni aiutano le autorità esecutive, salvo quando l’obbligo di pagare la tassa riguarda la Confederazione. Essi verificano in particolare:
+I Cantoni aiutano le autorità esecutive della Confederazione, salvo quando l’obbligo di pagare la tassa riguarda la Confederazione. Essi assolvono in particolare i compiti seguenti:
 
-- a. i piani di provvedimenti secondo l’articolo 9*d* nonché il loro adeguamento (art. 9*f* e 9*g*);
-- b. le prove secondo l’articolo 9*h*;
-- c. i bilanci dei COV secondo l’articolo 10;
-- d.[^4] la domanda di proroga dei termini secondo l’articolo 9*i*.
+- a. *Abrogata*
+- b. la verifica delle prove secondo l’articolo 9*h*;
+- c. la verifica dei bilanci dei COV secondo l’articolo 10;
+- d. *Abrogata*
+- e. la conferma della riduzione delle emissioni diffuse secondo l’articolo 9*k.*[^5]
 
-<sup>5</sup> Le autorità esecutive ricevono insieme l’1,5 per cento del prodotto complessivo (prodotto lordo) a titolo di indennità per il lavoro svolto.
+<sup>5</sup> Le autorità esecutive della Confederazione ricevono ogni anno un indennizzo pari al 4,9 per cento del prodotto (prodotto lordo al netto delle restituzioni). All’occorrenza, l’entità dell’indennizzo è riesaminata e adeguata.[^6]
 
 <sup>6</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) emana, d’intesa con il Dipartimento federale delle finanze, prescrizioni sull’indennità da versare ai Cantoni per il loro aiuto nell’ambito dell’esecuzione.
 
-###### Art. 5[^5] Commissione per la tassa d’incentivazione sui COV
+###### Art. 5[^7] Commissione per la tassa d’incentivazione sui COV
 
-<sup>1</sup> Il Consiglio federale istituisce una commissione di esperti, nella quale sono rappresentati la Confederazione, i Cantoni e gli ambienti interessati, e nomina quale presidente un rappresentante dell’UFAM[^6]. La Commissione è costituita al massimo di dodici membri.
+<sup>1</sup> Il Consiglio federale istituisce una commissione di esperti, nella quale sono rappresentati la Confederazione, i Cantoni e gli ambienti interessati, e nomina quale presidente un rappresentante dell’UFAM[^8]. La Commissione è costituita al massimo di dodici membri.
 
-<sup>2</sup> La Commissione consiglia la Confederazione e i Cantoni nelle questioni relative alla tassa d’incentivazione sui COV, in particolare nell’adattamento degli allegati e nell’esecuzione dell’esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni.[^7]
+<sup>2</sup> La Commissione consiglia la Confederazione e i Cantoni nelle questioni relative alla tassa d’incentivazione sui COV, in particolare nell’adattamento degli allegati e nell’esecuzione dell’esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni.[^9]
 
 ###### Art. 6 Controlli
 
@@ -82,9 +83,9 @@ I Cantoni aiutano le autorità esecutive, salvo quando l’obbligo di pagare la 
 
 <sup>2</sup> Su richiesta, devono essere fornite alle autorità esecutive tutte le informazioni nonché presentati tutti i documenti necessari all’esecuzione della presente ordinanza.
 
-# Sezione 3:[^8] Aliquota della tassa
+# Sezione 3:[^10] Aliquota della tassa
 
-###### Art. 7[^9]
+###### Art. 7[^11]
 
 L’aliquota della tassa è fissata a franchi 3 per ogni chilogrammo di COV.
 
@@ -97,42 +98,44 @@ L’aliquota della tassa è fissata a franchi 3 per ogni chilogrammo di COV.
 Sono esenti dalla tassa i COV presenti nelle seguenti miscele o oggetti:
 
 - a. in miscele o oggetti, nei quali il tenore di COV è al massimo del 3 per cento (% massa);
-- b. in miscele o oggetti prodotti nel territorio svizzero, che non figurano nell’elenco dei prodotti.
+- b.[^12] in miscele o oggetti che non figurano nell’elenco dei prodotti.
 
-<sup>2</sup> Se le miscele e gli oggetti ai sensi del capoverso 1 lettera a vengono importati, la tassa non è riscossa.
+<sup>2</sup> …[^13]
 
 <sup>3</sup> Se le miscele e gli oggetti ai sensi del capoverso 1 lettere a e b vengono prodotti in Svizzera, su domanda del fabbricante, i COV in essi presenti sono esenti dalla tassa.
 
-###### Art. 9[^10] Esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni
+###### Art. 9[^14] Esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni
 
-I COV impiegati in un impianto stazionario ai sensi dell’articolo 2 capoverso 1 e l’allegato 1 numero 32 dell’ordinanza del 16 dicembre 1985[^11] contro l’inquinamento atmosferico (OIAt) sono esenti dalla tassa se:
+I COV impiegati in un impianto stazionario ai sensi dell’articolo 2 capoverso 1 e l’allegato 1 numero 32 dell’ordinanza del 16 dicembre 1985[^15] contro l’inquinamento atmosferico (OIAt) sono esenti dalla tassa se:
 
 - a. la quantità delle emissioni annue di COV di detto impianto è stata ridotta, a seguito dell’adozione di provvedimenti, di almeno il 50 per cento rispetto alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4 OIAt;
 - b. il dispositivo di abbattimento degli effluenti gassosi (dispositivo di abbattimento) impiegato a tal fine è tecnicamente in buono stato e disponibile durante il periodo d’esercizio al 95 per cento; e
 - c. le emissioni di COV dell’impianto stazionario non evacuate mediante il dispositivo di abbattimento (emissioni diffuse di COV) sono ridotte secondo l’allegato 3.
 
-###### Art. 9a[^12] Gruppi di impianti
+###### Art. 9a[^16] Gruppi di impianti
 
 <sup>1</sup>
 
 Su richiesta, più impianti stazionari possono essere riuniti in un gruppo di impianti, se:
 
 - a. sono gestiti dalla stessa persona; e
-- b. ogni impianto soddisfa i requisiti dell’OIAt.[^13]
+- b. ogni impianto soddisfa i requisiti dell’OIAt.[^17]
 
 <sup>2</sup> Ai fini dell’adempimento delle condizioni di esenzione secondo l’articolo 9, un gruppo di impianti è trattato come un singolo impianto stazionario.
 
 <sup>3</sup>
 
-La composizione di un gruppo di impianti non può essere modificata durante il periodo di validità di cui all’articolo 9*c* capoverso 1 lettera b. Sono eccettuate:
+La composizione di un gruppo di impianti può essere modificata in caso di:
 
-- a. l’esclusione di impianti stazionari chiusi;
-- b. l’inclusione a posteriori di impianti stazionari nuovi o nuovamente messi in esercizio;
-- c. l’inclusione a posteriori di impianti stazionari che soddisfano già i requisiti secondo l’allegato 3.[^14]
+- a. esclusione di impianti stazionari chiusi;
+- b. *Abrogata*
+- c. inclusione di impianti stazionari che soddisfano i requisiti di cui all’allegato 3;
+- d. vendita di impianti stazionari;
+- e. modifica dell’allegato 3: soltanto al momento dell’entrata in vigore della modifica.[^18]
 
-<sup>4</sup> Se in un gruppo di impianti sono inclusi laboratori le cui emissioni di COV non sono evacuate mediante un dispositivo di abbattimento, essi devono soddisfare i requisiti secondo l’allegato 3 già al momento della loro inclusione.[^15]
+<sup>4</sup> … [^19]
 
-###### Art. 9b[^16] Eventi straordinari e sostituzione del dispositivo di abbattimento
+###### Art. 9b[^20] Eventi straordinari e sostituzione del dispositivo di abbattimento
 
 <sup>1</sup>
 
@@ -150,93 +153,43 @@ Se, a causa della sostituzione del dispositivo di abbattimento, durante un anno 
 - b. l’autorità cantonale è stata previamente informata della prevista interruzione del dispositivo di abbattimento; e
 - c. i lavori di sostituzione sono stati effettuati durante le vacanze aziendali o in periodi di bassa produzione.
 
-###### Art. 9c[^17] Riduzione delle emissioni diffuse di COV
+###### Art. 9c[^21] Adeguamenti allo stato della tecnica
 
-<sup>1</sup>
+<sup>1</sup> Il DATEC adegua l’allegato 3 al progresso tecnico. Consulta dapprima i rami economici interessati e i Cantoni.
 
-L’articolo 9 capoverso 1 lettera c è soddisfatto se:
+<sup>2</sup> Le emissioni di COV da impianti stazionari che in seguito a un adeguamento secondo il capoverso 1 non sono più ridotte secondo i requisiti di cui all’allegato 3 rimangono esenti dalla tassa se l’impianto torna a soddisfare i requisiti dell’allegato 3 al più tardi entro tre anni dall’entrata in vigore degli adeguamenti.
 
-- a. l’impianto stazionario soddisfa già i requisiti secondo l’allegato 3; o
-- b.[^18] le emissioni diffuse di COV dell’impianto stazionario sono ridotte conformemente a un piano di provvedimenti approvato dalla Direzione generale delle dogane, in modo tale da adempiere ai requisiti di cui all’allegato 3 entro il 31 dicembre 2022 (periodo di validità).
+###### Art. 9d a 9f[^22]
 
-<sup>2</sup> Ogni cinque anni il DATEC adegua l’allegato 3 nonché il periodo di validità secondo il capoverso 1 lettera b dopo aver sentito i rami economici interessati e i Cantoni. Esso tiene conto del progresso tecnico.
-
-###### Art. 9d[^19] Piano di provvedimenti
-
-<sup>1</sup>
-
-Il piano di provvedimenti secondo l’articolo 9*c* capoverso 1 lettera b comprende:
-
-- a. dati sul grado di adempimento dei requisiti secondo l’allegato 3 (analisi situazione auspicata-effettiva);
-- b. i provvedimenti previsti;
-- c. i tempi previsti per l’attuazione dei provvedimenti;
-- d. il potenziale di riduzione delle emissioni di ogni provvedimento.
-
-<sup>2</sup> Esso deve prevedere che almeno la metà della riduzione delle emissioni prevista sia attuata nei suoi primi tre anni di validità.
-
-###### Art. 9e[^20] Domanda di approvazione del piano di provvedimenti
-
-<sup>1</sup> Per un impianto stazionario esistente la domanda di approvazione del piano di provvedimenti deve essere presentata all’autorità cantonale entro il 30 aprile dell’anno precedente l’inizio dell’esenzione dalla tassa.
-
-<sup>2</sup> Per un nuovo impianto stazionario la domanda di approvazione del piano di provvedimenti può essere presentata all’autorità cantonale in ogni momento.
-
-<sup>3</sup> La domanda deve comprendere il piano di provvedimenti.
-
-<sup>4</sup> I gestori di impianti stazionari esistenti tenuti a inoltrare un bilancio dei COV secondo l’articolo 10 devono allegare tale bilancio al piano dei provvedimenti.
-
-###### Art. 9f[^21] Adeguamento del piano di provvedimenti in caso di provvedimenti equivalenti
-
-<sup>1</sup> Su richiesta, il piano di provvedimenti approvato può essere adeguato se uno o più provvedimenti possono essere sostituiti da altri provvedimenti di effetto almeno equivalente.
-
-<sup>2</sup> La domanda di adeguamento deve essere presentata all’autorità cantonale entro sei mesi prima dall’inizio dell’anno d’esercizio in cui sarà attuato il piano di provvedimenti adeguato.
-
-###### Art. 9g[^22] Adeguamento del piano di provvedimenti in caso di modifiche dell’impianto stazionario
+###### Art. 9g[^23] Modifica dell’impianto stazionario[^24]
 
 <sup>1</sup> Le modifiche dell’impianto stazionario che hanno ripercussioni sulle emissioni diffuse di COV devono essere notificate immediatamente all’autorità cantonale.
 
-<sup>2</sup> Se necessario, il piano di provvedimenti è adeguato.
+<sup>2</sup> … [^25]
 
-###### Art. 9h[^23] Prova per l’esenzione dalla tassa in caso di provvedimenti di riduzione delle emissioni
+###### Art. 9h[^26] Prova per l’esenzione dalla tassa[^27]
 
-<sup>1</sup>
-
-Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35*a* capoverso 4 LPAmb deve provare annualmente che sono soddisfatte le condizioni di esenzione secondo l’articolo 9. In particolare bisogna fornire la prova che:
-
-- a. l’impianto stazionario soddisfa i requisiti secondo l’allegato 3; o
-- b.[^24] i provvedimenti previsti nel piano di provvedimenti approvato per il corrispondente anno d’esercizio sono stati attuati entro il termine e l’impianto stazionario soddisfa i restanti requisiti secondo l’allegato 3.
+<sup>1</sup> Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35*a* capoverso 4 LPAmb deve provare annualmente che sono soddisfatte le condizioni di esenzione di cui all’articolo 9.[^28]
 
 <sup>2</sup> La prova deve essere presentata contemporaneamente al bilancio dei COV.
 
 <sup>3</sup> Se la prova non può essere fornita, durante il corrispondente anno d’esercizio l’esenzione dalla tassa per i COV impiegati nell’impianto stazionario è sospesa.
 
-###### Art. 9i[^25] Proroga dei termini nei casi di rigore
+###### Art. 9i[^29]
 
-<sup>1</sup> Su domanda, la Direzione generale delle dogane può prorogare i termini per l’attuazione dei provvedimenti fissati nel piano di provvedimenti di cui all’articolo 9*d*al massimo fino alla scadenza del periodo di validità, se l’attuazione dei provvedimenti entro il termine potrebbe mettere in pericolo l’esistenza dell’impresa in cui è gestito l’impianto, senza colpa della stessa.
+###### Art. 9j[^30] Inizio dell’esenzione
 
-<sup>2</sup>
+Gli impianti stazionari sono esenti dalla tassa a partire dal momento in cui soddisfano le condizioni di esenzione di cui all’articolo 9.
 
-La domanda di proroga dei termini deve contenere in particolare le seguenti indicazioni:
+###### Art. 9k[^31] Conferma della riduzione delle emissioni diffuse
 
-- a. il cambiamento fondamentale intervenuto dopo l’approvazione del piano di provvedimenti che in caso di attuazione del piano entro il termine previsto mette in pericolo l’esistenza dell’impresa, e le ripercussioni del cambiamento sull’impresa;
-- b la prova che il cambiamento fondamentale secondo la lettera a è avvenuto senza colpa;
-- c. tutti i provvedimenti già attuati per ridurre le emissioni diffuse di COV nell’impianto stazionario interessato;
-- d. una stima dei costi di ciascun provvedimento da posticipare;
-- e. il calendario per l’attuazione dei provvedimenti da posticipare.
+<sup>1</sup> I Cantoni confermano su richiesta dei gestori che gli impianti stazionari soddisfano i requisiti di cui all’allegato 3.
 
-<sup>3</sup> La Direzione generale delle dogane può esigere ulteriori indicazioni.
-
-<sup>4</sup> La domanda deve essere presentata all’autorità cantonale fino a quattro mesi prima della fine del corrispondente anno d’esercizio.
-
-###### Art. 9j[^26] Inizio dell’esenzione per i nuovi impianti stazionari
-
-I nuovi impianti stazionari che soddisfano le condizioni di esenzione secondo l’articolo 9 sono esenti dalla tassa a partire:
-
-- a. dall’entrata in esercizio, se l’impianto stazionario soddisfa già i requisiti secondo l’allegato 3;
-- b. dall’anno d’esercizio che segue la presentazione della domanda di approvazione del piano di provvedimenti, se l’impianto stazionario non soddisfa ancora i requisiti secondo l’allegato 3.
+<sup>2</sup> Verificano le conferme almeno ogni cinque anni ed effettuano appositi sopralluoghi.
 
 ###### Art. 10 Bilancio dei COV
 
-<sup>1</sup> Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35*a* capoverso 3 lettera c o capoverso 4 LPAmb oppure un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21) deve tenere una contabilità dei COV e un bilancio dei COV.[^27]
+<sup>1</sup> Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35*a* capoverso 3 lettera c o capoverso 4 LPAmb oppure un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21) deve tenere una contabilità dei COV e un bilancio dei COV.[^32]
 
 <sup>2</sup>
 
@@ -248,7 +201,7 @@ Nel bilancio dei COV devono figurare:
 - d. le quantità eliminate o trasformate nella propria azienda o in aziende esterne;
 - e. le emissioni residue.
 
-<sup>3</sup> La Direzione generale delle dogane può esigere ulteriori indicazioni.
+<sup>3</sup> Le autorità esecutive possono esigere ulteriori indicazioni.[^33]
 
 <sup>4</sup> Il bilancio dei COV deve essere redatto su modulo ufficiale. La Direzione generale delle dogane può autorizzare altre forme.
 
@@ -269,7 +222,7 @@ Il credito fiscale sorge:
 
 ###### Art. 13 Dichiarazione della tassa
 
-<sup>1</sup> I fabbricanti che mettono in commercio i COV o che li impiegano essi stessi, nonché le persone che esercitano un commercio all’ingrosso di COV e possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21 cpv. 2) devono inoltrare la dichiarazione della tassa alla Direzione generale delle dogane entro il 25 del mese che segue il sorgere del credito fiscale.[^28]
+<sup>1</sup> I fabbricanti che mettono in commercio i COV o che li impiegano essi stessi, nonché le persone che esercitano un commercio all’ingrosso di COV e possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21 cpv. 2) devono inoltrare la dichiarazione della tassa alla Direzione generale delle dogane entro il 25 del mese che segue il sorgere del credito fiscale.[^34]
 
 <sup>2</sup> Le persone tenute a pagare posticipatamente la tassa secondo l’articolo 22 capoverso 2 devono inoltrare la dichiarazione della tassa alle autorità cantonali entro sei mesi dalla chiusura dell’anno d’esercizio.
 
@@ -277,7 +230,7 @@ Il credito fiscale sorge:
 
 <sup>4</sup> La dichiarazione della tassa serve da base per fissare la tassa. Resta salva una verifica ufficiale.
 
-<sup>5</sup> Chi inoltra una dichiarazione incompleta o non la inoltra entro il termine deve pagare un interesse di mora sulla tassa dovuta.[^29]
+<sup>5</sup> Chi inoltra una dichiarazione incompleta o non la inoltra entro il termine deve pagare un interesse di mora sulla tassa dovuta.[^35]
 
 ###### Art. 14 Calcolo della tassa
 
@@ -314,21 +267,21 @@ Il termine di prescrizione si interrompe:
 
 ###### Art. 18 Premesse per la restituzione
 
-<sup>1</sup> La tassa viene restituita soltanto se l’avente diritto attesta che i COV sono stati impiegati in modo tale che siano esenti dalla tassa.[^30]
+<sup>1</sup> La tassa viene restituita soltanto se l’avente diritto attesta che i COV sono stati impiegati in modo tale che siano esenti dalla tassa.[^36]
 
 <sup>2</sup> L’avente diritto deve conservare i documenti rilevanti per motivare la restituzione per cinque anni dall’inoltro della domanda.
 
 <sup>3</sup> Gli importi inferiori a 3000 franchi non vengono restituiti. Fanno eccezione gli importi di almeno 300 franchi in relazione con l’esportazione di COV.
 
-<sup>3bis</sup> Diversi aventi diritto possono unirsi in un gruppo e presentare una domanda collettiva di restituzione. L’importo della restituzione è versato al rappresentante designato dal gruppo.[^31]
+<sup>3bis</sup> Diversi aventi diritto possono unirsi in un gruppo e presentare una domanda collettiva di restituzione. L’importo della restituzione è versato al rappresentante designato dal gruppo.[^37]
 
-<sup>4</sup> L’avente diritto deve provare l’avvenuto pagamento della tassa.[^32]
+<sup>4</sup> L’avente diritto deve provare l’avvenuto pagamento della tassa.[^38]
 
 <sup>5</sup> Le domande di restituzione, ad eccezione di quelle che riguardano l’esportazione, possono essere presentate soltanto dopo la chiusura dell’anno d’esercizio.
 
 ###### Art. 19 Decadenza del diritto alla restituzione
 
-<sup>1</sup> Il diritto alla restituzione, salvo che non sia in relazione con l’esportazione, decade se la relativa domanda non viene presentata entro sei mesi dalla fine dell’anno d’esercizio.
+<sup>1</sup> I diritti alla restituzione, salvo che non siano in relazione con l’esportazione, devono essere fatti valere entro sei mesi dalla fine dell’anno d’esercizio. Su domanda motivata fatta pervenire entro tale scadenza, l’UDSC può prorogare il termine di inoltro di 30 giorni.[^39]
 
 <sup>2</sup> Il diritto alla restituzione decade in ogni caso dopo due anni a contare dal momento in cui è sorto il motivo della restituzione.
 
@@ -349,18 +302,20 @@ Nella domanda riguardante COV esportati devono figurare:
 - b. i rapporti di fabbricazione, campioni nell’imballaggio originale o altri documenti necessari per stabilire le quantità di COV esportati;
 - c. su richiesta della Direzione generale delle dogane, altre indicazioni necessarie per il calcolo dell’importo da restituire.
 
-# Sezione 7: Acquisto di COV temporaneamente non gravati dalla tassa<br>(procedura di impegno volontario)[^33]
+# Sezione 7: Acquisto di COV temporaneamente non gravati dalla tassa<br>(procedura di impegno volontario)[^40]
 
-###### Art. 21[^34] Autorizzazione
+###### Art. 21[^41] Autorizzazione
 
 <sup>1</sup>
 
-La Direzione generale delle dogane può accordare un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa alle persone che per almeno 50 t di COV all’anno si impegnano:
+L’UDSC può accordare un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa alle persone che per almeno 25 t di COV all’anno si impegnano:[^42]
 
-- a. a utilizzarle o trattarle in modo che non possano pervenire nell’ambiente; oppure
-- b. a esportarle.[^35]
+- a. a utilizzarle o trattarle in modo che non possano pervenire nell’ambiente;
+- b. a esportarle;
+- c.[^43] a trasformarle in miscele o oggetti nei quali il tenore di COV è al massimo del 3 per cento (% massa); oppure
+- d.[^44] a trasformarle in miscele o oggetti che non figurano nell’elenco dei prodotti.[^45]
 
-<sup>1</sup> *<sup>a</sup>* ...[^36]
+<sup>1</sup> *<sup>a</sup>* …[^46]
 
 <sup>1bis</sup>
 
@@ -368,13 +323,13 @@ Essa può concedere detta autorizzazione anche alle persone che utilizzano una s
 
 - a. la quota di questa sostanza costituisce almeno il 55 per cento del loro consumo totale di COV;
 - b. utilizzano annualmente almeno una tonnellata di tale sostanza; e
-- c. attraverso la trasformazione chimica indotta dalla procedura di utilizzazione, l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento al massimo.[^37]
+- c. attraverso la trasformazione chimica indotta dalla procedura di utilizzazione, l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento al massimo.[^47]
 
-<sup>2</sup> L’autorizzazione può essere accordata anche a persone che esercitano un commercio all’ingrosso di COV e provano di avere in media almeno 25 t di COV quali scorte di magazzino o un fatturato minimo annuo di 50 t di COV.[^38]
+<sup>2</sup> L’autorizzazione può essere accordata anche a persone che esercitano un commercio all’ingrosso di COV e provano di avere in media almeno 10 t di COV quali scorte di magazzino o un fatturato minimo annuo di 25 t di COV.[^48]
 
 <sup>3</sup> La dichiarazione di impegno volontario o la prova relativa alle scorte devono essere depositate presso la Direzione generale delle dogane.
 
-<sup>4</sup> La Direzione generale delle dogane tiene un registro pubblico delle persone che possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.[^39]
+<sup>4</sup> La Direzione generale delle dogane tiene un registro pubblico delle persone che possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.[^49]
 
 ###### Art. 22 Conteggio
 
@@ -382,29 +337,46 @@ Essa può concedere detta autorizzazione anche alle persone che utilizzano una s
 
 <sup>2</sup> La tassa sui COV impiegati in modo che non siano esenti deve essere pagata posticipatamente.
 
-<sup>3</sup> ...[^40]
+<sup>3</sup> …[^50]
 
-<sup>4</sup> I documenti relativi alla procedura per l’acquisto di COV temporaneamente non gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del bilancio dei COV.[^41]
+<sup>4</sup> I documenti relativi alla procedura per l’acquisto di COV temporaneamente non gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del bilancio dei COV.[^51]
 
-###### Art. 22a[^42] Rettifica della dichiarazione doganale
+###### Art. 22a[^52] Rettifica della dichiarazione doganale
 
-La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo 2005[^43] sulle dogane deve provare che, al momento della dichiarazione doganale originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.
+La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo 2005[^53] sulle dogane deve provare che, al momento della dichiarazione doganale originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.
 
-###### Art. 22b[^44] Presentazione di un bilancio dei COV incompleto
+###### Art. 22b[^54] Presentazione di un bilancio dei COV incompleto
 
-<sup>1</sup> Se un bilancio dei COV è presentato in maniera incompleta o oltre il termine di scadenza, l’autorizzazione secondo l’articolo 21 è sospesa per tre anni a decorrere dall’inizio dell’anno d’esercizio successivo.
+<sup>1</sup> …[^55]
 
-<sup>2</sup> La Direzione generale delle dogane stabilisce una proroga per la presentazione di un bilancio dei COV completo.
+<sup>2</sup> Se un bilancio dei COV è presentato in maniera incompleta o oltre il termine di inoltro, l’UDSC stabilisce una proroga per la presentazione di un bilancio debitamente stilato.[^56]
 
 <sup>3</sup> Per le tasse che secondo l’articolo 22 capoverso 2 sono da pagare posticipatamente sulla base del bilancio presentato oltre il termine di scadenza è dovuto un interesse di mora. Tale interesse è dovuto a decorrere dalla scadenza del termine di consegna conformemente all’articolo 22 capoverso 1.
 
 <sup>4</sup> Se il periodo di proroga secondo il capoverso 2 trascorre inutilizzato, la Direzione generale delle dogane stabilisce la tassa da pagare posticipatamente in base a una valutazione coscienziosa e in considerazione delle uscite degli anni precedenti gravate dalla tassa.
 
+###### Art. 22c[^57] Sospensione
+
+<sup>1</sup>
+
+L’UDSC sospende l’autorizzazione per la procedura di impegno volontario se:
+
+- a. sono violati gli obblighi di collaborare, in particolare se il bilancio dei COV non è presentato in maniera completa entro il termine di inoltro prorogato; oppure
+- b. il pagamento a posteriori della tassa per i COV temporaneamente esenti appare a rischio.
+
+<sup>2</sup>
+
+Il pagamento appare a rischio in particolare se:
+
+- a. la capacità di pagamento del titolare dell’autorizzazione appare incerta sulla base di una verifica della solvibilità;
+- b. il titolare dell’autorizzazione è in mora con il pagamento; oppure
+- c. il titolare dell’autorizzazione non ha il domicilio in Svizzera o prende disposizioni per abbandonare il domicilio, la sede sociale o lo stabilimento d’impresa in Svizzera o per farsi cancellare dal registro di commercio svizzero.
+
 # Sezione 8: Distribuzione del prodotto della tassa
 
-###### Art. 23[^45] Principio
+###### Art. 23[^58] Principio
 
-<sup>1</sup> Gli assicuratori distribuiscono il prodotto della tassa alla popolazione, su incarico e sotto la vigilanza dell’UFM.
+<sup>1</sup> Gli assicuratori distribuiscono il prodotto della tassa alla popolazione, su incarico e sotto la vigilanza dell’UFAM, al netto dei costi di esecuzione.[^59]
 
 <sup>2</sup> La distribuzione avviene due anni dopo (anno di distribuzione) in base al prodotto annuo dell’anno di riscossione.
 
@@ -414,8 +386,8 @@ La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposi
 
 Per assicuratori si intendono:
 
-- a. gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 1994[^46] sull’assicurazione malattie (LAMal);
-- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^47] sull’assicurazione militare (LAM).
+- a. gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 1994[^60] sull’assicurazione malattie (LAMal);
+- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^61] sull’assicurazione militare (LAM).
 
 <sup>5</sup>
 
@@ -424,11 +396,11 @@ Gli assicuratori distribuiscono il prodotto annuo in importi uguali a tutte le p
 - a. sono assoggettate all’obbligo d’assicurazione secondo la LAMal o secondo l’articolo 2 capoverso 1 o 2 LAM; e
 - b. sono domiciliate o dimorano abitualmente in Svizzera.
 
-<sup>6</sup> Alle persone assicurate soltanto temporaneamente presso un assicuratore durante l’anno di distribuzione, gli importi sono distribuiti proporzionalmente a questo lasso di tempo.[^48]
+<sup>6</sup> Alle persone assicurate soltanto temporaneamente presso un assicuratore durante l’anno di distribuzione, gli importi sono distribuiti proporzionalmente a questo lasso di tempo.[^62]
 
-<sup>7</sup> Gli assicuratori detraggono gli importi dai premi degli assicurati esigibili nell’anno di distribuzione.[^49]
+<sup>7</sup> Gli assicuratori detraggono gli importi dai premi degli assicurati esigibili nell’anno di distribuzione.[^63]
 
-###### Art. 23a[^50] Versamento agli assicuratori
+###### Art. 23a[^64] Versamento agli assicuratori
 
 <sup>1</sup> Il prodotto annuo è versato agli assicuratori, in rapporto alla loro quota, entro il 30 giugno dell’anno di distribuzione.
 
@@ -436,7 +408,7 @@ Gli assicuratori distribuiscono il prodotto annuo in importi uguali a tutte le p
 
 <sup>3</sup> La differenza tra la quota versata e la somma degli importi effettivi distribuiti è compensata l’anno seguente.
 
-###### Art. 23b[^51] Organizzazione
+###### Art. 23b[^65] Organizzazione
 
 <sup>1</sup>
 
@@ -445,11 +417,11 @@ Ogni assicuratore comunica all’Ufficio federale della sanità pubblica, entro 
 - a. il numero di persone da esso assicurate che il 1° gennaio dell’anno di distribuzione soddisfacevano i presupposti di cui all’articolo 23 capoverso 5;
 - b. la somma degli importi effettivi distribuiti l’anno precedente.
 
-<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di distribuzione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^52]
+<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di distribuzione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^66]
 
-###### Art. 23c[^53] Indennizzo degli assicuratori
+###### Art. 23c[^67] Indennizzo degli assicuratori
 
-L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del 30 novembre 2012[^54] sul CO<sub>2</sub>.
+L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del 30 novembre 2012[^68] sul CO<sub>2</sub>.
 
 # Sezione 9: Disposizioni finali
 
@@ -461,9 +433,9 @@ Le persone che fabbricano COV devono annunciarsi alla Direzione generale delle d
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-<sup>2</sup> La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima volta il 1° gennaio 2000.[^55]
+<sup>2</sup> La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima volta il 1° gennaio 2000.[^69]
 
-# Disposizione transitoria del 27 luglio 2012[^56]
+# Disposizione transitoria del 27 luglio 2012[^70]
 
 La domanda di approvazione del piano di provvedimenti ai fini di un’esenzione dalla tassa nel 2013 deve essere presentata entro il 30 aprile 2013.
 
@@ -475,9 +447,9 @@ Allegato 1
 
 ## 1 Sostanze
 
-| N. di tariffa<sup>[^57]</sup> | Sostanze | N.-CAS |
+| N. di tariffa<sup>[^71]</sup> | Sostanze | N.-CAS |
 |---|---|---|
-| ex[^58] 2915.3980 | acetato di benzile | 140-11-4 |
+| ex[^72] 2915.3980 | acetato di benzile | 140-11-4 |
 | 2915.3300 | acetato di n-butile | 123-86-4 |
 | ex 2915.3980 | **acetato di 2-n-butossietile** | 112-07-2 |
 | 2915.3100 | acetato di etile | 141-78-6 |
@@ -561,7 +533,7 @@ Allegato 1
 
 ## 2 Gruppi di sostanze
 
-| N. di tariffa[^59] | Gruppi di sostanze | N.-CAS |
+| N. di tariffa[^73] | Gruppi di sostanze | N.-CAS |
 |---|---|---|
 | ex 2909.4999 | butossipropanolo (miscele di isomeri) | diversi |
 | 2710.1291 | etere di petrolio nonché benzina e sue frazioni (principalmente miscele d’idrocarburi non aromatici) | diversi |
@@ -580,7 +552,7 @@ Allegato 2
 
 # Elenco dei prodotti (composti organici volatili, COV, soggetti alla tassa)
 
-| N. di tariffa<sup>[^60]</sup> | Prodotto(i)/Gruppo(i) di prodotti |
+| N. di tariffa<sup>[^74]</sup> | Prodotto(i)/Gruppo(i) di prodotti |
 |---|---|
 | ex 2207. | Alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo; non atti al consumo come bevande o generi voluttuari |
 | 1000 | – alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più |
@@ -1052,10 +1024,7 @@ I contenitori contenenti COV devono essere dotati di una copertura adeguata.
 
 #### 115 Documentazione
 
-<sup>1</sup> Deve essere disponibile un inventario aggiornato delle fonti di emissioni diffuse di COV nonché dei flussi di aria in entrata e in uscita. Esso comprende in particolare:
-
-- a. uno schema della ventilazione;
-- b. una stima quantitativa delle emissioni per ogni singola fonte.
+<sup>1</sup> Deve essere disponibile un inventario aggiornato delle fonti di emissioni diffuse di COV nonché dei flussi di aria in entrata e in uscita. Esso comprende in particolare una stima quantitativa delle emissioni per ogni singola fonte.
 
 <sup>2</sup> Le emissioni diffuse di COV devono essere motivate.
 
@@ -1079,67 +1048,81 @@ Su richiesta i requisiti secondo il presente allegato possono essere sostituiti 
 
 <sup>1</sup> Per concretizzare i requisiti secondo il presente allegato, l’UFAM emana direttive specifiche per settore. Tali direttive possono prevedere requisiti supplementari specifici per settore.
 
-<sup>2</sup> Esso adegua le direttive ogni cinque anni.
+<sup>2</sup> Esso adegua le direttive al progresso tecnico.
 
-<sup>3</sup> Nell’emanare o nell’adeguare le direttive, esso sente i rami economici interessati e i Cantoni, tenendo conto del progresso tecnico.
+<sup>3</sup> Prima di emanare o adeguare le direttive, consulta i rami economici interessati e i Cantoni.
 
 [^1]: RS 814.01
 [^2]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022.
-[^4]: Introdotta dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5953).
-[^5]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
-[^6]: Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^8]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^9]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^10]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^11]: RS 814.318.142.1
-[^12]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^13]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 573).
-[^14]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 573).
-[^15]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 573).
+[^3]: Abrogata dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^4]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^5]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^6]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^7]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
+[^8]: Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^10]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^11]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^12]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^13]: Abrogato dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^14]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^15]: RS 814.318.142.1
 [^16]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^17]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^18]: Nuovo testo giusta il n. I dell’O del DATEC del 28 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4923).
-[^19]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^20]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3785). Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5953).
-[^21]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^22]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^17]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^18]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160). La correzione del 25 nov. 2022 della lett. e concerne soltanto il testo francesehttps://www.fedlex.admin.ch/eli/oc/2022/680/it (RU 2022 714).
+[^19]: Abrogato dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^20]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^21]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3785). Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^22]: Introdotti dal n. I dell’O del 27 giu. 2012 (RU 2012 3785). Abrogati dal n. I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
 [^23]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^24]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5953).
-[^25]: Introdotto dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5953).
-[^26]: Introdotto dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5953).
-[^27]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^28]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^29]: Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^30]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^31]: Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^32]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^33]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^34]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^35]: Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3117).
-[^36]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3049). Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 3785).
-[^37]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^38]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5953).
-[^39]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^40]: Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
+[^24]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^25]: Abrogato dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^26]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^27]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^28]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^29]: Introdotto dal n. I dell’O del 25 ott. 2017 (RU 2017 5953). Abrogato dal n. I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
+[^30]: Introdotto dal n. I dell’O del 25 ott. 2017 (RU 2017 5953). Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^31]: Introdotto dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^32]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^33]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^34]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^35]: Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^36]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^37]: Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^38]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^39]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^40]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
 [^41]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^42]: Introdotto dall’all. 4 n. 43 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^43]: RS 631.0
-[^44]: Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
-[^45]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore, ad eccezione del cpv. 7 primo periodo, dal 1° gen. 2012 (RU 2011 1951).
-[^46]: RS 832.10
-[^47]: RS 833.1
-[^48]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^49]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^50]: Introdotto dall’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^51]: Originario art. 23a. Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
-[^52]: Nuovo testo giusta il n. III 2 dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^53]: Originario 23b. Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^54]: RS 641.711
-[^55]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^56]: RU 2012 3785
-[^57]: RS 632.10, Allegato
-[^58]: «ex» sta qui per «a» e significa che solo le sostanze esplicitamente menzionate e corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
-[^59]: RS 632.10, Allegato
-[^60]: RS 632.10,Allegato
+[^42]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^43]: Introdotta dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^44]: Introdotta dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^45]: Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3117).
+[^46]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3049). Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 3785).
+[^47]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^48]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^49]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^50]: Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
+[^51]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^52]: Introdotto dell’all. 4 n. 43 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^53]: RS 631.0
+[^54]: Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
+[^55]: Abrogato dal n. I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
+[^56]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^57]: Introdotto dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^58]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore, ad eccezione del cpv. 7 primo periodo, dal 1° gen. 2012 (RU 2011 1951).
+[^59]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^60]: RS 832.10
+[^61]: RS 833.1
+[^62]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^63]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^64]: Introdotto dall’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^65]: Originario art. 23a. Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
+[^66]: Nuovo testo giusta il n. III 2 dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^67]: Originario 23b. Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^68]: RS 641.711
+[^69]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^70]: RU 2012 3785
+[^71]: RS 632.10, Allegato
+[^72]: «ex» sta qui per «a» e significa che solo le sostanze esplicitamente menzionate e corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
+[^73]: RS 632.10, Allegato
+[^74]: RS 632.10,Allegato
