@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "373"
 title: "Verordnung über den Gebührenbezug im Zivilschutz"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/54277/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10202"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 373
 Verordnung
 über den Gebührenbezug im Zivilschutz
-vom 24. Juni 1988 (Stand 1. Juli 2017)
+vom 24. Juni 1988 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, und § 194
@@ -41,10 +41,9 @@ im Bereich des Zivilschutzes veranlasst hat, ist zur Bezahlung der Gebühren ver
 Bemessung
 Die Bemessung der Gebühr erfolgt nach festen Ansätzen oder nach Zeitaufwand.
 
-2
-
 Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von
 120 Franken pro Person auszugehen. *
+2
 
 1
 2
@@ -96,11 +95,10 @@ Für jede Nachkontrolle wird eine Gebühr von mindestens 200 Franken erhoben. *
 § 7*
 
 Nachkontrolle bei periodischer Schutzraumkontrolle
-Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die
-Gebühr mindestens 200 Franken. *
+Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle nötig wird, beträgt die Gebühr mindestens 200 Franken. *
 1
 
-3…*
+3… *
 § 8*
 
 …
@@ -150,6 +148,7 @@ Titel 2
 § 6 Abs. 2
 §7
 § 7 Abs. 1
+§ 7 Abs. 1
 Titel 3
 §8
 §9
@@ -172,6 +171,7 @@ Beschlussdatum
 30.05.2017
 16.12.2003
 30.05.2017
+08.11.2022
 16.06.1995
 16.06.1995
 16.06.1995
@@ -194,6 +194,7 @@ Inkrafttreten
 01.07.2017
 01.01.2004
 01.07.2017
+01.01.2023
 01.07.1995
 01.07.1995
 01.07.1995
@@ -213,6 +214,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -238,6 +240,7 @@ G 2017-060
 G 2017-060
 G 2003 411
 G 2017-060
+G 2022-064
 G 1995 250
 G 1995 250
 G 1995 250
@@ -268,6 +271,7 @@ Beschlussdatum
 30.05.2017
 30.05.2017
 30.05.2017
+08.11.2022
 
 Inkrafttreten
 01.09.1988
@@ -290,6 +294,7 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.01.2023
 
 Element
 Erlass
@@ -312,6 +317,7 @@ Titel 2
 § 6 Abs. 1, f.
 § 6 Abs. 2
 § 7 Abs. 1
+§ 7 Abs. 1
 
 Änderung
 Erstfassung
@@ -332,6 +338,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -356,3 +363,4 @@ G 2017-060
 G 2017-060
 G 2017-060
 G 2017-060
+G 2022-064
