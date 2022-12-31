@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Verordnung vom 29. Oktober 2003 über den Militärsport"
 short: "VATT"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2003-584-20200201-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-584-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
 512.38
 
-Verordnung<br>über den Militärsport**<sup>[^1]</sup>**
+Verordnung<br>über den Militärsport<sup>[^1]</sup>
 
-vom 29. Oktober 2003 (Stand am 1. Februar 2020)
+vom 29. Oktober 2003 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 16 Absatz 2 Buchstabe c und 30 Absatz 1 <br>des Sportförderungsgesetzes vom 17. Juni 2011[^2] <br>und auf die Artikel 41 Absatz 3, 51 Absatz 4, 62 Absatz 3 und 150 Absatz 1<br>des Militärgesetzes vom 3. Februar 1995[^3],[^4]
+gestützt auf die Artikel 16 Absatz 2 Buchstabe c und 30 Absatz 1 <br>des Sportförderungsgesetzes vom 17. Juni 2011[^2] <br>und auf die Artikel 41 Absatz 3, 48*a* Absatz 3, 51 Absatz 4, 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^3],[^4]
 
 verordnet:
 
@@ -72,11 +72,11 @@ Die Organisationskosten sind im Rahmen der budgetierten und bewilligten Kredite 
 
 <sup>1</sup> Die Schweiz nimmt als Mitglied des Conseil International du Sport Militaire (CISM) an dessen Wettkämpfen teil.[^12]
 
-<sup>2</sup> Zur Vorbereitung auf CISM-Wettkämpfe können Trainingskurse durchgeführt werden.
+<sup>2</sup> Zur Vorbereitung auf CISM-Wettkämpfe können Trainingslager[^13] durchgeführt werden.
 
 <sup>3</sup> Die Gruppe Verteidigung bezeichnet den Delegationschef und wählt die schweizerischen Delegierten sowie die Vertreterinnen und Vertreter in den verschiedenen Komitees und Kommissionen.
 
-<sup>4</sup> …[^13]
+<sup>4</sup> …[^14]
 
 ###### Art. 8 Durchführung von CISM-Wettkämpfen in der Schweiz
 
@@ -89,7 +89,7 @@ Für die Durchführung von Wettkämpfen des CISM in der Schweiz sind dessen Wett
 Als internationale militärsportliche Grossanlässe gelten:
 
 - a. Patrouille des Glaciers (PDG);
-- b.[^14] …
+- b.[^15] …
 - c. Swiss Tank Challenge (STC);
 - d. Swiss Air Force Competition (SAFC).
 
@@ -99,15 +99,15 @@ Die Gruppe Verteidigung bezeichnet die Organisatoren.
 
 ###### Art. 11 Teilnahme
 
-<sup>1</sup> Die internationalen militärsportlichen Grossanlässe stehen allen Angehörigen der Armee offen.[^15]
+<sup>1</sup> Die internationalen militärsportlichen Grossanlässe stehen allen Angehörigen der Armee offen.[^16]
 
-<sup>2</sup> Die Organisatoren können Gästekategorien für Angehörige ausländischer Armeen, ehemalige Angehörige der Armee sowie Angehörige des Grenzwachtkorps und der Polizeikorps bilden.[^16]
+<sup>2</sup> Die Organisatoren können Gästekategorien für Angehörige ausländischer Armeen, ehemalige Angehörige der Armee sowie Angehörige des Grenzwachtkorps und der Polizeikorps bilden.[^17]
 
-<sup>2bis</sup> An der PDG können zudem zivile Wettkämpferinnen und Wettkämpfer zur Teilnahme zugelassen werden. Als zivile Wettkämpferinnen und Wettkämpfer gelten auch Angehörige der Armee, Angehörige ausländischer Armeen, ehemalige Angehörige der Armee sowie Angehörige des Grenzwachtkorps und der Polizeikorps, sobald sie das 65. Altersjahr vollendet haben.[^17]
+<sup>2bis</sup> An der PDG können zudem zivile Wettkämpferinnen und Wettkämpfer zur Teilnahme zugelassen werden. Als zivile Wettkämpferinnen und Wettkämpfer gelten auch Angehörige der Armee, Angehörige ausländischer Armeen, ehemalige Angehörige der Armee sowie Angehörige des Grenzwachtkorps und der Polizeikorps, sobald sie das 65. Altersjahr vollendet haben.[^18]
 
-<sup>3</sup> Für die einzelnen Teilnehmergruppen können bei der Ausschreibung Kontingente bestimmt werden.[^18]
+<sup>3</sup> Für die einzelnen Teilnehmergruppen können bei der Ausschreibung Kontingente bestimmt werden.[^19]
 
-<sup>4</sup> Die Teilnahme ist längstens bis zur Vollendung des 65. Altersjahres möglich. Diese Altersgrenze gilt nicht für zivile Wettkämpferinnen und Wettkämpfer der PDG.[^19]
+<sup>4</sup> Die Teilnahme ist längstens bis zur Vollendung des 65. Altersjahres möglich. Diese Altersgrenze gilt nicht für zivile Wettkämpferinnen und Wettkämpfer der PDG.[^20]
 
 ###### Art. 12 Organisationskosten
 
@@ -121,7 +121,7 @@ Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die 
 
 <sup>1</sup> Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die Teilnahme von Delegationen der Armee an Meisterschaften ausländischer Armeen.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^21]
 
 ## 4. Abschnitt: Freiwillige Militärsportkurse
 
@@ -133,13 +133,13 @@ Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die 
 
 <sup>3</sup> Die Kurse dauern höchstens fünf Tage, die Kadervorkurse höchstens zwei Tage.
 
-###### Art. 16 Kursteilnehmerinnen und Kursteilnehmer[^21]
+###### Art. 16 Kursteilnehmerinnen und Kursteilnehmer[^22]
 
 <sup>1</sup> Die Militärsportkurse stehen allen Angehörigen der Armee offen.
 
-<sup>2</sup> Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der Armee, die das 65. Altersjahr noch nicht vollendet haben, gegen Kostenbeteiligung teilnehmen.[^22]
+<sup>2</sup> Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der Armee, die das 65. Altersjahr noch nicht vollendet haben, gegen Kostenbeteiligung teilnehmen.[^23]
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^24]
 
 <sup>4</sup> Pro Jahr dürfen ein Sommer- und ein Wintermilitärsportkurs, höchstens jedoch zwei freiwillige Kurse nach den Artikeln 15 und 17 besucht werden.
 
@@ -157,9 +157,9 @@ Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die 
 
 <sup>1</sup> Die Kurse stehen allen Angehörigen der Armee offen, die über eine entsprechende militärische Ausbildung verfügen.
 
-<sup>2</sup> Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der Armee, die das 65. Altersjahr noch nicht vollendet haben, gegen Kostenbeteiligung teilnehmen.[^24]
+<sup>2</sup> Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der Armee, die das 65. Altersjahr noch nicht vollendet haben, gegen Kostenbeteiligung teilnehmen.[^25]
 
-<sup>3</sup> …[^25]
+<sup>3</sup> …[^26]
 
 <sup>4</sup> Pro Jahr dürfen ein Sommer- und ein Wintergebirgskurs, höchstens jedoch zwei freiwillige Kurse nach den Artikeln 15 und 17 besucht werden.
 
@@ -169,7 +169,7 @@ Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die 
 
 Im Rahmen von kantonalen Schützenfesten können Militärwettkämpfe durchgeführt werden.
 
-###### Art. 20[^26] Teilnahme
+###### Art. 20[^27] Teilnahme
 
 Die Teilnahme ist längstens bis zur Vollendung des 65. Altersjahres möglich.
 
@@ -183,7 +183,7 @@ Der Bund richtet im Rahmen der bewilligten Kredite pro teilnehmenden Angehörige
 
 <sup>1</sup> Für Kurse und Wettkämpfe sind als Funktionärinnen und Funktionäre sowie als Dienstpersonal Angehörige der Armee einzusetzen. Diese können den Dienst auch freiwillig leisten.
 
-<sup>2</sup> Ehemalige Angehörige der Armee können längstens bis zur Vollendung des 65. Altersjahres nach Bedarf als freiwillige Funktionärinnen oder Funktionäre sowie als Dienstpersonal beigezogen werden.[^27]
+<sup>2</sup> Ehemalige Angehörige der Armee können längstens bis zur Vollendung des 65. Altersjahres nach Bedarf als freiwillige Funktionärinnen oder Funktionäre sowie als Dienstpersonal beigezogen werden.[^28]
 
 ###### Art. 23 Rahmenbedingungen für Funktionärinnen und Funktionäre <br>sowie Dienstpersonal
 
@@ -191,9 +191,9 @@ Der Bund richtet im Rahmen der bewilligten Kredite pro teilnehmenden Angehörige
 
 <sup>2</sup> Werden für die Organisation ganze Truppeneinheiten, Truppenkörper oder Schulen eingesetzt, so sind die betreffenden Angehörigen der Armee von der truppeneigenen Küche zu verpflegen.
 
-## 8. Abschnitt: Sold, Anrechnung, Material und Versicherung[^28]
+## 8. Abschnitt: Sold, Anrechnung, Material und Versicherung[^29]
 
-###### Art. 23a[^29] Sold und Anrechnung
+###### Art. 23a[^30] Sold und Anrechnung
 
 <sup>1</sup> Angehörige der Armee, die im Rahmen eines Grundausbildungsdienstes oder eines Fortbildungsdienstes der Truppe an Tätigkeiten nach diesem Kapitel teilnehmen, erhalten für die entsprechenden Tage Sold.
 
@@ -222,13 +222,13 @@ Keinen Anspruch auf Sold haben:
 
 ###### Art. 26 Militärversicherung
 
-Wer als Angehöriger der Armee oder als ehemaliger Angehöriger der Armee an den ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnimmt oder mitwirkt, ist im Rahmen des Bundesgesetzes vom 19. Juni 1992[^30] über die Militärversicherung versichert.
+Wer als Angehöriger der Armee oder als ehemaliger Angehöriger der Armee an den ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnimmt oder mitwirkt, ist im Rahmen des Bundesgesetzes vom 19. Juni 1992[^31] über die Militärversicherung versichert.
 
 ###### Art. 27 Unfallversicherung
 
 Die Gruppe Verteidigung schliesst im Einvernehmen mit der Eidgenössischen Finanzverwaltung eine Unfallversicherung ab für nicht militärversicherte Personen, die an ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnehmen dürfen.
 
-# 2a. Kapitel:[^31] Spitzensport im Militärdienst
+# 2a. Kapitel:[^32] Spitzensport im Militärdienst
 
 ###### Art. 27a Selektion
 
@@ -242,25 +242,38 @@ Die Gruppe Verteidigung schliesst im Einvernehmen mit der Eidgenössischen Finan
 
 <sup>2</sup>
 
-Sportsoldaten und CISM-Soldaten sowie Angehörige der Armee, die als deren Trainer, Trainerinnen, Betreuer, Betreuerinnen, Funktionäre oder Funktionärinnen eingesetzt werden, können jährlich:[^32]
+Sportsoldaten und CISM-Soldaten sowie Angehörige der Armee, die als deren Trainer, Trainerinnen, Betreuer, Betreuerinnen, Funktionäre oder Funktionärinnen eingesetzt werden, können jährlich:[^33]
 
 - a. höchstens 30 Tage besoldeten Militärdienst im Rahmen von Fortbildungsdiensten der Truppe mit Anrechnung an die Ausbildungsdienstpflicht für den Spitzensport nutzen;
 - b. zusätzlich höchstens 100 Tage besoldeten Militärdienst ohne Anrechnung an die Ausbildungsdienstpflicht leisten.
 
-<sup>3</sup> Auf Sportsoldaten und CISM-Soldaten, die als Zeitmilitär angestellt sind, sind die Absätze 1 und 2 nicht anwendbar.
+<sup>3</sup> Auf Sportsoldaten und CISM-Soldaten, die als Zeitmilitär angestellt sind, sind die Absätze 1 und 2 Buchstabe b nicht anwendbar.[^34]
 
-<sup>4</sup> Angehörige der Armee, die im Stab Kompetenzzentrum Sport der Armee oder im Fachstab Sport eingeteilt sind, können zur tageweisen Leistung der Wiederholungskurse aufgeboten werden.[^33]
+<sup>4</sup> Angehörige der Armee, die im Stab Kompetenzzentrum Sport der Armee oder im Fachstab Sport eingeteilt sind, können zur tageweisen Leistung der Wiederholungskurse aufgeboten werden.[^35]
 
-<sup>5</sup> Der Militärdienst wird waffenlos geleistet.[^34]
+<sup>5</sup> Der Militärdienst wird waffenlos geleistet.[^36]
+
+<sup>6</sup>
+
+Für Militärdienste im Ausland, die nicht im Rahmen von Artikel 7 geleistet werden, gelten die folgenden Bestimmungen:
+
+- a. Die Militärdienstleistenden tragen zivile Kleidung.
+- b. Sie erhalten Sold und Erwerbsersatz.
+- c. Sie sind militärversichert.
+- d. Sie organisieren und finanzieren Verpflegung, Unterkunft und Transporte selber; vorbehalten bleibt die Unterstützung durch Dritte.
+- e. Sie besorgen und finanzieren die benötigte Ausrüstung selber; vorbehalten bleibt die Unterstützung durch Dritte.
+- f. Sie dürfen gemäss den vor Ort geltenden gesetzlichen Bestimmungen Privatfahrzeuge führen.
+- g. Sie regeln in einer Vereinbarung mit dem Kommando Ausbildung die Einzelheiten für Militärdienste nach diesem Absatz.
+- h. Vorbehältlich der gesetzlichen Leistungen der Militärversicherung haftet der Bund für keine Schäden im Zusammenhang mit Militärdiensten nach diesem Absatz.[^37]
 
 ###### Art. 27c Training und Wettkämpfe
 
 Im Rahmen der Militärdienste nach Artikel 27*b* oder der Anstellung als Zeitmilitär können:
 
 - a. Sportsoldaten die Vorbereitungstage für internationale Wettkämpfe (wie Olympische Spiele, Welt- und Europameisterschaften) sowie die Wettkämpfe absolvieren;
-- b. CISM-Soldaten Trainingskurse für CISM-Wettkämpfe sowie die CISM-Wettkämpfe absolvieren.
+- b. CISM-Soldaten Trainingslager für CISM-Wettkämpfe sowie die CISM-Wettkämpfe absolvieren.
 
-###### Art. 27d[^35] Zuteilung oder Zuweisung
+###### Art. 27d[^38] Zuteilung oder Zuweisung
 
 <sup>1</sup>
 
@@ -281,7 +294,7 @@ Nach Absatz 1 zugeteilte und zugewiesene Personen:
 
 # 3. Kapitel: Schlussbestimmungen
 
-###### Art. 28[^36]
+###### Art. 28[^39]
 
 ###### Art. 29 Vollzug
 
@@ -289,24 +302,24 @@ Nach Absatz 1 zugeteilte und zugewiesene Personen:
 
 Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Weisungen. Sie legt insbesondere die Einzelheiten fest über:
 
-- a. die Trainingskurs- und Wettkampftätigkeit von Kadern sowie Wettkämpferinnen und Wettkämpfern in den verschiedenen Disziplinen des CISM;
+- a. die Trainingslager- und Wettkampftätigkeit von Kadern sowie Wettkämpferinnen und Wettkämpfern in den verschiedenen Disziplinen des CISM;
 - b. die Einladung von ausländischen Armeedelegationen und die Abrechnung der anrechenbaren Kosten;
 - c. die Teilnahme an Meisterschaften ausländischer Armeen, die Selektion, Abkommandierung und die Abrechnung der anrechenbaren Kosten;
 - d. die Organisation und Teilnahme an Militärwettkämpfen an kantonalen Schützenfesten;
-- e.[^37] …
+- e.[^40] …
 
 <sup>2</sup>
 
 Sie bezeichnet eine zentrale Stelle, die verantwortlich ist für:
 
 - a. die Steuerung des Bedarfs an ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe;
-- b. die Einhaltung der Vorschriften über die Besoldung und die Anrechnung an die Ausbildungsdienstpflicht von ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe.[^38]
+- b. die Einhaltung der Vorschriften über die Besoldung und die Anrechnung an die Ausbildungsdienstpflicht von ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe.[^41]
 
-<sup>3</sup> Sie erstattet dem Chef der Armee jährlich Bericht über die ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe und beurteilt darin deren weiteren Bedarf und Nutzen für die Armee.[^39]
+<sup>3</sup> Sie erstattet dem Chef der Armee jährlich Bericht über die ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe und beurteilt darin deren weiteren Bedarf und Nutzen für die Armee.[^42]
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Februar 1996[^40] über die ausserdienstliche Tätigkeit der Truppe wird aufgehoben.
+Die Verordnung vom 28. Februar 1996[^43] über die ausserdienstliche Tätigkeit der Truppe wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -315,7 +328,7 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 [^1]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^2]: SR 415.0
 [^3]: SR 510.10
-[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
+[^4]: Fassung gemäss Anhang 7 Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
 [^5]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^6]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^7]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
@@ -324,31 +337,34 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 [^10]: Eingefügt durch Ziff. I der V vom 4. Juni 2010 (AS 2010 2667). Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
 [^11]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^12]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^13]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
+[^13]: Ausdruck gemäss Anhang 7 Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^14]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
-[^15]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^16]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
-[^17]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
-[^18]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^19]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013 (AS 2013 2761). Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
-[^20]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
-[^21]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^15]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
+[^16]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^17]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
+[^18]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
+[^19]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^20]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013 (AS 2013 2761). Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
+[^21]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
 [^22]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^23]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
-[^24]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^25]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
-[^26]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^23]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^24]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
+[^25]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^26]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
 [^27]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^28]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^29]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^30]: SR 833.1
-[^31]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^32]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
+[^29]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^30]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^31]: SR 833.1
+[^32]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^33]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
-[^34]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
-[^35]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
-[^36]: Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^37]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
-[^38]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^39]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
-[^40]: [AS 1996 1026, 1999 1295]
+[^34]: Fassung gemäss Anhang 7 Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
+[^35]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
+[^36]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
+[^37]: Eingefügt durch Anhang 7 Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
+[^38]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7493).
+[^39]: Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^40]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
+[^41]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^42]: Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
+[^43]: [AS 1996 1026; 1999 1295]
