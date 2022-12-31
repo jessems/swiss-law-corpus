@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506"
 title: "Loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre (LCPR)"
 short: "LCPR"
 lang: "fr"
-version: "1996-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/19960201/fr/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-19960201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,27 +16,31 @@ Loi fédérale <br>sur les chemins pour piétons et les chemins de randonnée p�
 
 (LCPR)
 
-du 4 octobre 1985 (Etat le 1<sup>er</sup> février 1996)
+du 4 octobre 1985 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 37<sup>quater</sup> de la constitution fédérale[^1];
+vu les art. 75*a*, al. 3, et 88 de la Constitution[^1],[^2]
 
-vu le message du Conseil fédéral du 26 septembre 1983[^2],
+vu le message du Conseil fédéral du 26 septembre 1983[^3],
 
 arrête:
 
 # Section 1 But et définitions
 
-###### Art. 1 But
+###### Art. 1[^4] Objet
 
-La présente loi a pour but l’établissement des plans des réseaux communicants de chemins pour piétons et de chemins de randonnée pédestre, ainsi que l’aménagement et la conservation de ces réseaux.
+La présente loi règle:
+
+- a. les principes que les cantons et les communes doivent respecter en matière de planification, d’aménagement et d’entretien des réseaux de chemins pour piétons et de chemins de randonnée pédestre;
+- b. le soutien que la Confédération apporte aux cantons et aux communes en matière de planification, d’aménagement et d’entretien des réseaux de chemins pour piétons et de chemins de randonnée pédestre et en matière d’information du public sur ces réseaux;
+- c. les tâches de la Confédération dans le domaine des réseaux de chemins pour piétons et de chemins de randonnée pédestre.
 
 ###### Art. 2 Réseaux de chemins pour piétons
 
 <sup>1</sup> Les réseaux de chemins pour piétons se trouvent en règle générale à l’intérieur des agglomérations.
 
-<sup>2</sup> Ces réseaux comprennent les chemins pour piétons proprement dits, les zones piétonnes, les rues résidentielles et autres voies du même type, judicieusement raccordés. Les trottoirs et les passages pour piétons peuvent servir de jonction.
+<sup>2</sup> Ils comprennent les chemins pour piétons, les zones piétonnes, les zones de rencontre et les autres infrastructures du même type, judicieusement raccordés. Les trottoirs et les passages pour piétons peuvent servir de jonction.[^5]
 
 <sup>3</sup> Les chemins pour piétons desservent et relient notamment les zones résidentielles, les lieux de travail, les jardins d’enfants et les écoles, les arrêts des transports publics, les établissements publics, les lieux de détente et les centres d’achat.
 
@@ -104,6 +108,12 @@ Les chemins pour piétons et les chemins de randonnée pédestre doivent notamme
 
 La Confédération et les cantons prennent également en considération les intérêts de l’agriculture, de l’économie forestière, de la protection de la nature et du paysage ainsi que de la défense nationale.
 
+###### Art. 9a[^6] Mise à disposition de géodonnées de base
+
+<sup>1</sup> Les cantons mettent à la disposition de la Confédération les géodonnées de base actualisées concernant leurs réseaux de chemins pour piétons et de chemins de randonnée pédestre.
+
+<sup>2</sup> Le service spécialisé de la Confédération responsable des chemins pour piétons et des chemins de randonnée pédestre peut édicter des prescriptions relatives aux exigences qualitatives et techniques auxquelles ces géodonnées de base doivent répondre.
+
 # Section 3 Tâches spéciales de la Confédération
 
 ###### Art. 10 Dans les domaines relevant de sa compétence
@@ -122,9 +132,39 @@ Dans l’accomplissement de leurs tâches, les services fédéraux s’efforcent
 
 La Confédération peut, par des conseils techniques et de la documentation, aider les cantons à établir des plans de réseaux de chemins pour piétons et de chemins de randonnée pédestre, ainsi qu’à aménager, conserver et remplacer ces chemins.
 
-###### Art. 12 Aide aux organisations privées spécialisées
+###### Art. 11a[^7] Information du public
 
-La Confédération peut allouer des subventions aux organisations privées spécialisées d’importance nationale pour leurs activités au sens de l’art. 8.
+<sup>1</sup>
+
+La Confédération informe le public:
+
+- a. sur l’importance des réseaux de chemins pour piétons et de chemins de randonnée pédestre pour les déplacements des personnes, les loisirs et le tourisme;
+- b. sur les connaissances fondamentales en matière de planification, d’aménagement et d’entretien des réseaux de chemins pour piétons et de chemins de randonnée pédestre.
+
+<sup>2</sup> Elle peut soutenir les cantons et les tiers lorsqu’ils informent le public sur les sujets visés à l’al. 1.
+
+<sup>3</sup> Elle publie des géodonnées de base harmonisées sur la qualité et la disponibilité des réseaux de chemins pour piétons et de chemins de randonnée pédestre.
+
+<sup>4</sup> L’Office fédéral de topographie représente les réseaux de chemins pour piétons et de chemins de randonnée pédestre dans les modèles du territoire et les cartes nationales à l’aide des géodonnées de base de la mensuration nationale topographique et cartographique.
+
+###### Art. 12[^8] Collaboration avec des organisations privées spécialisées
+
+<sup>1</sup>
+
+La Confédération peut faire appel à des organisations privées spécialisées qui sont actives au niveau national dans le domaine des chemins pour piétons et des chemins de randonnée pédestre pour l’accomplissement des tâches suivantes:
+
+- a. conseiller les cantons, les communes et les tiers;
+- b. fournir des bases décisionnelles pour les cantons, les communes et les tiers;
+- c. informer le public.
+
+<sup>2</sup> Elle peut allouer des aides financières à des organisations privées spécialisées pour les tâches visées à l’al. 1. Elle conclut à cette fin des contrats de droit public avec elles.
+
+<sup>3</sup>
+
+Les organisations privées spécialisées qui remplissent les conditions suivantes ont droit aux aides:
+
+- a. elles sont actives au niveau national dans le domaine des chemins pour piétons et des chemins de randonnée pédestre;
+- b. elles poursuivent, conformément à leurs statuts, un but non lucratif dans le domaine des chemins pour piétons et des chemins de randonnée pédestre depuis au moins 3 ans; si elles exercent des activités à but lucratif, celles-ci doivent servir le but non lucratif.
 
 # Section 4 Organisation et protection juridique
 
@@ -139,15 +179,15 @@ Les cantons désignent ceux de leurs services qui s’occupent des chemins pour 
 Ont également qualité pour recourir dans les procédures fédérales et cantonales, indépendamment des autres dispositions en la matière:
 
 - a. les communes, lorsque leur territoire est en cause;
-- b. les organisations spécialisées d’importance nationale, reconnues par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^3].[^4]
+- b. les organisations spécialisées d’importance nationale, reconnues par le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^9].[^10]
 
 <sup>2</sup> Les cantons peuvent également recourir contre des décisions des autorités fédérales.
 
-<sup>3</sup> Lorsque la procédure comporte un droit de recours au sens du al. 1, l’autorité communique sa décision aux communes et aux organisations spécialisées par écrit ou par une publication dans la Feuille fédérale ou dans l’organe officiel du canton. Les communes et les organisations qui n’ont pas formé de recours ne peuvent plus intervenir comme partie dans la suite de la procédure que si la décision est modifiée en faveur d’une autre partie et qu’elle leur porte atteinte.[^5]
+<sup>3</sup> Lorsque la procédure comporte un droit de recours au sens du al. 1, l’autorité communique sa décision aux communes et aux organisations spécialisées par écrit ou par une publication dans la Feuille fédérale ou dans l’organe officiel du canton. Les communes et les organisations qui n’ont pas formé de recours ne peuvent plus intervenir comme partie dans la suite de la procédure que si la décision est modifiée en faveur d’une autre partie et qu’elle leur porte atteinte.[^11]
 
-<sup>4</sup> Lorsque le droit fédéral ou cantonal prévoit une procédure d’opposition antérieure à la prise de décision, les communes et les organisations n’ont qualité pour recourir que si elles sont intervenues dans la procédure d’opposition à titre de partie. Dans ce cas, la demande doit être publiée conformément aux règles énoncées à l’al. 3.[^6]
+<sup>4</sup> Lorsque le droit fédéral ou cantonal prévoit une procédure d’opposition antérieure à la prise de décision, les communes et les organisations n’ont qualité pour recourir que si elles sont intervenues dans la procédure d’opposition à titre de partie. Dans ce cas, la demande doit être publiée conformément aux règles énoncées à l’al. 3.[^12]
 
-<sup>5</sup> L’al. 3 n’est pas applicable lorsque la décision sur le projet est rendue dans la procédure prévue par la loi fédérale du 20 juin 1930 sur l’expropriation[^7].[^8]
+<sup>5</sup> L’al. 3 n’est pas applicable lorsque la décision sur le projet est rendue dans la procédure prévue par la loi fédérale du 20 juin 1930 sur l’expropriation[^13].[^14]
 
 # Section 5 Dispositions finales
 
@@ -169,14 +209,20 @@ Ont également qualité pour recourir dans les procédures fédérales et canton
 
 <sup>2</sup> Le Conseil fédéral fixe la date d’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1987[^9]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1987[^15]
 
-[^1]: [RS 1 3; RO 1979 678]
-[^2]: FF 1983 IV 1
-[^3]: La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RO 1998 1526).
-[^4]: Voir l’O du DETEC du 16 avr. 1993 (RS 704.5).
-[^5]: Introduit par le ch. II 2 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
-[^6]: Introduit par le ch. II 2 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
-[^7]: RS 711
-[^8]: Introduit par le ch. II 2 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
-[^9]: ACF du 26 nov. 1986 (RO 1986 2510)
+[^1]: RS 101
+[^2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022 sur les voies cyclables, en vigueur depuis le 1er janv. 2023 (RO 2022 790; FF 2021 1260).
+[^3]: FF 1983 IV 1
+[^4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022 sur les voies cyclables, en vigueur depuis le 1er janv. 2023 (RO 2022 790; FF 2021 1260).
+[^5]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022 sur les voies cyclables, en vigueur depuis le 1er janv. 2023 (RO 2022 790; FF 2021 1260).
+[^6]: Introduit par l’annexe ch. 1 de la LF du 18 mars 2022 sur les voies cyclables, en vigueur depuis le 1er janv. 2023 (RO 2022 790; FF 2021 1260).
+[^7]: Introduit par l’annexe ch. 1 de la LF du 18 mars 2022 sur les voies cyclables, en vigueur depuis le 1er janv. 2023 (RO 2022 790; FF 2021 1260).
+[^8]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022 sur les voies cyclables, en vigueur depuis le 1er janv. 2023 (RO 2022 790; FF 2021 1260).
+[^9]: La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin 1998 sur les publications officielles (RO 1998 1526).
+[^10]: Voir l’O du DETEC du 16 avr. 1993 (RS 704.5).
+[^11]: Introduit par le ch. II 2 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+[^12]: Introduit par le ch. II 2 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+[^13]: RS 711
+[^14]: Introduit par le ch. II 2 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+[^15]: ACF du 26 nov. 1986 (RO 1986 2510)
