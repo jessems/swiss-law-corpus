@@ -3,221 +3,126 @@ jurisdiction: "FR"
 number: "116.1"
 title: "Gesetz über das Petitionsrecht"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/220141/fr"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/116.1/versions/7656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5415"
-format: "pdf"
+format: "lexwork"
 ---
 
 116.1
+
 Loi sur le droit de pétition
-du 21.05.1987 (version entrée en vigueur le 01.01.2007)
+
+du 21.05.1987 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
+
 Vu l'article 33 de la Constitution fédérale du 18 avril 1999;
+
 Vu l'article 25 de la Constitution du canton de Fribourg du 16 mai 2004;
+
 Vu le message du Conseil d'Etat du 14 avril 1987;
+
 Sur la proposition de cette autorité,
 
 Décrète:
-Art. 1
-Définition
-1
-La pétition est un écrit, portant ce titre ou apparaissant comme telle, par lequel une ou plusieurs personnes adressent librement une doléance, une proposition ou un vœu à une autorité législative, judiciaire, exécutive ou administrative de l'Etat, d'une commune ou d'une autre collectivité publique.
-2
-La pétition adressée à une autorité judiciaire ne peut avoir pour objet une
-chose jugée ou à juger.
-Art. 2
-Qualité pour agir
-1
-Toute personne capable de discernement est habile à exercer le droit de pétition.
-2
-Les personnes morales ne jouissent de ce droit que dans les limites de leur
-but.
-Art. 3
-Forme
-1
-La pétition porte la signature de son ou de ses auteurs dont elle indique le
-domicile ou le siège.
-2
-La signature ne peut être apposée par un représentant qu'en cas d'incapacité
-physique du pétitionnaire.
-Art. 4
-Protection
-1
-L'exercice régulier du droit de pétition ne peut faire l'objet d'une sanction de
-quelque nature que ce soit.
-1
 
-116.1
+###### Art. 1 Définition
 
-Droit de pétition – L
+<sup>1</sup> La pétition est un écrit, portant ce titre ou apparaissant comme telle, par lequel une ou plusieurs personnes adressent librement une doléance, une proposition ou un vœu à une autorité législative, judiciaire, exécutive ou administrative de l'Etat, d'une commune ou d'une autre collectivité publique.
 
-Art. 5
-Procédure
-1
-L'autorité qui reçoit une pétition l'étudie et procède, dans les limites de sa
-compétence, aux auditions et demandes de renseignements nécessaires.
-2
-Les autres autorités ainsi que leurs services doivent apporter leur collaboration à l'étude de la pétition, dans les limites de leur compétence.
-3
-La pétition adressée au Grand Conseil est transmise à la commission permanente concernée, qui l'étudie et formule des propositions motivées en principe
-dans les cinq mois qui suivent la réception. Le Grand Conseil se prononce
-durant la session pour laquelle la commission lui a remis son rapport. S'il apparaît que la pétition est manifestement irrecevable ou mal fondée, la commission permanente est compétente pour la classer et en informe le pétitionnaire.
-Art. 6
-Décision
-1
-Après examen de la pétition, l'autorité doit, soit:
-a) y donner suite, dans les limites de sa compétence;
-b) refuser d'y donner suite;
-c) la renvoyer à l'autorité compétente.
-2
-Lorsque l'objet de la pétition est, en même temps, objet d'un litige ou d'une
-procédure, la décision est différée jusqu'à droit connu. Le pétitionnaire en est
-informé.
-Art. 7
-Réponse
-1
-L'autorité donne une réponse motivée au pétitionnaire ou à son représentant.
-2
-Si la pétition est signée par plusieurs personnes, la communication est faite
-au premier des signataires apte à la recevoir, à charge pour lui d'en informer
-ses cosignataires.
-3
-La réponse est portée à la connaissance des personnes qui justifient d'un intérêt légitime.
-Art. 8
-Secret
-1
-L'identité des pétitionnaires ne peut être communiquée que s'ils y consentent
-ou si les circonstances permettent de présumer un tel consentement, ou dans
-d'autres cas prévus par la législation sur la protection des données.
-2
-Toutefois, lorsqu'une pétition, qui ne concerne pas une affaire personnelle,
-est soumise au Grand Conseil, l'identité des pétitionnaires peut être communiquée.
+<sup>2</sup> La pétition adressée à une autorité judiciaire ne peut avoir pour objet une chose jugée ou à juger.
 
-2
+###### Art. 2 Qualité pour agir
 
-116.1
+<sup>1</sup> Toute personne capable de discernement est habile à exercer le droit de pétition.
 
-Droit de pétition – L
+<sup>2</sup> Les personnes morales ne jouissent de ce droit que dans les limites de leur but.
 
-Art. 9
-Abrogation
-1
-Le décret du 23 mai 1849 concernant l'exercice du droit de pétition est abrogé.
-Art. 10
-Entrée en vigueur
-1
-Le Conseil d'Etat est chargé de l'exécution de cette loi dont il fixe la date
-d'entrée en vigueur. 1)
+###### Art. 3 Forme
 
-1)
+<sup>1</sup> La pétition porte la signature de son ou de ses auteurs dont elle indique le domicile ou le siège.
 
-Date d'entrée en vigueur: 1er janvier 1988 (ACE 21.09.1987).
+<sup>2</sup> La signature ne peut être apposée par un représentant qu'en cas d'incapacité physique du pétitionnaire.
 
-3
+###### Art. 4 Protection
 
-116.1
+<sup>1</sup> L'exercice régulier du droit de pétition ne peut faire l'objet d'une sanction de quelque nature que ce soit.
 
-Droit de pétition – L
-Tableau des modifications – Par date d'adoption
-Adoption
+###### Art. 5 Procédure
 
-Elément touché
+<sup>1</sup> L'autorité qui reçoit une pétition l'étudie et procède, dans les limites de sa compétence, aux auditions et demandes de renseignements nécessaires.
 
-21.05.1987
-15.11.1996
-15.11.2000
-07.09.2006
-07.09.2006
-07.09.2006
-07.09.2006
+<sup>2</sup> Les autres autorités ainsi que leurs services doivent apporter leur collaboration à l'étude de la pétition, dans les limites de leur compétence.
 
-Acte
-Art. 5
-Art. 5
-Préambule
-Art. 5
-Art. 7
-Art. 8
+<sup>3</sup> La pétition adressée au Grand Conseil est transmise à la Commission des grâces, des pétitions et des motions populaires, qui l'étudie et formule des propositions motivées en principe dans les cinq mois qui suivent la réception. S'il apparaît que la pétition est manifestement irrecevable ou mal fondée, la Commission la classe et en informe le ou la pétitionnaire.
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+<sup>4</sup> La Commission adresse au Conseil d'Etat une copie de son rapport au Grand Conseil.
 
-Entrée en
-vigueur
-01.01.1988
-01.01.1997
-01.01.2001
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
+<sup>5</sup> Le Grand Conseil se prononce sur la pétition qui lui est adressée durant la session pour laquelle la commission lui a remis son rapport.
 
-Source (ROF depuis 2002)
+###### Art. 6 Décision
 
-Entrée en
-vigueur
-01.01.1988
-01.01.2007
-01.01.1997
-01.01.2001
-01.01.2007
-01.01.2007
-01.01.2007
+<sup>1</sup> Après examen de la pétition, l'autorité doit, soit:
 
-Source (ROF depuis 2002)
+- a) y donner suite, dans les limites de sa compétence;
+- b) refuser d'y donner suite;
+- c) la renvoyer à l'autorité compétente.
+
+<sup>2</sup> Lorsque l'objet de la pétition est, en même temps, objet d'un litige ou d'une procédure, la décision est différée jusqu'à droit connu. Le pétitionnaire en est informé.
+
+###### Art. 7 Réponse
+
+<sup>1</sup> L'autorité donne une réponse motivée au pétitionnaire ou à son représentant.
+
+<sup>2</sup> Si la pétition est signée par plusieurs personnes, la communication est faite au premier des signataires apte à la recevoir, à charge pour lui d'en informer ses cosignataires.
+
+<sup>3</sup> La réponse est portée à la connaissance des personnes qui justifient d'un intérêt légitime.
+
+###### Art. 8 Secret
+
+<sup>1</sup> L'identité des pétitionnaires ne peut être communiquée que s'ils y consentent ou si les circonstances permettent de présumer un tel consentement, ou dans d'autres cas prévus par la législation sur la protection des données.
+
+<sup>2</sup> Toutefois, lorsqu'une pétition, qui ne concerne pas une affaire personnelle, est soumise au Grand Conseil, l'identité des pétitionnaires peut être communiquée.
+
+###### Art. 9 Abrogation
+
+<sup>1</sup> Le décret du 23 mai 1849 concernant l'exercice du droit de pétition est abrogé.
+
+###### Art. 10 Entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de cette loi dont il fixe la date d'entrée en vigueur.[^1]
 
 BL/AGS 1987 f 156 / d 159
-BL/AGS 1996 f 676 / d 686
-BL/AGS 2000 f 700 / d 677
-2006_091
-2006_091
-2006_091
-2006_091
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Préambule
-Art. 5
-Art. 5
-Art. 5
-Art. 7
-Art. 8
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 21.05.1987 | Acte | acte de base | 01.01.1988 | BL/AGS 1987 f 156 / d 159 |
+| 15.11.1996 | Art. 5 | modifié | 01.01.1997 | BL/AGS 1996 f 676 / d 686 |
+| 15.11.2000 | Art. 5 | modifié | 01.01.2001 | BL/AGS 2000 f 700 / d 677 |
+| 07.09.2006 | Préambule | modifié | 01.01.2007 | 2006_091 |
+| 07.09.2006 | Art. 5 | modifié | 01.01.2007 | 2006_091 |
+| 07.09.2006 | Art. 7 | modifié | 01.01.2007 | 2006_091 |
+| 07.09.2006 | Art. 8 | modifié | 01.01.2007 | 2006_091 |
+| 13.10.2022 | Art. 5 al. 3 | modifié | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 5 al. 4 | introduit | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 5 al. 5 | introduit | 01.01.2023 | 2022_110 |
 
-Adoption
-21.05.1987
-07.09.2006
-15.11.1996
-15.11.2000
-07.09.2006
-07.09.2006
-07.09.2006
+# Tableau des modifications – Par article
 
-4
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 21.05.1987 | 01.01.1988 | BL/AGS 1987 f 156 / d 159 |
+| Préambule | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
+| Art. 5 | modifié | 15.11.1996 | 01.01.1997 | BL/AGS 1996 f 676 / d 686 |
+| Art. 5 | modifié | 15.11.2000 | 01.01.2001 | BL/AGS 2000 f 700 / d 677 |
+| Art. 5 | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
+| Art. 5 al. 3 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 5 al. 4 | introduit | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 5 al. 5 | introduit | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 7 | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
+| Art. 8 | modifié | 07.09.2006 | 01.01.2007 | 2006_091 |
 
-BL/AGS 1987 f 156 / d 159
-2006_091
-BL/AGS 1996 f 676 / d 686
-BL/AGS 2000 f 700 / d 677
-2006_091
-2006_091
-2006_091
+[^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1988 (ACE 21.09.1987).
