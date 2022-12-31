@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20220101-it-xml-7.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sull’assicurazione obbligatoria contro<br>la disoccupazione e l’indennità per insolvenza
 
-(Legge sull’assicurazione contro la disoccupazione, LADI**[^1]**)
+(Legge sull’assicurazione contro la disoccupazione, LADI[^1])
 
-del 25 giugno 1982 (Stato 1° gennaio 2022)
+del 25 giugno 1982 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1212,7 +1212,7 @@ L’ufficio di compensazione:
 - a. contabilizza i contributi pagati al fondo di compensazione dell’assicurazione contro la disoccupazione;
 - b. tiene i conti del fondo di compensazione;
 - c.[^286] controlla periodicamente la gestione delle casse e dei servizi cantonali; può delegare il controllo delle casse interamente o parzialmente ai Cantoni o a terzi;
-- [tab] c<sup>bis</sup>.[^287]<sup></sup>verifica l’adempimento dei compiti attribuiti alle casse e ai servizi cantonali;
+- c<sup>bis</sup>.[^287] verifica l’adempimento dei compiti attribuiti alle casse e ai servizi cantonali;
 - d. verifica i pagamenti delle casse o ne affida la revisione, in tutto o in parte, ai Cantoni o a un altro ente;
 - e.[^288] impartisce istruzioni ai titolari delle casse e ai servizi cantonali;
 - f.[^289] decide le pretese di risarcimento della Confederazione verso il titolare, il Cantone, il datore di lavoro e la cassa di compensazione dell’AVS (art. 82, 85*d*, 88 e 89*a*);
@@ -1221,9 +1221,9 @@ L’ufficio di compensazione:
 - i.[^291] ...
 - k.[^292] prende le decisioni giusta l’articolo 59*c*capoverso 3 e versa i sussidi previsti negli articoli 62 e 64*b*;
 - l. sorveglia le decisioni del servizio cantonale;
-- [tab] m.[^293] decide della computabilità delle spese amministrative delle casse, del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro;
+- m.[^293] decide della computabilità delle spese amministrative delle casse, del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro;
 - n. provvede al coordinamento con le altre assicurazioni sociali;
-- [tab] n<sup>bis</sup>.[^294] garantisce, unitamente ai Cantoni, la collaborazione nell’ambito della rete EURES (European Employment Services) secondo l’allegato I articolo 11 dell’Accordo del 21 giugno 1999[^295] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone);
+- n<sup>bis</sup>.[^294] garantisce, unitamente ai Cantoni, la collaborazione nell’ambito della rete EURES (European Employment Services) secondo l’allegato I articolo 11 dell’Accordo del 21 giugno 1999[^295] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone);
 - o.[^296] ...
 - p.[^297] coordina l’esecuzione dei provvedimenti inerenti al mercato del lavoro, che può esso stesso elaborare;
 - q.[^298] prende disposizioni per l’applicazione dell’articolo 59*a*;
@@ -1279,7 +1279,7 @@ Esso sottopone alla commissione di sorveglianza:
 
 I servizi cantonali:
 
-- [tab] a.[^310] consigliano i disoccupati e si adoperano per collocarli, eventualmente in collaborazione con le istituzioni di collocamento paritetiche o con quelle gestite dalle organizzazioni dei titolari delle casse o con uffici privati di collocamento; essi procedono nel corso del primo mese di disoccupazione controllata ad un esame approfondito delle possibilità di reintegrazione dell’assicurato;
+- a.[^310] consigliano i disoccupati e si adoperano per collocarli, eventualmente in collaborazione con le istituzioni di collocamento paritetiche o con quelle gestite dalle organizzazioni dei titolari delle casse o con uffici privati di collocamento; essi procedono nel corso del primo mese di disoccupazione controllata ad un esame approfondito delle possibilità di reintegrazione dell’assicurato;
 - b. appurano il diritto alle prestazioni nella misura in cui tale compito è loro demandato dalla presente legge;
 - c. decidono sull’adeguatezza di un’occupazione, assegnano agli assicurati un’occupazione adeguata e impartiscono loro istruzioni giusta l’articolo 17 capoverso 3;
 - d. verificano l’idoneità al collocamento dei disoccupati;
@@ -1458,7 +1458,7 @@ L’assicurazione contro la disoccupazione è finanziata con:
 
 <sup>3</sup> ...[^354]
 
-<sup>4</sup> Se è prevedibile che alla fine del 2021 il debito del fondo di compensazione superi il 2,5 per cento della somma dei salari soggetti a contribuzione e se questo superamento è riconducibile all’epidemia di COVID-19, la Confederazione può erogare al fondo di compensazione un contributo straordinario.[^355]
+<sup>4</sup> ...[^355]
 
 ###### Art. 90b[^356] Equilibrio annuale dei conti
 
@@ -1597,7 +1597,7 @@ Purché nessun interesse privato preponderante vi si opponga, gli organi incaric
 - a. ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere i compiti conferiti loro dalla presente legge;
 - a<sup>bis</sup>.[^406] agli organi di esecuzione delle leggi cantonali di aiuto ai disoccupati;
 - b. agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge federale;
-- [tab] b<sup>bis</sup>.[^407] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero d’assicurato dell’AVS;
+- b<sup>bis</sup>.[^407] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero d’assicurato dell’AVS;
 - b<sup>ter</sup>.[^408] alle autorità competenti in materia di stranieri, conformemente all’articolo 97 capoverso 3 della legge federale del 16 dicembre 2005[^409] sugli stranieri e la loro integrazione[^410];
 - c. alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990[^411] sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
 - c<sup>bis</sup>.[^412] alle autorità fiscali cantonali, se il diritto cantonale prevede che il conteggio delle prestazioni sia trasmesso loro direttamente;
@@ -2199,10 +2199,10 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^351]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^352]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^353]: Introdotto dal n. I 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco e migliorare la competitività (RU 2011 4497; FF 2011 6005). Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 373; FF 2019 6861).
-[^354]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta il n. I della LF del 19 mar. 2021 (Contributo straordinario 2021 al fondo di compensazione), in vigore dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 154; FF 2021 285).
+[^354]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta il n. III 4 della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
 [^355]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione), in vigore dal 26 set. 2020 al 31 dic. 2022 (RU 2020 3847; FF 2020 5879).
 [^356]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^357]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
+[^357]: [RU 1990 985; 1995 836 n. II; 1996 3042; 1997 2022 all. n. 2, 2465 all. n. 11; 1998 1202 art. 7 n. 3, 2847 all. n. 5; 1999 3131; 2000 273 all. n. 7; 2001 707 art. 31 n. 2; 2002 2471; 2003 535, 4265, 5191; 2004 1633 n. I 6, 1985 all. n. II 3, 2143. RU 2006 1275 art. 64]. Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
 [^358]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^359]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^360]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 3093; FF 2000 1588).
@@ -2315,7 +2315,7 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^467]: La mod. può essere consultata alla RU 1982 2184.
 [^468]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1 806; FF 1994 I 312).
 [^469]: La mod. può essere consultata alla RU 1996 273.
-[^470]: [RU 1977 208, 1982 166 1894]
+[^470]: [RU 1977 208; 1982 166, 1894]
 [^471]: [RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535, 1975 1078 n. I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
 [^472]: [RU 1975 1078, 1977 208 art. 37]
 [^473]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
