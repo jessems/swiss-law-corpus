@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82162/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf-layout"
 ---
@@ -60,9 +60,9 @@ Für den Stellenplan gelten die Bestimmungen des Personalgesetzes[^8] und der en
 
 <sup>2</sup> Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
 
-###### § 7 Pensionierung
+###### § 7[^12] Pensionierung
 
-Das unbefristete Arbeitsverhältnis endigt ohne Kündigung am letzten Tag des jeweiligen Semesters, in welchem die Lehrperson die Altersgrenze erreicht.
+Das unbefristete Arbeitsverhältnis endigt ohne Kündigung am letzten Tag des jeweiligen Semesters, in welchem die Lehrperson die Altersgrenze erreicht. Es kann im Sinne von § 18 Abs. 4 Personalgesetz verlängert werden.
 
 # III. Beruflicher Auftrag, Pflichten und Rechte
 
@@ -102,9 +102,9 @@ Die Lehrpersonen erfüllen im Regelfall einen dreiteiligen beruflichen Auftrag:
 
 <sup>2</sup> Ausnahmen regelt der Regierungsrat.
 
-###### § 12 Schulleitung
+###### § 12[^13] Schulleitung
 
-Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50 Prozent betragen, werden für diese Führungstätigkeit um eine Lohnklasse höher eingereiht als für die Lehrtätigkeit.
+Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50 Prozent betragen, werden für diese Führungstätigkeit um ein Lohnband höher eingereiht als für die Lehrtätigkeit.
 
 ###### § 13 Altersentlastung
 
@@ -132,9 +132,9 @@ Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50 Proze
 
 <sup>2</sup> Über die ordentliche Unterrichtsverpflichtung hinausgehende, effektiv erteilte Einzellektionen werden zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion entschädigt.
 
-###### § 16[^12] Entschädigung für besondere Funktionen und Aufgaben
+###### § 16[^14] Entschädigung für besondere Funktionen und Aufgaben
 
-<sup>1</sup> Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen, werden nach dem Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder vom 29. Oktober 1997[^13] entschädigt.
+<sup>1</sup> Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen, werden nach dem Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder vom 29. Oktober 1997[^15] entschädigt.
 
 <sup>2</sup> Der Regierungsrat erlässt Richtlinien über die Entschädigung und die Festsetzung von Entlastungen für Lehrpersonen, die neben ihrem beruflichen Auftrag gemäss § 8 zusätzliche besondere Funktionen oder Aufgaben im Dienst der Schule übernehmen.
 
@@ -186,51 +186,44 @@ Das Dienstaltersgeschenk kann nicht in Form eines besoldeten Urlaubs bezogen wer
 
 ###### § 25 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000[^14] aufgehoben.
+Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000[^16] aufgehoben.
 
 ###### § 26 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^15]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^17]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-# Anhang: Richtpositionen der Lehrpersonen an Mittel- und Berufsfachschulen
+# Anhang: Richtpositionen der Lehrpersonen an Mittel- und Berufsfachschulen[^18]
 
-Tiefere Einreihung in den Lohnklassen Für alle Richtpositionen gilt:
+Tiefere Einreihung in den Lohnbändern Für alle Richtpositionen gilt:
 
-- − Fehlt der verlangte (Fach)Ausbildungsabschluss oder die didaktische Ausbildung, erfolgt die Einreihung eine Lohnklasse tiefer.
-- − Fehlen beide Voraussetzungen, erfolgt die Einreihung um zwei Lohnklassen tiefer.
-- − Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
+- – Fehlt der verlangte (Fach)Ausbildungsabschluss oder die didaktische Ausbildung, erfolgt die Einreihung ein Lohnband tiefer.
+- – Fehlen beide Voraussetzungen, erfolgt die Einreihung um zwei Lohnbänder tiefer.
+- – Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
 
-# A. Lehrpersonen mit vollem beruflichem Auftrag gemäss § 8
+# A. Lehrpersonen mit vollem beruflichem Auftrag gemäss § 8[^19]
 
-Lohnklasse 22
+Lohnband 15
 
-- − Lehrpersonen an Mittelschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Mittelschule befähigt
-- − Lehrpersonen an Berufsfachschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Berufsmittelschule befähigt
+- – Lehrpersonen an Mittelschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Mittelschule befähigt
+- – Lehrpersonen an Berufsfachschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Berufsmittelschule befähigt
 
-Lohnklasse 21
+Lohnband 14
 
-- − Lehrpersonen an Mittel- oder Berufsfachschulen mit einem Bachelorabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung
-- − Lehrpersonen an Berufsfachschulen mit einem eidg. Diplom als Berufsschullehrperson (1800 Lernstunden)
+- – Lehrpersonen an Mittel- oder Berufsfachschulen mit einem Bachelorabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung
+- – Lehrpersonen an Berufsfachschulen mit einem eidg. Diplom als Berufsschullehrperson (1800 Lernstunden)
+- – Lehrpersonen an Berufsfachschulen mit einem Abschluss einer Höheren Fachschule oder einer abgeschlossenen Berufs- bzw. Meisterprüfung und einer didaktischen Ausbildung
 
-Lohnklasse 20
+Lohnband 13 Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss und einer didaktischen Ausbildung
 
-- − Lehrpersonen an Berufsfachschulen mit einem Abschluss einer Höheren Fachschule oder einer abgeschlossenen Berufs- bzw. Meisterprüfung und einer didaktischen Ausbildung
+Lohnband 12 Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss ohne didaktische Ausbildung
 
-Lohnklasse 19
+# B. Lehrpersonen mit reduziertem beruflichem Auftrag gemäss § 9[^20]
 
-- − Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss und einer didaktischen Ausbildung
+Die Richtpositionen sind ein Lohnband tiefer als die unter A definierten Richtpositionen.
 
-Lohnklasse 18
-
-- − Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss ohne didaktische Ausbildung
-
-# B. Lehrpersonen mit reduziertem beruflichem Auftrag gemäss § 9 sowie Stellvertretungen an Mittel- und Berufsfachschulen
-
-Die Richtpositionen sind eine Lohnklasse tiefer als die in Punkt A definierten Richtpositionen.
-
-[^1]: GS 23-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 23-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 6. Dezember 2022 (PV, GS 26-94b).
 [^2]: SRSZ 145.110.
 [^3]: SRSZ 622.110.
 [^4]: SRSZ 623.110.
@@ -241,7 +234,12 @@ Die Richtpositionen sind eine Lohnklasse tiefer als die in Punkt A definierten R
 [^9]: Fassung vom 17. Dezember 2013.
 [^10]: SRSZ 622.110.
 [^11]: SRSZ 623.110.
-[^12]: Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^13]: SRSZ 140.520.
-[^14]: GS 19-624.
-[^15]: Abl 2012 2534; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^12]: Fassung vom 6. Dezember 2022.
+[^13]: Fassung vom 6. Dezember 2022.
+[^14]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^15]: SRSZ 140.520.
+[^16]: GS 19-624.
+[^17]: Abl 2012 2534; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) in Kraft getreten.
+[^18]: Fassung vom 6. Dezember 2022.
+[^19]: Fassung vom 6. Dezember 2022.
+[^20]: Fassung vom 6. Dezember 2022.
