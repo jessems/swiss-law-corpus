@@ -3,31 +3,30 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211567/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung FIND über den Bezug der Steuerforderungen
-vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2022)
+vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2023)
 
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG);
 gestützt auf die Artikel 50 Abs. 2 und 58 Abs. 3 des Gesetzes vom 14. September 2007 über die Erbschafts- und Schenkungssteuer (ESchG);
-gestützt auf die Artikel 42 Abs. 2 und 48 Abs. 3 des Gesetzes von 1. Mai
+gestützt auf die Artikel 42 Abs. 2 und 48 Abs. 3 des Gesetzes vom 1. Mai
 1996 über die Handänderungs- und Grundpfandrechtssteuern (HGStG);
 gestützt auf die Artikel 41 ff. des Gesetzes vom 10. Mai 1963 über die
 Gemeindesteuern (GStG);
 gestützt auf die Artikel 12 ff. des Gesetzes vom 26. September 1990 über die
 Beziehungen zwischen den Kirchen und dem Staat (KSG);
 in Erwägung:
-Die Finanzdirektion legt die Zinssätze der Verzugs-, Vergütungs- und Ausgleichszinsen fest für periodische und nicht periodische Steuern, für die
-Quellensteuer sowie für die Bussen. Zudem erlässt sie die Bedingungen, unter denen auf die Berechnung eines Zinses aus Billigkeitsgründen oder zur
-Vermeidung unnötiger Umtriebe verzichtet wird.
+Die Finanzdirektion legt die Zinssätze der Vergütungs- und der Verzugszinsen für periodische und nicht periodische Steuern, für die Quellensteuer sowie für die Bussen fest. Zudem erlässt sie die Bedingungen, unter denen aus
+Billigkeitsgründen oder zur Vermeidung unnötiger Umtriebe auf die Berechnung eines Zinses verzichtet wird.
 
-verordnet:
+Verordnet:
 Art. 1
 Verzugszins
 1
@@ -57,9 +56,9 @@ Vergütungszins für zu viel bezahlte Beträge
 1
 Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge gutgeschrieben wird, beträgt 3,0 %.
 Art. 4
-Ausgleichszins
-1
-Der Zinssatz des Ausgleichszinses beträgt 0 %.
+
+…
+
 Art. 5
 Zeitliche Begrenzung
 1
@@ -84,6 +83,9 @@ Die Vergütungszinsen auf den Akontozahlungen der Steuern des Steuerjahres, die 
 10 Franken betragen oder mindestens dem bei der Fakturierung der Akontozahlungen vorgeschlagenen Zins entsprechen. Sie werden als Zahlung
 betrachtet und auf das Datum des mittleren Verfalltages der Fakturierung der
 Akontozahlungen verbucht.
+3
+Mit Ausnahme der Vergütungszinsen, die in Anwendung von Absatz 2 verbucht wurden, werden alle Zinsen auf den Steuern des Steuerjahres zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10 Franken, so
+werden diese Zinsen auf das Eröffnungsdatum der Abrechnung verbucht.
 
 2
 
@@ -91,14 +93,11 @@ Akontozahlungen verbucht.
 
 Bezug der Steuerforderungen – V
 
-Mit Ausnahme der Vergütungszinsen, die in Anwendung von Absatz 2 verbucht wurden, werden alle Zinsen auf den Steuern des Steuerjahres zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10 Franken, so
-werden diese Zinsen auf das Eröffnungsdatum der Abrechnung verbucht.
+Beträgt nach Anrechnung eines möglichen Verzugs- oder Vergütungszinses
+der Saldo zugunsten des Kantons oder der steuerpflichtigen Person nicht
+mehr als 10 Franken, so erfolgt weder ein Bezug noch eine Rückerstattung
+dieses Betrags.
 4
-Beträgt nach Anrechnung eines möglichen Verzugs-, Vergütungs- oder
-Ausgleichszinses der Saldo zugunsten des Kantons oder der steuerpflichtigen
-Person nicht mehr als 10 Franken, so erfolgt weder ein Bezug noch eine
-Rückerstattung dieses Betrags.
-3
 
 Art. 7
 Schlussbestimmung
@@ -117,6 +116,9 @@ Beschluss
 15.12.2017
 12.12.2018
 20.10.2021
+06.12.2022
+06.12.2022
+06.12.2022
 
 Berührtes Element
 Erlass
@@ -124,6 +126,9 @@ Art. 2
 Art. 2
 Art. 2 Abs. 1
 Art. 4 Abs. 1
+Ingress
+Art. 4
+Art. 6 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -131,6 +136,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
 
 Inkrafttreten
 01.01.2015
@@ -138,6 +146,9 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2014_082
@@ -145,41 +156,59 @@ Quelle (ASF seit 2002)
 2017_115
 2018_120
 2021_130
+2022_127
+2022_127
+2022_127
 
 Inkrafttreten
 01.01.2015
+01.01.2023
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2023
 01.01.2022
+01.01.2023
 
 Quelle (ASF seit 2002)
 2014_082
+2022_127
 2016_168
 2017_115
 2018_120
+2022_127
 2021_130
+2022_127
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
 Art. 2
 Art. 2
 Art. 2 Abs. 1
+Art. 4
 Art. 4 Abs. 1
+Art. 6 Abs. 4
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 
 Beschluss
 07.11.2014
+06.12.2022
 14.12.2016
 15.12.2017
 12.12.2018
+06.12.2022
 20.10.2021
+06.12.2022
 
 4
