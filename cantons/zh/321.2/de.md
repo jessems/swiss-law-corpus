@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/124287/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ gestützt auf §§ 170, 171 Abs. 1 und 172 des Gesetzes über die Gerichtsund Be
 (GOG)4,
 beschliesst:
 § 1. Diese Verordnung regelt den Vollzug des Ordnungsbussen- Gegenstand
-gesetzes vom 18. März 2016 (OBG)14 und der kantonalrechtlichen Ordnungsbussen.
+gesetzes vom 18. März 2016 (OBG)16 und der kantonalrechtlichen Ordnungsbussen.
 § 2. Die Übertretungen von Vorschriften des kantonalen Rechts Kantonalrechtliche
 gemäss Anhang 1 werden mit Ordnungsbussen bestraft.
 
@@ -39,14 +39,14 @@ aufgeführten Erlasse zuständig.
 § 6. 1 Auf Gesuch kann der Regierungsrat politische Gemeinden Gemeinden
 ohne eigenes Polizeikorps zur Erhebung von Ordnungsbussen betref- ohne eigenes
 fend ruhenden Verkehr gemäss Anhang 1 Ziff. 2 der Ordnungsbussen- Polizeikorps
-verordnung vom 16. Januar 2019 (OBV)15 auf ihrem Gebiet ermächtigen.
+verordnung vom 16. Januar 2019 (OBV)17 auf ihrem Gebiet ermächtigen.
 2 Vorbehalten bleiben §§ 8–10.
 § 7. 1 Die Kantonspolizei, die Stadt- und Gemeindepolizeien sowie Hilfskräfte und
 die dazu ermächtigten politischen Gemeinden können für die Erhebung Dritte
 von bundesrechtlichen Ordnungsbussen betreffend ruhenden Verkehr
 gemäss Anhang 1 Ziff. 2 OBV Hilfskräfte anstellen oder Dritte beauftragen.
 
-1. 1. 20 - 107
+1. 1. 23 - 119
 
 1
 
@@ -57,7 +57,7 @@ Kantonale Ordnungsbussenverordnung (KOBV)
 2 Die Kantonspolizei und die Stadtpolizeien Zürich und Winterthur
 können für die Erhebung von bundesrechtlichen Ordnungsbussen für
 Übertretungen nach dem Strassenverkehrsgesetz vom 19. Dezember
-195813 und dem Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe16 sowie von kantonalrechtlichen Ordnungsbussen Hilfskräfte anstellen.
+195815 und dem Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe18 sowie von kantonalrechtlichen Ordnungsbussen Hilfskräfte anstellen.
 
 Anforderungen
 a. Bewilligung
@@ -125,16 +125,22 @@ Inkrafttreten: 1. Januar 2020.
 7 LS 554.5.
 8 LS 554.51.
 9 LS 713.5.
-10 LS 923.1.
-11 LS 935.11.
-12 LS 935.12.
-13 SR 741.01.
-14 SR 741.03.
-15 SR 741.031.
-16 SR 812.121.
+10 LS 922.1.
+11 LS 922.11.
+12 LS 923.1.
+13 LS 935.11.
+14 LS 935.12.
+15 SR 741.01.
+16 SR 741.03.
+17 SR 741.031.
+18 SR 812.121.
+19 Eingefügt durch RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In
+Kraft seit 1. Januar 2023.
+20 Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 633; ABl 2022-11-04). In
+Kraft seit 1. Januar 2023.
 2
 
-1. 1. 20 - 107
+1. 1. 23 - 119
 
 3
 
@@ -145,45 +151,54 @@ Kantonale Ordnungsbussenverordnung (KOBV)
 Anhang 1
 Übertretungen von Vorschriften des kantonalen Rechts,
 die mit Ordnungsbussen bestraft werden (§ 2)
-1. Gesetz über das Meldewesen und die Einwohnerregister
+1.
+
+Gesetz über das Meldewesen und die Einwohnerregister
 vom 11. Mai 20153:
 Verletzung der persönlichen Meldepflicht
 (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10)
-
 Fr. 100
 
-2. Straf- und Justizvollzugsgesetz vom 19. Juni 20065:
+2.
+
+Straf- und Justizvollzugsgesetz vom 19. Juni 20065:
 a. Ruhestörung (§ 7)
 b. Beschädigung von Bekanntmachungen (§ 11)
 
-Fr. 50
-Fr. 80
+3.
 
-3. Hundegesetz vom 14. April 20087:
-a. Haltung des Hundes ausserhalb Sichtweite auf kurzer
-Distanz in Wäldern und an Waldrändern sowie bei
-Dunkelheit im Freien (§ 9 Abs. 2)
-b. Mitführen oder Freilassen von Hunden in Friedhöfen,
-in Badeanstalten, auf Pausenplätzen von Schulhausanlagen, auf Spiel- oder Sportfeldern und an Orten,
+4
+
+Hundegesetz vom 14. April 20087:
+a. Haltung des Hundes ausserhalb Sichtweite auf
+kurzer Distanz in Wäldern und an Waldrändern
+sowie bei Dunkelheit im Freien (§ 9 Abs. 2)
+b. Mitführen oder Freilassen von Hunden in Friedhöfen, in Badeanstalten, auf Pausenplätzen von
+Schulhausanlagen, auf Spiel- oder Sportfeldern
+und an Orten, die von zuständigen Behörden
+entsprechend signalisiert wurden (§ 10)
+c. Unterlassen des Anleinens von Hunden in öffentlich zugänglichen Gebäuden, an verkehrsreichen
+Strassen, in öffentlichen Verkehrsmitteln,
+an Bahnhöfen und an Haltestellen sowie an Orten,
 die von zuständigen Behörden entsprechend
-signalisiert wurden (§ 10)
-c. Unterlassen des Anleinens von Hunden in öffentlich
-zugänglichen Gebäuden, an verkehrsreichen Strassen,
-in öffentlichen Verkehrsmitteln, an Bahnhöfen
-und an Haltestellen sowie an Orten, die von zuständigen Behörden entsprechend signalisiert wurden
-(§ 11 Abs. 1)
+signalisiert wurden (§ 11 Abs. 1)
 d. Unterlassen des Anleinens von läufigen Hunden
 im öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a)
 e. Verschmutzung von Kulturland und Freizeitflächen
 durch Kot sowie unkorrektes Beseitigen von Kot
 in Siedlungs- und Landwirtschaftsgebieten,
 auf Strassen und Wegen (§ 13)
-f. Nichteinschreiten bei Belästigung Dritter durch
+f.
+Nichteinschreiten bei Belästigung Dritter durch
 andauerndes Gebell oder Geheul (§ 14)
 g. Missachten der Meldepflichten gegenüber den
 Gemeinden (§ 21)
+h.19 Verstoss gegen die Leinenpflicht im Wald
+und am Waldrand vom 1. April bis 31. Juli
+(§ 11 Abs. 1 lit. e)
 
-4
+Fr. 50
+Fr. 80
 
 Fr. 60
 
@@ -196,11 +211,15 @@ Fr. 60
 Fr. 60
 Fr. 100
 
+Fr. 60
+
 321.2
 
 Kantonale Ordnungsbussenverordnung (KOBV)
 
-4. Hundeverordnung vom 25. November 20098:
+4.
+
+Hundeverordnung vom 25. November 20098:
 a. Nichtvorweisen der verlangten Bestätigungen
 (§ 13 Abs. 4)
 b. Missachten der Ausweispflicht beim Führen
@@ -211,22 +230,27 @@ Fr. 30
 
 Fr. 30
 
-5. Verordnung über den Baulärm vom 27. November 19699:
+5.
+
+Verordnung über den Baulärm vom 27. November 19699:
 Verursachen von störendem Lärm durch Bauarbeiten
 zwischen 19.00 und 7.00 Uhr (§ 4 a Abs. 1)
-
 Fr. 50
 
-10
+6.
 
-6. Gesetz über die Fischerei vom 5. Dezember 1976 :
+Gesetz über die Fischerei vom 5. Dezember 197612:
 a. Nichtmitführen der Fischereiberechtigung (§ 5)
 b. Nichtüberwachen der Angelgeräte (§ 24)
 
+7.
+
+8.
+
 Fr. 20
 Fr. 20
 
-7. Gastgewerbegesetz vom 1. Dezember 199611:
+Gastgewerbegesetz vom 1. Dezember 199613:
 a. Vernachlässigen von Ordnung und guter Sitte
 im Gastwirtschaftsbetrieb (§ 17 Abs. 1)
 b. Verstoss gegen das Rauchverbot in Innenräumen
@@ -236,108 +260,117 @@ oder den Wirt (§ 22 Abs. 1)
 Fr. 80
 
 Fr. 80
-12
 
-8. Verordnung zum Gastgewerbegesetz vom 16. Juli 1997 :
+14
+
+Verordnung zum Gastgewerbegesetz vom 16. Juli 1997 :
 a. Nichtbefolgen der Schliessungsvorschriften
 durch die Wirtin oder den Wirt (§ 8 Abs. 1)
+Fr. 80
 b. Nichtbefolgen der Schliessungsvorschriften
 durch den Gast (§ 8 Abs. 2)
-
-1. 1. 20 - 107
-
-Fr. 80
 Fr. 20
+
+9.19 Kantonale Jagdverordnung vom 5. Oktober 202211:
+a. Jagen mit abgelaufenem Treffsicherheitsnachweis
+b. Verwendung nicht zugelassener Jagdhunde
+c. Verstoss gegen das Fütterungsverbot von § 18
+des Kantonalen Jagdgesetzes vom 1. Februar 202110
+d. Verstoss gegen die kantonalrechtlichen Bestimmungen über die Verwendung von Waffen
+und Munition
+
+1. 1. 23 - 119
+
+Fr. 100
+Fr. 100
+Fr. 200
+
+Fr. 100
 
 5
 
-321.2
+Bundesgesetz vom 4. Oktober 1991
+über den Wald
+Bundesgesetz vom 20. Juni 1986
+über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
-Kantonale Ordnungsbussenverordnung (KOBV)
-
-Bundesgesetz vom 20. Juni 1986 über
-die Jagd und den Schutz wildlebender
-Säugetiere und Vögel
-
-Bundesgesetz vom 21. Juni 1991
-über die Fischerei
-
-Gesetz über die Fischerei
-vom 5. Dezember 1976
-
+Jagdliche Revieraufsicht
 X
-
 X
-
 X
 
 Naturschutz- und Reservatsaufsicht (Rangerinnen und
 Ranger)
-
+X
+X
+X
 X
 
-X
-
-X
-
-X
-
-X
-
-Staats- und Revier försterinnen und -förster
-
-X
-
-Wildhüterinnen und -hüter
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Fischereiaufseherinnen
-und -aufseher
-
-X
-
-X
-
-X
-
-X
-
-X
+Staats- und Revierförsterinnen und -förster
 
 Mit der Führung des
 Einwohnerregisters betraute
 Personen der Gemeinden
+
 Polizeistundenkontrolleurinnen und -kontrolleure der
 Gemeinden
 
 6
+X
+
+X
+
+Kantonale Jagdverordnung
+vom 5. Oktober 2022
 
 Verordnung zum Gastgewerbegesetz
 vom 16. Juli 1997
 
-Bundesgesetz vom 4. Oktober 1991
-über den Wald
+Hundegesetz vom 14. April 2008,
+§ 11 Abs. 1 lit. e
 
-Jagdliche Revieraufsicht
+Gesetz über das Meldewesen und
+die Einwohnerregister vom 11. Mai 2015
 
-Gesetz über das Meldewesen und die
-Einwohnerregister vom 11. Mai 2015
+Gesetz über die Fischerei
+vom 5. Dezember 1976
+
+Bundesgesetz vom 21. Juni 1991
+über die Fischerei
 
 Bundesgesetz vom 1. Juli 1966
 über den Natur- und Heimatschutz
 
-Anhang 2
+321.2
+Kantonale Ordnungsbussenverordnung (KOBV)
+
+Anhang 220
 Weitere Organe (§ 5)
 
 X
+X
 
+X
+X
+X
+
+X
+
+Wildhüterinnen und -hüter
+X
+X
+X
+X
+X
+X
+X
+
+Fischereiaufseherinnen und
+-aufseher
+X
+X
+X
+X
+X
+X
 X
