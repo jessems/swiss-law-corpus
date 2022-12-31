@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2020"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2023"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/221559/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss über die
 Höhe der Strassenverkehrsabgaben für das
-Jahr 2020
-vom 3. Dezember 2019 (Stand 1. Januar 2020)
+Jahr 2023
+vom 20. Dezember 2022 (Stand 1. Januar 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
 beschliesst:
@@ -44,7 +44,7 @@ Gebühren erhoben.
 
 5
 
-Die Gebühr für ein Duplikat der Sonderbewilligung beträgt Fr. 40.—.
+Die Gebühr für ein Duplikat der Sonderbewilligung beträgt Fr. 40.--.
 
 Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den
 Sonderbewilligungsgebühren nicht enthalten.
@@ -100,19 +100,19 @@ Pistenfahrzeuge
 
 Saison 120.--
 
-Gesamtzuggewicht bis 50 t
+Gesamtzuggewicht bis 50t
 
 105.--
 
 500.--
 
-je weitere 10 t
+je weitere 10t
 
 + 20.--
 
 nicht möglich
 
-Achslastzuschlag über 12 t 13 t
+Achslastzuschlag über 12t 13t
 
 + 50%
 
@@ -136,7 +136,7 @@ Länge über 30m
 
 nicht möglich
 
-Überhang vorne 3 - 5m
+Überhang vorne 3m - 5m
 
 70.--
 
@@ -148,7 +148,7 @@ nicht möglich
 
 nicht möglich
 
-Überhang hinten 5 - 8m
+Überhang hinten 5m - 8m
 
 70.--
 
@@ -166,7 +166,7 @@ Breite bis 3m
 
 200.--
 
-Breite 3 - 3.5m
+Breite 3m - 3.5m
 
 100.--
 
@@ -190,7 +190,7 @@ Höhe über 4.8m
 
 nicht möglich
 
-Führen eines Mofa vor Erreichen des 14. Altersjahres
+Führen eines Mofa vor Erreichen des 14. Altersjahrs
 
 ---
 
@@ -285,10 +285,10 @@ Motorfahrrad - Fahrzeugausweis
 3.6
 Eintrag Leasingfahrzeuge (inkl. Löschung)
 3.7
-Tagesausweis 24 h (inkl. Fahrzeugsteuer, exkl.
+Tagesausweis 24h (inkl. Fahrzeugsteuer, exkl.
 Versicherung)
 3.8
-Tagesausweis je weitere 24 h (exkl. Versicherung)
+Tagesausweis je weitere 24h (exkl. Versicherung)
 Kontrollschilder
 4.1
 Kontrollschilder (Paar)
@@ -305,9 +305,9 @@ Reservationsgebühr pro Jahr
 4.7
 Verlorenes vorderes Schild
 
-Fr. 60.-Fr. 40.-Fr. 25.-Fr. 40.--
+Fr. 60.-Fr. 30.-Fr. 25.-Fr. 40.--
 
-Fr. 60.-Fr. 40.-Fr. 110.-Fr. 45.-Fr. 35.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 50.-Fr. 20.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 20.-Fr. 40.-Fr. 30.-Fr. 10.-Fr. 20.-Fr. 5.-Fr. 60.-Fr. 50.-3
+Fr. 60.-Fr. 30.-Fr. 110.-Fr. 30.-Fr. 35.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 50.-Fr. 20.-Fr. 20.-Fr. 30.-Fr. 40.-Fr. 20.-Fr. 40.-Fr. 30.-Fr. 10.-Fr. 20.-Fr. 5.-Fr. 60.-Fr. 50.-3
 
 741.011
 5.
@@ -389,19 +389,14 @@ Kanton Appenzell Innerrhoden
 6.14
 6.15
 7.
-7.1
-7.2
+
 8.
-8.1
-8.2
-8.3
-8.4
+
 9.
 9.1
 
 9.2
 9.3
-9.4
 
 741.011
 
@@ -412,16 +407,16 @@ Fr. 40.-Traktoren, Motorkarren
 Fr. 40.-Motoreinachser
 Fr. 30.-Arbeitskarren, Arbeitsmaschinen
 a)
-< 3.5 t
+< 3.5t
 Fr. 50.-b)
-> 3.5 t
+> 3.5t
 Fr. 90.-Anhänger
 a)
-< 0.75 t
+< 0.75t
 Fr. 30.-b)
-< 3.5 t
+< 3.5t
 Fr. 40.-c)
-> 3.5 t
+> 3.5t
 Fr. 150.-Technische Änderungen
 Fr. 120.--/h
 Zuschlag für Eiltermine
@@ -433,31 +428,38 @@ Fr. 120.--/h
 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
 Fr. 20.-Ausserordentliche Terminzuteilung resp. -verschiebung
 Fr. 10.-Verschiedene Gebühren
-Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung
-ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
+7.1
+Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
+7.2
 Mahngebühr
 Fr. 20.-Spruchgebühren
+8.1
 Anordnung von Administrativmassnahmen
-Fr. 50.-- bis Fr. 500.-Schilderentzugsverfügung
-Fr. 100.-Verfügung polizeilicher Einzug der Kontrollschilder
-Fr. 200.-Entscheid des Justiz-, Polizei- und Militärdepartements
-oder Standeskommission
-Fr. 50.-- bis Fr. 2500.-Übrige Bewilligungen
+Fr. 50.-- bis Fr.
+500.-8.2
+Schilderentzugsverfügung
+Fr. 100.-8.3
+Verfügung polizeilicher Einzug der Kontrollschilder
+Fr. 200.-8.4
+Entscheid des Justiz-, Polizei- und Militärdepartements oder Standeskommission
+Fr. 50.-- bis Fr. 2'500.-Übrige Bewilligungen
 Jahresabgabe zur Selbstabnahme von typgeprüften Fahrzeugen
-a
+a)
 leichte Motorwagen
-Fr. 600.-b
+Fr. 600.-b)
 Motorräder
 Fr. 300.-Fahrlehrerbewilligung
 Fr. 600.-Ausbildung von Lastwagenführerlehrlingen
-Fr. 150.-Bescheinigungen aller Art
-Fr. 5.-- bis Fr. 200.--
-
-5
+Fr. 150.-5
 
 741.011
+9.4
 
 Kanton Appenzell Innerrhoden
+
+Bescheinigungen aller Art
+
+Fr. 5.-- bis Fr. 200.--
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall
 zu Fall festgelegt.
@@ -470,14 +472,14 @@ Art. 3
 
 Inkrafttreten
 
-Dieser Beschluss tritt auf den 1. Januar 2020 in Kraft.
+Dieser Beschluss tritt am 1. Januar 2023 in Kraft.
 
 741.011
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle – Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
@@ -487,15 +489,15 @@ Element
 
 cGS Publikation
 
-03.12.2019
+20.12.2022
 
-01.01.2020
+01.01.2023
 
 Erlass
 
 Erstfassung
 
-2019-54
+2022-43
 
 7
 
@@ -506,7 +508,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -516,12 +518,12 @@ cGS Publikation
 
 Erlass
 
-03.12.2019
+20.12.2022
 
-01.01.2020
+01.01.2023
 
 Erstfassung
 
-2019-54
+2022-43
 
 8
