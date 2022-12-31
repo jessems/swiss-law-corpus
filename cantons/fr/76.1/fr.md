@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.1"
 title: "Gesetz über die Enteignung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.1/versions/7177/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.1/versions/7590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5324"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'expropriation
 
 (LEx)
 
-du 23.02.1984 (version entrée en vigueur le 01.01.2011)
+du 23.02.1984 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -197,7 +197,7 @@ Décrète:
 
 ###### Art. 22 Modes d'indemnisation – Réparation en nature
 
-<sup>1</sup> La prestation en argent peut être remplacée en tout ou partie par une prestation en nature, notamment lorsque l'expropriation empêche de maintenir une exploitation agricole ou industrielle, qu'elle concerne les droits d'eau ou qu'elle porte atteinte à des voies de communication ou à des conduites.
+<sup>1</sup> La prestation en argent peut être remplacée en tout ou partie par une prestation en nature, notamment lorsque l'expropriation empêche de maintenir une exploitation agricole ou industrielle, qu'elle concerne les droits d'eau ou qu'elle porte atteinte à des infrastructures de mobilité ou à des conduites.
 
 <sup>2</sup> La réparation en nature ne peut être imposée que si les intérêts de l'exproprié sont suffisamment sauvegardés et que la prestation peut être raisonnablement exigée de l'expropriant.
 
@@ -319,7 +319,7 @@ Ces éléments doivent être calculés séparément.
 
 <sup>1</sup> Les modifications de l'état des lieux nécessitées par l'ouvrage sont marquées sur le terrain, avant le dépôt public des plans, par des piquetages.
 
-<sup>2</sup> Des profils sont en outre établis lorsqu'il est difficile de se rendre compte autrement des conséquences qui résulteront de l'ouvrage pour les parcelles non expropriées et les immeubles voisins, ainsi que pour les voies de communication et autres biens affectés à des fins d'utilité publique.
+<sup>2</sup> Des profils sont en outre établis lorsqu'il est difficile de se rendre compte autrement des conséquences qui résulteront de l'ouvrage pour les parcelles non expropriées et les immeubles voisins, ainsi que pour les infrastructures de mobilité et autres biens affectés à des fins d'utilité publique.
 
 <sup>3</sup> En cas de procédure abrégée (art. 41) ou de procédure spéciale (art. 51), les piquetages et les profils ne sont obligatoires que si le président de la Commission les ordonne.
 
@@ -1180,6 +1180,8 @@ BL/AGS 1984 f 28 / d 30
 | 31.05.2010 | Art. 99 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 119 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 128 | modifié | 01.01.2011 | 2010_066 |
+| 05.11.2021 | Art. 22 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 36 al. 2 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -1197,8 +1199,10 @@ BL/AGS 1984 f 28 / d 30
 | Art. 5 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 5 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 11a | introduit | 02.12.2008 | 01.01.2010 | 2008_154 |
+| Art. 22 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 33 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 34 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 36 al. 2 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 37 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 44 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 51 | modifié | 20.05.1994 | 01.01.1995 | BL/AGS 1994 f 266 / d 271 |
