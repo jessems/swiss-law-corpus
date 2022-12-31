@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/218959/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. April 2022)
+vom 20. Juni 2017 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -63,9 +63,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -97,6 +99,7 @@ Vollzugsbeginn
 2021-023
 2021-076
 2022-027
+2022-058
 2019-023
 2021-023
 
@@ -106,6 +109,7 @@ Vollzugsbeginn
 15.12.2020
 07.09.2021
 22.03.2022
+15.11.2022
 18.12.2018
 15.12.2020
 
@@ -115,6 +119,7 @@ Vollzugsbeginn
 01.01.2021
 01.01.2022
 01.04.2022
+01.01.2023
 01.01.2019
 01.01.2021
 
@@ -164,13 +169,16 @@ Anhang 2
 07.09.2021
 07.09.2021
 22.03.2022
+15.11.2022
 
 01.01.2022
 01.01.2022
 01.04.2022
+01.01.2023
 
 Anhang 1
 Anhang 2
+Anhang 1
 Anhang 1
 
 2
@@ -188,6 +196,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
@@ -202,6 +211,11 @@ nGS-Fundstelle
 2021-076
 2021-076
 2022-027
+2022-058
+
+1
+
+Geändert durch IX. Nachtrag vom 15. November 2022, nGS 2022-058.
 
 Hals-NasenOhren
 
@@ -307,7 +321,7 @@ Leistungsbereich
 
 331.41
 
-Anhang 1
+Anhang 11
 
 Spitalliste Akutsomatik für den Kanton St.Gallen
 Hôpitaux Universitaires
@@ -335,6 +349,8 @@ Rosenklinik
 
 Thurklinik
 
+Spital Walenstadt
+
 Geriatrische Klinik h)
 
 Ostschweizer Kinderspital
@@ -343,63 +359,67 @@ Spital Linth
 
 Kantonsspital St.Gallen
 
+Neurologie
+
+NEU1
+
+Zerebrovaskuläre Störungen
+
+Zerebrovaskuläre Störungen im
+Stroke Center (IVHSM)
+
+Epileptologie: Komplex-Diagnostik
+
 Epileptologie: Komplex-Behandlung
 
 Epileptologie: Komplex-Diagnostik mit
 Intensivmonitoring (IVHSM)
 
+NEU3.1
+
+NEU4
+
 NEU4.1
 
 NEU4.2
 
-Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
+k)
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
+
+NEU3
 
 NEU2.1
-
-Epileptologie: Komplex-Diagnostik
-
-Sekundäre bösartige Neubildung des
-Nervensystems
-
-NEU2
-
-NEU4
-
-Neurologie
-
-NEU1
-
-NEU3.1
 
 Periphere Neurochirurgie
 
 NCH3
 
-Zerebrovaskuläre Störungen
+Sekundäre bösartige Neubildung des
+Nervensystems
 
 Primäre und sekundäre intramedulläre
 Raumforderungen (IVHSM)
 
 NCH2.1
 
-Zerebrovaskuläre Störungen im
-Stroke Center (IVHSM)
+Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
 
 Spinale Neurochirurgie
 
 NCH2
 
-NEU3
+NEU2
 
 Stereotaktische funktionelle Neurochirurgie
 (IVHSM)
 
 NCH1.1.2
 
-k)
+a)
 
-Spitalregion Rheintal
-Werdenberg Sarganserland
+Spital Walenstadt
 
 Neurologie
 
@@ -517,20 +537,7 @@ Spezialisierte Gastroenterologie
 
 GAE1.1
 
-VIS1.3
-
-Gastroenterologie
-
-GAE1
 g)
-
-n)
-
-n)
-
-n)
-
-n)
 
 n)
 
@@ -539,6 +546,36 @@ n)
 m)
 
 Ostschweizer Kinderspital
+
+VIS1.3
+
+Gastroenterologie
+
+GAE1
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+a)
+
+Spital Walenstadt
 
 Viszeralchirurgie
 
@@ -568,18 +605,6 @@ Toggenburg
 n)
 
 Spital Linth
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
 n)
 
 Hirslanden Klinik
@@ -794,6 +819,8 @@ Rosenklinik
 
 Thurklinik
 
+Spital Walenstadt
+
 Hirslanden Klinik
 Stephanshorn
 
@@ -810,22 +837,13 @@ Kantonsspital St.Gallen
 
 Urologie
 
-Nephrologie
-
-Offene Eingriffe an der Aortenklappe
-
 Offene Eingriffe an der Mitralklappe
 
 Kardiologie (inkl. Schrittmacher)
 
-HER1.1.4
-
 HER1.1.5
 
 KAR1
-
-Urologie mit Schwerpunktstitel
-«Operative Urologie»
 
 URO1.1
 
@@ -849,12 +867,15 @@ URO1.1.2 Radikale Zystektomie
 
 URO1.1.1 Radikale Prostatektomie
 
-Urologie ohne Schwerpunktstitel
+Urologie mit Schwerpunktstitel
 «Operative Urologie»
+
+URO1
 
 KAR1.3
 
-URO1
+Urologie ohne Schwerpunktstitel
+«Operative Urologie»
 
 Implantierbarer Cardioverter Defibrillator/
 Biventrikuläre Schrittmacher (CRT)
@@ -881,6 +902,19 @@ a)
 
 Spital Linth
 
+Nephrologie
+
+Offene Eingriffe an der Aortenklappe
+
+HER1.1.4
+
+a)
+
+a)
+
+Spitalregion Fürstenland
+Toggenburg
+
 KAR1.1
 
 Bezeichnung
@@ -896,8 +930,7 @@ a)
 
 a)
 
-Spitalregion Fürstenland
-Toggenburg
+Spital Walenstadt
 
 Herz
 
@@ -1074,6 +1107,8 @@ Rosenklinik
 
 Thurklinik
 
+Spital Walenstadt
+
 Hirslanden Klinik
 Stephanshorn
 
@@ -1180,6 +1215,8 @@ Rosenklinik
 
 Thurklinik
 
+Spital Walenstadt
+
 Hirslanden Klinik
 Stephanshorn
 
@@ -1199,7 +1236,6 @@ Kantonsspital St.Gallen
 
 w)
 w)
-w)
 
 Hochspezialisierte Neonatologie
 NEO1.1.1.1
@@ -1213,28 +1249,31 @@ NEO1.1.1
 
 w)
 
+w)
+
+w)
+
 Spezialisierte Neonatologie
 (ab GA 28 0/7 SSW und GG 1000 g)
 
-w)
-
-w)
-
 Kantonsspital St.Gallen
+w)
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
 
 Neonatologie
 (ab GA 32 0/7 SSW und GG 1250 g)
 
-Spitalregion Rheintal
-Werdenberg Sarganserland
-w)
-
 Spitalregion Fürstenland
 Toggenburg
+w)
+
+Ostschweizer Kinderspital
 
 Spezialisierte Geburtshilfe
 
-Ostschweizer Kinderspital
+Geriatrische Klinik h)
 
 Grundversorgung Neugeborene
 Geburtshaus
@@ -1242,12 +1281,12 @@ Geburtshaus
 Grundversorgung Neugeborene
 (ab GA 34 0/7 SSW und GG 2000 g)
 
-Geriatrische Klinik h)
+Hirslanden Klinik
+Stephanshorn
 
 GEB1.1.1
 
-Hirslanden Klinik
-Stephanshorn
+Spital Walenstadt
 
 Geburtshilfe (ab 32. SSW und >= 1250 g)
 
@@ -1334,50 +1373,82 @@ Leistungsbereich
 Hôpitaux Universitaires
 de Genève
 
-Akutgeriatrie Kompetenzzentrum
+331.41
 
-Palliative Care Kompetenzzentrum
+e)
 
-Sonderisolierstation
+Kantonsspital Graubünden
 
-PAL
+e)
 
-ISO
-
-Kinderchirurgie
-
-KINC
-
-GER
-
-Kindermedizin
-
-KINM
-
-f)
-
-Kantonsspital St.Gallen
-
-Basis-Kinderchirurgie/-medizin
-
-Bewachungsstation
-
-BES
-
-Universitätsspital Zürich
 s)
 
-d)
+Hôpitaux Universitaires
+de Genève
+
+Inselspital
+Klinik Lengg
 
 d)
 
 Universitätskinderspital
 Zürich
 
+d)
+
+Klinik Hirslanden Zürich p)
+
+s)
+
+Universitätsspital Zürich
+Hirslanden Klinik am
+Rosenberg
+Berit Klinik Wattwil
+Geburtshaus St.Gallen GmbH
+Rosenklinik
+Thurklinik
+x)
+
+a)
+
+Spital Walenstadt
+Hirslanden Klinik
+Stephanshorn
+Geriatrische Klinik h)
+Ostschweizer Kinderspital
+Spitalregion Fürstenland
+Toggenburg
+Spital Linth
+Spitalregion Rheintal
+Werdenberg Sarganserland
+
+Akutgeriatrie Kompetenzzentrum
+
+Palliative Care Kompetenzzentrum
+
+Sonderisolierstation
+
+GER
+
+ISO
+
+Kinderchirurgie
+KINC
+
+PAL
+
+Kindermedizin
+KINM
+
+Basis-Kinderchirurgie/-medizin
+
+Bewachungsstation
+BES
+
 KINBM
+Querschnittsbereiche
 
 Ausgedehnte Verbrennungen (IVHSM)
-
 UNF2
 
 Unfallchirurgie (Polytrauma)
@@ -1385,78 +1456,31 @@ Unfallchirurgie (Polytrauma)
 Spezialisierte Unfallchirurgie (Schädel-HirnTrauma)
 
 Nuklearmedizin
-
 NUK1
 
 UNF1
 
 UNF1.1
+Schwere
+Verletzungen
 
 Radio-Onkologie
-
 RAO1
+(Radio-)
+Onkologie
 
 Bezeichnung
 
 Onkologie
 
 Kürzel
+Leistungsbereich
 
 ONK1
 
-e)
+f)
 
-e)
-
-Kantonsspital Graubünden
-
-Querschnittsbereiche
-
-Schwere
-Verletzungen
-
-(Radio-)
-Onkologie
-
-Leistungsbereich
-
-Hôpitaux Universitaires
-de Genève
-s)
-
-331.41
-
-Inselspital
-
-Klinik Lengg
-
-Klinik Hirslanden Zürich p)
-
-Hirslanden Klinik am
-Rosenberg
-
-Berit Klinik Wattwil
-
-Geburtshaus St.Gallen GmbH
-
-Rosenklinik
-
-Thurklinik
-
-Hirslanden Klinik
-Stephanshorn
-
-Geriatrische Klinik h)
-
-Ostschweizer Kinderspital
-
-Spitalregion Fürstenland
-Toggenburg
-
-Spital Linth
-
-Spitalregion Rheintal
-Werdenberg Sarganserland
+Kantonsspital St.Gallen
 
 331.41
 Die kantonale Spitalliste steht im Bereich der hochspezialisierten Medizin unter dem Vorbehalt abweichender vollstreckbarer Zuteilungsentscheide durch die Interkantonale Vereinbarung über die hochspezialisierte Medizin (sGS 326.311; abgekürzt IVHSM). Für die
@@ -1500,11 +1524,14 @@ v)	Erweitert um einfache Eingriffe zur Entfernung gynäkologischer Tumore im Fr
 bedingen entsprechende Entscheide am KSSG-Tumorboard.
 w)
 Beschränkt auf Frauen und Neugeborene aus dem Wahlkreis Sarganserland
+x)
+Beschränkt auf die Behandlung von Kindern und Jugendlichen ab 8 Jahren
 
 331.41
-Spitalstandorte der innerkantonalen Leistungserbringer 1
+Spitalstandorte der innerkantonalen Leistungserbringer
 Kantonsspital St.Gallen
 Spitalregion Rheintal Werdenberg Sarganserland
+Spital Walenstadt
 Spital Linth
 Spitalregion Fürstenland Toggenburg
 Berit Klinik Wattwil
@@ -1515,10 +1542,9 @@ Geburtshaus St.Gallen GmbH
 Thurklinik
 Rosenklinik
 
-1
-
 St.Gallen
-Altstätten, Grabs und Walenstadt
+Altstätten und Grabs
+Walenstadt
 Uznach
 Wil
 Wattwil
@@ -1528,8 +1554,6 @@ St.Gallen
 St.Gallen
 Niederuzwil
 Rapperswil
-
-Geändert durch VIII. Nachtrag vom 22. März 2022, nGS 2022-027.
 
 331.41
 Anhang 2
