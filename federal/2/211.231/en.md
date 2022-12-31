@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Federal Act of 18 June 2004 on the Registered Partnership between Same-Sex Couples (Same-Sex Partnership Act, SSPA)"
 short: "SSPA"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-en-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2005-782-20230101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Registered Partnership <br>between Same-Sex Couples
 
 (Same-Sex Partnership Act, SSPA)
 
-of 18 June 2004 (Status as of 1 July 2022)
+of 18 June 2004 (Status as of 1 January 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -42,7 +42,7 @@ This Act regulates the effects, dissolution and conversion into marriage of regi
 
 ###### Art. 3 and 4[^5]
 
-## Section 2 …
+## Section 2 ...
 
 ###### Art. 5–8[^6]
 
@@ -189,7 +189,7 @@ Where one partner proves an overriding interest in an asset in co-ownership, not
 
 <sup>1</sup> The two partners may enter into an agreement on specific arrangements for the event that the registered partnership is dissolved. In particular, they may agree that the assets be divided in accordance with Articles 196–219 of the Swiss Civil Code[^18].[^19]
 
-<sup>2</sup> Such agreements may not affect the statutory entitlements of the issue of a deceased partner.
+<sup>2</sup> …[^20]
 
 <sup>3</sup> The property agreement must be drawn up and certified in due legal form, and signed by the parties and, where applicable, by the legal representative.
 
@@ -197,19 +197,19 @@ Where one partner proves an overriding interest in an asset in co-ownership, not
 
 ## Section 3 Specific effects
 
-###### Art. 26[^20]
+###### Art. 26[^21]
 
 ###### Art. 27 Children of the partner
 
 <sup>1</sup> If a person has children, his or her partner shall provide him or her with reasonable assistance in the fulfilment of the duty of maintenance and in the exercise of parental authority and shall represent him or her if the circumstances so require. Parental rights, however, shall be respected in all cases.
 
-<sup>2</sup> The guardianship authority may, subject to the requirements of Article 274*a* CC[^21] grant rights of contact with the child in the event that the partners no longer cohabit and the registered partnership is dissolved.
+<sup>2</sup> The guardianship authority may, subject to the requirements of Article 274*a* CC[^22] grant rights of contact with the child in the event that the partners no longer cohabit and the registered partnership is dissolved.
 
-###### Art. 27a[^22] Adoption of step-children
+###### Art. 27a[^23] Adoption of step-children
 
-Where a person has adopted the minor child of his or her partner, Articles 270–327*c* CC[^23] apply by analogy.
+Where a person has adopted the minor child of his or her partner, Articles 270–327*c* CC[^24] apply by analogy.
 
-###### Art. 28[^24] Adoption and reproductive medicine
+###### Art. 28[^25] Adoption and reproductive medicine
 
 Persons who live in a registered partnership are not permitted to adopt together or to undergo medically assisted reproductive procedures.
 
@@ -231,7 +231,7 @@ Either partner may demand the dissolution of the registered partnership if the p
 
 ## Section 2 Consequences
 
-###### Art. 30a[^25] Surname
+###### Art. 30a[^26] Surname
 
 The person who has changed their surname on the registration of the partnership retains that surname following dissolution; he or she may at any time declare before the civil registrar the wish to revert to the name by which he or she was known prior to the registration of the partnership.
 
@@ -239,7 +239,12 @@ The person who has changed their surname on the registration of the partnership 
 
 <sup>1</sup> Once the registered partnership is dissolved, the partners’ statutory right to inherit from each other no longer applies.
 
-<sup>2</sup> No rights may be claimed based on testamentary dispositions executed before the dissolution proceedings were brought.
+<sup>2</sup>
+
+Unless there is an instruction to the contrary, partners may not raise any claims based on testamentary dispositions:
+
+- 1. following the legal dissolution of the partnership;
+- 2. following the death of a partner if dissolution proceedings that result in the surviving partner losing his or her right to claim the statutory entitlement are ongoing at the time.[^27]
 
 ###### Art. 32 Division of the common home
 
@@ -261,11 +266,11 @@ The withdrawal benefits acquired under the occupational pension scheme throughou
 
 <sup>3</sup> Furthermore, a person may demand appropriate maintenance payments if they become indigent due to the dissolution of the registered partnership and the partner can be expected to pay the maintenance payments in the overall circumstances.
 
-<sup>4</sup> Article 125 paragraphs 2 and 3 as well as 126–134 CC[^26] is otherwise applicable *mutatis mutandis*.[^27]
+<sup>4</sup> Article 125 paragraphs 2 and 3 as well as 126–134 CC[^28] is otherwise applicable *mutatis mutandis*.[^29]
 
-# Chapter 4a Conversion of a Registered Partnership into a Marriage[^28]
+# Chapter 4a Conversion of a Registered Partnership into a Marriage[^30]
 
-###### Art. 35[^29] Declaration of conversion
+###### Art. 35[^31] Declaration of conversion
 
 <sup>1</sup> Registered partners may at any time jointly declare before any civil registrar that they wish to convert their registered partnership into a marriage.
 
@@ -275,7 +280,7 @@ The withdrawal benefits acquired under the occupational pension scheme throughou
 
 <sup>4</sup> The Federal Council shall issue the implementing provisions.
 
-###### Art. 35a[^30] Effects of the declaration of conversion
+###### Art. 35a[^32] Effects of the declaration of conversion
 
 <sup>1</sup> As soon as the declaration of conversion is concluded, the registered partners are deemed to be married.
 
@@ -293,9 +298,9 @@ The amendment of current legislation is regulated in the Annex.
 
 ###### Art. 37 Coordination with amendments to other legislation
 
-### ...[^31]
+### ...[^33]
 
-###### Art. 37a[^32] Transitional provision to the Amendment of 30 September 2011
+###### Art. 37a[^34] Transitional provision to the Amendment of 30 September 2011
 
 If the partnership was registered before the Amendment of 30 September 2016 of the Swiss Civil Code comes into force, the partners may, within one year of this amendment coming into force declare to the civil registrar that they wish bear the surname of one of the partners as the family surname.
 
@@ -305,7 +310,7 @@ If the partnership was registered before the Amendment of 30 September 2016 of t
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2007[^33]
+Commencement date: 1 January 2007[^35]
 
 Annex
 
@@ -315,7 +320,7 @@ Annex
 
 The federal acts listed below are amended as follows:
 
-...[^34]
+...[^36]
 
 [^1]: SR 101
 [^2]: BBl 2003 1288
@@ -336,18 +341,20 @@ The federal acts listed below are amended as follows:
 [^17]: Inserted by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^18]: SR 210
 [^19]: Second sentence amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^20]: Repealed by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^21]: SR 210
-[^22]: Inserted by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^23]: SR 210
-[^24]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^25]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^26]: SR 210
-[^27]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^28]: Inserted by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^29]: Amended by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^20]: Repealed by Annex No 1 of the FA of 18 Dec. 2020 (Succession Law), with effect from 1 Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^21]: Repealed by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^22]: SR 210
+[^23]: Inserted by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^24]: SR 210
+[^25]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^26]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^27]: Amended by Annex No 1 of the FA of 18 Dec. 2020 (Succession Law), in force since 1 Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^28]: SR 210
+[^29]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^30]: Inserted by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^31]: The coordination provisions may be consulted under AS 2005 5685.
-[^32]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^33]: FCD of 9 Dec. 2005.
-[^34]: The amendments may be consulted under AS 2005 5685.
+[^31]: Amended by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^32]: Inserted by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^33]: The coordination provisions may be consulted under AS 2005 5685.
+[^34]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^35]: FCD of 9 Dec. 2005.
+[^36]: The amendments may be consulted under AS 2005 5685.

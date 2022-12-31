@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Bundesgesetz vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG)"
 short: "PartG"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die eingetragene Partnerschaft <br>gleichgeschlechtlicher 
 
 (Partnerschaftsgesetz, PartG)
 
-vom 18. Juni 2004 (Stand am 1. Juli 2022)
+vom 18. Juni 2004 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -187,7 +187,7 @@ Steht ein Vermögenswert im Miteigentum der beiden Partnerinnen oder Partner und
 
 <sup>1</sup> Die beiden Partnerinnen oder Partner können in einem Vermögensvertrag eine besondere Regelung vereinbaren für den Fall, dass die eingetragene Partnerschaft aufgelöst wird. Namentlich können sie vereinbaren, dass das Vermögen nach den Artikeln 196–219 ZGB[^18] geteilt wird.[^19]
 
-<sup>2</sup> Solche Vereinbarungen dürfen die Pflichtteile der Nachkommen einer Partnerin oder eines Partners nicht beeinträchtigen.
+<sup>2</sup> …[^20]
 
 <sup>3</sup> Der Vermögensvertrag muss öffentlich beurkundet und von den vertragsschliessenden Personen sowie gegebenenfalls vom gesetzlichen Vertreter unterzeichnet werden.
 
@@ -195,19 +195,19 @@ Steht ein Vermögenswert im Miteigentum der beiden Partnerinnen oder Partner und
 
 ## 3. Abschnitt: Besondere Wirkungen
 
-###### Art. 26[^20]
+###### Art. 26[^21]
 
 ###### Art. 27 Kinder der Partnerin oder des Partners
 
 <sup>1</sup> Hat eine Person Kinder, so steht ihre Partnerin oder ihr Partner ihr in der Erfüllung der Unterhaltspflicht und in der Ausübung der elterlichen Sorge in angemessener Weise bei und vertritt sie, wenn die Umstände es erfordern. Elternrechte bleiben jedoch in allen Fällen gewahrt.
 
-<sup>2</sup> Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274*a* ZGB[^21] bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
+<sup>2</sup> Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274*a* ZGB[^22] bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
 
-###### Art. 27a[^22] Stiefkindadoption
+###### Art. 27a[^23] Stiefkindadoption
 
-Hat eine Person das minderjährige Kind ihrer Partnerin oder ihres Partners adoptiert, so sind die Artikel 270–327*c* ZGB[^23] sinngemäss anwendbar.
+Hat eine Person das minderjährige Kind ihrer Partnerin oder ihres Partners adoptiert, so sind die Artikel 270–327*c* ZGB[^24] sinngemäss anwendbar.
 
-###### Art. 28[^24] Adoption und Fortpflanzungsmedizin
+###### Art. 28[^25] Adoption und Fortpflanzungsmedizin
 
 Personen, die in eingetragener Partnerschaft leben, sind weder zur gemeinschaftlichen Adoption noch zu fortpflanzungsmedizinischen Verfahren zugelassen.
 
@@ -229,7 +229,7 @@ Jede Partnerin oder jeder Partner kann die Auflösung der eingetragenen Partners
 
 ## 2. Abschnitt: Folgen
 
-###### Art. 30a[^25] Name
+###### Art. 30a[^26] Name
 
 Die Person, die ihren Namen bei der Eintragung der Partnerschaft geändert hat, behält diesen Namen nach der Auflösung; sie kann aber jederzeit gegenüber der Zivil- standsbeamtin oder dem Zivilstandsbeamten erklären, dass sie wieder ihren Ledignamen tragen will.
 
@@ -237,7 +237,12 @@ Die Person, die ihren Namen bei der Eintragung der Partnerschaft geändert hat, 
 
 <sup>1</sup> Mit der Auflösung der eingetragenen Partnerschaft entfällt das gesetzliche Erbrecht zwischen den Partnerinnen oder Partnern.
 
-<sup>2</sup> Aus Verfügungen von Todes wegen, die vor Rechtshängigkeit des Auflösungsverfahrens errichtet worden sind, können keine Ansprüche erhoben werden.
+<sup>2</sup>
+
+Unter Vorbehalt einer abweichenden Anordnung kann die Partnerin oder der Partner keine Ansprüche aus Verfügungen von Todes wegen erheben:
+
+- 1. nach der gerichtlichen Auflösung der Partnerschaft;
+- 2. nach dem Tod der Erblasserin oder des Erblassers während eines Auflösungsverfahrens, das den Verlust des Pflichtteilsanspruchs der überlebenden Partnerin oder des überlebenden Partners bewirkt.[^27]
 
 ###### Art. 32 Zuteilung der gemeinsamen Wohnung
 
@@ -259,11 +264,11 @@ Die während der Dauer der eingetragenen Partnerschaft erworbenen Austrittsleist
 
 <sup>3</sup> Ferner kann eine Person angemessene Unterhaltsbeiträge verlangen, wenn sie durch die Auflösung der eingetragenen Partnerschaft in Bedürftigkeit gerät und der Partnerin oder dem Partner die Bezahlung von Unterhaltsbeiträgen nach den gesamten Umständen zugemutet werden kann.
 
-<sup>4</sup> Im Übrigen sind die Artikel 125 Absätze 2 und 3 sowie 126–134 ZGB[^26] sinngemäss anwendbar.[^27]
+<sup>4</sup> Im Übrigen sind die Artikel 125 Absätze 2 und 3 sowie 126–134 ZGB[^28] sinngemäss anwendbar.[^29]
 
-# 4a. Kapitel: Umwandlung der eingetragenen Partnerschaft in eine Ehe[^28]
+# 4a. Kapitel: Umwandlung der eingetragenen Partnerschaft in eine Ehe[^30]
 
-###### Art. 35[^29] Umwandlungserklärung
+###### Art. 35[^31] Umwandlungserklärung
 
 <sup>1</sup> Eingetragene Partnerinnen oder Partner können jederzeit gemeinsam vor jeder Zivilstandsbeamtin oder jedem Zivilstandsbeamten erklären, dass sie ihre eingetragene Partnerschaft in eine Ehe umwandeln wollen.
 
@@ -273,7 +278,7 @@ Die während der Dauer der eingetragenen Partnerschaft erworbenen Austrittsleist
 
 <sup>4</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-###### Art. 35a[^30] Wirkungen der Umwandlungserklärung
+###### Art. 35a[^32] Wirkungen der Umwandlungserklärung
 
 <sup>1</sup> Sobald die Umwandlungserklärung vorliegt, gelten die bisherigen eingetragenen Partnerinnen oder Partner als verheiratet.
 
@@ -291,9 +296,9 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 37 Koordination mit Änderungen anderer Erlasse
 
-### …[^31]
+### …[^33]
 
-###### Art. 37a[^32] Übergangsbestimmung zur Änderung vom 30. September 2011
+###### Art. 37a[^34] Übergangsbestimmung zur Änderung vom 30. September 2011
 
 Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September 2011 des Zivilgesetzbuches eingetragen, so können die Partnerinnen oder Partner binnen Jahresfrist seit dem Inkrafttreten dieser Änderung gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie den Ledignamen der einen Partnerin oder des einen Partners als gemeinsamen Namen tragen wollen.
 
@@ -303,7 +308,7 @@ Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September 20
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^33]
+Datum des Inkrafttretens: 1. Januar 2007[^35]
 
 Anhang
 
@@ -313,7 +318,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^34]
+…[^36]
 
 [^1]: SR 101
 [^2]: BBl 2003 1288
@@ -334,18 +339,20 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^17]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^18]: SR 210
 [^19]: Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^20]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^21]: SR 210
-[^22]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^23]: SR 210
-[^24]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^25]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^26]: SR 210
-[^27]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^28]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^20]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Erbrecht), mit Wirkung seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^21]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^22]: SR 210
+[^23]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^24]: SR 210
+[^25]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^26]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^27]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^28]: SR 210
+[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^30]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^31]: Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
-[^32]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^33]: BRB vom 9. Dez. 2005
-[^34]: Die Änderungen können unter AS 2005 5685 konsultiert werden.
+[^31]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^32]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^33]: Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
+[^34]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^35]: BRB vom 9. Dez. 2005
+[^36]: Die Änderungen können unter AS 2005 5685 konsultiert werden.
