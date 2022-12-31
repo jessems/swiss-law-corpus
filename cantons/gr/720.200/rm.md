@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192732/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245031/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Lescha davart las taglias communalas e davart las taglias
 da baselgia (LTCTB)
-dals 31-08-2006 (versiun dals 01-01-2021)
+dals 31-08-2006 (versiun dals 01-01-2023)
 
 Il cussegl grond dal chantun Grischun1),
-sa basond sin l'art. 31 e sin l'art. 94 da la constituziun chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 16 da matg 2006 3),
+sa basond sin l'art. 31 e sin l'art. 94 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 16 da matg 20063),
 concluda:
 
 1. Disposiziuns generalas
@@ -45,6 +45,7 @@ La vischnanca po incassar las suandantas taglias tenor las disposiziuns da quest
 lescha:
 a)
 ina taglia sin midada da maun;
+b) * ina taglia sin immobiglias;
 1)
 2)
 3)
@@ -60,7 +61,6 @@ DG 720.000
 1
 
 720.200
-b) * ina taglia sin immobiglias;
 c) * ina taglia sin l'ierta ed ina taglia sin donaziuns.
 3
 La vischnanca po incassar ulteriuras taglias, sco spezialmain:
@@ -89,7 +89,7 @@ pertschients da la taglia chantunala simpla. La vischnanca fixescha il pli tard 
 december il pe da taglia per l'onn fiscal suandant.
 2
 Il subject da taglia, l'object da taglia, la tariffa da taglia e la fixaziun da la taglia sa
-drizzan tenor las disposiziuns da la lescha chantunala da taglia 1).
+drizzan tenor las disposiziuns da la lescha chantunala da taglia5).
 3
 La taxaziun vegn fatga ensemen cun la taglia chantunala tras las autoritads ch'èn
 cumpetentas tenor la lescha chantunala da taglia. Il medem vala per las decisiuns da
@@ -109,7 +109,7 @@ Fracziuns existentas cun corporaziun territoriala che incasseschan il 1. da scha
 2009 ina taglia sin las entradas e sin la facultad pon cuntinuar cun quai per 10 onns.
 3
 L'artitgel 4 vegn applitgà confurm al senn.
-1)
+5)
 
 2
 
@@ -123,7 +123,7 @@ La vischnanca incassescha ina taglia sin il gudogn tras la vendita da bains
 immobigliars en l'import da la taglia chantunala.
 2
 Il subject da taglia, l'object da taglia, la tariffa da taglia e la fixaziun da la taglia sa
-drizzan tenor las disposiziuns da la lescha chantunala da taglia 1).
+drizzan tenor las disposiziuns da la lescha chantunala da taglia6).
 3
 La scuntrada da la perdita e la fixaziun da la tariffa èn limitadas al territori da la
 vischnanca.
@@ -170,7 +170,7 @@ conceder in dretg da construcziun cunter ina indemnisaziun unica.
 3
 L'apport d'in bain immobigliar en ina societad da persunas è suttamess a la taglia
 sin midada da maun mo, uschenavant che l'autorisaziun economica sa mida.
-1)
+6)
 
 DG 720.000
 
@@ -208,7 +208,7 @@ creditur da pegn, tras la garanta u tras il garant da pegn ubain tras la debitur
 solidara u tras il debitur solidar chaschuna ina perdita;
 h)
 midadas da maun en connex cun ina restructuraziun che signifitgescha in
-causal da suspensiun fiscala tenor la lescha chantunala da taglia 1).
+causal da suspensiun fiscala tenor la lescha chantunala da taglia7).
 Art. 10
 4. subject da taglia
 1
@@ -234,7 +234,7 @@ directamain ad intents publics;
 d) * las regiuns, las vischnancas (cun lur instituts) e las vischnancas burgaisas per
 bains immobigliars sin l'agen territori;
 
-1)
+7)
 
 4
 
@@ -242,16 +242,17 @@ DG 720.000
 
 720.200
 e)
-f)
 
 las baselgias chantunalas e lur cumins-baselgia sco er las fundaziuns
 ecclesiasticas per bains immobigliars sin l'agen territori che servan
 directamain ad intents ecclesiastics sco er per chasas-pravenda;
-las persunas giuridicas ch'èn libras da l'obligaziun da pajar taglia sin basa da
-l'artitgel 78 alinea 1 litera f da la lescha da taglia 1), per bains immobigliars che
-servan directamain, unicamain ed irrevocablamain a l'intent da la liberaziun da
-taglia.
-
+f) * las persunas giuridicas ch'èn libras da l'obligaziun da pajar taglia sin basa da
+l'artitgel 78 alinea 1 litera f da la Lescha chantunala da taglia 8), per bains
+immobigliars che servan directamain, unicamain ed irrevocablamain a l'intent
+da la liberaziun da taglia;
+g) * las interpresas da traffic e d'infrastructura en il senn da
+l'artitgel 78 alinea 1 litera k da la Lescha chantunala da taglia, per
+immobiglias che servan a l'activitad concessiunada.
 Art. 12
 6. fixaziun da taglia
 1
@@ -289,20 +290,20 @@ La pretensiun da taglia resulta cun la midada da maun e scada cun la facturaziun
 L'incassament da taglia è chaussa da la vischnanca.
 4
 La taglia sto vegnir pajada entaifer 90 dis dapi la facturaziun.
-Art. 15
-9. garanzia
-1
-Tenor la lescha introductiva tar il cudesch civil svizzer 2) ha la taglia sin midada da
-maun ina garanzia da pegn immobigliar.
-1)
-2)
+
+8)
 
 DG 720.000
-DG 210.100
 
 5
 
 720.200
+Art. 15
+9. garanzia
+1
+Tenor la lescha introductiva tar il cudesch civil svizzer 9) ha la taglia sin midada da
+maun ina garanzia da pegn immobigliar.
+
 2.3. TAGLIA SIN IMMOBIGLIAS
 Art. 16
 
@@ -339,30 +340,32 @@ Art. 19
 La taglia sin immobiglias vegn taxada ensemen cun la taglia communala sin las
 entradas e sin la facultad respectivamain ensemen cun la taglia sin il gudogn e sin il
 chapital da l'autoritad ch'è cumpetenta per las taglias directas tenor la lescha da
-taglia1). En la lescha communala da taglia po la vischnanca fixar ina regulaziun
+taglia10). En la lescha communala da taglia po la vischnanca fixar ina regulaziun
 divergenta.
 2
 Nua ch'i na vegnan incassadas naginas taglias chantunalas u communalas directas,
 vegn fatga la taxaziun tras la vischnanca.
 3
 L'incassament da taglia è chaussa da la vischnanca.
+9)
+10)
+
+6
+
+DG 210.100
+DG 720.000
+
+720.200
 4
+
 La scadenza e la pajabladad sa drizzan tenor las taglias directas, sche la taglia sin
 immobiglias vegn incassada ensemen cun quellas. Sche la taglia sin immobiglias
 vegn incassada separadamain, scada ella cun la taxaziun e cun la facturaziun e sto
 vegnir pajada entaifer 30 dis.
-
-1)
-
-6
-
-DG 720.000
-
-720.200
 Art. 20
 5. garanzia
 1
-Tenor la lescha introductiva tar il cudesch civil svizzer 1) ha la taglia sin
+Tenor la lescha introductiva tar il cudesch civil svizzer 11) ha la taglia sin
 immobiglias ina garanzia da pegn immobigliar.
 
 2.4. TAGLIA SIN L'IERTA E TAGLIA SIN DONAZIUNS *
@@ -379,7 +382,7 @@ taglia. *
 …*
 4
 Las disposiziuns da la lescha chantunala da taglia davart l'obligaziun da pajar
-taglia2) vegnan applitgadas analogamain. Per premis e per duns d'onur dal chantun è
+taglia12) vegnan applitgadas analogamain. Per premis e per duns d'onur dal chantun è
 la suveranitad fiscala tar la vischnanca da domicil dal retschavider. Sche quel ha ses
 domicil ordaifer il chantun, va il retgav da taglia a la citad da Cuira. *
 5
@@ -399,15 +402,8 @@ decisiuns. *
 Davart dumondas da relasch e davart amortisaziuns administrativas decida la
 vischnanca. *
 
-2.5. NORMAS DA CUMPETENZA PER ULTERIURAS
-TAGLIAS *
-Art. 22
-Taxa da giasts *
-1
-La vischnanca po incassar ina taxa da giasts. *
-
-1)
-2)
+11)
+12)
 
 DG 210.100
 Artitgel 107 da la lescha chantunala da taglia (DG 720.000)
@@ -415,8 +411,13 @@ Artitgel 107 da la lescha chantunala da taglia (DG 720.000)
 7
 
 720.200
+2.5. NORMAS DA CUMPETENZA PER ULTERIURAS
+TAGLIAS *
+Art. 22
+Taxa da giasts *
+1
+La vischnanca po incassar ina taxa da giasts. *
 2
-
 L'object da taglia è la pernottaziun, il subject da taglia è il giast che pernottescha. Il
 medem status sco il giast che pernottescha han persunas ch'èn obligadas da pajar
 taglia illimitadamain en la vischnanca respectiva e che possedan là ina immobiglia
@@ -463,6 +464,10 @@ mintga cas vegnir nominà in organ communal.
 8
 Las vischnancas respectivamain las organisaziuns turisticas èn obligadas da
 communitgar detagliadamain l'utilisaziun dals meds finanzials.
+
+8
+
+720.200
 Art. 23
 Taxa per promover il turissem
 1
@@ -470,12 +475,7 @@ La vischnanca po incassar ina contribuziun per promover il turissem.
 2
 La contribuziun per promover il turissem vegn incassada da las persunas natiralas e
 giuridicas che lavuran sin il territori communal e che profiteschan dal turissem.
-
-8
-
-720.200
 3
-
 Ils retgavs ston vegnir utilisads en l'interess da las persunas ch'èn obligadas da
 pajar taglia e spezialmain per in'elavuraziun effizienta dal martgà sco er per
 occurrenzas. Els na dastgan betg vegnir utilisads per finanziar incumbensas
@@ -500,7 +500,7 @@ da taglia per l'onn suandant.
 L'obligaziun da pajar taglia sa drizza tant tenor l'appartegnientscha ecclesiastica da
 las singulas persunas ch'èn obligadas da pajar taglia a la fin da la perioda fiscala u a
 la fin da l'obligaziun da pajar taglia, sco er tenor las disposiziuns da la lescha
-chantunala da taglia1). En lètgs da differenta confessiun ston ils facturs totals vegnir
+chantunala da taglia13). En lètgs da differenta confessiun ston ils facturs totals vegnir
 repartids mintgamai per la mesadad sin omadus conjugals.
 3
 Il subject da taglia, la tariffa da taglia e la fixaziun da la taglia sa drizzan tenor las
@@ -515,6 +515,13 @@ Per giuditgar l'obligaziun subjectiva da pajar taglia è cumpetent il cumin-base
 6
 L'incassament da taglia è chaussa da la vischnanca.
 
+13)
+
+DG 720.000
+
+9
+
+720.200
 4. Taglias supplementaras e taglias penalas sco er multas
 disciplinaras
 Art. 25
@@ -522,18 +529,8 @@ Taglias supplementaras e multas
 1
 Las vischnancas sco er las baselgias chantunalas e lur cumins-baselgia
 incasseschan ina taglia supplementara ed ina taglia penala tenor las disposiziuns da
-la lescha chantunala da taglia2).
-1)
-2)
-
-DG 720.000
-DG 720.000
-
-9
-
-720.200
+la lescha chantunala da taglia14).
 2
-
 Tar geners da taglia che las vischnancas taxeschan sezzas incasseschan ellas multas
 disciplinaras tenor las disposiziuns da la lescha chantunala da taglia.
 3
@@ -575,6 +572,14 @@ nominada ni sco autoritad da taxaziun ni sco autoritad da protesta.
 5
 La vischnanca nominescha in'autoritad per la decisiun davart il relasch da taglia e
 davart l'amortisaziun administrativa.
+
+14)
+
+10
+
+DG 720.000
+
+720.200
 Art. 28
 2. autoritads ecclesiasticas
 1
@@ -588,9 +593,6 @@ tar l'autoritad da taxaziun entaifer 30 dis dapi la consegna.
 2
 Cunter decisiuns da protesta e da recurs po la persuna ch'è obligada da pajar taglia
 far recurs en scrit tar la dretgira administrativa entaifer 30 dis dapi la consegna.
-10
-
-720.200
 Art. 30
 Indemnisaziun dal chantun
 1
@@ -623,8 +625,15 @@ sco er davart las taglias spezialas da las exclavas da duana ch'èn gia vegnidas
 approvadas da la regenza na ston betg pli vegnir revedidas ed approvadas.
 Art. 32
 
-Midada dal dretg vertent1)
+15)
 
+Midada dal dretg vertent15)
+
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+11
+
+720.200
 Art. 33
 Disposiziun transitorica
 1
@@ -640,16 +649,7 @@ favrer 2019
 Las midadas da l'artitgel 2 e da l'artitgel 21 vegnan applitgadas directamain ed
 entran en vigur cun l'entrada en vigur da la revisiun parziala da la lescha chantunala
 da taglia dals 12 da favrer 2019.
-
-1)
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
-
-11
-
-720.200
 2
-
 Las tariffas da taglia normadas en la lescha communala da taglia per il tschep dals
 geniturs e per il tschep dals tats sco er per ils ulteriurs benefiziaris vegnan
 applitgadas fin a lur midada, nun ch'ellas surpassian las novas tariffas maximalas.
@@ -661,7 +661,7 @@ incassads vinavant da la vischnanca.
 Art. 34
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ16).
 2
 Questa lescha entra en vigur il 1. da schaner 2007 e vegn applitgada – cun resalva
 da l'alinea 3 – per il 1. da schaner 2009.
@@ -670,7 +670,7 @@ La liberaziun dals conjugals sco er da las descendentas directas e dals descende
 directs tenor l'artitgel 21 alineas 2 e 3 da la taglia sin l'ierta e sin donaziuns vala gia a
 partir dal 1. da schaner 2008 obligatoricamain per tut las vischnancas.
 
-2)
+16)
 
 12
 
@@ -712,6 +712,8 @@ Conclus
 12-02-2019
 12-02-2019
 12-02-2019
+02-09-2022
+02-09-2022
 
 Entrada en vigur
 01-01-2007
@@ -745,6 +747,8 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2023
+01-01-2023
 
 Element
 relasch
@@ -778,6 +782,8 @@ Art. 21 al. 6
 Art. 21 al. 7
 Titel 2.5.
 Art. 33a
+Art. 11 al. 1, f)
+Art. 11 al. 1, g)
 
 Modificaziun
 emprima versiun
@@ -811,6 +817,8 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -839,6 +847,8 @@ Publicaziun en la CUL
 2019-015
 2019-015
 2019-015
+2022-048
+2022-048
 
 13
 
@@ -857,6 +867,8 @@ Art. 8 al. 2, b)
 Art. 9 al. 1, b)
 Art. 11 al. 1, d)
 Art. 11 al. 1, d)
+Art. 11 al. 1, f)
+Art. 11 al. 1, g)
 Titel 2.4.
 Art. 21 al. 1
 Art. 21 al. 2
@@ -892,6 +904,8 @@ Conclus
 31-08-2012
 13-01-2015
 02-02-2016
+02-09-2022
+02-09-2022
 12-02-2019
 12-02-2019
 12-02-2019
@@ -925,6 +939,8 @@ Entrada en vigur
 01-01-2013
 01-01-2016
 01-01-2017
+01-01-2023
+01-01-2023
 01-01-2021
 01-01-2021
 01-01-2021
@@ -959,6 +975,8 @@ midada
 midada
 midada
 midada
+integraziun
+midada
 midada
 midada
 aboliziun
@@ -987,6 +1005,8 @@ Publicaziun en la CUL
 2018-002
 2015-005
 2016-001
+2022-048
+2022-048
 2019-015
 2019-015
 2019-015
