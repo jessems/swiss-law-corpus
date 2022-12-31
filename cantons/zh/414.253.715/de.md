@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.715"
 title: "Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/414.253.715-108.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.715-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23596"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -143,9 +143,9 @@ Für Module aus der Kategorie «Fachliche Vertiefung» und «Masterarbeit» kann
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Modulnoten. Die Modulnoten werden nach ECTS-Credits[^3] gewichtet.
 
-###### § 17 Titel
+###### § 17[^4] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Engineering mit Vertiefung in [Vertiefungsrichtung]» abgeschlossen.
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Engineering mit Vertiefung in [Vertiefungsrichtung]» abgeschlossen.
 
 # F. Schlussbestimmung
 
@@ -153,9 +153,9 @@ Das Masterstudium wird mit dem Titel «Master of Science ZFH in Engineering mit 
 
 Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften vom 18. September 2008.
 
-# G. Übergangsbestimmung vom 22. August 2019[^4]
+# G. Übergangsbestimmung vom 22. August 2019[^5]
 
-###### § 19[^4]
+###### § 19[^5]
 
 <sup>1</sup> Studierende, welche ihr Studium vor dem Herbstsemester 2020/2021 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom 22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefungen gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung übertreten.
 
@@ -167,7 +167,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Engineering an der Zür
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -180,4 +180,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 70, 17; Begründung siehe ABl 2014-12-19. Vom Fachhochschulrat genehmigt am 9. Dezember 2014.
 [^2]: Inkrafttreten: 1. August 2015.
 [^3]: Fassung gemäss B vom 22. August 2019 (OS 75, 35; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^4]: Eingefügt durch B vom 22. August 2019 (OS 75, 35; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 513; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^5]: Eingefügt durch B vom 22. August 2019 (OS 75, 35; ABl 2019-11-01). In Kraft seit 1. April 2020.
