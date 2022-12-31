@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/673"
 title: "Ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles (OCCEA)"
 short: "OCCEA"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/673/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-673-20200701-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/673/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-673-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la coordination des contrôles dans les exploitations agricole
 
 (OCCEA)
 
-du 31 octobre 2018 (Etat le 1<sup>er</sup> juillet 2020)
+du 31 octobre 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -35,7 +35,7 @@ Elle s’applique aux contrôles réalisés en vertu des ordonnances suivantes:
 - a. ordonnance du 28 octobre 1998 sur la protection des eaux[^3];
 - b. ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^4];
 - c. ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières[^5];
-- d. ordonnance du 31 octobre 2012 sur l’élevage[^6].
+- d.[^6] …
 
 <sup>3</sup> L’al. 2 ne s’applique pas au contrôle de l’étanchéité des installations de stockage des engrais de ferme et des digestats liquides.
 
@@ -59,7 +59,7 @@ Elle s’applique aux contrôles réalisés en vertu des ordonnances suivantes:
 
 <sup>4</sup> Une exploitation à l’année doit faire l’objet d’un contrôle sur place au moins deux fois en l’espace de huit ans.
 
-<sup>5</sup> Au moins 40 % de tous les contrôles de base concernant les contributions au bien-être des animaux doivent être effectués sans préavis dans chaque canton.
+<sup>5</sup> Au moins 40 % de tous les contrôles de base annuels concernant les contributions au bien-être des animaux doivent être effectués sans préavis dans chaque canton.[^7]
 
 <sup>6</sup>
 
@@ -87,19 +87,19 @@ Des contrôles en fonction des risques sont effectués en plus des contrôles de
 
 <sup>2</sup> Les exploitations d’estivage dans lesquelles des manquements ont été constatés lors d’un contrôle de base ou d’un contrôle en fonction des risques doivent faire l’objet d’un nouveau contrôle au cours des trois années civiles suivant le contrôle. En cas d’embroussaillement ou de friche, un délai de cinq années civiles est appliqué, à condition qu’un plan d’assainissement correspondant existe.
 
-<sup>3</sup> Chaque année, au moins 5 % des exploitations à l’année, d’estivage et de pâturages communautaires doivent être contrôlées sur place en fonction des critères visés à l’art. 4, al. 1, let. b à d.
+<sup>3</sup> Chaque année, au moins 5 % des exploitations à l’année, des exploitations d’estivage et des exploitations de pâturages communautaires doivent être contrôlées sur place en fonction des critères visés à l’art. 4, al. 1, let. b et d.[^8]
 
 <sup>4</sup>
 
 Si un exploitant sollicite pour la première fois un certain type de paiements directs ou s’il se réinscrit après une interruption, un contrôle en fonction des risques doit avoir lieu au cours de la première année de contributions. Des réglementations dérogatoires s’appliquent aux types de paiements directs suivants:
 
 - a. contribution pour la production de lait et de viande basée sur les herbages: premier contrôle en fonction des risques pendant la deuxième année de contributions après l’inscription ou la réinscription;
-- b. contribution à la biodiversité pour la qualité du niveau I sans les bandes fleuries pour les pollinisateurs et les autres organismes utiles et sans les jachères tournantes: premier contrôle en fonction des risques pendant les deux premières années de contributions;
+- b.[^9] contribution à la biodiversité du niveau de qualité I, sans les jachères tournantes: premier contrôle en fonction des risques pendant les deux premières années de contributions;
 - c. contribution pour la mise en réseau: premier contrôle en fonction des risques pendant les huit premières années de contributions.
 
 <sup>5</sup> Un nouveau contrôle selon l’al. 1 ne doit pas être effectué dans les exploitations à l’année, les exploitations d’estivage et les exploitations de pâturages communautaires qui ont fait l’objet d’une réduction des paiements directs ou des contributions à des cultures particulières égale ou inférieure à 200 francs.
 
-<sup>6</sup> Au moins 40 % de tous les contrôles en fonction des risques concernant les contributions au bien-être des animaux doivent être effectués sans préavis dans chaque canton.
+<sup>6</sup> Au moins 40 % de tous les contrôles annuels basés sur les risques concernant les contributions au bien-être des animaux doivent être effectués sans préavis dans chaque canton.[^10]
 
 <sup>7</sup> Les al. 1 à 6 ne s’appliquent pas aux contrôles réalisés en vertu de la législation sur la protection des eaux.
 
@@ -113,16 +113,16 @@ Les exploitations à l’année comptant moins de 0,2 unité de main-d’œuvre 
 
 <sup>2</sup>
 
-Les organes de droit privé doivent être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^7] selon la norme «SN EN ISO/IEC 17020 Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»[^8]. Cette disposition ne s’applique pas au contrôle des données sur les surfaces, des contributions à des cultures particulières et des types de paiements directs suivants:
+Les organes de droit privé doivent être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^11] selon la norme «SN EN ISO/IEC 17020 Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»[^12]. Cette disposition ne s’applique pas au contrôle des données sur les surfaces, des contributions à des cultures particulières et des types de paiements directs suivants:
 
-- a. contribution pour la culture extensive de céréales, de tournesols, de légumineuses, de lupins et de colza;
+- a.[^13] contributions pour le non-recours aux produits phytosanitaires, pour la biodiversité fonctionnelle, pour l’amélioration de la fertilité du sol, pour une utilisation efficiente de l’azote dans les grandes cultures et pour une durée de vie productive plus longue des vaches;
 - b. contributions à la biodiversité pour le niveau de qualité II et pour la mise en réseau;
 - c. contribution à la qualité du paysage;
 - d. contributions à l’efficience des ressources.
 
 <sup>3</sup> Sont également déterminantes d’autres dispositions concernant l’accréditation découlant, le cas échéant, des bases légales spécifiques aux différents domaines.
 
-<sup>4</sup> Si la personne chargée du contrôle constate un manquement manifeste aux dispositions de l’une des ordonnances visées à l’art. 1, al. 2, de la présente ordonnance ou à l’art. 10, al. 1, de l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)[^9], ce manquement doit être annoncé aux autorités d’exécution compétentes, même si cette personne n’a pas été chargée de contrôler le respect des dispositions concernées.[^10]
+<sup>4</sup> Si la personne chargée du contrôle constate un manquement manifeste aux dispositions de l’une des ordonnances visées à l’art. 1, al. 2, de la présente ordonnance ou à l’art. 10, al. 1, de l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)[^14], ce manquement doit être annoncé aux autorités d’exécution compétentes, même si cette personne n’a pas été chargée de contrôler le respect des dispositions concernées.[^15]
 
 ###### Art. 8 Tâches des cantons et des services de coordination des contrôles
 
@@ -131,9 +131,9 @@ Les organes de droit privé doivent être accrédités conformément à l’ordo
 Chaque canton désigne un service de coordination des contrôles chargé de coordonner les contrôles de base en se fondant sur les ordonnances suivantes:
 
 - a. ordonnances visées à l’art. 1, al. 2;
-- b.[^11] ordonnances visées à l’art. 10, al. 1, OPCNP[^12].
+- b.[^16] ordonnances visées à l’art. 10, al. 1, OPCNP[^17].
 
-<sup>2</sup> Les autorités d’exécution des ordonnances visées à l’al. 1 informent le service de coordination des contrôles de leur planification des contrôles en fonction des risques visés à l’art. 4 de la présente ordonnance et des contrôles supplémentaires visés à l’art. 8 OPCNP.[^13]
+<sup>2</sup> Les autorités d’exécution des ordonnances visées à l’al. 1 informent le service de coordination des contrôles de leur planification des contrôles en fonction des risques visés à l’art. 4 de la présente ordonnance et des contrôles supplémentaires visés à l’art. 8 OPCNP.[^18]
 
 <sup>3</sup>
 
@@ -156,9 +156,13 @@ L’OFAG et l’OFEV peuvent, dans leurs domaines de compétence respectifs, apr
 - a. créer des listes comprenant des points à vérifier lors des contrôles de base et des contrôles en fonction des risques, ainsi que des critères d’évaluation pour ces points;
 - b. établir des guides sur la réalisation des contrôles de base et des contrôles en fonction des risques.
 
+###### Art. 9a[^19] Disposition transitoire relative à la modification du 13 avril 2022
+
+Dans le cas d’une inscription aux contributions selon les art. 55, al. 1, let. q, 70, 71, 71*a* à 71*e,* 75*a,*82*b*et 82*c* OPD[^20] au cours des années 2023 à 2025, le premier contrôle en fonction des risques visé à l’art. 5, al. 4, doit être effectué avant fin 2026.
+
 ###### Art. 10 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles[^14] est abrogée.
+<sup>1</sup> L’ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles[^21] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée dans l’annexe 2.
 
@@ -170,23 +174,19 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Instructions relatives aux contrôles de base des effectifs d’animaux, des données sur les surfaces, des surfaces donnant droit à des contributions à des cultures particulières ou à une contribution pour culture extensive ainsi que des surfaces de promotion de la biodiversité
+# Instructions relatives aux contrôles de base des effectifs d’animaux et des surfaces de promotion de la biodiversité
 
 ## 1. Contrôles de base des effectifs d’animaux
 
 - 1.1 *Effectifs de bovins, de buffles d’Asie, d’équidés et de bisons:* les différences entre les effectifs présents sur place et les effectifs figurant dans la liste mise à jour des animaux de la banque de données sur le trafic des animaux doivent, le cas échéant, être expliquées et documentées.
 - 1.2 *Autres effectifs d’animaux (sans les bovins, buffles d’Asie, équidés et bisons):* les différences entre les effectifs présents sur place et les effectifs déclarés dans la demande doivent, en cas de doute, être expliquées et documentées.
 
-## 2. Contrôles de base des données sur les surfaces ainsi que des surfaces donnant droit à des contributions à des cultures particulières ou à une contribution pour culture extensive
-
-- 2.1 *Données sur les surfaces:* les cultures déclarées doivent être vérifiées sur place.
-- 2.2 *Surfaces donnant droit à des contributions à des cultures particulières:* les cultures déclarées et le respect des obligations en matière de récolte doivent être vérifiés sur place.
-- 2.3 *Surfaces donnant droit à une contribution pour culture extensive:* les cultures déclarées, le respect des obligations en matière de récolte et le respect des autres conditions et des charges d’exploitation doivent être vérifiés sur place.
+## 2. …
 
 ## 3. Contrôles de base des surfaces de promotion de la biodiversité (SPB)
 
-- 3.1 *SPB avec contribution pour le niveau de qualité I:*le respect des conditions et des charges d’exploitation doit être vérifié sur place. Cette vérification porte sur une sélection de surfaces et d’arbres pour chaque type de SPB mentionné à l’art. 55 OPD[^15].
-- 3.2 *SPB avec contribution pour le niveau de qualité II:* aucun contrôle de base des exigences du niveau de qualité II ne doit être réalisé pour les bas-marais, les prairies et pâturages secs et les sites de reproduction de batraciens qui sont annoncés en tant que biotopes d’importance nationale selon l’art. 18*a* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^16] et en tant que surfaces de promotion de la biodiversité du niveau de qualité II. Une sélection d’autres surfaces et arbres annoncés (parcelles) doit être contrôlée sur place, comprenant impérativement chaque type de SPB mentionné à l’art. 55 OPD et toutes les nouvelles surfaces ensemencées au cours des années précédentes.
+- 3.1 *SPB avec contribution pour le niveau de qualité I:*le respect des conditions et des charges d’exploitation doit être vérifié sur place. Cette vérification porte sur une sélection de surfaces et d’arbres pour chaque type de SPB mentionné à l’art. 55 OPD[^22].
+- 3.2 *SPB avec contribution pour le niveau de qualité II:* aucun contrôle de base des exigences du niveau de qualité II ne doit être réalisé pour les bas-marais, les prairies et pâturages secs et les sites de reproduction de batraciens qui sont annoncés en tant que biotopes d’importance nationale selon l’art. 18*a* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^23] et en tant que surfaces de promotion de la biodiversité du niveau de qualité II. Une sélection d’autres surfaces et arbres annoncés (parcelles) doit être contrôlée sur place, comprenant impérativement chaque type de SPB mentionné à l’art. 55 OPD et toutes les nouvelles surfaces ensemencées au cours des années précédentes.
 - 3.3 *SPB avec contribution pour la mise en réseau:* le respect des conditions et des charges d’exploitation doit être vérifié sur place. Cette vérification porte sur une sélection de surfaces pour chaque mesure annoncée.
 
 Annexe 2
@@ -197,22 +197,29 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^17]
+…[^24]
 
 [^1]: RS 910.1
 [^2]: RS 916.020
 [^3]: RS 814.201
 [^4]: RS 910.13
 [^5]: RS 910.17
-[^6]: RS 916.310
-[^7]: RS 946.512
-[^8]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^9]: RS 817.032
-[^10]: Nouvelle teneur selon l’annexe 4 ch. 4 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^11]: Nouvelle teneur selon l’annexe 4 ch. 4 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^12]: RS 817.032
-[^13]: Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^14]: [RO 2013 3867, 2015 4517, 2016 3315 ch. III, 2017 339 annexe 3 ch. 4]
-[^15]: RS 910.13
-[^16]: RS 451
-[^17]: Les mod. peuvent être consultées au RO 2018 4171.
+[^6]: Abrogée par le ch. I de l’O du 2 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 751).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 751).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 751).
+[^9]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 751).
+[^11]: RS 946.512
+[^12]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^13]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 751).
+[^14]: RS 817.032
+[^15]: Nouvelle teneur selon l’annexe 4 ch. 4 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^16]: Nouvelle teneur selon l’annexe 4 ch. 4 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^17]: RS 817.032
+[^18]: Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^19]: Introduit par l’annexe ch. 1 de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
+[^20]: RS 910.13
+[^21]: [RO 2013 3867, 2015 4517, 2016 3315 ch. III, 2017 339 annexe 3 ch. 4]
+[^22]: RS 910.13
+[^23]: RS 451
+[^24]: Les mod. peuvent être consultées au RO 2018 4171.
