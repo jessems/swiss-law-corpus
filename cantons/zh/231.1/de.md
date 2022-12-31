@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/127611/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. dem Anlass würdig,
 b. für alle Paare zu den gleichen Bedingungen benutzbar,
 c. dem Publikum kostenfrei zugänglich,
 d. für Personen mit Behinderung geeignet.
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 1
 
@@ -133,7 +133,7 @@ der Justiz und des Innern (Direktion) kantonale Aufsichtsbehörde.
 Innern
 2 Die Direktion ist Beschwerdeinstanz gemäss Art. 90 Abs. 1 ZStV.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 3
 
@@ -228,7 +228,7 @@ H. Schlussbestimmungen11
 § 21.11 Die Direktion lässt die Angaben des Anhangs zu dieser Anpassung des
 Verordnung nachführen, wenn die zu einem Zivilstandskreis zusam- Anhangs
 mengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 5
 
@@ -321,7 +321,9 @@ nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
 mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 25 Aufgehoben durch RRB vom 19. Dezember 2018 (OS 74, 186; ABl 2019-02-01).
 In Kraft seit 1. Juli 2019.
-1. 7. 19 - 105
+26 Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss
+mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+1. 1. 23 - 119
 
 7
 
@@ -356,11 +358,11 @@ Bauma
 Bäretswil, Bauma, Fischenthal und Wila
 
 Bezirk
-Andelfingen23
+Andelfingen23, 26
 
-Kleinandelfingen Adlikon, Andelfingen, Benken, Berg a. I.,
+Kleinandelfingen Andelfingen, Benken, Berg a. I.,
 Buch a. I., Dachsen, Dorf, Feuerthalen,
-Flaach, Flurlingen, Henggart, Humlikon,
+Flaach, Flurlingen, Henggart,
 Kleinandelfingen, Laufen-Uhwiesen,
 Marthalen, Ossingen, Rheinau,
 Stammheim, Thalheim a. d. Th., Trüllikon,
@@ -528,7 +530,7 @@ Horgen
 
 Illnau-Effretikon
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 19
 
