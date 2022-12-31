@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219523/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -166,6 +166,18 @@ réductions.
 5 Le revenu déterminant pour les parents est également valable pour les
 
 enfants dont ils assument la charge.
+Cumul des
+revenus
+déterminants des
+concubins
+
+Art. 8a16) 1 Les revenus déterminants des concubins, calculés selon
+l'article 8, sont cumulés pour établir le droit à la réduction des primes des
+enfants et adultes de moins de 25 ans en formation qu’ils ont en commun.
+2 La Caisse de compensation procède aux investigations nécessaires afin
+
+de déterminer si l'alinéa 1 s'applique. Les concubins sont tenus de
+collaborer à cet effet.
 Calcul des
 réductions
 a) En général
@@ -212,6 +224,11 @@ irrécouvrables
 Art. 11 1 Une partie des subsides sert à financer les primes et les intérêts
 moratoires qui s'avèrent irrécouvrables conformément à l’article
 64a LAMal1).
+
+4
+
+832.115
+
 1bis Les primes et les intérêts moratoires irrécouvrables des bénéficiaires
 
 de prestations complémentaires à l'AVS/AI sont mis à la charge de ces
@@ -226,9 +243,6 @@ annuel des montants pris en charge au Service de l’action sociale.
 3 Les frais de poursuite sont imputés à l’Office cantonal des assurances
 
 sociales.
-4
-
-832.115
 L’organe de contrôle au sens de l’article 64a, alinéa 3, LAMal1) est
 l’organe de révision selon l’article 86 OAMal3).
 4
@@ -263,6 +277,11 @@ b) Attestation
 Art. 15 1 La Caisse de compensation fournit une attestation à chaque
 assuré ou famille qui a droit aux réductions des primes (art. 4, al. 2) dans
 la mesure où il n'en bénéficiait pas l'année précédente.
+
+5
+
+832.115
+
 2 L'assuré présente l'attestation dûment remplie, signée et accompagnée
 
 de son certificat d'assurance-maladie à la Caisse de compensation à titre
@@ -286,10 +305,6 @@ les personnes assujetties à l'impôt à titre partiel et domiciliées dans le
 Canton;
  les personnes arrivées dans le Canton durant l'année qui précède
 l'année d'assurance.
-5
-
-832.115
-
 5 L'attestation des parents est également valable pour les enfants dont ils
 
 assument l'entretien.
@@ -326,6 +341,11 @@ assurés.
 
 Sont considérés comme assurés démunis les bénéficiaires d'aide
 sociale.
+
+6
+
+832.115
+
 Décision d'office
 
 Art. 19 La Caisse de compensation rend d'office une décision d'octroi
@@ -350,11 +370,6 @@ de l'année au cours de laquelle la demande est déposée.
 En cas d'admission d'un assuré au cours de l'année, le droit à la
 réduction des primes naît le premier jour du mois de l'affiliation, à
 condition que la demande soit déposée avant la fin de cette année.
-
-6
-
-832.115
-
 3 Le droit à la réduction des primes prend fin le dernier jour du mois du
 
 décès ou du départ à l'étranger; il s'éteint dans tous les cas à la fin de
@@ -387,6 +402,11 @@ complémentaires à l'AVS/AI et d'aide sociale.
 
 Les assurés en provenance d'un autre canton le premier janvier de
 l'année d'assurance, peuvent déposer une demande en cours d'année.
+
+7
+
+832.115
+
 7
 
 Le revenu déterminant des assurés concernés par les alinéas 1, 4
@@ -407,10 +427,6 @@ restant à la fin décembre de la même année, sur la base du montant des
 réductions de primes déterminé pour l’année d’assurance; la différence
 par rapport au décompte final (art. 24) est réglée au cours de l'année
 suivante, en général dans les trois mois.
-
-7
-
-832.115
 2 Il n'est pas versé d'intérêt sur les subsides à payer.
 
 Décompte des
@@ -443,6 +459,10 @@ pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
 dispositions fédérales ou cantonales n'ont pas été respectées, les
 subsides cantonaux peuvent être bloqués ou réduits jusqu'à ce que la
 situation soit régularisée.
+8
+
+832.115
+
 SECTION 6 : Voies de droit
 Recours
 
@@ -453,10 +473,6 @@ opposition.
 
 à recours à la Cour des assurances.
 3 La procédure est régie par le Code de procédure administrative 7).
-
-8
-
-832.115
 
 SECTION 7 : Dispositions transitoire et finales9)
 Disposition
@@ -483,14 +499,24 @@ Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+3)
+4)
+5)
 
 RS 832.10
 RS 831.30
-3) RS 832.102
-4) RSJU 832.10
-5) …
-6) RSJU 641.11
-7) RSJU 175.1
+RS 832.102
+RSJU 832.10
+…
+
+9
+
+832.115
+6)
+
+RSJU 641.11
+RSJU 175.1
 8) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis
 le 1er janvier 2015
 9) Nouvelle teneur selon le ch. I de l'ordonnance du 3 novembre 2015, en vigueur
@@ -502,17 +528,12 @@ depuis le 1er janvier 2016
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 24 octobre 2017, en vigueur depuis
 le 1er janvier 2018
 13) Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2017
-2)
-
-9
-
-832.115
-
-14) Nouvelle
-
-teneur selon le ch. I de l'ordonnance du 26 novembre 2019, en vigueur
+14) Nouvelle teneur selon le ch. I de l'ordonnance du 26 novembre 2019, en vigueur
 depuis le 1er janvier 2020
 15) Introduit par le ch. I de l'ordonnance du 12 avril 2022, en vigueur depuis le 1 er juillet
 2022
+16) Introduit par le ch. I de l'ordonnance du 2 novembre 2022, en vigueur depuis le
+1er janvier 2023
+7)
 
 10
