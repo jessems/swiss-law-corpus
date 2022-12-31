@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "395"
 title: "Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2005-11-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/395/versions/2309/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/395/versions/3973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10178"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Einführungsgesetz<br>zum Bundesgesetz über die wirtschaftliche Landesversorgun
 
 (Kantonales Landesversorgungsgesetz)
 
-vom 20.06.2005 (Stand 01.11.2005)
+vom 20.06.2005 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 54 Absatz 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982[^1],
+gestützt auf Artikel 59 Absatz 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 17. Juni 2016[^1],
 
-nach Einsicht in die Botschaft des Regierungsrates vom 26. November 2004[^2],
+nach Einsicht in die Botschaft des Regierungsrates vom 26. November 2004[^2], \*
 
 beschliesst:
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### § 5 Rechtsschutz
 
-<sup>1</sup> Gegen Entscheide gemäss den Artikeln 23–28 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982 kann innert fünf Tagen Einsprache erhoben werden. Die Einsprache hat keine aufschiebende Wirkung.
+<sup>1</sup> Gegen Entscheide gemäss den Artikeln 31–33 des Bundesgesetzes über die wirtschaftliche Landesversorgung kann innert fünf Tagen Einsprache erhoben werden. Die Einsprache hat keine aufschiebende Wirkung. \*
 
 <sup>2</sup> Einspracheentscheide können nach den Bestimmungen des Bundesrechts angefochten werden.
 
@@ -85,12 +85,16 @@ K 2005 1584 | G 2005 313
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.06.2005 | 01.11.2005 | Erstfassung | K 2005 1584 \| G 2005 313 |
+| Ingress | 20.06.2022 | 01.01.2023 | geändert | 2022-046 |
+| § 5 Abs. 1 | 20.06.2022 | 01.01.2023 | geändert | 2022-046 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.06.2005 | 01.11.2005 | Erlass | Erstfassung | K 2005 1584 \| G 2005 313 |
+| 20.06.2022 | 01.01.2023 | Ingress | geändert | 2022-046 |
+| 20.06.2022 | 01.01.2023 | § 5 Abs. 1 | geändert | 2022-046 |
 
 [^1]: SR 531. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: GR 2005 684
