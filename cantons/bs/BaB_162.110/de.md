@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.110"
 title: "Reglement zur Anstellungsordnung"
 lang: "de"
-version: "2022-01-13"
-source: "https://www.lexfind.ch/tolv/223222/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5129"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gemeindepersonal
 BaB 162.110
 
 Reglement zur Anstellungsordnung
-Vom 12. Januar 1999 (Stand 13. Januar 2022)
+Vom 12. Januar 1999 (Stand 1. Januar 2023)
 Der Bürgerrat der Stadt Basel erlässt in Ausführung von § 28 der Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel (Anstellungsordnung, AO) vom 28. April
 1998 1) folgendes Reglement:
 
@@ -821,16 +821,91 @@ Bei der Krankentaggeldversicherung und der Nichtberufsunfallversicherung legt de
 Prämiensätze des Personals jährlich einheitlich fest. 75)
 1
 
-16. Öffentliche Ämter (§ 24 AO)
-§ 37 76)
+16. Nebenbeschäftigung (§ 23 AO) 76)
+§ 36a 77)
 
-Urlaubsgewährung
+Meldepflicht
 
-Für die durch die Institutionsleitung bewilligte Ausübung eines politischen Amts wird der erforderliche Urlaub gewährt.
+Ab einem Beschäftigungsgrad von 50 % melden die Mitarbeitenden ihrem Personaldienst neben dem
+Anstellungsverhältnis ausgeübte entgeltliche Tätigkeiten und die Ausübung eines öffentlichen Amtes.
 2
-Die Institutionsleitung kann die Bewilligung von einer Kompensation der entfallenden Arbeitszeit
-oder von einer Lohnreduktion abhängig machen. Bei der Festlegung dieser Bedingungen sind die Interessen der Bürgergemeinde an der Mandatsausübung zu berücksichtigen.
+Die Kadermitarbeitenden der Institutionen der Bürgergemeinde und der Zentralen Dienste melden ihrem Personaldienst zudem auch die neben dem Anstellungsverhältnis unentgeltlich ausgeübten Tätigkeiten, sofern ein Interessenkonflikt nicht ausgeschlossen werden kann.
 1
+
+§ 36b 78)
+1
+
+Bewilligungspflicht
+
+Die Ausübung einer Nebenbeschäftigung bedarf der vorgängigen Bewilligung, wenn:
+a)
+die oder der Mitarbeitende in einem Umfang beansprucht wird, der die Leistungsfähigkeit
+vermindern oder die Aufgabenerfüllung beeinträchtigen kann;
+b)
+aufgrund der Art der Tätigkeit die Möglichkeit eines Konfliktes mit den dienstlichen Interessen besteht.
+
+Die Bewilligung kann verweigert werden, wenn eine Beeinträchtigung der Leistungsfähigkeit, der
+Aufgabenerfüllung oder ein Interessenkonflikt nicht ausgeschlossen werden kann.
+2
+
+§ 36c 79)
+
+Bewilligungsinstanzen
+
+Die Leitungsausschüsse bewilligen entgeltliche und unentgeltliche Tätigkeiten und die Ausübung eines öffentlichen Amtes der Institutionsleitenden und der Direktorin oder des Direktors der Zentralen
+Dienste.
+2
+Die Institutionsleitenden und die Direktorin oder der Direktor der Zentralen Dienste bewilligen ent geltliche und unentgeltliche Tätigkeiten und die Ausübung eines öffentlichen Amtes des Kaders.
+3
+Die Personaldienste bewilligen eine entgeltliche Tätigkeit und die Ausübung eines öffentlichen
+Amtes der übrigen Mitarbeitenden.
+4
+Die Bewilligungen gemäss Abs. 1 und Abs. 2 sind den Zentralen Personaldiensten zur Kenntnis zu
+bringen.
+1
+
+§ 37 80)
+1
+
+Öffentliches Amt 81)
+
+Für die bewilligte Ausübung eines öffentlichen Amtes wird der erforderliche Urlaub gewährt. 82)
+
+71)
+72)
+73)
+74)
+75)
+76)
+77)
+78)
+79)
+80)
+81)
+82)
+
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+Eingefügt am 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+Eingefügt am 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+Eingefügt am 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+§ 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+Fassung vom 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+
+10
+
+Gemeindepersonal
+
+BaB 162.110
+
+Die Bewilligung kann von einer Kompensation der entfallenden Arbeitszeit oder von einer Lohnre duktion abhängig gemacht werden. Bei der Festlegung dieser Bedingungen sind die Interessen der
+Bürgergemeinde an der Mandatsausübung zu berücksichtigen. 83)
+2
 
 17. Geschenke (§ 25 AO)
 § 38
@@ -859,7 +934,7 @@ keinesfalls von Geschenken oder Trinkgeldern abhängig sind.
 1
 
 18. Haftbarkeit des Personals (§ 26 AO)
-§ 40 77)
+§ 40 84)
 
 Haftbarkeit des Personals
 
@@ -867,38 +942,20 @@ Für die Haftbarkeit des Personals gelten sinngemäss die Bestimmungen des kanto
 die Haftung des Staates und seines Personals (Haftungsgesetz, HG) vom 17. November 1999.
 1
 
-71)
-72)
-73)
-74)
-75)
-76)
-77)
-
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-§ 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-
-10
-
-Gemeindepersonal
-
-BaB 162.110
-
 19. Schlussbestimmungen
 § 41
 1
 
 Wirksamkeit
 
-Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 78)
+Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 85)
 
-78)
+83)
+84)
+85)
 
+Fassung vom 27. September 2022, in Kraft seit 1. Januar 2023 (KB 19.10.2022)
+§ 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Publiziert am 17. 2. 1999.
 
 11
