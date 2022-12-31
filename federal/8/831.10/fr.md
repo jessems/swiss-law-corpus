@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)"
 short: "LAVS"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20220101-fr-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20230101-fr-xml-15.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Loi fédérale<br>sur l’assurance-vieillesse et survivants
 
-(LAVS)**[^1]**
+(LAVS)[^1]
 
-du 20 décembre 1946 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 décembre 1946 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 34<sup>quat</sup><sup>er</sup> de la constitution[^2],[^3]<sup><br></sup>vu les messages du Conseil fédéral des 24 mai, 29 mai et 24 septembre 1946[^4],
+vu l’art. 34<sup>quater</sup> de la constitution[^2],[^3]<sup><br></sup>vu les messages du Conseil fédéral des 24 mai, 29 mai et 24 septembre 1946[^4],
 
 arrête:
 
@@ -85,9 +85,9 @@ Peuvent adhérer à l’assurance:
 
 <sup>3</sup> Les assurés sont exclus de l’assurance facultative s’ils ne fournissent pas les renseignements requis ou s’ils ne paient pas leurs cotisations dans le délai imparti.
 
-<sup>4</sup> Les cotisations des assurés exerçant une activité lucrative sont égales à 8.7 % du revenu déterminant. Les assurés doivent payer au moins la cotisation minimale de 826 francs par an[^23].[^24]
+<sup>4</sup> Les cotisations des assurés exerçant une activité lucrative sont égales à 8.7 % du revenu déterminant. Les assurés doivent payer au moins la cotisation minimale de 844 francs par an[^23].[^24]
 
-<sup>5</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation selon leur condition sociale. La cotisation minimale est de 826 francs par an[^25]. La cotisation maximale correspond à 25 fois la cotisation minimale.[^26]
+<sup>5</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation selon leur condition sociale. La cotisation minimale est de 844 francs par an[^25]. La cotisation maximale correspond à 25 fois la cotisation minimale.[^26]
 
 <sup>6</sup> Le Conseil fédéral édicte les dispositions complémentaires sur l’assurance facultative; il fixe notamment le délai et les modalités d’adhésion, de résiliation et d’exclusion. Il règle la fixation et la perception des cotisations ainsi que l’octroi des prestations. Il peut adapter les dispositions concernant la durée de l’obligation de verser les cotisations, le mode de calcul et la prise en compte des cotisations aux particularités de l’assurance facultative.
 
@@ -166,9 +166,9 @@ Le Conseil fédéral peut fixer des salaires globaux pour les membres de la fami
 
 ###### Art. 8[^42] Cotisations perçues sur le revenu provenant d’une activité indépendante<br>1. Principe
 
-<sup>1</sup> Une cotisation de 8.1 % est perçue sur le revenu provenant d’une activité indépendante. Pour calculer la cotisation, le revenu est arrondi au multiple de 100 francs immédiatement inférieur. S’il est inférieur à 57 400 francs[^43] mais s’élève au moins à 9600 francs[^44] par an, le taux de cotisation est ramené jusqu’à 4.35 % selon un barème dégressif établi par le Conseil fédéral.
+<sup>1</sup> Une cotisation de 8.1 % est perçue sur le revenu provenant d’une activité indépendante. Pour calculer la cotisation, le revenu est arrondi au multiple de 100 francs immédiatement inférieur. S’il est inférieur à 58 800 francs[^43] mais s’élève au moins à 9800 francs[^44] par an, le taux de cotisation est ramené jusqu’à 4.35 % selon un barème dégressif établi par le Conseil fédéral.
 
-<sup>2</sup> Si le revenu annuel de l’activité indépendante est égal ou inférieur à 9500 francs[^45], l’assuré paie la cotisation minimale de 413 francs par an[^46], sauf si ce montant a déjà été perçu sur son salaire déterminant. Dans ce cas, l’assuré peut demander que la cotisation due sur le revenu de l’activité indépendante soit perçue au taux le plus bas du barème dégressif.
+<sup>2</sup> Si le revenu annuel de l’activité indépendante est égal ou inférieur à 9700 francs[^45], l’assuré paie la cotisation minimale de 422 francs par an[^46], sauf si ce montant a déjà été perçu sur son salaire déterminant. Dans ce cas, l’assuré peut demander que la cotisation due sur le revenu de l’activité indépendante soit perçue au taux le plus bas du barème dégressif.
 
 ###### Art. 9 2. Notion et détermination
 
@@ -199,7 +199,7 @@ Le Conseil fédéral peut adapter à l’indice des rentes prévu à l’art. 33
 
 ###### Art. 10[^56]
 
-<sup>1</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation selon leur condition sociale. La cotisation minimale est de 413 francs[^57], la cotisation maximale correspond à 50 fois la cotisation minimale. Les assurés qui exercent une activité lucrative et qui paient moins de 413 francs pendant une année civile, y compris la part d’un éventuel employeur, sont considérés comme des personnes sans activité lucrative. Le Conseil fédéral peut majorer ce montant selon la condition sociale de l’assuré pour les personnes qui n’exercent pas durablement une activité lucrative à plein temps.[^58]
+<sup>1</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation selon leur condition sociale. La cotisation minimale est de 422 francs[^57], la cotisation maximale correspond à 50 fois la cotisation minimale. Les assurés qui exercent une activité lucrative et qui paient moins de 422 francs pendant une année civile, y compris la part d’un éventuel employeur, sont considérés comme des personnes sans activité lucrative. Le Conseil fédéral peut majorer ce montant selon la condition sociale de l’assuré pour les personnes qui n’exercent pas durablement une activité lucrative à plein temps.[^58]
 
 <sup>2</sup>
 
@@ -357,7 +357,7 @@ En dérogation à l’art. 20 LPGA[^112], la rente complémentaire est versée a
 
 <sup>3</sup> Les décisions du juge civil qui dérogent à l’al. 2 sont réservées.[^114]
 
-###### Art. 22 <sup>te</sup><sup>r</sup>[^115]Rente pour enfant
+###### Art. 22<sup>ter</sup>[^115] Rente pour enfant
 
 <sup>1</sup> Les personnes auxquelles une rente de vieillesse a été allouée ont droit à une rente pour chacun des enfants qui, au décès de ces personnes, auraient droit à une rente d’orphelin. Les enfants recueillis par des personnes qui sont déjà au bénéfice d’une rente de vieillesse ou d’une rente d’invalidité allouée antérieurement à celle-ci ne donnent pas droit à la rente, sauf s’il s’agit des enfants de l’autre conjoint.
 
@@ -585,7 +585,7 @@ Si le montant d’une rente doit être modifié suite à la naissance du droit �
 
 <sup>1</sup> Le Conseil fédéral adaptera les rentes ordinaires, en règle générale tous les deux ans pour le début d’une année civile, à l’évolution des salaires et des prix, en fixant à nouveau l’indice des rentes sur proposition de la Commission fédérale de l’assurance-vieillesse, survivants et invalidité.
 
-<sup>2</sup> L’indice des rentes équivaut à la moyenne arithmétique de l’indice des salaires déterminé par le Secrétariat d’État à l’économie[^163] et de l’indice suisse des prix à la consommation.
+<sup>2</sup> L’indice des rentes équivaut à la moyenne arithmétique de l’indice des salaires déterminé par l’office fédéral de la statistique [^163] et de l’indice suisse des prix à la consommation.
 
 <sup>3</sup> Le Conseil fédéral propose selon la situation financière de l’assurance, de modifier la relation entre les deux indices mentionnés à l’al. 2.
 
@@ -615,7 +615,7 @@ Les dispositions suivantes sont applicables:
 
 <sup>4</sup> La rente minimale est versée lorsque le revenu annuel moyen déterminant ne dépasse pas douze fois son montant et la rente maximale lorsque le revenu annuel moyen déterminant correspond au moins à septante-deux fois le montant de la rente minimale.
 
-<sup>5</sup> Le montant minimal de la rente de vieillesse complète de 1195 francs correspond à un indice des rentes de 217,3 points.[^167]
+<sup>5</sup> Le montant minimal de la rente de vieillesse complète de 1225 francs correspond à un indice des rentes de 222,7 points.[^167]
 
 ###### Art. 35[^168] 2. Somme des deux rentes pour couples
 
@@ -1493,7 +1493,7 @@ Le Conseil fédéral peut prévoir des émoluments pour les prestations de servi
 
 ###### Art. 154 Entrée en vigueur et exécution
 
-<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 1948. Le Conseil fédéral est autorisé, dès la publication de la présente loi dans le *Recueil officiel des**lois de la Confédéra**tion*[^419]*,* à mettre en vigueur, déjà avant le 1<sup>er</sup> janvier 1948, certaines dispositions particulières se rapportant à l’organisation[^420].
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 1948. Le Conseil fédéral est autorisé, dès la publication de la présente loi dans le *Recueil officiel des lois de la Confédéra**tion*[^419]*,* à mettre en vigueur, déjà avant le 1<sup>er</sup> janvier 1948, certaines dispositions particulières se rapportant à l’organisation[^420].
 
 <sup>2</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi et édictera les dispositions nécessaires à cet effet.
 
@@ -1708,9 +1708,9 @@ Annexe
 [^20]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 [^21]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 [^22]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^23]: Nouveau montant selon l’art. 2 al. 2 de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
+[^23]: Nouveau montant selon l’art. 2 al. 2 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
 [^24]: Nouvelle teneur selon le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^25]: Nouveau montant selon l’art. 2 al. 2 de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
+[^25]: Nouveau montant selon l’art. 2 al. 2 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
 [^26]: Nouvelle teneur selon le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^27]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^28]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1956, en vigueur depuis le 1er janv. 1957 (RO 1957 264; FF 1956 I 1461).
@@ -1728,10 +1728,10 @@ Annexe
 [^40]: Nouvelle teneur selon le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^41]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 [^42]: Nouvelle teneur selon le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^43]: Nouveaux montant selon l’art. 1 let. a de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
-[^44]: Nouveaux montant selon l’art. 1 let. b de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
-[^45]: Nouveau montant selon l’art. 2 al. 1 de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
-[^46]: Nouveau montant selon l’art. 2 al. 2 de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
+[^43]: Nouveau montant selon l’art. 1 let. a de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
+[^44]: Nouveau montant selon l’art. 1 let. b de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
+[^45]: Nouveau montant selon l’art. 2 al. 1 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
+[^46]: Nouveau montant selon l’art. 2 al. 2 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
 [^47]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 [^48]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 [^49]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
@@ -1742,7 +1742,7 @@ Annexe
 [^54]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^55]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS; RO 1978 391; FF 1976 III 1). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 [^56]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-[^57]: Nouveax montants selon l’art. 2 al. 2 de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
+[^57]: Nouveau montant selon l’art. 2 al. 2 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
 [^58]: Nouvelle teneur selon le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^59]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 [^60]: Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
@@ -1848,11 +1848,11 @@ Annexe
 [^160]: Nouvelle teneur de la phrase selon l’annexe ch. 3 de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 [^161]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^162]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-[^163]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+[^163]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
 [^164]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1991 (RO 1992 1286; FF 1991 I 193).
 [^165]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^166]: Nouvelle expression selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Il a été tenu compte de cette mod. dans tout le texte.
-[^167]: Nouveau montant et niveau de l’indice selon les art. 3 et 4 de l’O 21 du 14 oct. 2020 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2021 (RO 2020 4609).
+[^167]: Nouveau montant et niveau de l’indice selon les art. 3 et 4 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
 [^168]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^169]: Introduit par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497). Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). Voir aussi la let. c des disp. fin. de cette mod. à la fin du texte.
 [^170]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).

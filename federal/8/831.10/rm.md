@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Lescha federala dals 20 da december 1946 davart l'assicuranza per vegls e survivents (LAVS)"
 short: "LAVS"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20220101-rm-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20230101-rm-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart l’assicuranza per vegls e survivents
 
-(LAVS)**[^1]**
+(LAVS)[^1]
 
-dals 20 da december 1946 (versiun dal 1. da schaner 2022)
+dals 20 da december 1946 (versiun dal 1. da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin l’artitgel 34<sup>quater</sup> da la Constituziun federala[^2],[^3]<br>suenter avair gì invista da las missivas dal Cussegl federal dals 24 e 29 da matg e dals 24 da settember 1946[^4],
+sa basond sin l’artitgel 34quater da la Constituziun federala[^2],[^3]suenter avair gì invista da las missivas dal Cussegl federal dals 24 e 29 da matg e dals 24 da settember 1946[^4],
 
 concluda:
 
@@ -87,9 +87,9 @@ Sa participar a l’assicuranza pon:
 
 <sup>3</sup> Las persunas assicuradas che na dattan betg las infurmaziuns necessarias u che na pajan betg a temp lur contribuziuns, vegnan exclusas da l’assicuranza facultativa.
 
-<sup>4</sup> Las contribuziuns da las persunas assicuradas cun activitad da gudogn importan 8,7 pertschient da l’entrada decisiva. Las persunas assicuradas ston dentant pajar en mintga cas la contribuziun minimala da 826 francs[^25] per onn.[^26]
+<sup>4</sup> Las contribuziuns da las persunas assicuradas cun activitad da gudogn importan 8,7 pertschient da l’entrada decisiva. Las persunas assicuradas ston dentant pajar en mintga cas la contribuziun minimala dad 844 francs[^25] per onn.[^26]
 
-<sup>5</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 826 francs[^27] per onn. La contribuziun maximala correspunda a 25 giadas la contribuziun minimala.[^28]
+<sup>5</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 844 francs[^27] per onn. La contribuziun maximala correspunda a 25 giadas la contribuziun minimala.[^28]
 
 <sup>6</sup> Il Cussegl federal decretescha prescripziuns cumplementaras davart l’assicuranza facultativa; el fixescha en spezial il termin e las modalitads da la participaziun, da la retratga e da l’exclusiun. Plinavant regla el la fixaziun e l’incassament da las contribuziuns sco er la concessiun da prestaziuns. El po adattar a las particularitads da l’assicuranza facultativa las disposiziuns concernent la durada da l’obligaziun da pajar contribuziuns, la calculaziun da las contribuziuns sco er l’incassament da las contribuziuns.
 
@@ -168,9 +168,9 @@ Il Cussegl federal po fixar salaris globals per confamigliars che collavuran en 
 
 ###### Art. 8[^43] Contribuziuns d’entradas or da l’activitad da gudogn independenta<br>1. Princip
 
-<sup>1</sup> Da l’entrada or da l’activitad da gudogn independenta vegn incassada ina contribuziun dad 8,1 pertschient. Per calcular la contribuziun vegn l’entrada arrundada giu sin ils proxims 100 francs. Sche quella importa main che 57 400 francs[^44] per onn, dentant almain 9600 francs[^45] per onn, sa reducescha la tariffa da contribuziun fin a 4,35 pertschient tenor ina scala degressiva che vegn fixada dal Cussegl federal.
+<sup>1</sup> Da l’entrada or da l’activitad da gudogn independenta vegn incassada ina contribuziun dad 8,1 pertschient. Per calcular la contribuziun vegn l’entrada arrundada giu sin ils proxims 100 francs. Sche quella importa main che 58 800[^44], dentant almain 9800 francs[^45] per onn, sa reducescha la tariffa da contribuziun fin a 4,35 pertschient tenor ina scala degressiva che vegn fixada dal Cussegl federal.
 
-<sup>2</sup> Sche l’entrada or da l’activitad da gudogn independenta importa 9500 francs[^46] per onn u damain, sto la persuna assicurada pajar la contribuziun minimala da 413 francs[^47] per onn, nun che quest import saja gia vegnì pajà sin ses salari decisiv. En quest cas po ella pretender che la contribuziun per l’activitad da gudogn independenta vegnia incassada tenor la tariffa la pli bassa da la scala degressiva.
+<sup>2</sup> Sche l’entrada or da l’activitad da gudogn independenta importa 9700 francs[^46] per onn u damain, sto la persuna assicurada pajar la contribuziun minimala da 422 francs[^47] per onn, nun che quest import saja gia vegnì pajà sin ses salari decisiv. En quest cas po ella pretender che la contribuziun per l’activitad da gudogn independenta vegnia incassada tenor la tariffa la pli bassa da la scala degressiva.
 
 ###### Art. 9 2. Noziun ed eruida
 
@@ -201,7 +201,7 @@ Il Cussegl federal po adattar a l’index da las rentas tenor l’artitgel 33<su
 
 ###### Art. 10[^56]
 
-<sup>1</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 413 francs[^57], la contribuziun maximala correspunda a 50 giadas la contribuziun minimala. Las persunas cun activitad da gudogn che pajan l’onn chalendar – eventualmain inclusiv la contribuziun dal patrun – main che 413 francs, valan sco persunas senza activitad da gudogn. Il Cussegl federal po augmentar l’import minimal tenor las relaziuns socialas da la persuna assicurada, sche quella n’ha betg permanentamain in’activitad da gudogn cumplaina.[^58]
+<sup>1</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 422 francs[^57], la contribuziun maximala correspunda a 50 giadas la contribuziun minimala. Las persunas cun activitad da gudogn che pajan l’onn chalendar – eventualmain inclusiv la contribuziun dal patrun – main che 422 francs, valan sco persunas senza activitad da gudogn. Il Cussegl federal po augmentar l’import minimal tenor las relaziuns socialas da la persuna assicurada, sche quella n’ha betg permanentamain in’activitad da gudogn cumplaina.[^58]
 
 <sup>2</sup>
 
@@ -587,7 +587,7 @@ Sch’ina renta da vegliadetgna sto vegnir fixada da nov, perquai ch’il conjug
 
 <sup>1</sup> Il Cussegl federal adattescha – per regla mintga 2 onns per il cumenzament da l’onn chalendar – las rentas ordinarias al svilup dals salaris e dals pretschs, tras quai ch’el fixescha da nov l’index da las rentas sin proposta da la Cumissiun federala per l’assicuranza per vegls, survivents ed invaliditad.
 
-<sup>2</sup> L’index da las rentas è la media aritmetica da l’index naziunal determinà dal Secretariat da stadi per l’economia (SECO)[^170] e da l’index naziunal dals pretschs da consum.
+<sup>2</sup> L’index da las rentas è la media aritmetica da l’index naziunal determinà da l’Uffizi federal da statistica[^170] e da l’index naziunal dals pretschs da consum.
 
 <sup>3</sup> Tut tenor la situaziun finanziala da l’assicuranza propona il Cussegl federal da midar la relaziun tranter las duas valurs dals dus indexs tenor l’alinea 2.
 
@@ -617,7 +617,7 @@ Valair valan las suandantas disposiziuns:
 
 <sup>4</sup> L’import minimal vegn concedì, sche las entradas medias annualas decisivas èn maximalmain 12 giadas pli autas che l’import minimal, e l’import maximal vegn concedì, sche las entradas medias annualas decisivas èn almain 72 giadas pli autas che l’import minimal.
 
-<sup>5</sup> L’import minimal da la renta da vegliadetgna cumplaina da 1195 francs correspunda ad in index da las rentas da 217,3 puncts.[^173]
+<sup>5</sup> L’import minimal da la renta da vegliadetgna cumplaina da 1225 francs correspunda ad in index da las rentas da 222,7 puncts.[^173]
 
 ###### Art. 35[^174] 2. Summa da las duas rentas per conjugals
 
@@ -791,6 +791,7 @@ Ils organs ch’èn incumbensads da realisar, da controllar u da survegliar la r
 - c. giuditgar dretgs da contribuziuns sco er calcular e garantir contribuziuns e survegliar l’utilisaziun da talas;
 - d. far valair il dretg da prender regress sin ina terza persuna responsabla;
 - e. exequir la surveglianza davart la realisaziun da questa lescha;
+
 - f. far statisticas;
 - g.[^239] attribuir u verifitgar il numer da la AVS.
 
@@ -1169,7 +1170,7 @@ Per la responsabladad è applitgabel tenor il senn l’artitgel 70 alineas 1–3
 
 <sup>2</sup> Ultra da las incumbensas menziunadas explicitamain en questa lescha ha la cumissiun l’incumbensa da giuditgar per mauns dal Cussegl federal dumondas davart l’execuziun e davart l’ulteriur svilup da l’assicuranza per vegls e survivents. Il Cussegl federal po surdar ad ella ulteriuras incumbensas. Ella ha il dretg da suttametter da sai anora propostas al Cussegl federal.[^337]
 
-## Tschintgavel chapitel: …
+## Tschintgavel chapitel …
 
 ###### Art. 74–83[^338]
 
@@ -1325,7 +1326,7 @@ Las prestaziuns da l’assicuranza per vegls e survivents vegnan finanziadas tra
 - a. las contribuziuns da las persunas assicuradas e dals patruns;
 - b.[^399] la contribuziun da la Confederaziun;
 - c. ils tschains dal Fond da cumpensaziun da la AVS;
-- d.[^400] las entradas dal regress sin terzas persunas responsablas.
+- .[^400] las entradas dal regress sin terzas persunas responsablas.
 
 <sup>2</sup> L’indemnisaziun a persunas dependentas d’agid vegn finanziada unicamain tras la Confederaziun.[^401]
 
@@ -1710,9 +1711,9 @@ Agiunta
 [^22]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
 [^23]: Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
 [^24]: Versiun tenor la cifra I 3 da la LF dals 14 da dec. 2001 concernent las disposiziuns davart la libra circulaziun da persunas en la cunvegna per midar la Convenziun davart la constituziun da la AECL, en vigur dapi il 1. da zer. 2002 (AS 2002 685; BBl 2001 4963).
-[^25]: Import tenor l’art. 2 al. 2 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
+[^25]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
 [^26]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
-[^27]: Import tenor l’art. 2 al. 2 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
+[^27]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
 [^28]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^29]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^30]: Versiun tenor la cifra I da la LF dals 21 da dec. 1956, en vigur dapi il 1. da schan. 1957 (AS 1957 262; BBl 1956 I 1429).
@@ -1729,10 +1730,10 @@ Agiunta
 [^41]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^42]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^43]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
-[^44]: Import tenor l’art. 1 lit. a da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
-[^45]: Import tenor l’art. 1 lit. b da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
-[^46]: Import tenor l’art. 2 al. 1 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
-[^47]: Import tenor l’art. 2 al. 2 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
+[^44]: Import tenor l’art. 1 lit. a da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^45]: Import tenor l’art. 1 lit. b da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^46]: Import tenor l’art. 2 al. 1 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^47]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
 [^48]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^49]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^50]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
@@ -1742,7 +1743,7 @@ Agiunta
 [^54]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543). Guardar disp. trans. da questa midada a la fin da quest text.
 [^55]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS) (AS 1978 391; BBl 1976 III 1). Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^56]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^57]: Import tenor l’art. 2 al. 2 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
+[^57]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
 [^58]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^59]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^60]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
@@ -1855,10 +1856,10 @@ Agiunta
 [^167]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da mars 2003 (4. revisiun da la AI), en vigur dapi il 1. da schan. 2004 (AS 2003 3837; BBl 2001 3205).
 [^168]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^169]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^170]: Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
+[^170]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR 170.512.1).
 [^171]: Versiun tenor la cifra I da la LF dals 13 da dec. 1991 (AS 1992 1286; BBl 1991 I 217).
 [^172]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^173]: Import e stadi da l’index tenor ils art. 3 e 4 da l’O 21 dals 14 d’oct. 2020 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2021 (AS 2020 4609).
+[^173]: Import e stadi da l’index tenor ils art. 3 e 4 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
 [^174]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^175]: Integrà tras la cifra I da la LF dals 19 da dec. 1963 (AS 1964 285; BBl 1963 II 517). Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^176]: Guardar disp. fin. da la midada dals 7 d’oct. 1994 a la fin da quest text.
