@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.21"
 title: "Verordnung über die amtlichen Grundstückschätzungen"
 lang: "de"
-version: "2020-02-14"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.21/versions/1297/show_as_json"
+version: "2023-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.21/versions/1447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2051"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die amtlichen Grundstückschätzungen
 
 (GSV)
 
-vom 26.05.2010 (Stand 14.02.2020)
+vom 26.05.2010 (Stand 01.01.2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>1</sup> Der Ertragswert entspricht dem kapitalisierten Mietwert des Grundstückes. Bei der Berechnung sind eine angemessene Verzinsung des investierten Kapitals sowie die Unterhalts- und Betriebskosten für das Grundstück zu berücksichtigen.
 
-<sup>2</sup> Der Basiszinssatz für die Kapitalisierung wird vom Regierungsrat aufgrund des Referenz-Zinssatzes des Bundes festgelegt. Er wird jährlich im vierten Quartal überprüft und bei Abweichungen um 0,5 Prozent auf das folgende Jahr angepasst. \*
+<sup>2</sup> Der Basiszinssatz für die Kapitalisierung wird vom Regierungsrat aufgrund des Referenz-Zinssatzes des Bundes festgelegt. Er wird jährlich im vierten Quartal überprüft und gegebenenfalls auf das folgende Jahr hin angepasst. \*
 
 <sup>3</sup> Die Grundstückschätzungsbehörde bestimmt die weiteren Elemente des Kapitalisierungssatzes. \*
 
@@ -193,7 +193,7 @@ beschliesst:
 
 ###### Art. 20 Eröffnung des Schätzungsergebnisses
 
-<sup>1</sup> Die Schätzungskommission bestimmt die Schätzwerte und übergibt das Schätzungsprotokoll innerhalb von 14 Tagen nach der Schätzung dem Grundbuchamt.
+<sup>1</sup> Die Leitung der Schätzungskommission übergibt das Schätzungsprotokoll innerhalb von 14 Tagen nach der Schätzung dem Grundbuchamt. \*
 
 <sup>2</sup> Das Grundbuchamt erstellt innerhalb von 14 Tagen die Verfügung und eröffnet diese zusammen mit dem Schätzungsprotokoll dem Grundeigentümer oder der Grundeigentümerin, der Kantonalen Steuerverwaltung sowie weiteren Parteien des Schätzungsverfahrens.
 
@@ -280,6 +280,8 @@ Lf. Nr. / Abl. 1157
 | 11.02.2020 | 14.02.2020 | Art. 11 Abs. 2 | geändert | 1393 / 2020, S. 183 |
 | 11.02.2020 | 14.02.2020 | Art. 11 Abs. 3 | geändert | 1393 / 2020, S. 183 |
 | 11.02.2020 | 14.02.2020 | Art. 17 Abs. 1 | geändert | 1393 / 2020, S. 183 |
+| 20.12.2022 | 01.01.2023 | Art. 11 Abs. 2 | geändert | 1469/23.12.2022 |
+| 20.12.2022 | 01.01.2023 | Art. 20 Abs. 1 | geändert | 1469/23.12.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -290,8 +292,10 @@ Lf. Nr. / Abl. 1157
 | Art. 8 Abs. 2, c) | 11.02.2020 | 14.02.2020 | eingefügt | 1393 / 2020, S. 183 |
 | Art. 9 Abs. 2 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
 | Art. 11 Abs. 2 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
+| Art. 11 Abs. 2 | 20.12.2022 | 01.01.2023 | geändert | 1469/23.12.2022 |
 | Art. 11 Abs. 3 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
 | Art. 17 Abs. 1 | 11.02.2020 | 14.02.2020 | geändert | 1393 / 2020, S. 183 |
+| Art. 20 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 1469/23.12.2022 |
 
 [^1]: StG (bGS 621.11)
 [^2]: EG zum ZGB (bGS 211.1)
