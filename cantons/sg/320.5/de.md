@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SG"
 number: "320.5"
-title: "Gesetz über die Psychiatrieverbunde"
+title: "Gesetz über den Psychiatrieverbund"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.5/versions/2081/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.5/versions/3402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17022"
 format: "lexwork"
 ---
 
 320.5
 
-Gesetz<br>über die Psychiatrieverbunde
+Gesetz<br>über den Psychiatrieverbund\*
 
 (GPV)
 
-vom 25.01.2011 (Stand 01.06.2016)
+vom 25.01.2011 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -29,7 +29,9 @@ als Gesetz:[^2]
 
 ###### Art. 1 Rechtsnatur und Sitz
 
-<sup>1</sup> Der Psychiatrieverbund Nord mit Sitz in Wil und der Psychiatrieverbund Süd mit Sitz in Pfäfers sind selbständige öffentlich-rechtliche Anstalten des Kantons St.Gallen.
+<sup>1</sup> Der Kanton führt unter dem Namen «Psychiatrie St.Gallen» einen Psychiatrieverbund in Form einer selbständigen öffentlich-rechtlichen Anstalt.\*
+
+<sup>2</sup> Der Psychiatrieverbund hat seinen Sitz am Ort der Geschäftsstelle des Verwaltungsrates.\*
 
 ###### Art. 2\* Aufgaben a) Grundsatz
 
@@ -39,15 +41,15 @@ als Gesetz:[^2]
 - b) zur Notfallversorgung bei psychischen Krankheiten;
 - c) zur Aus- und Weiterbildung in den Berufen des Gesundheitswesens.
 
+<sup>2</sup> Er betreibt stationäre Angebote an den Standorten Pfäfers und Wil.\*
+
 ###### Art. 3 b) Leistungsauftrag
 
 <sup>1</sup> Der Leistungsauftrag konkretisiert die Aufgaben nach Art. 2 dieses Erlasses.
 
-<sup>2</sup> Er kann Standorte für die Bereitstellung des Leistungsangebots festlegen.
+<sup>2</sup> Er kann weitere Standorte für die Bereitstellung des Leistungsangebots festlegen.\*
 
-###### Art. 4 Grundvereinbarung
-
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, regeln Kanton und Psychiatrieverbund ihr Verhältnis durch eine Grundvereinbarung.
+###### Art. 4\* …
 
 # (2.) II. Zuständigkeiten
 
@@ -66,7 +68,7 @@ als Gesetz:[^2]
 <sup>1</sup> Dem Verwaltungsrat gehören an:\*
 
 - a)\* eine Vertreterin oder ein Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher;
-- b)\* höchstens sechs weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe der Psychiatrieverbunde sind nicht wählbar.
+- b)\* höchstens sechs weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe des Psychiatrieverbundes sind nicht wählbar.
 
 <sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
 
@@ -77,8 +79,9 @@ als Gesetz:[^2]
 - a) erlässt das Statut des Psychiatrieverbundes. Dieses regelt insbesondere:
   -  die Organisation des Psychiatrieverbundes;
   -  Aufgaben und Zuständigkeiten der Geschäftsleitung;
+  -  den Ort der Geschäftsstelle des Verwaltungsrates;
 - b) organisiert Rechnungswesen und interne Finanzkontrolle;
-- c) schliesst die Grundvereinbarung ab;
+- c)\* …
 - d) erlässt die Tarife für die Leistungen des Psychiatrieverbundes, soweit es sich nicht um Tarife zulasten der obligatorischen Krankenpflegeversicherung handelt;
 - e) wählt die Geschäftsleitung und deren Vorsitzende oder Vorsitzenden;
 - f beaufsichtigt die Geschäftsleitung;
@@ -86,7 +89,7 @@ als Gesetz:[^2]
 - h) erlässt Weisungen über die Leitung des Psychiatrieverbundes;
 - i) sorgt für Qualitätssicherung und Controlling;
 - k) sorgt für die Finanzplanung;
-- l) beschliesst über Voranschlag und Jahresrechnung;
+- l)\* beschliesst über Budget und Jahresrechnung;
 - m) beantragt der Regierung Gewinn- und Verlustverteilung und beschliesst über die Verwendung eines dem Psychiatrieverbund verbleibenden Gewinns;
 - n) beschliesst über den Geschäftsbericht.
 
@@ -105,22 +108,22 @@ als Gesetz:[^2]
 
 <sup>2</sup> Sie nimmt die Prüfungstätigkeit nach den Bestimmungen des Staatsverwaltungsgesetzes vom 16. Juni 1994[^3] wahr.
 
-## (2.2.) 2. Regierung und Kantonsrat
+## (2.2.) 2. Regierung\*
 
-###### Art. 10 Regierung
+###### Art. 10 Zuständigkeit\*
 
 <sup>1</sup> Die Regierung:
 
 - a) legt den Leistungsauftrag fest;
-- b) schliesst die Grundvereinbarung ab;
+- b)\* …
 - c) genehmigt das Statut;
 - d) übt die Aufsicht über den Psychiatrieverbund aus;
-- e)\* wählt den für beide Psychiatrieverbunde handelnden Verwaltungsrat und bestimmt den Vorsitz;
+- e)\* wählt den Verwaltungsrat und bestimmt den Vorsitz;
 - f)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^4] werden sachgemäss angewendet;
 - g) bestimmt die Entschädigung der Mitglieder des Verwaltungsrates;
 - h) legt Vorgaben über Qualitätssicherung und Controlling fest;
 - i) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
-- k) genehmigt den Geschäftsbericht.
+- k)\* genehmigt den Geschäftsbericht und bringt ihn dem Kantonsrat zur Kenntnis.
 
 <sup>2</sup> Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.\*
 
@@ -164,7 +167,7 @@ als Gesetz:[^2]
 
 ###### Art. 20 [^6]
 
-###### Art. 21 Übergangsbestimmungen a) Errichtung der Psychiatrieverbunde
+###### Art. 21 Übergangsbestimmungen vom 25. Januar 2011 a) Errichtung der Psychiatrieverbunde\*
 
 <sup>1</sup> Der Kanton errichtet die Psychiatrieverbunde durch Überführung der St.Gallischen Kantonalen Psychiatrischen Dienste – Sektor Nord und der St.Gallischen Kantonalen Psychiatrischen Dienste – Region Süd in selbständige öffentlich-rechtliche Anstalten nach Art. 1 dieses Erlasses.
 
@@ -193,6 +196,20 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
+###### Art. 25\* Übergangsbestimmungen des II. Nachtrags vom 9. August 2022 a) Rechtsnachfolge
+
+<sup>1</sup> Der Psychiatrieverbund «Psychiatrie St.Gallen» ist Rechtsnachfolger des Psychiatrieverbundes Nord und des Psychiatrieverbundes Süd. Insbesondere übernimmt er von ihnen mit Vollzugsbeginn dieses Nachtrags sämtliche:
+
+- a) Aktiven und Passiven;
+- b) vertraglichen und ausservertraglichen Rechte und Verpflichtungen;
+- c) bestehenden und zukünftigen Haftungsverpflichtungen aus ihrer Tätigkeit.
+
+###### Art. 26\* b) Organe
+
+<sup>1</sup> Der bisherige Verwaltungsrat des Psychiatrieverbundes Nord und des Psychiatrieverbundes Süd ist bis zum 31. Mai 2024 Verwaltungsrat des Psychiatrieverbundes «Psychiatrie St.Gallen».
+
+<sup>2</sup> Bis zum Amtsantritt der Geschäftsleitung für den Psychiatrieverbund «Psychiatrie St.Gallen» bleiben die bisherigen Geschäftsleitungen des Psychiatrieverbundes Nord und des Psychiatrieverbundes Süd für die Aufgaben nach Art. 8 dieses Erlasses zuständig.
+
 nGS 46–108
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -200,20 +217,38 @@ nGS 46–108
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–108 | 25.01.2011 | 01.01.2012 |
+| Erlasstitel | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 1, Abs. 1 | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 1, Abs. 2 | eingefügt | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 2 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 2, Abs. 2 | eingefügt | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 3, Abs. 2 | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 4 | aufgehoben | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 6 | Artikeltitel geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 6, Abs. 1 | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 6, Abs. 1, a) | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 6, Abs. 1, b) | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 1, b) | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 6, Abs. 2 | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 7, Abs. 1, a), 3. | eingefügt | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 7, Abs. 1, c) | aufgehoben | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 7, Abs. 1, l) | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Gliederungstitel 2.2. | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 10 | Artikeltitel geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 10, Abs. 1, b) | aufgehoben | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 10, Abs. 1, e) | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 10, Abs. 1, e) | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 10, Abs. 1, f) | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 10, Abs. 1, k) | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 10, Abs. 2 | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 11 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 12 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 13 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 14 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 18 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 21 | Artikeltitel geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 25 | eingefügt | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 26 | eingefügt | 2022-047 | 09.08.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -234,6 +269,24 @@ nGS 46–108
 | 04.08.2015 | 01.06.2016 | Art. 10, Abs. 1, e) | geändert | 2016-049 |
 | 04.08.2015 | 01.06.2016 | Art. 10, Abs. 1, f) | geändert | 2016-049 |
 | 04.08.2015 | 01.06.2016 | Art. 10, Abs. 2 | eingefügt | 2016-049 |
+| 09.08.2022 | 01.01.2023 | Erlasstitel | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 1, Abs. 1 | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 1, Abs. 2 | eingefügt | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 2, Abs. 2 | eingefügt | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 3, Abs. 2 | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 4 | aufgehoben | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 6, Abs. 1, b) | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 7, Abs. 1, a), 3. | eingefügt | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 7, Abs. 1, c) | aufgehoben | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 7, Abs. 1, l) | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Gliederungstitel 2.2. | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 10 | Artikeltitel geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 10, Abs. 1, b) | aufgehoben | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 10, Abs. 1, e) | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 10, Abs. 1, k) | geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 21 | Artikeltitel geändert | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 25 | eingefügt | 2022-047 |
+| 09.08.2022 | 01.01.2023 | Art. 26 | eingefügt | 2022-047 |
 
 [^1]: ABl 2010, 1749 ff.
 [^2]: Abgekürzt GPV. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; in Vollzug ab 1. Januar 2012.
