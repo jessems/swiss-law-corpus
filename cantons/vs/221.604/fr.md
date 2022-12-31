@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.604"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags für das Personal von Seilbahnen, Sesselliften, Skiliften und ähnlichen Betrieben"
 lang: "fr"
-version: "2022-09-15"
-source: "https://www.lexfind.ch/tolv/221357/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34029"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Arrêté
 personnel des téléphériques, télésièges,
 téléskis et tous autres moyens de transports
 analogues
-du 31.08.2022 (état 15.09.2022)
+du 31.08.2022 (état 01.01.2023)
 
 Le Conseil d'Etat du Canton du Valais
 vu les articles 359 à 360 du Code des obligations (CO);
@@ -61,6 +61,14 @@ entreprises de transports publics (LDT) et de l'ordonnance relative à la loi
 sur la durée du travail (OLDT).
 2
 
+Par arrêté du 23 novembre 2022 (RS 221.605), le Conseil d'Etat a édicté
+des salaires minimaux impératifs jusqu'au 31 mai 2027. Il ne peut dès lors
+être dérogé aux articles 13 alinéa 1 et 14 alinéas 1, 2 et 4 du présent
+contrat-type de travail, ainsi qu'à leur annexe, à savoir au salaire de 4'005
+francs dès le 1er janvier 2023 et aux salaires des 1 e, 3e et 5e années dans la
+branche dès le 1er juin 2023. *
+3
+
 2 Dispositions générales
 Art. 3
 
@@ -89,6 +97,9 @@ L'employeur est responsable de la formation spécifique et du perfectionnement p
 les limites de l’article 321e CO.
 5
 
+2
+
+221.604
 Art. 4
 
 Obligations du travailleur
@@ -96,9 +107,6 @@ Obligations du travailleur
 Le travailleur exécute avec soin le travail qui lui est confié et sauvegarde fidèlement les intérêts légitimes de l'employeur (art. 321a al. 1 CO).
 1
 
-2
-
-221.604
 Le travailleur observe, selon les règles de la bonne foi, les directives générales de l'employeur et les instructions particulières qui lui ont été données
 (art. 321d al. 2 CO).
 2
@@ -170,6 +178,7 @@ Art. 7
 Le congé est abusif lorsqu'il est donné par une partie (art. 336 al. 1 CO):
 
 a)
+
 b)
 
 c)
@@ -196,6 +205,7 @@ sans qu’elle ait demandé de l’assumer.
 Est également abusif le congé donné par l'employeur (art. 336 al. 2 CO):
 
 a)
+
 b)
 
 4
@@ -402,6 +412,7 @@ service si, pendant l'année civile, cette absence s'est prolongée au-delà de:
 2
 
 a)
+
 b)
 
 90 jours par suite de maladie, d'accident, de service militaire ou de
@@ -424,7 +435,8 @@ Art. 13
 Classes de salaires
 
 Les travailleurs sont rémunérés selon les classes de salaires définies dans
-l'annexe 1 au présent arrêté.
+l'annexe 1 au présent arrêté. Sur ce point, il est renvoyé à l'article 2 alinéa 3
+du présent contrat-type de travail. *
 1
 
 Art. 14
@@ -432,24 +444,27 @@ Art. 14
 Salaires
 
 Les salaires minimums du présent contrat-type de travail font l’objet de
-l'annexe 2 au présent contrat-type.
+l'annexe 2 au présent contrat-type. Sur ce point, il est renvoyé à l'article 2
+alinéa 3 du présent contrat-type de travail. *
 1
 
 Les salaires horaires et mensuels minimums s'entendent sans la part du
 13e salaire. Cette dernière doit être payée en plus, de même que la part aux
-vacances pour les travailleurs rétribués à l'heure.
+vacances pour les travailleurs rétribués à l'heure. Sur ce point, il est renvoyé
+à l'article 2 alinéa 3 du présent contrat-type de travail. *
 2
-
-Lors de l'engagement, le travailleur sera avisé par écrit du montant de son
-salaire et dans quelle classe est rangée sa fonction dans la grille des salaires. Si, par la suite, il change de classe, il sera également avisé par écrit
-de sa nouvelle classification et de la date d'entrée en vigueur de la modification.
-3
 
 8
 
 221.604
+Lors de l'engagement, le travailleur sera avisé par écrit du montant de son
+salaire et dans quelle classe est rangée sa fonction dans la grille des salaires. Si, par la suite, il change de classe, il sera également avisé par écrit
+de sa nouvelle classification et de la date d'entrée en vigueur de la modifica tion.
+3
+
 Est considérée comme année d'expérience dans la branche, une année
-complète d'activité ou 2 saisons (hiver ou été), chacune d'une durée d'activité de 3 mois au minimum.
+complète d'activité ou 2 saisons (hiver ou été), chacune d'une durée d'activité de 3 mois au minimum. Sur ce point, il est renvoyé à l'article 2 alinéa 3 du
+présent contrat-type de travail. *
 4
 
 Ces salaires constituent des minimums présupposant que le travailleur est
@@ -488,19 +503,21 @@ des frais supplémentaires pour des raisons de déplacements professionnels:
 2
 
 a)
+
+pour le déjeuner
+
+Fr. 5.9
+
+221.604
 b)
 c)
 d)
 
-pour le déjeuner
-Fr. 5.pour le repas de midi
+pour le repas de midi
 Fr. 18.pour le repas du soir
 Fr. 18.pour le découcher, les frais effectifs dans un logement de catégorie
 standard (maximum hôtel 3*) seront assumés par l’entreprise.
 
-9
-
-221.604
 Art. 16
 
 Indemnité de déplacement
@@ -557,13 +574,13 @@ Si l’entreprise met à disposition du travailleur du matériel pour une valeur
 prendre en charge.
 4
 
+10
+
+221.604
 Si elle le souhaite, l’entreprise peut aussi verser des indemnités d’équipement directement aux travailleurs. Ces indemnités seront basées sur les
 montants ci-dessus.
 5
 
-10
-
-221.604
 Art. 18
 
 Paiement du salaire pendant le service militaire
@@ -656,26 +673,45 @@ aux situations acquises plus favorables aux travailleurs.
 221.604
 
 Tableau des modifications par date de décision
-Date
-d'adoption
+Adoption
 31.08.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 15.09.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
+Acte législatif
+Art. 2 al. 3
+Art. 13 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 4
 
 Modification
+première version
+introduit
+modifié
+modifié
+modifié
+modifié
 
 Source publication
-
-Acte législatif
-
-première
-version
-
 RO/AGS 2022-063
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
 
 13
 
@@ -684,25 +720,45 @@ RO/AGS 2022-063
 Tableau des modifications par disposition
 Elément
 Acte législatif
+Art. 2 al. 3
+Art. 13 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 4
 
 14
 
-Date
-d'adoption
+Adoption
 31.08.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 15.09.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Modification
+première version
+introduit
+modifié
+modifié
+modifié
+modifié
 
 Source publication
-
-première
-version
-
 RO/AGS 2022-063
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
 
 221.604-A1
 
