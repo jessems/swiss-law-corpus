@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.410"
 title: "Verordnung betreffend Zulagen gemäss § 15a Lohngesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/186758/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5178"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Zulagenverordnung
 
 Verordnung betreffend Zulagen gemäss § 15a Lohngesetz
 (Zulagenverordnung)
-Vom 3. Dezember 2013 (Stand 1. Januar 2014)
+Vom 3. Dezember 2013 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 15a des Lohngesetzes vom 18. Januar 1995 1) sowie § 38 der Arbeitszeitverordnung
 vom 6. Juli 2004 2),
@@ -245,48 +245,45 @@ Anhang 164.410
 
 Zulagenverordnung
 
-Anhang: Zulagenansätze
+Anhang: Zulagenansätze1
 Zulage
 
 Ansatz (in Fr.)
 
-Bemerkungen
-
 Zulage für ausserordentliches Ausrücken
 
-53.50 Pro Ausrücken
+55.75 Pro Ausrücken
 
 Zulage für Arbeiten im Wasser
 
-9.10 Pro Stunde
+9.50 Pro Stunde
 
 Schliefzulage
 
-9.10 Pro Stunde
+9.50 Pro Stunde
 
 Schliessdienstzulage
 
-28.00 Pro Stunde
+29.20 Pro Stunde
 
 Zulage KKO (Grundpauschale für die Rufbereitschaft) gemäss § 7 Abs. 1 der Verordnung
 Zulage KKO (ggf. zusätzlich zur Rufbereitschaft für Fachbereichsleiterinnen und -leiter,
-deren Stv. und Dienstchefinnen und -chefs)
-gemäss § 7 Abs. 2 der Verordnung
+deren Stv. und Dienstchefinnen und -chefs) gemäss § 7 Abs. 2 der Verordnung
+
+1’042.00 Pro Kalenderjahr
+Fachbereichsleiterinnen
+und -leiter: 4'168.00
+Fachbereichsleiterinnen
+und -leiter Stv.: 2'084.00
+Dienstchefinnen
+und -chefs: 1'042.00
 
 Mentoratszulage
 
-1’000.00 Pro Kalenderjahr
-Fachbereichsleiterinnen
-und -leiter: 4'000.00
-Fachbereichsleiterinnen
-und -leiter Stv.: 2'000.00
-Dienstchefinnen
-und -chefs: 1'000.00
-
 Pro Kalenderjahr
 
-125.85 Pro Monat und betreuter Person
-176.10 Pro Monat und betreuter Lehramtskandidatin
+131.15 Pro Monat und betreuter Person
+183.50 Pro Monat und betreuter Lehramtskandidatin
 oder betreutem Lehramtskandidaten der PH
 
 Zulage für Nachhilfeunterricht
@@ -298,25 +295,34 @@ Stellvertretungen
 
 Zulage für Pensenlegung
 
-69.95 Pro Klasse und Jahr
+72.90 Pro Klasse und Jahr
 (Primarschulen)
-120.80 (1 - 20 Klassen) Pro Klasse und Jahr
-136.00 (21 - 40 Klassen) (übrige Schulen)
-151.15 (41 - 60 Klassen)
-166.05 (ab 61 Klassen)
+125.85 (1 - 20 Klassen) Pro Klasse und Jahr
+141.70 (21 - 40 Klassen) (übrige Schulen)
+157.50 (41 - 60 Klassen)
+173.00 (ab 61 Klassen)
 
 Zulage für ausserordentliche Projektmitarbeit
+
+62.50 Pro Stunde
+
 Vereinszulage
 
 Zulage für Bibliotheksbetreuung
 
-60.00 Pro Stunde
-Kategorie A: 40.00 Pro Abend
-Kategorie B: 70.00
-Kategorie C: 100.00
-Kategorie D: 130.00
+1)
+
+Bemerkungen
+
+Kategorie A: 41.70 Pro Abend
+Kategorie B: 72.95
+Kategorie C: 104.20
+Kategorie D: 135.45
 Bibliothek für Schülerinnen und Schüler:
-120.75 Pro Klasse inkl. Klassenlektüre (Primarschulen)
+125.80
+
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
+
 1
 
 Anhang 164.410
@@ -328,35 +334,47 @@ Zulage
 Ansatz (in Fr.)
 
 Bemerkungen
+220.35
 
-211.45 Pro Klasse inkl. Klassenlektüre (Mittlere
-Schulen)
-181.25 Pro Klasse exkl. Klassenlektüre (Mittlere
-Schulen)
-29.75 Pro Klasse nur Klassenlektüre (Mittlere
-Schulen)
-181.25 Pro Klasse exkl. Klassenlektüre (Obere
-Schulen)
-151.15 Pro Klasse nur Klassenlektüre (Obere
-Schulen)
+188.85
+
+31.00
+
+188.85
+
+157.50
+
 Bibliothek für
 Lehrpersonen:
-151.15 Grundpauschale (bis
+157.50
+
+Pro Klasse inkl. Klassenlektüre (Primarschulen)
+Pro Klasse inkl. Klassenlektüre (Mittlere
+Schulen)
+Pro Klasse exkl. Klassenlektüre (Mittlere
+Schulen)
+Pro Klasse nur Klassenlektüre (Mittlere
+Schulen)
+Pro Klasse exkl. Klassenlektüre (Obere
+Schulen)
+Pro Klasse nur Klassenlektüre (Obere
+Schulen)
+
+63.10 Grundpauschale (bis
 200 Bände)
-60.55 Zuschlag pro weitere
+Zuschlag pro weitere
 100 Bände (arithmetisch auf- bzw. abrunden)
 Zulage für die Verwaltung von Schulmaterial
 
 Allgemeines
 Schulmaterial
-und obligatorische
-Lehrmittel:
-150.90 Pro Klasse (Primarund mittlere Schulen)
-120.75 Pro Klasse (Obere
+und obligatorische Lehrmittel:
+157.25 Pro Klasse (Primarund mittlere Schulen)
+125.80 Pro Klasse (Obere
 Schulen)
 Handarbeit und
 Werkunterricht:
-45.25 Pro ganzjährigem Kurs
+47.15 Pro ganzjährigem Kurs
 (Abteilung)
 
 2
