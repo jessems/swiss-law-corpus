@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (Loi sur les placements collectifs, LPCC)"
 short: "LPCC"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-822-20200101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-822-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les placements collectifs de capitaux*
 
 (Loi sur les placements collectifs, LPCC)
 
-du 23 juin 2006 (Etat le 1<sup>er</sup> janvier 2020)
+du 23 juin 2006 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1025,7 +1025,7 @@ L’art. 89, al. 1, let. a et c à i, al. 2 à 4 ainsi que l’art. 90 s’appli
 
 ###### Art. 118 Société d’audit
 
-La SICAF désigne société d’audit (art. 125 ss).
+La SICAF désigne une société d’audit (art. 125 ss).
 
 # Titre 4 Placements collectifs étrangers
 
@@ -1176,19 +1176,19 @@ La FINMA peut mettre en liquidation des titulaires auxquels elle a retiré son a
 
 <sup>1</sup> Si des raisons sérieuses font craindre que le titulaire d’une autorisation visé à l’art. 13, al. 2, let. b à d, ne soit surendetté ou n’ait des problèmes de liquidité importants, la FINMA, à défaut de perspectives d’assainissement ou si l’assainissement a échoué, retire l’autorisation, prononce la faillite et la publie.[^170]
 
-<sup>2</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^171]), à l’ajournement de la faillite des sociétés anonymes (art. 725 et 725*a* CO[^172]) ainsi qu’à l’obligation d’aviser le juge (art. 728*c*, al. 3, CO) ne s’appliquent pas aux titulaires d’une autorisation visés à l’al. 1.
+<sup>2</sup> Les dispositions sur la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^171]) et sur l’obligation d’aviser le tribunal (art. 716*a*, al. 1, ch. 8, 725*a*, al. 3, 725*b*, al. 3, et 728*c*, al. 3, du code des obligations[^172]) ne s’appliquent pas aux titulaires d’une autorisation visés à l’al. 1.[^173]
 
-<sup>3</sup> La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis à sa surveillance et lui font rapport à sa demande.[^173]
+<sup>3</sup> La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis à sa surveillance et lui font rapport à sa demande.[^174]
 
-###### Art. 138[^174] Effets et procédure
+###### Art. 138[^175] Effets et procédure
 
-<sup>1</sup> La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^175].
+<sup>1</sup> La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^176].
 
 <sup>2</sup> Sous réserve des art. 138*a* à 138*c*, la faillite est exécutée selon les règles prescrites aux art. 221 à 270 LP.
 
 <sup>3</sup> La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
 
-###### Art. 138a[^176] Assemblée des créanciers et commission de surveillance
+###### Art. 138a[^177] Assemblée des créanciers et commission de surveillance
 
 <sup>1</sup>
 
@@ -1201,47 +1201,47 @@ Le liquidateur de la faillite peut proposer à la FINMA d’adopter les mesures 
 
 <sup>3</sup> La FINMA n’est pas liée par les propositions du liquidateur de la faillite.
 
-###### Art. 138b[^177] Distribution et clôture de la procédure
+###### Art. 138b[^178] Distribution et clôture de la procédure
 
-<sup>1</sup> Lorsque tous les actifs sont réalisés et que toutes les procédures concernant la détermination des masses active et passive sont achevées, les liquidateurs de la faillite établissent le tableau de distribution final et le compte final, puis les soumettent à la FINMA pour approbation. Les procédures découlant d’une cession de droits selon l’art. 260 LP[^178] ne sont pas concernées.[^179]
+<sup>1</sup> Lorsque tous les actifs sont réalisés et que toutes les procédures concernant la détermination des masses active et passive sont achevées, les liquidateurs de la faillite établissent le tableau de distribution final et le compte final, puis les soumettent à la FINMA pour approbation. Les procédures découlant d’une cession de droits selon l’art. 260 LP[^179] ne sont pas concernées.[^180]
 
-<sup>2</sup> La décision d’approbation, le tableau de distribution et le compte final sont déposés pendant 30 jours pour consultation. Le dépôt est publié dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA; il est annoncé au préalable à chaque créancier avec la mention de sa part et, le cas échéant, aux propriétaires.[^180]
+<sup>2</sup> La décision d’approbation, le tableau de distribution et le compte final sont déposés pendant 30 jours pour consultation. Le dépôt est publié dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA; il est annoncé au préalable à chaque créancier avec la mention de sa part et, le cas échéant, aux propriétaires.[^181]
 
 <sup>3</sup> La FINMA prend les mesures nécessaires pour clore la procédure. Elle publie sa décision.
 
-###### Art. 138c[^181] Procédures d’insolvabilité étrangères
+###### Art. 138c[^182] Procédures d’insolvabilité étrangères
 
-Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^182] s’appliquent par analogie à la reconnaissance des décisions de faillite et des mesures d’insolvabilité étrangères, ainsi qu’à la coordination avec les procédures d’insolvabilité étrangères.
+Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^183] s’appliquent par analogie à la reconnaissance des décisions de faillite et des mesures d’insolvabilité étrangères, ainsi qu’à la coordination avec les procédures d’insolvabilité étrangères.
 
-###### Art. 138d[^183] Recours
+###### Art. 138d[^184] Recours
 
-<sup>1</sup> Dans les procédures de faillite, les créanciers et les propriétaires d’un titulaire d’une autorisation visé à l’art. 137, al. 1, ne peuvent recourir que contre les opérations de réalisation ainsi que contre l’approbation du tableau de distribution et du compte final. Les recours au sens de l’art. 17 LP[^184] sont exclus.
+<sup>1</sup> Dans les procédures de faillite, les créanciers et les propriétaires d’un titulaire d’une autorisation visé à l’art. 137, al. 1, ne peuvent recourir que contre les opérations de réalisation ainsi que contre l’approbation du tableau de distribution et du compte final. Les recours au sens de l’art. 17 LP[^185] sont exclus.
 
 <sup>2</sup> Le délai de recours contre l’approbation du tableau de distribution et du compte final commence à courir le jour suivant leur dépôt pour consultation.
 
 <sup>3</sup> Les recours formés dans les procédures de faillite n’ont pas d’effet suspensif. Le juge instructeur peut accorder l’effet suspensif à la requête d’une partie.
 
-###### Art. 139[^185] Obligation de renseigner
+###### Art. 139[^186] Obligation de renseigner
 
 <sup>1</sup> Les personnes qui exercent une fonction en vertu de la présente loi doivent donner à la FINMA tous les renseignements et documents nécessaires à l’exécution de sa tâche.
 
-<sup>2</sup> La FINMA peut obliger les titulaires d’une autorisation à lui fournir les renseignements nécessaires à l’exécution de sa tâche.[^186]
+<sup>2</sup> La FINMA peut obliger les titulaires d’une autorisation à lui fournir les renseignements nécessaires à l’exécution de sa tâche.[^187]
 
-###### Art. 140[^187]
+###### Art. 140[^188]
 
-###### Art. 141[^188]
+###### Art. 141[^189]
 
-###### Art. 142[^189]
+###### Art. 142[^190]
 
-###### Art. 143[^190]
+###### Art. 143[^191]
 
-###### Art. 144 Collecte et communication de données[^191]
+###### Art. 144 Collecte et communication de données[^192]
 
-<sup>1</sup> La FINMA est autorisée, pour garantir la transparence du marché des placements collectifs ou à des fins de surveillance, à collecter des données concernant l’activité commerciale des titulaires d’une autorisation et le développement des placements collectifs qu’ils administrent ou représentent. Elle peut confier cette tâche à des tiers ou obliger les titulaires à lui communiquer ces données.[^192]
+<sup>1</sup> La FINMA est autorisée, pour garantir la transparence du marché des placements collectifs ou à des fins de surveillance, à collecter des données concernant l’activité commerciale des titulaires d’une autorisation et le développement des placements collectifs qu’ils administrent ou représentent. Elle peut confier cette tâche à des tiers ou obliger les titulaires à lui communiquer ces données.[^193]
 
 <sup>2</sup> Les tiers mandatés doivent garder le secret sur les données collectées.
 
-<sup>3</sup> Les obligations d’annonces statistiques à la Banque nationale suisse prévues par la loi du 3 octobre 2003 sur la Banque nationale[^193] ainsi que le droit de la FINMA et de la Banque nationale suisse d’échanger des données sont réservés.
+<sup>3</sup> Les obligations d’annonces statistiques à la Banque nationale suisse prévues par la loi du 3 octobre 2003 sur la Banque nationale[^194] ainsi que le droit de la FINMA et de la Banque nationale suisse d’échanger des données sont réservés.
 
 # Titre 6 Responsabilité et dispositions pénales
 
@@ -1251,23 +1251,23 @@ Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^182] s’a
 
 <sup>1</sup>
 
-Toute personne qui viole ses obligations répond envers la société, les investisseurs et les créanciers de la société des dommages causés, à moins qu’elle prouve qu’elle n’a commis aucune faute. Peut être rendue responsable toute personne chargée de la fondation, de la gestion, de la gestion de fortune, de l’audit ou de la liquidation auprès de:[^194]
+Toute personne qui viole ses obligations répond envers la société, les investisseurs et les créanciers de la société des dommages causés, à moins qu’elle prouve qu’elle n’a commis aucune faute. Peut être rendue responsable toute personne chargée de la fondation, de la gestion, de la gestion de fortune, de l’audit ou de la liquidation auprès de:[^195]
 
 - a. une direction;
 - b. une SICAV;
 - c. une société en commandite de placements collectifs;
 - d. une SICAF;
 - e. une banque dépositaire;
-- f.[^195] un gestionnaire de fortune collective;
+- f.[^196] un gestionnaire de fortune collective;
 - g. un représentant de placements collectifs étrangers;
 - h. une société d’audit;
 - i. un liquidateur.
 
-<sup>2</sup> La responsabilité selon l’al. 1 s’applique également à l’expert chargé des estimations et au représentant de la communauté des investisseurs.[^196]
+<sup>2</sup> La responsabilité selon l’al. 1 s’applique également à l’expert chargé des estimations et au représentant de la communauté des investisseurs.[^197]
 
-<sup>3</sup> Quiconque délègue à un tiers l’exécution d’une tâche répond du dommage causé par ce dernier, à moins qu’il prouve avoir pris en matière de choix, l’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit répondre. L’art. 68, al. 3, LEFin[^197], est réservé.[^198] [^199]
+<sup>3</sup> Quiconque délègue à un tiers l’exécution d’une tâche répond du dommage causé par ce dernier, à moins qu’il prouve avoir pris en matière de choix, l’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit répondre. L’art. 68, al. 3, LEFin[^198], est réservé.[^199] [^200]
 
-<sup>4</sup> La responsabilité des organes de la direction, de la SICAV et de la SICAF est régie par les dispositions du code des obligations[^200] sur la société anonyme.
+<sup>4</sup> La responsabilité des organes de la direction, de la SICAV et de la SICAF est régie par les dispositions du code des obligations[^201] sur la société anonyme.
 
 <sup>5</sup> La responsabilité de la société en commandite de placements collectifs est régie par les dispositions du code des obligations sur la société en commandite.
 
@@ -1279,7 +1279,7 @@ Toute personne qui viole ses obligations répond envers la société, les invest
 
 <sup>3</sup> Le juge détermine le droit de recours de chacun des participants en fonction des circonstances.
 
-###### Art. 147[^201] Prescription
+###### Art. 147[^202] Prescription
 
 <sup>1</sup> L’action en dommages-intérêts se prescrit par cinq ans à compter du jour où la personne lésée a eu connaissance du dommage ainsi que de la personne tenue à réparation, mais au plus tard par trois ans à compter du remboursement d’une part et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
@@ -1287,36 +1287,36 @@ Toute personne qui viole ses obligations répond envers la société, les invest
 
 ## Chapitre 2 Dispositions pénales
 
-###### Art. 148 Crimes et délits[^202]
+###### Art. 148 Crimes et délits[^203]
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^203]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^204]
 
-- a.[^204] ...
+- a.[^205] ...
 - b. constitue un placement collectif sans autorisation ou approbation;
-- c.[^205] ...
-- d.[^206] offre à des investisseurs non qualifiés des placements collectifs suisses ou étrangers qui ne sont pas approuvés;
+- c.[^206] ...
+- d.[^207] offre à des investisseurs non qualifiés des placements collectifs suisses ou étrangers qui ne sont pas approuvés;
 - e. ne tient pas de comptabilité régulière ou ne conserve pas les livres, les pièces et les documents conformément aux dispositions applicables;
-- f.[^207]
+- f.[^208]
   dans le rapport annuel ou le rapport semestriel:
   - 1. donne de fausses indications ou passe sous silence des faits importants,
   - 2. ne donne pas toutes les informations obligatoires;
-- g.[^208]
+- g.[^209]
   enfreint les dispositions concernant le rapport annuel ou le rapport semestriel, à savoir:
   - 1. ne les établit pas ou ne les établit pas en bonne et due forme,
   - 2. ne les publie pas ou ne les publie pas dans les délais prescrits;
 - h. donne de fausses informations ou refuse de donner les informations exigées à la société d’audit, au chargé d’enquête, au gérant, au liquidateur ou à la FINMA;
-- i.[^209] ...
+- i.[^210] ...
 - j. viole gravement les devoirs qui lui sont imposés en qualité d’expert chargé des estimations;
-- k.[^210] ...
-- l.[^211] ...
+- k.[^211] ...
+- l.[^212] ...
 
-<sup>1bis</sup> ...[^212]
+<sup>1bis</sup> ...[^213]
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> ...[^213]
+<sup>3</sup> ...[^214]
 
 ###### Art. 149 Contraventions
 
@@ -1326,26 +1326,26 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 - a. enfreint la disposition sur la protection contre la tromperie et la confusion (art. 12);
 - b. donne, dans la publicité, des indications non autorisées, fausses ou fallacieuses sur un placement collectif;
-- c.[^214] ...
+- c.[^215] ...
 - d. ne fait pas les annonces prescrites à la FINMA, à la Banque nationale suisse ou aux investisseurs ou donne dans celles-ci de fausses indications;
-- e.[^215] ...
-- f.[^216] ne tient pas correctement le registre des actions visé à l’art. 46, al. 3.
+- e.[^216] ...
+- f.[^217] ne tient pas correctement le registre des actions visé à l’art. 46, al. 3.
 
-<sup>2</sup> ...[^217]
+<sup>2</sup> ...[^218]
 
-<sup>3</sup> ...[^218]
+<sup>3</sup> ...[^219]
 
-<sup>4</sup> ...[^219]
+<sup>4</sup> ...[^220]
 
-###### Art. 150[^220]
+###### Art. 150[^221]
 
-###### Art. 151[^221]
+###### Art. 151[^222]
 
-# Titre 7 Dispositions finales[^222]
+# Titre 7 Dispositions finales[^223]
 
-## Chapitre 1 Exécution; abrogation et modification du droit en vigueur[^223]
+## Chapitre 1 Exécution; abrogation et modification du droit en vigueur[^224]
 
-###### Art. 152[^224] Exécution
+###### Art. 152[^225] Exécution
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
@@ -1357,21 +1357,21 @@ L’abrogation et la modification du droit en vigueur sont réglées dans l’an
 
 ## Chapitre 2 ...
 
-###### Art. 154 à 158[^225]
+###### Art. 154 à 158[^226]
 
 ## Chapitre 3 ...
 
-###### Art. 158a à 158e[^226]
+###### Art. 158a à 158e[^227]
 
-## Chapitre 4 Référendum et entrée en vigueur[^227]
+## Chapitre 4 Référendum et entrée en vigueur[^228]
 
-###### Art. 159 ...[^228]
+###### Art. 159 ...[^229]
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^229]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^230]
 
 Annexe
 
@@ -1381,13 +1381,13 @@ Annexe
 
 I
 
-La loi fédérale du 18 mars 1994 sur les fonds de placement[^230] est abrogée.
+La loi fédérale du 18 mars 1994 sur les fonds de placement[^231] est abrogée.
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^231]
+...[^232]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 101
 [^2]: FF 2005 5993
@@ -1561,62 +1561,63 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 [^170]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^171]: RS 281.1
 [^172]: RS 220
-[^173]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^173]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^174]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^175]: RS 281.1
-[^176]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^175]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^176]: RS 281.1
 [^177]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^178]: RS 281.1
-[^179]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^178]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^179]: RS 281.1
 [^180]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^181]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^182]: RS 952.0
-[^183]: Introduit par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^184]: RS 281.1
-[^185]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^186]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^187]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^188]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^189]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^190]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^191]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^181]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^182]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^183]: RS 952.0
+[^184]: Introduit par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^185]: RS 281.1
+[^186]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^187]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^188]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^189]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^190]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^191]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^192]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^193]: RS 951.11
-[^194]: Nouvelle teneur de la 2e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^195]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^196]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^197]: RS 954.1
-[^198]: Nouvelle teneur de la 3e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^199]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^200]: RS 220
-[^201]: Nouvelle teneur selon l’annexe ch. 28 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^202]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^194]: RS 951.11
+[^195]: Nouvelle teneur de la 2e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^196]: Nouvelle teneur selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^197]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^198]: RS 954.1
+[^199]: Nouvelle teneur de la 3e phrase selon l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^200]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^201]: RS 220
+[^202]: Nouvelle teneur selon l’annexe ch. 28 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^203]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
-[^204]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^204]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015 (RO 2015 1535; FF 2014 5997 6007).
 [^205]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^206]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^206]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 [^207]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
 [^208]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^209]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^210]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^211]: Introduite par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^212]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^213]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^214]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^209]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^210]: Abrogée par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^211]: Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^212]: Introduite par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogée par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^213]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel (RO 2015 1535; FF 2014 5997 6007). Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^214]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^215]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^216]: Introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^217]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^218]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^219]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^220]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^221]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^222]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^223]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^224]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^225]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^226]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^227]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^228]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
-[^229]: ACF du 22 nov. 2006.
-[^230]: [RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4]
-[^231]: Les mod. peuvent être consultées au RO 2006 5379.
+[^216]: Abrogée par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^217]: Introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^218]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^219]: Abrogé par l’annexe ch. 9 de la L du 19 juin 2015 sur l’intrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^220]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^221]: Abrogé par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^222]: Abrogé par l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^223]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^224]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^225]: Nouvelle teneur selon l’annexe ch. 14 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^226]: Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^227]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 585; FF 2012 3383). Abrogés par l’annexe ch. II 13 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^228]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^229]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585; FF 2012 3383).
+[^230]: ACF du 22 nov. 2006.
+[^231]: [RO 1994 2523; 2000 2355 annexe ch. 27; 2004 1985 annexe ch. II 4]
+[^232]: Les mod. peuvent être consultées au RO 2006 5379.
