@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/378"
 title: "Ordonnance du 9 juin 2006 sur les équipes de surveillance des installations nucléaires (OESN)"
 short: "OESN"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-378-20090101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les équipes de surveillance des installations nucléaires
 
 (OESN)
 
-du 9 juin 2006 (Etat le 1<sup>er</sup> janvier 2009)
+du 9 juin 2006 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -141,9 +141,9 @@ Les armes à feu ne peuvent être utilisées que:
 
 <sup>2</sup> L’IFSN détermine la zone extérieure importante pour la sûreté après avoir consulté la police et le titulaire de l’autorisation de construire ou d’exploiter l’installation nucléaire (titulaire de l’autorisation).[^3]
 
-# Section 3 Equipement et armement des équipes de surveillance
+# Section 3 Équipement et armement des équipes de surveillance
 
-###### Art. 10 Equipement et armement
+###### Art. 10 Équipement et armement
 
 <sup>1</sup> Les membres des équipes de surveillance accomplissent leur service en uniforme. Ils doivent être clairement reconnaissables en tant que membre de l’équipe de surveillance.
 
@@ -226,15 +226,17 @@ Le surveillant doit disposer des qualifications suivantes:
 
 <sup>5</sup> L’IFSN peut consulter lesdits documents.[^11]
 
-###### Art. 17 Etat de santé
+###### Art. 17[^12] État de santé
 
 <sup>1</sup> L’examen de santé vise à vérifier que les exigences requises en matière de santé pour exercer l’activité de surveillant, telles qu’une faculté de perception suffisante, la capacité de travailler en horaire continu et l’absence de dépendance envers des substances psychotropes, sont remplies.
 
-<sup>2</sup> Un médecin-conseil de la CNA examine chaque année l’état de santé des membres de l’équipe de surveillance dans le cadre d’un examen préventif de médecine du travail. Il transmet le résultat de l’examen à la CNA.
+<sup>2</sup> Un médecin examine chaque année l’état de santé des membres de l’équipe de surveillance. S’il n’est pas médecin du travail, il transmet le résultat des examens à un tel spécialiste.
 
-<sup>3</sup> La CNA juge de l’état de santé des membres de l’équipe de surveillance et notifie par écrit le résultat de sa décision au titulaire de l’autorisation. Celui-ci intègre la notification dans ses documents au sens de l’art. 37 OQPN[^12].
+<sup>3</sup> Le médecin du travail évalue l’état de santé des membres de l’équipe de surveillance sur la base des examens réalisés. Il transmet l’évaluation au titulaire de l’autorisation.
 
-<sup>4</sup> L’IFSN peut consulter lesdits documents.[^13]
+<sup>4</sup> Le titulaire de l’autorisation intègre l’évaluation médicale dans ses documents, conformément à l’art. 37 OQPN[^13]. Il juge sur cette base de l’état de santé des membres de l’équipe de surveillance et consigne le résultat dans ses documents.
+
+<sup>5</sup> L’IFSN peut consulter lesdits documents.
 
 # Section 6 Protections des données
 
@@ -256,7 +258,7 @@ Il traite les données personnelles ci-après:
 
 <sup>3</sup> Il est chargé de régler dans une directive les mesures de protection des données électroniques contre la main-mise par des tiers.
 
-<sup>4</sup> Les données personnelles sont conservées en lieu sûr durant dix ans à compter du jour où l’intéressé quitte son poste, abandonne sa fonction ou termine son mandat. A l’issue de ce délai, elles sont détruites dans la mesure où elles ne sont pas reprises par les archives fédérales.
+<sup>4</sup> Les données personnelles sont conservées en lieu sûr durant dix ans à compter du jour où l’intéressé quitte son poste, abandonne sa fonction ou termine son mandat. À l’issue de ce délai, elles sont détruites dans la mesure où elles ne sont pas reprises par les archives fédérales.
 
 # Section 7 Collaboration avec les cantons
 
@@ -293,7 +295,7 @@ Les équipes de surveillance peuvent disposer de l’armement ci-après:
 - – spray irritant;
 - – autres armes non létales.
 
-# 2. Equipement
+# 2. Équipement
 
 Les équipes de surveillance peuvent disposer en particulier de l’équipement ci-après:
 
@@ -311,17 +313,17 @@ Les équipes de surveillance peuvent être dotées des instruments ci-après pou
 - – spray irritant en grandes quantités.
 
 [^1]: RS 732.1
-[^2]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^3]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^4]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^5]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^6]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^7]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^2]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^3]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^4]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^5]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^6]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^7]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^8]: RS 412.10
-[^9]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^9]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^10]: RS 732.143.1
-[^11]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^12]: RS 732.143.1
-[^13]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^11]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 806).
+[^13]: RS 732.143.1
 [^14]: RS 235.1
-[^15]: Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^15]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
