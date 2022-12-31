@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192858/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Vergütung von Krankheits- und Behinderungskosten bei
 den Ergänzungsleistungen
-vom 11. Dezember 2007 (Stand 1. Januar 2021)
+vom 11. Dezember 2007 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -405,9 +405,7 @@ notwendig ist;
 4. automatische Zusätze zu Sanitäreinrichtungen, wenn eine Person ohne
 diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist;
 5. Nachtstühle.
-c)* der Anschaffungskosten für Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht
-besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal Fr. 30.–
-und wird auf besonderes Gesuch hin ausgerichtet.
+c)* …
 1
 
 18
@@ -421,7 +419,7 @@ SR 831.30.
 351.53
 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung
 in Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
-a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 20 aufgeführt sind
+a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 197820 aufgeführt sind
 und
 b) an welche die Alters- und Hinterlassenenversicherung einen Kostenbeitrag
 geleistet hat.
@@ -489,6 +487,7 @@ Art. 12a
 Art. 13
 Art. 15
 Art. 15, Abs. 1, c)
+Art. 15, Abs. 1, c)
 
 Änderungstyp
 Grunderlass
@@ -518,6 +517,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
 
 nGS-Fundstelle
 43–14
@@ -575,6 +575,7 @@ keine Angabe
 48–38
 47–15
 2020-063
+2022-074
 
 13.10.2020
 13.10.2020
@@ -593,6 +594,7 @@ keine Angabe
 11.12.2012
 20.12.2011
 25.08.2020
+13.12.2022
 
 01.01.2021
 01.01.2021
@@ -611,6 +613,7 @@ keine Angabe
 01.01.2013
 keine Angabe
 01.09.2020
+01.01.2023
 
 Änderungstyp
 Grunderlass
@@ -619,11 +622,9 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
-geändert
 
 nGS-Fundstelle
 43–14
-47–15
 47–15
 47–15
 47–15
@@ -638,11 +639,9 @@ Erlassdatum
 20.12.2011
 20.12.2011
 20.12.2011
-20.12.2011
 
 Vollzugsbeginn
 01.01.2008
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -656,12 +655,12 @@ Art. 6a
 Art. 7
 Art. 7a
 Art. 10
-Art. 11
 
 9
 
 351.53
 Erlassdatum
+20.12.2011
 20.12.2011
 20.12.2011
 11.12.2012
@@ -672,12 +671,14 @@ Erlassdatum
 Vollzugsbeginn
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2016
 01.09.2020
 01.01.2021
 
 Bestimmung
+Art. 11
 Art. 12
 Art. 15
 Art. 13
@@ -708,6 +709,7 @@ Art. 9
 13.10.2020
 13.10.2020
 13.10.2020
+13.12.2022
 
 01.01.2021
 01.01.2021
@@ -720,6 +722,7 @@ Art. 9
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
 
 Art. 9, Abs. 1
 Art. 9, Abs. 1, a)
@@ -732,6 +735,7 @@ Art. 11, Abs. 1
 Art. 11, Abs. 2
 Art. 12, Abs. 4
 Art. 12a
+Art. 15, Abs. 1, c)
 
 10
 
@@ -739,6 +743,7 @@ Art. 12a
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 Artikeltitel geändert
@@ -756,8 +761,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 
 nGS-Fundstelle
+47–15
 47–15
 47–15
 48–38
@@ -778,3 +785,4 @@ nGS-Fundstelle
 2020-084
 2020-084
 2020-084
+2022-074
