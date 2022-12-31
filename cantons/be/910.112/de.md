@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202011/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft *
 (ELKV)
-vom 05.11.1997 (Stand 01.11.2020)
+vom 05.11.1997 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
@@ -49,46 +49,41 @@ c * erstellt periodisch einen Bericht über den Zustand des Berner Bodens und
 die Massnahmen zu dessen nachhaltiger Nutzung,
 d * ist zuständig für den Vollzug der eidgenössischen und kantonalen Bestimmungen betreffend den baulichen Bodenschutz,
 
-1)
-
 BSG 910.1
 SR 814.12
 * Änderungstabellen am Schluss des Erlasses
 97-111
+1)
 2)
 
 910.112
-e*
-
-f*
 
 2
 
-reicht für Bauvorhaben ausserhalb der Bauzone zuhanden des Amts für
+e * reicht für Bauvorhaben ausserhalb der Bauzone zuhanden des Amts für
 Gemeinden und Raumordnung (AGR) gemäss Artikel 22 des Dekrets vom
 22. März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD)3) Fachberichte ein, wenn landwirtschaftliche Interessen
 betroffen sind,
-reicht Fachberichte bei der Beanspruchung von Kulturland und Fruchtfolgeflächen ein.
-
+f * reicht Fachberichte bei der Beanspruchung von Kulturland und Fruchtfolgeflächen ein.
 Art. 2a *
 Förderung der nachhaltigen Ressourcennutzung *
 1
 Die Fachstelle Bodenschutz oder im Bereich des Pflanzenschutzes die Fachstelle Pflanzenschutz (Art. 21 Abs. 1) kann Projekte zur Verbesserung der
 Nachhaltigkeit in der Nutzung natürlicher Ressourcen durch finanzielle Beiträge
 fördern. *
-2
-
 Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während einer bestimmten Vertragsdauer Förderbeiträge zu entrichten sowie die Kosten für die Vornahme der erforderlichen Kontrollen durch Dritte
 abzugelten.
+2
+
 3
 
 Die Förderbeiträge betragen je Massnahme und Jahr höchstens 600 Franken
 pro Hektare. Der Ansatz wird um die Beiträge gekürzt, die der Bund gegebenenfalls für die gleichen Massnahmen auf derselben Fläche gleichzeitig ausrichtet.
-4
-
 Der Abschluss von Verträgen, mit denen sich die Fachstelle Bodenschutz zur
 Entrichtung von Förderbeiträgen verpflichtet, erfolgt nach den Vorsorgeprioritäten, die sich aus der Überwachung und Beurteilung des Bodens durch die
 Fachstelle Bodenschutz ergeben. *
+4
+
 Art. 2b *
 Auszahlung
 1
@@ -98,11 +93,11 @@ Das LANAT richtet die Beiträge im Rahmen der genehmigten Kredite aus. *
 Reichen die genehmigten Kredite nicht aus, werden zunächst jene Beiträge
 ausbezahlt, die Flächen betreffen, für die bereits vertragliche Verpflichtungen
 bestehen. Danach werden vorab die Beiträge für die kostenintensivsten Massnahmen gekürzt oder aufgehoben. *
-3
-
 Muss bei der Ausrichtung der Beiträge unter den neu angemeldeten Flächen
 ausgewählt werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die Ausrichtung von Kantonsbeiträgen eine Voraussetzung
 zur Auslösung von Bundesbeiträgen darstellt. *
+3
+
 3)
 
 BSG 725.1
@@ -129,10 +124,10 @@ Art. 2d *
 Baubewilligungspflicht und bodenschutzrechtliche Anforderungen
 1
 Für Terrainveränderungen ist unter Vorbehalt von Artikel 6 Absatz 1 Buchstabe i BewD sowie unter Berücksichtigung von Artikel 7 BewD eine Baubewilli gung erforderlich.
-2
-
 Terrainveränderungen ausserhalb der Bauzone müssen grundsätzlich zu einer Verbesserung der landwirtschaftlichen Nutzungseignung im Vergleich zum
 Ausgangszustand führen (Verbesserungsgebot).
+2
+
 3
 
 Sie dürfen grundsätzlich nicht zu einer Veränderung der Bodenstruktur oder
@@ -217,21 +212,21 @@ SR 910.13
 
 910.112
 
+Das LANAT kann verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen. *
 3
 
-Das LANAT kann verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen. *
 Art. 15a * 3. Trägerschaft
 1
 Das LANAT ist Träger der Vernetzungsprojekte. Es erarbeitet die Vernetzungsprojekte partnerschaftlich und unter Einbezug der Regionalen Koordinationsstellen (RKS). *
 2
 
 Die Vernetzungsprojekte sind inhaltlich auf vorhandene nationale und kantonale Pläne und Konzepte abzustimmen. *
-3
-
 Das LANAT kann formale Vorgaben machen zur inhaltlichen Abstimmung der
 Vernetzungsprojekte auf vorhandene regionale und kommunale Pläne und
 Konzepte sowie zur Art der Datenerfassung, sofern dies für den effizienten
 Vollzug notwendig ist. *
+3
+
 4
 
 Die Vernetzungsprojekte sind mittels Geodaten elektronisch zu dokumentieren. Das LANAT gibt das entsprechende Geodatenmodell vor und sorgt für die
@@ -240,18 +235,18 @@ Art. 15b * 3a. Aufgaben der Regionalen Koordinationsstelle (RKS)
 1
 Die RKS konsolidiert den Projektbericht nach Artikel 17 Absatz 1 sowie den
 Zwischen- und Schlussbericht gemäss den Vorgaben des LANAT.
-2
-
 Sie überprüft nach Artikel 20 Absatz 4 jährlich die für Vernetzungsbeiträge
 neu angemeldeten Biodiversitätsförderflächen und –objekte gemäss den Vorgaben des LANAT.
+2
+
 3
 
 Sie bestimmt die Beratungspersonen nach Artikel 17a gemäss den Vorgaben
 des LANAT.
-4
-
 Sie kann für die Erfüllung der ihr übertragenen Aufgaben jederzeit geeignete
 Fachpersonen beiziehen.
+4
+
 5
 
 Die Leistungsvereinbarung zwischen der RKS und dem LANAT bezeichnet
@@ -259,26 +254,24 @@ allfällig weitere Aufgaben der RKS.
 Art. 15c * 3b. Organisation der RKS
 1
 Für jeden Projektperimeter besteht eine RKS. Diese besteht aus mindestens
-sechs Personen und wird unter Berücksichtigung der unterschiedlichen Interessen ausgewogen zusammengesetzt. Eine angemessene bäuerliche Vertretung,
-der Beizug von Natur- und Landschaftsschutzfachpersonen sowie weiterer
-Betroffener sind zu gewährleisten.
+sechs Personen und wird unter Berücksichtigung der unterschiedlichen Interessen ausgewogen zusammengesetzt. Eine angemessene bäuerliche Vertretung, der Beizug von Natur- und Landschaftsschutzfachpersonen sowie weiterer Betroffener sind zu gewährleisten.
 
 910.112
 
 6
 
-2
-
 Die RKS bezeichnet in Absprache mit dem LANAT eine für die Geschäftsführung zuständige Stelle. Diese Geschäftsstelle kann durch den regionalen Landwirtschaftsverein, die Regionalkonferenz, die Planungsregion oder durch den
 regionalen Naturpark geführt werden.
+2
+
 3
 
 Das LANAT hat einen ständigen Sitz in der RKS. Dieser kann an eine geeignete Fachperson delegiert werden.
+Das LANAT kann eine Begleitgruppe der RKS einberufen; auf Antrag von
+mindestens einem Drittel der RKS ist die Einberufung zwingend. Die Begleitgruppe besteht aus zwei Vertreterinnen und Vertretern pro RKS. Sie berät das
+LANAT beim Vollzug der Vernetzungsprojekte nach der DZV.
 4
 
-Das LANAT kann eine Begleitgruppe der RKS einberufen; auf Antrag von mindestens einem Drittel der RKS ist die Einberufung zwingend. Die Begleitgruppe
-besteht aus zwei Vertreterinnen und Vertretern pro RKS. Sie berät das LANAT
-beim Vollzug der Vernetzungsprojekte nach der DZV.
 Art. 15d * 3c. Finanzierung der RKS
 1
 Die Leistungsvereinbarung zwischen der RKS und dem LANAT bezeichnet
@@ -297,15 +290,16 @@ DZV zum Gegenstand haben, werden am 1. Januar 2017 ausser Kraft gesetzt. *
 Art. 17 *
 5. Projektdauer und Überprüfung
 1
-Das Projekt ist auf acht Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft das LANAT gestützt auf einen entsprechenden Bericht der RKS den
+Das Projekt ist auf acht Kalenderjahre anzulegen; vor Ablauf dieser Frist
+überprüft das LANAT gestützt auf einen entsprechenden Bericht der RKS den
 Stand der Umsetzung und nimmt zusammen mit dem Bundesamt für Landwirtschaft (BLW) eine Standortbestimmung vor. *
-2
-
 Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt
 auf Anhang 4 Buchstabe B Ziffer 2 DZV definierten Umsetzungsziele nicht zu
 80 Prozent erreichbar sind, ändert das LANAT das Vernetzungsprojekt auf
 Ende des achten Kalenderjahres ab oder hebt es auf. In begründeten Fällen
 kann gestützt auf Anhang 4 Buchstabe B Ziffer 5 DZV davon abgewichen werden. *
+2
+
 3
 
 Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren
@@ -316,11 +310,11 @@ Die Absätze 1 und 2 gelten sinngemäss. *
 
 910.112
 
-4
-
 Jeweils vier Jahre nach dem Umsetzungsbeginn muss die RKS gestützt auf
 Anhang 4 Buchstabe B Ziffer 4.3 DZV einen Zwischenbericht zu Handen des
 LANAT erstellen. *
+4
+
 5
 
 …*
@@ -359,8 +353,9 @@ Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder
 Objekte mindestens bis zum Ablauf der Umsetzungsperiode des Vernetzungsprojekts nach dessen Vorgaben und den Bedingungen der DZV für Biodiversitätsförderflächen und -objekte zu bewirtschaften; Absatz 4 bleibt vorbehalten. *
 2
 
-Nach Ablauf der Umsetzungsperiode des Vernetzungsprojekts können die Bewirtschafterinnen und Bewirtschafter neu entscheiden, ob die Fläche oder das
-Objekt für die nächste Umsetzungsperiode als Vernetzungselement weitergeführt werden soll. *
+Nach Ablauf der Umsetzungsperiode des Vernetzungsprojekts können die
+Bewirtschafterinnen und Bewirtschafter neu entscheiden, ob die Fläche oder
+das Objekt für die nächste Umsetzungsperiode als Vernetzungselement weitergeführt werden soll. *
 3
 4
 
@@ -385,12 +380,12 @@ beantragt wird, im kantonalen Agrarinformationssystem ein elektronisches Beitrag
 
 …*
 
-4
-
 Die RKS überprüft jährlich die für den Vernetzungsbeitrag neu angemeldeten
 Biodiversitätsförderflächen und -objekte und bestätigt dem LANAT, welche Flächen und Objekte Bestandteil des Vernetzungsprojekts sind. Die Überprüfung
 erfolgt durch eine Fachperson, die über ein umfassendes Kompetenzprofil
 betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen verfügt. *
+4
+
 5
 
 Das LANAT genehmigt die eingereichten Gesuche. Gegenstand der Genehmigung sind insbesondere auch die schriftlich vereinbarten Abweichungen von
@@ -402,9 +397,9 @@ Art. 20a *
 Der Kanton kann im Rahmen von Projekten zur Erhaltung, Förderung und
 Weiterentwicklung vielfältiger Kulturlandschaften Landschaftsqualitätsbeiträge
 ausrichten.
+Die Landschaftsqualitätsbeiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben; Voraussetzungen und Rahmenbedingungen der Beitragsausrichtung richten sich im Übrigen nach den Artikeln 63 und 64 DZV.
 2
 
-Die Landschaftsqualitätsbeiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben; Voraussetzungen und Rahmenbedingungen der Beitragsausrichtung richten sich im Übrigen nach den Artikeln 63 und 64 DZV.
 3
 
 Die Beiträge dürfen die Ansätze nach Anhang 7 Ziffer 4.1 DZV nicht übersteigen.
@@ -428,16 +423,16 @@ SR 910.13
 Art. 20l * Kontrollen in den Betrieben
 1
 Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen
-Kontrollen gemäss Artikel 104 DZV1). *
+Kontrollen gemäss Artikel 104 DZV2). *
 2
 
 Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die
 gemäss EN 45004 bzw. ISO/IEC 17020 akkreditiert sind. *
+Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1
+sowie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben
+(VKKL3)) richten. *
 3
 
-Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 so wie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober
-2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben
-(VKKL2)) richten. *
 4
 
 Erhält die RKS Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so meldet sie dies dem LANAT. *
@@ -465,17 +460,17 @@ die Voraussetzungen von Artikel 105 DZV erfüllt sind. *
 
 Können die zeitlichen Bedingungen aufgrund eines Bewirtschafterwechsels
 nicht eingehalten werden, werden keine Beiträge zurückgefordert.
-3
-
 Wird das Vernetzungsprojekt (Art. 17 Abs. 2 und 3) oder das Landschaftsqualitätsprojekt aufgehoben, werden die Beiträge bis zum Zeitpunkt der Aufhebung
 ausbezahlt; Beiträge für bereits erbrachte Leistungen werden nicht zurückgefordert. *
+3
+
 4
 
 Verzichten die Bewirtschafterinnen und Bewirtschafter bei Änderungen eines
 laufenden Projekts auf Vernetzungsbeiträge (Art. 19 Abs. 4) oder auf Landschaftsqualitätsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht
 zurückgefordert. *
-1)
 2)
+3)
 
 SR 910.13
 SR 910.15
@@ -547,13 +542,12 @@ Art. 22a *
 Schadorganismen
 1. Begriff
 1
-Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme oder
-Biotypen von Pflanzen, Tieren oder Krankheitserregern, die landwirtschaftliche
-Kulturpflanzen bedrohen und schwierig zu bekämpfen sind.
-2
-
+Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme
+oder Biotypen von Pflanzen, Tieren oder Krankheitserregern, die landwirtschaftliche Kulturpflanzen bedrohen und schwierig zu bekämpfen sind.
 Landwirtschaftliche Kulturpflanzen gelten als bedroht, wenn eine starke Ausbreitung der Schadorganismen über grosse Distanzen hinweg wahrscheinlich
 ist und dabei
+2
+
 a
 b
 
@@ -604,11 +598,11 @@ gelangen oder
 c * auf Veranlassung der Fachstelle Pflanzenschutz biologische, biotechnische oder integrierte Pflanzenschutzmassnahmen durchgeführt werden.
 2
 Die Fachstelle überwacht die Bekämpfungsaktionen.
-3
-
 Für Gegenstände, die infolge behördlich angeordneter Abwehrmassnahmen
 gegen Schadorganismen in ihrem Wert verringert oder vernichtet werden, kann
 der Eigentümerin oder dem Eigentümer eine Abfindung nach Billigkeit ausgerichtet werden. *
+3
+
 4
 
 …*
@@ -630,11 +624,10 @@ Art. 26a * 4. Auszahlung
 1
 Das LANAT richtet die Beiträge nach den Artikeln 24 und 25 im Rahmen des
 genehmigten Kredits aus.
-2
-
 Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und Gegenstände zu bevorzugen, soweit die Ausrichtung von
 Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen
 darstellt.
+2
 
 13
 Art. 26b *
@@ -647,11 +640,11 @@ Abgeltung für Aufgaben der Gemeinden *
 2a
 
 Der Personalaufwand der Gemeinden für Überwachung, Prävention und Bekämpfungsmassnahmen wird mit der von der Bundesgesetzgebung vorgesehenen Tagespauschale abgegolten. *
-2b
-
 Bekämpfungsmassnahmen, welche die Bewirtschafterin oder der Bewirtschafter in Absprache mit der Kontrollperson der Gemeinde selbst vornimmt,
 werden in gleichem Umfang abgegolten. Die Abrechnung erfolgt durch die
 Gemeinden. *
+2b
+
 3
 
 Der den Gemeinden und den von ihnen beauftragten Personen anfallende
@@ -680,7 +673,7 @@ b
 um B-Belegstationen eine Schutzzone errichtet wird, in der nur Bienenvölker der gleichen Rasse wie diejenige der Belegstation zugelassen sind.
 3
 Die Fachstelle Bienen veröffentlicht Schutzmassnahmen im Amtsblatt und im
-jeweiligen Amtsanzeiger.
+amtlichen Publikationsorgan der Gemeinde. *
 Art. 26d *
 
 Verfahren
@@ -693,9 +686,9 @@ Fachstelle Bienen einzureichen.
 
 14
 
+Für die Behandlung der Gesuche und den Vollzug der verfügten Massnahmen zieht die Fachstelle Bienen den kantonalen Veterinärdienst bei.
 2
 
-Für die Behandlung der Gesuche und den Vollzug der verfügten Massnahmen zieht die Fachstelle Bienen den kantonalen Veterinärdienst bei.
 Art. 26e * 2. Fachkommission
 1
 Das LANAT kann für die materielle Vorprüfung der Gesuche eine Fachkommission ernennen.
@@ -742,17 +735,17 @@ und Jahr. *
 
 910.112
 
-2
-
 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die
 entsprechenden Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und landwirtschaftlicher Kriterien. *
+2
+
 3
 
 …*
 
+Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das LANAT die Beiträge ganz oder teilweise verweigern. *
 4
 
-Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das LANAT die Beiträge ganz oder teilweise verweigern. *
 Art. 30
 
 Bestimmung der beitragsberechtigten Flächen und Sömmerungsbetriebe *
@@ -763,9 +756,9 @@ genutzten Hang- und Steillagen sowie über die beitragsberechtigten Sömmerungsb
 2
 
 Es kann neben den Gemeinden auch Nachführungsgeometerinnen und -geometer und Private zur Mitarbeit beiziehen.
+Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
 3
 
-Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
 4
 
 Die Bewirtschafterinnen und Bewirtschafter vermerken Änderungen in der Bewirtschaftungsart oder in der Nutzungsberechtigung jährlich im elektronischen
@@ -789,19 +782,18 @@ ein Beitrag von 30 bis 50 Prozent des anrechenbaren Schadens geleistet werden.
 
 16
 
-2
-
 Kantonsbeiträge werden nur geleistet, wenn für den gleichen Schaden ein
 Beitrag des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden erhältlich ist und soweit nicht schon 90 Prozent des anrechenbaren
 Schadens gedeckt sind.
+2
+
 3
 
 Der anrechenbare Schaden und das Schätzungsverfahren bestimmen sich
 nach den Richtlinien dieses Fonds.
-4
-
 Das LANAT oder die übergeordnete finanzkompetente Behörde entscheidet
 über die Beitragsgesuche aufgrund der von den Gemeinden innert drei Monaten nach Schadeneintritt oder Feststellung der Schäden eingereichten Schadenanzeigen. *
+4
 
 8 Datenzugriff und Rechtspflege
 Art. 34 *
@@ -821,11 +813,11 @@ Beitragsempfängerinnen und Beitragsempfänger.
 Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
 die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
 auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
-3
-
 Es kann für die eigenen Abteilungen sowie für folgende Stellen ein Abrufverfahren einrichten, soweit für den Vollzug dieser Verordnung übertragene oder
 tierseuchenpolizeiliche, boden- und umweltrechtliche Aufgaben sowie die landwirtschaftliche Beratung den Zugriff auf die Daten der Bewirtschafterinnen und
 Bewirtschafter erfordern: *
+3
+
 a
 b
 c
@@ -865,17 +857,16 @@ Art. 35
 Rechtspflege
 1
 Gegen Beitragsverfügungen nach den Artikeln 20m und 31 kann bei der verfügenden Stelle Einsprache erhoben werden. *
-2
-
 Gegen andere Verfügungen und Einspracheverfügungen kann Beschwerde
 bei der Wirtschafts-, Energie- und Umweltdirektion geführt werden. *
+2
+
 3
 
 Entscheide der Wirtschafts-, Energie- und Umweltdirektion, die Bundesbeiträge betreffen, unterliegen der Beschwerde an das Bundesverwaltungsgericht. *
-4
-
 Für das kantonale Beschwerdeverfahren gelten im übrigen die Bestimmungen
 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege 1).
+4
 
 9 Übergangs- und Schlussbestimmungen
 Art. 36–39 *
@@ -965,7 +956,6 @@ sind ab dem 1. Juli 2020 anwendbar.
 
 A1 … *
 Art. A1-1 * …
-
 Bern, 5. November 1997
 
 Im Namen des Regierungsrates
@@ -2183,6 +2173,7 @@ Beschluss
 09.09.2020
 09.09.2020
 09.09.2020
+19.10.2022
 
 910.112
 Inkrafttreten
@@ -2222,6 +2213,7 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2023
 
 Element
 Art. 2 Abs. 2, f
@@ -2260,6 +2252,7 @@ Art. 35 Abs. 2
 Art. 35 Abs. 3
 Titel A1
 Art. A1-1
+Art. 26c Abs. 3
 
 Änderung
 eingefügt
@@ -2298,6 +2291,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 BAG-Fundstelle
 19-059
@@ -2336,6 +2330,7 @@ BAG-Fundstelle
 20-090
 20-090
 20-090
+22-088
 
 910.112
 
@@ -3294,6 +3289,7 @@ Art. 26b Abs. 2a
 Art. 26b Abs. 2b
 Titel 5a.
 Art. 26c
+Art. 26c Abs. 3
 Art. 26d
 Art. 26e
 Art. 26f
@@ -3319,7 +3315,6 @@ Art. 34 Abs. 3, f
 Art. 34 Abs. 3, f
 Art. 34 Abs. 3, i
 Art. 34 Abs. 3, i
-Art. 34 Abs. 3, k
 
 30
 Beschluss
@@ -3342,6 +3337,7 @@ Beschluss
 09.09.2020
 14.11.2018
 14.11.2018
+19.10.2022
 14.11.2018
 14.11.2018
 14.11.2018
@@ -3367,7 +3363,6 @@ Beschluss
 14.12.2016
 14.12.2016
 09.09.2020
-14.12.2016
 
 Inkrafttreten
 01.06.2008
@@ -3389,6 +3384,7 @@ Inkrafttreten
 01.11.2020
 01.01.2019
 01.01.2019
+01.01.2023
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3414,7 +3410,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.11.2020
-01.01.2017
 
 Änderung
 geändert
@@ -3436,6 +3431,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3461,7 +3457,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 08-39
@@ -3483,6 +3478,7 @@ BAG-Fundstelle
 20-090
 18-079
 18-079
+22-088
 18-079
 18-079
 18-079
@@ -3508,10 +3504,10 @@ BAG-Fundstelle
 17-001
 17-001
 20-090
-17-001
 
 31
 Element
+Art. 34 Abs. 3, k
 Art. 34 Abs. 5
 Art. 35 Abs. 1
 Art. 35 Abs. 2
@@ -3551,6 +3547,7 @@ Art. A1-1
 
 910.112
 Beschluss
+14.12.2016
 18.10.2006
 18.10.2006
 18.10.2006
@@ -3589,6 +3586,7 @@ Beschluss
 09.09.2020
 
 Inkrafttreten
+01.01.2017
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3627,6 +3625,7 @@ Inkrafttreten
 01.11.2020
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -3665,6 +3664,7 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+17-001
 06-109
 06-109
 06-109
