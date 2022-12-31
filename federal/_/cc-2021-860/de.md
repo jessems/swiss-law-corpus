@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/860"
 title: "Kernenergiehaftpflichtverordnung vom 25. März 2015 (KHV)"
 short: "KHV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/860/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-860-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/860/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-860-20230101-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiehaftpflichtverordnung
 
 (KHV)
 
-vom 25. März 2015 (Stand am 1. Januar 2022)
+vom 25. März 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -27,28 +27,28 @@ verordnet:
 
 ###### Art. 1 Im Allgemeinen (Art. 8 Abs. 2 KHG)
 
-Der Gesamtbetrag der Deckung beträgt 1200 Millionen Euro zuzüglich zehn Prozent des Gesamtbetrages für Zinsen und gerichtlich zuerkannte Kosten:
+Der Gesamtbetrag der Deckung beträgt 1200 Millionen Euro zuzüglich zehn Prozent des Gesamtbetrages für Zinsen und für gerichtlich zuerkannte Kosten:[^2]
 
 - a. für Kernkraftwerke;
 - b. für das Zwischenlager Würenlingen (ZWILAG);
 - c.
   je Transport von:
   - 1. bestrahlten Kernbrennstoffen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg,
-  - 2. verglasten Spaltproduktlösungen aus der Wiederaufbereitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg.
+  - 2.[^3] verglasten Spaltproduktlösungen aus der Wiederaufarbeitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg.
 
 ###### Art. 2 Herabgesetzter Gesamtbetrag (Art. 8 Abs. 3 KHG)
 
 <sup>1</sup>
 
-Der Gesamtbetrag der Deckung beträgt 70 Millionen Euro zuzüglich zehn Prozent dieses Betrages für Zinsen und gerichtlich zuerkannte Kosten:
+Der Gesamtbetrag der Deckung beträgt 70 Millionen Euro zuzüglich zehn Prozent dieses Betrags für Zinsen und für gerichtlich zuerkannte Kosten:[^4]
 
 - a. für Anlagen zur Nuklearforschung;
 - b. für das Bundeszwischenlager (BZL);
-- c.[^2] für Anlagen, in denen radioaktive Abfälle aus Kernanlagen zum Abklingen gelagert werden (Abklinglager).
+- c.[^5] für Anlagen, in denen radioaktive Abfälle aus Kernanlagen zum Abklingen gelagert werden (Abklinglager).
 
 <sup>2</sup> Dieser Deckungsbetrag gilt auch dann, wenn zwei oder mehrere solche Anlagen aufgrund von Artikel 2 Buchstabe a KHG als eine einzige Kernanlage gelten.
 
-<sup>3</sup> Der Gesamtbetrag der Deckung beträgt je Transport von Kernmaterialien, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind, 80 Millionen Euro zuzüglich zehn Prozent dieses Betrages für Zinsen und gerichtlich zuerkannte Kosten.
+<sup>3</sup> Der Gesamtbetrag der Deckung beträgt je Transport von Kernmaterialien, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind, 80 Millionen Euro zuzüglich zehn Prozent dieses Betrages für Zinsen und für gerichtlich zuerkannte Kosten.[^6]
 
 # 2. Abschnitt: Private Deckung
 
@@ -60,16 +60,16 @@ Die Deckungssumme, über die der Deckungsvertrag nach Artikel 9 Absatz 1 KHG abg
 
 <sup>1</sup>
 
-Der Grundbetrag beträgt 1 Milliarde Schweizerfranken:
+Der Grundbetrag beträgt 1200 Millionen Euro:[^7]
 
 - a. für Kernkraftwerke;
 - b. für das ZWILAG;
 - c.
   je Transport von:
   - 1. bestrahlten Kernbrennstoffen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg,
-  - 2. verglasten Spaltproduktlösungen aus der Wiederaufbereitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg.
+  - 2.[^8] verglasten Spaltproduktlösungen aus der Wiederaufarbeitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg.
 
-<sup>2</sup> Entspricht dieser Grundbetrag weniger als 700 Millionen Euro, so ist der Betrag in Schweizerfranken entsprechend zu erhöhen.
+<sup>2</sup> …[^9]
 
 <sup>3</sup> Der Grundbetrag beträgt je Transport von Kernmaterialien, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind, 80 Millionen Euro.
 
@@ -79,7 +79,7 @@ Der Grundbetrag beträgt 70 Millionen Euro:
 
 - a. für Anlagen zur Nuklearforschung;
 - b. für das BZL;
-- c.[^3] für Abklinglager.
+- c.[^10] für Abklinglager.
 
 ###### Art. 5 Betrag für Zinsen und gerichtlich zuerkannte Kosten
 
@@ -87,7 +87,7 @@ Der Betrag für Zinsen und gerichtlich zuerkannte Kosten beträgt 10 Prozent des
 
 ###### Art. 6 Gedeckte Kosten
 
-<sup>1</sup> Der Grundbetrag deckt neben den nuklearen Schäden auch die Kosten für aussergerichtliche Expertisen, die Parteientschädigung der Geschädigten und die Rettungskosten nach Artikel 70 des Versicherungsvertragsgesetzes vom 2. April 1908[^4].
+<sup>1</sup> Der Grundbetrag deckt neben den nuklearen Schäden auch die Kosten für aussergerichtliche Expertisen, die Parteientschädigung der Geschädigten und die Rettungskosten nach Artikel 70 des Versicherungsvertragsgesetzes vom 2. April 1908[^11].
 
 <sup>2</sup>
 
@@ -113,11 +113,13 @@ Der private Deckungsgeber darf gegenüber dem Geschädigten von der Deckung nach
 
 <sup>2</sup>
 
-Ferner darf der private Deckungsgeber gegenüber dem Geschädigten folgende Schäden und Kosten von der Deckung nach den Artikeln 4 und 5 ausschliessen, soweit diese gesamthaft über den Betrag von 50 Prozent der Deckungssumme nach Artikel 4 Absätze 1 und 2 und Artikel 5 hinausgehen:
+Ferner darf er gegenüber dem Geschädigten folgende Schäden und Kosten von der Deckung nach Artikel 4 Absatz 1 und 5 ausschliessen, soweit diese gesamthaft über den Betrag von 50 Prozent der Deckungssumme nach Artikel 4 Absatz 1 und Artikel 5 hinausgehen:[^12]
 
-- a. die Kosten von Massnahmen zur Wiederherstellung geschädigter Umwelt gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummer 4 des Pariser Übereinkommens[^5];
+- a. die Kosten von Massnahmen zur Wiederherstellung geschädigter Umwelt gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummer 4 des Pariser Übereinkommens[^13];
 - b. Einkommensverlust aus einem unmittelbaren wirtschaftlichen Interesse an der Nutzung oder dem Genuss der Umwelt gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummer 5 des Pariser Übereinkommens;
 - c. die Kosten von Vorsorgemassnahmen gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummer 6 des Pariser Übereinkommens, soweit sich diese auf die Buchstaben a und b beziehen.
+
+<sup>3</sup> Er kann den Umfang seiner Ausschlüsse jeweils auf das folgende Kalenderjahr anpassen, sofern die jeweilige Mindestdeckung nicht unterschritten wird.[^14]
 
 # 3. Abschnitt: Deckung durch den Bund
 
@@ -125,17 +127,17 @@ Ferner darf der private Deckungsgeber gegenüber dem Geschädigten folgende Sch�
 
 <sup>1</sup> Die Beiträge, die die Inhaber von Kernanlagen dem Bund für die Deckung von durch ihre Kernanlage verursachten nuklearen Schäden jährlich entrichten müssen, berechnen sich gemäss den Anhängen 1 und 3.
 
-<sup>2</sup> Diese Beiträge werden für das Folgejahr spätestens auf den 15. Dezember veranlagt.
+<sup>2</sup> Diese Beiträge werden für das Folgejahr spätestens auf den 15. Dezember veranlagt. Passt der private Deckungsgeber seine Deckung gemäss Artikel 7 Absatz 3 an, so verlängert sich diese Frist bis spätestens auf den 15. Februar des Folgejahres.[^15]
 
 ###### Art. 9 Für Transporte von Kernmaterialien zu entrichtende Beiträge (Art. 12 KHG)
 
 <sup>1</sup> Die Beiträge, die diejenigen Personen, die für den Transport von Kernmaterialien haften, dem Bund für die Deckung von nuklearen Schäden entrichten müssen, berechnen sich gemäss den Anhängen 2 und 3.
 
-<sup>2</sup> Das Bundesamt für Energie (BFE) schätzt und erhebt die Beiträge für das Rechnungsjahr jeweils im Voraus.
+<sup>2</sup> Das Bundesamt für Energie (BFE) schätzt und erhebt die Beiträge für das Rechnungsjahr jeweils im Voraus und spätestens auf den 15. Dezember des Vorjahres.[^16]
 
 <sup>3</sup> Das BFE unterscheidet bei der einstweiligen Schätzung der Beiträge zwischen Kernmaterialien nach Artikel 1 Buchstabe c und Kernmaterialien nach Artikel 2 Absatz 3.
 
-<sup>4</sup> Nach Ablauf des Rechnungsjahres berechnet das BFE die endgültigen Beiträge. Ein Mehr- oder Minderbetrag gegenüber den nach den Absätzen 2 und 3 geschätzten und geleisteten Beiträgen wird nachträglich erhoben oder zurückerstattet.
+<sup>4</sup> Nach Ablauf des Rechnungsjahres berechnet das BFE die endgültigen Beiträge und veranlagt diese bis spätestens auf den 28. Februar. Ein Mehr- oder Minderbetrag gegenüber den nach den Absätzen 2 und 3 geschätzten und geleisteten Beiträgen wird nachträglich erhoben oder zurückerstattet.[^17]
 
 ###### Art. 10 Meldepflicht
 
@@ -155,6 +157,8 @@ Für Transporte von Kernmaterialien melden die privaten Deckungsgeber dem BFE:
   - 2. die Anzahl der von diesen Inhabern für das Folgejahr voraussichtlich durchzuführenden Transporte.
 
 <sup>3</sup> Die Meldung nach Absatz 2 weist Kernmaterialien nach Artikel 1 Buchstabe c und Kernmaterialien nach Artikel 2 Absatz 3 separat aus.
+
+<sup>4</sup> Passt der private Deckungsgeber seine Deckung für ausgenommene Risiken gemäss Artikel 7 Absatz 3 an, so verlängert sich die Meldefrist gemäss den Absätzen 1 und 2 Buchstabe b bis zum 15. Dezember.[^18]
 
 ###### Art. 11 Währung und Fälligkeit
 
@@ -182,7 +186,7 @@ Der Inhaber einer schweizerischen Kernanlage haftet für nuklearen Schaden, der 
 
 ###### Art. 15 Transporte ausschliesslich innerhalb der Schweiz
 
-Wer einen Kernmaterialtransport ausschliesslich innerhalb der Schweiz durchführen will, braucht keine Bescheinigung nach Artikel 4 Buchstabe d des Pariser Übereinkommens[^6].
+Wer einen Kernmaterialtransport ausschliesslich innerhalb der Schweiz durchführen will, braucht keine Bescheinigung nach Artikel 4 Buchstabe d des Pariser Übereinkommens[^19].
 
 # 5. Abschnitt: Nuklearschadenfonds
 
@@ -222,9 +226,9 @@ Dem Fonds werden belastet:
 
 <sup>2</sup> Das Departement für Umwelt, Verkehr, Energie und Kommunikation beauftragt eine unabhängige Kontrollstelle mit der Prüfung der Jahresrechnung des Fonds. Deren Bericht wird den Beitragspflichtigen zugestellt.
 
-<sup>3</sup> Als Kontrollstelle können nur Personen und Revisionsunternehmen tätig sein, die von der Eidgenössischen Revisionsaufsichtsbehörde als Revisionsexpertinnen oder Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^7] zugelassen sind.
+<sup>3</sup> Als Kontrollstelle können nur Personen und Revisionsunternehmen tätig sein, die von der Eidgenössischen Revisionsaufsichtsbehörde als Revisionsexpertinnen oder Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^20] zugelassen sind.
 
-<sup>4</sup> Die Finanzaufsicht durch die Eidgenössische Finanzkontrolle gestützt auf das Finanzkontrollgesetz vom 28. Juni 1967[^8] bleibt vorbehalten.
+<sup>4</sup> Die Finanzaufsicht durch die Eidgenössische Finanzkontrolle gestützt auf das Finanzkontrollgesetz vom 28. Juni 1967[^21] bleibt vorbehalten.
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -234,9 +238,9 @@ Zuständige Stelle nach Artikel 31 Absatz 2 KHG ist das BFE.
 
 ###### Art. 21 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Kernenergiehaftpflichtverordnung vom 5. Dezember 1983[^9] wird aufgehoben.
+<sup>1</sup> Die Kernenergiehaftpflichtverordnung vom 5. Dezember 1983[^22] wird aufgehoben.
 
-<sup>2</sup> …[^10]
+<sup>2</sup> …[^23]
 
 ###### Art. 22 Übergangsbestimmung
 
@@ -265,25 +269,25 @@ mit:
 
 | Z<sub>Bund</sub> | = | in den Bruttoprämien des Bundes enthaltener Zuschlag auf die reine Risikoprämie; |
 |---|---|---|
-| L<sub>1</sub> | = | obere Limite der Schäden, die vom Bund gedeckt werden. Die Höhe der Limite entspricht dem Gesamtbetrag der Deckung gemäss Artikel 1 (1200 Mio. EUR); |
-| L<sub>0</sub> | = | untere Limite 1. Teil. Die Höhe der Limite entspricht der privaten Deckung gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 (1 Mrd. CHF bzw. 700 Mio. EUR); |
-| S<sub>0</sub> | = | untere Sublimite für Schäden, die durch terroristische Gewaltakte verursacht werden. Die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 1 (500 Mio. CHF bzw. 350 Mio. EUR); |
-| [Bild] | = | untere Sublimite für Schäden, die entstehen, obwohl die jeweils gel-tenden Grenzwerte für Radioaktivität eingehalten worden sind. Die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 2 (500 Mio. CHF bzw. 350 Mio. EUR); |
-| p<sup>Teil1</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 (1 Mrd. CHF bzw. 700 Mio. EUR) gedeckt wird; |
+| L<sub>1</sub> | = | obere Limite der Schäden, die vom Bund gedeckt werden; die Höhe der Limite entspricht dem Gesamtbetrag der Deckung gemäss Artikel 1 (1200 Mio. EUR); |
+| L<sub>0</sub> | = | untere Limite 1. Teil; die Höhe der Limite entspricht der privaten Deckung gemäss Artikel 4 Absätze 1 und 2 und Artikel 5; |
+| S0 | = | untere Sublimite für Schäden, die durch terroristische Gewaltakte verursacht werden; die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 1; |
+| [Bild] | = | untere Sublimite für Schäden, die entstehen, obwohl die jeweils geltenden Grenzwerte für Radioaktivität eingehalten worden sind; die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 2; |
+| p<sup>Teil1</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gedeckt wird; |
 | p<sup>Teil2</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der vollständig von der privaten Deckung ausgeschlossen ist; |
-| p<sup>Teil3</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 1 vom privaten Deckungsgeber bis zum Betrag von 50 % der Deckungssumme nach Artikel 4 Absätze 1 und 2 und Artikel 5 (500 Mio. CHF bzw. 350 Mio. EUR) gedeckt wird; |
-| p<sup>Teil4</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 2 vom privaten Deckungsgeber bis zum Betrag von 50 % der Deckungssumme nach Artikel 4 Absätze 1 und 2 und Artikel 5 (500 Mio. CHF bzw. 350 Mio. EUR) gedeckt wird; |
-| P<sub>U</sub> | = | Prämie für die Deckung von nuklearem Schaden gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummern 4-6 des Pariser Übereinkommens, welche der private Deckungsgeber gesamthaft bis zum Betrag von 50 % der Deckungssumme nach Artikel 4 Absätze 1 und 2 und Artikel 5 gewährleistet (Art. 7 Abs. 2 Bst. a–c). |
+| p<sup>Teil3</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 1 vom privaten Deckungsgeber bis zum Betrag von mindestens 50 Prozent der Deckungssumme gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gedeckt wird; |
+| p<sup>Teil4</sup> | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 2 vom privaten Deckungsgeber bis zum Betrag von mindestens 50 Prozent der Deckungssumme gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gedeckt wird; |
+| P<sub>U</sub> | = | Prämie für die Deckung von nuklearem Schaden gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummern 4–6 des Übereinkommens vom 29. Juli 1960[^24] über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie, die der private Deckungsgeber gesamthaft bis zum Betrag von mindestens 50 Prozent der Deckungssumme gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gewährleistet (Art. 7 Abs. 2 Bst. a–c). |
 
-Die genannten Deckungsbeträge verstehen sich zuzüglich 10 Prozent des Betrages für Zinsen und gerichtlich zuerkannte Kosten.
+Die genannten Deckungsbeträge verstehen sich zuzüglich 10 Prozent des Betrages für Zinsen und für gerichtlich zuerkannte Kosten.
 
 Anhang 2
 
 (Art. 9 Abs. 1)
 
-# Transporte von bestrahlten Kernbrennstoffen und verglasten Spaltproduktlösungen aus der Wiederaufbereitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg
+# Transporte von bestrahlten Kernbrennstoffen und verglasten Spaltproduktlösungen aus der Wiederaufarbeitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg.
 
-Die Beiträge für die Deckung nuklearer Schäden, die durch Transporte bestrahlter Kernbrennstoffe und verglaster Spaltproduktlösungen aus der Wiederaufbereitung abgebrannter Brennelemente mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg verursacht werden, berechnen sich wie folgt:
+Die Beiträge für die Deckung nuklearer Schäden, die durch Transporte bestrahlter Kernbrennstoffe und verglaster Spaltproduktlösungen aus der Wiederaufarbeitung abgebrannter Brennelemente mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg verursacht werden, berechnen sich wie folgt:
 
 | Beitrag an den Bund = | [Bild] |
 |---|---|
@@ -292,18 +296,18 @@ mit:
 
 | Z<sub>Bund</sub> | = | in den Bruttoprämien des Bundes enthaltener Zuschlag auf die reine Risikoprämie; |
 |---|---|---|
-| L<sub>1</sub> | = | obere Limite der Schäden, die vom Bund gedeckt werden. Die Höhe der Limite entspricht dem Gesamtbetrag der Deckung gemäss Artikel 1 (1200 Mio. EUR); |
-| L<sub>0</sub> | = | untere Limite 1. Teil. Die Höhe der Limite entspricht der privaten Deckung gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 (1 Mrd. CHF bzw. 700 Mio. EUR); |
-| S<sub>0</sub> | = | untere Sublimite für Schäden, die durch terroristische Gewaltakte verursacht werden. Die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 1 (500 Mio. CHF bzw. 350 Mio. EUR); |
-| [Bild] | = | untere Sublimite für Schäden, die entstehen, obwohl die jeweils gel-tenden Grenzwerte für Radioaktivität eingehalten worden sind. Die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 2 (500 Mio. CHF bzw. 350 Mio. EUR); |
-| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und welcher vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 (1 Mrd. CHF bzw. 700 Mio. EUR) gedeckt wird; |
-| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und welcher vollständig von der privaten Deckung ausgeschlossen ist; |
+| L<sub>1</sub> | = | obere Limite der Schäden, die vom Bund gedeckt werden; die Höhe der Limite entspricht dem Gesamtbetrag der Deckung gemäss Artikel 1; |
+| L<sub>0</sub> | = | untere Limite 1. Teil; die Höhe der Limite entspricht der privaten Deckung gemäss Artikel 4 Absätze 1 und 2 und Artikel 5; |
+| S<sub>0</sub> | = | untere Sublimite für Schäden, die durch terroristische Gewaltakte verursacht werden; die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 1; |
+| [Bild] | = | untere Sublimite für Schäden, die entstehen, obwohl die jeweils geltenden Grenzwerte für Radioaktivität eingehalten worden sind; die Höhe dieser Limite entspricht der privaten Deckung gemäss Artikel 7 Absatz 1 Buchstabe b Ziffer 2; |
+| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gedeckt wird; |
+| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der vollständig von der privaten Deckung ausgeschlossen ist; |
 | [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, den ein schweizerisches Kernkraftwerk infolge eines terroristischen Gewaltakts verursacht; |
-| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und welcher entsteht, obwohl die jeweils geltenden Grenzwerte für Radioaktivität eingehalten worden sind; |
-| q<sup>Teil1</sup> | = | Wahrscheinlichkeit, dass beim Transport von bestrahlten Kernbrennstoffen oder verglasten Spaltproduktlösungen aus der Wiederaufbereitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg ein nuklearer Schaden eintritt, welcher vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 (1 Mrd. CHF bzw. 700 Mio. EUR) gedeckt wird; |
-| P<sub>U</sub> | = | Prämie für die Deckung von nuklearem Schaden gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummern 4–6 des Pariser Übereinkommens , welche der private Deckungsgeber gesamthaft bis zum Betrag von 50 % der Deckungssumme nach Artikel 4 Absätze 1 und 2 und Artikel 5 gewährleistet (Art. 7 Abs. 2 Bst. a–c). |
+| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der entsteht, obwohl die jeweils geltenden Grenzwerte für Radioaktivität eingehalten worden sind. |
+| q<sup>Teil1</sup> | = | Wahrscheinlichkeit, dass beim Transport von bestrahlten Kernbrennstoffen oder verglasten Spaltproduktlösungen aus der Wiederaufarbeitung von abgebrannten Brennelementen mit einem Gesamtgewicht der Kernmaterialien von mehr als 100 kg ein nuklearer Schaden eintritt, der vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gedeckt wird. |
+| P<sub>U</sub> | = | Prämie für die Deckung von nuklearem Schaden gemäss Artikel 1 Absatz (a) Ziffer (vii) Nummern 4–6 des Übereinkommens vom 29. Juli 1960[^25] über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie, die der private Deckungsgeber gesamthaft bis zum Betrag von mindestens 50 Prozent der Deckungssumme gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gewährleistet (Art. 7 Abs. 2 Bst. a–c). |
 
-Die genannten Deckungsbeträge verstehen sich zuzüglich 10 Prozent des Betrages für Zinsen und gerichtlich zuerkannte Kosten.
+Die genannten Deckungsbeträge verstehen sich zuzüglich 10 Prozent des Betrages für Zinsen und für gerichtlich zuerkannte Kosten.
 
 Anhang 3
 
@@ -311,7 +315,7 @@ Anhang 3
 
 # Berechnung der Deckungsbeiträge für Anlagen zur Nuklearforschung, BZL, Abklinglager und Transporte von Kernmaterialien, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind
 
-Die Beiträge für die Deckung von nuklearen Schäden, die durch Anlagen zur Nuklearforschung, durch das BZL, durch Abklinglager und durch Transporte von Kernmaterialien, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind, verursacht werden, berechnen sich wie folgt:
+Die Beiträge für die Deckung von nuklearen Schäden, die durch Anlagen zur Nuklearforschung, durch das BZL, durch Abklinglager und durch Transporte von Kernmaterialien verursacht werden, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind, berechnen sich wie folgt:
 
 | Beitrag an den Bund = | [Bild] |
 |---|---|
@@ -321,20 +325,35 @@ mit:
 | Z<sub>Bund</sub> | = | in den Bruttoprämien des Bundes enthaltener Zuschlag auf die reine Risikoprämie; |
 |---|---|---|
 | L<sub>1</sub> | = | obere Limite der Schäden, die vom Bund gedeckt werden; die Höhe der Limite entspricht dem herabgesetzten Gesamtbetrag der Deckung gemäss Artikel 2 (70 bzw. 80 Mio. EUR); |
-| [Bild] | = | Wahrscheinlichkeiten des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 (1 Mrd. CHF bzw. 700 Mio. EUR) gedeckt wird; |
-| [Bild] | = | Wahrscheinlichkeiten des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der vollständig von der privaten Deckung ausgeschlossen ist; |
+| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der vom privaten Deckungsgeber bis zum Betrag gemäss Artikel 4 Absätze 1 und 2 und Artikel 5 gedeckt wird; |
+| [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der vollständig von der privaten Deckung ausgeschlossen ist; |
 | [Bild] | = | Wahrscheinlichkeit des Eintretens eines nuklearen Schadens, der durch ein schweizerisches Kernkraftwerk verursacht wird und der entsteht, obwohl die jeweils geltenden Grenzwerte für Radioaktivität eingehalten worden sind; |
 | q<sup>Teil1</sup> | = | Wahrscheinlichkeit, dass bei Anlagen zur Nuklearforschung, beim BZL, bei Abklinglagern und beim Transport von Kernmaterialien, die nicht in Artikel 1 Buchstabe c Ziffern 1 und 2 erwähnt sind, ein nuklearer Schaden eintritt, der vom privaten Deckungsgeber bis zum herabgesetzten Gesamtbetrag der Deckung gemäss Artikel 2 (70 bzw. 80 Mio. EUR) gedeckt wird. |
 
-Die genannten Deckungsbeträge verstehen sich zuzüglich 10 Prozent des Betrags für Zinsen und gerichtlich zuerkannte Kosten.
+Die genannten Deckungsbeträge verstehen sich zuzüglich 10 Prozent des Betrags für Zinsen und für gerichtlich zuerkannte Kosten.
 
 [^1]: SR 732.44
-[^2]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Jan. 2022 (AS 2021 861).
-[^3]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Jan. 2022 (AS 2021 861).
-[^4]: SR 221.229.1
-[^5]: Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des Zusatzprotokolls vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004 (BBl 2007 5471)
-[^6]: BBl 2007 5471
-[^7]: SR 221.302
-[^8]: SR 614.0
-[^9]: [AS 1983 1898; 1985 1981; 1987 1484 Ziff. III; 1997 2497; 2001 322; 2003 2478; 2007 4477 Ziff. IV 21; 2015 315]
-[^10]: Die Änderung kann unter AS 2021 860 konsultiert werden.
+[^2]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^3]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^4]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^5]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Jan. 2022 (AS 2021 861).
+[^6]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^7]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^9]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 812).
+[^10]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Jan. 2022 (AS 2021 861).
+[^11]: SR 221.229.1
+[^12]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^13]: Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des Zusatzprotokolls vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004 (BBl 2007 5471)
+[^14]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^15]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^16]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^17]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^18]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 812).
+[^19]: BBl 2007 5471
+[^20]: SR 221.302
+[^21]: SR 614.0
+[^22]: [AS 1983 1898; 1985 1981; 1987 1484 Ziff. III; 1997 2497; 2001 322; 2003 2478; 2007 4477 Ziff. IV 21; 2015 315]
+[^23]: Die Änderung kann unter AS 2021 860 konsultiert werden.
+[^24]: SR 0.732.44
+[^25]: SR 0.732.44
