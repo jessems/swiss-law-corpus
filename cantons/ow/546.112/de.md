@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "546.112"
 title: "Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehren der Gemeinden Sarnen und Engelberg"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/546.112/versions/1268/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.112/versions/1810/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13396"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Stützpunktaufgaben der Feuerwehren der Gemeinden Sarnen und Engelberg
 
-vom 05.12.2017 (Stand 01.01.2018)
+vom 05.12.2017 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -74,9 +74,10 @@ beschliesst:
 
 - a. Ausbildungskosten (Proben) pro AdF[^2] und Std.
 - b. Ausbildungskosten (Kurse) pro AdF und Tag
-- c. Garagierung pauschal pro Jahr für alle Fahrzeuge
-- d. Pauschalentschädigung für Administration pro Jahr
-- e. Materialverwalter pro Std.
+- c. \* Pauschalentschädigung für Garagierung der Fahrzeuge/Geräte pro Jahr
+- d. \* Pauschalentschädigung für Administration pro Jahr
+- e. \* Pauschalentschädigung für Materialverwalter pro Jahr
+- f. \* Pauschalentschädigung für Feuerwehrkommandant pro Jahr
 
 ###### Art. 10 c. Feuerwehr Engelberg
 
@@ -84,9 +85,10 @@ beschliesst:
 
 - a. Ausbildungskosten (Proben) pro AdF und Std.
 - b. Ausbildungskosten (Kurse) pro AdF und Tag
-- c. Garagierung pauschal pro Jahr für alle Fahrzeuge
-- d. Pauschalentschädigung für Administration pro Jahr
-- e. Pauschalentschädigung für Materialverwalter pro Jahr
+- c. \* Pauschalentschädigung für Garagierung der Fahrzeuge/Geräte pro Jahr
+- d. \* Pauschalentschädigung für Administration pro Jahr
+- e. \* Pauschalentschädigung für Materialverwalter pro Jahr
+- f. \* Pauschalentschädigung für Feuerwehrkommandant pro Jahr
 
 ###### Art. 11 Einsatzkosten
 
@@ -103,6 +105,10 @@ Aufgehobene Erlasse
 - Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen vom 17. Mai 2004 (OGS 2004, 43, OGS 2008, 103),
 - Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Engelberg vom 17. Mai 2004 (OGS 2004, 40, OGS 2008, 103)
 
+geändert durch:
+
+- Nachtrag vom 27. Juni 2023, in Kraft seit 1. Januar 2023 (OGS 2023, 18)
+
 OGS 2017, 66
 
 # Änderungstabelle - Nach Beschluss
@@ -110,12 +116,28 @@ OGS 2017, 66
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 66 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, c. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, d. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, e. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 9 Abs. 1, f. | eingefügt | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, c. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, d. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, e. | geändert | OGS 2023,18 |
+| 27.06.2023 | 01.01.2023 | Art. 10 Abs. 1, f. | eingefügt | OGS 2023,18 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | OGS 2017, 66 |
+| Art. 9 Abs. 1, c. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 9 Abs. 1, d. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 9 Abs. 1, e. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 9 Abs. 1, f. | 27.06.2023 | 01.01.2023 | eingefügt | OGS 2023,18 |
+| Art. 10 Abs. 1, c. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 10 Abs. 1, d. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 10 Abs. 1, e. | 27.06.2023 | 01.01.2023 | geändert | OGS 2023,18 |
+| Art. 10 Abs. 1, f. | 27.06.2023 | 01.01.2023 | eingefügt | OGS 2023,18 |
 
 [^1]: GDB 546.1
 [^2]: Angehöriger der Feuerwehr
