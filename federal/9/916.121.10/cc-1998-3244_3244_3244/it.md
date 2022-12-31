@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione e l’esportazione <br>di verdura, fru
 
 (OIEVFF)
 
-del 7 dicembre 1998 (Stato 1° gennaio 2022)
+del 7 dicembre 1998 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -95,17 +95,17 @@ Per prodotti agricoli in commercio all’inizio del periodo amministrato ai sens
 
 <sup>1</sup> La persona soggetta all’obbligo di dichiarazione secondo l’articolo 55 dell’ordinanza del 1° novembre 2006[^29] sulle dogane, che è titolare di quote di contingenti doganali, può fare computare sulla sua quota del contingente doganale, all’inizio del periodo corrispondente di cui all’articolo 7 capoverso 1, prodotti agricoli importati durante il periodo non amministrato e ancora in commercio presso di essa all’inizio del periodo amministrato.
 
-<sup>2</sup> Il titolare delle quote di contingenti doganali deve annullare via Internet mediante un’applicazione sicura il quantitativo di merce computabile prima di presentare la dichiarazione doganale di cui all’articolo 59 dell’ordinanza del 1° novembre 2006 sulle dogane.
+<sup>2</sup> Il titolare delle quote di contingenti doganali deve annullare tramite l’applicazione Internet messa a disposizione dall’UFAG il quantitativo di merce computabile prima di presentare la dichiarazione doganale di cui all’articolo 59 dell’ordinanza sulle dogane.[^30]
 
-###### Art. 8[^30]
+###### Art. 8[^31]
 
-###### Art. 9[^31] Controllo della conformità per l’esportazione
+###### Art. 9[^32] Controllo della conformità per l’esportazione
 
-<sup>1</sup> L’esportazione delle merci menzionate nell’allegato 1 deve avvenire in conformità delle norme fissate o riconosciute nel regolamento della Comunità europea di cui all’allegato 1. Essa sottostà al controllo della conformità.[^32]
+<sup>1</sup> L’esportazione delle merci menzionate nell’allegato 1 deve avvenire in conformità delle norme fissate o riconosciute nel regolamento della Comunità europea di cui all’allegato 1. Essa sottostà al controllo della conformità.[^33]
 
 <sup>2</sup> L’esportatore è tenuto a notificare tempestivamente all’organizzazione incaricata giusta l’articolo 20 il luogo di controllo e la voce di tariffa del prodotto, la quantità nonché la data prevista per la spedizione.
 
-<sup>3</sup> L’UFAG può adeguare l’allegato 1 allo stato in vigore del regolamento della Comunità europea e designare le merci interessate.[^33]
+<sup>3</sup> L’UFAG può adeguare l’allegato 1 allo stato in vigore del regolamento della Comunità europea e designare le merci interessate.[^34]
 
 ## Sezione 2: Verdure congelate
 
@@ -113,11 +113,11 @@ Per prodotti agricoli in commercio all’inizio del periodo amministrato ai sens
 
 L’UFAG può aumentare temporaneamente il contingente doganale numero 16:
 
-- a.[^34] ...
+- a.[^35] ...
 - b. se è provato che i raccolti di verdure indigene destinate alla congelazione e alla conservazione hanno subito perdite;
 - c. per garantire l’assegnazione di un quantitativo minimo a nuovi richiedenti.
 
-###### Art. 11[^35] Attribuzione di quote del contingente doganale
+###### Art. 11[^36] Attribuzione di quote del contingente doganale
 
 L’UFAG attribuisce le quote del contingente doganale in base ai seguenti criteri:
 
@@ -126,13 +126,13 @@ L’UFAG attribuisce le quote del contingente doganale in base ai seguenti crite
 
 ## Sezione 3: Fiori recisi
 
-###### Art. 12[^36] Contingente doganale
+###### Art. 12[^37] Contingente doganale
 
 <sup>1</sup> Il periodo di contingentamento va dal 1° maggio al 25 ottobre.
 
 <sup>2</sup> La ripartizione del contingente doganale n. 13 non è disciplinata*.*
 
-###### Art. 13 e 14[^37]
+###### Art. 13 e 14[^38]
 
 ## Sezione 4: Frutta da sidro e prodotti di frutta
 
@@ -144,19 +144,19 @@ L’UFAG attribuisce le quote del contingente doganale in base ai seguenti crite
 
 <sup>3</sup> I quantitativi supplementari sono ripartiti secondo i criteri applicati per la ripartizione dei contingenti doganali.
 
-###### Art. 16[^38] Attribuzione delle quote dei contingenti doganali n. 20 e 21
+###### Art. 16[^39] Attribuzione delle quote dei contingenti doganali n. 20 e 21
 
 Le quote dei contingenti doganali n. 20 e 21 sono attribuite in funzione dell'ordine di accettazione delle dichiarazioni doganali.
 
-###### Art. 17[^39]
+###### Art. 17[^40]
 
 ## Sezione 5: Piantimi di alberi da frutta
 
-###### Art. 18[^40]
+###### Art. 18[^41]
 
-###### Art. 18a[^41] Liberazione del contingente di piantimi di alberi da frutta
+###### Art. 18a[^42] Liberazione del contingente di piantimi di alberi da frutta
 
-<sup>1</sup> Il contingente doganale n. 104 (piantimi di alberi da frutta) secondo l’allegato 3 dell’ordinanza del 18 giugno 2008[^42] sul libero scambio 1 è liberato in più parti scaglionate nel tempo. L’UFAG può modificare l'inizio del periodo affinché non coincida con un giorno festivo ufficiale, un sabato o una domenica.
+<sup>1</sup> Il contingente doganale n. 104 (piantimi di alberi da frutta) secondo l’allegato 3 dell’ordinanza del 18 giugno 2008[^43] sul libero scambio 1 è liberato in più parti scaglionate nel tempo. L’UFAG può modificare l'inizio del periodo affinché non coincida con un giorno festivo ufficiale, un sabato o una domenica.
 
 <sup>2</sup> Il contingente doganale è liberato per l’importazione nella misura delle parti seguenti:
 
@@ -165,21 +165,21 @@ Le quote dei contingenti doganali n. 20 e 21 sono attribuite in funzione dell'or
 | 20 000 piante | 2 febbraio – 31 dicembre |
 | 20 000 piante | 2 marzo – 31 dicembre |
 | 10 000 piante | 3 novembre – 31 dicembre |
-| 10 000 piante | 30 novembre – 31 dicembre.[^43] |
+| 10 000 piante | 30 novembre – 31 dicembre.[^44] |
 
 # Capitolo 3: Disposizioni d’esecuzione
 
 ## Sezione 1: Compiti e competenze
 
-###### Art. 19[^44] UFAG
+###### Art. 19[^45] UFAG
 
 L’UFAG fissa in un’ordinanza le date di cui agli articoli 4 capoverso 1 lettera b, 6 capoverso 1 lettera a e 11 lettera b nonché le parti dei contingenti doganali di cui all’articolo 5 capoversi 1 e 3 lettera b. Pubblica il contenuto della presente ordinanza e le relative modifiche sul suo sito Internet. Le modifiche dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi federali. Il testo completo delle modifiche può essere consultato o ottenuto presso l’UFAG.
 
 ###### Art. 20 Servizio del controllo di conformità
 
-<sup>1</sup> L’UFAG affida ad un’organizzazione privata l’esecuzione del controllo di conformità alle norme della Comunità europea.[^45]
+<sup>1</sup> L’UFAG affida ad un’organizzazione privata l’esecuzione del controllo di conformità alle norme della Comunità europea.[^46]
 
-<sup>2</sup> Tale mandato di prestazione è attribuito mediante contratto per un periodo massimo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di controllo della conformità.
+<sup>2</sup> Il mandato di prestazione è attribuito mediante contratto. Non sussiste alcun diritto alla conclusione di un mandato di prestazione.[^47]
 
 <sup>3</sup> I costi del controllo di conformità sono assunti dall’UFAG e dall’organizzazione.
 
@@ -189,17 +189,17 @@ L’UFAG fissa in un’ordinanza le date di cui agli articoli 4 capoverso 1 lett
 
 ## Sezione 2: Dati necessari
 
-###### Art. 21[^46] Rilevazione dei dati
+###### Art. 21[^48] Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 49 dell’ordinanza del 26 ottobre 2011[^47] sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 49 dell’ordinanza del 26 ottobre 2011[^49] sulle importazioni agricole.
 
 ###### Art. 22 Servizi di coordinazione
 
 <sup>1</sup> L’UFAG può incaricare determinati servizi di coordinare l’attività dei Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
 
-<sup>2</sup> Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente all’articolo 49 dell’ordinanza del 26 ottobre 2011[^48] sulle importazioni agricole.[^49]
+<sup>2</sup> Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente all’articolo 49 dell’ordinanza del 26 ottobre 2011[^50] sulle importazioni agricole.[^51]
 
-<sup>3</sup> Tale mandato di prestazione è attribuito mediante contratto per un periodo massimo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato di prestazione.
+<sup>3</sup> Il mandato di prestazione è attribuito mediante contratto. Non sussiste alcun diritto alla conclusione di un mandato di prestazione.[^52]
 
 <sup>4</sup> L’UFAG può versare a tale scopo indennità.
 
@@ -207,7 +207,7 @@ I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 49 de
 
 ## Sezione 3: Provvedimenti amministrativi
 
-###### Art. 23[^50]
+###### Art. 23[^53]
 
 Il titolare del PGI che non osserva gli oneri di cui all’articolo 6 capoverso 2 deve versare l’ADFC sulla merce importata.
 
@@ -217,11 +217,11 @@ Il titolare del PGI che non osserva gli oneri di cui all’articolo 6 capoverso 
 
 L’UFAG è incaricato di eseguire la presente ordinanza.
 
-###### Art. 24a[^51] Disposizione transitoria della modifica dell’11 novembre 2020
+###### Art. 24a[^54] Disposizione transitoria della modifica dell’11 novembre 2020
 
 In deroga all’articolo 16, per il periodo di contingentamento 2021 le quote del contingente doganale n. 21 sono attribuite secondo la procedura d’asta.
 
-###### Art. 25[^52]
+###### Art. 25[^55]
 
 ###### Art. 26 Entrata in vigore
 
@@ -233,7 +233,7 @@ Allegato 1
 
 # Legumi e frutti
 
-Le norme di commercializzazione comunitarie per le merci di seguito elencate sono fissate nel regolamento di esecuzione (UE) n. 543/2011[^53].
+Le norme di commercializzazione comunitarie per le merci di seguito elencate sono fissate nel regolamento di esecuzione (UE) n. 543/2011[^56].
 
 | Voce di tariffa | Designazione delle merci |
 |---|---|
@@ -244,7 +244,7 @@ Le norme di commercializzazione comunitarie per le merci di seguito elencate son
 | 0706 | Carote, navoni, barbabietole da insalata, salsefrica o barba <br>di becco, sedani-rapa, ravanelli e simili radici commestibili, freschi o refrigerati |
 | 0707 | Cetrioli e cetriolini, freschi o refrigerati |
 | 0708 | Legumi da granella, anche sgranati, freschi o refrigerati |
-| ex 0709 | Altri ortaggi, freschi o refrigerati, esclusi i funghi non coltivati delle voci 0709.5200/5900, i pimenti del genere *Caps**i**cum* o del genere *Pimenta* della voce 0709.6090, le olive della voce 0709.9200, il mais dolce e i capperi della voce 0709.9999 nonché i germogli commestibili ottenuti dalla germinazione di semi della voce 0709. |
+| ex 0709 | Altri ortaggi, freschi o refrigerati, esclusi i funghi non coltivati delle voci 0709.5200/5900, i pimenti del genere *Capsicum* o del genere *Pimenta* della voce 0709.6090, le olive della voce 0709.9200, il mais dolce e i capperi della voce 0709.9999 nonché i germogli commestibili ottenuti dalla germinazione di semi della voce 0709. |
 | ex 0802 | Altra frutta a guscio, fresca o secca, anche sgusciata o decorticata, escluse le mandorle amare della voce 0802.1100, le mandorle sgusciate della voce 0802.1200, le nocciole sgusciate della voce 0802.22, le noci comuni sgusciate della voce 0802.32, i pistacchi delle voci 0802.51 e 0802.52, le noci macadamia delle voci 0802.61 e 0802.62, noci di cola (Cola spp.) della voce 0802.7000, noci di arec (o di betel) della voce 0802.8000, pinoli delle voci 0802.9100 a 0802.9200 e altra frutta a guscio della voce 0802.9900 |
 | ex 0803.1000 | Banane da cuocere, fresche |
 | 0804.2010 | Fichi, freschi |
@@ -302,27 +302,30 @@ Allegato 2
 [^27]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6265).
 [^28]: Introdotto dall’all. 4 n. 51 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^29]: RS 631.01
-[^30]: Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6265).
-[^31]: Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
-[^32]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^30]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 734).
+[^31]: Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6265).
+[^32]: Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
 [^33]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
-[^34]: Abrogata dal n. I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3329).
-[^35]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 2527).
-[^36]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3329).
-[^37]: Abrogati dal n. I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3329).
-[^38]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
-[^39]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5529).
-[^40]: Abrogato dal n. I dell’O del 26 giu. 2002, con effetto dal 1° ott. 2002 (RU 2002 2509).
-[^41]: Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° feb. 2010 (RU 2009 6361).
-[^42]: RS 632.421.0
-[^43]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
-[^44]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3329).
-[^45]: Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
-[^46]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
-[^47]: RS 916.01
-[^48]: RS 916.01
-[^49]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
-[^50]: Nuovo testo giusta l’all. 4 n. 51 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^51]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
-[^52]: Abrogato dal n. IV 65 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^53]: Regolamento di esecuzione (UE) n. 543/2011 della Commissione, del 7 giugno 2011, recante modalità di applicazione del regolamento (CE) n. 1234/2007 nei settori degli ortofrutticoli freschi e degli ortofrutticoli trasformati, versione della GU L 157 del 15.6.2011, pag. 1.
+[^34]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^35]: Abrogata dal n. I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3329).
+[^36]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ott. 2006 (RU 2006 2527).
+[^37]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3329).
+[^38]: Abrogati dal n. I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3329).
+[^39]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
+[^40]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5529).
+[^41]: Abrogato dal n. I dell’O del 26 giu. 2002, con effetto dal 1° ott. 2002 (RU 2002 2509).
+[^42]: Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° feb. 2010 (RU 2009 6361).
+[^43]: RS 632.421.0
+[^44]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
+[^45]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3329).
+[^46]: Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
+[^47]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 734).
+[^48]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^49]: RS 916.01
+[^50]: RS 916.01
+[^51]: Nuovo testo giusta l’all. 7 n. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^52]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 734).
+[^53]: Nuovo testo giusta l’all. 4 n. 51 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^54]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5529).
+[^55]: Abrogato dal n. IV 65 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^56]: Regolamento di esecuzione (UE) n. 543/2011 della Commissione, del 7 giugno 2011, recante modalità di applicazione del regolamento (CE) n. 1234/2007 nei settori degli ortofrutticoli freschi e degli ortofrutticoli trasformati, versione della GU L 157 del 15.6.2011, pag. 1.
