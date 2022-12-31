@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/373"
 title: "Legge federale del 19 giugno 2020 sulle prestazioni transitorie per i disoccupati anziani (LPTD)"
 short: "LPTD"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-373-20220101-it-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-373-20230101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle prestazioni transitorie per i disoccupati anziani
 
 (LPTD)
 
-del 19 giugno 2020 (Stato 1° gennaio 2022)
+del 19 giugno 2020 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -120,24 +120,24 @@ Sono riconosciute le spese seguenti:
 
 - a.[^12]
   un importo destinato alla copertura del fabbisogno generale vitale, per anno:
-  - 1. 19 610 franchi per le persone sole,
-  - 2. 29 415 franchi per le coppie sposate,
-  - 3. 10 260 franchi per i figli che hanno compiuto gli 11 anni di età ma sono ancora minorenni e quelli di età inferiore a 25 anni ancora in formazione; per i primi due figli si prende in considerazione la totalità dell’importo determinante, per i due figli successivi due terzi ciascuno e per ogni altro figlio un terzo,
-  - 4. 7200 franchi per i figli che non hanno ancora compiuto gli 11 anni di età; per il primo figlio si prende in considerazione la totalità dell’importo determinante, per ogni altro figlio l’importo si riduce di un sesto dell’importo applicabile al figlio precedente; l’importo per il quinto figlio si applica anche ai figli successivi;
-- b.
+  - 1. 20 100 franchi per le persone sole,
+  - 2. 30 150 franchi per le coppie sposate,
+  - 3. 10 515 franchi per i figli che hanno compiuto gli 11 anni di età ma sono ancora minorenni e quelli di età inferiore a 25 anni ancora in formazione; per i primi due figli si prende in considerazione la totalità dell’importo determinante, per i due figli successivi due terzi ciascuno e per ogni altro figlio un terzo,
+  - 4. 7380 franchi per i figli che non hanno ancora compiuto gli 11 anni di età; per il primo figlio si prende in considerazione la totalità dell’importo determinante, per ogni altro figlio l’importo si riduce di un sesto dell’importo applicabile al figlio precedente; l’importo per il quinto figlio si applica anche ai figli successivi;
+- b.[^13]
   la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di quello passivo; l’importo massimo annuo riconosciuto è il seguente:
-  - 1. 16 440 franchi nella regione 1, 15 900 franchi nella regione 2 e 14 520 franchi nella regione 3 per le persone che vivono sole,
+  - 1. 17 580 franchi nella regione 1, 17 040 franchi nella regione 2 e 15 540 franchi nella regione 3 per le persone che vivono sole,
   - 2.
     se più persone vivono nella stessa economia domestica, un supplemento di:
-    - – 3000 franchi in tutte e tre le regioni per la seconda persona
-    - – 2160 franchi nella regione 1 e 1800 franchi nelle regioni 2 e 3 per la terza persona
-    - – 1920 franchi nella regione 1, 1800 franchi nella regione 2 e 1560 franchi nella regione 3 per la quarta persona,
-  - 3. 6000 franchi in più se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una carrozzella;
+    - – 3240 franchi nella regione 1, 3180 franchi nella regione 2 e 3240 franchi nella regione 3 per la seconda persona
+    - – 2280 franchi nella regione 1 e 1920 franchi nelle regioni 2 e 3 per la terza persona
+    - – 2100 franchi nella regione 1, 1980 franchi nella regione 2 e 1680 franchi nella regione 3 per la quarta persona,
+  - 3. 6420 franchi in più se è necessaria la locazione di un appartamento in cui è possibile spostarsi con una carrozzella;
 - c. in luogo della pigione, il valore locativo dell’immobile nel caso di persone che abitano un immobile di cui esse stesse o un’altra persona compresa nel calcolo della prestazione transitoria sono proprietarie, usufruttuarie o sul quale hanno un diritto d’abitazione; la lettera b si applica per analogia;
 - d. le spese per il conseguimento del reddito, fino a concorrenza del reddito lordo dell’attività lucrativa;
 - e. le spese di manutenzione di fabbricati e gli interessi ipotecari, fino a concorrenza del ricavo lordo dell’immobile;
 - f. i premi versati alle assicurazioni sociali della Confederazione, inclusi i contributi alla previdenza professionale ed eccettuato il premio per l’assicurazione malattie;
-- g. in caso di assicurazione facoltativa alla previdenza professionale, i contributi di rischio e i contributi alle spese di amministrazione nonché eventuali contributi di risanamento versati alla previdenza professionale conformemente agli articoli 47 e 47*a* LPP[^13];
+- g. in caso di assicurazione facoltativa alla previdenza professionale, i contributi di rischio e i contributi alle spese di amministrazione nonché eventuali contributi di risanamento versati alla previdenza professionale conformemente agli articoli 47 e 47*a* LPP[^14];
 - h. l’importo forfettario annuo per l’assicurazione obbligatoria delle cure medico-sanitarie; esso corrisponde al premio medio cantonale o regionale per l’assicurazione obbligatoria delle cure medico-sanitarie, compresa la copertura infortuni, ma al massimo al premio effettivo;
 - i. le pensioni alimentari versate in virtù del diritto di famiglia.
 
@@ -166,18 +166,18 @@ Sono computati come reddito:
 
 - a. due terzi dei redditi da attività lucrativa in denaro o in natura, per quanto superino annualmente 1000 franchi per le persone sole e 1500 franchi per le coppie sposate e le persone con figli minorenni o di età inferiore a 25 anni ancora in formazione; per i coniugi che non hanno diritto alla prestazione transitoria, il reddito da attività lucrativa è computato in ragione dell’80 per cento;
 - b. i proventi della sostanza mobile e immobile, incluso il valore annuo di un usufrutto o di un diritto di abitazione oppure il valore locativo annuo di un immobile di cui il beneficiario della prestazione transitoria o un’altra persona compresa nel calcolo di questa prestazione sono proprietari e che serve quale abitazione ad almeno una di queste persone;
-- c. un quindicesimo della sostanza netta, per quanto superi 30 000 franchi per le persone sole, 50 000 franchi per le coppie sposate e 15 000 franchi per i figli minorenni o di età inferiore a 25 anni ancora in formazione; se il beneficiario della prestazione transitoria o un’altra persona compresa nel calcolo della prestazione transitoria sono proprietari di un immobile che serve quale abitazione ad almeno una di queste persone, soltanto il valore dell’immobile eccedente 112 500 franchi è computato quale sostanza; il contributo di solidarietà di cui all’articolo 4 capoverso 1 della legge federale del 30 settembre 2016[^14] sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 non è computato quale sostanza;
+- c. un quindicesimo della sostanza netta, per quanto superi 30 000 franchi per le persone sole, 50 000 franchi per le coppie sposate e 15 000 franchi per i figli minorenni o di età inferiore a 25 anni ancora in formazione; se il beneficiario della prestazione transitoria o un’altra persona compresa nel calcolo della prestazione transitoria sono proprietari di un immobile che serve quale abitazione ad almeno una di queste persone, soltanto il valore dell’immobile eccedente 112 500 franchi è computato quale sostanza; il contributo di solidarietà di cui all’articolo 4 capoverso 1 della legge federale del 30 settembre 2016[^15] sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 non è computato quale sostanza;
 - d. le rendite, le pensioni e le altre prestazioni periodiche;
 - e. le prestazioni derivanti da un contratto di vitalizio o da una convenzione analoga;
 - f. gli assegni familiari;
 - g. le pensioni alimentari previste dal diritto di famiglia;
-- h. la riduzione individuale dei premi secondo l’articolo 65 capoverso 1 della legge federale del 18 marzo 1994[^15] sull’assicurazione malattie (LAMal).
+- h. la riduzione individuale dei premi secondo l’articolo 65 capoverso 1 della legge federale del 18 marzo 1994[^16] sull’assicurazione malattie (LAMal).
 
 <sup>2</sup>
 
 Non sono computati:
 
-- a. le prestazioni dei parenti secondo gli articoli 328–330 del Codice civile[^16];
+- a. le prestazioni dei parenti secondo gli articoli 328–330 del Codice civile[^17];
 - b. le prestazioni dell’aiuto pubblico sociale;
 - c. gli assegni per grandi invalidi delle assicurazioni sociali;
 - d. le borse di studio e altri aiuti all’istruzione per i figli di età inferiore a 25 anni ancora in formazione.
@@ -194,7 +194,7 @@ Il Consiglio federale determina:
 
 ###### Art. 12 Adeguamento degli importi delle spese riconosciute e dei redditi computabili
 
-Nel ricalcolare le rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^17], il Consiglio federale può adeguare in modo appropriato gli importi delle spese riconosciute e dei redditi computabili.
+Nel ricalcolare le rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^18], il Consiglio federale può adeguare in modo appropriato gli importi delle spese riconosciute e dei redditi computabili.
 
 ###### Art. 13 Rinuncia a proventi e parti di sostanza
 
@@ -210,7 +210,7 @@ Nel ricalcolare le rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^1
 
 <sup>2</sup> Il diritto alle prestazioni transitorie si estingue alla fine del mese in cui una delle condizioni non è più adempiuta.
 
-<sup>3</sup> Il diritto alle prestazioni transitorie si estingue inoltre se al momento in cui si ha diritto alla riscossione anticipata di una rendita di vecchiaia è prevedibile che all’età ordinaria di pensionamento si avrà diritto alle prestazioni complementari secondo la LPC[^18].
+<sup>3</sup> Il diritto alle prestazioni transitorie si estingue inoltre se al momento in cui si ha diritto alla riscossione anticipata di una rendita di vecchiaia è prevedibile che all’età ordinaria di pensionamento si avrà diritto alle prestazioni complementari secondo la LPC[^19].
 
 ###### Art. 15 Esecuzione forzata e compensazione
 
@@ -224,13 +224,13 @@ Gli importi da restituire possono essere compensati con le seguenti prestazioni:
 - b. prestazioni esigibili in virtù di altre leggi in materia di assicurazioni sociali, se esse prevedono questa possibilità;
 - c. prestazioni esigibili della previdenza professionale.
 
-<sup>3</sup> Prima di procedere alla compensazione, il condono dell’obbligo di restituzione di cui all’articolo 25 capoverso 1 LPGA[^19] è esaminato d’ufficio.
+<sup>3</sup> Prima di procedere alla compensazione, il condono dell’obbligo di restituzione di cui all’articolo 25 capoverso 1 LPGA[^20] è esaminato d’ufficio.
 
 <sup>4</sup> Se un organo incaricato dell’esecuzione ha annunciato la compensazione di una prestazione esigibile a un altro assicuratore sociale o a un istituto di previdenza, questi non possono più versare, con effetto liberatorio, le prestazioni all’assicurato nella misura della compensazione.
 
 ###### Art. 16 Esclusione del regresso
 
-Gli articoli 72–75 LPGA[^20] non sono applicabili.
+Gli articoli 72–75 LPGA[^21] non sono applicabili.
 
 # Sezione 5: Rimborso delle spese di malattia e d’invalidità
 
@@ -244,7 +244,7 @@ I beneficiari di una prestazione transitoria annua hanno diritto al rimborso del
 - b. per diete;
 - c. di trasporto al più vicino luogo di cura;
 - d. di mezzi ausiliari;
-- e. di partecipazione ai costi secondo l’articolo 64 LAMal[^21].
+- e. di partecipazione ai costi secondo l’articolo 64 LAMal[^22].
 
 <sup>2</sup>
 
@@ -266,7 +266,7 @@ Le spese di malattia e d’invalidità sono rimborsate se:
 
 ###### Art. 19 Organi competenti
 
-<sup>1</sup> Per il ricevimento e l’esame delle domande nonché la determinazione e il versamento delle prestazioni transitorie sono competenti gli organi di cui all’articolo 21 capoverso 2 LPC[^22] del Cantone in cui i beneficiari hanno il domicilio.
+<sup>1</sup> Per il ricevimento e l’esame delle domande nonché la determinazione e il versamento delle prestazioni transitorie sono competenti gli organi di cui all’articolo 21 capoverso 2 LPC[^23] del Cantone in cui i beneficiari hanno il domicilio.
 
 <sup>2</sup> La contabilità, la revisione e la responsabilità per danni da parte degli organi di cui all’articolo 21 capoverso 2 LPC sono rette dalle pertinenti disposizioni della LPC.
 
@@ -274,9 +274,9 @@ Le spese di malattia e d’invalidità sono rimborsate se:
 
 <sup>1</sup>
 
-Si applicano per analogia le seguenti disposizioni della LAVS[^23], incluse le eventuali deroghe alla LPGA[^24], che disciplinano:
+Si applicano per analogia le seguenti disposizioni della LAVS[^24], incluse le eventuali deroghe alla LPGA[^25], che disciplinano:
 
-- a. il trattamento di dati personali, articolo 49*a* LAVS[^25];
+- a. il trattamento di dati personali, articolo 49*a* LAVS[^26];
 - b. la comunicazione di dati, articolo 50*a* LAVS;
 - c. l’assegnazione del numero d’assicurato, articolo 50*c* LAVS;
 - d. l’utilizzazione sistematica del numero d’assicurato quale numero d’assicurazione sociale, articolo 50*d* LAVS;
@@ -287,18 +287,18 @@ Si applicano per analogia le seguenti disposizioni della LAVS[^23], incluse le e
 
 ###### Art. 21 Comunicazione delle prestazioni transitorie e registrazione nel sistema d’informazione sulle PC
 
-Gli organi di cui all’articolo 21 capoverso 2 LPC[^26] comunicano i beneficiari e gli importi delle prestazioni transitorie all’Ufficio centrale di compensazione di cui all’articolo 71 LAVS[^27] per il sistema d’informazione sulle PC di cui all’articolo 26*b*LPC.
+Gli organi di cui all’articolo 21 capoverso 2 LPC[^27] comunicano i beneficiari e gli importi delle prestazioni transitorie all’Ufficio centrale di compensazione di cui all’articolo 71 LAVS[^28] per il sistema d’informazione sulle PC di cui all’articolo 26*b*LPC.
 
 ###### Art. 22 Accesso al sistema d’informazione sulle PC
 
 Possono accedere mediante procedura di richiamo ai dati di cui all’articolo 21 nel sistema d’informazione sulle PC:
 
-- a. gli organi di cui all’articolo 21 capoverso 2 LPC[^28];
+- a. gli organi di cui all’articolo 21 capoverso 2 LPC[^29];
 - b. l’Ufficio federale delle assicurazioni sociali.
 
 ###### Art. 23 Effetto sospensivo
 
-Gli organi di cui all’articolo 21 capoverso 2 LPC[^29] possono, nella loro decisione, revocare l’effetto sospensivo a un eventuale ricorso anche se la decisione riguarda prestazioni in denaro; per il resto è applicabile l’articolo 55 capoversi 2–4 della legge federale del 20 dicembre 1968[^30] sulla procedura amministrativa.
+Gli organi di cui all’articolo 21 capoverso 2 LPC[^30] possono, nella loro decisione, revocare l’effetto sospensivo a un eventuale ricorso anche se la decisione riguarda prestazioni in denaro; per il resto è applicabile l’articolo 55 capoversi 2–4 della legge federale del 20 dicembre 1968[^31] sulla procedura amministrativa.
 
 ###### Art. 24 Vigilanza della Confederazione
 
@@ -322,12 +322,12 @@ Gli organi di cui all’articolo 21 capoverso 2 LPC[^29] possono, nella loro dec
 
 <sup>1</sup>
 
-È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non si tratti di un crimine o un delitto per cui il Codice penale[^31] commina una pena più grave, chiunque:
+È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non si tratti di un crimine o un delitto per cui il Codice penale[^32] commina una pena più grave, chiunque:
 
 - a. mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene indebitamente da un Cantone o da una istituzione di utilità pubblica, per sé o per altri, una prestazione in virtù della presente legge;
 - b. mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene illecitamente un sussidio in virtù della presente legge;
 - c. viola l’obbligo del segreto oppure, nell’applicazione della presente legge, abusa della sua posizione ufficiale o professionale a danno di terzi o a suo vantaggio;
-- d. non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1 LPGA[^32]).
+- d. non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1 LPGA[^33]).
 
 <sup>2</sup>
 
@@ -336,7 +336,7 @@ Gli organi di cui all’articolo 21 capoverso 2 LPC[^29] possono, nella loro dec
 - a. violando l’obbligo che gli incombe, rifiuta di fornire informazioni o le fornisce scientemente inesatte;
 - b. si oppone a un controllo ordinato dall’autorità competente o in qualsiasi altro modo lo impedisce.
 
-<sup>3</sup> L’articolo 90 LAVS[^33] è applicabile.
+<sup>3</sup> L’articolo 90 LAVS[^34] è applicabile.
 
 # Sezione 9: Rapporto con il diritto europeo
 
@@ -344,16 +344,16 @@ Gli organi di cui all’articolo 21 capoverso 2 LPC[^29] possono, nella loro dec
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^34] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^35] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^35];
-- b. regolamento (CE) n. 987/2009[^36];
-- c. regolamento (CEE) n. 1408/71[^37];
-- d. regolamento (CEE) n. 574/72[^38].
+- a. regolamento (CE) n. 883/2004[^36];
+- b. regolamento (CE) n. 987/2009[^37];
+- c. regolamento (CEE) n. 1408/71[^38];
+- d. regolamento (CEE) n. 574/72[^39].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^39] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^40] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -380,7 +380,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>1</sup> Chi ha esaurito il diritto all’indennità di disoccupazione prima dell’entrata in vigore della presente legge non ha diritto alle prestazioni transitorie.
 
-<sup>1bis</sup> ...[^40]
+<sup>1bis</sup> ...[^41]
 
 <sup>2</sup> L’articolo 10 capoverso 1 lettera c ultima frase si applica anche ai contributi di solidarietà versati prima dell’entrata in vigore della presente legge.
 
@@ -390,7 +390,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° luglio 2021[^41]
+Data dell’entrata in vigore 1° luglio 2021[^42]
 
 Allegato
 
@@ -400,7 +400,7 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^42]
+...[^43]
 
 [^1]: RS 101
 [^2]: FF 2019 6861
@@ -413,34 +413,35 @@ Le leggi federali qui appresso sono modificate come segue:
 [^9]: RS 831.40
 [^10]: RS 837.0
 [^11]: RS 831.30
-[^12]: Importi adeguati dall’art. 1 dell’O 21 del 14 ott. 2020 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, nel testo dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2020 4619; 2021 376 all. n. 2).
-[^13]: RS 831.40
-[^14]: RS 211.223.13
-[^15]: RS 832.10
-[^16]: RS 210
-[^17]: RS 831.10
-[^18]: RS 831.30
-[^19]: RS 830.1
+[^12]: Importi adeguati dall’art. 1 dell’O 23 del 12 ott. 2022 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° gen. 2023 (RU 2022 608).
+[^13]: Importi adeguati dall’art. 2 dell’O 23 del 12 ott. 2022 sull’adeguamento delle prestazioni complementari all’AVS/AI e delle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° gen. 2023 (RU 2022 608).
+[^14]: RS 831.40
+[^15]: RS 211.223.13
+[^16]: RS 832.10
+[^17]: RS 210
+[^18]: RS 831.10
+[^19]: RS 831.30
 [^20]: RS 830.1
-[^21]: RS 832.10
-[^22]: RS 831.30
-[^23]: RS 831.10
-[^24]: RS 830.1
-[^25]: Attualmente art. 49b.
-[^26]: RS 831.30
-[^27]: RS 831.10
-[^28]: RS 831.30
+[^21]: RS 830.1
+[^22]: RS 832.10
+[^23]: RS 831.30
+[^24]: RS 831.10
+[^25]: RS 830.1
+[^26]: Attualmente art. 49b.
+[^27]: RS 831.30
+[^28]: RS 831.10
 [^29]: RS 831.30
-[^30]: RS 172.021
-[^31]: RS 311.0
-[^32]: RS 830.1
-[^33]: RS 831.10
-[^34]: RS 0.142.112.681
-[^35]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; una versione consolidata non vincolante di questo regolamento è pubblicata nella RS (RS 0.831.109.268.1).
-[^36]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (con allegati), GU L 284 del 30.10.2009, pag. 1; una versione consolidata non vincolante di questo regolamento è pubblicata nella RS (RS 0.831.109.268.11).
-[^37]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121; 2008 4219, 4273; 2009 4831) e della Convenzione AELS riveduta.
-[^38]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909; 2008 4273; 2009 621, 4845) e della Convenzione AELS riveduta.
-[^39]: RS 0.632.31
-[^40]: Introdotto dal n. II 2 della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° lug. al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^41]: DCF dell’11 giu. 2021.
-[^42]: Le mod. possono essere consultate alla RU 2021 373.
+[^30]: RS 831.30
+[^31]: RS 172.021
+[^32]: RS 311.0
+[^33]: RS 830.1
+[^34]: RS 831.10
+[^35]: RS 0.142.112.681
+[^36]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; una versione consolidata non vincolante di questo regolamento è pubblicata nella RS (RS 0.831.109.268.1).
+[^37]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (con allegati), GU L 284 del 30.10.2009, pag. 1; una versione consolidata non vincolante di questo regolamento è pubblicata nella RS (RS 0.831.109.268.11).
+[^38]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121; 2008 4219, 4273; 2009 4831) e della Convenzione AELS riveduta.
+[^39]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909; 2008 4273; 2009 621, 4845) e della Convenzione AELS riveduta.
+[^40]: RS 0.632.31
+[^41]: Introdotto dal n. II 2 della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° lug. al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^42]: DCF dell’11 giu. 2021.
+[^43]: Le mod. possono essere consultate alla RU 2021 373.
