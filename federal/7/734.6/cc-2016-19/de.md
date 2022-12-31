@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/19"
 title: "Verordnung vom 25. November 2015 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB)"
 short: "VGSEB"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-19-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-19-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Geräte und Schutzsysteme zur Verwendung <br>in explosionsg
 
 (VGSEB)
 
-vom 25. November 2015 (Stand am 1. Januar 2022)
+vom 25. November 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -263,6 +263,8 @@ Vollzugsorgane sind:
 
 <sup>6</sup> Die Anbieterinnen von Dienstleistungen der Informationsgesellschaft sind auf Verlangen eines Vollzugsorgans verpflichtet, bei der Umsetzung von Massnahmen zur Vermeidung oder Minderung von Risiken im Zusammenhang mit Produkten, die über ihre Dienste online zum Verkauf angeboten wurden oder werden, mit dem Vollzugsorgan zusammenzuarbeiten.[^29]
 
+<sup>7</sup> Das UVEK vereinbart mit dem Vollzugsorgan nach Absatz 2 Buchstabe a den Umfang der Marktüberwachungstätigkeit.[^30]
+
 ###### Art. 18 Marktbeobachtung durch die Wirtschaftsakteurinnen
 
 <sup>1</sup> Die Wirtschaftsakteurinnen beobachten, ob die von ihnen auf dem Markt bereitgestellten Produkte den Vorschriften dieser Verordnung entsprechen, soweit das angesichts der von diesen Produkten ausgehenden Risiken für die Gesundheit und Sicherheit notwendig erscheint.
@@ -271,7 +273,7 @@ Vollzugsorgane sind:
 
 <sup>3</sup> Stellen sie fest, dass ein Produkt den Vorschriften nicht entspricht, so treffen sie die notwendigen Massnahmen und informieren, soweit aufgrund der Risiken notwendig, unverzüglich die Vollzugsorgane über die festgestellten Mängel und die getroffenen Massnahmen.
 
-<sup>4</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so informiert die Fulfilment-Dienstleisterin, sofern dies aufgrund der Risiken notwendig ist, unverzüglich das Vollzugsorgan über die festgestellten Mängel und die getroffenen Massnahmen.[^30]
+<sup>4</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so informiert die Fulfilment-Dienstleisterin, sofern dies aufgrund der Risiken notwendig ist, unverzüglich das Vollzugsorgan über die festgestellten Mängel und die getroffenen Massnahmen.[^31]
 
 ###### Art. 19 Befugnisse der Vollzugsorgane
 
@@ -296,7 +298,7 @@ Im Rahmen der Marktüberwachung sind die Vollzugsorgane befugt:
 
 <sup>4</sup> Sie trägt zudem die Kosten der Prüfung nach Absatz 1 Buchstaben c, wenn die Unterlagen nicht fristgerecht oder unvollständig eingereicht wurden oder die Prüfung ergibt, dass das Produkt den Anforderungen nicht entspricht.
 
-<sup>5</sup> Sofern es keine anderen Möglichkeiten zur Beseitigung eines ernsten Risikos gibt, ist das Vollzugsorgan zudem befugt, gegenüber der Wirtschaftsakteurin oder der Anbieterin von Dienstleistungen der Informationsgesellschaft die Entfernung von Inhalten zu einem Produkt von einer Online-Schnittstelle anzuordnen.[^31]
+<sup>5</sup> Sofern es keine anderen Möglichkeiten zur Beseitigung eines ernsten Risikos gibt, ist das Vollzugsorgan zudem befugt, gegenüber der Wirtschaftsakteurin oder der Anbieterin von Dienstleistungen der Informationsgesellschaft die Entfernung von Inhalten zu einem Produkt von einer Online-Schnittstelle anzuordnen.[^32]
 
 ###### Art. 20 Massnahmen
 
@@ -310,7 +312,7 @@ Die Vollzugsorgane können die Bevölkerung über die technische Nichtkonformit�
 - b. den bestimmungsgemässen Gebrauch des Produkts;
 - c. Fotografien des Produkts und von dessen Verpackung;
 - d. das Datum der Verfügung betreffend Nichtkonformität;
-- e. die getroffenen Massnahmen.[^32]
+- e. die getroffenen Massnahmen.[^33]
 
 <sup>2</sup>
 
@@ -321,11 +323,15 @@ Die Vollzugsorgane erheben eine Gebühr und auferlegen den Betroffenen die erwac
 
 <sup>3</sup> Die Vollzugsorgane sind zuständig für die Gewährung der internationalen Amtshilfe im Rahmen von Artikel 22 THG.
 
-<sup>4</sup> Sie können sich an internationalen Datenbanken für den Austausch von Informationen zwischen Marktüberwachungsbehörden beteiligen und darin Informationen gemäss Absatz 1<sup>bis</sup> erfassen.[^33]
+<sup>4</sup> Sie können sich an internationalen Datenbanken für den Austausch von Informationen zwischen Marktüberwachungsbehörden beteiligen und darin Informationen gemäss Absatz 1<sup>bis</sup> erfassen.[^34]
 
 ###### Art. 21 Koordination
 
 Die Vollzugsorgane informieren sich gegenseitig über die Ergebnisse ihrer Kontrolltätigkeit und melden insbesondere an Produkten festgestellte Mängel.
+
+###### Art. 21a[^35] Finanzierung
+
+Die Kosten des Vollzugs der Marktüberwachung durch das Vollzugsorgan nach Artikel 17 Absatz 2 Buchstabe a werden vom UVEK abgegolten, soweit sie nicht durch Gebühren gedeckt sind, die durch das Vollzugsorgan gestützt auf diese Verordnung erhoben werden.
 
 # 6. Abschnitt: Rechtsmittel
 
@@ -337,7 +343,7 @@ Der Rechtsschutz gegen Verfügungen der Vollzugsorgane nach Artikel 17 Absatz 2 
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 2. März 1998[^34] über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen wird aufgehoben.
+Die Verordnung vom 2. März 1998[^36] über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmung
 
@@ -432,8 +438,10 @@ Für die korrekte Auslegung der EU Ex-Geräte-Richtlinie auf die in dieser Veror
 [^27]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^28]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
 [^29]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
-[^30]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^30]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 813).
 [^31]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
 [^32]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
 [^33]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
-[^34]: [AS 1998 963, 2007 4477 Ziff. IV 26, 2010 2583 Anhang 4 Ziff. II 2 2749 Ziff. I 2, 2013 3509 Anhang Ziff. 4]
+[^34]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^35]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 813).
+[^36]: [AS 1998 963; 2007 4477 Ziff. IV 26; 2010 2583 Anhang 4 Ziff. II 2, 2749 Ziff. I 2; 2013 3509 Anhang Ziff. 4]

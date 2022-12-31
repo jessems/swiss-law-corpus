@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/19"
 title: "Ordonnance du 25 novembre 2015 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (OSPEX)"
 short: "OSPEX"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-19-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-19-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les appareils et les systèmes de protection destinés<br>à �
 
 (OSPEX)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 novembre 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -263,6 +263,8 @@ Les organes d’exécution sont:
 
 <sup>6</sup> Sur demande d’un organe d’exécution, les prestataires de services de la société de l’information ont l’obligation de coopérer avec lui dans la mise en œuvre de mesures destinées à éliminer ou à réduire les risques présentés par les produits qui ont ou ont été proposés à la vente en ligne par l’intermédiaire de leurs services.[^29]
 
+<sup>7</sup> Le DETEC détermine l’étendue de l’activité de surveillance du marché d’entente avec l’organe d’exécution visé à l’al. 2, let. a.[^30]
+
 ###### Art. 18 Suivi du marché par les opérateurs économiques
 
 <sup>1</sup> Les opérateurs économiques vérifient si les produits qu’ils ont mis à disposition sur le marché répondent aux prescriptions de la présente ordonnance, pour autant que cela soit nécessaire en raison des risques que lesdits produits présentent pour la santé et la sécurité.
@@ -271,7 +273,7 @@ Les organes d’exécution sont:
 
 <sup>3</sup> Lorsqu’ils constatent qu’un produit ne répond aux prescriptions, ils prennent les mesures qui s’imposent et informent sans tarder les organes d’exécution des défauts constatés et des mesures prises, pour autant que les risques l’exigent.
 
-<sup>4</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le prestataire de services d’exécution des commandes informe sans tarder l’organe d’exécution des défauts constatés et des mesures prises, pour autant que les risques l’exigent.[^30]
+<sup>4</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le prestataire de services d’exécution des commandes informe sans tarder l’organe d’exécution des défauts constatés et des mesures prises, pour autant que les risques l’exigent.[^31]
 
 ###### Art. 19 Compétences des organes d’exécution
 
@@ -296,7 +298,7 @@ Dans le cadre de la surveillance du marché, les organes d’exécution sont hab
 
 <sup>4</sup> Les frais occasionnés par les essais visés à l’al. 1, let. c, sont mis à la charge de l’opérateur économique si les documents ne sont pas remis dans le délai imparti, s’ils sont incomplets ou encore si l’essai révèle que le produit n’est pas conforme aux exigences requises.
 
-<sup>5</sup> Lorsqu’il n’existe pas d’autre moyen d’éliminer un risque grave, l’organe d’exécution est en outre habilité à ordonner à l’opérateur économique ou au prestataire de services de la société de l’information de retirer le contenu d’une interface en ligne qui mentionne le produit concerné.[^31]
+<sup>5</sup> Lorsqu’il n’existe pas d’autre moyen d’éliminer un risque grave, l’organe d’exécution est en outre habilité à ordonner à l’opérateur économique ou au prestataire de services de la société de l’information de retirer le contenu d’une interface en ligne qui mentionne le produit concerné.[^32]
 
 ###### Art. 20 Mesures
 
@@ -310,7 +312,7 @@ Les organes d’exécution peuvent informer la population de la non-conformité 
 - b. l’usage auquel le produit est destiné;
 - c. des photographies du produit et de son emballage;
 - d. la date de la décision de non-conformité;
-- e. les mesures prises.[^32]
+- e. les mesures prises.[^33]
 
 <sup>2</sup>
 
@@ -321,11 +323,15 @@ Conformément aux dispositions du règlement des émoluments applicable, les org
 
 <sup>3</sup> Les organes d’exécution sont compétents pour accorder l’entraide administrative internationale dans les limites de l’art. 22 LETC.
 
-<sup>4</sup> Ils peuvent participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 1<sup>bis</sup>.[^33]
+<sup>4</sup> Ils peuvent participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 1<sup>bis</sup>.[^34]
 
 ###### Art. 21 Coordination
 
 Les organes d’exécution s’informent réciproquement sur les résultats de leurs contrôles et se communiquent en particulier les défauts constatés sur des produits.
+
+###### Art. 21a[^35] Financement
+
+Les frais d’exécution de la surveillance du marché exercée par l’organe d’exécution visé à l’art. 17, al. 2, let. a, sont pris en charge par le DETEC pour autant qu’ils ne soient pas couverts par des émoluments perçus sur la base de la présente ordonnance.
 
 # Section 6 Voies de recours
 
@@ -337,7 +343,7 @@ Les recours contre les décisions des organes d’exécution visés à l’art. 
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^34] est abrogée.
+L’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^36] est abrogée.
 
 ###### Art. 24 Disposition transitoire
 
@@ -355,7 +361,7 @@ Annexe
 
 # Équivalences terminologiques
 
-Pour interpréter correctement la directive UE «ATEX»[^35], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement la directive UE «ATEX»[^37], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 - a. Termes allemands
 
@@ -424,9 +430,11 @@ Pour interpréter correctement la directive UE «ATEX»[^35], à laquelle renvoi
 [^27]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^28]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
 [^29]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
-[^30]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^30]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 813).
 [^31]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
 [^32]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
 [^33]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
-[^34]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4]
-[^35]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^34]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^35]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 813).
+[^36]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4]
+[^37]: Voir note de bas de page concernant l’art. 1, al. 1.
