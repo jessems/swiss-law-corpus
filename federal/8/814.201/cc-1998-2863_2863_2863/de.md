@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Gewässerschutzverordnung
 
 (GSchV)
 
-vom 28. Oktober 1998 (Stand am 1. Januar 2021)
+vom 28. Oktober 1998 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -156,7 +156,7 @@ Sie verschärft oder ergänzt die Anforderungen, wenn durch die Einleitung des A
 
 - a. der Betrieb der öffentlichen Kanalisation erschwert oder gestört werden kann;
 - b. beim Abwasser der zentralen Abwasserreinigungsanlage die Anforderungen an die Einleitung in ein Gewässer nicht oder nur mit unverhältnismässigen Massnahmen eingehalten werden können oder der Betrieb der Anlage in anderer Weise erschwert oder gestört werden kann; oder
-- c.[^8] ...
+- c.[^8] …
 - d. der Betrieb der Anlage, in der Klärschlamm verbrannt wird, erschwert oder gestört werden kann.
 
 <sup>3</sup>
@@ -293,7 +293,7 @@ Die Behörde überprüft periodisch, ob:
 
 <sup>3</sup> Die Behörde sorgt dafür, dass die von einem ausserordentlichen Ereignis betroffenen Gemeinwesen und Privaten rechtzeitig über mögliche nachteilige Einwirkungen auf Gewässer informiert werden. Wenn erhebliche Einwirkungen über die Kantons- oder Landesgrenze hinaus erwartet werden, sorgt sie zudem dafür, dass die Alarmstelle des Bundes sowie die betroffenen Nachbarkantone und Nachbarstaaten informiert werden.
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> …[^12]
 
 <sup>5</sup> Weitergehende Melde- und Informationspflichten nach der Störfallverordnung bleiben vorbehalten.
 
@@ -318,23 +318,23 @@ Der Entsorgungsplan legt mindestens fest:
 
 <sup>2</sup> Wenn der Klärschlamm einer zentralen Abwasserreinigungsanlage nicht jederzeit umweltverträglich beseitigt werden kann, muss eine Lagerkapazität von mindestens zwei Monaten vorhanden sein.[^13]
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> …[^14]
 
 ###### Art. 20 Untersuchung und Meldepflichten
 
 <sup>1</sup> Die Inhaber von zentralen Abwasserreinigungsanlagen müssen dafür sorgen, dass die Qualität des Klärschlammes in den fachlich gebotenen Zeitabständen untersucht wird.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> …[^15]
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> …[^16]
 
 ###### Art. 21 Abgabe
 
 <sup>1</sup> Die Inhaber von zentralen Abwasserreinigungsanlagen müssen über die Abnehmer von Klärschlamm, die abgegebene Menge, die angegebene Entsorgung und den Zeitpunkt der Abgabe Buch führen, diese Angaben während mindestens zehn Jahren aufbewahren und der Behörde auf Verlangen zur Verfügung stellen.
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> …[^17]
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> …[^18]
 
 <sup>4</sup> Sie dürfen den Klärschlamm nur mit Zustimmung der kantonalen Behörde auf andere Weise entsorgen, als dies der kantonale Klärschlamm-Entsorgungsplan vorsieht. Soll der Klärschlamm in einem anderen Kanton entsorgt werden, hört die kantonale Behörde vorgängig die Behörde des Empfängerkantons an.
 
@@ -361,7 +361,7 @@ Für die Umrechnung der Nutztiere eines Betriebs auf DGVE (Art. 14 Abs. 4 GSchG)
 
 <sup>1</sup> Betriebe mit Geflügel oder Pferdehaltung sowie Betriebe, die Aufgaben im öffentlichen Interesse erfüllen, müssen nicht über eine eigene oder gepachtete Nutzfläche verfügen, auf der mindestens die Hälfte des im Betrieb anfallenden Hofdüngers verwertet werden kann, wenn die Verwertung des Hofdüngers durch eine Organisation oder einen anderen Betrieb sichergestellt ist.[^20]
 
-<sup>2</sup> ...[^21]
+<sup>2</sup> …[^21]
 
 <sup>3</sup>
 
@@ -441,7 +441,7 @@ Die Behörde sorgt dafür, dass:
 
 ###### Art. 32 Bewilligungen für Anlagen und Tätigkeiten in den besonders <br>gefährdeten Bereichen
 
-<sup>1</sup> ...[^32]
+<sup>1</sup> …[^32]
 
 <sup>2</sup>
 
@@ -662,7 +662,7 @@ Im Gewässerraum dürfen nur standortgebundene, im öffentlichen Interesse liege
 
 <sup>3</sup> Im Gewässerraum dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden. Einzelstockbehandlungen von Problempflanzen sind ausserhalb eines 3 m breiten Streifens entlang des Gewässers zulässig, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.
 
-<sup>4</sup> Der Gewässerraum darf landwirtschaftlich genutzt werden, sofern er gemäss den Anforderungen der Direktzahlungsverordnung vom 23. Oktober 2013[^54] als Streuefläche, Hecke, Feld- und Ufergehölz, Uferwiese entlang von Fliessgewässern, extensiv genutzte Wiese, extensiv genutzte Weide oder als Waldweide bewirtschaftet wird. Diese Anforderungen gelten auch für die entsprechende Bewirtschaftung von Flächen ausserhalb der landwirtschaftlichen Nutzfläche.[^55]
+<sup>4</sup> Der Gewässerraum darf landwirtschaftlich genutzt werden, sofern er gemäss den Anforderungen der Direktzahlungsverordnung vom 23. Oktober 2013[^54] als Streuefläche, Hecke, Feld- und Ufergehölz, Uferwiese, extensiv genutzte Wiese, extensiv genutzte Weide oder als Waldweide bewirtschaftet wird. Diese Anforderungen gelten auch für die entsprechende Bewirtschaftung von Flächen ausserhalb der landwirtschaftlichen Nutzfläche.[^55]
 
 <sup>4bis</sup> Reicht der Gewässerraum bei Strassen und Wegen mit einer Tragschicht oder bei Eisenbahnlinien entlang von Gewässern landseitig nur wenige Meter über die Verkehrsanlage hinaus, so kann die Behörde für den landseitigen Teil des Gewässerraums Ausnahmen von den Bewirtschaftungseinschränkungen nach den Absätzen 3 und 4 bewilligen, wenn keine Dünger oder Pflanzenschutzmittel ins Gewässer gelangen können.[^56]
 
@@ -736,7 +736,7 @@ Die Inhaber von Wasserkraftwerken müssen der für die Planung zuständigen Beh�
 
 ## 3. Abschnitt: Spülung und Entleerung von Stauräumen[^63]
 
-###### Art. 42 ...[^64]
+###### Art. 42 …[^64]
 
 <sup>1</sup> Bevor eine Behörde eine Spülung oder Entleerung eines Stauraumes bewilligt, stellt sie sicher, dass die Sedimente anders als durch Ausschwemmung entfernt werden, wenn dies umweltverträglich und wirtschaftlich tragbar ist.
 
@@ -795,7 +795,7 @@ Damit bei der Ausbeutung von Kies, Sand und anderem Material der Geschiebehausha
 
 ## 5. Abschnitt: Drainagewasser aus Untertagebauten[^71]
 
-###### Art. 44 ...[^72]
+###### Art. 44 …[^72]
 
 <sup>1</sup> Drainagewasser aus Untertagebauten muss so gefasst und abgeleitet werden, dass es bei deren Betrieb, insbesondere durch ausserordentliche Ereignisse, nicht verunreinigt werden kann; dies gilt nicht für kleine Mengen von Drainagewasser, wenn durch Rückhaltemassnahmen verhindert wird, dass ein Gewässer verunreinigt werden kann.
 
@@ -1393,13 +1393,13 @@ Anhang 3.1
 |  |  | <br>100 • (1 – | mg DOC im gereinigten Abwasser mg Totaler organischer Kohlenstoff im <br> Rohabwasser | ) |
 |  |  | Ist der Wert nicht eingehalten, bewertet die Behörde die <br>Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest. |  |  |
 | 4 | Durchsichtigkeit <br>*(nach Snellen)* | 30 cm |  |  |
-| 5 | Ammonium <br>*(Summe von <br>NH**<sub>4</sub>**<sup>+</sup>**- N und NH**<sub>3</sub>**- N)* | Können die Ammoniumkonzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt für eine Abwassertemperatur von mehr als 10 °C:– Abflusskonzentration: 2 mg/l N und – Wirkungsgrad der Behandlung: 90 %, ausgedrückt in |  |  |
+| 5 | Ammonium <br>*(Summe von**<br>NH**<sub>4</sub>**<sup>+</sup>**- N und NH**<sub>3</sub>**- N)* | Können die Ammoniumkonzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt für eine Abwassertemperatur von mehr als 10 °C:– Abflusskonzentration: 2 mg/l N und – Wirkungsgrad der Behandlung: 90 %, ausgedrückt in |  |  |
 |  |  | <br>100 • (1 – | mg Ammonium - N im gereinigten Abwasser mg Kjeldahl - N im Rohabwasser | ) |
 |  |  | In diesen Fällen ist die Nitrifikation ganzjährig durchzuführen.<br>*Hinweis:* Der Kjeldahl-Stickstoff ist die Summe von <br>Ammonium-Stickstoff, Ammoniak-Stickstoff und <br>organischem Stickstoff. |  |  |
 | 6 | Nitrit *(NO**<sub>2</sub>*<sup>–</sup> *- N)* | 0,3 mg/l N (Richtwert) |  |  |
 | 7 | Adsorbierbare <br>organische Halogenverbindungen *(AOX)* | 0,08 mg/l X. <br>Ist der Wert nicht eingehalten, bewertet die Behörde die <br>Stoffe, ermittelt deren Herkunft und legt gegebenenfalls die nach den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest. |  |  |
-| 8 | Organische Stoffe, die bereits in tiefen Konzentrationen Gewässer verunreinigen können *(organ**i**sche Spurenstoffe)* | Der Reinigungseffekt, bezogen auf Rohabwasser und gemessen anhand von ausgewählten Substanzen, muss 80 % betragen für Abwasser aus:– Anlagen ab 80 000 angeschlossenen Einwohnern;– Anlagen ab 24 000 angeschlossenen Einwohnern im Einzugsgebiet von Seen; der Kanton kann Ausnahmen bewilligen, wenn der Nutzen einer Reinigung für die Umwelt und für die Trinkwasserversorgung klein ist;– Anlagen ab 8000 angeschlossenen Einwohnern, die in ein Fliessgewässer mit einem Anteil von mehr als 10 % bezüglich organische Spurenstoffe ungereinigtem Abwasser einleiten; der Kanton bezeichnet die Anlagen, die Massnahmen treffen müssen, im Rahmen einer Planung im Einzugsgebiet; – anderen Anlagen ab 8000 angeschlossenen Einwohnern, wenn eine Reinigung aufgrund besonderer hydrogeologischer Verhältnisse erforderlich ist;–[^113] ... Das Departement legt in einer Verordnung fest, anhand welcher Substanzen der Reinigungseffekt gemessen und wie er berechnet wird. |  |  |
-| 9 | Biochemischer Sauerstoffbedarf *(BSB**<sub>5</sub>**, mit <br>Nitrifikationshemmung)* | Für Abwasser aus Anlagen mit weniger als 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 20 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % Für Abwasser aus Anlagen ab 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 15 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % | [tab] | [tab] |
+| 8 | Organische Stoffe, die bereits in tiefen Konzentrationen Gewässer verunreinigen können *(organische Spurenstoffe)* | Der Reinigungseffekt, bezogen auf Rohabwasser und gemessen anhand von ausgewählten Substanzen, muss 80 % betragen für Abwasser aus:– Anlagen ab 80 000 angeschlossenen Einwohnern;– Anlagen ab 24 000 angeschlossenen Einwohnern im Einzugsgebiet von Seen; der Kanton kann Ausnahmen bewilligen, wenn der Nutzen einer Reinigung für die Umwelt und für die Trinkwasserversorgung klein ist;– Anlagen ab 8000 angeschlossenen Einwohnern, die in ein Fliessgewässer mit einem Anteil von mehr als 10 % bezüglich organische Spurenstoffe ungereinigtem Abwasser einleiten; der Kanton bezeichnet die Anlagen, die Massnahmen treffen müssen, im Rahmen einer Planung im Einzugsgebiet; – anderen Anlagen ab 8000 angeschlossenen Einwohnern, wenn eine Reinigung aufgrund besonderer hydrogeologischer Verhältnisse erforderlich ist;–[^113] … Das Departement legt in einer Verordnung fest, anhand welcher Substanzen der Reinigungseffekt gemessen und wie er berechnet wird. |  |  |
+| 9 | Biochemischer Sauerstoffbedarf *(BSB**<sub>5</sub>**, mit**<br>Nitrifikationshemmung)* | Für Abwasser aus Anlagen mit weniger als 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 20 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % Für Abwasser aus Anlagen ab 10 000 EW, bei denen die BSB<sub>5</sub>- Konzentrationen im Abwasser nachteilige Auswirkungen auf die Wasserqualität eines Fliessgewässers haben, gilt:– Abflusskonzentration: 15 mg/l O<sub>2</sub> und – Reinigungseffekt, bezogen auf Rohabwasser: 90 % | [tab] | [tab] |
 
 ## 3 Zusätzliche Anforderungen für die Einleitung <br>in empfindliche Gewässer
 
@@ -1506,7 +1506,7 @@ Anhang 3.2
 | 13 | Zink *(Zn)* | 2 mg/l Zn (gesamt) | 2 mg/l Zn (gesamt) |
 | 14 | Cyanide *(CN*<sup>–</sup>*)* | 0,1 mg/l CN<sup>–</sup> (freies und leicht freisetzbares Cyanid) | 0,5 mg/l CN<sup>–</sup> (freies und leicht freisetzbares Cyanid) |
 | 15 | Gesamte Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
-| 16 | Leichtflüchtige chlorierte Kohlenwasserstoffe*(FOCl) <br>*oder <br>Leichtflüchtige halogenierte Kohlenwasserstoffe *(VOX)* | 0,1 mg/l Cl <br><br>oder <br>0,1 mg/l X | 0,1 mg/l Cl <br><br>oder <br>0,1 mg/l X |
+| 16 | Leichtflüchtige chlorierte Kohlenwasserstoffe*(FOCl)**<br>*oder <br>Leichtflüchtige halogenierte Kohlenwasserstoffe *(VOX)* | 0,1 mg/l Cl <br><br>oder <br>0,1 mg/l X | 0,1 mg/l Cl <br><br>oder <br>0,1 mg/l X |
 
 ## 3 Besondere Anforderungen für bestimmte Stoffe <br>aus bestimmten Branchen
 
@@ -1550,11 +1550,11 @@ Für Anlagen, die vor dem 1.1.1993 in Betrieb genommen worden sind, legt die Beh
 
 | Nr. | Branche/Prozess | Parameter/Anforderungen an <br>die Einleitung in Gewässer | Parameter/Anforderungen an die Einleitung in die <br>öffentliche Kanalisation |
 |---|---|---|---|
-| 1 | Herstellung von Papier <br>oder Karton | Gesamte ungelöste Stoffe:– 1 Kilogramm pro Tonne Produktion an Papier oder Karton<br>im Tagesmittel oder 50 mg/l <br>im Tagesmittel *Chemischer Sauerstoffbedarf (CSB)/gelöster organischer <br>Kohl**enstoff (DOC):*– je nach Papiertyp: 2,5–5 Kilogramm CSB pro Tonne Produktion an Papier oder Karton im Tagesmittel oder 1,5–2,5 Kilogramm DOC pro Tonne Produktion an Papier oder Karton <br>im Tagesmittel *Biochemischer Sauerstoffbedarf (BSB**<sub>5</sub>**):*– je nach Papiertyp: 0,5–1 Kilogramm pro Tonne Produktion an Papier oder Karton im <br>Tagesmittel; in begründeten Fällen kann die Behörde an Stelle der vorgenannten <br>Anforderung einen Wert von <br>25 mg/l BSB<sub>5</sub> im Tagesmittel zulassen. | Die Behörde legt die Anforderungen im Einzelfall fest. |
+| 1 | Herstellung von Papier <br>oder Karton | Gesamte ungelöste Stoffe:– 1 Kilogramm pro Tonne Produktion an Papier oder Karton<br>im Tagesmittel oder 50 mg/l <br>im Tagesmittel *Chemischer Sauerstoffbedarf (CSB)/gelöster organischer**<br>Kohl**enstoff (DOC):*– je nach Papiertyp: 2,5–5 Kilogramm CSB pro Tonne Produktion an Papier oder Karton im Tagesmittel oder 1,5–2,5 Kilogramm DOC pro Tonne Produktion an Papier oder Karton <br>im Tagesmittel *Biochemischer Sauerstoffbedarf (BSB**<sub>5</sub>**):*– je nach Papiertyp: 0,5–1 Kilogramm pro Tonne Produktion an Papier oder Karton im <br>Tagesmittel; in begründeten Fällen kann die Behörde an Stelle der vorgenannten <br>Anforderung einen Wert von <br>25 mg/l BSB<sub>5</sub> im Tagesmittel zulassen. | Die Behörde legt die Anforderungen im Einzelfall fest. |
 
 | Nr. | Branche/Prozess | Parameter/Anforderungen an die Einleitung in Gewässer |
 |---|---|---|
-| 2 | Herstellung von <br>Sulfitzellstoff | Biochemischer Sauerstoffbedarf (BSB<sub>5</sub>):– 5 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel *Chemischer Sauerstoffbedarf (CSB):*– 35 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel– 70 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel für Anlagen, die vor dem 1.1.1997 in Betrieb genommen wurden Anstelle des CSB-Wertes kann die Überwachung anhand des TOC-Wertes (Totaler organischer Kohlenstoff) <br>erfolgen, wenn die Korrelation zwischen CSB und TOC gegeben und nachgewiesen ist. *Gesamte ungelöste Stoffe:*– 4,5 Kilogramm pro Tonne Produktion an <br>lufttrockenem Zellstoff im Monatsmittel <br>8,0 Kilogramm pro Tonne Produktion an luft-<br>trockenem Zellstoff im Monatsmittel ab 1.1.2000 für <br>Anlagen, die vor dem 1.1.1997 in Betrieb genommen wurden und die ihre Produktionskapazität nach dem 1.1.1997 um nicht mehr als 50 Prozent erhöhen *Adsorbierbare organische Halogenverbindungen (AOX), für Betriebe, die nicht ausschliesslich chlorfrei <br>ge**bleichten Zellstoff herstellen:*– 0,5 Kilogramm pro Tonne Produktion an gebleichtem lufttrockenem Zellstoff im Monatsmittel *Molekulares Chlorverhältnis:*– weniger als 0,05 bis 0,1, je nach Zellstoffsorte |
+| 2 | Herstellung von <br>Sulfitzellstoff | Biochemischer Sauerstoffbedarf (BSB<sub>5</sub>):– 5 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel *Chemischer Sauerstoffbedarf (CSB):*– 35 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel– 70 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel für Anlagen, die vor dem 1.1.1997 in Betrieb genommen wurden Anstelle des CSB-Wertes kann die Überwachung anhand des TOC-Wertes (Totaler organischer Kohlenstoff) <br>erfolgen, wenn die Korrelation zwischen CSB und TOC gegeben und nachgewiesen ist. *Gesamte ungelöste Stoffe:*– 4,5 Kilogramm pro Tonne Produktion an <br>lufttrockenem Zellstoff im Monatsmittel <br>8,0 Kilogramm pro Tonne Produktion an luft-<br>trockenem Zellstoff im Monatsmittel ab 1.1.2000 für <br>Anlagen, die vor dem 1.1.1997 in Betrieb genommen wurden und die ihre Produktionskapazität nach dem 1.1.1997 um nicht mehr als 50 Prozent erhöhen *Adsorbierbare organische Halogenverbindungen (AOX), für Betriebe, die nicht ausschliesslich chlorfrei**<br>ge**bleichten Zellstoff herstellen:*– 0,5 Kilogramm pro Tonne Produktion an gebleichtem lufttrockenem Zellstoff im Monatsmittel *Molekulares Chlorverhältnis:*– weniger als 0,05 bis 0,1, je nach Zellstoffsorte |
 
 ### 36 Versorgungs- und Entsorgungsbetriebe
 
@@ -1564,8 +1564,8 @@ Für Anlagen, die vor dem 1.1.1993 in Betrieb genommen worden sind, legt die Beh
 | 2 | Kehrichtverbrennungs-<br>anlagen | Blei (Pb): <br>– 0,1 mg/l Pb<sup>1</sup> *Cadmium (Cd):*<br>– 0,05 mg/l Cd<sup>1</sup> *Chrom (gesamt Cr):*<br>– 0,1 mg/l Cr<sup>1</sup> *Kupfer (Cu):*<br>– 0,1 mg/l Cu<sup>1</sup> *Nickel (Ni):*<br>– 0,1 mg/l Ni<sup>1</sup> *Zink (Zn):*<br>– 0,1 mg/l Zn<sup>1</sup> *Quecksilber (Hg):*<br>– 0,001 mg/l Hg<sup>1</sup> *Gelöster organischer* *Kohlenstoff (DOC):*<br>– 10 mg/l DOC<sup>1</sup> | Blei (Pb): <br>– 0,1 mg/l Pb<sup>1</sup> *Cadmium (Cd):*<br>– 0,05 mg/l Cd<sup>1</sup> *Chrom (gesamt Cr):*<br>– 0,1 mg/l Cr<sup>1</sup> *Kupfer (Cu):*<br>– 0,1 mg/l Cu<sup>1</sup> *Nickel (Ni):*<br>– 0,1 mg/l Ni<sup>1</sup> *Zink (Zn):*<br>– 0,1 mg/l Zn<sup>1</sup> *Quecksilber (Hg):*<br>– 0,001 mg/l Hg<sup>1</sup> *Sulfat:* Wenn Korrosionsgefahr in der öffentlichen Kanalisation besteht, legt die Behörde einen Wert für die zulässige Sulfatkonzentration im Einzelfall fest. |
 | 3 | Aufbereitung quecksilberhaltiger Abfälle | Quecksilber (Hg):– 0,05 mg/l Hg im <br>Monatsmittel– 0,1 mg/l Hg im Tages-mittel | Quecksilber (Hg):– 0,05 mg/l Hg im <br>Monatsmittel– 0,1 mg/l Hg im Tages-mittel |
 | 4 | Entsilberung von Fixierbädern | *Silber (Ag):* <br>Die Behörde legt die Anforderungen im Einzelfall fest. | Silber (Ag):– 5 mg/l Ag |
-| 5 | Entsilberung von <br>Bleichfixierbädern | Silber (Ag) und Bleichmittelkomponenten: Die Behörde legt die Anforderungen im Einzelfall fest. | Silber (Ag) und Bleichmittelkomponenten:– 5 mg/l Ag<br> *Biologisch schwer abbau**bare Bleichmittelkompo**nenten (insbesondere <br>Fe-EDTA-Komplex und EDTA-Überschuss):*– Die Behörde legt die <br>Anforderungen im <br>Einzelfall fest. |
-| <sup>1</sup>Richtwert für die Festlegung der Anforderungen an die Einleitung durch die Behörde auf Grund der Verhältnisse im Einzelfall. |  |  |  |
+| 5 | Entsilberung von <br>Bleichfixierbädern | Silber (Ag) und Bleichmittelkomponenten: Die Behörde legt die Anforderungen im Einzelfall fest. | Silber (Ag) und Bleichmittelkomponenten:– 5 mg/l Ag<br> *Biologisch schwer abbau**bare Bleichmittelkompo**nenten (insbesondere**<br>Fe-EDTA-Komplex und EDTA-Überschuss):*– Die Behörde legt die <br>Anforderungen im <br>Einzelfall fest. |
+| <sup>1</sup> Richtwert für die Festlegung der Anforderungen an die Einleitung durch die Behörde auf Grund der Verhältnisse im Einzelfall. |  |  |  |
 
 ### 37 Weitere Branchen
 
@@ -1779,7 +1779,7 @@ Die Grundwasserschutzareale werden so ausgeschieden, dass die Standorte der Grun
 
 Werden bei der Bodenbewirtschaftung in den Zuströmbereichen Z<sub>u</sub> und Z<sub>o</sub> wegen der Abschwemmung und Auswaschung von Stoffen wie Pflanzenschutzmitteln oder Düngern Gewässer verunreinigt, so legen die Kantone die zum Schutz des Wassers erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
 
-- a. Verwendungseinschränkungen für Pflanzenschutzmittel und für Dünger, welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 ChemRRV[^115] festlegen;
+- a. Verwendungseinschränkungen für Pflanzenschutzmittel und für Dünger, welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^115] (ChemRRV) festlegen;
 - b. Einschränkung der acker- und gemüsebaulichen Produktionsflächen;
 - c. Einschränkung bei der Kulturwahl, bei der Fruchtfolge und bei Anbauverfahren;
 - d. Verzicht auf Wiesenumbruch im Herbst;
@@ -1813,11 +1813,11 @@ Werden bei der Bodenbewirtschaftung in den Zuströmbereichen Z<sub>u</sub> und Z
 - b. bauliche Eingriffe, die nachteilige Auswirkungen auf die Hydrodynamik des Grundwassers haben;
 - c. Versickerung von Abwasser, ausgenommen die Versickerung von nicht verschmutztem Abwasser (Art. 3 Abs. 3) über eine biologisch aktive Bodenschicht sowie von verschmutztem kommunalem Abwasser aus Kleinkläranlagen unter Einhaltung der Anforderungen von Artikel 8 Absatz 2, wenn der Aufwand für eine Ableitung des kommunalen Abwassers aus der Schutzzone unverhältnismässig wäre und eine Gefährdung der Trinkwassernutzung ausgeschlossen werden kann;
 - d. nachteilige Verminderungen der schützenden Überdeckung (Boden und Deckschicht);
-- e. Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963[^119] unterstehen; ausgenommen sind Gasleitungen;
+- e. Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963 unterstehen; ausgenommen sind Gasleitungen;
 - f. Kreisläufe, die Wärme dem Untergrund entziehen oder an den Untergrund abgeben;
 - g. erdverlegte Lagerbehälter und Rohrleitungen mit wassergefährdenden Flüssigkeiten;
 - h. Lagerbehälter mit wassergefährdenden Flüssigkeiten mit mehr als 450 l Nutzvolumen je Schutzbauwerk; ausgenommen sind freistehende Lagerbehälter mit Heiz- oder Dieselöl zur Energieversorgung von Gebäuden oder Betrieben für längstens zwei Jahre; das gesamte Nutzvolumen darf höchstens 30 m<sup>3</sup> je Schutzbauwerk betragen;
-- i. Betriebsanlagen mit wassergefährdenden Flüssigkeiten mit mehr als 2000 l Nutzvolumen; ausgenommen sind Anlagen die gemäss Artikel 7 Absatz 2 der Schwachstromverordnung vom 30. März 1994[^120] oder Artikel 7 Absatz 2 der Starkstromverordnung vom 30. März 1994[^121] in der Zone S3 zugelassen sind.
+- i. Betriebsanlagen mit wassergefährdenden Flüssigkeiten mit mehr als 2000 l Nutzvolumen; ausgenommen sind Anlagen die gemäss Artikel 7 Absatz 2 der Schwachstromverordnung vom 30. März 1994 oder Artikel 7 Absatz 2 der Starkstromverordnung vom 30. März 1994 in der Zone S3 zugelassen sind.
 
 <sup>2</sup> Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern gelten die Anhänge 2.4 Ziffer 1, 2.5 und 2.6 ChemRRV.
 
@@ -1905,14 +1905,14 @@ Anhang 5
 
 Es werden aufgehoben:
 
-- a. die Allgemeine Gewässerschutzverordnung vom 19. Juni 1972[^122];
-- b. die Verordnung vom 8. Dezember 1975[^123] über Abwassereinleitungen;
-- c. die Verordnung vom 22. Oktober 1981[^124] über die Zonenkarten für den Gewässerschutz;
-- d. das Reglement vom 9. August 1972[^125] für die Eidgenössische Gewässerschutzkommission.
+- a. die Allgemeine Gewässerschutzverordnung vom 19. Juni 1972[^119];
+- b. die Verordnung vom 8. Dezember 1975[^120] über Abwassereinleitungen;
+- c. die Verordnung vom 22. Oktober 1981[^121] über die Zonenkarten für den Gewässerschutz;
+- d. das Reglement vom 9. August 1972[^122] für die Eidgenössische Gewässerschutzkommission.
 
 ## 2.–5.
 
-...[^126]
+…[^123]
 
 [^1]: SR 814.20
 [^2]: Fassung gemäss Ziff. I der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
@@ -1924,7 +1924,7 @@ Es werden aufgehoben:
 [^8]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4791).
 [^9]: SR 814.12
 [^10]: SR 814.012
-[^11]: SR 531.32
+[^11]: [AS 1991 2517, 2017 3179 Ziff. I 2. AS 2020 3671 Art. 15]. Siehe heute: die V vom 19. Aug. 2020 (SR 531.32).
 [^12]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4791).
 [^13]: Fassung gemäss Anhang Ziff. 1 der V vom 26. März 2003, in Kraft seit 1. Okt. 2006 (AS 2003 940).
 [^14]: Aufgehoben durch Anhang Ziff. 1 der V vom 26. März 2003, mit Wirkung seit 1. Okt. 2006 (AS 2003 940).
@@ -1968,7 +1968,7 @@ Es werden aufgehoben:
 [^52]: SR 910.91
 [^53]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
 [^54]: SR 910.13
-[^55]: Fassung gemäss Anhang 9 Ziff. 2 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^55]: Fassung gemäss Ziff. IV der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 737).
 [^56]: Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2585).
 [^57]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015 (AS 2015 4791). Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2585).
 [^58]: SR 700.1
@@ -2032,11 +2032,8 @@ Es werden aufgehoben:
 [^116]: SR 746.1
 [^117]: SR 734.1
 [^118]: SR 734.2
-[^119]: SR 746.1
-[^120]: SR 734.1
-[^121]: SR 734.2
-[^122]: [AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6, 1993 3022 Ziff. I, II]
-[^123]: [AS 1975 2403, 1989 2048, 1993 3022 Ziff. IV 5]
-[^124]: [AS 1981 1738]
-[^125]: [AS 1972 1708]
-[^126]: Die Änderungen können unter AS 1998 2863 konsultiert werden.
+[^119]: [AS 1972 967; 1980 48; 1986 1254 Ziff. II 2; 1991 370 Anhang Ziff. 6; 1993 3022 Ziff. I und II]
+[^120]: [AS 1975 2403; 1989 2048; 1993 3022 Ziff. IV 5]
+[^121]: [AS 1981 1738]
+[^122]: [AS 1972 1708]
+[^123]: Die Änderungen können unter AS 1998 2863 konsultiert werden.

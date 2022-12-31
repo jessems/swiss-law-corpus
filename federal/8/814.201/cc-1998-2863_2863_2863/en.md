@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Waters Protection Ordinance of 28 October 1998 (WPO)"
 short: "WPO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20210101-en-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Waters Protection Ordinance
 
 (WPO)
 
-of 28 October 1998 (Status as of 1 January 2021)
+of 28 October 1998 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -165,7 +165,7 @@ They shall set additional or stricter requirementsif by discharge of waste water
 
 They may apply less stringent requirements if:
 
-- a. by reducing the amounts of waste water discharged, fewer potential water pollutants are discharged even though the concentrations allowed are higher; or
+- a. by reducing the amounts of waste water discharged, fewer potential water pollutants are discharged even though the concentrations allowed are higher;
 - b. the environment as a whole will be less impaired by the discharge of non-recyclable substances in industrial waste water than by another disposal method**,**and in the case of waste water from the central waste water treatment plant**,** requirements on discharge into a body of water are met; or
 - c. this is appropriate for the operation of the waste water treatment plant.
 
@@ -611,6 +611,7 @@ The width of the space provided for waters calculated in accordance with paragra
 Provided protection against flooding is guaranteed, the width of the space provided for waters may be adapted:
 
 - a. to the structural conditions in densely built-up areas;
+
 - b.
   to the topographic conditions on stretches of waters:
   - 1. in which the waters largely fill the valley floor, and
@@ -662,9 +663,9 @@ In the space provided for waters, only fixed installations serving the public in
 
 <sup>2</sup> The continued existence of installations and permanent crops in terms of Article 22 paragraph 1 letters a–c, e and g–i of the Agricultural Terms Ordinance of 7 December 1998[^52] in the space provided for waters that are lawfully constructed and useable as intended is in principle protected.[^53]
 
-<sup>3</sup> No fertilisers and plant health products may be used in the space provided for waters. Individual treatments of problem plants are permitted outside a 3-metre wide strip along the bank where these cannot be controlled mechanically at a reasonable cost.
+<sup>3</sup> No fertilisers and plant health products may be used in the space provided for waters. Individual treatments of problem plants are permitted outside a 3-metre-wide strip along the bank where these cannot be controlled mechanically at a reasonable cost.
 
-<sup>4</sup> The space provided for waters may be used for agricultural purposes if it is used in accordance with the requirements of the Direct Payments Ordinance of 23 October 2013[^54] as straw fields, hedgerows, field or riparian woodland, riparian meadow along watercourses, extensively used meadow, extensively used pasture ground or wooded pasture ground. These requirements also apply to the use of areas outside the agricultural land in use.[^55]
+<sup>4</sup> The space provided for waters may be used for agricultural purposes if it is used in accordance with the requirements of the Direct Payments Ordinance of 23 October 2013[^54] as straw fields, hedgerows, field or riparian woodland, riparian meadow, extensively used meadow, extensively used pasture ground or wooded pasture ground. These requirements also apply to the use of areas outside the agricultural land in use.[^55]
 
 <sup>4bis</sup> If in the case of roads and paths with a base layer or railway lines that run alongside waters the space provided for waters on the land side extends only a few metres beyond the transport infrastructure, the authority may authorise exceptions from the management restrictions in paragraphs 3 and 4 for the part on the land side provided no fertilisers or plant health products can enter the water.[^56]
 
@@ -1194,7 +1195,8 @@ Annex 1
 
 - a. the temperature conditions are near-natural;
 - b. the water, suspended matter and sediments contain no persistent synthetic substances;
-- c. other potential water pollutants which could enter the water as a result of human activities,
+- c.
+  other potential water pollutants which could enter the water as a result of human activities:
   - – do not accumulate in the plants, animals, micro-organisms, suspended matter or sediments,
   - – do not have any harmful effects on the communities of plants, animals and micro-organisms and on the use of the water,
   - – do not cause an unnaturally high production of bio-mass,
@@ -1219,7 +1221,7 @@ Annex 1
   other potential water pollutants which could enter the water as a result of human activities:
   - – do not accumulate in the biotic community or in the inert matter of the aquifer,
   - – occur in concentrations that are within the range of natural concentrations where these are already present in natural state groundwater,
-  - – do not occur in groundwater where they are not present naturally
+  - – do not occur in groundwater where they are not present naturally,
   - – have no harmful effects on the use of the groundwater.
 
 Annex 2
@@ -1492,7 +1494,7 @@ Annex 3.2
 |---|---|---|---|
 | 1 | pH | 6.5 to 9.0 | 6.5 to 9.0; divergences are admissible if there is sufficient mixing with other waste waters in the sewers. |
 | 2 | Temperature | At most 30 °C. The authorities may allow minor short-term excesses in summertime. | At most 60 °C. The temperature in the sewer system must not exceed 40 °C after mixing. |
-| 3 | Transparency *(Sne**l**len method)* | 30 cm | – |
+| 3 | Transparency *(Snellen method)* | 30 cm | – |
 | 4 | Total suspended solids | 20 mg/l | – |
 | 5 | Arsenic*(As)* | 0.1 mg/l As (total) | 0.1 mg/l As (total) |
 | 6 | Lead *(Pb)* | 0.5 mg/l Pb (total) | 0.5 mg/l Pb (total) |
@@ -1549,7 +1551,7 @@ For plants that were commissioned before 1 January 1993, the authorities shall s
 
 | No. | Sector/process | Parameter/requirements on discharge into waters | Parameter/requirements on discharge into public sewers |
 |---|---|---|---|
-| 1 | Production of paper or cardboard | Total suspended solids:– 1 kg per tonne production of paper or cardboard (daily average) or 50 mg/l (daily average) *Chemical oxygen demand (COD)/dissolved organic ca**r**bon (DOC):*– according to type of paper: 2,5–5 kg COD per tonne production of paper or cardboard (daily average) or 1,5–2,5 kg DOC per tonne production of paper or cardboard (daily average) *Biochemical oxygen demand (BOD**<sub>5</sub>**):*– according to type of paper: 0.5–1 kg per tonne production of paper or cardboard (daily average); in justified cases the authorities may instead of the above-mentioned requirement admit a value of 25 mg/l BOD<sub>5</sub> (daily average). | The authorities set the requirements from case to case |
+| 1 | Production of paper or cardboard | Total suspended solids:– 1 kg per tonne production of paper or cardboard (daily average) or 50 mg/l (daily average) *Chemical oxygen demand (COD)/dissolved organic carbon (DOC):*– according to type of paper: 2,5–5 kg COD per tonne production of paper or cardboard (daily average) or 1,5–2,5 kg DOC per tonne production of paper or cardboard (daily average) *Biochemical oxygen demand (BOD**<sub>5</sub>**):*– according to type of paper: 0.5–1 kg per tonne production of paper or cardboard (daily average); in justified cases the authorities may instead of the above-mentioned requirement admit a value of 25 mg/l BOD<sub>5</sub> (daily average). | The authorities set the requirements from case to case |
 
 | No. | Sector/process | Parameter/requirements on discharge into waters |
 |---|---|---|
@@ -1563,7 +1565,7 @@ For plants that were commissioned before 1 January 1993, the authorities shall s
 | 2 | Waste incineration plants | Antimony (Sb):– 0.1 mg/l Sb<sup>a</sup> *Arsenic (As):*– 0.1 mg/l As<sup>a</sup> *Lead (Pb):*– 0.1 mg/l Pb<sup>a</sup> *Cadmium (Cd):*– 0.05 mg/l Cd<sup>a</sup> *Chromium (total Cr):*– 0.1 mg/l Cr<sup>a</sup> *Copper (Cu):*– 0.1 mg/l *(*Cu)<sup>a</sup> *Nickel (Ni):*– 0.1 mg/l Ni<sup>a</sup> *Zinc (Zn):*– 0.1 mg/l Zn<sup>a</sup> *Mercury (Hg):*– 0.001 mg/l Hg<sup>a</sup> Dissolved organic carbon (DOC):– 10 mg/l DOC | Antimony (Sb):– 0.1 mg/l Sb<sup>a</sup> *Arsenic (As):*– 0.1 mg/l As<sup>a</sup> *Lead (Pb):*– 0.1 mg/l Pb<sup>a</sup> *Cadmium (Cd):*– 0.05 mg/l Cd<sup>a</sup> *Chromium (total cr):*– 0.1 mg/l Cr<sup>a</sup> *Copper (Cu):*– 0.1 mg/l Cu<sup>a</sup> *Nickel (Ni):*– 0.1 mg/l Ni<sup>a</sup> *Zinc (Zn):*– 0.1 mg/l Zn<sup>a</sup> *Mercury (Hg):*– 0.001 mg/l Hg<sup>a</sup> Sulphate: If there is a risk of corrosion in the public sewers, the authorities shall specify a value for admissible sulphate concentrations in each individual case. |
 | 3 | Processing wastes containing mercury | Mercury (Hg):– 0.05 mg/l Hg in monthly average– 0.1 mg/l Hg in daily average | Mercury (Hg):– 0.05 mg/l Hg in monthly average– 0.1 mg/l Hg in daily average |
 | 4 | Desilverisation of fixative baths | Silver (Ag): The authorities set the requirements from case to case. | Silver (Ag):– 5 mg/l Ag |
-| 5 | Desilverisation of bleach- hardeners | Silver (Ag) and bleaching agents: The authorities shall apply the requirements in each individual case. | Silver (Ag) and bleaching agents:– 5 mg/l Ag *Poorly biodegradable bleaching agents (esp**e**cially Fe-EDTA -complex and EDTA-surplus):*– the authorities set the requirements from case to case. |
+| 5 | Desilverisation of bleach- hardeners | Silver (Ag) and bleaching agents: The authorities shall apply the requirements in each individual case. | Silver (Ag) and bleaching agents:– 5 mg/l Ag *Poorly biodegradable bleaching agents (especially Fe-EDTA -complex and EDTA-surplus):*– the authorities set the requirements from case to case. |
 | <sup>a</sup> Guide value for requirements on discharge to be specified by the authorities on a case by case basis depending on the actual conditions. |  |  |  |
 
 ### 37 Other sectors
@@ -1778,7 +1780,7 @@ Groundwater protection areas are demarcated in such a way as to enable the locat
 
 If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</sub> and Z<sub>o</sub> by runoff and leaching of substances such as plant protection products or fertilisers, the cantons shall specify the measures required for waters protection. For example:
 
-- a. restrictions of use for plant protection products and fertilisers specified by the cantons in accordance with Annexes 2.5 number 1.1 paragraph 4 and 2.6 number 3.3.1 paragraph 3 ORRChem[^115];
+- a. restrictions of use for plant protection products and fertilisers specified by the cantons in accordance with Annexes 2.5 number 1.1 paragraph 4 and 2.6 number 3.3.1 paragraph 3 of the Chemicals Risk Reduction Ordinance of 18 May 2005[^115] (ORRChem);
 - b. limiting the areas for production of large crops and vegetables;
 - c. limiting crop selection and rotation as well as farming techniques;
 - d. refraining from ploughing grasslands in autumn;
@@ -1812,11 +1814,11 @@ If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</s
 - b. building activities that have detrimental effects on the hydrodynamics of the groundwater;
 - c. infiltration of waste water, with the exception of the infiltration of non-polluted waste water (Art. 3 para. 3) through a biologically active layer of soil and of polluted communal waste water from small treatment plants in compliance with the requirements of Article 8 paragraph 2, if the cost of discharging the communal waste water from the protection zone would disproportionate and a risk to drinking water sources can be excluded;
 - d. substantial reductions in the protective covering (soil and protective layer);
-- e. pipelines subject to the Pipelines Act of 4 October 1963[^119]; exempted therefrom are gas pipelines;
+- e. pipelines subject to the Pipelines Act of 4 October 1963; exempted therefrom are gas pipelines;
 - f. circuits that remove heat from or add heat to the subsoil;
 - g. underground storage tanks and pipes containing liquids which may pollute water;
 - h. storage tanks containing liquids which may pollute water with more than 450 l of usable volume in each protective structure; exempted therefrom are free-standing storage tanks with heating oil or diesel that supply energy to buildings or facilities for no more than two years; the total usable volume may amount to a maximum of 30 m<sup>3</sup> for each protective structure;
-- i. operating plants containing liquids which may pollute water with more than 2000 l of usable volume; exempted therefrom are plants that are permitted in Zone S3 under Article 7 paragraph 2 of the Low Current Installations Ordinance of 30 March 1994[^120] or Article 7 paragraph 2 of the Heavy Current Installations Ordinance of 30 March 1994[^121].
+- i. operating plants containing liquids which may pollute water with more than 2000 l of usable volume; exempted therefrom are plants that are permitted in Zone S3 under Article 7 paragraph 2 of the Low Current Installations Ordinance of 30 March 1994 or Article 7 paragraph 2 of the Heavy Current Installations Ordinance of 30 March 1994.
 
 <sup>2</sup> The application of plant protection substances, wood protection substances, as well as fertilisers and similar products, is governed by Annexes 2.4 numbers 1, 2.5 and 2.6 ORRChem.
 
@@ -1904,14 +1906,14 @@ Annex 5
 
 The following are repealed:
 
-- a. General Water Protection Ordinance of 19 June 1972[^122];
-- b. Ordinance of 8 December 1975[^123] on Waste Water Discharge;
-- c. Ordinance of 22 October 1981[^124] on Zone Surveys for Protection of Bodies of Water;
-- d. Regulations of 9 August 1972[^125] of the Federal Water Protection Commission.
+- a. General Water Protection Ordinance of 19 June 1972[^119];
+- b. Ordinance of 8 December 1975[^120] on Waste Water Discharge;
+- c. Ordinance of 22 October 1981[^121] on Zone Surveys for Protection of Bodies of Water;
+- d. Regulations of 9 August 1972[^122] of the Federal Water Protection Commission.
 
 ## 2.-5.
 
-...[^126]
+...[^123]
 
 [^1]: SR 814.20
 [^2]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
@@ -1923,7 +1925,7 @@ The following are repealed:
 [^8]: Repealed by No I of the O of 4 Nov. 2015, with effect from 1 Jan. 2016 (AS 2015 4791).
 [^9]: SR 814.12
 [^10]: SR 814.012
-[^11]: SR 531.32
+[^11]: [AS 1991 2517, 2017 3179 No I 2. AS 2020 3671 Art. 15]. See now: the O of 19 Aug. 2020 (SR 531.32)
 [^12]: Repealed by No I of the O of 4 Nov. 2015, with effect from 1 Jan. 2016 (AS 2015 4791).
 [^13]: Amended by Annex No 1 of the O of 26 March 2003, in force since 1 Oct. 2006 (AS 2003 940).
 [^14]: Repealed by Annex No 1 of the O of 26 March 2003, with effect from 1 Oct. 2006 (AS 2003 940).
@@ -1967,7 +1969,7 @@ The following are repealed:
 [^52]: SR 910.91
 [^53]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
 [^54]: SR 910.13
-[^55]: Amended by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^55]: Amended by No IV of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 737).
 [^56]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^57]: Inserted by No I of the O of 4 Nov. 2015 (AS 2015 4791). Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^58]: SR 700.1
@@ -1993,7 +1995,7 @@ The following are repealed:
 [^78]: SR 814.01
 [^79]: SR 822.11
 [^80]: SR 832.20
-[^81]: Standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^81]: Standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^82]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
 [^83]: Inserted by Annex 2 No 7 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
 [^84]: SR 510.620
@@ -2031,11 +2033,8 @@ The following are repealed:
 [^116]: SR 746.1
 [^117]: SR 734.1
 [^118]: SR 734.2
-[^119]: SR 746.1
-[^120]: SR 734.1
-[^121]: SR 734.2
-[^122]: [AS 1972 967, 1980 48, 1986 1254 No II 2, 1991 370 Annex No 6, 1993 3022 No I, II]
-[^123]: [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
-[^124]: [AS 1981 1738]
-[^125]: [AS 1972 1708]
-[^126]: The amendments may be consulted under AS 1998 2863.
+[^119]: [AS 1972 967, 1980 48, 1986 1254 No II 2, 1991 370 Annex No 6, 1993 3022 No I, II]
+[^120]: [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
+[^121]: [AS 1981 1738]
+[^122]: [AS 1972 1708]
+[^123]: The amendments may be consulted under AS 1998 2863.
