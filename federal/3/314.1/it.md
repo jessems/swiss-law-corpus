@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Legge del 18 marzo 2016 sulle multe disciplinari (LMD)"
 short: "LMD"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle multe disciplinari
 
 (LMD)
 
-del 18 marzo 2016 (Stato 1° gennaio 2022)
+del 18 marzo 2016 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -44,7 +44,7 @@ decreta:
   - 10. legge del 3 ottobre 1951[^12] sugli stupefacenti (LStup),
   - 11. legge del 7 ottobre 1983[^13] sulla protezione dell’ambiente,
   - 12. legge del 20 giugno 2014[^14] sulle derrate alimentari,
-  - 12*a*.[^15] legge del 28 settembre 2012<sup>16</sup><sup></sup>sulle epidemie,
+  - 12*a*.[^15] ...
   - 13. legge federale del 3 ottobre 2008[^16] concernente la protezione contro il fumo passivo,
   - 14. legge forestale del 4 ottobre 1991[^17],
   - 15. legge del 20 giugno 1986[^18] sulla caccia,

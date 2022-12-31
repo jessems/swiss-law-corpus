@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Ordnungsbussengesetz vom 18. März 2016 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussengesetz
 
 (OBG)
 
-vom 18. März 2016 (Stand am 1. Januar 2022)
+vom 18. März 2016 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -44,17 +44,17 @@ Mit Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren
   - 10. Betäubungsmittelgesetz vom 3. Oktober 1951[^12] (BetmG),
   - 11. Umweltschutzgesetz vom 7. Oktober 1983[^13],
   - 12.[^14] Lebensmittelgesetz vom 20. Juni 2014[^15],
-  - 12*a*.[^16] Epidemiengesetz vom 28. September 2012[^17],
-  - 13. Bundesgesetz vom 3. Oktober 2008[^18] zum Schutz vor Passivrauchen,
-  - 14. Waldgesetz vom 4. Oktober 1991[^19],
-  - 15. Jagdgesetz vom 20. Juni 1986[^20],
-  - 16. Bundesgesetz vom 21. Juni 1991[^21] über die Fischerei,
-  - 17. Bundesgesetz vom 23. März 2001[^22] über das Gewerbe der Reisenden; oder
-- b. in einer Verordnung aufgeführt ist, die sich auf ein Gesetz nach Buchstabe a Ziffern 1–9 und 11–17 stützt; ….[^23]
+  - 12*a*.[^16] …
+  - 13. Bundesgesetz vom 3. Oktober 2008[^17] zum Schutz vor Passivrauchen,
+  - 14. Waldgesetz vom 4. Oktober 1991[^18],
+  - 15. Jagdgesetz vom 20. Juni 1986[^19],
+  - 16. Bundesgesetz vom 21. Juni 1991[^20] über die Fischerei,
+  - 17. Bundesgesetz vom 23. März 2001[^21] über das Gewerbe der Reisenden; oder
+- b. in einer Verordnung aufgeführt ist, die sich auf ein Gesetz nach Buchstabe a Ziffern 1–9 und 11–17 stützt; ….[^22]
 
 <sup>2</sup> Das Ordnungsbussenverfahren ist nur anwendbar, wenn der betreffende Übertretungstatbestand in den Listen nach Artikel 15 aufgeführt ist.
 
-<sup>3</sup> Es ist nicht anwendbar bei Übertretungen, die nach dem Bundesgesetz vom 22. März 1974[^24] über das Verwaltungsstrafrecht verfolgt und beurteilt werden.
+<sup>3</sup> Es ist nicht anwendbar bei Übertretungen, die nach dem Bundesgesetz vom 22. März 1974[^23] über das Verwaltungsstrafrecht verfolgt und beurteilt werden.
 
 <sup>4</sup> Die Ordnungsbusse beträgt höchstens 300 Franken.
 
@@ -64,7 +64,7 @@ Mit Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren
 
 <sup>1</sup> Ordnungsbussen werden erhoben von Polizeiorganen und Behörden, die für den Vollzug der Gesetze nach Artikel 1 Absatz 1 Buchstabe a und der gestützt darauf erlassenen Verordnungen zuständig sind. Die Kantone bezeichnen die zur Erhebung von Ordnungsbussen zuständigen Organe.
 
-<sup>2</sup> Soweit das Bundesrecht dem Bundesamt für Zoll und Grenzsicherheit (BAZG) Kontrollkompetenzen in den Bereichen nach Artikel 1 Absatz 1 Buchstabe a zuweist, ist das BAZG ermächtigt, bei Widerhandlungen Ordnungsbussen zu erheben. Es überweist die Sache an die zuständige Strafverfolgungsbehörde, wenn die Ordnungsbusse nicht sofort bezahlt wird.[^25]
+<sup>2</sup> Soweit das Bundesrecht dem Bundesamt für Zoll und Grenzsicherheit (BAZG) Kontrollkompetenzen in den Bereichen nach Artikel 1 Absatz 1 Buchstabe a zuweist, ist das BAZG ermächtigt, bei Widerhandlungen Ordnungsbussen zu erheben. Es überweist die Sache an die zuständige Strafverfolgungsbehörde, wenn die Ordnungsbusse nicht sofort bezahlt wird.[^24]
 
 <sup>3</sup> Die Vertreterin oder der Vertreter des zuständigen Organs muss sich gegenüber der beschuldigten Person entsprechend ausweisen.
 
@@ -72,13 +72,13 @@ Mit Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren
 
 <sup>1</sup> Das Ordnungsbussenverfahren ist anwendbar, wenn die Vertreterin oder der Vertreter des zuständigen Organs die Widerhandlung selbst festgestellt hat.
 
-<sup>2</sup> Es ist auch anwendbar, wenn es sich um eine Widerhandlung gegen das SVG[^26] und die gestützt darauf erlassenen Verordnungen handelt, die durch eine automatische Überwachungsanlage festgestellt wird, welche die Anforderungen des Messgesetzes vom 17. Juni 2011[^27] erfüllt.
+<sup>2</sup> Es ist auch anwendbar, wenn es sich um eine Widerhandlung gegen das SVG[^25] und die gestützt darauf erlassenen Verordnungen handelt, die durch eine automatische Überwachungsanlage festgestellt wird, welche die Anforderungen des Messgesetzes vom 17. Juni 2011[^26] erfüllt.
 
 ###### Art. 4 Ausnahmen
 
 <sup>1</sup> Dieses Gesetz findet keine Anwendung, wenn die Widerhandlung von einer Person begangen wird, die zum Zeitpunkt der Tat das 15. Altersjahr nicht vollendet hat; vorbehalten bleibt Absatz 2.
 
-<sup>2</sup> Widerhandlungen gegen das BetmG[^28] werden nicht im Ordnungsbussenverfahren geahndet, wenn sie von einer Person begangen werden, die zum Zeitpunkt der Tat das 18. Altersjahr nicht vollendet hat.
+<sup>2</sup> Widerhandlungen gegen das BetmG[^27] werden nicht im Ordnungsbussenverfahren geahndet, wenn sie von einer Person begangen werden, die zum Zeitpunkt der Tat das 18. Altersjahr nicht vollendet hat.
 
 <sup>3</sup>
 
@@ -87,7 +87,7 @@ Widerhandlungen werden zudem nicht im Ordnungsbussenverfahren geahndet, wenn:
 - a. die beschuldigte Person anlässlich der Widerhandlung jemanden gefährdet oder verletzt oder Schaden verursacht hat;
 - b. der beschuldigten Person zusätzlich eine Widerhandlung vorgeworfen wird, die nicht in einer nach Artikel 15 erstellten Liste aufgeführt ist;
 - c. die beschuldigte Person das Ordnungsbussenverfahren für eine oder mehrere ihr vorgeworfenen Widerhandlungen ablehnt;
-- d. Verfahrenshandlungen nach der Strafprozessordnung[^29] erforderlich sind, die in diesem Gesetz nicht genannt sind.
+- d. Verfahrenshandlungen nach der Strafprozessordnung[^28] erforderlich sind, die in diesem Gesetz nicht genannt sind.
 
 ###### Art. 5 Konkurrenz
 
@@ -111,7 +111,7 @@ Widerhandlungen werden zudem nicht im Ordnungsbussenverfahren geahndet, wenn:
 
 ###### Art. 7 Haftung der Fahrzeughalterin oder des Fahrzeughalters
 
-<sup>1</sup> Wird die Fahrzeugführerin oder der Fahrzeugführer nicht anlässlich der Widerhandlung gegen das SVG[^30], die gestützt darauf erlassenen Verordnungen oder das NSAG[^31] angetroffen oder angehalten, so wird die Busse der im Fahrzeugausweis eingetragenen Fahrzeughalterin oder dem im Fahrzeugausweis eingetragenen Fahrzeughalter auferlegt.
+<sup>1</sup> Wird die Fahrzeugführerin oder der Fahrzeugführer nicht anlässlich der Widerhandlung gegen das SVG[^29], die gestützt darauf erlassenen Verordnungen oder das NSAG[^30] angetroffen oder angehalten, so wird die Busse der im Fahrzeugausweis eingetragenen Fahrzeughalterin oder dem im Fahrzeugausweis eingetragenen Fahrzeughalter auferlegt.
 
 <sup>2</sup> Der Halterin oder dem Halter wird die Busse schriftlich eröffnet. Sie oder er kann sie innerhalb von 30 Tagen bezahlen.
 
@@ -123,7 +123,7 @@ Widerhandlungen werden zudem nicht im Ordnungsbussenverfahren geahndet, wenn:
 
 ###### Art. 8 Sicherstellung und Einziehung
 
-<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Artikeln 69 und 70 des Strafgesetzbuches[^32] einzuziehen sind, sichergestellt.
+<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Artikeln 69 und 70 des Strafgesetzbuches[^31] einzuziehen sind, sichergestellt.
 
 <sup>2</sup> Die sichergestellten Gegenstände und Vermögenswerte gelten mit der Bezahlung der Busse als eingezogen.
 
@@ -177,7 +177,7 @@ Im Ordnungsbussenverfahren werden keine Kosten erhoben.
 
 <sup>1</sup> Die Vertreterin oder der Vertreter des zuständigen Organs hat der beschuldigten Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
 
-<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^33].
+<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^32].
 
 ###### Art. 14 Ordnungsbusse im ordentlichen Strafverfahren
 
@@ -193,11 +193,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 17 Koordinationsbestimmung
 
-Mit Inkrafttreten des Lebensmittelgesetzes vom 20. Juni 2014[^34] lautet die nachfolgende Bestimmung wie folgt:
-
-Art. 1 Abs. 1 Bst. a Ziff. 12
-
-…[^35]
+…[^33]
 
 ###### Art. 18 Referendum und Inkrafttreten
 
@@ -205,7 +201,7 @@ Art. 1 Abs. 1 Bst. a Ziff. 12
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2020[^36]
+Datum des Inkrafttretens: 1. Januar 2020[^34]
 
 Anhang
 
@@ -215,13 +211,13 @@ Anhang
 
 I
 
-Das Ordnungsbussengesetz vom 24. Juni 1970[^37] wird aufgehoben.
+Das Ordnungsbussengesetz vom 24. Juni 1970[^35] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^38]
+…[^36]
 
 [^1]: SR 101
 [^2]: BBl 2015 959
@@ -239,25 +235,23 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^14]: Fassung gemäss Art. 17.
 [^15]: SR 817.0
 [^16]: Eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2022 (AS 2020 5821; 2021 878 Ziff. III 2; BBl 2020 8819; 2021 2515).
-[^17]: SR 818.101
-[^18]: SR 818.31
-[^19]: SR 921.0
-[^20]: SR 922.0
-[^21]: SR 923.0
-[^22]: SR 943.1
-[^23]: Zweiter Teilsatz eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^24]: SR 313.0
-[^25]: Fassung gemäss Ziff. I 7 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^26]: SR 741.01
-[^27]: SR 941.20
-[^28]: SR 812.121
-[^29]: SR 312.0
-[^30]: SR 741.01
-[^31]: SR 741.71
-[^32]: SR 311.0
-[^33]: SR 741.71
-[^34]: SR 817.0; BBl 2014 5079
-[^35]: Text eingefügt hiervor.
-[^36]: V vom 16. Jan. 2019 (AS 2019 527)
-[^37]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
-[^38]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
+[^17]: SR 818.31
+[^18]: SR 921.0
+[^19]: SR 922.0
+[^20]: SR 923.0
+[^21]: SR 943.1
+[^22]: Zweiter Teilsatz eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^23]: SR 313.0
+[^24]: Fassung gemäss Ziff. I 7 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^25]: SR 741.01
+[^26]: SR 941.20
+[^27]: SR 812.121
+[^28]: SR 312.0
+[^29]: SR 741.01
+[^30]: SR 741.71
+[^31]: SR 311.0
+[^32]: SR 741.71
+[^33]: Text eingefügt hiervor.
+[^34]: V vom 16. Jan. 2019 (AS 2019 527)
+[^35]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
+[^36]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
