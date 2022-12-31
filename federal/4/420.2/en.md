@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Federal Act of 17 June 2016 on the Swiss Innovation Agency (Innosuisse Act, SIAA)"
 short: "SIAA"
 lang: "en"
-version: "2022-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/en/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-en-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2016-712-20230101-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Swiss Innovation<br>Agency
 
 (Innosuisse Act, SIAA)
 
-of 17 June 2016 (Status as of 15 April 2022)
+of 17 June 2016 (Status as of 1 January 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -52,13 +52,13 @@ decrees:
 
 ###### Art. 3 Tasks
 
-<sup>1</sup> Innosuisse is the Confederation’s funding institution for science-based innovation in all disciplines represented at Swiss higher education research institutions under Article 4, letter c RIPA[^4].
+<sup>1</sup> Innosuisse is the Confederation’s funding institution for science-based innovation in all disciplines represented at Swiss higher education research centres under Article 4, letter c RIPA[^4].
 
-<sup>2</sup> It shall perform the tasks referred to in Article 18 paragraphs 1 and 2 as well as in Articles 19–24 RIPA.
+<sup>2</sup> It shall pursue innovation support activities in accordance with Article 18 paragraphs 1 and 2 as well as in Articles 19–23 RIPA.[^5]
 
 <sup>3</sup> It shall represent the Confederation in international organisations and bodies involved in innovation promotion in accordance with Article 28 paragraph 2, letter c RIPA, insofar as it is authorised to do so by the Federal Council, the Federal Department of Economic Affairs, Education and Research (EAER) or the State Secretariat for Education, Research and Innovation (SERI), and shall take measures and decisions to the extent of the Confederation's participation in these organisations and bodies.
 
-<sup>4</sup> It shall provide, within its area of responsibility, information on national and international programmes and on the submission of applications.
+<sup>4</sup> It shall provide, within its area of responsibility, information on national and international programmes and on the submission of applications. It may work with third parties to develop information offers.[^6]
 
 <sup>5</sup> It shall take part in the preparation of federal legislation on innovation support, when said legislation relates to its tasks under paragraphs 2 and 3.
 
@@ -66,11 +66,9 @@ decrees:
 
 <sup>7</sup> It shall coordinate its activities with regional and cantonal measures, namely to support the establishment and development of science-based companies and to provide advice on knowledge and technology transfer.
 
-###### Art. 4 Cooperation and participation in legal entities
+###### Art. 4[^7] Participation in legal entities
 
-<sup>1</sup> Innosuisse may partner with foreign funding organisations or funding institutions for cross-border innovation projects.
-
-<sup>2</sup> It may participate in non-profit-making legal entities under private or public law if part of the Federal Council's strategic objectives.
+Innosuisse may participate in non-profit-making legal entities under private or public law if part of the Federal Council's strategic objectives.
 
 # Section 3 Structure
 
@@ -87,7 +85,7 @@ The bodies of Innosuisse are:
 
 <sup>1</sup> The Board of Directors is the highest decision-making body. It consists of 5-7 members from science and industry who are specialised in supporting innovation.
 
-<sup>2</sup> The Federal Council elects the Chairman and members of the Board of Directors for a 4–year term of office. It may re-elect the Chairman twice, the other members once. It may dismiss members of the Board of Directors if there are important grounds to do so.
+<sup>2</sup> The Federal Council periodically elects the Chairman and members of the Board of Directors for a 4–year term of office. It may re-elect them. No member of the Board of Directors may remain in office for more than 8 years. The Chairman may not remain in office for more than 12 years, including the amount of time spent as a member of the Board of Directors. The Federal Council may dismiss members of the Board of Directors if there are important grounds to do so.[^8]
 
 <sup>3</sup> Nominees for election to the Board of Directors must disclose their vested interests to the Federal Council.
 
@@ -108,12 +106,12 @@ The bodies of Innosuisse are:
 The Board of Directors shall have the following tasks:
 
 - a. It shall issue the Organisational Regulation.
-- b. Based on the proposal from the Innovation Council, it shall adopt the multiannual programme under Article 45 RIPA[^5].
+- b. Based on the proposal from the Innovation Council, it shall adopt the multiannual programme under Article 45 RIPA[^9].
 - c. It shall ensure implementation of the Federal Council’s strategic objectives and reports annually to the Federal Council on the state of progress towards achievement of these objectives.
 - d. It shall issue a regulation on acceptance and management of third-party funds.
 - e. It shall issue a funding ordinance in accordance with Article 23 and shall submit this regulation for Federal Council approval.
 - f. It shall issue a personnel ordinance and submit this ordinance for Federal Council approval.
-- g. It shall represent Innosuisse as a contracting party within the meaning of Article 32*d* paragraph 2 of the Federal Act of 24 March 2000[^6] on the Personnel of the Swiss Confederation (FPA).
+- g. It shall represent Innosuisse as a contracting party within the meaning of Article 32*d* paragraph 2 of the Federal Act of 24 March 2000[^10] on the Personnel of the Swiss Confederation (FPA).
 - h. It shall decide on the issuance, amendment and termination of the CEO’s employment contract; it shall first seek Federal Council approval when deciding to initiate or terminate employment.
 - i. It shall decide, at the request of the CEO, on the issuance, amendment and termination of the employment contract of the other members of the Executive Committee.
 - j.
@@ -138,9 +136,10 @@ The Board of Directors shall have the following tasks:
 
 It shall carry out the following tasks in particular:
 
-- a. It shall handle day-to-day business and manage the Executive Committee.
-- b. It shall reach decisions pertaining to the matters referred to in Article 3 paragraph 4 above.
-- c. It shall prepare the documentation needed for decision-making by the Innovation Council in relation to the matters referred to in Article 10 paragraph 1 below and shall submit proposals on formal funding eligibility requirements and allocation of available funding; if the Innovation Council disagrees with the Executive Committee’s proposal, then the latter shall seek agreement with the Innovation Council; if no such agreement is reached, the Executive Committee shall submit the differences to the Board of Directors.
+- a. It shall handle day-to-day business and manage the Secretariat.
+- b.[^11] It shall reach decisions pertaining to the matters referred to in Article 3 paragraph 4 of this Act as well as Article 21 paragraph 1 letters b and c and paragraph 3 RIPA[^12].
+- b<sup>bis</sup>.[^13] It shall decide on the admissibility of funding applications in the areas referred to in Article 3 paragraphs 2 and 3; it shall not accept applications that do not meet formal requisites or are obviously unsuited and shall issue an official decision in writing.
+- c. [^14] It shall prepare the documentation needed by the Innovation Council for its decisions under Article 10 paragraph 1 below and shall submit a proposal to the Innovation Council presenting the vetted applications taking available funding into account; if the Innovation Council disagrees with the Executive Committee’s proposal and no agreement is reached, then the Executive Committee shall submit the differences to the Board of Directors.
 - d. It shall issue decisions and sign contracts in accordance with Innovation Council decisions.
 - e. It shall monitor the Innosuisse budget and the status of current and upcoming financial commitments; it shall be responsible for managing finances as well as for reporting on and controlling funded activities.
 - f. It shall assist the Board of Directors and the Innovation Council in preparing their day-to-day activities.
@@ -156,7 +155,7 @@ It shall carry out the following tasks in particular:
 
 <sup>3</sup> The criteria for the election of nominees to the Innovation Council are the person’s performance record in science-based innovation and the relevance of said performance in terms of practical applications for business and society.
 
-<sup>4</sup> Members shall be elected for a four-year term of office. Each member may be re-elected once.
+<sup>4</sup> Members shall be elected for a four-year term of office and may be re-elected. No member of the Innovation Council may remain in office for more than 8 years.[^15]
 
 <sup>5</sup> Nominees for election to the Innovation Council must disclose their vested interests to the Board of Directors.
 
@@ -172,9 +171,9 @@ It shall carry out the following tasks in particular:
 
 The Innovation Council shall have the following tasks:
 
-- a. It shall decide on funding applications in the areas referred to in Article 3 paragraphs 2 and 3 above; if its decisions differ from those proposed by the Executive Committee pursuant to Article 8 paragraph 2 let c, then it shall provide a statement of reasons to the Executive Committee.
+- a.[^16] It shall decide on funding applications in the areas referred to in Article 3 paragraphs 2 and 3 above, provided that this decision has not been assigned to another body; if its decisions differ from those proposed by the Executive Committee pursuant to Article 8 paragraph 2 let c, then it shall provide a statement of reasons to the Executive Committee.
 - b. It shall provide science and innovation-based supervision of implementation of the supported activities referred to in letter a above.
-- c. It shall reach decisions in relation to the selection procedure of service providers under Article 21 paragraph 1 RIPA[^7].
+- c.[^17] It shall select service providers under Articles 20 paragraph 3 and 21 paragraph 2 RIPA[^18].
 - d. It shall devise proposals on funding strategy and funding instruments for the Board of Directors.
 - e. It shall prepare multiannual programmes for the Board of Directors.
 - f. It shall establish implementation provisions for each individual funding instrument in terms of eligible costs for calculation of contributions and application submission requirements.
@@ -203,7 +202,7 @@ The Innovation Council shall have the following tasks:
 
 The members of the Executive Committee and other personnel shall be subject to:
 
-- a. the FPA[^8]; and
+- a. the FPA[^19]; and
 - b. the Implementing Provisions to the FPA, insofar as the Board of Directors does not decide otherwise under paragraph 2 below.
 
 <sup>2</sup> The Board of Directors shall, where necessary, issue additional implementing provisions on employment contracts; said provisions shall require Federal Council approval.
@@ -212,7 +211,7 @@ The members of the Executive Committee and other personnel shall be subject to:
 
 ###### Art. 13 Pension fund
 
-<sup>1</sup> The members of the Executive Committee and other personnel are insured with the Federal Pension Fund (PUBLICA) under Articles 32*a*–32*m* FPA[^9].
+<sup>1</sup> The members of the Executive Committee and other personnel are insured with the Federal Pension Fund (PUBLICA) under Articles 32*a*–32*m* FPA[^20].
 
 <sup>2</sup> Innosuisse is an employer under Article 32*b* paragraph 2 FPA. It is part of PUBLICA. Article 32*d* paragraph 3 FPA shall apply.
 
@@ -222,9 +221,9 @@ The members of the Executive Committee and other personnel shall be subject to:
 
 Innosuisse activities are funded by:
 
-- a. federal contributions (Art. 15);
-- b. third-party funds (Art. 16);
-- c. reclaimed amounts paid under the Federal Act of 5 October 1990[^10] on Financial Assistance and Subsidies.
+- federal contributions (Art. 15);
+- third-party funds (Art. 16);
+- reclaimed amounts paid under the Federal Act of 5 October 1990[^21] on Financial Assistance and Subsidies.
 
 ###### Art. 15 Federal contributions
 
@@ -262,7 +261,9 @@ The Swiss Confederation shall provide Innosuisse with annual contributions to co
 
 <sup>1</sup> Innosuisse may form reserves. Third-party funds referred to in Article 16 paragraph 2 may be allocated to the reserves.
 
-<sup>2</sup> Reserves may not exceed 10 per cent of the respective annual budget. Third-party funds shall not be included in the calculation.
+<sup>2</sup> Reserves may not exceed 15 per cent of the respective annual budget.[^22] Third-party funds shall not be included in the calculation.
+
+<sup>3</sup> The Federal Council may decide that the maximum percentage under paragraph 2 may be exceeded in exceptional cases and for a limited period of time if Innosuisse's off-balance sheet commitments for innovation funding justify this measure.[^23]
 
 ###### Art. 20 Treasury management
 
@@ -280,7 +281,7 @@ The Swiss Confederation shall provide Innosuisse with annual contributions to co
 
 Federal legislation on the following shall remain reserved:
 
-- a. Value-added tax;
+- Value-added tax;
 - b. Withholding tax;
 - c. Stamp duties.
 
@@ -304,9 +305,9 @@ The Board of Directors shall establish the following in the Funding Ordinance:
 
 - a. the funding instruments of Innosuisse;
 - b. the conditions for promotion and support;
-- b<sup>bis</sup>.[^11] …
-- b<sup>ter</sup>.[^12] the criteria for determining the amount of the contributions to be made by start-ups and small and medium-sized enterprises themselves under Article 19 paragraphs 3<sup>bis</sup>[^13] and 3<sup>ter</sup> RIPA;
-- c. the selection procedure for service providers under Article 21 paragraph 1 RIPA[^14];
+- b<sup>bis</sup>.[^24] the cases where contributions may be made to implementing partners in accordance with Article 19 paragraph 1bis RIPA[^25];
+- b<sup>ter</sup>.[^26] the criteria for determining the amount of the contributions to be made by start-ups and small and medium-sized enterprises themselves under Article 19 paragraphs 3<sup>bis</sup>and 3<sup>ter</sup> RIPA;
+- c.[^27] the procedure used to select service providers under Articles 20 paragraph 3 and 21 paragraph 2 RIPA;
 - d. the conditions and terms for granting subsidies to foreign research partners for cross-border innovation projects;
 - e. calculation of funding amounts and terms of payment.
 
@@ -326,7 +327,7 @@ The Board of Directors shall establish the following in the Funding Ordinance:
 
 It shall exercise its supervision in particular through:
 
-- a. election and dismissal of the members of the Board of Directors and its Chairman;
+- election and dismissal of the members of the Board of Directors and its Chairman;
 - b. approval of issuance and termination of the CEO’s employment contract;
 - c. election and dismissal of the Auditing Body;
 - d. approval of the Funding Ordinance;
@@ -356,7 +357,7 @@ The amendment of current legislation is regulated in the Annex.
 
 <sup>5</sup> The transfer of rights, obligations and assets as well as entries in the trade register and other public registers in connection with the establishment of Innosuisse are tax-free and not subject to any fees.
 
-<sup>6</sup> The creation of Innosuisse is not subject to the Federal Act of 3 October 2003[^15] on Mergers, Demergers, Transformations and Transfers of Assets and Liabilities.
+<sup>6</sup> The creation of Innosuisse is not subject to the Federal Act of 3 October 2003[^28] on Mergers, Demergers, Transformations and Transfers of Assets and Liabilities.
 
 ###### Art. 28 Transfer of employment contracts
 
@@ -374,8 +375,8 @@ The amendment of current legislation is regulated in the Annex.
 
 Innosuisse shall be regarded as the employer of reference for pension recipients:
 
-- a. who worked for CTI under previous legislation; and
-- b. whose retirement, widow or disability pensions derived from the PUBLICA occupational pension plan began before this Act came into force.
+- who worked for CTI under previous legislation; and
+- whose retirement, widow or disability pensions derived from the PUBLICA occupational pension plan began before this Act came into force.
 
 <sup>2</sup> Innosuisse shall also be considered as the employer of reference if the disability pension begins after commencement of this Act but the incident causing the disability and corresponding unfitness for work occurred prior to entry into force of this Act.
 
@@ -389,7 +390,7 @@ The EAER may decide to update register entries under Article 27 paragraph 5, tax
 
 <sup>2</sup> The Federal Council shall determine the date when this Act comes into force.
 
-Commencement date:[^16] 1 January 2018 <br>Art. 1 para. 5, 5–13, 18, 20 para. 3, 22–26, 27 para. 2–6 und 28: 1 Jan. 2017
+Commencement date:[^29] 1 January 2018 <br>Art. 1 para. 5, 5–13, 18, 20 paras 3, 22–26, 27 paras 2–6 and 28: 1 Jan. 2017
 
 Annex
 
@@ -399,22 +400,35 @@ Annex
 
 The enactments below are amended as follows:
 
-…[^17]
+…[^30]
 
 [^1]: SR 101
 [^2]: BBl 2015 9487
 [^3]: SR 420.1
 [^4]: SR 420.1
-[^5]: SR 420.1
-[^6]: SR 172.220.1
-[^7]: SR 420.1
-[^8]: SR 172.220.1
-[^9]: SR 172.220.1
-[^10]: SR 616.1
-[^11]: Comes into force on 1 Jan 2023 (AS 2022 221; BBl 2021 480).
-[^12]: Inserted by the annexe of the FA of 17 Dec. 2021 (Changes to Innovation Promotion), in force since 15 April 2022 (AS 2022 221; BBl 2021 480).
-[^13]: Comes into force on 1 Jan 2023 (AS 2022 221; BBl 2021 480).
-[^14]: SR 420.1
-[^15]: SR 221.301
-[^16]: FCD of 16 Nov. 2016.
-[^17]: The amendments may be consulted under AS 2016 4259.
+[^5]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^6]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^7]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^8]: Second and fourth sentences amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^9]: SR 420.1
+[^10]: SR 172.220.1
+[^11]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^12]: SR 420.1
+[^13]: Inserted by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^14]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^15]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^16]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^17]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^18]: SR 420.1
+[^19]: SR 172.220.1
+[^20]: SR 172.220.1
+[^21]: SR 616.1
+[^22]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^23]: Inserted by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^24]: Inserted by the annex of the FA of 17 Dec. 2021 (Changes to Innovation Promotion), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^25]: SR 420.1
+[^26]: Inserted by the annex of the FA of 17 Dec. 2021 (Changes to Innovation Promotion), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^27]: Amended by the Annex to the FA of 17 Dec. 2021 (Changes in the Funding of Innovation), in force since 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^28]: SR 221.301
+[^29]: FCD of 16 Nov. 2016.
+[^30]: The amendments may be consulted under AS 2016 4259..
