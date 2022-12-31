@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordinanza del 17 agosto 2005 sul trasporto aereo (OTrA)"
 short: "OTrA"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20160401/it/xml/fedlex-data-admin-ch-eli-cc-2005-556-20160401-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sul trasporto aereo
 
 (OTrA)
 
-del 17 agosto 2005 (Stato 1° aprile 2016)
+del 17 agosto 2005 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 6*a* e 75 della legge federale del 21 dicembre 1948[^1] sulla<br>navigazione aerea (LNA);<br>in applicazione della Convenzione del 28 maggio 1999[^2] per l’unificazione di alcune norme relative al trasporto aereo internazionale (Convenzione di Montreal)[^3],
+visti gli articoli 6*a* e 75 della legge federale del 21 dicembre 1948[^1] <br>sulla navigazione aerea;<br>in applicazione della Convenzione del 28 maggio 1999[^2] per l’unificazione di alcune norme relative al trasporto aereo internazionale (Convenzione di Montreal)[^3],[^4]
 
 decreta:
 
@@ -36,7 +36,7 @@ Sempre che non si applichi la Convenzione di Montreal, la presente ordinanza si 
 - b. a titolo gratuito da un’impresa di trasporto aereo titolare di un’autorizzazione di esercizio.
 - [tab] <sup>2</sup> Il capoverso 1 si applica anche ai trasporti effettuati dalla Confederazione o da altre persone giuridiche di diritto pubblico. I trasporti interni effettuati dalla Confederazione non rientrano invece sotto la presente ordinanza.
 - [tab] <sup>3</sup> Essa non si applica:
-- a. ai trasporti disciplinati dalla legislazione sul servizio postale, da accordi internazionali sul servizio postale o da accordi speciali conclusi fra La Posta svizzera e le imprese di trasporto aereo;
+- a.[^5] ai trasporti disciplinati dalla legislazione sul servizio postale, da accordi internazionali sul servizio postale o da accordi speciali conclusi fra La Posta svizzera e le imprese di trasporto aereo, ad eccezione dei trasporti di merci pericolose di cui all’articolo 16, compresa la formazione in tale ambito (artt. 16*b* e 16*c*);
 - b. agli alianti da pendio e ai paracaduti.
 
 <sup>4</sup> Ai fini della presente ordinanza il trasporto effettuato da più vettori successivi si presume costituire un unico trasporto qualora le parti lo abbiano considerato come un’unica operazione, indipendentemente dal fatto che sia stato stipulato per mezzo di un unico contratto o per mezzo di più contratti. Il suo carattere internazionale non viene meno per il solo fatto che un contratto o più contratti debbano essere eseguiti integralmente sul territorio di un medesimo Stato.
@@ -62,7 +62,7 @@ Nella presente ordinanza s’intende per:
 
 ###### Art. 4 Condizioni di trasporto
 
-<sup>1</sup> Le condizioni di trasporto delle imprese svizzere di trasporto aereo titolari di una concessione sono soggette all’approvazione dell’Ufficio federale dell’aviazione civile (Ufficio).
+<sup>1</sup> Le condizioni di trasporto delle imprese svizzere di trasporto aereo titolari di una concessione sono soggette all’approvazione dell’Ufficio federale dell’aviazione civile (UFAC).[^6]
 
 <sup>2</sup> Esse sono approvate se non sono in contraddizione con le disposizioni tassative del diritto svizzero e delle convenzioni internazionali cui la Svizzera è vincolata.
 
@@ -117,11 +117,11 @@ La lettera di trasporto aereo è emessa in tre esemplari originali:
 
 <sup>1</sup> Il vettore è responsabile del danno derivante dalla morte o dalla lesione personale di un passeggero a seguito di un incidente avvenuto a bordo dell’aeromobile oppure durante le operazioni di imbarco e di sbarco.
 
-<sup>2</sup> Il vettore non può escludere o limitare la propria responsabilità per i danni che non superano il valore di 113 100 diritti speciali di prelievo per passeggero.[^4]
+<sup>2</sup> Il vettore non può escludere o limitare la propria responsabilità per i danni che non superano il valore di 128 821 diritti speciali di prelievo per passeggero.[^7]
 
 <sup>3</sup>
 
-Il vettore non è responsabile dei danni che superano il valore di 113 100 diritti speciali di prelievo per passeggero qualora provi che:[^5]
+Il vettore non è responsabile dei danni che superano il valore di 128 821 diritti speciali di prelievo per passeggero qualora provi che:[^8]
 
 - a. il danno non è dovuto alla negligenza o a un altro atto oppure omissione pregiudizievole del vettore, dei suoi dipendenti o incaricati; o
 - b. il danno è dovuto unicamente alla negligenza o a un altro atto oppure omissione pregiudizievole di terzi.
@@ -136,7 +136,7 @@ Il vettore non è responsabile dei danni che superano il valore di 113 100 dirit
 
 <sup>4</sup> Per i bagagli non consegnati e gli effetti personali, il vettore è responsabile qualora il danno derivi da sua colpa ovvero da colpa dei suoi dipendenti o incaricati.
 
-<sup>5</sup> La responsabilità del vettore in caso di distruzione, perdita o deterioramento dei bagagli e degli effetti personali è limitata alla somma di 1131 diritti speciali di prelievo per passeggero, a meno che al momento della consegna il passeggero abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.[^6]
+<sup>5</sup> La responsabilità del vettore in caso di distruzione, perdita o deterioramento dei bagagli e degli effetti personali è limitata alla somma di 1288 diritti speciali di prelievo per passeggero, a meno che al momento della consegna il passeggero abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.[^9]
 
 <sup>6</sup> Le disposizioni del capoverso 5 non si applicano qualora venga dimostrato che il danno deriva da un atto o omissione del vettore, dei suoi dipendenti o incaricati, compiuto con l’intenzione di provocare un danno o temerariamente e con la consapevolezza che probabilmente ne deriverà un danno, sempreché, nel caso di atto oppure di omissione di dipendenti o incaricati, venga anche fornita la prova che costoro hanno agito nell’esercizio delle loro funzioni.
 
@@ -144,7 +144,7 @@ Il vettore non è responsabile dei danni che superano il valore di 113 100 dirit
 
 <sup>1</sup> Il vettore è responsabile del danno derivante dalla distruzione, perdita o deterioramento della merce se il danno si è verificato durante il trasporto aereo.
 
-<sup>2</sup> La responsabilità del vettore è limitata alla somma di 19 diritti speciali di prelievo per chilogrammo, a meno che al momento della consegna il passeggero abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.[^7]
+<sup>2</sup> La responsabilità del vettore è limitata alla somma di 22 diritti speciali di prelievo per chilogrammo, a meno che al momento della consegna il passeggero abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare.[^10] In tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.[^11]
 
 <sup>3</sup>
 
@@ -165,9 +165,9 @@ Il vettore non è responsabile se risulta che la distruzione, la perdita o il de
 
 La responsabilità del vettore è limitata:
 
-- a. alla somma di 4694 diritti speciali di prelievo per passeggero in caso di ritardo nel trasporto di passeggeri;
-- b. alla somma di 1131 diritti speciali di prelievo per passeggero in caso di ritardo nel trasporto di bagagli, a meno che al momento della consegna il passeggero abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare; in tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del passeggero alla consegna a destinazione;
-- c. alla somma di 19 diritti speciali di prelievo per chilogrammo in caso di ritardo nel trasporto di merci, a meno che al momento della consegna il mittente abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare; in tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.[^8]
+- a. alla somma di 5346 diritti speciali di prelievo per passeggero in caso di ritardo nel trasporto di passeggeri;
+- b. alla somma di 1288 diritti speciali di prelievo per passeggero in caso di ritardo nel trasporto di bagagli, a meno che al momento della consegna il passeggero abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare; in tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del passeggero alla consegna a destinazione;
+- c. alla somma di 22 diritti speciali di prelievo per chilogrammo in caso di ritardo nel trasporto di merci, a meno che al momento della consegna il mittente abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare; in tal caso il vettore sarà tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.[^12]
 
 <sup>3</sup> Il vettore non è responsabile del danno dovuto a ritardo se dimostra che lui o i suoi dipendenti o incaricati hanno adottato tutte le misure ragionevolmente necessarie per evitare il danno oppure che non è stato loro possibile adottarle.
 
@@ -177,9 +177,9 @@ La responsabilità del vettore è limitata:
 
 ###### Art. 11 Risarcimento e riparazione
 
-<sup>1</sup> In caso di decesso o di lesione corporale del passeggero la qualità di avente diritto, la forma e le modalità di calcolo del risarcimento e della riparazione sono determinate in base alle disposizioni del Codice delle obbligazioni[^9].
+<sup>1</sup> In caso di decesso o di lesione corporale del passeggero la qualità di avente diritto, la forma e le modalità di calcolo del risarcimento e della riparazione sono determinate in base alle disposizioni del Codice delle obbligazioni[^13].
 
-<sup>2</sup> Se in caso di decesso o di lesione corporale dello stesso passeggero, parecchi aventi diritto possono pretendere il versamento di indennità per un importo complessivo superiore a 113 100 diritti speciali di prelievo, il giudice riduce le indennità in proporzione al rapporto fra questo valore massimo e l’importo complessivo.[^10]
+<sup>2</sup> Se in caso di decesso o di lesione corporale dello stesso passeggero, parecchi aventi diritto possono pretendere il versamento di indennità per un importo complessivo superiore a 128 821 diritti speciali di prelievo, il giudice riduce le indennità in proporzione al rapporto fra questo valore massimo e l’importo complessivo.[^14]
 
 <sup>3</sup> Per il calcolo della riparazione, in caso di danno materiale, sono applicabili a titolo complementare le disposizioni del Codice delle obbligazioni sul contratto di trasporto.
 
@@ -217,32 +217,87 @@ Il diritto al risarcimento per danni si prescrive nel termine di due anni a deco
 
 ###### Art. 16 Trasporto di merci pericolose
 
-<sup>1</sup> Per il trasporto aereo di merci pericolose su voli interni ed internazionali sono direttamente applicabili le norme dell’Organizzazione dell’aviazione civile internazionale recate nell’allegato 18 alla Convenzione del 7 dicembre 1944[^11] relativa all’aviazione civile internazionale, nonché le prescrizioni tecniche pertinenti[^12]. Sono fatte salve le deroghe notificate secondo l’articolo 38 di tale Convenzione.
+<sup>1</sup> Per il trasporto aereo di merci pericolose su voli interni e internazionali sono direttamente applicabili le norme dell’Organizzazione dell’aviazione civile internazionale recate nell’allegato 18 alla Convenzione del 7 dicembre 1944[^15] relativa all’aviazione civile internazionale (Annesso 18 ICAO), nonché le prescrizioni tecniche pertinenti (Technical Instructions – T.I.)[^16]. Sono fatte salve le deroghe notificate secondo l’articolo 38 di tale Convenzione.[^17]
 
 <sup>2</sup> Il presente articolo si applica anche ai trasporti non commerciali effettuati a titolo gratuito.
 
-<sup>3</sup> In circostanze particolari l’Ufficio può autorizzare eccezioni per particolari tipi di trasporti nel singolo caso e, se del caso, per una durata determinata. Per voli internazionali spetta alla richiedente procurarsi l’approvazione degli Stati da sorvolare.
+<sup>3</sup> In circostanze particolari l’UFAC[^18] può autorizzare eccezioni per particolari tipi di trasporti nel singolo caso e, se del caso, per una durata determinata. Per voli internazionali spetta alla richiedente procurarsi l’approvazione degli Stati da sorvolare.
 
-<sup>4</sup> L’approvazione dei modelli d’imballaggio e degli invii di materiali radioattivi ai sensi delle disposizioni menzionate al capoverso 1 è di competenza dell’Ispettorato federale della sicurezza nucleare.[^13]
+<sup>4</sup> L’approvazione dei modelli d’imballaggio e degli invii di materiali radioattivi ai sensi delle disposizioni menzionate al capoverso 1 è di competenza dell’Ispettorato federale della sicurezza nucleare.[^19]
 
-###### Art. 16a[^14] Formazione in materia di trasporto di merci pericolose
+###### Art. 16a[^20]
+
+###### Art. 16b[^21] Programmi di addestramento e obbligo di approvazione
+
+<sup>1</sup> Il datore di lavoro del personale incaricato di attività volte a garantire la conformità del trasporto di merci pericolose ai requisiti di cui all’articolo 16 capoverso 1 deve definire un programma di addestramento e tenerlo aggiornato.
+
+<sup>2</sup>
+
+Il programma di addestramento deve comprendere i seguenti elementi:
+
+- a. risultati dell’analisi del bisogno formativo;
+- b. piano di addestramento;
+- c. piano di valutazione;
+- d. piano di misure per il monitoraggio dell’efficacia.
+
+<sup>3</sup>
+
+I programmi di addestramento delle seguenti imprese sono subordinati all’approvazione dell’UFAC:
+
+- a. imprese soggette all’obbligo di approvazione ai sensi delle norme ORO.GEN.110 e NCO.GEN.140 del regolamento (UE) n. 965/2012[^22];
+- b. Designated Postal Operators (DPO) secondo Part 1, Chapter 4.7.2 delle T.I. dell’Annesso 18 ICAO.
+
+###### Art. 16c[^23] Attestati di qualifica richiesti agli istruttori e agli esaminatori
 
 <sup>1</sup>
 
-I compiti in relazione al trasporto aereo di merci pericolose che rientrano in una delle 12 categorie di cui al capitolo 1–4 delle prescrizioni tecniche dell’allegato 18 alla Convenzione del 7 dicembre 1944[^15] relativa all’aviazione civile internazionale possono essere eseguiti soltanto da personale che ha seguito:
+Gli istruttori e gli esaminatori devono poter fornire attestati di qualifica per i seguenti ambiti:
 
-- a. una formazione corrispondente alle proprie responsabilità; e
-- b. un corso di ripetizione almeno ogni 24 mesi.
+- a. conoscenze specialistiche: attestato delle conoscenze specialistiche acquisite in materia di merci pericolose, almeno negli ambiti che sono oggetto della formazione o degli esami;
+- b. esperienza professionale: attestato dell’esperienza maturata in una funzione direttamente correlata al trasporto di merci pericolose in un ambito aziendale oggetto della formazione o degli esami.
 
-<sup>2</sup> Tutte le persone che formano personale delle categorie 1–5 e 7–12 devono essere titolari di un certificato della categoria 6.
+<sup>2</sup>
 
-<sup>3</sup> Tutte le persone che formano personale della categoria 6 devono disporre, oltre che di un certificato valido della categoria 6, di un’autorizzazione di formazione. L’autorizzazione è rilasciata dall’Ufficio se il richiedente supera un esame di idoneità e dimostra esperienza nel trasporto aereo di merci pericolose. L’autorizzazione è valida quattro anni.
+Gli istruttori devono inoltre sodsfare le seguenti condizioni:
 
-<sup>4</sup> La durata dei corsi di formazione della categoria 6 è di almeno cinque giorni per il corso di base e di almeno tre giorni per il corso di ripetizione.
+- a. dimostrare di possedere conoscenze di didattica e metodologia;
+- b. durata dell’esperienza professionale maturata: almeno 6 mesi negli ultimi cinque anni precedenti il primo corso di formazione da svolgere, ad eccezione degli istruttori che hanno lavorato già tra il 1° gennaio 2021 e il 31 dicembre 2022 per un’impresa con sede o filiale in Svizzera e i cui corsi di formazione riguardano lo stesso ambito aziendale in cui hanno lavorato.
 
-<sup>5</sup> Il titolare dell’autorizzazione di formazione rilascia i certificati della categoria 6 trasmettendone una copia all’Ufficio. Quest’ultimo tiene un elenco delle persone titolari di un’autorizzazione di formazione e di quelle titolari di un certificato della categoria 6.
+<sup>3</sup>
 
-<sup>6</sup> Le formazioni destinate al personale di tutte le categorie devono basarsi su programmi la cui ultima versione è stata approvata dall’Ufficio. I programmi devono essere elaborati in conformità con le norme di cui all’articolo 16 capoverso 1, e adattati a ogni modifica di queste ultime.
+Le qualifiche sono valide per la seguente durata:
+
+- a. qualifiche di cui al capoverso 1 lettera a e al capoverso 2 lettera a: 24 mesi;
+- b. qualifiche di cui al capoverso 1 lettera b: nessun limite temporale, a condizione che l’interruzione dell’attività non superi i cinque anni consecutivi.
+
+<sup>4</sup>
+
+Per una prorog della validità delle qualifiche devono essere soddisfatte le seguenti condizioni:
+
+- a.
+  per le qualifiche di cui al capoverso 1 lettera a:
+  - 1. negli ultimi 24 mesi l’istruttore ha partecipato a un corso di formazione ricorrente o ha condotto almeno un corso di formazione negli ambiti che sono oggetto della formazione da fornire,
+  - 2. negli ultimi 24 mesi l’esaminatore ha partecipato a un corso di formazione ricorrente o ha condotto almeno una valutazione negli ambiti che sono oggetto della valutazione da fornire;
+- b. per le qualifiche di cui al capoverso 2 lettera a: negli ultimi 24 mesi l’istruttore ha fornito almeno una formazione.
+
+<sup>5</sup> In presenza di circostanze particolari l’UFAC può concedere in singoli casi e per un periodo di tempo limitato deroghe ai requisiti di cui ai capoversi 3 e 4.
+
+<sup>6</sup> Il datore di lavoro del personale di cui all’articolo 16*b* capoverso 1 è responsabile del rispetto dei requisiti di qualifica di cui ai capoversi 1–4 da parte degli istruttori e degli esaminatori.
+
+###### Art. 16d[^24]
+
+###### Art. 16e[^25] Acquisizione, trattamento e utilizzo dei dati
+
+<sup>1</sup>
+
+Per adempiere al proprio dovere di sorveglianza, l’UFAC tratta i dati ricevuti ai sensi dell’articolo 16*d* capoverso 2, in particolare ai fini di:
+
+- a. identificazione dei soggetti da sottoporre a vigilanza;
+- b. controllo della dichiarazione ai sensi dell’articolo 16*d* capoverso 1.
+
+<sup>2</sup> L’UFAC può trasmettere ai punti di accettazione merci autorizzati i dati necessari per il controllo della dichiarazione.
+
+<sup>3</sup> Ai fini del controllo della dichiarazione, il punto di accettazione merci autorizzato può consultare ulteriori dati sulla base di quelli ricevuti in conformità al capoverso 2.
 
 ###### Art. 17 Trasporto di animali
 
@@ -250,7 +305,7 @@ Per il trasporto di animali tra uno Stato estero e la Svizzera o in transito att
 
 ###### Art. 18 Trasporto di cadaveri
 
-Per il trasporto di cadaveri tra uno Stato estero e la Svizzera o in transito attraverso la Svizzera, sono riservate le disposizioni della Convenzione internazionale del 10 febbraio 1937[^16] concernente il trasporto dei cadaveri.
+Per il trasporto di cadaveri tra uno Stato estero e la Svizzera o in transito attraverso la Svizzera, sono riservate le disposizioni della Convenzione internazionale del 10 febbraio 1937[^26] concernente il trasporto dei cadaveri.
 
 ###### Art. 19 Trasporto intermodale
 
@@ -278,9 +333,9 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 
 La presente ordinanza entra in vigore il 5 settembre 2005.
 
-# Disposizione transitoria della modifica del 14 maggio 2008[^17]
+# Disposizione transitoria della modifica del 14 maggio 2008[^27]
 
-Le autorizzazioni di formazione della categoria 6 rilasciate dall’Ufficio in virtù del diritto vigente prima dell’entrata in vigore della modifica del 14 maggio 2008 mantengono la loro validità al più tardi fino al 30 settembre 2008.
+Le autorizzazioni di formazione della categoria 6 rilasciate dall’UFAC in virtù del diritto vigente prima dell’entrata in vigore della modifica del 14 maggio 2008 mantengono la loro validità al più tardi fino al 30 settembre 2008.
 
 Allegato
 
@@ -290,28 +345,37 @@ Allegato
 
 I
 
-Il regolamento di trasporto aereo del 3 ottobre 1952[^18] (RTrA) è abrogato.
+Il regolamento di trasporto aereo del 3 ottobre 1952[^28] (RTrA) è abrogato.
 
 II
 
-…[^19]
+…
 
 [^1]: RS 748.0
 [^2]: RS 0.748.411
-[^3]: La presente O tiene parimenti conto del Regolamento (CE) n. 889/2002 del Parlamento europeo e del Consiglio del 13 mag. 2002, che modifica il regolamento (CE) n. 2027/97 del Consiglio sulla responsabilità del vettore aereo in caso d’incidente (GU L 140 del 30.5.2002, p. 2), del regolamento (CE) n. 785/2004 del Parlamento europeo e del Consiglio del 21 apr. 2004 relativo ai requisiti assicurativi applicabili ai vettori aerei e agli esercenti di aeromobili (GU L 138 del 30.4.2004, p. 1), e del regolamento (CE) n. 261/2004 del Parlamento europeo e del Consiglio dell’11 feb. 2004 che istituisce regole comuni in materia di compensazione ed assistenza ai passeggeri in caso di negato imbarco, di cancellazione del volo e di ritardo prolungato e che abroga il regolamento (CEE) n. 295/91 (GU L 46 del 17.2.2004, p. 1).
-[^4]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
-[^5]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
-[^6]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
-[^7]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
-[^8]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
-[^9]: RS 220
-[^10]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
-[^11]: RS 0.748.0. Questo all. non viene pubblicato nella RU né nella RS. Può essere richiesto o consultato presso l’Ufficio.
-[^12]: Le norme e le prescrizioni tecniche non vengono pubblicate nella RU né nella RS. Possono essere consultate in lingua francese o inglese presso l’Ufficio e i servizi d’informazione degli aeroporti nazionali; esse non sono tradotte né in tedesco né in italiano.
-[^13]: Nuovo testo giusta il n. 21 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^14]: Introdotto dal n. I dell’O del 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2301).
-[^15]: RS 0.748.0
-[^16]: RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme (RS 0.818.62).
-[^17]: RU 2008 2301
-[^18]: [RU 1952 1090, 1953 25, 1963 699, 1994 3028 n. II 2, 1997 2779 n. II 54]
-[^19]: Le mod. possono essere consultate alla RU 2005 4243.
+[^3]: La presente O tiene parimenti conto del Regolamento (CE) n. 889/2002 del Parlamento europeo e del Consiglio del 13 maggio 2002, che modifica il regolamento (CE) n. 2027/97 del Consiglio sulla responsabilità del vettore aereo in caso d’incidente, nell’edizione vincolante per la Svizzera secondo il numero 7 dell’allegato all’Accordo sul trasporto aereo (RS 0.748.127.192.68), del regolamento (CE) n. 785/2004 del Parlamento europeo e del Consiglio del 21 aprile 2004 relativo ai requisiti assicurativi applicabili ai vettori aerei e agli esercenti di aeromobili, nell’edizione vincolante per la Svizzera secondo il numero 1 dell’allegato all’Accordo sul trasporto aereo, e del regolamento (CE) n. 261/2004 del Parlamento europeo e del Consiglio dell’11 febbraio 2004 che istituisce regole comuni in materia di compensazione ed assistenza ai passeggeri in caso di negato imbarco, di cancellazione del volo e di ritardo prolungato e che abroga il regolamento (CEE) n. 295/91, nell’edizione vincolante per la Svizzera secondo il numero 7 dell’allegato all’Accordo sul trasporto aereo.
+[^4]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^5]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^6]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^7]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^8]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^9]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^10]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^11]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 743).
+[^12]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^13]: RS 220
+[^14]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^15]: RS 0.748.0. Questo all. viene pubblicato nella RU e nella RS tramite rimando corrispondente. Può essere consultato gratuitamente all’indirizzo www.bazl.admin.ch > Temi > Basi legali, o acquistato presso l’Organizzazione dell’aviazione civile internazionale (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999 rue de l’Université, Québec, Canada H3C 5H7; www.icao.int).
+[^16]: Le norme e le prescrizioni tecniche non vengono pubblicate nella RU né nella RS. Possono essere consultate in lingua francese o inglese presso l’UFAC e i servizi d’informazione degli aeroporti nazionali; esse non sono tradotte né in tedesco né in italiano.
+[^17]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^18]: Nuova espr. giusta dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622). Di detta mod. é tenuto conto in tutto il presente testo.
+[^19]: Nuovo testo giusta il n. 21 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^20]: Introdotto dal n. I dell’O del 14 mag. 2008 (RU 2008 2301). Abrogato dal n. I dell’O del 12 ott. 2022, con effetto dal 1° gen. 2023 (RU 2022 622).
+[^21]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^22]: Regolamento (UE) n. 965/2012 della Commissione del 5 ottobre 2012 che stabilisce i requisiti tecnici e le procedure amministrative per quanto riguarda le operazioni di volo ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio, nell’edizione vincolante per la Svizzera secondo il numero 3 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^23]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^24]: Entra in vigore vigore in un secondo tempo.
+[^25]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^26]: RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme (RS 0.818.62).
+[^27]: RU 2008 2301
+[^28]: [RU 1952 1090, 1953 25, 1963 699, 1994 3028 n. II 2, 1997 2779 n. II 54]
