@@ -1,305 +1,144 @@
 ---
 jurisdiction: "SH"
 number: "415.101"
-title: "Verordnung über die Verwendung des kantonalen Anteils am Gewinn der Swisslos Interkantonale Landeslotterie"
+title: "Verordnung über die Verwendung der Mittel aus dem Swisslos-Sportfonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/73063/de"
+version: "2023-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/415.101/versions/835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14453"
-format: "pdf"
+format: "lexwork"
 ---
 
 415.101
 
-Verordnung
-über die Verwendung des kantonalen Anteils
-am Gewinn der Swisslos Interkantonale
-Landeslotterie (Swisslos-SportfondsVerordnung) 4)
-vom 21. Februar 1995
+Verordnung über die Verwendung der Mittel aus dem Swisslos-Sportfonds
+
+(Sportfondsverordnung)
+
+Vom 14.02.2023 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung des Bundesgesetzes betreffend die Lotterien und
-die gewerbsmässigen Wetten vom 8. Juni 1923 und Art. 24 ff. der
-Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar
-4)
-2005
-verordnet:
 
-I.
+in Ausführung des Bundesgesetzes über Geldspiele (Geldspielgesetz) vom 29. September 2017 und Art. 24 ff. der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar 2005,
 
-Allgemeine Bestimmungen
+beschliesst:
 
-§ 1
-1 Der jährliche Anteil des Kantons Schaffhausen am Reingewinn Verwendung der
-der Swisslos Interkantonale Landeslotterie wird in den kantonalen Swisslos
-Interkantonale
-Swisslos-Sportfonds eingebracht und wie folgt unmittelbar für die Landeslotterie
-4)
-Gelder;
-Förderung des Sportes verwendet:
-Swisslosa) als Beiträge für bauliche Massnahmen zur Verbesserung der Sportfonds 4)
-Sportinfrastruktur (Sportanlagen aller Art);
-b) als Zuwendungen für Sportgeräte- und Materialanschaffungen;
-c) zur Unterstützung von sportlichen Tätigkeiten.
-2 Die Swisslos-Sportfonds-Gelder dürfen nicht zur Erfüllung öffent4)
-lichrechtlicher gesetzlicher Verpflichtungen verwendet werden.
-3
-Es besteht kein Rechtsanspruch auf Zusprechung von Swisslos4)
-Sportfonds-Geldern.
+###### § 1 Verwendung von Swisslos-Sportfonds-Beiträgen
 
-Amtsblatt 1995, S. 279
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Der dem Swisslos-Sportfonds zugewiesene jährliche Anteil des Kantons Schaffhausen aus dem Reingewinn der Swisslos Interkantonale Landeslotterie wird wie folgt verwendet:
 
-1/2015
+- a) als Beiträge an Sportanlagen zur Verbesserung der Sportinfrastruktur
+- b) als Zuwendungen für die Anschaffung und Revision von Sportmaterial
+- c) zur Unterstützung von zusätzlicher Sportförderung
 
-1
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Zusprechung von Swisslos-Sportfonds-Beiträgen.
 
-415.101
+<sup>3</sup> Nicht beanspruchte Beiträge bleiben im Swisslos-Sportfonds und stehen zur weiteren Verwendung im Sinne von Abs. 1 zur Verfügung. Zinsen werden dem Fonds gutgeschrieben.
 
-Swisslos-Sportfonds-Verordnung
+###### § 2 Swisslos-Sportfonds-Kommission
 
-4
-Nicht beanspruchte Gelder bleiben im kantonalen SwisslosSportfonds und stehen zur weiteren Verwendung im Sinne von
-Abs. 1 - 3 zur Verfügung. Zinsen werden dem Fonds gutgeschrie4)
-ben.
-5
-Der kantonale Swisslos-Sportfonds wird durch die kantonale Fi4)
-nanzkontrolle revidiert.
+<sup>1</sup> Der Regierungsrat setzt eine Swisslos-Sportfonds-Kommission ein. Sie setzt sich aus einer Präsidentin oder einem Präsidenten und mindestens sechs weiteren Mitgliedern aus Sportverbänden und der Verwaltung zusammen. Die Leitung der Fachstelle Sport des Erziehungsdepartements ist Mitglied von Amtes wegen.
 
-SwisslosSportfondsKommission 4)
+<sup>2</sup> Die Swisslos-Sportfonds-Kommission hat insbesondere folgende Aufgaben:
 
-Empfänger von
-Geldern aus
-dem Swisslos4)
-Sportfonds
+- a) Beratung und Betreuung der Gesuchstellenden
+- b) Fachliche Beurteilung der eingereichten Beitragsgesuche um Swisslos-Sportfonds-Beiträge
+- c) Stellungnahme zu den eingereichten Beitragsgesuchen und Antrag betreffend den jeweiligen Unterstützungsbeitrag zuhanden des Regierungsrates. Davon ausgenommen sind Beitragsgesuche für zusätzliche Sportförderung gemäss § 6 lit. f bis i, welche direkt vom Regierungsrat beurteilt und entschieden werden
 
-§ 2
-1 Der Regierungsrat setzt eine Swisslos-Sportfonds-Kommission
-ein. Sie nimmt als Fachkommission Stellung zu den Beitragsgesu4)
-chen.
-2 Die Swisslos-Sportfonds-Kommission setzt sich aus einer Präsidentin oder einem Präsidenten und mindestens sechs weiteren
-Mitgliedern aus Sportverbänden und Verwaltung zusammen. Die
-Sportverbände stellen mindestens die Hälfte der Mitglieder der
-4)
-Kommission.
-3 Die Kommission konstituiert sich selbst und gibt sich eine Geschäftsordnung, die vom Erziehungsdepartement zu genehmigen
-ist.
-§ 3
-1 Beiträge zum Bau von Sport- und Spielplatzanlagen können an
-Sportorganisationen, private und öffentliche Institutionen, Gemeinden des Kantons Schaffhausen sowie an den Kanton selbst ausgerichtet werden.
-2
-Zuwendungen für Sportgeräte- und Materialanschaffungen sowie
-Unterstützungsbeiträge für sportliche Tätigkeiten können im Kanton Schaffhausen aktive Sportverbände und Sportvereine erhalten,
-die von Swiss Olympic oder von der kantonalen Swisslos4)
-Sportfonds-Kommission anerkannt sind.
-4)
+<sup>3</sup> Die Leitung der Fachstelle Sport des Erziehungsdepartements ist Geschäftsführer bzw. Geschäftsführerin der Swisslos-Sportfonds-Kommission. Er bzw. sie führt die Korrespondenz mit den Gesuchstellenden und bereitet die Kommissions-Sitzungen zusammen mit der Präsidentin bzw. dem Präsidenten vor. Zudem ist er bzw. sie Ansprechperson für den Regierungsrat in Sachen Swisslos-Sportfonds.
 
-§ 4
-1 Das Erziehungsdepartement kann Beitragszusagen ganz oder
-Widerruf und
-4)
-Rückforderung
-teilweise widerrufen. § 9 der Verordnung über die Verwendung der
-Mittel aus dem Lotteriegewinnfonds vom 12. Dezember 2006 ist
-sinngemäss anwendbar.
-2 Die Swisslos-Sportfonds-Kommission kann bei den Empfängern
-von Swisslos-Sportfonds-Geldern Kontrollen über die zweckgebundene und den allfälligen Auflagen entsprechende Verwendung
-der Beiträge durchführen.
+<sup>4</sup> Im Übrigen konstituiert sich die Kommission selbst. Sie gibt sich eine Geschäftsordnung.
 
-2
+###### § 3 Empfängerinnen und Empfänger von Beiträgen aus dem Swisslos-Sportfonds
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Empfängerinnen und Empfänger von Beiträgen aus dem Swisslos-Sportfonds können insbesondere sein:
 
-Swisslos-Sportfonds-Verordnung
+- a) Sportverbände mit einem Bezug zum Kanton Schaffhausen
+- b) Sportvereine, die einem Schaffhauser Sportverband angehören
+- c) gemeinnützige Sportorganisationen mit einem Bezug zum Kanton Schaffhausen
+- d) Privatpersonen mit einem Bezug zum Kanton Schaffhausen
+- e) Gemeinden des Kantons Schaffhausen
+- f) der Kanton Schaffhausen
 
-II.
+###### § 4 Beiträge für Sportanlagen
 
-415.101
+<sup>1</sup> Für den Neubau, Ausbau, Unterhalt und die Sanierung von Sportanlagen können Swisslos-Sportfonds-Beiträge bewilligt werden.
 
-Verwendung der Gewinnanteile für die
-Sportinfrastruktur (Sportanlagen)
+<sup>2</sup> Für Sportanlagen von überregionaler Bedeutung, welche im Rahmen des kantonalen Sportanlagenkonzepts (KASAK) unterstützt werden, wird keine zusätzliche Unterstützung aus dem Swisslos-Sportfonds gesprochen.
 
-§ 5
-1 Die Finanzierung der Anlage muss mit einem Finanzierungsplan Beiträge an
-geregelt sein. Neben Swisslos-Sportfonds-Beiträgen können ande- Sportanlagen
-re Geldgeber in Betracht kommen: die öffentliche Hand, Sportorganisationen, gemeinnützige Zusammenschlüsse, die nicht gewinnstrebend sind und deren Ziel primär die Förderung des Spor4)
-tes ist, Private, andere Lotterien usw.
-2 Die mit Beiträgen unterstützten Anlagen sind den Schulen, Vereinen, Verbänden und anderen Trägern des Sportes kostengünstig
-zur Verfügung zu stellen.
-3 Für Anlagen, bei denen der Gesuchsteller nicht Eigentümer ist,
-muss eine Bescheinigung vorgelegt werden, welche gewährleistet,
-dass die unterstützte Anlage sportlichen Zwecken im Sinne dieser
-Verordnung zur Verfügung gestellt wird.
-4 Erweiterungen, Ausbauten usw. von Anlagen, welche die öffentliche Hand im Rahmen der gesetzlichen Aufgaben erstellt, können
-unterstützt werden, wenn dadurch eine zusätzliche Benützung
-durch den ausserschulischen Sport ermöglicht wird.
-5 Unterhalts- und Sanierungsarbeiten werden einer Neuinvestition
-gleichgesetzt und können unterstützt werden, wenn der Nachweis
-erbracht wird, dass die ordentlichen Unterhaltsarbeiten ohne
-Swisslos-Sportfonds-Mittel während der normalen Nutzungsdauer
-4)
-vorgenommen wurden.
-§ 6
-Ausschluss von
-Nicht zulässig sind Beiträge an:
-Beiträgen
-a) Anlagen, deren Erstellung aufgrund gesetzlicher Verpflichtung
-Sache der öffentlichen Hand ist; vorbehalten bleibt § 5 Abs. 4;
-b) Anlagen, die kommerziellen Zwecken dienen oder keinen
-sportlichen Zweck verfolgen;
-c) Schuldentilgungen;
-d) Anlagen, mit deren Realisierung bereits vor der Bewilligung des
-Beitrages begonnen wurde.
-§ 7
-Gesuche um Beiträge an Sportanlagen sind rechtzeitig vor Bau- Gesuchstellung
-beginn dem Erziehungsdepartement zuhanden der Swisslos4)
-Sportfonds-Kommission einzureichen.
-1
+<sup>3</sup> Für Sportanlagen, die im Zuge der Schulraumplanung anderweitig durch den Kanton mitfinanziert werden, wird keine zusätzliche Unterstützung aus dem Swisslos-Sportfonds gesprochen.
 
-Schaffhauser Rechtsbuch 1997
+###### § 5 Beiträge für Sportmaterial
 
-1/2015
+<sup>1</sup> Für die Anschaffung und Revision von Sportmaterial können Swisslos-Sportfonds-Beiträge bewilligt werden. Das Sportmaterial muss zur Ausübung der betreffenden Sportart üblich sein und in unmittelbarem Zusammenhang mit dem Sport stehen.
 
-3
+###### § 6 Beiträge für zusätzliche Sportförderung
 
-415.101
+<sup>1</sup> Zusätzlich zu den in § 4 und § 5 genannten Beiträgen können Swisslos-Sportfonds-Beiträge ausgerichtet werden für:
 
-Swisslos-Sportfonds-Verordnung
+- a) lokale und regionale Sportanlässe
+- b) Schaffhauser Sportverbände
+- c) die Förderung von Athletinnen und Athleten sowie Teams
+- d) die Bewegungsförderung in Kinderbetreuungseinrichtungen, Kindergärten und Schulen im Kanton Schaffhausen
+- e) die Förderung des Breitensports
+- f) die Honorierung von sportlichen Erfolgen von Athletinnen und Athleten sowie Teams
+- g) Sportanlässe von überregionaler Bedeutung
+- h) die Unterstützung von regionalen und nationalen Leistungszentren
+- i) die Förderung von Sportvereinen mit überregionaler Bedeutung
 
-2
-Die Gesuche müssen folgende Angaben enthalten:
-a) Planungsunterlagen;
-b) Kostenvoranschlag;
-c) Finanzierungsplan;
-d) nötigenfalls Baurechtsvertrag.
+###### § 7 Gesuchstellung
 
-4)
+<sup>1</sup> Beitragsgesuche um Swisslos-Sportfonds-Beiträge sind bei der Fachstelle Sport des Erziehungsdepartements einzureichen. Sie stellt entsprechende Formulare zur Verfügung.
 
-Entscheid,
-Abrechnung,
-Auszahlung
+###### § 8 Entscheid, Abrechnung, Auszahlung
 
-§ 8
-1 Der Regierungsrat entscheidet auf Antrag des Erziehungsdepartementes über die Höhe allfälliger Beiträge an Sportanlagen. Eine
-Beitragszusicherung gilt für drei Jahre.
-2 Die Abrechnung über erstellte Sportanlagen, für welche SwisslosSportfonds-Beiträge zugesichert worden sind, ist mit den Belegen
-dem Erziehungsdepartement zuhanden der Swisslos-SportfondsKommission einzureichen.
-3 Die provisorisch zugesicherten Beiträge werden nach Überprüfung der Abrechnung durch das Erziehungsdepartement definitiv
-festgesetzt und ausbezahlt.
+<sup>1</sup> Der Regierungsrat entscheidet über die Gutheissung oder Ablehnung der Beitragsgesuche. Er legt die maximale Höhe der Swisslos-Sportfonds-Beiträge fest.
 
-III. Verwendung der Gewinnanteile für
-Sportmaterial und für die Tätigkeit von
-Sportverbänden und -vereinen
+<sup>2</sup> Eine Beitragszusicherung verfällt nach Ablauf von drei Jahren, soweit keine andere Frist festgelegt wurde.
 
-Beiträge an
-Sportmaterial
+<sup>3</sup> Die Beiträge werden nach Überprüfung der Auszahlungsgesuche aufgrund der effektiven Ausgaben durch die Fachstelle Sport des Erziehungsdepartements definitiv festgesetzt und ausbezahlt.
 
-Beiträge an
-sportliche
-Tätigkeiten
+<sup>4</sup> Die Auszahlungsgesuche inkl. Abrechnungen sind bei der Fachstelle Sport des Erziehungsdepartements einzureichen. Sie stellt entsprechende Formulare zur Verfügung.
 
-4
+###### § 9 Aufsicht, Widerruf und Rückforderung
 
-§ 9
-1 An die Kosten von Sportgeräte- und Materialanschaffungen können Beiträge bewilligt werden. Die Sportgeräte müssen zum Ausüben des betreffenden Sportes üblich sein und in unmittelbarem
-Zusammenhang mit dem Sport stehen.
-2 Unzulässig sind Beiträge an:
-a) persönliche Ausrüstungsgegenstände, persönliche Sportbe4)
-kleidung und Verbrauchsmaterial;
-b) Propaganda- und Verwaltungsmaterial;
-c) Rettungsmaterial für Sportarten mit grossen Risiken.
-§ 10
-4)
-Beiträge können bewilligt werden für:
-a) Ausbildungs- und Sportkurse aller Art, soweit sie nicht als „Jugend+Sport“ (J+S)-Kurse angemeldet werden können;
-b) Aktionen zur Förderung des Breitensportes und des Leistungssportes im Nachwuchsbereich;
-c) Sportanlässe.
+<sup>1</sup> Die Leitung der Fachstelle Sport des Erziehungsdepartements kann bei den Empfängerinnen und Empfängern von Swisslos-Sportfonds-Beiträgen Kontrollen über die zweckgebundene Verwendung der Beiträge und die Erfüllung allfälliger Auflagen durchführen. Sie erstattet der Swisslos-Sportfonds-Kommission Bericht.
 
-1
+<sup>2</sup> Beitragszusicherungen können teilweise oder ganz widerrufen und bereits ausbezahlte Beiträge zurückfordert werden, wenn eine der nachfolgenden Voraussetzungen erfüllt ist:
 
-Schaffhauser Rechtsbuch 1997
+- a) Im Beitragsgesuch wurden falsche oder irreführende Angaben gemacht
+- b) Das Projekt wurde anders als beschrieben verwirklicht
+- c) Finanzielle Mittel wurden offensichtlich zweckentfremdet
+- d) Bedingungen oder Auflagen wurden nicht erfüllt
 
-Swisslos-Sportfonds-Verordnung
+<sup>3</sup> Der Anspruch auf Rückforderung verjährt zehn Jahre nach seiner Entstehung.
 
-415.101
+###### § 10 Berichterstattung
 
-2
-Unzulässig sind Beiträge:
-a) an obligatorische Kurse der beruflichen Aus- und Weiterbildung
-(Lehrer, Polizei, Militär usw.);
-b) an Kurse, die keinen sportlichen Charakter haben;
-c) für Geldentschädigungen sowie Löhne, welche auf einer festen
-Anstellung basieren;
-d) für die Sanierung von Verbands- und Vereinskassen;
-e) an Sportveranstaltungen, die von touristischen Vereinen organisiert werden und deren Hauptzweck die Förderung des
-Fremdenverkehrs ist;
-f) für Tätigkeiten, welche grosse gesundheitliche Risiken beinhalten.
+<sup>1</sup> Der Regierungsrat erstattet im Rahmen der Staatsrechnung oder auf andere angemessene Weise Bericht über die aus dem Swisslos-Sportfonds Begünstigten, über die Art der unterstützten Projekte bzw. Personen und über die Rechnung des Fonds.
 
-§ 11
-1 Gesuche um Beiträge an die Kosten von Sportgeräte- und Mate- Gesuchstellung
-rialanschaffungen sowie von sportlichen Tätigkeiten sind dem Erziehungsdepartement zuhanden der Swisslos-Sportfonds-Kommission bis zum 1. April des laufenden Jahres einzureichen. Gesuche
-um Beiträge an die Kosten von Sportanlässen und Förderaktionen
-sind vor der Durchführung einzureichen. Später eingereichte Gesuche werden für die laufende Beitragsperiode nicht mehr berück4)
-sichtigt. Beitragsperiode ist das jeweilige Kalenderjahr.
-2 Sportvereine, welche Sportverbänden angehören, haben ihr Gesuch rechtzeitig bei ihrem Verband einzureichen, welcher das Gesuch vorprüft, bei offensichtlicher Unzulässigkeit korrigiert und anschliessend spätestens bis zum 1. April beziehungsweise vor der
-Durchführung des Anlasses an das Erziehungsdepartement zuhanden der Swisslos-Sportfonds-Kommission weiterleitet. Die Ver4)
-bände beraten ihre Vereine im Hinblick auf Beitragsgesuche.
-3 Die Gesuche müssen folgende Angaben enthalten:
-a) detaillierten Kostenvoranschlag;
-b) Bestand der Aktivmitglieder der Gesuchstellerin oder des Gesuchstellers;
-c) genaue Adresse der Gesuchstellerin oder des Gesuchstellers.
-4)
+<sup>2</sup> Der Swisslos-Sportfonds wird durch die kantonale Finanzkontrolle revidiert.
 
-§ 12
-1 Der Regierungsrat entscheidet auf Antrag des Erziehungsdepar- Entscheid,
-Abrechnung,
-tementes über die Höhe allfälliger Beiträge.
-Auszahlung
-2
-Verbände und Einzelvereine, welchen Beiträge zugesichert wurden, haben die geprüften Abrechnungen mit den Belegen bis spätestens 10. Januar des der Beitragsperiode folgenden Kalenderjahres dem Erziehungsdepartement zuhanden der Swisslos-Sportfonds-Kommission einzureichen. Die Verbände fordern vorgängig
+###### § 11 Inkrafttreten
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Diese Verordnung tritt rückwirkend am 1. Januar 2023 in Kraft.
 
-1/2015
+<sup>2</sup> Sie ersetzt die Verordnung über die Verwendung des kantonalen Anteils am Gewinn der Swisslos Interkantonale Landeslotterie (Swisslos-Sportfonds-Verordnung) vom 21. Februar 1995.
 
-5
+<sup>3</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
 
-415.101
+Abl. 2023, S. 289
 
-Swisslos-Sportfonds-Verordnung
+# Änderungstabelle - Nach Beschluss
 
-die Abrechnungen und Belege bei ihren Vereinen ein und reichen
-diese gesamthaft ein.
-3
-Die provisorisch zugesicherten Beiträge werden nach Überprüfung der Abrechnung durch das Erziehungsdepartement definitiv
-festgesetzt und gesamthaft an die Verbände ausbezahlt, welche
-die zugesprochenen Beiträge an ihre Vereine weiterleiten. Einzelvereinen werden die zugesprochenen Beiträge direkt ausbezahlt.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.02.2023 | 01.01.2023 | Erlass | Erstfassung | Abl. 2023, S. 289 |
 
-IV. Schlussbestimmungen
+# Änderungstabelle - Nach Artikel
 
-Aufhebung
-bisherigen
-Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.02.2023 | 01.01.2023 | Erstfassung | Abl. 2023, S. 289 |
 
-Inkrafttreten
-
-§ 13
-Es werden aufgehoben:
-a) die Verordnung über die Verwendung des Gewinnanteils aus
-der Durchführung von Wettbewerben der Sport-TotoGesellschaft vom 30. Dezember 1963;
-b) die Weisungen der Erziehungsdirektion für die Verteilung der
-Sport-Toto-Gewinnanteile des Kantons Schaffhausen vom 1.
-Januar 1964.
-§ 14
-Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in
-2)
-Kraft und ist in die kantonale Gesetzessammlung aufzunehmen.
-
-Fussnoten:
-2) In Kraft getreten am 3. März 1995, Amtsblatt 1995, S. 279.
-4) Fassung gemäss RRB vom 30. Oktober 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1615).
-
-6
-
-Schaffhauser Rechtsbuch 1997
+[^1]: Amtsblatt 2023, S. 289.
