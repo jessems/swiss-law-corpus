@@ -5,34 +5,34 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordonnance sur les explosifs du 27 novembre 2000 (OExpl)"
 short: "OExpl"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 941.411
 
-Ordonnance<br>sur les substances explosibles
+Ordonnance<br>sur les explosifs
 
-(Ordonnance sur les explosifs, OExpl)
+(OExpl)[^1]
 
-du 27 novembre 2000 (Etat le 1<sup>er</sup> janvier 2022)
+du 27 novembre 2000 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 34*a* et 42 de la loi du 25 mars 1977 sur les explosifs[^1] (LExpl[^2]),<br>vu l’art. 40 de la loi du 13 mars 1964 sur le travail[^3],<br>vu l’art. 83 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^4],<br>et en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^5],<br>en exécution de la Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection[^6],
+vu les art. 34*a* et 42 de la loi du 25 mars 1977 sur les explosifs[^2] (LExpl[^3]),<br>vu l’art. 40 de la loi du 13 mars 1964 sur le travail[^4],<br>vu l’art. 83 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^5],<br>et en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^6],<br>en exécution de la Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection[^7],
 
 arrête:
 
 # Titre 1 Champ d’application et définitions
 
-###### Art. 1[^7] Rapport avec les législations sur les produits chimiques et l’environnement
+###### Art. 1[^8] Rapport avec les législations sur les produits chimiques et l’environnement
 
 <sup>1</sup> Indépendamment du caractère dangereux pour la santé ou pour l’environnement des substances qu’ils contiennent, les matières explosives ou les engins pyrotechniques doivent être emballés et marqués uniquement selon les prescriptions de la présente ordonnance; font exception les engins pyrotechniques destinés à produire des gaz toxiques, du brouillard ou des mélanges pulvérulents. La destruction et l’élimination des matières explosives et des engins pyrotechniques sont régies par les art. 107 à 109.
 
-<sup>2</sup> Sont réservées les prescriptions de l’ordonnance du 5 juin 2015 sur les produits chimiques[^8] et de l’ordonnance du 27 février 1991 sur les accidents majeurs[^9].[^10]
+<sup>2</sup> Sont réservées les prescriptions de l’ordonnance du 5 juin 2015 sur les produits chimiques[^9] et de l’ordonnance du 27 février 1991 sur les accidents majeurs[^10].[^11]
 
-###### Art. 1a[^11] Définitions
+###### Art. 1a[^12] Définitions
 
 <sup>1</sup>
 
@@ -40,14 +40,14 @@ Au sens de la présente ordonnance, on entend par:
 
 - a. *sécurité:* la sécurité qui garantit, lors de l’utilisation de matières explosives conformément à leur destination, la protection des personnes et des biens, et la limitation des conséquences d’un accident;
 - b. *explosifs:* les matières explosives et la poudre de guerre, au sens des art. 4 et 7*a* LExpl;
-- c. *pièce d’artifice:* tout engin pyrotechnique destiné à des fins de divertissement (catégories F1 à F4[^12]);
+- c. *pièce d’artifice:* tout engin pyrotechnique destiné à des fins de divertissement (catégories F1 à F4[^13]);
 - d. *pièce d’artifice à usage professionnel:* toute pièce d’artifice de catégorie F4.
-- e.[^13] *mise à disposition sur le marché:* toute fourniture de matières explosives ou d’engins pyrotechniques destinés à être distribués ou utilisés sur le marché suisse dans le cadre d’une activité commerciale, à titre onéreux ou gratuit; les pièces d’artifice construites pour ses propres besoins par un fabricant au bénéfice d’une autorisation de production ne sont pas considérées comme ayant été mises à disposition sur le marché suisse;
-- e<sup>bis</sup>.[^14] *mise sur le marché:* la première mise à disposition de matières explosives ou d’engins pyrotechniques sur le marché suisse;
+- e.[^14] *mise à disposition sur le marché:* toute fourniture de matières explosives ou d’engins pyrotechniques destinés à être distribués ou utilisés sur le marché suisse dans le cadre d’une activité commerciale, à titre onéreux ou gratuit; les pièces d’artifice construites pour ses propres besoins par un fabricant au bénéfice d’une autorisation de production ne sont pas considérées comme ayant été mises à disposition sur le marché suisse;
+- e<sup>bis</sup>.[^15] *mise sur le marché:* la première mise à disposition de matières explosives ou d’engins pyrotechniques sur le marché suisse;
 - f. *commerce de détail:* la vente libre de pièces d’artifice des catégories F1 à F3 aux utilisateurs;
 - g. *personne ayant des connaissances particulières:* toute personne titulaire d’un permis d’emploi au sens de l’art. 14, al. 2, LExpl.
 
-<sup>2</sup> Au surplus, les définitions des art. 2 de la directive 2014/28/UE[^15], 3 de la directive 2013/29/UE[^16] et 2 de la directive 2008/43/CE[^17] sont applicables. Les définitions de la législation sur la sécurité des produits et des accréditations se substituent à celles qui figurent aux art. 2, ch. 15 à 17, de la directive 2014/28/UE et 3, ch. 14 à 16, de la directive 2013/29/UE. Les équivalences terminologiques répertoriées à l’annexe 15 sont également applicables.[^18]
+<sup>2</sup> Au surplus, les définitions des art. 2 de la directive 2014/28/UE[^16], 3 de la directive 2013/29/UE[^17] et 2 de la directive 2008/43/CE[^18] sont applicables. Les définitions de la législation sur la sécurité des produits et des accréditations se substituent à celles qui figurent aux art. 2, ch. 15 à 17, de la directive 2014/28/UE et 3, ch. 14 à 16, de la directive 2013/29/UE. Les équivalences terminologiques répertoriées à l’annexe 15 sont également applicables.[^19]
 
 ###### Art. 2 Explosifs
 
@@ -60,23 +60,23 @@ Sont notamment réputés explosifs:
 
 ###### Art. 3 Moyens d’allumage destinés au minage
 
-<sup>1</sup> Sont notamment réputés moyens d’allumage les détonateurs, les amorces (électriques, électroniques et non électriques), les retardateurs, les mèches d’allumage de sûreté et les conduits d’allumage.[^19]
+<sup>1</sup> Sont notamment réputés moyens d’allumage les détonateurs, les amorces (électriques, électroniques et non électriques), les retardateurs, les mèches d’allumage de sûreté et les conduits d’allumage.[^20]
 
 <sup>2</sup> Les cordeaux détonants peuvent aussi être utilisés comme moyens d’allumage.
 
-###### Art. 4[^20] Substances et moyens d’allumage mis à disposition sur le marché à des fins autres que le minage
+###### Art. 4[^21] Substances et moyens d’allumage mis à disposition sur le marché à des fins autres que le minage
 
 Les exigences formulées aux art. 8 à 23 ne s’appliquent ni aux substances visées à l’art. 2 ni aux moyens d’allumage, lorsque ces substances ou ces moyens d’allumage sont mis à disposition sur le marché à des fins autres que les tirs de mines.
 
 ###### Art. 5 Engins pyrotechniques
 
-<sup>1</sup> Les engins pyrotechniques contiennent au moins un élément explosif ou une charge d’inflammation. Leur énergie est destinée à produire de la lumière, de la chaleur, du bruit, de la fumée, du gaz, une poussée, un mouvement ou des effets comparables.[^21]
+<sup>1</sup> Les engins pyrotechniques contiennent au moins un élément explosif ou une charge d’inflammation. Leur énergie est destinée à produire de la lumière, de la chaleur, du bruit, de la fumée, du gaz, une poussée, un mouvement ou des effets comparables.[^22]
 
 <sup>2</sup> Les charges d’inflammation se consument; les éléments explosifs produisent une onde de pression ou onde de choc accompagnée d’une détonation.
 
 <sup>3</sup> Sont aussi considérés comme des engins pyrotechniques ceux qui nécessitent un dispositif de mise à feu.
 
-###### Art. 6[^22] Engins pyrotechniques destinés à des fins professionnelles
+###### Art. 6[^23] Engins pyrotechniques destinés à des fins professionnelles
 
 <sup>1</sup> Sont considérés comme engins pyrotechniques destinés à des fins professionnelles les engins figurant à l’art. 7, let. a, LExpl. Ils sont rangés par le fabricant dans les catégories T1, T2, P1, P2 ou P3, selon les critères énoncés à l’annexe 1, ch. 1.
 
@@ -86,9 +86,9 @@ Les exigences formulées aux art. 8 à 23 ne s’appliquent ni aux substances vi
 
 <sup>4</sup> S’agissant des engins pyrotechniques de la catégorie P3, seules leur fabrication et leur importation requièrent une autorisation. Les autres prescriptions concernant les engins pyrotechniques ne leur sont pas applicables.
 
-<sup>5</sup> L’Office central pour les explosifs et la pyrotechnie (OCEP) peut dans un cas particulier ranger un engin pyrotechnique dans une autre catégorie pour autant que des motifs d’ordre, de sécurité ou de sûreté publics, ou de protection de l’environnement l’exigent.
+<sup>5</sup> L’Office central des explosifs (OCE)[^24] peut dans un cas particulier ranger un engin pyrotechnique dans une autre catégorie pour autant que des motifs d’ordre, de sécurité ou de sûreté publics, ou de protection de l’environnement l’exigent.
 
-###### Art. 7[^23] Pièces d’artifice
+###### Art. 7[^25] Pièces d’artifice
 
 <sup>1</sup> Les pièces d’artifice sont rangées par le fabricant dans les catégories F1 à F4 selon les critères figurant à l’annexe 1, ch. 2.
 
@@ -100,11 +100,11 @@ Les exigences formulées aux art. 8 à 23 ne s’appliquent ni aux substances vi
 
 <sup>5</sup> Les pièces d’artifice de la catégorie F4 ne sont destinées qu’à un usage professionnel. Elles ne peuvent être utilisées que par des personnes ayant des connaissances particulières. Elles ne peuvent pas être tenues dans le commerce de détail.
 
-<sup>6</sup> L’OCEP peut dans un cas particulier ranger une pièce d’artifice dans une autre catégorie, pour autant que des motifs d’ordre, de sécurité ou de sûreté publics, ou de protection de l’environnement l’exigent.
+<sup>6</sup> L’OCE peut dans un cas particulier ranger une pièce d’artifice dans une autre catégorie, pour autant que des motifs d’ordre, de sécurité ou de sûreté publics, ou de protection de l’environnement l’exigent.
 
-###### Art. 7a[^24] Obligations
+###### Art. 7a[^26] Obligations
 
-<sup>1</sup> Les obligations des opérateurs économiques sont régies par les art. 5 à 8 et les annexes II et III auxquelles ils renvoient de la directive 2014/28/UE[^25] et 8, 12 et 13 et les annexes I et II auxquelles ils renvoient de la directive 2013/29/UE[^26], pour autant qu’elles ne découlent pas de la présente ordonnance. L’OCEP est l’autorité nationale compétente.
+<sup>1</sup> Les obligations des opérateurs économiques sont régies par les art. 5 à 8 et les annexes II et III auxquelles ils renvoient de la directive 2014/28/UE[^27] et 8, 12 et 13 et les annexes I et II auxquelles ils renvoient de la directive 2013/29/UE[^28], pour autant qu’elles ne découlent pas de la présente ordonnance. L’OCE est l’autorité nationale compétente.
 
 <sup>2</sup> L’obligation d’apposer le marquage CE ne s’applique pas. Si des marquages CE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 
@@ -119,51 +119,51 @@ Un importateur ou un distributeur est considéré comme un fabricant au sens de 
 
 ## Chapitre 1 Matières explosives
 
-###### Art. 8 Conditions de mise à disposition sur le marché[^27]
+###### Art. 8 Conditions de mise à disposition sur le marché[^29]
 
 <sup>1</sup>
 
-Peuvent être mises à disposition sur le marché les matières explosives qui:[^28]
+Peuvent être mises à disposition sur le marché les matières explosives qui:[^30]
 
-- a.[^29] répondent aux exigences essentielles de sécurité selon l’annexe II de la directive 2014/28/UE[^30];
+- a.[^31] répondent aux exigences essentielles de sécurité selon l’annexe II de la directive 2014/28/UE[^32];
 - b. satisfont aux exigences d’identification et de traçabilité de l’annexe 14;
-- c. répondent aux exigences formulées dans les art. 18 à 23.[^31]
+- c. répondent aux exigences formulées dans les art. 18 à 23.[^33]
 
 <sup>2</sup>
 
 Les dispositions du présent chapitre ne s’appliquent pas:
 
-- a.[^32] aux matières explosives utilisées en quantités limitées par la science, la recherche, le développement ou pour des essais;
-- b. aux matières explosives, exception faite de l’art. 19, qui sont destinées à être employées par la police;
-- c.[^33] ...
+- a.[^34] aux matières explosives utilisées en quantités limitées par la science, la recherche, le développement ou pour des essais;
+- b.[^35] aux matières explosives, exception faite de l’art. 19, qui sont destinées à être utilisées par la police, l’armée ou les administrations militaires fédérales et cantonales ou leurs entreprises;
+- c.[^36] ...
 
-###### Art. 9[^34]
+###### Art. 9[^37]
 
-###### Art. 10[^35] Normes techniques
+###### Art. 10[^38] Normes techniques
 
-Les normes techniques qui se prêtent à la concrétisation des exigences essentielles prévues à l’annexe II de la directive 2014/28/UE[^36] sont désignées conformément à l’art. 6 de la loi du 12 juin 2009 sur la sécurité des produits[^37]. L’OCEP désigne ces normes en accord avec le Secrétariat d’État à l’économie (SECO).
+Les normes techniques qui se prêtent à la concrétisation des exigences essentielles prévues à l’annexe II de la directive 2014/28/UE[^39] sont désignées conformément à l’art. 6 de la loi du 12 juin 2009 sur la sécurité des produits[^40]. L’OCE désigne ces normes en accord avec le Secrétariat d’État à l’économie (SECO).
 
 ###### Art. 11 Déclaration de conformité
 
-<sup>1</sup> Toute personne qui met à disposition sur le marché des matières explosives doit pouvoir présenter une déclaration de conformité indiquant que les produits répondent aux exigences essentielles prévues à l’annexe II de la directive 2014/28/UE[^38].[^39]
+<sup>1</sup> Toute personne qui met à disposition sur le marché des matières explosives doit pouvoir présenter une déclaration de conformité indiquant que les produits répondent aux exigences essentielles prévues à l’annexe II de la directive 2014/28/UE[^41].[^42]
 
 <sup>2</sup>
 
 La déclaration de conformité doit être libellée dans une des langues officielles suisses ou en anglais et contenir les indications ci-après:
 
 - a. les noms ou les signes d’identification et les adresses des fabricants, ainsi que les noms et les adresses des importateurs;
-- b. une description complète des matières explosives incluant les données d’identification et le numéro d’identification des Nations Unies[^40];
+- b. une description complète des matières explosives incluant les données d’identification et le numéro d’identification des Nations Unies[^43];
 - c. les prescriptions techniques, normes ou autres spécifications appliquées;
 - d. le cas échéant, la conformité avec l’attestation de l’examen de type au sens de l’art. 14, let. a;
 - e. le nom et l’adresse de la personne qui signe la déclaration de conformité pour le fabricant ou l’importateur.
 
 <sup>3</sup> Lorsque des matières explosives tombent sous le coup de plusieurs réglementations requérant une déclaration de conformité, une seule déclaration est suffisante.
 
-<sup>4</sup> La déclaration de conformité doit pouvoir être produite pendant dix ans à compter de la mise sur le marché du produit.[^41]
+<sup>4</sup> La déclaration de conformité doit pouvoir être produite pendant dix ans à compter de la mise sur le marché du produit.[^44]
 
 ###### Art. 12 Accomplissement des exigences
 
-<sup>1</sup> La preuve de la conformité aux exigences essentielles prévues à l’annexe II de la directive 2014/28/UE[^42] est réputée fournie lorsque les matières explosives sont attestées conformes par un centre d’évaluation de la conformité au sens de l’art. 15.[^43]
+<sup>1</sup> La preuve de la conformité aux exigences essentielles prévues à l’annexe II de la directive 2014/28/UE[^45] est réputée fournie lorsque les matières explosives sont attestées conformes par un centre d’évaluation de la conformité au sens de l’art. 15.[^46]
 
 <sup>2</sup> Lorsque les matières explosives sont fabriquées conformément aux normes techniques au sens de l’art. 10, elles sont présumées satisfaire aux exigences essentielles.
 
@@ -190,9 +190,9 @@ La documentation technique doit être rédigée dans une des langues officielles
 
 <sup>3</sup> La documentation technique doit être conservée pendant au moins dix ans à compter de la dernière date de fabrication du produit.
 
-###### Art. 14[^44] Procédures d’évaluation de la conformité
+###### Art. 14[^47] Procédures d’évaluation de la conformité
 
-Pour fournir la preuve de la conformité des matières explosives aux exigences essentielles, l’une des procédures ci-dessous prévues à l’annexe III de la directive 2014/28/UE[^45] doit être suivie:
+Pour fournir la preuve de la conformité des matières explosives aux exigences essentielles, l’une des procédures ci-dessous prévues à l’annexe III de la directive 2014/28/UE[^48] doit être suivie:
 
 - a.
   l’examen UE de type (module B) en relation, au choix, avec:
@@ -208,7 +208,7 @@ Pour fournir la preuve de la conformité des matières explosives aux exigences 
 
 Les laboratoires d’essais et les organismes d’évaluation de la conformité, chargés de dresser les rapports et de délivrer les attestations suivant les procédures visées à l’art. 14, doivent:
 
-- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^46];
+- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^49];
 - b. être reconnus par la Suisse dans le cadre d’accords internationaux, ou
 - c. être habilités à un autre titre par le droit fédéral.
 
@@ -216,45 +216,45 @@ Les laboratoires d’essais et les organismes d’évaluation de la conformité,
 
 ###### Art. 16 Contrôle ultérieur
 
-<sup>1</sup> L’OCEP vérifie par sondage inopiné que les matières explosives mises à disposition sur le marché répondent aux exigences de conformité de la présente ordonnance. À cette fin, il collabore avec les organes d’exécution cantonaux et il peut faire appel à des services spécialisés.[^47]
+<sup>1</sup> L’OCE vérifie par sondage inopiné que les matières explosives mises à disposition sur le marché répondent aux exigences de conformité de la présente ordonnance. À cette fin, il collabore avec les organes d’exécution cantonaux et il peut faire appel à des services spécialisés.[^50]
 
-<sup>2</sup> Les organes d’exécution cantonaux annoncent sans délai à l’OCEP[^48] les découvertes de matières explosives non conformes.
+<sup>2</sup> Les organes d’exécution cantonaux annoncent sans délai à l’OCE[^51] les découvertes de matières explosives non conformes.
 
 <sup>3</sup> Aux fins de vérifier la conformité, les organes de contrôle sont habilités, durant les heures de travail habituelles, à pénétrer à l’improviste dans les locaux d’exploitation et les entrepôts et à les inspecter, à examiner les documents utiles, à prendre des renseignements, à faire procéder à des essais, ainsi qu’à demander ou prélever des échantillons.
 
-<sup>4</sup> L’OCEP peut exiger de l’Office fédéral de la douane et de la sécurité des frontières[^49] qu’il lui annonce, durant une période déterminée, l’importation de matières explosives dûment désignées. Il doit en faire une description précise.
+<sup>4</sup> L’OCE peut exiger de l’Office fédéral de la douane et de la sécurité des frontières[^52] qu’il lui annonce, durant une période déterminée, l’importation de matières explosives dûment désignées. Il doit en faire une description précise.
 
-###### Art. 17 Mesures en cas de non-conformité de matières explosives[^50]
+###### Art. 17 Mesures en cas de non-conformité de matières explosives[^53]
 
-<sup>1</sup> Si l’OCEP, se fondant sur les renseignements reçus, conclut que des matières explosives mises à disposition sur le marché ne répondent pas aux exigences de la présente ordonnance, il enjoint au fabricant ou à l’importateur d’adapter ces matières aux prescriptions, sous peine de leur retrait du marché.[^51]
+<sup>1</sup> Si l’OCE, se fondant sur les renseignements reçus, conclut que des matières explosives mises à disposition sur le marché ne répondent pas aux exigences de la présente ordonnance, il enjoint au fabricant ou à l’importateur d’adapter ces matières aux prescriptions, sous peine de leur retrait du marché.[^54]
 
-<sup>2</sup> Si des matières explosives non conformes risquent de mettre en danger l’intégrité corporelle des personnes et des biens lorsqu’elles sont utilisées conformément à leur destination, l’OCEP prend les mesures qui s’imposent pour placer sous scellés les marchandises contestées, pour les retirer du marché et prévenir leur commercialisation ultérieure.
+<sup>2</sup> Si des matières explosives non conformes risquent de mettre en danger l’intégrité corporelle des personnes et des biens lorsqu’elles sont utilisées conformément à leur destination, l’OCE prend les mesures qui s’imposent pour placer sous scellés les marchandises contestées, pour les retirer du marché et prévenir leur commercialisation ultérieure.
 
-<sup>3</sup> L’OCEP est compétent pour accorder l’entraide administrative internationale. Il informe notamment la Commission européenne et les États membres de l’UE des mesures prises sur la base du présent article. Les restrictions fixées à l’art. 22 LETC sont applicables.[^52]
+<sup>3</sup> L’OCE est compétent pour accorder l’entraide administrative internationale. Il informe notamment la Commission européenne et les États membres de l’UE des mesures prises sur la base du présent article. Les restrictions fixées à l’art. 22 LETC sont applicables.[^55]
 
 ###### Art. 18 Marquage
 
 <sup>1</sup> L’explosif doit contenir une substance de marquage répartie de façon uniforme permettant, lors même qu’il a explosé, d’en déceler avec certitude la provenance et la période de fabrication.
 
-<sup>2</sup> La substance de marquage et sa proportion dans l’explosif doivent être agréées par l’OCEP.
+<sup>2</sup> La substance de marquage et sa proportion dans l’explosif doivent être agréées par l’OCE.
 
-<sup>3</sup> L’OCEP fixe le procédé de marquage, opère des contrôles sur celui-ci et l’adapte lorsque les conditions l’exigent.
+<sup>3</sup> L’OCE fixe le procédé de marquage, opère des contrôles sur celui-ci et l’adapte lorsque les conditions l’exigent.
 
 ###### Art. 19 Marquage aux fins de détection
 
 Les explosifs au sens de la Convention internationale du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection doivent renfermer un agent de détection homogène dans la concentration minimale fixée dans ladite convention.
 
-###### Art. 20 Marquage des mèches d’allumage de sûreté et des cordeaux détonants[^53]
+###### Art. 20 Marquage des mèches d’allumage de sûreté et des cordeaux détonants[^56]
 
 <sup>1</sup> Les mèches d’allumage de sûreté et les cordeaux détonants doivent être pourvus sur toute leur longueur d’un signe caractéristique indiquant quel en est le fabricant, ainsi que le lieu, l’année et le mois de leur fabrication.
 
 <sup>2</sup> Le marquage des mèches d’allumage de sûreté doit rester décelable également après leur emploi.
 
-<sup>3</sup> Il doit en outre être conforme à l’annexe 14.[^54]
+<sup>3</sup> Il doit en outre être conforme à l’annexe 14.[^57]
 
-###### Art. 21 Emballage, indications et désignations[^55]
+###### Art. 21 Emballage, indications et désignations[^58]
 
-<sup>1</sup> L’emballage des matières explosives doit répondre aux prescriptions de l’Accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)[^56] et être marqué en conséquence. Il portera en outre les indications exigées par l’art. 19, al. 3, LExpl et par l’annexe 14.[^57]
+<sup>1</sup> L’emballage des matières explosives doit répondre aux prescriptions de l’Accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)[^59] et être marqué en conséquence. Il portera en outre les indications exigées par l’art. 19, al. 3, LExpl et par l’annexe 14.[^60]
 
 <sup>2</sup>
 
@@ -281,36 +281,36 @@ Sur chaque autre unité d’emballage doivent figurer, en plus des indications e
 
 <sup>3</sup> La douille des détonateurs doit porter le signe du fabricant.
 
-<sup>4</sup> Le marquage des amorces et des détonateurs doit en outre être conforme aux indications exigées par les normes techniques selon l’annexe 14.[^58]
+<sup>4</sup> Le marquage des amorces et des détonateurs doit en outre être conforme aux indications exigées par les normes techniques selon l’annexe 14.[^61]
 
 ## Chapitre 2 Engins pyrotechniques
 
-###### Art. 24[^59] Conditions de mise à disposition sur le marché[^60]
+###### Art. 24[^62] Conditions de mise à disposition sur le marché[^63]
 
 <sup>1</sup>
 
-Peuvent être mis à disposition sur le marché les engins pyrotechniques:[^61]
+Peuvent être mis à disposition sur le marché les engins pyrotechniques:[^64]
 
-- a.[^62] qui répondent aux exigences essentielles de sécurité selon l’annexe I de la directive 2013/29/UE[^63];
+- a.[^65] qui répondent aux exigences essentielles de sécurité selon l’annexe I de la directive 2013/29/UE[^66];
 - b. qui sont attribués à une catégorie selon les art. 6 et 7;
 - c. qui répondent aux exigences formulées à l’art. 26.
 
-<sup>2</sup> Les pièces d’artifice des catégories 1 à 3 doivent en outre être pourvues d’un numéro d’identification-CH. Si celui-ci n’a pas été attribué, une demande doit être adressée à l’OCEP.
+<sup>2</sup> Les pièces d’artifice des catégories 1 à 3 doivent en outre être pourvues d’un numéro d’identification-CH. Si celui-ci n’a pas été attribué, une demande doit être adressée à l’OCE.
 
 <sup>3</sup>
 
 Les dispositions du présent chapitre ne s’appliquent pas:
 
 - a. aux engins pyrotechniques utilisés en quantités limitées par la science, la recherche, le développement ou pour des essais;
-- b. aux engins pyrotechniques destinés à être employés par la police.
+- b.[^67] aux engins pyrotechniques destinés à être utilisés par la police, l’armée ou les administrations militaires fédérales et cantonales ou leurs entreprises.
 
-###### Art. 25[^64] Normes techniques
+###### Art. 25[^68] Normes techniques
 
-Les normes techniques qui se prêtent à la concrétisation des exigences essentielles de l’annexe I de la directive 2013/29/UE[^65] sont désignées conformément à l’art. 6 de la loi du 12 juin 2009 sur la sécurité des produits[^66]. L’OCEP désigne ces normes en accord avec le SECO.
+Les normes techniques qui se prêtent à la concrétisation des exigences essentielles de l’annexe I de la directive 2013/29/UE[^69] sont désignées conformément à l’art. 6 de la loi du 12 juin 2009 sur la sécurité des produits[^70]. L’OCE désigne ces normes en accord avec le SECO.
 
-###### Art. 25a[^67] Procédures d’évaluation de la conformité
+###### Art. 25a[^71] Procédures d’évaluation de la conformité
 
-Pour fournir la preuve de la conformité des engins pyrotechniques aux exigences essentielles, l’une des procédures ci-dessous prévues à l’annexe II de la directive 2013/29/UE[^68] doit être suivie:
+Pour fournir la preuve de la conformité des engins pyrotechniques aux exigences essentielles, l’une des procédures ci-dessous prévues à l’annexe II de la directive 2013/29/UE[^72] doit être suivie:
 
 - a.
   l’examen UE de type (module B) en relation, au choix, avec:
@@ -320,13 +320,13 @@ Pour fournir la preuve de la conformité des engins pyrotechniques aux exigences
 - b. la conformité au type sur la base de la vérification à l’unité (module G), ou
 - c. la conformité sur la base de l’assurance complète de la qualité (module H), dans la mesure où il s’agit de pièces d’artifice de la catégorie F4.
 
-###### Art. 25b[^69] Autres dispositions applicables
+###### Art. 25b[^73] Autres dispositions applicables
 
 Les art. 11 à 13 et 15 à 17 s’appliquent par analogie.
 
-###### Art. 26[^70] Emballage, indications et désignations
+###### Art. 26[^74] Emballage, indications et désignations
 
-<sup>1</sup> L’emballage des engins pyrotechniques doit répondre aux prescriptions de l’ADR[^71] et être marqué en conséquence.
+<sup>1</sup> L’emballage des engins pyrotechniques doit répondre aux prescriptions de l’ADR[^75] et être marqué en conséquence.
 
 <sup>2</sup>
 
@@ -339,19 +339,19 @@ Sur la plus petite unité d’emballage destinée à la vente (emballage par pi�
 - e. le poids brut et la quantité nette de la matière explosive active;
 - f. les informations pertinentes de l’annexe 2;
 - g. pour les engins pyrotechniques destinés à des fins professionnelles, le but de l’utilisation et la date limite d’utilisation fixée par le fabricant;
-- h. pour les pièces d’artifice des catégories 1 à 3, le numéro d’identification-CH attribué par l’OCEP.
+- h. pour les pièces d’artifice des catégories 1 à 3, le numéro d’identification-CH attribué par l’OCE.
 
 <sup>3</sup> Les indications seront clairement signalées et rédigées dans les trois langues officielles.
 
 # Titre 3 Commerce, permis d’acquisition et d’emploi
 
-## Chapitre 1 Production et importation[^72]
+## Chapitre 1 Production et importation[^76]
 
 ### Section 1 Production
 
 ###### Art. 27 Autorisation
 
-<sup>1</sup> L’OCEP accorde les autorisations de production des matières explosives, des engins pyrotechniques et de la poudre de guerre.[^73]
+<sup>1</sup> L’OCE accorde les autorisations de production des matières explosives, des engins pyrotechniques et de la poudre de guerre.[^77]
 
 <sup>2</sup> Doit également détenir une autorisation de production la personne qui ne prépare les matières et les objets qu’à l’endroit de leur utilisation.
 
@@ -369,7 +369,7 @@ La demande d’autorisation contiendra les indications suivantes:
 
 Pour les matières explosives, elle contiendra en plus:
 
-- a. une description complète incluant les données d’identification et le numéro d’identification des Nations Unies[^74];
+- a. une description complète incluant les données d’identification et le numéro d’identification des Nations Unies[^78];
 - b. le cas échéant, l’attestation de conformité d’un organisme notifié.
 
 ###### Art. 29 Autorisation de fabriquer de nouveaux produits
@@ -380,24 +380,24 @@ Pour les matières explosives, elle contiendra en plus:
 
 ###### Art. 30 Autorisations exceptionnelles
 
-Dans les cas particuliers dûment motivés, l’OCEP peut accorder des autorisations exceptionnelles de production pour des produits qui ne répondent pas aux exigences des art. 8 à 25, lorsque la sécurité est suffisamment garantie d’une autre manière.
+Dans les cas particuliers dûment motivés, l’OCE peut accorder des autorisations exceptionnelles de production pour des produits qui ne répondent pas aux exigences des art. 8 à 25, lorsque la sécurité est suffisamment garantie d’une autre manière.
 
 ### Section 2 Importation
 
 ###### Art. 31 Autorisation
 
-<sup>1</sup> L’OCEP accorde les autorisations d’importation des matières explosives, des engins pyrotechniques et de la poudre de guerre.[^75]
+<sup>1</sup> L’OCE accorde les autorisations d’importation des matières explosives, des engins pyrotechniques et de la poudre de guerre.[^79]
 
 <sup>2</sup>
 
 Peuvent être importés sans autorisation:
 
-- a.[^76] dans le trafic touristique, les pièces d’artifices des catégories 1 à 3 jusqu’à un poids global brut de 2,5 kg, à l’exception des pièces d’artifice détonant au sol;
+- a.[^80] dans le trafic touristique, les pièces d’artifices des catégories 1 à 3 jusqu’à un poids global brut de 2,5 kg, à l’exception des pièces d’artifice détonant au sol;
 - b. les engins pyrotechniques faisant partie intégrante de produits soumis à un contrôle officiel.
 
 <sup>3</sup> Une copie de l’autorisation d’importation sera adressée au canton où se trouve le siège commercial de l’importateur.
 
-###### Art. 32[^77] Demande d’autorisation
+###### Art. 32[^81] Demande d’autorisation
 
 <sup>1</sup>
 
@@ -413,7 +413,7 @@ Les demandes d’autorisation indiqueront:
 
 Elles seront accompagnées:
 
-- a. d’une description complète incluant les données d’identification et le numéro d’identification des Nations Unies[^78];
+- a. d’une description complète incluant les données d’identification et le numéro d’identification des Nations Unies[^82];
 - b. d’une déclaration de conformité, le cas échéant d’une attestation y relative.
 
 <sup>3</sup> En plus, pour les matières explosives, on indiquera le code associé à la substance de marquage selon l’art. 18.
@@ -424,7 +424,7 @@ Elles seront accompagnées:
 
 L’art. 30 est également applicable à l’importation.
 
-###### Art. 34[^79]
+###### Art. 34[^83]
 
 ## Chapitre 2 Vente
 
@@ -447,11 +447,9 @@ L’autorisation de vendre sur le territoire suisse des produits au sens de l’
 
 <sup>1</sup> L’entrepôt du vendeur est réputé siège commercial au sens de l’art. 10, al. 2, de la LExpl. Si le vendeur a des succursales dans plusieurs cantons, le canton qui délivre l’autorisation requiert l’accord des autres cantons intéressés. Lorsqu’il y a opposition de la part d’un canton, l’autorisation est refusée ou restreinte en conséquence.
 
-<sup>2</sup> Le canton qui délivre l’autorisation informe l’OCEP en en transmettant une copie.[^80]
+<sup>2</sup> Le canton qui délivre l’autorisation informe l’OCE en en transmettant une copie.[^84]
 
-###### Art. 37 Autorisation pour la remise de matières explosives par des instances militaires
-
-L’autorisation pour la remise de matières explosives par l’armée, les administrations militaires fédérales et cantonales ou leurs entreprises à des offices civils ainsi qu’à des particuliers est octroyée par le Département fédéral de l’économie, de la formation et de la recherche[^81].
+###### Art. 37[^85]
 
 ###### Art. 38 Entrepôts de matières explosives des vendeurs
 
@@ -463,7 +461,7 @@ Après avoir entendu les cantons, le Département fédéral de justice et police
 
 <sup>1</sup> En vue de l’examen des demandes, il pourra être fait appel à des services spécialisés; l’envoi d’un échantillon de la marchandise et de l’emballage pourra être requis.
 
-<sup>2</sup> L’OCEP peut demander aux requérants d’autres informations et documents techniques pour procéder à l’évaluation de la conformité des produits aux exigences des art. 8 à 25*b*.[^82]
+<sup>2</sup> L’OCE peut demander aux requérants d’autres informations et documents techniques pour procéder à l’évaluation de la conformité des produits aux exigences des art. 8 à 25*b*.[^86]
 
 ###### Art. 40 Limitation dans le temps, charges et cessibilité
 
@@ -497,7 +495,7 @@ Les indications fournies dans les demandes sont couvertes par le secret de fonct
 
 ###### Art. 45 Permis d’acquisition pour matières explosives
 
-<sup>1</sup> Toute personne qui entend obtenir un permis d’acquisition pour matières explosives doit fournir les informations prévues à l’annexe 4 et les confirmer par sa signature.[^83] La demande pour un permis d’acquisition doit être remise à l’autorité compétente désignée par le canton.
+<sup>1</sup> Toute personne qui entend obtenir un permis d’acquisition pour matières explosives doit fournir les informations prévues à l’annexe 4 et les confirmer par sa signature.[^87] La demande pour un permis d’acquisition doit être remise à l’autorité compétente désignée par le canton.
 
 <sup>2</sup> Le permis d’acquisition contient toute les indications indispensables à son octroi.
 
@@ -511,7 +509,7 @@ Les indications fournies dans les demandes sont couvertes par le secret de fonct
 
 <sup>3</sup> Le permis d’acquisition pour petits utilisateurs est valable trois mois.
 
-###### Art. 47[^84] Permis d’acquisition pour engins pyrotechniques
+###### Art. 47[^88] Permis d’acquisition pour engins pyrotechniques
 
 <sup>1</sup> Un permis est requis pour l’acquisition d’engins pyrotechniques des catégories T2, P2 et F4.
 
@@ -543,17 +541,17 @@ Les indications fournies dans les demandes sont couvertes par le secret de fonct
 
 <sup>3</sup> Ils peuvent être achetés au fur et à mesure.
 
-## Chapitre 5 Permis d’emploi[^85]
+## Chapitre 5 Permis d’emploi[^89]
 
 ### Section 1 Autorisations de minage et d’emploi
 
 ###### Art. 51 Dispositions générales
 
-<sup>1</sup> Les travaux que le titulaire est habilité à effectuer sont mentionnés dans le permis d’emploi.[^86]
+<sup>1</sup> Les travaux que le titulaire est habilité à effectuer sont mentionnés dans le permis d’emploi.[^90]
 
 <sup>2</sup> Les mentions spécifiques sont attribuées en fonction d’un examen.
 
-###### Art. 52 Mentions[^87]
+###### Art. 52 Mentions[^91]
 
 <sup>1</sup>
 
@@ -573,23 +571,23 @@ Les indications fournies dans les demandes sont couvertes par le secret de fonct
 
 *La mention C* autorise:
 
-- a.[^88] la planification et l’exécution de manière indépendante de travaux de minage ordinaires comportant un risque modéré de dommages;
+- a.[^92] la planification et l’exécution de manière indépendante de travaux de minage ordinaires comportant un risque modéré de dommages;
 - b. la planification, selon les directives écrites (projets, plans, etc.) d’un spécialiste éprouvé, de travaux de minage ordinaires comportant un risque élevé de dommages, et leur exécution sous la surveillance de ce spécialiste.
 
 <sup>4</sup> La mention pour travaux de minage spéciaux autorise l’exécution du type de travail indiqué dans le permis. L’autorisation présuppose, sous réserve de l’al. 5, une mention A, B ou C qui règle la question des risques de dommages admissibles.
 
 <sup>5</sup> L’autorisation pour le déclenchement d’avalanches ne présuppose aucune autre mention.
 
-<sup>6</sup> Le permis d’emploi d’engins pyrotechniques autorise l’utilisation, de manière indépendante, des engins pyrotechniques des catégories T2, P2 et F4 dûment désignés.[^89]
+<sup>6</sup> Le permis d’emploi d’engins pyrotechniques autorise l’utilisation, de manière indépendante, des engins pyrotechniques des catégories T2, P2 et F4 dûment désignés.[^93]
 
-<sup>6bis</sup> L’utilisation d’un engin pyrotechnique de catégorie P2 est exemptée de permis d’emploi s’il s’agit d’un produit prêt à l’emploi.[^90]
+<sup>6bis</sup> L’utilisation d’un engin pyrotechnique de catégorie P2 est exemptée de permis d’emploi s’il s’agit d’un produit prêt à l’emploi.[^94]
 
 <sup>7</sup>
 
 N’ont pas besoin de permis d’emploi d’engins pyrotechniques, les personnes:
 
 - a. de l’industrie automobile ou aéronautique qui installent, modifient, remettent en état ou démontent des engins pyrotechniques de la catégorie P2 dans le cadre de leur activité professionnelle, et
-- b. qui disposent, en raison de leur formation professionnelle, des connaissances techniques requises.[^91]
+- b. qui disposent, en raison de leur formation professionnelle, des connaissances techniques requises.[^95]
 
 ###### Art. 53 Définitions
 
@@ -597,7 +595,7 @@ N’ont pas besoin de permis d’emploi d’engins pyrotechniques, les personnes
 
 <sup>2</sup> Les travaux de minage spéciaux exigent des connaissances spécifiques, par exemple pour déclencher des avalanches, miner des édifices, exécuter des tirs sous l’eau ou détruire des quantités importantes de matières explosives.
 
-<sup>3</sup> Les risques de dommages lors de travaux de minage sont considérés comme minimes, modérés ou élevés. Les limites entre les trois degrés sont fixées par le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^92] au moyen d’un aide-mémoire de planification. Ce dernier tient compte de la formation exigée en rapport avec les différentes mentions.
+<sup>3</sup> Les risques de dommages lors de travaux de minage sont considérés comme minimes, modérés ou élevés. Les limites entre les trois degrés sont fixées par le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^96] au moyen d’un aide-mémoire de planification. Ce dernier tient compte de la formation exigée en rapport avec les différentes mentions.
 
 <sup>4</sup> Un minage comprend la mise à feu instantanée ou retardée d’une ou de plusieurs charges explosives.
 
@@ -622,7 +620,7 @@ Est admise aux cours et examens toute personne qui:
 
 ###### Art. 56 Examens
 
-<sup>1</sup> Chaque examen doit être axé sur une seule autorisation.[^93]
+<sup>1</sup> Chaque examen doit être axé sur une seule autorisation.[^97]
 
 <sup>2</sup>
 
@@ -635,11 +633,11 @@ L’examen portera:
 
 <sup>1</sup> Quiconque a réussi l’examen reçoit un certificat et le permis.
 
-<sup>2</sup> Le permis est établi par le SEFRI. Il est signé par le président d’un des comités de la commission d’examen et par un représentant du SEFRI.[^94]
+<sup>2</sup> Le permis est établi par le SEFRI. Il est signé par le président d’un des comités de la commission d’examen et par un représentant du SEFRI.[^98]
 
-<sup>3</sup> ...[^95]
+<sup>3</sup> ...[^99]
 
-###### Art. 57a[^96] Registre des permis
+###### Art. 57a[^100] Registre des permis
 
 <sup>1</sup>
 
@@ -657,7 +655,7 @@ Le SEFRI consigne les permis délivrés dans un registre comprenant les données
 
 Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent consulter en ligne le registre des permis:
 
-- a. l’OCEP;
+- a. l’OCE;
 - b. les services spécialisés cantonaux.
 
 <sup>3</sup> Les données sont effacées après le 99<sup>e</sup> anniversaire du titulaire.
@@ -666,23 +664,19 @@ Dans l’accomplissement de leurs tâches légales, les autorités suivantes peu
 
 <sup>1</sup> Le permis a une durée de validité indéterminée.
 
-<sup>2</sup> Toutefois, si plus de cinq ans se sont écoulés depuis le dernier examen ou la dernière formation complémentaire suivie par le titulaire, ce dernier doit participer à un cours complémentaire, avant d’utiliser des matières explosives ou des engins pyrotechniques.[^97]
+<sup>2</sup> Toutefois, si plus de cinq ans se sont écoulés depuis le dernier examen ou la dernière formation complémentaire suivie par le titulaire, ce dernier doit participer à un cours complémentaire, avant d’utiliser des matières explosives ou des engins pyrotechniques.[^101]
 
 <sup>3</sup> Le SEFRI fixe par voie de directives le programme de formation complémentaire.
 
-###### Art. 58a[^98]
+###### Art. 58a[^102]
 
-###### Art. 58b[^99] Dispense de l’obligation de participer à une formation complémentaire en raison de la pandémie de COVID-19
-
-<sup>1</sup> L’obligation de participer à un cours complémentaire au sens de l’art. 58, al. 2, ne s’applique pas, jusqu’au 27 septembre 2021, aux titulaires de permis ayant passé leur dernier examen ou suivi leur dernière formation complémentaire après le 31 décembre 2014.
-
-<sup>2</sup> Le SEFRI peut prolonger par décisions de portée générale le délai visé à l’al. 1 jusqu’au 31 décembre 2022 au plus tard pour les titulaires de permis ayant passé leur dernier examen ou suivi leur dernière formation complémentaire après le 31 décembre 2014 et qui n’ont pas pu prendre part à un cours complémentaire parce que celui-ci n’a pas eu lieu en raison de la pandémie de COVID-19. Il publie les décisions de portée générale dans la Feuille fédérale.
+###### Art. 58b[^103]
 
 ###### Art. 59 Reconnaissance d’autres permis
 
 <sup>1</sup>
 
-La commission d’examen[^100] décide de cas en cas:
+La commission d’examen[^104] décide de cas en cas:
 
 - a. si elle accepte des permis non concernés par la présente ordonnance;
 - b. si le titulaire d’un tel permis doit subir un examen complémentaire.
@@ -693,7 +687,7 @@ La commission d’examen[^100] décide de cas en cas:
 
 ###### Art. 60 Retrait du permis
 
-<sup>1</sup> Lorsque le titulaire du permis a fait l’objet d’une condamnation passée en force pour violation grave des mesures de protection ou de sécurité, ou pour un délit à l’explosif, le permis sera retiré par l’autorité compétente du canton où ledit titulaire a son domicile.
+<sup>1</sup> Lorsque le titulaire du permis a fait l’objet d’une condamnation pour violation grave des mesures de protection ou de sécurité, ou en présence d’un des motifs visés à l’art. 14*a*, al. 1, LExpl, le permis lui est retiré par l’autorité compétente du canton où il a son domicile.[^105]
 
 <sup>2</sup> Le permis peut aussi être retiré lorsque des indices permettent de conclure que la conduite du titulaire n’offre plus la garantie d’une utilisation licite et conforme aux règles de l’art des matières explosives ou des engins pyrotechniques.
 
@@ -701,7 +695,7 @@ La commission d’examen[^100] décide de cas en cas:
 
 <sup>4</sup> Les organes d’exécution saisissent le permis lorsqu’une procédure de retrait est envisagée. Le permis reste séquestré jusqu’à clôture de la procédure. Les autorisations de minage et d’emploi sont retirées durant cette période.
 
-<sup>5</sup> L’OCEP informe l’autorité cantonale compétente des décisions pénales qui peuvent entraîner un retrait de permis.
+<sup>5</sup> L’OCE informe l’autorité cantonale compétente des décisions pénales qui peuvent entraîner un retrait de permis.
 
 <sup>6</sup> Le canton communique par écrit et sans délai les retraits de permis au SEFRI.
 
@@ -737,7 +731,7 @@ Elles règlent en particulier les points suivants:
 
 ###### Art. 64 Modification et retrait de l’approbation d’un règlement
 
-<sup>1</sup> Le SEFRI peut demander aux associations organisatrices de modifier les règlements lorsque les conditions évoluent, notamment lorsque les règles généralement reconnues par la technique ont changé.[^101]
+<sup>1</sup> Le SEFRI peut demander aux associations organisatrices de modifier les règlements lorsque les conditions évoluent, notamment lorsque les règles généralement reconnues par la technique ont changé.[^106]
 
 <sup>2</sup> Le SEFRI peut retirer l’approbation d’un règlement si l’association organisatrice ne se conforme pas aux prescriptions régissant la mise sur pied des cours et des examens.
 
@@ -745,15 +739,15 @@ Elles règlent en particulier les points suivants:
 
 <sup>1</sup> Les participants aux cours et les candidats aux examens reçoivent de la commission d’examen compétente la documentation ayant trait à la formation et aux examens.
 
-<sup>2</sup> La documentation doit répondre aux règles généralement reconnues par la technique ainsi qu’à l’étendue de l’autorisation arrêtée par les règlements, et être approuvée par un comité d’experts correspondant.[^102]
+<sup>2</sup> La documentation doit répondre aux règles généralement reconnues par la technique ainsi qu’à l’étendue de l’autorisation arrêtée par les règlements, et être approuvée par un comité d’experts correspondant.[^107]
 
-### Section 4 Comités d’experts[^103]
+### Section 4 Comités d’experts[^108]
 
 ###### Art. 66
 
 <sup>1</sup>
 
-Les comités d’experts sont des organes consultatifs ad hoc du SEFRI qui remplissent les tâches suivantes:[^104]
+Les comités d’experts sont des organes consultatifs ad hoc du SEFRI qui remplissent les tâches suivantes:[^109]
 
 - a. coordination des prescriptions ayant trait à la formation et aux examens;
 - b. évaluation des documentations relatives à la formation et aux examens;
@@ -761,20 +755,20 @@ Les comités d’experts sont des organes consultatifs ad hoc du SEFRI qui rempl
 - d. attribution des travaux de minage et des engins pyrotechniques aux catégories d’autorisation respectives;
 - e. reconnaissance de permis.
 
-<sup>2</sup> Le SEFRI décide, en fonction des tâches et du sujet à traiter, de la convocation et de la composition du comité d’experts. Il le préside et en assure le secrétariat.[^105]
+<sup>2</sup> Le SEFRI décide, en fonction des tâches et du sujet à traiter, de la convocation et de la composition du comité d’experts. Il le préside et en assure le secrétariat.[^110]
 
 ### Section 5 Commerce facilité
 
 ###### Art. 67
 
-Lorsque les matières explosives ou les engins pyrotechniques servent en quantités limitées à des buts visés par la science, la recherche, le développement ou pour des essais, au sens des art. 8, al. 2, et 24, al. 3, les dispositions ci-après sont applicables:[^106]
+Lorsque les matières explosives ou les engins pyrotechniques servent en quantités limitées à des buts visés par la science, la recherche, le développement ou pour des essais, au sens des art. 8, al. 2, et 24, al. 3, les dispositions ci-après sont applicables:[^111]
 
 - a. Des autorisations d’importation peuvent aussi être octroyées pour les matières explosives qui ne répondent pas aux prescriptions d’homologation des art. 8 à 23.
-- a<sup>bis</sup>.[^107] des autorisations d’importation peuvent aussi être octroyées pour les engins pyrotechniques qui ne répondent pas aux prescriptions des art. 24 à 26;
-- b.[^108] l’établissement d’un permis d’acquisition ne doit pas être subordonné à la présentation d’un permis d’emploi;
+- a<sup>bis</sup>.[^112] des autorisations d’importation peuvent aussi être octroyées pour les engins pyrotechniques qui ne répondent pas aux prescriptions des art. 24 à 26;
+- b.[^113] l’établissement d’un permis d’acquisition ne doit pas être subordonné à la présentation d’un permis d’emploi;
 - c. Les acquéreurs de matières explosives sont autorisés à les conserver sans limitation de temps, conformément aux prescriptions d’entreposage de la présente ordonnance.
 - d. Les acquéreurs sont astreints à tenir des registres, à l’instar de ceux tenus par les gros utilisateurs.
-- e.[^109] l’utilisation conforme à leur destination de matières explosives ou d’engins pyrotechniques ne nécessite pas de permis d’emploi; leur maniement n’est autorisé qu’aux personnes qui peuvent justifier de connaissances techniques suffisantes touchant aux opérations avec des substances explosibles ou sous la surveillance de ces personnes.
+- e.[^114] l’utilisation conforme à leur destination de matières explosives ou d’engins pyrotechniques ne nécessite pas de permis d’emploi; leur maniement n’est autorisé qu’aux personnes qui peuvent justifier de connaissances techniques suffisantes touchant aux opérations avec des substances explosibles ou sous la surveillance de ces personnes.
 
 # Titre 4 Règles générales de comportement
 
@@ -798,7 +792,7 @@ Lorsque les matières explosives ou les engins pyrotechniques servent en quantit
 
 ###### Art. 70
 
-Le mode de construction, l’aménagement et l’exploitation des installations et bâtiments dans lesquels sont fabriqués des matières explosives, des engins pyrotechniques et de la poudre de guerre seront conformes aux prescriptions de la législation sur le travail et des ordonnances d’exécution 3 et 4 y relatives du 18 août 1993[^110].
+Le mode de construction, l’aménagement et l’exploitation des installations et bâtiments dans lesquels sont fabriqués des matières explosives, des engins pyrotechniques et de la poudre de guerre seront conformes aux prescriptions de la législation sur le travail et des ordonnances d’exécution 3 et 4 y relatives du 18 août 1993[^115].
 
 # Titre 6 Entreposage
 
@@ -830,7 +824,7 @@ Les entrepôts existants seront adaptés aux prescriptions de la présente ordon
 
 ### Section 2 Engins pyrotechniques
 
-###### Art. 72[^111] Entrepôts des fabricants d’engins pyrotechniques destinés à des fins professionnelles
+###### Art. 72[^116] Entrepôts des fabricants d’engins pyrotechniques destinés à des fins professionnelles
 
 <sup>1</sup> Les fabricants d’engins pyrotechniques de la catégorie P2 doivent entreposer ceux‑ci selon les prescriptions applicables aux entrepôts de matières explosives des fabricants.
 
@@ -838,7 +832,7 @@ Les entrepôts existants seront adaptés aux prescriptions de la présente ordon
 
 ###### Art. 73 Entreposage des pièces d’artifice dans les fabriques
 
-<sup>1</sup> Les fabricants de pièces d’artifice doivent entreposer les produits finis dans des bâtiments isolés, à un étage, distants de la partie dangereuse de l’exploitation d’au moins 15 m et des biens-fonds voisins d’au moins 20 m. La distance entre les entrepôts peut être ramenée à 7,5 m pour autant que les prescriptions de protection contre le feu de l’Association des établissements cantonaux d’assurance incendie (AEAI)[^112] soient respectées.[^113]
+<sup>1</sup> Les fabricants de pièces d’artifice doivent entreposer les produits finis dans des bâtiments isolés, à un étage, distants de la partie dangereuse de l’exploitation d’au moins 15 m et des biens-fonds voisins d’au moins 20 m. La distance entre les entrepôts peut être ramenée à 7,5 m pour autant que les prescriptions de protection contre le feu de l’Association des établissements cantonaux d’assurance incendie (AEAI)[^117] soient respectées.[^118]
 
 <sup>2</sup> Les portes et les fenêtres des locaux d’entreposage ne doivent pas ouvrir sur les portes et fenêtres d’autres bâtiments.
 
@@ -864,7 +858,7 @@ Les entrepôts existants seront adaptés aux prescriptions de la présente ordon
 
 <sup>4</sup> Lorsque plusieurs entrepôts ou magasins pénétrables sont édifiés, on veillera à respecter entre eux une distance correspondant au moins au rayon du cratère (voir annexe 7); les bâtiments seront séparés les uns des autres par un remblai qui ne permet aucun passage.
 
-<sup>5</sup> Si les distances prévues aux annexes 5 et 6 ne peuvent être respectées, l’autorité compétente peut, d’entente avec l’OCEP, accorder des dérogations dans la mesure où le requérant fournit la preuve que la sécurité des personnes et des biens d’autrui est suffisamment assurée par d’autres moyens, par exemple en calculant et en évaluant le risque en accord avec les règles de la science et de la technique.
+<sup>5</sup> Si les distances prévues aux annexes 5 et 6 ne peuvent être respectées, l’autorité compétente peut, d’entente avec l’OCE, accorder des dérogations dans la mesure où le requérant fournit la preuve que la sécurité des personnes et des biens d’autrui est suffisamment assurée par d’autres moyens, par exemple en calculant et en évaluant le risque en accord avec les règles de la science et de la technique.
 
 ###### Art. 75 Exigences minimales en matière de construction; aération
 
@@ -906,13 +900,13 @@ Les entrepôts existants seront adaptés aux prescriptions de la présente ordon
 
 <sup>1</sup> Toutes les portes des entrepôts et magasins pénétrables doivent s’ouvrir vers l’extérieur.
 
-<sup>2</sup> Les portes extérieures doivent au moins répondre aux exigences de résistance aux intrusions de la classe 5 en vertu de la prénorme européenne (ENV) 1627[^114], et des exigences EI60 selon les prescriptions de protection contre le feu de l’AEAI[^115], et présenter une butée cachée sur les quatre côtés.[^116]
+<sup>2</sup> Les portes extérieures doivent au moins répondre aux exigences de résistance aux intrusions de la classe 5 en vertu de la prénorme européenne (ENV) 1627[^119], et des exigences EI60 selon les prescriptions de protection contre le feu de l’AEAI[^120], et présenter une butée cachée sur les quatre côtés.[^121]
 
 <sup>3</sup> Les portes intérieures entre la chambre des moyens d’allumage, une éventuelle antichambre et le dépôt des explosifs proprement dit seront construites, selon leur grandeur, en tôle d’acier de 2–4 mm d’épaisseur, avec un acier profilé, ou en d’autres matériaux résistant au feu, d’une épaisseur minimale de 4 cm; elles seront munies d’un verrou ou d’une serrure en applique.
 
 ###### Art. 79 Verrouillage des portes
 
-<sup>1</sup> La porte doit être munie d’une solide serrure à barre, à deux verrous. Elle peut être équipée, soit d’une serrure intérieure pour clef à double panneton, soit d’une serrure à double cylindre prolongée vers l’extérieur et suffisamment blindée, soit d’une serrure de nouvelle génération assurant une sécurité équivalente. La poignée du mécanisme actionnant les barres (actionnement du verrou) doit être démontable ou munie d’un point de rupture.[^117]
+<sup>1</sup> La porte doit être munie d’une solide serrure à barre, à deux verrous. Elle peut être équipée, soit d’une serrure intérieure pour clef à double panneton, soit d’une serrure à double cylindre prolongée vers l’extérieur et suffisamment blindée, soit d’une serrure de nouvelle génération assurant une sécurité équivalente. La poignée du mécanisme actionnant les barres (actionnement du verrou) doit être démontable ou munie d’un point de rupture.[^122]
 
 <sup>2</sup> À la serrure intérieure correspondra une clef à double panneton, avec au moins neuf ergots de précision et une tige prolongée.
 
@@ -922,13 +916,13 @@ Les entrepôts existants seront adaptés aux prescriptions de la présente ordon
 
 ###### Art. 80 Installations électriques
 
-<sup>1</sup> Les installations électriques seront aménagées conformément aux règles de la technique pour les locaux exposés à des risques d’incendie. Sont considérées comme des règles reconnues de la technique en particulier les normes de l’IEC[^118] et du CENELEC[^119]. Là où des normes internationalement harmonisées font défaut, les normes suisses restent valables.
+<sup>1</sup> Les installations électriques seront aménagées conformément aux règles de la technique pour les locaux exposés à des risques d’incendie. Sont considérées comme des règles reconnues de la technique en particulier les normes de l’IEC[^123] et du CENELEC[^124]. Là où des normes internationalement harmonisées font défaut, les normes suisses restent valables.
 
 <sup>2</sup> Seul l’éclairage électrique est admis.
 
 <sup>3</sup> Pour le chauffage, seules seront utilisées des installations qui ne peuvent provoquer ni une inflammation ni une décomposition des matières entreposées.
 
-<sup>4</sup> Toutes les parties des entrepôts et magasins pénétrables construites en métal et leurs installations doivent être reliées entre elles par de bons conducteurs de courant, assurant une protection contre les effets électrostatiques, et mises à la terre au même endroit. Le paratonnerre doit être monté selon les prescriptions de l’Association Suisse des Électriciens (ASE)[^120].
+<sup>4</sup> Toutes les parties des entrepôts et magasins pénétrables construites en métal et leurs installations doivent être reliées entre elles par de bons conducteurs de courant, assurant une protection contre les effets électrostatiques, et mises à la terre au même endroit. Le paratonnerre doit être monté selon les prescriptions de l’Association Suisse des Électriciens (ASE)[^125].
 
 ###### Art. 81 Équipement particulier et avis
 
@@ -975,11 +969,11 @@ Les réserves existant sur les chantiers et les autres emplacements d’utilisat
 
 ### Section 2 Engins pyrotechniques
 
-###### Art. 86[^121] Engins pyrotechniques destinés à des fins professionnelles
+###### Art. 86[^126] Engins pyrotechniques destinés à des fins professionnelles
 
-<sup>1</sup> Les engins pyrotechniques de la catégorie P2 sont entreposés et conservés selon les prescriptions applicables aux engins pyrotechniques (art. 87 à 89).[^122]
+<sup>1</sup> Les engins pyrotechniques de la catégorie P2 sont entreposés et conservés selon les prescriptions applicables aux engins pyrotechniques (art. 87 à 89).[^127]
 
-<sup>1bis</sup> L’OCEP peut également demander que certains engins soient entreposés et conservés selon les prescriptions applicables aux matières explosives (art. 74 à 84). Le cas échéant, il peut autoriser sans limitation de temps leur conservation dans des récipients à matières explosives (art. 84) jusqu’à un contenu net de 25 kg au maximum d’explosifs ou de substances explosives.[^123]
+<sup>1bis</sup> L’OCE peut également demander que certains engins soient entreposés et conservés selon les prescriptions applicables aux matières explosives (art. 74 à 84). Le cas échéant, il peut autoriser sans limitation de temps leur conservation dans des récipients à matières explosives (art. 84) jusqu’à un contenu net de 25 kg au maximum d’explosifs ou de substances explosives.[^128]
 
 <sup>2</sup> Les engins des catégories T1, T2, et P1 peuvent être entreposés et conservés selon les prescriptions applicables aux pièces d’artifice (art. 87 à 89).
 
@@ -991,7 +985,7 @@ Les réserves existant sur les chantiers et les autres emplacements d’utilisat
 
 <sup>3</sup> Les entrepôts doivent avoir au moins une porte s’ouvrant dans la direction à suivre en cas de fuite, marquée comme sortie de secours.
 
-<sup>4</sup> Les installations électriques seront aménagées conformément aux règles de la technique pour les locaux exposés à des risques d’incendie. Sont en particulier considérées comme des règles reconnues de la technique les normes de l’IEC[^124] et du CENELEC[^125]. Là où des normes internationalement harmonisées font défaut, les normes suisses restent valables. Les constructions doivent être équipées d’un paratonnerre selon les prescriptions de l’ASE[^126].
+<sup>4</sup> Les installations électriques seront aménagées conformément aux règles de la technique pour les locaux exposés à des risques d’incendie. Sont en particulier considérées comme des règles reconnues de la technique les normes de l’IEC[^129] et du CENELEC[^130]. Là où des normes internationalement harmonisées font défaut, les normes suisses restent valables. Les constructions doivent être équipées d’un paratonnerre selon les prescriptions de l’ASE[^131].
 
 <sup>5</sup> Les locaux servant à la conservation de pièces d’artifice jusqu’à 300 kg, poids brut, sont réputés petits entrepôts. Ils peuvent être situés dans une zone d’habitation, mais doivent être réfractaires au feu et ne pas contenir d’autres marchandises ou matières inflammables.
 
@@ -1001,7 +995,7 @@ Les réserves existant sur les chantiers et les autres emplacements d’utilisat
 
 ###### Art. 88 Prescriptions d’exploitation pour grands et petits entrepôts
 
-<sup>1</sup> Dans les entrepôts, seuls les travaux généraux d’entreposage et d’expédition peuvent être exécutés. L’interdiction de fumer et d’utiliser du feu ou une flamme libre sera signalée de manière bien visible et distincte. Les engins pyrotechniques seront entreposés au frais et au sec et, autant que possible, dans leur emballage d’expédition ou d’assortiment.[^127]
+<sup>1</sup> Dans les entrepôts, seuls les travaux généraux d’entreposage et d’expédition peuvent être exécutés. L’interdiction de fumer et d’utiliser du feu ou une flamme libre sera signalée de manière bien visible et distincte. Les engins pyrotechniques seront entreposés au frais et au sec et, autant que possible, dans leur emballage d’expédition ou d’assortiment.[^132]
 
 <sup>2</sup> L’accès aux locaux ne sera permis qu’aux personnes qui y sont occupées selon les instructions d’un surveillant responsable. En quittant les locaux, on prendra soin de les fermer à clef.
 
@@ -1027,7 +1021,7 @@ Les exploitants d’entreprises commerciales et de magasins désigneront pour l�
 
 # Titre 7 Transport de matières explosives
 
-###### Art. 91 Transport sur les routes réservées à l’usage privé et transport vers les lieux d’utilisation [^128]
+###### Art. 91 Transport sur les routes réservées à l’usage privé et transport vers les lieux d’utilisation [^133]
 
 <sup>1</sup> Sur les routes et chemins réservés à l’usage privé, les explosifs et moyens d’allumage peuvent être transportés sur le même véhicule. Ils seront laissés dans leurs emballages d’expédition et déposés dans des compartiments séparés du véhicule.
 
@@ -1037,9 +1031,9 @@ Les exploitants d’entreprises commerciales et de magasins désigneront pour l�
 
 <sup>4</sup> Le transport de matières explosives, même en petites quantités, ou à la main sur les lieux d’utilisation, n’est licite que si l’on utilise des emballages résistants ou des récipients fermés.
 
-###### Art. 91a[^129] Formulaire d’accompagnement pour le transport intercommunautaire[^130]
+###### Art. 91a[^134] Formulaire d’accompagnement pour le transport intercommunautaire[^135]
 
-<sup>1</sup> Les matières explosives transportées sont accompagnées du «document sur le transfert intracommunautaire d’explosifs» prévu par la décision 2004/388/CE[^131], à l’exception des emblèmes de l’UE.
+<sup>1</sup> Les matières explosives transportées sont accompagnées du «document sur le transfert intracommunautaire d’explosifs» prévu par la décision 2004/388/CE[^136], à l’exception des emblèmes de l’UE.
 
 <sup>2</sup> Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 
@@ -1053,9 +1047,9 @@ Les exploitants d’entreprises commerciales et de magasins désigneront pour l�
 
 <sup>2</sup> Pour déterminer ces règles, on se référera notamment à la documentation ayant trait à la formation et aux examens, ainsi qu’aux données du fabricant et aux modes d’emploi.
 
-###### Art. 93 Responsabilité des titulaires de permis d’emploi[^132]
+###### Art. 93 Responsabilité des titulaires de permis d’emploi[^137]
 
-<sup>1</sup> Les travaux de minage et ceux impliquant des engins pyrotechniques des catégories T2, P2 ou F4 doivent être dirigés par des personnes titulaires d’un permis d’emploi, sous réserve de l’art. 52, al. 6<sup>bis</sup> et 7. Ces personnes sont responsables de l’observation des prescriptions et des règles généralement reconnues par la technique.[^133]
+<sup>1</sup> Les travaux de minage et ceux impliquant des engins pyrotechniques des catégories T2, P2 ou F4 doivent être dirigés par des personnes titulaires d’un permis d’emploi, sous réserve de l’art. 52, al. 6<sup>bis</sup> et 7. Ces personnes sont responsables de l’observation des prescriptions et des règles généralement reconnues par la technique.[^138]
 
 <sup>2</sup> Lorsqu’il est fait appel à des spécialistes éprouvés, ceux-ci sont responsables de l’exécution des travaux conformément au plan qu’ils ont établi.
 
@@ -1103,7 +1097,7 @@ Les exploitants d’entreprises commerciales et de magasins désigneront pour l�
 
 <sup>3</sup> Les spécifications techniques nécessaires à une utilisation sûre doivent figurer sur les appareils.
 
-<sup>4</sup> Les appareils doivent en outre répondre aux exigences essentielles de sécurité de fonctionnement prévues par la loi du 12 juin 2009 sur la sécurité des produits[^134] et de l’ordonnance du 19 mai 2010 sur la sécurité des produits[^135], qui en découle.[^136]
+<sup>4</sup> Les appareils doivent en outre répondre aux exigences essentielles de sécurité de fonctionnement prévues par la loi du 12 juin 2009 sur la sécurité des produits[^139] et de l’ordonnance du 19 mai 2010 sur la sécurité des produits[^140], qui en découle.[^141]
 
 ###### Art. 99 Distances de sécurité par rapport aux installations d’énergie électrique
 
@@ -1138,7 +1132,7 @@ Les travaux de minage à proximité de voies de communications publiques ou de r
 Le chef mineur doit veiller à ce que:
 
 - a. le tir ne mette pas en danger des personnes, des biens d’autrui ou l’environnement;
-- b. toutes les routes et tous les accès menant à la zone de danger soient barrés et surveillés tant que le danger n’est pas écarté; les prescriptions de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière[^137] sont applicables pour le barrage des voies de communication publiques;
+- b. toutes les routes et tous les accès menant à la zone de danger soient barrés et surveillés tant que le danger n’est pas écarté; les prescriptions de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière[^142] sont applicables pour le barrage des voies de communication publiques;
 - c. les matières explosives sur l’emplacement de tir soient protégées et évacuées à la fin du travail;
 - d. la mise à feu ne s’effectue que sous sa surveillance.
 
@@ -1202,13 +1196,13 @@ Le chef mineur doit donner les signaux suivants:
 
 <sup>2</sup> La destruction de quantités plus importantes de matières explosives est considérée comme travail de minage spécial, qui doit être exécuté conformément aux prescriptions de la CNA.
 
-<sup>3</sup> Seuls les fabricants et les personnes entraînées à cette opération peuvent procéder à la destruction d’engins pyrotechniques. Les opérateurs économiques sont tenus de reprendre les engins pyrotechniques et de les remettre en vue de leur destruction à une personne compétente au sens du présent alinéa.[^138]
+<sup>3</sup> Seuls les fabricants et les personnes entraînées à cette opération peuvent procéder à la destruction d’engins pyrotechniques. Les opérateurs économiques sont tenus de reprendre les engins pyrotechniques et de les remettre en vue de leur destruction à une personne compétente au sens du présent alinéa.[^143]
 
 ###### Art. 109 Élimination ou restitution
 
 Les matières explosives et les engins pyrotechniques qui ne pourront pas être détruits selon l’art. 108 devront être éliminés par leur propriétaire selon les règles de la protection de l’environnement ou restitués dans ce but au fabricant.
 
-# Titre 9 Registres, surveillance, émoluments et coopération technique et scientifique[^139]
+# Titre 9 Registres, surveillance, émoluments et coopération technique et scientifique[^144]
 
 ## Chapitre 1 Registres
 
@@ -1222,17 +1216,17 @@ Les inventaires des fabricants, importateurs, vendeurs et utilisateurs de matiè
 
 - a. les entrées, les sorties et les stocks;
 - b. les noms et adresses des fournisseurs et des clients, ainsi que les dates des opérations commerciales;
-- c.[^140] les données selon l’annexe 14.
+- c.[^145] les données selon l’annexe 14.
 
-<sup>2bis</sup> Les inventaires doivent remplir les exigences de l’annexe 14.[^141]
+<sup>2bis</sup> Les inventaires doivent remplir les exigences de l’annexe 14.[^146]
 
 <sup>3</sup> Les registres renseignent sur les mutations quotidiennes et sur le bilan mensuel.
 
-<sup>4</sup> Les factures et les permis d’acquisition doivent pouvoir être présentés en tout temps en complément des registres. Les utilisateurs doivent en outre pouvoir présenter les attestations, signées par une personne ayant des connaissances particulières, des fournitures journalières adressées au chantier.[^142]
+<sup>4</sup> Les factures et les permis d’acquisition doivent pouvoir être présentés en tout temps en complément des registres. Les utilisateurs doivent en outre pouvoir présenter les attestations, signées par une personne ayant des connaissances particulières, des fournitures journalières adressées au chantier.[^147]
 
 <sup>5</sup> Si des explosifs sont produits dans des mélangeurs sur le lieu d’utilisation, il convient de tenir un registre des genres et quantités de leurs composants.
 
-<sup>6</sup> Les fabricants, importateurs et vendeurs d’engins pyrotechniques et de poudre de guerre doivent tenir un registre de chaque genre d’article, exception faite des pièces d’artifice des catégories 1 à 3 admises dans le commerce de détail, alors que les utilisateurs n’y sont astreints que pour ceux des catégories T2, P2 et F4. Les registres, permis d’acquisition, respectivement autorisations de mise à feu seront conservés en bon ordre pendant dix ans.[^143]
+<sup>6</sup> Les fabricants, importateurs et vendeurs d’engins pyrotechniques et de poudre de guerre doivent tenir un registre de chaque genre d’article, exception faite des pièces d’artifice des catégories 1 à 3 admises dans le commerce de détail, alors que les utilisateurs n’y sont astreints que pour ceux des catégories T2, P2 et F4. Les registres, permis d’acquisition, respectivement autorisations de mise à feu seront conservés en bon ordre pendant dix ans.[^148]
 
 ## Chapitre 2 Surveillance
 
@@ -1240,7 +1234,7 @@ Les inventaires des fabricants, importateurs, vendeurs et utilisateurs de matiè
 
 <sup>1</sup> Les cantons surveillent le commerce des matières explosives et des engins pyrotechniques, en particulier leur fabrication, leur vente, leur entreposage, leur mise en lieu sûr et leur utilisation.
 
-<sup>2</sup> Lorsqu’ils découvrent des matières explosives ou des engins pyrotechniques qui ne sont pas admis dans le commerce ou ne sont plus utilisables, ils en informent sans retard l’OCEP. Ils peuvent faire examiner des spécimens par ce dernier.
+<sup>2</sup> Lorsqu’ils découvrent des matières explosives ou des engins pyrotechniques qui ne sont pas admis dans le commerce ou ne sont plus utilisables, ils en informent sans retard l’OCE. Ils peuvent faire examiner des spécimens par ce dernier.
 
 <sup>3</sup> Les inventaires des fabricants, vendeurs et utilisateurs astreints à tenir un registre seront vérifiés à l’improviste au moins tous les deux ans. Le contrôle sera mentionné dans l’état, qui devra en indiquer la date.
 
@@ -1250,20 +1244,20 @@ Les inventaires des fabricants, importateurs, vendeurs et utilisateurs de matiè
 
 <sup>1</sup> Le contrôle à la frontière incombe aux services douaniers.
 
-<sup>2</sup> Les envois pour lesquels aucune autorisation d’importation n’est présentée doivent être retenus et signalés à l’OCEP.
+<sup>2</sup> Les envois pour lesquels aucune autorisation d’importation n’est présentée doivent être retenus et signalés à l’OCE.
 
 <sup>3</sup>
 
 Les envois doivent être retenus et signalés au SECO:
 
 - a. lorsqu’ils ne sont pas accompagnés d’une autorisation d’exportation;
-- b. lorsque, pour leur transit, la preuve de l’expédition conforme à la LExpl n’a pas été apportée (art. 25 de l’O du 25 juin 1997 sur le contrôle des biens[^144]).
+- b. lorsque, pour leur transit, la preuve de l’expédition conforme à la LExpl n’a pas été apportée (art. 25 de l’O du 25 juin 1997 sur le contrôle des biens[^149]).
 
 ## Chapitre 3 Émoluments
 
-###### Art. 112a[^145] Application de l’ordonnance générale sur les émoluments
+###### Art. 112a[^150] Application de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments[^146] est applicable, sous réserve des dispositions spéciales de la présente ordonnance.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments[^151] est applicable, sous réserve des dispositions spéciales de la présente ordonnance.
 
 ###### Art. 113 Pour les autorisations
 
@@ -1275,19 +1269,19 @@ L’ordonnance générale du 8 septembre 2004 sur les émoluments[^146] est appl
 | b. autorisations d’importation (art. 31) | 50 à 1000 |
 | c. autorisations de vente (art. 35) | 50 à 500 |
 | d. permis d’acquisition pour gros utilisateurs (art. 45) | 20 à 200 |
-| e.[^147] permis d’acquisition pour petits utilisateurs (art. 46) | 5 à 200 |
-| f.[^148] permis d’acquisition pour les catégories T2, P2 et F4 | 5 à 200 |
+| e.[^152] permis d’acquisition pour petits utilisateurs (art. 46) | 5 à 200 |
+| f.[^153] permis d’acquisition pour les catégories T2, P2 et F4 | 5 à 200 |
 | g. autorisations exceptionnelles au sens des art. 30 et 33 | 100 à 500 |
 
-<sup>2</sup> Les émoluments perçus pour la délivrance de permis d’emploi (art. 57) sont régis par l’ordonnance du 16 juin 2006 sur les émoluments du SEFRI[^149].[^150]
+<sup>2</sup> Les émoluments perçus pour la délivrance de permis d’emploi (art. 57) sont régis par l’ordonnance du 16 juin 2006 sur les émoluments du SEFRI[^154].[^155]
 
-###### Art. 114[^151] Pour les examens cantonaux
+###### Art. 114[^156] Pour les examens cantonaux
 
 Pour les examens en vue de l’obtention du permis d’emploi qui relèvent de la compétence des cantons, l’émolument perçu est de 300 à 1000 francs.
 
-###### Art. 115[^152] Pour les contrôles
+###### Art. 115[^157] Pour les contrôles
 
-<sup>1</sup> Pour les décisions concernant les mesures prévues en cas de non-conformité de matières explosives ou d’engins pyrotechniques (art. 17 et 25*b*), l’émolument perçu est compris entre 100 et 5000 francs.[^153]
+<sup>1</sup> Pour les décisions concernant les mesures prévues en cas de non-conformité de matières explosives ou d’engins pyrotechniques (art. 17 et 25*b*), l’émolument perçu est compris entre 100 et 5000 francs.[^158]
 
 <sup>2</sup> Des émoluments de 50 à 5000 francs peuvent être perçus pour les contrôles ultérieurs effectués en vertu de l’art. 16, lorsque les matières explosives sont jugées non conformes ou que la déclaration ou l’attestation de conformité est estimée insuffisante.
 
@@ -1301,13 +1295,13 @@ Aux émoluments s’ajoutent les frais suivants:
 - b. frais de voyage et de transport;
 - c. frais découlant de travaux confiés à des tiers par les autorités compétentes.
 
-## Chapitre 4 Coopération technique et scientifique[^154]
+## Chapitre 4 Coopération technique et scientifique[^159]
 
-###### Art. 117[^155]
+###### Art. 117[^160]
 
-L’OCEP peut coopérer avec des services techniques et scientifiques, en particulier avec le service scientifique et de recherches de l’institut de police scientifique de Zurich[^156] («Wissenschaftlicher Forschungsdienst des Forensischen Institutes Zürich»). La coopération est réglée contractuellement.
+L’OCE peut coopérer avec des services techniques et scientifiques, en particulier avec le service scientifique et de recherches de l’institut de police scientifique de Zurich[^161] («Wissenschaftlicher Forschungsdienst des Forensischen Institutes Zürich»). La coopération est réglée contractuellement.
 
-# Titre 9a[^157] Fichier électronique BARBARA
+# Titre 9a[^162] Fichier électronique BARBARA
 
 ###### Art. 117a But
 
@@ -1323,12 +1317,14 @@ BARBARA se compose de:
 
 - a. données relatives aux autorisations;
 - b. données sur les communications et les informations échangées;
-- c. données relatives à des événements en lien avec le commerce de matières explosives, d’engins pyrotechniques et de poudre de guerre;
+- c.[^163] ...
 - d. documents techniques.
 
 ###### Art. 117d Contenu
 
-L’OCEP traite dans BARBARA les données personnelles suivantes:
+<sup>1</sup>
+
+L’OCE traite dans BARBARA les données personnelles suivantes:
 
 - a. les numéros d’identification attribués (art. 24);
 - b. les autorisations de production accordées (art. 27);
@@ -1337,12 +1333,7 @@ L’OCEP traite dans BARBARA les données personnelles suivantes:
 - e. les autorisations de vendre accordées (art. 35);
 - f. des données sur la gestion de la correspondance et des dossiers.
 
-<sup>2</sup>
-
-BARBARA contient en outre des données anonymisées sur le commerce des matières explosives, des objets pyrotechniques et de la poudre de guerre, telles que:
-
-- a. des rapports de police;
-- b. des rapports d’enquête, notamment du service scientifique et de recherches de l’institut de police scientifique de Zurich («Wissenschaftlicher Forschungsdienst des Forensischen Institutes Zürich»).
+<sup>2</sup> ...[^164]
 
 ###### Art. 117e Droits d’accès
 
@@ -1350,8 +1341,8 @@ BARBARA contient en outre des données anonymisées sur le commerce des matière
 
 Les autorités suivantes ont accès en ligne aux données enregistrées dans BARBARA:
 
-- a. l’OCEP et les services cantonaux chargés de l’exécution de la législation sur les explosifs;
-- b. la Police judiciaire fédérale, aux fins d’exécution de ses tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^158], du code de procédure pénale[^159] et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^160];
+- a.[^165] l’OCE;
+- b. la Police judiciaire fédérale, aux fins d’exécution de ses tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^166], du code de procédure pénale[^167] et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^168];
 - c. les conseillers à la protection des données de fedpol aux fins d’exécution de leurs tâches de contrôle;
 - d. les personnes chargées de la maintenance et de la programmation informatiques aux fins d’exécution de leurs tâches.
 
@@ -1359,7 +1350,7 @@ Les autorités suivantes ont accès en ligne aux données enregistrées dans BAR
 
 ###### Art. 117f Transmission de données
 
-<sup>1</sup> L’OCEP peut transmettre des données à des tiers pour autant qu’ils en aient besoin pour accomplir leurs tâches légales et qu’ils soient autorisés à traiter ces données.
+<sup>1</sup> L’OCE peut transmettre des données à des tiers pour autant qu’ils en aient besoin pour accomplir leurs tâches légales et qu’ils soient autorisés à traiter ces données.
 
 <sup>2</sup>
 
@@ -1368,7 +1359,7 @@ Il peut transmettre sur demande des données enregistrées dans le fichier élec
 - a. les autorités cantonales et fédérales de poursuite pénale;
 - b. l’institut de police scientifique de Zurich;
 - c. la SUVA;
-- d.[^161] le SEFRI.
+- d.[^169] le SEFRI.
 
 ###### Art. 117g Journalisation
 
@@ -1382,7 +1373,7 @@ Tout traitement de données dans BARBARA est journalisé. Les procès-verbaux so
 
 ###### Art. 117i Archivage
 
-Les données du fichier sont proposées aux Archives fédérales suisses conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^162] et à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^163].
+Les données du fichier sont proposées aux Archives fédérales suisses conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^170] et à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^171].
 
 ###### Art. 117j Sécurité des données
 
@@ -1390,14 +1381,14 @@ Les données du fichier sont proposées aux Archives fédérales suisses conform
 
 La sécurité des données est garantie conformément à:
 
-- a. l’art. 7 de la loi fédérale du 19 juin 1992 sur la protection des données[^164];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^165].[^166]
+- a. l’art. 7 de la loi fédérale du 19 juin 1992 sur la protection des données[^172];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^173].[^174]
 
-<sup>2</sup> L’OCEP prend les mesures nécessaires du point de vue organisationnel pour empêcher les accès non autorisés aux données.
+<sup>2</sup> L’OCE prend les mesures nécessaires du point de vue organisationnel pour empêcher les accès non autorisés aux données.
 
 ###### Art. 117k Droit d’accès des personnes concernées
 
-Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la suppression des données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^167].
+Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la suppression des données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^175].
 
 ###### Art. 117l Règlement de traitement
 
@@ -1405,21 +1396,21 @@ L’Office fédéral de la police édicte un règlement relatif au traitement de
 
 # Titre 10 Dispositions finales
 
-###### Art. 118[^168] Annexes
+###### Art. 118[^176] Annexes
 
 Le Département fédéral de justice et police peut adapter les annexes 1 à 16 aux circonstances.
 
-###### Art. 119[^169]
+###### Art. 119[^177]
 
-###### Art. 119a[^170] Dispositions transitoires relatives à la modification du 12 mai 2010
+###### Art. 119a[^178] Dispositions transitoires relatives à la modification du 12 mai 2010
 
-<sup>1</sup> et <sup>2</sup> ...[^171]
+<sup>1</sup> et <sup>2</sup> ...[^179]
 
 <sup>3</sup> Lors de l’entrée en vigueur de la modification du 12 mai 2010, aucune attestation de conformité ne doit être présentée pour les engins pyrotechniques au bénéfice d’une homologation délivrée selon l’ancien droit et non encore échue. Cette exemption ne pourra s’appliquer au-delà de la date d’expiration de l’homologation mais au plus tard jusqu’au 3 juillet 2017.
 
-<sup>4</sup> ...[^172]
+<sup>4</sup> ...[^180]
 
-<sup>5</sup> Si les normes requises pour la procédure d’évaluation de conformité prévue par l’art. 25 n’existent pas encore pour un engin pyrotechnique, l’OCEP est compétent pour l’homologation selon les règles de l’annexe 16.
+<sup>5</sup> Si les normes requises pour la procédure d’évaluation de conformité prévue par l’art. 25 n’existent pas encore pour un engin pyrotechnique, l’OCE est compétent pour l’homologation selon les règles de l’annexe 16.
 
 <sup>6</sup> Les engins pyrotechniques de catégorie T2 peuvent être remis à l’acquéreur sans permis d’emploi, aussi longtemps que le permis d’emploi d’engins pyrotechniques et le permis d’acquisition pour cette catégorie n’est pas disponible, mais jusqu’au 1<sup>er</sup> janvier 2014 au plus tard.
 
@@ -1429,15 +1420,15 @@ Le Département fédéral de justice et police peut adapter les annexes 1 à 16 
 
 <sup>9</sup> Les permis avec mention A portant une date d’examen antérieure au 1<sup>er</sup> janvier 1991, ainsi que la mention relative aux travaux de minage spéciaux déclenchement d’avalanches avec une date d’examen antérieure au 1<sup>er</sup> janvier 1988, n’autorisent toutefois l’utilisation des matières explosives que dans les limites admises jusqu’ici.
 
-###### Art. 119b[^173] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
+###### Art. 119b[^181] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
 
-Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^174]
+Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^182]
 
-###### Art. 119c[^175] Disposition transitoire relative aux étiquettes des engins pyrotechniques
+###### Art. 119c[^183] Disposition transitoire relative aux étiquettes des engins pyrotechniques
 
 Les étiquettes d’engins pyrotechniques comportant l’ancienne dénomination des catégories (1 à 4) sont tolérées sur le marché jusqu’au 31 janvier 2026 au plus tard.
 
-###### Art. 119d[^176] Dispositions transitoires relatives à la modification du 12 avril 2017
+###### Art. 119d[^184] Dispositions transitoires relatives à la modification du 12 avril 2017
 
 <sup>1</sup>
 
@@ -1448,15 +1439,19 @@ Une autorisation de fabrication ou d’importation peut être octroyée jusqu’
 
 <sup>2</sup> Les autorisations de fabrication ou d’importation octroyées avant le 3 juillet 2017 demeurent valables jusqu’à l’échéance de leur validité.
 
-<sup>3</sup> ...[^177]
+<sup>3</sup> ...[^185]
 
-###### Art. 119e[^178] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 119e[^186] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les engins pyrotechniques dont la fabrication ou l’importation a été autorisée conformément à l’art. 119*d*, al. 1 et 2, peuvent être mis à disposition sur le marché jusqu’au 31 janvier 2023 au plus tard.
 
+###### Art. 119f[^187] Disposition transitoire relative à la modification du 25 mai 2022
+
+Les données visées aux art. 117*c*, let. c, et 117*d*, al. 2, qui figurent dans BARBARA lors de l’entrée en vigueur de la modification du 25 mai 2022 sont transférées dans le système d’information visé l’art. 21 de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^188] (art. 22, let. f, LPSE).
+
 ###### Art. 120 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mars 1980 sur les explosifs[^179] est abrogée.
+L’ordonnance du 26 mars 1980 sur les explosifs[^189] est abrogée.
 
 ###### Art. 121 Entrée en vigueur
 
@@ -1811,26 +1806,26 @@ Les dispositions de la présente annexe ne s’appliquent pas:
 
 <sup>4</sup> L’identification unique comporte:
 
-- a. une partie lisible à l’œil nu contenant le nom du fabricant et un code alphanumérique comportant les lettres CH pour identifier le territoire suisse comme lieu de production ou d’importation, trois chiffres identifiant le nom du site de production (attribué par l’OCEP), le code produit unique et les informations logistiques conçues par le fabricant;
+- a. une partie lisible à l’œil nu contenant le nom du fabricant et un code alphanumérique comportant les lettres CH pour identifier le territoire suisse comme lieu de production ou d’importation, trois chiffres identifiant le nom du site de production (attribué par l’OCE), le code produit unique et les informations logistiques conçues par le fabricant;
 - b. un numéro d’identification lisible par voie électronique en code barre ou en code matrice se rapportant directement au code d’identification alphanumérique selon l’exemple ci-dessous:
 
 [Bild]
 
-<sup>5</sup> Lorsqu’il n’est pas possible d’apposer l’identification unique complète décrite à l’al. 4 sur un article car celui-ci est trop petit, le code alphanumérique comportant les lettres CH pour identifier le territoire suisse comme lieu de production ou d’importation et trois chiffres identifiant le nom du site de production (attribué par l’OCEP), ainsi qu’un numéro d’identification lisible par voie électronique en code barre ou en code matrice se rapportant directement au code d’identification alphanumérique, suffisent.
+<sup>5</sup> Lorsqu’il n’est pas possible d’apposer l’identification unique complète décrite à l’al. 4 sur un article car celui-ci est trop petit, le code alphanumérique comportant les lettres CH pour identifier le territoire suisse comme lieu de production ou d’importation et trois chiffres identifiant le nom du site de production (attribué par l’OCE), ainsi qu’un numéro d’identification lisible par voie électronique en code barre ou en code matrice se rapportant directement au code d’identification alphanumérique, suffisent.
 
 <sup>6</sup> Pour les articles dont la taille, la forme et la conception ne permettent pas d’apposer les données d’identification unique visées à l’al. 5, ladite identification est fixée sur la plus petite unité d’emballage.
 
 <sup>7</sup> Chaque plus petite unité d’emballage est fermée au moyen d’un sceau.
 
-<sup>8</sup> Chaque détonateur ou charge relais faisant l’objet de l’exemption prévue à l’al. 6 est marqué durablement, de manière à garantir une bonne lisibilité des lettres CH pour identifier le territoire suisse comme lieu de production ou d’importation et des trois chiffres identifiant le nom du site de production (attribué par l’OCEP). Le nombre de détonateurs et de booster contenus est imprimé sur la plus petite unité d’emballage.
+<sup>8</sup> Chaque détonateur ou charge relais faisant l’objet de l’exemption prévue à l’al. 6 est marqué durablement, de manière à garantir une bonne lisibilité des lettres CH pour identifier le territoire suisse comme lieu de production ou d’importation et des trois chiffres identifiant le nom du site de production (attribué par l’OCE). Le nombre de détonateurs et de booster contenus est imprimé sur la plus petite unité d’emballage.
 
 <sup>9</sup> Chaque cordeau détonant faisant l’objet de l’exemption prévue l’al. 6 est pourvu de la marque d’identification unique sur le dévidoir ou la bobine et, le cas échéant, sur la plus petite unité d’emballage.
 
 <sup>10</sup> Les distributeurs qui reconditionnent des matières explosives doivent s’assurer que l’identification unique est fixée à la matière explosive et à la plus petite unité d’emballage.
 
-<sup>11</sup> Lorsque le site de production est situé en dehors de la Suisse ou de l’Espace économique européen (EEE), le producteur établi en Suisse ou dans l’EEE contacte l’OCEP ou une autorité nationale de l’État membre de l’EEE d’importation pour faire attribuer un code au site de production.
+<sup>11</sup> Lorsque le site de production est situé en dehors de la Suisse ou de l’Espace économique européen (EEE), le producteur établi en Suisse ou dans l’EEE contacte l’OCE ou une autorité nationale de l’État membre de l’EEE d’importation pour faire attribuer un code au site de production.
 
-<sup>12</sup> Lorsque le site de production est situé en dehors de la Suisse ou de l’EEE et que le producteur n’est pas établi en Suisse ou dans l’EEE, l’importateur des explosifs concernés contacte l’OCEP ou une autorité nationale de l’État membre de l’EEE d’importation pour faire attribuer un code au site de production.
+<sup>12</sup> Lorsque le site de production est situé en dehors de la Suisse ou de l’EEE et que le producteur n’est pas établi en Suisse ou dans l’EEE, l’importateur des explosifs concernés contacte l’OCE ou une autorité nationale de l’État membre de l’EEE d’importation pour faire attribuer un code au site de production.
 
 ## 3 Identification et fixation
 
@@ -1910,7 +1905,7 @@ Annexe 15
 
 # Équivalences terminologiques
 
-Pour interpréter correctement les directives 2014/28/UE[^180], 2013/29/UE[^181] et 2008/43/CE[^182], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement les directives 2014/28/UE[^190], 2013/29/UE[^191] et 2008/43/CE[^192], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 ## 1 Termes allemands
 
@@ -1981,7 +1976,7 @@ Annexe 16
 
 ## 1 Homologation
 
-<sup>1</sup> L’OCEP peut renoncer à la procédure d’homologation si la sécurité est garantie par d’autres mesures.
+<sup>1</sup> L’OCE peut renoncer à la procédure d’homologation si la sécurité est garantie par d’autres mesures.
 
 <sup>2</sup> N’ont pas besoin d’être homologués les engins pyrotechniques qui entrent dans la fabrication de produits soumis à l’obligation d’un contrôle officiel.
 
@@ -2019,7 +2014,7 @@ Services fedpol
 
 |  | Données relatives aux autorisations<br><br>(DANTRAG) | Données sur les communications et les informations échangées<br>(DANTRAG) | Données relatives à des événements <br><br>(EREIGNISSE) | Bibliothèque<br><br><br><br>(BIBLIOTHEK) |
 |---|---|---|---|---|
-| Office central pour les explosifs et la pyrotechnie | B | B | B | B |
+| Office central des explosifs | B | B | B | B |
 
 Fournisseur de prestations informatiques fedpol
 
@@ -2035,191 +2030,195 @@ Police judiciaire fédérale
 | Division Enquêtes Engagements spéciaux | A | A | A |  |
 | Division Enquêtes Protection de l’État | A | A | A |  |
 
-Services cantonaux compétents
-
-|  | Données relatives aux autorisations<br><br>(DANTRAG) | Données sur les communications et les informations échangées<br>(DANTRAG) | Données relatives à des événements <br><br>(EREIGNISSE) | Bibliothèque<br><br><br><br>(BIBLIOTHEK) |
-|---|---|---|---|---|
-| Bureaux des explosifs | A | A | A | A |
-
-[^1]: RS 941.41
-[^2]: Nouvelle expression selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229). Il a été tenu compte de cette mod. dans tout le texte.
-[^3]: RS 822.11
-[^4]: RS 832.20
-[^5]: RS 946.51
-[^6]: RS 0.748.710.4
-[^7]: Nouvelle teneur selon le ch. II 22 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
-[^8]: RS 813.11
-[^9]: RS 814.012
-[^10]: Nouvelle teneur selon l’annexe 6 ch. 8 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
-[^11]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^12]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247). Il a été tenu compte de cette mod. dans tout le texte.
-[^13]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^14]: Introduite par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^15]: Directive 2014/28/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché et le contrôle des explosifs à usage civil (refonte), version du JO L 96 du 29.3.2014, p. 1.
-[^16]: Directive 2013/29/UE du Parlement européen et du Conseil du 12 juin 2013 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’articles pyrotechniques (refonte), version du JO L 178 du 28.6.2013, p. 27.
-[^17]: Directive 2008/43/CE de la Commission du 4 avril 2008 portant mise en œuvre, en application de la directive 93/15/CEE du Conseil, d’un système d’identification et de traçabilité des explosifs à usage civil, JO L 94 du 5.4.2008, p. 8; modifiée en dernier lieu par la directive 2012/4/UE, JO L 50 du 23.2.2012, p. 18.
-[^18]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^1]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^2]: RS 941.41
+[^3]: Nouvelle expression selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: RS 822.11
+[^5]: RS 832.20
+[^6]: RS 946.51
+[^7]: RS 0.748.710.4
+[^8]: Nouvelle teneur selon le ch. II 22 de l’O du 18 mai 2005 sur l’abrogation et la mod. du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^9]: RS 813.11
+[^10]: RS 814.012
+[^11]: Nouvelle teneur selon l’annexe 6 ch. 8 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^12]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^13]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247). Il a été tenu compte de cette mod. dans tout le texte.
+[^14]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^15]: Introduite par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^16]: Directive 2014/28/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché et le contrôle des explosifs à usage civil (refonte), version du JO L 96 du 29.3.2014, p. 1.
+[^17]: Directive 2013/29/UE du Parlement européen et du Conseil du 12 juin 2013 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’articles pyrotechniques (refonte), version du JO L 178 du 28.6.2013, p. 27.
+[^18]: Directive 2008/43/CE de la Commission du 4 avril 2008 portant mise en œuvre, en application de la directive 93/15/CEE du Conseil, d’un système d’identification et de traçabilité des explosifs à usage civil, JO L 94 du 5.4.2008, p. 8; modifiée en dernier lieu par la directive 2012/4/UE, JO L 50 du 23.2.2012, p. 18.
+[^19]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^24]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^25]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^26]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^27]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^24]: Nouvelle expression selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^26]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^27]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^28]: Cf. note de bas de page relative à l’art. 1a, al. 2.
 [^29]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^30]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^31]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^33]: Abrogée par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^34]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^36]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^37]: RS 930.11
-[^38]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^39]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^40]: Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international des marchandises dangereuses par route (ADR; RS 0.741.621). Cette annexe n’est pas publiée au RO. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^41]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^42]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^43]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^32]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^33]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^35]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^36]: Abrogée par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^37]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^39]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^40]: RS 930.11
+[^41]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^42]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^43]: Figurent à l’annexe A de l’Ac. européen du 30 sept. 1957 relatif au transport international des marchandises dangereuses par route (ADR; RS 0.741.621). Cette annexe n’est pas publiée au RO. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
 [^44]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^45]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^46]: RS 946.512
+[^46]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^48]: Nouvelle expression selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229). Il a été tenu compte de cette mod. dans tout le texte.
-[^49]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^48]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^49]: RS 946.512
 [^50]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^54]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^56]: RS 0.741.621
-[^57]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^58]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^63]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^51]: Nouvelle expression selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229). Il a été tenu compte de cette mod. dans tout le texte.
+[^52]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^53]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^57]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^59]: RS 0.741.621
+[^60]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^61]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^65]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^66]: RS 930.11
-[^67]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^68]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^69]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^71]: RS 0.741.621
-[^72]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 347).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^74]: Figurent à l’annexe A de l’ADR (RS 0.741.621). Cette annexe n’est pas publiée au RO. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^75]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^66]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^67]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^69]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^70]: RS 930.11
+[^71]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^72]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^73]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^75]: RS 0.741.621
+[^76]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 347).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^78]: Figurent à l’annexe A de l’ADR (RS 0.741.621). Cette annexe n’est pas publiée au RO. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^79]: Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 347).
-[^80]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^81]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^86]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^82]: Figurent à l’annexe A de l’ADR (RS 0.741.621). Cette annexe n’est pas publiée au RO. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^83]: Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 347).
+[^84]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^85]: Abrogé par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^87]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^88]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 347).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^89]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^90]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^91]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^92]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^90]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 347).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^95]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^96]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^94]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
+[^95]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^96]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^97]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^98]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur du 28 mai 2020 au 27 janv. 2021 (RO 2020 1829).
-[^99]: Introduit par le ch. I de l’O du 13 janv. 2021, en vigueur du 28 janv. 2021 au 31 déc. 2022 (RO 2021 25).
-[^100]: Nouvelle expression selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229). Il a été tenu compte de cette mod. dans tout le texte.
+[^98]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^99]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^100]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^101]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^105]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^102]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur du 28 mai 2020 au 27 janv. 2021 (RO 2020 1829).
+[^103]: Introduit par le ch. I de l’O du 13 janv. 2021, en vigueur du 28 janv. 2021 au 31 déc. 2022 (RO 2021 25).
+[^104]: Nouvelle expression selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229). Il a été tenu compte de cette mod. dans tout le texte.
+[^105]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
 [^106]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^107]: Introduite par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^107]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^108]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^109]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^110]: RS 822.113/.114
+[^110]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^111]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^112]: Ces prescriptions peuvent être obtenues auprès de l’Association des établissements cantonaux d’assurance incendie (AEAI), Bundesgasse 20, 3001 Berne, www.vkf.ch.
+[^112]: Introduite par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^113]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^114]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^115]: Voir la note relative à l’art. 73 al. 1.
+[^114]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^115]: RS 822.113/.114
 [^116]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^118]: International Electrotechnical Commission; ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^119]: Comité Européen de Normalisation Electrotechnique; ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^120]: Ces prescriptions peuvent être obtenues auprès de l’Association Suisse des Electriciens (ASE), Luppmenstrasse 1, 8320 Fehraltdorf.
+[^117]: Ces prescriptions peuvent être obtenues auprès de l’Association des établissements cantonaux d’assurance incendie (AEAI), Bundesgasse 20, 3001 Berne, www.vkf.ch.
+[^118]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^119]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^120]: Voir la note relative à l’art. 73 al. 1.
 [^121]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^122]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^123]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^124]: International Electrotechnical Commission; ces normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^125]: Comité Européen de Normalisation Electrotechnique; ces normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^126]: Ces prescriptions peuvent être obtenues auprès de l’Association Suisse des Electriciens (ASE), Luppmenstrasse 1, 8320 Fehraltdorf.
-[^127]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^128]: Introduit par le ch. I de l’O du 21 sept. 2012 (RO 2012 5315). Nouvelle teneur selon le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^129]: Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
-[^130]: Nouvelle teneur selon le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^131]: D 2004/388/CE de la Commission du 15 avril 2004 relative à un document sur le transfert intracommunautaire d’explosifs, JO L 120 du 24.4.2004, p. 43; modifiée en dernier lieu par la D 2010/347/UE, JO L 155 du 22.6.2010, p. 54.
+[^123]: International Electrotechnical Commission; ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^124]: Comité Européen de Normalisation Electrotechnique; ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^125]: Ces prescriptions peuvent être obtenues auprès de l’Association Suisse des Electriciens (ASE), Luppmenstrasse 1, 8320 Fehraltdorf.
+[^126]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^127]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^128]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^129]: International Electrotechnical Commission; ces normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^130]: Comité Européen de Normalisation Electrotechnique; ces normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^131]: Ces prescriptions peuvent être obtenues auprès de l’Association Suisse des Electriciens (ASE), Luppmenstrasse 1, 8320 Fehraltdorf.
 [^132]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^134]: RS 930.11
-[^135]: RS 930.111
-[^136]: Nouvelle teneur selon l’annexe 4 ch. II 12 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
-[^137]: RS 741.11
-[^138]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^139]: Nouvelle teneur selon le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^140]: Introduite par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^141]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^142]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^144]: [RO 1997 1704, 1999 2471, 2000 187 art. 21 ch. 11, 2002 349 ch. II, 2005 601 annexe 7 ch. 4 3537, 2007 1469 annexe 4 ch. 63, 2008 5525 annexe 4 ch. II 3, 2009 6937 annexe 4 ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2507 4553, 2016 493. RO 2016 2195 art. 30]. Voir actuellement l’O du 3 juin 2016 (RS 946.202.1).
-[^145]: Introduit par le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^146]: RS 172.041.1
+[^133]: Introduit par le ch. I de l’O du 21 sept. 2012 (RO 2012 5315). Nouvelle teneur selon l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^134]: Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
+[^135]: Nouvelle teneur selon l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^136]: D 2004/388/CE de la Commission du 15 avril 2004 relative à un document sur le transfert intracommunautaire d’explosifs, JO L 120 du 24.4.2004, p. 43; modifiée en dernier lieu par la D 2010/347/UE, JO L 155 du 22.6.2010, p. 54.
+[^137]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
+[^139]: RS 930.11
+[^140]: RS 930.111
+[^141]: Nouvelle teneur selon l’annexe 4 ch. II 12 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
+[^142]: RS 741.11
+[^143]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^144]: Nouvelle teneur selon l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^145]: Introduite par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^146]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^147]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
 [^148]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^149]: RS 412.109.3
-[^150]: Introduit par l’annexe ch. 5 de l’O du 16 juin 2006 sur les émoluments du SEFRI (RO 2006 2639). Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^152]: Nouvelle teneur selon le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^153]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^154]: Introduit par le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^155]: Nouvelle teneur selon le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^156]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247). Il a été tenu compte de cette mod. dans tout le texte.
-[^157]: Introduit par le ch. 3 de l’app. 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^158]: RS 360
-[^159]: RS 312.0
-[^160]: RS 312.2
-[^161]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^162]: RS 235.1
-[^163]: RS 152.1
-[^164]: RS 235.1
-[^165]: RS 120.73
-[^166]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^167]: RS 235.1
-[^168]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^169]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^170]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^171]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
-[^172]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
-[^173]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
-[^174]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
-[^175]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^176]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^177]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
-[^178]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
-[^179]: [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9 291 annexe ch. II 8]
-[^180]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^181]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^182]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^149]: [RO 1997 1704; 1999 2471; 2000 187 art. 21 ch. 11; 2002 349 ch. II; 2005 601 annexe 7 ch. 4, 3537; 2007 1469 annexe 4 ch. 63; 2008 5525 annexe 4 ch. II 3; 2009 6937 annexe 4 ch. II 22; 2011 3981; 2012 1703 annexe 6 ch. II 1, 1773 6781 app. 2 ch. 4; 2014 2507, 4553; 2016 493. RO 2016 2195 art. 30]. Voir actuellement l’O du 3 juin 2016 (RS 946.202.1).
+[^150]: Introduit par l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^151]: RS 172.041.1
+[^152]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^154]: RS 412.109.3
+[^155]: Introduit par l’annexe ch. 5 de l’O du 16 juin 2006 sur les émoluments du SEFRI (RO 2006 2639). Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^156]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^157]: Nouvelle teneur selon l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^158]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^159]: Introduit par l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^160]: Nouvelle teneur selon l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^161]: Nouvelle expression selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247). Il a été tenu compte de cette mod. dans tout le texte.
+[^162]: Introduit par l’app. 2 ch. 3 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^163]: Abrogée par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
+[^164]: Abrogé par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, avec effet au 1er janv. 2023 (RO 2022 353).
+[^165]: Nouvelle teneur selon l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^166]: RS 360
+[^167]: RS 312.0
+[^168]: RS 312.2
+[^169]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^170]: RS 235.1
+[^171]: RS 152.1
+[^172]: RS 235.1
+[^173]: RS 120.73
+[^174]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^175]: RS 235.1
+[^176]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^177]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^178]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^179]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
+[^180]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
+[^181]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
+[^182]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
+[^183]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^184]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
+[^185]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
+[^186]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
+[^187]: Introduit par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^188]: RS 941.42
+[^189]: [RO 1980 536; 1990 1982; 1998 993; 2000 187 art. 21 ch. 9, 291 annexe ch. II 8]
+[^190]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^191]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^192]: Cf. note de bas de page relative à l’art. 1a, al. 2.
