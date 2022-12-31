@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de gestion et d’indexation de dossi
 
 (Ordonnance IPAS)
 
-du 15 octobre 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 15 octobre 2008 (Etat le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -330,7 +330,7 @@ A = Add (visualiser, introduire des données, modifier et effacer les données s
 | Division nationale Systèmes de police | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
 | Division AFIS-ADN | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
 | Section Documents d’identité et recherches de personnes disparues | G |  |  |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A | A |
-| Offices centraux Armes/Explosifs et Pyrotechnie | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+| Offices centraux des explosifs et des armes | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
 | Domaine Hooliganisme | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
 
 ## Police judiciaire fédérale

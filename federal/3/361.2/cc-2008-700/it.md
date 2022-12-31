@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema informatizzato di gestione e indice <br>informatizzato 
 
 (Ordinanza IPAS)
 
-del 15 ottobre 2008 (Stato 1° gennaio 2022)
+del 15 ottobre 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -330,7 +330,7 @@ A = Add (visualizzare, introdurre dati, modificare e cancellare i dati registrat
 | Divisione Sistemi nazionali di polizia | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
 | Divisione AFIS-DNA | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
 | Sezione Documenti d’identità e ricerca di persone scomparse | G |  |  |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A | A |
-| Ufficio centrale Armi<br>Ufficio centrale Esplosivi e pirotecnica | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+| Uffici centrali Esplosivi e Armi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
 | Settore Tifoseria violenta | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
 
 ## Polizia giudiziaria federale
@@ -423,6 +423,8 @@ PR Pratiche
 CO Contenuto
 
 GPA Sistema di gestione delle pratiche e degli atti di fedpol
+
+- [tab]
 
 [^1]: RS 361
 [^2]: Nuovo testo giusta l’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
