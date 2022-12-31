@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "704.1"
 title: "Gesetz über die Wege des Freizeitverkehrs"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/704.1/versions/1955/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/704.1/versions/3198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19335"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wege des Freizeitverkehrs
 
 (GWFV)
 
-vom 14.09.2011 (Stand 01.01.2012)
+vom 14.09.2011 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -37,17 +37,17 @@ verordnet:
 
 ###### Art. 2 Definition und Geltungsbereich
 
-<sup>1</sup> Als Weg des Freizeitverkehrs gilt jeder Weg, der einer nicht motorisierten Art der Fortbewegung dient, deren primärer Zweck in der Freizeitgestaltung oder Erholung liegt. Der Freizeitverkehr unterscheidet sich vom Berufs-, Schul- und Pendlerverkehr, der sich hauptsächlich auf städtische Gebiete und Agglomerationen konzentriert.
+<sup>1</sup> Als Weg des Freizeitverkehrs gilt jeder Weg, der einer nicht motorisierten oder elektrisch unterstützten Art der Fortbewegung dient, deren primärer Zweck in der Freizeitgestaltung oder Erholung liegt. Der Freizeitverkehr unterscheidet sich vom Alltagslangsamverkehr, der Gegenstand einer Spezialgesetzgebung ist. \*
 
 <sup>2</sup> Das vorliegende Gesetz ist auf die genehmigten Wege des Freizeitverkehrs anwendbar.
 
 <sup>3</sup> Bei den Wegen des Freizeitverkehrs wird namentlich unterschieden zwischen:
 
-- a) Fuss- und Wanderwegen, welche zu den Wegnetzen gehören, die durch das Bundesgesetz über die Fuss- und Wanderwege geregelt werden. Auf kantonaler Ebene werden die Wanderwegnetze unterteilt in:
+- a) \* Fuss- und Wanderwegen, die zu den Wegnetzen gehören, die durch das Bundesgesetz über Fuss- und Wanderwege geregelt werden. Auf kantonaler Ebene werden die Wanderwegnetze unterteilt in:
   -  ein Hauptwanderwegnetz, das namentlich die internationalen und interkantonalen sowie die nationalen und kantonalen Wanderrouten, die Wandertouren in den Bergmassiven, die sehenswerten Landschaften, die historischen und kulturellen Stätten, die Pässe, die Suonen und Uferzonen von Bedeutung, die touristischen Anlagen und Haltestellen des öffentlichen Verkehrs erschliesst,
-  -  kantonale Fuss- und Wanderwege,
+  -  …
   -  ein Nebenwanderwegnetz für die Verbindungen von regionaler oder lokaler Bedeutung;
-- b) Fahrradrouten, zu denen namentlich Radwege und Radstreifen gehören;
+- b) \* Fahrradrouten;
 - c) Mountainbike-Pisten, zu denen auch die Mountainbike-Abfahrtsstrecken gehören;
 - d) Routen für Winter- und Schneeschuhwanderungen sowie Langlaufloipen.
 
@@ -57,9 +57,11 @@ verordnet:
 
 <sup>2</sup> Die Planerstellung, die Anlage, die Kennzeichnung, der Unterhalt und der Erhalt der Wege und der dazugehörigen Bauwerke fällt unter die Zuständigkeit der Gemeinden, mit Ausnahme der kantonalen Fahrradroute Oberwald - St-Gingolph. Dasselbe gilt auch für die polizeilichen Massnahmen, unter Vorbehalt besonderer Kompetenzen anderer Behörden.
 
-<sup>3</sup> Der Kanton ist für die Anlage der kantonalen Fahrradroute Oberwald - St-Gingolph und deren Anbindung an die wichtigsten Bahnhöfe zuständig. Der Kanton ist für die Anlage, die Kennzeichnung, den Unterhalt und den Erhalt dieser Fahrradroute verantwortlich. Insbesondere wo kommunale Verkehrswege betroffen sind, agiert der Kanton in Zusammenarbeit mit den Gemeinden. Vorbehalten ist die Übertragung des Unterhalts gemäss der Gesetzgebung über den Wasserbau.
+<sup>2<sup>bis</sup></sup> Die Gemeinden sind verpflichtet, die Pläne der Wege und zugehörigen Bauwerke auf ihrem Gebiet alle 10 Jahre vollständig zu überprüfen und bei Bedarf zu überarbeiten. \*
 
-<sup>4</sup> Die Gemeinden arbeiten zur Erfüllung ihrer Aufgaben gemäss den Bestimmungen der diesbezüglichen Gesetzgebung zusammen.
+<sup>3</sup> Der Kanton ist für die Anlage der kantonalen Fahrradroute Oberwald–St-Gingolph und deren Anbindung an die wichtigsten Bahnhöfe zuständig. Der Kanton ist für die Anlage, die Kennzeichnung, den Unterhalt und den Erhalt dieser Fahrradroute verantwortlich. Insbesondere wo kommunale Verkehrswege betroffen sind, agiert der Kanton in Absprache und in Zusammenarbeit mit den Gemeinden. Das Departement kann bestimmte Unterhaltsaufgaben an die Gemeinden oder an Dritte delegieren. Die Delegation wird im Amtsblatt veröffentlicht. \*
+
+<sup>4</sup> Bei der Erfüllung ihrer Aufgaben berücksichtigen die Gemeinden eine ganzheitliche Betrachtungsweise und arbeiten gemäss den Bestimmungen der diesbezüglichen Gesetzgebung mit den Nachbargemeinden zusammen. \*
 
 ###### Art. 4 Koordination und Zusammenarbeit
 
@@ -75,7 +77,7 @@ verordnet:
 
 ###### Art. 5 Auflageverfahren
 
-<sup>1</sup> Die Pläne werden von der Standortgemeinde während 30 Tagen auf dem Gemeindebüro öffentlich aufgelegt. Die Auflage ist durch Ausschreibung im Amtsblatt bekannt zu geben.
+<sup>1</sup> Die Pläne werden von der Standortgemeinde während 30 Tagen auf dem Gemeindebüro öffentlich aufgelegt. Die Auflage ist durch Ausschreibung im Amtsblatt bekannt zu geben. \*
 
 <sup>2</sup> Im Vollzugsreglement werden Form und Inhalt der Pläne und der entsprechenden Begleitdokumente für die öffentliche Auflage festgelegt.
 
@@ -87,11 +89,13 @@ verordnet:
 
 <sup>1</sup> Vom Zeitpunkt der Planauflage an darf auf den betroffenen Grundstücken nichts vorgekehrt werden, was die Ausführung des Plans behindert.
 
-###### Art. 7 Einsprachen
+###### Art. 7 Einsprachen und Überweisung des Dossiers \*
 
 <sup>1</sup> Einsprachen sind innert 30 Tagen seit der Veröffentlichung im Amtsblatt der Standortgemeinde schriftlich und begründet einzureichen.
 
-<sup>2</sup> Nach Ablauf der Einsprachefrist überweist die Gemeinde die aufgelegten Pläne mit den allfälligen Einsprachen und ihrer Vormeinung an die für die Verfahrenskoordination zuständige kantonale Dienststelle.
+<sup>2</sup> Nach Ablauf der Einsprachefrist überweist die Gemeinde die aufgelegten Pläne mit den allfälligen Einsprachen und ihrer Vormeinung innert 3 Monaten an die für die Verfahrenskoordination zuständige kantonale Dienststelle. \*
+
+<sup>3</sup> Bei der für die Verfahrenskoordination zuständigen kantonalen Dienststelle kann eine zu begründende Fristverlängerung beantragt werden. Diese Dienststelle ist für die Beurteilung der Notwendigkeit einer erneuten öffentlichen Auflage zuständig. \*
 
 ###### Art. 8 Behandlung der Einsprachen - Genehmigung der Pläne - Rechtswirkung
 
@@ -113,13 +117,13 @@ verordnet:
 
 ###### Art. 10 Freie Begehbarkeit und polizeiliche Massnahmen
 
-<sup>1</sup> Die Gemeinde garantiert im Rahmen der geltenden Rechtsordnung die freie und möglichst gefahrlose Begehbarkeit der Wege des Freizeitverkehrs und sichert den öffentlichen Zugang zu diesen rechtlich ab.
+<sup>1</sup> Die Gemeinde garantiert im Rahmen der geltenden Rechtsordnung den freien Zugang zu den Wegen des Freizeitverkehrs ohne wesentliche Gefahr und sichert den öffentlichen Zugang zu diesen rechtlich ab. \*
 
 <sup>2</sup> Sie verfügt die Einstellung von Arbeiten, die diesem Gesetz zuwiderlaufen, und verlangt die Wiederherstellung des ursprünglichen Zustands.
 
 ###### Art. 11 Überlagerung und Kreuzung unterschiedlicher Verkehrswege
 
-<sup>1</sup> Die Verkehrswege sind so anzulegen, dass sich Verkehrswege von unterschiedlicher Art möglichst nicht überlagern. In jedem Fall sind bei Kreuzungen oder Überlagerungen unterschiedlicher Verkehrswege besondere Massnahmen wie Zugangsverbot oder Vortrittsregelung zu treffen.
+<sup>1</sup> Die Verkehrswege sind so anzulegen, dass eine verträgliche gemeinsame Benutzung möglich ist. Nötigenfalls sind die Wege unterschiedlicher Arten, insbesondere aus Sicherheitsgründen, getrennt zu führen. In jedem Fall sind bei Kreuzungen oder Überlagerungen angemessene organisatorische und/oder bauliche Massnahmen zu treffen. \*
 
 ###### Art. 12 Vortrittsregelung auf Fuss- und Wanderwegen
 
@@ -127,9 +131,13 @@ verordnet:
 
 ###### Art. 13 Ersatz
 
-<sup>1</sup> Müssen die in den Plänen enthaltenen Wegnetze des Freizeitverkehrs oder Teile davon definitiv oder provisorisch aufgehoben werden, hat derjenige, der dies veranlasst, unter Berücksichtigung der lokalen Verhältnisse und ganz besonders in den vom Bundesgesetz über Fuss- und Wanderwege vorgesehenen Fällen für angemessenen Ersatz durch bestehende oder neu zu schaffende Wege zu sorgen. Für Mountainbike-Abfahrtsstrecken ist ein Ersatz allerdings nicht erforderlich.
+<sup>1</sup> Müssen die in den geltenden Plänen enthaltenen Wege des Freizeitverkehrs oder Teile davon aufgehoben werden, hat derjenige, der dies veranlasst, unter Berücksichtigung der lokalen Verhältnisse und ganz besonders in den vom Bundesgesetz über Fuss- und Wanderwege vorgesehenen Fällen für angemessenen und gleichwertigen Ersatz durch bestehende oder neu zu schaffende Wege zu sorgen. Für Mountainbike-Abfahrtsstrecken ist ein Ersatz allerdings nicht erforderlich. \*
 
-<sup>2</sup> Die Artikel 5 und folgende des vorliegenden Gesetzes sind für die Aufhebung und den Ersatz anwendbar.
+<sup>1<sup>bis</sup></sup> Wer die Aufhebung veranlasst, trägt die Kosten für den angemessenen und gleichwertigen Ersatz. \*
+
+<sup>2</sup> Die Artikel 3 fortfolgende des vorliegenden Gesetzes sind für die Aufhebung und den Ersatz anwendbar. \*
+
+<sup>2<sup>bis</sup></sup> Hat jemand anderes als die nach Artikel 3 des vorliegenden Gesetzes zuständige Behörde die Aufhebung veranlasst, so ist letztere zu konsultieren. Sie nimmt den vorgeschlagenen Ersatz an oder weist ihn zurück. Sie bleibt befugt, das Genehmigungsverfahren nach dem vorliegenden Gesetz einzuleiten. \*
 
 ## 2.3 Finanzierung
 
@@ -139,9 +147,9 @@ verordnet:
 
 <sup>2</sup> Für die kantonale Fahrradroute Oberwald - St-Gingolph übernimmt der Kanton die gesamten Kosten für den Bau auf Grundeigentum der Gemeinden und 70 Prozent der Kosten für den Bau auf Grundeigentum des Kantons. Der Restbetrag wird von der Gesamtheit der Gemeinden des Kantons getragen. Der Unterhalt auf Grundeigentum des Kantons sowie die zusätzlichen Kosten betreffend Unterhalt auf Grundeigentum der Gemeinden gehen zu 70 Prozent zulasten des Kantons und zu 30 Prozent zulasten sämtlicher Gemeinden des Kantons. Die Kennzeichnung wird vom Kanton zu 70 Prozent und von der Gesamtheit der Gemeinden zu 30 Prozent finanziert.
 
-<sup>3</sup> Der Kanton entrichtet den Gemeinden Beiträge an die Kosten der Planerstellung, der Anlage, der Instandstellung, der Verbesserung und der Kennzeichnung. An den laufenden Unterhalt werden keine Beiträge entrichtet.
+<sup>3</sup> Der Kanton kann den Gemeinden Beiträge an die Kosten der Planerstellung, der Anlage, der Instandstellung, der Verbesserung und der Kennzeichnung für Wege entrichten, die offiziell als Wege des Freizeitverkehrs nach dem vorliegenden Gesetz anerkannt sind. Ausgenommen davon sind Mountainbike-Abfahrtsstrecken. Für den laufenden Unterhalt werden keine Beiträge entrichtet. \*
 
-<sup>4</sup> Für die Wege des Hauptwanderwegnetzes sowie für die kantonalen Fuss- und Wanderwege beträgt der Subventionssatz 50 Prozent. Die Mountainbike-Abfahrtsstrecken werden nicht subventioniert. Des Weiteren können Subventionen nur für offiziell genormte Kennzeichnungen entrichtet werden.
+<sup>4</sup> Der Beitrag kann sich auf bis zu 50 Prozent des Kostenanteils zulasten der Gemeinde belaufen. Die Vergabe des Beitrags hängt insbesondere vom kantonalen Interesse, von der Bedeutung des Weges angesichts seiner Klassierung als Wanderweg und vom Investitionsbetrag ab. \*
 
 <sup>5</sup> Der Kanton kann den privaten Fachorganisationen, namentlich der Walliser Vereinigung für Wanderwege, für ihre Tätigkeit im Rahmen des vorliegenden Gesetzes Beiträge ausrichten.
 
@@ -155,6 +163,14 @@ verordnet:
 
 <sup>1</sup> Ohne anders lautende Bestimmung im vorliegenden Gesetz ist das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 
+###### Art. 16a \* Aufsicht
+
+<sup>1</sup> Das für die Mobilität zuständige Departement (nachstehend: Departement) ist die Aufsichtsbehörde über den Freizeitverkehr im Sinne des vorliegenden Gesetzes. Der Staatsrat übt die Oberaufsicht aus.
+
+###### Art. 16b \* Ersatzvornahme
+
+<sup>1</sup> Wird eine gesetzliche Aufgabe, insbesondere bei der Erstellung der Wegpläne, bei der Einrichtung der Kennzeichnung, bei der Errichtung von Bauwerken, beim Ersatz oder bei der Erhaltung von Wegen, nicht oder nur teilweise erfüllt, so kann das Departement, nach erfolgloser Mahnung, die zur Erfüllung der Aufgabe erforderlichen Massnahmen auf Kosten des Verantwortlichen beschliessen und ausführen.
+
 ###### Art. 17 Strafbestimmungen
 
 <sup>1</sup> Mit einer Busse belegt wird, wer vorsätzlich oder fahrlässig:
@@ -163,7 +179,7 @@ verordnet:
 - b) den in Anwendung des vorliegenden Gesetzes und unter Hinweis auf den vorliegenden Absatz verfügten Anweisungen zuwiderhandelt;
 - c) in jedweder Form gegen die Bestimmungen des Gesetzes oder dessen Vollzugsbestimmungen verstösst.
 
-<sup>2</sup> Für die Ahndung von Zuwiderhandlungen sind die Gemeinden beziehungsweise im Fall der Fahrradroute der Kanton zuständig.
+<sup>2</sup> Für die Ahndung von Zuwiderhandlungen sind die Gemeinden zuständig, mit Ausnahme der Fälle, in denen die kantonale Fahrradroute betroffen ist oder in denen die Zuwiderhandelnde eine Gemeinde ist. In diesen Fällen ist das Departement zuständig. \*
 
 # 4 Schlussbestimmungen
 
@@ -197,9 +213,53 @@ CSW BO/Abl. 38/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 14.09.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 38/2011 |
+| 15.09.2022 | 01.01.2023 | Art. 2 Abs. 1 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 2 Abs. 3, a) | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 2 Abs. 3, a), 2. | aufgehoben | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 2 Abs. 3, b) | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 3 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 3 Abs. 3 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 3 Abs. 4 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 5 Abs. 1 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 7 | Titel geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 7 Abs. 2 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 7 Abs. 3 | eingefügt | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 10 Abs. 1 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 11 Abs. 1 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 Abs. 1 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 Abs. 2 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 13 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 14 Abs. 3 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 14 Abs. 4 | geändert | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 16a | eingefügt | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 16b | eingefügt | RO/AGS 2023-034 |
+| 15.09.2022 | 01.01.2023 | Art. 17 Abs. 2 | geändert | RO/AGS 2023-034 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.09.2011 | 01.01.2012 | Erstfassung | BO/Abl. 38/2011 |
+| Art. 2 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 2 Abs. 3, a) | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 2 Abs. 3, a), 2. | 15.09.2022 | 01.01.2023 | aufgehoben | RO/AGS 2023-034 |
+| Art. 2 Abs. 3, b) | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 3 Abs. 2<sup>bis</sup> | 15.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2023-034 |
+| Art. 3 Abs. 3 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 3 Abs. 4 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 5 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 7 | 15.09.2022 | 01.01.2023 | Titel geändert | RO/AGS 2023-034 |
+| Art. 7 Abs. 2 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 7 Abs. 3 | 15.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2023-034 |
+| Art. 10 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 11 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 13 Abs. 1 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 13 Abs. 1<sup>bis</sup> | 15.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2023-034 |
+| Art. 13 Abs. 2 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 13 Abs. 2<sup>bis</sup> | 15.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2023-034 |
+| Art. 14 Abs. 3 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 14 Abs. 4 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
+| Art. 16a | 15.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2023-034 |
+| Art. 16b | 15.09.2022 | 01.01.2023 | eingefügt | RO/AGS 2023-034 |
+| Art. 17 Abs. 2 | 15.09.2022 | 01.01.2023 | geändert | RO/AGS 2023-034 |
