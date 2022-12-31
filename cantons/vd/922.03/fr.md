@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/223584/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 21.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.03.2023 (Actuelle)
+Document généré le : 21.03.2023
 
 LOI
 sur la faune
@@ -211,7 +211,7 @@ Art. 12
 
 Art. 13
 
-Fonds de conservation de la faune 7
+Fonds de conservation de la faune 7, 8
 
 1 Le Fonds de conservation de la faune, inscrit au bilan de l'Etat, est affecté au financement :
 
@@ -225,7 +225,8 @@ Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
 
 a.
 
-de mesures de protection, de conservation et de gestion des espèces animales ;
+de mesures de protection, de conservation et de gestion des espèces animales, y compris les
+prestations des centres de soin aux espèces animales menacées ou potentiellement menacées ;
 
 b.
 
@@ -259,7 +260,8 @@ le produit de la vente des animaux tués qui sont vendus par l'Etat ;
 
 e.
 
-le produit des amendes perçues pour les infractions à la présente loi ;
+le produit des amendes et des amendes d'ordre pour les infractions à la présente loi et au droit
+fédéral;
 
 f.
 
@@ -311,13 +313,14 @@ Art. 16
 b) marquage 3
 
 1 Le service délivre les autorisations pour les campagnes de marquage d'oiseaux et de mammifères.
-2 Il fixe les conditions de ces opérations et les renseignements qui doivent être fournis.
 
-3
+8
 
-Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
 
 4
+
+2 Il fixe les conditions de ces opérations et les renseignements qui doivent être fournis.
 
 Art. 17
 
@@ -331,13 +334,13 @@ animaux [K] sont réservées.
 
 Art. 18
 
-Causes de mortalité diverses
+Causes de mortalité diverses 8
 
 1 Celui qui blesse ou tue de manière illicite ou par inadvertance du gibier ou un mammifère ou un
 
 oiseau protégé ou qui ramasse un tel animal mort ou une partie de celui-ci est tenu de l'annoncer ou de
-l'apporter au poste de gendarmerie ou de police le plus proche ou à un surveillant permanent de la
-faune et de se conformer aux prescriptions du département.
+l'apporter au poste de gendarmerie ou de police le plus proche ou à un agent permanent et de se
+conformer aux prescriptions du département.
 
 Art. 19
 
@@ -378,8 +381,12 @@ Mesures conservatoires 2, 3
 autorisation du service qui fixe dans chaque cas les mesures conservatoires à prendre.
 
 3
+8
+3
 2
 
+Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
 Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.01.2003
 
@@ -490,7 +497,7 @@ Principe
 
 Art. 31
 
-Conditions d'obtention
+Conditions d'obtention 8
 
 1 Celui qui veut obtenir un permis de chasse doit:
 
@@ -522,8 +529,7 @@ responsabilité civile;
 
 g.
 
-avoir, durant l'une des cinq dernières années, subi avec succès l'examen de chasse ou obtenu un
-permis de chasse dans notre canton;
+avoir subi avec succès l'examen de chasse ou obtenu un permis de chasse dans le canton;
 
 h.
 
@@ -532,6 +538,10 @@ avoir subi avec succès la dernière épreuve périodique de tir.
 2 Un permis de chasse sans port d'arme peut être délivré à celui qui remplit toutes les conditions
 
 mentionnées ci-dessus, à l'exception de la lettre h).
+
+8
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
 
 7
 
@@ -550,13 +560,15 @@ cas exceptionnels sont réservés.
 
 Art. 33
 
-Recours 4
+Recours 4, 8
 
-1 Les décisions en matière d'examen de chasse peuvent faire l'objet d'un recours au département.
+1 La loi sur la procédure administrative est applicable aux décisions rendues en matière d'examen de
+
+chasse, ainsi qu'aux recours contre dites décisions.
 
 Art. 34
 
-Refus ou retrait du permis
+Refus ou retrait du permis 8
 
 1 Le permis est refusé ou retiré à celui qui fait l'objet d'une interdiction de chasser judiciaire ou
 
@@ -565,6 +577,7 @@ administrative.
 2 En tout temps, le département peut interdire la chasse à celui qui:
 
 4
+8
 
 a.
 
@@ -587,7 +600,7 @@ l'action de chasse;
 
 e.
 
-a résisté ou a porté atteinte à l'intégrité corporelle d'un agent de la police de la faune;
+a résisté ou a porté atteinte à l'intégrité corporelle d'un agent de police faune-nature;
 
 f.
 
@@ -620,20 +633,20 @@ l.
 
 a obtenu, frauduleusement, au cours des cinq années précédentes, un permis alors qu'il ne
 remplissait pas les conditions fixées par l'article 31;
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+
+8
 
 m.
 
 s'est vu refuser ou retirer l'autorisation de chasser dans son canton de domicile.
 
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-
-8
-
 3 L'interdiction est de trois ans au minimum si le délinquant s'est déjà vu interdire la chasse pour un
 
 motif semblable dans les cinq années précédentes. Elle est de dix ans en cas de mise en danger
 intentionnelle de la vie d'autrui.
-4 Les agents de la police de la chasse peuvent retirer immédiatement le permis:
+4 Les agents de police faune-nature peuvent retirer immédiatement le permis:
 
 1.
 
@@ -643,10 +656,7 @@ intentionnelle de la vie d'autrui.
 
 s'il s'agit de prévenir une récidive, dans les cas mentionnés au deuxième alinéa.
 
-5 Dans les quarante-huit heures, ils doivent en informer le département qui confirme la mesure de
-
-retrait ou restitue le permis.
-
+5 Ils doivent en informer le département qui confirme la mesure de retrait ou restitue le permis.
 6 Dans les cas de peu de gravité, le département prononcera des avertissements.
 
 [K] Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
@@ -729,7 +739,7 @@ Chasse sur fonds d'autrui
 
 Art. 41
 
-Territoires interdits à la chasse
+Territoires interdits à la chasse 8
 
 1 Toute chasse est interdite:
 
@@ -764,8 +774,7 @@ vergers et les parcs d'agrément;
 
 h.
 
-dans les vignes jusqu'au 20 octobre ou jusqu'à la fin de la récolte, si celle-ci est postérieure à cette
-date;
+dans les vignes jusqu'à la fin de la récolte;
 
 i.
 
@@ -777,6 +786,10 @@ dans les régions mises à ban pour cause d'épidémie ou d'épizootie.
 mentionnés aux lettres a), b) et c) ci-dessus, en cas de surpopulation, de risque d'épizootie ou de
 dégâts graves causés par le gibier.
 
+8
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+
 10
 
 [J] Voir règlement du 29.06.2005 sur les réserves de chasse et de protection de la faune du Canton
@@ -785,9 +798,9 @@ de Vaud (BLV 922.03.3)
 
 Art. 42
 
-Présentation du permis et d'autres documents
+Présentation du permis et d'autres documents 8
 
-1 Tout chasseur doit pouvoir présenter en tout temps à un agent de la police de la chasse le permis, la
+1 Tout chasseur doit pouvoir présenter en tout temps à un agent de police faune-nature le permis, la
 
 carte de contrôle de l'arme, l'attestation de tir pour l'arme utilisée et les documents permettant le
 contrôle du gibier tué, y compris les marques de contrôle.
@@ -795,10 +808,10 @@ contrôle du gibier tué, y compris les marques de contrôle.
 
 Art. 43
 
-Chasse en groupe
+Chasse en groupe 8
 
 1 Le Conseil d'Etat peut limiter le nombre de participants d'un groupe de chasse .
-2 La chasse «en râteau» à plus de trois personnes est interdite.
+2 ...
 
 Art. 44
 
@@ -845,6 +858,10 @@ fédérales et cantonales [M] et qui ont été déclarées propres à la chasse 
 admises dans l'exercice de la chasse.
 2 Le Conseil d'Etat fixe les modalités du contrôle et les émoluments à percevoir.
 
+8
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+
 11
 
 [M] Voir loi fédérale du 13.12.1996 sur le matériel de guerre (RS 514.51), ordonnance du 25.02.1998
@@ -879,9 +896,11 @@ du gibier blessé[G] .
 
 Art. 51
 
-Moyens artificiels
+Moyens artificiels 8
 
-1 L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit.
+1 L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit. Le Conseil d'Etat
+
+peut prévoir des dispositions particulières pour certains types de gibier.
 2 Sont réservés les appâts destinés au piégeage.
 
 Art. 52
@@ -907,13 +926,17 @@ Chiens
 
 prescriptions générales concernant leur usage [G] .
 
+8
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+
+12
+
 2 Le département peut imposer ou limiter l'usage de certains chiens pour des périodes ou des chasses
 
 déterminées.
 
 [G] Règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-
-12
 
 Art. 55
 
@@ -964,13 +987,18 @@ Conditions d'octroi 7
 
 1 Le service lie l'octroi de subventions aux conditions suivantes :
 
+a.
+
 4
 7
 
-a.
-
 les demandes doivent répondre aux priorités cantonales en matière de conservation et de gestion
 des espèces et de leurs biotopes ou s'inscrire dans les objectifs des conventionsprogrammes passées avec la Confédération ;
+
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
+
+13
 
 b.
 
@@ -981,11 +1009,6 @@ c.
 
 l'exécution des mesures garantit la préservation de la biodiversité, la conservation des espèces et
 des biotopes, ainsi que la protection d'espèces animales et végétales menacées.
-
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
-
-13
 
 2 Le bénéficiaire doit s'engager à réaliser les mesures dans les délais fixés.
 3 Le service peut subordonner l'octroi d'une subvention à des charges et conditions spécifiques
@@ -1034,6 +1057,9 @@ décomptes.
 2 Il sollicite, auprès du bénéficiaire, les informations et documents nécessaires ou utiles, afin
 
 notamment de :
+
+7
+
 a.
 
 vérifier l'utilisation de la subvention ;
@@ -1047,16 +1073,14 @@ c.
 identifier les risques financiers pour l'Etat, et le cas échéant mettre en place une procédure de
 gestion des risques.
 
+Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
+
+14
+
 3 Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.-
 
 fournit les informations sur la base de la formule de rapport financier. Le service édicte les directives
 relatives à la formule de rapport financier.
-
-7
-
-Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
-
-14
 
 Section II
 Art. 56g
@@ -1117,6 +1141,8 @@ gibier ainsi que sur les espèces protégées ou prioritaires selon les listes d
 canton.
 3 En matière de formation et de sensibilisation, l'Etat peut subventionner :
 
+7
+
 a.
 
 les mesures éducatives en faveur de la conservation et de la gestion de la faune ;
@@ -1125,6 +1151,10 @@ b.
 
 la formation des acteurs, tels que les communes, entreprises, institutions, associations, fédérations,
 ou particuliers impliqués dans la conservation ou la gestion des espèces.
+
+Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
+
+15
 
 Art. 56i
 
@@ -1136,13 +1166,6 @@ a) Principes de subventionnement
 
 mesures de prévention nécessaires rationnelles et adaptées aux conditions locales pour protéger les
 cultures et les biens-fonds contre les dommages que la faune est susceptible de leur causer.
-
-7
-
-Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
-
-15
-
 2 Aux conditions fixées par l'article 56j, l'Etat octroie des subventions à charge du Fonds de prévention
 
 et d'indemnisation des dégâts causés par la faune aux propriétaires et ayants droit qui prennent des
@@ -1199,17 +1222,17 @@ indemnisation.
 
 peuplements en voie de rajeunissement.
 
-3 Lorsque des subventions pour protéger les forêts peuvent être accordées en application d'autres
-
-législations, l'allocation de subventions fondée sur les articles 56i à 56k de la présente loi ne peut être
-que complémentaire.
-[O] Loi forestière du 08.05.2012 (BLV 921.01)
-
 7
 
 Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
 
 16
+
+3 Lorsque des subventions pour protéger les forêts peuvent être accordées en application d'autres
+
+législations, l'allocation de subventions fondée sur les articles 56i à 56k de la présente loi ne peut être
+que complémentaire.
+[O] Loi forestière du 08.05.2012 (BLV 921.01)
 
 Art. 56l
 
@@ -1294,6 +1317,10 @@ d.
 
 lorsque l'avis tardif du dommage a empêché l'évaluation exacte des dégâts ;
 
+Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
+
+17
+
 e.
 
 lorsqu'une autre cause de dommage s'ajoute aux déprédations du gibier ;
@@ -1302,10 +1329,6 @@ f.
 
 lorsque le requérant donne des indications inexactes ou ne fournit par les renseignements
 demandés.
-
-Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
-
-17
 
 2 Il peut également mettre une part des frais d'expertise à la charge du requérant dont la demande est
 
@@ -1371,13 +1394,17 @@ dégâts causés par la faune.
 2 Le Fonds de prévention et d'indemnisation des dégâts causés par la faune est notamment alimenté
 
 par :
+a.
 
 4
 7
 
-a.
-
 un versement annuel ;
+
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
+
+18
 
 b.
 
@@ -1386,11 +1413,6 @@ les montants découlant des conventions-programmes passées avec la Confédérat
 c.
 
 tout autre versement extraordinaire ;
-
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
-
-18
 
 d.
 
@@ -1445,19 +1467,19 @@ Art. 67
 
 Gardiennage
 
-Police de la faune 3
+Police faune-nature 3, 8
 
-1 Ont qualité d'agents de la police de la faune et sont chargés de la surveillance de la chasse:
+1 La police faune-nature contribue à la police de l'environnement.
 
 7
 6
 1
 3
+8
 
 a.
 
-les surveillants permanents de la faune et les gardes-pêche permanents, ainsi que les collaborateurs
-du service désignés par le département;
+...
 
 b.
 
@@ -1465,34 +1487,68 @@ b.
 
 c.
 
-les surveillants auxiliaires de la faune;
-
-d.
-
-les inspecteurs et gardes forestiers;
-
-e.
-
-les gardes-frontière fédéraux en tant que le service n'a pas à en souffrir.
+...
 
 Modifié par la loi du 06.09.2016 entrée en vigueur le 01.01.2017
 Modifié par la loi du 16.03.2010 entrée en vigueur le 01.06.2010
 Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
 Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
 
 19
 
+d.
+
+...
+
+e.
+
+...
+
+2 Le corps de police faune-nature est notamment composé d'agents permanents et d'agents auxiliaires
+
+au sens de la présente loi. Ces agents veillent au respect de l'application de la présente loi, de celle sur
+la pêche et de celle sur la protection de la nature.
+3 Contribuent à la police faune-nature :
+
+a.
+
+les collaborateurs du service désignés par le département;
+
+b.
+
+les inspecteurs et gardes forestiers de triage;
+
+c.
+
+les gardes-frontière fédéraux en tant que le service n'a pas à en souffrir.
+
+d.
+
+la gendarmerie et les polices communales et intercommunales.
+
+4 Les personnes mentionnées aux alinéas 2 et 3 qui précèdent disposent des droits et obligations
+
+prévus aux articles 68 à 73.
+
 Art. 68
 
-Droits et obligations des agents
+Droits et obligations des agents 8
 
 a) mission générale
 
-1 Les agents de la police de la faune sont tenus de dénoncer à l'autorité compétente toutes les
+1 Les agents de police faune-nature sont tenus de dénoncer à l'autorité compétente toutes les
 
 infractions à la législation sur la faune et sur la chasse qui parviennent à leur connaissance. Ils
 prennent toutes les mesures utiles pour établir les faits, identifier les délinquants et prévenir de
 nouvelles infractions.
+2 Ils sont compétents pour percevoir, en matière de forêt, chasse, pêche et protection de la nature, les
+
+amendes d'ordre de droit fédéral et de droit cantonal.
+
+3 Ils assument également des missions de prévention, notamment lors de campagnes de
+
+sensibilisation.
 
 Art. 69
 
@@ -1513,15 +1569,21 @@ qu'ils interceptent dans le cadre de leur mission.
 récipients pouvant servir à transporter des armes et munitions, ainsi que des animaux capturés ou
 abattus.
 
+8
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+
+20
+
 Art. 71
 
 …5
 
 Art. 72
 
-e) accès aux fonds privés et visite domiciliaire
+e) accès aux fonds privés et visite domiciliaire 8
 
-1 Pour les besoins de leur mission, les agents de la police de la faune ont accès aux fonds privés.
+1 Pour les besoins de leur mission, les agents de police faune-nature ont accès aux fonds privés.
 2 Ils ne peuvent toutefois pénétrer dans une maison, une habitation, un local fermé faisant partie d'une
 
 maison, dans un espace, cour ou jardin clos attenant à une maison, que sur délégation du juge, du
@@ -1536,73 +1598,92 @@ conformément aux dispositions du code de procédure pénale [Q] et de la loi su
 
 Art. 73
 
-Secret de fonction
+Secret de fonction 8
 
-1 Les agents de la police de la faune sont tenus de garder le secret sur toutes les opérations auxquelles
+1 Les agents de police faune-nature sont tenus de garder le secret sur toutes les opérations auxquelles
 
 ils procèdent et sur les faits qui parviennent à leur connaissance dans l'exercice de leur fonction.
 2 Cette obligation subsiste après la cessation des fonctions.
 3 Les intéressés peuvent toutefois en être déliés par le chef du département.
 
-5
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-20
-
 Art. 74
 
-Surveillants permanents de la faune 3
+Agents permanents 3, 8
 
-1 Le canton est subdivisé en circonscriptions à la tête de chacune desquelles est placé un surveillant
+1 Les agents permanents sont en charge soit d'une circonscription, soit de la surveillance d'un ou
 
-permanent de la faune.
+plusieurs sites de protection de la faune.
 
-2 Le Conseil d'Etat fixe leur nombre et leurs tâches générales .
-3 Le service nomme les surveillants permanents et fixe les limites des circonscriptions.
-4 Le Conseil d'Etat désigne les surveillants permanents de la faune qui ont la compétence de la police
-
-judiciaire.
+2 Le service fixe les limites des circonscriptions et détermine les sites de protection de la faune.
+3 Il nomme les agents permanents, définit leur nombre et leurs tâches générales.
+4 ...
 
 Art. 75
 
-Surveillants auxiliaires
+Agents auxiliaires 8
 
-1 Le département nomme également des surveillants auxiliaires. Il fixe leurs compétences et la durée
+1 Le service nomme également les agents auxiliaires. Il fixe leurs compétences et la durée de leur
 
-de leur mandat.
+mandat.
 
-2 Les surveillants auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour
+2 Les agents auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution
 
-l'exécution de tâches spéciales.
+de tâches spéciales.
+
+5
+8
+3
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
+
+21
 
 Art. 76
 
-Formation
+Formation 8
 
-1 Le département assure la formation de base et la formation continue des surveillants permanents et
+1 Le service assure la formation de base et la formation continue des agents permanents, des agents
 
-auxiliaires de la faune.
+auxiliaires et de ceux qui contribuent aux tâches de police faune-nature.
 
 Chapitre IX
 Art. 77
 
 Dispositions pénales
 
-Contraventions cantonales
+Contraventions cantonales 8
 
 1 Celui qui, intentionnellement ou par négligence, contrevient à la présente loi ou à ses dispositions
 
 d'application[G] sera puni de l'amende, sans préjudice de l'obligation de réparer le dommage causé.
 2 La tentative et la complicité sont punissables.
 3 Les dispositions pénales de la loi fédérale sur la chasse[C] demeurent réservées.
-4 La poursuite a lieu conformément à la loi sur les contraventions [R] .
+4 La poursuite a lieu conformément à la loi sur les contraventions, sous réserve de la procédure
+
+d'amendes d'ordre prévue par la présente loi.
 
 [C] Loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages
 
 (RS 922.0)
 [G] Règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[R] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+Art. 77a
+
+Amendes d'ordre - procédure 8
+
+1 La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre
+
+(LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
+
+Art. 77b
+
+Amendes d'ordre - définition et montants 8
+
+1 Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des
+
+amendes d'ordre et détermine le montant forfaitaire de ces dernières.
 
 Art. 78
 
@@ -1613,14 +1694,6 @@ Interdiction de chasser 5
 d'un an au moins et de cinq ans au plus, à l'auteur d'une infraction grave ou d'infractions répétées à la
 présente loi.
 
-3
-5
-
-Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-21
-
 Art. 79
 
 Confiscation
@@ -1629,6 +1702,14 @@ Confiscation
 
 prononcée en application de l'article 58 du Code pénal suisse [S] .
 [S] Code pénal suisse du 21.12.1937, RS 311.0
+
+8
+5
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+
+22
 
 Art. 80
 
@@ -1650,9 +1731,12 @@ malade ou blessé.
 
 Art. 82
 
-Produit des amendes
+Produit des amendes 8
 
-1 Le produit des amendes est versé au Fonds de conservation de la faune.
+1 Le produit des amendes et des amendes d'ordre est versé au Fonds de conservation de la faune et au
+
+Fonds de conservation de la nature s'agissant de biotopes ou d'espèces entrant dans le champ de la loi
+fédérale sur la protection de la nature et du paysage (LPN; RS 451).
 
 Chapitre X
 Art. 83
@@ -1675,21 +1759,19 @@ représentants des milieux intéressés à la faune, des milieux agricoles et fo
 
 Art. 85
 
-Tâches de la commission
+Tâches de la commission 8
 
 1 La Commission consultative donne notamment son avis sur les problèmes de conservation de la
 
-faune, de protection des animaux, de l'introduction de prédateurs naturels, de conservation des
-biotopes, de réserves, de protection des diverses espèces, sur le plan de tir et sur ses modalités
-d'exécution ainsi que sur la nomination des surveillants permanents et auxiliaires.
+faune, de protection des animaux, de réintroduction d'espèces animales disparues du canton, de
+conservation des biotopes, de réserves, de protection des diverses espèces ainsi que sur le plan de tir
+et sur ses modalités d'exécution.
 
 Art. 86
 
 Abrogation
 
 1 La loi du 30 mai 1973 sur la faune est abrogée.
-
-22
 
 Art. 87
 
@@ -1699,5 +1781,9 @@ Exécution
 
 l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
 vigueur.
+
+8
+
+Modifié par la loi du 20.09.2022 entrée en vigueur le 01.01.2023
 
 23
