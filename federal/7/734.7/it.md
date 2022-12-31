@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20210601-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sull’approvvigionamento elettrico
 
 (LAEl)
 
-del 23 marzo 2007 (Stato 1° giugno 2021)
+del 23 marzo 2007 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -495,11 +495,25 @@ La ElCom è competente in particolare per:
 
 Le decisioni della ElCom sono impugnabili con ricorso al Tribunale amministrativo federale.
 
+# Capitolo 4a:[^42] Progetti pilota
+
+###### Art. 23a
+
+<sup>1</sup> Il DATEC può autorizzare progetti pilota volti allo sviluppo di tecnologie, modelli aziendali o prodotti innovativi nel settore dell’energia, nella misura in cui permettano di acquisire esperienze utili in vista di una modifica legislativa.
+
+<sup>2</sup> I progetti pilota sono limitati sotto il profilo materiale, temporale e geografico. La loro durata massima è di quattro anni. Tale durata può essere prolungata una volta di due anni al massimo.
+
+<sup>3</sup> Il DATEC disciplina mediante ordinanza le condizioni quadro per ciascun progetto pilota, nonché i diritti e gli obblighi dei partecipanti ai progetti. Le modalità del servizio universale, i compiti dei gestori di rete e l’utilizzazione della rete possono divergere dalle disposizioni della presente legge.
+
+<sup>4</sup> Se nell’ambito di un progetto pilota i consumatori finali sono esentati dall’obbligo di versare il corrispettivo per l’utilizzazione della rete, il DATEC può prevedere che i costi di rete non coperti siano inclusi nelle prestazioni di servizio relative al sistema della società nazionale di rete.
+
+<sup>5</sup> Il Consiglio federale disciplina i presupposti, lo svolgimento e la valutazione dei progetti pilota.
+
 # Capitolo 5: Convenzioni internazionali
 
 ###### Art. 24
 
-Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^42]sull’organizzazione del Governo e dell’Amministrazione,il Consiglio federale può concludere convenzioni internazionali che rientrano nel campo d’applicazione della presente legge.
+Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^43]sull’organizzazione del Governo e dell’Amministrazione,il Consiglio federale può concludere convenzioni internazionali che rientrano nel campo d’applicazione della presente legge.
 
 # Capitolo 6: Obbligo d’informare, segreto d’ufficio e di affari, tassa di vigilanza
 
@@ -507,7 +521,7 @@ Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^42]sull
 
 <sup>1</sup> Le imprese del settore dell’energia elettrica sono tenute a fornire alle autorità competenti le informazioni necessarie all’esecuzione della presente legge e a mettere a loro disposizione i documenti necessari.
 
-<sup>2</sup> I servizi amministrativi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ElCom e dell’UFE[^43] e a mettere a loro disposizione i documenti necessari.
+<sup>2</sup> I servizi amministrativi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ElCom e dell’UFE[^44] e a mettere a loro disposizione i documenti necessari.
 
 ###### Art. 26 Segreto d’ufficio e di affari
 
@@ -543,7 +557,7 @@ A copertura dei costi necessari inerenti alla collaborazione della ElCom e dell�
 
 <sup>2</sup> In caso di infrazione colposa, la pena è della multa fino a 20 000 franchi.
 
-<sup>3</sup> L’UFE persegue e giudica le infrazioni secondo la legge federale del 22 marzo 1974[^44] sul diritto penale amministrativo.
+<sup>3</sup> L’UFE persegue e giudica le infrazioni secondo la legge federale del 22 marzo 1974[^45] sul diritto penale amministrativo.
 
 # Capitolo 8: Disposizioni finali
 
@@ -575,17 +589,17 @@ Durante due anni a decorrere dall’entrata in vigore della presente legge, le e
 
 <sup>4</sup> Al più tardi cinque anni dopo l’entrata in vigore della presente legge, le imprese d’approvvigionamento elettrico trasferiscono alla società nazionale di rete la rete di trasporto a livello nazionale. In compenso vengono loro attribuite azioni della società di rete ed eventualmente altri diritti. Le diminuzioni di valore superiori sono compensate dalla società nazionale di rete.
 
-<sup>5</sup> Se le imprese d’approvvigionamento elettrico non adempiono il loro obbligo secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale del 20 giugno 1930[^45] sull’espropriazione non sono applicabili.
+<sup>5</sup> Se le imprese d’approvvigionamento elettrico non adempiono il loro obbligo secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale del 20 giugno 1930[^46] sull’espropriazione non sono applicabili.
 
 <sup>6</sup> Le ristrutturazioni necessarie secondo i capoversi 1 e 4 sono esenti da qualsiasi imposta diretta e indiretta federale, cantonale e comunale.
 
-###### Art. 33a[^46] Disposizione transitoria della modifica del 12 dicembre 2014
+###### Art. 33a[^47] Disposizione transitoria della modifica del 12 dicembre 2014
 
 L’imputazione dei costi per l’energia di compensazione effettuata secondo il diritto anteriore mantiene la sua validità.
 
-###### Art. 33b[^47] Disposizione transitoria della modifica del 17 marzo 2017
+###### Art. 33b[^48] Disposizione transitoria della modifica del 17 marzo 2017
 
-<sup>1</sup> Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente articolo 17 capoverso 2[^48] e pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2017 sono valutate secondo il diritto anteriore.
+<sup>1</sup> Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente articolo 17 capoverso 2[^49] e pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2017 sono valutate secondo il diritto anteriore.
 
 <sup>2</sup> I ricorsi contro le decisioni relative alle domande di cui al capoverso 1 sono parimenti valutati secondo il diritto anteriore.
 
@@ -599,7 +613,7 @@ L’imputazione dei costi per l’energia di compensazione effettuata secondo il
 
 <sup>3</sup> Gli articoli 7 e 13 capoverso 3 lettera b saranno messi in vigore cinque anni dopo l’entrata in vigore della presente legge mediante un decreto federale sottostante a referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13 capoverso 3 lettera a e 29 capoverso 1 lettera a.
 
-Data dell’entrata in vigore:[^49] 1° gennaio 2008<br>Art. 21 e 22: 15 luglio 2007<br>N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008<br>N. 2 dell’all. (art. 7*a* cpv. 2 e 3): 1° maggio 2008<br>Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009<br>Art. 7 e 13 cpv. 3 lett. b: ulteriormente
+Data dell’entrata in vigore:[^50] 1° gennaio 2008<br>Art. 21 e 22: 15 luglio 2007<br>N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008<br>N. 2 dell’all. (art. 7*a* cpv. 2 e 3): 1° maggio 2008<br>Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009<br>Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
 Allegato
 
@@ -609,7 +623,7 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-…[^50]
+…[^51]
 
 [^1]: RS 101
 [^2]: FF 2005 1447
@@ -652,12 +666,13 @@ Le leggi qui appresso sono modificate come segue:
 [^39]: RS 120
 [^40]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^41]: Introdotto dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^42]: RS 172.010
-[^43]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^44]: RS 313.0
-[^45]: RS 711
-[^46]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
-[^47]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
-[^48]: RU 2007 3425
-[^49]: DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
-[^50]: Le mod. possono essere consultate alla RU 2007 3425.
+[^42]: Introdotto dal n. III della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^43]: RS 172.010
+[^44]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^45]: RS 313.0
+[^46]: RS 711
+[^47]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^48]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
+[^49]: RU 2007 3425
+[^50]: DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
+[^51]: Le mod. possono essere consultate alla RU 2007 3425.

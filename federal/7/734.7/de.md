@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20210601-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über die Stromversorgung
 
 (Stromversorgungsgesetz, StromVG)
 
-vom 23. März 2007 (Stand am 1. Juni 2021)
+vom 23. März 2007 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 3. Dezember 2004[^2],
+gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 3. Dezember 2004[^2],
 
 beschliesst:
 
@@ -495,11 +495,25 @@ Sie ist insbesondere zuständig für:
 
 Gegen Verfügungen der ElCom kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
+# 4a. Kapitel:[^40] Pilotprojekte
+
+###### Art. 23a
+
+<sup>1</sup> Das UVEK kann Pilotprojekte zur Entwicklung von innovativen Technologien, Geschäftsmodellen oder Produkten im Energiesektor bewilligen, soweit diese notwendig sind, um Erfahrungen im Hinblick auf eine Gesetzesänderung zu sammeln.
+
+<sup>2</sup> Die Pilotprojekte sind inhaltlich, zeitlich und räumlich begrenzt. Ihre Dauer beträgt höchstens vier Jahre. Sie kann einmalig um maximal zwei Jahre verlängert werden.
+
+<sup>3</sup> Das UVEK regelt die Rahmenbedingungen für jedes Pilotprojekt sowie die Rechte und Pflichten der Teilnehmer des Pilotprojekts in einer Verordnung. Dabei kann es bei der Grundversorgung, den Aufgaben der Netzbetreiber sowie der Netznutzung von den Bestimmungen dieses Gesetzes abweichen.
+
+<sup>4</sup> Das UVEK kann vorsehen, dass ungedeckte Netzkosten Teil der Systemdienstleistungen der nationalen Netzgesellschaft sind, wenn Endverbraucher im Rahmen eines Pilotprojektes von der Pflicht zur Entrichtung des Netznutzungsentgeltes befreit werden sollen.
+
+<sup>5</sup> Der Bundesrat regelt die Voraussetzungen für die Durchführung von Pilotprojekten, das Verfahren und die Auswertung der Pilotprojekte.
+
 # 5. Kapitel: Internationale Vereinbarungen
 
 ###### Art. 24
 
-Der Bundesrat kann unter Vorbehalt von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^40] internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+Der Bundesrat kann unter Vorbehalt von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^41] internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 
 # 6. Kapitel: Auskunftspflicht, Amts- und Geschäftsgeheimnis, Aufsichtsabgabe
 
@@ -507,7 +521,7 @@ Der Bundesrat kann unter Vorbehalt von Artikel 7*a* Absatz 2 des Regierungs- und
 
 <sup>1</sup> Die Unternehmen der Elektrizitätswirtschaft sind verpflichtet, den zuständigen Behörden die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
 
-<sup>2</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der ElCom und des BFE[^41] mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
+<sup>2</sup> Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der ElCom und des BFE[^42] mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
 
 ###### Art. 26 Amts- und Geschäftsgeheimnis
 
@@ -543,7 +557,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 
-<sup>3</sup> Das BFE verfolgt und beurteilt Widerhandlungen nach dem Bundesgesetz vom 22. März 1974[^42] über das Verwaltungsstrafrecht.
+<sup>3</sup> Das BFE verfolgt und beurteilt Widerhandlungen nach dem Bundesgesetz vom 22. März 1974[^43] über das Verwaltungsstrafrecht.
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -575,17 +589,17 @@ Die Einnahmen aus marktorientierten Zuteilungsverfahren nach Artikel 17 Absatz 5
 
 <sup>4</sup> Die Elektrizitätsversorgungsunternehmen überführen bis spätestens fünf Jahre nach dem Inkrafttreten dieses Gesetzes das Übertragungsnetz auf gesamtschweizerischer Ebene auf die nationale Netzgesellschaft. Dafür werden ihnen Aktien an der Netzgesellschaft und zusätzlich allenfalls andere Rechte zugewiesen. Darüber hinaus gehende Wertverminderungen werden von der nationalen Netzgesellschaft ausgeglichen.
 
-<sup>5</sup> Kommen die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^43] über die Enteignung sind nicht anwendbar.
+<sup>5</sup> Kommen die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 1930[^44] über die Enteignung sind nicht anwendbar.
 
 <sup>6</sup> Die nach den Absätzen 1 und 4 erforderlichen Umstrukturierungen sind von jeglichen direkten und indirekten Steuern des Bundes, der Kantone und Gemeinden befreit.
 
-###### Art. 33a[^44] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
+###### Art. 33a[^45] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
 
 Die Anlastung von Kosten für die Ausgleichsenergie, die gestützt auf das bisherige Recht erfolgt ist, behält ihre Gültigkeit.
 
-###### Art. 33b[^45] Übergangsbestimmung zur Änderung vom 17. März 2017
+###### Art. 33b[^46] Übergangsbestimmung zur Änderung vom 17. März 2017
 
-<sup>1</sup> Gesuche, mit denen gemäss bisherigem Artikel 17 Absatz 2[^46] im grenzüberschreitenden Übertragungsnetz ein Vorrang für Lieferungen nach Artikel 13 Absatz 3 beantragt wird und die beim Inkrafttreten der Änderung vom 17. März 2017 hängig sind, werden nach bisherigem Recht beurteilt.
+<sup>1</sup> Gesuche, mit denen gemäss bisherigem Artikel 17 Absatz 2[^47] im grenzüberschreitenden Übertragungsnetz ein Vorrang für Lieferungen nach Artikel 13 Absatz 3 beantragt wird und die beim Inkrafttreten der Änderung vom 17. März 2017 hängig sind, werden nach bisherigem Recht beurteilt.
 
 <sup>2</sup> Beschwerden gegen Entscheide zu Gesuchen nach Absatz 1 werden ebenfalls nach bisherigem Recht beurteilt.
 
@@ -599,7 +613,7 @@ Die Anlastung von Kosten für die Ausgleichsenergie, die gestützt auf das bishe
 
 <sup>3</sup> Die Artikel 7 und 13 Absatz 3 Buchstabe b werden fünf Jahre nach Inkrafttreten dieses Gesetzes durch einen dem fakultativen Referendum unterstehenden Bundesbeschluss in Kraft gesetzt. Im gleichen Bundesbeschluss werden die Artikel 6, 13 Absatz 3 Buchstabe a und 29 Absatz 1 Buchstabe a aufgehoben.
 
-Datum des Inkrafttretens:[^47] 1. Januar 2008 <br>Art. 21 und 22: 15. Juli 2007 <br>Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008 <br>Anhang Ziff. 2 (Art. 7*a* Abs. 2 und 3): 1. Mai 2008 <br>Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009 <br>Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
+Datum des Inkrafttretens:[^48] 1. Januar 2008 <br>Art. 21 und 22: 15. Juli 2007 <br>Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008 <br>Anhang Ziff. 2 (Art. 7*a* Abs. 2 und 3): 1. Mai 2008 <br>Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009 <br>Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
 
 Anhang
 
@@ -609,7 +623,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^48]
+…[^49]
 
 [^1]: SR 101
 [^2]: BBl 2005 1611
@@ -650,12 +664,13 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^37]: SR 120
 [^38]: Ausdruck gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 [^39]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2021 (AS 2019 1349; BBl 2016 3865).
-[^40]: SR 172.010
-[^41]: Ausdruck gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^42]: SR 313.0
-[^43]: SR 711
-[^44]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
-[^45]: Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4999; BBl 2016 8313 8333).
-[^46]: AS 2007 3425
-[^47]: BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008 (AS 2008 775)
-[^48]: Die Änderungen können unter AS 2007 3425 konsultiert werden.
+[^40]: Eingefügt durch Ziff. III des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^41]: SR 172.010
+[^42]: Ausdruck gemäss Ziff. I 2 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^43]: SR 313.0
+[^44]: SR 711
+[^45]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015 (AS 2015 1309; BBl 2014 3967 3977).
+[^46]: Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4999; BBl 2016 8313 8333).
+[^47]: AS 2007 3425
+[^48]: BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008 (AS 2008 775)
+[^49]: Die Änderungen können unter AS 2007 3425 konsultiert werden.
