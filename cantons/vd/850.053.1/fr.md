@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.053.1"
 title: "RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/215137/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/255688/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24271"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2021 (Actuelle)
-Document généré le : 05.04.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2026 (Actuelle)
+Document généré le : 16.09.2025
 
 RÈGLEMENT
 850.053.1
@@ -1565,6 +1565,14 @@ l'article 23 LPCFam[I].
 
 prestations cantonales en faveur de la famille ( BLV 836.01)
 
+Art. 54a
+
+Dispositions transitoires du règlement modifiant du 1er février 2023 9
+
+1 Les prestations en cours et les demandes déposées avant le 31 décembre 2022 sont adaptées à
+
+partir du 1er janvier 2023 selon les normes du barème modifié.
+
 Art. 55
 
 Entrée en vigueur
@@ -1573,15 +1581,17 @@ Entrée en vigueur
 
 entre en vigueur le 1er octobre 2011.
 
-Annexes 1, 4
+Annexes 1, 4, 9
 1. Bareme PC Famille
 2. RLPCFam_Annexe
 
 6
+9
 1
 4
 
 Modifié par le règlement du 03.04.2019 entré en vigueur le 01.03.2019
+Modifié par le règlement du 01.02.2023 entré en vigueur le 01.01.2023
 Modifié par le règlement du 02.05.2012 entré en vigueur le 01.05.2012
 Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
 
@@ -1589,9 +1599,10 @@ Modifié par le règlement du 05.04.2017 entré en vigueur le 01.06.2017
 
 Bareme PC Famille
 
-Annexe
-Barème pour besoins vitaux de la famille (art. 10, al. 1, let. a loi; art. 9, al. 1
-règlement) Montants annuels en francs
+Annexe au règlement d’application de la loi sur les prestations complémentaires cantonales pour
+familles et les prestations cantonales de la rente-pont (RLPCFam)
+Barème pour besoins vitaux de la famille (art. 10, al. 1, let. a loi ; art. 9 règlement)
+Montants annuels en francs
 avec
 1 enfant
 2 enfants
@@ -1603,17 +1614,39 @@ chaque enfant
 supplémentaire
 
 Couple
-34'794.39'921.44'712.48'914.53'116.57'318.-
 
 Parent seul
-29'176.35'526.40'760.45'651.49'942.54'233.-
 
-+ 4'202.-
+35'664
 
-+ 4'291.-
+29'905
 
-Montants limites de la PC Familles annuelle (art. 9, al. 1 loi; art. 9, al. 2
-règlement) Montants annuels en francs
+40'919
+
+36'414
+
+45'830
+
+41'780
+
+50'137
+
+46'793
+
+54'444
+
+51'191
+
+58'751
+
+55'589
+
++ 4'307
+
++ 4'398
+
+Montants limites de la PC Familles annuelle (art. 9, al. 1 loi ; art. 9 règlement)
+Montants annuels en francs
 Familles avec au moins un enfant de moins de 6 ans
 avec
 1 enfant
@@ -1626,14 +1659,36 @@ chaque enfant
 supplémentaire
 
 Couple
-34'794.39'921.44'712.48'914.53'116.57'318.-
 
 Parent seul
-29'176.35'526.40'760.45'651.49'942.54'233.-
 
-+ 4'202.-
+35'664
 
-+ 4'291.-
+29'905
+
+40'919
+
+36'414
+
+45'830
+
+41'780
+
+50'137
+
+46'793
+
+54'444
+
+51'191
+
+58'751
+
+55'589
+
++ 4'307
+
++ 4'398
 
 Familles avec enfant(s) de 6 à 16 ans (aucun enfant de moins de 6 ans)
 avec
@@ -1647,14 +1702,36 @@ chaque enfant
 supplémentaire
 
 Couple
-6'219.11'346.16'137.20'339.24'541.28'743.-
 
 Parent seul
-10'126.16'476.21'710.26'601.30'892.35'183.-
 
-+ 4'202.-
+6'375
 
-+ 4'291.-
+10'379
+
+11'630
+
+16'888
+
+16'541
+
+22'254
+
+20'848
+
+27'267
+
+25'155
+
+31'665
+
+29'462
+
+36'063
+
++ 4'307
+
++ 4'398
 
 RLPCFam_Annexe
 
