@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.100"
 title: "Kantonale Verordnung über die Familienzulagen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/2471/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/3104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>cantonale sur les allocations familiales
 
 (OcAFam)
 
-du 14.01.2009 (état 01.01.2019)
+du 14.01.2009 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -178,6 +178,8 @@ arrête:
 ###### Art. 24 Contributions
 
 <sup>1</sup> Les caisses d'allocations familiales fixent un taux de contribution unique pour tous les employeurs affiliés dans le canton.
+
+<sup>2</sup> Le Conseil d’Etat fixe le taux de contribution des salariés en tenant compte notamment de l’évolution du taux de financement moyen des allocations pour les salariés afin d'assurer une répartition équitable du financement des allocations familiales entre employeurs et salariés. \*
 
 ###### Art. 25 Fonds de réserve
 
@@ -579,6 +581,7 @@ RCV BO/Abl. 5/2009
 | 31.10.2018 | 01.01.2019 | Art. 55 al. 5 | introduit | RO/AGS 2018-064 |
 | 31.10.2018 | 01.01.2019 | Art. 55 al. 6 | introduit | RO/AGS 2018-064 |
 | 31.10.2018 | 01.01.2019 | Art. 70 al. 7 | introduit | RO/AGS 2018-064 |
+| 07.12.2022 | 01.01.2023 | Art. 24 al. 2 | introduit | RO/AGS 2022-100 |
 
 # Tableau des modifications par disposition
 
@@ -588,6 +591,7 @@ RCV BO/Abl. 5/2009
 | Art. 4 al. 2 | 10.01.2013 | 01.01.2013 | introduit | BO/Abl. 3/2013 |
 | Art. 20 | 23.06.2010 | 01.01.2011 | révisé totalement | BO/Abl. 27/2010 |
 | Art. 23 al. 1 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
+| Art. 24 al. 2 | 07.12.2022 | 01.01.2023 | introduit | RO/AGS 2022-100 |
 | Art. 28 al. 1 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
 | Art. 28 al. 2 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
 | Art. 28 al. 3 | 10.10.2013 | 01.01.2013 | abrogé | BO/Abl. 3/2013 |
