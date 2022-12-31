@@ -1,21 +1,21 @@
 ---
 jurisdiction: "VS"
 number: "921.1"
-title: "Gesetz über den Wald und die Naturgefahren"
+title: "Gesetz über den Wald"
 lang: "de"
-version: "2020-07-10"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2723/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/3160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
 
 921.1
 
-Gesetz<br>über den Wald und die Naturgefahren
+Gesetz<br>über den Wald \*
 
-(kGWNg)
+(kWaG)
 
-vom 14.09.2011 (Stand 10.07.2020)
+vom 14.09.2011 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -39,7 +39,7 @@ verordnet:
 - b) der qualitativen und quantitativen Walderhaltung;
 - c) des Schutzes des Waldes als naturnahe Lebensgemeinschaft und Element der Kulturlandschaft, sowie dessen Aufwertung zugunsten der Biodiversität;
 - d) der Förderung der Wald- und Holzwirtschaft;
-- e) der Abwehr von Naturgefahren zum Schutz von Menschen und erheblichen Sachwerten im Falle von Lawinen, Bodeninstabilitäten und bei Murgängen in Wasserläufen im Wald. Vorbehalten bleiben die Zuständigkeitsbereiche, die der Gesetzgebung über den Wasserbau unterstellt sind;
+- e) \* …
 - f) der Verhinderung der Verwaldung innerhalb der Bauzone und deren unmittelbaren Umgebung.
 
 <sup>2</sup> Es gilt für alle Wälder im Kanton, sowohl für öffentliche als auch private.
@@ -56,19 +56,19 @@ verordnet:
 
 ###### Art. 3 Staatsrat
 
-<sup>1</sup> Der Staatsrat übt die Oberaufsicht über die Anwendung von Bundes- und Kantonsrecht im Wald- und Naturgefahrenbereich aus.
+<sup>1</sup> Der Staatsrat übt die Oberaufsicht über die Anwendung von Bundes- und Kantonsrecht im Bereich des Waldes aus. \*
 
 ###### Art. 4 Departement
 
-<sup>1</sup> Das für den Wald und die Naturgefahren beauftragte Departement (nachstehend: Departement) ist für die Anwendung des diesbezüglichen Bundes- und Kantonsrechts zuständig.
+<sup>1</sup> Das für den Wald zuständige Departement (nachstehend: Departement) ist für die Anwendung des diesbezüglichen Bundes- und Kantonsrechts zuständig. \*
 
 <sup>2</sup> Vorbehalten bleiben die Kompetenzen, die ausdrücklich einer anderen Behörde erteilt werden.
 
 ###### Art. 5 Dienststelle
 
-<sup>1</sup> Die für den Wald und die Naturgefahren zuständige Dienststelle (nachstehend: Dienststelle) setzt sich aus der zentralen Fachstelle sowie den Kreisen zusammen.
+<sup>1</sup> Die für den Wald zuständige Dienststelle (nachstehend: Dienststelle) setzt sich aus der zentralen Fachstelle sowie den Kreisen zusammen. \*
 
-<sup>2</sup> Sie übt alle ihr durch das vorliegende Gesetz übertragenen Kompetenzen aus.
+<sup>2</sup> Sie übt alle ihr durch das vorliegende Gesetz übertragenen Kompetenzen aus. Sie kann die Ausübung ihrer Aufgaben in Form von Leistungsvereinbarungen delegieren. \*
 
 <sup>3</sup> Zur Erfüllung ihrer Aufgaben arbeitet die Dienststelle im Bedarfsfall mit anderen betroffenen Dienststellen zusammen.
 
@@ -78,19 +78,19 @@ verordnet:
 
 <sup>1</sup> Das Kantonsgebiet wird durch den Staatsrat in Kreise eingeteilt.
 
-<sup>2</sup> Diese beraten die Gemeinden, die Waldeigentümer sowie Dritte in allen Fragen betreffend den Wald und die Naturgefahren.
+<sup>2</sup> Diese beraten die Gemeinden, die Waldeigentümer sowie betroffene Dritte in allen Fragen betreffend den Wald. \*
 
 ###### Art. 7 Forstreviere
 
-<sup>1</sup> Damit die Erfüllung der gesetzlichen Aufgaben im Forstwesen auf kommunaler und regionaler Ebene gewährleistet wird, sind die Kreise in Forstreviere einzuteilen, welche einen oder mehrere Waldeigentümer umfassen. Die Einwohnergemeinden können sich dem Forstrevier anschliessen.
+<sup>1</sup> Damit die Erfüllung der gesetzlichen Aufgaben im Forstwesen auf kommunaler und regionaler Ebene gewährleistet wird, sind die Kreise in Forstreviere einzuteilen, welche einen oder mehrere Waldeigentümer umfassen. Die Einwohnergemeinden können sich dem Forstrevier anschliessen. \*
 
-<sup>2</sup> Die Forstreviere sind so auszugestalten, dass ein vollamtlicher Revierförster eingesetzt werden kann. Die Bildung von Forstrevieren mit mehreren Waldeigentümern bedarf der Genehmigung durch den Staatsrat.
+<sup>2</sup> Die Forstreviere sind so auszugestalten, dass ein vollamtlicher Revierförster eingesetzt werden kann. Die Bildung von Forstrevieren mit mehreren Waldeigentümern bedarf der Genehmigung durch den Staatsrat. \*
 
 <sup>3</sup> Der Staatsrat kann die Waldeigentümer zur gemeinsamen Revierbildung zwingen, wenn dies für die Erfüllung der forstpolizeilichen Aufgaben und für die Waldbewirtschaftung erforderlich ist.
 
 ###### Art. 8 Revierförster
 
-<sup>1</sup> Der Revierförster ist Angestellter des Forstreviers und wird von seinem Arbeitgeber ernannt.
+<sup>1</sup> Der Revierförster ist Angestellter des Forstreviers, der Einwohner- oder Burgergemeinden. Er wird von seinem Arbeitgeber ernannt. \*
 
 <sup>2</sup> Es dürfen nur Inhaber eines Diploms einer anerkannten Försterschule oder spezialisierten Fachhochschule als Revierförster ernannt werden. Die Ernennung des Revierförsters bedarf der Genehmigung durch die Dienststelle.
 
@@ -120,7 +120,7 @@ verordnet:
 
 <sup>3</sup> Die Forstreviere können ihrerseits entsprechende Regelungen treffen.
 
-###### Art. 12 Forstfonds
+###### Art. 12 Kantonaler Forstfonds \*
 
 <sup>1</sup> Damit die Erfüllung von Verpflichtungen, die sich aus dem Vollzug des vorliegenden Gesetzes ergeben, gewährleistet wird, kann die zuständige Behörde Sicherheiten verlangen (Kaution, Bankgarantie mit solidarischer Bürgschaft, Versicherung usw.).
 
@@ -142,7 +142,10 @@ verordnet:
 
 - a) von Amtes wegen zur definitiven Abgrenzung von Wald und Bauzonen und falls sie für die Erfüllung öffentlicher Aufgaben notwendig ist;
 - b) auf Gesuch hin bei Vorliegen eines schutzwürdigen Interesses des Gesuchstellers;
-- c) von Amtes wegen oder auf Gesuch hin ausserhalb der Bauzonen in einem vereinfachten Verfahren.
+- c) \* von Amtes wegen oder auf Gesuch hin ausserhalb der Bauzonen in einem vereinfachten Verfahren;
+- d) \* auf Gesuch der Gemeinde hin zur definitiven Abgrenzung des Waldes ausserhalb der Bauzone in einem vereinfachten Verfahren in Gebieten, in denen der Kanton die Zunahme des Waldes verhindern will. Der Staatsrat bestimmt diese Gebiete.
+
+<sup>3</sup> Die Dienststelle regelt die Einzelheiten. \*
 
 ###### Art. 14 Begriff der Rodung
 
@@ -163,15 +166,17 @@ verordnet:
 
 <sup>1</sup> Rodungen sind verboten.
 
-<sup>2</sup> Das Departement kann unter Vorbehalt der Einhaltung der von der Bundesgesetzgebung festgelegten Bedingungen Ausnahmebewilligungen für Rodungen erteilen, wenn das Gesamtinteresse an einem Vorhaben das Interesse an der Walderhaltung übertrifft.
+<sup>2</sup> Das Departement kann unter Vorbehalt der Einhaltung der von der Bundesgesetzgebung festgelegten Bedingungen eine Ausnahmebewilligung für Rodungen erteilen, wenn der Gesuchsteller nachweist, dass für die Rodung wichtige Gründe bestehen, die das Interesse an der Walderhaltung überwiegen. \*
 
 ###### Art. 16 Rodungsersatz
 
 <sup>1</sup> Für die Rodung ist in der Regel vom Gesuchsteller quantitativ und qualitativ gleichwertiger Realersatz in derselben Gegend zu leisten.
 
-<sup>2</sup> Ist dies nach Ansicht der Dienststelle mit Rücksicht auf andere schützenswerte Interessen, insbesondere solcher landwirtschaftlicher und natur- oder heimatschützerischer Art, nicht zweckmässig, hat der Gesuchsteller einen entsprechenden Geldersatz an den Forstfonds zu leisten.
+<sup>2</sup> Der Staatsrat bezeichnet die Gebiete, in denen die Waldfläche zunimmt. In diesen Fällen kann auf Realersatz verzichtet werden. \*
 
-<sup>3</sup> Die Dienststelle sorgt in solchen Fällen für einen möglichst flächen- oder funktionsgerechten Rodungsersatz mittels gleichwertiger Massnahmen zugunsten von Natur und Landschaft.
+<sup>3</sup> Die Dienststelle sorgt in diesen Fällen für einen flächen- und funktionsgerechten Rodungsersatz, entweder mittels Massnahmen zugunsten von Wald, Natur und Landschaft oder im Rahmen eines regionalen Kompensationsprojekts, zu dessen Gunsten ein angemessener finanzieller Beitrag in den kantonalen Forstfonds überwiesen wird. \*
+
+<sup>4</sup> Die Voraussetzungen für den Verzicht auf einen Rodungsersatz richten sich nach der Bundesgesetzgebung. \*
 
 ###### Art. 17 Mehrwertabgabe
 
@@ -187,14 +192,14 @@ verordnet:
 
 <sup>2</sup> Die Beseitigung des natürlichen Waldeinwuchses zur Verhinderung einer unerwünschten Waldausdehnung ist Sache des Grundeigentümers.
 
-<sup>3</sup> Die Einwohnergemeinden bestimmen im Rahmen der kommunalen und regionalen Planung und in Zusammenarbeit mit der Dienststelle die langfristig gewünschten Veränderungen betreffend die Waldverteilung.
+<sup>3</sup> Die Einwohnergemeinden können im Rahmen der kommunalen und regionalen Planung und in Zusammenarbeit mit der Dienststelle die langfristig gewünschten Veränderungen betreffend die Waldverteilung bestimmen. \*
 
 ###### Art. 19 Anmerkung im Grundbuch
 
 <sup>1</sup> Auf Begehren der Dienststelle sind im Grundbuch anzumerken:
 
 - a) verfügte oder vertraglich vereinbarte Massnahmen;
-- b) die Pflicht zur Leistung von Rodungsersatz.
+- b) \* die Pflicht zur Leistung von Rodungsersatz.
 
 <sup>2</sup> Die Kosten der Anmerkung tragen in den Fällen von Absatz 1 Buchstabe a die Entscheidbehörde beziehungsweise die Vertragsparteien gemäss Vereinbarung und in den Fällen von Absatz 1 Buchstabe b der Empfänger der Rodungsbewilligung.
 
@@ -206,9 +211,9 @@ verordnet:
 
 ###### Art. 21 Forstliche Bauten und Anlagen im Wald
 
-<sup>1</sup> Als forstliche Bauten und Anlagen im Wald gelten Einrichtungen, die für die zweckmässige Bewirtschaftung des Waldes am vorgesehenen Standort notwendig sind und grundsätzlich einen forstlichen Zweck verfolgen.
+<sup>1</sup> Als forstliche Bauten und Anlagen im Wald gelten Einrichtungen, die für die zweckmässige Bewirtschaftung des Waldes am vorgesehenen Standort notwendig sind und grundsätzlich einen forstlichen Zweck verfolgen sowie Bauten zum Schutz vor forstlichen Naturereignissen gemäss Artikel 19 des Bundesgesetzes über den Wald (WaG). \*
 
-<sup>2</sup> Diese bedürfen keiner Rodungsbewilligung, jedoch einer Bewilligung durch die zuständige Behörde gemäss der Gesetzgebung über die Raumplanung.
+<sup>2</sup> Diese Bauten und Anlagen bedürfen keiner Rodungsbewilligung, unterliegen jedoch einer forstlichen Bewilligung, die durch die Dienststelle erteilt wird, und einer Bewilligung durch die zuständige Behörde. \*
 
 <sup>3</sup> Es dürfen keine überwiegenden öffentlichen Interessen gegen ihre Errichtung vorliegen, wobei eine nichtforstliche Nutzung in beschränktem Masse möglich ist.
 
@@ -216,17 +221,21 @@ verordnet:
 
 ###### Art. 22 Nichtforstliche Kleinbauten und Kleinanlagen im Wald
 
-<sup>1</sup> Nichtforstliche Kleinbauten und Kleinanlagen im Wald bedürfen keiner Rodungsbewilligung, jedoch einer forstlichen Bewilligung der Dienststelle sowie einer Ausnahmebewilligung durch die zuständige Behörde gemäss der Gesetzgebung über die Raumplanung.
+<sup>1</sup> Nichtforstliche Kleinbauten und Kleinanlagen im Wald bedürfen keiner Rodungsbewilligung, jedoch einer forstlichen Bewilligung der Dienststelle sowie einer Ausnahmebewilligung durch die zuständige Behörde gemäss der Gesetzgebung über die Raumplanung. [^1] \*
 
 <sup>2</sup> Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt sind.
 
 ###### Art. 23 Waldabstand
 
-<sup>1</sup> Bauten und Anlagen am Waldrand haben einen Mindestabstand von zehn Metern einzuhalten. Ausnahmsweise können auch kleinere Abstände bewilligt werden. Die für das Baubewilligungsverfahren zuständige Behörde kann diese Ausnahmebewilligung nur mit schriftlicher Zustimmung der Dienststelle erteilen.
+<sup>1</sup> Bauten und Anlagen am Waldrand haben einen Mindestabstand von 10 Metern einzuhalten. In begründeten Ausnahmefällen können auch kleinere Abstände bewilligt werden. Die für das Baubewilligungsverfahren zuständige Behörde kann diese Ausnahmebewilligung nur mit schriftlicher Zustimmung der Dienststelle erteilen. \*
+
+<sup>1<sup>bis</sup></sup> Die Dienststelle regelt die Einzelheiten. \*
 
 <sup>2</sup> Im Rahmen ihrer Planungsaufgaben können die Gemeinden auf eigene Initiative oder auf Gesuch der Dienststelle grössere Abstände und/oder Abstandslinien für einen Teil oder die Gesamtheit ihres Gebiets vorschreiben.
 
-<sup>3</sup> Bodenveränderungen (z.B. Terrassierungen, Nivellierungen, Kultivierungen usw.) sind bis zu drei Metern Abstand an den Waldrand zulässig.
+<sup>2<sup>bis</sup></sup> Die Gemeinden können in Ausnahmefällen gestützt auf Baulinien kleinere Waldabstände vorsehen. Diese Abstände sind in der Nutzungsplanung festzulegen. \*
+
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Grundeigentümer haben dafür zu sorgen, dass durch die Ausdehnung des Waldes die Minimalabstände zu den Bauten und Anlagen nicht unterschritten werden.
 
@@ -252,13 +261,13 @@ verordnet:
 
 <sup>3</sup> Die Einwohnergemeinden können im Einverständnis mit der Dienststelle weitere Bewilligungen erteilen.
 
-<sup>4</sup> Die Einwohnergemeinden sorgen für eine angemessene Signalisation und die nötigen Kontrollen.
+<sup>4</sup> Die Einwohnergemeinden erlassen ein Reglement über die Nutzung von Forststrassen und sorgen für eine angemessene Signalisation und die nötigen Kontrollen. \*
 
 <sup>5</sup> Vorbehalten bleibt der durch die Bundesgesetzgebung geregelte Motorfahrzeugverkehr.
 
 ###### Art. 26 Freizeitverkehr
 
-<sup>1</sup> Die Gesetzgebung über den Freizeitverkehr regelt die Vorschriften, insbesondere das Plangenehmigungs- und Baubewilligungsverfahren.
+<sup>1</sup> Um die Waldfunktionen sicherzustellen, kann der Staatsrat den Freizeitverkehr mittels Beschluss einschränken. Im Übrigen gilt das Gesetz über die Wege des Freizeitverkehrs. \*
 
 ## 3.4 Schutz vor anderen Beeinträchtigungen
 
@@ -286,21 +295,23 @@ verordnet:
 
 <sup>1</sup> Jede Handlung, die zu Feuerschäden oder Waldbränden führen kann, ist verboten. Ausgenommen sind kontrollierte Feuer zum Schutz des Waldes.
 
-<sup>2</sup> Feuer im Wald und in Waldesnähe dürfen nur an den hierfür von den Einwohnergemeinden bezeichneten oder an offensichtlich gefahrlosen Stellen entfacht werden. Jedes Feuer ist zu beaufsichtigen und vor dem Verlassen zu löschen.
+<sup>2</sup> Feuer im Wald und in Waldesnähe dürfen nur bei geringer bis erheblicher Gefahrenstufe und nur an den hierfür von den Einwohnergemeinden bezeichneten Stellen oder an offensichtlich gefahrlosen Stellen entfacht werden. Jedes Feuer ist zu beaufsichtigen und vor dem Verlassen zu löschen. \*
 
 <sup>3</sup> Vorbehalten bleiben die Zuständigkeiten des mit dem Feuerwesen beauftragten Departements, gemäss dem Gesetz zum Schutz gegen Feuer und Naturelemente (GSFN) bezüglich des Verbots oder der Beschränkung des Gebrauchs von Feuer oder Feuerwerkskörpern im Freien. \*
 
-<sup>4</sup> Die Dienststelle, in Zusammenarbeit mit der mit dem Feuerwesen beauftragten Dienststelle, erarbeitet ein Waldbrandbekämpfungskonzept, passt dieses im Bedarfsfall an und bestimmt die vorrangigen Risikozonen. \*
+<sup>4</sup> Die Dienststelle, in Zusammenarbeit mit der mit dem Feuerwesen beauftragten Dienststelle, erarbeitet ein kantonales Waldbrandbekämpfungskonzept und regionale Konzepte, passt diese im Bedarfsfall an und bestimmt die vorrangigen Risikozonen. \*
 
 <sup>5</sup> Die Einwohnergemeinden ergreifen in Zusammenarbeit mit den involvierten Dienststellen die Präventions- und Schutzmassnahmen zur Reduzierung des Waldbrandrisikos.
 
-###### Art. 30 Schädlinge und Neophyten
+###### Art. 30 Schadorganismen \*
 
 <sup>1</sup> Die Waldeigentümer sind gemäss den Weisungen der Dienststelle zur Bekämpfung von biotischen Schädlingen und Neophyten verpflichtet.
 
 <sup>2</sup> Bei Nichtbeachtung dieser Weisungen, und wenn es zur Aufrechterhaltung der prioritären Waldfunktionen erforderlich ist, trifft die Dienststelle nach Anhörung der betroffenen Einwohnergemeinden die notwendigen Ersatzmassnahmen auf Kosten des Pflichtigen.
 
 <sup>3</sup> Zu diesem Zweck kann sich die zuständige Behörde oder ein von ihr beauftragter Dritter nach öffentlicher Information Zugang zu Privatgrund verschaffen, wenn dies der Erfüllung ihrer Aufgaben bei der Bekämpfung invasiver Organismen oder anderer Parasiten und Schädlinge dient. \*
+
+<sup>4</sup> Der Staatsrat kann das Pflanzen von Neophyten, welche die Funktionen des Waldes beeinträchtigen oder gefährden, im Wald und in Waldesnähe verbieten. \*
 
 ###### Art. 31 Wildschäden
 
@@ -310,17 +321,19 @@ verordnet:
 
 <sup>3</sup> Die Jagdbehörden treffen in Zusammenarbeit mit den betroffenen Dienststellen die notwendigen Massnahmen zur Beschränkung von Wildschäden auf ein tragbares Mass, damit der in Artikel 1 des vorliegenden Gesetzes begründete Zweck nicht gefährdet wird.
 
+<sup>4</sup> Die Dienststelle kann im Rahmen von Kontrollmassnahmen und zwecks Monitoring der Wildschäden im Wald Überwachungskameras oder andere technische Installationen aufstellen. \*
+
 # 4 Waldbewirtschaftung
 
 ###### Art. 32 Grundsätze der Bewirtschaftung
 
-<sup>1</sup> Die Bewirtschaftung der Wälder ist Sache ihrer Eigentümer.
+<sup>1</sup> Die Bewirtschaftung der Wälder ist Sache ihrer Eigentümer oder der von den Waldeigentümern zu diesem Zweck gegründeten Forstbetriebe. \*
 
 <sup>2</sup> Der Kanton ist für Schäden aus Naturereignissen, die infolge Vernachlässigung der Bewirtschaftungspflicht der Eigentümer entstehen, nicht haftbar. Vorbehalten bleiben die zivilrechtlichen Bestimmungen.
 
 <sup>3</sup> Der Wald ist durch einen naturnahen Waldbau nachhaltig zu bewirtschaften, damit seine Funktionen in ihrer Gesamtheit gewährleistet sind.
 
-<sup>4</sup> Wird die Bewirtschaftungspflicht des Waldes offensichtlich vernachlässigt, so dass seine Schutzfunktion oder diejenige benachbarter Wälder beeinträchtigt oder gefährdet ist, ordnet die Einwohnergemeinde, oder wenn diese dem Vollzug ihrer Aufgaben nicht nachkommt die Dienststelle, die notwendigen Massnahmen auf Kosten des Pflichtigen an. \*
+<sup>4</sup> … \*
 
 ###### Art. 33 Forstliche Planung
 
@@ -334,7 +347,7 @@ verordnet:
 
 <sup>3</sup> Die Dienststelle beschafft und aktualisiert die Grundlagendaten über den Walliser Wald. Sie erarbeitet in Zusammenarbeit mit den beteiligten Partnern den kantonalen oder regionalen Waldentwicklungsplan und hält ihn auf dem aktuellen Stand.
 
-<sup>4</sup> Die Waldeigentümer können einen Bewirtschaftungsplan erarbeiten.
+<sup>4</sup> Die Waldeigentümer können einen Betriebsplan erarbeiten. \*
 
 <sup>5</sup> Die Dienststelle sorgt für die Einbeziehung und die Information der Behörden und der Bevölkerung.
 
@@ -342,15 +355,15 @@ verordnet:
 
 <sup>1</sup> Holzschläge und Pflegeeingriffe im öffentlichen Wald sowie im Privatwald erfordern eine forstliche Bewilligung der Dienststelle.
 
-<sup>2</sup> Der Revierförster nimmt die Anzeichnung der Holzschläge vor, unter Vorbehalt besonderer Bestimmungen, welche die Dienststelle festlegt. Er kann dazu die Unterstützung des Kreisingenieurs anfordern.
+<sup>2</sup> Der Revierförster nimmt die Anzeichnung der Holzschläge vor, unter Vorbehalt besonderer Bestimmungen, welche die Dienststelle festlegt. Er kann dazu die Unterstützung der Dienststelle anfordern. \*
 
 <sup>3</sup> Im Privatwald kann der Eigentümer ohne Anzeichnung des Revierförsters, aber mit dessen schriftlichem Einverständnis, bis zu zehn Kubikmeter Holz pro Jahr nutzen.
 
 ###### Art. 35 Forstrechnung, Forstreservefonds und Statistik
 
-<sup>1</sup> Die Forstreviere haben eine Forstrechnung zu führen.
+<sup>1</sup> Die Forstreviere und Forstbetriebe haben eine Forstrechnung zu führen. \*
 
-<sup>2</sup> Jeder öffentliche Waldeigentümer hat einen Forstreservefonds zu bilden, der mit den Erträgen aus der Bewirtschaftung des Waldes geäufnet wird. Er kann die Fondsverwaltung an das Forstrevier, dem er angehört, übertragen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Verwendung des Fonds hat in erster Linie zugunsten der Waldbewirtschaftung zu erfolgen. Der Staatsrat legt die diesbezüglichen Verwendungsbedingungen fest. Der Forstreservefonds ist steuerfrei.
 
@@ -366,7 +379,7 @@ verordnet:
 
 <sup>3</sup> Der Kanton schliesst mit den Waldeigentümern entsprechende Vereinbarungen ab. Die Waldeigentümer haben Anspruch auf eine angemessene Entschädigung für die Einhaltung der vertraglich vereinbarten Leistungen.
 
-<sup>4</sup> Die Nutzungsbeschränkungen sind, auf Begehren der Dienststelle, als Personaldienstbarkeit zulasten der einzelnen Grundstücke der Waldeigentümer und zugunsten des Kantons in das Grundbuch einzutragen.
+<sup>4</sup> Die Nutzungsbeschränkungen sind auf Begehren als Personaldienstbarkeit zulasten der einzelnen Grundstücke der Waldeigentümer und zugunsten des Kantons in das Grundbuch einzutragen. \*
 
 ###### Art. 37 Wiederbestockung
 
@@ -376,51 +389,31 @@ verordnet:
 
 <sup>1</sup> Die Wälder sind von ihren Eigentümern in dem Umfang zu erschliessen, dass eine optimale Bewirtschaftung gewährleistet ist.
 
-<sup>2</sup> Der Unterhalt von Waldstrassen, die nicht ausschliesslich forstlich genutzt werden, ist Aufgabe der betroffenen Einwohnergemeinden. Grundeigentümer oder Drittpersonen, die eine Waldstrasse benützen, beteiligen sich anteilsmässig am Unterhalt.
+<sup>2</sup> Der Unterhalt und die Wiederinstandstellung von Waldstrassen, die nicht ausschliesslich forstlich genutzt werden, ist Aufgabe der betroffenen Einwohnergemeinden. Grundeigentümer oder Drittpersonen, die eine Waldstrasse benützen, beteiligen sich gemäss Nutzungsreglement der Gemeinde am Unterhalt. \*
 
-<sup>3</sup> Soweit keine Zufahrt besteht, haben die benachbarten Grundeigentümer den für die Bewirtschaftung notwendigen Zugang über ihren Boden zu dulden. Allfällige Kosten und Schäden sind durch die Waldeigentümer zu entschädigen.
+<sup>3</sup> Soweit die Wälder nicht erschlossen sind, haben die benachbarten Grundeigentümer den für die Bewirtschaftung notwendigen Zugang über ihren Boden und notwendige Installationen zu dulden. Allfällige Kosten und Schäden sind durch die Waldeigentümer, dem das Zugangsrecht eingeräumt wird, zu entschädigen. \*
 
 <sup>4</sup> Können sich die Beteiligten über die Anlage, die Erschliessung, den Unterhalt, den Zugang zu einer Waldstrasse oder das Durchgangsrecht über anderen Boden sowie die Entschädigung nicht einigen, entscheidet die Dienststelle.
 
-###### Art. 39 Unterhalt der Wälder entlang von Strassen und Wasserläufen
+###### Art. 39 Unterhalt der Wälder entlang von Strassen, Wasserläufen, Hochspannungsleitungen, Seilbahnen, Eisenbahnen und ähnlichen Anlagen \*
 
 <sup>1</sup> Die von öffentlichen Verkehrswegen mit Motorfahrzeugverkehr durchquerten oder berührten Wälder müssen vom Strasseneigentümer auf eigene Kosten auf eine genügende Breite unterhalten werden, um die Verkehrssicherheit zu gewährleisten. Das Departement kann weitere Ausführungsbestimmungen erlassen.
 
-<sup>2</sup> Der Unterhalt von Bestockungen entlang von Wasserläufen wird durch die Gesetzgebung über den Wasserbau geregelt.
+<sup>1<sup>bis</sup></sup> Die Wälder entlang von Hochspannungsleitungen, Seilbahnen, Eisenbahnen oder ähnlichen Anlagen müssen vom Eigentümer oder Betreiber der Anlage auf eigene Kosten auf einer genügenden Breite unterhalten werden. Die Dienststelle kann weitere Ausführungsbestimmungen erlassen. \*
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Artikels 38.
+<sup>2</sup> Der Unterhalt von Bestockungen entlang von Wasserläufen wird durch die Gesetzgebung über die Naturgefahren und den Wasserbau geregelt. \*
 
-# 5 Schutz vor Naturgefahren
+<sup>3</sup> … \*
 
-###### Art. 40 Grundsätze
+# 5 … \*
 
-<sup>1</sup> Falls es der Schutz von Menschen und von erheblichen Sachwerten erfordert, sind die betroffenen Gebiete durch geeignete Massnahmen gegen Naturgefahren wie Lawinen, Bodeninstabilitäten und Murgänge in Wasserläufen im Wald zu sichern.
+###### Art. 40 \* …
 
-###### Art. 41 Gefahrenkataster und Gefahrenkarten
+###### Art. 41 \* …
 
-<sup>1</sup> Die Dienststelle erstellt und unterhält den Gefahrenkataster.
+###### Art. 42 \* …
 
-<sup>2</sup> Die Gefahrenkarten werden von den Einwohnergemeinden in Zusammenarbeit mit der Dienststelle und den zuständigen Organen erstellt und laufend nachgeführt.
-
-<sup>3</sup> Für die öffentliche Auflage und die Ausscheidung der Gefahrenzonen wird dasselbe Verfahren angewendet, das in der Gesetzgebung über den Wasserbau vorgesehen ist.
-
-<sup>4</sup> Die Einwohnergemeinden müssen der Dienststelle gemäss deren Weisungen sämtliche verfügbaren Daten liefern, die dem Risikomanagement und der Information der Öffentlichkeit nützlich sind.
-
-###### Art. 42 Beobachtung und Prävention
-
-<sup>1</sup> Die Einwohnergemeinden benennen in Zusammenarbeit mit der Dienststelle kommunale oder regionale Beobachtungsbeauftragte, die mit der Datenbeschaffung und der Information und Beratung der Entscheidungsträger auf kantonaler und kommunaler Ebene betraut werden.
-
-<sup>2</sup> Die Dienststelle sorgt für eine zweckmässige Organisation und die Ausbildung der Beobachtungsbeauftragten.
-
-<sup>3</sup> In Ergänzung zum nationalen Messnetz errichtet, leitet und betreibt die Dienststelle in Zusammenarbeit mit den Einwohnergemeinden ein kantonales Messnetz zur Beschaffung von Entscheidungsgrundlagen für die Warnung, die Erkennung und die Untersuchung von Naturereignissen.
-
-###### Art. 43 Schutzmassnahmen
-
-<sup>1</sup> Die Einwohnergemeinden oder die betroffenen Dritten planen und ergreifen in Zusammenarbeit mit der Dienststelle die geeigneten Schutzmassnahmen zur Gefahrenverminderung. Die Schutzmassnahmen sind rechtsverbindlich in Ausführungsprojekten festzulegen. \*
-
-<sup>2</sup> Die Ausführungsprojekte werden vom Staatsrat genehmigt. Das Verfahren richtet sich nach der kantonalen Gesetzgebung über den Wasserbau zur Genehmigung von Ausführungsprojekten. \*
-
-<sup>3</sup> Die Dienststelle kann, soweit notwendig, die erforderlichen Massnahmen anordnen. \*
+###### Art. 43 \* …
 
 # 6 Förderungsmassnahmen
 
@@ -428,8 +421,8 @@ verordnet:
 
 <sup>1</sup> Die Förderungsbeiträge im Sinne des vorliegenden Gesetzes werden im Rahmen der verfügbaren Kredite zu folgenden Bedingungen gewährt:
 
-- a) die Massnahmen müssen wirtschaftlich und fachgerecht umgesetzt werden;
-- b) die Massnahmen müssen in einem Gesamtkontext beurteilt werden, insbesondere unter Berücksichtigung anderer zweckdienlicher Gesetzesbestimmungen;
+- a) \* die Massnahmen müssen wirtschaftlich und fachkundig umgesetzt werden;
+- b) \* die Massnahmen müssen gesamthaft und in ihrem Zusammenwirken mit anderen einschlägigen gesetzlichen Bestimmungen beurteilt werden;
 - c) der Begünstigte muss eine eigene Leistung erbringen, entsprechend seinen Möglichkeiten, dem von ihm zu erwartenden Personaleinsatz und anderen verfügbaren Finanzquellen;
 - d) Dritte, die Nutzniesser oder Schadensverantwortliche sind, müssen sich an der Finanzierung beteiligen;
 - e) allfällige Streitigkeiten müssen nachhaltig und zur Gewährleistung der Walderhaltung geregelt werden.
@@ -442,23 +435,23 @@ verordnet:
 
 ###### Art. 45 Berufsbildung, Forschung, Waldbewirtschaftung und Holzwirtschaft
 
-<sup>1</sup> Innerhalb der Grenzen ihres Globalbudgets kann sich die Dienststelle an den Kosten der Aus- und Weiterbildung des Forstpersonals sowie am Betrieb interkantonaler Försterschulen beteiligen. Das Departement kann Vorschriften über die minimale Ausbildung der Waldarbeiter erlassen.
+<sup>1</sup> Die Dienststelle kann sich an den Kosten der Aus- und Weiterbildung des Forstpersonals sowie am Betrieb interkantonaler Försterschulen beteiligen. \*
 
 <sup>2</sup> Die Dienststelle unterstützt die Forschung in den Bereichen Wald und Naturgefahren.
 
 <sup>3</sup> Sie kann kantonale und regionale Vereinigungen mit Aufgaben betrauen, die der Waldbewirtschaftung und der Holzverwertung dienen, indem sie hierfür Beiträge entrichtet.
 
+<sup>4</sup> Um die Sicherheit und die Qualität der Arbeit zu gewährleisten, bestimmt das Departement die minimalen Ausbildungsanforderungen an die Waldarbeiter, die Arbeiten für Dritte erledigen. \*
+
 ###### Art. 46 Förderung der Holznutzung
 
-<sup>1</sup> Die betroffenen Dienststellen fördern bei der Ausarbeitung von kantonalen Projekten die Nutzung von einheimischem Holz im Rahmen ihrer Möglichkeiten und unter Berücksichtigung der nachhaltigen Entwicklung.
+<sup>1</sup> Der Kanton fördert bei der Planung, der Errichtung und dem Betrieb eigener Bauten und Anlagen soweit geeignet die Verwendung von nachhaltig produziertem Holz. \*
 
-<sup>2</sup> Die Dienststelle unterstützt die Projekte zur Förderung der Holznutzung.
+<sup>2</sup> Die Dienststelle fördert den Absatz und die Verwertung von nachhaltig produziertem Holz, insbesondere durch die Unterstützung von innovativen Projekten. \*
 
-###### Art. 47 Beiträge für Schutzmassnahmen gegen Naturgefahren
+<sup>3</sup> Bei der Beschaffung von Holzerzeugnissen berücksichtigt er die nachhaltige und naturnahe Waldbewirtschaftung sowie das Ziel der Reduktion von Treibhausgasemissionen. \*
 
-<sup>1</sup> Der Kanton unterstützt durch die Gewährung von Beiträgen von bis zu 90 Prozent der anerkannten Kosten die Grundlagenstudien sowie alle baulichen und organisatorischen Massnahmen, die zum Schutz der Bevölkerung und erheblicher Sachwerte vor Naturgefahren geeignet sind.
-
-<sup>2</sup> Der Kanton kann die Gewährung von Beiträgen für Bauten zum Schutz vor Elementarschäden verweigern, falls bei der Bestimmung der Bodennutzung auf mögliche Gefahren nicht gebührend Rücksicht genommen wurde, insbesondere bei Missachtung von Gefahrenkarten und amtlichen Weisungen.
+###### Art. 47 \* …
 
 ###### Art. 48 Beiträge für Schutzwälder
 
@@ -478,9 +471,9 @@ verordnet:
 
 ###### Art. 51 Unterhalt subventionierter Werke
 
-<sup>1</sup> Die Empfänger von Beiträgen sowie ihre Rechtsnachfolger sind verpflichtet, die Funktionsfähigkeit der subventionierten Werke und Güter zu gewährleisten, ordnungsgemäss zu unterhalten und bestimmungsgemäss zu verwenden.
+<sup>1</sup> Die Empfänger von Beiträgen sowie ihre Rechtsnachfolger sind verpflichtet, durch einen ordnungsgemässen laufenden Unterhalt die Gebrauchstauglichkeit und Dauerhaftigkeit der subventionierten Werke und Güter zu erhalten und diese bestimmungsgemäss zu verwenden. \*
 
-<sup>2</sup> Wird dieser Unterhalt offensichtlich vernachlässigt, kann das Departement die Instandstellung auf Kosten des Pflichtigen und/oder die Rückerstattung der ausgerichteten Beiträge verfügen.
+<sup>2</sup> Wird dieser laufende Unterhalt derart vernachlässigt, dass die Gebrauchstauglichkeit des Werkes nicht mehr gegeben ist, kann das Departement die Instandsetzung auf Kosten der Betroffenen oder die Rückerstattung der ausgerichteten Beiträge verfügen. \*
 
 <sup>3</sup> Bei Zweckentfremdung sind die Beiträge vom Empfänger oder dessen Rechtsnachfolgern ganz oder teilweise rückzuerstatten.
 
@@ -488,15 +481,15 @@ verordnet:
 
 ###### Art. 52 Investitionskredite
 
-<sup>1</sup> Der Kanton kann die Forstreviere und Forstbetriebe zur Bewirtschaftungsrationalisierung mit Investitionskrediten in Form von unverzinslichen Darlehen unterstützen.
+<sup>1</sup> Der Kanton kann Rationalisierungsmassnahmen der Bewirtschaftung mit Investitionskrediten in Form von unverzinslichen Darlehen unterstützen. \*
 
-###### Art. 53 Notlagen und Katastrophenfälle
+###### Art. 53 Notlagen und Katastrophenfälle \*
 
 <sup>1</sup> Der Staatsrat trifft in Zusammenarbeit mit dem Bund die geeigneten Massnahmen zur Behebung von Notlagen in der Forstwirtschaft.
 
-<sup>2</sup> Die Einwohnergemeinden können im Einverständnis mit der Dienststelle in Katastrophenfällen und bei Beeinträchtigung oder Gefährdung von Menschen oder erheblichen Sachwerten aufgrund von ausserordentlichen Ereignissen unverzüglich alle notwendigen Massnahmen treffen. Allfällige erforderliche Bewilligungen können nachträglich eingeholt werden.
+<sup>2</sup> Die Einwohnergemeinden können im Einverständnis mit der Dienststelle in Katastrophenfällen und bei Beeinträchtigung oder Gefährdung der Bevölkerung oder erheblicher Sachwerte aufgrund von ausserordentlichen Ereignissen unverzüglich alle notwendigen forstlichen Massnahmen treffen. Allfällige erforderliche Bewilligungen können nachträglich eingeholt werden. \*
 
-<sup>3</sup> Der Kanton kann im Falle einer Naturkatastrophe oder eines Waldbrands die Finanzierung der aufgrund der Notlage gebotenen Massnahmen unterstützen.
+<sup>3</sup> Der Kanton kann im Falle eines Naturereignisses oder eines Waldbrandes die Finanzierung der aufgrund der Notlage gebotenen Massnahmen unterstützen. \*
 
 ###### Art. 54 Abgeltung gemeinwirtschaftlicher Aufwendungen
 
@@ -514,9 +507,9 @@ verordnet:
 
 <sup>3</sup> Der Revierförster kann widerrechtlich gefälltes Holz beschlagnahmen.
 
-<sup>4</sup> Die Dienststelle oder der Revierförster verfügen die Einstellung unbewilligter Holzschläge und anderer gegen das vorliegende Gesetz verstossender Arbeiten und Tätigkeiten.
+<sup>4</sup> Der Revierförster oder die Dienststelle, vertreten durch den zuständigen Mitarbeiter, verfügt die Einstellung unbewilligter Holzschläge und anderer gegen das vorliegende Gesetz verstossender Arbeiten und Tätigkeiten. \*
 
-<sup>5</sup> Zum Vollzug der Verfügungen kann die Hilfe der Kantonspolizei beansprucht werden.
+<sup>5</sup> … \*
 
 ###### Art. 56 Wiederherstellung
 
@@ -548,11 +541,15 @@ verordnet:
 
 <sup>1</sup> Wer gegen die Vorschriften des vorliegenden Gesetzes und dessen Ausführungsbestimmungen verstösst, wird mit Busse bis zu 20'000 Franken bestraft.
 
-<sup>2</sup> Die Dienststelle ahndet die im Bundes- oder Kantonsrecht genannten Übertretungen. Es gelten die Bestimmungen der Schweizerischen Strafprozessordnung beziehungsweise des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege. Der Dienststelle stehen im Verfahren die Rechte einer Partei zu.
+<sup>2</sup> Die Dienststelle ahndet die im eidgenössischen oder kantonalen Waldrecht genannten Übertretungen. Es gelten die Bestimmungen der Schweizerischen Strafprozessordnung beziehungsweise des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege. Der Dienststelle stehen im Verfahren die Rechte einer Partei zu. \*
 
-<sup>3</sup> Die Revierförster können, gemäss dem in der Verordnung festgelegten vereinfachten Verfahren, kantonale Übertretungen durch Ordnungsbussen bis zu einem Betrag von 500 Franken ahnden. Es wird weder dem Vorleben noch den persönlichen Verhältnissen des Zuwiderhandelnden Rechnung getragen. Diese Übertretungen werden in der Verordnung aufgeführt.
+<sup>3</sup> Die Revierförster und die Mitarbeiter der Dienststelle ahnden gemäss dem in der Verordnung festgelegten vereinfachten Verfahren bundesrechtliche und kantonalrechtliche Übertretungen durch Ordnungsbussen bis zu einem Betrag von 300 Franken. \*
 
-<sup>4</sup> Die vom Bundesrecht genannten Vergehen werden von der Dienststelle bei den ordentlichen Strafbehörden angezeigt, die in Anwendung der Schweizerischen Strafprozessordnung tätig werden. Der Dienststelle stehen im Verfahren die Rechte einer Partei zu. Die richterliche Behörde ist verpflichtet, der Dienststelle die Polizeirapporte zuzustellen, und ihr den Entscheid, den sie auf Anzeige der Dienststelle hin gefällt hat, zu eröffnen.
+<sup>4</sup> Die vom Bundesrecht genannten Vergehen, die nicht mit einer Ordnungsbusse geahndet werden, werden von der Dienststelle bei den ordentlichen Strafbehörden angezeigt, die in Anwendung der Schweizerischen Strafprozessordnung tätig werden. Der Dienststelle stehen im Verfahren die Rechte einer Partei zu. Die richterliche Behörde ist verpflichtet, der Dienststelle die Polizeirapporte zuzustellen und ihr den Entscheid, den sie auf Anzeige der Dienststelle hin gefällt hat, zu eröffnen. \*
+
+<sup>5</sup> Für Vergehen und Übertretungen in Geschäftsbetrieben kommt Artikel 44 WaG zur Anwendung. \*
+
+<sup>6</sup> Vermögenswerte, die durch eine Straftat erlangt worden sind, können gemäss den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen werden. \*
 
 ###### Art. 60a \* Polizei
 
@@ -605,22 +602,172 @@ CSW BO/Abl. 38/2011, 52/2011
 | 14.12.2017 | 01.05.2018 | Art. 29 Abs. 3 | geändert | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 29 Abs. 4 | geändert | BO/Abl. 2/2018, 16/2018 |
 | 17.06.2020 | 10.07.2020 | Art. 48 Abs. 1 | geändert | RO/AGS 2020-085 |
+| 10.06.2022 | 01.01.2023 | Erlasstitel | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 1 Abs. 1, e) | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 3 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 4 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 5 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 5 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 6 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 7 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 7 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 8 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 12 | Titel geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 13 Abs. 2, c) | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 13 Abs. 2, d) | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 13 Abs. 3 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 15 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 16 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 16 Abs. 3 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 18 Abs. 3 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 19 Abs. 1, b) | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 21 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 21 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 22 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 23 Abs. 3 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 25 Abs. 4 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 26 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 29 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 29 Abs. 4 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 30 | Titel geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 30 Abs. 4 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 31 Abs. 4 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 32 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 32 Abs. 4 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 33 Abs. 4 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 34 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 35 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 35 Abs. 2 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 36 Abs. 4 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 38 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 38 Abs. 3 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 | Titel geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 39 Abs. 3 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Titel 5 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 40 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 41 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 42 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 43 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 44 Abs. 1, a) | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 44 Abs. 1, b) | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 45 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 45 Abs. 4 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 46 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 46 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 46 Abs. 3 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 47 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 48 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 51 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 51 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 52 Abs. 1 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 53 | Titel geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 53 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 53 Abs. 3 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 55 Abs. 4 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 55 Abs. 5 | aufgehoben | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 Abs. 2 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 Abs. 3 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 Abs. 4 | geändert | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 Abs. 5 | eingefügt | RO/AGS 2022-112 |
+| 10.06.2022 | 01.01.2023 | Art. 60 Abs. 6 | eingefügt | RO/AGS 2022-112 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.09.2011 | 01.01.2012 | Erstfassung | BO/Abl. 38/2011, 52/2011 |
+| Erlasstitel | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 1 Abs. 1, e) | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 3 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 4 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 5 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 5 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 6 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 7 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 7 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 8 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 12 | 10.06.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-112 |
+| Art. 13 Abs. 2, c) | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 13 Abs. 2, d) | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 13 Abs. 3 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 15 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 16 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 16 Abs. 3 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 16 Abs. 4 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
 | Art. 17 Abs. 3 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 18 Abs. 3 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 19 Abs. 1, b) | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 21 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 21 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 22 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 23 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 23 Abs. 1<sup>bis</sup> | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 23 Abs. 2<sup>bis</sup> | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 23 Abs. 3 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 25 Abs. 4 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 26 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
 | Art. 27 Abs. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
+| Art. 29 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
 | Art. 29 Abs. 3 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
 | Art. 29 Abs. 4 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
+| Art. 29 Abs. 4 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 30 | 10.06.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-112 |
 | Art. 30 Abs. 3 | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
+| Art. 30 Abs. 4 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 31 Abs. 4 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 32 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
 | Art. 32 Abs. 4 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
+| Art. 32 Abs. 4 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 33 Abs. 4 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 34 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 35 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 35 Abs. 2 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 36 Abs. 4 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 38 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 38 Abs. 3 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 39 | 10.06.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-112 |
+| Art. 39 Abs. 1<sup>bis</sup> | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 39 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 39 Abs. 3 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Titel 5 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 40 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 41 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 42 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
+| Art. 43 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
 | Art. 43 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 43 Abs. 2 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 43 Abs. 3 | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
+| Art. 44 Abs. 1, a) | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 44 Abs. 1, b) | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 45 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 45 Abs. 4 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 46 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 46 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 46 Abs. 3 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 47 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
 | Art. 48 Abs. 1 | 17.06.2020 | 10.07.2020 | geändert | RO/AGS 2020-085 |
+| Art. 48 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 51 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 51 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 52 Abs. 1 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 53 | 10.06.2022 | 01.01.2023 | Titel geändert | RO/AGS 2022-112 |
+| Art. 53 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 53 Abs. 3 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 55 Abs. 4 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 55 Abs. 5 | 10.06.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-112 |
 | Art. 57 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
+| Art. 60 Abs. 2 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 60 Abs. 3 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 60 Abs. 4 | 10.06.2022 | 01.01.2023 | geändert | RO/AGS 2022-112 |
+| Art. 60 Abs. 5 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
+| Art. 60 Abs. 6 | 10.06.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-112 |
 | Art. 60a | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 61 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
+
+[^1]: Gemäss Artikel 52 des Bundesgesetzes über den Wald (WaG) unterlag die Änderung vom 10. Juni 2022 des kantonalen Gesetzes über den Wald (kWaG) der Genehmigung durch den Bund. Dieser hat die neue Fassung von Absatz 1 und den neuen Absatz 1<sup>bis</sup> von Artikel 22 kWaG nicht genehmigt. Die vom Grossen Rat am 10. Juni 2022 angenommene Fassung ist unter folgendem Link einsehbar: https://lex.vs.ch/app/de/referendums/expired
