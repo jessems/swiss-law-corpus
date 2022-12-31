@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210616/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.11
 
 Naturschutzgesetz * (NSchG)
-vom 15.09.1992 (Stand 01.12.2021)
+vom 15.09.1992 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -22,8 +22,7 @@ beschliesst:
 
 1 Allgemeines und Organisation
 1.1 Allgemeines
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz bezweckt
 a
@@ -43,8 +42,7 @@ umwelt- und standortgerechte Nutzungsweisen zu fördern;
 schutzwürdige geologische Objekte zu sichern und
 das Verständnis für die Zusammenhänge in der Natur zu wecken.
 
-Art. 2
-Allgemeine Pflicht der Behörden
+Art. 2 Allgemeine Pflicht der Behörden
 1
 Die Behörden des Kantons und der Gemeinden berücksichtigen bei der Erfüllung ihrer Aufgaben die Anliegen des Naturschutzes. Müssen bei öffentlichen
 Aufgaben schützenswerte Flächen beansprucht werden, ist für Ersatz zu sorgen.
@@ -61,8 +59,7 @@ Gesetzes obliegt.
 
 2
 
-Art. 3
-Aufgaben und Massnahmen
+Art. 3 Aufgaben und Massnahmen
 1
 Die Aufgaben und Massnahmen des Naturschutzes sind insbesondere
 a
@@ -93,9 +90,7 @@ die Unterstützung der Tätigkeit von Naturschutzorganisationen,
 die Förderung der Kenntnisse über die Natur und die ökologischen Zusammenhänge bei der Bevölkerung,
 die Überprüfung des Erfolges der Massnahmen dieses Gesetzes.
 
-Art. 4
-
-Verträge
+Art. 4 Verträge
 1 Grundsatz
 1
 Die Sicherung von schutzwürdigen Gebieten und Objekten erfolgt grundsätzlich durch Vertrag. Schutzmassnahmen der Gemeinden gestützt auf die Baugesetzgebung bleiben vorbehalten.
@@ -109,8 +104,7 @@ Die Verträge sehen angemessene Entschädigungen und Abgeltungen vor,
 wenn im Interesse des Schutzzieles die bisherige Nutzung eingeschränkt oder
 eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erbracht werden
 muss. Sie enthalten die erforderlichen Bewirtschaftungsauflagen und Nutzungsbeschränkungen.
-Art. 5
-2 Dauer
+Art. 5 2 Dauer
 1
 Verträge werden in der Regel für eine Dauer von mindestens sechs Jahren
 abgeschlossen.
@@ -127,8 +121,7 @@ In besonderen Fällen kann eine andere Geltungsdauer vereinbart werden.
 4
 
 Wer eine ökologische Ausgleichsfläche neu anlegt, hat grundsätzlich Anspruch auf mindestens zweimalige Verlängerung des Vertrages.
-Art. 6
-Schutzbeschlüsse
+Art. 6 Schutzbeschlüsse
 1
 Die Sicherung von schutzwürdigen Gebieten und Objekten erfolgt durch Unterschutzstellung, wenn
 a
@@ -142,8 +135,7 @@ die Mitwirkung der betroffenen Grundeigentümer und Gemeinden an diesem Verfahre
 Die durch die Gesetzgebung oder durch Beschluss unter Schutz gestellten
 Gebiete und Objekte werden als Naturschutzgebiete und Naturschutzobjekte
 bezeichnet.
-Art. 7
-Ausnahmen
+Art. 7 Ausnahmen
 1
 Aus wichtigen Gründen, insbesondere für Erschliessungen zur Erhaltung der
 Besiedlung und Sicherstellung der Bewirtschaftung abgelegener Gebiete, können Ausnahmen von Schutzvorschriften gewährt werden, sofern dadurch keine
@@ -156,8 +148,7 @@ Einer Ausnahmebewilligung bedürfen insbesondere Eingriffe in Naturschutzgebiete
 Ausnahmebewilligungen können mit Bedingungen und Auflagen verbunden
 werden. Lässt sich die Beeinträchtigung eines geschützten Lebensraumes
 nicht vermeiden, so ist der Verursacher zu bestmöglichem Schutz, zur Wiederherstellung oder zu angemessenem Ersatz zu verpflichten.
-Art. 8
-Einreihung
+Art. 8 Einreihung
 1
 Die schutzwürdigen Gebiete und Objekte werden nach ihrer Bedeutung eingereiht.
 2
@@ -172,9 +163,7 @@ schutzwürdige Gebiete und Objekte als lokal bedeutend.
 
 4
 
-Art. 9
-
-Inventare
+Art. 9 Inventare
 1 Zuständigkeit
 1
 Der Kanton erstellt und führt Inventare über schutzwürdige Gebiete und Objekte von nationaler und regionaler Bedeutung.
@@ -185,8 +174,7 @@ von lokaler Bedeutung erstellen und führen.
 3
 
 Die Wirtschafts-, Energie- und Umweltdirektion genehmigt die kantonalen Inventare, der Gemeinderat die Gemeindeinventare. *
-Art. 10
-2 Funktion
+Art. 10 2 Funktion
 1
 Die kantonalen und kommunalen Inventare über schutzwürdige Gebiete und
 Objekte haben vorbehältlich besonderer gesetzlicher Regelungen nur hinweisende Funktion und binden weder Behörden noch Private.
@@ -194,8 +182,7 @@ Objekte haben vorbehältlich besonderer gesetzlicher Regelungen nur hinweisende 
 
 Sie sind öffentlich und können von jedermann eingesehen werden.
 
-Art. 11
-Verwendung von Giften und umweltgefährdenden Stoffen
+Art. 11 Verwendung von Giften und umweltgefährdenden Stoffen
 1
 In Naturschutzgebieten und an Naturschutzobjekten dürfen Gifte, Pflanzenbehandlungsmittel, Dünger sowie Dünger- und Bodenzusätze nicht verwendet
 werden.
@@ -209,8 +196,7 @@ bewilligen. Über Ausnahmen vom Verwendungsverbot im Wald entscheidet unabhängi
 Wirtschafts-, Energie- und Umweltdirektion. *
 
 1.2 Organisation
-Art. 12
-Organe
+Art. 12 Organe
 1
 Der Vollzug der Naturschutzgesetzgebung obliegt insbesondere
 a*
@@ -237,12 +223,8 @@ den beauftragten Naturschutzorganisationen im Rahmen ihres Auftrages.
 Vorbehalten bleibt die Zuständigkeit anderer Direktionen und Amtsstellen in
 den gesetzlich vorgesehenen Fällen und aufgrund besonderer Regelung des
 Regierungsrates.
-Art. 13 *
-
-…
-
-Art. 14
-2 Wirtschafts-, Energie- und Umweltdirektion *
+Art. 13 * …
+Art. 14 2 Wirtschafts-, Energie- und Umweltdirektion *
 1
 Die Wirtschafts-, Energie- und Umweltdirektion ist Aufsichtsbehörde auf dem
 Gebiet des Naturschutzes. *
@@ -258,8 +240,7 @@ die Anstellungsbedingungen.1)
 
 Sie vertritt den Kanton in Rechtsstreiten.2)
 
-Art. 15
-Kantonale Fachstelle für Naturschutz *
+Art. 15 Kantonale Fachstelle für Naturschutz *
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion ist die
 kantonale Fachstelle für Naturschutz. *
@@ -313,8 +294,7 @@ informiert die Bevölkerung und die Vollzugsorgane über die Belange des
 Naturschutzes und führt Ausbildungsveranstaltungen durch;
 führt die Erfolgskontrolle der angeordneten Massnahmen durch.
 
-Art. 16
-4 Gemeinden
+Art. 16 4 Gemeinden
 1
 Den Gemeinden obliegt der Vollzug der Naturschutzgesetzgebung auf lokaler
 Ebene.
@@ -336,8 +316,7 @@ können Abgeltungen, Entschädigungen und Beiträge ausrichten;
 können die Inventare über schutzwürdige Gebiete und Objekte von lokaler
 Bedeutung führen.
 
-Art. 17
-5 Naturschutzaufsicht
+Art. 17 5 Naturschutzaufsicht
 1
 Die Naturschutzaufsicht wird ausgeübt durch *
 a * die freiwilligen Naturschutzaufseherinnen und -aufseher sowie subsidiär
@@ -352,17 +331,16 @@ c–d *
 
 2
 
-Die Organe der Naturschutzaufsicht erfüllen die ihnen zugewiesenen Aufgaben.1)
+Die Organe der Naturschutzaufsicht erfüllen die ihnen zugewiesenen Aufgaben.3)
 3
 
 Sie vertreten sich gegenseitig, wo es die Aufgabe erlaubt oder die Situation
 es erfordert. *
 4
 
-Sie sind Teil der gerichtlichen Polizei.2)
+Sie sind Teil der gerichtlichen Polizei.4)
 
-Art. 18
-6 Naturschutzorganisationen
+Art. 18 6 Naturschutzorganisationen
 1
 Der Kanton und die Gemeinden können Organisationen des Naturschutzes,
 Fachstellen und Fachpersonen Aufgaben übertragen in den Bereichen
@@ -384,8 +362,7 @@ Kontrolle.
 
 2 Schutzbereiche und Unterschutzstellung
 2.1 Biotopschutz
-Art. 19
-Zuständigkeit
+Art. 19 Zuständigkeit
 1
 Der Kanton sorgt für Schutz und Unterhalt der Biotope von nationaler und regionaler Bedeutung.
 2
@@ -400,8 +377,8 @@ den Unterhalt von Biotopen im Wald den Forstdienst bei. *
 Die Wirtschafts-, Energie- und Umweltdirektion regelt die Einschränkung der
 Jagd oder der Fischerei in Naturschutzgebieten im Schutzbeschluss nach Anhörung der zuständigen Fachstellen. *
 
-1)
-2)
+3)
+4)
 
 Entspricht dem bisherigen Absatz 1
 Entspricht dem bisherigen Absatz 3
@@ -410,16 +387,14 @@ Entspricht dem bisherigen Absatz 3
 
 8
 
-Art. 20
-Begriff
+Art. 20 Begriff
 1
 Als Biotope gelten schutzwürdige wichtige natürliche und naturnahe Lebensräume der einheimischen Tier- und Pflanzenarten, wie bedeutende Einstandsgebiete für Tiere, seltene Waldgesellschaften, artenreiche Wiesen und Waldsäume, ökologisch wertvolle hochstämmige Obstgärten, Moore, Riede, Uferbereiche, Bäche und stehende Kleingewässer.
 2
 
 Der Kanton und die Gemeinden streben eine Vernetzung der Biotope an.
 
-Art. 21
-Ökologischer Ausgleich
+Art. 21 Ökologischer Ausgleich
 1
 Der Kanton und die Gemeinden schliessen im Interesse des ökologischen
 Ausgleichs für bestimmte Flächen oder für ganze Landwirtschaftsbetriebe Verträge ab. Sie vereinbaren insbesondere die erforderlichen Nutzungsbeschränkungen, Bewirtschaftungsauflagen, Pflege-, Gestaltungs- und Bepflanzungsmassnahmen.
@@ -435,9 +410,7 @@ Sie sollen als Zufluchtsorte und Verbreitungswege zum Überleben der Tierund Pfl
 
 Nebst schützenswerten Flächen, wie Feucht- und Nassstandorten, Bachufern
 und Magerstandorten, sind insbesondere Böschungen, hochstämmige Obstgärten, Wässermatten, Raine und Randstreifen entlang von Bächen, Waldrändern, Hecken, Äckern und Grünland als ökologische Ausgleichsflächen auszuscheiden oder neu anzulegen.
-Art. 22
-
-Trockenstandorte, Feuchtgebiete und artenreiche Fettwiesen
+Art. 22 Trockenstandorte, Feuchtgebiete und artenreiche Fettwiesen
 1 Förderung
 1
 Der Kanton fördert die Erhaltung und Pflege von Trockenstandorten, Feuchtgebieten und artenreichen Fettwiesen von nationaler und regionaler Bedeutung
@@ -455,8 +428,7 @@ Wirtschafts-, Energie- und Umweltdirektion einen Bewirtschaftungsvertrag abgesch
 3
 
 Schutzmassnahmen nach diesem Gesetz oder gestützt auf die Baugesetzgebung bleiben vorbehalten.
-Art. 23
-2 Begriffe
+Art. 23 2 Begriffe
 1
 Trockenstandorte sind extensiv genutztes Wies- und Weideland mit besonders schutzwürdigen Pflanzenbeständen auf trockenem Untergrund.
 2
@@ -466,9 +438,7 @@ Feuchtgebiete sind extensiv genutztes Grünland mit besonders schutzwürdigen Pf
 
 Artenreiche Fettwiesen sind mässig gedüngte Zweischnittwiesen und Weiden
 mit besonders schutzwürdigen Pflanzenbeständen auf mittleren Böden.
-Art. 24
-
-3 Beiträge
+Art. 24 3 Beiträge
 3.1 Ordentliche Beiträge
 1
 Die ordentlichen Bewirtschaftungsbeiträge des Kantons richten sich nach
@@ -489,8 +459,7 @@ kann eine Mindestfläche bezeichnen.
 
 Die benötigten Mittel für die Ausrichtung von Bewirtschaftungsbeiträgen werden alljährlich in den Voranschlag der für Naturschutz zuständigen Stelle der
 Wirtschafts-, Energie- und Umweltdirektion aufgenommen. *
-Art. 25
-3.2 Einmalige Beiträge
+Art. 25 3.2 Einmalige Beiträge
 1
 An Massnahmen zur Verminderung einer übermässigen Verbuschung von
 Trockenstandorten und Feuchtgebieten kann der Kanton einmalige Beiträge
@@ -498,8 +467,7 @@ ausrichten.
 2
 
 Die Beiträge werden nach dem Aufwand zur Verbesserung des Gebietes bemessen.
-Art. 26
-4 Bewirtschaftungsvertrag
+Art. 26 4 Bewirtschaftungsvertrag
 1
 Wer ein im kantonalen Inventar verzeichnetes Gebiet bewirtschaftet, kann
 den Abschluss eines Bewirtschaftungsvertrages mit der zuständigen Stelle der
@@ -517,17 +485,14 @@ und die Nutzungsbeschränkungen. *
 
 Wer einen Bewirtschaftungsvertrag abschliessen will, aber mit der Abgeltung,
 den Bewirtschaftungsauflagen oder den Nutzungsbeschränkungen nicht einverstanden ist, kann deren Festsetzung in einer anfechtbaren Verfügung verlangen. *
-Art. 27
-
-Hecken und Feldgehölze
+Art. 27 Hecken und Feldgehölze
 1 Schutz
 1
 Hecken und Feldgehölze sind in ihrem Bestand geschützt.
 2
 
 Über Ausnahmen vom Beseitigungsverbot entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter. Sie oder er teilt den beschwerdeberechtigten Organisationen und der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion Ausnahmen mit. *
-Art. 28
-2 Begriffe
+Art. 28 2 Begriffe
 1
 Als Hecken gelten linienförmige Bestockungen mit einheimischen Sträuchern,
 allenfalls mit Krautsaum und Bäumen.
@@ -537,16 +502,14 @@ Als Feldgehölze gelten flächige Bestockungen mit einheimischen Sträuchern,
 allenfalls mit Krautsaum und Bäumen.
 
 2.2 Schutz von geologischen und botanischen Objekten
-Art. 29
-Zuständigkeit
+Art. 29 Zuständigkeit
 1
 Der Kanton sorgt für Schutz und Unterhalt der geologischen und botanischen
 Objekte von nationaler und regionaler Bedeutung.
 2
 
 Die Gemeinden sorgen für Schutz und Unterhalt der geologischen und botanischen Objekte von lokaler Bedeutung.
-Art. 30
-Begriffe
+Art. 30 Begriffe
 1
 Als schutzwürdige geologische Objekte gelten namentlich erratische Blöcke,
 Gletscherschliffe, Gletschermühlen, geologische Aufschlüsse, Fundstellen von
@@ -562,9 +525,7 @@ Als schutzwürdige botanische Objekte gelten namentlich wichtige, markante
 oder wertvolle Einzelbäume oder -büsche, Baumgruppen und Alleen.
 
 2.3 Schutz der Tier- und Pflanzenwelt
-Art. 31
-
-Artenschutz
+Art. 31 Artenschutz
 1 Geschützte Pflanzen und Tiere
 1
 Der Kanton trifft Massnahmen zur Erhaltung seltener oder bedrohter Pflanzen- und Tierarten.
@@ -580,8 +541,7 @@ Umweltdirektion zuständig. *
 4
 
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann widerrechtlich behändigte Pflanzen und Tiere beschlagnahmen und fehlbare Personen um Ersatz innert Frist verpflichten, unter Androhung der Ersatzvornahme. In Ausnahmefällen kann eine angemessene Ersatzleistung in Geld festgesetzt werden. *
-Art. 32
-2 Ausnahmen
+Art. 32 2 Ausnahmen
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann
 aus wichtigen Gründen Ausnahmen bewilligen *
@@ -592,8 +552,7 @@ zum Sammeln von geschützten Pflanzen;
 zum Fangen, Halten, Töten, Ausstopfen oder Präparieren von geschützten Tieren, für welche die Jagdgesetzgebung nicht gilt.
 2
 Als wichtige Gründe gelten namentlich wissenschaftliche Zwecke sowie Lehrund Heilzwecke.
-Art. 33
-Wildwachsende Pflanzen
+Art. 33 Wildwachsende Pflanzen
 1
 Das Sammeln wildwachsender Pflanzen (einschliesslich Früchten, Pilzen,
 Moosen und Flechten) zu Erwerbszwecken erfordert eine Bewilligung der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion. Ausgenommen sind die ordentliche land- und forstwirtschaftliche Nutzung und das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern in ortsüblichem Umfang. *
@@ -605,14 +564,12 @@ Der Regierungsrat erlässt nähere Vorschriften.
 
 12
 
-Art. 34
-Freilebende Tiere
+Art. 34 Freilebende Tiere
 1
 Das Fangen freilebender Tiere zu Erwerbszwecken bedarf einer Bewilligung
 der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion, soweit
 dafür nicht eine Bewilligung nach der Tierschutzgesetzgebung, der Jagdgesetzgebung oder der Fischereigesetzgebung erforderlich ist. *
-Art. 35
-Ansiedlung fremder Tier- und Pflanzenarten
+Art. 35 Ansiedlung fremder Tier- und Pflanzenarten
 1
 Gesuche um Ansiedlung landes- und standortfremder Tier- und Pflanzenarten
 sind bei der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion
@@ -629,9 +586,7 @@ Jagd oder Fischerei an die zuständige Stelle der Wirtschafts-, Energie- und
 Umweltdirektion. *
 
 2.4 Unterschutzstellung
-Art. 36
-
-Kantonaler Schutzbeschluss
+Art. 36 Kantonaler Schutzbeschluss
 1 Inhalt
 1
 Schutzwürdige Gebiete und Objekte von nationaler oder regionaler Bedeutung werden durch kantonalen Schutzbeschluss unter Schutz gestellt.
@@ -646,29 +601,27 @@ Die Vorschriften über die Unterschutzstellung gelten sinngemäss für die Ände
 
 Unterschutzstellungen können bei der zuständigen Stelle der Wirtschafts-,
 Energie- und Umweltdirektion oder der Gemeinde beantragt werden. *
-Art. 37
-
-2 Einspracheverfahren
+Art. 37 2 Einspracheverfahren
 2.1 Auflage
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion veranlasst die öffentliche Auflage des Planentwurfs und der Vorschriften in den
 betroffenen Gemeinden und orientiert soweit bekannt die betroffenen Grundeigentümerinnen und Grundeigentümer. *
-2
-
-Die Auflage wird im Amtsblatt und im amtlichen Anzeiger veröffentlicht. *
 
 13
 
 426.11
 
+2
+
+Die Auflage wird im Amtsblatt und im amtlichen Publikationsorgan der
+Gemeinde veröffentlicht. *
 3
 
 Nach der Mitteilung oder der Veröffentlichung im Amtsblatt darf im Schutzgebiet oder am Schutzobjekt gemäss Planentwurf nichts mehr unternommen werden, was den Schutzzweck beeinträchtigen könnte.
 4
 
 Die Auflagefrist beträgt 30 Tage. Sie beginnt mit der Veröffentlichung der Auflage im Amtsblatt.
-Art. 38
-2.2 Einsprache
+Art. 38 2.2 Einsprache
 1
 Während der Auflagefrist kann bei der Gemeinde Einsprache erhoben werden.
 2
@@ -677,14 +630,13 @@ Zur Einsprache sind befugt
 
 a * Personen, die durch den Schutzbeschluss besonders berührt und in
 schutzwürdigen Interessen betroffen sind,
-b * die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG1)),
+b * die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG5)),
 c
 die Behörden der Gemeinden und die Organe von Gemeindeverbindungen, des Kantons und des Bundes zur Wahrung der ihnen anvertrauten
 öffentlichen Interessen.
 3
-Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG2)). *
-Art. 39
-2.3 Einspracheverhandlungen *
+Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG6)). *
+Art. 39 2.3 Einspracheverhandlungen *
 1
 Die Gemeinde schickt die Einsprache an die zuständige Stelle der
 Wirtschafts-, Energie- und Umweltdirektion. Diese kann Einspracheverhandlungen durchführen. *
@@ -694,13 +646,11 @@ Sie leitet die Unterlagen für den Schutzbeschluss zusammen mit ihrer Stellungna
 3
 
 Soweit öffentlich aufgelegte Pläne oder Vorschriften vor der Unterschutzstellung geändert werden, ist den unmittelbar Betroffenen Kenntnis und Gelegenheit zur Einsprache oder Beschwerde zu geben.
-Art. 40 *
-3 Beschlussfassung
+Art. 40 * 3 Beschlussfassung
 1
 Die Wirtschafts-, Energie- und Umweltdirektion entscheidet über die unerledigten Einsprachen und beschliesst über die Unterschutzstellung. *
-
-1)
-2)
+5)
+6)
 
 BSG 721.0
 BSG 155.21
@@ -709,8 +659,7 @@ BSG 155.21
 
 14
 
-Art. 41
-Schutzbeschlüsse der Gemeinden
+Art. 41 Schutzbeschlüsse der Gemeinden
 1
 Die Unterschutzstellung von schutzwürdigen Gebieten und Objekten von lokaler Bedeutung richtet sich nach den Vorschriften der Baugesetzgebung über
 den Erlass der baurechtlichen Grundordnung.
@@ -727,14 +676,11 @@ Energie- und Umweltdirektion Ausnahmen mit. *
 
 3 Besondere Massnahmen und Finanzierung
 3.1 Durchsetzung
-Art. 42
-Beratung
+Art. 42 Beratung
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion berät
 und unterstützt die Gemeinden bei der Durchführung der Naturschutzaufgaben. *
-Art. 43
-
-Naturschutzpolizei
+Art. 43 Naturschutzpolizei
 1 Aufgaben
 1
 Die Naturschutzpolizei ist unter Aufsicht der Wirtschafts-, Energie- und Umweltdirektion Sache der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion und der Gemeinden. *
@@ -746,8 +692,7 @@ erlassenen Vorschriften und Verfügungen erforderlich sind.
 3
 
 Sie ordnen die Wiederherstellung des rechtmässigen Zustandes und vorläufige Massnahmen an.
-Art. 44
-2 Vorläufige Massnahmen
+Art. 44 2 Vorläufige Massnahmen
 1
 Ist ein schutzwürdiges oder ein geschütztes Gebiet oder Objekt gefährdet, so
 verfügt die zuständige Behörde die erforderlichen vorläufigen Sicherungs- und
@@ -765,8 +710,7 @@ schutzwürdige Gebiete oder Objekte unverzüglich das Verfahren zur Unterschutzs
 
 Eingriffe in den Wasserhaushalt und baubewilligungspflichtige Vorhaben in
 Biotopen, die in Bundesinventaren verzeichnet, aber noch nicht grundeigentümerverbindlich gesichert sind, bedürfen einer Bewilligung der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion . *
-Art. 45
-3 Wiederherstellung
+Art. 45 3 Wiederherstellung
 1
 Wird widerrechtlich in ein Naturschutzgebiet oder Naturschutzobjekt eingegriffen oder werden gesetzliche oder vertragliche Pflichten missachtet, so untersagt das zuständige Gemeinwesen weitere schädigende Handlungen. Diese
 Verfügung ist sofort vollstreckbar.
@@ -784,8 +728,7 @@ Ersatzleistung in Geld festgesetzt werden.
 
 Rechtskräftig verfügte Massnahmen, welche die Pflichtigen innerhalb der
 angesetzten Frist nicht oder nicht vorschriftsgemäss ausführen, lässt das zuständige Gemeinwesen auf ihre Kosten vornehmen.
-Art. 46
-Verfügungen der kantonalen Aufsichtsbehörde
+Art. 46 Verfügungen der kantonalen Aufsichtsbehörde
 1
 Vernachlässigt eine Gemeinde ihre Pflichten aus diesem Gesetz, so setzt ihr
 die Wirtschafts-, Energie- und Umweltdirektion eine angemessene Frist zur
@@ -799,16 +742,14 @@ Werden die Massnahmen innerhalb der angesetzten Frist nicht oder nicht vorschrif
 16
 
 3.2 Enteignung und Eigentumsbeschränkungen
-Art. 47
-Verhältnis zum Enteignungsgesetz
+Art. 47 Verhältnis zum Enteignungsgesetz
 1
 Soweit dieses Gesetz nicht ergänzende oder abweichende Vorschriften aufstellt, gilt für die formelle und die materielle Enteignung das Enteignungsgesetz.
 2
 
 Vorbehalten bleibt die Enteignungsgesetzgebung des Bundes.
 
-Art. 48 *
-Formelle Enteignung
+Art. 48 * Formelle Enteignung
 1
 Mit dem Schutzbeschluss nach Artikel 40 ist dem Kanton oder den Gemeinden das Enteignungsrecht für die Erreichung der im Beschluss festgehaltenen
 Schutzziele erteilt.
@@ -817,8 +758,7 @@ Schutzziele erteilt.
 Das Enteignungsrecht erstreckt sich auf die dinglichen und obligatorischen
 Rechte sowie Nachbarrechte, die zur Erreichung des Schutzzieles nötig sind
 oder ihm entgegenstehen.
-Art. 49
-Materielle Enteignung
+Art. 49 Materielle Enteignung
 1
 Eigentumsbeschränkungen wie die Einschränkung der Nutzung von Grundstücken begründen einen Entschädigungsanspruch, wenn sie in ihrer Wirkung
 einer Enteignung gleichkommen.
@@ -826,19 +766,16 @@ einer Enteignung gleichkommen.
 
 Entschädigungsansprüche sind an das Gemeinwesen zu richten, in dessen
 Interesse die Eigentumsbeschränkungen verfügt wurden.
-Art. 50
-Verzicht und Verjährung
+Art. 50 Verzicht und Verjährung
 1
 Hinsichtlich Verzicht auf Enteignung und Verjährung von Entschädigungsansprüchen gelten die Vorschriften des Baugesetzes sinngemäss.
 
 3.3 Finanzierung
-Art. 51
-Aufgaben des Kantons
+Art. 51 Aufgaben des Kantons
 1
 Der Kanton finanziert die von ihm und seinen Organen übernommenen Aufgaben, namentlich die für Gebiete und Objekte von nationaler und regionaler
 Bedeutung nützlichen Pflege- und Gestaltungsmassnahmen.
-Art. 52 *
-Beiträge an Projekte von Gemeinden oder Dritten
+Art. 52 * Beiträge an Projekte von Gemeinden oder Dritten
 1
 Der Kanton kann Gemeinden oder Dritten für deren Projekte zum Schutz, zur
 Gestaltung und zum Unterhalt der Biotope sowie zur Erhaltung und Förderung
@@ -853,10 +790,7 @@ geschützter und gefährdeter Arten Beiträge ausrichten.
 Die Beiträge werden nach der naturschützerischen Bedeutung der Massnahme oder des Objekts, die mit dem Projekt gefördert werden sollen, abgestuft
 und können bis zu 80 Prozent, für die Gemeindeaufsicht in Moorlandschaften
 bis zu 100 Prozent der anrechenbaren Kosten betragen.
-Art. 53
-
-Abgeltungen und Entschädigungen im Rahmen kantonaler
-Projekte *
+Art. 53 Abgeltungen und Entschädigungen im Rahmen kantonaler Projekte *
 1
 Im Rahmen kantonaler Projekte wird für Bewirtschaftungsauflagen, Pflege-,
 Gestaltungs- und Bepflanzungsmassnahmen eine angemessene Abgeltung
@@ -864,9 +798,8 @@ vereinbart. Diese darf die Aufwendungen nicht übersteigen, die mit der zweckmä
 nicht durch Einnahmen oder Beiträge Dritter gedeckt werden. *
 2
 
-Für Nutzungsbeschränkungen wird eine angemessene Entschädigung vereinbart. Diese darf den Ausfall nicht übersteigen, der sich aus dem Verzicht auf
-eine mögliche intensivere Nutzung ergibt und nicht durch Ersatzeinnahmen
-oder Beiträge Dritter gedeckt wird.
+Für Nutzungsbeschränkungen wird eine angemessene Entschädigung vereinbart. Diese darf den Ausfall nicht übersteigen, der sich aus dem Verzicht auf eine mögliche intensivere Nutzung ergibt und nicht durch Ersatzeinnahmen oder
+Beiträge Dritter gedeckt wird.
 3
 
 Abgeltungen und Entschädigungen werden zusammen ausgerichtet, wenn
@@ -879,15 +812,13 @@ Wirtschafts-, Energie- und Umweltdirektion aufgenommen. *
 
 Die in Verträgen vereinbarten Abgeltungen und Entschädigungen werden auf
 Beginn des folgenden Jahres der Teuerung angepasst, sobald diese zehn Prozent erreicht hat.
-Art. 54
-Vergütungen
+Art. 54 Vergütungen
 1
 Der Kanton vergütet den von ihm beauftragten Organisationen und Fachstellen die Aufwendungen, die mit der zweckmässigen und rationellen Aufgabenerfüllung verbunden sind und nicht durch Einnahmen oder Beiträge Dritter gedeckt werden.
 2
 
 Im Rahmen ihrer Finanzkompetenz setzt die Wirtschafts-, Energie- und Umweltdirektion, in den übrigen Fällen der Regierungsrat die Vergütungen fest. *
-Art. 55
-Unterstützung von Organisationen
+Art. 55 Unterstützung von Organisationen
 1
 Der Kanton kann Organisationen, die im Interesse des Naturschutzes tätig
 sind, einmalige oder jährliche Unterstützungsbeiträge ausrichten.
@@ -896,15 +827,13 @@ sind, einmalige oder jährliche Unterstützungsbeiträge ausrichten.
 
 18
 
-Art. 56
-Rückerstattung
+Art. 56 Rückerstattung
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion verfügt
 die Rückerstattung von Staatsleistungen, die zu Unrecht bezogen wurden. *
 
 4 Strafen
-Art. 57
-Straftatbestände
+Art. 57 Straftatbestände
 1
 Mit Busse von 100 Franken bis 50 000 Franken wird bestraft, wer *
 a
@@ -926,16 +855,14 @@ In schweren Fällen kann auf Busse bis zu 100 000 Franken erkannt werden. *
 
 In besonders leichten Fällen kann von Strafe Umgang genommen werden.
 
-Art. 58
-Verjährung
+Art. 58 Verjährung
 1
 Widerhandlungen gemäss Artikel 57 verjähren nach drei Jahren.
 2
 
 Die absolute Verjährung tritt nach sechs Jahren ein.
 
-Art. 59
-Verschiedene Bestimmungen
+Art. 59 Verschiedene Bestimmungen
 1
 Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder
 einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Busse, einzuziehende Gewinne, Gebühren und Kosten.
@@ -944,8 +871,7 @@ einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solida
 Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 
 5 Rechtspflege
-Art. 60 *
-Zuständigkeit und Verfahren
+Art. 60 * Zuständigkeit und Verfahren
 1
 Gegen Verfügungen über die Ausrichtung von Beiträgen nach Artikel 22 ff.
 sowie von Abgeltungen und Entschädigungen nach Artikel 53, die als Massenverfügungen ergehen, kann innert 30 Tagen seit Eröffnung bei der verfügenden
@@ -963,7 +889,8 @@ Energie- und Umweltdirektion Beschwerde geführt werden. *
 
 Im Übrigen gilt das VRPG.
 
-Art. 60a * Elektronische Eröffnung
+Art. 60a *
+Elektronische Eröffnung
 1
 Die Verfügungen über die Ausrichtung von Beiträgen nach Artikel 22 ff. sowie
 von Abgeltungen und Entschädigungen nach Artikel 53, die als Massenverfügungen ergehen, werden auf dem elektronischen Weg eröffnet.
@@ -980,10 +907,9 @@ der elektronischen Mitteilung über die Abrufbarkeit der Verfügung.
 
 Der Regierungsrat kann die elektronische Eröffnung auch für weitere Verfahren im Zusammenhang mit Verfügungen gemäss Absatz 1 durch Verordnung
 vorsehen.
-Art. 61 *
-Beschwerdebefugnis von Gemeinden und Organisationen *
+Art. 61 * Beschwerdebefugnis von Gemeinden und Organisationen *
 1
-Gegen Verfügungen über vorläufige Massnahmen, Bewilligungen, Ausnahmen, Beschlagnahmung, Wiederherstellung und Ersatz sind auch die zuständigen Gemeindebehörden und private Organisationen nach Artikel 40a des Baugesetzes1) zur Beschwerde befugt.
+Gegen Verfügungen über vorläufige Massnahmen, Bewilligungen, Ausnahmen, Beschlagnahmung, Wiederherstellung und Ersatz sind auch die zuständigen Gemeindebehörden und private Organisationen nach Artikel 40a des Baugesetzes7) zur Beschwerde befugt.
 
 6 Vollzug
 Art. 62
@@ -991,8 +917,7 @@ Art. 62
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 
 7 Übergangs- und Schlussbestimmungen
-Art. 63
-Anwendbares Recht
+Art. 63 Anwendbares Recht
 1
 Bei Inkrafttreten dieses Gesetzes hängige Verfahren werden von der nach
 bisherigem Recht zuständigen Behörde nach neuem Recht erledigt.
@@ -1000,7 +925,7 @@ bisherigem Recht zuständigen Behörde nach neuem Recht erledigt.
 
 Für ein allfälliges Rechtsmittelverfahren gilt die Zuständigkeitsordnung des
 neuen Rechts.
-1)
+7)
 
 BSG 721.0
 
@@ -1008,23 +933,20 @@ BSG 721.0
 
 20
 
-Art. 64
-Inkrafttreten
+Art. 64 Inkrafttreten
 1
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
-Art. 65
-Änderung eines Erlasses
+Art. 65 Änderung eines Erlasses
 1
 Mit dem Inkrafttreten dieses Gesetzes wird folgender Erlass geändert:
-Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge 2)
-Art. 66
-Anpassung von Vorschriften und Plänen
+Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge8)
+Art. 66 Anpassung von Vorschriften und Plänen
 1
 Die Vorschriften und Pläne der Gemeinden und Regionen sind, soweit nötig,
 spätestens bei der nächsten umfassenden Revision der Ortsplanung den Bestimmungen dieses Gesetzes anzupassen.
 2
 
-Für das Verfahren gilt Artikel 146 des Baugesetzes3) sinngemäss.
+Für das Verfahren gilt Artikel 146 des Baugesetzes9) sinngemäss.
 
 T1 Übergangsbestimmung der Änderung vom 15.06.2021 *
 Art. T1-1 *
@@ -1045,8 +967,8 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 3993 vom 17. November 1993:
 Inkraftsetzung auf den 1. Januar 1994
 
-2)
-3)
+8)
+9)
 
 Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
 BSG 721.0
@@ -1531,6 +1453,7 @@ Beschluss
 15.06.2021
 15.06.2021
 15.06.2021
+08.12.2021
 
 426.11
 Inkrafttreten
@@ -1550,6 +1473,7 @@ Inkrafttreten
 01.12.2021
 01.12.2021
 01.12.2021
+01.01.2023
 
 Element
 Art. 41 Abs. 3
@@ -1568,6 +1492,7 @@ Art. 60 Abs. 1a
 Art. 60a
 Titel T1
 Art. T1-1
+Art. 37 Abs. 2
 
 Änderung
 geändert
@@ -1586,6 +1511,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 21-016
@@ -1604,6 +1530,7 @@ BAG-Fundstelle
 21-100
 21-100
 21-100
+22-062
 
 426.11
 
@@ -1850,6 +1777,7 @@ Art. 36 Abs. 4
 Art. 37 Abs. 1
 Art. 37 Abs. 1
 Art. 37 Abs. 2
+Art. 37 Abs. 2
 Art. 38 Abs. 2, a
 Art. 38 Abs. 2, b
 Art. 38 Abs. 3
@@ -1876,7 +1804,6 @@ Art. 52
 Art. 52
 Art. 52
 Art. 53
-Art. 53 Abs. 1
 
 426.11
 Beschluss
@@ -1898,6 +1825,7 @@ Beschluss
 29.10.1997
 17.02.2021
 24.03.2010
+08.12.2021
 10.04.2008
 28.01.2009
 10.04.2008
@@ -1924,7 +1852,6 @@ Beschluss
 27.11.2000
 23.11.2011
 23.11.2011
-23.11.2011
 
 Inkrafttreten
 01.04.2021
@@ -1945,6 +1872,7 @@ Inkrafttreten
 01.01.1998
 01.04.2021
 01.11.2010
+01.01.2023
 01.01.2009
 01.09.2009
 01.01.2009
@@ -1971,7 +1899,6 @@ Inkrafttreten
 01.01.2002
 01.01.2013
 01.01.2013
-01.01.2013
 
 Änderung
 geändert
@@ -1995,30 +1922,30 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 
 BAG-Fundstelle
 21-016
@@ -2039,6 +1966,7 @@ BAG-Fundstelle
 97-94
 21-016
 10-75
+22-062
 08-109
 09-64
 08-109
@@ -2065,10 +1993,10 @@ BAG-Fundstelle
 01-48
 12-29
 12-29
-12-29
 
 426.11
 Element
+Art. 53 Abs. 1
 Art. 53 Abs. 4
 Art. 53 Abs. 4
 Art. 54 Abs. 2
@@ -2088,6 +2016,7 @@ Art. T1-1
 
 26
 Beschluss
+23.11.2011
 29.10.1997
 17.02.2021
 17.02.2021
@@ -2106,6 +2035,7 @@ Beschluss
 15.06.2021
 
 Inkrafttreten
+01.01.2013
 01.01.1998
 01.04.2021
 01.04.2021
@@ -2134,6 +2064,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -2142,6 +2073,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-29
 97-94
 21-016
 21-016
