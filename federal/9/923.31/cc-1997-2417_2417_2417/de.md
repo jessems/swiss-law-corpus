@@ -4,18 +4,18 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Verordnung des UVEK vom 9. Oktober 1997 über die Fischerei im Bodensee-Obersee"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
 923.31
 
-Verordnung des UVEK <br>über die Fischerei im Bodensee-Obersee**<sup>[^1]</sup>**
+Verordnung des UVEK <br>über die Fischerei im Bodensee-Obersee<sup>[^1]</sup>
 
-vom 9. Oktober 1997 (Stand am 1. Januar 2022)
+vom 9. Oktober 1997 (Stand am 1. Januar 2023)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK)*[^2]*,
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK)[^2],
 
 gestützt auf Artikel 14 Absatz 3 der Verordnung vom 24. November 1993[^3] <br>zum Bundesgesetz über die Fischerei,
 
@@ -55,20 +55,20 @@ In dieser Verordnung gelten als:
 
 <sup>1</sup> Zur Ausübung der Berufsfischerei sind Personen berechtigt, die ein durch die zuständige Behörde ausgegebenes Ausbildungspatent besitzen. Sie dürfen nur tätig werden, wenn gleichzeitig der Inhaber oder die Inhaberin eines Hochseepatentes anwesend ist.
 
-<sup>2</sup> Das Ausbildungspatent berechtigt zur Befischung des Hohen Sees mit bis zu zwei Schwebnetzen, bei denen die jeweils kleinste zulässige Maschenweite verwendet werden darf, sowie zur Befischung der schweizerischen Halde.
+<sup>2</sup> Das Ausbildungspatent berechtigt zur Ausübung der Bodenseefischerei im Umfang eines Hochseepatents.[^9]
 
-<sup>3</sup> Das Ausbildungspatent wird für die Dauer der Ausbildung ausgestellt.[^9]
+<sup>3</sup> Das Ausbildungspatent wird für die Dauer der Ausbildung ausgestellt.[^10]
 
-<sup>4</sup> Das Fortbildungspatent berechtigt zur Ausübung der Bodenseefischerei im Umfang eines Hochseepatents. Eine Stellvertretung ist nicht möglich.[^10]
+<sup>4</sup> Das Fortbildungspatent berechtigt zur Ausübung der Bodenseefischerei im Umfang eines Hochseepatents. Eine Stellvertretung ist nicht möglich.[^11]
 
 <sup>5</sup>
 
 Das Fortbildungspatent kann für die Dauer der Fortbildung erteilt werden:
 
 - a. Fischwirtinnen und Fischwirten, die nach mindestens zweijähriger Berufserfahrung zur Fortbildung zum Fischwirtschaftsmeister angemeldet sind;
-- b. Personen, welche die Zulassungsvoraussetzungen zur Meisterprüfung Fischwirt erfüllen und zur Fortbildung zum Fischwirtschaftsmeister angemeldet sind.[^11]
+- b. Personen, welche die Zulassungsvoraussetzungen zur Meisterprüfung Fischwirt erfüllen und zur Fortbildung zum Fischwirtschaftsmeister angemeldet sind.[^12]
 
-###### Art. 2d[^12] Berufsfischerei: Anzahl Patente und Anforderungen an Patente
+###### Art. 2d[^13] Berufsfischerei: Anzahl Patente und Anforderungen an Patente
 
 <sup>1</sup> Die Kantone St. Gallen und Thurgau legen im gegenseitigen Einvernehmen die Anzahl der von ihnen abzugebenden Hochsee- und Alterspatente nach den Artikeln 2 und 2*b* fest. Die Anzahl der Schwebnetze darf insgesamt 120 nicht überschreiten.
 
@@ -103,13 +103,13 @@ Die Kantone St. Gallen und Thurgau können Sonderfänge durchführen oder erlaub
 - a. für wissenschaftliche Zwecke;
 - b. für die Erhaltung eines artenreichen Fischbestandes;
 - c. in aussergewöhnlichen Situationen bei der fischereilichen Nutzung, wenn die Internationale Bevollmächtigtenkonferenz einen entsprechenden Beschluss gefasst hat, der längstens drei Monate gültig ist und wegen Dringlichkeit nicht anders umgesetzt werden kann;
-- d. zum Laichfischfang für die künstliche Fischzucht.[^13]
+- d. zum Laichfischfang für die künstliche Fischzucht.[^14]
 
-<sup>2</sup> In den Fällen nach Absatz 1 Buchstaben a–c sind die Kantone St. Gallen und Thurgau unter Vorbehalt der Artikel 22–24 nicht an die Bestimmungen über die erlaubten Fanggeräte, Fangarten und Fangzeiten (Art. 10–21), die Fangmindestmasse (Art. 27) und die Schonzeiten (Art. 27) gebunden.[^14]
+<sup>2</sup> In den Fällen nach Absatz 1 Buchstaben a–c sind die Kantone St. Gallen und Thurgau unter Vorbehalt der Artikel 22–24 nicht an die Bestimmungen über die erlaubten Fanggeräte, Fangarten und Fangzeiten (Art. 10–21), die Fangmindestmasse (Art. 27) und die Schonzeiten (Art. 27) gebunden.[^15]
 
 <sup>3</sup>
 
-Die Sonderbewilligung nach Absatz 1 Buchstabe d wird nur an Personen abgegeben, die ein vom Kanton St. Gallen oder Thurgau ausgestelltes Berufsfischereipatent besitzen. Der Kanton erteilt unter Vorbehalt des jederzeitigen Widerrufs eine solche Sonderbewilligung nur unter der Auflage, dass:[^15]
+Die Sonderbewilligung nach Absatz 1 Buchstabe d wird nur an Personen abgegeben, die ein vom Kanton St. Gallen oder Thurgau ausgestelltes Berufsfischereipatent besitzen. Der Kanton erteilt unter Vorbehalt des jederzeitigen Widerrufs eine solche Sonderbewilligung nur unter der Auflage, dass:[^16]
 
 - a. die gewonnenen Fortpflanzungsprodukte zur Erbrütung an die durch die zuständige Fischereiaufsicht bezeichnete Fischbrutanlage abgeliefert werden;
 - b. mit dem Laichfischfang erst nach besonderer Weisung begonnen werden darf;
@@ -131,7 +131,7 @@ Die Berufsfischerei darf nur mit den nachstehenden Fanggeräten ausgeübt werden
 - a.
   auf der Halde mit:
   - 1. Spannsätzen (Art. 12),
-  - 2.[^16] …
+  - 2.[^17] …
   - 3. Bodennetzen (Art. 14),
   - 4. Trappnetzen (Art. 15),
   - 5. Reusen (Art. 16),
@@ -141,7 +141,7 @@ Die Berufsfischerei darf nur mit den nachstehenden Fanggeräten ausgeübt werden
   auf dem Hohen See mit:
   - 1. freitreibenden Schwebsätzen (Art. 10),
   - 2. verankerten Schwebsätzen (Art. 11),
-  - 3. Forellensatz (Art. 13),
+  - 3. Grossfischsatz[^18] (Art. 13),
   - 4. Bodennetzen (Art. 14),
   - 5. Reusen (Art. 16),
   - 6. Legschnüren (Art. 17),
@@ -168,21 +168,23 @@ Die Angelfischerei darf nur mit den nachstehenden Fanggeräten ausgeübt werden:
 
 <sup>3</sup> Die Höhe der Netze berechnet sich nach der Anzahl der Maschen entsprechend der Tabelle im Anhang.
 
-<sup>4</sup> Netze und Netzsätze sowie Legschnüre sind an beiden Enden mit gut sichtbaren Bojen oder Bauchen zu kennzeichnen. Bojen sind mit Vor- und Familiennamen, Bauchen mit den Initialen des Patentinhabers oder der Patentinhaberin zu versehen. Sind Verwechslungen möglich, soll eine zusätzliche Kennzeichnung verlangt werden. Die schifffahrtsrechtlichen Bestimmungen bleiben vorbehalten.[^17]
+<sup>4</sup> Netze und Netzsätze sowie Legschnüre sind an beiden Enden mit gut sichtbaren Bojen oder Bauchen zu kennzeichnen. Bojen sind mit Vor- und Familiennamen, Bauchen mit den Initialen des Patentinhabers oder der Patentinhaberin zu versehen. Sind Verwechslungen möglich, soll eine zusätzliche Kennzeichnung verlangt werden. Die schifffahrtsrechtlichen Bestimmungen bleiben vorbehalten.[^19]
 
 ###### Art. 8 Mitführen und Verwenden von Fanggeräten
 
 <sup>1</sup> Es dürfen am oder auf dem Bodensee nur Fanggeräte fangfertig mitgeführt werden, die nach ihrer Art, Beschaffenheit und Anzahl den Vorschriften entsprechen und deren Verwendung im betreffenden Zeitpunkt zulässig ist. Ein Angelgerät ist fangfertig, wenn die Anbissstellen (Angelhaken) mit der Schnur fest verbunden sind. Zusammengelegte Ruten sowie vollständig aufgewickelte Schnüre mit oder ohne Anbissstellen (Angelhaken) gelten nicht als fangfertige Fanggeräte.
 
-<sup>2</sup> Das Setzen und Heben der Fanggeräte für die Berufsfischerei (Art. 5) sowie die Ausübung der Fischerei mit Angelgeräten (Art. 6) sind von einer Stunde vor Sonnenaufgang bis eine Stunde nach Sonnenuntergang erlaubt. Bezugsort für die Sonnenaufgangs- und Sonnenuntergangszeiten ist die Wetterstation Konstanz. Vom 1. September bis zur Umstellung auf die Winterzeit gilt die Zeitangabe des Sonnenaufgangs vom 1. September.[^18]
+<sup>2</sup> Das Setzen und Heben der Fanggeräte für die Berufsfischerei (Art. 5) sowie die Ausübung der Fischerei mit Angelgeräten (Art. 6) sind von einer Stunde vor Sonnenaufgang bis eine Stunde nach Sonnenuntergang erlaubt. Bezugsort für die Sonnenaufgangs- und Sonnenuntergangszeiten ist die Wetterstation Konstanz. Vom 1. September bis zur Umstellung auf die Winterzeit gilt die Zeitangabe des Sonnenaufgangs vom 1. September.[^20]
 
-<sup>3</sup> Der Aalfang vom Ufer aus ist bis 01.00 Uhr gestattet.
+<sup>3</sup> Der Aal- und Welsfang vom Ufer aus ist bis 01.00 Uhr gestattet.[^21]
 
-<sup>4</sup> Alle ausgebrachten Fanggeräte sind mindestens jeden zweiten Tag zu kontrollieren und wenn nötig zu leeren; vorbehalten bleiben die Artikel 16 Absatz 2 und 17 Absatz 2 sowie strengere Regelungen der zuständigen Kantone.[^19]
+<sup>4</sup> Alle ausgebrachten Fanggeräte sind mindestens jeden zweiten Tag zu kontrollieren und wenn nötig zu leeren; vorbehalten bleiben die Artikel 16 Absatz 2 und 17 Absatz 2 sowie strengere Regelungen der zuständigen Kantone.[^22]
 
-###### Art. 9[^20] Elektronische Geräte
+###### Art. 9[^23] Künstliche Lichtquellen und elektronische Geräte
 
-Funkpeilgeräte und andere elektronische Geräte sind nur für das Auffinden freitreibender Schwebsätze zugelassen. Wer Funkpeilgeräte verwenden will, hat der zuständigen Fischereiaufsicht Angaben über die Geräte und deren Senderfrequenzen zu machen. Die fernmelderechtlichen Bestimmungen bleiben vorbehalten.
+<sup>1</sup> Bei der Fischerei sind künstliche Lichtquellen, die dem Anlocken von Fischen dienen, verboten.
+
+<sup>2</sup> Funkpeilgeräte und andere elektronische Geräte sind nur für das Auffinden frei­treibender Schwebsätze zugelassen. Wer Funkpeilgeräte verwenden will, hat der zuständigen Fischereiaufsicht Angaben über die Geräte und deren Senderfrequenzen zu machen. Die fernmelderechtlichen Bestimmungen bleiben vorbehalten.
 
 ## 2. Abschnitt: Besondere Bestimmungen über die einzelnen Fanggeräte
 
@@ -192,22 +194,22 @@ Funkpeilgeräte und andere elektronische Geräte sind nur für das Auffinden fre
 
 Für das freitreibende Schwebnetz gelten die nachstehenden Höchst- und Mindestmasse:
 
-- a.[^21] Maschenweite mindestens 38 mm;
+- a.[^24] Maschenweite mindestens 38 mm;
 - b. Fadenstärke mindestens 0,12 mm;
 - c. Netzlänge höchstens 120 m;
 - d. Netzhöhe höchstens 7 m.
 
-<sup>2</sup> Schwimmfähige Oberähren sind nicht zugelassen. Die Anfänge der Netze im Schwebsatz sind als solche zu kennzeichnen.[^22]
+<sup>2</sup> Schwimmfähige Oberähren sind nicht zugelassen. Die Anfänge der Netze im Schwebsatz sind als solche zu kennzeichnen.[^25]
 
-<sup>3</sup> Freitreibende Schwebsätze dürfen vom 30. April, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr, verwendet werden.[^23]
+<sup>3</sup> Freitreibende Schwebsätze dürfen vom 30. April, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr, verwendet werden.[^26]
 
 <sup>4</sup> Vom 1. Juli, 12.00 Uhr, bis 15. September, 12.00 Uhr, muss die Schnurlänge mindestens 5 m betragen.
 
 <sup>5</sup> Freitreibende Schwebsätze dürfen von Montag bis Donnerstag gesetzt werden; sie dürfen nur während einer Nacht gesetzt bleiben.
 
-<sup>6</sup> Vom 30. April bis 31. Mai sowie vom 1. Oktober bis 15. Oktober dürfen die Netze frühestens um 15.00 Uhr, vom 1. Juni bis 30. September frühestens um 16.00 Uhr gesetzt werden.[^24]
+<sup>6</sup> Vom 30. April bis 31. Mai sowie vom 1. Oktober bis 15. Oktober dürfen die Netze frühestens um 15.00 Uhr, vom 1. Juni bis 30. September frühestens um 16.00 Uhr gesetzt werden.[^27]
 
-<sup>7</sup> Pro Patent dürfen gleichzeitig höchstens fünf Netze verwendet werden, die zu einem Satz zu verbinden sind.[^25]
+<sup>7</sup> Pro Patent dürfen gleichzeitig höchstens fünf Netze verwendet werden, die zu einem Satz zu verbinden sind.[^28]
 
 <sup>8</sup>
 
@@ -217,9 +219,9 @@ Abweichend von Artikel 10 Absatz 1 Buchstabe a dürfen die folgenden Netze verwe
 - b. *Aufgehoben*
 - c. vom 1. Juli, 12.00 Uhr, bis 1. August, 12.00 Uhr: vier Netze mit mindestens 38 mm und ein Netz mit mindestens 40 mm Maschenweite;
 - d. vom 1. August, 12.00 Uhr, bis 1. September, 12.00 Uhr: zwei Netze mit mindestens 38 mm und drei Netze mit mindestens 40 mm Maschenweite;
-- e. vom 1. September, 12.00 Uhr, bis 15. Oktober 12.00 Uhr: fünf Netze mit mindestens 40 mm Maschenweite.[^26]
+- e. vom 1. September, 12.00 Uhr, bis 15. Oktober 12.00 Uhr: fünf Netze mit mindestens 40 mm Maschenweite.[^29]
 
-<sup>9</sup> …[^27]
+<sup>9</sup> …[^30]
 
 ###### Art. 11 Verankerte Schwebsätze
 
@@ -227,22 +229,22 @@ Abweichend von Artikel 10 Absatz 1 Buchstabe a dürfen die folgenden Netze verwe
 
 Für das verankerte Schwebnetz gelten die nachstehenden Höchst- und Mindestmasse:
 
-- a.[^28] Maschenweite mindestens 40 mm;
+- a.[^31] Maschenweite mindestens 40 mm;
 - b. Fadenstärke mindestens 0,12 mm;
 - c. Netzlänge höchstens 120 m;
 - d. Netzhöhe höchstens 7 m.
 
-<sup>2</sup> Schwimmfähige Oberähren sind nicht zugelassen. Die Anfänge der Netze im Schwebsatz sind als solche zu kennzeichnen.[^29]
+<sup>2</sup> Schwimmfähige Oberähren sind nicht zugelassen. Die Anfänge der Netze im Schwebsatz sind als solche zu kennzeichnen.[^32]
 
-<sup>3</sup> Verankerte Schwebsätze dürfen vom 10. Januar, 12.00 Uhr, bis 30. April, 12.00 Uhr, verwendet werden.[^30]
+<sup>3</sup> Verankerte Schwebsätze dürfen vom 10. Januar, 12.00 Uhr, bis 30. April, 12.00 Uhr, verwendet werden.[^33]
 
-<sup>4</sup> Sie dürfen an Sonntagen nicht gehoben werden.[^31]
+<sup>4</sup> Sie dürfen an Sonntagen nicht gehoben werden.[^34]
 
-<sup>5</sup> Sie sind an beiden Enden zu verankern; zu anderen verankerten Schwebsätzen sowie zu Spann- und Forellensätzen ist ein Abstand von mindestens 200 m einzuhalten.
+<sup>5</sup> Sie sind an beiden Enden zu verankern; zu anderen verankerten Schwebsätzen sowie zu Spann- und Grossfischsätzen ist ein Abstand von mindestens 200 m einzuhalten.
 
-<sup>6</sup> Pro Patent dürfen gleichzeitig höchstens fünf Netze verwendet werden, die zu höchstens zwei Sätzen zu verbinden sind. Der einzelne Schwebsatz muss mindestens zwei Netze umfassen.[^32]
+<sup>6</sup> Pro Patent dürfen gleichzeitig höchstens fünf Netze verwendet werden, die zu höchstens zwei Sätzen zu verbinden sind. Der einzelne Schwebsatz muss mindestens zwei Netze umfassen.[^35]
 
-<sup>7</sup> Abweichend von Artikel 11 Absatz 1 Buchstabe a dürfen vom 10. Januar bis zum 31. März zwei Netze mit mindestens 38 mm und drei Netze mit mindestens 40 mm Maschenweite sowie vom 1. April bis 30. April fünf Netze mit mindestens 38mm Maschenweite verwendet werden.[^33]
+<sup>7</sup> Abweichend von Artikel 11 Absatz 1 Buchstabe a dürfen vom 10. Januar bis zum 31. März zwei Netze mit mindestens 38 mm und drei Netze mit mindestens 40 mm Maschenweite sowie vom 1. April bis 30. April fünf Netze mit mindestens 38mm Maschenweite verwendet werden.[^36]
 
 ###### Art. 12 Spannsätze (Ankersätze)
 
@@ -250,7 +252,7 @@ Für das verankerte Schwebnetz gelten die nachstehenden Höchst- und Mindestmass
 
 Für die verwendeten Netze gelten die nachstehenden Höchst- und Mindestmasse:
 
-- a.[^34] Maschenweite mindestens 40 mm;
+- a.[^37] Maschenweite mindestens 40 mm;
 - b. Fadenstärke mindestens 0,12 mm
 - c. Netzlänge höchstens 100 m;
 - d. Netzhöhe höchstens 2 m.
@@ -266,11 +268,11 @@ Spannsätze dürfen:
 - a. vom 10. Januar, 12.00 Uhr, bis 31. März, 12.00 Uhr, an Sonn- und Feiertagen nicht gehoben werden;
 - b. vom 31. März, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr, nur von Montag bis Donnerstag gesetzt werden; sie müssen an Freitagen bis spätestens 12.00 Uhr gehoben sein.
 
-<sup>5</sup> Der Spannsatz ist an beiden Enden zu verankern. Er ist so zu setzen, dass sich bei-de Satzenden auf der Halde befinden. Zu Forellensätzen und verankerten Schwebsätzen ist ein Abstand von mindestens 200 m einzuhalten.
+<sup>5</sup> Der Spannsatz ist an beiden Enden zu verankern. Er ist so zu setzen, dass sich bei-de Satzenden auf der Halde befinden. Zu Grossfischsätzen und verankerten Schwebsätzen ist ein Abstand von mindestens 200 m einzuhalten.
 
-<sup>6</sup> Pro Patent dürfen gleichzeitig höchstens drei Netze verwendet werden, die zu einem Satz zu verbinden sind.[^35]
+<sup>6</sup> Pro Patent dürfen gleichzeitig höchstens drei Netze verwendet werden, die zu einem Satz zu verbinden sind.[^38]
 
-###### Art. 13 Forellensatz
+###### Art. 13 Grossfischsatz
 
 <sup>1</sup>
 
@@ -281,11 +283,11 @@ Für die verwendeten Netze gelten die nachstehenden Höchst- und Mindestmasse:
 - c. Netzlänge höchstens 100 m;
 - d. Netzhöhe höchstens 5 m.
 
-<sup>2</sup> Schwimmfähige Oberähren sind nicht zugelassen.[^36]
+<sup>2</sup> Schwimmfähige Oberähren sind nicht zugelassen.[^39]
 
-<sup>3</sup> Forellensätze dürfen in der Zeit vom 10. Januar, 12.00 Uhr, bis 15. Juli, 12.00 Uhr, verwendet werden. Sie dürfen an Sonn- und Feiertagen nicht gehoben werden.
+<sup>3</sup> Grossfischsätze dürfen in der Zeit vom 10. Januar, 12.00 Uhr, bis 15. Juli, 12.00 Uhr, verwendet werden. Sie dürfen an Sonn- und Feiertagen nicht gehoben werden.
 
-<sup>4</sup> Sie sind an beiden Enden zu verankern; zu anderen Forellensätzen sowie zu Spann- und verankerten Schwebsätzen ist ein Abstand von mindestens 200 m einzuhalten.
+<sup>4</sup> Sie sind an beiden Enden zu verankern; zu anderen Grossfischsätzen sowie zu Spann- und verankerten Schwebsätzen ist ein Abstand von mindestens 200 m einzuhalten.
 
 <sup>5</sup> Pro Patent dürfen gleichzeitig höchstens drei Netze verwendet werden, die zu einem Satz zu verbinden sind.
 
@@ -299,17 +301,17 @@ Für am Boden aufstehende Netze (Bodennetze) gelten die nachstehenden Höchst- u
   Maschenweite:
   - 1. für den Fang von Barschen (Barschnetze): 28–32 mm,
   - 2. für den Fang von Felchen (Felchennetze): 38–44 mm,
-  - 3.[^37] für den Fang von Hechten und Zandern und anderen grosswüchsigen Fischen (Grossfischnetze): mindestens 50 mm;
+  - 3.[^40] für den Fang von Hechten und Zandern und anderen grosswüchsigen Fischen (Grossfischnetze): mindestens 50 mm;
 - b. Fadenstärke mindestens 0,12 mm;
 - c. Netzlänge höchstens 100 m;
-- d.[^38] Netzhöhe höchstens 2 m, für Grossfischnetze höchstens 4 m.
+- d.[^41] Netzhöhe höchstens 2 m, für Grossfischnetze höchstens 4 m.
 
 <sup>2</sup> Bodennetze dürfen wie folgt verwendet werden:
 
-| a.[^39] Barschnetze: | vom 10. Februar, 12.00 Uhr, bis 20. April, 12.00 Uhr, und vom 10. Mai, 12.00 Uhr, bis 14. November, 12.00 Uhr; vom 10. Mai, 12.00 Uhr, bis 30. September, 12.00 Uhr, dürfen die Barschnetze bis zu einer Wassertiefe von maximal <br>20 m gesetzt werden; |
+| a.[^42] Barschnetze: | vom 10. Februar, 12.00 Uhr, bis 20. April, 12.00 Uhr, und vom 10. Mai, 12.00 Uhr, bis 14. November, 12.00 Uhr; vom 10. Mai, 12.00 Uhr, bis 30. September, 12.00 Uhr, dürfen die Barschnetze bis zu einer Wassertiefe von maximal <br>20 m gesetzt werden; |
 |---|---|
 | b. Felchennetze: | vom 10. Januar, 12.00 Uhr, bis 20. April, 12.00 Uhr, und vom 10. Mai, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr; |
-| c. [^40] Grossfischnetze: | vom 10. Januar, 12.00 Uhr, bis 14. November, 12.00 Uhr.[^41] |
+| c. [^43] Grossfischnetze: | vom 10. Januar, 12.00 Uhr, bis 14. November, 12.00 Uhr.[^44] |
 
 <sup>3</sup>
 
@@ -318,18 +320,18 @@ Bei der Verwendung der Bodennetze nach den Absätzen 1 und 2 gelten folgende Ein
 - a. vom 11. Mai bis 30. September müssen sie täglich gehoben werden;
 - b. vom 11. Mai bis 30. September müssen sie an Samstagen bis spätestens 12.00 Uhr, an Werktagen vor Feiertagen bis spätestens 18.00 Uhr gehoben sein;
 - c. vom 1. Oktober bis 20. April dürfen sie an Sonn- und Feiertagen nicht gehoben werden, ausgenommen ist der Laichfischfang auf Gangfische;
-- d. vom 11. Mai bis 30. September dürfen sie an Sonn- und Feiertagen erst ab 17.00 Uhr gesetzt werden.[^42]
+- d. vom 11. Mai bis 30. September dürfen sie an Sonn- und Feiertagen erst ab 17.00 Uhr gesetzt werden.[^45]
 
 <sup>4</sup>
 
 Pro Patent dürfen gleichzeitig höchstens verwendet werden:
 
 - a. sechs Barsch- und sechs Felchennetze;
-- b. acht Grossfischnetze.[^43]
+- b. acht Grossfischnetze.[^46]
 
-<sup>4bis</sup> Abweichend von Absatz 2 Buchstabe c dürfen vom 1. April, 12.00 Uhr, bis 31. Mai, 12.00 Uhr, die acht Grossfischnetze nur ohne Gefährdung ausgewiesener Zanderlaichplätze und vom 15. November, 12.00 Uhr, bis 10. Januar, 12.00 Uhr, nur im Hohen See gesetzt werden.[^44]
+<sup>4bis</sup> Abweichend von Absatz 2 Buchstabe c dürfen vom 1. April, 12.00 Uhr, bis 31. Mai, 12.00 Uhr, die acht Grossfischnetze nur ohne Gefährdung ausgewiesener Zanderlaichplätze und vom 15. November, 12.00 Uhr, bis 10. Januar, 12.00 Uhr, nur im Hohen See gesetzt werden.[^47]
 
-<sup>5</sup> Abweichend von Absatz 2 dürfen Berufsfischerinnen und Berufsfischer, die sich zuvor am Felchenlaichfischfang beteiligt haben, zwei Felchennetze mit mindestens 38 mm und zwei Felchennetze mit mindestens 42 mm Maschenweite während der letzten vier Fangnächte vor Weihnachten (letzter Hebetag spätestens 23. Dezember) im Hohen See und auf der Halde setzen. Absatz 3 Buchstabe c ist anzuwenden. Die während der Weihnachtsfischerei gefangenen Felchen sind abzustreifen; der Laich sowie alle gefangenen, laichbereiten Seeforellen sind an die jeweiligen Brutanstalten abzuliefern.[^45]
+<sup>5</sup> Abweichend von Absatz 2 dürfen Berufsfischerinnen und Berufsfischer, die sich zuvor am Felchenlaichfischfang beteiligt haben, zwei Felchennetze mit mindestens 38 mm und zwei Felchennetze mit mindestens 42 mm Maschenweite während der letzten vier Fangnächte vor Weihnachten (letzter Hebetag spätestens 23. Dezember) im Hohen See und auf der Halde setzen. Absatz 3 Buchstabe c ist anzuwenden. Die während der Weihnachtsfischerei gefangenen Felchen sind abzustreifen; der Laich sowie alle gefangenen, laichbereiten Seeforellen sind an die jeweiligen Brutanstalten abzuliefern.[^48]
 
 <sup>6</sup>
 
@@ -340,9 +342,9 @@ Abweichend von den Absätzen 1, 2 und 4 können vom 10. Januar bis 31. März zum
 - c. Netzlänge höchstens 50 m;
 - d. Netzhöhe höchstens 2 m (im eingestellten Zustand).
 
-<sup>7</sup> …[^46]
+<sup>7</sup> …[^49]
 
-<sup>7bis</sup> …[^47]
+<sup>7bis</sup> …[^50]
 
 ###### Art. 15 Trappnetze
 
@@ -352,7 +354,7 @@ Abweichend von den Absätzen 1, 2 und 4 können vom 10. Januar bis 31. März zum
 
 <sup>3</sup> Sie dürfen nur dort verwendet werden, wo die Wassertiefe nicht grösser ist als die Höhe des Netzes.
 
-<sup>4</sup> Pro Patent dürfen jeweils nur zwei Trappnetze verwendet werden.[^48]
+<sup>4</sup> Pro Patent dürfen jeweils nur zwei Trappnetze verwendet werden.[^51]
 
 ###### Art. 16 Reusen
 
@@ -372,13 +374,13 @@ Abweichend von den Absätzen 1, 2 und 4 können vom 10. Januar bis 31. März zum
 
 <sup>2</sup> Es dürfen gleichzeitig höchstens zwei Angeln auslegt werden. Neben der Hegene darf gleichzeitig kein weiteres Angelgerät verwendet werden.
 
-<sup>3</sup> Bei der Schleppangelfischerei dürfen pro Patent und pro Boot insgesamt höchstens acht Anbissstellen (Angelhaken) verwendet werden.[^49] Zugelassen sind Einerhaken mit oder ohne Widerhaken sowie Zwei- und Dreiangel ohne Widerhaken. Vom 1. November, 12.00 Uhr, bis 10. Januar, 12.00 Uhr, sowie von einem unter Segel fahrenden Boot aus ist die Schleppangelfischerei untersagt.
+<sup>3</sup> Bei der Schleppangelfischerei dürfen pro Patent und pro Boot insgesamt höchstens acht Anbissstellen (Angelhaken) verwendet werden.[^52] Zugelassen sind Einerhaken mit oder ohne Widerhaken sowie Zwei- und Dreiangel ohne Widerhaken. Vom 1. November, 12.00 Uhr, bis 10. Januar, 12.00 Uhr, sowie von einem unter Segel fahrenden Boot aus ist die Schleppangelfischerei untersagt.
 
 <sup>4</sup> Wer Angelgeräte einsetzt, muss sie ständig beaufsichtigen.
 
 <sup>5</sup> Das Reissen (Schlenzen oder Schränzen) sowie das Werfen mit der Hegene sind untersagt.
 
-<sup>6</sup> Bei der Ausübung der Fischerei mit Angelgeräten muss von Netzen, Reusen und Legschnüren ein Mindestabstand von 25 m eingehalten werden.[^50]
+<sup>6</sup> Bei der Ausübung der Fischerei mit Angelgeräten muss von Netzen, Reusen und Legschnüren ein Mindestabstand von 25 m eingehalten werden.[^53]
 
 ###### Art. 19 Hamen (Senknetz)
 
@@ -402,13 +404,13 @@ Kescher (Feumer, Schöpfbehren) dürfen zur Anlandung der gefangenen Fische verw
 
 <sup>1</sup> Für den Laichfischfang auf Blaufelchen dürfen nur freitreibende Schwebnetze (Art. 10) verwendet werden. Die Schnurlänge der Schwebnetze darf höchstens 5 m betragen. An einem Netz müssen mindestens vier Bauchen in gleichen Abständen über das ganze Netz angebracht werden. Abweichungen hinsichtlich Schnurlänge und Netzzahl können von den Kantonen St. Gallen und Thurgau angeordnet werden, wenn die ordnungsgemässe Ausübung des Laichfischfanges dies erfordert.
 
-<sup>2</sup> …[^51]
+<sup>2</sup> …[^54]
 
 ###### Art. 23 Laichfischfang auf andere Felchen
 
 <sup>1</sup> Für den Laichfischfang auf Gangfische dürfen Bodennetze für den Felchenfang (Art. 14 Abs. 1 Bst. a) verwendet werden. Abweichungen hinsichtlich der Netzzahl und der Maschenweite können von den Kantonen St. Gallen und Thurgau angeordnet werden, wenn die ordnungsgemässe Ausübung des Laichfischfanges dies erfordert.
 
-<sup>2–3</sup> …[^52]
+<sup>2–3</sup> …[^55]
 
 ###### Art. 24 Laichfischfang auf Seeforellen
 
@@ -429,9 +431,9 @@ Die durch den Sonderausschuss einzeln oder in Kombination angeordneten Massnahme
 - a. Netzzahlreduktion;
 - b. zusätzliche Schontage pro Woche;
 - c. Festlegung der Schnurlänge;
-- d.[^53] Ersatz der Schwebnetze mit mindestens 38 mm Maschenweite nach den Artikeln 10 Absatz 1 und 11 Absatz 1 durch Netze mit mindestens 40 mm oder mit mindestens 44 mm Maschenweite.
+- d.[^56] Ersatz der Schwebnetze mit mindestens 38 mm Maschenweite nach den Artikeln 10 Absatz 1 und 11 Absatz 1 durch Netze mit mindestens 40 mm oder mit mindestens 44 mm Maschenweite.
 
-<sup>4</sup> Die Massnahmen sind mit einer Geltungsdauer zu versehen; sie sind aufzuheben, sobald die Fangergebnisse auf 20 kg pro Schwebsatz und Tag abgesunken sind.[^54]
+<sup>4</sup> Die Massnahmen sind mit einer Geltungsdauer zu versehen; sie sind aufzuheben, sobald die Fangergebnisse auf 20 kg pro Schwebsatz und Tag abgesunken sind.[^57]
 
 <sup>5</sup> Das schweizerische Mitglied des Sonderausschusses teilt die beschlossenen Massnahmen unverzüglich den Kantonen St. Gallen und Thurgau mit, welche die Inhaberinnen und Inhaber der von ihnen ausgegebenen Berufsfischereipatente durch Einzelverfügung unterrichten. Den Kantonen St. Gallen und Thurgau bleiben weitere Beschränkungen vorbehalten.
 
@@ -439,7 +441,7 @@ Die durch den Sonderausschuss einzeln oder in Kombination angeordneten Massnahme
 
 ###### Art. 26 Beifänge
 
-<sup>1</sup> Als Beifänge gelten untermassige Fische, während der Schonzeit gefangene Fische sowie in Barschnetzen gefangene Felchen. Übersteigt deren Zahl jene der Fische, für die das Netz vorrangig bestimmt ist, werden solche Beifänge als erheblich bezeichnet.[^55]
+<sup>1</sup> Als Beifänge gelten untermassige Fische, während der Schonzeit gefangene Fische sowie in Barschnetzen gefangene Felchen. Übersteigt deren Zahl jene der Fische, für die das Netz vorrangig bestimmt ist, werden solche Beifänge als erheblich bezeichnet.[^58]
 
 <sup>2</sup>
 
@@ -449,56 +451,56 @@ Zur Vermeidung erheblicher Beifänge können die Kantone St. Gallen und Thurgau 
 - b. Einschränkung von Netzen mit bestimmten Maschenweiten;
 - c. sonstige geeignete Massnahmen.
 
-<sup>3</sup> Die Massnahmen nach Absatz 2 Buchstabe a sind im Falle von räumlich klar definierten Laichgebieten auch vorsorglich anwendbar (Platzverbot).[^56]
+<sup>3</sup> Die Massnahmen nach Absatz 2 Buchstabe a sind im Falle von räumlich klar definierten Laichgebieten auch vorsorglich anwendbar (Platzverbot).[^59]
 
 # 3. Kapitel: Schonbestimmungen
 
-###### Art. 27 Schonzeiten, Fangmindestmasse und andere Schonbestimmungen[^57]
+###### Art. 27 Schonzeiten, Fangmindestmasse und andere Schonbestimmungen[^60]
 
 <sup>1</sup> Für die nachgenannten Fischarten gelten folgende Schonzeiten und Fangmindestmasse:
 
 | Fischart | Schonzeit | Fangmindestmass |
 |---|---|---|
-| a.[^58] Felchen | 15. Oktober–10. Januar | – |
-| b.[^59] Aesche | 1. Februar–30. April | 35 cm |
+| a.[^61] Felchen | 15. Oktober–10. Januar | – |
+| b.[^62] Aesche | 1. Februar–30. April | 35 cm |
 | c. Forellen | 1. November–10. Januar | 50 cm |
 | d. Regenbogenforellen | – | – |
-| e.[^60] Seesaibling (Rötel) | 1. November–31. Dezember | – |
+| e.[^63] Seesaibling (Rötel) | 1. November–31. Dezember | – |
 | f. Zander | 1. April–31. Mai | 40 cm |
-| g.[^61] Barsch | 20. April–10. Mai | – |
+| g.[^64] Barsch | 20. April–10. Mai | – |
 | h. Karpfen | – | 25 cm |
 | i. Schleie | – | 20 cm |
-| j. Aal | – | 50 cm.[^62] |
+| j. Aal | – | 50 cm.[^65] |
 
 <sup>2</sup> Die Schonzeiten beginnen und enden an den angegebenen Tagen jeweils um 12.00 Uhr.
 
 <sup>3</sup> Als Fangmindestmass gilt der Abstand von der Kopfspitze bis zum Ende der zusammengelegten Schwanzflosse.
 
-<sup>4</sup> Mit Angelgeräten, Reusen und Trappnetzen gefangene untermassige oder während der Schonzeit gefangene Fische sind sofort mit aller Sorgfalt in das Wasser zurückzuversetzen.[^63]
+<sup>4</sup> Mit Angelgeräten, Reusen und Trappnetzen gefangene untermassige oder während der Schonzeit gefangene Fische sind sofort mit aller Sorgfalt in das Wasser zurückzuversetzen.[^66]
 
-<sup>5</sup> Gefangene Kaulbarsche sind anzulanden.[^64]
+<sup>5</sup> Gefangene Kaulbarsche sind anzulanden.[^67]
 
-<sup>6</sup> Gefangene laichreife Forellen sowie die Laichprodukte der während der Schonzeit gefangenen Blaufelchen und Gangfische sind der zuständigen Stelle zur Verfügung zu stellen. Diese Fische werden nach der Gewinnung der Laichprodukte zurückgegeben.[^65]
+<sup>6</sup> Gefangene laichreife Forellen sowie die Laichprodukte der während der Schonzeit gefangenen Blaufelchen und Gangfische sind der zuständigen Stelle zur Verfügung zu stellen. Diese Fische werden nach der Gewinnung der Laichprodukte zurückgegeben.[^68]
 
 <sup>7</sup> Beim Fischfang müssen geeignete Hilfsmittel zur genauen Feststellung der Fangmindestmasse mitgeführt werden.
 
-<sup>8</sup> Vom 10. Mai, 12.00 Uhr, bis 20. April, 12.00 Uhr, dürfen Personen, die mit Angelgeräten fischen, pro Tag höchstens 30 Barsche fangen. Vom 10. Mai bis zum 15. September sind gefangene Barsche mit einer Länge von mehr als 13 cm, in der übrigen Zeit alle gefangenen Barsche, anzulanden.[^66]
+<sup>8</sup> Vom 10. Mai, 12.00 Uhr, bis 20. April, 12.00 Uhr, dürfen Personen, die mit Angelgeräten fischen, pro Tag höchstens 30 Barsche fangen. Vom 10. Mai bis zum 15. September sind gefangene Barsche mit einer Länge von mehr als 13 cm, in der übrigen Zeit alle gefangenen Barsche, anzulanden.[^69]
 
-<sup>9</sup> Vom 10. Januar, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr, dürfen Personen, die mit Angelgeräten fischen, pro Tag höchstens 12 Felchen fangen. Alle gefangenen Felchen sind anzulanden.[^67]
+<sup>9</sup> Vom 10. Januar, 12.00 Uhr, bis 15. Oktober, 12.00 Uhr, dürfen Personen, die mit Angelgeräten fischen, pro Tag höchstens 12 Felchen fangen. Alle gefangenen Felchen sind anzulanden.[^70]
 
-<sup>10</sup> Vom 31. Dezember, 12.00 Uhr, bis 1. November, 12.00 Uhr, dürfen Personen, die mit Angelgeräten fischen, pro Tag höchstens 5 Seesaiblinge fangen. Alle gefangenen Seesaiblinge sind anzulanden.[^68]
+<sup>10</sup> Vom 31. Dezember, 12.00 Uhr, bis 1. November, 12.00 Uhr, dürfen Personen, die mit Angelgeräten fischen, pro Tag höchstens 5 Seesaiblinge fangen. Alle gefangenen Seesaiblinge sind anzulanden.[^71]
 
 ###### Art. 28 Schongebiete
 
 <sup>1</sup> Die Kantone St. Gallen und Thurgau können auf ihrer Halde Gebiete ausscheiden, deren Fischbestände aus fischereibiologischen Gründen geschont werden müssen. Zu diesem Zwecke kann in diesen Gebieten das Fischen während einer bestimmten Zeitdauer oder während des ganzen Jahres eingeschränkt oder untersagt werden.
 
-<sup>2</sup> Die Kantone St. Gallen und Thurgau können mit Zustimmung der Internationalen Bevollmächtigtenkonferenz Schongebiete auch auf dem Hohen See ausscheiden.[^69]
+<sup>2</sup> Die Kantone St. Gallen und Thurgau können mit Zustimmung der Internationalen Bevollmächtigtenkonferenz Schongebiete auch auf dem Hohen See ausscheiden.[^72]
 
 ###### Art. 29 Verwendung von Köderfischen
 
 <sup>1</sup> Als Köderfische dürfen nur Kaulbarsche und Weissfische verwendet werden, die aus dem Bodensee stammen und für die weder Fangmindestmass noch Schonzeit festgesetzt sind.
 
-<sup>2</sup> Es ist verboten, lebende Köderfische zu verwenden.[^70]
+<sup>2</sup> Es ist verboten, lebende Köderfische zu verwenden.[^73]
 
 # 4. Kapitel: Vollzug
 
@@ -520,9 +522,9 @@ Die beim Fischfang oder die auf oder am Bodensee mit Fanggeräten angetroffenen 
 
 ###### Art. 31 Besatz- und Fangstatistik
 
-<sup>1</sup> Die während eines Kalenderjahres durchgeführten Fischeinsätze sind, aufgeteilt nach Fischarten und Altersklassen, durch die zuständigen kantonalen Behörden bis 31. Januar des folgenden Jahres dem Bundesamt für Umwelt (BAFU)[^71] mitzuteilen.
+<sup>1</sup> Die während eines Kalenderjahres durchgeführten Fischeinsätze sind, aufgeteilt nach Fischarten und Altersklassen, durch die zuständigen kantonalen Behörden bis 31. Januar des folgenden Jahres dem Bundesamt für Umwelt (BAFU)[^74] mitzuteilen.
 
-<sup>2</sup> Berufsfischerinnen und Berufsfischer sind verpflichtet, den Fangertrag (Gesamtgewicht der nicht ausgenommenen und ungeschuppten Fische) jeweils am gleichen Tag und nach Fischart gegliedert in das dafür vorgesehene Formular einzutragen und dieses jeweils bis zum 5. Tag des folgenden Monats der zuständigen Fischereiaufsicht abzuliefern. Die zuständige Fischereiaufsicht fasst die Monatsergebnisse aus der Berufsfischerei ihres Aufsichtskreises vierteljährlich auf dem dafür vorgesehenen Formular zusammen und überweist dieses bis am 10. Tag des auf das Quartal folgenden Monats der zuständigen kantonalen Behörde. Diese leitet die vierteljährliche Fangstatistik bis am 15. Tag des auf das Quartal folgenden Monats an das BAFU weiter.[^72]
+<sup>2</sup> Berufsfischerinnen und Berufsfischer sind verpflichtet, den Fangertrag (Gesamtgewicht der nicht ausgenommenen und ungeschuppten Fische) jeweils am gleichen Tag und nach Fischart gegliedert in das dafür vorgesehene Formular einzutragen und dieses jeweils bis zum 5. Tag des folgenden Monats der zuständigen Fischereiaufsicht abzuliefern. Die zuständige Fischereiaufsicht fasst die Monatsergebnisse aus der Berufsfischerei ihres Aufsichtskreises vierteljährlich auf dem dafür vorgesehenen Formular zusammen und überweist dieses bis am 10. Tag des auf das Quartal folgenden Monats der zuständigen kantonalen Behörde. Diese leitet die vierteljährliche Fangstatistik bis am 15. Tag des auf das Quartal folgenden Monats an das BAFU weiter.[^75]
 
 <sup>3</sup> Wer mit der Angel fischt, führt eine Fangstatistik nach den Vorschriften der zuständigen kantonalen Behörde. Diese übermittelt die Zusammenstellung bis am 31. Januar dem BAFU.
 
@@ -540,7 +542,7 @@ Die beim Fischfang oder die auf oder am Bodensee mit Fanggeräten angetroffenen 
 
 Bodennetze mit einer Netzhöhe von höchstens 2 m, einer Maschenweite von 42 mm und einer Maschenzahl von 28 (vgl. Anhang), welche vor dem 26. Juni 1996 plombiert wurden, dürfen weiter verwendet werden.
 
-###### Art. 33a[^73]
+###### Art. 33a[^76]
 
 ###### Art. 34 Inkrafttreten
 
@@ -597,68 +599,71 @@ Anhang
 [^6]: Eingefügt durch Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
 [^7]: Eingefügt durch Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
 [^8]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^9]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^10]: Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^9]: Fassung gemäss Ziff. I der V des UVEK vom 8. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 711).
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
 [^11]: Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^12]: Eingefügt durch Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
-[^13]: Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3581).
+[^12]: Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^13]: Eingefügt durch Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
 [^14]: Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3581).
 [^15]: Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3581).
-[^16]: Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5507).
-[^17]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6403).
-[^18]: Fassung gemäss Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
-[^19]: Eingefügt durch Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^20]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
-[^21]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
-[^22]: Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2675).
-[^23]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^24]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^25]: Fassung gemäss Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
-[^26]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
-[^27]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Aufgehoben durch Ziff. I der V des UVEK vom 30. Aug. 2002, mit Wirkung seit 1. Sept. 2002 (AS 2002 3952).
-[^28]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^29]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
-[^30]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^31]: Fassung gemäss Ziff. I der V des UVEK vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 741).
-[^32]: Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
-[^33]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^34]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
-[^35]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
-[^36]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^37]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^38]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^39]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^16]: Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3581).
+[^17]: Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5507).
+[^18]: Ausdruck gemäss Ziff. I der V des UVEK vom 8. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 711). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^19]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6403).
+[^20]: Fassung gemäss Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
+[^21]: Fassung gemäss Ziff. I der V des UVEK vom 8. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 711).
+[^22]: Eingefügt durch Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^23]: Fassung gemäss Ziff. I der V des UVEK vom 8. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 711).
+[^24]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
+[^25]: Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2675).
+[^26]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^27]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^28]: Fassung gemäss Ziff. I der V des UVEK vom 27. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7621).
+[^29]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
+[^30]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Aufgehoben durch Ziff. I der V des UVEK vom 30. Aug. 2002, mit Wirkung seit 1. Sept. 2002 (AS 2002 3952).
+[^31]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^32]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
+[^33]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^34]: Fassung gemäss Ziff. I der V des UVEK vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 741).
+[^35]: Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
+[^36]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^37]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
+[^38]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
+[^39]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
 [^40]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^41]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^42]: Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1217).
+[^41]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^42]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
 [^43]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^44]: Eingefügt durch Ziff. I der V des UVEK vom 1. Dez. 2009 (AS 2009 6859). Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
-[^45]: Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015, soweit diese Regelung das Setzen von Netzen auf der Halde betrifft bis zum 31. Dez. 2015 (AS 2015 1217).
-[^46]: Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6343).
-[^47]: Eingefügt durch Ziff. I der V des UVEK vom 1. Dez. 2009 (AS 2009 6859). Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6343).
-[^48]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
-[^49]: Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999, in Kraft seit 15. Sept. 1999 (AS 1999 2221).
-[^50]: Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
-[^51]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2013 (AS 2013 53).
-[^52]: Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5507).
-[^53]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6403).
-[^54]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
-[^55]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^56]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 53).
-[^57]: Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 10. Jan. 2008 (AS 2008 11).
+[^44]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^45]: Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1217).
+[^46]: Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^47]: Eingefügt durch Ziff. I der V des UVEK vom 1. Dez. 2009 (AS 2009 6859). Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6343).
+[^48]: Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015, soweit diese Regelung das Setzen von Netzen auf der Halde betrifft bis zum 31. Dez. 2015 (AS 2015 1217).
+[^49]: Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6343).
+[^50]: Eingefügt durch Ziff. I der V des UVEK vom 1. Dez. 2009 (AS 2009 6859). Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6343).
+[^51]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
+[^52]: Fassung gemäss Ziff. I der V des UVEK vom 30. Aug. 1999, in Kraft seit 15. Sept. 1999 (AS 1999 2221).
+[^53]: Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
+[^54]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2013 (AS 2013 53).
+[^55]: Aufgehoben durch Ziff. I der V des UVEK vom 28. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5507).
+[^56]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6403).
+[^57]: Fassung gemäss Ziff. I der V des UVEK vom 6. Dez. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5377).
 [^58]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^59]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^60]: Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
-[^61]: Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1217).
-[^62]: Fassung gemäss Ziff. I der V des UVEK vom 1. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6859).
-[^63]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^64]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^65]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6403).
-[^66]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
-[^67]: Eingefügt durch Ziff. I der V des UVEK vom 17. April 2015 (AS 2015 1217). Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
-[^68]: Eingefügt durch Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
-[^69]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999, in Kraft seit 15. Sept. 1999 (AS 1999 2221).
-[^70]: Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2003 (AS 2001 3581).
-[^71]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^72]: Fassung gemäss Ziff. I der V des UVEK vom 1. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6859).
-[^73]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Aufgehoben durch Ziff. I der V des UVEK vom 21. Febr. 2017, mit Wirkung seit 15. März 2017 (AS 2017 693).
+[^59]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 53).
+[^60]: Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2007, in Kraft seit 10. Jan. 2008 (AS 2008 11).
+[^61]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^62]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^63]: Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
+[^64]: Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1217).
+[^65]: Fassung gemäss Ziff. I der V des UVEK vom 1. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6859).
+[^66]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^67]: Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^68]: Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6403).
+[^69]: Fassung gemäss Ziff. I der V des UVEK vom 26. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4707).
+[^70]: Eingefügt durch Ziff. I der V des UVEK vom 17. April 2015 (AS 2015 1217). Fassung gemäss Ziff. I der V des UVEK vom 21. Febr. 2017, in Kraft seit 15. März 2017 (AS 2017 693).
+[^71]: Eingefügt durch Ziff. I der V des UVEK vom 25. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4271).
+[^72]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999, in Kraft seit 15. Sept. 1999 (AS 1999 2221).
+[^73]: Fassung gemäss Ziff. I der V des UVEK vom 15. Okt. 2001, in Kraft seit 1. Jan. 2003 (AS 2001 3581).
+[^74]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^75]: Fassung gemäss Ziff. I der V des UVEK vom 1. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6859).
+[^76]: Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999 (AS 1999 2221). Aufgehoben durch Ziff. I der V des UVEK vom 21. Febr. 2017, mit Wirkung seit 15. März 2017 (AS 2017 693).
