@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221149/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. Juli 2022)
+vom 4. Juni 2002 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -413,22 +413,20 @@ Bau- und Raumentwicklungsdepartement
 
 Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende Aufgabenbereiche zugeteilt:
 a. * Departementssekretariat:
-b. * Hoch- und Tiefbauamt:
-1. * Immobilien- und Raumbewirtschaftung,
-2. * Hochbauprojekte,
-3. * Energie und Klima,
-3a. * Nutzung der Gewässer,
+b. * Tiefbauamt:
+1.–3a. *
+…
 4.
 Bergregal,
 5. * Kantonsstrassen und kantonale Velowege,
+5a. * Nationalstrassen,
+6. * Strassenbeiträge (aus Mineralöl- und Verkehrssteuern),
+7. * …
 1
 
 9
 
 133.111
-5a. * Nationalstrassen,
-6. * Strassenbeiträge (aus Mineralöl- und Verkehrssteuern),
-7. * …
 c. * Amt für Wald und Landschaft:
 1. * Wald,
 2.–6. *
@@ -436,10 +434,12 @@ c. * Amt für Wald und Landschaft:
 7. * Natur- und Landschaftsschutz,
 8. * Wildtiere und Jagd,
 9. * Naturgefahren,
-10. * Wasserbau,
+10. * Wasserbau, Gewässerunterhalt, Inanspruchnahme von
+Gewässern und Materialentnahmen sowie Nutzung der
+Gewässer zu Trink- und Gebrauchszwecken,
 11.–17. *
 …
-d. * Amt für Raumentwicklung und Verkehr:
+d. * Amt für Raumentwicklung und Energie:
 1.
 Bau- und Planungsrecht (eingeschlossen Genehmigung von
 Bau- und Erschliessungsreglementen),
@@ -451,7 +451,14 @@ der kantonalen Velowege,
 4a. * Öffentlicher Verkehr,
 5. * Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt,
 6. * Telekommunikationsanlagen,
-7. * Baukoordination.
+7. * Energie und Klima (eingeschlossen Ausnützung der Wasserkraft);
+e. * Hochbauamt:
+1.
+Baukoordination,
+2.
+Gebäudebewirtschaftung,
+3.
+Hochbauprojekte.
 Dem Bau- und Raumentwicklungsdepartement ist zugewiesen: *
 a.
 Elektrizitätswerk Obwalden.
@@ -542,15 +549,18 @@ seit 1. Januar 2014 (OGS 2013, 28),
 2020, in Kraft seit 1.1.2021 (OGS 2021, 2),
 - AB über das Interne Kontrollsystem IKS vom 21. September 2021, in
 Kraft seit 1. Oktober 2021 (OGS 2021, 31),
-- Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20)
+- Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20),
+- Nachtrag vom 8. November 2022, in Kraft seit 1. Januar 2023 (OGS
+2022, 25)
 
 13
 
 133.111
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -702,6 +712,14 @@ OGS 2008, 49
 
 01.07.2008
 
+geändert
+
+OGS 2008, 49
+
+10.06.2008
+
+01.07.2008
+
 Erlass
 Art. 3 Abs. 1, c.
 Art. 3 Abs. 1, d.
@@ -739,30 +757,25 @@ Art. 1 Abs. 1,
 a., 5.
 Art. 1 Abs. 1,
 d., 4.
+Art. 2 Abs. 1,
+a., 2.
 
-geändert
+eingefügt
 
 OGS 2008, 49
 
 14
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
 Änderung
 
 Fundstelle
-
-10.06.2008
-
-01.07.2008
-
-eingefügt
-
-OGS 2008, 49
 
 10.06.2008
 
@@ -913,11 +926,21 @@ OGS 2008, 49
 OGS 2008, 49
 
 10.06.2008
+10.06.2008
 
 01.07.2008
+01.07.2008
 
-Art. 2 Abs. 1,
-a., 2.
+geändert
+aufgehoben
+
+OGS 2008, 49
+OGS 2008, 49
+
+12.08.2008
+
+01.11.2008
+
 Art. 2 Abs. 1,
 b., 1.
 Art. 2 Abs. 1,
@@ -956,16 +979,20 @@ Art. 4 Abs. 2, b.
 Art. 5 Abs. 1,
 b., 1.
 Art. 6 Abs. 1, a.
+Art. 6 Abs. 1,
+c., 14.
+Art. 1 Abs. 2
 
-geändert
+eingefügt
 
-OGS 2008, 49
+OGS 2008, 74
 
 15
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -973,24 +1000,12 @@ Element
 
 Fundstelle
 
-10.06.2008
-
-01.07.2008
-
-aufgehoben
-
-OGS 2008, 49
-
-12.08.2008
 12.08.2008
 
 01.11.2008
-01.11.2008
 
-eingefügt
 geändert
 
-OGS 2008, 74
 OGS 2008, 74
 
 02.12.2008
@@ -1134,12 +1149,13 @@ eingefügt
 OGS 2010, 86
 
 06.12.2010
+06.12.2010
+06.12.2010
 
 01.01.2011
+01.01.2011
+01.01.2011
 
-Art. 6 Abs. 1,
-c., 14.
-Art. 1 Abs. 2
 Art. 3 Abs. 1,
 b., 5.
 Art. 3 Abs. 1,
@@ -1178,16 +1194,24 @@ b., 13.
 Art. 3 Abs. 1,
 b., 16.
 Art. 3 Abs. 1, g.
+Art. 3 Abs. 2, a.
+Art. 3 Abs. 2,
+c., 3.
 
 eingefügt
+aufgehoben
+eingefügt
 
+OGS 2010, 86
+OGS 2010, 86
 OGS 2010, 86
 
 16
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -1195,18 +1219,6 @@ Element
 
 Fundstelle
 
-06.12.2010
-06.12.2010
-
-01.01.2011
-01.01.2011
-
-aufgehoben
-eingefügt
-
-OGS 2010, 86
-OGS 2010, 86
-
 14.12.2010
 
 01.01.2011
@@ -1351,9 +1363,22 @@ OGS 2010, 96
 
 01.01.2011
 
-Art. 3 Abs. 2, a.
-Art. 3 Abs. 2,
-c., 3.
+geändert
+
+OGS 2010, 96
+
+14.12.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 96
+
+31.01.2012
+
+01.04.2012
+
 Art. 2 Abs. 1,
 a., 1.
 Art. 2 Abs. 1,
@@ -1391,38 +1416,27 @@ Art. 6 Abs. 1,
 d., 5.
 Art. 6 Abs. 1,
 d., 6.
+Art. 6 Abs. 1,
+d., 7.
+Art. 2 Abs. 1,
+c., 9.
 
 geändert
 
-OGS 2010, 96
+OGS 2012, 8
 
 17
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
 Änderung
 
 Fundstelle
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 96
-
-31.01.2012
-
-01.04.2012
-
-geändert
-
-OGS 2012, 8
 
 31.01.2012
 
@@ -1564,10 +1578,30 @@ OGS 2020, 2
 
 01.03.2020
 
-Art. 6 Abs. 1,
-d., 7.
-Art. 2 Abs. 1,
-c., 9.
+geändert
+
+OGS 2020, 2
+
+01.03.2020
+
+01.03.2020
+
+eingefügt
+
+OGS 2020, 2
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2021, 2
+
+22.12.2020
+
+01.01.2021
+
 Art. 3 Abs. 1,
 b., 8.
 Art. 2 Abs. 1,
@@ -1604,46 +1638,29 @@ Art. 1 Abs. 1,
 a., 7.
 Art. 1 Abs. 1,
 c., 3.
+Art. 1 Abs. 1,
+c., 4.
+Art. 4 Abs. 1,
+c., 5.
+Art. 4 Abs. 1,
+c., 13.
 
 geändert
 
-OGS 2020, 2
+OGS 2021, 2
 
 18
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
 Änderung
 
 Fundstelle
-
-01.03.2020
-
-01.03.2020
-
-eingefügt
-
-OGS 2020, 2
-
-22.12.2020
-
-01.01.2021
-
-geändert
-
-OGS 2021, 2
-
-22.12.2020
-
-01.01.2021
-
-geändert
-
-OGS 2021, 2
 
 21.09.2021
 
@@ -1771,12 +1788,44 @@ OGS 2022, 20
 01.07.2022
 01.07.2022
 
-Art. 1 Abs. 1,
-c., 4.
-Art. 4 Abs. 1,
-c., 5.
-Art. 4 Abs. 1,
-c., 13.
+eingefügt
+Titel geändert
+geändert
+geändert
+
+OGS 2022, 20
+OGS 2022, 20
+OGS 2022, 20
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
 Art. 2 Abs. 1,
 c., 1a.
 Art. 1 Abs. 1
@@ -1811,60 +1860,31 @@ Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1,
 b., 15.
+Art. 3 Abs. 1,
+c., 1.
+Art. 3 Abs. 1,
+c., 2.
+Art. 3 Abs. 1,
+c., 3.
+Art. 3 Abs. 1,
+e1.
 
 eingefügt
-Titel geändert
-geändert
-geändert
 
-OGS 2022, 20
-OGS 2022, 20
-OGS 2022, 20
 OGS 2022, 20
 
 19
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
 Änderung
 
 Fundstelle
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
 
 21.06.2022
 
@@ -1990,14 +2010,46 @@ OGS 2022, 20
 
 01.07.2022
 
-Art. 3 Abs. 1,
-c., 1.
-Art. 3 Abs. 1,
-c., 2.
-Art. 3 Abs. 1,
-c., 3.
-Art. 3 Abs. 1,
-e1.
+eingefügt
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
 Art. 3 Abs. 1, f.,
 2.
 Art. 3 Abs. 1, f.,
@@ -2030,16 +2082,27 @@ Art. 4 Abs. 1,
 b., 9a.
 Art. 4 Abs. 1,
 b., 9b.
+Art. 4 Abs. 1,
+b., 10.
+Art. 4 Abs. 1,
+b., 11.
+Art. 4 Abs. 1,
+b., 12.
+Art. 4 Abs. 1,
+b., 13.
+Art. 4 Abs. 1,
+c., 3.
 
-eingefügt
+geändert
 
 OGS 2022, 20
 
 20
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -2059,46 +2122,6 @@ OGS 2022, 20
 
 01.07.2022
 
-aufgehoben
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
 geändert
 
 OGS 2022, 20
@@ -2207,16 +2230,46 @@ OGS 2022, 20
 
 01.07.2022
 
-Art. 4 Abs. 1,
-b., 10.
-Art. 4 Abs. 1,
-b., 11.
-Art. 4 Abs. 1,
-b., 12.
-Art. 4 Abs. 1,
-b., 13.
-Art. 4 Abs. 1,
-c., 3.
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
 Art. 4 Abs. 1,
 c., 13.
 Art. 4 Abs. 1,
@@ -2248,16 +2301,27 @@ Art. 5 Abs. 1,
 b., 1.
 Art. 5 Abs. 1,
 b., 2.
+Art. 5 Abs. 1,
+b., 5.
+Art. 5 Abs. 1,
+b., 6.
+Art. 5 Abs. 1,
+b., 8.
+Art. 5 Abs. 1,
+b., 9.
+Art. 5 Abs. 1,
+c., 1a.
 
-geändert
+eingefügt
 
 OGS 2022, 20
 
 21
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -2277,46 +2341,6 @@ OGS 2022, 20
 
 01.07.2022
 
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
 eingefügt
 
 OGS 2022, 20
@@ -2425,16 +2449,46 @@ OGS 2022, 20
 
 01.07.2022
 
-Art. 5 Abs. 1,
-b., 5.
-Art. 5 Abs. 1,
-b., 6.
-Art. 5 Abs. 1,
-b., 8.
-Art. 5 Abs. 1,
-b., 9.
-Art. 5 Abs. 1,
-c., 1a.
+aufgehoben
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
 Art. 5 Abs. 1,
 c., 2.
 Art. 5 Abs. 1,
@@ -2466,62 +2520,33 @@ Art. 6 Abs. 1,
 c., 1.
 Art. 6 Abs. 1,
 c., 2.
+Art. 6 Abs. 1,
+c., 3.
+Art. 6 Abs. 1,
+c., 4.
+Art. 6 Abs. 1,
+c., 5.
+Art. 6 Abs. 1,
+c., 6.
+Art. 6 Abs. 1,
+c., 7.
 
-aufgehoben
+geändert
 
 OGS 2022, 20
 
 22
 
 133.111
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Element
 
 Änderung
 
 Fundstelle
-
-21.06.2022
-
-01.07.2022
-
-aufgehoben
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-aufgehoben
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-aufgehoben
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-aufgehoben
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
 
 21.06.2022
 
@@ -2588,19 +2613,69 @@ geändert
 OGS 2022, 20
 
 21.06.2022
+08.11.2022
+08.11.2022
 
 01.07.2022
+01.01.2023
+01.01.2023
 
-Art. 6 Abs. 1,
-c., 3.
-Art. 6 Abs. 1,
-c., 4.
-Art. 6 Abs. 1,
-c., 5.
-Art. 6 Abs. 1,
-c., 6.
-Art. 6 Abs. 1,
-c., 7.
+eingefügt
+geändert
+aufgehoben
+
+OGS 2022, 20
+OGS 2022, 25
+OGS 2022, 25
+
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
+
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
+
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
+
+08.11.2022
+
+01.01.2023
+
+geändert
+
+OGS 2022, 25
+
+08.11.2022
+08.11.2022
+
+01.01.2023
+01.01.2023
+
+geändert
+geändert
+
+OGS 2022, 25
+OGS 2022, 25
+
+08.11.2022
+
+01.01.2023
+
 Art. 6 Abs. 1,
 c., 8.
 Art. 6 Abs. 1,
@@ -2618,10 +2693,25 @@ d., 4a.
 Art. 6 Abs. 1,
 d., 5.
 Art. 6 Abs. 2
+Art. 6 Abs. 1, b.
+Art. 6 Abs. 1,
+b., 1.
+Art. 6 Abs. 1,
+b., 2.
+Art. 6 Abs. 1,
+b., 3.
+Art. 6 Abs. 1,
+b., 3a.
+Art. 6 Abs. 1,
+c., 10.
+Art. 6 Abs. 1, d.
+Art. 6 Abs. 1,
+d., 7.
+Art. 6 Abs. 1, e.
 
 eingefügt
 
-OGS 2022, 20
+OGS 2022, 25
 
 23
 
@@ -2630,8 +2720,9 @@ OGS 2022, 20
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -2833,8 +2924,9 @@ OGS 2008, 49
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -2880,6 +2972,8 @@ Art. 3
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1,
+a., 1.
 
 10.06.2008
 
@@ -3026,39 +3120,42 @@ OGS 2022, 20
 21.06.2022
 10.06.2008
 21.06.2022
+10.06.2008
 
 01.07.2022
 01.07.2008
 01.07.2022
 01.07.2008
 01.07.2022
+01.07.2008
 
 eingefügt
 Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
 
 OGS 2022, 20
 OGS 2008, 49
 OGS 2022, 20
 OGS 2008, 49
 OGS 2022, 20
+OGS 2008, 49
 
 25
 
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Art. 3 Abs. 1,
-a., 1.
 Art. 3 Abs. 1,
 a., 1.
 Art. 3 Abs. 1, b.
@@ -3097,14 +3194,10 @@ Art. 3 Abs. 1,
 c., 2.
 Art. 3 Abs. 1,
 c., 2.
-
-10.06.2008
-
-01.07.2008
-
-geändert
-
-OGS 2008, 49
+Art. 3 Abs. 1,
+c., 2.
+Art. 3 Abs. 1,
+c., 3.
 
 11.08.2009
 
@@ -3258,22 +3351,35 @@ geändert
 
 OGS 2008, 103
 
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+25.10.2016
+
+01.11.2016
+
+eingefügt
+
+OGS 2016, 56
+
 26
 
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Art. 3 Abs. 1,
-c., 2.
-Art. 3 Abs. 1,
-c., 3.
 Art. 3 Abs. 1,
 c., 3.
 Art. 3 Abs. 1, d.
@@ -3311,22 +3417,10 @@ Art. 3 Abs. 2
 Art. 3 Abs. 2, a.
 Art. 3 Abs. 2, b.
 Art. 3 Abs. 2, c.
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-25.10.2016
-
-01.11.2016
-
-eingefügt
-
-OGS 2016, 56
+Art. 3 Abs. 2, c.
+Art. 3 Abs. 2,
+c., 3.
+Art. 4
 
 21.06.2022
 
@@ -3461,40 +3555,54 @@ OGS 2022, 20
 06.12.2010
 10.06.2008
 10.06.2008
+21.06.2022
+06.12.2010
 
 01.07.2008
 01.07.2022
 01.01.2011
 01.07.2008
 01.07.2008
+01.07.2022
+01.01.2011
 
 geändert
 geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 
 OGS 2008, 49
 OGS 2022, 20
 OGS 2010, 86
 OGS 2008, 49
 OGS 2008, 49
+OGS 2022, 20
+OGS 2010, 86
+
+21.09.2004
+
+01.01.2005
+
+totalrevidiert
+
+OGS 2004, 57
+
 27
 
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Art. 3 Abs. 2, c.
-Art. 3 Abs. 2,
-c., 3.
-Art. 4
 Art. 4 Abs. 1,
 a., 1.
 Art. 4 Abs. 1,
@@ -3531,29 +3639,19 @@ Art. 4 Abs. 1,
 b., 9.
 Art. 4 Abs. 1,
 b., 9.
+Art. 4 Abs. 1,
+b., 9a.
+Art. 4 Abs. 1,
+b., 9b.
+Art. 4 Abs. 1,
+b., 10.
 
 21.06.2022
-06.12.2010
 
 01.07.2022
-01.01.2011
 
 geändert
-eingefügt
 
-OGS 2022, 20
-OGS 2010, 86
-
-21.09.2004
-21.06.2022
-
-01.01.2005
-01.07.2022
-
-totalrevidiert
-geändert
-
-OGS 2004, 57
 OGS 2022, 20
 
 21.06.2022
@@ -3692,24 +3790,43 @@ geändert
 
 OGS 2022, 20
 
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+OGS 2022, 20
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+OGS 2022, 20
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+OGS 2005, 70
+
 28
 
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Art. 4 Abs. 1,
-b., 9a.
-Art. 4 Abs. 1,
-b., 9b.
-Art. 4 Abs. 1,
-b., 10.
 Art. 4 Abs. 1,
 b., 10.
 Art. 4 Abs. 1,
@@ -3744,30 +3861,14 @@ Art. 4 Abs. 1,
 c., 14.
 Art. 4 Abs. 1,
 c., 14.
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
-
-18.10.2005
-
-01.01.2006
-
-eingefügt
-
-OGS 2005, 70
+Art. 4 Abs. 1,
+d., 1.
+Art. 4 Abs. 1,
+d., 2.
+Art. 4 Abs. 1,
+d., 2.
+Art. 4 Abs. 1,
+d., 3.
 
 21.06.2022
 
@@ -3905,26 +4006,51 @@ geändert
 
 OGS 2022, 20
 
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+10.06.2008
+
+01.07.2008
+
+geändert
+
+OGS 2008, 49
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+OGS 2022, 20
+
+10.06.2008
+
+01.07.2008
+
+geändert
+
+OGS 2008, 49
+
 29
 
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Art. 4 Abs. 1,
-d., 1.
-Art. 4 Abs. 1,
-d., 2.
-Art. 4 Abs. 1,
-d., 2.
-Art. 4 Abs. 1,
-d., 3.
 Art. 4 Abs. 1,
 d., 3.
 Art. 4 Abs. 1,
@@ -3957,38 +4083,16 @@ Art. 5 Abs. 1,
 b., 1.
 Art. 5 Abs. 1,
 b., 1.
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-10.06.2008
-
-01.07.2008
-
-geändert
-
-OGS 2008, 49
-
-21.06.2022
-
-01.07.2022
-
-geändert
-
-OGS 2022, 20
-
-10.06.2008
-
-01.07.2008
-
-geändert
-
-OGS 2008, 49
+Art. 5 Abs. 1,
+b., 2.
+Art. 5 Abs. 1,
+b., 5.
+Art. 5 Abs. 1,
+b., 6.
+Art. 5 Abs. 1,
+b., 8.
+Art. 5 Abs. 1,
+b., 9.
 
 21.06.2022
 
@@ -4118,60 +4222,6 @@ geändert
 
 OGS 2022, 20
 
-30
-
-133.111
-Element
-
-Beschlussda- Inkrafttreten
-tum
-
-Änderung
-
-Fundstelle
-
-Art. 5 Abs. 1,
-b., 2.
-Art. 5 Abs. 1,
-b., 5.
-Art. 5 Abs. 1,
-b., 6.
-Art. 5 Abs. 1,
-b., 8.
-Art. 5 Abs. 1,
-b., 9.
-Art. 5 Abs. 1, c.
-Art. 5 Abs. 1,
-c., 1a.
-Art. 5 Abs. 1,
-c., 2.
-Art. 5 Abs. 1,
-c., 2a.
-Art. 5 Abs. 1,
-c., 3a.
-Art. 5 Abs. 1,
-c., 3b.
-Art. 5 Abs. 1, d.
-Art. 5 Abs. 1,
-d., 3.
-Art. 5 Abs. 1,
-d., 5.
-Art. 5 Abs. 1, e.
-Art. 6
-Art. 6 Abs. 1, a.
-Art. 6 Abs. 1, a.
-Art. 6 Abs. 1,
-a., 1.
-Art. 6 Abs. 1,
-a., 2.
-Art. 6 Abs. 1, b.
-Art. 6 Abs. 1,
-b., 1.
-Art. 6 Abs. 1,
-b., 2.
-Art. 6 Abs. 1,
-b., 3.
-
 21.06.2022
 
 01.07.2022
@@ -4211,6 +4261,62 @@ OGS 2022, 20
 eingefügt
 
 OGS 2022, 20
+
+30
+
+133.111
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 5 Abs. 1, c.
+Art. 5 Abs. 1,
+c., 1a.
+Art. 5 Abs. 1,
+c., 2.
+Art. 5 Abs. 1,
+c., 2a.
+Art. 5 Abs. 1,
+c., 3a.
+Art. 5 Abs. 1,
+c., 3b.
+Art. 5 Abs. 1, d.
+Art. 5 Abs. 1,
+d., 3.
+Art. 5 Abs. 1,
+d., 5.
+Art. 5 Abs. 1, e.
+Art. 6
+Art. 6 Abs. 1, a.
+Art. 6 Abs. 1, a.
+Art. 6 Abs. 1,
+a., 1.
+Art. 6 Abs. 1,
+a., 2.
+Art. 6 Abs. 1, b.
+Art. 6 Abs. 1, b.
+Art. 6 Abs. 1,
+b., 1.
+Art. 6 Abs. 1,
+b., 1.
+Art. 6 Abs. 1,
+b., 2.
+Art. 6 Abs. 1,
+b., 2.
+Art. 6 Abs. 1,
+b., 3.
+Art. 6 Abs. 1,
+b., 3.
+Art. 6 Abs. 1,
+b., 3a.
+Art. 6 Abs. 1,
+b., 3a.
 
 09.02.2010
 21.06.2022
@@ -4309,16 +4415,28 @@ aufgehoben
 OGS 2009, 48
 
 21.06.2022
+08.11.2022
 21.06.2022
 
 01.07.2022
+01.01.2023
 01.07.2022
 
 geändert
 geändert
+geändert
 
 OGS 2022, 20
+OGS 2022, 25
 OGS 2022, 20
+
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
 
 21.06.2022
 
@@ -4328,6 +4446,14 @@ geändert
 
 OGS 2022, 20
 
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
+
 21.06.2022
 
 01.07.2022
@@ -4335,21 +4461,44 @@ OGS 2022, 20
 geändert
 
 OGS 2022, 20
+
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+OGS 2022, 20
+
+08.11.2022
+
+01.01.2023
+
+aufgehoben
+
+OGS 2022, 25
 
 31
 
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Art. 6 Abs. 1,
-b., 3a.
 Art. 6 Abs. 1,
 b., 5.
 Art. 6 Abs. 1,
@@ -4382,6 +4531,8 @@ c., 9.
 Art. 6 Abs. 1,
 c., 10.
 Art. 6 Abs. 1,
+c., 10.
+Art. 6 Abs. 1,
 c., 11.
 Art. 6 Abs. 1,
 c., 12.
@@ -4389,14 +4540,6 @@ Art. 6 Abs. 1,
 c., 13.
 Art. 6 Abs. 1,
 c., 14.
-
-21.06.2022
-
-01.07.2022
-
-eingefügt
-
-OGS 2022, 20
 
 14.12.2010
 
@@ -4521,6 +4664,14 @@ OGS 2022, 20
 geändert
 
 OGS 2022, 20
+
+08.11.2022
+
+01.01.2023
+
+geändert
+
+OGS 2022, 25
 
 21.06.2022
 
@@ -4559,8 +4710,9 @@ OGS 2008, 49
 133.111
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -4572,6 +4724,7 @@ Art. 6 Abs. 1,
 c., 16.
 Art. 6 Abs. 1,
 c., 17.
+Art. 6 Abs. 1, d.
 Art. 6 Abs. 1, d.
 Art. 6 Abs. 1,
 d., 3.
@@ -4591,6 +4744,9 @@ Art. 6 Abs. 1,
 d., 6.
 Art. 6 Abs. 1,
 d., 7.
+Art. 6 Abs. 1,
+d., 7.
+Art. 6 Abs. 1, e.
 Art. 6 Abs. 2
 
 20.10.2009
@@ -4618,15 +4774,19 @@ aufgehoben
 OGS 2009, 48
 
 20.10.2009
+08.11.2022
 14.12.2010
 
 01.12.2009
+01.01.2023
 01.01.2011
 
 eingefügt
+geändert
 geändert
 
 OGS 2009, 48
+OGS 2022, 25
 OGS 2010, 96
 
 21.06.2022
@@ -4693,12 +4853,24 @@ geändert
 
 OGS 2010, 96
 
+08.11.2022
+
+01.01.2023
+
+geändert
+
+OGS 2022, 25
+
+08.11.2022
 21.06.2022
 
+01.01.2023
 01.07.2022
 
 eingefügt
+eingefügt
 
+OGS 2022, 25
 OGS 2022, 20
 
 33
