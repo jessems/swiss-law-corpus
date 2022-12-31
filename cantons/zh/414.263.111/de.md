@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.111"
 title: "Besondere Studienordnung für den Bachelor of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/414.263.111-101.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.111-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23622"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -373,10 +373,10 @@ Studienort ist grundsätzlich die ZHdK. Die Projektarbeiten sind in den Räumen 
 
 <sup>1</sup> Das Bachelordiplom wird verliehen, wenn 180 ECTS-Punkte nachgewiesen werden können und die Diplomprüfungen und die Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
 
-<sup>2</sup> Der Bachelorstudiengang wird je nach gewähltem Bereich mit folgendem Titel abgeschlossen:
+<sup>2</sup> Der Bachelorstudiengang wird je nach gewähltem Bereich mit folgendem Titel abgeschlossen:[^4]
 
-- a. «Bachelor of Arts ZFH in Film»,
-- b. «Bachelor of Arts ZFH in Film, Praxisfeld Production Design».
+- a. «Bachelor of Arts ZHdK in Film»,
+- b. «Bachelor of Arts ZHdK in Film, Praxisfeld Production Design».
 
 # H. Produktion
 
@@ -402,4 +402,5 @@ Diese Studienordnung ersetzt die Besondere Studienordnung für den Bachelor of A
 
 [^1]: OS 73, 205; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 [^2]: Inkrafttreten: 1. August 2018.
-[^3]: LS 414.262.
+[^3]: Obsolet.
+[^4]: Fassung gemäss B vom 24. August 2022 (OS 77, 573; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
