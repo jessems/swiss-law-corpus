@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.430"
 title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211549/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel für die elektrische
 Energie
 1)
 
-Vom 4. Juli 2011 (Stand 1. Januar 2022)
+Vom 4. Juli 2011 (Stand 1. Januar 2023)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -28,8 +28,8 @@ I. Allgemeines
 
 Geltungsbereich
 
-Dieser Gebührentarif regelt die Belieferung der Endverbraucherinnen und Endverbraucher durch die
-IWB mit elektrischer Energie.
+Dieser Gebührentarif regelt die Belieferung der Endverbrauchenden durch die IWB mit elektrischer
+Energie. 3)
 1
 
 § 2
@@ -37,7 +37,7 @@ IWB mit elektrischer Energie.
 Grundsätze der Tarifgestaltung
 
 Die Tarife für den Bezug von elektrischer Energie beinhalten keine Netznutzungsentgelte. Die Tarife
-für die Netznutzung sind in den Gebührentarifen betreffend Netznutzungsentgelte geregelt.
+für die Netznutzung sind im Gebührentarif der IWB Industrielle Werke Basel betreffend den Anschluss und die Nutzung des Netzes für elektrische Energie vom 4. Juli 2011 geregelt. 4)
 2
 Die Tarife für den Bezug elektrischer Energie bestehen entweder aus Einfachtarifen in Rp./kWh oder
 aus nach Zeiten differenzierten Doppeltarifen (Normal- und Spartarif) in Rp./kWh.
@@ -67,16 +67,22 @@ A. Grundversorgung
 
 Anwendung
 
-In der Grundversorgung werden feste Endverbraucherinnen und feste Endverbraucher im Sinne Art.
-6 des Bundesgesetzes betreffend Stromversorgung sowie freie Endverbraucherinnen und freie Endverbraucher, die gemäss Art. 13 Abs. 1 des Bundesgesetzes betreffend Stromversorgung keinen Gebrauch
-von ihrem Netzzugang machen, mit elektrischer Energie versorgt.
+In der Grundversorgung werden feste Endverbrauchende im Sinne von Art. 6 des Bundesgesetzes
+über die Stromversorgung (Stromversorgungsgesetz, StromVG) vom 23. März 2007 sowie freie Endverbrauchende, die gemäss Art. 13 Abs. 1 StromVG keinen Gebrauch von ihrem Netzzugang machen,
+mit elektrischer Energie versorgt. 5)
 1
 
 1)
 2)
+3)
+4)
+5)
 
 Vom Regierungsrat genehmigt am 30. 8. 2011.
 SG 772.300.
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
 
 1
 
@@ -88,14 +94,15 @@ Elektrische Energie: Gebührentarif
 
 Produkte und Segmentzuteilung
 
-Die IWB bieten ihren Endverbraucherinnen und Endverbrauchern die elektrische Energie in unterschiedlicher ökologischer Qualität an. Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
+Die IWB bietet ihren Endverbrauchenden die elektrische Energie in unterschiedlicher ökologischer
+Qualität an. Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen. 6)
 2
-Machen die Endverbraucherinnen und Endverbraucher von der Wahlmöglichkeit keinen Gebrauch,
-erhalten sie das Produkt Vollversorgung IWB Strom. 3)
+Machen die Endverbrauchenden von der Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt
+Vollversorgung IWB Strom. 7)
 3
-… 4)
+… 8)
 4
-Segmentkriterien IWB Strom: 5)
+Segmentkriterien IWB Strom: 9)
 1
 
 Segmentnamen Kriterium
@@ -125,7 +132,7 @@ Jahresverbrauch pro Verbrauchsstätte: ≥10 GWh
 
 switch
 
-Elektrischer Energietarif für unterbrechbare Stromlieferungen für fest angeschlossene Verbraucher Jahresverbrauch pro Verbrauchsstätte: 0 MWh bis <100 MWh 6)
+Elektrischer Energietarif für unterbrechbare Stromlieferungen für fest angeschlossene Verbraucher Jahresverbrauch pro Verbrauchsstätte: 0 MWh bis <100 MWh 10)
 
 Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen
 Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate
@@ -140,27 +147,29 @@ und fehlender Übereinstimmung mit der Segmentzuteilung kann eine Zuteilung in d
 Verbrauchsstätten von Baustellen und temporären Anlagen werden dem Segment small zugewiesen.
 8
 Beansprucht eine Verbrauchsstätte den Tarif „IWB Strom switch“, so kann dies nur in Kombination
-mit dem Tarif für unterbrechbare Stromlieferungen gemäss §10a des Gebührentarifs der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie, sowie unter Einhaltung
-der technischen Werkvorschriften TAB (technische Anschlussbedingungen für den Anschluss an das
-Niederspannungsverteilnetz) bewilligt werden. Ebenfalls darf in diesem Fall die Kundin oder der Kunde mit ihren beziehungsweise seinen unterbrechbaren Verbrauchern (z.B. Wärmepumpen, Grossboiler,
+mit dem Tarif für unterbrechbare Stromlieferungen gemäss §10a des Gebührentarifs der IWB betref fend den Anschluss und die Nutzung des Netzes für elektrische Energie, sowie unter Einhaltung der
+technischen Werkvorschriften TAB (technische Anschlussbedingungen für den Anschluss an das Nie derspannungsverteilnetz) bewilligt werden. Ebenfalls darf in diesem Fall die Kundin oder der Kunde
+mit ihren beziehungsweise seinen unterbrechbaren Verbrauchern (z.B. Wärmepumpen, Grossboiler,
 Elektromobile usw.) weder direkt noch durch Vermittlung einer Drittperson am Regelleistungs- bzw.
-am Regelenergiemarkt teilnehmen. 7)
+am Regelenergiemarkt teilnehmen. 11)
 9
-… 8)
+… 12)
 5
 
-3)
-4)
-5)
 6)
 7)
 8)
+9)
+10)
+11)
+12)
 
-§ 6 Abs. 2 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1. 2015). Abschn. II. dieses Beschlusses enthält eine Übergangs bestimmung. Siehe diesbezüglich Anhang.
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
 Aufgehoben am 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
 Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
 Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
 Aufgehoben am 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Übergangsbestimmung siehe Anhang.)
 
 2
@@ -170,29 +179,27 @@ Aufgehoben am 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017; Überg
 Elektrische Energie: Gebührentarif
 
 § 7
+1
 
 Tarife
 
-Der Einfachtarif beträgt: 9)
-
-1
-
+Der Einfachtarif beträgt: 13)
 Einfachtarif
 small
 
-7.95 Rp./kWh
+10.40 Rp./kWh 14)
 
 small plus
 
-6.75 Rp./kWh
+8.85 Rp./kWh 15)
 
 medium
 
-6.70 Rp./kWh
+8.75 Rp./kWh 16)
 
 medium plus
 
-6.40 Rp./kWh
+8.35 Rp./kWh 17)
 
 big
 
@@ -204,107 +211,139 @@ big plus
 
 switch
 
-6.60 Rp./kWh
+8.65 Rp./kWh 18)
 
 § 8
-Der Doppeltarif beträgt: 10)
-
 1
 
+Der Doppeltarif beträgt: 19)
 Normaltarif
 
 Spartarif
 
 small
 
-8.80 Rp./kWh
+11.50 Rp./kWh 20)
 
-7.15 Rp./kWh
+9.35 Rp./kWh 21)
 
 small plus
 
-7.60 Rp./kWh
+9.95 Rp./kWh 22)
 
-5.90 Rp./kWh
+7.70 Rp./kWh 23)
 
 medium
 
-7.55 Rp./kWh
+9.90 Rp./kWh 24)
 
-5.85 Rp./kWh
+7.65 Rp./kWh 25)
 
 medium plus
 
-7.25 Rp./kWh
+9.50 Rp./kWh 26)
 
-5.60 Rp./kWh
+7.30 Rp./kWh 27)
 
 big
 
-7.20 Rp./kWh
+9.40 Rp./kWh 28)
 
-5.55 Rp./kWh
+7.25 Rp./kWh 29)
 
 big plus
 
-7.10 Rp./kWh
+9.30 Rp./kWh 30)
 
-5.40 Rp./kWh
+7.05 Rp./kWh 31)
 
 § 9
 
 Pauschale
 
-Kann der Energieverbrauch aufgrund der fehlenden Messeinrichtung nicht ermittelt werden (§ 25 der
-Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte), können die IWB mit der Endverbraucherin resp. dem Endverbraucher eine Pauschale vereinbaren.
+Kann der Energieverbrauch aufgrund der fehlenden Messeinrichtung nicht ermittelt werden (§ 25 des
+Gebührentarifs der IWB betreffend den Anschluss und die Nutzung des Netzes für elektrische Ener gie), kann die IWB mit den Endverbrauchenden eine Pauschale vereinbaren. 32)
 1
 
-§ 10
-
-Verträge
-
-Die IWB können mit Endverbraucherinnen und Endverbrauchern mit einem Jahresverbrauch ≥100
-MWh je Verbrauchsstätte oder mit einer stark von der Norm abweichenden Bezugscharakteristik
-Energielieferverträge abschliessen. Die Preise für Energielieferungen orientieren sich an den Tarifen
-von § 7 und § 8 dieses Gebührentarifs.
-2
-Die IWB verkaufen ihre Ökostromzertifikate auf vertraglicher Basis.
-1
-
-B. Kunden mit eingefordertem Netzzugang
-§ 11
-
-Anwendung
-
-Endverbraucherinnen und Endverbraucher, die ihren Netzzugang in Anspruch nehmen, werden von
-den IWB als freie Endverbraucherinnen und Endverbraucher im Sinne Art. 11 der Bundesverordnung
-betreffend Stromversorgung betrachtet.
-1
-
-9)
-10)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+23)
+24)
+25)
+26)
+27)
+28)
+29)
+30)
+31)
+32)
 
 § 7 in der Fassung des VR-Beschlusses vom 24. 6. 2016 (wirksam seit 1. 1. 2017). Abschn. IV. dieses Beschlusses enthält eine Übergangsbe stimmung. Siehe diesbezüglich Anhang.
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
 § 8 in der Fassung des VR-Beschlusses vom 24. 6. 2016 (wirksam seit 1. 1. 2017). Abschn. IV. dieses Beschlusses enthält eine Übergangsbe stimmung. Siehe diesbezüglich Anhang.
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
 
 3
 
 Elektrische Energie: Gebührentarif
 
+§ 10
+
 772.430
 
-Die IWB können mit diesen Endverbraucherinnen und Endverbrauchern individuelle Energielieferverträge abschliessen.
+Verträge
+
+Die IWB kann mit Endverbrauchenden mit einem Jahresverbrauch ≥100 MWh je Verbrauchsstätte
+oder mit einer stark von der Norm abweichenden Bezugscharakteristik Energielieferverträge abschliessen. Die Preise für Energielieferungen orientieren sich an den Tarifen von § 7 und § 8 dieses
+Gebührentarifs. 33)
 2
+Die IWB verkauft ihre Ökostromzertifikate auf vertraglicher Basis. 34)
+1
+
+B. Kundschaft mit eingefordertem Netzzugang 35)
+§ 11
+
+Anwendung
+
+Endverbrauchende, die ihren Netzzugang in Anspruch nehmen, werden von der IWB als freie Endverbrauchende im Sinne von Art. 11 der Stromversorgungsverordnung (StromVV) vom 14. März 2008
+betrachtet. 36)
+2
+Die IWB kann mit diesen Endverbrauchenden individuelle Energielieferverträge abschliessen. 37)
+1
 
 C. Ersatzbelieferung
 § 12
 
 Anwendung
 
-Die IWB können an freie Endverbraucherinnen und freie Endverbraucher, die elektrische Energie
-von einer Drittlieferantin oder einem Drittlieferanten beziehen, Ersatzenergie liefern, wenn die Dritt lieferantin oder der Drittlieferant ihrer resp. seiner Lieferpflicht gegenüber diesen Endverbraucherin nen und Endverbrauchern nicht nachkommt.
+Die IWB kann an freie Endverbrauchende, die elektrische Energie von einer Drittlieferantin oder einem Drittlieferanten beziehen, Ersatzenergie liefern, wenn die Drittlieferantin oder der Drittlieferant
+ihrer resp. seiner Lieferpflicht gegenüber diesen Endverbrauchenden nicht nachkommt. 38)
 2
-Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertragliche Belieferung anbieten.
+Die IWB kann diesen Endverbrauchenden eine vertragliche Belieferung anbieten. 39)
 1
 
 § 13
@@ -314,7 +353,7 @@ Tarif
 Der Tarif für die Ersatzbelieferung entspricht dem Tarif small zuzüglich eines Zuschlags von 20 %
 zur Deckung der Bearbeitungskosten, fällt jedoch niemals unter den Mindesttarif für die Ersatzbelieferung. Der Mindesttarif für die Ersatzbelieferung basiert auf dem Preis für CH Base Monatskontrakte
 [EUR/MWh, umgerechnet in Rp./kWh] des Terminmarktberichts der Eidgenössischen Elektrizitätskommission (ElCom), zuzüglich eines Zuschlags von 30 % zur Bearbeitungskosten- und Risikodeckung. Einschlägig für die Preisbestimmung der CH Base Monatskontrakte ist jeweils der im dritten
-Terminmarktbericht desjenigen Monats, welcher der monatlichen Ersatzbelieferung vorangeht, publizierte Preis für den nächstfolgenden Monat (Frontmonat). Es gilt der Wechselkurs der Schweizeri schen Nationalbank am Publikationstag des anwendbaren Terminmarktberichts. 11)
+Terminmarktbericht desjenigen Monats, welcher der monatlichen Ersatzbelieferung vorangeht, publizierte Preis für den nächstfolgenden Monat (Frontmonat). Es gilt der Wechselkurs der Schweizeri schen Nationalbank am Publikationstag des anwendbaren Terminmarktberichts. 40)
 1
 
 III. Übergangs- und Schlussbestimmungen
@@ -328,16 +367,36 @@ Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2012, der mit den bisherige
 gestellt wird, und in einen Anteil nach dem 1. Januar 2012, welcher mit den in dieser Verordnung fest gelegten Tarifen in Rechnung gestellt wird.
 1
 
+33)
+34)
+35)
+36)
+37)
+38)
+39)
+40)
+
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 30. Juni 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
+Fassung vom 22. Oktober 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
+
+4
+
+Elektrische Energie: Gebührentarif
+
+772.430
+
 Schlussbestimmung
 Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt
 wird der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. Juni 2010
 aufgehoben.
 
-11)
-
-Fassung vom 22. Oktober 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
-
-4
+5
 
 Elektrische Energie: Gebührentarif
 
@@ -375,4 +434,16 @@ Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung ge
 auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2019, der zu den damals gültigen Tarifen in Rechnung
 gestellt wird, und in einen Anteil nach dem 1. Januar 2019, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
 
+Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 30. 6. 2022 (in Kraft seit 1.1.2023)
+betreffend §§ 7 und 8:
 1
+
+Elektrische Energie: Gebührentarif
+
+Anhang 772.430
+
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht
+auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2023, der zu den damals gültigen Tarifen in Rechnung
+gestellt wird, und in einen Anteil nach dem 1. Januar 2023, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird
+
+2
