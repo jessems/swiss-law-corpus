@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Verordnung vom 14. November 2018 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung, NFSV)"
 short: "NFSV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Notfallschutz in der Umgebung von Kernanlagen
 
 (Notfallschutzverordnung, NFSV)
 
-vom 14. November 2018 (Stand am 1. Januar 2022)
+vom 14. November 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -300,7 +300,9 @@ Anhang 3
 
 (Art. 3 Abs. 2)
 
-# Gemeinden der Zonen 1 und 2 inklusive der Gefahrensektoren
+# Den Notfallschutzzonen 1 und 2 zugeordnete Gemeinden und Gemeindeteile sowie spezielle Gefährdungszone PSI/ZWILAG (Zone 1)
+
+## 1. Gemeinden der Notfallschutzzonen 1 und 2 <br>inklusive der Gefahrensektoren[^11]
 
 Bezeichnungen der Kernkraftwerke:
 
@@ -348,11 +350,11 @@ Bezeichnungen der Kernkraftwerke:
 | Bözberg | Brugg | AG | G |  | X |  |  |  |  | X |
 | Bottenwil | Zofingen | AG | G |  |  | X | X |  |  |  |
 | Böttstein | Zurzach | AG | B/L | X |  |  |  |  |  |  |
-| Böztal[^11] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Böztal[^12] | Laufenburg | AG | G |  | X |  |  |  |  | X |
+| Böztal | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Böztal | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen | AG | G |  |  | X | X | X |  |  |
-| Brugg[^13] | Brugg | AG | B/L |  |  | X | X | X |  |  |
+| Brugg[^12] | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Brugg (nur ehem. Gde. Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
@@ -378,7 +380,6 @@ Bezeichnungen der Kernkraftwerke:
 | Densbüren | Aarau | AG | G |  | X |  |  |  |  | X |
 | Diegten | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Dielsdorf | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
-| Diemerswil | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Diepflingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Diessbach bei Büren | Seeland | BE | M |  | X |  |  |  | X | X |
 | Döttingen | Zurzach | AG | B/L | X |  |  |  |  |  |  |
@@ -446,8 +447,8 @@ Bezeichnungen der Kernkraftwerke:
 | Hendschiken | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Hermrigen | Seeland | BE | M |  |  |  |  |  | X | X |
 | Hersberg | Liestal | BL | G |  |  |  |  |  | X | X |
-| Herznach | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Herznach | Laufenburg | AG | G |  | X |  |  |  |  | X |
+| Herznach-Ueken[^13] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Herznach-Ueken[^14] | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Hirschthal | Aarau | AG | G |  | X | X | X |  |  |  |
 | Holderbank (AG) | Lenzburg | AG | B/L |  |  |  | X | X |  |  |
 | Holderbank (AG) | Lenzburg | AG | G |  | X | X |  |  |  |  |
@@ -534,7 +535,7 @@ Bezeichnungen der Kernkraftwerke:
 | Mühleberg (nördlich der Bahnlinie) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
 | Mühleberg (südlich der Bahnlinie) | Bern-Mittelland | BE | M |  | X | X | X | X |  |  |
 | Mülligen | Brugg | AG | B/L |  |  | X | X |  |  |  |
-| Münchenbuchsee | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
+| Münchenbuchsee[^15] | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Münchenwiler | Bern-Mittelland | BE | M |  |  |  | X | X |  |  |
 | Münchwilen (AG) | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Münchwilen (AG) | Laufenburg | AG | G |  |  |  |  |  | X | X |
@@ -542,7 +543,7 @@ Bezeichnungen der Kernkraftwerke:
 | Müntschemier | Seeland | BE | M |  |  |  |  | X | X |  |
 | Murgenthal | Zofingen | AG | G |  |  |  | X | X |  |  |
 | Muri bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
-| Murten[^14] | See / du Lac | FR | M |  |  |  | X | X |  |  |
+| Murten | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Nebikon | Willisau | LU | G |  |  | X | X |  |  |  |
 | Neerach | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Neuendorf | Gäu | SO | G |  |  |  |  | X | X |  |
@@ -667,8 +668,6 @@ Bezeichnungen der Kernkraftwerke:
 | Turgi | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Twann-Tüscherz | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Ueberstorf | Sense | FR | M |  |  | X | X |  |  |  |
-| Ueken | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Ueken | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Uerkheim | Zofingen | AG | G |  |  | X | X |  |  |  |
 | Ulmiz | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Unterentfelden | Aarau | AG | G |  | X | X | X |  |  | X |
@@ -704,8 +703,8 @@ Bezeichnungen der Kernkraftwerke:
 | Wittinsburg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Wittnau | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Wittnau | Laufenburg | AG | G |  | X |  |  |  | X | X |
-| Wohlen bei Bern <br>(teilweise)[^15] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Wohlen bei Bern <br>(teilweise)[^16] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
+| Wohlen bei Bern (teilweise)[^16] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Wohlen bei Bern (teilweise)[^17] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Wohlenschwil | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Wölflinswil | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
 | Wölflinswil | Laufenburg | AG | G |  | X |  |  |  |  | X |
@@ -722,23 +721,15 @@ Bezeichnungen der Kernkraftwerke:
 | Zofingen | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Zollikofen | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Zunzgen | Sissach | BL | G |  |  |  |  |  | X | X |
-| Zurzach[^17] | Zurzach | AG | B/L |  | X[^18] | X[^19] | X |  |  |  |
+| Zurzach[^18] | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Zuzgen | Rheinfelden | AG | G |  |  |  |  |  | X | X |
 | Zuzwil (BE) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 
-Anmerkung:
+## 2. Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)[^19]
 
-Die Zuordnung der Gemeinden zu den Zonen ist einsehbar auf der Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
+2.1 Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
 
-## Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)
-
-<sup>1</sup> Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
-
-<sup>2</sup> Die Gebiete werden gemäss Geoinformationsverordnung vom 21. Mai 2008[^20] vom ENSI erhoben, nachgeführt und verwaltet.
-
-Anmerkung:
-
-Die spezielle Zone PSI/ZWILAG ist einsehbar auf der Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
+2.2 Die Gebiete werden gemäss der Geoinformationsverordnung vom 21. Mai 2008[^20] vom ENSI erhoben, nachgeführt und verwaltet.
 
 Anhang 4
 
@@ -775,15 +766,15 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 520.17
 [^9]: SR 520.12
 [^10]: Fassung gemäss Anhang 3 Ziff. II 6 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^11]: Fusion der Gemeinden Bözen, Effingen, Elfingen und Hornussen.
-[^12]: Fusion der Gemeinden Bözen, Effingen, Elfingen und Hornussen.
-[^13]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
-[^14]: Fusion der Gemeinden Clavaleyres, Galmiz, Gempenach und Murten.
-[^15]: Nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^16]: Ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^17]: Fusion der Gemeinden Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon, Wislikofen und Bad Zurzach.
+[^11]: Die Zuordnung der Gemeinden zu den Zonen ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
+[^12]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
+[^13]: Fusion der Gemeinden Herznach und Ueken.
+[^14]: Fusion der Gemeinden Herznach und Ueken.
+[^15]: Fusion der Gemeinden Diemerswil und Münchenbuchsee.
+[^16]: Nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^17]: Ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
 [^18]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
-[^19]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
+[^19]: Die spezielle Gefährdungszone PSI/ZWILAG ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
 [^20]: SR 510.620
 [^21]: 30 SR 814.52
 [^22]: SR 520.12

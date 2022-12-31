@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Ordinanza del 14 novembre 2018 sulla protezione d'emergenza in prossimità degli impianti nucleari (Ordinanza sulla protezione d'emergenza, OPE)"
 short: "OPE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-780-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-780-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione d’emergenza in prossimità<br>degli impianti nuc
 
 (Ordinanza sulla protezione d’emergenza, OPE)
 
-del 14 novembre 2018 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 14 novembre 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -308,7 +308,9 @@ Allegato 3
 
 (art. 3 cpv. 2)
 
-# Comuni delle zone 1 e 2, inclusi i settori di pericolo
+# Comuni e parti di Comuni attribuiti alle zone di protezione d’emergenza 1 e 2, nonché zone di pericolo speciale PSI/ZWILAG (zona 1)
+
+## 1. Comuni delle zone di protezione d’emergenza 1 e 2, inclusi i settori di pericolo[^11]
 
 Denominazione delle centrali nucleari:
 
@@ -316,14 +318,14 @@ Denominazione delle centrali nucleari:
 - G – Gösgen
 - M – Mühleberg
 
-| Comune | Distretto, circondario amministrativo | Cantone | Centrale | Zona 1 | Zona 2 Settori di <br>pericolo |  |  |  |  |  |
+| Comune | Distretto | Cantone | Centrale | Zona 1 | Zona 2 Settori di pericolo |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  | 1 | 2 | 3 | 4 | 5 | 6 |
 | Aarau | Aarau | AG | G |  | X | X |  |  |  | X |
 | Aarberg | Seeland | BE | M |  |  |  |  |  | X | X |
 | Aarburg | Zofingen | AG | G |  |  |  | X | X |  |  |
 | Aegerten | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
-| Altishofen (escluso ex <br>Comune di Ebersecken) | Willisau | LU | G |  |  | X | X |  |  |  |
+| Altishofen (escluso ex Comune di Ebersecken) | Willisau | LU | G |  |  | X | X |  |  |  |
 | Ammerswil | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Anwil | Sissach | BL | G |  |  |  |  |  | X | X |
 | Arboldswil | Waldenburg | BL | G |  |  |  |  | X | X |  |
@@ -333,7 +335,7 @@ Denominazione delle centrali nucleari:
 | Bachs | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Baden | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Bargen (BE) | Seeland | BE | M |  |  |  |  | X | X | X |
-| Belfaux (soltanto <br>Cutterwil) | La Sarine | FR | M |  |  |  | X | X |  |  |
+| Belfaux <br>(soltanto Cutterwil) | La Sarine | FR | M |  |  |  | X | X |  |  |
 | Bellmund | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Belp | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Bennwil | Waldenburg | BL | G |  |  |  |  | X | X |  |
@@ -356,12 +358,12 @@ Denominazione delle centrali nucleari:
 | Bözberg | Brugg | AG | G |  | X |  |  |  |  | X |
 | Bottenwil | Zofingen | AG | G |  |  | X | X |  |  |  |
 | Böttstein | Zurzach | AG | B/L | X |  |  |  |  |  |  |
-| Böztal[^11] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Böztal[^12] | Laufenburg | AG | G |  | X |  |  |  |  | X |
+| Böztal | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Böztal | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen | AG | G |  |  | X | X | X |  |  |
-| Brugg[^13] | Brugg | AG | B/L |  |  | X | X | X |  |  |
-| Brugg (soltanto ex <br>Comune di Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
+| Brugg[^12] | Brugg | AG | B/L |  |  | X | X | X |  |  |
+| Brugg (soltanto ex Comune di Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Brunegg | Lenzburg | AG | G |  | X | X |  |  |  |  |
@@ -386,7 +388,6 @@ Denominazione delle centrali nucleari:
 | Densbüren | Aarau | AG | G |  | X |  |  |  |  | X |
 | Diegten | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Dielsdorf | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
-| Diemerswil | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Diepflingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Diessbach bei Büren | Seeland | BE | M |  | X |  |  |  | X | X |
 | Döttingen | Zurzach | AG | B/L | X |  |  |  |  |  |  |
@@ -406,7 +407,7 @@ Denominazione delle centrali nucleari:
 | Eptingen | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Erlach | Seeland | BE | M |  |  |  |  | X | X |  |
 | Erlinsbach (AG) | Aarau | AG | G |  | X | X |  |  | X | X |
-| Erlinsbach (SO) <br>(soltanto ex Comune di Niedererlinsbach) | Gösgen | SO | G | X |  |  |  |  |  |  |
+| Erlinsbach (SO) (soltanto ex Comune di Niedererlinsbach) | Gösgen | SO | G | X |  |  |  |  |  |  |
 | Erlinsbach (SO) (soltanto ex Comune di Obererlinsbach) | Gösgen | SO | G |  | X | X |  |  | X | X |
 | Evilard / Leubringen | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Faoug | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
@@ -454,8 +455,8 @@ Denominazione delle centrali nucleari:
 | Hendschiken | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Hermrigen | Seeland | BE | M |  |  |  |  |  | X | X |
 | Hersberg | Liestal | BL | G |  |  |  |  |  | X | X |
-| Herznach | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Herznach | Laufenburg | AG | G |  | X |  |  |  |  | X |
+| Herznach-Ueken[^13] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Herznach-Ueken[^14] | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Hirschthal | Aarau | AG | G |  | X | X | X |  |  |  |
 | Holderbank (AG) | Lenzburg | AG | B/L |  |  |  | X | X |  |  |
 | Holderbank (AG) | Lenzburg | AG | G |  | X | X |  |  |  |  |
@@ -468,12 +469,12 @@ Denominazione delle centrali nucleari:
 | Ipsach | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Itingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Ittigen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
-| Jegenstorf (soltanto <br>ex Comuni di Ballmoos e Scheunen) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
+| Jegenstorf (soltanto ex Comuni di Ballmoos e Scheunen) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Jens | Seeland | BE | M |  |  |  |  |  | X | X |
 | Kaisten | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Kaisten | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Kallnach (soltanto ex Comune di Kallnach) | Seeland | BE | M |  |  |  |  | X | X | X |
-| Kallnach (soltanto ex Comune di <br>Golaten) | Seeland | BE | M | X |  |  |  |  |  |  |
+| Kallnach (soltanto ex Comune di Golaten) | Seeland | BE | M | X |  |  |  |  |  |  |
 | Känerkinden | Sissach | BL | G |  |  |  |  | X | X | X |
 | Kappel (SO) | Olten | SO | G |  |  |  |  | X | X |  |
 | Kappelen | Seeland | BE | M |  |  |  |  |  | X | X |
@@ -498,7 +499,7 @@ Denominazione delle centrali nucleari:
 | La Tène | Littoral | NE | M |  |  |  |  | X | X |  |
 | Lampenberg | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Langenbruck | Waldenburg | BL | G |  |  |  |  | X | X |  |
-| Langenthal (soltanto ex Comune di <br>Untersteckholz) | Oberaargau | BE | G |  |  |  | X | X |  |  |
+| Langenthal (soltanto ex Comune di Untersteckholz) | Oberaargau | BE | G |  |  |  | X | X |  |  |
 | Läufelfingen | Sissach | BL | G |  |  |  |  | X | X | X |
 | Laufenburg | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Laupen | Bern-Mittelland | BE | M |  |  | X | X | X |  |  |
@@ -542,7 +543,7 @@ Denominazione delle centrali nucleari:
 | Mühleberg (a nord della linea ferroviaria) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
 | Mühleberg (a sud della linea ferroviaria) | Bern-Mittelland | BE | M |  | X | X | X | X |  |  |
 | Mülligen | Brugg | AG | B/L |  |  | X | X |  |  |  |
-| Münchenbuchsee | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
+| Münchenbuchsee[^15] | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Münchenwiler | Bern-Mittelland | BE | M |  |  |  | X | X |  |  |
 | Münchwilen (AG) | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Münchwilen (AG) | Laufenburg | AG | G |  |  |  |  |  | X | X |
@@ -550,7 +551,7 @@ Denominazione delle centrali nucleari:
 | Müntschemier | Seeland | BE | M |  |  |  |  | X | X |  |
 | Murgenthal | Zofingen | AG | G |  |  |  | X | X |  |  |
 | Muri bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
-| Murten[^14] | See / du Lac | FR | M |  |  |  | X | X |  |  |
+| Murten | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Nebikon | Willisau | LU | G |  |  | X | X |  |  |  |
 | Neerach | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Neuendorf | Gäu | SO | G |  |  |  |  | X | X |  |
@@ -590,7 +591,7 @@ Denominazione delle centrali nucleari:
 | Othmarsingen | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Othmarsingen | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Pfaffnau | Willisau | LU | G |  |  |  | X | X |  |  |
-| Plateau de Diesse <br>(soltanto ex Comune di <br>Prêles) | Jura bernois | BE | M |  |  |  |  | X | X |  |
+| Plateau de Diesse (soltanto ex Comune di Prêles) | Jura bernois | BE | M |  |  |  |  | X | X |  |
 | Port | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Radelfingen (soltanto Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M | X |  |  |  |  |  |  |
 | Radelfingen (esclusi Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M |  | X |  |  | X | X | X |
@@ -675,8 +676,6 @@ Denominazione delle centrali nucleari:
 | Turgi | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Twann-Tüscherz | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Ueberstorf | Sense | FR | M |  |  | X | X |  |  |  |
-| Ueken | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Ueken | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Uerkheim | Zofingen | AG | G |  |  | X | X |  |  |  |
 | Ulmiz | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Unterentfelden | Aarau | AG | G |  | X | X | X |  |  | X |
@@ -712,8 +711,8 @@ Denominazione delle centrali nucleari:
 | Wittinsburg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Wittnau | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Wittnau | Laufenburg | AG | G |  | X |  |  |  | X | X |
-| Wohlen bei Bern (in parte)[^15] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Wohlen bei Bern (in parte)[^16] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
+| Wohlen bei Bern (in parte)[^16] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Wohlen bei Bern (in parte)[^17] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Wohlenschwil | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Wölflinswil | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
 | Wölflinswil | Laufenburg | AG | G |  | X |  |  |  |  | X |
@@ -730,23 +729,14 @@ Denominazione delle centrali nucleari:
 | Zofingen | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Zollikofen | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Zunzgen | Sissach | BL | G |  |  |  |  |  | X | X |
-| Zurzach[^17] | Zurzach | AG | B/L |  | X[^18] | X[^19] | X |  |  |  |
+| Zurzach[^18] | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Zuzgen | Rheinfelden | AG | G |  |  |  |  |  | X | X |
 | Zuzwil (BE) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 
-Nota:
+## 2. Zona di pericolo speciale PSI/ZWILAG (zona 1)[^19]
 
-L’assegnazione dei Comuni alle zone può essere consultata sulla home page dell’IFSN: www.ensi.ch/it/ > Protezione d’emergenza > Protezione d’emergenza e piani delle zone
-
-## Zona di pericolo speciale PSI/ZWILAG (zona 1)
-
-<sup>1</sup> La zona di pericolo speciale PSI/ZWILAG comprende i Comuni di Döttingen a sud della Surb, di Böttstein esclusi Kleindöttingen e Burlen, l’area di Siggenthal-Station di Untersiggenthal, di Villigen e di Würelingen.
-
-<sup>2</sup> Le regioni sono rilevate, aggiornate e gestite dall’IFSN conformemente all’ordinanza del 21 maggio 2008[^20] sulla geoinformazione.
-
-Nota:
-
-La zona speciale PSI/ZWILAG può essere consultata sulla home page dell’IFSN: www.ensi.ch/it/ > Protezione d’emergenza > Protezione d’emergenza e piani delle zone
+- 2.1 La zona di pericolo speciale PSI/ZWILAG comprende i Comuni di Döttingen a sud della Surb, di Böttstein esclusi Kleindöttingen e Burlen, l’area di Siggenthal-Station di Untersiggenthal, di Villigen e di Würelingen.
+- 2.2 Le regioni sono rilevate, aggiornate e gestite dall’IFSN conformemente all’ordinanza del 21 maggio 2008[^20] sulla geoinformazione.
 
 Allegato 4
 
@@ -783,15 +773,15 @@ Le ordinanze qui appresso sono modificate come segue:
 [^8]: RS 520.17
 [^9]: RS 520.12
 [^10]: Nuovo testo giusta l’all. 3 n. II 6 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
-[^11]: Fusione dei Comuni di Bözen, Effingen, Elfingen e Hornussen.
-[^12]: Fusione dei Comuni di Bözen, Effingen, Elfingen e Hornussen.
-[^13]: L’ex comune Schinznach-Bad è assegnato solo ai settori 3 e 4
-[^14]: Fusione dei Comuni di Clavaleyres, Galmiz, Gempenach e Murten
-[^15]: Soltanto Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^16]: Esclusi Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^17]: Fusione dei Comuni di Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon, Wislikofen e Bad Zurzach.
-[^18]: Gli ex Comuni di Kaiserstuhl, Rekingen, Rümikon e Wislikofen sono assegnati solo ai settori 1 e 2.
-[^19]: Gli ex Comuni di Kaiserstuhl, Rekingen, Rümikon e Wislikofen sono assegnati solo ai settori 1 e 2.
+[^11]: L’assegnazione dei Comuni alle zone può essere consultata all’indirizzo www.ensi.ch/it/ > Protezione d’emergenza > Protezione d’emergenza e piani delle zone.
+[^12]: L’ex comune Schinznach-Bad è assegnato solo ai settori 3 e 4.
+[^13]: Fusione dei Comuni di Ueken e Herznach.
+[^14]: Fusione dei Comuni di Ueken e Herznach.
+[^15]: Fusione dei Comuni di Diemerswil e Münchenbuchsee.
+[^16]: Soltanto Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^17]: Esclusi Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^18]: Gli ex comuni di Kaiserstuhl, Rekingen, Rümikon e Wislikofen sono assegnati solo ai settori 1 e 2.
+[^19]: La zona di pericolo speciale PSI/ZWILAG può essere consultata all’indirizzo www.ensi.ch/it/ > Protezione d’emergenza > Protezione d’emergenza e piani delle zone.
 [^20]: RS 510.620
 [^21]: RS 814.52
 [^22]: RS 520.12
