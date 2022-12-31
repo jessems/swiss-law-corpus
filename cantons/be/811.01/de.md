@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211487/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/236279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.01.2022)
+vom 02.12.1984 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -93,11 +93,12 @@ Er kann mit Anbieterinnen und Anbietern von Leistungen nach Absatz 1 Leistungsve
 Art. 4a *
 2.3 Übertragbare Krankheiten
 1
-Die Bekämpfung der übertragbaren Krankheiten des Menschen gemäss eidgenössischer Epidemien- und Tuberkulosegesetzgebung wird durch Verordnung des Regierungsrates geregelt.
+Die Bekämpfung der übertragbaren Krankheiten des Menschen im Sinne der
+eidgenössischen Epidemiengesetzgebung wird durch Verordnung des Regierungsrates geregelt. *
 2
 
 Beiträge für die Bekämpfung der übertragbaren Krankheiten des Menschen
-werden gemäss der eidgenössischen und kantonalen Epidemien- und Tuberkulosegesetzgebung ausgerichtet.
+werden nach den Bestimmungen der eidgenössischen und kantonalen Epidemiengesetzgebung ausgerichtet. *
 Art. 5
 Gesundheitspolizei
 1
@@ -126,7 +127,7 @@ den Verkehr mit Lebensmitteln,
 die Schwimmbäder und
 das Bestattungswesen.
 
-1.2 Die Organisation des öffentlichen Gesundheitswesens
+1.2 Die Organisation des öffentlichen Gesundheitswesens *
 Art. 6
 Grundsatz
 1
@@ -155,17 +156,22 @@ Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ertei
 …*
 
 Art. 9
-3 Sanitätskollegium; besondere Kommissionen
 1
-Das Sanitätskollegium berät den Regierungsrat, die zuständigen Direktionen
-sowie die Polizei- und Gerichtsbehörden in Fachfragen im Rahmen dieses Gesetzes. Die Mitglieder werden auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion vom Regierungsrat gewählt. *
+…*
+
+3 Kommissionen *
+
 2
 
-Der Regierungsrat ist ermächtigt, für besondere Fragen des Gesundheitswesens weitere Kommissionen einzusetzen.
+Der Regierungsrat ist ermächtigt, für besondere Fragen des Gesundheitswesens Kommissionen einzusetzen. *
 3
 
-Der Regierungsrat regelt durch Verordnung Aufgaben, Organisation und Geschäftsgang des Sanitätskollegiums und der Kommissionen.
-
+Er regelt Aufgaben, Organisation und Geschäftsgang der Kommissionen
+durch Verordnung. *
+Art. 10
+4 Gesundheitsplanung und Auswertung
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion erstellt eine Gesundheitsplanung und wertet damit gemachte Erfahrungen aus. *
 1)
 
 SR 311.0
@@ -174,10 +180,6 @@ SR 311.0
 
 4
 
-Art. 10
-4 Gesundheitsplanung und Auswertung
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion erstellt eine Gesundheitsplanung und wertet damit gemachte Erfahrungen aus. *
 2
 
 Die Genehmigung der Grundsätze der Gesundheitsplanung erfolgt durch den
@@ -259,29 +261,25 @@ Der Regierungsrat bestimmt die einzelnen bewilligungspflichtigen Tätigkeiten
 oder Berufe.
 3
 
-Vorbehalten bleibt die Bewilligungspflicht für die selbstständige Ausübung eines universitären Medizinalberufs nach den Bestimmungen des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG1)). *
+Vorbehalten bleibt die Bewilligungspflicht für die durch das Bundesrecht geregelten Gesundheits-, Psychologie- und universitären Medizinalberufe. *
 Art. 15a * 2 Ausnahmen
 1
 Von der Bewilligungspflicht nach Artikel 15 sind diejenigen Fachpersonen
 ausgenommen, die
 a
 
-1)
-
-unter fachlicher Aufsicht und Verantwortung einer Fachperson mit der entsprechenden Berufsausübungsbewilligung stehen; die Fachpersonen unter Aufsicht müssen ihrer Tätigkeit entsprechend fachlich ausgebildet
-sein;
-
-SR 811.11
-
-811.01
 b
 c
 
-6
-
+unter fachlicher Aufsicht und Verantwortung einer Fachperson mit der entsprechenden Berufsausübungsbewilligung stehen; die Fachpersonen unter Aufsicht müssen ihrer Tätigkeit entsprechend fachlich ausgebildet
+sein;
 in anderen Kantonen oder im Ausland zur Berufsausübung berechtigt sind
 und in Einzelfällen von einer behandelnden Fachperson mit der entsprechenden Berufsausübungsbewilligung beigezogen werden;
 nach internationaler Übereinkunft berufstätig sein dürfen.
+
+811.01
+
+6
 
 Art. 15b * 3 Bewilligungsvoraussetzungen
 1
@@ -290,14 +288,15 @@ a
 
 einen nach Staatsvertrag, Bundesrecht, interkantonalem oder kantonalem
 Recht anerkannten Fähigkeitsausweis besitzt,
-b
-die erforderliche praktische Erfahrung hat,
-c * vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine
-einwandfreie Berufsausübung bietet.
+b* …
+c * vertrauenswürdig ist,
+c1 * physisch und psychisch Gewähr für eine einwandfreie Berufsausübung
+bietet,
+c2 * eine Amtssprache beherrscht.
 d–g *
 …
 2
-Die Bewilligungsvoraussetzungen für die selbstständige Ausübung eines universitären Medizinalberufs richten sich nach Artikel 36 MedBG. *
+Die Bewilligungsvoraussetzungen für die Ausübung eines durch das Bundesrecht geregelten Gesundheits-, Psychologie- oder universitären Medizinalberufs richten sich nach dem jeweils anwendbaren Bundesgesetz. *
 3
 
 Die Bewilligung kann mit bestimmten Einschränkungen fachlicher, zeitlicher
@@ -322,6 +321,7 @@ Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit ei
 
 Der Regierungsrat bezeichnet die bewilligungspflichtigen Betriebe und regelt
 die Qualitätskontrollen.
+
 1)
 2)
 
@@ -334,8 +334,8 @@ Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
 
 Art. 16a * 2 Ausnahmen
 1
-Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer Betriebsbewilligung nach der Spitalgesetzgebung, der
-Gesetzgebung über die sozialen Leistungsangebote oder nach anderen kantonalen oder eidgenössischen Spezialbestimmungen sind. *
+Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer Betriebsbewilligung nach der Spitalversorgungsgesetzgebung, der Gesetzgebung über die sozialen Leistungsangebote oder nach
+anderen kantonalen oder eidgenössischen Spezialbestimmungen sind.3) *
 Art. 16b * 3 Bewilligungsvoraussetzungen
 1
 Die Betriebsbewilligung wird erteilt, wenn
@@ -360,20 +360,29 @@ Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen
 zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.
 Art. 17 *
 
-Administrative Massnahmen
-1 Entzug der Bewilligung
+Aufsichtsrechtliche Massnahmen
+1 Entzug der Bewilligung *
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Berufsausübungs- oder eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt
 werden, auf Grund derer sie hätte verweigert werden müssen. *
 Art. 17a * 2 Disziplinarmassnahmen
 1
-Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion die in Artikel 43 MedBG vorgesehenen Disziplinarmassnahmen gegen
-die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen. *
+Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion die im jeweils anwendbaren Bundesgesetz vorgesehenen Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen. *
+3)
+
+Durch die Redaktionskommission am 19.08.2022 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
 
 811.01
 
 8
 
+2
+
+Die im Bundesgesetz vom 30. September 2016 über die Gesundheitsberufe
+(Gesundheitsberufegesetz, GesBG)1) vorgesehenen Disziplinarmassnahmen
+können sinngemäss auch gegen die Inhaberin oder den Inhaber einer gestützt
+auf das kantonale Recht erteilten Berufsausübungsbewilligung angeordnet
+werden, sofern diese oder dieser berufliche Pflichten oder andere gesundheitsrechtliche Vorschriften verletzt hat. *
 Art. 17b *
 
 3 Massnahmen gegen Inhaberinnen und Inhaber einer Betriebsbewilligung *
@@ -390,6 +399,41 @@ eine Busse bis zu 20'000 Franken.
 2
 Bei schwerer oder wiederholter Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann eine Betriebsbewilligung entzogen
 werden.
+Art. 17b1 * 3a Inspektionen und betriebliche Massnahmen
+1
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann bei konkreten Hinweisen auf eine Gefährdung der öffentlichen Gesundheit Inspektionen in ambulanten Gesundheitsbetrieben durchführen oder
+durchführen lassen, in denen bewilligungspflichtige Tätigkeiten ausgeübt werden, und die dafür erforderlichen Daten bearbeiten.
+2
+
+Die für die Führung des Gesundheitsbetriebs verantwortlichen Personen und
+die im Gesundheitsbetrieb mitwirkenden Personen sind verpflichtet, soweit dies
+für die Wahrnehmung der Aufsicht erforderlich ist,
+a
+b
+c
+d
+1)
+
+der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+oder den von ihr beauftragten Personen unentgeltlich Auskünfte zu erteilen,
+ihnen unentgeltlich Einsicht in Akten, wenn nötig auch in besonders schützenswerte Personendaten, zu gewähren,
+ihnen Zutritt zu den Räumlichkeiten und Einrichtungen zu verschaffen,
+sie in allen Belangen zu unterstützen.
+SR 811.21
+
+9
+
+811.01
+
+3
+
+Sie können sich gegenüber der zuständigen Stelle der Gesundheits-, Sozialund Integrationsdirektion oder den von ihr beauftragten Personen nicht auf gesetzliche oder vertragliche Geheimhaltungspflichten berufen.
+4
+
+Bei Gefährdung der öffentlichen Gesundheit kann die zuständige Stelle der
+Gesundheits-, Sozial- und Integrationsdirektion die Benützung von Räumlichkeiten oder Einrichtungen oder die Ausübung bestimmter Tätigkeiten verbieten
+und in schwerwiegenden Fällen den Gesundheitsbetrieb schliessen.
 Art. 17c * 4 Meldepflicht
 1
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
@@ -397,7 +441,11 @@ Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, bei den
 Art. 18 *
 5 Verjährung *
 1
-Die Verfolgungsverjährung richtet sich nach Artikel 46 MedBG.
+Die Verfolgungsverjährung richtet sich nach dem jeweils anwendbaren Bundesgesetz. *
+2
+
+Für die Verfolgung von Widerhandlungen im Sinne von Artikel 17a Absatz 2
+und Artikel 17b finden die Verjährungsvorschriften des GesBG sinngemäss Anwendung. *
 Art. 19 *
 
 Freie Tätigkeiten
@@ -423,15 +471,14 @@ Der Regierungsrat kann festlegen, dass bestimmte freie Tätigkeiten wegen
 möglicher Gefährdung nur durch Personen ausgeübt werden dürfen, die unter
 fachlicher Aufsicht und Verantwortung einer Fachperson stehen.
 
-9
-
 811.01
 
-Art. 19a * 2 Aufsichtsrechtliche Massnahmen
+10
+
+Art. 19a * 2 Inspektionen und aufsichtsrechtliche Massnahmen *
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
-kann eine bewilligungsfreie Tätigkeit verbieten oder einschränken, wenn sie die
-Gesundheit der behandelten Personen gefährdet oder schädigt. *
+kann bei konkreten Hinweisen Inspektionen vor Ort durchführen und eine bewilligungsfreie Tätigkeit einschränken oder verbieten, wenn diese die Gesundheit der behandelten Personen gefährdet oder schädigt. *
 2
 
 Bei begründetem Verdacht auf eine Gesundheitsgefährdung kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den Nachweis
@@ -440,9 +487,12 @@ verbieten, wenn das zum Schutz der Betroffenen notwendig erscheint. *
 Art. 20 *
 Mitteilungen, Veröffentlichung
 1
-Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion das Praxisdomizil sowie die definitive Aufgabe ihrer Tätigkeit zu melden. *
+Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion die folgenden Angaben zu melden und diese periodisch zu aktualisieren: *
+a * die Kontaktdaten,
+b * Art und Umfang der ausgeübten Tätigkeit,
+c * den aktuellen Ort ihrer beruflichen Tätigkeit,
+d * die definitive Aufgabe ihrer Tätigkeit.
 2
-
 Inhaberinnen und Inhaber einer Berufsausübungs- oder Betriebsbewilligung
 werden in einem öffentlichen Register der zuständigen Stelle der Gesundheits-,
 Sozial- und Integrationsdirektion aufgeführt. Die Einsichtnahme ist kostenlos. *
@@ -463,23 +513,25 @@ Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 
 Vorbehalten bleiben abweichende Bestimmungen nach Staatsvertrags-, Bundes- und interkantonalem Recht.
 
-2.2 Rechte und Pflichten der Gesundheitsfachpersonen *
-Art. 22 *
-Berufspflichten
-1
-Die Berufspflichten der Fachpersonen richten sich nach Artikel 40 MedBG.
-2
-
-Vorbehalten bleiben die nachfolgenden Bestimmungen dieses Abschnitts sowie die Vorschriften über die Rechte der Patientinnen und Patienten.
-
 1)
 
 Entspricht dem bisherigen Absatz 3
 
+11
+
 811.01
 
-10
+2.2 Rechte und Pflichten der Gesundheitsfachpersonen *
+Art. 22 *
+Berufspflichten
+1
+Die Berufspflichten richten sich nach dem für die Fachperson jeweils anwendbaren Bundesgesetz. *
+1a
 
+Für Fachpersonen, die gestützt auf das kantonale Recht einer Berufsausübungsbewilligung bedürfen, gelten die Berufspflichten des GesBG sinngemäss. *
+2
+
+Vorbehalten bleiben die nachfolgenden Bestimmungen dieses Unterabschnitts sowie die Vorschriften über die Rechte der Patientinnen und Patienten. *
 Art. 23 *
 Weigerung aus Gewissensgründen
 1
@@ -504,8 +556,14 @@ Sie darf sich nur durch eine andere Fachperson vertreten lassen, die als Inhaber
 Tätigkeit berechtigt ist. *
 3
 
-Sie kann wegen Krankheit, Ferien oder anderweitiger vorübergehender Verhinderung mit Bewilligung der zuständigen Stelle der Gesundheits-, Sozial- und
-Integrationsdirektion durch eine Person vertreten werden, welche die fachlichen Voraussetzungen erfüllt, aber nicht Inhaberin oder Inhaber einer Berufsausübungsbewilligung ist. *
+Die Fachperson kann wegen Krankheit, Ferien oder anderweitiger vorübergehender Verhinderung mit Bewilligung der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion durch eine Person vertreten werden, die die
+fachlichen Voraussetzungen erfüllt, aber nicht Inhaberin einer Berufsausübungsbewilligung ist. *
+
+811.01
+
+12
+
 Art. 26 *
 Dokumentationspflicht
 1
@@ -514,14 +572,7 @@ fortlaufend Aufzeichnungen zu führen und den Behandlungsverlauf angemessen zu d
 2
 
 Die Behandlungsdokumentation ist unter Beachtung der erforderlichen Sicherheitsmassnahmen so lange aufzubewahren, als sie für die Gesundheit der
-Patientin oder des Patienten von Interesse ist, mindestens aber während zehn
-Jahren. Der Regierungsrat kann für bestimmte Tätigkeiten längere Aufbewahrungsfristen vorsehen, wenn dies im Interesse der Patientinnen und Patienten
-liegt.
-
-11
-
-811.01
-
+Patientin oder des Patienten von Interesse ist, mindestens aber während zwanzig Jahren. *
 3
 
 Bei Praxisaufgabe besteht die Aufbewahrungspflicht im Rahmen von Absatz
@@ -552,6 +603,11 @@ Auskunftspflicht, Auskunftsrecht
 1
 Die Fachperson hat im Rahmen ihrer Berufsausübung festgestellte aussergewöhnliche Todesfälle unverzüglich den zuständigen Strafverfolgungsbehörden
 anzuzeigen.
+
+13
+
+811.01
+
 2
 
 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
@@ -562,11 +618,6 @@ die sexuelle Integrität schliessen lassen.
 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
 den zuständigen Behörden Wahrnehmungen zu melden, die bei einer im Rahmen des Justizvollzugs oder des Vollzugs der fürsorgerischen Unterbringung
 behandelten Person auf Gemeingefährlichkeit oder bei erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen. *
-
-811.01
-
-12
-
 3a
 
 Sie ist im Rahmen des Justizvollzugs zur Meldung gemäss Artikel 27 des
@@ -586,48 +637,75 @@ Art. 29–30 *
 
 Art. 30a *
 
-Notfalldienstpflicht
-1 Grundsatz
+Ambulanter Notfalldienst
+1 Notfalldienstpflicht *
 1
-Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Hebammen und
-Entbindungspfleger mit Berufsausübungsbewilligung sind verpflichtet, sich an
-einem Notfalldienst zu beteiligen. Sie sind für die Organisation des ambulanten
-Notfalldienstes selbst besorgt oder können dessen Organisation den Berufsverbänden übertragen.
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker sowie Hebammen und Entbindungspfleger mit Berufsausübungsbewilligung sind verpflichtet, sich an einem ambulanten Notfalldienst zu beteiligen. *
 2
 
 In Ortschaften mit mindestens zwei öffentlichen Apotheken sind deren Inhaberinnen und Inhaber verpflichtet, die Notfallversorgung mit Heilmitteln zu
 gewährleisten.
 3
 
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ist
-über die Organisation des ambulanten Notfalldienstes zu orientieren. Sie regelt
-die Organisation des ambulanten Notfalldienstes, wenn diese nicht anderweitig
-sichergestellt ist, und entscheidet bei Streitigkeiten aus der Notfalldienstpflicht. *
-Art. 30b * 2 Ausnahmen
-1
-Die Organisatoren des Notfalldienstes können bei Vorliegen eines wichtigen
-Grundes eine Person auf Gesuch hin von der Notfalldienstpflicht befreien oder
-sie von dieser Pflicht ausschliessen.
-2
+Notfalldienstpflichtige Fachpersonen können auf Gesuch hin von der Notfalldienstleistung befreit oder ausgeschlossen werden, wenn ein wichtiger Grund
+vorliegt. *
 
-Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen
-können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur Sicherstellung der Versorgung
-notwendig ist.
 1)
 2)
 
 BSG 341.1
 BSG 271.1
 
-13
+811.01
+
+14
+
+Art. 30b * 2 Organisation *
+1
+Für die Organisation des ambulanten Notfalldienstes sind die Berufsverbände
+der Berufsgruppen nach Artikel 30a verantwortlich. *
+2
+
+Sie erlassen Notfalldienstreglemente, die für alle notfalldienstpflichtigen Fachpersonen verbindlich sind. *
+3
+
+Sie setzen die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion über erlassene Notfalldienstreglemente und deren Änderungen unverzüglich in Kenntnis. *
+4
+
+Ist die Organisation des ambulanten Notfalldienstes nicht mehr gewährleistet,
+kann die Gesundheits-, Sozial- und Integrationsdirektion die erforderlichen
+Massnahmen einschliesslich der Erhebung und der Verwendung der Ersatzabgaben nach Artikel 30c Absatz 1 zur Sicherstellung der ambulanten Notfallversorgung der Bevölkerung anordnen. *
+Art. 30c * 3 Ersatzabgabe
+1
+Fachpersonen, die keinen ambulanten Notfalldienst leisten, haben eine
+Ersatzabgabe von höchstens 500 Franken pro Notfalldienst und höchstens
+15'000 Franken pro Jahr an die Organisatoren des ambulanten Notfalldienstes
+zu entrichten.
+2
+
+Die erhobenen Ersatzabgaben sind zweckgebunden für die Sicherstellung
+des kantonalen ambulanten Notfalldienstes zu verwenden.
+3
+
+Die Organisatoren des ambulanten Notfalldienstes informieren die zuständige
+Stelle der Gesundheits-, Sozial- und Integrationsdirektion in einer jährlichen
+Zusammenstellung über die Höhe und die Verwendung der erhobenen Ersatzabgaben sowie über die Anzahl der von der Notfalldienstleistung befreiten oder
+ausgeschlossenen Fachpersonen einschliesslich der Gründe dafür.
+Art. 30d * 4 Streitigkeiten
+1
+Bei Streitigkeiten aus der Notfalldienstpflicht können die betroffene Fachperson und der betroffene Berufsverband bei der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion in einer begründeten Eingabe um verbindliche Beilegung der Streitigkeit nachsuchen.
+2
+
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erlässt eine Verfügung.
+
+15
 
 811.01
 
 3
 
-Fachpersonen, die keinen Notfalldienst leisten, haben eine Ersatzabgabe an
-die Organisatoren des Notfalldienstes zu entrichten. Die Ersatzabgabe beträgt
-500 Franken pro Notfalldienst, jedoch höchstens 15'000 Franken pro Jahr. *
+Die betroffene Fachperson und der betroffene Berufsverband haben Parteistellung. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den
+Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
 Art. 31 *
 
 Heilmittelversorgung
@@ -668,10 +746,13 @@ Art. 34 *
 Forschung am Menschen
 1
 Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
+1)
+
+BSG 155.21
 
 811.01
 
-14
+16
 
 2
 
@@ -719,7 +800,7 @@ Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen
 Zwecken ist nur zulässig, wenn die verstorbene Person oder an ihrer Stelle die
 nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben. *
 
-15
+17
 
 811.01
 
@@ -771,7 +852,7 @@ den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleibe
 
 811.01
 
-16
+18
 
 Art. 39a * Einsicht, Herausgabe
 1
@@ -828,7 +909,7 @@ Art. 43–43a *
 
 …
 
-17
+19
 
 811.01
 
@@ -851,8 +932,9 @@ Gesetzes *
 Art. 46 *
 Rechtspflege
 1
-Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und
-Gemeinden gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege2) und des Gemeindegesetzes3).
+Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Kanton und
+Gemeinden gelten die Vorschriften des VRPG und des Gemeindegesetzes
+vom 16. März 1998 (GG)2). *
 Art. 47 *
 
 Strafbestimmungen
@@ -868,7 +950,6 @@ d
 1)
 
 2)
-3)
 
 wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen
 bewilligungspflichtigen Betrieb ohne Bewilligung oder auf Grund einer
@@ -881,12 +962,11 @@ wer eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder v
 
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
-BSG 155.21
 BSG 170.11
 
 811.01
 
-18
+20
 
 Art. 48 *
 2 Andere Widerhandlungen
@@ -924,7 +1004,7 @@ die einer verbotenen Tätigkeit dienen oder gedient haben. *
 Vermögensvorteile, die aufgrund einer Verletzung dieses Gesetzes oder der
 gestützt darauf erlassenen Ausführungsbestimmungen und Verfügungen erlangt wurden, verfallen ohne Rücksicht auf die Strafbarkeit der Verletzung zugunsten des Staates Bern.
 
-19
+21
 
 811.01
 
@@ -972,7 +1052,7 @@ Art. 55 *
 
 811.01
 
-20
+22
 
 T1 Übergangsbestimmungen der Änderung vom 16.03.1993 *
 Art. T1-1 *
@@ -1010,7 +1090,7 @@ RRB Nr. 4718 vom 19. Dezember 1984:
 Betriebsbewilligung (Art. 17 und Art. 38 Bst. h) und Psychotherapeuten (Art. 38
 Bst. k) treten mit dem Erlass der entsprechenden Verordnung in Kraft.
 
-21
+23
 
 811.01
 
@@ -1283,7 +1363,7 @@ Beschluss
 19.01.2010
 19.01.2010
 
-22
+24
 Inkrafttreten
 01.01.2002
 01.01.2002
@@ -1472,7 +1552,7 @@ BAG-Fundstelle
 10-86
 10-86
 
-23
+25
 Beschluss
 19.01.2010
 19.01.2010
@@ -1710,6 +1790,9 @@ BAG-Fundstelle
 21-001
 
 811.01
+
+26
+
 Beschluss
 16.12.2020
 16.12.2020
@@ -1730,8 +1813,21 @@ Beschluss
 16.12.2020
 16.12.2020
 09.03.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 
-24
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -1752,6 +1848,44 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+02.12.2021
+
+01.01.2023
+
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 17b Abs. 1
@@ -1773,6 +1907,32 @@ Art. 38 Abs. 1
 Art. 49a Abs. 1
 Art. 50 Abs. 1
 Art. 16a Abs. 1
+Art. 1 Abs. 3
+Art. 4a Abs. 1
+Art. 4a Abs. 2
+Titel 1.2
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15b Abs. 1, b
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1,
+c1
+Art. 15b Abs. 1,
+c2
+Art. 15b Abs. 2
+Art. 16a Abs. 1
+Art. 17
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 17b1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19a
 
 Änderung
 geändert
@@ -1794,6 +1954,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 
 BAG-Fundstelle
 21-001
@@ -1815,35 +1989,209 @@ BAG-Fundstelle
 21-001
 21-001
 21-121
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
 
-25
+eingefügt
+
+22-073
+
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+
+27
+Beschluss
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 
 811.01
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+Art. 19a Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 1, c
+Art. 20 Abs. 1, d
+Art. 22 Abs. 1
+Art. 22 Abs. 1a
+Art. 22 Abs. 2
+Art. 25 Abs. 3
+Art. 26 Abs. 2
+Art. 28 Abs. 4
+Art. 30a
+Art. 30a Abs. 1
+Art. 30a Abs. 3
+Art. 30b
+Art. 30b Abs. 1
+Art. 30b Abs. 2
+Art. 30b Abs. 3
+Art. 30b Abs. 4
+Art. 30c
+Art. 30d
+Art. 46 Abs. 1
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+
+811.01
+
+28
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Erlasstitel
 Art. 1 Abs. 3
+Art. 1 Abs. 3
 Art. 3 Abs. 2
 Art. 4
 Art. 4 Abs. 2
 Art. 4a
+Art. 4a Abs. 1
+Art. 4a Abs. 2
 Art. 5 Abs. 2
 Art. 5 Abs. 2, c
 Art. 5 Abs. 2, d
 Art. 5 Abs. 2, e
 Art. 5 Abs. 2, f
+Titel 1.2
 Art. 8
 Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 3
 Art. 8 Abs. 3
 Art. 8 Abs. 4
+Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 11
@@ -1851,107 +2199,98 @@ Titel 2
 Art. 14
 Art. 15
 Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15a
-Art. 15b
-Art. 15b Abs. 1, c
-Art. 15b Abs. 1, d
-Art. 15b Abs. 1, e
-Art. 15b Abs. 1, f
-Art. 15b Abs. 1, g
-Art. 15b Abs. 2
-Art. 15b Abs. 3
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 1
 
 Beschluss
 02.12.1984
 06.02.2001
 16.03.1993
+02.12.2021
 06.02.2001
 19.01.2010
 09.09.2015
 16.03.1993
+02.12.2021
+02.12.2021
 19.01.2010
 19.01.2010
 19.01.2010
 19.01.2010
 19.01.2010
+02.12.2021
 10.03.1993
 16.12.2020
 16.12.2020
 29.10.1997
 16.12.2020
 29.10.1997
+02.12.2021
+10.03.1993
+16.12.2020
+02.12.2021
+02.12.2021
+02.12.2021
 10.03.1993
 16.12.2020
 10.03.1993
 16.12.2020
-10.03.1993
-16.12.2020
+02.12.2021
 28.03.2006
 06.02.2001
 06.02.2001
 06.02.2001
 16.12.2020
+02.12.2021
 19.01.2010
+02.12.2021
 06.02.2001
-06.02.2001
-19.01.2010
-19.01.2010
-19.01.2010
-19.01.2010
-19.01.2010
-19.01.2010
-19.01.2010
-06.02.2001
-19.01.2010
-16.12.2020
 
 Inkrafttreten
 01.01.1985
 01.01.2002
 01.01.1994
+01.01.2023
 01.01.2002
 01.01.2011
 01.01.2017
 01.01.1994
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2023
 01.01.1993
 01.03.2021
 01.03.2021
 01.01.1998
 01.03.2021
 01.01.1998
+01.01.2023
+01.01.1993
+01.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.1993
 01.03.2021
 01.01.1993
 01.03.2021
-01.01.1993
-01.03.2021
+01.01.2023
 01.01.2010
 01.01.2002
 01.01.2002
 01.01.2002
 01.03.2021
+01.01.2023
 01.01.2011
+01.01.2023
 01.01.2002
-01.01.2002
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2011
-01.03.2021
 
 Änderung
 Erstfassung
@@ -1960,9 +2299,259 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+BAG-Fundstelle
+1984 d 191 | f 197
+01-83
+1993 d 233 | f 245
+22-073
+01-83
+10-86
+16-079
+1993 d 233 | f 245
+22-073
+22-073
+10-86
+10-86
+10-86
+10-86
+10-86
+22-073
+1993 d 221 | f 224
+21-001
+21-001
+97-95
+21-001
+97-95
+22-073
+1993 d 221 | f 224
+21-001
+22-073
+22-073
+22-073
+1993 d 221 | f 224
+21-001
+1993 d 221 | f 224
+21-001
+22-073
+08-134, 09-90
+01-83
+01-83
+01-83
+21-001
+22-073
+10-86
+22-073
+01-83
+
+29
+Element
+Art. 15b
+Art. 15b Abs. 1, b
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1,
+c1
+Art. 15b Abs. 1,
+c2
+Art. 15b Abs. 1, d
+Art. 15b Abs. 1, e
+Art. 15b Abs. 1, f
+Art. 15b Abs. 1, g
+Art. 15b Abs. 2
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16a
+Art. 16a Abs. 1
+Art. 16a Abs. 1
+Art. 16b
+Art. 17
+Art. 17
+Art. 17 Abs. 1
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 17b
+Art. 17b
+Art. 17b Abs. 1
+Art. 17b1
+Art. 17c
+Art. 17c Abs. 1
+Art. 18
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19
+Art. 19a
+Art. 19a
+Art. 19a Abs. 1
+Art. 19a Abs. 1
+Art. 19a Abs. 2
+
+811.01
+Beschluss
+06.02.2001
+02.12.2021
+19.01.2010
+02.12.2021
+02.12.2021
+
+Inkrafttreten
+01.01.2002
+01.01.2023
+01.01.2011
+01.01.2023
+01.01.2023
+
+Änderung
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+01-83
+22-073
+10-86
+22-073
+22-073
+
+02.12.2021
+
+01.01.2023
+
+eingefügt
+
+22-073
+
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+02.12.2021
+19.01.2010
+06.02.2001
+19.01.2010
+16.12.2020
+06.02.2001
+09.03.2021
+02.12.2021
+06.02.2001
+19.01.2010
+02.12.2021
+16.12.2020
+19.01.2010
+16.12.2020
+02.12.2021
+02.12.2021
+19.01.2010
+16.12.2020
+16.12.2020
+02.12.2021
+13.06.2013
+16.12.2020
+19.01.2010
+13.06.2013
+02.12.2021
+02.12.2021
+06.02.2001
+06.02.2001
+02.12.2021
+16.12.2020
+02.12.2021
+16.12.2020
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2023
+01.01.2011
+01.01.2002
+01.01.2011
+01.03.2021
+01.01.2002
+01.01.2022
+01.01.2023
+01.01.2002
+01.01.2011
+01.01.2023
+01.03.2021
+01.01.2011
+01.03.2021
+01.01.2023
+01.01.2023
+01.01.2011
+01.03.2021
+01.03.2021
+01.01.2023
+01.01.2014
+01.03.2021
+01.01.2011
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2002
+01.01.2002
+01.01.2023
+01.03.2021
+01.01.2023
+01.03.2021
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1971,98 +2560,72 @@ Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+eingefügt
 eingefügt
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
+Titel geändert
 geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
 
-BAG-Fundstelle
-1984 d 191 | f 197
+10-86
+10-86
+10-86
+10-86
+10-86
+22-073
+10-86
 01-83
-1993 d 233 | f 245
+10-86
+21-001
+01-83
+21-121
+22-073
 01-83
 10-86
-16-079
-1993 d 233 | f 245
-10-86
-10-86
-10-86
-10-86
-10-86
-1993 d 221 | f 224
-21-001
-21-001
-97-95
-21-001
-97-95
-1993 d 221 | f 224
-21-001
-1993 d 221 | f 224
-21-001
-1993 d 221 | f 224
-21-001
-08-134, 09-90
-01-83
-01-83
-01-83
+22-073
 21-001
 10-86
+21-001
+22-073
+22-073
+10-86
+21-001
+21-001
+22-073
+13-89
+21-001
+10-86
+13-89
+22-073
+22-073
 01-83
 01-83
-10-86
-10-86
-10-86
-10-86
-10-86
-10-86
-10-86
-01-83
-10-86
+22-073
+21-001
+22-073
 21-001
 
 811.01
 Element
-Art. 16a
-Art. 16a Abs. 1
-Art. 16b
-Art. 17
-Art. 17 Abs. 1
-Art. 17a
-Art. 17a Abs. 1
-Art. 17b
-Art. 17b
-Art. 17b Abs. 1
-Art. 17c
-Art. 17c Abs. 1
-Art. 18
-Art. 18
-Art. 19
-Art. 19a
-Art. 19a Abs. 1
-Art. 19a Abs. 2
 Art. 20
 Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 1, c
+Art. 20 Abs. 1, d
 Art. 20 Abs. 2
 Art. 20 Abs. 3
 Art. 20 Abs. 3
@@ -2071,12 +2634,17 @@ Titel 2.2
 Art. 22
 Art. 22
 Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1a
+Art. 22 Abs. 2
 Art. 23
 Art. 24
 Art. 25
 Art. 25 Abs. 2
 Art. 25 Abs. 3
+Art. 25 Abs. 3
 Art. 26
+Art. 26 Abs. 2
 Art. 26 Abs. 5
 Art. 27
 Art. 27 Abs. 2
@@ -2085,32 +2653,27 @@ Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 28 Abs. 3a
 Art. 28 Abs. 4
+Art. 28 Abs. 4
 Art. 29
 Art. 30
 Art. 30a
+Art. 30a
+Art. 30a Abs. 1
+Art. 30a Abs. 3
+Art. 30a Abs. 3
+Art. 30b
+Art. 30b
+Art. 30b Abs. 1
 
-26
+30
 Beschluss
 06.02.2001
-09.03.2021
-06.02.2001
-19.01.2010
 16.12.2020
-19.01.2010
-16.12.2020
-19.01.2010
-16.12.2020
-16.12.2020
-13.06.2013
-16.12.2020
-19.01.2010
-13.06.2013
-06.02.2001
-06.02.2001
-16.12.2020
-16.12.2020
-06.02.2001
-16.12.2020
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 16.12.2020
 19.01.2010
 16.12.2020
@@ -2119,12 +2682,17 @@ Beschluss
 25.06.1996
 09.09.1997
 19.01.2010
+02.12.2021
+02.12.2021
+02.12.2021
 19.01.2010
 19.01.2010
 06.02.2001
 16.12.2020
 16.12.2020
+02.12.2021
 06.02.2001
+02.12.2021
 16.12.2020
 06.02.2001
 16.12.2020
@@ -2133,31 +2701,26 @@ Beschluss
 23.01.2018
 23.01.2018
 11.06.2009
+02.12.2021
 19.01.2010
 19.01.2010
 06.02.2001
+02.12.2021
+02.12.2021
+16.12.2020
+02.12.2021
+06.02.2001
+02.12.2021
+02.12.2021
 
 Inkrafttreten
 01.01.2002
-01.01.2022
-01.01.2002
-01.01.2011
 01.03.2021
-01.01.2011
-01.03.2021
-01.01.2011
-01.03.2021
-01.03.2021
-01.01.2014
-01.03.2021
-01.01.2011
-01.01.2014
-01.01.2002
-01.01.2002
-01.03.2021
-01.03.2021
-01.01.2002
-01.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.03.2021
 01.01.2011
 01.03.2021
@@ -2166,12 +2729,17 @@ Inkrafttreten
 01.02.1997
 01.07.1998
 01.01.2011
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2002
 01.03.2021
 01.03.2021
+01.01.2023
 01.01.2002
+01.01.2023
 01.03.2021
 01.01.2002
 01.03.2021
@@ -2180,78 +2748,73 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.01.2011
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2002
+01.01.2023
+01.01.2023
+01.03.2021
+01.01.2023
+01.01.2002
+01.01.2023
+01.01.2023
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
 eingefügt
 Titel geändert
 geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
 01-83
-21-121
-01-83
-10-86
 21-001
-10-86
-21-001
-10-86
-21-001
-21-001
-13-89
-21-001
-10-86
-13-89
-01-83
-01-83
-21-001
-21-001
-01-83
-21-001
+22-073
+22-073
+22-073
+22-073
+22-073
 21-001
 10-86
 21-001
@@ -2260,12 +2823,17 @@ BAG-Fundstelle
 97-3
 98-12
 10-86
+22-073
+22-073
+22-073
 10-86
 10-86
 01-83
 21-001
 21-001
+22-073
 01-83
+22-073
 21-001
 01-83
 21-001
@@ -2274,15 +2842,26 @@ BAG-Fundstelle
 18-074
 18-074
 09-148, 10-44
+22-073
 10-86
 10-86
 01-83
+22-073
+22-073
+21-001
+22-073
+01-83
+22-073
+22-073
 
-27
+31
 Element
-Art. 30a Abs. 3
-Art. 30b
+Art. 30b Abs. 2
 Art. 30b Abs. 3
+Art. 30b Abs. 3
+Art. 30b Abs. 4
+Art. 30c
+Art. 30d
 Art. 31
 Art. 32
 Art. 32 Abs. 1
@@ -2322,15 +2901,15 @@ Art. 41e
 Titel 4
 Art. 43
 Art. 43a
-Art. 45a
-Art. 45a
-Art. 45b
 
 811.01
 Beschluss
-16.12.2020
-06.02.2001
+02.12.2021
 19.01.2010
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 19.01.2010
 06.02.2001
 16.12.2020
@@ -2370,14 +2949,14 @@ Beschluss
 06.02.2001
 27.11.2000
 27.11.2000
-29.11.2000
-05.06.2005
-29.11.2000
 
 Inkrafttreten
-01.03.2021
-01.01.2002
+01.01.2023
 01.01.2011
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2002
 01.03.2021
@@ -2417,14 +2996,14 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
-01.08.2001
-01.01.2006
-01.08.2001
 
 Änderung
 geändert
-eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2464,14 +3043,14 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
-aufgehoben
-geändert
 
 BAG-Fundstelle
-21-001
-01-83
+22-073
 10-86
+22-073
+22-073
+22-073
+22-073
 10-86
 01-83
 21-001
@@ -2511,12 +3090,12 @@ BAG-Fundstelle
 01-83
 01-48
 01-48
-01-43
-05-106
-01-43
 
 811.01
 Element
+Art. 45a
+Art. 45a
+Art. 45b
 Art. 45b
 Art. 45c
 Art. 45c
@@ -2524,6 +3103,7 @@ Art. 45d
 Art. 45d
 Titel 5
 Art. 46
+Art. 46 Abs. 1
 Art. 47
 Art. 47 Abs. 1
 Art. 48
@@ -2537,8 +3117,11 @@ Art. T1-1
 Titel T2
 Art. T2-1
 
-28
+32
 Beschluss
+29.11.2000
+05.06.2005
+29.11.2000
 05.06.2005
 29.11.2000
 05.06.2005
@@ -2546,6 +3129,7 @@ Beschluss
 05.06.2005
 06.02.2001
 17.09.1992
+02.12.2021
 06.02.2001
 14.12.2004
 14.12.2004
@@ -2560,6 +3144,9 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
+01.08.2001
+01.01.2006
+01.08.2001
 01.01.2006
 01.08.2001
 01.01.2006
@@ -2567,6 +3154,7 @@ Inkrafttreten
 01.01.2006
 01.01.2002
 15.12.1992
+01.01.2023
 01.01.2002
 01.01.2007
 01.01.2007
@@ -2581,11 +3169,15 @@ Inkrafttreten
 01.01.2002
 
 Änderung
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2602,6 +3194,9 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+01-43
+05-106
+01-43
 05-106
 01-43
 05-106
@@ -2609,6 +3204,7 @@ BAG-Fundstelle
 05-106
 01-83
 1992 d 332 | f 346
+22-073
 01-83
 06-129
 06-129
