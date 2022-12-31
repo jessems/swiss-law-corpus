@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-282-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-282-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de l’intérieur
 
 (Org DFI)
 
-du 28 juin 2000 (Etat le 1<sup>er</sup> janvier 2022)
+du 28 juin 2000 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -36,12 +36,14 @@ Il poursuit les objectifs suivants:
 
 - a. promouvoir le bien-être physique, psychique et social des personnes vivant en Suisse et veiller à les protéger contre les dangers susceptibles de menacer leur santé et contre les risques sociaux;
 - b.[^3] …
-- c. fournir les données et les informations nécessaires pour mieux comprendre la société;
+- c.[^4] fournir des données et des informations nécessaires à l’accomplissement des tâches de la Confédération et à une meilleure compréhension de la société;
+- c<sup>bis</sup>.[^5] coordonner la standardisation et l’harmonisation des données nécessaires à la mise en œuvre de l’utilisation multiple des données;
+- c<sup>ter</sup>.[^6] promouvoir le développement de la science des données au sein de la Confédération;
 - d. conserver et transmettre le patrimoine culturel et documentaire de la Suisse;
 - e. promouvoir la diversité culturelle, la création artistique et la compréhension entre les communautés linguistiques et culturelles;
 - f. lutter contre la discrimination et promouvoir l’égalité des chances;
 - g. promouvoir le bien-être des enfants, des jeunes et des familles.
-- h.[^4] garantir la santé et le bien-être des animaux.
+- h.[^7] garantir la santé et le bien-être des animaux.
 
 ###### Art. 2 Principes régissant l’activité du DFI
 
@@ -49,7 +51,7 @@ Le DFI poursuit ses objectifs et accomplit ses tâches tout en respectant les pr
 
 - a. il travaille en étroite collaboration avec les cantons, les communes, les organisations non étatiques, les partenaires sociaux et les associations économiques;
 - b. il respecte le principe de la subsidiarité;
-- c. il vise des solutions compréhensibles, équitables et tournées vers l’avenir et veille à la rapidité des procédures;
+- c.[^8] il vise des solutions compréhensibles, équitables et tournées vers l’avenir et veille à la rapidité des procédures et du traitement de l’information et à leur déroulement sous forme numérique;
 - d. il recherche la coopération internationale, notamment au niveau européen;
 - e. il pratique, dans le cadre de ses activités, une politique d’information claire et ouverte.
 
@@ -57,7 +59,7 @@ Le DFI poursuit ses objectifs et accomplit ses tâches tout en respectant les pr
 
 ## Section 1 Secrétariat général
 
-###### Art. 3 Fonctions[^5]
+###### Art. 3 Fonctions[^9]
 
 <sup>1</sup>
 
@@ -75,12 +77,12 @@ Il accomplit en outre les tâches particulières suivantes:
 
 - a. surveillance des fondations d’utilité publique assujetties à la Confédération;
 - b. instruction des recours interjetés contre des offices du DFI;
-- c.[^6] il dirige le Service de lutte contre le racisme et assure le secrétariat de la Commission fédérale contre le racisme;
-- d.[^7] défense, au sein du département, en accord avec le Secrétariat général du Département fédéral de l’économie, de la formation et de la recherche (DEFR), des intérêts du propriétaire à l’égard d’Identitas SA (art. 7*a* de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^8]).
+- c.[^10] il dirige le Service de lutte contre le racisme et assure le secrétariat de la Commission fédérale contre le racisme;
+- d.[^11] défense, au sein du département, en accord avec le Secrétariat général du Département fédéral de l’économie, de la formation et de la recherche (DEFR), des intérêts du propriétaire à l’égard d’Identitas SA (art. 7*a* de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^12]).
 
-###### Art. 3a[^9] Bureau fédéral de l’égalité pour les personnes handicapées
+###### Art. 3a[^13] Bureau fédéral de l’égalité pour les personnes handicapées
 
-Le Bureau fédéral de l’égalité pour les personnes handicapées accomplit les tâches qui lui incombent en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés[^10] et de l’ordonnance du 19 novembre 2003 sur l’égalité pour les handicapés[^11].
+Le Bureau fédéral de l’égalité pour les personnes handicapées accomplit les tâches qui lui incombent en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés[^14] et de l’ordonnance du 19 novembre 2003 sur l’égalité pour les handicapés[^15].
 
 ## Section 2 Dispositions communes aux offices
 
@@ -88,41 +90,43 @@ Le Bureau fédéral de l’égalité pour les personnes handicapées accomplit l
 
 <sup>1</sup> Les objectifs définis aux art. 5 à 13 de la présente ordonnance constituent pour les unités administratives du DFI les lignes directrices qui servent à l’accomplissement des tâches et à l’exercice des compétences fixées par la législation fédérale.
 
-<sup>2</sup> La préparation des actes normatifs fédéraux et des conventions internationales relevant de leur propre domaine incombe en principe aux offices; dans le domaine international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le DEFR (affaires économiques extérieures).[^12]
+<sup>2</sup> La préparation des actes normatifs fédéraux et des conventions internationales relevant de leur propre domaine incombe en principe aux offices; dans le domaine international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le DEFR (affaires économiques extérieures).[^16]
 
 <sup>3</sup> Dans leur domaine, les offices assument les tâches d’exécution qui leur sont dévolues par la législation fédérale et par les conventions de droit international public.
 
-<sup>4</sup> Dans l’accomplissement de leurs tâches et dans le cadre des objectifs de la Suisse en matière de politique extérieure, les offices, après entente avec le DFAE, le DEFR[^13] (affaires économiques extérieures) et, le cas échéant, d’autres départements ou offices, représentent la Suisse au sein d’organisations internationales et participent aux travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et à l’application de conventions internationales.
+<sup>4</sup> Dans l’accomplissement de leurs tâches et dans le cadre des objectifs de la Suisse en matière de politique extérieure, les offices, après entente avec le DFAE, le DEFR[^17] (affaires économiques extérieures) et, le cas échéant, d’autres départements ou offices, représentent la Suisse au sein d’organisations internationales et participent aux travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et à l’application de conventions internationales.
 
 ## Section 3 Offices
 
-###### Art. 5 Bureau fédéral de l’égalité entre femmes et hommes
+###### Art. 5[^18] Bureau fédéral de l’égalité entre femmes et hommes
 
-<sup>1</sup> Le Bureau fédéral de l’égalité entre femmes et hommes (BFEG) est l’autorité compétente pour toutes les questions relevant de l’égalité entre les sexes.
+<sup>1</sup> Le Bureau fédéral de l’égalité entre femmes et hommes (BFEG) est l’autorité compétente pour les questions relevant de l’égalité entre les sexes.
 
 <sup>2</sup>
 
 Il poursuit notamment les objectifs suivants:
 
 - a. lutter contre toute forme de discrimination directe ou indirecte entre les sexes;
-- b. encourager et garantir l’égalité entre les sexes dans tous les domaines de la vie.
+- b. encourager et garantir l’égalité entre les sexes dans tous les domaines de la vie;
+- c. prévenir et combattre la violence envers les femmes et la violence domestique.
 
 <sup>3</sup>
 
 Dans ce cadre, le BFEG exerce les fonctions suivantes:
 
-- a. participer à l’élaboration des actes normatifs édictés par la Confédération, dans la mesure où ceux-ci sont importants pour l’égalité entre les sexes;
-- b. traiter les questions relevant de la politique de l’égalité entre les sexes, élaborer des recommandations à l’intention des autorités et des particuliers et effectuer des expertises;
-- c. informer et sensibiliser l’opinion publique en participant à des projets d’importance nationale ou internationale, en organisant des colloques, en éditant des publications et en gérant un centre de documentation;
+- a. traiter les questions relevant de la politique de l’égalité entre les sexes;
+- b. participer à l’élaboration des actes normatifs édictés par la Confédération qui sont importants pour l’égalité entre les sexes;
+- c. élaborer des recommandations à l’intention des autorités et des particuliers et effectuer des expertises;
+- d. informer et sensibiliser l’opinion publique en participant à des projets d’importance nationale ou internationale, en organisant des colloques et en éditant des publications;
+- e. être l’organe de coordination visé à l’art. 10 de la Convention d’Istanbul du 11 mai 2011[^19];
+- f. accorder les aides financières prévues dans la loi du 24 mars 1995 sur l’égalité[^20] ainsi que dans l’ordonnance du 13 novembre 2019 contre la violence à l’égard des femmes et la violence domestique[^21] et surveiller la mise en œuvre des programmes d’encouragement et mesures financés.
 
 <sup>4</sup>
 
 Il accomplit en outre les tâches particulières suivantes:
 
-- a. examiner les demandes d’aides financières prévues par la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes[^14] et surveiller la mise en œuvre des programmes d’encouragement;
-- b. échanger des informations avec la Commission fédérale pour les questions féminines.
-
-<sup>5</sup> L’Office fédéral du personnel est compétent pour les questions d’égalité entre femmes et hommes au sein de l’administration fédérale.
+- a. mettre gratuitement à la disposition de tous les employeurs l’outil d’analyse standard visé à l’art. 13*c*, al. 2, de la loi sur l’égalité;
+- b. effectuer des contrôles en matière d’égalité salariale conformément à l’art. 4 de l’ordonnance du 12 février 2020 sur les marchés publics[^22].
 
 ###### Art. 6 Office fédéral de la culture
 
@@ -142,20 +146,20 @@ Dans ce cadre, l’OFC exerce les fonctions suivantes:
 - a. élaborer et mettre en œuvre une politique culturelle globale de la Confédération;
 - b. définir et exécuter, avec les organismes de la Confédération et en collaboration avec des tiers, les mesures d’encouragement nécessaires dans tous les domaines de la création artistique, notamment le cinéma, les beaux-arts et les arts appliqués, la protection des monuments historiques, la protection des sites et l’archéologie;
 - c. participer à la préparation et à l’élaboration des actes normatifs relevant du domaine culturel, en surveiller et coordonner l’exécution;
-- d.[^15] réglementer le transfert des biens culturels et gérer le service spécialisé;
+- d.[^23] réglementer le transfert des biens culturels et gérer le service spécialisé;
 - e. gérer et encourager les institutions qui ont pour mission de collecter, conserver, exploiter ou rendre accessibles les biens culturels.
 
 <sup>4</sup>
 
 Il accomplit en outre les tâches particulières suivantes:
 
-- a.[^16] …
+- a.[^24] …
 - b. encourager l’éducation des jeunes Suisses de l’étranger;
 - c. soutenir la minorité culturelle des Yéniches.
 
 ###### Art. 7 Archives fédérales suisses
 
-<sup>1</sup> Les Archives fédérales suisses (AFS)[^17] sont l’autorité compétente pour l’archivage des documents de la Confédération.
+<sup>1</sup> Les Archives fédérales suisses (AFS)[^25] sont l’autorité compétente pour l’archivage des documents de la Confédération.
 
 <sup>2</sup>
 
@@ -198,7 +202,7 @@ Dans ce cadre, MétéoSuisse exerce les fonctions suivantes:
 
 ###### Art. 9 Office fédéral de la santé publique
 
-<sup>1</sup> L’Office fédéral de la santé publique (OFSP) est l’autorité compétente en matière de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé, de la sécurité sociale dans le domaine de la maladie et des accidents et des domaines de la protection des consommateurs qui lui ont été délégués.[^18]
+<sup>1</sup> L’Office fédéral de la santé publique (OFSP) est l’autorité compétente en matière de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé, de la sécurité sociale dans le domaine de la maladie et des accidents et des domaines de la protection des consommateurs qui lui ont été délégués.[^26]
 
 <sup>2</sup>
 
@@ -208,51 +212,62 @@ Il poursuit notamment les objectifs suivants:
 - b. détecter rapidement les nouvelles menaces pour la santé et être prêt à parer efficacement aux crises à tout moment;
 - c. fournir à la population et aux acteurs de la santé les informations nécessaires sur les questions concernant la santé et l’évolution de cette dernière;
 - d. protéger les consommateurs contre les fraudes dans son domaine d’activité;
-- e.[^19] garantir et développer durablement la sécurité sociale en ce qui concerne les conséquences de la maladie et des accidents;
-- f.[^20] garantir à l’ensemble de la population l’accès à des soins médicaux complets et de bonne qualité, à des coûts qui restent supportables.
+- e.[^27] garantir et développer durablement la sécurité sociale en ce qui concerne les conséquences de la maladie et des accidents;
+- f.[^28] garantir à l’ensemble de la population l’accès à des soins médicaux complets et de bonne qualité, à des coûts qui restent supportables.
 
 <sup>3</sup>
 
 Dans ce cadre, l’OFSP exerce les fonctions suivantes:
 
 - a.
-  participer à la préparation et à l’élaboration des actes normatifs concernant la santé publique et la sécurité sociale pour ce qui est des conséquences de la maladie et des accidents; surveiller et coordonner leur exécution, notamment dans les domaines suivants:[^21]
+  participer à la préparation et à l’élaboration des actes normatifs concernant la santé publique et la sécurité sociale pour ce qui est des conséquences de la maladie et des accidents; surveiller et coordonner leur exécution, notamment dans les domaines suivants:[^29]
   - 1. la lutte contre les maladies transmissibles, les maladies très répandues ou particulièrement dangereuses, et plus particulièrement la prévention des dépendances ainsi que les mesures de surveillance dans ce domaine,
   - 2. la protection contre les rayonnements,
   - 3. la transplantation d’organes, de tissus et de cellules,
-  - 4.[^22] la procréation médicalement assistée sous réserve des compétences de l’Office fédéral de l’état civil et de l’Office fédéral de la statistique,
-  - 5.[^23] l’analyse génétique humaine sous réserve des compétences de l’Office fédéral de la police,
-  - 6.[^24] la recherche sur l’être humain, y compris la recherche sur les cellules souches embryonnaires humaines,
-  - 7.[^25] les produits thérapeutiques, le tabac, les autres produits destinés à être fumés et les produits du tabac, les stupéfiants, les organismes et les produits chimiques,
-  - 8.[^26] la formation, la formation postgrade et la formation continue dans les filières médicales universitaires,
-  - 9.[^27] l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
-- b.[^28] piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans les domaines de la formation, de la formation postgrade et de la formation continue dans les filières médicales universitaires;
-- c.[^29] participer au pilotage de processus importants en matière de politique de la santé et de politique sociale et à l’élaboration des bases nécessaires à cet égard;
-- d.[^30] fournir des informations sur la protection de la santé, des assurés et des consommateurs;
+  - 4.[^30] la procréation médicalement assistée sous réserve des compétences de l’Office fédéral de l’état civil et de l’Office fédéral de la statistique,
+  - 5.[^31] l’analyse génétique humaine sous réserve des compétences de l’Office fédéral de la police,
+  - 6.[^32] la recherche sur l’être humain, y compris la recherche sur les cellules souches embryonnaires humaines,
+  - 7.[^33] les produits thérapeutiques, le tabac, les autres produits destinés à être fumés et les produits du tabac, les stupéfiants, les organismes et les produits chimiques,
+  - 8.[^34] la formation, la formation postgrade et la formation continue dans les filières médicales universitaires,
+  - 9.[^35] l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
+- b.[^36] piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans les domaines de la formation, de la formation postgrade et de la formation continue dans les filières médicales universitaires;
+- c.[^37] participer au pilotage de processus importants en matière de politique de la santé et de politique sociale et à l’élaboration des bases nécessaires à cet égard;
+- d.[^38] fournir des informations sur la protection de la santé, des assurés et des consommateurs;
 - e. étudier les effets des mesures législatives et autres sur la santé;
 - f. assurer une collaboration active sur le plan international.
 
-###### Art. 10 Office fédéral de la statistique
+###### Art. 10[^39] Office fédéral de la statistique
 
-<sup>1</sup> L’Office fédéral de la statistique (OFS) est l’autorité compétente en matière de statistique officielle suisse.
+<sup>1</sup> L’Office fédéral de la statistique (OFS) est l’autorité compétente en matière de statistique officielle suisse. Il est responsable de la coordination de la gestion des données de la Confédération, de la science des données et de l’intelligence artificielle.
 
 <sup>2</sup>
 
-Il poursuit notamment les objectifs suivants de manière indépendante sur le plan technique et selon des principes scientifiques:
+Il poursuit notamment les objectifs suivants:
 
-- a. produire et diffuser des résultats statistiques représentatifs sur l’état et l’évolution de la population, de l’économie, de la société, de l’espace et de l’environnement en Suisse;
-- b. fournir les informations statistiques nécessaires au débat public, aux processus décisionnels politiques et économiques, à la planification et à l’évaluation de l’État et de la société ainsi qu’à la recherche;
-- c. coordonner et harmoniser la statistique officielle de la Confédération, des cantons et des communes.
+- a. assurer, de manière indépendante sur le plan technique et selon des principes scientifiques, la production et la diffusion des résultats statistiques représentatifs sur l’état et l’évolution de la population, de l’économie, de la société, du territoire et de l’environnement en Suisse;
+- b. assurer la coordination et l’harmonisation de la statistique officielle de la Confédération, des cantons et des communes;
+- c. tenir les registres de référence visés à l’art. 10 de la loi du 9 octobre 1992 sur la statistique fédérale[^40], gérer des plateformes centrales informatiques de communication de la Confédération, notamment sedex, et des plateformes d’interopérabilité et proposer des services de base pour le traitement numérique des données;
+- d. soutenir la Confédération et, sur demande, les cantons, les communes et les milieux intéressés, en matière de science des données, de méthodes statistiques, d’intelligence artificielle et de transformation numérique.
 
 <sup>3</sup>
 
-Dans ce cadre, l’OFS exerce les fonctions suivantes:
+Dans ce cadre, il exerce les fonctions suivantes:
 
 - a. mettre des informations statistiques à la disposition du public, exploiter les données statistiques destinées à des utilisateurs spécifiques et conseiller les milieux intéressés sur toutes les questions relevant de la statistique;
-- b. préparer les décisions visant une politique cohérente dans le secteur de la statistique publique, les mettre en œuvre et établir le programme statistique quadriannuel;
+- b. préparer les décisions visant une politique cohérente dans le secteur de la statistique publique, les mettre en œuvre et établir le programme statistique quadriennal;
 - c. concevoir, organiser et réaliser des enquêtes statistiques et gérer un pool de données statistiques;
-- d. entretenir une étroite collaboration et échanger des connaissances avec la science et la recherche;
-- e. veiller à l’intégration de la statistique suisse dans les systèmes statistiques internationaux, notamment dans celui de l’Union européenne.
+- d. entretenir une étroite collaboration avec la science, la recherche et l’économie dans les domaines de la statistique, de la gestion des données, de la science des données et de l’intelligence artificielle;
+- e. veiller à l’intégration de la statistique suisse dans les systèmes statistiques internationaux, notamment dans celui de l’Union européenne;
+- f. mettre en ligne un catalogue national des métadonnées.
+
+<sup>4</sup>
+
+Il assure au surplus, en étroite collaboration notamment avec les autres offices fédéraux, les rôles institutionnels suivants:
+
+- a. administrateur suisse des données (*swiss data steward*) et administrateur des données de la statistique (*statistics data steward*);
+- b. centre de compétences en science des données (DSCC) de la Confédération;
+- c. secrétariat du réseau de compétences en intelligence artificielle (CNAI) de la Confédération;
+- d. secrétariat pour l’Open Government Data de l’administration fédérale centrale.
 
 ###### Art. 11 Office fédéral des assurances sociales
 
@@ -262,10 +277,10 @@ Dans ce cadre, l’OFS exerce les fonctions suivantes:
 
 Il poursuit notamment les objectifs suivants:
 
-- a.[^31] garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de gain des personnes devant effectuer le service militaire, le service civil ou la protection civile.
+- a.[^41] garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de gain des personnes devant effectuer le service militaire, le service civil ou la protection civile.
 - b. développer durablement les assurances sociales en tenant compte de la conjoncture économique et sociale et de son évolution;
 - c. soutenir et promouvoir la politique en faveur de la famille, des enfants, des jeunes et de la maternité;
-- d.[^32] …
+- d.[^42] …
 - e. s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
 
 <sup>3</sup>
@@ -277,9 +292,9 @@ Dans ce cadre, l’OFAS exerce les fonctions suivantes:
 - c. fournir des conseils et des informations dans le domaine des assurances sociales;
 - d. encourager la collaboration entre les milieux intéressés dans le domaine des assurances sociales; coordonner et harmoniser les différentes mesures tant au sein de son propre domaine de compétence qu’avec les autres mesures de politique sociale de la Confédération, des cantons et des communes.
 
-###### Art. 12[^33] Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+###### Art. 12[^43] Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
-<sup>1</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est le centre de compétences de la Confédération dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international.[^34]
+<sup>1</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est le centre de compétences de la Confédération dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international.[^44]
 
 <sup>2</sup>
 
@@ -291,48 +306,50 @@ Se fondant sur les résultats de la recherche scientifique, l’OSAV poursuit no
 - d. garantir que les animaux sont exempts d’épizooties transmissibles à d’autres animaux et à l’homme;
 - e. veiller à la protection des animaux contre les douleurs, les maux ou les dommages et à l’utilisation durable des animaux vivant à l’état sauvage;
 - f. soutenir l’ouverture des marchés aux denrées alimentaires, aux objets usuels, aux animaux et aux produits animaux.
-- g.[^35] évaluer l’effet nocif des produits phytosanitaires sur la santé des utilisateurs non professionnels, des riverains et des personnes présentes;
-- h.[^36] garantir que les produits phytosanitaires sont homologués de manière conforme aux prescriptions.
+- g.[^45] évaluer l’effet nocif des produits phytosanitaires sur la santé des utilisateurs non professionnels, des riverains et des personnes présentes;
+- h.[^46] garantir que les produits phytosanitaires sont homologués de manière conforme aux prescriptions.
 
-<sup>3</sup> L’OSAV participe à la préparation et à l’élaboration des actes normatifs dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international. Il surveille et coordonne leur exécution.[^37]
+<sup>3</sup> L’OSAV participe à la préparation et à l’élaboration des actes normatifs dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international. Il surveille et coordonne leur exécution.[^47]
 
-<sup>4</sup> L’Institut de virologie et d’immunologie (IVI) est subordonné à l’OSAV, en tant qu’institut de recherche. L’IVI est le centre de compétences de la Confédération en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la surveillance et au contrôle des épizooties hautement contagieuses dans le but d’empêcher les dommages sanitaires et économiques; il procède également à l’enregistrement des vaccins à usage vétérinaire.
+<sup>4</sup> L’Institut de virologie et d’immunologie (IVI) est subordonné à l’OSAV, en tant qu’institut de recherche. L’IVI est le centre de compétences de la Confédération en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la surveillance et au contrôle des épizooties hautement contagieuses dans le but d’empêcher les dommages sanitaires et économiques.[^48]
 
-<sup>5</sup> L’Unité fédérale pour la chaîne agroalimentaire (UCAL) est rattachée administrativement à l’OSAV. Elle est dirigée conjointement par les directeurs de l’Office fédéral de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de l’exécution de la législation phytosanitaire et de la législation relative aux aliments pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de coordination, elle contribue à garantir la sécurité des denrées alimentaires à toutes les étapes de la chaîne de production agroalimentaire.[^38]
+<sup>5</sup> L’Unité fédérale pour la chaîne agroalimentaire (UCAL) est rattachée administrativement à l’OSAV. Elle est dirigée conjointement par les directeurs de l’Office fédéral de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de l’exécution de la législation phytosanitaire et de la législation relative aux aliments pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de coordination, elle contribue à garantir la sécurité des denrées alimentaires à toutes les étapes de la chaîne de production agroalimentaire.[^49]
 
-<sup>6</sup> Le service d’homologation des produits phytosanitaires est rattaché administrativement et techniquement à l’OSAV.[^39]
+<sup>6</sup> Le service d’homologation des produits phytosanitaires est rattaché administrativement et techniquement à l’OSAV.[^50]
 
-###### Art. 13[^40]
+###### Art. 13[^51]
 
-###### Art. 14 et 15[^41]
+###### Art. 14 et 15[^52]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
-###### Art. 16[^42]
+###### Art. 16[^53]
 
-###### Art. 16a[^43]
+###### Art. 16a[^54]
 
-###### Art. 16b et 16c[^44]
+###### Art. 16b et 16c[^55]
 
-###### Art. 16d[^45] Musée national suisse
+###### Art. 16d[^56] Musée national suisse
 
-Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du 12 juin 2009 sur les musées et les collections[^46].
+Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du 12 juin 2009 sur les musées et les collections[^57].
 
-###### Art. 16e[^47] Fondation Pro Helvetia
+###### Art. 16e[^58] Fondation Pro Helvetia
 
-<sup>1</sup> Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi du 11 décembre 2009 sur l’encouragement de la culture[^48].
+<sup>1</sup> Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi du 11 décembre 2009 sur l’encouragement de la culture[^59].
 
-<sup>2</sup> Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat soumis au code des obligations[^49].
+<sup>2</sup> Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat soumis au code des obligations[^60].
 
-###### Art. 16f[^50] Institut suisse des produits thérapeutiques
+###### Art. 16f[^61] Institut suisse des produits thérapeutiques
 
 <sup>1</sup> L’Institut suisse des produits thérapeutiques (Swissmedic), sis à Berne, est l’autorité fédérale de surveillance des produits thérapeutiques.
 
-<sup>2</sup> Son statut, ses tâches, ses attributions et son organisation sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques[^51].
+<sup>2</sup> Son statut, ses tâches, ses attributions et son organisation sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques[^62].
 
-###### Art. 16g[^52] Commission de haute surveillance de la prévoyance professionnelle
+###### Art. 16g[^63]
 
-Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^53] et par le règlement d’organisation et de gestion édicté sur cette base.
+###### Art. 16h[^64] compenswiss (Fonds de compensation AVS/AI/APG)
+
+Les tâches et l’organisation de compenswiss (Fonds de compensation AVS/AI/APG) sont régies par la loi du 16 juin 2017 sur les fonds de compensation[^65].
 
 # Chapitre 4 Dispositions finales
 
@@ -342,11 +359,11 @@ Le DFI édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et hommes[^54] est abrogée.
+L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et hommes[^66] est abrogée.
 
 ###### Art. 19 Modification du droit en vigueur
 
-…[^55]
+…[^67]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -355,55 +372,67 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^1]: RS 172.010
 [^2]: RS 172.010.1
 [^3]: Abrogée par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
-[^4]: Introduite par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-[^5]: Introduit par l’annexe 2 ch. 2 de l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
-[^6]: Nouvelle teneur selon l’art. 13 al. 2 de l’O du 14 oct. 2009 sur les projets en faveur des droits de l’homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010 (RO 2009 5327).
-[^7]: Introduite par l’annexe 3 ch. II 1 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
-[^8]: RS 916.40
+[^4]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^5]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^6]: Introduite par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^7]: Introduite par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
 [^9]: Introduit par l’annexe 2 ch. 2 de l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
-[^10]: RS 151.3
-[^11]: RS 151.31
-[^12]: Nouvelle teneur selon l’annexe 3 ch. II 1 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
-[^13]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^14]: RS 151.1
-[^15]: Nouvelle teneur selon l’art. 28 de l’O du 13 avr. 2005 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1883).
-[^16]: Abrogée par le ch. I de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5255).
-[^17]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^18]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^19]: Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^20]: Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^24]: Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^25]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^26]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^27]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^28]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^10]: Nouvelle teneur selon l’art. 13 al. 2 de l’O du 14 oct. 2009 sur les projets en faveur des droits de l’homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010 (RO 2009 5327).
+[^11]: Introduite par l’annexe 3 ch. II 1 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^12]: RS 916.40
+[^13]: Introduit par l’annexe 2 ch. 2 de l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
+[^14]: RS 151.3
+[^15]: RS 151.31
+[^16]: Nouvelle teneur selon l’annexe 3 ch. II 1 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^17]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^19]: RS 0.311.35
+[^20]: RS 151.1
+[^21]: RS 311.039.7
+[^22]: RS 172.056.11
+[^23]: Nouvelle teneur selon l’art. 28 de l’O du 13 avr. 2005 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1883).
+[^24]: Abrogée par le ch. I de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5255).
+[^25]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^26]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
+[^27]: Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
+[^28]: Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^32]: Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5009).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^34]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^35]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^36]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^37]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^38]: Nouvelle teneur selon l’annexe 4 ch. 1 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^39]: Introduit par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^40]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
-[^41]: Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-[^42]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 19 nov. 2003 sur le domaine des EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-[^43]: Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-[^44]: Introduits par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogés par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-[^45]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^46]: RS 432.30
-[^47]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^48]: RS 442.1. Le renvoi a été adapté au 1er janvier 2012 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^49]: RS 220
-[^50]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Nouvelle teneur selon l’annexe 6 ch. II 2 de l’O du 21 sept. 2018 sur les médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
-[^51]: RS 812.21
-[^52]: Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3321).
-[^53]: RS 831.40
-[^54]: [RO 1988 408]
-[^55]: Les mod. peuvent être consultées au RO 2000 1837.
+[^30]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^32]: Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^33]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^34]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^35]: Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^36]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^40]: RS 431.01
+[^41]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
+[^42]: Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5009).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^44]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^45]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^46]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^47]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^49]: Nouvelle teneur selon l’annexe 4 ch. 1 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^50]: Introduit par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^51]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
+[^52]: Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
+[^53]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 19 nov. 2003 sur le domaine des EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+[^54]: Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+[^55]: Introduits par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogés par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+[^56]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^57]: RS 432.30
+[^58]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^59]: RS 442.1. Le renvoi a été adapté au 1er janvier 2012 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^60]: RS 220
+[^61]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Nouvelle teneur selon l’annexe 6 ch. II 2 de l’O du 21 sept. 2018 sur les médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
+[^62]: RS 812.21
+[^63]: Introduit par le ch. I de l’O du 10 juin 2011 (RO 2011 3321). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
+[^64]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^65]: RS 830.2
+[^66]: [RO 1988 408]
+[^67]: Les mod. peuvent être consultées au RO 2000 1837.
