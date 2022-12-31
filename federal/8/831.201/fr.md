@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI)"
 short: "RAI"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230101-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Règlement<br>sur l’assurance-invalidité
 
-(RAI)**[^1]**
+(RAI)[^1]
 
-du 17 janvier 1961 (Etat le 1<sup>er</sup> janvier 2022)
+du 17 janvier 1961 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -37,31 +37,31 @@ Les dispositions du chap. I et des art. 34 à 43 du règlement du 31 octobre 194
 | Revenu annuel provenant d’une activité lucrative |  | Taux de la cotisation en pour-cent du revenu |
 |---|---|---|
 | d’au moins fr. | mais inférieur à fr. |  |
-| 9 600 | 17 400 | 0,752 |
-| 17 400 | 21 400 | 0,769 |
-| 21 400 | 23 800 | 0,786 |
-| 23 800 | 26 200 | 0,804 |
-| 26 200 | 28 600 | 0,821 |
-| 28 600 | 31 000 | 0,838 |
-| 31 000 | 33 400 | 0,873 |
-| 33 400 | 35 800 | 0,907 |
-| 35 800 | 38 200 | 0,942 |
-| 38 200 | 40 600 | 0,977 |
-| 40 600 | 43 000 | 1,011 |
-| 43 000 | 45 400 | 1,046 |
-| 45 400 | 47 800 | 1,098 |
-| 47 800 | 50 200 | 1,149 |
-| 50 200 | 52 600 | 1,201 |
-| 52 600 | 55 000 | 1,253 |
-| 55 000 | 57 400 | 1,305.[^8] |
+| 9 800 | 17 500 | 0,752 |
+| 17 500 | 21 300 | 0,769 |
+| 21 300 | 23 800 | 0,786 |
+| 23 800 | 26 300 | 0,804 |
+| 26 300 | 28 800 | 0,821 |
+| 28 800 | 31 300 | 0,838 |
+| 31 300 | 33 800 | 0,873 |
+| 33 800 | 36 300 | 0,907 |
+| 36 300 | 38 800 | 0,942 |
+| 38 800 | 41 300 | 0,977 |
+| 41 300 | 43 800 | 1,011 |
+| 43 800 | 46 300 | 1,046 |
+| 46 300 | 48 800 | 1,098 |
+| 48 800 | 51 300 | 1,149 |
+| 51 300 | 53 800 | 1,201 |
+| 53 800 | 56 300 | 1,253 |
+| 56 300 | 58 800 | 1,305 |
 
-<sup>2</sup> Les personnes sans activité lucrative acquittent une cotisation de 66 à 3300 francs par an. Les art. 28 à 30 RAVS sont applicables par analogie.
+<sup>2</sup> Les personnes sans activité lucrative acquittent une cotisation de 68 à 3400 francs par an. Les art. 28 à 30 RAVS sont applicables par analogie.
 
-# Chapitre Ia[^9] Détection précoce
+# Chapitre Ia[^8] Détection précoce
 
 ###### Art. 1<sup>ter</sup> Communication
 
-<sup>1</sup> Le cas d’un assuré visé à l’art. 3*a*<sup>bis</sup>, al. 2, LAI peut être communiqué à l’office AI compétent en vertu de l’art. 40 en vue d’une détection précoce.[^10]
+<sup>1</sup> Le cas d’un assuré visé à l’art. 3*a*<sup>bis</sup>, al. 2, LAI peut être communiqué à l’office AI compétent en vertu de l’art. 40 en vue d’une détection précoce.[^9]
 
 <sup>2</sup> La personne ou l’institution habilitée selon l’art. 3*b*, al. 2, LAI à communiquer le cas d’un assuré en vue d’une détection précoce remplit le formulaire de communication.
 
@@ -71,39 +71,39 @@ Les dispositions du chap. I et des art. 34 à 43 du règlement du 31 octobre 194
 
 <sup>2</sup> Si de telles mesures sont indiquées, il ordonne à l’assuré de s’annoncer à l’AI.
 
-###### Art. 1<sup>quinquies</sup> [^11]
+###### Art. 1<sup>quinquies</sup> [^10]
 
-# Chapitre Ib[^12] Mesures d’intervention précoce
+# Chapitre Ib[^11] Mesures d’intervention précoce
 
 ###### Art. 1<sup>sexies</sup> Principe
 
 <sup>1</sup> Les mesures d’intervention précoce prévues à l’art. 7*d*, al. 2, LAI peuvent être octroyées à l’assuré qui s’est annoncé à l’assurance-invalidité.
 
-<sup>2</sup> Pendant la scolarité obligatoire, les mesures prévues à l’art. 7*d*, al. 2, let. c et d, LAI peuvent être octroyées aux assurés si elles leur facilitent l’accès à une formation professionnelle initiale ou l’entrée sur le marché du travail.[^13]
+<sup>2</sup> Pendant la scolarité obligatoire, les mesures prévues à l’art. 7*d*, al. 2, let. c et d, LAI peuvent être octroyées aux assurés si elles leur facilitent l’accès à une formation professionnelle initiale ou l’entrée sur le marché du travail.[^12]
 
 ###### Art. 1<sup>septies</sup> Durée de la phase d’intervention précoce
 
 La phase d’intervention précoce s’achève par:
 
-- a. la décision relative à la mise en œuvre des mesures de réadaptation prévues à l’art. 8, al. 3, let. a<sup>bis</sup> et b, LAI;
+- a. la décision relative à la mise en œuvre des mesures de réadaptation prévues à l’art. 8, al. 3, let. a<sup>ter</sup>[^13] et b, LAI;
 - b. la communication du fait qu’aucune mesure de réadaptation ne peut être mise en œuvre avec succès et que le droit à la rente sera examiné, ou
-- c. la décision selon laquelle l’assuré n’a droit ni à des mesures de réadaptation prévues à l’art. 8, al. 3, let. a<sup>bis</sup> et b, LAI, ni à une rente.
+- c. la décision selon laquelle l’assuré n’a droit ni à des mesures de réadaptation prévues à l’art. 8, al. 3, let. a<sup>ter</sup>[^14] et b, LAI, ni à une rente.
 
 ###### Art. 1<sup>octies</sup> Montant maximum des mesures d’intervention précoce
 
 Le montant des mesures d’intervention précoce octroyées à l’assuré ne peut dépasser 20 000 francs.
 
-# Chapitre II Réadaptation[^14]
+# Chapitre II Réadaptation[^15]
 
-## A.[^15] Menace d’invalidité
+## A.[^16] Menace d’invalidité
 
 ###### Art. 1<sup>novies</sup>
 
 Il y a menace d’invalidité lorsqu’il est établi au degré de vraisemblance prépondérante que l’assuré perdra sa capacité de gain. Le moment auquel pourrait survenir l’incapacité de gain n’est pas déterminant.
 
-## A<sup>bis</sup>. Mesures médicales[^16]
+## A<sup>bis</sup>. Mesures médicales[^17]
 
-###### Art. 2[^17] Mesures médicales de réadaptation
+###### Art. 2[^18] Mesures médicales de réadaptation
 
 <sup>1</sup> Sont considérées comme mesures médicales au sens de l’art. 12 LAI notamment les traitements chirurgicaux, physiothérapeutiques et psychothérapeutiques. Elles visent directement la réadaptation au sens de l’art. 12, al. 3, LAI une fois l’affection en tant que telle traitée et l’état de santé stabilisé.
 
@@ -118,7 +118,7 @@ Les mesures médicales de réadaptation qui ne répondent pas aux principes de l
 
 <sup>4</sup> La nature, la durée et l’étendue d’une mesure médicale de réadaptation sont fixées dans la décision d’octroi, de même que le fournisseur de prestations. La durée ne peut pas dépasser deux ans. La mesure médicale de réadaptation peut être prolongée.
 
-###### Art. 2<sup>bis</sup>[^18] Poursuite de mesures médicales de réadaptation après l’âge de 20 ans
+###### Art. 2<sup>bis</sup>[^19] Poursuite de mesures médicales de réadaptation après l’âge de 20 ans
 
 <sup>1</sup>
 
@@ -129,7 +129,7 @@ Les mesures d’ordre professionnel visées aux art. 15 à 18*c* LAI sont consid
 
 <sup>2</sup> Si aucune mesure d’ordre professionnel au sens de l’al. 1, let. b, n’est octroyée dans les six mois suivant l’achèvement ou l’interruption de la dernière mesure d’ordre professionnel, les coûts des mesures médicales de réadaptation peuvent être pris en charge pendant six mois au plus après l’achèvement ou l’interruption de la dernière mesure d’ordre professionnel.
 
-###### Art. 2<sup>ter</sup>[^19] Précision de notions au sens de l’art. 12 LAI
+###### Art. 2<sup>ter</sup>[^20] Précision de notions au sens de l’art. 12 LAI
 
 Les notions suivantes au sens de l’art. 12 LAI sont précisées comme suit:
 
@@ -137,7 +137,7 @@ Les notions suivantes au sens de l’art. 12 LAI sont précisées comme suit:
 - b. *capacité à fréquenter l’école:* capacité à fréquenter une école ordinaire, une école spéciale ou une école privée;
 - c. *capacité à exercer une activité lucrative:* capacité à exercer un emploi sur les marchés primaire ou secondaire du travail.
 
-###### Art. 3[^20] Infirmités congénitales
+###### Art. 3[^21] Infirmités congénitales
 
 <sup>1</sup>
 
@@ -158,21 +158,21 @@ Les notions suivantes au sens de l’art. 13, al. 2, LAI sont précisées comme 
 
 <sup>4</sup> La nature, la durée et l’étendue d’une mesure médicale au sens de l’art. 13 LAI sont fixées dans la décision d’octroi, de même que le fournisseur de prestations.
 
-###### Art. 3<sup>bis</sup>[^21] Liste des infirmités congénitales
+###### Art. 3<sup>bis</sup>[^22] Liste des infirmités congénitales
 
 <sup>1</sup> En vertu de l’art. 14<sup>ter</sup>, al. 1, let. b, LAI, le Département fédéral de l’intérieur (DFI) dresse la liste des infirmités congénitales donnant droit à des mesures médicales en vertu de l’art. 13 LAI.
 
 <sup>2</sup> Il peut édicter des prescriptions détaillées concernant la liste.
 
-###### Art. 3<sup>ter</sup>[^22] Début et durée des mesures médicales pour le traitement des infirmités congénitales
+###### Art. 3<sup>ter</sup>[^23] Début et durée des mesures médicales pour le traitement des infirmités congénitales
 
 <sup>1</sup> Le droit au traitement d’une infirmité congénitale s’ouvre avec la mise en œuvre de mesures médicales, mais au plus tôt après la naissance accomplie de l’enfant.
 
 <sup>2</sup> Il s’éteint à la fin du mois au cours duquel l’assuré atteint l’âge de 20 ans.
 
-###### Art. 3<sup>quater</sup>[^23]
+###### Art. 3<sup>quater</sup>[^24]
 
-###### Art. 3<sup>quinquies</sup>[^24] Prestations de soins fournies sous forme ambulatoire
+###### Art. 3<sup>quinquies</sup>[^25] Prestations de soins fournies sous forme ambulatoire
 
 <sup>1</sup> Sont considérées comme prestations de soins fournies sous forme ambulatoire au sens de l’art. 14, al. 1, let. b, LAI les mesures prises par du personnel soignant à des fins d’évaluation, de conseil et de coordination ainsi que d’examen et de traitement de l’assuré.
 
@@ -182,9 +182,9 @@ Les notions suivantes au sens de l’art. 13, al. 2, LAI sont précisées comme 
 
 <sup>4</sup> Le DFI édicte des dispositions d’exécution réglant le contenu et l’étendue des prestations de soins fournies sous forme ambulatoire.
 
-###### Art. 3<sup>sexies</sup>[^25] Liste des spécialités en matière d’infirmités congénitales
+###### Art. 3<sup>sexies</sup>[^26] Liste des spécialités en matière d’infirmités congénitales
 
-<sup>1</sup> En vertu de l’art. 14<sup>ter</sup>, al. 5, LAI, l’Office fédéral de la santé publique (OFSP) établit, après consultation de la Commission fédérale des médicaments au sens de l’art. 37*e* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^26], la liste des médicaments destinés au traitement des infirmités congénitales (liste des spécialités en matière d’infirmités congénitales).
+<sup>1</sup> En vertu de l’art. 14<sup>ter</sup>, al. 5, LAI, l’Office fédéral de la santé publique (OFSP) établit, après consultation de la Commission fédérale des médicaments au sens de l’art. 37*e* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^27], la liste des médicaments destinés au traitement des infirmités congénitales (liste des spécialités en matière d’infirmités congénitales).
 
 <sup>2</sup>
 
@@ -193,11 +193,11 @@ Un médicament est ajouté à la liste des spécialités en matière d’infirmi
 - a. lorsqu’il est exclusivement indiqué pour le traitement des infirmités congénitales visées à l’art. 3<sup>bis</sup>, al. 1, et
 - b. lorsqu’il commence à être utilisé avant l’âge de 20 ans dans la plupart des cas.
 
-<sup>3</sup> Les dispositions d’exécution de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^27] concernant la liste des spécialités sont applicables par analogie, à moins que le présent règlement n’en dispose autrement.
+<sup>3</sup> Les dispositions d’exécution de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^28] concernant la liste des spécialités sont applicables par analogie, à moins que le présent règlement n’en dispose autrement.
 
 <sup>4</sup> Si les conditions de l’entrée en matière sur une demande au sens de l’art. 69, al. 4, OAMal sont remplies avant que l’Institut suisse des produits thérapeutiques ne délivre l’autorisation définitive, l’OFSP rend sa décision concernant la demande dans un délai raisonnable une fois l’autorisation en question délivrée.
 
-###### Art. 3<sup>septies</sup>[^28] Remboursement des recettes supplémentaires
+###### Art. 3<sup>septies</sup>[^29] Remboursement des recettes supplémentaires
 
 <sup>1</sup> Si le prix de fabrique d’un médicament, sur la base duquel le prix maximum est fixé au moment de son ajout dans la liste des spécialités en matière d’infirmités congénitales, dépasse de plus de 3 % le prix de fabrique calculé lors de l’examen du caractère économique, et si les recettes supplémentaires ainsi réalisées s’élèvent à 20 000 francs au moins, le titulaire de l’autorisation est tenu de reverser ses recettes supplémentaires au Fonds de compensation de l’AI visé à l’art. 79 LAI.
 
@@ -206,17 +206,17 @@ Un médicament est ajouté à la liste des spécialités en matière d’infirmi
 Le titulaire de l’autorisation est en outre tenu de rembourser au Fonds de compensation de l’AI les recettes supplémentaires qu’il a obtenues:
 
 - a. pendant la durée d’une procédure de recours, pour autant qu’il y ait une différence entre le prix applicable durant la procédure en question et le nouveau prix entré en force au terme de celle-ci, et que le titulaire de l’autorisation ait dégagé des recettes supplémentaires grâce à cette différence de prix;
-- b. pendant les deux années suivant la baisse du prix de fabrique due à l’extension des indications ou à la modification de la limitation au sens de l’art. 65*f*, al. 2, 1<sup>re</sup> phrase, OAMal[^29], pour autant que le chiffre d’affaires supplémentaire effectivement réalisé ait été supérieur au chiffre d’affaires supplémentaire estimé lors de la baisse du prix.
+- b. pendant les deux années suivant la baisse du prix de fabrique due à l’extension des indications ou à la modification de la limitation au sens de l’art. 65*f*, al. 2, 1<sup>re</sup> phrase, OAMal[^30], pour autant que le chiffre d’affaires supplémentaire effectivement réalisé ait été supérieur au chiffre d’affaires supplémentaire estimé lors de la baisse du prix.
 
-###### Art. 3<sup>octies</sup>[^30] Remboursement des coûts liés à la liste des spécialités en matière d’infirmités congénitales
+###### Art. 3<sup>octies</sup>[^31] Remboursement des coûts liés à la liste des spécialités en matière d’infirmités congénitales
 
 L’OFSP peut facturer annuellement au Fonds de compensation de l’AI les coûts liés à la liste des spécialités en matière d’infirmités congénitales qui ne sont pas couverts par des honoraires.
 
-###### Art. 3<sup>novies</sup>[^31] Analyses, médicaments, et moyens et appareils diagnostiques ou thérapeutiques
+###### Art. 3<sup>novies</sup>[^32] Analyses, médicaments, et moyens et appareils diagnostiques ou thérapeutiques
 
 <sup>1</sup>
 
-Pour autant qu’ils figurent sur les listes visées à l’art. 52, al. 1, LAMal[^32], l’assurance-invalidité rembourse:
+Pour autant qu’ils figurent sur les listes visées à l’art. 52, al. 1, LAMal[^33], l’assurance-invalidité rembourse:
 
 - a. les spécialités pharmaceutiques et les médicaments confectionnés;
 - b. les produits et les substances actives et auxiliaires employés pour la prescription magistrale;
@@ -230,31 +230,31 @@ Elle rembourse aussi:
 - a. les médicaments destinés au traitement des infirmités congénitales au sens de l’art. 3<sup>sexies</sup>;
 - b. les mesures diagnostiques servant au diagnostic ou au traitement d’une infirmité congénitale et de ses séquelles.
 
-###### Art. 3<sup>decies</sup>[^33] Remboursement de médicaments dans des cas particuliers
+###### Art. 3<sup>decies</sup>[^34] Remboursement de médicaments dans des cas particuliers
 
-<sup>1</sup> Pour le remboursement des médicaments au sens de l’art. 14<sup>ter</sup>, al. 3, LAI, les dispositions d’exécution de la LAMal[^34] relatives au remboursement de médicaments dans des cas particuliers s’appliquent par analogie, à moins que le présent règlement n’en dispose autrement.
+<sup>1</sup> Pour le remboursement des médicaments au sens de l’art. 14<sup>ter</sup>, al. 3, LAI, les dispositions d’exécution de la LAMal[^35] relatives au remboursement de médicaments dans des cas particuliers s’appliquent par analogie, à moins que le présent règlement n’en dispose autrement.
 
 <sup>2</sup> L’office AI rend dans un délai raisonnable une décision concernant les demandes de remboursement des médicaments dans des cas particuliers. L’OFAS définit dans des directives les cas où il doit être préalablement consulté.
 
-###### Art. 4[^35]
+###### Art. 4[^36]
 
-###### Art. 4<sup>bis</sup>[^36]
+###### Art. 4<sup>bis</sup>[^37]
 
-###### Art. 4<sup>ter</sup>[^37] Prise en charge des frais si la naissance a eu lieu à l’étranger
+###### Art. 4<sup>ter</sup>[^38] Prise en charge des frais si la naissance a eu lieu à l’étranger
 
 Lorsqu’un enfant au sens de l’art. 9, al. 3, let. b, LAI, est né invalide à l’étranger, l’assurance-invalidité prend à sa charge les prestations en cas d’infirmité congénitale de l’enfant pendant trois mois après la naissance dans la mesure où elle aurait été tenue de les accorder en Suisse.
 
-## A<sup>ter</sup>.[^38] Mesures de réinsertion préparant à la réadaptation professionnelle
+## A<sup>ter</sup>.[^39] Mesures de réinsertion préparant à la réadaptation professionnelle
 
 ###### Art. 4<sup>quater</sup> Droit
 
-<sup>1</sup> Ont droit aux mesures de réinsertion préparant à la réadaptation professionnelle les assurés capables d’y participer au moins huit heures par semaine.[^39]
+<sup>1</sup> Ont droit aux mesures de réinsertion préparant à la réadaptation professionnelle les assurés capables d’y participer au moins huit heures par semaine.[^40]
 
 <sup>2</sup> Ont droit aux mesures socioprofessionnelles les assurés qui ne sont pas encore aptes pour bénéficier de mesures d’ordre professionnel.
 
 <sup>3</sup> Ont droit aux mesures d’occupation les assurés qui risquent de perdre leur aptitude à la réadaptation en rapport avec les mesures d’ordre professionnel.
 
-###### Art. 4<sup>quinquies</sup>[^40] Genre des mesures
+###### Art. 4<sup>quinquies</sup>[^41] Genre des mesures
 
 <sup>1</sup> Sont considérées comme mesures socioprofessionnelles les mesures d’accoutumance au processus de travail, de stimulation de la motivation au travail, de stabilisation de la personnalité, de socialisation de base et de développement de la capacité de travail.
 
@@ -266,7 +266,7 @@ Lorsqu’un enfant au sens de l’art. 9, al. 3, let. b, LAI, est né invalide �
 
 ###### Art. 4<sup>sexies</sup> Durée des mesures
 
-<sup>1</sup> La durée des mesures de réinsertion d’un an au sens de l’art. 14*a*, al. 3, LAI correspond à 230 jours de travail durant lesquels l’assuré participe à une mesure.[^41]
+<sup>1</sup> La durée des mesures de réinsertion d’un an au sens de l’art. 14*a*, al. 3, LAI correspond à 230 jours de travail durant lesquels l’assuré participe à une mesure.[^42]
 
 <sup>2</sup> Si, pour des raisons de santé, l’assuré ne peut suivre les mesures pendant plus de 30 jours civils consécutifs, les jours de mesures concernés ne sont pas déduits.
 
@@ -274,41 +274,41 @@ Lorsqu’un enfant au sens de l’art. 9, al. 3, let. b, LAI, est né invalide �
 
 Les mesures de réinsertion s’achèvent en particulier lorsque:
 
-- a.[^42] le but fixé est atteint ou ne peut pas être atteint;
+- a.[^43] le but fixé est atteint ou ne peut pas être atteint;
 - b. des mesures de réadaptation plus appropriées s’imposent, ou que
 - c. la poursuite des mesures de réinsertion ne peut, pour des raisons d’ordre médical, être raisonnablement exigée.
 
-<sup>4</sup> ...[^43]
+<sup>4</sup> ...[^44]
 
 <sup>5</sup>
 
 Après une année, une mesure de réinsertion peut être prolongée d’une année supplémentaire au maximum:
 
 - a. si la prolongation est nécessaire pour atteindre l’aptitude à la réadaptation en rapport avec les mesures d’ordre professionnel, et
-- b. si une partie au moins de la mesure prolongée est effectuée sur le marché primaire du travail.[^44]
+- b. si une partie au moins de la mesure prolongée est effectuée sur le marché primaire du travail.[^45]
 
 <sup>6</sup>
 
 L’assuré qui a suivi une mesure de réinsertion pendant deux ans au total a droit à nouveau à une telle mesure uniquement:
 
 - a. s’il a entrepris, entre la dernière mesure de réinsertion dont il a bénéficié et la nouvelle mesure demandée, tout ce qui peut raisonnablement être exigé de lui en vue de sa réinsertion professionnelle;
-- b. si son état de santé s’est amélioré ou détérioré.[^45]
+- b. si son état de santé s’est amélioré ou détérioré.[^46]
 
-###### Art. 4<sup>septies</sup> [^46]
+###### Art. 4<sup>septies</sup> [^47]
 
 ###### Art. 4<sup>octies</sup> Contribution versée à l’employeur
 
-<sup>1</sup> La contribution versée à l’employeur conformément à l’art. 14*a*, al. 5, LAI s’élève à 100 francs au maximum pour chaque jour au cours duquel des mesures de réinsertion ont été mises en œuvre.[^47]
+<sup>1</sup> La contribution versée à l’employeur conformément à l’art. 14*a*, al. 5, LAI s’élève à 100 francs au maximum pour chaque jour au cours duquel des mesures de réinsertion ont été mises en œuvre.[^48]
 
 <sup>2</sup> La Centrale de compensation verse la contribution directement à l’employeur lorsque les mesures de réinsertion sont achevées. À la demande de celui-ci, la contribution peut également être versée périodiquement.
 
-###### Art. 4<sup>novies</sup>[^48] Nouvelle réadaptation des bénéficiaires de rente
+###### Art. 4<sup>novies</sup>[^49] Nouvelle réadaptation des bénéficiaires de rente
 
 Les art. 4<sup>quater</sup> et 4<sup>sexies</sup>, al. 1, 2, 5 et 6, ne s’appliquent pas à la nouvelle réadaptation des bénéficiaires de rente visée à l’art. 8*a* LAI.
 
 ## B. Les mesures d’ordre professionnel
 
-###### Art. 4a[^49] Orientation professionnelle
+###### Art. 4a[^50] Orientation professionnelle
 
 <sup>1</sup>
 
@@ -330,13 +330,13 @@ Les objectifs et la durée des mesures visées aux al. 2 et 3 sont fixées indiv
 - b. lorsqu’une mesure de réadaptation plus appropriée s’impose;
 - c. lorsque la poursuite de la mesure ne peut, pour des raisons d’ordre médical, être raisonnablement exigée.
 
-###### Art. 5[^50] Formation professionnelle initiale
+###### Art. 5[^51] Formation professionnelle initiale
 
 <sup>1</sup>
 
 Est réputée formation professionnelle initiale après l’achèvement de la scolarité obligatoire:
 
-- a. toute formation professionnelle initiale au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^51];
+- a. toute formation professionnelle initiale au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^52];
 - b. la fréquentation d’une école supérieure, professionnelle ou universitaire;
 - c. la préparation professionnelle à un travail auxiliaire ou à une activité en atelier protégé.
 
@@ -359,13 +359,13 @@ Dans des cas particuliers, la formation professionnelle initiale peut être cons
 
 <sup>5</sup> L’octroi d’une mesure de formation pratique au sens de l’art. 16, al. 3, let. c, LAI vaut pour la durée de la formation en question.
 
-###### Art. 5<sup>bis</sup>[^52] Frais supplémentaires dus à l’invalidité
+###### Art. 5<sup>bis</sup>[^53] Frais supplémentaires dus à l’invalidité
 
 <sup>1</sup>
 
 L’assuré qui n’a pas encore achevé sa formation professionnelle a droit au remboursement des frais de formation supplémentaires dus à l’invalidité:
 
-- a. lorsqu’il n’a pas encore tiré un revenu déterminant d’une activité lucrative équivalent à au moins trois quarts de la rente minimale visée à l’art. 34, al. 5, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^53], ou
+- a. lorsqu’il n’a pas encore tiré un revenu déterminant d’une activité lucrative équivalent à au moins trois quarts de la rente minimale visée à l’art. 34, al. 5, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^54], ou
 - b. lorsqu’il a exercé un travail auxiliaire sans formation pendant moins de six mois.
 
 <sup>2</sup> Lorsque l’assuré a débuté une formation avant d’être invalide ou si, sans invalidité, il aurait manifestement pu achever une formation moins coûteuse, les frais de cette formation servent de base de comparaison pour le calcul des frais supplémentaires dus à l’invalidité.
@@ -391,7 +391,7 @@ Si l’assuré a des frais supplémentaires du fait qu’il doit loger et prendr
 - a. pour la nourriture, les montants visés à l’art. 90, al. 4, let. a et b;
 - b. pour le logement, les frais nécessaires et attestés jusqu’à concurrence du montant visé à l’art. 90, al. 4, let. c.
 
-###### Art. 5<sup>ter</sup>[^54] Perfectionnement professionnel
+###### Art. 5<sup>ter</sup>[^55] Perfectionnement professionnel
 
 <sup>1</sup> Lors d’un perfectionnement professionnel, les frais supplémentaires supportés par l’assuré en raison de son invalidité sont pris en charge par l’assurance-invalidité s’ils atteignent au moins 400 francs par année.
 
@@ -401,24 +401,24 @@ Si l’assuré a des frais supplémentaires du fait qu’il doit loger et prendr
 
 <sup>4</sup> Le remboursement des frais de logement et de nourriture hors domicile se détermine, sous réserve des conventions conclues, d’après l’art. 5<sup>bis</sup>, al. 7.
 
-###### Art. 6[^55] Reclassement
+###### Art. 6[^56] Reclassement
 
-<sup>1</sup> Sont considérées comme un reclassement les mesures de formation destinées à des assurés qui en ont besoin, en raison de leur invalidité, après achèvement d’une formation professionnelle initiale ou après le début de l’exercice d’une activité lucrative sans formation préalable, pour maintenir ou pour améliorer leur capacité de gain.[^56]
+<sup>1</sup> Sont considérées comme un reclassement les mesures de formation destinées à des assurés qui en ont besoin, en raison de leur invalidité, après achèvement d’une formation professionnelle initiale ou après le début de l’exercice d’une activité lucrative sans formation préalable, pour maintenir ou pour améliorer leur capacité de gain.[^57]
 
-<sup>1bis</sup> Sont également considérées comme un reclassement les mesures de formation aboutissant à une formation plus qualifiante que celle dont dispose l’assuré, à condition qu’elles soient nécessaires pour maintenir ou améliorer sa capacité de gain.[^57]
+<sup>1bis</sup> Sont également considérées comme un reclassement les mesures de formation aboutissant à une formation plus qualifiante que celle dont dispose l’assuré, à condition qu’elles soient nécessaires pour maintenir ou améliorer sa capacité de gain.[^58]
 
-<sup>2</sup> Lorsqu’une formation professionnelle initiale a dû être interrompue en raison de l’invalidité de l’assuré, une nouvelle formation professionnelle est assimilée à un reclassement si le revenu acquis en dernier lieu par l’assuré durant la formation interrompue s’élevait à au moins 30 % du montant maximal visé à l’art. 24, al. 1, LAI.[^58]
+<sup>2</sup> Lorsqu’une formation professionnelle initiale a dû être interrompue en raison de l’invalidité de l’assuré, une nouvelle formation professionnelle est assimilée à un reclassement si le revenu acquis en dernier lieu par l’assuré durant la formation interrompue s’élevait à au moins 30 % du montant maximal visé à l’art. 24, al. 1, LAI.[^59]
 
 <sup>3</sup> L’assuré qui a droit au reclassement est défrayé par l’assurance de ses frais de formation ainsi que des frais de nourriture et de logement dans l’établissement de formation professionnelle.
 
 <sup>4</sup>
 
-Si l’assuré a des frais supplémentaires du fait qu’il doit loger et prendre ses repas hors de chez lui et ailleurs que dans un centre de formation, l’assurance prend en charge, sous réserve des conventions conclues (art. 24, al. 2):[^59]
+Si l’assuré a des frais supplémentaires du fait qu’il doit loger et prendre ses repas hors de chez lui et ailleurs que dans un centre de formation, l’assurance prend en charge, sous réserve des conventions conclues (art. 24, al. 2):[^60]
 
 - a. pour la nourriture, les prestations visées à l’art. 90, al. 4, let. a et b;
-- b. pour le logement, les frais nécessaires et attestés jusqu’à concurrence de la prestation visée à l’art. 90, al. 4, let. c.[^60]
+- b. pour le logement, les frais nécessaires et attestés jusqu’à concurrence de la prestation visée à l’art. 90, al. 4, let. c.[^61]
 
-###### Art. 6<sup>bis</sup>[^61] Placement à l’essai
+###### Art. 6<sup>bis</sup>[^62] Placement à l’essai
 
 Le placement à l’essai est interrompu avant terme:
 
@@ -427,7 +427,7 @@ Le placement à l’essai est interrompu avant terme:
 - c. si la poursuite du placement à l’essai ne peut, pour des raisons d’ordre médical, être raisonnablement exigée, ou
 - d. si la poursuite du placement à l’essai ne paraît pas indiquée pour d’autres raisons méritant d’être prises en considération.
 
-###### Art. 6<sup>ter</sup>[^62] Allocation d’initiation au travail
+###### Art. 6<sup>ter</sup>[^63] Allocation d’initiation au travail
 
 <sup>1</sup> Le salaire brut visé à l’art. 18*b* LAI contient toutes les cotisations de l’employeur et de l’employé aux assurances sociales.
 
@@ -439,14 +439,14 @@ Le placement à l’essai est interrompu avant terme:
 
 L’allocation d’initiation au travail n’est pas allouée à l’assuré qui a droit:
 
-- a. à une allocation en vertu de la loi du 25 septembre 1952 sur les allocations pour perte de gain (LAPG)[^63], ou
+- a. à une allocation en vertu de la loi du 25 septembre 1952 sur les allocations pour perte de gain (LAPG)[^64], ou
 - b. à une indemnité journalière d’un autre assureur en raison d’une interruption de travail due à une maladie ou à un accident.
 
 <sup>5</sup> L’allocation d’initiation au travail est versée par la Centrale de compensation.
 
-###### Art. 6<sup>quater</sup>[^64] Indemnité en cas d’augmentation des cotisations
+###### Art. 6<sup>quater</sup>[^65] Indemnité en cas d’augmentation des cotisations
 
-<sup>1</sup> L’employeur perçoit l’indemnité prévue à l’art. 18*c* LAI si l’assuré est absent pour cause de maladie pendant plus de 15 jours de travail en l’espace d’une année. L’indemnité est versée à partir du 16<sup>e</sup> jour d’absence, pour autant que l’employeur continue de verser un salaire à l’assuré ou qu’une assurance pour perte de gain accorde des prestations à ce dernier.[^65]
+<sup>1</sup> L’employeur perçoit l’indemnité prévue à l’art. 18*c* LAI si l’assuré est absent pour cause de maladie pendant plus de 15 jours de travail en l’espace d’une année. L’indemnité est versée à partir du 16<sup>e</sup> jour d’absence, pour autant que l’employeur continue de verser un salaire à l’assuré ou qu’une assurance pour perte de gain accorde des prestations à ce dernier.[^66]
 
 <sup>2</sup>
 
@@ -459,7 +459,7 @@ L’indemnité s’élève à:
 
 <sup>4</sup> L’indemnité est versée directement à l’employeur par la Centrale de compensation.
 
-###### Art. 6<sup>quinquies</sup>[^66] Location de services
+###### Art. 6<sup>quinquies</sup>[^67] Location de services
 
 <sup>1</sup> Le montant de l’indemnité visée à l’art. 18*a*<sup>bis</sup>, al. 3, let. a, LAI est fixé dans la convention de prestations. Celle-ci peut prévoir une indemnisation particulière du bailleur de services en cas de placement réussi après la location de services. Le montant maximal de l’indemnité totale est de 12 500 francs par assuré.
 
@@ -482,61 +482,61 @@ L’indemnité visée à l’art. 18*a*<sup>bis</sup>, al. 3, let. b, LAI s’é
 
 <sup>1</sup> Une aide en capital peut être allouée à l’assuré invalide domicilié en Suisse qui est susceptible d’être réadapté, s’il a les connaissances professionnelles et les qualités personnelles qu’exige l’exercice d’une activité indépendante, si les conditions économiques de l’affaire à entreprendre paraissent garantir de manière durable l’existence de l’assuré et si les bases financières sont saines.
 
-<sup>2</sup> L’aide en capital peut être accordée sans obligation de rembourser ou sous forme de prêt à titre gratuit ou onéreux. Elle peut aussi être accordée sous forme d’installations ou de garanties.[^67]
+<sup>2</sup> L’aide en capital peut être accordée sans obligation de rembourser ou sous forme de prêt à titre gratuit ou onéreux. Elle peut aussi être accordée sous forme d’installations ou de garanties.[^68]
 
 ## C. …
 
-###### Art. 8 à 12[^68]
+###### Art. 8 à 12[^69]
 
-###### Art. 13[^69]
+###### Art. 13[^70]
 
 ## D. Les moyens auxiliaires
 
-###### Art. 14[^70] Liste des moyens auxiliaires
+###### Art. 14[^71] Liste des moyens auxiliaires
 
 <sup>1</sup>
 
-La liste des moyens auxiliaires visée par l’art. 21 LAI fait l’objet d’une ordonnance du DFI[^71], qui édicte également des dispositions complémentaires concernant:[^72]
+La liste des moyens auxiliaires visée par l’art. 21 LAI fait l’objet d’une ordonnance du DFI[^72], qui édicte également des dispositions complémentaires concernant:[^73]
 
-- a.[^73] la remise ou le remboursement des moyens auxiliaires;
+- a.[^74] la remise ou le remboursement des moyens auxiliaires;
 - b. les contributions au coût des adaptations d’appareils et d’immeubles commandées par l’invalidité;
 - c. les contributions aux frais causés par les services spéciaux de tiers dont l’assuré a besoin en lieu et place d’un moyen auxiliaire;
-- d.[^74] les indemnités d’amortissement en faveur des assurés qui ont acquis à leurs frais un moyen auxiliaire auquel ils ont droit;
-- e.[^75] la somme prêtée en cas de prêt auto-amortissable octroyé aux assurés qui ont droit à un moyen auxiliaire coûteux pour exercer leur activité lucrative dans une entreprise agricole ou dans une autre entreprise, lorsque ce moyen auxiliaire ne peut être repris par l’assurance ou ne peut que difficilement être réutilisé.
+- d.[^75] les indemnités d’amortissement en faveur des assurés qui ont acquis à leurs frais un moyen auxiliaire auquel ils ont droit;
+- e.[^76] la somme prêtée en cas de prêt auto-amortissable octroyé aux assurés qui ont droit à un moyen auxiliaire coûteux pour exercer leur activité lucrative dans une entreprise agricole ou dans une autre entreprise, lorsque ce moyen auxiliaire ne peut être repris par l’assurance ou ne peut que difficilement être réutilisé.
 
 <sup>2</sup>
 
-Le DFI peut déléguer à l’OFAS[^76] les compétences suivantes:
+Le DFI peut déléguer à l’OFAS[^77] les compétences suivantes:
 
 - a. déterminer les cas de rigueur dans lesquels les montants fixés en application de l’al. 1, let. a, peuvent être dépassés;
 - b. fixer les limites du remboursement de l’assurance pour des moyens auxiliaires spécifiques;
-- c. établir une liste des modèles de moyens auxiliaires satisfaisant aux exigences de l’assurance.[^77]
+- c. établir une liste des modèles de moyens auxiliaires satisfaisant aux exigences de l’assurance.[^78]
 
-###### Art. 14<sup>bis</sup>[^78] Acquisition et remboursement des moyens auxiliaires
+###### Art. 14<sup>bis</sup>[^79] Acquisition et remboursement des moyens auxiliaires
 
 <sup>1</sup> Le DFI détermine par voie d’ordonnance les moyens auxiliaires pour lesquels les instruments prévus à l’art. 21<sup>quater</sup>, al. 1, let. a à c, LAI sont utilisés.
 
 <sup>2</sup> Il règle les modalités de remise et de prise en charge des moyens auxiliaires et des prestations de service y relatives lorsque la présente ordonnance en prévoit l’acquisition par voie d’adjudication.
 
-###### Art. 14<sup>ter</sup>[^79] Restriction du droit à la substitution
+###### Art. 14<sup>ter</sup>[^80] Restriction du droit à la substitution
 
 Lorsqu’un moyen auxiliaire ou la prestation de service y relative sont acquis par le biais d’une procédure d’adjudication, le DFI limite le droit à leur substitution.
 
-###### Art. 14<sup>quater</sup>[^80] Modalités de versement
+###### Art. 14<sup>quater</sup>[^81] Modalités de versement
 
 Le forfait visé à l’art. 21<sup>quater</sup>, al. 1, let. a, LAI est versé directement à l’assuré sans égard aux coûts effectivement subis.
 
-###### Art. 15 et 16[^81]
+###### Art. 15 et 16[^82]
 
 ## E. Les indemnités journalières
 
-###### Art. 17[^82] Durée de l’instruction
+###### Art. 17[^83] Durée de l’instruction
 
 <sup>1</sup> L’assuré qui se soumet pendant deux jours consécutifs au moins à un examen ordonné par l’office AI pour juger du bien-fondé de sa demande a droit à une indemnité journalière pour chaque jour d’instruction.
 
 <sup>2</sup> La durée de l’instruction qui précède l’octroi de prestations au sens de l’art. 16 LAI ne donne pas droit à des indemnités journalières.
 
-###### Art. 17<sup>bis</sup>[^83] Jours isolés
+###### Art. 17<sup>bis</sup>[^84] Jours isolés
 
 L’assuré qui se soumet à une mesure de réadaptation durant trois jours isolés au moins au cours d’un mois a droit à une indemnité journalière:
 
@@ -545,33 +545,33 @@ L’assuré qui se soumet à une mesure de réadaptation durant trois jours isol
 
 ###### Art. 18 Délai d’attente, en général
 
-<sup>1</sup> L’assuré qui présente une incapacité de travail de 50 % au moins et qui doit attendre le début d’un reclassement professionnel a droit, durant le délai d’attente, à une indemnité journalière.[^84]
+<sup>1</sup> L’assuré qui présente une incapacité de travail de 50 % au moins et qui doit attendre le début d’un reclassement professionnel a droit, durant le délai d’attente, à une indemnité journalière.[^85]
 
-<sup>2</sup> Le droit à l’indemnité naît au moment où l’office AI constate qu’un reclassement professionnel est indiqué.[^85]
+<sup>2</sup> Le droit à l’indemnité naît au moment où l’office AI constate qu’un reclassement professionnel est indiqué.[^86]
 
 <sup>3</sup> Les bénéficiaires de rentes qui se soumettent à des mesures de réadaptation n’ont pas droit aux indemnités journalières pendant le délai d’attente.
 
-<sup>4</sup> Tant que l’assuré a droit à une indemnité journalière de l’assurance-chômage, il ne peut faire valoir aucun droit à une indemnité journalière de l’assurance-invalidité.[^86]
+<sup>4</sup> Tant que l’assuré a droit à une indemnité journalière de l’assurance-chômage, il ne peut faire valoir aucun droit à une indemnité journalière de l’assurance-invalidité.[^87]
 
-###### Art. 19[^87] Délai d’attente pendant la recherche d’un emploi
+###### Art. 19[^88] Délai d’attente pendant la recherche d’un emploi
 
 <sup>1</sup> L’assuré n’a pas droit à une indemnité journalière pendant la période durant laquelle il recherche un emploi convenable. Si toutefois la recherche d’un emploi est précédée d’une formation professionnelle initiale, d’un reclassement ou d’un placement à l’essai, l’assuré conserve le bénéfice de l’indemnité journalière pendant soixante jours au plus.
 
 <sup>2</sup> Tant que l’assuré a droit à une indemnité journalière de l’assurance-chômage, il ne peut faire valoir aucun droit à une indemnité journalière de l’assurance-invalidité.
 
-###### Art. 20[^88]
+###### Art. 20[^89]
 
-###### Art. 20<sup>bis</sup>[^89]
+###### Art. 20<sup>bis</sup>[^90]
 
-###### Art. 20<sup>ter</sup>[^90] Indemnités journalières et rente d’invalidité
+###### Art. 20<sup>ter</sup>[^91] Indemnités journalières et rente d’invalidité
 
 <sup>1</sup> Lorsque l’assuré a droit à une indemnité journalière, prestation pour enfant comprise, au sens des art. 23, al. 1, et 23<sup>bis</sup> LAI dont le montant est inférieur à la rente versée jusqu’ici, la rente continue d’être allouée au lieu de l’indemnité journalière.
 
 <sup>2</sup> Lorsque, pendant la formation professionnelle initiale, l’assuré a droit à une indemnité journalière inférieure à la rente versée jusqu’ici, la rente est remplacée à l’expiration du délai mentionné à l’art. 47, al. 1<sup>bis</sup>, LAI par une indemnité journalière correspondant à un trentième du montant de la rente.
 
-###### Art. 20<sup>quater</sup>[^91] Interruptions des mesures de réadaptation
+###### Art. 20<sup>quater</sup>[^92] Interruptions des mesures de réadaptation
 
-<sup>1</sup> L’indemnité journalière continue d’être versée aux assurés qui doivent interrompre une mesure de réadaptation pour cause de maladie ou de maternité s’ils n’ont pas droit à une indemnité journalière d’une autre assurance sociale obligatoire ou à une indemnité d’une assurance pour perte de gain facultative dont le montant équivaut au moins à celui de l’indemnité journalière de l’assurance-invalidité.[^92]
+<sup>1</sup> L’indemnité journalière continue d’être versée aux assurés qui doivent interrompre une mesure de réadaptation pour cause de maladie ou de maternité s’ils n’ont pas droit à une indemnité journalière d’une autre assurance sociale obligatoire ou à une indemnité d’une assurance pour perte de gain facultative dont le montant équivaut au moins à celui de l’indemnité journalière de l’assurance-invalidité.[^93]
 
 <sup>2</sup>
 
@@ -579,28 +579,28 @@ L’indemnité journalière visée à l’al. 1 continue d’être versée:
 
 - a. pendant 30 jours au maximum durant la première année des mesures de réadaptation;
 - b. pendant 60 jours au maximum durant la deuxième année des mesures de réadaptation;
-- c. pendant 90 jours au maximum à partir de la troisième année des mesures de réadaptation.[^93]
+- c. pendant 90 jours au maximum à partir de la troisième année des mesures de réadaptation.[^94]
 
-<sup>3</sup> …[^94]
+<sup>3</sup> …[^95]
 
 <sup>4</sup> Le droit à l’indemnité journalière devient caduc lorsqu’il est constaté que la mesure de réadaptation n’est plus poursuivie.
 
-<sup>5</sup> …[^95]
+<sup>5</sup> …[^96]
 
 <sup>6</sup>
 
 Les assurés contraints d’interrompre une mesure de réadaptation pour cause d’accident continuent de percevoir l’indemnité journalière de la manière suivante:
 
-- a. pendant deux jours au plus après l’accident, s’ils sont assurés obligatoirement en vertu de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^96];
-- b. selon les mêmes règles qu’en cas de maladie en vertu des al. 1, 2 et 4, s’ils ne sont pas assurés obligatoirement en vertu de la LAA.[^97]
+- a. pendant deux jours au plus après l’accident, s’ils sont assurés obligatoirement en vertu de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^97];
+- b. selon les mêmes règles qu’en cas de maladie en vertu des al. 1, 2 et 4, s’ils ne sont pas assurés obligatoirement en vertu de la LAA.[^98]
 
-###### Art. 20<sup>quinquies</sup>[^98] Indemnité journalière et allocation pour perte de gain
+###### Art. 20<sup>quinquies</sup>[^99] Indemnité journalière et allocation pour perte de gain
 
-Les assurés qui sont au bénéfice d’une allocation en vertu de la LAPG[^99] n’ont pas droit à une indemnité journalière de l’assurance-invalidité.
+Les assurés qui sont au bénéfice d’une allocation en vertu de la LAPG[^100] n’ont pas droit à une indemnité journalière de l’assurance-invalidité.
 
-###### Art. 20<sup>sexies</sup>[^100] Assurés exerçant une activité lucrative
+###### Art. 20<sup>sexies</sup>[^101] Assurés exerçant une activité lucrative
 
-<sup>1</sup> Sont considérés comme exerçant une activité lucrative les assurés qui exerçaient une activité lucrative immédiatement avant la survenance de l’incapacité de travail (art. 6 LPGA).[^101]
+<sup>1</sup> Sont considérés comme exerçant une activité lucrative les assurés qui exerçaient une activité lucrative immédiatement avant la survenance de l’incapacité de travail (art. 6 LPGA).[^102]
 
 <sup>2</sup>
 
@@ -609,24 +609,26 @@ Sont assimilés aux assurés exerçant une activité lucrative:
 - a. les assurés au chômage qui ont droit à une prestation de l’assurance-chômage ou avaient droit à une telle prestation au moins jusqu’à la survenance de l’incapacité de travail;
 - b. les assurés qui, après avoir cessé leur activité lucrative suite à une maladie ou à un accident, sont au bénéfice d’un revenu de substitution sous forme d’indemnités journalières.
 
-###### Art. 21[^102] Base de calcul
+###### Art. 21[^103] Base de calcul
 
-<sup>1</sup> …[^103]
+<sup>1</sup> …[^104]
 
 <sup>2</sup>
 
-Lors de l’établissement du revenu déterminant au sens de l’art. 23, al. 3, LAI, ne sont pas pris en compte les jours durant lesquels l’assuré n’a pu obtenir aucun revenu d’une activité lucrative ou seulement un revenu diminué en raison:
+Lors de l’établissement du revenu déterminant au sens de l’art. 23, al. 3, LAI, ne sont pas pris en compte les jours durant lesquels l’assuré n’a pu obtenir aucun revenu d’une activité lucrative ou seulement un revenu diminué en raison:[^105]
 
 - a. d’une maladie;
 - b. d’un accident;
 - c. d’une période de chômage;
-- d. d’une période de service au sens de l’art. 1*a* LAPG[^104];
-- e. de maternité, ou
-- f. d’autres motifs n’impliquant pas une faute de sa part.
+- d. d’une période de service au sens de l’art. 1*a* LAPG[^106];
+- e.[^107] de maternité ou de paternité;
+- f.[^108] de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG;
+- g.[^109] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
+- h.[^110] d’autres motifs n’impliquant pas une faute de sa part.
 
-<sup>3</sup> Lorsque la dernière activité lucrative exercée par l’assuré sans restriction due à des raisons de sa santé remonte à plus de deux ans, il y a lieu de se fonder sur le revenu que l’assuré aurait tiré de la même activité, immédiatement avant la réadaptation, s’il n’était pas devenu invalide.[^105]
+<sup>3</sup> Lorsque la dernière activité lucrative exercée par l’assuré sans restriction due à des raisons de sa santé remonte à plus de deux ans, il y a lieu de se fonder sur le revenu que l’assuré aurait tiré de la même activité, immédiatement avant la réadaptation, s’il n’était pas devenu invalide.[^111]
 
-###### Art. 21<sup>bis</sup>[^106] Assurés ayant un revenu régulier
+###### Art. 21<sup>bis</sup>[^112] Assurés ayant un revenu régulier
 
 <sup>1</sup> Les personnes qui ont un rapport de travail stable et dont le revenu n’est pas soumis à de fortes fluctuations sont considérées comme assurés ayant un revenu régulier, même si elles ont interrompu leur activité en raison d’une maladie, d’un accident, d’une période de chômage ou de service ou pour tout autre motif qui n’implique pas une faute de leur part.
 
@@ -642,59 +644,59 @@ Le revenu déterminant est converti en revenu journalier. Il est calculé de la 
 
 <sup>4</sup> Les éléments de salaire versés régulièrement une fois par année ou à des intervalles de plusieurs mois, tels que les provisions et les gratifications, sont ajoutés au revenu déterminé selon l’al. 3.
 
-<sup>5</sup> Si un assuré peut démontrer que, sans la survenance de l’invalidité, il aurait entrepris durant la période de réadaptation une autre activité lucrative que celle exercée en dernier lieu sans restriction due à des raisons de santé, l’indemnité journalière est calculée d’après le revenu qu’il aurait pu obtenir avec cette nouvelle activité.[^107]
+<sup>5</sup> Si un assuré peut démontrer que, sans la survenance de l’invalidité, il aurait entrepris durant la période de réadaptation une autre activité lucrative que celle exercée en dernier lieu sans restriction due à des raisons de santé, l’indemnité journalière est calculée d’après le revenu qu’il aurait pu obtenir avec cette nouvelle activité.[^113]
 
-###### Art. 21<sup>ter</sup>[^108] Assurés ayant un revenu irrégulier
+###### Art. 21<sup>ter</sup>[^114] Assurés ayant un revenu irrégulier
 
 <sup>1</sup> Si l’assuré n’a pas de revenu régulier au sens de l’art. 21<sup>bis</sup>, le revenu déterminant est établi d’après le gain obtenu durant les trois derniers mois sans interruption pour raison de santé et converti en revenu journalier.
 
 <sup>2</sup> S’il n’est pas possible de déterminer un revenu de cette manière, on tiendra compte du revenu obtenu sur une plus longue durée, mais pas supérieure à douze mois.
 
-###### Art. 21<sup>quater</sup>[^109] Personnes de condition indépendante
+###### Art. 21<sup>quater</sup>[^115] Personnes de condition indépendante
 
-<sup>1</sup> L’indemnité journalière pour les personnes de condition indépendante est calculée d’après le dernier revenu obtenu sans atteinte à la santé, ramené au gain journalier, soumis au prélèvement des cotisations conformément à la LAVS[^110].[^111]
+<sup>1</sup> L’indemnité journalière pour les personnes de condition indépendante est calculée d’après le dernier revenu obtenu sans atteinte à la santé, ramené au gain journalier, soumis au prélèvement des cotisations conformément à la LAVS[^116].[^117]
 
 <sup>2</sup> L’indemnité journalière pour les assurés qui rendent vraisemblable que, durant la période de réadaptation, ils auraient entrepris une activité lucrative indépendante d’une assez longue durée est calculée d’après le revenu qu’ils auraient pu en obtenir.
 
-###### Art. 21<sup>quinquies</sup>[^112] Assurés exerçant à la fois une activité salariée et indépendante
+###### Art. 21<sup>quinquies</sup>[^118] Assurés exerçant à la fois une activité salariée et indépendante
 
 Le revenu déterminant d’assurés exerçant à la fois une activité salariée et indépendante est composé des revenus des deux activités selon les art. 21 à 21<sup>quater</sup>, convertis en gain journalier.
 
-###### Art. 21<sup>sexies</sup>[^113] Modification du revenu déterminant
+###### Art. 21<sup>sexies</sup>[^119] Modification du revenu déterminant
 
 Durant la réadaptation, un examen a lieu d’office tous les deux ans pour établir si le revenu déterminant pour le calcul de l’indemnité journalière s’est modifié.
 
-###### Art. 21<sup>septies</sup>[^114] Réduction de l’indemnité journalière
+###### Art. 21<sup>septies</sup>[^120] Réduction de l’indemnité journalière
 
-<sup>1</sup> Si l’assuré exerce une activité lucrative pendant sa réadaptation, l’indemnité journalière au sens de l’art. 22, al. 1, LAI est réduite dans la mesure où le montant cumulé de l’indemnité journalière et du revenu de cette activité excède le revenu déterminant au sens des art. 21 à 21<sup>quinquies</sup>.[^115]
+<sup>1</sup> Si l’assuré exerce une activité lucrative pendant sa réadaptation, l’indemnité journalière au sens de l’art. 22, al. 1, LAI est réduite dans la mesure où le montant cumulé de l’indemnité journalière et du revenu de cette activité excède le revenu déterminant au sens des art. 21 à 21<sup>quinquies</sup>.[^121]
 
-<sup>2</sup> Pour la réduction de l’indemnité journalière, c’est le revenu obtenu par l’assuré pour l’activité déployée durant la réadaptation qui doit être pris en compte. Pour les salariés, ce revenu est le salaire déterminant au sens de l’art. 5 LAVS[^116] et pour les indépendants, le revenu sur lequel des cotisations sont prélevées en vertu de la LAVS.[^117]
+<sup>2</sup> Pour la réduction de l’indemnité journalière, c’est le revenu obtenu par l’assuré pour l’activité déployée durant la réadaptation qui doit être pris en compte. Pour les salariés, ce revenu est le salaire déterminant au sens de l’art. 5 LAVS[^122] et pour les indépendants, le revenu sur lequel des cotisations sont prélevées en vertu de la LAVS.[^123]
 
 <sup>3</sup> Des prestations financières accordées par l’employeur durant la réadaptation sans activité correspondante particulière de l’assuré n’interviennent pas dans le calcul de la réduction (salaire social).
 
-<sup>4</sup> Si l’assuré a droit à une prestation pour enfant au sens de l’art. 22<sup>bis</sup>, al. 2, LAI, le revenu déterminant est majoré des montants minimaux, convertis en montants journaliers, de l’allocation pour enfant ou de l’allocation de formation professionnelle prévues à l’art. 5 de la loi fédérale du 24 mars 2006 sur les allocations familiales[^118].[^119]
+<sup>4</sup> Si l’assuré a droit à une prestation pour enfant au sens de l’art. 22<sup>bis</sup>, al. 2, LAI, le revenu déterminant est majoré des montants minimaux, convertis en montants journaliers, de l’allocation pour enfant ou de l’allocation de formation professionnelle prévues à l’art. 5 de la loi fédérale du 24 mars 2006 sur les allocations familiales[^124].[^125]
 
-<sup>5</sup> Si l’assuré, pendant la réadaptation, perçoit une rente d’invalidité au sens de la LAA[^120], l’indemnité journalière visée à l’art. 22, al. 1, LAI est réduite dans la mesure où le montant cumulé de l’indemnité journalière et de la rente excède le revenu déterminant au sens des art. 21 à 21<sup>quinquies</sup>.[^121]
+<sup>5</sup> Si l’assuré, pendant la réadaptation, perçoit une rente d’invalidité au sens de la LAA[^126], l’indemnité journalière visée à l’art. 22, al. 1, LAI est réduite dans la mesure où le montant cumulé de l’indemnité journalière et de la rente excède le revenu déterminant au sens des art. 21 à 21<sup>quinquies</sup>.[^127]
 
-###### Art. 21<sup>octies</sup>[^122] Déduction en cas de prise en charge du logement et de la nourriture par l’assurance-invalidité
+###### Art. 21<sup>octies</sup>[^128] Déduction en cas de prise en charge du logement et de la nourriture par l’assurance-invalidité
 
-<sup>1</sup> Si l’assurance-invalidité supporte pendant la réadaptation les frais de nourriture et de logement, l’indemnité journalière est réduite de 20 %, mais au maximum de 20 francs. La réduction est de 10 %, mais au maximum de 10 francs, si l’assuré a une obligation d’entretien à l’égard d’enfants qui, en cas de décès de l’assuré, auraient droit à la rente d’orphelin de l’assurance-vieillesse et survivants.[^123]
+<sup>1</sup> Si l’assurance-invalidité supporte pendant la réadaptation les frais de nourriture et de logement, l’indemnité journalière est réduite de 20 %, mais au maximum de 20 francs. La réduction est de 10 %, mais au maximum de 10 francs, si l’assuré a une obligation d’entretien à l’égard d’enfants qui, en cas de décès de l’assuré, auraient droit à la rente d’orphelin de l’assurance-vieillesse et survivants.[^129]
 
 <sup>2</sup> Si l’indemnité journalière est en outre réduite selon l’art. 21<sup>septies</sup>, la déduction selon l’al. 1 intervient après cette réduction.
 
-<sup>3</sup> L’indemnité journalière n’est pas réduite durant la formation professionnelle initiale.[^124]
+<sup>3</sup> L’indemnité journalière n’est pas réduite durant la formation professionnelle initiale.[^130]
 
-###### Art. 21<sup>novies</sup>[^125] Garantie de maintien des droits acquis
+###### Art. 21<sup>novies</sup>[^131] Garantie de maintien des droits acquis
 
 L’indemnité journalière que l’assurance-invalidité verse à l’assuré en plus de la rente en vertu de l’art. 22<sup>bis</sup>, al. 6, LAI est au moins égale au montant de l’indemnité journalière que l’assuré perd en raison de la mise en œuvre d’une mesure si cette dernière indemnité était calculée sur la base du revenu de l’activité lucrative précédente.
 
-###### Art. 22[^126] Calcul de l’indemnité journalière pendant la formation professionnelle initiale
+###### Art. 22[^132] Calcul de l’indemnité journalière pendant la formation professionnelle initiale
 
 <sup>1</sup>
 
-En l’absence de contrat d’apprentissage au sens de la LFPr[^127], le montant mensuel de l’indemnité journalière correspond au montant arrondi vers le haut:
+En l’absence de contrat d’apprentissage au sens de la LFPr[^133], le montant mensuel de l’indemnité journalière correspond au montant arrondi vers le haut:
 
-- a. en première année, d’un quart de la rente de vieillesse minimale visée à l’art. 34, al. 5, LAVS[^128];
+- a. en première année, d’un quart de la rente de vieillesse minimale visée à l’art. 34, al. 5, LAVS[^134];
 - b. dès la deuxième année, d’un tiers de la rente de vieillesse minimale visée à l’art. 34, al. 5, LAVS.
 
 <sup>2</sup> Si l’assuré a droit à une indemnité journalière au sens de l’art. 22, al. 3, LAI, celle-ci correspond au revenu mensuel médian lié à l’exercice d’une activité professionnelle des étudiants des Hautes écoles figurant dans l’Enquête sur la situation sociale et économique des étudiants de l’Office fédéral de la statistique.
@@ -703,15 +705,15 @@ En l’absence de contrat d’apprentissage au sens de la LFPr[^127], le montant
 
 <sup>4</sup> Pour les assurés qui doivent, en raison de leur invalidité, interrompre leur formation professionnelle initiale et en commencer une nouvelle, l’indemnité journalière est calculée sur la base de l’art. 24<sup>ter</sup> LAI. L’art. 6, al. 2, demeure réservé.
 
-<sup>5</sup> Si l’assuré a droit à une prestation pour enfant au sens de l’art. 22<sup>bis</sup>, al. 2, LAI, le montant de l’indemnité journalière est majoré du montant de la prestation pour enfant selon l’art. 23<sup>bis</sup> LAI, à la condition que le revenu soit inférieur à celui fixé aux art. 13, al. 3, et 19, al. 1<sup>bis</sup>, de la loi fédérale du 24 mars 2006 sur les allocations familiales[^129].
+<sup>5</sup> Si l’assuré a droit à une prestation pour enfant au sens de l’art. 22<sup>bis</sup>, al. 2, LAI, le montant de l’indemnité journalière est majoré du montant de la prestation pour enfant selon l’art. 23<sup>bis</sup> LAI, à la condition que le revenu soit inférieur à celui fixé aux art. 13, al. 3, et 19, al. 1<sup>bis</sup>, de la loi fédérale du 24 mars 2006 sur les allocations familiales[^135].
 
-###### Art. 22<sup>bis</sup>[^130]
+###### Art. 22<sup>bis</sup>[^136]
 
-###### Art. 22<sup>ter</sup> [^131]
+###### Art. 22<sup>ter</sup> [^137]
 
-## F. Dispositions diverses[^132]
+## F. Dispositions diverses[^138]
 
-###### Art. 22<sup>quater</sup>[^133] Allocation pour frais de garde et d’assistance
+###### Art. 22<sup>quater</sup>[^139] Allocation pour frais de garde et d’assistance
 
 <sup>1</sup>
 
@@ -727,17 +729,17 @@ Sont notamment remboursés les frais de garde ou d’assistance suivants:
 
 <sup>3</sup> Les frais de garde et d’assistance inférieurs à 20 francs au total ne sont pas remboursés.
 
-###### Art. 22<sup>quinquies</sup>[^134] Prestation pour enfant
+###### Art. 22<sup>quinquies</sup>[^140] Prestation pour enfant
 
-<sup>1</sup> Les allocations pour enfant et les allocations de formation professionnelle prévues par le droit fédéral, le droit cantonal et le droit étranger sont considérées comme des allocations prévues par la loi au sens de l’art. 22<sup>bis</sup>, al. 2, LAI.[^135]
+<sup>1</sup> Les allocations pour enfant et les allocations de formation professionnelle prévues par le droit fédéral, le droit cantonal et le droit étranger sont considérées comme des allocations prévues par la loi au sens de l’art. 22<sup>bis</sup>, al. 2, LAI.[^141]
 
 <sup>2</sup> La caisse de compensation peut demander à l’assuré de lui fournir la preuve qu’il n’a pas droit à une allocation pour enfant ou à une allocation de formation professionnelle.
 
 <sup>3</sup> Si l’assuré a droit à une allocation pour enfant ou à une allocation de formation professionnelle et que le montant de la prestation pour enfant serait supérieur à cette allocation, l’assuré n’a pas droit au versement de la différence.
 
-###### Art. 23[^136]
+###### Art. 23[^142]
 
-###### Art. 23<sup>bis</sup>[^137] Mesures de réadaptation à l’étranger prises en charge par l’assurance obligatoire
+###### Art. 23<sup>bis</sup>[^143] Mesures de réadaptation à l’étranger prises en charge par l’assurance obligatoire
 
 <sup>1</sup> L’assurance prend en charge le coût d’une mesure de réadaptation effectuée de manière simple et adéquate à l’étranger lorsqu’il s’avère impossible de l’effectuer en Suisse, notamment parce que les institutions requises ou les spécialistes font défaut.
 
@@ -745,25 +747,25 @@ Sont notamment remboursés les frais de garde ou d’assistance suivants:
 
 <sup>3</sup> Si une mesure de réadaptation est effectuée à l’étranger pour d’autres raisons méritant d’être prises en considération, l’assurance en assume le coût jusqu’à concurrence du montant des prestations qui serait dû si la même mesure avait été effectuée en Suisse.
 
-###### Art. 23<sup>ter</sup>[^138] Mesures de réadaptation à l’étranger prises en charge par l’assurance facultative
+###### Art. 23<sup>ter</sup>[^144] Mesures de réadaptation à l’étranger prises en charge par l’assurance facultative
 
-<sup>1</sup> L’assurance prend en charge le coût de mesures de réadaptation effectuées à l’étranger si des circonstances particulières le justifient et s’il apparaît, selon toute vraisemblance, qu’après ces mesures la personne concernée pourra à nouveau exercer une activité lucrative ou accomplir des travaux habituels.[^139]
+<sup>1</sup> L’assurance prend en charge le coût de mesures de réadaptation effectuées à l’étranger si des circonstances particulières le justifient et s’il apparaît, selon toute vraisemblance, qu’après ces mesures la personne concernée pourra à nouveau exercer une activité lucrative ou accomplir des travaux habituels.[^145]
 
 <sup>2</sup> Pour les personnes n’ayant pas 20 ans révolus, l’assurance prend en charge le coût d’une mesure effectuée à l’étranger si les chances de succès de la mesure et la situation personnelle de la personne concernée le justifient.
 
-## G. Libre choix, collaboration et tarifs[^140]
+## G. Libre choix, collaboration et tarifs[^146]
 
-###### Art. 24[^141] Libre choix et conventions
+###### Art. 24[^147] Libre choix et conventions
 
 <sup>1</sup> Le DFI peut établir des prescriptions sur l’autorisation d’exercer une activité à charge de l’assurance, conformément à l’art. 26<sup>bis</sup>, al. 2, LAI. L’OFAS peut établir une liste des personnes et des institutions satisfaisant aux exigences de l’assurance.
 
-<sup>2</sup> Les conventions prévues aux art. 21<sup>quater</sup>, al. 1, let. b, LAI sont conclues par l’OFAS.[^142]
+<sup>2</sup> Les conventions prévues aux art. 21<sup>quater</sup>, al. 1, let. b, LAI sont conclues par l’OFAS.[^148]
 
-<sup>3</sup> Pour les personnes et institutions qui appliquent des mesures de réadaptation sans avoir adhéré à une convention avec l’OFAS existante à l’échelle de la Suisse, les conditions fixées dans cette convention valent comme exigences minimales de l’assurance-invalidité au sens de l’art. 26<sup>bis</sup>, al. 1, LAI, et les tarifs fixés comme montants maximaux au sens des art. 21<sup>quater</sup>, al. 1, let. c, et 27, al. 3, LAI.[^143]
+<sup>3</sup> Pour les personnes et institutions qui appliquent des mesures de réadaptation sans avoir adhéré à une convention avec l’OFAS existante à l’échelle de la Suisse, les conditions fixées dans cette convention valent comme exigences minimales de l’assurance-invalidité au sens de l’art. 26<sup>bis</sup>, al. 1, LAI, et les tarifs fixés comme montants maximaux au sens des art. 21<sup>quater</sup>, al. 1, let. c, et 27, al. 3, LAI.[^149]
 
-###### Art. 24<sup>bis</sup>[^144] Tarification des mesures médicales
+###### Art. 24<sup>bis</sup>[^150] Tarification des mesures médicales
 
-<sup>1</sup> Les art. 43, al. 2 et 3, et 49, al. 1 et 3 à 6, LAMal[^145] sont applicables par analogie pour la fixation des tarifs des mesures médicales.
+<sup>1</sup> Les art. 43, al. 2 et 3, et 49, al. 1 et 3 à 6, LAMal[^151] sont applicables par analogie pour la fixation des tarifs des mesures médicales.
 
 <sup>2</sup> Les tarifs sont calculés en fonction de critères d’économie d’entreprise, tout en veillant à une structure adéquate des tarifs. Le tarif couvre au plus les coûts de la prestation qui sont justifiés de manière transparente et les coûts nécessaires à la fourniture efficiente des prestations.
 
@@ -773,15 +775,17 @@ Sont notamment remboursés les frais de garde ou d’assistance suivants:
 
 <sup>5</sup> L’autorité compétente applique par analogie les al. 1 à 3 lors de la fixation des tarifs prévus aux art. 27, al. 3 à 6 et 7, 2<sup>e</sup> phrase, LAI.
 
-###### Art. 24<sup>ter</sup>[^146] Calcul des coûts des mesures médicales
+<sup>6</sup> Les art. 59*f*, 59*h* et 59*i* OAMal[^152] sont applicables par analogie à la communication des données au sens de l’art. 27, al. 8, LAI, ainsi qu’à leur transmission, à leur sécurité, à leur conservation et au règlement de traitement.[^153]
+
+###### Art. 24<sup>ter</sup>[^154] Calcul des coûts des mesures médicales
 
 <sup>1</sup> Les conventions tarifaires qui prévoient une structure tarifaire uniforme au sens de l’art. 27, al. 4, LAI doivent contenir les modalités d’application du tarif.
 
-<sup>2</sup> Le Surveillant des prix au sens de la loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^147] est consulté avant la conclusion de conventions tarifaires nationales et dans le cadre de la fixation de tarifs par l’autorité compétente.
+<sup>2</sup> Le Surveillant des prix au sens de la loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^155] est consulté avant la conclusion de conventions tarifaires nationales et dans le cadre de la fixation de tarifs par l’autorité compétente.
 
 <sup>3</sup> Les fournisseurs de prestations mettent à la disposition des services spécialisés compétents de la Confédération, de l’association Commission des tarifs médicaux LAA ainsi que des partenaires tarifaires les documents nécessaires à la fixation du tarif.
 
-###### Art. 24<sup>quater</sup>[^148] Rémunération du traitement en milieu hospitalier
+###### Art. 24<sup>quater</sup>[^156] Rémunération du traitement en milieu hospitalier
 
 <sup>1</sup> Pour la rémunération du traitement dans la division commune d’un hôpital, l’OFAS conclut des conventions sur la collaboration et les tarifs et convient de forfaits avec les hôpitaux. Les forfaits sont liés aux prestations et doivent être basés sur les structures uniformes pour l’ensemble de la Suisse. Les tarifs hospitaliers s’alignent sur l’indemnisation des hôpitaux qui fournissent les prestations de manière efficiente et dans la qualité requise à un prix avantageux.
 
@@ -791,23 +795,23 @@ Sont notamment remboursés les frais de garde ou d’assistance suivants:
 
 <sup>4</sup> Lorsque l’assuré entre dans un hôpital n’ayant pas conclu de convention tarifaire avec l’OFAS, l’assurance-invalidité prend à sa charge les frais qui auraient dû être remboursés à l’assuré conformément à l’al. 1 pour le traitement dans la division commune de l’hôpital conventionné conformément à l’al. 1 le plus proche. L’hôpital ne peut prétendre qu’au remboursement de ces frais.
 
-###### Art. 24<sup>quinquies</sup>[^149] Rémunération du traitement ambulatoire
+###### Art. 24<sup>quinquies</sup>[^157] Rémunération du traitement ambulatoire
 
 Pour la rémunération du traitement ambulatoire, l’OFAS conclut avec les fournisseurs de prestations visés à l’art. 14, al. 1, LAI des conventions de portée nationale qui règlent la collaboration et les tarifs. Les tarifs à la prestation sont basés sur des structures uniformes pour l’ensemble de la Suisse.
 
-###### Art. 24<sup>sexies</sup>[^150] Collaboration et tarifs des mesures de réinsertion préparant à la réadaptation professionnelle et des mesures d’ordre professionnel
+###### Art. 24<sup>sexies</sup>[^158] Collaboration et tarifs des mesures de réinsertion préparant à la réadaptation professionnelle et des mesures d’ordre professionnel
 
 <sup>1</sup> Les offices AI sont autorisés à conclure des conventions au sens de l’art. 27, al. 1, LAI pour les mesures visées aux art. 14*a* à 18 LAI au lieu où le fournisseur de prestations est installé à titre permanent ou exerce son activité professionnelle. Le tarif est convenu en fonction de critères liés à l’usage local et aux conditions usuelles du marché ainsi qu’à l’économie d’entreprise.
 
 <sup>2</sup> Les offices AI contrôlent régulièrement la qualité, l’efficacité et le caractère économique de la fourniture des prestations ainsi que les tarifs, remboursement des coûts compris.
 
-# Chapitre III Les rentes, l’allocation pour impotent et la contribution d’assistance[^151]
+# Chapitre III Les rentes, l’allocation pour impotent et la contribution d’assistance[^159]
 
 ## A. Le droit à la rente
 
-### I. Évaluation du taux d’invalidité[^152]
+### I. Évaluation du taux d’invalidité[^160]
 
-###### Art. 24<sup>septies</sup>[^153] Détermination du statut
+###### Art. 24<sup>septies</sup>[^161] Détermination du statut
 
 <sup>1</sup> Le statut d’un assuré est déterminé en fonction de la situation professionnelle dans laquelle il se trouverait s’il n’était pas atteint dans sa santé.
 
@@ -819,14 +823,14 @@ L’assuré est réputé:
 - b. ne pas exercer d’activité lucrative au sens de l’art. 28*a*, al. 2, LAI dès lors qu’en bonne santé, il n’exercerait pas d’activité lucrative;
 - c. exercer une activité lucrative à temps partiel au sens de l’art. 28*a*, al. 3, LAI dès lors qu’en bonne santé, il exercerait une activité lucrative à un taux d’occupation de moins de 100 %.
 
-###### Art. 25[^154] Principes de la comparaison des revenus
+###### Art. 25[^162] Principes de la comparaison des revenus
 
 <sup>1</sup>
 
-Est réputé revenu au sens de l’art. 16 LPGA le revenu annuel présumable sur lequel les cotisations seraient perçues en vertu de la LAVS[^155], à l’exclusion toutefois:
+Est réputé revenu au sens de l’art. 16 LPGA le revenu annuel présumable sur lequel les cotisations seraient perçues en vertu de la LAVS[^163], à l’exclusion toutefois:
 
 - a. des prestations accordées par l’employeur pour compenser des pertes de salaire par suite d’accident ou de maladie entraînant une incapacité de travail dûment prouvée;
-- b. des indemnités de chômage, des allocations pour perte de gain au sens de la LAPG[^156] et des indemnités journalières de l’assurance-invalidité.
+- b. des indemnités de chômage, des allocations pour perte de gain au sens de la LAPG[^164] et des indemnités journalières de l’assurance-invalidité.
 
 <sup>2</sup> Les revenus déterminants au sens de l’art. 16 LPGA sont établis sur la base de la même période et au regard du marché du travail suisse.
 
@@ -834,7 +838,7 @@ Est réputé revenu au sens de l’art. 16 LPGA le revenu annuel présumable sur
 
 <sup>4</sup> Les valeurs statistiques visées à l’al. 3 sont adaptées au temps de travail usuel au sein de l’entreprise selon la division économique ainsi qu’à l’évolution des salaires nominaux.
 
-###### Art. 26[^157] Détermination du revenu sans invalidité
+###### Art. 26[^165] Détermination du revenu sans invalidité
 
 <sup>1</sup> Le revenu sans invalidité (art. 16 LPGA) est déterminé en fonction du dernier revenu de l’activité lucrative effectivement réalisé avant la survenance de l’invalidité. Si le revenu réalisé au cours des dernières années précédant la survenance de l’invalidité a subi de fortes variations, il convient de se baser sur un revenu moyen équitable.
 
@@ -853,7 +857,7 @@ L’al. 2 n’est pas applicable lorsque:
 
 <sup>6</sup> Si l’assuré ne peut commencer ou achever une formation professionnelle en raison de son invalidité, le revenu sans invalidité est déterminé sur la base des valeurs statistiques définies à l’art. 25, al. 3. En dérogation à l’art. 25, al. 3, seules des valeurs indépendantes du sexe seront utilisées.
 
-###### Art. 26<sup>bis</sup>[^158] Détermination du revenu avec invalidité
+###### Art. 26<sup>bis</sup>[^166] Détermination du revenu avec invalidité
 
 <sup>1</sup> Si l’assuré réalise un revenu après la survenance de l’invalidité, le revenu avec invalidité (art. 16 LPGA) correspond à ce revenu, à condition que l’assuré exploite autant que possible sa capacité fonctionnelle résiduelle en exerçant une activité qui peut raisonnablement être exigée de lui.
 
@@ -861,13 +865,13 @@ L’al. 2 n’est pas applicable lorsque:
 
 <sup>3</sup> Si, du fait de l’invalidité, les capacités fonctionnelles de l’assuré au sens de l’art. 49, al. 1<sup>bis</sup>, ne lui permettent de travailler qu’à un taux d’occupation de 50 % ou moins, une déduction de 10 % pour le travail à temps partiel est opérée sur la valeur statistique.
 
-###### Art. 27[^159] Travaux habituels des assurés travaillant dans le ménage[^160]
+###### Art. 27[^167] Travaux habituels des assurés travaillant dans le ménage[^168]
 
 <sup>1</sup> Par travaux habituels, visés à l’art. 7, al. 2, de la loi, des assurés travaillant dans le ménage, il faut entendre l’activité usuelle dans le ménage, ainsi que les soins et l’assistance apportés aux proches.
 
-<sup>2</sup> ...[^161]
+<sup>2</sup> ...[^169]
 
-###### Art. 27<sup>bis</sup>[^162] Calcul du taux d’invalidité des assurés exerçant une activité lucrative à temps partiel
+###### Art. 27<sup>bis</sup>[^170] Calcul du taux d’invalidité des assurés exerçant une activité lucrative à temps partiel
 
 <sup>1</sup>
 
@@ -895,29 +899,29 @@ Le taux d’invalidité en lien avec les travaux habituels est calculé:
 
 ###### Art. 28 Rente et réadaptation
 
-<sup>1</sup> …[^163]
+<sup>1</sup> …[^171]
 
-<sup>2</sup> …[^164]
+<sup>2</sup> …[^172]
 
-<sup>3</sup> La prise en charge des frais de nourriture et de logement est considérée comme prépondérante pour la suppression de la rente d’invalidité au sens de l’art. 43, al. 2, LAI, lorsque l’assurance subvient entièrement aux frais de nourriture et de logement pendant au moins cinq jours par semaine.[^165]
+<sup>3</sup> La prise en charge des frais de nourriture et de logement est considérée comme prépondérante pour la suppression de la rente d’invalidité au sens de l’art. 43, al. 2, LAI, lorsque l’assurance subvient entièrement aux frais de nourriture et de logement pendant au moins cinq jours par semaine.[^173]
 
-###### Art. 28<sup>bis</sup>[^166]
+###### Art. 28<sup>bis</sup>[^174]
 
-###### Art. 29[^167]
+###### Art. 29[^175]
 
-###### Art. 29<sup>bis</sup>[^168] Reprise de l’invalidité après suppression de la rente
+###### Art. 29<sup>bis</sup>[^176] Reprise de l’invalidité après suppression de la rente
 
 Si la rente a été supprimée du fait de l’abaissement du degré d’invalidité et que l’assuré, dans les trois ans qui suivent, présente à nouveau un degré d’invalidité ouvrant le droit à la rente en raison d’une incapacité de travail de même origine, on déduira de la période d’attente que lui imposerait l’art. 28, al. 1, let. b, LAI, celle qui a précédé le premier octroi.
 
-###### Art. 29<sup>ter</sup>[^169] Interruption de l’incapacité de travail
+###### Art. 29<sup>ter</sup>[^177] Interruption de l’incapacité de travail
 
 Il y a interruption notable de l’incapacité de travail au sens de l’art. 28, al. 1, let. b, LAI lorsque l’assuré a été entièrement apte au travail pendant 30 jours consécutifs au moins.
 
-###### Art. 29<sup>quater</sup>[^170]
+###### Art. 29<sup>quater</sup>[^178]
 
-### III. Prestation transitoire[^171]
+### III. Prestation transitoire[^179]
 
-###### Art. 30[^172] Versement de la prestation transitoire
+###### Art. 30[^180] Versement de la prestation transitoire
 
 <sup>1</sup>
 
@@ -931,9 +935,9 @@ Une prestation transitoire est versée aux conditions suivantes:
 
 <sup>2</sup> Lorsque les conditions de l’art. 32 LAI ne sont plus remplies, le droit à une prestation transitoire s’éteint à la fin du mois au cours duquel l’office AI a rendu sa décision de suppression de la prestation transitoire.
 
-###### Art. 30<sup>bis</sup>[^173]
+###### Art. 30<sup>bis</sup>[^181]
 
-###### Art. 31[^174] Détermination de la prestation transitoire
+###### Art. 31[^182] Détermination de la prestation transitoire
 
 <sup>1</sup> La prestation transitoire au sens de l’art. 32 LAI est assimilable à une rente AI. Les art. 30, 36 à 40 et 43, 47 et 50 LAI s’appliquent par analogie.
 
@@ -941,63 +945,63 @@ Une prestation transitoire est versée aux conditions suivantes:
 
 ## B. Les rentes ordinaires
 
-###### Art. 32[^175] Mode de calcul
+###### Art. 32[^183] Mode de calcul
 
-<sup>1</sup> Les art. 50 à 53<sup>bis</sup>RAVS[^176] sont applicables par analogie aux rentes ordinaires de l’assurance-invalidité. Au lieu d’établir des tables de rentes, l’OFAS peut édicter des prescriptions relatives au calcul du montant de la rente.[^177]
+<sup>1</sup> Les art. 50 à 53<sup>bis</sup>RAVS[^184] sont applicables par analogie aux rentes ordinaires de l’assurance-invalidité. Au lieu d’établir des tables de rentes, l’OFAS peut édicter des prescriptions relatives au calcul du montant de la rente.[^185]
 
 <sup>2</sup> La réduction des deux rentes d’un couple en vertu de l’art. 37, al. 1<sup>bis</sup>, LAI, s’effectue en fonction de la rente du conjoint qui présente le degré d’invalidité le plus élevé.
 
-###### Art. 32<sup>bis</sup>[^178] Bases de calcul en cas de renaissance de l’invalidité
+###### Art. 32<sup>bis</sup>[^186] Bases de calcul en cas de renaissance de l’invalidité
 
-Lorsqu’un assuré dont la rente a été supprimée pour cause d’abaissement du degré de l’invalidité a, dans les trois ans qui suivent, de nouveau droit à une rente (art. 28 LAI) en raison de la même atteinte à la santé, les bases de calcul de l’ancienne rente restent déterminantes si cela est plus avantageux pour l’ayant droit. Si, durant cette période, son conjoint a été mis au bénéfice d’une rente de vieillesse ou d’invalidité ou s’il est décédé, l’art. 29<sup>quinquies</sup> LAVS[^179] est applicable.
+Lorsqu’un assuré dont la rente a été supprimée pour cause d’abaissement du degré de l’invalidité a, dans les trois ans qui suivent, de nouveau droit à une rente (art. 28 LAI) en raison de la même atteinte à la santé, les bases de calcul de l’ancienne rente restent déterminantes si cela est plus avantageux pour l’ayant droit. Si, durant cette période, son conjoint a été mis au bénéfice d’une rente de vieillesse ou d’invalidité ou s’il est décédé, l’art. 29<sup>quinquies</sup> LAVS[^187] est applicable.
 
-###### Art. 33[^180]
+###### Art. 33[^188]
 
-###### Art. 33<sup>bis</sup>[^181] Réductions des rentes pour enfants
+###### Art. 33<sup>bis</sup>[^189] Réductions des rentes pour enfants
 
-<sup>1</sup> La réduction des rentes pour enfants, conformément à l’art. 38<sup>bis</sup> LAI, s’effectue selon les règles prévues à l’art. 54<sup>bis</sup> RAVS[^182].
+<sup>1</sup> La réduction des rentes pour enfants, conformément à l’art. 38<sup>bis</sup> LAI, s’effectue selon les règles prévues à l’art. 54<sup>bis</sup> RAVS[^190].
 
-<sup>2</sup> La réduction des rentes pour enfant correspondant à des rentes AI dont le pourcentage est inférieur aux 100 % d’une rente entière se calcule en fonction de la proportion à une rente entière.[^183]
+<sup>2</sup> La réduction des rentes pour enfant correspondant à des rentes AI dont le pourcentage est inférieur aux 100 % d’une rente entière se calcule en fonction de la proportion à une rente entière.[^191]
 
-###### Art. 33<sup>ter</sup>[^184] Calcul anticipé de la rente
+###### Art. 33<sup>ter</sup>[^192] Calcul anticipé de la rente
 
 <sup>1</sup> Une personne qui est ou était assurée peut demander gratuitement un calcul anticipé de la rente d’invalidité.
 
-<sup>2</sup> Les art. 59 et 60 RAVS[^185] sont applicables.
+<sup>2</sup> Les art. 59 et 60 RAVS[^193] sont applicables.
 
 ## C. Les rentes extraordinaires
 
-###### Art. 34[^186]
+###### Art. 34[^194]
 
-L’art. 54<sup>bis</sup> RAVS[^187], s’applique par analogie en cas de réduction des rentes extraordinaires pour enfants en vertu de l’art. 40, al. 2, LAI.
+L’art. 54<sup>bis</sup> RAVS[^195], s’applique par analogie en cas de réduction des rentes extraordinaires pour enfants en vertu de l’art. 40, al. 2, LAI.
 
 ## D. L’allocation pour impotent
 
-###### Art. 35[^188] Naissance et extinction du droit[^189]
+###### Art. 35[^196] Naissance et extinction du droit[^197]
 
 <sup>1</sup> Le droit à l’allocation pour impotent prend naissance le premier jour du mois au cours duquel toutes les conditions de ce droit sont réalisées.
 
-<sup>2</sup> Lorsque, par la suite, le degré d’impotence subit une modification importante, les art. 87 à 88<sup>bis</sup> sont applicables. Le droit à l’allocation s’éteint à la fin du mois au cours duquel l’une des autres conditions de ce droit n’est plus remplie ou au cours duquel le bénéficiaire du droit est décédé.[^190]
+<sup>2</sup> Lorsque, par la suite, le degré d’impotence subit une modification importante, les art. 87 à 88<sup>bis</sup> sont applicables. Le droit à l’allocation s’éteint à la fin du mois au cours duquel l’une des autres conditions de ce droit n’est plus remplie ou au cours duquel le bénéficiaire du droit est décédé.[^198]
 
-<sup>3</sup> …[^191]
+<sup>3</sup> …[^199]
 
-###### Art. 35<sup>bis</sup>[^192] Exclusion du droit
+###### Art. 35<sup>bis</sup>[^200] Exclusion du droit
 
 <sup>1</sup> Les assurés âgés de 18 ans ou plus, qui séjournent au moins 24 jours en l’espace d’un mois civil dans une institution pour l’exécution de mesures de réadaptation au sens de l’art. 8, al. 3, LAI, n’ont pas droit à l’allocation pour impotent durant le mois civil en question. L’al. 4 est réservé.
 
-<sup>2</sup> Les assurés mineurs, qui séjournent dans une institution pour l’exécution de mesures de réadaptation au sens de l’art. 8, al. 3, LAI, n’ont pas droit à l’allocation pour impotent durant ces jours. L’al. 4 et l’art. 42<sup>bis</sup>, al. 4, LAI sont réservés.[^193]
+<sup>2</sup> Les assurés mineurs, qui séjournent dans une institution pour l’exécution de mesures de réadaptation au sens de l’art. 8, al. 3, LAI, n’ont pas droit à l’allocation pour impotent durant ces jours. L’al. 4 et l’art. 42<sup>bis</sup>, al. 4, LAI sont réservés.[^201]
 
-<sup>2bis</sup> Les assurés mineurs qui séjournent dans un établissement hospitalier aux frais de l’assurance sociale et qui ont droit à une allocation pour impotent en vertu de l’art. 42<sup>bis</sup>, al. 4, LAI, sont tenus de joindre l’attestation de l’établissement hospitalier prévue par cette disposition à la facture transmise à l’office AI.[^194]
+<sup>2bis</sup> Les assurés mineurs qui séjournent dans un établissement hospitalier aux frais de l’assurance sociale et qui ont droit à une allocation pour impotent en vertu de l’art. 42<sup>bis</sup>, al. 4, LAI, sont tenus de joindre l’attestation de l’établissement hospitalier prévue par cette disposition à la facture transmise à l’office AI.[^202]
 
-<sup>2ter</sup> Les assurés mineurs qui supportent eux-mêmes les coûts de leur séjour en home conservent leur droit à l’allocation pour impotent.[^195]
+<sup>2ter</sup> Les assurés mineurs qui supportent eux-mêmes les coûts de leur séjour en home conservent leur droit à l’allocation pour impotent.[^203]
 
-<sup>3</sup> Sont déterminants pour les séjours en institution les jours durant lesquels l’assurance-invalidité prend en charge les frais de séjour résidentiel dans une institution.[^196]
+<sup>3</sup> Sont déterminants pour les séjours en institution les jours durant lesquels l’assurance-invalidité prend en charge les frais de séjour résidentiel dans une institution.[^204]
 
 <sup>4</sup> Les restrictions des al. 1 et 2 ne s’appliquent pas aux allocations octroyées pour une impotence au sens de l’art. 37, al. 3, let. d.
 
-<sup>5</sup> …[^197]
+<sup>5</sup> …[^205]
 
-###### Art. 35<sup>ter</sup>[^198] Home
+###### Art. 35<sup>ter</sup>[^206] Home
 
 <sup>1</sup>
 
@@ -1007,7 +1011,7 @@ Est réputée home au sens de la loi toute forme de logement collectif qui sert 
 - b. lorsque l’assuré ne peut pas décider librement de quelle prestation d’aide il a besoin ou sous quelle forme, ou encore qui la lui fournit ou à quel moment, ou
 - c. lorsqu’un forfait pour les prestations de soins ou d’assistance doit être versé.
 
-<sup>2</sup> Les institutions au sens de l’art. 3, al. 1, let. b, de la loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l’intégration des personnes invalides (LIPPI)[^199] qui sont reconnues par un ou plusieurs cantons en vertu de l’art. 4 LIPPI sont assimilées à des homes.
+<sup>2</sup> Les institutions au sens de l’art. 3, al. 1, let. b, de la loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l’intégration des personnes invalides (LIPPI)[^207] qui sont reconnues par un ou plusieurs cantons en vertu de l’art. 4 LIPPI sont assimilées à des homes.
 
 <sup>3</sup> Les communautés d’habitation qui sont exploitées par un home au sens de l’al. 1 et qui bénéficient de prestations d’aide de la part de celui-ci sont assimilées à des homes.
 
@@ -1021,15 +1025,15 @@ Un logement collectif n’est pas assimilé à un home:
 
 <sup>5</sup> Les institutions qui servent au traitement curatif ne sont pas assimilés à des homes.
 
-###### Art. 36[^200] Prestations particulières en faveur des mineurs
+###### Art. 36[^208] Prestations particulières en faveur des mineurs
 
-<sup>1</sup> …[^201]
+<sup>1</sup> …[^209]
 
-<sup>2</sup> Les mineurs ayant droit à une allocation pour impotent, qui ne séjournent pas dans un home, mais qui ont besoin de soins intenses, ont droit à un supplément pour soins intenses au sens de l’art. 39. Les mineurs qui supportent eux-mêmes les coûts de leur séjour en home conservent leur droit à un supplément pour soins intenses.[^202]
+<sup>2</sup> Les mineurs ayant droit à une allocation pour impotent, qui ne séjournent pas dans un home, mais qui ont besoin de soins intenses, ont droit à un supplément pour soins intenses au sens de l’art. 39. Les mineurs qui supportent eux-mêmes les coûts de leur séjour en home conservent leur droit à un supplément pour soins intenses.[^210]
 
-<sup>3</sup> …[^203]
+<sup>3</sup> …[^211]
 
-###### Art. 37[^204] Évaluation de l’impotence
+###### Art. 37[^212] Évaluation de l’impotence
 
 <sup>1</sup> L’impotence est grave lorsque l’assuré est entièrement impotent. Tel est le cas s’il a besoin d’une aide régulière et importante d’autrui pour tous les actes ordinaires de la vie et que son état nécessite, en outre, des soins permanents ou une surveillance personnelle.
 
@@ -1053,7 +1057,7 @@ L’impotence est faible si l’assuré, même avec des moyens auxiliaires, a be
 
 <sup>4</sup> Dans le cas des mineurs, seul est pris en considération le surcroît d’aide et de surveillance que le mineur handicapé nécessite par rapport à un mineur du même âge et en bonne santé.
 
-###### Art. 38[^205] Accompagnement pour faire face aux nécessités de la vie
+###### Art. 38[^213] Accompagnement pour faire face aux nécessités de la vie
 
 <sup>1</sup>
 
@@ -1063,25 +1067,25 @@ Le besoin d’un accompagnement pour faire face aux nécessités de la vie au se
 - b. faire face aux nécessités de la vie et établir des contacts sociaux sans l’accompagnement d’une tierce personne, ou
 - c. éviter un risque important de s’isoler durablement du monde extérieur.
 
-<sup>2</sup> ...[^206]
+<sup>2</sup> ...[^214]
 
-<sup>3</sup> N’est pris en considération que l’accompagnement qui est régulièrement nécessaire et lié aux situations mentionnées à l’al. 1. En particulier, les activités de représentation et d’administration dans le cadre des mesures de protection de l’adulte au sens des art. 390 à 398 du code civil[^207] ne sont pas prises en compte.[^208]
+<sup>3</sup> N’est pris en considération que l’accompagnement qui est régulièrement nécessaire et lié aux situations mentionnées à l’al. 1. En particulier, les activités de représentation et d’administration dans le cadre des mesures de protection de l’adulte au sens des art. 390 à 398 du code civil[^215] ne sont pas prises en compte.[^216]
 
-###### Art. 39[^209] Supplément pour soins intenses
+###### Art. 39[^217] Supplément pour soins intenses
 
 <sup>1</sup> Chez les mineurs, sont réputés soins intenses au sens de l’art. 42<sup>ter</sup>, al. 3, LAI, les soins qui nécessitent, en raison d’une atteinte à la santé, un surcroît d’aide d’au moins quatre heures en moyenne durant la journée.
 
 <sup>2</sup> N’est pris en considération dans le cadre des soins intenses, que le surcroît de temps apporté au traitement et aux soins de base tel qu’il existe par rapport à un mineur du même âge et en bonne santé. N’est pas pris en considération le temps consacré aux mesures médicales ordonnées par un médecin et appliquées par du personnel paramédical ni le temps consacré aux mesures pédagogiques thérapeutiques.
 
-<sup>3</sup> Lorsque qu’un mineur, en raison d’une atteinte à la santé, a besoin en plus d’une surveillance permanente, celle-ci correspond à un surcroît d’aide de deux heures. Une surveillance particulièrement intense liée à l’atteinte à la santé est équivalente à quatre heures.
+<sup>3</sup> Lorsqu’un mineur, en raison d’une atteinte à la santé, a besoin en plus d’une surveillance permanente, celle-ci correspond à un surcroît d’aide de deux heures. Une surveillance particulièrement intense liée à l’atteinte à la santé est équivalente à quatre heures.
 
-## E.[^210] La contribution d’assistance
+## E.[^218] La contribution d’assistance
 
 ###### Art. 39a Assurés mineurs
 
 L’assuré mineur a droit à une contribution d’assistance s’il remplit les conditions prévues à l’art. 42<sup>quater</sup>, al. 1, let. a et b, LAI, et:
 
-- a. s’il suit de façon régulière l’enseignement scolaire obligatoire dans une classe ordinaire, une formation professionnelle sur le marché primaire du travail[^211] ou une autre formation du degré secondaire II;
+- a. s’il suit de façon régulière l’enseignement scolaire obligatoire dans une classe ordinaire, une formation professionnelle sur le marché primaire du travail[^219] ou une autre formation du degré secondaire II;
 - b. s’il exerce une activité professionnelle sur le marché primaire du travail à raison d’au moins dix heures par semaine, ou
 - c. s’il perçoit un supplément pour soins intenses à raison d’au moins six heures par jour pour la couverture de ses besoins en soins et en surveillance en vertu de l’art. 42<sup>ter</sup>, al. 3, LAI.
 
@@ -1138,17 +1142,17 @@ Pour les groupes de personnes mentionnés ci-dessous, le nombre d’actes ordina
 
 <sup>4</sup> Les nombres d’heures maximaux sont réduits de 10 % par journée ou par nuitée passée chaque semaine en institution.
 
-<sup>5</sup> Les montants alloués par l’assurance-invalidité pour la surveillance de longue durée au sens de l’art. 3<sup>quinquies</sup>, al. 3, sont déduits proportionnellement du besoin d’aide visé à l’art. 39*c*, let. h.[^212]
+<sup>5</sup> Les montants alloués par l’assurance-invalidité pour la surveillance de longue durée au sens de l’art. 3<sup>quinquies</sup>, al. 3, sont déduits proportionnellement du besoin d’aide visé à l’art. 39*c*, let. h.[^220]
 
-###### Art. 39f[^213] Montant de la contribution d’assistance
+###### Art. 39f[^221] Montant de la contribution d’assistance
 
-<sup>1</sup> La contribution d’assistance s’élève à 33 fr. 50 par heure.[^214]
+<sup>1</sup> La contribution d’assistance se monte à 34 fr. 30 par heure.
 
-<sup>2</sup> Si l’assistant doit disposer de qualifications particulières pour fournir les prestations requises dans les domaines prévus à l’art. 39*c*, let. e à g, le montant de la contribution d’assistance s’élève à 50 fr. 20 par heure.[^215]
+<sup>2</sup> Si l’assistant doit disposer de qualifications particulières pour fournir les prestations requises dans les domaines prévus à l’art. 39*c*, let. e à g, le montant de la contribution d’assistance s’élève à 51 fr. 50 par heure.
 
-<sup>3</sup> L’office AI détermine le montant forfaitaire de la contribution d’assistance allouée pour les prestations de nuit en fonction de l’intensité de l’aide à apporter à l’assuré. Le montant de la contribution s’élève à 160 fr. 50 par nuit au maximum.[^216]
+<sup>3</sup> L’office AI détermine le montant forfaitaire de la contribution d’assistance allouée pour les prestations de nuit en fonction de l’intensité de l’aide à apporter à l’assuré. Le montant de la contribution s’élève à 164 fr. 35 par nuit au maximum.
 
-<sup>4</sup> L’art. 33<sup>ter</sup> LAVS[^217] s’applique par analogie à l’adaptation des montants fixés aux al. 1 à 3 en fonction de l’évolution des salaires et des prix.
+<sup>4</sup> L’art. 33<sup>ter</sup> LAVS[^222] s’applique par analogie à l’adaptation des montants fixés aux al. 1 à 3 en fonction de l’évolution des salaires et des prix.
 
 ###### Art. 39g Calcul de la contribution d’assistance
 
@@ -1166,7 +1170,7 @@ Le montant annuel de la contribution d’assistance équivaut:
 
 ###### Art. 39h Empêchement de travailler
 
-<sup>1</sup> Si l’assistant est empêché de travailler sans faute de sa part pour des causes inhérentes à sa personne, la contribution d’assistance est encore versée pour une durée équivalente à la durée pendant laquelle le travailleur a droit à son salaire selon l’art. 324*a* du code des obligations[^218], mais au maximum pendant trois mois, sous déduction des prestations d’assurance versées à titre de compensation pour les conséquences économiques dues à cet empêchement.
+<sup>1</sup> Si l’assistant est empêché de travailler sans faute de sa part pour des causes inhérentes à sa personne, la contribution d’assistance est encore versée pour une durée équivalente à la durée pendant laquelle le travailleur a droit à son salaire selon l’art. 324*a* du code des obligations[^223], mais au maximum pendant trois mois, sous déduction des prestations d’assurance versées à titre de compensation pour les conséquences économiques dues à cet empêchement.
 
 <sup>2</sup> Si l’assistant est empêché de travailler pour des causes qui tiennent à l’assuré, la contribution d’assistance est encore versée pendant trois mois au plus pour autant que le montant de la contribution d’assistance annuelle ne soit pas dépassé.
 
@@ -1174,39 +1178,39 @@ Le montant annuel de la contribution d’assistance équivaut:
 
 <sup>1</sup> L’assuré transmet tous les mois une facture à l’office AI.
 
-<sup>2</sup> Peuvent être facturées les heures de travail effectivement fournies par l’assistant pendant la journée et celles prises en compte en application de l’art. 39*h*.[^219]
+<sup>2</sup> Peuvent être facturées les heures de travail effectivement fournies par l’assistant pendant la journée et celles prises en compte en application de l’art. 39*h*.[^224]
 
-<sup>2bis</sup> Le montant facturé par nuit doit correspondre strictement au forfait de nuit. Il peut être facturé si un assistant se tient à disposition en cas de besoin.[^220]
+<sup>2bis</sup> Le montant facturé par nuit doit correspondre strictement au forfait de nuit. Il peut être facturé si un assistant se tient à disposition en cas de besoin.[^225]
 
-<sup>2ter</sup> Les forfaits de nuit non facturés peuvent aussi être utilisés et facturés pendant la journée. Pour la facturation pendant la journée, le forfait de nuit est converti en heures en le divisant par le montant horaire fixé à l’art. 39*f*, al. 1.[^221]
+<sup>2ter</sup> Les forfaits de nuit non facturés peuvent aussi être utilisés et facturés pendant la journée. Pour la facturation pendant la journée, le forfait de nuit est converti en heures en le divisant par le montant horaire fixé à l’art. 39*f*, al. 1.[^226]
 
 <sup>3</sup> Le montant facturé peut dépasser le montant mensuel de la contribution d’assistance de 50 % au plus pour autant que le montant annuel de la contribution d’assistance au sens de l’art. 39*g*, al. 2, ne soit pas dépassé.
 
 <sup>4</sup> Pour les assurés dont l’impotence est faible, le montant mensuel de la contribution d’assistance peut être dépassé de plus de 50 % pendant trois mois consécutifs au maximum, en cas de phase aiguë attestée médicalement. Les nombres maximaux d’heures mensuelles définis à l’art. 39*e*, al. 2, ne peuvent pas être dépassés.
 
-###### Art. 39j[^222] Conseil
+###### Art. 39j[^227] Conseil
 
 <sup>1</sup> L’office AI fournit à l’assuré des prestations de conseil au sujet de la contribution d’assistance au sens des art. 42<sup>quater</sup> à 42<sup>octies</sup> LAI. Il peut mandater, pour les fournir, un tiers de son choix ou proposé par l’assuré.
 
-<sup>2</sup> Lorsque les prestations de conseil sont fournies par un tiers, l’office AI peut les accorder jusqu’à un montant de 1500 francs maximum tous les trois ans. Entre le dépôt de la demande de contribution d’assistance et son octroi, les prestations ne doivent pas dépasser 700 francs.[^223]
+<sup>2</sup> Lorsque les prestations de conseil sont fournies par un tiers, l’office AI peut les accorder jusqu’à un montant de 1500 francs maximum tous les trois ans. Entre le dépôt de la demande de contribution d’assistance et son octroi, les prestations ne doivent pas dépasser 700 francs.[^228]
 
-<sup>3</sup> Le montant maximum alloué pour les prestations de conseil effectuées par un tiers est de 75 francs par heure.[^224]
+<sup>3</sup> Le montant maximum alloué pour les prestations de conseil effectuées par un tiers est de 75 francs par heure.[^229]
 
-## F.[^225] Le rapport avec l’assurance-accidents et l’assurance militaire[^226]
+## F.[^230] Le rapport avec l’assurance-accidents et l’assurance militaire[^231]
 
-###### Art. 39k [^227]
+###### Art. 39k [^232]
 
-<sup>1</sup> Si l’assuré a droit à une allocation pour impotent de l’AI et s’il peut prétendre par la suite une allocation pour impotent de l’assurance-accidents, la caisse de compensation verse l’allocation pour impotent de l’AI à l’assureur-accidents tenu de verser les prestations. Les allocations pour impotent destinées aux mineurs sont versées par la Centrale de compensation.[^228]
+<sup>1</sup> Si l’assuré a droit à une allocation pour impotent de l’AI et s’il peut prétendre par la suite une allocation pour impotent de l’assurance-accidents, la caisse de compensation verse l’allocation pour impotent de l’AI à l’assureur-accidents tenu de verser les prestations. Les allocations pour impotent destinées aux mineurs sont versées par la Centrale de compensation.[^233]
 
-<sup>2</sup> Si l’assuré a droit à une allocation pour impotent de l’assurance-accidents et que le montant de celle-ci est augmenté pour une cause étrangère à un accident, la caisse de compensation verse à l’assureur-accidents tenu de verser les prestations le montant que l’AI aurait dû allouer à l’assuré s’il n’avait pas été victime d’un accident. Les allocations pour impotent destinées aux mineurs sont versées par la Centrale de compensation.[^229]
+<sup>2</sup> Si l’assuré a droit à une allocation pour impotent de l’assurance-accidents et que le montant de celle-ci est augmenté pour une cause étrangère à un accident, la caisse de compensation verse à l’assureur-accidents tenu de verser les prestations le montant que l’AI aurait dû allouer à l’assuré s’il n’avait pas été victime d’un accident. Les allocations pour impotent destinées aux mineurs sont versées par la Centrale de compensation.[^234]
 
 <sup>3</sup> L’assuré qui, pour la durée de l’exécution de mesures de réadaptation, bénéficie d’indemnités journalières ou d’une rente de l’assurance militaire, n’a pas droit à l’indemnité journalière de l’AI.
 
-###### Art. 39<sup>ter</sup>[^230]
+###### Art. 39<sup>ter</sup>[^235]
 
 # Chapitre IV L’organisation
 
-## A.[^231] Les offices AI
+## A.[^236] Les offices AI
 
 ### I. Compétence
 
@@ -1217,17 +1221,17 @@ Le montant annuel de la contribution d’assistance équivaut:
 Est compétent pour enregistrer et examiner les demandes:
 
 - a. l’office AI dans le secteur d’activité duquel les assurés sont domiciliés;
-- b.[^232] l’office AI pour les assurés résidant à l’étranger, sous réserve des al. 2 et 2<sup>bis</sup>, si les assurés sont domiciliés à l’étranger.
+- b.[^237] l’office AI pour les assurés résidant à l’étranger, sous réserve des al. 2 et 2<sup>bis</sup>, si les assurés sont domiciliés à l’étranger.
 
 <sup>2</sup> L’office AI du secteur d’activité dans lequel le frontalier exerce une activité lucrative est compétent pour enregistrer et examiner les demandes présentées par les frontaliers. Cette règle s’applique également aux anciens frontaliers pour autant que leur domicile habituel se trouve encore dans la zone frontière au moment du dépôt de la demande et que l’atteinte à la santé remonte à l’époque de leur activité en tant que frontalier. L’office AI pour les assurés résidant à l’étranger notifie les décisions.
 
-<sup>2bis</sup> Lorsque l’assuré domicilié à l’étranger a sa résidence habituelle (art. 13, al. 2, LPGA) en Suisse, l’office AI compétent pour enregistrer et examiner sa demande est celui dans le secteur d’activité duquel l’assuré a sa résidence habituelle. Si l’assuré abandonne sa résidence habituelle en Suisse pendant la procédure, la compétence passe à l’office AI pour les assurés résidant à l’étranger.[^233]
+<sup>2bis</sup> Lorsque l’assuré domicilié à l’étranger a sa résidence habituelle (art. 13, al. 2, LPGA) en Suisse, l’office AI compétent pour enregistrer et examiner sa demande est celui dans le secteur d’activité duquel l’assuré a sa résidence habituelle. Si l’assuré abandonne sa résidence habituelle en Suisse pendant la procédure, la compétence passe à l’office AI pour les assurés résidant à l’étranger.[^238]
 
-<sup>2ter</sup> Si un assuré domicilié à l’étranger prend, en cours de procédure, sa résidence habituelle ou son domicile en Suisse, la compétence passe à l’office AI dans le secteur d’activité duquel l’assuré a sa résidence habituelle ou son domicile selon l’al. 1, let. a.[^234]
+<sup>2ter</sup> Si un assuré domicilié à l’étranger prend, en cours de procédure, sa résidence habituelle ou son domicile en Suisse, la compétence passe à l’office AI dans le secteur d’activité duquel l’assuré a sa résidence habituelle ou son domicile selon l’al. 1, let. a.[^239]
 
-<sup>2quater</sup> Si un assuré domicilié en Suisse prend en cours de procédure domicile à l’étranger, la compétence passe à l’office AI pour les assurés résidant à l’étranger.[^235]
+<sup>2quater</sup> Si un assuré domicilié en Suisse prend en cours de procédure domicile à l’étranger, la compétence passe à l’office AI pour les assurés résidant à l’étranger.[^240]
 
-<sup>3</sup> L’office AI compétent lors de l’enregistrement de la demande le demeure durant toute la procédure, sous réserve des al. 2<sup>bis</sup> à 2<sup>quater</sup>.[^236]
+<sup>3</sup> L’office AI compétent lors de l’enregistrement de la demande le demeure durant toute la procédure, sous réserve des al. 2<sup>bis</sup> à 2<sup>quater</sup>.[^241]
 
 <sup>4</sup> En cas de conflit de compétence, l’OFAS désigne l’office AI compétent.
 
@@ -1239,23 +1243,23 @@ Est compétent pour enregistrer et examiner les demandes:
 
 L’office AI exécute, outre les tâches explicitement mentionnées dans la loi et dans le présent règlement, notamment les tâches suivantes:
 
-- a.[^237] recevoir, examiner et enregistrer les communications visées à l’art. 3*b* LAI et les demandes prévues à l’art. 29 LPGA;
-- b.[^238] recevoir les communications visées à l’art. 77 relatives au droit aux prestations;
-- c.[^239] transmettre immédiatement les communications concernant le droit aux indemnités journalières, aux rentes et aux allocations pour impotent pour les assurés majeurs en cours à la caisse de compensation compétente;
-- d.[^240] notifier les communications, les préavis et les décisions, ainsi que la correspondance y relative;
-- [tab] e. et f.[^241]...
-- f<sup>bis</sup>. et f<sup>ter</sup>.[^242] ...
-- g.[^243] donner des renseignements conformément à l’art. 27 LPGA;
+- a.[^242] recevoir, examiner et enregistrer les communications visées à l’art. 3*b* LAI et les demandes prévues à l’art. 29 LPGA;
+- b.[^243] recevoir les communications visées à l’art. 77 relatives au droit aux prestations;
+- c.[^244] transmettre immédiatement les communications concernant le droit aux indemnités journalières, aux rentes et aux allocations pour impotent pour les assurés majeurs en cours à la caisse de compensation compétente;
+- d.[^245] notifier les communications, les préavis et les décisions, ainsi que la correspondance y relative;
+- [tab] e. et f.[^246]...
+- f<sup>bis</sup>. et f<sup>ter</sup>.[^247] ...
+- g.[^248] donner des renseignements conformément à l’art. 27 LPGA;
 - h. conserver les dossiers AI;
-- i.[^244] rédiger les avis en cas de recours et interjeter recours devant le tribunal fédéral;
-- k.[^245] évaluer le taux d’invalidité des personnes qui sollicitent l’octroi d’une prestation complémentaire au sens de l’art. 4, al. 1, let. d, de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires[^246];
-- l.[^247] ...
+- i.[^249] rédiger les avis en cas de recours et interjeter recours devant le tribunal fédéral;
+- k.[^250] évaluer le taux d’invalidité des personnes qui sollicitent l’octroi d’une prestation complémentaire au sens de l’art. 4, al. 1, let. d, de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires[^251];
+- l.[^252] ...
 
-<sup>2</sup> …[^248]
+<sup>2</sup> …[^253]
 
-<sup>3</sup> …[^249]
+<sup>3</sup> …[^254]
 
-###### Art. 41a[^250] Gestion des cas
+###### Art. 41a[^255] Gestion des cas
 
 <sup>1</sup> Dans le cadre de l’exécution des tâches qui leur sont conférées par la loi et le présent règlement, les offices AI veillent à ce que la procédure de gestion des cas soit continue et uniforme.
 
@@ -1274,7 +1278,7 @@ La gestion des cas comprend:
 
 <sup>5</sup> Dans certains cas, les offices AI peuvent faire appel à des tiers compétents pour la gestion des cas concernant les mesures médicales.
 
-###### Art. 41b[^251] Liste publique des experts mandatés
+###### Art. 41b[^256] Liste publique des experts mandatés
 
 <sup>1</sup>
 
@@ -1308,15 +1312,15 @@ La trésorerie des offices AI cantonaux et communs est tenue par la caisse de co
 
 <sup>2</sup> Le Département fédéral des finances, en accord avec le DFI et le Département fédéral des affaires étrangères, édicte les prescriptions nécessaires en matière d’organisation.
 
-## B.[^252] Les caisses de compensation
+## B.[^257] Les caisses de compensation
 
-###### Art. 44[^253] Compétence
+###### Art. 44[^258] Compétence
 
-Les art. 122 à 125<sup>bis</sup> RAVS[^254] sont applicables par analogie lorsqu’il s’agit de déterminer la caisse de compensation compétente pour calculer et verser les rentes, les indemnités journalières et les allocations pour impotent pour les assurés majeurs.
+Les art. 122 à 125<sup>bis</sup> RAVS[^259] sont applicables par analogie lorsqu’il s’agit de déterminer la caisse de compensation compétente pour calculer et verser les rentes, les indemnités journalières et les allocations pour impotent pour les assurés majeurs.
 
 ###### Art. 45 Changement de caisse
 
-<sup>1</sup> L’art. 125 RAVS[^255] est applicable par analogie en cas de changement de la caisse de compensation compétente pour calculer et verser les indemnités journalières, les rentes et les allocations pour impotent pour les assurés majeurs.[^256]
+<sup>1</sup> L’art. 125 RAVS[^260] est applicable par analogie en cas de changement de la caisse de compensation compétente pour calculer et verser les indemnités journalières, les rentes et les allocations pour impotent pour les assurés majeurs.[^261]
 
 <sup>2</sup> Si une rente de l’assurance-invalidité est remplacée par une rente de l’assurance-vieillesse et survivants, la compétence pour fixer les prestations et notifier les décisions passe de l’office AI à la caisse de compensation qui était déjà compétente pour verser la rente.
 
@@ -1324,33 +1328,33 @@ Les art. 122 à 125<sup>bis</sup> RAVS[^254] sont applicables par analogie lorsq
 
 En cas de conflit de compétence, l’OFAS désigne la caisse de compensation compétente.
 
-## C. Services médicaux régionaux[^257]
+## C. Services médicaux régionaux[^262]
 
-###### Art. 47[^258] Régions
+###### Art. 47[^263] Régions
 
 <sup>1</sup> Huit à douze services médicaux régionaux sont formés, desquels chacun couvre un territoire comptant un nombre comparable d’habitants. L’OFAS peut autoriser des exceptions dans des cas fondés.
 
 <sup>2</sup> Les cantons soumettent à l’OFAS leurs propositions pour la formation des régions, qui sont définies par l’OFAS.
 
-<sup>3</sup> Les offices AI de chaque région mettent en place et exploitent conjointement les services médicaux régionaux. …[^259]
+<sup>3</sup> Les offices AI de chaque région mettent en place et exploitent conjointement les services médicaux régionaux. …[^264]
 
-###### Art. 48[^260] Disciplines médicales
+###### Art. 48[^265] Disciplines médicales
 
 Dans les services médicaux régionaux, les disciplines suivantes sont notamment représentées: médecine interne ou générale, orthopédie, rhumatologie, pédiatrie et psychiatrie.
 
-###### Art. 49[^261] Tâches
+###### Art. 49[^266] Tâches
 
 <sup>1</sup> Les services médicaux régionaux évaluent les conditions médicales du droit aux prestations. Ils sont libres dans le choix de la méthode d’examen appropriée, dans le cadre de leurs compétences médicales et des directives spécialisées de portée générale de l’OFAS.
 
-<sup>1bis</sup> Lors de la détermination des capacités fonctionnelles (art. 54*a*, al. 3, LAI), la capacité de travail attestée médicalement pour l’activité exercée jusque-là et pour les activités adaptées est évaluée et justifiée en tenant compte, qualitativement et quantitativement, de toutes les ressources et limitations physiques, mentales ou psychiques.[^262]
+<sup>1bis</sup> Lors de la détermination des capacités fonctionnelles (art. 54*a*, al. 3, LAI), la capacité de travail attestée médicalement pour l’activité exercée jusque-là et pour les activités adaptées est évaluée et justifiée en tenant compte, qualitativement et quantitativement, de toutes les ressources et limitations physiques, mentales ou psychiques.[^267]
 
 <sup>2</sup> Les services médicaux régionaux peuvent au besoin procéder eux-mêmes à des examens médicaux sur la personne des assurés. Ils consignent les résultats de ces examens par écrit.
 
 <sup>3</sup> Les services médicaux régionaux se tiennent à la disposition des offices AI de leur région pour les conseiller.
 
-## D. Surveillance[^263]
+## D. Surveillance[^268]
 
-###### Art. 50[^264] Surveillance matérielle
+###### Art. 50[^269] Surveillance matérielle
 
 <sup>1</sup> L’OFAS peut, dans le cadre des contrôles qu’il effectue en vertu de l’art. 64*a*, al. 1, let. a, LAI, demander aux offices AI et aux services médicaux régionaux de prendre des mesures ou leur en ordonner pour procéder à l’optimisation nécessaire.
 
@@ -1358,53 +1362,53 @@ Dans les services médicaux régionaux, les disciplines suivantes sont notamment
 
 <sup>3</sup> L’OFAS peut, après consultation des offices AI, édicter des prescriptions relatives à la formation et au perfectionnement du personnel spécialisé des offices AI et des services médicaux régionaux. Il prend les mesures nécessaires pour garantir cette formation et ce perfectionnement.
 
-###### Art. 51[^265] Surveillance administrative
+###### Art. 51[^270] Surveillance administrative
 
 L’OFAS peut, dans le cadre de ses contrôles relatifs au respect des critères prescrits visant à garantir l’efficacité, la qualité et l’uniformité de l’exécution des tâches prévus à l’art. 64*a*, al. 2, LAI, demander aux offices AI cantonaux et aux services médicaux régionaux de prendre des mesures ou leur en ordonner pour procéder à l’optimisation nécessaire.
 
-###### Art. 52[^266] Conventions d’objectifs
+###### Art. 52[^271] Conventions d’objectifs
 
-<sup>1</sup> Afin de garantir l’efficacité, la qualité et l’uniformité de l’exécution des tâches visées aux art. 54*a*, al. 1, et 57 LAI, l’OFAS conclut une convention d’objectifs avec chaque office AI cantonal. La convention précise notamment les objectifs à atteindre en termes d’efficacité et de qualité, ainsi que les modalités du reporting.[^267]
+<sup>1</sup> Afin de garantir l’efficacité, la qualité et l’uniformité de l’exécution des tâches visées aux art. 54*a*, al. 1, et 57 LAI, l’OFAS conclut une convention d’objectifs avec chaque office AI cantonal. La convention précise notamment les objectifs à atteindre en termes d’efficacité et de qualité, ainsi que les modalités du reporting.[^272]
 
 <sup>2</sup> Si un office AI cantonal refuse de signer la convention d’objectifs, l’OFAS édicte des directives afin de garantir l’efficacité, la qualité et l’uniformité de l’exécution des tâches.
 
 <sup>3</sup> L’OFAS met à la disposition des offices AI cantonaux les indicateurs nécessaires à l’atteinte des objectifs.
 
-###### Art. 53[^268] Surveillance financière
+###### Art. 53[^273] Surveillance financière
 
-<sup>1</sup> L’OFAS exerce la surveillance financière des offices AI cantonaux.[^269]
+<sup>1</sup> L’OFAS exerce la surveillance financière des offices AI cantonaux.[^274]
 
-<sup>2</sup> Les offices AI soumettent pour approbation à l’OFAS les frais d’exploitation et les investissements établis selon ses directives sous la forme d’un budget, des plans financiers des trois années suivantes et du compte annuel. L’OFAS peut demander des documents supplémentaires aux offices AI et aux caisses de compensation si ceux-ci sont nécessaires pour lui permettre d’exercer sa surveillance.[^270]
+<sup>2</sup> Les offices AI soumettent pour approbation à l’OFAS les frais d’exploitation et les investissements établis selon ses directives sous la forme d’un budget, des plans financiers des trois années suivantes et du compte annuel. L’OFAS peut demander des documents supplémentaires aux offices AI et aux caisses de compensation si ceux-ci sont nécessaires pour lui permettre d’exercer sa surveillance.[^275]
 
 <sup>3</sup> En ce qui concerne la surveillance financière de l’office AI pour les assurés résidant à l’étranger, l’art. 43, al. 2, est applicable.
 
-###### Art. 54[^271] Tenue des comptes et révision
+###### Art. 54[^276] Tenue des comptes et révision
 
 <sup>1</sup> Les comptes de l’office AI sont tenus par la caisse de compensation du canton où il a son siège et par la Caisse suisse de compensation pour l’office AI pour les assurés résidant à l’étranger.
 
 <sup>2</sup> La caisse de compensation tient des comptes séparés pour l’office AI. Sont également comptabilisés séparément les cotisations et les prestations de l’assurance d’une part et les frais de gestion de l’office AI au sens de l’art. 67, al. 1, let. a, LAI, d’autre part. L’OFAS édicte des directives à ce sujet.
 
-<sup>3</sup> Les art. 159, 160 et 164 à 170 RAVS[^272] s’appliquent par analogie à la révision de la tenue des comptes de l’office AI. En dérogation à l’art. 160, al. 2, RAVS, la révision de l’application quant au fond des dispositions légales est effectuée par l’OFAS, dans le cadre de l’art. 64*a*, al. 1, let. a, LAI.
+<sup>3</sup> Les art. 159, 160 et 164 à 170 RAVS[^277] s’appliquent par analogie à la révision de la tenue des comptes de l’office AI. En dérogation à l’art. 160, al. 2, RAVS, la révision de l’application quant au fond des dispositions légales est effectuée par l’OFAS, dans le cadre de l’art. 64*a*, al. 1, let. a, LAI.
 
-###### Art. 55[^273] Remboursement des frais
+###### Art. 55[^278] Remboursement des frais
 
-<sup>1</sup> L’OFAS décide des frais à rembourser en vertu de l’art. 67, al. 1, let. a, LAI et édicte les directives nécessaires à cet effet.[^274]
+<sup>1</sup> L’OFAS décide des frais à rembourser en vertu de l’art. 67, al. 1, let. a, LAI et édicte les directives nécessaires à cet effet.[^279]
 
 <sup>2</sup> Les caisses de compensation sont indemnisées pour les tâches réalisées au profit de l’assurance-invalidité.
 
-###### Art. 56[^275] Locaux pour les organes d’exécution
+###### Art. 56[^280] Locaux pour les organes d’exécution
 
 <sup>1</sup> L’OFAS charge le Fonds de compensation AVS/AI/APG (Compenswiss) d’acquérir, de construire ou de vendre, à charge des comptes ordinaires de l’AI, les locaux nécessaires aux organes d’exécution de l’assurance-invalidité. Ces locaux constituent des actifs d’exploitation de l’assurance-invalidité.
 
 <sup>2</sup> L’usufruit est réglé dans un contrat de droit public entre l’office AI et Compenswiss. Ce contrat contient au moins les détails concernant l’utilisation des locaux et l’indemnisation. L’OFAS règle les détails de l’usufruit et approuve les contrats.
 
-###### Art. 57[^276] Frais d’administration des caisses de compensation
+###### Art. 57[^281] Frais d’administration des caisses de compensation
 
 <sup>1</sup> Les caisses de compensation perçoivent des contributions aux frais d’administration auprès des employeurs, des personnes de condition indépendante et des personnes sans activité lucrative; le taux de ces contributions est le même que dans l’assurance-vieillesse et survivants.
 
 <sup>2</sup> Le DFI fixe, le cas échéant, les subsides que le fonds de compensation doit verser pour couvrir les frais d’administration des caisses de compensation.
 
-###### Art. 58 à 64[^277]
+###### Art. 58 à 64[^282]
 
 # Chapitre V La procédure
 
@@ -1412,21 +1416,21 @@ L’OFAS peut, dans le cadre de ses contrôles relatifs au respect des critères
 
 ###### Art. 65 Formule de demande et autres documents
 
-<sup>1</sup> Celui qui veut exercer son droit aux prestations de l’assurance doit présenter sa demande sur formule officielle.[^278]
+<sup>1</sup> Celui qui veut exercer son droit aux prestations de l’assurance doit présenter sa demande sur formule officielle.[^283]
 
 <sup>2</sup> La formule de demande peut être retirée gratuitement auprès des organismes désignés par l’OFAS.
 
-<sup>3</sup> Le requérant, ou celui qui agit en son nom, joindra à sa demande son certificat d’assurance et, le cas échéant, celui de son conjoint, les carnets de timbres-cotisations, s’il y en a, et une pièce d’identité.[^279]
+<sup>3</sup> Le requérant, ou celui qui agit en son nom, joindra à sa demande son certificat d’assurance et, le cas échéant, celui de son conjoint, les carnets de timbres-cotisations, s’il y en a, et une pièce d’identité.[^284]
 
-###### Art. 66[^280] Qualité pour agir
+###### Art. 66[^285] Qualité pour agir
 
 <sup>1</sup> L’exercice du droit aux prestations appartient à l’assuré ou à son représentant légal, ainsi qu’aux autorités ou tiers qui l’assistent régulièrement ou prennent soin de lui de manière permanente.
 
-<sup>1bis</sup> Si l’assuré n’exerce pas lui-même le droit aux prestations, il doit autoriser les personnes et les instances mentionnées à l’art. 6*a* LAI à fournir aux organes de l’assurance-invalidité tous les renseignements et les documents nécessaires pour établir ce droit et le bien-fondé de prétentions récursoires.[^281]
+<sup>1bis</sup> Si l’assuré n’exerce pas lui-même le droit aux prestations, il doit autoriser les personnes et les instances mentionnées à l’art. 6*a* LAI à fournir aux organes de l’assurance-invalidité tous les renseignements et les documents nécessaires pour établir ce droit et le bien-fondé de prétentions récursoires.[^286]
 
-<sup>2</sup> Si l’assuré est incapable de discernement, son représentant légal accorde l’autorisation visée à l’art. 6*a* LAI en signant la demande.[^282]
+<sup>2</sup> Si l’assuré est incapable de discernement, son représentant légal accorde l’autorisation visée à l’art. 6*a* LAI en signant la demande.[^287]
 
-###### Art. 67[^283] Dépôt de la demande
+###### Art. 67[^288] Dépôt de la demande
 
 <sup>1</sup> La demande doit être déposée auprès de l’office AI qui est compétent selon l’art. 40.
 
@@ -1434,47 +1438,47 @@ L’OFAS peut, dans le cadre de ses contrôles relatifs au respect des critères
 
 <sup>3</sup> La demande peut être remise à des services sociaux de l’aide publique ou privée aux invalides, aux fins de transmission à l’office AI compétent.
 
-###### Art. 68[^284] Publications
+###### Art. 68[^289] Publications
 
 Les offices AI cantonaux et communs feront, en collaboration avec les caisses de compensation cantonales, au moins une fois par année des publications informant les assurés sur les prestations de l’assurance et leurs conditions, ainsi que sur l’exercice du droit aux prestations.
 
 ## B. L’instruction de la demande
 
-###### Art. 69[^285] Généralités
+###### Art. 69[^290] Généralités
 
 <sup>1</sup> L’office AI examine, au besoin en liaison avec la caisse de compensation compétente en vertu de l’art. 44, si l’assuré remplit les conditions.
 
-<sup>2</sup> Si ces conditions sont remplies, l’office AI réunit les pièces nécessaires, en particulier sur l’état de santé du requérant, son activité, sa capacité de travail et son aptitude à être réadapté, ainsi que sur l’indication de mesures déterminées de réadaptation. Des rapports ou des renseignements, des expertises ou une instruction sur place peuvent être exigés ou effectués; il peut être fait appel aux spécialistes de l’aide publique ou privée aux invalides.[^286]
+<sup>2</sup> Si ces conditions sont remplies, l’office AI réunit les pièces nécessaires, en particulier sur l’état de santé du requérant, son activité, sa capacité de travail et son aptitude à être réadapté, ainsi que sur l’indication de mesures déterminées de réadaptation. Des rapports ou des renseignements, des expertises ou une instruction sur place peuvent être exigés ou effectués; il peut être fait appel aux spécialistes de l’aide publique ou privée aux invalides.[^291]
 
-<sup>3</sup> Les offices AI peuvent convoquer les assurés à un entretien. La date de l’entretien doit leur être communiquée dans un délai approprié.[^287]
+<sup>3</sup> Les offices AI peuvent convoquer les assurés à un entretien. La date de l’entretien doit leur être communiquée dans un délai approprié.[^292]
 
-<sup>4</sup> …[^288]
+<sup>4</sup> …[^293]
 
-###### Art. 70[^289]
+###### Art. 70[^294]
 
-###### Art. 71[^290]
+###### Art. 71[^295]
 
-###### Art. 72[^291]
+###### Art. 72[^296]
 
-###### Art. 72<sup>bis</sup>[^292] Expertises médicales bi- et pluridisciplinaires [^293]
+###### Art. 72<sup>bis</sup>[^297] Expertises médicales bi- et pluridisciplinaires [^298]
 
 <sup>1</sup> Les expertises comprenant trois ou plus de trois disciplines médicales doivent se dérouler auprès d’un centre d’expertises médicales lié à l’OFAS par une convention.
 
-<sup>1bis</sup> Les expertises impliquant deux disciplines médicales doivent être réalisées par un centre d’expertises médicales ou un binôme d’experts, liés dans les deux cas à l’OFAS par une convention.[^294]
+<sup>1bis</sup> Les expertises impliquant deux disciplines médicales doivent être réalisées par un centre d’expertises médicales ou un binôme d’experts, liés dans les deux cas à l’OFAS par une convention.[^299]
 
-<sup>2</sup> L’attribution du mandat d’expertise doit se faire de manière aléatoire[^295].
+<sup>2</sup> L’attribution du mandat d’expertise doit se faire de manière aléatoire[^300].
 
-###### Art. 72<sup>ter</sup>[^296] Tarification
+###### Art. 72<sup>ter</sup>[^301] Tarification
 
 Les offices AI peuvent conclure avec les fournisseurs de prestations des conventions sur le remboursement des coûts des mesures d’instruction visées à l’art. 43 LPGA, pour autant qu’aucune autre convention tarifaire supérieure ne s’applique. L’art. 24<sup>sexies</sup> est applicable.
 
-###### Art. 73[^297]
+###### Art. 73[^302]
 
-## C. Fixation des prestations[^298]
+## C. Fixation des prestations[^303]
 
-###### Art. 73<sup>bis</sup>[^299] Objet et notification du préavis
+###### Art. 73<sup>bis</sup>[^304] Objet et notification du préavis
 
-<sup>1</sup> Le préavis visé à l’art. 57*a* LAI ne porte que sur les questions qui relèvent des attributions des offices AI en vertu de l’art. 57, al. 1, let. d et f à i, LAI.[^300]
+<sup>1</sup> Le préavis visé à l’art. 57*a* LAI ne porte que sur les questions qui relèvent des attributions des offices AI en vertu de l’art. 57, al. 1, let. d et f à i, LAI.[^305]
 
 <sup>2</sup>
 
@@ -1484,12 +1488,12 @@ Le préavis sera notifié en particulier:
 - b. à la personne ou à l’autorité qui a exercé le droit aux prestations ou à laquelle une prestation en espèces est versée;
 - c. à la caisse de compensation compétente, lorsqu’il s’agit d’une décision portant sur une rente, une indemnité journalière ou une allocation pour impotent pour les assurés majeurs;
 - d. à l’assureur-accidents concerné ou à l’assurance militaire, si leur obligation d’allouer des prestations est touchée;
-- e.[^301] à l’assureur-maladie compétent au sens des art. 2 et 3 de la loi fédérale du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^302] (assureur-maladie selon la LSAMal), si son obligation d’allouer des prestations est touchée;
+- e.[^306] à l’assureur-maladie compétent au sens des art. 2 et 3 de la loi fédérale du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^307] (assureur-maladie selon la LSAMal), si son obligation d’allouer des prestations est touchée;
 - f. à l’institution de prévoyance professionnelle compétente si la décision concerne son obligation d’allouer des prestations conformément aux art. 66, al. 2, et 70 LPGA. Si la compétence de l’institution n’est pas établie, le préavis de décision est notifié à la dernière institution à laquelle la personne assurée était affiliée ou à l’institution à laquelle un droit à des prestations avait été annoncé.
 
-###### Art. 73<sup>ter</sup>[^303] Procédure de préavis
+###### Art. 73<sup>ter</sup>[^308] Procédure de préavis
 
-<sup>1</sup> ...[^304]
+<sup>1</sup> ...[^309]
 
 <sup>2</sup> L’assuré peut communiquer ses observations à l’office AI par écrit ou oralement, lors d’un entretien personnel. Si l’audition a lieu oralement, l’office AI établit un procès-verbal sommaire qui est signé par l’assuré.
 
@@ -1497,77 +1501,77 @@ Le préavis sera notifié en particulier:
 
 <sup>4</sup> L’audition de l’assuré ne donne droit ni à une indemnité journalière ni au remboursement des frais de voyage.
 
-###### Art. 74[^305] Prononcé de l’office AI
+###### Art. 74[^310] Prononcé de l’office AI
 
 <sup>1</sup> L’instruction de la demande achevée, l’office AI se prononce sur la demande de prestations.
 
-<sup>2</sup> La motivation tient compte des observations qui ont été faites par les parties sur le préavis, pour autant qu’elles portent sur des points déterminants.[^306]
+<sup>2</sup> La motivation tient compte des observations qui ont été faites par les parties sur le préavis, pour autant qu’elles portent sur des points déterminants.[^311]
 
-###### Art. 74<sup>bis</sup>[^307]
+###### Art. 74<sup>bis</sup>[^312]
 
-###### Art. 74<sup>ter</sup>[^308] Octroi de prestations sans décision
+###### Art. 74<sup>ter</sup>[^313] Octroi de prestations sans décision
 
-Si les conditions permettant l’octroi d’une prestation sont manifestement remplies et qu’elles correspondent à la demande de l’assuré, les prestations suivantes peuvent être accordées ou prolongées sans notification d’un préavis ou d’une décision (art. 58 LAI):[^309]
+Si les conditions permettant l’octroi d’une prestation sont manifestement remplies et qu’elles correspondent à la demande de l’assuré, les prestations suivantes peuvent être accordées ou prolongées sans notification d’un préavis ou d’une décision (art. 58 LAI):[^314]
 
 - a. les mesures médicales;
-- a<sup>bis</sup>.[^310] les mesures de réinsertion préparant à la réadaptation professionnelle;
+- a<sup>bis</sup>.[^315] les mesures de réinsertion préparant à la réadaptation professionnelle;
 - b. les mesures d’ordre professionnel;
-- c.[^311] …
+- c.[^316] …
 - d. les moyens auxiliaires;
 - e. le remboursement de frais de voyage;
 - f. les rentes et les allocations pour impotent à la suite d’une révision effectuée d’office, pour autant qu’aucune modification de la situation propre à influencer le droit aux prestations n’ait été constatée;
-- g.[^312] la prestation transitoire.
+- g.[^317] la prestation transitoire.
 
-###### Art. 74<sup>quater</sup>[^313] Communication des prononcés
+###### Art. 74<sup>quater</sup>[^318] Communication des prononcés
 
 <sup>1</sup> L’office AI communique par écrit à l’assuré les prononcés rendus selon l’art. 74<sup>ter</sup> et lui signale qu’il peut, s’il conteste le prononcé, exiger la notification d’une décision.
 
-<sup>2</sup> Il communique en outre à l’institution de prévoyance tenue de fournir des prestations et à l’organe d’exécution compétent de l’assurance-chômage le prononcé relatif à la prestation transitoire rendu selon l’art. 74<sup>ter</sup>, let. g. L’institution de prévoyance tenue de fournir des prestations a le droit d’exiger la notification d’une décision.[^314]
+<sup>2</sup> Il communique en outre à l’institution de prévoyance tenue de fournir des prestations et à l’organe d’exécution compétent de l’assurance-chômage le prononcé relatif à la prestation transitoire rendu selon l’art. 74<sup>ter</sup>, let. g. L’institution de prévoyance tenue de fournir des prestations a le droit d’exiger la notification d’une décision.[^319]
 
-###### Art. 75[^315]
+###### Art. 75[^320]
 
-###### Art. 76[^316] Notification de la décision
+###### Art. 76[^321] Notification de la décision
 
 <sup>1</sup>
 
-La décision sera notifiée en particulier:[^317]
+La décision sera notifiée en particulier:[^322]
 
-- a.[^318] aux personnes, aux institutions et aux assureurs auxquels le préavis de décision a été notifié;
-- [tab] b. et c.[^319] …
-- d.[^320] à la Centrale de compensation, lorsqu’il ne s’agit pas de décisions concernant des rentes ou des allocations pour impotent pour les assurés majeurs;
-- e.[^321] …
+- a.[^323] aux personnes, aux institutions et aux assureurs auxquels le préavis de décision a été notifié;
+- [tab] b. et c.[^324] …
+- d.[^325] à la Centrale de compensation, lorsqu’il ne s’agit pas de décisions concernant des rentes ou des allocations pour impotent pour les assurés majeurs;
+- e.[^326] …
 - f. aux agents d’exécution;
-- g.[^322] au médecin ou au centre d’observation médicale qui, sans être agent d’exécution, a effectué une expertise sur mandat de l’assurance;
-- h.[^323] …
-- i.[^324] …
+- g.[^327] au médecin ou au centre d’observation médicale qui, sans être agent d’exécution, a effectué une expertise sur mandat de l’assurance;
+- h.[^328] …
+- i.[^329] …
 
-<sup>2</sup> S’il s’agit d’une décision de rente ou d’allocation pour impotent pour les assurés majeurs, l’art. 70 RAVS[^325] est applicable par analogie.[^326]
+<sup>2</sup> S’il s’agit d’une décision de rente ou d’allocation pour impotent pour les assurés majeurs, l’art. 70 RAVS[^330] est applicable par analogie.[^331]
 
-###### Art. 77[^327] Avis obligatoire
+###### Art. 77[^332] Avis obligatoire
 
 L’ayant droit ou son représentant légal, ainsi que toute personne ou autorité à qui la prestation est payée, doit communiquer immédiatement à l’office AI tout changement important qui peut avoir des répercussions sur le droit aux prestations, en particulier les changements qui concernent l’état de santé, la capacité de gain ou de travail, l’impotence, ou encore le besoin de soins ou le besoin d’aide découlant de l’invalidité, le lieu de séjour déterminant pour fixer le montant de l’allocation pour impotent et de la contribution d’assistance, ainsi que la situation personnelle et éventuellement économique de l’assuré.
 
-## D. Le versement des prestations[^328]
+## D. Le versement des prestations[^333]
 
 ### I. Mesures de réadaptation et d’instruction, frais de voyage
 
-###### Art. 78[^329] Paiement
+###### Art. 78[^334] Paiement
 
-<sup>1</sup> L’assurance paie, dans les limites de la prise en charge par l’office AI, les mesures de réadaptation préalablement déterminées par cet office. Elle prend en outre à sa charge, aux conditions fixées à l’art. 10, al. 2, LAI, les mesures de réadaptation déjà exécutées.[^330]
+<sup>1</sup> L’assurance paie, dans les limites de la prise en charge par l’office AI, les mesures de réadaptation préalablement déterminées par cet office. Elle prend en outre à sa charge, aux conditions fixées à l’art. 10, al. 2, LAI, les mesures de réadaptation déjà exécutées.[^335]
 
-<sup>2</sup> ...[^331]
+<sup>2</sup> ...[^336]
 
-<sup>3</sup> ...[^332]
+<sup>3</sup> ...[^337]
 
-<sup>4</sup> Les mesures de réadaptation sont payées par la Centrale de compensation, de même que les mesures d’instruction et les frais de voyage. L’art. 79<sup>bis</sup> est réservé.[^333]
+<sup>4</sup> Les mesures de réadaptation sont payées par la Centrale de compensation, de même que les mesures d’instruction et les frais de voyage. L’art. 79<sup>bis</sup> est réservé.[^338]
 
 <sup>5</sup> En règle générale, le paiement est fait à la personne ou à l’institution qui a exécuté la mesure de réadaptation ou d’instruction.
 
 <sup>6</sup> Lorsque le paiement est fait à l’assuré ou à son représentant légal et qu’il y a lieu d’admettre que la somme payée ne sera pas utilisée aux fins auxquelles elle est destinée, l’assurance prendra les mesures propres à en garantir l’emploi conforme.
 
-<sup>7</sup> Les factures des agents d’exécution et des personnes en contact permanent avec l’assurance sont payées par virement sur compte postal ou bancaire.[^334]
+<sup>7</sup> Les factures des agents d’exécution et des personnes en contact permanent avec l’assurance sont payées par virement sur compte postal ou bancaire.[^339]
 
-###### Art. 79[^335] Factures
+###### Art. 79[^340] Factures
 
 <sup>1</sup>
 
@@ -1576,19 +1580,19 @@ Les fournisseurs de prestations peuvent adresser leurs factures établies confor
 - a. à la Centrale de compensation par transfert électronique des données, ou
 - b. à l’office AI compétent qui transmet ensuite les factures à la Centrale de compensation.
 
-<sup>2</sup> L’office AI et au besoin le service médical régional vérifient le bien-fondé des factures; la Centrale de compensation leur concordance avec des conventions éventuelles. La Centrale de compensation procède au paiement des factures.[^336]
+<sup>2</sup> L’office AI et au besoin le service médical régional vérifient le bien-fondé des factures; la Centrale de compensation leur concordance avec des conventions éventuelles. La Centrale de compensation procède au paiement des factures.[^341]
 
 <sup>3</sup> Les données nécessaires à la vérification des factures sont transmises électroniquement par l’office AI à la Centrale de compensation ou par la Centrale de compensation à l’office AI.
 
 <sup>4</sup> Si une facture est contestée ou si une créance en restitution doit être exigée, l’office AI compétent rend les décisions nécessaires.
 
-<sup>5</sup> L’OFAS publie des directives concernant l’établissement, la transmission, la vérification et le paiement des factures visées à l’art. 27<sup>ter</sup> LAI.[^337]
+<sup>5</sup> L’OFAS publie des directives concernant l’établissement, la transmission, la vérification et le paiement des factures visées à l’art. 27<sup>ter</sup> LAI.[^342]
 
-###### Art. 79<sup>bis</sup>[^338] Règles de compétences particulières
+###### Art. 79<sup>bis</sup>[^343] Règles de compétences particulières
 
 L’OFAS peut charger les offices AI de vérifier si le montant des factures est conforme aux conventions qui pourraient avoir été conclues et les charger de payer certaines prestations.
 
-###### Art. 79<sup>ter</sup>[^339] Facturation des mesures médicales en général
+###### Art. 79<sup>ter</sup>[^344] Facturation des mesures médicales en général
 
 <sup>1</sup>
 
@@ -1598,7 +1602,7 @@ Les fournisseurs de prestations doivent faire figurer sur leurs factures toutes 
 - b. les prestations fournies, détaillées comme le prévoit le tarif applicable, et les positions tarifaires correspondantes;
 - c. les diagnostics et les procédures nécessaires au calcul du tarif applicable;
 - d. le numéro et la date de la décision ou de la communication;
-- e. le numéro d’assuré selon la LAVS[^340];
+- e. le numéro d’assuré selon la LAVS[^345];
 - f. pour les traitements stationnaires, la part des frais à charge du canton et de l’assurance-invalidité.
 
 <sup>2</sup> Le fournisseur de prestations doit établir deux factures séparées, l’une pour les prestations prises en charge par l’assurance-invalidité et l’autre pour les autres prestations.
@@ -1607,21 +1611,21 @@ Les fournisseurs de prestations doivent faire figurer sur leurs factures toutes 
 
 <sup>4</sup> Le fournisseur de prestations envoie à l’assuré une copie de la facture. Celle-ci peut être envoyée sous forme électronique ou sur papier.
 
-###### Art. 79<sup>quater</sup>[^341] Facturation dans le cas d’un modèle de rémunération de type DRG
+###### Art. 79<sup>quater</sup>[^346] Facturation dans le cas d’un modèle de rémunération de type DRG
 
-<sup>1</sup> Dans le cas d’un modèle de rémunération de type DRG (*Diagnosis Related Groups*), le fournisseur de prestations doit munir d’un numéro d’identification unique les fichiers de données avec les indications administratives et médicales visées à l’art. 79<sup>ter</sup>. Les fichiers de données doivent respecter la structure harmonisée au niveau suisse telle que fixée par le DFI en vertu de l’art. 59*a*, al. 1, OAMal[^342].
+<sup>1</sup> Dans le cas d’un modèle de rémunération de type DRG (*Diagnosis Related Groups*), le fournisseur de prestations doit munir d’un numéro d’identification unique les fichiers de données avec les indications administratives et médicales visées à l’art. 79<sup>ter</sup>. Les fichiers de données doivent respecter la structure harmonisée au niveau suisse telle que fixée par le DFI en vertu de l’art. 59*a*, al. 1, OAMal[^347].
 
-<sup>2</sup> Les diagnostics et procédures visés à l’art. 79<sup>ter</sup>, al. 1, doivent être codés conformément aux classifications mentionnées pour la statistique médicale des hôpitaux au ch. 62 de l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^343].
+<sup>2</sup> Les diagnostics et procédures visés à l’art. 79<sup>ter</sup>, al. 1, doivent être codés conformément aux classifications mentionnées pour la statistique médicale des hôpitaux au ch. 62 de l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^348].
 
 <sup>3</sup> Le fournisseur de prestations transmet simultanément avec la facture les fichiers de données avec les indications administratives et médicales visées à l’art. 79<sup>ter</sup>, al. 1, à l’assurance-invalidité.
 
 <sup>4</sup> L’office AI détermine pour quelles factures un examen supplémentaire est nécessaire.
 
-###### Art. 79<sup>quinquies</sup>[^344] Facturation dans le domaine ambulatoire et dans le domaine de la réadaptation médicale
+###### Art. 79<sup>quinquies</sup>[^349] Facturation dans le domaine ambulatoire et dans le domaine de la réadaptation médicale
 
-L’art. 59*a*<sup>bis</sup> OAMal[^345] s’applique au domaine ambulatoire et au domaine de la réadaptation médicale.
+L’art. 59*a*<sup>bis</sup> OAMal[^350] s’applique au domaine ambulatoire et au domaine de la réadaptation médicale.
 
-###### Art. 79<sup>sexies</sup>[^346] Facturation des mesures de réinsertion préparant à la réadaptation professionnelle, des mesures d’ordre professionnel et des mesures d’instruction
+###### Art. 79<sup>sexies</sup>[^351] Facturation des mesures de réinsertion préparant à la réadaptation professionnelle, des mesures d’ordre professionnel et des mesures d’instruction
 
 <sup>1</sup> Les fournisseurs de mesures au sens des art. 14*a* à 18 LAI et 43 LPGA doivent faire figurer sur leurs factures toutes les indications administratives nécessaires à la vérification du calcul de la rémunération et du caractère économique des prestations conformément à l’art. 27<sup>ter</sup>, al. 1, LAI.
 
@@ -1631,62 +1635,62 @@ L’art. 59*a*<sup>bis</sup> OAMal[^345] s’applique au domaine ambulatoire et 
 
 ###### Art. 80 Paiement
 
-<sup>1</sup> Les caisses de compensation ou les employeurs paient les indemnités journalières chaque mois à terme échu ou les compensent avec des créances conformément à l’art. 19, al. 2, LPGA ou à l’art 20, al. 2, LAVS[^347].[^348] L’OFAS peut, dans certains cas, confier le paiement des indemnités journalières aux centres de réadaptation.[^349]
+<sup>1</sup> Les caisses de compensation ou les employeurs paient les indemnités journalières chaque mois à terme échu ou les compensent avec des créances conformément à l’art. 19, al. 2, LPGA ou à l’art 20, al. 2, LAVS[^352].[^353] L’OFAS peut, dans certains cas, confier le paiement des indemnités journalières aux centres de réadaptation.[^354]
 
 <sup>1bis</sup>
 
 Lors d’une formation professionnelle initiale, les indemnités journalières sont versées, sous réserve de l’art. 24<sup>quater</sup> LAI:
 
 - a. au centre de formation ou à l’institution formatrice, qui les rétrocède à l’assuré;
-- b. à l’assuré directement, lorsqu’il suit une formation professionnelle supérieure ou fréquente une haute école.[^350]
+- b. à l’assuré directement, lorsqu’il suit une formation professionnelle supérieure ou fréquente une haute école.[^355]
 
-<sup>2</sup> Si l’assuré ou ses proches ont besoin des indemnités journalières à des intervalles plus rapprochés, des acomptes sont versés sur demande.[^351]
+<sup>2</sup> Si l’assuré ou ses proches ont besoin des indemnités journalières à des intervalles plus rapprochés, des acomptes sont versés sur demande.[^356]
 
-<sup>3</sup> …[^352]
+<sup>3</sup> …[^357]
 
-###### Art. 81[^353] Attestation
+###### Art. 81[^358] Attestation
 
-<sup>1</sup> La personne ou l’institution auprès de laquelle l’assuré est en observation, en stage de réadaptation ou de mise au courant, doit attester sur formule officielle le nombre de jours donnant droit à l’indemnité journalière ou à une allocation pour frais de garde et d’assistance. Pendant le délai d’attente, l’attestation est fournie par l’office AI compétent. Si le droit à l’indemnité journalière dépend du degré de l’incapacité de travail, l’office AI compétent se procure un certificat médical.[^354]
+<sup>1</sup> La personne ou l’institution auprès de laquelle l’assuré est en observation, en stage de réadaptation ou de mise au courant, doit attester sur formule officielle le nombre de jours donnant droit à l’indemnité journalière ou à une allocation pour frais de garde et d’assistance. Pendant le délai d’attente, l’attestation est fournie par l’office AI compétent. Si le droit à l’indemnité journalière dépend du degré de l’incapacité de travail, l’office AI compétent se procure un certificat médical.[^359]
 
 <sup>2</sup> L’attestation doit être délivrée à l’office AI avant le terme de paiement. Elle doit l’être en outre immédiatement après l’achèvement des mesures ordonnées ou à l’expiration du temps donnant droit à l’indemnité journalière.
 
-###### Art. 81<sup>bis</sup>[^355] Décompte des cotisations
+###### Art. 81<sup>bis</sup>[^360] Décompte des cotisations
 
-<sup>1</sup> Les art. 37 et 38 du règlement du 24 novembre 2004 sur les allocations pour perte de gain (RAPG)[^356] sont applicables par analogie au prélèvement des cotisations sur les indemnités journalières considérées comme un revenu de travail au sens de l’AVS et à l’inscription de ces indemnités dans le compte individuel de la personne assurée. L’art. 37, al. 1 et 2, RAPG est également applicable par analogie aux centres de réadaptation auxquels le paiement des indemnités journalières a été confié (art. 80, al. 1).
+<sup>1</sup> Les art. 37 et 38 du règlement du 24 novembre 2004 sur les allocations pour perte de gain (RAPG)[^361] sont applicables par analogie au prélèvement des cotisations sur les indemnités journalières considérées comme un revenu de travail au sens de l’AVS et à l’inscription de ces indemnités dans le compte individuel de la personne assurée. L’art. 37, al. 1 et 2, RAPG est également applicable par analogie aux centres de réadaptation auxquels le paiement des indemnités journalières a été confié (art. 80, al. 1).
 
-<sup>2</sup> Aucune cotisation n’est prélevée sur l’allocation pour frais de garde et d’assistance.[^357]
+<sup>2</sup> Aucune cotisation n’est prélevée sur l’allocation pour frais de garde et d’assistance.[^362]
 
-### III. Rentes, allocations pour impotent et contributions d’assistance[^358]
+### III. Rentes, allocations pour impotent et contributions d’assistance[^363]
 
-###### Art. 82[^359] Paiement
+###### Art. 82[^364] Paiement
 
-<sup>1</sup> Pour le versement des rentes et des allocations pour impotent pour les assurés majeurs, les art. 71, 71<sup>ter</sup>, 72, 73 et 75 RAVS[^360] s’appliquent par analogie.
+<sup>1</sup> Pour le versement des rentes et des allocations pour impotent pour les assurés majeurs, les art. 71, 71<sup>ter</sup>, 72, 73 et 75 RAVS[^365] s’appliquent par analogie.
 
 <sup>2</sup> Dans le cas des assurés majeurs qui changent de lieu de séjour déterminant pour fixer le montant de l’allocation pour impotent, le nouveau montant est pris en compte à partir du mois suivant.
 
-<sup>3</sup> Pour le versement des allocations pour impotent destinées aux mineurs et des contributions d’assistance, les art. 78 et 79 s’appliquent par analogie. Les prestations relevant des allocations pour impotent destinées aux mineurs sont facturées trimestriellement, celles qui relèvent des contributions d’assistance sont facturées mensuellement.[^361]
+<sup>3</sup> Pour le versement des allocations pour impotent destinées aux mineurs et des contributions d’assistance, les art. 78 et 79 s’appliquent par analogie. Les prestations relevant des allocations pour impotent destinées aux mineurs sont facturées trimestriellement, celles qui relèvent des contributions d’assistance sont facturées mensuellement.[^366]
 
 ###### Art. 83 Mesures de précaution
 
-<sup>1</sup> L’art. 74 RAVS[^362] est applicable par analogie aux rentes et aux allocations pour impotent pour les assurés majeurs.[^363]
+<sup>1</sup> L’art. 74 RAVS[^367] est applicable par analogie aux rentes et aux allocations pour impotent pour les assurés majeurs.[^368]
 
-<sup>2</sup> …[^364]
+<sup>2</sup> …[^369]
 
 ### IV. Dispositions communes
 
-###### Art. 84[^365]
+###### Art. 84[^370]
 
 ###### Art. 85 Paiement après coup et restitution
 
-<sup>1</sup> …[^366]
+<sup>1</sup> …[^371]
 
-<sup>2</sup> Lorsqu’il s’avère qu’une prestation doit être diminuée ou supprimée à la suite d’un nouvel examen de l’invalidité de l’assuré, cette modification ne prend effet qu’à partir du mois qui suit la nouvelle décision. Pour les rentes, les allocations pour impotent et les contributions d’assistance, l’art. 88<sup>bis</sup>, al. 2, est applicable.[^367]
+<sup>2</sup> Lorsqu’il s’avère qu’une prestation doit être diminuée ou supprimée à la suite d’un nouvel examen de l’invalidité de l’assuré, cette modification ne prend effet qu’à partir du mois qui suit la nouvelle décision. Pour les rentes, les allocations pour impotent et les contributions d’assistance, l’art. 88<sup>bis</sup>, al. 2, est applicable.[^372]
 
-<sup>3</sup> Pour les créances en restitution non remises et irrécouvrables, l’art. 79<sup>bis</sup> RAVS s’applique par analogie.[^368]
+<sup>3</sup> Pour les créances en restitution non remises et irrécouvrables, l’art. 79<sup>bis</sup> RAVS s’applique par analogie.[^373]
 
-###### Art. 85<sup>bis</sup>[^369] Versement de l’arriéré d’une rente au tiers ayant fait une avance
+###### Art. 85<sup>bis</sup>[^374] Versement de l’arriéré d’une rente au tiers ayant fait une avance
 
-<sup>1</sup> Les employeurs, les institutions de prévoyance professionnelle, les assurances-maladie, les organismes d’assistance publics ou privés ou les assurances en responsabilité civile ayant leur siège en Suisse qui, en vue de l’octroi d’une rente de l’assurance-invalidité, ont fait une avance peuvent exiger qu’on leur verse l’arriéré de cette rente en compensation de leur avance et jusqu’à concurrence de celle-ci. Est cependant réservée la compensation prévue à l’art. 20 LAVS[^370]. Les organismes ayant consenti une avance doivent faire valoir leurs droits au moyen d’un formulaire spécial, au plus tôt lors de la demande de rente et, au plus tard au moment de la décision de l’office AI.
+<sup>1</sup> Les employeurs, les institutions de prévoyance professionnelle, les assurances-maladie, les organismes d’assistance publics ou privés ou les assurances en responsabilité civile ayant leur siège en Suisse qui, en vue de l’octroi d’une rente de l’assurance-invalidité, ont fait une avance peuvent exiger qu’on leur verse l’arriéré de cette rente en compensation de leur avance et jusqu’à concurrence de celle-ci. Est cependant réservée la compensation prévue à l’art. 20 LAVS[^375]. Les organismes ayant consenti une avance doivent faire valoir leurs droits au moyen d’un formulaire spécial, au plus tôt lors de la demande de rente et, au plus tard au moment de la décision de l’office AI.
 
 <sup>2</sup> Sont considérées comme une avance, les prestations
 
@@ -1695,19 +1699,19 @@ Lors d’une formation professionnelle initiale, les indemnités journalières s
 
 <sup>3</sup> Les arrérages de rente peuvent être versés à l’organisme ayant consenti une avance jusqu’à concurrence, au plus, du montant de celle-ci et pour la période à laquelle se rapportent les rentes.
 
-## D<sup>bis</sup> …[^371]
+## D<sup>bis</sup> …[^376]
 
-###### Art. 86[^372]
+###### Art. 86[^377]
 
-###### Art. 86<sup>bis</sup>[^373]
+###### Art. 86<sup>bis</sup>[^378]
 
-## E. Révision de la rente, de l’allocation pour impotent et de la contribution d’assistance[^374]
+## E. Révision de la rente, de l’allocation pour impotent et de la contribution d’assistance[^379]
 
-###### Art. 86<sup>ter</sup>[^375] Principe
+###### Art. 86<sup>ter</sup>[^380] Principe
 
 La révision ne tiendra compte que de la part de l’amélioration du revenu qui n’est pas liée au renchérissement.
 
-###### Art. 87[^376] Motifs de révision
+###### Art. 87[^381] Motifs de révision
 
 <sup>1</sup>
 
@@ -1722,86 +1726,86 @@ La révision a lieu d’office:
 
 ###### Art. 88 Procédure
 
-<sup>1</sup> La procédure en révision est menée par l’office AI qui, à la date du dépôt de la demande en révision ou à celle du réexamen du cas, est compétent au sens de l’art. 40.[^377]
+<sup>1</sup> La procédure en révision est menée par l’office AI qui, à la date du dépôt de la demande en révision ou à celle du réexamen du cas, est compétent au sens de l’art. 40.[^382]
 
-<sup>2</sup> …[^378]
+<sup>2</sup> …[^383]
 
-<sup>3</sup> L’office AI communique le résultat du réexamen du cas de rente ou du cas d’allocation pour impotent pour les assurés majeurs à la caisse de compensation compétente. Lorsqu’il s’agit d’une allocation pour impotent destinée à un mineur ou d’une contribution d’assistance, il communique le résultat à la Centrale de compensation. L’office AI rend une décision en conséquence, lorsque la prestation de l’assurance est modifiée ou si l’assuré a demandé une modification.[^379]
+<sup>3</sup> L’office AI communique le résultat du réexamen du cas de rente ou du cas d’allocation pour impotent pour les assurés majeurs à la caisse de compensation compétente. Lorsqu’il s’agit d’une allocation pour impotent destinée à un mineur ou d’une contribution d’assistance, il communique le résultat à la Centrale de compensation. L’office AI rend une décision en conséquence, lorsque la prestation de l’assurance est modifiée ou si l’assuré a demandé une modification.[^384]
 
 <sup>4</sup> Les art. 66 et 69 à 76 sont applicables par analogie.
 
-###### Art. 88a[^380] Modification du droit
+###### Art. 88a[^385] Modification du droit
 
 <sup>1</sup> Si la capacité de gain ou la capacité d’accomplir les travaux habituels de l’assuré s’améliore ou que son impotence ou encore le besoin de soins ou le besoin d’aide découlant de son invalidité s’atténue, ce changement n’est déterminant pour la suppression de tout ou partie du droit aux prestations qu’à partir du moment où on peut s’attendre à ce que l’amélioration constatée se maintienne durant une assez longue période. Il en va de même lorsqu’un tel changement déterminant a duré trois mois déjà, sans interruption notable et sans qu’une complication prochaine soit à craindre.
 
 <sup>2</sup> Si la capacité de gain de l’assuré ou sa capacité d’accomplir les travaux habituels se dégrade, ou si son impotence ou encore le besoin de soins ou le besoin d’aide découlant de son invalidité s’aggrave, ce changement est déterminant pour l’accroissement du droit aux prestations dès qu’il a duré trois mois sans interruption notable. L’art. 29<sup>bis</sup> est toutefois applicable par analogie.
 
-###### Art. 88<sup>bis</sup>[^381] Effet
+###### Art. 88<sup>bis</sup>[^386] Effet
 
 <sup>1</sup>
 
-L’augmentation de la rente, de l’allocation pour impotent ou de la contribution d’assistance prend effet, au plus tôt:[^382]
+L’augmentation de la rente, de l’allocation pour impotent ou de la contribution d’assistance prend effet, au plus tôt:[^387]
 
 - a. si la révision est demandée par l’assuré, dès le mois où cette demande est présentée;
 - b. si la révision a lieu d’office, dès le mois pour lequel on l’avait prévue;
-- c. s’il est constaté que la décision de l’office AI désavantageant l’assuré était manifestement erronée, dès le mois où ce vice a été découvert.[^383]
+- c. s’il est constaté que la décision de l’office AI désavantageant l’assuré était manifestement erronée, dès le mois où ce vice a été découvert.[^388]
 
 <sup>2</sup>
 
-La diminution ou la suppression de la rente, de l’allocation pour impotent ou de la contribution d’assistance prend effet:[^384]
+La diminution ou la suppression de la rente, de l’allocation pour impotent ou de la contribution d’assistance prend effet:[^389]
 
-- a.[^385] au plus tôt le premier jour du deuxième mois qui suit la notification de la décision;
-- b.[^386] rétroactivement à la date où elle a cessé de correspondre aux droits de l’assuré, s’il se l’est fait attribuer irrégulièrement ou s’il a manqué, à un moment donné, à l’obligation de renseigner qui lui incombe raisonnablement en vertu de l’art. 77, que la poursuite du versement de la prestation ait eu lieu ou non en raison de l’obtention irrégulière ou de la violation de l’obligation de renseigner.
+- a.[^390] au plus tôt le premier jour du deuxième mois qui suit la notification de la décision;
+- b.[^391] rétroactivement à la date où elle a cessé de correspondre aux droits de l’assuré, s’il se l’est fait attribuer irrégulièrement ou s’il a manqué, à un moment donné, à l’obligation de renseigner qui lui incombe raisonnablement en vertu de l’art. 77, que la poursuite du versement de la prestation ait eu lieu ou non en raison de l’obtention irrégulière ou de la violation de l’obligation de renseigner.
 
-# Chapitre VI[^387] Les rapports avec l’assurance-maladie
+# Chapitre VI[^392] Les rapports avec l’assurance-maladie
 
-###### Art. 88<sup>ter</sup>[^388] Avis aux assureurs-maladie au sens de la LSAMal
+###### Art. 88<sup>ter</sup>[^393] Avis aux assureurs-maladie au sens de la LSAMal
 
 Si une personne est assurée auprès d’un assureur-maladie au sens de la LSAMal et requiert des mesures médicales de l’assurance-invalidité, l’office AI compétent en avisera l’assureur-maladie au sens de la LSAMal concerné.
 
-###### Art. 88<sup>quater</sup>[^389] Notification des décisions des offices AI et droit de recours des assureurs-maladie au sens de la LSAMal
+###### Art. 88<sup>quater</sup>[^394] Notification des décisions des offices AI et droit de recours des assureurs-maladie au sens de la LSAMal
 
 Si un assureur-maladie au sens de la LSAMal a avisé l’office AI ou la caisse de compensation compétents qu’il a fourni une garantie de paiement ou effectué un paiement pour un assuré qui lui avait été annoncé, la décision allouant ou refusant les prestations doit lui être notifiée.
 
-###### Art. 88<sup>quinquies</sup>[^390]
+###### Art. 88<sup>quinquies</sup>[^395]
 
-# Chapitre VIa.[^391] Les rapports avec l’assurance-accidents dans le cas des personnes visées à l’art. 1a, al. 1, let. c, LAA
+# Chapitre VIa.[^396] Les rapports avec l’assurance-accidents dans le cas des personnes visées à l’art. 1a, al. 1, let. c, LAA
 
 ###### Art. 88<sup>sexies</sup> Principe de l’assurance-accidents de personnes au sens de l’art. 1a, al. 1, let. c, LAA
 
-Les modalités et la procédure de l’assurance-accidents des personnes visées à l’art. 1*a*, al. 1, let. c, LAA[^392] sont régies par la législation sur l’assurance-accidents.
+Les modalités et la procédure de l’assurance-accidents des personnes visées à l’art. 1*a*, al. 1, let. c, LAA[^397] sont régies par la législation sur l’assurance-accidents.
 
 ###### Art. 88<sup>septies</sup> Masse salariale
 
-<sup>1</sup> La Centrale de compensation communique la masse salariale provisoire et définitive servant de base au calcul des primes de l’assurance-accidents des personnes visées à l’art. 1*a*, al. 1, let. c, LAA[^393] à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
+<sup>1</sup> La Centrale de compensation communique la masse salariale provisoire et définitive servant de base au calcul des primes de l’assurance-accidents des personnes visées à l’art. 1*a*, al. 1, let. c, LAA[^398] à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
 
 <sup>2</sup> La Centrale de compensation indique la masse salariale individuellement pour chaque office AI.
 
 ###### Art. 88<sup>octies</sup> Remboursement des primes
 
-<sup>1</sup> La CNA soumet sa facture visée à l’art. 132*c* de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^394] à l’OFAS pour approbation.
+<sup>1</sup> La CNA soumet sa facture visée à l’art. 132*c* de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^399] à l’OFAS pour approbation.
 
 <sup>2</sup> Une fois la facture approuvée, la Centrale de compensation rembourse les primes à la CNA.
 
-# Chapitre VII[^395] Dispositions diverses
+# Chapitre VII[^400] Dispositions diverses
 
-###### Art. 89[^396] Dispositions du RAVS applicables
+###### Art. 89[^401] Dispositions du RAVS applicables
 
-Sauf dispositions contraires de la LAI ou du présent règlement, les dispositions des chap. IV et VI, ainsi que les art. 205 à 214 RAVS[^397] sont applicables par analogie.
+Sauf dispositions contraires de la LAI ou du présent règlement, les dispositions des chap. IV et VI, ainsi que les art. 205 à 214 RAVS[^402] sont applicables par analogie.
 
-###### Art. 89<sup>bis</sup> [^398]
+###### Art. 89<sup>bis</sup> [^403]
 
-###### Art. 89<sup>ter</sup>[^399] Qualité pour recourir de l’OFAS contre les décisions des tribunaux arbitraux cantonaux[^400]
+###### Art. 89<sup>ter</sup>[^404] Qualité pour recourir de l’OFAS contre les décisions des tribunaux arbitraux cantonaux[^405]
 
-<sup>1</sup> Les décisions des tribunaux arbitraux cantonaux (art. 27<sup>quinquies</sup> LAI) doivent être notifiées à l’OFAS.[^401]
+<sup>1</sup> Les décisions des tribunaux arbitraux cantonaux (art. 27<sup>quinquies</sup> LAI) doivent être notifiées à l’OFAS.[^406]
 
-<sup>2</sup> L’OFAS a qualité pour recourir devant le Tribunal fédéral contre ces décisions.[^402]
+<sup>2</sup> L’OFAS a qualité pour recourir devant le Tribunal fédéral contre ces décisions.[^407]
 
-###### Art. 90[^403] Frais de voyage en Suisse
+###### Art. 90[^408] Frais de voyage en Suisse
 
 <sup>1</sup> Sont considérés comme frais de voyage nécessaires en Suisse, aux termes de l’art. 51 LAI, les frais des trajets parcourus pour se rendre chez l’agent d’exécution compétent le plus proche. Si l’assuré choisit un agent plus éloigné, il doit supporter les frais supplémentaires qui en résultent.
 
-<sup>2</sup> Sont remboursés les frais correspondant au coût des parcours effectués au moyen des transports en commun par l’itinéraire le plus direct. Si l’assuré doit toutefois, par suite de son invalidité, utiliser un autre moyen de transport, on lui remboursera les frais ainsi encourus.[^404]
+<sup>2</sup> Sont remboursés les frais correspondant au coût des parcours effectués au moyen des transports en commun par l’itinéraire le plus direct. Si l’assuré doit toutefois, par suite de son invalidité, utiliser un autre moyen de transport, on lui remboursera les frais ainsi encourus.[^409]
 
 <sup>2bis</sup>
 
@@ -1809,9 +1813,9 @@ Les frais de voyage ne sont pas remboursés si l’assuré bénéficie de l’un
 
 - a. location de services (art. 18*a*<sup>bis</sup> LAI);
 - b. allocation d’initiation au travail (art. 18*b* LAI);
-- c. aide en capital (art. 18*d* LAI).[^405]
+- c. aide en capital (art. 18*d* LAI).[^410]
 
-<sup>3</sup> L’assurance rembourse, outre les frais de transport, le viatique et les frais accessoires indispensables, notamment les frais de transport et le viatique pour la personne qui doit nécessairement accompagner l’invalide. En cas de voyages de congé ou de visite, aucun viatique n’est accordé.[^406]
+<sup>3</sup> L’assurance rembourse, outre les frais de transport, le viatique et les frais accessoires indispensables, notamment les frais de transport et le viatique pour la personne qui doit nécessairement accompagner l’invalide. En cas de voyages de congé ou de visite, aucun viatique n’est accordé.[^411]
 
 <sup>4</sup> Le montant du viatique est fixé comme il suit:
 
@@ -1819,17 +1823,17 @@ Les frais de voyage ne sont pas remboursés si l’assuré bénéficie de l’un
 |---|---|
 | a. lorsque l’absence du domicile dure de cinq à huit heures | 11.50 par jour |
 | b. lorsque l’absence du domicile dure plus de huit heures | 19.— par jour |
-| c. pour le gîte à l’extérieur | 37.50 par nuit .[^407] |
+| c. pour le gîte à l’extérieur | 37.50 par nuit .[^412] |
 
 <sup>5</sup> Des bons sont remis aux assurés qui utilisent les moyens de transport des entreprises publiques. L’OFAS désigne les services habilités à délivrer les bons. Au surplus, les art. 78 et 79 sont applicables.
 
-###### Art. 90<sup>bis</sup>[^408] Frais de voyage à l’étranger
+###### Art. 90<sup>bis</sup>[^413] Frais de voyage à l’étranger
 
 Les contributions aux frais de voyage de Suisse à l’étranger, de l’étranger en Suisse et à l’étranger sont fixées dans chaque cas par l’OFAS.
 
-###### Art. 91[^409] Perte de gain consécutive à des mesures d’instruction
+###### Art. 91[^414] Perte de gain consécutive à des mesures d’instruction
 
-<sup>1</sup> Si, durant les jours pour lesquels il n’a pas droit à une indemnité journalière de l’assurance-invalidité, l’assuré subit une perte de gain en raison de l’instruction de la demande de prestation, l’assurance-invalidité lui verse, en cas de perte de gain démontrée, une indemnité journalière correspondant à 30 % du montant maximal du gain journalier assuré selon la LAA[^410].[^411]
+<sup>1</sup> Si, durant les jours pour lesquels il n’a pas droit à une indemnité journalière de l’assurance-invalidité, l’assuré subit une perte de gain en raison de l’instruction de la demande de prestation, l’assurance-invalidité lui verse, en cas de perte de gain démontrée, une indemnité journalière correspondant à 30 % du montant maximal du gain journalier assuré selon la LAA[^415].[^416]
 
 <sup>2</sup> Si des personnes auxquelles il est demandé des renseignements subissent une perte de gain en raison de l’instruction de la demande de prestations, l’assurance les indemnise, si leur perte de gain est démontrée, de la manière qui est prévue à l’al. 1. Les frais de voyage en Suisse sont indemnisés conformément aux taux indiqués à l’art. 90. Les contributions aux frais de voyage à l’étranger sont fixées dans chaque cas par l’OFAS.
 
@@ -1842,29 +1846,29 @@ Sur les contributions versées selon les al. 1 et 2, il n’est pas perçu de co
 - c du régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile;
 - d. de l’assurance-chômage.
 
-###### Art. 92[^412]
+###### Art. 92[^417]
 
-###### Art. 92<sup>bis</sup>[^413]
+###### Art. 92<sup>bis</sup>[^418]
 
-###### Art. 93[^414]
+###### Art. 93[^419]
 
-###### Art. 93<sup>bis</sup>et 93<sup>ter</sup>[^415]
+###### Art. 93<sup>bis</sup>et 93<sup>ter</sup>[^420]
 
-###### Art. 94 et 95[^416]
+###### Art. 94 et 95[^421]
 
-###### Art. 96[^417] Études scientifiques
+###### Art. 96[^422] Études scientifiques
 
 <sup>1</sup> Après consultation de la Commission fédérale AVS/AI, le DFI établit un programme pluriannuel concernant des études scientifiques relatives à l’application de la loi. Il adapte en permanence le programme dont il établit le budget.
 
 <sup>2</sup> L’OFAS est chargé de l’exécution du programme. Il peut confier sa réalisation en totalité ou en partie à des tiers.
 
-###### Art. 96<sup>bis</sup>[^418] Exigences minimales applicables aux conventions passées avec les instances cantonales
+###### Art. 96<sup>bis</sup>[^423] Exigences minimales applicables aux conventions passées avec les instances cantonales
 
 <sup>1</sup> Dans les conventions visées à l’art. 68<sup>bis</sup>, al. 1<sup>bis</sup> et 1<sup>ter</sup>, LAI, les offices AI et les organes d’exécution cantonaux au sens de l’art. 68<sup>bis</sup>, al. 1, let. d, LAI règlent au moins les prestations, les groupes cibles, les compétences et la vérification du contenu de la convention. Ils contrôlent le respect de la convention.
 
 <sup>2</sup> L’OFAS précise les exigences minimales et évalue la mise en œuvre de l’art. 68<sup>bis</sup>, al. 1<sup>bis</sup> et 1<sup>ter</sup>, LAI. Les offices AI sont tenus d’informer en tout temps l’OFAS et les organes de révision de l’utilisation des contributions et de lui garantir l’accès aux documents déterminants.
 
-###### Art. 96<sup>ter</sup>[^419] Contribution au service cantonal de coordination
+###### Art. 96<sup>ter</sup>[^424] Contribution au service cantonal de coordination
 
 <sup>1</sup>
 
@@ -1882,15 +1886,15 @@ Les offices AI peuvent demander à l’OFAS des contributions allant de 50 000 �
 - a. le canton concerné compte un nombre suffisant de personnes âgées de 13 à 25 ans dans sa population résidente pour la contribution choisie, et
 - b. la contribution financière de l’AI n’excède pas un tiers des dépenses en personnel des instances cantonales.
 
-###### Art. 96<sup>quater</sup>[^420] Offres transitoires cantonales
+###### Art. 96<sup>quater</sup>[^425] Offres transitoires cantonales
 
-<sup>1</sup> Sont considérées comme des mesures préparant à une formation professionnelle initiale au sens de l’art. 68<sup>bis</sup>, al. 1<sup>ter</sup>, LAI les offres transitoires cantonales mises en œuvre dans le cadre de l’art. 12 de la LFPr[^421] et proposant une prestation supplémentaire aux personnes atteintes dans leur santé ayant déposé une demande de prestations auprès de l’AI et âgées de moins de 25 ans.
+<sup>1</sup> Sont considérées comme des mesures préparant à une formation professionnelle initiale au sens de l’art. 68<sup>bis</sup>, al. 1<sup>ter</sup>, LAI les offres transitoires cantonales mises en œuvre dans le cadre de l’art. 12 de la LFPr[^426] et proposant une prestation supplémentaire aux personnes atteintes dans leur santé ayant déposé une demande de prestations auprès de l’AI et âgées de moins de 25 ans.
 
 <sup>2</sup> Si une convention au sens de l’art. 96<sup>bis</sup> a été conclue, l’office AI peut participer à hauteur d’un tiers au plus des coûts des mesures préparatoires cantonales visées à l’al. 1.
 
-<sup>3</sup> Les mesures préparant à une formation professionnelle initiale au sens de l’art. 68<sup>bis</sup>, al. 1<sup>ter</sup>, LAI se déroulent après la scolarité obligatoire et en premier lieu dans des structures ordinaires de la formation professionnelle. Par analogie avec l’art. 7, al. 2, de l’ordonnance du 19 novembre 2003 sur la formation professionnelle[^422], elles durent un an au maximum.
+<sup>3</sup> Les mesures préparant à une formation professionnelle initiale au sens de l’art. 68<sup>bis</sup>, al. 1<sup>ter</sup>, LAI se déroulent après la scolarité obligatoire et en premier lieu dans des structures ordinaires de la formation professionnelle. Par analogie avec l’art. 7, al. 2, de l’ordonnance du 19 novembre 2003 sur la formation professionnelle[^427], elles durent un an au maximum.
 
-###### Art. 97[^423] Information concernant les prestations et la procédure
+###### Art. 97[^428] Information concernant les prestations et la procédure
 
 <sup>1</sup> Après consultation de la Commission fédérale AVS/AI, le DFI établit un programme pluriannuel pour une information générale, à l’échelle nationale, sur les prestations de l’assurance. Il adapte en permanence le programme dont il établit le budget.
 
@@ -1903,7 +1907,7 @@ Les informations visent notamment à:
 
 <sup>3</sup> L’OFAS est chargé de l’exécution du programme et veille à la coordination des tâches d’information du public dévolues aux offices AI. La réalisation du programme d’information peut être en totalité ou en partie confiée à des tiers.
 
-###### Art. 98[^424] Projets pilotes
+###### Art. 98[^429] Projets pilotes
 
 <sup>1</sup>
 
@@ -1911,16 +1915,16 @@ Dans le cadre de l’exécution de projets pilotes en vertu de l’art. 68<sup>q
 
 - a. il règle par voie d’ordonnance les critères auxquels doivent satisfaire les demandes ainsi que la mise en œuvre des projets pilotes;
 - b. il statue sur l’exécution de projets pilotes;
-- c. il veille à la coordination entre les projets pilotes exécutés en vertu de la LAI et à la coordination entre ceux-ci et les projets pilotes exécutés en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés[^425] et de la loi du 25 juin 1982 sur l’assurance-chômage[^426];
+- c. il veille à la coordination entre les projets pilotes exécutés en vertu de la LAI et à la coordination entre ceux-ci et les projets pilotes exécutés en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés[^430] et de la loi du 25 juin 1982 sur l’assurance-chômage[^431];
 - d. il supervise l’évaluation des projets pilotes.
 
 <sup>2</sup> Les projets pilotes ne doivent pas compromettre les droits des bénéficiaires de prestations prévus par la loi.
 
-###### Art. 98<sup>bis</sup>[^427] Entreprises au sens de l’art. 68<sup>quinquies</sup> LAI
+###### Art. 98<sup>bis</sup>[^432] Entreprises au sens de l’art. 68<sup>quinquies</sup> LAI
 
 Seules les entreprises du marché primaire du travail sont considérées comme des entreprises au sens de l’art. 68<sup>quinquies</sup> LAI. Les établissements et les ateliers au sens de l’art. 27 LAI sont exclues.
 
-###### Art. 98<sup>ter</sup>[^428] Convention de collaboration: compétence et procédure
+###### Art. 98<sup>ter</sup>[^433] Convention de collaboration: compétence et procédure
 
 <sup>1</sup> Le DFI est compétent pour conclure des conventions de collaboration avec les organisations faîtières du monde du travail au sens de l’art. 68<sup>sexies</sup> LAI.
 
@@ -1930,7 +1934,7 @@ Seules les entreprises du marché primaire du travail sont considérées comme d
 
 <sup>4</sup> Avant de conclure une convention de collaboration, le DFI consulte la Commission fédérale de l’AVS/AI.
 
-###### Art. 98<sup>quater</sup>[^429] Convention de collaboration: contenu
+###### Art. 98<sup>quater</sup>[^434] Convention de collaboration: contenu
 
 <sup>1</sup>
 
@@ -1943,25 +1947,25 @@ Les conventions de collaboration contiennent au minimum des dispositions sur:
 
 <sup>2</sup> Les mesures prévues par les conventions de collaboration ne peuvent pas déroger aux dispositions de la LAI et doivent être mises en œuvre à l’échelle nationale ou dans une région linguistique.
 
-<sup>3</sup> Lorsqu’une convention de collaboration prévoit que l’assurance-invalidité participe au financement des mesures, les conditions de la loi fédérale du 5 octobre 1990 sur les subventions[^430] doivent être respectées.
+<sup>3</sup> Lorsqu’une convention de collaboration prévoit que l’assurance-invalidité participe au financement des mesures, les conditions de la loi fédérale du 5 octobre 1990 sur les subventions[^435] doivent être respectées.
 
-# Chapitre VIII Les subventions pour l’encouragement de l’aide aux invalides[^431]
+# Chapitre VIII Les subventions pour l’encouragement de l’aide aux invalides[^436]
 
-###### Art. 99 à 104[^432]
+###### Art. 99 à 104[^437]
 
-###### Art. 104<sup>bis</sup>[^433]
+###### Art. 104<sup>bis</sup>[^438]
 
-###### Art. 104<sup>ter</sup> [^434]
+###### Art. 104<sup>ter</sup> [^439]
 
-###### Art. 105 et 106[^435]
+###### Art. 105 et 106[^440]
 
-###### Art. 106<sup>bis</sup>[^436]
+###### Art. 106<sup>bis</sup>[^441]
 
-###### Art. 107[^437]
+###### Art. 107[^442]
 
-###### Art. 107<sup>bis</sup> [^438]
+###### Art. 107<sup>bis</sup> [^443]
 
-###### Art. 108[^439] Bénéficiaires de subventions
+###### Art. 108[^444] Bénéficiaires de subventions
 
 <sup>1</sup> Ont droit à des subventions les organisations reconnues d’utilité publique de l’aide privée aux invalides – aide spécialisée et entraide – pour les prestations qu’elles fournissent dans l’intérêt des invalides à l’échelle nationale ou dans une région linguistique. Les organisations doivent se consacrer entièrement ou dans une large mesure à l’aide aux invalides et peuvent déléguer à des tiers une partie des prestations à fournir. En cas de prestations similaires, elles sont tenues de conclure des arrangements entre elles afin d’harmoniser leurs offres respectives.
 
@@ -1973,9 +1977,9 @@ Une organisation se consacre dans une large mesure à l’aide aux invalides au 
 - b. lorsque au moins 1000 personnes invalides et leurs proches bénéficient de ses prestations, ou
 - c. lorsque les coûts complets imputables aux prestations au sens de l’art. 74 LAI s’élèvent à 1 million de francs par an au moins.
 
-<sup>2</sup> Pour l’octroi d’aides financières, l’OFAS conclut, en vertu de la loi du 5 octobre 1990 sur les subventions[^440], des contrats de prestations avec les organisations au sens de l’al. 1; ces contrats portent sur les prestations considérées et ont une durée maximale de quatre ans. S’il s’avère impossible de conclure un contrat, l’OFAS rend une décision susceptible de recours sur le droit aux subventions.
+<sup>2</sup> Pour l’octroi d’aides financières, l’OFAS conclut, en vertu de la loi du 5 octobre 1990 sur les subventions[^445], des contrats de prestations avec les organisations au sens de l’al. 1; ces contrats portent sur les prestations considérées et ont une durée maximale de quatre ans. S’il s’avère impossible de conclure un contrat, l’OFAS rend une décision susceptible de recours sur le droit aux subventions.
 
-###### Art. 108<sup>bis</sup>[^441] Prestations considérées
+###### Art. 108<sup>bis</sup>[^446] Prestations considérées
 
 <sup>1</sup>
 
@@ -1983,105 +1987,105 @@ Des subventions sont accordées pour financer les prestations suivantes, à cond
 
 - a. conseil et aide aux invalides et à leurs proches
 - b. cours destinés aux invalides ou à leurs proches
-- c.[^442] …
+- c.[^447] …
 - d. prestations visant à soutenir et encourager l’intégration des invalides;
-- e.[^443] accompagnement à domicile pour les invalides.
+- e.[^448] accompagnement à domicile pour les invalides.
 
 <sup>2</sup> L’OFAS définit les prestations dans le détail. Ni l’activité des comités, ni celle des assemblées générales ou des délégués, ni les dépenses occasionnées par des collectes ne donnent droit à des subventions.
 
-<sup>3</sup> Dans le cadre de l’accompagnement à domicile, le maximum pris en considération est de quatre heures d’aide par personne handicapée et par semaine.[^444]
+<sup>3</sup> Dans le cadre de l’accompagnement à domicile, le maximum pris en considération est de quatre heures d’aide par personne handicapée et par semaine.[^449]
 
-###### Art. 108<sup>ter</sup>[^445] Conditions
+###### Art. 108<sup>ter</sup>[^450] Conditions
 
 <sup>1</sup> Des subventions ne sont accordées que si le besoin en prestations au sens de l’art. 108<sup>bis</sup> est prouvé. L’OFAS édicte des directives à cet effet.
 
 <sup>2</sup> Les organisations effectuent le relevé statistique des prestations et de leurs bénéficiaires, remplissent les conditions relatives à la comptabilité et assurent la qualité des prestations fournies. L’OFAS édicte des directives à cet effet.
 
-###### Art. 108<sup>quater</sup>[^446] Calcul et montant des subventions
+###### Art. 108<sup>quater</sup>[^451] Calcul et montant des subventions
 
-<sup>1</sup> La subvention versée au partenaire contractuel pour une période contractuelle déterminée correspond au maximum à la subvention accordée pour la période contractuelle précédente, que l’OFAS peut adapter au renchérissement selon l’indice suisse des prix à la consommation. Est réservé le versement de subventions pour des prestations nouvelles ou élargies dont le besoin est prouvé conformément à l’art. 108<sup>ter</sup>.[^447]
+<sup>1</sup> La subvention versée au partenaire contractuel pour une période contractuelle déterminée correspond au maximum à la subvention accordée pour la période contractuelle précédente, que l’OFAS peut adapter au renchérissement selon l’indice suisse des prix à la consommation. Est réservé le versement de subventions pour des prestations nouvelles ou élargies dont le besoin est prouvé conformément à l’art. 108<sup>ter</sup>.[^452]
 
 <sup>2</sup> L’OFAS peut octroyer pour chaque nouvelle période contractuelle un supplément pour des prestations nouvelles ou élargies au sens de l’art. 108<sup>bis</sup>. Ce supplément est calculé de la manière suivante: le total des subventions accordées pour la dernière année de la période contractuelle précédente est multiplié par un taux de majoration. Ce taux correspond au taux d’augmentation moyenne du nombre de bénéficiaires de prestations individuelles de l’assurance-invalidité durant les trois années précédant l’année de négociation. L’année de négociation est celle qui précède une période contractuelle.
 
 <sup>3</sup> Le taux de majoration s’applique à chacune des années de la période contractuelle et ne doit pas dépasser la croissance potentielle du produit intérieur brut réel.
 
-<sup>4</sup> …[^448]
+<sup>4</sup> …[^453]
 
-###### Art. 109[^449]
+###### Art. 109[^454]
 
-###### Art. 109<sup>bis</sup>[^450]
+###### Art. 109<sup>bis</sup>[^455]
 
-###### Art. 110[^451] Procédure
+###### Art. 110[^456] Procédure
 
 <sup>1</sup> Les organisations au sens de l’art. 108, al. 1, qui demandent des subventions doivent soumettre à l’OFAS une requête. L’OFAS détermine, en relation avec la conclusion d’un contrat de prestations, quels sont les documents à remettre.
 
-<sup>2</sup> L’OFAS détermine les documents qui doivent lui être remis pendant la durée du contrat de prestations au plus tard dans les six mois à compter de la fin de l’exercice annuel. Ce délai peut être prolongé sur demande écrite avant son échéance, pour des raisons suffisantes. L’inobservation sans raison plausible du délai ordinaire ou du délai prolongé entraîne une réduction de la subvention d’un cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque mois de retard supplémentaire.[^452]
+<sup>2</sup> L’OFAS détermine les documents qui doivent lui être remis pendant la durée du contrat de prestations au plus tard dans les six mois à compter de la fin de l’exercice annuel. Ce délai peut être prolongé sur demande écrite avant son échéance, pour des raisons suffisantes. L’inobservation sans raison plausible du délai ordinaire ou du délai prolongé entraîne une réduction de la subvention d’un cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque mois de retard supplémentaire.[^457]
 
-<sup>3</sup> Le versement de subventions se fait en deux acomptes par an. Le solde est versé au terme de la période contractuelle.[^453]
+<sup>3</sup> Le versement de subventions se fait en deux acomptes par an. Le solde est versé au terme de la période contractuelle.[^458]
 
 <sup>4</sup> Le versement d’une subvention plus élevée, en échange de prestations élargies excédant celles prévues dans le contrat, ne peut intervenir qu’exceptionnellement durant la durée du contrat de prestations et moyennant une modification du contrat.
 
-<sup>5</sup> L’organisation est tenue en tout temps de renseigner l’OFAS et les organes de révision sur l’emploi des subventions, de les autoriser à prendre connaissance des documents déterminants et de leur donner accès aux lieux d’exploitation. L’OFAS et les organes de contrôle peuvent procéder à des contrôles inopinés.[^454]
+<sup>5</sup> L’organisation est tenue en tout temps de renseigner l’OFAS et les organes de révision sur l’emploi des subventions, de les autoriser à prendre connaissance des documents déterminants et de leur donner accès aux lieux d’exploitation. L’OFAS et les organes de contrôle peuvent procéder à des contrôles inopinés.[^459]
 
-###### Art. 111 à 114[^455]
+###### Art. 111 à 114[^460]
 
-# Chapitre IX[^456] Dispositions finales et transitoires
+# Chapitre IX[^461] Dispositions finales et transitoires
 
-###### Art. 115[^457]
+###### Art. 115[^462]
 
-###### Art. 116[^458]
+###### Art. 116[^463]
 
 ###### Art. 117 Entrée en vigueur et exécution
 
 <sup>1</sup> Le présent règlement prend effet au 1<sup>er</sup> janvier 1961. Il est également applicable aux demandes de prestations déposées en 1960 mais non encore liquidées à la date de son entrée en vigueur.
 
-<sup>2</sup> …[^459]
+<sup>2</sup> …[^464]
 
 <sup>3</sup> Le DFI est chargé de l’exécution.
 
-<sup>4</sup> L’OFAS édicte les dispositions d’exécution relatives aux art. 108 à 110.[^460]
+<sup>4</sup> L’OFAS édicte les dispositions d’exécution relatives aux art. 108 à 110.[^465]
 
-# Dispositions finales de la modification du 21 janvier 1987[^461]
+# Dispositions finales de la modification du 21 janvier 1987[^466]
 
-# Dispositions finales de la modification du 1<sup>er</sup> juillet 1987[^462]
+# Dispositions finales de la modification du 1<sup>er</sup> juillet 1987[^467]
 
-# Disposition finale de la modification du 15 juin 1992[^463]
+# Disposition finale de la modification du 15 juin 1992[^468]
 
 La modification du règlement s’applique à chaque office AI et à chaque caisse de compensation concernés, dès l’entrée en vigueur de la loi cantonale d’introduction ou dès l’entrée en activité de l’office AI pour les assurés résidant à l’étranger.
 
-# Disposition finale de la modification du 27 septembre 1993[^464]
+# Disposition finale de la modification du 27 septembre 1993[^469]
 
-Les nouvelle dispositions de l’art. 21<sup>bis</sup>, al. 1[^465] et 4, let. a, s’appliquent à la fixation d’indemnités journalières lorsque le droit à celles-ci naît après l’entrée en vigueur de la présente modification.
+Les nouvelle dispositions de l’art. 21<sup>bis</sup>, al. 1[^470] et 4, let. a, s’appliquent à la fixation d’indemnités journalières lorsque le droit à celles-ci naît après l’entrée en vigueur de la présente modification.
 
-# Dispositions finales de la modification du 29 novembre 1995[^466]
+# Dispositions finales de la modification du 29 novembre 1995[^471]
 
-# Dispositions finales de la modification du 28 février 1996[^467]
+# Dispositions finales de la modification du 28 février 1996[^472]
 
-# Dispositions finales de la modification du 30 octobre 1996[^468]
+# Dispositions finales de la modification du 30 octobre 1996[^473]
 
-<sup>1</sup> Dès l’entrée en vigueur de la présente modification, la preuve du besoin au sens de l’art. 108[^469] doit être fournie pour toute nouvelle offre de prestations de services.
+<sup>1</sup> Dès l’entrée en vigueur de la présente modification, la preuve du besoin au sens de l’art. 108[^474] doit être fournie pour toute nouvelle offre de prestations de services.
 
-<sup>2</sup> À partir du 1<sup>er</sup> janvier 2000, la preuve du besoin au sens de l’art. 108[^470] sera requise pour toutes les offres de prestations de services.
+<sup>2</sup> À partir du 1<sup>er</sup> janvier 2000, la preuve du besoin au sens de l’art. 108[^475] sera requise pour toutes les offres de prestations de services.
 
-# Disposition finale de la modification du 25 novembre 1996[^471]
+# Disposition finale de la modification du 25 novembre 1996[^476]
 
-# Dispositions finales de la modification du 2 février 2000[^472]
+# Dispositions finales de la modification du 2 février 2000[^477]
 
-# Dispositions finales de la modification du 4 décembre 2000[^473]
+# Dispositions finales de la modification du 4 décembre 2000[^478]
 
-<sup>1</sup> Les mesures de réadaptation qui ont été entamées au moment de la présente modification sont régies par les dispositions du présent règlement et de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative des ressortissants suisses résidant à l’étranger[^474], dans leur teneur valable jusqu’au 31 décembre 2000, pour autant qu’elles soient plus favorables aux personnes concernées.
+<sup>1</sup> Les mesures de réadaptation qui ont été entamées au moment de la présente modification sont régies par les dispositions du présent règlement et de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative des ressortissants suisses résidant à l’étranger[^479], dans leur teneur valable jusqu’au 31 décembre 2000, pour autant qu’elles soient plus favorables aux personnes concernées.
 
 <sup>2</sup> Les nouvelles dispositions sur les mesures de réadaptation sont également applicables dans les cas où l’événement assuré s’est produit avant leur entrée en vigueur, pour autant qu’elles soient plus favorables aux personnes concernées. Le droit aux prestations ne peut toutefois prendre effet avant l’entrée en vigueur de la présente modification.
 
 <sup>3</sup> La durée de validité de l’art. 69, al. 4, deuxième phrase, est limitée à trois ans.
 
-# Dispositions finales de la modification du 12 février 2003[^475]
+# Dispositions finales de la modification du 12 février 2003[^480]
 
-# Dispositions finales de la modification du 2 juillet 2003[^476]
+# Dispositions finales de la modification du 2 juillet 2003[^481]
 
-# Dispositions finales de la modification du 21 mai 2003[^477]
+# Dispositions finales de la modification du 21 mai 2003[^482]
 
-<sup>1</sup> Lorsqu’une rente pour cas pénible octroyée en application de l’art. 28 LAI selon sa précédente version est supprimée avec l’entrée en vigueur de la modification du 21 mars 2003 de la LAI[^478] (4<sup>e</sup> révision AI), l’autorité cantonale compétente réexamine le montant de la prestation complémentaire précédemment accordée et élève ce montant le cas échéant à partir de l’entrée en vigueur de la modification de la LAI.
+<sup>1</sup> Lorsqu’une rente pour cas pénible octroyée en application de l’art. 28 LAI selon sa précédente version est supprimée avec l’entrée en vigueur de la modification du 21 mars 2003 de la LAI[^483] (4<sup>e</sup> révision AI), l’autorité cantonale compétente réexamine le montant de la prestation complémentaire précédemment accordée et élève ce montant le cas échéant à partir de l’entrée en vigueur de la modification de la LAI.
 
 <sup>2</sup> La caisse de compensation du canton de domicile du bénéficiaire de rente est, dès l’entrée en vigueur de la modification du 21 mars 2003 de la LAI (4<sup>e</sup> révision AI), compétente pour le paiement de la rente selon la let. d, al. 2 et 3, des dispositions finales de la loi.
 
@@ -2093,13 +2097,13 @@ Les nouvelle dispositions de l’art. 21<sup>bis</sup>, al. 1[^465] et 4, let. a
 
 <sup>6</sup> Le passage d’un contrôle périodique à un contrôle annuel a lieu a plus tard deux ans après l’entrée en vigueur de la présente modification.
 
-# Dispositions finales de la modification du 28 janvier 2004[^479]
+# Dispositions finales de la modification du 28 janvier 2004[^484]
 
-# Dispositions transitoires de la modification du 6 octobre 2006 (5<sup>e</sup> révision de l’AI)[^480]
+# Dispositions transitoires de la modification du 6 octobre 2006 (5<sup>e</sup> révision de l’AI)[^485]
 
 Montant des allocations familiales
 
-Jusqu’à l’entrée en vigueur de la loi du 24 mars 2006 sur les allocations familiales[^481], les montants mensuels suivants sont applicables dans le cadre de l’art. 21<sup>septies</sup>, al. 4:
+Jusqu’à l’entrée en vigueur de la loi du 24 mars 2006 sur les allocations familiales[^486], les montants mensuels suivants sont applicables dans le cadre de l’art. 21<sup>septies</sup>, al. 4:
 
 - a. 200 francs pour l’allocation pour enfant;
 - b. 250 francs pour l’allocation de formation professionnelle.
@@ -2108,23 +2112,23 @@ Déduction pour frais de nourriture et de logement
 
 Pour les personnes qui peuvent prétendre à une indemnité journalière au sens du ch. II des dispositions transitoires de la 5<sup>e</sup> révision de l’AI, la déduction pour les frais de nourriture et de logement selon les art. 21<sup>octies</sup>, al. 1, et 22, al. 5, let. b, s’élève à 18 francs.
 
-# Dispositions transitoires de la modification du 16 novembre 2011[^482]
+# Dispositions transitoires de la modification du 16 novembre 2011[^487]
 
-<sup>1</sup> L’assuré mineur qui a été autorisé à participer au projet pilote en vertu de l’ordonnance du 10 juin 2005 sur le projet pilote «Budget d’assistance»[^483] et qui ne remplit pas, lors de l’entrée en vigueur de la modification du 16 novembre 2011[^484] du présent règlement, les conditions prévues à l’art. 39*a*, mais qui les remplira avant le 31 décembre 2012, a droit à la contribution d’assistance.
+<sup>1</sup> L’assuré mineur qui a été autorisé à participer au projet pilote en vertu de l’ordonnance du 10 juin 2005 sur le projet pilote «Budget d’assistance»[^488] et qui ne remplit pas, lors de l’entrée en vigueur de la modification du 16 novembre 2011[^489] du présent règlement, les conditions prévues à l’art. 39*a*, mais qui les remplira avant le 31 décembre 2012, a droit à la contribution d’assistance.
 
 <sup>2</sup> Le droit à la contribution d’assistance de l’assuré majeur dont la capacité d’exercice des droits civils est limitée et qui a été autorisé à participer au projet pilote en vertu de l’ordonnance du 10 juin 2005 sur le projet pilote «Budget d’assistance» ne peut être exclu avant le 1<sup>er</sup> janvier 2013, lorsque les conditions visées à l’art. 39*b* ne sont pas remplies.
 
 <sup>3</sup> L’art. 48 LAI s’applique également aux personnes dont le droit à une allocation pour impotent, à des mesures médicales ou à des moyens auxiliaires est né avant la date d’entrée en vigueur de la modification du 16 novembre 2011 du présent règlement, pour autant qu’elles n’aient pas exercé leur droit aux prestations avant cette date.
 
-<sup>4</sup> Si un assuré doit interrompre, pour cause de maladie, d’accident ou de maternité, les mesures de nouvelle réadaptation accordées en vertu de la let. a., al. 2, des dispositions finales de la modification du 18 mars 2011 de la LAI[^485], la rente continue de lui être versée.
+<sup>4</sup> Si un assuré doit interrompre, pour cause de maladie, d’accident ou de maternité, les mesures de nouvelle réadaptation accordées en vertu de la let. a., al. 2, des dispositions finales de la modification du 18 mars 2011 de la LAI[^490], la rente continue de lui être versée.
 
-# Dispositions transitoires de la modification du 1<sup>er</sup> décembre 2017[^486]
+# Dispositions transitoires de la modification du 1<sup>er</sup> décembre 2017[^491]
 
 <sup>1</sup> Pour les trois-quarts de rentes, demi-rentes et quarts de rentes en cours octroyés en application de la méthode mixte avant l’entrée en vigueur de la modification du 1<sup>er</sup> décembre 2017, une révision doit être initiée dans le délai d’un an après l’entrée en vigueur de la présente modification. Une éventuelle augmentation de la rente prend effet au moment de l’entrée en vigueur de la présente modification.
 
 <sup>2</sup> Lorsque l’octroi d’une rente a été refusé avant l’entrée en vigueur de la modification du 1<sup>er</sup> décembre 2017 parce que le taux d’invalidité était insuffisant, à un assuré qui exerce une activité lucrative à temps partiel et accomplit par ailleurs des travaux habituels visés à l’art. 7, al. 2, LAI, une nouvelle demande est examinée s’il paraît vraisemblable que le calcul du taux d’invalidité conformément à l’art. 27<sup>bis</sup>, al. 2 à 4, aboutira à la reconnaissance d’un droit à la rente.
 
-# Dispositions transitoires de la modification du 3 novembre 2021[^487]
+# Dispositions transitoires de la modification du 3 novembre 2021[^492]
 
 a. Indemnités journalières
 
@@ -2136,7 +2140,7 @@ Si une rente AI a été octroyée avant l’entrée en vigueur de la modificatio
 
 c. Système de rentes
 
-Si les let. b et c des dispositions transitoires de la modification du 19 juin 2020 de la LAI[^488] sont applicables à un conjoint, la réduction des deux rentes AI du couple en vertu de l’art. 37, al. 1<sup>bis</sup>, LAI s’effectue, en dérogation à l’art. 32, al. 2, en fonction du droit du conjoint dont la rente AI équivaut au pourcentage le plus élevé d’une rente entière.
+Si les let. b et c des dispositions transitoires de la modification du 19 juin 2020 de la LAI[^493] sont applicables à un conjoint, la réduction des deux rentes AI du couple en vertu de l’art. 37, al. 1<sup>bis</sup>, LAI s’effectue, en dérogation à l’art. 32, al. 2, en fonction du droit du conjoint dont la rente AI équivaut au pourcentage le plus élevé d’une rente entière.
 
 d. Révision du montant de la contribution d’assistance pour les prestations de nuit
 
@@ -2151,486 +2155,491 @@ Les conventions existantes entre l’OFAS et les titulaires d’autorisation qui
 [^3]: RS 831.20
 [^4]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
 [^5]: RS 831.101. Abréviation introduite par le ch. II 1 de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^6]: Introduit par le ch. I de l’O du 1er juil. 1987 (RO 1987 1088). Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3533).
+[^6]: Introduit par le ch. I de l’O du 1er juil. 1987 (RO 1987 1088). Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 606).
 [^7]: RS 831.101
-[^8]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4615).
-[^9]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^11]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^12]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^13]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^14]: Anciennement avant l’art. 2. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^15]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^16]: Anciennement let. A. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^18]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^8]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^10]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^11]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^12]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^13]: Le renvoi a été adapté au 1er janv. 2022 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^14]: Le renvoi a été adapté au 1er janv. 2022 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^15]: Anciennement avant l’art. 2. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^16]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^17]: Anciennement let. A. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^19]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^21]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^20]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^22]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^23]: Introduit par le ch. I de l’O du 10 oct. 2012 (RO 2012 5561). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^24]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^23]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^24]: Introduit par le ch. I de l’O du 10 oct. 2012 (RO 2012 5561). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
 [^25]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^26]: RS 832.102
-[^27]: RS 832.10
-[^28]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^29]: RS 832.102
-[^30]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^26]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^27]: RS 832.102
+[^28]: RS 832.10
+[^29]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^30]: RS 832.102
 [^31]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^32]: RS 832.10
-[^33]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^34]: RS 832.10
-[^35]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^36]: Introduit par le ch. I de l’O du 7 juil. 1982 (RO 1982 1284). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^37]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
-[^38]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^32]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^33]: RS 832.10
+[^34]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^35]: RS 832.10
+[^36]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^37]: Introduit par le ch. I de l’O du 7 juil. 1982 (RO 1982 1284). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^38]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
+[^39]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^42]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^43]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^44]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^46]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^48]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^49]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^51]: RS 412.10
-[^52]: Introduit par le ch. I de l’O du 21 mai 2003 (RO 2003 3859). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^53]: RS 831.10
-[^54]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^57]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 3038).
-[^61]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^62]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^63]: RS 834.1
-[^64]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^66]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^67]: Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^68]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^69]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
-[^71]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706). Il a été tenu compte de cette mod. dans tout le texte.
-[^72]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^47]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^49]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^50]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^52]: RS 412.10
+[^53]: Introduit par le ch. I de l’O du 21 mai 2003 (RO 2003 3859). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^54]: RS 831.10
+[^55]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^58]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 3038).
+[^62]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^63]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^64]: RS 834.1
+[^65]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^67]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^68]: Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^69]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^70]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
+[^72]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706). Il a été tenu compte de cette mod. dans tout le texte.
 [^73]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^74]: Introduite par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
 [^75]: Introduite par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^76]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706). Il a été tenu compte de cette mod. dans tout le texte.
-[^77]: Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2659).
-[^78]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6491). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^76]: Introduite par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^77]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706). Il a été tenu compte de cette mod. dans tout le texte.
+[^78]: Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2659).
 [^79]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6491). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^80]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^81]: Abrogés par le ch. I de l’O du 29 nov. 1976, avec effet au 1er janv. 1977 (RO 1976 2650).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^83]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^80]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6491). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^81]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^82]: Abrogés par le ch. I de l’O du 29 nov. 1976, avec effet au 1er janv. 1977 (RO 1976 2650).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^84]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
 [^85]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^86]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^87]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^88]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^89]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^90]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^91]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^94]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^87]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^89]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^90]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^91]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^92]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
 [^95]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^96]: RS 832.20
-[^97]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^98]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^99]: RS 834.1
-[^100]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^103]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^104]: RS 834.1
-[^105]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^106]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^108]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^109]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^110]: RS 831.10
-[^111]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^112]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^113]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^96]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^97]: RS 832.20
+[^98]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^99]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^100]: RS 834.1
+[^101]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^104]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^105]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^106]: RS 834.1
+[^107]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^108]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^109]: Introduite par l’annexe ch. 1 de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^110]: Introduite par l’annexe ch. 1 de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^112]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
 [^114]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^115]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^115]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 [^116]: RS 831.10
-[^117]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^118]: RS 836.2
-[^119]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^120]: RS 832.20
-[^121]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^122]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155). Voir aussi les disp. trans. mod. 6 oct. 2006 à la fin du texte.
-[^124]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^125]: Introduit par le ch. I de l’O du 16 nov. 2011 (RO 2011 5679). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^127]: RS 412.10
-[^128]: RS 831.10
-[^129]: RS 836.2
-[^130]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^131]: Introduit par le ch. III de l’O du 27 oct. 1987 (RO 1987 1397). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^132]: Anciennement avant l’art. 23.
-[^133]: Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2001 89). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^134]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^136]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^137]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 89).
-[^138]: Introduit par le ch. I de l’O du 4 déc. 2000, en vigueur depuis le 1er janv. 2001 (RO 2001 89).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^140]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^142]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^144]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^145]: RS 832.10
+[^117]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^118]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^119]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^120]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^122]: RS 831.10
+[^123]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^124]: RS 836.2
+[^125]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^126]: RS 832.20
+[^127]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^128]: Introduit par le ch. I de l’O du 31 mai 1999 (RO 1999 1851). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^129]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155). Voir aussi les disp. trans. mod. 6 oct. 2006 à la fin du texte.
+[^130]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^131]: Introduit par le ch. I de l’O du 16 nov. 2011 (RO 2011 5679). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^133]: RS 412.10
+[^134]: RS 831.10
+[^135]: RS 836.2
+[^136]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^137]: Introduit par le ch. III de l’O du 27 oct. 1987 (RO 1987 1397). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^138]: Anciennement avant l’art. 23.
+[^139]: Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2001 89). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^140]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^142]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^143]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 89).
+[^144]: Introduit par le ch. I de l’O du 4 déc. 2000, en vigueur depuis le 1er janv. 2001 (RO 2001 89).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 [^146]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^147]: RS 942.20
-[^148]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^149]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^150]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^153]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^154]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^155]: RS 831.10
-[^156]: RS 834.1
-[^157]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^158]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 1er déc. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7581).
+[^151]: RS 832.10
+[^152]: RS 832.102
+[^153]: Introduit par l’annexe ch. 4 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 814).
+[^154]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^155]: RS 942.20
+[^156]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^157]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^158]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
 [^160]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^161]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^162]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^163]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^164]: Abrogé par le ch. I de l’O du 12 sept. 1984, avec effet au 1er nov. 1984 (RO 1984 1186).
-[^165]: Introduit par le ch. II 1 de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^166]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^167]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^168]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^169]: Anciennement art. 29. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^170]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^171]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^172]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^173]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 691). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^174]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^175]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
-[^176]: RS 831.101
-[^177]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^178]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
-[^179]: RS 831.10
-[^180]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^181]: Nouvelle teneur selon le ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4151).
-[^182]: RS 831.101
-[^183]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^184]: Introduit par le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2635).
-[^185]: RS 831.101
-[^186]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
-[^187]: RS 831.101
-[^188]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
-[^189]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^190]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^191]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
-[^192]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^193]: Nouvelle teneur de la phrase selon le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^194]: Introduit par le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^195]: Introduit par le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^196]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^197]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^198]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^199]: RS 831.26
-[^200]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^201]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^202]: Phrase introduite par le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^203]: Abrogé par le ch. I de l’O du 18 avr. 2012, avec effet au 1er juin 2012 (RO 2012 2403).
-[^204]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^205]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^206]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^207]: RS 210
-[^208]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^209]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^210]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679). Voir aussi les dips. trans. de cette mod. à la fin du texte.
-[^211]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706). Il a été tenu compte de cette mod. dans tout le texte.
-[^212]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^213]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4615).
-[^214]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^217]: RS 831.10
-[^218]: RS 220
-[^219]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^161]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^162]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^163]: RS 831.10
+[^164]: RS 834.1
+[^165]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^166]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 1er déc. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7581).
+[^168]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^169]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^170]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^171]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^172]: Abrogé par le ch. I de l’O du 12 sept. 1984, avec effet au 1er nov. 1984 (RO 1984 1186).
+[^173]: Introduit par le ch. II 1 de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^174]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^175]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^176]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^177]: Anciennement art. 29. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^178]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^179]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^180]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^181]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 691). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^182]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^183]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
+[^184]: RS 831.101
+[^185]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^186]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
+[^187]: RS 831.10
+[^188]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^189]: Nouvelle teneur selon le ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4151).
+[^190]: RS 831.101
+[^191]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^192]: Introduit par le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2635).
+[^193]: RS 831.101
+[^194]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 691).
+[^195]: RS 831.101
+[^196]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
+[^197]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^198]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^199]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet au 1er janv. 2004 (RO 2003 3859).
+[^200]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^201]: Nouvelle teneur de la phrase selon le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
+[^202]: Introduit par le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
+[^203]: Introduit par le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
+[^204]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^205]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^206]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^207]: RS 831.26
+[^208]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^209]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^210]: Phrase introduite par le ch. I 1 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
+[^211]: Abrogé par le ch. I de l’O du 18 avr. 2012, avec effet au 1er juin 2012 (RO 2012 2403).
+[^212]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^214]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^215]: RS 210
+[^216]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^217]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^218]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679). Voir aussi les dips. trans. de cette mod. à la fin du texte.
+[^219]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706). Il a été tenu compte de cette mod. dans tout le texte.
 [^220]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^221]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^222]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^223]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 606).
+[^222]: RS 831.10
+[^223]: RS 220
 [^224]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^225]: Aciennement let. e. Introduit par le ch. I de l’ACF du 15 janv. 1968en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^226]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
-[^227]: Anciennement art. 39bis. Nouvelle teneur selon l’art. 144 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
-[^228]: Phrase introduite par le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^229]: Phrase introduite par le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^230]: Introduit par le ch. II de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
-[^231]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^232]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^233]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^234]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^235]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^236]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^237]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^238]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^239]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^240]: Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
-[^241]: Abrogées par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^242]: Introduites par le ch. I de l’O du 19 sept. 2014 (RO 2014 3177). Abrogées par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^225]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^226]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^229]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^230]: Aciennement let. e. Introduit par le ch. I de l’ACF du 15 janv. 1968en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^231]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
+[^232]: Anciennement art. 39bis. Nouvelle teneur selon l’art. 144 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
+[^233]: Phrase introduite par le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^234]: Phrase introduite par le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^235]: Introduit par le ch. II de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
+[^236]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^237]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^238]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^239]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^240]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^241]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^242]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
 [^243]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^244]: Nouvelle teneur selon le ch. II 92 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^245]: Introduite par le ch. I de l’O du 29 nov. 1995 (RO 1996 691). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^246]: RS 831.30
-[^247]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5679). Abrogée par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^248]: Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er janv. 2015 (RO 2014 3177).
-[^249]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^250]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^251]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^252]: Anciennement avant l’art. 43. Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^254]: RS 831.101
-[^255]: RS 831.101
-[^256]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^257]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^258]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^259]: Phrase abrogée par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^260]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^261]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^262]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^263]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^264]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^265]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^244]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^245]: Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
+[^246]: Abrogées par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^247]: Introduites par le ch. I de l’O du 19 sept. 2014 (RO 2014 3177). Abrogées par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^248]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^249]: Nouvelle teneur selon le ch. II 92 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^250]: Introduite par le ch. I de l’O du 29 nov. 1995 (RO 1996 691). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^251]: RS 831.30
+[^252]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5679). Abrogée par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^253]: Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er janv. 2015 (RO 2014 3177).
+[^254]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^255]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^256]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^257]: Anciennement avant l’art. 43. Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^258]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^259]: RS 831.101
+[^260]: RS 831.101
+[^261]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^262]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^263]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^264]: Phrase abrogée par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
 [^266]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^267]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^269]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^270]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^267]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^268]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^269]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^270]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
 [^271]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^272]: RS 831.101
+[^272]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^273]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
 [^274]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^275]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^276]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^277]: Abrogés par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+[^277]: RS 831.101
 [^278]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^279]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
-[^280]: Nouvelle teneur selon le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 912). Cette mod. remplace celle de l’art. 144 de l’O du 20 déc. 1982 sur l’assurance-accidents (RS 832.202).
-[^281]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^282]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^283]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^284]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^285]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^286]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^288]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^289]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^290]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
-[^291]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-[^292]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er mars 2012 (RO 2011 5679).
-[^293]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^294]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^295]: Ce terme a été adapté en application de l’art. 12 al. 1 LPubl (RS 170.512).
-[^296]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^297]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^298]: Anciennement avant art. 74. Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^299]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
-[^300]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^301]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^302]: RS 832.12
-[^303]: Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
-[^304]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^305]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^306]: Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
-[^307]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-[^308]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^309]: Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
-[^310]: Introduite par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^311]: Abrogée par le ch. I 17 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, avec effet au 1er janv. 2008 (RO 2007 5823).
-[^312]: Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^279]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^280]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^281]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^282]: Abrogés par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+[^283]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^284]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
+[^285]: Nouvelle teneur selon le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 912). Cette mod. remplace celle de l’art. 144 de l’O du 20 déc. 1982 sur l’assurance-accidents (RS 832.202).
+[^286]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^287]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^288]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^289]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^290]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^291]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^292]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^293]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^294]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^295]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
+[^296]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+[^297]: Introduit par le ch. II 1 de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er mars 2012 (RO 2011 5679).
+[^298]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^299]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^300]: Ce terme a été adapté en application de l’art. 12 al. 1 LPubl (RS 170.512).
+[^301]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^302]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^303]: Anciennement avant art. 74. Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^304]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
+[^305]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^306]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^307]: RS 832.12
+[^308]: Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
+[^309]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^310]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^311]: Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
+[^312]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
 [^313]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^314]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^315]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
-[^316]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^317]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
-[^318]: Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
-[^319]: Abrogées par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
-[^320]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^321]: Abrogée par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
-[^322]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^323]: Abrogée par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
-[^324]: Introduite par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721). Abrogée par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
-[^325]: RS 831.101
-[^326]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^314]: Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
+[^315]: Introduite par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^316]: Abrogée par le ch. I 17 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, avec effet au 1er janv. 2008 (RO 2007 5823).
+[^317]: Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^318]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^319]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^320]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
+[^321]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^322]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
+[^323]: Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2007).
+[^324]: Abrogées par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
+[^325]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^326]: Abrogée par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
 [^327]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^328]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^329]: Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^330]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^331]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-[^332]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
-[^333]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^334]: Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 912).
-[^335]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 1998, en vigueur depuis le 15 août 1998 (RO 1998 1839).
-[^336]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^337]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^338]: Introduit par le ch. 2 de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^339]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^340]: RS 831.10
-[^341]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^342]: RS 832.102
-[^343]: RS 431.012.1
+[^328]: Abrogée par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
+[^329]: Introduite par le ch. I de l’O du 11 sept. 2002 (RO 2002 3721). Abrogée par le ch. I de l’O du 26 avr. 2006, avec effet au 1er juil. 2006 (RO 2006 2007).
+[^330]: RS 831.101
+[^331]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^332]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^333]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^334]: Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^335]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^336]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+[^337]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 706).
+[^338]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^339]: Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 912).
+[^340]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 1998, en vigueur depuis le 15 août 1998 (RO 1998 1839).
+[^341]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^342]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^343]: Introduit par le ch. 2 de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
 [^344]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^345]: RS 832.102
+[^345]: RS 831.10
 [^346]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^347]: RS 831.10
-[^348]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
-[^349]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
-[^350]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^351]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
-[^352]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 691).
-[^353]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^354]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^355]: Introduit par le ch. III de l’O du 27 oct. 1987 (RO 1987 1397). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5635).
-[^356]: RS 834.11
-[^357]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^358]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^359]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^360]: RS 831.101
-[^361]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^362]: RS 831.101
-[^363]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
-[^364]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3859).
-[^365]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
-[^366]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^367]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^368]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
-[^369]: Introduit par le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 2925).
-[^370]: RS 831.10
-[^371]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^372]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^373]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^374]: Anciennement avant art. 86. Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^375]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
-[^376]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^377]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^378]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-[^379]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^380]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^381]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
-[^382]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^383]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^347]: RS 832.102
+[^348]: RS 431.012.1
+[^349]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^350]: RS 832.102
+[^351]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^352]: RS 831.10
+[^353]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
+[^354]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
+[^355]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^356]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 456).
+[^357]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 691).
+[^358]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^359]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^360]: Introduit par le ch. III de l’O du 27 oct. 1987 (RO 1987 1397). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5635).
+[^361]: RS 834.11
+[^362]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^363]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^364]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^365]: RS 831.101
+[^366]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^367]: RS 831.101
+[^368]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 743).
+[^369]: Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3859).
+[^370]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
+[^371]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^372]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^373]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
+[^374]: Introduit par le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 2925).
+[^375]: RS 831.10
+[^376]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^377]: Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^378]: Introduit par le ch. I de l’O du 28 sept. 2007 (RO 2007 5155). Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^379]: Anciennement avant art. 86. Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^380]: Introduit par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5155).
+[^381]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^382]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^383]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
 [^384]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^385]: Nouvelle teneur selon le ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1284).
-[^386]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^387]: Introduit par le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^388]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^389]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^390]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
-[^391]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^392]: RS 832.20
-[^393]: RS 832.20
-[^394]: RS 832.202
-[^395]: Nouvelle numérotation selon le ch. II de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^396]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^397]: RS 831.101
-[^398]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 3038). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
-[^399]: Anciennement art. 89bis. Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^400]: Nouvelle teneur selon le ch. II 92 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^401]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^402]: Nouvelle teneur selon le ch. II 92 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^403]: Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^404]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^405]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^406]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
-[^407]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2116).
-[^408]: Introduit par le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^409]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
-[^410]: RS 832.20
-[^411]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^412]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^413]: Introduit par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^414]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^415]: Introduits par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Abrogés par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^416]: Abrogés par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^417]: Anciennement sous Chap. VIII. Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^418]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^419]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^420]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^421]: RS 412.10
-[^422]: RS 412.101
-[^423]: Anciennement sous Chap. VIII. Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
-[^424]: Anciennement sous Chap. VIII. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 5155).
-[^425]: RS 151.3
-[^426]: RS 837.0
-[^427]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^428]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^429]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^430]: RS 616.1
-[^431]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 561).
-[^432]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^433]: Introduit par le ch. 2 de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^434]: Introduit par le ch. I de l’O du 24 avr. 2002 (RO 2002 1374). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^435]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^436]: Introduit par le ch. I de l’O du 2 juil. 2003 (RO 2003 2181). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^437]: Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^438]: Introduit par le ch. I de l’O du 24 avr. 2002 (RO 2002 1374). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^439]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^440]: RS 616.1
-[^441]: Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1199). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^442]: Abrogée par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^443]: Introduite par le ch. I de l’O du 26 janv. 2011 (RO 2011 561). Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^444]: Introduit par le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 561).
-[^445]: Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1199). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^446]: Introduit par le ch. I de l’O du 2 fév. 2000 (RO 2000 1199). Nouvelle teneur selon le ch. I de l’O du 12 fév. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 383). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^447]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^448]: Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er janv. 2015 (RO 2014 3177).
-[^449]: Abrogé par le ch. I de l’O du 26 janv. 2011, avec effet au 1er janv. 2011 (RO 2011 561).
-[^450]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch. I de l’O du 4 déc. 2000, avec effet au 1er janv. 2001 (RO 2001 89).
-[^451]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1199).
-[^452]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1374).
-[^453]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^454]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^455]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^456]: Nouvelle numérotation selon le ch. II de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
-[^457]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-[^458]: Abrogé par le ch. I de l’ACF du 15 janv. 1968, avec effet au 1er janv. 1968 (RO 1968 43).
-[^459]: Abrogé par le ch. I de l’ACF du 15 janv. 1968, avec effet au 1er janv. 1968 (RO 1968 43).
-[^460]: Introduit par le ch. I de l’O du 28 janv. 2004 (RO 2004 743). Nouvelle teneur selon le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^461]: RO 1987 456. Abrogées par le ch. IV 45 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-[^462]: RO 1987 1088. Abrogées par le ch. IV 45 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-[^463]: RO 1992 1251
-[^464]: RO 1993 2925
-[^465]: Cette disp. a une nouvelle teneur.
-[^466]: RO 1995 5518. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^467]: RO 1996 1005. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^468]: RO 1996 2927
-[^469]: Cette disp. a une nouvelle teneur.
+[^385]: Introduit par le ch. I de l’O du 29 nov. 1976 (RO 1976 2650). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^386]: Introduit par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
+[^387]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^388]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^389]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^390]: Nouvelle teneur selon le ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1284).
+[^391]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^392]: Introduit par le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^393]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^394]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^395]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
+[^396]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^397]: RS 832.20
+[^398]: RS 832.20
+[^399]: RS 832.202
+[^400]: Nouvelle numérotation selon le ch. II de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^401]: Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^402]: RS 831.101
+[^403]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 3038). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3721).
+[^404]: Anciennement art. 89bis. Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 456). Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^405]: Nouvelle teneur selon le ch. II 92 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^406]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^407]: Nouvelle teneur selon le ch. II 92 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^408]: Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^409]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^410]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^411]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 2650).
+[^412]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2116).
+[^413]: Introduit par le ch. I de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^414]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3721).
+[^415]: RS 832.20
+[^416]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^417]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^418]: Introduit par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^419]: Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^420]: Introduits par le ch. I de l’O du 15 juin 1992 (RO 1992 1251). Abrogés par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^421]: Abrogés par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^422]: Anciennement sous Chap. VIII. Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^423]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^424]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^425]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^426]: RS 412.10
+[^427]: RS 412.101
+[^428]: Anciennement sous Chap. VIII. Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3859).
+[^429]: Anciennement sous Chap. VIII. Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 5155).
+[^430]: RS 151.3
+[^431]: RS 837.0
+[^432]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^433]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^434]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^435]: RS 616.1
+[^436]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 561).
+[^437]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^438]: Introduit par le ch. 2 de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^439]: Introduit par le ch. I de l’O du 24 avr. 2002 (RO 2002 1374). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^440]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^441]: Introduit par le ch. I de l’O du 2 juil. 2003 (RO 2003 2181). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^442]: Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^443]: Introduit par le ch. I de l’O du 24 avr. 2002 (RO 2002 1374). Abrogé par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^444]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^445]: RS 616.1
+[^446]: Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1199). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^447]: Abrogée par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^448]: Introduite par le ch. I de l’O du 26 janv. 2011 (RO 2011 561). Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^449]: Introduit par le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 561).
+[^450]: Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1199). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^451]: Introduit par le ch. I de l’O du 2 fév. 2000 (RO 2000 1199). Nouvelle teneur selon le ch. I de l’O du 12 fév. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 383). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^452]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^453]: Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er janv. 2015 (RO 2014 3177).
+[^454]: Abrogé par le ch. I de l’O du 26 janv. 2011, avec effet au 1er janv. 2011 (RO 2011 561).
+[^455]: Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch. I de l’O du 4 déc. 2000, avec effet au 1er janv. 2001 (RO 2001 89).
+[^456]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1199).
+[^457]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1374).
+[^458]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^459]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^460]: Abrogés par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^461]: Nouvelle numérotation selon le ch. II de l’ACF du 15 janv. 1968, en vigueur depuis le 1er janv. 1968 (RO 1968 43).
+[^462]: Abrogé par le ch. I de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+[^463]: Abrogé par le ch. I de l’ACF du 15 janv. 1968, avec effet au 1er janv. 1968 (RO 1968 43).
+[^464]: Abrogé par le ch. I de l’ACF du 15 janv. 1968, avec effet au 1er janv. 1968 (RO 1968 43).
+[^465]: Introduit par le ch. I de l’O du 28 janv. 2004 (RO 2004 743). Nouvelle teneur selon le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^466]: RO 1987 456. Abrogées par le ch. IV 45 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+[^467]: RO 1987 1088. Abrogées par le ch. IV 45 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+[^468]: RO 1992 1251
+[^469]: RO 1993 2925
 [^470]: Cette disp. a une nouvelle teneur.
-[^471]: RO 1996 3133. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^472]: RO 2000 1199. Abrogées par le ch. II de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^473]: RO 2001 89
-[^474]: RS 831.111. Actuellement O concernant l’assurance-vieillesse, survivants et invalidité facultative.
-[^475]: RO 2003 383. Abrogées par le ch. II de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^476]: RO 2003 2181. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^477]: RO 2003 3859
-[^478]: RO 2003 3837
-[^479]: RO 2004 743. Abrogées par le ch. II de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
-[^480]: RO 2007 5155
-[^481]: RS 836.2
-[^482]: RO 2011 5679
-[^483]: RO 2005 3529, 2008 129, 2009 3171
-[^484]: RO 2011 5679
-[^485]: RO 2011 5659
-[^486]: RO 2017 7581
-[^487]: RO 2021 706
-[^488]: RO 2021 338
+[^471]: RO 1995 5518. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^472]: RO 1996 1005. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^473]: RO 1996 2927
+[^474]: Cette disp. a une nouvelle teneur.
+[^475]: Cette disp. a une nouvelle teneur.
+[^476]: RO 1996 3133. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^477]: RO 2000 1199. Abrogées par le ch. II de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^478]: RO 2001 89
+[^479]: RS 831.111. Actuellement O concernant l’assurance-vieillesse, survivants et invalidité facultative.
+[^480]: RO 2003 383. Abrogées par le ch. II de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^481]: RO 2003 2181. Abrogées par le ch. I 17 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^482]: RO 2003 3859
+[^483]: RO 2003 3837
+[^484]: RO 2004 743. Abrogées par le ch. II de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5679).
+[^485]: RO 2007 5155
+[^486]: RS 836.2
+[^487]: RO 2011 5679
+[^488]: RO 2005 3529, 2008 129, 2009 3171
+[^489]: RO 2011 5679
+[^490]: RO 2011 5659
+[^491]: RO 2017 7581
+[^492]: RO 2021 706
+[^493]: RO 2021 338
