@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7242/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,15 +13,13 @@ format: "lexwork"
 
 Reglement betreffend die Kommission für Grundstückerwerb
 
-vom 28.12.1984 (Fassung in Kraft getreten am 01.02.2022)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen (Art. 6 und 7);
+gestützt auf das Mobilitätsgesetz vom 5. November 2021;
 
-gestützt auf das Strassengesetz vom 15. Dezember 1967 (Art. 41);
-
-auf Antrag der Direktion des Innern und der Landwirtschaft,
+auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
 
@@ -68,7 +66,7 @@ beschliesst:
 
 ###### Art. 7 Allgemeine Kompetenzen der Kommission
 
-<sup>1</sup> Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Raumplanungs-und Baugesetz, das Ausführungsgesetz zum Bundesgesetz über die Nationalstrassen und das Strassengesetz, das Reglement über den Wald und den Schutz vor Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die ihr der Staat durch seine Direktionen und Dienststellen überträgt.
+<sup>1</sup> Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Raumplanungs- und Baugesetz, das Mobilitätsgesetz, das Reglement über den Wald und den Schutz vor Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die ihr der Staat durch seine Direktionen und Dienststellen überträgt.
 
 <sup>2</sup> Im Rahmen ihrer Befugnisse:
 
@@ -191,12 +189,15 @@ BL/AGS 1984 f 418 / d 427
 | 04.06.2019 | Art. 15 Abs. 1, e) | geändert | 01.07.2019 | 2019_043 |
 | 14.12.2021 | Art. 2 Abs. 1, d) | geändert | 01.01.2022 | 2021_186 |
 | 18.02.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 20.12.2022 | Ingress | geändert | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 7 Abs. 1 | geändert | 01.01.2023 | 2022_147 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.12.1984 | 01.01.1985 | BL/AGS 1984 f 418 / d 427 |
+| Ingress | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 1 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -215,6 +216,7 @@ BL/AGS 1984 f 418 / d 427
 | Art. 7 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 7 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 7 Abs. 1 | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 8 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 8<sup>bis</sup> | eingefügt | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 10 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |

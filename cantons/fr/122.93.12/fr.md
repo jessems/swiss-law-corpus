@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7242/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,15 +13,13 @@ format: "lexwork"
 
 Règlement concernant la Commission d'acquisition des immeubles
 
-du 28.12.1984 (version entrée en vigueur le 01.02.2022)
+du 28.12.1984 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi d'application du 14 février 1961 de la loi fédérale du 8 mars 1960 sur les routes nationales (art. 6 et 7);
+Vu la loi du 5 novembre 2021 sur la mobilité;
 
-Vu la loi du 15 décembre 1967 sur les routes (art. 41);
-
-Sur la proposition de la Direction de l'intérieur et de l'agriculture,
+Sur la proposition de la Direction de l'aménagement du territoire, de l'environnement et des constructions,
 
 Arrête:
 
@@ -68,7 +66,7 @@ Arrête:
 
 ###### Art. 7 Compétences générales de la Commission
 
-<sup>1</sup> La Commission accomplit les tâches que la loi place dans sa compétence, notamment celles que lui confient la loi sur l'aménagement du territoire et les constructions, la loi d'application de la loi fédérale sur les routes nationales, la loi sur les routes et le règlement sur les forêts et la protection contre les catastrophes naturelles ainsi que celles de même nature que lui confie l'Etat par ses Directions et services.
+<sup>1</sup> La Commission accomplit les tâches que la loi place dans sa compétence, notamment celles que lui confient la loi sur l'aménagement du territoire et les constructions, la loi sur la mobilité et le règlement sur les forêts et la protection contre les catastrophes naturelles ainsi que celles de même nature que lui confie l'Etat par ses Directions et services.
 
 <sup>2</sup> Dans le cadre de ses attributions:
 
@@ -191,12 +189,15 @@ BL/AGS 1984 f 418 / d 427
 | 04.06.2019 | Art. 15 al. 1, e) | modifié | 01.07.2019 | 2019_043 |
 | 14.12.2021 | Art. 2 al. 1, d) | modifié | 01.01.2022 | 2021_186 |
 | 18.02.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 20.12.2022 | Préambule | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 7 al. 1 | modifié | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.12.1984 | 01.01.1985 | BL/AGS 1984 f 418 / d 427 |
+| Préambule | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 1 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 1 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -215,6 +216,7 @@ BL/AGS 1984 f 418 / d 427
 | Art. 7 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 7 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 7 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 7 al. 1 | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 8 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 8<sup>bis</sup> | introduit | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 10 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
