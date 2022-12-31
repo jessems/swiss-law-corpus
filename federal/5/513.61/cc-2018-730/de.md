@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Verordnung vom 21. November 2018 über die Militärische Sicherheit (VMS)"
 short: "VMS"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-730-20190101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärische Sicherheit
 
 (VMS)
 
-vom 21. November 2018 (Stand am 1. Januar 2019)
+vom 21. November 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -150,6 +150,8 @@ Er erfüllt folgende Aufgaben:
 - b. Er koordiniert den damit zusammenhängenden Informationsaustausch innerhalb der Armee und mit den zivilen Behörden.
 - c. Er berät und unterstützt die armeeinternen Stellen im Bereich Eigenschutz.
 
+<sup>3</sup> Er kann zur Erfüllung seiner gesetzlichen Aufgaben im Rahmen von Einsätzen im Ausland mit ausländischen Behörden und Kommandostellen auf bi- und multilateraler Ebene zusammenarbeiten. Regelmässige Kontakte bedürfen einer jährlichen Genehmigung durch den Bundesrat.[^6]
+
 ###### Art. 12 Organisation
 
 Der DPSA setzt sich aus militärischem Personal zusammen.
@@ -162,7 +164,7 @@ Die Generalsekretärin oder der Generalsekretär des VBS und die Chefin oder der
 
 ###### Art. 14 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 14. Dezember 1998<sup>[^6]</sup> über die Militärische Sicherheit wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998<sup>[^7]</sup> über die Militärische Sicherheit wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -173,4 +175,5 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^3]: SR 322.1
 [^4]: SR 235.1
 [^5]: SR 235.1
-[^6]: [AS 1999 887, 2003 5011 Ziff. II 2, 2008 6405 Ziff. III, 2016 1785 Anhang Ziff. 3]
+[^6]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 774).
+[^7]: [AS 1999 887; 2003 5011 Ziff. II 2; 2008 6405 Ziff. III; 2016 1785 Anhang Ziff. 3]
