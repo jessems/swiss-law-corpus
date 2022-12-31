@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.31"
 title: "LOI sur la médiation administrative"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/31faad85-82d6-4661-83b7-1de38ba0f029/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/170.31?id=41f7e62b-fc1c-43cb-9ddd-12acb27571c7"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24218"
 format: "portal-html"
 ---
@@ -129,9 +129,9 @@ décrète
 
 ###### Art. 14 Procédure disciplinaire[^5]
 
-<sup>1</sup> Les articles 32 à 46 de la loi du 12 décembre 1979 d'organisation judiciaire[^4] s'appliquent par analogie au médiateur.
+<sup>1</sup> Les dispositions de la loi sur le Conseil de la magistrature relatives à la surveillance disciplinaire s'appliquent par analogie au médiateur.
 
-<sup>2</sup> L'autorité compétente pour ordonner, d'office ou sur dénonciation, l'ouverture d'une enquête administrative est le Bureau du Grand Conseil ; il consulte au préalable le Conseil d'Etat et le Tribunal cantonal.
+<sup>2</sup> L'autorité compétente en matière disciplinaire est le Bureau du Grand Conseil ; avant d'ordonner, d'office ou sur dénonciation, l'ouverture d'une enquête administrative, il consulte le Conseil d'Etat et le Tribunal cantonal.
 
 ###### Art. 15 Rapport annuel
 
