@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NE"
 number: "821.121.34"
-title: "Arrêté fixant les tarifs de soins de longue durée au sens de l’article 25a LAMal dispensés en établissement médico-social"
+title: "Arrêté fixant les tarifs de soins de longue durée au sens de l’article 25a LAMal, dispensés en établissement médico-social"
 lang: "fr"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/225184/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12544"
 format: "pdf"
 ---
 
 821.121.34
-14
-décembre
-2022
+1er
+février
+2023
 
 Arrêté
 fixant les tarifs de soins de longue durée au sens de
-l’article 25a LAMal dispensés en établissement médicosocial
+l’article 25a LAMal, dispensés en établissement médicosocial
 
 État au
-1er octobre 2022
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -59,14 +59,14 @@ Les tarifs fixés dans l’annexe incluent le financement des éventuels
 dépassements des montants ou quantités maximum définies dans le cadre de
 2
 
-FO 2022 No 50
+FO 2023 No 5
 1) RS 832.10
 2) RS 832.102
 3) RS 832.112.31
-4) RSN 800.1
-5) RSN 832.30
-6) RSN 821.107
-7) RSN 832.35
+4) RS 800.1
+5) RS 832.10
+6) RS 821.107
+7) RS 832.35
 
 1
 
@@ -82,23 +82,19 @@ Abrogation
 
 Art. 3 Le présent arrêté abroge et remplace l’arrêté fixant les tarifs de soins de
 longue durée au sens de l’article 25a LAMal dispensés en établissement
-médico-social, du 20 décembre 20218).
+médico-social, du 14 décembre 2022.
 
 Entrée en vigueur
 et publication
 
-Art. 4 1Le présent arrêté entre en vigueur rétroactivement au 1er octobre 2022
+Art. 4 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier 2023
 et est valable jusqu’au 31 décembre 2023.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-8)
-
 2
-
-FO 2022 N° 51
 
 821.121.34
 
