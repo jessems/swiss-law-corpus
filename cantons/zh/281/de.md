@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185623/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeindevorstände19.
 Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 1
 
@@ -140,7 +140,7 @@ b. über eine berufsspezifische Vorbildung verfügt und
 c. während mehrerer Jahre auf einem Betreibungsamt praktisch tätig
 war.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 3
 
@@ -227,7 +227,7 @@ a. die näheren Voraussetzungen zur Erlangung des Wahlfähigkeitsausweises für 
 insbesondere hinsichtlich Ausbildung, Zulassung, Durchführung
 und Erlass der Fähigkeitsprüfung sowie der Gebühren, und für
 den Entzug des Wahlfähigkeitsausweises,
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 5
 
@@ -310,7 +310,9 @@ nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
 mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 24 Eingefügt durch G vom 9. September 2019 (OS 75, 107; ABl 2017-12-15). In
 Kraft seit 1. April 2020.
-1. 4. 20 - 108
+25 Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss
+mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+1. 1. 23 - 119
 
 7
 
@@ -373,8 +375,9 @@ Schlatt, Wiesendangen
 – Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie
 die Gemeinde Brütten
 – Turbenthal, Zell
-Bezirk Andelfingen22
-– Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
+Bezirk Andelfingen22, 25
+– Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon
+und Volken
 – Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen,
 Marthalen, Rheinau, Trüllikon
 Bezirk Bülach
@@ -386,7 +389,7 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 9
 
