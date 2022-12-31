@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Verordnung des ETH-Rates vom 31. Mai 1995 über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich)"
 lang: "de"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20180901/de/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20180901-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung des ETH-Rates<br>über die Gebühren im Bereich <br>der Eidgenössischen Technischen Hochschulen
 
-(Gebührenverordnung ETH-Bereich)**<sup>[^1]</sup>**
+(Gebührenverordnung ETH-Bereich)<sup>[^1]</sup>
 
-vom 31. Mai 1995 (Stand am 1. September 2018)
+vom 31. Mai 1995 (Stand am 1. Januar 2023)
 
-Der ETH-Rat,*[^2]*
+Der ETH-Rat,[^2]
 
 gestützt auf Artikel 34*d* Absatz 3 des ETH-Gesetzes vom 4. Oktober 1991[^3],[^4]
 
@@ -218,7 +218,7 @@ Die Anstaltsleitungen können von den Gebührenpflichtigen einen Vorschuss verla
 
 # 5. Abschnitt: …
 
-###### Art. 21 und Art. 22[^23]
+###### Art. 21 und 22[^23]
 
 # 6. Abschnitt: Parkplatzgebühren
 
@@ -301,19 +301,19 @@ Anhang
 |  | ETHZ (in CHF) | EPFL (in CHF) |
 |---|---|---|
 | 1.1 Semesterweise zu bezahlendes Schulgeld |  |  |
-| *1.1.1**Studierende*im Bachelor- und Masterstudium | 730 | 730 |
-| *1.1.2**Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
+| *1.1.1* *Studierende*im Bachelor- und Masterstudium | 730 | 730 |
+| *1.1.2* *Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
 | – pro Semesterwochenstunde (ETHZ) | 60 | – |
 | – oder pro Einheit Kreditpunkte (EPFL)(höchstens den entsprechenden Semesterbetrag) | – | 60 |
 | 1.2 Einmaliges Schulgeld |  |  |
-| *1.2.1**Doktorierende* (vor der Doktorprüfung) | 1500 | 1500 |
-| *1.2.2**Masterprogramm der universitären Weiterbi**l**dung* |  |  |
+| *1.2.1* *Doktorierende* (vor der Doktorprüfung) | 1500 | 1500 |
+| *1.2.2* *Masterprogramm der universitären Weiterbildung* |  |  |
 | – Schulgeld (je zur Hälfte im 1. und 2. Semester zu entrichten) | 1460 | 1460 |
 | – Kostenbeitrag individuell je nach Studiengang |  |  |
-| *1.2.3**Weiterbildungszertifikat oder -diplom* |  |  |
+| *1.2.3* *Weiterbildungszertifikat oder -diplom* |  |  |
 | – Schulgeld (im 1. Semester zu entrichten) | 730 | 730 |
 | – Kostenbeitrag individuell je nach Kurs |  |  |
-| *1.2.4**Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 730 | 730 |
+| *1.2.4* *Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 730 | 730 |
 
 ## 1<sup>bis</sup>. Schulgeld im Herbstsemester 2018 und im Frühjahrssemester 2019
 
@@ -321,19 +321,19 @@ Anhang
 |---|---|---|
 | 1. Schulgeld |  |  |
 | 1.1 Semesterweise zu bezahlendes Schulgeld |  |  |
-| *1.1.1**Studierende*im Bachelor- und Masterstudium | 580 | 580 |
-| *1.1.2**Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
+| *1.1.1* *Studierende*im Bachelor- und Masterstudium | 580 | 580 |
+| *1.1.2* *Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
 | – pro Semesterwochenstunde (ETHZ) | 50 | – |
 | – oder pro Einheit Kreditpunkte (EPFL)(höchstens den entsprechenden Semesterbetrag) | – | 50 |
 | 1.2 Einmaliges Schulgeld |  |  |
-| *1.2.1**Doktorierende* (vor der Doktorprüfung) | 1200 | 1200 |
-| *1.2.2**Masterprogramm der universitären Weiterbi**l**dung* |  |  |
+| *1.2.1* *Doktorierende* (vor der Doktorprüfung) | 1200 | 1200 |
+| *1.2.2* *Masterprogramm der universitären Weiterbildung* |  |  |
 | – Schulgeld (je zur Hälfte im 1. und 2. Semester zu entrichten) | 1160 | 1160 |
 | – Kostenbeitrag individuell je nach Studiengang |  |  |
-| *1.2.3**Weiterbildungszertifikat oder -diplom* |  |  |
+| *1.2.3* *Weiterbildungszertifikat oder -diplom* |  |  |
 | – Schulgeld (im 1. Semester zu entrichten) | 580 | 580 |
 | – Kostenbeitrag individuell je nach Kurs |  |  |
-| *1.2.4**Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 580 | 580 |
+| *1.2.4* *Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 580 | 580 |
 
 ## 1<sup>ter</sup>. Schulgeld im Herbstsemester 2019 und im Frühjahrssemester 2020
 
@@ -341,19 +341,19 @@ Anhang
 |---|---|---|
 | 1. Schulgeld |  |  |
 | 1.1 Semesterweise zu bezahlendes Schulgeld |  |  |
-| *1.1.1**Studierende*im Bachelor- und Masterstudium | 660 | 660 |
-| *1.1.2**Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
+| *1.1.1* *Studierende*im Bachelor- und Masterstudium | 660 | 660 |
+| *1.1.2* *Studierende*im Urlaub mit Fächerbelegung, Gaststudierende sowie Hörerinnen und Hörer |  |  |
 | – pro Semesterwochenstunde (ETHZ) | 50 | – |
 | – oder pro Einheit Kreditpunkte (EPFL)(höchstens den entsprechenden Semesterbetrag) | – | 50 |
 | 1.2 Einmaliges Schulgeld |  |  |
-| *1.2.1**Doktorierende* (vor der Doktorprüfung) | 1350 | 1350 |
-| *1.2.2**Masterprogramm der universitären Weiterbildung* |  |  |
+| *1.2.1* *Doktorierende* (vor der Doktorprüfung) | 1350 | 1350 |
+| *1.2.2* *Masterprogramm der universitären Weiterbildung* |  |  |
 | – Schulgeld (je zur Hälfte im 1. und 2. Semester zu entrichten) | 1320 | 1320 |
 | – Kostenbeitrag individuell je nach Studiengang |  |  |
-| *1.2.3**Weiterbildungszertifikat oder -diplom* |  |  |
+| *1.2.3* *Weiterbildungszertifikat oder -diplom* |  |  |
 | – Schulgeld (im 1. Semester zu entrichten) | 660 | 660 |
 | – Kostenbeitrag individuell je nach Kurs |  |  |
-| *1.2.4**Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 660 | 660 |
+| *1.2.4* *Weiterbildungsprogramme gemäss Art. 6 Abs. 2**<sup>bis</sup>* | 660 | 660 |
 
 ## 2. Andere Benutzungs- und Verwaltungsgebühren
 
@@ -369,7 +369,7 @@ Anhang
 | – Doktorierende mit Studienabschluss einer schweizerischen Universität | 50 | 50 |
 | – Doktorierende mit Studienabschluss einer ausländischen Universität | 150 | 150 |
 | – Zuschlag für nicht termingerecht eingereichte Bewerbungen (sofern die Bearbeitung noch möglich ist) | 200 | 150 |
-| *2.2.1a**Anmeldung als Kandidierende für die Aufnahmeprüfung zur Zulassung an eine ETH* |  |  |
+| *2.2.1a* *Anmeldung als Kandidierende für die Aufnahmeprüfung zur Zulassung an eine ETH* |  |  |
 | – Kandidierende mit schweizerischer Vorbildung | – | 50 |
 | – Kandidierende mit ausländischer Vorbildung | – | 150 |
 | *2.2.2* *Aufnahmeprüfung* (diese Gebühren sind vor der Prüfung zu entrichten) |  |  |
@@ -384,7 +384,7 @@ Anhang
 | – Wiederaufnahme nach einer Exmatrikulation | 50 | 50 |
 | – Gesuch um Erlass von Leistungskontrollen (Anrechnung von Kreditpunkten) | 50 | – |
 | – Behandlung von Wiedererwägungsgesuchen | – | 100 |
-| *2.2.5* *Gebühr für die Teilnahme am Eignungstest für das Bachelor-Studium Humanmedizin:* | 200 | – |
+| *2.2.5* *Gebühr für die**Teilnahme**am Eignungstest für das**Bachelor**-Studium Humanmedizin* | 300 | – |
 
 Anhang 2
 

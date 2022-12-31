@@ -4,20 +4,20 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordonnance du Conseil des EPF du 31 mai 1995 sur les taxes perçues dans le domaine des Ecoles polytechniques fédérales (Ordonnance sur les taxes du domaine des EPF)"
 lang: "fr"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20180901/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20180901-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
 414.131.7
 
-Ordonnance du Conseil des EPF<br>sur les taxes perçues dans le domaine des Ecoles polytechniques fédérales
+Ordonnance du Conseil des EPF<br>sur les taxes perçues dans le domaine des Écoles polytechniques fédérales
 
-(Ordonnance sur les taxes du domaine des EPF)**[^1]**
+(Ordonnance sur les taxes du domaine des EPF)[^1]
 
-du 31 mai 1995 (Etat le 1<sup>er</sup> septembre 2018)
+du 31 mai 1995 (État le 1<sup>er</sup> janvier 2023)
 
-Le Conseil des Ecoles polytechniques fédérales,
+Le Conseil des Écoles polytechniques fédérales,
 
 vu l’art. 34*d*, al. 3, de la loi du 4 octobre 1991 sur les EPF[^2],[^3]
 
@@ -51,7 +51,7 @@ La taxe d’étude couvre les prestations nécessaires pour:
 
 Les directions des écoles exonèrent du paiement de la taxe d’étude les étudiants d’autres hautes écoles universitaires suisses lorsqu’ils:
 
-- a. sont soumis à une taxe d’étude régulière dans leur université; et
+- a. sont soumis à une taxe d’étude régulière dans leur université, et
 - b. suivent des cours dans l’une des EPF dans le cadre d’une collaboration institutionnelle.
 
 <sup>6</sup> Pour les formations dispensées en partenariat avec d’autres hautes écoles, les partenaires déterminent à quelle école la taxe d’étude doit être versée. S’il s’agit d’une EPF, la taxe d’étude est réglée par l’al. 1.
@@ -249,7 +249,7 @@ Les critères déterminants à cet égard sont notamment les suivants:
 
 <sup>3</sup> Lors de manifestations spéciales, les surfaces de stationnement peuvent être mises en location contre paiement des taxes.
 
-# Section 7[^28] Echéance, décision concernant la taxe et prescription
+# Section 7[^28] Échéance, décision concernant la taxe et prescription
 
 ###### Art. 25a
 
@@ -279,8 +279,8 @@ Les directions des établissements sont chargées de l’exécution de la prése
 
 Sont abrogées:
 
-- a. l’ordonnance du 12 septembre 1984 sur les taxes d’inscription des auditeurs et des autres utilisateurs des Ecoles polytechniques fédérales[^30];
-- b. l’ordonnance transitoire du 31 mars 1993 sur la taxe d’inscription aux Ecoles polytechniques fédérales[^31].
+- a. l’ordonnance du 12 septembre 1984 sur les taxes d’inscription des auditeurs et des autres utilisateurs des Écoles polytechniques fédérales[^30];
+- b. l’ordonnance transitoire du 31 mars 1993 sur la taxe d’inscription aux Écoles polytechniques fédérales[^31].
 
 ###### Art. 28[^32] Disposition transitoire relative à la modification du 5 juillet 2018
 
@@ -302,19 +302,19 @@ Annexe
 |---|---|---|
 | 1. Taxes d’études |  |  |
 | 1.1 Taxes d’études par semestre |  |  |
-| *1.1.1**Etudiants*en formation de bachelor et de master | 730 | 730 |
-| *1.1.2**Etudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
+| *1.1.1* *Étudiants*en formation de bachelor et de master | 730 | 730 |
+| *1.1.2* *Étudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
 | – par heure de cours hebdomadaire par semestre (EPFZ) | 60 | – |
 | – par unité de crédit ECTS (EPFL)(au maximum montant semestriel correspondant) | – | 60 |
 | 1.2 Taxe d’étude unique |  |  |
-| *1.2.1**Doctorants*(avant l’examen de doctorat) | 1500 | 1500 |
-| *1.2.2**Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
+| *1.2.1* *Doctorants*(avant l’examen de doctorat) | 1500 | 1500 |
+| *1.2.2* *Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
 | – taxe d’étude (payable pour moitié au 1<sup>er</sup> semestre et pour moitié au 2<sup>e</sup> semestre) | 1460 | 1460 |
 | – contribution aux frais variable selon le programme |  |  |
-| *1.2.3**Programme de formation continue: CAS ou DAS* |  |  |
+| *1.2.3* *Programme de formation continue: CAS ou DAS* |  |  |
 | – taxe d’étude (payable au 1<sup>er</sup> semestre) | 730 | 730 |
 | – contribution aux frais variable selon le programme |  |  |
-| *1.2.4**Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 730 | 730 |
+| *1.2.4* *Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 730 | 730 |
 
 ## 1<sup>bis</sup>. Taxes d’études pour la période allant du semestre d’automne 2018 au semestre de printemps 2019
 
@@ -322,19 +322,19 @@ Annexe
 |---|---|---|
 | 1. Taxes d’études |  |  |
 | 1.1 Taxes d’études par semestre |  |  |
-| *1.1.1**Etudiants*en formation de bachelor et de master | 580 | 580 |
-| *1.1.2**Etudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
+| *1.1.1* *Étudiants*en formation de bachelor et de master | 580 | 580 |
+| *1.1.2* *Étudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
 | – par heure de cours hebdomadaire par semestre (EPFZ) | 50 | – |
 | – par unité de crédit ECTS (EPFL)(au maximum montant semestriel correspondant) | – | 50 |
 | 1.2 Taxe d’études unique |  |  |
-| *1.2.1**Doctorants*(avant l’examen de doctorat) | 1200 | 1200 |
-| *1.2.2**Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
+| *1.2.1* *Doctorants*(avant l’examen de doctorat) | 1200 | 1200 |
+| *1.2.2* *Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
 | – taxe d’études (payable pour moitié au 1<sup>er</sup> semestre et pour moitié au 2<sup>e</sup> semestre) | 1160 | 1160 |
 | – contribution aux frais variable selon le programme |  |  |
-| *1.2.3**Programme de formation continue: CAS ou DAS* |  |  |
+| *1.2.3* *Programme de formation continue: CAS ou DAS* |  |  |
 | – taxe d’études (payable au 1<sup>er</sup> semestre) | 580 | 580 |
 | – contribution aux frais variable selon le programme |  |  |
-| *1.2.4**Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 580 | 580 |
+| *1.2.4* *Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 580 | 580 |
 
 ## 1<sup>ter</sup>. Taxes d’études pour la période allant du semestre d’automne 2019 au semestre de printemps 2020
 
@@ -342,19 +342,19 @@ Annexe
 |---|---|---|
 | 1. Taxes d’études |  |  |
 | 1.1 Taxes d’études par semestre |  |  |
-| *1.1.1**Etudiants*en formation de bachelor et de master | 660 | 660 |
-| *1.1.2**Etudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
+| *1.1.1* *Étudiants*en formation de bachelor et de master | 660 | 660 |
+| *1.1.2* *Étudiants*en congé suivant des matières séparées, étudiants hôtes et auditeurs |  |  |
 | – par heure de cours hebdomadaire par semestre (EPFZ) | 50 | – |
 | – par unité de crédit ECTS (EPFL)(au maximum montant semestriel correspondant) | – | 50 |
 | 1.2 Taxe d’étude unique |  |  |
-| *1.2.1**Doctorants*(avant l’examen de doctorat) | 1350 | 1350 |
-| *1.2.2**Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
+| *1.2.1* *Doctorants*(avant l’examen de doctorat) | 1350 | 1350 |
+| *1.2.2* *Programme de formation continue universitaire: MAS, MBA, EM* |  |  |
 | – taxe d’étude (payable pour moitié au 1<sup>er</sup> semestre et pour moitié au 2<sup>e</sup> semestre) | 1320 | 1320 |
 | – contribution aux frais variable selon le programme |  |  |
-| *1.2.3**Programme de formation continue: CAS ou DAS* |  |  |
+| *1.2.3* *Programme de formation continue: CAS ou DAS* |  |  |
 | – taxe d’étude (payable au 1<sup>er</sup> semestre) | 660 | 660 |
 | – contribution aux frais variable selon le programme |  |  |
-| *1.2.4**Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 660 | 660 |
+| *1.2.4* *Programme de formation continue selon l’art. 6, al. 2**<sup>bis</sup>* | 660 | 660 |
 
 ## 2. Autres taxes d’utilisation et d’administration
 
@@ -370,7 +370,7 @@ Annexe
 | – candidats au doctorat (diplômés d’une université suisse) | 50 | 50 |
 | – candidats au doctorat (diplômés d’une université étrangère) | 150 | 150 |
 | – surtaxe pour non-respect du délai d’inscription en 1<sup>re</sup> année (dans la mesure où la demande peut encore être traitée) | 200 | 150 |
-| *2.2.1a**Inscription à une EPF en qualité de candidat à l’examen d’admission;* |  |  |
+| *2.2.1a* *Inscription à une EPF en qualité de candidat à l’examen d’admission;* |  |  |
 | – candidats issus du système de formation suisse | – | 50 |
 | – candidats issus d’un système de formation étranger | – | 150 |
 | *2.2.2* *Examen d’admission* (ces taxes sont payables avant l’examen) |  |  |
@@ -385,7 +385,7 @@ Annexe
 | – réadmission après une exmatriculation | 50 | 50 |
 | – demande de reconnaissance de crédits acquis, en vue d’une libération du contrôle des connaissances | 50 | – |
 | – traitement d’une demande de nouvelle appréciation d’une décision | – | 100 |
-| *2.2.5* *Taxe d’administration pour la participation au test d’aptitudes aux études de bachelor en médecine h**u**maine* | 200 | – |
+| *2.2.5* *Taxe d’administration pour la participation au test**d’aptitudes**aux études de bachelor en médecine humaine* | 300 | – |
 
 Annexe 2
 
