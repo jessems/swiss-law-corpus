@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Verordnung vom 4. September 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten (VCITES)"
 short: "VCITES"
 lang: "de"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220301-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Verkehr mit Tieren und Pflanzen <br>geschützter Arten
 
 (VCITES)
 
-vom 4. September 2013 (Stand am 1. März 2022)
+vom 4. September 2013 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -528,7 +528,7 @@ Kontrollorgane sind:
 
 ###### Art. 42[^53] Fachgremium
 
-<sup>1</sup> Fachgremium nach Artikel 19 BGCITES ist die Eidgenössische Kommission für die Belange des Artenschutzübereinkommens.
+<sup>1</sup> Fachgremium nach Artikel 19 BGCITES ist die Eidgenössische Kommission für die Belange des Artenschutzübereinkommens CITES.[^54]
 
 <sup>2</sup>
 
@@ -546,7 +546,7 @@ Die Kommission zählt höchstens neun Mitglieder und setzt sich zusammen aus Exp
 
 ###### Art. 43 Gebühren
 
-Die Gebühren richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^54].
+Die Gebühren richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^55].
 
 ###### Art. 44 Kosten für Massnahmen nach Beanstandungen
 
@@ -594,7 +594,7 @@ Die Daten im Informationssystem werden erfasst:
 - a. vom BLV;
 - b. vom Eidgenössischen Pflanzenschutzdienst;
 - c. von den mit Vollzugsaufgaben betrauten Organisationen und Personen des privaten oder des öffentlichen Rechts;
-- d. von Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^55] einführen, die wiederausgeführt werden;
+- d. von Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^56] einführen, die wiederausgeführt werden;
 - e. von Personen und Unternehmen, die Gesuche um Wiederausfuhrbewilligungen über das Informationssystem einreichen.
 
 ###### Art. 49 Daten im Zusammenhang mit der Ein- und Durchfuhr
@@ -619,7 +619,7 @@ Das Informationssystem enthält folgende Daten im Zusammenhang mit der Ein- und 
 
 <sup>3</sup> Die mit dem Vollzug des BGCITES betrauten Mitarbeiterinnen und Mitarbeiter des Eidgenössischen Pflanzenschutzdienstes und die mit Vollzugsaufgaben betrauten Organisationen und Personen des privaten oder des öffentlichen Rechts können die Daten nach Absatz 1 Buchstabe b, die sie zur Erfüllung ihrer Aufgaben benötigen, im Abrufverfahren einsehen. Sie können im Zusammenhang mit der Kontrolle von Ein- und Durchfuhrsendungen im Informationssystem Verfügungen erfassen und diese im Abrufverfahren einsehen.
 
-<sup>4</sup> Die Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^56] einführen, die wiederausgeführt werden, können die von ihnen erfassten Daten nach Absatz 1 Buchstabe e im Abrufverfahren einsehen.
+<sup>4</sup> Die Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^57] einführen, die wiederausgeführt werden, können die von ihnen erfassten Daten nach Absatz 1 Buchstabe e im Abrufverfahren einsehen.
 
 ###### Art. 50 Daten im Zusammenhang mit der Aus- und Wiederausfuhr
 
@@ -678,7 +678,7 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 54 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^57] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^58] über den Datenschutz.
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
 
@@ -688,17 +688,17 @@ Für die Berichtigung unrichtiger Daten sorgt, wer diese Daten ins Informationss
 
 ###### Art. 56 Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^58].
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^59].
 
 ###### Art. 57 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^59].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^60].
 
 <sup>2</sup> Die Daten zu erteilten Bewilligungen und zu eingezogenen Exemplaren werden nicht gelöscht. Die Daten zu abgelehnten Gesuchen und zu Verfügungen über Verwaltungsmassnahmen werden nach 30 Jahren gelöscht.
 
 # 8. Kapitel: Strafbestimmung
 
-###### Art. 58[^60]
+###### Art. 58[^61]
 
 Widerhandlungen gegen die Artikel 3 Absatz 1, 7*a* und 30 Absatz 2 sind strafbar nach Artikel 26 Absatz 5 BGCITES.
 
@@ -720,13 +720,13 @@ Anhang
 
 I
 
-Die Artenschutzverordnung vom 18. April 2007[^61] wird aufgehoben.
+Die Artenschutzverordnung vom 18. April 2007[^62] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^62]
+…[^63]
 
 [^1]: SR 453
 [^2]: SR 922.0
@@ -781,12 +781,13 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^51]: Fassung gemäss Anhang 8 Ziff. 1 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
 [^52]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022, in Kraft seit 1. März 2022 (AS 2022 129).
 [^53]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022, in Kraft seit 1. März 2022 (AS 2022 129).
-[^54]: SR 916.472
-[^55]: SR 0.453
+[^54]: Fassung gemäss Ziff. I 3 der V vom 9. Dez. 2022 über die Anpassung von Verordnungen infolge der Überprüfung 2022 der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2023 (AS 2022 842).
+[^55]: SR 916.472
 [^56]: SR 0.453
-[^57]: SR 235.1
-[^58]: SR 172.010.58
-[^59]: SR 152.1
-[^60]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022, in Kraft seit 1. März 2022 (AS 2022 129).
-[^61]: [AS 2007 2661; 2008 4619; 2011 553]
-[^62]: Die Änd. können unter AS 2013 3111 konsultiert werden.
+[^57]: SR 0.453
+[^58]: SR 235.1
+[^59]: SR 172.010.58
+[^60]: SR 152.1
+[^61]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022, in Kraft seit 1. März 2022 (AS 2022 129).
+[^62]: [AS 2007 2661; 2008 4619; 2011 553]
+[^63]: Die Änd. können unter AS 2013 3111 konsultiert werden.
