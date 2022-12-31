@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)"
 short: "EpG"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-de-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung übertragbarer Krankheiten <br>des Mensche
 
 (Epidemiengesetz, EpG)
 
-vom 28. September 2012 (Stand am 1. Juli 2022)
+vom 28. September 2012 (Stand am 1. Januar 2023)
 
 *Die Bundesversammlung der Schweizerischen Eidgenossenschaft,*
 
@@ -647,31 +647,36 @@ Das Informationssystem dient:
 
 <sup>9</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz. Begehren um Auskunft über Personendaten und um Berichtigung sind an das BAG zur richten.
 
-###### Art. 60a[^9] Proximity-Tracing-System für das Coronavirus
+###### Art. 60a[^9] Proximity- und Presence-Tracing-System für das Coronavirus Sars‑CoV‑2
 
-<sup>1</sup> Das BAG betreibt neben dem Informationssystem nach Artikel 60 ein Proximity-Tracing-System für das Coronavirus Sars-CoV-2 (PT-System). Das PT-System zeichnet Annäherungen zwischen Mobiltelefonen von Personen, die am System teilnehmen, auf und benachrichtigt diese, wenn sie potenziell dem Coronavirus ausgesetzt waren.
+<sup>1</sup>
 
-<sup>2</sup> Das PT-System und die mit ihm bearbeiteten Daten dienen dazu, die Personen nach Absatz 1 zu benachrichtigen und Statistiken zum PT-System zu erstellen. Das PT-System und die Daten dürfen nicht zu anderen Zwecken verwendet werden, insbesondere nicht zur Anordnung und Durchsetzung von Massnahmen nach den Artikeln 33–38 durch kantonale Behörden oder zur polizeilichen, strafrechtlichen oder nachrichtendienstlichen Verwertung.
+Das BAG betreibt die folgenden Systeme zur Benachrichtigung von Personen, die potenziell dem Coronavirus Sars-CoV-2 ausgesetzt waren:
 
-<sup>3</sup> Die Teilnahme am PT-System ist für alle Personen freiwillig. Behörden, Unternehmen und Einzelpersonen dürfen keine Person aufgrund ihrer Teilnahme oder Nichtteilnahme am PT-System bevorzugen oder benachteiligen; abweichende Vereinbarungen sind unwirksam.
+- a. ein System, das Annäherungen zwischen Mobiltelefonen von Personen, die am System teilnehmen, aufzeichnet (Proximity-Tracing-System);
+- b. ein System, das Besucherinnen und Besucher von Veranstaltungen und Einrichtungen dazu verwenden können, ihre Anwesenheit ohne Angabe von Personendaten zu erfassen (Presence-Tracing-System).
 
-<sup>4</sup> Eine Person, die durch das PT-System darüber benachrichtigt wurde, dass sie potenziell dem Coronavirus ausgesetzt war, kann gegen Nachweis der Benachrichtigung kostenlos Tests auf Infektion mit dem Coronavirus und auf Antikörper gegen das Coronavirus durchführen lassen.
+<sup>2</sup> Die Systeme und die bearbeiteten Daten dürfen ausschliesslich zur Benachrichtigung von Personen, die potenziell dem Coronavirus Sars-CoV-2 ausgesetzt waren, und zur Erstellung diesbezüglicher Statistiken verwendet werden. Sie dürfen insbesondere nicht zur Anordnung und Durchsetzung von Massnahmen nach den Artikeln 33–38 durch kantonale Behörden oder zur polizeilichen, strafrechtlichen oder nachrichtendienstlichen Verwertung verwendet werden.
+
+<sup>3</sup> Die Teilnahme an den Systemen ist für alle Personen freiwillig. Behörden, Unternehmen und Einzelpersonen dürfen keine Person aufgrund ihrer Teilnahme oder Nichtteilnahme bevorzugen oder benachteiligen; abweichende Vereinbarungen sind unwirksam.
+
+<sup>4</sup> Eine Person, die von einem der Systeme darüber benachrichtigt wurde, dass sie potenziell dem Coronavirus Sars-CoV-2 ausgesetzt war, kann gegen Nachweis der Benachrichtigung kostenlos Tests auf Infektion mit dem Coronavirus durchführen lassen.
 
 <sup>5</sup>
 
-Das PT-System ist nach folgenden Grundsätzen ausgestaltet:
+Die Systeme sind nach folgenden Grundsätzen ausgestaltet:
 
-- a. Bei der Datenbearbeitung sind alle angemessenen technischen und organisatorischen Massnahmen zu treffen, um zu verhindern, dass die teilnehmenden Personen bestimmbar sind.
+- a. Bei der Datenbearbeitung werden alle angemessenen technischen und organisatorischen Massnahmen getroffen, um zu verhindern, dass die teilnehmenden Personen bestimmbar sind.
 - b. Die Daten werden so weit wie möglich auf dezentralen Komponenten, die von den teilnehmenden Personen auf ihren Mobiltelefonen installiert werden, bearbeitet. Insbesondere dürfen Daten, die auf dem Mobiltelefon einer teilnehmenden Person über andere Personen erfasst werden, ausschliesslich auf diesem Mobiltelefon bearbeitet und gespeichert werden.
-- c. Es werden nur Daten beschafft oder in anderer Art und Weise bearbeitet, die zur Bestimmung der Distanz und der Zeit der Annäherungen und zur Ausgabe der Benachrichtigungen erforderlich sind, nicht aber Standortdaten.
+- c. Durch das Proximity-Tracing-System werden nur Daten beschafft oder bearbeitet, die zur Bestimmung der Distanz und der Zeit der Annäherungen und zur Ausgabe der Benachrichtigungen erforderlich sind; es werden insbesondere keine Standortdaten erfasst.
 - d. Die Daten werden vernichtet, sobald sie für die Benachrichtigung nicht mehr erforderlich sind.
-- e. Der Quellcode und die technischen Spezifikationen aller Komponenten des PT-Systems sind öffentlich. Die maschinenlesbaren Programme müssen nachweislich aus diesem Quellcode erstellt worden sein.
+- e. Der Quellcode und die technischen Spezifikationen aller Komponenten der Systeme sind öffentlich; die maschinenlesbaren Programme müssen nachweislich aus diesem Quellcode erstellt worden sein.
 
 <sup>6</sup> Die Bundesgesetzgebung über den Datenschutz ist anwendbar.
 
-<sup>7</sup> Der Bundesrat regelt die Einzelheiten der Organisation und des Betriebs des <br>PT-Systems sowie der Bearbeitung der Daten.
+<sup>7</sup> Der Bundesrat regelt die Einzelheiten der Organisation und des Betriebs der Systeme sowie der Bearbeitung der Daten.
 
-<sup>8</sup> Der Bundesrat sieht die Einstellung des PT-Systems, namentlich die Deaktivierung oder Deinstallation aller auf den Mobiltelefonen installierten Komponenten vor, sobald das PT-System zur Bewältigung der durch das Coronavirus verursachten Epidemie nicht mehr erforderlich ist oder sich als ungenügend wirksam erweist.
+<sup>8</sup> Er sieht die Einstellung der Systeme vor, namentlich die Deaktivierung oder Deinstallation aller auf den Mobiltelefonen installierten Komponenten, sobald die Systeme zur Bewältigung der durch das Coronavirus Sars-CoV-2 verursachten Epidemie nicht mehr erforderlich sind oder sich als ungenügend wirksam erweisen.
 
 ###### Art. 61 Statistische Angaben
 
@@ -701,9 +706,9 @@ Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, so könne
 - c. die Bekanntgabe im Einzelfall für die Wahrung der öffentlichen Gesundheit unerlässlich ist; oder
 - d. die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen.
 
-###### Art. 62a[^10] Verbindung des PT-Systems mit ausländischen Systemen
+###### Art. 62a[^10] Verbindung des Proximity- und des Presence-Tracing-Systems mit ausländischen Systemen
 
-Das PT-System nach Artikel 60*a* kann mit entsprechenden ausländischen Systemen verbunden werden, wenn ein angemessener Schutz der Persönlichkeit im betreffenden Staat gewährleistet wird, durch:
+Das Proximity- und das Presence-Tracing-System nach Artikel 60*a* können mit entsprechenden ausländischen Systemen verbunden werden, wenn ein angemessener Schutz der Persönlichkeit im betreffenden Staat gewährleistet wird, durch:
 
 - a. die Gesetzgebung; oder
 - b. hinreichende Garantien, insbesondere durch Vertrag.
@@ -862,7 +867,7 @@ Der Bundesrat kann völkerrechtliche Vereinbarungen abschliessen über:
 - c. die sofortige Benachrichtigung, wenn die Gefahr droht, dass übertragbare Krankheiten die Landesgrenze überschreiten;
 - d. die Harmonisierung der Massnahmen zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten;
 - e. den Leichentransport über die Landesgrenze hinweg;
-- f.[^15] die Verbindung des PT-Systems nach Artikel 60*a* mit entsprechenden ausländischen Systemen.
+- f.[^15] die Verbindung des Proximity‑ und des Presence‑Tracing-Systems nach Artikel 60*a* mit entsprechenden ausländischen Systemen.
 
 <sup>2</sup> Die zuständigen Bundesstellen arbeiten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen zusammen.
 
@@ -906,7 +911,7 @@ Mit Busse wird bestraft, wer vorsätzlich:
 - k. die Vorschriften über die Ein- oder Ausreise verletzt (Art. 41);
 - l. Mitwirkungspflichten verletzt (Art. 43, 47 Abs. 2 und 48 Abs. 2);
 - m. die Vorschriften über den Transport sowie die Ein-, Aus- und Durchfuhr von Waren verletzt (Art. 45);
-- n.[^18] eine von ihr oder ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person verweigert, weil diese am PT-System nicht teilnimmt (Art. 60*a*Abs. 3).
+- n.[^18] eine von ihr oder ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person verweigert, weil diese nicht am Proximity‑ oder am Presence-Tracing-System teilnimmt (Art. 60*a* Abs. 3).
 
 <sup>2</sup> Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis zu 5000 Franken bestraft.
 
@@ -929,7 +934,7 @@ Folgende Bundesgesetze werden aufgehoben:
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^22]
+…[^22]
 
 ###### Art. 87 Übergangsbestimmungen
 
@@ -955,16 +960,16 @@ Inkrafttreten: 1. Januar 2016[^24]
 [^6]: SR 0.818.103
 [^7]: SR 531
 [^8]: SR 235.1
-[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
-[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
+[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
 [^11]: SR 220
 [^12]: SR 832.10
 [^13]: SR 832.20
 [^14]: SR 833.1
-[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
 [^16]: SR 0.818.103
 [^17]: SR 311.0
-[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
 [^19]: SR 313.0
 [^20]: [AS 1974 1071; 1985 1992 Ziff. I 2; 1991 362 Ziff. II 405; 1997 1155 Anhang Ziff. 5; 2000 1891 Ziff. III 2; 2001 2790 Anhang Ziff. 6; 2003 4803 Anhang Ziff. 7; 2004 4763 Anhang Ziff. II 3; 2005 2293; 2006 2197 Anhang Ziff. 95 4137; 2008 3437 Ziff. II 34; 2012 7281]
 [^21]: [BS 4 363; AS 1964 965 Ziff. IV Bst. a; 1974 1071 Art. 37; 1985 1992 Ziff. I 3; 1991 362 Ziff. II 406; 2006 2197 Anhang Ziff. 96]
