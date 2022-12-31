@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.112"
 title: "Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/210878/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12518"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ betreffend das Parkieren von Motorfahrzeugen auf
 kantonseigenen oder vom Kanton gemieteten
 Liegenschaften
 (Parkplatzreglement)
-vom 21. Juli 1997 (Stand 1. Januar 2010)
+vom 21. Juli 1997 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 Abs. 2 Ziff. 10 der Kantonsverfassung, Art. 65 Abs. 3
@@ -36,38 +36,35 @@ Begriffe
 Parkieren im Sinne dieses Reglements ist das Abstellen eines Fahrzeuges oder Anhängers irgendwelcher Art, das nicht bloss dem Einund Aussteigenlassen von Personen oder dem Güterumschlag dient.
 1
 
-Öffentliche Parkflächen im Sinne dieses Reglements sind jene Flächen
-im Freien oder in Gebäuden, die vom Kanton entschädigungslos oder
-gegen Gebühren zum Parkieren vorgesehen und durch bauliche oder
-andere Massnahmen als Parkflächen gekennzeichnet sind.
+Öffentliche Parkierungsflächen im Sinne dieses Reglements sind jene
+Flächen im Freien oder in Gebäuden, die vom Kanton entschädigungslos oder gegen Gebühren zum Parkieren vorgesehen und durch bauliche oder andere Massnahmen als Parkierungsflächen gekennzeichnet
+sind. *
 2
 
 § 3*
+
+Geltungsbereich
+1. Parkierungsflächen des Kantons *
+
 1
 
-Parkflächen des Kantons
-
-Dieses Reglement gilt für folgende Parkflächen:
-
-Parkplätze A:
-1.
-Robert-Durrer-Strasse 4a, Stans (Heilpädagogische Schule)
-2.
-Robert-Durrer-Strasse 4b, Stans (Heilpädagogische Werkstätte)
-2
+Dieses Reglement gilt für folgende Parkierungsflächen: *
 
 1)
-2)
 
 NG 622.1
 NG 651.11 (heute Art. 15 Abs. 3 Kantonales Strassenverkehrsgesetz; NG 651.1)
+
+2)
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 651.112
-3. * …
+Parkplätze A:
+1. * Buochserstrasse 9a, Stans (Heilpädagogische Schule und Werkstätte)
+2.–3. * …
 4.
 Sportplatz Winkelriedhostatt, Stans
 5.
@@ -82,8 +79,10 @@ Kreuzstrasse 4, Oberdorf (Gefängnis)
 10. Kreuzstrasse 6, Stans (Strasseninspektorat)
 11. Zeughaus Wil, Oberdorf
 12. Landsgemeindeplatz Wil, Oberdorf
-13. Mehrzweckhalle Wil, Oberdorf (Aawasserdamm)
-14.–15. * …
+13.–15. * …
+16. * Wiler Allmend, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
+2
+
 Parkplätze B:
 1.
 Bahnhofstrasse, Stansstad (Bahnhofparkplatz)
@@ -91,31 +90,72 @@ Bahnhofstrasse, Stansstad (Bahnhofparkplatz)
 3. * Neuseeland, Beckenried (bergseits Kantonsstrasse)
 3
 
-Parkplätze C:
-1.
-Bahnhof Stansstad (6 Felder nordwestlich des Bahnhofes)
 4
 
+…*
+
 Parkplätze D: *
-1.
-Stansstaderstrasse 54, Stans (Kantonalbank, Sachversicherung,
-Ausgleichskasse, Staatsarchiv)
+1. * Stansstaderstrasse 54, Stans (Kantonalbank, Staatsarchiv)
 5
 
 Parkplätze E: *
-1.
-Rathausplatz 1 + 9, Stans
+1. * Rathausplatz 1 Ost und West, Stans
 2.
 Dorfplatz 2, Stans (Regierungsgebäude)
 3. * Engelbergstrasse 34, Stans
+4. * Marktgasse 3, Stans (Zivilstandsamt)
+5. * Marktgasse 4, Stans (Gericht)
 6
+
+Parkplätze F: *
+1.
+Tiefgarage Logistikgebäude, Kantonsstrasse 5, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
+7
+
+§ 3a *
+
+2. Ausnahmen
+
+Das Amt kann einzelne Parkplätze durch gelbe Markierung von der
+Nutzung durch die Öffentlichkeit ausnehmen.
+1
+
+2
+
+651.112
+Das Parkieren auf den Parkplätzen F ist von Montag bis Freitag von
+07.00 Uhr bis 18.00 Uhr nicht gestattet. Das Parkieren ist ausserhalb
+dieser Zeiten ebenfalls nicht gestattet, wenn die Parkierungsfläche
+durch die Waffenplatzverwaltung beansprucht und entsprechend gekennzeichnet wird.
+2
+
+Bei folgenden Parkierungsflächen überträgt der Kanton die Bewirtschaftung und die Regelung des Parkierens mittels Vereinbarung an
+Dritte:
+1.
+Rütenen, Beckenried
+2.
+Freizeitanlage Neuseeland, Buochs
+3.
+Niederbauen Talstation, Emmetten
+4.
+Bootshafen, Hergiswil
+5.
+Aawasserstrasse 12, Oberdorf (Zentrum Bevölkerungsschutz)
+6.
+Bahnhofparking, Stans
+7.
+Mürgstrasse 12, Stans
+8.
+Kehrsitenstrasse, Stansstad (Strandbad / Tennisplatz)
+9.
+General-Guisan-Quai, Stansstad
+3
 
 § 4
 
 Personal des Kantons
 
-Die Benützung von Parkflächen durch das Personal des Kantons wird
-im Parkplatzbenützungsreglement3) festgelegt.
+Für das Personal des Kantons gilt die Parkplatzbenützungsverordnung3). *
 1
 
 § 5
@@ -130,32 +170,32 @@ den Parkuhren vermerkten Bestimmungen.
 Die Parkuhrenzonen sind mit Zentralparkuhren oder mit Sammelparkuhren ausgerüstet.
 2
 
-3)
-
-2
-
-Heute: Parkplatzbenützungsverordnung; NG 165.115
-
-651.112
 § 6
 
 Gebühren
 1. Grundsatz
 
-Die Gebühren haben den Betrieb und den Unterhalt der Parkuhren sowie den baulichen Unterhalt der Parkflächen zu decken. Im übrigen ist
-ein Beitrag an die Erstellungskosten anzustreben.
+Die Gebühren haben den Betrieb und den Unterhalt der Parkuhren sowie den baulichen Unterhalt der Parkierungsflächen zu decken sowie
+einen Beitrag an die Erstellungskosten der Parkierungsflächen zu leisten. *
 1
 
 Es besteht kein Anspruch auf Rückerstattung von Gebühren für nicht
 ausgenützte Parkzeit.
 2
 
+3)
+
+NG 165.115
+
+3
+
+651.112
 § 7*
 
 2. Höhe der Gebühren
 
-Die Gebühren betragen:
-1. * für Parkplätze A:
+Die Gebühren betragen für: *
+1. * die Parkplätze A:
 a)
 30 Minuten:
 b)
@@ -166,8 +206,7 @@ d)
 bis 120 Minuten:
 e)
 jede weitere Stunde:
-2.
-für Parkplätze B:
+2. * die Parkplätze B:
 a)
 60 Minuten:
 b)
@@ -180,16 +219,13 @@ e)
 9 Stunden:
 f)
 12 bis 24 Stunden (maximal 24 Stunden):
-3.
-für Parkplätze C:
-a)
-Maximalparkzeit 30 Minuten:
-4. * für Parkplätze D:
+3. * …
+4. * die Parkplätze D:
 a)
 90 Minuten:
 b)
 jede weitere Stunde:
-5. * für Parkplätze E:
+5. * die Parkplätze E:
 a)
 bis 30 Minuten:
 b)
@@ -212,7 +248,6 @@ Fr. 4.–
 Fr. 5.–
 Fr. 6.–
 gratis
-gratis
 Fr. –.50
 gratis
 Fr. 1.–
@@ -228,32 +263,54 @@ Das Parkieren auf den Parkplätzen D ist in der Zeit von 19.00 Uhr bis
 07.00 Uhr (Montag bis Samstag) beziehungsweise an Sonn- und Feiertagen gebührenfrei. *
 3
 
-3
+Die Gebühren betragen für die Parkplätze F: *
+1.
+am Samstag und Sonntag von 7.00 bis 18.00 Uhr (Normaltarif):
+a)
+bis 30 Minuten: gratis
+b)
+bis 60 Minuten: Fr. 1.c)
+bis 90 Minuten: Fr. 2.d)
+bis 120 Minuten: Fr. 3.e)
+jede weitere Stunde: Fr. 1.2.
+täglich von 18.00 bis 07.00 Uhr (Nachttarif):
+a)
+bis 60 Minuten: Fr. 0.50
+b)
+bis 90 Minuten: Fr. 1.4
+
+4
 
 651.112
+
+3.
+4.
+
+c)
+bis 120 Minuten: Fr. 1.50
+d)
+jede weitere Stunde: Fr. 0.50
+Pauschale für 24 Stunden: Fr. 12.bei Ticketverlust: Fr. 30.-
+
 § 8
 
-3. Dauerbenützung
+Dauerparkieren *
 
-Die Liegenschaftsverwaltung des Kantons kann für die Parkplätze
-Parkplatzvignetten abgeben. Die Vignette berechtigt die Fahrzeughalterin oder den Fahrzeughalter, das Fahrzeug auf einem bestimmten Parkplatz abzustellen; ein Anspruch auf ein Parkfeld besteht nicht.
-1
-
-Die Gebühr für ein längerzeitiges Parkieren beträgt Fr. 30.– bis
-Fr. 80.– je Monat.
-2
-
-§ 9
-
-4. Dauervermietung
-
-Die Liegenschaftsverwaltung des Kantons kann einzelne Parkfelder
-längerfristig vermieten und einen entsprechenden Mietvertrag abschliessen. Die Beschriftung der Parkfelder hat im Einverständnis mit der Liegenschaftsverwaltung durch die Mieterin oder den Mieter zu erfolgen.
+In begründeten Fällen kann das Amt einzelne Parkplätze in der Regel
+für mindestens einen Monat gegen eine Benutzungsgebühr zur Verfügung stellen. *
 1
 
 2
 
-Die Miete beträgt Fr. 40.– bis Fr. 100.– je Monat.
+Das Amt stellt eine Bewilligung aus. Ein Anspruch besteht nicht. *
+
+Die Gebühr für das Parkieren eines Fahrzeuges beträgt Fr. 40.- bis Fr.
+100.- je Monat. *
+3
+
+§ 9*
+
+…
 
 § 10
 
@@ -266,12 +323,12 @@ Für Schäden an parkierten Fahrzeugen haftet der Kanton nur im Rahmen seiner Ha
 
 Vollzug durch Dritte
 
-Der Regierungsrat kann die Beschaffung und den Unterhalt der Infrastruktur sowie die Abgabe von Vignetten vertraglich an Dritte übertragen.
+Das Amt kann die Beschaffung und den Unterhalt der Infrastruktur vertraglich an Dritte übertragen. *
 1
 
-Die Entschädigung für Dritte darf die Gebühreneinnahmen für die
-betreffenden Parkplätze nicht überschreiten.
 2
+
+…*
 
 § 11
 1
@@ -284,10 +341,9 @@ Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
 2
 
-4
+5
 
 651.112
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -479,10 +535,322 @@ geändert
 
 A 2010, 14
 
-5
+18.10.2022
+
+01.01.2023
+
+§ 2 Abs. 2
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§3
+
+Titel geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 1
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 2, 1.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 2, 2.
+
+aufgehoben
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 2, 13.
+
+aufgehoben
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 2, 16.
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 4
+
+aufgehoben
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 5, 1.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 6, 1.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 6, 4.
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 6, 5.
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3 Abs. 7
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 3a
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 4 Abs. 1
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 6 Abs. 1
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 1
+
+geändert
+
+2022-028
+
+6
 
 651.112
+Beschluss
 
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 1, 1.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 1, 2.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 1, 3.
+
+aufgehoben
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 1, 4.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 1, 5.
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 7 Abs. 4
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§8
+
+Titel geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 8 Abs. 1
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 8 Abs. 2
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 8 Abs. 3
+
+eingefügt
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§9
+
+aufgehoben
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 10a Abs. 1
+
+geändert
+
+2022-028
+
+18.10.2022
+
+01.01.2023
+
+§ 10a Abs. 2
+
+aufgehoben
+
+2022-028
+
+7
+
+651.112
 Änderungstabelle - Nach Artikel
 Element
 
@@ -504,6 +872,16 @@ Erstfassung
 
 A 1997, 1177
 
+§ 2 Abs. 2
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
 §3
 
 07.04.1998
@@ -513,6 +891,46 @@ A 1997, 1177
 totalrevidiert
 
 A 1998, 660
+
+§3
+
+18.10.2022
+
+01.01.2023
+
+Titel geändert
+
+2022-028
+
+§ 3 Abs. 1
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 3 Abs. 2, 1.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 3 Abs. 2, 2.
+
+18.10.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-028
 
 § 3 Abs. 2, 3.
 
@@ -534,6 +952,16 @@ aufgehoben
 
 A 1999, 413
 
+§ 3 Abs. 2, 13.
+
+18.10.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-028
+
 § 3 Abs. 2, 14.
 
 23.03.1999
@@ -553,6 +981,16 @@ A 1999, 413
 aufgehoben
 
 A 1999, 413
+
+§ 3 Abs. 2, 16.
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
 
 § 3 Abs. 3, 2.
 
@@ -574,6 +1012,16 @@ geändert
 
 A 1999, 413
 
+§ 3 Abs. 4
+
+18.10.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-028
+
 § 3 Abs. 5
 
 28.04.1998
@@ -583,6 +1031,16 @@ A 1999, 413
 geändert
 
 A 1998, 749
+
+§ 3 Abs. 5, 1.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
 
 § 3 Abs. 6
 
@@ -594,6 +1052,16 @@ geändert
 
 A 1999, 413
 
+§ 3 Abs. 6, 1.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
 § 3 Abs. 6, 3.
 
 22.12.2009
@@ -603,6 +1071,66 @@ A 1999, 413
 geändert
 
 A 2010, 14
+
+§ 3 Abs. 6, 4.
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
+
+§ 3 Abs. 6, 5.
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
+
+§ 3 Abs. 7
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
+
+§ 3a
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
+
+§ 4 Abs. 1
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 6 Abs. 1
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
 
 §7
 
@@ -614,6 +1142,16 @@ totalrevidiert
 
 A 1998, 660
 
+§ 7 Abs. 1
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
 § 7 Abs. 1, 1.
 
 23.03.1999
@@ -623,6 +1161,36 @@ A 1998, 660
 geändert
 
 A 1999, 413
+
+§ 7 Abs. 1, 1.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 7 Abs. 1, 2.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 7 Abs. 1, 3.
+
+18.10.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-028
 
 § 7 Abs. 1, 4.
 
@@ -634,6 +1202,29 @@ geändert
 
 A 1998, 749
 
+§ 7 Abs. 1, 4.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+8
+
+651.112
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 7 Abs. 1, 5.
 
 22.12.2009
@@ -643,6 +1234,16 @@ A 1998, 749
 geändert
 
 A 2010, 14
+
+§ 7 Abs. 1, 5.
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
 
 § 7 Abs. 2
 
@@ -664,6 +1265,66 @@ geändert
 
 A 1998, 749
 
+§ 7 Abs. 4
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
+
+§8
+
+18.10.2022
+
+01.01.2023
+
+Titel geändert
+
+2022-028
+
+§ 8 Abs. 1
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 8 Abs. 2
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 8 Abs. 3
+
+18.10.2022
+
+01.01.2023
+
+eingefügt
+
+2022-028
+
+§9
+
+18.10.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-028
+
 § 10a
 
 07.04.1998
@@ -674,4 +1335,24 @@ eingefügt
 
 A 1998, 660
 
-6
+§ 10a Abs. 1
+
+18.10.2022
+
+01.01.2023
+
+geändert
+
+2022-028
+
+§ 10a Abs. 2
+
+18.10.2022
+
+01.01.2023
+
+aufgehoben
+
+2022-028
+
+9
