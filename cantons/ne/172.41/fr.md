@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214823/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le fonds d'aide aux communes (LFAC)
 
 Etat au
-1er janvier 2022
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
@@ -203,18 +203,36 @@ Art. 10 Il peut être tenu compte, en pondération du coefficient d'impôt, d'au
 recettes fiscales de la commune.
 
 Aide au
-fonctionnement
-extraordinaire
-
 Art. 10a5) 1Durant une période transitoire s’étendant entre 2020 et 2023, les
+fonctionnement
 communes que la réforme du volet des charges de la péréquation financière
+extraordinaire
 intercommunale mettrait en graves difficultés financières pourront bénéficier
+1. charges de la
 d’une aide de fonctionnement extraordinaire.
-Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les
+péréquation
+financière
+2
+intercommunale Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les
+
 communes dont le coefficient d'impôt atteint au moins le niveau fixé par le
 règlement d'exécution de la présente loi pour les aides d’investissement.
+2. correction de la
+progression à
+froid
+
+Art. 10b6) 1Durant une période transitoire s’étendant entre 2023 et 2024, les
+communes dont le produit de la taxation du revenu des personnes physiques
+2023 et 2024 est inférieur à celui de 2022 du fait de la correction de la
+progression à froid effectuée au 1er janvier 2023 et d’une compensation
+insuffisante du fait de l’évolution du produit de l’impôt sur les personnes morales
+pour les mêmes périodes pourront bénéficier d’une aide de fonctionnement
+extraordinaire.
 2
 
+Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les
+communes dont le coefficient d'impôt atteint au moins le coefficient d'impôt
+moyen pondéré de l'ensemble des communes.
 Réglementation
 d'application
 
@@ -225,8 +243,21 @@ Abrogation
 
 Art. 12 La loi concernant la création et l'utilisation du fonds de compensation
 destiné à venir en aide aux communes dont la situation financière est difficile,
-du 20 mars 19516), est abrogée.
+du 20 mars 19517), est abrogée.
 
+5)
+
+6)
+7)
+
+Introduit par A du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020 et modifié par
+L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1er janvier 2023
+Introduit par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023
+RLN II 283
+
+3
+
+172.41
 Référendum et
 entrée en vigueur
 
@@ -244,34 +275,23 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 janvier 2002.
 L'entrée en vigueur est immédiate.
 
-Disposition transitoire à la modification du 6 décembre 20167)
-
-5)
-6)
-7)
-
-Introduit par A du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020
-RLN II 283
-FO 2016 N° 51
-
-3
-
-172.41
+Disposition transitoire à la modification du 6 décembre 20168)
 Pour l'année 2016, le Conseil d'Etat est exceptionnellement autorisé à prélever
 du fonds d'aide aux communes un montant de 1,3 millions de francs destiné à
 diminuer la part due par les communes au titre de l'article 29, alinéa 1 de la loi
-sur les transports publics (LTP), du 1er octobre 19968).
+sur les transports publics (LTP), du 1er octobre 19969).
 
-Disposition transitoire à la modification du 27 mars 20199)
+Disposition transitoire à la modification du 27 mars 201910)
 Pour les années 2020 à 2023, le fonds est mis à contribution pour le financement
 de l’allocation temporaire répartie entre les communes au prorata de la
 population et en fonction de l’altitude à laquelle cette dernière réside.
 
 8)
+
+FO 2016 N° 51
+RSN 765.1
+10) FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier
+2022
 9)
 
 4
-
-RSN 765.1
-FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier
-2022
