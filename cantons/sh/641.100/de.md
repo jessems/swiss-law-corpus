@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214538/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -37,9 +37,10 @@ d) eine Grundstückgewinnsteuer von den natürlichen und gewissen
 juristischen Personen.
 
 Art. 3
-1 Die nach den gesetzlichen Steuersätzen berechnete Steuer von Steuerfuss
+Die nach den gesetzlichen Steuersätzen berechnete Steuer von Steuerfuss
 Einkommen, Grundstückgewinn, Vermögen, Gewinn und Kapital sowie die Minimal- und Mindeststeuer ist die einfache Kantonssteuer
 zu 100 %.
+1
 
 Amtsblatt 2000, S. 1243.
 Schaffhauser Rechtsbuch 1997
@@ -572,7 +573,7 @@ gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. Abs. 4 bleib
 Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Abs. 3 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven. 44)
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 13
 
@@ -598,19 +599,19 @@ Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen
 nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und
 der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft
 vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen. 44)
+8 Abs. 3 gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach Art. 653s ff. des Obligationenrechts geleistet werden,
+nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses
+Kapitalbands übersteigen. 63)
 5
 
 Art. 22a 16)
+1
 Als Ertrag aus beweglichem Vermögen im Sinne von Art. 22 Abs.
 1 lit d gilt auch: 45)
 a) der Erlös aus dem Verkauf einer Beteiligung von mindestens
 20 % am Grund- oder Stammkapital einer Kapitalgesellschaft
 oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits
 vorhanden und handelsrechtlich ausschüttungsfähig war; dies
-gilt sinngemäss auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 % verkauft werden;
-ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls
-im Verfahren nach Art. 169 nachträglich besteuert;
-1
 
 14
 
@@ -620,9 +621,10 @@ Gesetz über die direkten Steuern
 
 641.100
 
-b)
-
-der Erlös aus der Übertragung einer Beteiligung am Grundoder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an
+gilt sinngemäss auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 % verkauft werden;
+ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls
+im Verfahren nach Art. 169 nachträglich besteuert;
+b) der Erlös aus der Übertragung einer Beteiligung am Grundoder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an
 welcher der Veräusserer oder Einbringer nach der Übertragung
 zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die
 gesamthaft erhaltene Gegenleistung die Summe aus dem
@@ -647,18 +649,20 @@ d) Einkünfte aus der Gewinnung von Kies, Sand und anderen Bestandteilen des Bod
 ist unter Berücksichtigung der Verhältnisse an vergleichbarer Wohnlage, der tatsächlichen Nutzung sowie der Förderung des selbstgenutzten Wohneigentums so festzusetzen, dass er unter Vorbehalt
 des Bundesrechts höchstens 70 % der Marktmiete beträgt. Der Kantonsrat 2) regelt in einem Dekret die Grundsätze über das Verfahren
 und die Festlegung des Eigenmietwertes.
-3 Der Mietwert von Liegenschaften, die steuerpflichtige Personen an
-ihrem Wohnsitz dauernd selbst bewohnen, wird auf Antrag angemessen herabgesetzt, wenn er in einem offensichtlichen Missverhältnis zu ihren Einkünften und ihrem Vermögen steht; der Regierungsrat regelt die Einzelheiten. 34)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 15
 
 641.100
 
 Gesetz über die direkten Steuern
+Der Mietwert von Liegenschaften, die steuerpflichtige Personen an
+ihrem Wohnsitz dauernd selbst bewohnen, wird auf Antrag angemessen herabgesetzt, wenn er in einem offensichtlichen Missverhältnis zu ihren Einkünften und ihrem Vermögen steht; der Regierungsrat regelt die Einzelheiten. 34)
+
+3
 
 6. Einkünfte aus Vorsorge
 Art. 24
@@ -684,13 +688,6 @@ e) … 49)
 f) periodische Unterhaltsbeiträge, die Steuerpflichtige bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhalten,
 sowie periodische Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
 
-II. Steuerfreie Einkünfte
-Art. 26
-Steuerfrei sind
-a) Erlöse aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
-b) Kapitalgewinne auf beweglichem Privatvermögen;
-c) Vermögenszuwachs infolge Erbschaft, Vermächtnis, Schenkung
-oder güterrechtlicher Auseinandersetzung; vorbehalten sind in
 16
 
 Schaffhauser Rechtsbuch 1997
@@ -699,6 +696,13 @@ Gesetz über die direkten Steuern
 
 641.100
 
+II. Steuerfreie Einkünfte
+Art. 26
+Steuerfrei sind
+a) Erlöse aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
+b) Kapitalgewinne auf beweglichem Privatvermögen;
+c) Vermögenszuwachs infolge Erbschaft, Vermächtnis, Schenkung
+oder güterrechtlicher Auseinandersetzung; vorbehalten sind in
 all diesen Fällen die Bestimmungen des Erbschafts- und Schenkungssteuergesetzes;
 d) Zahlungen aus rückkaufsfähigen privaten Kapitalversicherungen, Art. 22 Abs. 1 lit. a bleibt vorbehalten; 2)
 e) ... 4)
@@ -723,6 +727,15 @@ Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspe
 Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche
 die Feuerwehr freiwillig erbringt; 35)
 n) die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 lit. d und e BGS
+Schaffhauser Rechtsbuch 1997
+
+1/2023
+
+17
+
+641.100
+
+Gesetz über die direkten Steuern
 diesem nicht unterstehen, sofern die Grenze von 1‘000 Franken
 nicht überschritten wird; 50)
 o) die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus
@@ -732,16 +745,6 @@ nach dem BGS zugelassen sind; 48)
 p) die Gewinne aus Kleinspielen, die nach dem BGS zugelassen
 sind. 48)
 
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-17
-
-641.100
-
-Gesetz über die direkten Steuern
-
 III. Ermittlung des Reineinkommens; Gewinnungskosten und Abzüge
 1. Grundsatz
 Art. 27
@@ -750,7 +753,7 @@ steuerbaren Einkünften die zu ihrer Erzielung notwendigen Aufwendungen und allg
 
 2. Unselbständige Erwerbstätigkeit
 Art. 28
-1 Als Berufskosten werden abgezogen:
+Als Berufskosten werden abgezogen:
 a) die notwendigen Kosten bis zu einem Maximalbetrag von 6'000
 Franken für Fahrten zwischen Wohn- und Arbeitsstätte; 40)
 b) die notwendigen Mehrkosten für Verpflegung ausserhalb der
@@ -760,6 +763,7 @@ d) … 36)
 e) … 36)
 2 Für die Berufskosten nach Abs. 1 lit. a - c werden durch den Regierungsrat Pauschalansätze festgelegt; im Falle von Abs. 1 lit. a und c
 steht den Steuerpflichtigen der Nachweis höherer Kosten offen. 40)
+1
 
 3. Selbständige Erwerbstätigkeit
 Art. 29
@@ -767,14 +771,7 @@ Allgemeines
 
 18
 
-Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
-2
-Dazu gehören insbesondere:
-a) die Abschreibungen und Rückstellungen nach den Art. 30 und
-31;
-b) die eingetretenen und verbuchten Verluste auf Geschäftsvermögen;
-c) die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
-1
+1 Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -782,57 +779,65 @@ Gesetz über die direkten Steuern
 
 641.100
 
+2 Dazu gehören insbesondere:
+a) die Abschreibungen und Rückstellungen nach den Art. 30 und
+31;
+b) die eingetretenen und verbuchten Verluste auf Geschäftsvermögen;
+c) die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 d) Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Art. 19 Abs. 2 entfallen;
 e) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals; 34)
 f) gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck
 haben. 58)
-3 Nicht abziehbar sind insbesondere: 58)
+3
+Nicht abziehbar sind insbesondere: 58)
 a) Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
 b) Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
 c) Bussen und Geldstrafen;
 d) finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck
 haben.
-4
-Sind Sanktionen nach Abs. 3 lit. c und d von einer ausländischen
+4 Sind Sanktionen nach Abs. 3 lit. c und d von einer ausländischen
 Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: 58)
 a) die Sanktion gegen den schweizerischen ordre public verstösst,
 oder
 b) die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
+
 Art. 30
 Geschäftsmässig begründete Abschreibungen von Aktiven sind zu- Abschreibungen
-lässig, soweit sie buchmässig oder, wenn eine kaufmännische Buchhaltung fehlt, in besonderen Abschreibungstabellen ausgewiesen
-sind.
-2 In der Regel werden die Abschreibungen nach dem tatsächlichen
+lässig, soweit sie buchmässig oder, bei vereinfachter Buchführung
+nach Art. 957 Abs. 2 des Obligationenrechts, in besonderen Abschreibungstabellen ausgewiesen sind. 64)
+2
+In der Regel werden die Abschreibungen nach dem tatsächlichen
 Wert der einzelnen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrauchsdauer angemessen verteilt.
-3 Abschreibungen auf Aktiven, die zum Ausgleich von Verlusten aufgewertet wurden, können nur vorgenommen werden, wenn die Aufwertungen handelsrechtlich zulässig waren und die Verluste im Zeitpunkt der Abschreibung nach Art. 33 Abs. 1 verrechenbar gewesen
+3
+Abschreibungen auf Aktiven, die zum Ausgleich von Verlusten aufgewertet wurden, können nur vorgenommen werden, wenn die Aufwertungen handelsrechtlich zulässig waren und die Verluste im Zeitpunkt der Abschreibung nach Art. 33 Abs. 1 verrechenbar gewesen
 wären.
-1
-
-Art. 31
-Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für: Rückstellungen
-a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch
-unbestimmt ist;
-b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit Waren und Debitoren, verbunden sind;
-
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 19
 
 641.100
 
 Gesetz über die direkten Steuern
+
+Rückstellungen
+
+1
+
+Art. 31
+Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
+a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch
+unbestimmt ist;
+b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit Waren und Debitoren, verbunden sind;
 c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen;
 d) künftige Forschungs- und Entwicklungsaufträge bis zu 10 % des
 steuerbaren Geschäftsertrages, insgesamt jedoch höchstens bis
 zu 1 Million Franken.
-2
-Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet sind.
+2 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet sind.
 Art. 31a 55)
-
 Forschungsund Entwicklungsaufwand
 
 Für den Abzug von Forschungs- und Entwicklungsaufwand bei
@@ -841,11 +846,10 @@ Art. 32
 
 Ersatzbeschaffungen
 
-1 Werden Gegenstände des betriebsnotwendigen Anlagevermögens
+Werden Gegenstände des betriebsnotwendigen Anlagevermögens
 ersetzt, so können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden. Vorbehalten bleibt
 die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens. 25)
-2
-Sofern die Ersatzbeschaffung nicht im gleichen Geschäftsjahr stattfindet, kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist bis zum Ende der fünften folgenden Steuerperiode zur Abschreibung auf dem Ersatzobjekt zu
+2 Sofern die Ersatzbeschaffung nicht im gleichen Geschäftsjahr stattfindet, kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist bis zum Ende der fünften folgenden Steuerperiode zur Abschreibung auf dem Ersatzobjekt zu
 verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
 3 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb
 unmittelbar dient; ausgeschlossen sind insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder durch
@@ -855,12 +859,12 @@ Verluste
 
 Vom Einkommen der Steuerperiode (Art. 52) können Verlustüberschüsse aus sieben vorangegangenen Geschäftsjahren abgezogen
 werden, soweit sie bei der Berechnung des steuerbaren Einkommens der Vorjahre nicht berücksichtigt werden konnten.
-2 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und
-noch nicht mit Einkommen verrechnet werden konnten.
 
 20
 
 Schaffhauser Rechtsbuch 1997
+
+1
 
 Art. 33
 1
@@ -869,15 +873,18 @@ Gesetz über die direkten Steuern
 
 641.100
 
+2 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und
+noch nicht mit Einkommen verrechnet werden konnten.
+
 4. Privatvermögen
 Art. 34
 Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte und die weder rückforderbaren noch anrechenbaren ausländischen Quellensteuern abgezogen werden.
-2 Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung
+2
+Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung
 durch Dritte abgezogen werden. Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energiesparen und dem Umweltschutz
 dienen, soweit sie bei der direkten Bundessteuer abzugsfähig
 sind. 25) Den Unterhaltskosten gleichgestellt sind auch die Rückbaukosten im Hinblick auf den Ersatzneubau. 48)
-2a
-Investitionskosten nach Abs. 2 Satz 2 und Rückbaukosten im Hinblick auf einen Ersatzneubau nach Abs. 2 Satz 3 sind in den zwei
+2a Investitionskosten nach Abs. 2 Satz 2 und Rückbaukosten im Hinblick auf einen Ersatzneubau nach Abs. 2 Satz 3 sind in den zwei
 nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in welcher die Aufwendungen angefallen sind,
 steuerlich nicht vollständig berücksichtigt werden können. 48)
 3 Gleichermassen abzugsfähig sind die Kosten denkmalpflegerischer Arbeiten, die Steuerpflichtige aufgrund gesetzlicher Vorschriften, im Einvernehmen mit den Behörden oder auf deren Anordnung
@@ -892,9 +899,6 @@ Von den Einkünften werden abgezogen:
 a) die privaten Schuldzinsen im Umfang des nach den Art. 22, 22a
 und 23 steuerbaren Vermögensertrages und weiterer 50'000
 Franken. Nicht abzugsfähig sind Schuldzinsen für Darlehen, die
-eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu
-Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen; 25)
-b) die dauernden Lasten sowie 40 % der bezahlten Leibrenten;
 
 1
 
@@ -907,6 +911,9 @@ Schaffhauser Rechtsbuch 1997
 641.100
 
 Gesetz über die direkten Steuern
+eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu
+Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen; 25)
+b) die dauernden Lasten sowie 40 % der bezahlten Leibrenten;
 c) die periodischen Unterhaltsbeiträge an Geschiedene, gerichtlich
 oder tatsächlich Getrenntlebende sowie die periodischen Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher
 Sorge stehenden Kinder, nicht jedoch andere Leistungen in Erfüllung familienrechtlicher Unterhalts- oder Unterstützungspflichten, wie beispielsweise Kapitalabfindungen, selbst wenn diese in
@@ -932,8 +939,6 @@ gleichzeitig gemacht werden; 6)
 i) die Krankheits- und Unfallkosten der steuerpflichtigen Person und
 der von ihr unterhaltenen Personen, soweit die steuerpflichtige
 Person die Kosten selber trägt und diese 5 Prozent der um die
-Aufwendungen (Art. 28–34, Art. 35 Abs. 1 lit. a–h, k, m, n, o und
-p) verminderten Einkünfte übersteigt; 35)
 
 22
 
@@ -943,6 +948,8 @@ Gesetz über die direkten Steuern
 
 641.100
 
+Aufwendungen (Art. 28–34, Art. 35 Abs. 1 lit. a–h, k, m, n, o und
+p) verminderten Einkünfte übersteigt; 35)
 k) die behinderungsbedingten Kosten der steuerpflichtigen Person
 oder der von ihr unterhaltenen Personen mit Behinderungen im
 Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit die steuerpflichtige Person die Kosten selber
@@ -974,7 +981,7 @@ im Steuerjahr, jedoch höchsten 25'000 Franken; 50)
 p) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von
 12'000 Franken, sofern: 34)
 1. ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
-2. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
+
 Schaffhauser Rechtsbuch 1997
 
 1/2023
@@ -984,10 +991,9 @@ Schaffhauser Rechtsbuch 1997
 641.100
 
 Gesetz über die direkten Steuern
-Der nach Vornahme dieser Abzüge verbleibende Betrag ist das
+2. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
+2 Der nach Vornahme dieser Abzüge verbleibende Betrag ist das
 Reineinkommen.
-
-2
 
 6. Nicht abziehbare Kosten und Aufwendungen
 Art. 36
@@ -1002,7 +1008,7 @@ f) … 57)
 
 IV. Sozialabzüge
 Art. 37
-1 Vom Reineinkommen werden als steuerfreie Beträge abgezogen:
+Vom Reineinkommen werden als steuerfreie Beträge abgezogen:
 a) 3'000 Fr. für jedes Kind, das am Ende der Steuerperiode das 5.
 Altersjahr noch nicht vollendet hat und für das ein Abzug gemäss
 lit. b geltend gemacht werden kann; 56)
@@ -1013,9 +1019,7 @@ c) 1'300 Fr. für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, 
 beansprucht werden für den Ehepartner oder die Ehepartnerin
 und für Kinder, für die ein Abzug nach lit. b gewährt wird; 25)
 d) 61) als Entlastungsabzug
-1. für Personen, die eine AHV-Rente beziehen oder die altershalber zum Bezug einer AHV-Rente berechtigt wären,
-zum Bezug einer IV-Rente Berechtigte sowie vorzeitig
-pensionierte Steuerpflichtige
+1
 
 24
 
@@ -1024,9 +1028,12 @@ Schaffhauser Rechtsbuch 1997
 641.100
 
 Gesetz über die direkten Steuern
-–
+1.
 
-14'100 Fr. für in ungetrennter Ehe lebende Steuerpflichtige
+für Personen, die eine AHV-Rente beziehen oder die altershalber zum Bezug einer AHV-Rente berechtigt wären,
+zum Bezug einer IV-Rente Berechtigte sowie vorzeitig
+pensionierte Steuerpflichtige
+– 14'100 Fr. für in ungetrennter Ehe lebende Steuerpflichtige
 mit einem Reineinkommen bis 25'200 Fr.
 – 7'050 Fr. für Alleinstehende mit einem Reineinkommen bis
 16'800 Fr.
@@ -1065,9 +1072,6 @@ Die Einkommenssteuer beträgt: 21)
 7 Prozent für die weiteren
 8 Prozent für die weiteren
 9 Prozent für die weiteren
-10 Prozent für die weiteren
-11 Prozent für die weiteren
-12 Prozent für die weiteren
 Schaffhauser Rechtsbuch 1997
 
 6’300 Fr.
@@ -1080,9 +1084,6 @@ Schaffhauser Rechtsbuch 1997
 7’900 Fr.
 7’900 Fr.
 12’600 Fr.
-12’600 Fr.
-71’500 Fr.
-69’100 Fr.
 1/2023
 
 25
@@ -1090,19 +1091,22 @@ Schaffhauser Rechtsbuch 1997
 641.100
 
 Gesetz über die direkten Steuern
+10 Prozent für die weiteren
+12’600 Fr.
+11 Prozent für die weiteren
+71’500 Fr.
+12 Prozent für die weiteren
+69’100 Fr.
 Für Einkommen über 210’100 Fr. beträgt der Steuersatz einheitlich
 9,9 Prozent.
-2
-Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+2 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern
 oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, ist für
 die Ermittlung des satzbestimmenden Einkommens das steuerbare
 Gesamteinkommen durch den Divisor 1,9 zu teilen. 35)
-3
-Massgebend sind die Verhältnisse am Ende der Steuerperiode
+3 Massgebend sind die Verhältnisse am Ende der Steuerperiode
 oder der Steuerpflicht. 6)
-3a
-… 46)
+3a … 46)
 4 Das steuerpflichtige Einkommen wird für die Steuerberechnung auf
 die nächsten hundert Franken abgerundet.
 5
@@ -1127,16 +1131,14 @@ Liquidationsgewinne
 
 26
 
-1 Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55.
+1
+Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55.
 Altersjahr oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so ist die Summe der in den letzten beiden
 Geschäftsjahren realisierten stillen Reserven getrennt vom übrigen
 Einkommen zu besteuern. Einkaufsbeiträge gemäss Art. 35 Abs. 1
 lit. d sind abziehbar. Werden keine solchen Einkäufe vorgenommen,
 so wird die Steuer auf dem Betrag der realisierten stillen Reserven,
 für den die steuerpflichtige Person die Zulässigkeit eines Einkaufs
-gemäss Art. 35 Abs. 1 lit. d nachweist, zu einen Fünftel des Tarifs
-nach Art. 38 berechnet. Für die Bestimmung des auf den Restbetrag
-der realisierten Reserven anwendbaren Satzes ist ein Fünftel dieses
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1144,14 +1146,16 @@ Gesetz über die direkten Steuern
 
 641.100
 
+gemäss Art. 35 Abs. 1 lit. d nachweist, zu einen Fünftel des Tarifs
+nach Art. 38 berechnet. Für die Bestimmung des auf den Restbetrag
+der realisierten Reserven anwendbaren Satzes ist ein Fünftel dieses
 Restbetrages massgebend, es wird aber in jedem Falle eine Steuer
 zu einem Satz von mindestens 2 Prozent erhoben.
-2
-Abs. 1 gilt auch für den überlebenden Ehegatten, die anderen Erbberechtigten und die Vermächtnisnehmer und Vermächtnisnehmerinnen, sofern sie das übernommene Unternehmen nicht fortführen;
+2 Abs. 1 gilt auch für den überlebenden Ehegatten, die anderen Erbberechtigten und die Vermächtnisnehmer und Vermächtnisnehmerinnen, sofern sie das übernommene Unternehmen nicht fortführen;
 die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre
 nach Ablauf des Todesjahres des Erblassers.
 Art. 39b 52)
-Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist
+1 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist
 die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger
 Berufskosten und Sozialabzüge zu einem Satz von 4,5 % zu erheben. Voraussetzung ist, dass der Arbeitgeber oder die Arbeitgeberin
 die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens
@@ -1160,13 +1164,12 @@ Schwarzarbeit entrichtet. Damit sind die Einkommenssteuern von
 Kanton und Gemeinden abgegolten.
 2 Die im vereinfachten Abrechnungsverfahren besteuerten Einkünfte
 werden im ordentlichen Veranlagungsverfahren für die Satzbestimmung nicht berücksichtigt.
-3 Sofern sich aus diesem Gesetz nichts anderes ergibt, gelten die
+3
+Sofern sich aus diesem Gesetz nichts anderes ergibt, gelten die
 Bestimmungen über das vereinfachte Abrechnungsverfahren bei der
 direkten Bundessteuer sinngemäss auch für die kantonalen Steuern.
-4
-Art. 94a Abs. 1 lit. a gilt sinngemäss.
-5
-Der Schuldner oder die Schuldnerin der steuerbaren Leistung ist
+4 Art. 94a Abs. 1 lit. a gilt sinngemäss.
+5 Der Schuldner oder die Schuldnerin der steuerbaren Leistung ist
 verpflichtet, die Steuern periodisch der AHV-Ausgleichskasse abzuliefern.
 6 Die AHV-Ausgleichskasse stellt der steuerpflichtigen Person eine
 Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie
@@ -1174,43 +1177,40 @@ rechnet die einkassierten Steuerzahlungen jährlich mit der kantonalen Steuerver
 7
 Das Recht auf eine Bezugsprovision gemäss Art. 94a Abs. 4 wird
 auf die AHV-Ausgleichskasse übertragen; die Höhe legt das Bundesrecht fest.
-1
 
 Art. 40
-Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbunde- Kapitalaus
+1 Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbunde- Kapitalaus
 nen Vorsorgeeinrichtung sowie Kapitalleistungen aus einer aner- leistungen
 Vorsorge
-kannten Form der gebundenen Selbstvorsorge, gleichartige Kapitalabfindungen des Arbeitgebers bzw. der Arbeitgeberin sowie einma1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 27
 
 641.100
 
 Gesetz über die direkten Steuern
-lige Zahlungen bei Tod oder für bleibende körperliche oder gesundheitliche Nachteile werden gesondert besteuert. Sie unterliegen
+kannten Form der gebundenen Selbstvorsorge, gleichartige Kapitalabfindungen des Arbeitgebers bzw. der Arbeitgeberin sowie einmalige Zahlungen bei Tod oder für bleibende körperliche oder gesundheitliche Nachteile werden gesondert besteuert. Sie unterliegen
 stets einer vollen Jahressteuer.
 2 Die Steuer wird zu einem Fünftel des Tarifs nach Art. 38 berechnet. 6)
-3
-Die Sozialabzüge nach Art. 37 werden nicht gewährt.
+3 Die Sozialabzüge nach Art. 37 werden nicht gewährt.
 
 VI. Ausgleich der Folgen der kalten Progression
 Art. 41
-1
 Verändert sich nach dem 31. Dezember 2000 oder nach einer Anpassung an den Index der schweizerische Landesindex der Konsumentenpreise um mindestens 7 %, so kann der Kantonsrat die
 kalte Progression unter Berücksichtigung der Wirtschaftslage und
 der Finanzlage des Kantons und der Gemeinden auf die übernächste Veranlagung hin ausgleichen, indem er unter Beibehaltung
 der Belastungsverhältnisse den Einkommenssteuertarif gemäss
 Art. 38 Abs. 1 sowie die steuerfreien Beträge gemäss Art. 37 verhältnismässig ändert. 25)
-2 Die Frankenbeträge der Einkommensgrenzen beim Tarif und bei
+2
+Die Frankenbeträge der Einkommensgrenzen beim Tarif und bei
 den steuerfreien Beträgen sind auf 100 Fr. auf- oder abzurunden.
-3
-Massgebend für die Berechnung ist der Landesindex der Konsumentenpreise jeweils vom September, verglichen mit dem Indexstand,
+3 Massgebend für die Berechnung ist der Landesindex der Konsumentenpreise jeweils vom September, verglichen mit dem Indexstand,
 welcher der letzten Tarifanpassung zugrunde lag.
 4 Der Kantonsrat 2) behandelt und verabschiedet die Gesetzesvorlage bis Ende März der nächsten Steuerperiode.
+1
 
 C. Vermögenssteuer
 I. Steuerobjekt
@@ -1219,7 +1219,8 @@ Der Vermögenssteuer unterliegt das gesamte Reinvermögen.
 Nutzniessungsvermögen wird der Person zugerechnet, welche die
 Nutzniessung innehat.
 3 Bei Anteilen an kollektiven Kapitalanlagen mit direktem Grundbesitz ist die Wertdifferenz zwischen den Gesamtaktiven der kollektiven Kapitalanlage und deren direktem Grundbesitz steuerbar. 15)
-4 Vermögen, das auf Rechte nach Art. 19 Abs. 5 entfällt, ist im Umfang von 10 Prozent steuerbar. 44)
+4
+Vermögen, das auf Rechte nach Art. 19 Abs. 5 entfällt, ist im Umfang von 10 Prozent steuerbar. 44)
 1
 2
 
@@ -1933,7 +1934,7 @@ Gesetz über die direkten Steuern
 641.100
 
 Art. 71
-Werden Gegenstände des betriebsnotwendigen Anlagevermögens Ersatzbeersetzt, so können die stillen Reserven auf die als Ersatz erworbe- schaffungen
+1 Werden Gegenstände des betriebsnotwendigen Anlagevermögens Ersatzbeersetzt, so können die stillen Reserven auf die als Ersatz erworbe- schaffungen
 nen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden. Vorbehalten bleibt
 die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens. 25)
 1a Beim Ersatz von Beteiligungen können die stillen Reserven auf
@@ -1943,7 +1944,6 @@ oder mindestens 10 Prozent des Gewinns und der Reserven der anderen Gesellschaft
 2
 Sofern die Ersatzbeschaffung nicht im gleichen Geschäftsjahr stattfindet, kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist bis zum Ende der fünften folgenden Steuerperiode zur Abschreibung auf dem Ersatzobjekt zu
 verwenden und zu Gunsten der Erfolgsrechnung aufzulösen.
-1
 
 Art. 72
 Zum steuerbaren Gewinn der Kapitalgesellschaften und Genossen- Zinsen auf
@@ -2197,8 +2197,7 @@ b) für Genossenschaften
 
 D. Zeitliche Bemessung
 Art. 88
-1
-Die Steuern vom Reingewinn und vom Eigenkapital werden für jede Steuerperiode
+1 Die Steuern vom Reingewinn und vom Eigenkapital werden für jede Steuerperiode
 und Steuerfuss
 Steuerperiode festgesetzt und erhoben.
 2 Als Steuerperiode gilt das Geschäftsjahr.
@@ -2207,14 +2206,14 @@ In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein
 Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden.
 Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung
 des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation.
-4
-Anwendbar sind die am Ende der Steuerperiode geltenden Steuerfüsse.
-
+4 Anwendbar sind die am Ende der Steuerperiode geltenden Steuerfüsse.
 Art. 89
 1
 Der steuerbare Reingewinn bemisst sich nach dem Ergebnis der Bemessung des
 Reingewinns
 Steuerperiode.
+1a Lautet der Geschäftsabschluss auf eine ausländische Währung,
+so ist der steuerbare Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. 63)
 2 Bei einem unter- oder überjährigen Geschäftsabschluss werden für
 die Bestimmung des Gewinnsteuersatzes nur die ordentlichen Gewinne auf 12 Monate umgerechnet.
 3 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz,
@@ -2223,15 +2222,19 @@ Ausland, so werden die aus nicht versteuertem Gewinn gebildeten
 stillen Reserven zusammen mit dem Reingewinn des letzten Geschäftsjahres besteuert.
 
 Art. 90
-1 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Bemessung des
+1
+Das steuerbare Eigenkapital bemisst sich nach dem Stand am Bemessung des
 Eigenkapitals
 Ende der Steuerperiode.
+1a
+Lautet der Geschäftsabschluss auf eine ausländische Währung,
+so ist das steuerbare Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf) am Ende der Steuerperiode. 63)
 2 Bei über- oder unterjährigen Geschäftsabschlüssen bestimmt sich
 die Höhe der Kapitalsteuer nach der Dauer des Geschäftsjahres.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 51
 
@@ -2790,7 +2793,7 @@ Gesetz über die direkten Steuern
 641.100
 
 Art. 117
-Als Erwerbspreis gilt der durch die Grundbuchbelege ausgewie- Erwerbspreis
+1 Als Erwerbspreis gilt der durch die Grundbuchbelege ausgewie- Erwerbspreis
 sene Kaufpreis mit Einschluss aller weiteren Leistungen, welche die
 veräussernde Person anlässlich des Erwerbs zu erbringen hatte.
 Wurde im Kaufvertrag ein Teil des vereinbarten Kaufpreises schenkungsweise oder als Erbvorbezug erlassen, ohne dass die Voraussetzungen für einen Steueraufschub nach Art. 112 erfüllt waren, mindert dies den Erwerbspreis nicht. Leistungen, die unter Umgehung
@@ -2807,7 +2810,6 @@ anzurechnen.
 5
 Erwerbspreise, die anlässlich von Steueraufschub begründenden
 Tatbeständen im Sinne von Art. 112 bezahlt worden sind, sind unbeachtlich.
-1
 
 Art. 118
 Aufwendungen
@@ -2985,16 +2987,14 @@ Art. 123
 Aufsichtsbehörden
 
 Die kantonale Steuerverwaltung steht unter der Aufsicht des Finanzdepartements.
+Art. 124
 
 Aufsichtsbeschwerde
 
-Gegen pflichtwidrige Amtsführung, Rechtsverweigerung oder
+1 Gegen pflichtwidrige Amtsführung, Rechtsverweigerung oder
 Rechtsverzögerung kann innert 30 Tagen nach Entdeckung des
 Grundes Beschwerde beim Finanzdepartement erhoben werden.
 2 Das Verwaltungsrechtspflegegesetz ist anwendbar.
-
-Art. 124
-1
 
 Art. 125
 Rekursinstanz
@@ -3273,9 +3273,10 @@ b) Ausweise über Bezüge als Mitglied der Verwaltung oder eines
 anderen Organs einer juristischen Person;
 c) Verzeichnisse über sämtliche Wertschriften, Forderungen und
 Schulden.
-2 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der
-Steuerperiode oder, wenn eine kaufmännische Buchhaltung fehlt,
-Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen. 6) 37)
+2 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen: 64)
+a) die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode; oder
+b) bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts: Aufstellungen über Einnahmen und Ausgaben,
+über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
 3 Zudem haben die Kapitalgesellschaften und Genossenschaften
 das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am
 Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses
@@ -3296,22 +3297,27 @@ Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet 
 958 und 958a–958f OR). 38)
 1
 
-Art. 144a 52)
-Die Steuerbehörden können von einer steuerpflichtigen Person mit Notwendige
-Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter Vertretung
-oder eine Vertreterin in der Schweiz bezeichnet.
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 73
 
 641.100
 
 Gesetz über die direkten Steuern
+Art. 144a 52)
+
+Notwendige
+Vertretung
+
+Die Steuerbehörden können von einer steuerpflichtigen Person mit
+Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter
+oder eine Vertreterin in der Schweiz bezeichnet.
 
 3. Bescheinigungspflicht Dritter
 Art. 145
+1
 Gegenüber der steuerpflichtigen Person sind zur Ausstellung
 schriftlicher Bescheinigungen verpflichtet:
 a) Arbeitgeber bzw. Arbeitgeberinnen über ihre Leistungen an Arbeitnehmer bzw. Arbeitnehmerinnen;
@@ -3322,9 +3328,9 @@ d) Personen, die Vermögen des Steuerpflichtigen in Besitz oder in
 Verwaltung haben oder hatten, über dieses Vermögen und dessen Erträgnisse;
 e) Personen, die mit der steuerpflichtigen Person Geschäfte tätigen
 oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
-2 Reicht die steuerpflichtige Person trotz Mahnung die nötigen Bescheinigungen nicht ein, so können diese von der Steuerbehörde
+2
+Reicht die steuerpflichtige Person trotz Mahnung die nötigen Bescheinigungen nicht ein, so können diese von der Steuerbehörde
 von Dritten eingefordert werden. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
-1
 
 4. Auskunftspflicht Dritter und Erbberechtigter
 Art. 146
@@ -3335,9 +3341,6 @@ Rechtsverhältnis zur steuerpflichtigen Person Auskunft erteilen, insbesondere �
 Erbberechtigten sowie Dritte, die Vermögen des Erblassers bzw. der
 Erblasserin verwalten oder verwahren oder gegen die sich zum
 Nachlass gehörige Rechte und Ansprüche richten, sind in gleicher
-Weise wie die Steuerpflichtigen verpflichtet, über alle ihnen bekannten Verhältnisse, die für die Feststellung des Einkommens und des
-Vermögens des Erblassers bzw. der Erblasserin von Bedeutung
-sind, wahrheitsgemäss Auskunft zu erteilen.
 1
 
 74
@@ -3348,9 +3351,14 @@ Gesetz über die direkten Steuern
 
 641.100
 
+Weise wie die Steuerpflichtigen verpflichtet, über alle ihnen bekannten Verhältnisse, die für die Feststellung des Einkommens und des
+Vermögens des Erblassers bzw. der Erblasserin von Bedeutung
+sind, wahrheitsgemäss Auskunft zu erteilen.
+
 5. Meldepflicht Dritter
 Art. 147
-1 Den Steuerbehörden müssen für jede Steuerperiode eine Bescheinigung einreichen:
+1
+Den Steuerbehörden müssen für jede Steuerperiode eine Bescheinigung einreichen:
 a) juristische Personen über die den Mitgliedern der Verwaltung
 und anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten
 erbrachten Leistungen ein;
@@ -3369,37 +3377,40 @@ Erträgen massgeblich sind. 15)
 
 III. Veranlagung
 Art. 148
+1
 Die Steuerbehörde prüft die Steuererklärung und nimmt die erfor- Durchführung
 und Ermessensderlichen Untersuchungen vor.
 taxation
-2
-Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die
+2 Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die
 Steuerbehörde die Veranlagung nach pflichtgemässem Ermessen
 vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und
 Lebensaufwand der steuerpflichtigen Person berücksichtigen.
-1
-
-Art. 149
-Die Steuerbehörde setzt die Steuerfaktoren und den Steuertarif Eröffnung
-fest. Steuerfaktoren sind das steuerbare Einkommen und Vermögen, der steuerbare Reingewinn und das steuerbare Kapital. Wo die
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 75
 
 641.100
 
 Gesetz über die direkten Steuern
+
+Eröffnung
+
+Die Steuerbehörde setzt die Steuerfaktoren und den Steuertarif
+fest. Steuerfaktoren sind das steuerbare Einkommen und Vermögen, der steuerbare Reingewinn und das steuerbare Kapital. Wo die
 Minimalsteuer auf Grundstücken zur Anwendung kommt, bildet die
 Summe der Steuerwerte der Grundstücke den Steuerfaktor.
 2
 Abweichungen von der Steuererklärung gibt sie der steuerpflichtigen Person spätestens bei der Eröffnung der Veranlagungsverfügung bekannt. Die Schlussrechnung gilt als Veranlagungsverfügung. 32)
-3 Die Steuerbehörde kann die für die Veranlagung massgebenden
+3
+Die Steuerbehörde kann die für die Veranlagung massgebenden
 Grundstückwerte vorgängig mit besonderer Verfügung eröffnen.
 Rechtskräftige Grundstückwerte sind für die Veranlagung der laufenden Steuerperiode verbindlich. Der Regierungsrat regelt das Verfahren durch Verordnung.
+
+Art. 149
+1
 
 IV. Einsprache
 Art. 150
@@ -3408,8 +3419,7 @@ Voraussetzungen
 1 Gegen die Schlussrechnung und die besondere Verfügung über die
 Grundstückwerte können die Steuerpflichtigen innert 30 Tagen nach
 Zustellung bei der Steuerbehörde schriftlich Einsprache erheben.
-2
-Eine Veranlagung nach pflichtgemässem Ermessen (Art. 148 Abs.
+2 Eine Veranlagung nach pflichtgemässem Ermessen (Art. 148 Abs.
 2) kann die steuerpflichtige Person nur wegen offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zu begründen und muss allfällige Beweismittel nennen. 18)
 3 … 19)
 
@@ -3427,8 +3437,6 @@ Einsprache ohne Verzug der zuständigen Steuerbehörde. Die Frist
 zur Einreichung der Einsprache gilt als eingehalten, wenn diese am
 letzten Tag der Frist bei der unzuständigen Amtsstelle oder der Post
 übergeben wurde.
-3 Auf verspätete Einsprachen wird nur eingetreten, wenn die steuerpflichtige Person nachweist, dass sie durch Militär- oder Zivildienst,
-Krankheit, Landesabwesenheit oder andere erhebliche Gründe an
 
 76
 
@@ -3441,8 +3449,11 @@ Gesetz über die direkten Steuern
 
 641.100
 
+3 Auf verspätete Einsprachen wird nur eingetreten, wenn die steuerpflichtige Person nachweist, dass sie durch Militär- oder Zivildienst,
+Krankheit, Landesabwesenheit oder andere erhebliche Gründe an
 der rechtzeitigen Einreichung verhindert war und dass die Einsprache innert 30 Tagen nach Wegfall der Hinderungsgründe eingereicht
 wurde.
+
 Art. 152 19)
 Art. 153
 Im Einspracheverfahren hat die Steuerbehörde die gleichen Befug- Befugnisse der
@@ -3457,9 +3468,9 @@ Die Steuerbehörde entscheidet gestützt auf die Untersuchung Entscheid
 über die Einsprache. Sie kann alle Steuerfaktoren neu festsetzen
 und, nach Anhören der steuerpflichtigen Person, die Veranlagung
 auch zu deren Nachteil ändern. 18)
-2 Ergibt sich, dass die Begehren der steuerpflichtigen Person berechtigt sind, und kommt zwischen der steuerpflichtigen und der veranlagenden Person eine Einigung zustande, so kann die kantonale Steuerverwaltung eine entsprechende Korrektur der Veranlagung vornehmen.
-3
-Kommt keine Einigung zustande, wird die Einsprache durch die
+2
+Ergibt sich, dass die Begehren der steuerpflichtigen Person berechtigt sind, und kommt zwischen der steuerpflichtigen und der veranlagenden Person eine Einigung zustande, so kann die kantonale Steuerverwaltung eine entsprechende Korrektur der Veranlagung vornehmen.
+3 Kommt keine Einigung zustande, wird die Einsprache durch die
 kantonale Steuerkommission entschieden. 2)
 1
 
@@ -3476,10 +3487,9 @@ der natürlichen und juristischen Personen.
 Art. 156 2)
 Das Einspracheverfahren ist kostenlos, vorbehalten bleibt Art. 141 Kosten
 Abs. 3.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 77
 
@@ -3536,7 +3546,7 @@ Gesetz über die direkten Steuern
 641.100
 
 Art. 159 53)
-Hat der Schuldner oder die Schuldnerin der steuerbaren Leistung Nachforderung
+1 Hat der Schuldner oder die Schuldnerin der steuerbaren Leistung Nachforderung
 Rückden Steuerabzug nicht oder ungenügend vorgenommen, so ver- und
 erstattung
 pflichtet die kantonale Steuerverwaltung ihn oder sie zur Nachzahlung. Der Rückgriff des Schuldners oder der Schuldnerin auf die
@@ -3550,7 +3560,6 @@ Die steuerpflichtige Person kann von der kantonalen Steuerverwaltung zur Nachzah
 oder nicht vollständig um die Quellensteuer gekürzt wurde und ein
 Nachbezug beim Schuldner oder der Schuldnerin der steuerbaren
 Leistung nicht möglich ist.
-1
 
 Art. 160 53)
 Gegen eine Verfügung über die Quellensteuer kann die betroffene Rechtsmittel 53)
@@ -4105,6 +4114,7 @@ für die Kantonssteuern gelten sinngemäss. Zur Einlegung der
 Rechtsmittel sind neben den Steuerpflichtigen auch die betroffenen
 Gemeinden legitimiert.
 
+Art. 198 2)
 Einfache
 Gemeindesteuer,
 Gemeindesteuerfuss
@@ -4120,8 +4130,6 @@ Höhe des Steuerfusses in Prozenten der einfachen Gemeindesteuer
 zu bestimmen.
 4 Die Gemeinden können für natürliche und juristische Personen unterschiedliche Steuerfüsse festlegen. Die Differenz zwischen den
 beiden Steuerfüssen darf nicht mehr als 15 Punkte betragen.
-
-Art. 198 2)
 1
 
 Art. 198a 44)
@@ -4257,6 +4265,7 @@ nach Art. 202 dar.
 
 III. Juristische Personen
 Art. 206
+1
 Werden mit Wirkung für eine juristische Person Verfahrenspflichten Allgemeines 26)
 verletzt, Steuern hinterzogen oder Steuern zu hinterziehen versucht,
 so wird die juristische Person gebüsst.
@@ -4265,7 +4274,6 @@ so wird die juristische Person gebüsst.
 4
 Bei Körperschaften und Anstalten des ausländischen Rechts und
 bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die Abs. 1–3 sinngemäss.
-1
 
 Art. 206a 26)
 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Selbstanzeige
@@ -4324,7 +4332,7 @@ Gesetz über die direkten Steuern
 641.100
 
 Art. 208
-Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung Bei Steuerwird der betroffenen Person schriftlich mitgeteilt. Es wird ihr Gele- hinterziehungen
+1 Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung Bei Steuerwird der betroffenen Person schriftlich mitgeteilt. Es wird ihr Gele- hinterziehungen
 genheit gegeben, sich zu der gegen sie erhobenen Anschuldigung
 zu äussern; sie wird auf ihr Recht hingewiesen, die Aussage und ihre
 Mitwirkung zu verweigern. 18)
@@ -4339,7 +4347,6 @@ Nach Abschluss der Untersuchung trifft die kantonale Steuerverwaltung eine Straf
 derjenigen Person auferlegt, die wegen Hinterziehung bestraft wird;
 sie können ihr auch bei Einstellung der Untersuchung auferlegt werden, wenn sie die Strafverfolgung durch schuldhaftes Verhalten verursacht oder die Untersuchung wesentlich erschwert oder verzögert
 hat.
-1
 
 V.
 
@@ -4529,6 +4536,7 @@ werden nicht gewährt. Aufwendungen, die mit der Erzielung der ausserordentliche
 abgezogen sowie anrechenbare Verluste verrechnet werden, soweit
 diese die übrigen, in den Jahren 1999 und 2000 erzielten Einkünfte
 übersteigen. Allfällige Zinsen werden nach altem Recht berechnet.
+
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -4540,10 +4548,8 @@ Schaffhauser Rechtsbuch 1997
 641.100
 
 Gesetz über die direkten Steuern
-Als ausserordentliche Einkünfte gelten insbesondere Kapitalleistungen, aperiodische Vermögenserträge, Lotteriegewinne und ausserordentliche Erträge aus selbständiger Erwerbstätigkeit wie Kapital- und Aufwertungsgewinne, Auflösungen von Wertberichtigungen,
+2 Als ausserordentliche Einkünfte gelten insbesondere Kapitalleistungen, aperiodische Vermögenserträge, Lotteriegewinne und ausserordentliche Erträge aus selbständiger Erwerbstätigkeit wie Kapital- und Aufwertungsgewinne, Auflösungen von Wertberichtigungen,
 Rückstellungen und Rücklagen sowie Gewinne, die auf die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen zurückzuführen sind.
-
-2
 
 Art. 224
 Ausserordentliche
@@ -4613,7 +4619,9 @@ werden keine Abzüge gewährt. Dies gilt auch beim Übergang von
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022 101
+1/2022
+
+101
 
 641.100
 
@@ -4697,7 +4705,9 @@ versteuerte stille Reserve zu bilden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022 103
+1/2022
+
+103
 
 641.100
 
@@ -4785,7 +4795,9 @@ nach Abs. 1 Bericht und Antrag über die weitere Beteiligung der Gemeinden am Ka
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023 105
+1/2023
+
+105
 
 641.100
 
@@ -4875,19 +4887,19 @@ Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1400).
 35) Fassung gemäss G vom 26. Oktober 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
 36) Aufgehoben durch G vom 26. Oktober 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
-37) Satz 2 aufgehoben durch G vom 26. Oktober 2015, in Kraft getreten
-am 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
 38) Satz 2 eingefügt durch G vom 26. Oktober 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
+39) Fassung gemäss G vom 26. Oktober 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 284).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023 107
+1/2023
+
+107
 
 641.100
 
 Gesetz über die direkten Steuern
-39) Fassung gemäss G vom 26. Oktober 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 284).
 40) Fassung gemäss G vom 11. Januar 2016, in Kraft getreten am 1. Januar 2017 (Amtsblatt 2016, S. 59, S. 60, S. 1318).
 41) Fassung gemäss G vom 26. Oktober 2015, in Kraft getreten am 1. Januar 2017 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
 42) Eingefügt durch G vom 26. Oktober 2015, in Kraft getreten am 1. Januar 2017 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
@@ -4920,6 +4932,8 @@ Gesetz über die direkten Steuern
 2022 (Amtsblatt 2021, S. 1296, S. 2246).
 60) Fassung gemäss G vom 13. September 2021, in Kraft getreten am
 1. Januar 2022 (Amtsblatt 2021, S. 1704, Amtsblatt 2022, S. 350).
+61) Fassung gemäss G vom 8. November 2021, in Kraft getreten am
+1. Januar 2022 (Amtsblatt 2021, S. 2025, Amtsblatt 2022, S. 349).
 
 108
 
@@ -4929,10 +4943,14 @@ Gesetz über die direkten Steuern
 
 641.100
 
-61) Fassung gemäss G vom 8. November 2021, in Kraft getreten am
-1. Januar 2022 (Amtsblatt 2021, S. 2025, Amtsblatt 2022, S. 349).
 62) Eingefügt durch G vom 8. November 2021, in Kraft getreten am 1. Januar 2022 (Amtsblatt 2021, S. 2025, Amtsblatt 2022, S. 349).
+63) Eingefügt durch G vom 5. Juli 2021, in Kraft getreten am 1. Januar
+2023 (Amtsblatt 2021, S. 1296, S. 2246, Amtsblatt 2022, S. 309).
+64) Fassung gemäss G vom 5. Juli 2021, in Kraft getreten am 1. Januar
+2023 (Amtsblatt 2021, S. 1296, S. 2246, Amtsblatt 2022, S. 309).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2023 109
+1/2023
+
+109
