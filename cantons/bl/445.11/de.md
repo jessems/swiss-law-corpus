@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "445.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2015-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/445.11/versions/1259/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/445.11/versions/3474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2433"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBauV)
 
-Vom 14.04.2015 (Stand 01.05.2015)
+Vom 14.04.2015 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -215,19 +215,21 @@ beschliesst:
 
 ###### § 21 Ausnahmen
 
-<sup>1</sup> Die Nutzungsgebühren für die Wasserentnahme aus Oberflächengewässern entfallen
+<sup>1</sup> Die Nutzungsgebühr entfällt bei Wasserentnahmen aus Oberflächengewässern: \*
 
-- a. bei Wasserentnahmen für die Grundwasseranreicherung im Umfang der geförderten Menge angereicherten Grundwassers, wenn dafür eine Grundwassernutzungsgebühr bezahlt wird;
-- b. für Wasserentnahmen zu Löschzwecken;
-- c. für die Speisung von Naturschutzweihern, die der Öffentlichkeit zugänglich sind.
+- a. \* für die Grundwasseranreicherung im Umfang der geförderten Menge angereicherten Grundwassers, wenn dafür eine Grundwassernutzungsgebühr bezahlt wird;
+- b. \* zu Löschzwecken;
+- c. \* bei der Verwendung des entnommenen Wassers zum Erhalt von geschützten Naturobjekten;
+- d. \* wenn nur diejenige Wassermenge, die nachweislich zur minimalen Speisung von Wassernutzungsanlagen, die im Zusammenhang mit geschützten Kulturobjekten stehen, entnommen wird.
 
 <sup>2</sup> Keine Nutzungsgebühren werden erhoben für die Entnahme von Steinen, Kies und Sand zum Zweck der Reinigung und des Unterhalts.
 
-<sup>3</sup> Keine Bewilligungsgebühren werden erhoben für
+<sup>3</sup> Auf die Erhebung von Bewilligungsgebühren kann ganz oder teilweise verzichtet werden: \*
 
-- a. den Betrieb von Anlagen des Bundes und der Unternehmungen des öffentlichen Verkehrs;
-- b. Anlagen subventionierter Umlegungsunternehmungen;
-- c. Überdeckungen, die der reinen Erschliessung von Hinterliegerparzellen dienen.
+- a. \* für den Betrieb von Anlagen des Bundes und der Unternehmungen des öffentlichen Verkehrs;
+- b. \* für Anlagen subventionierter Umlegungsunternehmungen;
+- c. \* für Überdeckungen, die der reinen Erschliessung von Hinterliegerparzellen dienen;
+- d. \* bei der Ablösung eines ehehaften Wassernutzungsrechts durch eine Konzession.
 
 GS 2015.023
 
@@ -236,12 +238,32 @@ GS 2015.023
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 14.04.2015 | 01.05.2015 | Erlass | Erstfassung | GS 2015.023 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 1 | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 1, Bst. a. | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 1, Bst. b. | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 1, Bst. c. | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 1, Bst. d. | eingefügt | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 3 | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 3, Bst. a. | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 3, Bst. b. | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 3, Bst. c. | geändert | GS 2022.104 |
+| 13.12.2022 | 01.01.2023 | § 21 Abs. 3, Bst. d. | eingefügt | GS 2022.104 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.04.2015 | 01.05.2015 | Erstfassung | GS 2015.023 |
+| § 21 Abs. 1 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 1, Bst. a. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 1, Bst. b. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 1, Bst. c. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 1, Bst. d. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.104 |
+| § 21 Abs. 3 | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 3, Bst. a. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 3, Bst. b. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 3, Bst. c. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.104 |
+| § 21 Abs. 3, Bst. d. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.104 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: SGS 445, GS 35.0316
