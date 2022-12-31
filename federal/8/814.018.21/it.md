@@ -4,16 +4,16 @@ sr: "814.018.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/149"
 title: "Ordinanza del DATEC del 15 febbraio 2000 sull'indennità versata ai Cantoni per il loro sostegno nell'esecuzione dell'ordinanza relativa alla tassa d'incentivazione sui composti organici volatili"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2000-149-20150101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2000-149-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
 814.018.21
 
-Ordinanza del DATEC<br>sull’indennità versata ai Cantoni per il loro sostegno <br>nell’esecuzione dell’ordinanza relativa alla tassa <br>d’incentivazione sui composti organici volatili**[^1]**
+Ordinanza del DATEC<br>sull’indennità versata ai Cantoni per il loro sostegno <br>nell’esecuzione dell’ordinanza relativa alla tassa <br>d’incentivazione sui composti organici volatili[^1]
 
-del 15 febbraio 2000 (Stato 1° gennaio 2015)
+del 15 febbraio 2000 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
 
@@ -58,33 +58,33 @@ Allegato
 
 | Cantone | Indennizzo annuale in franchi |
 |---|---|
-| AG | 262 000 |
-| AI | 2 000 |
+| AG | 231 000 |
+| AI | 0 |
 | AR | 12 000 |
-| BE | 170 000 |
-| BL | 187 000 |
-| BS | 92 000 |
+| BE | 194 000 |
+| BL | 266 000 |
+| BS | 74 000 |
 | FL | 6 000 |
-| FR | 39 000 |
-| GE | 47 000 |
-| GL | 27 000 |
-| GR | 8 000 |
-| JU | 29 000 |
-| LU | 79 000 |
-| NE | 83 000 |
-| NW | 5 000 |
+| FR | 50 000 |
+| GE | 50 000 |
+| GL | 29 000 |
+| GR | 10 000 |
+| JU | 51 000 |
+| LU | 65 000 |
+| NE | 55 000 |
+| NW | 6 000 |
 | OW | 13 000 |
-| SG | 176 000 |
-| SH | 36 000 |
-| SO | 81 000 |
-| SZ | 20 000 |
-| TG | 61 000 |
-| TI | 95 000 |
-| UR | 8 000 |
-| VD | 73 000 |
-| VS | 127 000 |
-| ZG | 30 000 |
-| ZH | 158 000 |
+| SG | 133 000 |
+| SH | 30 000 |
+| SO | 83 000 |
+| SZ | 22 000 |
+| TG | 63 000 |
+| TI | 91 000 |
+| UR | 7 000 |
+| VD | 68 000 |
+| VS | 155 000 |
+| ZG | 29 000 |
+| ZH | 133 000 |
 
 [^1]: Nuovo testo giusta il n. I dell’O del DATEC del 18 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 1027).
 [^2]: RS 814.018

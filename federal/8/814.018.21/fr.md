@@ -4,16 +4,16 @@ sr: "814.018.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/149"
 title: "Ordonnance du DETEC du 15 février 2000 sur l'indemnisation des cantons pour leur contribution à l'exécution de l'ordonnance sur la taxe d'incitation sur les composés organiques volatils"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-149-20150101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-149-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 814.018.21
 
-Ordonnance du DETEC<br>sur l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance sur la taxe d’incitation sur les composés organiques volatils**[^1]**
+Ordonnance du DETEC<br>sur l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance sur la taxe d’incitation sur les composés organiques volatils[^1]
 
-du 15 février 2000 (Etat le 1<sup>er</sup> janvier 2015)
+du 15 février 2000 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -58,33 +58,33 @@ Annexe
 
 | Canton | Indemnisation annuelle en francs |
 |---|---|
-| AG | 262 000 |
-| AI | 2 000 |
+| AG | 231 000 |
+| AI | 0 |
 | AR | 12 000 |
-| BE | 170 000 |
-| BL | 187 000 |
-| BS | 92 000 |
+| BE | 194 000 |
+| BL | 266 000 |
+| BS | 74 000 |
 | FL | 6 000 |
-| FR | 39 000 |
-| GE | 47 000 |
-| GL | 27 000 |
-| GR | 8 000 |
-| JU | 29 000 |
-| LU | 79 000 |
-| NE | 83 000 |
-| NW | 5 000 |
+| FR | 50 000 |
+| GE | 50 000 |
+| GL | 29 000 |
+| GR | 10 000 |
+| JU | 51 000 |
+| LU | 65 000 |
+| NE | 55 000 |
+| NW | 6 000 |
 | OW | 13 000 |
-| SG | 176 000 |
-| SH | 36 000 |
-| SO | 81 000 |
-| SZ | 20 000 |
-| TG | 61 000 |
-| TI | 95 000 |
-| UR | 8 000 |
-| VD | 73 000 |
-| VS | 127 000 |
-| ZG | 30 000 |
-| ZH | 158 000 |
+| SG | 133 000 |
+| SH | 30 000 |
+| SO | 83 000 |
+| SZ | 22 000 |
+| TG | 63 000 |
+| TI | 91 000 |
+| UR | 7 000 |
+| VD | 68 000 |
+| VS | 155 000 |
+| ZG | 29 000 |
+| ZH | 133 000 |
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 1027).
 [^2]: RS 814.018
