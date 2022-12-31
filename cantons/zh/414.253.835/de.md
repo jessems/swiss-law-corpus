@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213614/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ gen an den
 ECTS-Credits mit mindestens guten Leistungen,
 Bachelorabschluss
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -132,7 +132,7 @@ Bestehensvoraussetzungen
 Noten der promotionsrelevanten Module. Die Modulnoten werden nach
 ECTS-Credits gewichtet.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -153,7 +153,7 @@ Wahlpflichtmodule überzählig sind.
 
 Titel
 
-§ 16. Der Masterstudiengang wird mit folgendem Titel abgeschlossen: «Master of Science ZFH in Wirtschaftsinformatik».
+§ 16.6 Der Masterstudiengang wird mit folgendem Titel abgeschlossen: «Master of Science ZHAW in Wirtschaftsinformatik».
 
 F. Schlussbestimmungen
 Aufhebung bisherigen Rechts
@@ -178,6 +178,8 @@ OS 75, 44; Begründung siehe ABl 2019-11-01. Vom Fachhochschulrat genehmigt am 1
 1. Februar 2022.
 5 Fassung gemäss B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit
 1. Februar 2022.
+6 Fassung gemäss B vom 2. Juni 2022 (OS 77, 519; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
 
@@ -192,12 +194,12 @@ für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die
 Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
