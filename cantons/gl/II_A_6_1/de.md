@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/2310/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/2349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Personalwesen \*
 
 (Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.07.2022)
+Vom 05.05.2002 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -91,7 +91,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 ###### Art. 9 \* Anstellungsinstanzen
 
-<sup>1</sup> Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen sowie den Leiter oder die Leiterin Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste Staatsanwältin.
+<sup>1</sup> Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen, den Leiter oder die Leiterin der Fachstelle Datenschutz sowie den Leiter oder die Leiterin Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste Staatsanwältin. \*
 
 <sup>2</sup> Die Verwaltungskommission der Gerichte wählt nach Massgabe des Gerichtsorganisationsgesetzes die Angestellten der Gerichtsverwaltung.
 
@@ -127,7 +127,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 <sup>1</sup> Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung unbefristet.
 
-<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt. \*
+<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen, der Leiter oder die Leiterin der Fachstelle Datenschutz sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt. \*
 
 # 3. Rechte des Personals
 
@@ -225,7 +225,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 ###### Art. 26 \* Geheimhaltungspflicht \*
 
-<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. \*
+<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^4] besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht. \*
 
 <sup>2</sup> Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses. \*
 
@@ -256,7 +256,8 @@ Vom 05.05.2002 (Stand 01.07.2022)
 - g. \* die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 - h. \* die ordentlichen Gerichtsschreiberinnen und -schreiber;
 - i. \* die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
-- j. \* der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Schlichtungsbehörde.
+- j. \* der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Schlichtungsbehörde;
+- k. \* der Leiter oder die Leiterin der Fachstelle Datenschutz.
 
 ###### Art. 29 Arbeitszeit
 
@@ -268,11 +269,11 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 ###### Art. 31 Haftung für Schaden
 
-<sup>1</sup> Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten zufügen, richtet sich nach dem Staatshaftungsgesetz[^4].
+<sup>1</sup> Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten zufügen, richtet sich nach dem Staatshaftungsgesetz[^5].
 
 ###### Art. 32 Ausstand
 
-<sup>1</sup> Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung[^5] und nach den gesetzlichen Verfahrensordnungen.
+<sup>1</sup> Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung[^6] und nach den gesetzlichen Verfahrensordnungen.
 
 ###### Art. 33 \* Zuwendungen und andere Vorteile
 
@@ -395,7 +396,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 <sup>1</sup> Die Wahlbehörden können von der Wiederwahl von Angestellten absehen, wenn zureichende Gründe vorliegen.
 
-<sup>2</sup> Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung[^6]. Wird eine Nichtwiederwahl erwogen, so führt der Regierungsrat die Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates auf.
+<sup>2</sup> Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung[^7]. Wird eine Nichtwiederwahl erwogen, so führt der Regierungsrat die Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates auf.
 
 <sup>3</sup> Bei Beschwerden betreffend das Wiederwahlverfahren vor dem Landrat gilt Artikel 55 Absatz 3 sinngemäss.
 
@@ -456,7 +457,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 <sup>3</sup> Beschwerden gegen vorsorgliche Massnahmen gemäss Artikel 54a und gegen durch den Kanton ausgesprochene ordentliche Kündigungen, Kündigungen aus wichtigem Grund, angeordnete vorzeitige Pensionierungen oder disziplinarische Entlassungen von auf Amtsdauer gewählten Angestellten haben nur aufschiebende Wirkung, sofern dies die Beschwerdeinstanz von Amtes wegen oder auf Antrag anordnet. \*
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^7]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^8]
 
 ###### Art. 55a \* Beschwerdeentscheid bei Kündigungen
 
@@ -518,7 +519,7 @@ Vom 05.05.2002 (Stand 01.07.2022)
 
 ###### Art. 61 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^8]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^9]
 
 ###### Art. 62 Inkrafttreten
 
@@ -649,6 +650,11 @@ SBE VIII/4 238
 | 07.05.2017 | 01.07.2018 | Art. 28 Abs. 1, j. | eingefügt | SBE 2017 16 |
 | 05.09.2021 | 01.07.2022 | Art. 14 Abs. 2 | geändert | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 28 Abs. 1, j. | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 9 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 2 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 26 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 28 Abs. 1, j. | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 28 Abs. 1, k. | eingefügt | SBE 2022 47 |
 | 01.05.2022 | 01.07.2022 | Art. 19 Abs. 2 | geändert | SBE 2022 27 |
 | 01.05.2022 | 01.07.2022 | Art. 19a | Sachüberschrift geänd. | SBE 2022 27 |
 | 01.05.2022 | 01.07.2022 | Art. 19a Abs. 1 | geändert | SBE 2022 27 |
@@ -683,10 +689,12 @@ SBE VIII/4 238
 | Art. 8 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 9 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 9 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 399 |
+| Art. 9 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 11\* Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 12 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 14 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 14 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 14 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 18 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
 | Art. 18 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 18 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
@@ -714,6 +722,7 @@ SBE VIII/4 238
 | Art. 26 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 26 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
 | Art. 26 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 26 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 26 Abs. 2 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 26 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 26 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
@@ -736,6 +745,8 @@ SBE VIII/4 238
 | Art. 28 Abs. 1, i. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 28 Abs. 1, j. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2017 16 |
 | Art. 28 Abs. 1, j. | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 28 Abs. 1, j. | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
+| Art. 28 Abs. 1, k. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 | Art. 33 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 36 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 37 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
@@ -793,8 +804,9 @@ SBE VIII/4 238
 [^1]: GS III A/2
 [^2]: SR 834.1
 [^3]: GS II D/2/1
-[^4]: GS II F/2
-[^5]: GS I A/1/1
-[^6]: GS II A/2/3
-[^7]: GS III G/1
-[^8]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^4]: GS I F/1
+[^5]: GS II F/2
+[^6]: GS I A/1/1
+[^7]: GS II A/2/3
+[^8]: GS III G/1
+[^9]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
