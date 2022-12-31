@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Justizvollzug"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200859/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,20 +15,19 @@ format: "pdf"
 
 Ordonnance
 sur l'exécution judiciaire (OEJ)
-du 22.08.2018 (état au 01.04.2021)
+du 22.08.2018 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 3, 10, alinéa 3, 11, alinéa 2, 16, alinéa 6, 23, alinéa 3 et
 65, alinéa 1 de la loi du 23 janvier 2018 sur l'exécution judiciaire (LEJ)1) et l'article 12e de la loi du 20 janvier 2009 portant introduction de la loi fédérale sur
-l'asile et de la loi fédérale sur les étrangers (LiLFAE) 2),
+l'asile et de la loi fédérale sur les étrangers (LiLFAE)2),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
 1 Organisation et tâches
 1.1 Autorités d'exécution judiciaire
 1.1.1 Services compétents de la Direction de la sécurité *
-Art. 1
-Office de l'exécution judiciaire
+Art. 1 Office de l'exécution judiciaire
 1
 L'Office de l'exécution judiciaire est le service compétent de la Direction de la
 sécurité en matière d'exécution judiciaire. L'article 2 est réservé. *
@@ -36,8 +35,7 @@ sécurité en matière d'exécution judiciaire. L'article 2 est réservé. *
 
 L'Office de l'exécution judiciaire édicte un règlement d'organisation.
 
-Art. 2
-Office de la population *
+Art. 2 Office de la population *
 1
 Le Service des migrations de l'Office de la population est le service compétent de la Direction de la sécurité en matière d'exécution des expulsions au
 sens du Code pénal suisse du 21 décembre 1937 (CP)3) et ordonne les mesures qui s'y rapportent. *
@@ -71,8 +69,7 @@ assume toutes les tâches liées à l'assistance de probation.
 
 1.2 Établissements d'exécution
 1.2.1 Généralités
-Art. 4
-Règlement
+Art. 4 Règlement
 1
 Chaque établissement d'exécution édicte un règlement.
 2
@@ -83,8 +80,7 @@ l'exécution.
 
 Les règlements des prisons et des établissements pénitentiaires doivent être
 approuvés par le chef ou la cheffe de l'Office de l'exécution judiciaire.
-Art. 5
-Comités consultatifs
+Art. 5 Comités consultatifs
 1
 Les directions des établissements d'exécution peuvent, avec l'accord du chef
 ou de la cheffe de l'Office de l'exécution judiciaire, mettre sur pied des comités
@@ -106,7 +102,7 @@ n'exercent pas de fonction de surveillance et n'ont pas compétence pour donner 
 
 4
 
-L'indemnisation des membres des comités consultatifs est régie par l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres des commissions cantonales1).
+L'indemnisation des membres des comités consultatifs est régie par l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres des commissions cantonales4).
 
 1.2.2 Prisons
 Art. 6
@@ -116,8 +112,7 @@ régionale de Berthoud, la Prison régionale de Bienne, la Prison régionale de
 Moutier et la Prison régionale de Thoune.
 
 1.2.3 Établissements pénitentiaires
-Art. 7
-Établissement pénitentiaire de Hindelbank
+Art. 7 Établissement pénitentiaire de Hindelbank
 1
 L'Établissement pénitentiaire de Hindelbank sert à l'exécution
 a
@@ -132,8 +127,7 @@ d
 d'internements.
 2
 Il n'accueille que des femmes adultes.
-Art. 8
-Établissement pénitentiaire de St-Jean
+Art. 8 Établissement pénitentiaire de St-Jean
 1
 L'Établissement pénitentiaire de St-Jean sert à l'exécution
 a
@@ -146,15 +140,14 @@ c
 d'internements.
 2
 Il n'accueille que des hommes adultes.
-Art. 9
-Établissement pénitentiaire de Thorberg
+Art. 9 Établissement pénitentiaire de Thorberg
 1
 L'Établissement pénitentiaire de Thorberg sert à l'exécution
 a
 b
 c
 d
-1)
+4)
 
 de peines privatives de liberté,
 de mesures institutionnelles de droit pénal,
@@ -170,8 +163,7 @@ RSB 152.256
 
 Il n'accueille que des hommes adultes.
 
-Art. 10
-Établissement pénitentiaire de Witzwil
+Art. 10 Établissement pénitentiaire de Witzwil
 1
 L'Établissement pénitentiaire de Witzwil sert à l'exécution
 a
@@ -193,16 +185,15 @@ a
 
 de mesures pénales de protection entraînant la privation de liberté et de
 privations de liberté au sens de la loi fédérale du 20 juin 2003 régissant la
-condition pénale des mineurs (droit pénal des mineurs, DPMin) 1),
+condition pénale des mineurs (droit pénal des mineurs, DPMin)5),
 b
 de mesures de protection de l'enfant au sens du Code civil suisse du 10
-décembre 1907 (CC)2).
+décembre 1907 (CC)6).
 2
 Il n'accueille que des femmes mineures.
 
 1.2.5 Autres établissements d'exécution
-Art. 12
-Droit applicable
+Art. 12 Droit applicable
 1
 Les autres établissements d'exécution doivent se conformer au droit fédéral
 et au droit cantonal.
@@ -213,13 +204,9 @@ de l'exécution, dans la mesure où l'autorité d'exécution n'en décide pas au
 3
 
 Les dispositions des articles 14 et 16 LEJ concernant les établissements privés sont réservées.
-Art. 13
-Division cellulaire de l'Hôpital de l'Île
-1
-La Division cellulaire de l'Hôpital de l'Île accueille et soigne les personnes détenues souffrant de troubles somatiques ou psychiques qui ne peuvent pas être
-admises dans un autre établissement hospitalier pour des raisons de sécurité.
-1)
-2)
+
+5)
+6)
 
 RS 311.1
 RS 210
@@ -228,6 +215,10 @@ RS 210
 
 341.11
 
+Art. 13 Division cellulaire de l'Hôpital de l'Île
+1
+La Division cellulaire de l'Hôpital de l'Île accueille et soigne les personnes détenues souffrant de troubles somatiques ou psychiques qui ne peuvent pas
+être admises dans un autre établissement hospitalier pour des raisons de sécurité.
 2
 
 La direction médicale de la Clinique universitaire de médecine interne générale de l'Hôpital de l'Île est responsable des soins médicaux prodigués aux personnes détenues et de la coordination de la collaboration avec d'autres services du domaine médical.
@@ -239,8 +230,7 @@ L'Office de l'exécution judiciaire est responsable de la sûreté.
 1.3.1 Octroi d'autorisations à des établissements privés pour l'exécution
 de peines privatives de liberté et de mesures privatives de liberté de
 droit pénal concernant des adultes
-Art. 14
-Procédure
+Art. 14 Procédure
 1
 Les établissements privés qui souhaitent exécuter des peines privatives de liberté et des mesures privatives de liberté de droit pénal concernant des
 adultes en vertu de l'article 14, alinéa 1 LEJ doivent déposer une demande
@@ -268,18 +258,17 @@ attestation de la commune où est sis l'établissement que cette dernière a
 pris connaissance de la demande.
 3
 La Direction de la sécurité statue sur la demande. *
-Art. 15
-Surveillance
-1
-L'Office de l'exécution judiciaire exerce la surveillance sur l'exécution de
-peines privatives de liberté et de mesures privatives de liberté de droit pénal
-concernant des adultes dans des établissements privés; il informe la Direction
-de la sécurité périodiquement et en cas d'événement particulier. *
 
 341.11
 
 6
 
+Art. 15 Surveillance
+1
+L'Office de l'exécution judiciaire exerce la surveillance sur l'exécution de
+peines privatives de liberté et de mesures privatives de liberté de droit pénal
+concernant des adultes dans des établissements privés; il informe la Direction
+de la sécurité périodiquement et en cas d'événement particulier. *
 2
 
 Il est habilité à effectuer des visites de contrôle pour s'assurer du respect des
@@ -289,8 +278,7 @@ rapports et à charger des spécialistes de réaliser des contrôles.
 
 Il publie une liste des établissements privés.
 
-Art. 16
-Durée, retrait et révocation de l'autorisation
+Art. 16 Durée, retrait et révocation de l'autorisation
 1
 L'autorisation d'exécuter des peines privatives de liberté et des mesures privatives de liberté de droit pénal concernant des adultes est délivrée pour une
 durée indéterminée.
@@ -311,8 +299,7 @@ Elle révoque l'autorisation s'il s'avère que les conditions légales à son oc
 n'étaient pas remplies.
 
 1.3.2 Autorisation d'exploiter pour établissements privés
-Art. 17
-Procédure
+Art. 17 Procédure
 1
 Les établissements privés qui souhaitent obtenir une autorisation d'exploiter
 en vertu de l'article 14, alinéa 2 LEJ doivent déposer une demande auprès de
@@ -324,17 +311,15 @@ La demande est soumise à la législation sur l'aide sociale par analogie, notam
 
 La Direction de la sécurité statue sur la demande. *
 
-Art. 18
-Surveillance
-1
-L'Office de l'exécution judiciaire exerce la surveillance sur l'exploitation des
-établissements privés en appliquant la législation sur l'aide sociale par analogie; il informe la Direction de la sécurité périodiquement et en cas d'événement
-particulier. *
-
 7
 
 341.11
 
+Art. 18 Surveillance
+1
+L'Office de l'exécution judiciaire exerce la surveillance sur l'exploitation des
+établissements privés en appliquant la législation sur l'aide sociale par analogie; il informe la Direction de la sécurité périodiquement et en cas d'événement
+particulier. *
 2
 
 Il est habilité à effectuer des visites de contrôle pour s'assurer du respect des
@@ -342,10 +327,9 @@ prescriptions légales et des conditions liées à l'autorisation, à demander d
 rapports et à charger des spécialistes de réaliser des contrôles.
 
 1.3.3 Personnes privées
-Art. 19
-Bénévoles
+Art. 19 Bénévoles
 1
-L'Office de l'exécution judiciaire collabore avec un nombre suffisant de béné voles au profil adéquat.
+L'Office de l'exécution judiciaire collabore avec un nombre suffisant de bénévoles au profil adéquat.
 2
 
 Il dirige les bénévoles sur le plan professionnel et veille à ce qu'ils suivent des
@@ -358,8 +342,7 @@ construction et de l'entretien de relations avec le monde extérieur.
 4
 
 Ils fournissent leur travail gratuitement; l'Office de l'exécution judiciaire les indemnise pour leurs frais.
-Art. 20
-Surveillance
+Art. 20 Surveillance
 1
 Les personnes privées sont surveillées par le service qui fait appel à elles.
 
@@ -367,24 +350,21 @@ Les personnes privées sont surveillées par le service qui fait appel à elles.
 2.1 Peines privatives de liberté et mesures privatives de liberté de droit
 pénal
 2.1.1 Procédure d'exécution
-Art. 21
-Exécution anticipée des peines et des mesures
+Art. 21 Exécution anticipée des peines et des mesures
 1
 L'autorité pénale qui autorise l'exécution anticipée d'une peine ou d'une mesure en informe la SPESP sans délai.
 2
 
 La SPESP fixe le début et le lieu de l'exécution anticipée par voie de décision.
 
-Art. 22
-Communication et transmission de la décision et du dossier pénal
-1
-L'autorité pénale communique sa décision à la SPESP dans les dix jours à
-compter de son entrée en force.
-
 341.11
 
 8
 
+Art. 22 Communication et transmission de la décision et du dossier pénal
+1
+L'autorité pénale communique sa décision à la SPESP dans les dix jours à
+compter de son entrée en force.
 2
 
 Elle lui communique immédiatement le dispositif d'une décision sans attendre
@@ -396,17 +376,15 @@ b
 la personne condamnée est placée en détention pour des motifs de sûreté.
 3
 Elle lui remet le dossier pénal dans la mesure nécessaire.
-Art. 23
-Moment de l'exécution
+Art. 23 Moment de l'exécution
 1
 En règle générale, l'exécution d'une peine privative de liberté ou d'une mesure pénale privative de liberté débute au plus tard six mois après l'entrée en
 force de la condamnation.
 2
 
 Les dispositions du Code de procédure pénale suisse du 5 octobre 2007
-(Code de procédure pénale, CPP)1) concernant l'exécution immédiate sont réservées.
-Art. 24
-Placement
+(Code de procédure pénale, CPP)7) concernant l'exécution immédiate sont réservées.
+Art. 24 Placement
 1
 La SPESP ordonne le placement de la personne condamnée en exécution
 d'une peine privative de liberté ou d'une mesure de droit pénal par voie de décision.
@@ -433,11 +411,8 @@ La SPESP détermine le lieu d'exécution.
 
 Les personnes condamnées qui se trouvent en liberté reçoivent en principe une décision de convocation à l'exécution de la peine privative de liberté
 ou de la mesure pénale avant la décision de placement.
-Art. 25
-Transfert
-1
-Lorsque le placement est ordonné par une autorité cantonale bernoise, l'Office de l'exécution judiciaire se charge du transport en cas de transfert d'un établissement qui lui est rattaché à un autre établissement du canton de Berne.
-1)
+
+7)
 
 RS 312.0
 
@@ -445,6 +420,9 @@ RS 312.0
 
 341.11
 
+Art. 25 Transfert
+1
+Lorsque le placement est ordonné par une autorité cantonale bernoise, l'Office de l'exécution judiciaire se charge du transport en cas de transfert d'un établissement qui lui est rattaché à un autre établissement du canton de Berne.
 2
 
 Il peut se charger du transport au sens de l'alinéa 1 lorsque le placement est
@@ -453,9 +431,7 @@ ordonné par une autorité d'un autre canton ou par la Confédération.
 
 Il peut faire appel à la Police cantonale ou aux services de sauvetage en cas
 de besoin.
-Art. 26
-
-Formes d'exécution particulières
+Art. 26 Formes d'exécution particulières
 1. Procédure
 1
 La personne condamnée peut, dans les 14 jours à réception de la décision de
@@ -481,36 +457,35 @@ d'exécution particulière.
 
 La SPESP statue sur la demande et, en cas d'admission, fixe les conditions à
 respecter dans sa décision.
-Art. 27
-2. Semi-détention
+Art. 27 2. Semi-détention
 1
 La semi-détention peut être ordonnée
 a
+b
+c
 
 s'il n'y a pas lieu de craindre que la personne condamnée s'enfuie ou
 commette d'autres infractions;
-b
 si la personne condamnée exerce, en dehors de l'établissement d'exécution, une activité régulière, qu'il s'agisse d'un travail, d'une formation ou
 d'une occupation, pendant au moins 20 heures par semaine;
-c
 si les circonstances personnelles, familiales ou professionnelles de la personne condamnée ne s'y opposent pas et
-d
-s'il y a lieu de présumer que la personne condamnée saura assumer les
-contraintes liées à cette forme d'exécution et n'abusera pas de la
-confiance qui lui est faite.
-2
-Les tâches domestiques et d'éducation équivalent en principe à du travail.
 
 341.11
 
 10
 
+d
+
+s'il y a lieu de présumer que la personne condamnée saura assumer les
+contraintes liées à cette forme d'exécution et n'abusera pas de la
+confiance qui lui est faite.
+2
+Les tâches domestiques et d'éducation équivalent en principe à du travail.
 3
 
 Les personnes étrangères doivent disposer d'un droit de séjour en Suisse et
 être habilitées à y exercer une activité professionnelle ou à y suivre une formation ou un perfectionnement.
-Art. 28
-3. Travail d'intérêt général
+Art. 28 3. Travail d'intérêt général
 1
 Le travail d'intérêt général peut être ordonné
 a
@@ -532,8 +507,7 @@ contraintes liées à cette forme d'exécution et n'abusera pas de la
 confiance qui lui est faite.
 2
 Les personnes étrangères doivent disposer d'un droit de séjour en Suisse.
-Art. 29
-4. Surveillance électronique
+Art. 29 4. Surveillance électronique
 1
 La surveillance électronique peut être ordonnée
 a
@@ -541,8 +515,6 @@ b
 c
 d
 e
-f
-g
 
 s'il n'y a pas lieu de craindre que la personne condamnée s'enfuie ou
 commette d'autres infractions;
@@ -554,15 +526,17 @@ transmission électronique des données de l'appareil via un raccordement
 fixe ou mobile;
 si la personne condamnée est disposée à permettre à la SPESP d'accéder à son logement, même sans rendez-vous;
 si les personnes adultes partageant le logement de la personne condamnée y consentent;
-si la personne condamnée approuve le plan d'exécution;
-si les circonstances personnelles, familiales ou professionnelles de la personne condamnée ne s'y opposent pas et
 
 11
 
 341.11
 
-h
+f
+g
 
+si la personne condamnée approuve le plan d'exécution;
+si les circonstances personnelles, familiales ou professionnelles de la personne condamnée ne s'y opposent pas et
+h
 s'il y a lieu de présumer que la personne condamnée saura assumer les
 contraintes liées à cette forme d'exécution et n'abusera pas de la
 confiance qui lui est faite.
@@ -571,9 +545,8 @@ Les tâches domestiques et d'éducation équivalent en principe à du travail.
 3
 
 Les personnes étrangères doivent disposer d'un droit de séjour en Suisse et
-être habilitées à y exercer une activité professionnelle ou à y suivre une forma tion ou un perfectionnement.
-Art. 30
-5. Entraide judiciaire
+être habilitées à y exercer une activité professionnelle ou à y suivre une formation ou un perfectionnement.
+Art. 30 5. Entraide judiciaire
 1
 Dans le cadre de l'entraide judiciaire, la SPESP peut
 a
@@ -600,18 +573,16 @@ détenue en vue d'améliorer ses perspectives d'amendement (pronostic légal).
 La personne détenue doit participer activement à l'atteinte des objectifs de
 l'exécution.
 
-2.1.3 Admission et hébergement
-Art. 32
-Admission
-1
-Une fois admise dans un établissement d'exécution, la personne détenue a la
-possibilité d'avoir un entretien avec la direction ou le service d'encadrement
-et d'assistance sociale.
-
 341.11
 
 12
 
+2.1.3 Admission et hébergement
+Art. 32 Admission
+1
+Une fois admise dans un établissement d'exécution, la personne détenue a la
+possibilité d'avoir un entretien avec la direction ou le service d'encadrement
+et d'assistance sociale.
 2
 
 Elle est informée de ses droits et de ses devoirs; le règlement de l'établissement et d'autres prescriptions d'exécution pertinentes sont mis à sa disposition.
@@ -623,8 +594,7 @@ comprennent.
 
 L'établissement d'exécution s'enquiert des conditions de vie, de l'état de santé
 et des besoins de la personne détenue.
-Art. 33
-Hébergement
+Art. 33 Hébergement
 1
 En règle générale, la personne détenue est placée dans une cellule individuelle.
 2
@@ -633,17 +603,13 @@ Elle est placée dans une cellule à plusieurs lits si des raisons de constructi
 ou d'exploitation l'exigent ou qu'il existe un danger pour sa vie ou sa santé.
 3
 
-Elle peut aménager sa cellule avec ses propres affaires, de manière adéquate
-et dans le cadre des prescriptions d'exécution; elle doit ce faisant garantir le
-respect de la sécurité, de l'ordre et des objectifs de l'exécution.
+Elle peut aménager sa cellule avec ses propres affaires, de manière adéquate et dans le cadre des prescriptions d'exécution; elle doit ce faisant garantir le respect de la sécurité, de l'ordre et des objectifs de l'exécution.
 
 2.1.4 Planification de l'exécution
-Art. 34
-Planification de l'exécution
+Art. 34 Planification de l'exécution
 1
 La SPESP dirige et coordonne la planification de l'exécution.
-Art. 35
-Plan d'exécution
+Art. 35 Plan d'exécution
 1
 Si la durée prévue du séjour dans l'établissement d'exécution dépasse six
 mois, ce dernier établit un plan d'exécution qui tient compte de la planification
@@ -655,14 +621,20 @@ domaines suivants:
 a
 b
 c
+
+travail, formation et perfectionnement,
+réparation,
+thérapie,
+
+13
+
+341.11
+
 d
 e
 f
 g
 
-travail, formation et perfectionnement,
-réparation,
-thérapie,
 relations avec le monde extérieur,
 assistance,
 loisirs,
@@ -670,17 +642,12 @@ préparation à la libération.
 3
 Pendant l'exécution, le plan d'exécution est examiné à intervalles réguliers et
 adapté à l'évolution de la personne détenue.
-
-13
 4
-
-341.11
 
 L'établissement d'exécution communique le plan d'exécution à la SPESP.
 
 2.1.5 Phases de l'exécution et libération
-Art. 36
-Généralités
+Art. 36 Généralités
 1
 La SPESP peut ordonner les phases de l’exécution suivantes afin de permettre à la personne détenue d'atteindre les objectifs de l'exécution et de se
 réintégrer progressivement dans la société:
@@ -705,14 +672,12 @@ La décision d'ordonner une phase peut être assortie de conditions.
 
 Elle peut révoquer une phase si la personne détenue ne fait pas ses preuves.
 
-Art. 37
-Détention cellulaire
+Art. 37 Détention cellulaire
 1
 Pendant la phase de détention cellulaire, la personne détenue vit séparée des
 autres personnes détenues dans l'établissement d'exécution pendant le temps
 de travail, de loisirs et de repos.
-Art. 38
-Exécution ordinaire en milieu fermé et ouvert
+Art. 38 Exécution ordinaire en milieu fermé et ouvert
 1
 Pendant la phase d'exécution ordinaire, la personne détenue passe en général son temps de travail, de loisirs et de repos dans l'établissement d'exécution.
 2
@@ -720,6 +685,11 @@ Pendant la phase d'exécution ordinaire, la personne détenue passe en général
 L'exécution ordinaire en milieu fermé a lieu dans un établissement fermé ou
 dans la section fermée d'un établissement ouvert qui prend des précautions particulières au niveau de son organisation, de son architecture et de son
 personnel afin d'assurer la sécurité.
+
+341.11
+
+14
+
 3
 
 L'exécution ordinaire en milieu ouvert a lieu dans un établissement ouvert qui
@@ -728,13 +698,7 @@ prend des précautions de sécurité de moindre envergure.
 
 Pendant la phase d'exécution ordinaire, l'établissement d'exécution peut prévoir des phases intermédiaires, en particulier le placement dans une section de
 sécurité renforcée, l'occupation externe et le logement externe.
-
-341.11
-
-14
-
-Art. 39
-Travail externe
+Art. 39 Travail externe
 1
 Pendant la phase de travail externe, la personne détenue travaille en dehors
 de l'établissement d'exécution et passe son temps de loisirs et de repos
@@ -753,13 +717,11 @@ exécutée.
 En cas de sursis partiel à l'exécution d'une peine privative de liberté, la phase
 de travail externe peut être ordonnée au plus tôt une fois que la moitié de la
 part ferme de la peine a été exécutée.
-Art. 40
-Travail et logement externes
+Art. 40 Travail et logement externes
 1
 Pendant la phase de travail et logement externes, la personne détenue loge
 et travaille en dehors de l'établissement d'exécution.
-Art. 41
-Surveillance électronique
+Art. 41 Surveillance électronique
 1
 La phase de surveillance électronique peut être ordonnée à la place du travail
 externe ou des travail et logement externes.
@@ -777,8 +739,12 @@ devoirs de la personne détenue, selon l'article 103.
 3
 Les jours sans travail, sans formation ni perfectionnement ou sans occupation, la SPESP peut autoriser la personne détenue à passer au maximum
 48 heures de temps libre par semaine en dehors de son logement.
-Art. 42
-Libération conditionnelle
+
+15
+
+341.11
+
+Art. 42 Libération conditionnelle
 1
 Si les conditions prévues par le CP sont remplies, la personne détenue est libérée conditionnellement de l'exécution de sa peine privative de liberté ou de
 sa mesure privative de liberté de droit pénal.
@@ -786,11 +752,6 @@ sa mesure privative de liberté de droit pénal.
 
 La SPESP examine la libération conditionnelle d'office et demande à cet effet
 un rapport à l'établissement d'exécution.
-
-15
-
-341.11
-
 3
 
 En règle générale, elle ordonne une assistance de probation pour la durée du
@@ -799,8 +760,7 @@ délai d'épreuve.
 
 Elle peut imposer des règles de conduite à la personne libérée.
 
-Art. 43
-Libération définitive
+Art. 43 Libération définitive
 1
 La libération définitive intervient
 a
@@ -813,13 +773,14 @@ fait ses preuves;
 pour une mesure, lorsque les conditions prévues par le CP sont remplies.
 
 2.1.6 Valeurs patrimoniales
-Art. 44
-Principes
+Art. 44 Principes
 1
-L'établissement d'exécution gère un compte libre, un compte d'affectation et
-un compte bloqué au nom de chaque personne détenue.
+L'établissement d'exécution gère au nom de chaque personne détenue *
+a * un compte libre,
+b * un compte d'affectation (compte bloqué 1),
+c * un compte bloqué (compte bloqué 2),
+d * au besoin, un compte de réparation (compte bloqué 3).
 2
-
 Il établit en règle générale un budget conjointement avec la personne détenue
 en tenant compte des exigences de la législation sur l'aide sociale.
 3
@@ -830,17 +791,20 @@ charge d'établir le budget conjointement avec la personne détenue.
 
 L'Office de l'exécution judiciaire règle les détails relatifs aux comptes dans le
 respect des articles 45 à 48.
-Art. 45
-Compte libre
+Art. 45 Compte libre
 1
 Le compte libre sert à couvrir les dépenses personnelles, en particulier pour
 les besoins quotidiens.
+
+341.11
 2
+
+16
+
+Y sont en particulier versés
 
 a
 b
-
-Y sont en particulier versés
 
 l'argent liquide que la personne détenue a sur elle à son admission;
 l'argent liquide que la personne détenue reçoit de la part de visiteurs ou
@@ -853,13 +817,7 @@ l'article 21, alinéa 5 LEJ.
 3
 La direction de l'établissement d'exécution peut fixer un plafond d'alimentation
 du compte libre et verser les montants excédentaires sur le compte d'affectation.
-
-341.11
-
-16
-
-Art. 46
-Compte d'affectation
+Art. 46 Compte d'affectation (compte bloqué 1) *
 1
 Le compte d'affectation sert à couvrir les dépenses personnelles.
 2
@@ -878,13 +836,28 @@ les indemnités journalières de l'assurance-accidents et de l'assurancemaladie.
 3
 L'établissement d'exécution peut effectuer des prélèvements sur le compte
 d'affectation ou en autoriser sur demande de la personne détenue.
-Art. 47
-Compte bloqué
+Art. 47 Compte bloqué (compte bloqué 2) *
 1
 Le compte bloqué sert à la constitution d'une réserve pour la période qui suit
 la libération.
-Art. 48
-Départ et libération
+2
+
+La direction de l'établissement d'exécution peut autoriser des prélèvements
+sur le compte bloqué à la demande de la personne détenue, si les soldes du
+compte libre et du compte d'affectation sont insuffisants et *
+a
+b
+
+que les prélèvements ont un lien direct avec la préparation à la libération
+ou
+qu'au moment de sa demande, la personne détenue n'a pas de perspective réaliste d'allégement dans l'exécution et que le solde du compte bloqué après prélèvement correspond au moins à la franchise sur la fortune
+selon les prescriptions de la législation sur l'aide sociale.
+
+17
+
+341.11
+
+Art. 48 Départ et libération
 1
 Au moment où elle quitte l'établissement d'exécution, la personne détenue reçoit un relevé de ses comptes.
 2
@@ -898,8 +871,7 @@ compétent en matière d'octroi d'aide sociale.
 Les versements en espèces sont effectués contre quittance.
 
 2.1.7 Objets
-Art. 49
-Principes
+Art. 49 Principes
 1
 La direction de l'établissement d'exécution détermine les objets appartenant à
 la personne détenue qui lui sont confisqués pour des motifs de sécurité, de
@@ -911,16 +883,10 @@ détenue, entreposés ou envoyés à des tiers par l'établissement d'exécution
 3
 
 La personne détenue est responsable des objets qui ne lui sont pas confisqués.
-
-17
-
-341.11
-
 4
 
 L'établissement d'exécution veille à ce que la personne détenue puisse acheter les objets dont elle a besoin pour son usage quotidien.
-Art. 50
-Départ
+Art. 50 Départ
 1
 Les objets de valeur qu'une personne détenue laisse dans l'établissement
 d'exécution à son départ sont réalisés dans un délai de cinq ans et les autres
@@ -929,8 +895,7 @@ objets dans un délai d'un an, à compter de son départ.
 
 Le produit de la réalisation est versé sur un fonds de soutien aux victimes et à
 leurs proches ou de soutien aux personnes détenues.
-Art. 51
-Responsabilité
+Art. 51 Responsabilité
 1
 La personne détenue est responsable des dommages qu'elle cause de manière fautive et qui ne sont pas dus à une utilisation normale.
 2
@@ -941,13 +906,15 @@ d'affectation pour réparer les dommages.
 
 En cas de dommage intentionnel, la poursuite disciplinaire ou pénale est réservée.
 
+341.11
+
+18
+
 2.1.8 Travail, formation et perfectionnement
-Art. 52
-Travail
+Art. 52 Travail
 1
 L'attribution à une place de travail tient compte de l'état de santé de la personne détenue et, dans la mesure du possible, de ses aptitudes, de sa formation et de ses intérêts.
-Art. 53
-Formation et perfectionnement
+Art. 53 Formation et perfectionnement
 1
 La personne détenue qui a la capacité et la motivation nécessaires peut, dans
 la mesure du possible, suivre une formation ou un perfectionnement correspondant à ses aptitudes.
@@ -961,11 +928,6 @@ L'établissement d'exécution fixe dans quelle mesure le temps passé à apprend
 4
 
 Il encourage les formations élémentaires, les apprentissages ou d'autres formations et perfectionnements scolaires par des cours à l'interne ou par correspondance.
-
-341.11
-
-18
-
 5
 
 Les personnes détenues en exécution ordinaire en milieu ouvert peuvent être
@@ -974,8 +936,7 @@ l'établissement.
 
 2.1.9 Rémunération du travail et indemnité en cas de formation ou de
 perfectionnement
-Art. 54
-Principes
+Art. 54 Principes
 1
 La personne détenue reçoit une rémunération en rapport avec ses prestations
 et adaptée aux circonstances.
@@ -986,49 +947,46 @@ est déterminé sur la base du tarif moyen fixé périodiquement par la confére
 du Concordat de la Suisse du Nord-Ouest et de la Suisse centrale sur l'exécution des peines et mesures.
 3
 
-Par mois d'exécution, 50 francs sont prélevés sur la rémunération et versés
-sur le compte bloqué; le reste est versé sur le compte d'affectation et sur le
-compte libre, à hauteur d'au moins 20 pour cent sur le compte d'affectation et
-d'au moins 60 pour cent sur le compte libre.
-Art. 55
-Évaluation des prestations
+Par mois d'exécution, la rémunération est répartie comme suit: *
+
+a * au moins 50 et au plus 75 pour cent sur le compte libre,
+b * au moins 15 et au plus 40 pour cent sur le compte d'affectation,
+c * au moins 10 pour cent sur le compte bloqué.
+
+19
+
+341.11
+
+Art. 55 Évaluation des prestations
 1
 L'évaluation des prestations tient compte des possibilités de la personne détenue.
 2
 
 La personne responsable mène un entretien, en principe une fois par mois,
 avec la personne détenue afin de discuter et d'évaluer ses prestations.
-Art. 56
-Étendue du droit à la rémunération
+Art. 56 Étendue du droit à la rémunération
 1
 Pendant les heures de travail ordinaires, la personne détenue a droit à l'intégralité de la rémunération en cas de visite officielle, de comparution devant un
 tribunal, de séance de thérapie, de visite médicale, de formation ou de perfectionnement et de visite d'un avocat ou d'une avocate inscrite au registre.
 2
 
-Elle a droit à une partie de la rémunération correspondant au moins à la moitié du tarif moyen en cas de maladie, d'accident, d'incapacité de travail non
-fautive ou de manque de possibilités de travailler.
+Elle a droit à une partie de la rémunération correspondant au moins à la moitié du tarif moyen en cas de maladie (à partir du troisième jour), d'accident,
+d'incapacité de travail non fautive ou de manque de possibilités de travailler. *
 3
 
 Elle n'a pas droit à la rémunération en cas de refus de travailler, d'arrêts, de
 sortie et de congé, de visite privée, d'évasion ou d'incapacité de travail fautive,
 ni pendant les jours fériés officiels.
-
-19
-
-341.11
-
 4
 
 Elle reçoit des suppléments particuliers, fixés par la direction de l'établissement d'exécution, pour le travail qu'elle a l'ordre d'accomplir les dimanches et
 jours fériés, ou pour les heures supplémentaires qu'elle a l'ordre de fournir.
-Art. 57
-Indemnité en cas de formation ou de perfectionnement
+Art. 57 Indemnité en cas de formation ou de perfectionnement
 1
 Les dispositions de la présente sous-section s'appliquent par analogie aux indemnités versées en cas de formation ou de perfectionnement.
 
 2.1.10 Réparation
-Art. 58
-Principes
+Art. 58 Principes
 1
 La personne détenue peut fournir une réparation sur une base volontaire. Les
 réparations ordonnées par le tribunal sont réservées.
@@ -1039,8 +997,12 @@ qui l'aide à réaliser un travail sur son infraction.
 3
 
 La réparation tient compte des besoins des victimes et des possibilités financières et psychiques de la personne détenue.
-Art. 59
-Forme
+
+341.11
+
+20
+
+Art. 59 Forme
 1
 La réparation peut être fournie sous forme de travail, de prestation financière
 ou d'une autre manière.
@@ -1048,8 +1010,7 @@ ou d'une autre manière.
 
 La forme de la réparation est consignée dans le plan d'exécution.
 
-Art. 60
-Réparation directe ou substitutive
+Art. 60 Réparation directe ou substitutive
 1
 La réparation directe est fournie aux victimes ou à leurs proches, moyennant
 leur consentement.
@@ -1064,16 +1025,10 @@ Les contacts avec les victimes ou leurs proches passent par du personnel
 spécialement qualifié afin de leur éviter de nouveaux préjudices.
 
 2.1.11 Assistance médicale et alimentation
-Art. 61
-Soins médicaux
+Art. 61 Soins médicaux
 1
 Les établissements d'exécution veillent à la santé physique et psychique des
 personnes détenues en leur fournissant des soins médicaux suffisants.
-
-341.11
-
-20
-
 2
 
 Les soins médicaux sont assurés par le service de santé de l'établissement et
@@ -1087,18 +1042,20 @@ en dehors de l'établissement d'exécution.
 
 Les personnes détenues n'ont pas le libre choix du médecin.
 
-Art. 62
-Protection de la santé et hygiène
+Art. 62 Protection de la santé et hygiène
 1
 Les personnes détenues doivent se conformer aux mesures qui s'imposent
 pour la protection de la santé et l'hygiène et suivre les ordres des médecins, du
 service de santé et du personnel de l'établissement d'exécution.
-Art. 63
-Médicaments
+Art. 63 Médicaments
 1
 Les médicaments nécessitant une ordonnance ne sont délivrés que sur prescription du médecin de l'établissement d'exécution.
-Art. 64
-Mesures de prévention
+
+21
+
+341.11
+
+Art. 64 Mesures de prévention
 1
 La direction de l'établissement d'exécution veille à prendre des mesures de
 prévention pour empêcher la propagation de maladies transmissibles et les suicides, et pour informer régulièrement les personnes détenues des comportements qui favorisent la santé et de ceux qui la compromettent.
@@ -1106,8 +1063,7 @@ prévention pour empêcher la propagation de maladies transmissibles et les suic
 
 En fonction des besoins et des situations, les établissements d'exécution
 mettent du matériel d'injection stérile à disposition, à titre de mesure prophylactique contre les infections.
-Art. 65
-Alimentation
+Art. 65 Alimentation
 1
 Les personnes détenues reçoivent une alimentation équilibrée en quantité
 suffisante.
@@ -1118,19 +1074,13 @@ d'une nourriture spéciale reçoivent une alimentation particulière.
 3
 
 L'alimentation tient compte des particularités dues à une appartenance religieuse ou à un régime végétarien strict.
-Art. 66
-Assurance-accidents
+Art. 66 Assurance-accidents
 1
 Le canton contracte une assurance subsidiaire contre les accidents pour les
 personnes détenues.
 
-21
-
-341.11
-
 2.1.12 Relations avec le monde extérieur
-Art. 67
-Principes
+Art. 67 Principes
 1
 La personne détenue a le droit d'avoir des contacts avec des personnes se
 trouvant à l'extérieur de l'établissement d'exécution.
@@ -1141,14 +1091,17 @@ sécurité et l'ordre, les limiter ou les interdire, en particulier lorsqu'il y 
 craindre un abus de ce droit ou qu'un contact va à l'encontre du but de l'exécution.
 3
 
-En règle générale, la personne détenue prend à sa charge les frais engen drés par les contacts.
+En règle générale, la personne détenue prend à sa charge les frais engendrés par les contacts.
 4
 
 La direction de l'établissement d'exécution définit l'ampleur et les modalités
 des relations avec le monde extérieur, en tenant compte des dispositions suivantes.
-Art. 68
 
-Visites
+341.11
+
+22
+
+Art. 68 Visites
 1. En général
 1
 Les visites sont autorisées pendant au moins une heure par semaine.
@@ -1159,8 +1112,7 @@ La direction de l'établissement d'exécution peut prévoir une périodicité di
 
 Des objets et de l'argent liquide peuvent être remis à l'occasion d'une visite,
 dans le cadre des prescriptions d'exécution.
-Art. 69
-2. En particulier
+Art. 69 2. En particulier
 1
 Les visites officielles, les visites de médecins et les visites d'avocats inscrits
 au registre ne sont pas comptabilisées dans le contingent des visites.
@@ -1171,17 +1123,11 @@ Les visites d'avocats peuvent être surveillées, mais l'écoute des conversatio
 
 Elles peuvent être limitées ou interdites en cas d'abus.
 
-Art. 70
-Courrier
+Art. 70 Courrier
 1
 La réception et l'envoi de lettres ne sont pas limités, pour autant que le
 nombre, l'ampleur ou la langue de celles-ci n'entravent pas considérablement
 ou n'empêchent pas les contrôles nécessaires.
-
-341.11
-
-22
-
 2
 
 En cas de soupçon fondé de mise en danger de la sécurité, d'aide à l'évasion
@@ -1195,47 +1141,42 @@ La teneur des lettres échangées avec des tribunaux, des autorités, des servic
 
 L'établissement d'exécution conserve, détruit ou, aux frais de la personne détenue, renvoie à l'expéditeur les lettres qui ne peuvent pas être admises; il en
 informe la personne détenue.
-Art. 71
-Paquets
+Art. 71 Paquets
 1
 Les personnes détenues peuvent recevoir des paquets dans le cadre des
 prescriptions d'exécution.
 2
+3
 
 Le contenu des paquets peut être contrôlé.
 
-3
-
 Les objets contenus dans les paquets sont remis à la personne détenue si
 leur possession est admise en vertu des prescriptions d'exécution.
+
+23
+
+341.11
+
 4
 
 L'établissement d'exécution conserve, détruit ou, aux frais de la personne détenue, stocke ou renvoie à l'expéditeur les objets qui ne peuvent pas être admis; il en informe la personne détenue.
-Art. 72
-Téléphone
+Art. 72 Téléphone
 1
 La personne détenue peut téléphoner dans le cadre des prescriptions d'exécution.
 2
 
 Des communications téléphoniques ne lui sont transmises qu'en cas d'urgence.
-Art. 73
-Journaux, revues et livres
+Art. 73 Journaux, revues et livres
 1
 La personne détenue peut s'abonner à des journaux et à des revues et commander des livres dans le cadre des prescriptions d'exécution et de ses capacités financières.
 2
 
 Les publications dont le contenu enfreint des dispositions légales, compromet
 la sécurité et l'ordre ou va à l'encontre du but de l'exécution sont interdites.
-Art. 74
-Moyens de communication et appareils électroniques
+Art. 74 Moyens de communication et appareils électroniques
 1
 Les personnes détenues peuvent utiliser des moyens de communication et
 des appareils électroniques dans le cadre des prescriptions d'exécution.
-
-23
-
-341.11
-
 2
 
 Les moyens de communication et les appareils électroniques peuvent être
@@ -1249,55 +1190,54 @@ cette dernière.
 
 Elle peut percevoir une taxe pour l'utilisation de moyens de communication et
 d'appareils électroniques.
-Art. 75
-Sorties et congés
+Art. 75 Sorties et congés
 1
 La SPESP peut octroyer des sorties ou des congés à la personne détenue
 pour
 a
 b
+c
+d
 
 construire et entretenir des relations avec le monde extérieur;
 régler des affaires personnelles, existentielles ou juridiques ne pouvant
 pas être reportées et nécessitant la présence de la personne détenue en
 dehors de l'établissement d'exécution;
-c
 suivre une thérapie;
-d
 structurer l'exécution d'une peine ou d'une mesure de longue durée;
-e
-préparer la libération.
-2
-Elle peut déléguer cette compétence à la direction de l'établissement d'exécution, sauf dans les cas où la commission concordataire doit être consultée.
-3
-
-L'octroi d'une sortie ou d'un congé peut être assorti de conditions.
-
-2.1.13 Assistance sociale
-Art. 76
-Principes
-1
-Les directions des établissements d'exécution et la direction de la SPESP assurent une assistance sociale continue aux personnes détenues, en appliquant
-les méthodes du travail social.
-2
-
-Les établissements d'exécution et la SPESP apportent, directement ou indirectement, l'aide sociale et spécifique nécessaire sur le plan personnel et économique, notamment dans les domaines du logement, du travail, de la formation et du perfectionnement, de la santé, des relations, des loisirs et des fi nances.
-3
-
-L'Office de l'exécution judiciaire règle les compétences en détail.
 
 341.11
 
 24
 
-Art. 77
-Logement et travail
+e
+
+préparer la libération.
+Elle peut déléguer cette compétence à la direction de l'établissement d'exécution, sauf dans les cas où la commission concordataire doit être consultée.
+2
+
+3
+
+L'octroi d'une sortie ou d'un congé peut être assorti de conditions.
+
+2.1.13 Assistance sociale
+Art. 76 Principes
+1
+Les directions des établissements d'exécution et la direction de la SPESP assurent une assistance sociale continue aux personnes détenues, en appliquant
+les méthodes du travail social.
+2
+
+Les établissements d'exécution et la SPESP apportent, directement ou indirectement, l'aide sociale et spécifique nécessaire sur le plan personnel et économique, notamment dans les domaines du logement, du travail, de la formation et du perfectionnement, de la santé, des relations, des loisirs et des finances.
+3
+
+L'Office de l'exécution judiciaire règle les compétences en détail.
+
+Art. 77 Logement et travail
 1
 L'Office de l'exécution judiciaire peut, si nécessaire, fournir des logements et
 des places de travail appropriés et conclure des accords de collaboration avec
 des institutions sociales dans ce but.
-Art. 78
-Finances
+Art. 78 Finances
 1
 Les établissements d'exécution et la SPESP peuvent, à titre exceptionnel,
 prélever de petits montants sur un fonds de soutien aux personnes détenues
@@ -1312,16 +1252,18 @@ sans intérêt à une personne détenue.
 L'Office de l'exécution judiciaire règle les détails du versement de montants et
 de l'octroi de prêts sans intérêt.
 
+25
+
+341.11
+
 2.1.14 Assistance religieuse
-Art. 79
-Principes
+Art. 79 Principes
 1
 La direction de l'établissement d'exécution assure l'assistance religieuse, notamment l'aumônerie, aux personnes détenues en tenant compte de la diversité religieuse d'une manière appropriée.
 2
 
 Les personnes détenues peuvent être exclues de la participation à des services religieux ou à d'autres manifestations à caractère religieux pour des raisons de sécurité et d'ordre.
-Art. 80
-Aumônerie
+Art. 80 Aumônerie
 1
 Dans les établissements d'exécution, l'aumônerie est assurée par des aumôniers et des aumônières formés et ordonnés appartenant au clergé bernois.
 2
@@ -1338,22 +1280,15 @@ Leur sélection sur la base de leurs compétences et leur surveillance incombent
 
 Leurs frais sont pris en charge par les Églises nationales.
 
-25
-
-341.11
-
 6
 
 L'Office de l'exécution judiciaire règle les détails de l'aumônerie dans une
 convention avec les Églises nationales.
-Art. 81
-Autre assistance religieuse
+Art. 81 Autre assistance religieuse
 1
 Afin d'assurer l'assistance religieuse de personnes détenues qui n'appartiennent pas à une Église nationale, l'établissement d'exécution peut collaborer
 avec des représentants et des représentantes d'autres communautés religieuses.
 2
-
-En sélectionnant ces représentants et représentantes, il veille à ce qu'ils
 
 a
 b
@@ -1361,12 +1296,19 @@ c
 d
 e
 
+En sélectionnant ces représentants et représentantes, il veille à ce qu'ils
 disposent d'une formation appropriée;
 respectent le droit fédéral et le droit cantonal;
 soient familiers des conditions qui prévalent en Suisse;
 n'aient pas d'antécédents pénaux et jouissent d'une bonne réputation;
 ne menacent pas la sécurité et l'ordre au sein de l'établissement.
+
+341.11
+
+26
+
 3
+
 L'établissement d'exécution décide au cas par cas si un entretien ou une manifestation en lien avec l'assistance religieuse constitue une visite officielle ou
 privée.
 
@@ -1386,153 +1328,11 @@ La direction de l'établissement d'exécution veille à ce que les activités so
 dirigées et surveillées.
 
 2.1.16 Groupes de personnes particuliers
-Art. 83
-
-Personnes détenues mineures
+Art. 83 Personnes détenues mineures
 1. Dispositions applicables
 1
 Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement de l'exécution de peines et mesures par
 des personnes mineures, sauf disposition contraire prévue ci-après:
-a
-
-procédure d'exécution, selon les articles 21 à 30,
-
-341.11
-
-26
-
-b
-objectifs de l'exécution, selon l'article 31,
-c
-admission et hébergement, selon les articles 32 et 33,
-d
-planification de l'exécution, selon les articles 34 et 35,
-e
-libération, selon les articles 42 et 43,
-f
-valeurs patrimoniales, selon les articles 44 à 48,
-g
-objets, selon les articles 49 à 51,
-h
-assistance médicale et alimentation, selon les articles 61 à 66,
-i
-relations avec le monde extérieur, selon les articles 67 à 75,
-k
-assistance sociale, selon les articles 76 et 78, alinéas 1 et 3,
-l
-assistance religieuse, selon les articles 79 à 81,
-m loisirs, selon l'article 82,
-n
-femmes détenues, selon l'article 90,
-o
-personnes détenues malades, âgées ou handicapées, selon l'article 91.
-2
-Les mesures de sûreté particulières ordonnées par la direction de l'établissement d'exécution et les ordres de l'autorité de placement pour assurer le but de
-l'exécution sont réservés.
-Art. 84
-2. Séjour en dehors de la cellule et à l'air libre
-1
-Les personnes détenues mineures ont droit quotidiennement au moins
-a
-b
-
-à un séjour de huit heures en dehors de leur cellule,
-à un séjour de deux heures à l'air libre.
-2
-Les fins de semaine et les jours fériés, la deuxième heure de séjour à l'air
-libre peut être remplacée par un séjour dans une salle commune.
-Art. 85
-3. Formation et perfectionnement
-1
-Si des cours d'enseignement de base ont lieu dans un foyer d'éducation, ils
-doivent être proposés au moins trois fois par semaine aux personnes détenues
-mineures.
-2
-
-Dans les autres établissements d'exécution, les personnes détenues mineures doivent au minimum avoir accès à du matériel pédagogique.
-Art. 86
-4. Argent de poche
-1
-Les personnes détenues mineures reçoivent de l'argent de poche dans le
-cadre des prescriptions d'exécution.
-2
-
-L'Office de l'exécution judiciaire fixe périodiquement un tarif moyen pour le
-montant de l'argent de poche.
-
-27
-
-341.11
-
-3
-
-L'argent de poche est versé sur le compte d'affectation et sur le compte libre,
-à hauteur d'au moins 20 pour cent sur le compte d'affectation et d'au moins
-60 pour cent sur le compte libre.
-Art. 87
-
-5. Rémunération du travail et indemnité en cas de formation ou de
-perfectionnement
-1
-Les personnes détenues mineures reçoivent une rémunération adaptée aux
-circonstances pour le travail qu'elles fournissent et une indemnité si elles
-suivent une formation ou un perfectionnement.
-2
-
-L'Office de l'exécution judiciaire fixe régulièrement un tarif moyen pour le
-montant de la rémunération et de l'indemnité.
-3
-
-Dix pour cent de la rémunération ou de l'indemnité sont versés sur le compte
-bloqué; le reste est versé sur le compte d'affectation et sur le compte libre, à
-hauteur d'au moins 20 pour cent sur le compte d'affectation et d'au moins 60
-pour cent sur le compte libre.
-Art. 88
-6. Courrier
-1
-La réception et l'envoi de lettres ne sont pas limités.
-Art. 89
-7. Assistance sociale et loisirs
-1
-Les établissements d'exécution adaptent l'assistance sociale et l'offre de loisirs aux besoins particuliers des personnes détenues mineures.
-Art. 90
-Femmes détenues
-1
-Les préoccupations et les besoins spécifiques des femmes détenues doivent
-être pris en considération.
-2
-
-Des dérogations aux prescriptions d'exécution et le placement dans un autre
-établissement d'exécution au sens de l'article 12 LEJ sont possibles
-a
-b
-
-pendant la grossesse, l'accouchement et immédiatement après,
-en cas de logement conjoint d'une mère et de ses enfants en bas âge.
-
-Art. 91
-Personnes détenues malades, âgées ou handicapées
-1
-Les préoccupations et les besoins particuliers des personnes détenues malades physiquement ou psychiquement, âgées ou handicapées doivent être
-pris en considération.
-2
-
-Des dérogations aux prescriptions d'exécution et le placement dans un autre
-établissement au sens de l'article 12 LEJ sont possibles lorsque l'état de santé
-de la personne détenue l'exige.
-
-341.11
-
-28
-
-2.2 Formes particulières d'exécution des peines privatives de liberté et
-des mesures privatives de liberté de droit pénal
-2.2.1 Semi-détention
-Art. 92
-Dispositions applicables
-1
-Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement de la semi-détention, sauf disposition contraire
-prévue ci-après:
 a
 b
 c
@@ -1553,6 +1353,138 @@ objectifs de l'exécution, selon l'article 31,
 admission et hébergement, selon les articles 32 et 33,
 planification de l'exécution, selon les articles 34 et 35,
 libération, selon les articles 42 et 43,
+valeurs patrimoniales, selon les articles 44 à 48,
+objets, selon les articles 49 à 51,
+assistance médicale et alimentation, selon les articles 61 à 66,
+relations avec le monde extérieur, selon les articles 67 à 75,
+assistance sociale, selon les articles 76 et 78, alinéas 1 et 3,
+assistance religieuse, selon les articles 79 à 81,
+loisirs, selon l'article 82,
+femmes détenues, selon l'article 90,
+personnes détenues malades, âgées ou handicapées, selon l'article 91.
+
+27
+
+341.11
+
+2
+
+Les mesures de sûreté particulières ordonnées par la direction de l'établissement d'exécution et les ordres de l'autorité de placement pour assurer le but de
+l'exécution sont réservés.
+Art. 84 2. Séjour en dehors de la cellule et à l'air libre
+1
+Les personnes détenues mineures ont droit quotidiennement au moins
+a
+b
+
+à un séjour de huit heures en dehors de leur cellule,
+à un séjour de deux heures à l'air libre.
+2
+Les fins de semaine et les jours fériés, la deuxième heure de séjour à l'air
+libre peut être remplacée par un séjour dans une salle commune.
+Art. 85 3. Formation et perfectionnement
+1
+Si des cours d'enseignement de base ont lieu dans un foyer d'éducation, ils
+doivent être proposés au moins trois fois par semaine aux personnes détenues
+mineures.
+2
+
+Dans les autres établissements d'exécution, les personnes détenues mineures doivent au minimum avoir accès à du matériel pédagogique.
+Art. 86 4. Argent de poche
+1
+Les personnes détenues mineures reçoivent de l'argent de poche dans le
+cadre des prescriptions d'exécution.
+2
+
+L'Office de l'exécution judiciaire fixe périodiquement un tarif moyen pour le
+montant de l'argent de poche.
+3
+
+L'argent de poche est versé sur le compte d'affectation et sur le compte libre,
+à hauteur d'au moins 20 pour cent sur le compte d'affectation et d'au moins
+60 pour cent sur le compte libre.
+Art. 87 5. Rémunération du travail et indemnité en cas de formation ou de
+perfectionnement
+1
+Les personnes détenues mineures reçoivent une rémunération adaptée aux
+circonstances pour le travail qu'elles fournissent et une indemnité si elles
+suivent une formation ou un perfectionnement.
+2
+
+L'Office de l'exécution judiciaire fixe régulièrement un tarif moyen pour le
+montant de la rémunération et de l'indemnité.
+
+341.11
+
+28
+
+3
+
+Dix pour cent de la rémunération ou de l'indemnité sont versés sur le compte
+bloqué; le reste est versé sur le compte d'affectation et sur le compte libre, à
+hauteur d'au moins 20 pour cent sur le compte d'affectation et d'au moins 60
+pour cent sur le compte libre.
+Art. 88 6. Courrier
+1
+La réception et l'envoi de lettres ne sont pas limités.
+Art. 89 7. Assistance sociale et loisirs
+1
+Les établissements d'exécution adaptent l'assistance sociale et l'offre de loisirs aux besoins particuliers des personnes détenues mineures.
+Art. 90 Femmes détenues
+1
+Les préoccupations et les besoins spécifiques des femmes détenues doivent
+être pris en considération.
+2
+
+Des dérogations aux prescriptions d'exécution et le placement dans un autre
+établissement d'exécution au sens de l'article 12 LEJ sont possibles
+a
+b
+
+pendant la grossesse, l'accouchement et immédiatement après,
+en cas de logement conjoint d'une mère et de ses enfants en bas âge.
+
+Art. 91 Personnes détenues malades, âgées ou handicapées
+1
+Les préoccupations et les besoins particuliers des personnes détenues malades physiquement ou psychiquement, âgées ou handicapées doivent être
+pris en considération.
+2
+
+Des dérogations aux prescriptions d'exécution et le placement dans un autre
+établissement au sens de l'article 12 LEJ sont possibles lorsque l'état de santé
+de la personne détenue l'exige.
+
+2.2 Formes particulières d'exécution des peines privatives de liberté et
+des mesures privatives de liberté de droit pénal
+2.2.1 Semi-détention
+Art. 92 Dispositions applicables
+1
+Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement de la semi-détention, sauf disposition contraire
+prévue ci-après:
+a
+
+procédure d'exécution, selon les articles 21 à 30,
+
+29
+b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
+n
+o
+
+341.11
+objectifs de l'exécution, selon l'article 31,
+admission et hébergement, selon les articles 32 et 33,
+planification de l'exécution, selon les articles 34 et 35,
+libération, selon les articles 42 et 43,
 objets, selon les articles 49 à 51,
 assistance médicale et alimentation, selon les articles 61 à 66,
 relations avec le monde extérieur, selon les articles 67 à 75,
@@ -1563,8 +1495,7 @@ personnes détenues mineures, selon les articles 83 à 89,
 femmes détenues, selon l'article 90,
 personnes détenues malades, âgées ou handicapées, selon l'article 91.
 
-Art. 93
-Principes
+Art. 93 Principes
 1
 La personne en semi-détention passe ses heures de repos et de loisirs dans
 l'établissement d'exécution et continue son travail, sa formation ou son perfectionnement ou une autre occupation à l'extérieur.
@@ -1580,13 +1511,7 @@ d'exécution.
 
 La SPESP établit, en collaboration avec la personne détenue et l'établissement d'exécution, un plan d'exécution qui tient compte de la planification de
 l'exécution et qui définit notamment le programme hebdomadaire et l'assistance de la personne.
-
-29
-
-341.11
-
-Art. 94
-Sorties et congés
+Art. 94 Sorties et congés
 1
 Les jours sans travail, sans formation ni perfectionnement ou sans occupation, la SPESP peut octroyer des sorties ou des congés à la personne détenue
 pendant les heures de présence régulière dans l'établissement d'exécution:
@@ -1599,8 +1524,12 @@ b
 mois.
 2
 Elle peut déléguer cette compétence à la direction de l'établissement d'exécution.
-Art. 95
-Devoirs de la personne détenue
+
+341.11
+
+30
+
+Art. 95 Devoirs de la personne détenue
 1
 La personne détenue doit avertir la SPESP sans délai, en particulier,
 a
@@ -1611,8 +1540,7 @@ lorsque ses rapports de travail, sa formation ou son perfectionnement ou
 son occupation prennent fin en cours d'exécution de la semi-détention.
 
 2.2.2 Travail d'intérêt général
-Art. 96
-Dispositions applicables
+Art. 96 Dispositions applicables
 1
 Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement du travail d'intérêt général, sauf disposition
 contraire prévue ci-après:
@@ -1630,8 +1558,7 @@ libération, selon les articles 42 et 43,
 assurance-accidents, selon l'article 66,
 assistance sociale, selon les articles 76, 77 et 78, alinéas 1 et 3.
 
-Art. 97
-Principes
+Art. 97 Principes
 1
 La personne qui effectue un travail d'intérêt général doit fournir un travail non
 rémunéré au profit d'institutions sociales, d'œuvres d'utilité publique ou de personnes dans le besoin pendant au moins huit heures par semaine.
@@ -1643,16 +1570,11 @@ perdues.
 
 Pendant le travail d'intérêt général, elle doit se conformer aux ordres donnés
 par les personnes qui bénéficient de ce dernier.
-
-341.11
 4
-
-30
 
 Elle doit annoncer tout changement de domicile à la SPESP sans délai.
 
-Art. 98
-Place de travail
+Art. 98 Place de travail
 1
 L'Office de l'exécution judiciaire met des places de travail appropriées à la
 disposition des personnes condamnées, en particulier de celles qui sont difficiles à placer.
@@ -1660,6 +1582,11 @@ disposition des personnes condamnées, en particulier de celles qui sont diffici
 
 Il passe à cet effet des conventions avec des institutions sociales et des
 œuvres d'utilité publique appropriées.
+
+31
+
+341.11
+
 3
 
 La SPESP peut changer une personne condamnée de place de travail, en
@@ -1674,8 +1601,7 @@ fixées;
 la place actuelle de la personne condamnée s'avère inappropriée pour
 elle.
 
-Art. 99
-Responsabilité
+Art. 99 Responsabilité
 1
 Le canton répond subsidiairement des dommages causés illicitement par la
 personne condamnée à des tiers dans le cadre de son travail d'intérêt général,
@@ -1686,8 +1612,7 @@ civile de la personne condamnée.
 Il verse son dédommagement à condition que les tiers lui cèdent la part correspondante de leur créance.
 
 2.2.3 Surveillance électronique
-Art. 100
-Dispositions applicables
+Art. 100 Dispositions applicables
 1
 Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement de la surveillance électronique, sauf disposition
 contraire prévue ci-après:
@@ -1705,12 +1630,7 @@ libération, selon les articles 42 et 43,
 assurance-accidents, selon l'article 66,
 assistance sociale, selon les articles 76 à 78.
 
-31
-
-341.11
-
-Art. 101
-Principes
+Art. 101 Principes
 1
 En règle générale, la personne sous surveillance peut se trouver en dehors
 de son logement pendant une période de 14 heures par journée de travail, de
@@ -1720,8 +1640,12 @@ formation ou de perfectionnement ou d'autre occupation.
 La SPESP établit, en collaboration avec la personne sous surveillance, un
 plan d'exécution qui tient compte de la planification de l'exécution et qui définit
 notamment le programme hebdomadaire et l'assistance de la personne.
-Art. 102
-Temps libre
+
+341.11
+
+32
+
+Art. 102 Temps libre
 1
 Les jours sans travail, sans formation ni perfectionnement ou sans occupation, la SPESP peut octroyer à la personne sous surveillance du temps libre en
 dehors de son logement:
@@ -1738,8 +1662,7 @@ par mois,
 à partir du septième mois, huit heures par jour ou une fois 36 heures par
 mois.
 
-Art. 103
-Devoirs de la personne sous surveillance
+Art. 103 Devoirs de la personne sous surveillance
 1
 La personne sous surveillance doit avertir la SPESP sans délai, en particulier,
 a
@@ -1751,15 +1674,10 @@ lorsque ses rapports de travail, sa formation ou son perfectionnement ou
 son occupation prennent fin en cours d'exécution de la surveillance électronique;
 lorsqu'elle envisage de déménager.
 
-341.11
-
-32
-
 2.3 Arrestation provisoire, garde et garde prolongée, détention
 provisoire et détention pour des motifs de sûreté
 2.3.1 Dispositions applicables
-Art. 104
-Personnes détenues adultes
+Art. 104 Personnes détenues adultes
 1
 Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement de l'arrestation provisoire, de la garde et de la
 garde prolongée ainsi que de la détention provisoire et de la détention pour des
@@ -1772,9 +1690,6 @@ e
 f
 g
 h
-i
-k
-l
 
 admission et hébergement, selon les articles 32 et 33,
 valeurs patrimoniales, selon l'article 48,
@@ -1784,14 +1699,22 @@ assistance médicale et alimentation, selon les articles 61 à 66,
 relations avec le monde extérieur, selon les articles 67 à 74,
 assistance sociale, selon les articles 76 et 78, alinéas 1 et 3,
 assistance religieuse, selon les articles 79 à 81,
+
+33
+
+341.11
+
+i
+k
+l
+
 loisirs, selon l'article 82,
 femmes détenues, selon l'article 90,
 personnes détenues malades, âgées ou handicapées, selon l'article 91.
 2
 Les mesures de sûreté particulières ordonnées par la direction de l'établissement d'exécution et les ordres de la direction de la procédure pour assurer le
 but de la privation de liberté sont réservés.
-Art. 105
-Personnes détenues mineures
+Art. 105 Personnes détenues mineures
 1
 Les dispositions suivantes de la section 2.1 s'appliquent par analogie au déroulement et à l'aménagement de l'arrestation provisoire, de la garde et de la
 garde prolongée ainsi que de la détention provisoire et de la détention pour des
@@ -1803,6 +1726,10 @@ d
 e
 f
 g
+h
+i
+k
+l
 
 admission et hébergement, selon les articles 32 et 33,
 valeurs patrimoniales, selon l'article 48,
@@ -1811,16 +1738,6 @@ assistance médicale et alimentation, selon les articles 61 à 66,
 relations avec le monde extérieur, selon les articles 67 à 74,
 assistance sociale, selon les articles 76 et 78, alinéas 1 et 3,
 assistance religieuse, selon les articles 79 à 81,
-
-33
-
-341.11
-
-h
-i
-k
-l
-
 loisirs, selon l'article 82,
 personnes détenues mineures, selon les articles 84, 85, 88 et 89,
 femmes détenues, selon l'article 90,
@@ -1832,13 +1749,17 @@ Les articles 108 à 110 ne sont pas applicables.
 Les mesures de sûreté particulières ordonnées par la direction de l'établissement d'exécution et les ordres de la direction de la procédure pour assurer le
 but de la privation de liberté sont réservés.
 
+341.11
+
+34
+
 2.3.2 Placement
 Art. 106
 1
 Le placement dans un établissement d'exécution doit reposer sur un motif de
 détention au sens du CPP, de la loi fédérale du 20 mars 2009 sur la procédure
-pénale applicable aux mineurs (procédure pénale applicable aux mineurs, PPMin)1), de la procédure pénale militaire du 23 mars 1979 (PPM)2) ou de la loi du
-■■■ sur la police (LPol)3).
+pénale applicable aux mineurs (procédure pénale applicable aux mineurs, PPMin)8), de la procédure pénale militaire du 23 mars 1979 (PPM)9) ou de la loi du
+■■■ sur la police (LPol)10).
 
 2.3.3 Principes
 Art. 107
@@ -1847,8 +1768,7 @@ L'exécution de la privation de liberté doit assurer le but de cette dernière,
 en tenant compte de la présomption d'innocence.
 
 2.3.4 Phases de l'exécution
-Art. 108
-Généralités
+Art. 108 Généralités
 1
 Pour les personnes détenues adultes, les phases de l'exécution sont
 a
@@ -1863,30 +1783,29 @@ Après son placement, la personne détenue est en règle générale mise en dét
 La direction de l'établissement d'exécution peut, d'entente avec la direction de
 la procédure, placer la personne détenue en exécution ordinaire avant la fin de
 cette durée.
-1)
-2)
-3)
-
-RS 312.1
-RS 322.1
-RSB 551.1
-
-341.11
-
-34
-
 4
 
 Après la fin de cette durée, la détention cellulaire peut être maintenue sur la
 base de l'article 35 LEJ et afin d'assurer le but de la privation de liberté.
-Art. 109
-Détention cellulaire
+Art. 109 Détention cellulaire
 1
 Pendant la phase de détention cellulaire, la personne détenue vit séparée des
 autres personnes détenues dans l'établissement d'exécution pendant le temps
 de travail, de loisirs et de repos.
-Art. 110
-Exécution ordinaire
+
+8)
+
+RS 312.1
+RS 322.1
+10)
+RSB 551.1
+9)
+
+35
+
+341.11
+
+Art. 110 Exécution ordinaire
 1
 Pendant la phase d'exécution ordinaire, la personne détenue passe son
 temps de travail, de loisirs et de repos dans l'établissement d'exécution.
@@ -1901,8 +1820,7 @@ Art. 111
 Au plus tard après trois mois de privation de liberté, l'établissement d'exécution établit un bilan du déroulement et de l'aménagement de l'exécution concernant la personne détenue.
 
 2.3.6 Valeurs patrimoniales
-Art. 112
-Principes
+Art. 112 Principes
 1
 L'établissement d'exécution gère un compte libre et un compte d'affectation
 au nom de chaque personne détenue.
@@ -1910,39 +1828,36 @@ au nom de chaque personne détenue.
 
 L'Office de l'exécution judiciaire règle les détails relatifs à ces comptes dans
 le respect des dispositions ci-après.
-Art. 113
-Compte libre
+Art. 113 Compte libre
 1
 Le compte libre sert à couvrir les dépenses personnelles, en particulier pour
 les besoins quotidiens.
 2
 
+Y sont en particulier versés, sous réserve de l'article 114, alinéa 3,
+
 a
 b
-c
 
-Y sont en particulier versés, sous réserve de l'article 114, alinéa 3,
 l'argent liquide que la personne détenue a sur elle à son admission;
 l'argent liquide que la personne détenue reçoit de la part de visiteurs ou
 de visiteuses pendant l'exécution;
+c
 l'argent liquide que la personne détenue reçoit par la poste;
-
-35
-
-341.11
-
 d
-
 le produit de la réalisation d'objets de valeur et d'autres objets au sens de
 l'article 21, alinéa 5 LEJ.
 3
 La direction de l'établissement d'exécution peut fixer un plafond d'alimentation
 du compte libre et verser les montants excédentaires sur le compte d'affectation.
-Art. 114
-Compte d'affectation
+Art. 114 Compte d'affectation
 1
 Le compte d'affectation sert à couvrir les dépenses personnelles.
+
+341.11
 2
+
+36
 
 Y sont en particulier versés
 
@@ -1981,11 +1896,6 @@ ses prestations et adaptée aux circonstances.
 
 L'Office de l'exécution judiciaire fixe périodiquement un tarif moyen pour le
 montant de la rémunération.
-
-341.11
-
-36
-
 3
 
 La rémunération est versée sur le compte libre. L'article 114, alinéa 3 est réservé.
@@ -1996,9 +1906,15 @@ Art. 117
 La déroulement et l'aménagement de la détention en vue de l'extradition sont
 régis par analogie selon les dispositions
 a
-b
 
 de la section 2.3, si l'extradition vise à permettre une poursuite pénale;
+
+37
+
+341.11
+
+b
+
 de la section 2.1, si l'extradition vise à permettre l'exécution d'une sanction de droit pénal.
 2
 Les ordres de l'autorité de placement sont réservés.
@@ -2038,11 +1954,7 @@ Art. 119
 1
 Le placement dans un établissement d'exécution nécessite un titre du service
 compétent en vertu du droit des étrangers légitimant la privation de liberté.
-
-37
 2
-
-341.11
 
 L'Office de l'exécution judiciaire détermine le lieu d'exécution.
 
@@ -2052,17 +1964,20 @@ Il s'accorde avec l'autorité de placement s'il y a lieu d'exécuter la détenti
 dans un établissement extérieur au canton.
 
 2.5.3 Valeurs patrimoniales
-Art. 120
-Principes
+Art. 120 Principes
 1
 L'établissement d'exécution gère un compte libre et un compte d'affectation
 au nom de chaque personne détenue.
+
+341.11
+
+38
+
 2
 
 L'Office de l'exécution judiciaire règle les détails relatifs à ces comptes dans
 le respect des dispositions ci-après.
-Art. 121
-Compte libre
+Art. 121 Compte libre
 1
 Le compte libre sert à couvrir les dépenses personnelles, en particulier pour
 les besoins quotidiens.
@@ -2084,8 +1999,7 @@ l'article 21, alinéa 5 LEJ.
 3
 La direction de l'établissement d'exécution peut fixer un plafond d'alimentation
 du compte libre et verser les montants excédentaires sur le compte d'affectation.
-Art. 122
-Compte d'affectation
+Art. 122 Compte d'affectation
 1
 Le compte d'affectation sert à couvrir les dépenses personnelles.
 2
@@ -2103,13 +2017,7 @@ L'Office de l'exécution judiciaire peut fixer un montant minimal jusqu'à concu
 
 L'établissement d'exécution peut effectuer des prélèvements sur le compte
 d'affectation ou en autoriser sur demande de la personne détenue.
-
-341.11
-
-38
-
-Art. 123
-Départ et libération
+Art. 123 Départ et libération
 1
 Au moment où elle quitte l'établissement d'exécution, la personne détenue reçoit un relevé de ses comptes.
 2
@@ -2117,6 +2025,11 @@ Au moment où elle quitte l'établissement d'exécution, la personne détenue re
 À la libération, l'établissement d'exécution décide, d'entente avec l'autorité de
 placement, si et dans quelle mesure les valeurs patrimoniales sont versées à la
 personne libérée ou à un organisme approprié.
+
+39
+
+341.11
+
 3
 
 L'autorité de placement peut décider que l'intégralité ou une partie des valeurs patrimoniales qui dépassent 1000 francs sont affectées au paiement des
@@ -2154,20 +2067,28 @@ montant de la rémunération et de l'indemnité.
 La rémunération et l'indemnité sont versées sur le compte libre. L'article 122,
 alinéa 3 est réservé.
 
-39
-
-341.11
-
 3 Gestion des données personnelles
 3.1 Généralités
-Art. 126
-Fichiers
+Art. 126 Fichiers
 1
 Afin d'accomplir ses tâches légales, l'Office de l'exécution judiciaire gère des
 fichiers, y compris le registre de l'exécution des peines et mesures, qui peuvent
 contenir les données personnelles de personnes détenues, en particulier dans
 les domaines suivants:
 a
+
+données de référence de la personne détenue:
+1. nom, prénoms et noms d'emprunt,
+2. sexe,
+
+341.11
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 
 b
 c
@@ -2179,19 +2100,26 @@ f
 g
 h
 i
-1)
+k
+l
+m
+n
+o
+p
+q
 
-données de référence de la personne détenue:
-1. nom, prénoms et noms d'emprunt,
-2. sexe,
-3. mesures d'identification,
-4. date de naissance,
-5. état civil,
-6. nationalité et lieu d'origine,
-7. autorisation de séjour et d'établissement,
-8. adresses,
-9. numéro d'assuré au sens de la loi fédérale du 20 décembre 1946 sur
-l'assurance-vieillesse et survivants (LAVS)1),
+11)
+
+40
+
+mesures d'identification,
+date de naissance,
+état civil,
+nationalité et lieu d'origine,
+autorisation de séjour et d'établissement,
+adresses,
+numéro d'assuré au sens de la loi fédérale du 20 décembre 1946 sur
+l'assurance-vieillesse et survivants (LAVS)11),
 10. caisse-maladie et numéro d'assuré,
 11. confession,
 autorités d'exécution judiciaire et établissements d'exécution,
@@ -2210,29 +2138,6 @@ objectifs de l'exécution:
 admission et hébergement,
 planification de l'exécution,
 règles de conduite et conditions,
-RS 831.10
-
-341.11
-k
-l
-m
-n
-o
-p
-q
-
-r
-s
-
-t
-u
-v
-w
-
-x
-
-40
-
 phases de l'exécution et libération,
 valeurs patrimoniales,
 objets,
@@ -2245,6 +2150,20 @@ santé:
 2. thérapies,
 3. traitements,
 4. médicaments,
+RS 831.10
+
+41
+r
+s
+
+t
+u
+v
+w
+
+x
+
+341.11
 5. personnes à contacter, notamment médecins et thérapeutes,
 alimentation,
 relations avec le monde extérieur:
@@ -2261,8 +2180,7 @@ sécurité et ordre:
 4. évasion,
 frais.
 
-Art. 127
-Procédure d'appel
+Art. 127 Procédure d'appel
 1
 Le personnel de la Police cantonale chargé de tâches d'enquête peut, sur la
 base de l'article 24, alinéa 3, lettre a LEJ, accéder aux données personnelles
@@ -2273,6 +2191,9 @@ c
 d
 e
 f
+g
+h
+i
 
 nom, prénoms et noms d'emprunt,
 sexe,
@@ -2280,31 +2201,25 @@ date de naissance,
 nationalité et lieu d'origine,
 forme de privation de liberté,
 lieu d'exécution,
-
-41
-
-341.11
-
-g
-h
-i
-
 autorité de placement,
 évasion,
 sorties et congés.
 2
 L'Office de l'exécution judiciaire peut, sur la base de l'article 24, alinéa 3,
 lettre b LEJ, donner aux autorités pénales l'accès par procédure d'appel électronique aux données personnelles visées à l'alinéa 1, lettres a, b, c, d et f.
-Art. 128
-Communication de données à des tiers
+Art. 128 Communication de données à des tiers
 1
 En cas d'admission d'une demande au sens de l'article 92a CP, la SPESP
 peut déléguer la compétence de communication d'informations urgentes ou récurrentes à l'établissement d'exécution.
-Art. 129
-Destruction des données
+
+341.11
+
+42
+
+Art. 129 Destruction des données
 1
 Les données personnelles de la personne détenue sont détruites au bout de
-dix ans; ce délai commence à courir à la date du document le plus récent figu rant dans le dossier.
+dix ans; ce délai commence à courir à la date du document le plus récent figurant dans le dossier.
 2
 
 Lorsqu'une personne détenue n'a pas encore exécuté intégralement sa peine
@@ -2323,29 +2238,29 @@ Les établissements d'exécution et les véhicules de transport peuvent, sur aut
 
 La décision d'exploiter des données enregistrées dans les cas prévus par la
 loi est prise par deux membres de la direction de l'établissement d'exécution ou
-de celle du service de transport. L'exploitation par des autorités pénales est ré servée.
+de celle du service de transport. L'exploitation par des autorités pénales est réservée.
 3
 
 Le chef ou la cheffe de l'Office de l'exécution judiciaire doit être informée
 préalablement, motifs à l'appui, de l'exploitation de données enregistrées.
 
-341.11
-
-42
-
 3.3 Surveillance électronique au moyen d'instruments techniques
-Art. 131
-Exploitation des données
+Art. 131 Exploitation des données
 1
 Pour accomplir ses tâches légales, la SPESP peut à tout moment exploiter
 des données qui ont été enregistrées pour une surveillance électronique au
 sens du CP, pour l'exécution d'une interdiction de contact ou géographique au
 sens du CP, du DPMin ou du CPM, pour la surveillance d'une mesure de substitution au sens du CPP ou pour la surveillance de règles de conduite et de
 charges qu'elle a imposées.
+
+43
+
+341.11
+
 2
 
-Si la surveillance électronique s'inscrit dans le cadre de l'exécution d'une interdiction de contact ou géographique au sens du CP, du DPMin ou du CPM ou
-dans le cadre de mesures de substitution au sens du CPP, la SPESP peut
+Si la surveillance électronique s'inscrit dans le cadre de l'exécution d'une interdiction de contact ou géographique au sens du CP, du DPMin ou du CPM
+ou dans le cadre de mesures de substitution au sens du CPP, la SPESP peut
 transmettre les données aux autorités pénales
 a
 b
@@ -2353,8 +2268,7 @@ b
 en cas d'infraction aux charges ou aux conditions,
 si cela est nécessaire à l'accomplissement des tâches légales de ces autorités.
 
-Art. 132
-Destruction des données
+Art. 132 Destruction des données
 1
 Les données issues de la surveillance électronique sont détruites au plus tard
 un an après l'enregistrement.
@@ -2382,10 +2296,6 @@ mutinerie,
 prise d'otage,
 urgence médicale.
 
-43
-
-341.11
-
 4.2 Usage de la contrainte
 Art. 134
 1
@@ -2396,32 +2306,32 @@ auxiliaires ainsi que l'usage d'armes doivent être documentés.
 L'Office de l'exécution judiciaire règle les détails de l'utilisation de moyens
 auxiliaires et d'armes.
 
+341.11
+
+44
+
 4.3 Discipline
-Art. 135
-Compétences
+Art. 135 Compétences
 1
 Lorsqu'une infraction est dirigée contre le directeur ou la directrice d'un établissement d'exécution, la sanction disciplinaire est prononcée par le chef ou la
 cheffe de l'Office de l'exécution judiciaire.
 2
 
 Dans tous les autres cas, elle est prononcée par la direction de l'établissement d'exécution.
-Art. 136
-Arrêts
+Art. 136 Arrêts
 1
 Les personnes détenues aux arrêts sont privées de travail, de loisirs, de participation à des manifestations, d'achats, de visites, de sorties et de congés.
 2
 
 Elles ont le droit de séjourner à l'air libre quotidiennement pendant au moins
 une heure.
-Art. 137
-Amendes
+Art. 137 Amendes
 1
 Les recettes issues des amendes sont versées sur un fonds de soutien aux
 victimes et à leurs proches ou de soutien aux personnes détenues.
 
 4.4 Dispositions communes
-Art. 138
-Procédure
+Art. 138 Procédure
 1
 En cas de mesure de sûreté particulière, de médication sous contrainte dans
 le cadre d'une mesure ou de sanction disciplinaire, l'autorité compétente détermine les faits et les consigne par écrit.
@@ -2433,12 +2343,7 @@ Elle entend la personne détenue avant de lui notifier sa décision.
 
 La décision doit comporter les motifs et les voies de droit.
 
-341.11
-
-44
-
-Art. 139
-Registre
+Art. 139 Registre
 1
 Un registre des mesures de sûreté particulières et des sanctions disciplinaires
 doit être tenu.
@@ -2449,11 +2354,6 @@ b
 c
 d
 e
-f
-g
-h
-i
-k
 
 Ce registre contient les indications suivantes:
 date des faits,
@@ -2461,14 +2361,25 @@ motif de la mesure de sûreté particulière ou de la sanction disciplinaire,
 nature de la mesure de sûreté particulière ou de la sanction disciplinaire,
 date de l'octroi du droit d'être entendu,
 date de la décision,
+
+45
+
+341.11
+
+f
+g
+h
+
 durée de la mesure de sûreté particulière ou de la sanction disciplinaire,
 date de l'exécution de la décision,
 toute prescription particulière de la direction de l'établissement d'exécution, du ou de la médecin ou de la SPESP,
 horaires des tournées de contrôle effectuées pendant l'exécution de la décision,
 tout comportement anormal constaté pendant l'exécution de la décision.
 
-Art. 140
-Cellule de sûreté
+i
+k
+
+Art. 140 Cellule de sûreté
 1
 La cellule de sûreté destinée aux mesures de sûreté particulières et aux arrêts doit disposer
 a
@@ -2481,8 +2392,7 @@ d'un apport en lumière naturelle suffisant pendant la journée,
 d'installations sanitaires,
 au minimum d'un lit et de meubles permettant de s'attabler.
 
-Art. 141
-Assistance médicale particulière
+Art. 141 Assistance médicale particulière
 1
 La direction de l'établissement d'exécution veille à ce que l'état de santé de la
 personne détenue faisant l'objet d'une mesure de sûreté particulière ou placée
@@ -2492,10 +2402,6 @@ aux arrêts soit contrôlé et documenté à intervalles réguliers.
 S'il n'est pas possible d'exclure qu'une mesure de sûreté particulière, un placement aux arrêts ou un usage de la contrainte aura de graves répercussions
 sur la santé de la personne détenue, un examen médical doit être effectué.
 
-45
-
-341.11
-
 5 Procédure et protection juridique
 Art. 142
 1
@@ -2503,15 +2409,18 @@ Les recours formés contre les décisions rendues par la direction de l'établis
 vue de la procédure de conciliation.
 
 6 Personnel, collaboration et évolution de l'exécution judiciaire
-Art. 143
-Personnel
+Art. 143 Personnel
 1
 La réalisation des tâches relevant de l'exécution judiciaire nécessite un personnel qualifié en nombre suffisant.
 2
 
 L'Office de l'exécution judiciaire veille à ce que le personnel suive des perfectionnements ciblés.
-Art. 144
-Collaboration
+
+341.11
+
+46
+
+Art. 144 Collaboration
 1
 Toutes les personnes actives dans l'exécution judiciaire collaborent étroitement dans l'intérêt de la réinsertion des personnes détenues dans la société,
 de la prévention de la récidive et de la sécurité.
@@ -2524,8 +2433,7 @@ sociaux, les offices régionaux de placement, les offices d'orientation professi
 
 L'Office de l'exécution judiciaire encourage et soutient la collaboration entre
 praticiens et scientifiques et les projets scientifiques utiles à l'exécution judiciaire.
-Art. 145
-Évolution de l'exécution judiciaire
+Art. 145 Évolution de l'exécution judiciaire
 1
 L'Office de l'exécution judiciaire suit l'évolution de l'exécution judiciaire en
 Suisse et à l'étranger.
@@ -2533,10 +2441,6 @@ Suisse et à l'étranger.
 
 L'exécution judiciaire tient compte, dans toute la mesure du possible, des
 nouveautés de la pratique et de la science.
-
-341.11
-
-46
 
 7 Frais
 7.1 Prise en charge des frais d'exécution pendant les peines privatives
@@ -2555,9 +2459,12 @@ charge des frais d'exécution pour des peines privatives de liberté et des mesu
 Dans le cadre de l'article 57 LEJ, il porte les dépenses et les recettes à la
 compensation des charges de l'aide sociale une fois par an.
 
+47
+
+341.11
+
 7.1.2 Participation des personnes détenues aux frais
-Art. 147
-Travail externe, travail et logement externes
+Art. 147 Travail externe, travail et logement externes
 1
 Si, par son travail, sa formation, son perfectionnement ou son occupation, la
 personne détenue réalise un revenu pendant la phase d'exécution du travail
@@ -2568,25 +2475,23 @@ La SPESP décide au cas par cas du montant précis de la participation.
 
 3
 
-Elle peut, sur demande de la personne détenue et compte tenu de sa situa tion financière, la dispenser totalement ou partiellement de participer aux frais.
-Art. 148
-Semi-détention
+Elle peut, sur demande de la personne détenue et compte tenu de sa situation financière, la dispenser totalement ou partiellement de participer aux frais.
+4
+
+Les alinéas 1 à 3 s'appliquent par analogie à l'occupation externe pendant la
+phase d'exécution ordinaire, pour autant qu'un revenu comparable soit réalisé. *
+Art. 148 Semi-détention
 1
 Si, par son travail, sa formation, son perfectionnement ou son occupation, la
 personne détenue réalise un revenu pendant la semi-détention, elle doit participer aux frais d'exécution à hauteur de 50 francs par jour au maximum.
 2
-3
 
 La SPESP décide au cas par cas du montant précis de la participation.
 
-Elle peut, sur demande de la personne détenue et compte tenu de sa situa tion financière, la dispenser totalement ou partiellement de participer aux frais.
+3
 
-47
-
-341.11
-
-Art. 149
-Surveillance électronique
+Elle peut, sur demande de la personne détenue et compte tenu de sa situation financière, la dispenser totalement ou partiellement de participer aux frais.
+Art. 149 Surveillance électronique
 1
 La personne sous surveillance prend en charge les frais liés au raccordement
 de son logement au réseau fixe nécessaire à la surveillance électronique.
@@ -2596,14 +2501,17 @@ Si, par son travail, sa formation, son perfectionnement ou son occupation, elle
 réalise un revenu pendant la surveillance électronique, elle doit participer aux
 frais d'exécution à hauteur de 50 francs par jour au maximum.
 3
+4
 
 La SPESP décide au cas par cas du montant précis de la participation.
-
-4
 
 Elle peut, sur demande de la personne sous surveillance et compte tenu de
 sa situation financière, la dispenser totalement ou partiellement de participer
 aux frais.
+
+341.11
+
+48
 
 7.2 Prise en charge des frais d'exécution pour d'autres formes de
 privation de liberté
@@ -2625,20 +2533,13 @@ L'autorité de placement du canton de Berne prend en charge les frais d'exécuti
 substitution au sens du CPM.
 
 7.3 Prise en charge des dépenses personnelles
-Art. 151
-
-Prise en charge subsidiaire pour les personnes détenues sans domicile en Suisse
+Art. 151 Prise en charge subsidiaire pour les personnes détenues sans domicile en Suisse
 1
 En cas de placement par des autorités cantonales bernoises en exécution de
 mesures de contrainte relevant du droit des étrangers et requérant la privation
 de liberté, les dépenses personnelles des personnes détenues étrangères
 sans domicile en Suisse sont prises en charge à titre subsidiaire par l'Office de
 la population. *
-
-341.11
-
-48
-
 2
 
 En cas de placement par des autorités cantonales bernoises en exécution
@@ -2651,80 +2552,99 @@ ou de la législation sur l'aide sociale, pour les personnes du domaine de
 l'asile,
 l'Office de l'exécution judiciaire, pour toutes les autres personnes.
 
-Art. 152
-Prise en charge subsidiaire des frais médicaux
+49
+
+341.11
+
+Art. 151a *
+Exécution par substitution et cession de droits au remboursement
 1
-Les frais de médecin, d'hôpital ou de clinique sont pris en charge à titre subsi diaire par l'Office de l'exécution judiciaire.
+L'établissement d'exécution peut déposer une demande en vue du versement
+de prestations de soutien auprès d'un organisme de prise en charge subsidiaire, même sans l'accord de la personne détenue,
+a
+b
+
+si un droit à des prestations de soutien est présumé et
+si la personne détenue refuse de collaborer.
+2
+La personne détenue peut être tenue de céder ses droits au remboursement
+de prestations médicales par la caisse-maladie à l'organisme de prise en
+charge compétent.
+Art. 152 Prise en charge subsidiaire des frais médicaux
+1
+Les frais de médecin, d'hôpital ou de clinique sont pris en charge à titre subsidiaire par l'Office de l'exécution judiciaire.
 2
 
 En cas de placement par une autorité d'un autre canton ou de la Confédération, l'Office de l'exécution judiciaire lui refacture les frais.
+Art. 152a *
+Participation de l'établissement d'exécution aux contributions à
+l'AVS
+1
+L'établissement d'exécution participe à hauteur de 50 pour cent au moins aux
+contributions minimales dues à l'AVS par des personnes détenues exécutant
+une peine ou une mesure.
 
 8 Dispositions finales
-Art. 153
-Modification d'actes législatifs
+Art. 153 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
 b
 c
 
-ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels
-(OReg)1),
-ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la police et des affaires militaires (ordonnance d'organisation
-POM, OO POM)2),
-ordonnance du 24 octobre 2001 sur l'aide sociale (OASoc)3).
+12)
 
-Art. 154
-Abrogation d'actes législatifs
+ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels
+(OReg)12),
+ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la police et des affaires militaires (ordonnance d'organisation
+POM, OO POM)13),
+ordonnance du 24 octobre 2001 sur l'aide sociale (OASoc)14).
+
+RSB 152.051
+RSB 152.221.141
+14)
+RSB 860.111
+13)
+
+341.11
+
+50
+
+Art. 154 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 a
 b
-
-1)
-2)
-3)
-4)
-5)
-
-ordonnance du 21 janvier 2015 sur l'exécution des mesures de contrainte
-relevant du droit des étrangers et requérant la privation de liberté (ordonnance sur les mesures de contrainte, OMCo)4),
-ordonnance du 5 mai 2004 sur l'exécution des peines et mesures
-(OEPM)5),
-
-RSB 152.051
-RSB 152.221.141
-RSB 860.111
-RSB 122.202
-RSB 341.11
-
-49
-
-341.11
-
 c
 
+ordonnance du 21 janvier 2015 sur l'exécution des mesures de contrainte
+relevant du droit des étrangers et requérant la privation de liberté (ordonnance sur les mesures de contrainte, OMCo)15),
+ordonnance du 5 mai 2004 sur l'exécution des peines et mesures
+(OEPM)16),
 ordonnance du 26 mai 1999 concernant l'exécution de peines privatives
-de liberté sous forme des arrêts domiciliaires sous surveillance électronique (ordonnance sur les arrêts domiciliaires, OAD)6).
+de liberté sous forme des arrêts domiciliaires sous surveillance électronique (ordonnance sur les arrêts domiciliaires, OAD)17).
 
-Art. 155
-Entrée en vigueur
+Art. 155 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er décembre 2018.
 
 Berne, le 22 août 2018
 
-6)
+15)
 
+RSB 122.202
+RSB 341.11
+17)
 RSB 341.12
+16)
 
 Au nom du Conseil-exécutif,
 le président: Neuhaus
 le chancelier: Auer
 
-341.11
+51
 
-50
+341.11
 
 Tableau des modifications par date de décision
 Décision
@@ -2740,6 +2660,22 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
 
 Entrée en vigueur
 01.12.2018
@@ -2754,6 +2690,22 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -2773,6 +2725,22 @@ Art. 17 al. 3
 Art. 18 al. 1
 Art. 150 al. 2
 Art. 151 al. 1
+Art. 44 al. 1
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 1, d
+Art. 46
+Art. 47
+Art. 47 al. 2
+Art. 54 al. 3
+Art. 54 al. 3, a
+Art. 54 al. 3, b
+Art. 54 al. 3, c
+Art. 56 al. 2
+Art. 147 al. 4
+Art. 151a
+Art. 152a
 
 première version
 modifié
@@ -2786,6 +2754,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+titre modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 18-060
 21-020
@@ -2799,10 +2783,26 @@ modifié
 21-020
 21-020
 21-020
-
-51
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
 
 341.11
+
+52
 
 Tableau des modifications par disposition
 Elément
@@ -2819,8 +2819,24 @@ Art. 15 al. 1
 Art. 16 al. 2
 Art. 17 al. 3
 Art. 18 al. 1
+Art. 44 al. 1
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 1, d
+Art. 46
+Art. 47
+Art. 47 al. 2
+Art. 54 al. 3
+Art. 54 al. 3, a
+Art. 54 al. 3, b
+Art. 54 al. 3, c
+Art. 56 al. 2
+Art. 147 al. 4
 Art. 150 al. 2
 Art. 151 al. 1
+Art. 151a
+Art. 152a
 
 22.08.2018
 24.02.2021
@@ -2832,8 +2848,24 @@ Art. 151 al. 1
 24.02.2021
 24.02.2021
 24.02.2021
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
+07.12.2022
 24.02.2021
 24.02.2021
+07.12.2022
+07.12.2022
 
 Entrée en vigueur
 01.12.2018
@@ -2846,8 +2878,24 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.04.2021
 01.04.2021
+01.01.2023
+01.01.2023
 
 Modification
 
@@ -2864,7 +2912,23 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+titre modifié
+introduit
 modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
 
 18-060
 21-020
@@ -2876,5 +2940,21 @@ modifié
 21-020
 21-020
 21-020
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
+22-115
 21-020
 21-020
+22-115
+22-115
