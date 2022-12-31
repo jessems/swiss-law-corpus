@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/17"
 title: "Verordnung vom 25. November 2015 über elektrische Niederspannungserzeugnisse (NEV)"
 short: "NEV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-17-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-17-20230101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über elektrische Niederspannungserzeugnisse
 
 (NEV)
 
-vom 25. November 2015 (Stand am 1. Januar 2022)
+vom 25. November 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 3 und 55 Absatz 3 des Elektrizitätsgesetzes vom <br>24. Juni 1902[^1] (EleG), <br>in Ausführung des Bundesgesetzes vom 12. Juni 2009[^2] über <br>die Produktesicherheit (PrSG) <br>und des Bundesgesetzes vom 6. Oktober 1995[^3] über die technischen <br>Handelshemmnisse (THG),
+gestützt auf die Artikel 3 und 55 Absatz 3 des Elektrizitätsgesetzes vom 24. Juni 1902[^1] (EleG), <br>in Ausführung des Bundesgesetzes vom 12. Juni 2009[^2] über die Produktesicherheit (PrSG) <br>und des Bundesgesetzes vom 6. Oktober 1995[^3] über die technischen Handelshemmnisse (THG),
 
 verordnet:
 
@@ -282,6 +282,8 @@ Niederspannungserzeugnisse, welche die Voraussetzungen für die Bereitstellung a
 
 <sup>6</sup> Die Anbieterinnen von Dienstleistungen der Informationsgesellschaft sind auf Verlangen der Kontrollstelle verpflichtet, bei der Umsetzung von Massnahmen zur Vermeidung oder Minderung von Risiken im Zusammenhang mit Niederspannungserzeugnissen, die über ihre Dienste online zum Verkauf angeboten wurden oder werden, mit der Kontrollstelle zusammenzuarbeiten.[^31]
 
+<sup>7</sup> Das UVEK vereinbart mit der Kontrollstelle den Umfang der Marktüberwachungstätigkeit.[^32]
+
 ###### Art. 24 Marktbeobachtung durch die Wirtschaftsakteurinnen
 
 <sup>1</sup> Die Wirtschaftsakteurinnen beobachten, ob die von ihnen in Verkehr gebrachten oder auf dem Markt bereitgestellten Erzeugnisse den Vorschriften dieser Verordnung entsprechen, soweit das angesichts der von diesen Erzeugnissen ausgehenden Risiken für die Gesundheit und Sicherheit notwendig erscheint.
@@ -290,7 +292,7 @@ Niederspannungserzeugnisse, welche die Voraussetzungen für die Bereitstellung a
 
 <sup>3</sup> Stellen sie fest, dass ein Erzeugnis den Vorschriften nicht entspricht, so treffen sie die notwendigen Massnahmen und informieren, soweit aufgrund der Risiken notwendig, unverzüglich die Kontrollstelle über die festgestellten Mängel und die getroffenen Massnahmen.
 
-<sup>4</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so informiert die Fulfilment-Dienstleisterin, sofern dies aufgrund der Risiken notwendig ist, unverzüglich die Kontrollstelle über die festgestellten Mängel und die getroffenen Massnahmen.[^32]
+<sup>4</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so informiert die Fulfilment-Dienstleisterin, sofern dies aufgrund der Risiken notwendig ist, unverzüglich die Kontrollstelle über die festgestellten Mängel und die getroffenen Massnahmen.[^33]
 
 ###### Art. 25 Befugnisse der Kontrollstelle
 
@@ -315,7 +317,7 @@ Im Rahmen der Marktüberwachung ist die Kontrollstelle befugt:
 
 <sup>4</sup> Die Wirtschaftsakteurin trägt zudem die Kosten der Prüfung nach Absatz 1 Buchstabe c, wenn die Unterlagen nicht fristgerecht oder unvollständig eingereicht wurden oder die Prüfung ergibt, dass das Niederspannungserzeugnis den Anforderungen nicht entspricht.
 
-<sup>5</sup> Sofern es keine anderen Möglichkeiten zur Beseitigung eines ernsten Risikos gibt, ist die Kontrollstelle zudem befugt, gegenüber der Wirtschaftsakteurin oder der Anbieterin von Dienstleistungen der Informationsgesellschaft die Entfernung von Inhalten zu einem Niederspannungserzeugnis von einer Online-Schnittstelle anzuordnen.[^33]
+<sup>5</sup> Sofern es keine anderen Möglichkeiten zur Beseitigung eines ernsten Risikos gibt, ist die Kontrollstelle zudem befugt, gegenüber der Wirtschaftsakteurin oder der Anbieterin von Dienstleistungen der Informationsgesellschaft die Entfernung von Inhalten zu einem Niederspannungserzeugnis von einer Online-Schnittstelle anzuordnen.[^34]
 
 ###### Art. 26 Massnahmen
 
@@ -329,11 +331,15 @@ Die Kontrollstelle kann die Bevölkerung über die technische Nichtkonformität 
 - b. den bestimmungsgemässen Gebrauch des Niederspannungserzeugnisses;
 - c. Fotografien des Niederspannungserzeugnisses und von dessen Verpackung;
 - d. das Datum der Verfügung betreffend Nichtkonformität;
-- e. die getroffenen Massnahmen.[^34]
+- e. die getroffenen Massnahmen.[^35]
 
 <sup>2</sup> Die Kontrollstelle ist zuständig für die Gewährung der internationalen Amtshilfe im Rahmen von Artikel 22 THG.
 
-<sup>3</sup> Sie kann sich an internationalen Datenbanken für den Austausch von Informationen zwischen Marktüberwachungsbehörden beteiligen und darin Informationen gemäss Absatz 1<sup>bis</sup> erfassen.[^35]
+<sup>3</sup> Sie kann sich an internationalen Datenbanken für den Austausch von Informationen zwischen Marktüberwachungsbehörden beteiligen und darin Informationen gemäss Absatz 1<sup>bis</sup> erfassen.[^36]
+
+###### Art. 26a[^37] Finanzierung
+
+Die Kosten des Vollzugs der Marktüberwachung durch die Kontrollstelle werden vom UVEK abgegolten, soweit sie nicht durch Gebühren gedeckt sind, die gestützt auf diese Verordnung erhoben werden.
 
 # 7. Kapitel: Gebühren und Strafbestimmungen
 
@@ -356,7 +362,7 @@ Wer vorsätzlich oder fahrlässig das freiwillige Sicherheitszeichen ohne Bewill
 
 ###### Art. 29 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 9. April 1997[^36] über elektrische Niederspannungserzeugnisse wird aufgehoben.
+Die Verordnung vom 9. April 1997[^38] über elektrische Niederspannungserzeugnisse wird aufgehoben.
 
 ###### Art. 30 Übergangsbestimmung
 
@@ -372,7 +378,7 @@ Anhang
 
 # Entsprechung von Ausdrücken
 
-Für die korrekte Auslegung der EU-Niederspannungsrichtlinie[^37], auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
+Für die korrekte Auslegung der EU-Niederspannungsrichtlinie[^39], auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
 
 - a. Deutsche Ausdrücke
 
@@ -439,9 +445,11 @@ Für die korrekte Auslegung der EU-Niederspannungsrichtlinie[^37], auf die in di
 [^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^30]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
 [^31]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
-[^32]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^32]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 822).
 [^33]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
 [^34]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
 [^35]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
-[^36]: [AS 1997 1016, 2000 734 Art. 19 Ziff. 2 762 Ziff. I 3, 2007 4477 Ziff. IV 23, 2009 6243 Anhang 3 Ziff. II 4, 2010 2583 Anhang 4 Ziff. II 1 2749 Ziff. I 1, 2013 3509 Anhang Ziff. 2]
-[^37]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^36]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^37]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 822).
+[^38]: [AS 1997 1016; 2000 734 Art. 19 Ziff. 2, 762 Ziff. I 3; 2007 4477 Ziff. IV 23; 2009 6243 Anhang 3 Ziff. II 4; 2010 2583 Anhang 4 Ziff. II 1, 2749 Ziff. I 1; 2013 3509 Anhang Ziff. 2]
+[^39]: Siehe Fussnote zu Art. 1 Abs. 1.
