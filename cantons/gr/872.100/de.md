@@ -3,640 +3,386 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/40833/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-872.100
+Gesetz über den öffentlichen Verkehr im Kanton Graubünden (GöV)
 
-Gesetz über den öffentlichen Verkehr im Kanton
-Graubünden (GöV)
-Vom 7. März 1993 (Stand 1. Januar 2016)
+Vom 2. September 2022 (Stand 1. Januar 2023)
 
-Gestützt auf Art. 42bis der Kantonsverfassung1)
-vom Volke angenommen am 7. März 19932)
+Der Grosse Rat des Kantons Graubünden[^1],
 
-1. Geltungsbereich und Zweck
-Art. 1
-Geltungsbereich
-1
-Diesem Gesetz unterstehen die im Kanton Graubünden unabhängig von ihrer
-Rechtsform auf dem Gebiete des öffentlichen Verkehrs tätigen Transportunternehmen.
-Art. 2
-Zweck
-1
-Kanton und Gemeinden sichern die verkehrsmässige Erschliessung des Kantons
-mit öffentlichen Verkehrsmitteln und schaffen Anreize zu deren vermehrter Benützung.
-2
-Sie fördern den öffentlichen Personen- und schienengebundenen Güterverkehr mit
-dem Ziel, den Menschen und seine Umwelt zu schützen, Energie sparsam und wirtschaftlich zu verwenden und den öffentlichen und privaten Verkehr zu koordinieren.
+gestützt auf Art. 82 Abs. 1 und Abs. 3 der Kantonsverfassung[^2],
 
-2. Schweizerische Bundesbahnen und konzessionierte
-Eisenbahnunternehmen
-Art. 3
-Grundsatz
-1
-Die Schweizerischen Bundesbahnen und die konzessionierten Eisenbahnunternehmen gewährleisten die verkehrsmässige Erschliessung des Kantons mit öffentlichen
-Verkehrsmitteln im regionalen und überregionalen Verkehr.
-1)
-2)
+nach Einsicht in die Botschaft der Regierung vom 3. Mai 2022[^3],
 
-In der neuen KV Art. 82 Abs. 3; BR 110.100
-B vom 10. Juni 1992, 191; GRP 1992/93, 311
+beschliesst:
 
-* Änderungstabellen am Schluss des Erlasses
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Gegenstand und Geltungsbereich
 
-872.100
-Art. 4
-Konzessionierte Eisenbahnunternehmen
-1
-Der Kanton übernimmt den auf ihn entfallenden Anteil der Beiträge, die der Bund
-konzessionierten Eisenbahnunternehmen gemäss den Bestimmungen des eidgenössischen Eisenbahngesetzes3) gewährt.
-2
-Form, Auflagen und Bedingungen der kantonalen Beiträge richten sich grundsätzlich nach den Beschlüssen des Bundes.
-3
-Der Kanton kann seine Beiträge an zusätzliche Bedingungen und Auflagen knüpfen oder zu günstigeren Bedingungen gewähren.
-Art. 5
-Bau neuer Linien
-1
-Der Kanton kann sich mit Beiträgen am Bau neuer Eisenbahnlinien beteiligen.
-Art. 6 *
+<sup>1</sup> Dieses Gesetz regelt den öffentlichen Verkehr im Kanton Graubünden in Bezug auf die Erschliessung, das Angebot, die Beiträge, die Zuständigkeiten und das Verfahren.
 
-…
+<sup>2</sup> Es regelt überdies die Bestellung und die Finanzierung des Schienengüterverkehrs im Kanton Graubünden.
 
-3. Öffentliche Strassentransportdienste
-3.1. ALLGEMEINE BESTIMMUNGEN
-Art. 7
-Grundsatz
-1
-Die öffentlichen Strassentransportdienste gewährleisten die verkehrsmässige
-Erschliessung des Kantons mit öffentlichen Verkehrsmitteln im Ortsverkehr, im regionalen Verkehr und bei Bedarf im überregionalen Verkehr. Sie können gegenüber
-dem privaten Verkehr wenn möglich durch geeignete Massnahmen bevorzugt werden.
-Art. 8
-Öffentliche Strassentransportdienste
-1
-Die öffentlichen Strassentransportdienste umfassen:
-a)
-den Postautodienst und
-b)
-die konzessionierten Strassentransportunternehmen.
-Art. 9
-Ortsverkehr
-1
-Als Ortsverkehr gelten unter Vorbehalt von Artikel 11 Absatz 3 Linien innerhalb einer Gemeinde.
+<sup>3</sup> Diesem Gesetz unterstehen die im Kanton Graubünden tätigen Transportunternehmen, Gemeinden, Regionen, Gemeindeverbände und ähnliche Organisationen, die Aufgaben im Bereich des öffentlichen Verkehrs im Kanton wahrnehmen.
 
-3)
+###### Art. 2 Zweck
 
-2
+<sup>1</sup> Kanton und Gemeinden fördern den öffentlichen Verkehr unter Berücksichtigung einer nachhaltigen Siedlungs-, Wirtschafts-, Energie-, Umwelt- und Sozialpolitik mit dem Ziel:
 
-SR 742.101
+- a) eine bedarfsgerechte Erschliessung aller Ortschaften unter Koordination des gesamten Verkehrs zu gewährleisten;
+- b) eine effiziente Verwendung der Mittel der öffentlichen Hand im Rahmen der finanziellen Vorgaben sicherzustellen;
+- c) Energie sparsam und wirtschaftlich zu verwenden sowie die Umwelt zu schonen;
+- d) Anreize zum Umstieg auf den öffentlichen Verkehr zu schaffen;
+- e) neue Technologien und Mobilitätsformen in der Verkehrskonzeption zu berücksichtigen und zu integrieren.
 
-872.100
-3.2. REGIONALER UND ÜBERREGIONALER VERKEHR
-Art. 10
-Verdichtung des Verkehrsangebotes auf bestehenden Linien
-1
-Die Verdichtung des Verkehrsangebotes auf bestehenden Linien richtet sich nach
-dem Nachfragepotential im Einzugsgebiet einer Linie. Dabei wird zwischen dünnbesiedelten, ländlichen und dichtbesiedelten Gebieten unterschieden.
-2
-Weist eine Linie auf einzelnen Teilstücken ein unterschiedliches Nachfragepotential auf, ist dies bei der Bemessung der Bedienungsdichte zu berücksichtigen.
-Art. 11
+<sup>2</sup> Der Kanton stimmt den öffentlichen Verkehr auf den Fern- und Schienengüterverkehr ab.
 
-Erschliessungsformen
-1. Unterscheidung
-1
-In jedem Einzugsgebiet einer Linie wird zwischen Basis-, Zusatz- und Feinerschliessung unterschieden.
-2
-Die Gemeinden haben Anspruch auf eine angemessene Basis- und Zusatzerschliessung.
-3
-Über den Erschliessungsanspruch von Gemeindefraktionen entscheidet die Regierung.
-Art. 12
-2. Basis- und Zusatzerschliessung
-1
-Die Basiserschliessung sichert die minimale Mobilitätsvorsorge.
-2
-Die Zusatzerschliessung deckt den über die minimale Mobilitätsvorsorge hinausgehenden Bedarf. Dabei trägt sie auch siedlungs-, wirtschafts-, regionalpolitischen und
-touristischen Zielen Rechnung.
-3
-Am Wochenende und an Feiertagen wird das Angebot den besonderen Bedürfnissen der entsprechenden Einzugsgebiete angemessen angepasst.
-Art. 13
-3. Feinerschliessung
-1
-Die Feinerschliessung umfasst das über die zugestandene Zusatzerschliessung hinausgehende Angebot an öffentlichen Verkehrsmitteln.
-Art. 14
-Besondere Betriebsformen
-1
-Für besondere Betriebsformen wie Bedarfsbusse, Rufbusse, Sammeltaxis usw. gelten die Grundsätze der Artikel 9-l3 sinngemäss.
+###### Art. 3 Koordination und Zusammenarbeit
 
-3
+<sup>1</sup> Der Kanton koordiniert in Zusammenarbeit mit dem Bund, den Gemeinden, den Regionen, den Gemeindeverbänden sowie ähnlichen Organisationen die Massnahmen für den öffentlichen Verkehr und den Schienengüterverkehr. Er stimmt sie mit dem motorisierten Individualverkehr und dem Fuss- und Veloverkehr ab.
 
-872.100
-3.3. FINANZIERUNG
-Art. 15
-Beiträge des Kantons
-1
-Der Kanton trägt im regionalen und überregionalen Verkehr den verbleibenden Teil
-der ungedeckten Kosten der Basis- und Zusatzerschliessung sowie der besonderen
-Betriebsformen.
-2
-Werden Leistungen gemäss Absatz 1 durch den Bund nicht mitfinanziert, kann sich
-der Kanton, wenn es das öffentliche Interesse einer oder mehrerer Gemeinden erfordert, an den ungedeckten Kosten beteiligen. *
-3
-Die Beiträge des Kantons gemäss Absatz 2 betragen 20 Prozent. Der Anteil der
-Gemeinden bemisst sich nach der Einwohnerzahl, sofern diese keinen anderen Verteilungsschlüssel vereinbaren. *
-Art. 16
-Beiträge der Gemeinden
-1
-Die Gemeinden tragen die ungedeckten Kosten des Ortsverkehrs sowie im regionalen und überregionalen Verkehr die Betriebsfehlbeträge der Basis- und Zusatzerschliessung gemäss Artikel 15 Absatz 3 und die Kosten der Feinerschliessung.
-Art. 17
-Ausschluss von kantonalen Beiträgen
-1
-Für marktwirtschaftliche Leistungen werden keine Beiträge ausgerichtet. Sie fallen
-in den Verantwortungsbereich der öffentlichen Strassentransportdienste. Dazu
-gehören namentlich Skibusse und Leistungen, die vorwiegend dem Tourismusverkehr dienen.
-Art. 18
-Abschluss von Vereinbarungen
-1
-Kanton und Gemeinden können Art und Umfang von Angebotsverbesserungen sowie die Entschädigung in Vereinbarungen mit den öffentlichen Strassentransportdiensten regeln.
+<sup>2</sup> Der Kanton arbeitet mit dem Bund, den Nachbarkantonen, dem angrenzenden Ausland, den Gemeinden, den Regionen, den Gemeindeverbänden, mit ähnlichen Organisationen sowie mit den Transportunternehmen zusammen.
 
-4. Förderung des öffentlichen Verkehrs
-Art. 19
-Massnahmen
-1
-Folgende Massnahmen zur Förderung des öffentlichen Personen- und Güterverkehrs können unterstützt werden:
-a)
-Verlängerung bestehender und Einführung neuer Linien der Strassentransportdienste oder besonderer Betriebsformen im regionalen und überregionalen
-Verkehr;
-b)
-Tarifmassnahmen;
-c)
-Tarifverbunde;
-d)
-Bau von Parkplätzen bei Bahnhöfen von öffentlichen Verkehrsmitteln;
+###### Art. 4 Begriffe
 
-4
+<sup>1</sup> In diesem Gesetz gelten als:
 
-872.100
-e)
-f)
-g)
-h)
-i)
+- a) öffentlicher Verkehr: verkehrliche Angebote zur Erschliessung von Ortschaften mit Verkehrsmitteln, die allen Personen zugänglich sind und in der Regel nach einem publizierten Fahrplan verkehren;
+- b) Schienengüterverkehr: Transport von Gütern mit der Bahn sowie Güterumschlag im Rahmen des kombinierten Verkehrs;
+- c) Transportunternehmen: Unternehmen des öffentlichen Verkehrs, die eine Transportleistung im öffentlichen Auftrag erbringen;
+- d) Arten der Erschliessung: Zuweisung der Erschliessung im Kantonsgebiet mittels öffentlichem Verkehr im Rahmen der Basiserschliessung (regionaler Personenverkehr und Grunderschliessung), der Zusatzerschliessung oder des Ortsverkehrs;
+- e) Angebot: Linie des öffentlichen Verkehrs mit einer bestimmten Anzahl Kurspaaren, eingeteilt in verschiedene Angebotsstufen;
+- f) Betriebsbeiträge: Beiträge, die gestützt auf eine Angebotsvereinbarung in der Regel als Abgeltung der geplanten ungedeckten Kosten im Rahmen des Bestellverfahrens ausgerichtet werden;
+- g) Investitions- oder Förderbeiträge: geldwerte Vorteile, die der Gesuchstellerin oder dem Gesuchsteller gewährt werden, sofern sie oder er eigene Mittel in angemessener Weise einsetzt;
+- h) neue Mobilitätsformen: Angebote im öffentlichen Verkehr und im Schienengüterverkehr, die nicht zwingend gemäss einem publizierten Fahrplan verkehren.
 
-Bau von Anschlussgleisen;
-Bauten, Anlagen und Verkehrseinrichtungen für die öffentlichen Strassentransportdienste;
-Beteiligung an Bundesbeiträgen;
-grenzüberschreitende Massnahmen;
-weitere Massnahmen, welche die Benützung der öffentlichen Verkehrsmittel
-erleichtern oder das Umsteigen darauf fördern.
+# 2. Angebot
 
-Art. 20
+## 2.1. PLANUNG
 
-Verlängerung bestehender und Einführung neuer Linien: besondere
-Betriebsformen
-1
-Während des Versuchsbetriebs zur Verlängerung bestehender und Einführung neuer
-Linien oder besonderer Betriebsformen der Strassentransportdienste übernimmt der
-Kanton einen Anteil von 20 Prozent an den Betriebsfehlbeträgen. Die Bemessung
-der Beiträge des Kantons und der Gemeinden richtet sich nach Artikel 15 Absatz 3. *
-2
-Bei besonderen Betriebsformen nach Artikel 14 kann der Kanton für den Versuchsbetrieb den gesamten Fehlbetrag übernehmen.
-3
-Nach Abschluss des Versuchsbetriebes erfolgt die Finanzierung gemäss Artikel 15
-und Artikel 16.
-Art. 21
+###### Art. 5 Kantonales Konzept des öffentlichen Verkehrs
 
-Tarifmassnahmen
-1. Beiträge
-1
-Der Kanton kann mit den öffentlichen Transportunternehmen Tariferleichterungen
-vereinbaren.
-2
-Zur Förderung von verkehrsmässig schlecht erschlossenen Regionen können
-Kanton und Gemeinden ebenfalls Tariferleichterungen vereinbaren.
-3
-Tariferleichterungen sind den Transportunternehmen in vollem Umfange zu entschädigen. An Massnahmen gemäss Absatz 2 dieser Bestimmung entrichtet der
-Kanton einen Beitrag von höchstens 25 Prozent.
-Art. 22
-2. Ausschluss von kantonalen Beiträgen
-1
-Der Kantonsbeitrag gemäss Artikel 21 Absatz 3 entfällt, wenn die betreffende
-Gemeinde bereits in einem Tarifverbund integriert ist.
-Art. 23
+<sup>1</sup> Das kantonale Konzept des öffentlichen Verkehrs dient der mittelfristigen Planung und langfristigen Steuerung des Angebots. Es wird periodisch im Sinne einer rollenden Planung durch den Kanton überarbeitet und genehmigt.
 
-Tarifverbunde
-1. Grundsatz und Begriff
-1
-Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen des öffentlichen Verkehrs und schafft die Voraussetzungen für die Einführung von Tarifverbunden.
-2
-Tarifverbunde sind Absprachen zwischen Verkehrsunternehmen. Sie ermöglichen
-die Verwendung eines einzigen Fahrausweises zu einem von Verkehrsmittel und
-Umsteigeort unabhängigen Tarif.
-5
+<sup>2</sup> Der Kanton nimmt bei der Erarbeitung des kantonalen Konzepts des öffentlichen Verkehrs die Interessen der Gemeinden, Gemeindeverbände und Regionen über die Fahrplanpräsidentinnen oder Fahrplanpräsidenten entgegen. Er kann die im Kanton im öffentlichen Verkehr tätigen Transportunternehmen beiziehen.
 
-872.100
-Art. 24
-2. Anrechenbare Kosten
-1
-Anrechenbare Kosten bei Tarifverbunden sind die Verwaltungskosten und die
-durch den Tarifverbund entstehende Kostenunterdeckung bei den beteiligten Transportunternehmen.
-Art. 25
-3. Kantonsbeiträge
-1
-Der Kanton übernimmt im Rahmen eines kantonalen Konzeptes höchstens 50 Prozent der anrechenbaren Kosten für Tarifverbunde nach Artikel 24.
-2
-Für die Bemessung der Gemeindebeiträge ist insbesondere die Einwohnerzahl
-massgebend, sofern die Gemeinden keinen anderen Verteilungsschlüssel vereinbaren. *
-3
-Kanton und Gemeinden regeln die Entschädigung in Vereinbarungen mit den öffentlichen Transportunternehmen.
-Art. 26
-4. Beteiligung an Tarifverbunden und Anordnungen
-1
-Alle Transportunternehmen des öffentlichen Verkehrs, die auf Grund dieses Gesetzes Leistungen von Kanton und von Gemeinden erhalten, können zur Zusammenarbeit in einem Tarifverbund verpflichtet werden.
-2
-Können sich die Gemeinden über Förderungsmassnahmen oder Entschädigungen
-im Rahmen eines Verbundsystems nicht einigen, so entscheidet die Regierung.
-Art. 27 *
-Park-and-ride-Anlagen
-1
-Park-and-ride-Anlagen sind Parkierungsanlagen in Bahnhöfen oder deren Bereich,
-die geeignet sind, das Umsteigen vom privaten auf den öffentlichen Verkehr zu erleichtern.
-2
-An den Bau entsprechender Anlagen entrichtet der Kanton Beiträge von höchstens
-30 Prozent der anrechenbaren Kosten. Bemessungsgrundlagen sind die Verkehrsbedeutung des Bahnhofes und die Grösse des Einzugsgebietes.
-Art. 28
-Anschlussgleise
-1
-Begriff, Voraussetzungen, anrechenbare Kosten sowie Auflagen und Bedingungen
-richten sich nach dem Bundesrecht, soweit der Kanton keine abweichenden Bestimmungen erlässt.
-2
-An den Bau von Anschlussgleisen entrichtet der Kanton höchstens 30 Prozent der
-anrechenbaren Kosten.
-Art. 29
+## 2.2. ERSCHLIESSUNG
 
-Bauten, Anlagen und Verkehrseinrichtungen für die öffentlichen
-Strassentransportdienste
-1
-Bauten, Anlagen und Verkehrseinrichtungen für die öffentlichen Strassentransportdienste können gefördert werden, sofern:
-a)
-durch neue Massnahmen die Verkehrsbedienung erheblich verbessert wird und
-6
+###### Art. 6 Angebotsstufen im öffentlichen Verkehr
 
-872.100
-b)
+<sup>1</sup> Zur Erschliessung des Kantonsgebiets mittels öffentlichem Verkehr werden Angebotsstufen definiert. Der Kanton legt die Richtwerte fest.
 
-die Betragsempfänger und weitere an der Massnahme Interessierte eine angemessene Eigenleistung erbringen.
+###### Art. 7 Arten der Erschliessung im öffentlichen Verkehr
 
-Art. 30 *
-Beteiligung an Bundesbeiträgen
-1
-Entrichtet der Bund Beiträge zur Förderung des öffentlichen Verkehrs oder zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen, kann sich der
-Kanton an den Kosten beteiligen, sofern das Bundesrecht Leistungen des Kantons
-oder der Gemeinden voraussetzt.
-Art. 31
-Grenzüberschreitende Massnahmen
-1
-Grenzüberschreitende Massnahmen werden gefördert, wenn sich die Interessierten
-ausserhalb des Kantons finanziell beteiligen.
-2
-Für kurze Strecken ausserhalb des Kantons kann ausnahmsweise auf die Beteiligung Dritter verzichtet werden.
+<sup>1</sup> Die Gemeinden haben Anspruch auf eine bedarfsgerechte Basiserschliessung, die sich an der Nachfrage orientiert. Das Angebot wird den tageszeitlichen und saisonalen Bedürfnissen angepasst.
 
-5. Mitspracherecht, Finanzierung und Steuerbefreiung
-Art. 32
-Mitspracherecht und Mitwirkung
-1
-Der Kanton sichert sich bei der Gewährung von Beiträgen ein angemessenes Mitspracherecht in den Aufsichtsorganen der unterstützten Transportunternehmen oder
-eine entsprechende Kontrolle über die Verwendung der gewährten Beiträge.
-2
-Gemeinden und Regionen wirken bei der Ausarbeitung von Konzepten und bei der
-Vorbereitung von Massnahmen zur Förderung des regionalen und überregionalen
-Verkehrs mit. *
-Art. 33
-Finanzierung
-1
-Die Kantonsbeiträge werden über den allgemeinen Staatshaushalt finanziert.
-Art. 34
-Steuerbefreiung
-1
-…*
-2
-Die Rhätische Bahn und die Matterhorn Gotthard Bahn sind von jeglicher kantonaler und kommunaler Steuer befreit. *
-3
-Die Steuerbefreiung der übrigen öffentlichen Strassentransportunternehmen richtet
-sich nach dem kantonalen Steuergesetz 1).
+<sup>2</sup> Gemeinden, welche die Voraussetzungen gemäss Absatz 1 für eine Basiserschliessung aufgrund der Nachfrage nicht erfüllen, haben Anspruch auf eine Grunderschliessung. Sie orientiert sich an der Einwohnerzahl als Kriterium. Über den Erschliessungsanspruch von Gemeindefraktionen entscheidet der Kanton.
 
-1)
+<sup>3</sup> Die Zusatzerschliessung umfasst das über die Basiserschliessung hinausgehende Angebot. Sie trägt siedlungs-, wirtschafts-, regionalpolitischen und touristischen Zielen Rechnung.
 
-BR 720.000
+<sup>4</sup> Der Ortsverkehr umfasst die Erschliessung innerhalb einer Ortschaft.
 
-7
+## 2.3. BESTELLUNG
 
-872.100
-6. Organisation
-6.1. BEHÖRDEN
-Art. 35
-Grosser Rat
-1
-Der Grosse Rat legt mit dem Budget den Beitrag zur Förderung des öffentlichen
-Verkehrs fest. *
-2
-Das fakultative oder obligatorische Finanzreferendum gemäss Kantonsverfassung 1)
-bleibt vorbehalten für:
-a)
-den Bau neuer Eisenbahnlinien (Art. 5);
-b)
-Massnahmen gemäss Artikel 19 Litera i;
-c)
-Bauten, Anlagen und Verkehrseinrichtungen der öffentlichen Strassentransportdienste (Art. 29);
-d)
-die Beteiligung an Bundesbeiträgen (Art. 30).
-Art. 36
-Regierung
-1
-Der Vollzug dieses Gesetzes obliegt der Regierung. Sie kann hiezu insbesondere
-Vorschriften erlassen über:
-a)
-die Verdichtung des Verkehrsangebotes und die Abgrenzung der Einzugsgebiete (Art. 10-12);
-b)
-die Beitragsgewährung für Anschlussgleise (Art. 28 Abs. 1).
-2
-Können sich die beteiligten Gemeinden über die Einführung und Finanzierung von
-Leistungen, die durch den Bund nicht mitfinanziert werden (Art. 15 Abs. 2 und 3),
-oder von Versuchsbetrieben der Strassentransportdienste (Art. 20 Abs. 1) nicht einigen, kann die Regierung die notwendigen Anordnungen treffen. *
-3
-Die Regierung sichert das Mitspracherecht bei unterstützten Verkehrsunternehmen
-und äussert sich zu Konzessionen der Eisenbahnunternehmen.
-Art. 37
-Departement
-1
-Das zuständige Departement bearbeitet alle Sachfragen im Zusammenhang mit
-dem öffentlichen Verkehr. Es bezeichnet hiefür eine Fachstelle 2).
-2
-Das Departement äussert sich zur Erteilung von Verkehrsrechten der Strassentransportdienste, zu Bauvorhaben der Eisenbahnunternehmen und trifft Vereinbarungen
-mit Dritten.
-3
-Vorbehalten bleibt die Zuständigkeit der Regierung im Rahmen der kantonalen Finanzordnung.
+### 2.3.1. Öffentlicher Verkehr
 
-1)
-2)
+###### Art. 8 Basis- und Zusatzerschliessung
 
-8
+<sup>1</sup> Der Kanton bestellt im Rahmen der Basiserschliessung gemeinsam mit dem Bund die Erschliessung mit dem regionalen Personenverkehr und zusätzlich eine Grunderschliessung.
 
-BR 110.100
-Ab 1. Januar 2008 Amt für Energie und Verkehr, vgl. RB-Nr. 630 vom 22. Mai 2007
+<sup>2</sup> Der Kanton kann in Zusammenarbeit mit den Gemeinden, Regionen, Gemeindeverbänden oder ähnlichen Organisationen unter Berücksichtigung der Nachfrage sowie der Wirtschaftlichkeit eine über Absatz 1 hinausgehende Erschliessung (Zusatzerschliessung) bestellen.
 
-872.100
-Art. 37a *
-Rechtsmittel
-1
-Entscheide des Departements über die Zusicherung oder Verweigerung von Beiträgen können mit Verwaltungsbeschwerde an die Regierung weitergezogen werden.
-2
-Über die Zusicherung oder Verweigerung von Beiträgen, auf die kein gesetzlicher
-Anspruch besteht, entscheidet die Regierung endgültig.
+<sup>3</sup> Das Bestellverfahren richtet sich gemäss den einschlägigen Bestimmungen der Verordnung über die Abgeltung des regionalen Personenverkehrs[^4] betreffend gemeinsame Bestellungen von Bund und Kantonen, soweit der Kanton für die Grund- und Zusatzerschliessung keine abweichenden Bestimmungen erlässt. Anstelle des Bundes (Bundesamt für Verkehr) handelt der Kanton. Der Kanton ist bei der Bestellung gemäss Absatz 2 in der Regel federführend.
 
-6.2. VERKEHRSKOMMISSION UND FAHRPLANVERFAHREN
-Art. 38 *
+<sup>4</sup> Der Kanton kann im dazwischenliegenden Jahr des zweijährigen Bestellverfahrens des Bundes die Bestellung der Basis- oder Zusatzerschliessung anpassen.
 
-…
+###### Art. 9 Ortsverkehr
 
-Art. 39
-Fahrplanverfahren
-1
-Die Regierung wählt die Behörden für die Durchführung des Fahrplanverfahrens,
-bestimmt die Fahrplanregionen und regelt das kantonale Verfahren.
+<sup>1</sup> Für die Bestellung des Ortsverkehrs sind die Gemeinden zuständig.
 
-7. Übergangsbestimmung, Aufhebung bisherigen Rechts und
-Inkraftsetzung
-Art. 40 *
-Reserve für Albulatunnel
-1
-Zur Finanzierung des kantonalen Anteils an den Kosten zur Erneuerung des Albulatunnels der Rhätischen Bahn wird eine Reserve im Umfang von 40 Millionen
-Franken gebildet.
-Art. 41
-Aufhebung bisherigen Rechts
-1
-Sämtliche diesem Gesetz widersprechende Erlasse und Beschlüsse werden mit der
-Inkraftsetzung aufgehoben, namentlich:
-a)
-das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 3. April
-19601);
-b)
-das Gesetz betreffend die Beteiligung des Kantons am Ausbau des bündnerischen Schmalspurbahnnetzes vom 20. Juni 18972);
-c)
-die Ausführungsbestimmungen des Grossen Rates zum kantonalen Eisenbahngesetz vom 22. Mai 19023);
-d)
-das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden
-vom 3. November 18954).
+<sup>2</sup> Diese ist auf die Transportketten des übergeordneten Angebots des öffentlichen Verkehrs abzustimmen.
 
-1)
-2)
-3)
-4)
+### 2.3.2. Schienengüterverkehr
 
-BR 873.100; AGS 1960, 124; AGS 1977, 242
-BR 873.200; aRB 1314
-BR 873.210; aRB 1317
-BR 873.300; aRB 1321
+###### Art. 10 Rolle des Kantons
 
-9
+<sup>1</sup> Der Kanton bestellt den Schienengüterverkehr der im Kanton Graubünden tätigen Transportunternehmen.
 
-872.100
-Art. 42
-Inkraftsetzung
-1
-Nach Annahme dieses Gesetzes durch das Volk bestimmt die Regierung den Zeit punkt der Inkraftsetzung5).
+# 3. Beiträge
 
-5)
+###### Art. 11 Finanzierung
 
-10
+<sup>1</sup> Die Kantonsbeiträge werden über den allgemeinen Staatshaushalt finanziert.
 
-Mit RB vom 17. Mai 1993 auf den 1. Januar 1994 in Kraft gesetzt.
+## 3.1. BETRIEBSBEITRÄGE
 
-872.100
+###### Art. 12 Öffentlicher Verkehr
+
+<sup>1</sup> Der Kanton leistet seinen Anteil an die ungedeckten Kosten im regionalen Personenverkehr.
+
+<sup>2</sup> Der Kanton finanziert die ungedeckten Kosten der Grunderschliessung.
+
+<sup>3</sup> Der Kanton leistet einen Beitrag von 50 bis 80 Prozent an die ungedeckten Kosten der Zusatzerschliessung. Bei mehreren Gemeinden bemisst sich der Kostenanteil pro Gemeinde an den ungedeckten Kosten der Zusatzerschliessung nach der Einwohnerzahl, sofern die Gemeinden keinen anderen Verteilschlüssel vereinbaren.
+
+<sup>4</sup> Die Gemeinden finanzieren die Kosten des Ortsverkehrs.
+
+<sup>5</sup> Die Abschreibungs- und Finanzierungskosten von Neu- und Ersatzinvestitionen gelten in der Regel als abgeltungsberechtigte Kosten, sofern diese von den Bestellern vorgängig genehmigt worden sind.
+
+###### Art. 13 Schienengüterverkehr
+
+<sup>1</sup> Der Kanton leistet seinen Anteil an die ungedeckten Kosten des Schienengüterverkehrs.
+
+###### Art. 14 Angebotsvereinbarungen
+
+<sup>1</sup> Der Kanton schliesst mit den Transportunternehmen für das von ihm federführend bestellte Angebot Angebotsvereinbarungen ab.
+
+<sup>2</sup> Der Abschluss der Angebotsvereinbarung richtet sich im Übrigen nach den einschlägigen Bestimmungen der Verordnung über die Abgeltung des regionalen Personenverkehrs[^5].
+
+###### Art. 15 Autoverlad
+
+<sup>1</sup> An den schienengebundenen Autoverlad werden keine Beiträge gewährt.
+
+<sup>2</sup> Für einzelne Verbindungen kann der Kanton aus regionalpolitischen oder anderen wichtigen Gründen ausnahmsweise Beiträge an deren ungedeckten Kosten leisten, wenn deren Betrieb aus wirtschaftlichen Gründen für das Transportunternehmen nicht zumutbar ist.
+
+###### Art. 16 Grenzüberschreitende Angebote
+
+<sup>1</sup> Grenzüberschreitende Angebote im Linienverkehr können durch den Kanton mitbestellt werden, wenn sich die Interessierten ausserhalb des Kantons finanziell an den ungedeckten Kosten angemessen beteiligen.
+
+<sup>2</sup> Für kurze Strecken ausserhalb des Kantonsgebiets kann der Kanton ausnahmsweise auf die finanzielle Beteiligung Dritter verzichten.
+
+## 3.2. FÖRDERBEITRÄGE
+
+###### Art. 17 Massnahmen zur Förderung des öffentlichen Verkehrs
+
+<sup>1</sup> Der Kanton kann zur Förderung des öffentlichen Verkehrs Beiträge gewähren. Folgende Massnahmen können unterstützt werden:
+
+- a) touristische Linien des öffentlichen Verkehrs;
+- b) Versuchsbetriebe;
+- c) grenzüberschreitende Massnahmen;
+- d) neue Mobilitätsformen;
+- e) Massnahmen im Zusammenhang mit dem öffentlichen Verkehr, die den CO₂-Ausstoss vermeiden oder wesentlich reduzieren;
+- f) weitere Massnahmen, welche die Benützung der öffentlichen Verkehrsmittel erleichtern oder das Umsteigen darauf fördern;
+- g) Tarifverbünde.
+
+<sup>2</sup> Die Beiträge betragen bis zu 50 Prozent der ungedeckten Kosten. Die Bemessung der Beiträge richtet sich nach dem kantonalen Interesse an der Massnahme aus der Sicht des öffentlichen Verkehrs.
+
+<sup>3</sup> Überwiegt das Interesse des Kantons an einer Massnahme, kann der Kanton die Beiträge gemäss Absatz 2 erhöhen.
+
+<sup>4</sup> Eine Förderung ist ausgeschlossen, wenn Massnahmen ausschliesslich dem Ortsverkehr zuzurechnen sind. Ausnahme bildet Artikel 22 dieses Gesetzes.
+
+###### Art. 18 Touristische Linien des öffentlichen Verkehrs
+
+<sup>1</sup> Der Kanton kann an touristische Linien des öffentlichen Verkehrs Beiträge gewähren.
+
+<sup>2</sup> Die touristischen Linien dürfen keinen unmittelbaren Erschliessungscharakter haben, keine Angebote des regionalen Personen- und Ortsverkehrs konkurrenzieren und müssen einen Umsteigeeffekt bewirken.
+
+###### Art. 19 Versuchsbetriebe
+
+<sup>1</sup> Der Kanton kann während des Versuchsbetriebs Beiträge gewähren.
+
+<sup>2</sup> Nach Abschluss des Versuchsbetriebs hat die Finanzierung des Vorhabens gemäss Artikel 12 oder gemäss Artikel 21 dieses Gesetzes zu erfolgen.
+
+<sup>3</sup> Ein Versuchsbetrieb wird auf eine Dauer von bis zu fünf Jahren anerkannt.
+
+###### Art. 20 Grenzüberschreitende Massnahmen
+
+<sup>1</sup> Der Kanton kann an grenzüberschreitende Massnahmen Beiträge gewähren, wenn diese einen Umsteigeeffekt bewirken und sich die Interessierten ausserhalb des Kantons finanziell angemessen beteiligen.
+
+<sup>2</sup> Betrifft die Massnahme ein Angebot mit einer kurzen Strecke ausserhalb des Kantonsgebiets, kann der Kanton ausnahmsweise auf die finanzielle Beteiligung Dritter verzichten.
+
+###### Art. 21 Neue Mobilitätsformen
+
+<sup>1</sup> Der Kanton kann an neue Mobilitätsformen zur zweckmässigen, effizienten Erschliessung von Ortschaften Beiträge gewähren.
+
+###### Art. 22 Massnahmen zur Vermeidung oder zur wesentlichen Reduktion des CO₂-Ausstosses
+
+<sup>1</sup> Der Kanton kann an Massnahmen im Zusammenhang mit dem öffentlichen Verkehr, die den CO₂-Ausstoss vermeiden oder wesentlich reduzieren, Beiträge gewähren.
+
+###### Art. 23 Weitere Massnahmen
+
+<sup>1</sup> Der Kanton kann an weitere Massnahmen, welche die Benützung der öffentlichen Verkehrsmittel erleichtern oder das Umsteigen darauf fördern, Beiträge gewähren. Dies sind insbesondere:
+
+- a) Informations-, Vermarktungs- und Verkaufsförderungsmassnahmen;
+- b) weitere Angebote zur Gewährleistung der Transportketten und solche, die bei aussergewöhnlichen Ereignissen notwendig werden;
+- c) Veranstaltungen, bei denen für Teilnehmende und Gäste ein zusätzliches Angebot für die verbesserte Anbindung an den öffentlichen Verkehr bereitgestellt wird;
+- d) Tariferleichterungen gemäss Bundesgesetz über die Personenbeförderung[^6].
+
+###### Art. 24 Voraussetzungen und Verhältnis unter den verschiedenen Beiträgen
+
+<sup>1</sup> Beiträge an Massnahmen zur Förderung des öffentlichen Verkehrs aus Finanzmitteln des Bundes werden nach dessen Beitragsvoraussetzungen gewährt. Sie sind bei der Bemessung des Kantonsbeitrags zu berücksichtigen.
+
+<sup>2</sup> Die Beitragsberechtigung aus Förderprogrammen nach Absatz 1 hat für die kantonale Förderung keine bindende Wirkung.
+
+<sup>3</sup> Förderbeiträge nach diesem Gesetz können kumuliert werden. Sie dürfen in der Regel zusammen mit anderen Beiträgen von Bund und Kanton 80 Prozent der ungedeckten Kosten für die einzelne Massnahme nicht übersteigen.
+
+<sup>4</sup> Die Voraussetzungen an die Eigenleistung, Verwirkung, Projektabweichungen oder Zweckentfremdung ergeben sich sinngemäss aus Artikel 31 ff. dieses Gesetzes.
+
+###### Art. 25 Tarifverbünde
+
+<sup>1</sup> Der Kanton unterstützt die Zusammenarbeit zwischen den Unternehmen des öffentlichen Verkehrs und schafft die Voraussetzungen für die Einführung von Tarifverbünden. Er kann an Tarifverbünde Beiträge gewähren, welche die Verwendung eines einzigen Fahrausweises zu einem von Verkehrsmittel und Umsteigeort unabhängigen Tarif ermöglichen.
+
+<sup>2</sup> Die Beiträge werden an die Trägerschaft ausgerichtet.
+
+<sup>3</sup> Der Kanton und die weiteren Besteller regeln die Entschädigung in einer Verbundvereinbarung mit den Transportunternehmen.
+
+<sup>4</sup> Alle Transportunternehmen des öffentlichen Verkehrs, die aufgrund dieses Gesetzes Leistungen von Kanton und Gemeinden erhalten, können zur Zusammenarbeit in einem Tarifverbund verpflichtet werden.
+
+## 3.3. INVESTITIONSBEITRÄGE
+
+###### Art. 26 Bahninfrastrukturen
+
+<sup>1</sup> Der Kanton kann an den Bau und Ausbau von Bahninfrastrukturen, die nicht über den Bahninfrastrukturfonds des Bundes finanziert werden, Beiträge gewähren.
+
+<sup>2</sup> Die Beiträge werden grundsätzlich an die Erstellerin oder den Ersteller der Infrastruktur ausgerichtet.
+
+<sup>3</sup> Die Bemessung der Beiträge richtet sich nach dem kantonalen Interesse. Der Beitrag beträgt bis zu 50 Prozent der anrechenbaren Kosten. Bei Projekten mit besonderem kantonalem Interesse kann der Kanton die Beiträge erhöhen.
+
+<sup>4</sup> Der Kanton kann Beiträge des Bundes für Bahninfrastrukturen vorfinanzieren, wenn das Vorhaben dem öffentlichen Verkehr des Kantons dient.
+
+###### Art. 27 Bauten, Anlagen und Verkehrseinrichtungen von Strassentransportunternehmen des öffentlichen Verkehrs
+
+<sup>1</sup> Der Kanton kann für den Bau und die Erneuerung von Bauten, Anlagen und Verkehrseinrichtungen von Strassentransportunternehmen des öffentlichen Verkehrs Beiträge gewähren.
+
+<sup>2</sup> Die Beiträge werden an die Erstellerin oder den Ersteller ausgerichtet.
+
+<sup>3</sup> Die Bemessung der Beiträge richtet sich nach dem kantonalen Interesse. Der Beitrag beträgt bis zu 50 Prozent der anrechenbaren Kosten. Überwiegt das Interesse des Kantons an einer Massnahme, kann der Kanton die Beiträge erhöhen.
+
+<sup>4</sup> An den Bau und die Erneuerung von Vorhaben, die ausschliesslich dem Ortsverkehr dienen, werden keine Beiträge gewährt.
+
+###### Art. 28 Park-and-ride-Anlagen und Bike-and-ride-Anlagen
+
+<sup>1</sup> Der Kanton kann an die Erstellung von Park-and-ride- sowie Bike-and-ride-Anlagen Beiträge gewähren.
+
+<sup>2</sup> Die Bemessung der Beiträge richtet sich nach dem kantonalen Interesse. Der Beitrag beträgt bis zu 30 Prozent der anrechenbaren Kosten.
+
+###### Art. 29 Anschlussgleise
+
+<sup>1</sup> Der Kanton kann an die Erstellung und Erneuerung von Anschlussgleisen Beiträge gewähren.
+
+<sup>2</sup> Begriff, Voraussetzungen, anrechenbare Kosten sowie Auflagen und Bedingungen zur Förderung von Anschlussgleisen richten sich nach den einschlägigen Bestimmungen des Bundesgesetzes über den Gütertransport durch Bahn- und Schifffahrtsunternehmen[^7], soweit der Kanton keine abweichenden Bestimmungen erlässt.
+
+<sup>3</sup> Die Bemessung der Beiträge richtet sich nach dem kantonalen Interesse. Der Beitrag beträgt bis zu 30 Prozent der anrechenbaren Kosten.
+
+###### Art. 30 Kombinierter Schienengüterverkehr
+
+<sup>1</sup> Der Kanton kann für den Bau, die Anschaffung oder die Erneuerung von Anlagen, die der Verlagerung von Gütern auf die Schiene im kombinierten Schienengüterverkehr dienen, Beiträge gewähren.
+
+<sup>2</sup> Begriff, Voraussetzungen, anrechenbare Kosten sowie Auflagen und Bedingungen zur Förderung des kombinierten Schienengüterverkehrs richten sich nach den einschlägigen Bestimmungen des Bundesgesetzes über den Gütertransport durch Bahn- und Schifffahrtsunternehmen[^8], soweit der Kanton keine abweichenden Bestimmungen erlässt.
+
+<sup>3</sup> Die Bemessung der Beiträge richtet sich nach dem kantonalen Interesse. Der Beitrag beträgt bis zu 50 Prozent der anrechenbaren Kosten.
+
+###### Art. 31 Eigenleistung
+
+<sup>1</sup> Die Gesuchstellerin, der Gesuchsteller oder weitere an der Massnahme Interessierte wie Gemeinden oder Dritte haben eine angemessene Eigenleistung zu erbringen.
+
+<sup>2</sup> An Vorhaben, die für nicht involvierte Nachbargemeinden von einem bedeutenden Interesse sind, haben sich diese finanziell zu beteiligen.
+
+###### Art. 32 Verwirkung
+
+<sup>1</sup> Beginnt eine Gesuchstellerin oder ein Gesuchsteller mit der Ausführung des Vorhabens bereits vor der Beitragszusicherung oder werden Anschaffungen beziehungsweise Bestellungen bereits davor getätigt, werden keine Beiträge gewährt.
+
+<sup>2</sup> Der Gesuchstellerin oder dem Gesuchsteller kann der vorzeitige Baubeginn oder die vorzeitige Anschaffung beziehungsweise Bestellung durch den Kanton bewilligt werden.
+
+<sup>3</sup> Die vorzeitige Bewilligung verleiht keinen Anspruch auf eine Beitragsgewährung.
+
+###### Art. 33 Projektabweichungen
+
+<sup>1</sup> Weicht die realisierte Baute, Anlage oder Bestellung vom Gesuch ab, das der Beitragsverfügung oder dem Beitragsbeschluss zugrunde liegt, kann der Kanton die Beiträge an das Vorhaben kürzen, streichen oder zurückfordern.
+
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller darf wesentliche oder zu Mehrkosten führende Projektänderungen nur mit vorheriger Genehmigung des Kantons vornehmen.
+
+###### Art. 34 Zweckentfremdung
+
+<sup>1</sup> Werden Vorhaben gemäss Artikel 26 ff. dieses Gesetzes durch den Kanton unterstützt und ihrem Zweck entfremdet oder zweckwidrig genutzt, sind die Beiträge dem Kanton unverzüglich anteilsmässig zu erstatten.
+
+<sup>2</sup> In Ausnahmefällen kann der Kanton auf Gesuch hin von einer Rückforderung absehen.
+
+## 3.4. WEITERE BEITRÄGE
+
+###### Art. 35 Geschichtliches und kulturelles Erbe
+
+<sup>1</sup> Der Kanton kann an Massnahmen zum Erhalt und zur Vermittlung des geschichtlichen und kulturellen Erbes des öffentlichen Verkehrs Beiträge gewähren.
+
+<sup>2</sup> Die Förderung erfolgt gestützt auf eine Leistungsvereinbarung mit dem Kanton.
+
+# 4. Fahrplan
+
+###### Art. 36 Fahrplanregionen und Fahrplanverfahren
+
+<sup>1</sup> Der Kanton legt die Fahrplanregionen und die Grundsätze des Fahrplanverfahrens fest, soweit sie nicht vom Bund vorgegeben sind.
+
+<sup>2</sup> Die Fahrplanregionen koordinieren im Zusammenhang mit dem öffentlichen Verkehr die Anliegen und Anträge der jeweiligen Region. Sie unterbreiten dem Kanton insbesondere Vorschläge zur Gestaltung des Angebots im öffentlichen Verkehr in der Region und Anträge für Fahrplanbegehren.
+
+<sup>3</sup> Die Fahrplanregionen sind in der Ausgestaltung des Fahrplanverfahrens für die jeweilige Region frei und können die Aufgaben gemäss Absatz 2 auf Gemeindeverbände oder ähnliche Organisationen übertragen.
+
+<sup>4</sup> Die Regierung wählt für jede Fahrplanregion deren Fahrplanpräsidentin oder Fahrplanpräsidenten.
+
+# 5. Subventionsrechtliche Prüfung
+
+###### Art. 37 Betriebsbeiträge des Kantons
+
+<sup>1</sup> Die Rechnungen und Bilanzen der Transportunternehmen, die Betriebsbeiträge des Kantons erhalten, aber nicht einer subventionsrechtlichen Prüfung gemäss den einschlägigen Bestimmungen des Bundesgesetzes über die Personenbeförderung[^9] unterliegen, können vom Kanton eingefordert werden. Der Kanton kann von den Transportunternehmen zusätzliche Unterlagen und Nachweise verlangen.
+
+<sup>2</sup> Der Kanton kann periodisch oder nach Bedarf prüfen, ob die von ihm aufgrund einer Angebotsvereinbarung an die Transportunternehmen gewährten Beiträge zweckkonform verwendet wurden.
+
+# 6. Zuständigkeiten und Rechtspflege
+
+###### Art. 38 Grosser Rat
+
+<sup>1</sup> Der Grosse Rat legt die finanziellen Mittel für den öffentlichen Verkehr unter Berücksichtigung des kantonalen Konzepts des öffentlichen Verkehrs mit dem Budget fest.
+
+<sup>2</sup> Er kann in abschliessender Kompetenz die rückzahlbaren und bedingt rückzahlbaren Darlehen des Kantons zur Finanzierung der Infrastruktur des öffentlichen Verkehrs unter Vorbehalt der notwendigen aktienrechtlichen Beschlüsse in Eigenkapital umwandeln, insbesondere um den Kanton an notwendigen Bilanzsanierungen zu beteiligen.
+
+###### Art. 39 Regierung
+
+<sup>1</sup> Sofern der Bund und die beteiligten Kantone dies ebenfalls tun, kann die Regierung in abschliessender Kompetenz:
+
+- a) auf die Rückzahlung von rückzahlbaren und bedingt rückzahlbaren Darlehen des Kantons zur Finanzierung der Infrastruktur des öffentlichen Verkehrs entsprechend seinem Darlehensanteil verzichten;
+- b) die bedingt rückzahlbaren Darlehen des Kantons zur Finanzierung der Infrastruktur des öffentlichen Verkehrs entsprechend seinem Darlehensanteil in Reserven umwandeln, insbesondere um sich an notwendigen Bilanzsanierungen zu beteiligen;
+- c) die bedingt rückzahlbaren Darlehen des Kantons unter Vorbehalt der notwendigen aktienrechtlichen Beschlüsse und ohne Änderung der Aktionärsverhältnisse in Aktienkapital umwandeln, insbesondere um sich an notwendigen Bilanzsanierungen zu beteiligen.
+
+###### Art. 40 Rechtsmittel
+
+<sup>1</sup> Entscheide des Departements über die Zusicherung oder Verweigerung von Beiträgen können mit Verwaltungsbeschwerde an die Regierung weitergezogen werden.
+
+<sup>2</sup> Die Anforderungen an die Verwaltungsbeschwerde gemäss Absatz 1 ergeben sich aus dem Gesetz über die Verwaltungsrechtspflege[^10].
+
+<sup>3</sup> Über die Zusicherung oder Verweigerung von Beiträgen, auf die kein gesetzlicher Anspruch besteht, entscheidet die Regierung endgültig.
+
+# 7. Schlussbestimmungen
+
+###### Art. 41 Übergangsbestimmungen
+
+<sup>1</sup> Dieses Gesetz findet auch auf Verfahren Anwendung, die bei Inkrafttreten dieses Gesetzes bereits hängig sind. Davon ausgenommen sind kantonale Beiträge an Sanierungen von Vorhaben des öffentlichen Verkehrs gemäss Bundesgesetz über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^11].
+
+<sup>2</sup> Für die bereits zugesicherten Beiträge gelten die bisherigen Bestimmungen.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-07.03.1993
-31.08.2006
-18.04.2007
-18.04.2007
-18.04.2007
-18.04.2007
-18.04.2007
-18.04.2007
-18.04.2007
-18.04.2007
-15.06.2011
-19.10.2011
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
 
-Inkrafttreten
-01.01.1994
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-31.10.2011
-01.12.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Element
-Erlass
-Art. 37a
-Art. 6
-Art. 15 Abs. 2
-Art. 27
-Art. 30
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 36 Abs. 2
-Art. 38
-Art. 40
-Art. 35 Abs. 1
-Art. 15 Abs. 3
-Art. 20 Abs. 1
-Art. 25 Abs. 2
-Art. 32 Abs. 2
-
-Änderung
-Erstfassung
-eingefügt
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2006, 3327
-2007, 1629
-2007, 1629
-2007, 1629
-2007, 1629
-2007, 1629
-2007, 1629
-2007, 1629
-2007, 1629
-2014-031
-2014-031
-2014-031
-2014-031
-
-11
-
-872.100
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 02.09.2022 | 01.01.2023 | Erlass | Erstfassung | 2022-048 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 6
-Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 20 Abs. 1
-Art. 25 Abs. 2
-Art. 27
-Art. 30
-Art. 32 Abs. 2
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 35 Abs. 1
-Art. 36 Abs. 2
-Art. 37a
-Art. 38
-Art. 40
 
-12
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.09.2022 | 01.01.2023 | Erstfassung | 2022-048 |
 
-Beschluss
-07.03.1993
-18.04.2007
-18.04.2007
-18.11.2014
-18.11.2014
-18.11.2014
-18.04.2007
-18.04.2007
-18.11.2014
-18.04.2007
-18.04.2007
-19.10.2011
-18.04.2007
-31.08.2006
-18.04.2007
-15.06.2011
-
-Inkrafttreten
-01.01.1994
-01.01.2008
-01.01.2008
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2008
-01.01.2008
-01.01.2016
-01.01.2008
-01.01.2008
-01.12.2012
-01.01.2008
-01.01.2007
-01.01.2008
-31.10.2011
-
-Änderung
-Erstfassung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-
-AGS Fundstelle
-2007, 1629
-2007, 1629
-2014-031
-2014-031
-2014-031
-2007, 1629
-2007, 1629
-2014-031
-2007, 1629
-2007, 1629
-2007, 1629
-2006, 3327
-2007, 1629
--
+[^1]: GRP 2022/2023, 49
+[^2]: BR 110.100
+[^3]: Seite 103
+[^4]: SR 745.16
+[^5]: SR 745.16
+[^6]: SR 745.1
+[^7]: SR 742.41
+[^8]: SR 742.41
+[^9]: SR 745.1
+[^10]: BR 370.100
+[^11]: SR 151.3
