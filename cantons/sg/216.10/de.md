@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.10"
 title: "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215582/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/238302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17256"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Berichterstattung, Rechnung und Eigenkapital der
 Pädagogischen Hochschule St.Gallen
-vom 8. Dezember 2015 (Stand 1. Januar 2022)
+vom 8. Dezember 2015 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -30,7 +30,6 @@ I. Berichterstattung und Rechnungslegung
 Art. 1
 
 (1.)
-
 (1.1.)
 
 Inhalt
@@ -55,14 +54,15 @@ Der Geschäftsbericht informiert über den aktuellen Stand der Leistungserbringu
 Er enthält zumindest die Kennzahlen nach Anhang 1 dieses Erlasses.
 
 Art. 3
+
+Jahresrechnung
+
+Die Jahresrechnung besteht aus Erfolgsrechnung, Bilanz, Geldflussrechnung,
+Eigenkapitalnachweis und Anhang.*
 1
 
 1
 2
-
-Jahresrechnung
-
-Die Jahresrechnung besteht aus Erfolgsrechnung, Bilanz und Anhang.
 
 sGS 216.0; abgekürzt GPHSG.
 Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3817 ff.; in Vollzug ab 1. Januar 2016.
@@ -70,9 +70,12 @@ Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3817 ff.; in Vollzu
 nGS 2016-004
 
 216.10
-Sie wird nach Massgabe des Finanzhaushaltsrechts des Kantons St.Gallen, der
-Vorgaben der Schweizerischen Hochschulkonferenz und der allgemein anerkannten kaufmännischen Grundsätze geführt.
+Sie wird nach Massgabe des Obligationenrechts3 und den Vorgaben der Schweizerischen Hochschulkonferenz geführt.*
 2
+
+2bis
+
+Nicht mehr begründete Rückstellungen werden aufgelöst.*
 
 Werden Teilbereiche der Pädagogischen Hochschule in separaten Rechnungen
 geführt, so werden sie für die Jahresrechnung konsolidiert.
@@ -82,7 +85,7 @@ Art. 4
 
 Anhang zur Jahresrechnung
 
-Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht 3,
+Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht4,
 einen Rückstellungsspiegel sowie Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Pädagogischen Hochschule.*
 1
 
@@ -96,6 +99,19 @@ Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung 
 Die Regierung nimmt den Geschäftsbericht und die Jahresrechnung zur Kenntnis.
 2
 
+Art. 5a*
+
+Kostenrechnung
+
+Die Pädagogische Hochschule führt eine Kostenrechnung. Diese erfüllt wenigstens die Anforderungen der Schweizerischen Hochschulkonferenz.5
+1
+
+Für Teilbereiche, in denen aus Mitteln unternehmerischer Tätigkeit funktions-,
+erfolgs- oder leistungsabhängige Zusatzauszahlungen zur Grundbesoldung oder
+andere monetäre Anreize vorgesehen sind, erfolgt die Verrechnung von Kosten zu
+Vollkosten.
+2
+
 2. Bericht zur Leistungsperiode
 Art. 6
 
@@ -105,13 +121,27 @@ Inhalt
 
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
 Kantonsbeitrags informiert über die Leistungserbringung und Mittelverwendung
-der gesamten Leistungsperiode. 4
+der gesamten Leistungsperiode.6
 1
 
 2
 
-Er enthält zumindest die Angaben nach Anhang 2 dieses Erlasses.
+3
+4
+5
+6
 
+2
+
+Er enthält zumindest die Angaben nach Anhang 2 dieses Erlasses.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Kostenrechnungsmodell für Pädagogische Hochschulen.
+Art. 12d Abs. 2 Bst. b GPHSG.
+
+216.10
 Art. 7
 
 Frist zur Einreichung
@@ -119,17 +149,6 @@ Frist zur Einreichung
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
 Kantonsbeitrags wird der Regierung bis Ende Juni des letzten Jahres der Leistungsperiode vorgelegt.
 1
-
-3
-4
-
-2
-
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Art. 12d Abs. 2 Bst. b GPHSG.
-
-216.10
 
 II. Eigenkapital
 Art. 8
@@ -172,7 +191,7 @@ Abs. 2 dieser Bestimmung, kann der Leistungsauftrag:*
 a) eine Erhöhung des Kantonsbeitrags zur Aufstockung des Grundkapitals vorsehen;
 b) die Unterdeckung bei der Festlegung von Kriterien für das Eintreten unvorhersehbarer Entwicklungen oder ausserordentlicher Umstände nach Art. 12c
 Abs. 3 des Gesetzes über die Pädagogische Hochschule St.Gallen vom
-19. April 20065 berücksichtigen.
+19. April 20067 berücksichtigen.
 3
 
 Ist das Grundkapital zu Beginn der Leistungsperiode höher als der Zielwert nach
@@ -180,21 +199,21 @@ Abs. 2 dieser Bestimmung, wird der übersteigende Teil dem Entwicklungskapital
 nach Art. 12 Abs. 1bis Bst. a dieses Erlasses zugewiesen.*
 4
 
-Art. 11
-1
-
-5
-
-Fondskapital
-a) Zweck und Gliederung*
-
-Das Fondskapital dient der Finanzierung besonderer Aufgaben.
+7
 
 sGS 216.0.
 
 3
 
 216.10
+Art. 11
+1
+
+Fondskapital
+a) Zweck und Gliederung*
+
+Das Fondskapital dient der Finanzierung besonderer Aufgaben.
+
 Es umfasst:
 a)* das Eigenkapital aus Zuwendungen von Dritten mit einer unabänderlichen
 Zweckbestimmung;
@@ -206,6 +225,25 @@ c)* das Eigenkapital, soweit es durch Beschluss des Rates der Pädagogischen
 Hochschule einem klaren Zweck zugeordnet wurde und die Zuweisung von
 der Regierung genehmigt wurde.
 2
+
+Art. 11a*
+
+b) besondere Bestimmungen für das Eigenkapital aus unternehmerischer
+Tätigkeit im Bereich der Weiterbildung, Forschung und Dienstleistungen
+
+Die Summe des Eigenkapitals nach Art. 11 Abs. 2 Bst. b und bbis dieses Erlasses
+darf am Ende der Leistungsperiode 120 Prozent des durchschnittlichen selbsterwirtschafteten Umsatzes aller darin konsolidierten Teilbereiche nicht übersteigen.
+1
+
+Berechnet wird die Obergrenze nach Abs. 1 dieser Bestimmung als Durchschnitt
+der selbsterwirtschafteten Umsätze der vier Jahre, die dem letzten Jahresabschluss
+der Leistungsperiode vorangehen.
+2
+
+Soweit dieser Erlass nichts anderes vorsieht, regelt der Rat der Pädagogischen
+Hochschule die Einzelheiten zum Eigenkapital aus unternehmerischer Tätigkeit
+und stellt deren Einhaltung sicher.
+3
 
 Art. 11b*
 
@@ -222,8 +260,11 @@ nach Art. 11a Abs. 1 dieses Erlasses übersteigen.
 
 3
 
+4
+
 Der Rat der Pädagogischen Hochschule regelt die Einzelheiten.
 
+216.10
 Art. 12
 
 Freies Kapital
@@ -242,10 +283,6 @@ c) den Jahreserfolg (Ertrags- oder Aufwandüberschuss).
 Unterschreitet das Grundkapital am Ende der Leistungsperiode den Zielwert,
 wird freies Kapital im erforderlichen Mass umgebucht.
 2
-
-4
-
-216.10
 
 III. Umgang mit Ertrags- oder Aufwandüberschüssen*
 Art. 13*
@@ -288,8 +325,12 @@ das Grundkapital ausgeglichen, soweit das freie Kapital hierzu nicht ausreicht.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 3, Abs. 2bis
 Art. 4, Abs. 1
 Art. 5, Abs. 1
+Art. 5a
 Art. 9, Abs. 1, bbis)
 Art. 10, Abs. 2
 Art. 10, Abs. 3
@@ -299,6 +340,7 @@ Art. 11, Abs. 2, a)
 Art. 11, Abs. 2, b)
 Art. 11, Abs. 2, bbis)
 Art. 11, Abs. 2, c)
+Art. 11a
 Art. 11b
 Art. 12, Abs. 1
 Art. 12, Abs. 1bis
@@ -318,11 +360,16 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 Artikeltitel geändert
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -343,6 +390,10 @@ nGS-Fundstelle
 2022-022
 2022-022
 2022-022
+2022-022
+2022-022
+2022-022
+2022-022
 
 Erlassdatum
 08.12.2015
@@ -353,11 +404,19 @@ Erlassdatum
 05.04.2022
 05.04.2022
 05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
 
 Vollzugsbeginn
 01.01.2016
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -378,6 +437,7 @@ Vollzugsbeginn
 2022-022
 2022-022
 2022-022
+2022-022
 
 05.04.2022
 05.04.2022
@@ -393,11 +453,13 @@ Vollzugsbeginn
 05.04.2022
 05.04.2022
 05.04.2022
+05.04.2022
 
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -418,44 +480,26 @@ Erlassdatum
 05.04.2022
 05.04.2022
 05.04.2022
-05.04.2022
+
+6
 
 Vollzugsbeginn
 01.01.2016
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
+01.01.2023
 
 Bestimmung
 Erlass
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 3, Abs. 2bis
 Art. 4, Abs. 1
 Art. 5, Abs. 1
-Art. 9, Abs. 1, bbis)
-Art. 10, Abs. 2
-Art. 10, Abs. 3
-Art. 10, Abs. 4
-Art. 11
-
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Art. 11, Abs. 2, a)
-Art. 11, Abs. 2, b)
-Art. 11, Abs. 2, bbis)
-Art. 11, Abs. 2, c)
-
-6
+Art. 5a
 
 Änderungstyp
 Grunderlass
@@ -465,19 +509,9 @@ eingefügt
 geändert
 geändert
 eingefügt
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
 2016-004
-2022-022
-2022-022
-2022-022
-2022-022
-2022-022
 2022-022
 2022-022
 2022-022
@@ -492,11 +526,6 @@ Erlassdatum
 05.04.2022
 05.04.2022
 05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
-05.04.2022
 
 Vollzugsbeginn
 01.01.2022
@@ -504,13 +533,51 @@ Vollzugsbeginn
 01.01.2022
 01.01.2022
 01.01.2022
+
+Bestimmung
+Art. 9, Abs. 1, bbis)
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 10, Abs. 4
+Art. 11
+
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 
-Bestimmung
+Art. 11, Abs. 2, a)
+Art. 11, Abs. 2, b)
+Art. 11, Abs. 2, bbis)
+Art. 11, Abs. 2, c)
+Art. 11a
 Art. 11b
 Art. 12, Abs. 1
 Art. 12, Abs. 1bis
@@ -525,6 +592,16 @@ Anhang 3
 Änderungstyp
 eingefügt
 geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -535,6 +612,16 @@ Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
 2022-022
 2022-022
 2022-022
