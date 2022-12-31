@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den freien Personenverkehr zwischen der Schweiz und der Euro
 
 (Verordnung über den freien Personenverkehr, VFP)[^1]
 
-vom 22. Mai 2002 (Stand am 1. Januar 2022)
+vom 22. Mai 2002 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -50,7 +50,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung gilt nicht für EU- und EFTA-Angehörige und ihre Familienangehörigen, die unter die Regelung von Artikel 43 Absätze 1 Buchstaben a–d, 2 und 3 der Verordnung vom 24. Oktober 2007[^19] über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) fallen.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> Für kroatische Staatsangehörige, die unter die Regelung von Artikel 43 Absatz 1 Buchstaben e–h VZAE fallen, gelten die Bestimmungen über die Höchstzahlen infolge der Umsetzung von Artikel 10 Absatz 4*d* erster und zweiter Satz des Freizügigkeitsabkommens nicht.[^20]
 
 <sup>3</sup> …[^21]
 
@@ -92,33 +92,46 @@ EU- und EFTA-Angehörige und ihre Familienangehörigen erhalten eine unbefristet
 
 Für Familienangehörige von Staatsangehörigen der EU oder der EFTA und Dienstleistungserbringerinnen und Dienstleistungserbringer nach Artikel 2 Absatz 3, die nicht die Staatsangehörigkeit eines Mitgliedstaates der EU oder der EFTA besitzen, gelten die Bestimmungen über die Visumpflicht der Artikel 8 und 9 der Verordnung vom 15. August 2018[^37] über die Einreise und die Visumerteilung. Das Visum wird erteilt, wenn die Voraussetzungen für die Erteilung einer Kurzaufenthalts- oder Aufenthaltsbewilligung EU/EFTA nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens erfüllt sind.
 
-###### Art. 8[^38]
+###### Art. 8[^38] Zusicherung der Bewilligung (Anhang I Art. 1 Abs. 1 und 27 Abs. 2 i. V. m. Art. 10 Abs. 4d Freizügigkeitsabkommen)
+
+Für die Einreise in die Schweiz zur Aufnahme einer Erwerbstätigkeit, deren Ausübung einer Bewilligung EU/EFTA bedarf, können kroatische Staatsangehörige eine Zusicherung der Bewilligung (Art. 5 VZAE[^39]) beantragen.
 
 ###### Art. 9 Anmelde- und Bewilligungsverfahren (Anhang I Art. 1 Abs. 1 und 27 Abs. 2 i. V. m. Art. 10 Abs. 2c und 4c Freizügigkeitsabkommen)
 
-<sup>1</sup> Für die Anmelde- und Bewilligungsverfahren gelten die Artikel 10–15 AIG sowie die Artikel 9, 10, 12, 13, 15 und 16 VZAE[^39].[^40]
+<sup>1</sup> Für die Anmelde- und Bewilligungsverfahren gelten die Artikel 10–15 AIG sowie die Artikel 9, 10, 12, 13, 15 und 16 VZAE[^40].[^41]
 
-<sup>1bis</sup> Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres oder bei einer Dienstleistungserbringung durch eine selbstständige Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 1999[^41] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 2003[^42] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Der Lohn muss nicht gemeldet werden. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres muss die Meldung spätestens am Tag vor Beginn der Tätigkeit erfolgen.[^43] [^44]
+<sup>1bis</sup> Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres oder bei einer Dienstleistungserbringung durch eine selbstständige Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 1999[^42] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 2003[^43] über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Der Lohn muss nicht gemeldet werden. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahres muss die Meldung spätestens am Tag vor Beginn der Tätigkeit erfolgen.[^44] [^45]
 
-<sup>1ter</sup> Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung der Meldung an die kantonale tripartite Kommission sowie gegebenenfalls an die durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1<sup>bis</sup> erster Satz VEP) sinngemäss.[^45]
+<sup>1ter</sup> Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung der Meldung an die kantonale tripartite Kommission sowie gegebenenfalls an die durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1<sup>bis</sup> erster Satz VEP) sinngemäss.[^46]
 
-<sup>2</sup> Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Verordnung vom 12. April 2006[^46].[^47]
+<sup>2</sup> Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Verordnung vom 12. April 2006[^47].[^48]
 
-<sup>3</sup> Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Arbeitsort zuständigen Behörde zu melden. Die Meldung muss vor dem Stellenantritt erfolgen.[^48]
+<sup>3</sup> Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Arbeitsort zuständigen Behörde zu melden. Die Meldung muss vor dem Stellenantritt erfolgen.[^49]
 
 <sup>4</sup> Grenzgängerinnen und Grenzgänger, die sich während der Woche in der Schweiz aufhalten, haben sich bei der an ihrem Aufenthaltsort zuständigen Behörde anzumelden. Absatz 1 gilt sinngemäss.
 
-# 4. Abschnitt: Aufenthalt mit Erwerbstätigkeit[^49]
+# 4. Abschnitt: Aufenthalt mit Erwerbstätigkeit[^50]
 
-###### Art. 10 und 11[^50]
+###### Art. 10[^51] Anrechnung an die Höchstzahlen (Art. 10 Freizügigkeitsabkommen)
 
-###### Art. 12 Ausnahmen von den Höchstzahlen …[^51]
+Eine Anrechnung an die gemäss Freizügigkeitsabkommen festgelegten Höchstzahlen erfolgt nicht für kroatische Staatsangehörige, die:
 
-<sup>1–3</sup> …[^52]
+- a. nicht in die Schweiz eingereist sind und auf die Aufnahme der Erwerbstätigkeit verzichtet haben; oder
+- b. innerhalb von 90 Arbeitstagen nach der Aufnahme der Erwerbstätigkeit wieder ausgereist sind.
 
-<sup>4</sup> Liechtensteinische Landesbürger sind von den Höchstzahlen ausgenommen.[^53]
+###### Art. 11[^52] Aufteilung der Höchstzahlen
 
-<sup>5</sup> …[^54]
+Das Staatssekretariat für Migration (SEM) teilt die gemäss Artikel 10 des Freizügigkeitsabkommens festgelegten Höchstzahlen für kroatische Staatsangehörige auf.
+
+###### Art. 12[^53] Ausnahmen von den Höchstzahlen (Art. 10 Abs. 4d Freizügigkeitsabkommen)
+
+<sup>1</sup> Bei den Höchstzahlen für kroatische Staatsangehörige gelten die im AIG und in der VZAE[^54] vorgesehenen Ausnahmen sinngemäss.
+
+<sup>2</sup> Aufenthaltsbewilligungen EU/EFTA, die kroatischen Staatsangehörigen gestützt auf Anhang I Artikel 27 Absatz 3 Buchstabe a des Freizügigkeitsabkommens erteilt werden, sind von den Höchstzahlen ausgenommen.
+
+<sup>3</sup> Kroatische Staatsangehörige, die als Doktorandinnen und Doktoranden oder Postdoktorandinnen und Postdoktoranden an einer schweizerischen Hochschule erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.
+
+<sup>4</sup> Liechtensteinische Landesbürgerinnen und Landesbürger sind von den Höchstzahlen ausgenommen.
 
 # 5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
 
@@ -263,7 +276,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, gilt das neue Recht.
 
-###### Art. 38[^82]
+###### Art. 38[^82] Übergangsregelung (Art. 10 und Anhang I Art. 26–34 Freizügigkeitsabkommen)
+
+In Anwendung von Artikel 10 Absatz 4*d* erster und zweiter Satz des Freizügigkeitsabkommens werden die jährlichen Höchstzahlen der neuen Bewilligungen für Arbeitnehmerinnen und Arbeitnehmer sowie Selbstständige aus Kroatien provisorisch wie folgt festgesetzt:
+
+- a. 1007 Kurzaufenthaltsbewilligungen EU/EFTA;
+- b. 1150 Aufenthaltsbewilligungen EU/EFTA.
 
 # 17. Abschnitt: Inkrafttreten
 
@@ -290,7 +308,7 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 [^17]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6413).
 [^18]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
 [^19]: SR 142.201
-[^20]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^20]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
 [^21]: Eingefügt durch Ziff. I der V vom 25. April 2012 (AS 2012 2391). Aufgehoben durch Ziff. I der V vom 13. April 2016, mit Wirkung seit 1. Juni 2016 (AS 2016 1205).
 [^22]: Eingefügt durch Ziff. I der V vom 22. Mai 2013 (AS 2013 1443). Aufgehoben durch Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
 [^23]: Eingefügt durch Ziff. I der V vom 10. Mai 2017 (AS 2017 3093). Aufgehoben durch Ziff. I der V vom 15. Mai 2019 (Ende der Kontingentsperiode für Aufenthaltsbewilligungen B für Erwerbstätige der EU-2), mit Wirkung seit 1. Juni 2019 (AS 2019 1575).
@@ -308,23 +326,23 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 [^35]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
 [^36]: Fassung gemäss Art. 69 Abs. 2 Ziff. 1 der V vom 15. Aug. 2018 über die Einreise und Visumerteilung, in Kraft seit 15. Sept. 2018 (AS 2018 3087).
 [^37]: SR 142.204
-[^38]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^38]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
 [^39]: SR 142.201
-[^40]: Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
-[^41]: SR 823.20
-[^42]: SR 823.201
-[^43]: Fassung des Satzes gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
-[^44]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom vom 16. April 2013, in Kraft seit 15. Mai 2013 (AS 2013 1259).
-[^45]: Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
-[^46]: SR 142.513
-[^47]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
-[^48]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^49]: Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
-[^50]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
-[^51]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
-[^52]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
-[^53]: Eingefügt durch Ziff. II der V vom 10. Dez. 2004 (AS 2004 5397). Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
-[^54]: Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2006 923). Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^40]: SR 142.201
+[^41]: Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
+[^42]: SR 823.20
+[^43]: SR 823.201
+[^44]: Fassung des Satzes gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 827).
+[^45]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom vom 16. April 2013, in Kraft seit 15. Mai 2013 (AS 2013 1259).
+[^46]: Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009 (AS 2009 1825).
+[^47]: SR 142.513
+[^48]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
+[^49]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^50]: Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
+[^51]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
+[^52]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
+[^53]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
+[^54]: SR 142.201
 [^55]: Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
 [^56]: Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens vom 21. Juni 1999.
 [^57]: Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 923).
@@ -333,7 +351,7 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 [^60]: SR 142.201
 [^61]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5533).
 [^62]: Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3, 3000 Bern 13.
-[^63]: [AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
+[^63]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
 [^64]: Fassung gemäss Ziff. I der V vom 13. März 2015, in Kraft seit 1. April 2015 (AS 2015 849).
 [^65]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
 [^66]: Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011 (AS 2011 1371).
@@ -352,4 +370,4 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 [^79]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
 [^80]: [AS 2002 1729]
 [^81]: Die Änderungen können unter AS 2002 1741 konsultiert werden.
-[^82]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 827).
+[^82]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
