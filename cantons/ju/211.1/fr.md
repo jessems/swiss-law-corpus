@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213108/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.1
 
 Loi d'introduction
-du Code civil suisse1)
+du Code civil suisse (LiCC)1)
 du 9 novembre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -180,32 +180,18 @@ et cantonale.
 
 VIl. Gouvernement
 
-Art. 1237)57)72) Le Gouvernement ou le département désigné par lui est
-l'autorité compétente dans les cas ci-après prévus par le Code civil suisse ou
-le Code des obligations :
+Art. 1284) Le Gouvernement ou le département désigné par lui est l'autorité
+compétente dans les cas ci-après prévus par le Code civil suisse ou le Code
+des obligations :
 Code civil suisse :
 Art. 30. Pour autoriser les changements de nom (département auquel est
 rattaché le Service de la population).
 Art. 78. Pour demander la dissolution d'une association dont le but est illicite ou
 contraire aux mœurs.
-Art. 84. Pour exercer la surveillance sur les fondations qui relèvent par leur but
-du Canton, d’un district ou d’une ou plusieurs communes (Département de la
-Justice).
-Art. 85, 86, 86a, 86b et 88. Pour modifier l'organisation, le but ou les charges et
-conditions des fondations sous surveillance cantonale ou prononcer leur
-dissolution (Département de la Justice).
-Pour les institutions de prévoyance professionnelle ainsi que les institutions qui
-servent à la prévoyance professionnelle, le Parlement confie les compétences
-au sens des articles 84, 85, 86, 86a, 86b et 88 à un établissement de droit public
-doté de la personnalité juridique (art. 61, al. 3, LPP)
 Art. 268. Pour prononcer l'adoption.
 Art. 290 et 293, al. 2. Pour aider à l'exécution des obligations d'entretien et
 verser les avances d'entretien (Département de la Santé et des Affaires
 sociales9)).
-
-4
-
-211.1
 Art. 885. Pour autoriser les établissements de crédit et les sociétés coopératives
 à faire les opérations de prêt et de crédit sur l'engagement de bétail
 (Département de la Justice).
@@ -216,10 +202,25 @@ imposée en faveur du Canton ou de plusieurs districts.
 Art. 359. Pour rédiger les contrats-types de travail ou d'apprentissage.
 Art. 482. Pour conférer le droit d'émettre des papiers-valeurs pour marchandises
 entreposées.
+4
+
+211.1
 Art. 515. Pour autoriser les loteries et tirages au sort.
 Art. 522 et 524. Pour reconnaître les asiles d'entretien viager et approuver leurs
 conditions d'admission et leurs règlements d'ordre intérieur (Département de la
 Santé et des Affaires sociales).
+VIIbis. Autorité de
+surveillance LPP
+et des fondations
+de Suisse
+occidentale
+
+Art. 12a85) La surveillance des fondations classiques, des institutions de
+prévoyance professionnelle ainsi que des institutions qui servent à la
+prévoyance professionnelle, au sens des articles 80 à 89a du Code civil
+suisse2), est confiée à l'Autorité de surveillance LPP et des fondations de
+Suisse occidentale.
+
 VIIl. Recours et
 procédure de
 recours
@@ -260,15 +261,15 @@ Art. 1612)72) Les publications prévues par les articles 36, 174, 555, 558, 582,
 662 du Code civil suisse, et par l'article 359a du Code des obligations se font
 dans le Journal officiel.
 
-5
-
-211.1
-
 2. Triple
 publication
 
 Art. 1772) Dans les cas des articles 36, 555, 558, 582 et 662 du Code civil
 suisse, la publication devra avoir lieu trois fois de suite.
+
+5
+
+211.1
 
 III. Dans la
 Feuille officielle
@@ -328,11 +329,12 @@ pourra être atteinte;
 c) le droit pour la personne expulsée de prendre dans le logement commun,
 au moment de l'expulsion et en présence d'un agent public, les effets
 personnels strictement nécessaires pour la durée de l'expulsion;
+d) une menace de la peine prévue à l'article 292 du Code pénal suisse 48) en
+cas d'insoumission à une décision de l'autorité;
+
 6
 
 211.1
-d) une menace de la peine prévue à l'article 292 du Code pénal suisse 48) en
-cas d'insoumission à une décision de l'autorité;
 e) si nécessaire, le recours à la force publique afin de garantir son exécution;
 f) en annexe, une information sur les droits et les obligations de la personne
 expulsée et de la personne qui fait l'objet de l'atteinte.
@@ -381,11 +383,11 @@ matrimoniaux
 Art. 22 1 Le préposé au registre du commerce est tenu de conserver les
 registres des régimes matrimoniaux établis conformément à l'ancien droit et
 de les tenir à disposition de qui est appelé à les consulter.12)
+2 …42)
 
 7
 
 211.1
-2 …42)
 3 …42)
 
 B. Offices de
@@ -1574,6 +1576,9 @@ constructions, en vigueur depuis le 1er juillet 2019
 à l'accord intercantonal harmonisant la terminologie dans le domaine des constructions, en
 vigueur depuis le 1er juillet 2019
 83) Introduit par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1 er janvier 2022
+84) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er janvier
+2023
+85) Introduit par le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er janvier 2023
 
 27
 
