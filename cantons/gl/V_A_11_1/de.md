@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2535/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz \*
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.07.2022)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -394,15 +394,15 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ###### Art. 30 Grundsatz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Datenschutzgesetzes[^2]. \*
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)[^2]. \*
 
 <sup>2–3</sup> … \*
 
 ###### Art. 30a \* Datenbearbeitung
 
-<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Personendaten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
+<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Personendaten bearbeiten, Profiling betreiben und dazu geeignete Datenbearbeitungssysteme führen. \*
 
-<sup>2</sup> Die Bearbeitung von besonders schützenswerten Personendaten und Persönlichkeitsprofilen ist erlaubt, soweit es für die Aufgabenerfüllung geeignet und notwendig ist.
+<sup>2</sup> Die Bearbeitung von besonders schützenswerten Personendaten und Profiling ist erlaubt, soweit es für die Aufgabenerfüllung geeignet und notwendig ist. \*
 
 ###### Art. 31 Datenweitergabe
 
@@ -411,12 +411,12 @@ Vom 06.05.2007 (Stand 01.07.2022)
 - a. \* wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
 - b. \* wenn das anfragende öffentliche Organ glaubhaft macht, diese zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 
-<sup>2</sup> Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die Kantonspolizei weitergeben: \*
+<sup>2</sup> Öffentliche Organe gemäss Artikel 4 IDAG dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die Kantonspolizei weitergeben: \*
 
 - a. \* wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
 - b. \* wenn die Kantonspolizei glaubhaft macht, diese zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 
-<sup>3</sup> Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 10 des Datenschutzgesetzes erfolgen. \*
+<sup>3</sup> Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 22–25 IDAG erfolgen. \*
 
 ###### Art. 32 \* …
 
@@ -428,7 +428,7 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ###### Art. 32b \* Datenbearbeitung von gewaltbereiten Personen
 
-<sup>1</sup> Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz.
+<sup>1</sup> Öffentliche Organe gemäss Artikel 4 IDAG dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz[^3]. \*
 
 <sup>2</sup> Die Kantonspolizei prüft die bei ihr eingehenden Meldungen. Hierzu dürfen, soweit notwendig, Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeitet und mit weiteren Stellen zur fachübergreifenden Konsultation ausgetauscht werden.
 
@@ -468,7 +468,7 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 <sup>2</sup> Für Angehörige der Kantonspolizei besteht eine Wohnsitz- und Versetzungspflicht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und Ausnahmen in der Verordnung.
 
-<sup>3</sup> Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen die in Artikel 50 Absatz 1 Personalgesetz[^3] aufgeführten Sanktionen in Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
+<sup>3</sup> Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen die in Artikel 50 Absatz 1 Personalgesetz[^4] aufgeführten Sanktionen in Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
 
 # 7. Ortsgemeinden
 
@@ -478,7 +478,7 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ###### Art. 37 Kontrolle und Überwachung des ruhenden Verkehrs
 
-<sup>1</sup> Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr[^4] durch das zuständige Departement die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf ihrem Gemeindegebiet erteilt werden.
+<sup>1</sup> Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr[^5] durch das zuständige Departement die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf ihrem Gemeindegebiet erteilt werden.
 
 # 8. Kosten-, Schadenersatz
 
@@ -492,7 +492,7 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 ###### Art. 39 Schadenersatz
 
-<sup>1</sup> Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung der Gemeinwesen und ihrer Amtsträger[^5] für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
+<sup>1</sup> Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung der Gemeinwesen und ihrer Amtsträger[^6] für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
 
 <sup>2</sup> Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder grobfahrlässig verursachen.
 
@@ -554,19 +554,19 @@ Vom 06.05.2007 (Stand 01.07.2022)
 
 <sup>2</sup> Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und den Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden. \*
 
-<sup>3</sup> Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6]. \*
+<sup>3</sup> Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^7]. \*
 
 # 11. Schlussbestimmungen
 
 ###### Art. 45 \* …
 
-###### Art. 46 Änderung bisherigen Rechts[^7]
+###### Art. 46 Änderung bisherigen Rechts[^8]
 
 ###### Art. 47 Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2008[^8]
+Datum des Inkrafttretens: 1. Mai 2008[^9]
 
 SBE X/5 279
 
@@ -648,6 +648,12 @@ SBE X/5 279
 | 05.09.2021 | 01.01.2022 | Art. 32c | eingefügt | SBE 2021 31 |
 | 05.09.2021 | 01.01.2022 | Art. 33 Abs. 1 | geändert | SBE 2021 31 |
 | 05.09.2021 | 01.07.2022 | Art. 16a Abs. 3a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 30 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 30a Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 30a Abs. 2 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 31 Abs. 2 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 31 Abs. 3 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 32b Abs. 1 | geändert | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -680,19 +686,25 @@ SBE X/5 279
 | Art. 26b | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
 | Art. 26c | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
 | Art. 30 Abs. 1 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
+| Art. 30 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 30 Abs. 2 | 01.05.2016 | 01.01.2017 | aufgehoben | SBE 2016 14 |
 | Art. 30 Abs. 3 | 01.05.2016 | 01.01.2017 | aufgehoben | SBE 2016 14 |
 | Art. 30a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
+| Art. 30a Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
+| Art. 30a Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 31 Abs. 1 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
 | Art. 31 Abs. 1, a. | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
 | Art. 31 Abs. 1, b. | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
 | Art. 31 Abs. 2 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
+| Art. 31 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 31 Abs. 2, a. | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
 | Art. 31 Abs. 2, b. | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
 | Art. 31 Abs. 3 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
+| Art. 31 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 32 | 01.05.2016 | 01.01.2017 | aufgehoben | SBE 2016 14 |
 | Art. 32a | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
 | Art. 32b | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
+| Art. 32b Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 32c | 05.09.2021 | 01.01.2022 | eingefügt | SBE 2021 31 |
 | Art. 33 | 01.05.2016 | 01.01.2017 | Sachüberschrift geänd. | SBE 2016 14 |
 | Art. 33 Abs. 1 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
@@ -730,9 +742,10 @@ SBE X/5 279
 
 [^1]: N-SIS-Verordnung, SR 362.0
 [^2]: GS I F/1
-[^3]: GS II A/6/1
-[^4]: GS VII D/11/1
-[^5]: GS II F/2
-[^6]: GS III G/1
-[^7]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^8]: B des RR vom 29. April 2008
+[^3]: GS VIII A/1/1
+[^4]: GS II A/6/1
+[^5]: GS VII D/11/1
+[^6]: GS II F/2
+[^7]: GS III G/1
+[^8]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^9]: B des RR vom 29. April 2008
