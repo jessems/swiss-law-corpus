@@ -4,8 +4,8 @@ sr: "173.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/622"
 title: "Ordinanza dell'Assemblea federale del 30 settembre 2011 concernente i posti di giudice del Tribunale federale"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/622/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2011-622-20120101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/622/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2011-622-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’Assemblea federale*<br>*concernente i posti di giudice del Tribunale federale
 
-del 30 settembre 2011 (Stato 1° gennaio 2012)
+del 30 settembre 2011 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -25,7 +25,7 @@ decreta:
 
 Il Tribunale federale si compone di:
 
-- a. 38 giudici ordinari;
+- a.[^4] 40 giudici ordinari;
 - b. 19 giudici non di carriera.
 
 ###### Art. 2 Controllo gestionale e rapporto
@@ -41,3 +41,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^1]: RS 173.110
 [^2]: FF 2011 4055
 [^3]: FF 2011 4065
+[^4]: Nuovo testo giusta il n. I dell’O dell’AF del 16 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 819; FF 2022 1931, 2128).

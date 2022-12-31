@@ -4,8 +4,8 @@ sr: "173.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/622"
 title: "Ordonnance de l'Assemblée fédérale du 30 septembre 2011 sur les postes de juge au Tribunal fédéral"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/622/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-622-20120101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/622/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-622-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’Assemblée fédérale*<br>*sur les postes de juge au Tribunal fédéral
 
-du 30 septembre 2011 (Etat le 1<sup>er</sup> janvier 2012)
+du 30 septembre 2011 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +25,7 @@ arrête:
 
 Le Tribunal fédéral se compose de:
 
-- a. 38 juges ordinaires;
+- a.[^4] 40 juges ordinaires;
 - b. 19 juges suppléants.
 
 ###### Art. 2 Contrôle de gestion et rapport
@@ -41,3 +41,4 @@ La présente ordonnnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 [^1]: RS 173.110
 [^2]: FF 2011 4189
 [^3]: FF 2011 4199
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 819; FF 2022 1931, 2128).
