@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/802"
 title: "Ordonnance du 12 novembre 2018 de la Commission fédérale des maisons de jeu concernant les obligations de diligence des maisons de jeu en matière de lutte contre le blanchiment d'argent et le financement du terrorisme (Ordonnance de la CFMJ sur le blanchiment d'argent, OBA-CFMJ)"
 short: "OBA-CFMJ"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/802/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-802-20190101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/802/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-802-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de la Commission fédérale des maisons de jeu concernant<br>les o
 
 (Ordonnance de la CFMJ sur le blanchiment d’argent, OBA-CFMJ)
 
-du 12 novembre 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 12 novembre 2018 (État le 1<sup>er</sup> janvier 2023)
 
 La Commission fédérale des maisons de jeu (CFMJ),
 
@@ -77,7 +77,7 @@ La preuve de l’identité du joueur peut être apportée par:
 - a. un document d’identité officiel rédigé en alphabet latin et muni d’une photographie tel qu’un passeport, une carte d’identité ou un permis de conduire;
 - b. la copie certifiée conforme selon l’art. 6 du document d’identité visé à la let. a;
 - c. la copie du document d’identité visé à la let. a, accompagnée d’une preuve que le joueur dispose d’un compte de paiement libellé à son nom en Suisse;
-- d. un moyen d’identification électronique reconnu par l’Etat;
+- d. un moyen d’identification électronique reconnu par l’État;
 - e. une identification vidéo ou en ligne, ou
 - f. tout autre moyen équivalent préalablement approuvé par la CFMJ.
 
@@ -225,49 +225,24 @@ Les clarifications consistent, selon le cas, à:
 
 <sup>2</sup> La maison de jeu vérifie la plausibilité du résultat des clarifications, consigne ses conclusions par écrit et examine si les conditions d’une communication au sens de l’art. 9, al. 1, LBA sont remplies.
 
-## Section 5 Communications, maintien ou rupture de la relation d’affaires (art. 9 à 11a LBA)
+## Section 5[^8] Documentation, refus ou rupture de la relation d’affaires (art. 3 à 7 LBA)
 
-###### Art. 18 Communications (art. 9 LBA et 305<sup>ter</sup>, al.2, CP)
+###### Art. 18 Documentation
 
-<sup>1</sup> La maison de jeu doit effectuer les communications visées à l’art. 9 LBA dans une forme qui respecte les prescriptions du Bureau de communication en matière de blanchiment d’argent.
+Si la maison de jeu n’effectue pas de communication parce qu’elle a pu écarter le soupçon après avoir effectué des clarifications supplémentaires au sens de l’art. 6 LBA, elle doit en documenter les raisons.
 
-<sup>2</sup> La maison de jeu qui n’exerce pas son droit de communication selon l’art. 305<sup>ter</sup>, al. 2, du code pénal (CP)[^8] dans le cas d’une relation d’affaires douteuse doit en documenter les raisons.
+###### Art. 19
 
-###### Art. 19 Obligation de maintenir la relation d’affaires
-
-<sup>1</sup>
-
-La maison de jeu ne peut pas rompre une relation d’affaires:
-
-- a. lorsque les conditions déterminant l’obligation de communiquer au sens de l’art. 9 LBA sont remplies;
-- b. lorsqu’elle exerce son droit de communiquer selon l’art. 305<sup>ter</sup>, al. 2, CP.
-
-<sup>2</sup> Elle ne peut ni rompre une relation d’affaires, ni autoriser le retrait d’importantes valeurs patrimoniales lorsque des signes concrets indiquent que des mesures de sûreté sont sur le point d’être adoptées par une autorité.
+Abrogé
 
 ###### Art. 20 Refus ou rupture de la relation d’affaires
 
-<sup>1</sup>
-
-La maison de jeu refuse d’établir une relation d’affaires ou rompt une relation d’affaires déjà engagée:
+La maison de jeu refuse d’établir une relation d’affaires ou rompt une relation d’affaires déjà engagée, sous réserve de l’art. 12*a* de l’ordonnance du 11 novembre 2015 sur le blanchiment d’argent[^9]:
 
 - a. lorsqu’elle ne parvient pas à vérifier l’identité du joueur ou à identifier l’ayant droit économique;
 - b. lorsqu’elle ne parvient pas à clarifier l’arrière-plan économique du joueur;
-- c. lorsqu’elle doute de la véracité des indications données par le joueur, même après la mise en oeuvre de la procédure prévue à l’art. 5, al. 1, LBA;
+- c. lorsqu’elle doute de la véracité des indications données par le joueur, même après la mise en œuvre de la procédure prévue à l’art. 5, al. 1, LBA;
 - d. lorsqu’elle soupçonne qu’on lui a donné sciemment de fausses indications sur l’identité du joueur ou son arrière-plan économique, ou sur l’ayant droit économique.
-
-<sup>2</sup>
-
-Elle choisit, selon sa propre appréciation, de maintenir ou non une relation d’affaires:
-
-- a.
-  si dans un délai de 20 jours ouvrables suivant une communication selon l’art. 9, al. 1, let. a, LBA, le Bureau de communication en matière de blanchiment d’argent:
-  - 1. ne lui donne pas d’informations,
-  - 2. l’informe que la communication ne sera pas transmise à une autorité de poursuite pénale,
-  - 3. l’informe que la communication sera transmise à une autorité de poursuite pénale et qu’elle ne recevra aucune décision de l’autorité de poursuite pénale dans un délai de cinq jours ouvrables;
-- b. si après une communication selon l’art. 9, al. 1, let. c, LBA, elle ne reçoit aucune décision de l’autorité de poursuite pénale dans un délai de cinq jours ouvrables après avoir reçu cette information, ou
-- c. si après une communication selon l’art. 305<sup>ter</sup>, al. 2, CP, elle reçoit une communication du Bureau de communication en matière de blanchiment d’argent selon laquelle la communication ne sera pas transmise à une autorité de poursuite pénale.
-
-<sup>3</sup> Si la maison de jeu choisit de rompre la relation d’affaires, elle ne peut autoriser le retrait d’importantes valeurs patrimoniales par le joueur que sous une forme permettant à l’autorité de poursuite pénale de suivre la trace de ces valeurs.
 
 # Chapitre 3 Mesures organisationnelles
 
@@ -293,7 +268,7 @@ Cette documentation comprend notamment:
 
 <sup>4</sup> La maison de jeu conserve cette documentation en Suisse, en un lieu sûr et accessible en tout temps aux autorités habilitées, pendant un délai de dix ans à compter de la cessation de la relation d’affaires.
 
-<sup>5</sup> Elle détruit les données se rapportant à une communication selon l’art. 9, al. 1, LBA, ou l’art. 305<sup>ter</sup>, al. 2, CP[^9], cinq ans après la communication à l’autorité compétente.
+<sup>5</sup> Elle détruit les données se rapportant à une communication selon l’art. 9, al. 1, LBA, ou l’art. 305<sup>ter</sup>, al. 2, CP[^10], cinq ans après la communication à l’autorité compétente.
 
 ## Section 2 Organisation interne (art. 8 LBA)
 
@@ -335,20 +310,21 @@ La maison de jeu s’assure que les membres du personnel reçoivent une formatio
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance de la Commission fédérale des maisons de jeu du 24 juin 2015 sur le blanchiment d’argent[^10] est abrogée.
+L’ordonnance de la Commission fédérale des maisons de jeu du 24 juin 2015 sur le blanchiment d’argent[^11] est abrogée.
 
 ###### Art. 27 Entrée en vigueur
 
-La présente ordonnance entre en vigueur en même temps que la LJAr[^11].
+La présente ordonnance entre en vigueur en même temps que la LJAr[^12].
 
 [^1]: RS 955.0
 [^2]: RS 935.51
 [^3]: RS 935.511
 [^4]: RS 943.03
-[^5]: RS 935.521.21
+[^5]: RS 935.511.1
 [^6]: www.fatf-gafi.org > pays > juridictions à hauts risques et juridictions sous surveillance
 [^7]: RS 946.231
-[^8]: RS 311.0
-[^9]: RS 311.0
-[^10]: [RO 2015 2313]
-[^11]: Entre en vigueur le 1er janv. 2019 (RO 2018 5103).
+[^8]: Nouvelle teneur selon le ch. I de l’O de la CFMJ du 25 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 706).
+[^9]: RS 955.01
+[^10]: RS 311.0
+[^11]: [RO 2015 2313]
+[^12]: Entre en vigueur le 1er janv. 2019 (RO 2018 5103).
