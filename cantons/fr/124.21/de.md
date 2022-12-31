@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220381/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "pdf"
 ---
 
 124.21
 Verordnung über das Amtsblatt
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 9 Abs. 3 des Gesetzes vom 16. Oktober 2001 über die
@@ -62,7 +62,7 @@ Art. 4b
 Verkaufspreis
 1
 Die Preise für das Amtsblatt sind:
-a) Jahresabonnement Papier: 87 Franken
+a) Jahresabonnement Papier: 97 Franken
 b) Jahresabonnement digital (elektronische Version + E-Paper): 78 Franken
 c) kombiniertes Jahresabonnement (Papier + digital): 97 Franken
 d) Einzelnummer Papier: 2 Franken
@@ -117,6 +117,7 @@ Beschluss
 27.11.2018
 27.11.2018
 31.01.2022
+14.11.2022
 
 Berührtes Element
 Erlass
@@ -124,12 +125,14 @@ Art. 4a
 Art. 4b
 Art. 4c
 Art. 4c Abs. 1, b)
+Art. 4b Abs. 1, a)
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 Inkrafttreten
@@ -138,6 +141,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2022
+01.01.2023
 
 Quelle (ASF seit 2002)
 2010_163
@@ -145,11 +149,13 @@ Quelle (ASF seit 2002)
 2018_110
 2018_110
 2022_010
+2022_115
 
 Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2019
+01.01.2023
 01.01.2019
 01.01.2022
 
@@ -157,6 +163,7 @@ Quelle (ASF seit 2002)
 2010_163
 2015_124
 2018_110
+2022_115
 2018_110
 2022_010
 
@@ -165,6 +172,7 @@ Berührtes Element
 Erlass
 Art. 4a
 Art. 4b
+Art. 4b Abs. 1, a)
 Art. 4c
 Art. 4c Abs. 1, b)
 
@@ -172,6 +180,7 @@ Art. 4c Abs. 1, b)
 Grunderlass
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 
@@ -179,6 +188,7 @@ Beschluss
 21.12.2010
 30.11.2015
 27.11.2018
+14.11.2022
 27.11.2018
 31.01.2022
 

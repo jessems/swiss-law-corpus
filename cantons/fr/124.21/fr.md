@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220381/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "pdf"
 ---
 
 124.21
 Ordonnance concernant la Feuille officielle
-du 21.12.2010 (version entrée en vigueur le 01.01.2022)
+du 21.12.2010 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 9 al. 3 de la loi du 16 octobre 2001 sur la publication des actes lé gislatifs (LPAL);
@@ -64,7 +64,7 @@ Art. 4b
 Prix de vente
 1
 Les prix pour la Feuille officielle sont les suivants:
-a) Abonnement annuel papier: Fr. 87
+a) Abonnement annuel papier: Fr. 97
 b) Abonnement annuel numérique (version électronique + version e-paper): Fr. 78
 c) Abonnement annuel combiné (papier + numérique): Fr. 97
 d) Vente au numéro individuel de la version papier: Fr. 2
@@ -123,12 +123,14 @@ Elément touché
 27.11.2018
 27.11.2018
 31.01.2022
+14.11.2022
 
 Acte
 Art. 4a
 Art. 4b
 Art. 4c
 Art. 4c al. 1, b)
+Art. 4b al. 1, a)
 
 Type de
 modification
@@ -136,6 +138,7 @@ acte de base
 introduit
 introduit
 introduit
+modifié
 modifié
 
 Entrée en
@@ -145,6 +148,7 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2022
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -153,6 +157,7 @@ vigueur
 01.01.2011
 01.01.2016
 01.01.2019
+01.01.2023
 01.01.2019
 01.01.2022
 
@@ -163,12 +168,14 @@ Source (ROF depuis 2002)
 2018_110
 2018_110
 2022_010
+2022_115
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4a
 Art. 4b
+Art. 4b al. 1, a)
 Art. 4c
 Art. 4c al. 1, b)
 
@@ -177,6 +184,7 @@ modification
 acte de base
 introduit
 introduit
+modifié
 introduit
 modifié
 
@@ -184,6 +192,7 @@ Adoption
 21.12.2010
 30.11.2015
 27.11.2018
+14.11.2022
 27.11.2018
 31.01.2022
 
@@ -192,5 +201,6 @@ Adoption
 2010_163
 2015_124
 2018_110
+2022_115
 2018_110
 2022_010
