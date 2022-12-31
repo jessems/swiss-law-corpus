@@ -1,105 +1,63 @@
 ---
 jurisdiction: "NE"
 number: "941.72"
-title: "Arrêté fixant les émoluments relatifs à l'application de la législation en matière de prostitution"
+title: "Arrêté fixant les émoluments relatifs à l’application de la législation en matière de prostitution"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64782/fr"
+version: "2023-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/941.72.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12481"
-format: "pdf"
+format: "portal-html"
 ---
 
-941.72
-14
-décembre
-2016
+14 décembre 2022
 
-Arrêté
-fixant les émoluments relatifs à l'application de la
-législation en matière de prostitution
+Arrêté fixant les émoluments relatifs à l’application de la législation en matière de prostitution
 
-État au
-er
-1 janvier 2017
+[^1]
+
+État au 1<sup>er</sup> janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi sur la prostitution et la pornographie (LProst), du 30 août 20161) ;
-vu le règlement d'exécution de la loi sur la prostitution et la pornographie
-(RELProst), du 14 décembre 20162) ;
-sur la proposition du conseiller d'État, chef du Département de l'économie et
-de l'action sociale,
+
+vu la loi sur la prostitution et la pornographie (LProst), du 30 août 2016[^2];
+
+vu le règlement d'exécution de la loi sur la prostitution et la pornographie (RELProst), du 14 décembre 2016[^3];
+
+sur la proposition de la conseillère d'état, cheffe du Département de l’emploi et de la cohésion sociale,
+
 arrête :
 
-Émoluments
+###### Article premier Émoluments
 
-Article premier 1L'office de contrôle perçoit les émoluments suivants pour les
-tâches qui lui sont confiées par la législation sur la prostitution et la
-pornographie :
-– émolument forfaitaire annuel pour les activités
-liées au suivi du dossier relatif à un salon ou à
-Fr. 1'200.- à Fr. 1'500.une agence d'escorte de ............................................................
-– octroi d'une autorisation d'exploiter un salon ou
-une agence d'escorte de ............................................................
-Fr. 1'300.- à Fr. 1'500.– refus d'une autorisation d'exploiter un salon ou
-une agence d'escorte de ............................................................
-Fr. 300.- à Fr. 400.– prononcé d'un avertissement de .................................................
-Fr. 100.- à Fr. 300.– prononcé d'un retrait temporaire ou définitif de ..........................
-Fr. 500.- à Fr. 1'000.– modification de l'autorisation de .................................................
+<sup>1</sup> L'office des relations et des conditions de travail, rattaché au service de l’emploi (ci-après : l’ORCT) perçoit les émoluments suivants pour les tâches qui lui sont confiées par la législation sur la prostitution et la pornographie :
 
-Fr. 150.-
+| – Émolument forfaitaire annuel pour les activités liées au suivi du dossier relatif à un salon ou à une agence d'escorte de ...................................... | Fr. 1'224.- à Fr. 1'530.- |
+|---|---|
+| – Octroi d'une autorisation d'exploiter un salon ou une agence d'escorte de ...................................... | Fr. 1'326.- à Fr. 1'530.- |
+| – Refus d'une autorisation d'exploiter un salon ou une agence d'escorte de ...................................... | Fr. 306.- à Fr. 408.- |
+| – Prononcé d'un avertissement de........................... | Fr. 102.- à Fr. 306.- |
+| – Prononcé d'un retrait temporaire ou définitif de ... | Fr. 510.- à Fr. 1'020.- |
+| – Modification de l'autorisation de ........................... | Fr. 153.- |
+| – Premier rappel pour la remise d'un document devant être remis en vertu des dispositions légales ou réglementaires ou sur demande de l'ORCT de ............................................................ | Fr. 31.- |
+| – Contrôles ayant donné lieu à des contestations de | Fr. 306.- à Fr. 1'020.- |
+| – Photocopies, par page, dès la cinquantième page, par page .................... | Fr. 1.- Fr. -.50 |
+| – Établissement d'un duplicata en cas de perte de l'autorisation ............................................................ | Fr. 51.- |
 
-– premier rappel pour la remise d'un document
-devant être remis en vertu des dispositions
-légales ou réglementaires ou sur demande de
-l'office de contrôle de .................................................................
+<sup>2</sup> Lorsque le tarif est indiqué sous forme de fourchette, l'émolument est fixé en fonction du temps consacré par l'ORCT.
 
-Fr. 30.-
+<sup>3</sup> En cas de cessation de l'activité au cours du premier semestre, l'émolument forfaitaire annuel est réduit de moitié.
 
-– contrôles ayant donné lieu à des contestations
-de ..............................................................................................
-Fr. 300.- à Fr. 1'000.– photocopies, par page,……………………………
+###### Art. 2 Abrogation
 
-Fr. 1.-
+L’arrêté fixant les émoluments relatifs à l'application de la législation en matière de prostitution, du 14 décembre 2016[^4], est abrogé.
 
-dès la cinquantième page, par page ..........................................
+###### Art. 3 Entrée en vigueur et publication
 
-Fr. -.50
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2023.
 
-– établissement d'un duplicata en cas de perte de
-l'autorisation ..............................................................................
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la législation neuchâteloise
 
-Fr. 50.-
-
-2
-
-Lorsque le tarif est indiqué sous forme de fourchette, l'émolument est fixé en
-fonction du temps consacré par l'office de contrôle.
-o
-
-FO 2016 N 50
-1)
-RSN 941.70
-2)
-RSN 941.71
-
-1
-
-941.72
-3
-
-En cas de cessation de l'activité au cours du premier semestre, l'émolument
-forfaitaire annuel est réduit de moitié.
-Entrée en vigueur
-et publication
-
-Art. 2
-2
-
-1
-
-Le présent règlement entre en vigueur le 1er janvier 2017.
-
-Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
-législation neuchâteloise.
-
-2
+[^1]: FO 2022 No 50
+[^2]: RSN 941.70
+[^3]: RSN 941.71
+[^4]: FO 2016 N° 50
