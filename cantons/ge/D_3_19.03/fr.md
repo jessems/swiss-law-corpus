@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213058/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
 
-rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale cantonale ...
+rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale cantonale (REmAFC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Règlement fixant les émoluments
 de l'administration fiscale
@@ -97,12 +97,13 @@ max. l'heure
 50 francs
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale cantonale ...
+rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale cantonale (REmAFC)
 2°
 
 pour le contribuable propriétaire d'un immeuble, l'état
 locatif annuel pour chaque immeuble locatif, par
 demande
+i) rappel ordinaire de paiement
 2. Prix des documents
 Formules et publications éditées par l'administration
 fédérale : selon les tarifs fixés par cette dernière.
@@ -110,6 +111,7 @@ fédérale : selon les tarifs fixés par cette dernière.
 Chapitre II
 
 50 francs
+10 francs(3)
 
 Dispositions finales et transitoires
 
@@ -130,6 +132,7 @@ cantonale
 Modifications :
 1. n.t. : 2/a
 2. n.t. : 2/c
+3. n. : 2/i
 
 Date
 d'adoption
@@ -143,8 +146,10 @@ vigueur
 
 28.10.2020
 13.10.2021
+17.08.2022
 
 01.01.2021
 01.01.2022
+01.01.2023
 
 Source SILGENEVE PUBLIC, 2
