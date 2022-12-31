@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20220701-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal administratif fédéral
 
 (RTAF)
 
-du 17 avril 2008 (Etat le 1<sup>er</sup> juillet 2022)
+du 17 avril 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Tribunal administratif fédéral,
 
@@ -387,6 +387,8 @@ Les présidents de chambre sont compétents pour:
 
 <sup>3</sup> L’autorisation ne peut être accordée que si l’activité, compte tenu du temps nécessaire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 6 LTAF) doivent dans tous les cas être respectées.
 
+<sup>4</sup> Le juge engagé à plein temps exerçant une activité en dehors du tribunal est tenu de remettre au tribunal les indemnités, y compris les dépens, qui lui sont versées à ce titre dès lors que le montant total dépasse 10 000 francs par année calendaire.[^27]
+
 ## Section 4 Greffiers
 
 ###### Art. 29 Tâches
@@ -433,7 +435,7 @@ Le collège de cinq juges est composé:
 - b. du président de la chambre compétente, lorsqu’il ne fait pas déjà partie du collège ordinaire ;
 - c. si nécessaire d’un ou deux autres membres de la cour, lesquels doivent être désignés conformément à l’art. 31 al. 3, pour autant que la participation du président de la cour ne résulte pas du règlement de la cour.
 
-<sup>3bis</sup> Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il s’agit de statuer sur une question qui concerne des domaines juridiques communs.[^27]
+<sup>3bis</sup> Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il s’agit de statuer sur une question qui concerne des domaines juridiques communs.[^28]
 
 <sup>4</sup> Les cours règlent si et de quelle manière s’effectue la communication aux parties de la composition du collège.
 
@@ -475,13 +477,13 @@ Lors des audiences publiques du tribunal, les juges, les greffiers et les repré
 
 ###### Art. 38 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> Le règlement du 11 décembre 2006 du Tribunal administratif fédéral[^28] est abrogé.
+<sup>1</sup> Le règlement du 11 décembre 2006 du Tribunal administratif fédéral[^29] est abrogé.
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> ...[^30]
 
 ###### Art. 39 Disposition transitoire concernant l’art. 19
 
-L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173, ch. 5, de la loi du 13 décembre 2002 sur le Parlement[^30] (disposition transitoire concernant l’art. 40*a*) est valable jusqu’au 31 décembre 2008. Sont réservés les transferts au sens de l’art. 19, al. 3.
+L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173, ch. 5, de la loi du 13 décembre 2002 sur le Parlement[^31] (disposition transitoire concernant l’art. 40*a*) est valable jusqu’au 31 décembre 2008. Sont réservés les transferts au sens de l’art. 19, al. 3.
 
 ###### Art. 40 Disposition transitoire concernant l’art. 31
 
@@ -491,7 +493,7 @@ Il peut être dérogé à la clé de répartition prévue à l’art. 31, al. 3,
 
 <sup>1</sup> Le nouveau droit est applicable aux affaires pendantes.
 
-<sup>2</sup> La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règlement du 11 décembre 2006 du Tribunal administratif fédéral[^31] avant l’entrée en vigueur du présent règlement n’est pas modifiée.
+<sup>2</sup> La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règlement du 11 décembre 2006 du Tribunal administratif fédéral[^32] avant l’entrée en vigueur du présent règlement n’est pas modifiée.
 
 ###### Art. 42 Entrée en vigueur
 
@@ -620,9 +622,9 @@ Sont attribuées à la troisième cour les affaires concernant les domaines juri
 - – activité d´intermédiaire en vue de l´adoption;
 - – prestations de la Confédération pour l´exécution des peines et mesures;
 - – aide financière aux ressortissants suisses séjournant temporairement à l´étranger;
-- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l´étranger[^32];
+- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l´étranger[^33];
 - – refus provisoire de l´entrée en Suisse et assignation d´un lieu de séjour à l´aéroport (droit des étrangers);
-- – interdiction de se rendre dans un pays donné conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^33];
+- – interdiction de se rendre dans un pays donné conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^34];
 - – partage des valeurs patrimoniales confisquées;
 - – droit des armes;
 - – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la sixième cour;
@@ -656,10 +658,11 @@ Sont attribuées à la troisième cour les affaires concernant les domaines juri
 [^24]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
 [^25]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
 [^26]: Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
-[^27]: Introduit par le ch. I de la D du TAF du 19 sept. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5767).
-[^28]: [RO 2006 5287]
-[^29]: La mod. peut être consultée au RO 2008 2189.
-[^30]: RS 171.10
-[^31]: [RO 2006 5287]
-[^32]: RS 195.1
-[^33]: RS 120
+[^27]: Introduit par le ch. I de la D du TAF du 30 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 501).
+[^28]: Introduit par le ch. I de la D du TAF du 19 sept. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5767).
+[^29]: [RO 2006 5287]
+[^30]: La mod. peut être consultée au RO 2008 2189.
+[^31]: RS 171.10
+[^32]: [RO 2006 5287]
+[^33]: RS 195.1
+[^34]: RS 120
