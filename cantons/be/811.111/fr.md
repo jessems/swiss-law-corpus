@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211481/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224184/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les activités professionnelles dans le secteur sanitaire (Ordonnance
 sur la santé publique, OSP)
-du 24.10.2001 (état au 01.01.2022)
+du 24.10.2001 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14 à 38 de la loi du 2 décembre 1984 sur la santé publique
@@ -48,7 +48,6 @@ g*
 h
 i
 k
-1)
 
 médecins,
 médecins-dentistes,
@@ -65,6 +64,7 @@ RSB 811.01
 RS 812.21
 * Tableaux des modifications à la fin du document
 01-79
+1)
 2)
 
 811.111
@@ -115,10 +115,10 @@ En cas de besoin, le service compétent peut exiger des documents supplémentair
 
 La reconnaissance de diplômes, de formations, de certificats de capacité et
 d'activités pratiques est du ressort du service compétent.
-4
-
 L'autorisation est accordée aux professionnels de la santé qui possèdent déjà
 une autorisation d'exercer dans un autre canton, conformément aux dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) 1). *
+4
+
 Art. 4
 Certificats de capacité étrangers
 1
@@ -133,11 +133,11 @@ RS 943.02
 
 811.111
 
-2
-
 Lorsqu'il est nécessaire de posséder un diplôme fédéral pour exercer l'activité
 sanitaire en vertu de la législation fédérale, les certificats de capacité étrangers
 sont reconnus uniquement sur la base du droit fédéral et des accords internationaux. *
+2
+
 3
 
 Lorsqu'il est nécessaire de posséder un certificat de capacité reconnu en vertu de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études2) pour exercer l'activité sanitaire, la reconnaissance des
@@ -182,11 +182,11 @@ Abrogé par AGC du 31. 1. 2007 concernant l'adhésion du canton de Berne à l'ac
 
 4
 
-2
-
 L'autorisation supplémentaire au sens de l'article 58, alinéa 2, lettre f requise
 pour effectuer des prélèvements de sang par ponction capillaire et des vaccinations est octroyée si la personne qui en fait la demande peut prouver que la
 pharmacie est dotée de locaux fermés et d'un équipement d'urgence. *
+2
+
 Art. 6a *
 
 …
@@ -212,10 +212,10 @@ La personne titulaire de l’autorisation d’exploiter veille à ce que l’ent
 soit exploitée conformément aux prescriptions en vigueur et que les prestations
 soient fournies exclusivement par des personnes possédant les qualifications
 nécessaires et, le cas échéant, l’autorisation d’exercer requise.
-2
-
 La personne responsable d’une entreprise visée à l’article 5, lettres a à c, en
 assume personnellement la direction et, en règle générale, est présente pendant les heures d’ouverture.
+2
+
 3
 
 Figurent sur les inscriptions commerciales, les imprimés et les annonces
@@ -239,11 +239,10 @@ Lorsqu'il l'estime nécessaire, le service compétent peut inspecter ou faire in
 
 811.111
 
-2
-
 L'inspecteur ou l'inspectrice doit avoir accès à tous les locaux et à toutes les
 installations. Les notes doivent être présentées à la demande de l'inspecteur
 ou de l'inspectrice.
+2
 
 1.3 … *
 Art. 9 *
@@ -274,9 +273,9 @@ Art. 14a * Office de la santé
 1
 L'Office de la santé (ODS) a compétence pour délivrer les autorisations
 d'exercer aux professionnels de la santé mentionnés à l'article 2, alinéa 1.
+Il a compétence pour délivrer les autorisations d'exploiter les entreprises suivantes:
 2
 
-Il a compétence pour délivrer les autorisations d'exploiter les entreprises suivantes:
 a
 pharmacies,
 b
@@ -331,7 +330,6 @@ Activité
 Les médecins sont habilités à prendre les mesures nécessaires pour prévenir, diagnostiquer et traiter les maladies et les blessures, leurs causes et leurs
 manifestations, en appliquant les compétences acquises lors de leur formation
 de base, leur formation postgrade et leur formation continue.
-
 1)
 2)
 3)
@@ -344,9 +342,9 @@ RS 812.212.21
 
 811.111
 
+Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités à pratiquer les activités suivantes:
 2
 
-Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités à pratiquer les activités suivantes:
 a
 b
 c
@@ -377,10 +375,10 @@ pour prévenir, diagnostiquer et traiter les maladies, anomalies et lésions des
 dents, de la mâchoire et de la cavité buccale, en appliquant les compétences
 acquises lors de leur formation de base, leur formation postgrade et leur formation continue. Ils exécutent pour ce faire les mesures requises en matière de
 traitement conservateur, chirurgical, prothétique et orthodontique.
-2
-
 Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités à pratiquer dans la cavité buccale des patients et
 des patientes des interventions de type
+2
+
 a
 b
 c
@@ -395,7 +393,6 @@ Art. 18 *
 Condition d'octroi de l'autorisation
 1
 Les conditions d’octroi de l’autorisation sont régies par l’article 36 LPMéd.
-
 2)
 
 RS 811.11
@@ -432,10 +429,9 @@ Art. 20 *
 Condition d'octroi de l'autorisation
 1
 Les conditions d’octroi de l’autorisation sont régies par l’article 36 LPMéd.
-2
-
 L'autorisation supplémentaire au sens de l'article 19, alinéa 2 est octroyée si
 la personne qui en fait la demande dispose d'une formation postgrade suffisante. *
+2
 
 2.4 Chiropraticiens et chiropraticiennes
 Art. 21
@@ -499,12 +495,11 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
-2
-
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
 l'étranger. *
+2
 
 1)
 
@@ -534,13 +529,12 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études. *
-2
-
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 des soins infirmiers pendant au moins deux ans après l'obtention du diplôme.
 L'ODS peut reconnaître au maximum une année de pratique dans une activité
 équivalente à l'étranger. *
+2
 
 2.8 Physiothérapeutes
 Art. 29
@@ -562,12 +556,11 @@ la reconnaissance des diplômes de fin d'études.
 
 811.111
 
-2
-
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
 l'étranger. *
+2
 
 2.9 Ergothérapeutes
 Art. 31
@@ -626,10 +619,10 @@ mesures optométriques et à adapter les lentilles de contact. *
 Les opticiens et les opticiennes qui suivent la formation supérieure sont autorisés à effectuer les mesures optométriques et à adapter les lentilles de contact
 sous la surveillance et la responsabilité d’une personne habilitée selon l’alinéa
 1. *
-3
-
 Les mesures optométrique et l'adaptation des lentilles de contact doivent se
 faire dans un local séparé équipé en conséquence. *
+3
+
 4
 
 Chez les enfants âgés de moins de 16 ans, les mesures optométriques et
@@ -708,12 +701,11 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
-2
-
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
 l'étranger. *
+2
 
 811.111
 
@@ -807,10 +799,9 @@ L'ODS édicte des directives sur l'évaluation de la formation. *
 
 …*
 
-5
-
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
+5
 
 2.15 Hygiénistes dentaires
 Art. 45
@@ -838,11 +829,11 @@ connaissances spécialisées en médecine dentaire;
 
 16
 
-2
-
 Ils ne sont pas autorisés à traiter des patients et des patientes à risque sur le
 plan médical, ni à pratiquer des anesthésies locales ou régionales ou des
 anesthésies de surface.
+2
+
 Art. 46
 Conditions d'octroi de l'autorisation
 1
@@ -880,11 +871,11 @@ Art. 48
 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'ODS. *
-2
-
 Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
 suffisantes dans les domaines suivants: *
+2
+
 a
 b
 
@@ -910,10 +901,9 @@ pendant au moins six mois après avoir achevé sa formation.
 
 La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
-5
-
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
+5
 
 2.17 Homéopathes
 Art. 49
@@ -946,10 +936,9 @@ pendant au moins six mois après avoir achevé sa formation.
 
 La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
-5
-
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
+5
 
 811.111
 
@@ -986,10 +975,9 @@ pendant au moins six mois après avoir achevé sa formation.
 
 La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
-5
-
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
+5
 
 2.19 Thérapeutes MTC
 Art. 53
@@ -1034,10 +1022,9 @@ pendant au moins six mois après avoir achevé sa formation.
 
 La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
-5
-
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
+5
 
 2.20 Ostéopathes
 Art. 55
@@ -1185,18 +1172,18 @@ des autres produits en réserve puissent se dérouler correctement. *
 
 …*
 
-3
-
 La pharmacie publique doit être directement accessible au public, également
 lors du service des urgences.
+3
+
 4
 
 …*
 
-5
-
 Les médicaments classés dans les catégories de remise A à D doivent être
 placés hors de la portée du public. *
+5
+
 Art. 64
 Pharmacies privées
 1
@@ -1219,20 +1206,20 @@ Art. 65
 1
 Avant de délivrer l'autorisation d'exploiter, l'ODS conduit une inspection pour
 vérifier si les conditions d'octroi sont réunies. Les inspections sont répétées périodiquement (inspections ordinaires). *
-2
-
 L'ODS effectue des inspections supplémentaires en cas de changement de
 direction et en cas de faits contraires à la présente ordonnance ou de soupçon.
 Elles peuvent intervenir en tout temps et aussi souvent que nécessaire (inspections extraordinaires). *
+2
+
 3
 
 L'ODS peut charger les pharmaciens et les pharmaciennes, les droguistes ou
 les médecins titulaires d'un diplôme fédéral d'effectuer des inspections. La
 DSSI nomme les inspecteurs et les inspectrices sur proposition de l'ODS et fixe
 le montant des indemnités qui leur sont versées. *
+L'ODS peut prélever gratuitement, dans le cadre de la surveillance du marché, les échantillons nécessaires pour contrôler la sécurité des produits thérapeutiques, exiger les renseignements et les documents indispensables et demander tout autre soutien. *
 4
 
-L'ODS peut prélever gratuitement, dans le cadre de la surveillance du marché, les échantillons nécessaires pour contrôler la sécurité des produits thérapeutiques, exiger les renseignements et les documents indispensables et demander tout autre soutien. *
 5
 
 Il édicte des directives assurant l'uniformisation des pratiques d'inspection. *
@@ -1264,10 +1251,9 @@ qualité des produits thérapeutiques qui se trouvent dans les locaux de son ét
 
 Les défauts constatés sur un produit thérapeutique qui peuvent compromettre
 sa fiabilité doivent être communiqués immédiatement à l’Institut suisse des produits thérapeutiques et à l’ODS. *
-3
-
 Les pertes de stupéfiants doivent être communiquées immédiatement à
 l'ODS. *
+3
 
 3.1.8 Usage abusif de médicaments
 Art. 68
@@ -1278,10 +1264,9 @@ usage visiblement abusif de médicaments. *
 
 En cas de soupçon fondé, elle doit refuser de remettre le médicament et
 prendre contact avec l'auteur de l'ordonnance. *
-3
-
 Les cas graves doivent être immédiatement communiqués à l'Institut suisse
 des produits thérapeutiques et à l'ODS. *
+3
 
 3.1.9 Ordonnances médicales *
 Art. 69
@@ -1307,18 +1292,16 @@ RS 220
 
 811.111
 
-2
-
 Si le pharmacien ou la pharmacienne constate ou soupçonne des risques
 d'interactions avec d'autres médicaments utilisés par le patient ou la patiente
 ou l'existence d'une erreur de la part de la personne ayant délivré l'ordonnance
 médicale, il ou elle doit prendre contact sans tarder avec l'auteur de l'ordonnance avant d'exécuter la prescription. *
+2
+
 3
 
 Le pharmacien ou la pharmacienne est tenue de donner des informations au
 patient ou à la patiente sur l’usage correct des produits thérapeutiques prescrits. *
-4
-
 Si le pharmacien ou la pharmacienne suppose que l'ordonnance est fausse
 ou a été falsifiée, il ou elle doit contacter le professionnel ou la professionnelle
 de la santé concernée avant d'exécuter la prescription. Si tout contact s'avère
@@ -1326,6 +1309,8 @@ impossible, il ou elle dispense la quantité minimale du médicament, en cas de
 falsification présumée, et informe le professionnel ou la professionnelle concernée a posteriori. Les ordonnances dont l'authenticité est mise en doute ne
 doivent pas être exécutées. Elles doivent être conservées et envoyées à
 l'ODS. *
+4
+
 5
 
 Le pharmacien ou la pharmacienne peut vérifier l'identité du patient ou de la
@@ -1335,10 +1320,10 @@ Substitution
 1
 Si le pharmacien ou la pharmacienne n'a pas en réserve le médicament prescrit, il ou elle est autorisée dans les cas urgents, notamment en cas d'impossibilité de joindre la personne ayant délivré l'ordonnance médicale, à remettre un
 produit analogue. Il ou elle doit en informer au plus vite l'auteur de l'ordonnance.
-2
-
 Le droit de substitution du pharmacien ou de la pharmacienne en vertu de
 l'article 52a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)1) est réservé.
+2
+
 Art. 71 *
 Réutilisation
 1
@@ -1347,10 +1332,10 @@ date à laquelle elle a été établie.
 2
 
 Une ordonnance qui est qualifiée d'ordonnance à durée indéterminée est valable un an.
-3
-
 La personne établissant l'ordonnance peut fixer une autre durée de validité ou
 exclure le renouvellement du médicament.
+3
+
 1)
 
 RS 832.10
@@ -1396,10 +1381,10 @@ Identification des médicaments prescrits sur ordonnance *
 1
 Les médicaments doivent être caractérisés de manière à pouvoir être identifiés. Les médicaments autorisés doivent en principe être remis dans leur emballage d'origine avec une notice d'information destinée aux patients et patientes, à moins que la personne ayant délivré l'ordonnance ne mentionne
 «sans emballage» ou «sans notice». *
-2
-
 Une étiquette avec le nom du patient ou de la patiente, le lieu de remise et la
 posologie doit être apposée sur les médicaments remis sur ordonnance. *
+2
+
 3
 
 …*
@@ -1438,10 +1423,10 @@ Les pharmaciens et les pharmaciennes sont habilités à utiliser les médicament
 3
 
 L'ODS précise les médicaments soumis à ordonnance que les personnes visées à l'alinéa 2, lettres c à f peuvent utiliser (art. 27a, al. 3 OMéd). *
-4
-
 Sont autorisés à utiliser des médicaments non soumis à ordonnance habituellement employés dans le cadre de leur activité les professionnels de la santé
 suivants:
+4
+
 a
 b
 c
@@ -1468,10 +1453,9 @@ RSB 811.01
 
 28
 
-6
-
 En règle générale, peut être remis une seule fois en début de traitement au
 sens de l'article 31, alinéa 2 LSP, l'emballage original le plus petit d'un médicament. *
+6
 
 3.2.2 … *
 Art. 76–84 *
@@ -1497,18 +1481,17 @@ Voies de droit
 Les décisions du service compétent peuvent faire l'objet d'un recours auprès
 du directeur ou de la directrice de la santé, des affaires sociales et de l’intégration conformément aux dispositions de la loi du 23 mai 1989 sur la procédure
 et la juridiction administratives (LPJA)2). *
+Art. 87a * Décompte final résultant des contrats de prestations
+1
+L’ODS établit le décompte final résultant des contrats de prestations visés à
+l’article 4, alinéa 2 LSP par voie de décision au plus tard une année après
+l’échéance du contrat.
 
 5 Dispositions transitoires et dispositions finales
 Art. 88
 Activités précédemment soumises à autorisation
 1
 Les autorisations délivrées avant l'entrée en vigueur de la présente ordonnance restent valables, pour autant que l'activité sanitaire en question soit soumise à autorisation en vertu de cette ordonnance.
-2
-
-Si une activité sanitaire n'est plus soumise à autorisation selon les termes de
-la présente ordonnance, l'autorisation délivrée conformément au droit antérieur
-perd sa validité.
-
 1)
 2)
 
@@ -1518,6 +1501,11 @@ RSB 155.21
 29
 
 811.111
+
+Si une activité sanitaire n'est plus soumise à autorisation selon les termes de
+la présente ordonnance, l'autorisation délivrée conformément au droit antérieur
+perd sa validité.
+2
 
 Art. 89
 Activités nouvellement soumises à autorisation
@@ -1553,9 +1541,6 @@ des médecins, des dentistes et des vétérinaires (RSB 811.113),
 8. ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61),
 9. ordonnance du 12 mars 1988 sur les ergothérapeutes (RSB 811.62),
 10. ordonnance du 27 octobre 1971 sur les pédicures (RSB 811.63),
-11. ordonnance du 25 septembre 1985 sur les diététiciennes et les diététiciens (RSB 811.66),
-12. ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
-811.67),
 
 1)
 
@@ -1565,6 +1550,9 @@ RSB 154.21
 
 30
 
+11. ordonnance du 25 septembre 1985 sur les diététiciennes et les diététiciens (RSB 811.66),
+12. ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
+811.67),
 13. ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies d'hôpitaux (ordonnance sur les pharmacies) (RSB
 813.41),
 14. ordonnance du 21 mars 1990 sur les drogueries (RSB 813.45).
@@ -2781,6 +2769,7 @@ Décision
 24.11.2021
 24.11.2021
 24.11.2021
+23.11.2022
 
 36
 Entrée en vigueur
@@ -2814,6 +2803,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -2851,6 +2841,7 @@ Art. 75 al. 3
 Art. 5 al. 1, d
 Art. 6a
 Art. 14a al. 2, c
+Art. 87a
 
 modifié
 modifié
@@ -2882,6 +2873,7 @@ modifié
 abrogé
 abrogé
 abrogé
+introduit
 
 21-057
 21-057
@@ -2913,6 +2905,7 @@ abrogé
 21-122
 21-122
 21-122
+22-105
 
 37
 
@@ -4126,6 +4119,7 @@ Art. 83
 Art. 84
 Art. 86 al. 1
 Art. 87 al. 1
+Art. 87a
 Titre T1
 Art. T1-1
 
@@ -4157,6 +4151,7 @@ Art. T1-1
 26.10.2005
 16.12.2020
 16.12.2020
+23.11.2022
 27.10.2010
 27.10.2010
 
@@ -4189,6 +4184,7 @@ Entrée en vigueur
 01.01.2006
 01.03.2021
 01.03.2021
+01.01.2023
 01.01.2011
 01.01.2011
 
@@ -4226,6 +4222,7 @@ modifié
 modifié
 introduit
 introduit
+introduit
 
 05-124
 21-057
@@ -4255,5 +4252,6 @@ introduit
 05-124
 21-001
 21-001
+22-105
 10-96
 10-96
