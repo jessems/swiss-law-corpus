@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2022-11-12"
-source: "https://www.lexfind.ch/tolv/222735/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 12 novembre 2022
+Dernières modifications au 1er janvier 2023
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -93,7 +93,7 @@ alinéas 1 et 2 ci-dessus, ne sont dues que si aucune autre personne ne peut pr�
 aux allocations en tant que personne exerçant une active lucrative.
 4 La caisse compétente pour le versement des allocations avant l'interruption de l'activité lucrative informe son
 bénéficiaire de son droit.
-Art. 3A(19) Indexation (art. 8, al. 6, de la loi)
+Art. 3A(20) Indexation (art. 8, al. 6, de la loi)
 Le Conseil d'Etat indexe, par arrêté, les montants mentionnés à l'article 8, alinéas 1 à 3, de la loi toutes les
 années au mois de novembre pour le 1 er janvier de l'année qui suit, en fonction de l'indice genevois des prix à
 la consommation du mois de septembre de l'année en cours. Les montants indexés sont arrondis au franc
@@ -223,8 +223,8 @@ Couverture financière
 
 Art. 12
 Taux de contribution et taux de frais de gestion (art. 27 de la loi)
-1 Le taux de contribution s'élève à 2,4% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
-3, du présent règlement est réservé.(18)
+1 Le taux de contribution s'élève à 2,34% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
+3, du présent règlement est réservé.(19)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l'exception
 de celui de la caisse d'allocations familiales des administrations et institutions publiques (CAFAC), qui s'élève
 à 0,075% des salaires et/ou revenus soumis à cotisation AVS, de celui du service cantonal d'allocations
@@ -394,7 +394,8 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 16. n.t. : 14/1e
 17. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 18. n.t. : 12/1, 12/2
-19. n.t. : 3A
+19. n.t. : 12/1
+20. n.t. : 3A
 
 15.02.2014
 12.11.2014
@@ -405,6 +406,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 21.11.2018
 31.08.2021
 20.10.2021
+19.10.2022
 09.11.2022
 
 15.02.2014
@@ -416,6 +418,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 01.01.2019
 31.08.2021
 01.01.2022
+01.01.2023
 12.11.2022
 
 Source SILGENEVE PUBLIC, 6
