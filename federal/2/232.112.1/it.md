@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordinanza del 2 settembre 2015 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA)"
 short: "OIPSDA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-611-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-611-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’utilizzo di indicazioni di provenienza svizzere<br>per le de
 
 (OIPSDA)
 
-del 2 settembre 2015 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 2 settembre 2015 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -55,13 +55,13 @@ Se una derrata alimentare contiene latte proveniente da bestiame da latte tradiz
 
 <sup>1</sup> Il calcolo della quota minima necessaria avviene sulla base della ricetta.
 
-<sup>2</sup> Le specifiche determinanti per il calcolo di cui all’articolo 48*b* capoverso 3 LPM sono fissate nell’allegato 1 e nell’ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) secondo gli articoli 8 e 9 capoverso 1.
+<sup>2</sup> Le specifiche determinanti per il calcolo di cui all’articolo 48*b* capoverso 3 LPM sono fissate nell’allegato 1 e nell’ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) secondo l’articolo 8.[^3]
 
 <sup>3</sup> Se la ricetta contiene acqua, questa è esclusa dal calcolo. L’acqua può essere considerata nel calcolo se, per una bevanda, è una componente essenziale e non è utilizzata per diluirla.
 
 <sup>4</sup>
 
-Singoli prodotti naturali e le materie prime che ne derivano, nonché microrganismi, additivi e coadiuvanti tecnologici giusta l’articolo 2 capoverso 1 lettere k, l e n dell’ordinanza del 23 novembre 2005[^3] sulle derrate alimentari e gli oggetti d’uso (ODerr) possono essere ignorati nel calcolo, se:
+Singoli prodotti naturali e le materie prime che ne derivano, nonché microrganismi, coadiuvanti tecnologici e additivi giusta l’articolo 2 capoverso 1 numeri 22–24 dell’ordinanza del 16 dicembre 2016[^4] sulle derrate alimentari e gli oggetti d’uso (ODerr) possono essere ignorati nel calcolo, se:[^5]
 
 - a. non sono né evocativi né rilevanti per le caratteristiche sostanziali della derrata alimentare; e
 - b. sono trascurabili dal profilo del peso.
@@ -98,7 +98,7 @@ Se una derrata alimentare è etichettata indicando una regione o una località s
 
 <sup>5</sup>
 
-Per singole materie prime di una derrata alimentare che non soddisfa le condizioni per l’utilizzo di indicazioni di provenienza svizzere, le indicazioni relative alla provenienza possono essere fornite solo con colore, dimensione e caratteri identici a quelli impiegati per le altre indicazioni nell’elenco degli ingredienti giusta l’articolo 26 ODerr[^4]. È fatta salva l’indicazione di provenienza di una singola materia prima che proviene nella misura del 100 per cento dalla Svizzera, è rilevante dal profilo del peso, è evocativa o caratteristica e costituisce una componente essenziale di una derrata alimentare interamente fabbricata in Svizzera; nella fattispecie:
+Per singole materie prime di una derrata alimentare che non soddisfa le condizioni per l’utilizzo di indicazioni di provenienza svizzere, le indicazioni relative alla provenienza possono essere fornite solo con colore, dimensione e caratteri identici a quelli impiegati per le altre indicazioni nell’elenco degli ingredienti giusta l’articolo 36 ODerr[^6]. È fatta salva l’indicazione di provenienza di una singola materia prima che proviene nella misura del 100 per cento dalla Svizzera, è rilevante dal profilo del peso, è evocativa o caratteristica e costituisce una componente essenziale di una derrata alimentare interamente fabbricata in Svizzera; nella fattispecie:[^7]
 
 - a. l’indicazione di provenienza svizzera della materia prima non deve essere riportata in caratteri di dimensioni superiori a quelli impiegati per la denominazione specifica della derrata alimentare;
 - b. non è ammesso l’uso della croce svizzera;
@@ -114,34 +114,49 @@ Il DEFR può modificare nell’allegato 1 l’elenco dei prodotti naturali che n
 
 <sup>1</sup> Il DEFR definisce il grado di autoapprovvigionamento di prodotti naturali. Questo è definito annualmente sulla base della media dei gradi di autoapprovvigionamento di tre anni civili consecutivi. Il grado di autoapprovvigionamento dei singoli prodotti naturali è riportato nell’allegato 1.
 
-<sup>2</sup> Per grado di autoapprovvigionamento s’intende la quota della produzione indigena rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni di materie prime meno le variazioni delle scorte. Nel consumo interno è compreso anche il consumo per la fabbricazione di prodotti d’esportazione.
+<sup>2</sup> Per grado di autoapprovvigionamento di prodotti naturali s’intende la quota della produzione indigena rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni meno le variazioni delle scorte. Nel consumo interno è compreso anche il consumo per la fabbricazione di prodotti d’esportazione.[^8]
 
 <sup>3</sup> La variazione delle scorte si ottiene sottraendo dall’inventario di fine anno quello di inizio anno.
+
+###### Art. 7a[^9] Grado di autoapprovvigionamento di materie prime che, secondo le informazioni accessibili al pubblico delle organizzazioni dell’agricoltura e della filiera alimentare, non sono disponibili in Svizzera in quantità sufficiente
+
+<sup>1</sup> Se, secondo le informazioni accessibili al pubblico di organizzazioni rappresentative, una materia prima non è disponibile in Svizzera in quantità sufficiente secondo i requisiti tecnici necessari per un determinato scopo d’utilizzo, il fabbricante può presumere che la si possa escludere dal calcolo giusta l’articolo 48*b* capoverso 4 LPM.
+
+<sup>2</sup>
+
+Si applicano le precisazioni seguenti:
+
+- a. Per materia prima s’intende un singolo prodotto naturale trasformato destinato a essere trasformato ulteriormente in derrata alimentare.
+- b. Non sono considerate materie prime le componenti di derrate alimentari costituite da più prodotti naturali.
+- c. Non sono considerate requisiti tecnici le disposizioni sull’agricoltura biologica ai sensi degli articoli 14 capoverso 1 lettera a e 15 capoverso 2 della legge del 29 aprile 1998[^10] sull’agricoltura.
+- d. Sono considerate disponibili in quantità sufficiente le materie prime di provenienza svizzera che si distinguono dalle materie prime estere soltanto per il fatto che in Svizzera sono disponibili a prezzi più elevati rispetto all’estero.
+- e. Per organizzazioni rappresentative ai sensi del capoverso 1 s’intendono le organizzazioni di categoria dell’agricoltura e della filiera alimentare, le organizzazioni dei produttori dell’agricoltura e le associazioni del settore della trasformazione alimentare che sono rappresentative per una materia prima o per le derrate alimentari da essa ottenute.
+
+<sup>3</sup> Di comune intesa, le organizzazioni di cui al capoverso 1 rendono accessibili al pubblico le loro informazioni su una lista congiunta. Consultano le organizzazioni per la protezione dei consumatori prima di rendere tali informazioni accessibili al pubblico. Garantiscono che sia possibile tracciare le modifiche delle informazioni e risalire alle motivazioni delle modifiche.
+
+<sup>4</sup> Le informazioni accessibili al pubblico di cui al capoverso 1 sono aggiornate per ciascuna materia prima ogni due anni. Le variazioni della disponibilità di materie prime possono essere segnalate una volta all’anno da organizzazioni rappresentative dell’agricoltura. Successivamente le informazioni di cui al capoverso 1 sono aggiornate entro un anno al massimo. La procedura è retta dal capoverso 3.
 
 ###### Art. 8 Prodotti naturali temporaneamente non disponibili
 
 Il DEFR definisce in un’ordinanza dipartimentale i prodotti naturali che, a causa di caratteristiche inaspettate o che si presentano irregolarmente, come la perdita di raccolto, temporaneamente non possono essere ottenuti in Svizzera o non in quantità sufficiente. Con l’inserimento di un prodotto naturale nell’ordinanza dipartimentale il DEFR stabilisce per quanto tempo lo stesso è escluso dal calcolo giusta l’articolo 48*b* capoverso 3 lettera b LPM.
 
-###### Art. 9 Prodotti naturali non disponibili in Svizzera per determinati scopi d’utilizzo
-
-<sup>1</sup> Il DEFR, su richiesta, può escludere dal calcolo giusta l’articolo 48*b* capoverso 3 lettera a LPM prodotti naturali che non possono essere ottenuti in Svizzera secondo i requisiti tecnici necessari per un determinato scopo d’utilizzo. Può farlo soltanto per un periodo limitato. Definisce questi prodotti naturali in un’ordinanza dipartimentale.
-
-<sup>2</sup> Le richieste possono essere inoltrate da organizzazioni dell’agricoltura e della filiera alimentare rappresentative del prodotto naturale o delle derrate alimentari che ne derivano. Le organizzazioni devono prima consultare altre organizzazioni interessate dalla richiesta.
-
-<sup>3</sup>
-
-La richiesta deve contenere in particolare:
-
-- a. la prova che i prodotti naturali ottenuti in Svizzera non sono adatti alla produzione della derrata alimentare;
-- b. la prova che la derrata alimentare non può essere prodotta in altro modo.
+###### Art. 9[^11]
 
 ###### Art. 10 Utilizzo di indicazioni di provenienza svizzere in seguito a una modifica degli allegati
 
 Qualora con una modifica di un allegato risultino requisiti più elevati per l’utilizzo di indicazioni di provenienza svizzere per una derrata alimentare, per 12 mesi dall’entrata in vigore della modifica è ancora possibile effettuare il calcolo in base al diritto precedente e utilizzare un’indicazione di provenienza svizzera, a condizione che la derrata alimentare soddisfi le rispettive condizioni previgenti.
 
+###### Art. 10a[^12] Utilizzo di indicazioni di provenienza svizzere in seguito a una modifica della lista del grado di autoapprovvigionamento di materie prime
+
+Qualora con una modifica della lista del grado di autoapprovvigionamento di materie prime di cui all’articolo 7*a* capoverso 3 risultino requisiti più elevati per l’utilizzo di indicazioni di provenienza svizzere per una derrata alimentare, per 12 mesi il fabbricante può presumere che sia ancora possibile effettuare il calcolo in base alla lista precedente ed etichettare le derrate alimentari di conseguenza. Le derrate alimentari etichettate in tal modo possono essere cedute ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 11 Disposizione transitoria
 
 Per le derrate alimentari prodotte prima dell’entrata in vigore della presente ordinanza possono essere utilizzate fino al 31 dicembre 2018 indicazioni di provenienza corrispondenti al diritto precedente.
+
+###### Art. 11a[^13] Disposizione transitoria della modifica del 18 maggio 2022
+
+L’utilizzo di indicazioni di provenienza svizzere per le derrate alimentari può avvenire ancora secondo il diritto anteriore fino al 31 dicembre 2023. Le derrate alimentari etichettate in tal modo possono essere cedute ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 12 Entrata in vigore
 
@@ -149,7 +164,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 
 Allegato 1
 
-(art. 3 cpv. 2, 6 e 7 cpv. 1)
+(art. 3 cpv. 2, art. 6 e 7 cpv. 1)
 
 # Prodotti naturali non disponibili e grado di autoapprovvigionamento di prodotti naturali
 
@@ -159,27 +174,27 @@ I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in S
 |---|---|---|---|---|
 | Cereali |  | Avena |  | < 5 |
 |  |  | Grano duro |  | < 5 |
-|  |  | Grano tenero |  | 63,6 |
+|  |  | Grano tenero |  | 62,6 |
 |  |  | Granoturco, senza granoturco verdura |  | < 5 |
 |  |  | Orzo |  | < 5 |
 |  |  | Riso |  | < 5 |
-|  |  | Segale |  | 84,1 |
-|  |  | Spelta |  | 62,3 |
-|  |  | Cereali, altri <br>(come wild rice) |  | 35,0 |
-| Patate, altre radici e tuberi |  | Patate |  | 78,7 |
+|  |  | Segale |  | 75,3 |
+|  |  | Spelta |  | 54,3 |
+|  |  | Cereali, altri (come wild rice) |  | 31,8 |
+| Patate, altre radici e tuberi |  | Patate |  | 73,2 |
 |  |  | Radici di cicoria |  | < 5 |
 |  |  | Radici e tuberi, altri |  | < 5 |
-| Zucchero e miele |  | Barbabietole da zucchero |  | 54,1 |
+| Zucchero e miele |  | Barbabietole da zucchero |  | 50,4 |
 |  |  | Canna da zucchero | x |  |
 |  |  | Glucosio |  | < 5 |
-|  |  | Miele |  | 31,5 |
-|  |  | Saccarosio |  | 51,8 |
+|  |  | Miele |  | 25,2 |
+|  |  | Saccarosio |  | 48,3 |
 | Leguminose, essiccate |  | Carrube |  | < 5 |
 |  |  | Ceci | x |  |
 |  |  | Lenticchie |  | < 5 |
 |  |  | Leguminose, essiccate, altre |  | < 5 |
 | Frutta a guscio | Frutta a guscio, <br>non tropicale | Castagne |  | < 5 |
-|  |  | Noci |  | 12,4 |
+|  |  | Noci |  | 11,4 |
 |  |  | Nocciole |  | < 5 |
 |  | Frutta a guscio, tropicale | Anacardi | x |  |
 |  |  | Mandorle | x |  |
@@ -193,97 +208,98 @@ I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in S
 |  |  | Noci di cocco | x |  |
 |  |  | Olive |  | < 5 |
 |  |  | Semi di cartamo |  | < 5 |
-|  |  | Semi di colza |  | 61,9 |
+|  |  | Semi di colza |  | 62,5 |
 |  |  | Semi di cotone | x |  |
-|  |  | Semi di girasole |  | 9,5 |
+|  |  | Semi di girasole |  | 8,1 |
 |  |  | Semi di karité | x |  |
-|  |  | Semi di lino |  | 11,8 |
-|  |  | Semi di papavero |  | 8,4 |
+|  |  | Semi di lino |  | 12,1 |
+|  |  | Semi di papavero |  | 8,8 |
 |  |  | Semi di ricino | x |  |
 |  |  | Semi di senape |  | < 5 |
 |  |  | Semi di sesamo | x |  |
-|  |  | Soia |  | 6,8 |
+|  |  | Soia |  | 9,0 |
 |  |  | Semi oleosi, altri |  | < 5 |
-| Ortaggi, funghi incl. | Ortaggi a radice <br>e a tubero | Barbabietole |  | 93,7 |
-|  |  | Carote |  | 93,6 |
-|  |  | Finocchi |  | 41,5 |
-|  |  | Ramolacci |  | 67,1 |
-|  |  | Rape |  | 94,4 |
+| Ortaggi, funghi incl. | Ortaggi a radice <br>e a tubero | Barbabietole |  | 86,7 |
+|  |  | Carote |  | 87,5 |
+|  |  | Finocchi |  | 40,2 |
+|  |  | Ramolacci |  | 65,7 |
+|  |  | Rape |  | 94,5 |
 |  |  | Ravanelli |  | 84,3 |
-|  |  | Scorzonera |  | 72,7 |
-|  |  | Sedano rapa |  | 98,3 |
-|  |  | Ortaggi a radice, altri (come prezzemolo <br>tuberoso) |  | 68,5 |
+|  |  | Scorzonera |  | 67,3 |
+|  |  | Sedano rapa |  | 93,2 |
+|  |  | Ortaggi a radice, altri (come prezzemolo <br>tuberoso) |  | 72,3 |
 |  | Agliacee | Aglio |  | < 5 |
-|  |  | Cipolle |  | 71,0 |
-|  |  | Porro |  | 80,3 |
-|  |  | Agliacee, altre |  | 30,6 |
-|  | Cavoli | Broccoli |  | 31,3 |
-|  |  | Cavolfiore |  | 47,3 |
-|  |  | Cavolini di Bruxelles |  | 26,3 |
-|  |  | Cavolo bianco |  | 90,4 |
-|  |  | Cavolo cinese |  | 84,9 |
-|  |  | Cavolo pak-choi |  | 34,4 |
-|  |  | Cavolo rapa |  | 52,5 |
-|  |  | Cavolo riccio |  | 70,0 |
-|  |  | Cavolo rosso |  | 94,7 |
-|  |  | Verza |  | 96,6 |
+|  |  | Cipolle |  | 67,9 |
+|  |  | Porro |  | 78,4 |
+|  |  | Agliacee, altre |  | 32,5 |
+|  | Cavoli | Broccoli |  | 28,4 |
+|  |  | Cavolfiore |  | 44,1 |
+|  |  | Cavolini di Bruxelles |  | 18,7 |
+|  |  | Cavolo bianco |  | 83,2 |
+|  |  | Cavolo cinese |  | 81,0 |
+|  |  | Cavolo pak-choi |  | 34,1 |
+|  |  | Cavolo rapa |  | 54,1 |
+|  |  | Cavolo riccio |  | 65,3 |
+|  |  | Cavolo rosso |  | 84,5 |
+|  |  | Verza |  | 92,1 |
 |  |  | Cavoli, altri |  | < 5 |
 |  | Insalate | Atreplici (bietoloni rossi <br>o dei giardini) |  | < 5 |
-|  |  | Cicoria |  | 59,3 |
-|  |  | Cicoria bianca |  | 68,4 |
-|  |  | Indivia |  | 45,3 |
-|  |  | Lattuga cappuccio |  | 70,8 |
-|  |  | Lattuga iceberg |  | 55,3 |
-|  |  | Radicchio |  | 84,6 |
-|  |  | Trevisana |  | 37,2 |
-|  |  | Valerianella |  | 90,4 |
+|  |  | Cicoria |  | 60,1 |
+|  |  | Cicoria bianca |  | 62,8 |
+|  |  | Indivia |  | 43,8 |
+|  |  | Lattuga cappuccio |  | 68,7 |
+|  |  | Lattuga iceberg |  | 53,9 |
+|  |  | Radicchio |  | 81,2 |
+|  |  | Trevisana |  | 37,1 |
+|  |  | Valerianella |  | 88,2 |
 |  |  | Insalate, altre |  | 100 |
-|  | Altri ortaggi a foglia e a coste | Asparagi |  | 6,5 |
-|  |  | Bietole |  | 66,6 |
-|  |  | Rabarbaro |  | 75,9 |
-|  |  | Sedano coste |  | 49,1 |
-|  |  | Spinaci |  | 88,9 |
+|  | Altri ortaggi a foglia e a coste | Asparagi |  | 6,4 |
+|  |  | Bietole |  | 65,2 |
+|  |  | Rabarbaro |  | 77,1 |
+|  |  | Sedano coste |  | 45,9 |
+|  |  | Spinaci |  | 87,2 |
 |  |  | Ortaggi a foglia e a coste, altri (come crescione, prezzemolo, carciofi, tarassaco, erbe aromatiche) |  | 44,0 |
 |  | Ortaggi a frutto | Angurie | x |  |
-|  |  | Cetrioli |  | 33,0 |
-|  |  | Melanzane |  | 32,8 |
+|  |  | Cetrioli |  | 33,2 |
+|  |  | Melanzane |  | 31,7 |
 |  |  | Meloni |  | < 5 |
 |  |  | Peperoni |  | < 5 |
-|  |  | Pomodori |  | 27,7 |
-|  |  | Zucca |  | 65,7 |
-|  |  | Zucchine |  | 31,1 |
-|  | Leguminose | Fagioli |  | 54,6 |
-|  |  | Piselli |  | 58,7 |
+|  |  | Pomodori |  | 25,7 |
+|  |  | Zucca |  | 52,0 |
+|  |  | Zucchine |  | 27,4 |
+|  | Leguminose | Fagioli |  | 47,4 |
+|  |  | Piselli |  | 51,3 |
 |  |  | Taccole |  | <5 |
-|  | Granoturco verdura | Granoturco dolce |  | < 5 |
-|  | Funghi | Prataioli |  | 48,5 |
+|  | Granoturco verdura |  |  |  |
+|  |  | Granoturco dolce |  | < 5 |
+|  | Funghi | Prataioli |  | 49,2 |
 |  |  | Funghi, altri |  | < 5 |
 |  | Altri ortaggi | Ortaggi, altri |  | < 5 |
-| Frutta | Frutta a granelli | Cotogne |  | 62,7 |
-|  |  | Mele da sidro |  | 140,6 |
-|  |  | Mele per la distillazione |  | 82,9 |
-|  |  | Mele, altre |  | 90,9 |
-|  |  | Pere da sidro |  | 109,8 |
-|  |  | Pere per la distillazione |  | 75,9 |
-|  |  | Pere, altre |  | 69,2 |
-|  | Frutta a nocciolo | Albicocche |  | 35,7 |
-|  |  | Ciliegie da tavola |  | 53,7 |
-|  |  | Ciliegie per la distillazione |  | 59,1 |
-|  |  | Ciliegie, altre <br>(come conserve di ciliegie) |  | 50,1 |
+| Frutta | Frutta a granelli | Cotogne |  | 58,5 |
+|  |  | Mele da sidro |  | 80,8 |
+|  |  | Mele per la distillazione |  | 85,2 |
+|  |  | Mele, altre |  | 88,1 |
+|  |  | Pere da sidro |  | 79,5 |
+|  |  | Pere per la distillazione |  | 78,9 |
+|  |  | Pere, altre |  | 64,0 |
+|  | Frutta a nocciolo | Albicocche |  | 28,7 |
+|  |  | Ciliegie da tavola |  | 45,5 |
+|  |  | Ciliegie per la distillazione |  | 68,2 |
+|  |  | Ciliegie, altre <br>(come conserve di ciliegie) |  | 42,2 |
 |  |  | Pesche |  | < 5 |
-|  |  | Prugne e susine da tavola |  | 31,7 |
-|  |  | Prugne e susine <br>per la distillazione |  | 64,5 |
-|  | Bacche e kiwi | Fragole |  | 32,6 |
-|  |  | Lamponi |  | 45,1 |
-|  |  | Mirtilli |  | 5,6 |
-|  |  | More |  | 82,0 |
-|  |  | Ribes a grappoli |  | 91,5 |
-|  |  | Ribes nero |  | 91,6 |
-|  |  | Uva spina |  | 92,8 |
-|  |  | Altre bacche (come bacche di sambuco, cinorrodonte, more-lamponi, more di gelso) nonché kiwi |  | < 5 |
+|  |  | Prugne e susine da tavola |  | 24,0 |
+|  |  | Prugne e susine per la distillazione |  | 70,4 |
+|  | Bacche e kiwi | Fragole |  | 32,3 |
+|  |  | Lamponi |  | 43,3 |
+|  |  | Mirtilli |  | 6,1 |
+|  |  | More |  | 81,5 |
+|  |  | Ribes a grappoli |  | 90,3 |
+|  |  | Ribes nero |  | 92,0 |
+|  |  | Uva spina |  | 91,2 |
+|  |  | Bacche, altre <br>(come bacche di sambuco, cinorrodonte, more-lamponi, more di gelso) nonché kiwi |  | < 5 |
 |  | Uva | Uva da tavola |  | < 5 |
-|  |  | Uva per vino bianco |  | 71,9 |
-|  |  | Uva per vino rosso |  | 50,5 |
+|  |  | Uva per vino bianco |  | 59,2 |
+|  |  | Uva per vino rosso |  | 40,5 |
 |  |  | Uva, altra |  | < 5 |
 |  | Banane | Banane | x |  |
 |  |  | Banane da cuocere | x |  |
@@ -297,28 +313,38 @@ I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in S
 |  |  | Erbe da tisana |  | < 5 |
 |  | Stimolanti, altri | Stimolanti, altri |  | < 5 |
 | Spezie | Spezie | Spezie |  | < 5 |
-| Animali |  | Bovini |  | 72,7 |
-|  |  | Caprini |  | 74,4 |
-|  |  | Equini |  | 9,2 |
-|  |  | Ovini |  | 42,0 |
-|  |  | Suini |  | 75,7 |
-|  |  | Vitelli |  | 97,2 |
-|  | Pollame | Galline da ingrasso e ovaiole |  | 59,4 |
-|  |  | Tacchini |  | 16,8 |
+| Animali |  | Bovini |  | 72,5 |
+|  |  | Caprini |  | 75,7 |
+|  |  | Equini |  | 8,8 |
+|  |  | Ovini |  | 41,6 |
+|  |  | Suini |  | 75,2 |
+|  |  | Vitelli |  | 96,9 |
+|  | Pollame | Galline da ingrasso e ovaiole |  | 60,1 |
+|  |  | Tacchini |  | 17,7 |
 |  |  | Pollame, altro <br>(come anatre, oche, <br>galline faraone) |  | < 5 |
-|  | Conigli | Conigli |  | 44,6 |
-|  | Selvaggina | Selvaggina |  | 33,7 |
+|  | Conigli | Conigli |  | 48,2 |
+|  | Selvaggina | Selvaggina |  | 34,8 |
 |  | Animali, pesci escl., altri | Animali, pesci escl., altri |  | < 5 |
-| Uova |  | Uova di gallina <br>(uova di Gallus domesticus) |  | 59,0 |
-|  |  | Uova, altre <br>(come di struzzo, <br>di quaglia, d’anatra) |  | 83,5 |
-| Pesci e animali acquatici |  | Pesci d’acqua dolce |  | 20,7 |
+| Uova |  | Uova di gallina <br>(uova di Gallus domesticus) |  | 60,2 |
+|  |  | Uova, altre (come di struzzo, <br>di quaglia, d’anatra) |  | 87,5 |
+| Pesci e animali acquatici |  |  |  |  |
+|  |  | Pesci d’acqua dolce |  | 21,7 |
 |  |  | Pesci e animali acquatici, altri | x |  |
-| Latte |  | Latte di vacca, di capra, di pecora, di bufala |  | 86,6 |
+| Latte |  | Latte di vacca, di capra, di pecora, di bufala |  | 85,1 |
 | Altro |  | Etanolo |  | < 5 |
 |  |  | Maltodestrina |  | < 5 |
 |  |  | Sale (escl. sale marino) |  | 100 |
 
 [^1]: RS 232.11
 [^2]: RS 631.0
-[^3]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
-[^4]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
+[^3]: Nuovo testo giusta il n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).
+[^4]: RS 817.02
+[^5]: Nuovo testo giusta il n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).
+[^6]: RS 817.02
+[^7]: Nuovo testo giusta il n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).
+[^8]: Nuovo testo giusta il n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).
+[^9]: Introdotto dal n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).
+[^10]: RS 910.1
+[^11]: Abrogato dal n. I dell’O del 18 mag. 2022, con effetto dal 1° gen. 2023 (RU 2022 318).
+[^12]: Introdotto dal n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).
+[^13]: Introdotto dal n. I dell’O del 18 mag. 2022, in vigore dal 1° gen. 2023 (RU 2022 318).

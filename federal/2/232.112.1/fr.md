@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordonnance du 2 septembre 2015 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD)"
 short: "OIPSD"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-611-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-611-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’utilisation des indications de provenance suisses pour les
 
 (OIPSD)
 
-du 2 septembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 2 septembre 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -55,13 +55,13 @@ Une indication de provenance suisse peut être utilisée pour les denrées alime
 
 <sup>1</sup> Le calcul de la proportion minimale requise se fonde sur la recette de fabrication.
 
-<sup>2</sup> Les éléments déterminants pour le calcul visé à l’art. 48*b*, al. 3, LPM figurent dans l’annexe 1 ainsi que dans l’ordonnance du Département fédéral de l’économie, de la formation et de la recherche (DEFR) selon les art. 8 et 9 al. 1.
+<sup>2</sup> Les éléments déterminants pour le calcul visé à l’art. 48*b*, al. 3, LPM figurent dans l’annexe 1 ainsi que dans l’ordonnance du Département fédéral de l’économie, de la formation et de la recherche (DEFR) selon l’art. 8.[^3]
 
 <sup>3</sup> Si la recette de fabrication mentionne de l’eau, celle-ci est exclue du calcul. L’eau peut être incluse dans le calcul si elle confère ses caractéristiques essentielles à la boisson et ne sert pas à la dilution.
 
 <sup>4</sup>
 
-Certains produits naturels et les matières premières qui en sont issues ainsi que les microorganismes, les additifs et les auxiliaires technologiques au sens de l’art. 2, al. 1, let. k, l et n, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^3] peuvent être exclus du calcul:
+Certains produits naturels et les matières premières qui en sont issues ainsi que les microorganismes, les auxiliaires technologiques et les additifs au sens de l’art. 2, al. 1, ch. 22 à 24, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^4] peuvent être exclus du calcul:[^5]
 
 - a. s’ils ne donnent pas leur nom au produit et ne confèrent pas à la denrée alimentaire ses caractéristiques essentielles, et
 - b. si leur poids est négligeable.
@@ -98,7 +98,7 @@ Une denrée alimentaire désignée par une indication faisant référence à une
 
 <sup>5</sup>
 
-Lorsqu’une denrée alimentaire ne remplit pas les conditions d’utilisation des indications de provenance suisses, l’indication de provenance des matières premières qui entrent dans sa composition ne peut figurer que dans une couleur, un format et un style de caractères identiques à ceux des autres indications de la liste des ingrédients visées à l’art. 26 ODAlOUs[^4]. Lorsqu’une matière première provient à 100 % de Suisse, que son poids est considérable dans la denrée alimentaire, qu’elle lui confère soit son nom, soit ses caractéristiques essentielles et qu’elle entre dans la composition d’une denrée alimentaire entièrement fabriquée en Suisse, une indication de provenance suisse peut être utilisée aux conditions suivantes:
+Lorsqu’une denrée alimentaire ne remplit pas les conditions d’utilisation des indications de provenance suisses, l’indication de provenance des matières premières qui entrent dans sa composition ne peut figurer que dans une couleur, un format et un style de caractères identiques à ceux des autres indications de la liste des ingrédients visées à l’art. 36 ODAIOUs[^6]. Lorsqu’une matière première provient à 100% de Suisse, que son poids est considérable dans la denrée alimentaire, qu’elle lui confère soit son nom, soit ses caractéristiques essentielles et qu’elle entre dans la composition d’une denrée alimentaire entièrement fabriquée en Suisse, une indication de provenance suisse peut être utilisée aux conditions suivantes:[^7]
 
 - a. l’indication de la provenance suisse de la matière première ne doit pas figurer en caractères d’imprimerie plus grands que ceux utilisés pour la dénomination spécifique;
 - b. la croix suisse ne doit pas être utilisée;
@@ -114,34 +114,49 @@ Le DEFR peut modifier dans l’annexe 1 la liste des produits naturels qui ne pe
 
 <sup>1</sup> Le DEFR détermine le taux d’auto-approvisionnement en produits naturels. Il le fixe tous les ans, en se fondant sur la moyenne des taux d’auto-approvisionnement de trois années civiles consécutives. Le taux d’auto-approvisionnement des différents produits naturels est fixé dans l’annexe 1.
 
-<sup>2</sup> Par taux d’auto-approvisionnement, on entend la part de la production suisse à la consommation indigène. La consommation indigène correspond à la somme de la production suisse et des importations de matières premières, déduction faite des variations de stocks. La consommation indigène comprend aussi l’utilisation pour la fabrication de produits d’exportation.
+<sup>2</sup> Par taux d’auto-approvisionnement en produits naturels, on entend la part de la production suisse à la consommation indigène. La consommation indigène correspond à la somme de la production suisse et des importations de matières premières, déduction faite des variations de stocks. La consommation indigène comprend aussi l’utilisation pour la fabrication de produits d’exportation.[^8]
 
 <sup>3</sup> La variation des stocks correspond aux stocks enregistrés à la fin de l’année desquels on soustrait ceux enregistrés en début d’année.
+
+###### Art. 7a[^9] Taux d’auto-approvisionnement en matières premières qui sont disponibles en Suisse en quantités insuffisantes selon les informations publiquement disponibles des organisations de l’agriculture et du secteur agroalimentaire
+
+<sup>1</sup> Si, selon les informations publiquement disponibles des organisations représentatives, une matière première est disponible en quantités insuffisantes en raison des exigences techniques relatives à un usage précis, un fabricant peut présumer qu’il peut l’exclure du calcul visé à l’art. 48*b*, al. 4, LPM.
+
+<sup>2</sup>
+
+Les précisions suivantes doivent être prises en compte:
+
+- a. On entend par matière première tout produit naturel individuel transformé qui doit à son tour être transformé en denrées alimentaires;
+- b. Les produits entrant dans la composition d’une denrée alimentaire qui sont eux-mêmes composés de plusieurs produits naturels ne sont pas considérés comme des matières premières;
+- c. Les dispositions relatives à l’agriculture biologique au sens des art. 14, al. 1, let. a, et 15, al. 2, de la loi du 29 avril 1998 sur l’agriculture[^10] ne sont pas considérées comme des exigences techniques;
+- d. Les matières premières provenant de Suisse qui se distinguent des matières premières provenant de l’étranger uniquement par le fait qu’elles sont disponibles en Suisse à des prix plus élevés qu’à l’étranger sont considérées comme étant disponibles en quantités suffisantes;
+- e. On entend par organisations représentatives au sens de l’al. 1 les interprofessions des secteurs de l’agriculture et de l’alimentation, les organisations de producteurs, du secteur de l’agriculture ainsi que les organisations du secteur de la transformation des denrées alimentaires qui sont représentatives d’une matière première ou des denrées alimentaires produites à partir de celle-ci.
+
+<sup>3</sup> Les organisations visées à l’al. 1 mettent d’un commun accord leurs informations à la disposition du public sur une liste commune. Elles consultent les organisations de protection des consommateurs avant de mettre ces informations à la disposition du public. Elles garantissent qu’il est possible de tracer les modifications de ces informations et les raisons de ces modifications.
+
+<sup>4</sup> Les informations publiquement disponibles visées à l’al. 1 sont mises à jour pour chaque matière première tous les deux ans. Les changements concernant la disponibilité des matières premières peuvent être signalés une fois par an par les organisations représentatives de l’agriculture. Les informations visées à l’al. 1 sont alors mises à jour dans un délai d’un an au plus tard. La procédure est régie par l’al. 3.
 
 ###### Art. 8 Produits naturels temporairement non disponibles
 
 Les produits naturels qui ne peuvent temporairement pas être produits en Suisse ou en quantité suffisante en Suisse en raison de conditions inattendues ou se produisant de manière irrégulière, comme les pertes de récolte, sont inscrits dans une ordonnance du DEFR. Lorsqu’il inscrit un produit naturel dans cette ordonnance du département, le DEFR indique pendant quelle durée ce produit est exclu du calcul visé à l’art. 48*b*, al. 3, let. b, LPM.
 
-###### Art. 9 Produits naturels destinés à un usage précis non disponibles en Suisse
-
-<sup>1</sup> Sur demande, le DEFR peut exclure du calcul visé à l’art. 48*b*, al. 3, let. a, LPM les produits naturels qui ne peuvent pas être produits en Suisse de manière à remplir les exigences techniques nécessaires à l’utilisation prévue. Il ne peut prévoir une telle exclusion que pour une durée limitée. Il inscrit les produits naturels concernés dans une ordonnance du DEFR.
-
-<sup>2</sup> Les demandes peuvent être déposées par des organisations du secteur agricole ou du secteur agroalimentaire qui sont représentatives du produit naturel considéré ou des denrées alimentaires qui en sont issues. Ces organisations doivent avoir préalablement consulté d’autres organisations concernées par la demande.
-
-<sup>3</sup>
-
-La demande doit notamment comprendre les éléments suivants:
-
-- a. la preuve que les produits naturels produits en Suisse ne conviennent pas à la fabrication de la denrée alimentaire;
-- b. la preuve que la denrée alimentaire ne peut pas être fabriquée autrement.
+###### Art. 9[^11]
 
 ###### Art. 10 Utilisation des indications de provenance suisses après une modification des annexes
 
 Si la modification d’une annexe durcit les conditions d’utilisation des indications de provenance suisses pour une denrée alimentaire, les calculs peuvent encore être faits conformément à l’ancien droit et l’indication de provenance suisse être utilisée pendant les douze mois qui suivent l’entrée en vigueur de la modification, pour autant que la denrée alimentaire satisfasse aux anciennes conditions d’utilisation de l’indication de provenance.
 
+###### Art. 10a[^12] Utilisation des indications de provenance suisses après une modification de la liste du taux d’auto-approvisionnement en matières premières
+
+Si une modification de la liste du taux d’auto-approvisionnement en matières premières visée à l’art. 7*a*, al. 3, entraîne une restriction des conditions d’utilisation des indications de provenance suisses pour une denrée alimentaire, un fabricant peut, pendant les douze mois suivant la publication de la modification, présumer que le calcul peut être effectué selon la liste précédente et étiqueter les denrées alimentaires en conséquence. Ces dernières peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
+
 ###### Art. 11 Disposition transitoire
 
 Les denrées alimentaires qui ont été fabriquées avant l’entrée en vigueur de la présente ordonnance peuvent porter une indication de provenance conforme à l’ancien droit jusqu’au 31 décembre 2018.
+
+###### Art. 11a[^13] Disposition transitoire relative à la modification du 18 mai 2022
+
+L’utilisation d’indications de provenance suisses pour les denrées alimentaires peut encore se faire selon l’ancien droit jusqu’au 31 décembre 2023. Les denrées alimentaires étiquetées correspondantes peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
 
 ###### Art. 12 Entrée en vigueur
 
@@ -151,7 +166,7 @@ Annexe 1
 
 (art. 3, al. 2, 6 et 7, al. 1)
 
-# Produits naturels non disponibles et taux d’auto‑approvisionnement en produits naturels
+# Produits naturels non disponibles et taux d’auto‑approvisionnement des produits naturels
 
 Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Suisse en raison des conditions naturelles (produits naturels non disponibles) sont signalés au moyen d’un «x».
 
@@ -159,28 +174,28 @@ Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Sui
 |---|---|---|---|---|
 | Céréales |  | Avoine |  | < 5 |
 |  |  | Blé dur |  | < 5 |
-|  |  | Blé tendre |  | 63,6 |
-|  |  | Épeautre |  | 62,3 |
+|  |  | Blé tendre |  | 62,6 |
+|  |  | Épeautre |  | 54,3 |
 |  |  | Maïs, sans le maïs-légume |  | < 5 |
 |  |  | Orge |  | < 5 |
 |  |  | Riz |  | < 5 |
-|  |  | Seigle |  | 84,1 |
-|  |  | Céréales, autres, comme le riz sauvage |  | 35,0 |
-| Pommes de terre, autres racines et tubercules |  | Pommes de terre |  | 78,7 |
+|  |  | Seigle |  | 75,3 |
+|  |  | Céréales, autres, comme le riz sauvage |  | 31,8 |
+| Pommes de terre, autres racines et tubercules |  | Pommes de terre |  | 73,2 |
 |  |  | Racines de chicorée |  | < 5 |
 |  |  | Racines et tubercules, autres |  | < 5 |
-| Sucre et miel |  | Betterave sucrière |  | 54,1 |
+| Sucre et miel |  | Betterave sucrière |  | 50,4 |
 |  |  | Canne à sucre | x |  |
 |  |  | Glucose |  | < 5 |
-|  |  | Miel |  | 31,5 |
-|  |  | Saccharose |  | 51,8 |
+|  |  | Miel |  | 25,2 |
+|  |  | Saccharose |  | 48,3 |
 | Légumineuses séchées |  | Caroubes |  | < 5 |
 |  |  | Lentilles |  | < 5 |
 |  |  | Pois chiches | x |  |
 |  |  | Légumineuses séchées, autres |  | < 5 |
 | Noix | Noix non tropicales | Châtaignes |  | < 5 |
 |  |  | Noisettes |  | < 5 |
-|  |  | Noix |  | 12,4 |
+|  |  | Noix |  | 11,4 |
 |  | Noix tropicales | Amandes | x |  |
 |  |  | Noix de cajou | x |  |
 |  |  | Noix de cola | x |  |
@@ -191,99 +206,99 @@ Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Sui
 | Fruit oléagineux |  | Amandes de palmiste | x |  |
 |  |  | Arachides | x |  |
 |  |  | Graines de carthame |  | < 5 |
-|  |  | Graines de colza |  | 61,9 |
+|  |  | Graines de colza |  | 62,5 |
 |  |  | Graines de coton | x |  |
-|  |  | Graines de lin |  | 11,8 |
-|  |  | Graines de pavot |  | 8,4 |
+|  |  | Graines de lin |  | 12,1 |
+|  |  | Graines de pavot |  | 8,8 |
 |  |  | Graines de ricin | x |  |
 |  |  | Graines de sésame | x |  |
-|  |  | Graines de tournesol |  | 9,5 |
+|  |  | Graines de tournesol |  | 8,1 |
 |  |  | Noix de coco | x |  |
 |  |  | Noix de karité | x |  |
 |  |  | Olives |  | < 5 |
 |  |  | Semences de moutarde |  | < 5 |
-|  |  | Soja |  | 6,8 |
+|  |  | Soja |  | 9,0 |
 |  |  | Fruits oléagineux, autres |  | < 5 |
-| Légumes, y compris champignons | Légumes-racines et légumes-tubercules | Betteraves rouges |  | 93,7 |
-|  |  | Carottes |  | 93,6 |
-|  |  | Céleris-pommes |  | 98,3 |
-|  |  | Fenouils |  | 41,5 |
-|  |  | Navets |  | 94,4 |
+| Légumes, y compris champignons | Légumes-racines et légumes-tubercules | Betteraves rouges |  | 86,7 |
+|  |  | Carottes |  | 87,5 |
+|  |  | Céleris-pommes |  | 93,2 |
+|  |  | Fenouils |  | 40,2 |
+|  |  | Navets |  | 94,5 |
 |  |  | Radis |  | 84,3 |
-|  |  | Radis long |  | 67,1 |
-|  |  | Scorsonères |  | 72,7 |
-|  |  | Légumes-racines, autres, comme le persil racine |  | 68,5 |
+|  |  | Radis long |  | 65,7 |
+|  |  | Scorsonères |  | 67,3 |
+|  |  | Légumes-racines, autres, comme le persil racine |  | 72,3 |
 |  | Légumes du genre Allium | Ail |  | < 5 |
-|  |  | Oignons |  | 71,0 |
-|  |  | Poireaux |  | 80,3 |
-|  |  | Légumes du genre Allium, autres |  | 30,6 |
-|  | Choux | Brocoli |  | 31,3 |
-|  |  | Chou blanc |  | 90,4 |
-|  |  | Chou chinois |  | 84,9 |
-|  |  | Chou de Bruxelles |  | 26,3 |
-|  |  | Chou de Milan |  | 96,6 |
-|  |  | Chou rouge |  | 94,7 |
-|  |  | Chou vert |  | 70,0 |
-|  |  | Chou-fleur |  | 47,3 |
-|  |  | Chou-rave |  | 52,5 |
-|  |  | Pakchoi |  | 34,4 |
+|  |  | Oignons |  | 67,9 |
+|  |  | Poireaux |  | 78,4 |
+|  |  | Légumes du genre Allium, autres |  | 32,5 |
+|  | Choux | Brocoli |  | 28,4 |
+|  |  | Chou blanc |  | 83,2 |
+|  |  | Chou chinois |  | 81,0 |
+|  |  | Chou de Bruxelles |  | 18,7 |
+|  |  | Chou de Milan |  | 92,1 |
+|  |  | Chou rouge |  | 84,5 |
+|  |  | Chou vert |  | 65,3 |
+|  |  | Chou-fleur |  | 44,1 |
+|  |  | Chou-rave |  | 54,1 |
+|  |  | Pakchoi |  | 34,1 |
 |  |  | Choux, autres |  | < 5 |
 |  | Salades | Arroche des jardins |  | < 5 |
-|  |  | Chicorée de Trévise |  | 37,2 |
-|  |  | Chicorée endive |  | 45,3 |
-|  |  | Chicorée Witloof |  | 59,3 |
-|  |  | Laitue iceberg |  | 55,3 |
-|  |  | Mâche/rampon |  | 90,4 |
-|  |  | Pain de sucre |  | 68,4 |
-|  |  | Radicchio |  | 84,6 |
-|  |  | Salade pommée |  | 70,8 |
+|  |  | Chicorée de Trévise |  | 37,1 |
+|  |  | Chicorée endive |  | 43,8 |
+|  |  | Chicorée Witloof |  | 60,1 |
+|  |  | Laitue iceberg |  | 53,9 |
+|  |  | Mâche/rampon |  | 88,2 |
+|  |  | Pain de sucre |  | 62,8 |
+|  |  | Radicchio |  | 81,2 |
+|  |  | Salade pommée |  | 68,7 |
 |  |  | Salades à feuilles, autres |  | 100 |
-|  | Autres légumes à feuilles et à tiges | Asperges |  | 6,5 |
-|  |  | Bettes |  | 66,6 |
-|  |  | Céleri en branches |  | 49,1 |
-|  |  | Épinards |  | 88,9 |
-|  |  | Rhubarbe |  | 75,9 |
+|  | Autres légumes à feuilles et à tiges | Asperges |  | 6,4 |
+|  |  | Bettes |  | 65,2 |
+|  |  | Céleri en branches |  | 45,9 |
+|  |  | Épinards |  | 87,2 |
+|  |  | Rhubarbe |  | 77,1 |
 |  |  | Légumes à feuilles et à tige, autres, comme cresson, persil, artichauts, pissenlits, fines herbes |  | 44,0 |
-|  | Légumes-fruits | Aubergines |  | 32,8 |
-|  |  | Concombre |  | 33,0 |
-|  |  | Courge |  | 65,7 |
-|  |  | Courgettes |  | 31,1 |
+|  | Légumes-fruits | Aubergines |  | 31,7 |
+|  |  | Concombre |  | 33,2 |
+|  |  | Courge |  | 52,0 |
+|  |  | Courgettes |  | 27,4 |
 |  |  | Melon |  | < 5 |
 |  |  | Pastèque | x |  |
 |  |  | Poivron |  | < 5 |
-|  |  | Tomates |  | 27,7 |
-|  | Légumineuses | Haricots |  | 54,6 |
-|  |  | Petits pois |  | 58,7 |
+|  |  | Tomates |  | 25,7 |
+|  | Légumineuses | Haricots |  | 47,4 |
+|  |  | Petits pois |  | 51,3 |
 |  |  | Pois mange-tout |  | < 5 |
 |  | Maïs (légume) | Maïs doux |  | < 5 |
-|  | Champignons | Champignons de Paris |  | 48,5 |
+|  | Champignons | Champignons de Paris |  | 49,2 |
 |  |  | Champignons, autres |  | < 5 |
 |  | Autres types de légumes | Légumes, autres |  | < 5 |
-| Fruits | Fruits à pépins | Coings |  | 62,7 |
-|  |  | Poires à cidre |  | 109,8 |
-|  |  | Poires pour la distillation |  | 75,9 |
-|  |  | Poires, autres |  | 69,2 |
-|  |  | Pommes à cidre |  | 140,6 |
-|  |  | Pommes pour la distillation |  | 82,9 |
-|  |  | Pommes, autres |  | 90,9 |
-|  | Fruits à noyau | Abricots |  | 35,7 |
-|  |  | Cerises de table |  | 53,7 |
-|  |  | Cerises pour la distillation |  | 59,1 |
-|  |  | Cerises, autres, comme cerises en conserves |  | 50,1 |
+| Fruits | Fruits à pépins | Coings |  | 58,5 |
+|  |  | Poires à cidre |  | 79,5 |
+|  |  | Poires pour la distillation |  | 78,9 |
+|  |  | Poires, autres |  | 64,0 |
+|  |  | Pommes à cidre |  | 80,8 |
+|  |  | Pommes pour la distillation |  | 85,2 |
+|  |  | Pommes, autres |  | 88,1 |
+|  | Fruits à noyau | Abricots |  | 28,7 |
+|  |  | Cerises de table |  | 45,5 |
+|  |  | Cerises pour la distillation |  | 68,2 |
+|  |  | Cerises, autres, comme cerises en conserves |  | 42,2 |
 |  |  | Pêches |  | < 5 |
-|  |  | Prunes et pruneaux pour la distillation |  | 64,5 |
-|  |  | Prunes de table et pruneaux de table |  | 31,7 |
-|  | Petits fruits et kiwis | Cassis |  | 91,6 |
-|  |  | Fraises |  | 32,6 |
-|  |  | Framboises |  | 45,1 |
-|  |  | Groseilles à maquereau |  | 92,8 |
-|  |  | Groseilles rouges |  | 91,5 |
-|  |  | Mûres |  | 82,0 |
-|  |  | Myrtilles |  | 5,6 |
-|  |  | Petits fruits, autres, comme baies de sureau, cynorhodons, muroise et kiwis |  | < 5 |
+|  |  | Prunes et pruneaux pour la distillation |  | 70,4 |
+|  |  | Prunes de table et pruneaux de table |  | 24,0 |
+|  | Petits fruits et kiwis | Cassis |  | 92,0 |
+|  |  | Fraises |  | 32,3 |
+|  |  | Framboises |  | 43,3 |
+|  |  | Groseilles à maquereau |  | 91,2 |
+|  |  | Groseilles rouges |  | 90,3 |
+|  |  | Mûres |  | 81,5 |
+|  |  | Myrtilles |  | 6,1 |
+|  |  | Petits fruits, autres, comme baies de sureau, cynorhodons, mûroises et mûres (fruits du mûrier), ainsi que kiwis |  | < 5 |
 |  | Raisins | Raisins de table |  | < 5 |
-|  |  | Raisins pour le vin blanc |  | 71,9 |
-|  |  | Raisins pour le vin rouge |  | 50,5 |
+|  |  | Raisins pour le vin blanc |  | 59,2 |
+|  |  | Raisins pour le vin rouge |  | 40,5 |
 |  |  | Raisins, autres |  | < 5 |
 |  | Bananes | Bananes | x |  |
 |  |  | Bananes plantain | x |  |
@@ -297,28 +312,37 @@ Les produits naturels visés à l’art. 6, qui ne peuvent être produits en Sui
 |  |  | Thé noir | x |  |
 |  | Stimulants, autres | Stimulants, autres |  | < 5 |
 | Épices | Épices | Épices |  | < 5 |
-| Animaux |  | Bovins |  | 72,7 |
-|  |  | Cheval |  | 9,2 |
-|  |  | Chèvre |  | 74,4 |
-|  |  | Mouton |  | 42,0 |
-|  |  | Porc |  | 75,7 |
-|  |  | Veau |  | 97,2 |
-|  | Volailles | Dinde |  | 16,8 |
-|  |  | Poulet de chair et poule pondeuse |  | 59,4 |
+| Animaux |  | Bovins |  | 72,5 |
+|  |  | Cheval |  | 8,8 |
+|  |  | Chèvre |  | 75,7 |
+|  |  | Mouton |  | 41,6 |
+|  |  | Porc |  | 75,2 |
+|  |  | Veau |  | 96,9 |
+|  | Volailles | Dinde |  | 17,7 |
+|  |  | Poulet de chair et poule pondeuse |  | 60,1 |
 |  |  | Volailles, autres, comme canard, oie, pintade |  | < 5 |
-|  | Lapins | Lapin |  | 44,6 |
-|  | Gibier | Gibier |  | 33,7 |
+|  | Lapins | Lapin |  | 48,2 |
+|  | Gibier | Gibier |  | 34,8 |
 |  | Animaux sans les poissons, autres | Animaux sans les poissons, autres |  | < 5 |
-| Œufs |  | Œufs de poule (*Gallus domesticus*) |  | 59,0 |
-|  |  | Œufs, autres, comme d’autruche, de caille, <br>de canard |  | 83,5 |
-| Poissons et animaux aquatiques |  | Poissons d’eau douce |  | 20,7 |
+| Œufs |  | Œufs de poule (*Gallus domes**ticus*) |  | 60,2 |
+|  |  | Œufs, autres, comme d’autruche, de caille, <br>de canard |  | 87,5 |
+| Poissons et animaux aquatiques |  | Poissons d’eau douce |  | 21,7 |
 |  |  | Poissons et animaux <br>aquatiques, autres | x |  |
-| Lait (vache, chèvre, brebis, bufflonne) |  | Lait de vache, chèvre, brebis et bufflonne |  | 86,6 |
+| Lait (vache, chèvre, brebis, bufflonne) |  | Lait de vache, chèvre, brebis et bufflonne |  | 85,1 |
 | Autres |  | Éthanol |  | < 5 |
 |  |  | Maltodextrine |  | < 5 |
-|  |  | Sel de cuisine (excepté le sel marin) |  | 100 |
+|  |  | Sel de cuisine <br>(excepté le sel marin) |  | 100 |
 
 [^1]: RS 232.11
 [^2]: RS 631.0
-[^3]: [RO 2005 5451, 2006 4909,2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
-[^4]: [RO 2005 5451, 2006 4909,2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201 annexe ch. II 2, 2016 277 annexe ch. 5. RO 2017 283 art. 94 al. 3]. Voir actuellement l’O du 16 déc. 2016 (RS 817.02).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^4]: RS 817.02
+[^5]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^6]: RS 817.02
+[^7]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^9]: Introduit par le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^10]: RS 910.1
+[^11]: Abrogé par le ch. I de l’O du 18 mai 2022, avec effet au 1er janv. 2023 (RO 2022 318).
+[^12]: Introduit par le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
+[^13]: Introduit par le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 318).
