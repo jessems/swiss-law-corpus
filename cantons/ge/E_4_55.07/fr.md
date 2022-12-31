@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "E 4 55.07"
 title: "Règlement sur l'exécution des peines sous la forme de la semi-détention"
 lang: "fr"
-version: "2019-04-04"
-source: "https://www.lexfind.ch/tolv/218477/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/233036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32038"
 format: "pdf"
 ---
 
-rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention ...
+rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention (RSD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 avril 2019
+Dernières modifications au 1er janvier 2023
 
 Règlement sur l'exécution des
 peines sous la forme de la semidétention
@@ -27,8 +27,8 @@ du 30 mars 2017
 La Conférence latine des autorités cantonales compétentes en matière d’exécution des peines et des mesures
 (ci-après : la Conférence),
 vu :
-les articles 40, 74, 75, 77b, 96, 372, alinéa 3, 379 et 380 du code pénal suisse, du 21 décembre 1937 (CP) [1];
-l’ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire (O-CP-CPM)[2];
+les articles 40, 74, 75, 77b, 96, 372, alinéa 3, 379 et 380 du code pénal suisse, du 21 décembre 1937 (CP) 1;
+l’ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire (O-CP-CPM)2;
 les articles 1er, 4 et 14 du concordat du 10 avril 2006 sur l’exécution des peines privatives de liberté et des
 mesures concernant les adultes et les jeunes adultes dans les cantons latins (Concordat latin sur la détention
 pénale des adultes);
@@ -60,9 +60,9 @@ Conditions temporelles
 1 La semi-détention est admissible à condition que la peine prononcée ou la durée totale des peines exécutables
 simultanément :
 a) soit inférieure à 12 mois; la détention provisoire ou pour des motifs de sûreté n’est pas prise en compte
-dans le calcul (principe brut)[3], ou
+dans le calcul (principe brut)3, ou
 b) soit supérieure à 12 mois mais que, compte tenu de la détention provisoire ou pour des motifs de sûreté,
-6 mois au maximum doivent être exécutés (principe net)[4].
+6 mois au maximum doivent être exécutés (principe net)4.
 2 Pour les peines avec sursis partiel, la partie ferme est déterminante.
 Art. 4
 Solde de peines
@@ -75,7 +75,7 @@ Art. 5
 Conditions personnelles
 Source SILGENEVE PUBLIC, 1
 
-rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention ...
+rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention (RSD)
 Les conditions suivantes doivent être remplies pour bénéficier de la semi-détention :
 a) une demande de la personne condamnée;
 b) pas de crainte qu’elle ne s’enfuie;
@@ -100,8 +100,11 @@ prévus à l'article 11 du présent règlement;
 b) impartit à la personne condamnée un délai pour le dépôt d’une demande relative à cette forme particulière
 d’exécution;
 c) examine la demande de la personne condamnée et les pièces jointes;
-d) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de l’exécution, ainsi que les conditions
-auxquelles elle est soumise.
+d) contacte, si nécessaire, toutes les autorités compétentes, notamment en matière de droit des étrangers,
+en vue de s’assurer de la compatibilité de cette forme d’exécution avec la situation personnelle de la
+personne condamnée;(2)
+e) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de l’exécution, ainsi que les conditions
+auxquelles elle est soumise.(2)
 Art. 7
 Documents à remettre
 1 La personne condamnée doit notamment remettre les documents suivants :
@@ -139,15 +142,12 @@ b) repas;
 c) achats, visites médicales, démarches administratives;
 d) participation à des thérapies individuelles ou de groupe à l’extérieur.
 4 La personne condamnée doit passer au moins 1 jour par semaine dans l'établissement d'exécution.
-Art. 10
-
-Obligations de la personne condamnée
-
 Source SILGENEVE PUBLIC, 2
 
-rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention ...
+rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention (RSD)
+Art. 10
+Obligations de la personne condamnée
 1 Si la personne condamnée constate qu’elle ne pourra pas respecter les conditions fixées, elle doit en faire
-
 part sans délai à l’autorité compétente.
 2 Par ailleurs, elle informe immédiatement l’autorité compétente de toute perte d’emploi, de possibilité de
 formation ou d’une autre occupation, ainsi que de toute modification dans sa situation personnelle.
@@ -169,12 +169,12 @@ applicable par analogie.
 
 Chapitre V
 
-Changement des conditions d’admission après octroi de
-l’autorisation ou pendant l’exécution
+Changement des conditions d’admission après octroi de l’autorisation
+ou pendant l’exécution
 
 Art. 13
 Extinction de conditions
-1 Si la personne condamnée ne remplit plus les conditions fixées aux articles 3 et 4, il est mis fin à la semidétention.
+1 Si la personne condamnée ne remplit plus les conditions fixées aux articles 3, 4 et 5, il est mis fin à la semidétention.(2)
 2 La personne condamnée continue de purger sa peine dans un établissement pénitentiaire ouvert ou fermé.
 3 Si la personne condamnée perd son travail, sa formation ou son activité, entièrement ou en partie, sans faute
 de sa part, l’autorité compétente peut ne pas interrompre la semi-détention à condition que la personne
@@ -210,14 +210,12 @@ provisoirement le régime de la semi-détention.
 peut être transféré dans un autre établissement.
 3 La direction de l'établissement en informe sans délai l'autorité dont le condamné dépend, laquelle doit statuer
 dans un délai maximal de 10 jours.
-Art. 17
-
-Enquête pénale
 Source SILGENEVE PUBLIC, 3
 
-rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention ...
+rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention (RSD)
+Art. 17
+Enquête pénale
 1 Si une enquête pénale est ouverte à l'encontre de la personne condamnée, l'exécution de la semi-détention
-
 peut être suspendue ou révoquée. La décision est prise par l’autorité de placement.
 2 En cas d’urgence, la décision peut être prise par la direction de l’établissement qui en informe sans délai
 l’autorité de placement qui doit statuer dans un délai maximal de 10 jours.
@@ -285,16 +283,17 @@ Libération conditionnelle
 Sous réserve de l’article 43, alinéa 3, CP, les règles de la libération conditionnelle (art. 86ss CP) s’appliquent.
 
 Chapitre XI
+Art. 25
 
 Dispositions finales
 
-Art. 25
 Cantons non concordataires
-1 Selon les circonstances particulières (notamment motifs de prise en charge, de sécurité, de discipline, de
-proximité du domicile ou du lieu du travail ou d’effectif des personnes détenues) et pour autant que les
 Source SILGENEVE PUBLIC, 4
 
-rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention ...
+rsGE E 4 55.07: Règlement sur l'exécution des peines sous la forme de la semi-détention (RSD)
+1 Selon les circonstances particulières (notamment motifs de prise en charge, de sécurité, de discipline, de
+
+proximité du domicile ou du lieu du travail ou d’effectif des personnes détenues) et pour autant que les
 dispositions prises ne soient ni contraires au concordat ni en défaveur d'un canton ou d'un établissement, des
 placements peuvent être effectués ou acceptés dans des établissements de cantons non concordataires.
 2 Est réservée la délégation de compétence à une autorité d’un autre canton.
@@ -308,9 +307,6 @@ réglementations cantonales relatives à la semi-détention.
 4 Il est également applicable aux peines qui ont été prononcées avant son entrée en vigueur, mais dont
 l'exécution n'a pas encore débuté.
 5 Il est publié sur le site Internet de la Conférence et par chaque canton selon la procédure qui lui est propre.
-
-RSG
-
 Le Secrétaire général :
 
 La Présidente :
@@ -320,12 +316,27 @@ Blaise Péquignot
 Béatrice Métraux
 Conseillère d’Etat
 
+1
+
+RS 311.0.
+RS 311.01.
+3
+Le principe brut signifie que l’examen des conditions temporelles se fonde sur la
+durée de la peine prononcée, sans imputation de la détention déjà effectuée.
+4
+Le principe net signifie que l’examen des conditions temporelles se fonde sur la
+durée de la peine prononcée, avec imputation de la détention déjà effectuée.
+2
+
+RSG
+
 Intitulé
 
-E 4 55.07 R sur l'exécution des peines sous la
-forme de la semi-détention
-Modification :
+E 4 55.07 R sur l'exécution des peines
+sous la forme de la semidétention
+Modifications :
 1. n.t. : 5/d
+2. n. : (d. : 6/d >> 6/e) 6/d; n.t. : 13/1
 
 Date
 d'adoption
@@ -338,19 +349,9 @@ vigueur
 01.01.2018
 
 04.04.2019
+03.11.2022
 
 04.04.2019
-
-[1]
-
-RS 311.0.
-RS 311.01.
-Le principe brut signifie que l’examen des conditions temporelles se fonde sur la durée de la peine prononcée, sans imputation de la détention déjà
-effectuée.
-[4]
-Le principe net signifie que l’examen des conditions temporelles se fonde sur la durée de la peine prononcée, avec imputation de la détention déjà
-effectuée.
-[2]
-[3]
+01.01.2023
 
 Source SILGENEVE PUBLIC, 5
