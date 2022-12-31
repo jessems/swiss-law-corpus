@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinance of 27 November 2009 on Value Added Tax (Value Added Tax Ordinance, VAT Ordinance)"
 short: "VAT Ordinance"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-en-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20230101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Value Added Tax
 
 (Value Added Tax Ordinance, VAT Ordinance)
 
-of 27 November 2009 (Status as of 1 July 2022)
+of 27 November 2009 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -1748,9 +1748,9 @@ Where goods supplied from abroad onto Swiss territory are exempt from import tax
 [^21]: SR 616.1
 [^22]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 [^23]: Inserted by No I of the O of 30 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3839).
-[^24]: Inserted by No II of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 till 31 Dec. 2022 (AS 2021 891).
+[^24]: Inserted by No II of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 till 31 Dec. 2022, extended to 30 June 2024 (AS 2021 891; 2022 838).
 [^25]: SR 818.101.24
-[^26]: Inserted by No II of the O of 27 Jan. 2021 (AS 2021 53). Amended by No II of the O of 3 Dec. 2021, in force from 1 Jan. 2022 until 31 Dec. 2022 (AS 2021 825).
+[^26]: Inserted by No II of the O of 27 Jan. 2021 (AS 2021 53). Amended by No II of the O of 3 Dec. 2021, in force from 1 Jan. 2022 until 31 Dec. 2022, extended to 31 Dec. 2023 (AS 2021 825; 2022 835 No II).
 [^27]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6307).
 [^28]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6307).
 [^29]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
