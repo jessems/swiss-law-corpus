@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215414/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Mai 2022)
+Vom 5. Dezember 2012 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die §§ 1
@@ -99,7 +99,8 @@ Kostenstellen und Kostenträger
 2 Kostenträger sind die Leistungen und Vorhaben des Aufgabenbereichs.
 § 8
 Kostenstufen
-1 Die Kosten sind gemäss den nachfolgenden 4 Stufen auszuweisen:
+1
+Die Kosten sind gemäss den nachfolgenden 4 Stufen auszuweisen:
 a)
 Kostenstufe 1: sämtliche der Leistung oder dem Vorhaben direkt zugewiesene
 Primärkosten und -erlöse (ohne bilanzielle Abschreibungen Verwaltungsvermögen),
@@ -130,7 +131,8 @@ Aufgabenbereichs innerhalb derselben Steuergrösse vorgenommen.
 Grundsätze
 1 Die zuständige Instanz führt das Rechnungswesen in ihren Aufgabenbereichen. Sie
 bestimmt die zentrale Stelle für das Rechnungswesen.
-2 Das Büro des Grossen Rats, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz können ihre Aufgaben im Zusammenhang mit dem
+2
+Das Büro des Grossen Rats, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz können ihre Aufgaben im Zusammenhang mit dem
 Rechnungswesen einem Departement oder der Staatskanzlei übertragen.
 3 Das DFR ist verantwortlich für die Aufsicht über die fachliche Führung sowie die
 Weiterentwicklung des kantonalen Rechnungswesens inklusive der dazugehörigen
@@ -193,10 +195,6 @@ Fr. 5 Mio. dem Regierungsrat vorgelegt. *
 5 Die bei Vergaben und Ausgaben abzuschliessenden Verträge werden von den für
 die Vergabe beziehungsweise die Ausgabe zuständigen Stellen unterzeichnet. Die
 Verträge sind von mindestens zwei Personen zu unterschreiben. *
-
-5
-
-612.311
 § 14
 Anweisungen
 1 Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
@@ -205,6 +203,10 @@ eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
 a) * …
 b) * …
 c) * …
+
+5
+
+612.311
 d) * …
 e) * …
 f) * Vollständigkeit und Korrektheit der Kontierung, des Buchungstextes und des
@@ -238,6 +240,11 @@ der Anweisung, muss von mindestens zwei Personen durchgeführt werden. Die Freig
 Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
 2007 1) in den Ausstand treten müsste, ist nicht zur Belegprüfung oder Anweisung berechtigt. *
 
+3. Steuerung
+§ 15
+Entwicklungsleitbild
+1 Die Staatskanzlei erarbeitet in Zusammenarbeit mit den Departementen das Entwicklungsleitbild und unterbreitet es dem Regierungsrat. Sie erarbeitet durch ein Umfeldmonitoring die Grundlagen für die langfristige Planung.
+
 1)
 
 6
@@ -245,11 +252,8 @@ Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
 SAR 271.200
 
 612.311
-3. Steuerung
-§ 15
-Entwicklungsleitbild
-1 Die Staatskanzlei erarbeitet in Zusammenarbeit mit den Departementen das Entwicklungsleitbild und unterbreitet es dem Regierungsrat. Sie erarbeitet durch ein Umfeldmonitoring die Grundlagen für die langfristige Planung.
 2 Sie unterstützt die Departemente bei der Umsetzung des Entwicklungsleitbilds in
+
 den übrigen Planungsinstrumenten.
 § 16
 Vollzug der Aufgabenbereiche des Regierungsrats
@@ -270,9 +274,6 @@ Budgetübertragungen
 3 Sämtliche Übertragungen sind im Anhang zum Jahresbericht des Regierungsrats
 auszuweisen.
 
-7
-
-612.311
 4. Verpflichtungskredit
 § 19
 Anpassung von Verpflichtungskrediten
@@ -280,6 +281,10 @@ Anpassung von Verpflichtungskrediten
 mit einer Preisstandsklausel zu beantragen. Die Berechnung der Teuerung erfolgt
 nach der Staffelmethode. Hierzu wird der Restkredit jährlich um die im Vorjahr aufgelaufene Teuerung angepasst.
 2 In Ausnahmefällen können nach Rücksprache mit dem DFR auch andere Anpassungsklauseln für Verpflichtungskredite beantragt werden.
+
+7
+
+612.311
 § 20
 Mehrfachzuständigkeiten
 1 Ein Verpflichtungskredit für ein Vorhaben, an dem mehrere Aufgabenbereiche beteiligt respektive davon betroffen sind, wird in der Regel im Aufgabenbereich mit dem
@@ -287,8 +292,7 @@ primären Bedürfnis geführt.
 2 Erfordert die Umsetzung eines Vorhabens eine Aufteilung des Verpflichtungskredits
 auf mehrere Aufgabenbereiche, ist dies in der Kreditvorlage aufzuzeigen. Die Zuständigkeiten der an einem Verpflichtungskredit beteiligten Aufgabenbereiche oder Instanzen sind schriftlich festzulegen und dem DFR zur Kenntnis zu bringen.
 3 Im Aufgabenbereich Immobilien stellt das Bedürfnisdepartement in der Regel Antrag für einen Verpflichtungskredit.
-4
-Verpflichtungskredite im Bereich Hochbau werden im Aufgabenbereich Immobilien
+4 Verpflichtungskredite im Bereich Hochbau werden im Aufgabenbereich Immobilien
 geführt. Davon ausgenommen sind Hochbauten im Aufgabenbereich Verkehrsinfrastruktur.
 § 21
 Führung von Verpflichtungskrediten
@@ -304,13 +308,7 @@ Rahmen der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
 geplante Aufnahme von langfristigen Finanzverbindlichkeiten zur Genehmigung. Dabei sind die Beschlüsse des Grossen Rats zur Höherverschuldung zu berücksichtigen.
 Gestützt darauf sowie auf die Weisung über die Tresorerie entscheidet das DFR über
 die Aufnahme von langfristigen Finanzverbindlichkeiten.
-
-8
-
-612.311
-4 Das DFR entscheidet über die Beschaffung von kurzfristigen Finanzverbindlichkei-
-
-ten im Rahmen der Liquiditätsplanung aufgrund der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
+4 Das DFR entscheidet über die Beschaffung von kurzfristigen Finanzverbindlichkeiten im Rahmen der Liquiditätsplanung aufgrund der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
 § 23
 Wertpapiere, Darlehen und Beteiligungen
 1 Die zuständigen Instanzen sorgen dafür, dass die ihnen anvertrauten Wertpapiere,
@@ -318,6 +316,10 @@ Depositen und Kautionen entsprechend den damit verbundenen Auflagen verwaltet
 werden.
 2 Darlehensverträge, Schuldbriefe und Beteiligungspapiere müssen dem DFR zur
 Aufbewahrung übergeben werden.
+
+8
+
+612.311
 § 24
 Guthaben
 1 Die zuständigen Instanzen stellen die rechtzeitige Rechnungsstellung und die Überwachung der in Rechnung gestellten Forderungen sicher. Besondere Regelungen bleiben vorbehalten.
@@ -338,10 +340,17 @@ Prozesse und Vergleiche bei strittigen Vermögensinteressen
 1 Die zuständigen Instanzen dürfen bis zu einem Streitwert von Fr. 250'000.– Prozesse
 führen und im Rahmen der bewilligten finanziellen Mittel Vergleiche abschliessen;
 sie können diese Kompetenz delegieren.
-2 In allen übrigen Fällen entscheidet die beauftragte Instanz.
+2
+In allen übrigen Fällen entscheidet die beauftragte Instanz.
 § 26
 Inventare
 1 Inventare geben Auskunft über Vermögenswerte mit einer mehrjährigen Nutzungsdauer und über mehrjährige Vertragsverhältnisse.
+2 Inventarisiert werden Vermögenswerte mit einem Anschaffungswert von über
+Fr. 5'000.– und Vertragsverhältnisse mit einem jährlichen Volumen von über
+Fr. 5'000.–.
+3 Die Inventur mit der Bestandesaufnahme ist mindestens einmal jährlich durchzuführen.
+4 Der Regierungsrat erlässt Weisungen zur Inventarführung und Bilanzierung von
+Vorräten.
 
 1)
 
@@ -350,15 +359,6 @@ SAR 271.200
 9
 
 612.311
-2 Inventarisiert
-
-werden Vermögenswerte mit einem Anschaffungswert von über
-Fr. 5'000.– und Vertragsverhältnisse mit einem jährlichen Volumen von über
-Fr. 5'000.–.
-3 Die Inventur mit der Bestandesaufnahme ist mindestens einmal jährlich durchzuführen.
-4 Der Regierungsrat erlässt Weisungen zur Inventarführung und Bilanzierung von
-Vorräten.
-
 6. Spezialfinanzierungen, Fonds, Legate, Stiftungen
 § 27
 Grundsätze
@@ -387,14 +387,14 @@ der Wert der Zuwendung Fr. 250'000.– übersteigt.
 Verwaltung und Verfügungskompetenzen von Fonds, Legaten, Stiftungen
 1 Die Führung von Fonds, Legaten und Stiftungen gemäss § 32 DAF erfolgt durch die
 dafür zuständigen Instanzen.
-10
-
-612.311
 2 Der Verwendungszweck und die Verfügungskompetenz betreffend die einzelnen
-
 Fonds und Legate sind in Anhang 4 geregelt. *
 3 Die Vermögen der Fonds, Legate und Stiftungen werden in der Regel zentral durch
 das DFR verwaltet.
+
+10
+
+612.311
 § 31
 Verhältnis zum Finanzausgleich der Gemeinden
 1 Bei Investitionsbeiträgen an Gemeinden, welche die Voraussetzungen für Finanzausgleichsbeiträge erfüllen, ist das Departement Volkswirtschaft und Inneres (DVI)
@@ -428,16 +428,14 @@ Mitberichtsverfahren
 1 Die Departemente und die Staatskanzlei führen bei Geschäften mit Auswirkungen
 auf den Staatshaushalt vor der Beschlussfassung durch den Regierungsrat mit dem
 DFR das Mitberichtsverfahren durch.
+2 Bei Geschäften betreffend die Kompetenzsumme des Regierungsrats ist das Mitberichtsverfahren mit der Staatskanzlei durchzuführen.
+3…*
 
 11
 
 612.311
-2 Bei Geschäften betreffend die Kompetenzsumme des Regierungsrats ist das Mitbe-
-
-richtsverfahren mit der Staatskanzlei durchzuführen.
-3 Bei Geschäften, mit denen Beiträge aus dem Swisslos-Fonds von insgesamt über
-Fr. 20'000.– beantragt werden, wird das Mitberichtsverfahren mit dem DFR durchgeführt.
 4 Bei Geschäften von strategischer Bedeutung ist das Mitberichtsverfahren auch mit
+
 der Staatskanzlei durchzuführen; diese überprüft die Übereinstimmung des Geschäfts
 mit den verabschiedeten Planungsgrundlagen (Entwicklungsleitbild, Aufgaben- und
 Finanzplan sowie Planungsberichte).
@@ -473,14 +471,15 @@ d)
 Technische Freigabe von Sach- und Finanzdaten auf Meldung der zuständigen
 Instanzen hin.
 
-12
-
-612.311
 8. Übergangs- und Schlussbestimmungen
 § 36
 Übergangsbestimmung
 1 Die Bestimmungen zu den Verpflichtungskrediten des neuen Rechts über die wirkungsorientierte Steuerung von Aufgaben und Finanzen gelten für die Planung ab
 1. August 2013 und für die Beschlussfassung der Kredite ab 1. Januar 2014.
+
+12
+
+612.311
 § 37
 Inkrafttreten
 1 Diese Verordnung tritt am 1. August 2013 in Kraft.
@@ -496,8 +495,8 @@ GRÜNENFELDER
 13
 
 612.311
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 03.07.2013
 02.07.2014
 
@@ -828,25 +827,45 @@ AGS Fundstelle
 2021/18-19
 
 612.311
-Beschluss
+Beschlussdatum
 10.11.2021
+22.12.2021
 02.03.2022
+16.11.2022
+16.11.2022
+16.11.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
 01.05.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Anhang 04
+§ 33 Abs. 3
+Anhang 04
+Anhang 02
+Anhang 03
 Anhang 04
 
 Änderung
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2021/18-19
+2022/18-01
 2022/10-08
+2022/18-16
+2022/18-16
+2022/18-16
 
 15
 
@@ -890,6 +909,7 @@ Element
 § 32 Abs. 3, lit. a)
 § 32 Abs. 3, lit. b)
 § 32 Abs. 3, lit. c)
+§ 33 Abs. 3
 § 35 Abs. 1
 § 35 Abs. 2
 § 35 Abs. 3
@@ -898,7 +918,7 @@ Anhang 01
 Anhang 01
 Anhang 02
 
-Beschluss
+Beschlussdatum
 22.04.2020
 22.04.2020
 12.06.2019
@@ -936,6 +956,7 @@ Beschluss
 06.11.2019
 06.11.2019
 06.11.2019
+22.12.2021
 06.11.2019
 06.11.2019
 06.11.2019
@@ -982,6 +1003,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2020
@@ -995,6 +1017,7 @@ Anhang 02
 Anhang 02
 Anhang 02
 Anhang 02
+Anhang 02
 Anhang 03
 Anhang 03
 Anhang 03
@@ -1007,14 +1030,13 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
-Anhang 03
-Anhang 04
 
 22.06.2016
 28.06.2017
 06.11.2019
 22.04.2020
 10.11.2021
+16.11.2022
 02.07.2014
 17.12.2014
 03.08.2015
@@ -1027,14 +1049,13 @@ Anhang 04
 06.11.2019
 22.04.2020
 11.11.2020
-10.11.2021
-04.11.2020
 
 01.01.2017
 01.01.2018
 01.01.2020
 01.07.2020
 01.01.2022
+01.01.2023
 01.01.2015
 01.01.2015
 01.01.2016
@@ -1047,8 +1068,6 @@ Anhang 04
 01.01.2020
 01.07.2020
 01.01.2021
-01.01.2022
-01.12.2020
 
 16
 
@@ -1090,6 +1109,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -1115,7 +1135,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
 
 AGS Fundstelle
 2020/9-06
@@ -1155,6 +1174,7 @@ AGS Fundstelle
 2020/1-07
 2020/1-07
 2020/1-07
+2022/18-01
 2020/1-07
 2020/1-07
 2020/1-07
@@ -1167,6 +1187,7 @@ AGS Fundstelle
 2020/1-07
 2020/9-06
 2021/18-19
+2022/18-16
 2014/5-04
 2015/1-05
 2015/6-11
@@ -1179,29 +1200,47 @@ AGS Fundstelle
 2020/1-07
 2020/9-06
 2020/15-21
-2021/18-19
-2020/15-18
 
 612.311
 Element
+Anhang 03
+Anhang 03
+Anhang 04
+Anhang 04
 Anhang 04
 Anhang 04
 
-Beschluss
+Beschlussdatum
+10.11.2021
+16.11.2022
+04.11.2020
 10.11.2021
 02.03.2022
+16.11.2022
 
 Inkrafttreten
 01.01.2022
+01.01.2023
+01.12.2020
+01.01.2022
 01.05.2022
+01.01.2023
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2021/18-19
+2022/18-16
+2020/15-18
+2021/18-19
 2022/10-08
+2022/18-16
 
 17
 
@@ -1475,7 +1514,7 @@ Abteilung Wald
 2
 
 612.311
-Anhang 2 1 (Stand 1. Januar 2022)
+Anhang 2 1 (Stand 1. Januar 2023)
 Kontenrahmen für Bilanz, Erfolgs- und Investitionsrechnung
 (§ 2 Abs. 1 VAF)
 
@@ -1637,6 +1676,7 @@ Entgelte
 429 Übrige Entgelte
 Übrige Erträge
 430 Übrige betriebliche Erträge
+432 Bestandesveränderungen
 439 Übriger Ertrag
 Finanzertrag
 440 Zinsertrag
@@ -1783,7 +1823,7 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2022)
+Anhang 3 1 (Stand 1. Januar 2023)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
 Leistungsbezüger
 
@@ -1812,6 +1852,16 @@ DFR;
 Informatik Aargau
 
 Projektstellen SmartAargau
+
+DVI;
+Kantonspolizei
+
+DFR;
+Informatik Aargau
+
+Basis IT-Leistungen für
+Nutzung IT-Infrastruktur durch
+Gemeindepolizeien
 
 DVI;
 DVI;
@@ -1844,7 +1894,8 @@ DGS;
 Sozialdienst
 
 Case Management Integration
-und Elternberatung
+Folgemassnahmen und
+Elternberatung
 
 DVI;
 Amt für Migration
@@ -1855,7 +1906,8 @@ Berufsbildung und
 Mittelschulen
 
 Integrationskurs
-Grundkompetenzen 1
+Grundkompetenzen und
+Brückenangebote
 
 DVI;
 AWA
@@ -1873,15 +1925,6 @@ Informatik Aargau
 
 Netzwerk KOMKA, Telefoninfrastruktur, Fernzugriffe
 
-DVI;
-AWA
-
-DFR;
-Immobilien Aargau
-
-Raumaufwand im Bereich der
-Umsetzung des Arbeitslosenversicherungsgesetz
-
 Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
 
@@ -1894,10 +1937,22 @@ Leistungsbezüger
 Leistungserbringer Leistung
 
 DVI;
+AWA
+
+DFR;
+Immobilien Aargau
+
+Raumaufwand im Bereich der
+Umsetzung des Arbeitslosenversicherungsgesetz
+
+DVI;
 Strassenverkehrsamt
 
 BVU;
 Tiefbau
+
+Verrechnung Nettoertrag der
+Verkehrssteuern an Strassenrechnung
 
 BKS;
 Berufsbildung und
@@ -1952,14 +2007,6 @@ Finanzen
 DFR;
 Finanzen
 
-Zuweisung in Spezialfinanzierung Sonderlasten
-
-DFR;
-Finanzen
-
-DFR;
-Finanzen
-
 Verrechnung Zinsaufwand an
 Sonderlasten
 
@@ -2005,11 +2052,9 @@ DFR;
 Steueramt
 
 DVI;
-Finanzausgleich mit
-den Gemeinden
-
 Verrechnung Steuerzuschlag
-Finanzausgleich juristische
+Finanzausgleich mit Finanzausgleich juristische
+den Gemeinden
 Personen
 
 DGS;
@@ -2018,13 +2063,10 @@ Sozialdienst
 DGS;
 Asylwesen
 
-Verrechnung öffentliche Sozialhilfe (OSH) an anerkannte
-Flüchtlinge (Ausweis B)
-
 2
 
-Verrechnung Nettoertrag der
-Verkehrssteuern an Strassenrechnung
+Verrechnung öffentliche Sozialhilfe (OSH) an anerkannte
+Flüchtlinge (Ausweis B)
 
 612.311
 
@@ -2040,17 +2082,6 @@ Kantonspolizei
 
 Kantonale Notrufzentrale
 (KNZ)
-
-BVU;
-Energie
-
-DFR;
-Finanzen
-
-Nettoertrag aus Stromhandel
-Kraftwerk RhyburgSchwörstadt zu Gunsten
-Spezialfinanzierung
-Sonderlasten
 
 BVU;
 Landschaft und
@@ -2155,13 +2186,6 @@ Pauschalabgeltung aus
 Spezialfinanzierung öVInfrastruktur für Unterhalt
 Busspuren und Haltestellen
 sowie Investitionen Haltestellen Kantonsstrassen
-3
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 BVU;
 Verkehr
@@ -2171,6 +2195,14 @@ Verkehr
 
 Einlage aus allgemeinen
 Staatsmitteln z. G. Spezialfinanzierung öV-Infrastruktur
+
+3
+
+612.311
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 BVU;
 Verkehr
@@ -2203,11 +2235,13 @@ Verrechnung Anklagegebühr
 4
 
 612.311
-Anhang 4 1 (Stand 1. Mai 2022)
+Anhang 4 1 (Stand 1. Januar 2023)
 Verwendungszweck und Verfügungskompetenz Fonds und Legate (§ 30 Abs. 2)
 Aufgabenbereich 315 Sonderschulung, Heime und Werkstätte
 Bezeichnung
 Behindertenfonds
+
+1
 
 Verwendungszweck
 Unterstützung und Förderung, für die keine
@@ -2225,7 +2259,7 @@ Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Sonderschulung,
 Heime und Werkstätten.
 
-1 Anhang 4 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311).
+Anhang 4 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311).
 
 1
 
@@ -2291,8 +2325,8 @@ Aarau Fonds Pfiffner
 Aeppli
 
 Alte Kantonsschule
-Aarau Fonds Robert
-Roth
+Aarau Fonds Eduard
+Oehler
 
 Verwendungszweck
 Finanzierung der unterrichtsbezogenen,
@@ -2300,6 +2334,15 @@ fachspezifischen, pädagogischen und
 didaktischen Weiterbildung der
 Lehrpersonen der Alten Kantonsschule
 Aarau.
+Finanzierung von wünschbaren
+Anschaffungen für die Schule und für
+Schulprojekte ausserhalb des staatlichen
+Budgets
+
+Alte Kantonsschule
+Aarau Fonds Robert
+Roth
+
 Finanzierung von nicht gedeckten
 Ausbildungskosten sowie Kosten von
 Schulprojekten für Schülerinnen und
@@ -2318,13 +2361,6 @@ Kunstarchivfonds
 
 Finanzielle Förderung der Kunstbetrachtung
 an der Alten Kantonsschule Aarau.
-
-Alte Kantonsschule
-Aarau Orgelfonds
-
-Finanzierung Anschaffung, Unterhalt und
-Stimmung von Orgeln und Cembali an der
-Alten Kantonsschule Aarau.
 
 Verfügungskompetenz
 Bis Fr. 100'000.– im Einzelfall die
@@ -2347,10 +2383,8 @@ Schulleitung, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Berufsbildung und
 Mittelschulen.
-Bis Fr 100'000.– im Einzelfall der Rektor
-zusammen mit Prorektor oder Leitung
-Schulverwaltung auf Antrag Fachschaft
-Schulmusik. In allen anderen Fällen das
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Berufsbildung und
 Mittelschulen.
@@ -2360,9 +2394,16 @@ Mittelschulen.
 612.311
 Bezeichnung
 Alte Kantonsschule
-Aarau Reisefonds
+Aarau Orgelfonds
 
 Verwendungszweck
+Finanzierung Anschaffung, Unterhalt und
+Stimmung von Orgeln und Cembali an der
+Alten Kantonsschule Aarau.
+
+Alte Kantonsschule
+Aarau Reisefonds
+
 Finanzierung von Schulreisen,
 Veranstaltungen, Klassenlagern, Skilagern
 sowie Exkursionen.
@@ -2386,12 +2427,6 @@ Finanzierung von ausserordentlichen
 Weiterbildungen der Lehrpersonen, von
 ausserordentlichen Anschaffungen von
 Lehr- und Demonstrationsmaterial sowie
-von Fachexkursionen
-Finanzierung von kulturellen Anlässen,
-Ankäufen von Kunstwerken sowie Reisen
-mit kultureller Zielsetzung, wie Theater,
-Kunstausstellungen, historisch-geografische
-Exkursionen von Angehörigen der Schule.
 
 Alte Kantonsschule
 Aarau
@@ -2402,13 +2437,17 @@ Kantonsschule Baden
 Jubiläumsabgabe
 Aargauische
 Kantonalbank
-Kantonsschule
-Wettingen Kultur- und
-Reisefonds
 
 4
 
 Verfügungskompetenz
+Bis Fr 100'000.– im Einzelfall der Rektor
+zusammen mit Prorektor oder Leitung
+Schulverwaltung auf Antrag Fachschaft
+Schulmusik. In allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
 Bis Fr. 100'000.– im Einzelfall die
 Schulleitung, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
@@ -2428,54 +2467,42 @@ Bis Fr. 100'000.– im Einzelfall die
 Schulleitung, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Berufsbildung und
-Mittelschulen.
-Bis Fr. 100'000.– im Einzelfall die
-Schulleitung, in allen anderen Fällen das
-Departement Bildung, Kultur und Sport auf
-Antrag der Abteilung Berufsbildung und
-Mittelschulen.
 
 612.311
 Bezeichnung
-Kantonsschule
-Wettingen
-Stipendienfonds
-
-Kantonsschule
-Wohlen Fonds
-Dreyfuss
-
-Kantonsschule
-Wohlen Reisefonds
-
-Neue Kantonsschule
-Aarau Reisefonds
 
 Verwendungszweck
+von Fachexkursionen
+
+Verfügungskompetenz
+Mittelschulen.
+
+Kantonsschule
+Wettingen Kultur- und
+Reisefonds
+
+Finanzierung von kulturellen Anlässen,
+Ankäufen von Kunstwerken sowie Reisen
+mit kultureller Zielsetzung, wie Theater,
+Kunstausstellungen, historisch-geografische
+Exkursionen von Angehörigen der Schule.
 Finanzierung von Stipendien und von
 Unterstützungsbeiträgen an Schülerinnen
 und Schüler sowie ausserordentlichen
 Anschaffungen von Lehr- und
 Demonstrationsmaterial.
-Finanzielle Unterstützung von finanziell
-schwachen Schülern bei obligatorischen
-Ausflügen, Lagern etc. sowie bei
-zweckgebundenen Projekten.
 Finanzierung von kulturellen Anlässen und
 Projekten, von Lagern und Exkursionen mit
 kultureller Zielsetzung sowie von
 Unterstützungsbeiträgen an finanziell
 bedürftige Schülerinnen und Schüler für
 Lager und Exkursionen.
-Finanzierung von Schulreisen,
-Veranstaltungen, Klassenlagern, Skilagern,
-Exkursionen sowie von
-Unterstützungsbeiträgen an finanziell
-bedürftige Schülerinnen und Schüler für
-Schulreisen, Klassenlager, Skilager und
-Exkursionen.
 
-Verfügungskompetenz
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
 Bis Fr. 10'000.– im Einzelfall, insgesamt
 höchstens Fr. 20'000.– pro Jahr, die
 Schulleitung, in allen anderen Fällen das
@@ -2486,16 +2513,13 @@ Schulleitung, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Berufsbildung und
 Mittelschulen.
-Bis Fr. 100'000.– im Einzelfall die
-Schulleitung, in allen anderen Fällen das
-Departement Bildung, Kultur und Sport auf
-Antrag der Abteilung Berufsbildung und
-Mittelschulen.
-Bis Fr. 100'000.– im Einzelfall die
-Schulleitung, in allen anderen Fällen das
-Departement Bildung, Kultur und Sport auf
-Antrag der Abteilung Berufsbildung und
-Mittelschulen.
+
+Kantonsschule
+Wettingen
+Stipendienfonds
+
+Kantonsschule
+Wohlen Reisefonds
 
 5
 
