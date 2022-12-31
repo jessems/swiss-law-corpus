@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "312.01"
 title: "LOI d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/221575/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21370"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 13.10.2022
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 01.01.2023
 
 LOI
 d'introduction du Code de procédure pénale suisse
@@ -401,49 +401,53 @@ entend au préalable les personnes visées par la demande de levée d'immunité.
 Art. 18
 
 Crimes ou délits commis par un membre des autorités exécutives ou judiciaires
-(art. 7 CPP)
+(art. 7 CPP) 6
 
-1 L'ouverture d'une poursuite pénale contre un membre du Conseil d'Etat, un juge cantonal ou le
+1 L'ouverture d'une poursuite pénale pour des crimes ou des délits commis dans l'exercice direct des
 
-procureur général, pour des crimes ou des délits commis dans l'exercice direct de ses fonctions, est
-subordonnée à l'autorisation du Bureau du Grand Conseil.
-2 Le bureau décide souverainement de l'ouverture de la poursuite pénale sur le vu du dossier, des
+fonctions, est subordonnée à l'autorisation du Bureau du Grand Conseil pour un membre du Conseil
+d'Etat, et à celle du Conseil de la magistrature pour un juge cantonal, le Procureur général ou un
+Procureur général adjoint.
 
-mémoires de chaque partie et d'un préavis du procureur général ou du procureur extraordinaire.
+2 Le bureau, respectivement le Conseil de la magistrature, décide souverainement de l'ouverture de la
 
-3 Le Conseil d'Etat est compétent pour autoriser l'ouverture d'une poursuite pénale à l'encontre des
-
-autres magistrats du Ministère public, pour des crimes ou délits commis dans l'exercice direct de leurs
-fonctions.
+poursuite pénale au vu du dossier, des mémoires de chaque partie et d'un préavis du Procureur général
+ou du procureur extraordinaire.
 
 5
+6
 
 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
 
 6
 
-4 En cas de poursuite pénale ouverte à l'encontre du procureur général pour une infraction qu'il est
+3 Le Collège des procureurs est compétent pour autoriser l'ouverture d'une poursuite pénale à
 
-soupçonné d'avoir commise dans l'exercice de ses fonctions, le Bureau du Grand Conseil nomme un
-procureur extraordinaire. Pour les autres magistrats du Ministère public, le procureur extraordinaire est
-nommé par le Conseil d'Etat.
+l'encontre des autres magistrats du Ministère public, pour des crimes ou délits commis dans l'exercice
+direct de leurs fonctions.
+4 En cas de poursuite pénale ouverte à l'encontre du Procureur général ou d'un Procureur général
+
+adjoint pour une infraction qu'il est soupçonné d'avoir commise dans l'exercice de ses fonctions, le
+Bureau du Grand Conseil nomme un procureur extraordinaire. Pour les autres magistrats du Ministère
+public, le procureur extraordinaire est nommé par le Collège des procureurs.
 5 Le Ministère public peut prendre les mesures conservatoires nécessaires sans attendre la décision du
 
-Bureau du Grand Conseil ou du Conseil d'Etat.
+Bureau du Grand Conseil , du Conseil de la magistrature ou du Collège des procureurs.
 
 Art. 19
 
-Droits et devoirs de communication (art. 75, al. 4 CPP)
+Droits et devoirs de communication (art. 75, al. 4 CPP) 6
 
 1 Les autorités pénales ne peuvent communiquer à d'autres autorités fédérales ou cantonales, à
 
 l'exclusion des autorités de poursuite pénale, des informations sur les procédures pénales qu'elles
 conduisent que si l'intérêt public à ce que ces informations soient communiquées l'emporte sur l'intérêt
 des parties à voir leurs droits de la personnalité respectés.
-2 Le Ministère public avise le président du Tribunal cantonal de toute enquête pénale dirigée contre un
+2 Le Ministère public avise le président du Conseil de la magistrature et le président du Tribunal
 
-magistrat ou un collaborateur de l'ordre judiciaire.
-
+cantonal, respectivement le Procureur général, de toute enquête pénale dirigée contre un magistrat ou
+un collaborateur de l'ordre judiciaire, respectivement du Ministère public.
 3 Les parties sont informées de la communication, sauf si un intérêt public prépondérant exige que
 
 celle-ci demeure secrète.
@@ -478,6 +482,12 @@ dispensé des causes d'office.
 
 4 Les alinéas 2 et 3 sont également applicables à la désignation des conseils juridiques d'office.
 
+6
+
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+
+7
+
 Art. 23
 
 Permanence des avocats
@@ -487,8 +497,6 @@ Permanence des avocats
 direction de la procédure de disposer de suffisamment d'avocats pour garantir la bonne marche de la
 procédure.
 2 Ce service de permanence doit permettre :
-
-7
 
 a.
 
@@ -557,6 +565,8 @@ e.
 
 le chef de l'Institut universitaire de microbiologie ou ses collaborateurs principaux ;
 
+8
+
 f.
 
 les chimistes porteurs d'un diplôme universitaire, ainsi que les titulaires d'un diplôme universitaire de
@@ -572,8 +582,6 @@ h.
 toute autre personne jugée apte et autorisée par le département en charge de la santé [H] .
 
 3 Peuvent seuls être appelés à faire des autopsies médico-légales :
-
-8
 
 a.
 
@@ -638,6 +646,8 @@ d'instructions selon la loi sur le Ministère public [E] .
 
 [E] Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
 
+9
+
 Art. 29
 
 Approbation des ordonnances de classement et opposition
@@ -646,9 +656,6 @@ Approbation des ordonnances de classement et opposition
 
 classement rendues par les premiers procureurs, les procureurs d'arrondissement et les autorités
 compétentes en matière de contraventions.
-
-9
-
 2 Il peut également former opposition contre les ordonnances pénales rendues par les premiers
 
 procureurs, les procureurs d'arrondissement et par les autorités compétentes en matière de
@@ -703,7 +710,6 @@ Tarif du Conseil d'Etat
 1 Le Conseil d'Etat arrête le tarif des frais de procédure pour les ordonnances rendues par le Ministère
 
 public et les autorités administratives compétentes en matière de contraventions.
-2 Le Conseil d'Etat fixe l'émolument relatif à la photocopie d'un dossier pénal.
 
 1
 4
@@ -712,6 +718,8 @@ Modifié par la loi du 02.02.2010 entrée en vigueur le 01.01.2011
 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
 
 10
+
+2 Le Conseil d'Etat fixe l'émolument relatif à la photocopie d'un dossier pénal.
 
 Chapitre XI
 Art. 34
