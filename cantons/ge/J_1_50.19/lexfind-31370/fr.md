@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.19"
 title: "Contrat-type de travail avec salaires minimaux impératifs des monteurs de stands"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218677/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31370"
 format: "pdf"
 ---
 
-rsGE J 1 50.19: Contrat-type de travail avec salaires minimaux impératifs des monteurs ...
+rsGE J 1 50.19: Contrat-type de travail avec salaires minimaux impératifs des monteurs de stands(1) ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -45,7 +45,7 @@ saisonnières réalisés dans le canton de Genève.
 vidéo, de câblage informatique, d’éclairage, d’éléments de décor et les coordinatrices et coordinateurs de
 travaux (par exemple les logisticiens) entrent également dans le champ d’application du présent CTT.(4)
 2 Le présent contrat-type ne s’applique pas aux travailleurs soumis à une convention collective de travail
-étendue, sous réserve de la convention collective de la branche du travail temporaire. (4)
+étendue, sous réserve de la convention collective de la branche du travail temporaire.(4)
 
 Chapitre II
 
@@ -58,18 +58,18 @@ Catégories salariales
 
 fr./h.
 
-Personnel qualifié (personnel au bénéfice d'une formation
-certifiante achevée ou personnel étant considéré comme
-tel par l'employeur)
+Personnel qualifié au bénéfice d'une formation certifiante
+achevée ou avec 4 ans d'expérience professionnelle
 
-28,15
+29,05
 
-Personnel sans qualification
+Personnel sans qualification ou avec une expérience
+professionnelle inférieure à 4 ans
 
-23,27(4)
+24,00(5)
 
 2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
-3 Le caractère impératif des salaires est valable jusqu’au 31 décembre 2022. (2)
+3 Le caractère impératif des salaires est valable jusqu'au 31 décembre 2023. (5)
 
 Chapitre III
 
@@ -90,7 +90,7 @@ Chapitre IV
 Disposition finale
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 1 50.19: Contrat-type de travail avec salaires minimaux impératifs des monteurs ...
+rsGE J 1 50.19: Contrat-type de travail avec salaires minimaux impératifs des monteurs de stands(1) ...
 
 Art. 5
 Entrée en vigueur
@@ -98,13 +98,6 @@ Le présent contrat-type de travail entre en vigueur le 1er avril 2014.
 Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
-Annexe
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante :
-https://silgeneve.ch/legis
-Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des
-relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/ (suivre le lien « Contrats-types de
-travail »).
 
 RSG
 
@@ -120,6 +113,7 @@ Modifications :
 2. n.t. : préambule, 2/1, 2/3
 3. n.t. : 2/1b
 4. n.t. : 1/1bis, 1/2, 2/1
+5. n.t. : 2/1, 2/3
 
 Date
 d'adoption
@@ -135,10 +129,12 @@ vigueur
 06.03.2019
 15.12.2020
 17.12.2021
+15.12.2022
 
 01.04.2016
 01.04.2019
 01.01.2021
 01.01.2022
+01.01.2023
 
 Source SILGENEVE PUBLIC, 2
