@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher und Produzenten"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/732.15-115.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/732.15-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -284,10 +284,10 @@ Vergütung
 
 - 22.1 [^1] Die Rücklieferungen von elektrischer Energie in das Netz der EKZ werden zu den jeweils anwendbaren Vergütungssätzen (gemäss Produktblatt oder Vertrag) und Bestimmungen für Neuanlagen, die nach dem 1. Januar 2006 in Betrieb genommen wurden, entschädigt.
 - 22.2 Die Entschädigung des ökologischen Mehrwerts aus Anlagen mit erneuerbaren Energien in Form von Herkunftsnachweisen ist Bestandteil einer separaten Vereinbarung, sofern in den Tarifbestimmungen nichts Abweichendes geregelt ist.
-- 22.3 Der Produzent hat die EKZ über die Vermarktung der elektrischen Energie an Dritte oder bei Aufnahme der EEA in die kostendeckende Einspeisevergütung (KEV) umgehend, jedoch spätestens zehn Arbeitstage vor Lieferbeginn, per Mail an produzenten@ekz.ch zu benachrichtigen. Bei Abnahme der Energie durch Dritte entfallen die Vergütungen durch die EKZ.
+- 22.3 [^24] Für die Beendigung der Rücklieferung an die EKZ gelten, mit Ausnahme der Aufnahme einer EEA in das Einspeisevergütungssystem, die Bedingungen gemäss Produktblatt «Vergütung für Energie aus Rücklieferanlagen» (verfügbar unter www.ekz.ch). Über den Verkauf der elektrischen Energie an Dritte hat der Produzent die EKZ zusätzlich zur Beendigung der Rücklieferung nach Massgabe der erwähnten Bedingungen bis spätestens zehn Arbeitstage vor Lieferbeginn mittels E-Mail an produzenten@ekz.ch zu benachrichtigen. Ab dem Zeitpunkt der Abnahme der Energie durch Dritte entfallen die Vergütungen durch die EKZ vollständig. Eine Wiederaufnahme der Rücklieferung einer EEA an die EKZ ist zu jedem Quartalsbeginn mit einer Ankündigung mindestens zwei Monate vorher mittels E-Mail an produzenten@ekz.ch möglich.
 - 22.4 EEA, die im Fördermodell Kostendeckende Einspeisevergütung (KEV) sind, verpflichten sich, bei einem Austritt aus dieser die EKZ termingerecht zu informieren.
 
-###### Art. 23[^24]
+###### Art. 23[^25]
 
 Eigenverbrauchsregelung
 
@@ -339,12 +339,13 @@ Art. 2617 Inkrafttreten
 [^21]: Aufgehoben durch B vom 11. Juni 2018 (OS 73, 318; ABl 2018-07-06). In Kraft seit 1. Januar 2019.
 [^22]: SR 734.0.
 [^23]: Eingefügt durch B vom 28. September 2015 (OS 70, 428; ABl 2015-10-16). In Kraft seit 1. Januar 2016.
-[^24]: Fassung gemäss B vom 11. Juni 2018 (OS 73, 318; ABl 2018-07-06). In Kraft seit 1. Januar 2019.
-[^25]: LS 732.152.
-[^26]: Eingefügt durch B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
-[^27]: Eingefügt durch B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft seit 1. Mai 2013.
-[^28]: Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft seit 1. Mai 2013.
-[^29]: Eingefügt durch B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
-[^30]: Fassung gemäss B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
-[^31]: Eingefügt durch B vom 4. Juli 2016 (OS 71, 447; ABl 2016-09-09). In Kraft seit 1. Januar 2017.
-[^32]: Eingefügt durch B vom 19. März 2018 (OS 73, 189; ABl 2018-05-04). In Kraft seit 1. Juni 2018.
+[^24]: Fassung gemäss B vom 3. Oktober 2022 (OS 77, 549; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^25]: Fassung gemäss B vom 11. Juni 2018 (OS 73, 318; ABl 2018-07-06). In Kraft seit 1. Januar 2019.
+[^26]: LS 732.152.
+[^27]: Eingefügt durch B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
+[^28]: Eingefügt durch B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft seit 1. Mai 2013.
+[^29]: Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft seit 1. Mai 2013.
+[^30]: Eingefügt durch B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
+[^31]: Fassung gemäss B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
+[^32]: Eingefügt durch B vom 4. Juli 2016 (OS 71, 447; ABl 2016-09-09). In Kraft seit 1. Januar 2017.
+[^33]: Eingefügt durch B vom 19. März 2018 (OS 73, 189; ABl 2018-05-04). In Kraft seit 1. Juni 2018.
