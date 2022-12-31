@@ -4,18 +4,18 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
 910.18
 
-Ordinanza<br>sull’agricoltura biologica e la designazione <br>dei prodotti e delle derrate alimentari ottenuti<br>biologicamente**<sup>[^1]</sup>**
+Ordinanza<br>sull’agricoltura biologica e la designazione <br>dei prodotti e delle derrate alimentari ottenuti<br>biologicamente<sup>[^1]</sup>
 
 (Ordinanza sull’agricoltura biologica)
 
-del 22 settembre 1997 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 22 settembre 1997 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -33,9 +33,9 @@ La presente ordinanza è applicabile alla designazione dei prodotti seguenti com
 
 - a. prodotti agricoli vegetali e animali non trasformati, nonché animali da reddito;
 - b. prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana, composti essenzialmente di ingredienti di origine vegetale e/o animale;
-- c.[^7] materie prime degli alimenti per animali, alimenti composti per animali e alimenti per animali non compresi nella lettera a e utilizzati per l’alimentazione di animali da reddito.
+- c.[^7] materie prime degli alimenti per animali, alimenti composti per animali e alimenti per animali non compresi nella lettera a e utilizzati per l’alimentazione di animali da reddito e da compagnia.
 
-<sup>2</sup> Essa si applica anche ai lieviti utilizzati come derrate alimentari o come alimenti per animali.[^8]
+<sup>2</sup> Essa si applica anche agli oli essenziali e ai lieviti utilizzati come derrate alimentari o come alimenti per animali.[^8]
 
 <sup>3</sup> Essa non si applica agli insetti giusta la legislazione sulle derrate alimentari né ai prodotti della caccia, della pesca e dell’acquacoltura.[^9]
 
@@ -199,7 +199,18 @@ La fertilità e l’attività biologica del suolo vanno mantenute e possibilment
 - d. garantire, nella campicoltura, una copertura vegetale che permetta di ridurre al minimo l’erosione e la perdita di sostanze nutritive e di prodotti fitosanitari;
 - e. differenziare l’intensità dello sfruttamento delle colture foraggiere e adattarla all’ubicazione.
 
-<sup>2</sup> L’idrocoltura non è autorizzata.[^53]
+<sup>2</sup> La produzione vegetale biologica avviene su suolo vivo in associazione con il sottosuolo e il substrato roccioso.[^53]
+
+<sup>3</sup> Qualsiasi metodo di coltivazione dei vegetali che non crescono naturalmente in acqua consistente nel porre le radici in una soluzione di soli elementi nutritivi o in un mezzo inerte a cui è aggiunta una soluzione di elementi nutritivi (coltura idroponica) non è autorizzato.[^54]
+
+<sup>4</sup>
+
+In deroga al capoverso 2 è ammessa:
+
+- a. la coltivazione in vaso di vegetali per la produzione di piante ornamentali ed erbe aromatiche vendute in vaso ai consumatori;
+- b. la coltivazione in contenitori di plantule o piantine per successivo trapianto;
+- c. la produzione di semi germinati, segnatamente germogli, semi germogliati e crescione che vivono esclusivamente di riserve di sostanze nutritive presenti nelle sementi, da semi inumiditi con acqua tal quale, a condizione che le sementi soddisfino le disposizioni della presente ordinanza;
+- d. la produzione di cicoria belga inclusa l’immersione in acqua tal quale, a condizione che il materiale vegetale di moltiplicazione e il substrato soddisfino le disposizioni della presente ordinanza.[^55]
 
 ###### Art. 11 Protezione dei vegetali
 
@@ -209,33 +220,33 @@ Onde regolare i parassiti, le malattie e le malerbe occorre prendere, in modo gl
 
 - a. scelta adeguata delle specie e delle varietà;
 - b. rotazione adeguata delle colture;
-- c. procedimenti meccanici;
+- c.[^56] procedimenti fisici;
 - d. procedimenti termici, limitando la sterilizzazione del suolo tramite vapore all’orticoltura protetta e alla produzione di piantine;
 - e. promovimento e protezione di animali utili mediante la creazione di condizioni favorevoli (siepi, siti di nidificazione, disseminazione di organismi utili).
 
-<sup>2</sup> Il DEFR stabilisce i prodotti fitosanitari ammissibili nonché il loro modo di utilizzazione. Le sostanze che non sono di origine vegetale, animale, microbica o minerale e che non sono identiche alla loro forma naturale possono essere autorizzate solo se le condizioni della loro utilizzazione escludono qualsiasi contatto con le parti commestibili della pianta. È fatta salva la procedura di autorizzazione secondo l’ordinanza del 18 maggio 2005[^54] sui prodotti fitosanitari.[^55]
+<sup>2</sup> Il DEFR stabilisce i prodotti fitosanitari ammissibili nonché il loro modo di utilizzazione. Le sostanze che non sono di origine vegetale, animale, microbica o minerale e che non sono identiche alla loro forma naturale possono essere autorizzate solo se le condizioni della loro utilizzazione escludono qualsiasi contatto con le parti commestibili della pianta. È fatta salva la procedura di autorizzazione secondo l’ordinanza del 18 maggio 2005[^57] sui prodotti fitosanitari.[^58]
 
 <sup>3</sup> I prodotti fitosanitari possono essere utilizzati soltanto in caso di immediata minaccia per le colture.
 
 <sup>4</sup> L’impiego di regolatori della crescita, di prodotti per il disseccamento e di erbicidi non è permesso.
 
-###### Art. 11a[^56] Test delle irroratrici
+###### Art. 11a[^59] Test delle irroratrici
 
-Devono essere rispettate le esigenze per i test delle irroratrici e serbatoio d’acqua per le irroratrici a presa di forza o semoventi utilizzate per la protezione dei vegetali secondo l’allegato 1 numero 6.1 OPD[^57]. Sono fatte salve le aziende Demeter che impiegano i loro apparecchi unicamente per spargere preparati biodinamici.
+Devono essere rispettate le esigenze per i test delle irroratrici e serbatoio d’acqua per le irroratrici a presa di forza o semoventi utilizzate per la protezione dei vegetali secondo l’allegato 1 numero 6.1 OPD[^60]. Sono fatte salve le aziende Demeter che impiegano i loro apparecchi unicamente per spargere preparati biodinamici.
 
 ###### Art. 12 Concimazione
 
 <sup>1</sup> I concimi organici, come il concime aziendale e le composte devono provenire, se possibile, dall’azienda interessata.
 
-<sup>2</sup> Il DEFR determina i concimi autorizzati, nonché il modo di utilizzarli. L’utilizzazione di concimi minerali azotati è vietata.[^58]
+<sup>2</sup> Il DEFR determina i concimi autorizzati, nonché il modo di utilizzarli. L’utilizzazione di concimi minerali azotati è vietata.[^61]
 
-<sup>3</sup> Il fabbisogno di concime deve essere provato in base a un bilancio equilibrato delle sostanze nutritive secondo l’articolo 13 OPD[^59] e le esigenze di cui all’allegato 1 numero 2 OPD.[^60]
+<sup>3</sup> Il fabbisogno di concime deve essere provato in base a un bilancio equilibrato delle sostanze nutritive secondo l’articolo 13 OPD[^62] e le esigenze di cui all’allegato 1 numero 2 OPD.[^63]
 
 <sup>4</sup> La quantità di sostanze nutritive sparse per ettaro (concimi prodotti nell’azienda o provenienti da altre aziende, concimi comperati) deve corrispondere, nelle migliori condizioni in pianura, a 2,5 unità di bestiame grosso/concime (UBGC) al massimo. Essa deve essere graduata secondo la soglia di carico massimo del suolo, l’altitudine e le condizioni topografiche. Sono validi gli eventuali valori limite fissati dal Cantone a un livello inferiore, conformemente alla legislazione sulla protezione delle acque.
 
 <sup>5</sup> Per attivare la composta o il suolo possono essere utilizzati adeguati mezzi a base di microrganismi o di vegetali, come i preparati biodinamici nonché le farine di roccia.
 
-<sup>6</sup> Si possono effettuare soltanto forniture di concimi aziendali da e per le aziende che adempiono la prova che le esigenze ecologiche sono rispettate secondo l’OPD.[^61]
+<sup>6</sup> Si possono effettuare soltanto forniture di concimi aziendali da e per le aziende che adempiono la prova che le esigenze ecologiche sono rispettate secondo l’OPD.[^64]
 
 ###### Art. 13 Sementi, materiale di moltiplicazione e materiale vegetativo di moltiplicazione
 
@@ -243,13 +254,13 @@ Devono essere rispettate le esigenze per i test delle irroratrici e serbatoio d�
 
 <sup>2</sup> La pianta madre da cui provengono le sementi e la pianta genitrice da cui proviene il materiale di moltiplicazione vegetativo devono essere prodotte secondo il presente capitolo, durante almeno una generazione e, nel caso di colture perenni, durante due cicli vegetativi.
 
-<sup>3</sup> In deroga al capoverso 1, può essere utilizzato materiale vegetativo moltiplicato *in* *vitro* e certificato secondo l’ordinanza del 7 dicembre 1998[^62] sulle sementi.[^63]
+<sup>3</sup> In deroga al capoverso 1, può essere utilizzato materiale vegetativo moltiplicato *in* *vitro* e certificato secondo l’ordinanza del 7 dicembre 1998[^65] sulle sementi.[^66]
 
-<sup>3bis</sup> Il DEFR stabilisce una lista di specie o di sottogruppi di specie di cui esiste in Svizzera una quantità sufficiente di sementi e di materiale vegetativo di moltiplicazione di produzione biologica e un numero sufficiente di varietà di produzione biologica.[^64]
+<sup>3bis</sup> Il DEFR stabilisce una lista di specie o di sottogruppi di specie di cui esiste in Svizzera una quantità sufficiente di sementi e di materiale vegetativo di moltiplicazione di produzione biologica e un numero sufficiente di varietà di produzione biologica.[^67]
 
 <sup>4</sup> Sono fatte salve le esigenze stabilite nell’ordinanza sulle sementi.
 
-###### Art. 13a[^65] Impiego di sementi e di materiale vegetativo di moltiplicazione non biologici
+###### Art. 13a[^68] Impiego di sementi e di materiale vegetativo di moltiplicazione non biologici
 
 <sup>1</sup>
 
@@ -262,11 +273,11 @@ Chi intende impiegare sementi o materiale vegetativo di moltiplicazione non biol
 
 <sup>3</sup> Chi impiega sementi o materiale vegetativo di moltiplicazione non biologici deve notificare la quantità e le varietà utilizzate al gestore del sistema d’informazione di cui all’articolo 33*a*.
 
-<sup>4</sup> Nel caso di specie o sottogruppi di specie per i quali non esistono o esistono soltanto in quantità molto esigua sementi e materiale vegetativo di moltiplicazione di produzione biologica è possibile impiegare sementi e materiale vegetativo di moltiplicazione non biologici senza dover fornire la prova di cui al capoverso 2 e senza procedere alla notificazione ai sensi del capoverso 3. Conformemente alle istruzioni dell’UFAG[^66], il gestore del sistema d’informazione designa in quest’ultimo tali varietà o specie.
+<sup>4</sup> Nel caso di specie o sottogruppi di specie per i quali non esistono o esistono soltanto in quantità molto esigua sementi e materiale vegetativo di moltiplicazione di produzione biologica è possibile impiegare sementi e materiale vegetativo di moltiplicazione non biologici senza dover fornire la prova di cui al capoverso 2 e senza procedere alla notificazione ai sensi del capoverso 3. Conformemente alle istruzioni dell’Ufficio federale dell’agricoltura (UFAG), il gestore del sistema d’informazione designa in quest’ultimo tali varietà o specie.[^69]
 
 <sup>5</sup> Nel caso di specie o sottogruppi di specie di cui all’articolo 13 capoverso 3<sup>bis</sup> possono essere impiegati sementi e materiale vegetativo di moltiplicazione non biologici unicamente con l’autorizzazione dell’UFAG. L’autorizzazione è concessa soltanto se tali sementi e tale materiale servono a scopo di ricerca, a prove sul campo su piccole superfici o alla preservazione di una varietà.
 
-<sup>6</sup> Sementi e patate da semina non biologiche possono essere utilizzate soltanto se non sono state trattate con prodotti fitosanitari; sono fatti salvi i trattamenti con prodotti fitosanitari omologati per la coltura biologica e i trattamenti chimici che, per ragioni di ordine fitosanitario, sono stati prescritti per tutte le varietà di una specie determinata nella regione di coltivazione.[^67]
+<sup>6</sup> Sementi e patate da semina non biologiche possono essere utilizzate soltanto se non sono state trattate con prodotti fitosanitari; sono fatti salvi i trattamenti con prodotti fitosanitari omologati per la coltura biologica e i trattamenti chimici che, per ragioni di ordine fitosanitario, sono stati prescritti per tutte le varietà di una specie determinata nella regione di coltivazione.[^70]
 
 ###### Art. 14 Raccolta di piante selvatiche
 
@@ -285,9 +296,9 @@ La raccolta di piante e di parti di piante selvatiche commestibili che crescono 
 
 ## Sezione 4: Tenuta di animali da reddito
 
-###### Art. 15[^68] Esigenze relative alla detenzione di animali
+###### Art. 15[^71] Esigenze relative alla detenzione di animali
 
-<sup>1</sup> I bovini, compresi gli animali delle specie Bubalus e Bison, gli equini, gli ovini, i caprini, i suini e il pollame devono essere tenuti secondo le disposizioni sulle uscite regolari all’aria aperta secondo l’articolo 75 OPD[^69] e le esigenze di cui all’allegato 6 OPD. La tenuta dei conigli è retta dalle disposizioni sui sistemi di stabulazione particolarmente rispettosi degli animali secondo l’articolo 72 OPD e le esigenze di cui all’allegato 6 OPD.[^70]
+<sup>1</sup> I bovini, compresi gli animali delle specie Bubalus e Bison, gli equini, gli ovini, i caprini, i suini e il pollame devono essere tenuti secondo le disposizioni sulle uscite regolari all’aria aperta secondo l’articolo 75 OPD[^72] e le esigenze di cui all’allegato 6 OPD. La tenuta dei conigli è retta dalle disposizioni sui sistemi di stabulazione particolarmente rispettosi degli animali secondo l’articolo 72 OPD e le esigenze di cui all’allegato 6 OPD.[^73]
 
 <sup>2</sup>
 
@@ -297,9 +308,9 @@ Il DEFR può emanare prescrizioni supplementari per quanto concerne:
 - b. la detenzione e l’allevamento;
 - c. i pascoli e le corti.
 
-<sup>3</sup> Può emanare prescrizioni relative alla detenzione di animali anche per le altre categorie di animali da reddito.[^71]
+<sup>3</sup> Può emanare prescrizioni relative alla detenzione di animali anche per le altre categorie di animali da reddito.[^74]
 
-###### Art. 15a[^72] Stabulazione fissa
+###### Art. 15a[^75] Stabulazione fissa
 
 <sup>1</sup> La stabulazione fissa è vietata.
 
@@ -308,46 +319,46 @@ Il DEFR può emanare prescrizioni supplementari per quanto concerne:
 D’intesa con l’ente di certificazione, essa è tuttavia permessa per:
 
 - a. determinati animali, durante un periodo limitato, per motivi di sicurezza o di protezione degli animali;
-- b.[^73] i bovini, purché siano rispettate le disposizioni dell’articolo 72 OPD[^74] sull’uscita regolare all’aperto.
+- b.[^76] i bovini, purché siano rispettate le disposizioni dell’articolo 72 OPD[^77] sull’uscita regolare all’aperto.
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> ...[^78]
 
-###### Art. 15b[^76] Estivazione
+###### Art. 15b[^79] Estivazione
 
-Se gli animali sono estivati, l’estivazione deve avvenire in aziende biologiche. In casi particolari l’estivazione può avvenire in aziende che rispettano i requisiti di cui agli articoli 26–34 OPD[^77].
+Se gli animali sono estivati, l’estivazione deve avvenire in aziende biologiche. In casi particolari l’estivazione può avvenire in aziende che rispettano i requisiti di cui agli articoli 26–34 OPD[^80].
 
-###### Art. 16[^78] Principi che reggono l’alimentazione degli animali
+###### Art. 16[^81] Principi che reggono l’alimentazione degli animali
 
 <sup>1</sup> L’alimentazione deve servire a una produzione ottimale in termini di qualità piuttosto che di quantità, rispettando i bisogni di fisiologia della nutrizione degli animali nei diversi stadi del loro sviluppo.
 
 <sup>2</sup> I metodi di ingrasso che implicano l’alimentazione forzata nonché la detenzione di animali in condizioni che possono comportare un’anemia sono vietati.
 
-###### Art. 16a[^79] Alimenti per animali
+###### Art. 16a[^82] Alimenti per animali
 
 <sup>1</sup> Il DEFR determina quali alimenti per animali sono autorizzati e il modo in cui devono essere utilizzati.
 
-<sup>2</sup> Esso può vietare l’utilizzazione di determinati additivi e coadiuvanti tecnologici per alimenti per animali, nonché di determinati metodi di trasformazione.[^80]
+<sup>2</sup> Esso può vietare l’utilizzazione di determinati additivi e coadiuvanti tecnologici per alimenti per animali, nonché di determinati metodi di trasformazione.[^83]
 
 <sup>3</sup>
 
 In deroga al principio di cui all’articolo 3 lettera c, esso può autorizzare additivi e coadiuvanti tecnologici per alimenti per animali ottenuti mediante organismi geneticamente modificati, se:
 
 - a. non possono essere sostituiti da altre sostanze; e
-- b. sul mercato non ve ne sono prodotti diversamente.[^81]
+- b. sul mercato non ve ne sono prodotti diversamente.[^84]
 
-<sup>4</sup> L’acquisto di alimenti per animali a complemento della base foraggiera dell’azienda è autorizzato. Gli alimenti acquistati devono provenire dalla coltura biologica e possibilmente provenire dalla stessa regione. Per motivi di adeguamento alla rispettiva legislazione dell’Unione europea, il DEFR può prevedere che una parte limitata di alimenti non biologici per animali possa essere acquistata.[^82]
+<sup>4</sup> L’acquisto di alimenti per animali a complemento della base foraggiera dell’azienda è autorizzato. Gli alimenti acquistati devono provenire dalla coltura biologica e possibilmente provenire dalla stessa regione. Per motivi di adeguamento alla rispettiva legislazione dell’Unione europea, il DEFR può prevedere che una parte limitata di alimenti non biologici per animali possa essere acquistata.[^85]
 
-<sup>5</sup> L’incorporamento di alimenti provenienti da aziende in conversione è autorizzato in media a concorrenza del 30 per cento della materia secca della razione alimentare di ogni categoria di animali. Quando questi alimenti provengono dall’azienda, questa cifra può essere portata al 60 per cento e quando si tratta di un’azienda in conversione al 100 per cento.[^83]
+<sup>5</sup> L’incorporamento di alimenti provenienti da aziende in conversione è autorizzato in media a concorrenza del 30 per cento della materia secca della razione alimentare di ogni categoria di animali. Quando questi alimenti provengono dall’azienda, questa cifra può essere portata al 60 per cento e quando si tratta di un’azienda in conversione al 100 per cento.[^86]
 
-<sup>6</sup> In caso di perdita comprovata di alimenti per animali a causa segnatamente di condizioni atmosferiche eccezionali, il detentore di animali interessato può, previo consenso scritto da parte dell’ente di certificazione, utilizzare per una durata limitata alimenti non biologici, se dimostra in modo credibile all’ente di certificazione che gli alimenti biologici non sono disponibili in quantità sufficienti. Se regioni intere sono interessate da perdite comprovate di alimenti per animali, l’UFAG può accordare il suo consenso anche per regione.[^84]
+<sup>6</sup> In caso di perdita comprovata di alimenti per animali a causa segnatamente di condizioni atmosferiche eccezionali, il detentore di animali interessato può, previo consenso scritto da parte dell’ente di certificazione, utilizzare per una durata limitata alimenti non biologici, se dimostra in modo credibile all’ente di certificazione che gli alimenti biologici non sono disponibili in quantità sufficienti. Se regioni intere sono interessate da perdite comprovate di alimenti per animali, l’UFAG può accordare il suo consenso anche per regione.[^87]
 
 <sup>7</sup> Le componenti degli alimenti per animali devono essere lasciate allo stato naturale e le tecniche utilizzate nella preparazione degli alimenti essere per quanto possibile in accordo con la natura e consumare poca energia. Gli alimenti per animali non devono contenere tracce di organismi geneticamente modificati o dei loro prodotti derivati, in un tenore maggiore ai limiti superiori fissati per le impurità inevitabili nella legislazione relativa agli alimenti per animali.
 
-<sup>8</sup> Gli animali in mandrie transumanti e gli animali estivati possono temporaneamente pascolare su superfici coltivate in modo non biologico. La quantità di foraggio assunta in tale occasione non deve superare il 10 per cento della razione annua complessiva, calcolata sulla sostanza secca.[^85]
+<sup>8</sup> Gli animali in mandrie transumanti e gli animali estivati possono temporaneamente pascolare su superfici coltivate in modo non biologico. La quantità di foraggio assunta in tale occasione non deve superare il 10 per cento della razione annua complessiva, calcolata sulla sostanza secca.[^88]
 
-<sup>9</sup> La quota degli alimenti per animali non provenienti dalla coltura biologica può raggiungere per i cavalli in pensione il 10 per cento del consumo totale.[^86]
+<sup>9</sup> La quota degli alimenti per animali non provenienti dalla coltura biologica può raggiungere per i cavalli in pensione il 10 per cento del consumo totale.[^89]
 
-###### Art. 16b[^87] Prescrizioni specifiche in materia di alimentazione degli animali
+###### Art. 16b[^90] Prescrizioni specifiche in materia di alimentazione degli animali
 
 <sup>1</sup> Almeno il 60 per cento della sostanza secca che compone la razione dei ruminanti deve provenire da foraggi grezzi, freschi, essiccati o insilati.
 
@@ -355,17 +366,17 @@ In deroga al principio di cui all’articolo 3 lettera c, esso può autorizzare 
 
 <sup>3</sup> Nel caso del pollame in fase di ingrasso, il 65 per cento almeno degli alimenti deve essere di grani di cereali e di leguminose a granelli (i loro prodotti e sottoprodotti), nonché di semi oleosi ( i loro prodotti e sottoprodotti).
 
-###### Art. 16c[^88] Allevamento
+###### Art. 16c[^91] Allevamento
 
 <sup>1</sup> Occorre promuovere la salute e la produttività (vitalità) degli animali da reddito nonché la qualità dei prodotti animali con la scelta di razze e di metodi di allevamento adeguati.
 
 <sup>2</sup> La riproduzione degli animali da reddito deve essere basata su metodi naturali.
 
-<sup>3</sup> L’inseminazione artificiale è autorizzata. Altre forme di riproduzione artificiale o assistita (per esempio il trasferimento di embrioni) sono vietate. Per conservare le risorse genetiche minacciate sono possibili deroghe previo consenso scritto dell’ente di certificazione. Gli animali interessati e i loro prodotti non devono essere commercializzati sotto una designazione che si riferisca all’agricoltura biologica.[^89]
+<sup>3</sup> L’inseminazione artificiale è autorizzata. Altre forme di riproduzione artificiale o assistita (per esempio il trasferimento di embrioni) sono vietate. Per conservare le risorse genetiche minacciate sono possibili deroghe previo consenso scritto dell’ente di certificazione. Gli animali interessati e i loro prodotti non devono essere commercializzati sotto una designazione che si riferisca all’agricoltura biologica.[^92]
 
-<sup>4</sup> È vietato stabulare animali provenienti da un trasferimento di embrioni. Fanno eccezione i bovini oggetto di un contratto di allevamento con un’azienda gestita in modo non biologico. In questo caso gli animali devono ritornare nuovamente nell’azienda di provenienza dopo un periodo stabilito contrattualmente. Animali provenienti da un trasferimento di embrioni che erano già detenuti nell’azienda prima della sua conversione possono essere detenuti fino alla loro partenza conformemente alle disposizioni della presente ordinanza.[^90]
+<sup>4</sup> È vietato stabulare animali provenienti da un trasferimento di embrioni. Fanno eccezione i bovini oggetto di un contratto di allevamento con un’azienda gestita in modo non biologico. In questo caso gli animali devono ritornare nuovamente nell’azienda di provenienza dopo un periodo stabilito contrattualmente. Animali provenienti da un trasferimento di embrioni che erano già detenuti nell’azienda prima della sua conversione possono essere detenuti fino alla loro partenza conformemente alle disposizioni della presente ordinanza.[^93]
 
-###### Art. 16d[^91] Salute degli animali
+###### Art. 16d[^94] Salute degli animali
 
 <sup>1</sup>
 
@@ -384,7 +395,7 @@ L’utilizzazione di medicamenti veterinari nella detenzione biologica di animal
 
 - a. i prodotti fitoterapeutici (segnatamente estratti di piante, salvo gli antibiotici, essenze di piante ecc.), i prodotti omeopatici (p. es. sostanze vegetali, animali e minerali), nonché gli oligoelementi e i prodotti designati a questo scopo dal DEFR devono essere utilizzati preferendoli ai medicamenti veterinari allopatici ottenuti per sintesi chimica e agli antibiotici, a condizione che abbiano un effetto terapeutico reale sulla specie animale di cui trattasi e ai fini specifici del trattamento;
 - b. se i prodotti di cui alla lettera a si rivelano inefficaci per combattere la malattia o trattare la ferita e se tuttavia sono indispensabili cure per risparmiare sofferenze all’animale, è lecito ricorrere a medicamenti veterinari allopatici ottenuti per sintesi chimica o a antibiotici, sotto la responsabilità di un veterinario;
-- c.[^92] l’utilizzazione di coccidiostatici e l’utilizzazione di ormoni o di altre sostanze analoghe in vista di controllare la riproduzione (p. es. induzione o sincronizzazione del calore) o per altri scopi sono vietate; tuttavia, gli ormoni possono essere somministrati a un singolo animale nell’ambito di un trattamento veterinario terapeutico;
+- c.[^95] l’utilizzazione di coccidiostatici e l’utilizzazione di ormoni o di altre sostanze analoghe in vista di controllare la riproduzione (p. es. induzione o sincronizzazione del calore) o per altri scopi sono vietate; tuttavia, gli ormoni possono essere somministrati a un singolo animale nell’ambito di un trattamento veterinario terapeutico;
 - d. la somministrazione profilattica di medicamenti veterinari allopatici ottenuti per sintesi chimica o di antibiotici è vietata.
 
 <sup>4</sup> Occorre iscrivere chiaramente e in modo indelebile, nel giornale dei trattamenti, il tipo di prodotto (precisandone i principi attivi), nonché i dettagli della diagnosi, il modo di somministrazione, la durata del trattamento nonché il termine di attesa legale prescritto.
@@ -393,29 +404,29 @@ L’utilizzazione di medicamenti veterinari nella detenzione biologica di animal
 
 <sup>6</sup> Se la salute degli animali è in pericolo, sono autorizzati la vaccinazione e i trattamenti vermifughi.
 
-<sup>7</sup> ...[^93]
+<sup>7</sup> ...[^96]
 
 <sup>8</sup> Il termine d’attesa tra l’ultima somministrazione, nelle condizioni normali d’uso, di medicamenti allopatici veterinari ottenuti per sintesi chimica a un animale e la produzione di derrate alimentari provenienti da questo animale nell’agricoltura biologica è raddoppiato in rapporto al termine di attesa legale prescritto. Fanno eccezione i prodotti destinati alla messa in asciutta delle vacche che soffrono di un’affezione alla mammella.
 
-<sup>9</sup> Se un animale o un gruppo di animali riceve in un anno più di tre trattamenti a base di medicamenti veterinari allopatici ottenuti per sintesi chimica o di antibiotici (o più di un trattamento terapeutico se il loro ciclo di vita produttiva è inferiore a un anno), gli animali interessati o i prodotti da essi ottenuti non possono essere venduti come prodotti ottenuti conformemente alla presente ordinanza e gli animali devono essere sottoposti ai periodi di conversione definiti nell’articolo 16*f* capoverso 2; sono eccettuati le vaccinazioni, i trattamenti antiparassitari, i medicamenti anestetici e antidolorifici nonché i trattamenti nell’ambito di programmi statali contro le epizoozie.[^94]
+<sup>9</sup> Se un animale o un gruppo di animali riceve in un anno più di tre trattamenti a base di medicamenti veterinari allopatici ottenuti per sintesi chimica o di antibiotici (o più di un trattamento terapeutico se il loro ciclo di vita produttiva è inferiore a un anno), gli animali interessati o i prodotti da essi ottenuti non possono essere venduti come prodotti ottenuti conformemente alla presente ordinanza e gli animali devono essere sottoposti ai periodi di conversione definiti nell’articolo 16*f* capoverso 2; sono eccettuati le vaccinazioni, i trattamenti antiparassitari, i medicamenti anestetici e antidolorifici nonché i trattamenti nell’ambito di programmi statali contro le epizoozie.[^97]
 
-###### Art. 16e[^95] Provvedimenti zootecnici
+###### Art. 16e[^98] Provvedimenti zootecnici
 
 <sup>1</sup> Occorre ridurre al minimo le operazioni zootecniche. Esse devono essere effettuate all’età più appropriata degli animali da personale qualificato.
 
-<sup>2</sup> La recisione della coda e dei denti, la spuntatura del becco, la recisione delle unghie e delle ali del pollame, la castrazione, la decornazione di animali adulti e l’utilizzazione di anelli nasali e l’applicazione di graffe e fili metallici nel grugno dei suini sono vietate.[^96]
+<sup>2</sup> La recisione della coda e dei denti, la spuntatura del becco, la recisione delle unghie e delle ali del pollame, la castrazione, la decornazione di animali adulti e l’utilizzazione di anelli nasali e l’applicazione di graffe e fili metallici nel grugno dei suini sono vietate.[^99]
 
-<sup>2bis</sup> In casi fondati è ammessa la decornazione di animali adulti per ragioni di sicurezza, per quanto sia effettuata a regola d’arte da un veterinario, sotto anestesia, e non nei mesi di maggio, giugno, luglio e agosto.[^97]
+<sup>2bis</sup> In casi fondati è ammessa la decornazione di animali adulti per ragioni di sicurezza, per quanto sia effettuata a regola d’arte da un veterinario, sotto anestesia, e non nei mesi di maggio, giugno, luglio e agosto.[^100]
 
 <sup>3</sup>
 
 Per determinati animali, sono autorizzati gli interventi seguenti:
 
 - a. l’applicazione di anelli di gomma alla coda degli ovini, per quanto sia necessario per migliorare la salute, il benessere e l’igiene degli animali;
-- b.[^98] la decornazione sotto anestesia di giovani animali, ad eccezione degli yak, dei bufali e dei bisonti, se necessaria per ragioni di sicurezza;
-- c.[^99] la castrazione per assicurare la qualità dei prodotti.
+- b.[^101] la decornazione sotto anestesia di giovani animali, ad eccezione degli yak, dei bufali e dei bisonti, se necessaria per ragioni di sicurezza;
+- c.[^102] la castrazione per assicurare la qualità dei prodotti.
 
-###### Art. 16e<sup>bis</sup>[^100] Esperimenti pratici nell’ambito della vaccinazione contro l’odore di verro
+###### Art. 16e<sup>bis</sup>[^103] Esperimenti pratici nell’ambito della vaccinazione contro l’odore di verro
 
 <sup>1</sup> L’Ufficio può autorizzare, fino al 31 dicembre 2012, esperimenti pratici temporanei effettuati nelle aziende biologiche nell’ambito della vaccinazione contro l’odore di verro, segnatamente per approfondire questioni riguardanti l’etologia, l’efficienza, la redditività e la qualità dei prodotti.
 
@@ -425,9 +436,9 @@ Per determinati animali, sono autorizzati gli interventi seguenti:
 
 <sup>4</sup> Il Consiglio federale può stabilire altre condizioni e oneri per gli esperimenti pratici.
 
-###### Art. 16f[^101] Origine degli animali
+###### Art. 16f[^104] Origine degli animali
 
-<sup>1</sup> Possono essere stabulati soltanto animali da reddito provenienti da aziende biologiche. Sono eccettuati i cavalli da sella e da traino, gli animali per il tempo libero nonché i bovini oggetto di un contratto di allevamento con un’azienda gestita in modo non biologico. In questo caso gli animali devono ritornare nuovamente nell’azienda di provenienza dopo un periodo stabilito contrattualmente.[^102]
+<sup>1</sup> Possono essere stabulati soltanto animali da reddito provenienti da aziende biologiche. Sono eccettuati i cavalli da sella e da traino, gli animali per il tempo libero nonché i bovini oggetto di un contratto di allevamento con un’azienda gestita in modo non biologico. In questo caso gli animali devono ritornare nuovamente nell’azienda di provenienza dopo un periodo stabilito contrattualmente.[^105]
 
 <sup>2</sup>
 
@@ -439,7 +450,7 @@ Gli animali da reddito non provenienti da aziende biologiche stabulati dopo l’
 - d. almeno 56 giorni se si tratta di pollame destinato alla produzione di carne, stabulato prima dell’età di tre giorni;
 - e. sei settimane almeno per il pollame destinato alla produzione d’uova.
 
-<sup>3</sup> ...[^103]
+<sup>3</sup> ...[^106]
 
 <sup>4</sup> Onde completare l’accrescimento naturale e assicurare il rinnovo dell’effettivo, giovani animali femmine nullipari provenienti da allevamenti non biologici possono essere introdotti annualmente nell’azienda, d’intesa con l’ente di certificazione, a concorrenza di un massimo del 10 per cento dell’effettivo di equini o di bovini adulti (comprese le specie Bubalus e Bison) e del 20 per cento dell’effettivo di suini, ovini o caprini adulti, se gli animali provenienti da allevamenti biologici non sono disponibili in quantità sufficiente. Nelle aziende biologiche che detengono meno di dieci bovini o equini o meno di cinque suini, ovini o caprini il rinnovo è limitato a un animale all’anno.
 
@@ -451,15 +462,15 @@ Previo consenso scritto dell’ente di certificazione, un’azienda può stabula
 - b. cambiamento di razza;
 - c. costituzione di un nuovo ramo della produzione animale;
 - d. necessità di fornire un vitello di sostituzione a una vacca madre o nutrice;
-- e. rischio che una determinata razza sia perduta per l’agricoltura.[^104]
+- e. rischio che una determinata razza sia perduta per l’agricoltura.[^107]
 
-<sup>6</sup> In caso di mortalità elevata dovuta a un’epizoozia o a una catastrofe e previo consenso scritto dell’ente di certificazione è possibile il rinnovo o la ricostituzione dell’effettivo con animali che non provengono da allevamenti biologici per quanto non siano disponibili in numero sufficiente animali provenienti da allevamenti biologici.[^105]
+<sup>6</sup> In caso di mortalità elevata dovuta a un’epizoozia o a una catastrofe e previo consenso scritto dell’ente di certificazione è possibile il rinnovo o la ricostituzione dell’effettivo con animali che non provengono da allevamenti biologici per quanto non siano disponibili in numero sufficiente animali provenienti da allevamenti biologici.[^108]
 
 <sup>7</sup> I maschi destinati alla riproduzione possono essere acquistati in ogni momento da aziende non biologiche.
 
-<sup>8</sup> Se gli animali provenienti da aziende biologiche non sono disponibili in numero sufficiente, è lecito acquistare pollame proveniente da aziende non biologiche per costituire un nuovo effettivo, se i pulcini sono stabulati al più tardi tre giorni dopo la nascita.[^106]
+<sup>8</sup> Se gli animali provenienti da aziende biologiche non sono disponibili in numero sufficiente, è lecito acquistare pollame proveniente da aziende non biologiche per costituire un nuovo effettivo, se i pulcini sono stabulati al più tardi tre giorni dopo la nascita.[^109]
 
-###### Art. 16g[^107] Età minima di macellazione per il pollame
+###### Art. 16g[^110] Età minima di macellazione per il pollame
 
 <sup>1</sup>
 
@@ -475,7 +486,7 @@ Per il pollame, l’età minima di macellazione è di:
 
 <sup>2</sup> I produttori che non applicano siffatte norme relative all’età minima di macellazione devono utilizzare razze a crescita lenta.
 
-###### Art. 16h[^108] Allevamento di api e prodotti apicoli
+###### Art. 16h[^111] Allevamento di api e prodotti apicoli
 
 <sup>1</sup> Per l’allevamento di api il DEFR può consentire deroghe al principio della globalità aziendale e alla conversione globale dell’azienda.
 
@@ -483,7 +494,7 @@ Per il pollame, l’età minima di macellazione è di:
 
 <sup>3</sup> Può stabilire che per determinate zone o regioni i prodotti ivi ricavati non devono essere commercializzati sotto una designazione che si riferisca all’agricoltura biologica.
 
-# Capitolo 2a:[^109] Esigenze in materia di trasformazione di derrate alimentari o alimenti per animali
+# Capitolo 2a:[^112] Esigenze in materia di trasformazione di derrate alimentari o alimenti per animali
 
 ###### Art. 16i Principi specifici per la produzione di derrate alimentari biologiche trasformate
 
@@ -492,7 +503,8 @@ Oltre che sui principi generali stabiliti nell’articolo 3, la produzione di de
 - a. le derrate alimentari biologiche devono essere prodotte a partire da ingredienti provenienti dall’agricoltura biologica, tranne quando un ingrediente non è disponibile sul mercato in forma biologica;
 - b. l’utilizzazione di additivi alimentari, di ingredienti non biologici con funzioni principalmente tecnologiche e organolettiche, nonché di micronutrienti e sostanze ausiliarie deve essere limitata al minimo e soltanto ai casi di impellente necessità tecnologica o a fini nutrizionali specifici;
 - c. le sostanze e i metodi di trasformazione suscettibili di trarre in inganno circa la vera natura del prodotto non sono autorizzati;
-- d. le derrate alimentari devono essere trasformate in maniera accurata, preferibilmente avvalendosi di metodi biologici, meccanici e fisici.
+- d. le derrate alimentari devono essere trasformate in maniera accurata, preferibilmente avvalendosi di metodi biologici, meccanici e fisici;
+- e.[^113] l’uso di ingredienti o sostanze che contengono nanomateriali ingegnerizzati o ne sono costituiti non è autorizzato.
 
 ###### Art. 16j Prescrizioni per la produzione di derrate alimentari biologiche trasformate
 
@@ -502,14 +514,16 @@ Oltre che sui principi generali stabiliti nell’articolo 3, la produzione di de
 
 Le derrate alimentari biologiche trasformate devono soddisfare le esigenze seguenti:
 
-- a. il prodotto è ottenuto principalmente da ingredienti di origine agricola; al fine di determinare se un prodotto sia ottenuto principalmente da ingredienti di origine agricola non sono presi in considerazione l’acqua e il sale da cucina aggiunti; i lieviti e i prodotti a base di lieviti sono considerati ingredienti di origine agricola;
-- b.[^110] nelle derrate alimentari possono essere utilizzati soltanto gli additivi, le sostanze ausiliarie, gli aromi, l’acqua, il sale, le preparazioni a base di microrganismi ed enzimi, i minerali (oligoelementi incl.), le vitamine, nonché gli amminoacidi e gli altri micronutrienti che sono stati autorizzati per l’uso nella produzione biologica conformemente all’articolo 16*k*.
-- c. gli ingredienti di origine agricola[^111] non biologici possono essere utilizzati solo se sono stati autorizzati ai sensi dell’articolo 16*k*;
+- a.[^114] il prodotto è ottenuto principalmente da ingredienti di origine agricola; al fine di determinare se un prodotto sia ottenuto principalmente da ingredienti di origine agricola non sono presi in considerazione l’acqua e il sale da cucina aggiunti; i lieviti e i prodotti a base di lieviti nonché gli aromi sono considerati ingredienti di origine agricola;
+- b.[^115] nelle derrate alimentari possono essere utilizzati soltanto gli additivi, le sostanze ausiliarie, le sostanze aromatizzanti e le preparazioni aromatiche, l’acqua, il sale, le preparazioni a base di microrganismi ed enzimi, i minerali (oligoelementi incl.), le vitamine nonché gli amminoacidi e gli altri micronutrienti che sono stati autorizzati per l’uso nella produzione biologica conformemente all’articolo 16*k*;
+- c. gli ingredienti di origine agricola[^116] non biologici possono essere utilizzati solo se sono stati autorizzati ai sensi dell’articolo 16*k*;
 - d. un ingrediente biologico non può essere utilizzato insieme allo stesso ingrediente non biologico o proveniente dalla conversione;
-- e.[^112] ...
+- e.[^117] ...
 - f. il prodotto e i suoi ingredienti non devono essere stati sottoposti a radiazioni ionizzanti.
 
 <sup>3</sup> Non è consentita l’utilizzazione di sostanze né l’applicazione di procedure volte a restituire al prodotto caratteristiche perse in seguito alla trasformazione e alla conservazione di derrate alimentari biologiche o volte a correggere i risultati di una trasformazione negligente oppure che potrebbero indurre in errore quanto alle caratteristiche effettive del prodotto.
+
+<sup>4</sup> Il DEFR può limitare o vietare l’applicazione di determinati procedimenti e trattamenti.[^118]
 
 ###### Art. 16k Criteri per l’autorizzazione alla trasformazione di prodotti e sostanze di cui all’articolo 16j capoverso 2 lettere b e c
 
@@ -527,18 +541,22 @@ Il DEFR, d’intesa con il Dipartimento federale dell’interno, stabilisce i pr
 In deroga al principio di cui all’articolo 3 lettera c, il DEFR può autorizzare sostanze di cui all’articolo 16*j* capoverso 2 lettera b ottenute mediante organismi geneticamente modificati, se:
 
 - a. non possono essere sostituite da altre sostanze; e
-- b. sul mercato non ve ne sono prodotte diversamente.[^113]
+- b. sul mercato non ve ne sono prodotte diversamente.[^119]
 
 <sup>3</sup>
 
-Finché il DEFR non si è pronunciato sull’autorizzazione di prodotti e sostanze di cui all’articolo 16*j* capoverso 2 lettera c, l’UFAG può, su domanda, autorizzarne temporaneamente l’utilizzazione in quantità limitata se sono adempite le prescrizioni della legislazione in materia di derrate alimentari e vi è una situazione di penuria. Nella domanda, il richiedente deve esporre:
+Finché il DEFR non si è pronunciato sull’autorizzazione di ingredienti di origine agricola di cui all’articolo 16*j* capoverso 2 lettera c, l’UFAG può, su domanda, autorizzarne l’utilizzazione in determinati prodotti finiti per un periodo di sei mesi al massimo se sono adempiute le prescrizioni della legislazione in materia di derrate alimentari e vi è una situazione di penuria temporanea. Nella domanda, il richiedente deve esporre:
 
 - a. la situazione di penuria;
 - b. l’impossibilità di ottenere in un altro modo il prodotto finito;
 - c. la durata prevedibile della situazione di penuria;
-- d. i provvedimenti previsti per risolvere la situazione di penuria.
+- d. i provvedimenti previsti per risolvere la situazione di penuria.[^120]
 
-###### Art. 16k<sup>bis</sup>[^114] Principi specifici per la produzione di alimenti biologici trasformati per animali
+<sup>4</sup> L’autorizzazione di cui al capoverso 3 può essere prorogata due volte per un massimo di sei mesi ogni volta.[^121]
+
+<sup>5</sup> Il DEFR può definire altri criteri per l’autorizzazione o la revoca dell’autorizzazione di prodotti e sostanze di cui al capoverso 3.[^122]
+
+###### Art. 16k<sup>bis</sup>[^123] Principi specifici per la produzione di alimenti biologici trasformati per animali
 
 Oltre che sui principi generali stabiliti nell’articolo 3, la produzione di alimenti biologici trasformati per animali si basa sui seguenti principi:
 
@@ -552,7 +570,7 @@ Oltre che sui principi generali stabiliti nell’articolo 3, la produzione di al
 
 <sup>2</sup> Una materia prima biologica di alimenti per animali non può essere utilizzata insieme alla stessa materia prima prodotta secondo metodi non biologici.
 
-<sup>2bis</sup> Le materie prime di alimenti per animali utilizzate per la produzione di alimenti biologici per animali o trasformate a tale scopo devono essere ottenute senza l’impiego di solventi chimico-sintetici.[^115]
+<sup>2bis</sup> Le materie prime di alimenti per animali utilizzate per la produzione di alimenti biologici per animali o trasformate a tale scopo devono essere ottenute senza l’impiego di solventi chimico-sintetici.[^124]
 
 <sup>3</sup> Non è consentita l’utilizzazione di sostanze né l’applicazione di procedure volte a restituire al prodotto caratteristiche perse in seguito alla trasformazione e alla conservazione di alimenti biologici per animali o volte a correggere i risultati di una trasformazione negligente oppure che potrebbero indurre in errore quanto alle caratteristiche effettive del prodotto.
 
@@ -560,15 +578,15 @@ Oltre che sui principi generali stabiliti nell’articolo 3, la produzione di al
 
 Per la produzione di lievito biologico sono utilizzati solo substrati prodotti biologicamente. Altri prodotti e sostanze possono essere utilizzati soltanto se sono stati autorizzati per l’uso nella trasformazione biologica conformemente all’articolo 16*k*.
 
-###### Art. 16n[^116] Prescrizioni per la produzione di vino biologico
+###### Art. 16n[^125] Prescrizioni per la produzione di vino biologico
 
 <sup>1</sup> Il DEFR stabilisce le pratiche enologiche, i processi e i trattamenti ammessi per la produzione di vino biologico.
 
-<sup>2</sup> L’UFAG può decidere che in una specifica aera geografica l’utilizzazione del biossido di zolfo sia consentita fino al valore massimo fissato nella legislazione sulle derrate alimentari, se nel corso dell’anno di raccolta si verificano condizioni climatiche tali da compromettere, a seguito di gravi attacchi di batteri o di funghi, lo stato di salute dell’uva biologica in queste aree e se si ritiene indispensabile l’impiego di una quantità di biossido di zolfo maggiore rispetto agli anni precedenti per ottenere un prodotto finale comparabile.[^117]
+<sup>2</sup> L’UFAG può decidere che in una specifica aera geografica l’utilizzazione del biossido di zolfo sia consentita fino al valore massimo fissato nella legislazione sulle derrate alimentari, se nel corso dell’anno di raccolta si verificano condizioni climatiche tali da compromettere, a seguito di gravi attacchi di batteri o di funghi, lo stato di salute dell’uva biologica in queste aree e se si ritiene indispensabile l’impiego di una quantità di biossido di zolfo maggiore rispetto agli anni precedenti per ottenere un prodotto finale comparabile.[^126]
 
-# Capitolo 3:[^118] Designazione
+# Capitolo 3:[^127] Designazione
 
-###### Art. 17 Prodotti non destinati all’alimentazione[^119]
+###### Art. 17 Prodotti non destinati all’alimentazione[^128]
 
 <sup>1</sup>
 
@@ -576,14 +594,14 @@ I prodotti non destinati all’alimentazione possono essere designati come prodo
 
 - a. la designazione verte chiaramente sulla produzione agricola;
 - b. i prodotti sono stati ottenuti o preparati biologicamente o sono stati importati secondo l’articolo 22;
-- c.[^120] i prodotti sono stati ottenuti, preparati, importati, immagazzinati o commercializzati da un’azienda sottoposta a un sistema di controllo previsto nel capitolo 5.
-- d.[^121] ...
+- c.[^129] i prodotti sono stati ottenuti, preparati, importati, immagazzinati o commercializzati da un’azienda sottoposta a un sistema di controllo previsto nel capitolo 5.
+- d.[^130] ...
 
-<sup>2</sup> Il DEFR può emanare prescrizioni supplementari relative agli alimenti per animali, al materiale vegetativo di moltiplicazione e alle sementi per la coltura.[^122]
+<sup>2</sup> Il DEFR può emanare prescrizioni supplementari relative agli alimenti per animali, al materiale vegetativo di moltiplicazione e alle sementi per la coltura.[^131]
 
-<sup>3</sup> ...[^123]
+<sup>3</sup> ...[^132]
 
-###### Art. 18[^124] Derrate alimentari trasformate
+###### Art. 18[^133] Derrate alimentari trasformate
 
 <sup>1</sup>
 
@@ -608,11 +626,15 @@ Le designazioni secondo l’articolo 2 capoverso 2 possono essere utilizzate nel
 
 <sup>6</sup> Le designazioni e l’indicazione della percentuale di cui al capoverso 5 compaiono con lo stesso colore, la stessa grandezza e gli stessi caratteri impiegati per le altre indicazioni nell’elenco degli ingredienti.
 
-###### Art. 19[^125]
+###### Art. 18a[^134] Aromi
 
-###### Art. 20 Prodotti provenienti da aziende in conversione[^126]
+Per gli aromi possono essere utilizzate le designazioni secondo l’articolo 2 capoverso 2 soltanto se si tratta di preparazioni aromatiche o sostanze aromatizzanti naturali autorizzate conformemente all’articolo 16*k* per la trasformazione e se i loro componenti aromatizzanti e coadiuvanti per componenti aromatizzanti sono tutti di origine biologica.
 
-<sup>1</sup> I prodotti provenienti dalle aziende in conversione e designati secondo gli articoli 17 o 18 capoverso 1 devono essere provvisti della menzione di conversione «ottenuto nel quadro della conversione all’agricoltura biologica».[^127]
+###### Art. 19[^135]
+
+###### Art. 20 Prodotti provenienti da aziende in conversione[^136]
+
+<sup>1</sup> I prodotti provenienti dalle aziende in conversione e designati secondo gli articoli 17 o 18 capoverso 1 devono essere provvisti della menzione di conversione «ottenuto nel quadro della conversione all’agricoltura biologica».[^137]
 
 <sup>2</sup> I prodotti provenienti da aziende in conversione possono essere designati come prodotti biologici soltanto quattro mesi dopo la data di conversione.
 
@@ -620,15 +642,15 @@ Le designazioni secondo l’articolo 2 capoverso 2 possono essere utilizzate nel
 
 <sup>4</sup> La menzione di conversione non deve essere più vistosa della denominazione specifica per quanto concerne il colore, la grandezza e i caratteri. Le parole «agricoltura biologica» non devono risaltare maggiormente delle parole «prodotto nel quadro della conversione»; le indicazioni concernenti l’agricoltura biologica non devono essere più vistose della menzione di conversione per quanto concerne il colore, la grandezza e i caratteri.
 
-<sup>5</sup> Gli ingredienti di origine agricola provenienti dalle aziende in conversione possono essere designati come tali per mezzo della menzione di conversione nelle indicazioni secondo l’articolo 18 capoversi 2 e 3. Tuttavia non possono essere presi in considerazione nel calcolo della percentuale totale di ingredienti biologici di cui all’articolo 18 capoverso 5.[^128]
+<sup>5</sup> Gli ingredienti di origine agricola provenienti dalle aziende in conversione possono essere designati come tali per mezzo della menzione di conversione nelle indicazioni secondo l’articolo 18 capoversi 2 e 3. Tuttavia non possono essere presi in considerazione nel calcolo della percentuale totale di ingredienti biologici di cui all’articolo 18 capoverso 5.[^138]
 
-<sup>6</sup> La denominazione specifica può fare riferimento all’agricoltura biologica soltanto se il prodotto contiene al massimo un ingrediente di origine agricola.[^129]
+<sup>6</sup> La denominazione specifica può fare riferimento all’agricoltura biologica soltanto se il prodotto contiene al massimo un ingrediente di origine agricola.[^139]
 
 <sup>7</sup> I prodotti provenienti dalle aziende che si convertono per tappe possono essere designati senza menzione di conversione se la particella di cui trattasi è in conversione da almeno due anni e tutte le branche dell’azienda sono in conversione.
 
-###### Art. 21[^130]
+###### Art. 21[^140]
 
-###### Art. 21a[^131] Designazione degli alimenti per animali
+###### Art. 21a[^141] Designazione degli alimenti per animali
 
 <sup>1</sup>
 
@@ -640,16 +662,16 @@ Le denominazioni di cui all’articolo 2 capoverso 2 possono essere utilizzate p
 
 <sup>2</sup> Per gli alimenti trasformati per animali che non soddisfano una delle esigenze di cui al capoverso 1 lettera b o c può essere utilizzata solo l’indicazione «può essere impiegato nell’agricoltura biologica conformemente all’ordinanza sull’agricoltura biologica».
 
-###### Art. 21b Esigenze complementari in materia di designazione degli alimenti per animali[^132]
+###### Art. 21b Esigenze complementari in materia di designazione degli alimenti per animali[^142]
 
 Le indicazioni di cui all’articolo 21*a* devono soddisfare le esigenze seguenti:
 
 - a. non devono risaltare per colore, forma o stile di scrittura maggiormente della descrizione o della designazione dell’alimento per animali;
 - b. devono essere accompagnate nello stesso campo visivo, per quanto riguarda la materia organica, dalla menzione della percentuale di alimenti per animali prodotti a partire da superfici biologiche e da quella di alimenti prodotti da superfici in conversione;
-- c.[^133] ...
+- c.[^143] ...
 - d. devono enumerare le designazioni delle materie prime di alimenti per animali provenienti dalla coltura biologica o da una coltura in conversione.
 
-###### Art. 21c[^134] Disposizioni comuni relative alla designazione
+###### Art. 21c[^144] Disposizioni comuni relative alla designazione
 
 <sup>1</sup>
 
@@ -659,7 +681,7 @@ Sul prodotto deve figurare il numero di codice dell’ente di certificazione com
 - b. contenere una designazione che si riferisce alla produzione biologica;
 - c. contenere un numero di riferimento attribuito dal Servizio di accreditamento svizzero o, nel caso di prodotti certificati da enti stranieri, dall’autorità competente.
 
-<sup>2</sup> L’UFAG può emanare istruzioni sul formato del numero di codice.[^135]
+<sup>2</sup> L’UFAG può emanare istruzioni sul formato del numero di codice.[^145]
 
 # Capitolo 4: Prodotti importati
 
@@ -667,24 +689,24 @@ Sul prodotto deve figurare il numero di codice dell’ente di certificazione com
 
 I prodotti importati possono essere designati come prodotti biologici:
 
-- a.[^136] se sono stati ottenuti e preparati secondo norme equivalenti a quelle stabilite nei capitoli 2, 2*a* e 3;
-- b. se la produzione è sottoposta a una procedura di controllo equivalente a quella del capitolo 5.
+- a.[^146] se sono stati ottenuti e preparati secondo norme equivalenti a quelle stabilite nei capitoli 2, 2*a* e 3;
+- b.[^147] se la produzione è sottoposta a una procedura di controllo e di certificazione equivalente a quella del capitolo 5 o corrispondente alla procedura di controllo e di certificazione per gruppi di operatori di cui agli articoli 34–36 del regolamento (UE) 2018/848[^148].
 
 ###### Art. 23 Elenco dei Paesi
 
-<sup>1</sup> L’UFAG allestisce un elenco dei Paesi che possono garantire, per quanto riguarda i loro prodotti, l’adempimento delle condizioni di cui all’articolo 22.[^137]
+<sup>1</sup> L’UFAG allestisce un elenco dei Paesi che possono garantire, per quanto riguarda i loro prodotti, l’adempimento delle condizioni di cui all’articolo 22.[^149]
 
 <sup>2</sup> L’elenco deve indicare per ogni Paese l’autorità competente nonché gli enti riconosciuti di certificazione. Inoltre il DEFR può specificare i prodotti, le regioni o le imprese.
 
-###### Art. 23a[^138] Riconoscimento degli enti di certificazione e delle autorità di controllo al di fuori dell’elenco dei Paesi
+###### Art. 23a[^150] Riconoscimento degli enti di certificazione e delle autorità di controllo al di fuori dell’elenco dei Paesi
 
-<sup>1</sup> Sono riconosciuti gli enti di certificazione e le autorità di controllo che secondo la procedura di cui all’articolo 16 del regolamento (CE) n. 1235/2008[^139] figurano nell’elenco di cui all’articolo 10 dello stesso regolamento e nell’allegato IV ivi menzionato nella versione vigente nell’UE. Essi possono attestare che i prodotti importati soddisfano le condizioni di cui all’articolo 22 lettera a.[^140]
+<sup>1</sup> Sono riconosciuti gli enti di certificazione e le autorità di controllo riconosciuti secondo la procedura di cui all’articolo 46 del regolamento (UE) 2018/848[^151] e che figurano nell’allegato II nella versione vigente del regolamento di esecuzione (UE) 2021/2325[^152]. Essi possono attestare che i prodotti importati soddisfano le condizioni di cui all’articolo 22 lettera a.[^153]
 
-<sup>2</sup> L’UFAG può, su domanda, riconoscere altri enti di certificazione e autorità di controllo che non figurano nell’elenco di cui al capoverso 1 né in quello di cui all’articolo 23, includendoli in un elenco, se gli enti di certificazione e le autorità di controllo provano che i prodotti interessati soddisfano le condizioni di cui all’articolo 22.[^141]
+<sup>2</sup> L’UFAG può, su domanda, riconoscere altri enti di certificazione e autorità di controllo che non figurano nell’elenco di cui al capoverso 1 né in quello di cui all’articolo 23, includendoli in un elenco, se gli enti di certificazione e le autorità di controllo provano che i prodotti interessati soddisfano le condizioni di cui all’articolo 22.[^154]
 
-<sup>3</sup> Le domande di inclusione nell’elenco vanno inoltrate all’UFAG. La documentazione contiene tutte le informazioni necessarie per verificare se gli enti di certificazione e le autorità di controllo soddisfano le condizioni di cui all’articolo 22.[^142]
+<sup>3</sup> Le domande di inclusione nell’elenco vanno inoltrate all’UFAG. La documentazione contiene tutte le informazioni necessarie per verificare se gli enti di certificazione e le autorità di controllo soddisfano le condizioni di cui all’articolo 22.[^155]
 
-<sup>4</sup> Per ogni ente di certificazione e autorità di controllo di cui al capoverso 2 l’UFAG indica nell’elenco i Paesi, i numeri di codice, le categorie di prodotti e le deroghe attinenti all’ente o all’autorità nonché, eventualmente, la durata di validità.[^143]
+<sup>4</sup> Per ogni ente di certificazione e autorità di controllo di cui al capoverso 2 l’UFAG indica nell’elenco i Paesi, i numeri di codice, le categorie di prodotti e le deroghe attinenti all’ente o all’autorità nonché, eventualmente, la durata di validità.[^156]
 
 <sup>5</sup>
 
@@ -700,9 +722,9 @@ Gli enti di certificazione e le autorità di controllo riconosciuti sono tenuti 
 
 <sup>8</sup> Devono presentare all’UFAG entro il 31 marzo un rapporto annuale.
 
-###### Art. 24[^144] Certificato di controllo
+###### Art. 24[^157] Certificato di controllo
 
-<sup>1</sup> Per le importazioni deve essere allestito un certificato di controllo nel sistema per la certificazione elettronica delle importazioni di prodotti biologici dell’UE (Traces) giusta il regolamento (CE) n. 1235/2008[^145]. Se l’invio è suddiviso in diverse partite prima della tassazione, per ogni partita risultante dalla suddivisione dev’essere allestito un certificato di controllo parziale in Traces.
+<sup>1</sup> Per le importazioni deve essere allestito un certificato di controllo nel sistema per la certificazione elettronica delle importazioni di prodotti biologici dell’UE (Traces) giusta il regolamento (UE) 2021/2306[^158]. Se l’invio è suddiviso in diverse partite prima della tassazione, per ogni partita risultante dalla suddivisione dev’essere allestito un certificato di controllo parziale in Traces.[^159]
 
 <sup>2</sup> La Svizzera usa il sistema d’informazione Traces dell’UE.
 
@@ -710,17 +732,17 @@ Gli enti di certificazione e le autorità di controllo riconosciuti sono tenuti 
 
 <sup>4</sup> Nei casi in cui il sistema d’informazione Traces non funzioni, è possibile rilasciare certificati di controllo e certificati di controllo parziali provvisti di una rispettiva indicazione senza utilizzare Traces.
 
-<sup>5</sup> Il DEFR disciplina i certificati di controllo e i certificati di controllo parziali in Traces nonché le procedure.[^146]
+<sup>5</sup> Il DEFR disciplina i certificati di controllo e i certificati di controllo parziali in Traces nonché le procedure.[^160]
 
-<sup>6</sup> L’UFAG può semplificare o sopprimere l’obbligo del certificato di controllo per importazioni provenienti da Paesi di cui all’articolo 23 o certificate da enti di cui all’articolo 23*a* capoverso 2.[^147]
+<sup>6</sup> L’UFAG può semplificare o sopprimere l’obbligo del certificato di controllo per importazioni provenienti da Paesi di cui all’articolo 23 o certificate da enti di cui all’articolo 23*a* capoverso 2.[^161]
 
-###### Art. 24a[^148]
+###### Art. 24a[^162]
 
 # Capitolo 5: Procedura di controllo
 
 ## Sezione 1: Obblighi delle imprese
 
-###### Art. 24a<sup>bis</sup>[^149] Obblighi generali
+###### Art. 24a<sup>bis</sup>[^163] Obblighi generali
 
 <sup>1</sup>
 
@@ -744,13 +766,13 @@ L’impresa è tenuta a:
 I produttori devono:
 
 - a. tenere una contabilità;
-- b.[^150] tenere un registro dettagliato della produzione vegetale, della detenzione di animali da reddito, nonché dell’utilizzazione di alimenti per animali e di materie ausiliarie;
+- b.[^164] tenere un registro dettagliato della produzione vegetale, della detenzione di animali da reddito, nonché dell’utilizzazione di alimenti per animali e di materie ausiliarie;
 - c. immagazzinare, nell’azienda biologica o, nel caso di aziende che praticano la frutticoltura e la viticoltura, nelle unità di produzione biologica, soltanto mezzi di produzione la cui utilizzazione è autorizzata nel quadro dell’agricoltura biologica;
 - d. a scopi d’ispezione, permettere all’ente di certificazione di accedere a tutti gli spazi di produzione e a tutte le particelle, mettere a sua disposizione la contabilità aziendale e le corrispondenti pezze giustificative e dargli tutte le informazioni utili.
 
 <sup>2</sup> Per il resto sono applicabili le disposizioni dell’allegato 1.
 
-###### Art. 26[^151] Imprese di preparazione, di importazione e di esportazione
+###### Art. 26[^165] Imprese di preparazione, di importazione e di esportazione
 
 <sup>1</sup>
 
@@ -766,34 +788,34 @@ Le imprese di preparazione, di importazione e di esportazione devono:
 
 <sup>3</sup> Per il resto sono applicabili le disposizioni dell’allegato 1.
 
-###### Art. 27 Imprese di commercializzazione e detentori di magazzini[^152]
+###### Art. 27 Imprese di commercializzazione e detentori di magazzini[^166]
 
 <sup>1</sup>
 
-Le imprese di commercializzazione e i detentori di magazzini devono:[^153]
+Le imprese di commercializzazione e i detentori di magazzini devono:[^167]
 
-- a.[^154] poter presentare le pezze giustificative di un’impresa certificata di produzione, di preparazione, di commercializzazione, di immagazzinamento o di importazione per tutti i prodotti rientranti nella presente ordinanza;
+- a.[^168] poter presentare le pezze giustificative di un’impresa certificata di produzione, di preparazione, di commercializzazione, di immagazzinamento o di importazione per tutti i prodotti rientranti nella presente ordinanza;
 - b. immagazzinare separatamente i prodotti che non rientrano nella presente ordinanza;
 - c. prendere tutti i provvedimenti necessari per identificare le partite di merci e per evitare qualsiasi confusione con i prodotti che non sono stati ottenuti conformemente alla presente ordinanza;
-- d.[^155] a scopi d’ispezione, permettere all’ente di certificazione di accedere agli spazi di produzione e particelle, mettere a sua disposizione la contabilità e le corrispondenti pezze giustificative e dargli tutte le informazioni utili.
+- d.[^169] a scopi d’ispezione, permettere all’ente di certificazione di accedere agli spazi di produzione e particelle, mettere a sua disposizione la contabilità e le corrispondenti pezze giustificative e dargli tutte le informazioni utili.
 
 <sup>2</sup> Per il resto sono applicabili le disposizioni dell’allegato 1.
 
-###### Art. 27a[^156] Esigenze specifiche per il controllo di prodotti d’origine animale
+###### Art. 27a[^170] Esigenze specifiche per il controllo di prodotti d’origine animale
 
 <sup>1</sup> Per la produzione di carne, occorre procedere a tutti i controlli, a tutti gli stadi della produzione dalla macellazione, passando per il trinciamento e qualsiasi altra preparazione fino alla vendita al consumatore, necessari per provare, nella misura in cui la tecnica lo permetta, la tracciabilità dei prodotti animali lungo la catena di produzione, trasformazione e preparazione, dall’unità di produzione degli animali fino all’unità responsabile del condizionamento finale e /o etichettatura.
 
 <sup>2</sup> Per i prodotti animali diversi dalla carne, altre disposizioni che permettono di provarne la tracciabilità sono fissate nell’allegato 1.
 
-## Sezione 2: Esigenze per gli enti di certificazione[^157]
+## Sezione 2: Esigenze per gli enti di certificazione[^171]
 
-###### Art. 28[^158] Esigenze e oneri
+###### Art. 28[^172] Esigenze e oneri
 
 <sup>1</sup>
 
 Gli enti di certificazione devono essere autorizzati, su domanda, dall’UFAG per la loro attività di controllo conformemente alla presente ordinanza. Ai fini dell’autorizzazione, gli enti di certificazione devono:
 
-- a. essere accreditati per la loro attività conformemente all’ordinanza del 17 giugno 1996[^159] sull’accreditamento e sulla designazione;
+- a. essere accreditati per la loro attività conformemente all’ordinanza del 17 giugno 1996[^173] sull’accreditamento e sulla designazione;
 - b. disporre di un’organizzazione ben definita nonché di una procedura di controllo standard per la certificazione e la vigilanza, in cui sono fissati segnatamente i criteri imposti come oneri alle imprese sottoposte al loro controllo, nonché un piano adeguato di provvedimenti applicabili in caso di irregolarità;
 - c. disporre delle competenze tecniche, delle attrezzature e delle infrastrutture necessarie per svolgere l’attività di controllo e certificazione secondo la presente ordinanza;
 - d. disporre di un adeguato numero di collaboratori con sufficienti conoscenze tecniche e sufficienti conoscenze degli elementi di rischio riguardanti la qualificazione del prodotto come biologico;
@@ -806,16 +828,16 @@ Gli enti di certificazione devono essere autorizzati, su domanda, dall’UFAG pe
 
 <sup>4</sup> L’UFAG può sospendere o revocare l’autorizzazione di un ente di certificazione se questi non adempie le esigenze e gli oneri. Informa immediatamente il Servizio d’accreditamento svizzero (SAS) della decisione.
 
-###### Art. 29[^160] Enti di certificazione esteri
+###### Art. 29[^174] Enti di certificazione esteri
 
-<sup>1</sup> L’UFAG, d’intesa con il SAS, riconosce enti di certificazione esteri per attività sul territorio svizzero se questi possono comprovare una qualificazione equivalente a quella richiesta in Svizzera.[^161]
+<sup>1</sup> L’UFAG, d’intesa con il SAS, riconosce enti di certificazione esteri per attività sul territorio svizzero se questi possono comprovare una qualificazione equivalente a quella richiesta in Svizzera.[^175]
 
 <sup>2</sup>
 
 Gli enti di certificazione devono segnatamente:
 
-- a.[^162] soddisfare le esigenze e gli oneri previsti nell’articolo 28;
-- b.[^163] ...
+- a.[^176] soddisfare le esigenze e gli oneri previsti nell’articolo 28;
+- b.[^177] ...
 - c. conoscere la legislazione svizzera pertinente.
 
 <sup>3</sup> Con la domanda di riconoscimento occorre dichiarare che le esigenze di cui ai capoversi 1 e 2 sono adempiute.
@@ -834,9 +856,9 @@ L’UFAG può accordare riconoscimenti limitati nel tempo e vincolarli a oneri. 
 
 <sup>6</sup> L’UFAG può annullare il riconoscimento se le esigenze, gli obblighi e gli oneri non sono adempiuti.
 
-## Sezione 3: Obblighi degli enti di certificazione[^164]
+## Sezione 3: Obblighi degli enti di certificazione[^178]
 
-###### Art. 30[^165] Controlli
+###### Art. 30[^179] Controlli
 
 <sup>1</sup> Gli enti di certificazione effettuano almeno un controllo annuo e, nel caso di conversione per tappe, almeno due controlli annui per impresa. Verificano se tutte le imprese che sottostanno all’obbligo di certificazione soddisfano integralmente le prescrizioni della presente ordinanza.
 
@@ -844,7 +866,7 @@ L’UFAG può accordare riconoscimenti limitati nel tempo e vincolarli a oneri. 
 
 <sup>3</sup> Almeno il 10 per cento di tutte le visite di ispezione e controllo effettuate secondo i capoversi 1 e 2 devono avvenire senza preavviso.
 
-###### Art. 30a[^166] Campionamento
+###### Art. 30a[^180] Campionamento
 
 <sup>1</sup> L’ente di certificazione deve prelevare campioni e analizzarli al fine di individuare i prodotti o le tecniche di produzione non autorizzati nella produzione biologica o eventuali contaminazioni da parte di questi, se vi è il sospetto che siffatti prodotti o tecniche di produzione siano stati utilizzati.
 
@@ -852,7 +874,7 @@ L’UFAG può accordare riconoscimenti limitati nel tempo e vincolarli a oneri. 
 
 <sup>3</sup> Il numero di campioni che l’ente di certificazione deve prelevare e analizzare ogni anno corrisponde ad almeno il 5 per cento del numero di imprese soggette al suo controllo. La selezione delle imprese presso le quali si devono prevelare i campioni è effettuata in base alla valutazione generale del rischio di inosservanza delle norme di produzione biologica. Detta valutazione tiene conto di tutte le fasi della produzione, della preparazione e della distribuzione.
 
-###### Art. 30a<sup>bis</sup>[^167] Valutazione dei rischi riguardanti le imprese
+###### Art. 30a<sup>bis</sup>[^181] Valutazione dei rischi riguardanti le imprese
 
 L’ente di certificazione presenta all’UFAG una documentazione inerente alla procedura di valutazione dei rischi riguardanti le imprese soggette al suo controllo. La valutazione dei rischi tiene conto dei risultati dei controlli precedenti, della quantità di prodotti interessati e del rischio di confusione tra prodotti biologici e non biologici. La valutazione dei rischi costituisce la base per determinare:
 
@@ -861,15 +883,26 @@ L’ente di certificazione presenta all’UFAG una documentazione inerente alla 
 - c. quali visite di ispezione e controllo secondo l’articolo 30 capoverso 3 effettuare senza preavviso;
 - d. presso quali imprese effettuare ispezioni e visite senza preavviso.
 
-###### Art. 30a<sup>ter</sup>[^168] Certificato
+###### Art. 30a<sup>ter</sup>[^182] Certificato
 
-<sup>1</sup> L’ente di certificazione di cui agli articoli 23*a*, 28 o 29, o eventualmente l’autorità di controllo di cui all’articolo 23*a*, rilascia un certificato a ogni impresa soggetta al suo controllo e che soddisfa, nella sfera delle proprie attività, i requisiti stabiliti nella presente ordinanza. Il certificato deve rendere conto dell’identità dell’impresa e del tipo o della gamma dei prodotti nonché del periodo di validità del certificato.
+<sup>1</sup> L’ente di certificazione di cui agli articoli 23*a*, 28 o 29, o eventualmente l’autorità di controllo di cui all’articolo 23*a*, rilascia un certificato a ogni impresa soggetta al suo controllo e che soddisfa, nella sfera delle proprie attività, i requisiti stabiliti nella presente ordinanza. Il certificato deve rendere conto almeno dell’identità dell’impresa, della categoria dei prodotti per cui è valido il certificato e del suo periodo di validità.
 
-<sup>2</sup> Il certificato può essere rilasciato anche in forma elettronica se la sua autenticità è provata con modalità elettroniche a prova di manomissione.
+<sup>2</sup>
 
-<sup>3</sup> Gli enti di certificazione sono obbligati a pubblicare un elenco comune aggiornato dei certificati validi. L’UFAG può prescrivere dove i certificati devono essere pubblicati.
+Per categorie di prodotti s’intendono:
 
-###### Art. 30b[^169] Provvedimenti di controllo
+- a. vegetali e prodotti vegetali non trasformati, inclusi sementi e altro materiale di moltiplicazione vegetale;
+- b. animali e prodotti animali non trasformati;
+- c. prodotti agricoli trasformati destinati a essere utilizzati come derrate alimentari;
+- d. alimenti per animali;
+- e. vino;
+- f. altri prodotti.
+
+<sup>3</sup> Il certificato può essere rilasciato anche in forma elettronica se la sua autenticità è provata con modalità elettroniche a prova di manomissione.
+
+<sup>4</sup> Gli enti di certificazione sono obbligati a pubblicare un elenco comune aggiornato dei certificati validi. L’UFAG può prescrivere dove i certificati devono essere pubblicati.
+
+###### Art. 30b[^183] Provvedimenti di controllo
 
 <sup>1</sup>
 
@@ -880,11 +913,11 @@ L’ente di certificazione prende adeguati provvedimenti di controllo, segnatame
 
 <sup>2</sup> Il DEFR può fissare le esigenze minime concernenti questi provvedimenti di controllo.
 
-###### Art. 30c[^170] Rapporto
+###### Art. 30c[^184] Rapporto
 
 Ogni ispezione o controllo deve essere oggetto di un rapporto controfirmato dalla persona responsabile dell’impresa interessata.
 
-###### Art. 30d[^171] Elenco delle imprese sottoposte al controllo
+###### Art. 30d[^185] Elenco delle imprese sottoposte al controllo
 
 <sup>1</sup>
 
@@ -896,9 +929,9 @@ Gli enti di certificazione tengono a giorno un elenco delle imprese sottoposte a
 
 <sup>2</sup> Gli enti di certificazione trasmettono all’UFAG e agli organi del controllo cantonale delle derrate alimentari al più tardi ogni anno il 31 gennaio l’elenco delle imprese che erano sottoposte al loro controllo il 31 dicembre dell’anno precedente e di quelle iscritte per l’anno in corso e gli presentano annualmente un rapporto di sintesi vertente segnatamente sugli accordi relativi alle deroghe previste negli articoli 16*a* capoverso 6, 16*c* capoverso 3, 16*e* capoverso 2, 16*f* capoversi 5 e 6. L’UFAG può emanare istruzioni in proposito.
 
-<sup>3</sup> Il DEFR può emanare prescrizioni in materia di trasmissione dei dati secondo i capoversi 1 e 2.[^172]
+<sup>3</sup> Il DEFR può emanare prescrizioni in materia di trasmissione dei dati secondo i capoversi 1 e 2.[^186]
 
-###### Art. 30e[^173] Obbligo di notifica e scambio di informazioni
+###### Art. 30e[^187] Obbligo di notifica e scambio di informazioni
 
 <sup>1</sup> Se l’impresa o i suoi mandatari sono controllati da enti di certificazione differenti o da terzi incaricati dagli enti di certificazione, gli enti di certificazione interessati si scambiano, o scambiano con i terzi incaricati, le informazioni pertinenti alle operazioni soggette al loro controllo.
 
@@ -908,7 +941,7 @@ Gli enti di certificazione tengono a giorno un elenco delle imprese sottoposte a
 
 <sup>4</sup> Il nuovo ente di certificazione garantisce che l’impresa abbia risolto o stia risolvendo le situazioni di non conformità indicate nel rapporto dall’ente di certificazione precedente.
 
-<sup>4bis</sup> L’ente di certificazione comunica all’UFAG e alle competenti autorità cantonali preposte all’esecuzione le sue decisioni giusta gli articoli 7–9 della presente ordinanza.[^174]
+<sup>4bis</sup> L’ente di certificazione comunica all’UFAG e alle competenti autorità cantonali preposte all’esecuzione le sue decisioni giusta gli articoli 7–9 della presente ordinanza.[^188]
 
 <sup>5</sup>
 
@@ -920,13 +953,13 @@ L’ente di certificazione informa immediatamente l’UFAG e il competente organ
 
 <sup>6</sup> L’UFAG e il competente organo cantonale di controllo delle derrate alimentari possono esigere di ottenere dall’ente di certificazione qualsiasi altra informazione sulle irregolarità o infrazioni. L’ente di certificazione trasmette immediatamente queste informazioni.
 
-# Capitoli 6 e 7: [^175] ...
+# Capitoli 6 e 7: [^189] ...
 
 # Capitolo 8: Disposizioni finali
 
 ## Sezione 1: Esecuzione
 
-###### Art. 31[^176] UFAG
+###### Art. 31[^190] UFAG
 
 <sup>1</sup> L’esecuzione della presente ordinanza spetta all’UFAG, fatto salvo l’articolo 34. Se non si tratta di derrate alimentari, l’UFAG esegue la presente ordinanza secondo la legislazione sull’agricoltura.
 
@@ -942,7 +975,7 @@ L’UFAG:
 
 <sup>3</sup> Può far capo a esperti.
 
-###### Art. 32[^177] Vigilanza sugli enti di certificazione
+###### Art. 32[^191] Vigilanza sugli enti di certificazione
 
 <sup>1</sup>
 
@@ -955,11 +988,11 @@ Le attività di vigilanza dell’UFAG comprendono in particolare:
 
 <sup>3</sup> Nel quadro delle sue attività di vigilanza, assicura il rispetto delle esigenze di cui agli articoli 28 e 29 capoverso 2.
 
-<sup>4</sup> ...[^178]
+<sup>4</sup> ...[^192]
 
 <sup>5</sup> Può emanare istruzioni destinate all’ente di certificazione. Le istruzioni comprendono anche un elenco di misure per l’armonizzazione delle procedure degli enti di certificazione in caso di irregolarità.
 
-###### Art. 33[^179] Ispezione annuale degli enti di certificazione
+###### Art. 33[^193] Ispezione annuale degli enti di certificazione
 
 L’UFAG ispeziona annualmente gli enti di certificazione ammessi in Svizzera secondo gli articoli 28 e 29, se ciò non è garantito nel quadro dell’accreditamento. In tale occasione verifica in particolare se:
 
@@ -972,9 +1005,9 @@ L’UFAG ispeziona annualmente gli enti di certificazione ammessi in Svizzera se
   - 3. lo scambio di informazioni con altri enti di certificazione, o con i terzi incaricati da questi ultimi, e con le autorità di esecuzione competenti,
   - 4. lo svolgimento del controllo iniziale e dei successivi controlli delle imprese soggette al suo controllo,
   - 5. l’applicazione e il seguito delle misure prese secondo l’articolo 32 capoverso 5 in caso di irregolarità o infrazioni,
-  - 6. il rispetto delle prescrizioni della legge federale del 19 giugno 1992[^180] sulla protezione dei dati.
+  - 6. il rispetto delle prescrizioni della legge federale del 19 giugno 1992[^194] sulla protezione dei dati.
 
-###### Art. 33a[^181] Sistema d’informazione sulle sementi e sul materiale vegetativo di moltiplicazione biologici
+###### Art. 33a[^195] Sistema d’informazione sulle sementi e sul materiale vegetativo di moltiplicazione biologici
 
 <sup>1</sup>
 
@@ -992,7 +1025,7 @@ Il DEFR disciplina segnatamente:
 - a. le condizioni per la registrazione di una varietà nel sistema d’informazione;
 - b. le modalità d’accesso ai dati.
 
-###### Art. 34[^182] Cantoni
+###### Art. 34[^196] Cantoni
 
 <sup>1</sup> L’esecuzione della presente ordinanza secondo la legislazione sulle derrate alimentari spetta agli organi cantonali di controllo delle derrate alimentari.
 
@@ -1004,9 +1037,9 @@ Il DEFR disciplina segnatamente:
 
 <sup>5</sup> La mancata osservanza di prescrizioni della legislazione in materia di protezione delle acque, di protezione dell’ambiente nonché di protezione della natura e del paesaggio deve essere accertata mediante una decisione passata in giudicato.
 
-###### Art. 34a[^183] Esecuzione nel caso di alimenti per animali
+###### Art. 34a[^197] Esecuzione nel caso di alimenti per animali
 
-<sup>1</sup> Nel caso di alimenti per animali, l’esecuzione delle prescrizioni secondo la presente ordinanza spetta all’UFAG in tutte le fasi della produzione, della trasformazione e della distribuzione degli alimenti per animali nel quadro della regolamentazione di cui all’articolo 70 dell’ordinanza del 26 ottobre 2011[^184] sugli alimenti per animali.
+<sup>1</sup> Nel caso di alimenti per animali, l’esecuzione delle prescrizioni secondo la presente ordinanza spetta all’UFAG in tutte le fasi della produzione, della trasformazione e della distribuzione degli alimenti per animali nel quadro della regolamentazione di cui all’articolo 70 dell’ordinanza del 26 ottobre 2011[^198] sugli alimenti per animali.
 
 <sup>2</sup> Se l’UFAG constata infrazioni concernenti alimenti per animali adotta le necessarie misure amministrative. Informa il competente organo cantonale di controllo delle derrate alimentari e gli enti di certificazione.
 
@@ -1014,85 +1047,89 @@ Il DEFR disciplina segnatamente:
 
 ###### Art. 35
 
-...[^185]
+...[^199]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 36[^186]
+###### Art. 36[^200]
 
-###### Art. 36a[^187]
+###### Art. 36a[^201]
 
-###### Art. 37[^188]
+###### Art. 37[^202]
 
-###### Art. 38 Viticoltura[^189]
+###### Art. 38 Viticoltura[^203]
 
-<sup>1</sup> Fino al 31 dicembre 2008, singole particelle destinate alla viticoltura possono essere sfruttate in modo biologico indipendentemente dal resto dell’azienda, sempre che per il resto dell’azienda sia fornita la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD[^190].[^191]
+<sup>1</sup> Fino al 31 dicembre 2008, singole particelle destinate alla viticoltura possono essere sfruttate in modo biologico indipendentemente dal resto dell’azienda, sempre che per il resto dell’azienda sia fornita la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD[^204].[^205]
 
-<sup>1bis</sup> Le aziende che, in virtù della disposizione transitoria, secondo il capoverso 1 nel 2008 hanno sfruttato in modo biologico singole particelle destinate alla viticoltura indipendentemente dal resto dell’azienda possono sfruttare in modo biologico tali parcelle alle medesime condizioni ancora fino al 31 dicembre 2011.[^192]
+<sup>1bis</sup> Le aziende che, in virtù della disposizione transitoria, secondo il capoverso 1 nel 2008 hanno sfruttato in modo biologico singole particelle destinate alla viticoltura indipendentemente dal resto dell’azienda possono sfruttare in modo biologico tali parcelle alle medesime condizioni ancora fino al 31 dicembre 2011.[^206]
 
-<sup>2</sup> …[^193]
+<sup>2</sup> …[^207]
 
 <sup>3</sup> L’ente di certificazione prende i provvedimenti di controllo appropriati, segnatamente per quanto concerne i flussi di merci e i residui delle materie ausiliarie non autorizzate. Il DEFR può fissare le esigenze minime concernenti questi provvedimenti.
 
-<sup>4</sup> L’ente di certificazione notifica all’UFAG le aziende di cui al capoverso 1 immediatamente dopo l’inizio della procedura di controllo.[^194]
+<sup>4</sup> L’ente di certificazione notifica all’UFAG le aziende di cui al capoverso 1 immediatamente dopo l’inizio della procedura di controllo.[^208]
 
-###### Art. 39[^195] Sementi e materiale vegetativo di moltiplicazione
+###### Art. 39[^209] Sementi e materiale vegetativo di moltiplicazione
 
 Le sementi e il materiale vegetativo di moltiplicazione non conformi all’articolo 13*a* ordinati prima del 1° gennaio 2004 possono essere impiegati dopo tale data.
 
-###### Art. 39a e 39b[^196]
+###### Art. 39a e 39b[^210]
 
-###### Art. 39c[^197] Rispetto di norme generalmente ammesse per la detenzione di animali
+###### Art. 39c[^211] Rispetto di norme generalmente ammesse per la detenzione di animali
 
 Le norme generalmente ammesse dell’agricoltura biologica sono rispettate fino all’emanazione di prescrizioni relative alla detenzione di animali secondo l’articolo 15 capoverso 3.
 
-###### Art. 39d[^198] Stabulazione fissa
+###### Art. 39d[^212] Stabulazione fissa
 
 <sup>1</sup>
 
-I caprini possono essere tenuti attaccati fino al 31 dicembre 2022 negli edifici costruiti prima del 1° gennaio 2001, per quanto:[^199]
+I caprini possono essere tenuti attaccati fino al 31 dicembre 2022 negli edifici costruiti prima del 1° gennaio 2001, per quanto:[^213]
 
 - a. le prescrizioni sulle uscite regolari degli animali all’aria aperta siano rispettate; e
 - b. siano tenuti su superfici coperte di una lettiera abbondante e siano governati individualmente.
 
-<sup>2</sup> …[^200]
+<sup>2</sup> …[^214]
 
-###### Art. 39e[^201]
+###### Art. 39e[^215]
 
-###### Art. 39f[^202]
+###### Art. 39f[^216]
 
-###### Art. 39g[^203]
+###### Art. 39g[^217]
 
-###### Art. 39h[^204] Animali da trasferimento di embrioni
+###### Art. 39h[^218] Animali da trasferimento di embrioni
 
 Animali provenienti da un trasferimento di embrioni che erano già detenuti nell’azienda prima del 1° gennaio 2001 possono essere detenuti fino alla loro partenza conformemente alle disposizioni della presente ordinanza.
 
-###### Art. 39i[^205]
+###### Art. 39i[^219]
 
-###### Art. 39j[^206] Designazione
+###### Art. 39j[^220] Designazione
 
 Per la designazione dei prodotti valgono i seguenti termini transitori:
 
-- a.[^207] fino al 31 dicembre 2012 può essere indicato il numero di codice dell’ente di certificazione secondo il diritto anteriore. A partire dal 1° gennaio 2013 i prodotti e il materiale d’imballaggio possono essere ancora consegnati ai consumatori fino a loro esaurimento;
+- a.[^221] fino al 31 dicembre 2012 può essere indicato il numero di codice dell’ente di certificazione secondo il diritto anteriore. A partire dal 1° gennaio 2013 i prodotti e il materiale d’imballaggio possono essere ancora consegnati ai consumatori fino a loro esaurimento;
 - b. i lieviti e i prodotti a base di lieviti possono essere considerati ingredienti di origine non agricola fino al 31 dicembre 2013.
 
-###### Art. 39k[^208] Designazione degli alimenti per animali
+###### Art. 39k[^222] Designazione degli alimenti per animali
 
 <sup>1</sup> Gli alimenti per animali possono essere designati secondo il diritto anteriore fino al 31 dicembre 2014.
 
 <sup>2</sup> Le scorte di alimenti per animali presenti il 1° gennaio 2015 designate secondo il diritto anteriore possono essere vendute fino a esaurimento o utilizzate per l’alimentazione degli animali fino alla scadenza della data di conservabilità.
 
-###### Art. 39l[^209] Disposizione transitoria della modifica del 29 ottobre 2014
+###### Art. 39l[^223] Disposizione transitoria della modifica del 29 ottobre 2014
 
 Se l’UFAG ha rilasciato un’autorizzazione particolare secondo l’articolo 24 del diritto anteriore, i prodotti possono ancora essere commercializzati come biologici fino alla scadenza dell’autorizzazione. Le domande di rilascio di un’autorizzazione particolare inoltrate fino al 31 dicembre 2014 sono trattate secondo il diritto anteriore.
 
-###### Art. 39m[^210] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 39m[^224] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup> Fino al 31 dicembre 2018 i certificati di controllo possono essere rilasciati ancora in base al diritto anteriore.
 
 <sup>2</sup> L’inclusione nell’elenco degli enti di certificazione e delle autorità di controllo riconosciuti secondo l’articolo 23*a* sostituisce il precedente riconoscimento mediante decisione.
 
 <sup>3</sup> Gli enti svizzeri di certificazione già attivi prima dell’entrata in vigore della modifica del 18 ottobre 2017 nel quadro della presente ordinanza e accreditati secondo l’articolo 28 capoverso 1 lettera a, si considerano autorizzati in qualità di enti di certificazione secondo l’articolo 28 capoverso 1.
+
+###### Art. 39n[^225] Disposizione transitoria della modifica del 2 novembre 2022
+
+Fino al 31 dicembre 2023 è ancora possibile rilasciare certificati in virtù dell’articolo 30*a*<sup>ter</sup> del diritto anteriore.
 
 ## Sezione 4: Entrata in vigore
 
@@ -1190,7 +1227,7 @@ I dati relativi alla produzione vegetale sono annotati in un registro e tenuti p
 
 2. Le misure previste al numero 1.1 capoverso 1 lettera b, comprendono:
 
-- a. le registrazioni secondo l’allegato 1 numero 1 OPD[^211];
+- a. le registrazioni secondo l’allegato 1 numero 1 OPD[^226];
 - b. per quanto riguarda lo spargimento delle deiezioni animali, i contratti di presa a carico di concime aziendale conclusi con altre aziende di cui all’articolo 12 capoversi 4 e 6, che forniscono le prestazioni ecologiche richieste secondo l’OPD;
 - c. un piano di gestione per l’unità di produzione animale biologica.
 
@@ -1206,7 +1243,7 @@ Gli animali sono identificati in via permanente, mediante tecniche adatte a cias
 
 ## 3.3 Registrazioni
 
-Qualsiasi detentore di animali deve tenere un registro degli animali dell’azienda detentrice di animali, inteso a dare una descrizione completa del sistema di gestione del bestiame. Per gli animali della specie bovina, i bufali e i bisonti, per gli equidi nonché per gli animali delle specie ovina e caprina, questo registro può essere sostituito mediante l’elenco della banca dati sul traffico di animali ai sensi dell’articolo 36 capoverso 1 lettera b dell’ordinanza del 3 novembre 2021[^212] concernente Identitas AG e la banca dati sul traffico di animali. Il registro deve essere reso accessibile all’ente di certificazione. Deve contenere almeno le indicazioni seguenti:
+Qualsiasi detentore di animali deve tenere un registro degli animali dell’azienda detentrice di animali, inteso a dare una descrizione completa del sistema di gestione del bestiame. Per gli animali della specie bovina, i bufali e i bisonti, per gli equidi nonché per gli animali delle specie ovina e caprina, questo registro può essere sostituito mediante l’elenco della banca dati sul traffico di animali ai sensi dell’articolo 36 capoverso 1 lettera b dell’ordinanza del 3 novembre 2021[^227] concernente Identitas AG e la banca dati sul traffico di animali. Il registro deve essere reso accessibile all’ente di certificazione. Deve contenere almeno le indicazioni seguenti:
 
 - a. per quanto riguarda le entrate di animali: origine e data di entrata, periodo di conversione, marco d’identificazione, antecedenti veterinari;
 - b. per quanto riguarda le uscite di animali: età, numero di capi, peso in caso di macellazione, marco di identificazione e destinatario;
@@ -1356,8 +1393,8 @@ Allegato 2
 [^4]: RS 946.51
 [^5]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
 [^6]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^7]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3731).
-[^8]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^7]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^8]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
 [^9]: Introdotto dal n. I dell’O del 18 nov. 2009 (RU 2009 6317). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
 [^10]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 [^11]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
@@ -1375,7 +1412,7 @@ Allegato 2
 [^23]: Introdotta dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 [^24]: Introdotta dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 [^25]: Introdotta dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4831).
-[^26]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
+[^26]: [RU 1981 562, 1064; 1991 2345; 1995 1469 art. 59 n. 1; 2003 4181, 4803 all. n. 3; 2006 2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
 [^27]: RS 814.20
 [^28]: RS 814.01
 [^29]: RS 451
@@ -1402,163 +1439,178 @@ Allegato 2
 [^50]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
 [^51]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 [^52]: Nuova espr. giusta l’all. 2 n. 6 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RU 1999 2045). Di detta mod. è stato tenuto conto in tutto il presente testo.
-[^53]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^54]: [RU 1999 2045 2748 all. 5 n. 4, 2003 4793 n. I 6 5421, 2004 627 4089, 2005 81. RU 2005 3035 art. 68]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
-[^55]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^56]: Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5347). Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^57]: RS 910.13
+[^53]: Introdotto dal n. I dell’O del 18 nov. 2009 (RU 2009 6317). Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^54]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^55]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^56]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^57]: [RU 1999 2045, 2748 all. 5 n. 4; 2003 4793 n. I 6, 5421; 2004 627, 4089; 2005 81. RU 2005 3035 art. 68]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 [^58]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^59]: RS 910.13
-[^60]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^61]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^62]: RS 916.151
-[^63]: Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
-[^64]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
-[^65]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
-[^66]: Nuova espr. giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969). Di detta mod. è tenuto conto in tutto il presente testo.
-[^67]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^68]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^69]: RS 910.13
-[^70]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^71]: Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
-[^72]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^59]: Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5347). Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^60]: RS 910.13
+[^61]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^62]: RS 910.13
+[^63]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^64]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^65]: RS 916.151
+[^66]: Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
+[^67]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
+[^68]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
+[^69]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^70]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^71]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^72]: RS 910.13
 [^73]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^74]: RS 910.13
-[^75]: Abrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
-[^76]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3542). Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^74]: Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^75]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^76]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^77]: RS 910.13
-[^78]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^79]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^80]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^81]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^82]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^78]: Abrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
+[^79]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3542). Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^80]: RS 910.13
+[^81]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^82]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 [^83]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^84]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5527).
-[^85]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
-[^86]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^87]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^88]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^89]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^90]: Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^84]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^85]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^86]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^87]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5527).
+[^88]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
+[^89]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^90]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 [^91]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^92]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^93]: Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5309).
-[^94]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5823).
-[^95]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^96]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^97]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^98]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^99]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^92]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^93]: Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^94]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^95]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^96]: Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5309).
+[^97]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5823).
+[^98]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^99]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
 [^100]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^101]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^102]: Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
-[^103]: Abrogato dal n. I dell’O del 10 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4891).
-[^104]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^105]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^106]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5527). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
-[^107]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^108]: Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
-[^109]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^110]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^111]: Nuova espr. giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^112]: Abrogata dall’all. n. 1 dell’O del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2229).
-[^113]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^114]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^115]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^116]: Introdotto del n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^117]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^118]: Sezioni abrogate dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
-[^119]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^120]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^121]: Abrogata dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
-[^122]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5823).
-[^123]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3542). Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^124]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^125]: Abrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
-[^126]: Introdotta dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^127]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^128]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^129]: Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
-[^130]: Abrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
-[^131]: Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5347). Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^132]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^133]: Abrogata dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
-[^134]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^135]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
-[^136]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^137]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^138]: Introdotto dal n. I dell’O del 18 nov. 2009 (RU 2009 6317). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^139]: Regolamento (CE) n. 1235/2008 della Commissione, dell’8 dicembre 2008, recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi. GU L 334 del 12.12.2008, pag. 25; modificato da ultimo dal regolamento di esecuzione (UE) 2020/786 della Commissione, GU L 190 del 16.6.2020, pag. 20.
-[^140]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^141]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^142]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^143]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^144]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^145]: Regolamento (CE) n. 1235/2008 della Commissione, dell’8 dicembre 2008, recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi, GU L 334 del 12.12.2008, pag. 25; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1473 GU L 210 del 15.8.2017, pag. 4.
-[^146]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^147]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
-[^148]: Introdotto dal n. I dell’O del 26 giu. 2002 (RU 2002 1939). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
-[^149]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^150]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^151]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5823).
-[^152]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^153]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^154]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
-[^155]: Introdotta dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4831).
-[^156]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^157]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^158]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^159]: RS 946.512
-[^160]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^161]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^162]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^163]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
-[^164]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^165]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^166]: Introdotto dal n. I dell’O del 27 ott. 2010 (RU 2010 5859). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^167]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^168]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^169]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
-[^170]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
-[^171]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
-[^172]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^173]: Introdotto dal n. I dell’O del 27 ott. 2010 (RU 2010 5859). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^174]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^175]: Abrogati dal n. I dell’O del 7 dic. 1998, con effetto dal 1° gen. 1999 (RU 1999 399).
-[^176]: Originario dopo tit. cap. 6. Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^177]: Originario dopo tit. cap. 7. Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^178]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
+[^101]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^102]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^103]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^104]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^105]: Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^106]: Abrogato dal n. I dell’O del 10 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4891).
+[^107]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^108]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^109]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5527). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
+[^110]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^111]: Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^112]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^113]: Introdotta dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^114]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^115]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^116]: Nuova espr. giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^117]: Abrogata dall’all. n. 1 dell’O del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2229).
+[^118]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^119]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^120]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^121]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^122]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^123]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^124]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^125]: Introdotto del n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^126]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^127]: Sezioni abrogate dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
+[^128]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^129]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^130]: Abrogata dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
+[^131]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5823).
+[^132]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3542). Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^133]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^134]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^135]: Abrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
+[^136]: Introdotta dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^137]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^138]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^139]: Nuovo testo giusta il n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
+[^140]: Abrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
+[^141]: Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5347). Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^142]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^143]: Abrogata dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6317).
+[^144]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^145]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^146]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^147]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^148]: Regolamento (UE) 2018/848 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CE) n. 834/2007 del Consiglio, GU L 150 del 14.6.2018, pag. 1, modificato da ultimo dal regolamento delegato (UE) 2022/474, GU L 98 del 25.3.2022, pag. 1.
+[^149]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
+[^150]: Introdotto dal n. I dell’O del 18 nov. 2009 (RU 2009 6317). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^151]: Cfr. nota a piè di pagina all’articolo 22 lettera b.
+[^152]: Regolamento di esecuzione (UE) 2021/2325 della Commissione, del 16 dicembre 2021, che stabilisce, ai sensi del regolamento (UE) 2018/848 del Parlamento europeo e del Consiglio, l’elenco dei paesi terzi e l’elenco delle autorità e degli organismi di controllo riconosciuti a norma dell’articolo 33, paragrafi 2 e 3, del regolamento (CE) n. 834/2007 del Consiglio ai fini dell’importazione di prodotti biologici nell’Unione, versione della GU L 465 del 29.12.2021, pag. 8.
+[^153]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^154]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
+[^155]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
+[^156]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
+[^157]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^158]: Regolamento delegato (UE) 2021/2306 della Commissione, del 21 ottobre 2021, che integra il regolamento (UE) 2018/848 del Parlamento europeo e del Consiglio con norme relative ai controlli ufficiali delle partite di prodotti biologici e di prodotti in conversione destinati all’importazione nell’Unione e al certificato di ispezione, GU L 461 del 27.12.2021, pag. 13, modificato da ultimo dal regolamento delegato (UE) 2022/760, GU L 139 del 18.5.2022, pag. 13.
+[^159]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^160]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
+[^161]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5459).
+[^162]: Introdotto dal n. I dell’O del 26 giu. 2002 (RU 2002 1939). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
+[^163]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^164]: Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^165]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5823).
+[^166]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^167]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^168]: Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4891).
+[^169]: Introdotta dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4831).
+[^170]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^171]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^172]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^173]: RS 946.512
+[^174]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^175]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^176]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^177]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
+[^178]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
 [^179]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^180]: RS 235.1
-[^181]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
-[^182]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^183]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^184]: RS 916.307
-[^185]: Le mod. possono essere consultate alla RU 1997 2498.
-[^186]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^187]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^188]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^189]: Nuovo testo giusta il n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-[^190]: RS 910.13
-[^191]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^192]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
-[^193]: Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^194]: Introdotto dal n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
-[^195]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
-[^196]: Introdotti dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^197]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^198]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^199]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4181).
-[^200]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 542). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3731).
-[^201]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^202]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 23 nov. 2005, con effetto dal 1° gen. 2006 (RU 2005 5527).
-[^203]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^204]: Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
-[^205]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5527). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5309).
-[^206]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^207]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
-[^208]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^209]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^210]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^211]: RS 910.13
-[^212]: RS 916.404.1
+[^180]: Introdotto dal n. I dell’O del 27 ott. 2010 (RU 2010 5859). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^181]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^182]: Introdotto dal n. I dell’O del 29 ott. 2014 (RU 2014 3969). Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^183]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^184]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^185]: Introdotto dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^186]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^187]: Introdotto dal n. I dell’O del 27 ott. 2010 (RU 2010 5859). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^188]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^189]: Abrogati dal n. I dell’O del 7 dic. 1998, con effetto dal 1° gen. 1999 (RU 1999 399).
+[^190]: Originario dopo tit. cap. 6. Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^191]: Originario dopo tit. cap. 7. Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^192]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
+[^193]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^194]: RS 235.1
+[^195]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
+[^196]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^197]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^198]: RS 916.307
+[^199]: Le mod. possono essere consultate alla RU 1997 2498.
+[^200]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^201]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^202]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^203]: Nuovo testo giusta il n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^204]: RS 910.13
+[^205]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^206]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
+[^207]: Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^208]: Introdotto dal n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
+[^209]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
+[^210]: Introdotti dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^211]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^212]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^213]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4181).
+[^214]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 542). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3731).
+[^215]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^216]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 23 nov. 2005, con effetto dal 1° gen. 2006 (RU 2005 5527).
+[^217]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^218]: Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^219]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5527). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5309).
+[^220]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^221]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^222]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^223]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^224]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^225]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^226]: RS 910.13
+[^227]: RS 916.404.1
