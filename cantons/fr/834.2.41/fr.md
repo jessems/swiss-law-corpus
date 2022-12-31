@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/7440/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/7823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant la liste des établissements médico-sociaux du canton de Fribourg
 
-du 30.01.2018 (version entrée en vigueur le 01.01.2022)
+du 30.01.2018 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,9 +47,10 @@ Arrête:
   -  Home du Gibloux, 1726 Farvagny:
   -  Résidence Le Manoir, 1762 Givisiez:
   -  Villa Beausite, 1700 Fribourg:
+  -  Foyer Les Peupliers, 1724 Le Mouret:
 - b) Lits EMS long séjour AOS
-  -  Résidence Les Epinettes, 1723 Marly:
-  -  Home du Gibloux, 1726 Farvagny:
+  -  …
+  -  …
   -  Foyer Les Peupliers, 1724 Le Mouret:
 - c) Lits EMS court séjour reconnus
   -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne:
@@ -179,12 +180,14 @@ Arrête:
   -  EMS Les Grèves du Lac, 1544 Gletterens:
 - b) Lits EMS long séjour AOS
   -  Institution de santé pour religieux de Fribourg, 1700 Fribourg:
-  -  Lits EMS HFR, 1752 Villars-sur-Glâne:
-  -  Lits EMS HIB, 1470 Estavayer-le-Lac:
+  -  …
+  -  …
 - c) Lits EMS court séjour reconnus
   -  La Famille au Jardin, 1717 St. Ursen:
   -  EMS La Providence, 1700 Fribourg:
   -  Lits EMS HFR, Résidence palliative, 1752 Villars-sur-Glâne:
+  -  Lits EMS HFR, 1752 Villars-sur-Glâne:
+  -  Lits EMS HIB, 1470 Estavayer-le-Lac:
 - d) Places en foyer de jour
   -  La Famille au Jardin, 1717 St. Ursen:
 
@@ -253,6 +256,35 @@ Arrête:
 | 21.03.2022 | Art. 5 al. 1, b), 1. | abrogé | 01.01.2022 | 2022_033 |
 | 21.03.2022 | Art. 6 al. 1, d), 1. | modifié | 01.01.2022 | 2022_033 |
 | 21.03.2022 | Art. 8 al. 1, b), 3. | introduit | 01.01.2022 | 2022_033 |
+| 12.09.2023 | Art. 1 al. 1, a), 7. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 1 al. 1, a), 9. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 1 al. 1, a), 12. | introduit | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 1 al. 1, b), 1. | abrogé | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 1 al. 1, b), 2. | abrogé | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 1 al. 1, b), 3. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, a), 1. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, a), 3. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, a), 4. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, a), 5. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, c), 1. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, c), 3. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, c), 4. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 2 al. 1, c), 5. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 3 al. 1, a), 10. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 3 al. 1, b), 2. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 3 al. 1, d), 1. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 4 al. 1, a), 3. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 4 al. 1, a), 6. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 4 al. 1, b), 3. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 6 al. 1, d), 1. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 7 al. 1, a), 1. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 7 al. 1, c), 2. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 8 al. 1, b), 1. | modifié | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 8 al. 1, b), 2. | abrogé | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 8 al. 1, b), 3. | abrogé | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 8 al. 1, c), 4. | introduit | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 8 al. 1, c), 5. | introduit | 01.01.2023 | 2023_075 |
+| 12.09.2023 | Art. 8 al. 1, d), 1. | modifié | 01.01.2023 | 2023_075 |
 
 # Tableau des modifications – Par article
 
@@ -263,31 +295,51 @@ Arrête:
 | Art. 1 al. 1, a), 3. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 1 al. 1, a), 5. | abrogé | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 1 al. 1, a), 7. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 al. 1, a), 7. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 1 al. 1, a), 9. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 1 al. 1, a), 10. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 al. 1, a), 12. | introduit | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 1 al. 1, b), 1. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 al. 1, b), 1. | abrogé | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 1 al. 1, b), 2. | abrogé | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 1 al. 1, b), 3. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 1 al. 1, c), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 2 al. 1, a), 1. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, a), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, a), 3. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, a), 3. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, a), 4. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, a), 4. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, a), 5. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, a), 5. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 al. 1, c), 1. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, c), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, c), 3. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, c), 3. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, c), 4. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, c), 4. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 2 al. 1, c), 5. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 2 al. 1, c), 5. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 3 al. 1, a), 7. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 3 al. 1, a), 9. | abrogé | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 3 al. 1, a), 10. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 3 al. 1, a), 10. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 3 al. 1, b), 2. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 3 al. 1, b), 2. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 3 al. 1, c), 2. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 3 al. 1, d), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 4 al. 1, a), 1. | modifié | 13.03.2020 | 16.03.2020 | 2020_027 |
 | Art. 4 al. 1, a), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 al. 1, a), 3. | modifié | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 4 al. 1, a), 3. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 4 al. 1, a), 4. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, a), 5. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, a), 6. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 4 al. 1, b), 1. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, b), 2. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, b), 3. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 5 al. 1, a), 1. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
 | Art. 5 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 al. 1, b) | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
@@ -301,9 +353,18 @@ Arrête:
 | Art. 6 al. 1, b), 1. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 6 al. 1, b), 2. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 6 al. 1, d), 1. | modifié | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 6 al. 1, d), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 7 al. 1, a), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 7 al. 1, c), 2. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 8 al. 1, a), 2. | introduit | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 8 al. 1, a), 2. | abrogé | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 8 al. 1, a), 3. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 al. 1, b), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 8 al. 1, b), 2. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 al. 1, b), 2. | abrogé | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 8 al. 1, b), 3. | introduit | 21.03.2022 | 01.01.2022 | 2022_033 |
+| Art. 8 al. 1, b), 3. | abrogé | 12.09.2023 | 01.01.2023 | 2023_075 |
 | Art. 8 al. 1, c), 3. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 al. 1, c), 4. | introduit | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 8 al. 1, c), 5. | introduit | 12.09.2023 | 01.01.2023 | 2023_075 |
+| Art. 8 al. 1, d), 1. | modifié | 12.09.2023 | 01.01.2023 | 2023_075 |
