@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3271/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Pflegefinanzierung
 
-vom 14.12.2010 (Stand 01.01.2022)
+vom 14.12.2010 (Stand 01.01.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -37,20 +37,20 @@ als Verordnung:[^2]
 
 | Pflegestufe | Pflegebedarf in Minuten | Franken je Tag | Produkte auf der MiGeL[^7] in Franken je Tag\* | Gesamt Franken je Tag\* |
 |---|---|---|---|---|
-| 1 | bis 20 | 13.–\* | … | …\* |
-| 2 | 21–40 | 38.–\* | … | …\* |
-| 3 | 41–60 | 63.–\* | … | …\* |
-| 4 | 61–80 | 88.–\* | … | …\* |
-| 5 | 81–100 | 113.–\* | … | …\* |
-| 6 | 101–120 | 138.–\* | … | …\* |
-| 7 | 121–140 | 163.–\* | … | …\* |
-| 8 | 141–160 | 188.–\* | … | …\* |
-| 9 | 161–180 | 213.–\* | … | …\* |
-| 10 | 181–200 | 238.–\* | … | …\* |
-| 11 | 201–220 | 263.–\* | … | …\* |
-| 12 | über 220 | 288.–\* | … | …\* |
+| 1 | bis 20 | 13.65\* | … | …\* |
+| 2 | 21–40 | 39.90\* | … | …\* |
+| 3 | 41–60 | 66.15\* | … | …\* |
+| 4 | 61–80 | 92.40\* | … | …\* |
+| 5 | 81–100 | 118.65\* | … | …\* |
+| 6 | 101–120 | 144.90\* | … | …\* |
+| 7 | 121–140 | 171.15\* | … | …\* |
+| 8 | 141–160 | 197.40\* | … | …\* |
+| 9 | 161–180 | 223.65\* | … | …\* |
+| 10 | 181–200 | 249.90\* | … | …\* |
+| 11 | 201–220 | 276.15\* | … | …\* |
+| 12 | über 220 | 302.40\* | … | …\* |
 
-<sup>2</sup> Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für Einrichtungen, die auf der Pflegeheimliste[^8] als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.\*
+<sup>2</sup> Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für Einrichtungen, die auf der Pflegeheimliste[^8] als Sterbehospiz aufgeführt sind, jeweils um Fr. 79.– je Tag erhöht.\*
 
 ###### Art. 3 b) Bedarfsermittlungssysteme
 
@@ -161,9 +161,9 @@ als Verordnung:[^2]
 
 | Massnahmen | Franken je Pflegestunde |
 |---|---|
-| Abklärung und Beratung | 101.10 |
-| Untersuchung und Behandlung | 82.85 |
-| Grundpflege | 69.15 |
+| Abklärung und Beratung | 107.00\* |
+| Untersuchung und Behandlung | 90.00\* |
+| Grundpflege | 76.00\* |
 
 ###### Art. 12 b) Bedarfsermittlungssystem
 
@@ -203,34 +203,47 @@ nGS 46–8
 | Art. 1, Abs. 1 | geändert | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 1, Abs. 2 | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 2, Abs. 1, Tabelle, "1" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "1" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | eingefügt | 2018-020 | 19.12.2017 | 01.01.2018 |
 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | aufgehoben | 2021-078 | 28.09.2021 | 01.10.2021 |
 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | eingefügt | 2018-020 | 19.12.2017 | 01.01.2018 |
 | Art. 2, Abs. 1, Tabelle, "1" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | aufgehoben | 2021-078 | 28.09.2021 | 01.10.2021 |
 | Art. 2, Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "2" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "3" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "4" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "5" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "6" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "7" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "8" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "9" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "10" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "11" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 2, Abs. 1, Tabelle, "12" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 2 | eingefügt | 2018-041 | 03.04.2018 | 01.07.2018 |
+| Art. 2, Abs. 2 | geändert | 2022-067 | 06.12.2022 | 01.01.2023 |
 | Art. 3, Abs. 1 | geändert | 2021-078 | 28.09.2021 | 01.01.2022 |
 | Art. 4 | aufgehoben | 2021-078 | 28.09.2021 | 01.01.2022 |
 | Art. 4a | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
@@ -261,6 +274,9 @@ nGS 46–8
 | Art. 10, Abs. 1, l) | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10, Abs. 2 | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10a | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
+| Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
+| Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
+| Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
 | Art. 15a | eingefügt | 2021-078 | 28.09.2021 | 01.01.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -330,6 +346,22 @@ nGS 46–8
 | 28.09.2021 | 01.01.2022 | Art. 3, Abs. 1 | geändert | 2021-078 |
 | 28.09.2021 | 01.01.2022 | Art. 4 | aufgehoben | 2021-078 |
 | 28.09.2021 | 01.01.2022 | Art. 15a | eingefügt | 2021-078 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "1" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 2022-067 |
+| 06.12.2022 | 01.01.2023 | Art. 2, Abs. 2 | geändert | 2022-067 |
+| 20.12.2022 | 01.01.2023 | Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2022-082 |
+| 20.12.2022 | 01.01.2023 | Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2022-082 |
+| 20.12.2022 | 01.01.2023 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2022-082 |
 
 [^1]: sGS 331.2.
 [^2]: Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
