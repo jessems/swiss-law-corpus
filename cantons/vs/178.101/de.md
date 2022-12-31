@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211873/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Notariatsgesetz
 (RNG)
-vom 07.09.2005 (Stand 01.01.2022)
+vom 07.09.2005 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 57 Absatz 1 der Verfassung des Kantons Wallis und
@@ -124,7 +124,6 @@ Der Praktikant hat während seines Praktikums:
 
 a)
 b)
-
 c)
 
 regelmässig in den Diensten des Praktikumsmeisters zu arbeiten;
@@ -210,6 +209,10 @@ b) * der kantonalen Verwaltung, für die Vertreter der Dienststellen, die Tätig
 Sie besteht aus einem Präsidenten und 14 Mitgliedern. *
 
 178.101
+Die ernannten Kommissionsmitglieder müssen während des Zeitraums,
+für den sie ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen bleiben vorbehalten. *
+1ter
+
 Beide Landessprachen sind darin vertreten. Die Kommissionsmitglieder,
 welche die Prüfungen abnehmen und korrigieren, müssen die gleiche Landessprache wie der Kandidat sprechen. *
 2
@@ -262,22 +265,20 @@ d) Entschädigung
 
 Die Mitglieder der Prüfungskommission werden wie folgt entschädigt:
 
-a)
-b)
+a) * 600 Franken für die Vorbereitung der Themen;
+b) * 300 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
 c)
+300 Franken pro Kandidat, für die mündlichen Prüfungen;
+5
+
+178.101
 d)
 
-300 Franken für die Vorbereitung der Themen;
-150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
-300 Franken pro Kandidat, für die mündlichen Prüfungen;
 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 
 Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar.
 2
 
-5
-
-178.101
 Art. 13
 
 Verlauf der Prüfung
@@ -323,8 +324,11 @@ Die mündliche Prüfung erfolgt vor der Kommission oder der dazu bezeichneten Un
 
 2
 
+6
+
 Die mündliche Prüfung ist öffentlich.
 
+178.101
 Art. 16
 
 Bewertung der Prüfungen
@@ -336,9 +340,6 @@ bewertet. Die Note 4 bedeutet, dass die Prüfung bestanden ist. Die Notengebung 
 Der Kandidat erhält für die schriftliche Prüfung vier Noten, für jede schriftliche Prüfungsarbeit eine Note.
 2
 
-6
-
-178.101
 Für die mündliche Prüfung erhält der Kandidat vier Noten, eine Note für
 das Notariatsrecht, die Standesregeln und die Führung einer Kanzlei, eine
 Note für das öffentliche Bundes- und Kantonsrecht, eine Note für das Zivilrecht des Bundes und des Kantons und letztlich eine Note für das Schuldbetreibungs-und Konkursrecht, das internationale Privatrecht, das Verwaltungs- und Zivilverfahren sowie die allgemeinen Begriffe der kaufmännischen Buchführung.
@@ -378,6 +379,9 @@ eines triftigen Grundes entscheidet die Kommission.
 Der Kandidat, der beim Betrügen ertappt wird, hat die Prüfung nicht bestanden. Er kann frühestens nach einem Jahr erneut zur Prüfung antreten.
 3
 
+7
+
+178.101
 Art. 19
 
 Mitteilung des Prüfungsergebnisses
@@ -397,9 +401,6 @@ Das Departement teilt jedem Kandidaten den Entscheid der Kommission
 betreffend die Bewertung der Prüfungen mit.
 2
 
-7
-
-178.101
 Der Kandidat, der die mündliche Prüfung nicht bestanden hat, muss die
 schriftliche Prüfung nicht wiederholen, wenn er in sämtlichen Gebieten der
 schriftlichen Prüfung eine genügende Note erreicht hat.
@@ -431,6 +432,9 @@ Erteilung des Diploms
 Für die Erteilung des Diploms wird keine zusätzliche Gebühr erhoben, diese ist in der Prüfungsgebühr gemäss Artikel 8 Absatz 3 enthalten. *
 1
 
+8
+
+178.101
 2 Aufsichtskammer
 Art. 22
 
@@ -450,9 +454,6 @@ Wenn die Aufsichtskammer aufgrund Verhinderung oder Ausstand seiner
 Mitglieder nicht gültig tagen kann, ernennt der Walliser Notarenverband eines oder mehrere ausserordentliche Mitglieder.
 2
 
-8
-
-178.101
 Der Präsident der Kammer leitet die Untersuchung. In dringenden Fällen
 kann er alleine einen Entscheid erlassen, welcher in der nächsten Sitzung
 bestätigt oder widerrufen wird.
@@ -480,6 +481,9 @@ des Staatsrates verlesen wird:
 
 "Ich schöre im Namen Gottes/Ich verspreche bei meiner Ehre den mir anvertrauten Beruf des Notar gewissenhaft auszuüben, die Gesetze genau zu beachten und die mir übertragenen Pflichten mit aller Würde, Genauigkeit und
 Aufrichtigkeit wahrzunehmen."
+9
+
+178.101
 Diese Verlesung erwidert der Notar mit erhobener Hand mit den Worten:
 "Ich schwöre" oder "Ich verspreche".
 2
@@ -500,9 +504,6 @@ Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars, die Beze
 
 Es ist dem Notar verboten, das Siegel zu andern Zwecken zu gebrauchen.
 
-9
-
-178.101
 Art. 26
 
 Berufshaftpflichtversicherung
@@ -532,6 +533,9 @@ Mit seinem Beitritt zum Verband erfüllt der Notar seine Pflicht eine Sicherheit
 leisten.
 2
 
+10
+
+178.101
 Wenn der von Mehreren erlittene Schaden den Maximalbetrag übersteigt,
 reduzieren sich die Ansprüche des Einzelnen im Verhältnis ihrer durch Urteil
 oder Konvention vereinbarten Forderungen.
@@ -553,9 +557,6 @@ die Aushändigung eines zweiten Siegels. Die Bewilligung wird im Amtsblatt
 publiziert.
 3
 
-10
-
-178.101
 Die erlaubten Anzeigen im Sinne von Artikel 33 Absatz 1 Buchstabe a des
 Notariatsgesetzes sind auch für die Eröffnung eines Zweitsitzes anwendbar.
 4
@@ -587,6 +588,9 @@ Der Notar bewahrt die Buchhaltungsbelege, die Quittungen der Wertpapiere sowie d
 Beträge geeignet und getrennt klassiert auf.
 3
 
+11
+
+178.101
 5 Verwaltungsaufsicht
 Art. 30
 
@@ -603,9 +607,6 @@ Der ordentliche Inspektionsbericht muss dem Departement innert 30 Tagen
 nach der Inspektion zugestellt werden.
 3
 
-11
-
-178.101
 Art. 31
 
 Ausserordentliche Inspektion
@@ -638,6 +639,9 @@ Der Notar bestätigt in der Urkunde dass er die Parteien über das Bestehen
 und die Auswirkungen möglicher bestehender gesetzlicher Grundpfandrechte betreffend der verfassten Urkunde aufmerksam gemacht hat.
 1
 
+12
+
+178.101
 Art. 34
 
 Verkaufsurkunde in Zusammenhang mit einem Grundstück
@@ -661,9 +665,6 @@ Der Notar ist verpflichtet, den Vorkaufsberechtigten den gesetzlichen oder
 vertraglichen und vorgemerkten Vorkaufsfall anzuzeigen, sowie diesbezügliche Ausübungs- oder Verzichtserklärungen entgegenzunehmen.
 1
 
-12
-
-178.101
 Art. 36
 
 Eidesstattliche Erklärung
@@ -696,6 +697,9 @@ Dies gilt auch für die Kopie der Urkunden, die im Original ausgehändigt
 wurden.
 2
 
+13
+
+178.101
 7 Verzeichnisse
 Art. 39
 
@@ -715,9 +719,6 @@ Das Verzeichnis der Urschriften und jenes der im Original ausgehändigten
 Urkunden werden jährlich chronologisch geordnet.
 1
 
-13
-
-178.101
 Das Verzeichnis der letztwilligen Verfügungen wird unabhängig vom Empfangsjahr fortlaufend chronologisch geordnet.
 2
 
@@ -753,6 +754,9 @@ Die Testamente und die Erbverträge sind gesondert in Archivkästen chronologisc
 Auf jedem Archivkasten werden die darin enthaltenen Nummern der Verzeichnisse und der Urkunden angegeben.
 3
 
+14
+
+178.101
 Die Urkunden, handschriftlichen Testamente oder andere anvertrauten Dokumente müssen aufbewahrt werden. Die Kopien der im Original ausgehändigten Urkunden, alle in diesen Urkunden erwähnten Belege sowie die Verzeichnisse werden vom Notar gegen Beschädigungen, Diebstahl und Indiskretion geschützt.
 4
 
@@ -761,9 +765,6 @@ Inspektor die Verzeichnisse, die Urkunden und die in Artikel 26 Absatz 2 des
 Notariatsgesetz erwähnten Dokumente aushändigen.
 5
 
-14
-
-178.101
 Art. 43
 
 Archive
@@ -805,6 +806,9 @@ Sobald er Kenntnis vom Tod des Testators oder einer Partei der Urkunde
 hat, informiert er diesbezüglich gemäss den Bestimmungen des Bundesrechts die zuständige Behörde.
 3
 
+15
+
+178.101
 Art. 45
 
 Walliser Testamentszentrale
@@ -821,9 +825,6 @@ Für jede Eintragung oder Auszug der Walliser Testamentszentrale wird
 eine Gebühr von 20 Franken erhoben.
 3
 
-15
-
-178.101
 Die kantonale Dienststelle für die Grundbuchämter ist für die Walliser Testamentszentrale verantwortlich. Sie kann in diesem Bereich Weisungen erlassen.
 4
 
@@ -835,7 +836,6 @@ b) Anmeldung
 Die von Notar gemachte Anmeldung enthält:
 
 a)
-
 b)
 c)
 
@@ -868,6 +868,9 @@ Die Gemeinderichter, die Notare und alle Personen, die ein berechtigtes Interess
 der Zentrale anfragen, ob ein Testament angemeldet wurde.
 1
 
+16
+
+178.101
 10 Übergangs- und Schlussbestimmungen
 Art. 49
 
@@ -879,9 +882,6 @@ Ohne gegenteilige Bestimmungen ist vorliegendes Regelement nach dessen Inkrafttr
 Die aufgrund des alten Gesetzes geleisteten Sicherheiten werden nach Ablauf der Verjährungsfrist für Verantwortlichkeitsklagen zurückgegeben.
 2
 
-16
-
-178.101
 Die Führung der Register und die Aufbewahrung der Urkunden, die vor Inkrafttreten dieses Reglements eingegangen sind, bleiben dem alten Gesetz
 unterstellt.
 3
@@ -968,6 +968,9 @@ Beschluss
 01.12.2021
 01.12.2021
 01.12.2021
+21.12.2022
+21.12.2022
+21.12.2022
 
 Inkrafttreten
 01.01.2006
@@ -999,6 +1002,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -1030,6 +1036,9 @@ Art. 2 Abs. 1bis
 Art. 21 Abs. 1
 Titel T2
 Art. T2-1
+Art. 9 Abs. 1ter
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -1061,6 +1070,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 46/2005
@@ -1092,6 +1104,9 @@ RO/AGS 2021-164
 RO/AGS 2021-164
 RO/AGS 2021-164
 RO/AGS 2021-164
+RO/AGS 2022-106
+RO/AGS 2022-106
+RO/AGS 2022-106
 
 19
 
@@ -1116,7 +1131,10 @@ Art. 9 Abs. 1
 Art. 9 Abs. 1, a)
 Art. 9 Abs. 1, b)
 Art. 9 Abs. 1bis
+Art. 9 Abs. 1ter
 Art. 9 Abs. 2
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
 Art. 14 Abs. 3
 Art. 14 Abs. 4
 Art. 20 Abs. 1
@@ -1149,7 +1167,10 @@ Beschluss
 13.10.2021
 13.10.2021
 13.10.2021
+21.12.2022
 18.06.2014
+21.12.2022
+21.12.2022
 16.10.2019
 16.10.2019
 04.12.2013
@@ -1180,7 +1201,10 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2015
+01.01.2023
+01.01.2023
 01.12.2019
 01.12.2019
 01.03.2014
@@ -1211,6 +1235,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1242,7 +1269,10 @@ RO/AGS 2021-131
 RO/AGS 2021-131
 RO/AGS 2021-131
 RO/AGS 2021-131
+RO/AGS 2022-106
 BO/Abl. 26/2014
+RO/AGS 2022-106
+RO/AGS 2022-106
 RO/AGS 2019-088
 RO/AGS 2019-088
 BO/Abl. 9/2014

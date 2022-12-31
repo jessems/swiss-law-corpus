@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211873/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 (RLN)
-du 07.09.2005 (état 01.01.2022)
+du 07.09.2005 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
@@ -209,6 +209,10 @@ ayant des activités en rapport direct avec l'activité ministérielle du notair
 
 Elle comprend un président et 14 membres. *
 
+Une fois nommés, les membres de la commission sont tenus de siéger
+pendant la période pour laquelle ils ont été nommés, sous réserve de démission pour justes motifs. *
+1ter
+
 Les deux langues officielles doivent être représentées. Les membres de la
 commission qui font passer et qui corrigent les examens doivent parler la
 même langue officielle que le candidat. *
@@ -232,14 +236,14 @@ Les dispositions de la loi sur la procédure et la juridiction administratives
 concernant la récusation s'appliquent aux membres de la commission.
 1
 
+4
+
+178.101
 En cas de récusation des membres ou de leurs suppléants, le Conseil
 d'Etat désigne les remplaçants; la composition de la commission doit rester
 celle prévue par le présent règlement.
 2
 
-4
-
-178.101
 Art. 11
 1
 
@@ -264,16 +268,16 @@ d) Rémunération
 
 Les membres de la commission perçoivent les indemnités suivantes:
 
-a)
-b)
+a) *
+b) *
 c)
 d)
 2
 
 c) Organisation
 
-300 francs pour la préparation des thèmes;
-150 francs par candidat, pour la correction des épreuves écrites;
+600 francs pour la préparation des thèmes;
+300 francs par candidat, pour la correction des épreuves écrites;
 300 francs par candidat, pour les épreuves orales;
 150 francs pour la surveillance des épreuves écrites.
 
@@ -306,6 +310,9 @@ Le candidat a quatre heures à sa disposition pour chaque épreuve écrite.
 Chaque épreuve se déroule sans interruption, la surveillance étant organisée par la commission.
 2
 
+5
+
+178.101
 Il est mis à disposition de chaque candidat une donnée d’examen sur un
 support papier ainsi qu’un accès informatique limité aux législations fédérale
 et cantonale. *
@@ -316,9 +323,6 @@ examens, notamment en utilisant des moyens non autorisés, est exclu de la
 session et considéré comme y ayant échoué. *
 4
 
-5
-
-178.101
 Art. 15
 
 c) Epreuves orales
@@ -370,10 +374,14 @@ ensemble:
 1
 
 a)
+6
+
+trois fois la note 3.5 ou une note plus faible;
+
+178.101
 b)
 c)
 
-trois fois la note 3.5 ou une note plus faible;
 deux fois la note 2.5 ou une note plus faible;
 une fois la note 1.
 
@@ -384,9 +392,6 @@ pas ou abandonne l'épreuve en cours, est censé avoir échoué. La commission d
 Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se représenter à l'examen qu'au plus tôt une année après.
 3
 
-6
-
-178.101
 Art. 19
 
 Notification des résultats
@@ -435,6 +440,9 @@ Délivrance du brevet
 L’émolument d’examen au sens de l’article 8 alinéa 3 comprend la délivrance du brevet. *
 1
 
+7
+
+178.101
 2 De la Chambre de surveillance
 Art. 22
 
@@ -444,9 +452,6 @@ La Chambre de surveillance prévient et réprime les atteintes à la dignité
 professionnelle en veillant au respect des règles professionnelles de l'Association (statuts, code de déontologie).
 1
 
-7
-
-178.101
 Art. 23
 
 Composition et délibérations
@@ -488,13 +493,14 @@ président du Conseil d'Etat:
 conscience la profession de notaire qui m'est confiée, d'observer fidèlement
 les lois et de respecter les devoirs de ma charge avec dignité, exactitude et
 honnêteté."
-Cette lecture terminée, le notaire lève la main et prononce les mots: "Je le
-jure" ou "je le promets".
-2
 
 8
 
 178.101
+Cette lecture terminée, le notaire lève la main et prononce les mots: "Je le
+jure" ou "je le promets".
+2
+
 Art. 25
 
 Sceau
@@ -542,12 +548,12 @@ Par son adhésion à l'Association, le notaire satisfait à son obligation de
 fournir des sûretés au sens de l'article 19 alinéa 1 lettre b de la loi sur le notariat.
 2
 
-Si le préjudice subi par plusieurs lésés excède le montant maximal des sûretés, les prétentions de chacun se réduisent proportionnellement au montant de leurs créances, arrêtées par le jugement ou la convention.
-3
-
 9
 
 178.101
+Si le préjudice subi par plusieurs lésés excède le montant maximal des sûretés, les prétentions de chacun se réduisent proportionnellement au montant de leurs créances, arrêtées par le jugement ou la convention.
+3
+
 Art. 28
 
 Etude secondaire
@@ -590,14 +596,14 @@ La comptabilité est conservée et tenue à jour à l'étude. Elle peut être te
 par système informatique.
 2
 
+10
+
+178.101
 Le notaire conservera, classés de manière appropriée et séparément, les
 pièces justificatives des comptes, les reçus concernant les papiers-valeurs,
 ainsi que les quittances ou récépissés séparés pour les montants en espèces versés.
 3
 
-10
-
-178.101
 5 Surveillance administrative
 Art. 30
 
@@ -957,7 +963,7 @@ l'article 2 alinéa 1bis relative à la durée de pratique.
 178.101
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
 Elément
 
@@ -1003,6 +1009,9 @@ BO/Abl. 46/2005
 01.12.2021
 01.12.2021
 01.12.2021
+21.12.2022
+21.12.2022
+21.12.2022
 
 01.01.2008
 17.06.2011
@@ -1032,6 +1041,9 @@ BO/Abl. 46/2005
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
 
 Art. 20 al. 2
 Art. 1 al. 5
@@ -1061,6 +1073,9 @@ Art. 2 al. 1bis
 Art. 21 al. 1
 Titre T2
 Art. T2-1
+Art. 9 al. 1ter
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
 
 première
 version
@@ -1092,6 +1107,9 @@ introduit
 modifié
 introduit
 introduit
+introduit
+modifié
+modifié
 
 18
 
@@ -1123,13 +1141,16 @@ RO/AGS 2021-164
 RO/AGS 2021-164
 RO/AGS 2021-164
 RO/AGS 2021-164
+RO/AGS 2022-106
+RO/AGS 2022-106
+RO/AGS 2022-106
 
 178.101
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
 
@@ -1155,7 +1176,10 @@ Art. 9 al. 1
 Art. 9 al. 1, a)
 Art. 9 al. 1, b)
 Art. 9 al. 1bis
+Art. 9 al. 1ter
 Art. 9 al. 2
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
 Art. 14 al. 3
 Art. 14 al. 4
 Art. 20 al. 1
@@ -1184,7 +1208,10 @@ Art. T2-1
 13.10.2021
 13.10.2021
 13.10.2021
+21.12.2022
 18.06.2014
+21.12.2022
+21.12.2022
 16.10.2019
 16.10.2019
 04.12.2013
@@ -1213,7 +1240,10 @@ Art. T2-1
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2015
+01.01.2023
+01.01.2023
 01.12.2019
 01.12.2019
 01.03.2014
@@ -1248,6 +1278,9 @@ modifié
 introduit
 introduit
 introduit
+introduit
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -1278,7 +1311,10 @@ RO/AGS 2021-131
 RO/AGS 2021-131
 RO/AGS 2021-131
 RO/AGS 2021-131
+RO/AGS 2022-106
 BO/Abl. 26/2014
+RO/AGS 2022-106
+RO/AGS 2022-106
 RO/AGS 2019-088
 RO/AGS 2019-088
 BO/Abl. 9/2014
