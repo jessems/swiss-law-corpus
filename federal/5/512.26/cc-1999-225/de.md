@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/225"
 title: "Verordnung vom 14. April 1999 über die Ausbildung der Truppe bei polizeilichen Einsätzen (VATPE)"
 short: "VATPE"
 lang: "de"
-version: "1999-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/225/19990501/de/xml/fedlex-data-admin-ch-eli-cc-1999-225-19990501-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/225/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-225-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,13 @@ format: "akn"
 
 Verordnung<br>über die Ausbildung der Truppe <br>bei polizeilichen Einsätzen
 
-vom 14. April 1999 (Stand am 1. Mai 1999)
+(VATPE)[^1]
+
+vom 14. April 1999 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 54, 92 Absatz 4 und 150 Absatz 1 des Militärgesetzes (MG)[^1],
+gestützt auf die Artikel 54, 92 Absatz 4 und 150 Absatz 1 des Militärgesetzes (MG)[^2],
 
 verordnet:
 
@@ -47,13 +49,13 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 3 Auszubildende Truppen
 
-<sup>1</sup> Der Chef Heer bestimmt nach den Vorgaben des Generalstabschefs die Formationen, die im Rahmen von Einsätzen ziviler Polizeiorgane für subsidiäre Sicherungseinsätze ausgebildet werden.
+<sup>1</sup> Der Kommandant Heer[^3] bestimmt nach den Vorgaben des Chef Kommando Operationen[^4] die Formationen, die im Rahmen von Einsätzen ziviler Polizeiorgane für subsidiäre Sicherungseinsätze ausgebildet werden.
 
 <sup>2</sup> Für Aufgaben im Ordnungsdienst sind nur die Militärpolizei und das Festungswachtkorps auszubilden.
 
 ###### Art. 4 Zuständigkeiten
 
-Der Generalstabschef, der Chef Heer und die Kommandanten der Grossen Verbände können in ihrem Zuständigkeitsbereich die Ausbildung der Truppe im Rahmen ziviler polizeilicher Einsätze anordnen und ihr zusätzliches Polizeimaterial zuteilen.
+Der Chef Kommando Operationen, der Kommandant Heer und die Kommandanten der Grossen Verbände können in ihrem Zuständigkeitsbereich die Ausbildung der Truppe im Rahmen ziviler polizeilicher Einsätze anordnen und ihr zusätzliches Polizeimaterial zuteilen.
 
 ###### Art. 5 Voraussetzungen
 
@@ -67,15 +69,13 @@ Die Ausbildung im Rahmen von Einsätzen ziviler Polizeiorgane darf nur angeordne
 
 <sup>1</sup> Die Truppe darf die Schusswaffe nur zur Notwehr und im Notstand einsetzen.
 
-<sup>2</sup> Weitere polizeiliche Zwangsmassnahmen darf die Truppe nur anwenden, soweit dies zur Erfüllung des jeweiligen zivilen polizeilichen Auftrages notwendig ist.
-
-<sup>3</sup> Es gelten im übrigen die Bestimmungen der Verordnung vom 26. Oktober 1994[^2] über die Polizeibefugnisse der Armee.
+<sup>2</sup> und <sup>3</sup> …[^5]
 
 ###### Art. 7 Verantwortlichkeiten und Organisation der Ausbildung
 
-<sup>1</sup> Die beigezogenen zivilen Polizeiorgane tragen die Verantwortung für die fach-technische Ausbildung.
+<sup>1</sup> Die beigezogenen zivilen Polizeiorgane tragen die Verantwortung für die fachtechnische Ausbildung.
 
-<sup>2</sup> Der Generalstabschef, der Chef Heer und die Kommandanten der Grossen Verbände vereinbaren vor Beginn der Ausbildung mit den zivilen Polizeiorganen die Einzelheiten.
+<sup>2</sup> Der Chef Kommando Operationen, der Kommandant Heer und die Kommandanten der Grossen Verbände vereinbaren vor Beginn der Ausbildung mit den zivilen Polizeiorganen die Einzelheiten.
 
 ###### Art. 8 Kosten
 
@@ -89,15 +89,15 @@ Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 ###### Art. 10 Änderung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 1994[^3] über die Polizeibefugnisse der Armee wird wie folgt geändert:
-
-…[^4]
+…[^6]
 
 ###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
-[^1]: SR 510.10
-[^2]: SR 510.32
-[^3]: SR 510.32
-[^4]: Die Änderung kann unter AS 1999 1511 konsultiert werden.
+[^1]: Fassung gemäss Ziff. II 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791).
+[^2]: SR 510.10
+[^3]: Ausdruck gemäss Ziff. II 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: Ausdruck gemäss Ziff. II 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 791). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: Aufgehoben durch Ziff. II 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 791).
+[^6]: Die Änderung kann unter AS 1999 1511 konsultiert werden.

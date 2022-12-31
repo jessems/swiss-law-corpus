@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/225"
 title: "Ordonnance du 14 avril 1999 concernant l’instruction de la troupe en cas d’engagements de police (OITEP)"
 short: "OITEP"
 lang: "fr"
-version: "1999-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/225/19990501/fr/xml/fedlex-data-admin-ch-eli-cc-1999-225-19990501-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/225/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-225-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 512.26
 
-Ordonnance<br>concernant l’instruction de la troupe en cas d’engagements de police
+Ordonnance <br>concernant l’instruction de la troupe <br>en cas d’engagements de police
 
-du 14 avril 1999 (Etat le 1<sup>er</sup> mai 1999)
+(OITEP)[^1]
+
+du 14 avril 1999 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 54, 92, al. 4, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^1] (LAAM),
+vu les art. 54, 92, al. 4, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^2] (LAAM),
 
 arrête:
 
@@ -47,13 +49,13 @@ Dans la présente ordonnance, les termes ci-après signifient:
 
 ###### Art. 3 Instruction des troupes
 
-<sup>1</sup> Conformément aux directives du chef de l’Etat-major général, le chef des Forces terrestres désigne les formations qui sont instruites pour des engagements subsidiaires de sûreté, dans le cadre d’opérations d’organes civils de police.
+<sup>1</sup> Conformément aux directives du chef du commandement des Opérations[^3], le commandant des Forces terrestres[^4] désigne les formations qui sont instruites pour des engagements subsidiaires de sûreté, dans le cadre d’opérations d’organes civils de police.
 
 <sup>2</sup> Seuls la police militaire et le Corps des gardes-fortifications sont instruits pour les tâches relevant du service d’ordre.
 
 ###### Art. 4 Compétences
 
-Dans leur domaine de compétence, le chef de l’Etat-major général, le chef des Forces terrestres et les commandants des Grandes Unités peuvent ordonner l’instruction de la troupe dans le cadre d’engagements civils de police et lui attribuer du matériel de police supplémentaire.
+Dans leur domaine de compétence, le chef du commandement des Opérations, le commandant des Forces terrestres et les commandants des Grandes Unités peuvent ordonner l’instruction de la troupe dans le cadre d’engagements civils de police et lui attribuer du matériel de police supplémentaire.
 
 ###### Art. 5 Conditions
 
@@ -67,15 +69,13 @@ L’instruction dans le cadre d’opérations d’organes civils de police peut 
 
 <sup>1</sup> La troupe ne peut engager d’armes à feu qu’en cas de légitime défense et en état de nécessité.
 
-<sup>2</sup> Elle ne peut appliquer d’ autres mesures de contrainte policière que si cela est nécessaire pour remplir la mission des organes civils de police.
-
-<sup>3</sup> Par ailleurs, les dispositions de l’ordonnance du 26 octobre 1994 concernant les pouvoirs de police de l’armée[^2] sont applicables.
+<sup>2</sup> et <sup>3</sup> …[^5]
 
 ###### Art. 7 Responsabilités et organisation de l’instruction
 
 <sup>1</sup> Les organes civils de police mis à contribution sont responsables de l’instruction technique.
 
-<sup>2</sup> Avant le début de l’instruction, le chef de l’Etat-major général, le chef des Forces terrestres et les commandants des Grandes Unités règlent les détails avec les organes civils de police.
+<sup>2</sup> Avant le début de l’instruction, le chef du commandement des Opérations, le commandant des Forces terrestres et les commandants des Grandes Unités règlent les détails avec les organes civils de police.
 
 ###### Art. 8 Frais
 
@@ -89,12 +89,15 @@ Le Département fédéral de la défense, de la protection de la population et d
 
 ###### Art. 10 Modification du droit en vigueur
 
-…[^3]
+…[^6]
 
 ###### Art. 11 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 1999.
 
-[^1]: RS 510.10
-[^2]: RS 510.32
-[^3]: La mod. peut être consultée au RO 1999 1511.
+[^1]: Nouvelle teneur selon le ch. II 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 791).
+[^2]: RS 510.10
+[^3]: Nouvelle expression selon le ch. II 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 791). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: Nouvelle expression selon le ch. II 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 791). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Abrogés par le ch. II 2 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 791).
+[^6]: La mod. peut être consultée au RO 1999 1511.
