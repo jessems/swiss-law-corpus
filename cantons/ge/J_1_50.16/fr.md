@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.16"
 title: "Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213047/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31767"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des e
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -55,7 +55,7 @@ Obligations du travailleur
 
 Art. 3
 Durée du travail
-1 La durée de la semaine de travail des travailleurs à temps complet est de 40 heures.
+1 La durée de la semaine de travail est de 40 heures.(5)
 2 Le travailleur bénéficie d'une pause d'au minimum une demi-heure pour les repas de midi et du soir et d'une
 pause d'un quart d’heure par demi-journée. Ces pauses ne sont pas comprises dans la durée du travail.
 Art. 4
@@ -89,41 +89,40 @@ fr. x 13
 
 fr./h.
 
-Employée qualifiée avec
-CFC ou durée d’études
-équivalente
+Personnel qualifié porteur
+d'un CFC ou d'un titre
+équivalent (durée d'étude
+équivalente)
 
-4 134,00
+4 260,00
 
-3 816,00
+3 932,31
 
-23,85
+24,58
 
-Employée au bénéfice de
-4 ans d’expérience
-professionnelle dans la
-branche
+Personnel avec 4 ans
+d’expérience professionnelle
 
-4 033,47
+4 210,00
 
-3 723,20
+3 886,15
 
-23,27
+24,29
 
-Employée qui n’est ni au
-bénéfice d’une formation
-professionnelle, ni d’une
-expérience utile au poste
+Personnel sans qualification
+ou avec une expérience
+professionnelle inférieure à
+4 ans
 
-4 033,47
+4 160,00
 
-3 723,20
+3 840,00
 
-23,27(4)
+24,00(5)
 
-2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l’article 360a CO; ils sont
+2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l’article 360a CO; les salaires
 
-calculés pour une durée de travail hebdomadaire de 40 heures.(4)
+mensualisés sont calculés pour une durée de travail hebdomadaire de 40 heures.(5)
 3 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
 4 Le caractère impératif des salaires minimaux est prorogé pour une durée de 3 ans, soit jusqu’au 31 décembre
 2023.(3)
@@ -169,10 +168,11 @@ Absences justifiées (art. 329, al. 3, CO)
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
-1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
+1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(5)
 
 a) 3 jours de congé en cas de mariage du travailleur ou d’enregistrement de partenariat;
-b) 3 jours de congé lors de la naissance d’un enfant;
+b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
+paternité ou adoption au sens de l'alinéa 3 ne sont pas réalisées; (5)
 c) 3 jours de congé en cas de décès du conjoint, d'un partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
@@ -181,11 +181,11 @@ e) 1 jour de congé en cas de décès d’un oncle ou d’une tante.
 2 Lorsque le mariage, l’enregistrement de partenariat, la naissance ou les obsèques ont lieu à l’étranger et que
 le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde un jour de congé payé
 supplémentaire.
-3 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
-4 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
-(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
-(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
-maternité et d'adoption, du 21 avril 2005.(4)
+3 Sont réservés les congés payés prévus par le droit fédéral en cas d'adoption, de maternité (art. 329f CO), de
+paternité (art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans
+sa santé (art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas
+de maternité et d'adoption, du 21 avril 2005.(5)
+4 Les absences justifiées qui tombent sur un jour non travaillé ou pendant les vacances sont compensées. (5)
 Art. 12
 Vacances (art. 329a et 329d CO)
 1 La durée des vacances annuelles payées obligatoires est de :
@@ -241,16 +241,13 @@ Le contrat-type de travail des esthéticiennes, du 13 décembre 2011, est abrog�
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
+
 Art. 18
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2013.
 Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
-Annexe(1)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante :
-https://silgeneve.ch/legis
 
 RSG
 
@@ -277,6 +274,8 @@ a. : annexe (paragraphe 3)
 4. n. : 11/4;
 n.t. : 6/1, 6/2, 7;
 a. : annexe (paragraphe 2)
+5. n.t. : 3/1, 6/1, 6/2, 11/1 phr. 1, 11/1b,
+11/3, 11/4
 
 Date
 d'adoption
@@ -303,5 +302,9 @@ vigueur
 17.12.2021
 
 01.01.2022
+
+15.12.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 4
