@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211704/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227428/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-01-2022)
+dals 24-10-2006 (versiun dals 01-01-2023)
 
 sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun 2)
@@ -24,6 +24,15 @@ Art. 1
 Lieu e di da las sesidas
 1
 Las sesidas han lieu per regla il mardi en la chasa grischa a Cuira.
+Art. 1a *
+Conferenzas da telefon e da video
+1
+Sche las circumstanzas pretendan quai, pon las sesidas da la Regenza avair lieu en
+furma da conferenzas da telefon u da video.
+2
+En cas d'impediments excepziunals motivads pon las commembras ed ils
+commembers da la Regenza sco er la chanceliera u il chancelier sa participar a las
+sesidas da la Regenza sur ina colliaziun da telefon u da video.
 Art. 2
 Entrada durant la perioda d'uffizi
 1
@@ -36,13 +45,6 @@ Las propostas da prender in conclus ston vegnir inoltradas en scrit dals
 departaments a la chanzlia chantunala fin il pli tard dus lavurdis avant la sesida.
 Ellas ston vegnir redigidas en quella furma, en la quala ellas vegnan emessas da la
 regenza suenter avair prendì il conclus.
-2
-Propostas e rapports d'ina dimensiun u d'ina impurtanza pli gronda, en spezial
-sbozs da missivas al cussegl grond e sbozs d'ordinaziuns da la regenza, ston vegnir
-tramess il pli tard in'emna avant il di da la sesida en mintgamai in exemplar a las
-commembras ed als commembers da la regenza sco er a la chanceliera u al
-chancelier.
-
 1)
 2)
 
@@ -54,6 +56,13 @@ DG 170.300
 1
 
 170.310
+Propostas e rapports d'ina dimensiun u d'ina impurtanza pli gronda, en spezial
+sbozs da missivas al cussegl grond e sbozs d'ordinaziuns da la regenza, ston vegnir
+tramess il pli tard in'emna avant il di da la sesida en mintgamai in exemplar a las
+commembras ed als commembers da la regenza sco er a la chanceliera u al
+chancelier.
+2
+
 Art. 4
 Glista da tractandas
 1
@@ -102,7 +111,6 @@ la presidenta u dal president da la regenza e da la chanceliera u dal chancelier
 Per la reproducziun electronica u mecanica dal conclus po la suttascripziun
 succeder cun in model electronic u cun in bul da facsimile, sche la suttascripziun a
 maun n'è betg prescritta stringentamain.
-
 2
 
 170.310
@@ -236,6 +244,7 @@ Conclus
 20-01-2020
 20-01-2020
 21-12-2021
+22-11-2022
 
 Entrada en vigur
 01-01-2007
@@ -246,6 +255,7 @@ Entrada en vigur
 01-04-2020
 01-04-2020
 01-01-2022
+01-01-2023
 
 Element
 relasch
@@ -256,6 +266,7 @@ Agiunta 1
 Art. 9 al. 1, e)
 Agiunta 1
 Agiunta 1
+Art. 1a
 
 Modificaziun
 emprima versiun
@@ -266,6 +277,7 @@ midada dal cuntegn
 midada
 midada dal cuntegn
 midada dal cuntegn
+integraziun
 
 Publicaziun en la CUL
 2015-021
@@ -275,6 +287,7 @@ Publicaziun en la CUL
 2020-001
 2020-001
 2021-048
+2022-039
 
 5
 
@@ -283,6 +296,7 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1a
 Art. 9 al. 1, e)
 Agiunta 1
 Agiunta 1
@@ -295,6 +309,7 @@ Agiunta 1
 
 Conclus
 24-10-2006
+22-11-2022
 20-01-2020
 30-06-2015
 26-09-2017
@@ -305,6 +320,7 @@ Conclus
 
 Entrada en vigur
 01-01-2007
+01-01-2023
 01-04-2020
 01-01-2016
 01-01-2018
@@ -315,6 +331,7 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+integraziun
 midada
 midada dal cuntegn
 midada dal cuntegn
@@ -324,6 +341,7 @@ midada dal cuntegn
 midada dal cuntegn
 
 Publicaziun en la CUL
+2022-039
 2020-001
 2015-021
 2017-035
