@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "923.250"
 title: "Decreto esecutivo concernente le zone di protezione pesca 2019-2024"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211299/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223629/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20538"
 format: "pdf"
 ---
 
 923.250
-
 Decreto esecutivo
 concernente le zone di protezione pesca 2019-2024
-(del 24 ottobre 2018)
+del 24 ottobre 2018 (stato 1° gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti
@@ -71,9 +70,15 @@ ai piedi della roccia.
 strada agricola nei pressi della ferrovia in località La Bassa.
 21.Roggia che alimenta e fiancheggia lo stabilimento cantonale di piscicoltura di Rodi: tratta
 compresa tra la stradina del percorso vita fino alla strada cantonale.
+
 1
 
 923.250
+
+b)
+
+c)
+
 22.Fiume Ticino ad Airolo: dal ponte di accesso allo stand di tiro in zona Isera alla confluenza
 del riale Foss.
 23.Riale Murinascia di Cadagno: il tratto compreso fra il lago Cadagno e la strada mulattiera
@@ -92,12 +97,8 @@ Capolago.
 della strada principale per Ponte Capriasca (località Nogo).1
 30.Fiume Capriasca a Odogno: l’asta principale tra il ponte pedonale in località Cavalada e la
 cascatella sotto Lelgio.2
-b)
-
-c)
-
-d)
-
+31.Fiume Breggia in località Ghitello: l’asta principale dalla soglia in zona Birreria fino alla
+cascata in zona ex Saceba.3
 Zone di protezione permanenti nei laghi Verbano e Ceresio, dove la pesca è vietata:
 1. Lago Verbano:
 A) alle foci dei fiumi Maggia, Ticino (all’interno della zona delimitata a lago dalle boe di
@@ -110,7 +111,7 @@ Magadino alla foce della Verzasca, da boe di segnalazione.
 In questa zona è consentita, ad eccezione delle foci in ottemperanza alla lettera A), solo la
 pesca con reti limitatamente dal 15 luglio al 20 settembre, nel rispetto dell’art. 3
 dell’ordinanza per la protezione delle Bolle di Magadino del 30 marzo 1979.
-2. Lago Ceresio:3
+2. Lago Ceresio:4
 A) alle foci dei fiumi Cassarate, Laveggio, Magliasina e Vedeggio;
 B) e inoltre:
 – nelle arcate del ponte-diga di Melide, all’interno dell’area delimitata dagli appositi cartelli
@@ -135,26 +136,35 @@ B) Golfo di Agno: dal limite della zona di divieto di pesca con reti in localit�
 foce del Vecchio Vedeggio (compresa) per un’estensione di 100 m dalla riva.
 C) Capolago: l’area definita dalla riva e dalla linea ideale tra la punta del lido di Riva S. Vitale
 e l’imbarcadero della società di Navigazione a Capolago.
-Zone di divieto permanente di pesca con reti, dove l’impiego di ogni strumento di pesca
-professionale è vietato:
 
 N. introdotto dal DE 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
 N. introdotto dal DE 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 282.
-3 Cifra modificata dal DE 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 371.
+3 N. introdotto dal DE 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 259.
+4 Cifra modificata dal DE 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 371.
 1
 2
 
 2
 
 923.250
+d)
+
+Zone di divieto permanente di pesca con reti, dove l’impiego di ogni strumento di pesca
+professionale è vietato:
 1. Golfo di Agno: dalla darsena Vigotti a Magliaso in linea retta alla proprietà dello Stato in
 territorio di Montagnola, località Cosliva (mapp. 1218).
 2. Golfo di Capolago: dal debarcadero di Melano in linea retta al Sasso di Riva.
 3. Nello stretto di Lavena.
-4. Golfo di Ascona: dal porto dell’Eden Roc in linea retta alla punta del Cantonaccio.
-5. Isole di Brissago: all’interno della fascia di lago di 250 m attorno alle isole di Brissago è
-vietata la posa di qualsiasi rete.
-6. Golfo di Locarno: dalla foce del riale Rabissale in linea retta al trampolino del lido di Locarno.
+4. Golfo di Ascona: dalla punta del Cantonaccio all'inizio della spiaggia del bagno pubblico di
+Ascona (Via Fenaro), per un'estensione di 200m dalla riva.
+5. Isole di Brissago: all’interno della fascia di lago di 250 m attorno alle Isole di Brissago.
+6. Golfo di Locarno: dal trampolino del lido di Locarno alla foce del riale Ramnosa, per
+un'estensione di 200m dalla riva.
+7. Brissago: dal porto vecchio di Brissago (lato ovest) fino alla foce del riale subito a nord della
+zona Miralago, per un'estensione di 200m dalla riva.
+8. Gambarogno: dalla foce del riale della Valle di Gerra (a Gerra Gambarogno) alla foce del
+riale della Valle di Cedullo (a San Nazzaro), per un'estensione di 200m dalla riva.5
+
 Art. 2
 Le zone di protezione permanenti sono di regola segnalate mediante cartelli indicatori
 e/o boe. Le zone di protezione temporanee non sono segnalate sul terreno.
@@ -163,4 +173,7 @@ Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi ed entra 
 gennaio 2019.
 Pubblicato nel BU 2018, 391.
 
+5
+
+Cpv. modificato dal DE 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 259.
 3
