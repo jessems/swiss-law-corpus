@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "621"
 title: "Loi sur les subventions"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/50855/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9613"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur les subventions (LSubv)
 du 29 octobre 2008
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 17 à 54, 100 et 123 de la Constitution cantonale1),
+vu les articles 17 à 54, 100 et 123 de la Constitution cantonale 1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -113,7 +113,7 @@ Art. 12 1 La législation spéciale détermine dans quelle mesure il est tenu
 compte de la capacité financière du requérant pour l'octroi d'une subvention.
 2 La capacité financière d’une commune est définie par l’indice des ressources
 
-conformément à la loi concernant la péréquation financière3).
+conformément à la loi concernant la péréquation financière 3).
 
 2
 
@@ -327,9 +327,7 @@ de la subvention et les coûts à prendre en considération sont définis à
 l’avance.
 3 Seuls les coûts à prendre en considération peuvent être subventionnés.
 4 Les intérêts courus sur le financement du projet ne sont pas subventionnés.
-5 Sauf circonstances exceptionnelles, le paiement de la subvention ne
-
-peut
+5 Sauf circonstances exceptionnelles, le paiement de la subvention ne peut
 
 être différé de plus de 2 ans dès la présentation du décompte final.
 Subventions
@@ -399,8 +397,10 @@ Compensation
 financière
 
 Art. 34 1 L'autorité compétente vérifie, avant tout versement total ou partiel,
-l'existence de dettes du bénéficiaire en faveur de l'Etat. Le cas échéant, elle
-peut compenser la subvention à verser avec lesdites dettes.
+l'existence de dettes du bénéficiaire en faveur de l'Etat. A cette fin, elle obtient
+les informations nécessaires auprès d'autre unités administratives, y compris
+auprès des autorités fiscales. Le cas échéant, l'autorité compétente peut
+compenser la subvention à verser avec lesdites dettes.8)
 2 La compensation doit respecter notamment les conditions des articles 120 et
 
 suivants du Code des obligations5) et les règles particulières en cas de
@@ -439,18 +439,18 @@ exiger que les institutions publiques et privées subventionnées fassent révis
 leurs comptes par un organe compétent indépendant. Cette charge est
 mentionnée dans la décision d'octroi ou dans le contrat.
 
+8
+
+621
+
 Surveillance du
 Contrôle des
 finances
 
 Art. 38 La surveillance du Contrôle des finances s’étend, sous réserve de
 dispositions légales particulières, à tous les bénéficiaires de subventions.
-
-8
-
-621
-
 SECTION 6 : Révocation et restitution des subventions
+
 I. Décision de
 révocation et de
 restitution
@@ -499,14 +499,13 @@ le respect de la décision d'octroi, notamment des conditions et charges, elle
 révoque sa décision. La restitution de la subvention peut être partielle lorsque
 l’utilisation non conforme n’a eu lieu que durant une période limitée ou lorsque
 les circonstances le justifient.
-2 Si l’utilisation conforme de la subvention est encore possible, l'autorité peut
-
-renoncer à révoquer sa décision.
 
 9
 
 621
+2 Si l’utilisation conforme de la subvention est encore possible, l'autorité peut
 
+renoncer à révoquer sa décision.
 c) Aliénation et
 désaffectation
 
@@ -551,16 +550,16 @@ subventions déjà versées.
 Lorsque le bénéficiaire est en faute ou que d'autres circonstances le
 justifient, les montants à restituer portent intérêt au taux arrêté par le
 Gouvernement dès que le motif de révocation est survenu.
-CHAPITRE IV : Prescription, dispositions pénales et voies de droit
-Prescription
-
-Art. 45 1 Les créances afférentes aux subventions cantonales se prescrivent
-par cinq ans dès leur naissance.
 
 10
 
 621
 
+CHAPITRE IV : Prescription, dispositions pénales et voies de droit
+Prescription
+
+Art. 45 1 Les créances afférentes aux subventions cantonales se prescrivent
+par cinq ans dès leur naissance.
 2 Le droit à la restitution des subventions se prescrit par cinq ans à compter
 
 du jour où l’autorité compétente a eu connaissance des faits qui fondent
@@ -599,15 +598,15 @@ Art. 48 1 Les dispositions légales spéciales en vigueur et régissant l’octr
 des subventions sont réservées. Toutefois, dans un délai de trois ans à
 compter de l'entrée en vigueur de la présente loi, elles doivent être adaptées
 dans la mesure où elles ne lui sont pas conformes.
-2 A l'échéance de ce délai, elles demeurent applicables dans la mesure où
-
-elles sont conformes à la présente loi. Dans le cas contraire, les dispositions
-de celle-ci s'appliquent.
 
 11
 
 621
 
+2 A l'échéance de ce délai, elles demeurent applicables dans la mesure où
+
+elles sont conformes à la présente loi. Dans le cas contraire, les dispositions
+de celle-ci s'appliquent.
 b) Demandes et
 promesses de
 subvention et
@@ -658,17 +657,16 @@ gestion appliqués par les institutions subventionnées. Cet examen porte
 également sur les dispositions légales régissant les subventions. Ils peuvent
 s’adjoindre les services du Contrôle des finances lorsque ce dernier a émis
 des propositions.
-3 Le Gouvernement présente les résultats de cet examen au Parlement au
-
-moins une fois par législature.
 
 12
 
 621
 
-4 Le Gouvernement propose à cette occasion d’éventuelles
+3 Le Gouvernement présente les résultats de cet examen au Parlement au
 
-adaptations de
+moins une fois par législature.
+4 Le Gouvernement propose à cette occasion d’éventuelles adaptations de
+
 lois et la modification, respectivement la suppression des subventions qui ne
 répondent pas aux critères de la présente loi.
 Référendum
@@ -693,6 +691,7 @@ Le secrétaire : Jean-Claude Montavon
 5)
 6)
 7)
+8)
 
 RSJU 101
 RSJU 611
@@ -701,6 +700,8 @@ RSJU 175.1
 RS 220
 RS 281.1
 1er février 2009
+Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier
+2023
 
 13
 
