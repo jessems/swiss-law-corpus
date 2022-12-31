@@ -1,344 +1,153 @@
 ---
 jurisdiction: "GR"
 number: "877.120"
-title: "Verordnung über die Erhebung von Gebühren und Kosten für die Schiffahrt im Kanton Graubünden"
+title: "Verordnung über die Gebühren für die Binnenschifffahrt"
 lang: "it"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/40613/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263446/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7831"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-877.120
+Ordinanza concernente le tasse per la navigazione interna (OTNI)
 
-Ordinanza sulla riscossione di tasse e spese per la
-navigazione nel Cantone dei Grigioni
-del 20 agosto 1984 (stato 1 aprile 2003)
+del 22 novembre 2022 (stato 1 gennaio 2023)
 
-emanata dal Governo il 20 agosto 1984
-in base all'art. 20 della legge d'introduzione alla legge federale sulla navigazione interna (LI alla LNI) 1) *
-Art. 1 *
-Patenti / licenze di navigazione
-1
-Per le licenze/patenti o la loro modifica, per quanto di seguito non sia disposto diversamente, vengono riscosse le seguenti tasse per conducente o natante:
-a)
-nuova licenza/patente o duplicato: 60.–
-b)
-sostituzione di licenze/patenti illeggibili, cambio di Cantone, modifiche di
-qualsiasi tipo, ecc.: 20.–
-c)
-patente di guida internazionale: 60.–
-d)
-permesso per natanti con stazionamento all'estero: 30.–
-Art. 2 *
-Esami di guida
-1
-Per gli esami di guida vengono riscosse le seguenti tasse: *
-a)
-esami di teoria: 35.–
-b)
-esami di guida categorie A, B e D: 140.–
-2
-A chi non si presenta all'esame di teoria o di guida senza motivo o scu-sandosi in
-ritardo, viene conteggiata l'intera tassa.
-3
-Le visite mediche nonché gli esami psicologici, psicotecnici e simili sono a carico
-di chi chiede il rilascio di una licenza/patente risp. del titolare.
-Art. 3 *
-Esame dei battelli
-1
-Per l'esame dei battelli vengono riscosse le seguenti tasse:
+emanata dal Governo il 22 novembre 2022
 
-1)
+visti l'art. 45 cpv. 1 della Costituzione cantonale[^1] e l'art. 20 della legge d'introduzione alla legge federale sulla navigazione interna[^2]
 
-RS 747.201
+# 1. Disposizioni generali
 
-* Tabelle con le modifiche in fondo all'atto normativo
+###### Art. 1 Oggetto
 
-1
+<sup>1</sup> La presente ordinanza disciplina le tasse per atti d'ufficio e servizi dell'Ufficio della circolazione nel settore dell'ammissione alla circolazione di persone e natanti per la navigazione interna.
 
-877.120
-Tipo di natante
+###### Art. 2 Calcolo delle tasse
 
-di tipo non omolo- di tipo già omologato
-gato
+<sup>1</sup> Le tasse vengono riscosse forfetariamente, in funzione del tempo impiegato oppure a seconda delle infrastrutture nonché del materiale messi a disposizione.
 
-esame successivo
+<sup>2</sup> Se le tasse vengono calcolate in funzione del tempo impiegato, la tariffa oraria ammonta a 140 franchi. Per ogni quarto d'ora iniziato alla persona assoggettata vengono addebitati 35 franchi.
 
-barche a remi
+<sup>3</sup> Per atti d'ufficio o servizi urgenti viene riscosso un supplemento. Questo ammonta ad almeno 20 franchi, al massimo alla tassa per l'atto d'ufficio o il servizio corrispondente.
 
-140.–
+<sup>4</sup> Le spese per esami medici, psicologici e di altro tipo sono a carico del richiedente. Esse sono dovute in aggiunta alle tasse stabilite.
 
-70.–
+###### Art. 3 Tasse senza voce di tassa
 
-40.–
+<sup>1</sup> Se la presente ordinanza non prevede alcuna tassa per le spese, per il gratuito patrocinio e per le spese ripetibili nella procedura amministrativa la tassa si conforma all'ordinanza sulle spese nelle procedure amministrative[^3].
 
-barche a vela
+<sup>2</sup> Se la presente ordinanza non prevede alcuna tassa per altri atti d'ufficio o servizi, la tassa viene calcolata in base alle spese generate nonché all'importanza della prestazione e all'interesse alla sua esecuzione.
 
-280.–
+<sup>3</sup> Occorre tenere conto dei principi di calcolo conformemente al capoverso 2 anche quando la presente ordinanza prevede un quadro tariffario.
 
-140.–
+###### Art. 4 Rinuncia alla riscossione di tasse
 
-70.–
+<sup>1</sup> Per i natanti del Cantone non vengono riscosse tasse.
 
-battelli a motore
-fino a 6 kW
+<sup>2</sup> Nel singolo caso, una tassa può essere condonata del tutto o in parte se per il debitore il pagamento rappresenta un rigore sproporzionato o se una domanda viene respinta.
 
-210.–
+###### Art. 5 Competenza
 
-140.–
+<sup>1</sup> L'Ufficio della circolazione stabilisce le tasse per atti d'ufficio e servizi nel settore dell'ammissione di persone e natanti alla navigazione interna.
 
-70.–
+<sup>2</sup> Esso decide in merito al condono integrale o parziale di una tassa.
 
-battelli a motore
-oltre 6 kW
+# 2. Tasse di ammissione
 
-320.–
+###### Art. 6 Licenza di condurre
 
-210.–
+<sup>1</sup> La tassa per il rilascio di una nuova licenza di condurre o di un duplicato ammonta a 40 franchi.
 
-140.–
+<sup>2</sup> La tassa per la modifica della licenza di condurre ammonta a 20 franchi. Per i cambiamenti di indirizzo non vengono riscosse tasse.
 
-2
+###### Art. 7 Licenza di navigazione
 
-Se l'esame richiede un tempo straordinario, viene conteggiato un supplemento di
-70 franchi per ogni 1/2 ora iniziata.
-3
-A chi non si presenta ad un esame di battello senza motivo o scusandosi in ritardo,
-viene conteggiata l'intera tassa d'esame. *
-Art. 4
-Speciali atti d'ufficio e permessi
-1
-Per speciali atti d'ufficio e permessi vengono riscosse le seguenti tasse:
-a) * sequestro da parte della polizia di targhe di controllo: 200.–
-b)
-attestati di ogni tipo: da 10.– a 100.–
-c) * nuova rimessa in circolazione incl. le tasse di deposito: 40.–
-d)
-tassa di registrazione di storno per spedizioni contro rimborso non riscosse:
-5.–
-e) * ispezione della scuola guida: 330.–
-f) * spese supplementari per lavoro straordinario al di fuori delle usuali sedi d'esame vengono conteggiate secondo i principi del Governo per la fatturazione dei
-costi complessivi
-g) * permessi speciali per manifestazioni nautiche: 120.–
-h) * permessi speciali per gite professionalmente organizzate su corsi d'acqua:
-120.–
-i) * permesso di sostenere l'esame di guida in un altro Cantone: 30.–
-k) * permesso per scuole di surf e di vela: 120.–
-l) * per altri atti d'ufficio speciali, quali per es. sopralluoghi, tempo impiegato per
-perizie ecc. viene conteggiato un supplemento di 70 franchi per ogni 1/2 ora
-iniziata.
-m) * supplemento d’urgenza per atti d’ufficio al di fuori degli usuali termini di evasione o delle scadenze concordate: da 30.– fino all’intera tassa di base
-n) * …
-Art. 5 *
-Contrassegni, caratteri e numeri
-1
-Per il rilascio di contrassegni nonché di caratteri e numeri vengono riscosse le seguenti tasse:
-a)
-per contrassegni (al paio): 50.–
-2
+<sup>1</sup> La tassa per la modifica della licenza di navigazione ammonta a 20 franchi. Per i cambiamenti di indirizzo non vengono riscosse tasse.
 
-877.120
-b)
+<sup>2</sup> La tassa per il rilascio di una nuova licenza di navigazione o di un duplicato ammonta a 40 franchi.
 
-per una singola targa: 25.–
+<sup>3</sup> Per la revoca di licenze di navigazione è dovuta una tassa di 200 franchi.
 
-Art. 6
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° gennaio 19851). A tal data viene abrogata
-l'ordinanza del 29 novembre 1980 sulla riscossione di tasse e spese per la navigazio ne nel Cantone dei Grigioni2).
+###### Art. 8 Tasse per le targhe
 
-1)
+<sup>1</sup> Le tasse per il rilascio di targhe ammontano a:
 
-2)
+- a) per coppia di targhe: fr. 40.–
+- b) per targa singola: fr. 20.–
 
-La revisione parziale del 2 ott. 1989 è entrata in vigore il 1o gen. 1990; quella del 9 nov.
-1993 il 1o gen. 1994 e quella del 25 feb. 2003 il 1° apr. 2003
-AGS 1980, 737
+# 3. Tasse d'esame
 
-3
+###### Art. 9 Esame di conducente
 
-877.120
+<sup>1</sup> La tassa per l'esame teorico ammonta a 35 franchi.
+
+<sup>2</sup> La tassa per l'esame di conducente pratico per le categorie A, B e D ammonta a 140 franchi.
+
+<sup>3</sup> Per l'elaborazione della domanda di sostenere l'esame di conducente in un altro Cantone è dovuta una tassa di 30 franchi.
+
+###### Art. 10 Esame del natante
+
+<sup>1</sup> Le tasse per il collaudo di battelli a remi ammontano a:
+
+- a) per esami successivi: fr. 35.–
+- b) per ammissioni di natanti con omologazione del tipo: fr. 70.–
+- c) per ammissioni di natanti senza omologazione del tipo: fr. 140.–
+
+<sup>2</sup> Le tasse per il collaudo di battelli a vela ammontano a:
+
+- a) per esami successivi: fr. 70.–
+- b) per ammissioni di natanti con omologazione del tipo: fr. 140.–
+- c) per ammissioni di natanti senza omologazione del tipo: fr. 280.–
+
+<sup>3</sup> Le tasse per il collaudo di battelli a motore fino a 6 kilowatt ammontano a:
+
+- a) per esami successivi: fr. 70.–
+- b) per ammissioni di natanti con omologazione del tipo: fr. 140.–
+- c) per ammissioni di natanti senza omologazione del tipo: fr. 280.–
+
+<sup>4</sup> Le tasse per il collaudo di battelli a motore oltre 6 kilowatt ammontano a:
+
+- a) per esami successivi: fr. 140.–
+- b) per ammissioni di natanti con omologazione del tipo: fr. 210.–
+- c) per ammissioni di natanti senza omologazione del tipo: fr. 320.–
+
+<sup>5</sup> Per un onere legato all'esame straordinario viene riscosso un supplemento in funzione del tempo impiegato.
+
+###### Art. 11 Assenza da un esame
+
+<sup>1</sup> Chi non si presenta a un esame senza un valido motivo, disdice in ritardo la propria iscrizione senza un valido motivo oppure chi non sostiene l'esame per un altro motivo ad egli imputabile è tenuto a versare l'intera tassa di esame.
+
+<sup>2</sup> Una disdetta è considerata tardiva se non perviene all'Ufficio della circolazione almeno cinque giorni lavorativi prima della data dell'esame.
+
+# 4. Altre tasse
+
+###### Art. 12 Tasse per permessi
+
+<sup>1</sup> Per l'elaborazione della domanda di gestire una scuola di vela e di windsurf è dovuta una tassa di 140 franchi.
+
+<sup>2</sup> Per l'elaborazione di una domanda per lo svolgimento di una manifestazione nautica è dovuta una tassa di 140 franchi.
+
+<sup>3</sup> Per l'elaborazione di una domanda di permesso per la navigazione a titolo professionale su corsi d'acqua è dovuta una tassa di 140 franchi.
+
+###### Art. 13 Altre tasse
+
+<sup>1</sup> Per le attestazioni è dovuta una tassa da 10 a 100 franchi, in assenza di una specifica regolamentazione relativa alle tasse.
+
+<sup>2</sup> Per l'ispezione di scuole di navigazione, di vela e di windsurf è dovuta una tassa di 330 franchi.
 
 Tabella modifiche - Secondo decisione
-Decisione
-20.08.1984
-09.11.1993
-09.11.1993
-09.11.1993
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
 
-4
-
-Entrata in vigore
-01.01.1985
-01.01.1994
-01.01.1994
-01.01.1994
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-
-Elemento
-atto normativo
-Art. 2
-Art. 3 cpv. 3
-Art. 4 cpv. 1, a)
-ingresso
-Art. 1
-Art. 2 cpv. 1
-Art. 3
-Art. 4 cpv. 1, c)
-Art. 4 cpv. 1, e)
-Art. 4 cpv. 1, f)
-Art. 4 cpv. 1, g)
-Art. 4 cpv. 1, h)
-Art. 4 cpv. 1, i)
-Art. 4 cpv. 1, k)
-Art. 4 cpv. 1, l)
-Art. 4 cpv. 1, m)
-Art. 4 cpv. 1, n)
-Art. 5
-
-Cambiamento
-prima versione
-revisione totale
-modifica
-modifica
-modifica
-revisione totale
-modifica
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-revisione totale
-
-Rimando AGS
--
-
-877.120
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 22.11.2022 | 01.01.2023 | atto normativo | prima versione | 2022-037 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-ingresso
-Art. 1
-Art. 2
-Art. 2 cpv. 1
-Art. 3
-Art. 3 cpv. 3
-Art. 4 cpv. 1, a)
-Art. 4 cpv. 1, c)
-Art. 4 cpv. 1, e)
-Art. 4 cpv. 1, f)
-Art. 4 cpv. 1, g)
-Art. 4 cpv. 1, h)
-Art. 4 cpv. 1, i)
-Art. 4 cpv. 1, k)
-Art. 4 cpv. 1, l)
-Art. 4 cpv. 1, m)
-Art. 4 cpv. 1, n)
-Art. 5
 
-Decisione
-20.08.1984
-25.02.2003
-25.02.2003
-09.11.1993
-25.02.2003
-25.02.2003
-09.11.1993
-09.11.1993
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 22.11.2022 | 01.01.2023 | prima versione | 2022-037 |
 
-Entrata in vigore
-01.01.1985
-01.04.2003
-01.04.2003
-01.01.1994
-01.04.2003
-01.04.2003
-01.01.1994
-01.01.1994
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-
-Cambiamento
-prima versione
-modifica
-revisione totale
-revisione totale
-modifica
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-revisione totale
-
-Rimando AGS
--
-
-5
+[^1]: CSC 110.100
+[^2]: CSC 877.100
+[^3]: CSC 370.120
