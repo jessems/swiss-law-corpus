@@ -1,23 +1,23 @@
 ---
 jurisdiction: "SG"
 number: "573.2"
-title: "Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2019 bis 2022"
+title: "Kantonsratsbeschluss über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/573.2/versions/2454/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/573.2/versions/3466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16722"
 format: "lexwork"
 ---
 
 573.2
 
-Kantonsratsbeschluss<br>über das Mehrjahresprogramm der Standortförderung für die Jahre 2019 bis 2022
+Kantonsratsbeschluss<br>über das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027
 
-vom 20.11.2018 (Stand 01.01.2019)
+vom 24.01.2023 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
-hat von der Botschaft der Regierung vom 13. März 2018[^1] Kenntnis genommen und
+hat von der Botschaft der Regierung vom 5. April 2022[^1] Kenntnis genommen und
 
 erlässt
 
@@ -27,26 +27,36 @@ als Beschluss:[^3]
 
 ###### Ziff. 1
 
-<sup>1</sup> Das Mehrjahresprogramm der Standortförderung für die Jahre 2019 bis 2022 wird genehmigt.
+<sup>1</sup> Das Mehrjahresprogramm der Standortförderung für die Jahre 2023 bis 2027 wird genehmigt.
 
 ###### Ziff. 2
 
-<sup>1</sup> Für die Deckung der Kosten wird ein Sonderkredit von Fr. 7'500'000.– gewährt. Der Sonderkredit wird der Erfolgsrechnung belastet.
+<sup>1</sup> Für die Deckung der Kosten wird ein Sonderkredit von Fr. 11'800'000.– gewährt. Der Sonderkredit wird der Erfolgsrechnung belastet.
 
-nGS 2018-069
+St.Gallen, 30. November 2022
+
+Der Präsident des Kantonsrates:
+
+Jens Jäger
+
+Der Leiter der Parlamentsdienste:
+
+Lukas Schmucki
+
+nGS 2023-003
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2018-069 | 20.11.2018 | 01.01.2019 |
+| Erlass | Grunderlass | 2023-003 | 24.01.2023 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 20.11.2018 | 01.01.2019 | Erlass | Grunderlass | 2018-069 |
+| 24.01.2023 | 01.01.2023 | Erlass | Grunderlass | 2023-003 |
 
-[^1]: ABl 2018, 2032 ff.
+[^1]: ABl 2022-00.069.106.
 [^2]: sGS 573.0.
-[^3]: Vom Kantonsrat erlassen am 19. September 2018; nach unbenützter Referendumsfrist rechtsgültig geworden am 20. November 2018; in Vollzug von 1. Januar 2019 bis 31. Dezember 2022.
+[^3]: Vom Kantonsrat erlassen am 30. November 2022; nach unbenützter Referendumsfrist rechtsgültig geworden am 24. Januar 2023; in Vollzug ab 1. Januar 2023 bis 31. Dezember 2027.
