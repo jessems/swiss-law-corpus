@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.201"
 title: "Ordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/222424/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/252934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33290"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 211.201
 
 Ordnung über die Stiftungsaufsicht
-Vom 23. Januar 2012 (Stand 1. Januar 2018)
+Vom 23. Januar 2012 (Stand 1. Januar 2023)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider Basel),
 gestützt auf § 6 lit. j und l des BVG- und Stiftungsaufsichtsvertrags vom
 8./14. Juni 20111),
@@ -24,7 +24,7 @@ I. Geltungsbereich
 § 1
 1
 Die Ordnung regelt die Aufsicht über die privaten Stiftungen gemäss Art. 80
-ff. des Schweizerischen Zivilgesetzbuches (ZGB) 2).
+ff. des Schweizerischen Zivilgesetzbuches (ZGB)2).
 2
 Auf kirchliche Stiftungen und Familienstiftungen findet sie keine Anwendung.
 Für Personalfürsorgestiftungen, welche im Bereich der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gilt die Ordnung über die berufliche Vorsorge vom 23. Januar 20123).
@@ -42,7 +42,8 @@ einhalten.
 Übernahme der Aufsicht
 1
 Bei Neugründungen erfolgt die Übernahme der Aufsicht mit Verfügung der
-BSABB nach Eintragung der neugegründeten Stiftung im zuständigen Handelsregister. Voraussetzung für den Erlass der Verfügung sind eine rechtsgültige Stiftungsurkunde, allfällige Reglemente und urkundengemäss bestellte Stiftungsorgane.
+BSABB grundsätzlich nach Eintragung der neugegründeten Stiftung im zuständigen Handelsregister. Voraussetzung für den Erlass der Verfügung sind eine
+rechtsgültige Stiftungsurkunde, allfällige Reglemente und urkundengemäss bestellte Stiftungsorgane. *
 1) BS: SG 833.100, BL: SGS 211.2
 2) SR 210
 3) BS: SG 833.110, BL: SGS 834.400
@@ -82,7 +83,7 @@ d)
 die Übereinstimmung von Reglementen und anderen Erlassen der Stiftung mit der Urkunde und dem Gesetz.
 2
 Die BSABB prüft und genehmigt Urkundenänderungen im Sinne von Art. 85,
-86, und 86a und 86b ZGB.
+86, 86a und 86b ZGB. *
 3
 Die BSABB hebt Stiftungen auf Antrag oder vom Amtes wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen können, oder wenn deren
 Zweck widerrechtlich oder unsittlich geworden ist.
@@ -238,8 +239,8 @@ werden.
 Mitteilungspflichten
 1
 Vom Stiftungsrat erlassene Reglemente und deren Änderungen sind der
-BSABB umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden. Die Unterlagen sind der BSABB in Papierform zuzustellen.
-Vorbehältlich anderer Abmachung mit der BSABB löst die Einreichung von Unterlagen in elektronische Form Gebühren zu Lasten der Stiftung aus.
+BSABB umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden. Die Unterlagen sind der BSABB in Papierform oder über deren
+Portal elektronisch zuzustellen. *
 2
 Alle Mitglieder des Stiftungsrates sowie die Revisionsstelle sind im zuständigen Handelsregister einzutragen.
 3
@@ -291,7 +292,7 @@ GS 2020.124
 
 01.01.2015
 
-§ 4 Abs. 1, lit. a)
+§ 4 Abs. 1, Bst. a)
 
 geändert
 
@@ -337,6 +338,46 @@ Name und Inhalt geändert
 
 GS 2020.128
 
+29.08.2022
+
+01.01.2023
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2022.084
+
+29.08.2022
+
+01.01.2023
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2022.084
+
+29.08.2022
+
+01.01.2023
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2022.084
+
+29.08.2022
+
+01.01.2023
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2022.084
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.124
@@ -345,7 +386,7 @@ GS 2020.124
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -366,7 +407,17 @@ Erstfassung
 
 GS 2020.124
 
-§ 4 Abs. 1, lit. a)
+§ 3 Abs. 1
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.084
+
+§ 4 Abs. 1, Bst. a)
 
 02.10.2014
 
@@ -375,6 +426,16 @@ GS 2020.124
 geändert
 
 GS 2020.126
+
+§ 4 Abs. 2
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.084
 
 § 8 Abs. 3
 
@@ -396,6 +457,16 @@ aufgehoben
 
 GS 2020.126
 
+§ 11 Abs. 1
+
+29.08.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.084
+
 Anhang 1
 
 02.10.2014
@@ -416,13 +487,23 @@ Name und Inhalt geändert
 
 GS 2020.128
 
+Anhang 1
+
+29.08.2022
+
+01.01.2023
+
+Name und Inhalt geändert
+
+GS 2022.084
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.124
 
 1
 
-Anhang zu SGS 211.201, Stand 01.01.2018
+Anhang zu SGS 211.201, Stand 01.01.2023
 
 Anhang zur Ordnung über die Stiftungsaufsicht
 1 Die jährliche Grundgebühr für die Ausübung der Aufsicht rich-
@@ -432,71 +513,67 @@ Bilanzsumme in CHF
 bis 100'000
 
 Gebühr in CHF
-295
+340
 
 100'001–500'000
 
-455
+555
 
 500'001–1'000'000
 
-620
+755
 
 1'000'001–5'000'000
 
-880
+1’115
 
 5'000'001–10'000'000
 
-1’260
+1’600
 
 10'000'001–20'000'000
 
-1’635
+2’075
 
 20'000'001–50'000'000
 
-2’025
+2’675
 
 50'000'001–100'000'000
 
-2’410
+3’185
 
 100'000'001–250'000'000
 
-2’835
+3’745
 
 250'000'001–500'000’000
 
-3’345
+4’420
 
 500'000’001–750'000'000
 
-3’750
+4’955
 
 750'000’001–1'000'000'000
 
-4’250
+5’620
 
 1'000'000’001–2'500'000'000
 
-4’600
+6’080
 
-2'500'000’001–5'000'000'000
+ab 2'500'000’001
 
-4’950
-
-ab 5'000'000'001
-
-4’950
+6’545
 
 2
 
-Anhang zu SGS 211.201, Stand 01.01.2018
+Anhang zu SGS 211.201, Stand 01.01.2023
 
 2 Die BSABB erhebt für die nachfolgend umschriebenen Hand-
 
-lungen entsprechend dem jeweiligen Aufwand berechnete Gebühren. Dabei gilt der folgende Gebührenrahmen:
+lungen Gebühren in folgendem Gebührenrahmen:
 Handlung
 
 Gebühr in
@@ -581,7 +658,7 @@ Weitere Verfügungen oder aufsichtsrechtliche Aufwendungen
 
 3
 
-Anhang zu SGS 211.201, Stand 01.01.2018
+Anhang zu SGS 211.201, Stand 01.01.2023
 
 m) Genehmigung von Gesuchen um Befreiung von der Revisionsstellenpflicht
 
@@ -595,35 +672,29 @@ Zweite und jede weitere Fristerstreckung
 
 o)
 
-Mahnungen von Berichterstattungsunterlagen und anderen Dokumenten: pro
+Mahnungen von Berichterstattungsunterlagen (inkl. Vollständigkeitsmahnungen) und anderen Dokumenten: pro
 Mahnung
 
 50
 
 p)
 
-Kopiaturen von elektronisch eingereichten Prüfunterlagen (z.B. PDF-Format):
-Grundgebühr
-zusätzliche Seite
+Einsichtnahme in das Stiftungsverzeichnis und Kopiaturen daraus
+
+50–500
 
 q)
 
-Einsichtnahme in Stiftungsverzeichnis
+Auszug aus dem Verzeichnis pro Stiftung
+
+50
 
 r)
-
-Registerauszug pro Stiftung
-
-s)
 
 Adressverzeichnis über alle Stiftungen:
 Grundgebühr
 Zusatzgebühr pro Adresse
 
-30
-2
-50–500
-50
 150
 1
 
