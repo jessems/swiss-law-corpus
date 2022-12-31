@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/376"
 title: "Verordnung vom 11. Juni 2021 über Überbrückungsleistungen für ältere Arbeitslose (ÜLV)"
 short: "ÜLV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-376-20210701-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-376-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Überbrückungsleistungen für ältere Arbeitslose
 
 (ÜLV)
 
-vom 11. Juni 2021 (Stand am 1. Juli 2021)
+vom 11. Juni 2021 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -96,11 +96,11 @@ Die Anpassung an die Kaufkraft des Wohnsitzstaates nach Artikel 8 ÜLG erfolgt a
 
 <sup>2</sup> Absatz 1 gilt auch für Personen, denen die Nutzniessung oder ein Wohnrecht an der Liegenschaft zusteht, die sie bewohnen.
 
-<sup>3</sup> Die Pauschale beträgt pro Jahr 2520 Franken.
+<sup>3</sup> Die Pauschale beträgt pro Jahr 3060 Franken.[^4]
 
 ###### Art. 12 Pauschale für Heizkosten (Art. 11 Bst. e ÜLG)
 
-Bei Personen, die ihre Mietwohnungen selber beheizen müssen und dem Vermieter keine Heizungskosten nach Artikel 257*b* Absatz 1 des Obligationenrechts[^4] zu bezahlen haben, wird für die Heizkosten zu den übrigen Nebenkosten die Hälfte der Pauschale nach Artikel 11 Absatz 3 hinzugezählt.
+Bei Personen, die ihre Mietwohnungen selber beheizen müssen und dem Vermieter keine Heizungskosten nach Artikel 257*b* Absatz 1 des Obligationenrechts[^5] zu bezahlen haben, wird für die Heizkosten zu den übrigen Nebenkosten die Hälfte der Pauschale nach Artikel 11 Absatz 3 hinzugezählt.
 
 ###### Art. 13 Pauschalbetrag für die obligatorische Krankenpflegeversicherung (Art. 9 Abs. 1 Bst. h ÜLG)
 
@@ -108,7 +108,7 @@ Bei Personen, die ihre Mietwohnungen selber beheizen müssen und dem Vermieter k
 
 <sup>2</sup>
 
-Als tatsächliche Prämie gilt die Prämie, die die Aufsichtsbehörde nach Artikel 16 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^5] für den Krankenversicherer, den Kanton und die Prämienregion der Person genehmigt hat, die Überbrückungsleistungen beansprucht, und zwar:
+Als tatsächliche Prämie gilt die Prämie, die die Aufsichtsbehörde nach Artikel 16 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^6] für den Krankenversicherer, den Kanton und die Prämienregion der Person genehmigt hat, die Überbrückungsleistungen beansprucht, und zwar:
 
 - a. für ihre Altersgruppe;
 - b. für die von ihr gewählte Franchise;
@@ -165,7 +165,7 @@ Das jährliche Erwerbseinkommen wird ermittelt, indem vom Bruttoerwerbseinkommen
 
 ###### Art. 18 Bewertung des Naturaleinkommens (Art. 10 Abs. 1 Bst. a ÜLG)
 
-Das Naturaleinkommen wird gemäss den für die Alters- und Hinterlassenenversicherung geltenden Vorschriften bewertet. Bei Kindern, die der Beitragspflicht nach dem Bundesgesetz vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung nicht unterliegen, sind für die Bewertung von Verpflegung und Unterkunft die halben Ansätze nach Artikel 11 der Verordnung vom 31. Oktober 1947[^7] über die Alters- und Hinterlassenenversicherung (AHVV) massgebend.
+Das Naturaleinkommen wird gemäss den für die Alters- und Hinterlassenenversicherung geltenden Vorschriften bewertet. Bei Kindern, die der Beitragspflicht nach dem Bundesgesetz vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung nicht unterliegen, sind für die Bewertung von Verpflegung und Unterkunft die halben Ansätze nach Artikel 11 der Verordnung vom 31. Oktober 1947[^8] über die Alters- und Hinterlassenenversicherung (AHVV) massgebend.
 
 ###### Art. 19 Bemessung des Mietwerts und des Einkommens aus Untermiete (Art. 10 Abs. 1 Bst. b ÜLG)
 
@@ -200,7 +200,7 @@ Vom Wert einer Liegenschaft, die von der Bezügerin oder dem Bezüger oder einer
 
 <sup>2</sup> Dienen Grundstücke der Bezügerin oder dem Bezüger oder einer Person, die in der Berechnung der Überbrückungsleistungen eingeschlossen ist, nicht zu eigenen Wohnzwecken, so sind diese zum Verkehrswert einzusetzen.
 
-<sup>3</sup> In Kantonen, die nach Artikel 17*a* Absatz 6 der Verordnung vom 15. Januar 1971[^8] über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung die Anwendung des Repartitionswerts für die Bewertung des Vermögens vorsehen, gilt dieser auch für die Berechnung der Überbrückungsleistungen.
+<sup>3</sup> In Kantonen, die nach Artikel 17*a* Absatz 6 der Verordnung vom 15. Januar 1971[^9] über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung die Anwendung des Repartitionswerts für die Bewertung des Vermögens vorsehen, gilt dieser auch für die Berechnung der Überbrückungsleistungen.
 
 ###### Art. 23 Anrechnung von Leibrenten mit Rückgewähr als Vermögen (Art. 10 Abs. 1 Bst. c ÜLG)
 
@@ -284,7 +284,7 @@ Krankheits- und Behinderungskosten von Kindern, die nach Artikel 7 Absatz 4 ÜLG
 
 <sup>1</sup> Kosten für Zahnbehandlungen werden vergütet, sofern diese wirtschaftlich und zweckmässig sind.
 
-<sup>2</sup> Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-, der Militär- und der Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen vom 1. Januar 2018[^9] und dem UV/MV/IV-Tarif für zahntechnische Arbeiten vom 1. Januar 2018[^10].
+<sup>2</sup> Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-, der Militär- und der Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen vom 1. Januar 2018[^10] und dem UV/MV/IV-Tarif für zahntechnische Arbeiten vom 1. Januar 2018[^11].
 
 <sup>3</sup> Für zahntechnische Arbeiten ausländischer Laboratorien, die in der Schweiz tätige Zahnärztinnen und Zahnärzte einkaufen, werden ausschliesslich die Gestehungskosten vergütet. Ihre Höhe hat dem jeweiligen nationalen Preisniveau zu entsprechen.
 
@@ -321,9 +321,9 @@ Kosten für die Anschaffung oder die Miete von Hilfsmitteln werden vergütet, so
 
 ###### Art. 36 Vergütung der Kostenbeteiligung (Art. 17 Abs. 1 Bst. e ÜLG)
 
-<sup>1</sup> Der Betrag der Beteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^11] über die Krankenversicherung (KVG) an den Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
+<sup>1</sup> Der Betrag der Beteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung (KVG) an den Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
 
-<sup>2</sup> Hat die Bezügerin oder der Bezüger eine Versicherung mit wählbarer Franchise nach Artikel 93 der Verordnung vom 27. Juni 1995[^12] über die Krankenversicherung gewählt, so wird für die Kostenbeteiligung ein Betrag von höchstens 1000 Franken pro Jahr vergütet.
+<sup>2</sup> Hat die Bezügerin oder der Bezüger eine Versicherung mit wählbarer Franchise nach Artikel 93 der Verordnung vom 27. Juni 1995[^13] über die Krankenversicherung gewählt, so wird für die Kostenbeteiligung ein Betrag von höchstens 1000 Franken pro Jahr vergütet.
 
 # 4. Kapitel: Verfahren und Rechtspflege
 
@@ -331,7 +331,7 @@ Kosten für die Anschaffung oder die Miete von Hilfsmitteln werden vergütet, so
 
 ###### Art. 37 Geltendmachung des Anspruchs (Art. 19 Abs. 1 ÜLG)
 
-<sup>1</sup> Der Anspruch auf Überbrückungsleistungen muss durch eine schriftliche Anmeldung geltend gemacht werden. Artikel 67 Absatz 1 AHVV[^13] ist sinngemäss anwendbar.
+<sup>1</sup> Der Anspruch auf Überbrückungsleistungen muss durch Einreichen des Anmeldeformulars geltend gemacht werden. Artikel 67 Absatz 1 AHVV[^14] ist sinngemäss anwendbar.[^15]
 
 <sup>2</sup> Bei der Anmeldung müssen die Personalien und die Einkommens- und Vermögensverhältnisse aller in die Berechnung der Überbrückungsleistungen eingeschlossenen Personen angegeben werden.
 
@@ -413,11 +413,11 @@ Bei Wohnsitzwechsel der Bezügerin oder des Bezügers sind die Überbrückungsle
 
 ###### Art. 46 Streitigkeiten über Datenbekanntgaben
 
-Für Streitigkeiten über Datenbekanntgaben ist Artikel 209<sup>bis</sup>AHVV[^14] sinngemäss anwendbar.
+Für Streitigkeiten über Datenbekanntgaben ist Artikel 209<sup>bis</sup>AHVV[^16] sinngemäss anwendbar.
 
 ###### Art. 47 Kosten der Bekanntgabe und der Publikation von Daten
 
-Für die Kosten der Bekanntgabe und der Publikation von Daten ist Artikel 209<sup>ter</sup>AHVV[^15] sinngemäss anwendbar.
+Für die Kosten der Bekanntgabe und der Publikation von Daten ist Artikel 209<sup>ter</sup>AHVV[^17] sinngemäss anwendbar.
 
 ###### Art. 48 Aktenaufbewahrung
 
@@ -491,21 +491,23 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^16]
+…[^18]
 
 [^1]: SR 830.1
 [^2]: SR 837.2
 [^3]: SR 831.30
-[^4]: SR 220
-[^5]: SR 832.12
-[^6]: SR 831.10
-[^7]: SR 831.101
-[^8]: SR 831.301
-[^9]: Der Zahnarzttarif SSO ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahnarzttarif SSO.
-[^10]: Der Zahntechnikertarif VZLS ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahntechnikertarif.
-[^11]: SR 832.10
-[^12]: SR 832.102
-[^13]: SR 831.101
+[^4]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 611).
+[^5]: SR 220
+[^6]: SR 832.12
+[^7]: SR 831.10
+[^8]: SR 831.101
+[^9]: SR 831.301
+[^10]: Der Zahnarzttarif SSO ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahnarzttarif SSO.
+[^11]: Der Zahntechnikertarif VZLS ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahntechnikertarif.
+[^12]: SR 832.10
+[^13]: SR 832.102
 [^14]: SR 831.101
-[^15]: SR 831.101
-[^16]: Die Änderungen können unter AS 2021 376 konsultiert werden.
+[^15]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 611).
+[^16]: SR 831.101
+[^17]: SR 831.101
+[^18]: Die Änderungen können unter AS 2021 376 konsultiert werden.
