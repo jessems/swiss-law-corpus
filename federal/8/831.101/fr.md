@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Règlement<br>sur l’assurance-vieillesse et survivants
 
-(RAVS)**<sup>[^1]</sup>**
+(RAVS)<sup>[^1]</sup>
 
-du 31 octobre 1947 (Etat le 1<sup>er</sup> janvier 2022)
+du 31 octobre 1947 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -312,30 +312,30 @@ Lorsque le revenu provenant d’une activité indépendante exercée à titre ac
 
 ###### Art. 21[^95] Barème dégressif des cotisations des personnes exerçant une activité indépendante
 
-<sup>1</sup> Si le revenu provenant d’une activité indépendante est d’au moins 9600 francs par an, mais inférieur à 57 400 francs, les cotisations sont calculées comme suit:
+<sup>1</sup> Si le revenu provenant d’une activité indépendante est d’au moins 9800 francs par an, mais inférieur à 58 800 francs, les cotisations sont calculées comme suit:
 
 | Revenu annuel provenant d’une activité lucrative |  | Taux de la cotisation en pour-cent du revenu |
 |---|---|---|
 | d’au moins fr. | mais inférieur à fr. |  |
-| 9 600 | 17 400 | 4,35 |
-| 17 400 | 21 400 | 4,45 |
-| 21 400 | 23 800 | 4,55 |
-| 23 800 | 26 200 | 4,65 |
-| 26 200 | 28 600 | 4,75 |
-| 28 600 | 31 000 | 4,85 |
-| 31 000 | 33 400 | 5,05 |
-| 33 400 | 35 800 | 5,25 |
-| 35 800 | 38 200 | 5,45 |
-| 38 200 | 40 600 | 5,65 |
-| 40 600 | 43 000 | 5,85 |
-| 43 000 | 45 400 | 6,05 |
-| 45 400 | 47 800 | 6,35 |
-| 47 800 | 50 200 | 6,65 |
-| 50 200 | 52 600 | 6,95 |
-| 52 600 | 55 000 | 7,25 |
-| 55 000 | 57 400 | 7,55 |
+| 9 800 | 17 500 | 4,35 |
+| 17 500 | 21 300 | 4,45 |
+| 21 300 | 23 800 | 4,55 |
+| 23 800 | 26 300 | 4,65 |
+| 26 300 | 28 800 | 4,75 |
+| 28 800 | 31 300 | 4,85 |
+| 31 300 | 33 800 | 5,05 |
+| 33 800 | 36 300 | 5,25 |
+| 36 300 | 38 800 | 5,45 |
+| 38 800 | 41 300 | 5,65 |
+| 41 300 | 43 800 | 5,85 |
+| 43 800 | 46 300 | 6,05 |
+| 46 300 | 48 800 | 6,35 |
+| 48 800 | 51 300 | 6,65 |
+| 51 300 | 53 800 | 6,95 |
+| 53 800 | 56 300 | 7,25 |
+| 56 300 | 58 800 | 7,55 |
 
-<sup>2</sup> Si le revenu à prendre en compte en vertu de l’art. 6<sup>quater</sup> est inférieur à 9600 francs, l’assuré doit acquitter une cotisation de 4,35 %.
+<sup>2</sup> Si le revenu à prendre en compte en vertu de l’art. 6<sup>quater</sup> est inférieur à 9800 francs, l’assuré doit acquitter une cotisation de 4,35 %, mais au plus la cotisation minimale.
 
 #### 2. Fixation et détermination des cotisations[^96]
 
@@ -399,52 +399,52 @@ Lorsque le revenu provenant d’une activité indépendante exercée à titre ac
 
 ###### Art. 28[^113] Détermination des cotisations
 
-<sup>1</sup> Les cotisations des personnes sans activité lucrative, pour lesquelles la cotisation minimale de 413 francs par année (art. 10, al. 2, LAVS) n’est pas prévue, sont déterminées sur la base de leur fortune et du revenu qu’elles tirent des rentes. Les rentes versées en application des art. 36 et 39 LAI[^114] ne font pas partie du revenu sous forme de rente. Les cotisations se calculent comme suit:
+<sup>1</sup> Les cotisations des personnes sans activité lucrative, pour lesquelles la cotisation minimale de 422 francs par année (art. 10, al. 2, LAVS) n’est pas prévue, sont déterminées sur la base de leur fortune et du revenu qu’elles tirent des rentes. Les rentes versées en application des art. 36 et 39 LAI[^114] ne font pas partie du revenu sous forme de rente. Les cotisations se calculent comme suit:
 
 | Fortune ou revenu annuel acquis sous forme<br>de rente, multiplié par 20<br><br> fr. |  | Cotisation annuelle<br><br><br> fr. | Supplément pour chaque tranche supplémentaire de 50 000 francs de fortune ou de revenu acquis sous forme de rente, multiplié par 20 fr. |
 |---|---|---|---|
-| moins de | 300 000 | 413 | – |
-|  | 300 000 | 435 | 87 |
-|  | 1 750 000 | 2 958 | 130,50 |
-|  | 8 550 000 et plus | 20 650 | – [^115] |
+| moins de | 340 000 | 422 | – |
+| dès | 340 000 | 504,60 | 87 |
+| dès | 1740 000 | 2 940,60 | 130,50 |
+| dès | 8740 000 | 21 100 | – [^115] |
 
 <sup>2</sup> Si une personne n’exerçant aucune activité lucrative dispose à la fois d’une fortune et d’un revenu sous forme de rente, le montant de la rente annuelle multiplié par 20 est ajouté à la fortune.
 
-<sup>3</sup> Pour calculer la cotisation, on arrondit la fortune aux 50 000 francs inférieurs, compte tenu du revenu annuel acquis sous forme de rente multiplié par 20.
+<sup>3</sup> Pour calculer la cotisation, on arrondit la fortune à la tranche de fortune directement inférieure, compte tenu du revenu annuel acquis sous forme de rente multiplié par 20.[^116]
 
-<sup>4</sup> Si une personne mariée doit payer des cotisations comme personne sans activité lucrative, ses cotisations sont déterminées sur la base de la moitié de la fortune et du revenu sous forme de rente du couple. Il en va de même pour toute l’année de la conclusion du mariage. Pour toute l’année durant laquelle le divorce a été prononcé, les cotisations sont déterminées selon l’al. 1. Celui-ci s’applique également à la période postérieure au décès du conjoint.[^116]
+<sup>4</sup> Si une personne mariée doit payer des cotisations comme personne sans activité lucrative, ses cotisations sont déterminées sur la base de la moitié de la fortune et du revenu sous forme de rente du couple. Il en va de même pour toute l’année de la conclusion du mariage. Pour toute l’année durant laquelle le divorce a été prononcé, les cotisations sont déterminées selon l’al. 1. Celui-ci s’applique également à la période postérieure au décès du conjoint.[^117]
 
-<sup>4bis</sup> ...[^117]
+<sup>4bis</sup> ...[^118]
 
-<sup>5</sup> Les conjoints sans activité lucrative, dont les cotisations ne sont pas considérées comme payées (art. 3, al. 3, LAVS), doivent s’annoncer auprès de la caisse de compensation du canton de leur domicile.[^118]
+<sup>5</sup> Les conjoints sans activité lucrative, dont les cotisations ne sont pas considérées comme payées (art. 3, al. 3, LAVS), doivent s’annoncer auprès de la caisse de compensation du canton de leur domicile.[^119]
 
-<sup>6</sup> Les personnes sans activité lucrative qui perçoivent des prestations en vertu de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI[^119] ou en vertu de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^120] paient la cotisation minimum.[^121]
+<sup>6</sup> Les personnes sans activité lucrative qui perçoivent des prestations en vertu de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI[^120] ou en vertu de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^121] paient la cotisation minimum.[^122]
 
-###### Art. 28<sup>bis</sup>[^122] Personnes n’exerçant pas durablement une activité lucrative à plein temps
+###### Art. 28<sup>bis</sup>[^123] Personnes n’exerçant pas durablement une activité lucrative à plein temps
 
 <sup>1</sup> Les personnes qui n’exercent pas durablement une activité lucrative à plein temps acquittent les cotisations comme des personnes sans activité lucrative, lorsque, pour une année civile, les cotisations qu’elles paient sur le revenu d’un travail, ajoutées à celles dues par leur employeur, n’atteignent pas la moitié de la cotisation due selon l’art. 28. Leurs cotisations payées sur le revenu d’un travail doivent dans tous les cas atteindre le montant de la cotisation minimale selon l’art. 28.
 
 <sup>2</sup> Si l’assuré est assujetti au même régime que les personnes sans activité lucrative, l’art. 30 est applicable.
 
-###### Art. 29[^123] Année de cotisations et bases de calcul
+###### Art. 29[^124] Année de cotisations et bases de calcul
 
 <sup>1</sup> Les cotisations sont fixées pour chaque année de cotisation. L’année de cotisation correspond à l’année civile.
 
-<sup>2</sup> Les cotisations se déterminent sur la base du revenu sous forme de rente acquis pendant l’année de cotisation et de la fortune au 31 décembre. Le revenu sous forme de rente n’est pas annualisé. L’al. 6 est réservé.[^124]
+<sup>2</sup> Les cotisations se déterminent sur la base du revenu sous forme de rente acquis pendant l’année de cotisation et de la fortune au 31 décembre. Le revenu sous forme de rente n’est pas annualisé. L’al. 6 est réservé.[^125]
 
 <sup>3</sup> Pour établir la fortune déterminante, les autorités fiscales cantonales se fondent sur la taxation passée en force de l’impôt cantonal. Elles tiennent compte des valeurs de répartition intercantonales.
 
 <sup>4</sup> La détermination du revenu acquis sous forme de rente incombe aux caisses de compensation qui s’assurent à cet effet la collaboration des autorités fiscales du canton de domicile.
 
-<sup>5</sup> Le montant estimatif des dépenses retenu pour la fixation de l’impôt calculé sur la dépense au sens de l’art. 14 de la LIFD[^125] doit être assimilé à un revenu acquis sous forme de rente. La taxation s’appliquant à cet impôt a force obligatoire pour les caisses de compensation.
+<sup>5</sup> Le montant estimatif des dépenses retenu pour la fixation de l’impôt calculé sur la dépense au sens de l’art. 14 de la LIFD[^126] doit être assimilé à un revenu acquis sous forme de rente. La taxation s’appliquant à cet impôt a force obligatoire pour les caisses de compensation.
 
-<sup>6</sup> Les cotisations sont prélevées en fonction de la durée de l’obligation de cotiser lorsque celle-ci ne dure pas pendant toute l’année. Le revenu sous forme de rente annualisée et la fortune établie par les autorités fiscales pour cette année civile sont déterminants pour le calcul des cotisations. La fortune à la fin de l’obligation de cotiser est prise en compte sur requête de l’assuré si elle s’écarte considérablement de la fortune établie par les autorités fiscales.[^126]
+<sup>6</sup> Les cotisations sont prélevées en fonction de la durée de l’obligation de cotiser lorsque celle-ci ne dure pas pendant toute l’année. Le revenu sous forme de rente annualisée et la fortune établie par les autorités fiscales pour cette année civile sont déterminants pour le calcul des cotisations. La fortune à la fin de l’obligation de cotiser est prise en compte sur requête de l’assuré si elle s’écarte considérablement de la fortune établie par les autorités fiscales.[^127]
 
-<sup>7</sup> Au demeurant, les art. 22 à 27 sont applicables par analogie à la fixation et à la détermination des cotisations. L’indemnité selon l’art. 27, al. 4, est accordée pour chaque personne sans activité lucrative qui doit plus que la cotisation minimale.[^127]
+<sup>7</sup> Au demeurant, les art. 22 à 27 sont applicables par analogie à la fixation et à la détermination des cotisations. L’indemnité selon l’art. 27, al. 4, est accordée pour chaque personne sans activité lucrative qui doit plus que la cotisation minimale.[^128]
 
-###### Art. 29<sup>bis</sup>[^128] Annonce des étudiants par les établissements d’enseignement
+###### Art. 29<sup>bis</sup>[^129] Annonce des étudiants par les établissements d’enseignement
 
-<sup>1</sup> L’établissement d’enseignement annonce à la caisse de compensation compétente selon l’art. 118, al. 3, le nom, la date de naissance, l’adresse, l’état civil, le numéro AVS[^129] et la nationalité des étudiants qui ont accompli leur 20<sup>e</sup> année au cours de l’année civile précédente.
+<sup>1</sup> L’établissement d’enseignement annonce à la caisse de compensation compétente selon l’art. 118, al. 3, le nom, la date de naissance, l’adresse, l’état civil, le numéro AVS[^130] et la nationalité des étudiants qui ont accompli leur 20<sup>e</sup> année au cours de l’année civile précédente.
 
 <sup>2</sup> L’établissement d’enseignement recherche les données mentionnées à l’al. 1 auprès des étudiants et les transmet à la caisse de compensation, en joignant le cas échéant les documents attestant que l’étudiant a exercé une activité lucrative. L’établissement informe les étudiants de la transmission des informations obtenues.
 
@@ -452,7 +452,7 @@ Lorsque le revenu provenant d’une activité indépendante exercée à titre ac
 
 <sup>4</sup> Lorsque l’étudiant doit exercer une activité lucrative pour fréquenter l’établissement, il n’y a pas d’obligation d’annoncer.
 
-###### Art. 29<sup>ter</sup>[^130] Perception des cotisations par les établissements d’enseignement
+###### Art. 29<sup>ter</sup>[^131] Perception des cotisations par les établissements d’enseignement
 
 <sup>1</sup> La perception des cotisations peut être confiée à un établissement d’enseignement, s’il conclut avec la caisse de compensation une convention écrite par laquelle il s’engage
 
@@ -462,21 +462,21 @@ Lorsque le revenu provenant d’une activité indépendante exercée à titre ac
 
 <sup>2</sup> Si l’établissement d’enseignement ne peut pas garantir la perception des cotisations, la caisse de compensation résilie la convention.
 
-###### Art. 30[^131] Imputation des cotisations versées sur le revenu d’une activité lucrative
+###### Art. 30[^132] Imputation des cotisations versées sur le revenu d’une activité lucrative
 
-<sup>1</sup> Les assurés considérés comme personnes sans activité lucrative pour une année civile donnée, peuvent demander que les cotisations versées pour l’année en question sur le revenu d’une activité lucrative soient imputées sur celles qu’ils doivent acquitter comme personnes sans activité lucrative.[^132]
+<sup>1</sup> Les assurés considérés comme personnes sans activité lucrative pour une année civile donnée, peuvent demander que les cotisations versées pour l’année en question sur le revenu d’une activité lucrative soient imputées sur celles qu’ils doivent acquitter comme personnes sans activité lucrative.[^133]
 
 <sup>2</sup> Les assurés sans activité lucrative qui demandent l’imputation doivent apporter à la caisse de compensation à laquelle ils sont affiliés comme personnes sans activité lucrative la preuve que des cotisations ont été versées sur le produit d’une activité lucrative.
 
-<sup>3</sup> ...[^133]
+<sup>3</sup> ...[^134]
 
-## C. La réduction et la remise des cotisations pour les personnes exerçant une activité lucrative indépendante et les personnes n’exerçant aucune activité lucrative[^134]
+## C. La réduction et la remise des cotisations pour les personnes exerçant une activité lucrative indépendante et les personnes n’exerçant aucune activité lucrative[^135]
 
-###### Art. 31 Réduction des cotisations[^135]
+###### Art. 31 Réduction des cotisations[^136]
 
-<sup>1</sup> Celui qui demande la réduction de ses cotisations présentera par écrit à la caisse de compensation à laquelle il est affilié une requête accompagnée des documents utiles et rendra vraisemblable que le paiement de la cotisation entière constituerait pour lui une charge trop lourde.[^136]
+<sup>1</sup> Celui qui demande la réduction de ses cotisations présentera par écrit à la caisse de compensation à laquelle il est affilié une requête accompagnée des documents utiles et rendra vraisemblable que le paiement de la cotisation entière constituerait pour lui une charge trop lourde.[^137]
 
-<sup>2</sup> La caisse de compensation prend la décision après avoir procédé aux enquêtes nécessaires.[^137] ...[^138]
+<sup>2</sup> La caisse de compensation prend la décision après avoir procédé aux enquêtes nécessaires.[^138] ...[^139]
 
 ###### Art. 32 Remise des cotisations
 
@@ -484,25 +484,25 @@ Lorsque le revenu provenant d’une activité indépendante exercée à titre ac
 
 <sup>2</sup> La caisse de compensation saisie de la requête se prononce sur la base du préavis de l’autorité désignée par le canton de domicile. La remise ne peut être accordée que pour deux ans au maximum.
 
-<sup>3</sup> La décision de remise est également adressée au canton de domicile; celui-ci peut former opposition conformément à l’art. 52 LPGA ou utiliser les moyens de recours prévus par les art. 56 et 62 LPGA.[^139]
+<sup>3</sup> La décision de remise est également adressée au canton de domicile; celui-ci peut former opposition conformément à l’art. 52 LPGA ou utiliser les moyens de recours prévus par les art. 56 et 62 LPGA.[^140]
 
-<sup>4</sup> ...[^140]
+<sup>4</sup> ...[^141]
 
 ## D. Les cotisations des employeurs
 
-###### Art. 33[^141] Exceptions à l’obligation de payer des cotisations
+###### Art. 33[^142] Exceptions à l’obligation de payer des cotisations
 
 Ne sont pas tenus de payer des cotisations en tant qu’employeurs:
 
-- a.[^142] les missions diplomatiques, les missions permanentes ou autres représentations auprès des organisations intergouvernementales, les missions spéciales et les postes consulaires visés à l’art. 2 de la loi du 22 juin 2007 sur l’État hôte[^143];
-- b.[^144] les bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, let. a, b, i, j, k, l et m, de la loi du 22 juin 2007 sur l’État hôte avec lesquels le Conseil fédéral a conclu un accord de siège;
+- a.[^143] les missions diplomatiques, les missions permanentes ou autres représentations auprès des organisations intergouvernementales, les missions spéciales et les postes consulaires visés à l’art. 2 de la loi du 22 juin 2007 sur l’État hôte[^144];
+- b.[^145] les bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, let. a, b, i, j, k, l et m, de la loi du 22 juin 2007 sur l’État hôte avec lesquels le Conseil fédéral a conclu un accord de siège;
 - c. les administrations publiques et les entreprises de transports des États étrangers.
 
-## E. Perception des cotisations[^145]
+## E. Perception des cotisations[^146]
 
-### I. Généralités[^146]
+### I. Généralités[^147]
 
-###### Art. 34[^147] Périodes de paiement
+###### Art. 34[^148] Périodes de paiement
 
 <sup>1</sup>
 
@@ -510,19 +510,19 @@ Les cotisations seront payées à la caisse:
 
 - a. par les employeurs, chaque mois; elles le seront par trimestre lorsque la masse salariale n’excède pas 200 000 francs par an;
 - b. par les personnes exerçant une activité lucrative indépendante, par les personnes sans activité lucrative et par les salariés dont l’employeur n’est pas tenu de payer des cotisations, chaque trimestre;
-- c.[^148] par les employeurs appliquant la procédure simplifiée prévue aux art. 2 et 3 de la loi du 17 juin 2005 sur le travail au noir (LTN)[^149], chaque année.
+- c.[^149] par les employeurs appliquant la procédure simplifiée prévue aux art. 2 et 3 de la loi du 17 juin 2005 sur le travail au noir (LTN)[^150], chaque année.
 
-<sup>2</sup> Dans des cas motivés, la caisse de compensation peut, pour les personnes visées à l’al. 1, let. a et b, qui sont tenues de verser une cotisation annuelle à l’assurance-vieillesse et survivants et à l’assurance-invalidité ainsi qu’au régime des allocations pour perte de gain de 3000 francs au plus, fixer des périodes de paiement plus longues mais qui ne dépassent pas une année.[^150]
+<sup>2</sup> Dans des cas motivés, la caisse de compensation peut, pour les personnes visées à l’al. 1, let. a et b, qui sont tenues de verser une cotisation annuelle à l’assurance-vieillesse et survivants et à l’assurance-invalidité ainsi qu’au régime des allocations pour perte de gain de 3000 francs au plus, fixer des périodes de paiement plus longues mais qui ne dépassent pas une année.[^151]
 
-<sup>3</sup> Les cotisations doivent être payées dans les dix jours qui suivent le terme de la période de paiement. Dans la procédure simplifiée prévue aux art. 2 et 3 LTN, les employeurs doivent payer les cotisations dans les 30 jours qui suivent la facturation.[^151]
+<sup>3</sup> Les cotisations doivent être payées dans les dix jours qui suivent le terme de la période de paiement. Dans la procédure simplifiée prévue aux art. 2 et 3 LTN, les employeurs doivent payer les cotisations dans les 30 jours qui suivent la facturation.[^152]
 
-###### Art. 34a[^152] Sommation pour le paiement des cotisations et le décompte
+###### Art. 34a[^153] Sommation pour le paiement des cotisations et le décompte
 
 <sup>1</sup> Les personnes tenues de payer des cotisations qui ne les versent pas ou ne remettent pas le décompte relatif aux cotisations paritaires dans les délais prescrits recevront immédiatement une sommation écrite de la caisse de compensation.
 
 <sup>2</sup> La sommation est assortie d’une taxe de 20 à 200 francs.
 
-###### Art. 34b[^153] Sursis au paiement
+###### Art. 34b[^154] Sursis au paiement
 
 <sup>1</sup> Si le débiteur de cotisations rend vraisemblable qu’il se trouve dans des difficultés financières et s’il s’engage à verser des acomptes réguliers et opère immédiatement le premier versement, la caisse peut accorder un sursis, pour autant qu’elle ait des raisons fondées d’admettre que les acomptes et les cotisations courantes pourront être versés ponctuellement.
 
@@ -530,17 +530,17 @@ Les cotisations seront payées à la caisse:
 
 <sup>3</sup> Le sursis est caduc de plein droit lorsque les conditions de paiement ne sont pas respectées. L’octroi du sursis vaut sommation au sens de l’art. 34*a*, si la caisse n’y a pas encore procédé.
 
-###### Art. 34c[^154] Cotisations irrécouvrables
+###### Art. 34c[^155] Cotisations irrécouvrables
 
 <sup>1</sup> La caisse de compensation déclarera irrécouvrables les cotisations dues, lorsque les poursuites sont restées sans effet ou lorsqu’il est manifeste qu’elles demeureraient infructueuses, et que la dette ne peut être amortie par compensation. Si le débiteur revient à meilleure fortune, le paiement des cotisations déclarées irrécouvrables sera exigé.
 
-<sup>2</sup> Si une partie seulement des créances doit être déclarée irrécouvrable, le montant recouvré couvrira, après les frais de poursuite éventuels, d’abord les cotisations des salariés, puis, proportionnellement, les autres créances de cotisations rangées dans la deuxième classe selon l’art. 219 de la loi fédérale du 11 avril 1889 sur la poursuite pour dette et la faillite (LP)[^155].[^156]
+<sup>2</sup> Si une partie seulement des créances doit être déclarée irrécouvrable, le montant recouvré couvrira, après les frais de poursuite éventuels, d’abord les cotisations des salariés, puis, proportionnellement, les autres créances de cotisations rangées dans la deuxième classe selon l’art. 219 de la loi fédérale du 11 avril 1889 sur la poursuite pour dette et la faillite (LP)[^156].[^157]
 
-### II. Cotisations paritaires[^157]
+### II. Cotisations paritaires[^158]
 
-###### Art. 34d[^158] Salaire de minime importance
+###### Art. 34d[^159] Salaire de minime importance
 
-<sup>1</sup> Lorsque le salaire déterminant n’excède pas 2300 francs par année civile et par employeur, les cotisations ne sont perçues qu’à la demande de l’assuré.[^159]
+<sup>1</sup> Lorsque le salaire déterminant n’excède pas 2300 francs par année civile et par employeur, les cotisations ne sont perçues qu’à la demande de l’assuré.[^160]
 
 <sup>2</sup>
 
@@ -550,13 +550,13 @@ Doivent être versées dans tous les cas:
   les cotisations qui sont dues sur le salaire déterminant des personnes employées dans des ménages privés, à l’exclusion – si l’assuré ne demande pas le versement des cotisations – des salaires:
   - 1. réalisés jusqu’au 31 décembre de l’année au cours de laquelle elles ont eu leur 25<sup>e</sup> anniversaire, et
   - 2. d’un montant n’excédant pas 750 francs par année civile et par employeur;
-- b. les cotisations qui sont dues sur le salaire déterminant des personnes employées par des producteurs de danse et de théâtre, des orchestres, des producteurs dans le domaine phonographique et audiovisuel, des radios et des télévisions ainsi que par des écoles dans le domaine artistique.[^160]
+- b. les cotisations qui sont dues sur le salaire déterminant des personnes employées par des producteurs de danse et de théâtre, des orchestres, des producteurs dans le domaine phonographique et audiovisuel, des radios et des télévisions ainsi que par des écoles dans le domaine artistique.[^161]
 
 <sup>3</sup> Si l’employé accepte le paiement du salaire sans déduction des cotisations, il ne pourra exiger ultérieurement une perception des cotisations.
 
-<sup>4</sup> L’al. 1 n’est pas applicable aux soldes allouées pour les tâches essentielles du service du feu qui dépassent le montant exempté de cotisations selon l’art. 6, al. 2, let. a.[^161]
+<sup>4</sup> L’al. 1 n’est pas applicable aux soldes allouées pour les tâches essentielles du service du feu qui dépassent le montant exempté de cotisations selon l’art. 6, al. 2, let. a.[^162]
 
-###### Art. 35[^162] Acomptes de cotisations
+###### Art. 35[^163] Acomptes de cotisations
 
 <sup>1</sup> Pendant l’année, les employeurs doivent verser périodiquement des acomptes de cotisations. Pour fixer les acomptes, la caisse de compensation se base sur la masse salariale probable.
 
@@ -564,9 +564,9 @@ Doivent être versées dans tous les cas:
 
 <sup>3</sup> Si elle a la garantie que les paiements seront effectués à temps, la caisse de compensation peut autoriser les employeurs à verser, au lieu d’un acompte, le montant exact des cotisations d’une période de paiement.
 
-<sup>4</sup> Dans la procédure simplifiée prévue aux art. 2 et 3 LTN[^163], les employeurs ne versent pas d’acomptes de cotisations.[^164]
+<sup>4</sup> Dans la procédure simplifiée prévue aux art. 2 et 3 LTN[^164], les employeurs ne versent pas d’acomptes de cotisations.[^165]
 
-###### Art. 36[^165] Décompte des cotisations et solde
+###### Art. 36[^166] Décompte des cotisations et solde
 
 <sup>1</sup> Les décomptes des employeurs comprennent les indications nécessaires à la mise en compte des cotisations et à leur inscription dans les comptes individuels des assurés.
 
@@ -576,23 +576,23 @@ Doivent être versées dans tous les cas:
 
 <sup>4</sup> La caisse de compensation établit le solde entre les acomptes versés et les cotisations effectivement dues, sur la base du décompte. Les cotisations encore dues doivent être versées dans les 30 jours à compter de la facturation. Les cotisations versées en trop sont restituées ou compensées.
 
-###### Art. 37[^166] Perception des cotisations des vignerons-tâcherons
+###### Art. 37[^167] Perception des cotisations des vignerons-tâcherons
 
 <sup>1</sup> Les vignerons-tâcherons doivent verser les cotisations d’employeur et de salarié directement à la caisse de compensation compétente.
 
 <sup>2</sup> Les employeurs sont tenus de bonifier aux vignerons-tâcherons les cotisations d’employeur sur la totalité du salaire qui leur a été versé.
 
-###### Art. 38[^167] Taxation d’office
+###### Art. 38[^168] Taxation d’office
 
-<sup>1</sup> Si, à l’échéance du délai, les indications nécessaires au décompte ne sont pas fournies ou si les cotisations d’employeurs ou de salariés ne sont pas payées, la caisse fixera les cotisations dues, dans une taxation d’office.[^168]
+<sup>1</sup> Si, à l’échéance du délai, les indications nécessaires au décompte ne sont pas fournies ou si les cotisations d’employeurs ou de salariés ne sont pas payées, la caisse fixera les cotisations dues, dans une taxation d’office.[^169]
 
-<sup>2</sup> La caisse est autorisée à recueillir sur place les renseignements utiles à l’établissement de la taxation d’office. Elle peut, en cas de taxation d’office en cours d’année, se baser sur la masse salariale probable et ne procéder au règlement définitif des comptes qu’après la fin de l’année.[^169]
+<sup>2</sup> La caisse est autorisée à recueillir sur place les renseignements utiles à l’établissement de la taxation d’office. Elle peut, en cas de taxation d’office en cours d’année, se baser sur la masse salariale probable et ne procéder au règlement définitif des comptes qu’après la fin de l’année.[^170]
 
 <sup>3</sup> Les frais occasionnés par l’établissement de la taxation d’office peuvent être mis à la charge de l’intéressé.
 
-### III. Paiement de cotisations arriérées et restitution des cotisations[^170]
+### III. Paiement de cotisations arriérées et restitution des cotisations[^171]
 
-###### Art. 39[^171] Paiement des cotisations arriérées
+###### Art. 39[^172] Paiement des cotisations arriérées
 
 <sup>1</sup> Si une caisse de compensation a connaissance du fait qu’une personne soumise à l’obligation de payer des cotisations n’a pas payé de cotisations ou n’en a payé que pour un montant inférieur à celui qui était dû, elle doit réclamer, au besoin par décision, le paiement des cotisations dues. La prescription selon l’art. 16, al. 1, LAVS, est réservée.
 
@@ -606,15 +606,15 @@ Doivent être versées dans tous les cas:
 
 <sup>3</sup> S’il est manifeste que les conditions posées à l’al. 1 sont remplies, la caisse de compensation peut aussi prononcer d’office la remise.
 
-<sup>4</sup> Les décisions de remise doivent être notifiées aux requérants.[^172]
+<sup>4</sup> Les décisions de remise doivent être notifiées aux requérants.[^173]
 
-###### Art. 41[^173] Réclamations de cotisations perçues en trop
+###### Art. 41[^174] Réclamations de cotisations perçues en trop
 
 Celui qui a payé des cotisations qu’il ne devait pas peut les réclamer à la caisse de compensation. Est réservée la prescription prévue à l’art. 16, al. 3, LAVS.
 
-### IV. Intérêts[^174]
+### IV. Intérêts[^175]
 
-###### Art. 41<sup>bis</sup>[^175] Intérêts moratoires
+###### Art. 41<sup>bis</sup>[^176] Intérêts moratoires
 
 <sup>1</sup>
 
@@ -622,18 +622,18 @@ Doivent payer des intérêts moratoires:
 
 - a. les personnes tenues de payer des cotisations sur les cotisations qu’elles ne versent pas dans les 30 jours à compter du terme de la période de paiement, dès le terme de la période de paiement;
 - b. les personnes tenues de payer des cotisations sur les cotisations arriérées réclamées pour des années antérieures, dès le 1<sup>er</sup> janvier qui suit la fin de l’année civile pour laquelle les cotisations sont dues;
-- c.[^176] les employeurs, sur les cotisations à payer sur la base du décompte et les cotisations à payer dans le cadre de la procédure simplifiée prévue aux art. 2 et 3 LTN[^177] qu’ils ne versent pas dans les 30 jours à compter de la facturation, dès la facturation par la caisse de compensation;
-- d.[^178] les employeurs, sur les cotisations à payer sur la base du décompte et les cotisations à verser dans le cadre de la procédure simplifiée prévue aux art. 2 et 3 LTN, si la caisse de compensation ne reçoit pas le décompte établi en bonne et due forme dans les 30 jours à compter du terme de la période de décompte, dès le 1<sup>er</sup> janvier qui suit la période de décompte;
+- c.[^177] les employeurs, sur les cotisations à payer sur la base du décompte et les cotisations à payer dans le cadre de la procédure simplifiée prévue aux art. 2 et 3 LTN[^178] qu’ils ne versent pas dans les 30 jours à compter de la facturation, dès la facturation par la caisse de compensation;
+- d.[^179] les employeurs, sur les cotisations à payer sur la base du décompte et les cotisations à verser dans le cadre de la procédure simplifiée prévue aux art. 2 et 3 LTN, si la caisse de compensation ne reçoit pas le décompte établi en bonne et due forme dans les 30 jours à compter du terme de la période de décompte, dès le 1<sup>er</sup> janvier qui suit la période de décompte;
 - e. les personnes exerçant une activité lucrative indépendante, les personnes sans activité lucrative et les salariés dont l’employeur n’est pas tenu de payer des cotisations, sur les cotisations personnelles à payer sur la base du décompte qu’ils n’ont pas versées dans les 30 jours à compter de la facturation, dès la facturation par la caisse de compensation;
 - f. les personnes exerçant une activité lucrative indépendante, les personnes sans activité lucrative et les salariés dont l’employeur n’est pas tenu de payer des cotisations, sur les cotisations à payer sur la base du décompte, lorsque les acomptes versés étaient inférieurs d’au moins 25 % aux cotisations effectivement dues et que les cotisations n’ont pas été versées jusqu’au 1<sup>er</sup> janvier après la fin de l’année civile qui suit l’année de cotisation, dès le 1<sup>er</sup> janvier après la fin de l’année civile qui suit l’année de cotisation.
 
-<sup>1bis</sup> ...[^179]
+<sup>1bis</sup> ...[^180]
 
-<sup>1ter</sup> Aucun intérêt moratoire ne sera dû pour la période du 21 mars 2020 au 30 juin 2020.[^180]
+<sup>1ter</sup> Aucun intérêt moratoire ne sera dû pour la période du 21 mars 2020 au 30 juin 2020.[^181]
 
 <sup>2</sup> Les intérêts moratoires cessent de courir lorsque les cotisations sont intégralement payées, lorsque le décompte établi en bonne et due forme parvient à la caisse de compensation ou, à défaut, à la date de la facturation. En cas de réclamation de cotisations arriérées, les intérêts moratoires cessent de courir à la date de la facturation, pour autant qu’elles soient payées dans le délai.
 
-###### Art. 41<sup>ter</sup>[^181] Intérêts rémunératoires
+###### Art. 41<sup>ter</sup>[^182] Intérêts rémunératoires
 
 <sup>1</sup> Les intérêts rémunératoires sont accordés lorsque la caisse de compensation restitue ou compense des cotisations versées en trop.
 
@@ -643,7 +643,7 @@ Doivent payer des intérêts moratoires:
 
 <sup>4</sup> Les intérêts rémunératoires courent jusqu’à la restitution intégrale des cotisations.
 
-###### Art. 42[^182] Divers
+###### Art. 42[^183] Divers
 
 <sup>1</sup> Les cotisations sont réputées payées lorsqu’elles parviennent à la caisse de compensation.
 
@@ -651,19 +651,19 @@ Doivent payer des intérêts moratoires:
 
 <sup>3</sup> Les intérêts sont calculés par jour. Les mois entiers sont comptés comme 30 jours.
 
-## F. Responsabilité des héritiers[^183]
+## F. Responsabilité des héritiers[^184]
 
-###### Art. 43 ...[^184]
+###### Art. 43 ...[^185]
 
-En cas de décès d’une personne tenue au paiement des cotisations, ses héritiers répondent solidairement des cotisations dues par elle de son vivant. Les art. 566, 589 et 593 du code civil suisse[^185] sont réservés.
+En cas de décès d’une personne tenue au paiement des cotisations, ses héritiers répondent solidairement des cotisations dues par elle de son vivant. Les art. 566, 589 et 593 du code civil suisse[^186] sont réservés.
 
-# Chapitre III Les rentes et l’allocation pour impotent[^186]
+# Chapitre III Les rentes et l’allocation pour impotent[^187]
 
 ## A. Le droit à la rente
 
-###### Art. 44 et 45[^187]
+###### Art. 44 et 45[^188]
 
-###### Art. 46[^188] Droit à la rente de veuve et de veuf
+###### Art. 46[^189] Droit à la rente de veuve et de veuf
 
 <sup>1</sup> La femme enceinte au décès de son mari est assimilée à une veuve qui a un enfant, au sens de l’art. 23, al. 1, LAVS, à la condition que l’enfant naisse vivant. Si l’enfant naît dans les 300 jours suivant le décès du mari, celui-ci est présumé être le père de l’enfant.
 
@@ -671,13 +671,13 @@ En cas de décès d’une personne tenue au paiement des cotisations, ses hérit
 
 <sup>3</sup> Le droit à la rente de veuve ou de veuf qui s’éteint lors du remariage de la veuve ou du veuf renaît au premier jour du mois qui suit la dissolution de son nouveau mariage par divorce ou annulation si cette dissolution est survenue moins de dix ans après la conclusion du mariage.
 
-###### Art. 47[^189] Rentes d’orphelins pour des enfants posthumes
+###### Art. 47[^190] Rentes d’orphelins pour des enfants posthumes
 
 L’enfant né postérieurement au décès du père a droit à une rente d’orphelin, dès le premier jour du mois suivant sa naissance.
 
-###### Art. 48[^190]
+###### Art. 48[^191]
 
-###### Art. 49[^191] Rentes pour les enfants recueillis
+###### Art. 49[^192] Rentes pour les enfants recueillis
 
 <sup>1</sup> Les enfants recueillis ont droit à une rente d’orphelin au décès des parents nourriciers en vertu de l’art. 25 LAVS, si ceux-ci ont assumé gratuitement et de manière durable les frais d’entretien et d’éducation.
 
@@ -685,7 +685,7 @@ L’enfant né postérieurement au décès du père a droit à une rente d’orp
 
 <sup>3</sup> Le droit s’éteint si l’enfant recueilli retourne chez l’un de ses parents ou si ce dernier pourvoit à son entretien.
 
-###### Art. 49<sup>bis</sup>[^192] Formation
+###### Art. 49<sup>bis</sup>[^193] Formation
 
 <sup>1</sup> Un enfant est réputé en formation lorsqu’il suit une formation régulière reconnue *de jure* ou *de facto* à laquelle il consacre la majeure partie de son temps et se prépare systématiquement à un diplôme professionnel ou obtient une formation générale qui sert de base en vue de différentes professions.
 
@@ -693,7 +693,7 @@ L’enfant né postérieurement au décès du père a droit à une rente d’orp
 
 <sup>3</sup> L’enfant n’est pas considéré en formation si son revenu d’activité lucrative mensuel moyen est supérieur à la rente de vieillesse complète maximale de l’AVS.
 
-###### Art. 49<sup>ter</sup>[^193] Fin ou interruption de la formation
+###### Art. 49<sup>ter</sup>[^194] Fin ou interruption de la formation
 
 <sup>1</sup> La formation se termine avec un diplôme de fin d’étude ou un diplôme professionnel.
 
@@ -709,37 +709,37 @@ Ne sont pas assimilés à une interruption au sens de l’al. 2, pour autant que
 
 ## B. Les rentes ordinaires
 
-###### Art. 50[^194] Notion de l’année entière de cotisations
+###### Art. 50[^195] Notion de l’année entière de cotisations
 
 Une année de cotisations est entière lorsqu’une personne a été assurée au sens des art. 1*a* ou 2 LAVS pendant plus de onze mois au total et que, pendant ce temps-là, elle a versé la cotisation minimale ou qu’elle présente des périodes de cotisations au sens de l’art. 29<sup>ter</sup>, al. 2, let. b et c, LAVS.
 
-###### Art. 50a[^195] Détermination de la durée de cotisations des années 1948 à 1968
+###### Art. 50a[^196] Détermination de la durée de cotisations des années 1948 à 1968
 
 <sup>1</sup> La caisse de compensation peut recourir à une procédure simplifiée pour déterminer la durée de cotisations des personnes qui ont exercé, entre 1948 et 1968, une activité lucrative en Suisse sans y avoir leur domicile au sens du droit civil, et dont les périodes de cotisations correspondant à ces années d’activité ne peuvent plus être reconstituées avec exactitude vu l’absence de données fiables.
 
 <sup>2</sup> L’OFAS établit des tables pour la détermination de la durée de cotisations des années 1948 à 1968, dont l’usage est obligatoire.
 
-###### Art. 50b[^196] Partage des revenus <br>a. Dispositions générales
+###### Art. 50b[^197] Partage des revenus <br>a. Dispositions générales
 
-<sup>1</sup> Les revenus des conjoints sont partagés par moitié pour chaque année civile durant laquelle les deux conjoints ont été assurés à l’AVS.[^197]
+<sup>1</sup> Les revenus des conjoints sont partagés par moitié pour chaque année civile durant laquelle les deux conjoints ont été assurés à l’AVS.[^198]
 
 <sup>2</sup> Même si durant une année civile les deux conjoints n’étaient pas assurés pendant les mêmes mois, les revenus de l’année civile entière sont partagés. Les périodes de cotisations ne sont toutefois pas transférées.
 
 <sup>3</sup> Les revenus réalisés durant l’année du mariage ainsi que durant l’année de la dissolution du mariage ne sont pas soumis au partage.
 
-###### Art. 50c[^198] b. Demande de partage des revenus lors du divorce ou de l’annulation du mariage
+###### Art. 50c[^199] b. Demande de partage des revenus lors du divorce ou de l’annulation du mariage
 
 <sup>1</sup> Lors de la dissolution d’un mariage par divorce ou annulation, le partage des revenus peut être demandé par chaque conjoint séparément ou par les deux conjoints ensemble. L’art. 50*g*est réservé.
 
 <sup>2</sup> La demande de partage des revenus peut être déposée auprès de chaque caisse de compensation qui tient un compte individuel pour l’un ou l’autre des conjoints.
 
-###### Art. 50d[^199] c. Tâches des caisses de compensation commettantes
+###### Art. 50d[^200] c. Tâches des caisses de compensation commettantes
 
 <sup>1</sup> La caisse de compensation qui reçoit la demande relative au partage des revenus (caisse commettante) mandate toutes les caisses qui tiennent les comptes individuels des conjoints (caisses commises) afin de partager les revenus réalisés pendant le mariage. Elle indique aux caisses commises les années soumises au partage.
 
-<sup>2</sup> À la fin de la procédure de partage des revenus, la caisse commettante remet à chaque conjoint un récapitulatif de ses comptes individuels.[^200]
+<sup>2</sup> À la fin de la procédure de partage des revenus, la caisse commettante remet à chaque conjoint un récapitulatif de ses comptes individuels.[^201]
 
-###### Art. 50e[^201] d. Tâches des caisses de compensation commises
+###### Art. 50e[^202] d. Tâches des caisses de compensation commises
 
 Si les conditions pour un partage des revenus sont remplies, les caisses de compensation commises doivent s’acquitter des tâches suivantes. Elles
 
@@ -748,61 +748,61 @@ Si les conditions pour un partage des revenus sont remplies, les caisses de comp
 - c. inscrivent la moitié du revenu de l’assuré dans le compte individuel de son conjoint;
 - d. transmettent à la caisse commettante un aperçu des comptes individuels de chaque conjoint contenant des indications relatives au partage des revenus.
 
-###### Art. 50f[^202] e. Procédure lorsque la demande de partage des revenus est déposée par l’un des conjoints
+###### Art. 50f[^203] e. Procédure lorsque la demande de partage des revenus est déposée par l’un des conjoints
 
 <sup>1</sup> Lorsque la demande de partage des revenus est déposée par un seul des conjoints, la caisse de compensation commettante informe l’autre conjoint du dépôt de la demande. Elle invite ce dernier à participer à la procédure et lui signifie les conséquences de son refus.
 
-<sup>2</sup> Si l’autre conjoint refuse de participer à la procédure ou si la communication ne peut lui être remise, par exemple parce que son adresse est inconnue, seul le conjoint qui a déposé la demande de partage des revenus reçoit un récapitulatif de ses comptes individuels.[^203]
+<sup>2</sup> Si l’autre conjoint refuse de participer à la procédure ou si la communication ne peut lui être remise, par exemple parce que son adresse est inconnue, seul le conjoint qui a déposé la demande de partage des revenus reçoit un récapitulatif de ses comptes individuels.[^204]
 
-###### Art. 50g[^204] f. Procédure lors de la perception d’une rente
+###### Art. 50g[^205] f. Procédure lors de la perception d’une rente
 
 Si l’un des conjoints est déjà au bénéfice d’une rente, la procédure de partage des revenus doit être mise en œuvre par la caisse de compensation qui verse la rente.
 
-###### Art. 50h[^205] g. Effet du partage des revenus
+###### Art. 50h[^206] g. Effet du partage des revenus
 
 Le revenu provenant d’une activité lucrative inscrit au compte individuel en raison du partage des revenus est considéré comme un revenu propre lors du calcul des rentes qui prennent naissance ultérieurement.
 
-###### Art. 51[^206] Calcul du revenu annuel moyen
+###### Art. 51[^207] Calcul du revenu annuel moyen
 
-<sup>1</sup> ...[^207]
+<sup>1</sup> ...[^208]
 
-<sup>2</sup> Pour le calcul du revenu annuel moyen, on prend également en considération les années de cotisations ajoutées conformément à l’art. 52*d*, ainsi que les périodes de cotisations et les revenus correspondants pris en compte en vertu de l’art. 52*b*.[^208]
+<sup>2</sup> Pour le calcul du revenu annuel moyen, on prend également en considération les années de cotisations ajoutées conformément à l’art. 52*d*, ainsi que les périodes de cotisations et les revenus correspondants pris en compte en vertu de l’art. 52*b*.[^209]
 
-<sup>3</sup> Pour le calcul d’une rente de vieillesse ou de survivant ne succédant pas immédiatement à une rente d’invalidité, les années civiles durant lesquelles une rente d’invalidité a été accordée, ainsi que le revenu de l’activité lucrative y afférent, ne sont pas pris en compte pour la fixation du revenu annuel moyen, lorsque cela est plus avantageux pour les ayants droit.[^209]
+<sup>3</sup> Pour le calcul d’une rente de vieillesse ou de survivant ne succédant pas immédiatement à une rente d’invalidité, les années civiles durant lesquelles une rente d’invalidité a été accordée, ainsi que le revenu de l’activité lucrative y afférent, ne sont pas pris en compte pour la fixation du revenu annuel moyen, lorsque cela est plus avantageux pour les ayants droit.[^210]
 
-<sup>4</sup> Lors du calcul de la rente de vieillesse d’une personne dont le conjoint est ou a été au bénéfice d’une rente d’invalidité, seul le revenu annuel moyen déterminant pour la rente d’invalidité sera pris en compte en tant que revenu du conjoint provenant d’une activité lucrative, au sens de l’art. 29<sup>quinquies</sup> LAVS, pour les années pendant lesquelles la rente a été versée.[^210]
+<sup>4</sup> Lors du calcul de la rente de vieillesse d’une personne dont le conjoint est ou a été au bénéfice d’une rente d’invalidité, seul le revenu annuel moyen déterminant pour la rente d’invalidité sera pris en compte en tant que revenu du conjoint provenant d’une activité lucrative, au sens de l’art. 29<sup>quinquies</sup> LAVS, pour les années pendant lesquelles la rente a été versée.[^211]
 
-<sup>5</sup> Si le conjoint a droit à une rente d’invalidité pour un taux d’invalidité de 50 % ou moins, la moitié du revenu annuel moyen déterminant est ajoutée au revenu du conjoint invalide.[^211]
+<sup>5</sup> Si le conjoint a droit à une rente d’invalidité pour un taux d’invalidité de 50 % ou moins, la moitié du revenu annuel moyen déterminant est ajoutée au revenu du conjoint invalide.[^212]
 
-<sup>6</sup> Les al. 4 et 5 sont applicables par analogie pour le partage des revenus en cas de dissolution du mariage.[^212]
+<sup>6</sup> Les al. 4 et 5 sont applicables par analogie pour le partage des revenus en cas de dissolution du mariage.[^213]
 
-###### Art. 51<sup>bis</sup>[^213] Facteurs de revalorisation
+###### Art. 51<sup>bis</sup>[^214] Facteurs de revalorisation
 
-<sup>1</sup> L’OFAS fixe chaque année les facteurs de revalorisation de la somme des revenus provenant de l’activité lucrative selon l’art. 30, al. 1, LAVS.[^214]
+<sup>1</sup> L’OFAS fixe chaque année les facteurs de revalorisation de la somme des revenus provenant de l’activité lucrative selon l’art. 30, al. 1, LAVS.[^215]
 
-<sup>2</sup> Pour déterminer les facteurs de revalorisation, on divise l’indice des rentes selon l’art. 33<sup>ter</sup>, al. 2, LAVS par la moyenne, pondérée par le facteur 1,1, des indices des salaires de toutes les années civiles inscrites depuis la première inscription dans le compte individuel de l’assuré jusqu’à l’année précédant la survenance du cas d’assurance.[^215]
+<sup>2</sup> Pour déterminer les facteurs de revalorisation, on divise l’indice des rentes selon l’art. 33<sup>ter</sup>, al. 2, LAVS par la moyenne, pondérée par le facteur 1,1, des indices des salaires de toutes les années civiles inscrites depuis la première inscription dans le compte individuel de l’assuré jusqu’à l’année précédant la survenance du cas d’assurance.[^216]
 
-###### Art. 51<sup>ter</sup>[^216] Adaptation des rentes à l’évolution des salaires et des prix
+###### Art. 51<sup>ter</sup>[^217] Adaptation des rentes à l’évolution des salaires et des prix
 
-<sup>1</sup> L’OFAS informe la Commission fédérale de l’assurance-vieillesse, survivants et invalidité (ci-après: la Commission) de l’évolution de l’indice suisse des prix à la consommation de l’Office fédéral de la statistique ainsi que de l’indice des salaires du Secrétariat d’État à l’économie[^217]. La Commission présente au Conseil fédéral des propositions quant à la fixation de l’indice des rentes au 1<sup>er</sup> janvier suivant, si
+<sup>1</sup> L’OFAS informe la Commission fédérale de l’assurance-vieillesse, survivants et invalidité (ci-après: la Commission) de l’évolution de l’indice suisse des prix à la consommation de l’Office fédéral de la statistique ainsi que de l’indice des salaires du Secrétariat d’État à l’économie[^218]. La Commission présente au Conseil fédéral des propositions quant à la fixation de l’indice des rentes au 1<sup>er</sup> janvier suivant, si
 
 - a. l’indice suisse des prix à la consommation du mois de juin a augmenté de plus de 4 % par rapport aux douze mois précédents, ou
-- b. les rentes n’ont pas été augmentées au 1<sup>er</sup> janvier précédent.[^218]
+- b. les rentes n’ont pas été augmentées au 1<sup>er</sup> janvier précédent.[^219]
 
 <sup>1bis</sup>
 
 La base (valeur de 100 points) de l’indice des rentes selon l’art. 33<sup>ter</sup>, al. 2, LAVS est constituée par:
 
 - a. le niveau de 104,1 points (septembre 1977 = 100) de l’indice suisse des prix à la consommation;
-- [tab] b.[^219]le niveau de 1004 points (juin 1939 = 100) de l’indice des nominaux.[^220]
+- [tab] b.[^220]le niveau de 1004 points (juin 1939 = 100) de l’indice des nominaux.[^221]
 
 <sup>2</sup> L’OFAS examine périodiquement la situation financière de l’assurance-vieillesse et survivants. Il soumet ses constatations à la Commission. Cette Commission propose au besoin une modification de la relation entre les deux indices mentionnés à l’art. 33<sup>ter</sup>, al. 2, LAVS, compte tenu de l’art. 212 RAVS.
 
-###### Art. 51<sup>quater</sup>[^221] Communication du montant de la rente adaptée
+###### Art. 51<sup>quater</sup>[^222] Communication du montant de la rente adaptée
 
 Le montant de la rente adaptée à l’indice des rentes selon l’art. 33<sup>ter</sup>, al. 1, LAVS ne sera notifié à l’ayant droit sous forme d’une décision que sur demande écrite.
 
-###### Art. 52[^222] Échelonnement des rentes partielles
+###### Art. 52[^223] Échelonnement des rentes partielles
 
 <sup>1</sup> Les rentes partielles correspondent aux pourcentages suivants de la rente complète:
 
@@ -853,27 +853,27 @@ Le montant de la rente adaptée à l’indice des rentes selon l’art. 33<sup>t
 | 95,46 | 97,73 | 97,73 | 43 |
 | 97,73 | 100,00 | 100,00 | 44 |
 
-<sup>1bis</sup> L’OFAS édicte des tables relatives à l’échelonnement des rentes partielles en cas d’anticipation du droit à la rente.[^223]
+<sup>1bis</sup> L’OFAS édicte des tables relatives à l’échelonnement des rentes partielles en cas d’anticipation du droit à la rente.[^224]
 
 <sup>2</sup> Une rente complète est attribuée lorsque le rapport entre les années entières de cotisations de l’assuré et celles de sa classe d’âge est d’au moins 97,73 %.
 
-<sup>3</sup> et <sup>4</sup> ...[^224]
+<sup>3</sup> et <sup>4</sup> ...[^225]
 
-###### Art. 52a[^225] Réalisation du cas d’assurance avant l’âge de 21 ans révolus
+###### Art. 52a[^226] Réalisation du cas d’assurance avant l’âge de 21 ans révolus
 
 Si une personne ne présente pas, entre le 1<sup>er</sup> janvier qui suit l’accomplissement de la 20<sup>e</sup> année et le 31 décembre précédant la réalisation du cas d’assurance, une durée de cotisations d’une année entière, la somme de tous les revenus provenant d’une activité lucrative sur lesquels des cotisations ont été versées dès l’âge de 17 ans révolus jusqu’à la naissance du droit à la rente, ainsi que la somme des bonifications pour tâches éducatives et pour tâches d’assistance sont divisées par l’ensemble des années et des mois durant lesquels la personne a versé des cotisations.
 
-###### Art. 52b[^226] Prise en compte des périodes de cotisations accomplies avant la 20<sup>e</sup> année de l’assuré
+###### Art. 52b[^227] Prise en compte des périodes de cotisations accomplies avant la 20<sup>e</sup> année de l’assuré
 
 Lorsque la durée de cotisations est incomplète au sens de l’art. 29<sup>ter</sup> LAVS, les périodes de cotisations accomplies avant le 1<sup>er</sup> janvier suivant l’accomplissement des 20 ans révolus seront prises en compte à titre subsidiaire aux fins de combler les lacunes de cotisations apparues depuis cette date.
 
-###### Art. 52c[^227] Périodes de cotisations dans l’année de la naissance du droit à la rente
+###### Art. 52c[^228] Périodes de cotisations dans l’année de la naissance du droit à la rente
 
 Les périodes de cotisations entre le 31 décembre précédant la réalisation du cas d’assurance et la naissance du droit à la rente peuvent être prises en compte pour combler les lacunes de cotisations. Les revenus provenant d’une activité lucrative réalisés durant cette période ne sont toutefois pas pris en considération pour le calcul de la rente.
 
-###### Art. 52d[^228] Prise en compte d’années de cotisations manquantes
+###### Art. 52d[^229] Prise en compte d’années de cotisations manquantes
 
-Pour compenser les années de cotisations manquantes avant le 1<sup>er</sup> janvier 1979, on ajoute, si l’intéressé était assuré en application des art. 1*a* ou 2 LAVS ou pouvait le devenir, des années de cotisations selon le barème suivant:[^229]
+Pour compenser les années de cotisations manquantes avant le 1<sup>er</sup> janvier 1979, on ajoute, si l’intéressé était assuré en application des art. 1*a* ou 2 LAVS ou pouvait le devenir, des années de cotisations selon le barème suivant:[^230]
 
 | Années entières de cotisations de l’assuré |  |  |  |
 |---|---|---|---|
@@ -882,17 +882,17 @@ Pour compenser les années de cotisations manquantes avant le 1<sup>er</sup> jan
 | 27 | 33 | 2 |  |
 | dès 34 |  | 3 |  |
 
-###### Art. 52e[^230] Droit à l’attribution des bonifications pour tâches éducatives
+###### Art. 52e[^231] Droit à l’attribution des bonifications pour tâches éducatives
 
 Les bonifications pour tâches éducatives sont également attribuées pour les années pendant lesquelles les parents avaient la garde d’enfants, quand bien même ils ne détenaient pas l’autorité parentale sur ceux-ci.
 
-###### Art. 52f[^231] Prise en compte des bonifications pour tâches éducatives
+###### Art. 52f[^232] Prise en compte des bonifications pour tâches éducatives
 
 <sup>1</sup> Les bonifications pour tâches éducatives sont toujours attribuées pour l’année civile entière. Aucune bonification n’est octroyée pour l’année de la naissance du droit. Il est par contre prévu d’attribuer des bonifications pour l’année au cours de laquelle le droit s’éteint. L’al. 5 est réservé.
 
 <sup>2</sup> La bonification pour tâches éducatives correspondant à l’année de la dissolution du mariage ou à l’année du décès de l’un des parents est octroyée au parent auquel l’autorité parentale a été attribuée ou au parent survivant.
 
-<sup>2bis</sup> ... [^232]
+<sup>2bis</sup> ... [^233]
 
 <sup>3</sup> Si l’enfant décède durant l’année civile de sa naissance, il y a lieu d’octroyer des bonifications pour tâches éducatives durant une année. Ces bonifications seront réparties entre les conjoints, également lorsqu’elles tombent dans l’année civile du mariage. L’al. 5 est réservé.
 
@@ -900,7 +900,7 @@ Les bonifications pour tâches éducatives sont également attribuées pour les 
 
 <sup>5</sup> Si une personne n’est assurée que pendant certains mois, on additionnera les mois afférents aux différentes années civiles. Une bonification pour tâches éducatives est octroyée pour douze mois.
 
-###### Art. 52f<sup>bis</sup>[^233] Attribution des bonifications pour tâches éducatives aux parents divorcés ou non mariés exerçant conjointement l’autorité parentale
+###### Art. 52f<sup>bis</sup>[^234] Attribution des bonifications pour tâches éducatives aux parents divorcés ou non mariés exerçant conjointement l’autorité parentale
 
 <sup>1</sup> Dans le cas de parents divorcés ou non mariés exerçant conjointement l’autorité parentale, le tribunal ou l’autorité de protection de l’enfant règle l’attribution de la bonification pour tâches éducatives en même temps que l’autorité parentale, la garde de l’enfant ou la participation de chaque parent à la prise en charge de l’enfant.
 
@@ -916,37 +916,37 @@ Les bonifications pour tâches éducatives sont également attribuées pour les 
 
 <sup>7</sup> Toute modification de l’attribution de la bonification pour tâches éducatives prend effet le 1<sup>er</sup> janvier de l’année suivante.
 
-###### Art. 52g[^234] Bonifications pour tâches d’assistance<br>a. Facilité de prise en charge
+###### Art. 52g[^235] Bonifications pour tâches d’assistance<br>a. Facilité de prise en charge
 
 La prise en charge est réputée facile notamment si la personne qui assume les tâches d’assistance réside à une distance inférieure à 30 km de la personne assistée ou que celle-ci peut être atteinte dans l’heure.
 
-###### Art. 52h[^235]
+###### Art. 52h[^236]
 
-###### Art. 52i[^236] c. Conditions remplies simultanément par plusieurs personnes
+###### Art. 52i[^237] c. Conditions remplies simultanément par plusieurs personnes
 
 Lorsque plusieurs personnes remplissent simultanément les conditions mises à l’octroi des bonifications pour tâches d’assistance, la bonification est répartie à parts égales entre toutes les personnes qui pourraient y prétendre.
 
-###### Art. 52k[^237] d. Prise en compte des bonifications pour tâches d’assistance
+###### Art. 52k[^238] d. Prise en compte des bonifications pour tâches d’assistance
 
 Pour la détermination du montant des bonifications pour tâches d’assistance, l’art. 52*f*est applicable par analogie.
 
-###### Art. 52l[^238] e. Demande
+###### Art. 52l[^239] e. Demande
 
 <sup>1</sup> Le droit à la prise en compte des bonifications pour tâches d’assistance doit être annoncé à la caisse de compensation cantonale du domicile de la personne à laquelle des soins sont prodigués. La demande doit être signée tant par la personne prodiguant des soins que par celle qui en reçoit ou son représentant légal.
 
 <sup>2</sup> Si plusieurs personnes font valoir un droit à la bonification pour tâches d’assistance, elles devront adresser leur demande conjointement.
 
-###### Art. 53[^239] Tables de rentes
+###### Art. 53[^240] Tables de rentes
 
-<sup>1</sup> L’OFAS établit des tables de rentes dont l’usage est obligatoire. L’échelonnement des rentes mensuelles, rapporté à la rente simple et complète de vieillesse, s’élève à 2,6 % au plus du montant minimum de celle-ci.[^240]
+<sup>1</sup> L’OFAS établit des tables de rentes dont l’usage est obligatoire. L’échelonnement des rentes mensuelles, rapporté à la rente simple et complète de vieillesse, s’élève à 2,6 % au plus du montant minimum de celle-ci.[^241]
 
 <sup>2</sup> Les rentes mensuelles seront arrondies au franc supérieur lorsque le montant considéré comprend une fraction égale ou supérieure à 50 centimes et au franc inférieur lorsque cette fraction n’atteint pas 50 centimes.
 
-###### Art. 53<sup>bis</sup>[^241] Somme des rentes revenant aux couples mariés ne comptant pas une durée de cotisations complète
+###### Art. 53<sup>bis</sup>[^242] Somme des rentes revenant aux couples mariés ne comptant pas une durée de cotisations complète
 
 Si l’un des deux conjoints ne présente pas une durée de cotisations complète, le montant maximum des deux rentes correspond alors à un pourcentage du montant maximum en cas de rente complète (art. 35, al. 1, LAVS). Ce montant est déterminé en additionnant le pourcentage correspondant à l’échelle de rentes la plus basse et le double du pourcentage correspondant à l’échelle de rentes la plus élevée (art. 52). Ce total doit être divisé par trois.
 
-###### Art. 54[^242] Calcul des rentes de survivants
+###### Art. 54[^243] Calcul des rentes de survivants
 
 Lorsque la personne décédée a accompli l’âge indiqué ci-dessous, l’augmentation du revenu moyen provenant d’une activité lucrative selon l’art. 33, al. 3, LAVS, s’élève à:
 
@@ -965,9 +965,9 @@ Lorsque la personne décédée a accompli l’âge indiqué ci-dessous, l’augm
 | 39–45 | 5 |
 | plus de 45 | 0 |
 
-###### Art. 54<sup>bis</sup>[^243] Réduction des rentes pour enfants et des rentes d’orphelins
+###### Art. 54<sup>bis</sup>[^244] Réduction des rentes pour enfants et des rentes d’orphelins
 
-<sup>1</sup> ...[^244]
+<sup>1</sup> ...[^245]
 
 <sup>2</sup> Elles ne sont pas réduites lorsque, ajoutées à la rente du père ou de la mère, elles ne dépassent pas la somme de 150 % du montant minimum de la rente de vieillesse auquel s’ajoutent les montants minimums de trois rentes pour enfants ou d’orphelins. Ce montant est augmenté, à partir du quatrième enfant, et pour chacun des suivants, du montant maximum de la rente mensuelle de vieillesse (art. 34, al. 3, LAVS).
 
@@ -975,27 +975,27 @@ Lorsque la personne décédée a accompli l’âge indiqué ci-dessous, l’augm
 
 <sup>4</sup> Dans le cas des rentes partielles, le montant réduit correspond au pourcentage, fixé selon l’art. 52, de la rente complète, réduite conformément aux al. 1 et 2.
 
-## C. Rentes extraordinaires[^245]
+## C. Rentes extraordinaires[^246]
 
-###### Art. 55[^246] Réduction des rentes extraordinaires pour enfants et des rentes extraordinaires d’orphelins
+###### Art. 55[^247] Réduction des rentes extraordinaires pour enfants et des rentes extraordinaires d’orphelins
 
 La réduction des rentes extraordinaires pour enfants et des rentes extraordinaires d’orphelins (art. 43, al. 3, LAVS) s’effectue conformément à l’art. 54<sup>bis</sup>, al. 2 et 3. Les montants mensuels des rentes réduites seront arrondis au franc supérieur ou inférieur conformément à l’art. 53, al. 2.
 
-## D. L’âge flexible de la retraite[^247]
+## D. L’âge flexible de la retraite[^248]
 
-### I. L’ajournement de la rente[^248]
+### I. L’ajournement de la rente[^249]
 
-###### Art. 55<sup>bis</sup>[^249] Ajournement des rentes exclu
+###### Art. 55<sup>bis</sup>[^250] Ajournement des rentes exclu
 
 Sont exclues de l’ajournement prévu à l’art. 39 LAVS:
 
-- a.[^250] ...
-- b.[^251] les rentes de vieillesse succédant à une rente d’invalidité;
+- a.[^251] ...
+- b.[^252] les rentes de vieillesse succédant à une rente d’invalidité;
 - c. les rentes de vieillesse assorties d’une allocation pour impotent;
-- [tab] d. à f.[^252] ...
-- g. les rentes de vieillesse des assurés facultatifs qui, jusqu’à la limite d’âge prévue à l’art. 21, al. 1 et 2, LAVS, ont bénéficié d’une allocation de secours conformément à l’art. 92 LAVS ou à l’art. 76 LAI[^253].
+- [tab] d. à f.[^253] ...
+- g. les rentes de vieillesse des assurés facultatifs qui, jusqu’à la limite d’âge prévue à l’art. 21, al. 1 et 2, LAVS, ont bénéficié d’une allocation de secours conformément à l’art. 92 LAVS ou à l’art. 76 LAI[^254].
 
-###### Art. 55<sup>ter</sup>[^254] Taux d’augmentation en cas d’ajournement
+###### Art. 55<sup>ter</sup>[^255] Taux d’augmentation en cas d’ajournement
 
 <sup>1</sup> En cas d’ajournement, le taux d’augmentation de la rente, en pour-cent, est le suivant:
 
@@ -1020,21 +1020,21 @@ Lorsque des rentes de survivants succèdent à une rente de vieillesse ajournée
 
 <sup>5</sup> Le montant de l’augmentation sera adapté à l’évolution des salaires et des prix.
 
-###### Art. 55<sup>quater</sup>[^255] Déclaration d’ajournement et révocation
+###### Art. 55<sup>quater</sup>[^256] Déclaration d’ajournement et révocation
 
-<sup>1</sup> La période d’ajournement commence le premier jour du mois qui suit celui où l’âge de la retraite selon l’art. 21, al. 1, LAVS a été atteint.[^256] La déclaration d’ajournement doit être présentée par écrit dans un délai d’un an à compter du début de la période d’ajournement. Si aucune déclaration d’ajournement n’intervient durant ce délai, la rente de vieillesse doit être fixée et versée selon les prescriptions générales en vigueur.
+<sup>1</sup> La période d’ajournement commence le premier jour du mois qui suit celui où l’âge de la retraite selon l’art. 21, al. 1, LAVS a été atteint. La déclaration d’ajournement doit être présentée au moyen de la formule officielle dans un délai d’un an à compter du début de la période d’ajournement. Si aucune déclaration d’ajournement n’intervient durant ce délai, la rente de vieillesse doit être fixée et versée selon les prescriptions générales en vigueur.[^257]
 
-<sup>2</sup> La révocation doit se faire par écrit.
+<sup>2</sup> La révocation doit se faire au moyen de la formule officielle.[^258]
 
 <sup>3</sup> Lorsque l’ajournement d’une rente de vieillesse est révoqué, la rente est versée dès le mois suivant; le paiement rétroactif des rentes est exclu.
 
-<sup>4</sup> Le décès de l’ayant droit à la rente de vieillesse entraîne la révocation de l’ajournement.[^257]
+<sup>4</sup> Le décès de l’ayant droit à la rente de vieillesse entraîne la révocation de l’ajournement.[^259]
 
-<sup>5</sup> ...[^258]
+<sup>5</sup> ...[^260]
 
-### II. L’anticipation de la rente[^259]
+### II. L’anticipation de la rente[^261]
 
-###### Art. 56[^260] Montant de la réduction
+###### Art. 56[^262] Montant de la réduction
 
 <sup>1</sup> La rente est réduite de la contre-valeur de la rente anticipée.
 
@@ -1044,7 +1044,7 @@ Lorsque des rentes de survivants succèdent à une rente de vieillesse ajournée
 
 <sup>4</sup> Le montant de la réduction est adapté à l’évolution des salaires et des prix.
 
-###### Art. 57[^261] Réduction des rentes de survivants
+###### Art. 57[^263] Réduction des rentes de survivants
 
 <sup>1</sup>
 
@@ -1055,9 +1055,9 @@ Lorsqu’une rente de survivants succède à une rente de vieillesse anticipée,
 
 <sup>2</sup> La somme des réductions des rentes de veuves, de veufs ou d’orphelins ne doit pas dépasser le montant de la réduction de l’art. 56. Lorsque le droit à la rente se modifie, le montant de la réduction doit être adapté.
 
-## E. Calcul anticipé de la rente[^262]
+## E. Calcul anticipé de la rente[^264]
 
-###### Art. 58[^263] Droit et coût
+###### Art. 58[^265] Droit et coût
 
 <sup>1</sup> Une personne qui est ou était assurée, ainsi que son conjoint peuvent demander un calcul anticipé de la rente de vieillesse ou des rentes de survivants.
 
@@ -1070,11 +1070,11 @@ Pour le calcul anticipé d’une rente de vieillesse, une taxe de 300 francs au 
 - a. si une personne a moins de 40 ans ou si elle a déjà demandé un tel calcul dans les cinq dernières années, et
 - b. si le calcul anticipé n’est pas demandé pour une raison particulière, notamment un changement d’état civil, la naissance d’un enfant, la perte de l’emploi ou le début d’une activité indépendante.
 
-###### Art. 59[^264] Compétence
+###### Art. 59[^266] Compétence
 
 Le calcul anticipé est effectué par la caisse de compensation qui est compétente pour la perception des cotisations au moment de la demande. L’art. 64*a* LAVS et les art. 122 ss du présent règlement sont applicables par analogie.
 
-###### Art. 60[^265] Bases de calcul
+###### Art. 60[^267] Bases de calcul
 
 <sup>1</sup> Le calcul anticipé est en principe effectué selon les art. 50 à 57. Pour le calcul des rentes de survivant, est déterminante la date du dépôt de la demande. Pour le calcul d’une rente de vieillesse, est déterminant l’âge réglementaire de la retraite ou la date qui entre en ligne de compte pour une rente anticipée.
 
@@ -1082,172 +1082,172 @@ Le calcul anticipé est effectué par la caisse de compensation qui est compéte
 
 <sup>3</sup> La caisse de compensation se procure d’office les extraits des comptes individuels.
 
-###### Art. 61 à 66[^266]
+###### Art. 61 à 66[^268]
 
-## F.[^267] L’allocation pour impotent et les moyens auxiliaires
+## F.[^269] L’allocation pour impotent et les moyens auxiliaires
 
-###### Art. 66<sup>bis</sup> Allocation pour impotent[^268]
+###### Art. 66<sup>bis</sup> Allocation pour impotent[^270]
 
-<sup>1</sup> L’art. 37, al. 1, 2, let. a et b, et 3, let. a à d, du règlement du 17 janvier 1961 sur l’assurance-invalidité (RAI)[^269] est applicable par analogie à l’évaluation de l’impotence.[^270]
+<sup>1</sup> L’art. 37, al. 1, 2, let. a et b, et 3, let. a à d, du règlement du 17 janvier 1961 sur l’assurance-invalidité (RAI)[^271] est applicable par analogie à l’évaluation de l’impotence.[^272]
 
-<sup>2</sup> Les art. 87 à 88<sup>bis</sup> RAI sont applicables par analogie à la révision de l’allocation pour impotent.[^271]
+<sup>2</sup> Les art. 87 à 88<sup>bis</sup> RAI sont applicables par analogie à la révision de l’allocation pour impotent.[^273]
 
-<sup>3</sup> Est considérée comme home au sens de l’art. 43<sup>bis</sup>, al. 1<sup>bis</sup>, LAVS toute institution qui est reconnue comme tel par un canton ou qui dispose d’une autorisation cantonale d’exploiter en tant que tel.[^272]
+<sup>3</sup> Est considérée comme home au sens de l’art. 43<sup>bis</sup>, al. 1<sup>bis</sup>, LAVS toute institution qui est reconnue comme tel par un canton ou qui dispose d’une autorisation cantonale d’exploiter en tant que tel.[^274]
 
-###### Art. 66<sup>ter</sup>[^273] Moyens auxiliaires
+###### Art. 66<sup>ter</sup>[^275] Moyens auxiliaires
 
 <sup>1</sup> Le Département fédéral de l’intérieur (DFI) fixe les conditions du droit à la remise de moyens auxiliaires aux bénéficiaires d’une rente de vieillesse, prescrit le genre des moyens auxiliaires à remettre et règle la procédure de remise.
 
-<sup>2</sup> Les art. 14<sup>bis</sup> et 14<sup>ter</sup> RAI[^274] sont applicables par analogie.[^275]
+<sup>2</sup> Les art. 14<sup>bis</sup> et 14<sup>ter</sup> RAI[^276] sont applicables par analogie.[^277]
 
-## G.[^276] Le rapport avec l’allocation pour impotent de l’assurance‑accidents
+## G.[^278] Le rapport avec l’allocation pour impotent de l’assurance‑accidents
 
-###### Art. 66<sup>quater</sup>[^277]
+###### Art. 66<sup>quater</sup>[^279]
 
 <sup>1</sup> Si l’assuré a droit à une allocation pour impotent de l’AVS et peut prétendre par la suite une allocation pour impotent de l’assurance-accidents, la caisse de compensation verse l’allocation pour impotent de l’AVS à l’assureur-accidents tenu de verser les prestations.
 
 <sup>2</sup> Si l’assuré a droit à une allocation pour impotent de l’assurance-accidents et que le montant de celle-ci est augmenté pour une cause étrangère à un accident, la caisse de compensation verse à l’assureur-accidents tenu de verser les prestations le montant de l’allocation pour impotent que l’AVS aurait dû allouer à l’assuré s’il n’avait pas été victime d’un accident.
 
-## H.[^278] Dispositions diverses
+## H.[^280] Dispositions diverses
 
 ### I. Exercice du droit aux prestations
 
 ###### Art. 67
 
-<sup>1</sup> Pour faire valoir son droit à une rente ou à une allocation pour impotent, l’ayant droit doit remettre une formule de demande dûment remplie à la caisse de compensation compétente conformément aux art. 122 ss. L’exercice de ce droit appartient à l’ayant droit ou, agissant en son nom, à son représentant légal, à son conjoint, à ses parents ou grands-parents, à ses enfants ou petits-enfants, à ses frères et sœurs, ainsi qu’au tiers ou à l’autorité pouvant exiger le versement de la rente.[^279] [^280]
+<sup>1</sup> Pour faire valoir son droit à une rente ou à une allocation pour impotent, l’ayant droit doit remettre une formule de demande dûment remplie à la caisse de compensation compétente conformément aux art. 122 ss. L’exercice de ce droit appartient à l’ayant droit ou, agissant en son nom, à son représentant légal, à son conjoint, à ses parents ou grands-parents, à ses enfants ou petits-enfants, à ses frères et sœurs, ainsi qu’au tiers ou à l’autorité pouvant exiger le versement de la rente.[^281] [^282]
 
-<sup>1bis</sup> Seul l’ayant droit ou son représentant légal peut faire valoir le droit à la rente anticipée ordinaire de vieillesse. Ce droit ne peut être requis rétroactivement.[^281]
+<sup>1bis</sup> Seul l’ayant droit ou son représentant légal peut faire valoir le droit à la rente anticipée ordinaire de vieillesse. Ce droit ne peut être requis rétroactivement.[^283]
 
-<sup>1ter</sup> L’exercice du droit aux allocations pour impotents et aux moyens auxiliaires est régi par l’art. 66 RAI[^282].[^283]
+<sup>1ter</sup> L’exercice du droit aux allocations pour impotents et aux moyens auxiliaires est régi par l’art. 66 RAI[^284].[^285]
 
-<sup>2</sup> Les caisses de compensation cantonales feront au moins une fois par année des publications pour attirer l’attention des assurés sur les prestations de l’assurance et leurs conditions, ainsi que sur l’exercice du droit aux prestations.[^284]
+<sup>2</sup> Les caisses de compensation cantonales feront au moins une fois par année des publications pour attirer l’attention des assurés sur les prestations de l’assurance et leurs conditions, ainsi que sur l’exercice du droit aux prestations.[^286]
 
 ### II. Fixation des rentes
 
 ###### Art. 68 Rentes ordinaires
 
-<sup>1</sup> La formule de demande doit contenir toutes les indications nécessaires à la fixation de la rente.[^285]
+<sup>1</sup> La formule de demande doit contenir toutes les indications nécessaires à la fixation de la rente.[^287]
 
-<sup>2</sup> À l’aide de ces indications, la caisse de compensation détermine si l’ayant droit a ou avait son domicile en Suisse, fait réunir par la Centrale de compensation (CdC) les comptes individuels, puis examine le droit à la rente et fixe la rente.[^286]
+<sup>2</sup> À l’aide de ces indications, la caisse de compensation détermine si l’ayant droit a ou avait son domicile en Suisse, fait réunir par la Centrale de compensation (CdC) les comptes individuels, puis examine le droit à la rente et fixe la rente.[^288]
 
 <sup>3</sup>
 
-La décision de rente doit être notifiée aux parties, en particulier:[^287]
+La décision de rente doit être notifiée aux parties, en particulier:[^289]
 
 - a. à l’ayant droit personnellement ou à son représentant légal;
-- b.[^288] à la personne ou à l’autorité qui a fait valoir le droit à la rente, ou à qui la rente est versée;
-- c.[^289] à l’assureur-accidents concerné, si son obligation d’allouer des prestations est touchée;
-- d.[^290] ....
+- b.[^290] à la personne ou à l’autorité qui a fait valoir le droit à la rente, ou à qui la rente est versée;
+- c.[^291] à l’assureur-accidents concerné, si son obligation d’allouer des prestations est touchée;
+- d.[^292] ....
 
-###### Art. 69[^291]
+###### Art. 69[^293]
 
 ### III. Fixation de l’allocation pour impotent
 
-###### Art. 69<sup>bis</sup>[^292] Demande
+###### Art. 69<sup>bis</sup>[^294] Demande
 
 <sup>1</sup> La formule de demande doit contenir toutes les indications nécessaires pour la détermination du droit à une allocation pour impotent.
 
-<sup>2</sup> ...[^293]
+<sup>2</sup> ...[^295]
 
-<sup>3</sup> La caisse de compensation doit noter la date de réception de la demande et transmettre cette dernière à l’office de l’assurance-invalidité (dénommé ci-après «office AI») compétent.[^294]
+<sup>3</sup> La caisse de compensation doit noter la date de réception de la demande et transmettre cette dernière à l’office de l’assurance-invalidité (dénommé ci-après «office AI») compétent.[^296]
 
-###### Art. 69<sup>ter</sup>[^295] Détermination de l’impotence
+###### Art. 69<sup>ter</sup>[^297] Détermination de l’impotence
 
-Les art. 69 à 72<sup>bis</sup> RAI[^296] sont applicables par analogie.
+Les art. 69 à 72<sup>bis</sup> RAI[^298] sont applicables par analogie.
 
-###### Art. 69<sup>quater</sup>[^297] Prononcé
+###### Art. 69<sup>quater</sup>[^299] Prononcé
 
 <sup>1</sup> L’instruction de la demande achevée, l’office AI statue sur le droit aux prestations. Il établit immédiatement le prononcé et le transmet à la caisse de compensation compétente, selon l’art. 125<sup>bis</sup>.
 
-<sup>2</sup> Les art. 74<sup>ter</sup>, al. 1, let. f, et 74<sup>quater</sup>, RAI[^298] sont applicables par analogie.
+<sup>2</sup> Les art. 74<sup>ter</sup>, al. 1, let. f, et 74<sup>quater</sup>, RAI[^300] sont applicables par analogie.
 
-###### Art. 69<sup>quinquies</sup>[^299] Décision
+###### Art. 69<sup>quinquies</sup>[^301] Décision
 
 La décision concernant l’allocation pour impotent est notifiée aux destinataires nommés à l’art. 68, al. 3, ainsi qu’à l’office AI compétent.
 
 ### IV. Dispositions communes de procédure
 
-###### Art. 70[^300] Communication des données concernant les rentes et registre des rentes
+###### Art. 70[^302] Communication des données concernant les rentes et registre des rentes
 
 Les caisses de compensation communiquent de façon appropriée, à la CdC, les données nécessaires à la tenue du registre central des rentes. En outre, on tiendra un registre dans lequel sera portée chaque modification, pour toutes les rentes et allocations pour impotents servies par un employeur effectuant le règlement des comptes avec elle.
 
-###### Art. 70<sup>bis</sup>[^301] Avis obligatoire
+###### Art. 70<sup>bis</sup>[^303] Avis obligatoire
 
-<sup>1</sup> L’ayant droit ou son représentant légal, ou, le cas échéant, le tiers ou l’autorité à qui la rente ou l’allocation pour impotent est versée doit communiquer à la caisse de compensation tout changement important dans la situation personnelle, dans l’impotence.[^302]
+<sup>1</sup> L’ayant droit ou son représentant légal, ou, le cas échéant, le tiers ou l’autorité à qui la rente ou l’allocation pour impotent est versée doit communiquer à la caisse de compensation tout changement important dans la situation personnelle, dans l’impotence.[^304]
 
-<sup>2</sup> Au besoin, la caisse de compensation transmet les avis à l’office AI.[^303]
+<sup>2</sup> Au besoin, la caisse de compensation transmet les avis à l’office AI.[^305]
 
 ### V. Paiement des rentes et allocations pour impotents
 
-###### Art. 71[^304] Mode de paiement
+###### Art. 71[^306] Mode de paiement
 
-<sup>1</sup> ...[^305]
+<sup>1</sup> ...[^307]
 
 <sup>2</sup> Si un ayant droit à la rente doit simultanément, en tant que personne soumise à l’obligation de payer des cotisations, régler les comptes avec la caisse de compensation, les rentes et les allocations pour impotents peuvent être compensées par les cotisations dues.
 
-###### Art. 71<sup>bis</sup>[^306]
+###### Art. 71<sup>bis</sup>[^308]
 
-###### Art. 71<sup>ter</sup>[^307] Versement des rentes pour enfants[^308]
+###### Art. 71<sup>ter</sup>[^309] Versement des rentes pour enfants[^310]
 
 <sup>1</sup> Lorsque les parents de l’enfant ne sont pas ou plus mariés ou qu’ils vivent séparés, la rente pour enfant est versée sur demande au parent qui n’est pas titulaire de la rente principale si celui-ci détient l’autorité parentale sur l’enfant avec lequel il vit. Toute décision contraire du juge civil ou de l’autorité tutélaire est réservée.
 
 <sup>2</sup> L’al. 1 est également applicable au paiement rétroactif des rentes pour enfant. Si le parent titulaire de la rente principale s’est acquitté de son obligation d’entretien vis-à-vis de son enfant, il a droit au paiement rétroactif des rentes jusqu’à concurrence des contributions mensuelles qu’il a fournies.
 
-<sup>3</sup> La majorité de l’enfant ne modifie pas le mode de versement appliqué jusque-là, sauf si l’enfant majeur demande que la rente pour enfant lui soit versée directement. Toute décision contraire du juge civil ou de l’autorité tutélaire est réservée. [^309]
+<sup>3</sup> La majorité de l’enfant ne modifie pas le mode de versement appliqué jusque-là, sauf si l’enfant majeur demande que la rente pour enfant lui soit versée directement. Toute décision contraire du juge civil ou de l’autorité tutélaire est réservée. [^311]
 
-###### Art. 72[^310] Délais
+###### Art. 72[^312] Délais
 
 Les caisses de compensation donnent les ordres de paiement à la poste ou à la banque à temps pour que le paiement puisse être effectué jusqu’au 20<sup>e</sup> jour du mois.
 
-###### Art. 73[^311] Preuve du paiement
+###### Art. 73[^313] Preuve du paiement
 
 La preuve du paiement des rentes ou des allocations pour impotents est fournie par les listes de paiements internes aux caisses et des avis de débit postaux ou bancaires.
 
 ###### Art. 74 Mesures de précaution
 
-<sup>1</sup> ...[^312]
+<sup>1</sup> ...[^314]
 
-<sup>2</sup> Les caisses de compensation prennent les mesures nécessaires pour établir si les ayants droit sont en vie. Ces contrôles se font au fur et à mesure au moyen des dossiers à disposition, des communications parvenant aux caisses ainsi qu’au vu des avis périodiques de décès remis par la CdC. Au besoin, les caisses de compensation se procurent un certificat de vie.[^313]
+<sup>2</sup> Les caisses de compensation prennent les mesures nécessaires pour établir si les ayants droit sont en vie. Ces contrôles se font au fur et à mesure au moyen des dossiers à disposition, des communications parvenant aux caisses ainsi qu’au vu des avis périodiques de décès remis par la CdC. Au besoin, les caisses de compensation se procurent un certificat de vie.[^315]
 
-<sup>3</sup> La Caisse suisse de compensation se fait remettre périodiquement des certificats de vie lorsque la rente est versée à une personne domiciliée à l’étranger.[^314]
+<sup>3</sup> La Caisse suisse de compensation se fait remettre périodiquement des certificats de vie lorsque la rente est versée à une personne domiciliée à l’étranger.[^316]
 
-###### Art. 75[^315] Cumul avec d’autres paiements de rentes
+###### Art. 75[^317] Cumul avec d’autres paiements de rentes
 
 Les caisses de compensation peuvent servir, simultanément avec la rente de l’assurance-vieillesse et survivants, les prestations de prévoyance périodiques qu’elles doivent verser à l’ayant droit en exécution d’une tâche supplémentaire qui leur a été confiée par le canton ou l’association fondatrice.
 
-###### Art. 76[^316]
+###### Art. 76[^318]
 
-###### Art. 76<sup>bis</sup>[^317]
+###### Art. 76<sup>bis</sup>[^319]
 
-### VI. Réclamation et créances en restitution irrécouvrables[^318]
+### VI. Réclamation et créances en restitution irrécouvrables[^320]
 
 ###### Art. 77 Réclamation de rentes non touchées
 
 Celui qui n’a pas touché la rente à laquelle il avait droit, ou qui a reçu une rente inférieure à celle à laquelle il pouvait prétendre, peut réclamer le paiement de son dû à la caisse de compensation. Si une caisse de compensation apprend qu’un ayant droit n’a pas touché sa rente ou n’a touché qu’une rente d’un montant trop faible, elle doit payer le montant arriéré. La prescription prévue à l’art. 46 LAVS est réservée.
 
-###### Art. 78 et 79[^319]
+###### Art. 78 et 79[^321]
 
-###### Art. 79<sup>bis</sup>[^320] Créances en restitution irrécouvrables
+###### Art. 79<sup>bis</sup>[^322] Créances en restitution irrécouvrables
 
 <sup>1</sup> La caisse de compensation déclarera irrécouvrables les rentes à restituer, lorsque les poursuites sont restées sans effet ou lorsqu’il est manifeste qu’elles demeureraient infructueuses, et que la dette ne peut être amortie par compensation. Si le débiteur revient à meilleure fortune, le paiement des montants déclarés irrécouvrables sera exigé.
 
-<sup>2</sup> ...[^321]
+<sup>2</sup> ...[^323]
 
-###### Art. 79<sup>ter</sup>[^322] Réclamation et créances irrécouvrables en restitution d’allocations pour impotents
+###### Art. 79<sup>ter</sup>[^324] Réclamation et créances irrécouvrables en restitution d’allocations pour impotents
 
 Les art. 77 et 79<sup>bis</sup> sont applicables par analogie aux allocations pour impotents.
 
 ### VII. ...
 
-###### Art. 79<sup>quater</sup>[^323]
+###### Art. 79<sup>quater</sup>[^325]
 
 # Chapitre IV L’organisation
 
 ## A. ...
 
-###### Art. 80[^324]
+###### Art. 80[^326]
 
-###### Art. 81 et 82[^325]
+###### Art. 81 et 82[^327]
 
 ## B. Les caisses de compensation professionnelles
 
@@ -1255,19 +1255,19 @@ Les art. 77 et 79<sup>bis</sup> sont applicables par analogie aux allocations po
 
 ###### Art. 83 Associations autorisées à créer des caisses de compensation
 
-<sup>1</sup> Sont considérées comme associations d’employeurs et de personnes exerçant une activité lucrative indépendante, au sens de l’art. 53 LAVS, les associations qui revêtent la forme légale d’une association conformément aux art. 60 ss du code civil suisse[^326] ou d’une société coopérative conformément aux art. 828 ss du code des obligations (CO)[^327].
+<sup>1</sup> Sont considérées comme associations d’employeurs et de personnes exerçant une activité lucrative indépendante, au sens de l’art. 53 LAVS, les associations qui revêtent la forme légale d’une association conformément aux art. 60 ss du code civil suisse[^328] ou d’une société coopérative conformément aux art. 828 ss du code des obligations (CO)[^329].
 
 <sup>2</sup> Sont considérées comme associations professionnelles suisses les associations qui, selon leurs statuts, englobent, sur l’ensemble du territoire suisse ou pour le moins sur l’ensemble d’une région linguistique de la Suisse, des employeurs ou des personnes exerçant une activité lucrative indépendante ayant des intérêts professionnels communs ou des fonctions économiques analogues.
 
 <sup>3</sup> Sont considérées comme associations interprofessionnelles régionales les associations qui, tant selon leurs statuts qu’en fait, englobent des employeurs et des personnes de condition indépendante de plusieurs professions et qui s’étendent au moins à l’ensemble du territoire d’un canton ou à l’ensemble d’une région linguistique d’un canton.
 
-###### Art. 84[^328] Création en commun d’une caisse
+###### Art. 84[^330] Création en commun d’une caisse
 
 Une caisse de compensation peut être créée en commun conformément à l’art. 53 LAVS par plusieurs associations professionnelles suisses ou interprofessionnelles.
 
-###### Art. 85[^329] Conditions attachées à la création d’une caisse de compensation professionnelle
+###### Art. 85[^331] Conditions attachées à la création d’une caisse de compensation professionnelle
 
-La preuve que la caisse de compensation à créer remplit les conditions fixées à l’art. 53, al. 1, let. a, LAVS, doit être dûment apportée à l’OFAS jusqu’au 1<sup>er</sup> avril[^330] de l’année précédant la création, sous forme d’une liste, mise à jour, des employeurs et des personnes exerçant une activité lucrative indépendante qui devront être affiliés à la caisse.
+La preuve que la caisse de compensation à créer remplit les conditions fixées à l’art. 53, al. 1, let. a, LAVS, doit être dûment apportée à l’OFAS jusqu’au 1<sup>er</sup> avril[^332] de l’année précédant la création, sous forme d’une liste, mise à jour, des employeurs et des personnes exerçant une activité lucrative indépendante qui devront être affiliés à la caisse.
 
 ###### Art. 86 Fonctionnement correct de l’assurance
 
@@ -1281,7 +1281,7 @@ Une association dont la décision de créer une caisse de compensation est attaq
 
 ###### Art. 88 Définition des associations de salariés
 
-<sup>1</sup> Sont considérées comme associations de salariés au sens de l’art. 54 LAVS, les associations qui revêtent la forme légale d’une association conformément aux art. 60 ss du code civil suisse[^331] ou d’une société coopérative conformément aux art. 828 ss du code des obligations[^332].
+<sup>1</sup> Sont considérées comme associations de salariés au sens de l’art. 54 LAVS, les associations qui revêtent la forme légale d’une association conformément aux art. 60 ss du code civil suisse[^333] ou d’une société coopérative conformément aux art. 828 ss du code des obligations[^334].
 
 <sup>2</sup> Les organisations centrales d’associations suisses autonomes de salariés ne peuvent pas exiger la participation paritaire à l’administration de la caisse.
 
@@ -1305,17 +1305,17 @@ Lorsqu’une caisse de compensation paritaire est créée, les associations de s
 
 ### III. Sûretés
 
-###### Art. 92[^333] Dispositions applicables
+###### Art. 92[^335] Dispositions applicables
 
-À moins que le présent règlement n’en dispose autrement, les prescriptions de l’ordonnance du 4 janvier 1938 sur la constitution de sûretés en faveur de la Confédération[^334] sont applicables.
+À moins que le présent règlement n’en dispose autrement, les prescriptions de l’ordonnance du 4 janvier 1938 sur la constitution de sûretés en faveur de la Confédération[^336] sont applicables.
 
 ###### Art. 93 Nantissement de papiers-valeurs
 
-<sup>1</sup> Les papiers-valeurs doivent, en règle générale, être déposés auprès de la Banque nationale suisse, à Berne. Ils peuvent l’être également auprès de banques suisses soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^335].
+<sup>1</sup> Les papiers-valeurs doivent, en règle générale, être déposés auprès de la Banque nationale suisse, à Berne. Ils peuvent l’être également auprès de banques suisses soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^337].
 
-<sup>2</sup> ...[^336]
+<sup>2</sup> ...[^338]
 
-###### Art. 94 Libération[^337]
+###### Art. 94 Libération[^339]
 
 <sup>1</sup> Les gages sont libérés en mains de celui qui les a remis. Ils ne le sont en mains d’un tiers que si ce tiers prouve qu’il a qualité pour les recevoir.
 
@@ -1323,11 +1323,11 @@ Lorsqu’une caisse de compensation paritaire est créée, les associations de s
 
 ###### Art. 95 Cautionnements
 
-<sup>1</sup> La caution doit se déclarer solidairement responsable de l’exécution des engagements prévus aux art. 78, al. 1, LPGA et 70 LAVS.[^338]
+<sup>1</sup> La caution doit se déclarer solidairement responsable de l’exécution des engagements prévus aux art. 78, al. 1, LPGA et 70 LAVS.[^340]
 
-<sup>2</sup> Sont acceptées comme cautions les banques soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^339], ainsi que les sociétés d’assurance concessionnées en Suisse pour l’assurance de cautionnement.
+<sup>2</sup> Sont acceptées comme cautions les banques soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^341], ainsi que les sociétés d’assurance concessionnées en Suisse pour l’assurance de cautionnement.
 
-<sup>3</sup> Les dispositions du CO[^340] relatives au cautionnement, et particulièrement aux cautionnements envers la Confédération, sont applicables.
+<sup>3</sup> Les dispositions du CO[^342] relatives au cautionnement, et particulièrement aux cautionnements envers la Confédération, sont applicables.
 
 ###### Art. 96 Forme et durée des cautionnements
 
@@ -1335,17 +1335,17 @@ Lorsqu’une caisse de compensation paritaire est créée, les associations de s
 
 <sup>2</sup> Le contrat de cautionnement doit être conclu pour une durée indéterminée et prévoir la possibilité d’une dénonciation écrite en tout temps, moyennant un délai d’avertissement de six mois.
 
-###### Art. 97[^341] Montant des sûretés
+###### Art. 97[^343] Montant des sûretés
 
 Le montant des sûretés à fournir est déterminé par la somme des cotisations de l’année civile précédente. S’il n’est plus conforme aux prescriptions légales, l’OFAS impartit à l’association fondatrice un délai de trois mois au plus pour couvrir la différence.
 
 ### IV. Création de caisses
 
-###### Art. 98[^342] Demande
+###### Art. 98[^344] Demande
 
 La demande de création d’une caisse de compensation professionnelle doit être adressée par les associations fondatrices à l’OFAS, accompagnée de la décision, constatée par acte authentique, portant création de la caisse, et de deux exemplaires des statuts de l’association.
 
-###### Art. 99[^343] Création de nouvelles caisses de compensation et transformation de caisses de compensation
+###### Art. 99[^345] Création de nouvelles caisses de compensation et transformation de caisses de compensation
 
 <sup>1</sup> Les associations qui n’ont pas créé de caisse de compensation pour le 1<sup>er</sup> janvier 1948 ne peuvent en créer une nouvelle ou participer en qualité d’autre association fondatrice à l’administration d’une caisse de compensation déjà existante que trois ans après l’entrée en vigueur de la LAVS et, par la suite, que tous les cinq ans.
 
@@ -1361,9 +1361,9 @@ La demande de création d’une caisse de compensation professionnelle doit êtr
 
 ### V. Règlement de la caisse
 
-###### Art. 100[^344] Approbation
+###### Art. 100[^346] Approbation
 
-Le règlement de la caisse doit être remis[^345] à l’OFAS qui est compétent pour l’approuver.
+Le règlement de la caisse doit être remis[^347] à l’OFAS qui est compétent pour l’approuver.
 
 ###### Art. 101 Contenu
 
@@ -1373,7 +1373,7 @@ Le règlement de la caisse doit être remis[^345] à l’OFAS qui est compétent
 
 Le règlement des caisses de compensation paritaire doit contenir, outre les dispositions énumérées à l’art. 57, al. 2, LAVS, ainsi qu’à l’al. 1 du présent article, des dispositions concernant:
 
-- a. la participation aux frais d’administration, ainsi qu’à l’obligation de compléter le montant des sûretés conformément à l’art. 97; ...[^346]
+- a. la participation aux frais d’administration, ainsi qu’à l’obligation de compléter le montant des sûretés conformément à l’art. 97; ...[^348]
 - b. le choix du président et du vice-président du comité de direction de la caisse et la durée de leurs charges;
 - c. la répartition d’un actif et la couverture d’un déficit éventuels résultant des frais d’administration, en cas de liquidation.
 
@@ -1395,7 +1395,7 @@ Le règlement des caisses de compensation paritaire doit contenir, outre les dis
 
 ###### Art. 104 Obligations et compétences
 
-<sup>1</sup> Le comité de direction surveille la gestion de la caisse. Il désigne l’organe chargé des révisions de la caisse et des contrôles des employeurs; il donne à cet effet les mandats nécessaires.[^347]
+<sup>1</sup> Le comité de direction surveille la gestion de la caisse. Il désigne l’organe chargé des révisions de la caisse et des contrôles des employeurs; il donne à cet effet les mandats nécessaires.[^349]
 
 <sup>2</sup> Les membres du comité de direction peuvent, avec l’autorisation de l’ensemble du comité, exiger du gérant de la caisse des renseignements sur les affaires concernant la caisse et sur la manière dont sont traités des cas particuliers et consulter des dossiers déterminés.
 
@@ -1407,7 +1407,7 @@ Le règlement des caisses de compensation paritaire doit contenir, outre les dis
 
 <sup>3</sup> Les dispositions de l’art. 90, al. 1, sont applicables à la preuve à apporter pour déterminer l’effectif des salariés et l’affiliation de ces salariés à l’association.
 
-<sup>4</sup> Les différends relatifs au droit des associations de salariés d’être représentées sont tranchés par le Tribunal arbitral selon l’art. 54, al. 3, LAVS; les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^348] sont applicables en l’espèce.[^349]
+<sup>4</sup> Les différends relatifs au droit des associations de salariés d’être représentées sont tranchés par le Tribunal arbitral selon l’art. 54, al. 3, LAVS; les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^350] sont applicables en l’espèce.[^351]
 
 ### VII. Gérant de la caisse
 
@@ -1421,15 +1421,15 @@ Le règlement des caisses de compensation paritaire doit contenir, outre les dis
 
 ### VIII. Dissolution de la caisse de compensation
 
-###### Art. 107[^350]
+###### Art. 107[^352]
 
 <sup>1</sup> L’OFAS fixe le moment de la dissolution de la caisse de compensation. Il ordonne les mesures nécessaires et détermine de concert avec les associations fondatrices l’affectation de la fortune restante.
 
-<sup>2</sup> La caisse de compensation qui ne remplit plus, pendant trois années consécutives, les conditions énumérées à l’art. 53, al. 1, let. a, ou à l’art. 60, al. 2, deuxième et troisième phrases, LAVS, sera dissoute. L’OFAS a la compétence d’autoriser le maintien de la caisse pour trois ans au plus, s’il est rendu vraisemblable que les conditions seront à nouveau remplies avant l’expiration de cette période.[^351]
+<sup>2</sup> La caisse de compensation qui ne remplit plus, pendant trois années consécutives, les conditions énumérées à l’art. 53, al. 1, let. a, ou à l’art. 60, al. 2, deuxième et troisième phrases, LAVS, sera dissoute. L’OFAS a la compétence d’autoriser le maintien de la caisse pour trois ans au plus, s’il est rendu vraisemblable que les conditions seront à nouveau remplies avant l’expiration de cette période.[^353]
 
 ## C. Les caisses de compensation cantonales
 
-###### Art. 108[^352]
+###### Art. 108[^354]
 
 ###### Art. 109 Représentation envers les tiers
 
@@ -1443,19 +1443,19 @@ La caisse cantonale de compensation est représentée envers les tiers par le g�
 
 <sup>1</sup> Il est créé dans l’administration fédérale, pour le personnel de la Confédération et des établissements fédéraux, une caisse de compensation particulière appelée «Caisse de compensation fédérale».
 
-<sup>2</sup> La Caisse de compensation fédérale est soumise au Département fédéral des finances (DFF)[^353]. Celui-ci est autorisé à édicter, d’entente avec le DFI, les prescriptions nécessaires relatives à l’organisation, à l’affiliation, ainsi qu’à la révision de la caisse et au contrôle des employeurs.
+<sup>2</sup> La Caisse de compensation fédérale est soumise au Département fédéral des finances (DFF)[^355]. Celui-ci est autorisé à édicter, d’entente avec le DFI, les prescriptions nécessaires relatives à l’organisation, à l’affiliation, ainsi qu’à la révision de la caisse et au contrôle des employeurs.
 
-###### Art. 111[^354] Affiliation
+###### Art. 111[^356] Affiliation
 
 Sont affiliés à la Caisse de compensation fédérale l’administration fédérale, les tribunaux fédéraux et les établissements fédéraux. Peuvent lui être affiliées encore d’autres institutions qui sont soumises à la haute surveillance de la Confédération ou qui ont des relations étroites avec la Confédération.
 
-###### Art. 112[^355]
+###### Art. 112[^357]
 
 ### II. Caisse suisse de compensation
 
-###### Art. 113[^356]
+###### Art. 113[^358]
 
-<sup>1</sup> Une caisse de compensation particulière, appelée «Caisse suisse de compensation», est créée auprès de la CdC. Elle assume notamment l’application de l’assurance-vieillesse et survivants facultative ainsi que les tâches que lui attribuent les conventions internationales. Elle affilie en outre les étudiants assurés en vertu de l’art. 1*a*, al. 3, let. b, LAVS.[^357] [^358]
+<sup>1</sup> Une caisse de compensation particulière, appelée «Caisse suisse de compensation», est créée auprès de la CdC. Elle assume notamment l’application de l’assurance-vieillesse et survivants facultative ainsi que les tâches que lui attribuent les conventions internationales. Elle affilie en outre les étudiants assurés en vertu de l’art. 1*a*, al. 3, let. b, LAVS.[^359] [^360]
 
 <sup>2</sup> Le DFF édictera un règlement de caisse, d’entente avec le Département fédéral des affaires étrangères et le DFI.
 
@@ -1471,7 +1471,7 @@ Sont affiliés à la Caisse de compensation fédérale l’administration fédé
 
 ###### Art. 115 Agences des caisses de compensation cantonales
 
-<sup>1</sup> Les cantons sont autorisés à confier aux communes la gestion des agences, s’ils déclarent expressément répondre des dommages, au sens de l’art. 78, al. 1, LPGA et de l’art. 70, al. 1, LAVS, causés par des fonctionnaires ou employés communaux, s’ils garantissent des rapports directs entre la caisse de compensation et les communes et s’ils confèrent à la caisse de compensation le droit de donner des instructions aux agences.[^359]
+<sup>1</sup> Les cantons sont autorisés à confier aux communes la gestion des agences, s’ils déclarent expressément répondre des dommages, au sens de l’art. 78, al. 1, LPGA et de l’art. 70, al. 1, LAVS, causés par des fonctionnaires ou employés communaux, s’ils garantissent des rapports directs entre la caisse de compensation et les communes et s’ils confèrent à la caisse de compensation le droit de donner des instructions aux agences.[^361]
 
 <sup>2</sup> La création d’agences professionnelles n’est pas autorisée.
 
@@ -1485,7 +1485,7 @@ Les agences communales des caisses de compensation cantonales doivent dans tous 
 - b. recevoir et transmettre la correspondance;
 - c. délivrer les formules et les prescriptions en la matière;
 - d. collaborer au règlement des comptes;
-- e. collaborer à la réunion des pièces nécessaires pour fixer les rentes extraordinaires[^360];
+- e. collaborer à la réunion des pièces nécessaires pour fixer les rentes extraordinaires[^362];
 - f. collaborer à la détermination des conditions de revenu et de fortune des personnes exerçant une activité lucrative indépendante et des personnes n’exerçant aucune activité lucrative;
 - g. collaborer à l’affiliation de toutes les personnes tenues de payer des cotisations.
 
@@ -1511,13 +1511,13 @@ D’autres tâches peuvent être confiées aux agences communales.
 
 ###### Art. 118 Personnes n’exerçant aucune activité lucrative
 
-<sup>1</sup> Les personnes n’exerçant aucune activité lucrative doivent payer leurs cotisations à la caisse de compensation de leur canton de domicile, à l’exception des personnes assurées en vertu de l’art. 1*a*, al. 4, let, c, LAVS, qui sont affiliées auprès de la caisse de compensation de leur conjoint.[^361]
+<sup>1</sup> Les personnes n’exerçant aucune activité lucrative doivent payer leurs cotisations à la caisse de compensation de leur canton de domicile, à l’exception des personnes assurées en vertu de l’art. 1*a*, al. 4, let, c, LAVS, qui sont affiliées auprès de la caisse de compensation de leur conjoint.[^363]
 
-<sup>2</sup> Les assurés considérés comme personnes sans activité lucrative au plus tôt à partir de l’année civile durant laquelle ils ont accompli leur 58<sup>e</sup> année continuent d’être affiliés auprès de la caisse de compensation qui était jusque-là compétente. Cette caisse de compensation est également compétente pour la perception des cotisations des conjoints sans activité lucrative soumis à cotisations de ces assurés.[^362]
+<sup>2</sup> Les assurés considérés comme personnes sans activité lucrative au plus tôt à partir de l’année civile durant laquelle ils ont accompli leur 58<sup>e</sup> année continuent d’être affiliés auprès de la caisse de compensation qui était jusque-là compétente. Cette caisse de compensation est également compétente pour la perception des cotisations des conjoints sans activité lucrative soumis à cotisations de ces assurés.[^364]
 
-<sup>3</sup> Les étudiants n’exerçant aucune activité lucrative et ayant leur domicile en Suisse, doivent verser leurs cotisations à la caisse de compensation du canton dans lequel se trouve l’établissement d’instruction. Ceux qui ont leur domicile à l’étranger et qui sont assurés en vertu de l’art. 1*a*, al. 3, let. b, LAVS, paient leurs cotisations à la Caisse suisse de compensation.[^363] [^364]
+<sup>3</sup> Les étudiants n’exerçant aucune activité lucrative et ayant leur domicile en Suisse, doivent verser leurs cotisations à la caisse de compensation du canton dans lequel se trouve l’établissement d’instruction. Ceux qui ont leur domicile à l’étranger et qui sont assurés en vertu de l’art. 1*a*, al. 3, let. b, LAVS, paient leurs cotisations à la Caisse suisse de compensation.[^365] [^366]
 
-<sup>4</sup> Pour les personnes sans activité lucrative qui résident dans un hospice ou tout autre établissement ou qui sont membres de communautés religieuses, l’OFAS peut prescrire que les cotisations seront perçues par la caisse de compensation du canton dans lequel est situé l’hospice ou l’établissement ou dans lequel la communauté a son siège.[^365]
+<sup>4</sup> Pour les personnes sans activité lucrative qui résident dans un hospice ou tout autre établissement ou qui sont membres de communautés religieuses, l’OFAS peut prescrire que les cotisations seront perçues par la caisse de compensation du canton dans lequel est situé l’hospice ou l’établissement ou dans lequel la communauté a son siège.[^367]
 
 ###### Art. 119 Salariés dans des cas particuliers
 
@@ -1527,7 +1527,7 @@ D’autres tâches peuvent être confiées aux agences communales.
 
 ###### Art. 120 Dispositions particulières
 
-<sup>1</sup> Les agriculteurs et les associations agricoles qui sont membres d’une association fondatrice peuvent, à leur choix, être affiliés à la caisse de compensation cantonale ou à la caisse de compensation professionnelle. Dans tous les cas, il y aura cependant lieu de procéder au règlement des comptes avec la caisse de compensation du canton de domicile lorsqu’il s’agit de cotisations de salariés agricoles pour les rémunérations desquels une contribution particulière doit être versée en vertu de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)[^366].[^367]
+<sup>1</sup> Les agriculteurs et les associations agricoles qui sont membres d’une association fondatrice peuvent, à leur choix, être affiliés à la caisse de compensation cantonale ou à la caisse de compensation professionnelle. Dans tous les cas, il y aura cependant lieu de procéder au règlement des comptes avec la caisse de compensation du canton de domicile lorsqu’il s’agit de cotisations de salariés agricoles pour les rémunérations desquels une contribution particulière doit être versée en vertu de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)[^368].[^369]
 
 <sup>2</sup> Si une exploitation cantonale ou communale qui est membre d’une association fondatrice forme une partie de l’administration cantonale ou communale sans être indépendante juridiquement, elle peut être affiliée, au choix du canton ou de la commune, à la caisse de compensation cantonale ou à la caisse de compensation professionnelle.
 
@@ -1547,7 +1547,7 @@ D’autres tâches peuvent être confiées aux agences communales.
 
 ### II. Caisse compétente pour fixer et servir les rentes
 
-###### Art. 122[^368] Rentes ordinaires en Suisse
+###### Art. 122[^370] Rentes ordinaires en Suisse
 
 <sup>1</sup> Les rentes sont fixées et servies par la caisse de compensation qui, au moment de la réalisation du risque assuré, était compétente pour percevoir les cotisations. Si plusieurs caisses de compensation étaient simultanément compétentes, le bénéficiaire de la rente choisira la caisse qui devra fixer et servir la rente.
 
@@ -1555,30 +1555,30 @@ D’autres tâches peuvent être confiées aux agences communales.
 
 <sup>3</sup> Les bénéficiaires de rentes qui reçoivent d’un employeur des prestations périodiques d’assurance ou de prévoyance peuvent toutefois choisir la caisse de compensation à laquelle est affilié cet employeur, si celui-ci verse les rentes simultanément avec les prestations d’assurance ou de prévoyance.
 
-###### Art. 123[^369] Rentes ordinaires à l’étranger
+###### Art. 123[^371] Rentes ordinaires à l’étranger
 
 <sup>1</sup> Les ayants droit qui habitent à l’étranger reçoivent leurs rentes de la Caisse suisse de compensation. L’OFAS peut autoriser des dérogations à ce principe pour les membres de communautés religieuses habitant à l’étranger.
 
 <sup>2</sup> L’OFAS réglera la question de la compétence pour servir les rentes aux ayants droit qui reviennent en Suisse postérieurement à la réalisation du risque assuré.
 
-###### Art. 124[^370] Rentes extraordinaires
+###### Art. 124[^372] Rentes extraordinaires
 
 La caisse de compensation du canton de domicile du requérant est compétente pour recevoir et examiner les demandes de rente, de même que pour servir les rentes extraordinaires.
 
-###### Art. 125[^371] Changement de caisse
+###### Art. 125[^373] Changement de caisse
 
 Un changement de la caisse de compensation compétente pour servir les rentes n’a lieu que
 
 - a. si l’employeur qui sert la rente est affilié à une autre caisse;
 - b. si le bénéficiaire transfère son domicile de Suisse à l’étranger ou de l’étranger en Suisse;
-- c. si le bénéficiaire d’une rente extraordinaire[^372], versée par une caisse de compensation cantonale, transfère son domicile dans un autre canton;
-- d.[^373] si un ayant droit bénéficie du versement régulier de prestations complémentaires et si l’OFAS a autorisé les caisses de compensation concernées à procéder au changement.
+- c. si le bénéficiaire d’une rente extraordinaire[^374], versée par une caisse de compensation cantonale, transfère son domicile dans un autre canton;
+- d.[^375] si un ayant droit bénéficie du versement régulier de prestations complémentaires et si l’OFAS a autorisé les caisses de compensation concernées à procéder au changement.
 
-###### Art. 125<sup>bis</sup>[^374] Allocation pour impotent
+###### Art. 125<sup>bis</sup>[^376] Allocation pour impotent
 
 L’allocation pour impotent est fixée et payée par la caisse de compensation compétente pour le versement de la rente à l’ayant droit.
 
-###### Art. 125<sup>ter</sup>[^375] Bonifications pour tâches d’assistance
+###### Art. 125<sup>ter</sup>[^377] Bonifications pour tâches d’assistance
 
 La caisse cantonale de compensation du canton du domicile de la personne qui reçoit les soins est compétente pour déterminer les bonifications pour tâches d’assistance et leur inscription au compte individuel de la personne prodiguant les soins.
 
@@ -1588,19 +1588,19 @@ La caisse cantonale de compensation du canton du domicile de la personne qui re�
 
 Si l’affiliation globale d’un groupe professionnel du travail à domicile à une caisse de compensation permet une simplification administrative notable et une meilleure application de l’assurance, le DFI peut obliger une caisse de compensation à percevoir les cotisations et à servir les rentes pour tous les membres de ce groupe professionnel.
 
-###### Art. 127[^376]
+###### Art. 127[^378]
 
 ## G. Les tâches des caisses de compensation
 
-###### Art. 128[^377]
+###### Art. 128[^379]
 
 ###### Art. 129 Contrôle de l’affiliation de toutes les personnes tenues de payer des cotisations
 
-<sup>1</sup> Les caisses de compensation professionnelles doivent annoncer l’affiliation des personnes tenues de payer des cotisations à la caisse de compensation du canton dans lequel la personne soumise à cotisations a son domicile. L’OFAS règle la procédure d’annonce.[^378]
+<sup>1</sup> Les caisses de compensation professionnelles doivent annoncer l’affiliation des personnes tenues de payer des cotisations à la caisse de compensation du canton dans lequel la personne soumise à cotisations a son domicile. L’OFAS règle la procédure d’annonce.[^380]
 
 <sup>2</sup> L’OFAS peut prescrire aux caisses de compensation cantonales des contrôles particuliers pour assurer, conformément à l’art. 63, al. 2, LAVS, l’affiliation de toutes les personnes tenues de payer des cotisations.
 
-###### Art. 130[^379] Conditions pour la remise d’autres tâches
+###### Art. 130[^381] Conditions pour la remise d’autres tâches
 
 <sup>1</sup>
 
@@ -1609,15 +1609,15 @@ Les cantons et les associations fondatrices peuvent confier aux caisses de compe
 - a. des tâches qui ressortissent aux assurances sociales;
 - b. des tâches qui servent la prévoyance sociale et professionnelle;
 - c. des tâches qui servent la formation et le perfectionnement professionnels, ou
-- d. d’autres tâches sans but lucratif qui profitent aux cantons ou aux associations fondatrices.[^380]
+- d. d’autres tâches sans but lucratif qui profitent aux cantons ou aux associations fondatrices.[^382]
 
 <sup>2</sup> Ces tâches ne peuvent être confiées aux caisses que si elles ne nuisent pas à l’application régulière de l’assurance-vieillesse et survivants.
 
-###### Art. 131[^381] Procédure de la remise d’autres tâches
+###### Art. 131[^383] Procédure de la remise d’autres tâches
 
-<sup>1</sup> Les cantons et les associations fondatrices qui veulent confier d’autres tâches encore à leur caisse de compensation présentent une requête écrite à l’OFAS en indiquant ces nouvelles tâches et les mesures d’organisation prévues.[^382]
+<sup>1</sup> Les cantons et les associations fondatrices qui veulent confier d’autres tâches encore à leur caisse de compensation présentent une requête écrite à l’OFAS en indiquant ces nouvelles tâches et les mesures d’organisation prévues.[^384]
 
-<sup>1bis</sup> Les cantons qui veulent confier d’autres tâches à toutes les caisses de compensation actives sur leur territoire présentent à l’OFAS une requête écrite unique en ce sens, en indiquant les nouvelles tâches et les mesures d’organisation prévues.[^383]
+<sup>1bis</sup> Les cantons qui veulent confier d’autres tâches à toutes les caisses de compensation actives sur leur territoire présentent à l’OFAS une requête écrite unique en ce sens, en indiquant les nouvelles tâches et les mesures d’organisation prévues.[^385]
 
 <sup>2</sup> L’OFAS se prononce sur ces requêtes. Il peut subordonner à certaines conditions l’autorisation de confier d’autres tâches aux caisses de compensation.
 
@@ -1625,11 +1625,11 @@ Les cantons et les associations fondatrices peuvent confier aux caisses de compe
 
 ###### Art. 132 Dispositions particulières
 
-<sup>1</sup> Les caisses de compensation sont dédommagées pour les tâches qui leur sont confiées. Les contributions aux frais d’administration et les subsides prélevés sur le fonds de compensation de l’assurance-vieillesse et survivants prévus en vertu de l’art. 69 LAVS ne peuvent pas être utilisés pour couvrir les frais d’administration découlant de ces tâches.[^384]
+<sup>1</sup> Les caisses de compensation sont dédommagées pour les tâches qui leur sont confiées. Les contributions aux frais d’administration et les subsides prélevés sur le fonds de compensation de l’assurance-vieillesse et survivants prévus en vertu de l’art. 69 LAVS ne peuvent pas être utilisés pour couvrir les frais d’administration découlant de ces tâches.[^386]
 
 <sup>2</sup> Les révisions des caisses conformément à l’art. 68, al. 1, LAVS doivent aussi porter sur les opérations concernant les tâches supplémentaires confiées aux caisses, si une telle mesure est nécessaire à la révision de la caisse du point de vue de l’application de l’assurance-vieillesse et survivants. Si l’exécution de ces tâches a été confiée en partie à un employeur, le contrôle des employeurs conformément à l’art. 68, al. 2, LAVS portera également sur cette exécution.
 
-###### Art. 132<sup>bis</sup>[^385] Exécution par des tiers de tâches incombant aux caisses de compensation
+###### Art. 132<sup>bis</sup>[^387] Exécution par des tiers de tâches incombant aux caisses de compensation
 
 <sup>1</sup> L’autorisation de faire exécuter certains travaux des caisses de compensation par des tiers, prévue à l’art. 63, al. 5, LAVS, est donnée par l’OFAS.
 
@@ -1637,17 +1637,17 @@ Les cantons et les associations fondatrices peuvent confier aux caisses de compe
 
 <sup>3</sup> L’OFAS peut retirer son autorisation lorsque l’exécution de tâches par des tiers entrave ou compromet l’application régulière de l’assurance-vieillesse et survivants.
 
-###### Art. 132<sup>ter</sup>[^386] Émoluments
+###### Art. 132<sup>ter</sup>[^388] Émoluments
 
 <sup>1</sup> Les renseignements que donnent la CdC, les caisses de compensation et leurs agences aux assurés ou aux personnes tenues de cotiser sont en principe gratuits.
 
-<sup>2</sup> Si de tels renseignements nécessitent des recherches spéciales ou d’autres travaux qui entraînent des frais, un émolument peut être perçu en appliquant par analogie l’art. 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^387].
+<sup>2</sup> Si de tels renseignements nécessitent des recherches spéciales ou d’autres travaux qui entraînent des frais, un émolument peut être perçu en appliquant par analogie l’art. 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^389].
 
-## H. Numéro AVS[^388]
+## H. Numéro AVS[^390]
 
-### I. Caractéristiques et attribution[^389]
+### I. Caractéristiques et attribution[^391]
 
-###### Art. 133[^390] Numéro AVS
+###### Art. 133[^392] Numéro AVS
 
 Le numéro AVS compte treize chiffres. Il se décompose de la façon suivante:
 
@@ -1655,7 +1655,7 @@ Le numéro AVS compte treize chiffres. Il se décompose de la façon suivante:
 - b. un numéro de neuf chiffres réservé exclusivement à une personne donnée, inscrite dans le registre de l’AVS, mais qui ne permet aucune déduction sur cette personne;
 - c. une clé de contrôle.
 
-###### Art. 133<sup>bis</sup>[^391] Attribution
+###### Art. 133<sup>bis</sup>[^393] Attribution
 
 <sup>1</sup> L’attribution du numéro AVS est du ressort de la CdC.
 
@@ -1665,9 +1665,9 @@ L’attribution est automatique dès que:
 
 - a. l’inscription d’une naissance dans la base de données informatisée centrale Infostar est annoncée, ou que
 - b.
-  le Secrétariat d’État aux migrations[^392] a transmis les données requises par l’art. 13, al. 1, let. a, de l’ordonnance SYMIC du 12 avril 2006[^393], dont la CdC a besoin pour attribuer le numéro AVS sans risque d’erreur:
+  le Secrétariat d’État aux migrations[^394] a transmis les données requises par l’art. 13, al. 1, let. a, de l’ordonnance SYMIC du 12 avril 2006[^395], dont la CdC a besoin pour attribuer le numéro AVS sans risque d’erreur:
   - 1. aux personnes auxquelles un permis de séjour de plus de quatre mois a été octroyé pour la première fois (domaine des étrangers),
-  - 2. aux personnes autorisées à séjourner en Suisse (domaine de l’asile).[^394]
+  - 2. aux personnes autorisées à séjourner en Suisse (domaine de l’asile).[^396]
 
 <sup>3</sup> Dans tous les autres cas, l’attribution a lieu dès que la CdC peut exclure, sur la base des données qui lui ont été transmises, qu’une personne est déjà en possession d’un numéro AVS et que les données nécessaires concernant cette personne sont réunies.
 
@@ -1676,7 +1676,7 @@ L’attribution est automatique dès que:
 La CdC peut demander les indications suivantes:
 
 - a. nom de famille;
-- b.[^395] nom de célibataire;
+- b.[^397] nom de célibataire;
 - c. prénoms;
 - d. sexe;
 - e. date de naissance;
@@ -1684,19 +1684,19 @@ La CdC peut demander les indications suivantes:
 - g. nationalité;
 - h. ancien numéro AVS;
 - i. noms de famille et prénoms des parents;
-- j.[^396] date de décès.
+- j.[^398] date de décès.
 
 <sup>5</sup> Avant d’attribuer le numéro, la CdC peut comparer les données de divers services et institutions habilités à utiliser systématiquement le numéro AVS ou tenus de le faire.
 
 <sup>6</sup> Si les données transmises ne suffisent pas pour l’attribution du numéro, la CdC s’entend avec le service ou l’institution concernés sur les données supplémentaires à lui transmettre. Si aucun accord n’est trouvé, la CdC fixe quelles données complémentaires doivent lui être communiquées. Elle tient compte du travail que cela implique.
 
-###### Art. 134[^397]
+###### Art. 134[^399]
 
-### II. Utilisation systématique du numéro AVS en dehors de l’AVS[^398]
+### II. Utilisation systématique du numéro AVS en dehors de l’AVS[^400]
 
-###### Art 134<sup>bis</sup>[^399]
+###### Art 134<sup>bis</sup>[^401]
 
-###### Art. 134<sup>ter</sup>[^400] Annonce de l’utilisation systématique du numéro AVS
+###### Art. 134<sup>ter</sup>[^402] Annonce de l’utilisation systématique du numéro AVS
 
 <sup>1</sup> Les autorités, organisations et personnes habilitées par l’art. 153*c*, al. 1, LAVS, à utiliser le numéro AVS de manière systématique annoncent cette utilisation systématique à la CdC. Elles peuvent faire une annonce collective.
 
@@ -1710,9 +1710,9 @@ L’annonce comprend notamment:
 
 <sup>3</sup> Toute modification des données indiquées dans l’annonce doit être communiquée à la CdC sans délai.
 
-###### Art. 134<sup>quater</sup>[^401] Communication et vérification du numéro AVS
+###### Art. 134<sup>quater</sup>[^403] Communication et vérification du numéro AVS
 
-<sup>1</sup> La CdC communique le numéro AVS à Infostar, à SYMIC, à E-VERA et à Ordipro automatiquement par voie électronique immédiatement après l’avoir attribué.[^402]
+<sup>1</sup> La CdC communique le numéro AVS à Infostar, à SYMIC, à E-VERA et à Ordipro automatiquement par voie électronique immédiatement après l’avoir attribué.[^404]
 
 <sup>2</sup> Elle établit une procédure standard qui permet la communication et la vérification des numéros AVS pour des collections de données entières.
 
@@ -1724,7 +1724,7 @@ L’annonce comprend notamment:
 
 <sup>6</sup> Le numéro AVS est communiqué et vérifié sur demande dans des cas particuliers.
 
-###### Art. 134<sup>quinquies</sup>[^403] Mesures visant à garantir l’utilisation du numéro AVS exact
+###### Art. 134<sup>quinquies</sup>[^405] Mesures visant à garantir l’utilisation du numéro AVS exact
 
 <sup>1</sup>
 
@@ -1737,52 +1737,52 @@ Le numéro AVS peut être saisi automatiquement dans une banque de données lors
 
 <sup>3</sup> Les autorités, organisations et personnes habilitées à utiliser le numéro AVS de manière systématique sont tenues de faire vérifier périodiquement par la CdC l’exactitude des numéros AVS saisis dans leurs banques de données et des données personnelles correspondantes au moyen d’une des procédures visées à l’art. 134<sup>quater</sup>, al. 2 ou 4.
 
-###### Art. 134<sup>sexies</sup> à 134<sup>octies</sup> [^404]
+###### Art. 134<sup>sexies</sup> à 134<sup>octies</sup> [^406]
 
-## H<sup>bis</sup>. Certificat d’assurance et compte individuel[^405]
+## H<sup>bis</sup>. Certificat d’assurance et compte individuel[^407]
 
-###### Art. 135[^406]
+###### Art. 135[^408]
 
-###### Art. 135<sup>bis</sup>[^407] Certificat d’assurance
+###### Art. 135<sup>bis</sup>[^409] Certificat d’assurance
 
 <sup>1</sup> Tout assuré peut exiger de la caisse de compensation compétente qu’elle lui remette un certificat d’assurance. Y figurent le numéro AVS et les nom, prénom et date de naissance de l’assuré.
 
 <sup>2</sup> Lorsque la caisse de compensation demande l’attribution d’un numéro AVS, le certificat est remis d’office à l’assuré.
 
-###### Art. 136[^408]
+###### Art. 136[^410]
 
-###### Art. 137[^409] Compte individuel
+###### Art. 137[^411] Compte individuel
 
 Chaque caisse de compensation tient, sous le numéro AVS, un compte individuel des revenus d’activités lucratives pour lesquels les cotisations lui ont été versées jusqu’à l’ouverture du droit à une rente de vieillesse.
 
-###### Art. 138[^410] Revenus de l’activité lucrative qui doivent être inscrits
+###### Art. 138[^412] Revenus de l’activité lucrative qui doivent être inscrits
 
-<sup>1</sup> Les revenus de l’activité lucrative sont inscrits conformément à l’art. 30<sup>ter</sup>, al. 2, LAVS.[^411]
+<sup>1</sup> Les revenus de l’activité lucrative sont inscrits conformément à l’art. 30<sup>ter</sup>, al. 2, LAVS.[^413]
 
 <sup>2</sup> Les revenus de l’activité lucrative des salariés dont l’employeur n’est pas tenu de payer des cotisations, des personnes exerçant une activité lucrative indépendante et des personnes n’exerçant aucune activité lucrative ne sont inscrits que dans la mesure où les cotisations correspondantes ont été versées.
 
-<sup>3</sup> Lorsqu’un dommage résultant du non-versement de cotisations a été réparé en vertu de l’art. 78, al. 1, LPGA, ou en vertu des art. 52 ou 70 LAVS, les revenus de l’activité lucrative seront inscrits au compte individuel de l’assuré pour la période en cause.[^412]
+<sup>3</sup> Lorsqu’un dommage résultant du non-versement de cotisations a été réparé en vertu de l’art. 78, al. 1, LPGA, ou en vertu des art. 52 ou 70 LAVS, les revenus de l’activité lucrative seront inscrits au compte individuel de l’assuré pour la période en cause.[^414]
 
-###### Art. 139[^413] Période de l’inscription
+###### Art. 139[^415] Période de l’inscription
 
 L’inscription au compte individuel d’un assuré a lieu, en règle générale, une fois par année.
 
-###### Art. 140[^414] Contenu de l’inscription
+###### Art. 140[^416] Contenu de l’inscription
 
 <sup>1</sup>
 
-L’inscription contient:[^415]
+L’inscription contient:[^417]
 
 - a. le numéro AVS;
-- b.[^416] le numéro d’identification des entreprises, le numéro administratif ou le numéro du relevé de compte de la personne qui a réglé le compte de ses cotisations avec la caisse de compensation ou le numéro AVS du conjoint dont le revenu a été partagé;
-- c.[^417] un chiffre-clé indiquant le genre d’inscriptions sur le compte individuel;
-- d.[^418] l’année de cotisations et la durée de cotisations en mois;
+- b.[^418] le numéro d’identification des entreprises, le numéro administratif ou le numéro du relevé de compte de la personne qui a réglé le compte de ses cotisations avec la caisse de compensation ou le numéro AVS du conjoint dont le revenu a été partagé;
+- c.[^419] un chiffre-clé indiquant le genre d’inscriptions sur le compte individuel;
+- d.[^420] l’année de cotisations et la durée de cotisations en mois;
 - e. le revenu annuel en francs;
-- f.[^419] les indications nécessaires à la détermination du montant de la bonification pour tâches d’assistance.
+- f.[^421] les indications nécessaires à la détermination du montant de la bonification pour tâches d’assistance.
 
-<sup>2</sup> Les inscriptions faites dans les comptes individuels sont portées sur une liste et annoncées mensuellement à la CdC au cours de l’année qui suit la période de décompte, la première fois d’ici au 31 mars et la dernière fois d’ici au 31 octobre.[^420]
+<sup>2</sup> Les inscriptions faites dans les comptes individuels sont portées sur une liste et annoncées mensuellement à la CdC au cours de l’année qui suit la période de décompte, la première fois d’ici au 31 mars et la dernière fois d’ici au 31 octobre.[^422]
 
-###### Art. 140<sup>bis</sup>[^421] Inscription du revenu provenant d’une activité dépendante
+###### Art. 140<sup>bis</sup>[^423] Inscription du revenu provenant d’une activité dépendante
 
 <sup>1</sup> Si les conditions prévues à l’art. 30<sup>ter</sup>, al. 3, let. b, LAVS sont remplies et que l’assuré en a fait la demande par écrit, la caisse de compensation inscrit le revenu provenant de l’activité dépendante sous l’année au cours de laquelle l’activité a été exercée. La demande peut être déposée jusqu’à la survenance d’un cas d’assurance.
 
@@ -1790,15 +1790,15 @@ L’inscription contient:[^415]
 
 ###### Art. 141 Extraits de comptes
 
-<sup>1</sup> Tout assuré a le droit d’exiger de chaque caisse de compensation qui tient pour lui un compte individuel un extrait des inscriptions faites, portant des indications relatives aux employeurs. L’extrait de compte est remis gratuitement.[^422]
+<sup>1</sup> Tout assuré a le droit d’exiger de chaque caisse de compensation qui tient pour lui un compte individuel un extrait des inscriptions faites, portant des indications relatives aux employeurs. L’extrait de compte est remis gratuitement.[^424]
 
-<sup>1bis</sup> L’assuré peut demander en outre à la caisse de compensation compétente en matière de cotisations ou à une autre caisse de rassembler des extraits de tous les comptes individuels que les caisses de compensation tiennent pour lui. Les assurés à l’étranger adressent leur demande à la Caisse suisse de compensation.[^423]
+<sup>1bis</sup> L’assuré peut demander en outre à la caisse de compensation compétente en matière de cotisations ou à une autre caisse de rassembler des extraits de tous les comptes individuels que les caisses de compensation tiennent pour lui. Les assurés à l’étranger adressent leur demande à la Caisse suisse de compensation.[^425]
 
-<sup>2</sup> L’assuré peut, dans les trente jours suivant la remise de l’extrait de compte, exiger de la caisse de compensation la rectification de l’inscription. La caisse de compensation se prononce dans la forme d’une décision.[^424]
+<sup>2</sup> L’assuré peut, dans les trente jours suivant la remise de l’extrait de compte, exiger de la caisse de compensation la rectification de l’inscription. La caisse de compensation se prononce dans la forme d’une décision.[^426]
 
-<sup>3</sup> Lorsqu’il n’est demandé ni extrait de compte ni rectification, ou lorsqu’une demande en rectification a été rejetée, la rectification des inscriptions ne peut être exigée, lors de la réalisation du risque assuré, que si l’inexactitude des inscriptions est manifeste ou si elle a été pleinement prouvée.[^425]
+<sup>3</sup> Lorsqu’il n’est demandé ni extrait de compte ni rectification, ou lorsqu’une demande en rectification a été rejetée, la rectification des inscriptions ne peut être exigée, lors de la réalisation du risque assuré, que si l’inexactitude des inscriptions est manifeste ou si elle a été pleinement prouvée.[^427]
 
-## H<sup>ter</sup>.[^426] Systèmes d’information concernant la mise en œuvre de conventions internationales
+## H<sup>ter</sup>.[^428] Systèmes d’information concernant la mise en œuvre de conventions internationales
 
 ### I. Système d’information concernant la liquidation de prestations sur la base de conventions internationales
 
@@ -1810,7 +1810,7 @@ L’inscription contient:[^415]
 
 <sup>3</sup> Il est mis à disposition par la CdC.
 
-<sup>4</sup> Les caisses de compensation et les offices AI saisissent dans le système d’information toutes les données qui, sur la base des actes juridiques de l’UE dans la version qui lie la Suisse en vertu de l’annexe II, section A, ch. 1 à 4, et section B, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^427] (actes juridiques de l’UE) et d’autres conventions internationales, sont prescrites pour la liquidation de prestations.
+<sup>4</sup> Les caisses de compensation et les offices AI saisissent dans le système d’information toutes les données qui, sur la base des actes juridiques de l’UE dans la version qui lie la Suisse en vertu de l’annexe II, section A, ch. 1 à 4, et section B, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^429] (actes juridiques de l’UE) et d’autres conventions internationales, sont prescrites pour la liquidation de prestations.
 
 <sup>5</sup> La CdC est autorisée à saisir toutes les données dans le système d’information. Les caisses de compensation et les offices AI ne sont autorisés à saisir que les données relevant de leur domaine de compétence.
 
@@ -1858,75 +1858,75 @@ Le système d’information dans le domaine de l’assujettissement à l’assur
 
 ###### Art. 142 Portée du paiement et du relevé de compte
 
-<sup>1</sup> L’obligation du règlement des paiements et des comptes porte sur toutes les cotisations dues par celui qui est astreint à leur paiement tant en qualité d’assuré que d’employeur; elle s’étend aux contributions aux frais d’administration. Les cotisations doivent, en règle générale, être compensées avec les rentes auxquelles la personne tenue de payer des cotisations avait elle-même droit durant la période du relevé de compte ou avec les rentes qu’elle a servies à cette époque à ses salariés.[^428]
+<sup>1</sup> L’obligation du règlement des paiements et des comptes porte sur toutes les cotisations dues par celui qui est astreint à leur paiement tant en qualité d’assuré que d’employeur; elle s’étend aux contributions aux frais d’administration. Les cotisations doivent, en règle générale, être compensées avec les rentes auxquelles la personne tenue de payer des cotisations avait elle-même droit durant la période du relevé de compte ou avec les rentes qu’elle a servies à cette époque à ses salariés.[^430]
 
 <sup>2</sup> Lorsque d’autres tâches sont confiées à la caisse de compensation, conformément à l’art. 63, al. 4, LAVS, les cotisations qui en découlent ainsi que les prestations qui doivent être servies peuvent, avec le consentement de l’OFAS, être comprises dans le relevé de compte à la condition que le règlement des comptes n’en soit pas rendu plus difficile.
 
-<sup>3</sup> ...[^429]
+<sup>3</sup> ...[^431]
 
-###### Art. 143[^430] Formes du décompte et inscription des salaires[^431]
+###### Art. 143[^432] Formes du décompte et inscription des salaires[^433]
 
-<sup>1</sup> Les caisses de compensation déterminent la forme du décompte prévu à l’art. 36. Elles remettent aux employeurs les moyens nécessaires et les aident, le cas échéant, à remplir la déclaration. L’art. 210 est réservé.[^432]
+<sup>1</sup> Les caisses de compensation déterminent la forme du décompte prévu à l’art. 36. Elles remettent aux employeurs les moyens nécessaires et les aident, le cas échéant, à remplir la déclaration. L’art. 210 est réservé.[^434]
 
-<sup>2</sup> Les employeurs sont tenus d’inscrire, de manière continue, les salaires et les autres indications exigées par la tenue des comptes individuels, dans la mesure où de telles inscriptions sont nécessaires au règlement correct des paiements et des comptes et à l’exécution des contrôles d’employeurs.[^433]
+<sup>2</sup> Les employeurs sont tenus d’inscrire, de manière continue, les salaires et les autres indications exigées par la tenue des comptes individuels, dans la mesure où de telles inscriptions sont nécessaires au règlement correct des paiements et des comptes et à l’exécution des contrôles d’employeurs.[^435]
 
-<sup>3</sup> Les employeurs sont tenus de communiquer aux caisses de compensation les avantages appréciables en argent provenant de participations de collaborateur de la même manière et au même moment qu’ils l’effectuent auprès des autorités fiscales, au moyen d’une copie des attestations qu’ils doivent présenter en application des dispositions de l’ordonnance du 27 juin 2012 sur les participations de collaborateur[^434].[^435]
+<sup>3</sup> Les employeurs sont tenus de communiquer aux caisses de compensation les avantages appréciables en argent provenant de participations de collaborateur de la même manière et au même moment qu’ils l’effectuent auprès des autorités fiscales, au moyen d’une copie des attestations qu’ils doivent présenter en application des dispositions de l’ordonnance du 27 juin 2012 sur les participations de collaborateur[^436].[^437]
 
-###### Art. 144[^436] Contrôle des relevés de compte et des paiements
+###### Art. 144[^438] Contrôle des relevés de compte et des paiements
 
 La caisse de compensation communique le numéro d’identification des entreprises ou le numéro administratif à chaque personne tenue de payer des cotisations et de régler son compte avec elle ou lui attribue un numéro de relevé de compte. Elle tient un fichier de ces personnes.
 
 ### II. ...
 
-###### Art. 145 et 146[^437]
+###### Art. 145 et 146[^439]
 
 ### III. Mouvement de fonds
 
 ###### Art. 147 Principe
 
-<sup>1</sup> Le règlement des paiements des caisses de compensation doit être effectué, dans la mesure du possible, par virements sur compte postal ou sur compte bancaire.[^438]
+<sup>1</sup> Le règlement des paiements des caisses de compensation doit être effectué, dans la mesure du possible, par virements sur compte postal ou sur compte bancaire.[^440]
 
 <sup>2</sup> Les caisses de compensation ne doivent tenir des espèces en réserve que dans la mesure où cela est nécessaire pour couvrir les petites dépenses.
 
-###### Art. 148[^439] Envoi de fonds
+###### Art. 148[^441] Envoi de fonds
 
 Les caisses versent quotidiennement à la CdC, en montants arrondis, les cotisations perçues en vertu du droit fédéral. L’OFAS édicte les prescriptions sur les modalités des mouvements de fonds après avoir entendu la CdC.
 
-###### Art. 148<sup>bis</sup>[^440] Journal de trésorerie
+###### Art. 148<sup>bis</sup>[^442] Journal de trésorerie
 
 La détermination des disponibilités du fonds de compensation ainsi que le montant effectivement délivré à la CdC doivent être consignés dans un journal.
 
-###### Art. 149[^441] Besoin d’argent
+###### Art. 149[^443] Besoin d’argent
 
 <sup>1</sup> En temps opportun, la CdC met à la disposition des caisses, en un montant arrondi, les fonds nécessaires au paiement principal des rentes.
 
 <sup>2</sup> Si les caisses ont besoin de fonds supplémentaires pour le paiement d’autres prestations fondées sur le droit fédéral, elles les demandent à la CdC.
 
-###### Art. 149<sup>bis</sup>[^442] Prêts
+###### Art. 149<sup>bis</sup>[^444] Prêts
 
 En cas de circonstances particulières, des montants prélevés sur le fonds de compensation de l’assurance-vieillesse et survivants peuvent être prêtés aux caisses de compensation pour couvrir momentanément des frais d’administration. Les requêtes en vue d’obtenir un tel prêt doivent être adressées à l’OFAS. Celui-ci peut subordonner son consentement à certaines conditions et exiger des sûretés.
 
 ### IV. Comptabilité des caisses de compensation
 
-###### Art. 150[^443] Principe
+###### Art. 150[^445] Principe
 
 La comptabilité des caisses de compensation qui concerne l’assurance-vieillesse et survivants doit comprendre l’ensemble des règlements des comptes et des paiements, ainsi que le compte d’exploitation; elle doit permettre d’avoir en tout temps les renseignements nécessaires sur toutes les créances et les dettes. Aucune délimitation ni provision ne doit être faite pour les cotisations et les prestations.
 
-###### Art. 151[^444]
+###### Art. 151[^446]
 
-###### Art. 152[^445] Compte d’affilié
+###### Art. 152[^447] Compte d’affilié
 
 <sup>1</sup> Les caisses de compensation tiennent un compte d’affilié pour toutes les personnes tenues de payer des cotisations qui règlent leurs comptes avec elles.
 
 <sup>2</sup> Le compte d’affilié doit permettre d’établir si la personne tenue de payer des cotisations a satisfait à ses obligations quant au règlement des comptes et aux paiements, et quelles sont les créances ou les dettes que la caisse a contre ou envers ladite personne.
 
-###### Art. 153[^446]
+###### Art. 153[^448]
 
-###### Art. 154[^447] Plan comptable et prescriptions sur la comptabilité
+###### Art. 154[^449] Plan comptable et prescriptions sur la comptabilité
 
 L’OFAS, après avoir entendu la CdC, fixe le plan comptable des caisses et édicte les prescriptions nécessaires en matière de comptabilité.
 
-###### Art. 155[^448] Bilan et compte d’exploitation
+###### Art. 155[^450] Bilan et compte d’exploitation
 
 Les caisses présentent à la CdC, jusqu’au 20 de chaque mois, le bilan du mois précédent avec compte d’exploitation et, au plus tard le 20 février de chaque année, le bilan et le compte d’exploitation de l’année précédente, qui embrassent les bilans et les comptes d’exploitation mensuels des mois de janvier à décembre.
 
@@ -1940,33 +1940,33 @@ Les caisses présentent à la CdC, jusqu’au 20 de chaque mois, le bilan du moi
 
 ## K. La couverture des frais d’administration
 
-###### Art. 157[^449] Taux maximum des contributions aux frais d’administration
+###### Art. 157[^451] Taux maximum des contributions aux frais d’administration
 
 Sur proposition de la Commission, le DFI fixe pour toutes les caisses de compensation le taux maximum des contributions aux frais d’administration des employeurs, des personnes exerçant une activité indépendante, des salariés dont l’employeur n’est pas tenu de payer des cotisations et des personnes n’exerçant aucune activité lucrative.
 
-###### Art. 158[^450] Subsides prélevés sur le fonds de compensation pour les frais d’administration des caisses de compensation
+###### Art. 158[^452] Subsides prélevés sur le fonds de compensation pour les frais d’administration des caisses de compensation
 
 <sup>1</sup> Des subsides prélevés sur le fonds de compensation de l’assurance-vieillesse et survivants sont accordés aux caisses de compensation pour couvrir leurs frais d’administration.
 
 <sup>2</sup> Le DFI détermine les conditions du droit aux subsides et leur calcul sur proposition de la Commission.
 
-###### Art. 158<sup>bis</sup>[^451] Subsides prélevés sur le fonds de compensation pour le calcul anticipé des rentes de vieillesse, l’encaissement et les procédures en réparation du dommage
+###### Art. 158<sup>bis</sup>[^453] Subsides prélevés sur le fonds de compensation pour le calcul anticipé des rentes de vieillesse, l’encaissement et les procédures en réparation du dommage
 
 <sup>1</sup>
 
 Le fonds de compensation de l’assurance-vieillesse et survivants verse aux caisses de compensation:
 
 - a. 110 francs pour chaque calcul anticipé d’une rente de vieillesse au sens de l’art. 58;
-- b. 80 francs pour chaque requête en continuation de la poursuite au sens de l’art. 88 LP[^452];
+- b. 80 francs pour chaque requête en continuation de la poursuite au sens de l’art. 88 LP[^454];
 - c. 700 francs pour chaque dommage au sens de l’art. 52, al. 1, LAVS que la caisse fait valoir à l’encontre d’une ou de plusieurs personnes responsables; toute indemnité est exclue lorsque la réparation du dommage fait l’objet d’une transaction.
 
-<sup>2</sup> L’OFAS est chargé de l’exécution et du contrôle.[^453]
+<sup>2</sup> L’OFAS est chargé de l’exécution et du contrôle.[^455]
 
 ## L. La révision des caisses et le contrôle des employeurs
 
 ### I. Révision des caisses
 
-###### Art. 159[^454] Principe
+###### Art. 159[^456] Principe
 
 Les caisses de compensation doivent être révisées deux fois par an conformément à l’art. 68, al. 1, LAVS. La première révision doit avoir lieu au cours de l’année, la seconde après la clôture de l’exercice.
 
@@ -1982,29 +1982,29 @@ Les caisses de compensation doivent être révisées deux fois par an conformém
 
 <sup>2</sup> Les agences auxquelles ne s’applique pas l’al. 1, mais qui ont d’autres tâches que les attributions minimums énumérées à l’art. 116, al. 1, doivent être révisées sur place au moins une fois par an. L’étendue de la révision sera adaptée au champ d’activité de chaque agence.
 
-<sup>3</sup> Les agences qui ne remplissent que les attributions minimums énumérées à l’art. 116, al. 1, doivent être contrôlées au moins une fois tous les trois ans.[^455]
+<sup>3</sup> Les agences qui ne remplissent que les attributions minimums énumérées à l’art. 116, al. 1, doivent être contrôlées au moins une fois tous les trois ans.[^457]
 
 <sup>4</sup> Les caisses de compensation décident, sous réserve de l’approbation par l’OFAS, de l’application des al. 1 à 3 à chaque agence.
 
 ### II. Contrôle des employeurs
 
-###### Art. 162[^456] Principe
+###### Art. 162[^458] Principe
 
-<sup>1</sup> Le contrôle périodique des employeurs prévu à l’art. 68, al. 2, 1<sup>re</sup> phrase, LAVS, s’effectue en principe sur place. Le bureau de révision peut renoncer au contrôle sur place s’il a accès par voie électronique aux données et aux documents nécessaires au contrôle.[^457]
+<sup>1</sup> Le contrôle périodique des employeurs prévu à l’art. 68, al. 2, 1<sup>re</sup> phrase, LAVS, s’effectue en principe sur place. Le bureau de révision peut renoncer au contrôle sur place s’il a accès par voie électronique aux données et aux documents nécessaires au contrôle.[^459]
 
 <sup>2</sup> Lorsqu’un employeur change de caisse de compensation, la caisse compétente jusqu’alors veille qu’il soit contrôlé pour la période précédant le transfert.
 
-<sup>3</sup> Le gérant de la caisse a la responsabilité d’ordonner les contrôles et de fixer des périodes de contrôle.[^458] Dans ce but, il se fonde en particulier sur le résultat du dernier contrôle et sur une évaluation permanente du risque encouru par chaque employeur. Le contrôle doit être annoncé suffisamment tôt à l’employeur.[^459]
+<sup>3</sup> Le gérant de la caisse a la responsabilité d’ordonner les contrôles et de fixer des périodes de contrôle.[^460] Dans ce but, il se fonde en particulier sur le résultat du dernier contrôle et sur une évaluation permanente du risque encouru par chaque employeur. Le contrôle doit être annoncé suffisamment tôt à l’employeur.[^461]
 
-<sup>4</sup> L’OFAS donne des instructions aux caisses de compensation sur les modalités des contrôles.[^460]
+<sup>4</sup> L’OFAS donne des instructions aux caisses de compensation sur les modalités des contrôles.[^462]
 
-###### Art. 163[^461] Étendue du contrôle
+###### Art. 163[^463] Étendue du contrôle
 
 <sup>1</sup> Le bureau de révision doit vérifier si l’employeur s’acquitte correctement de ses tâches. Le contrôle s’étendra à tous les documents requis par cette vérification.
 
-<sup>2</sup> Le contrôle portera sur la période de contribution non prescrite. Il sera effectué dans une mesure qui garantisse une vérification sérieuse et permette de constater les lacunes éventuelles.[^462]
+<sup>2</sup> Le contrôle portera sur la période de contribution non prescrite. Il sera effectué dans une mesure qui garantisse une vérification sérieuse et permette de constater les lacunes éventuelles.[^464]
 
-<sup>3</sup> Les organes de contrôle doivent se limiter au contrôle. Ils ne peuvent ni prendre des décisions ni donner des ordres. Ils peuvent jouer un rôle consultatif.[^463]
+<sup>3</sup> Les organes de contrôle doivent se limiter au contrôle. Ils ne peuvent ni prendre des décisions ni donner des ordres. Ils peuvent jouer un rôle consultatif.[^465]
 
 ### III. Bureaux de révision et de contrôle
 
@@ -2018,18 +2018,18 @@ Les caisses de compensation doivent être révisées deux fois par an conformém
 
 <sup>1</sup>
 
-Pour la reconnaissance des bureaux de révision et de contrôle les conditions suivantes doivent être remplies:[^464]
+Pour la reconnaissance des bureaux de révision et de contrôle les conditions suivantes doivent être remplies:[^466]
 
-- a.[^465] les personnes qui s’occupent des révisions des caisses et des contrôles des employeurs doivent posséder une connaissance approfondie de la technique de la révision, de la comptabilité, des dispositions de la LPGA et de la LAVS, ainsi que de leurs prescriptions d’exécution, y compris celles édictées par l’OFAS.
-- b.[^466] les personnes qui effectuent les révisions et les contrôles doivent, dans l’exercice de leur profession principale, se consacrer exclusivement à des travaux de révision. Si elles sont salariées, elles doivent être liées par un contrat de travail au bureau de révision ou, dans les cas prévus par l’art. 164, al. 2, à la caisse de compensation.
-- c.[^467] les personnes qui ont à diriger les révisions doivent être agréées en qualité d’expert-réviseur selon la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^468]. Celles-ci peuvent exercer un mandat durant sept exercices annuels au plus et ne peuvent reprendre le même mandat qu’après une interruption de trois exercices.
+- a.[^467] les personnes qui s’occupent des révisions des caisses et des contrôles des employeurs doivent posséder une connaissance approfondie de la technique de la révision, de la comptabilité, des dispositions de la LPGA et de la LAVS, ainsi que de leurs prescriptions d’exécution, y compris celles édictées par l’OFAS.
+- b.[^468] les personnes qui effectuent les révisions et les contrôles doivent, dans l’exercice de leur profession principale, se consacrer exclusivement à des travaux de révision. Si elles sont salariées, elles doivent être liées par un contrat de travail au bureau de révision ou, dans les cas prévus par l’art. 164, al. 2, à la caisse de compensation.
+- c.[^469] les personnes qui ont à diriger les révisions doivent être agréées en qualité d’expert-réviseur selon la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^470]. Celles-ci peuvent exercer un mandat durant sept exercices annuels au plus et ne peuvent reprendre le même mandat qu’après une interruption de trois exercices.
 
 <sup>2</sup>
 
-Les bureaux de révision externes doivent, en outre, s’il ne s’agit pas de services de contrôle cantonaux, remplir les conditions suivantes:[^469]
+Les bureaux de révision externes doivent, en outre, s’il ne s’agit pas de services de contrôle cantonaux, remplir les conditions suivantes:[^471]
 
-- a.[^470] ils doivent être agréés en qualité d’expert-réviseur selon la LSR;
-- b.[^471] ils doivent, pour la révision de caisses de compensation ou d’agences au sens de l’art. 161, al. 1, prouver qu’ils ont été chargés de la révision d’au moins trois caisses ou agences et, pour les contrôles d’employeurs, qu’ils sont mandatés pour dix contrôles au moins par année; l’OFAS peut autoriser des exceptions, pour autant que le bureau de révision prouve la qualité de son travail d’une autre manière.
+- a.[^472] ils doivent être agréés en qualité d’expert-réviseur selon la LSR;
+- b.[^473] ils doivent, pour la révision de caisses de compensation ou d’agences au sens de l’art. 161, al. 1, prouver qu’ils ont été chargés de la révision d’au moins trois caisses ou agences et, pour les contrôles d’employeurs, qu’ils sont mandatés pour dix contrôles au moins par année; l’OFAS peut autoriser des exceptions, pour autant que le bureau de révision prouve la qualité de son travail d’une autre manière.
 - c. s’engager à faire connaître à l’OFAS les activités qu’ils exercent en dehors des révisions et des contrôles et à en annoncer au fur et à mesure tous les changements;
 - d. s’engager à fournir à l’OFAS tous les documents et tous les renseignements nécessaires pour lui permettre de vérifier si les conditions de la reconnaissance sont remplies et respectées.
 
@@ -2070,7 +2070,7 @@ Lorsque l’indépendance n’est pas garantie, les bureaux de révision ou les 
 
 <sup>3</sup> Les rapports de révision et de contrôle doivent être signés par le réviseur, ainsi que, s’il s’agit d’un bureau de révision externe, par les personnes ayant le droit d’engager, par leur signature, le bureau de révision ou de contrôle.
 
-<sup>4</sup> Les rapports de révision doivent être adressés en deux exemplaires à l’OFAS, dans un délai qu’il fixera. Des copies en sont envoyées directement à la caisse de compensation et aux associations fondatrices de la caisse de compensation. Les rapports de contrôle doivent être adressés aux caisses de compensation.[^472]
+<sup>4</sup> Les rapports de révision doivent être adressés en deux exemplaires à l’OFAS, dans un délai qu’il fixera. Des copies en sont envoyées directement à la caisse de compensation et aux associations fondatrices de la caisse de compensation. Les rapports de contrôle doivent être adressés aux caisses de compensation.[^474]
 
 ###### Art. 170 Tarif
 
@@ -2078,9 +2078,9 @@ Lorsque l’indépendance n’est pas garantie, les bureaux de révision ou les 
 
 <sup>2</sup> Les frais de révision des caisses et du contrôle des employeurs font partie des frais d’administration des caisses de compensation.
 
-<sup>3</sup> Lorsque, par un comportement contraire à ses obligations, l’employeur complique l’exécution d’un contrôle, notamment s’il n’inscrit pas les salaires et autres indications exigées au sens de l’art. 143, al. 2, RAVS ou n’effectue ces inscriptions que d’une manière défectueuse, ou s’il tente de se soustraire au contrôle, la caisse de compensation peut mettre à sa charge les frais supplémentaires qu’elle encourt de ce chef.[^473]
+<sup>3</sup> Lorsque, par un comportement contraire à ses obligations, l’employeur complique l’exécution d’un contrôle, notamment s’il n’inscrit pas les salaires et autres indications exigées au sens de l’art. 143, al. 2, RAVS ou n’effectue ces inscriptions que d’une manière défectueuse, ou s’il tente de se soustraire au contrôle, la caisse de compensation peut mettre à sa charge les frais supplémentaires qu’elle encourt de ce chef.[^475]
 
-### IV. Révisions complémentaires et contrôles[^474]
+### IV. Révisions complémentaires et contrôles[^476]
 
 ###### Art. 171
 
@@ -2090,7 +2090,7 @@ Lorsque l’indépendance n’est pas garantie, les bureaux de révision ou les 
 
 ## M. ...
 
-###### Art. 172 et 173[^475]
+###### Art. 172 et 173[^477]
 
 ## N. La Centrale de compensation
 
@@ -2098,24 +2098,24 @@ Lorsque l’indépendance n’est pas garantie, les bureaux de révision ou les 
 
 <sup>1</sup>
 
-La CdC doit, en sus des tâches mentionnées à l’art. 71 LAVS et aux art. 133<sup>bis</sup>, 134<sup>ter</sup> à 134<sup>quinquies</sup>, 149, 154 et 171 du présent règlement:[^476]
+La CdC doit, en sus des tâches mentionnées à l’art. 71 LAVS et aux art. 133<sup>bis</sup>, 134<sup>ter</sup> à 134<sup>quinquies</sup>, 149, 154 et 171 du présent règlement:[^478]
 
-- a.[^477] …
-- b.[^478] ...
-- c.[^479] rassembler les comptes individuels d’un assuré lorsque survient l’événement assuré;
-- d.[^480] extraire des annonces faites[^481] conformément à l’art. 140, al. 2, ainsi que du registre des prestations en cours les renseignements que lui demande l’OFAS;
-- e.[^482] recevoir les avis de décès envoyés par les offices de l’état civil et les remettre aux caisses de compensation s’ils concernent des bénéficiaires de prestations dont les noms figurent au registre central;
-- f.[^483] gérer un registre central de tous les bénéficiaires de prestations complémentaires qui ne touchent pas de rente de l’AVS ou de l’AI;
-- g.[^484] effectuer la comparaison des données conformément à l’art. 93 LAVS;
-- h.[^485] gérer le service de pseudonymisation visé à l’art. 31, al. 1, let. c, de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^486].
+- a.[^479] …
+- b.[^480] ...
+- c.[^481] rassembler les comptes individuels d’un assuré lorsque survient l’événement assuré;
+- d.[^482] extraire des annonces faites[^483] conformément à l’art. 140, al. 2, ainsi que du registre des prestations en cours les renseignements que lui demande l’OFAS;
+- e.[^484] recevoir les avis de décès envoyés par les offices de l’état civil et les remettre aux caisses de compensation s’ils concernent des bénéficiaires de prestations dont les noms figurent au registre central;
+- f.[^485] gérer un registre central de tous les bénéficiaires de prestations complémentaires qui ne touchent pas de rente de l’AVS ou de l’AI;
+- g.[^486] effectuer la comparaison des données conformément à l’art. 93 LAVS;
+- h.[^487] gérer le service de pseudonymisation visé à l’art. 31, al. 1, let. c, de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^488].
 
-<sup>1bis</sup> La CdC compare les données de l’assurance-chômage fournies par le SECO d’ici au 31 mars de l’année qui suit la période de décompte avec celles fournies par les caisses de compensation. Elle communique mensuellement le résultat de la comparaison au SECO au cours de l’année qui suit la période de décompte, la première fois d’ici au 15 avril et la dernière fois d’ici au 15 novembre.[^487]
+<sup>1bis</sup> La CdC compare les données de l’assurance-chômage fournies par le SECO d’ici au 31 mars de l’année qui suit la période de décompte avec celles fournies par les caisses de compensation. Elle communique mensuellement le résultat de la comparaison au SECO au cours de l’année qui suit la période de décompte, la première fois d’ici au 15 avril et la dernière fois d’ici au 15 novembre.[^489]
 
-<sup>2</sup> ...[^488]
+<sup>2</sup> ...[^490]
 
 <sup>3</sup> La CdC établit chaque année, à l’intention de l’OFAS, un rapport détaillé sur l’exécution des tâches qui lui incombent en vertu de l’al. 1.
 
-###### Art. 175[^489] Organisation
+###### Art. 175[^491] Organisation
 
 La CdC dépend du DFF. Celui-ci règle son organisation interne.
 
@@ -2123,17 +2123,17 @@ La CdC dépend du DFF. Celui-ci règle son organisation interne.
 
 ###### Art. 176 DFI et OFAS
 
-<sup>1</sup> Le DFI est chargé de l’exécution des tâches ressortissant au Conseil fédéral aux termes des art. 76 LPGA et 72 LAVS.[^490] Il peut confier certaines de ces tâches à l’OFAS pour qu’il s’en acquitte de manière indépendante.
+<sup>1</sup> Le DFI est chargé de l’exécution des tâches ressortissant au Conseil fédéral aux termes des art. 76 LPGA et 72 LAVS.[^492] Il peut confier certaines de ces tâches à l’OFAS pour qu’il s’en acquitte de manière indépendante.
 
-<sup>2</sup> L’OFAS peut, en général et dans des cas particuliers, donner aux services chargés d’appliquer la législation sur l’assurance des instructions garantissant l’uniformité de cette application.[^491]
+<sup>2</sup> L’OFAS peut, en général et dans des cas particuliers, donner aux services chargés d’appliquer la législation sur l’assurance des instructions garantissant l’uniformité de cette application.[^493]
 
-<sup>3</sup> ...[^492]
+<sup>3</sup> ...[^494]
 
-<sup>4</sup> L’OFAS règle la collaboration entre les caisses de compensation et la CdC et veille à l’utilisation rationnelle des installations techniques. Les prescriptions qui touchent à l’organisation et à l’activité de la CdC sont arrêtées avec l’accord de l’Administration fédérale des finances.[^493]
+<sup>4</sup> L’OFAS règle la collaboration entre les caisses de compensation et la CdC et veille à l’utilisation rationnelle des installations techniques. Les prescriptions qui touchent à l’organisation et à l’activité de la CdC sont arrêtées avec l’accord de l’Administration fédérale des finances.[^495]
 
-<sup>5</sup> ...[^494]
+<sup>5</sup> ...[^496]
 
-###### Art. 177 Commission fédérale pour l’AVS et l’AI[^495]
+###### Art. 177 Commission fédérale pour l’AVS et l’AI[^497]
 
 <sup>1</sup> Les membres de la Commission sont élus pour une durée de quatre ans.
 
@@ -2141,11 +2141,11 @@ La CdC dépend du DFF. Celui-ci règle son organisation interne.
 
 <sup>3</sup> L’OFAS assume le secrétariat de la Commission.
 
-###### Art. 178[^496] Rapport de gestion des caisses de compensation
+###### Art. 178[^498] Rapport de gestion des caisses de compensation
 
-Les caisses de compensation doivent adresser chaque année à l’OFAS, et conformément aux instructions de celui-ci, un rapport de gestion. ...[^497]
+Les caisses de compensation doivent adresser chaque année à l’OFAS, et conformément aux instructions de celui-ci, un rapport de gestion. ...[^499]
 
-###### Art. 179[^498] Mesures en cas d’insuffisance dans la gestion
+###### Art. 179[^500] Mesures en cas d’insuffisance dans la gestion
 
 Les caisses de compensation doivent remédier dans un délai convenable aux insuffisances constatées. Lorsqu’une caisse de compensation n’observe pas cette obligation, l’OFAS lui fixe un délai supplémentaire.
 
@@ -2161,43 +2161,43 @@ Les caisses de compensation doivent remédier dans un délai convenable aux insu
 
 # Chapitre V ...
 
-###### Art. 181 à 199[^499]
+###### Art. 181 à 199[^501]
 
 # Chapitre VI Le contentieux
 
-###### Art. 200[^500] Compétence particulière
+###### Art. 200[^502] Compétence particulière
 
 Si un recourant qui est obligatoirement assuré est domicilié à l’étranger, le tribunal des assurances du canton dans lequel l’employeur de l’assuré a son siège est compétent pour connaître du recours.
 
-###### Art. 200<sup>bis</sup>[^501]
+###### Art. 200<sup>bis</sup>[^503]
 
-###### Art. 201[^502] Droits de recours des autorités
+###### Art. 201[^504] Droits de recours des autorités
 
-<sup>1</sup> L’OFAS, les caisses de compensation intéressées et les offices AI ont qualité pour former un recours devant le Tribunal fédéral contre des jugements rendus par les tribunaux cantonaux des assurances. L’OFAS a également qualité pour recourir contre les jugements rendus par le Tribunal administratif fédéral.
+<sup>1</sup> L’OFAS, les caisses de compensation intéressées et les offices AI ont qualité pour former un recours devant le Tribunal fédéral contre des jugements rendus par les tribunaux cantonaux des assurances. L’OFAS et la Caisse suisse de compensation ont également qualité pour recourir contre les jugements rendus par le Tribunal administratif fédéral.[^505]
 
 <sup>2</sup> Les jugements doivent être notifiés par lettre recommandée aux autorités ayant qualité pour recourir.
 
-###### Art. 202[^503]
+###### Art. 202[^506]
 
-###### Art. 203[^504]
+###### Art. 203[^507]
 
-###### Art. 203a[^505]
+###### Art. 203a[^508]
 
-###### Art. 204[^506]
+###### Art. 204[^509]
 
 # Chapitre VII Dispositions diverses
 
-###### Art. 205[^507] Sommation
+###### Art. 205[^510] Sommation
 
 <sup>1</sup> Celui qui enfreint les prescriptions d’ordre et de contrôle fixées par la LAVS et le présent règlement recevra de la caisse de compensation une sommation écrite mettant à sa charge une taxe de 20 à 200 francs.
 
 <sup>2</sup> Les taxes de sommation sont exécutoires dès leur prononcé et peuvent faire l’objet d’une compensation.
 
-###### Art. 206[^508] Utilisation des taxes de sommation, des amendes d’ordre, des intérêts moratoires et des suppléments
+###### Art. 206[^511] Utilisation des taxes de sommation, des amendes d’ordre, des intérêts moratoires et des suppléments
 
 Le produit des taxes de sommation et des amendes d’ordre ainsi qu’un cinquième des intérêts moratoires et des suppléments visés à l’art. 14<sup>bis</sup> LAVS sont acquis à la caisse de compensation; ils servent à couvrir les frais d’administration.
 
-###### Art. 207[^509] Prescription
+###### Art. 207[^512] Prescription
 
 Les infractions aux prescriptions d’ordre et de contrôle, ainsi que les amendes d’ordre se prescrivent par une année dès la commission de l’acte ou dès l’entrée en force du prononcé. La prescription des amendes est interrompue par tout acte tendant à leur recouvrement.
 
@@ -2207,85 +2207,85 @@ Les gérants des caisses de compensation sont tenus de dénoncer à l’autorit�
 
 ###### Art. 209 Obligation de renseigner
 
-<sup>1</sup> Les caisses de compensation et les employeurs doivent permettre aux bureaux de révision et de contrôle de prendre connaissance de leurs livres et pièces et leur donner tous les renseignements nécessaires pour que puissent être remplies les tâches de révision et de contrôle.[^510]
+<sup>1</sup> Les caisses de compensation et les employeurs doivent permettre aux bureaux de révision et de contrôle de prendre connaissance de leurs livres et pièces et leur donner tous les renseignements nécessaires pour que puissent être remplies les tâches de révision et de contrôle.[^513]
 
 <sup>2</sup> Les personnes exerçant une activité lucrative indépendante, les personnes n’exerçant aucune activité lucrative et les salariés dont l’employeur n’est pas tenu de payer des cotisations doivent fournir aux caisses de compensation des renseignements conformes à la vérité, dans la mesure où ces renseignements sont nécessaires à l’application de l’assurance-vieillesse et survivants.
 
-<sup>3</sup> Les caisses de compensation, les employeurs et tous les autres organes et personnes chargés de l’exécution de la LAVS ou du contrôle de cette exécution, ainsi que les assurés, sont tenus de donner à l’OFAS tous les renseignements et de lui communiquer toutes les pièces dont il a besoin dans l’exercice de sa surveillance.[^511]
+<sup>3</sup> Les caisses de compensation, les employeurs et tous les autres organes et personnes chargés de l’exécution de la LAVS ou du contrôle de cette exécution, ainsi que les assurés, sont tenus de donner à l’OFAS tous les renseignements et de lui communiquer toutes les pièces dont il a besoin dans l’exercice de sa surveillance.[^514]
 
-###### Art. 209<sup>bis</sup>[^512] Litiges concernant la communication de données
+###### Art. 209<sup>bis</sup>[^515] Litiges concernant la communication de données
 
 L’OFAS statue par une décision sur les litiges concernant la communication de données au sens de l’art. 50*a* LAVS.
 
-###### Art. 209<sup>ter</sup>[^513] Frais de communication et de publication de données
+###### Art. 209<sup>ter</sup>[^516] Frais de communication et de publication de données
 
-<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 50*a*, al. 4, LAVS, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. Le montant de cet émolument équivaut à ceux des art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^514].
+<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 50*a*, al. 4, LAVS, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. Le montant de cet émolument équivaut à ceux des art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^517].
 
 <sup>2</sup> Un émolument couvrant les frais est perçu pour les publications au sens de l’art. 50*a*, al. 3, LAVS.
 
 <sup>3</sup> L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou pour d’autres justes motifs.
 
-###### Art. 210[^515] Formules
+###### Art. 210[^518] Formules
 
 <sup>1</sup> L’OFAS désigne et édite les formules officielles. Il peut prescrire l’emploi d’autres formules uniformes.
 
-<sup>2</sup> ...[^516]
+<sup>2</sup> ...[^519]
 
-###### Art. 211[^517] Affranchissement à forfait
+###### Art. 211[^520] Affranchissement à forfait
 
 <sup>1</sup> L’affranchissement à forfait couvre les taxes et droits des envois postaux, ainsi que les paiements internes des caisses de compensation et de la CdC. Il peut être étendu à d’autres organes, ainsi qu’aux envois postaux et aux paiements des caisses de compensation se rapportant aux tâches qui leur sont confiées conformément à l’art. 63, al. 4, LAVS.
 
-<sup>2</sup> L’OFAS réglera les modalités d’application d’entente avec l’unité d’affaires Postfinance de La Poste Suisse.[^518]
+<sup>2</sup> L’OFAS réglera les modalités d’application d’entente avec l’unité d’affaires Postfinance de La Poste Suisse.[^521]
 
-<sup>3</sup> Les abus seront punis comme les détournements de taxe selon l’art. 62 de la loi fédérale du 2 octobre 1924 sur le Service des postes[^519].
+<sup>3</sup> Les abus seront punis comme les détournements de taxe selon l’art. 62 de la loi fédérale du 2 octobre 1924 sur le Service des postes[^522].
 
-###### Art. 211<sup>bis</sup>[^520] Contributions du Fonds de compensation de l’AVS pour l’information des assurés
+###### Art. 211<sup>bis</sup>[^523] Contributions du Fonds de compensation de l’AVS pour l’information des assurés
 
 <sup>1</sup> Le Fonds de compensation de l’assurance-vieillesse et survivants verse des contributions pour la réalisation de campagnes d’information d’importance nationale. L’OFAS est chargé de la conception et de la coordination de ces campagnes. Il peut se faire assister par des organisations externes.
 
 <sup>2</sup> Le montant de ces contributions dépend de la nature et de l’importance du projet.
 
-<sup>3</sup> Le DFI approuve le montant qui peut être prélevé pour l’information des assurés. Le conseil d’administration de compenswiss (Fonds de compensation AVS/AI/ APG) est entendu.[^521]
+<sup>3</sup> Le DFI approuve le montant qui peut être prélevé pour l’information des assurés. Le conseil d’administration de compenswiss (Fonds de compensation AVS/AI/ APG) est entendu.[^524]
 
-###### Art. 211<sup>ter</sup>[^522] Exécution de la procédure de décompte simplifiée
+###### Art. 211<sup>ter</sup>[^525] Exécution de la procédure de décompte simplifiée
 
-<sup>1</sup> Le Fonds de compensation de l’assurance-vieillesse et survivants accorde des contributions aux caisses de compensation pour les frais initiaux liés à l’introduction de la procédure simplifiée prévue aux art. 2 et 3 LTN[^523]. L’OFAS est chargé de la conception et de la coordination des contributions.
+<sup>1</sup> Le Fonds de compensation de l’assurance-vieillesse et survivants accorde des contributions aux caisses de compensation pour les frais initiaux liés à l’introduction de la procédure simplifiée prévue aux art. 2 et 3 LTN[^526]. L’OFAS est chargé de la conception et de la coordination des contributions.
 
 <sup>2</sup> Le Fonds de compensation de l’assurance-vieillesse et survivants accorde aux caisses de compensation des subsides forfaitaires aux frais d’administration pour l’exécution de la procédure simplifiée prévue aux art. 2 et 3 LTN. Pour les employeurs qui appliquent la procédure de décompte simplifiée, le forfait couvre les frais d’administration qui, malgré une gestion rationnelle, ne peuvent être financés par les contributions aux frais d’administration. L’OFAS est chargé de la conception et de la coordination des subsides.
 
-<sup>3</sup> Le montant à prélever dans le Fonds de compensation de l’assurance-vieillesse et survivants est soumis à l’approbation du DFI en cas d’augmentation du montant du subside forfaitaire visé à l’al. 2.[^524]
+<sup>3</sup> Le montant à prélever dans le Fonds de compensation de l’assurance-vieillesse et survivants est soumis à l’approbation du DFI en cas d’augmentation du montant du subside forfaitaire visé à l’al. 2.[^527]
 
-###### Art. 211<sup>quater</sup>[^525] Indemnités pour les frais de poursuite irrécouvrables
+###### Art. 211<sup>quater</sup>[^528] Indemnités pour les frais de poursuite irrécouvrables
 
-<sup>1</sup> Le fonds de compensation de l’assurance-vieillesse et survivants rembourse aux caisses de compensation les avances de frais qu’elles ont versées pour les poursuites en vertu de l’art. 68 LP[^526], si le débiteur ne les paie pas et qu’un acte de défaut de biens a été délivré.
+<sup>1</sup> Le fonds de compensation de l’assurance-vieillesse et survivants rembourse aux caisses de compensation les avances de frais qu’elles ont versées pour les poursuites en vertu de l’art. 68 LP[^529], si le débiteur ne les paie pas et qu’un acte de défaut de biens a été délivré.
 
 <sup>2</sup> L’OFAS est chargé de l’exécution et du contrôle.
 
-###### Art. 212[^527] Examen périodique
+###### Art. 212[^530] Examen périodique
 
-<sup>1</sup> L’OFAS examine périodiquement les bases techniques de l’assurance. Les directives applicables à cet effet seront soumises à l’approbation d’une sous-commission de la Commission.[^528]
+<sup>1</sup> L’OFAS examine périodiquement les bases techniques de l’assurance. Les directives applicables à cet effet seront soumises à l’approbation d’une sous-commission de la Commission.[^531]
 
 <sup>2</sup> Les bases de calcul seront élaborées en premier lieu d’après les données statistiques dont dispose la CdC; ces données seront dépouillées sur ordre de l’OFAS et selon ses instructions. Le dépouillement pourra se faire suivant la méthode des sondages effectués sur une partie adéquate des données statistiques.
 
-###### Art. 212<sup>bis</sup>[^529] Rapport de l’OFAS
+###### Art. 212<sup>bis</sup>[^532] Rapport de l’OFAS
 
 L’OFAS présentera un rapport sur chaque exercice annuel de l’assurance-vieillesse et survivants. Ce rapport sera publié, après avoir reçu l’approbation du Conseil fédéral.
 
-###### Art. 213[^530]
+###### Art. 213[^533]
 
-###### Art. 214[^531] Réserve devant figurer au compte d’État
+###### Art. 214[^534] Réserve devant figurer au compte d’État
 
 <sup>1</sup> La réserve de la Confédération pour l’assurance-vieillesse, survivants et invalidité prévue à l’art. 111 LAVS doit figurer au compte d’État.
 
 <sup>2</sup> La réserve est administrée par le DFF.
 
-# Chapitre VIII Les subventions pour la construction d’établissements et d’autres installations pour personnes âgées[^532]
+# Chapitre VIII Les subventions pour la construction d’établissements et d’autres installations pour personnes âgées[^535]
 
-###### Art. 215 à 219[^533]
+###### Art. 215 à 219[^536]
 
-###### Art. 220[^534]
+###### Art. 220[^537]
 
-###### Art. 221[^535] Remboursement de la subvention
+###### Art. 221[^538] Remboursement de la subvention
 
 <sup>1</sup> Si, avant l’expiration d’un délai de vingt-cinq ans à compter du paiement final, l’établissement subventionné est détourné de son but ou transféré à un organisme responsable dont le caractère d’utilité publique n’est pas reconnu, la subvention doit être remboursée intégralement.
 
@@ -2293,13 +2293,13 @@ L’OFAS présentera un rapport sur chaque exercice annuel de l’assurance-viei
 
 <sup>3</sup> Pour le montant à rembourser, la Confédération a un droit de gage non inscrit au registre foncier; ce droit est au dernier rang des droits de gages existants.
 
-# Chapitre IX[^536] Les aides financières pour l’encouragement de l’aide à la vieillesse[^537]
+# Chapitre IX[^539] Les aides financières pour l’encouragement de l’aide à la vieillesse[^540]
 
-###### Art. 222[^538] Bénéficiaires
+###### Art. 222[^541] Bénéficiaires
 
 <sup>1</sup>
 
-Ont droit aux aides financières au sens de l’art. 3, al. 1, de la loi du 5 octobre 1990 sur les subventions[^539] les organisations privées reconnues d’utilité publique qui sont actives au plan national et:[^540]
+Ont droit aux aides financières au sens de l’art. 3, al. 1, de la loi du 5 octobre 1990 sur les subventions[^542] les organisations privées reconnues d’utilité publique qui sont actives au plan national et:[^543]
 
 - a. qui se consacrent dans une large mesure à l’aide à la vieillesse;
 - b. qui assurent la formation continue du personnel auxiliaire actif dans le domaine de l’aide à la vieillesse;
@@ -2307,9 +2307,9 @@ Ont droit aux aides financières au sens de l’art. 3, al. 1, de la loi du 5 oc
 
 <sup>2</sup> L’OFAS conclut avec les organisations visées à l’al. 1 des contrats de prestations portant sur les objectifs à atteindre et les prestations à prendre en compte, pour une durée de quatre ans au maximum.
 
-<sup>3</sup> L’assurance participe aux aides financières de l’assurance-invalidité allouées aux organisations de l’aide privée aux invalides au sens des art. 108 à 110 RAI[^541], pour autant que ces organisations fournissent dans une large mesure des prestations dans l’intérêt de personnes qui n’ont été atteintes dans leur santé qu’après l’âge de la retraite. Le montant de la participation de l’assurance est établi en fonction des prestations effectivement fournies à ce groupe de personnes.[^542]
+<sup>3</sup> L’assurance participe aux aides financières de l’assurance-invalidité allouées aux organisations de l’aide privée aux invalides au sens des art. 108 à 110 RAI[^544], pour autant que ces organisations fournissent dans une large mesure des prestations dans l’intérêt de personnes qui n’ont été atteintes dans leur santé qu’après l’âge de la retraite. Le montant de la participation de l’assurance est établi en fonction des prestations effectivement fournies à ce groupe de personnes.[^545]
 
-###### Art. 223[^543] Mode d’allocation des aides financières
+###### Art. 223[^546] Mode d’allocation des aides financières
 
 <sup>1</sup> Les aides financières pour les tâches visées à l’art. 101<sup>bis</sup>, al. 1, let. a et b, LAVS sont allouées en fonction du nombre de prestations fournies. Les prestations fournies à domicile ou en lien avec le domicile ne donnent droit à des aides financières que si elles sont dispensées à titre bénévole.
 
@@ -2319,13 +2319,13 @@ Ont droit aux aides financières au sens de l’art. 3, al. 1, de la loi du 5 oc
 
 <sup>4</sup> L’OFAS fixe les bases de calcul dans les contrats de prestations et peut soumettre le versement des aides financières à certaines conditions et à certaines charges.
 
-###### Art. 224[^544] Montant des aides financières
+###### Art. 224[^547] Montant des aides financières
 
 <sup>1</sup> Seules des prestations adéquates, conformes aux besoins, efficaces et économiques peuvent faire l’objet d’aides financières. Le montant des aides financières tient compte du volume et de la portée des activités de l’organisation. Il est tenu compte de la capacité économique et de la prestation personnelle exigible du cocontractant, ainsi que des contributions financières de tiers.
 
 <sup>2</sup> Seuls sont pris en compte les coûts effectifs. Les aides financières couvrent en règle générale au maximum 50 % de ceux-ci. Dans des cas exceptionnels, cette limite peut être relevée jusqu’à 80 % si une organisation n’a, de par sa structure et ses buts, que des possibilités de financement restreintes et que la Confédération a un intérêt particulier à ce qu’une tâche soit accomplie.
 
-###### Art. 224<sup>bis</sup>[^545] Montant maximal pour l’allocation des aides financières
+###### Art. 224<sup>bis</sup>[^548] Montant maximal pour l’allocation des aides financières
 
 <sup>1</sup> Tous les quatre ans, le Conseil fédéral fixe le montant maximal annuel pour l’allocation des aides financières versées à des organisations d’aide aux personnes âgées ainsi que la participation financière de l’assurance aux prestations des organisations de l’aide privée aux invalides prévue à l’art. 222, al. 3, en tenant compte du renchérissement.
 
@@ -2333,7 +2333,7 @@ Ont droit aux aides financières au sens de l’art. 3, al. 1, de la loi du 5 oc
 
 <sup>3</sup> Les mandats attribués à des tiers pour évaluer l’adéquation, l’économicité et l’efficacité des aides financières allouées et déterminer les besoins existants sont à la charge de l’assurance. Les coûts sur quatre ans ne doivent pas dépasser 0,3 % du montant annuel total des aides financières versées.
 
-###### Art. 224<sup>ter</sup>[^546] Ordre de priorité
+###### Art. 224<sup>ter</sup>[^549] Ordre de priorité
 
 <sup>1</sup>
 
@@ -2348,7 +2348,7 @@ Si le montant des demandes d’aides financières dépasse le montant des ressou
 
 <sup>2</sup> L’OFAS règle les détails.
 
-###### Art. 225[^547] Procédure
+###### Art. 225[^550] Procédure
 
 <sup>1</sup> Les organisations qui demandent des aides financières donneront des indications sur leur structure, leur programme d’activité et leur situation financière.
 
@@ -2360,9 +2360,9 @@ Si le montant des demandes d’aides financières dépasse le montant des ressou
 
 <sup>5</sup> L’organisation est tenue de renseigner en tout temps l’OFAS sur l’emploi des aides financières et d’autoriser les organes de contrôle à consulter la comptabilité.
 
-# Chapitre X Dispositions finales[^548]
+# Chapitre X Dispositions finales[^551]
 
-###### Art. 226[^549] Entrée en vigueur et exécution
+###### Art. 226[^552] Entrée en vigueur et exécution
 
 <sup>1</sup> Le présent règlement a effet au 1<sup>er</sup> janvier 1948, sous réserve de l’al. 2.
 
@@ -2370,13 +2370,13 @@ Si le montant des demandes d’aides financières dépasse le montant des ressou
 
 <sup>3</sup> Le DFI est chargé de l’exécution. Il peut édicter des prescriptions complémentaires ou confier à l’OFAS le soin de le faire.
 
-# Disposition finale de la modification du 17 juin 1985[^550]
+# Disposition finale de la modification du 17 juin 1985[^553]
 
-# Dispositions finales de la modification du 13 septembre 1995[^551]
+# Dispositions finales de la modification du 13 septembre 1995[^554]
 
-# Dispositions finales de la modification du 29 novembre 1995[^552]
+# Dispositions finales de la modification du 29 novembre 1995[^555]
 
-a. ...**[^553]**
+a. ...[^556]
 
 b. Transfert des rentes en cours
 
@@ -2405,47 +2405,47 @@ d. Versement de la rente par l’employeur
 
 <sup>4</sup> Les employeurs qui versent les rentes à leurs salariés peuvent leur servir sans frais de port d’autres prestations périodiques d’assurance ou de prévoyance versées par eux-mêmes ou par une institution d’assurance ou de prévoyance indépendante en rapport avec leur entreprise.
 
-<sup>5</sup> Les employeurs ont le droit de verser les rentes à un tiers ou à une autorité uniquement si la caisse de compensation en a pris la décision.[^554]
+<sup>5</sup> Les employeurs ont le droit de verser les rentes à un tiers ou à une autorité uniquement si la caisse de compensation en a pris la décision.[^557]
 
 <sup>6</sup> Les employeurs peuvent exiger de la caisse de compensation qu’elle mette mensuellement à leur disposition, sous forme d’une avance sans intérêt, les fonds nécessaires au versement des rentes et allocations pour impotents.
 
-# Disposition finale de la modification du 16 septembre 1996[^555]
+# Disposition finale de la modification du 16 septembre 1996[^558]
 
-# Dispositions finales de la modification du 27 avril 1998[^556]
+# Dispositions finales de la modification du 27 avril 1998[^559]
 
 <sup>1</sup> Envers les organisations déjà subventionnées lors de l’entrée en vigueur des présentes modifications, les contrats de prestations au sens de l’art. 224, al. 1, doivent être conclus jusqu’à fin 1999 au plus tard.
 
 <sup>2</sup> Jusqu’à la mise en œuvre des contrats de prestations, mais au plus tard jusqu’à fin 1999, les organisations prévues à l’art. 222, al. 1, let. a, obtiennent des subventions selon le droit jusqu’ici en vigueur.
 
-# Disposition dérogatoire pour les années de cotisation 2000 et 2001[^557]
+# Disposition dérogatoire pour les années de cotisation 2000 et 2001[^560]
 
-# Dispositions finales de la modification du 1<sup>er</sup> mars 2000[^558]
+# Dispositions finales de la modification du 1<sup>er</sup> mars 2000[^561]
 
-# Dispositions finales de la modification du 17 octobre 2007[^559]
+# Dispositions finales de la modification du 17 octobre 2007[^562]
 
 <sup>1</sup> Les art. 8<sup>bis</sup> et 8<sup>ter</sup> s’appliquent aux prestations versées dès l’entrée en vigueur de la présente modification et sur lesquelles aucune cotisation n’a encore été prélevée au moment du versement.
 
 <sup>2</sup> Pour déterminer le revenu d’une activité lucrative indépendante réalisé l’année de l’entrée en vigueur de la modification de l’art. 18, al. 1<sup>bis</sup>, seules les pertes commerciales effectives comptabilisées pour l’année de cotisation et pour celle immédiatement antérieure peuvent être déduites.
 
-# Dispositions finales de la modification du 7 novembre 2007[^560]
+# Dispositions finales de la modification du 7 novembre 2007[^563]
 
 <sup>1</sup> Les organes chargés de l’exécution, du contrôle ou de la surveillance des assurances sociales ci-dessous utilisent le numéro AVS conforme à l’ancien droit jusqu’au 30 juin 2008:
 
 - a. l’AVS en vertu de la LAVS;
-- b. l’assurance-invalidité en vertu de la LAI[^561];
-- c. le régime des prestations complémentaires au sens de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^562];
-- d. le régime des allocations pour perte de gain au sens de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^563];
-- e. le régime des allocations familiales dans l’agriculture au sens de la LFA[^564].
+- b. l’assurance-invalidité en vertu de la LAI[^564];
+- c. le régime des prestations complémentaires au sens de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^565];
+- d. le régime des allocations pour perte de gain au sens de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^566];
+- e. le régime des allocations familiales dans l’agriculture au sens de la LFA[^567].
 
-<sup>2</sup> Les organes chargés de l’exécution, du contrôle et de la surveillance de l’assurance-chômage régie par la loi du 25 juin 1982 sur l’assurance-chômage[^565] peuvent utiliser le numéro AVS prévu par l’ancien droit jusqu’au 31 décembre 2008.
+<sup>2</sup> Les organes chargés de l’exécution, du contrôle et de la surveillance de l’assurance-chômage régie par la loi du 25 juin 1982 sur l’assurance-chômage[^568] peuvent utiliser le numéro AVS prévu par l’ancien droit jusqu’au 31 décembre 2008.
 
 <sup>3</sup> Jusqu’au 31 décembre 2008, la CdC attribue le numéro AVS prévu par l’ancien droit en plus du nouveau numéro AVS.
 
-# Disposition finale de la modification du 7 novembre 2007[^566]
+# Disposition finale de la modification du 7 novembre 2007[^569]
 
 Les art. 222 à 225 ne s’appliquent qu’aux cours de formation et de formation continue ayant débuté après l’entrée en vigueur de la modification du 7 novembre 2007 de la présente ordonnance.
 
-# Dispositions finales de la modification du 24 septembre 2010[^567]
+# Dispositions finales de la modification du 24 septembre 2010[^570]
 
 <sup>1</sup> Les art. 27, al. 4, et 29, al. 7, s’appliquent aux communications fiscales transmises dès l’entrée en vigueur de la présente modification.
 
@@ -2456,9 +2456,9 @@ Les art. 222 à 225 ne s’appliquent qu’aux cours de formation et de formatio
 - c. pour les communications transmises en 2013: 5 francs;
 - d. pour les communications transmises à partir de 2014: 3 francs.
 
-# Disposition finale de la modification du 21 septembre 2012[^568]
+# Disposition finale de la modification du 21 septembre 2012[^571]
 
-Pour les obligations des employeurs en matière d’attestations de participation selon l’art. 143, al. 3, l’art. 18 (disposition transitoire) de l’ordonnance du 27 juin 2012 sur les participations de collaborateur[^569] est applicable par analogie.
+Pour les obligations des employeurs en matière d’attestations de participation selon l’art. 143, al. 3, l’art. 18 (disposition transitoire) de l’ordonnance du 27 juin 2012 sur les participations de collaborateur[^572] est applicable par analogie.
 
 # Table des matières
 
@@ -2556,7 +2556,7 @@ Pour les obligations des employeurs en matière d’attestations de participatio
 [^92]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
 [^93]: Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
 [^94]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4376).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4605).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 603).
 [^96]: Nouvelle teneur du titre selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
 [^97]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
 [^98]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4711).
@@ -2576,458 +2576,461 @@ Pour les obligations des employeurs en matière d’attestations de participatio
 [^112]: Anciennement avant art. 27 et transposé selon le ch. II al. 2 de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
 [^113]: Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
 [^114]: RS 831.20
-[^115]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4605).
-[^116]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3337).
-[^117]: Introduit par le ch. I de l’O du 20 sept. 2002 (RO 2002 3337). Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4759).
-[^118]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^119]: RS 831.30
-[^120]: RS 837.2
-[^121]: Introduit par le ch. I de l’O du 24 sept. 2010 (RO 2010 4573). Nouvelle teneur selon l’annexe ch. 1 de l’O du 11 juin 2021 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 376).
-[^122]: Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^124]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4711).
-[^125]: RS 642.11
-[^126]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4711).
-[^127]: Introduit par le ch. I de l’O du 26 sept. 2008 (RO 2008 4711). Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^128]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^129]: Nouvelle expression selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
-[^130]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^131]: Abrogé par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^132]: Erratum du 16 juin 2020, ne concerne que le texte italien (RO 2020 2185).
-[^133]: Abrogé par le ch. I de l’O du 16 sept. 1996, avec effet au 1er janv. 1997 (RO 1996 2758).
-[^134]: Titre précédemment placé avant l’art. 30 et transposé selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^135]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^115]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 603).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 603).
+[^117]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3337).
+[^118]: Introduit par le ch. I de l’O du 20 sept. 2002 (RO 2002 3337). Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4759).
+[^119]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^120]: RS 831.30
+[^121]: RS 837.2
+[^122]: Introduit par le ch. I de l’O du 24 sept. 2010 (RO 2010 4573). Nouvelle teneur selon l’annexe ch. 1 de l’O du 11 juin 2021 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 376).
+[^123]: Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^125]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4711).
+[^126]: RS 642.11
+[^127]: Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4711).
+[^128]: Introduit par le ch. I de l’O du 26 sept. 2008 (RO 2008 4711). Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^129]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^130]: Nouvelle expression selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
+[^131]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^132]: Abrogé par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^133]: Erratum du 16 juin 2020, ne concerne que le texte italien (RO 2020 2185).
+[^134]: Abrogé par le ch. I de l’O du 16 sept. 1996, avec effet au 1er janv. 1997 (RO 1996 2758).
+[^135]: Titre précédemment placé avant l’art. 30 et transposé selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
 [^136]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^137]: Nouvelle teneur selon le ch. I de l’ACF du 4 juil. 1961, en vigueur depuis le 1er janv. 1962 (RO 1961 505).
-[^138]: Une deuxième phrase a été abrogée par le ch. I 1 de l’O du 11 oct. 1972, avec effet au 1er janv. 1973 (RO 1972 2560).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^140]: Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^142]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6657).
-[^143]: RS 192.12
-[^144]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6657).
-[^145]: Nouvelle teneur du titre selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^146]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^148]: Introduite par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^149]: RS 822.41
-[^150]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^137]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^138]: Nouvelle teneur selon le ch. I de l’ACF du 4 juil. 1961, en vigueur depuis le 1er janv. 1962 (RO 1961 505).
+[^139]: Une deuxième phrase a été abrogée par le ch. I 1 de l’O du 11 oct. 1972, avec effet au 1er janv. 1973 (RO 1972 2560).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^141]: Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^143]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6657).
+[^144]: RS 192.12
+[^145]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6657).
+[^146]: Nouvelle teneur du titre selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^147]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^149]: Introduite par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^150]: RS 822.41
 [^151]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^152]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^152]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
 [^153]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
 [^154]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^155]: RS 281.1
-[^156]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2824).
-[^157]: Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^158]: Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
-[^160]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
-[^161]: Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^162]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^163]: RS 822.41
-[^164]: Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^166]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
-[^167]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^168]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^155]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^156]: RS 281.1
+[^157]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2824).
+[^158]: Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^159]: Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
+[^161]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
+[^162]: Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^164]: RS 822.41
+[^165]: Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^166]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
+[^168]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
 [^169]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^170]: Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^171]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^172]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
-[^173]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
-[^174]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^175]: Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^176]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^177]: RS 822.41
-[^178]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^179]: Introduit par le ch. I 1 de l’O du 20 mars 2020 sur les mesures en lien avec le coronavirus (COVID-19) concernant l’indemnité en cas de réduction de l’horaire de travail et le décompte des cotisations aux assurances sociales, en vigueur du 21 mars au 20 sept. 2020 (RO 2020 875).
-[^180]: Introduit par le ch. I de l’O du 29 avr. 2020, en vigueur depuis le 21 mars 2020 (RO 2020 1407)
-[^181]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^182]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^183]: Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^184]: Abrogé par le ch. I de l’O du 1er mars 2000, avec effet au 1er janv. 2001 (RO 2000 1441).
-[^185]: RS 210
-[^186]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^187]: Abrogés par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^188]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^170]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^171]: Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^172]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^173]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
+[^174]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
+[^175]: Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^176]: Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^177]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^178]: RS 822.41
+[^179]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^180]: Introduit par le ch. I 1 de l’O du 20 mars 2020 sur les mesures en lien avec le coronavirus (COVID-19) concernant l’indemnité en cas de réduction de l’horaire de travail et le décompte des cotisations aux assurances sociales, en vigueur du 21 mars au 20 sept. 2020 (RO 2020 875).
+[^181]: Introduit par le ch. I de l’O du 29 avr. 2020, en vigueur depuis le 21 mars 2020 (RO 2020 1407)
+[^182]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^183]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^184]: Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^185]: Abrogé par le ch. I de l’O du 1er mars 2000, avec effet au 1er janv. 2001 (RO 2000 1441).
+[^186]: RS 210
+[^187]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^188]: Abrogés par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
 [^189]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^190]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^191]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^192]: Introduit par le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
+[^190]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^191]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^192]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
 [^193]: Introduit par le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
-[^194]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^195]: Introduit par le ch. I de l’O du 26 sept. 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2162). Anciennement art. 50bis.
-[^196]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^197]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
-[^198]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^194]: Introduit par le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^196]: Introduit par le ch. I de l’O du 26 sept. 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2162). Anciennement art. 50bis.
+[^197]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^198]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
 [^199]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^200]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
-[^201]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^200]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
 [^202]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^203]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
-[^204]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^203]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^204]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
 [^205]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^206]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^207]: Abrogé par le ch. I de l’O du 17 sept. 1997, avec effet au 1er janv. 1998 (RO 1997 2219).
-[^208]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361, 2012 5797).
-[^209]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^210]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^211]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^212]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^213]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^214]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2219).
-[^216]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^217]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^218]: Nouvelle teneur selon le ch. I de l’O du 24 juin 1992, en vigueur depuis le 1er janv. 1992 (RO 1992 1288).
-[^219]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361).
-[^220]: Introduit par l’art. 11 de l’O 82 du 24 juin 1981 sur les adaptations à l’évolution des prix et des salaires dans le régime de l’AVS et de l’AI, en vigueur depuis le 1er janv. 1982 (RO 1981 1014).
-[^221]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^222]: Abrogé par le ch. I de l’ACF du 10 mai 1957 (RO 1957 407). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^223]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
-[^224]: Abrogés par le ch. I de l’O du 18 oct. 2000, avec effet au 1er juin 2002 (RO 2002 1351).
-[^225]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^206]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^207]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^208]: Abrogé par le ch. I de l’O du 17 sept. 1997, avec effet au 1er janv. 1998 (RO 1997 2219).
+[^209]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361, 2012 5797).
+[^210]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^211]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^212]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^213]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^214]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^215]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^216]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2219).
+[^217]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^218]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
+[^219]: Nouvelle teneur selon le ch. I de l’O du 24 juin 1992, en vigueur depuis le 1er janv. 1992 (RO 1992 1288).
+[^220]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361).
+[^221]: Introduit par l’art. 11 de l’O 82 du 24 juin 1981 sur les adaptations à l’évolution des prix et des salaires dans le régime de l’AVS et de l’AI, en vigueur depuis le 1er janv. 1982 (RO 1981 1014).
+[^222]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^223]: Abrogé par le ch. I de l’ACF du 10 mai 1957 (RO 1957 407). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^224]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
+[^225]: Abrogés par le ch. I de l’O du 18 oct. 2000, avec effet au 1er juin 2002 (RO 2002 1351).
 [^226]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
 [^227]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
 [^228]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^229]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^230]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^229]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^230]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
 [^231]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^232]: Introduit par le ch. I de l’O du 25 août 1999 (RO 1999 2681). Abrogé par le ch. I de l’O du 14 mai 2014, avec effet au 1er janv. 2015 (RO 2014 1361).
-[^233]: Introduit par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 1361).
-[^234]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
-[^235]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3835).
-[^236]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^232]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^233]: Introduit par le ch. I de l’O du 25 août 1999 (RO 1999 2681). Abrogé par le ch. I de l’O du 14 mai 2014, avec effet au 1er janv. 2015 (RO 2014 1361).
+[^234]: Introduit par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 1361).
+[^235]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
+[^236]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Abrogé par le ch. I de l’O du 21 mai 2003, avec effet le 1er janv. 2004 (RO 2003 3835).
 [^237]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
 [^238]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^239]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^240]: Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 1830).
-[^241]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^242]: Abrogé par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^243]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^244]: Abrogé par le ch. II 2 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
-[^245]: Anciennement avant art. 56.
-[^246]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^247]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^239]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^240]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^241]: Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 1830).
+[^242]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^243]: Abrogé par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^244]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^245]: Abrogé par le ch. II 2 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
+[^246]: Anciennement avant art. 56.
+[^247]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
 [^248]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^249]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^250]: Abrogée par le ch. I de l’O du 29 juin 1983, avec effet au 1er janv. 1993 (RO 1983 903).
-[^251]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^252]: Abrogées par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^253]: RS 831.20. Abréviation introduite par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^254]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^255]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^256]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 199).
-[^257]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^258]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^259]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^260]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668). Voir aussi la let. c, al. 3 des disp. fin. de cette mod. à la fin du texte.
-[^261]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^262]: Introduit par le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
-[^263]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
-[^264]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
+[^249]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^250]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^251]: Abrogée par le ch. I de l’O du 29 juin 1983, avec effet au 1er janv. 1993 (RO 1983 903).
+[^252]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^253]: Abrogées par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^254]: RS 831.20. Abréviation introduite par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^255]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^256]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 603).
+[^258]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 603).
+[^259]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^260]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^261]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^262]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668). Voir aussi la let. c, al. 3 des disp. fin. de cette mod. à la fin du texte.
+[^263]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^264]: Introduit par le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
 [^265]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
-[^266]: Abrogés par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^267]: Anciennement let. D, puis E. Introduite par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^269]: RS 831.201
-[^270]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3523 6847 ch. II 1).
-[^271]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^272]: Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3523 6847 ch. II 1).
-[^273]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^274]: RS 831.201
-[^275]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6483).
-[^276]: Anciennement let. E, puis F. Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
-[^277]: Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
-[^278]: Anciennement let. F, puis G.
-[^279]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^280]: Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
-[^281]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^282]: RS 831.201
-[^283]: Anciennement al. 1bis. Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 903).
-[^284]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
-[^285]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
-[^286]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^288]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^289]: Abrogée par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^290]: Abrogée par le ch. I de l’ACF du 10 janv. 1969, avec effet au 1er janv. 1969 (RO 1969 135).
-[^291]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^292]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^293]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^294]: Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^295]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^296]: RS 831.201
-[^297]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^266]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
+[^267]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2629).
+[^268]: Abrogés par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^269]: Anciennement let. D, puis E. Introduite par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^270]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^271]: RS 831.201
+[^272]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3523 6847 ch. II 1).
+[^273]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^274]: Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 3523 6847 ch. II 1).
+[^275]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^276]: RS 831.201
+[^277]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6483).
+[^278]: Anciennement let. E, puis F. Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
+[^279]: Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
+[^280]: Anciennement let. F, puis G.
+[^281]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^282]: Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
+[^283]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^284]: RS 831.201
+[^285]: Anciennement al. 1bis. Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le 1er janv. 1984 (RO 1983 903).
+[^286]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
+[^287]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
+[^288]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^289]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^290]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^291]: Abrogée par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^292]: Abrogée par le ch. I de l’ACF du 10 janv. 1969, avec effet au 1er janv. 1969 (RO 1969 135).
+[^293]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^294]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^295]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^296]: Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^297]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
 [^298]: RS 831.201
-[^299]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^300]: Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
-[^301]: Introduit par le ch. I de l’ACF du 10 mai 1957 (RO 1957 407). Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^302]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^303]: Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
-[^304]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^305]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^306]: Introduit par le ch. I de l’O du 7 juil. 1982 (RO 1982 1279). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^307]: Introduit par le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 199).
-[^308]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
-[^309]: Introduit par le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
-[^310]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^311]: Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
-[^312]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^313]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
-[^314]: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361).
-[^315]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^316]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^317]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^318]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^319]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^320]: Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^321]: Abrogé par le ch. I 1 de l’O du 11 oct. 1972, avec effet au 1er janv. 1973 (RO 1972 2560).
-[^322]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^323]: Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^324]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-[^325]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^326]: RS 210
-[^327]: RS 220
-[^328]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^329]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^330]: Nouveau délai selon le ch. I de l’O du 29 juin 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1480).
-[^331]: RS 210
-[^332]: RS 220
-[^333]: Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le 1er janv. 1957 (RO 1957 407).
-[^334]: [RS 6 31. RO 1957 509 art. 22 al. 2]. Voir actuellement l’O du 5 avr. 2006 sur les finances de la Confédération (RS 611.01).
-[^335]: RS 952.0
-[^336]: Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
-[^337]: Nouvelle teneur selon le ch. II de l’ACF du 10 mai 1957, en vigueur depuis le 1er janv. 1957 (RO 1957 407).
-[^338]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^339]: RS 952.0
-[^340]: RS 220
-[^341]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 2042).
-[^342]: Nouvelle teneur selon le ch. II let. B ch. 4 de l’ACF du 23 déc. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 81).
-[^343]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^299]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^300]: RS 831.201
+[^301]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^302]: Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
+[^303]: Introduit par le ch. I de l’ACF du 10 mai 1957 (RO 1957 407). Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^304]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^305]: Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
+[^306]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^307]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^308]: Introduit par le ch. I de l’O du 7 juil. 1982 (RO 1982 1279). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^309]: Introduit par le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 199).
+[^310]: Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
+[^311]: Introduit par le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4573).
+[^312]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^313]: Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
+[^314]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^315]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
+[^316]: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361).
+[^317]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^318]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^319]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^320]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^321]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^322]: Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^323]: Abrogé par le ch. I 1 de l’O du 11 oct. 1972, avec effet au 1er janv. 1973 (RO 1972 2560).
+[^324]: Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^325]: Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^326]: Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+[^327]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^328]: RS 210
+[^329]: RS 220
+[^330]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^331]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^332]: Nouveau délai selon le ch. I de l’O du 29 juin 1988, en vigueur depuis le 1er janv. 1989 (RO 1988 1480).
+[^333]: RS 210
+[^334]: RS 220
+[^335]: Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le 1er janv. 1957 (RO 1957 407).
+[^336]: [RS 6 31. RO 1957 509 art. 22 al. 2]. Voir actuellement l’O du 5 avr. 2006 sur les finances de la Confédération (RS 611.01).
+[^337]: RS 952.0
+[^338]: Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
+[^339]: Nouvelle teneur selon le ch. II de l’ACF du 10 mai 1957, en vigueur depuis le 1er janv. 1957 (RO 1957 407).
+[^340]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^341]: RS 952.0
+[^342]: RS 220
+[^343]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 2042).
 [^344]: Nouvelle teneur selon le ch. II let. B ch. 4 de l’ACF du 23 déc. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 81).
-[^345]: RO 1969 376
-[^346]: Mots biffés par le ch. I de l’O du 29 juin 1983, avec effet au 1er janv. 1993 (RO 1983 903).
-[^347]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^348]: RS 172.021
-[^349]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 2042).
-[^350]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^351]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^352]: Abrogé par le ch. II de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-[^353]: Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avr. 1980 concernant l’adaptation des disp. du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^354]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
-[^355]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^356]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^357]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^358]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2824).
-[^359]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^360]: Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le 1er janv. 1960 (RO 1960 247).
+[^345]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^346]: Nouvelle teneur selon le ch. II let. B ch. 4 de l’ACF du 23 déc. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 81).
+[^347]: RO 1969 376
+[^348]: Mots biffés par le ch. I de l’O du 29 juin 1983, avec effet au 1er janv. 1993 (RO 1983 903).
+[^349]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^350]: RS 172.021
+[^351]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 2042).
+[^352]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^353]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^354]: Abrogé par le ch. II de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+[^355]: Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avr. 1980 concernant l’adaptation des disp. du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
+[^356]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
+[^357]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^358]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^359]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^360]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2824).
 [^361]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^362]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
-[^363]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^364]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2824).
-[^365]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^366]: RS 836.1. Nouvelle dénomination selon le ch. I de l’O du 27 mai 1981, en vigueur depuis le 1er juil.1981 (RO 1981 538).
-[^367]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^368]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^369]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^370]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^371]: Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le 1er janv. 1957 (RO 1957 407). Voir le ch. II, al. 2 des disp. fin. mod. 13 sept. 1995 à la fin du texte.
-[^372]: Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le 1er janv. 1960 (RO 1960 247).
-[^373]: Introduite par le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
-[^374]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^375]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^376]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^377]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^378]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 2042).
-[^379]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
-[^380]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
-[^381]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
-[^382]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
-[^383]: Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
-[^384]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
-[^385]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^386]: Introduit par le ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1279).
-[^387]: RS 172.041.0
-[^388]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
-[^389]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
+[^362]: Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le 1er janv. 1960 (RO 1960 247).
+[^363]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^364]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
+[^365]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^366]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2824).
+[^367]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^368]: RS 836.1. Nouvelle dénomination selon le ch. I de l’O du 27 mai 1981, en vigueur depuis le 1er juil.1981 (RO 1981 538).
+[^369]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^370]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^371]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^372]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^373]: Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le 1er janv. 1957 (RO 1957 407). Voir le ch. II, al. 2 des disp. fin. mod. 13 sept. 1995 à la fin du texte.
+[^374]: Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le 1er janv. 1960 (RO 1960 247).
+[^375]: Introduite par le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
+[^376]: Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^377]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^378]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^379]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^380]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982 (RO 1981 2042).
+[^381]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
+[^382]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
+[^383]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
+[^384]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
+[^385]: Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
+[^386]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
+[^387]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^388]: Introduit par le ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1279).
+[^389]: RS 172.041.0
 [^390]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
 [^391]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
-[^392]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^393]: RS 142.513
-[^394]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
-[^395]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-[^396]: Introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-[^397]: Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
-[^398]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
-[^399]: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 800).
-[^400]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^401]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
-[^402]: Nouvelle teneur selon l’art. 17 ch. 2 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^403]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^404]: Introduits par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Abrogés par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 800).
-[^405]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 20 avr. 2016, en vigueur depuis le 1er juin 2016 (RO 2016 1317).
-[^406]: Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
-[^407]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-[^408]: Abrogé par le ch. I de l’O du 20 avr. 2016, avec effet au 1er juin 2016 (RO 2016 1317).
-[^409]: Abrogé par le ch. I de l’ACF du 19 nov. 1965 (RO 1965 1033). Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
-[^410]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^411]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2758).
-[^412]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^413]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^414]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^415]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^416]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^392]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
+[^393]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
+[^394]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^395]: RS 142.513
+[^396]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
+[^397]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+[^398]: Introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+[^399]: Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
+[^400]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
+[^401]: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 800).
+[^402]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^403]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5271).
+[^404]: Nouvelle teneur selon l’art. 17 ch. 2 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^405]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^406]: Introduits par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Abrogés par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 800).
+[^407]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 20 avr. 2016, en vigueur depuis le 1er juin 2016 (RO 2016 1317).
+[^408]: Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
+[^409]: Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+[^410]: Abrogé par le ch. I de l’O du 20 avr. 2016, avec effet au 1er juin 2016 (RO 2016 1317).
+[^411]: Abrogé par le ch. I de l’ACF du 19 nov. 1965 (RO 1965 1033). Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
+[^412]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^413]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2758).
+[^414]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^415]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^416]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
 [^417]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^418]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 1172).
-[^419]: Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^420]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4519).
-[^421]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigeur depuis le 1er janv. 2012 (RO 2011 4759).
-[^422]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
-[^423]: Introduit par le ch. I de l’O du 7 déc. 1981 (RO 1981 2042). Nouvelle teneur selon le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
-[^424]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^425]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^426]: Introduit par l’annexe ch. 1 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
-[^427]: RS 0.142.112.681
-[^428]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
-[^429]: Abrogé par le ch. I de l’O du 17 juin 1985, avec effet au 1er janv. 1986 (RO 1985 913).
+[^418]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^419]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^420]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 1172).
+[^421]: Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^422]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4519).
+[^423]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigeur depuis le 1er janv. 2012 (RO 2011 4759).
+[^424]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
+[^425]: Introduit par le ch. I de l’O du 7 déc. 1981 (RO 1981 2042). Nouvelle teneur selon le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
+[^426]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^427]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^428]: Introduit par l’annexe ch. 1 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^429]: RS 0.142.112.681
 [^430]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
-[^431]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
-[^432]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^433]: Introduit par le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
-[^434]: RS 642.115.325.1
-[^435]: Intoduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^436]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
-[^437]: Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2579).
-[^438]: Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
-[^439]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5631).
-[^440]: Introduit par le ch. I de l’O du 11 août 1976 (RO 1976 1720). Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
-[^441]: Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1720).
-[^442]: Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^443]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-[^444]: Abrogé par le ch. I de l’O du 11 août 1976, avec effet au 1er janv. 1977 (RO 1976 1720).
-[^445]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4376).
-[^446]: Abrogé par le ch. I de l’O du 13 sept. 1995, avec effet au 1er janv. 1996 (RO 1995 4376).
-[^447]: Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1720).
-[^448]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4376).
-[^449]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
-[^450]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
-[^451]: Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
-[^452]: RS 281.1
-[^453]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5077).
-[^454]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
-[^455]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2110).
-[^456]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
-[^457]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4605).
-[^458]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4605).
-[^459]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
-[^460]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
-[^461]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
-[^462]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
-[^463]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
-[^464]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^465]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^466]: Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 1830).
-[^467]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^468]: RS 221.302
+[^431]: Abrogé par le ch. I de l’O du 17 juin 1985, avec effet au 1er janv. 1986 (RO 1985 913).
+[^432]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
+[^433]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
+[^434]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^435]: Introduit par le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
+[^436]: RS 642.115.325.1
+[^437]: Intoduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^438]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+[^439]: Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2579).
+[^440]: Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
+[^441]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5631).
+[^442]: Introduit par le ch. I de l’O du 11 août 1976 (RO 1976 1720). Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
+[^443]: Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1720).
+[^444]: Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^445]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+[^446]: Abrogé par le ch. I de l’O du 11 août 1976, avec effet au 1er janv. 1977 (RO 1976 1720).
+[^447]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4376).
+[^448]: Abrogé par le ch. I de l’O du 13 sept. 1995, avec effet au 1er janv. 1996 (RO 1995 4376).
+[^449]: Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1720).
+[^450]: Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4376).
+[^451]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
+[^452]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
+[^453]: Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
+[^454]: RS 281.1
+[^455]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5077).
+[^456]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
+[^457]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2110).
+[^458]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
+[^459]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4605).
+[^460]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4605).
+[^461]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
+[^462]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
+[^463]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
+[^464]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
+[^465]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5125).
+[^466]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^467]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^468]: Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 1830).
 [^469]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^470]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^470]: RS 221.302
 [^471]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
-[^472]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
-[^473]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^474]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^475]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^476]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^477]: Abrogée par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 800).
-[^478]: Abrogée par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2905).
-[^479]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^480]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^481]: Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
-[^482]: Introduite par le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
-[^483]: Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-[^484]: Introduite par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4519).
-[^485]: Introduite par l’annexe 2 ch. 2 de l’O du 11 avr. 2018 sur l’enregistrement des maladies oncologiques, en vigueur depuis le 1er juin 2018 (RO 2018 2019).
-[^486]: RS 818.33
-[^487]: Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4519).
-[^488]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er janv. 2017 (RO 2016 4057).
-[^489]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-[^490]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^491]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 445).
-[^492]: Abrogé par le ch. I de l’O du 21 janv. 1987, avec effet au 1er juil. 1987 (RO 1987 445).
-[^493]: Introduit par le ch. I de l’ACF du 3 avr. 1964 (RO 1964 324). Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 445).
-[^494]: Introduit par l’annexe ch. 20 de l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au TF ou au TFA [RO 1993 901]. Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^495]: Nouvelle dénomination selon le ch. II let. a de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^496]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^497]: Dernière phrase abrogée par le ch. I de l’ACF du 15 janv. 1971, avec effet au 1er janv. 1971 (RO 1971 29).
-[^498]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
-[^499]: Abrogés par l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, avec effet au 1er janv. 1985 (RO 1984 543).
-[^500]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^501]: Introduit par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^502]: Nouvelle teneur selon le ch. II 91 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^503]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^504]: Abrogé par le ch. II 91 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^505]: Introduit par le ch. I de l’O du 17 sept. 1997 (RO 1997 2219). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-[^506]: Abrogé par l’annexe ch. 15 de l’O du 30 janv. 1991 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er févr. 1991 (RO 1991 370).
-[^507]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
-[^508]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^509]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^510]: Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
-[^511]: Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
-[^512]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 445). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2905).
-[^513]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2905).
-[^514]: RS 172.041.0
-[^515]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
-[^516]: Abrogé par le ch. I de l’O du 11 août 1976, avec effet au 1er janv. 1977 (RO 1976 1720).
-[^517]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
-[^518]: Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
-[^519]: [RS 7 752; RO 1949 849 art. 1, 1967 1533 ch. I, II, 1969 1137 ch. II, 1972 2720, 1974 1857 annexe ch. 17, 1975 2027, 1977 2117, 1979 1170 ch. VI, 1986 1974 art. 54 ch. 4, 1993 901 annexe ch. 17 3128 art. 22, 1995 5489. RO 1997 2452app. ch. 1]. Voir actuellement la LF du 17 déc. 2010 sur la poste (RS 783.0).
-[^520]: Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2758).
-[^521]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5077).
-[^522]: Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
-[^523]: RS 822.41
-[^524]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-[^525]: Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
-[^526]: RS 281.1
-[^527]: Nouvelle teneur selon le ch. I de l’ACF du 3 avr. 1964, en vigueur depuis le 1er janv. 1964 (RO 1964 324).
-[^528]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-[^529]: Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
-[^530]: Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 5077).
-[^531]: Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
-[^532]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
-[^533]: Abrogés par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4361).
-[^534]: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4361).
-[^535]: Introduit par le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
-[^536]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^537]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^538]: Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin du texte.
-[^539]: RS 616.1
+[^472]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^473]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6329).
+[^474]: Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
+[^475]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^476]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^477]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^478]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^479]: Abrogée par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 800).
+[^480]: Abrogée par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2905).
+[^481]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^482]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^483]: Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
+[^484]: Introduite par le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
+[^485]: Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+[^486]: Introduite par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4519).
+[^487]: Introduite par l’annexe 2 ch. 2 de l’O du 11 avr. 2018 sur l’enregistrement des maladies oncologiques, en vigueur depuis le 1er juin 2018 (RO 2018 2019).
+[^488]: RS 818.33
+[^489]: Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4519).
+[^490]: Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er janv. 2017 (RO 2016 4057).
+[^491]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+[^492]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^493]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 445).
+[^494]: Abrogé par le ch. I de l’O du 21 janv. 1987, avec effet au 1er juil. 1987 (RO 1987 445).
+[^495]: Introduit par le ch. I de l’ACF du 3 avr. 1964 (RO 1964 324). Nouvelle teneur selon le ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 445).
+[^496]: Introduit par l’annexe ch. 20 de l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au TF ou au TFA [RO 1993 901]. Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^497]: Nouvelle dénomination selon le ch. II let. a de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^498]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^499]: Dernière phrase abrogée par le ch. I de l’ACF du 15 janv. 1971, avec effet au 1er janv. 1971 (RO 1971 29).
+[^500]: Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 226).
+[^501]: Abrogés par l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, avec effet au 1er janv. 1985 (RO 1984 543).
+[^502]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^503]: Introduit par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^504]: Nouvelle teneur selon le ch. II 91 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^505]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 603).
+[^506]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^507]: Abrogé par le ch. II 91 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^508]: Introduit par le ch. I de l’O du 17 sept. 1997 (RO 1997 2219). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+[^509]: Abrogé par l’annexe ch. 15 de l’O du 30 janv. 1991 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er févr. 1991 (RO 1991 370).
+[^510]: Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441).
+[^511]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^512]: Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^513]: Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
+[^514]: Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
+[^515]: Introduit par le ch. I de l’O du 21 janv. 1987 (RO 1987 445). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2905).
+[^516]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2905).
+[^517]: RS 172.041.0
+[^518]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
+[^519]: Abrogé par le ch. I de l’O du 11 août 1976, avec effet au 1er janv. 1977 (RO 1976 1720).
+[^520]: Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 1033).
+[^521]: Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
+[^522]: [RS 7 752; RO 1949 849 art. 1, 1967 1533 ch. I, II, 1969 1137 ch. II, 1972 2720, 1974 1857 annexe ch. 17, 1975 2027, 1977 2117, 1979 1170 ch. VI, 1986 1974 art. 54 ch. 4, 1993 901 annexe ch. 17 3128 art. 22, 1995 5489. RO 1997 2452app. ch. 1]. Voir actuellement la LF du 17 déc. 2010 sur la poste (RS 783.0).
+[^523]: Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2758).
+[^524]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5077).
+[^525]: Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 373).
+[^526]: RS 822.41
+[^527]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+[^528]: Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5183).
+[^529]: RS 281.1
+[^530]: Nouvelle teneur selon le ch. I de l’ACF du 3 avr. 1964, en vigueur depuis le 1er janv. 1964 (RO 1964 324).
+[^531]: Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+[^532]: Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951 (RO 1951 396).
+[^533]: Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 5077).
+[^534]: Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 913).
+[^535]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
+[^536]: Abrogés par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4361).
+[^537]: Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4361).
+[^538]: Introduit par le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
+[^539]: Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
 [^540]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^541]: RS 831.201
-[^542]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^541]: Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin du texte.
+[^542]: RS 616.1
 [^543]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^544]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^545]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^546]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^544]: RS 831.201
+[^545]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^546]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^547]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^548]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594). Anciennement chap. IX.
-[^549]: Anciennement art. 222.
-[^550]: RO 1985 913. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^551]: RO 1995 4376. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^552]: RO 1996 668
-[^553]: Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^554]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
-[^555]: RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^556]: RO 1998 1499
-[^557]: RO 1999 3044. Abrogée par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
-[^558]: RO 2000 1441. Abrogées par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
-[^559]: RO 2007 5125
-[^560]: RO 2007 5271
-[^561]: RS 831.20
-[^562]: [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]
-[^563]: RS 834.1
-[^564]: RS 836.1
-[^565]: RS 837.0
-[^566]: RO 2007 5823
-[^567]: RO 2010 4573
-[^568]: RO 2012 6329
-[^569]: RS 642.115.325.1
+[^548]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^549]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^550]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^551]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594). Anciennement chap. IX.
+[^552]: Anciennement art. 222.
+[^553]: RO 1985 913. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^554]: RO 1995 4376. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^555]: RO 1996 668
+[^556]: Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^557]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
+[^558]: RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^559]: RO 1998 1499
+[^560]: RO 1999 3044. Abrogée par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+[^561]: RO 2000 1441. Abrogées par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+[^562]: RO 2007 5125
+[^563]: RO 2007 5271
+[^564]: RS 831.20
+[^565]: [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]
+[^566]: RS 834.1
+[^567]: RS 836.1
+[^568]: RS 837.0
+[^569]: RO 2007 5823
+[^570]: RO 2010 4573
+[^571]: RO 2012 6329
+[^572]: RS 642.115.325.1
