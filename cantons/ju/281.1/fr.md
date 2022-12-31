@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "281.1"
 title: "Loi portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2015-12-08"
-source: "https://www.lexfind.ch/tolv/48477/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9139"
 format: "pdf"
 ---
@@ -104,7 +104,9 @@ procédure administrative2).
 
 l'Autorité cantonale de surveillance, également lorsqu'elle agit comme
 juge supérieur du concordat, le Tribunal fédéral est seul compétent.
-4 L'Etat possède contre l'auteur du dommage une action récursoire de
+4 L'Etat possède contre l'auteur du dommage une action récursoire
+
+de
 
 droit administratif3).
 Prescription
@@ -307,8 +309,21 @@ Enchères
 
 Art. 3015) Le préposé procède à l'enchère avec le concours d'un employé
 de l'office.
-SECTION 6 : Dispositions finales
+SECTION 6 : Dispositions diverses et finales18)
 
+Accès en ligne
+
+Art. 30a19) 1 L'office des poursuites et faillites a accès en ligne aux
+données suivantes, y compris celles sensibles, dans la mesure où elles
+lui sont nécessaires à l'accomplissement de ses tâches légales :
+a) les déclarations d'impôt et décisions de taxation fiscale rendues par
+les autorités fiscales;
+b) les éléments figurant dans les budgets mensuels en matière d'aide
+sociale matérielle.
+2
+
+Les accès précités font l'objet d'un enregistrement qui est conservé
+durant six mois.
 Modification du
 droit en vigueur
 
@@ -324,6 +339,11 @@ Article 119, alinéa 1
 …7)
 Article 318, chiffres 6, 14 et 15
 …7)
+
+6
+
+281.1
+
 Article 346, alinéa 2
 …7)
 Article 346a
@@ -334,11 +354,6 @@ Article 363, alinéa 1
 …7)
 Article 365
 …7)
-
-6
-
-281.1
-
 Abrogation
 
 Art. 32 La loi du 9 novembre 1978 portant introduction dans le canton du
@@ -362,17 +377,25 @@ Le vice-chancelier : Jean-Claude
 Montavon
 
 1)
+2)
 
 RS 281.1
 RSJU 175.1
-3) Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
+
+7
+
+281.1
+
+3)
+
+Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
 et employés de la République et Canton du Jura (RSJU 173.11)
 4) Décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires
 et employés de la République et Canton du Jura (RSJU 173.411)
 5) Art. 361 et 362 du Code des obligations (RS 220)
 6) RSJU 271.1
 7) Texte inséré dans ledit Code
-8) Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1 er
+8) Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er
 septembre 2009
 9) Abrogé par le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1 er septembre 2009
 10) Nouvelle dénomination selon la loi d'organisation judiciaire du 23 février 2000 (RSJU
@@ -384,16 +407,9 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 12) Nouvelle teneur selon l'article 17, chiffre 4, de la loi d'introduction du Code de
 procédure civile suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier
 2011
-2)
-
-7
-
-281.1
-
 13) RSJU 182.34
 14) RSJU 182.35
 15) Nouvelle teneur selon le ch. XX de la loi du 1er octobre 2014 portant modification des
-
 actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 16) Abrogé par le ch. XX de la loi du 1er octobre 2014 portant modification des actes
@@ -402,5 +418,8 @@ l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 17) Nouvelle teneur selon le ch. I de la loi du 30 septembre 2015 portant suppression du
 statut de magistrat accordé aux préposés des Offices des poursuites et faillites, en
 vigueur depuis le 8 décembre 2015
+18) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+1er janvier 2023
+19) Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
 
 8
