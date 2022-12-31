@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB)"
 short: "LTB"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle tasse di bollo
 
 (LTB)
 
-del 27 giugno 1973 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 27 giugno 1973 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -40,7 +40,7 @@ La Confederazione riscuote tasse di bollo su:
   - 2. quote sociali di società a garanzia limitata e di società cooperative,
   - 2<sup>bis</sup>.[^5] buoni di partecipazione e buoni di partecipazione di banche cooperative,
   - 3. buoni di godimento;
-  - [tab] 4. e 5.[^6] ...
+  - [tab] 4. e 5.[^6] …
 - b.[^7]
   la negoziazione dei seguenti titoli svizzeri e esteri:
   - 1. obbligazioni,
@@ -54,7 +54,7 @@ La Confederazione riscuote tasse di bollo su:
 
 <sup>2</sup> Se non vengono emessi o consegnati titoli per gli atti giuridici di cui al capoverso 1, i libri di commercio o gli altri documenti che servono ad accertarli tengono luogo dei titoli.
 
-## II. ...
+## II. …
 
 ###### Art. 2[^11]
 
@@ -62,7 +62,7 @@ La Confederazione riscuote tasse di bollo su:
 
 ###### Art. 3
 
-<sup>1</sup> I documenti che la presente legge assoggetta a una tassa di bollo o dichiara esenti non possono essere gravati dai Cantoni con contribuzioni o tasse di registro dello stesso genere. Il Tribunale federale giudica come istanza unica le contestazioni derivanti dalla presente disposizione (art. 116 LF del 16 dic. 1943[^12] sull’organiz-zazione giudiziaria, OG).
+<sup>1</sup> I documenti che la presente legge assoggetta a una tassa di bollo o dichiara esenti non possono essere gravati dai Cantoni con contribuzioni o tasse di registro dello stesso genere. Il Tribunale federale giudica come istanza unica le contestazioni derivanti dalla presente disposizione (art. 116 LF del 16 dic. 1943[^12] sull’organizzazione giudiziaria, OG).
 
 <sup>2</sup> I documenti esenti comprendono anche i documenti in uso per il trasporto di bagagli, animali e merci da parte delle Ferrovie federali svizzere e delle imprese di trasporto titolari di una concessione rilasciata dalla Confederazione.[^13]
 
@@ -104,7 +104,7 @@ Soggiacciono alla tassa:
   - – buoni di godimento di società svizzere. Si considerano buoni di godimento i documenti attestanti il diritto di partecipare ad una quota dell’utile netto o del ricavo di liquidazione,
   - –[^21] buoni di partecipazione di società o imprese commerciali svizzere di diritto pubblico,
   - –[^22] buoni di partecipazione di banche cooperative;
-- b.[^23] ...
+- b.[^23] …
 
 <sup>2</sup>
 
@@ -112,7 +112,7 @@ Alla costituzione di diritti di partecipazione giusta il capoverso 1 lettera a s
 
 - a. i versamenti suppletivi che i soci fanno alla società, senza una corrispondente controprestazione e senza aumento del capitale sociale iscritto nel registro di commercio o dell’ammontare versato sulle quote sociali della società cooperativa;
 - b.[^24] il trasferimento della maggioranza delle azioni e, ove trattasi di società a garanzia limitata e di società cooperative, delle quote sociali di una società svizzera economicamente liquidata o i cui attivi sono stati convertiti in mezzi liquidi;
-- c.[^25] ...
+- c.[^25] …
 
 ###### Art. 5a[^26]
 
@@ -131,8 +131,8 @@ Non soggiacciono alla tassa:
 - b.[^28] la costituzione o l’aumento del valore nominale di diritti di partecipazione a società cooperative, nella misura in cui le prestazioni dei soci ai sensi dell’articolo 5 non superino complessivamente un milione di franchi;
 - c.[^29] i diritti di partecipazione a imprese di trasporto costituiti o aumentati in favore dei poteri pubblici in ragione dei loro contributi d’investimento;
 - d. i diritti di partecipazione costituiti o aumentati mediante aggi e anticipazioni dei soci, per quanto la società provi di aver pagato la tassa di bollo su dette prestazioni;
-- e.[^30] ...
-- f.[^31] ...
+- e.[^30] …
+- f.[^31] …
 - g.[^32] i diritti di partecipazione costituiti o aumentati mediante l’impiego del capitale di partecipazione o del capitale di partecipazione di una banca cooperativa, se la società o la società cooperativa prova di aver pagato la tassa su tale capitale;
 - h.[^33] i diritti di partecipazione costituiti a titolo oneroso al momento della costituzione o dell’aumento di capitale di una società anonima, di una società in accomandita per azioni o di una società a garanzia limitata, per quanto le prestazioni dei soci non superino complessivamente un milione di franchi;
 - i.[^34] la creazione di quote di investimenti collettivi di capitale ai sensi della LICol[^35];
@@ -141,8 +141,8 @@ Non soggiacciono alla tassa:
   la costituzione di diritti di partecipazione o l’aumento del loro valore nominale, in caso di risanamento aperto, sino a concorrenza del loro importo prima del risanamento, nonché i pagamenti suppletivi dei soci in caso di risanamento tacito nella misura in cui:
   - – le perdite esistenti siano eliminate, e
   - – le prestazioni dei soci non superino complessivamente 10 milioni di franchi;
-- l.[^38] i diritti di partecipazione a banche costituiti o aumentati mediante capitale convertibile secondo l’articolo 13 capoverso 1 della legge dell’8 novembre 1934[^39] sulle banche;
-- m.[^40] i diritti di partecipazione a banche o società di gruppi finanziari per le quali possono essere ordinate misure ai sensi degli articoli 28–32 della legge sulle banche costituiti o aumentati nell’ambito della conversione del capitale di terzi in capitale proprio ai sensi dell’articolo 31 capoverso 3 della legge sulle banche.
+- l.[^38] i diritti di partecipazione a banche o società di gruppi finanziari costituiti o aumentati mediante capitale convertibile secondo l’articolo 13 capoverso 1 o 30*b* capoverso 7 lettera b della legge dell’8 novembre 1934[^39] sulle banche approvato dall’Autorità federale di vigilanza sui mercati finanziari ai fini dell’adempimento di esigenze prudenziali;
+- m.[^40] …
 
 <sup>2</sup> Caduti i presupposti di esenzione, la tassa deve essere pagata su i diritti di partecipazione ancora esistenti.[^41]
 
@@ -156,13 +156,13 @@ Il credito fiscale sorge:
 
 - a.[^42] quanto alle azioni, buoni di partecipazione, quote sociali di società a garanzia limitata e buoni di partecipazione di banche cooperative: con l’iscrizione nel registro di commercio della costituzione o dell’aumento dei diritti di partecipazione;
 - [tab] a.<sup>bis</sup>[^43] quanto ai diritti di partecipazione costituiti nella procedura d’aumento condizionale del capitale: all’atto dell’emissione;
-- b.[^44] ...
+- b.[^44] …
 - c. quanto alle quote sociali di società cooperative: all’atto della costituzione o dell’aumento;
 - d. quanto ai buoni di godimento: all’atto dell’emissione o dell’aumento;
-- e. quanto ai versamenti suppletivi e ai trasferimenti della maggioranza dei diritti di partecipazione: all’atto del versamento o del trasferimento.
-- f.[^45] ...
+- e. quanto ai versamenti suppletivi e ai trasferimenti della maggioranza dei diritti di partecipazione: all’atto del versamento o del trasferimento;
+- f.[^45] quanto ai diritti di partecipazione emessi nell’ambito del margine di variazione del capitale secondo gli articoli 653s segg. del Codice delle obbligazioni , allo scadere della sua validità.
 
-<sup>2</sup> ...[^46]
+<sup>2</sup> …[^46]
 
 ## III. Aliquote e calcolo della tassa
 
@@ -176,7 +176,7 @@ La tassa sui diritti di partecipazione è dell’1 per cento ed è calcolata:[^4
 - b. quanto ai versamenti: sul loro ammontare;
 - c. quanto al trasferimento della maggioranza dei diritti di partecipazione: su la sostanza netta di cui dispone la società, all’atto del trasferimento, ma almeno sul valore nominale di tutti i diritti di partecipazione esistenti.
 
-<sup>2</sup> ...[^49]
+<sup>2</sup> …[^49]
 
 <sup>3</sup> Cose e diritti sono valutati al valore venale all’atto del conferimento.
 
@@ -186,27 +186,29 @@ La tassa sui diritti di partecipazione è dell’1 per cento ed è calcolata:[^4
 
 La tassa è:
 
-- a.[^50] ...
-- b.[^51] ...
-- c.[^52] ...
+- a.[^50] …
+- b.[^51] …
+- c.[^52] …
 - d.[^53] quanto ai buoni di godimento emessi gratuitamente: di 3 franchi per buono di godimento;
 - e.[^54] quanto ai diritti di partecipazione costituiti o aumentati conformemente a decisioni di fusione, scissione o trasformazione di imprese individuali, società commerciali senza personalità giuridica, associazioni, fondazioni o imprese di diritto pubblico, se il soggetto giuridico interessato esisteva da almeno cinque anni: dell’1 per cento del valore nominale, fatta salva l’eccezione di cui all’articolo 6 capoverso 1 lettera h. Il plusvalore è conteggiato a posteriori in quanto i diritti di partecipazione siano alienati nei cinque anni seguenti la ristrutturazione.
 
 <sup>2</sup> I versamenti eseguiti nel corso di un esercizio sul capitale sociale di una società cooperativa soggiacciono alla tassa soltanto nella misura in cui superano i rimborsi di capitale sociale durante lo stesso esercizio.
 
-###### Art. 9a[^55]
+<sup>3</sup> Gli importi versati alla società nell’ambito di un margine di variazione del capitale secondo gli articoli 653*s* segg. del Codice delle obbligazioni[^55] soggiacciono alla tassa soltanto nella misura in cui superano i rimborsi di capitale effettuati nell’ambito del suddetto margine di variazione.[^56]
+
+###### Art. 9a[^57]
 
 ## IV. Obbligo fiscale
 
 ###### Art. 10
 
-<sup>1</sup> Per i diritti di partecipazione l’obbligo fiscale incombe alla società.[^56] In caso di trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b) l’alienante è responsabile solidalmente.
+<sup>1</sup> Per i diritti di partecipazione l’obbligo fiscale incombe alla società.[^58] In caso di trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b) l’alienante è responsabile solidalmente.
 
-<sup>2</sup> ...[^57]
+<sup>2</sup> …[^59]
 
-<sup>3</sup> e <sup>4</sup> ...[^58]
+<sup>3</sup> e <sup>4</sup> …[^60]
 
-<sup>4</sup> Per i certificati concernenti sottopartecipazioni a crediti da mutui nei confronti di debitori svizzeri l’obbligo fiscale incombe alla persona domiciliata in Svizzera che li emette.[^59]
+<sup>4</sup> Per i certificati concernenti sottopartecipazioni a crediti da mutui nei confronti di debitori svizzeri l’obbligo fiscale incombe alla persona domiciliata in Svizzera che li emette.[^61]
 
 ## V. Esigibilità del credito fiscale
 
@@ -214,8 +216,8 @@ La tassa è:
 
 La tassa è esigibile:
 
-- a.[^60] sulle quote in società cooperative: 30 giorni dopo la chiusura dell’esercizio;
-- b.[^61] sui diritti di partecipazione: 30 giorni dopo la fine del trimestre nel corso del quale è sorto il credito fiscale (art. 7);
+- a.[^62] sulle quote in società cooperative: 30 giorni dopo la chiusura dell’esercizio;
+- b.[^63] sui diritti di partecipazione: 30 giorni dopo la fine del trimestre nel corso del quale è sorto il credito fiscale (art. 7);
 - c. in tutti gli altri casi: 30 giorni dopo che è sorto il credito fiscale (art. 7).
 
 ## VI. Dilazione e condono del credito fiscale
@@ -230,7 +232,7 @@ Se, in occasione del risanamento aperto o tacito di società anonima, società i
 
 ###### Art. 13 Norma
 
-<sup>1</sup> La tassa ha per oggetto il trasferimento a titolo oneroso della proprietà dei documenti di cui al capoverso 2, sempreché uno dei contraenti o dei mediatori sia un negoziatore di titoli secondo il capoverso 3.[^62]
+<sup>1</sup> La tassa ha per oggetto il trasferimento a titolo oneroso della proprietà dei documenti di cui al capoverso 2, sempreché uno dei contraenti o dei mediatori sia un negoziatore di titoli secondo il capoverso 3.[^64]
 
 <sup>2</sup>
 
@@ -239,31 +241,31 @@ Sono documenti imponibili:
 - a.
   i titoli seguenti emessi da persona domiciliata in Svizzera:
   - 1. obbligazioni (art. 4 cpv. 3 e 4),
-  - 2.[^63] le azioni, le quote sociali di società a garanzia limitata, le quote sociali e i buoni di partecipazione di società cooperative, i buoni di partecipazione, i buoni di godimento,
-  - 3.[^64] quote di investimenti collettivi di capitale ai sensi della LICol[^65];
+  - 2.[^65] le azioni, le quote sociali di società a garanzia limitata, le quote sociali e i buoni di partecipazione di società cooperative, i buoni di partecipazione, i buoni di godimento,
+  - 3.[^66] quote di investimenti collettivi di capitale ai sensi della LICol[^67];
 - b. i titoli emessi da persona domiciliata all’estero, equiparabili nella loro funzione economica a quelli di cui alla lettera a. Il Consiglio federale deve esentare dalla tassa l’emissione di titoli esteri ove l’evoluzione monetaria o del mercato dei capitali lo esiga;
-- c. i certificati concernenti sottopartecipazioni a titoli del genere indicato alle lettere a e b.[^66]
+- c. i certificati concernenti sottopartecipazioni a titoli del genere indicato alle lettere a e b.[^68]
 
 <sup>3</sup>
 
 Sono negoziatori di titoli:
 
-- a.[^67] le banche e le società finanziarie affini alle banche ai sensi della legge dell’8 novembre 1934[^68] sulle banche, la Banca nazionale svizzera, nonché le controparti centrali ai sensi della legge del 19 giugno 2015[^69] sull’infrastruttura finanziaria;
+- a.[^69] le banche e le società finanziarie affini alle banche ai sensi della legge dell’8 novembre 1934[^70] sulle banche, la Banca nazionale svizzera, nonché le controparti centrali ai sensi della legge del 19 giugno 2015[^71] sull’infrastruttura finanziaria;
 - b.
   le persone fisiche e giuridiche e le società di persone svizzere, gli stabilimenti e succursali svizzeri di imprese straniere che non rientrano nella definizione della lettera a e la cui attività consiste esclusivamente o essenzialmente:
   - 1. nell’esercizio del commercio di documenti imponibili per il conto di terzi (negoziatori), oppure
   - 2. nella mediazione della compravendita di documenti imponibili come consulenti in investimenti o gerenti di patrimoni (mediatori);
-- c.[^70] ...
-- d.[^71] le società anonime, società in accomandita per azioni, società a garanzia limitata e società cooperative svizzere nonché gli istituti svizzeri di previdenza professionale e di previdenza vincolata che non rientrano nella definizione delle lettere a e b e i cui attivi, secondo l’ultimo bilancio, sono composti per oltre 10 milioni di franchi da documenti imponibili giusta il capoverso 2;
-- e.[^72] ...
-- f.[^73] la Confederazione, i Cantoni e i Comuni con i propri stabilimenti sempreché nei loro conti espongano documenti imponibili giusta il capoverso 2 per oltre 10 milioni di franchi, nonché gli istituti svizzeri delle assicurazioni sociali.[^74]
+- c.[^72] …
+- d.[^73] le società anonime, società in accomandita per azioni, società a garanzia limitata e società cooperative svizzere nonché gli istituti svizzeri di previdenza professionale e di previdenza vincolata che non rientrano nella definizione delle lettere a e b e i cui attivi, secondo l’ultimo bilancio, sono composti per oltre 10 milioni di franchi da documenti imponibili giusta il capoverso 2;
+- e.[^74] …
+- f.[^75] la Confederazione, i Cantoni e i Comuni con i propri stabilimenti sempreché nei loro conti espongano documenti imponibili giusta il capoverso 2 per oltre 10 milioni di franchi, nonché gli istituti svizzeri delle assicurazioni sociali.[^76]
 - [tab] <sup>4</sup> Sono considerati istituti svizzeri di previdenza professionale e di previdenza vincolata ai sensi del capoverso 3 lettera d:
-- a. gli istituti di cui all’articolo 48 della legge federale del 25 giugno 1982[^75] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e all’articolo 331 del Codice delle obbligazioni[^76], il fondo di garanzia nonché l’istituto collettore di cui agli articoli 56 e 60 LPP;
-- b. le fondazioni di libero passaggio di cui agli articoli 10 capoverso 3 e 19 dell’ordinanza del 3 ottobre 1994[^77] sul libero passaggio;
-- c. gli istituti che concludono assicurazioni e convenzioni di previdenza vincolata ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza del 13 novembre 1985[^78] sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute;
-- d. le fondazioni d’investimento che si occupano dell’investimento e della gestione dei fondi degli istituti di previdenza di cui alle lettere a–c e che sono soggette alla sorveglianza della Confederazione o dei Cantoni.[^79]
+- a. gli istituti di cui all’articolo 48 della legge federale del 25 giugno 1982[^77] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e all’articolo 331 del Codice delle obbligazioni[^78], il fondo di garanzia nonché l’istituto collettore di cui agli articoli 56 e 60 LPP;
+- b. le fondazioni di libero passaggio di cui agli articoli 10 capoverso 3 e 19 dell’ordinanza del 3 ottobre 1994[^79] sul libero passaggio;
+- c. gli istituti che concludono assicurazioni e convenzioni di previdenza vincolata ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza del 13 novembre 1985[^80] sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute;
+- d. le fondazioni d’investimento che si occupano dell’investimento e della gestione dei fondi degli istituti di previdenza di cui alle lettere a–c e che sono soggette alla sorveglianza della Confederazione o dei Cantoni.[^81]
 
-<sup>5</sup> Sono considerati istituti svizzeri delle assicurazioni sociali ai sensi del capoverso 3 lettera f il fondo di compensazione dell’assicurazione per la vecchiaia e i superstiti nonché il fondo dell’assicurazione contro la disoccupazione.[^80]
+<sup>5</sup> Sono considerati istituti svizzeri delle assicurazioni sociali ai sensi del capoverso 3 lettera f il fondo di compensazione dell’assicurazione per la vecchiaia e i superstiti nonché il fondo dell’assicurazione contro la disoccupazione.[^82]
 
 ###### Art. 14 Eccezioni
 
@@ -271,20 +273,20 @@ Sono negoziatori di titoli:
 
 Non soggiacciono alla tassa:
 
-- a.[^81] l’emissione di azioni, quote sociali di società a garanzia limitata e di società cooperative, buoni di partecipazione di banche cooperative, buoni di partecipazione, buoni di godimento, quote di investimenti collettivi di capitale ai sensi della LICol[^82], obbligazioni e titoli del mercato monetario svizzeri, comprese l’assunzione definitiva di titoli da parte di una banca o di una società di partecipazione e l’assegnazione di titoli in occasione di un’emissione successiva;
-- b.[^83] il conferimento di documenti che servono a liberare azioni, quote sociali di società a garanzia limitata e di società cooperative, buoni di partecipazione di banche cooperative, buoni di partecipazione e quote di investimenti collettivi di capitale ai sensi della LICol svizzeri o esteri;
-- c.[^84] ...
+- a.[^83] l’emissione di azioni, quote sociali di società a garanzia limitata e di società cooperative, buoni di partecipazione di banche cooperative, buoni di partecipazione, buoni di godimento, quote di investimenti collettivi di capitale ai sensi della LICol[^84], obbligazioni e titoli del mercato monetario svizzeri, comprese l’assunzione definitiva di titoli da parte di una banca o di una società di partecipazione e l’assegnazione di titoli in occasione di un’emissione successiva;
+- b.[^85] il conferimento di documenti che servono a liberare azioni, quote sociali di società a garanzia limitata e di società cooperative, buoni di partecipazione di banche cooperative, buoni di partecipazione e quote di investimenti collettivi di capitale ai sensi della LICol svizzeri o esteri;
+- c.[^86] …
 - d. il commercio di diritti d’opzione;
 - e. la restituzione di documenti per la loro estinzione;
-- f.[^85] l’emissione di obbligazioni di debitori stranieri in valuta estera (euro-obbligazioni), nonché di diritti di partecipazione a società straniere. Si considerano euro-obbligazioni esclusivamente i titoli i cui versamenti di interessi e il cui rimborso di capitale vengono effettuati in valuta estera;
-- g.[^86] il commercio di titoli del mercato monetario svizzeri ed esteri;
-- h.[^87] la mediazione o la compera e la vendita di obbligazioni straniere, se il compratore o il venditore è parte contraente straniera;
-- i.[^88] il trasferimento di documenti imponibili, connesso a una ristrutturazione, segnatamente a una fusione, scissione o trasformazione, effettuato dall’impresa assunta od oggetto della scissione o della trasformazione all’impresa assuntrice o trasformata;
-- j.[^89] l’acquisto o l’alienazione di documenti imponibili nell’ambito di ristrutturazioni secondo gli articoli 61 capoverso 3 e 64 capoverso 1<sup>bis</sup> della legge federale del 14 dicembre 1990[^90] sull’imposta federale diretta, nonché nel caso in cui partecipazioni di almeno il 20 per cento al capitale azionario o sociale di altre società vengano trasferite a una società svizzera o estera del gruppo.
+- f.[^87] l’emissione di obbligazioni di debitori stranieri in valuta estera (euro-obbligazioni), nonché di diritti di partecipazione a società straniere. Si considerano euro-obbligazioni esclusivamente i titoli i cui versamenti di interessi e il cui rimborso di capitale vengono effettuati in valuta estera;
+- g.[^88] il commercio di titoli del mercato monetario svizzeri ed esteri;
+- h.[^89] la mediazione o la compera e la vendita di obbligazioni straniere, se il compratore o il venditore è parte contraente straniera;
+- i.[^90] il trasferimento di documenti imponibili, connesso a una ristrutturazione, segnatamente a una fusione, scissione o trasformazione, effettuato dall’impresa assunta od oggetto della scissione o della trasformazione all’impresa assuntrice o trasformata;
+- j.[^91] l’acquisto o l’alienazione di documenti imponibili nell’ambito di ristrutturazioni secondo gli articoli 61 capoverso 3 e 64 capoverso 1<sup>bis</sup> della legge federale del 14 dicembre 1990[^92] sull’imposta federale diretta, nonché nel caso in cui partecipazioni di almeno il 20 per cento al capitale azionario o sociale di altre società vengano trasferite a una società svizzera o estera del gruppo.
 
-<sup>2</sup> ...[^91]
+<sup>2</sup> …[^93]
 
-<sup>3</sup> Il negoziatore professionale di titoli giusta l’articolo 13 capoverso 3 lettere a e b numero 1 è esentato dalla quota di tassa che lo concerne quando aliena titoli facenti parte del suo stock commerciale o ne acquista per aumentarlo. Si considera stock commerciale lo stock di documenti imponibili che risulta dall’attività commerciale del negoziatore professionale, non però le partecipazioni e gli stock aventi il carattere di investimento.[^92]
+<sup>3</sup> Il negoziatore professionale di titoli giusta l’articolo 13 capoverso 3 lettere a e b numero 1 è esentato dalla quota di tassa che lo concerne quando aliena titoli facenti parte del suo stock commerciale o ne acquista per aumentarlo. Si considera stock commerciale lo stock di documenti imponibili che risulta dall’attività commerciale del negoziatore professionale, non però le partecipazioni e gli stock aventi il carattere di investimento.[^94]
 
 ## II. Nascita del credito fiscale
 
@@ -296,14 +298,14 @@ Non soggiacciono alla tassa:
 
 ## III. Aliquote e calcolo della tassa
 
-###### Art. 16 Norma[^93]
+###### Art. 16 Norma[^95]
 
 <sup>1</sup>
 
 La tassa è calcolata sul controvalore ed è:
 
-- a. dell’1,5 per mille[^94] per i documenti emessi da persone domiciliate in Svizzera;
-- b. del 3 per mille[^95] per i documenti emessi da persone domiciliate all’estero.
+- a. dell’1,5 per mille[^96] per i documenti emessi da persone domiciliate in Svizzera;
+- b. del 3 per mille[^97] per i documenti emessi da persone domiciliate all’estero.
 
 <sup>2</sup> Se il controvalore non è costituito da una somma in denaro è determinante il valore venale della controprestazione concordata.
 
@@ -318,7 +320,7 @@ La tassa è calcolata sul controvalore ed è:
 Egli deve la metà della tassa:
 
 - a. se è mediatore, per ogni contraente che non prova di essere registrato come negoziatore di titoli o investitore esentato;
-- b. se è contraente, per se stesso e per la controparte che non prova di essere registrata come negoziatore di titoli o investitore esentato.[^96]
+- b. se è contraente, per se stesso e per la controparte che non prova di essere registrata come negoziatore di titoli o investitore esentato.[^98]
 
 <sup>3</sup>
 
@@ -328,17 +330,17 @@ Il negoziatore di titoli è considerato quale mediatore:
 - b. se si limita a segnalare alle parti la possibilità di concludere un negozio;
 - c. se aliena i documenti il giorno stesso in cui li ha acquistati.
 
-<sup>4</sup> ...[^97]
+<sup>4</sup> …[^99]
 
-###### Art. 17a[^98] Investitori esentati
+###### Art. 17a[^100] Investitori esentati
 
 <sup>1</sup>
 
 Sono considerati investitori esentati ai sensi dell’articolo 17 capoverso 2:
 
 - a. gli Stati esteri e le banche centrali;
-- b.[^99] gli investimenti collettivi di capitale svizzeri ai sensi dell’articolo 7 LICol[^100];
-- c.[^101] gli investimenti collettivi di capitale esteri ai sensi dell’articolo 119 LICol;
+- b.[^101] gli investimenti collettivi di capitale svizzeri ai sensi dell’articolo 7 LICol[^102];
+- c.[^103] gli investimenti collettivi di capitale esteri ai sensi dell’articolo 119 LICol;
 - d. gli istituti esteri delle assicurazioni sociali;
 - e. gli istituti esteri di previdenza professionale;
 - f. le società d’assicurazione sulla vita estere soggette a un disciplinamento estero equivalente alla sorveglianza della Confederazione;
@@ -360,15 +362,15 @@ Sono considerati istituti esteri di previdenza professionale gli istituti:
 
 <sup>2</sup> Il negoziatore di titoli che, in qualità di sottopartecipante, acquista documenti da un altro negoziatore e li ricolloca durante l’emissione è esonerato dalla parte di tassa che lo concerne.
 
-<sup>3</sup> Il negoziatore di titoli è inoltre considerato parte contraente se emette certificati concernenti la sottopartecipazione a crediti da mutui.[^102]
+<sup>3</sup> Il negoziatore di titoli è inoltre considerato parte contraente se emette certificati concernenti la sottopartecipazione a crediti da mutui.[^104]
 
-###### Art. 19[^103] Negozi conclusi con banche o agenti di borsa stranieri
+###### Art. 19[^105] Negozi conclusi con banche o agenti di borsa stranieri
 
-<sup>1</sup> Se al momento della conclusione di un negozio una delle parti contraenti è una banca straniera o un agente di borsa straniero o una controparte centrale ai sensi della legge del 19 giugno 2015[^104] sull’infrastruttura finanziaria, la mezza tassa dovuta da detta parte contraente decade.[^105] Lo stesso vale per i titoli ripresi o forniti da una borsa che agisce in qualità di controparte nell’ambito dell’esercizio di prodotti derivati standardizzati.
+<sup>1</sup> Se al momento della conclusione di un negozio una delle parti contraenti è una banca straniera o un agente di borsa straniero o una controparte centrale ai sensi della legge del 19 giugno 2015[^106] sull’infrastruttura finanziaria, la mezza tassa dovuta da detta parte contraente decade.[^107] Lo stesso vale per i titoli ripresi o forniti da una borsa che agisce in qualità di controparte nell’ambito dell’esercizio di prodotti derivati standardizzati.
 
-<sup>2</sup> ...[^106]
+<sup>2</sup> …[^108]
 
-###### Art. 19a[^107] Organizzazioni interposte ai fini della garanzia dell’imposta
+###### Art. 19a[^109] Organizzazioni interposte ai fini della garanzia dell’imposta
 
 Chi nello Stato di domicilio di una persona fisica è soggetto a un obbligo statale di autorizzazione o controllo e adempie esclusivamente gli obblighi di notifica e fiscali per i valori patrimoniali che tale persona detiene in Svizzera è esentato dalla tassa di negoziazione per le operazioni relative a questi valori patrimoniali.
 
@@ -393,9 +395,9 @@ La tassa ha per oggetto i pagamenti di premi per assicurazioni:
 
 Non soggiacciono alla tassa i pagamenti di premi per l’assicurazione:
 
-- a.[^108] sulla vita, non riscattabile o riscattabile con pagamento periodico dei premi; il Consiglio federale stabilisce per ordinanza le necessarie delimitazioni;
-- [tab] a<sup>bis</sup>[^109] sulla vita, nella misura in cui tale assicurazione serve alla previdenza professionale ai sensi della LPP[^110];
-- [tab] a<sup>ter</sup>[^111] sulla vita, conclusa da uno stipulante domiciliato all’estero.
+- a.[^110] sulla vita, non riscattabile o riscattabile con pagamento periodico dei premi; il Consiglio federale stabilisce per ordinanza le necessarie delimitazioni;
+- [tab] a<sup>bis</sup>[^111] sulla vita, nella misura in cui tale assicurazione serve alla previdenza professionale ai sensi della LPP[^112];
+- [tab] a<sup>ter</sup>[^113] sulla vita, conclusa da uno stipulante domiciliato all’estero.
 - b. contro le malattie e l’invalidità;
 - c. contro gli infortuni;
 - d. di merci trasportate;
@@ -404,7 +406,7 @@ Non soggiacciono alla tassa i pagamenti di premi per l’assicurazione:
 - g. contro i danni della grandine;
 - h. del bestiame;
 - i. di rischi già assicurati (riassicurazione);
-- k. di aeromobili e di navi definiti nell’ordinanza[^112], adibiti essenzialmente all’estero al trasporto professionale di persone e cose (assicurazione casco);
+- k. di aeromobili e di navi definiti nell’ordinanza[^114], adibiti essenzialmente all’estero al trasporto professionale di persone e cose (assicurazione casco);
 - l. contro l’incendio, il furto, la rottura vetri, i danni dalle acque, per il credito, le macchine e i gioielli, se il contribuente dimostra che la cosa assicurata si trova all’estero.
 
 ## II. Nascita del credito fiscale
@@ -417,7 +419,7 @@ Il credito fiscale sorge al momento del pagamento del premio.
 
 ###### Art. 24
 
-<sup>1</sup> La tassa è calcolata sul premio netto a contanti ed è del 5 per cento; per l’assicurazione sulla vita essa è del 2,5 per cento.[^113]
+<sup>1</sup> La tassa è calcolata sul premio netto a contanti ed è del 5 per cento; per l’assicurazione sulla vita essa è del 2,5 per cento.[^115]
 
 <sup>2</sup> Nella loro contabilità, i contribuenti devono indicare separatamente per ogni ramo assicurativo, i premi di assicurazione imponibili e quelli esenti dall’imposta.
 
@@ -451,7 +453,7 @@ La tassa è esigibile 30 giorni dopo la fine del trimestre nel corso del quale �
 
 <sup>2</sup> Se le parti non hanno convenuto un corso determinante per la conversione, questa è fatta in base alla media fra i corsi delle divise e delle valute all’ultimo giorno feriale precedente quello in cui è sorto il credito fiscale.
 
-## III.[^114] Interessi di mora[^115]
+## III.[^116] Interessi di mora[^117]
 
 ###### Art. 29
 
@@ -475,7 +477,7 @@ Sulle tasse di bollo non ancora pagate dopo la scadenza dei termini di cui agli 
 
 ### I. Amministrazione federale delle contribuzioni
 
-###### Art. 31[^116]
+###### Art. 31[^118]
 
 L’Amministrazione federale delle contribuzioni (AFC) emana tutte le istruzioni e prende tutte le decisioni in materia di riscossione della tassa di bollo che non sono espressamente riservate ad altra autorità.
 
@@ -483,15 +485,15 @@ L’Amministrazione federale delle contribuzioni (AFC) emana tutte le istruzioni
 
 ###### Art. 32
 
-<sup>1</sup> Le autorità fiscali dei Cantoni, distretti, circoli, Comuni e l’AFC[^117] si prestano reciproca assistenza nello svolgimento dei loro compiti; esse devono farsi le notificazioni opportune, comunicarsi le informazioni necessarie e concedersi la consultazione degli atti ufficiali, a titolo gratuito.
+<sup>1</sup> Le autorità fiscali dei Cantoni, distretti, circoli, Comuni e l’AFC[^119] si prestano reciproca assistenza nello svolgimento dei loro compiti; esse devono farsi le notificazioni opportune, comunicarsi le informazioni necessarie e concedersi la consultazione degli atti ufficiali, a titolo gratuito.
 
 <sup>2</sup> Le autorità amministrative della Confederazione e le autorità dei Cantoni, distretti, circoli e Comuni, diverse da quelle menzionate al capoverso 1, hanno l’obbligo di fornire informazioni all’AFC, qualora le informazioni domandate possano essere di qualche momento nell’applicazione della presente legge. Un’informazione può essere ricusata soltanto se vi ostano interessi pubblici importanti, in particolare la sicurezza interna od esterna della Confederazione o dei Cantoni, oppure se l’informazione intralcia in misura notevole lo svolgimento dei compiti dell’autorità sollecitata. Il segreto postale, telefonico o telegrafico deve essere rispettato.
 
-<sup>3</sup> Le controversie sull’obbligo delle autorità amministrative federali di fornire informazioni sono giudicate dal Consiglio federale; quelle sul medesimo obbligo delle autorità dei Cantoni, distretti, circoli e Comuni sono giudicate dal Tribunale federale, se il Governo cantonale ha respinto la domanda d’informazioni (art. 120 della L del 17 giu. 2005[^118] sul Tribunale federale).[^119]
+<sup>3</sup> Le controversie sull’obbligo delle autorità amministrative federali di fornire informazioni sono giudicate dal Consiglio federale; quelle sul medesimo obbligo delle autorità dei Cantoni, distretti, circoli e Comuni sono giudicate dal Tribunale federale, se il Governo cantonale ha respinto la domanda d’informazioni (art. 120 della L del 17 giu. 2005[^120] sul Tribunale federale).[^121]
 
 <sup>4</sup> Gli organismi cui sono affidati compiti di diritto pubblico sono, nei limiti di questi compiti, tenuti a fornire informazioni come le autorità. Il capoverso 3 è applicabile per analogia.
 
-### IIa.[^120] Trattamento dei dati
+### IIa.[^122] Trattamento dei dati
 
 ###### Art. 32a
 
@@ -516,7 +518,7 @@ L’Amministrazione federale delle contribuzioni (AFC) emana tutte le istruzioni
 Non vi è obbligo di osservare il segreto d’ufficio:
 
 - a. nel caso di assistenza fra le autorità conformemente all’articolo 32 capoverso 1 di denuncia obbligatoria di reati;
-- b. nei confronti degli organi giudiziari o amministrativi autorizzati dal Consiglio federale, in genere, o dal Dipartimento federale delle finanze[^121], in casi particolari, a domandare informazioni ufficiali alle autorità incaricate di applicare la presente legge.
+- b. nei confronti degli organi giudiziari o amministrativi autorizzati dal Consiglio federale, in genere, o dal Dipartimento federale delle finanze[^123], in casi particolari, a domandare informazioni ufficiali alle autorità incaricate di applicare la presente legge.
 
 ## B. Procedura
 
@@ -528,7 +530,7 @@ Non vi è obbligo di osservare il segreto d’ufficio:
 
 <sup>2</sup> Il contribuente, alla scadenza della tassa (art. 11, 20 e 26), è tenuto a presentare all’AFC, senza esservi sollecitato, il rendiconto prescritto, corredato dei documenti giustificativi, e a pagare in pari tempo la tassa.
 
-<sup>3</sup> ...[^122]
+<sup>3</sup> …[^124]
 
 ###### Art. 35 Informazioni del contribuente
 
@@ -541,7 +543,7 @@ Il contribuente deve indicare coscienziosamente all’AFC tutti i fatti che poss
 
 <sup>2</sup> La contestazione dell’obbligo di pagare la tassa non dispensa dall’obbligo di fornire informazioni.
 
-<sup>3</sup> Se l’obbligo di fornire informazioni è contestato, l’AFC prende una decisione.[^123]
+<sup>3</sup> Se l’obbligo di fornire informazioni è contestato, l’AFC prende una decisione.[^125]
 
 ###### Art. 36 Informazioni di terzi
 
@@ -559,7 +561,7 @@ Il contribuente deve indicare coscienziosamente all’AFC tutti i fatti che poss
 
 <sup>4</sup> Se la controversia non può essere composta, l’AFC prende una decisione.
 
-<sup>5</sup> Le constatazioni fatte in occasione di un controllo secondo il capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre 1934[^124] su le banche e le casse di risparmio, o presso la Banca nazionale svizzera oppure presso una centrale d’emissione di obbligazioni fondiarie possono essere utilizzate soltanto per l’applicazione delle tasse di bollo. Il segreto bancario va rispettato.
+<sup>5</sup> Le constatazioni fatte in occasione di un controllo secondo il capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre 1934[^126] su le banche e le casse di risparmio, o presso la Banca nazionale svizzera oppure presso una centrale d’emissione di obbligazioni fondiarie possono essere utilizzate soltanto per l’applicazione delle tasse di bollo. Il segreto bancario va rispettato.
 
 ### II. Decisioni dell’AFC
 
@@ -571,9 +573,9 @@ L’AFC prende tutte le decisioni necessarie per la riscossione della tassa, in 
 - b. in un caso determinato, essa è richiesta di stabilire d’ufficio, a titolo preventivo, l’obbligo fiscale, le basi di calcolo della tassa o la responsabilità solidale;
 - c. il contribuente o la persona responsabile in solido non paga la tassa dovuta secondo il rendiconto.
 
-### III. Reclamo[^125]
+### III. Reclamo[^127]
 
-###### Art. 39 ...[^126]
+###### Art. 39 …[^128]
 
 <sup>1</sup> Le decisioni dell’AFC possono essere impugnate con reclamo nel termine di 30 giorni dalla notificazione.
 
@@ -585,9 +587,9 @@ L’AFC prende tutte le decisioni necessarie per la riscossione della tassa, in 
 
 <sup>5</sup> La decisione su reclamo deve essere motivata e indicare i rimedi giuridici.
 
-###### Art. 39a[^127]
+###### Art. 39a[^129]
 
-###### Art. 40[^128]
+###### Art. 40[^130]
 
 ### IV. Spese
 
@@ -597,7 +599,7 @@ L’AFC prende tutte le decisioni necessarie per la riscossione della tassa, in 
 
 <sup>2</sup> Qualunque sia il risultato della procedura, le spese delle indagini possono essere addossate a chi le abbia cagionate per colpa propria.
 
-### IVa.[^129] Procedure elettroniche
+### IVa.[^131] Procedure elettroniche
 
 ###### Art. 41a
 
@@ -625,33 +627,33 @@ L’AFC può esigere garanzie per le tasse, gli interessi e le spese, anche se n
 - b. il debitore della tassa non ha domicilio in Svizzera o si appresta ad abbandonare il domicilio in Svizzera o prende disposizioni per farsi radiare dal registro di commercio;
 - c. il debitore è in mora con il pagamento della tassa o lo è stato a più riprese.
 
-<sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Se la richiesta di garanzie si fonda sul capoverso 1 lettere a o b, essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^130] sulla esecuzione e sul fallimento. L’opposizione al decreto di sequestro non è ammessa.[^131]
+<sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Se la richiesta di garanzie si fonda sul capoverso 1 lettere a o b, essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^132] sulla esecuzione e sul fallimento. L’opposizione al decreto di sequestro non è ammessa.[^133]
 
-<sup>3</sup> Le richieste di garanzia dell’AFC possono essere impugnate mediante ricorso al Tribunale amministrativo federale.[^132]
+<sup>3</sup> Le richieste di garanzia dell’AFC possono essere impugnate mediante ricorso al Tribunale amministrativo federale.[^134]
 
-<sup>4</sup> Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.[^133]
+<sup>4</sup> Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.[^135]
 
-<sup>5</sup> ...[^134]
+<sup>5</sup> …[^136]
 
 ## C. Revisione e interpretazione delle decisioni
 
 ###### Art. 44
 
-<sup>1</sup> Gli articoli 66 a 69 della legge federale del 20 dicembre 1968[^135] sulla procedura amministrativa sono applicabili per analogia alla revisione e all’interpretazione delle decisioni dell’AFC.
+<sup>1</sup> Gli articoli 66 a 69 della legge federale del 20 dicembre 1968[^137] sulla procedura amministrativa sono applicabili per analogia alla revisione e all’interpretazione delle decisioni dell’AFC.
 
-<sup>2</sup> ...[^136]
+<sup>2</sup> …[^138]
 
 # Capo sesto: Disposizioni penali
 
 ## A. Infrazioni
 
-### I. Sottrazione d’imposta[^137]
+### I. Sottrazione d’imposta[^139]
 
 ###### Art. 45
 
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo, per sé o per un terzo, un profitto fiscale illecito, è, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^138] sul diritto penale amministrativo, punito a titolo di sottrazione d’imposta con la multa fino a 30 000 franchi o fino al triplo della tassa sottratta o del profitto illecito, se tale triplo supera 30 000 franchi.[^139]
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo, per sé o per un terzo, un profitto fiscale illecito, è, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^140] sul diritto penale amministrativo, punito a titolo di sottrazione d’imposta con la multa fino a 30 000 franchi o fino al triplo della tassa sottratta o del profitto illecito, se tale triplo supera 30 000 franchi.[^141]
 
-<sup>2</sup> a <sup>4</sup> ...[^140]
+<sup>2</sup> a <sup>4</sup> …[^142]
 
 ### II. Messa in pericolo della tassa
 
@@ -663,14 +665,14 @@ Chiunque, intenzionalmente o per negligenza, compromette la riscossione legale d
 
 - a. non assolve l’obbligo di annunciarsi come contribuente, di presentare le notifiche, le distinte e i rendiconti, di fornire le informazioni, di presentare i libri di commercio, i registri e i documenti giustificativi;
 - b. fornisce dati falsi o tace fatti rilevanti in una notifica, in una distinta o in rendiconto, in un’istanza di esenzione, di rimborso, di proroga della riscossione o di condono di tasse, o presenta a tale occasione documenti inesatti su fatti rilevanti;
-- c.[^141] fornisce informazioni inesatte come contribuente o terza persona tenuta a dare informazioni;
+- c.[^143] fornisce informazioni inesatte come contribuente o terza persona tenuta a dare informazioni;
 - d. contravviene all’obbligo di tenere regolarmente e di conservate i libri di commercio, i registri e i documenti giustificativi;
 - e. intralcia, impedisce o rende impossibile l’esecuzione normale di una verifica contabile o di altri controlli ufficiali;
 - f. si dichiara, contrariamente alla verità, negoziatore di titoli o omette di revocare la notifica dopo essere stato cancellato dal registro dei negoziatori di titoli
 
-è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 1974[^142] sul diritto penale amministrativo, con la multa fino a 20 000 franchi.[^143]
+è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 1974[^144] sul diritto penale amministrativo, con la multa fino a 20 000 franchi.[^145]
 
-<sup>2</sup> È riservata l’azione penale conformemente all’articolo 285 del Codice penale svizzero[^144], quando trattasi di un’infrazione nel senso del capoverso 1 lettera e.
+<sup>2</sup> È riservata l’azione penale conformemente all’articolo 285 del Codice penale svizzero[^146], quando trattasi di un’infrazione nel senso del capoverso 1 lettera e.
 
 ### III. Inosservanza di prescrizioni d’ordine
 
@@ -686,27 +688,27 @@ chiunque contravviene a una prescrizione della presente legge o di un’ordinanz
 
 ### IV. Disposizioni generali
 
-###### Art. 48 e 49[^145]
+###### Art. 48 e 49[^147]
 
-## B. Rapporto con la legge federale sul diritto penale amministrativo[^146]
+## B. Rapporto con la legge federale sul diritto penale amministrativo[^148]
 
 ###### Art. 50
 
-<sup>1</sup> La legge federale del 22 marzo 1974[^147] sul diritto penale amministrativo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è l’AFC.[^148]
+<sup>1</sup> La legge federale del 22 marzo 1974[^149] sul diritto penale amministrativo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è l’AFC.[^150]
 
-<sup>2</sup> ...[^149]
+<sup>2</sup> …[^151]
 
 # Capo settimo: Disposizioni finali e transitorie
 
 ## I. Computo delle tasse d’emissione pagate
 
-###### Art. 51[^150]
+###### Art. 51[^152]
 
 ## II. Modificazione della legge federale su l’imposta preventiva
 
 ###### Art. 52
 
-...[^151]
+…[^153]
 
 ## III. Abrogazione del diritto anteriore
 
@@ -716,9 +718,9 @@ chiunque contravviene a una prescrizione della presente legge o di un’ordinanz
 
 Con l’entrata in vigore della presente legge sono abrogate:
 
-- a. la legge federale del 4 ottobre 1917[^152] sulle tasse di bollo;
-- b. la legge federale del 15 febbraio 1921[^153] concernente il condono della tassa di bollo e la proroga alla riscossione della tassa;
-- c. la legge federale del 24 giugno 1937[^154] che completa e modifica la legislazione federale sulle tassa di bollo.
+- a. la legge federale del 4 ottobre 1917[^154] sulle tasse di bollo;
+- b. la legge federale del 15 febbraio 1921[^155] concernente il condono della tassa di bollo e la proroga alla riscossione della tassa;
+- c. la legge federale del 24 giugno 1937[^156] che completa e modifica la legislazione federale sulle tassa di bollo.
 
 <sup>2</sup> Le disposizioni abrogate rimangono applicabili, anche dopo l’entrata in vigore della presente legge, ai crediti fiscali, fatti e rapporti giuridici insorti anteriormente.
 
@@ -734,7 +736,7 @@ Il Consiglio federale emana le disposizioni di esecuzione.
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore:[^155] 1° luglio 1974 <br>Art. 21 a 26: 1° gennaio 1975
+Data dell’entrata in vigore:[^157] 1° luglio 1974 <br>Art. 21 a 26: 1° gennaio 1975
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° mar. 2018 (RU 2018 705; FF 2017 1319).
@@ -747,7 +749,7 @@ Data dell’entrata in vigore:[^155] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^9]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^10]: RS 951.31
 [^11]: Abrogato dal n. I della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 1963; FF 1981 III 677).
-[^12]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
+[^12]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 let. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 [^13]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 322; FF 1999 6784).
 [^14]: RS 951.31
 [^15]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
@@ -773,14 +775,14 @@ Data dell’entrata in vigore:[^155] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^35]: RS 951.31
 [^36]: Introdotta dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
 [^37]: Introdotta dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
-[^38]: Introdotta dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario) (RU 2012 811; FF 2011 4211). Nuovo testo giusta il n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
+[^38]: Introdotta dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario) (RU 2012 811; FF 2011 4211). Nuovo testo giusta l’all. n. 4 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^39]: RS 952.0
-[^40]: Introdotta dal n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
+[^40]: Introdotta dal n. II della LF del 18 mar. 2016 (RU 2016 3451; FF 2015 5795). Abrogata dall’all. n. 4 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), con effetto dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^41]: Mod. introdotta dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
 [^42]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^43]: Introdotta dall’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^44]: Abrogata dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, con effetto dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
-[^45]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogata dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^45]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Nuovo testo giusta l’all. n. 6 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
 [^46]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^47]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^48]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
@@ -790,104 +792,106 @@ Data dell’entrata in vigore:[^155] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^52]: Abrogata dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^53]: Nuovo testo giusta l’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^54]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^55]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-[^56]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^57]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^58]: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogati dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-[^59]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^60]: Nuovo testo giusta il n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
-[^61]: Nuovo testo giusta l’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-[^62]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^63]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^64]: Nuovo testo giusta l’all. n.II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-[^65]: RS 951.31
-[^66]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^67]: Nuovo testo giusta il’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^68]: RS 952.0
-[^69]: RS 958.1
-[^70]: Abrogata dal n. I della LF del 18 mar. 2005, con effetto dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^71]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^72]: Introdotta dal n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della tassa di negoziazione (RU 1999 1287; FF 1999 853). Abrogata dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
-[^73]: Introdotta dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^74]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^75]: RS 831.40
-[^76]: RS 220
-[^77]: RS 831.425
-[^78]: RS 831.461.3
-[^79]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^80]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^81]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^82]: RS 951.31
+[^55]: RS 220
+[^56]: Introdotto dall’all. n. 6 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^57]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^58]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^59]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^60]: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogati dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^61]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^62]: Nuovo testo giusta il n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
+[^63]: Nuovo testo giusta l’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^64]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^65]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^66]: Nuovo testo giusta l’all. n.II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^67]: RS 951.31
+[^68]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^69]: Nuovo testo giusta il’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^70]: RS 952.0
+[^71]: RS 958.1
+[^72]: Abrogata dal n. I della LF del 18 mar. 2005, con effetto dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^73]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^74]: Introdotta dal n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della tassa di negoziazione (RU 1999 1287; FF 1999 853). Abrogata dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
+[^75]: Introdotta dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^76]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^77]: RS 831.40
+[^78]: RS 220
+[^79]: RS 831.425
+[^80]: RS 831.461.3
+[^81]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^82]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
 [^83]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^84]: Abrogata dal n. I della LF del 4 ott. 1991, con effetto dal 1 apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^85]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^86]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^87]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^88]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
-[^89]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
-[^90]: RS 642.11
-[^91]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1 apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^92]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^93]: Introdotto dal n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 1978 201; FF 1977 II 1303).
-[^94]: Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 1978 201; FF 1977 II 1303).
-[^95]: Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 1978 201; FF 1977 II 1303).
-[^96]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^97]: Introdotto dal n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della tassa di negoziazione (RU 1999 1287; FF 1999 853). Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
-[^98]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^99]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-[^100]: RS 951.31
+[^84]: RS 951.31
+[^85]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^86]: Abrogata dal n. I della LF del 4 ott. 1991, con effetto dal 1 apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^87]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^88]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^89]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^90]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^91]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^92]: RS 642.11
+[^93]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1 apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^94]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^95]: Introdotto dal n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 1978 201; FF 1977 II 1303).
+[^96]: Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 1978 201; FF 1977 II 1303).
+[^97]: Nuova aliquota giusta il n. I della LF del 7 ott. 1977, in vigore dal 1° apr. 1978 (RU 1978 201; FF 1977 II 1303).
+[^98]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^99]: Introdotto dal n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della tassa di negoziazione (RU 1999 1287; FF 1999 853). Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
+[^100]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
 [^101]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-[^102]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^103]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^104]: RS 958.1
-[^105]: Nuovo testo giusta l’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^106]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
-[^107]: Introdotto dal n. I della LF del 29 set. 2017, in vigore dal 1° mar. 2018 (RU 2018 705; FF 2017 1319).
-[^108]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
-[^109]: Introdotta dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
-[^110]: RS 831.40
-[^111]: Introdotta dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
-[^112]: O del 3 dic. 1973 concernente le tasse di bollo (RS 641.101).
-[^113]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
-[^114]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 4259; FF 1995 I 65).
-[^115]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^116]: Nuovo testo giusta il n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^117]: Nuova espressione giusta il n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215). Di detta mod. é tenuto conto in tutto il presente testo.
-[^118]: RS 173.110
-[^119]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^120]: Introdotto dal n. VI 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^121]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-[^122]: Abrogato dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, con effetto dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
-[^123]: Nuovo testo giusta il n. II 26 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^124]: RS 952.0
-[^125]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^126]: Abrogata dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^127]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^128]: Nuovo testo giusta l’all. n. 26 della LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^129]: Introdotto dal n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^130]: RS 281.1
-[^131]: Nuovo testo giusta l’all. n. 10 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
-[^132]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^133]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^134]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^135]: RS 172.021
-[^136]: Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^137]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^138]: RS 313.0
+[^102]: RS 951.31
+[^103]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^104]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
+[^105]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
+[^106]: RS 958.1
+[^107]: Nuovo testo giusta l’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^108]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
+[^109]: Introdotto dal n. I della LF del 29 set. 2017, in vigore dal 1° mar. 2018 (RU 2018 705; FF 2017 1319).
+[^110]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
+[^111]: Introdotta dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
+[^112]: RS 831.40
+[^113]: Introdotta dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
+[^114]: O del 3 dic. 1973 concernente le tasse di bollo (RS 641.101).
+[^115]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
+[^116]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 4259; FF 1995 I 65).
+[^117]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^118]: Nuovo testo giusta il n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^119]: Nuova espressione giusta il n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215). Di detta mod. é tenuto conto in tutto il presente testo.
+[^120]: RS 173.110
+[^121]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^122]: Introdotto dal n. VI 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
+[^123]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+[^124]: Abrogato dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, con effetto dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
+[^125]: Nuovo testo giusta il n. II 26 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^126]: RS 952.0
+[^127]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^128]: Abrogata dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^129]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^130]: Nuovo testo giusta l’all. n. 26 della LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^131]: Introdotto dal n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^132]: RS 281.1
+[^133]: Nuovo testo giusta l’all. n. 10 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
+[^134]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^135]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^136]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^137]: RS 172.021
+[^138]: Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^139]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^140]: Abrogati dall’all. n. 8 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^140]: RS 313.0
 [^141]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^142]: RS 313.0
-[^143]: Nuovo testo dell’ultimo comma giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^144]: RS 311.0
-[^145]: Abrogati dall’all. n. 8 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^146]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^147]: RS 313.0
+[^142]: Abrogati dall’all. n. 8 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^143]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^144]: RS 313.0
+[^145]: Nuovo testo dell’ultimo comma giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^146]: RS 311.0
+[^147]: Abrogati dall’all. n. 8 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^148]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^149]: Abrogato dal n. I della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 1963; FF 1981 III 677).
-[^150]: Abrogato dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
-[^151]: La mod. può essere consultata alla RU 1974 11.
-[^152]: [CS 6 105; RU 1966 384 art. 68 n. I]
-[^153]: [CS 6 130]
-[^154]: [CS 6 170; RU 1966 384 art. 68 n. II]
-[^155]: DCF del 30 ott. 1973.
+[^149]: RS 313.0
+[^150]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^151]: Abrogato dal n. I della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 1963; FF 1981 III 677).
+[^152]: Abrogato dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
+[^153]: La mod. può essere consultata alla RU 1974 11.
+[^154]: [CS 6 105; RU 1966 384 art. 68 n. I]
+[^155]: [CS 6 130]
+[^156]: [CS 6 170; RU 1966 384 art. 68 n. II]
+[^157]: DCF del 30 ott. 1973.
