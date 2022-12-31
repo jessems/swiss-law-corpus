@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520a"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/225226/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9960"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 520a
 Zentralschweizer Fachhochschul-Verordnung
 (ZFHVo)
-vom 14. Dezember 2012 (Stand 1. Januar 2021)
+vom 14. Dezember 2012 (Stand 1. Januar 2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 19 Absatz 1b der Zentralschweizer Fachhochschul-Vereinbarung
@@ -153,6 +153,9 @@ Mietverträge mit einer Mietzinssumme von über 200 000 Franken pro Jahr bedürf
 der einstimmigen Genehmigung durch den Konkordatsrat.
 1
 
+Davon ausgenommen sind Mietverträge für Studierendenwohnungen, welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann. *
+2
+
 3
 
 SRL Nr. 535
@@ -184,22 +187,27 @@ Nr. 520a
 Element
 Erlass
 Art. 4
+Art. 10 Abs. 2
 
 Beschlussdatum
 14.12.2012
 19.03.2021
+22.12.2022
 
 Inkrafttreten
 01.01.2013
 01.01.2021
+01.01.2023
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 Fundstelle G
 G 2012 406
 G 2021-031
+G 2023-022
 
 6
 
@@ -209,19 +217,24 @@ Nr. 520a
 Beschlussdatum
 14.12.2012
 19.03.2021
+22.12.2022
 
 Inkrafttreten
 01.01.2013
 01.01.2021
+01.01.2023
 
 Element
 Erlass
 Art. 4
+Art. 10 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 Fundstelle G
 G 2012 406
 G 2021-031
+G 2023-022
