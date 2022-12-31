@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/744"
 title: "Gemeinsame Ausführungsordnung vom 2. Oktober 2018 zum Lissabonner Abkommen über den Schutz der Ursprungsbezeichnungen und ihre internationale Registrierung und zur Genfer Akte des Lissabonner Abkommens über Ursprungsbezeichnungen und geografische Angaben"
 lang: "de"
-version: "2021-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20211208/de/xml/fedlex-data-admin-ch-eli-cc-2021-744-20211208-de-xml.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-744-20230101-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Gemeinsame Ausführungsordnung<br>zum Lissabonner Abkommen über den Schutz der 
 
 Angenommen von der Versammlung des Lissabonner Verband am 2. Oktober 2018 <br>In Kraft getreten für die Schweiz am 1. Dezember 2021
 
-(Stand am 8. Dezember 2021)
+(Stand am 1. Januar 2023)
 
 # Kapitel I: Einleitende und allgemeine Bestimmungen
 
@@ -143,7 +143,7 @@ Das Internationale Büro:
 
 - i) übersendet der zuständigen Behörde der Ursprungsvertragspartei oder im Fall von Artikel 5 Absatz 3 der Genfer Akte den Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii, die die Registrierung beantragt haben, eine Bescheinigung über die internationale Registrierung; und
 - ii) teilt die internationale Registrierung der zuständigen Behörde jeder Vertragspartei mit.
-- 4. a) Im Fall der Ratifikation der Genfer Akte durch einen Staat, der Partei der Akte von 1967 ist, oder im Fall des Beitritts dieses Staates zur Genfer Akte findet Regel 5 Absatz 2 und 4 auf internationale Registrierungen oder Ursprungsbezeichnungen, die in Bezug auf diesen Staat gemäss der Akte von 1967 in Kraft sind, sinngemäss Anwendung. Das Internationale Büro prüft bei der betroffenen zuständigen Behörde alle vorzunehmenden Änderungen unter Berücksichtigung der in Regel 3 Absatz 1 und Regel 5 Absatz 2–4 vorgeschriebenen Erfordernisse hinsichtlich ihrer Eintragung gemäss der Genfer Akte und teilt die auf diese Weise vorgenommenen internationalen Registrierungen allen anderen Vertragsparteien mit, die Partei der Genfer Akte sind. Für die Änderungen ist die Zahlung der Gebühr gemäss Regel 8 Absatz 1 Ziffer ii erforderlich.
+- 4. a)[^4] Im Fall der Ratifikation der Genfer Akte durch einen Staat, der Partei der Akte von 1967 ist, oder im Fall des Beitritts dieses Staates zur Genfer Akte findet Regel 5 Absatz 2–4 auf internationale Registrierungen oder Ursprungsbezeichnungen, die in Bezug auf diesen Staat gemäss der Akte von 1967 in Kraft sind, sinngemäss Anwendung. Das Internationale Büro prüft bei der betroffenen zuständigen Behörde alle vorzunehmenden Änderungen unter Berücksichtigung der in Regel 3 Absatz 1 und Regel 5 Absatz 2–4 vorgeschriebenen Erfordernisse hinsichtlich ihrer Eintragung gemäss der Genfer Akte und teilt die auf diese Weise vorgenommenen internationalen Registrierungen allen anderen Vertragsparteien mit, die Partei der Genfer Akte sind. Für die Änderungen gemäss Regel 5 Absatz 2 ist die Zahlung der Gebühr gemäss Regel 8 Absatz 1 Ziffer ii erforderlich.
 - b) Eine von einer Vertragspartei der Genfer Akte und der Akte von 1967 erlassene Schutzverweigerung oder Ungültigerklärung bleibt gemäss der Genfer Akte in Bezug auf die in Buchstabe a genannte internationale Registrierung in Kraft, ausser wenn die Vertragspartei eine Rücknahme der Schutzverweigerung gemäss Artikel 16 der Genfer Akte oder eine Erklärung über die Schutzgewährung gemäss Artikel 18 der Genfer Akte mitteilt.
 - c) Ist Buchstabe b nicht anwendbar, so hat jede Vertragspartei der Genfer Akte und der Akte von 1967 beim Eingang der Mitteilung gemäss Buchstabe a die betreffende Ursprungsbezeichnung ausser im Fall einer gegenteiligen Angabe der Vertragspartei innerhalb der in Artikel 5 Absatz 3 der Akte von 1967 und der in Artikel 15 Absatz 1 der Genfer Akte genannten Frist auch gemäss der Genfer Akte für die restliche Dauer ihrer Gültigkeit weiter zu schützen. Jede gemäss Artikel 5 Absatz 6 der Akte von 1967 gewährte, zum Zeitpunkt des Eingangs der Mitteilung gemäss Buchstabe a noch gültige Frist wird für die restliche Dauer ihrer Gültigkeit durch die Bestimmungen von Artikel 17 der Genfer Akte geregelt.
 - d) Die zuständige Behörde einer Partei, die Vertragspartei der Genfer Akte, jedoch nicht der Akte von 1967 ist und bei der eine Mitteilung gemäss Buchstabe a eingegangen ist, kann gemäss Artikel 15 der Genfer Akte dem Internationalen Büro die Verweigerung der Wirksamkeit irgendeiner dieser internationalen Registrierungen in ihrem Gebiet mitteilen. Die Verweigerung ist über diese zuständige Behörde innerhalb der in Regel 9 Absatz 1 Buchstabe b und c genannten Frist dem Internationalen Büro zu übersenden. Regel 6 Absatz 1 Buchstabe d und die Regeln 9–12 sind sinngemäss anzuwenden.
@@ -170,11 +170,12 @@ ist das Datum der internationalen Registrierung das Datum, an dem die letzte der
 
 1. Das Internationale Büro erhebt die folgenden, in Schweizer Franken zahlbaren Gebühren:
 
-- i) Gebühr für die internationale Registrierung[^4]∗: 1000
-- ii) Gebühr für jede Änderung einer internationalen Registrierung: 500
-- iii) Gebühr für die Lieferung eines Auszugs<br> aus dem internationalen Register: 150
-- iv) Gebühr für die Lieferung einer Bescheinigung oder <br> sonstiger schriftlicher Auskünfte über den Inhalt <br> des internationalen Registers: 100
-- v) individuelle Gebühren gemäss Absatz 2.
+- i) Gebühr für die internationale Registrierung[^5]: 1000
+- ii) Gebühr für die erste Änderung einer internationalen Registrierung: 500
+- Zusatzgebühr für eine zusätzliche Änderung oder <br> mehrere zusätzliche Änderungen im selben Gesuch: 300
+- iii) Gebühr für die Lieferung eines Auszugs <br> aus dem internationalen Register: 150
+- iv) Gebühr für die Lieferung einer Bescheinigung <br> oder sonstiger schriftlicher Auskünfte über <br> den Inhalt desinternationalen Registers: 100
+- v) individuelle Gebühren gemäss Absatz 2.[^6]
 - 2. a) Gibt eine Vertragspartei der Genfer Akte eine Erklärung gemäss Artikel 7 Absatz 4 der Genfer Akte ab, dass sie die in dieser Bestimmung im Zusammenhang mit einem durch die Genfer Akte geregelten Gesuch vorgesehene individuelle Gebühr zu erhalten wünscht, so hat sie die Höhe der Gebühr in der von der zuständigen Behörde verwendeten Währung anzugeben.
 - b) Wird die Gebühr in der in Buchstabe a genannten Erklärung nicht in Schweizer Währung angegeben, so setzt der Generaldirektor nach Beratung mit der zuständigen Behörde der Vertragspartei den Gebührenbetrag in Schweizer Währung auf der Basis des amtlichen Wechselkurses der Vereinten Nationen fest.
 - c) Liegt der amtliche Wechselkurs der Vereinten Nationen für die Schweizer Währung und die Währung, in der eine Vertragspartei den Betrag einer individuellen Gebühr angegeben hat, länger als drei Monate in Folge mindestens 5 Prozent unter oder über dem letzten Wechselkurs, der bei der Festsetzung des Gebührenbetrages in Schweizer Währung zugrunde gelegt wurde, so kann die zuständige Behörde dieser Vertragspartei den Generaldirektor auffordern, einen neuen Betrag dieser Gebühr in Schweizer Währung auf der Grundlage des am Vortag der Einreichung des Antrags geltenden amtlichen Wechselkurses der Vereinten Nationen festzusetzen. Der Generaldirektor handelt entsprechend. Der neue Betrag gilt von einem vom Generaldirektor festgelegten Datum an, welches jedoch zwischen einem und zwei Monaten nach dem Datum der Veröffentlichung dieses Betrages auf der Internetseite der Organisation liegen muss.
@@ -204,8 +205,8 @@ ist das Datum der internationalen Registrierung das Datum, an dem die letzte der
 ###### Regel 9 Schutzverweigerung
 
 - 1. a) Jede Schutzverweigerung ist dem Internationalen Büro über die zuständige Behörde der betroffenen Vertragspartei mitzuteilen und von dieser zuständigen Behörde zu unterzeichnen.
-- b) Die Schutzverweigerung ist innerhalb eines Jahres ab dem Eingang der Mitteilung der internationalen Registrierung gemäss Artikel 5 Absatz 2 der Akte von 1967 oder gemäss Artikel 6 Absatz 4 der Genfer Akte mitzuteilen. Im Fall von Artikel 29 Absatz 4 der Genfer Akte kann diese Frist um ein Jahr verlängert werden.
-- c) Vorbehaltlich des gegenteiligen Beweises der zuständigen Behörde gemäss Buchstabe a gilt die Mitteilung der internationalen Registrierung als bei der zuständigen Behörde 20 Tage nach dem in der Mitteilung angegebenen Datum eingegangen.
+- b)[^7] Die Schutzverweigerung ist innerhalb eines Jahres ab dem Eingang der Mitteilung der internationalen Registrierung gemäss Artikel 5 Absatz 2 der Akte von 1967 oder gemäss Artikel 6 Absatz 4 der Genfer Akte mitzuteilen. Im Fall von Artikel 29 Absatz 4 der Genfer Akte kann diese Frist um ein Jahr verlängert werden.
+- c)[^8] Vorbehaltlich des gegenteiligen Beweises der zuständigen Behörde gemäss Buchstabe a gilt die Mitteilung der internationalen Registrierung gemäss Buchstabe b als bei der zuständigen Behörde 20 Tage nach dem in der Mitteilung angegebenen Datum eingegangen.
 
 2. Die Mitteilung der Schutzverweigerung hat Folgendes anzugeben oder zu enthalten:
 
@@ -290,12 +291,12 @@ ist das Datum der internationalen Registrierung das Datum, an dem die letzte der
 
 1. Die folgenden Änderungen können in das internationale Register eingetragen werden:
 
-- i) Hinzufügung oder Löschung eines oder mehrerer Begünstigter;
-- ii) Änderung des Namens oder der Anschrift der Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii der Genfer Akte;
+- i) Änderung der Begünstigten durch Hinzufügung oder Löschung eines oder mehrerer Begünstigter oder Änderung des Namens oder der Anschrift der Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii der Genfer Akte;
+- ii) *[aufgehoben]*
 - iii) Änderung der Grenzen des geografischen Produktionsgebiets oder des geografischen Ursprungsgebiets der Ware oder der Waren, auf die sich die Ursprungsbezeichnung oder die geografische Angabe bezieht;
 - iv) Änderung bezüglich des gesetzlichen oder ordnungspolitischen Erlasses, des gerichtlichen oder verwaltungsrechtlichen Entscheids oder der Registrierung gemäss Regel 5 Absatz 2 Buchstabe a Ziffer vii;
 - v) Änderung bezüglich der Ursprungsvertragspartei ohne Auswirkung auf das geografische Produktionsgebiet oder das geografische Ursprungsgebiet der Ware oder der Waren, auf die sich die Ursprungsbezeichnung oder die geografische Angabe bezieht;
-- vi) Änderungen gemäss Regel 16.
+- vi) *[aufgehoben]*.[^9]
 - 2. a) Alle Anträge auf Eintragung einer Änderung gemäss Absatz 1 sind zusammen mit der in Regel 8 vorgeschriebenen Gebühr beim Internationalen Büro einzureichen und von der zuständigen Behörde der Ursprungsvertragspartei oder im Fall von Artikel 5 Absatz 3 der Genfer Akte von den Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii dieser Akte zu unterzeichnen.
 - b) Alle Anträge auf Eintragung einer Änderung gemäss Absatz 1 sind, sofern sie ein neu festgelegtes geografisches Produktionsgebiet oder grenzübergreifendes geografisches Ursprungsgebiet gemäss Artikel 1 Ziffer xiii der Genfer Akte betreffen, beim Internationalen Büro einzureichen und von der gemäss Artikel 5 Absatz 4 der Genfer Akte gemeinsam benannten zuständigen Behörde zu unterzeichnen
 
@@ -307,7 +308,7 @@ ist das Datum der internationalen Registrierung das Datum, an dem die letzte der
 
 1. Die zuständige Behörde der Ursprungsvertragspartei oder im Fall von Artikel 5 Absatz 3 der Genfer Akte die Begünstigten bzw. die natürliche oder juristische Person gemäss Artikel 5 Absatz 2 Ziffer ii dieser Akte oder die zuständige Behörde der Ursprungsvertragspartei können dem Internationalen Büro jederzeit mitteilen, dass in einer oder mehreren, jedoch nicht in allen Vertragsparteien ganz oder teilweise auf den Schutz der Ursprungsbezeichnung oder der geografischen Angabe verzichtet wird. Die Mitteilung eines Schutzverzichts hat die Nummer der betreffenden internationalen Registrierung, vorzugsweise versehen mit einer anderen Angabe, die die Identifizierung der internationalen Registrierung erlaubt, wie zum Beispiel die Bezeichnung, die die Ursprungsbezeichnung darstellt, oder die Angabe, die die geografische Angabe darstellt, anzugeben und ist von der zuständigen Behörde oder im Fall von Artikel 5 Absatz 3 der Genfer Akte von den Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii dieser Akte zu unterzeichnen.
 
-- 2. a) Jeder Verzicht einschliesslich eines Verzichts gemäss Regel 6 Absatz 1 Buchstabe d kann von der zuständigen Behörde der Ursprungsvertragspartei oder im Fall von Artikel 5 Absatz 3 der Genfer Akte von den Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii dieser Akte oder von der zuständigen Behörde der Ursprungsvertragspartei vorbehaltlich der Entrichtung der Änderungsgebühr und im Fall eines Verzichts gemäss Regel 6 Absatz 1 Buchstabe d der Behebung des Mangels jederzeit ganz oder teilweise zurückgenommen werden.
+- 2. a)[^10] Jeder Verzicht einschliesslich eines Verzichts gemäss Regel 6 Absatz 1 Buchstabe d kann von der zuständigen Behörde der Ursprungsvertragspartei oder im Fall von Artikel 5 Absatz 3 der Genfer Akte von den Begünstigten bzw. der natürlichen oder juristischen Person gemäss Artikel 5 Absatz 2 Ziffer ii dieser Akte oder von der zuständigen Behörde der Ursprungsvertragspartei vorbehaltlich der Behebung des Mangels im Fall eines Verzichts gemäss Regel 6 Absatz 1 Buchstabe d jederzeit ganz oder teilweise zurückgenommen werden.
 - b)
   Vorbehaltlich Artikel 6 Absatz 5 Buchstabe b der Genfer Akte ist eine eingetragene Ursprungsbezeichnung oder eine eingetragene geografische Angabe in jeder Vertragspartei, in der ein Verzicht wirksam wird, ab dem Datum geschützt, an dem:
   - i) im Fall eines Verzichts gemäss Absatz 1 die Rücknahme des Verzichts beim Internationalen Büro eingeht; und
@@ -373,7 +374,7 @@ Die Mitteilungen des Internationalen Büros gemäss dieser Ausführungsordnung s
 
 ###### Regel 25 Inkrafttreten; Übergangsbestimmungen
 
-<sup>1.</sup> Diese Ausführungsordnung tritt am [*das Datum des Inkrafttretens wird mit dem Inkrafttreten der Genfer Akte des Lissabonner Abkommens über Ursprungsbezeichnungen und geografische Angaben*[^5]*zusammenfallen*] in Kraft und ersetzt von diesem Zeitpunkt an die am 1. Januar 2016 geltende Ausführungsordnung zur Akte von 1967 über den Schutz und die internationale Registrierung von Ursprungsbezeichnungen (nachfolgend als «Ausführungsordnung zum Abkommen» bezeichnet).
+<sup>1.</sup> Diese Ausführungsordnung tritt am [*das Datum des Inkrafttretens wird mit dem Inkrafttreten der Genfer Akte des Lissabonner Abkommens über**Ursprungsbezeichnungen und geografische Angaben*[^11]*zusammenfallen*] in Kraft und ersetzt von diesem Zeitpunkt an die am 1. Januar 2016 geltende Ausführungsordnung zur Akte von 1967 über den Schutz und die internationale Registrierung von Ursprungsbezeichnungen (nachfolgend als «Ausführungsordnung zum Abkommen» bezeichnet).
 
 <sup>2.</sup>
 
@@ -385,5 +386,11 @@ Ungeachtet von Absatz 1:
 [^1]: SR 0.232.111.14
 [^2]: Eingefügt durch Beschluss der Versammlung des Lissabonner Verbands vom 8. Dez. 2021, in Kraft seit 8. Dez. 2021 (AS 2026 328).
 [^3]: Die Anwendung von Regel 5 Absatz 2 Buchstabe a Ziffer iv und von Regel 5 Absatz 2 Buchstabe b untersteht den Bestimmungen von Regel 3 Absatz 3 und 4.
-[^4]: ∗ Bei internationalen Registrierungen mit Bezeichnung eines geografischen Gebiets in einem Land der Kategorie der am wenigsten entwickelten Länder nach den von den Vereinten Nationen aufgestellten Listen ermässigt sich die Gebühr auf 50% des vorgeschriebenen Betrags (gerundet auf die nächste ganze Zahl). In diesem Fall beträgt die Gebühr 500 Schweizer Franken für eine internationale Registrierung mit Bezeichnung eines geografischen Ursprungsgebiets in einem Land der Kategorie der am wenigsten entwickelten Länder und 250 Schweizer Franken für jede Änderung einer internationalen Registrierung mit Bezeichnung eines geografischen Ursprungsgebiets in einem Land der Kategorie der am wenigsten entwickelten Länder. Diese Gebührenermässigungen gelten während einer Dauer von drei Jahren ab dem Inkrafttreten der Genfer Akte des Lissabonner Abkommens.
-[^5]: Siehe Beschluss der Versammlung des Lissabonner Verbands im Dokument LI/A/34/4.
+[^4]: Fassung gemäss Beschluss der Versammlung des Lissabonner Verbands vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2026 329).
+[^5]: Bei internationalen Registrierungen mit Bezeichnung eines geografischen Gebiets in einem Land der Kategorie der am wenigsten entwickelten Länder nach den von den Vereinten Nationen aufgestellten Listen ermässigt sich die Gebühr auf 50 % des vorgeschriebenen Betrags (gerundet auf die nächste ganze Zahl). In diesem Fall beträgt die Gebühr 500 Schweizer Franken für eine internationale Registrierung mit Bezeichnung eines geografischen Ursprungsgebiets in einem Land der Kategorie der am wenigsten entwickelten Länder, 250 Schweizer Franken für eine Änderung einer internationalen Registrierung mit Bezeichnung eines geografischen Ursprungsgebiets in einem Land der Kategorie der am wenigsten entwickelten Länder und 150 Schweizer Franken Zusatzgebühr für eine oder mehrere zusätzliche Änderungen im selben Gesuch. Diese Gebührenermässigungen gelten während einer Dauer von drei Jahren ab dem Inkrafttreten der Genfer Akte.
+[^6]: Fassung gemäss Beschluss der Versammlung des Lissabonner Verbands vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2026 329).
+[^7]: Fassung gemäss Beschluss der Versammlung des Lissabonner Verbands vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2026 329).
+[^8]: Fassung gemäss Beschluss der Versammlung des Lissabonner Verbands vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2026 329).
+[^9]: Fassung gemäss Beschluss der Versammlung des Lissabonner Verbands vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2026 329).
+[^10]: Fassung gemäss Beschluss der Versammlung des Lissabonner Verbands vom 22. Juli 2022, in Kraft seit 1. Jan. 2023 (AS 2026 329).
+[^11]: Siehe Beschluss der Versammlung des Lissabonner Verbands im Dokument LI/A/34/4.
