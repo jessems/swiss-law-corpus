@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.411"
 title: "Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.411/versions/7014/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.411/versions/7574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5627"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DFIN sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante
 
-du 14.12.2006 (version entrée en vigueur le 01.01.2022)
+du 14.12.2006 (version entrée en vigueur le 01.01.2023)
 
 La Direction des finances
 
@@ -45,7 +45,7 @@ Ordonne:
 
 ###### Art. 3 Frais de déplacement
 
-<sup>1</sup> Les frais nécessaires de déplacement entre le domicile et le lieu de travail sont déductibles en cas de distance notable, soit au minimum 1,5 km.
+<sup>1</sup> Les frais nécessaires de déplacement entre le domicile et le lieu de travail sont déductibles en cas de distance notable, soit au minimum 1,5 km, mais au maximum jusqu'à concurrence de 12'000 francs par an.
 
 <sup>2</sup> La déduction est fixée comme il suit:
 
@@ -144,14 +144,18 @@ Pour le trajet d'aller et retour à midi, il ne peut toutefois être compté que
 | 22.11.2021 | Art. 7 al. 2 | modifié | 01.01.2022 | 2021_173 |
 | 22.11.2021 | Art. 7 al. 3 | introduit | 01.01.2022 | 2021_173 |
 | 22.11.2021 | Art. 7 al. 4 | introduit | 01.01.2022 | 2021_173 |
+| 13.10.2022 | Art. 1 al. 4 | modifié | 01.01.2023 | 2022_105 |
+| 13.10.2022 | Art. 3 al. 1 | modifié | 01.01.2023 | 2022_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2006 | 01.01.2007 | 2007_004 |
+| Art. 1 al. 4 | modifié | 13.10.2022 | 01.01.2023 | 2022_105 |
 | Art. 2 al. 1 | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 3 | modifié | 17.12.2008 | 01.01.2009 | 2008_163 |
+| Art. 3 al. 1 | modifié | 13.10.2022 | 01.01.2023 | 2022_105 |
 | Art. 3 al. 2, a) | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 3a | introduit | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 4 | modifié | 14.12.2007 | 01.01.2008 | 2008_007 |

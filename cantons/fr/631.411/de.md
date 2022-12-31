@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.411"
 title: "Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.411/versions/7014/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.411/versions/7574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5627"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit
 
-vom 14.12.2006 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2006 (Fassung in Kraft getreten am 01.01.2023)
 
 Die Finanzdirektion
 
@@ -33,7 +33,7 @@ verordnet:
 
 <sup>3</sup> Der Ehegatte oder die eingetragene Partnerin bzw. der eingetragene Partner kann keine zusätzlichen Fahrkosten abziehen, wenn sie oder er für die Fahrt zur Arbeitsstätte dasselbe Fahrzeug wie die steuerpflichtige Person benützt.
 
-<sup>4</sup> Bei Fahrgemeinschaften, d.h. bei gemeinsamen Fahrten mit Arbeitskollegen, kann der volle Fahrkostenabzug nur einmal gewährt werden.
+<sup>4</sup> Bei Fahrgemeinschaften, d. h. bei gemeinsamen Fahrten mit Arbeitskollegen, kann der volle Fahrkostenabzug nur einmal gewährt werden.
 
 <sup>5</sup> Nicht abziehbar sind die vom Arbeitgeber oder einem Dritten übernommenen Aufwendungen, der durch die berufliche Stellung der steuerpflichtigen Person bedingte Privataufwand (sog. Standesauslagen) und die Aufwendungen für den Unterhalt der steuerpflichtigen Person und ihrer Familie (Art. 35 Bst. a DStG).
 
@@ -45,7 +45,7 @@ verordnet:
 
 ###### Art. 3 Fahrkosten
 
-<sup>1</sup> Die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte sind im Falle einer beachtlichen Entfernung, d.h. mindestens 1,5 km, abziehbar.
+<sup>1</sup> Die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte sind im Falle einer beachtlichen Entfernung, d. h. mindestens 1,5 km, abziehbar. Der maximale Abzug pro Jahr beträgt 12'000 Franken.
 
 <sup>2</sup> Der Abzug beträgt:
 
@@ -144,14 +144,18 @@ Für die Hin- und Rückfahrt über Mittag können pro Tag höchstens 15 Franken 
 | 22.11.2021 | Art. 7 Abs. 2 | geändert | 01.01.2022 | 2021_173 |
 | 22.11.2021 | Art. 7 Abs. 3 | eingefügt | 01.01.2022 | 2021_173 |
 | 22.11.2021 | Art. 7 Abs. 4 | eingefügt | 01.01.2022 | 2021_173 |
+| 13.10.2022 | Art. 1 Abs. 4 | geändert | 01.01.2023 | 2022_105 |
+| 13.10.2022 | Art. 3 Abs. 1 | geändert | 01.01.2023 | 2022_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2006 | 01.01.2007 | 2007_004 |
+| Art. 1 Abs. 4 | geändert | 13.10.2022 | 01.01.2023 | 2022_105 |
 | Art. 2 Abs. 1 | geändert | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 3 | geändert | 17.12.2008 | 01.01.2009 | 2008_163 |
+| Art. 3 Abs. 1 | geändert | 13.10.2022 | 01.01.2023 | 2022_105 |
 | Art. 3 Abs. 2, a) | geändert | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 3a | eingefügt | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 4 | geändert | 14.12.2007 | 01.01.2008 | 2008_007 |
