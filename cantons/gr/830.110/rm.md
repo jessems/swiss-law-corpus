@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211702/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245133/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha davart l'assicuranza d'edifizis dal
 chantun Grischun (ordinaziun tar la lescha davart
 l'assicuranza d'edifizis, OAE)
-dals 26-10-2010 (versiun dals 01-01-2022)
+dals 26-10-2010 (versiun dals 01-01-2023)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -34,8 +34,7 @@ Privels betg assicurads tras l'assicuranza cunter donns elementars
 Betg donns elementars èn en spezial donns che vegnan chaschunads tras:
 a) * pressiun dal terren, influenza da l'umiditad, fundament difficil, bovas
 permanentas, cumprimaziun dal terren, naiv ruschnanta;
-b)
-conducts da chanalisaziun dimensiunads insuffizientamain, stuppada en la
+b) * conducts da chanalisaziun dimensiunads insuffizientamain, stuppada en la
 chanalisaziun entaifer ed ordaifer l'edifizi, ruptura dal conduct entaifer ed
 ordaifer l'edifizi, infiltraziun d'aua tras tetgs e tras paraids exteriuras da
 l'edifizi, aua sutterrana, reflussiuns d'aua, donns da schelira, furmaziun da
@@ -284,17 +283,16 @@ dals privels da l'uffizi da guaud e privels da la natira.
 Art. 15c *
 Contribuziuns a mesiras da prevenziun facultativas
 1
-Imputabels èn ils custs che correspundan als mussavias "Protecziun d'objects
-cunter privels gravitativs da la natira" e "Protecziun d'objects cunter privels
-meteorologics da la natira" da l'uniun d'assicuranzas chantunalas d'edifizis sco er a
-las reglas renconuschidas da la scienza da construcziun e ch'èn economics.
+Imputabels èn ils custs ch'èn economics e che correspundan a las recumandaziuns
+da l'Uniun da las assicuranzas chantunalas cunter fieu (UAF) ch'èn publitgadas sin la
+plattafurma online "Protecziun cunter privels da la natira" sco er a las reglas
+renconuschidas da la scienza da construcziun. *
 2
-Las mesiras èn economicas, sch'ils custs importan maximalmain 75 pertschient dals
-custs dal donn che po capitar al lieu da l'edifizi. La rentabilitad d'ina mesira vegn
-examinada cun la metoda da prevent-building da l'uniun d'assicuranzas chantunalas
-d'edifizis.
+Las mesiras èn economicas, sche lur custs importan maximalmain 75 pertschient
+dals custs dal donn che po capitar al lieu da l'edifizi. La rentabilitad d'ina mesira po
+vegnir examinada cun agid d'ina analisa qualifitgada dals custs e dal niz. *
 3
-La tariffa da contribuziun importa 25 pertschient dals custs imputabels.
+La tariffa da contribuziun importa 40 pertschient dals custs imputabels. *
 
 5. Finanziaziun
 Art. 16 *
@@ -305,13 +303,12 @@ Art. 17 *
 
 …*
 
-5
-
-830.110
 Art. 18 *
 
 …*
+5
 
+830.110
 Art. 19 *
 
 …
@@ -362,15 +359,15 @@ c) * …
 …*
 Art. 24 *
 
-6
-
 …
 
-830.110
 Art. 25 *
 
 …
 
+6
+
+830.110
 Art. 26
 Debitaziun u restituziun da premias *
 1
@@ -426,16 +423,11 @@ las restanzas pudessan vegnir utilisadas per reconstruir in edifizi da medem gen
 830.110
 2
 
-L'uffizi per la valitaziun d'immobiglias sustegna l'assicuranza d'edifizis en cas da
+L'Uffizi per la valitaziun d'immobiglias sustegna l'assicuranza d'edifizis en cas da
 donns mesauns e gronds. El prenda encunter annunzias da donns assicurads da
-l'assicuranza d'edifizis, eruescha quels ed elavurescha ils cas da donns.
-L'indemnisaziun vegn calculada tenor las tariffas da cumpensaziun per servetschs da
-l'administraziun chantunala a terzas persunas. L'indemnisaziun per l'emprim di da
-scolaziun e da furmaziun supplementara permess u organisà da l'assicuranza
-d'edifizis per las collavuraturas ed ils collavuraturs da l'uffizi per la valitaziun
-d'immobiglias importa 350 francs. Mintga ulteriur di da scolaziun u da furmaziun
-supplementara vegn indemnisà tenor las tariffas da scuntrada per servetschs da
-l'administraziun chantunala a terzas persunas. *
+l'assicuranza d'edifizis, eruescha quels ed elavura ils cas da donns. L'indemnisaziun
+vegn fixada en ina cunvegna da prestaziun tranter l'Uffizi per la valitaziun
+d'immobiglias e l'assicuranza d'edifizis. *
 Art. 31
 Nagina reconstrucziun e midada da l'intent
 1
@@ -453,7 +445,8 @@ Art. 33
 Tschains da l'indemnisaziun per il donn
 1
 Donns da passa 100 000 francs vegnan tschainsids. Ils tschains vegnan pajads per
-la valur actuala. *
+la valur actuala. Prestaziuns supplementaras tenor l'artitgel 39 da la lescha na vegnan
+betg tschainsidas. *
 2
 L'indemnisaziun per il donn vegn tschainsida a partir dal di che la proprietaria u il
 proprietari annunzia il donn fin che l'indemnisaziun vegn pajada, maximalmain
@@ -468,18 +461,10 @@ Dretg transitoric
 L'incassament d'ina premia da ristga elementara per edifizi tenor las disposiziuns
 executivas vertentas vala fin che l'assicuranza d'edifizis fa in nov giudicament da las
 ristgas. *
-
-8
-
-830.110
 Art. 34a *
 
-Disposiziuns transitoricas tar la revisiun parziala dals 25 da
-november 2014
-1
-Tut ils quints da premias ch'èn vegnids fatgs a partir dal 1. da schaner 2015 inclusiv
-ils quints da premias per las assicuranzas per il temp da construcziun vegnan
-calculads tenor il nov reglament da tariffas.
+…
+
 Art. 34b *
 
 Disposiziun transitorica tar la revisiun parziala dals 30 da zercladur
@@ -487,27 +472,40 @@ Disposiziun transitorica tar la revisiun parziala dals 30 da zercladur
 
 1
 
+8
+
 …*
+
+830.110
+2
+
 Edifizis che n'eran betg assicurads obligatoricamain avant che questa revisiun
 parziala è entrada en vigur e ch'èn integrads da nov en l'assicuranza, èn assicurads a
 partir da:
 a)
 la dumonda a l'assicuranza d'edifizis;
-b)
-la dumonda a l'uffizi da stimaziun;
-c)
-la proxima stimaziun da revisiun.
-2
+b) * la dumonda a l'Uffizi per la valitaziun d'immobiglias;
+c) * la proxima valitaziun da revisiun.
+Art. 34c *
 
+Disposiziun transitorica tar la revisiun parziala dals 13 da december
+2022
+1
+Per proceduras concernent contribuziuns a mesiras da prevenziun facultativas ch'èn
+pendentas, cur che questa revisiun parziala entra en vigur, vegn applitgà il dretg
+vegl.
+2
+Per donns ch'èn capitads avant che questa revisiun parziala è entrada en vigur, vegn
+applitgà il dretg vegl.
 Art. 35
 Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur ensemen cun la lescha davart l'assicuranza
-d'edifizis dal chantun Grischun dals 15 da zercladur 20101).
+d'edifizis dal chantun Grischun dals 15 da zercladur 20102).
 2
 …*
 
-1)
+2)
 
 1. da schaner 2011
 
@@ -876,6 +874,16 @@ Conclus
 22-06-2021
 22-06-2021
 22-06-2021
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
 
 Entrada en vigur
 01-01-2018
@@ -920,6 +928,16 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
 
 Element
 Art. 13
@@ -964,6 +982,16 @@ Art. 22 al. 1
 Art. 22 al. 1, a)
 Art. 22 al. 1, b)
 Art. 34 al. 1
+Art. 2 al. 1, b)
+Art. 15c al. 1
+Art. 15c al. 2
+Art. 15c al. 3
+Art. 30 al. 2
+Art. 33 al. 1
+Art. 34a
+Art. 34b al. 2, b)
+Art. 34b al. 2, c)
+Art. 34c
 
 Modificaziun
 midada dal titel
@@ -1008,6 +1036,16 @@ midada
 aboliziun
 aboliziun
 midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2017-033
@@ -1052,6 +1090,16 @@ Publicaziun en la CUL
 2021-022
 2021-022
 2021-022
+2022-046
+2022-046
+2022-046
+2022-046
+2022-046
+2022-046
+2022-046
+2022-046
+2022-046
+2022-046
 
 11
 
@@ -1061,6 +1109,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 2 al. 1, a)
+Art. 2 al. 1, b)
 Art. 2a
 Art. 2a al. 1, c)
 Art. 2a al. 1, f)
@@ -1095,6 +1144,9 @@ Art. 15a
 Art. 15a al. 1
 Art. 15b
 Art. 15c
+Art. 15c al. 1
+Art. 15c al. 2
+Art. 15c al. 3
 Art. 16
 Art. 16 al. 1
 Art. 16 al. 1
@@ -1116,16 +1168,13 @@ Art. 20 al. 1
 Art. 20 al. 1, a)
 Art. 20 al. 1, b)
 Art. 20 al. 1, c)
-Art. 20 al. 2
-Art. 21 al. 1
-Art. 22 al. 1
-Art. 22 al. 1, a)
 
 12
 
 Conclus
 26-10-2010
 26-09-2017
+13-12-2022
 06-08-2019
 10-03-2020
 10-03-2020
@@ -1160,6 +1209,9 @@ Conclus
 10-03-2020
 26-09-2017
 26-09-2017
+13-12-2022
+13-12-2022
+13-12-2022
 22-06-2021
 25-11-2014
 26-09-2017
@@ -1181,14 +1233,11 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
-25-11-2014
-25-11-2014
-22-06-2021
-25-11-2014
 
 Entrada en vigur
 01-01-2011
 01-01-2018
+01-01-2023
 01-04-2019
 01-01-2021
 01-01-2021
@@ -1223,6 +1272,9 @@ Entrada en vigur
 01-01-2021
 01-01-2018
 01-01-2018
+01-01-2023
+01-01-2023
+01-01-2023
 01-01-2022
 01-01-2015
 01-01-2018
@@ -1244,14 +1296,11 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
-01-01-2015
-01-01-2015
-01-01-2022
-01-01-2015
 
 Modificaziun
 emprima versiun
 midada
+midada
 integraziun
 midada
 midada
@@ -1286,6 +1335,9 @@ integraziun
 midada
 integraziun
 integraziun
+midada
+midada
+midada
 aboliziun
 midada
 midada
@@ -1307,13 +1359,10 @@ midada
 aboliziun
 aboliziun
 aboliziun
-midada
-midada
-midada
-midada
 
 Publicaziun en la CUL
 2017-033
+2022-046
 2019-016
 2020-006
 2020-006
@@ -1348,6 +1397,9 @@ Publicaziun en la CUL
 2020-006
 2017-033
 2017-033
+2022-046
+2022-046
+2022-046
 2021-022
 2014-032
 2017-033
@@ -1369,13 +1421,13 @@ Publicaziun en la CUL
 2014-032
 2014-032
 2014-032
-2014-032
-2014-032
-2021-022
-2014-032
 
 830.110
 Element
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22 al. 1
+Art. 22 al. 1, a)
 Art. 22 al. 1, a)
 Art. 22 al. 1, a)
 Art. 22 al. 1, b)
@@ -1407,19 +1459,29 @@ Art. 29 al. 3
 Art. 29 al. 3
 Art. 30 al. 2
 Art. 30 al. 2
+Art. 30 al. 2
 Art. 31 al. 1
 Art. 32 al. 1
+Art. 33 al. 1
 Art. 33 al. 1
 Art. 33 al. 2
 Art. 34 al. 1
 Art. 34 al. 1
 Art. 34 al. 1
 Art. 34a
+Art. 34a
 Art. 34b
 Art. 34b al. 1
+Art. 34b al. 2, b)
+Art. 34b al. 2, c)
+Art. 34c
 Art. 35 al. 2
 
 Conclus
+25-11-2014
+25-11-2014
+22-06-2021
+25-11-2014
 10-03-2020
 22-06-2021
 25-11-2014
@@ -1451,19 +1513,29 @@ Conclus
 26-09-2017
 25-11-2014
 26-09-2017
+13-12-2022
 26-09-2017
 26-09-2017
 26-09-2017
+13-12-2022
 26-09-2017
 30-06-2015
 26-09-2017
 22-06-2021
 25-11-2014
+13-12-2022
 30-06-2015
 26-09-2017
+13-12-2022
+13-12-2022
+13-12-2022
 26-09-2017
 
 Entrada en vigur
+01-01-2015
+01-01-2015
+01-01-2022
+01-01-2015
 01-01-2021
 01-01-2022
 01-01-2015
@@ -1495,20 +1567,30 @@ Entrada en vigur
 01-01-2018
 01-01-2015
 01-01-2018
+01-01-2023
 01-01-2018
 01-01-2018
 01-01-2018
+01-01-2023
 01-01-2018
 01-01-2016
 01-01-2018
 01-01-2022
 01-01-2015
+01-01-2023
 01-01-2016
 01-01-2018
+01-01-2023
+01-01-2023
+01-01-2023
 01-01-2018
 
 Modificaziun
 midada
+midada
+midada
+midada
+midada
 aboliziun
 midada
 midada
@@ -1523,15 +1605,15 @@ aboliziun
 aboliziun
 aboliziun
 aboliziun
-aboliziun
-midada dal titel
-midada
-midada
-midada
-midada
-midada
 aboliziun
 midada dal titel
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada dal titel
 aboliziun
 midada
 midada
@@ -1546,12 +1628,22 @@ midada
 midada
 midada
 midada
-integraziun
+midada
+midada
 integraziun
 aboliziun
+integraziun
+aboliziun
+midada
+midada
+integraziun
 aboliziun
 
 Publicaziun en la CUL
+2014-032
+2014-032
+2021-022
+2014-032
 2020-006
 2021-022
 2014-032
@@ -1583,16 +1675,22 @@ Publicaziun en la CUL
 2017-033
 2014-032
 2017-033
+2022-046
 2017-033
 2017-033
 2017-033
+2022-046
 2017-033
 2015-020
 2017-033
 2021-022
 2014-032
+2022-046
 2015-020
 2017-033
+2022-046
+2022-046
+2022-046
 2017-033
 
 13
