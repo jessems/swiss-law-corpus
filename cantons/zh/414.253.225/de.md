@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.225"
 title: "Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.253.225-104.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.225-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23762"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -138,15 +138,9 @@ Das Studium gilt als bestanden, wenn
 - a. alle im Anhang vorgeschriebenen Module bestanden sind,
 - b. 90 Credits erreicht sind.
 
-###### § 17 Titel
+###### § 17[^5] Titel
 
-Der Masterstudiengang in Physiotherapie wird mit dem Titel «Master of Science ZFH in Physiotherapie» abgeschlossen.
-
-###### § 18 Abschlussnote
-
-<sup>1</sup> Die Abschlussnote setzt sich aus den Bewertungen aller Module zusammen.
-
-<sup>2</sup> Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach der Anzahl Credits eines Moduls gewichtet.
+Der Masterstudiengang in Physiotherapie wird mit dem Titel «Master of Science ZHAW in Physiotherapie» abgeschlossen.
 
 # G. Schlussbestimmung
 
@@ -154,13 +148,13 @@ Der Masterstudiengang in Physiotherapie wird mit dem Titel «Master of Science Z
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft.
 
-# Anhang[^5] zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^6] zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -176,4 +170,5 @@ www.zhaw.ch ) eingesehen werden.
 [^2]: LS 414.252.3.
 [^3]: Aufgehoben durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^4]: Fassung gemäss B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^5]: Eingefügt durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 494; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^6]: Eingefügt durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
