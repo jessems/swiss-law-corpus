@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2294/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.08.2022)
+Vom 21.03.2006 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -272,11 +272,45 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 <sup>3</sup> Die Departemente und die Staatskanzlei sind für das Controlling in ihrem Aufgabenbereich besorgt. Sie stimmen ihr Controlling auf dasjenige des Regierungsrates ab.
 
-###### Art. 33 Nachweis der Verwaltungstätigkeit; Archivierung
+###### Art. 33 Nachweis der Verwaltungstätigkeit \*
 
-<sup>1</sup> Die Verwaltungseinheiten führen den Nachweis über ihre Geschäftstätigkeit aufgrund einer systematischen Aktenführung. Die Staatskanzlei kann hierzu in Absprache mit dem Landesarchiv und der Fachstelle Informatik Weisungen erlassen.
+<sup>1</sup> Die Verwaltungseinheiten erbringen den Nachweis über ihre Geschäftstätigkeit aufgrund einer: \*
 
-<sup>2</sup> Die Aufbewahrung und Archivierung der Akten richten sich nach der Archivgesetzgebung[^4].
+- a. \* vollständigen, systematischen und nachvollziehbaren Aktenführung; und
+- b. \* ordnungsgemässen Geschäftsverwaltung.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die ordnungsgemässe Geschäftsverwaltung besteht insbesondere aus der systematischen Aufzeichnung des Geschäftsprozesses und aus der Verwaltung der dabei entstehenden Informationen. \*
+
+<sup>4</sup> Die während der Laufzeit eines Geschäfts entstehenden Informationen müssen das Geschäft vollständig und nachvollziehbar dokumentieren. \*
+
+###### Art. 33a \* Einsatz von Geschäftsverwaltungssystemen
+
+<sup>1</sup> Für den Nachweis ihrer Verwaltungstätigkeit setzen die Verwaltungseinheiten ein standardisiertes elektronisches Geschäftsverwaltungssystem (GEVER) ein.
+
+<sup>2</sup> Sie können für spezifische Aufgaben ein nicht standardisiertes GEVER-System einsetzen, wenn:
+
+- a. das standardisierte GEVER-System die Erfüllung der Aufgaben nicht angemessen unterstützt; und
+- b. die Beschaffung, Entwicklung und der Betrieb des nicht standardisierten GEVER-Systems unter Berücksichtigung aller Kosten insgesamt günstiger ist.
+
+<sup>3</sup> Der Einsatz eines nicht standardisierten GEVER-Systems setzt eine Prüfung durch die Fachstelle Digitale Verwaltung unter Einbezug des Landesarchivs voraus.
+
+###### Art. 33b \* Verbot der parallelen Bewirtschaftung
+
+<sup>1</sup> Geschäftsrelevante Informationen dürfen nicht in mehreren GEVER-Systemen parallel bewirtschaftet werden.
+
+<sup>2</sup> Sie dürfen vorübergehend ausserhalb von GEVER-Systemen bearbeitet werden, insbesondere um die Zusammenarbeit mit externen Stellen zu ermöglichen.
+
+<sup>3</sup> Nach der externen Bearbeitung sind die geschäftsrelevanten Informationen in das GEVER-System zurückzuführen.
+
+###### Art. 33c \* Grundstruktur der Ablage
+
+<sup>1</sup> Die Verwaltungseinheiten führen in ihren GEVER-Systemen ein Ordnungssystem.
+
+<sup>2</sup> Die Informationen sind in Dossiers abzulegen. Jedes Dossier muss einer Position des Ordnungssystems eindeutig zugeordnet sein.
+
+<sup>3</sup> Nach Beendigung eines Geschäftes vervollständigen und bereinigen die Verwaltungseinheiten das Dossier und schliessen es in ihrem GEVER-System ab.
 
 # 4. Information und Kommunikation
 
@@ -290,15 +324,15 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 <sup>4</sup> Die Staatskanzlei koordiniert die Information und Kommunikation im Verhältnis zwischen Regierung und nachgeordneten Verwaltungseinheiten.
 
-<sup>5</sup> Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung[^5].
+<sup>5</sup> Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung[^4].
 
 ###### Art. 35 Konzept zur Information und Kommunikation
 
 <sup>1</sup> Der Regierungsrat erlässt ein Konzept zur internen und externen Information und Kommunikation. Er gibt sich periodisch Rechenschaft ab über die Umsetzung und Bewährung des Konzepts.
 
-###### Art. 36 Amtsbericht an den Landrat
+###### Art. 36 Tätigkeitsbericht an den Landrat \*
 
-<sup>1</sup> Im jährlichen Amtsbericht legen der Regierungsrat sowie die Departemente und die Staatskanzlei gegenüber dem Landrat Rechenschaft über ihre Tätigkeit ab. Der Regierungsrat bestimmt im Rahmen der übergeordneten Vorgaben die Modalitäten.
+<sup>1</sup> Im jährlichen Tätigkeitsbericht legen der Regierungsrat sowie die Departemente und die Staatskanzlei gegenüber dem Landrat Rechenschaft über ihre Tätigkeit ab. Der Regierungsrat bestimmt im Rahmen der übergeordneten Vorgaben die Modalitäten. \*
 
 # 5. Schlussbestimmungen
 
@@ -322,9 +356,9 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - d. Parlamentsdienst,
 - e. Verbindung und Koordination zwischen Regierungsrat und Landrat,
 - f. Wahlen und Abstimmungen,
-- g. Information, Kommunikation und amtliche Publikationen,
+- g. \* Information und Kommunikation,
 - h. juristische Beratung der Departemente ohne eigenes juristisches Personal,
-- i. Gesetzessammlung,
+- i. \* Gesetzessammlung und amtliche Publikationen,
 - k. \* …
 - l. Koordinationsstelle Statistik,
 - m. Beglaubigungen und Apostillen,
@@ -332,7 +366,8 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - o. Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
 - p. \* Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
 - q. \* Telefonie (Budget/Rechnung), Telefonzentrale,
-- r. Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
+- r. \* Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps,
+- s. \* Öffentlichkeitsprinzip.
 
 ###### Art. A1-2 Departement Finanzen und Gesundheit
 
@@ -354,10 +389,10 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - n. Gesundheitsversorgung einschliesslich Spitalwesen und Spitex,
 - o. Rettungswesen,
 - p. Aufsicht über die Berufe des Gesundheitswesens,
-- q. Aufsicht über die Einrichtungen der Gesundheitspflege,
+- q. \* Aufsicht über die Einrichtungen der Gesundheitsversorgung mit Ausnahme der spitalexternen Pflege,
 - r. Heilmittel-, Betäubungsmittel- und Giftkontrolle,
 - s. Lebensmittelkontrolle,
-- t. Vollzug Krankenversicherungsgesetz,
+- t. \* Vollzug Krankenversicherungsgesetz mit Ausnahme der spitalexternen Pflege,
 - u. \* Veterinärwesen.
 
 ###### Art. A1-3 Departement Bildung und Kultur
@@ -429,7 +464,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - p. Arbeitnehmerschutz,
 - q. Seilbahnen und Skilifte,
 - r. Sozialwesen, Kindes- und Erwachsenenschutz,
-- s. Altersbetreuung,
+- s. \* spitalexterne Pflege und Betreuung,
 - t. Opferhilfe,
 - u. Sozialversicherungen und Kinderzulagen.
 
@@ -457,7 +492,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - s. Begleitung des Rechnungswesens und der Rechtsetzung im Justizbereich,
 - t. Gebäudeversicherung und Kulturschadenfonds.
 
-# A2. Anhang II: Detailorganisation der Departemente und der Staatskanzlei (Art. 24 Abs. 2)[^6]
+# A2. Anhang II: Detailorganisation der Departemente und der Staatskanzlei (Art. 24 Abs. 2)[^5]
 
 ###### Art. A2-1 Staatskanzlei
 
@@ -475,6 +510,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
   -  …
   -  Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+  -  Digitale Verwaltung
 
 ###### Art. A2-2 \* Departement Finanzen und Gesundheit
 
@@ -487,7 +523,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - b. Hauptabteilung Personal und Organisation
   -  Lohnwesen und Personalsysteme
   -  Anlauf- und Meldestelle (administrativ zugewiesen)
-  -  Abteilung Informatik
+  -  …
 - c. Hauptabteilung Steuern
   -  Abteilung natürliche Personen
   -  Abteilung juristische Personen
@@ -503,7 +539,12 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  …
   -  Lebensmittelkontrolle
   -  Kantonstierärztlicher Dienst
+  -  Koordination Gesundheit (KOGE)
 - e. \* …
+- f. \* Hauptabteilung Informatik
+  -  Projekte
+  -  Infrastruktur und Betrieb
+  -  Helpdesk und Support
 
 ###### Art. A2-3 \* Departement Bildung und Kultur
 
@@ -511,7 +552,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 - a. Departementssekretariat
   -  Beschwerdewesen
-  -  Ausbildungsbeiträge
+  -  …
 - b. Hauptabteilung Volksschule und Sport
   -  Sport
   -  Sonderpädagogik
@@ -526,7 +567,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - c. Hauptabteilung Höheres Schulwesen und Berufsbildung
   -  Berufsbildung
   -  …
-  -  Berufsberatung
+  -  Berufsberatung und Ausbildungsbeiträge
   -  Fach-/Fachhochschulen, Universitäten
   -  Kantonsschule mit Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   -  Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
@@ -607,9 +648,10 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Abteilung Grundbuchamt
 - c. Hauptabteilung Soziales
   -  Zentrale Dienste
-  -  Heimfragen
+  -  Behindertenfragen
   -  Asylwesen
   -  Kommission für Behindertenbauten
+  -  Pflege und Betreuung
   -  Abteilung Kindes- und Erwachsenenschutz
   -  Kindes- und Erwachsenenschutz
   -  Erbschaft
@@ -643,14 +685,14 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Abteilung Zivilschutz
   -  Schutzbauten
 - d. Hauptabteilung Justiz
-  -  Abteilung Verwaltungspolizei
-  -  Gewerbepolizei
   -  Messwesen
-  -  Justizvollzug
+  -  Abteilung Justizvollzug
+  -  …
   -  Gefängnis
   -  Abteilung Migration und Passbüro
   -  Strassenverkehrs- und Schifffahrtsamt
   -  Betreibungs- und Konkursamt
+  -  Konkursamt
   -  Zivilstands- und Bürgerrechtsdienst
   -  Zivilstandsamt
 - e. Hauptabteilung Staats- und Jugendanwaltschaft (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
@@ -771,6 +813,39 @@ SBE IX/6 318
 | 29.03.2022 | 01.08.2022 | Art. A2-1 Abs. 1, a., 0.10. | aufgehoben | SBE 2022 15 |
 | 29.03.2022 | 01.08.2022 | Art. A2-3 Abs. 1, b., 0.3. | aufgehoben | SBE 2022 15 |
 | 29.03.2022 | 01.08.2022 | Art. A2-3 Abs. 1, b., 0.5. | geändert | SBE 2022 15 |
+| 14.06.2022 | 01.01.2023 | Art. A2-6 Abs. 1, d., 4.1. | eingefügt | SBE 2022 25 |
+| 06.09.2022 | 01.01.2023 | Art. A2-6 Abs. 1, d., 0.1. | eingefügt | SBE 2022 45 |
+| 06.09.2022 | 01.01.2023 | Art. A2-6 Abs. 1, d., 1. | geändert | SBE 2022 45 |
+| 06.09.2022 | 01.01.2023 | Art. A2-6 Abs. 1, d., 1.1. | aufgehoben | SBE 2022 45 |
+| 06.09.2022 | 01.01.2023 | Art. A2-6 Abs. 1, d., 1.2. | aufgehoben | SBE 2022 45 |
+| 06.09.2022 | 01.01.2023 | Art. A2-6 Abs. 1, d., 1.3. | aufgehoben | SBE 2022 45 |
+| 08.11.2022 | 01.01.2023 | Art. 33 | Sachüberschrift geänd. | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33 Abs. 1 | geändert | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33 Abs. 1, a. | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33 Abs. 1, b. | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33 Abs. 2 | aufgehoben | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33 Abs. 3 | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33 Abs. 4 | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33a | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33b | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 33c | eingefügt | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 36 | Sachüberschrift geänd. | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. 36 Abs. 1 | geändert | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, g. | geändert | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, i. | geändert | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, r. | geändert | SBE 2022 48 |
+| 08.11.2022 | 01.01.2023 | Art. A1-1 Abs. 1, s. | eingefügt | SBE 2022 48 |
+| 29.11.2022 | 01.01.2023 | Art. A1-2 Abs. 1, q. | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. A1-2 Abs. 1, t. | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. A1-5 Abs. 1, s. | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. A2-2 Abs. 1, d., 0.7. | eingefügt | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. A2-5 Abs. 1, c., 0.2. | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. A2-5 Abs. 1, c., 0.5. | eingefügt | SBE 2022 55 |
+| 20.12.2022 | 01.01.2023 | Art. A2-1 Abs. 1, a., 0.12. | eingefügt | SBE 2022 66 |
+| 20.12.2022 | 01.01.2023 | Art. A2-2 Abs. 1, b., 1. | aufgehoben | SBE 2022 66 |
+| 20.12.2022 | 01.01.2023 | Art. A2-2 Abs. 1, f. | eingefügt | SBE 2022 66 |
+| 03.01.2023 | 01.01.2023 | Art. A2-3 Abs. 1, a., 0.2. | aufgehoben | SBE 2023 01 |
+| 03.01.2023 | 01.01.2023 | Art. A2-3 Abs. 1, c., 0.2. | geändert | SBE 2023 01 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -781,11 +856,29 @@ SBE IX/6 318
 | Art. 5 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. 24a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
 | Art. 26 Abs. 4 | 03.02.2015 | 01.04.2015 | eingefügt | SBE 2015 02 |
+| Art. 33 | 08.11.2022 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 48 |
+| Art. 33 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
+| Art. 33 Abs. 1, a. | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 33 Abs. 1, b. | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 33 Abs. 2 | 08.11.2022 | 01.01.2023 | aufgehoben | SBE 2022 48 |
+| Art. 33 Abs. 3 | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 33 Abs. 4 | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 33a | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 33b | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 33c | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. 36 | 08.11.2022 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 48 |
+| Art. 36 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
+| Art. A1-1 Abs. 1, g. | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
+| Art. A1-1 Abs. 1, i. | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
 | Art. A1-1 Abs. 1, k. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
 | Art. A1-1 Abs. 1, n. | 25.01.2011 | 01.02.2011 | aufgehoben | SBE XII/1 8 |
 | Art. A1-1 Abs. 1, p. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-1 Abs. 1, q. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A1-1 Abs. 1, r. | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
+| Art. A1-1 Abs. 1, s. | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
 | Art. A1-2 Abs. 1, k1. | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
+| Art. A1-2 Abs. 1, q. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. A1-2 Abs. 1, t. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. A1-2 Abs. 1, u. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A1-3 Abs. 1, a. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, c. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
@@ -795,14 +888,17 @@ SBE IX/6 318
 | Art. A1-3 Abs. 1, r. | 29.03.2022 | 01.08.2022 | eingefügt | SBE 2022 15 |
 | Art. A1-5 Abs. 1, e. | 16.12.2014 | 01.01.2015 | geändert | SBE 2014 69 |
 | Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
+| Art. A1-5 Abs. 1, s. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. A1-6 Abs. 1, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A2-1 Abs. 1, a., 0.10. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-1 Abs. 1, a., 0.10. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
+| Art. A2-1 Abs. 1, a., 0.12. | 20.12.2022 | 01.01.2023 | eingefügt | SBE 2022 66 |
 | Art. A2-2 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-2 | 10.05.2011 | 01.06.2011 | totalrevidiert | SBE XII/2 122 |
 | Art. A2-2 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-2 Abs. 1, b., 0.2. | 17.09.2013 | 01.01.2014 | eingefügt | SBE 2013 34 |
+| Art. A2-2 Abs. 1, b., 1. | 20.12.2022 | 01.01.2023 | aufgehoben | SBE 2022 66 |
 | Art. A2-2 Abs. 1, c., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-2 Abs. 1, c., 2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-2 Abs. 1, c., 5. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
@@ -810,8 +906,11 @@ SBE IX/6 318
 | Art. A2-2 Abs. 1, c., 5.2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-2 Abs. 1, d., 0.4. | 23.12.2013 | 01.01.2014 | aufgehoben | SBE 2014 01 |
 | Art. A2-2 Abs. 1, d., 0.6. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
+| Art. A2-2 Abs. 1, d., 0.7. | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
 | Art. A2-2 Abs. 1, e. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 22 |
+| Art. A2-2 Abs. 1, f. | 20.12.2022 | 01.01.2023 | eingefügt | SBE 2022 66 |
 | Art. A2-3 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
+| Art. A2-3 Abs. 1, a., 0.2. | 03.01.2023 | 01.01.2023 | aufgehoben | SBE 2023 01 |
 | Art. A2-3 Abs. 1, b., 0.3. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
 | Art. A2-3 Abs. 1, b., 0.3. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
 | Art. A2-3 Abs. 1, b., 0.4. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
@@ -819,6 +918,7 @@ SBE IX/6 318
 | Art. A2-3 Abs. 1, b., 0.5. | 29.03.2022 | 01.08.2022 | geändert | SBE 2022 15 |
 | Art. A2-3 Abs. 1, b., 2.2. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
 | Art. A2-3 Abs. 1, c., 0.1.1. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
+| Art. A2-3 Abs. 1, c., 0.2. | 03.01.2023 | 01.01.2023 | geändert | SBE 2023 01 |
 | Art. A2-3 Abs. 1, c., 1. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
 | Art. A2-3 Abs. 1, c., 2. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
 | Art. A2-3 Abs. 1, c., 3. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
@@ -852,6 +952,8 @@ SBE IX/6 318
 | Art. A2-5 Abs. 1, b., 3.3. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, b., 3.4. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, c., 0.1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, c., 0.2. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. A2-5 Abs. 1, c., 0.5. | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
 | Art. A2-5 Abs. 1, c., 1.2. | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. A2-5 Abs. 1, c., 2.2. | 24.06.2015 | 01.01.2016 | geändert | SBE 2015 36 |
 | Art. A2-5 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
@@ -867,7 +969,13 @@ SBE IX/6 318
 | Art. A2-6 Abs. 1, c., 1. | 04.05.2021 | 01.06.2021 | geändert | SBE 2021 13 |
 | Art. A2-6 Abs. 1, c., 2. | 04.05.2021 | 01.06.2021 | eingefügt | SBE 2021 13 |
 | Art. A2-6 Abs. 1, c., 2.1. | 04.05.2021 | 01.06.2021 | eingefügt | SBE 2021 13 |
+| Art. A2-6 Abs. 1, d., 0.1. | 06.09.2022 | 01.01.2023 | eingefügt | SBE 2022 45 |
+| Art. A2-6 Abs. 1, d., 1. | 06.09.2022 | 01.01.2023 | geändert | SBE 2022 45 |
+| Art. A2-6 Abs. 1, d., 1.1. | 06.09.2022 | 01.01.2023 | aufgehoben | SBE 2022 45 |
+| Art. A2-6 Abs. 1, d., 1.2. | 06.09.2022 | 01.01.2023 | aufgehoben | SBE 2022 45 |
+| Art. A2-6 Abs. 1, d., 1.3. | 06.09.2022 | 01.01.2023 | aufgehoben | SBE 2022 45 |
 | Art. A2-6 Abs. 1, d., 1.4. | 25.06.2019 | 01.07.2019 | eingefügt | SBE 2019 13 |
+| Art. A2-6 Abs. 1, d., 4.1. | 14.06.2022 | 01.01.2023 | eingefügt | SBE 2022 25 |
 | Art. A2-6 Abs. 1, d., 5. | 18.12.2018 | 01.01.2019 | geändert | SBE 2018 51 |
 | Art. A2-6 Abs. 1, d., 5.1. | 18.12.2018 | 01.01.2019 | eingefügt | SBE 2018 51 |
 | Art. A2-6 Abs. 1, e., 1. | 11.05.2021 | 01.07.2021 | geändert | SBE 2021 14 |
@@ -881,6 +989,5 @@ SBE IX/6 318
 [^1]: GS I A/1/1
 [^2]: GS II A/3/2
 [^3]: GS III G/1
-[^4]: GS II A/7
-[^5]: GS V H
-[^6]: Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
+[^4]: GS V H
+[^5]: Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
