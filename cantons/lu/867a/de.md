@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/3677/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4025/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Betreuungs- und Pflegegesetz \*
 
 (BPV)
 
-vom 30.11.2010 (Stand 01.01.2021)
+vom 30.11.2010 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7 Absatz 2, 11 und 13 Absatz 5 des Betreuungs- und Pflegegesetzes (BPG) vom 13. September 2010[^1],
+gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7 Absatz 2, 11, 12a Absatz 4 und 13 Absatz 5 des Betreuungs- und Pflegegesetzes (BPG) vom 13. September 2010[^1],
 
 auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
@@ -42,7 +42,7 @@ beschliesst:
 - a. der Betrieb über ein Konzept verfügt, das namentlich über die Trägerschaft, die Organisation, die angebotene Betreuung und Pflege, die Finanzierung und die Qualitätssicherung Auskunft gibt,
 - b. der Nachweis einer ausreichenden wirtschaftlichen Grundlage für die Erbringung des Angebots erbracht wird,
 - c der Betrieb über eine Haftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit seinem Angebot verbunden sind, verfügt,
-- d. die Leitung des Betriebs über die nötigen fachlichen Kompetenzen verfügt und vertrauenswürdig ist,
+- d. \* die Leitung des Betriebs sowie die Leitung der Pflege und Betreuung über die nötigen fachlichen Kompetenzen verfügen und vertrauenswürdig sind,
 - e. der Betrieb über das für die Erbringung der Leistungen erforderliche Fachpersonal und über zweckmässige, den gesetzlichen Vorschriften entsprechende Einrichtungen und Gebäulichkeiten verfügt,
 - f. für eine den Bedürfnissen der beherbergten, betreuten und gepflegten Personen angemessene Betreuung, Pflege und Ernährung gesorgt und die ärztliche Versorgung gewährleistet ist,
 - g. das Betreuungsverhältnis in schriftlichen Verträgen geregelt ist, woraus ersichtlich ist, welche Leistungen die Einrichtung erbringt und welches Entgelt dafür geschuldet ist.
@@ -111,15 +111,19 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 ###### § 3a \* Anforderungen
 
-<sup>1</sup> Die Leistungserbringer der ambulanten Krankenpflege führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung ist das Finanzmanual 2011 des "Spitex Verbandes Schweiz" massgebend.
+<sup>1</sup> Die Leistungserbringer der ambulanten Krankenpflege und der Krankenpflege im Pflegeheim und in Tages- und Nachtstrukturen führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Bei mehreren Betriebsstandorten sind die Leistungsstatistik und die Kostenrechnung pro Zahlstellenregister-Nummer (ZSR-Nummer) zu führen. \*
 
-<sup>2</sup> Die Leistungserbringer der Krankenpflege im Pflegeheim sowie die Tages- und Nachtstrukturen führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime, Version 2019» sowie «Anlagebuchhaltung für Alters- und Pflegeheime, Version 2019» von Curaviva Schweiz, H+ Die Spitäler der Schweiz und Senesuisse massgebend. Bei mehreren Betriebsstandorten sind die Kostenrechnung und die Leistungsstatistik pro Zahlstellenregister-Nummer (ZSR-Nummer) zu führen. \*
+<sup>2</sup> Für die Kostenrechnung massgebend sind \*
 
-<sup>3</sup> Die Dienststelle Soziales und Gesellschaft erlässt nach Rücksprache mit dem Finanzdepartement Weisungen zur Gewährleistung einer einheitlichen Kostenrechnung.
+- a. \* bei der ambulanten Krankenpflege das «Handbuch zum Rechnungswesen für Spitex-Organisationen, Version 2020» der Spitex Schweiz,
+- b. \* bei der Krankenpflege im Pflegeheim die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime, Version 2019» sowie «Anlagebuchhaltung für Alters- und Pflegeheime, Version 2019» von Curaviva Schweiz, H+ Die Spitäler der Schweiz und Senesuisse,
+- c. \* bei den Tages- und Nachtstrukturen das Instrument «KORE Light TONS» der Interessengemeinschaft Tages- und Nachtstrukturen.
+
+<sup>3</sup> Die Dienststelle Soziales und Gesellschaft erlässt nach Rücksprache mit dem Finanzdepartement Weisungen zur Gewährleistung einer einheitlichen Kostenrechnung und zur Berichterstattung. \*
 
 ###### § 3b \* Revisionsstelle
 
-<sup>1</sup> Die Leistungserbringer haben sich von einer anerkannten Revisionsstelle bestätigen zu lassen, dass ihre Kostenrechnung den Anforderungen gemäss § 3a entspricht.
+<sup>1</sup> Die Leistungserbringer haben sich von einer anerkannten Revisionsstelle bestätigen zu lassen, dass ihre Kostenrechnung den Anforderungen gemäss § 3a entspricht. Die Revisionsstelle hat ihre Feststellungen in einem Bericht festzuhalten. \*
 
 # 2 … \*
 
@@ -149,9 +153,9 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>1</sup> Für die Erfassung des Pflegebedarfs bei der Krankenpflege im Pflegeheim und in Tages- und Nachtstrukturen können die Leistungserbringer unter folgenden Systemen wählen:
 
-- a. BESA 99 mit Leistungskatalog 2005: Die Umrechnung erfolgt mit 3,06 Minuten pro BESA-Punkt,
-- b. BESA Version 4.0 mit Leistungskatalog 2010,
-- c. RAI/RUG in der Version CH-Index 2011 (gemäss Anhang 1).
+- a. \* …
+- b. \* BESA Leistungskatalog 2020,
+- c. \* RAI CH-Index 2016.
 
 ## 2.2 … \*
 
@@ -249,10 +253,12 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>2</sup> Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden und der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2. \*
 
-<sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Ebenfalls angerechnet werden können: \*
+<sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Sofern sich der Leistungserbringer massgeblich an der Ausbildung beteiligt, können ebenfalls angerechnet werden: \*
 
-- a. \* Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung FA vorbereiten, für das Ausbildungsniveau Tertiärstufe für maximal ein Jahr,
-- b. \* Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Pflege beziehungsweise Betreuung EFZ (Validationsverfahren) mit maximal zwei Jahren. Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden oder die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich in Ausbildung zum dipl. Pflegefachmann HF oder zur dipl. Pflegefachfrau HF befinden, sind nur für den Hauptausbildungsbetrieb anrechenbar. Solche, die sich in Ausbildung zum Fachmann oder zur Fachfrau Gesundheit EFZ oder Betreuung EFZ befinden und deren Praktikum sechs Monate oder weniger dauert, dürfen von dem Leistungserbringer angerechnet werden, mit welchem der Lehrvertrag besteht.
+- a. \* Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung FA vorbereiten, für das Ausbildungsniveau Tertiärstufe mit maximal eineinhalb Jahren,
+- b. \* Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Gesundheit beziehungsweise Betreuung EFZ (Validations- und Qualifikationsverfahren) mit maximal zwei Jahren.
+
+<sup>4</sup> Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden oder die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich in Ausbildung zum dipl. Pflegefachmann HF oder zur dipl. Pflegefachfrau HF befinden, sind nur für den Hauptausbildungsbetrieb anrechenbar. Solche, die sich in Ausbildung zum Fachmann oder zur Fachfrau Gesundheit EFZ oder Betreuung EFZ befinden und deren Praktikum sechs Monate oder weniger dauert, dürfen von dem Leistungserbringer angerechnet werden, mit welchem der Lehrvertrag besteht. \*
 
 ###### § 5h \* Ausbildungsbeitrag
 
@@ -272,6 +278,20 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>2</sup> Gegen Entscheide der Kommission ist die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig.
 
+# 2b Sicherstellung der Aufenthaltstaxen \*
+
+###### § 5k \*
+
+<sup>1</sup> Die Wohnsitzgemeinde hat eine Kostengutsprache für die Sicherstellung der von der pflegebedürftigen Person selbst zu tragenden Kosten des Aufenthalts im Pflegeheim (Hotellerie und Betreuung) zu leisten, wenn die pflegebedürftige Person über ein Vermögen von weniger als 10 000 Franken verfügt.
+
+<sup>2</sup> Die Kostengutsprache beläuft sich auf ein Monatsbetreffnis der selbst zu tragenden Kosten, maximal jedoch auf 6000 Franken.
+
+<sup>3</sup> Eine Forderung des Pflegeheimes gilt als von der pflegebedürftigen Person oder deren Erben nicht einbringlich, wenn
+
+- a. gegen die pflegebedürftige Person Verlustscheine bestehen,
+- b. eine konkursamtliche Nachlassliquidation eröffnet wurde oder
+- c. die fehlenden finanziellen Mittel anderweitig nachgewiesen sind.
+
 # 3 Schlussbestimmungen
 
 ###### § 6
@@ -286,26 +306,15 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>3</sup> Für Leistungserbringer der ambulanten Krankenpflege ist im Erhebungsjahr 2022 ein Erfüllungsgrad von 50 Prozent und im Erhebungsjahr 2023 ein Erfüllungsgrad von 75 Prozent des Soll-Wertes massgebend.
 
-# A1 Anhang 1: CH-Index 2011 (§ 4a Abs. 1c) \*
+###### § 8 \* Übergangsbestimmung der Änderung vom 20. Dezember 2022
+
+<sup>1</sup> Die Führung der Kostenrechnung durch die Leistungserbringer der ambulanten Krankenpflege gemäss § 3a Absatz 2a und die Erfassung des Pflegebedarfs durch die Leistungserbringer der Krankenpflege im Pflegheim und in Tages- und Nachtstrukturen gemäss § 4a Absatz 1 haben spätestens ab 1. Januar 2024 zu erfolgen. Solange die Umstellung nicht vollzogen ist, gelten diesbezüglich die Vorgaben gemäss dem bisherigen Recht.
+
+# A1 … \*
 
 ###### § A1-1 \*
 
-<sup>1</sup>
-
-| Pflegestufe | Pflegeaufwand in Minuten pro Tag | Index PF | Original-RUGs |
-|---|---|---|---|
-| 1 | bis 20 | 0.095 | PA0 |
-| 2 | 21–40 | 0.285 | PA1 |
-| 3 | 41–60 | 0.476 | BA1, PA2 |
-| 4 | 61–80 | 0.666 | IA1, BA2 |
-| 5 | 81–100 | 0.857 | PB1, PB2, BB1 |
-| 6 | 101–120 | 1.046 | CA1, IB1, PC1, BB2, PC2 |
-| 7 | 121–140 | 1.237 | IA2, IB2, CA2 |
-| 8 | 141–160 | 1.427 | PD1, PD2, CB1, RMA, RLA |
-| 9 | 161–180 | 1.617 | CB2, SSA, RMB, CC1 |
-| 10 | 181–200 | 1.807 | SSB, PE1, RLB, CC2, PE2 |
-| 11 | 201–220 | 1.998 | SSC, SE1 |
-| 12 | ab 221 | 2.188 | RMC, SE2, SE3 |
+<sup>1</sup> … \*
 
 # A2 Anhang 2: Anrechenbare Kosten (§§ 5e Abs. 2 und 5g Abs. 2) \*
 
@@ -359,12 +368,14 @@ G 2010 308
 | Erlasstitel | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | Ingress | 03.12.2013 | 01.01.2014 | geändert | G 2013 630 |
 | Ingress | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| Ingress | 10.01.2023 | 01.01.2023 | geändert | G 2023-009 |
 | Titel 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 1 | 17.01.2017 | 01.02.2017 | Titel geändert | G 2017-009 |
 | § 1 Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 1 Abs. 2 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
 | Titel 1a | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | § 1a | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 1a Abs. 1, d. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 1b | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | § 1c | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | Titel 1b | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
@@ -374,8 +385,15 @@ G 2010 308
 | § 3 Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | Titel 1b.2 | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | § 3a | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 3a Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 3a Abs. 2 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 3a Abs. 2 | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
+| § 3a Abs. 2, a. | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
+| § 3a Abs. 2, b. | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
+| § 3a Abs. 2, c. | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
+| § 3a Abs. 3 | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 3b | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 3b Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | Titel 2 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
 | Titel 2.1 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
 | Titel 1b.3 | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
@@ -390,6 +408,9 @@ G 2010 308
 | § 4 Abs. 5 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
 | § 4 Abs. 5, c. | 03.12.2013 | 01.01.2014 | geändert | G 2013 630 |
 | § 4a | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 4a Abs. 1, a. | 20.12.2022 | 01.01.2023 | aufgehoben | G 2022-085 |
+| § 4a Abs. 1, b. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
+| § 4a Abs. 1, c. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | Titel 2.2 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
 | Titel 1b.4 | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | Titel 2a | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
@@ -432,16 +453,25 @@ G 2010 308
 | § 5g | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5g Abs. 2 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5g Abs. 3 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5g Abs. 3 | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 5g Abs. 3, a. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5g Abs. 3, a. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 5g Abs. 3, a. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 5g Abs. 3, b. | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
+| § 5g Abs. 3, b. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
+| § 5g Abs. 4 | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
 | § 5h | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5i | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5j | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| Titel 2b | 10.01.2023 | 01.01.2023 | eingefügt | G 2023-009 |
+| § 5k | 10.01.2023 | 01.01.2023 | eingefügt | G 2023-009 |
 | § 7 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 8 | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
 | Titel A1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
 | Titel A1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| Titel A1 | 20.12.2022 | 01.01.2023 | aufgehoben | G 2022-085 |
 | § A1-1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
+| § A1-1 Abs. 1 | 20.12.2022 | 01.01.2023 | aufgehoben | G 2022-085 |
 | Titel A2 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A2-1 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A2-1 Abs. 1, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
@@ -594,8 +624,29 @@ G 2010 308
 | 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | umbenannt | G 2020-094 |
 | 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
 | 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | geändert | G 2020-094 |
+| 20.12.2022 | 01.01.2023 | § 1a Abs. 1, d. | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3a Abs. 1 | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3a Abs. 2 | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3a Abs. 2, a. | eingefügt | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3a Abs. 2, b. | eingefügt | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3a Abs. 2, c. | eingefügt | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3a Abs. 3 | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 3b Abs. 1 | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 4a Abs. 1, a. | aufgehoben | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 4a Abs. 1, b. | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 4a Abs. 1, c. | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 5g Abs. 3 | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 5g Abs. 3, a. | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 5g Abs. 3, b. | geändert | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 5g Abs. 4 | eingefügt | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § 8 | eingefügt | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | Titel A1 | aufgehoben | G 2022-085 |
+| 20.12.2022 | 01.01.2023 | § A1-1 Abs. 1 | aufgehoben | G 2022-085 |
+| 10.01.2023 | 01.01.2023 | Ingress | geändert | G 2023-009 |
+| 10.01.2023 | 01.01.2023 | Titel 2b | eingefügt | G 2023-009 |
+| 10.01.2023 | 01.01.2023 | § 5k | eingefügt | G 2023-009 |
 
-[^1]: SRL Nr. 867 (G 2010 276)
+[^1]: SRL Nr. 867
 [^2]: SR 832.112.31. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 832.10
 [^4]: SRL Nr. 800a
