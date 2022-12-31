@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Verordnung vom 28. Oktober 2015 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-771-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-771-20230101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren für den Tierverkehr
 
 (GebV-TVD)
 
-vom 28. Oktober 2015 (Stand am 1. Januar 2021)
+vom 28. Oktober 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -74,8 +74,8 @@ Anhang
 | 1.1.2 für Tiere der Schaf- und der Ziegengattung: |  |
 | 1.1.2.1 Doppelohrmarke ohne Mikrochip | –.75 |
 | 1.1.2.2 Doppelohrmarke mit Mikrochip | 1.75 |
-| 1.1.2.3 Einzelohrmarke zur Nachkennzeichnung ohne Mikrochip | –.25 |
-| 1.1.2.4 Einzelohrmarke zur Nachkennzeichnung mit Mikrochip | 1.25 |
+| 1.1.2.3 ... |  |
+| 1.1.2.4 ... |  |
 | [tab]1.1.2.5 Doppelohrmarke für Kleinrassen ohne Mikrochip | 2.10 |
 | 1.1.3 für Tiere der Schweinegattung: |  |
 | [tab]1.1.3.1 Einzelohrmarke ohne Mikrochip | –.25 |
