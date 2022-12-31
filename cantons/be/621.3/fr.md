@@ -3,150 +3,72 @@ jurisdiction: "BE"
 number: "621.3"
 title: "Gesetz über den SNB-Gewinnausschüttungsfonds"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/134467/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24101"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi sur le Fonds des distributions du bénéfice de la BNS (LFBNS)
 
-621.3
-
-Loi
-sur le Fonds des distributions du bénéfice de la BNS (LFBNS)
-du 17.11.2015 (état au 01.01.2018)
+du 17.11.2015 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
+
 sur proposition du Conseil-exécutif,
+
 arrête :
-Art. 1
-But
-1
-Le Fonds des distributions du bénéfice de la BNS a pour but de régulariser
-les recettes découlant des distributions du bénéfice de la Banque nationale
-suisse (BNS) au canton.
-2
 
-Il s’agit d’un financement spécial au sens de la législation sur le pilotage des
-finances et des prestations.
-Art. 2
-Alimentation
-1
-Le Fonds est alimenté lorsque le montant de la part du bénéfice allouée au
-canton en vertu de la convention entre le Département fédéral des finances et
-la Banque nationale suisse (convention sur la distribution du bénéfice de la
-BNS) est en augmentation. La somme versée au Fonds correspond à la différence entre le montant ordinaire et le montant supérieur de la part du bénéfice
-distribuée.
-2
+###### Art. 1 But
 
-Le Fonds n’est alimenté que si les exigences du frein à l’endettement appliqué au compte de fonctionnement et au compte des investissements sont respectées pour l’exercice au débit duquel l’alimentation est portée.
-3
+<sup>1</sup> Le Fonds des distributions du bénéfice de la BNS a pour but de régulariser les recettes découlant des distributions du bénéfice de la Banque nationale suisse (BNS) au canton.
 
-Toute avance au Fonds prélevée sur le compte de fonctionnement est proscrite.
-4
+<sup>2</sup> Il s’agit d’un financement spécial au sens de la législation sur le pilotage des finances et des prestations.
 
-Le montant maximal de la fortune du Fonds est fixé à 250 millions de francs.
+###### Art. 2–5 \*…
 
-* Tableaux des modifications à la fin du document
-16-033
+###### Art. 5a \* Dissolution
 
-621.3
+<sup>1</sup> Le Fonds est dissous par étapes à partir du 1<sup>er</sup> janvier 2023.
 
-2
+<sup>2</sup> Le prélèvement est effectué chaque année à concurrence du montant nécessaire au financement des besoins supplémentaires en matière d'investissement. Est considéré comme supplémentaire tout investissement nécessaire dont le montant annuel est supérieur au montant ordinaire de 450 millions de francs.
 
-Art. 3
-Prélèvement
-1
-Des ressources sont prélevées sur le Fonds lorsque le montant de la part du
-bénéfice allouée au canton en vertu de la convention sur la distribution du bénéfice de la BNS est en diminution. La somme prélevée sur le Fonds correspond à la différence entre le montant ordinaire et le montant inférieur de la part
-du bénéfice distribuée.
-2
+<sup>2a</sup> Le prélèvement ne nécessite pas d’amortissement au sens de l’article 51, alinéa 3 de la loi du 15 juin 2022 sur les finances (LFin)[^1]. \*
 
-Les prélèvements sont effectués en faveur du compte de fonctionnement,
-sans affectation déterminée.
-Art. 4
-Alimentation comptabilisée sur l’exercice 2015
-1
-Sur l’exercice 2015, le Fonds est alimenté à hauteur de la part du bénéfice
-que la BNS distribue au canton pour l’exercice 2014.
-Art. 5 *
+<sup>3</sup> Le 31 décembre 2030, les ressources restantes seront créditées au compte de résultats de 2031 si le Fonds n'a pas encore été intégralement dissous.
 
-…
+###### Art. 6 Entrée en vigueur, limitation de la durée de validité
 
-Art. 6
-Entrée en vigueur, limitation de la durée de validité
-1
-La présente loi entre en vigueur avec effet rétroactif au 31 décembre 2015
-pour une durée allant jusqu’au 31 décembre 2023.
+<sup>1</sup> La présente loi entre en vigueur avec effet rétroactif au 31 décembre 2015 pour une durée allant jusqu’au 31 décembre 2030. \*
 
-Berne, le 17 novembre 2015
+Berne, le 17 novembre 2015 Au nom du Grand Conseil, le président: Jost le secrétaire général: Trees
 
-Au nom du Grand Conseil,
-le président: Jost
-le secrétaire général: Trees
-
-Extrait du procès-verbal du Conseil-exécutif du 27 avril 2016
-Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait
-usage du droit de demander le vote populaire contre la loi sur le Fonds des
-distributions du bénéfice de la BNS (LFBNS).
-La loi doit être insérée dans le Recueil officiel des lois bernoises.
-Certifié exact
-Le chancelier: Auer
-
-3
-
-621.3
+Extrait du procès-verbal du Conseil-exécutif du 27 avril 2016 Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait usage du droit de demander le vote populaire contre la loi sur le Fonds des distributions du bénéfice de la BNS (LFBNS). La loi doit être insérée dans le Recueil officiel des lois bernoises. Certifié exact Le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-17.11.2015
-12.06.2017
 
-Entrée en vigueur
-31.12.2015
-01.01.2018
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 5
-
-première version
-abrogé
-
-16-033
-18-047
-
-621.3
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 17.11.2015 | 31.12.2015 | Texte législatif | première version | 16-033 |
+| 12.06.2017 | 01.01.2018 | Art. 5 | abrogé | 18-047 |
+| 08.03.2022 | 01.01.2023 | Art. 5a | introduit | 22-072 |
+| 08.03.2022 | 01.01.2023 | Art. 6 al. 1 | modifié | 22-072 |
+| 11.09.2024 | 01.01.2023 | Art. 2 | abrogé | 25-016 |
+| 11.09.2024 | 01.01.2023 | Art. 3 | abrogé | 25-016 |
+| 11.09.2024 | 01.01.2023 | Art. 4 | abrogé | 25-016 |
+| 11.09.2024 | 01.01.2023 | Art. 5a al. 2a | introduit | 25-016 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 17.11.2015 | 31.12.2015 | première version | 16-033 |
+| Art. 2 | 11.09.2024 | 01.01.2023 | abrogé | 25-016 |
+| Art. 3 | 11.09.2024 | 01.01.2023 | abrogé | 25-016 |
+| Art. 4 | 11.09.2024 | 01.01.2023 | abrogé | 25-016 |
+| Art. 5 | 12.06.2017 | 01.01.2018 | abrogé | 18-047 |
+| Art. 5a | 08.03.2022 | 01.01.2023 | introduit | 22-072 |
+| Art. 5a al. 2a | 11.09.2024 | 01.01.2023 | introduit | 25-016 |
+| Art. 6 al. 1 | 08.03.2022 | 01.01.2023 | modifié | 22-072 |
 
-Texte législatif
-Art. 5
-
-17.11.2015
-12.06.2017
-
-Entrée en vigueur
-31.12.2015
-01.01.2018
-
-Modification
-
-Référence ROB
-
-première version
-abrogé
-
-16-033
-18-047
+[^1]: RSB 620.0
