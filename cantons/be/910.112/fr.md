@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202011/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la préservation des bases naturelles de la vie et des paysages *
 (OPBNP)
-du 05.11.1997 (état au 01.11.2020)
+du 05.11.1997 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 41, 44, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB)1),
@@ -32,10 +32,13 @@ La présente ordonnance contient les dispositions d'exécution de la loi cantona
 Art. 2 *
 Principe
 1
-L’Office de l’agriculture et de la nature (OAN) comprend un Service des sols. *
+L’Office de l’agriculture et de la nature (OAN) comprend un Service des
+sols. *
 2
 
 Ce service
+
+a
 
 surveille et évalue les sols au sens de l’ordonnance fédérale du 1 er juillet
 1998 sur les atteintes portées aux sols (OSol)2);
@@ -46,47 +49,40 @@ c * dresse un rapport périodique sur l’état des sols bernois et les mesures
 prises pour les exploiter durablement;
 d * a compétence pour exécuter les dispositions fédérales et cantonales
 concernant la protection des sols dans la construction;
-a
-
-1)
-
 RSB 910.1
 RS 814.12
 * Tableaux des modifications à la fin du document
 97-111
+1)
 2)
 
 910.112
-e*
-
-f*
 
 2
 
-établit des rapports spécialisés à l'intention de l'Office des affaires communales et de l’organisation du territoire (OACOT), conformément à l'article 22 du décret du 22 mars 1994 concernant la procédure d'octroi du
+e * établit des rapports spécialisés à l'intention de l'Office des affaires communales et de l’organisation du territoire (OACOT), conformément à l'article 22 du décret du 22 mars 1994 concernant la procédure d'octroi du
 permis de construire (DPC)3), lorsqu'un projet de construction hors de la
 zone à bâtir affecte des intérêts agricoles;
-établit des rapports spécialisés en cas d'utilisation de terres cultivables et
+f * établit des rapports spécialisés en cas d'utilisation de terres cultivables et
 de surfaces d'assolement.
-
 Art. 2a *
 Encouragement d’une exploitation durable des ressources *
 1
 Le Service de la protection des sols ou, dans le domaine de la protection des
 végétaux, la Station phytosanitaire (art. 21, al. 1) peut octroyer des contributions financières pour encourager les projets visant à améliorer l’utilisation durable des ressources naturelles. *
-2
-
 Il peut s’engager par voie contractuelle à verser aux exploitants et exploitantes des subventions d’encouragement pendant une certaine durée contractuelle et des indemnités pour les frais qu’ils encourent pour faire effectuer par
 des tiers les contrôles nécessaires.
+2
+
 3
 
 Le montant des subventions d’encouragement par mesure et par an s’élève à
 600 francs au plus par hectare. Les subventions que la Confédération verse le
 cas échéant simultanément pour des mesures identiques sur les mêmes surfaces sont déduites de la subvention cantonale.
-4
-
 Les contrats par lesquels le Service de la protection des sols s’engage à verser des subventions d’encouragement sont conclus selon les priorités de prévention qui résultent de la surveillance et de l’évaluation des sols par le Service
 de la protection des sols. *
+4
+
 Art. 2b *
 Versement des subventions
 1
@@ -104,11 +100,11 @@ RSB 725.1
 
 910.112
 
-3
-
 S’il s’avère nécessaire, au moment du versement des subventions, de faire
 un choix parmi les surfaces nouvellement déclarées, la préférence sera donnée aux surfaces subventionnées par la Confédération, pour autant que le versement de subventions cantonales constitue une condition préalable à l’octroi
 de subventions fédérales. *
+3
+
 Art. 2c *
 Tâches découlant de la protection des sols dans la construction
 1
@@ -132,11 +128,11 @@ Permis de construire obligatoire et exigences légales de protection du sol
 1
 Compte tenu de l'article 7 DPC, tout remodelage de terrain est soumis à l'obtention d'un permis de construire, sous réserve de l'article 6, alinéa 1, lettre i
 DPC.
-2
-
 Les remodelages de terrain hors de la zone à bâtir sont en principe soumis à
 l'exigence de l'amélioration des indices d'aptitude culturale par rapport à l'état
 antérieur du terrain (obligation d'amélioration).
+2
+
 3
 
 Ils ne doivent en principe entraîner aucune modification des couches et de la
@@ -223,19 +219,19 @@ Art. 15a * 3. Organisme responsable
 L'OAN est l'organisme responsable des projets de mise en réseau. Il élabore
 ces derniers en partenariat avec les services de coordination régionaux (SCR)
 et en les consultant. *
-2
-
 La teneur des projets de mise en réseau doit être harmonisée avec celle des
 plans et concepts nationaux et cantonaux existants. *
+2
+
 3
 
 L'OAN peut édicter des directives formelles relatives à l'harmonisation de la
 teneur des projets de mise en réseau avec celle des plans et concepts communaux et régionaux existants, ainsi qu'au mode de saisie des données, pour autant que cette mesure soit requise pour l’efficacité de l’exécution. *
-4
-
 Les projets de mise en réseau doivent être documentés électroniquement au
 moyen de géodonnées. L'OAN impose le modèle de géodonnées correspondant et veille à l'enregistrement et à la mise à jour des géodonnées dans la
 qualité requise. *
+4
+
 Art. 15b * 3a.Tâches du service de coordination régional (SCR)
 1
 Le SCR consolide le rapport de projet visé à l'article 17, alinéa 1 ainsi que le
@@ -244,18 +240,17 @@ l'OAN.
 2
 
 En vertu de l'article 20, alinéa 4, il examine chaque année les surfaces et objets de promotion de la biodiversité nouvellement déclarés pour les subventions à la mise en réseau conformément aux prescriptions de l'OAN.
-3
-
 Il désigne des consultants ou consultantes conformément à l'article 17a et
 aux prescriptions de l'OAN.
+3
+
 4
 
 Il peut recourir à tout moment à des spécialistes appropriés pour accomplir
 les tâches qui lui incombent.
-5
-
 Les autres tâches incombant au SCR sont définies, le cas échéant, dans la
 convention de prestations conclue entre ce dernier et l'OAN.
+5
 
 910.112
 
@@ -272,9 +267,9 @@ paysage et à d'autres personnes concernées.
 En accord avec l'OAN, le SCR désigne un service compétent en matière de
 gestion. Ce secrétariat peut être dirigé par l'association agricole régionale, la
 conférence régionale, la région d'aménagement ou le parc naturel régional.
+L'OAN dispose d'un siège permanent au sein du SCR. Ce siège peut être délégué à un spécialiste approprié.
 3
 
-L'OAN dispose d'un siège permanent au sein du SCR. Ce siège peut être délégué à un spécialiste approprié.
 4
 
 L'OAN peut convoquer un groupe de suivi du SCR; la convocation est impérative sur proposition d'au moins un tiers des membres du SCR. Composé de
@@ -312,11 +307,11 @@ déroger à cette règle conformément à l'annexe 4, lettre B, chiffre 5 OPD. *
 
 910.112
 
-3
-
 Si le projet de mise en réseau n'est pas abandonné, il continue d'exister pour
 huit autres années civiles sous sa forme initiale ou modifiée. Les alinéas 1 et 2
 sont applicables par analogie. *
+3
+
 4
 
 Au terme d'un délai de quatre ans après le début de la réalisation du projet, le
@@ -337,11 +332,11 @@ d’exercice de la politique agricole. *
 
 Les consultants ou consultantes sont sélectionnés avec le concours du
 SCR. *
-3
-
 L'OAN surveille les consultants ou consultantes; il recommande d'éventuelles
 mesures de perfectionnement et propose en partenariat avec la vulgarisation
 agricole des cours de perfectionnement pertinents et des excursions ciblées. *
+3
+
 Art. 18 *
 Montant des subventions
 1
@@ -358,11 +353,11 @@ Les exploitants et exploitantes ont l'obligation d'exploiter les surfaces ou les
 objets au moins jusqu'à la fin de la période de réalisation du projet de mise en
 réseau selon les directives prévues pour ce dernier et les conditions de l'OPD
 pour les surfaces et objets de promotion de la biodiversité; l'alinéa 4 est réservé. *
-2
-
 Après le terme de la période de réalisation du projet de mise en réseau, les
 exploitants et exploitantes peuvent décider s'il convient de maintenir la surface
 ou l'objet comme élément de mise en réseau pour la prochaine période de réalisation. *
+2
+
 3
 
 …*
@@ -371,12 +366,12 @@ ou l'objet comme élément de mise en réseau pour la prochaine période de réa
 
 8
 
-4
-
 En cas de réduction des taux des subventions ou de modification importante
 des conditions et modalités fixées par l'OAN ou l'OFAG au détriment des exploitants et exploitantes, ces derniers peuvent reprendre les modifications ou
 désinscrire les surfaces et objets concernés et renoncer ainsi aux subventions
 à la mise en réseau. *
+4
+
 Art. 20 *
 Demande
 1
@@ -387,10 +382,10 @@ de subvention par le biais du système cantonal d'information agricole. *
 
 …*
 
-4
-
 Le SCR vérifie chaque année les surfaces et objets de promotion de la biodiversité nouvellement déclarés pour les subventions à la mise en réseau et
 confirme à l’OAN quelles surfaces et quels objets font partie intégrante du projet de mise en réseau. Cette vérification est effectuée par un ou une spécialiste au bénéfice d’un profil de compétences complet sur les espèces prioritaires et caractéristiques et leurs besoins, ainsi que sur les conditions d’exercice de la politique agricole. *
+4
+
 5
 
 L'OAN approuve les demandes qui lui sont envoyées. Les conventions écrites
@@ -403,11 +398,11 @@ Art. 20a *
 Le canton peut verser des contributions à la qualité du paysage dans le cadre
 de projets de préservation, de promotion et de développement de paysages
 cultivés diversifiés.
-2
-
 Les contributions à la qualité du paysage ne peuvent être versées qu’à des
 exploitants et exploitantes qui ont droit à des paiements directs selon l’OPD;
 les conditions et le cadre régissant l’octroi des contributions sont régis, au surplus, par les articles 63 et 64 OPD.
+2
+
 3
 
 Les contributions ne doivent pas excéder les taux fixés à l’annexe 7, chiffre
@@ -429,19 +424,19 @@ Art. 20l * Contrôle dans les exploitations
 1
 L’OAN est responsable de l’exécution des contrôles de droit public selon
 l’article 104 OPD. *
-2
-
 Pour les contrôles selon l’alinéa 1, il fait appel à des organisations de contrôle
 accréditées selon les normes EN 45004 ou ISO/IEC 17020. *
+2
+
 3
 
 Il veille à ce que la coordination des contrôles selon l’alinéa 1 ainsi que leur
 fréquence soient conformes à l’ordonnance fédérale du 23 octobre 2013 sur la
 coordination des contrôles dans les exploitations agricoles (OCCEA) 1). *
-4
-
 Si le SCR prend connaissance de manquements aux règles d’exploitation
 cantonales, il en informe l'OAN. *
+4
+
 5
 
 …*
@@ -449,11 +444,11 @@ cantonales, il en informe l'OAN. *
 Art. 20m * Versement
 1
 L’OAN verse les subventions dans le cadre du crédit approuvé. *
-2
-
-Si le crédit budgété se révèle insuffisant, les contributions à la qualité du paysage sont, exception faite des contributions d’investissement uniques, réduites
+Si le crédit budgété se révèle insuffisant, les contributions à la qualité du pay sage sont, exception faite des contributions d’investissement uniques, réduites
 de manière linéaire et les subventions à la mise en réseau sont limitées aux
 surfaces et objets déjà soutenus l’année précédente. *
+2
+
 3–4
 
 …*
@@ -461,10 +456,10 @@ surfaces et objets déjà soutenus l’année précédente. *
 Art. 20n * Réduction, refus, remboursement
 1
 L'OAN peut réduire, refuser des subventions ou en demander le remboursement lorsque les conditions de l'article 105 OPD sont remplies. *
-2
-
 Si les conditions temporelles ne peuvent pas être respectées en raison d'un
 changement d'exploitant ou d'exploitante, il ne sera pas exigé de remboursement des subventions.
+2
+
 3
 
 Si le projet de mise en réseau (art. 17, al. 2 et 3) ou de qualité du paysage est
@@ -479,12 +474,12 @@ RS 910.15
 
 10
 
-4
-
 Si des exploitants ou exploitantes renoncent à des subventions à la mise en
 réseau (art. 19, al. 4) ou à des contributions à la qualité du paysage lors de
 modifications d’un projet en cours, il ne sera pas exigé de remboursement pour
 les prestations déjà fournies. *
+4
+
 5
 
 …*
@@ -498,11 +493,11 @@ l’agriculture contre les organismes nuisibles, l’OAN gère une Station phyto
 l'agriculture, la législation fédérale sur la santé des végétaux ainsi que, dans le
 domaine des produits phytosanitaires, la législation fédérale sur les produits
 chimiques, l’agriculture et la protection de l’environnement. *
-2
-
 Les communes sont notamment chargées d'effectuer, contre indemnisation
 selon l'article 26b, les tâches suivantes de surveillance, de prévention et de
 lutte contre les organismes nuisibles particulièrement dangereux: *
+2
+
 a * information de la population ;
 b
 réception et traitement des annonces de soupçon d’infection;
@@ -539,10 +534,10 @@ Art. 22
 Déclaration obligatoire
 1
 Toute personne soupçonnant ou constatant la présence d'organismes nuisibles soumis à une déclaration obligatoire selon les dispositions de la législation fédérale ou cantonale est tenue de le signaler au plus vite à la Station phy tosanitaire. *
-2
-
 La Station phytosanitaire transmet la déclaration à la division forestière
 concernée si des surfaces forestières sont touchées. *
+2
+
 Art. 22a *
 
 Organismes nuisibles
@@ -565,11 +560,11 @@ Art. 22b * 2. Mesures obligatoires de lutte
 1
 La Station phytosanitaire peut rendre obligatoire la lutte contre certains organismes nuisibles sur les parcelles susceptibles de constituer une menace au
 sens de l'article 22a. *
-2
-
 Les exploitants et exploitantes des parcelles concernées par l'obligation selon
 l'alinéa 1 doivent enlever et détruire les organismes nuisibles visés; au cas où
 la parcelle n'est pas exploitée, ces mesures doivent être prises par les proprié taires. *
+2
+
 3
 
 La Station phytosanitaire fixe à cette fin un délai approprié. *
@@ -578,9 +573,9 @@ La Station phytosanitaire fixe à cette fin un délai approprié. *
 
 12
 
+Si des règles d'exploitation selon la législation sur l'agriculture sont applicables aux parcelles concernées, elles doivent être respectées.
 4
 
-Si des règles d'exploitation selon la législation sur l'agriculture sont applicables aux parcelles concernées, elles doivent être respectées.
 Art. 23 *
 
 …
@@ -624,23 +619,23 @@ Les demandes de subvention doivent être déposées à la Station phytosanitaire
 
 …*
 
-3
-
 Les demandes d'indemnisation au sens de l'article 25, 3 e alinéa doivent être
 motivées et déposées immédiatement après le constat des dégâts, mais au
 plus tard dans l'année qui suit la mise en œuvre de la mesure qui les a causés.
+3
+
 Art. 26a * 4. Versement des subventions
 1
-L’OAN verse les subventions selon les articles 24 et 25 dans le cadre du cré dit approuvé.
+L’OAN verse les subventions selon les articles 24 et 25 dans le cadre du crédit approuvé.
 
 13
 
 910.112
 
-2
-
 Si le crédit approuvé s’avère insuffisant, la préférence sera donnée aux surfaces et objets subventionnés par la Confédération, pour autant que le versement de subventions cantonales constitue une condition préalable à l’octroi de
 subventions fédérales.
+2
+
 Art. 26b *
 1–2
 …*
@@ -651,10 +646,10 @@ Indemnisation des tâches communales *
 
 Les charges en personnel supportées par les communes pour les mesures
 de surveillance, de prévention et de lutte sont indemnisées selon le forfait journalier prévu par la législation fédérale. *
-2b
-
 Les mesures de lutte prises par les exploitants et exploitantes eux-mêmes
 d'entente avec le personnel de contrôle de la commune bénéficient d'une indemnisation de même ampleur. Le décompte est effectué par la commune. *
+2b
+
 3
 
 Les dépenses en machines supportées par les communes et par les personnes mandatées par elles sont indemnisées en fonction des coûts d’intervention, qui doivent être calculés selon le prix d’acquisition, la durée d’utilisation, la mise à contribution annuelle et les frais d’exploitation de la machine
@@ -683,7 +678,8 @@ Autour des stations de fécondation B est établie une zone de protection
 où seules des colonies d'abeilles de même race que celle de la station
 sont admises.
 3
-Le Service de l'apiculture publie ses mesures de protection dans la Feuille officielle cantonale et la Feuille officielle d'avis correspondante.
+Le Service de l'apiculture communique ses mesures de protection dans la
+Feuille officielle cantonale et dans l'organe de publication officiel de la commune. *
 
 910.112
 
@@ -702,11 +698,11 @@ Art. 26e * 2. Commission spécialisée
 1
 L'OAN peut nommer une commission spécialisée pour l'examen matériel
 préalable des demandes.
-2
-
 Les organisations d'élevage d'abeilles de race actives dans le canton, les organisations faîtières des sociétés apicoles des deux régions linguistiques ainsi
 que l'organisation regroupant les apiculteurs et apicultrices itinérants proposent
 chacune une personne pour les y représenter.
+2
+
 3
 
 Le Service de l'apiculture assure le secrétariat de la commission spécialisée.
@@ -769,18 +765,18 @@ Détermination des surfaces et des exploitations d’estivage donnant droit à s
 L'OAN établit avec l'aide de l'Office de l'information géographique des plans à
 l'échelle 1:5000 et des listes par communes des terrains déclives affectés à
 l'agriculture, des exploitations et pâturages d'estivage donnant droit à subvention ainsi que des pâturages communautaires attenants. *
+Il peut recourir à la collaboration des communes ou aux services de géomètres conservateurs ou géomètres conservatrices ou de particuliers.
 2
 
-Il peut recourir à la collaboration des communes ou aux services de géomètres conservateurs ou géomètres conservatrices ou de particuliers.
 3
 
 Les plans devant être mis à l'enquête publique et les listes doivent être tenus
 à jour.
-4
-
 Les exploitants et les exploitantes signalent chaque année tout changement
 survenu dans le type d’exploitation ou dans les droits d’utilisation au moyen du
 formulaire de recensement électronique en vue du versement de paiements directs en vertu de l’OPD. *
+4
+
 Art. 31 *
 Versement des subventions
 1
@@ -806,10 +802,10 @@ Les subventions cantonales ne sont versées que si le même sinistre donne
 droit à une subvention du Fonds suisse de secours en cas de dommages non
 assurables causés par les éléments, et si moins de 90 pour cent de l'ampleur
 déterminante du dommage ont été couverts.
-3
-
 L'ampleur déterminante du dommage et la procédure d'estimation sont régies
 par les directives de ce fonds.
+3
+
 4
 
 L'OAN ou l'autorité supérieure compétente en matière financière statue sur
@@ -837,13 +833,13 @@ paiements directs.
 
 910.112
 
-3
-
 Il peut créer à l’attention de ses propres services et des services suivants un
 accès par une procédure d’appel aux données des exploitants et des exploitantes, pour autant que les besoins de la vulgarisation agricole et les mandats
 confiés relevant de l’exécution de la présente ordonnance ou ceux en matière
 de police des épizooties ainsi que de protection des sols et de l’environnement
 justifient un tel accès: *
+3
+
 a
 b
 c
@@ -868,10 +864,10 @@ de mise en réseau et de qualité du paysage.
 4
 L’OAN dresse une liste de tous les droits d’accès attribués nommément à des
 personnes internes et externes à l’office.
-5
-
 L'Intendance des impôts et l'OAN limitent l'accès par appel des données de
 telle manière que les services lançant l'appel ne puissent accéder qu'aux données dont ils ont besoin pour accomplir leurs tâches.1) *
+5
+
 Art. 35
 Voies de droit
 1
@@ -882,10 +878,10 @@ Les décisions relatives aux subventions selon les articles 20m et 31 peuvent
 Les autres décisions et les décisions sur opposition peuvent être contestées
 par voie de recours auprès de la Direction de l’économie, de l'énergie et de
 l'environnement. *
-3
-
 Les décisions rendues par la Direction de l'économie, de l'énergie et de l'environnement au sujet des subventions fédérales peuvent être contestées par
 voie de recours auprès du Tribunal administratif fédéral. *
+3
+
 4
 
 La procédure cantonale de recours est régie au surplus par les dispositions
@@ -908,7 +904,7 @@ Art. 36–39 *
 Art. 40
 Modification d'un acte législatif
 1
-L'ordonnance du 4 juillet 1990 sur la protection du sol 1) est modifiée comme
+L'ordonnance du 4 juillet 1990 sur la protection du sol 3) est modifiée comme
 suit:
 Art. 41
 Abrogation d'actes législatifs
@@ -948,7 +944,7 @@ ait également eu lieu avant cette même date.
 T2 … *
 Art. T2-1 * …
 
-1)
+3)
 
 Abrogée par O du 29. 10. 2008 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB 152.221.191
 
@@ -2208,6 +2204,7 @@ Entrée en vigueur
 09.09.2020
 09.09.2020
 09.09.2020
+19.10.2022
 
 01.01.2020
 01.01.2020
@@ -2250,6 +2247,7 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2023
 
 Elément
 
@@ -2299,6 +2297,7 @@ Art. 35 al. 2
 Art. 35 al. 3
 Titre A1
 Art. A1-1
+Art. 26c al. 3
 
 modifié
 
@@ -2345,6 +2344,7 @@ modifié
 modifié
 abrogé
 abrogé
+modifié
 
 19-059
 19-059
@@ -2387,6 +2387,7 @@ abrogé
 20-090
 20-090
 20-090
+22-088
 
 27
 
@@ -3357,6 +3358,7 @@ Art. 26b al. 2a
 Art. 26b al. 2b
 Titre 5a.
 Art. 26c
+Art. 26c al. 3
 Art. 26d
 Art. 26e
 Art. 26f
@@ -3376,7 +3378,6 @@ Art. 30 al. 4
 Art. 31
 Art. 32
 Art. 33 al. 4
-Art. 34
 
 03.09.2003
 18.10.2006
@@ -3402,6 +3403,7 @@ Art. 34
 09.09.2020
 14.11.2018
 14.11.2018
+19.10.2022
 14.11.2018
 14.11.2018
 14.11.2018
@@ -3421,7 +3423,6 @@ Art. 34
 18.10.2006
 18.10.2006
 22.10.2003
-29.06.2011
 
 Entrée en vigueur
 01.10.2003
@@ -3448,6 +3449,7 @@ Entrée en vigueur
 01.11.2020
 01.01.2019
 01.01.2019
+01.01.2023
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3467,7 +3469,6 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.01.2004
-01.08.2011
 
 Modification
 
@@ -3497,6 +3498,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -3510,7 +3512,6 @@ abrogé
 modifié
 modifié
 titre modifié
-modifié
 modifié
 modifié
 modifié
@@ -3542,6 +3543,7 @@ modifié
 20-090
 18-079
 18-079
+22-088
 18-079
 18-079
 18-079
@@ -3561,7 +3563,6 @@ modifié
 06-109
 06-109
 03-97
-11-64
 
 910.112
 
@@ -3571,6 +3572,7 @@ Elément
 
 Décision
 
+Art. 34
 Art. 34 al. 3
 Art. 34 al. 3, f
 Art. 34 al. 3, f
@@ -3614,6 +3616,7 @@ Titre A1
 Art. A1-1
 Art. A1-1
 
+29.06.2011
 30.04.2014
 30.04.2014
 14.12.2016
@@ -3658,6 +3661,7 @@ Art. A1-1
 09.09.2020
 
 Entrée en vigueur
+01.08.2011
 01.01.2014
 01.01.2014
 01.01.2017
@@ -3710,6 +3714,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -3748,6 +3753,7 @@ abrogé
 introduit
 abrogé
 
+11-64
 14-47
 14-47
 17-001
