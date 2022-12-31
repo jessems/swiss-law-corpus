@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2022"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2023"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211810/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 131.732
 Steuerungsgrössen im Finanz- und
 Lastenausgleich der
-Einwohnergemeinden für das Jahr 2022*
-Vom 1. September 2015 (Stand 1. Januar 2022)
+Einwohnergemeinden für das Jahr 2023*
+Vom 1. September 2015 (Stand 1. Januar 2023)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 32 und die §§ 10, 11, 13, 14, 15, 16 und 34 des Gesetzes über
@@ -78,11 +78,11 @@ Zentrumslastenabgeltung
 1
 Die Prozentanteile der einzelnen Städte betragen:
 a)*
-für Solothurn: 54.46 Prozent;
+für Solothurn: 53.27 Prozent;
 b)*
-für Grenchen: 9.12 Prozent;
+für Grenchen: 7.78 Prozent;
 c)*
-für Olten: 36.42 Prozent.
+für Olten: 38.95 Prozent.
 § 5bis* Arbeitsmarktlicher Lastenausgleich
 1
 Die minimale Abweichung vom Medianwert (mAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten
@@ -125,6 +125,7 @@ Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenau
 2
 
 131.732
+
 2. …*
 § 7*
 
@@ -195,6 +196,10 @@ Beschluss
 31.08.2021
 31.08.2021
 31.08.2021
+07.09.2022
+07.09.2022
+07.09.2022
+07.09.2022
 
 4
 
@@ -242,6 +247,10 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlasstitel
@@ -287,6 +296,10 @@ Erlasstitel
 § 6 Abs. 1, d)
 § 6 Abs. 1, f)
 § 6 Abs. 1, g)
+Erlasstitel
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 
 Änderung
 geändert
@@ -322,6 +335,10 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -377,10 +394,15 @@ GS 2021, 40
 GS 2021, 40
 GS 2021, 40
 GS 2021, 40
+GS 2022, 37
+GS 2022, 37
+GS 2022, 37
+GS 2022, 37
 
 131.732
 * Änderungstabelle - Nach Artikel
 Element
+Erlasstitel
 Erlasstitel
 Erlasstitel
 Erlasstitel
@@ -400,11 +422,14 @@ Erlasstitel
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
@@ -432,6 +457,7 @@ Beschluss
 03.09.2019
 08.09.2020
 31.08.2021
+07.09.2022
 03.09.2019
 30.08.2016
 03.09.2019
@@ -445,17 +471,20 @@ Beschluss
 03.09.2019
 08.09.2020
 31.08.2021
+07.09.2022
 05.09.2017
 04.09.2018
 03.09.2019
 08.09.2020
 31.08.2021
+07.09.2022
 30.08.2016
 05.09.2017
 04.09.2018
 03.09.2019
 08.09.2020
 31.08.2021
+07.09.2022
 08.09.2020
 31.08.2021
 31.08.2021
@@ -477,6 +506,7 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2020
 01.01.2017
 01.01.2020
@@ -490,17 +520,20 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2021
 01.01.2022
 01.01.2022
@@ -516,6 +549,10 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -567,6 +604,7 @@ GS 2018, 19
 GS 2019, 29
 GS 2020, 51
 GS 2021, 40
+GS 2022, 37
 GS 2019, 29
 GS 2016, 28
 GS 2019, 29
@@ -580,17 +618,20 @@ GS 2018, 19
 GS 2019, 29
 GS 2020, 51
 GS 2021, 40
+GS 2022, 37
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
 GS 2020, 51
 GS 2021, 40
+GS 2022, 37
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
 GS 2020, 51
 GS 2021, 40
+GS 2022, 37
 GS 2020, 51
 GS 2021, 40
 GS 2021, 40
