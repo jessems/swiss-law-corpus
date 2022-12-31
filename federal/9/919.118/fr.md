@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Ordonnance du 7 décembre 1998 sur l'évaluation de la durabilité de l'agriculture"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/19990101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-58-19990101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-58-20230101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance<br>sur l’évaluation de la durabilité de l’agriculture
 
-du 7 décembre 1998 (Etat le 1<sup>er</sup> janvier 1999)
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 185, al. 2, de la loi sur l’agriculture[^1],
+vu les art. 6*a*, al. 2, 6*b*, al. 3, et 185, al. 2, de la loi du 29 avril 1998 sur l’agriculture (LAgr)[^1],[^2]
 
 arrête:
 
@@ -25,7 +25,13 @@ arrête:
 
 ###### Art. 1 Objet et champ d’application
 
-<sup>1</sup> La présente ordonnance règle l’évaluation de la politique agricole et des prestations de l’agriculture sous l’angle de la durabilité.
+<sup>1</sup>
+
+La présente ordonnance règle:
+
+- a. l’évaluation de la politique agricole et des prestations de l’agriculture sous l’angle de la durabilité;
+- b. les objectifs de réduction des pertes d’éléments fertilisants, et
+- c. les méthodes de calcul des pertes d’azote et de phosphore et des risques liés à l’utilisation de produits phytosanitaires.[^3]
 
 <sup>2</sup> L’évaluation porte sur les implications économiques, écologiques et sociales de la politique agricole et des prestations de l’agriculture. Elle est effectuée périodiquement.
 
@@ -56,7 +62,7 @@ L’Office fédéral de l’agriculture (office) utilise à cet effet les instru
 
 <sup>3</sup> Il se fonde sur les évaluations effectuées par les stations de recherches agronomiques. Il peut s’assurer le concours d’autres services fédéraux ou organisations privées.
 
-# Section 2 Evaluation de la situation économique
+# Section 2 Évaluation de la situation économique
 
 ###### Art. 3 Secteur agricole
 
@@ -64,11 +70,11 @@ L’office analyse l’évolution économique du secteur agricole en se basant e
 
 ###### Art. 4 Exploitations de référence
 
-<sup>1</sup> L’office analyse les résultats des exploitations de référence sur la base des données collectées dans le cadre du dépouillement centralisé de données comptables en vertu de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^2].
+<sup>1</sup> L’office analyse les résultats des exploitations de référence sur la base des données collectées dans le cadre du dépouillement centralisé de données comptables en vertu de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^4].
 
 <sup>2</sup>
 
-A cet effet, il:
+À cet effet, il:
 
 - a. compare le revenu du travail paysan au salaire comparable;
 - b. examine l’évolution et la dispersion des indicateurs de productivité et de viabilité des exploitations agricoles.
@@ -87,13 +93,13 @@ A cet effet, il:
 
 <sup>3</sup> Les salaires des employés occupés à temps partiel sont convertis en salaires annuels versés pour les emplois à plein temps.
 
-###### Art. 7 Evaluation régionale
+###### Art. 7 Évaluation régionale
 
 <sup>1</sup> L’office évalue la situation économique de l’agriculture selon les régions.
 
-<sup>2</sup> Les régions retenues correspondent aux zones définies dans l’ordonnance du 7 décembre 1998 sur les zones agricoles[^3] ou à un groupement de ces dernières.
+<sup>2</sup> Les régions retenues correspondent aux zones définies dans l’ordonnance du 7 décembre 1998 sur les zones agricoles[^5] ou à un groupement de ces dernières.
 
-# Section 3 Evaluation sous les aspects écologiques et sociaux
+# Section 3 Évaluation sous les aspects écologiques et sociaux
 
 ###### Art. 8 Prestations écologiques et effets sur l’environnement
 
@@ -115,11 +121,43 @@ L’office se base pour l’évaluation écologique notamment sur les indicateur
 
 <sup>2</sup> Il élabore les indicateurs avec le concours des autres organes fédéraux, des milieux intéressés et d’autres institutions.
 
-###### Art. 10 Evaluation de la situation sociale
+###### Art. 10 Évaluation de la situation sociale
 
 <sup>1</sup> L’office analyse l’évolution des structures de l’agriculture et de ses conditions sociales, notamment au regard des tâches d’intérêt général.
 
 <sup>2</sup> Il observe et analyse l’évolution d’indicateurs relatifs aux critères sociaux.
+
+# Section 3a[^6] Pertes d’éléments fertilisants dans l’agriculture et risques liés à l’utilisation de produits phytosanitaires
+
+###### Art. 10a Objectif de réduction des pertes d’azote et de phosphore
+
+D’ici à 2030, les pertes doivent être réduites comme suit par rapport à la valeur moyenne des années 2014 à 2016:
+
+- a. au moins 20 % pour l’azote;
+- b. au moins 20 % pour le phosphore.
+
+###### Art. 10b Méthode de calcul des pertes d’azote et de phosphore
+
+Les pertes d’azote et de phosphore visées à l’art. 10*a* sont calculées à l’aide d’une méthode nationale basée sur le bilan des intrants et des extrants pour l’agriculture suisse. La méthode déterminante est décrite dans la publication «Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018»[^7].
+
+###### Art. 10c Méthode de calcul des risques liés à l’utilisation de produits phytosanitaires
+
+<sup>1</sup> Les risques visés à l’art. 6*b* LAgr sont déterminés en additionnant les risques liés à l’usage des différentes substances actives.
+
+<sup>2</sup>
+
+Des scores de risque sont calculés pour chaque substance active. Ils se fondent sur les critères suivants:
+
+- a. concernant les eaux superficielles et les habitats proches de l’état naturel: sur la quantité de substance active qui peut parvenir dans l’environnement lors de l’utilisation et sur la toxicité de la substance active;
+- b. concernant les eaux souterraines: sur la quantité de métabolites de la substance active qui peut parvenir dans les eaux souterraines lors de l’utilisation.
+
+<sup>3</sup>
+
+Les risques sont calculés chaque année comme suit pour chaque substance active:
+
+- a. concernant les eaux superficielles: en multipliant le score de risque pour les organismes aquatiques par la surface traitée et par le facteur d’exposition lié aux conditions d’utilisation;
+- b. concernant les habitats proches de l’état naturel: en multipliant le score de risque pour les organismes non cibles par la surface traitée et par le facteur d’exposition lié aux conditions d’utilisation;
+- c. concernant les eaux souterraines: en multipliant le score de risque lié à la charge potentielle en métabolites dans les eaux souterraines par la surface traitée.
 
 # Section 4 Rapport
 
@@ -136,5 +174,9 @@ L’office se base pour l’évaluation écologique notamment sur les indicateur
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 
 [^1]: RS 910.1
-[^2]: RS 431.012.1
-[^3]: RS 912.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 266).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 266).
+[^4]: RS 431.012.1
+[^5]: RS 912.1
+[^6]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 266).
+[^7]: Agroscope (2020): Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018, chap. 2 (Matériel et méthodes). Agroscope Science no 100 / 2020, disponible sous www.agroscope.admin.ch > Publications > Agroscope Science.
