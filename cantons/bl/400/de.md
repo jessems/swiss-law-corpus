@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2022-05-15"
-source: "https://www.lexfind.ch/tolv/221898/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 400
 
 Raumplanungs- und Baugesetz (RBG)
-Vom 8. Januar 1998 (Stand 15. Mai 2022)
+Vom 8. Januar 1998 (Stand 1. Januar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 116 und § 119 der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841),
 beschliesst:2)
@@ -2326,9 +2326,8 @@ Kraft getretenes Recht anzuwenden.
 § 126
 Publikation und öffentliche Auflage
 1
-Gesuche werden im Amtsblatt mit Angabe der Auflagefrist veröffentlicht.
-Gleichzeitig wird das Gesuch in der betreffenden Gemeinde während 10 Tagen
-öffentlich aufgelegt.
+Gesuche werden im Amtsblatt mit Angabe der Auflagefrist sowie einem Verweis auf die während der Dauer der Auflage im Internet verfügbare Bezugsquelle der Baugesuchsunterlagen veröffentlicht. Gleichzeitig wird das Gesuch
+in der betreffenden Gemeinde während 10 Tagen öffentlich aufgelegt. *
 2
 Gesuche, denen ein Umweltverträglichkeitsbericht beiliegt, werden während
 30 Tagen aufgelegt.
@@ -3632,6 +3631,26 @@ Inhalt geändert
 
 GS 2022.049
 
+30.06.2022
+
+01.01.2023
+
+§ 126 Abs. 1
+
+geändert
+
+GS 2022.088
+
+30.06.2022
+
+01.01.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -4288,6 +4307,16 @@ geändert
 
 GS 2017.042
 
+§ 126 Abs. 1
+
+30.06.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.088
+
 § 129 Abs. 4
 
 16.11.2006
@@ -4448,16 +4477,6 @@ Inhalt geändert
 
 GS 2017.043
 
-Anhang 1
-
-30.11.2017
-
-01.10.2018
-
-Inhalt geändert
-
-GS 2018.051
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -4474,6 +4493,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+Anhang 1
+
+30.11.2017
+
+01.10.2018
+
+Inhalt geändert
+
+GS 2018.051
 
 Anhang 1
 
@@ -4504,6 +4533,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.049
+
+Anhang 1
+
+30.06.2022
+
+01.01.2023
+
+Inhalt geändert
+
+GS 2022.088
 
 Anhang 2
 
@@ -4550,14 +4589,22 @@ Datum
 
 GS-Nr.
 
-15.12.2021 2022.049
-$
-
-$
-
 In Kraft seit Bemerkungen
+
+30.06.2022 2022.088
+
+01.01.2023 2022/198, Publikationsgesetz für den Kanton
+Basel-Landschaft
+
+15.12.2021 2022.049
+
 15.05.2022 2021/294, Erweiterte Bestandesgarantie für
 Bauten und Anlagen im Gewässerraum
+
+$
+
+$
+
 $
 
 2020/598, Anpassungen an Teilrevision des
@@ -4601,9 +4648,15 @@ Wahl-/Abstimmungsplakaten
 
 27.06.2013
 
+01.10.2013 2013/019, Ausscheidung Gewässerraum
+
 38.257
 
-01.10.2013 2013/019, Ausscheidung Gewässerraum
+und
+
+1/2
+
+Vademecum SGS 400
 
 27.06.2013
 
@@ -4616,12 +4669,6 @@ Wahl-/Abstimmungsplakaten
 37.37
 
 01.10.2010 2009/160, Mobilfunkanlagen
-
-und
-
-1/2
-
-Vademecum SGS 400
 
 16.10.2008
 
