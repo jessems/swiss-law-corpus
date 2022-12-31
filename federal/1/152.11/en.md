@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinance of 8 September 1999 to the Federal Act on Archiving (Archiving Ordinance)"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20220101-en-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>to the Federal Act on Archiving
 
 (Archiving Ordinance)
 
-of 8 September 1999 (Status as of 1 January 2022)
+of 8 September 1999 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -327,7 +327,7 @@ Federal Department of Finance
 - – Swiss Federal Audit Office
 - – Swiss Financial Market Supervisory Authority[^13]
 
-Federal Department of Economic Affairs, Education and Research*[^14]*
+Federal Department of Economic Affairs, Education and Research[^14]
 
 - – Competition Commission
 
@@ -390,7 +390,7 @@ Annex 3
 - – Archive records subject to a 50-year retention period in accordance with Article 12 paragraph 1 ArchA and Article 14 paragraph 5 ArchO.
 - – The list may be amended or extended by the Federal Department of Home Affairs. The up-to-date list shall be held by the Federal Archives and is accessible to the public. The updated Annex shall be published annually in the Official Compilation.
 
-**The current list is not translated. For further information, please co****n****sult the list in the Swiss language versions of the ArchO.**
+**The current list is not translated. For further information, please consult the list in the Swiss language versions of the ArchO.**
 
 [^1]: SR 152.1
 [^2]: Repealed by Art. 20 No 2 of the GEVER Ordinance of 3 April 2019, with effect from 1 April 2020 (AS 2019 1311).
