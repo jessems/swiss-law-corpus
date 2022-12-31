@@ -2,21 +2,21 @@
 jurisdiction: "CH"
 sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
-title: "Loi fédérale du 20 décembre 2006 régissant la Caisse fédérale de pensions (Loi relative à PUBLICA, LPUBLICA)"
-short: "LPUBLICA"
+title: "Loi fédérale du 20 décembre 2006 régissant la Caisse fédérale de pensions (Loi relative à Publica, LPublica)"
+short: "LPublica"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-313-20120101-fr-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-313-20230101-fr-xml-7.xml"
 format: "akn"
 ---
 
 172.222.1
 
-Loi fédérale<br>régissant la Caisse fédérale de pensions**<sup>[^1]∗</sup>**
+Loi fédérale<br>régissant la Caisse fédérale de pensions[^1]*
 
 (Loi relative à PUBLICA, LPUBLICA)
 
-du 20 décembre 2006 (Etat le 1<sup>er</sup> janvier 2012)
+du 20 décembre 2006 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -216,9 +216,9 @@ La commission définit une stratégie de placement distincte pour:
 
 ###### Art. 18 Transfert des rapports de prévoyance
 
-<sup>1</sup> A l’entrée en vigueur de la présente loi, la prestation de libre passage selon la LFLP[^14] est portée au crédit des assurés sous la forme d’un versement unique.
+<sup>1</sup> À l’entrée en vigueur de la présente loi, la prestation de libre passage selon la LFLP[^14] est portée au crédit des assurés sous la forme d’un versement unique.
 
-<sup>2</sup> A l’entrée en vigueur de la présente loi, un bilan d’ouverture est établi pour PUBLICA et pour chacune des caisses de prévoyance. Il indique les avoirs, les engagements, les réserves, les provisions et les fonds libres.
+<sup>2</sup> À l’entrée en vigueur de la présente loi, un bilan d’ouverture est établi pour PUBLICA et pour chacune des caisses de prévoyance. Il indique les avoirs, les engagements, les réserves, les provisions et les fonds libres.
 
 <sup>3</sup> Les rentes d’invalidité qui ont pris naissance sous l’ancien droit, ainsi que les suppléments réglementaires qui y sont liés sont repris tels quels. Si les conditions de prestations changent après le transfert, le droit aux prestations est évalué selon les dispositions en vigueur à ce moment-là.
 
@@ -282,9 +282,15 @@ La Confédération verse à PUBLICA un montant unique de 10 millions de francs s
 
 <sup>2</sup> La dissolution de la caisse de prévoyance d’un effectif fermé de bénéficiaires de rentes est régie par les principes s’appliquant à la liquidation totale. L’excédent de fortune éventuel est réparti entre les caisses restantes au prorata de leur réserve technique.
 
-<sup>3</sup> Si la dernière caisse de prévoyance des effectifs fermés de bénéficiaires de rentes n’a plus de bénéficiaire de rentes et qu’il reste des fonds libres après sa dissolution, ceux-ci sont attribués à la caisse de prévoyance de la Confédération.
+<sup>3</sup> Si la dernière caisse de prévoyance des effectifs fermés de bénéficiaires de rentes n’a plus de bénéficiaire de rentes et qu’il reste des fonds libres après sa dissolution, ceux-ci sont attribués à la caisse de prévoyance de la Confédération. Si la Confédération a précédemment versé des contributions d’assainissement en vertu de l’art. 24*a*, les moyens restants retournent au budget de la Confédération.[^19]
 
 <sup>4</sup> Le Conseil fédéral peut dissoudre prématurément les effectifs fermés de bénéficiaires de rentes et transférer dans sa caisse de prévoyance les personnes restantes ainsi que la fortune de prévoyance disponible. Même dans ce cas, les anciens employeurs restent responsables du financement d’une éventuelle adaptation extraordinaire au renchérissement.
+
+###### Art. 24a[^20] Assainissement des caisses de prévoyance des effectifs fermés de bénéficiaires de rentes
+
+<sup>1</sup> Si les vérifications actuarielles font apparaître qu’une caisse de prévoyance à effectif fermé de bénéficiaires de rentes (caisse de prévoyance fermée) connaît un découvert au sens de la LPP[^21] de 5 % ou plus, la Confédération lui verse des contributions d’assainissement jusqu’à ce que ce découvert ait été comblé.
+
+<sup>2</sup> Les contributions d’assainissement sont demandées dans le cadre du budget de la Confédération de l’année suivant la présentation des comptes annuels de chacune des caisses de prévoyance fermées.
 
 ###### Art. 25 Garantie des rentes de vieillesse de la génération de transition
 
@@ -296,13 +302,13 @@ Tous les assurés actifs qui ont atteint 55 ans mais n’ont pas encore 65 ans l
 
 <sup>2</sup> L’organe paritaire formé conformément à l’al. 1 prend les mesures nécessaires pour que le contrat d’affiliation et les règlements de prévoyance puissent prendre effet à l’entrée en vigueur de la présente loi.
 
-<sup>3</sup> L’ancienne Commission de la caisse au sens de la loi du 23 juin 2000 sur la CFP[^19] prend avant l’entrée en vigueur de la présente loi les décisions nécessaires. La commission au sens de la présente loi doit être constituée dans un délai d’un an à compter de l’entrée en vigueur de cette dernière. Jusqu’à la constitution de cette commission, l’ancienne Commission de la caisse assume les tâches prévues à l’art. 11 de la présente loi.
+<sup>3</sup> L’ancienne Commission de la caisse au sens de la loi du 23 juin 2000 sur la CFP[^22] prend avant l’entrée en vigueur de la présente loi les décisions nécessaires. La commission au sens de la présente loi doit être constituée dans un délai d’un an à compter de l’entrée en vigueur de cette dernière. Jusqu’à la constitution de cette commission, l’ancienne Commission de la caisse assume les tâches prévues à l’art. 11 de la présente loi.
 
 # Section 6 Dispositions finales
 
 ###### Art. 27 Abrogation de la loi sur la CFP
 
-La loi du 23 juin 2000 sur la CFP[^20] est abrogée.
+La loi du 23 juin 2000 sur la CFP[^23] est abrogée.
 
 ###### Art. 28 Modification du droit en vigueur
 
@@ -314,9 +320,9 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2008[^21]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2008[^24]
 
-Art. 26 et annexe (art. 32*e*, al. 3, et 41*a*, al. 1, LPers): 1<sup>er</sup> mai 2007[^22]
+Art. 26 et annexe (art. 32*e*, al. 3, et 41*a*, al. 1, LPers): 1<sup>er</sup> mai 2007[^25]
 
 Annexe
 
@@ -324,9 +330,9 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^23]
+…[^26]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2005 5457
 [^4]: RS 831.40
@@ -344,8 +350,11 @@ Annexe
 [^16]: [RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
 [^17]: RS 172.222.034.1
 [^18]: RS 172.220.1
-[^19]: [RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821]
-[^20]: [RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821]
-[^21]: O du 7 déc. 2007 (RO 2008 577).
-[^22]: ACF du 2 mai 2007.
-[^23]: La mod. peut être consultée au RO 2007 2239.
+[^19]: Phrase introduite par le ch. I de la LF du 18 mars 2022 (Assainissement des caisses de prévoyance des effectifs fermés de bénéficiaires de rentes), en vigueur depuis le 1er janv. 2023 (RO 2022 524; FF 2021 1582).
+[^20]: Introduit par le ch. I de la LF du 18 mars 2022 (Assainissement des caisses de prévoyance des effectifs fermés de bénéficiaires de rentes), en vigueur depuis le 1er janv. 2023 (RO 2022 524; FF 2021 1582).
+[^21]: RS 831.40
+[^22]: [RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821]
+[^23]: [RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821]
+[^24]: O du 7 déc. 2007 (RO 2008 577).
+[^25]: ACF du 2 mai 2007.
+[^26]: La mod. peut être consultée au RO 2007 2239.

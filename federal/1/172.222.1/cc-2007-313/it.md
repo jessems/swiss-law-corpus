@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
-title: "Legge federale del 20 dicembre 2006 sulla Cassa pensioni della Confederazione (Legge su PUBLICA)"
+title: "Legge federale del 20 dicembre 2006 sulla Cassa pensioni della Confederazione (Legge su Publica)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2007-313-20120101-it-xml-6.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-313-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulla Cassa pensioni della Confederazione
 
 (Legge su PUBLICA)
 
-del 20 dicembre 2006 (Stato 1° gennaio 2012) (Stato 1° gennaio 2012)
+del 20 dicembre 2006 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -45,7 +45,7 @@ La presente legge regola l’organizzazione della Cassa pensioni della Confedera
 
 <sup>1</sup> Sono affiliati a PUBLICA i datori di lavoro di cui all’articolo 32*b* della legge del 24 marzo 2000[^5] sul personale federale (LPers).
 
-- [tab] <sup>2</sup> Possono inoltre affiliarsi a PUBLICA i datori di lavoro vicini alla Confederazione o che espletano compiti pubblici della Confederazione, di un Cantone o di un Comune. PUBLICA decide sull’affiliazione.
+<sup>2</sup> Possono inoltre affiliarsi a PUBLICA i datori di lavoro vicini alla Confederazione o che espletano compiti pubblici della Confederazione, di un Cantone o di un Comune. PUBLICA decide sull’affiliazione.
 
 <sup>3</sup> L’affiliazione di un datore di lavoro a PUBLICA si effettua per contratto. I regolamenti della previdenza come pure la fissazione delle spese amministrative costituiscono parte integrante dei contratti.
 
@@ -281,9 +281,15 @@ Per finanziare le prime spese aziendali necessarie all’allestimento di PUBLICA
 
 <sup>2</sup> Lo scioglimento di una cassa di previdenza di un effettivo chiuso di aventi diritto alle rendite si svolge secondo i principi della liquidazione globale. Un’eventuale eccedenza patrimoniale è ripartita fra le restanti casse di previdenza degli effettivi chiusi proporzionalmente ai loro capitali di copertura.
 
-<sup>3</sup> Se l’ultima cassa di previdenza degli effettivi chiusi di aventi diritto alle rendite non ha più aventi diritto alle rendite, gli eventuali fondi liberi rimasti dopo il suo scioglimento sono assegnati alla cassa di previdenza della Confederazione.
+<sup>3</sup> Se l’ultima cassa di previdenza degli effettivi chiusi di aventi diritto alle rendite non ha più aventi diritto alle rendite, gli eventuali fondi liberi rimasti dopo il suo scioglimento sono assegnati alla cassa di previdenza della Confederazione. Se la Confederazione ha precedentemente versato contributi di risanamento secondo l’articolo 24*a*, i fondi rimasti rifluiscono nel bilancio della Confederazione.[^18]
 
 <sup>4</sup> Il Consiglio federale può far sciogliere anticipatamente gli effettivi chiusi di aventi diritto alle rendite e trasferire nella sua cassa di previdenza i restanti aventi diritto, insieme con il capitale di copertura esistente. Anche in tal caso, gli ex datori di lavoro rimangono competenti per il finanziamento di un eventuale adeguamento straordinario al rincaro.
+
+###### Art. 24a[^19] Risanamento delle casse di previdenza degli effettivi chiusi di aventi diritto alle rendite
+
+<sup>1</sup> Se dalla verifica attuariale di una cassa di previdenza di un effettivo chiuso di aventi diritto alle rendite risulta una copertura insufficiente ai sensi della LPP[^20] pari al 5 per cento od oltre, la Confederazione versa alla cassa di previdenza contributi di risanamento fino all’eliminazione della copertura insufficiente.
+
+<sup>2</sup> I contributi di risanamento sono chiesti con il preventivo della Confederazione dell’anno successivo alla presentazione dei conti annuali delle singole casse di previdenza degli effettivi chiusi di aventi diritto alle rendite.
 
 ###### Art. 25 Garanzia delle rendite di vecchiaia per la generazione di transizione
 
@@ -295,13 +301,13 @@ Tutti gli assicurati attivi che all’entrata in vigore della presente legge han
 
 <sup>2</sup> L’organo paritetico designato conformemente al capoverso 1 adotta i provvedimenti necessari affinché il contratto di affiliazione, inclusi i regolamenti della previdenza, possa avere effetto all’entrata in vigore della presente legge.
 
-<sup>3</sup> La Commissione della cassa in carica secondo la legge del 23 giugno 2000[^18] sulla CPC prende le decisioni necessarie in vista dell’entrata in vigore della presente legge. La Commissione della cassa ai sensi della presente legge deve essere costituita entro un anno dall’entrata in vigore della presente legge. La Commissione della cassa secondo la legge anteriore assume i compiti di cui all’articolo 11 fino alla costituzione della Commissione della cassa secondo la presente legge.
+<sup>3</sup> La Commissione della cassa in carica secondo la legge del 23 giugno 2000[^21] sulla CPC prende le decisioni necessarie in vista dell’entrata in vigore della presente legge. La Commissione della cassa ai sensi della presente legge deve essere costituita entro un anno dall’entrata in vigore della presente legge. La Commissione della cassa secondo la legge anteriore assume i compiti di cui all’articolo 11 fino alla costituzione della Commissione della cassa secondo la presente legge.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 27 Abrogazione della legge sulla CPC
 
-La legge del 23 giugno 2000[^19] sulla CPC Confederazione è abrogata.
+La legge del 23 giugno 2000[^22] sulla CPC Confederazione è abrogata.
 
 ###### Art. 28 Modifica del diritto vigente
 
@@ -313,7 +319,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2008[^20]<br>art. 26 e all. (art. 32*e* cpv. 3, 41*a* cpv. 1 LPers): 1° maggio 2007[^21]
+Data dell’entrata in vigore: 1° luglio 2008[^23]<br>art. 26 e all. (art. 32*e* cpv. 3, 41*a* cpv. 1 LPers): 1° maggio 2007[^24]
 
 Allegato
 
@@ -321,7 +327,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^22]
+...[^25]
 
 [^1]: RS101
 [^2]: FF 2005 5171
@@ -340,8 +346,11 @@ Allegato
 [^15]: [RU 1995 533 3705, 1999 2451. RU 2004 301 art. 1]
 [^16]: RS 172.222.034.1
 [^17]: RS 172.220.1
-[^18]: [RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2821]
-[^19]: [RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2821]
-[^20]: O del 7 dic. 2007 (RU 2008 577).
-[^21]: DCF del 2 mag. 2007.
-[^22]: La mod. possono essere consultate alla RU 2007 2239.
+[^18]: Per. introdotto dal n. I della LF del 18 mar. 2022 (Risanamento delle casse di previdenza degli effettivi chiusi di aventi diritto alle rendite), in vigore dal 1° gen. 2023 (RU 2022 524; FF 2021 1582).
+[^19]: Introdotto dal n. I della LF del 18 mar. 2022 (Risanamento delle casse di previdenza degli effettivi chiusi di aventi diritto alle rendite), in vigore dal 1° gen. 2023 (RU 2022 524; FF 2021 1582).
+[^20]: RS 831.40
+[^21]: [RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2821]
+[^22]: [RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2821]
+[^23]: O del 7 dic. 2007 (RU 2008 577).
+[^24]: DCF del 2 mag. 2007.
+[^25]: La mod. possono essere consultate alla RU 2007 2239.
