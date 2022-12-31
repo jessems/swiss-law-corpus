@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2991/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/3143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Gesetz über den Anwaltsberuf
 
 (RAnwG)
 
-vom 20.02.2002 (Stand 01.01.2022)
+vom 20.02.2002 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -128,8 +128,8 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder der Prüfungskommission werden wie folgt entschädigt: \*
 
-- a) \* 300 Franken für die Vorbereitung der Themen;
-- b) \* 150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
+- a) \* 600 Franken für die Vorbereitung der Themen;
+- b) \* 300 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
 - c) \* 450 Franken pro Kandidat, für die mündlichen Prüfungen;
 - d) \* 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 
@@ -354,6 +354,8 @@ CSW BO/Abl. 19/2002
 | 01.12.2021 | 01.01.2022 | Art. 10 Abs. 4 | geändert | RO/AGS 2021-163 |
 | 01.12.2021 | 01.01.2022 | Titel T3 | eingefügt | RO/AGS 2021-163 |
 | 01.12.2021 | 01.01.2022 | Art. T3-1 | eingefügt | RO/AGS 2021-163 |
+| 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, a) | geändert | RO/AGS 2022-107 |
+| 21.12.2022 | 01.01.2023 | Art. 12 Abs. 1, b) | geändert | RO/AGS 2022-107 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -383,7 +385,9 @@ CSW BO/Abl. 19/2002
 | Art. 10 Abs. 4 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-163 |
 | Art. 12 Abs. 1 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, a) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, a) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-107 |
 | Art. 12 Abs. 1, b) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
+| Art. 12 Abs. 1, b) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-107 |
 | Art. 12 Abs. 1, c) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, c) | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-005 |
 | Art. 12 Abs. 1, d) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
