@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2003-584-20200201-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-584-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
 512.38
 
-Ordonnance<br>concernant le sport militaire**[^1]**
+Ordonnance<br>concernant le sport militaire[^1]
 
-du 29 octobre 2003 (Etat le 1<sup>er</sup> février 2020)
+du 29 octobre 2003 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 16, al. 2, let. c, et 30, al. 1, de la loi du 17 juin 2011<br>sur l’encouragement du sport[^2],<br>vu les art. 41, al. 3, 51, al. 4, 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée[^3],[^4]
+vu les art. 16, al. 2, let. c, et 30, al. 1, de la loi du 17 juin 2011 <br>sur l’encouragement du sport[^2], <br>vu les art. 41, al. 3, 48*a*, al. 3, 51, al 4, 62, al 3, et 150, al 1, <br>de la loi du 3 février 1995 sur l’armée[^3],[^4]
 
 arrête:
 
@@ -28,7 +28,7 @@ arrête:
 
 <sup>1</sup> Le sport militaire vise à encourager les qualités physiques et militaires ainsi que l’esprit de camaraderie des militaires.
 
-<sup>2</sup> A cet effet, la troupe organise ou participe à des cours et à des concours.
+<sup>2</sup> À cet effet, la troupe organise ou participe à des cours et à des concours.
 
 ###### Art. 2[^6] Service militaire visant à améliorer les performances des sportifs d’élite
 
@@ -72,11 +72,11 @@ Le décompte des frais d’organisation doit être établi dans le cadre des cr�
 
 <sup>1</sup> La Suisse, en sa qualité de membre du Conseil International du Sport Militaire (CISM), participe aux concours de cette organisation.[^12]
 
-<sup>2</sup> Des cours d’entraînement peuvent être organisés pour préparer les concours du CISM.
+<sup>2</sup> Des camps d’entraînement[^13] peuvent être organisés pour préparer les concours du CISM.
 
 <sup>3</sup> Le Groupement Défense désigne le chef de délégation et nomme les délégués suisses ainsi que les représentants dans les différents comités et commissions.
 
-<sup>4</sup> …[^13]
+<sup>4</sup> …[^14]
 
 ###### Art. 8 Organisation de concours du CISM en Suisse
 
@@ -89,7 +89,7 @@ L’organisation de concours du CISM en Suisse doit se faire conformément aux d
 Sont reconnues comme grandes manifestations internationales de sport militaire:
 
 - a. Patrouille des Glaciers (PDG);
-- b.[^14] …
+- b.[^15] …
 - c. Swiss Tank Challenge (STC);
 - d. Swiss Air Force Competition (SAFC).
 
@@ -99,15 +99,15 @@ Le Groupement Défense désigne les organisateurs.
 
 ###### Art. 11 Participation
 
-<sup>1</sup> Les grandes manifestations internationales de sport militaire sont ouvertes à tous les militaires.[^15]
+<sup>1</sup> Les grandes manifestations internationales de sport militaire sont ouvertes à tous les militaires.[^16]
 
 <sup>2</sup> Les organisateurs peuvent former des catégories d’invités pour les militaires d’armées étrangères, pour d’anciens militaires, pour les membres du Corps des gardes-frontière et ceux des corps de police.
 
-<sup>2bis</sup> En outre, des concurrents civils peuvent être admis à la PDG. Sont également réputés concurrents civils, dès l’âge de 65 ans révolus, les militaires, les militaires d’armées étrangères, les anciens militaires, les membres du Corps des gardes-frontière et ceux des corps de police.[^16]
+<sup>2bis</sup> En outre, des concurrents civils peuvent être admis à la PDG. Sont également réputés concurrents civils, dès l’âge de 65 ans révolus, les militaires, les militaires d’armées étrangères, les anciens militaires, les membres du Corps des gardes-frontière et ceux des corps de police.[^17]
 
-<sup>3</sup> Lors de la publication, des contingents peuvent être attribués à chaque groupe de participants.[^17]
+<sup>3</sup> Lors de la publication, des contingents peuvent être attribués à chaque groupe de participants.[^18]
 
-<sup>4</sup> La participation est possible au plus jusqu’à l’âge de 65 ans révolus. Cette limite d’âge n’est pas applicable aux concurrents civils de la PDG.[^18]
+<sup>4</sup> La participation est possible au plus jusqu’à l’âge de 65 ans révolus. Cette limite d’âge n’est pas applicable aux concurrents civils de la PDG.[^19]
 
 ###### Art. 12 Frais d’organisation
 
@@ -121,7 +121,7 @@ Le Groupement Défense décide, dans le cadre des crédits autorisés, de l’in
 
 <sup>1</sup> Le Groupement Défense décide, dans le cadre des crédits autorisés, de la participation de délégations de l’armée à des concours d’armées étrangères.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> …[^20]
 
 ## Section 4 Cours de sport militaire facultatifs
 
@@ -137,9 +137,9 @@ Le Groupement Défense décide, dans le cadre des crédits autorisés, de l’in
 
 <sup>1</sup> Les cours de sport militaire sont ouverts à tous les militaires.
 
-<sup>2</sup> Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans révolus peuvent également être admis en participant aux frais.[^20]
+<sup>2</sup> Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans révolus peuvent également être admis en participant aux frais.[^21]
 
-<sup>3</sup> …[^21]
+<sup>3</sup> …[^22]
 
 <sup>4</sup> La participation à un cours de sport militaire d’été et à un cours de sport militaire d’hiver est autorisée, avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par année.
 
@@ -157,9 +157,9 @@ Le Groupement Défense décide, dans le cadre des crédits autorisés, de l’in
 
 <sup>1</sup> Les cours sont ouverts à tous les militaires qui disposent de l’instruction militaire adéquate.
 
-<sup>2</sup> Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans révolus peuvent également être admis en participant aux frais.[^22]
+<sup>2</sup> Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans révolus peuvent également être admis en participant aux frais.[^23]
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^24]
 
 <sup>4</sup> La participation à un cours alpin d’été et à un cours alpin d’hiver est autorisée, avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par année.
 
@@ -169,7 +169,7 @@ Le Groupement Défense décide, dans le cadre des crédits autorisés, de l’in
 
 Des concours militaires peuvent être organisés dans le cadre de fêtes cantonales de tir.
 
-###### Art. 20[^24] Participation
+###### Art. 20[^25] Participation
 
 La participation est possible au plus jusqu’à l’âge de 65 ans révolus.
 
@@ -183,7 +183,7 @@ La Confédération verse, dans le cadre des crédits autorisés, une subvention 
 
 <sup>1</sup> Il faut engager des militaires comme commissaires et comme personnel de service dans les cours et dans les concours. Ils peuvent accomplir ce service également sur base facultative.
 
-<sup>2</sup> D’anciens militaires âgés de moins de 65 ans révolus peuvent, au besoin, être engagés comme commissaires volontaires ou comme personnel de service.[^25]
+<sup>2</sup> D’anciens militaires âgés de moins de 65 ans révolus peuvent, au besoin, être engagés comme commissaires volontaires ou comme personnel de service.[^26]
 
 ###### Art. 23 Conditions-cadres pour les commissaires et pour le personnel de service
 
@@ -191,9 +191,9 @@ La Confédération verse, dans le cadre des crédits autorisés, une subvention 
 
 <sup>2</sup> Lorsque des unités de troupe entières, des corps de troupe ou des écoles sont engagés pour l’organisation de concours, la subsistance des militaires concernés doit être assurée par la cuisine de troupe.
 
-## Section 8 Solde, imputation, matériel et assurance[^26]
+## Section 8 Solde, imputation, matériel et assurance[^27]
 
-###### Art. 23a[^27] Solde et imputation
+###### Art. 23a[^28] Solde et imputation
 
 <sup>1</sup> Les militaires qui participent à des activités visées au présent chapitre dans le cadre d’un service d’instruction de base ou d’un service de perfectionnement de la troupe touchent une solde pour les jours correspondants.
 
@@ -222,13 +222,13 @@ Ne peuvent prétendre à aucune solde:
 
 ###### Art. 26 Assurance militaire
 
-Quiconque en tant que militaire ou ancien militaire participe ou prend part aux activités hors du service au sens de la présente ordonnance est assuré dans les limites de la loi fédérale du 19 juin 1992 sur l’assurance militaire[^28].
+Quiconque en tant que militaire ou ancien militaire participe ou prend part aux activités hors du service au sens de la présente ordonnance est assuré dans les limites de la loi fédérale du 19 juin 1992 sur l’assurance militaire[^29].
 
 ###### Art. 27 Assurance-accidents
 
 Le Groupement Défense, en accord avec l’Administration fédérale des finances, conclut une assurance-accidents pour les personnes qui ne sont pas assurées par l’assurance militaire et qui ont la permission de participer à des activités hors du service au sens de la présente ordonnance.
 
-# Chapitre 2a[^29] Sport d’élite au service militaire
+# Chapitre 2a[^30] Sport d’élite au service militaire
 
 ###### Art. 27a Sélection
 
@@ -242,25 +242,38 @@ Le Groupement Défense, en accord avec l’Administration fédérale des finance
 
 <sup>2</sup>
 
-Les soldats de sport et les soldats CISM, ainsi que les militaires engagés comme entraîneurs, accompagnateurs ou fonctionnaires au profit de ceux-ci peuvent chaque année:[^30]
+Les soldats de sport et les soldats CISM, ainsi que les militaires engagés comme entraîneurs, accompagnateurs ou fonctionnaires au profit de ceux-ci peuvent chaque année:[^31]
 
 - a. consacrer au plus 30 jours de service militaire soldés et imputés sur les services d’instruction obligatoires à la pratique du sport d’élite dans le cadre de services de perfectionnement de la troupe;
 - b. accomplir en outre un maximum de 100 jours de service militaire soldés mais non imputés sur les services d’instruction obligatoires.
 
-<sup>3</sup> Les al. 1 et 2 ne s’appliquent pas aux soldats de sport ni aux soldats CISM engagés comme militaires contractuels.
+<sup>3</sup> Les al. 1 et 2, let. b, ne s’appliquent pas aux soldats de sport ni aux soldats CISM engagés comme militaires contractuels.[^32]
 
-<sup>4</sup> Les militaires incorporés dans l’état-major du Centre de compétences du sport dans l’armée ou dans l’état-major spécialisé Sport peuvent être convoqués pour accomplir leurs cours de répétition à la journée.[^31]
+<sup>4</sup> Les militaires incorporés dans l’état-major du Centre de compétences du sport dans l’armée ou dans l’état-major spécialisé Sport peuvent être convoqués pour accomplir leurs cours de répétition à la journée.[^33]
 
-<sup>5</sup> Le service militaire est accompli sans arme.[^32]
+<sup>5</sup> Le service militaire est accompli sans arme.[^34]
+
+<sup>6</sup>
+
+Les dispositions ci-après s’appliquent aux services militaires à l’étranger qui ne sont pas accomplis dans le cadre de l’art. 7:
+
+- a. les personnes accomplissant du service militaire portent des tenues civiles;
+- b. elles reçoivent une solde et des allocations pour perte de gain;
+- c. elles sont couvertes par l’assurance militaire;
+- d. elles organisent et financent elles-mêmes leur subsistance, leur logement et leur transport; le soutien de tiers est réservé;
+- e. elles se procurent et financent elles-mêmes l’équipement nécessaire; le soutien de tiers est réservé;
+- f. elles peuvent conduire des véhicules privés en se conformant aux dispositions légales en vigueur sur place;
+- g. elles règlent les modalités des services militaires visés au présent alinéa en passant une convention avec le commandement de l’Instruction;
+- h. sous réserve des prestations légales de l’assurance militaire, la Confédération ne répond d’aucun dommage en rapport avec des services militaires visés au présent alinéa.[^35]
 
 ###### Art. 27c Entraînement et concours
 
 Dans le cadre des services militaires visés à l’art. 27*b* ou de l’engagement en qualité de militaire contractuel, il est possible:
 
 - a. pour les soldats de sport, d’effectuer des jours de préparation en vue de concours internationaux (par ex. Jeux olympiques, championnats du monde et d’Europe) et de participer à ces concours;
-- b. pour les soldats CISM, d’effectuer des cours d’entraînement en vue de concours CISM et de participer à ces concours.
+- b. pour les soldats CISM, d’effectuer des camps d’entraînement en vue de concours CISM et de participer à ces concours.
 
-###### Art. 27d[^33] Attribution ou affectation
+###### Art. 27d[^36] Attribution ou affectation
 
 <sup>1</sup>
 
@@ -281,7 +294,7 @@ Les personnes attribuées ou affectées conformément à l’al. 1:
 
 # Chapitre 3 Dispositions finales
 
-###### Art. 28[^34]
+###### Art. 28[^37]
 
 ###### Art. 29 Exécution
 
@@ -289,24 +302,24 @@ Les personnes attribuées ou affectées conformément à l’al. 1:
 
 Le Groupement Défense est chargé de l’exécution de la présente ordonnance et d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
 
-- a. l’activité des cours d’entraînement et des concours des cadres et des concurrents dans les diverses disciplines du CISM;
+- a. l’activité des camps d’entraînement et des concours des cadres et des concurrents dans les diverses disciplines du CISM;
 - b. l’invitation de délégations d’armées étrangères et le décompte des coûts imputables;
 - c. la participation à des concours d’armées étrangères, la sélection, la délégation et le décompte des coûts imputables;
 - d. l’organisation et la participation à des concours militaires lors de fêtes cantonales de tir;
-- e.[^35] …
+- e.[^38] …
 
 <sup>2</sup>
 
 Il désigne un service central responsable de:
 
 - a. gérer les besoins en cours et concours hors du service de la troupe;
-- b. faire respecter les prescriptions relatives à la solde et à l’imputation des cours et des concours hors du service de la troupe aux services d’instruction obligatoires.[^36]
+- b. faire respecter les prescriptions relatives à la solde et à l’imputation des cours et des concours hors du service de la troupe aux services d’instruction obligatoires.[^39]
 
-<sup>3</sup> Il remet au chef de l’armée un rapport annuel sur les cours et les concours hors du service de la troupe, dans lequel il évalue les besoins de l’armée en la matière et le profit qu’elle en retire.[^37]
+<sup>3</sup> Il remet au chef de l’armée un rapport annuel sur les cours et les concours hors du service de la troupe, dans lequel il évalue les besoins de l’armée en la matière et le profit qu’elle en retire.[^40]
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe[^38] est abrogée.
+L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe[^41] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -315,7 +328,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 [^1]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^2]: RS 415.0
 [^3]: RS 510.10
-[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^4]: Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^7]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
@@ -324,29 +337,32 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 [^10]: Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 2667). Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^13]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^14]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^16]: Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
-[^17]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^18]: Introduit par le ch. I de l’O du 21 août 2013 (RO 2013 2761). Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
-[^19]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^21]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^23]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^13]: Nouvelle expression selon l’annexe 7 ch. 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^14]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^15]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^17]: Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
+[^18]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^19]: Introduit par le ch. I de l’O du 21 août 2013 (RO 2013 2761). Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
+[^20]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^22]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^24]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^27]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^28]: RS 833.1
-[^29]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^28]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^29]: RS 833.1
+[^30]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
-[^32]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
-[^33]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
-[^34]: Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^35]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^36]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^37]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
-[^38]: [RO 1996 1026, 1999 1295]
+[^32]: Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^34]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^35]: Introduit par l’annexe 7 ch. 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^36]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7493).
+[^37]: Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^38]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^39]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^40]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
+[^41]: [RO 1996 1026, 1999 1295]
