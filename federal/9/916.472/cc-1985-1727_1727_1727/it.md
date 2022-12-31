@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220201-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordinanza<br>sulle tasse dell’Ufficio federale della sicurezza <br>alimentare e di veterinaria
 
-(Ordinanza sulle tasse dell’USAV)**[^1]**
+(Ordinanza sulle tasse dell’USAV)[^1]
 
-del 30 ottobre 1985 (Stato 1° febbraio 2022)
+del 30 ottobre 1985 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -179,19 +179,9 @@ Oltre alle tasse sono computate le spese seguenti:
 
 ###### Art. 21a[^53]
 
-## Sezione 5:[^54] Controllo di prodotti immunologici
+## Sezione 5: ...
 
-###### Art. 22
-
-<sup>1</sup> Le tasse per gli esami e i controlli di prodotti immunologici ammontano secondo la legislazione sugli agenti terapeutici e la legislazione sulle epizoozie a:
-
-|  | Fr. |
-|---|---|
-| a. domande per la nuova omologazione di un prodotto | 1500.– a 10 000.– |
-| b. domande per il rinnovo periodico dell’omologazione o per la modifica di un’omologazione esistente | 200.– a 3 000.– |
-| c. controllo di un lotto di fabbricazione | 00.– a 3 000.– |
-
-<sup>2</sup> Le spese per l’acquisto e la tenuta di animali da esperimento sono fatturate separatamente.
+###### Art. 22[^54]
 
 ## Sezione 6:[^55] Laboratori di diagnostica
 
@@ -336,7 +326,7 @@ Allegato
 [^51]: Introdotto dall’all. 3 n. 5 dell’O del 17 mag. 1995 sull’igiene delle carni (RU 1995 1666). Abrogato dall’all. n. 5 dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5201).
 [^52]: Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
 [^53]: Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione’ il transito e l’esportazione di animali e prodotti animali (RU 1988 800). Abrogato dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, con effetto dal 1° gen. 2016 (RU 2015 5201).
-[^54]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1422).
+[^54]: Abrogato dall’all. n. 4 dell’O del 23 nov. 2022, con effetto dal 1° ge. 2023 (RU 2022 723).
 [^55]: Nuovo testo giusta l’all. n. 3 dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^56]: Abrogato dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° giu. 2002 (RU 2002 1422).
 [^57]: Introdotta dall’all. 3 n. 5 dell’O del 17 mag. 1995 sull’igiene delle carni (RU 1995 1666). Nuovo testo giusta l’all. 2 n. 6 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
