@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.113"
 title: "Ausführungsbestimmungen über die Förderung der Landschaftsqualität und Vernetzung"
 lang: "de"
-version: "2014-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.113/versions/862/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.113/versions/1756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13180"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Förderung der Landschaftsqualität und Vernetzung
 
-vom 06.05.2014 (Stand 01.06.2014)
+vom 06.05.2014 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 2 Voraussetzungen
 
-<sup>1</sup> Beiträge für die Förderung von Massnahmen zur Umsetzung von Landschaftsqualitätsprojekten sowie von Vernetzungsprojekten werden ausgerichtet, wenn diese im Kanton liegen und die Voraussetzungen von Art. 61 bis 64 der Direktzahlungsverordnung[^3] erfüllen.
+<sup>1</sup> Beiträge für die Förderung von Massnahmen zur Umsetzung von Landschaftsqualitätsprojekten sowie von Vernetzungsprojekten werden ausgerichtet, wenn diese die Voraussetzungen von Art. 61 bis 64 der Direktzahlungsverordnung[^3] erfüllen. \*
 
 # 2. Beiträge
 
@@ -63,6 +63,10 @@ Ursprüngliches Inkrafttreten: 1. Juni 2014
 
 Aufgehobener Erlass: AB zur Förderung besonders umweltfreundlicher und nachhaltiger Bewirtschaftungsformen, Anlagen und Einrichtungen vom 1. Dezemeber 2009 (OGS 2009, 58)
 
+geändert durch
+
+- Nachtrag vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 33)
+
 OGS 2014, 19
 
 # Änderungstabelle - Nach Beschluss
@@ -70,12 +74,14 @@ OGS 2014, 19
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.05.2014 | 01.06.2014 | Erlass | Erstfassung | OGS 2014, 19 |
+| 06.12.2022 | 01.01.2023 | Art. 2 Abs. 1 | geändert | OGS 2022, 33 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2014 | 01.06.2014 | Erstfassung | OGS 2014, 19 |
+| Art. 2 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | OGS 2022, 33 |
 
 [^1]: GDB 101.0
 [^2]: GDB 921.1
