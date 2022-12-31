@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Legge federale del 26 settembre 2014 concernente la vigilanza sull'assicurazione sociale contro le malattie (Legge sulla vigilanza sull'assicurazione malattie, LVAMal)"
 short: "LVAMal"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2015-839-20170101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-839-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la vigilanza sull’assicurazione sociale<br>contr
 
 (Legge sulla vigilanza sull’assicurazione malattie, LVAMal)
 
-del 26 settembre 2014 (Stato 1° gennaio 2017)
+del 26 settembre 2014 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -393,29 +393,29 @@ L’autorità di vigilanza sorveglia l’esercizio dell’assicurazione sociale 
 
 <sup>5</sup> L’esercizio delle assicurazioni di cui all’articolo 2 capoverso 2 soggiace alla vigilanza della FINMA conformemente alla LSA[^24]. L’autorità di vigilanza e la FINMA coordinano le loro attività di vigilanza. Esse si informano reciprocamente non appena abbiano notizia di eventi importanti per l’altra autorità di vigilanza.
 
-###### Art. 35 Obbligo d’informare e di notificare
+###### Art. 35 Obbligo d’informare, di trasmettere dati e di notificare[^25]
 
 <sup>1</sup> Le imprese sottoposte a vigilanza sono tenute a fornire all’autorità di vigilanza, all’ufficio di revisione esterno o alle persone incaricate dall’autorità di vigilanza tutte le informazioni e i documenti giustificativi necessari all’esercizio della vigilanza sull’assicurazione sociale malattie.
 
-<sup>2</sup> Sono tenute a fornire annualmente indicazioni sui dati relativi alla loro attività nell’ambito dell’assicurazione sociale malattie. L’autorità di vigilanza può esigere queste indicazioni anche con maggiore frequenza.
+<sup>2</sup> Sono tenute a trasmettere regolarmente all’autorità di vigilanza i dati necessari per adempiere i suoi compiti secondo la presente legge. I dati devono essere trasmessi in forma aggregata. Il Consiglio federale può prevedere che debbano essere trasmessi inoltre i dati di ogni assicurato se questo è necessario per adempiere determinati compiti di vigilanza; designa questi compiti e i dati di ogni assicurato che devono essere trasmessi. L’autorità di vigilanza è responsabile affinché nell’ambito dell’utilizzazione dei dati sia garantito l’anonimato degli assicurati.[^26]
 
 <sup>3</sup> Gli assicuratori devono inoltre notificare senza indugio all’autorità di vigilanza gli eventi di grande importanza ai fini della vigilanza.
 
 ###### Art. 36 Scambio di informazioni e assistenza amministrativa
 
-<sup>1</sup> In deroga all’articolo 33 LPGA[^25], l’autorità di vigilanza è autorizzata, nell’ambito dell’assicurazione sociale malattie, a trasmettere ad altre autorità di vigilanza svizzere e ai Cantoni le informazioni e i documenti non accessibili al pubblico di cui necessitano per adempiere i loro compiti.
+<sup>1</sup> In deroga all’articolo 33 LPGA[^27], l’autorità di vigilanza è autorizzata, nell’ambito dell’assicurazione sociale malattie, a trasmettere ad altre autorità di vigilanza svizzere e ai Cantoni le informazioni e i documenti non accessibili al pubblico di cui necessitano per adempiere i loro compiti.
 
 <sup>2</sup> Fatte salve le disposizioni di leggi speciali, le autorità amministrative e giudiziarie della Confederazione e dei Cantoni hanno l’obbligo di collaborare agli accertamenti dell’autorità di vigilanza e, su richiesta scritta e motivata, di comunicarle i dati necessari. All’autorità di vigilanza non possono essere addebitati costi per l’assistenza amministrativa.
 
 ###### Art. 37 Pubblicazione delle decisioni
 
-In deroga all’articolo 33 LPGA[^26], l’autorità di vigilanza può rendere pubblici i provvedimenti da essa adottati e le sanzioni penali.
+In deroga all’articolo 33 LPGA[^28], l’autorità di vigilanza può rendere pubblici i provvedimenti da essa adottati e le sanzioni penali.
 
 ## Sezione 2: Provvedimenti di vigilanza
 
 ###### Art. 38 Provvedimenti conservativi
 
-<sup>1</sup> L’autorità di vigilanza adotta i provvedimenti conservativi che ritiene necessari per tutelare gli interessi degli assicurati se un assicuratore non rispetta le disposizioni della presente legge e della LAMal[^27], non si conforma agli ordini dell’autorità di vigilanza o gli interessi degli assicurati paiono altrimenti messi in pericolo.
+<sup>1</sup> L’autorità di vigilanza adotta i provvedimenti conservativi che ritiene necessari per tutelare gli interessi degli assicurati se un assicuratore non rispetta le disposizioni della presente legge e della LAMal[^29], non si conforma agli ordini dell’autorità di vigilanza o gli interessi degli assicurati paiono altrimenti messi in pericolo.
 
 <sup>2</sup>
 
@@ -431,7 +431,7 @@ Essa può in particolare:
 - h. ordinare l’attuazione di un piano di finanziamento o di risanamento;
 - i. nominare una persona e affidarle compiti e poteri speciali conformemente all’articolo 39;
 - j. assegnare elementi patrimoniali degli assicuratori al patrimonio vincolato dell’assicurazione sociale malattie fino a concorrenza dell’importo legale di cui all’articolo 15 capoverso 2;
-- k. ordinare la moratoria concordataria secondo gli articoli 293–304 della legge federale dell’11 aprile 1889[^28] sulla esecuzione e sul fallimento in caso di pericolo d’insolvenza di un assicuratore;
+- k. ordinare la moratoria concordataria secondo gli articoli 293–304 della legge federale dell’11 aprile 1889[^30] sulla esecuzione e sul fallimento in caso di pericolo d’insolvenza di un assicuratore;
 - l. esigere da un assicuratore la conclusione di un contratto di riassicurazione.
 
 <sup>3</sup> Se la situazione finanziaria di un assicuratore è a rischio e gli organi statutari non prendono provvedimenti adeguati, l’autorità di vigilanza può prendere i provvedimenti di cui al capoverso 2 lettere g e h, in modo da garantire il rispetto delle disposizioni legali per i due anni successivi.
@@ -514,7 +514,7 @@ L’istituzione comune trasmette all’autorità di vigilanza, entro il 30 giugn
 
 ###### Art. 47 Gestione del fondo per i casi d’insolvenza
 
-L’istituzione comune gestisce un fondo per i casi d’insolvenza che ha per scopo di assumere i costi delle prestazioni legali in vece degli assicuratori insolvibili secondo l’articolo 18 capoverso 2 LAMal[^29].
+L’istituzione comune gestisce un fondo per i casi d’insolvenza che ha per scopo di assumere i costi delle prestazioni legali in vece degli assicuratori insolvibili secondo l’articolo 18 capoverso 2 LAMal[^31].
 
 ###### Art. 48 Finanziamento del fondo per i casi d’insolvenza
 
@@ -543,7 +543,7 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 
 - a. i costi delle prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie;
 - b. le prestazioni dell’assicurazione facoltativa d’indennità giornaliera;
-- c.[^30] le tasse di rischio ai sensi dell’articolo 16 capoverso 1 LAMal[^31];
+- c.[^32] le tasse di rischio ai sensi dell’articolo 16 capoverso 1 LAMal[^33];
 - d. le spese amministrative legate alla concessione delle prestazioni di cui alle lettere a–c.
 
 <sup>2</sup> L’istituzione comune stabilisce di volta in volta il modo appropriato di fornire le prestazioni.
@@ -589,7 +589,7 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 - c. non costituisce gli accantonamenti di cui all’articolo 13;
 - d. in veste di organo esecutivo ai sensi della presente legge, viola i suoi obblighi, segnatamente l’obbligo del segreto, o abusa della sua funzione a detrimento altrui, a suo profitto o a profitto indebito di terzi;
 - e. si oppone a un controllo ordinato dall’autorità di vigilanza o lo rende altrimenti impossibile;
-- f. si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi dell’articolo 32 LPGA[^32] e dell’articolo 82 LAMal[^33];
+- f. si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi dell’articolo 32 LPGA[^34] e dell’articolo 82 LAMal[^35];
 - g. viola il divieto di cui all’articolo 62 capoverso 2<sup>bis</sup> o 64 capoverso 8 LAMal.
 
 <sup>2</sup> Chi ha agito per negligenza nei casi di cui al capoverso 1 è punito con la multa sino a 150 000 franchi.
@@ -614,7 +614,7 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 
 Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa se:
 
-- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^34] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
+- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^36] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
 - b. la multa massima applicabile non supera i 20 000 franchi.
 
 # Capitolo 9: Autorità di vigilanza competente
@@ -653,9 +653,9 @@ Entro cinque anni dall’entrata in vigore della presente legge devono:
 
 ###### Art. 60 Coordinamento con la modifica del 21 marzo 2014 della LAMal
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2014[^35] della LAMal[^36] o la presente legge, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso della presente modifica avrà il seguente tenore:
+Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2014[^37] della LAMal[^38] o la presente legge, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso della presente modifica avrà il seguente tenore:
 
-...*[^37]*
+...[^39]
 
 ###### Art. 61 Referendum ed entrata in vigore
 
@@ -663,7 +663,7 @@ Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^38]
+Data dell’entrata in vigore: 1° gennaio 2016[^40]
 
 Allegato
 
@@ -673,7 +673,7 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^39]
+...[^41]
 
 [^1]: RS 101
 [^2]: FF 2012 1623
@@ -699,18 +699,20 @@ Le leggi federali qui appresso sono modificate come segue:
 [^22]: RS 961.01
 [^23]: RS 832.10
 [^24]: RS 961.01
-[^25]: RS 830.1
-[^26]: RS 830.1
-[^27]: RS 832.10
-[^28]: RS 281.1
+[^25]: Nuovo testo giusta il n. I 2 della LF del 19 mar. 2021 sulla trasmissione di dati degli assicuratori nell’assicurazione obbligatoria delle cure medico-sanitarie, in vigore dal 1° gen. 2023 (RU 2022 731; FF 2019 4495, 4883).
+[^26]: Nuovo testo giusta il n. I 2 della LF del 19 mar. 2021 sulla trasmissione di dati degli assicuratori nell’assicurazione obbligatoria delle cure medico-sanitarie, in vigore dal 1° gen. 2023 (RU 2022 731; FF 2019 4495, 4883).
+[^27]: RS 830.1
+[^28]: RS 830.1
 [^29]: RS 832.10
-[^30]: Nuovo testo giusta l’art. 60, in vigore dal 1° gen. 2017.
+[^30]: RS 281.1
 [^31]: RS 832.10
-[^32]: RS 830.1
+[^32]: Nuovo testo giusta l’art. 60, in vigore dal 1° gen. 2017.
 [^33]: RS 832.10
-[^34]: RS 313.0
-[^35]: RU 2014 3345
-[^36]: RS 832.10
-[^37]: Art. 51 cpv. 1 lett. c introdotto qui avanti.
-[^38]: DCF del 18 nov. 2015.
-[^39]: Le mod. possono essere consultate alla RU 2015 5137.
+[^34]: RS 830.1
+[^35]: RS 832.10
+[^36]: RS 313.0
+[^37]: RU 2014 3345
+[^38]: RS 832.10
+[^39]: Art. 51 cpv. 1 lett. c introdotto qui avanti.
+[^40]: DCF del 18 nov. 2015.
+[^41]: Le mod. possono essere consultate alla RU 2015 5137.
