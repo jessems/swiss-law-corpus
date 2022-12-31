@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento sulla viticoltura"
 lang: "it"
-version: "2022-10-28"
-source: "https://www.lexfind.ch/tolv/222594/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225039/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -12,19 +12,15 @@ format: "pdf"
 916.150
 Regolamento
 sulla viticoltura
-dell’8 luglio 2015 (stato 28 ottobre 2022)
+dell’8 luglio 2015 (stato 1° gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-
 vista la legge sull’agricoltura del 3 dicembre 2002;
-richiamata l’ordinanza concernente la viticoltura e l’importazione di vino del 14 novembre 2007
-(ordinanza sul vino),1
+vista l’ordinanza concernente la viticoltura e l’importazione di vino del 14 novembre 2007 (ordinanza
+sul vino),1
 decreta:
 TITOLO I
 Competenza e definizioni
-
 Campo di applicazione
 1Il presente regolamento disciplina l’esecuzione della legge sull’agricoltura del 3 dicembre
 Art. 1
@@ -386,30 +382,31 @@ d) rispettino i limiti di produzione, tolleranza esclusa, richiesti per la produ
 e) il loro uso a tale scopo sia stato notificato nelle dichiarazioni della vendemmia; e
 f) non figurino nell’allegato n. 1 al presente regolamento.
 6I vitigni complementari di cui al cpv. 5 non possono essere indicati sulle etichette.
-7I vini spumanti possono essere vini DOC anche qualora la fase di spumantizzazione sia eseguita al
-di fuori delle zone di produzione di cui all’art. 22, purché essa avvenga all’interno dei confini nazionali.8
+7I vini spumanti possono essere vini DOC unicamente qualora la fase di spumantizzazione sia
+eseguita all’interno delle zone di produzione di cui all’art. 22.8
 8L’edulcorazione dei vini DOC è autorizzata fino ad un massimo di 8 g/l. di zucchero, unicamente
 con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.9
 9I vini dolci naturali ottenuti con l’appassimento in vigna, con l’appassimento in cassetta, la
 crioestrazione o bloccando la fermentazione possono essere DOC.10
-10I vini liquorosi detti anche fortificati, ottenuti con aggiunta di alcool, acquavite di vino, grappa o
-mosto concentrato, possono essere DOC. L’alcool utilizzato per bloccare la fermentazione deve
-essere unicamente di provenienza svizzera.11
+
 Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
 Cpv. modificato dal R 26.10.2022; in vigore dal 28.10.2022 - BU 2022, 252; precedenti modifiche: BU
 2020, 213; BU 2021, 310 e 416.
 7 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-8 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
+8 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2023 - BU 2019, 382; precedente modifica: BU 2017,
+213.
 9 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
 10 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
-11 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
 5
 6
 
 6
 
 916.150
+10I vini liquorosi detti anche fortificati, ottenuti con aggiunta di alcool, acquavite di vino, grappa o
 
+mosto concentrato, possono essere DOC. L’alcool utilizzato per bloccare la fermentazione deve
+essere unicamente di provenienza svizzera.11
 Analisi e esame organolettico
 1L’esame organolettico dei vini è effettuato dall’IVVT.
 Art. 28
@@ -464,25 +461,24 @@ iscritte le indicazioni di cui all’art. 29 cpv. 1 lett. b) e c).
 osservazioni motivate all’IVVT, entro il termine di 30 giorni dalla pubblicazione.
 5L’IVVT comunica alla Sezione ogni modifica del registro non appena cresciuta in giudicato.
 Iscrizione nel Registro delle indicazioni geografiche di località
+11
+12
+
+Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+7
+
+916.150
 1I perimetri di cui all’art. 29 cpv. 1 lett. b) e c) possono essere iscritti nel Registro solo se
 Art. 31
 la superficie vitata totale relativa alle indicazioni è superiore a 0,5 ha.
 2I viticoltori e vinificatori interessati possono chiedere l’inclusione dei perimetri indicando il nome del
 perimetro e definendo, tramite un piano catastale e i relativi dati, la zona interessata.
-12
-
-Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
-7
-
-916.150
 3I nomi dei perimetri così definiti possono essere usati unicamente per i vini ottenuti da uve prodotte
-
 all’interno degli stessi.
 4Non sono ammessi nomi di fantasia che richiamano quelli di perimetri ufficiali, né il termine «Castello»
-
 per luoghi che non hanno relazione storica e/o geografica con un simile manufatto.
 5I perimetri delle indicazioni di località indicati all’art. 29 cpv. 1 lett. b) che fanno riferimento a un
-
 termine geografico possono includere anche particelle non contigue, purché siano incluse nella zona
 geografica menzionata.
 6Quanto previsto al cpv. 5 non è ammesso per il termine «Castello», il cui perimetro deve essere
@@ -490,6 +486,7 @@ chiuso.
 7I perimetri delle indicazioni di località indicati all’art. 29 cpv. 1 lett. b) senza riferimento a un termine
 geografico devono avere caratteristiche uniformi e costituire un’unità omogenea.
 8Al richiedente l’IVVT fattura una tassa fissa di fr. 250.– più i relativi costi di pubblicazione.
+
 Specificazione «Castello»
 Art. 32
 Il termine «Castello» può essere usato solo per i vini ottenuti da uve prodotte su fondi il cui
@@ -535,12 +532,12 @@ Vendita di vini sfusi
 Art. 36
 Per poter garantire la corretta applicazione delle presenti norme, chi vende fuori dal
 perimetro delle zone di produzione di cui all’art. 22, vino DOC sfuso o in bottiglie non etichettate, è
-tenuto a ad assicurarsi che l’acquirente sia iscritto al registro degli imbottigliatori e commercianti come
-previsto dall’art. 35.
-Controllo
 8
 
 916.150
+tenuto a ad assicurarsi che l’acquirente sia iscritto al registro degli imbottigliatori e commercianti come
+previsto dall’art. 35.
+Controllo
 1L’IVVT esercita i controlli che gli sono attribuiti dal regolamento sull’agricoltura e
 Art. 37
 nell’ambito dell’applicazione del presente regolamento e segnala eventuali irregolarità al Laboratorio
@@ -549,7 +546,6 @@ vini e alla Sezione dell’agricoltura, per i provvedimenti di loro competenza.
 2Su richiesta, i vinificatori che fanno uso delle DOC di cui all’art. 20 devono garantire libero accesso
 ai locali di vinificazione e stoccaggio, nonché fornire tutta la documentazione riguardante questi vini
 agli organi di controllo dell’IVVT.
-
 Capitolo terzo
 Vini ad Indicazione Geografica Tipica - IGT
 Denominazione tradizionale «Nostrano»
@@ -594,17 +590,17 @@ Disposizioni finali
 Capitolo primo
 Esecuzione
 Collaborazione
+9
+
+916.150
 1I municipi, le cancellerie comunali, gli enti, le associazioni di categoria e gli uffici
 Art. 44
 dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni di dati sul settore viti-vinicolo giusta l’art. 10 ai Comuni o a altri
 enti, nella misura in cui la protezione dei dati sia garantita.
-9
-
-916.150
 3La Sezione è autorizzata a trasmettere all’IVVT e all’Organo di controllo di cui all’art. 36 dell’ordinanza
-
 sul vino i dati necessari allo svolgimento dei propri compiti.
+
 Obbligo di informare
 Art. 45
 Viticoltori, vinificatori e commercianti di uva e di prodotti vitivinicoli sono tenuti a fornire alle
@@ -663,17 +659,13 @@ del 23 novembre 2004;
 b) gli articoli 2, 3, da 46 a 64, 108 cpv. 4, 109, 120 cpv. 3, 4 e 5, 121, 125 del regolamento
 sull’agricoltura del 23 dicembre 2003.
 Entrata in vigore
-Art. 51
-Questo regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle
-leggi e degli atti esecutivi ed entra in vigore immediatamente.13
-
-13
 
 10
 
-Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
-
 916.150
+Art. 51
+Questo regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle
+leggi e degli atti esecutivi ed entra in vigore immediatamente.13
 Pubblicato nel BU 2015, 410.
 Allegato 1
 I seguenti vitigni non possono essere usati per il taglio di cui all’art. 27 cpv. 5:
@@ -727,4 +719,7 @@ BIANCA DA TERZA
 3R
 ROSSA DA TERZA
 
+13
+
+Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
 11
