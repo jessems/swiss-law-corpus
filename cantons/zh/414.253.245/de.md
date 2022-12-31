@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.245"
 title: "Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.253.245-104.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.245-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -128,9 +128,9 @@ Das Studium gilt als bestanden, wenn
 - a. alle im Anhang vorgeschriebenen Module bestanden sind,
 - b. 90 Credits erreicht sind.
 
-###### § 16 Titel
+###### § 16[^8] Titel
 
-Der Masterstudiengang wird mit dem Titel «Master of Science ZFH in Pflege» abgeschlossen.
+Der Masterstudiengang wird mit dem Titel «Master of Science ZHAW in Pflege» abgeschlossen.
 
 ###### § 17 Abschlussnote
 
@@ -144,13 +144,13 @@ Der Masterstudiengang wird mit dem Titel «Master of Science ZFH in Pflege» abg
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft.
 
-# Anhang[^8] zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^9] zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -169,4 +169,5 @@ www.zhaw.ch ) eingesehen werden.
 [^5]: SR 414.711.5.
 [^6]: Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
 [^7]: Eingefügt durch B vom 23. August 2018 (OS 74, 23; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^8]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 496; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^9]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
