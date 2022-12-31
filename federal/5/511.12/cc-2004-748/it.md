@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2004-748-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>concernente l’apprezzamento medico dell’idoneità al <br>servizio militare e dell’idoneità a prestare servizio militare
 
-(OAMM)**[^1]**
+(OAMM)[^1]
 
-del 24 novembre 2004 (Stato 1° gennaio 2021)
+del 24 novembre 2004 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -193,7 +193,7 @@ Le decisioni delle CVS in merito all’idoneità al servizio militare hanno il t
 ## 4. Decisione della CVS speciale
 
 - *«Abile al servizio militare unicamente per funzioni particolari, con oneri, inabile al tiro»:*
-- per motivi medici la persona esaminata dovrebbe essere di principio dichiarata inabile al servizio militare e al servizio di protezione civile. Se è tenuta a pagare la tassa d’esenzione dall’obbligo militare e comunica esplicitamente per scritto la sua disponibilità a prestare servizio, può essere incorporata, da una CVS appositamente istituita, come soldato d’esercizio in una formazione Istruzione e supporto soldato d’esercizio (distaccamento d’esercizio [Dist eser]). Le esigenze del servizio devono essere adeguate all’attività civile e alle attitudini fisiche e intellettuali della persona interessata. Il medico che presiede la CVS può stabilire oneri vincolanti per lo svolgimento del servizio. Relativamente agli oneri, occorre sempre verificare i punti seguenti: attività sportive e necessità di pernottare al domicilio. La persona interessata non riceve un’arma personale oppure deve riconsegnarla.
+- per motivi medici la persona esaminata dovrebbe essere di principio dichiarata inabile al servizio militare e al servizio di protezione civile. Se è tenuta a pagare la tassa d’esenzione dall’obbligo militare oppure vuole mettersi volontariamente a disposizione dell’esercito come persona attribuita o assegnata e ha comunicato esplicitamente per scritto la sua disponibilità a prestare servizio, può essere incorporata, da una CVS appositamente istituita, come soldato d’esercizio in una formazione Istruzione e supporto soldato d’esercizio (distaccamento d’esercizio). Le esigenze del servizio devono essere adeguate all’attività civile come pure alle attitudini fisiche e intellettuali della persona interessata. Il medico che presiede la CVS può stabilire oneri vincolanti per lo svolgimento del servizio. Relativamente agli oneri, occorre sempre verificare i punti seguenti: attività sportive e necessità di pernottare al domicilio. La persona interessata non riceve un’arma personale oppure deve riconsegnarla.
 
 ## 5. Decisioni combinate
 
@@ -235,5 +235,5 @@ Allegato 3
 [^18]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
 [^19]: RS 172.021
 [^20]: [RU 1998 2656, 2002 723 all. 2 n.3]
-[^21]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 n. I II, 2009 6667 all. 36 n. 3, 2010 5971, 2011 5227 n. I 4.5, 2017 487 n. I 2. RU 2018 7405 all. 7 n. I 1]
+[^21]: [RU 2002 723; 2003 4599 art. 9 n. 1, 5179 art. 24; 2004 4357 art. 7, 4955 all. 3, 5299 art. 44; 2005 5099 n. III 2; 2006 4705 n. II 35; 2007 389 n. I II; 2009 6667 all. 36 n. 3; 2010 5971; 2011 5227 n. I 4.5; 2017 487 n. I 2. RU 2018 7405 all. 7 n. I 1]
 [^22]: Le mod. possono essere consultate alla RU 2004 4955.
