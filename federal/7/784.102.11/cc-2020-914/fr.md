@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20230101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2023)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -142,7 +142,7 @@ Annexe 1
 
 # Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité[^6]
 
-Version 4 du 11 novembre 2021
+Version 5 du 8 novembre 2022
 
 Annexe 2
 
@@ -210,6 +210,8 @@ Annexe 4
 | 24890,000 | – | 24990,000 kHz | primaire | primaire | 1000 W |
 | 28000,000 | – | 29700,000 kHz | primaire | primaire | 1000 W |
 | 50,000 | – | 52,000 MHz | secondaire<sup>b</sup> | non admis | 100 W |
+| 70,000 | – | 70,0375 MHz | secondaire<sup>b</sup> | non admis | 25 W ERP<sup>e</sup> |
+| 70,1125 | – | 70,500 MHz | secondaire<sup>b</sup> | non admis | 25 W ERP<sup>e</sup> |
 | 144,000 | – | 146,000 MHz | primaire | primaire | 1000 W |
 | 430,000 | – | 435,000 MHz | secondaire<sup>b</sup> | non admis | 1000 W |
 | 435,000 | – | 438,000 MHz | primaire | secondaire<sup>b</sup> | 1000 W |
@@ -271,5 +273,5 @@ Annexe 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RO 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^6]: Le texte de l’annexe 1 est publié dans le RO et dans le RS sous la forme d’un renvoi (art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles [RS 170.512]). Il peut être commandé gratuitement auprès de l’Office fédéral de la communication (OFCOM), section KF-FK, rue de l’Avenir 44, case postale 256, 2501 Bienne, ou être consulté à l’adresse www.ofcom.admin.ch > Fréquences et antennes > Utilisation des fréquences avec ou sans concessions.
+[^6]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante : https://fedlex.data.admin.ch/eli/oc/2022/671 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
 [^7]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.
