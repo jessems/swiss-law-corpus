@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "de"
-version: "2019-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/2696/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Besoldung, Auslagen und Spesen der Mitglieder des Korps der 
 
 (BesPolV)
 
-vom 20.12.2017 (Stand 01.10.2019)
+vom 20.12.2017 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -57,24 +57,11 @@ verordnet:[^1]
 
 <sup>3</sup> Für jede Funktionskategorie gibt es einen Gehaltsrahmen, der mehrere Besoldungsklassen umfasst.
 
-###### Art. 4 Funktionsketten
+###### Art. 4 \* …
 
-<sup>1</sup> Jede Funktion ist im für ihre Kategorie geltenden Rahmen gemäss ihrem Schwierigkeitsgrad in eine Besoldungsklassenkette eingeordnet, die zwei Stufen umfasst; und zwar:
+###### Art. 5 \* …
 
-- a) die Ausbildungsklasse;
-- b) die Funktionsklasse.
-
-###### Art. 5 Ausbildungsklasse
-
-<sup>1</sup> Unter Vorbehalt der Ausnahme aus Absatz 3 wird jeder neu eingestellte Angestellte in eine Klasse direkt unter der normalen Funktionsklasse eingestuft.
-
-<sup>2</sup> Die Ausbildungsklasse gilt im Rahmen der neuen betreffenden Funktion im ersten Jahr.
-
-<sup>3</sup> Die Ausbildungsklasse gilt nicht, wenn die Anlaufstufenlösung Anwendung findet oder wenn der Unterschied der Grundbesoldung zwischen der alten und der neuen Funktion nicht mehr als eine Klasse beträgt.
-
-###### Art. 6 Funktionsklasse
-
-<sup>1</sup> Die Funktionsklasse gilt im ersten Dienstjahr, das auf die Ausbildungsklasse folgt.
+###### Art. 6 \* …
 
 # 3 Auslagen und Spesen
 
@@ -182,12 +169,18 @@ CSW BO/Abl. 52/2017
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 52/2017 |
 | 02.09.2020 | 01.10.2019 | Art. 14a | eingefügt | RO/AGS 2020-063 |
+| 30.11.2022 | 01.01.2023 | Art. 4 | aufgehoben | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 5 | aufgehoben | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 6 | aufgehoben | RO/AGS 2022-090 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+| Art. 4 | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
+| Art. 5 | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
+| Art. 6 | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
 | Art. 14a | 02.09.2020 | 01.10.2019 | eingefügt | RO/AGS 2020-063 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
