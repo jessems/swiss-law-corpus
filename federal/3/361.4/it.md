@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20210401-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sul Registro nazionale di polizia
 
-del 15 ottobre 2008 (Stato 1° aprile 2021)
+del 15 ottobre 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -85,7 +85,8 @@ Ai dati elencati nell’articolo 4 hanno accesso, per mezzo di una procedura di 
 - j. il Comando della sicurezza militare, per l’adempimento dei suoi compiti di polizia giudiziaria e di polizia di sicurezza in ambito militare;
 - k.[^6] le autorità incaricate di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 della legge federale del 21 marzo1997[^7] sulle misure per la salvaguardia della sicurezza interna (LMSI);
 - l. il consulente per la protezione dei dati di fedpol;
-- m. il responsabile di progetto e gli amministratori di sistema del fornitore di servizi informatici incaricato dal Dipartimento federale di giustizia e polizia per la manutenzione tecnica del sistema.
+- m. il responsabile di progetto e gli amministratori di sistema del fornitore di servizi informatici incaricato dal Dipartimento federale di giustizia e polizia per la manutenzione tecnica del sistema;
+- n.[^8] il servizio di fedpol competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^9] sui precursori di sostanze esplodenti.
 
 <sup>2</sup>
 
@@ -100,17 +101,17 @@ Ai dati elencati nell’articolo 4 hanno inoltre accesso per mezzo di una proced
 
 La durata di conservazione dei dati è retta:
 
-- a. per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^8];
-- b. per i dati del sistema JANUS, dall’articolo 22 dell’ordinanza JANUS del 15 ottobre 2008[^9];
-- c. per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del 15 ottobre 2008[^10];
-- d. per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del 7 maggio 2008[^11];
+- a. per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^10];
+- b. per i dati del sistema JANUS, dall’articolo 22 dell’ordinanza JANUS del 15 ottobre 2008[^11];
+- c. per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del 15 ottobre 2008[^12];
+- d. per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del 7 maggio 2008[^13];
 - e. per i dati dei sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
 
 ###### Art. 7 Archiviazione
 
-<sup>1</sup> In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^12] sulla protezione dei dati, la consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 1998[^13] sull’archiviazione.
+<sup>1</sup> In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^14] sulla protezione dei dati, la consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 1998[^15] sull’archiviazione.
 
-<sup>2</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza N-SIS del 7 maggio 2008[^14].
+<sup>2</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza N-SIS del 7 maggio 2008[^16].
 
 <sup>3</sup> La consegna per l’archiviazione di dati provenienti dai sistemi d’informazione di polizia dei Cantoni partecipanti è disciplinata dal diritto cantonale applicabile.
 
@@ -122,10 +123,10 @@ La durata di conservazione dei dati è retta:
 
 Il diritto delle persone iscritte nel Registro all’accesso, alla rettifica e alla cancellazione dei dati è retto:
 
-- a. per le registrazioni del sistema JANUS, dall’articolo 25 dell’ordinanza JANUS del 15 ottobre 2008[^15];
-- b. per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS del 15 ottobre 2008[^16];
-- c. per le registrazioni del sistema RIPOL, dall’articolo 17 dell’ordinanza RIPOL 15 ottobre 2008[^17];
-- d. per le registrazioni del sistema N-SIS, dagli articoli 49–50 dell’ordinanza N‑SIS del 7 maggio 2008[^18];
+- a. per le registrazioni del sistema JANUS, dall’articolo 25 dell’ordinanza JANUS del 15 ottobre 2008[^17];
+- b. per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS del 15 ottobre 2008[^18];
+- c. per le registrazioni del sistema RIPOL, dall’articolo 17 dell’ordinanza RIPOL 15 ottobre 2008[^19];
+- d. per le registrazioni del sistema N-SIS, dagli articoli 49–50 dell’ordinanza N‑SIS del 7 maggio 2008[^20];
 - e. per le registrazioni dai sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
 - [tab] <sup>2</sup> Le persone i cui dati non sono stati trattati nei sistemi ne sono informate da fedpol tre anni dopo la ricezione della loro richiesta.
 
@@ -156,8 +157,8 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 
 Per la salvaguardia della sicurezza dei dati si applicano:
 
-- a. l’ordinanza del 14 giugno 1993[^19] relativa alla legge federale sulla protezione dei dati;
-- b. l’ordinanza del 27 maggio 2020[^20] sui ciber-rischi.[^21]
+- a. l’ordinanza del 14 giugno 1993[^21] relativa alla legge federale sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^22] sui ciber-rischi.[^23]
 
 <sup>2</sup> I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire l’accesso ai dati alle persone non autorizzate.
 
@@ -181,7 +182,7 @@ b. per l’installazione e la gestione della distribuzione capillare sul loro te
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 2006[^22] sulla fase pilota del Registro nazionale di polizia è abrogata.
+L’ordinanza del 22 novembre 2006[^24] sulla fase pilota del Registro nazionale di polizia è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -252,7 +253,7 @@ vide = nessun accesso
 |  | Identificazione delle persone | Data dell’iscri-zione | Motivo dell’iscri-zione | Autorità competente | Fonte d’informa-zione |
 |---|---|---|---|---|---|
 | Divisione Sistemi nazionali di polizia | X | X | X | X | X |
-| Ufficio centrale Armi Ufficio centrale Esplosivi e pirotecnica | X | X | X | X | X |
+| Uffici centrali Armi ed Esplosivi | X | X | X | X | X |
 | Settore Tifoseria violenta | X | X | X | X | X |
 
 ## Ufficio federale di giustizia
@@ -330,18 +331,20 @@ vide = nessun accesso
 [^5]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4613).
 [^6]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 [^7]: RS 120
-[^8]: RS 361.2
-[^9]: RS 360.2
-[^10]: RS 361.0
-[^11]: [RU 2008 2229 4943 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^12]: RS 235.1
-[^13]: RS 152.1
-[^14]: [RU 2008 2229 4943 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^15]: RS 360.2
-[^16]: RS 361.2
-[^17]: RS 361.0
-[^18]: [RU 2008 2229 4943 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^19]: RS 235.11
-[^20]: RS 120.73
-[^21]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^22]: [RU 2006 4875, 2008 3215]
+[^8]: Introdotto dall’all. 2 n. 8 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^9]: RS 941.42
+[^10]: RS 361.2
+[^11]: RS 360.2
+[^12]: RS 361.0
+[^13]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^14]: RS 235.1
+[^15]: RS 152.1
+[^16]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^17]: RS 360.2
+[^18]: RS 361.2
+[^19]: RS 361.0
+[^20]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^21]: RS 235.11
+[^22]: RS 120.73
+[^23]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^24]: [RU 2006 4875, 2008 3215]
