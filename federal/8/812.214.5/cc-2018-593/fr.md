@@ -4,18 +4,18 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/593"
 title: "Ordonnance du 14 septembre 2018 de l'Institut suisse des produits thérapeutiques sur ses émoluments (OE-Swissmedic)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-593-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-593-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
-812.214.5812.214.5
+812.214.5
 
 Ordonnance<br>de l’Institut suisse des produits thérapeutiques <br>sur ses émoluments
 
 (OE-Swissmedic)
 
-du 14 septembre 2018 (Etat le 1<sup>er</sup> janvier 2021)
+du 14 septembre 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Approuvée par le Conseil fédéral le 21 septembre 2018
 
@@ -55,13 +55,13 @@ Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu
 
 <sup>3</sup> Si le surcroît de travail au sens de l’al. 2 est inhabituellement important, Swissmedic communique au préalable à la personne assujettie une estimation du supplément d’émolument.
 
-###### Art. 6 Supplément d’émoluments applicable à la procédure rapide d’autorisation
+###### Art. 6[^6] Supplément d’émoluments applicable à la procédure rapide d’autorisation
 
-En cas de procédure rapide d’autorisation (art. 7 de l’ordonnance du 21 septembre 2018 sur les médicaments[^6]), les émoluments pour les nouvelles autorisations (annexe 1, ch. 1), les extensions d’autorisation (annexe 1, ch. 4) et les nouvelles indications ou la modification d’indications (annexe 1, ch. 5.1) augmentent de 50 %.
+En cas de procédure rapide d’autorisation (art. 7 de l’ordonnance du 21 septembre 2018 sur les médicaments[^7]), les émoluments pour les nouvelles autorisations, les extensions d’autorisation et les nouvelles indications ou la modification d’indications augmentent de 50 %.
 
-###### Art. 7 Supplément d’émoluments applicable à la procédure avec annonce préalable
+###### Art. 7[^8] Supplément d’émoluments applicable à la procédure avec annonce préalable
 
-Les émoluments doublent pour les demandes de nouvelles autorisations (annexe 1, ch. 1), de nouvelles indications ou de modification d’indications (annexe 1, ch. 5.1) présentées dans le cadre d’une procédure avec annonce préalable et traitées dans un délai raccourci de 20 %.
+Les émoluments doublent pour les demandes de nouvelles autorisations, de nouvelles indications ou de modification d’indications présentées dans le cadre d’une procédure avec annonce préalable et traitées dans un délai raccourci de 20 %.
 
 ###### Art. 8 Réductions générales des émoluments
 
@@ -75,9 +75,9 @@ Les émoluments doublent pour les demandes de nouvelles autorisations (annexe 1,
 
 ###### Art. 9 Réduction des émoluments applicables aux nouvelles autorisations
 
-Une exonération des émoluments applicables aux nouvelles autorisations (annexe 1, ch. 1.1 à 1.3) est prononcée pour:
+Une exonération des émoluments applicables aux nouvelles autorisations est prononcée pour:[^9]
 
-- a. les médicaments à usage humain importants contre des maladies rares au sens de l’art. 4 de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd)[^7];
+- a. les médicaments à usage humain importants contre des maladies rares au sens de l’art. 4 de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd)[^10];
 - b. les médicaments vétérinaires importants contre des maladies rares au sens de l’art. 8 OASMéd;
 - c. les médicaments dont l’indication est exclusivement pédiatrique.
 
@@ -89,23 +89,23 @@ Une exonération des émoluments applicables aux nouvelles autorisations (annexe
 
 <sup>3</sup> Les émoluments pour les demandes traitées en application de l’art. 14, al. 1, let. a<sup>quater</sup>, LPTh sont réduits de 90 %.
 
-###### Art. 11 Réduction des émoluments applicables aux demandes groupées
+###### Art. 11[^11] Réduction des émoluments applicables aux demandes groupées
 
-Si une même modification au sens de l’annexe 1, ch. 5, 6, 7 ou 9.4, est demandée simultanément et avec une documentation identique pour plusieurs médicaments (demande groupée), les émoluments pour la deuxième demande et toute demande suivante sont réduits de 80 %.
+Si une même modification est demandée simultanément et avec une documentation identique pour plusieurs médicaments (demande groupée), les émoluments pour la deuxième demande et toute demande suivante sont réduits de 80 %.
 
 ###### Art. 12 Réduction des émoluments dans l’intérêt public
 
 Swissmedic peut renoncer à la perception de tout ou partie des émoluments lorsque cela sert un intérêt public prépondérant.
 
-###### Art. 13 Plafonnement des émoluments dans les extensions d’autorisation et les modifications
+###### Art. 13[^12] Plafonnement des émoluments dans les extensions d’autorisation et les modifications
 
-Si une ou plusieurs extensions d’autorisation au sens de l’annexe 1, ch. 4, ou modifications au sens de l’annexe 1, ch. 5, 6 et 7, sont demandées simultanément pour un même médicament autorisé (demande multiple), les émoluments perçus se montent au maximum au montant des émoluments applicables pour une nouvelle autorisation de ce médicament. N’entrent pas dans ce montant les suppléments facturés au sens de l’art. 5.
+Si une ou plusieurs extensions d’autorisation ou modifications sont demandées simultanément pour un même médicament autorisé (demande multiple), les émoluments perçus se montent au maximum au montant des émoluments applicables pour une nouvelle autorisation de ce médicament. N’entrent pas dans ce montant les suppléments facturés au sens de l’art. 5.
 
 ###### Art. 14 Débours
 
 <sup>1</sup>
 
-Outre les débours selon l’art. 6 OGEmol[^8], les frais suivants sont réputés débours:
+Outre les débours selon l’art. 6 OGEmol[^13], les frais suivants sont réputés débours:
 
 - a. les frais occasionnés à Swissmedic dans le cadre d’actes administratifs, en particulier du recueil de preuves;
 - b. les frais liés à des études scientifiques;
@@ -115,7 +115,7 @@ Outre les débours selon l’art. 6 OGEmol[^8], les frais suivants sont réputé
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^9] est abrogée.
+L’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^14] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -129,7 +129,7 @@ Annexe 1
 
 ## I. Émoluments pour autorisation de mise sur le marché
 
-|  | Médicaments à usage humain | Médicaments à usage vétérinaire |
+|  | Médicaments à usage <br>humain | Médicaments à usage <br>vétérinaire |
 |---|---|---|
 | 1 Émoluments pour nouvelle autorisation de mise sur le marché (art. 11 LPTh) |  |  |
 | 1.1 Médicaments avec un nouveau principe actif | 80 000.– | 8 000.– |
@@ -139,7 +139,7 @@ Annexe 1
 | 2.1 Autorisation à durée limitée (art. 9*a* LPTh) | 80 000.– | 2 000.– |
 | 2.2 Médicaments contenant un principe actif connu avec innovation (art. 14, al. 1, let. a, LPTh) | 30 000.– | 5 000.– |
 | 2.3 Médicaments contenant un principe actif connu sans innovation (art. 14, al. 1, let. a, LPTh) | 15 000.– | 3 000.– |
-| 2.4 Phytomédicaments (art. 14, al. 1, let. c<sup>bis</sup>, LPTh) | 5 000.– |  |
+| 2.4 Phytomédicaments (art. 14, al. 1, let. c<sup>bis</sup>, LPTh) | 3 000.– |  |
 | 2.5 Médicaments complémentaires avec indication (art. 14, al. 1, let. b, LPTh) | 3 000.– | 3 000.– |
 | 2.6 Médicaments complémentaires sans indication (art. 14, al. 1, let. b, LPTh) | 1 500.– | 1 500.– |
 | 2.7 Médicaments complémentaires sans indication sur présentation d’un dossier restreint | 500.– | 500.– |
@@ -152,33 +152,47 @@ Annexe 1
 | 2.14 Importation parallèle (art. 14, al. 2, LPTh) | 4 000.– |  |
 | 3 Émoluments pour nouvelle autorisation par déclaration |  |  |
 | 3.1 Médicaments au sens de l’art. 15, al. 1, let. b, LPTh | 500.– | s. o. |
-| 3.2 Dossier maître ou de base ou documentation-type relative à la qualité pour médicaments complémentaires (art. 37 de l’ordonnance du 7 septembre 2018 sur les médicaments complémentaires et les phytomédicaments[^10] | 1 000.– | 1 000.– |
+| 3.2 Dossier maître ou de base ou documentation-type relative à la qualité pour médicaments complémentaires (art. 37 de l’ordonnance du 7 septembre 2018 sur les médicaments complémentaires et les phytomédicaments[^15] | 1 000.– | 1 000.– |
 | 3.3 Médicaments complémentaires sans indication dont l’autorisation est fondée sur un dossier maître ou de base autorisé ou sur une documentation-type relative à la qualité (art. 15, al. 1, let. a, LPTh); par série de 20 déclarations ou fraction de série | 200.– | 200.– |
 | 3.4 Médicaments à usage vétérinaire (art. 39 et 40 OASMéd) | s. o. | 500.– |
 | 3.5 Co-marketing (art. 34 OASMéd) | 2 000.– | 500.– |
-| 4 Émoluments pour extension d’autorisation |  |  |
-| 4.1 Modification de la forme pharmaceutique | 25 000.– | 3 000.– |
-| 4.2 Modification du principe actif | 15 000.– | 3 000.– |
+| 4 Émoluments pour extension d’autorisation pour les médicaments à usage humain |  |  |
+| 4.1 Modification de la forme pharmaceutique | 25 000.– |  |
+| 4.2 Modification du principe actif | 15 000.– |  |
 | 4.3 Changement de la biodisponibilité | 15 000.– |  |
 | 4.4 Changement de la pharmacocinétique (ex.: modification de la vitesse de libération) | 15 000.– |  |
-| 4.5 Modification ou adjonction d’un dosage | 15 000.– | 3 000.– |
-| 4.6 Modification ou adjonction d’un mode d’administration | 15 000.– | 3 000.– |
+| 4.5 Modification ou adjonction d’un dosage | 15 000.– |  |
+| 4.6 Modification ou adjonction d’un mode d’administration | 15 000.– |  |
 | 4.7 Modification d’un organisme génétiquement modifié dans un médicament ou de principes actifs fabriqués à l’aide de technologies ou de procédés recombinants | 15 000.– |  |
-| 4.8 Modification ou adjonction d’une espèce d’animaux de rente cible | s. o. | 3 000.– |
-| 5 Émoluments pour modifications majeures de type II**[^11]** |  |  |
-| 5.1 Nouvelle indication ou modification d’une indication | 15 000.– | 2 500.– |
-| 5.2 Nouvelle recommandation posologique ou modification d’une recommandation posologique | 10 000.– | 2 500.– |
-| 5.3 Modification majeure de l’information sur le médicament | 5 000.– | 2 000.– |
-| 5.4 Modification majeure de la qualité | 5 000.– | 2 000.– |
-| 5.5 Transfert dans une autre catégorie de remise | 5 000.– | 2 000.– |
-| 5.6 Autres modifications majeures | 5 000.– | 2 000.– |
-| 5.7 Modification ou adjonction d’une espèce d’animaux de compagnie cible | s. o. | 2 000.– |
-| 5.8 Modification du délai d’attente | s. o. | 2 000.– |
-| 6 Émoluments pour modifications de type IB |  |  |
-| 6.1 Modifications mineures de type IB | 750.– | 750.– |
-| 7 Émoluments pour modifications de type IA |  |  |
-| 7.1 Modifications mineures de type IA, déclaration immédiate après la mise en œuvre de la modification | 200.– | 200.– |
-| 7.2 Modifications mineures de type IA, déclaration dans les 12 mois suivant la mise en œuvre de la modification | 200.– | 200.– |
+| 5 Émoluments pour modifications majeures de type II pour les médicaments à usage humain |  |  |
+| 5.1 Nouvelle indication ou modification d’une indication | 25 000.– |  |
+| 5.2 Nouvelle recommandation posologique ou modification d’une recommandation posologique | 10 000.– |  |
+| 5.3 Modification majeure de l’information sur le médicament | 4 000.– |  |
+| 5.4 Modification majeure de la qualité | 3 500.– |  |
+| 5.5 Transfert dans une autre catégorie de remise | 5 000.– |  |
+| 5.6 Autres modifications majeures | 5 000.– |  |
+| 6 Émoluments pour modifications de type IB pour les médicaments à usage humain |  |  |
+| 6.1 Modifications mineures de type IB | 750.– |  |
+| 7 Émoluments pour modifications de type IA pour les médicaments à usage humain |  |  |
+| 7.1 Modifications mineures de type IA, déclaration immédiate après la mise en œuvre de la modification | 200.– |  |
+| 7.2 Modifications mineures de type IA, déclaration dans les 12 mois suivant la mise en œuvre de la modification | 200.– |  |
+| 7*a* Émoluments pour modifications avec évaluation pour les médicaments à usage vétérinaire |  |  |
+| 7*a*.1 Modification de la forme pharmaceutique |  | 3 000.– |
+| 7*a*.2 Modification du principe actif |  | 3 000.– |
+| 7*a*.3 Modification ou adjonction d’un dosage |  | 3 000.– |
+| 7*a*.4 Modification ou adjonction d’un mode d’administration |  | 3 000.– |
+| 7*a*.5 Modification ou adjonction d’une espèce d’animaux de rente cible |  | 3 000.– |
+| 7*a*.6 Nouvelle indication ou modification d’une indication |  | 2 500.– |
+| 7*a*.7 Nouvelle recommandation posologique ou modification d’une recommandation posologique |  | 2 500.– |
+| 7*a*.8 Modification majeure de l’information sur le médicament |  | 2 000.– |
+| 7*a*.9 Modification majeure de la qualité |  | 2 000.– |
+| 7*a*.10 Transfert dans une autre catégorie de remise |  | 2 000.– |
+| 7*a*.11 Autres modifications majeures |  | 2 000.– |
+| 7*a*.12 Modification ou adjonction d’une espèce d’animaux de compagnie cible |  | 2 000.– |
+| 7*a*.13 Modification du délai d’attente |  | 2 000.– |
+| 7*a*.14 Autres modifications mineures |  | 750.– |
+| 7*b* Émoluments pour modifications sans évaluation pour les médicaments à usage vétérinaire |  |  |
+| 7*b*.1 Modification sans évaluation |  | 200.– |
 | 8 Renouvellement et renonciation |  |  |
 | 8.1 Renouvellement de l’autorisation de mise sur le marché | 500.– | 500.– |
 | 8.2 Renonciation à l’autorisation de mise sur le marché | 300.– | 300.– |
@@ -190,11 +204,11 @@ Annexe 1
 
 ## II. Émoluments pour le contrôle des charges d’une autorisation de mise sur le marché
 
-|  | Médicaments à usage humain | Médicaments à usage vétérinaire |
+|  | Médicaments à usage <br>humain | Médicaments à usage <br>vétérinaire |
 |---|---|---|
 | 1. Rapport périodique sur la sécurité du médicament et le rapport bénéfice-risque | 3000.– | 300.– |
 | 2. Charges relatives aux parties préclinique et clinique | 3000.– | 2000.– |
-| 3. Charges relatives à la qualité | 1500.– | 1000.– |
+| 3. Charges relatives à la qualité | 1000.– | 750.– |
 | 4. Mise à jour du dossier maître pour plasma | 3000.– | s. o. |
 
 ## III. Émoluments pour libérations de lots
@@ -242,23 +256,28 @@ Annexe 2
 |---|---|
 | 1 Mise sur le marché |  |
 | 1.1 Déclaration pour la mise sur le marché d’un dispositif médical (notification) | 300.– |
-| 1.2 Autorisation exceptionnelle pour la mise sur le marché d’un dispositif médical non conforme | 1 000.– |
 | 2 Autorisation d’essais cliniques |  |
 | 2.1 Nouvel essai clinique | 5 000.– |
-| 2.2 Modification d’un essai clinique | 1 000.– |
-| 3 Évaluation de la conformité |  |
-| 3.1 Première désignation ou nouvelle désignation d’un organe d’évaluation de la conformité | 15 000.– |
-| 3.2 Modification de la désignation d’un organe d’évaluation de la conformité | 10 000.– |
+| 2.2 Vérification simplifiée d’un essai clinique | 1 500.– |
+| 2.3 Modification d’un essai clinique | 1 000.– |
+| 3 Désignation d’un organisme d’évaluation de la conformité |  |
+| 3.1 Première désignation ou réévaluation d’un organisme d’évaluation de la conformité | 15 000.– |
+| 3.2 Extension du champ de la désignation d’un organisme d’évaluation de la conformité | 10 000.– |
 | 4 Établissement d’un certificat d’exportation pour un dispositif médical | 200.– |
+| 5 Attribution d’un numéro d’enregistrement unique suisse (CHRN) à un opérateur économique | 200.– |
 
 [^1]: RS 812.21
 [^2]: RS 810.21
 [^3]: RS 818.101
-[^4]: RS 612.121
+[^4]: RS 812.121
 [^5]: RS 172.041.1
-[^6]: RS 812.212.21
-[^7]: RS 812.212.23
-[^8]: RS 172.041.1
-[^9]: [RO 2012 705]
-[^10]: RS 812.212.24
-[^11]: Règlement (CE) no 1234/2008 de la Commission du 24 novembre 2008 concernant l’examen des modifications des termes d’une autorisation de mise sur le marché de médicaments à usage humain et de médicaments vétérinaires; JO L 334 du 12.12.2008, p. 7; modifié par le règlement (EU) no 712/2012, JO L 209 du 4.8.2012, p. 4.
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^7]: RS 812.212.21
+[^8]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^9]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^10]: RS 812.212.23
+[^11]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^12]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^13]: RS 172.041.1
+[^14]: [RO 2012 705]
+[^15]: RS 812.212.24
