@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/2030/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/2408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ IX D/633/5
 
 Verordnung über die Viehsteuer \*
 
-(Viehsteuerverordnung, ViehStv)
+(Viehsteuerverordnung, ViehStV)
 
-Vom 22.04.2014 (Stand 01.01.2018)
+Vom 22.04.2014 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -29,9 +29,9 @@ verordnet:
 
 - a. Pferd, Maulesel, Maultier
 - b. Pony, Kleinpferde, Esel
-- c. Rindvieh älter als 120 Tage
+- c. \* Rindvieh
 - d. Schwein (ohne Saugferkel)
-- e. Schaf und Ziegen älter als sechs Monate
+- e. \* Schaf und Ziegen
 - f. Hirsch, Lama, Alpaka
 - g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren
 - h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren
@@ -62,6 +62,9 @@ SBE 2014 10
 | 26.01.2016 | 01.03.2016 | Erlasstitel | geändert | SBE 2016 04 |
 | 26.01.2016 | 01.03.2016 | Art. 2 Abs. 1 | geändert | SBE 2016 04 |
 | 26.06.2018 | 01.01.2018 | Art. 1 Abs. 2 | geändert | SBE 2018 18 |
+| 24.01.2023 | 01.01.2023 | Erlasstitel | geändert | SBE 2023 06 |
+| 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, c. | geändert | SBE 2023 06 |
+| 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, e. | geändert | SBE 2023 06 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -69,6 +72,9 @@ SBE 2014 10
 |---|---|---|---|---|
 | Erlass | 22.04.2014 | 01.05.2014 | Erstfassung | SBE 2014 10 |
 | Erlasstitel | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Erlasstitel | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
+| Art. 1 Abs. 1, c. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
+| Art. 1 Abs. 1, e. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
 | Art. 1 Abs. 2 | 26.06.2018 | 01.01.2018 | geändert | SBE 2018 18 |
 | Art. 2 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 
