@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/813.15-099.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/813.15-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -155,13 +155,23 @@ Der Regierungsrat
 
 <sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-###### § 14[^7] Ärztliche Zusatzhonorare
+<sup>3</sup> Für das ärztliche Personal ab Stufe Oberärztin und Oberarzt (ärztliches Kader) kann das Personalreglement[^8] zudem abweichende Regelungen betreffend Vergütung und Beendigung des Arbeitsverhältnisses vorsehen.[^9]
 
-Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^8].
+###### § 14[^10] Vergütung des ärztlichen Kaders
+
+<sup>1</sup> Das Personalreglement[^8] legt die höchstens zulässige Gesamtvergütung der Angehörigen des ärztlichen Kaders fest. Die Gesamtvergütung darf 1 Mio. Franken pro Jahr nicht übersteigen.
+
+<sup>2</sup> Die Vergütung kann einen variablen Bestandteil enthalten. Dieser beträgt höchstens 30% der Gesamtvergütung.
+
+<sup>3</sup> Der variable Bestandteil wird durch folgende Faktoren bestimmt, die höchstens zum genannten Anteil berücksichtigt werden können:
+
+- a. Qualität des Spitals und der Klinik bis zu 60%,
+- b. wirtschaftlicher Erfolg des Spitals und der Klinik bis zu 60%,
+- c. individuelle Leistung der oder des Angestellten bis zu 60%.
 
 ###### § 15 Berufliche Vorsorge
 
-<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^9]
+<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^11]
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
@@ -171,15 +181,19 @@ Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten s
 
 <sup>1</sup> Der Kanton stellt dem Universitätsspital ein Dotationskapital zur Verfügung.
 
-<sup>2</sup> Der Kanton kann dem Universitätsspital für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^10].
+<sup>2</sup> Der Kanton kann dem Universitätsspital für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^12].
 
-###### § 17[^5]
+###### § 17[^5][^9] Erträge aus ärztlichen Zusatzleistungen
+
+<sup>1</sup> Erträge aus ärztlichen Zusatzleistungen für Patientinnen und Patienten fliessen in die Betriebsrechnung des Spitals.
+
+<sup>2</sup> 5% bis 10% dieser Erträge werden für Einmalzulagen des nichtärztlichen und des nicht zum ärztlichen Kader gehörenden Personals eingesetzt.
 
 ###### § 18 Finanzierung weiterer Leistungen
 
 Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Universitätsspital aus Eigen- oder Drittmitteln.
 
-§§ 19–21.13
+§§ 19–21.[^5]
 
 ###### § 22[^6] Baurechte
 
@@ -193,7 +207,7 @@ Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Universit�
 
 <sup>5</sup> Die Vermietung von Bauten an Dritte ist in der Investitions- und Immobilienplanung auszuweisen.
 
-###### § 22a[^11] Strategische Koordination
+###### § 22a[^13] Strategische Koordination
 
 Das Universitätsspital koordiniert die Planung seiner Immobilien mit jener des Regierungsrates.
 
@@ -241,7 +255,7 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 <sup>2</sup> Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine aufschiebende Wirkung zu.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^12], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^13].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^14], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^15].
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -266,8 +280,8 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 
 Das geltende Recht wird wie folgt geändert:
 
-- a. Das Gesundheitsgesetz vom 4. November 1962[^14]: . . .[^15]
-- b. Das Universitätsgesetz vom 15. März 1998[^16]: . . .[^15]
+- a. Das Gesundheitsgesetz vom 4. November 1962[^16]: . . .[^17]
+- b. Das Universitätsgesetz vom 15. März 1998[^18]: . . .[^17]
 
 # Übergangsbestimmungen zur Änderung vom 12. Juni 2017
 
@@ -291,6 +305,12 @@ Das geltende Recht wird wie folgt geändert:
 
 <sup>2</sup> Die jährliche Amortisation des Darlehens hat mindestens dem Wertverlust der Bauten und Anlagen bei Anwendung branchenüblicher Abschreibungssätze zu entsprechen. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist von 30 Tagen auf Ende eines Monats möglich.
 
+# Übergangsbestimmung zur Änderung vom 5. Juli 2021
+
+(OS 76, 612)
+
+Das Universitätsspital führt das neue Anstellungs- und Vergütungssystem gemäss §§ 13 Abs. 3, 14 und 17 kostenneutral ein.
+
 [^1]: OS 61, 426. Inkrafttreten: 1. Januar 2007.
 [^2]: ABl 2003, 126.
 [^3]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
@@ -298,12 +318,14 @@ Das geltende Recht wird wie folgt geändert:
 [^5]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^6]: Fassung gemäss G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
 [^7]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
-[^8]: LS 813.14.
-[^9]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
-[^10]: LS 611.
-[^11]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
-[^12]: LS 175.2.
-[^13]: LS 813.13.
-[^14]: LS 810.1.
-[^15]: Text siehe OS 61, 426.
-[^16]: LS 415.11.
+[^8]: LS 813.152.
+[^9]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^10]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
+[^11]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
+[^12]: LS 611.
+[^13]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
+[^14]: LS 175.2.
+[^15]: LS 813.13.
+[^16]: LS 810.1.
+[^17]: Text siehe OS 61, 426.
+[^18]: LS 415.11.
