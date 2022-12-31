@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Abkommen vom 30. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten der beruflichen Grundbildung (mit Anhang)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 30. Oktober 2014
 
 In Kraft getreten durch Notenaustausch am 1. Januar 2015
 
-(Stand am 1. Januar 2022)
+(Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -128,6 +128,7 @@ Anhang
 | 44726 | Anlagenführer EFZ / <br>Anlagenführer FZ | Anlagenführerin EFZ / <br>Anlagenführerin FZ |  |
 | 86913 | Assistent Gesundheit und <br>Soziales EBA / Assistent <br>Gesundheit und Soziales BA | Assistentin Gesundheit und <br>Soziales EBA / Assistentin <br>Gesundheit und Soziales BA |  |
 | 85504 | Augenoptiker EFZ / <br>Augenoptiker FZ | Augenoptikerin EFZ / <br>Augenoptikerin FZ |  |
+| 85506 | Augenoptiker EFZ / <br>Augenoptiker FZ | Augenoptikerin EFZ / <br>Augenoptikerin FZ |  |
 | 47416 | Automatiker EFZ / <br>Automatiker FZ | Automatikerin EFZ / <br>Automatikerin FZ |  |
 | 46426 | Automatikmonteur EFZ / <br>Automatikmonteur FZ | Automatikmonteurin EFZ / <br>Automatikmonteurin FZ |  |
 | 46317 | Automobil-Assistent EBA / <br>Automobil-Assistent BA | Automobil-Assistentin EBA / <br>Automobil-Assistentin BA |  |
@@ -157,6 +158,7 @@ Anhang
 | 27121 | Bekleidungsgestalter EFZ / <br>Bekleidungsgestalter FZ | Bekleidungsgestalterin EFZ / <br>Bekleidungsgestalterin FZ |  |
 | 27122 | Bekleidungsnäher EBA / <br>Bekleidungsnäher BA | Bekleidungsnäherin EBA / <br>Bekleidungsnäherin BA |  |
 | 39905 | Betonwerker EFZ / <br>Betonwerker FZ | Betonwerkerin EFZ / <br>Betonwerkerin FZ |  |
+| 35317 | Bindetechnologe EFZ / <br>Bindetechnologe FZ | Bindetechnologin EFZ / <br>Bindetechnologin FZ |  |
 | 51706 | Boden-Parkettleger EFZ / <br>Boden-Parkettleger FZ | Boden-Parkettlegerin EFZ / <br>Boden-Parkettlegerin FZ |  |
 | 51707 | Boden-Parkettleger EFZ / <br>Boden-Parkettleger FZ | Boden-Parkettlegerin EFZ / <br>Boden-Parkettlegerin FZ | textile und <br>elastische Beläge |
 | 51708 | Boden-Parkettleger EFZ / <br>Boden-Parkettleger FZ | Boden-Parkettlegerin EFZ / <br>Boden-Parkettlegerin FZ | Parkett |
@@ -175,6 +177,7 @@ Anhang
 | 86912 | Dentalassistent EFZ / <br>Dentalassistent FZ | Dentalassistentin EFZ / <br>Dentalassistentin FZ |  |
 | 86916 | Dentalassistent EFZ / <br>Dentalassistent FZ | Dentalassistentin EFZ / <br>Dentalassistentin FZ |  |
 | 71100 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA |  |
+| 71800– 71822 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA (alle Ausbildungs- und Prüfungsbranchen) | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA (alle Ausbildungs- und Prüfungsbranchen) |  |
 | 71195 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA | Branche: Auto-teilelogistik |
 | 71112 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA | Branche: Bäckerei / Konditorei / <br>Confiserie |
 | 71105 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA | Branche: <br>Consumer-Electronics |
@@ -203,6 +206,7 @@ Anhang
 | 71104 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA<br>/Detailhandelsassistentin BA | Branche: Ton-Bildträger und Musikalien |
 | 71106 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA | Branche: Uhren-Schmuck-Edelsteine |
 | 71121 | Detailhandelsassistent EBA / <br>Detailhandelsassistent BA | Detailhandelsassistentin EBA / <br>Detailhandelsassistentin BA | Branche: <br>Zoofachhandel |
+| 71900– 71922 | Detailhandelsfachmann EFZ / <br>Detailhandelsfachmann FZ | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachfrau FZ |  |
 | 71200 | Detailhandelsfachmann EFZ / <br>Detailhandelsfachmann FZ | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachfrau FZ | Beratung |
 | 71295 | Detailhandelsfachmann EFZ / <br>Detailhandelsfachmann FZ | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachfrau FZ | Beratung/ <br>Branche: Autoteile-Logistik |
 | 71212 | Detailhandelsfachmann EFZ / <br>Detailhandelsfachmann FZ | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachfrau FZ | Beratung/ <br>Branche: Bäckerei / Konditorei / <br>Confiserie |
@@ -263,6 +267,7 @@ Anhang
 | 71321 | Detailhandelsfachmann EFZ / <br>Detailhandelsfachmann FZ | Detailhandelsfachfrau EFZ / <br>Detailhandelsfachfrau FZ | Bewirtschaftung/ Branche: <br>Zoofachhandel |
 | 79004 | Diätkoch EFZ / Diätkoch FZ | Diätköchin EFZ / Diätköchin FZ |  |
 | 70604 | Drogist EFZ / Drogist FZ | Drogistin EFZ / Drogistin FZ |  |
+| 35318 | Druckausrüster EFZ / <br>Druckausrüster FZ | Druckausrüsterin EFZ / <br>Druckausrüster FZ |  |
 | 34126 | Drucktechnologe EFZ / <br>Drucktechnologe FZ | Drucktechnologin EFZ / <br>Drucktechnologin FZ | Siebdruck |
 | 34127 | Drucktechnologe EFZ / <br>Drucktechnologe FZ | Drucktechnologin EFZ / <br>Drucktechnologin FZ | Reprografie |
 | 34128 | Drucktechnologe EFZ / <br>Drucktechnologe FZ | Drucktechnologin EFZ / <br>Drucktechnologin FZ | Bogendruck |
@@ -272,6 +277,7 @@ Anhang
 | 46505 | Elektroniker EFZ / <br>Elektroniker FZ | Elektronikerin EFZ / <br>Elektronikerin FZ |  |
 | 64504 | Elektroplaner EFZ / <br>Elektroplaner FZ | Elektroplanerin EFZ / <br>Elektroplanerin FZ |  |
 | 64505 | Elektroplaner EFZ / Elektroplaner FZ | Elektroplanerin EFZ / Elektroplanerin FZ |  |
+| 70611 | Fachmann Apotheke EFZ / <br>Fachmann Apotheke FZ | Fachfrau Apotheke EFZ / <br>Fachmann Apotheke FZ |  |
 | 94303 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ |  |
 | 94304 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Behindertenbetreuung |
 | 94305 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Betagtenbetreuung |
@@ -289,6 +295,7 @@ Anhang
 | 79613 | Fachmann Hauswirtschaft EFZ / <br>Fachmann Hauswirtschaft FZ | Fachfrau Hauswirtschaft EFZ / <br>Fachfrau Hauswirtschaft FZ |  |
 | 79615 | Fachmann Hauswirtschaft EFZ / Fachmann Hauswirtschaft FZ | Fachfrau Hauswirtschaft EFZ / Fachfrau Hauswirtschaft FZ |  |
 | 70507 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und <br>Dokumentation EFZ / <br>Fachfrau Information und <br>Dokumentation FZ |  |
+| 70508 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ |  |
 | 80607 | Fachmann Textilpflege EFZ / Fachmann Textilpflege FZ | Fachfrau Textilpflege EFZ / Fachfrau Textilpflege FZ |  |
 | 46105 | Fahrradmechaniker EFZ / <br>Fahrradmechaniker FZ | Fahrradmechanikerin EFZ / <br>Fahrradmechanikerin FZ |  |
 | 44903 | Fahrzeugschlosser EFZ / <br>Fahrzeugschlosser FZ | Fahrzeugschlosserin EFZ / <br>Fahrzeugschlosserin FZ |  |
@@ -333,6 +340,7 @@ Anhang
 | 51922 | Gerüstbaupraktiker EBA (Berufsfeld Gebäudehülle) / Gerüstbaupraktiker BA (Berufsfeld Gebäudehülle) | Gerüstbaupraktikerin EBA (Berufsfeld Gebäudehülle / Gerüstbaupraktikerin BA (Berufsfeld Gebäudehülle) |  |
 | 53106 | Gestalter Werbetechnik EFZ / <br>Gestalter Werbetechnik FZ | Gestalterin Werbetechnik EFZ / <br>Gestalterin Werbetechnik FZ |  |
 | 53108 | Gestalter Werbetechnik EFZ / Gestalter Werbetechnik FZ | Gestalterin Werbetechnik EFZ / Gestalterin Werbetechnik FZ |  |
+| 53109 | Gestalter Werbetechnik EFZ / <br>Gestalter Werbetechnik FZ | Gestalterin Werbetechnik EFZ / <br>Gestalterin Werbetechnik FZ |  |
 | 52003 | Gipserpraktiker EBA / Gipserpraktiker BA | Gipserpraktikerin EBA / Gipserpraktikerin BA |  |
 | 52002 | Gipser-Trockenbauer EFZ / Gipser-Trockenbauer FZ | Gipser-Trockenbauerin EFZ / Gipser-Trockenbauerin FZ |  |
 | 51407 | Gleisbauer EFZ (Berufsfeld Verkehrswegbau)/Gleisbauer FZ (Berufsfeld Verkehrswegbau) | Gleisbauerin EFZ (Berufsfeld Verkehrsbau)/Gleisbauerin FZ (Berufsfeld Verkehrsbau) |  |
@@ -506,6 +514,7 @@ Anhang
 | 34708 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ | Mediengestaltung |
 | 34709 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ | Medienproduk-tion |
 | 34710 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ |  |
+| 34711 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ |  |
 | 45705 | Polymechaniker EFZ / <br>Polymechaniker FZ | Polymechanikerin EFZ / <br>Polymechanikerin FZ |  |
 | 45706 | Polymechaniker EFZ / <br>Polymechaniker FZ | Polymechanikerin EFZ / <br>Polymechanikerin FZ | Profil G |
 | 45707 | Polymechaniker EFZ / <br>Polymechaniker FZ | Polymechanikerin EFZ / <br>Polymechanikerin FZ | Profil E |
@@ -581,4 +590,4 @@ Anhang
 | 64012 | Zeichner EFZ / Zeichner FZ | Zeichnerin EFZ / Zeichnerin FZ | Fachrichtung Raumplanung |
 | 30303 | Zimmermann EFZ / <br>Zimmermann FZ | Zimmerin EFZ / Zimmerin FZ |  |
 
-[^1]: Für jeden Berufstitel erfolgt in der schweizerischen Amtlichen Sammlung des Bundesrechts (AS) jeweils eine Publikation durch Verweis auf die Fundstelle der jeweiligen Verordnungen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen werden weder in der AS noch in der schweizerischen Systematischen Rechtssammlung (SR) veröffentlicht. Sie können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen werden und sind im Internet abrufbar unter www.bvz.admin.ch. Für jeden Berufstitel wird im Liechtensteinischen Landesgesetzblatt eine entsprechende Verordnung publiziert. Diese für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen können im Internet unter www.gesetze.li abgerufen werden.
+[^1]: Für jeden Berufstitel wird eine entsprechende Verordnung in der Amtlichen Sammlung des Bundesrechts (AS) veröffentlicht und in der Systematischen Sammlung (SR) aufgenommen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen können auf der öffentlich zugänglichen Publikationsplattform des Bundes unter www.fedlex.admin.ch abgerufen werden. Für jeden Berufstitel wird im Liechtensteinischen Landesgesetzblatt eine entsprechende Verordnung publiziert. Diese für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen können im Internet unter www.gesetze.li abgerufen werden.

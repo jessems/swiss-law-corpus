@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra il Consiglio federale svizzero e il Governo <br>del Principato de
 
 Concluso il 30 ottobre 2014<br>Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-(Stato 1° gennaio 2022)
+(Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero
 
@@ -165,6 +165,7 @@ Allegato
 | 51007 | Aiuto muratore CFP/<br>Aiuto muratore CP | Aiuto muratrice CFP/<br>Aiuto muratrice CP |  |
 | 51104 | Aiuto piastrellista CFP/<br>Aiuto piastrellista CP | Aiuto piastrellista CFP/<br>Aiuto piastrellista CP |  |
 | 53003 | Aiuto pittore CFP/ Aiuto pittore CP | Aiuto pittrice CFP/ Aiuto pittrice CP |  |
+| 35318 | Allestitore di prodotti stampati AFC / <br>Allestitore di prodotti stampati AC | Allestitore di prodotti stampati AFC /<br>Allestitore di prodotti stampati AC |  |
 | 35316 | Assistente alla stampa e all’allestimento CFP/Assistente alla stampa e all’allestimento CP | Assistente alla stampa e all’allestimento CFP/Assistente <br>alla stampa e all’allestimento CP |  |
 | 68103 | Assistente d’ufficio CFP/<br>Assistente d’ufficio CP | Assistente d’ufficio CFP/<br>Assistente d’ufficio CP |  |
 | 71100 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP |  |
@@ -196,9 +197,12 @@ Allegato
 | 71195 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Gestione pezzi di ricambio |
 | 71197 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Chioschi |
 | 71198 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Posta |
+| 71800– 71822 | Assistente del commercio al dettaglio CFP / <br>Assistente del commercio al dettaglio CP | Assistente del commercio al dettaglio CFP / <br>Assistente del commercio al dettaglio CP |  |
+| 71900– 71922 | Impiegato del commercio al dettaglio AFC & <br>Impiegato del commercio al dettaglio AC | Impiegata del commercio al dettaglio AFC / <br>Impiegata del commercio al dettaglio AC |  |
 | 86912 | Assistente dentale AFC/<br>Assistente dentale AC | Assistente dentale AFC/<br>Assistente dentale AC |  |
 | 86916 | Assistente dentale AFC / <br>Assistente dentale AC | Assistente dentale AFC / <br>Assistente dentale AC |  |
 | 70610 | Assistente di farmacia AFC/<br>Assistente di farmacia AC | Assistente di farmacia AFC/<br>Assistente di farmacia AC |  |
+| 70611 | Assistente di farmacia AFC / <br>Assistente di farmacia AC | Assistente di farmacia AFC / <br>Assistente di farmacia AC |  |
 | 46317 | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP |  |
 | 46318 | Assistente di manutenzione per automobili CFP/ Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/ Assistente di manutenzione per automobili CP |  |
 | 86910 | Assistente di studio medico AFC/<br>Assistente di studio medico AC | Assistente di studio medico AFC/<br>Assistente di studio medico AC |  |
@@ -263,6 +267,7 @@ Allegato
 | 64104 | Geomatico AFC/Geomatico AC | Geomatica AFC/Geomatica AC |  |
 | 52002 | Gessatore-costruttore a secco AFC/ Gessatore-costruttore a secco AC | Gessatrice-costruttrice a secco AFC/ Gessatrice-costruttrice a secco AC |  |
 | 70507 | Gestore dell’informazione e <br>della documentazione AFC/<br>Gestore dell’informazione <br>e della documentazione AC | Gestrice dell’informazione e <br>della documentazione AFC/<br>Gestrice dell’informazione <br>e della documentazione AC |  |
+| 70508 | Gestore dell’informazione e della documentazione AFC / <br>Gestore dell’informazione e della documentazione AC | Gestrice dell’informazione e della documentazione AFC / <br>Gestrice dell’informazione e della documentazione AC |  |
 | 80607 | Gestore della cura di tessili AFC/ Gestore della cura di tessili AC | Gestrice della cura di tessili AFC/ Gestrice della cura di tessili AC |  |
 | 17000 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC |  |
 | 17012 | Giardiniere AFC/Giardiniere AC | Giardiniera AFC/Giardiniera AC | Paesaggismo |
@@ -479,6 +484,7 @@ Allegato
 | 35315 | Operatore postpress AFC/<br>Operatore postpress AC | Operatrice postpress AFC/<br>Operatrice postpress AC | Allestimento <br>di prodotti stampati <br>(Durata 3 anni) |
 | 53106 | Operatore pubblicitario AFC/<br>Operatore pubblicitario AC | Operatrice pubblicitaria AFC/<br>Operatrice pubblicitaria AC |  |
 | 53108 | Operatore pubblicitario AFC Operatore pubblicitario AC | Operatrice pubblicitaria AFC Operatrice pubblicitaria AC |  |
+| 53109 | Operatore pubblicitario AFC / <br>Operatore pubblicitario AC | Operatore pubblicitario AFC / <br>Operatore pubblicitario AC |  |
 | 94303 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC |  |
 | 94304 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza agli handicappati |
 | 94305 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza agli anziani |
@@ -492,6 +498,7 @@ Allegato
 | 86914 | Operatore sociosanitario AFC/ Operatore sociosanitario AC | Operatrice sociosanitaria AFC/ Operatrice sociosanitaria AC |  |
 | 17011 | Orticoltore AFC (campo professionale agricoltura)/ Orticoltore AC (campo professionale agricoltura) | Orticoltrice AFC (campo professionale agricoltura)/ Orticoltrice AC (campo professionale agricoltura) |  |
 | 85504 | Ottico AFC/Ottico AC | Ottica AFC/Ottica AC |  |
+| 85506 | Ottico AFC / Ottico AC | Ottico AFC / Ottico AC |  |
 | 21104 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC |  |
 | 21105 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC | Panetteria-pasticceria |
 | 21106 | Panettiere-pasticciere-confettiere AFC/ Panettiere-pasticciere-confettiere AC | Panettiera-pasticciera-confettiera AFC/ Panettiera-pasticciera-confettiera AC | Pasticceria-confetteria |
@@ -513,6 +520,7 @@ Allegato
 | 34708 | Poligrafo AFC/Poligrafo AC | Poligrafa AFC/Poligrafa AC | Concezione dei media |
 | 34709 | Poligrafo AFC/Poligrafo AC | Poligrafa AFC/Poligrafa AC | Produzione dei media |
 | 34710 | Poligrafo AFC/Poligrafo AC | Poligrafa AFC/Poligrafa AC |  |
+| 34711 | Poligrafo AFC / Poligrafo AC | Poligrafa AFC / Poligrafa AC |  |
 | 45705 | Polimeccanico AFC/<br>Polimeccanico AC | Polimeccanica AFC/<br>Polimeccanica AC |  |
 | 45706 | Polimeccanico AFC/<br>Polimeccanico AC | Polimeccanica AFC/<br>Polimeccanica AC | Profilo G |
 | 45707 | Polimeccanico AFC/<br>Polimeccanico AC | Polimeccanica AFC/<br>Polimeccanica AC | Profilo E |
@@ -567,6 +575,7 @@ Allegato
 | 34203 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Serigrafia |
 | 21605 | Tecnologo del latte AFC/<br>Tecnologo del latte AC | Tecnologa del latte AFC/<br>Tecnologa del latte AC |  |
 | 21606 | Tecnologo del latte AFC / Tecnologo del latte AC | Tecnologa del latte AFC / Tecnologa del latte AC |  |
+| 35317 | Tecnologo di rilegatura AFC / <br>Tecnologo di rilegatura AC | Tecnologa di rilegatura AFC / <br>Tecnologa di rilegatura AC |  |
 | 34126 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Serigrafia |
 | 34127 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Reprografia |
 | 34128 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Stampa a fogli |
@@ -577,4 +586,4 @@ Allegato
 | 53303 | Verniciatore industriale AFC/<br>Verniciatore industriale AC | Verniciatrice industriale AFC/<br>Verniciatrice industriale AC |  |
 | 16103 | Viticoltore AFC (campo<br>professionale agricoltura)/ Viticoltore AC (campo <br>professionale agricoltura) | Viticoltrice AFC (campo professionale agricoltura)/ Viticoltrice AC (campo professionale agricoltura) |  |
 
-[^1]: Tutti i titoli sono pubblicati nella Raccolta ufficiale delle leggi federali (RU) mediante rimando alla rispettiva ordinanza. Le ordinanze svizzere determinanti ai fini del riconoscimento reciproco dei diplomi non sono pubblicate né nella RU né nella Raccolta sistematica (RS). Possono essere ottenute presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch. Il testo è pubblicato su Internet e può essere scaricato all’indirizzo www.bvz.admin.ch. Per ogni titolo è inoltre pubblicata la rispettiva ordinanza nel Liechtensteinischen Landesgesetzblatt. Le ordinanze del Liechtenstein determinanti ai fini del riconoscimento reciproco dei diplomi sono pubblicate su Internet all’indirizzo www.gesetze.li.
+[^1]: Per ogni titolo è pubblicata nella Raccolta ufficiale delle leggi federali (RU) e poi ripresa nella Raccolta sistematica del diritto federale (RS) un’ordinanza corrispondente. Queste ordinanze svizzere, determinanti ai fini del riconoscimento reciproco dei diplomi, sono disponibili sulla piattaforma di pubblicazione della Confederazione, accessibile al pubblico, all’indirizzo www.fedlex.admin.ch Per ogni titolo è inoltre pubblicata la rispettiva ordinanza nel Liechtensteinischen Landesgesetzblatt. Le ordinanze del Liechtenstein determinanti ai fini del riconoscimento reciproco dei diplomi sono pubblicate su Internet all’indirizzo www.gesetze.li.
