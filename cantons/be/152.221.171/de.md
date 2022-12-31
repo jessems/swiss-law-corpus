@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/211122/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.05.2021)
+vom 18.10.1995 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -36,16 +36,14 @@ c
 bereitet die Gesetzgebung im gesamten Gebiet ihrer Aufgaben vor;
 d * berät und unterstützt die Fachdienste der Direktionen und der Staatskanzlei in Finanz-, Personal-, Organisations-, Informatik-, Telekommunikations- und Statistikfragen sowie im Staatsbeitragswesen, erarbeitet direktionsübergreifende Massnahmen und leitet entsprechende direktionsübergreifende Koordinationsgremien;
 e * gibt zu den Geschäften des Regierungsrates, die den Finanzhaushalt
-betreffen, vorgängig den Mitbericht nach Massgabe der Gesetzgebung
-über die Steuerung von Finanzen und Leistungen ab;
-f * erarbeitet den Voranschlag sowie den Aufgaben- und Finanzplan;
+betreffen, vorgängig den Mitbericht nach Massgabe der Finanzhaushaltsgesetzgebung ab;
+f * erarbeitet das Budget sowie den Aufgaben- und Finanzplan;
 g * ist verantwortlich für die fachliche und systemtechnische Haushaltsführung und erarbeitet den Geschäftsbericht, die Konzernrechnung sowie die
 entsprechende Hochrechnung;
-1)
-
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 95-84
+1)
 
 152.221.171
 
@@ -102,11 +100,11 @@ Bernischen Pensionskasse (BPK). *
 
 152.221.171
 
-2
-
 Sie vertritt den Kanton gegenüber diesen Unternehmen und Institutionen in
 allen Belangen. Sie sorgt für die rechtzeitige Information des Regierungsrates
 über wesentliche Fragen und stellt die notwendigen Anträge. *
+2
+
 3
 
 …*
@@ -161,10 +159,9 @@ und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
 
 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen
 und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergänzung bedarf.
-3
-
 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Organisationseinheiten innerhalb des Generalsekretariates und der
 Ämter. *
+3
 
 4 Aufgaben der Organisationseinheiten
 Art. 7
@@ -217,7 +214,7 @@ koordiniert und unterstützt die Planung, den Vollzug und das Berichtswesen der 
 o
 betreut die kantonalen Beteiligungen an privatrechtlich organisierten Unternehmen und Institutionen, soweit diese Betreuung nicht durch Regierungsbeschluss einer anderen Direktion übertragen wird oder an ein Amt
 delegiert wird;
-p * erarbeitet den Voranschlag, den Aufgaben- und Finanzplan sowie die finanzpolitischen Abschnitte der Richtlinien der Regierungspolitik;
+p * erarbeitet das Budget, den Aufgaben- und Finanzplan sowie die finanzpolitischen Abschnitte der Richtlinien der Regierungspolitik;
 q * nimmt für die Ämter und sich die Rolle der Leistungsbezügerin für die
 Leistungen der Informations- und Telekommunikationstechnik (ICT) des
 KAIO ein;
@@ -227,19 +224,17 @@ Finanzverwaltung (FV)
 1
 Die Finanzverwaltung
 a
-b
-
-c
-d
-e
 
 ist das Dienstleistungs- und Kompetenzzentrum für alle fachlichen und
 systemtechnischen Fragen der Haushaltsführung;
-unterstützt das Generalsekretariat bei der Vorbereitung der Gesetzgebung in den Bereichen der Steuerung von Finanzen und Leistungen und
-des Finanzausgleichs und erlässt die notwendigen fachlichen und organisatorischen Weisungen;
+b * unterstützt das Generalsekretariat bei der Vorbereitung der Gesetzgebung in den Bereichen des Finanzhaushalts und des Finanzausgleichs
+und erlässt die notwendigen fachlichen und organisatorischen Weisungen;
+c
 erarbeitet und koordiniert direktionsübergreifende Massnahmen im Bereich der fachlichen und systemtechnischen Haushaltsführung;
+d
 leitet direktionsübergreifende und direktionsinterne Koordinationsgremien
 im Konzernrechnungswesen;
+e
 bearbeitet finanzpolitische Grundsatzfragen oder wirkt bei deren Bearbeitung mit;
 
 152.221.171
@@ -385,10 +380,10 @@ d–q *
 
 152.221.171
 
-2
-
 Es erfüllt die ihm in der besonderen Gesetzgebung zugewiesenen Aufgaben,
 namentlich *
+2
+
 a
 
 im Bereich ICT: gemäss der Verordnung vom 24. Januar 2018 über die
@@ -722,6 +717,8 @@ Beschluss
 20.11.2019
 20.01.2021
 10.03.2021
+16.11.2022
+16.11.2022
 
 12
 Inkrafttreten
@@ -768,6 +765,8 @@ Inkrafttreten
 01.01.2020
 01.03.2021
 01.05.2021
+01.01.2023
+01.01.2023
 
 Element
 Art. 10 Abs. 1, q
@@ -813,6 +812,8 @@ Art. 1 Abs. 1, o
 Art. 11 Abs. 1, b
 Art. 11 Abs. 2, c
 Art. 10 Abs. 1, h
+Art. 1 Abs. 1, e
+Art. 1 Abs. 1, f
 
 Änderung
 geändert
@@ -854,6 +855,8 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -903,10 +906,34 @@ BAG-Fundstelle
 19-080
 21-006
 21-026
+22-099
+22-099
 
 13
+Beschluss
+16.11.2022
+16.11.2022
 
 152.221.171
+Inkrafttreten
+01.01.2023
+01.01.2023
+
+Element
+Art. 7 Abs. 1, p
+Art. 8 Abs. 1, b
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
+22-099
+22-099
+
+152.221.171
+
+14
 
 Änderungstabelle - nach Artikel
 Element
@@ -914,6 +941,8 @@ Erlass
 Art. 1 Abs. 1, b
 Art. 1 Abs. 1, d
 Art. 1 Abs. 1, e
+Art. 1 Abs. 1, e
+Art. 1 Abs. 1, f
 Art. 1 Abs. 1, f
 Art. 1 Abs. 1, g
 Art. 1 Abs. 1, h
@@ -943,22 +972,22 @@ Art. 7 Abs. 1, k
 Art. 7 Abs. 1, l
 Art. 7 Abs. 1, m
 Art. 7 Abs. 1, p
+Art. 7 Abs. 1, p
 Art. 7 Abs. 1, q
 Art. 7 Abs. 1, q
 Art. 7 Abs. 1, r
 Art. 8
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, m
-Art. 8 Abs. 1, p
-Art. 9 Abs. 1, b
-Art. 9 Abs. 1, c
-Art. 9 Abs. 1, k
 
 Beschluss
 18.10.1995
 20.10.2004
 27.04.2005
 27.04.2005
+16.11.2022
 27.04.2005
+16.11.2022
 27.04.2005
 27.04.2005
 27.04.2005
@@ -987,22 +1016,22 @@ Beschluss
 27.04.2005
 29.10.2008
 27.04.2005
+16.11.2022
 27.04.2005
 24.01.2018
 27.04.2005
 27.04.2005
+16.11.2022
 24.01.2018
-05.11.2014
-27.04.2005
-27.04.2005
-27.04.2005
 
 Inkrafttreten
 01.01.1996
 01.01.2005
 01.07.2005
 01.07.2005
+01.01.2023
 01.07.2005
+01.01.2023
 01.07.2005
 01.07.2005
 01.07.2005
@@ -1031,15 +1060,13 @@ Inkrafttreten
 01.07.2005
 01.01.2009
 01.07.2005
+01.01.2023
 01.07.2005
 01.03.2018
 01.07.2005
 01.07.2005
+01.01.2023
 01.03.2018
-01.01.2015
-01.07.2005
-01.07.2005
-01.07.2005
 
 Änderung
 Erstfassung
@@ -1054,6 +1081,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1075,12 +1104,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1090,7 +1117,9 @@ BAG-Fundstelle
 04-86
 05-35
 05-35
+22-099
 05-35
+22-099
 05-35
 05-35
 05-35
@@ -1119,18 +1148,20 @@ BAG-Fundstelle
 05-35
 08-122
 05-35
+22-099
 05-35
 18-012
 05-35
 05-35
+22-099
 18-012
-14-109
-05-35
-05-35
-05-35
 
-152.221.171
+15
 Element
+Art. 8 Abs. 1, p
+Art. 9 Abs. 1, b
+Art. 9 Abs. 1, c
+Art. 9 Abs. 1, k
 Art. 9 Abs. 1, k
 Art. 9 Abs. 1, n
 Art. 9 Abs. 1, o
@@ -1172,11 +1203,13 @@ Art. 11 Abs. 2, c
 Art. 11 Abs. 3
 Art. 12
 Art. 13
-Art. 14 Abs. 1, c
-Anhang 1
 
-14
+152.221.171
 Beschluss
+05.11.2014
+27.04.2005
+27.04.2005
+27.04.2005
 24.01.2018
 16.12.2009
 27.04.2005
@@ -1218,10 +1251,12 @@ Beschluss
 24.01.2018
 20.10.2004
 01.11.2000
-20.10.2004
-27.04.2005
 
 Inkrafttreten
+01.01.2015
+01.07.2005
+01.07.2005
+01.07.2005
 01.03.2018
 01.03.2010
 01.07.2005
@@ -1263,8 +1298,6 @@ Inkrafttreten
 01.03.2018
 01.01.2005
 01.01.2001
-01.01.2005
-01.07.2005
 
 Änderung
 geändert
@@ -1287,6 +1320,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1308,10 +1345,12 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-Inhalt geändert
 
 BAG-Fundstelle
+14-109
+05-35
+05-35
+05-35
 18-012
 10-8
 05-35
@@ -1353,6 +1392,26 @@ BAG-Fundstelle
 18-012
 04-86
 00-116
+
+152.221.171
+Element
+Art. 14 Abs. 1, c
+Anhang 1
+
+16
+Beschluss
+20.10.2004
+27.04.2005
+
+Inkrafttreten
+01.01.2005
+01.07.2005
+
+Änderung
+geändert
+Inhalt geändert
+
+BAG-Fundstelle
 04-86
 05-35
 
