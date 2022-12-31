@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.604"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags für das Personal von Seilbahnen, Sesselliften, Skiliften und ähnlichen Betrieben"
 lang: "de"
-version: "2022-09-15"
-source: "https://www.lexfind.ch/tolv/221357/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34029"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Beschluss
 für das Personal von Seilbahnen,
 Sesselliften, Skiliften und ähnlichen
 Betrieben
-vom 31.08.2022 (Stand 15.09.2022)
+vom 31.08.2022 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 359 bis 360 des Obligationenrechts (OR);
@@ -59,6 +59,11 @@ Unternehmen des öffentlichen Verkehrs (AZG) und der Verordnung zum
 Arbeitszeitgesetz (AZGV) beziehen.
 2
 
+Mit Beschluss vom 23. November 2022 (SGS 221.605) hat der Staatsrat zwingende Mindestlöhne bis zum 31. Mai 2027 erlassen. Es kann daher
+nicht von Artikel 13 Absatz 1 und Artikel 14 Absatz 1, 2 und 4 des vorliegenden Normalarbeitsvertrags sowie von dessen Anhang abgewichen werden,
+d.h. vom Lohn von 4'005 Franken ab dem 1. Januar 2023 und von den Löhnen des 1., 3. und 5. Jahres in der Branche ab dem 1. Juni 2023. *
+3
+
 2 Allgemeine Bestimmungen
 Art. 3
 
@@ -84,14 +89,14 @@ Herkunft, ihres Beschäftigungsgrades, ihres Zivilstandes oder ihres Gesundheits
 Mobbing.
 4
 
+2
+
+221.604
 Der Arbeitgeber ist verantwortlich für die spezifische Ausbildung und berufliche Weiterbildung seiner Arbeitnehmer. Er ist im Rahmen des Artikel 321e
 OR für die Folgen mechanischer und anderer Schäden verantwortlich, wenn
 sie nicht nachweisbar durch den Arbeitnehmer verschuldet wurden.
 5
 
-2
-
-221.604
 Art. 4
 
 Pflichten des Arbeitnehmers
@@ -129,10 +134,12 @@ Kündigungsfrist von 7 Kalendertagen gekündigt werden kann.
 Die Probezeit kann schriftlich auf 3 Monate verlängert werden.
 
 Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder
-Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt
-eine entsprechende Verlängerung der Probezeit (Art. 335b Abs. 3 OR).
+Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit (Art. 335b Abs. 3 OR).
 3
 
+3
+
+221.604
 Bei Verträgen mit einer bestimmten Dauer beinhaltet nur der erste Vertrag
 eine Probezeit, ausser wenn die Aufgaben grundliegend unterschiedlich sind
 oder wenn zwischen den Verträgen der Parteien eine Dauer von 2 Jahren
@@ -145,9 +152,6 @@ bis neunten Dienstjahr 2 Monate im Voraus auf das Ende eines Monats und
 danach 3 Monate im Voraus auf denselben Termin.
 5
 
-3
-
-221.604
 Art. 6
 
 Saisonaler Vertrag
@@ -179,7 +183,8 @@ b)
 
 c)
 d)
-e)
+
+4
 
 wegen einer Eigenschaft, die der anderen Partei kraft ihrer Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die
 Zusammenarbeit im Betrieb;
@@ -188,6 +193,10 @@ denn, die Rechtsausübung verletze eine Pflicht aus dem Arbeitsverhältnis oder 
 ausschliesslich, um die Entstehung von Ansprüchen der anderen Partei aus dem Arbeitsverhältnis zu vereiteln;
 weil die andere Partei nach Treu und Glauben Ansprüche aus dem
 Arbeitsverhältnis geltend macht;
+
+221.604
+e)
+
 weil die andere Partei schweizerischen obligatorischen Militär- oder
 Schutzdienst oder schweizerischen Zivildienst leistet oder eine nicht
 freiwillig über-nommene gesetzliche Pflicht erfüllt.
@@ -197,14 +206,10 @@ Die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber ist im weiteren m
 
 a)
 
-4
+b)
 
 weil der Arbeitnehmer einem Arbeitnehmerverband angehört oder
 nicht angehört oder weil er eine gewerkschaftliche Tätigkeit rechtmässig ausübt;
-
-221.604
-b)
-
 während der Arbeitnehmer gewählter Arbeitnehmervertreter in einer
 betrieblichen oder in einer dem Unternehmen angeschlossenen Einrichtung ist, und der Arbeitgeber nicht beweisen kann, dass er einen
 begründeten Anlass zur Kündigung hatte.
@@ -244,15 +249,15 @@ abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung
 der Sperrfrist fortgesetzt.
 2
 
+5
+
+221.604
 Gilt für die Beendigung des Arbeitsverhältnisses ein Endtermin, wie das
 Ende eines Monats oder einer Arbeitswoche, und fällt dieser nicht mit dem
 Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese
 bis zum nächstfolgenden Endtermin.
 3
 
-5
-
-221.604
 Art. 9
 
 Fristlose Auflösung
@@ -325,6 +330,7 @@ g)
 h)
 i)
 j)
+
 k)
 
 Heirat des Angestellten nach einem vollen
@@ -392,6 +398,7 @@ Die Ferien werden im Verhältnis zur Dauer der Dienstabwesenheit herabgesetzt, w
 2
 
 a)
+
 b)
 
 90 Tage infolge von Krankheit, Unfall, Militär- oder Zivilschutzdienst;
@@ -417,18 +424,19 @@ Art. 13
 Lohnklassen
 
 Die Arbeitnehmer werden nach den im Anhang 1 zu diesem Beschluss
-festgelegten Lohnklassen entlöhnt.
+festgelegten Lohnklassen entlöhnt. Zu diesem Punkt wird auf Artikel 2 Absatz 3 des vorliegenden Normalarbeitsvertrages verwiesen. *
 1
 
 Art. 14
 
 Löhne
 
-Die Minimallöhne dieses Normalarbeitsvertrages sind im Anhang 2 zu diesem Normalarbeitsvertag ausgeführt.
+Die Minimallöhne dieses Normalarbeitsvertrages sind im Anhang 2 zu diesem Normalarbeitsvertag ausgeführt. Zu diesem Punkt wird auf Artikel 2 Absatz 3 des vorliegenden Normalarbeitsvertrages verwiesen. *
 1
 
 Die Minimalstunden- und Minimalmonatslöhne verstehen sich ohne den
-Anteil des 13. Monatslohnes. Dieser muss zusätzlich bezahlt werden, ebenso wie der Anteil an den Ferien für Arbeitnehmer, die im Stundenlohn bezahlt werden.
+Anteil des 13. Monatslohnes. Dieser muss zusätzlich bezahlt werden, ebenso wie der Anteil an den Ferien für Arbeitnehmer, die im Stundenlohn bezahlt werden. Zu diesem Punkt wird auf Artikel 2 Absatz 3 des vorliegenden
+Normalarbeitsvertrages verwiesen. *
 2
 
 Bei der Anstellung wird dem Arbeitnehmer schriftlich die Höhe des Lohnes
@@ -439,7 +447,8 @@ benachrichtigt.
 3
 
 Als Erfahrungsjahr in der Branche gilt eine Beschäftigungsdauer von einem
-Jahr oder 2 Saisons (Winter oder Sommer) mit jeweils einer Beschäftigungsdauer von mindestens 3 Monaten.
+Jahr oder 2 Saisons (Winter oder Sommer) mit jeweils einer Beschäftigungsdauer von mindestens 3 Monaten. Zu diesem Punkt wird auf Artikel 2 Absatz
+3 des vorliegenden Normalarbeitsvertrages verwiesen. *
 4
 
 Diese Löhne sind Minimallöhne, die voraussetzen, dass der Arbeitnehmer
@@ -455,15 +464,15 @@ Arbeitnehmer eine Teilrente wegen dauerhafter körperlicher oder psychischer Beh
 Konsultativkommission (Art. 21 NAV) weitergeleitet werden.
 6
 
+9
+
+221.604
 Die Minimal- und Reallöhne werden jedes Jahr auf der Grundlage der Konsultation der Sozialpartner angepasst. Dabei werden insbesondere der
 Lebenshaltungskostenindex von Ende Juni des laufenden Jahres und die
 aktuelle Wirtschaftslage berücksichtigt. Die Anpassung der Löhne tritt am 1.
 Oktober eines jeden Jahres in Kraft.
 7
 
-9
-
-221.604
 Den Arbeitnehmern muss nach 20, 30 und 40 Dienstjahren im Betrieb eine
 Treueprämie in der Höhe eines Monatsgehalts ausbezahlt werden und nach
 25, 35 und 45 Dienstjahren im Betrieb eine Treueprämie in der Höhe eines
@@ -648,44 +657,91 @@ auch nach Inkrafttreten dieses Normalarbeitsvertrages bestehen.
 
 221.604
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdat Inkrafttreten
-um
+Änderungstabelle - Nach Beschluss
+Beschluss
 31.08.2022
-15.09.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 14
 
+Inkrafttreten
+15.09.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
 Element
+Erlass
+Art. 2 Abs. 3
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 4
 
 Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
-
-Erlass
-
-Erstfassung
-
 RO/AGS 2022-063
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
 
 221.604
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 3
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 4
 
-Beschlussdat Inkrafttreten
-um
+Beschluss
 31.08.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+
+Inkrafttreten
 15.09.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
-
-Erstfassung
-
 RO/AGS 2022-063
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
+RO/AGS 2022-084
 
 15
 
