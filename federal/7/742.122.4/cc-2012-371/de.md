@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Verordnung des BAV vom 14. Mai 2012 über den Eisenbahn-Netzzugang (NZV-BAV)"
 short: "NZV-BAV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-371-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-371-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
 742.122.4
 
-Verordnung des BAV<br>über den Eisenbahn-Netzzugang**[^1]**
+Verordnung des BAV<br>über den Eisenbahn-Netzzugang[^1]
 
 (NZV-BAV)
 
-vom 14. Mai 2012 (Stand am 1. Januar 2021)
+vom 14. Mai 2012 (Stand am 1. Januar 2023)
 
 Das Bundesamt für Verkehr (BAV),
 
@@ -72,7 +72,7 @@ Für Fahrten auf Normalspurstrecken berechnet sich der Basispreis Verschleiss pr
 
 ###### Art. 3[^10] Strompreis (Art. 20a NZV)
 
-<sup>1</sup> Der Preis für den Bezug von Energie ab Fahrdraht (Strompreis) beträgt 11 Rp./kWh. Er wird täglich von 22 bis 6 Uhr um 40 Prozent gesenkt sowie von Montag bis Freitag von 6 bis 9 Uhr und von 16 bis 19 Uhr um 20 Prozent erhöht.[^11]
+<sup>1</sup> Der Preis für den Bezug von Energie ab Fahrdraht (Strompreis) beträgt 14 Rp./kWh. Er wird täglich von 22 bis 6 Uhr um 40 Prozent gesenkt sowie von Montag bis Freitag von 6 bis 9 Uhr und von 16 bis 19 Uhr um 20 Prozent erhöht.[^11]
 
 <sup>2</sup> Das BAV bewilligt den Gleichstrombahnen einen abweichenden Strompreis, wenn diese die abweichenden Kosten nachweisen.
 
@@ -241,7 +241,11 @@ Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 2
 
 Für Fahrzeuge, für die beim Inkrafttreten der Änderung vom 14. November 2019 ein Ersatz bestellt ist, wird der Zuschlag nach Artikel 20*a* Absatz 3 NZV bis zum 31. Dezember 2022 nicht erhoben.
 
-###### Art. 13[^27] Inkrafttreten
+###### Art. 12b[^27] Übergangsbestimmung zur Änderung vom 15. Dezember 2022
+
+Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009<sup>[^28]</sup>, des Autoverlads und des Güterverkehrs, einschliesslich der zugehörigen Leerfahrten und Lokzüge, beträgt der Strompreis nach Artikel 3 Absatz 1 dieser Verordnung bis zum 31. Dezember 2023 12 Rp./kWh.
+
+###### Art. 13[^29] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
@@ -494,7 +498,7 @@ Anhang 1a
 
 # Basispreis Verschleiss: Formel
 
-Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel berechnet werden:[^28]
+Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel berechnet werden:[^30]
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -526,31 +530,31 @@ Anhang 1b
 
 1. Geschwindigkeitsbänder für Geraden (Radien r > 1200 m):
 
-- a. v80 = 0...80 km/h
-- b. v100 = 81...100 km/h
-- c. v120 = 101...120 km/h
-- d. v140 = 121...140 km/h
-- e. v160 = 141...160 km/h
-- f. v200 = 161...200 km/h
+- a. v80 = 0…80 km/h
+- b. v100 = 81…100 km/h
+- c. v120 = 101…120 km/h
+- d. v140 = 121…140 km/h
+- e. v160 = 141…160 km/h
+- f. v200 = 161…200 km/h
 
 2. Radienbänder für Kurven (Radien r ≤ 1200 m):
 
-- a. r1200 = 601...1200 m
-- b. r600 = 401...600 m
-- c. r400 = 301...400 m
+- a. r1200 = 601…1200 m
+- b. r600 = 401…600 m
+- c. r400 = 301…400 m
 - d. r300 ≤ 300 m
 
 Anhang 1c
 
 (Art. 1 Abs. 4 Bst. b)
 
-# Basispreis Verschleiss: Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband nach Anhang 1b<sup>[^29]</sup>
+# Basispreis Verschleiss: Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband nach Anhang 1b<sup>[^31]</sup>
 
 Anhang 1d
 
 (Art. 1 Abs. 4 Bst. c)
 
-# Basispreis Verschleiss: historische Fahrzeuge[^30]
+# Basispreis Verschleiss: historische Fahrzeuge[^32]
 
 Anhang 2
 
@@ -762,7 +766,7 @@ Anhang 5
 [^8]: Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4229).
 [^9]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
 [^10]: Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3469).
-[^11]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
+[^11]: Fassung gemäss Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
 [^12]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
 [^13]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
 [^14]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
@@ -774,11 +778,13 @@ Anhang 5
 [^20]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
 [^21]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
 [^22]: Ursprünglich Art. 8.
-[^23]: [AS 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
+[^23]: [AS 2000 1037; 2002 196; 2006 4801; 2007 4655; 2009 5815; 2011 1249]
 [^24]: Ursprünglich Art. 8a. Eingefügt durch Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3469).
 [^25]: SR 745.1
 [^26]: Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4229).
-[^27]: Ursprünglich Art. 9.
-[^28]: Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
-[^29]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen werden unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
-[^30]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+[^27]: Eingefügt durch Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
+[^28]: SR 745.1
+[^29]: Ursprünglich Art. 9.
+[^30]: Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+[^31]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen werden unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
+[^32]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
