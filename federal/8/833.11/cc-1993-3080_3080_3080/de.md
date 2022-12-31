@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärversicherung
 
 (MVV)
 
-vom 10. November 1993 (Stand am 1. Januar 2022)
+vom 10. November 1993 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ verordnet:
 
 <sup>1</sup> Im obligatorischen oder freiwilligen Militärdienst im Sinne von Artikel 1*a* Absatz 1 Buchstabe a des Gesetzes steht, wer die Wehrpflicht nach dem Militärgesetz vom 3. Februar 1995[^4] (MG) und nach der Verordnung vom 22. November 2017[^5] über die Militärdienstpflicht erfüllt.[^6]
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> …[^7]
 
 <sup>3</sup> Im obligatorischen oder freiwilligen Zivilschutzdienst im Sinne von Artikel 1*a* Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Bevölkerungs- und Zivilschutzgesetz vom 20. Dezember 2019[^8] und nach der Zivilschutzverordnung vom 11. November 2020[^9] die Schutzdienstpflicht erfüllt.[^10]
 
@@ -200,7 +200,9 @@ Die Verordnung vom 3. Juli 2002[^47] über die Kostenermittlung und die Leistung
 
 <sup>2</sup> Die Frist zur Kündigung von Zusammenarbeits- und Tarifverträgen beträgt mindestens sechs Monate.
 
-###### Art. 13c[^49] Vergütung der stationären Behandlung
+<sup>3</sup> Für die Datenbekanntgabe nach Artikel 26 Absatz 3<sup>bis</sup> des Gesetzes, die Übermittlung der Daten, die Sicherheit und die Aufbewahrung der Daten sind die Artikel 59*f*, 59*g* und 59*i* der Verordnung vom 27. Juni 1995[^49] über die Krankenversicherung (KVV) sinngemäss anwendbar.[^50]
+
+###### Art. 13c[^51] Vergütung der stationären Behandlung
 
 <sup>1</sup> Für die Vergütung der stationären Behandlung, Unterkunft und Verpflegung in der allgemeinen Abteilung eines Spitals schliesst die Militärversicherung mit den Spitälern Zusammenarbeits- und Tarifverträge ab und vereinbart Pauschalen. Die Pauschalen sind leistungsbezogen und beruhen auf gesamtschweizerisch einheitlichen Strukturen. Die Spitaltarife orientieren sich an der Entschädigung derjenigen Spitäler, welche die Leistungen in der notwendigen Qualität effizient und günstig erbringen.
 
@@ -212,19 +214,19 @@ Die Verordnung vom 3. Juli 2002[^47] über die Kostenermittlung und die Leistung
 
 ###### Art. 14 Koordination der Tarife
 
-<sup>1</sup> ...[^50]
+<sup>1</sup> …[^52]
 
-<sup>2</sup> Die Militärversicherung vergütet Arzneimittel, pharmazeutische Spezialitäten und Laboranalysen nach den Listen, die aufgrund von Artikel 52 Absatz 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^51] aufgestellt sind.[^52]
+<sup>2</sup> Die Militärversicherung vergütet Arzneimittel, pharmazeutische Spezialitäten und Laboranalysen nach den Listen, die aufgrund von Artikel 52 Absatz 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^53] aufgestellt sind.[^54]
 
 <sup>3</sup> Das EDI kann für die Vergütung der zur Heilung dienlichen Mittel und Gegenstände einen Tarif aufstellen.
 
-<sup>4</sup> Versicherte, die sich in ein Spital ohne Tarifvereinbarung begeben, erhalten Vergütungen, wie sie für ein vergleichbares Spital mit Tarifvereinbarung entrichtet werden. Vorbehalten bleiben Notfälle.[^53]
+<sup>4</sup> Versicherte, die sich in ein Spital ohne Tarifvereinbarung begeben, erhalten Vergütungen, wie sie für ein vergleichbares Spital mit Tarifvereinbarung entrichtet werden. Vorbehalten bleiben Notfälle.[^55]
 
 ###### Art. 15 Höchstbetrag des versicherten Jahresverdienstes beim Taggeld <br>und bei der Invalidenrente
 
-<sup>1</sup> Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 156 560 Franken.[^54]
+<sup>1</sup> Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 159 502 Franken.[^56]
 
-<sup>2</sup> Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität nach Artikel 16 ATSG.[^55]
+<sup>2</sup> Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität nach Artikel 16 ATSG.[^57]
 
 ###### Art. 16 Versicherter Verdienst beim Taggeld
 
@@ -234,7 +236,7 @@ Die Verordnung vom 3. Juli 2002[^47] über die Kostenermittlung und die Leistung
 
 <sup>3</sup> Bei Selbständigerwerbenden gilt als versicherter Verdienst das betriebliche Nettoeinkommen, das sich bei kaufmännischer Buchführung aus der Geschäftsbilanz und in den übrigen Fällen aus dem Roheinkommen abzüglich der Gewinnungskosten und gegebenenfalls der Abschreibungen, Verluste und Rückstellungen ergibt. Ist das Nettoeinkommen, namentlich in der Aufbauphase eines Betriebs, unverhältnismässig gering, gilt als versicherter Verdienst der objektive Wert der vom Versicherten für den Betrieb erbrachten Arbeitsleistung.
 
-<sup>4</sup> Mit Ausnahme der Familienzulagen nach dem Familienzulagengesetz vom 24. März 2006[^56] werden regelmässige Nebenbezüge wie Vergütungen für Überzeit, Sonntags-, Nacht- oder Schichtarbeit, Gefahrenzulagen und Ortszulagen berücksichtigt. Naturaleinkommen und Spesen werden nach den üblichen fiskalischen Ansätzen bewertet.[^57]
+<sup>4</sup> Mit Ausnahme der Familienzulagen nach dem Familienzulagengesetz vom 24. März 2006[^58] werden regelmässige Nebenbezüge wie Vergütungen für Überzeit, Sonntags-, Nacht- oder Schichtarbeit, Gefahrenzulagen und Ortszulagen berücksichtigt. Naturaleinkommen und Spesen werden nach den üblichen fiskalischen Ansätzen bewertet.[^59]
 
 <sup>5</sup> Bei Hausfrauen, Hausmännern, Söhnen oder Töchtern, die im Haushalt oder im familieneigenen Betrieb ohne Normallohn mitarbeiten, gilt als versicherter Verdienst der Lohn, der einer fremden Arbeitskraft für die gleiche Tätigkeit in der betreffenden Familie bezahlt werden müsste.
 
@@ -244,23 +246,23 @@ Die Verordnung vom 3. Juli 2002[^47] über die Kostenermittlung und die Leistung
 
 Für die Ermittlung des mutmasslich entgehenden Jahresverdienstes für die Bestimmung der Invalidenrente gelten sinngemäss die Bestimmungen von Artikel 16.
 
-###### Art. 18 Taggeldberechtigung an Sonn- und Feiertagen sowie während<br>der Ferien
+###### Art. 18 Taggeldberechtigung an Sonn- und Feiertagen sowie während <br>der Ferien
 
 Das Taggeld wird für alle Tage des Jahres, einschliesslich Sonn- und Feiertage sowie Ferientage, ausgerichtet, solange die Arbeitsunfähigkeit ausgewiesen ist.
 
 ###### Art. 19 Beiträge an Sozialversicherungen bei Unselbständigerwerbenden
 
-<sup>1</sup> Zahlt der Arbeitgeber dem Versicherten das Taggeld aus oder verrechnet er es mit dem Lohn, so hat er darüber wie für einen Bestandteil des massgebenden Lohnes im Sinne der AHV mit seiner Ausgleichskasse abzurechnen. Die Militärversicherung vergütet dem Arbeitgeber zusammen mit dem Taggeld die darauf entfallenden Arbeitgeber- und Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung.[^58]
+<sup>1</sup> Zahlt der Arbeitgeber dem Versicherten das Taggeld aus oder verrechnet er es mit dem Lohn, so hat er darüber wie für einen Bestandteil des massgebenden Lohnes im Sinne der AHV mit seiner Ausgleichskasse abzurechnen. Die Militärversicherung vergütet dem Arbeitgeber zusammen mit dem Taggeld die darauf entfallenden Arbeitgeber- und Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung.[^60]
 
-<sup>2</sup> Wird das Taggeld ausnahmsweise einem Versicherten direkt ausbezahlt, entrichtet die Militärversicherung die Arbeitgeber- und Arbeitnehmerbeiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.[^59]
+<sup>2</sup> Wird das Taggeld ausnahmsweise einem Versicherten direkt ausbezahlt, entrichtet die Militärversicherung die Arbeitgeber- und Arbeitnehmerbeiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.[^61]
 
-<sup>3</sup> Die Artikel 6<sup>quater</sup> und 34*d* der Verordnung vom 31. Oktober 1947[^60] über die Alters- und Hinterlassenenversicherung (AHVV) über die Beiträge der erwerbstätigen Versicherten nach dem 64. beziehungsweise 65. Altersjahr und über den geringfügigen Lohn sind nicht anwendbar.[^61]
+<sup>3</sup> Die Artikel 6<sup>quater</sup> und 34*d* der Verordnung vom 31. Oktober 1947[^62] über die Alters- und Hinterlassenenversicherung (AHVV) über die Beiträge der erwerbstätigen Versicherten nach dem 64. beziehungsweise 65. Altersjahr und über den geringfügigen Lohn sind nicht anwendbar.[^63]
 
 ###### Art. 20 Beiträge an Sozialversicherungen bei Selbständigerwerbenden <br>und Nichterwerbstätigen
 
-<sup>1</sup> Die Arbeitgeber- und Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung und die Erwerbersatzordnung werden für einen Selbstständigerwerbenden oder einen Nichterwerbstätigen zum gleichen Ansatz wie für einen Arbeitnehmer berechnet. Die Militärversicherung entrichtet diese Beiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.[^62]
+<sup>1</sup> Die Arbeitgeber- und Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung und die Erwerbersatzordnung werden für einen Selbstständigerwerbenden oder einen Nichterwerbstätigen zum gleichen Ansatz wie für einen Arbeitnehmer berechnet. Die Militärversicherung entrichtet diese Beiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.[^64]
 
-<sup>2</sup> Die Bestimmungen der Artikel 6<sup>quater</sup> und 19 AHVV[^63] betreffend Beiträge der erwerbstätigen Versicherten nach dem 65. beziehungsweise 64. Altersjahr und betreffend geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.[^64]
+<sup>2</sup> Die Bestimmungen der Artikel 6<sup>quater</sup> und 19 AHVV[^65] betreffend Beiträge der erwerbstätigen Versicherten nach dem 65. beziehungsweise 64. Altersjahr und betreffend geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.[^66]
 
 ###### Art. 21 Abzüge bei Unterkunft und Verpflegung auf Kosten der <br>Militärversicherung
 
@@ -292,7 +294,7 @@ Die Militärversicherung ist berechtigt, die kantonalen und die gemeinsamen Inva
 
 ###### Art. 24 Anpassung der Renten an die Lohn- und Preisentwicklung
 
-<sup>1</sup> Für die Anpassung der Renten an die Lohn- und Preisentwicklung im Sinne von Artikel 43 des Gesetzes ist das Jahr massgebend, in dem die Renten mit Verfügung nach Artikel 49 ATSG letztmals zugesprochen wurden (Spruchjahr).[^65]
+<sup>1</sup> Für die Anpassung der Renten an die Lohn- und Preisentwicklung im Sinne von Artikel 43 des Gesetzes ist das Jahr massgebend, in dem die Renten mit Verfügung nach Artikel 49 ATSG letztmals zugesprochen wurden (Spruchjahr).[^67]
 
 <sup>2</sup> Bei der Rentenanpassung werden die unterschiedlichen prozentualen Auswirkungen der Entwicklung des Nominallohnindexes bzw. des Landesindexes der Konsumentenpreise für die Rentner je nach Spruchjahr berücksichtigt.
 
@@ -304,11 +306,11 @@ Die Militärversicherung ist berechtigt, die kantonalen und die gemeinsamen Inva
 
 <sup>6</sup> Bei allen Renten ist höchstens der neue Höchstbetrag des versicherten Jahresverdienstes zu berücksichtigen.
 
-<sup>7</sup> Die Mitteilung der Rentenanpassung erfolgt im formlosen Verfahren nach Artikel 51 ATSG.[^66]
+<sup>7</sup> Die Mitteilung der Rentenanpassung erfolgt im formlosen Verfahren nach Artikel 51 ATSG.[^68]
 
 ###### Art. 25 Festsetzung der Integritätsschadenrenten
 
-<sup>1</sup> Eine erhebliche Beeinträchtigung der körperlichen, geistigen oder psychischen Integrität im Sinne von Artikel 48 Absatz 1 des Gesetzes liegt vor, wenn sie mindestens einem Zwanzigstel des vollständigen Verlustes einer Lebensfunktion wie des Gehörs oder des Sehvermögens entspricht.[^67]
+<sup>1</sup> Eine erhebliche Beeinträchtigung der körperlichen, geistigen oder psychischen Integrität im Sinne von Artikel 48 Absatz 1 des Gesetzes liegt vor, wenn sie mindestens einem Zwanzigstel des vollständigen Verlustes einer Lebensfunktion wie des Gehörs oder des Sehvermögens entspricht.[^69]
 
 <sup>2</sup> Der niedrigste Ansatz für eine Integritätsschadenrente beträgt 2,5 Prozent des Jahresrentenansatzes nach Artikel 49 Absatz 4 des Gesetzes. Die Integritätsschadenrenten für Beeinträchtigungen einzelner Lebensfunktionen werden nach der Schwere der Integritätsschäden in Abstufungen von 2,5 Prozent zwischen 2,5 und 50 Prozent des Jahresrentenansatzes festgesetzt.
 
@@ -316,7 +318,7 @@ Die Militärversicherung ist berechtigt, die kantonalen und die gemeinsamen Inva
 
 ###### Art. 26 Jahresrentenansatz und Rentenbetreffnis
 
-<sup>1</sup> Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 20 940 Franken.[^68] Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz des Integritätsschadens und dem Prozentsatz der Bundeshaftung.
+<sup>1</sup> Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 21 378 Franken. Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz des Integritätsschadens und dem Prozentsatz der Bundeshaftung.[^70]
 
 <sup>2</sup> Die Anpassung des Jahresrentenansatzes nach Artikel 49 Absatz 4 des Gesetzes erfolgt jeweils auf den gleichen Zeitpunkt wie die Rentenanpassung nach Artikel 43 des Gesetzes.
 
@@ -324,19 +326,19 @@ Die Militärversicherung ist berechtigt, die kantonalen und die gemeinsamen Inva
 
 Der Barwert der Rente wird auf der Basis des Jahresrentenansatzes berechnet, der beim Erlass der Auskaufsverfügung gilt. Wird eine Rente rückwirkend zugesprochen, so sind die monatlichen Rentenbetreffnisse bis zu diesem Zeitpunkt nachzuzahlen.
 
-###### Art. 28 Medizinische Untersuchung vor der Rekrutierung[^69]
+###### Art. 28 Medizinische Untersuchung vor der Rekrutierung[^71]
 
-<sup>1</sup> Die zuständigen Militärorgane machen die Stellungspflichtigen bei der Vororientierung oder am Orientierungstag darauf aufmerksam, dass sie sich im Sinne von Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversicherung medizinisch untersuchen lassen können.[^70]
+<sup>1</sup> Die zuständigen Militärorgane machen die Stellungspflichtigen bei der Vororientierung oder am Orientierungstag darauf aufmerksam, dass sie sich im Sinne von Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversicherung medizinisch untersuchen lassen können.[^72]
 
-<sup>2</sup> Wer eine solche Untersuchung wünscht, muss bei der Sanität der LBA ein schriftliches Gesuch einreichen.[^71]
+<sup>2</sup> Wer eine solche Untersuchung wünscht, muss bei der Sanität der LBA ein schriftliches Gesuch einreichen.[^73]
 
-<sup>3</sup> Die Sanität der LBA entscheidet über das Gesuch und bestimmt Art und Umfang der medizinischen Untersuchung.[^72]
+<sup>3</sup> Die Sanität der LBA entscheidet über das Gesuch und bestimmt Art und Umfang der medizinischen Untersuchung.[^74]
 
-# 2a. Abschnitt:<sup>[^73]</sup> Prämien der beruflich Versicherten und der bei der freiwilligen Grundversicherung Versicherten
+# 2a. Abschnitt:<sup>[^75]</sup> Prämien der beruflich Versicherten und der bei der freiwilligen Grundversicherung Versicherten
 
 ###### Art. 28a Prämie für Leistungen bei Krankheit
 
-<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 365 Franken.[^74]
+<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 380 Franken.[^76]
 
 <sup>2</sup>
 
@@ -346,11 +348,11 @@ Bei beruflich Versicherten, deren Lohn in einer der folgenden Bandbreiten liegt,
 - b. bei einem Lohn, der den Höchstbetrag nach Buchstabe a übersteigt, bis zum Höchstbetrag der Lohnklasse 13: um 27 Prozent;
 - c. bei einem Lohn, der den Höchstbetrag nach Buchstabe b übersteigt, bis zum Höchstbetrag der Lohnklasse 16: um 12 Prozent.
 
-<sup>3</sup> Massgebend für die Reduktion ist der Lohn nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 2001[^75] (BPV) einschliesslich Funktionszulagen, Sonderzulagen und Arbeitsmarktzulagen nach den Artikeln 46, 48 und 50 BPV.
+<sup>3</sup> Massgebend für die Reduktion ist der Lohn nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 2001[^77] (BPV) einschliesslich Funktionszulagen, Sonderzulagen und Arbeitsmarktzulagen nach den Artikeln 46, 48 und 50 BPV.
 
 <sup>4</sup> Derjenige Teil der Prämie von teilzeitlich angestellten beruflich Versicherten, der das Risiko für Krankheit betrifft, ist gleich hoch wie für vollzeitlich angestellte.
 
-###### Art. 28b[^76] Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten
+###### Art. 28b[^78] Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten
 
 Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 46 Franken pro Monat.
 
@@ -391,7 +393,7 @@ Die kommentierte Zusammenstellung enthält zudem auch eine Schätzung in Bezug a
 
 # 3. Abschnitt: Verhältnis zu Dritten
 
-###### Art. 29[^77] Koordination im Allgemeinen
+###### Art. 29[^79] Koordination im Allgemeinen
 
 <sup>1</sup> Bei der Berechnung der Überentschädigung nach Artikel 69 ATSG sind die durch den Versicherungsfall verursachten Mehrkosten und allfälligen Einkommenseinbussen von Angehörigen des Versicherten so weit zu berücksichtigen, als die Kosten und Einbussen nicht durch andere Militärversicherungsleistungen gedeckt werden.
 
@@ -403,7 +405,7 @@ Die kommentierte Zusammenstellung enthält zudem auch eine Schätzung in Bezug a
 
 ###### Art. 31 Koordination mit der Unfallversicherung
 
-<sup>1</sup> Unmittelbar leistungspflichtig nach Artikel 76 des Gesetzes ist der Versicherer, der für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen zu erbringen hat.[^78]
+<sup>1</sup> Unmittelbar leistungspflichtig nach Artikel 76 des Gesetzes ist der Versicherer, der für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen zu erbringen hat.[^80]
 
 <sup>2</sup> Solange der Versicherer für die aktuelle Verschlimmerung der Gesundheitsschädigung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rückfälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
 
@@ -413,15 +415,15 @@ Die kommentierte Zusammenstellung enthält zudem auch eine Schätzung in Bezug a
 
 <sup>5</sup> Besteht ein Rentenanspruch sowohl gegen die Unfallversicherung wie auch gegen die Militärversicherung, so meldet der Unfallversicherer seine Rente oder Komplementärrente der Militärversicherung. Beide Versicherer berechnen ihre Rente nach den für sie geltenden gesetzlichen Bestimmungen.
 
-<sup>6</sup> ...[^79]
+<sup>6</sup> …[^81]
 
-###### Art. 32[^80] Anrechnung von Leistungen der AHV, IV oder UV
+###### Art. 32[^82] Anrechnung von Leistungen der AHV, IV oder UV
 
 <sup>1</sup>
 
-Treffen Leistungen der Militärversicherung mit solchen der Alters- und Hinterlassenenversicherung, der Invalidenversicherung oder der Unfallversicherung zusammen, so werden unter Vorbehalt der Absätze 2 und 3 voll angerechnet:[^81]
+Treffen Leistungen der Militärversicherung mit solchen der Alters- und Hinterlassenenversicherung, der Invalidenversicherung oder der Unfallversicherung zusammen, so werden unter Vorbehalt der Absätze 2 und 3 voll angerechnet:[^83]
 
-- a.[^82] die mit den Renten der Militärversicherung zusammenfallenden Renten der Alters- und Hinterlassenenversicherung, der Invalidenversicherungund der Unfallversicherung; die Renten der Witwe oder des Witwers und der Waisen werden zusammengerechnet;
+- a.[^84] die mit den Renten der Militärversicherung zusammenfallenden Renten der Alters- und Hinterlassenenversicherung, der Invalidenversicherungund der Unfallversicherung; die Renten der Witwe oder des Witwers und der Waisen werden zusammengerechnet;
 - b. Teuerungszulagen;
 - c. Erwerbseinkünfte, die der teilweise erwerbsfähige Bezüger einer Rente der Militärversicherung und der Invalidenversicherung oder der Unfallversicherung erzielt oder zumutbarerweise noch erzielen könnte.
 
@@ -429,9 +431,9 @@ Treffen Leistungen der Militärversicherung mit solchen der Alters- und Hinterla
 
 <sup>3</sup> Die Kürzungsbestimmungen für die Renten gelten sinngemäss auch für das Taggeld.
 
-# 4. Abschnitt: Verwaltungsverfahren und Rechtspflege[^83]
+# 4. Abschnitt: Verwaltungsverfahren und Rechtspflege[^85]
 
-###### Art. 32a[^84] Vorbescheid
+###### Art. 32a[^86] Vorbescheid
 
 Die Militärversicherung kann dem Gesuchsteller das Ergebnis der Abklärung vor Eröffnung des Entscheides schriftlich mitteilen und eine Frist ansetzen, innert derer er sich dazu äussern, Akteneinsicht verlangen oder ergänzende Abklärungen beantragen kann.
 
@@ -439,61 +441,61 @@ Die Militärversicherung kann dem Gesuchsteller das Ergebnis der Abklärung vor 
 
 <sup>1</sup>
 
-Der Anspruch auf unentgeltlichen Rechtsbeistand besteht, wenn folgende Voraussetzungen erfüllt sind:[^85]
+Der Anspruch auf unentgeltlichen Rechtsbeistand besteht, wenn folgende Voraussetzungen erfüllt sind:[^87]
 
 - a. der Gesuchsteller muss bedürftig und rechtsunkundig sein,
 - b. die Begehren dürfen nicht aussichtslos erscheinen, und
 - c. der Versicherungsfall muss für den Gesuchsteller von erheblicher Tragweite sein und schwierige rechtliche oder tatsächliche Fragen betreffen.
 
-<sup>1bis</sup> Wenn die Militärversicherung einen Vorbescheid nach Artikel 32*a* erlässt, besteht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.[^86]
+<sup>1bis</sup> Wenn die Militärversicherung einen Vorbescheid nach Artikel 32*a* erlässt, besteht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.[^88]
 
 <sup>2</sup> Die Militärversicherung entscheidet über Gesuche um unentgeltlichen Rechtsbeistand durch Zwischenverfügung.
 
 <sup>3</sup> Wird das Gesuch bewilligt, so kann der Versicherte den Rechtsbeistand frei wählen. Macht er davon keinen Gebrauch, überträgt die Militärversicherung das Mandat einem Anwalt ihrer Wahl.
 
-<sup>4</sup> ...[^87]
+<sup>4</sup> …[^89]
 
-###### Art. 34[^88] Beschwerde durch das BAG
+###### Art. 34[^90] Beschwerde durch das BAG
 
-<sup>1</sup> Die kantonalen Schiedsgerichte nach Artikel 27 des Gesetzes und die kantonalen Versicherungsgerichte nach Artikel 57 ATSG stellen ihre Entscheide dem BAG zu.[^89]
+<sup>1</sup> Die kantonalen Schiedsgerichte nach Artikel 27 des Gesetzes und die kantonalen Versicherungsgerichte nach Artikel 57 ATSG stellen ihre Entscheide dem BAG zu.[^91]
 
 <sup>2</sup> Das BAG ist berechtigt, gegen diese Entscheide Beschwerde beim Bundesgericht zu erheben.
 
-# 4a. Abschnitt:[^90] Datenbekanntgabe
+# 4a. Abschnitt:[^92] Datenbekanntgabe
 
 ###### Art. 34a Kosten der Bekanntgabe und Publikation von Daten
 
-<sup>1</sup> In den Fällen nach Artikel 95*a* Absatz 6 des Gesetzes wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^91] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+<sup>1</sup> In den Fällen nach Artikel 95*a* Absatz 6 des Gesetzes wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^93] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 
 <sup>2</sup> Für Publikationen nach Artikel 95*a* Absatz 4 des Gesetzes wird eine kostendeckende Gebühr erhoben.
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus wichtigen Gründen ermässigt oder erlassen werden.
 
-###### Art. 34b[^92]
+###### Art. 34b[^94]
 
-###### Art. 35[^93]
+###### Art. 35[^95]
 
-# 5. Abschnitt:[^94] Führung der Militärversicherung[^95]
+# 5. Abschnitt:[^96] Führung der Militärversicherung[^97]
 
-###### Art. 35a[^96] Aufgaben
+###### Art. 35a[^98] Aufgaben
 
 <sup>1</sup> Die Schweizerische Unfallversicherungsanstalt (SUVA) führt die Militärversicherung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund geschlossenen Vereinbarung.
 
 <sup>2</sup> Im Rahmen der Vereinbarung bestimmt die SUVA die Organisation und die Stellung des Personals.
 
-<sup>3</sup> Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilpersonen, für die der Bund nach dem MG[^97] haftet, klärt die Militärversicherung für das Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
+<sup>3</sup> Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilpersonen, für die der Bund nach dem MG[^99] haftet, klärt die Militärversicherung für das Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
 
-###### Art. 35b[^98]
+###### Art. 35b[^100]
 
-# 6. Abschnitt:[^99] Schlussbestimmungen
+# 6. Abschnitt:[^101] Schlussbestimmungen
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. März 1964[^100] über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 1968[^101] betreffend die Unterstellung von Zivilpersonen unter die Militärversicherung werden aufgehoben.
+Die Verordnung vom 20. März 1964[^102] über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 1968[^103] betreffend die Unterstellung von Zivilpersonen unter die Militärversicherung werden aufgehoben.
 
-###### Art. 37[^102]
+###### Art. 37[^104]
 
-###### Art. 38[^103]
+###### Art. 38[^105]
 
 ###### Art. 39 Inkrafttreten
 
@@ -547,58 +549,60 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 [^46]: Eingefügt durch Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^47]: SR 832.104
 [^48]: Eingefügt durch Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^49]: Eingefügt durch Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^50]: Aufgehoben durch Anhang Ziff. 3 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-[^51]: SR 832.10
-[^52]: Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 3867).
-[^53]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^54]: Fassung gemäss Art. 4 Abs. 2 der MV-Anpassungsverordnung vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5443).
-[^55]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^56]: SR 836.2
-[^57]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^58]: Fassung des Satzes gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5645).
-[^59]: Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5645).
-[^60]: SR 831.101
-[^61]: Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5189).
-[^62]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^63]: SR 831.101
-[^64]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^65]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^66]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^67]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
-[^68]: Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5193).
-[^69]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^70]: Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 über die Rekrutierung, in Kraft seit 1. Mai 2002 (AS 2002 723).
+[^49]: SR 832.102
+[^50]: Eingefügt durch Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^51]: Eingefügt durch Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^52]: Aufgehoben durch Anhang Ziff. 3 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
+[^53]: SR 832.10
+[^54]: Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 3867).
+[^55]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^56]: Fassung gemäss Art. 5 Abs. 2 der MV-Anpassungsverordnung vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 705).
+[^57]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^58]: SR 836.2
+[^59]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^60]: Fassung des Satzes gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5645).
+[^61]: Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5645).
+[^62]: SR 831.101
+[^63]: Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5189).
+[^64]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^65]: SR 831.101
+[^66]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^67]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^68]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^69]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
+[^70]: Fassung gemäss Art. 5 Abs. 2 der MV-Anpassungsverordnung vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 705).
 [^71]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^72]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^73]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
-[^74]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 655).
-[^75]: SR 172.220.111.3
-[^76]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 655).
-[^77]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^78]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^79]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3937).
-[^80]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^81]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
-[^82]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
-[^83]: Ursprünglich vor Art. 33. Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^84]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^85]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^72]: Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 über die Rekrutierung, in Kraft seit 1. Mai 2002 (AS 2002 723).
+[^73]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^74]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^75]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
+[^76]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 633).
+[^77]: SR 172.220.111.3
+[^78]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 655).
+[^79]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^80]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^81]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3937).
+[^82]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^83]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
+[^84]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3883).
+[^85]: Ursprünglich vor Art. 33. Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^86]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
-[^87]: Aufgehoben durch Anhang Ziff. 3 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-[^88]: Ursprünglich Art. 35. Fassung gemäss Ziff. II 99 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^89]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
-[^90]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2919).
-[^91]: SR 172.041.0
-[^92]: Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005 (AS 2005 2885).
-[^93]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2919).
-[^94]: Eingefügt durch Ziff. I der V vom 6. Juni 1994, in Kraft seit 1. Juli 1994 (AS 1994 1400).
-[^95]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^96]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^97]: SR 510.10
-[^98]: Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005 (AS 2005 2885).
-[^99]: Ursprünglich 5. Abschn.
-[^100]: [AS 1964 265; 1971 994; 1983 1826; 1992 2100]
-[^101]: [AS 1968 606; 1979 14]
-[^102]: Aufgehoben durch Ziff. IV 54 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^103]: Aufgehoben durch Ziff. I der V vom 19. Nov. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1997 2751).
+[^87]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^88]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
+[^89]: Aufgehoben durch Anhang Ziff. 3 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
+[^90]: Ursprünglich Art. 35. Fassung gemäss Ziff. II 99 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^91]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
+[^92]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2919).
+[^93]: SR 172.041.0
+[^94]: Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005 (AS 2005 2885).
+[^95]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2919).
+[^96]: Eingefügt durch Ziff. I der V vom 6. Juni 1994, in Kraft seit 1. Juli 1994 (AS 1994 1400).
+[^97]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^98]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^99]: SR 510.10
+[^100]: Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005 (AS 2005 2885).
+[^101]: Ursprünglich 5. Abschn.
+[^102]: [AS 1964 265; 1971 994; 1983 1826; 1992 2100]
+[^103]: [AS 1968 606; 1979 14]
+[^104]: Aufgehoben durch Ziff. IV 54 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^105]: Aufgehoben durch Ziff. I der V vom 19. Nov. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1997 2751).
