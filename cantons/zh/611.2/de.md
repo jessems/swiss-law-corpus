@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2022-06-01"
-source: "https://zh.odat.ch/cc/611.2-115.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/611.2-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -536,9 +536,8 @@ Bestimmungen gemäss § 39 lit. d
 | – Beitrag zum Ausgleich von Einbussen beim Finanzausgleich (i.V. m. § 46 Gemeindeverordnung) | § 159 |  |
 | SR 312.0 | Schweizerische Strafprozessordnung – Verfahrenskosten | Art. 422 ff. |
 | LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an die Kosten des Konkordats | Art. 5 Abs. 3 |
-| LS 412.100 | Volksschulgesetz – Staatsbeitrag an die Besoldung der Volksschullehrkräfte | § 61 Abs. 1 |
+| LS 412.100<sup>[^17]</sup> | Volksschulgesetz – Staatsbeitrag an die Besoldung der Volksschullehrkräfte | § 61 Abs. 1 |
 | – Staatsbeiträge an Schulen mit einem hohen Anteil Fremdsprachiger (i.V. m. § 15 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Schulung von Kindern von Asylsuchenden (i.V. m. § 16 Finanzverordnung zum Volksschulgesetz) | § 62 Abs. 2 § 62 Abs. 3 Satz 1 |  |
-| – Staatsbeiträge an die Musikschulen (i.V. m. § 3 Musikschulverordnung) | § 63 |  |
 | LS 413.21 | Mittelschulgesetz – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit anderen Kantonen | § 34 |
 | LS 413.31 | Einführungsgesetz zum Bundesgesetz über die Berufsbildung – Staatsbeiträge an Berufsvorbereitungsjahre (i.V. m. § 5 e Verordnung über die Finanzierung von Leistungen der Berufsbildung [VFin BBG]) – Staatsbeiträge für überbetriebliche Kurse und vergleichbare dritte Lernorte (i.V. m. § 5 a VFin BBG) – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen (i.V. m. Übergangsbestimmung zur Änderung vom 2. November 2016 VFin BBG) – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen (i.V. m. § 5 b VFin BBG) – Beitragsleistungen an ausserkantonale Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder i.V. m. Art. 12 Abs. 2 lit. a Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen) | § 36 Abs. 2 lit. b § 36 Abs. 2 lit. d § 37 Abs. 1 lit. a § 37 Abs. 1 lit. b § 39 lit. d |
 | LS 414.12 | Interkantonale Fachhochschulvereinbarung ab 2005 – Beiträge an die Ausbildungskosten der Studierenden | Art. 3 |
@@ -548,13 +547,13 @@ Bestimmungen gemäss § 39 lit. d
 | LS 415.22 | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich – Ruhegehälter und Freizügigkeitsleistungen für Professorinnen und Professoren | §§ 2–8 |
 | LS 440.2 | Opernhausgesetz – Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur | § 4 Abs. 4 |
 | SR 613.2 | Bundesgesetz über den Finanz- und Lastenausgleich – Ressourcenausgleich (i.V. m. Anhang 8 der Verordnung über den Finanz- und Lastenausgleich [FiLaV]) – Härteausgleich (i.V. m. Anhang 18 FiLaV) | Art. 4 Art. 19 |
-| LS 722.1 | Strassengesetz – Beitrag an den geografisch-topografischen Sonderlastenausgleich (i.V. m. § 43 Finanzausgleichsverordnung) – Staatsbeiträge an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | § 29 §§ 46 und 47 |
+| LS 722.1<sup>[^18]</sup> | Strassengesetz – Staatsbeiträge an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | §§ 46 und 47 |
 | SR 742.101 | Eisenbahngesetz – Einlage in den Bahninfrastruktur-Fonds Art. (i.V. m. Art. 23 Verordnung über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur) | 57 |
-| LS 832.01<sup>[^17]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
+| LS 832.01<sup>[^19]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
 | SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
 | SR 837.0 | Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung – Kantonsbeitrag an den Bund für Leistungen an Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind – Kantonsbeitrag an den Bund für den Vollzug | Art. 59d Art. 92 Abs. 7<sup>bis</sup> |
 | LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe (i.V. m. § 17 Sozial-hilfeverordnung) | § 44 |
-| LS 852.2<sup>[^18]</sup> | Gesetz über die Jugendheime und die Pflegekinderfürsorge – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) |  |
+| LS 852.2<sup>[^20]</sup> | Gesetz über die Jugendheime und die Pflegekinderfürsorge – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) |  |
 | LS 855.2 | Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) | § 16 Abs. 1 lit. b |
 
 [^1]: OS 63, 115; Begründung siehe ABl 2008, 432.
@@ -573,12 +572,14 @@ Bestimmungen gemäss § 39 lit. d
 [^14]: LS 101.
 [^15]: Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
 [^16]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
-[^17]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
-[^18]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
-[^19]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^20]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
-[^21]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
-[^22]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^23]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^24]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
-[^25]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^17]: Fassung gemäss RRB vom 5. Oktober 2022 (OS 77, 546; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
+[^18]: Fassung gemäss RRB vom 9. März 2022 (OS 77, 238; ABl 2022-03-25). In Kraft seit 1. Juni 2022.
+[^19]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
+[^20]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^21]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^22]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^23]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^24]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^25]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^26]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^27]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
