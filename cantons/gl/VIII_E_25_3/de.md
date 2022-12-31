@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/25/3"
 title: "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/3/versions/1710/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/3/versions/2367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7182"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII E/25/3
 
 Verordnung über den Fonds zur ergänzenden Unterstützung von Familien \*
 
-Vom 13.10.2009 (Stand 01.09.2014)
+Vom 13.10.2009 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -45,7 +45,7 @@ verordnet:
 
 ###### Art. 4 Kontrolle
 
-<sup>1</sup> Berichterstattung und Rechnungslegung erfolgen im Rahmen des Amtsberichts. \*
+<sup>1</sup> Berichterstattung und Rechnungslegung erfolgen im Rahmen des Tätigkeitsberichts. \*
 
 ###### Art. 5 Inkrafttreten
 
@@ -68,6 +68,7 @@ SBE XI/4 272
 | 22.04.2014 | 01.09.2014 | Art. 3 Abs. 3 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 08.11.2022 | 01.01.2023 | Art. 4 Abs. 1 | geändert | SBE 2022 48 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -83,6 +84,7 @@ SBE XI/4 272
 | Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 3 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
 | Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS I A/1/1
