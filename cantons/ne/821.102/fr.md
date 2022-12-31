@@ -1,26 +1,26 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d’assurance-maladie obligatoire des soins pour l’année 2022"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d’assurance-maladie obligatoire des soins pour l’année 2023"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213416/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-17
-novembre
-2021
+21
+décembre
+2022
 
 Arrêté
 fixant les normes de classification et le montant des
 subsides en matière d’assurance-maladie obligatoire des
-soins pour l’année 2022
+soins pour l’année 2023
 
 État au
-1er janvier 2022
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -42,8 +42,8 @@ annuelle
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2022 sur la base des données disponibles
-résultant de leur taxation fiscale 2021.
+classifiées dans le courant de l'année 2023 sur la base des données disponibles
+résultant de leur taxation fiscale 2022.
 
 Catégories de
 classification
@@ -67,8 +67,8 @@ Les limites de revenu déterminant varient en fonction du nombre d’enfants
 mineurs à charge conformément à l’annexe.
 2
 
-FO 2021 No 46
-1) RSN 832.10
+FO 2022 No 51
+1) RS 832.10
 2) RSN 821.10
 3) RSN 821.101
 4) RSN 631.0
@@ -138,7 +138,7 @@ Formation
 Art. 8 1Une personne est considérée comme étant en formation lorsqu’elle
 consacre son temps principalement à se former, et que la formation qu’elle suit
 est reconnue au sens de l’article 14 de la loi sur les aides à la formation (LAF),
-du 19 février 20137).
+du 19 février 2013.
 2
 
 Est considérée notamment comme une formation reconnue :
@@ -148,20 +148,15 @@ b) une des filières du degré tertiaire ;
 c) une mesure obligatoire de préparation aux études du degré secondaire II ou
 du degré tertiaire, un programme passerelle ou une solution transitoire ;
 d) un stage obligatoire dans le cursus de formation.
-
-7)
+Une personne n’est pas en formation initiale, mais en deuxième formation, si
+elle a déjà un titre lui permettant d’exercer un métier et que la formation qu’elle
+3
 
 2
 
-418.10
-
 821.102
-Une personne n’est pas en formation initiale, mais en deuxième formation, si
-elle a déjà un titre lui permettant d’exercer un métier et que la formation qu’elle
 suit vise à obtenir un autre titre pour l’exercice d’un autre métier dans un autre
 domaine.
-3
-
 Les modalités d’application sont réglées par une directive émise par le service
 de l’action sociale.
 4
@@ -188,7 +183,387 @@ subsides
 
 Art. 11 1Les montants maximums des subsides, par classification, pour la
 franchise annuelle au sens de l'article 103, alinéa 1 de l’ordonnance sur
-l’assurance-maladie (OAMal), du 27 juin 19958), sont les suivants :
+l’assurance-maladie (OAMal), du 27 juin 19957), sont les suivants :
+Subsides LAMal 2023
+Classifications
+
+Enfants
+(0 - 18 ans)
+
+PC-AVS/AI
+Aide sociale (PARC)
+
+Jeunes adultes en formation
+(19 - 25 ans)
+
+Jeunes adultes
+(19 - 25 ans)
+
+Adultes en formation
+(dès 26 ans)
+
+Adultes
+(dès 26 ans)
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+137
+
+444
+
+444
+
+590
+
+590
+
+116
+
+394
+
+394
+
+531
+
+531
+
+Classification S1
+
+100%
+
+116
+
+100%
+
+394
+
+100%
+
+394
+
+100%
+
+531
+
+100%
+
+531
+
+Classification S2
+
+100%
+
+116
+
+100%
+
+394
+
+90%
+
+355
+
+100%
+
+531
+
+90%
+
+478
+
+Classification S3
+
+100%
+
+116
+
+100%
+
+394
+
+80%
+
+315
+
+100%
+
+531
+
+80%
+
+425
+
+Classification S4
+
+100%
+
+116
+
+100%
+
+394
+
+70%
+
+276
+
+100%
+
+531
+
+70%
+
+372
+
+Classification S5
+
+100%
+
+116
+
+100%
+
+394
+
+60%
+
+236
+
+100%
+
+531
+
+60%
+
+319
+
+Classification S6
+
+100%
+
+116
+
+100%
+
+394
+
+50%
+
+197
+
+100%
+
+531
+
+50%
+
+266
+
+Classification S7
+
+100%
+
+116
+
+100%
+
+394
+
+40%
+
+158
+
+100%
+
+531
+
+40%
+
+212
+
+Classification S8
+
+100%
+
+116
+
+100%
+
+394
+
+30%
+
+118
+
+100%
+
+531
+
+30%
+
+159
+
+Classification S9
+
+100%
+
+116
+
+100%
+
+394
+
+20%
+
+79
+
+100%
+
+531
+
+20%
+
+106
+
+Classification S10
+
+100%
+
+116
+
+100%
+
+394
+
+10%
+
+39
+
+100%
+
+531
+
+10%
+
+53
+
+Classification S11
+
+100%
+
+116
+
+100%
+
+394
+
+*
+
+*
+
+100%
+
+531
+
+*
+
+*
+
+Classification S12
+
+100%
+
+116
+
+80%
+
+315
+
+*
+
+*
+
+80%
+
+425
+
+*
+
+*
+
+Classification S13
+
+100%
+
+116
+
+60%
+
+236
+
+*
+
+*
+
+60%
+
+319
+
+*
+
+*
+
+Classification S14
+
+100%
+
+116
+
+40%
+
+158
+
+*
+
+*
+
+40%
+
+212
+
+*
+
+*
+
+Classification S15
+
+100%
+
+116
+
+20%
+
+79
+
+*
+
+*
+
+20%
+
+106
+
+*
+
+*
 
 2
 
@@ -201,23 +576,22 @@ Les primes des personnes assurées bénéficiaires de l'aide sociale matérielle
 dépassant le montant prévu à l'alinéa 1, sont provisoirement prises en charge
 intégralement jusqu'au terme de résiliation de l'assurance le plus proche, à partir
 duquel le montant maximum prévu est en principe applicable.
-
-8)
-
-RS 832.102
-
-3
-
-821.102
 Revenu
 déterminant
 a) classification
 annuelle
 
 Art. 12 1Le revenu déterminant se fonde sur les données disponibles résultant
-de la taxation fiscale 2021 et se compose :
+de la taxation fiscale 2022 et se compose :
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion de la valeur locative privée (chiffre 4.1), et
+7)
+
+RS 832.102
+
+3
+
+821.102
 sous seules déductions des cotisations AVS/AI/APG/AC versées par des
 personnes assurées sans activité lucrative (chiffre 6.7), des dépenses
 professionnelles liées au revenu d'une activité dépendante principale (chiffre
@@ -229,7 +603,7 @@ b) du trente pourcent de la fortune effective selon le chiffre 6.16 (colonne
 fortune) après déduction de 4’000 francs pour une personne seule,
 8'000 francs pour un couple et 2’000 francs par enfant mineur à charge, mais,
 par UER, au maximum 10’000 francs. La fortune est prise en compte en
-principe à son état au 31 décembre 2021.
+principe à son état au 31 décembre 2022.
 2
 
 Le revenu effectif des personnes assurées bénéficiant de rentes de vieillesse,
@@ -261,27 +635,26 @@ c) le trente pourcent de la fortune effective selon le chiffre 6.16 (colonne for
 après déduction de 4’000 francs pour une personne seule, 8'000 francs pour
 un couple et 2’000 francs par enfant mineur à charge, mais, par UER, au
 maximum 10’000 francs. La fortune est prise en compte en principe à son
-état au 31 décembre 2021.
+état au 31 décembre 2022.
 
 c) dessaisissement
 
 Art. 14 1Les parts de fortune et droits légaux ou contractuels auxquels l’ayant
 droit a renoncé sans obligation légale et sans contre-prestation adéquate sont
 ajoutés à la fortune effective selon le chiffre 6.16. (colonne fortune) de la taxation
-fiscale, en principe à leur état au 31 décembre 2021.
+fiscale, en principe à leur état au 31 décembre 2022.
 Les modalités d’application (notamment les éléments de fortune pris en
 compte, ainsi que les déductions à opérer) sont réglées par une directive émise
 par le service de l’action sociale, qui s’inspire à cet effet des règles applicables
 en matière de prestations complémentaires à l’AVS et à l’AI.
 2
 
-4
-
-821.102
 Classification des
 jeunes adultes et
 des adultes en
 formation
+
+4
 
 Art. 15 1Le jeune adulte et l'adulte en formation au sens de l'article 8 sont
 classifiés selon les règles fixées aux articles 38 et 38a RALILAMal.
@@ -289,6 +662,8 @@ classifiés selon les règles fixées aux articles 38 et 38a RALILAMal.
 
 La personne assurée est tenue de déposer, à l'appui de sa demande, tous les
 justificatifs utiles à établir notamment :
+
+821.102
 a) sa formation ;
 b) la situation financière de ses parents, si elle est en formation initiale.
 3
@@ -320,49 +695,45 @@ classification
 a) classification
 annuelle
 
-Art. 17 1Lorsque la déclaration fiscale 2021 a été déposée par la personne
+Art. 17 1Lorsque la déclaration fiscale 2022 a été déposée par la personne
 assurée dans le délai ordinaire prescrit par le service des contributions, la
-classification prend effet au 1er janvier 2022 si elle est en sa faveur, au 1er du
+classification prend effet au 1er janvier 2023 si elle est en sa faveur, au 1er du
 mois suivant la notification de la décision de classification si elle est en sa
 défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2021, la classification prend effet au 1er
-janvier 2022 si elle est en faveur de la personne assurée, au 1er avril 2022 si elle
+pour le dépôt de la déclaration fiscale 2022, la classification prend effet au 1er
+janvier 2023 si elle est en faveur de la personne assurée, au 1er avril 2023 si elle
 est en sa défaveur.
 3
 
 Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration fiscale
-2021 dans le délai ordinaire imparti par le service des contributions sans avoir
+2022 dans le délai ordinaire imparti par le service des contributions sans avoir
 obtenu de ce service un délai supplémentaire, elle est classifiée d'office dans la
-catégorie des personnes non bénéficiaires avec effet au 1er avril 2022. La
+catégorie des personnes non bénéficiaires avec effet au 1er avril 2023. La
 personne assurée peut demander à bénéficier d'une classification intermédiaire
 au sens de l'article 18 LILAMal.
 4
 
 Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration fiscale
-2021 dans le délai supplémentaire accordé par le service des contributions, elle
+2022 dans le délai supplémentaire accordé par le service des contributions, elle
 est classifiée d'office dans la classification des personnes non bénéficiaires avec
-effet au 1er avril 2022. La personne assurée peut demander à bénéficier d'une
+effet au 1er avril 2023. La personne assurée peut demander à bénéficier d'une
 classification intermédiaire au sens de l'article 18 LILAMal.
 b) assurés de
 condition
 indépendante
 
 Art. 18 La classification des personnes assurées de condition indépendante
-au sens fiscal prend effet au 1er janvier 2022 et se termine le 31 décembre 2022.
+au sens fiscal prend effet au 1er janvier 2023 et se termine le 31 décembre 2023.
 
 Communication de Art. 19 1L'office cantonal chargé de l’assurance-maladie (ci-après : l’office)
 la classification
 communique aux personnes assurées bénéficiaires leur classification dès que
 annuelle
-les données déterminantes résultant de leur taxation fiscale 2021 sont établies.
+les données déterminantes résultant de leur taxation fiscale 2022 sont établies.
 a) en général
-
-5
-
-821.102
 2
 
 Les articles 31 et 33, alinéa 4 RALILAMal sont réservés.
@@ -373,7 +744,11 @@ indépendante
 
 Art. 20 1L'office communique aux personnes assurées de condition
 indépendante au sens fiscal leur éventuelle qualité de bénéficiaires potentiels
-dès que les données déterminantes résultant de leur taxation fiscale 2021 sont
+
+5
+
+821.102
+dès que les données déterminantes résultant de leur taxation fiscale 2022 sont
 établies.
 L’article 30, alinéa 4bis RALILAMal est réservé.
 
@@ -384,10 +759,10 @@ restitution de
 subside
 
 Art. 21 1L'office procède, sur la base des données personnelles et financières
-de la taxation définitive 2021 rendue par le service des contributions dès l'année
-2022, à une comparaison entre le droit au subside fondé sur la classification
-résultant des données de la taxation fiscale 2020 et le droit résultant des
-données de la taxation fiscale 2021 valable pour l'année 2022.
+de la taxation définitive 2022 rendue par le service des contributions dès l'année
+2023, à une comparaison entre le droit au subside fondé sur la classification
+résultant des données de la taxation fiscale 2021 et le droit résultant des
+données de la taxation fiscale 2022 valable pour l'année 2023.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -415,8 +790,8 @@ nécessaires.
 Abrogation
 
 Art. 25 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins pour l'année 2021, du 11
-novembre 20209), est abrogé.
+en matière d'assurance-maladie obligatoire des soins pour l'année 2023, du 9
+novembre 20228), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -425,18 +800,18 @@ Art. 26
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2022.
+Le présent arrêté entre en vigueur le 1er janvier 2023.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
-législation neuchâteloise.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-9)
+8)
 
 6
 
-FO 2020 N° 46
+FO 2022 N° 45
 
 >>>
 >>>
@@ -512,7 +887,6 @@ S3
 à
 à
 à
-
 25'080
 35'280
 43'080
@@ -550,54 +924,6 @@ S4
 73'020
 
 S5
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-27'360
-37'560
-45'360
-51'360
-56'160
-59'160
-62'160
-65'160
-68'160
-71'160
-74'160
-
-S6
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-28'500
-38'700
-46'500
-52'500
-57'300
-60'300
-63'300
-66'300
-69'300
-72'300
-75'300
-
-S7
 à
 à
 à
@@ -684,7 +1010,6 @@ S3
 à
 à
 à
-
 34'560
 42'060
 48'960
@@ -733,77 +1058,6 @@ S5
 à
 à
 à
-39'120
-46'620
-53'520
-59'520
-63'120
-66'120
-69'120
-72'120
-75'120
-78'120
-81'120
-
-S6
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-41'400
-48'900
-55'800
-61'800
-65'400
-68'400
-71'400
-74'400
-77'400
-80'400
-83'400
-
-S7
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-43'680
-51'180
-58'080
-64'080
-67'680
-70'680
-73'680
-76'680
-79'680
-82'680
-85'680
-
-29'640
-39'840
-47'640
-53'640
-58'440
-61'440
-64'440
-67'440
-70'440
-73'440
-76'440
 
 Pas d'enfant
 1 enfant
@@ -891,7 +1145,6 @@ S3
 à
 à
 à
-
 24'485
 34'685
 42'485
@@ -940,6 +1193,37 @@ S5
 à
 à
 à
+
+Limites de revenu déterminant pour un jeune adulte seul avec et sans enfants
+
+Pas d'enfant
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
+
+Limites de revenu déterminant pour un couple d'adultes avec et sans enfants
+
+Pas d'enfant
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
+
+Limites de revenu déterminant pour un adulte seul avec et sans enfants
+
 26'170
 36'370
 44'170
@@ -951,6 +1235,30 @@ S5
 66'970
 69'970
 72'970
+
+39'120
+46'620
+53'520
+59'520
+63'120
+66'120
+69'120
+72'120
+75'120
+78'120
+81'120
+
+27'360
+37'560
+45'360
+51'360
+56'160
+59'160
+62'160
+65'160
+68'160
+71'160
+74'160
 
 S6
 à
@@ -964,6 +1272,33 @@ S6
 à
 à
 à
+
+S6
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S6
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
 27'012
 37'212
 45'012
@@ -975,6 +1310,56 @@ S6
 67'812
 70'812
 73'812
+
+41'400
+48'900
+55'800
+61'800
+65'400
+68'400
+71'400
+74'400
+77'400
+80'400
+83'400
+
+28'500
+38'700
+46'500
+52'500
+57'300
+60'300
+63'300
+66'300
+69'300
+72'300
+75'300
+
+S7
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S7
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
 
 S7
 à
@@ -1001,37 +1386,33 @@ S7
 71'654
 74'654
 
-Limites de revenu déterminant pour un jeune adulte seul ou composant une famille monoparentale avec enfants
+43'680
+51'180
+58'080
+64'080
+67'680
+70'680
+73'680
+76'680
+79'680
+82'680
+85'680
 
-Pas d'enfant
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
+29'640
+39'840
+47'640
+53'640
+58'440
+61'440
+64'440
+67'440
+70'440
+73'440
+76'440
 
-Limites de revenu déterminant pour un couple d'adultes et familles biparentales avec et sans enfants
+Visualisation par classification des limites de revenus et des suppléments pour enfants pour 2023
 
-Pas d'enfant
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
-
-Limites de revenu déterminant pour un adulte seul et familles monoparentales avec enfants
-
-Visualisation par classification des limites de revenus et des suppléments pour enfants pour 2022
+ANNEXE
 
 S8
 à
@@ -1234,7 +1615,7 @@ S10
 75'025
 78'025
 
-52'800
+61'410
 60'300
 67'200
 73'200
@@ -1246,7 +1627,7 @@ S10
 91'800
 94'800
 
-34'200
+46'000
 44'400
 52'200
 58'200
@@ -1596,8 +1977,8 @@ S15
 112'155
 119'187
 
-83'364
-89'208
+91'763
+94'834
 95'232
 101'256
 107'280
@@ -1620,8 +2001,6 @@ S15
 
 821.102
 
-ANNEXE
-
 7
 
 8
@@ -1637,6 +2016,8 @@ ANNEXE
 >>>
 >>>
 
+S1
+à
 à
 à
 à
@@ -1672,6 +2053,7 @@ S2
 à
 à
 à
+
 31'685
 39'185
 46'085
@@ -1865,6 +2247,7 @@ S2
 à
 à
 à
+
 31'982
 39'482
 46'382
@@ -2010,11 +2393,11 @@ Limites de revenu déterminant pour un couple composé d'un adulte et d'un jeune
 9 enfants
 10 enfants
 
-Pas d'enfant >>> à
-
-S1
+Pas d'enfant >>>
 
 Limites de revenu déterminant pour un couple de jeunes adultes avec et sans enfants
+
+ANNEXE
 
 S8
 à
@@ -2142,7 +2525,7 @@ S10
 à
 à
 
-49'825
+57'820
 57'325
 64'225
 70'225
@@ -2154,7 +2537,7 @@ S10
 88'825
 91'825
 
-46'848
+48'141
 54'348
 61'248
 67'248
