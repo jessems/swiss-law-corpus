@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.511"
 title: "Studienordnung für den Bachelorstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-06-01"
-source: "https://zh.odat.ch/cc/414.253.511-097.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.511-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23673"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -139,9 +139,9 @@ Für andere Formen von Leistungsnachweisen können einmalige Nachprüfungen ange
 
 # E. Studienabschluss und Bachelordiplom
 
-###### § 17[^4] Titel
+###### § 17[^6] Titel
 
-Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZFH in Angewandter Psychologie» abgeschlossen.
+Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZHAW in Angewandter Psychologie» abgeschlossen.
 
 ###### § 18 Abschluss des Studiums
 
@@ -171,7 +171,7 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Noten in Pflic
 
 <sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2017/ 2018 aufgenommen und zu diesem Zeitpunkt bereits Credits aus Modulen der Vertiefungsrichtungen erworben haben, setzen das Studium nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 23. Februar 2017 geltenden Regelung fort und schliessen mit jenen Vertiefungstiteln ab.
 
-<sup>2</sup> Studierende, die ihr Studium bis zum Ende des Herbstsemesters 2018/2019 nicht abgeschlossen haben, werden der Studienordnung gemäss Änderung vom 23. Februar 2017 unterstellt und schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Angewandter Psychologie» ab.
+<sup>2</sup> Studierende, die ihr Studium bis zum Ende des Herbstsemesters 2018/2019 nicht abgeschlossen haben, werden der Studienordnung gemäss Änderung vom 23. Februar 2017 unterstellt und schliessen ihr Studium mit dem Titel «Bachelor of Science ZHAW in Angewandter Psychologie» ab.[^6]
 
 # Anhang[^5] zur Studienordnung für den Bachelorstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -179,7 +179,7 @@ Der Anhang zur Studienordnung für den Bachelorstudiengang in Angewandter Psycho
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -196,3 +196,4 @@ www.zhaw.ch ) eingesehen werden.
 [^3]: Aufgehoben durch B vom 23. Februar 2017 (OS 72, 333; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
 [^4]: Fassung gemäss B vom 23. Februar 2017 (OS 72, 333; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
 [^5]: Eingefügt durch B vom 23. Februar 2017 (OS 72, 333; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 506; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
