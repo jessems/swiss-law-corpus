@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.181"
 title: "Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.181/versions/559/show_as_json"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.181/versions/2608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17488"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus
 
-vom 26.11.2012 (Stand 01.01.2013)
+vom 26.11.2012 (Stand 01.01.2023)
 
 # 1. Grundsatz und Ziel
 
@@ -27,7 +27,11 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 ###### § 3 Trägerorganisation
 
-<sup>1</sup> Als Trägerorganisationen für zu unterstützende Projekte kommen in Frage: Evangelische Thurgauer Kirchgemeinden, kirchliche oder karitative Vereine und Institutionen sowie die Evangelischen Landeskirche des Kantons Thurgau.
+<sup>1</sup> Als Trägerorganisationen für zu unterstützende Projekte kommen in Frage: \*
+
+- 1. \* Evangelische Thurgauer Kirchgemeinden
+- 2. \* kirchliche oder kirchennahe Vereine und Institutionen oder
+- 3. \* die Evangelische Landeskirche des Kantons Thurgau
 
 # 2. Verwendungszweck
 
@@ -35,26 +39,28 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Beiträge können insbesondere ausgerichtet werden:
 
-- 1. als Starthilfe für neue Projekte;
-- 2. als Anschubfinanzierung von mit Projekten verbundenen neuen Stellen in Kirchgemeinden;
-- 3. als einmalige Beiträge an Projekte;
-- 4. zur Mitfinanzierung von Aus- und Weiterbildungen.
+- 1. als Starthilfe für neue Projekte
+- 2. \* als Anschubfinanzierung von neuen Stellen in Kirchgemeinden mit Schwerpunkt Diakonie, Jugendarbeit oder Gemeindebau
+- 3. als einmalige Beiträge an Projekte
+- 4. \* zur Mitfinanzierung von Projekten, die von der Landeskirche lanciert werden
+- 5. \* wenn dadurch übergemeindliche Projekte initiiert werden
 
 ###### § 5 Starthilfe und Anschubfinanzierung
 
-<sup>1</sup> Als Starthilfe oder Anschubfinanzierung deklarierte Beiträge können während maximal drei Jahren ausgerichtet werden.
+<sup>1</sup> Eine Anschubfinanzierung von neuen Stellen kann während maximal drei Jahren gewährt werden. \*
 
-<sup>2</sup> Kirchgemeinden, Vereine oder Institutionen, die um Starthilfe oder Anschubfinanzierung nachsuchen, müssen nachweisen, dass sie in der Lage sind, drei Viertel der jährlichen Kosten aus andern Mitteln beizubringen.
+<sup>2</sup> Starthilfen für neue Projekte werden für maximal drei Jahre gesprochen. Wird um Verlängerung über die Zeit von drei Jahren hinaus nachgesucht, müssen die Gesuchsteller nachweisen, dass der Selbstfinanzierungsgrad gestiegen ist und voraussichtlich weiter steigt. \*
 
 ###### § 6 Ausschlussgründe
 
 <sup>1</sup> Keine Beiträge werden namentlich ausgerichtet für:
 
-- 1. Projekte ohne kirchlichen Hintergrund;
-- 2. Aufgaben, die gesetzlich vorgeschrieben sind;
-- 3. Hilfe an Einzelpersonen;
-- 4. Bauten;
-- 5. Publikationen und Forschungsprojekte.
+- 1. Projekte ohne kirchlichen Hintergrund
+- 2. Aufgaben, die gesetzlich vorgeschrieben sind
+- 3. Hilfe an Einzelpersonen
+- 4. \* …
+- 5. \* Publikationen und Forschungsprojekte
+- 6. \* Kleinprojekte, deren Gesamtbetrag unter Fr. 2'000 bzw. deren unterstützungsberechtigter jährlicher Anteil unter Fr. 500 liegt
 
 # 3. Fondsäufnung und Beitragshöhe
 
@@ -62,17 +68,19 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Der Fonds wird geäufnet durch:
 
-- 1. das Fondskapital, das die «Sonderrechnung für diakonische Aufgaben» bei Inkrafttreten dieses Reglements aufwies;
-- 2. das Fondskapital, das die «Sonderrechnung Familienentlastungsdienst» bei Inkrafttreten dieses Reglements aufwies;
-- 3. den jährlichen Zinsertrag des Fondskapitals;
-- 4. Zuwendung Dritter;
-- 5. Zuwendungen von Kirchgemeinden oder der Evangelischen Landeskirche.
+- 1. \* Das Kapital, das der Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus bei Inkrafttreten dieses Reglements aufwies
+- 2. das Fondskapital, das die «Sonderrechnung Familienentlastungsdienst» bei Inkrafttreten dieses Reglements aufwies
+- 3. den jährlichen Zinsertrag des Fondskapitals
+- 4. Zuwendung Dritter
+- 5. Zuwendungen von Kirchgemeinden oder der Evangelischen Landeskirche
 
 ###### § 8 Beitragshöhe
 
 <sup>1</sup> Für Beitragsleistungen stehen insgesamt jährlich die Fondszinsen und maximal 6 % des jeweiligen Buchwertes des Fondsvermögens zur Verfügung.
 
-<sup>2</sup> Die Höchstgrenze für Unterstützungen pro Projekt liegt bei 30 % der zur Verfügung stehenden Mittel pro Jahr.
+<sup>2</sup> Die Höchstgrenze für Unterstützungen pro Projekt liegt bei 50 % der zur Verfügung stehenden Mittel pro Jahr. \*
+
+<sup>3</sup> Ein Projekt wird maximal zu 75 % finanziert. \*
 
 # 4. Verfahren
 
@@ -80,20 +88,20 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Die verantwortlichen Organe der Trägerschaft eines Projektes stellen beim Kirchenrat ein Gesuch. Das Gesuch muss mindestens folgende Angaben enthalten:
 
-- 1. Projektkonzept;
-- 2. Informationen über die Trägerschaft und die verantwortlichen Personen;
-- 3. Budget;
-- 4. bei Gesuchen um Anschubfinanzierung oder Starthilfe: Finanzierungsplan über die Startphase hinaus.
+- 1. Projektkonzept
+- 2. Informationen über die Trägerschaft und die verantwortlichen Personen
+- 3. Budget
+- 4. bei Gesuchen um Anschubfinanzierung oder Starthilfe: Finanzierungsplan über die Startphase hinaus
 
-<sup>2</sup> Gesuche, die im laufenden Jahr zur Auszahlung kommen sollen, sind bis 31. Mai einzureichen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Bei Bedarf können zusätzliche Unterlagen eingefordert werden.
 
-###### § 10 Arbeitsausschuss
+###### § 10 Vorbereitung des Entscheids \*
 
-<sup>1</sup> Der Kirchenrat setzt einen aus mindestens drei Mitgliedern bestehenden Arbeitsausschuss ein, der die eingehenden Gesuche beurteilt und dem Kirchenrat Antrag stellt. Dem Arbeitsausschuss gehört mindestens ein Kirchenratsmitglied an.
+<sup>1</sup> Die für die Bearbeitung der Gesuche vom Kirchenrat bezeichnete Person stellt fest, ob die Unterlagen ausreichend sind, und holt gegebenenfalls weitere Unterlagen ein. \*
 
-<sup>2</sup> Der Kirchenrat kann in den Arbeitsausschuss Vertreter von Institutionen oder Personen aufnehmen, die namhafte Beiträge in den Fonds einbezahlt haben.
+<sup>2</sup> … \*
 
 ###### § 11 Entscheid
 
@@ -113,15 +121,11 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Über eine Auflösung des Fonds entscheidet die Synode. Ein allfälliges Restvermögen fällt in das Vermögen der Evangelischen Landeskirche.
 
-# 5. Übergangs- und Schlussbestimmungen
+# 5. … \*
 
-###### § 14 Aufhebung geltenden Rechts
+###### § 14 \* …
 
-<sup>1</sup> Mit der Inkraftsetzung dieses Reglements werden das «Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds für diakonische Aufgaben» vom 14. Juni 1999 und die Beschlüsse der Synode vom 26. Juni 2006 betreffend Schaffung einer Sonderrechnung «Familienentlastung der ELK Thurgau» aufgehoben.
-
-###### § 15 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf einen vom Kirchenrat festgelegten Zeitpunkt in Kraft.[^1]
+###### § 15 \*
 
 49/2012
 
@@ -130,5 +134,26 @@ vom 26.11.2012 (Stand 01.01.2013)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 26.11.2012 | 01.01.2013 | Erstfassung | 49/2012 |
-
-[^1]: In Kraft gesetzt auf den 1. Januar 2013.
+| § 3 Abs. 1 | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 3 Abs. 1, 1. | 27.06.2022 | 01.01.2023 | eingefügt | 51/2022 |
+| § 3 Abs. 1, 2. | 27.06.2022 | 01.01.2023 | eingefügt | 51/2022 |
+| § 3 Abs. 1, 3. | 27.06.2022 | 01.01.2023 | eingefügt | 51/2022 |
+| § 4 Abs. 1, 2. | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 4 Abs. 1, 4. | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 4 Abs. 1, 5. | 27.06.2022 | 01.01.2023 | eingefügt | 51/2022 |
+| § 5 Abs. 1 | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 5 Abs. 2 | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 6 Abs. 1, 4. | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+| § 6 Abs. 1, 5. | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 6 Abs. 1, 6. | 27.06.2022 | 01.01.2023 | eingefügt | 51/2022 |
+| § 7 Abs. 1, 1. | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 8 Abs. 2 | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 8 Abs. 3 | 27.06.2022 | 01.01.2023 | eingefügt | 51/2022 |
+| § 9 Abs. 2 | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+| § 10 | 27.06.2022 | 01.01.2023 | Titel geändert | 51/2022 |
+| § 10 Abs. 1 | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 10 Abs. 2 | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+| Titel 5. | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+| § 14 | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+| § 15 | 27.06.2022 | 01.01.2023 | Titel geändert | 51/2022 |
+| § 15 Abs. 1 | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
