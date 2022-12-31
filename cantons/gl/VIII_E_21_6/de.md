@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/6"
 title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/6/versions/1795/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/6/versions/2383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6856"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII E/21/6
 
 Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung \*
 
-Vom 07.05.2002 (Stand 01.07.2015)
+Vom 07.05.2002 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten-, Alters- und Pflege- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt. \*
+<sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt. \*
 
 ###### Art. 2 \* …
 
@@ -41,7 +41,7 @@ verordnet:
 
 ###### Art. 4 Rechenschaftsbericht
 
-<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahrs den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen. \*
+<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich bis Ende April des Folgejahres den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen. \*
 
 ###### Art. 5 Gesuch um Erteilung einer Bewilligung
 
@@ -82,9 +82,11 @@ verordnet:
 
 ###### Art. 8a \* Haftungsbegehren gegen privatrechtliche Organisationen
 
-<sup>1</sup> Haftungsbegehren gegen Organisationen des Privatrechts, die mit stationärer Betagten- oder Behindertenhilfe beauftragt sind, werden beim Departement geltend gemacht. Dieses entscheidet durch Verfügung.
+<sup>1</sup> Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes[^2] gegen öffentlich beauftragte Organisationen des Privatrechts erfolgt bei dessen leitendem Organ. \*
 
-<sup>2</sup> Den privatrechtlichen Organisationen steht das Beschwerderecht an das Verwaltungsgericht zu.
+<sup>1a</sup> Das leitende Organ entscheidet binnen sechs Monaten durch Verfügung über die Begehren der geschädigten Person. Diese Frist kann im Einverständnis mit der geschädigten Person verlängert werden. \*
+
+<sup>2</sup> Die geschädigte Person kann innert 30 Tagen beim Departement Beschwerde führen, namentlich wenn das leitende Organ seinen Anspruch ganz oder teilweise bestritten oder nicht innert Frist entschieden hat. \*
 
 ###### Art. 9 Übergangsbestimmungen
 
@@ -127,6 +129,11 @@ SBE VIII/5 263
 | 02.07.2015 | 01.07.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 31 |
 | 02.07.2015 | 01.07.2015 | Titel 2. | eingefügt | SBE 2015 31 |
 | 02.07.2015 | 01.07.2015 | Art. 8a | eingefügt | SBE 2015 31 |
+| 29.11.2022 | 01.01.2023 | Art. 1 Abs. 2 | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 4 Abs. 1 | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 8a Abs. 1 | geändert | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 8a Abs. 1a | eingefügt | SBE 2022 55 |
+| 29.11.2022 | 01.01.2023 | Art. 8a Abs. 2 | geändert | SBE 2022 55 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -141,11 +148,13 @@ SBE VIII/5 263
 | Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 31 |
 | Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 2 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 3 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
 | Art. 3 Abs. 3 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
 | Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 4 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
+| Art. 4 Abs. 1 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. 5 Abs. 2, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, c. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
@@ -157,7 +166,11 @@ SBE VIII/5 263
 | Titel 2. | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 31 |
 | Art. 8 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 8a | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 31 |
+| Art. 8a Abs. 1 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. 8a Abs. 1a | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
+| Art. 8a Abs. 2 | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS VIII E/21/3
+[^2]: GS II F/2
