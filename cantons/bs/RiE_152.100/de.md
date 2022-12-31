@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/5326/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/5710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen
 
-Vom 24. Oktober 2002 (Stand 1. Oktober 2021)
+Vom 24. Oktober 2002 (Stand 1. Januar 2023)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -25,10 +25,10 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Der Einwohnerrat tagt in der Regel einmal im Monat. Das Ratsbüro setzt im Einvernehmen mit dem Gemeinderat im Oktober die Sitzungsdaten für das folgende Jahr fest.
 
-<sup>2</sup> Ausserordentliche Sitzungen werden einberufen[^2]
+<sup>2</sup> Ausserordentliche Sitzungen werden einberufen:[^2]
 
-- a) auf Beschluss des Rats, des Ratsbüros oder der Präsidentin oder des Präsidenten
-- b) auf Beschluss des Gemeinderats
+- a) auf Beschluss des Rats, des Ratsbüros oder der Präsidentin oder des Präsidenten;
+- b) auf Beschluss des Gemeinderats;
 - c) wenn dies mindestens zehn Ratsmitglieder unter Angabe des Verhandlungsgegenstandes schriftlich verlangen.
 
 ###### § 2 Einberufung
@@ -57,6 +57,8 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>2</sup> Mitglieder des Einwohnerrats verlassen vor der Beschlussfassung den Saal, wenn sie am behandelten Geschäft ein unmittelbares persönliches Interesse haben oder wenn das Geschäft die unmittelbaren persönlichen Interessen von natürlichen oder juristischen Personen betrifft, die sie gesetzlich, statutarisch oder vertraglich vertreten. Sie können in solchen Angelegenheiten auch keine parlamentarischen Vorstösse unternehmen.
 
+<sup>2<sup>bis</sup></sup> In den Kommissionen gilt die Ausstandspflicht für die Vorbereitung, Beratung und Beschlussfassung. \*
+
 <sup>3</sup> Differenzen bereinigt der Rat auf Antrag der Präsidentin oder des Präsidenten ohne Diskussion.
 
 ###### § 6 Parlamentarische Immunität
@@ -73,7 +75,14 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 9 Entschädigung
 
-<sup>1</sup> Für die Teilnahme an den Sitzungen des Einwohnerrats oder einer seiner Kommissionen wird ein Sitzungsgeld ausgerichtet, dessen Höhe durch den Rat mit dem entsprechenden Leistungsauftrag festgesetzt wird. Einzelheiten regelt das Ratsbüro.
+<sup>1</sup> Die Mitglieder des Einwohnerrats erhalten für jede Sitzung im Plenum oder in Kommissionen folgendes Sitzungsgeld: \*
+
+- a) \* Präsidentin oder Präsident: CHF 275;
+- b) \* übrige Mitglieder des Einwohnerrats: CHF 135.
+
+<sup>1<sup>bis</sup></sup> Die Ansätze gelten für eine Sitzungsdauer von bis zu drei Stunden. Jede weitere angebrochene Stunde wird mit CHF 50 entschädigt. \*
+
+<sup>1<sup>ter</sup></sup> Die Mitglieder des Einwohnerrats erhalten überdies pro Amtsjahr einen Grundbetrag von CHF 1'000 als Spesenpauschale. Für das Präsidium des Einwohnerrats beträgt der Grundbetrag CHF 2'000. Die Auszahlungen erfolgen halbjährlich. Die obligatorischen Sozialversicherungsleistungen werden von der Gemeinde übernommen. \*
 
 <sup>2</sup> Ratsmitglieder, denen durch die Teilnahme an Sitzungen ein Erwerbsausfall oder sonstige ausserordentliche Auslagen entstehen, können einen angemessenen Ausgleich beanspruchen. Über derartige Anträge entscheidet das Ratsbüro.
 
@@ -101,13 +110,14 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 13 Aufgaben des Präsidiums
 
-<sup>1</sup> Die Präsidentin oder der Präsident des Einwohnerrats
+<sup>1</sup> Die Präsidentin oder der Präsident des Einwohnerrats:
 
-- a) beruft die Ratssitzungen ein und leitet sie
-- b) sorgt für die Einhaltung der Geschäftsordnung und für einen störungsfreien Ablauf der Sitzung
-- c) vertritt den Einwohnerrat nach aussen, empfängt alle an diesen gerichteten Eingaben und gibt dem Rat davon Kenntnis
-- d) vertritt den Einwohnerrat gegenüber dem Gemeinderat
-- e) überwacht die Arbeiten der Kommissionen.
+- a) beruft die Ratssitzungen ein und leitet sie;
+- b) sorgt für die Einhaltung der Geschäftsordnung und für einen störungsfreien Ablauf der Sitzung;
+- c) vertritt den Einwohnerrat nach aussen, empfängt alle an diesen gerichteten Eingaben und gibt dem Rat davon Kenntnis;
+- d) vertritt den Einwohnerrat gegenüber dem Gemeinderat;
+- e) \* überwacht die Arbeiten der Kommissionen;
+- f) \* unterzeichnet zusammen mit der Ratsekretärin oder dem Ratsekretär für den Einwohnerrat.
 
 <sup>2</sup> Das Ratsbüro kann der Präsidentin oder dem Präsidenten weitere Aufgaben übertragen.
 
@@ -123,9 +133,9 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>2</sup> Dem Ratsdienst obliegen insbesondere folgende Aufgaben: \*
 
-- a) Organisation und Protokollierung der Sitzungen des Rats und seiner Kommissionen
-- b) \* Beratung der Präsidentin oder des Präsidenten, der Kommissionen und der Ratsmitglieder in rechtlichen und organisatorischen Fragen
-- c) Beschaffung und Archivierung von Unterlagen
+- a) Organisation und Protokollierung der Sitzungen des Rats und seiner Kommissionen;
+- b) \* Beratung der Präsidentin oder des Präsidenten, der Kommissionen und der Ratsmitglieder in rechtlichen und organisatorischen Fragen;
+- c) Beschaffung und Archivierung von Unterlagen;
 - d) \* Erledigung der administrativen Aufgaben.
 
 <sup>3</sup> Der Generalsekretärin oder dem Generalsekretär obliegt in der Regel die Protokollführung an den Sitzungen des Einwohnerrats und des Ratsbüros. \*
@@ -134,11 +144,11 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Die Verhandlungen des Einwohnerrats werden auf Tonträger aufgezeichnet. Zudem wird ein schriftliches Beschlussprotokoll erstellt.
 
-<sup>2</sup> Das Beschlussprotokoll enthält
+<sup>2</sup> Das Beschlussprotokoll enthält:
 
-- a) die Traktandenliste
-- b) die Namen der Anwesenden
-- c) Gegenstand und Ergebnisse von Abstimmungen über Sachanträge
+- a) die Traktandenliste;
+- b) die Namen der Anwesenden;
+- c) Gegenstand und Ergebnisse von Abstimmungen über Sachanträge;
 - d) Ergebnisse von Wahlen.
 
 <sup>3</sup> Das Beschlussprotokoll wird auf der Website der Gemeinde veröffentlicht.
@@ -157,13 +167,13 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 18 Beratung
 
-<sup>1</sup> Das Ratsbüro entscheidet, ob Vorlagen und Berichte des Gemeinderats zuerst im Plenum behandelt oder durch eine oder gegebenenfalls mehrere Kommissionen vorberaten werden. In der Regel werden diese Geschäfte durch die zuständige Sachkommission oder, falls das Geschäft in deren Zuständigkeitsbereich fällt, durch die Geschäftsprüfungskommission oder die Finanzkoordinationskommission vorberaten. \*
+<sup>1</sup> Das Ratsbüro entscheidet, ob Vorlagen und Berichte des Gemeinderats zuerst im Plenum behandelt oder durch eine oder gegebenenfalls mehrere Kommissionen vorberaten werden. In der Regel werden diese Geschäfte durch die zuständige Sachkommission oder, falls das Geschäft in deren Zuständigkeitsbereich fällt, durch die Geschäftsprüfungskommission oder die Finanzkommission vorberaten. \*
 
 <sup>2</sup> Für die Behandlung von Volksinitiativen gelten die §§ 37 bis 41 der Ordnung der politischen Rechte.
 
 <sup>3</sup> Die Präsidentin oder der Präsident überweist eine Volksanregung oder eine an den Einwohnerrat gerichtete Petition direkt an die Kommission für Volksanregungen und Petitionen.
 
-<sup>4</sup> Für die Behandlung von Volksanregungen im Einwohnerrat gelten sinngemäss die Bestimmungen über die Motion (§ 36).
+<sup>4</sup> Für die Behandlung von Volksanregungen im Plenum gelten sinngemäss die Bestimmungen über die Motion (§ 36). \*
 
 ###### § 19 \* Berichterstattung
 
@@ -220,9 +230,9 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 24 Präsenzkontrolle, Stimmenzählende, Traktandenliste
 
-<sup>1</sup> Die Ratssekretärin oder der Ratssekretär stellt zu Beginn der Sitzung die Präsenz der Ratsmitglieder fest und gibt Entschuldigungen bekannt. \*
+<sup>1</sup> Die Präsidentin oder der Präsident stellt zu Beginn der Sitzung die Präsenz der Ratsmitglieder fest und gibt Entschuldigungen bekannt. \*
 
-<sup>2</sup> Die Präsidentin oder der Präsident bezeichnet bei Bedarf zwei Mitglieder als Stimmenzählende. Diese stehen unter der Aufsicht eines Mitglieds des Ratsbüros. Für Wahlen kann die Präsidentin oder der Präsident weitere Stimmenzählende bezeichnen. \*
+<sup>2</sup> Die Präsidentin oder der Präsident bezeichnet bei Bedarf zwei Mitglieder als Stimmenzählende. Diese stehen unter der Aufsicht der Statthalterin oder des Statthalters. Für Wahlen kann die Präsidentin oder der Präsident weitere Stimmenzählende bezeichnen. \*
 
 <sup>3</sup> Der Einwohnerrat bereinigt sodann die Traktandenliste.
 
@@ -230,7 +240,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Bei der Behandlung einer Vorlage wird zuerst darüber beraten, ob auf sie einzutreten sei. Nichteintreten bedeutet Ablehnung.
 
-<sup>2</sup> Nichteintreten ist ausgeschlossen bei der Behandlung von Volksinitiativen, Volksanregungen und Petitionen sowie von Leistungsaufträgen, Budget, Rechnung, Geschäftsbericht des Gemeinderats und periodischen Leistungs- und Rechenschaftsberichten in den einzelnen Politikbereichen.
+<sup>2</sup> Nichteintreten ist ausgeschlossen bei der Behandlung von Volksinitiativen, Volksanregungen und Petitionen sowie der Budgetkredite und des Jahresberichts. \*
 
 <sup>3</sup> Jede Fraktion kann sich in der Eintretensdebatte mindestens einmal äussern.
 
@@ -244,7 +254,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 27 \* Zweite Lesung
 
-<sup>1</sup> Bei der Beratung einer Ordnung oder eines Leistungsauftrags wird frühestens in der folgenden Sitzung eine zweite Lesung durchgeführt, sofern nicht zwei Drittel der im Saal anwesenden Mitglieder einem Antrag auf Verzicht auf zweite Lesung zustimmen.
+<sup>1</sup> Bei der Beratung einer Ordnung wird frühestens in der folgenden Sitzung eine zweite Lesung durchgeführt, sofern nicht zwei Drittel der im Saal anwesenden Mitglieder einem Antrag auf Verzicht auf zweite Lesung zustimmen. \*
 
 ###### § 28 Schlussabstimmung, Referendum
 
@@ -322,11 +332,11 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>3</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann eine Motion auch als Anzug überweisen. Wenn weder aus dem Rat noch seitens des Gemeinderats dagegen opponiert wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht mehr zurückgezogen werden. \*
 
-<sup>4</sup> Der Gemeinderat unterbreitet eine entsprechende Vorlage innert 12 Monaten. Diese Frist kann aufgrund eines Zwischenberichts um ein Jahr verlängert werden. \*
+<sup>4</sup> Der Gemeinderat unterbreitet eine entsprechende Vorlage innert 12 Monaten. Diese Frist kann aufgrund eines Zwischenberichts einmalig um ein Jahr verlängert werden. \*
 
 <sup>5</sup> Tritt der Einwohnerrat auf die Vorlage ein, gilt die Motion als erfüllt und sie wird abgeschrieben.
 
-<sup>6</sup> Der Gemeinderat berichtet jedes Jahr mit dem Geschäftsbericht über nicht erledigte Motionen.
+<sup>6</sup> Der Gemeinderat berichtet jedes Jahr mit dem Jahresbericht über nicht erledigte Motionen. \*
 
 ###### § 37 Anzug
 
@@ -342,24 +352,24 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>6</sup> Ein Anzug wird durch Abschreibungsbeschluss erledigt. Lehnt der Rat einen entsprechenden Antrag ab, so ist innert Jahresfrist ein neuer Bericht mit Antrag vorzulegen.
 
-<sup>7</sup> Der Gemeinderat und die Kommissionen berichten jedes Jahr über nicht erledigte Anzüge.
+<sup>7</sup> Der Gemeinderat und die Kommissionen berichten jedes Jahr mit dem Jahresbericht über nicht erledigte Anzüge. \*
 
 ###### § 38 Planungsauftrag \*
 
-<sup>1</sup> Mit einem Planungsauftrag nimmt der Einwohnerrat Einfluss auf die beabsichtigte Wirkung und die wirkungsorientierte Aufgabenerfüllung, namentlich auf den Politikplan, auf die Leistungsaufträge, auf die Globalkredite sowie auf Menge und Qualität der Leistungen. \*
+<sup>1</sup> Mit einem Planungsauftrag nimmt der Einwohnerrat Einfluss auf die mittelfristige Planung im Aufgaben- und Finanzplan. \*
 
-<sup>2</sup> Der Planungsauftrag verpflichtet den Gemeinderat, entweder \*
+<sup>2</sup> Ein Planungsauftrag muss schriftlich und durch mindestens ein Mitglied des Einwohnerrats oder durch eine Kommission unterzeichnet spätestens am zwanzigsten Tag vor der nächsten Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Er wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. Planungsaufträge, welche bis zum 31. Januar um 12 Uhr beim Ratsdienst eingetroffen sind, werden für die Märzsitzung des Einwohnerrats traktandiert. \*
 
-- a) \* dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, welches in die Zuständigkeit des Einwohnerrats fällt, oder
-- b) \* zu prüfen und zu berichten, ob eine Massnahme im Zuständigkeitsbereich des Gemeinderats zu treffen sei.
+- a) \* …
+- b) \* …
 
-<sup>3</sup> Ein Planungsauftrag muss schriftlich und durch mindestens ein Mitglied des Einwohnerrats oder durch eine Kommission unterzeichnet spätestens am zwanzigsten Tag vor der nächsten Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Er wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
+<sup>3</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann den Planungsauftrag abändern. \*
 
-<sup>4</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann den Planungsauftrag abändern und, falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem Gemeinderat eine angemessene Frist zur Erledigung setzen. Der Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen. \*
+<sup>4</sup> Damit der Planungsauftrag im nächsten Aufgaben- und Finanzplan berücksichtigt werden kann, muss er spätestens Ende März überwiesen werden. Der Einwohnerrat führt im März zwingend eine Sitzung durch. \*
 
-<sup>5</sup> Der Gemeinderat unterbreitet dem Einwohnerrat innert der gesetzten Frist je nach Inhalt des Planungsauftrags die verlangte Vorlage oder einen Bericht über das Ergebnis seiner Prüfung, in dem er gegebenenfalls auch darlegt, aus welchen Gründen er dem Begehren nicht folgen will. Die Frist für die Erfüllung des Planungsauftrags kann aufgrund eines Zwischenberichts verlängert werden. \*
+<sup>5</sup> Der Planungsauftrag verpflichtet den Gemeinderat, die Planung im Aufgaben- und Finanzplan anzupassen und darin Bericht zu erstatten, wie der Planungsauftrag umgesetzt wurde. \*
 
-<sup>6</sup> Der Planungsauftrag gilt als erledigt, wenn der Gemeinderat dem Einwohnerrat die Vorlage unterbreitet oder über das Ergebnis seiner Prüfung berichtet. Der Einwohnerrat entscheidet, ob er den Planungsauftrag abschreiben oder stehen lassen will. \*
+<sup>6</sup> Der Einwohnerrat entscheidet, ob er den Planungsauftrag abschreiben oder stehen lassen will. \*
 
 ###### § 39 \* Interpellation
 
@@ -399,15 +409,15 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 43 Geschäftsprüfungskommission
 
-<sup>1</sup> Die Geschäftsprüfungskommission besteht aus sieben Mitgliedern. Sie wählt für zwei Amtsjahre ihre Präsidentin oder ihren Präsidenten und ihre Vizepräsidentin oder ihren Vizepräsidenten. Eine unmittelbare Wiederwahl in dasselbe Amt ist nicht möglich.
+<sup>1</sup> Die Geschäftsprüfungskommission besteht aus mindestens sieben Mitgliedern. \*
 
 <sup>2</sup> Die Geschäftsprüfungskommission unterstützt den Einwohnerrat in der Oberaufsicht über die gesamte Gemeindeverwaltung.
 
-<sup>3</sup> Sie prüft die Tätigkeit von Gemeinderat und Verwaltung im Allgemeinen und würdigt zuhanden des Einwohnerrats das Ergebnis der Rechnungsprüfung und den Geschäftsbericht. Sie überwacht insbesondere
+<sup>3</sup> Sie prüft die Tätigkeit von Gemeinderat und Verwaltung im Allgemeinen und hat insbesondere folgende Aufgaben: \*
 
-- a) die richtige Anwendung der gesetzlichen Vorschriften;
-- b) die allgemeine Handhabung der Leistungs- und Kostenerfassung und des Berichtswesens;
-- c) den ordnungsgemässen Vollzug der Beschlüsse des Einwohnerrats.
+- a) \* sie überwacht die richtige Anwendung der gesetzlichen Vorschriften sowie den ordnungsgemässen Vollzug der Beschlüsse des Einwohnerrats und führt zu diesem Zweck Erhebungen durch;
+- b) \* sie prüft den Jahresbericht aus Sicht der Geschäftstätigkeit und auf die Übereinstimmung mit den Strategien und Zielsetzungen.
+- c) \* …
 
 <sup>4</sup> Der Geschäftsprüfungskommission steht das Recht auf Akteneinsicht zu, soweit diese zur Erfüllung ihrer Aufgabe notwendig ist. Sie trifft Vorkehrungen zum Geheimnisschutz. \*
 
@@ -415,11 +425,27 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>6</sup> Die Geschäftsprüfungskommission erstattet mindestens einmal pro Jahr Bericht über ihre Feststellungen und stellt Antrag. \*
 
-###### § 43a \* Finanzkoordinationskommission
+###### § 43a \* Finanzkommission \*
 
-<sup>1</sup> Die Finanzkoordinationskommission besteht aus der Statthalterin oder dem Statthalter des Einwohnerrats als Vorsitz sowie den Präsidentinnen oder Präsidenten der Geschäftsprüfungskommission und der Sachkommissionen. Die Kommissionspräsidien können sich durch die Vizepräsidentinnen oder Vizepräsidenten vertreten lassen.
+<sup>1</sup> Die Finanzkommission besteht in der Regel aus sieben bis elf Mitgliedern. Bei der Zusammensetzung der Kommission berücksichtigt der Einwohnerrat die Stärke der Fraktionen. \*
 
-<sup>2</sup> Die Finanzkoordinationskommission berät zuhanden des Einwohnerrats das jährliche Produktsummenbudget und den Steuerfuss sowie weitere finanzpolitische Fragen.
+<sup>2</sup> Der Finanzkommission obliegt die Aufsicht über den Finanzhaushalt der Gemeinde. Sie hat insbesondere folgende Aufgaben: \*
+
+- a) \* Prüfung, Berichterstattung und Antragsstellung an den Einwohnerrat:
+  -  zum Aufgaben- und Finanzplan, Budget und Jahresbericht aus finanzieller Sicht,
+  -  zu den finanziell orientierten Entwicklungszielen,
+  -  zu weiteren Geschäften und Berichten, soweit aus übergeordneter finanzpolitischer Sicht ein Bedarf besteht;
+- b) \* Diskussion der Finanzstrategie und der Planungsrichtlinien und Unterbreitung von Empfehlungen an den Gemeinderat.
+
+###### § 43b \* Präsidien der Geschäftsprüfungskommission und der Finanzkommission
+
+<sup>1</sup> Der Einwohnerrat bestimmt die Präsidien der Geschäftsprüfungskommission und der Finanzkommission.
+
+<sup>2</sup> Die Präsidien der Geschäftsprüfungskommission und der Finanzkommission dürfen nicht der gleichen Fraktion angehören.
+
+###### § 43c \* Aufgaben- und Finanzplan sowie Jahresbericht
+
+<sup>1</sup> Der Aufgaben- und Finanzplan muss spätestens am 1. Oktober im Besitz der Präsidien der Finanzkommission und der Geschäftsprüfungskommission sein; der Jahresbericht spätestens am 30. April.
 
 ###### § 44 Wahlprüfungskommission
 
@@ -435,23 +461,29 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 46 Allgemeines
 
-<sup>1</sup> Der Einwohnerrat bestellt für die Behandlung und Vorberatung von Geschäften der verschiedenen Politikbereiche Sachkommissionen.
+<sup>1</sup> Der Einwohnerrat bestellt Sachkommissionen für die Behandlung und Vorberatung von Geschäften aus bestimmten Sachbereichen. \*
 
-<sup>2</sup> Er bestimmt in seiner konstituierenden Sitzung Anzahl und Grösse der Kommissionen und weist jeder Sachkommission einen oder mehrere Politikbereiche zu. Die Kommissionen sollen in der Regel nicht weniger als fünf und nicht mehr als neun Mitglieder aufweisen. Der Einwohnerrat kann die Zuweisung der Politikbereiche im Verlauf einer Amtsdauer verändern. \*
+<sup>2</sup> Er bestimmt in seiner konstituierenden Sitzung Anzahl, Grösse und Sachbereiche der Kommissionen. Sie bestehen in der Regel aus fünf bis neun Mitgliedern. \*
 
 <sup>3</sup> Die Sachkommissionen pflegen den Kontakt zum Gemeinderat und zur Gemeindeverwaltung. Sie laden in der Regel eine Vertretung des Gemeinderats und der Verwaltung zu ihren Sitzungen ein.
 
 <sup>4</sup> Sie koordinieren ihre Tätigkeit, soweit ein Geschäft den Zuständigkeitsbereich von mehr als einer Kommission berührt. Das Ratsbüro bestimmt in diesen Fällen die federführende Kommission.
 
-###### § 47 Zuständigkeiten
+###### § 47 Aufgaben \*
 
-<sup>1</sup> Die Sachkommissionen behandeln zu Handen des Einwohnerrats alle Fragen aus den ihnen zugewiesenen Politikbereichen, soweit diese in die Zuständigkeit des Einwohnerrats fallen.
+<sup>1</sup> Die Sachkommissionen haben in ihren Sachbereichen insbesondere folgende Aufgaben: \*
 
-<sup>2</sup> Zu ihren Aufgaben gehören insbesondere
+- a) \* sie beraten die ihnen überwiesenen Geschäfte und stellen dem Einwohnerrat dazu Antrag;
+- b) \* sie diskutieren die Entwürfe der Sachstrategien und können dem Gemeinderat dazu Empfehlungen unterbreiten;
+- c) \* sie beraten die Entwicklungsziele, die inhaltlichen und finanziellen Planungen sowie die Budgetkredite im Aufgaben- und Finanzplan und können dem Einwohnerrat dazu Antrag stellen;
+- d) \* sie können zum Jahresbericht, soweit er den Stand der Zielerreichung betrifft, einen Bericht verfassen;
+- e) \* sie können parlamentarische Vorstösse einreichen.
 
-- a) die Vorberatung der Leistungsaufträge zu Handen des Rats
-- b) die Antragstellung betreffend Erlass und Änderung von Leistungsaufträgen
-- c) die Vorberatung der Verpflichtungskredite
+<sup>2</sup> Zu ihren Aufgaben gehören insbesondere:
+
+- a) die Vorberatung der Leistungsaufträge zu Handen des Rats;
+- b) die Antragstellung betreffend Erlass und Änderung von Leistungsaufträgen;
+- c) die Vorberatung der Verpflichtungskredite;
 - d) die Wirkungskontrolle anhand der periodischen Leistungsberichte.
 
 <sup>3</sup> Die Sachkommissionen können innerhalb ihres Aufgabenbereichs von sich aus Themen aufgreifen und parlamentarische Vorstösse einreichen. \*
@@ -494,15 +526,15 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Der Einwohnerrat wählt in der konstituierenden Sitzung auf die gesamte Amtsdauer von vier Jahren die Mitglieder der ständigen Kommissionen sowie allfällige Delegierte in andere Gremien. \*
 
-<sup>2</sup> Die Zusammensetzung der Finanzkoordinationskommission richtet sich nach § 43a. \*
+<sup>2</sup> Die Zusammensetzung der Finanzkommission richtet sich nach § 43a. \*
 
 <sup>3</sup> Bei der Zusammensetzung der Kommissionen berücksichtigt der Einwohnerrat, soweit nicht besondere Gründe vorliegen, die Stärke der Fraktionen. \*
 
-<sup>4</sup> Falls ein Mitglied einer Sachkommission, der Wahlprüfungskommission, der Kommission für Volksanregungen und Petitionen oder einer Spezialkommission aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen, kann die Fraktion eine Stellvertretung bezeichnen. Die Dauer der Abwesenheit und die Stellvertretung sind dem Einwohnerrat schriftlich mitzuteilen. Die Regelung gilt ab diesem Datum. Dauert die Stellvertretung länger als sechs Monate, so muss der Einwohnerrat die Stellvertretung genehmigen. \*
+<sup>4</sup> Falls ein Mitglied der Finanzkommission, einer Sachkommission, der Wahlprüfungskommission, der Kommission für Volksanregungen und Petitionen oder einer Spezialkommission aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen, kann die Fraktion eine Stellvertretung bezeichnen. Die Dauer der Abwesenheit und die Stellvertretung sind dem Einwohnerrat schriftlich mitzuteilen. Die Regelung gilt ab diesem Datum. Dauert die Stellvertretung länger als sechs Monate, so muss der Einwohnerrat die Stellvertretung genehmigen. \*
 
 ###### § 51 Konstituierung und Beschlussfähigkeit
 
-<sup>1</sup> Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt ein Mitglied des Ratsdienstes den Vorsitz. \*
+<sup>1</sup> Die Wahl der Präsidien der Geschäftsprüfungskommission und der Finanzkommission richtet sich nach § 43b. Ansonsten konstituieren sich die Kommissionen selbst. Bis zur Wahl des Präsidiums führt ein Mitglied des Ratsdienstes den Vorsitz. \*
 
 <sup>2</sup> Die Kommissionen sind beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist. Die Präsidentin oder der Präsident stimmt mit und fällt bei Stimmengleichheit den Stichentscheid.
 
@@ -561,6 +593,14 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 ###### § 58
 
 <sup>1</sup> In Verfahrensfragen kann der Einwohnerrat befristet von dieser Geschäftsordnung abweichen, sofern zwei Drittel der anwesenden Mitglieder zustimmen.
+
+###### § 58a \* Übergangsbestimmungen zur Änderung vom 15. Dezember 2021
+
+<sup>1</sup> Die bisherigen Regelungen über die Aufgaben des Einwohnerrats und seiner Kommissionen im Zusammenhang mit den Leistungsaufträge mit Globalkrediten und den Verpflichtungskrediten gelten weiterhin im ersten Jahr des Inkrafttretens der Änderung.
+
+<sup>2</sup> Die bisherigen Regelungen über die Aufgaben des Einwohnerrats und seiner Kommissionen beim Geschäftsbericht gelten weiterhin in den ersten beiden Jahren des Inkrafttretens.
+
+<sup>3</sup> Die Aufgaben der Kommissionen werden von den nach dem neuen Recht gebildeten Kommissionen wahrgenommen. Die Aufgaben der Finanzkoordinationskommission übernimmt die Finanzkommission.
 
 ###### § 59
 
@@ -649,6 +689,56 @@ KB 20.11.2002
 | 25.04.2018 | 14.06.2018 | § 54 Abs. 3 | geändert | KB 05.05.2018 |
 | 25.04.2018 | 14.06.2018 | § 55 Abs. 1 | geändert | KB 05.05.2018 |
 | 28.04.2021 | 01.10.2021 | § 11 Abs. 1 | geändert | KB 05.05.2021 |
+| 15.12.2021 | 01.01.2023 | § 5 Abs. 2<sup>bis</sup> | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 9 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 9 Abs. 1, lit. a) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 9 Abs. 1, lit. b) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 9 Abs. 1<sup>bis</sup> | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 9 Abs. 1<sup>ter</sup> | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 13 Abs. 1, lit. e) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 13 Abs. 1, lit. f) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 18 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 18 Abs. 4 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 24 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 24 Abs. 2 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 25 Abs. 2 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 27 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 Abs. 4 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 Abs. 6 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 37 Abs. 7 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 2 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 2, lit. a) | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 2, lit. b) | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 3 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 4 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 5 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 Abs. 6 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43 Abs. 3 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43 Abs. 3, lit. a) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43 Abs. 3, lit. b) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43 Abs. 3, lit. c) | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43a | Titel geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43a Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43a Abs. 2 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43a Abs. 2, lit. a) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43a Abs. 2, lit. b) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43b | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 43c | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 46 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 46 Abs. 2 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 | Titel geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 Abs. 1, lit. a) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 Abs. 1, lit. b) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 Abs. 1, lit. c) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 Abs. 1, lit. d) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 47 Abs. 1, lit. e) | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 50 Abs. 2 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 50 Abs. 4 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 51 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 58a | eingefügt | KB 18.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -660,8 +750,16 @@ KB 20.11.2002
 | § 3 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 4 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 5 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 5 Abs. 2<sup>bis</sup> | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 9 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 9 Abs. 1, lit. a) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 9 Abs. 1, lit. b) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 9 Abs. 1<sup>bis</sup> | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 9 Abs. 1<sup>ter</sup> | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 9 Abs. 3 | 27.08.2014 | 03.10.2014 | eingefügt | - |
 | § 11 Abs. 1 | 28.04.2021 | 01.10.2021 | geändert | KB 05.05.2021 |
+| § 13 Abs. 1, lit. e) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 13 Abs. 1, lit. f) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 14 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 15 | 25.04.2018 | 14.06.2018 | Titel geändert | KB 05.05.2018 |
 | § 15 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
@@ -671,12 +769,18 @@ KB 20.11.2002
 | § 15 Abs. 3 | 25.04.2018 | 14.06.2018 | eingefügt | KB 05.05.2018 |
 | § 16 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 18 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 18 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 18 Abs. 4 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 19 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 20 Abs. 2 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 21 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 24 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 24 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 24 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 24 Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 25 Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 27 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 27 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 31 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 31 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 32 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
@@ -684,38 +788,73 @@ KB 20.11.2002
 | § 36 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 36 Abs. 3 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 36 Abs. 4 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 36 Abs. 4 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 36 Abs. 6 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 37 Abs. 3 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 37 Abs. 7 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 38 | 28.01.2015 | 09.03.2015 | Titel geändert | KB 07.02.2015 |
 | § 38 Abs. 1 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 38 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 38 Abs. 2, lit. a) | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
+| § 38 Abs. 2, lit. a) | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
 | § 38 Abs. 2, lit. b) | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
+| § 38 Abs. 2, lit. b) | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
 | § 38 Abs. 3 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 38 Abs. 3 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 38 Abs. 3 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 38 Abs. 4 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 4 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 38 Abs. 5 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 5 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 38 Abs. 6 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 6 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 39 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 39 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 39 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 40 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 41 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 42 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 43 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43 Abs. 3 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43 Abs. 3, lit. a) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43 Abs. 3, lit. b) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43 Abs. 3, lit. c) | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
 | § 43 Abs. 4 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 43 Abs. 5 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 43 Abs. 6 | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 43a | 28.04.2010 | 07.06.2010 | eingefügt | - |
+| § 43a | 15.12.2021 | 01.01.2023 | Titel geändert | KB 18.12.2021 |
+| § 43a Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43a Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43a Abs. 2, lit. a) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 43a Abs. 2, lit. b) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 43b | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 43c | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 45 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 46 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 46 Abs. 2 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 46 Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 47 | 15.12.2021 | 01.01.2023 | Titel geändert | KB 18.12.2021 |
+| § 47 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 47 Abs. 1, lit. a) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 47 Abs. 1, lit. b) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 47 Abs. 1, lit. c) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 47 Abs. 1, lit. d) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 47 Abs. 1, lit. e) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 47 Abs. 3 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 48 Abs. 3 | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 49a | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 50 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 50 Abs. 2 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 50 Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 50 Abs. 3 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 50 Abs. 4 | 25.09.2013 | 01.05.2014 | eingefügt | - |
+| § 50 Abs. 4 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 51 Abs. 1 | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 51 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 51 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 52 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 52 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 53 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
@@ -729,6 +868,7 @@ KB 20.11.2002
 | § 55 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 56 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 57 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 58a | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 
 [^1]: RiE 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
