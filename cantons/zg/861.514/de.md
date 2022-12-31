@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.514"
 title: "Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/2200/show_as_json"
+version: "2023-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/2402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21289"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung
 
-Vom 2. Februar 2011 (Stand 1. Januar 2021)
+Vom 2. Februar 2011 (Stand 1. Januar 2023)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -31,11 +31,11 @@ verfügt:
 - d) \* Minderjährigen nach Abschluss der Schulberechtigung und Erwachsenen ohne Anspruch auf Ergänzungsleistungen mit Aufenthalt in einer stationären Einrichtung in Form von Pauschalbeträgen.
 - e) \* …
 
-<sup>2</sup> Für die Arbeit in Werkstätten (sog. Tagesstruktur mit Lohn) sowie bei einer von zu Hause aus besuchten Ausbildung (sog. Attestausbildung bzw. -lehre) wird keine Eigenleistung erhoben. \*
+<sup>2</sup> Für die Arbeit in Werkstätten (sog. Tagesstruktur mit Lohn) sowie für den Besuch einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) durch Personen, die nicht in der gleichen Einrichtung wohnen, wird keine Eigenleistung erhoben. \*
 
 <sup>3</sup> Individuelle Nebenkosten, die im Rahmen eines Aufenthalts in einer stationären Einrichtung anfallen, werden der betreuten Person zusätzlich zur Eigenleistung in Rechnung gestellt.
 
-<sup>4</sup> Besteht für eine betreute Person eine Kostenübernahmegarantie (KÜG) sowohl für den Aufenthalt in einer stationären Einrichtung wie auch für den Aufenthalt in einer Tages- oder Beschäftigungsstätte, so werden die jeweiligen Aufenthaltskosten zusammengezählt und die Eigenleistung wird von diesem Gesamtbetrag erhoben. \*
+<sup>4</sup> Bei einem Aufenthalt in einer stationären Einrichtung mit gleichzeitiger Nutzung einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) der gleichen Einrichtung werden die jeweiligen Aufenthaltskosten zusammengezählt und die Eigenleistung wird von diesem Gesamtbetrag erhoben. \*
 
 ###### § 1a \* Geltungsbereich
 
@@ -52,17 +52,13 @@ verfügt:
 
 <sup>3</sup> Der Anspruch auf Hilflosenentschädigung (HE) steht während dem Abwesenheitstag oder den Abwesenheitstagen der betreuten Person zu. Die HE darf nicht von der stationären Einrichtung in Rechnung gestellt werden. \*
 
-###### § 3 Erwachsene mit Aufenthalt in einer Tages- oder Beschäftigungsstätte
-
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) beträgt Fr. 35.– pro Anwesenheitstag. \*
-
-<sup>2</sup> Es wird keine Herabsetzung der Eigenleistung bei Abwesenheit gewährt.
+###### § 3 \* …
 
 ###### § 4 Erwachsene mit Anspruch auf Ergänzungsleistungen mit Aufenthalt in einer stationären Einrichtung \*
 
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer stationären Einrichtung für Personen mit Behinderung (Behindertenwohnheime) beträgt Fr. 186.45 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
+<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer stationären Einrichtung für Personen mit Behinderung (Behindertenwohnheime) beträgt Fr. 191.10 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
 
-<sup>1a</sup> Die Eigenleistung für den Aufenthalt in einer anderen stationären Einrichtung beträgt Fr. 134.30 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
+<sup>1a</sup> Die Eigenleistung für den Aufenthalt in einer anderen stationären Einrichtung beträgt Fr. 137.65 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
 
 <sup>2</sup> Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro Tag.
 
@@ -80,13 +76,11 @@ verfügt:
 
 <sup>2</sup> Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro Tag.
 
-###### § 8 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt rückwirkend am 1. Januar 2011 in Kraft.
+###### § 8 \* …
 
 ###### § 9 \* Übergangsbestimmung
 
-<sup>1</sup> Betreffend die am 1. Januar 2021 gültigen individuellen Kostenübernahmegarantien (KÜG) gelangen die Eigenleistungen und deren Herabsetzungen bei Abwesenheit gemäss diesem Reglement rückwirkend per 1. Januar 2021 zur Anwendung. \*
+<sup>1</sup> Für die vor dem 1. Januar 2023 verfügten individuellen Kostenübernahmegarantien (KÜG), gelangen ab 1. Januar 2023 die Eigenleistungen und deren Herabsetzungen bei Abwesenheiten gemäss dem vorliegenden Reglement zur Anwendung. \*
 
 GS 31, 49
 
@@ -124,6 +118,13 @@ GS 31, 49
 | 21.12.2020 | 01.01.2021 | § 4 Abs. 1 | geändert | GS 2020/097 |
 | 21.12.2020 | 01.01.2021 | § 4 Abs. 1a | eingefügt | GS 2020/097 |
 | 21.12.2020 | 01.01.2021 | § 9 Abs. 1 | geändert | GS 2020/097 |
+| 14.12.2022 | 01.01.2023 | § 1 Abs. 2 | geändert | GS 2022/072 |
+| 14.12.2022 | 01.01.2023 | § 1 Abs. 4 | geändert | GS 2022/072 |
+| 14.12.2022 | 01.01.2023 | § 3 | aufgehoben | GS 2022/072 |
+| 14.12.2022 | 01.01.2023 | § 4 Abs. 1 | geändert | GS 2022/072 |
+| 14.12.2022 | 01.01.2023 | § 4 Abs. 1a | geändert | GS 2022/072 |
+| 14.12.2022 | 01.01.2023 | § 8 | aufgehoben | GS 2022/072 |
+| 14.12.2022 | 01.01.2023 | § 9 Abs. 1 | geändert | GS 2022/072 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -138,27 +139,34 @@ GS 31, 49
 | § 1 Abs. 1, e) | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
 | § 1 Abs. 2 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 1 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
+| § 1 Abs. 2 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
 | § 1 Abs. 4 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
+| § 1 Abs. 4 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
 | § 1a | 19.12.2018 | 01.01.2019 | eingefügt | GS 2019/008 |
 | § 2 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 2 Abs. 3 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
+| § 3 | 14.12.2022 | 01.01.2023 | aufgehoben | GS 2022/072 |
 | § 3 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 4 | 19.12.2018 | 01.01.2019 | Titel geändert | GS 2019/008 |
 | § 4 Abs. 1 | 19.12.2012 | 01.01.2013 | geändert | GS 2013/002 |
 | § 4 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 4 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 4 Abs. 1 | 21.12.2020 | 01.01.2021 | geändert | GS 2020/097 |
+| § 4 Abs. 1 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
 | § 4 Abs. 1a | 21.12.2020 | 01.01.2021 | eingefügt | GS 2020/097 |
+| § 4 Abs. 1a | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
 | § 5 | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
 | § 6 | 19.12.2012 | 01.01.2013 | Titel geändert | GS 2013/002 |
 | § 6 | 19.12.2018 | 01.01.2019 | Titel geändert | GS 2019/008 |
 | § 6 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 6 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 7 | 19.12.2018 | 01.01.2019 | Titel geändert | GS 2019/008 |
+| § 8 | 14.12.2022 | 01.01.2023 | aufgehoben | GS 2022/072 |
 | § 9 | 19.12.2012 | 01.01.2013 | eingefügt | GS 2013/002 |
 | § 9 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | GS 2015/001 |
 | § 9 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 9 Abs. 1 | 21.12.2020 | 01.01.2021 | geändert | GS 2020/097 |
+| § 9 Abs. 1 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
 
 [^1]: BGS 861.5
 [^2]: BGS 861.512
