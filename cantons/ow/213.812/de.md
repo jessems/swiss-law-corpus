@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2021/2022"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2023/2024"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1467/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1748/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "lexwork"
 ---
 
 213.812
 
-Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2021/2022
+Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2023/2024
 
-vom 03.11.2020 (Stand 01.01.2021)
+vom 31.10.2022 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -39,23 +39,23 @@ beschliesst:
 
 ###### Art. 3 Gültigkeitsdauer
 
-<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2021 bis 31. Dezember 2022.
+<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2023 bis 31. Dezember 2024.
 
 <sup>2</sup> Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen[^4].
 
-OGS 2020, 46
+OGS 2022, 23
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 03.11.2020 | 01.01.2021 | Erlass | Erstfassung | OGS 2020, 46 |
+| 31.10.2022 | 01.01.2023 | Erlass | Erstfassung | OGS 2022, 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 03.11.2020 | 01.01.2021 | Erstfassung | OGS 2020, 46 |
+| Erlass | 31.10.2022 | 01.01.2023 | Erstfassung | OGS 2022, 23 |
 
 [^1]: GDB 213.81
 [^2]: SR 211.412.41
