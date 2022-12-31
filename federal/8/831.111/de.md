@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung <br>über die freiwillige Alters-, Hinterlassenen-<br>und Invalidenversicherung
 
-(VFV)**[^1]**
+(VFV)[^1]
 
-vom 26. Mai 1961 (Stand am 1. Januar 2021)
+vom 26. Mai 1961 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -56,7 +56,7 @@ Die Versicherten sind gehalten, der Auslandsvertretung, der Ausgleichskasse und 
 
 <sup>1</sup> Der freiwilligen Versicherung können die Personen beitreten, welche die Versicherungsvoraussetzungen nach Artikel 2 Absatz 1 AHVG erfüllen, einschliesslich jener, die für einen Teil ihres Einkommens der obligatorischen Versicherung unterstellt sind.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> …[^13]
 
 ###### Art. 8[^14] Fristen und Modalitäten
 
@@ -111,16 +111,16 @@ Die eigenen Beiträge gelten als bezahlt, sofern der Ehegatte Beiträge von mind
 
 ###### Art. 13b[^28] Beitragssatz für die AHV/IV
 
-<sup>1</sup> Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 10,1 Prozent des massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 958 Franken im Jahr entrichten.
+<sup>1</sup> Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 10,1 Prozent des massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 980 Franken im Jahr entrichten.
 
-<sup>2</sup> Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und ihres Renteneinkommens einen Beitrag zwischen 958 und 23 950 Franken im Jahr. Der Beitrag berechnet sich wie folgt:
+<sup>2</sup> Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und ihres Renteneinkommens einen Beitrag zwischen 980 und 24 500 Franken im Jahr. Der Beitrag berechnet sich wie folgt:
 
-| Vermögen bzw. <br>mit 20 multipliziertes jährliches<br>Renteneinkommen Franken |  | Jahresbeitrag (AHV+IV)<br> Franken | Zuschlag für je weitere 50 000 Franken Vermögen bzw. mit 20 multipliziertes jährliches Renteneinkommen Franken |
+| Vermögen bzw. <br>mit 20 multipliziertes jährliches<br>Renteneinkommen<br> Franken |  | Jahresbeitrag (AHV+IV)<br><br> Franken | Zuschlag für jede weitere Stufe von 50 000 Franken Vermögen bzw. mit 20 multipliziertes jährliches Renteneinkommen Franken |
 |---|---|---|---|
-| weniger als | 550 000 | 958 | – |
-|  | 550 000 | 1 010 | 101 |
-|  | 1 750 000 | 3 434 | 151,50 |
-|  | 8 550 000 und mehr | 23 950 | – |
+| bis | 590 000 | 980 | – |
+| ab | 590 000 | 1090.80 | 101 |
+| ab | 1 740 000 | 3413.80 | 151.50 |
+| ab | 8 740 000 | 24 500 | – |
 
 ###### Art. 14[^29] Grundlagen der Beitragsberechnung, Beitragsjahr
 
@@ -158,7 +158,7 @@ Während des Beitragsjahres können die Versicherten periodisch Akontozahlungen 
 
 <sup>3</sup> Ist die Überweisung der Beiträge in die Schweiz nicht möglich, so gelten diese bis zum Zeitpunkt, an dem sie überwiesen werden können, als gestundet. Vorbehalten bleibt die Verrechnung der gestundeten und nicht verjährten Beiträge mit fälligen Renten bei Eintritt des Versicherungsfalles.[^40]
 
-<sup>4</sup> ...[^41]
+<sup>4</sup> …[^41]
 
 ###### Art. 17 Mahnung
 
@@ -196,11 +196,11 @@ Renten und Taggelder an Berechtigte im Ausland werden direkt durch die Ausgleich
 
 <sup>2</sup> Die Bescheinigungen sind in der Regel von den zuständigen Behörden des Wohnsitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der Ausgleichskasse werden sie von der Auslandsvertretung bestätigt.[^51]
 
-# F. ...
+# F. …
 
 ###### Art. 22[^52]
 
-# G. ...
+# G. …
 
 ###### Art. 23–24[^53]
 
@@ -242,7 +242,7 @@ Anhang
 
 Die in den Übergangsbestimmungen der Änderung vom 16. März 2007 genannten Artikel 3, 4, 5, 13 Absatz 1, 16 Absatz 2, 20 Absatz 1 und 21 Absatz 2 mit Stand am 17. Oktober 2006 lauten wie folgt:
 
-Art. 3 Aufgaben der Auslandsvertretungen*[^61]*
+Art. 3 Aufgaben der Auslandsvertretungen[^61]
 
 <sup>1</sup> Die Auslandsvertretungen erfüllen für die in ihrem Konsularbezirk niedergelassenen Personen insbesondere folgende Aufgaben und stehen dafür mit der Ausgleichskasse in unmittelbarem Geschäftsverkehr:[^62]
 
@@ -313,7 +313,7 @@ Art. 21 Abs. 2
 [^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2828).
 [^26]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5633).
 [^27]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5633).
-[^28]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I der V vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4613).
+[^28]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 605).
 [^29]: Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
 [^30]: SR 831.101
 [^31]: Eingefügt durch Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
