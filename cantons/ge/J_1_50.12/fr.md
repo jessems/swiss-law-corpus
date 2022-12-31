@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.12"
 title: "Contrat-type de travail des jeunes gens au pair majeurs"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218673/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 1er janvier 2023
 
 Contrat-type de travail des jeunes
 gens au pair majeurs
@@ -75,7 +75,7 @@ Obligations du travailleur
 
 Art. 5
 Durée du travail (art. 321c CO)
-1 La durée du travail ne doit pas excéder 30 heures par semaine. (3)
+1 La durée du travail ne doit pas excéder 30 heures par semaine.(3)
 2 Le travailleur ne peut pas être astreint à effectuer des heures supplémentaires.
 Art. 6
 
@@ -110,12 +110,12 @@ Salaire mensuel x
 Salaire mensuel x
 12
 13
-3 025,10 fr.
+3 120,00 fr.
 
-2 792,40 fr.
+2 880,00 fr.
 
 Salaire horaire
-23,27 fr.(4)
+24,00 fr.(5)
 
 2 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce
 
@@ -194,9 +194,10 @@ vigueur.
 compensation dans la semaine qui précède ou qui suit le jour férié.
 Art. 18
 Absences justifiées (art. 329 al. 3 CO)
-1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
+1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(5)
 a) 3 jours de congé en cas de mariage du travailleur ou d'enregistrement de partenariat;
-b) 3 jours de congé lors de la naissance d’un enfant;
+b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
+paternité ou adoption au sens de l'alinéa 4 ne sont pas réalisées; (5)
 c) 3 jours de congé en cas de décès du conjoint, du partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
@@ -207,24 +208,24 @@ le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde 
 supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
 vigueur.
-4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
-5 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
-(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
-(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
-maternité et d'adoption, du 21 avril 2005.(4)
+4 Sont réservés les congés payés prévus par le droit fédéral en cas d'adoption, de maternité (art. 329f CO), de
+paternité (art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans
+sa santé (art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas
+de maternité et d'adoption, du 21 avril 2005.(5)
+5 Les absences justifiées qui tombent sur un jour non travaillé ou pendant les vacances sont compensées. (5)
 Art. 19
 Vacances (art. 329a CO)
 1 La durée des vacances annuelles payées obligatoire est de 5 semaines jusqu'à l'âge de 20 ans révolus et de
 4 semaines au-delà.
 2 Pendant les vacances, le travailleur a droit à son salaire en espèces et à une indemnité en compensation du
 salaire en nature, calculée, au minimum, selon les normes AVS en vigueur.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 
 Chapitre V
 
 Fin des rapports de travail
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 
 Art. 20
 Pendant le temps d’essai (art. 335b CO)
@@ -265,8 +266,6 @@ Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante : https://silgeneve.ch/legis
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1er janvier 2013, les montants sont les suivants :
 Par jour
@@ -277,22 +276,25 @@ Par jour
 logement
 Total journalier
 
-3,50 fr.
-10,00 fr.
-8,00 fr.
-11,50 fr.
-33,00 fr.
-
-Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des
-relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/ (suivre le lien « Contrats-types de
-travail »).
-
 RSG
 
 Intitulé
 
 J 1 50.12 CTT des jeunes gens au pair
 majeurs
+a. contrat-type édicté par la Chambre des
+relations collectives de travail
+b. ad 17/2g : le Jeûne genevois est fixé au
+jeudi qui suit le premier dimanche du
+mois de septembre (loi additionnelle à la
+loi du 28.12.1821 sur les jours de fête
+légale et les jours fériés du 10.05.1844)
+
+3,50 fr.
+10,00 fr.
+8,00 fr.
+11,50 fr.
+33,00 fr.
 
 Date
 d'adoption
@@ -307,19 +309,13 @@ vigueur
 Source SILGENEVE PUBLIC, 4
 
 rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
-a. contrat-type édicté par la Chambre des
-relations collectives de travail
-b. ad 17/2g : le Jeûne genevois est fixé au
-jeudi qui suit le premier dimanche du
-mois de septembre (loi additionnelle à la
-loi du 28.12.1821 sur les jours de fête
-légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 12/1
 2. n.t. : intitulé du CTT;
 a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 3. n.t. : 5/1, 12/2, 16/1; a. : 10/3
 4. n. : 9/4, 18/5; n.t. : 9/1, 12
+5. n.t. : 9/1, 18/1 phr. 1, 18/1b, 18/4, 18/5
 
 18.12.2012
 13.05.2016
@@ -329,8 +325,10 @@ a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 
 16.04.2018
 17.12.2021
+15.12.2022
 
 01.07.2018
 01.01.2022
+01.01.2023
 
 Source SILGENEVE PUBLIC, 5
