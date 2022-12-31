@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/699"
 title: "Ordonnance du 17 octobre 2012 sur l'encouragement des activités extrascolaires des enfants et des jeunes (Ordonnance sur l'encouragement de l'enfance et de la jeunesse, OEEJ)"
 short: "OEEJ"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/699/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-699-20130101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/699/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-699-20230101-fr-xml-1.xml"
 format: "akn"
 ---
 
 446.11
 
-Ordonnance<br>sur l’encouragement des activités extrascolaires des enfants et des jeunes
+Ordonnance<br>sur l’encouragement des activités extrascolaires<br>des enfants et des jeunes
 
 (Ordonnance sur l’encouragement de l’enfance et de la jeunesse, OEEJ)
 
-du 17 octobre 2012 (Etat le 1<sup>er</sup> janvier 2013)
+du 17 octobre 2012 (Etat le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 23, al. 1, de la loi fédérale du 30 septembre 2011 sur l’encouragement de l’enfance et de la jeunesse (LEEJ)[^1],
+vu l’art. 23, al. 1, de la loi fédérale du 30 septembre 2011 sur l’encouragement<br>de l’enfance et de la jeunesse (LEEJ)[^1],
 
 arrête:
 
@@ -282,47 +282,9 @@ L’OFAS entretient des contacts et des échanges avec les services fédéraux r
 
 La Commission fédérale pour l’enfance et la jeunesse édicte son propre règlement interne et le soumet à l’approbation du DFI.
 
-# Section 9 Aides financières pour des programmes visant à constituer et à développer la politique de l’enfance et de la jeunesse des cantons
+# Section 9 …
 
-###### Art. 26 Conditions
-
-<sup>1</sup>
-
-Des aides financières au sens de l’art. 26 LEEJ peuvent être allouées aux cantons pour des programmes visant à constituer et à développer leur politique de l’enfance et de la jeunesse si ces programmes:
-
-- a. comportent une conception et une planification d’ensemble; et
-- b. développent des mesures d’encouragement, de protection ou de participation concrètes.
-
-<sup>2</sup> L’OFAS conclut au plus quatre contrats par an. Il alloue 450 000 francs au maximum par canton.
-
-###### Art. 27 Procédure
-
-<sup>1</sup> Les cantons peuvent soumettre leurs demandes à l’OFAS jusqu’en 2019. Les demandes d’aide financière pour une année donnée doivent être déposées avant la fin du mois de juin de l’année précédente.
-
-<sup>2</sup>
-
-La demande contient au moins les indications suivantes sur le programme cantonal:
-
-- a. nature et importance;
-- b. objectif et utilité;
-- c. possibilités de coopération avec d’autres cantons;
-- d. personnes et organisations participantes;
-- e. financement et budget.
-
-<sup>3</sup> L’OFAS examine les demandes. Il peut demander qu’elles soient adaptées ou complétées, et demander l’avis de spécialistes externes.
-
-<sup>4</sup> Il peut conclure un contrat avec le canton requérant.
-
-<sup>5</sup> Il peut soutenir financièrement les travaux préparatoires du canton.
-
-###### Art. 28 Contrats entre la Confédération et un canton
-
-Les contrats ont une durée maximale de trois ans et règlent notamment:
-
-- a. les objectifs du programme cantonal;
-- b. les prestations du canton;
-- c. l’établissement de rapports et l’assurance-qualité;
-- d. les modalités de versement de l’aide financière.
+###### Art. 26 à 28[^3]
 
 # Section 10 Dispositions finales
 
@@ -332,7 +294,7 @@ L’OFAS exécute la présente ordonnance.
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du 10 décembre 1990 sur les activités de jeunesse[^3] est abrogée.
+L’ordonnance du 10 décembre 1990 sur les activités de jeunesse[^4] est abrogée.
 
 ###### Art. 31 Dispositions transitoires
 
@@ -346,4 +308,5 @@ Les aides financières pour la formation et le perfectionnement allouées pour 2
 
 [^1]: RS 446.1
 [^2]: RS 415.0
-[^3]: [RO 1990 2012, 1994 18, 2002 179, 2003 3993, 2012 3967 art. 82 ch. 4]
+[^3]: En vigueur du 1er janv. 2013 au 31 déc. 2022 (cf. art. 32 al. 2).
+[^4]: [RO 1990 2012, 1994 18, 2002 179, 2003 3993, 2012 3967 art. 82 ch. 4]

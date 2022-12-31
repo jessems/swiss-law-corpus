@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/699"
 title: "Ordinanza del 17 ottobre 2012 sulla promozione delle attività extrascolastiche di fanciulli e giovani (Ordinanza sulla promozione delle attività giovanili extrascolastiche, OPAG)"
 short: "OPAG"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/699/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-699-20130101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/699/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2012-699-20230101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione delle attività extrascolastiche<br>di fanciulli e
 
 (Ordinanza sulla promozione delle attività giovanili extrascolastiche, OPAG)
 
-del 17 ottobre 2012 (Stato 1° gennaio 2013)
+del 17 ottobre 2012 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -282,47 +282,9 @@ L’UFAS si occupa di intrattenere i contatti e il dialogo con gli organi federa
 
 La Commissione federale per l’infanzia e la gioventù adotta un proprio regolamento interno e lo sottopone all’approvazione del DFI.
 
-# Sezione 9: Aiuti finanziari per programmi cantonali volti a fondare<br>e sviluppare la politica dell’infanzia e della gioventù
+# Sezione 9: ...
 
-###### Art. 26 Condizioni
-
-<sup>1</sup>
-
-Gli aiuti finanziari secondo l’articolo 26 LPAG possono essere concessi per programmi volti a fondare e sviluppare la politica cantonale dell’infanzia e della gioventù che:
-
-- a. hanno basi concettuali e una pianificazione dʼinsieme;
-- b. sviluppano misure concrete in materia di promozione, protezione o partecipazione.
-
-<sup>2</sup> L’UFAS conclude al massimo quattro accordi l’anno con i Cantoni. Sono stanziati al massimo 450 000 franchi per Cantone.
-
-###### Art. 27 Procedura
-
-<sup>1</sup> I Cantoni possono inoltrare le loro richieste all’UFAS fino al 2019. Le richieste di aiuti finanziari per l’anno successivo devono essere inoltrate entro la fine di giugno.
-
-<sup>2</sup>
-
-Le richieste devono contenere almeno le seguenti indicazioni sul programma cantonale:
-
-- a. genere e portata;
-- b. scopo e utilità;
-- c. possibilità di collaborazione con altri Cantoni;
-- d. persone e organizzazioni coinvolte;
-- e. finanziamento e budget.
-
-<sup>3</sup> L’UFAS esamina le richieste. Può chiedere la rielaborazione o il completamento delle richieste e chiedere pareri a specialisti esterni.
-
-<sup>4</sup> Può concludere un accordo con il Cantone richiedente.
-
-<sup>5</sup> Può sostenere finanziariamente i lavori preparatori dei Cantoni.
-
-###### Art. 28 Accordi tra Confederazione e Cantoni
-
-Gli accordi hanno una durata massima di tre anni e disciplinano segnatamente:
-
-- a. gli obiettivi dei programmi cantonali;
-- b. le prestazioni del Cantone;
-- c. i rendiconti e la garanzia della qualità;
-- d. le modalità di pagamento.
+###### Art. 26 a 28[^3]
 
 # Sezione 10: Disposizioni finali
 
@@ -332,7 +294,7 @@ L’UFAS è incaricato dell’esecuzione della presente ordinanza.
 
 ###### Art. 30 Diritto previgente: abrogazione
 
-L’ordinanza del 10 dicembre 1990[^3] sulle attività giovanili è abrogata.
+L’ordinanza del 10 dicembre 1990[^4] sulle attività giovanili è abrogata.
 
 ###### Art. 31 Disposizioni transitorie
 
@@ -346,4 +308,5 @@ Nel 2013 gli aiuti finanziari per la formazione e il perfezionamento saranno cal
 
 [^1]: RS 446.1
 [^2]: RS 415.0
-[^3]: [RU 1990 2012, 1994 18, 2002 179, 2003 3993, 2012 3967 art. 82 n. 4]
+[^3]: In vigore dal 1° gen. 2013 al 31 dic. 2022 (vedi art. 32 cpv. 2).
+[^4]: [RU 1990 2012, 1994 18, 2002 179, 2003 3993, 2012 3967 art. 82 n. 4]
