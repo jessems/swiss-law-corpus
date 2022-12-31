@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2992/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur le notariat
 
 (RLN)
 
-du 07.09.2005 (état 01.01.2022)
+du 07.09.2005 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -118,6 +118,8 @@ arrête:
 
 <sup>1<sup>bis</sup></sup> Elle comprend un président et 14 membres. \*
 
+<sup>1<sup>ter</sup></sup> Une fois nommés, les membres de la commission sont tenus de siéger pendant la période pour laquelle ils ont été nommés, sous réserve de démission pour justes motifs. \*
+
 <sup>2</sup> Les deux langues officielles doivent être représentées. Les membres de la commission qui font passer et qui corrigent les examens doivent parler la même langue officielle que le candidat. \*
 
 <sup>3</sup> Ne peuvent fonctionner comme membres de la commission:
@@ -145,8 +147,8 @@ arrête:
 
 <sup>1</sup> Les membres de la commission perçoivent les indemnités suivantes:
 
-- a) 300 francs pour la préparation des thèmes;
-- b) 150 francs par candidat, pour la correction des épreuves écrites;
+- a) \* 600 francs pour la préparation des thèmes;
+- b) \* 300 francs par candidat, pour la correction des épreuves écrites;
 - c) 300 francs par candidat, pour les épreuves orales;
 - d) 150 francs pour la surveillance des épreuves écrites.
 
@@ -516,6 +518,9 @@ RCV BO/Abl. 46/2005
 | 01.12.2021 | 01.01.2022 | Art. 21 al. 1 | modifié | RO/AGS 2021-164 |
 | 01.12.2021 | 01.01.2022 | Titre T2 | introduit | RO/AGS 2021-164 |
 | 01.12.2021 | 01.01.2022 | Art. T2-1 | introduit | RO/AGS 2021-164 |
+| 21.12.2022 | 01.01.2023 | Art. 9 al. 1<sup>ter</sup> | introduit | RO/AGS 2022-106 |
+| 21.12.2022 | 01.01.2023 | Art. 12 al. 1, a) | modifié | RO/AGS 2022-106 |
+| 21.12.2022 | 01.01.2023 | Art. 12 al. 1, b) | modifié | RO/AGS 2022-106 |
 
 # Tableau des modifications par disposition
 
@@ -538,7 +543,10 @@ RCV BO/Abl. 46/2005
 | Art. 9 al. 1, a) | 13.10.2021 | 01.01.2022 | introduit | RO/AGS 2021-131 |
 | Art. 9 al. 1, b) | 13.10.2021 | 01.01.2022 | introduit | RO/AGS 2021-131 |
 | Art. 9 al. 1<sup>bis</sup> | 13.10.2021 | 01.01.2022 | introduit | RO/AGS 2021-131 |
+| Art. 9 al. 1<sup>ter</sup> | 21.12.2022 | 01.01.2023 | introduit | RO/AGS 2022-106 |
 | Art. 9 al. 2 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 12 al. 1, a) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-106 |
+| Art. 12 al. 1, b) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-106 |
 | Art. 14 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 14 al. 4 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
 | Art. 20 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
