@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Loi fédérale du 13 octobre 1965 sur l'impôt anticipé (LIA)"
 short: "LIA"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20220901-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’impôt anticipé
 
 (LIA<sup>[^1]</sup>)
 
-du 13 octobre 1965 (Etat le 1<sup>er</sup> septembre 2022)
+du 13 octobre 1965 (Etat le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -77,9 +77,9 @@ L’impôt anticipé sur les revenus de capitaux mobiliers a pour objet les int�
 
 ###### Art. 4a[^14]
 
-<sup>1</sup> La société de capitaux ou la société coopérative qui acquiert ses propres droits de participation (actions, parts sociales de sociétés à responsabilité limitée et de sociétés coopératives, bons de participation sociale de banques coopératives, bons de participation ou de jouissance) en vertu d’une décision réduisant son capital ou dans l’intention de le réduire doit l’impôt anticipé sur la différence entre le prix d’acquisition et la valeur nominale libérée de ces droits.[^15] Il en va de même lorsque l’acquisition dépasse le cadre de l’art. 659 ou 783 du code des obligations[^16].[^17]
+<sup>1</sup> La société de capitaux ou la société coopérative qui acquiert ses propres droits de participation (actions, parts sociales de sociétés à responsabilité limitée et de sociétés coopératives, bons de participation sociale de banques coopératives, bons de participation ou de jouissance) en vertu d’une décision réduisant son capital ou dans l’intention de le réduire doit l’impôt anticipé sur la différence entre le prix d’acquisition et la valeur nominale libérée de ces droits.[^15] Il en va de même lorsque l’acquisition dépasse le cadre de l’art. 659 ou 783 du code des obligations (CO)[^16].[^17]
 
-<sup>2</sup> L’al. 1 s’applique par analogie à la société de capitaux ou à la société coopérative qui a acquis ses propres droits de participation conformément aux art. 659 ou 783 du code des obligations et ne réduit pas son capital ultérieurement ni ne revend ces droits dans un délai de six ans.[^18]
+<sup>2</sup> L’al. 1 s’applique par analogie à la société de capitaux ou à la société coopérative qui a acquis ses propres droits de participation conformément aux art. 659 ou 783 CO et ne réduit pas son capital ultérieurement ni ne revend ces droits dans un délai de six ans.[^18]
 
 <sup>3</sup> Si la société de capitaux ou la société coopérative acquiert ses propres droits de participation dans le cadre d’engagements découlant d’un emprunt convertible ou à option ou d’un plan de participation du personnel, le délai de revente fixé à l’al. 2 est suspendu jusqu’à l’extinction de ces engagements, mais au plus pendant six ans pour les plans de participation du personnel.
 
@@ -99,23 +99,19 @@ Ne sont pas soumis à l’impôt anticipé:
 - d. les intérêts des dépôts destinés à constituer et alimenter un avoir en cas de survie ou de décès auprès d’établissements, caisses et autres institutions servant à l’assurance-vieillesse, invalidité ou survivants, ou à la prévoyance sociale;
 - e.[^26] ...
 - f.[^27] Les prestations bénévoles d’une société anonyme, d’une société à responsabilité limitée ou d’une société coopérative, pour autant que ces prestations constituent des charges justifiées par l’usage commercial au sens de l’art. 59, al. 1, let. c, LIFD;
-- g.[^28]
-  les intérêts des emprunts à conversion obligatoire et des emprunts assortis d’un abandon de créances visés aux art. 11 à 13 de la loi du 8 novembre 1934 sur les banques (LB)[^29] qui répondent aux conditions suivantes:
-  - 1. l’Autorité fédérale de surveillance des marchés financiers (FINMA) a approuvé, en vertu de l’art. 11, al. 4, LB, la prise en compte de l’emprunt en tant que fonds propres,
-  - 2.[^30] la date d’émission de l’emprunt est comprise entre le 1er janvier 2013 et le 31 décembre 2026;
-- h.[^31] les intérêts versés par des participants à une contrepartie centrale au sens de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^32] et ceux versés par une contrepartie centrale à ses participants;
-- i.[^33]
-  les intérêts d’obligations d’emprunt émises par des banques ou par des sociétés affiliées à des groupes financiers pour lesquelles des mesures prévues aux art. 28 à 32 LB peuvent être ordonnées et qui répondent aux conditions suivantes:
-  - 1. l’obligation d’emprunt peut être réduite ou convertie en capital propre dans le cadre d’un plan d’assainissement, conformément à l’art. 31, al. 3, LB,
-  - 2.
-    la FINMA a, pour répondre aux exigences réglementaires, approuvé l’obligation d’emprunt:
+- g.[^28] les intérêts des banques ou des sociétés affiliées à des groupes financiers pour les instruments d’emprunt visés à l’art. 11, al. 4, et 30*b*, al. 6, de la loi du 8 novembre 1934 sur les banques (LB)[^29] et approuvés par l’Autorité fédérale de surveillance des marchés financiers (FINMA) pour répondre aux exigences réglementaires, si la date d’émission de l’instrument d’emprunt est comprise entre le 1<sup>er</sup> janvier 2013 et le 31 décembre 2026;
+- h.[^30] les intérêts versés par des participants à une contrepartie centrale au sens de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^31] et ceux versés par une contrepartie centrale à ses participants;
+- i.[^32]
+  les intérêts de banques ou des sociétés affiliées à des groupes financiers pour les instruments d’emprunts visés à l’art. 30*b*, al. 7, let. b, LB, si:
+  - 1.
+    la FINMA a, pour répondre aux exigences réglementaires, approuvé l’instrument d’emprunt:
     - – pour les banques n’ayant pas une importance systémique ou pour les sociétés affiliées à des groupes financiers: au moment de l’émission
-    - – pour les banques d’importance systémique au sens des art. 7 à 10*a*LB: au moment de l’émission ou lors du passage d’un émetteur étranger à un émetteur suisse,
-  - 3.[^34] l’obligation d’emprunt est émise entre le 1<sup>er</sup> janvier 2017 et le 31 décembre 2026 ou un changement d’émetteur au sens du ch. 2 a lieu pendant cette période.
+    - – pour les banques d’importance systémique au sens de l’art. 7, al. 1, LB: au moment de l’émission ou lors du passage d’un émetteur étranger à un émetteur suisse,
+  - 2. l’instrument d’emprunt est émis entre le 1<sup>er</sup> janvier 2017 et le 31 décembre 2026 ou un changement d’émetteur au sens du ch. 1 a lieu pendant cette période.
 
-<sup>1bis</sup> Le remboursement de réserves issues d’apports de capital effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social si la société de capitaux ou la société coopérative comptabilise les réserves issues d’apports de capital sur un compte spécial de son bilan commercial et communique toute modification de ce compte à l’Administration fédérale des contributions (AFC). L’al. 1<sup>ter</sup> est réservé.[^35]
+<sup>1bis</sup> Le remboursement de réserves issues d’apports de capital effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social si la société de capitaux ou la société coopérative comptabilise les réserves issues d’apports de capital sur un compte spécial de son bilan commercial et communique toute modification de ce compte à l’Administration fédérale des contributions (AFC). L’al. 1<sup>ter</sup> est réservé.[^33]
 
-<sup>1ter</sup> Lors du remboursement de réserves issues d’apports de capital conformément à l’al. 1<sup>bis</sup>, les sociétés de capitaux et sociétés coopératives qui sont cotées dans une bourse suisse doivent distribuer d’autres réserves au moins pour un montant équivalent. Si cette condition n’est pas remplie, le remboursement est imposable à hauteur de la moitié de la différence entre le remboursement et la distribution des autres réserves, mais au plus à hauteur du montant des autres réserves disponibles pouvant être distribuées en vertu du droit commercial. Les autres réserves pouvant être distribuées en vertu du droit commercial doivent être créditées à hauteur d’un montant équivalent sur le compte spécial des réserves issues d’apports de capital.[^36]
+<sup>1ter</sup> Lors du remboursement de réserves issues d’apports de capital conformément à l’al. 1<sup>bis</sup>, les sociétés de capitaux et sociétés coopératives qui sont cotées dans une bourse suisse doivent distribuer d’autres réserves au moins pour un montant équivalent. Si cette condition n’est pas remplie, le remboursement est imposable à hauteur de la moitié de la différence entre le remboursement et la distribution des autres réserves, mais au plus à hauteur du montant des autres réserves disponibles pouvant être distribuées en vertu du droit commercial. Les autres réserves pouvant être distribuées en vertu du droit commercial doivent être créditées à hauteur d’un montant équivalent sur le compte spécial des réserves issues d’apports de capital.[^34]
 
 <sup>1quater</sup>
 
@@ -124,11 +120,13 @@ L’al. 1<sup>ter</sup> ne s’applique pas aux réserves issues d’apports de 
 - a. qui ont été constituées après le 24 février 2008 dans le cadre de concentrations équivalant économiquement à des fusions, par l’apport de droits de participation ou de droits de sociétariat dans une société de capitaux ou une société coopérative étrangère au sens de l’art. 61, al. 1, let. c, de la loi fédérale sur l’impôt fédéral direct ou lors d’un transfert transfrontalier dans une société de capitaux suisse selon l’art. 61, al. 1, let. d, de cette loi;
 - b. qui existaient déjà au sein d’une société de capitaux ou d’une société coopérative étrangère au moment d’une fusion ou restructuration transfrontalière au sens de l’art. 61, al. 1, let. b, et al. 3, de la loi fédérale sur l’impôt fédéral direct ou du déplacement du siège ou de l’administration effective d’après le 24 février 2008;
 - c. qui sont remboursées à des personnes morales suisses ou étrangères qui détiennent au moins 10 % du capital-actions ou du capital social de la société qui effectue le versement;
-- d. dans le cas de liquidation ou de déplacement du siège ou de l’administration effective de la société de capitaux ou de la société coopérative à l’étranger.[^37]
+- d. dans le cas de liquidation ou de déplacement du siège ou de l’administration effective de la société de capitaux ou de la société coopérative à l’étranger.[^35]
 
-<sup>1quinquies</sup> La société doit comptabiliser les réserves issues d’apports de capital visées à l’al. 1<sup>quater</sup>, let. a et b, sur un compte spécial et communiquer toute modification de ce compte à l’AFC.[^38]
+<sup>1quinquies</sup> La société doit comptabiliser les réserves issues d’apports de capital visées à l’al. 1<sup>quater</sup>, let. a et b, sur un compte spécial et communiquer toute modification de ce compte à l’AFC.[^36]
 
-<sup>1sexies</sup> Les al. 1<sup>ter</sup> à 1<sup>quinquies</sup> s’appliquent par analogie en cas d’utilisation de réserves issues d’apports de capital pour l’émission d’actions gratuites ou l’augmentation gratuite de la valeur nominale.[^39]
+<sup>1sexies</sup> Les al. 1<sup>ter</sup> à 1<sup>quinquies</sup> s’appliquent par analogie en cas d’utilisation de réserves issues d’apports de capital pour l’émission d’actions gratuites ou l’augmentation gratuite de la valeur nominale.[^37]
+
+<sup>1septies</sup> L’al. 1<sup>bis</sup>ne s’applique aux apports et aux agios qui sont versés pendant la durée d’une marge de fluctuation du capital au sens des art. 653*s*ss CO[^38] que dans la mesure où ils dépassent les remboursements de réserves dans le cadre de ladite marge de fluctuation du capital.[^39]
 
 <sup>2</sup> L’ordonnance peut prescrire que les intérêts de plusieurs avoirs de clients qu’un même créancier ou qu’une même personne ayant le droit d’en disposer détient auprès de la même banque ou de la même caisse d’épargne doivent être additionnés; en cas d’abus manifeste, l’AFC peut ordonner l’addition de ces intérêts.[^40]
 
@@ -995,8 +993,8 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^143]
 [^14]: Introduit par le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669; FF 1997 II 1058).
 [^15]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^16]: RS 220
-[^17]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^18]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^17]: Nouvelle teneur de la phrase selon l’annexe ch. 9 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^18]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^19]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^20]: Nouvelle teneur selon l’annexe ch. 9 de la L du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 [^21]: Nouvelle expression selon l’annexe ch. II 7 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627). Il a été tenu compte de cette mod. dans tout le texte.
@@ -1006,18 +1004,18 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^143]
 [^25]: Nouvelle teneur selon le ch. II 4 de la L du 23 mars 2007 sur la réforme de l’imposition des entreprises II, en vigueur depuis le 1er janv. 2010 (RO 2008 2893; FF 2005 4469).
 [^26]: Introduite par l’art. 25 de la LF du 20 déc. 1985 sur la constitution de réserves de crise bénéficiant d’allégements fiscaux (RO 1988 1420; FF 1984 I 1147). Abrogée par le ch. I de la LF du 28 sept. 2018, avec effet au 1er janv. 2019 (RO 2019 433; FF 2018 2379).
 [^27]: Introduite par l’annexe ch. 5 de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
-[^28]: Introduite par le ch. I de la LF du 15 juin 2012 (RO 2012 5981; FF 2011 6097). Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3451; FF 2015 6469).
+[^28]: Introduite par le ch. I de la LF du 15 juin 2012 (RO 2012 5981; FF 2011 6097). Nouvelle teneur selon l’annexe ch. 7 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^29]: RS 952.0
-[^30]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2021 (Instruments too big to fail), en vigueur depuis le 1er janv. 2022 (RO 2021 719; FF 2020 8375).
-[^31]: Introduite par l’annexe ch. 7 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^32]: RS 958.1
-[^33]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3451; FF 2015 6469).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2021 (Instruments too big to fail), en vigueur depuis le 1er janv. 2022 (RO 2021 719; FF 2020 8375).
-[^35]: Introduit par le ch. II 4 de la L du 23 mars 2007 sur la réforme de l’imposition des entreprises II (RO 2008 2893; FF 2005 4469). Nouvelle teneur selon le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^30]: Introduite par l’annexe ch. 7 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^31]: RS 958.1
+[^32]: Introduite par le ch. I de la LF du 18 mars 2016 (RO 2016 3451; FF 2015 6469). Nouvelle teneur selon l’annexe ch. 7 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^33]: Introduit par le ch. II 4 de la L du 23 mars 2007 sur la réforme de l’imposition des entreprises II (RO 2008 2893; FF 2005 4469). Nouvelle teneur selon le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^34]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^35]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^36]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^37]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^38]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^39]: Introduit par le ch. I 7 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^38]: RS 220
+[^39]: Introduit par l’annexe ch. 9 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109, 112; FF 2017 353).
 [^40]: Nouvelle teneur selon le ch. II 4 de la L du 23 mars 2007 sur la réforme de l’imposition des entreprises II, en vigueur depuis le 1er janv. 2010 (RO 2008 2893; FF 2005 4469).
 [^41]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
 [^42]: RS 642.11
@@ -1064,7 +1062,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^143]
 [^83]: Nouvelle teneur selon le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
 [^84]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
 [^85]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^86]: [RS 3 521; RO 1948 473 art. 86; 1955 893 art. 118; 1959 931; 1969 757 art. 80 let. b, 787; 1977 237 ch. II 3, 862 art. 52 ch. 2, 1323 ch. III; 1978 688 art. 88 ch. 3, 1450; 1979 42; 1980 31 ch. IV, 1718 art. 52 ch. 2, 1819 art. 12 al. 1; 1982 1676 annexe ch. 13; 1983 1886 art. 36 ch. 1; 1986 926 art. 59 ch. 1; 1987 226 ch. II 1, 1665 ch. II; 1988 1776 annexe ch. II 1; 1989 504 art. 33 let. a; 1990 938 ch. III al. 5; 1992 288; 1993 274 art. 75 ch. 1, 1945 annexe ch. 1; 1995 1227 annexe ch. 3, 4093 annexe ch. 4; 1996 508 art. 36, 750 art. 17, 1445 annexe ch. 2, 1498 annexe ch. 2; 1997 1155 annexe ch. 6, 2465 app. ch. 5; 1998 2847 annexe ch. 3, 3033 annexe ch. 2; 1999 1118 annexe ch. 1, 3071 ch. I 2; 2000 273 annexe ch. 6, 416 ch. I 2, 505 ch. I 1, 2355 annexe ch. 1, 2719; 2001 114 ch. I, 4 894 art. 40 ch. 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 ch. 1, 2767 ch. II 3988 annexe ch. 1; 2003 2133 annexe ch. 7, 3543 annexe ch. II 4 let. a, 4557 annexe ch. II 1; 2004 1985 annexe ch. II 1, 4719 annexe ch. II 1; 2005 5685 annexe ch. 7; 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF (RS 173.110).
+[^86]: [RS 3 521; RO 1948 473 art. 86; 1955 893 art. 118; 1959 931; 1969 757 art. 80 let. b, 787; 1977 237 ch. II 3, 862 art. 52 ch. 2, 1323 ch. III; 1978 688 art. 88 ch. 3, 1450; 1979 42; 1980 31 ch. IV, 1718 art. 52 ch. 2, 1819 art. 12 al. 1; 1982 1676 annexe ch. 13; 1983 1886 art. 36 ch. 1; 1986 926 art. 59 ch. 1; 1987 226 ch. II 1, 1665 ch. II; 1988 1776 annexe ch. II 1; 1989 504 art. 33 let. a; 1990 938 ch. III al. 5; 1992 288; 1993 274 art. 75 ch. 1, 1945 annexe ch. 1; 1995 1227 annexe ch. 3, 4093 annexe ch. 4; 1996 508 art. 36, 750 art. 17, 1445 annexe ch. 2, 1498 annexe ch. 2; 1997 1155 annexe ch. 6, 2465 app. ch. 5; 1998 2847 annexe ch. 3, 3033 annexe ch. 2; 1999 1118 annexe ch. 1, 3071 ch. I 2; 2000 273 annexe ch. 6, 416 ch. I 2, 505 ch. I 1, 2355 annexe ch. 1, 2719; 2001 114 ch. I, 4 894 art. 40 ch. 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 ch. 1, 2767 ch. II, 3988 annexe ch. 1; 2003 2133 annexe ch. 7, 3543 annexe ch. II 4 let. a, 4557 annexe ch. II 1; 2004 1985 annexe ch. II 1, 4719 annexe ch. II 1; 2005 5685 annexe ch. 7; 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF (RS 173.110).
 [^87]: Introduit par le ch. VI 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
 [^88]: Phrase sans objet (RO 2021 673 ch. II; FF 2020 4579).
 [^89]: Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.

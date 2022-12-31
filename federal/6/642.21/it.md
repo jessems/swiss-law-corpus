@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP)"
 short: "LIP"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20220901/it/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20220901-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposta preventiva
 
 (LIP)[^1]
 
-del 13 ottobre 1965 (Stato 1° settembre 2022)
+del 13 ottobre 1965 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -77,9 +77,9 @@ L’imposta preventiva sui redditi di capitali mobili ha per oggetto gli interes
 
 ###### Art. 4a[^14]
 
-<sup>1</sup> La società di capitali o la società cooperativa che acquista i propri diritti di partecipazione (azioni, quote sociali di società a garanzia limitata e di società cooperative, buoni di partecipazione di banche cooperative, buoni di partecipazione o buoni di godimento) in virtù di una decisione di riduzione del suo capitale o nell’intento di ridurlo, deve l’imposta preventiva sulla differenza tra il prezzo d’acquisto e il valore nominale liberato di questi diritti di partecipazione.[^15] Quest’imposizione si applica anche quando l’acquisto dei propri diritti di partecipazione supera i limiti previsti nell’articolo 659 o 783 del Codice delle obbligazioni[^16].[^17]
+<sup>1</sup> La società di capitali o la società cooperativa che acquista i propri diritti di partecipazione (azioni, quote sociali di società a garanzia limitata e di società cooperative, buoni di partecipazione di banche cooperative, buoni di partecipazione o buoni di godimento) in virtù di una decisione di riduzione del suo capitale o nell’intento di ridurlo, deve l’imposta preventiva sulla differenza tra il prezzo d’acquisto e il valore nominale liberato di questi diritti di partecipazione.[^15] Quest’imposizione si applica anche quando l’acquisto dei propri diritti di partecipazione supera i limiti previsti nell’articolo 659 o 783 del Codice delle obbligazioni (CO)[^16].[^17]
 
-<sup>2</sup> Il capoverso 1 si applica per analogia se la società di capitali o la società cooperativa che ha acquistato i propri diritti di partecipazione entro i limiti previsti nell’articolo 659 o 783 del Codice delle obbligazioni non riduce successivamente il suo capitale e non li rivende entro un termine di sei anni.[^18]
+<sup>2</sup> Il capoverso 1 si applica per analogia se la società di capitali o la società cooperativa che ha acquistato i propri diritti di partecipazione entro i limiti previsti nell’articolo 659 o 783 CO non riduce successivamente il suo capitale e non li rivende entro un termine di sei anni.[^18]
 
 <sup>3</sup> Se la società di capitali o la società cooperativa acquista i propri diritti di partecipazione nell’ambito di impegni fondati su un prestito convertibile o a opzione oppure su un piano di partecipazione del personale, il termine di rivendita di cui al capoverso 2 è sospeso sino all’estinzione di questi impegni, ma al massimo per sei anni nel caso di piani di partecipazione del personale.
 
@@ -99,23 +99,19 @@ Non sono soggetti all’imposta preventiva:
 - d. gli interessi dei depositi destinati a costituire ed alimentare averi per il caso di sopravvivenza o di morte presso istituti, casse e altri enti aventi per scopo l’assicurazione per la vecchiaia, l’invalidità, i superstiti, o la previdenza sociale;
 - e.[^25] ...
 - f.[^26] le prestazioni volontarie di una società anonima, di una società a garanzia limitata o di una società cooperativa, se tali prestazioni costituiscono oneri giustificati dall’uso commerciale ai sensi dell’articolo 59 capoverso 1 lettera c LIFD[^27];
-- g.[^28]
-  gli interessi dei prestiti obbligatoriamente convertibili e dei prestiti con rinuncia al credito di cui agli articoli 11–13 della legge dell’8 novembre 1934[^29] sulle banche, sempre che:
-  - 1. l’Autorità federale di vigilanza sui mercati finanziari (FINMA) abbia approvato, secondo l’articolo 11 capoverso 4 della legge sulle banche, il computo del prestito nei fondi propri richiesti, e
-  - 2.[^30] il prestito sia stato emesso tra il 1° gennaio 2013 e il 31 dicembre 2026;
-- h.[^31] i pagamenti di interessi dei partecipanti a una controparte centrale ai sensi della legge del 19 giugno 2015[^32] sull’infrastruttura finanziaria, nonché quelli di una controparte centrale ai suoi partecipanti;
-- i.[^33]
-  gli interessi dei prestiti obbligazionari di banche o società di gruppi finanziari per le quali possono essere ordinate misure ai sensi degli articoli 28–32 della legge sulle banche, sempre che:
-  - 1. il prestito obbligazionario possa essere ridotto o convertito in capitale proprio nell’ambito di un piano di risanamento ai sensi dell’articolo 31 capoverso 3 della legge sulle banche,
-  - 2.
-    ai fini dell’adempimento di esigenze prudenziali la FINMA abbia approvato il prestito obbligazionario:
+- g.[^28] gli interessi corrisposti da banche o società di gruppi finanziari per gli strumenti di capitale di terzi secondo gli articoli 11 capoverso 4 e 30*b* capoverso 6 della legge dell’8 novembre 1934[^29] sulle banche (LBCR) approvati dall’Autorità federale di vigilanza sui mercati finanziari (FINMA) ai fini dell’adempimento di esigenze prudenziali, sempre che lo strumento di capitale di terzi interessato sia emesso tra il 1° gennaio 2013 e il 31 dicembre 2026;
+- h.[^30] i pagamenti di interessi dei partecipanti a una controparte centrale ai sensi della legge del 19 giugno 2015[^31] sull’infrastruttura finanziaria, nonché quelli di una controparte centrale ai suoi partecipanti;
+- i.[^32]
+  gli interessi corrisposti da banche o società di gruppi finanziari per gli strumenti di capitale di terzi secondo l’articolo 30*b* capoverso 7 lettera b LBCR, che:
+  - 1.
+    la FINMA ha approvato ai fini dell’adempimento di esigenze prudenziali:
     - – per le banche senza rilevanza sistemica o le società di gruppi finanziari: al momento dell’emissione
-    - – per le banche di rilevanza sistemica ai sensi degli articoli 7–10*a* della legge sulle banche: al momento dell’emissione o del cambiamento da un emittente estero a uno svizzero, e
-  - 3.[^34] il prestito obbligazionario sia emesso tra il 1° gennaio 2017 e il 31 dicembre 2026 oppure durante questo periodo si verifichi un cambiamento di emittente secondo il numero 2.
+    - – per le banche di rilevanza sistemica ai sensi dell’articolo 7 capoverso 1 LBCR: al momento dell’emissione o del cambiamento da un emittente estero a uno svizzero, e
+  - 2. sono emessi tra il 1° gennaio 2017 e il 31 dicembre 2026 oppure per i quali si verifica durante questo periodo un cambiamento di emittente secondo il numero 1.
 
-<sup>1bis</sup> Il rimborso delle riserve da apporti di capitale fornite dai titolari dei diritti di partecipazione dopo il 31 dicembre 1996 è trattato in modo identico a quello del capitale azionario o sociale se la società di capitali o società cooperativa allibra le riserve da apporti di capitale su un conto separato del bilancio commerciale e comunica ogni modifica di questo conto all’Amministrazione federale delle contribuzioni (AFC). Il capoverso 1<sup>ter</sup> è riservato.[^35]
+<sup>1bis</sup> Il rimborso delle riserve da apporti di capitale fornite dai titolari dei diritti di partecipazione dopo il 31 dicembre 1996 è trattato in modo identico a quello del capitale azionario o sociale se la società di capitali o società cooperativa allibra le riserve da apporti di capitale su un conto separato del bilancio commerciale e comunica ogni modifica di questo conto all’Amministrazione federale delle contribuzioni (AFC). Il capoverso 1<sup>ter</sup> è riservato.[^33]
 
-<sup>1ter</sup> In occasione del rimborso di riserve da apporti di capitale di cui al capoverso 1<sup>bis</sup>, le società di capitali o società cooperative quotate in una borsa svizzera devono distribuire altre riserve per un importo almeno equivalente. Se questa condizione non è soddisfatta, il rimborso è imponibile per un importo pari alla metà della differenza tra il rimborso stesso e la distribuzione delle altre riserve, ma al massimo per un importo pari a quello delle altre riserve disponibili che possono essere distribuite in virtù del diritto commerciale. Le altre riserve che possono essere distribuite in virtù del diritto commerciale devono essere accreditate per un importo equivalente sul conto speciale delle riserve da apporti di capitale.[^36]
+<sup>1ter</sup> In occasione del rimborso di riserve da apporti di capitale di cui al capoverso 1<sup>bis</sup>, le società di capitali o società cooperative quotate in una borsa svizzera devono distribuire altre riserve per un importo almeno equivalente. Se questa condizione non è soddisfatta, il rimborso è imponibile per un importo pari alla metà della differenza tra il rimborso stesso e la distribuzione delle altre riserve, ma al massimo per un importo pari a quello delle altre riserve disponibili che possono essere distribuite in virtù del diritto commerciale. Le altre riserve che possono essere distribuite in virtù del diritto commerciale devono essere accreditate per un importo equivalente sul conto speciale delle riserve da apporti di capitale.[^34]
 
 <sup>1quater</sup>
 
@@ -124,11 +120,13 @@ Il capoverso 1<sup>ter</sup> non si applica alle riserve da apporti di capitale:
 - a. costituite, dopo il 24 febbraio 2008, mediante il conferimento di diritti di partecipazione o societari a una società di capitali o società cooperativa estera nell’ambito di concentrazioni aventi carattere di fusione ai sensi dell’articolo 61 capoverso 1 lettera c LIFD o mediante un trasferimento transfrontaliero a una filiale svizzera ai sensi dell’articolo 61 capoverso 1 lettera d LIFD;
 - b. già esistenti in una società di capitali o società cooperativa estera, dopo il 24 febbraio 2008, al momento di una fusione o ristrutturazione transfrontaliera ai sensi dell’articolo 61 capoversi 1 lettera b e 3 LIFD o del trasferimento della sede o dell’amministrazione effettiva;
 - c. rimborsate a persone giuridiche svizzere o straniere che possiedono almeno il 10 per cento del capitale azionario o sociale della società che effettua il versamento;
-- d. in caso di liquidazione o di trasferimento della sede o dell’amministrazione effettiva della società di capitali o società cooperativa all’estero.[^37]
+- d. in caso di liquidazione o di trasferimento della sede o dell’amministrazione effettiva della società di capitali o società cooperativa all’estero.[^35]
 
-<sup>1quinquies</sup> La società deve allibrare le riserve da apporti di capitale di cui al capoverso 1<sup>quater</sup> lettere a e b su un conto separato e comunicare ogni modifica di questo conto all’AFC.[^38]
+<sup>1quinquies</sup> La società deve allibrare le riserve da apporti di capitale di cui al capoverso 1<sup>quater</sup> lettere a e b su un conto separato e comunicare ogni modifica di questo conto all’AFC.[^36]
 
-<sup>1sexies</sup> I capoversi 1<sup>ter</sup>–1<sup>quinquies</sup> si applicano per analogia anche alle riserve da apporti di capitale utilizzate per l’emissione di azioni gratuite o gli aumenti gratuiti del valore nominale.[^39]
+<sup>1sexies</sup> I capoversi 1<sup>ter</sup>–1<sup>quinquies</sup> si applicano per analogia anche alle riserve da apporti di capitale utilizzate per l’emissione di azioni gratuite o gli aumenti gratuiti del valore nominale.[^37]
+
+<sup>1septies</sup> Il capoverso 1<sup>bis</sup> si applica agli apporti e all’aggio forniti durante la validità di un margine di variazione del capitale secondo gli articoli 653*s*e seguenti del CO[^38] per quanto eccedano le riserve rimborsate nell’ambito del suddetto margine di variazione del capitale.[^39]
 
 <sup>2</sup> L’ordinanza può prescrivere che siano addizionati gli interessi di diversi averi di clienti che un medesimo creditore o una medesima persona avente diritto di disporne possiede presso la stessa banca o cassa di risparmio; l’AFC può ordinare che si proceda, nel caso singolo, a tale cumulo, se vi è manifesto abuso.[^40]
 
@@ -849,8 +847,7 @@ Chiunque, intenzionalmente o per negligenza, compromette l’applicazione legale
 - e. facendo valere un diritto al rimborso che non gli compete o che gli è già stato soddisfatto;
 - f. contravvenendo all’obbligo di tenere regolarmente e di conservare i libri di commercio, i registri e i documenti giustificativi; oppure;
 - g. rendendo difficile, impedendo o rendendo impossibile la esecuzione normale di una verifica contabile o di altri controlli ufficiali;
-
-è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 1974[^118] sul diritto penale amministrativo, con la multa fino a 20 000 franchi.[^119]
+- è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 1974[^118] sul diritto penale amministrativo, con la multa fino a 20 000 franchi.[^119]
 
 <sup>2</sup> È riservata l’azione penale conformemente all’articolo 285 del Codice penale svizzero[^120] quando trattasi di un’infrazione nel senso del capoverso 1 lettera *g*.
 
@@ -877,7 +874,7 @@ Chiunque, intenzionalmente o per negligenza, omette o si obbliga ad omettere il 
 
 ###### Art. 65 e 66[^122]
 
-## B. Rapporto con la legge federale sul diritto penale amministrativo; infrazioni nella procedura <br>cantonale[^123]
+## B. Rapporto con la legge federale sul diritto penale amministrativo; infrazioni nella procedura <br>cantonale<sup>[^123]</sup>
 
 ###### Art. 67
 
@@ -995,8 +992,8 @@ Data dell’entrata in vigore: 1° gennaio 1967[^139]
 [^14]: Introdotto dal n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 [^15]: Nuovo testo giusta l’all. n. II 10 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^16]: RS 220
-[^17]: Nuovo testo giusta l’all. n. 9 del LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
-[^18]: Nuovo testo giusta l’all. n. 9 del LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+[^17]: Nuovo testo del per. giusta l’all. n. 9 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^18]: Nuovo testo giusta l’all. n. 9 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
 [^19]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^20]: Nuovo testo giusta l’all. n. 9 del L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 [^21]: RS 642.11
@@ -1006,18 +1003,18 @@ Data dell’entrata in vigore: 1° gennaio 1967[^139]
 [^25]: Introdotta dall’art. 25 della LF del 20 dic. 1985 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (RU 1988 1420; FF 1984 I 908). Abrogata dal n. I della LF del 28 set. 2018, con effetto dal 1° gen. 2019 (RU 2019 433; FF 2018 1951).
 [^26]: Introdotta dall’all. n. 5 della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
 [^27]: Nuova espr. giusta il n. I della LF del 28 set. 2018, in vigore dal 1° gen. 2019 (RU 2019 433; FF 2018 1951).
-[^28]: Introdotta dal n. I della LF del 15 giu. 2012 (RU 2012 5981; FF 2011 5885). Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
+[^28]: Introdotta dal n. I della LF del 15 giu. 2012 (RU 2012 5981; FF 2011 5885). Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^29]: RS 952.0
-[^30]: Nuovo testo giusta il n. I della LF del 18 giu. 2021 (Strumenti «Too big to fail»), in vigore dal 1° gen. 2022 (RU 2021 719; FF 2020 7607).
-[^31]: Introdotta dall’all. n. 7 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^32]: RS 958.1
-[^33]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
-[^34]: Nuovo testo giusta il n. I della LF del 18 giu. 2021 (Strumenti «Too big to fail»), in vigore dal 1° gen. 2022 (RU 2021 719; FF 2020 7607).
-[^35]: Introdotto dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese (RU 2008 2893; FF 2005 4241). Nuovo testo giusta il n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
+[^30]: Introdotta dall’all. n. 7 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^31]: RS 958.1
+[^32]: Introdotta dal n. I della LF del 18 mar. 2016 (RU 2016 3451; FF 2015 5795). Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^33]: Introdotto dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese (RU 2008 2893; FF 2005 4241). Nuovo testo giusta il n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
+[^34]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
+[^35]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^36]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 [^37]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
-[^38]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
-[^39]: Introdotto dal n. I 7 della LF del 28 set. 2018 concernente la riforma fiscale e il finanziamento dell’AVS, in vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
+[^38]: RS 220
+[^39]: Introdotto dall’all. n. 9 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109, 112; FF 2017 325).
 [^40]: Nuovo testo giusta il n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1° gen. 2010 (RU 2008 2893 2902; FF 2005 4241).
 [^41]: Nuovo testo giusta l’all. n. II 7 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 [^42]: RS 642. 11
@@ -1066,7 +1063,7 @@ Data dell’entrata in vigore: 1° gennaio 1967[^139]
 [^85]: Espr. mod. dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 [^86]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b, 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 let. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 [^87]: Introdotto dal n. VI 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^88]: Per. privo di oggetto (RU 2021 673 n. II; FF 2020 4215).
+[^88]: Privo di oggetto (RU 2021 67 n. II; FF 2020 4215).
 [^89]: Nuovo testo giusta il n. I della LF del 28 set. 2018, in vigore dal 1° gen. 2019 (RU 2019 433; FF 2018 1951).
 [^90]: In vigore dal 1° feb. 2023 (RU 2021 673; FF 2020 4215).
 [^91]: Introdotto dal n. I 5 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° set. 2022 (RU 2021 673; FF 2020 4215).
@@ -1077,7 +1074,7 @@ Data dell’entrata in vigore: 1° gennaio 1967[^139]
 [^96]: Introdotto dall’all. n. 28 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 60 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^97]: Abrogato dall’all. n. 60 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^98]: Nuovo testo giusta l’all. n. 12 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^99]: Abrogato dall’all. n. 12 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^99]: Abrogato dall’all. n. 12 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227 ; FF 1991 III 1).
 [^100]: RS 281.1
 [^101]: Nuovo testo giusta l’all. n. 12 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
 [^102]: Nuovo testo giusta l’all. n. 60 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
